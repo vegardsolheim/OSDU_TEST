@@ -2,6 +2,35 @@
   "kind": "osdu:wks:Manifest:1.0.0",
   "ReferenceData": [
     {
+      "id": "{{NAMESPACE}}:reference-data--AdditiveType:Accelerator",
+      "kind": "osdu:wks:reference-data--AdditiveType:1.0.1",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Accelerator",
+        "Code": "Accelerator",
+        "InactiveIndicator": true,
+        "Description": "DEPRECATED: Please use Code=\"AdditiveRole:Accelerator\" with Name=\"Accelerator\" instead. A chemical that speeds up the rate of a reaction, especially in cement.",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA 2f5e6a58.",
+        "CommitDate": "2022-10-26T10:10:20+02:00"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:reference-data--AdditiveType:Acid",
       "kind": "osdu:wks:reference-data--AdditiveType:1.0.1",
       "acl": {
@@ -26,8 +55,8 @@
         "Description": "A reactive liquid with a low pH.",
         "AttributionAuthority": "PPDM Members",
         "AttributionPublication": "https://ihsmarkit.com/products/oil-gas-reference-materials.html",
-        "Source": "Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA b7b9b912.",
-        "CommitDate": "2022-10-19T17:59:07+02:00"
+        "Source": "Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA 2f5e6a58.",
+        "CommitDate": "2022-10-26T10:10:20+02:00"
       }
     },
     {
@@ -55,8 +84,8 @@
         "Description": "A type of organic compound with at least one hydroxyl functional group (\u2212OH) bound to a saturated carbon atom.",
         "AttributionAuthority": "PPDM Members",
         "AttributionPublication": "https://ihsmarkit.com/products/oil-gas-reference-materials.html",
-        "Source": "Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA b7b9b912.",
-        "CommitDate": "2022-10-19T17:59:07+02:00"
+        "Source": "Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA 2f5e6a58.",
+        "CommitDate": "2022-10-26T10:10:20+02:00"
       }
     },
     {
@@ -83,8 +112,8 @@
         "Code": "Cement",
         "Description": "A manufactured substance used to form a solid binder and sealer.",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA b7b9b912.",
-        "CommitDate": "2022-10-19T17:59:07+02:00"
+        "Source": "Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA 2f5e6a58.",
+        "CommitDate": "2022-10-26T10:10:20+02:00"
       }
     },
     {
@@ -111,8 +140,8 @@
         "Code": "Detergent",
         "Description": "A surfactant with cleansing properties.",
         "AttributionAuthority": "PPDM Members",
-        "Source": "Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA b7b9b912.",
-        "CommitDate": "2022-10-19T17:59:07+02:00"
+        "Source": "Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA 2f5e6a58.",
+        "CommitDate": "2022-10-26T10:10:20+02:00"
       }
     },
     {
@@ -139,8 +168,8 @@
         "Code": "Dye",
         "Description": "A colored substance that chemically bonds to the substrate to which it is applied.",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA b7b9b912.",
-        "CommitDate": "2022-10-19T17:59:07+02:00"
+        "Source": "Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA 2f5e6a58.",
+        "CommitDate": "2022-10-26T10:10:20+02:00"
       }
     },
     {
@@ -167,8 +196,8 @@
         "Code": "Fiber",
         "Description": "A natural or manufactured substance that is significantly longer than it is wide.",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA b7b9b912.",
-        "CommitDate": "2022-10-19T17:59:07+02:00"
+        "Source": "Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA 2f5e6a58.",
+        "CommitDate": "2022-10-26T10:10:20+02:00"
       }
     },
     {
@@ -196,8 +225,8 @@
         "Description": "A mixture of hydrogen fluoride and water. It reacts with clays.",
         "AttributionAuthority": "PPDM Members",
         "AttributionPublication": "https://ihsmarkit.com/products/oil-gas-reference-materials.html",
-        "Source": "Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA b7b9b912.",
-        "CommitDate": "2022-10-19T17:59:07+02:00"
+        "Source": "Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA 2f5e6a58.",
+        "CommitDate": "2022-10-26T10:10:20+02:00"
       }
     },
     {
@@ -224,8 +253,8 @@
         "Code": "LiquidCo2",
         "Description": "Carbon dioxide under pressure in the liquid phase.",
         "AttributionAuthority": "PPDM Members",
-        "Source": "Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA b7b9b912.",
-        "CommitDate": "2022-10-19T17:59:07+02:00"
+        "Source": "Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA 2f5e6a58.",
+        "CommitDate": "2022-10-26T10:10:20+02:00"
       }
     },
     {
@@ -253,36 +282,8 @@
         "Description": "An acid for treating the matrix of carbonate reservoirs.",
         "AttributionAuthority": "PPDM Members",
         "AttributionPublication": "https://ihsmarkit.com/products/oil-gas-reference-materials.html",
-        "Source": "Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA b7b9b912.",
-        "CommitDate": "2022-10-19T17:59:07+02:00"
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--AdditiveType:MutualSolvent",
-      "kind": "osdu:wks:reference-data--AdditiveType:1.0.1",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "Mutual solvent",
-        "Code": "MutualSolvent",
-        "Description": "A chemical that have some common solvency for both water and oil materials.",
-        "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA b7b9b912.",
-        "CommitDate": "2022-10-19T17:59:07+02:00"
+        "Source": "Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA 2f5e6a58.",
+        "CommitDate": "2022-10-26T10:10:20+02:00"
       }
     },
     {
@@ -309,8 +310,8 @@
         "Code": "Polymer",
         "Description": "A synthetic gelling agent.",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA b7b9b912.",
-        "CommitDate": "2022-10-19T17:59:07+02:00"
+        "Source": "Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA 2f5e6a58.",
+        "CommitDate": "2022-10-26T10:10:20+02:00"
       }
     },
     {
@@ -337,37 +338,8 @@
         "Code": "Solvent",
         "Description": "A substance that will dissolve a solid.",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA b7b9b912.",
-        "CommitDate": "2022-10-19T17:59:07+02:00"
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--AdditiveType:Accelerator",
-      "kind": "osdu:wks:reference-data--AdditiveType:1.0.1",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "Accelerator",
-        "Code": "Accelerator",
-        "InactiveIndicator": true,
-        "Description": "DEPRECATED: Please use Code=\"AdditiveRole:Accelerator\" with Name=\"Accelerator\" instead. A chemical that speeds up the rate of a reaction, especially in cement.",
-        "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA b7b9b912.",
-        "CommitDate": "2022-10-19T17:59:07+02:00"
+        "Source": "Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA 2f5e6a58.",
+        "CommitDate": "2022-10-26T10:10:20+02:00"
       }
     },
     {
@@ -395,8 +367,8 @@
         "InactiveIndicator": true,
         "Description": "DEPRECATED: Please use Code=\"AdditiveRole:Antifoam\" with Name=\"Antifoam\" instead. A material that destabilizes a foam.",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA b7b9b912.",
-        "CommitDate": "2022-10-19T17:59:07+02:00"
+        "Source": "Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA 2f5e6a58.",
+        "CommitDate": "2022-10-26T10:10:20+02:00"
       }
     },
     {
@@ -424,8 +396,8 @@
         "InactiveIndicator": true,
         "Description": "DEPRECATED: Please use Code=\"AdditiveRole:AntiGelation\" with Name=\"AntiGelation\" instead. A substance that prevents or retards the formation of a gel.",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA b7b9b912.",
-        "CommitDate": "2022-10-19T17:59:07+02:00"
+        "Source": "Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA 2f5e6a58.",
+        "CommitDate": "2022-10-26T10:10:20+02:00"
       }
     },
     {
@@ -451,10 +423,10 @@
         "Name": "Anti settling",
         "Code": "Anti Settling",
         "InactiveIndicator": true,
-        "Description": "DEPRECATED: Please use Code=\"AdditiveRole:Anti-Settling\" with Name=\"Anti-Settling\" instead. A substance that prevents or retards the gravity separation of a solid from a liquid.",
+        "Description": "DEPRECATED: Please use Code=\"AdditiveRole:AntiSettling\" with Name=\"AntiSettling\" instead. A substance that prevents or retards the gravity separation of a solid from a liquid.",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA b7b9b912.",
-        "CommitDate": "2022-10-19T17:59:07+02:00"
+        "Source": "Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA 2f5e6a58.",
+        "CommitDate": "2022-10-26T10:10:20+02:00"
       }
     },
     {
@@ -480,10 +452,10 @@
         "Name": "Anti static",
         "Code": "Anti Static",
         "InactiveIndicator": true,
-        "Description": "DEPRECATED: Please use Code=\"AdditiveRole:AntiStatic\" with Name=\"AntiStatic\" instead. A substance that reduces or eliminates the buildup of static electricity.",
+        "Description": "DEPRECATED: Please use Code=\"AdditiveRole:Antistatic\" with Name=\"Antistatic\" instead. A substance that reduces or eliminates the buildup of static electricity.",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA b7b9b912.",
-        "CommitDate": "2022-10-19T17:59:07+02:00"
+        "Source": "Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA 2f5e6a58.",
+        "CommitDate": "2022-10-26T10:10:20+02:00"
       }
     },
     {
@@ -511,8 +483,8 @@
         "InactiveIndicator": true,
         "AttributionAuthority": "OSDU",
         "Description": "DEPRECATED: Please use Code=\"AdditiveRole:Antifoam\" with Name=\"Antifoam\" instead. ",
-        "Source": "Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA b7b9b912.",
-        "CommitDate": "2022-10-19T17:59:07+02:00"
+        "Source": "Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA 2f5e6a58.",
+        "CommitDate": "2022-10-26T10:10:20+02:00"
       }
     },
     {
@@ -540,8 +512,8 @@
         "InactiveIndicator": true,
         "Description": "DEPRECATED: Please use Code=\"AdditiveRole:Biocide\" with Name=\"Biocide\" instead. A product that kills bacteria in the water or on the surface of the pipe.",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA b7b9b912.",
-        "CommitDate": "2022-10-19T17:59:07+02:00"
+        "Source": "Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA 2f5e6a58.",
+        "CommitDate": "2022-10-26T10:10:20+02:00"
       }
     },
     {
@@ -569,8 +541,8 @@
         "InactiveIndicator": true,
         "Description": "DEPRECATED: Please use Code=\"AdditiveRole:BondAccelerator\" with Name=\"BondAccelerator\" instead. A substance that reduces the reaction time for materials to bond together, especially in cement.",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA b7b9b912.",
-        "CommitDate": "2022-10-19T17:59:07+02:00"
+        "Source": "Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA 2f5e6a58.",
+        "CommitDate": "2022-10-26T10:10:20+02:00"
       }
     },
     {
@@ -598,8 +570,8 @@
         "InactiveIndicator": true,
         "Description": "DEPRECATED: Please use Code=\"AdditiveRole:BondingAgent\" with Name=\"BondingAgent\" instead. A substance that induces materials to bond together, especially in cement.",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA b7b9b912.",
-        "CommitDate": "2022-10-19T17:59:07+02:00"
+        "Source": "Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA 2f5e6a58.",
+        "CommitDate": "2022-10-26T10:10:20+02:00"
       }
     },
     {
@@ -627,8 +599,8 @@
         "InactiveIndicator": true,
         "Description": "DEPRECATED: Please use Code=\"AdditiveRole:CorrosionInhibitor\" with Name=\"CorrosionInhibitor\" instead. A substance to prevent or slow down the reaction of a metal with a fluid.",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA b7b9b912.",
-        "CommitDate": "2022-10-19T17:59:07+02:00"
+        "Source": "Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA 2f5e6a58.",
+        "CommitDate": "2022-10-26T10:10:20+02:00"
       }
     },
     {
@@ -656,8 +628,8 @@
         "InactiveIndicator": true,
         "Description": "DEPRECATED: Please use Code=\"AdditiveRole:Defoamer\" with Name=\"Defoamer\" instead. A chemical that reduces the stability of the bubble skin in a foam and cause the foam to break.",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA b7b9b912.",
-        "CommitDate": "2022-10-19T17:59:07+02:00"
+        "Source": "Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA 2f5e6a58.",
+        "CommitDate": "2022-10-26T10:10:20+02:00"
       }
     },
     {
@@ -685,8 +657,8 @@
         "InactiveIndicator": true,
         "AttributionAuthority": "OSDU",
         "Description": "DEPRECATED: Please use Code=\"AdditiveRole:Dispersant\" with Name=\"Dispersant\" instead. ",
-        "Source": "Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA b7b9b912.",
-        "CommitDate": "2022-10-19T17:59:07+02:00"
+        "Source": "Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA 2f5e6a58.",
+        "CommitDate": "2022-10-26T10:10:20+02:00"
       }
     },
     {
@@ -715,8 +687,8 @@
         "Description": "DEPRECATED: Please use Code=\"AdditiveRole:Dispersant\" with Name=\"Dispersant\" instead. A substance that aids in breaking up a mass of particles, bubbles or droplets.",
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "https://petrowiki.spe.org/Glossary:Dispersant",
-        "Source": "Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA b7b9b912.",
-        "CommitDate": "2022-10-19T17:59:07+02:00"
+        "Source": "Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA 2f5e6a58.",
+        "CommitDate": "2022-10-26T10:10:20+02:00"
       }
     },
     {
@@ -744,8 +716,8 @@
         "InactiveIndicator": true,
         "Description": "DEPRECATED: Please use Code=\"AdditiveRole:Emulsifier\" with Name=\"Emulsifier\" instead. A substance that creates or stabilizes an emulsion.",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA b7b9b912.",
-        "CommitDate": "2022-10-19T17:59:07+02:00"
+        "Source": "Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA 2f5e6a58.",
+        "CommitDate": "2022-10-26T10:10:20+02:00"
       }
     },
     {
@@ -772,9 +744,9 @@
         "Code": "Expansion",
         "InactiveIndicator": true,
         "AttributionAuthority": "OSDU",
-        "Description": "DEPRECATED: Please use Code=\"AdditiveRole:ExpansiveAdditive\" with Name=\"ExpansiveAdditive\" instead. ",
-        "Source": "Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA b7b9b912.",
-        "CommitDate": "2022-10-19T17:59:07+02:00"
+        "Description": "DEPRECATED: Please use Code=\"AdditiveRole:Expansion\" with Name=\"Expansion\" instead. ",
+        "Source": "Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA 2f5e6a58.",
+        "CommitDate": "2022-10-26T10:10:20+02:00"
       }
     },
     {
@@ -802,8 +774,8 @@
         "InactiveIndicator": true,
         "Description": "DEPRECATED: Please use Code=\"AdditiveRole:Extender\" with Name=\"Extender\" instead. A substance that decreasing the density of a cement slurry.",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA b7b9b912.",
-        "CommitDate": "2022-10-19T17:59:07+02:00"
+        "Source": "Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA 2f5e6a58.",
+        "CommitDate": "2022-10-26T10:10:20+02:00"
       }
     },
     {
@@ -831,8 +803,8 @@
         "InactiveIndicator": true,
         "AttributionAuthority": "OSDU",
         "Description": "DEPRECATED: Please use Code=\"AdditiveRole:Chelant\" with Name=\"Chelant\" instead. ",
-        "Source": "Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA b7b9b912.",
-        "CommitDate": "2022-10-19T17:59:07+02:00"
+        "Source": "Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA 2f5e6a58.",
+        "CommitDate": "2022-10-26T10:10:20+02:00"
       }
     },
     {
@@ -860,8 +832,8 @@
         "InactiveIndicator": true,
         "Description": "DEPRECATED: Please use Code=\"AdditiveRole:FlowEnhancer\" with Name=\"FlowEnhancer\" instead. A substance that improves the rate of flow of a liquid.",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA b7b9b912.",
-        "CommitDate": "2022-10-19T17:59:07+02:00"
+        "Source": "Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA 2f5e6a58.",
+        "CommitDate": "2022-10-26T10:10:20+02:00"
       }
     },
     {
@@ -889,8 +861,8 @@
         "InactiveIndicator": true,
         "AttributionAuthority": "OSDU",
         "Description": "DEPRECATED: Please use Code=\"AdditiveRole:FluidLoss\" with Name=\"FluidLoss\" instead. ",
-        "Source": "Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA b7b9b912.",
-        "CommitDate": "2022-10-19T17:59:07+02:00"
+        "Source": "Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA 2f5e6a58.",
+        "CommitDate": "2022-10-26T10:10:20+02:00"
       }
     },
     {
@@ -918,8 +890,8 @@
         "InactiveIndicator": true,
         "Description": "DEPRECATED: Please use Code=\"AdditiveRole:FoamingAgent\" with Name=\"FoamingAgent\" instead. A substance that encourages an emulsion, being the suspension of a gas in a liquid.",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA b7b9b912.",
-        "CommitDate": "2022-10-19T17:59:07+02:00"
+        "Source": "Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA 2f5e6a58.",
+        "CommitDate": "2022-10-26T10:10:20+02:00"
       }
     },
     {
@@ -947,8 +919,8 @@
         "InactiveIndicator": true,
         "Description": "DEPRECATED: Please use Code=\"AdditiveRole:FormationSealer\" with Name=\"FormationSealer\" instead. A substance that improves the ability of a fluid to close a formation zone, thereby preventing lost circulation or improving zone abandonment.",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA b7b9b912.",
-        "CommitDate": "2022-10-19T17:59:07+02:00"
+        "Source": "Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA 2f5e6a58.",
+        "CommitDate": "2022-10-26T10:10:20+02:00"
       }
     },
     {
@@ -976,8 +948,8 @@
         "InactiveIndicator": true,
         "Description": "DEPRECATED: Please use Code=\"AdditiveRole:FreeWaterControl\" with Name=\"FreeWaterControl\" instead. Water that is not in an emulsion or not chemically bonded.",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA b7b9b912.",
-        "CommitDate": "2022-10-19T17:59:07+02:00"
+        "Source": "Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA 2f5e6a58.",
+        "CommitDate": "2022-10-26T10:10:20+02:00"
       }
     },
     {
@@ -1005,8 +977,8 @@
         "InactiveIndicator": true,
         "Description": "DEPRECATED: Please use Code=\"AdditiveRole:FreeWaterControl\" with Name=\"FreeWaterControl\" instead. An additive to the cement slurry to address the potential problem of particle sedimentation.",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA b7b9b912.",
-        "CommitDate": "2022-10-19T17:59:07+02:00"
+        "Source": "Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA 2f5e6a58.",
+        "CommitDate": "2022-10-26T10:10:20+02:00"
       }
     },
     {
@@ -1035,8 +1007,8 @@
         "Description": "DEPRECATED: Please use Code=\"AdditiveRole:FrictionReducer\" with Name=\"FrictionReducer\" instead. A material, usually a polymer that reduces the friction of flowing fluid in a conduit",
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "https://petrowiki.spe.org/Glossary:Friction_reducer",
-        "Source": "Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA b7b9b912.",
-        "CommitDate": "2022-10-19T17:59:07+02:00"
+        "Source": "Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA 2f5e6a58.",
+        "CommitDate": "2022-10-26T10:10:20+02:00"
       }
     },
     {
@@ -1064,8 +1036,8 @@
         "InactiveIndicator": true,
         "Description": "DEPRECATED: Please use Code=\"AdditiveRole:GasMigration\" with Name=\"GasMigration\" instead. Primarily used as an additive in a cement slurry",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA b7b9b912.",
-        "CommitDate": "2022-10-19T17:59:07+02:00"
+        "Source": "Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA 2f5e6a58.",
+        "CommitDate": "2022-10-26T10:10:20+02:00"
       }
     },
     {
@@ -1093,8 +1065,8 @@
         "InactiveIndicator": true,
         "Description": "DEPRECATED: Please use Code=\"AdditiveRole:Gellant\" with Name=\"Gellant\" instead. A substance that increases the viscosity of a liquid.",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA b7b9b912.",
-        "CommitDate": "2022-10-19T17:59:07+02:00"
+        "Source": "Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA 2f5e6a58.",
+        "CommitDate": "2022-10-26T10:10:20+02:00"
       }
     },
     {
@@ -1117,13 +1089,13 @@
         ]
       },
       "data": {
-        "Name": "Light weight",
+        "Name": "Light Weight",
         "Code": "Light Weight",
         "InactiveIndicator": true,
-        "Description": "DEPRECATED: Please use Code=\"AdditiveRole:LightWeight\" with Name=\"LightWeight\" instead. A substance that decreasing the density of a cement slurry.",
+        "Description": "DEPRECATED: Please use Code=\"AdditiveRole:Lightweight\" with Name=\"Lightweight\" instead. A substance that decreasing the density of a cement slurry.",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA b7b9b912.",
-        "CommitDate": "2022-10-19T17:59:07+02:00"
+        "Source": "Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA 2f5e6a58.",
+        "CommitDate": "2022-10-26T10:10:20+02:00"
       }
     },
     {
@@ -1151,8 +1123,8 @@
         "InactiveIndicator": true,
         "Description": "DEPRECATED: Please use Code=\"AdditiveRole:LiquidExtender\" with Name=\"LiquidExtender\" instead. A substance that decreasing the density of a liquid.",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA b7b9b912.",
-        "CommitDate": "2022-10-19T17:59:07+02:00"
+        "Source": "Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA 2f5e6a58.",
+        "CommitDate": "2022-10-26T10:10:20+02:00"
       }
     },
     {
@@ -1180,8 +1152,8 @@
         "InactiveIndicator": true,
         "AttributionAuthority": "OSDU",
         "Description": "DEPRECATED: Please use Code=\"AdditiveRole:LostCirculation\" with Name=\"LostCirculation\" instead. ",
-        "Source": "Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA b7b9b912.",
-        "CommitDate": "2022-10-19T17:59:07+02:00"
+        "Source": "Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA 2f5e6a58.",
+        "CommitDate": "2022-10-26T10:10:20+02:00"
       }
     },
     {
@@ -1209,8 +1181,8 @@
         "InactiveIndicator": true,
         "AttributionAuthority": "OSDU",
         "Description": "DEPRECATED: Please use Code=\"AdditiveRole:MixingFluid\" with Name=\"MixingFluid\" instead. ",
-        "Source": "Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA b7b9b912.",
-        "CommitDate": "2022-10-19T17:59:07+02:00"
+        "Source": "Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA 2f5e6a58.",
+        "CommitDate": "2022-10-26T10:10:20+02:00"
       }
     },
     {
@@ -1236,10 +1208,10 @@
         "Name": "Mutual solvent",
         "Code": "Mutual Solvent",
         "InactiveIndicator": true,
-        "Description": "DEPRECATED: Please use Code=\"MutualSolvent\" with Name=\"MutualSolvent\" instead. A chemical that have some common solvency for both water and oil materials.",
+        "Description": "A chemical that have some common solvency for both water and oil materials.",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA b7b9b912.",
-        "CommitDate": "2022-10-19T17:59:07+02:00"
+        "Source": "Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA 2f5e6a58.",
+        "CommitDate": "2022-10-26T10:10:20+02:00"
       }
     },
     {
@@ -1267,8 +1239,8 @@
         "InactiveIndicator": true,
         "Description": "DEPRECATED: Please use Code=\"AdditiveRole:Preflush\" with Name=\"Preflush\" instead. A substance to dissolve carbonate or to displace and isolate incompatible formation fluids.",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA b7b9b912.",
-        "CommitDate": "2022-10-19T17:59:07+02:00"
+        "Source": "Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA 2f5e6a58.",
+        "CommitDate": "2022-10-26T10:10:20+02:00"
       }
     },
     {
@@ -1296,8 +1268,8 @@
         "InactiveIndicator": true,
         "Description": "DEPRECATED: Please use Code=\"AdditiveRole:Retarder\" with Name=\"Retarder\" instead. A chemical that slows a reaction, such as the set time of cement.",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA b7b9b912.",
-        "CommitDate": "2022-10-19T17:59:07+02:00"
+        "Source": "Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA 2f5e6a58.",
+        "CommitDate": "2022-10-26T10:10:20+02:00"
       }
     },
     {
@@ -1325,8 +1297,8 @@
         "InactiveIndicator": true,
         "AttributionAuthority": "OSDU",
         "Description": "DEPRECATED: Please use Code=\"AdditiveRole:Retarder\" with Name=\"Retarder\" instead. ",
-        "Source": "Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA b7b9b912.",
-        "CommitDate": "2022-10-19T17:59:07+02:00"
+        "Source": "Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA 2f5e6a58.",
+        "CommitDate": "2022-10-26T10:10:20+02:00"
       }
     },
     {
@@ -1354,8 +1326,8 @@
         "InactiveIndicator": true,
         "Description": "DEPRECATED: Please use Code=\"AdditiveRole:ScaleInhibitor\" with Name=\"ScaleInhibitor\" instead. A substance that prevents the formation of iron scale.",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA b7b9b912.",
-        "CommitDate": "2022-10-19T17:59:07+02:00"
+        "Source": "Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA 2f5e6a58.",
+        "CommitDate": "2022-10-26T10:10:20+02:00"
       }
     },
     {
@@ -1384,8 +1356,8 @@
         "Description": "DEPRECATED: Please use Code=\"AdditiveRole:Spacer\" with Name=\"Spacer\" instead. In the context of pumping, a spacer is a fluid used between two fluids to prevent contamination.",
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "https://petrowiki.spe.org/Glossary:Spacer",
-        "Source": "Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA b7b9b912.",
-        "CommitDate": "2022-10-19T17:59:07+02:00"
+        "Source": "Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA 2f5e6a58.",
+        "CommitDate": "2022-10-26T10:10:20+02:00"
       }
     },
     {
@@ -1414,8 +1386,8 @@
         "Description": "DEPRECATED: Please use Code=\"AdditiveRole:Stabilizer\" with Name=\"Stabilizer\" instead. A chemical or physical effect that prevents separation of two or more, normally immiscible phases.",
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "https://petrowiki.spe.org/Glossary:Emulsion_stabilizer",
-        "Source": "Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA b7b9b912.",
-        "CommitDate": "2022-10-19T17:59:07+02:00"
+        "Source": "Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA 2f5e6a58.",
+        "CommitDate": "2022-10-26T10:10:20+02:00"
       }
     },
     {
@@ -1442,9 +1414,8 @@
         "Code": "Strength",
         "InactiveIndicator": true,
         "AttributionAuthority": "OSDU",
-        "Description": "DEPRECATED: Please use Code=\"AdditiveRole:Strength\" with Name=\"Strength\" instead. ",
-        "Source": "Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA b7b9b912.",
-        "CommitDate": "2022-10-19T17:59:07+02:00"
+        "Source": "Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA 2f5e6a58.",
+        "CommitDate": "2022-10-26T10:10:20+02:00"
       }
     },
     {
@@ -1479,8 +1450,8 @@
         "InactiveIndicator": true,
         "Description": "DEPRECATED: Please use Code=\"AdditiveRole:Surfactant\" with Name=\"Surfactant\" instead. A chemical that modifies the surface tension of a liquid.",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA b7b9b912.",
-        "CommitDate": "2022-10-19T17:59:07+02:00"
+        "Source": "Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA 2f5e6a58.",
+        "CommitDate": "2022-10-26T10:10:20+02:00"
       }
     },
     {
@@ -1508,8 +1479,8 @@
         "InactiveIndicator": true,
         "Description": "DEPRECATED: Please use Code=\"AdditiveRole:SuspendingAgent\" with Name=\"SuspendingAgent\" instead. A surfactant used in acid-treating solutions and fracturing fluids to suspend insoluble fines.",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA b7b9b912.",
-        "CommitDate": "2022-10-19T17:59:07+02:00"
+        "Source": "Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA 2f5e6a58.",
+        "CommitDate": "2022-10-26T10:10:20+02:00"
       }
     },
     {
@@ -1537,8 +1508,8 @@
         "InactiveIndicator": true,
         "Description": "DEPRECATED: Please use Code=\"AdditiveRole:Thixotropic\" with Name=\"Thixotropic\" instead. A substance that changes the thixotropic property of a fluid.",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA b7b9b912.",
-        "CommitDate": "2022-10-19T17:59:07+02:00"
+        "Source": "Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA 2f5e6a58.",
+        "CommitDate": "2022-10-26T10:10:20+02:00"
       }
     },
     {
@@ -1566,8 +1537,8 @@
         "InactiveIndicator": true,
         "Description": "DEPRECATED: Please use Code=\"AdditiveRole:Viscosifier\" with Name=\"Viscosifier\" instead. A substance that increases the viscosity of a fluid.",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA b7b9b912.",
-        "CommitDate": "2022-10-19T17:59:07+02:00"
+        "Source": "Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA 2f5e6a58.",
+        "CommitDate": "2022-10-26T10:10:20+02:00"
       }
     },
     {
@@ -1595,8 +1566,8 @@
         "InactiveIndicator": true,
         "AttributionAuthority": "OSDU",
         "Description": "DEPRECATED: Please use Code=\"AdditiveRole:ClayStabilizer\" with Name=\"ClayStabilizer\" instead. ",
-        "Source": "Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA b7b9b912.",
-        "CommitDate": "2022-10-19T17:59:07+02:00"
+        "Source": "Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA 2f5e6a58.",
+        "CommitDate": "2022-10-26T10:10:20+02:00"
       }
     },
     {
@@ -1624,8 +1595,8 @@
         "InactiveIndicator": true,
         "Description": "DEPRECATED: Please use Code=\"AdditiveRole:WeightingAgent\" with Name=\"WeightingAgent\" instead. A substance that increases the density of a fluid.",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA b7b9b912.",
-        "CommitDate": "2022-10-19T17:59:07+02:00"
+        "Source": "Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA 2f5e6a58.",
+        "CommitDate": "2022-10-26T10:10:20+02:00"
       }
     }
   ]
