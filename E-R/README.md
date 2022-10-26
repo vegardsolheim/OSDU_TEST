@@ -356,6 +356,7 @@
 * [SchemaFormatType.1.0.0](reference-data/SchemaFormatType.1.0.0.md) &mdash; _Used to describe the type of schema formats._
 * [SectionType.1.0.0](reference-data/SectionType.1.0.0.md) &mdash; _Used to describe the type of sections._
 * [SecuritySchemeType.1.0.0](reference-data/SecuritySchemeType.1.0.0.md) &mdash; _A type of security scheme, such as OAuth2, used to generate access credentials to a resource._
+* [SEGY-HeaderMappingTemplate.1.0.0](reference-data/SEGY-HeaderMappingTemplate.1.0.0.md) &mdash; _The template for SEG-Y trace header mappings to facilitate SEG-Y trace header parsing and trace header value extraction, for, e.g., navigation._
 * [SeismicAcquisitionType.1.0.0](reference-data/SeismicAcquisitionType.1.0.0.md) &mdash; _The SeismicAcquisitionType, e.g. Conventional, Wide Azimuth, Multi Azimuth etc._
 * [SeismicAttributeType.1.0.0](reference-data/SeismicAttributeType.1.0.0.md) &mdash; _Describes the meaning of the seismic sample measurements such as amplitude, phase, dip, azimuth._
 * [SeismicBinGridType.1.0.0](reference-data/SeismicBinGridType.1.0.0.md) &mdash; _Activity responsible for creating node list such as Acquisition, Processing, Velocity.  Usually Processing._

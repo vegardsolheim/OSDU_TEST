@@ -9,10 +9,14 @@
 The use case is the following:
 
 1. A SEG-Y revision 0 bulk file is uploaded to the cloud.
-2. A [manifest](Examples/Manifests/seismic-manifest.json) is prepared. This manifest conforms to the manifest schema as
+2. Optional: 
+   1. The SEG-Y file is analysed against a number of predefined templates collected in
+      the `osdu:wks:reference-data--SEGY-HeaderMappingTemplate:1.0.0` [catalog](../../../E-R/reference-data/SEGY-HeaderMappingTemplate.1.0.0.md).
+   2. A particular instance was found to be delivering the best result, the instance is presented as [example record](Examples/Records/reference-data/SEGY-HeaderTemplate.json).
+   3. The actual values can then be copied, either unchanged or adjusted, into the [dataset--FileCollection.SEGY](Examples/Records/seismic/seismic-segy-file.json).
+3. A [manifest](Examples/Manifests/seismic-manifest.json) is prepared. This manifest conforms to the manifest schema as
    defined and documented 
-   [Manifest:1.0.0](../../../E-R/manifest/Manifest.1.0.0.md)
-   .
+   [Manifest:1.0.0](../../../E-R/manifest/Manifest.1.0.0.md).
 3. The manifest is passed as payload to the ingestion service (API to be defined), the body of the POST message is
    likely to refer to the manifest schema, which is flexible enough to carry any type of metadata record bound for
    ingestion.
@@ -45,6 +49,275 @@ The use case is the following:
     10. Augments the `SeismicTraceData` work-product-component with the results from the enrichment in ix.
 
 [Back to TOC](#TOC)
+
+## SEG-Y Header Template
+
+Parsing SEG-Y revision 0 can be ambiguous, in particular for 3D datasets. Over the decades a variety of dialects have
+evolved until SEG-Y revision 1 and higher introduced a firm standard.
+
+In such cases it is efficient to create a "library" of SEG-Y header mappings. The mappings are represented by individual
+mappings persisted as `reference-data--SEGY-HeaderMappingTemplate`. 
+
+<details>
+
+<summary markdown="span">SEG-Y Header Template to assist file parsing, in particular for revision 0 SEG-Y files.</summary>
+
+<OsduImportJSON>[Full reference-data record](Examples/Records/reference-data/SEGY-HeaderTemplate.json#only.data.Name|Description|SEGYRevision|VectorHeaderMapping)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "Name": "Metric UTM 3D",
+    "Description": "A SEG-Y Template for metric UTM coordinates and 100 scaling, developed for Volve.",
+    "SEGYRevision": "rev 0",
+    "VectorHeaderMapping": [
+      {
+        "KeyName": "partition-id:reference-data--HeaderKeyName:Inline:",
+        "Position": 189,
+        "ScalarIndicator": "NOSCALE",
+        "WordFormat": "partition-id:reference-data--WordFormatType:INT:",
+        "WordWidth": 4
+      },
+      {
+        "KeyName": "partition-id:reference-data--HeaderKeyName:Crossline:",
+        "Position": 193,
+        "ScalarIndicator": "NOSCALE",
+        "WordFormat": "partition-id:reference-data--WordFormatType:INT:",
+        "WordWidth": 4
+      },
+      {
+        "KeyName": "partition-id:reference-data--HeaderKeyName:CMPY:",
+        "Position": 181,
+        "ScalarIndicator": "OVERRIDE",
+        "ScalarOverride": -100,
+        "UoM": "partition-id:reference-data--UnitOfMeasure:m:",
+        "WordFormat": "partition-id:reference-data--WordFormatType:UINT:",
+        "WordWidth": 4
+      },
+      {
+        "KeyName": "partition-id:reference-data--HeaderKeyName:CMPX:",
+        "Position": 185,
+        "ScalarIndicator": "OVERRIDE",
+        "ScalarOverride": -100,
+        "UoM": "partition-id:reference-data--UnitOfMeasure:m:",
+        "WordFormat": "partition-id:reference-data--WordFormatType:UINT:",
+        "WordWidth": 4
+      },
+      {
+        "KeyName": "partition-id:reference-data--HeaderKeyName:STARTTIME:",
+        "Position": 109,
+        "ScalarIndicator": "NOSCALE",
+        "UoM": "partition-id:reference-data--UnitOfMeasure:ms:",
+        "WordFormat": "partition-id:reference-data--WordFormatType:INT:",
+        "WordWidth": 2
+      }
+    ]
+  }
+}
+```
+</details>
+
+
+Often the source of the data lets data managers
+decide, which header mapping is the correct one. In the general case it is conceivable to use the entire "library":
+* Loop over all (or a selected list of) `reference-data--SEGY-HeaderMappingTemplate`:
+  * load the `reference-data--SEGY-HeaderMappingTemplate` instance;
+  * open the `dataset--FileCollection.SEGY` and read the trace headers according to the template;
+  * evaluate the decoded trace positions and inline/cross-line numbers and their relative change from trace to trace;
+  * rank the result — the EBCDIC header may provide context about the expected ranges of values for coordinates (order
+    of magnitude for Easting and Northing) and inline/cross-line number ranges;
+  * deliver the ranked list of `reference-data--SEGY-HeaderMappingTemplate` as result.
+
+Using the OSDU Activity model, it is possible to capture the process and its results:
+
+<details>
+
+<summary markdown="span">Activity record, input SEG-Y File.</summary>
+
+<OsduImportJSON>[Full activity record](Examples/Records/activity/Activity-SEGY_ParsingTrial.json#only.data.Parameters[0])</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "Parameters": [
+      {
+        "Title": "SEGY-Dataset",
+        "Selection": "Selected input to the process",
+        "DataObjectParameter": "partition-id:dataset--FileCollection.SEGY:eba9adc4-f274-4cea-9df8-abc9916bb4fd:",
+        "ParameterKindID": "partition-id:reference-data--ParameterKind:DataObject:",
+        "ParameterRoleID": "partition-id:reference-data--ParameterRole:Input:"
+      }
+    ]
+  }
+}
+```
+</details>
+
+<details>
+
+<summary markdown="span">Activity record, input SEGY-HeaderMappingTemplate references (excerpt).</summary>
+
+<OsduImportJSON>[Full activity record](Examples/Records/activity/Activity-SEGY_ParsingTrial.json#only.data.Parameters[2]|Parameters[3]|Parameters[7])</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "Parameters": [
+      {
+        "Title": "SEGY-HeaderMappingTemplate",
+        "Index": 1,
+        "Selection": "Retrieved by query",
+        "DataObjectParameter": "partition-id:reference-data--SEGY-HeaderMappingTemplate:Popular3DMetric:",
+        "ParameterKindID": "partition-id:reference-data--ParameterKind:DataObject:",
+        "ParameterRoleID": "partition-id:reference-data--ParameterRole:Input:"
+      },
+      {
+        "Title": "SEGY-HeaderMappingTemplate",
+        "Index": 2,
+        "Selection": "Retrieved by query",
+        "DataObjectParameter": "partition-id:reference-data--SEGY-HeaderMappingTemplate:Popular3DFeet:",
+        "ParameterKindID": "partition-id:reference-data--ParameterKind:DataObject:",
+        "ParameterRoleID": "partition-id:reference-data--ParameterRole:Input:"
+      },
+      {
+        "Title": "SEGY-HeaderMappingTemplate",
+        "Index": 6,
+        "Selection": "Retrieved by query",
+        "DataObjectParameter": "partition-id:reference-data--SEGY-HeaderMappingTemplate:MetricUTM3D:",
+        "ParameterKindID": "partition-id:reference-data--ParameterKind:DataObject:",
+        "ParameterRoleID": "partition-id:reference-data--ParameterRole:Input:"
+      }
+    ]
+  }
+}
+```
+</details>
+
+<details>
+
+<summary markdown="span">Activity record, output rank results (excerpt).</summary>
+
+<OsduImportJSON>[Full activity record](Examples/Records/activity/Activity-SEGY_ParsingTrial.json#only.data.Parameters[10]|Parameters[11]|Parameters[15])</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "Parameters": [
+      {
+        "Title": "RankResult",
+        "Index": 1,
+        "Selection": "Created by ranking process",
+        "DataQuantityParameter": 0.3425,
+        "ParameterKindID": "partition-id:reference-data--ParameterKind:Double:",
+        "ParameterRoleID": "partition-id:reference-data--ParameterRole:Output:"
+      },
+      {
+        "Title": "RankResult",
+        "Index": 2,
+        "Selection": "Created by ranking process",
+        "DataQuantityParameter": 0.3324,
+        "ParameterKindID": "partition-id:reference-data--ParameterKind:Double:",
+        "ParameterRoleID": "partition-id:reference-data--ParameterRole:Output:"
+      },
+      {
+        "Title": "RankResult",
+        "Index": 6,
+        "Selection": "Created by ranking process",
+        "DataQuantityParameter": 0.981263,
+        "ParameterKindID": "partition-id:reference-data--ParameterKind:Double:",
+        "ParameterRoleID": "partition-id:reference-data--ParameterRole:Output:"
+      }
+    ]
+  }
+}
+```
+</details>
+
+<details>
+
+<summary markdown="span">Activity record, output suggested best template.</summary>
+
+<OsduImportJSON>[Full activity record](Examples/Records/activity/Activity-SEGY_ParsingTrial.json#only.data.Parameters[17])</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "Parameters": [
+      {
+        "Title": "SelectedHeaderMapping",
+        "Selection": "Created by ranking process",
+        "DataObjectParameter": "partition-id:reference-data--SEGY-HeaderMappingTemplate:MetricUTM3D:",
+        "ParameterKindID": "partition-id:reference-data--ParameterKind:Double:",
+        "ParameterRoleID": "partition-id:reference-data--ParameterRole:Output:"
+      }
+    ]
+  }
+}
+```
+</details>
+
+The activity instances can refer to an ActivityTemplate, which defines the expected parameters, their cardinality and constraints
+
+<details>
+
+<summary markdown="span">ActivityTemplate record, defining the expected parameters.</summary>
+
+<OsduImportJSON>[Full activity template record](Examples/Records/activity/ActivityTemplate-SEGY_ParsingTrial.json#only.data.Parameters)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "Parameters": [
+      {
+        "Title": "SEGY-Dataset",
+        "AllowedParameterKind": "partition-id:reference-data--ParameterKind:DataObject:",
+        "IsInput": true,
+        "IsOutput": false,
+        "DataObjectContentType": [
+          "dataset--FileCollection.SEGY"
+        ],
+        "MaxOccurs": 1,
+        "MinOccurs": 1
+      },
+      {
+        "Title": "SEGY-HeaderMappingTemplate",
+        "AllowedParameterKind": "partition-id:reference-data--ParameterKind:DataObject:",
+        "IsInput": true,
+        "IsOutput": false,
+        "DataObjectContentType": [
+          "reference-data--SEGY-HeaderMappingTemplate"
+        ],
+        "MaxOccurs": -1,
+        "MinOccurs": 1
+      },
+      {
+        "Title": "RankResult",
+        "AllowedParameterKind": "partition-id:reference-data--ParameterKind:Double:",
+        "IsInput": false,
+        "IsOutput": true,
+        "MaxOccurs": -1,
+        "MinOccurs": 0
+      },
+      {
+        "Title": "SelectedHeaderMapping",
+        "AllowedParameterKind": "partition-id:reference-data--ParameterKind:DataObject:",
+        "IsInput": false,
+        "IsOutput": true,
+        "DataObjectContentType": [
+          "reference-data--SEGY-HeaderMappingTemplate"
+        ],
+        "MaxOccurs": 1,
+        "MinOccurs": 0
+      }
+    ]
+  }
+}
+```
+</details>
+
+[Back to TOC](#TOC)
+
+---
 
 ## Items in Manifest
 
@@ -110,30 +383,44 @@ The use case is the following:
           },
           "VectorHeaderMapping": [
             {
-              "KeyName": "partition-id:reference-data--HeaderKeyName:INLINE:",
-              "WordFormat": "partition-id:reference-data--WordFormatType:INT32:",
-              "WordWidth": 4,
+              "KeyName": "partition-id:reference-data--HeaderKeyName:Inline:",
               "Position": 189,
-              "ScalarIndicator": "NOSCALE"
+              "ScalarIndicator": "NOSCALE",
+              "WordFormat": "partition-id:reference-data--WordFormatType:INT:",
+              "WordWidth": 4
             },
             {
-              "KeyName": "partition-id:reference-data--HeaderKeyName:XLINE:",
-              "WordFormat": "partition-id:reference-data--WordFormatType:INT32:",
-              "WordWidth": 4,
+              "KeyName": "partition-id:reference-data--HeaderKeyName:Crossline:",
               "Position": 193,
-              "ScalarIndicator": "NOSCALE"
+              "ScalarIndicator": "NOSCALE",
+              "WordFormat": "partition-id:reference-data--WordFormatType:INT:",
+              "WordWidth": 4
             },
             {
-              "KeyName": "partition-id:reference-data--HeaderKeyName:CDPY:",
+              "KeyName": "partition-id:reference-data--HeaderKeyName:CMPY:",
+              "Position": 181,
+              "ScalarIndicator": "OVERRIDE",
+              "ScalarOverride": -100,
+              "UoM": "partition-id:reference-data--UnitOfMeasure:m:",
               "WordFormat": "partition-id:reference-data--WordFormatType:UINT:",
-              "WordWidth": 4,
-              "Position": 181
+              "WordWidth": 4
             },
             {
-              "KeyName": "partition-id:reference-data--HeaderKeyName:CDPX:",
+              "KeyName": "partition-id:reference-data--HeaderKeyName:CMPX:",
+              "Position": 185,
+              "ScalarIndicator": "OVERRIDE",
+              "ScalarOverride": -100,
+              "UoM": "partition-id:reference-data--UnitOfMeasure:m:",
               "WordFormat": "partition-id:reference-data--WordFormatType:UINT:",
-              "WordWidth": 4,
-              "Position": 185
+              "WordWidth": 4
+            },
+            {
+              "KeyName": "partition-id:reference-data--HeaderKeyName:STARTTIME:",
+              "Position": 109,
+              "ScalarIndicator": "NOSCALE",
+              "UoM": "partition-id:reference-data--UnitOfMeasure:ms:",
+              "WordFormat": "partition-id:reference-data--WordFormatType:INT:",
+              "WordWidth": 2
             }
           ],
           "ExtensionProperties": {}
@@ -655,30 +942,44 @@ Outcome (WorkProduct instance is omitted):
     },
     "VectorHeaderMapping": [
       {
-        "KeyName": "partition-id:reference-data--HeaderKeyName:INLINE:",
-        "WordFormat": "partition-id:reference-data--WordFormatType:INT32:",
-        "WordWidth": 4,
+        "KeyName": "partition-id:reference-data--HeaderKeyName:Inline:",
         "Position": 189,
-        "ScalarIndicator": "NOSCALE"
+        "ScalarIndicator": "NOSCALE",
+        "WordFormat": "partition-id:reference-data--WordFormatType:INT:",
+        "WordWidth": 4
       },
       {
-        "KeyName": "partition-id:reference-data--HeaderKeyName:XLINE:",
-        "WordFormat": "partition-id:reference-data--WordFormatType:INT32:",
-        "WordWidth": 4,
+        "KeyName": "partition-id:reference-data--HeaderKeyName:Crossline:",
         "Position": 193,
-        "ScalarIndicator": "NOSCALE"
+        "ScalarIndicator": "NOSCALE",
+        "WordFormat": "partition-id:reference-data--WordFormatType:INT:",
+        "WordWidth": 4
       },
       {
-        "KeyName": "partition-id:reference-data--HeaderKeyName:CDPY:",
+        "KeyName": "partition-id:reference-data--HeaderKeyName:CMPY:",
+        "Position": 181,
+        "ScalarIndicator": "OVERRIDE",
+        "ScalarOverride": -100,
+        "UoM": "partition-id:reference-data--UnitOfMeasure:m:",
         "WordFormat": "partition-id:reference-data--WordFormatType:UINT:",
-        "WordWidth": 4,
-        "Position": 181
+        "WordWidth": 4
       },
       {
-        "KeyName": "partition-id:reference-data--HeaderKeyName:CDPX:",
+        "KeyName": "partition-id:reference-data--HeaderKeyName:CMPX:",
+        "Position": 185,
+        "ScalarIndicator": "OVERRIDE",
+        "ScalarOverride": -100,
+        "UoM": "partition-id:reference-data--UnitOfMeasure:m:",
         "WordFormat": "partition-id:reference-data--WordFormatType:UINT:",
-        "WordWidth": 4,
-        "Position": 185
+        "WordWidth": 4
+      },
+      {
+        "KeyName": "partition-id:reference-data--HeaderKeyName:STARTTIME:",
+        "Position": 109,
+        "ScalarIndicator": "NOSCALE",
+        "UoM": "partition-id:reference-data--UnitOfMeasure:ms:",
+        "WordFormat": "partition-id:reference-data--WordFormatType:INT:",
+        "WordWidth": 2
       }
     ],
     "ExtensionProperties": {}

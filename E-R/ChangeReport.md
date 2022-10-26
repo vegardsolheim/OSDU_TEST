@@ -1020,3 +1020,10 @@ Changes to entity schemas:
            got `DrillingReasonTypeID` deprecated and superseded by the new `LaheeClassID`. `Remarks` were also added.
         2. [`osdu:wks:master-data--Wellbore:1.2.0`](./master-data/Wellbore.1.2.0.md) was created to
            include `AbstractWellboreDrillingReason:1.1.0`; this makes the LaheeClassID property available. 
+4. **Seismic Domain**
+   1. A new [`osdu:wks:reference-data--SEGY-HeaderMappingTemplate:1.0.0`](./reference-data/SEGY-HeaderMappingTemplate.1.0.0.md)
+      is added to enable definitions of frequently used header parameter settings for SEG-Y file parsing. The
+      template reuses the [AbstractVectorHeaderMapping](./abstract/AbstractVectorHeaderMapping.1.0.0.md), which is
+      included in [dataset--FileCollection.SEGY](./dataset/FileCollection.SEGY.1.0.0.md). The 
+      [worked example](../Examples/WorkedExamples/SeismicLoadingManifests/README.md) has been
+      extended to cover the usage of this reference value type.
