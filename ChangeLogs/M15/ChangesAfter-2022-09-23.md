@@ -219,3 +219,20 @@
 |Mutual%20Solvent|2022-10-11|Deprecated code, superceded by MutualSolvent|MutualSolvent|
 
 [Back to TOC](#TOC)
+
+## `osdu:wks:reference-data--LaheeClass:1.0.0`
+
+|Record `id` | Date | Change Note |
+|---|---|---|
+|DeeperPoolTest|2022-10-18|This value was deprecated on the Drilling Reason Type reference list|
+|Development|2022-10-18|-|
+|Extension|2022-10-18|-|
+|NewFieldWildcat|2022-10-18|-|
+|NewPoolWildcat|2022-10-18|-|
+|Service|2022-10-18|-|
+|ShallowerPoolTest|2022-10-18|-|
+|StratigraphicTest|2022-10-18|-|
+|Other|2022-10-18|-|
+|Outpost|2022-10-18|-|
+
+[Back to TOC](#TOC)
