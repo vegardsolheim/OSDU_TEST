@@ -296,6 +296,21 @@ The governance is LOCAL, the values shipped by OSDU are only expected to serve a
 
 ---
 
+## TubularAssemblyStatusType:1.0.0
+
+The TubularAssembly**Status**Type accidentally contained a copy of TubularAssemblyType. The 58 copies - clearly a
+mistake - have been removed. Instead, three state types were added:
+
+| `id`                                                             | Name      | Description                                                                      |
+|------------------------------------------------------------------|-----------|----------------------------------------------------------------------------------|
+| partition-id:reference-data--TubularAssemblyStatusType:Installed | Installed | The TubularAssembly is deployed in the Wellbore.                                 |-|
+| partition-id:reference-data--TubularAssemblyStatusType:Planned   | Planned   | The TubularAssembly is in its planning stage.                                    |-|
+| partition-id:reference-data--TubularAssemblyStatusType:Pulled    | Pulled    | The TubularAssembly is no longer in place and has been pulled from the Wellbore. |-|
+
+[Back to TOC](#TOC)
+
+---
+
 ## VerticalMeasurementPath:1.0.1
 
 The schema was patched to version 1.0.1 to align with PPDM's type description.
