@@ -275,6 +275,7 @@ RiskSubCategory  →  NameAlias[].AliasNameTypeID
 RiskType  →  NameAlias[].AliasNameTypeID
 RockSampleAnalysisType  →  NameAlias[].AliasNameTypeID
 RockSampleType  →  NameAlias[].AliasNameTypeID
+SEGY-HeaderMappingTemplate  →  NameAlias[].AliasNameTypeID
 SampleOrientationType  →  NameAlias[].AliasNameTypeID
 SatelliteGeometry  →  NameAlias[].AliasNameTypeID
 SatelliteMission  →  NameAlias[].AliasNameTypeID

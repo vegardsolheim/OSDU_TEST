@@ -32,6 +32,7 @@ package "abstract Entities" as Abstract <<frame>>
 abstract "AbstractVectorHeaderMapping" <<abstract>> {
 File.CompressedVectorHeaders  →  VectorHeaderMapping[].WordFormat
 FileCollection.SEGY  →  VectorHeaderMapping[].WordFormat
+SEGY-HeaderMappingTemplate  →  VectorHeaderMapping[].WordFormat
 }
 }
 package "work-product-component Entities" as WorkProductComponent <<frame>>

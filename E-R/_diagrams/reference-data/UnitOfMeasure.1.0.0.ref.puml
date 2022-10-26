@@ -120,6 +120,7 @@ Wellbore  →  ProjectedBottomHoleLocation.AsIngestedCoordinates.VerticalUnitID
 abstract "AbstractVectorHeaderMapping" <<abstract>> {
 File.CompressedVectorHeaders  →  VectorHeaderMapping[].UoM
 FileCollection.SEGY  →  VectorHeaderMapping[].UoM
+SEGY-HeaderMappingTemplate  →  VectorHeaderMapping[].UoM
 }
 abstract "AbstractWPCActivity" <<Abstraction>> {
 Activity  →  Parameters[].DataQuantityParameterUOMID
