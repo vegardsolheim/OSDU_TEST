@@ -1081,7 +1081,7 @@
         ]
       },
       "data": {
-        "Name": "Expansive additive",
+        "Name": "Expansion",
         "NameAlias": [
           {
             "AliasName": "Expander",
@@ -1090,10 +1090,10 @@
           }
         ],
         "Code": "Expansion",
-        "Description": "developed to reduce and compensate the hydraulic shrinkage of cement",
+        "Description": "Developed to reduce and compensate the hydraulic shrinkage of cement",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/AdditiveRole.1.0.0.xlsx; commit SHA b7b9b912.",
-        "CommitDate": "2022-10-19T17:59:07+02:00"
+        "Source": "Workbook Published/AdditiveRole.1.0.0.xlsx; commit SHA 2f5e6a58.",
+        "CommitDate": "2022-10-26T10:10:20+02:00"
       }
     },
     {
