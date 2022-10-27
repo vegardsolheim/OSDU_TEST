@@ -301,11 +301,12 @@ The governance is LOCAL, the values shipped by OSDU are only expected to serve a
 The TubularAssembly**Status**Type accidentally contained a copy of TubularAssemblyType. The 58 copies - clearly a
 mistake - have been removed. Instead, three state types were added:
 
-| `id`                                                             | Name      | Description                                                                      |
-|------------------------------------------------------------------|-----------|----------------------------------------------------------------------------------|
-| partition-id:reference-data--TubularAssemblyStatusType:Installed | Installed | The TubularAssembly is deployed in the Wellbore.                                 |-|
-| partition-id:reference-data--TubularAssemblyStatusType:Planned   | Planned   | The TubularAssembly is in its planning stage.                                    |-|
-| partition-id:reference-data--TubularAssemblyStatusType:Pulled    | Pulled    | The TubularAssembly is no longer in place and has been pulled from the Wellbore. |-|
+| `id`                                                                    | Name             | Description                                                                                                                                                                                                                                                           |
+|-------------------------------------------------------------------------|------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| partition-id:reference-data--TubularAssemblyStatusType:Installed        | Installed        | The TubularAssembly is deployed in the Wellbore.                                                                                                                                                                                                                      |-|
+| partition-id:reference-data--TubularAssemblyStatusType:Planned          | Planned          | The TubularAssembly is in its planning stage. This value is redundant if the data.ExistenceKind is set to Planned.                                                                                                                                                    |-|
+| partition-id:reference-data--TubularAssemblyStatusType:Pulled.Partially | Partially Pulled | A partial pull is where the casing/tubing is cut and pulled above the cut to recycle or sell for scrap. This is usually above the top of cement when cemented or above a stuck point if the tubing is stuck in hole. The casing/tubing below the cut is left in hole. |-|
+| partition-id:reference-data--TubularAssemblyStatusType:Pulled           | Pulled           | The TubularAssembly is no longer in place and has been pulled from the Wellbore.                                                                                                                                                                                      |-|
 
 [Back to TOC](#TOC)
 
