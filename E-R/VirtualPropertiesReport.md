@@ -297,6 +297,7 @@ The tables below list entity types with spatial location information and/or name
 |&rarr; [osdu:wks:reference-data--RiskType:1.0.0](reference-data/RiskType.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--RockSampleAnalysisType:1.0.0](reference-data/RockSampleAnalysisType.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--RockSampleType:1.0.0](reference-data/RockSampleType.1.0.0.md) |  - | data.Name | No location defined in schema|
+|&rarr; [osdu:wks:reference-data--SEGY-HeaderMappingTemplate:1.0.0](reference-data/SEGY-HeaderMappingTemplate.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--SampleOrientationType:1.0.0](reference-data/SampleOrientationType.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--SatelliteGeometry:1.0.0](reference-data/SatelliteGeometry.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--SatelliteMission:1.0.0](reference-data/SatelliteMission.1.0.0.md) |  - | data.Name | No location defined in schema|

@@ -259,6 +259,7 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [RiskType.1.0.0](../reference-data/RiskType.1.0.0.md) | allOf | one |  |
 | Included by | [RockSampleAnalysisType.1.0.0](../reference-data/RockSampleAnalysisType.1.0.0.md) | allOf | one |  |
 | Included by | [RockSampleType.1.0.0](../reference-data/RockSampleType.1.0.0.md) | allOf | one |  |
+| Included by | [SEGY-HeaderMappingTemplate.1.0.0](../reference-data/SEGY-HeaderMappingTemplate.1.0.0.md) | allOf | one |  |
 | Included by | [SampleOrientationType.1.0.0](../reference-data/SampleOrientationType.1.0.0.md) | allOf | one |  |
 | Included by | [SatelliteGeometry.1.0.0](../reference-data/SatelliteGeometry.1.0.0.md) | allOf | one |  |
 | Included by | [SatelliteMission.1.0.0](../reference-data/SatelliteMission.1.0.0.md) | allOf | one |  |

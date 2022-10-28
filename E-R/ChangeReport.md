@@ -992,8 +992,7 @@ Changes to entity schemas:
     4. [`osdu:wks:reference-data--AdditiveType:1.0.1`](./reference-data/AdditiveType.1.0.1.md) has been patched to take
        the PPDM definition of the reference list as description. The list is governed by PPDM and is changed to OPEN
        governance. The previously used reference values were considered a mixture of types and roles. As a consequence,
-       a
-       new PPDM governed reference list AdditiveRole has been prepared. The upgrade instructions are provided
+       a new PPDM governed reference list AdditiveRole has been prepared. The upgrade instructions are provided
        in [this migration guide](../Guides/MigrationGuides/M15/AdditiveType.1.0.0.md).
     5. New [`osdu:wks:reference-data--AddditiveRole:1.0.0`](./reference-data/AdditiveRole.1.0.0.md) was added containing
        the role specific values. The list is OPEN governance by PPDM.
@@ -1004,6 +1003,9 @@ Changes to entity schemas:
     7. New [`osdu:wks:reference-data--LaheeClass:1.0.0`](./reference-data/LaheeClass.1.0.0.md):
        _A traditional, commonly accepted, scheme to categorize wells by the general degree of risk assumed by the
        operator at the time of drilling._ This list replaces DrillingReasonType.
+    8. [`osdu:wks:reference-data--TubularAssemblyStatusType:1.0.0`](./reference-data/TubularAssemblyStatusType.1.0.0.md)
+       contained by accident a copy of the `TubularAssemblyType` values. The TubularAssemblyStatusType values have been
+       reduced to the three values `Planned`, `Installed` and `Pulled`.
 2. **External data Sources**
     1. [`osdu:wks:master-data--ConnectedSourceDataJob:1.2.0`](./master-data/ConnectedSourceDataJob.1.2.0.md) has an
        additional property compared to the previous version 1.1.0. It allows to specify the schema authority so that
@@ -1020,3 +1022,10 @@ Changes to entity schemas:
            got `DrillingReasonTypeID` deprecated and superseded by the new `LaheeClassID`. `Remarks` were also added.
         2. [`osdu:wks:master-data--Wellbore:1.2.0`](./master-data/Wellbore.1.2.0.md) was created to
            include `AbstractWellboreDrillingReason:1.1.0`; this makes the LaheeClassID property available. 
+4. **Seismic Domain**
+   1. A new [`osdu:wks:reference-data--SEGY-HeaderMappingTemplate:1.0.0`](./reference-data/SEGY-HeaderMappingTemplate.1.0.0.md)
+      is added to enable definitions of frequently used header parameter settings for SEG-Y file parsing. The
+      template reuses the [AbstractVectorHeaderMapping](./abstract/AbstractVectorHeaderMapping.1.0.0.md), which is
+      included in [dataset--FileCollection.SEGY](./dataset/FileCollection.SEGY.1.0.0.md). The 
+      [worked example](../Examples/WorkedExamples/SeismicLoadingManifests/README.md) has been
+      extended to cover the usage of this reference value type.

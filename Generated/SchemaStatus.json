@@ -350,6 +350,7 @@
   "osdu:wks:reference-data--RiskType:1.0.0": "PUBLISHED",
   "osdu:wks:reference-data--RockSampleAnalysisType:1.0.0": "PUBLISHED",
   "osdu:wks:reference-data--RockSampleType:1.0.0": "PUBLISHED",
+  "osdu:wks:reference-data--SEGY-HeaderMappingTemplate:1.0.0": "PUBLISHED",
   "osdu:wks:reference-data--SampleOrientationType:1.0.0": "PUBLISHED",
   "osdu:wks:reference-data--SatelliteGeometry:1.0.0": "PUBLISHED",
   "osdu:wks:reference-data--SatelliteMission:1.0.0": "PUBLISHED",
