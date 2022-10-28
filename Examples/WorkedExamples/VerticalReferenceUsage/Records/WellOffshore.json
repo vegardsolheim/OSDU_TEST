@@ -7,7 +7,7 @@
       {
         "VerticalMeasurementID": "MSL EPSG:5714",
         "VerticalMeasurement": 0,
-        "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:MeanSeaLevel::",
+        "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:MeanSeaLevel:",
         "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:ELEV:",
         "VerticalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5714:"
       }
