@@ -1719,8 +1719,8 @@
         "Name": "Rig",
         "Description": "Definition of a drilling rig.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/Rig.1.0.0.json",
-        "SchemaKind": "osdu:wks:master-data--Rig:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/Rig.1.1.0.json",
+        "SchemaKind": "osdu:wks:master-data--Rig:1.1.0",
         "GroupType": "master-data",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -2022,8 +2022,8 @@
         "Name": "StorageFacility",
         "Description": "A generic storage facility for e.g., core and rock or fluid samples, seismic tapes, etc.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/StorageFacility.1.0.0.json",
-        "SchemaKind": "osdu:wks:master-data--StorageFacility:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/StorageFacility.1.1.0.json",
+        "SchemaKind": "osdu:wks:master-data--StorageFacility:1.1.0",
         "GroupType": "master-data",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -2089,8 +2089,8 @@
         "Name": "Well",
         "Description": "The origin of a set of wellbores.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/Well.1.1.0.json",
-        "SchemaKind": "osdu:wks:master-data--Well:1.1.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/Well.1.2.0.json",
+        "SchemaKind": "osdu:wks:master-data--Well:1.2.0",
         "GroupType": "master-data",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [

@@ -116,6 +116,34 @@
         "Source": "Workbook Published/WellBusinessIntention.1.0.0.xlsx; commit SHA f15fa6a4.",
         "CommitDate": "2022-04-27T12:05:47+02:00"
       }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellBusinessIntention:Reacquire",
+      "kind": "osdu:wks:reference-data--WellBusinessIntention:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Re-acquire",
+        "Code": "Reacquire",
+        "Description": "A well drilled to intersect another well for the purpose of extending the utility of a well whose surface borehole has been lost or damaged.",
+        "AttributionAuthority": "PPDM Members",
+        "Source": "Workbook Published/WellBusinessIntention.1.0.0.xlsx; commit SHA 6b64290e.",
+        "CommitDate": "2022-05-03T16:56:37+00:00"
+      }
     }
   ]
 }

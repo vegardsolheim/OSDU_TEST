@@ -339,3 +339,16 @@ to be alias name objects:
 [Back to TOC](#TOC)
 
 ---
+
+## WellBusinessIntention:1.0.0
+
+PPDM augmented the list with `Reacquire`:
+
+| `id`                                                         | Name       | Description                                                                                                                                                                                     |
+|--------------------------------------------------------------|------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| partition-id:reference-data--WellBusinessIntention:Reacquire | Re-acquire | A well drilled to intersect another well for the purpose of extending the utility of a well whose surface borehole has been lost or damaged.                                                    |-|
+
+
+[Back to TOC](#TOC)
+
+---
