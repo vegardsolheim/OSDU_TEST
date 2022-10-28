@@ -5,7 +5,7 @@ Please use the arrow keys on your keyboard or the scrollbar below the table to s
 
 There are some interdependencies between different reference value types, which require a specific manifest processing/loading sequence. This sequence is published in &rarr; [IngestionSequence](reference-data/IngestionSequence.json).
  
-**Youngest commit date for all manifests: 2022-10-26T10:27:17+00:00 UTC**
+**Youngest commit date for all manifests: 2022-10-27T07:01:38+00:00 UTC**
  
 |Reference Value Type (Schema Version)|Governance Model|Source Folder|Value Count|Commit SHA|Status|Workbook|Manifest<br>[Sequence No.]|Last Commit Date (UTC)|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -234,7 +234,7 @@ There are some interdependencies between different reference value types, which 
 |TestSubType:1.0.0|FIXED|Published|48|`951f2a10`|Committed|&rarr; [TestSubType.1.0.0.xlsx](../Published/TestSubType.1.0.0.xlsx)|&rarr; [TestSubType.1.0.0.json](reference-data/FIXED/TestSubType.1.0.0.json) [219]|<tt>2021&#8209;12&#8209;06T10:34:44</tt>|
 |TestType:1.0.0|FIXED|Published|19|`951f2a10`|Committed|&rarr; [TestType.1.0.0.xlsx](../Published/TestType.1.0.0.xlsx)|&rarr; [TestType.1.0.0.json](reference-data/FIXED/TestType.1.0.0.json) [220]|<tt>2021&#8209;12&#8209;06T10:34:44</tt>|
 |TrajectoryStationPropertyType:1.0.0|OPEN|Published|30|`d1d0e521`|Committed|&rarr; [TrajectoryStationPropertyType.1.0.0.xlsx](../Published/TrajectoryStationPropertyType.1.0.0.xlsx)|&rarr; [TrajectoryStationPropertyType.1.0.0.json](reference-data/OPEN/TrajectoryStationPropertyType.1.0.0.json) [221]|<tt>2021&#8209;07&#8209;21T16:35:57</tt>|
-|TubularAssemblyStatusType:1.0.0|LOCAL|Published|58|`c1d72417`|Committed|&rarr; [TubularAssemblyStatusType.1.0.0.xlsx](../Published/TubularAssemblyStatusType.1.0.0.xlsx)|&rarr; [TubularAssemblyStatusType.1.0.0.json](reference-data/LOCAL/TubularAssemblyStatusType.1.0.0.json) [222]|<tt>2021&#8209;03&#8209;16T10:23:02</tt>|
+|TubularAssemblyStatusType:1.0.0|LOCAL|Published|4|`bf9c1c61`|Committed|&rarr; [TubularAssemblyStatusType.1.0.0.xlsx](../Published/TubularAssemblyStatusType.1.0.0.xlsx)|&rarr; [TubularAssemblyStatusType.1.0.0.json](reference-data/LOCAL/TubularAssemblyStatusType.1.0.0.json) [222]|<tt>2022&#8209;10&#8209;27T07:13:01</tt>|
 |TubularAssemblyType:1.0.0|LOCAL|Published|58|`c1d72417`|Committed|&rarr; [TubularAssemblyType.1.0.0.xlsx](../Published/TubularAssemblyType.1.0.0.xlsx)|&rarr; [TubularAssemblyType.1.0.0.json](reference-data/LOCAL/TubularAssemblyType.1.0.0.json) [223]|<tt>2021&#8209;03&#8209;16T10:23:02</tt>|
 |TubularComponentConnectionType:1.0.0|LOCAL|Published|10|`c1d72417`|Committed|&rarr; [TubularComponentConnectionType.1.0.0.xlsx](../Published/TubularComponentConnectionType.1.0.0.xlsx)|&rarr; [TubularComponentConnectionType.1.0.0.json](reference-data/LOCAL/TubularComponentConnectionType.1.0.0.json) [224]|<tt>2021&#8209;03&#8209;16T10:23:02</tt>|
 |TubularComponentGrade:1.0.0|LOCAL|Published|127|`0ba94b9d`|Committed|&rarr; [TubularComponentGrade.1.0.0.xlsx](../Published/TubularComponentGrade.1.0.0.xlsx)|&rarr; [TubularComponentGrade.1.0.0.json](reference-data/LOCAL/TubularComponentGrade.1.0.0.json) [225]|<tt>2021&#8209;09&#8209;23T07:56:50</tt>|
