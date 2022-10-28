@@ -3,10 +3,10 @@
 
 [[_TOC_]]
 
-# AbstractFacilityState [Status: Pending]
+# AbstractFacilityState [Status: Accepted]
 The life cycle status of a facility at some point in time.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractFacilityState:1.1.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * Link to &rarr; [Proposal workbook AbstractFacilityState.1.1.0.xlsx](../../Proposals/abstract/AbstractFacilityState.1.1.0.xlsx) — (the link is only navigable in the Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractFacilityState.1.1.0.json](../../Authoring/abstract/AbstractFacilityState.1.1.0.json)
 * Link to &rarr; [Generated Schema AbstractFacilityState.1.1.0.json](../../Generated/abstract/AbstractFacilityState.1.1.0.json)

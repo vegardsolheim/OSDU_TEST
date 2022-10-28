@@ -1021,7 +1021,9 @@ Changes to entity schemas:
         1. [`osdu:wks:AbstractWellboreDrillingReason:1.1.0`](./abstract/AbstractWellboreDrillingReason.1.1.0.md)
            got `DrillingReasonTypeID` deprecated and superseded by the new `LaheeClassID`. `Remarks` were also added.
         2. [`osdu:wks:master-data--Wellbore:1.2.0`](./master-data/Wellbore.1.2.0.md) was created to
-           include `AbstractWellboreDrillingReason:1.1.0`; this makes the LaheeClassID property available. 
+           include `AbstractWellboreDrillingReason:1.1.0`; this makes the LaheeClassID property available. In the same
+           revision, `AbstractFacility:1.1.0` is included making the Remark string in `AbstractFacilityEvent:1.1.0`,
+           `AbstractFacilityOperator:1.1.0` and `AbstractFacilityState:1.1.0` available.
 4. **Seismic Domain**
    1. A new [`osdu:wks:reference-data--SEGY-HeaderMappingTemplate:1.0.0`](./reference-data/SEGY-HeaderMappingTemplate.1.0.0.md)
       is added to enable definitions of frequently used header parameter settings for SEG-Y file parsing. The
@@ -1029,3 +1031,14 @@ Changes to entity schemas:
       included in [dataset--FileCollection.SEGY](./dataset/FileCollection.SEGY.1.0.0.md). The 
       [worked example](../Examples/WorkedExamples/SeismicLoadingManifests/README.md) has been
       extended to cover the usage of this reference value type.
+5. **Facilities**<br>
+   AbstractFacility includes a number of Facility-specific schema fragments, which carry status, event and operator
+   history records. These fragments did not contain a free text `Remark` string capturing additional context. In M15 
+   `Remark` strings are added. This causes a number if incremental versions for the consuming entity types:
+   1. [`osdu:wks:AbstractFacilityEvent:1.1.0`](./abstract/AbstractFacilityEvent.1.1.0.md) with added `Remark` string.
+   2. [`osdu:wks:AbstractFacilityOperator:1.1.0`](./abstract/AbstractFacilityOperator.1.1.0.md) with added `Remark` string.  
+   3. [`osdu:wks:AbstractFacilityState:1.1.0`](./abstract/AbstractFacilityState.1.1.0.md) with added `Remark` string.
+   4. [`osdu:wks:AbstractFacility:1.1.0`](./abstract/AbstractFacility.1.1.0.md) including the 1.1.0 fragments from 1. to 3.
+   5. [`osdu:wks:master-data--Rig:1.1.0`](./master-data/Rig.1.1.0.md) including AbstractFacility:1.1.0.
+   6. [`osdu:wks:master-data--StorageFacility:1.1.0`](./master-data/StorageFacility.1.1.0.md) including AbstractFacility:1.1.0.  
+   7. [`osdu:wks:master-data--Well:1.2.0`](./master-data/Well.1.2.0.md) including AbstractFacility:1.1.0.

@@ -3,10 +3,10 @@
 
 [[_TOC_]]
 
-# AbstractFacilityEvent [Status: Pending]
+# AbstractFacilityEvent [Status: Accepted]
 A significant occurrence in the life of a facility, which often changes its state, or the state of one of its components. It can describe a point-in-time (event) or a time interval of a specific type (FacilityEventType).
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractFacilityEvent:1.1.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * Link to &rarr; [Proposal workbook AbstractFacilityEvent.1.1.0.xlsx](../../Proposals/abstract/AbstractFacilityEvent.1.1.0.xlsx) — (the link is only navigable in the Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractFacilityEvent.1.1.0.json](../../Authoring/abstract/AbstractFacilityEvent.1.1.0.json)
 * Link to &rarr; [Generated Schema AbstractFacilityEvent.1.1.0.json](../../Generated/abstract/AbstractFacilityEvent.1.1.0.json)

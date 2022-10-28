@@ -17,6 +17,15 @@ is presented in the individual migration pages:
 2. [SeismicEnergySourceType:1.0.1 Migration](SeismicEnergySourceType.1.0.0.md)
 3. [VerticalMeasurementPath:1.0.1 Migration](VerticalMeasurementPath.1.0.0.md)
 
+## Changes to Facility
+
+1. [Wellbore:1.2.0 migration](Wellbore.1.1.1.md), with 
+   1. new LaheeClassID and [DrillingReasonType](DrillingReasonType.1.0.0.md) deprecations;
+   2. inclusion of AbstractFacility:1.1.0
+2. [Well:1.2.0 using AbstractFacility:1.1.0](Well.1.1.0.md) (no action required)
+3. [Rig:1.1.0 using AbstractFacility:1.1.0](Rig.1.0.0.md) (no action required)
+4. [StorageFacility:1.1.0 using AbstractFacility:1.1.0](StorageFacility.1.0.0.md) (no action required)
+
 [Back to TOC](#TOC)
 
 ---

@@ -3,10 +3,10 @@
 
 [[_TOC_]]
 
-# AbstractFacilityOperator [Status: Pending]
+# AbstractFacilityOperator [Status: Accepted]
 The organisation that was responsible for a facility at some point in time.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractFacilityOperator:1.1.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * Link to &rarr; [Proposal workbook AbstractFacilityOperator.1.1.0.xlsx](../../Proposals/abstract/AbstractFacilityOperator.1.1.0.xlsx) — (the link is only navigable in the Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractFacilityOperator.1.1.0.json](../../Authoring/abstract/AbstractFacilityOperator.1.1.0.json)
 * Link to &rarr; [Generated Schema AbstractFacilityOperator.1.1.0.json](../../Generated/abstract/AbstractFacilityOperator.1.1.0.json)
