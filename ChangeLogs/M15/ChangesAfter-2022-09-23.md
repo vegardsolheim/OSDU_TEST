@@ -236,3 +236,11 @@
 |Outpost|2022-10-18|-|
 
 [Back to TOC](#TOC)
+
+## `osdu:wks:reference-data--WellBusinessIntention:1.0.0`
+
+|Record `id` | Date | Change Note |
+|---|---|---|
+|Reacquire|2022-10-18|New value|
+
+[Back to TOC](#TOC)

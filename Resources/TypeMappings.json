@@ -221,7 +221,7 @@
   },
   "R_WELL_STATUS": {
     "AliasName": "PPDM Table Name",
-    "OSDU": "WellboreTrajectoryType"
+    "OSDU": "WellBusinessIntention"
   },
   "Reference North": {
     "AliasName": "PPDM List Name",

@@ -98,7 +98,7 @@
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Well_Datum_Type"
   ],
   "WellBusinessIntention.1.0.0": [
-    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Business Intention"
+    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname="
   ],
   "WellBusinessIntentionOutcome.1.0.0": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Outcome"
