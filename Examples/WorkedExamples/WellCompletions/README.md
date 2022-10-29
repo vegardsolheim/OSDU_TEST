@@ -54,7 +54,7 @@ as shown in [Figure 1](#LifeCycleFigure).
     "VerticalMeasurement": {
       "VerticalMeasurement": 954.1,
       "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:DrillFloor:",
-      "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:ELEV:",
+      "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:TrueVerticalHeight:",
       "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
       "VerticalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5714:"
     },
@@ -147,7 +147,7 @@ multiple MasterData[] record members.
       "VerticalMeasurement": {
         "VerticalMeasurement": 954.1,
         "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:DrillFloor:",
-        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:ELEV:",
+        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:TrueVerticalHeight:",
         "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
         "VerticalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5714:"
       },
@@ -233,7 +233,7 @@ multiple MasterData[] record members.
       "VerticalMeasurement": {
         "VerticalMeasurement": 954.1,
         "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:DrillFloor:",
-        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:ELEV:",
+        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:TrueVerticalHeight:",
         "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
         "VerticalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5714:"
       },
@@ -319,7 +319,7 @@ multiple MasterData[] record members.
       "VerticalMeasurement": {
         "VerticalMeasurement": 954.1,
         "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:DrillFloor:",
-        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:ELEV:",
+        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:TrueVerticalHeight:",
         "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
         "VerticalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5714:"
       },
@@ -405,7 +405,7 @@ multiple MasterData[] record members.
       "VerticalMeasurement": {
         "VerticalMeasurement": 954.1,
         "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:DrillFloor:",
-        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:ELEV:",
+        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:TrueVerticalHeight:",
         "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
         "VerticalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5714:"
       },
@@ -497,7 +497,7 @@ as shown in [Figure 1](#LifeCycleFigure).
     "VerticalMeasurement": {
       "VerticalMeasurement": 954.1,
       "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:DrillFloor:",
-      "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:ELEV:",
+      "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:TrueVerticalHeight:",
       "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
       "VerticalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5714:"
     },
@@ -583,7 +583,7 @@ After executing the PerforationJon (1.3), four more PerforationInterval record i
       "VerticalMeasurement": {
         "VerticalMeasurement": 954.1,
         "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:DrillFloor:",
-        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:ELEV:",
+        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:TrueVerticalHeight:",
         "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
         "VerticalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5714:"
       },
@@ -669,7 +669,7 @@ After executing the PerforationJon (1.3), four more PerforationInterval record i
       "VerticalMeasurement": {
         "VerticalMeasurement": 954.1,
         "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:DrillFloor:",
-        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:ELEV:",
+        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:TrueVerticalHeight:",
         "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
         "VerticalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5714:"
       },
@@ -755,7 +755,7 @@ After executing the PerforationJon (1.3), four more PerforationInterval record i
       "VerticalMeasurement": {
         "VerticalMeasurement": 954.1,
         "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:DrillFloor:",
-        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:ELEV:",
+        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:TrueVerticalHeight:",
         "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
         "VerticalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5714:"
       },
@@ -841,7 +841,7 @@ After executing the PerforationJon (1.3), four more PerforationInterval record i
       "VerticalMeasurement": {
         "VerticalMeasurement": 954.1,
         "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:DrillFloor:",
-        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:ELEV:",
+        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:TrueVerticalHeight:",
         "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
         "VerticalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5714:"
       },
@@ -994,7 +994,7 @@ Wellbore Openings in examples:
         "EffectiveDateTime": "2022-06-08T10:00:00.00Z",
         "VerticalMeasurement": 954.1,
         "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:DrillFloor:",
-        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:ELEV:",
+        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:TrueVerticalHeight:",
         "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
         "VerticalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5714:"
       },
@@ -1058,7 +1058,7 @@ Wellbore Openings in examples:
         "EffectiveDateTime": "2022-06-08T10:00:00.00Z",
         "VerticalMeasurement": 954.1,
         "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:DrillFloor:",
-        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:ELEV:",
+        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:TrueVerticalHeight:",
         "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
         "VerticalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5714:"
       },
@@ -1122,7 +1122,7 @@ Wellbore Openings in examples:
         "EffectiveDateTime": "2022-06-08T10:00:00.00Z",
         "VerticalMeasurement": 954.1,
         "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:DrillFloor:",
-        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:ELEV:",
+        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:TrueVerticalHeight:",
         "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
         "VerticalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5714:"
       },
@@ -1186,7 +1186,7 @@ Wellbore Openings in examples:
         "EffectiveDateTime": "2022-06-08T10:00:00.00Z",
         "VerticalMeasurement": 954.1,
         "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:DrillFloor:",
-        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:ELEV:",
+        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:TrueVerticalHeight:",
         "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
         "VerticalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5714:"
       },
@@ -1250,7 +1250,7 @@ Wellbore Openings in examples:
         "EffectiveDateTime": "2022-06-08T10:00:00.00Z",
         "VerticalMeasurement": 954.1,
         "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:DrillFloor:",
-        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:ELEV:",
+        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:TrueVerticalHeight:",
         "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
         "VerticalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5714:"
       },
@@ -1314,7 +1314,7 @@ Wellbore Openings in examples:
         "EffectiveDateTime": "2022-06-08T10:00:00.00Z",
         "VerticalMeasurement": 954.1,
         "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:DrillFloor:",
-        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:ELEV:",
+        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:TrueVerticalHeight:",
         "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
         "VerticalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5714:"
       },
@@ -1378,7 +1378,7 @@ Wellbore Openings in examples:
         "EffectiveDateTime": "2022-06-08T10:00:00.00Z",
         "VerticalMeasurement": 954.1,
         "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:DrillFloor:",
-        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:ELEV:",
+        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:TrueVerticalHeight:",
         "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
         "VerticalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5714:"
       },
@@ -1442,7 +1442,7 @@ Wellbore Openings in examples:
         "EffectiveDateTime": "2022-06-08T10:00:00.00Z",
         "VerticalMeasurement": 954.1,
         "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:DrillFloor:",
-        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:ELEV:",
+        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:TrueVerticalHeight:",
         "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
         "VerticalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5714:"
       },

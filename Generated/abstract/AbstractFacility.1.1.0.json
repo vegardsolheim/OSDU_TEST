@@ -84,6 +84,11 @@
       "type": "string",
       "description": "Name of the Facility."
     },
+    "FacilityDescription": {
+      "type": "string",
+      "title": "Facility Description",
+      "description": "A descriptive text or remark about the Facility."
+    },
     "FacilityNameAliases": {
       "type": "array",
       "description": "DEPRECATED: please use data.NameAliases. Alternative names, including historical, by which this facility is/has been known.",

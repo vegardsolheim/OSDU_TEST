@@ -126,7 +126,7 @@ In a Proposal Excel workbook, select `master-data/Facility` in the Group Type pu
         "VerticalMeasurementID": "Rotary Table",
         "VerticalMeasurement": 42.51,
         "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:RotaryTable:",
-        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:ELEV:",
+        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:TrueVerticalHeight:",
         "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
         "VerticalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5714:"
       }
@@ -587,7 +587,7 @@ In a Proposal Excel workbook, select `master-data` in the Group Type pull down m
         "VerticalMeasurementID": "Rotary Table",
         "VerticalMeasurement": 42.51,
         "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:RotaryTable:",
-        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:ELEV:",
+        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:TrueVerticalHeight:",
         "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
         "VerticalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5714:"
       }
@@ -623,7 +623,7 @@ In a Proposal Excel workbook, select `work-product-component` in the Group Type 
     "VerticalMeasurement": {
       "VerticalMeasurement": 80.0,
       "VerticalMeasurementTypeID": "partition_id:reference-data--VerticalMeasurementType:GroundLevel:",
-      "VerticalMeasurementPathID": "partition_id:reference-data--VerticalMeasurementPath:ELEV:",
+      "VerticalMeasurementPathID": "partition_id:reference-data--VerticalMeasurementPath:TrueVerticalHeight:",
       "VerticalMeasurementUnitOfMeasureID": "partition_id:reference-data--UnitOfMeasure:ft:",
       "VerticalReferenceID": "GL-Original",
       "VerticalReferenceEntityID": "partition-id:master-data--Wellbore:AB1234-1:"
