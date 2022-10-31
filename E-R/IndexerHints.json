@@ -31,6 +31,13 @@
     "FacilityEvents[]": "nested",
     "FacilitySpecifications[]": "flattened"
   },
+  "osdu:wks:AbstractFacility:1.1.0": {
+    "FacilityOperators[]": "nested",
+    "FacilityNameAliases[]": "object",
+    "FacilityStates[]": "nested",
+    "FacilityEvents[]": "nested",
+    "FacilitySpecifications[]": "flattened"
+  },
   "osdu:wks:AbstractFeatureCollection:1.0.0": {
     "features[]": "object",
     "features[].geometry.geometries[]": "object"
@@ -897,6 +904,9 @@
   "osdu:wks:reference-data--KDirectionType:1.0.0": {
     "data.NameAlias[]": "nested"
   },
+  "osdu:wks:reference-data--LaheeClass:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
   "osdu:wks:reference-data--LegalStatus:1.0.0": {
     "data.NameAlias[]": "nested"
   },
@@ -1356,6 +1366,15 @@
     "data.FacilityEvents[]": "nested",
     "data.FacilitySpecifications[]": "flattened"
   },
+  "osdu:wks:master-data--Rig:1.1.0": {
+    "data.NameAliases[]": "nested",
+    "data.GeoContexts[]": "nested",
+    "data.FacilityOperators[]": "nested",
+    "data.FacilityNameAliases[]": "object",
+    "data.FacilityStates[]": "nested",
+    "data.FacilityEvents[]": "nested",
+    "data.FacilitySpecifications[]": "flattened"
+  },
   "osdu:wks:reference-data--RigType:1.0.0": {
     "data.NameAlias[]": "nested"
   },
@@ -1468,6 +1487,10 @@
   "osdu:wks:master-data--RockVolumeFeature:1.0.0": {
     "data.NameAliases[]": "nested",
     "data.GeoContexts[]": "nested"
+  },
+  "osdu:wks:reference-data--SEGY-HeaderMappingTemplate:1.0.0": {
+    "data.NameAlias[]": "nested",
+    "data.VectorHeaderMapping[]": "object"
   },
   "osdu:wks:reference-data--SampleOrientationType:1.0.0": {
     "data.NameAlias[]": "nested"
@@ -1827,6 +1850,15 @@
     "data.FacilityEvents[]": "nested",
     "data.FacilitySpecifications[]": "flattened"
   },
+  "osdu:wks:master-data--StorageFacility:1.1.0": {
+    "data.NameAliases[]": "nested",
+    "data.GeoContexts[]": "nested",
+    "data.FacilityOperators[]": "nested",
+    "data.FacilityNameAliases[]": "object",
+    "data.FacilityStates[]": "nested",
+    "data.FacilityEvents[]": "nested",
+    "data.FacilitySpecifications[]": "flattened"
+  },
   "osdu:wks:work-product-component--StratigraphicColumn:1.0.0": {
     "data.Artefacts[]": "flattened",
     "data.TechnicalAssurances[]": "nested",
@@ -2132,6 +2164,17 @@
     "data.VerticalMeasurements[]": "nested",
     "data.HistoricalInterests[]": "object"
   },
+  "osdu:wks:master-data--Well:1.2.0": {
+    "data.NameAliases[]": "nested",
+    "data.GeoContexts[]": "nested",
+    "data.FacilityOperators[]": "nested",
+    "data.FacilityNameAliases[]": "object",
+    "data.FacilityStates[]": "nested",
+    "data.FacilityEvents[]": "nested",
+    "data.FacilitySpecifications[]": "flattened",
+    "data.VerticalMeasurements[]": "nested",
+    "data.HistoricalInterests[]": "object"
+  },
   "osdu:wks:master-data--WellActivity:1.0.0": {
     "data.NameAliases[]": "nested",
     "data.GeoContexts[]": "nested",
@@ -2269,6 +2312,18 @@
     "data.HistoricalInterests[]": "object"
   },
   "osdu:wks:master-data--Wellbore:1.1.1": {
+    "data.NameAliases[]": "nested",
+    "data.GeoContexts[]": "nested",
+    "data.FacilityOperators[]": "nested",
+    "data.FacilityNameAliases[]": "object",
+    "data.FacilityStates[]": "nested",
+    "data.FacilityEvents[]": "nested",
+    "data.FacilitySpecifications[]": "flattened",
+    "data.VerticalMeasurements[]": "nested",
+    "data.DrillingReasons[]": "object",
+    "data.HistoricalInterests[]": "object"
+  },
+  "osdu:wks:master-data--Wellbore:1.2.0": {
     "data.NameAliases[]": "nested",
     "data.GeoContexts[]": "nested",
     "data.FacilityOperators[]": "nested",

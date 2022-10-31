@@ -61,6 +61,9 @@
   "osdu:wks:reference-data--QualityDataRuleSet:2.0.0": [
     "osdu:wks:reference-data--QualityDataRuleSet:1.0.0"
   ],
+  "osdu:wks:master-data--Rig:1.1.0": [
+    "osdu:wks:master-data--Rig:1.0.0"
+  ],
   "osdu:wks:work-product-component--RockSampleAnalysis:1.1.0": [
     "osdu:wks:work-product-component--RockSampleAnalysis:1.0.0"
   ],
@@ -114,6 +117,9 @@
   "osdu:wks:reference-data--SeismicWaveType:1.0.1": [
     "osdu:wks:reference-data--SeismicWaveType:1.0.0"
   ],
+  "osdu:wks:master-data--StorageFacility:1.1.0": [
+    "osdu:wks:master-data--StorageFacility:1.0.0"
+  ],
   "osdu:wks:work-product-component--StratigraphicColumnRankInterpretation:1.1.0": [
     "osdu:wks:work-product-component--StratigraphicColumnRankInterpretation:1.0.0"
   ],
@@ -139,6 +145,10 @@
   "osdu:wks:master-data--Well:1.1.0": [
     "osdu:wks:master-data--Well:1.0.0"
   ],
+  "osdu:wks:master-data--Well:1.2.0": [
+    "osdu:wks:master-data--Well:1.0.0",
+    "osdu:wks:master-data--Well:1.1.0"
+  ],
   "osdu:wks:work-product-component--WellLog:1.1.0": [
     "osdu:wks:work-product-component--WellLog:1.0.0"
   ],
@@ -152,6 +162,11 @@
   "osdu:wks:master-data--Wellbore:1.1.1": [
     "osdu:wks:master-data--Wellbore:1.0.0",
     "osdu:wks:master-data--Wellbore:1.1.0"
+  ],
+  "osdu:wks:master-data--Wellbore:1.2.0": [
+    "osdu:wks:master-data--Wellbore:1.0.0",
+    "osdu:wks:master-data--Wellbore:1.1.0",
+    "osdu:wks:master-data--Wellbore:1.1.1"
   ],
   "osdu:wks:work-product-component--WellboreMarkerSet:1.1.0": [
     "osdu:wks:work-product-component--WellboreMarkerSet:1.0.0"
