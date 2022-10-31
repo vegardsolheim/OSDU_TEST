@@ -8458,7 +8458,7 @@
       },
       "data": {
         "Name": "ReferenceValueUpgradeLookUp",
-        "Description": "ReferenceValueUpgradeLookUp provides a list of reference-data usages, associated to a look-up table from deprecated to superseded reference value.",
+        "Description": "ReferenceValueUpgradeLookUp provides a list of reference-data usages, associated to a look-up table from deprecated to superseded reference values.",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/ReferenceValueUpgradeLookUp.1.0.0.json",
         "SchemaKind": "osdu:wks:reference-data--ReferenceValueUpgradeLookUp:1.0.0",
@@ -9346,7 +9346,7 @@
       },
       "data": {
         "Name": "SchemaUpgradeSpecification",
-        "Description": "A reference list containing schema upgrade specifications feeding the OSDU schema upgrade tool.",
+        "Description": "A reference list containing schema upgrade specifications feeding the OSDU schema upgrade service.",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/SchemaUpgradeSpecification.1.0.0.json",
         "SchemaKind": "osdu:wks:reference-data--SchemaUpgradeSpecification:1.0.0",
