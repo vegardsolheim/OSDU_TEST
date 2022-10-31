@@ -5,7 +5,7 @@ Please use the arrow keys on your keyboard or the scrollbar below the table to s
 
 There are some interdependencies between different reference value types, which require a specific manifest processing/loading sequence. This sequence is published in &rarr; [IngestionSequence](reference-data/IngestionSequence.json).
  
-**Youngest commit date for all manifests: 2022-10-29T09:09:22+00:00 UTC**
+**Youngest commit date for all manifests: 2022-10-31T07:47:15+00:00 UTC**
  
 |Reference Value Type (Schema Version)|Governance Model|Source Folder|Value Count|Commit SHA|Status|Workbook|Manifest<br>[Sequence No.]|Last Commit Date (UTC)|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -173,7 +173,7 @@ There are some interdependencies between different reference value types, which 
 |QualityDataRule:1.0.0|LOCAL|Published|24|`c1d72417`|Committed|&rarr; [QualityDataRule.1.0.0.xlsx](../Published/QualityDataRule.1.0.0.xlsx)|&rarr; [QualityDataRule.1.0.0.json](reference-data/LOCAL/QualityDataRule.1.0.0.json)|<tt>2021&#8209;03&#8209;16T10:23:02</tt>|
 |QuantitativeAccuracyBand:1.0.0|OPEN|Published|22|`ff55882e`|Committed|&rarr; [QuantitativeAccuracyBand.1.0.0.xlsx](../Published/QuantitativeAccuracyBand.1.0.0.xlsx)<br>&nbsp;&nbsp;&nbsp;&nbsp;&rarr; [PPDM Association URL<br>_(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Quantitative%20Accuracy%20Band)|&rarr; [QuantitativeAccuracyBand.1.0.0.json](reference-data/OPEN/QuantitativeAccuracyBand.1.0.0.json) [161]|<tt>2022&#8209;03&#8209;13T17:10:57</tt>|
 |ReasonTripType:1.0.0|OPEN|Published|20|`951f2a10`|Committed|&rarr; [ReasonTripType.1.0.0.xlsx](../Published/ReasonTripType.1.0.0.xlsx)|&rarr; [ReasonTripType.1.0.0.json](reference-data/OPEN/ReasonTripType.1.0.0.json) [162]|<tt>2021&#8209;12&#8209;06T10:34:44</tt>|
-|ReferenceValueUpgradeLookUp:1.0.0|LOCAL|Authoring|9|`09b61b0f`|Committed|&rarr; [ReferenceValueUpgradeLookUp.1.0.0.xlsx](../Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx)|&rarr; [ReferenceValueUpgradeLookUp.1.0.0.json](reference-data/LOCAL/ReferenceValueUpgradeLookUp.1.0.0.json) [262]|<tt>2022&#8209;10&#8209;23T13:33:59</tt>|
+|ReferenceValueUpgradeLookUp:1.0.0|LOCAL|Authoring|11|`d95ec0da`|Committed|&rarr; [ReferenceValueUpgradeLookUp.1.0.0.xlsx](../Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx)|&rarr; [ReferenceValueUpgradeLookUp.1.0.0.json](reference-data/LOCAL/ReferenceValueUpgradeLookUp.1.0.0.json) [262]|<tt>2022&#8209;10&#8209;31T07:47:15</tt>|
 |RepresentationRole:1.0.0|OPEN|Published|12|`285303df`|Committed|&rarr; [RepresentationRole.1.0.0.xlsx](../Published/RepresentationRole.1.0.0.xlsx)|&rarr; [RepresentationRole.1.0.0.json](reference-data/OPEN/RepresentationRole.1.0.0.json) [163]|<tt>2022&#8209;01&#8209;06T08:31:36</tt>|
 |RepresentationType:1.0.0|OPEN|Published|11|`ced93ae7`|Committed|&rarr; [RepresentationType.1.0.0.xlsx](../Published/RepresentationType.1.0.0.xlsx)|&rarr; [RepresentationType.1.0.0.json](reference-data/OPEN/RepresentationType.1.0.0.json) [164]|<tt>2022&#8209;01&#8209;14T07:02:38</tt>|
 |ResourceCurationStatus:1.0.0|FIXED|Published|3|`38615b34`|Committed|&rarr; [ResourceCurationStatus.1.0.0.xlsx](../Published/ResourceCurationStatus.1.0.0.xlsx)|&rarr; [ResourceCurationStatus.1.0.0.json](reference-data/FIXED/ResourceCurationStatus.1.0.0.json) [165]|<tt>2021&#8209;02&#8209;25T14:18:48</tt>|

@@ -25,6 +25,9 @@
         "Description": "Reference value upgrade look-up table and usage references for VerticalMeasurementPath.",
         "Code": "VerticalMeasurementPath",
         "LookUp": {
+          "{{NAMESPACE}}:reference-data--VerticalMeasurementPath:ELEV:": {
+            "SupersededBy": "{{NAMESPACE}}:reference-data--VerticalMeasurementPath:TrueVerticalHeight:"
+          },
           "{{NAMESPACE}}:reference-data--VerticalMeasurementPath:MD:": {
             "SupersededBy": "{{NAMESPACE}}:reference-data--VerticalMeasurementPath:MeasuredDepth:"
           },
@@ -87,6 +90,12 @@
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
             }
           ],
+          "osdu:wks:master-data--Well:1.2.0": [
+            {
+              "Path": "data.VerticalMeasurements[].VerticalMeasurementPathID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+            }
+          ],
           "osdu:wks:master-data--WellPlanningWellbore:1.0.0": [
             {
               "Path": "data.VerticalMeasurement.VerticalMeasurementPathID",
@@ -106,6 +115,12 @@
             }
           ],
           "osdu:wks:master-data--Wellbore:1.1.1": [
+            {
+              "Path": "data.VerticalMeasurements[].VerticalMeasurementPathID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+            }
+          ],
+          "osdu:wks:master-data--Wellbore:1.2.0": [
             {
               "Path": "data.VerticalMeasurements[].VerticalMeasurementPathID",
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
@@ -210,8 +225,8 @@
             }
           ]
         },
-        "Source": "Workbook Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA 1c5eb8a5.",
-        "CommitDate": "2022-10-23T14:16:16+02:00"
+        "Source": "Workbook Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA d95ec0da.",
+        "CommitDate": "2022-10-31T08:47:15+01:00"
       }
     },
     {
@@ -420,11 +435,11 @@
           },
           "{{NAMESPACE}}:reference-data--AdditiveType:Anti%20Settling:": {
             "MigrateToKind": "osdu:wks:reference-data--AdditiveRole:",
-            "SupersededBy": "{{NAMESPACE}}:reference-data--AdditiveRole:Anti-Settling:"
+            "SupersededBy": "{{NAMESPACE}}:reference-data--AdditiveRole:AntiSettling:"
           },
           "{{NAMESPACE}}:reference-data--AdditiveType:Anti%20Static:": {
             "MigrateToKind": "osdu:wks:reference-data--AdditiveRole:",
-            "SupersededBy": "{{NAMESPACE}}:reference-data--AdditiveRole:AntiStatic:"
+            "SupersededBy": "{{NAMESPACE}}:reference-data--AdditiveRole:Antistatic:"
           },
           "{{NAMESPACE}}:reference-data--AdditiveType:Antifoam:": {
             "MigrateToKind": "osdu:wks:reference-data--AdditiveRole:",
@@ -464,7 +479,7 @@
           },
           "{{NAMESPACE}}:reference-data--AdditiveType:Expansion:": {
             "MigrateToKind": "osdu:wks:reference-data--AdditiveRole:",
-            "SupersededBy": "{{NAMESPACE}}:reference-data--AdditiveRole:ExpansiveAdditive:"
+            "SupersededBy": "{{NAMESPACE}}:reference-data--AdditiveRole:Expansion:"
           },
           "{{NAMESPACE}}:reference-data--AdditiveType:Extender:": {
             "MigrateToKind": "osdu:wks:reference-data--AdditiveRole:",
@@ -512,7 +527,7 @@
           },
           "{{NAMESPACE}}:reference-data--AdditiveType:Light%20Weight:": {
             "MigrateToKind": "osdu:wks:reference-data--AdditiveRole:",
-            "SupersededBy": "{{NAMESPACE}}:reference-data--AdditiveRole:LightWeight:"
+            "SupersededBy": "{{NAMESPACE}}:reference-data--AdditiveRole:Lightweight:"
           },
           "{{NAMESPACE}}:reference-data--AdditiveType:Liquid%20Extender:": {
             "MigrateToKind": "osdu:wks:reference-data--AdditiveRole:",
@@ -525,9 +540,6 @@
           "{{NAMESPACE}}:reference-data--AdditiveType:Mixing%20Fluid:": {
             "MigrateToKind": "osdu:wks:reference-data--AdditiveRole:",
             "SupersededBy": "{{NAMESPACE}}:reference-data--AdditiveRole:MixingFluid:"
-          },
-          "{{NAMESPACE}}:reference-data--AdditiveType:Mutual%20Solvent:": {
-            "SupersededBy": "{{NAMESPACE}}:reference-data--AdditiveType:MutualSolvent:"
           },
           "{{NAMESPACE}}:reference-data--AdditiveType:Preflush:": {
             "MigrateToKind": "osdu:wks:reference-data--AdditiveRole:",
@@ -552,10 +564,6 @@
           "{{NAMESPACE}}:reference-data--AdditiveType:Stabilizer:": {
             "MigrateToKind": "osdu:wks:reference-data--AdditiveRole:",
             "SupersededBy": "{{NAMESPACE}}:reference-data--AdditiveRole:Stabilizer:"
-          },
-          "{{NAMESPACE}}:reference-data--AdditiveType:Strength:": {
-            "MigrateToKind": "osdu:wks:reference-data--AdditiveRole:",
-            "SupersededBy": "{{NAMESPACE}}:reference-data--AdditiveRole:Strength:"
           },
           "{{NAMESPACE}}:reference-data--AdditiveType:Surfactant:": {
             "MigrateToKind": "osdu:wks:reference-data--AdditiveRole:",
@@ -596,8 +604,8 @@
             }
           ]
         },
-        "Source": "Workbook Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA 1c5eb8a5.",
-        "CommitDate": "2022-10-23T14:16:16+02:00"
+        "Source": "Workbook Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA d95ec0da.",
+        "CommitDate": "2022-10-31T08:47:15+01:00"
       }
     },
     {
@@ -825,6 +833,12 @@
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
             }
           ],
+          "osdu:wks:master-data--Well:1.2.0": [
+            {
+              "Path": "data.VerticalMeasurements[].VerticalMeasurementTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+            }
+          ],
           "osdu:wks:master-data--WellPlanningWellbore:1.0.0": [
             {
               "Path": "data.VerticalMeasurement.VerticalMeasurementTypeID",
@@ -844,6 +858,12 @@
             }
           ],
           "osdu:wks:master-data--Wellbore:1.1.1": [
+            {
+              "Path": "data.VerticalMeasurements[].VerticalMeasurementTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+            }
+          ],
+          "osdu:wks:master-data--Wellbore:1.2.0": [
             {
               "Path": "data.VerticalMeasurements[].VerticalMeasurementTypeID",
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
@@ -1020,8 +1040,96 @@
             }
           ]
         },
-        "Source": "Workbook Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA 1c5eb8a5.",
-        "CommitDate": "2022-10-23T14:16:16+02:00"
+        "Source": "Workbook Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA d95ec0da.",
+        "CommitDate": "2022-10-31T08:47:15+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ReferenceValueUpgradeLookUp:DrillingReasonType",
+      "kind": "osdu:wks:reference-data--ReferenceValueUpgradeLookUp:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "DrillingReasonType",
+        "Description": "Reference value upgrade look-up table and usage references for DrillingReasonType.",
+        "Code": "DrillingReasonType",
+        "IsComplexUpgrade": true,
+        "LookUp": {
+          "{{NAMESPACE}}:reference-data--DrillingReasonType:DeeperPoolTest:": {
+            "MigrateToKind": "osdu:wks:reference-data--LaheeClass:",
+            "SupersededBy": "{{NAMESPACE}}:reference-data--LaheeClass:DeeperPoolTest:"
+          },
+          "{{NAMESPACE}}:reference-data--DrillingReasonType:Development:": {
+            "MigrateToKind": "osdu:wks:reference-data--LaheeClass:",
+            "SupersededBy": "{{NAMESPACE}}:reference-data--LaheeClass:Development:"
+          },
+          "{{NAMESPACE}}:reference-data--DrillingReasonType:Extension:": {
+            "MigrateToKind": "osdu:wks:reference-data--LaheeClass:",
+            "SupersededBy": "{{NAMESPACE}}:reference-data--LaheeClass:Extension:"
+          },
+          "{{NAMESPACE}}:reference-data--DrillingReasonType:NewFieldWildcat:": {
+            "MigrateToKind": "osdu:wks:reference-data--LaheeClass:",
+            "SupersededBy": "{{NAMESPACE}}:reference-data--LaheeClass:NewFieldWildcat:"
+          },
+          "{{NAMESPACE}}:reference-data--DrillingReasonType:NewPoolWildcat:": {
+            "MigrateToKind": "osdu:wks:reference-data--LaheeClass:",
+            "SupersededBy": "{{NAMESPACE}}:reference-data--LaheeClass:NewFieldWildcat:"
+          },
+          "{{NAMESPACE}}:reference-data--DrillingReasonType:Service:": {
+            "MigrateToKind": "osdu:wks:reference-data--LaheeClass:",
+            "SupersededBy": "{{NAMESPACE}}:reference-data--LaheeClass:Service:"
+          },
+          "{{NAMESPACE}}:reference-data--DrillingReasonType:ShallowerPoolTest:": {
+            "MigrateToKind": "osdu:wks:reference-data--LaheeClass:",
+            "SupersededBy": "{{NAMESPACE}}:reference-data--LaheeClass:ShallowerPoolTest:"
+          },
+          "{{NAMESPACE}}:reference-data--DrillingReasonType:StratigraphicTest:": {
+            "MigrateToKind": "osdu:wks:reference-data--LaheeClass:",
+            "SupersededBy": "{{NAMESPACE}}:reference-data--LaheeClass:StratigraphicTest:"
+          }
+        },
+        "UsingKinds": {
+          "osdu:wks:master-data--Wellbore:1.0.0": [
+            {
+              "Path": "data.DrillingReasons[].DrillingReasonTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+            }
+          ],
+          "osdu:wks:master-data--Wellbore:1.1.0": [
+            {
+              "Path": "data.DrillingReasons[].DrillingReasonTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+            }
+          ],
+          "osdu:wks:master-data--Wellbore:1.1.1": [
+            {
+              "Path": "data.DrillingReasons[].DrillingReasonTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+            }
+          ],
+          "osdu:wks:master-data--Wellbore:1.2.0": [
+            {
+              "Path": "data.DrillingReasons[].DrillingReasonTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+            }
+          ]
+        },
+        "Source": "Workbook Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA d95ec0da.",
+        "CommitDate": "2022-10-31T08:47:15+01:00"
       }
     },
     {
@@ -1184,6 +1292,41 @@
         },
         "Source": "Workbook Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA 09b61b0f.",
         "CommitDate": "2022-10-23T15:33:59+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ReferenceValueUpgradeLookUp:LaheeClass",
+      "kind": "osdu:wks:reference-data--ReferenceValueUpgradeLookUp:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "LaheeClass",
+        "Description": "Reference value upgrade look-up table and usage references for LaheeClass.",
+        "Code": "LaheeClass",
+        "UsingKinds": {
+          "osdu:wks:master-data--Wellbore:1.2.0": [
+            {
+              "Path": "data.DrillingReasons[].LaheeClassID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+            }
+          ]
+        },
+        "Source": "Workbook Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA d95ec0da.",
+        "CommitDate": "2022-10-31T08:47:15+01:00"
       }
     }
   ]
