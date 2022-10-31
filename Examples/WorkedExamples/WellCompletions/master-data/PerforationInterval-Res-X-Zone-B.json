@@ -129,7 +129,7 @@
         "VerticalMeasurement": {
           "VerticalMeasurement": 954.10,
           "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:DrillFloor:",
-          "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:ELEV:",
+          "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:TrueVerticalHeight:",
           "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
           "VerticalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5714:"
         },
@@ -307,7 +307,7 @@
         "VerticalMeasurement": {
           "VerticalMeasurement": 954.10,
           "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:DrillFloor:",
-          "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:ELEV:",
+          "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:TrueVerticalHeight:",
           "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
           "VerticalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5714:"
         },
@@ -485,7 +485,7 @@
         "VerticalMeasurement": {
           "VerticalMeasurement": 954.10,
           "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:DrillFloor:",
-          "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:ELEV:",
+          "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:TrueVerticalHeight:",
           "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
           "VerticalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5714:"
         },
@@ -663,7 +663,7 @@
         "VerticalMeasurement": {
           "VerticalMeasurement": 954.10,
           "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:DrillFloor:",
-          "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:ELEV:",
+          "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:TrueVerticalHeight:",
           "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
           "VerticalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5714:"
         },

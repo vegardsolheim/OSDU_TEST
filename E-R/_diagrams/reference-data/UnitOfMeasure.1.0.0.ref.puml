@@ -70,9 +70,11 @@ PerforationJob  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 PlannedCementJob  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 Reservoir  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 ReservoirSegment  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
+Rig  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 RockSample  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 SeismicAcquisitionSurvey  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 SeismicProcessingProject  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
+StorageFacility  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 Well  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 WellActivity  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 Wellbore  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
@@ -120,6 +122,7 @@ Wellbore  →  ProjectedBottomHoleLocation.AsIngestedCoordinates.VerticalUnitID
 abstract "AbstractVectorHeaderMapping" <<abstract>> {
 File.CompressedVectorHeaders  →  VectorHeaderMapping[].UoM
 FileCollection.SEGY  →  VectorHeaderMapping[].UoM
+SEGY-HeaderMappingTemplate  →  VectorHeaderMapping[].UoM
 }
 abstract "AbstractWPCActivity" <<Abstraction>> {
 Activity  →  Parameters[].DataQuantityParameterUOMID

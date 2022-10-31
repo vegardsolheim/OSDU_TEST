@@ -992,16 +992,53 @@ Changes to entity schemas:
     4. [`osdu:wks:reference-data--AdditiveType:1.0.1`](./reference-data/AdditiveType.1.0.1.md) has been patched to take
        the PPDM definition of the reference list as description. The list is governed by PPDM and is changed to OPEN
        governance. The previously used reference values were considered a mixture of types and roles. As a consequence,
-       a
-       new PPDM governed reference list AdditiveRole has been prepared. The upgrade instructions are provided
+       a new PPDM governed reference list AdditiveRole has been prepared. The upgrade instructions are provided
        in [this migration guide](../Guides/MigrationGuides/M15/AdditiveType.1.0.0.md).
     5. New [`osdu:wks:reference-data--AddditiveRole:1.0.0`](./reference-data/AdditiveRole.1.0.0.md) was added containing
        the role specific values. The list is OPEN governance by PPDM.
+    6. The reference value list content
+       of [`osdu:wks:reference-data--DrillingReasonType:1.0.0`](./reference-data/DrillingReasonType.1.0.0.md)
+       has been deprecated. The codes are transferred to the new
+       LaheeClass. [Upgrade information](../Guides/MigrationGuides/M15/DrillingReasonType.1.0.0.md).
+    7. New [`osdu:wks:reference-data--LaheeClass:1.0.0`](./reference-data/LaheeClass.1.0.0.md):
+       _A traditional, commonly accepted, scheme to categorize wells by the general degree of risk assumed by the
+       operator at the time of drilling._ This list replaces DrillingReasonType.
+    8. [`osdu:wks:reference-data--TubularAssemblyStatusType:1.0.0`](./reference-data/TubularAssemblyStatusType.1.0.0.md)
+       contained by accident a copy of the `TubularAssemblyType` values. The TubularAssemblyStatusType values have been
+       reduced to the three values `Planned`, `Installed` and `Pulled`.
 2. **External data Sources**
     1. [`osdu:wks:master-data--ConnectedSourceDataJob:1.2.0`](./master-data/ConnectedSourceDataJob.1.2.0.md) has an
        additional property compared to the previous version 1.1.0. It allows to specify the schema authority so that
        the `kind` values for the EDS created records can be controlled.
 3. **Well Delivery**
     1. [`osdu:wks:master-data--PlannedCementJob:1.1.0`](./master-data/PlannedCementJob.1.1.0.md) has been created with
-       an additional `AdditiveRoleID` referring to the new 
+       an additional `AdditiveRoleID` referring to the new
        [`osdu:wks:reference-data--AddditiveRole:1.0.0`](./reference-data/AdditiveRole.1.0.0.md).
+    2. **DrillingReasons, LaheeClass** usage<br>
+       Effectively, the DrillingReasonType hs been deprecated and superseded by a new type, LaheeClass. LaheeClass has
+       the same codes as DrillingReasonType and a few new codes. As a consequence, Wellbore:1.2.0 is created, including
+       the schema fragment with the new LaheeClassID reference.
+        1. [`osdu:wks:AbstractWellboreDrillingReason:1.1.0`](./abstract/AbstractWellboreDrillingReason.1.1.0.md)
+           got `DrillingReasonTypeID` deprecated and superseded by the new `LaheeClassID`. `Remarks` were also added.
+        2. [`osdu:wks:master-data--Wellbore:1.2.0`](./master-data/Wellbore.1.2.0.md) was created to
+           include `AbstractWellboreDrillingReason:1.1.0`; this makes the LaheeClassID property available. In the same
+           revision, `AbstractFacility:1.1.0` is included making the Remark string in `AbstractFacilityEvent:1.1.0`,
+           `AbstractFacilityOperator:1.1.0` and `AbstractFacilityState:1.1.0` available.
+4. **Seismic Domain**
+   1. A new [`osdu:wks:reference-data--SEGY-HeaderMappingTemplate:1.0.0`](./reference-data/SEGY-HeaderMappingTemplate.1.0.0.md)
+      is added to enable definitions of frequently used header parameter settings for SEG-Y file parsing. The
+      template reuses the [AbstractVectorHeaderMapping](./abstract/AbstractVectorHeaderMapping.1.0.0.md), which is
+      included in [dataset--FileCollection.SEGY](./dataset/FileCollection.SEGY.1.0.0.md). The 
+      [worked example](../Examples/WorkedExamples/SeismicLoadingManifests/README.md) has been
+      extended to cover the usage of this reference value type.
+5. **Facilities**<br>
+   AbstractFacility includes a number of Facility-specific schema fragments, which carry status, event and operator
+   history records. These fragments did not contain a free text `Remark` string capturing additional context. In M15 
+   `Remark` strings are added. This causes a number if incremental versions for the consuming entity types:
+   1. [`osdu:wks:AbstractFacilityEvent:1.1.0`](./abstract/AbstractFacilityEvent.1.1.0.md) with added `Remark` string.
+   2. [`osdu:wks:AbstractFacilityOperator:1.1.0`](./abstract/AbstractFacilityOperator.1.1.0.md) with added `Remark` string.  
+   3. [`osdu:wks:AbstractFacilityState:1.1.0`](./abstract/AbstractFacilityState.1.1.0.md) with added `Remark` string.
+   4. [`osdu:wks:AbstractFacility:1.1.0`](./abstract/AbstractFacility.1.1.0.md) including the 1.1.0 fragments from 1. to 3.
+   5. [`osdu:wks:master-data--Rig:1.1.0`](./master-data/Rig.1.1.0.md) including AbstractFacility:1.1.0.
+   6. [`osdu:wks:master-data--StorageFacility:1.1.0`](./master-data/StorageFacility.1.1.0.md) including AbstractFacility:1.1.0.  
+   7. [`osdu:wks:master-data--Well:1.2.0`](./master-data/Well.1.2.0.md) including AbstractFacility:1.1.0.

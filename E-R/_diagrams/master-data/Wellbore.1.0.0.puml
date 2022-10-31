@@ -62,6 +62,7 @@ class "WellboreTrajectory" <<work-product-component>>
 class "Reference Data Relationships" <<reference-data>> {
 ==
 "data.DrillingReasons[].DrillingReasonTypeID" → DrillingReasonType
+"data.DrillingReasons[].LaheeClassID" → LaheeClass
 ==
 "data.FacilityEvents[].FacilityEventTypeID" → FacilityEventType
 ==
