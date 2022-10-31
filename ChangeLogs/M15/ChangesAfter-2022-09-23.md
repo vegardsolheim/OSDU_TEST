@@ -8,9 +8,8 @@
 
 |Record `id` | Date | Change Note | Superseded by Name |
 |---|---|---|---|
-|ELEV|2022-10-07|Does not fit in Well path| |
-|MD|2022-10-07|Code not aligned with PPDM.|MeasuredDepth|
-|TVD|2022-10-07|Code not aligned with PPDM.|TrueVerticalDepth|
+|ELEV|2022-10-28|This value is superseded with another value|TrueVerticalHeight|
+|TrueVerticalHeight|2022-10-28|New value with Alias| |
 
 [Back to TOC](#TOC)
 

@@ -74,6 +74,46 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:reference-data--VerticalMeasurementPath:TrueVerticalHeight",
+      "kind": "osdu:wks:reference-data--VerticalMeasurementPath:1.0.1",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "True Vertical Height",
+        "NameAlias": [
+          {
+            "AliasName": "ELEV",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Abbreviation:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
+          },
+          {
+            "AliasName": "Elevation",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
+          }
+        ],
+        "Code": "TrueVerticalHeight",
+        "Description": "True vertical height is the distance (upwards positive) in the vertical plane above the horizontal plane of the reference datum.",
+        "AttributionAuthority": "PPDM Members",
+        "Source": "Workbook Published/VerticalMeasurementPath.1.0.1.xlsx; commit SHA 85298ec8.",
+        "CommitDate": "2022-10-29T11:09:22+02:00"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:reference-data--VerticalMeasurementPath:ELEV",
       "kind": "osdu:wks:reference-data--VerticalMeasurementPath:1.0.1",
       "acl": {
@@ -103,10 +143,10 @@
         ],
         "Code": "ELEV",
         "InactiveIndicator": true,
-        "Description": "Measurement is in the positive vertical direction and therefore represents an elevation",
+        "Description": "DEPRECATED: Please use Code=\"TrueVerticalHeight\" with Name=\"TrueVerticalHeight\" instead. Measurement is in the positive vertical direction and therefore represents an elevation",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/VerticalMeasurementPath.1.0.1.xlsx; commit SHA 802adfca.",
-        "CommitDate": "2022-10-07T10:00:55+02:00"
+        "Source": "Workbook Published/VerticalMeasurementPath.1.0.1.xlsx; commit SHA 85298ec8.",
+        "CommitDate": "2022-10-29T11:09:22+02:00"
       }
     },
     {

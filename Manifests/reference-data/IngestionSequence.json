@@ -1407,7 +1407,7 @@
     "kind": "reference-data--VerticalMeasurementPath:1.0.1",
     "Key": "VerticalMeasurementPath.1.0.1",
     "FileName": "Manifests/reference-data/OPEN/VerticalMeasurementPath.1.0.1.json",
-    "LastCommitDate": "2022-10-07T10:00:55+02:00"
+    "LastCommitDate": "2022-10-29T11:09:22+02:00"
   },
   {
     "kind": "reference-data--VerticalMeasurementSource:1.0.0",
