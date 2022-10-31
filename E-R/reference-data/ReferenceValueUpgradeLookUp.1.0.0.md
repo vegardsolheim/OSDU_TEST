@@ -4,7 +4,7 @@
 [[_TOC_]]
 
 # ReferenceValueUpgradeLookUp [Status: Pending]
-ReferenceValueUpgradeLookUp provides a list of reference-data usages, associated to a look-up table from deprecated to superseded reference value.
+ReferenceValueUpgradeLookUp provides a list of reference-data usages, associated to a look-up table from deprecated to superseded reference values.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--ReferenceValueUpgradeLookUp:1.0.0`
 * Schema status: DEVELOPMENT
 * Governance Authorities: osdu

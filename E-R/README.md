@@ -335,7 +335,7 @@
 * [QualityDataRuleSet.2.0.0](reference-data/QualityDataRuleSet.2.0.0.md) &mdash; _A set of data quality rules to assess a specific aspect in the trustworthiness of data._
 * [QuantitativeAccuracyBand.1.0.0](reference-data/QuantitativeAccuracyBand.1.0.0.md) &mdash; _A number to express the proximity of a measurement to the true value._
 * [ReasonTripType.1.0.0](reference-data/ReasonTripType.1.0.0.md) &mdash; _BHA trip reason such as Change Bottomhole Assembly, Downhole Motor Failure, Drill Stem Failure_
-* [ReferenceValueUpgradeLookUp.1.0.0](reference-data/ReferenceValueUpgradeLookUp.1.0.0.md) &mdash; _ReferenceValueUpgradeLookUp provides a list of reference-data usages, associated to a look-up table from deprecated to superseded reference value._
+* [ReferenceValueUpgradeLookUp.1.0.0](reference-data/ReferenceValueUpgradeLookUp.1.0.0.md) &mdash; _ReferenceValueUpgradeLookUp provides a list of reference-data usages, associated to a look-up table from deprecated to superseded reference values._
 * [RepresentationRole.1.0.0](reference-data/RepresentationRole.1.0.0.md) &mdash; _A specification of the role, which the representation in context plays. For example: 'Map', 'Pick', 'FaultCenterLine', 'InnerRing', 'OuterRing'._
 * [RepresentationType.1.0.0](reference-data/RepresentationType.1.0.0.md) &mdash; _The type of a representation, such as, for example, 'PointSet', 'Polyline', 'PolylineSet', 'TriangulatedSurface', etc._
 * [ResourceCurationStatus.1.0.0](reference-data/ResourceCurationStatus.1.0.0.md) &mdash; _Used to describe the resource curation statuses._
@@ -358,7 +358,7 @@
 * [SaturationMethodType.1.0.0](reference-data/SaturationMethodType.1.0.0.md) &mdash; _The method used to obtain the saturation measurement values, e.g., Dean Stark, Retort, Karl Fischer._
 * [SchemaFormatType.1.0.0](reference-data/SchemaFormatType.1.0.0.md) &mdash; _Used to describe the type of schema formats._
 * [SchemaUpgradeChain.1.0.0](reference-data/SchemaUpgradeChain.1.0.0.md) &mdash; _Given a kind (via the Code/id), list the SchemaUpgradeSpecification ids, to which upgrade specifications exist and list the source kinds, which can ultimately be upgraded to the current (target) kind._
-* [SchemaUpgradeSpecification.1.0.0](reference-data/SchemaUpgradeSpecification.1.0.0.md) &mdash; _A reference list containing schema upgrade specifications feeding the OSDU schema upgrade tool._
+* [SchemaUpgradeSpecification.1.0.0](reference-data/SchemaUpgradeSpecification.1.0.0.md) &mdash; _A reference list containing schema upgrade specifications feeding the OSDU schema upgrade service._
 * [SectionType.1.0.0](reference-data/SectionType.1.0.0.md) &mdash; _Used to describe the type of sections._
 * [SecuritySchemeType.1.0.0](reference-data/SecuritySchemeType.1.0.0.md) &mdash; _A type of security scheme, such as OAuth2, used to generate access credentials to a resource._
 * [SEGY-HeaderMappingTemplate.1.0.0](reference-data/SEGY-HeaderMappingTemplate.1.0.0.md) &mdash; _The template for SEG-Y trace header mappings to facilitate SEG-Y trace header parsing and trace header value extraction, for, e.g., navigation._

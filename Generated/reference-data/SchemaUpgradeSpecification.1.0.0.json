@@ -4,7 +4,7 @@
   "$schema": "http://json-schema.org/draft-07/schema#",
   "x-osdu-schema-source": "osdu:wks:reference-data--SchemaUpgradeSpecification:1.0.0",
   "title": "SchemaUpgradeSpecification",
-  "description": "A reference list containing schema upgrade specifications feeding the OSDU schema upgrade tool.",
+  "description": "A reference list containing schema upgrade specifications feeding the OSDU schema upgrade service.",
   "type": "object",
   "properties": {
     "id": {
@@ -102,12 +102,14 @@
             "SourceKind": {
               "type": "string",
               "title": "Source Kind",
-              "description": "The source schema kind specification, i.e., the kind to be migrated from."
+              "description": "The source schema kind specification, i.e., the kind to be migrated from.",
+              "pattern": "^[\\w\\-\\.]+:[\\w\\-\\.]+:[\\w\\-\\.]+:[0-9]+.[0-9]+.[0-9]+$"
             },
             "TargetKind": {
               "type": "string",
               "title": "Target Kind",
-              "description": "The target schema kind specification, i.e., the kind to be migrated to."
+              "description": "The target schema kind specification, i.e., the kind to be migrated to.",
+              "pattern": "^[\\w\\-\\.]+:[\\w\\-\\.]+:[\\w\\-\\.]+:[0-9]+.[0-9]+.[0-9]+$"
             },
             "JoltConfigurations": {
               "type": "array",
