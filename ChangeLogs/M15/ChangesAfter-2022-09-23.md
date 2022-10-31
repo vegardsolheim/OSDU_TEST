@@ -8,9 +8,8 @@
 
 |Record `id` | Date | Change Note | Superseded by Name |
 |---|---|---|---|
-|ELEV|2022-10-07|Does not fit in Well path| |
-|MD|2022-10-07|Code not aligned with PPDM.|MeasuredDepth|
-|TVD|2022-10-07|Code not aligned with PPDM.|TrueVerticalDepth|
+|ELEV|2022-10-28|This value is superseded with another value|TrueVerticalHeight|
+|TrueVerticalHeight|2022-10-28|New value with Alias| |
 
 [Back to TOC](#TOC)
 
@@ -123,7 +122,7 @@
 |Dispenser|2022-10-11|This value can be found on the reference list called additive role. Dispersant is the commonly used terminology|AdditiveRole:Dispersant|
 |Dispersant|2022-10-11|This value is not considered an additive type. This value can be found on the reference list called additive role|AdditiveRole:Dispersant|
 |Emulsifier|2022-10-11|This value is not considered an additive type. This value can be found on the reference list called additive role|AdditiveRole:Emulsifier|
-|Expansion|2022-10-11|This value is not considered an additive type. This value can be found on the reference list called additive role|AdditiveRole:ExpansiveAdditive|
+|Expansion|2022-10-11|This value is not considered an additive type. This value can be found on the reference list called additive role|AdditiveRole:Expansion|
 |Extender|2022-10-11|This value is not considered an additive type. This value can be found on the reference list called additive role|AdditiveRole:Extender|
 |FeSequestering|2022-10-11|This value is a plural of Fe Sequestrant found on the additive role list|AdditiveRole:Chelant|
 |FlowEnhancer|2022-10-11|This value is not considered an additive type. This value can be found on the reference list called additive role|AdditiveRole:FlowEnhancer|
@@ -145,7 +144,7 @@
 |ScaleInhibitor|2022-10-11|This value is not considered an additive type. This value can be found on the reference list called additive role|AdditiveRole:ScaleInhibitor|
 |Spacer|2022-10-11|This value is not considered an additive type. This value can be found on the reference list called additive role|AdditiveRole:Spacer|
 |Stabilizer|2022-10-11|This value is not considered an additive type. This value can be found on the reference list called additive role|AdditiveRole:Stabilizer|
-|Strength|2022-10-11|This is not considered a valid entry for an additive type and should not be used. This is not superseded by another value|AdditiveRole:Strength|
+|Strength|2022-10-11|This is not considered a valid entry for an additive type and should not be used. This is not superseded by another value| |
 |Surfactant|2022-10-11|This value is not considered an additive type. This value can be found on the reference list called additive role|AdditiveRole:Surfactant|
 |SuspendingAgent|2022-10-11|This value is not considered an additive type. This value can be found on the reference list called additive role|AdditiveRole:SuspendingAgent|
 |Thixotropic|2022-10-11|This value is not considered an additive type. This value can be found on the reference list called additive role|AdditiveRole:Thixotropic|
@@ -190,7 +189,7 @@
 |Water%2520sensitive|2022-10-11|This value is not to be used and is superseded|AdditiveRole:ClayStabilizer|
 |Weighting%2520agent|2022-10-11|This value is not considered an additive type. This value can be found on the reference list called additive role|AdditiveRole:WeightingAgent|
 |Anti%20Foam|2022-10-11|This value is not considered an additive type. This value can be found on the reference list called additive role|AdditiveRole:Antifoam|
-|Anti%20Settling|2022-10-11|This value is not considered an additive type. This value can be found on the reference list called additive role|AdditiveRole:Anti-Settling|
+|Anti%20Settling|2022-10-11|This value is not considered an additive type. This value can be found on the reference list called additive role|AdditiveRole:AntiSettling|
 |Anti%20Gelation|2022-10-11|This value is not considered an additive type. This value can be found on the reference list called additive role|AdditiveRole:AntiGelation|
 |Ant%20iStatic|2022-10-11|This value is not considered an additive type. This value can be found on the reference list called additive role|AdditiveRole:AntiStatic|
 |Bond%20Accelerator|2022-10-11|This value is not considered an additive type. This value can be found on the reference list called additive role|AdditiveRole:BondAccelerator|
@@ -206,7 +205,7 @@
 |Friction%20Reducing|2022-10-11|This value is not considered an additive type. This value can be found on the reference list called additive role|AdditiveRole:FrictionReducer|
 |Gas%20Migration|2022-10-11|This value is not considered an additive type. This value can be found on the reference list called additive role|AdditiveRole:GasMigration|
 |Gelling%20Agent|2022-10-11|This value is not considered an additive type. This value can be found on the reference list called additive role|AdditiveRole:Gellant|
-|Light%20Weight|2022-10-11|This value is not considered an additive type. This value can be found on the reference list called additive role|AdditiveRole:LightWeight|
+|Light%20Weight|2022-10-11|This value is not considered an additive type. This value can be found on the reference list called additive role|AdditiveRole:Lightweight|
 |Liquid%20Extender|2022-10-11|This value is not considered an additive type. This value can be found on the reference list called additive role|AdditiveRole:LiquidExtender|
 |Lost%20circulation|2022-10-11|This value is not considered an additive type. This value can be found on the reference list called additive role|AdditiveRole:LostCirculation|
 |Mixing%20Fluid|2022-10-11|This value is not considered an additive type. This value can be found on the reference list called additive role|AdditiveRole:MixingFluid|
@@ -215,7 +214,32 @@
 |Suspending%20Agent|2022-10-11|This value is not considered an additive type. This value can be found on the reference list called additive role|AdditiveRole:SuspendingAgent|
 |Water%20sensitive|2022-10-11|This value is not to be used and is superseded|AdditiveRole:ClayStabilizer|
 |Weighting%20agent|2022-10-11|This value is not considered an additive type. This value can be found on the reference list called additive role|AdditiveRole:WeightingAgent|
-|Anti%20Static|2022-10-11|This value is not considered an additive type. This value can be found on the reference list called additive role|AdditiveRole:AntiStatic|
+|Anti%20Static|2022-10-11|This value is not considered an additive type. This value can be found on the reference list called additive role|AdditiveRole:Antistatic|
 |Mutual%20Solvent|2022-10-11|Deprecated code, superceded by MutualSolvent|MutualSolvent|
+
+[Back to TOC](#TOC)
+
+## `osdu:wks:reference-data--LaheeClass:1.0.0`
+
+|Record `id` | Date | Change Note |
+|---|---|---|
+|DeeperPoolTest|2022-10-18|This value was deprecated on the Drilling Reason Type reference list|
+|Development|2022-10-18|-|
+|Extension|2022-10-18|-|
+|NewFieldWildcat|2022-10-18|-|
+|NewPoolWildcat|2022-10-18|-|
+|Service|2022-10-18|-|
+|ShallowerPoolTest|2022-10-18|-|
+|StratigraphicTest|2022-10-18|-|
+|Other|2022-10-18|-|
+|Outpost|2022-10-18|-|
+
+[Back to TOC](#TOC)
+
+## `osdu:wks:reference-data--WellBusinessIntention:1.0.0`
+
+|Record `id` | Date | Change Note |
+|---|---|---|
+|Reacquire|2022-10-18|New value|
 
 [Back to TOC](#TOC)

@@ -13,11 +13,11 @@
   },
   "{{NAMESPACE}}:reference-data--AdditiveType:Anti%20Settling:": {
     "MigrateToKind": "osdu:wks:reference-data--AdditiveRole:",
-    "SupersededBy": "{{NAMESPACE}}:reference-data--AdditiveRole:Anti-Settling:"
+    "SupersededBy": "{{NAMESPACE}}:reference-data--AdditiveRole:AntiSettling:"
   },
   "{{NAMESPACE}}:reference-data--AdditiveType:Anti%20Static:": {
     "MigrateToKind": "osdu:wks:reference-data--AdditiveRole:",
-    "SupersededBy": "{{NAMESPACE}}:reference-data--AdditiveRole:AntiStatic:"
+    "SupersededBy": "{{NAMESPACE}}:reference-data--AdditiveRole:Antistatic:"
   },
   "{{NAMESPACE}}:reference-data--AdditiveType:Antifoam:": {
     "MigrateToKind": "osdu:wks:reference-data--AdditiveRole:",
@@ -57,7 +57,7 @@
   },
   "{{NAMESPACE}}:reference-data--AdditiveType:Expansion:": {
     "MigrateToKind": "osdu:wks:reference-data--AdditiveRole:",
-    "SupersededBy": "{{NAMESPACE}}:reference-data--AdditiveRole:ExpansiveAdditive:"
+    "SupersededBy": "{{NAMESPACE}}:reference-data--AdditiveRole:Expansion:"
   },
   "{{NAMESPACE}}:reference-data--AdditiveType:Extender:": {
     "MigrateToKind": "osdu:wks:reference-data--AdditiveRole:",
@@ -105,7 +105,7 @@
   },
   "{{NAMESPACE}}:reference-data--AdditiveType:Light%20Weight:": {
     "MigrateToKind": "osdu:wks:reference-data--AdditiveRole:",
-    "SupersededBy": "{{NAMESPACE}}:reference-data--AdditiveRole:LightWeight:"
+    "SupersededBy": "{{NAMESPACE}}:reference-data--AdditiveRole:Lightweight:"
   },
   "{{NAMESPACE}}:reference-data--AdditiveType:Liquid%20Extender:": {
     "MigrateToKind": "osdu:wks:reference-data--AdditiveRole:",
@@ -118,9 +118,6 @@
   "{{NAMESPACE}}:reference-data--AdditiveType:Mixing%20Fluid:": {
     "MigrateToKind": "osdu:wks:reference-data--AdditiveRole:",
     "SupersededBy": "{{NAMESPACE}}:reference-data--AdditiveRole:MixingFluid:"
-  },
-  "{{NAMESPACE}}:reference-data--AdditiveType:Mutual%20Solvent:": {
-    "SupersededBy": "{{NAMESPACE}}:reference-data--AdditiveType:MutualSolvent:"
   },
   "{{NAMESPACE}}:reference-data--AdditiveType:Preflush:": {
     "MigrateToKind": "osdu:wks:reference-data--AdditiveRole:",
@@ -145,10 +142,6 @@
   "{{NAMESPACE}}:reference-data--AdditiveType:Stabilizer:": {
     "MigrateToKind": "osdu:wks:reference-data--AdditiveRole:",
     "SupersededBy": "{{NAMESPACE}}:reference-data--AdditiveRole:Stabilizer:"
-  },
-  "{{NAMESPACE}}:reference-data--AdditiveType:Strength:": {
-    "MigrateToKind": "osdu:wks:reference-data--AdditiveRole:",
-    "SupersededBy": "{{NAMESPACE}}:reference-data--AdditiveRole:Strength:"
   },
   "{{NAMESPACE}}:reference-data--AdditiveType:Surfactant:": {
     "MigrateToKind": "osdu:wks:reference-data--AdditiveRole:",

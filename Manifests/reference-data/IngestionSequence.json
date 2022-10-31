@@ -45,13 +45,13 @@
     "kind": "reference-data--AdditiveRole:1.0.0",
     "Key": "AdditiveRole.1.0.0",
     "FileName": "Manifests/reference-data/OPEN/AdditiveRole.1.0.0.json",
-    "LastCommitDate": "2022-10-19T17:59:07+02:00"
+    "LastCommitDate": "2022-10-26T10:10:20+02:00"
   },
   {
     "kind": "reference-data--AdditiveType:1.0.1",
     "Key": "AdditiveType.1.0.1",
     "FileName": "Manifests/reference-data/OPEN/AdditiveType.1.0.1.json",
-    "LastCommitDate": "2022-10-19T17:59:07+02:00"
+    "LastCommitDate": "2022-10-26T10:10:20+02:00"
   },
   {
     "kind": "reference-data--AgreementType:1.0.0",
@@ -333,7 +333,7 @@
     "kind": "reference-data--DrillingReasonType:1.0.0",
     "Key": "DrillingReasonType.1.0.0",
     "FileName": "Manifests/reference-data/OPEN/DrillingReasonType.1.0.0.json",
-    "LastCommitDate": "2021-02-25T09:18:48-05:00"
+    "LastCommitDate": "2022-10-21T12:23:39+02:00"
   },
   {
     "kind": "reference-data--EncodingFormatType:1.0.0",
@@ -556,6 +556,12 @@
     "Key": "KDirectionType.1.0.0",
     "FileName": "Manifests/reference-data/FIXED/KDirectionType.1.0.0.json",
     "LastCommitDate": "2022-01-06T09:31:36+01:00"
+  },
+  {
+    "kind": "reference-data--LaheeClass:1.0.0",
+    "Key": "LaheeClass.1.0.0",
+    "FileName": "Manifests/reference-data/OPEN/LaheeClass.1.0.0.json",
+    "LastCommitDate": "2022-10-21T12:23:39+02:00"
   },
   {
     "kind": "reference-data--LegalStatus:1.0.0",
@@ -1056,6 +1062,18 @@
     "LastCommitDate": "2022-05-19T17:22:09+02:00"
   },
   {
+    "kind": "reference-data--WordFormatType:1.0.0",
+    "Key": "WordFormatType.1.0.0",
+    "FileName": "Manifests/reference-data/OPEN/WordFormatType.1.0.0.json",
+    "LastCommitDate": "2021-02-25T09:18:48-05:00"
+  },
+  {
+    "kind": "reference-data--SEGY-HeaderMappingTemplate:1.0.0",
+    "Key": "SEGY-HeaderMappingTemplate.1.0.0",
+    "FileName": "Manifests/reference-data/LOCAL/SEGY-HeaderMappingTemplate.1.0.0.json",
+    "LastCommitDate": "2022-10-26T12:27:17+02:00"
+  },
+  {
     "kind": "reference-data--SampleOrientationType:1.0.0",
     "Key": "SampleOrientationType.1.0.0",
     "FileName": "Manifests/reference-data/FIXED/SampleOrientationType.1.0.0.json",
@@ -1323,7 +1341,7 @@
     "kind": "reference-data--TubularAssemblyStatusType:1.0.0",
     "Key": "TubularAssemblyStatusType.1.0.0",
     "FileName": "Manifests/reference-data/LOCAL/TubularAssemblyStatusType.1.0.0.json",
-    "LastCommitDate": "2021-03-16T11:23:02+01:00"
+    "LastCommitDate": "2022-10-27T09:13:01+02:00"
   },
   {
     "kind": "reference-data--TubularAssemblyType:1.0.0",
@@ -1407,7 +1425,7 @@
     "kind": "reference-data--VerticalMeasurementPath:1.0.1",
     "Key": "VerticalMeasurementPath.1.0.1",
     "FileName": "Manifests/reference-data/OPEN/VerticalMeasurementPath.1.0.1.json",
-    "LastCommitDate": "2022-10-07T10:00:55+02:00"
+    "LastCommitDate": "2022-10-29T11:09:22+02:00"
   },
   {
     "kind": "reference-data--VerticalMeasurementSource:1.0.0",
@@ -1449,7 +1467,7 @@
     "kind": "reference-data--WellBusinessIntention:1.0.0",
     "Key": "WellBusinessIntention.1.0.0",
     "FileName": "Manifests/reference-data/OPEN/WellBusinessIntention.1.0.0.json",
-    "LastCommitDate": "2022-04-27T12:05:47+02:00"
+    "LastCommitDate": "2022-05-03T16:56:37+00:00"
   },
   {
     "kind": "reference-data--WellBusinessIntentionOutcome:1.0.0",
@@ -1528,12 +1546,6 @@
     "Key": "WellheadConnection.1.0.0",
     "FileName": "Manifests/reference-data/OPEN/WellheadConnection.1.0.0.json",
     "LastCommitDate": "2022-09-22T09:02:27+02:00"
-  },
-  {
-    "kind": "reference-data--WordFormatType:1.0.0",
-    "Key": "WordFormatType.1.0.0",
-    "FileName": "Manifests/reference-data/OPEN/WordFormatType.1.0.0.json",
-    "LastCommitDate": "2021-02-25T09:18:48-05:00"
   },
   {
     "kind": "reference-data--WorkflowPersonaType:1.0.0",
