@@ -8,13 +8,14 @@ Definition of a drilling rig.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--Rig:1.0.0`
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
+* **Superseded by** &rarr; [`osdu:wks:master-data--Rig:1.1.0`](Rig.1.1.0.md)
+* **Migration Guide** [`osdu:wks:master-data--Rig:1.0.0` &rarr; `osdu:wks:master-data--Rig:1.1.0`](../../Guides/MigrationGuides/M15/Rig.1.0.0.md)
 * Link to &rarr; [Proposal workbook Rig.1.0.0.xlsx](../../Proposals/master-data/Rig.1.0.0.xlsx) — (the link is only navigable in the Member GitLab)
 * Link to &rarr; [Authoring Schema Rig.1.0.0.json](../../Authoring/master-data/Rig.1.0.0.json)
 * Link to &rarr; [Generated Schema Rig.1.0.0.json](../../Generated/master-data/Rig.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource Rig.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//master-data/Rig.1.0.0.json)
 * Link to &rarr; [Example Record Rig.1.0.0.json](../../Examples/master-data/Rig.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 * Link to worked examples in context &rarr; [Topic: Vertical References Usage](../../Examples/WorkedExamples/VerticalReferenceUsage/README.md)
-* Link to worked examples in context &rarr; [Topic: Well Planning Worked Examples](../../Examples/WorkedExamples/WellPlanning/README.md)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -207,6 +208,7 @@ Definition of a drilling rig.
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [RigUtilization.1.0.0](RigUtilization.1.0.0.md) | RigID | one |  |
 | Referred to by | [Well.1.1.0](Well.1.1.0.md) | RigID | one |  |
+| Referred to by | [Well.1.2.0](Well.1.2.0.md) | RigID | one |  |
 | Referred to by | [WellActivityProgram.1.0.0](WellActivityProgram.1.0.0.md) | RigID | one |  |
 | Referred to by | [Wellbore.1.1.0](Wellbore.1.1.0.md) | RigID | one |  |
 | Referred to by | [Wellbore.1.1.1](Wellbore.1.1.1.md) | RigID | one |  |

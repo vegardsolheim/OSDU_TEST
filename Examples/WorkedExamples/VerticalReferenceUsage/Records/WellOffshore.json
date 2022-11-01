@@ -1,6 +1,6 @@
 {
   "id": "partition-id:master-data--Well:WellOffshore-1",
-  "kind": "osdu:wks:master-data--Well:1.0.0",
+  "kind": "osdu:wks:master-data--Well:1.2.0",
   "data": {
     "FacilityTypeID": "partition-id:reference-data--FacilityType:Well:",
     "VerticalMeasurements": [
@@ -8,7 +8,7 @@
         "VerticalMeasurementID": "MSL EPSG:5714",
         "VerticalMeasurement": 0,
         "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:MeanSeaLevel:",
-        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:ELEV:",
+        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:TrueVerticalHeight:",
         "VerticalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5714:"
       }
     ]

@@ -7,6 +7,7 @@
 A significant occurrence in the life of a facility, which often changes its state, or the state of one of its components. It can describe a point-in-time (event) or a time interval of a specific type (FacilityEventType).
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractFacilityEvent:1.0.0`
 * Schema status: PUBLISHED
+* **Superseded by** &rarr; [`osdu:wks:AbstractFacilityEvent:1.1.0`](AbstractFacilityEvent.1.1.0.md)
 * Link to &rarr; [Authoring Schema AbstractFacilityEvent.1.0.0.json](../../Authoring/abstract/AbstractFacilityEvent.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractFacilityEvent.1.0.0.json](../../Generated/abstract/AbstractFacilityEvent.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource AbstractFacilityEvent.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//abstract/AbstractFacilityEvent.1.0.0.json)

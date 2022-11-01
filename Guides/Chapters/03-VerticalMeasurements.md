@@ -362,7 +362,7 @@ of [wellbore trajectory computation](../../Examples/WorkedExamples/WellboreTraje
         "VerticalMeasurementID": "KB-Original",
         "VerticalMeasurement": 380.2,
         "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:KellyBushing:",
-        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:ELEV:",
+        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:TrueVerticalHeight:",
         "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:ft:",
         "VerticalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5714:"
       },
@@ -370,7 +370,7 @@ of [wellbore trajectory computation](../../Examples/WorkedExamples/WellboreTraje
         "VerticalMeasurementID": "GL-Original",
         "VerticalMeasurement": 303.7,
         "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:GroundLevel:",
-        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:ELEV:",
+        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:TrueVerticalHeight:",
         "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:ft:",
         "VerticalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5714:"
       },
@@ -388,7 +388,7 @@ of [wellbore trajectory computation](../../Examples/WorkedExamples/WellboreTraje
         "VerticalMeasurementID": "KB-Reentry",
         "VerticalMeasurement": 378.5,
         "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:KellyBushing:",
-        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:ELEV:",
+        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:TrueVerticalHeight:",
         "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:ft:",
         "VerticalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5714:",
         "EffectiveDateTime": "2019-11-16"
@@ -451,7 +451,7 @@ recorded within the marker:
     "VerticalMeasurement": {
       "VerticalMeasurement": 80.0,
       "VerticalMeasurementTypeID": "partition_id:reference-data--VerticalMeasurementType:GroundLevel:",
-      "VerticalMeasurementPathID": "partition_id:reference-data--VerticalMeasurementPath:ELEV:",
+      "VerticalMeasurementPathID": "partition_id:reference-data--VerticalMeasurementPath:TrueVerticalHeight:",
       "VerticalMeasurementUnitOfMeasureID": "partition_id:reference-data--UnitOfMeasure:ft:",
       "VerticalReferenceID": "GL-Original",
       "VerticalReferenceEntityID": "partition-id:master-data--Wellbore:AB1234-1:"
@@ -494,8 +494,8 @@ Level `"partition-id:reference-data--CoordinateReferenceSystem:Vertical:EPSG::57
   the `data.VerticalMeasurements[].WellboreTVDTrajectoryID` or `data.VerticalMeasurement.WellboreTVDTrajectoryID` for
   work-product-components, if true vertical data are included in th context. If no such relationship is declared, the
   Wellbore's `data.DefinitiveTrajectoryID` is assumed.
-> * Always declare `VerticalMeasurementPathID` to indicate the direction of measurement (elevation `ELEV` or depth `MD`, `TVD`).
->   * If absent, assume `ELEV` as elevation for vertical references.
+> * Always declare `VerticalMeasurementPathID` to indicate the direction of measurement (elevation `TrueVerticalHeight` or depth `MeasuredDepth`, `TrueVerticalDepth`).
+>   * If absent, assume `TrueVerticalHeight` as elevation for vertical references.
 > * **Use the same vertical CRS**, if possible.
 > * **Use the same vertical units**, if possible.
 > * Despite explicit definitions of the vertical units inside the data structures (`VerticalMeasurementUnitOfMeasureID`),

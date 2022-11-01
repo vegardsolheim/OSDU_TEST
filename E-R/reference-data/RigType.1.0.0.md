@@ -188,6 +188,7 @@ Types of Drilling Rigs. Possible reference values: Barge, Coiled Tubing, Floater
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [Rig.1.0.0](../master-data/Rig.1.0.0.md) | TypeRig | one |  |
+| Referred to by | [Rig.1.1.0](../master-data/Rig.1.1.0.md) | TypeRig | one |  |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

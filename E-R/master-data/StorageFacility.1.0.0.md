@@ -8,12 +8,13 @@ A generic storage facility for e.g., core and rock or fluid samples, seismic tap
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--StorageFacility:1.0.0`
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
+* **Superseded by** &rarr; [`osdu:wks:master-data--StorageFacility:1.1.0`](StorageFacility.1.1.0.md)
+* **Migration Guide** [`osdu:wks:master-data--StorageFacility:1.0.0` &rarr; `osdu:wks:master-data--StorageFacility:1.1.0`](../../Guides/MigrationGuides/M15/StorageFacility.1.0.0.md)
 * Link to &rarr; [Proposal workbook StorageFacility.1.0.0.xlsx](../../Proposals/master-data/StorageFacility.1.0.0.xlsx) — (the link is only navigable in the Member GitLab)
 * Link to &rarr; [Authoring Schema StorageFacility.1.0.0.json](../../Authoring/master-data/StorageFacility.1.0.0.json)
 * Link to &rarr; [Generated Schema StorageFacility.1.0.0.json](../../Generated/master-data/StorageFacility.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource StorageFacility.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//master-data/StorageFacility.1.0.0.json)
 * Link to &rarr; [Example Record StorageFacility.1.0.0.json](../../Examples/master-data/StorageFacility.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
-* Link to worked examples in context &rarr; [Topic: Rock Sample Analysis, Kentish Knock South 1](../../Examples/WorkedExamples/RockSampleAnalysis/README.md)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -62,6 +62,7 @@ A list of alternative names for an object.  The preferred name is in a separate,
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Included by | [AbstractFacility.1.0.0](AbstractFacility.1.0.0.md) | FacilityNameAliases[] | many (as array) | Deprecated |
+| Included by | [AbstractFacility.1.1.0](AbstractFacility.1.1.0.md) | FacilityNameAliases[] | many (as array) | Deprecated |
 | Included by | [AbstractMaster.1.0.0](AbstractMaster.1.0.0.md) | NameAliases[] | many (as array) |  |
 | Included by | [AbstractMaster.1.1.0](AbstractMaster.1.1.0.md) | NameAliases[] | many (as array) |  |
 | Included by | [AbstractProject.1.0.0](AbstractProject.1.0.0.md) | ProjectNames[] | many (as array) | Deprecated |

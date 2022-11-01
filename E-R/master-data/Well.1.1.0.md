@@ -8,15 +8,15 @@ The origin of a set of wellbores.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--Well:1.1.0`
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
+* **Superseded by** &rarr; [`osdu:wks:master-data--Well:1.2.0`](Well.1.2.0.md)
 * **Migration Guide** [`osdu:wks:master-data--Well:1.0.0` &rarr; `osdu:wks:master-data--Well:1.1.0`](../../Guides/MigrationGuides/M12/Well.1.0.0.md)
+* **Migration Guide** [`osdu:wks:master-data--Well:1.1.0` &rarr; `osdu:wks:master-data--Well:1.2.0`](../../Guides/MigrationGuides/M15/Well.1.1.0.md)
 * Link to &rarr; [Proposal workbook Well.1.1.0.xlsx](../../Proposals/master-data/Well.1.1.0.xlsx) — (the link is only navigable in the Member GitLab)
 * Link to &rarr; [Authoring Schema Well.1.1.0.json](../../Authoring/master-data/Well.1.1.0.json)
 * Link to &rarr; [Generated Schema Well.1.1.0.json](../../Generated/master-data/Well.1.1.0.json)
 * Link to &rarr; [Community Schema Registration Resource Well.1.1.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//master-data/Well.1.1.0.json)
 * Link to &rarr; [Example Record Well.1.1.0.json](../../Examples/master-data/Well.1.1.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
-* Link to worked examples in context &rarr; [Topic: Rock Sample Analysis, Kentish Knock South 1](../../Examples/WorkedExamples/RockSampleAnalysis/README.md)
 * Link to worked examples in context &rarr; [Topic: Vertical References Usage](../../Examples/WorkedExamples/VerticalReferenceUsage/README.md)
-* Link to worked examples in context &rarr; [Topic: Well Status and Classification](../../Examples/WorkedExamples/WellStatusClassification/README.md)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -191,7 +191,7 @@ The origin of a set of wellbores.
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.VerticalMeasurements[]_| |_object_|_optional_|_Vertical Measurement ID_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_nested_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.VerticalMeasurements[].VerticalMeasurementID| |string|optional|Vertical Measurement Id|The ID for a distinct vertical measurement within the Wellbore VerticalMeasurements array so that it may be referenced by other vertical measurements if necessary.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.VerticalMeasurements[].RigID &rarr; [Rig](Rig.1.0.0.md)| |string|optional|Rig ID|The relationship to the rig, which was used while this vertical measurement was in active use.|<code>^[\w\-\.]+:master-data\-\-Rig:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Rig](Rig.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.VerticalMeasurements[].RigID &rarr; [Rig](Rig.1.1.0.md)| |string|optional|Rig ID|The relationship to the rig, which was used while this vertical measurement was in active use.|<code>^[\w\-\.]+:master-data\-\-Rig:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Rig](Rig.1.1.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |_data.VerticalMeasurements[]_|_[AbstractFacilityVerticalMeasurement.1.0.0](../abstract/AbstractFacilityVerticalMeasurement.1.0.0.md)_|_object_|_optional_|_AbstractFacilityVerticalMeasurement_|_A location along a wellbore, _usually_ associated with some aspect of the drilling of the wellbore, but not with any intersecting _subsurface_ natural surfaces._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_nested_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.VerticalMeasurements[].EffectiveDateTime|[AbstractFacilityVerticalMeasurement.1.0.0](../abstract/AbstractFacilityVerticalMeasurement.1.0.0.md)|string|optional|Effective Date Time|The date and time at which a vertical measurement instance becomes effective.|(No pattern)|date-time|DateTime|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.VerticalMeasurements[].VerticalMeasurement|[AbstractFacilityVerticalMeasurement.1.0.0](../abstract/AbstractFacilityVerticalMeasurement.1.0.0.md)|number|optional|Vertical Measurement|The value of the elevation or depth. Depth is positive downwards from a vertical reference or geodetic datum along a path, which can be vertical; elevation is positive upwards from a geodetic datum along a vertical path. Either can be negative.|(No pattern)|(No format)|UOM_via_property:VerticalMeasurementUnitOfMeasureID|(No indexing hint)|(Not derived)|(No natural key)|(No example)|

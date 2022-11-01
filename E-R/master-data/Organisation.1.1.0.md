@@ -170,7 +170,11 @@ A legal or administrative body, institution, or company, or any of its divisions
 | Referred to by | [AbstractFacility.1.0.0](../abstract/AbstractFacility.1.0.0.md) | InitialOperatorID | one |  |
 | Referred to by | [AbstractFacility.1.0.0](../abstract/AbstractFacility.1.0.0.md) | CurrentOperatorID | one |  |
 | Referred to by | [AbstractFacility.1.0.0](../abstract/AbstractFacility.1.0.0.md) | DataSourceOrganisationID | one |  |
+| Referred to by | [AbstractFacility.1.1.0](../abstract/AbstractFacility.1.1.0.md) | InitialOperatorID | one |  |
+| Referred to by | [AbstractFacility.1.1.0](../abstract/AbstractFacility.1.1.0.md) | CurrentOperatorID | one |  |
+| Referred to by | [AbstractFacility.1.1.0](../abstract/AbstractFacility.1.1.0.md) | DataSourceOrganisationID | one |  |
 | Referred to by | [AbstractFacilityOperator.1.0.0](../abstract/AbstractFacilityOperator.1.0.0.md) | FacilityOperatorOrganisationID | one |  |
+| Referred to by | [AbstractFacilityOperator.1.1.0](../abstract/AbstractFacilityOperator.1.1.0.md) | FacilityOperatorOrganisationID | one |  |
 | Referred to by | [AbstractProject.1.0.0](../abstract/AbstractProject.1.0.0.md) | Operator | one |  |
 | Referred to by | [AbstractProject.1.0.0](../abstract/AbstractProject.1.0.0.md) | Contractors[].ContractorOrganisationID | many (as array) |  |
 | Referred to by | [AbstractProject.1.0.0](../abstract/AbstractProject.1.0.0.md) | Personnel[].CompanyOrganisationID | many (as array) |  |
@@ -213,6 +217,7 @@ A legal or administrative body, institution, or company, or any of its divisions
 | Referred to by | [PlannedCementJob.1.1.0](PlannedCementJob.1.1.0.md) | ContractorID | one |  |
 | Referred to by | [ProcessedInSAR.1.0.0](../work-product-component/ProcessedInSAR.1.0.0.md) | ServiceCompanyID | one |  |
 | Referred to by | [Rig.1.0.0](Rig.1.0.0.md) | OwnerID | one |  |
+| Referred to by | [Rig.1.1.0](Rig.1.1.0.md) | OwnerID | one |  |
 | Referred to by | [Risk.1.0.0](Risk.1.0.0.md) | AffectedPersonnel | one |  |
 | Referred to by | [RockSample.1.0.0](RockSample.1.0.0.md) | SampleOwnerID | one |  |
 | Referred to by | [RockSampleAnalysis.1.0.0](../work-product-component/RockSampleAnalysis.1.0.0.md) | AnalysisOrganisationID | one |  |
