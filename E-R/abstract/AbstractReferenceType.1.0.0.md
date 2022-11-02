@@ -124,6 +124,7 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [DataRulePurposeType.1.0.0](../reference-data/DataRulePurposeType.1.0.0.md) | allOf | one |  |
 | Included by | [DepositionGeometryType.1.0.0](../reference-data/DepositionGeometryType.1.0.0.md) | allOf | one |  |
 | Included by | [DimensionType.1.0.0](../reference-data/DimensionType.1.0.0.md) | allOf | one |  |
+| Included by | [DiscoverabilityBySearch.1.0.0](../reference-data/DiscoverabilityBySearch.1.0.0.md) | allOf | one |  |
 | Included by | [DiscretisationSchemeType.1.0.0](../reference-data/DiscretisationSchemeType.1.0.0.md) | allOf | one |  |
 | Included by | [DocumentType.1.0.0](../reference-data/DocumentType.1.0.0.md) | allOf | one |  |
 | Included by | [DomainType.1.0.0](../reference-data/DomainType.1.0.0.md) | allOf | one |  |
@@ -243,6 +244,7 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [QualityDataRuleSet.2.0.0](../reference-data/QualityDataRuleSet.2.0.0.md) | allOf | one |  |
 | Included by | [QuantitativeAccuracyBand.1.0.0](../reference-data/QuantitativeAccuracyBand.1.0.0.md) | allOf | one |  |
 | Included by | [ReasonTripType.1.0.0](../reference-data/ReasonTripType.1.0.0.md) | allOf | one |  |
+| Included by | [ReferenceValueUpgradeLookUp.1.0.0](../reference-data/ReferenceValueUpgradeLookUp.1.0.0.md) | allOf | one |  |
 | Included by | [RepresentationRole.1.0.0](../reference-data/RepresentationRole.1.0.0.md) | allOf | one |  |
 | Included by | [RepresentationType.1.0.0](../reference-data/RepresentationType.1.0.0.md) | allOf | one |  |
 | Included by | [ResourceCurationStatus.1.0.0](../reference-data/ResourceCurationStatus.1.0.0.md) | allOf | one |  |
@@ -265,6 +267,8 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [SatelliteMission.1.0.0](../reference-data/SatelliteMission.1.0.0.md) | allOf | one |  |
 | Included by | [SaturationMethodType.1.0.0](../reference-data/SaturationMethodType.1.0.0.md) | allOf | one |  |
 | Included by | [SchemaFormatType.1.0.0](../reference-data/SchemaFormatType.1.0.0.md) | allOf | one |  |
+| Included by | [SchemaUpgradeChain.1.0.0](../reference-data/SchemaUpgradeChain.1.0.0.md) | allOf | one |  |
+| Included by | [SchemaUpgradeSpecification.1.0.0](../reference-data/SchemaUpgradeSpecification.1.0.0.md) | allOf | one |  |
 | Included by | [SectionType.1.0.0](../reference-data/SectionType.1.0.0.md) | allOf | one |  |
 | Included by | [SecuritySchemeType.1.0.0](../reference-data/SecuritySchemeType.1.0.0.md) | allOf | one |  |
 | Included by | [SeismicAcquisitionType.1.0.0](../reference-data/SeismicAcquisitionType.1.0.0.md) | allOf | one |  |

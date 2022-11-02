@@ -147,6 +147,7 @@ A namespace for a group of catalog records. This is used in conjunction with ext
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
 | Referred to by | [ExternalUnitOfMeasure.1.0.0](ExternalUnitOfMeasure.1.0.0.md) | NamespaceID | one |  |
 | Referred to by | [ExternalUnitQuantity.1.0.0](ExternalUnitQuantity.1.0.0.md) | NamespaceID | one |  |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |

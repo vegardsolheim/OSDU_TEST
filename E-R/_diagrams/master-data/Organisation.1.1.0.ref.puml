@@ -191,6 +191,7 @@ DataRuleDimensionType  →  NameAlias[].DefinitionOrganisationID
 DataRulePurposeType  →  NameAlias[].DefinitionOrganisationID
 DepositionGeometryType  →  NameAlias[].DefinitionOrganisationID
 DimensionType  →  NameAlias[].DefinitionOrganisationID
+DiscoverabilityBySearch  →  NameAlias[].DefinitionOrganisationID
 DiscretisationSchemeType  →  NameAlias[].DefinitionOrganisationID
 DocumentType  →  NameAlias[].DefinitionOrganisationID
 DomainType  →  NameAlias[].DefinitionOrganisationID
@@ -306,6 +307,7 @@ QualityDataRule  →  NameAlias[].DefinitionOrganisationID
 QualityDataRuleSet  →  NameAlias[].DefinitionOrganisationID
 QuantitativeAccuracyBand  →  NameAlias[].DefinitionOrganisationID
 ReasonTripType  →  NameAlias[].DefinitionOrganisationID
+ReferenceValueUpgradeLookUp  →  NameAlias[].DefinitionOrganisationID
 RepresentationRole  →  NameAlias[].DefinitionOrganisationID
 RepresentationType  →  NameAlias[].DefinitionOrganisationID
 ResourceCurationStatus  →  NameAlias[].DefinitionOrganisationID
@@ -328,6 +330,8 @@ SatelliteGeometry  →  NameAlias[].DefinitionOrganisationID
 SatelliteMission  →  NameAlias[].DefinitionOrganisationID
 SaturationMethodType  →  NameAlias[].DefinitionOrganisationID
 SchemaFormatType  →  NameAlias[].DefinitionOrganisationID
+SchemaUpgradeChain  →  NameAlias[].DefinitionOrganisationID
+SchemaUpgradeSpecification  →  NameAlias[].DefinitionOrganisationID
 SectionType  →  NameAlias[].DefinitionOrganisationID
 SecuritySchemeType  →  NameAlias[].DefinitionOrganisationID
 SeismicAcquisitionType  →  NameAlias[].DefinitionOrganisationID

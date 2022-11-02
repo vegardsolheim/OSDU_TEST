@@ -1729,6 +1729,29 @@
       }
     ]
   },
+  "AbstractReferenceValueUpgrade.1.0.0": {
+    "dependencies": [],
+    "entity_name": "AbstractReferenceValueUpgrade",
+    "group": "abstract",
+    "inherited_from": [],
+    "kind": "osdu:wks:AbstractReferenceValueUpgrade:1.0.0",
+    "relations": [
+      {
+        "cardinality": "*",
+        "name": "^[\\w\\-\\.]+:[\\w\\-\\.]+:[\\w\\-\\.]+:[0-9]+.[0-9]+.[0-9]+$[].SearchModeID",
+        "targetEntity": "DiscoverabilityBySearch",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "SupersededBy",
+        "targetEntity": "AnyObject",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      }
+    ]
+  },
   "AbstractRepresentation.1.0.0": {
     "dependencies": [],
     "entity_name": "AbstractRepresentation",
@@ -5277,6 +5300,29 @@
       }
     ],
     "kind": "osdu:wks:reference-data--DimensionType:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "DiscoverabilityBySearch.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "DiscoverabilityBySearch",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--DiscoverabilityBySearch:1.0.0",
     "relations": [
       {
         "cardinality": "1",
@@ -12816,6 +12862,37 @@
       }
     ]
   },
+  "ReferenceValueUpgradeLookUp.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0",
+      "AbstractReferenceValueUpgrade.1.0.0"
+    ],
+    "entity_name": "ReferenceValueUpgradeLookUp",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--ReferenceValueUpgradeLookUp:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceValueUpgrade.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
   "RepresentationRole.1.0.0": {
     "dependencies": [
       "AbstractReferenceType.1.0.0"
@@ -14282,6 +14359,59 @@
       }
     ],
     "kind": "osdu:wks:reference-data--SchemaFormatType:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "SchemaUpgradeChain.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "SchemaUpgradeChain",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--SchemaUpgradeChain:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "SchemaUpgradeSpecificationIDs[]",
+        "targetEntity": "SchemaUpgradeSpecification",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      }
+    ]
+  },
+  "SchemaUpgradeSpecification.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "SchemaUpgradeSpecification",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--SchemaUpgradeSpecification:1.0.0",
     "relations": [
       {
         "cardinality": "1",

@@ -25,6 +25,7 @@ class ExampleGeneratorArguments(object):
         self.q = True
         self.s = True
         self.file = False
+        self.just_initialize = False
 
 
 class MainExampleGenerator(object):
@@ -37,6 +38,7 @@ class MainExampleGenerator(object):
     RECORD_IN_CONTEXT = ''
 
     def __init__(self, in_app=None):
+        just_initialize = False
         if in_app is None:
             parser = argparse.ArgumentParser(
                 description="Given the generated schemas, create example records, or validate records. "
@@ -60,14 +62,17 @@ class MainExampleGenerator(object):
             arguments = parser.parse_args()
         elif isinstance(in_app, ExampleGeneratorArguments):
             arguments = in_app
+            just_initialize = in_app.just_initialize
         else:
             arguments = ExampleGeneratorArguments()
         AllSchemaProperties.reset()
         ReferenceValueExamples.reset()
         ReferenceValueExamples.initialize()
-        self.__errors = []
+        self.__errors = len(Logger.ERRORS)
         all_entities = []
         self.fragments = {}
+        if just_initialize:
+            return
         if arguments.v is None and arguments.e is None:
             we = WorkedExamples()
             all_jsons = we.get_jsons_to_validate()
@@ -112,12 +117,21 @@ class MainExampleGenerator(object):
                 self.__validate_spatial_catalogs(entity, schema, arguments)
                 Progress.increment_examples()
         AllSchemaProperties.report()
-        self.__errors = Logger.ERRORS
-        Logger.report(report_spelling=False)
+
+    @classmethod
+    def multi_record_validator(cls):
+        arguments = ExampleGeneratorArguments()
+        arguments.just_initialize = True
+        return cls(arguments)
+
+    def validate(self, record_path: str):
+        self.__errors = len(Logger.ERRORS)
+        record = Utility.load_json(record_path)
+        self.__validate_one_json_record(record)
 
     @property
-    def get_errors(self):
-        return self.__errors
+    def had_validation_errors(self) -> bool:
+        return len(Logger.ERRORS) > self.__errors
 
     @staticmethod
     def __log_resolution_error_for_kind(kind: str):

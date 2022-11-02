@@ -144,6 +144,7 @@ DataRuleDimensionType  →  NameAlias[].AliasNameTypeID
 DataRulePurposeType  →  NameAlias[].AliasNameTypeID
 DepositionGeometryType  →  NameAlias[].AliasNameTypeID
 DimensionType  →  NameAlias[].AliasNameTypeID
+DiscoverabilityBySearch  →  NameAlias[].AliasNameTypeID
 DiscretisationSchemeType  →  NameAlias[].AliasNameTypeID
 DocumentType  →  NameAlias[].AliasNameTypeID
 DomainType  →  NameAlias[].AliasNameTypeID
@@ -259,6 +260,7 @@ QualityDataRule  →  NameAlias[].AliasNameTypeID
 QualityDataRuleSet  →  NameAlias[].AliasNameTypeID
 QuantitativeAccuracyBand  →  NameAlias[].AliasNameTypeID
 ReasonTripType  →  NameAlias[].AliasNameTypeID
+ReferenceValueUpgradeLookUp  →  NameAlias[].AliasNameTypeID
 RepresentationRole  →  NameAlias[].AliasNameTypeID
 RepresentationType  →  NameAlias[].AliasNameTypeID
 ResourceCurationStatus  →  NameAlias[].AliasNameTypeID
@@ -281,6 +283,8 @@ SatelliteGeometry  →  NameAlias[].AliasNameTypeID
 SatelliteMission  →  NameAlias[].AliasNameTypeID
 SaturationMethodType  →  NameAlias[].AliasNameTypeID
 SchemaFormatType  →  NameAlias[].AliasNameTypeID
+SchemaUpgradeChain  →  NameAlias[].AliasNameTypeID
+SchemaUpgradeSpecification  →  NameAlias[].AliasNameTypeID
 SectionType  →  NameAlias[].AliasNameTypeID
 SecuritySchemeType  →  NameAlias[].AliasNameTypeID
 SeismicAcquisitionType  →  NameAlias[].AliasNameTypeID

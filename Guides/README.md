@@ -208,6 +208,9 @@
     * [Appendix D.3.4 `x-osdu-side-car-type-to` Side-Car Relationship](Chapters/93-OSDU-Schemas.md#appendix-d34-x-osdu-side-car-type-to-side-car-relationship)
     * [Appendix D.3.5 `x-osdu-schema-source` Source](Chapters/93-OSDU-Schemas.md#appendix-d35-x-osdu-schema-source-source)
     * [Appendix D.3.6 Other Decorators](Chapters/93-OSDU-Schemas.md#appendix-d36-other-decorators)
+  * [Appendix D.4 Schema Upgrade](Chapters/93-OSDU-Schemas.md#appendix-d4-schema-upgrade)
+    * [Appendix D.4.1 Schema Upgrade](Chapters/93-OSDU-Schemas.md#appendix-d41-schema-upgrade)
+    * [Appendix D.4.2 Reference Value Upgrade](Chapters/93-OSDU-Schemas.md#appendix-d42-reference-value-upgrade)
 
 # Appendix
 

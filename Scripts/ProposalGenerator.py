@@ -160,6 +160,8 @@ class ProposalGenerator(object):
         elif not self.__is_extension(schema):
             required = schema.get(Constants.REQUIRED, [])
             for k, p in prp.items():
+                if isinstance(p, bool) and k == Constants.ADDITIONAL_PROPERTIES:
+                    continue  # skip this, it will have been added in the Example column
                 record = self.__make_property_record(k, p, required)
                 self.workbook.add_record_to_sheet(ws, record, start_idx)
                 start_idx += 1
@@ -194,7 +196,7 @@ class ProposalGenerator(object):
 
     def __make_property_record(self, name: str, prp: dict, required: list) -> dict:
         result = {Pgc.REC_NAM: name}
-        if 'oneOf' in prp:
+        if isinstance(prp, dict)  and 'oneOf' in prp:
             Logger.error_abort('Error: Proposals do not support "oneOf" JSON keywords. '
                                'Please edit JSON in Authoring manually.')
         else:
@@ -226,9 +228,9 @@ class ProposalGenerator(object):
     def __get_dictionary_type(schema: dict, default_type: str) -> str:
         pattern_properties = schema.get(Constants.PATTERN_PROPERTIES)
         additional_properties = schema.get(Constants.ADDITIONAL_PROPERTIES)
-        if pattern_properties is not None:
+        if isinstance(pattern_properties, dict):
             return f'{default_type}/{Constants.PATTERN_PROPERTIES}'
-        elif additional_properties is not None:
+        elif isinstance(additional_properties, dict):
             return f'{default_type}/{Constants.ADDITIONAL_PROPERTIES}'
         return default_type
 
@@ -239,11 +241,14 @@ class ProposalGenerator(object):
         if relations is None:  # this is not a relationship, pattern needs to be merged with example
             pattern = prp.get(Constants.PATTERN)
             default = prp.get(Constants.DEFAULT)
+            additional_properties = prp.get(Constants.ADDITIONAL_PROPERTIES)
             ex = {}
             if pattern is not None:
                 ex[Constants.PATTERN] = pattern
             if default is not None:
                 ex[Constants.DEFAULT] = default
+            if additional_properties is not None and not additional_properties:
+                ex[Constants.ADDITIONAL_PROPERTIES] = False
             if ex:
                 if example != '':
                     ex[Constants.EXAMPLE] = example

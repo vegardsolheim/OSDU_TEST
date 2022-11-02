@@ -13,16 +13,12 @@ class AllSchemaProperties(object):
     def __init__(self, schema: dict):
         self.definitions = schema.get('definitions', {})
         self.all_properties = []
+        self.all_dictionaries = []
         self.suspicious_properties = []
         self.__traverse_dict(schema, '')
 
     def __traverse_dict(self, schema: dict, prefix):
-        prp = schema.get(Constants.PROPERTIES)
-        if prp and isinstance(prp, dict):
-            for k, v in prp.items():
-                n_pfx = f'{prefix}.{k}'
-                if isinstance(v, dict):
-                    self.__traverse_dict(v, n_pfx)
+        if self.__traverse_properties(schema, prefix):
             return
         items = schema.get(Constants.ITEMS)  # this catches arrays
         if items and isinstance(items, dict):
@@ -48,6 +44,21 @@ class AllSchemaProperties(object):
             for one in all_of:
                 self.__traverse_dict(one, prefix)
 
+    def __traverse_properties(self, schema: dict, prefix: str) -> bool:
+        prp = schema.get(Constants.PROPERTIES)
+        if prp and isinstance(prp, dict):
+            for k, v in prp.items():
+                n_pfx = f'{prefix}.{k}'
+                if isinstance(v, dict):
+                    self.__traverse_dict(v, n_pfx)
+            return True
+        for property_key in [Constants.PATTERN_PROPERTIES, Constants.ADDITIONAL_PROPERTIES]:
+            prp = schema.get(property_key)
+            if prp and isinstance(prp, dict):
+                if prefix not in self.all_dictionaries:
+                    self.all_dictionaries.append(prefix)
+                return True
+        return False
 
     def scan_record(self, record: dict, path: str):
         self.suspicious_properties = []
@@ -74,6 +85,9 @@ class AllSchemaProperties(object):
                     'Wgs84Coordinates.features[].properties' in prefix or \
                     'AsIngestedCoordinates.features[].properties' in prefix:
                 return
+            for dictionary in self.all_dictionaries:
+                if prefix.startswith(dictionary):
+                    return
             if prefix not in self.suspicious_properties:
                 self.suspicious_properties.append(prefix)
 
