@@ -1817,6 +1817,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Schema Format Type**<br>
   (OSDU entity type **SchemaFormatType** in group-type reference-data) Description: _Used to describe the type of schema formats._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--SchemaFormatType](../../E-R/reference-data/SchemaFormatType.1.0.0.md)
+<a name="Schema-Upgrade"></a>
+* **Schema Upgrade**<br>
+  (OSDU Platform, OSDU Data Definition) OSDU schemas and reference-data lists evolve. This requires maintenance of Storage records, which need to be upgraded to newer schema versions and superseded reference-data values. The [Schema Upgrade Service](https://community.opengroup.org/osdu/platform/system/reference/schema-upgrade) is serving that purpose.<br>
+    &rarr; _Schema Usage Guide:_ [Appendix D.4 Schema Upgrade](93-OSDU-Schemas.md#appendix-d4-schema-upgrade)   <br>&rarr; _OSDU types/schemas:_ [reference-data--SchemaUpgradeSpecification](../../E-R/reference-data/SchemaUpgradeSpecification.1.0.0.md), [reference-data--ReferenceValueUpgradeLookUp](../../E-R/reference-data/ReferenceValueUpgradeLookUp.1.0.0.md)
 <a name="Schema-Upgrade-Chain"></a>
 * **Schema Upgrade Chain**<br>
   (OSDU entity type **SchemaUpgradeChain** in group-type reference-data) Description: _Given a kind (via the Code/id), list the SchemaUpgradeSpecification ids, to which upgrade specifications exist and list the source kinds, which can ultimately be upgraded to the current (target) kind._<br>

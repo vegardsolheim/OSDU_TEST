@@ -157,8 +157,8 @@ the simple case. Typical cases are represented by `BitType`, here with two depre
   by <br> `partition-id:reference-data--BitType:RollerCone:` (PPDM)
 
 More complex cases arise when PPDM, for example, decides that one reference-value catalog is indeed a mixture and should
-be split into non-overlapping, normalised code sets. In this case, it can be required to migrate an 'old code' to one or
-more new values, which need to be assigned to different, likely new properties. An example is the OSDU list
+be split into non-overlapping, normalised code sets. In this case, it can be required to migrate an 'old code' to a new 
+value, which need to be assigned to different, likely new properties. An example is the OSDU list
 `AdditiveType`, which is split into two lists `AdditiveType` and `AdditiveRole`. A number of values previously
 in `AdditiveType` move to `AdditiveRole` instead. Such upgrades are complex as they require the upgrade process to not
 only find the values to change but also to figure out **_where_** the updated value needs to be assigned to, should the
@@ -265,9 +265,29 @@ of potential usages. In this case the usage is limited to one single entity, `Op
 
 A complex reference value update is required when, for example, a reference value list is normalized and split into
 multiple lists or deprecated and renamed to another reference value list. Such cases carry a flag
-`"IsComplexUpgrade": true`. Both cases are exercised by PPDM revisions:
-1. Reference list normalization: AdditiveType reworked to AdditiveType and AdditiveRole
-2. Deprecation of DrillingReasonType to LaheeClass.
+`"IsComplexUpgrade": true`, as in this example:
+
+<details>
+
+<summary>Reference Value LookUp of <code>AdditiveType</code>, Complex Reassignment.</summary>
+
+<OsduImportJSON>[Reference Value LookUp, AdditiveType, complex reassignment, full record](./records/AdditiveType-Upgrade.json#only.data.Code|Description|IsComplexUpgrade)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "Code": "AdditiveType",
+    "Description": "Reference value upgrade look-up table and usage references for AdditiveType.",
+    "IsComplexUpgrade": true
+  }
+}
+```
+</details>
+
+On an individual value level, there can still be simple swaps and complex swap-and-reassign cases or exclusive 
+swap-and-reassign. Both cases are exercised by PPDM revisions:
+1. Reference list normalization: AdditiveType reworked to AdditiveType and AdditiveRole (new).
+2. Deprecation of DrillingReasonType to LaheeClass (new).
 
 The following section uses the use case 1 as example. The second use case works exactly the same way.
 
