@@ -1,6 +1,6 @@
 {
   "x-osdu-license": "Copyright 2022, The Open Group \\nLicensed under the Apache License, Version 2.0 (the \"License\"); you may not use this file except in compliance with the License. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0 . Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License.",
-  "x-osdu-review-status": "Pending",
+  "x-osdu-review-status": "Accepted",
   "$id": "https://schema.osdu.opengroup.org/json/abstract/AbstractReferenceValueUpgrade.1.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "x-osdu-schema-source": "osdu:wks:AbstractReferenceValueUpgrade:1.0.0",
@@ -29,7 +29,7 @@
               "SearchModeID": {
                 "type": "string",
                 "title": "Search Mode ID",
-                "description": "This property defines the discoverability of the property in the data structure, which is important for array elements. Depending on the x-osdu-indexing declaration of the array, the property may be queries nested, flattened or not at all. Properties outside of nested structures will always be searchable.",
+                "description": "This property defines the discoverability of the property in the data structure, which is important for array elements. Depending on the x-osdu-indexing declaration of the array, the property may be queried nested, flattened or not at all. Properties outside of nested structures will always be searchable.",
                 "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-DiscoverabilityBySearch:[\\w\\-\\.\\:\\%]+:[0-9]*$",
                 "x-osdu-relationship": [
                   {
@@ -72,7 +72,7 @@
             "MigrateToKind": {
               "type": "string",
               "title": "Migrate to Kind",
-              "description": "Optional: Usually the mapping occurs in the same reference-data kind - then this property is absent. In exceptional cases, the different target kind is identified here. The UsingKinds of the target reference-data kind lists the respective property names, which should be populated. The kind gan be given without or with partial semantic version numbers.",
+              "description": "Optional: Usually the mapping occurs in the same reference-data kind - then this property is absent. In exceptional cases, the different target kind is identified here. The UsingKinds of the target reference-data kind lists the respective property names, which should be populated. The kind can be given without or with partial semantic version numbers.",
               "example": "osdu:wks:reference-data--BitType:",
               "pattern": "^[\\w\\-\\.]+:[\\w\\-\\.]+:reference-data--[\\w\\-\\.]+:([0-9]+)?(.[0-9]+)?(.[0-9]+)?$"
             },
