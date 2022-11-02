@@ -5,7 +5,7 @@ Please use the arrow keys on your keyboard or the scrollbar below the table to s
 
 There are some interdependencies between different reference value types, which require a specific manifest processing/loading sequence. This sequence is published in &rarr; [IngestionSequence](reference-data/IngestionSequence.json).
  
-**Youngest commit date for all manifests: 2022-10-31T07:47:15+00:00 UTC**
+**Youngest commit date for all manifests: 2022-11-02T11:53:39+00:00 UTC**
  
 |Reference Value Type (Schema Version)|Governance Model|Source Folder|Value Count|Commit SHA|Status|Workbook|Manifest<br>[Sequence No.]|Last Commit Date (UTC)|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -57,7 +57,7 @@ There are some interdependencies between different reference value types, which 
 |DataRulePurposeType:1.0.0|FIXED|Published|3|`c1d72417`|Committed|&rarr; [DataRulePurposeType.1.0.0.xlsx](../Published/DataRulePurposeType.1.0.0.xlsx)|&rarr; [DataRulePurposeType.1.0.0.json](reference-data/FIXED/DataRulePurposeType.1.0.0.json) [47]|<tt>2021&#8209;03&#8209;16T10:23:02</tt>|
 |DepositionGeometryType:1.0.0|OPEN|Published|4|`285303df`|Committed|&rarr; [DepositionGeometryType.1.0.0.xlsx](../Published/DepositionGeometryType.1.0.0.xlsx)|&rarr; [DepositionGeometryType.1.0.0.json](reference-data/OPEN/DepositionGeometryType.1.0.0.json) [48]|<tt>2022&#8209;01&#8209;06T08:31:36</tt>|
 |DimensionType:1.0.0|OPEN|Published|6|`38615b34`|Committed|&rarr; [DimensionType.1.0.0.xlsx](../Published/DimensionType.1.0.0.xlsx)|&rarr; [DimensionType.1.0.0.json](reference-data/OPEN/DimensionType.1.0.0.json) [49]|<tt>2021&#8209;02&#8209;25T14:18:48</tt>|
-|DiscoverabilityBySearch:1.0.0|FIXED|Authoring|4|`3b8c48cc`|Committed|&rarr; [DiscoverabilityBySearch.1.0.0.xlsx](../Authoring/DiscoverabilityBySearch.1.0.0.xlsx)|&rarr; [DiscoverabilityBySearch.1.0.0.json](reference-data/FIXED/DiscoverabilityBySearch.1.0.0.json) [50]|<tt>2022&#8209;10&#8209;23T08:37:36</tt>|
+|DiscoverabilityBySearch:1.0.0|FIXED|Published|4|`b6081fe8`|Committed|&rarr; [DiscoverabilityBySearch.1.0.0.xlsx](../Published/DiscoverabilityBySearch.1.0.0.xlsx)|&rarr; [DiscoverabilityBySearch.1.0.0.json](reference-data/FIXED/DiscoverabilityBySearch.1.0.0.json) [50]|<tt>2022&#8209;11&#8209;02T11:53:39</tt>|
 |DiscretisationSchemeType:1.0.0|OPEN|Published|3|`38615b34`|Committed|&rarr; [DiscretisationSchemeType.1.0.0.xlsx](../Published/DiscretisationSchemeType.1.0.0.xlsx)|&rarr; [DiscretisationSchemeType.1.0.0.json](reference-data/OPEN/DiscretisationSchemeType.1.0.0.json) [51]|<tt>2021&#8209;02&#8209;25T14:18:48</tt>|
 |DocumentType:1.0.0|LOCAL|Published|27|`c1d72417`|Committed|&rarr; [DocumentType.1.0.0.xlsx](../Published/DocumentType.1.0.0.xlsx)|&rarr; [DocumentType.1.0.0.json](reference-data/LOCAL/DocumentType.1.0.0.json) [52]|<tt>2021&#8209;03&#8209;16T10:23:02</tt>|
 |DomainType:1.0.0|FIXED|Published|3|`285303df`|Committed|&rarr; [DomainType.1.0.0.xlsx](../Published/DomainType.1.0.0.xlsx)|&rarr; [DomainType.1.0.0.json](reference-data/FIXED/DomainType.1.0.0.json) [53]|<tt>2022&#8209;01&#8209;06T08:31:36</tt>|

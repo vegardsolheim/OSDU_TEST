@@ -303,7 +303,7 @@
     "kind": "reference-data--DiscoverabilityBySearch:1.0.0",
     "Key": "DiscoverabilityBySearch.1.0.0",
     "FileName": "Manifests/reference-data/FIXED/DiscoverabilityBySearch.1.0.0.json",
-    "LastCommitDate": "2022-10-23T10:37:36+02:00"
+    "LastCommitDate": "2022-11-02T12:53:39+01:00"
   },
   {
     "kind": "reference-data--DiscretisationSchemeType:1.0.0",
