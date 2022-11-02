@@ -3,10 +3,10 @@
 
 [[_TOC_]]
 
-# ReferenceValueUpgradeLookUp [Status: Pending]
+# ReferenceValueUpgradeLookUp [Status: Accepted]
 ReferenceValueUpgradeLookUp provides a list of reference-data usages, associated to a look-up table from deprecated to superseded reference values.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--ReferenceValueUpgradeLookUp:1.0.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * Governance Authorities: osdu
 * Reference value type, governance model: LOCAL
 * Link to &rarr; [Proposal workbook ReferenceValueUpgradeLookUp.1.0.0.xlsx](../../Proposals/reference-data/ReferenceValueUpgradeLookUp.1.0.0.xlsx) — (the link is only navigable in the Member GitLab)

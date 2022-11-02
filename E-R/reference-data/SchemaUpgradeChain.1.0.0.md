@@ -3,10 +3,10 @@
 
 [[_TOC_]]
 
-# SchemaUpgradeChain [Status: Pending]
+# SchemaUpgradeChain [Status: Accepted]
 Given a kind (via the Code/id), list the SchemaUpgradeSpecification ids, to which upgrade specifications exist and list the source kinds, which can ultimately be upgraded to the current (target) kind.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--SchemaUpgradeChain:1.0.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: LOCAL
 * Link to &rarr; [Proposal workbook SchemaUpgradeChain.1.0.0.xlsx](../../Proposals/reference-data/SchemaUpgradeChain.1.0.0.xlsx) — (the link is only navigable in the Member GitLab)

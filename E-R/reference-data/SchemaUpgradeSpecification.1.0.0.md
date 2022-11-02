@@ -3,10 +3,10 @@
 
 [[_TOC_]]
 
-# SchemaUpgradeSpecification [Status: Pending]
+# SchemaUpgradeSpecification [Status: Accepted]
 A reference list containing schema upgrade specifications feeding the OSDU schema upgrade service.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--SchemaUpgradeSpecification:1.0.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: LOCAL
 * Link to &rarr; [Proposal workbook SchemaUpgradeSpecification.1.0.0.xlsx](../../Proposals/reference-data/SchemaUpgradeSpecification.1.0.0.xlsx) — (the link is only navigable in the Member GitLab)
