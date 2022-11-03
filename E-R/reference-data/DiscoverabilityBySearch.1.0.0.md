@@ -127,17 +127,17 @@ The enumeration of different levels of query discoverability from simple queries
 
 # Reference Values for DiscoverabilityBySearch.1.0.0
 
-* Status: Authoring
+* Status: Published
 * Governance: FIXED
 * The table below shows all 4 values in the reference-values repository's manifest.
 
 
 |`id` with prefix `namespace:reference-data--DiscoverabilityBySearch:`|Code|Name|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
-|None|None|None|The property in context is located in an object inside an array, which is not indexed, see https://community.opengroup.org/osdu/platform/system/search-service/-/blob/master/docs/tutorial/ArrayOfObjects.md#default-1.|OSDU|Workbook Authoring/DiscoverabilityBySearch.1.0.0.xlsx; commit SHA 3b8c48cc.|2022-10-23T10:37:36+02:00|
-|QueryFlattened|QueryFlattened|Query Flattened|The property in context is located in an object inside an array, which is indexed as flattened&#x27;, see https://community.opengroup.org/osdu/platform/system/search-service/-/blob/master/docs/tutorial/ArrayOfObjects.md#flattened-queries.|OSDU|Workbook Authoring/DiscoverabilityBySearch.1.0.0.xlsx; commit SHA 3b8c48cc.|2022-10-23T10:37:36+02:00|
-|QueryNested|QueryNested |Query Nested |The property in context is located in an object inside an array, which is indexed as &#x27;nested&#x27;, see https://community.opengroup.org/osdu/platform/system/search-service/-/blob/master/docs/tutorial/ArrayOfObjects.md#nested-queries.|OSDU|Workbook Authoring/DiscoverabilityBySearch.1.0.0.xlsx; commit SHA 3b8c48cc.|2022-10-23T10:37:36+02:00|
-|QuerySimple|QuerySimple|Query Simple|The property in context is not part of an array of objects and is discoverable via simple queries, see https://community.opengroup.org/osdu/platform/system/search-service/-/blob/master/docs/tutorial/SearchService.md#text-queries.|OSDU|Workbook Authoring/DiscoverabilityBySearch.1.0.0.xlsx; commit SHA 3b8c48cc.|2022-10-23T10:37:36+02:00|
+|None|None|None|The property in context is located in an object inside an array, which is not indexed, see https://community.opengroup.org/osdu/platform/system/search-service/-/blob/master/docs/tutorial/ArrayOfObjects.md#default-1.|OSDU|Workbook Published/DiscoverabilityBySearch.1.0.0.xlsx; commit SHA b6081fe8.|2022-11-02T12:53:39+01:00|
+|QueryFlattened|QueryFlattened|Query Flattened|The property in context is located in an object inside an array, which is indexed as flattened&#x27;, see https://community.opengroup.org/osdu/platform/system/search-service/-/blob/master/docs/tutorial/ArrayOfObjects.md#flattened-queries.|OSDU|Workbook Published/DiscoverabilityBySearch.1.0.0.xlsx; commit SHA b6081fe8.|2022-11-02T12:53:39+01:00|
+|QueryNested|QueryNested |Query Nested |The property in context is located in an object inside an array, which is indexed as &#x27;nested&#x27;, see https://community.opengroup.org/osdu/platform/system/search-service/-/blob/master/docs/tutorial/ArrayOfObjects.md#nested-queries.|OSDU|Workbook Published/DiscoverabilityBySearch.1.0.0.xlsx; commit SHA b6081fe8.|2022-11-02T12:53:39+01:00|
+|QuerySimple|QuerySimple|Query Simple|The property in context is not part of an array of objects and is discoverable via simple queries, see https://community.opengroup.org/osdu/platform/system/search-service/-/blob/master/docs/tutorial/SearchService.md#text-queries.|OSDU|Workbook Published/DiscoverabilityBySearch.1.0.0.xlsx; commit SHA b6081fe8.|2022-11-02T12:53:39+01:00|
 
 
  

@@ -7,6 +7,7 @@
 The shared properties for a bin grid.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractBinGrid:1.0.0`
 * Schema status: PUBLISHED
+* **Superseded by** &rarr; [`osdu:wks:AbstractBinGrid:1.1.0`](AbstractBinGrid.1.1.0.md)
 * Link to &rarr; [Authoring Schema AbstractBinGrid.1.0.0.json](../../Authoring/abstract/AbstractBinGrid.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractBinGrid.1.0.0.json](../../Generated/abstract/AbstractBinGrid.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource AbstractBinGrid.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//abstract/AbstractBinGrid.1.0.0.json)

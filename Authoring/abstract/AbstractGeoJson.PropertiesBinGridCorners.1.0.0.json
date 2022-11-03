@@ -1,0 +1,50 @@
+{
+  "x-osdu-review-status": "Pending",
+  "$id": "https://schema.osdu.opengroup.org/json/abstract/AbstractGeoJson.PropertiesBinGridCorners.1.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "AbstractGeoJson.PropertiesBinGridCorners",
+  "description": "A compact BinGrid corner point annotation, which is used to validate orthogonality and linearity of a BinGrid. It associates the BinGrid corner coordinates to the inline and crossline number.",
+  "type": "object",
+  "properties": {
+    "Kind": {
+      "type": "string",
+      "title": "Kind",
+      "description": "The actual Kind of schema fragment AbstractGeoJson.PropertiesBinGridCorners",
+      "enum": [
+        "osdu:wks:AbstractGeoJson.PropertiesBinGridCorners:1.0.0"
+      ]
+    },
+    "PointProperties": {
+      "type": "array",
+      "title": "Point Properties",
+      "description": "Corner point information for each point in the Feature/AnyCrsFeature.",
+      "items": {
+        "type": "object",
+        "title": "PointProperties",
+        "properties": {
+          "Inline": {
+            "type": "number",
+            "title": "Inline Number",
+            "description": "The inline number associated with the bin location (usually an integer) number. Mandatory.",
+            "example": 9745
+          },
+          "Crossline": {
+            "type": "number",
+            "title": "Crossline Number",
+            "description": "The crossline number associated with the bin location (usually an integer) number. Mandatory.",
+            "example": 1692
+          },
+          "Label": {
+            "type": "string",
+            "title": "Label",
+            "description": "An optional label string associated to the corner point.",
+            "example": "I:9742,C:1692"
+          }
+        }
+      }
+    }
+  },
+  "required": [
+    "Kind"
+  ]
+}

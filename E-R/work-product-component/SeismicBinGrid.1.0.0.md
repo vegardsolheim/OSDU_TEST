@@ -9,6 +9,7 @@ A representation of the surface positions for each subsurface node in a set of p
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Supported formats: `P6/11`, `csv`
+* **Superseded by** &rarr; [`osdu:wks:work-product-component--SeismicBinGrid:1.1.0`](SeismicBinGrid.1.1.0.md)
 * Link to &rarr; [Authoring Schema SeismicBinGrid.1.0.0.json](../../Authoring/work-product-component/SeismicBinGrid.1.0.0.json)
 * Link to &rarr; [Generated Schema SeismicBinGrid.1.0.0.json](../../Generated/work-product-component/SeismicBinGrid.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource SeismicBinGrid.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//work-product-component/SeismicBinGrid.1.0.0.json)
@@ -237,6 +238,7 @@ A representation of the surface positions for each subsurface node in a set of p
 | Referred to by | [GenericImage.1.0.0](GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](GeoReferencedImage.1.0.0.md) | SharedBinGridID | one |  |
 | Referred to by | [GeoReferencedImage.1.0.0](GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
+| Referred to by | [GeoReferencedImage.1.1.0](GeoReferencedImage.1.1.0.md) | SharedBinGridID | one |  |
 | Referred to by | [PersistedCollection.1.0.0](PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [ProcessedInSAR.1.0.0](ProcessedInSAR.1.0.0.md) | RawInSARID | one | Untyped relationship |
 | Referred to by | [Seismic3DInterpretationSet.1.0.0](../master-data/Seismic3DInterpretationSet.1.0.0.md) | SeismicBinGridID | one |  |
