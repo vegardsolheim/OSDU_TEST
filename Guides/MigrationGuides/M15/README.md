@@ -35,6 +35,11 @@ is presented in the individual migration pages:
 * One new property in `osdu:wks:master-data--ConnectedSourceDataJob:1.2.0`, details in 
   [this page](ConnectedSourceDataJob.1.1.0.md).
 
+## Well Delivery
+
+* Value type corrections for [`OperationsReport:1.2.0`](OperationsReport.1.1.0.md), combined with a number of title and
+  description improvements.
+
 # Links
 
 * [Back to Migration Guides](../README.md)
