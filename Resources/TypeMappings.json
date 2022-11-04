@@ -1,4 +1,12 @@
 {
+  "Additive Role": {
+    "AliasName": "PPDM List Name",
+    "OSDU": "AdditiveRole"
+  },
+  "Additive Type": {
+    "AliasName": "PPDM List Name",
+    "OSDU": "AdditiveType"
+  },
   "Agreement Type": {
     "AliasName": "PPDM Alias/Alternate Name",
     "OSDU": "AgreementType"
@@ -63,6 +71,10 @@
     "AliasName": "PPDM List Name",
     "OSDU": "BitType"
   },
+  "Drilling Reason Type": {
+    "AliasName": "PPDM List Name",
+    "OSDU": "DrillingReasonType"
+  },
   "Environment": {
     "AliasName": "PPDM Alias/Alternate Name",
     "OSDU": "OperatingEnvironment"
@@ -78,6 +90,10 @@
   "Geological basin type": {
     "AliasName": "PPDM Alias/Alternate Name",
     "OSDU": "BasinType"
+  },
+  "Lahee Class": {
+    "AliasName": "PPDM List Name",
+    "OSDU": "LaheeClass"
   },
   "Life Cycle": {
     "AliasName": "PPDM List Name",
@@ -134,6 +150,10 @@
   "Quality Data Rule Set": {
     "AliasName": "PPDM List Name",
     "OSDU": "DataRuleDimensionType"
+  },
+  "R_ADDITIVE_TYPE": {
+    "AliasName": "PPDM Table Name",
+    "OSDU": "AdditiveType"
   },
   "R_BA_TYPE": {
     "AliasName": "PPDM Table Name",

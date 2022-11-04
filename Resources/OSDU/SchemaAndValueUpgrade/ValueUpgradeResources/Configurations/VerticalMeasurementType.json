@@ -1,0 +1,77 @@
+{
+  "{{NAMESPACE}}:reference-data--VerticalMeasurementType:AP:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--VerticalMeasurementType:ArbitraryPoint:"
+  },
+  "{{NAMESPACE}}:reference-data--VerticalMeasurementType:CF:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--VerticalMeasurementType:CasingHeadFlange:"
+  },
+  "{{NAMESPACE}}:reference-data--VerticalMeasurementType:CH:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--VerticalMeasurementType:CasingHeadFlange:"
+  },
+  "{{NAMESPACE}}:reference-data--VerticalMeasurementType:CO:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--VerticalMeasurementType:Conductor:"
+  },
+  "{{NAMESPACE}}:reference-data--VerticalMeasurementType:CV:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--VerticalMeasurementType:SwabValve:"
+  },
+  "{{NAMESPACE}}:reference-data--VerticalMeasurementType:DF:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--VerticalMeasurementType:DrillFloor:"
+  },
+  "{{NAMESPACE}}:reference-data--VerticalMeasurementType:ES:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--VerticalMeasurementType:EllipsoidSurface:"
+  },
+  "{{NAMESPACE}}:reference-data--VerticalMeasurementType:FCS:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--VerticalMeasurementType:FluidContactSurface:"
+  },
+  "{{NAMESPACE}}:reference-data--VerticalMeasurementType:GR:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--VerticalMeasurementType:GroundLevel:"
+  },
+  "{{NAMESPACE}}:reference-data--VerticalMeasurementType:KB:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--VerticalMeasurementType:KellyBushing:"
+  },
+  "{{NAMESPACE}}:reference-data--VerticalMeasurementType:KOP:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--VerticalMeasurementType:KickOffPoint:"
+  },
+  "{{NAMESPACE}}:reference-data--VerticalMeasurementType:LAT:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--VerticalMeasurementType:LowestAstronomicalTide:"
+  },
+  "{{NAMESPACE}}:reference-data--VerticalMeasurementType:MSL:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--VerticalMeasurementType:MeanSeaLevel:"
+  },
+  "{{NAMESPACE}}:reference-data--VerticalMeasurementType:PBD:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--VerticalMeasurementType:PlugBackDepth:"
+  },
+  "{{NAMESPACE}}:reference-data--VerticalMeasurementType:PT:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--VerticalMeasurementType:CasingHeadFlange:"
+  },
+  "{{NAMESPACE}}:reference-data--VerticalMeasurementType:RB:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--VerticalMeasurementType:KellyBushing:"
+  },
+  "{{NAMESPACE}}:reference-data--VerticalMeasurementType:RF:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--VerticalMeasurementType:DrillFloor:"
+  },
+  "{{NAMESPACE}}:reference-data--VerticalMeasurementType:RT:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--VerticalMeasurementType:RotaryTable:"
+  },
+  "{{NAMESPACE}}:reference-data--VerticalMeasurementType:SF:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--VerticalMeasurementType:Seafloor:"
+  },
+  "{{NAMESPACE}}:reference-data--VerticalMeasurementType:SRD:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--VerticalMeasurementType:SeismicReferenceDatum:"
+  },
+  "{{NAMESPACE}}:reference-data--VerticalMeasurementType:TBF:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--VerticalMeasurementType:TopBottomFlange:"
+  },
+  "{{NAMESPACE}}:reference-data--VerticalMeasurementType:TC:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--VerticalMeasurementType:TopCellar:"
+  },
+  "{{NAMESPACE}}:reference-data--VerticalMeasurementType:TD:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--VerticalMeasurementType:TotalDepth:"
+  },
+  "{{NAMESPACE}}:reference-data--VerticalMeasurementType:TH:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--VerticalMeasurementType:TubingHeadFlange:"
+  },
+  "{{NAMESPACE}}:reference-data--VerticalMeasurementType:TIP:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--VerticalMeasurementType:TieInPoint:"
+  }
+}

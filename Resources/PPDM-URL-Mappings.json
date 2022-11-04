@@ -1,4 +1,10 @@
 {
+  "AdditiveRole.1.0.0": [
+    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Additive_Role"
+  ],
+  "AdditiveType.1.0.1": [
+    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Additive_Type"
+  ],
   "AgreementType.1.0.0": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Contract Type"
   ],
@@ -29,8 +35,16 @@
   "DataRuleDimensionType.1.0.0": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Quality Data Rule Set"
   ],
+  "DrillingReasonType.1.0.0": [
+    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname="
+  ],
   "FacilityStateType.1.0.0": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Life Cycle"
+  ],
+  "LaheeClass.1.0.0": [
+    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Lahee_Class",
+    "https://www.searchanddiscovery.com/documents/murray/index.htm",
+    "https://www.searchanddiscovery.com/documents/murray/index.htm"
   ],
   "ObligationType.1.0.0": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Contract Provision Condition"
@@ -84,7 +98,7 @@
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Well_Datum_Type"
   ],
   "WellBusinessIntention.1.0.0": [
-    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Business Intention"
+    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname="
   ],
   "WellBusinessIntentionOutcome.1.0.0": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Outcome"
