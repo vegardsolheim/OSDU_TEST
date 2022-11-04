@@ -5,7 +5,7 @@ Please use the arrow keys on your keyboard or the scrollbar below the table to s
 
 There are some interdependencies between different reference value types, which require a specific manifest processing/loading sequence. This sequence is published in &rarr; [IngestionSequence](reference-data/IngestionSequence.json).
  
-**Youngest commit date for all manifests: 2022-11-02T11:53:39+00:00 UTC**
+**Youngest commit date for all manifests: 2022-11-04T16:50:56+00:00 UTC**
  
 |Reference Value Type (Schema Version)|Governance Model|Source Folder|Value Count|Commit SHA|Status|Workbook|Manifest<br>[Sequence No.]|Last Commit Date (UTC)|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -65,7 +65,7 @@ There are some interdependencies between different reference value types, which 
 |DrillingReasonType:1.0.0|OPEN|Published|8|`52b6c8b9`|Committed|&rarr; [DrillingReasonType.1.0.0.xlsx](../Published/DrillingReasonType.1.0.0.xlsx)<br>&nbsp;&nbsp;&nbsp;&nbsp;&rarr; [PPDM Association URL<br>_(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=)|&rarr; [DrillingReasonType.1.0.0.json](reference-data/OPEN/DrillingReasonType.1.0.0.json) [55]|<tt>2022&#8209;10&#8209;21T10:23:39</tt>|
 |EncodingFormatType:1.0.0|OPEN|Published|10|`2a4694e4`|Committed|&rarr; [EncodingFormatType.1.0.0.xlsx](../Published/EncodingFormatType.1.0.0.xlsx)|&rarr; [EncodingFormatType.1.0.0.json](reference-data/OPEN/EncodingFormatType.1.0.0.json) [56]|<tt>2021&#8209;08&#8209;16T05:46:09</tt>|
 |ExistenceKind:1.0.0|OPEN|Published|8|`c1d72417`|Committed|&rarr; [ExistenceKind.1.0.0.xlsx](../Published/ExistenceKind.1.0.0.xlsx)|&rarr; [ExistenceKind.1.0.0.json](reference-data/OPEN/ExistenceKind.1.0.0.json) [57]|<tt>2021&#8209;03&#8209;16T10:23:02</tt>|
-|ExternalCatalogNamespace:1.0.0|LOCAL|Published|2|`54e89405`|Committed|&rarr; [ExternalCatalogNamespace.1.0.0.xlsx](../Published/ExternalCatalogNamespace.1.0.0.xlsx)|&rarr; [ExternalCatalogNamespace.1.0.0.json](reference-data/LOCAL/ExternalCatalogNamespace.1.0.0.json) [58]|<tt>2022&#8209;02&#8209;05T14:50:17</tt>|
+|ExternalCatalogNamespace:1.0.0|LOCAL|Published|3|`7046ecc9`|Committed|&rarr; [ExternalCatalogNamespace.1.0.0.xlsx](../Published/ExternalCatalogNamespace.1.0.0.xlsx)|&rarr; [ExternalCatalogNamespace.1.0.0.json](reference-data/LOCAL/ExternalCatalogNamespace.1.0.0.json) [58]|<tt>2022&#8209;11&#8209;04T16:50:56</tt>|
 |ExternalReferenceValueMapping:1.0.0|LOCAL|Authoring|17|`31fa9aaf`|Committed|&rarr; [ExternalReferenceValueMapping.1.0.0.xlsx](../Authoring/ExternalReferenceValueMapping.1.0.0.xlsx)|&rarr; [ExternalReferenceValueMapping.1.0.0.json](reference-data/LOCAL/ExternalReferenceValueMapping.1.0.0.json) [262]|<tt>2022&#8209;10&#8209;14T15:16:48</tt>|
 |ExternalUnitOfMeasure:1.0.0|LOCAL|Published|589|`54e89405`|Committed|&rarr; [ExternalUnitOfMeasure.1.0.0.xlsx](../Published/ExternalUnitOfMeasure.1.0.0.xlsx)|&rarr; [ExternalUnitOfMeasure.1.0.0.json](reference-data/LOCAL/ExternalUnitOfMeasure.1.0.0.json) [60]|<tt>2022&#8209;02&#8209;05T14:50:17</tt>|
 |ExternalUnitQuantity:1.0.0|LOCAL|Published|164|`54e89405`|Committed|&rarr; [ExternalUnitQuantity.1.0.0.xlsx](../Published/ExternalUnitQuantity.1.0.0.xlsx)|&rarr; [ExternalUnitQuantity.1.0.0.json](reference-data/LOCAL/ExternalUnitQuantity.1.0.0.json) [59]|<tt>2022&#8209;02&#8209;05T14:50:17</tt>|
