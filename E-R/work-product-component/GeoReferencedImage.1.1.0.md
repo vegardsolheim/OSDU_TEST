@@ -8,6 +8,7 @@ An image representation which contains a coordinate reference system or relates 
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--GeoReferencedImage:1.1.0`
 * Schema status: DEVELOPMENT
 * Governance Authorities: OSDU
+* **Migration Guide** [`osdu:wks:work-product-component--GeoReferencedImage:1.0.0` &rarr; `osdu:wks:work-product-component--GeoReferencedImage:1.1.0`](../../Guides/MigrationGuides/M15/GeoReferencedImage.1.0.0.md)
 * Link to &rarr; [Proposal workbook GeoReferencedImage.1.1.0.xlsx](../../Proposals/work-product-component/GeoReferencedImage.1.1.0.xlsx) — (the link is only navigable in the Member GitLab)
 * Link to &rarr; [Authoring Schema GeoReferencedImage.1.1.0.json](../../Authoring/work-product-component/GeoReferencedImage.1.1.0.json)
 * Link to &rarr; [Generated Schema GeoReferencedImage.1.1.0.json](../../Generated/work-product-component/GeoReferencedImage.1.1.0.json)
