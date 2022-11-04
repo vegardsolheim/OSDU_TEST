@@ -8510,7 +8510,7 @@
             "Name": "Oil and gas exploration and production."
           }
         },
-        "RevisionDate": "2020-03-14T00:00:00+00:00",
+        "RevisionDate": "2022-01-14T00:00:00+00:00",
         "SourceCRS": {
           "AuthorityCode": {
             "Authority": "EPSG",
@@ -13262,7 +13262,7 @@
             "BoundingBoxNorthBoundLatitude": 51.56,
             "BoundingBoxSouthBoundLatitude": 41.15,
             "BoundingBoxWestBoundLongitude": -9.86,
-            "Description": "France - onshore and offshore, mainland and Corsica.",
+            "Description": "France - onshore and offshore, mainland and Corsica (France m\u00e9tropolitaine including Corsica).",
             "Name": "France"
           },
           "Name": "France",
@@ -13306,7 +13306,7 @@
               "BoundingBoxNorthBoundLatitude": 51.56,
               "BoundingBoxSouthBoundLatitude": 41.15,
               "BoundingBoxWestBoundLongitude": -9.86,
-              "Description": "France - onshore and offshore, mainland and Corsica.",
+              "Description": "France - onshore and offshore, mainland and Corsica (France m\u00e9tropolitaine including Corsica).",
               "Name": "France"
             },
             "Name": "France",
@@ -13701,7 +13701,7 @@
               "Authority": "EPSG",
               "Code": 2601
             },
-            "BoundingBoxEastBoundLongitude": 38.0,
+            "BoundingBoxEastBoundLongitude": 38.01,
             "BoundingBoxNorthBoundLatitude": 84.73,
             "BoundingBoxSouthBoundLatitude": 62.0,
             "BoundingBoxWestBoundLongitude": -3.35,
@@ -13745,7 +13745,7 @@
                 "Authority": "EPSG",
                 "Code": 2601
               },
-              "BoundingBoxEastBoundLongitude": 38.0,
+              "BoundingBoxEastBoundLongitude": 38.01,
               "BoundingBoxNorthBoundLatitude": 84.73,
               "BoundingBoxSouthBoundLatitude": 62.0,
               "BoundingBoxWestBoundLongitude": -3.35,
@@ -13778,11 +13778,11 @@
                       62.0
                     ],
                     [
-                      38.0,
+                      38.01,
                       62.0
                     ],
                     [
-                      38.0,
+                      38.01,
                       84.73
                     ],
                     [
@@ -14889,7 +14889,7 @@
             "BoundingBoxNorthBoundLatitude": 43.45,
             "BoundingBoxSouthBoundLatitude": 34.42,
             "BoundingBoxWestBoundLongitude": 25.62,
-            "Description": "Turkey - onshore and offshore.",
+            "Description": "T\u00fcrkiye (Turkey) - onshore and offshore.",
             "Name": "Turkey"
           },
           "Name": "Turkey",
@@ -14933,7 +14933,7 @@
               "BoundingBoxNorthBoundLatitude": 43.45,
               "BoundingBoxSouthBoundLatitude": 34.42,
               "BoundingBoxWestBoundLongitude": 25.62,
-              "Description": "Turkey - onshore and offshore.",
+              "Description": "T\u00fcrkiye (Turkey) - onshore and offshore.",
               "Name": "Turkey"
             },
             "Name": "Turkey",
@@ -16364,7 +16364,7 @@
               "Authority": "EPSG",
               "Code": 1297
             },
-            "BoundingBoxEastBoundLongitude": 38.0,
+            "BoundingBoxEastBoundLongitude": 38.01,
             "BoundingBoxNorthBoundLatitude": 84.73,
             "BoundingBoxSouthBoundLatitude": 34.88,
             "BoundingBoxWestBoundLongitude": -10.56,
@@ -16408,7 +16408,7 @@
                 "Authority": "EPSG",
                 "Code": 1297
               },
-              "BoundingBoxEastBoundLongitude": 38.0,
+              "BoundingBoxEastBoundLongitude": 38.01,
               "BoundingBoxNorthBoundLatitude": 84.73,
               "BoundingBoxSouthBoundLatitude": 34.88,
               "BoundingBoxWestBoundLongitude": -10.56,
@@ -16441,11 +16441,11 @@
                       34.88
                     ],
                     [
-                      38.0,
+                      38.01,
                       34.88
                     ],
                     [
-                      38.0,
+                      38.01,
                       84.73
                     ],
                     [
@@ -35052,7 +35052,7 @@
             "BoundingBoxEastBoundLongitude": -65.69,
             "BoundingBoxNorthBoundLatitude": 49.38,
             "BoundingBoxSouthBoundLatitude": 23.81,
-            "BoundingBoxWestBoundLongitude": -129.16,
+            "BoundingBoxWestBoundLongitude": -129.17,
             "Description": "United States (USA) - CONUS including EEZ - onshore and offshore - Alabama; Arizona; Arkansas; California; Colorado; Connecticut; Delaware; Florida; Georgia; Idaho; Illinois; Indiana; Iowa; Kansas; Kentucky; Louisiana; Maine; Maryland; Massachusetts; Michigan; Minnesota; Mississippi; Missouri; Montana; Nebraska; Nevada; New Hampshire; New Jersey; New Mexico; New York; North Carolina; North Dakota; Ohio; Oklahoma; Oregon; Pennsylvania; Rhode Island; South Carolina; South Dakota; Tennessee; Texas; Utah; Vermont; Virginia; Washington; West Virginia; Wisconsin; Wyoming. US Gulf of Mexico (GoM) OCS.",
             "Name": "USA - CONUS including EEZ"
           },
@@ -35096,7 +35096,7 @@
               "BoundingBoxEastBoundLongitude": -65.69,
               "BoundingBoxNorthBoundLatitude": 49.38,
               "BoundingBoxSouthBoundLatitude": 23.81,
-              "BoundingBoxWestBoundLongitude": -129.16,
+              "BoundingBoxWestBoundLongitude": -129.17,
               "Description": "United States (USA) - CONUS including EEZ - onshore and offshore - Alabama; Arizona; Arkansas; California; Colorado; Connecticut; Delaware; Florida; Georgia; Idaho; Illinois; Indiana; Iowa; Kansas; Kentucky; Louisiana; Maine; Maryland; Massachusetts; Michigan; Minnesota; Mississippi; Missouri; Montana; Nebraska; Nevada; New Hampshire; New Jersey; New Mexico; New York; North Carolina; North Dakota; Ohio; Oklahoma; Oregon; Pennsylvania; Rhode Island; South Carolina; South Dakota; Tennessee; Texas; Utah; Vermont; Virginia; Washington; West Virginia; Wisconsin; Wyoming. US Gulf of Mexico (GoM) OCS.",
               "Name": "USA - CONUS including EEZ"
             },
@@ -35122,7 +35122,7 @@
                 "coordinates": [
                   [
                     [
-                      -129.16,
+                      -129.17,
                       23.81
                     ],
                     [
@@ -35134,11 +35134,11 @@
                       49.38
                     ],
                     [
-                      -129.16,
+                      -129.17,
                       49.38
                     ],
                     [
-                      -129.16,
+                      -129.17,
                       23.81
                     ]
                   ]
@@ -40592,9 +40592,9 @@
               "Code": 1264
             },
             "BoundingBoxEastBoundLongitude": 1.92,
-            "BoundingBoxNorthBoundLatitude": 60.935,
-            "BoundingBoxSouthBoundLatitude": 49.797,
-            "BoundingBoxWestBoundLongitude": -8.818,
+            "BoundingBoxNorthBoundLatitude": 60.94,
+            "BoundingBoxSouthBoundLatitude": 49.79,
+            "BoundingBoxWestBoundLongitude": -8.82,
             "Description": "United Kingdom (UK) - Great Britain - England and Wales onshore, Scotland onshore and Western Isles nearshore including Sea of the Hebrides and The Minch; Isle of Man onshore.",
             "Name": "UK - Great Britain onshore and nearshore; Isle of Man"
           },
@@ -40636,9 +40636,9 @@
                 "Code": 1264
               },
               "BoundingBoxEastBoundLongitude": 1.92,
-              "BoundingBoxNorthBoundLatitude": 60.935,
-              "BoundingBoxSouthBoundLatitude": 49.797,
-              "BoundingBoxWestBoundLongitude": -8.818,
+              "BoundingBoxNorthBoundLatitude": 60.94,
+              "BoundingBoxSouthBoundLatitude": 49.79,
+              "BoundingBoxWestBoundLongitude": -8.82,
               "Description": "United Kingdom (UK) - Great Britain - England and Wales onshore, Scotland onshore and Western Isles nearshore including Sea of the Hebrides and The Minch; Isle of Man onshore.",
               "Name": "UK - Great Britain onshore and nearshore; Isle of Man"
             },
@@ -40664,24 +40664,24 @@
                 "coordinates": [
                   [
                     [
-                      -8.818,
-                      49.797
+                      -8.82,
+                      49.79
                     ],
                     [
                       1.92,
-                      49.797
+                      49.79
                     ],
                     [
                       1.92,
-                      60.935
+                      60.94
                     ],
                     [
-                      -8.818,
-                      60.935
+                      -8.82,
+                      60.94
                     ],
                     [
-                      -8.818,
-                      49.797
+                      -8.82,
+                      49.79
                     ]
                   ]
                 ]
@@ -52451,6 +52451,4843 @@
                     [
                       -58.08,
                       1.83
+                    ]
+                  ]
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--CoordinateTransformation:EQUINOR::3000005",
+      "kind": "osdu:wks:reference-data--CoordinateTransformation:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Accuracy": 10.0,
+        "Code": "3000005",
+        "CodeAsNumber": 3000005,
+        "CodeSpace": "EQUINOR",
+        "CoordinateTransformationType": "Transformation",
+        "CoordTfmVersion": "Statoil",
+        "ID": "EQUINOR::3000005",
+        "Kind": "Transformation",
+        "Method": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 9603
+          },
+          "Name": "Geocentric translations (geog2D domain)"
+        },
+        "Name": "ST_Aratu_WGS84_PernambucoParaiba_T3000005",
+        "PreferredUsage": {
+          "AuthorityCode": {
+            "Authority": "EQUINOR",
+            "Code": 40000249
+          },
+          "Extent": {
+            "AuthorityCode": {
+              "Authority": "EPSG",
+              "Code": 3697
+            },
+            "BoundingBoxEastBoundLongitude": -29.13,
+            "BoundingBoxNorthBoundLatitude": -4.6,
+            "BoundingBoxSouthBoundLatitude": -10.17,
+            "BoundingBoxWestBoundLongitude": -35.1,
+            "Description": "Brazil - offshore - Paraiba-Pernambuco basin.",
+            "Name": "Brazil - Paraiba-Pernambuco"
+          },
+          "Name": "Brazil - Paraiba-Pernambuco",
+          "Scope": {
+            "AuthorityCode": {
+              "Authority": "EPSG",
+              "Code": 1136
+            },
+            "Name": "Oil and gas exploration and production."
+          }
+        },
+        "RevisionDate": "2017-11-02T00:00:00+00:00",
+        "SourceCRS": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 4208
+          },
+          "Name": "Aratu",
+          "SourceCRSID": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:Geographic2D:EPSG::4208:"
+        },
+        "TargetCRS": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 4326
+          },
+          "Name": "WGS 84",
+          "TargetCRSID": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:Geographic2D:EPSG::4326:"
+        },
+        "Usages": [
+          {
+            "AuthorityCode": {
+              "Authority": "EQUINOR",
+              "Code": 40000249
+            },
+            "Extent": {
+              "AuthorityCode": {
+                "Authority": "EPSG",
+                "Code": 3697
+              },
+              "BoundingBoxEastBoundLongitude": -29.13,
+              "BoundingBoxNorthBoundLatitude": -4.6,
+              "BoundingBoxSouthBoundLatitude": -10.17,
+              "BoundingBoxWestBoundLongitude": -35.1,
+              "Description": "Brazil - offshore - Paraiba-Pernambuco basin.",
+              "Name": "Brazil - Paraiba-Pernambuco"
+            },
+            "Name": "Brazil - Paraiba-Pernambuco",
+            "Scope": {
+              "AuthorityCode": {
+                "Authority": "EPSG",
+                "Code": 1136
+              },
+              "Name": "Oil and gas exploration and production."
+            }
+          }
+        ],
+        "Variant": 0,
+        "Wgs84Coordinates": {
+          "type": "FeatureCollection",
+          "features": [
+            {
+              "type": "Feature",
+              "properties": {},
+              "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                  [
+                    [
+                      -35.1,
+                      -10.17
+                    ],
+                    [
+                      -29.13,
+                      -10.17
+                    ],
+                    [
+                      -29.13,
+                      -4.6
+                    ],
+                    [
+                      -35.1,
+                      -4.6
+                    ],
+                    [
+                      -35.1,
+                      -10.17
+                    ]
+                  ]
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--CoordinateTransformation:EQUINOR::3000006",
+      "kind": "osdu:wks:reference-data--CoordinateTransformation:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Accuracy": 10.0,
+        "Code": "3000006",
+        "CodeAsNumber": 3000006,
+        "CodeSpace": "EQUINOR",
+        "CoordinateTransformationType": "Transformation",
+        "CoordTfmVersion": "Statoil",
+        "ID": "EQUINOR::3000006",
+        "Kind": "Transformation",
+        "Method": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 9603
+          },
+          "Name": "Geocentric translations (geog2D domain)"
+        },
+        "Name": "ST_Aratu_WGS84_PotiguarCeara_T3000006",
+        "PreferredUsage": {
+          "AuthorityCode": {
+            "Authority": "EQUINOR",
+            "Code": 40000250
+          },
+          "Extent": {
+            "AuthorityCode": {
+              "Authority": "EPSG",
+              "Code": 3698
+            },
+            "BoundingBoxEastBoundLongitude": -26.0,
+            "BoundingBoxNorthBoundLatitude": 4.26,
+            "BoundingBoxSouthBoundLatitude": -6.5,
+            "BoundingBoxWestBoundLongitude": -44.79,
+            "Description": "Brazil - offshore - Potiguar, Ceara and Barreirinhas basins.",
+            "Name": "Brazil - Potiguar, Ceara and Barreirinhas"
+          },
+          "Name": "Brazil - Potiguar, Ceara and Barreirinhas",
+          "Scope": {
+            "AuthorityCode": {
+              "Authority": "EPSG",
+              "Code": 1136
+            },
+            "Name": "Oil and gas exploration and production."
+          }
+        },
+        "RevisionDate": "2022-06-06T00:00:00+00:00",
+        "SourceCRS": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 4208
+          },
+          "Name": "Aratu",
+          "SourceCRSID": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:Geographic2D:EPSG::4208:"
+        },
+        "TargetCRS": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 4326
+          },
+          "Name": "WGS 84",
+          "TargetCRSID": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:Geographic2D:EPSG::4326:"
+        },
+        "Usages": [
+          {
+            "AuthorityCode": {
+              "Authority": "EQUINOR",
+              "Code": 40000250
+            },
+            "Extent": {
+              "AuthorityCode": {
+                "Authority": "EPSG",
+                "Code": 3698
+              },
+              "BoundingBoxEastBoundLongitude": -26.0,
+              "BoundingBoxNorthBoundLatitude": 4.26,
+              "BoundingBoxSouthBoundLatitude": -6.5,
+              "BoundingBoxWestBoundLongitude": -44.79,
+              "Description": "Brazil - offshore - Potiguar, Ceara and Barreirinhas basins.",
+              "Name": "Brazil - Potiguar, Ceara and Barreirinhas"
+            },
+            "Name": "Brazil - Potiguar, Ceara and Barreirinhas",
+            "Scope": {
+              "AuthorityCode": {
+                "Authority": "EPSG",
+                "Code": 1136
+              },
+              "Name": "Oil and gas exploration and production."
+            }
+          }
+        ],
+        "Variant": 0,
+        "Wgs84Coordinates": {
+          "type": "FeatureCollection",
+          "features": [
+            {
+              "type": "Feature",
+              "properties": {},
+              "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                  [
+                    [
+                      -44.79,
+                      -6.5
+                    ],
+                    [
+                      -26.0,
+                      -6.5
+                    ],
+                    [
+                      -26.0,
+                      4.26
+                    ],
+                    [
+                      -44.79,
+                      4.26
+                    ],
+                    [
+                      -44.79,
+                      -6.5
+                    ]
+                  ]
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--CoordinateTransformation:EQUINOR::3000004",
+      "kind": "osdu:wks:reference-data--CoordinateTransformation:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Accuracy": 10.0,
+        "Code": "3000004",
+        "CodeAsNumber": 3000004,
+        "CodeSpace": "EQUINOR",
+        "CoordinateTransformationType": "Transformation",
+        "CoordTfmVersion": "Statoil",
+        "ID": "EQUINOR::3000004",
+        "Kind": "Transformation",
+        "Method": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 9603
+          },
+          "Name": "Geocentric translations (geog2D domain)"
+        },
+        "Name": "ST_Aratu_WGS84_SergipeAlagoas_T3000004",
+        "PreferredUsage": {
+          "AuthorityCode": {
+            "Authority": "EQUINOR",
+            "Code": 40000248
+          },
+          "Extent": {
+            "AuthorityCode": {
+              "Authority": "EPSG",
+              "Code": 3696
+            },
+            "BoundingBoxEastBoundLongitude": -32.01,
+            "BoundingBoxNorthBoundLatitude": -8.73,
+            "BoundingBoxSouthBoundLatitude": -13.58,
+            "BoundingBoxWestBoundLongitude": -37.34,
+            "Description": "Brazil - offshore - Sergipe and Alagoas basins.",
+            "Name": "Brazil - Sergipe and Alagoas"
+          },
+          "Name": "Brazil - Sergipe and Alagoas",
+          "Scope": {
+            "AuthorityCode": {
+              "Authority": "EPSG",
+              "Code": 1136
+            },
+            "Name": "Oil and gas exploration and production."
+          }
+        },
+        "RevisionDate": "2022-02-15T00:00:00+00:00",
+        "SourceCRS": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 4208
+          },
+          "Name": "Aratu",
+          "SourceCRSID": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:Geographic2D:EPSG::4208:"
+        },
+        "TargetCRS": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 4326
+          },
+          "Name": "WGS 84",
+          "TargetCRSID": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:Geographic2D:EPSG::4326:"
+        },
+        "Usages": [
+          {
+            "AuthorityCode": {
+              "Authority": "EQUINOR",
+              "Code": 40000248
+            },
+            "Extent": {
+              "AuthorityCode": {
+                "Authority": "EPSG",
+                "Code": 3696
+              },
+              "BoundingBoxEastBoundLongitude": -32.01,
+              "BoundingBoxNorthBoundLatitude": -8.73,
+              "BoundingBoxSouthBoundLatitude": -13.58,
+              "BoundingBoxWestBoundLongitude": -37.34,
+              "Description": "Brazil - offshore - Sergipe and Alagoas basins.",
+              "Name": "Brazil - Sergipe and Alagoas"
+            },
+            "Name": "Brazil - Sergipe and Alagoas",
+            "Scope": {
+              "AuthorityCode": {
+                "Authority": "EPSG",
+                "Code": 1136
+              },
+              "Name": "Oil and gas exploration and production."
+            }
+          }
+        ],
+        "Variant": 0,
+        "Wgs84Coordinates": {
+          "type": "FeatureCollection",
+          "features": [
+            {
+              "type": "Feature",
+              "properties": {},
+              "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                  [
+                    [
+                      -37.34,
+                      -13.58
+                    ],
+                    [
+                      -32.01,
+                      -13.58
+                    ],
+                    [
+                      -32.01,
+                      -8.73
+                    ],
+                    [
+                      -37.34,
+                      -8.73
+                    ],
+                    [
+                      -37.34,
+                      -13.58
+                    ]
+                  ]
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--CoordinateTransformation:EQUINOR::3000027",
+      "kind": "osdu:wks:reference-data--CoordinateTransformation:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Accuracy": 10.0,
+        "Code": "3000027",
+        "CodeAsNumber": 3000027,
+        "CodeSpace": "EQUINOR",
+        "CoordinateTransformationType": "Transformation",
+        "CoordTfmVersion": "Equinor",
+        "ID": "EQUINOR::3000027",
+        "Kind": "Transformation",
+        "Method": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 9603
+          },
+          "Name": "Geocentric translations (geog2D domain)"
+        },
+        "Name": "ST_CampoInchauspe_WGS84_T3000027",
+        "PreferredUsage": {
+          "AuthorityCode": {
+            "Authority": "EQUINOR",
+            "Code": 40000271
+          },
+          "Extent": {
+            "AuthorityCode": {
+              "Authority": "EPSG",
+              "Code": 1033
+            },
+            "BoundingBoxEastBoundLongitude": -52.63,
+            "BoundingBoxNorthBoundLatitude": -21.78,
+            "BoundingBoxSouthBoundLatitude": -58.41,
+            "BoundingBoxWestBoundLongitude": -73.59,
+            "Description": "Argentina - onshore and offshore.",
+            "Name": "Argentina"
+          },
+          "Name": "Argentina",
+          "Scope": {
+            "AuthorityCode": {
+              "Authority": "EPSG",
+              "Code": 1136
+            },
+            "Name": "Oil and gas exploration and production."
+          }
+        },
+        "RevisionDate": "2018-07-31T00:00:00+00:00",
+        "SourceCRS": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 4221
+          },
+          "Name": "Campo Inchauspe",
+          "SourceCRSID": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:Geographic2D:EPSG::4221:"
+        },
+        "TargetCRS": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 4326
+          },
+          "Name": "WGS 84",
+          "TargetCRSID": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:Geographic2D:EPSG::4326:"
+        },
+        "Usages": [
+          {
+            "AuthorityCode": {
+              "Authority": "EQUINOR",
+              "Code": 40000271
+            },
+            "Extent": {
+              "AuthorityCode": {
+                "Authority": "EPSG",
+                "Code": 1033
+              },
+              "BoundingBoxEastBoundLongitude": -52.63,
+              "BoundingBoxNorthBoundLatitude": -21.78,
+              "BoundingBoxSouthBoundLatitude": -58.41,
+              "BoundingBoxWestBoundLongitude": -73.59,
+              "Description": "Argentina - onshore and offshore.",
+              "Name": "Argentina"
+            },
+            "Name": "Argentina",
+            "Scope": {
+              "AuthorityCode": {
+                "Authority": "EPSG",
+                "Code": 1136
+              },
+              "Name": "Oil and gas exploration and production."
+            }
+          }
+        ],
+        "Variant": 0,
+        "Wgs84Coordinates": {
+          "type": "FeatureCollection",
+          "features": [
+            {
+              "type": "Feature",
+              "properties": {},
+              "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                  [
+                    [
+                      -73.59,
+                      -58.41
+                    ],
+                    [
+                      -52.63,
+                      -58.41
+                    ],
+                    [
+                      -52.63,
+                      -21.78
+                    ],
+                    [
+                      -73.59,
+                      -21.78
+                    ],
+                    [
+                      -73.59,
+                      -58.41
+                    ]
+                  ]
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--CoordinateTransformation:EQUINOR::3000029",
+      "kind": "osdu:wks:reference-data--CoordinateTransformation:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Accuracy": 5.0,
+        "Code": "3000029",
+        "CodeAsNumber": 3000029,
+        "CodeSpace": "EQUINOR",
+        "CoordinateTransformationType": "Transformation",
+        "CoordTfmVersion": "Equinor",
+        "Description": "Custom transformation created with parameters as defined in survey SAUZALITO_SUR_3D. Domain of validity is defined as the survey bounding box.",
+        "ID": "EQUINOR::3000029",
+        "Kind": "Transformation",
+        "Method": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 9603
+          },
+          "Name": "Geocentric translations (geog2D domain)"
+        },
+        "Name": "ST_CampoInchauspe_WGS84_T3000029",
+        "PreferredUsage": {
+          "AuthorityCode": {
+            "Authority": "EQUINOR",
+            "Code": 40000273
+          },
+          "Extent": {
+            "AuthorityCode": {
+              "Authority": "EQUINOR",
+              "Code": 1000396
+            },
+            "BoundingBoxEastBoundLongitude": -68.85,
+            "BoundingBoxNorthBoundLatitude": -37.45,
+            "BoundingBoxSouthBoundLatitude": -38.08,
+            "BoundingBoxWestBoundLongitude": -69.24,
+            "Description": "Relates to the area of custom defined transformation for SAUZALITO_SUR_3D",
+            "Name": "ST_2100407_South America - Argentina_SAUZALITO_SUR_3D"
+          },
+          "Name": "ST_2100407_South America - Argentina_SAUZALITO_SUR_3D",
+          "Scope": {
+            "AuthorityCode": {
+              "Authority": "EPSG",
+              "Code": 1136
+            },
+            "Name": "Oil and gas exploration and production."
+          }
+        },
+        "RevisionDate": "2022-02-15T00:00:00+00:00",
+        "SourceCRS": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 4221
+          },
+          "Name": "Campo Inchauspe",
+          "SourceCRSID": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:Geographic2D:EPSG::4221:"
+        },
+        "TargetCRS": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 4326
+          },
+          "Name": "WGS 84",
+          "TargetCRSID": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:Geographic2D:EPSG::4326:"
+        },
+        "Usages": [
+          {
+            "AuthorityCode": {
+              "Authority": "EQUINOR",
+              "Code": 40000273
+            },
+            "Extent": {
+              "AuthorityCode": {
+                "Authority": "EQUINOR",
+                "Code": 1000396
+              },
+              "BoundingBoxEastBoundLongitude": -68.85,
+              "BoundingBoxNorthBoundLatitude": -37.45,
+              "BoundingBoxSouthBoundLatitude": -38.08,
+              "BoundingBoxWestBoundLongitude": -69.24,
+              "Description": "Relates to the area of custom defined transformation for SAUZALITO_SUR_3D",
+              "Name": "ST_2100407_South America - Argentina_SAUZALITO_SUR_3D"
+            },
+            "Name": "ST_2100407_South America - Argentina_SAUZALITO_SUR_3D",
+            "Scope": {
+              "AuthorityCode": {
+                "Authority": "EPSG",
+                "Code": 1136
+              },
+              "Name": "Oil and gas exploration and production."
+            }
+          }
+        ],
+        "Variant": 0,
+        "Wgs84Coordinates": {
+          "type": "FeatureCollection",
+          "features": [
+            {
+              "type": "Feature",
+              "properties": {},
+              "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                  [
+                    [
+                      -69.24,
+                      -38.08
+                    ],
+                    [
+                      -68.85,
+                      -38.08
+                    ],
+                    [
+                      -68.85,
+                      -37.45
+                    ],
+                    [
+                      -69.24,
+                      -37.45
+                    ],
+                    [
+                      -69.24,
+                      -38.08
+                    ]
+                  ]
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--CoordinateTransformation:EQUINOR::3000028",
+      "kind": "osdu:wks:reference-data--CoordinateTransformation:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Accuracy": 2.0,
+        "Code": "3000028",
+        "CodeAsNumber": 3000028,
+        "CodeSpace": "EQUINOR",
+        "CoordinateTransformationType": "Transformation",
+        "CoordTfmVersion": "Equinor",
+        "ID": "EQUINOR::3000028",
+        "Kind": "Transformation",
+        "Method": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 9603
+          },
+          "Name": "Geocentric translations (geog2D domain)"
+        },
+        "Name": "ST_ChosMalal1914_WGS84_T3000028",
+        "PreferredUsage": {
+          "AuthorityCode": {
+            "Authority": "EQUINOR",
+            "Code": 40000272
+          },
+          "Extent": {
+            "AuthorityCode": {
+              "Authority": "EPSG",
+              "Code": 1292
+            },
+            "BoundingBoxEastBoundLongitude": -66.52,
+            "BoundingBoxNorthBoundLatitude": -34.26,
+            "BoundingBoxSouthBoundLatitude": -40.17,
+            "BoundingBoxWestBoundLongitude": -71.19,
+            "Description": "Argentina - Neuquen province.",
+            "Name": "Argentina - Neuquen province"
+          },
+          "Name": "Argentina - Neuquen province",
+          "Scope": {
+            "AuthorityCode": {
+              "Authority": "EPSG",
+              "Code": 1136
+            },
+            "Name": "Oil and gas exploration and production."
+          }
+        },
+        "RevisionDate": "2018-07-31T00:00:00+00:00",
+        "SourceCRS": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 4160
+          },
+          "Name": "Chos Malal 1914",
+          "SourceCRSID": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:Geographic2D:EPSG::4160:"
+        },
+        "TargetCRS": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 4326
+          },
+          "Name": "WGS 84",
+          "TargetCRSID": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:Geographic2D:EPSG::4326:"
+        },
+        "Usages": [
+          {
+            "AuthorityCode": {
+              "Authority": "EQUINOR",
+              "Code": 40000272
+            },
+            "Extent": {
+              "AuthorityCode": {
+                "Authority": "EPSG",
+                "Code": 1292
+              },
+              "BoundingBoxEastBoundLongitude": -66.52,
+              "BoundingBoxNorthBoundLatitude": -34.26,
+              "BoundingBoxSouthBoundLatitude": -40.17,
+              "BoundingBoxWestBoundLongitude": -71.19,
+              "Description": "Argentina - Neuquen province.",
+              "Name": "Argentina - Neuquen province"
+            },
+            "Name": "Argentina - Neuquen province",
+            "Scope": {
+              "AuthorityCode": {
+                "Authority": "EPSG",
+                "Code": 1136
+              },
+              "Name": "Oil and gas exploration and production."
+            }
+          }
+        ],
+        "Variant": 0,
+        "Wgs84Coordinates": {
+          "type": "FeatureCollection",
+          "features": [
+            {
+              "type": "Feature",
+              "properties": {},
+              "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                  [
+                    [
+                      -71.19,
+                      -40.17
+                    ],
+                    [
+                      -66.52,
+                      -40.17
+                    ],
+                    [
+                      -66.52,
+                      -34.26
+                    ],
+                    [
+                      -71.19,
+                      -34.26
+                    ],
+                    [
+                      -71.19,
+                      -40.17
+                    ]
+                  ]
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--CoordinateTransformation:EQUINOR::3000041",
+      "kind": "osdu:wks:reference-data--CoordinateTransformation:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Accuracy": 11.0,
+        "Code": "3000041",
+        "CodeAsNumber": 3000041,
+        "CodeSpace": "EQUINOR",
+        "CoordinateTransformationType": "Transformation",
+        "CoordTfmVersion": "TOT-Arg Neu",
+        "Description": "Concatenated operation EPSG:8517 implemented as single-step transformation.",
+        "ID": "EQUINOR::3000041",
+        "Kind": "Transformation",
+        "Method": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 9603
+          },
+          "Name": "Geocentric translations (geog2D domain)"
+        },
+        "Name": "ST_ChosMalal1914_WGS84_T8517",
+        "PreferredUsage": {
+          "AuthorityCode": {
+            "Authority": "EQUINOR",
+            "Code": 400000267
+          },
+          "Extent": {
+            "AuthorityCode": {
+              "Authority": "EPSG",
+              "Code": 2325
+            },
+            "BoundingBoxEastBoundLongitude": -68.25,
+            "BoundingBoxNorthBoundLatitude": -37.5,
+            "BoundingBoxSouthBoundLatitude": -38.75,
+            "BoundingBoxWestBoundLongitude": -69.5,
+            "Description": "Argentina - Neuquen province - Auca Mahuida area.",
+            "Name": "Argentina - Neuquen province Auca Mahuida area"
+          },
+          "Name": "Argentina - Neuquen province Auca Mahuida area",
+          "Scope": {
+            "AuthorityCode": {
+              "Authority": "EPSG",
+              "Code": 1136
+            },
+            "Name": "Oil and gas exploration and production."
+          }
+        },
+        "RevisionDate": "2022-02-15T00:00:00+00:00",
+        "SourceCRS": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 4160
+          },
+          "Name": "Chos Malal 1914",
+          "SourceCRSID": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:Geographic2D:EPSG::4160:"
+        },
+        "TargetCRS": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 4326
+          },
+          "Name": "WGS 84",
+          "TargetCRSID": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:Geographic2D:EPSG::4326:"
+        },
+        "Usages": [
+          {
+            "AuthorityCode": {
+              "Authority": "EQUINOR",
+              "Code": 400000267
+            },
+            "Extent": {
+              "AuthorityCode": {
+                "Authority": "EPSG",
+                "Code": 2325
+              },
+              "BoundingBoxEastBoundLongitude": -68.25,
+              "BoundingBoxNorthBoundLatitude": -37.5,
+              "BoundingBoxSouthBoundLatitude": -38.75,
+              "BoundingBoxWestBoundLongitude": -69.5,
+              "Description": "Argentina - Neuquen province - Auca Mahuida area.",
+              "Name": "Argentina - Neuquen province Auca Mahuida area"
+            },
+            "Name": "Argentina - Neuquen province Auca Mahuida area",
+            "Scope": {
+              "AuthorityCode": {
+                "Authority": "EPSG",
+                "Code": 1136
+              },
+              "Name": "Oil and gas exploration and production."
+            }
+          }
+        ],
+        "Variant": 0,
+        "Wgs84Coordinates": {
+          "type": "FeatureCollection",
+          "features": [
+            {
+              "type": "Feature",
+              "properties": {},
+              "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                  [
+                    [
+                      -69.5,
+                      -38.75
+                    ],
+                    [
+                      -68.25,
+                      -38.75
+                    ],
+                    [
+                      -68.25,
+                      -37.5
+                    ],
+                    [
+                      -69.5,
+                      -37.5
+                    ],
+                    [
+                      -69.5,
+                      -38.75
+                    ]
+                  ]
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--CoordinateTransformation:EQUINOR::3000037",
+      "kind": "osdu:wks:reference-data--CoordinateTransformation:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Accuracy": 1.5,
+        "Code": "3000037",
+        "CodeAsNumber": 3000037,
+        "CodeSpace": "EQUINOR",
+        "CoordinateTransformationType": "Transformation",
+        "CoordTfmVersion": "NMA-Nor N65 1991",
+        "Description": "Replaced by codes 8569 and 1612 in 1997 and 2001. Concatenated operation EPSG:8047 implemented as single-step transformation.",
+        "ID": "EQUINOR::3000037",
+        "Kind": "Transformation",
+        "Method": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 9606
+          },
+          "Name": "Position Vector transformation (geog2D domain)"
+        },
+        "Name": "ST_ED50_WGS84_N65_T8047",
+        "PreferredUsage": {
+          "AuthorityCode": {
+            "Authority": "EQUINOR",
+            "Code": 400000292
+          },
+          "Extent": {
+            "AuthorityCode": {
+              "Authority": "EPSG",
+              "Code": 2332
+            },
+            "BoundingBoxEastBoundLongitude": 38.01,
+            "BoundingBoxNorthBoundLatitude": 84.73,
+            "BoundingBoxSouthBoundLatitude": 65.0,
+            "BoundingBoxWestBoundLongitude": -3.35,
+            "Description": "Norway - offshore north of 65\u00b0N. Also Svalbard.",
+            "Name": "Norway - offshore north of 65\u00b0N; Svalbard"
+          },
+          "Name": "Norway - offshore north of 65\u00b0N; Svalbard",
+          "Scope": {
+            "AuthorityCode": {
+              "Authority": "EPSG",
+              "Code": 1136
+            },
+            "Name": "Oil and gas exploration and production."
+          }
+        },
+        "RevisionDate": "2022-02-25T00:00:00+00:00",
+        "SourceCRS": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 4230
+          },
+          "Name": "ED50",
+          "SourceCRSID": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:Geographic2D:EPSG::4230:"
+        },
+        "TargetCRS": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 4326
+          },
+          "Name": "WGS 84",
+          "TargetCRSID": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:Geographic2D:EPSG::4326:"
+        },
+        "Usages": [
+          {
+            "AuthorityCode": {
+              "Authority": "EQUINOR",
+              "Code": 400000292
+            },
+            "Extent": {
+              "AuthorityCode": {
+                "Authority": "EPSG",
+                "Code": 2332
+              },
+              "BoundingBoxEastBoundLongitude": 38.01,
+              "BoundingBoxNorthBoundLatitude": 84.73,
+              "BoundingBoxSouthBoundLatitude": 65.0,
+              "BoundingBoxWestBoundLongitude": -3.35,
+              "Description": "Norway - offshore north of 65\u00b0N. Also Svalbard.",
+              "Name": "Norway - offshore north of 65\u00b0N; Svalbard"
+            },
+            "Name": "Norway - offshore north of 65\u00b0N; Svalbard",
+            "Scope": {
+              "AuthorityCode": {
+                "Authority": "EPSG",
+                "Code": 1136
+              },
+              "Name": "Oil and gas exploration and production."
+            }
+          }
+        ],
+        "Variant": 0,
+        "Wgs84Coordinates": {
+          "type": "FeatureCollection",
+          "features": [
+            {
+              "type": "Feature",
+              "properties": {},
+              "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                  [
+                    [
+                      -3.35,
+                      65.0
+                    ],
+                    [
+                      38.01,
+                      65.0
+                    ],
+                    [
+                      38.01,
+                      84.73
+                    ],
+                    [
+                      -3.35,
+                      84.73
+                    ],
+                    [
+                      -3.35,
+                      65.0
+                    ]
+                  ]
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--CoordinateTransformation:EQUINOR::3000017",
+      "kind": "osdu:wks:reference-data--CoordinateTransformation:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Accuracy": 50.0,
+        "Code": "3000017",
+        "CodeAsNumber": 3000017,
+        "CodeSpace": "EQUINOR",
+        "CoordinateTransformationType": "Transformation",
+        "CoordTfmVersion": "Statoil",
+        "Description": "Code 208020 in Statoil Data Bank",
+        "ID": "EQUINOR::3000017",
+        "Kind": "Transformation",
+        "Method": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 9603
+          },
+          "Name": "Geocentric translations (geog2D domain)"
+        },
+        "Name": "ST_ED50_WGS84_T3000017",
+        "PreferredUsage": {
+          "AuthorityCode": {
+            "Authority": "EQUINOR",
+            "Code": 40000261
+          },
+          "Extent": {
+            "AuthorityCode": {
+              "Authority": "EQUINOR",
+              "Code": 1000037
+            },
+            "BoundingBoxEastBoundLongitude": -11.23,
+            "BoundingBoxNorthBoundLatitude": 59.28,
+            "BoundingBoxSouthBoundLatitude": 49.6,
+            "BoundingBoxWestBoundLongitude": -21.78,
+            "Description": "Rockall Bank, Porcupine High, Porcupine Basin",
+            "Name": "ST_1100125_Europe - Ireland_Rockall Bank and Porcupine Basin"
+          },
+          "Name": "ST_1100125_Europe - Ireland_Rockall Bank and Porcupine Basin",
+          "Scope": {
+            "AuthorityCode": {
+              "Authority": "EPSG",
+              "Code": 1136
+            },
+            "Name": "Oil and gas exploration and production."
+          }
+        },
+        "RevisionDate": "2017-08-17T00:00:00+00:00",
+        "SourceCRS": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 4230
+          },
+          "Name": "ED50",
+          "SourceCRSID": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:Geographic2D:EPSG::4230:"
+        },
+        "TargetCRS": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 4326
+          },
+          "Name": "WGS 84",
+          "TargetCRSID": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:Geographic2D:EPSG::4326:"
+        },
+        "Usages": [
+          {
+            "AuthorityCode": {
+              "Authority": "EQUINOR",
+              "Code": 40000261
+            },
+            "Extent": {
+              "AuthorityCode": {
+                "Authority": "EQUINOR",
+                "Code": 1000037
+              },
+              "BoundingBoxEastBoundLongitude": -11.23,
+              "BoundingBoxNorthBoundLatitude": 59.28,
+              "BoundingBoxSouthBoundLatitude": 49.6,
+              "BoundingBoxWestBoundLongitude": -21.78,
+              "Description": "Rockall Bank, Porcupine High, Porcupine Basin",
+              "Name": "ST_1100125_Europe - Ireland_Rockall Bank and Porcupine Basin"
+            },
+            "Name": "ST_1100125_Europe - Ireland_Rockall Bank and Porcupine Basin",
+            "Scope": {
+              "AuthorityCode": {
+                "Authority": "EPSG",
+                "Code": 1136
+              },
+              "Name": "Oil and gas exploration and production."
+            }
+          }
+        ],
+        "Variant": 0,
+        "Wgs84Coordinates": {
+          "type": "FeatureCollection",
+          "features": [
+            {
+              "type": "Feature",
+              "properties": {},
+              "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                  [
+                    [
+                      -21.78,
+                      49.6
+                    ],
+                    [
+                      -11.23,
+                      49.6
+                    ],
+                    [
+                      -11.23,
+                      59.28
+                    ],
+                    [
+                      -21.78,
+                      59.28
+                    ],
+                    [
+                      -21.78,
+                      49.6
+                    ]
+                  ]
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--CoordinateTransformation:EQUINOR::3000035",
+      "kind": "osdu:wks:reference-data--CoordinateTransformation:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Accuracy": 999.0,
+        "Code": "3000035",
+        "CodeAsNumber": 3000035,
+        "CodeSpace": "EQUINOR",
+        "CoordinateTransformationType": "Transformation",
+        "CoordTfmVersion": "Equinor",
+        "Description": "To be used for datasets for Libyan survey LY04CGG-0606ST only.",
+        "ID": "EQUINOR::3000035",
+        "Kind": "Transformation",
+        "Method": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 9603
+          },
+          "Name": "Geocentric translations (geog2D domain)"
+        },
+        "Name": "ST_ED50_WGS84_T3000035",
+        "PreferredUsage": {
+          "AuthorityCode": {
+            "Authority": "EQUINOR",
+            "Code": 400000374
+          },
+          "Extent": {
+            "AuthorityCode": {
+              "Authority": "EQUINOR",
+              "Code": 1000473
+            },
+            "BoundingBoxEastBoundLongitude": 26.21,
+            "BoundingBoxNorthBoundLatitude": 35.23,
+            "BoundingBoxSouthBoundLatitude": 30.31,
+            "BoundingBoxWestBoundLongitude": 11.53,
+            "Description": "Libya - LY04CGG-0606ST",
+            "Name": "ST_2100446_Africa - Libya_LY04CGG-0606ST"
+          },
+          "Name": "ST_2100446_Africa - Libya_LY04CGG-0606ST",
+          "Scope": {
+            "AuthorityCode": {
+              "Authority": "EPSG",
+              "Code": 1136
+            },
+            "Name": "Oil and gas exploration and production."
+          }
+        },
+        "RevisionDate": "2022-01-28T00:00:00+00:00",
+        "SourceCRS": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 4230
+          },
+          "Name": "ED50",
+          "SourceCRSID": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:Geographic2D:EPSG::4230:"
+        },
+        "TargetCRS": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 4326
+          },
+          "Name": "WGS 84",
+          "TargetCRSID": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:Geographic2D:EPSG::4326:"
+        },
+        "Usages": [
+          {
+            "AuthorityCode": {
+              "Authority": "EQUINOR",
+              "Code": 400000374
+            },
+            "Extent": {
+              "AuthorityCode": {
+                "Authority": "EQUINOR",
+                "Code": 1000473
+              },
+              "BoundingBoxEastBoundLongitude": 26.21,
+              "BoundingBoxNorthBoundLatitude": 35.23,
+              "BoundingBoxSouthBoundLatitude": 30.31,
+              "BoundingBoxWestBoundLongitude": 11.53,
+              "Description": "Libya - LY04CGG-0606ST",
+              "Name": "ST_2100446_Africa - Libya_LY04CGG-0606ST"
+            },
+            "Name": "ST_2100446_Africa - Libya_LY04CGG-0606ST",
+            "Scope": {
+              "AuthorityCode": {
+                "Authority": "EPSG",
+                "Code": 1136
+              },
+              "Name": "Oil and gas exploration and production."
+            }
+          }
+        ],
+        "Variant": 0,
+        "Wgs84Coordinates": {
+          "type": "FeatureCollection",
+          "features": [
+            {
+              "type": "Feature",
+              "properties": {},
+              "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                  [
+                    [
+                      11.53,
+                      30.31
+                    ],
+                    [
+                      26.21,
+                      30.31
+                    ],
+                    [
+                      26.21,
+                      35.23
+                    ],
+                    [
+                      11.53,
+                      35.23
+                    ],
+                    [
+                      11.53,
+                      30.31
+                    ]
+                  ]
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--CoordinateTransformation:EQUINOR::3000003",
+      "kind": "osdu:wks:reference-data--CoordinateTransformation:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Accuracy": 10.0,
+        "Code": "3000003",
+        "CodeAsNumber": 3000003,
+        "CodeSpace": "EQUINOR",
+        "CoordinateTransformationType": "Transformation",
+        "CoordTfmVersion": "Statoil",
+        "ID": "EQUINOR::3000003",
+        "Kind": "Transformation",
+        "Method": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 9603
+          },
+          "Name": "Geocentric translations (geog2D domain)"
+        },
+        "Name": "ST_ED50ED77_WGS84_T3000003",
+        "PreferredUsage": {
+          "AuthorityCode": {
+            "Authority": "EQUINOR",
+            "Code": 40000247
+          },
+          "Extent": {
+            "AuthorityCode": {
+              "Authority": "EPSG",
+              "Code": 1123
+            },
+            "BoundingBoxEastBoundLongitude": 63.34,
+            "BoundingBoxNorthBoundLatitude": 39.78,
+            "BoundingBoxSouthBoundLatitude": 23.34,
+            "BoundingBoxWestBoundLongitude": 44.03,
+            "Description": "Iran - onshore and offshore.",
+            "Name": "Iran"
+          },
+          "Name": "Iran",
+          "Scope": {
+            "AuthorityCode": {
+              "Authority": "EPSG",
+              "Code": 1136
+            },
+            "Name": "Oil and gas exploration and production."
+          }
+        },
+        "RevisionDate": "2017-08-17T00:00:00+00:00",
+        "SourceCRS": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 4154
+          },
+          "Name": "ED50(ED77)",
+          "SourceCRSID": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:Geographic2D:EPSG::4154:"
+        },
+        "TargetCRS": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 4326
+          },
+          "Name": "WGS 84",
+          "TargetCRSID": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:Geographic2D:EPSG::4326:"
+        },
+        "Usages": [
+          {
+            "AuthorityCode": {
+              "Authority": "EQUINOR",
+              "Code": 40000247
+            },
+            "Extent": {
+              "AuthorityCode": {
+                "Authority": "EPSG",
+                "Code": 1123
+              },
+              "BoundingBoxEastBoundLongitude": 63.34,
+              "BoundingBoxNorthBoundLatitude": 39.78,
+              "BoundingBoxSouthBoundLatitude": 23.34,
+              "BoundingBoxWestBoundLongitude": 44.03,
+              "Description": "Iran - onshore and offshore.",
+              "Name": "Iran"
+            },
+            "Name": "Iran",
+            "Scope": {
+              "AuthorityCode": {
+                "Authority": "EPSG",
+                "Code": 1136
+              },
+              "Name": "Oil and gas exploration and production."
+            }
+          }
+        ],
+        "Variant": 0,
+        "Wgs84Coordinates": {
+          "type": "FeatureCollection",
+          "features": [
+            {
+              "type": "Feature",
+              "properties": {},
+              "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                  [
+                    [
+                      44.03,
+                      23.34
+                    ],
+                    [
+                      63.34,
+                      23.34
+                    ],
+                    [
+                      63.34,
+                      39.78
+                    ],
+                    [
+                      44.03,
+                      39.78
+                    ],
+                    [
+                      44.03,
+                      23.34
+                    ]
+                  ]
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--CoordinateTransformation:EQUINOR::3000038",
+      "kind": "osdu:wks:reference-data--CoordinateTransformation:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Accuracy": 6.0,
+        "Code": "3000038",
+        "CodeAsNumber": 3000038,
+        "CodeSpace": "EQUINOR",
+        "CoordinateTransformationType": "Transformation",
+        "CoordTfmVersion": "MCE-Egy",
+        "Description": "Used by Shell. Concatenated operation EPSG: 8537 implemented as single-step transformation. ",
+        "ID": "EQUINOR::3000038",
+        "Kind": "Transformation",
+        "Method": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 9606
+          },
+          "Name": "Position Vector transformation (geog2D domain)"
+        },
+        "Name": "ST_Egypt1907_WGS84_T8537",
+        "PreferredUsage": {
+          "AuthorityCode": {
+            "Authority": "EQUINOR",
+            "Code": 400000235
+          },
+          "Extent": {
+            "AuthorityCode": {
+              "Authority": "EPSG",
+              "Code": 1086
+            },
+            "BoundingBoxEastBoundLongitude": 37.91,
+            "BoundingBoxNorthBoundLatitude": 33.82,
+            "BoundingBoxSouthBoundLatitude": 21.89,
+            "BoundingBoxWestBoundLongitude": 24.7,
+            "Description": "Egypt - onshore and offshore.",
+            "Name": "Egypt"
+          },
+          "Name": "Egypt",
+          "Scope": {
+            "AuthorityCode": {
+              "Authority": "EPSG",
+              "Code": 1136
+            },
+            "Name": "Oil and gas exploration and production."
+          }
+        },
+        "RevisionDate": "2022-02-15T00:00:00+00:00",
+        "SourceCRS": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 4229
+          },
+          "Name": "Egypt 1907",
+          "SourceCRSID": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:Geographic2D:EPSG::4229:"
+        },
+        "TargetCRS": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 4326
+          },
+          "Name": "WGS 84",
+          "TargetCRSID": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:Geographic2D:EPSG::4326:"
+        },
+        "Usages": [
+          {
+            "AuthorityCode": {
+              "Authority": "EQUINOR",
+              "Code": 400000235
+            },
+            "Extent": {
+              "AuthorityCode": {
+                "Authority": "EPSG",
+                "Code": 1086
+              },
+              "BoundingBoxEastBoundLongitude": 37.91,
+              "BoundingBoxNorthBoundLatitude": 33.82,
+              "BoundingBoxSouthBoundLatitude": 21.89,
+              "BoundingBoxWestBoundLongitude": 24.7,
+              "Description": "Egypt - onshore and offshore.",
+              "Name": "Egypt"
+            },
+            "Name": "Egypt",
+            "Scope": {
+              "AuthorityCode": {
+                "Authority": "EPSG",
+                "Code": 1136
+              },
+              "Name": "Oil and gas exploration and production."
+            }
+          }
+        ],
+        "Variant": 0,
+        "Wgs84Coordinates": {
+          "type": "FeatureCollection",
+          "features": [
+            {
+              "type": "Feature",
+              "properties": {},
+              "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                  [
+                    [
+                      24.7,
+                      21.89
+                    ],
+                    [
+                      37.91,
+                      21.89
+                    ],
+                    [
+                      37.91,
+                      33.82
+                    ],
+                    [
+                      24.7,
+                      33.82
+                    ],
+                    [
+                      24.7,
+                      21.89
+                    ]
+                  ]
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--CoordinateTransformation:EQUINOR::3000034",
+      "kind": "osdu:wks:reference-data--CoordinateTransformation:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Accuracy": 1.0,
+        "Code": "3000034",
+        "CodeAsNumber": 3000034,
+        "CodeSpace": "EQUINOR",
+        "CoordinateTransformationType": "Transformation",
+        "CoordTfmVersion": "Equinor",
+        "Description": "For Baltyk Wind project. Derived from ETRS89 to ITRF2014, but target CRS is WGS 84 to allow for binding in applications. WGS 84 is treated as coincidental with ITRF2014 to within 1m accuracy. Valid at 2019.5 and degrading by approx. 3cm per year.",
+        "ID": "EQUINOR::3000034",
+        "Kind": "Transformation",
+        "Method": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 9607
+          },
+          "Name": "Coordinate Frame rotation (geog2D domain)"
+        },
+        "Name": "ST_ETRS89_WGS84_T3000034",
+        "PreferredUsage": {
+          "AuthorityCode": {
+            "Authority": "EQUINOR",
+            "Code": 400000530
+          },
+          "Extent": {
+            "AuthorityCode": {
+              "Authority": "EQUINOR",
+              "Code": 1000468
+            },
+            "BoundingBoxEastBoundLongitude": 17.54,
+            "BoundingBoxNorthBoundLatitude": 55.6,
+            "BoundingBoxSouthBoundLatitude": 54.56,
+            "BoundingBoxWestBoundLongitude": 16.68,
+            "Description": "Poland - Baltyk Wind Project including Ba\u0142tyk I, Ba\u0142tyk II and Ba\u0142tyk III licences",
+            "Name": "ST_2100444_Europe - Poland_Baltyk Wind - Offshore"
+          },
+          "Name": "ST_2100444_Europe - Poland_Baltyk Wind - Offshore",
+          "Scope": {
+            "AuthorityCode": {
+              "Authority": "EPSG",
+              "Code": 1142
+            },
+            "Name": "Engineering survey, topographic mapping."
+          }
+        },
+        "RevisionDate": "2022-04-06T00:00:00+00:00",
+        "SourceCRS": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 4258
+          },
+          "Name": "ETRS89",
+          "SourceCRSID": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:Geographic2D:EPSG::4258:"
+        },
+        "TargetCRS": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 4326
+          },
+          "Name": "WGS 84",
+          "TargetCRSID": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:Geographic2D:EPSG::4326:"
+        },
+        "Usages": [
+          {
+            "AuthorityCode": {
+              "Authority": "EQUINOR",
+              "Code": 400000530
+            },
+            "Extent": {
+              "AuthorityCode": {
+                "Authority": "EQUINOR",
+                "Code": 1000468
+              },
+              "BoundingBoxEastBoundLongitude": 17.54,
+              "BoundingBoxNorthBoundLatitude": 55.6,
+              "BoundingBoxSouthBoundLatitude": 54.56,
+              "BoundingBoxWestBoundLongitude": 16.68,
+              "Description": "Poland - Baltyk Wind Project including Ba\u0142tyk I, Ba\u0142tyk II and Ba\u0142tyk III licences",
+              "Name": "ST_2100444_Europe - Poland_Baltyk Wind - Offshore"
+            },
+            "Name": "ST_2100444_Europe - Poland_Baltyk Wind - Offshore",
+            "Scope": {
+              "AuthorityCode": {
+                "Authority": "EPSG",
+                "Code": 1142
+              },
+              "Name": "Engineering survey, topographic mapping."
+            }
+          }
+        ],
+        "Variant": 0,
+        "Wgs84Coordinates": {
+          "type": "FeatureCollection",
+          "features": [
+            {
+              "type": "Feature",
+              "properties": {},
+              "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                  [
+                    [
+                      16.68,
+                      54.56
+                    ],
+                    [
+                      17.54,
+                      54.56
+                    ],
+                    [
+                      17.54,
+                      55.6
+                    ],
+                    [
+                      16.68,
+                      55.6
+                    ],
+                    [
+                      16.68,
+                      54.56
+                    ]
+                  ]
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--CoordinateTransformation:EQUINOR::3000020",
+      "kind": "osdu:wks:reference-data--CoordinateTransformation:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Accuracy": 10.0,
+        "Code": "3000020",
+        "CodeAsNumber": 3000020,
+        "CodeSpace": "EQUINOR",
+        "CoordinateTransformationType": "Transformation",
+        "CoordTfmVersion": "Statoil",
+        "ID": "EQUINOR::3000020",
+        "Kind": "Transformation",
+        "Method": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 9606
+          },
+          "Name": "Position Vector transformation (geog2D domain)"
+        },
+        "Name": "ST_GDA94_WGS84_T3000020",
+        "PreferredUsage": {
+          "AuthorityCode": {
+            "Authority": "EQUINOR",
+            "Code": 40000264
+          },
+          "Extent": {
+            "AuthorityCode": {
+              "Authority": "EPSG",
+              "Code": 2575
+            },
+            "BoundingBoxEastBoundLongitude": 153.69,
+            "BoundingBoxNorthBoundLatitude": -9.86,
+            "BoundingBoxSouthBoundLatitude": -43.7,
+            "BoundingBoxWestBoundLongitude": 112.85,
+            "Description": "Australia - Australian Capital Territory; New South Wales; Northern Territory; Queensland; South Australia; Tasmania; Western Australia; Victoria.",
+            "Name": "Australia - onshore"
+          },
+          "Name": "Australia - onshore",
+          "Scope": {
+            "AuthorityCode": {
+              "Authority": "EPSG",
+              "Code": 1136
+            },
+            "Name": "Oil and gas exploration and production."
+          }
+        },
+        "RevisionDate": "2017-12-08T00:00:00+00:00",
+        "SourceCRS": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 4283
+          },
+          "Name": "GDA94",
+          "SourceCRSID": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:Geographic2D:EPSG::4283:"
+        },
+        "TargetCRS": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 4326
+          },
+          "Name": "WGS 84",
+          "TargetCRSID": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:Geographic2D:EPSG::4326:"
+        },
+        "Usages": [
+          {
+            "AuthorityCode": {
+              "Authority": "EQUINOR",
+              "Code": 40000264
+            },
+            "Extent": {
+              "AuthorityCode": {
+                "Authority": "EPSG",
+                "Code": 2575
+              },
+              "BoundingBoxEastBoundLongitude": 153.69,
+              "BoundingBoxNorthBoundLatitude": -9.86,
+              "BoundingBoxSouthBoundLatitude": -43.7,
+              "BoundingBoxWestBoundLongitude": 112.85,
+              "Description": "Australia - Australian Capital Territory; New South Wales; Northern Territory; Queensland; South Australia; Tasmania; Western Australia; Victoria.",
+              "Name": "Australia - onshore"
+            },
+            "Name": "Australia - onshore",
+            "Scope": {
+              "AuthorityCode": {
+                "Authority": "EPSG",
+                "Code": 1136
+              },
+              "Name": "Oil and gas exploration and production."
+            }
+          }
+        ],
+        "Variant": 0,
+        "Wgs84Coordinates": {
+          "type": "FeatureCollection",
+          "features": [
+            {
+              "type": "Feature",
+              "properties": {},
+              "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                  [
+                    [
+                      112.85,
+                      -43.7
+                    ],
+                    [
+                      153.69,
+                      -43.7
+                    ],
+                    [
+                      153.69,
+                      -9.86
+                    ],
+                    [
+                      112.85,
+                      -9.86
+                    ],
+                    [
+                      112.85,
+                      -43.7
+                    ]
+                  ]
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--CoordinateTransformation:EQUINOR::3000024",
+      "kind": "osdu:wks:reference-data--CoordinateTransformation:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Accuracy": 10.0,
+        "Code": "3000024",
+        "CodeAsNumber": 3000024,
+        "CodeSpace": "EQUINOR",
+        "CoordinateTransformationType": "Transformation",
+        "CoordTfmVersion": "Statoil",
+        "Description": "Myanmar (Burma) - between 15N and 18N",
+        "ID": "EQUINOR::3000024",
+        "Kind": "Transformation",
+        "Method": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 9603
+          },
+          "Name": "Geocentric translations (geog2D domain)"
+        },
+        "Name": "ST_Indian1954_WGS84_Myanmar_T3000024",
+        "PreferredUsage": {
+          "AuthorityCode": {
+            "Authority": "EQUINOR",
+            "Code": 40000268
+          },
+          "Extent": {
+            "AuthorityCode": {
+              "Authority": "EPSG",
+              "Code": 1168
+            },
+            "BoundingBoxEastBoundLongitude": 101.17,
+            "BoundingBoxNorthBoundLatitude": 28.55,
+            "BoundingBoxSouthBoundLatitude": 9.48,
+            "BoundingBoxWestBoundLongitude": 89.61,
+            "Description": "Myanmar (Burma) - onshore and offshore.",
+            "Name": "Myanmar (Burma)"
+          },
+          "Name": "Myanmar (Burma)",
+          "Scope": {
+            "AuthorityCode": {
+              "Authority": "EPSG",
+              "Code": 1136
+            },
+            "Name": "Oil and gas exploration and production."
+          }
+        },
+        "RevisionDate": "2017-12-08T00:00:00+00:00",
+        "SourceCRS": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 4239
+          },
+          "Name": "Indian 1954",
+          "SourceCRSID": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:Geographic2D:EPSG::4239:"
+        },
+        "TargetCRS": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 4326
+          },
+          "Name": "WGS 84",
+          "TargetCRSID": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:Geographic2D:EPSG::4326:"
+        },
+        "Usages": [
+          {
+            "AuthorityCode": {
+              "Authority": "EQUINOR",
+              "Code": 40000268
+            },
+            "Extent": {
+              "AuthorityCode": {
+                "Authority": "EPSG",
+                "Code": 1168
+              },
+              "BoundingBoxEastBoundLongitude": 101.17,
+              "BoundingBoxNorthBoundLatitude": 28.55,
+              "BoundingBoxSouthBoundLatitude": 9.48,
+              "BoundingBoxWestBoundLongitude": 89.61,
+              "Description": "Myanmar (Burma) - onshore and offshore.",
+              "Name": "Myanmar (Burma)"
+            },
+            "Name": "Myanmar (Burma)",
+            "Scope": {
+              "AuthorityCode": {
+                "Authority": "EPSG",
+                "Code": 1136
+              },
+              "Name": "Oil and gas exploration and production."
+            }
+          }
+        ],
+        "Variant": 0,
+        "Wgs84Coordinates": {
+          "type": "FeatureCollection",
+          "features": [
+            {
+              "type": "Feature",
+              "properties": {},
+              "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                  [
+                    [
+                      89.61,
+                      9.48
+                    ],
+                    [
+                      101.17,
+                      9.48
+                    ],
+                    [
+                      101.17,
+                      28.55
+                    ],
+                    [
+                      89.61,
+                      28.55
+                    ],
+                    [
+                      89.61,
+                      9.48
+                    ]
+                  ]
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--CoordinateTransformation:EQUINOR::3000014",
+      "kind": "osdu:wks:reference-data--CoordinateTransformation:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Accuracy": 10.0,
+        "Code": "3000014",
+        "CodeAsNumber": 3000014,
+        "CodeSpace": "EQUINOR",
+        "CoordinateTransformationType": "Transformation",
+        "CoordTfmVersion": "Statoil",
+        "ID": "EQUINOR::3000014",
+        "Kind": "Transformation",
+        "Method": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 9603
+          },
+          "Name": "Geocentric translations (geog2D domain)"
+        },
+        "Name": "ST_Indian1954_WGS84_T3000014",
+        "PreferredUsage": {
+          "AuthorityCode": {
+            "Authority": "EQUINOR",
+            "Code": 40000258
+          },
+          "Extent": {
+            "AuthorityCode": {
+              "Authority": "EPSG",
+              "Code": 3317
+            },
+            "BoundingBoxEastBoundLongitude": 105.64,
+            "BoundingBoxNorthBoundLatitude": 20.46,
+            "BoundingBoxSouthBoundLatitude": 5.63,
+            "BoundingBoxWestBoundLongitude": 97.34,
+            "Description": "Thailand - onshore.",
+            "Name": "Thailand - onshore"
+          },
+          "Name": "Thailand - onshore",
+          "Scope": {
+            "AuthorityCode": {
+              "Authority": "EPSG",
+              "Code": 1136
+            },
+            "Name": "Oil and gas exploration and production."
+          }
+        },
+        "RevisionDate": "2017-12-08T00:00:00+00:00",
+        "SourceCRS": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 4239
+          },
+          "Name": "Indian 1954",
+          "SourceCRSID": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:Geographic2D:EPSG::4239:"
+        },
+        "TargetCRS": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 4326
+          },
+          "Name": "WGS 84",
+          "TargetCRSID": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:Geographic2D:EPSG::4326:"
+        },
+        "Usages": [
+          {
+            "AuthorityCode": {
+              "Authority": "EQUINOR",
+              "Code": 40000258
+            },
+            "Extent": {
+              "AuthorityCode": {
+                "Authority": "EPSG",
+                "Code": 3317
+              },
+              "BoundingBoxEastBoundLongitude": 105.64,
+              "BoundingBoxNorthBoundLatitude": 20.46,
+              "BoundingBoxSouthBoundLatitude": 5.63,
+              "BoundingBoxWestBoundLongitude": 97.34,
+              "Description": "Thailand - onshore.",
+              "Name": "Thailand - onshore"
+            },
+            "Name": "Thailand - onshore",
+            "Scope": {
+              "AuthorityCode": {
+                "Authority": "EPSG",
+                "Code": 1136
+              },
+              "Name": "Oil and gas exploration and production."
+            }
+          }
+        ],
+        "Variant": 0,
+        "Wgs84Coordinates": {
+          "type": "FeatureCollection",
+          "features": [
+            {
+              "type": "Feature",
+              "properties": {},
+              "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                  [
+                    [
+                      97.34,
+                      5.63
+                    ],
+                    [
+                      105.64,
+                      5.63
+                    ],
+                    [
+                      105.64,
+                      20.46
+                    ],
+                    [
+                      97.34,
+                      20.46
+                    ],
+                    [
+                      97.34,
+                      5.63
+                    ]
+                  ]
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--CoordinateTransformation:EQUINOR::3000018",
+      "kind": "osdu:wks:reference-data--CoordinateTransformation:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Accuracy": 1.0,
+        "Code": "3000018",
+        "CodeAsNumber": 3000018,
+        "CodeSpace": "EQUINOR",
+        "CoordinateTransformationType": "Transformation",
+        "CoordTfmVersion": "Statoil",
+        "ID": "EQUINOR::3000018",
+        "Kind": "Transformation",
+        "Method": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 9606
+          },
+          "Name": "Position Vector transformation (geog2D domain)"
+        },
+        "Name": "ST_ITRF2008(2013.8)_WGS84_T3000018",
+        "PreferredUsage": {
+          "AuthorityCode": {
+            "Authority": "EQUINOR",
+            "Code": 40000262
+          },
+          "Extent": {
+            "AuthorityCode": {
+              "Authority": "EPSG",
+              "Code": 3316
+            },
+            "BoundingBoxEastBoundLongitude": 40.48,
+            "BoundingBoxNorthBoundLatitude": -0.99,
+            "BoundingBoxSouthBoundLatitude": -11.75,
+            "BoundingBoxWestBoundLongitude": 29.34,
+            "Description": "Tanzania - onshore.",
+            "Name": "Tanzania - onshore"
+          },
+          "Name": "Tanzania - onshore",
+          "Scope": {
+            "AuthorityCode": {
+              "Authority": "EPSG",
+              "Code": 1136
+            },
+            "Name": "Oil and gas exploration and production."
+          }
+        },
+        "RevisionDate": "2017-12-08T00:00:00+00:00",
+        "SourceCRS": {
+          "AuthorityCode": {
+            "Authority": "EQUINOR",
+            "Code": 1200002
+          },
+          "Name": "ST_ITRF2008(2013.8)_G1200002",
+          "SourceCRSID": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:Geographic2D:EQUINOR::1200002:"
+        },
+        "TargetCRS": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 4326
+          },
+          "Name": "WGS 84",
+          "TargetCRSID": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:Geographic2D:EPSG::4326:"
+        },
+        "Usages": [
+          {
+            "AuthorityCode": {
+              "Authority": "EQUINOR",
+              "Code": 40000262
+            },
+            "Extent": {
+              "AuthorityCode": {
+                "Authority": "EPSG",
+                "Code": 3316
+              },
+              "BoundingBoxEastBoundLongitude": 40.48,
+              "BoundingBoxNorthBoundLatitude": -0.99,
+              "BoundingBoxSouthBoundLatitude": -11.75,
+              "BoundingBoxWestBoundLongitude": 29.34,
+              "Description": "Tanzania - onshore.",
+              "Name": "Tanzania - onshore"
+            },
+            "Name": "Tanzania - onshore",
+            "Scope": {
+              "AuthorityCode": {
+                "Authority": "EPSG",
+                "Code": 1136
+              },
+              "Name": "Oil and gas exploration and production."
+            }
+          }
+        ],
+        "Variant": 0,
+        "Wgs84Coordinates": {
+          "type": "FeatureCollection",
+          "features": [
+            {
+              "type": "Feature",
+              "properties": {},
+              "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                  [
+                    [
+                      29.34,
+                      -11.75
+                    ],
+                    [
+                      40.48,
+                      -11.75
+                    ],
+                    [
+                      40.48,
+                      -0.99
+                    ],
+                    [
+                      29.34,
+                      -0.99
+                    ],
+                    [
+                      29.34,
+                      -11.75
+                    ]
+                  ]
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--CoordinateTransformation:EQUINOR::3000012",
+      "kind": "osdu:wks:reference-data--CoordinateTransformation:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Accuracy": 10.0,
+        "Code": "3000012",
+        "CodeAsNumber": 3000012,
+        "CodeSpace": "EQUINOR",
+        "CoordinateTransformationType": "Transformation",
+        "CoordTfmVersion": "Statoil",
+        "ID": "EQUINOR::3000012",
+        "Kind": "Transformation",
+        "Method": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 9603
+          },
+          "Name": "Geocentric translations (geog2D domain)"
+        },
+        "Name": "ST_Jakarta_WGS84_T3000012",
+        "PreferredUsage": {
+          "AuthorityCode": {
+            "Authority": "EQUINOR",
+            "Code": 40000256
+          },
+          "Extent": {
+            "AuthorityCode": {
+              "Authority": "EQUINOR",
+              "Code": 1000035
+            },
+            "BoundingBoxEastBoundLongitude": 119.63,
+            "BoundingBoxNorthBoundLatitude": 2.23,
+            "BoundingBoxSouthBoundLatitude": -3.04,
+            "BoundingBoxWestBoundLongitude": 113.71,
+            "Description": "Indonesia - Kutei Basin",
+            "Name": "ST_1100065_Asia - Indonesia_Kutei Basin"
+          },
+          "Name": "ST_1100065_Asia - Indonesia_Kutei Basin",
+          "Scope": {
+            "AuthorityCode": {
+              "Authority": "EPSG",
+              "Code": 1136
+            },
+            "Name": "Oil and gas exploration and production."
+          }
+        },
+        "RevisionDate": "2017-12-08T00:00:00+00:00",
+        "SourceCRS": {
+          "AuthorityCode": {
+            "Authority": "EQUINOR",
+            "Code": 1200001
+          },
+          "Name": "ST_Jakarta_G1200001",
+          "SourceCRSID": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:Geographic2D:EQUINOR::1200001:"
+        },
+        "TargetCRS": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 4326
+          },
+          "Name": "WGS 84",
+          "TargetCRSID": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:Geographic2D:EPSG::4326:"
+        },
+        "Usages": [
+          {
+            "AuthorityCode": {
+              "Authority": "EQUINOR",
+              "Code": 40000256
+            },
+            "Extent": {
+              "AuthorityCode": {
+                "Authority": "EQUINOR",
+                "Code": 1000035
+              },
+              "BoundingBoxEastBoundLongitude": 119.63,
+              "BoundingBoxNorthBoundLatitude": 2.23,
+              "BoundingBoxSouthBoundLatitude": -3.04,
+              "BoundingBoxWestBoundLongitude": 113.71,
+              "Description": "Indonesia - Kutei Basin",
+              "Name": "ST_1100065_Asia - Indonesia_Kutei Basin"
+            },
+            "Name": "ST_1100065_Asia - Indonesia_Kutei Basin",
+            "Scope": {
+              "AuthorityCode": {
+                "Authority": "EPSG",
+                "Code": 1136
+              },
+              "Name": "Oil and gas exploration and production."
+            }
+          }
+        ],
+        "Variant": 0,
+        "Wgs84Coordinates": {
+          "type": "FeatureCollection",
+          "features": [
+            {
+              "type": "Feature",
+              "properties": {},
+              "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                  [
+                    [
+                      113.71,
+                      -3.04
+                    ],
+                    [
+                      119.63,
+                      -3.04
+                    ],
+                    [
+                      119.63,
+                      2.23
+                    ],
+                    [
+                      113.71,
+                      2.23
+                    ],
+                    [
+                      113.71,
+                      -3.04
+                    ]
+                  ]
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--CoordinateTransformation:EQUINOR::3000009",
+      "kind": "osdu:wks:reference-data--CoordinateTransformation:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Accuracy": 10.0,
+        "Code": "3000009",
+        "CodeAsNumber": 3000009,
+        "CodeSpace": "EQUINOR",
+        "CoordinateTransformationType": "Transformation",
+        "CoordTfmVersion": "Texaco",
+        "Description": "Defined by Texaco (1995/1996) for PGS MC3D in OPL 314/315, Nigeria",
+        "ID": "EQUINOR::3000009",
+        "Kind": "Transformation",
+        "Method": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 9603
+          },
+          "Name": "Geocentric translations (geog2D domain)"
+        },
+        "Name": "ST_Minna_WGS84_T3000009",
+        "PreferredUsage": {
+          "AuthorityCode": {
+            "Authority": "EQUINOR",
+            "Code": 40000253
+          },
+          "Extent": {
+            "AuthorityCode": {
+              "Authority": "EQUINOR",
+              "Code": 1000034
+            },
+            "BoundingBoxEastBoundLongitude": 4.2,
+            "BoundingBoxNorthBoundLatitude": 6.0,
+            "BoundingBoxSouthBoundLatitude": 5.7,
+            "BoundingBoxWestBoundLongitude": 3.445,
+            "Description": "Nigeria offshore, Blocks OPL 314 and 315",
+            "Name": "ST_2100072_Africa - Nigeria_OPL314/315"
+          },
+          "Name": "ST_2100072_Africa - Nigeria_OPL314/315",
+          "Scope": {
+            "AuthorityCode": {
+              "Authority": "EPSG",
+              "Code": 1136
+            },
+            "Name": "Oil and gas exploration and production."
+          }
+        },
+        "RevisionDate": "2017-12-15T00:00:00+00:00",
+        "SourceCRS": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 4263
+          },
+          "Name": "Minna",
+          "SourceCRSID": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:Geographic2D:EPSG::4263:"
+        },
+        "TargetCRS": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 4326
+          },
+          "Name": "WGS 84",
+          "TargetCRSID": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:Geographic2D:EPSG::4326:"
+        },
+        "Usages": [
+          {
+            "AuthorityCode": {
+              "Authority": "EQUINOR",
+              "Code": 40000253
+            },
+            "Extent": {
+              "AuthorityCode": {
+                "Authority": "EQUINOR",
+                "Code": 1000034
+              },
+              "BoundingBoxEastBoundLongitude": 4.2,
+              "BoundingBoxNorthBoundLatitude": 6.0,
+              "BoundingBoxSouthBoundLatitude": 5.7,
+              "BoundingBoxWestBoundLongitude": 3.445,
+              "Description": "Nigeria offshore, Blocks OPL 314 and 315",
+              "Name": "ST_2100072_Africa - Nigeria_OPL314/315"
+            },
+            "Name": "ST_2100072_Africa - Nigeria_OPL314/315",
+            "Scope": {
+              "AuthorityCode": {
+                "Authority": "EPSG",
+                "Code": 1136
+              },
+              "Name": "Oil and gas exploration and production."
+            }
+          }
+        ],
+        "Variant": 0,
+        "Wgs84Coordinates": {
+          "type": "FeatureCollection",
+          "features": [
+            {
+              "type": "Feature",
+              "properties": {},
+              "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                  [
+                    [
+                      3.445,
+                      5.7
+                    ],
+                    [
+                      4.2,
+                      5.7
+                    ],
+                    [
+                      4.2,
+                      6.0
+                    ],
+                    [
+                      3.445,
+                      6.0
+                    ],
+                    [
+                      3.445,
+                      5.7
+                    ]
+                  ]
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--CoordinateTransformation:EQUINOR::3000025",
+      "kind": "osdu:wks:reference-data--CoordinateTransformation:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Accuracy": 10.0,
+        "Code": "3000025",
+        "CodeAsNumber": 3000025,
+        "CodeSpace": "EQUINOR",
+        "CoordinateTransformationType": "Transformation",
+        "CoordTfmVersion": "Statoil",
+        "Description": "Myanmar (Burma) block M5 and M6",
+        "ID": "EQUINOR::3000025",
+        "Kind": "Transformation",
+        "Method": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 9603
+          },
+          "Name": "Geocentric translations (geog2D domain)"
+        },
+        "Name": "ST_Moattama1992_WGS84_T3000025",
+        "PreferredUsage": {
+          "AuthorityCode": {
+            "Authority": "EQUINOR",
+            "Code": 40000269
+          },
+          "Extent": {
+            "AuthorityCode": {
+              "Authority": "EPSG",
+              "Code": 2361
+            },
+            "BoundingBoxEastBoundLongitude": 99.66,
+            "BoundingBoxNorthBoundLatitude": 17.87,
+            "BoundingBoxSouthBoundLatitude": 9.48,
+            "BoundingBoxWestBoundLongitude": 93.94,
+            "Description": "Myanmar (Burma) - Moattama area.",
+            "Name": "Myanmar (Burma) - Moattama area"
+          },
+          "Name": "Myanmar (Burma) - Moattama area",
+          "Scope": {
+            "AuthorityCode": {
+              "Authority": "EPSG",
+              "Code": 1136
+            },
+            "Name": "Oil and gas exploration and production."
+          }
+        },
+        "RevisionDate": "2022-05-18T00:00:00+00:00",
+        "SourceCRS": {
+          "AuthorityCode": {
+            "Authority": "EQUINOR",
+            "Code": 1200005
+          },
+          "Name": "ST_Moattama1992_G1200005",
+          "SourceCRSID": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:Geographic2D:EQUINOR::1200005:"
+        },
+        "TargetCRS": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 4326
+          },
+          "Name": "WGS 84",
+          "TargetCRSID": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:Geographic2D:EPSG::4326:"
+        },
+        "Usages": [
+          {
+            "AuthorityCode": {
+              "Authority": "EQUINOR",
+              "Code": 40000269
+            },
+            "Extent": {
+              "AuthorityCode": {
+                "Authority": "EPSG",
+                "Code": 2361
+              },
+              "BoundingBoxEastBoundLongitude": 99.66,
+              "BoundingBoxNorthBoundLatitude": 17.87,
+              "BoundingBoxSouthBoundLatitude": 9.48,
+              "BoundingBoxWestBoundLongitude": 93.94,
+              "Description": "Myanmar (Burma) - Moattama area.",
+              "Name": "Myanmar (Burma) - Moattama area"
+            },
+            "Name": "Myanmar (Burma) - Moattama area",
+            "Scope": {
+              "AuthorityCode": {
+                "Authority": "EPSG",
+                "Code": 1136
+              },
+              "Name": "Oil and gas exploration and production."
+            }
+          }
+        ],
+        "Variant": 0,
+        "Wgs84Coordinates": {
+          "type": "FeatureCollection",
+          "features": [
+            {
+              "type": "Feature",
+              "properties": {},
+              "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                  [
+                    [
+                      93.94,
+                      9.48
+                    ],
+                    [
+                      99.66,
+                      9.48
+                    ],
+                    [
+                      99.66,
+                      17.87
+                    ],
+                    [
+                      93.94,
+                      17.87
+                    ],
+                    [
+                      93.94,
+                      9.48
+                    ]
+                  ]
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--CoordinateTransformation:EQUINOR::3000013",
+      "kind": "osdu:wks:reference-data--CoordinateTransformation:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Accuracy": 10.0,
+        "Code": "3000013",
+        "CodeAsNumber": 3000013,
+        "CodeSpace": "EQUINOR",
+        "CoordinateTransformationType": "Transformation",
+        "CoordTfmVersion": "Statoil",
+        "ID": "EQUINOR::3000013",
+        "Kind": "Transformation",
+        "Method": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 9603
+          },
+          "Name": "Geocentric translations (geog2D domain)"
+        },
+        "Name": "ST_NAD27_WGS84_T3000013",
+        "PreferredUsage": {
+          "AuthorityCode": {
+            "Authority": "EQUINOR",
+            "Code": 40000257
+          },
+          "Extent": {
+            "AuthorityCode": {
+              "Authority": "EPSG",
+              "Code": 3357
+            },
+            "BoundingBoxEastBoundLongitude": -81.17,
+            "BoundingBoxNorthBoundLatitude": 30.25,
+            "BoundingBoxSouthBoundLatitude": 23.82,
+            "BoundingBoxWestBoundLongitude": -97.22,
+            "Description": "United States (USA) - offshore Gulf of Mexico outer continental shelf (GoM OCS) - protraction areas South Padre Island; North Padre Island; Mustang Island; Matagorda Island; Brazos; Galveston; High Island; Sabine Pass; West Cameron; East Cameron; Vermilion; South Marsh Island; Eugene Island; Ship Shoal; South Pelto; Bay Marchand; South Timbalier; Grand Isle; West Delta; South Pass; Main Pass; Breton Sound; Chandeleur; Corpus Christi; Port Isabel; East Breaks; Alaminos Canyon; Garden Banks; Keathley Canyon; Sigsbee Escarpment; Ewing Bank; Green Canyon; Walker Ridge; Amery Terrace; Mobile; Viosca Knoll; Mississippi Canyon; Atwater Valley; Lund; Lund South; Pensacola; Destin Dome; De Soto Canyon; Lloyd Ridge; Henderson; Florida Plain; Campeche Escarpment; Apalachicola; Florida Middle Ground; The Elbow; Vernon Basin; Howell Hook; Rankin; Gainesville; Tarpon Springs; St Petersburg; Charlotte Harbor; Pulley Ridge; Dry Tortugas; Tortugas Valley; Miami; Key West.",
+            "Name": "USA - GoM OCS"
+          },
+          "Name": "USA - GoM OCS",
+          "Scope": {
+            "AuthorityCode": {
+              "Authority": "EPSG",
+              "Code": 1136
+            },
+            "Name": "Oil and gas exploration and production."
+          }
+        },
+        "RevisionDate": "2022-02-15T00:00:00+00:00",
+        "SourceCRS": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 4267
+          },
+          "Name": "NAD27",
+          "SourceCRSID": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:Geographic2D:EPSG::4267:"
+        },
+        "TargetCRS": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 4326
+          },
+          "Name": "WGS 84",
+          "TargetCRSID": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:Geographic2D:EPSG::4326:"
+        },
+        "Usages": [
+          {
+            "AuthorityCode": {
+              "Authority": "EQUINOR",
+              "Code": 40000257
+            },
+            "Extent": {
+              "AuthorityCode": {
+                "Authority": "EPSG",
+                "Code": 3357
+              },
+              "BoundingBoxEastBoundLongitude": -81.17,
+              "BoundingBoxNorthBoundLatitude": 30.25,
+              "BoundingBoxSouthBoundLatitude": 23.82,
+              "BoundingBoxWestBoundLongitude": -97.22,
+              "Description": "United States (USA) - offshore Gulf of Mexico outer continental shelf (GoM OCS) - protraction areas South Padre Island; North Padre Island; Mustang Island; Matagorda Island; Brazos; Galveston; High Island; Sabine Pass; West Cameron; East Cameron; Vermilion; South Marsh Island; Eugene Island; Ship Shoal; South Pelto; Bay Marchand; South Timbalier; Grand Isle; West Delta; South Pass; Main Pass; Breton Sound; Chandeleur; Corpus Christi; Port Isabel; East Breaks; Alaminos Canyon; Garden Banks; Keathley Canyon; Sigsbee Escarpment; Ewing Bank; Green Canyon; Walker Ridge; Amery Terrace; Mobile; Viosca Knoll; Mississippi Canyon; Atwater Valley; Lund; Lund South; Pensacola; Destin Dome; De Soto Canyon; Lloyd Ridge; Henderson; Florida Plain; Campeche Escarpment; Apalachicola; Florida Middle Ground; The Elbow; Vernon Basin; Howell Hook; Rankin; Gainesville; Tarpon Springs; St Petersburg; Charlotte Harbor; Pulley Ridge; Dry Tortugas; Tortugas Valley; Miami; Key West.",
+              "Name": "USA - GoM OCS"
+            },
+            "Name": "USA - GoM OCS",
+            "Scope": {
+              "AuthorityCode": {
+                "Authority": "EPSG",
+                "Code": 1136
+              },
+              "Name": "Oil and gas exploration and production."
+            }
+          }
+        ],
+        "Variant": 0,
+        "Wgs84Coordinates": {
+          "type": "FeatureCollection",
+          "features": [
+            {
+              "type": "Feature",
+              "properties": {},
+              "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                  [
+                    [
+                      -97.22,
+                      23.82
+                    ],
+                    [
+                      -81.17,
+                      23.82
+                    ],
+                    [
+                      -81.17,
+                      30.25
+                    ],
+                    [
+                      -97.22,
+                      30.25
+                    ],
+                    [
+                      -97.22,
+                      23.82
+                    ]
+                  ]
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--CoordinateTransformation:EQUINOR::3000022",
+      "kind": "osdu:wks:reference-data--CoordinateTransformation:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Accuracy": 10.0,
+        "Code": "3000022",
+        "CodeAsNumber": 3000022,
+        "CodeSpace": "EQUINOR",
+        "CoordinateTransformationType": "Transformation",
+        "CoordTfmVersion": "Statoil",
+        "ID": "EQUINOR::3000022",
+        "Kind": "Transformation",
+        "Method": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 9603
+          },
+          "Name": "Geocentric translations (geog2D domain)"
+        },
+        "Name": "ST_NAD27_WGS84_T3000022",
+        "PreferredUsage": {
+          "AuthorityCode": {
+            "Authority": "EQUINOR",
+            "Code": 40000266
+          },
+          "Extent": {
+            "AuthorityCode": {
+              "Authority": "EPSG",
+              "Code": 2172
+            },
+            "BoundingBoxEastBoundLongitude": -89.86,
+            "BoundingBoxNorthBoundLatitude": 29.73,
+            "BoundingBoxSouthBoundLatitude": 25.61,
+            "BoundingBoxWestBoundLongitude": -96.0,
+            "Description": "United States (USA) - Gulf of Mexico outer continental shelf (GoM OCS) between approximately 96\u00b0W and 90\u00b0W - protraction areas East Breaks; Alaminos Canyon; Garden Banks; Keathley Canyon; Sigsbee Escarpment; Ewing Bank; Green Canyon; Walker Ridge; Amery Terrace.",
+            "Name": "USA - GoM OCS - 96\u00b0W to 90\u00b0W"
+          },
+          "Name": "USA - GoM OCS - 96\u00b0W to 90\u00b0W",
+          "Scope": {
+            "AuthorityCode": {
+              "Authority": "EPSG",
+              "Code": 1136
+            },
+            "Name": "Oil and gas exploration and production."
+          }
+        },
+        "RevisionDate": "2017-11-02T00:00:00+00:00",
+        "SourceCRS": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 4267
+          },
+          "Name": "NAD27",
+          "SourceCRSID": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:Geographic2D:EPSG::4267:"
+        },
+        "TargetCRS": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 4326
+          },
+          "Name": "WGS 84",
+          "TargetCRSID": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:Geographic2D:EPSG::4326:"
+        },
+        "Usages": [
+          {
+            "AuthorityCode": {
+              "Authority": "EQUINOR",
+              "Code": 40000266
+            },
+            "Extent": {
+              "AuthorityCode": {
+                "Authority": "EPSG",
+                "Code": 2172
+              },
+              "BoundingBoxEastBoundLongitude": -89.86,
+              "BoundingBoxNorthBoundLatitude": 29.73,
+              "BoundingBoxSouthBoundLatitude": 25.61,
+              "BoundingBoxWestBoundLongitude": -96.0,
+              "Description": "United States (USA) - Gulf of Mexico outer continental shelf (GoM OCS) between approximately 96\u00b0W and 90\u00b0W - protraction areas East Breaks; Alaminos Canyon; Garden Banks; Keathley Canyon; Sigsbee Escarpment; Ewing Bank; Green Canyon; Walker Ridge; Amery Terrace.",
+              "Name": "USA - GoM OCS - 96\u00b0W to 90\u00b0W"
+            },
+            "Name": "USA - GoM OCS - 96\u00b0W to 90\u00b0W",
+            "Scope": {
+              "AuthorityCode": {
+                "Authority": "EPSG",
+                "Code": 1136
+              },
+              "Name": "Oil and gas exploration and production."
+            }
+          }
+        ],
+        "Variant": 0,
+        "Wgs84Coordinates": {
+          "type": "FeatureCollection",
+          "features": [
+            {
+              "type": "Feature",
+              "properties": {},
+              "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                  [
+                    [
+                      -96.0,
+                      25.61
+                    ],
+                    [
+                      -89.86,
+                      25.61
+                    ],
+                    [
+                      -89.86,
+                      29.73
+                    ],
+                    [
+                      -96.0,
+                      29.73
+                    ],
+                    [
+                      -96.0,
+                      25.61
+                    ]
+                  ]
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--CoordinateTransformation:EQUINOR::3000021",
+      "kind": "osdu:wks:reference-data--CoordinateTransformation:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Accuracy": 10.0,
+        "Code": "3000021",
+        "CodeAsNumber": 3000021,
+        "CodeSpace": "EQUINOR",
+        "CoordinateTransformationType": "Transformation",
+        "CoordTfmVersion": "Statoil",
+        "ID": "EQUINOR::3000021",
+        "Kind": "Transformation",
+        "Method": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 9603
+          },
+          "Name": "Geocentric translations (geog2D domain)"
+        },
+        "Name": "ST_NAD27_WGS84_T3000021",
+        "PreferredUsage": {
+          "AuthorityCode": {
+            "Authority": "EQUINOR",
+            "Code": 40000265
+          },
+          "Extent": {
+            "AuthorityCode": {
+              "Authority": "EPSG",
+              "Code": 1176
+            },
+            "BoundingBoxEastBoundLongitude": -79.76,
+            "BoundingBoxNorthBoundLatitude": 16.26,
+            "BoundingBoxSouthBoundLatitude": 9.75,
+            "BoundingBoxWestBoundLongitude": -89.43,
+            "Description": "Nicaragua - onshore and offshore.",
+            "Name": "Nicaragua"
+          },
+          "Name": "Nicaragua",
+          "Scope": {
+            "AuthorityCode": {
+              "Authority": "EPSG",
+              "Code": 1136
+            },
+            "Name": "Oil and gas exploration and production."
+          }
+        },
+        "RevisionDate": "2017-11-20T00:00:00+00:00",
+        "SourceCRS": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 4267
+          },
+          "Name": "NAD27",
+          "SourceCRSID": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:Geographic2D:EPSG::4267:"
+        },
+        "TargetCRS": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 4326
+          },
+          "Name": "WGS 84",
+          "TargetCRSID": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:Geographic2D:EPSG::4326:"
+        },
+        "Usages": [
+          {
+            "AuthorityCode": {
+              "Authority": "EQUINOR",
+              "Code": 40000265
+            },
+            "Extent": {
+              "AuthorityCode": {
+                "Authority": "EPSG",
+                "Code": 1176
+              },
+              "BoundingBoxEastBoundLongitude": -79.76,
+              "BoundingBoxNorthBoundLatitude": 16.26,
+              "BoundingBoxSouthBoundLatitude": 9.75,
+              "BoundingBoxWestBoundLongitude": -89.43,
+              "Description": "Nicaragua - onshore and offshore.",
+              "Name": "Nicaragua"
+            },
+            "Name": "Nicaragua",
+            "Scope": {
+              "AuthorityCode": {
+                "Authority": "EPSG",
+                "Code": 1136
+              },
+              "Name": "Oil and gas exploration and production."
+            }
+          }
+        ],
+        "Variant": 0,
+        "Wgs84Coordinates": {
+          "type": "FeatureCollection",
+          "features": [
+            {
+              "type": "Feature",
+              "properties": {},
+              "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                  [
+                    [
+                      -89.43,
+                      9.75
+                    ],
+                    [
+                      -79.76,
+                      9.75
+                    ],
+                    [
+                      -79.76,
+                      16.26
+                    ],
+                    [
+                      -89.43,
+                      16.26
+                    ],
+                    [
+                      -89.43,
+                      9.75
+                    ]
+                  ]
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--CoordinateTransformation:EQUINOR::3000033",
+      "kind": "osdu:wks:reference-data--CoordinateTransformation:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Accuracy": 1.0,
+        "Code": "3000033",
+        "CodeAsNumber": 3000033,
+        "CodeSpace": "EQUINOR",
+        "CoordinateTransformationType": "Transformation",
+        "CoordTfmVersion": "Equinor",
+        "Description": "For Empire Wind project. Derived from ITRF2014 to NAD83(2011). Bound to WGS84 to allow data to be loaded into Equinor applications. WGS84 is treated as coincidental with ITRF2014 to within 1m accuracy. Valid at 2018.00 & degrading by approx. 2cm/year.",
+        "ID": "EQUINOR::3000033",
+        "Kind": "Transformation",
+        "Method": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 9606
+          },
+          "Name": "Position Vector transformation (geog2D domain)"
+        },
+        "Name": "ST_NAD83(2011)_WGS84_T3000033",
+        "PreferredUsage": {
+          "AuthorityCode": {
+            "Authority": "EQUINOR",
+            "Code": 400000332
+          },
+          "Extent": {
+            "AuthorityCode": {
+              "Authority": "EQUINOR",
+              "Code": 1000469
+            },
+            "BoundingBoxEastBoundLongitude": -73.04,
+            "BoundingBoxNorthBoundLatitude": 40.69,
+            "BoundingBoxSouthBoundLatitude": 40.17,
+            "BoundingBoxWestBoundLongitude": -74.07,
+            "Description": "Empire Wind Project area including Empire Wind 1 and Empire Wind 2 licence areas\r\n",
+            "Name": "ST_2100432_North America - US_EmpireWind - Offshore"
+          },
+          "Name": "ST_2100432_North America - US_EmpireWind - Offshore",
+          "Scope": {
+            "AuthorityCode": {
+              "Authority": "EPSG",
+              "Code": 1142
+            },
+            "Name": "Engineering survey, topographic mapping."
+          }
+        },
+        "RevisionDate": "2022-04-06T00:00:00+00:00",
+        "SourceCRS": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 6318
+          },
+          "Name": "NAD83(2011)",
+          "SourceCRSID": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:Geographic2D:EPSG::6318:"
+        },
+        "TargetCRS": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 4326
+          },
+          "Name": "WGS 84",
+          "TargetCRSID": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:Geographic2D:EPSG::4326:"
+        },
+        "Usages": [
+          {
+            "AuthorityCode": {
+              "Authority": "EQUINOR",
+              "Code": 400000332
+            },
+            "Extent": {
+              "AuthorityCode": {
+                "Authority": "EQUINOR",
+                "Code": 1000469
+              },
+              "BoundingBoxEastBoundLongitude": -73.04,
+              "BoundingBoxNorthBoundLatitude": 40.69,
+              "BoundingBoxSouthBoundLatitude": 40.17,
+              "BoundingBoxWestBoundLongitude": -74.07,
+              "Description": "Empire Wind Project area including Empire Wind 1 and Empire Wind 2 licence areas\r\n",
+              "Name": "ST_2100432_North America - US_EmpireWind - Offshore"
+            },
+            "Name": "ST_2100432_North America - US_EmpireWind - Offshore",
+            "Scope": {
+              "AuthorityCode": {
+                "Authority": "EPSG",
+                "Code": 1142
+              },
+              "Name": "Engineering survey, topographic mapping."
+            }
+          }
+        ],
+        "Variant": 0,
+        "Wgs84Coordinates": {
+          "type": "FeatureCollection",
+          "features": [
+            {
+              "type": "Feature",
+              "properties": {},
+              "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                  [
+                    [
+                      -74.07,
+                      40.17
+                    ],
+                    [
+                      -73.04,
+                      40.17
+                    ],
+                    [
+                      -73.04,
+                      40.69
+                    ],
+                    [
+                      -74.07,
+                      40.69
+                    ],
+                    [
+                      -74.07,
+                      40.17
+                    ]
+                  ]
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--CoordinateTransformation:EQUINOR::3000042",
+      "kind": "osdu:wks:reference-data--CoordinateTransformation:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Accuracy": 1.0,
+        "Code": "3000042",
+        "CodeAsNumber": 3000042,
+        "CodeSpace": "EQUINOR",
+        "CoordinateTransformationType": "Transformation",
+        "CoordTfmVersion": "Equinor",
+        "Description": "For Beacon Wind. Transformation derived from ITRF2014 to NAD83(2011), but target CRS is WGS84 to allow for binding in applications. WGS84 is treated as coincidental with ITRF2014 to within 1m accuracy. Valid at 2020.00 & degrading by approx. 2cm/year.",
+        "ID": "EQUINOR::3000042",
+        "Kind": "Transformation",
+        "Method": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 9607
+          },
+          "Name": "Coordinate Frame rotation (geog2D domain)"
+        },
+        "Name": "ST_NAD83(2011)_WGS84_T3000042",
+        "PreferredUsage": {
+          "AuthorityCode": {
+            "Authority": "EQUINOR",
+            "Code": 400000529
+          },
+          "Extent": {
+            "AuthorityCode": {
+              "Authority": "EQUINOR",
+              "Code": 1000486
+            },
+            "BoundingBoxEastBoundLongitude": -70.25,
+            "BoundingBoxNorthBoundLatitude": 41.26,
+            "BoundingBoxSouthBoundLatitude": 40.61,
+            "BoundingBoxWestBoundLongitude": -73.92,
+            "Description": "Beacon Wind Project area, including lease and cable route to shore. ",
+            "Name": "ST_2100450_North America - US_BeaconWind - offshore"
+          },
+          "Name": "ST_2100450_North America - US_BeaconWind - offshore",
+          "Scope": {
+            "AuthorityCode": {
+              "Authority": "EPSG",
+              "Code": 1142
+            },
+            "Name": "Engineering survey, topographic mapping."
+          }
+        },
+        "RevisionDate": "2022-04-22T00:00:00+00:00",
+        "SourceCRS": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 6318
+          },
+          "Name": "NAD83(2011)",
+          "SourceCRSID": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:Geographic2D:EPSG::6318:"
+        },
+        "TargetCRS": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 4326
+          },
+          "Name": "WGS 84",
+          "TargetCRSID": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:Geographic2D:EPSG::4326:"
+        },
+        "Usages": [
+          {
+            "AuthorityCode": {
+              "Authority": "EQUINOR",
+              "Code": 400000529
+            },
+            "Extent": {
+              "AuthorityCode": {
+                "Authority": "EQUINOR",
+                "Code": 1000486
+              },
+              "BoundingBoxEastBoundLongitude": -70.25,
+              "BoundingBoxNorthBoundLatitude": 41.26,
+              "BoundingBoxSouthBoundLatitude": 40.61,
+              "BoundingBoxWestBoundLongitude": -73.92,
+              "Description": "Beacon Wind Project area, including lease and cable route to shore. ",
+              "Name": "ST_2100450_North America - US_BeaconWind - offshore"
+            },
+            "Name": "ST_2100450_North America - US_BeaconWind - offshore",
+            "Scope": {
+              "AuthorityCode": {
+                "Authority": "EPSG",
+                "Code": 1142
+              },
+              "Name": "Engineering survey, topographic mapping."
+            }
+          }
+        ],
+        "Variant": 0,
+        "Wgs84Coordinates": {
+          "type": "FeatureCollection",
+          "features": [
+            {
+              "type": "Feature",
+              "properties": {},
+              "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                  [
+                    [
+                      -73.92,
+                      40.61
+                    ],
+                    [
+                      -70.25,
+                      40.61
+                    ],
+                    [
+                      -70.25,
+                      41.26
+                    ],
+                    [
+                      -73.92,
+                      41.26
+                    ],
+                    [
+                      -73.92,
+                      40.61
+                    ]
+                  ]
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--CoordinateTransformation:EQUINOR::3000036",
+      "kind": "osdu:wks:reference-data--CoordinateTransformation:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Accuracy": 1.0,
+        "Code": "3000036",
+        "CodeAsNumber": 3000036,
+        "CodeSpace": "EQUINOR",
+        "CoordinateTransformationType": "Transformation",
+        "CoordTfmVersion": "Equinor",
+        "Description": "For  Bay du Nord project. Derived from ETRS89 to ITRF2014, but target CRS is WGS 84 to allow for binding in applications. WGS84 is treated as coincidental with ITRF2014 to within 1m accuracy. Valid at 2021.1 & degrading by approx. 2-3cm/year.",
+        "ID": "EQUINOR::3000036",
+        "Kind": "Transformation",
+        "Method": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 9606
+          },
+          "Name": "Position Vector transformation (geog2D domain)"
+        },
+        "Name": "ST_NAD83(CSRS)_WGS84_T3000036",
+        "PreferredUsage": {
+          "AuthorityCode": {
+            "Authority": "EQUINOR",
+            "Code": 400000527
+          },
+          "Extent": {
+            "AuthorityCode": {
+              "Authority": "EQUINOR",
+              "Code": 1000470
+            },
+            "BoundingBoxEastBoundLongitude": -45.74,
+            "BoundingBoxNorthBoundLatitude": 48.25,
+            "BoundingBoxSouthBoundLatitude": 47.73,
+            "BoundingBoxWestBoundLongitude": -47.3,
+            "Description": "Canada - Bay Du Nord project - CA EL 1156, CA EL 1143, CA SDL 1055, CA SDL 1057 and CA SDL 1056 licenses",
+            "Name": "ST_2100447_North America - Canada_BayDuNord"
+          },
+          "Name": "ST_2100447_North America - Canada_BayDuNord",
+          "Scope": {
+            "AuthorityCode": {
+              "Authority": "EPSG",
+              "Code": 1136
+            },
+            "Name": "Oil and gas exploration and production."
+          }
+        },
+        "RevisionDate": "2022-04-06T00:00:00+00:00",
+        "SourceCRS": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 4617
+          },
+          "Name": "NAD83(CSRS)",
+          "SourceCRSID": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:Geographic2D:EPSG::4617:"
+        },
+        "TargetCRS": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 4326
+          },
+          "Name": "WGS 84",
+          "TargetCRSID": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:Geographic2D:EPSG::4326:"
+        },
+        "Usages": [
+          {
+            "AuthorityCode": {
+              "Authority": "EQUINOR",
+              "Code": 400000527
+            },
+            "Extent": {
+              "AuthorityCode": {
+                "Authority": "EQUINOR",
+                "Code": 1000470
+              },
+              "BoundingBoxEastBoundLongitude": -45.74,
+              "BoundingBoxNorthBoundLatitude": 48.25,
+              "BoundingBoxSouthBoundLatitude": 47.73,
+              "BoundingBoxWestBoundLongitude": -47.3,
+              "Description": "Canada - Bay Du Nord project - CA EL 1156, CA EL 1143, CA SDL 1055, CA SDL 1057 and CA SDL 1056 licenses",
+              "Name": "ST_2100447_North America - Canada_BayDuNord"
+            },
+            "Name": "ST_2100447_North America - Canada_BayDuNord",
+            "Scope": {
+              "AuthorityCode": {
+                "Authority": "EPSG",
+                "Code": 1136
+              },
+              "Name": "Oil and gas exploration and production."
+            }
+          }
+        ],
+        "Variant": 0,
+        "Wgs84Coordinates": {
+          "type": "FeatureCollection",
+          "features": [
+            {
+              "type": "Feature",
+              "properties": {},
+              "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                  [
+                    [
+                      -47.3,
+                      47.73
+                    ],
+                    [
+                      -45.74,
+                      47.73
+                    ],
+                    [
+                      -45.74,
+                      48.25
+                    ],
+                    [
+                      -47.3,
+                      48.25
+                    ],
+                    [
+                      -47.3,
+                      47.73
+                    ]
+                  ]
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--CoordinateTransformation:EPSG::15871",
+      "kind": "osdu:wks:reference-data--CoordinateTransformation:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Accuracy": 5.0,
+        "Code": "15871",
+        "CodeAsNumber": 15871,
+        "CodeSpace": "EPSG",
+        "CoordinateTransformationType": "Transformation",
+        "CoordTfmVersion": "IGN-Irq",
+        "Description": "Derived by concatenation of parameter values published by IGN Paris from Nahrwan 1967 to WGS 72 at the Nahrwan SE Base trig station near Baghdad with DMA WGS 72 to WGS 84 parameter values.",
+        "ID": "EPSG::15871",
+        "InactiveIndicator": true,
+        "Kind": "Transformation",
+        "Method": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 9603
+          },
+          "Name": "Geocentric translations (geog2D domain)"
+        },
+        "Name": "Nahrwan 1967 to WGS 84 (6)",
+        "PersistableReference": "{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"15871\"},\"name\":\"Nahrwan_1967_To_WGS_1984_6\",\"type\":\"ST\",\"ver\":\"PE_10_9_1\",\"wkt\":\"GEOGTRAN[\\\"Nahrwan_1967_To_WGS_1984_6\\\",GEOGCS[\\\"GCS_Nahrwan_1967\\\",DATUM[\\\"D_Nahrwan_1967\\\",SPHEROID[\\\"Clarke_1880_RGS\\\",6378249.145,293.465]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],GEOGCS[\\\"GCS_WGS_1984\\\",DATUM[\\\"D_WGS_1984\\\",SPHEROID[\\\"WGS_1984\\\",6378137.0,298.257223563]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],METHOD[\\\"Geocentric_Translation\\\"],PARAMETER[\\\"X_Axis_Translation\\\",-242.2],PARAMETER[\\\"Y_Axis_Translation\\\",-144.9],PARAMETER[\\\"Z_Axis_Translation\\\",370.3],OPERATIONACCURACY[5.0],AUTHORITY[\\\"EPSG\\\",15871]]\"}",
+        "PreferredUsage": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 11882
+          },
+          "Extent": {
+            "AuthorityCode": {
+              "Authority": "EPSG",
+              "Code": 3625
+            },
+            "BoundingBoxEastBoundLongitude": 48.61,
+            "BoundingBoxNorthBoundLatitude": 37.39,
+            "BoundingBoxSouthBoundLatitude": 29.06,
+            "BoundingBoxWestBoundLongitude": 38.79,
+            "Description": "Iraq - onshore.",
+            "Name": "Iraq - onshore"
+          },
+          "Name": "Iraq - onshore",
+          "Scope": {
+            "AuthorityCode": {
+              "Authority": "EPSG",
+              "Code": 1136
+            },
+            "Name": "Oil and gas exploration and production."
+          }
+        },
+        "RevisionDate": "2012-01-21T00:00:00+00:00",
+        "SourceCRS": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 4270
+          },
+          "Name": "Nahrwan 1967",
+          "SourceCRSID": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:Geographic2D:EPSG::4270:"
+        },
+        "TargetCRS": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 4326
+          },
+          "Name": "WGS 84",
+          "TargetCRSID": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:Geographic2D:EPSG::4326:"
+        },
+        "Usages": [
+          {
+            "AuthorityCode": {
+              "Authority": "EPSG",
+              "Code": 11882
+            },
+            "Extent": {
+              "AuthorityCode": {
+                "Authority": "EPSG",
+                "Code": 3625
+              },
+              "BoundingBoxEastBoundLongitude": 48.61,
+              "BoundingBoxNorthBoundLatitude": 37.39,
+              "BoundingBoxSouthBoundLatitude": 29.06,
+              "BoundingBoxWestBoundLongitude": 38.79,
+              "Description": "Iraq - onshore.",
+              "Name": "Iraq - onshore"
+            },
+            "Name": "Iraq - onshore",
+            "Scope": {
+              "AuthorityCode": {
+                "Authority": "EPSG",
+                "Code": 1136
+              },
+              "Name": "Oil and gas exploration and production."
+            }
+          }
+        ],
+        "Variant": 6,
+        "Wgs84Coordinates": {
+          "type": "FeatureCollection",
+          "features": [
+            {
+              "type": "Feature",
+              "properties": {},
+              "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                  [
+                    [
+                      38.79,
+                      29.06
+                    ],
+                    [
+                      48.61,
+                      29.06
+                    ],
+                    [
+                      48.61,
+                      37.39
+                    ],
+                    [
+                      38.79,
+                      37.39
+                    ],
+                    [
+                      38.79,
+                      29.06
+                    ]
+                  ]
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--CoordinateTransformation:EQUINOR::3000039",
+      "kind": "osdu:wks:reference-data--CoordinateTransformation:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Accuracy": 9.0,
+        "Code": "3000039",
+        "CodeAsNumber": 3000039,
+        "CodeSpace": "EQUINOR",
+        "CoordinateTransformationType": "Transformation",
+        "CoordTfmVersion": "CGG-Alg HM",
+        "Description": "Derived at IGN monument CFP19 using Transit. Concatenated operation EPSG:8562 implemented as single-step transformation.",
+        "ID": "EQUINOR::3000039",
+        "Kind": "Transformation",
+        "Method": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 9606
+          },
+          "Name": "Position Vector transformation (geog2D domain)"
+        },
+        "Name": "ST_NordSahara1959_WGS84_HassiMessaoud_T8562",
+        "PreferredUsage": {
+          "AuthorityCode": {
+            "Authority": "EQUINOR",
+            "Code": 400000293
+          },
+          "Extent": {
+            "AuthorityCode": {
+              "Authority": "EPSG",
+              "Code": 2393
+            },
+            "BoundingBoxEastBoundLongitude": 6.5,
+            "BoundingBoxNorthBoundLatitude": 32.09,
+            "BoundingBoxSouthBoundLatitude": 31.48,
+            "BoundingBoxWestBoundLongitude": 5.59,
+            "Description": "Algeria - Hassi Messaoud.",
+            "Name": "Algeria - Hassi Messaoud"
+          },
+          "Name": "Algeria - Hassi Messaoud",
+          "Scope": {
+            "AuthorityCode": {
+              "Authority": "EPSG",
+              "Code": 1136
+            },
+            "Name": "Oil and gas exploration and production."
+          }
+        },
+        "RevisionDate": "2022-02-15T00:00:00+00:00",
+        "SourceCRS": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 4307
+          },
+          "Name": "Nord Sahara 1959",
+          "SourceCRSID": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:Geographic2D:EPSG::4307:"
+        },
+        "TargetCRS": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 4326
+          },
+          "Name": "WGS 84",
+          "TargetCRSID": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:Geographic2D:EPSG::4326:"
+        },
+        "Usages": [
+          {
+            "AuthorityCode": {
+              "Authority": "EQUINOR",
+              "Code": 400000293
+            },
+            "Extent": {
+              "AuthorityCode": {
+                "Authority": "EPSG",
+                "Code": 2393
+              },
+              "BoundingBoxEastBoundLongitude": 6.5,
+              "BoundingBoxNorthBoundLatitude": 32.09,
+              "BoundingBoxSouthBoundLatitude": 31.48,
+              "BoundingBoxWestBoundLongitude": 5.59,
+              "Description": "Algeria - Hassi Messaoud.",
+              "Name": "Algeria - Hassi Messaoud"
+            },
+            "Name": "Algeria - Hassi Messaoud",
+            "Scope": {
+              "AuthorityCode": {
+                "Authority": "EPSG",
+                "Code": 1136
+              },
+              "Name": "Oil and gas exploration and production."
+            }
+          }
+        ],
+        "Variant": 0,
+        "Wgs84Coordinates": {
+          "type": "FeatureCollection",
+          "features": [
+            {
+              "type": "Feature",
+              "properties": {},
+              "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                  [
+                    [
+                      5.59,
+                      31.48
+                    ],
+                    [
+                      6.5,
+                      31.48
+                    ],
+                    [
+                      6.5,
+                      32.09
+                    ],
+                    [
+                      5.59,
+                      32.09
+                    ],
+                    [
+                      5.59,
+                      31.48
+                    ]
+                  ]
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--CoordinateTransformation:EQUINOR::3000019",
+      "kind": "osdu:wks:reference-data--CoordinateTransformation:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Accuracy": 10.0,
+        "Code": "3000019",
+        "CodeAsNumber": 3000019,
+        "CodeSpace": "EQUINOR",
+        "CoordinateTransformationType": "Transformation",
+        "CoordTfmVersion": "Statoil",
+        "ID": "EQUINOR::3000019",
+        "Kind": "Transformation",
+        "Method": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 9603
+          },
+          "Name": "Geocentric translations (geog2D domain)"
+        },
+        "Name": "ST_NordSahara1959_WGS84_Timissit_T3000019",
+        "PreferredUsage": {
+          "AuthorityCode": {
+            "Authority": "EQUINOR",
+            "Code": 40000263
+          },
+          "Extent": {
+            "AuthorityCode": {
+              "Authority": "EQUINOR",
+              "Code": 1000039
+            },
+            "BoundingBoxEastBoundLongitude": 9.7,
+            "BoundingBoxNorthBoundLatitude": 30.17,
+            "BoundingBoxSouthBoundLatitude": 29.66,
+            "BoundingBoxWestBoundLongitude": 8.7,
+            "Description": "Algeria - Timissit",
+            "Name": "ST_2100297_Africa - Algeria - Timissit"
+          },
+          "Name": "ST_2100297_Africa - Algeria - Timissit",
+          "Scope": {
+            "AuthorityCode": {
+              "Authority": "EPSG",
+              "Code": 1136
+            },
+            "Name": "Oil and gas exploration and production."
+          }
+        },
+        "RevisionDate": "2017-12-15T00:00:00+00:00",
+        "SourceCRS": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 4307
+          },
+          "Name": "Nord Sahara 1959",
+          "SourceCRSID": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:Geographic2D:EPSG::4307:"
+        },
+        "TargetCRS": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 4326
+          },
+          "Name": "WGS 84",
+          "TargetCRSID": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:Geographic2D:EPSG::4326:"
+        },
+        "Usages": [
+          {
+            "AuthorityCode": {
+              "Authority": "EQUINOR",
+              "Code": 40000263
+            },
+            "Extent": {
+              "AuthorityCode": {
+                "Authority": "EQUINOR",
+                "Code": 1000039
+              },
+              "BoundingBoxEastBoundLongitude": 9.7,
+              "BoundingBoxNorthBoundLatitude": 30.17,
+              "BoundingBoxSouthBoundLatitude": 29.66,
+              "BoundingBoxWestBoundLongitude": 8.7,
+              "Description": "Algeria - Timissit",
+              "Name": "ST_2100297_Africa - Algeria - Timissit"
+            },
+            "Name": "ST_2100297_Africa - Algeria - Timissit",
+            "Scope": {
+              "AuthorityCode": {
+                "Authority": "EPSG",
+                "Code": 1136
+              },
+              "Name": "Oil and gas exploration and production."
+            }
+          }
+        ],
+        "Variant": 0,
+        "Wgs84Coordinates": {
+          "type": "FeatureCollection",
+          "features": [
+            {
+              "type": "Feature",
+              "properties": {},
+              "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                  [
+                    [
+                      8.7,
+                      29.66
+                    ],
+                    [
+                      9.7,
+                      29.66
+                    ],
+                    [
+                      9.7,
+                      30.17
+                    ],
+                    [
+                      8.7,
+                      30.17
+                    ],
+                    [
+                      8.7,
+                      29.66
+                    ]
+                  ]
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--CoordinateTransformation:EQUINOR::3000031",
+      "kind": "osdu:wks:reference-data--CoordinateTransformation:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Accuracy": 5.0,
+        "Code": "3000031",
+        "CodeAsNumber": 3000031,
+        "CodeSpace": "EQUINOR",
+        "CoordinateTransformationType": "Transformation",
+        "CoordTfmVersion": "Equinor",
+        "Description": "Used by Sonatrach in Timissit license. 1999 GPS campaigne to carry out a 2D Seismic Reflection study on the area of TIMISSIT - BLOCK 210 & 235b",
+        "ID": "EQUINOR::3000031",
+        "Kind": "Transformation",
+        "Method": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 9603
+          },
+          "Name": "Geocentric translations (geog2D domain)"
+        },
+        "Name": "ST_NordSahara1959_WGS84_Timissit_T3000031",
+        "PreferredUsage": {
+          "AuthorityCode": {
+            "Authority": "EQUINOR",
+            "Code": 40000275
+          },
+          "Extent": {
+            "AuthorityCode": {
+              "Authority": "EQUINOR",
+              "Code": 1000427
+            },
+            "BoundingBoxEastBoundLongitude": 9.82,
+            "BoundingBoxNorthBoundLatitude": 30.14,
+            "BoundingBoxSouthBoundLatitude": 29.16,
+            "BoundingBoxWestBoundLongitude": 8.5,
+            "Description": "Algeria - east of 6\u00b0, Timissit - blocks 210 & 235b",
+            "Name": "ST_2100418_Africa - Algeria_Timissit"
+          },
+          "Name": "ST_2100418_Africa - Algeria_Timissit",
+          "Scope": {
+            "AuthorityCode": {
+              "Authority": "EPSG",
+              "Code": 1136
+            },
+            "Name": "Oil and gas exploration and production."
+          }
+        },
+        "RevisionDate": "2019-07-29T00:00:00+00:00",
+        "SourceCRS": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 4307
+          },
+          "Name": "Nord Sahara 1959",
+          "SourceCRSID": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:Geographic2D:EPSG::4307:"
+        },
+        "TargetCRS": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 4326
+          },
+          "Name": "WGS 84",
+          "TargetCRSID": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:Geographic2D:EPSG::4326:"
+        },
+        "Usages": [
+          {
+            "AuthorityCode": {
+              "Authority": "EQUINOR",
+              "Code": 40000275
+            },
+            "Extent": {
+              "AuthorityCode": {
+                "Authority": "EQUINOR",
+                "Code": 1000427
+              },
+              "BoundingBoxEastBoundLongitude": 9.82,
+              "BoundingBoxNorthBoundLatitude": 30.14,
+              "BoundingBoxSouthBoundLatitude": 29.16,
+              "BoundingBoxWestBoundLongitude": 8.5,
+              "Description": "Algeria - east of 6\u00b0, Timissit - blocks 210 & 235b",
+              "Name": "ST_2100418_Africa - Algeria_Timissit"
+            },
+            "Name": "ST_2100418_Africa - Algeria_Timissit",
+            "Scope": {
+              "AuthorityCode": {
+                "Authority": "EPSG",
+                "Code": 1136
+              },
+              "Name": "Oil and gas exploration and production."
+            }
+          }
+        ],
+        "Variant": 0,
+        "Wgs84Coordinates": {
+          "type": "FeatureCollection",
+          "features": [
+            {
+              "type": "Feature",
+              "properties": {},
+              "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                  [
+                    [
+                      8.5,
+                      29.16
+                    ],
+                    [
+                      9.82,
+                      29.16
+                    ],
+                    [
+                      9.82,
+                      30.14
+                    ],
+                    [
+                      8.5,
+                      30.14
+                    ],
+                    [
+                      8.5,
+                      29.16
+                    ]
+                  ]
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--CoordinateTransformation:EQUINOR::3000040",
+      "kind": "osdu:wks:reference-data--CoordinateTransformation:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Accuracy": 2.5,
+        "Code": "3000040",
+        "CodeAsNumber": 3000040,
+        "CodeSpace": "EQUINOR",
+        "CoordinateTransformationType": "Transformation",
+        "CoordTfmVersion": "SoI-Isr",
+        "Description": "Accuracy: 1m to north and 10m to south of east-west line through Beersheba (31\u00b015'N). Concatenated operation EPSG:8650 implemented as single-step transformation.",
+        "ID": "EQUINOR::3000040",
+        "Kind": "Transformation",
+        "Method": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 9603
+          },
+          "Name": "Geocentric translations (geog2D domain)"
+        },
+        "Name": "ST_Palestine1923_WGS84_T8650",
+        "PreferredUsage": {
+          "AuthorityCode": {
+            "Authority": "EQUINOR",
+            "Code": 400000233
+          },
+          "Extent": {
+            "AuthorityCode": {
+              "Authority": "EPSG",
+              "Code": 2603
+            },
+            "BoundingBoxEastBoundLongitude": 35.69,
+            "BoundingBoxNorthBoundLatitude": 33.28,
+            "BoundingBoxSouthBoundLatitude": 29.45,
+            "BoundingBoxWestBoundLongitude": 34.17,
+            "Description": "Israel - onshore; Palestine Territory - onshore.",
+            "Name": "Asia - Middle East - Israel and Palestine Territory onshore"
+          },
+          "Name": "Asia - Middle East - Israel and Palestine Territory onshore",
+          "Scope": {
+            "AuthorityCode": {
+              "Authority": "EPSG",
+              "Code": 1153
+            },
+            "Name": "Topographic mapping."
+          }
+        },
+        "RevisionDate": "2022-02-15T00:00:00+00:00",
+        "SourceCRS": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 4281
+          },
+          "Name": "Palestine 1923",
+          "SourceCRSID": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:Geographic2D:EPSG::4281:"
+        },
+        "TargetCRS": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 4326
+          },
+          "Name": "WGS 84",
+          "TargetCRSID": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:Geographic2D:EPSG::4326:"
+        },
+        "Usages": [
+          {
+            "AuthorityCode": {
+              "Authority": "EQUINOR",
+              "Code": 400000233
+            },
+            "Extent": {
+              "AuthorityCode": {
+                "Authority": "EPSG",
+                "Code": 2603
+              },
+              "BoundingBoxEastBoundLongitude": 35.69,
+              "BoundingBoxNorthBoundLatitude": 33.28,
+              "BoundingBoxSouthBoundLatitude": 29.45,
+              "BoundingBoxWestBoundLongitude": 34.17,
+              "Description": "Israel - onshore; Palestine Territory - onshore.",
+              "Name": "Asia - Middle East - Israel and Palestine Territory onshore"
+            },
+            "Name": "Asia - Middle East - Israel and Palestine Territory onshore",
+            "Scope": {
+              "AuthorityCode": {
+                "Authority": "EPSG",
+                "Code": 1153
+              },
+              "Name": "Topographic mapping."
+            }
+          }
+        ],
+        "Variant": 0,
+        "Wgs84Coordinates": {
+          "type": "FeatureCollection",
+          "features": [
+            {
+              "type": "Feature",
+              "properties": {},
+              "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                  [
+                    [
+                      34.17,
+                      29.45
+                    ],
+                    [
+                      35.69,
+                      29.45
+                    ],
+                    [
+                      35.69,
+                      33.28
+                    ],
+                    [
+                      34.17,
+                      33.28
+                    ],
+                    [
+                      34.17,
+                      29.45
+                    ]
+                  ]
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--CoordinateTransformation:EQUINOR::3000026",
+      "kind": "osdu:wks:reference-data--CoordinateTransformation:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Accuracy": 10.0,
+        "Code": "3000026",
+        "CodeAsNumber": 3000026,
+        "CodeSpace": "EQUINOR",
+        "CoordinateTransformationType": "Transformation",
+        "CoordTfmVersion": "Statoil",
+        "ID": "EQUINOR::3000026",
+        "Kind": "Transformation",
+        "Method": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 9603
+          },
+          "Name": "Geocentric translations (geog2D domain)"
+        },
+        "Name": "ST_Pulkovo1942_WGS84_T3000026",
+        "PreferredUsage": {
+          "AuthorityCode": {
+            "Authority": "EQUINOR",
+            "Code": 40000270
+          },
+          "Extent": {
+            "AuthorityCode": {
+              "Authority": "EPSG",
+              "Code": 1119
+            },
+            "BoundingBoxEastBoundLongitude": 22.9,
+            "BoundingBoxNorthBoundLatitude": 48.58,
+            "BoundingBoxSouthBoundLatitude": 45.74,
+            "BoundingBoxWestBoundLongitude": 16.11,
+            "Description": "Hungary.",
+            "Name": "Hungary"
+          },
+          "Name": "Hungary",
+          "Scope": {
+            "AuthorityCode": {
+              "Authority": "EPSG",
+              "Code": 1136
+            },
+            "Name": "Oil and gas exploration and production."
+          }
+        },
+        "RevisionDate": "2017-12-15T00:00:00+00:00",
+        "SourceCRS": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 4284
+          },
+          "Name": "Pulkovo 1942",
+          "SourceCRSID": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:Geographic2D:EPSG::4284:"
+        },
+        "TargetCRS": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 4326
+          },
+          "Name": "WGS 84",
+          "TargetCRSID": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:Geographic2D:EPSG::4326:"
+        },
+        "Usages": [
+          {
+            "AuthorityCode": {
+              "Authority": "EQUINOR",
+              "Code": 40000270
+            },
+            "Extent": {
+              "AuthorityCode": {
+                "Authority": "EPSG",
+                "Code": 1119
+              },
+              "BoundingBoxEastBoundLongitude": 22.9,
+              "BoundingBoxNorthBoundLatitude": 48.58,
+              "BoundingBoxSouthBoundLatitude": 45.74,
+              "BoundingBoxWestBoundLongitude": 16.11,
+              "Description": "Hungary.",
+              "Name": "Hungary"
+            },
+            "Name": "Hungary",
+            "Scope": {
+              "AuthorityCode": {
+                "Authority": "EPSG",
+                "Code": 1136
+              },
+              "Name": "Oil and gas exploration and production."
+            }
+          }
+        ],
+        "Variant": 0,
+        "Wgs84Coordinates": {
+          "type": "FeatureCollection",
+          "features": [
+            {
+              "type": "Feature",
+              "properties": {},
+              "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                  [
+                    [
+                      16.11,
+                      45.74
+                    ],
+                    [
+                      22.9,
+                      45.74
+                    ],
+                    [
+                      22.9,
+                      48.58
+                    ],
+                    [
+                      16.11,
+                      48.58
+                    ],
+                    [
+                      16.11,
+                      45.74
+                    ]
+                  ]
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--CoordinateTransformation:EQUINOR::3000010",
+      "kind": "osdu:wks:reference-data--CoordinateTransformation:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Accuracy": 10.0,
+        "Code": "3000010",
+        "CodeAsNumber": 3000010,
+        "CodeSpace": "EQUINOR",
+        "CoordinateTransformationType": "Transformation",
+        "CoordTfmVersion": "Statoil",
+        "ID": "EQUINOR::3000010",
+        "Kind": "Transformation",
+        "Method": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 9603
+          },
+          "Name": "Geocentric translations (geog2D domain)"
+        },
+        "Name": "ST_Pulkovo1942_WGS84_Kharyaga_T3000010",
+        "PreferredUsage": {
+          "AuthorityCode": {
+            "Authority": "EQUINOR",
+            "Code": 40000254
+          },
+          "Extent": {
+            "AuthorityCode": {
+              "Authority": "EQUINOR",
+              "Code": 1000009
+            },
+            "BoundingBoxEastBoundLongitude": 57.0,
+            "BoundingBoxNorthBoundLatitude": 67.5,
+            "BoundingBoxSouthBoundLatitude": 67.0,
+            "BoundingBoxWestBoundLongitude": 56.0,
+            "Description": "Russia, Kharyaga area",
+            "Name": "ST_2100111_Europe - Russia_Kharyaga"
+          },
+          "Name": "ST_2100111_Europe - Russia_Kharyaga",
+          "Scope": {
+            "AuthorityCode": {
+              "Authority": "EPSG",
+              "Code": 1136
+            },
+            "Name": "Oil and gas exploration and production."
+          }
+        },
+        "RevisionDate": "2017-12-15T00:00:00+00:00",
+        "SourceCRS": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 4284
+          },
+          "Name": "Pulkovo 1942",
+          "SourceCRSID": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:Geographic2D:EPSG::4284:"
+        },
+        "TargetCRS": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 4326
+          },
+          "Name": "WGS 84",
+          "TargetCRSID": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:Geographic2D:EPSG::4326:"
+        },
+        "Usages": [
+          {
+            "AuthorityCode": {
+              "Authority": "EQUINOR",
+              "Code": 40000254
+            },
+            "Extent": {
+              "AuthorityCode": {
+                "Authority": "EQUINOR",
+                "Code": 1000009
+              },
+              "BoundingBoxEastBoundLongitude": 57.0,
+              "BoundingBoxNorthBoundLatitude": 67.5,
+              "BoundingBoxSouthBoundLatitude": 67.0,
+              "BoundingBoxWestBoundLongitude": 56.0,
+              "Description": "Russia, Kharyaga area",
+              "Name": "ST_2100111_Europe - Russia_Kharyaga"
+            },
+            "Name": "ST_2100111_Europe - Russia_Kharyaga",
+            "Scope": {
+              "AuthorityCode": {
+                "Authority": "EPSG",
+                "Code": 1136
+              },
+              "Name": "Oil and gas exploration and production."
+            }
+          }
+        ],
+        "Variant": 0,
+        "Wgs84Coordinates": {
+          "type": "FeatureCollection",
+          "features": [
+            {
+              "type": "Feature",
+              "properties": {},
+              "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                  [
+                    [
+                      56.0,
+                      67.0
+                    ],
+                    [
+                      57.0,
+                      67.0
+                    ],
+                    [
+                      57.0,
+                      67.5
+                    ],
+                    [
+                      56.0,
+                      67.5
+                    ],
+                    [
+                      56.0,
+                      67.0
                     ]
                   ]
                 ]
