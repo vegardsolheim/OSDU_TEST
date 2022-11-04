@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "ExternalReferenceValueMapping Out-going Relationships View" <<rectangle>>
+package "ExternalReferenceValueMapping Outgoing Relationships View" <<rectangle>>
 {
 class "<size:16>ExternalReferenceValueMapping</size>" as ExternalReferenceValueMapping <<reference-data>>
 class "Organisation" <<master-data>>
@@ -32,7 +32,7 @@ abstract "NameAlias[]" <<nested array>>
 
 class "Reference Data Relationships" <<reference-data>> {
 ==
-"data.ComplexMappings[].ReferenceValueID.ComplexMappings[].ReferenceValueID" → AnyObject
+"data.ComplexMappings[].ReferenceValueID" → AnyObject
 ==
 "data.MapStateID" → CatalogMapStateType
 ==
@@ -40,8 +40,7 @@ class "Reference Data Relationships" <<reference-data>> {
 "data.NameAlias[].DefinitionOrganisationID" → StandardsOrganisation
 ==
 "data.NamespaceID" → ExternalCatalogNamespace
-==
-"data.ReferenceValueID.ReferenceValueID" → AnyObject
+"data.ReferenceValueID" → AnyObject
 }
 "ExternalReferenceValueMapping" .up.> "Reference Data Relationships"
 abstract "AbstractReferenceType" <<Abstraction>>
