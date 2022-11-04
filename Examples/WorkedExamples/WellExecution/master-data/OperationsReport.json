@@ -1,6 +1,6 @@
 {
   "id": "partition-id:master-data--OperationsReport:292b3eb6-4e71-5b07-939a-fc50bfdabe3a",
-  "kind": "osdu:wks:master-data--OperationsReport:1.1.0",
+  "kind": "osdu:wks:master-data--OperationsReport:1.2.0",
   "version": 1562066009929332,
   "acl": {
     "owners": [
@@ -623,6 +623,7 @@
         "WaveHeightAverage": 12345.6,
         "WaveHeightMax": 12345.6,
         "WavePeriod": "2020-02-13",
+        "WavePeriodDuration": 10.0,
         "WaveSignificant": 12345.6,
         "SeaTemp": 12345.6,
         "SurfaceTempMin": 12345.6,
@@ -670,6 +671,7 @@
         "MudVolumeTvdTop": 12345.6,
         "MudVolumeTvdBase": 12345.6,
         "MudVolumeBuilt": "Example Mud Volume Built",
+        "MudVolumeBuild": 12345.6,
         "MudVolumeCasing": 12345.6,
         "MudVolumeDumped": 12345.6,
         "MudVolumeHole": 12345.6,
@@ -685,6 +687,7 @@
     "Inventory": [
       {
         "CostItem": "Example Item Cost",
+        "CostOfItem": 12345.6,
         "VolumeItem": 12345.6,
         "WeightItem": 12345.6,
         "ItemName": 12345.6,
