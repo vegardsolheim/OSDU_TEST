@@ -300,6 +300,12 @@
     "LastCommitDate": "2021-02-25T09:18:48-05:00"
   },
   {
+    "kind": "reference-data--DiscoverabilityBySearch:1.0.0",
+    "Key": "DiscoverabilityBySearch.1.0.0",
+    "FileName": "Manifests/reference-data/FIXED/DiscoverabilityBySearch.1.0.0.json",
+    "LastCommitDate": "2022-11-02T12:53:39+01:00"
+  },
+  {
     "kind": "reference-data--DiscretisationSchemeType:1.0.0",
     "Key": "DiscretisationSchemeType.1.0.0",
     "FileName": "Manifests/reference-data/OPEN/DiscretisationSchemeType.1.0.0.json",
@@ -1098,6 +1104,18 @@
     "LastCommitDate": "2022-06-15T20:21:07+02:00"
   },
   {
+    "kind": "reference-data--SchemaUpgradeSpecification:1.0.0",
+    "Key": "SchemaUpgradeSpecification.1.0.0",
+    "FileName": "Manifests/reference-data/LOCAL/SchemaUpgradeSpecification.1.0.0.json",
+    "LastCommitDate": "2022-10-23T14:16:16+02:00"
+  },
+  {
+    "kind": "reference-data--SchemaUpgradeChain:1.0.0",
+    "Key": "SchemaUpgradeChain.1.0.0",
+    "FileName": "Manifests/reference-data/LOCAL/SchemaUpgradeChain.1.0.0.json",
+    "LastCommitDate": "2022-10-23T14:16:16+02:00"
+  },
+  {
     "kind": "reference-data--SectionType:1.0.0",
     "Key": "SectionType.1.0.0",
     "FileName": "Manifests/reference-data/LOCAL/SectionType.1.0.0.json",
@@ -1540,5 +1558,11 @@
     "Key": "WorkflowUsageType.1.0.0",
     "FileName": "Manifests/reference-data/LOCAL/WorkflowUsageType.1.0.0.json",
     "LastCommitDate": "2022-05-04T09:17:30+02:00"
+  },
+  {
+    "kind": "reference-data--ReferenceValueUpgradeLookUp:1.0.0",
+    "Key": "ReferenceValueUpgradeLookUp.1.0.0",
+    "FileName": "Manifests/reference-data/LOCAL/ReferenceValueUpgradeLookUp.1.0.0.json",
+    "LastCommitDate": "2022-10-31T08:47:15+01:00"
   }
 ]

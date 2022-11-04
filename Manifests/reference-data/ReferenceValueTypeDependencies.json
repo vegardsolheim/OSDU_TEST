@@ -91,6 +91,7 @@
     "DataRulePurposeType.1.0.0",
     "DepositionGeometryType.1.0.0",
     "DimensionType.1.0.0",
+    "DiscoverabilityBySearch.1.0.0",
     "DiscretisationSchemeType.1.0.0",
     "DocumentType.1.0.0",
     "DomainType.1.0.0",
@@ -226,6 +227,8 @@
     "SatelliteMission.1.0.0",
     "SaturationMethodType.1.0.0",
     "SchemaFormatType.1.0.0",
+    "SchemaUpgradeSpecification.1.0.0",
+    "SchemaUpgradeChain.1.0.0",
     "SectionType.1.0.0",
     "SecuritySchemeType.1.0.0",
     "SeismicAcquisitionType.1.0.0",
@@ -299,7 +302,8 @@
     "WellboreTrajectoryType.1.0.0",
     "WellheadConnection.1.0.0",
     "WorkflowPersonaType.1.0.0",
-    "WorkflowUsageType.1.0.0"
+    "WorkflowUsageType.1.0.0",
+    "ReferenceValueUpgradeLookUp.1.0.0"
   ],
   "ManifestsToBeInternallyOrdered": [
     "ANT_ANTC_SO",
