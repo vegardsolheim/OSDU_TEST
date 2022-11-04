@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "PersistedCollection Out-going Relationships View" <<rectangle>>
+package "PersistedCollection Outgoing Relationships View" <<rectangle>>
 {
 class "<size:36>PersistedCollection</size>" as PersistedCollection <<work-product-component>>
 class "AnyGroupTypeObject" <<any-group-type>>
@@ -35,9 +35,7 @@ abstract "Artefacts[]" <<nested array>>
 "Artefacts[]" --> "1" "AnyDataset" : "ResourceID"
 "PersistedCollection" --> "*" "AnyDataset" : "Datasets[]"
 class "AnyMasterData" <<master-data>>
-abstract "MemberIDs[]" <<nested array>>
-"PersistedCollection" *-- "*" "MemberIDs[]"
-"MemberIDs[]" --> "*" "AnyMasterData" : "MemberIDs[]"
+"PersistedCollection" --> "*" "AnyMasterData" : "MemberIDs[]"
 class "Basin" <<master-data>>
 abstract "GeoContexts[]" <<nested array>>
 "PersistedCollection" *-- "*" "GeoContexts[]"
@@ -57,9 +55,9 @@ class "Play" <<master-data>>
 class "Prospect" <<master-data>>
 "GeoContexts[]" --> "1" "Prospect" : "ProspectID"
 class "AnyWorkProduct" <<work-product>>
-"MemberIDs[]" --> "*" "AnyWorkProduct" : "MemberIDs[]"
+"PersistedCollection" --> "*" "AnyWorkProduct" : "MemberIDs[]"
 class "AnyWorkProductComponent" <<work-product-component>>
-"MemberIDs[]" --> "*" "AnyWorkProductComponent" : "MemberIDs[]"
+"PersistedCollection" --> "*" "AnyWorkProductComponent" : "MemberIDs[]"
 class "PersistedCollection" <<work-product-component>>
 "PersistedCollection" --> "1" "PersistedCollection" : "ParentCollectionID"
 
@@ -74,8 +72,7 @@ class "Reference Data Relationships" <<reference-data>> {
 ==
 "data.LineageAssertions[].LineageRelationshipType" → LineageRelationshipType
 ==
-"data.MemberIDs[].MemberIDs[]" → AnyObject
-==
+"data.MemberIDs[]" → AnyObject
 "data.PurposeID" → CollectionPurpose
 ==
 "data.SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID" → CoordinateReferenceSystem

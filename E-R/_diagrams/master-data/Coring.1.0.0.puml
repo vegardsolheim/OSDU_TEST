@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "Coring Out-going Relationships View" <<rectangle>>
+package "Coring Outgoing Relationships View" <<rectangle>>
 {
 class "<size:48>Coring</size>" as Coring <<master-data>>
 class "AnyGroupTypeObject" <<any-group-type>>

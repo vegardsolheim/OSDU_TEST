@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "VelocityDirectionType Out-going Relationships View" <<rectangle>>
+package "VelocityDirectionType Outgoing Relationships View" <<rectangle>>
 {
 class "<size:16>VelocityDirectionType</size>" as VelocityDirectionType <<reference-data>>
 class "Organisation" <<master-data>>

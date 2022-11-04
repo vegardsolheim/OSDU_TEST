@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "MarkerPropertyType Out-going Relationships View" <<rectangle>>
+package "MarkerPropertyType Outgoing Relationships View" <<rectangle>>
 {
 class "<size:16>MarkerPropertyType</size>" as MarkerPropertyType <<reference-data>>
 class "Organisation" <<master-data>>

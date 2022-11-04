@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "TimeSeries Out-going Relationships View" <<rectangle>>
+package "TimeSeries Outgoing Relationships View" <<rectangle>>
 {
 class "<size:24>TimeSeries</size>" as TimeSeries <<work-product-component>>
 class "AnyGroupTypeObject" <<any-group-type>>

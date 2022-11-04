@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "TubularAssemblyStatusType Out-going Relationships View" <<rectangle>>
+package "TubularAssemblyStatusType Outgoing Relationships View" <<rectangle>>
 {
 class "<size:16>TubularAssemblyStatusType</size>" as TubularAssemblyStatusType <<reference-data>>
 class "Organisation" <<master-data>>

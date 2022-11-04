@@ -18,6 +18,36 @@ Used to capture an analysis of the drilling mud.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams FluidsReport
+
+
+## Outgoing Relationships for FluidsReport
+
+![FluidsReport](../_diagrams/master-data/FluidsReport.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## FluidsReport Referenced by other Entities
+
+![FluidsReport](../_diagrams/master-data/FluidsReport.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# FluidsReport Properties
+
 ## 1. Table of FluidsReport System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -198,7 +228,7 @@ Used to capture an analysis of the drilling mud.
 |_data.Fluid[].Rheometer[].RheometerViscosities[]_| |_object_|_optional_|_Rheometer Viscosity_|_The viscosities recorder during the Rheometer test Fragment Description: Viscosity values observed_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_object (default)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.Fluid[].Rheometer[].RheometerViscosities[].Speed| |number|required|Speed|Rotational speed of the rheometer, typically in RPM.|(No pattern)|(No format)|UOM:angular velocity|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Fluid[].Rheometer[].RheometerViscosities[].Viscosity| |number|required|Viscosity|The raw reading from a rheometer. This could be, but is not necessarily, a viscosity.|(No pattern)|(No format)|UOM:dynamic viscosity|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.WellboreID &rarr; [Wellbore](Wellbore.1.1.1.md)| |string|required|Wellbore ID|Reference to the wellbore that is the subject of this fluids report|<code>^[\w\-\.]+:master-data\-\-Wellbore:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Wellbore](Wellbore.1.1.1.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.WellboreID &rarr; [Wellbore](Wellbore.1.2.0.md)| |string|required|Wellbore ID|Reference to the wellbore that is the subject of this fluids report|<code>^[\w\-\.]+:master-data\-\-Wellbore:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Wellbore](Wellbore.1.2.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Name| |string|optional|Name|Name of Fluids Report|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -230,35 +260,8 @@ Used to capture an analysis of the drilling mud.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-# E-R Diagram FluidsReport
-
-
-## Outgoing Relationships for FluidsReport
-
-![FluidsReport](../_diagrams/master-data/FluidsReport.1.0.0.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## FluidsReport Referenced by other Entities
-
-![FluidsReport](../_diagrams/master-data/FluidsReport.1.0.0.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
- 
 # About the Report
- 
+
 The report presents the un-wrapped schema, i.e. any schema fragment inclusions are chased and included. The nested structure of the schema is represented by a "." notation. Example:
 ```
 {
@@ -269,13 +272,13 @@ The report presents the un-wrapped schema, i.e. any schema fragment inclusions a
 ```
 This results into the "Cumulative Name" `PropertyBlock.NestedProperty`.
 The documentation of the `PropertyBlock` object will appear in _italic_.
- 
+
 DEPRECATED properties or sub-structures are marked with ~~strike through text~~.
- 
+
 Arrays are indicated in "Cumulative Name" by `[]`.
- 
+
 In some places the schema uses the `oneOf` JSON schema keyword. The array members represent schema options or alternatives. Only one option is realized in a specific record. For the documentation the alternatives are listed in the "Parent Type" column with the `oneOf[n]` label; "n" represents the running number of the option in the `oneOf` array.
- 
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

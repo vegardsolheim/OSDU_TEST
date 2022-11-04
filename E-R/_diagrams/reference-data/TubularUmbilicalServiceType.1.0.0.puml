@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "TubularUmbilicalServiceType Out-going Relationships View" <<rectangle>>
+package "TubularUmbilicalServiceType Outgoing Relationships View" <<rectangle>>
 {
 class "<size:16>TubularUmbilicalServiceType</size>" as TubularUmbilicalServiceType <<reference-data>>
 class "Organisation" <<master-data>>

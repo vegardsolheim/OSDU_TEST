@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "InSARPolarisation Out-going Relationships View" <<rectangle>>
+package "InSARPolarisation Outgoing Relationships View" <<rectangle>>
 {
 class "<size:16>InSARPolarisation</size>" as InSARPolarisation <<reference-data>>
 class "Organisation" <<master-data>>

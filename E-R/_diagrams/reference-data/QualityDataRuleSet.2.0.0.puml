@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "QualityDataRuleSet Out-going Relationships View" <<rectangle>>
+package "QualityDataRuleSet Outgoing Relationships View" <<rectangle>>
 {
 class "<size:16>QualityDataRuleSet</size>" as QualityDataRuleSet <<reference-data>>
 class "Organisation" <<master-data>>

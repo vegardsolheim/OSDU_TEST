@@ -22,13 +22,11 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "AbstractLegalParentList Out-going Relationships View" <<rectangle>>
+package "AbstractLegalParentList Outgoing Relationships View" <<rectangle>>
 {
 abstract "<size:16>AbstractLegalParentList</size>" as AbstractLegalParentList <<abstract>>
 class "AnyGroupTypeObject" <<any-group-type>>
-abstract "parents[]" <<nested array>>
-"AbstractLegalParentList" *-- "*" "parents[]"
-"parents[]" --> "*" "AnyGroupTypeObject" : "parents[]"
+"AbstractLegalParentList" --> "*" "AnyGroupTypeObject" : "parents[]"
 
 class "Reference Data Relationships" <<reference-data>> {
 }

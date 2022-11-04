@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "AbstractAliasNames Out-going Relationships View" <<rectangle>>
+package "AbstractAliasNames Outgoing Relationships View" <<rectangle>>
 {
 abstract "<size:16>AbstractAliasNames</size>" as AbstractAliasNames <<abstract>>
 class "Organisation" <<master-data>>

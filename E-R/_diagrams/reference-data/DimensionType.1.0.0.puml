@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "DimensionType Out-going Relationships View" <<rectangle>>
+package "DimensionType Outgoing Relationships View" <<rectangle>>
 {
 class "<size:16>DimensionType</size>" as DimensionType <<reference-data>>
 class "Organisation" <<master-data>>

@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "FaultThrowType Out-going Relationships View" <<rectangle>>
+package "FaultThrowType Outgoing Relationships View" <<rectangle>>
 {
 class "<size:16>FaultThrowType</size>" as FaultThrowType <<reference-data>>
 class "Organisation" <<master-data>>

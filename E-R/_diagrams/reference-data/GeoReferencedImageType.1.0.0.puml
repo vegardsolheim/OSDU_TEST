@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "GeoReferencedImageType Out-going Relationships View" <<rectangle>>
+package "GeoReferencedImageType Outgoing Relationships View" <<rectangle>>
 {
 class "<size:16>GeoReferencedImageType</size>" as GeoReferencedImageType <<reference-data>>
 class "Organisation" <<master-data>>

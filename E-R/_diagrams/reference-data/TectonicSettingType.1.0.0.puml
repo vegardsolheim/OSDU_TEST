@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "TectonicSettingType Out-going Relationships View" <<rectangle>>
+package "TectonicSettingType Outgoing Relationships View" <<rectangle>>
 {
 class "<size:16>TectonicSettingType</size>" as TectonicSettingType <<reference-data>>
 class "Organisation" <<master-data>>

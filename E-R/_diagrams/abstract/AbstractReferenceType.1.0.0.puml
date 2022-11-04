@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "AbstractReferenceType Out-going Relationships View" <<rectangle>>
+package "AbstractReferenceType Outgoing Relationships View" <<rectangle>>
 {
 abstract "<size:16>AbstractReferenceType</size>" as AbstractReferenceType <<Abstraction>>
 class "Organisation" <<master-data>>

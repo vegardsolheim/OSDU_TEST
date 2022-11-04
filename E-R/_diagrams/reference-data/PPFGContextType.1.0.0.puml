@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "PPFGContextType Out-going Relationships View" <<rectangle>>
+package "PPFGContextType Outgoing Relationships View" <<rectangle>>
 {
 class "<size:16>PPFGContextType</size>" as PPFGContextType <<reference-data>>
 class "Organisation" <<master-data>>

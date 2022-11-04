@@ -19,6 +19,36 @@ A seismic acquisition project is a type of business project that deploys resourc
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams SeismicAcquisitionSurvey
+
+
+## Outgoing Relationships for SeismicAcquisitionSurvey
+
+![SeismicAcquisitionSurvey](../_diagrams/master-data/SeismicAcquisitionSurvey.1.2.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## SeismicAcquisitionSurvey Referenced by other Entities
+
+![SeismicAcquisitionSurvey](../_diagrams/master-data/SeismicAcquisitionSurvey.1.2.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# SeismicAcquisitionSurvey Properties
+
 ## 1. Table of SeismicAcquisitionSurvey System Properties (Version 1.2.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -212,7 +242,7 @@ A seismic acquisition project is a type of business project that deploys resourc
 |data.SourceConfigurations[].SourceArraySweepFreqMax| |number|optional|Source Array Sweep Frequency Maximum|Maximum frequency of the vibroseis source.|(No pattern)|(No format)|UOM:frequency|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.SourceConfigurations[].SourceArraySweepLength| |number|optional|Source Array Sweep Length|Length of the vibroseis source sweep.|(No pattern)|(No format)|UOM:time|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.SourceConfigurations[].Remarks| |string|optional|Remarks|Text remarks regarding the Seismic source configuration.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.SourceConfigurations[].SourceWellboreID &rarr; [Wellbore](Wellbore.1.1.1.md)| |string|optional|Source Wellbore ID|The relationship to the wellbore, in which the source or sources are located.|<code>^[\w\-\.]+:master-data\-\-Wellbore:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Wellbore](Wellbore.1.1.1.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.SourceConfigurations[].SourceWellboreID &rarr; [Wellbore](Wellbore.1.2.0.md)| |string|optional|Source Wellbore ID|The relationship to the wellbore, in which the source or sources are located.|<code>^[\w\-\.]+:master-data\-\-Wellbore:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Wellbore](Wellbore.1.2.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.SourceConfigurations[].SourceArrayMinDepth| |number|optional|Source Minimum Depth|Minimum depth of Sources in a wellbore. Used in conjunction with VSP acquisition.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.SourceConfigurations[].SourceArrayMaxDepth| |number|optional|Receiver Maximum Depth|Maximum depth of receivers in a wellbore. Used in conjunction with VSP acquisition.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |_data.ReceiverConfigurations[]_| |_object_|_optional_|_SeismicReceiverConfiguration_|_The seismic receiver configurations used for this acquisition project. Fragment Description: Parameters characterizing the seismic receiver configuration._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_nested_|_(Not derived)_|_(No natural key)_|_(No example)_|
@@ -226,7 +256,7 @@ A seismic acquisition project is a type of business project that deploys resourc
 |data.ReceiverConfigurations[].ReceiverSpacingInterval| |number|optional|Receiver Spacing|Distance between receivers on same cable.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.ReceiverConfigurations[].ReceiverGroupSpacing| |number|optional|Receiver Group Spacing|Distance between receiver groups on the same cable.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.ReceiverConfigurations[].Remarks| |string|optional|Remarks|Text remarks regarding the Seismic Receiver configuration.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.ReceiverConfigurations[].WellboreID &rarr; [Wellbore](Wellbore.1.1.1.md)| |string|optional|Wellbore|The relationship to the wellbore, in which the receivers are located. Used in conjunction with VSP acquisition.|<code>^[\w\-\.]+:master-data\-\-Wellbore:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Wellbore](Wellbore.1.1.1.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.ReceiverConfigurations[].WellboreID &rarr; [Wellbore](Wellbore.1.2.0.md)| |string|optional|Wellbore|The relationship to the wellbore, in which the receivers are located. Used in conjunction with VSP acquisition.|<code>^[\w\-\.]+:master-data\-\-Wellbore:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Wellbore](Wellbore.1.2.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.ReceiverConfigurations[].WellboreReceiverMinDepth| |number|optional|Wellbore Receiver Minimum Depth|Minimum depth of receivers in a wellbore. Used in conjunction with VSP acquisition.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.ReceiverConfigurations[].WellboreReceiverMaxDepth| |number|optional|Wellbore Receiver Maximum Depth|Maximum depth of receivers in a wellbore. Used in conjunction with VSP acquisition.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |_data.VerticalMeasurement_|_[AbstractFacilityVerticalMeasurement.1.0.0](../abstract/AbstractFacilityVerticalMeasurement.1.0.0.md)_|_object_|_optional_|_AbstractFacilityVerticalMeasurement_|_The vertical measurement reference for VSP surveys, which defines the vertical reference datum for the measured depths. Fragment Description: A location along a wellbore, _usually_ associated with some aspect of the drilling of the wellbore, but not with any intersecting _subsurface_ natural surfaces._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
@@ -277,35 +307,8 @@ A seismic acquisition project is a type of business project that deploys resourc
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-# E-R Diagram SeismicAcquisitionSurvey
-
-
-## Outgoing Relationships for SeismicAcquisitionSurvey
-
-![SeismicAcquisitionSurvey](../_diagrams/master-data/SeismicAcquisitionSurvey.1.2.0.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## SeismicAcquisitionSurvey Referenced by other Entities
-
-![SeismicAcquisitionSurvey](../_diagrams/master-data/SeismicAcquisitionSurvey.1.2.0.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
- 
 # About the Report
- 
+
 The report presents the un-wrapped schema, i.e. any schema fragment inclusions are chased and included. The nested structure of the schema is represented by a "." notation. Example:
 ```
 {
@@ -316,13 +319,13 @@ The report presents the un-wrapped schema, i.e. any schema fragment inclusions a
 ```
 This results into the "Cumulative Name" `PropertyBlock.NestedProperty`.
 The documentation of the `PropertyBlock` object will appear in _italic_.
- 
+
 DEPRECATED properties or sub-structures are marked with ~~strike through text~~.
- 
+
 Arrays are indicated in "Cumulative Name" by `[]`.
- 
+
 In some places the schema uses the `oneOf` JSON schema keyword. The array members represent schema options or alternatives. Only one option is realized in a specific record. For the documentation the alternatives are listed in the "Parent Type" column with the `oneOf[n]` label; "n" represents the running number of the option in the `oneOf` array.
- 
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

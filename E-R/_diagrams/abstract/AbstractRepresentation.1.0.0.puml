@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "AbstractRepresentation Out-going Relationships View" <<rectangle>>
+package "AbstractRepresentation Outgoing Relationships View" <<rectangle>>
 {
 abstract "<size:36>AbstractRepresentation</size>" as AbstractRepresentation <<abstract>>
 class "AquiferInterpretation" <<work-product-component>>

@@ -68,6 +68,7 @@ class Constants(object):
     SYS_DATA = 'data'
     SYS_LEGAL = 'legal'
     SYS_ACL = 'acl'
+    INACTIVE_INDICATOR = 'InactiveIndicator'
     GROUP_TYPES = [
         'master-data',
         'work-product',
@@ -123,7 +124,7 @@ class Constants(object):
     ANY_GROUP_ENTITY_PATTERN_PREFIX = '[\\w\\-\\.]*'
     ANY_KIND_PATTERN = '^[\\w\\-\\.]+:[\\w\\-\\.]+:[\\w\\-\\.]+:[0-9]+.[0-9]+.[0-9]+$'
     ANY_KIND_PATTERN_OPT_SEMVER = '^[\\w\\-\\.]+:[\\w\\-\\.]+:[\\w\\-\\.]+:([0-9]+)?(\\.)?([0-9]+)?(\\.)?([0-9]+)?$'
-    ANY_REFERENCE_DATA_KIND = '^[\\w\\-\\.]+:[\\w\\-\\.]+:reference-data--[\\w\\-\\.]+:[0-9]+.[0-9]+.[0-9]+$'
+    ANY_REFERENCE_DATA_KIND = '^[\\w\\-\\.]+:[\\w\\-\\.]+:reference-data--[\\w\\-\\.]+:([0-9]+)?(.[0-9]+)?(.[0-9]+)?$'
     WILDCARD = '*'
     CARDINALITY_MANY = WILDCARD
     SURROGATE_KEY = '(surrogate-key:.+|'

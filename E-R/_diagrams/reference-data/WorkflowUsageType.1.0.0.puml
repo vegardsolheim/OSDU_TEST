@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "WorkflowUsageType Out-going Relationships View" <<rectangle>>
+package "WorkflowUsageType Outgoing Relationships View" <<rectangle>>
 {
 class "<size:16>WorkflowUsageType</size>" as WorkflowUsageType <<reference-data>>
 class "Organisation" <<master-data>>

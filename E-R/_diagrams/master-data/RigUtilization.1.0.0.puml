@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "RigUtilization Out-going Relationships View" <<rectangle>>
+package "RigUtilization Outgoing Relationships View" <<rectangle>>
 {
 class "<size:36>RigUtilization</size>" as RigUtilization <<master-data>>
 class "Agreement" <<master-data>>

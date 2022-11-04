@@ -8,7 +8,7 @@ A hole in the ground extending from a point at the earth's surface to the maximu
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--Wellbore:1.0.0`
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
-* **Superseded by** &rarr; [`osdu:wks:master-data--Wellbore:1.1.0`](Wellbore.1.1.0.md); **latest version**  &rarr; [`osdu:wks:master-data--Wellbore:1.1.1`](Wellbore.1.1.1.md)
+* **Superseded by** &rarr; [`osdu:wks:master-data--Wellbore:1.1.0`](Wellbore.1.1.0.md); **latest version**  &rarr; [`osdu:wks:master-data--Wellbore:1.2.0`](Wellbore.1.2.0.md)
 * **Migration Guide** [`osdu:wks:master-data--Wellbore:1.0.0` &rarr; `osdu:wks:master-data--Wellbore:1.1.0`](../../Guides/MigrationGuides/M12/Wellbore.1.0.0.md)
 * Link to &rarr; [Authoring Schema Wellbore.1.0.0.json](../../Authoring/master-data/Wellbore.1.0.0.json)
 * Link to &rarr; [Generated Schema Wellbore.1.0.0.json](../../Generated/master-data/Wellbore.1.0.0.json)
@@ -17,6 +17,36 @@ A hole in the ground extending from a point at the earth's surface to the maximu
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams Wellbore
+
+
+## Outgoing Relationships for Wellbore
+
+![Wellbore](../_diagrams/master-data/Wellbore.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Wellbore Referenced by other Entities
+
+![Wellbore](../_diagrams/master-data/Wellbore.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# Wellbore Properties
+
 ## 1. Table of Wellbore System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -146,7 +176,7 @@ A hole in the ground extending from a point at the earth's surface to the maximu
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
-|data.WellID &rarr; [Well](Well.1.1.0.md)| |string|optional|Well Id|(No description)|<code>^[\w\-\.]+:master-data\-\-Well:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Well](Well.1.1.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.WellID &rarr; [Well](Well.1.2.0.md)| |string|optional|Well Id|(No description)|<code>^[\w\-\.]+:master-data\-\-Well:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Well](Well.1.2.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.SequenceNumber| |integer|optional|Sequence Number|A number that indicates the order in which wellbores were drilled.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -175,7 +205,7 @@ A hole in the ground extending from a point at the earth's surface to the maximu
 |data.DrillingReasons[].DrillingReasonTypeID &rarr; [DrillingReasonType](../reference-data/DrillingReasonType.1.0.0.md)|[AbstractWellboreDrillingReason.1.0.0](../abstract/AbstractWellboreDrillingReason.1.0.0.md)|string|optional|Drilling Reason Type Id|Identifier of the drilling reason type for the corresponding time period.|<code>^[\w\-\.]+:reference-data\-\-DrillingReasonType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [DrillingReasonType](../reference-data/DrillingReasonType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.DrillingReasons[].EffectiveDateTime|[AbstractWellboreDrillingReason.1.0.0](../abstract/AbstractWellboreDrillingReason.1.0.0.md)|string|optional|Effective Date Time|The date and time at which the event becomes effective.|(No pattern)|date-time|DateTime|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.DrillingReasons[].TerminationDateTime|[AbstractWellboreDrillingReason.1.0.0](../abstract/AbstractWellboreDrillingReason.1.0.0.md)|string|optional|Termination Date Time|The date and time at which the event is no longer in effect.|(No pattern)|date-time|DateTime|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.KickOffWellbore &rarr; [Wellbore](Wellbore.1.1.1.md)| |string|optional|Kick Off Wellbore|This is a pointer to the parent wellbore. The wellbore that starts from top has no parent.|<code>^[\w\-\.]+:master-data\-\-Wellbore:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Wellbore](Wellbore.1.1.1.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.KickOffWellbore &rarr; [Wellbore](Wellbore.1.2.0.md)| |string|optional|Kick Off Wellbore|This is a pointer to the parent wellbore. The wellbore that starts from top has no parent.|<code>^[\w\-\.]+:master-data\-\-Wellbore:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Wellbore](Wellbore.1.2.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.TrajectoryTypeID &rarr; [WellboreTrajectoryType](../reference-data/WellboreTrajectoryType.1.0.0.md)| |string|optional|Trajectory Type Id|Describes the predominant shapes the wellbore path can follow if deviated from vertical. Sample Values: Horizontal, Vertical, Directional.|<code>^[\w\-\.]+:reference-data\-\-WellboreTrajectoryType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [WellboreTrajectoryType](../reference-data/WellboreTrajectoryType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.DefinitiveTrajectoryID &rarr; [WellboreTrajectory](../work-product-component/WellboreTrajectory.1.1.0.md)| |string|optional|Definitive Trajectory Id|SRN of Wellbore Trajectory which is considered the authoritative or preferred version.|<code>^[\w\-\.]+:work-product-component\-\-WellboreTrajectory:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [WellboreTrajectory](../work-product-component/WellboreTrajectory.1.1.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.TargetFormation &rarr; [GeologicalFormation](../reference-data/GeologicalFormation.1.0.0.md)| |string|optional|Target Formation|The Formation of interest for which the Wellbore is drilled to interact with. The Wellbore may terminate in a lower formation if the requirement is to drill through the entirety of the target formation, therefore this is not necessarily the Formation at TD.|<code>^[\w\-\.]+:reference-data\-\-GeologicalFormation:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [GeologicalFormation](../reference-data/GeologicalFormation.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -268,6 +298,7 @@ A hole in the ground extending from a point at the earth's surface to the maximu
 | Side-Car extension | [WellPlanningWellbore.1.0.0](WellPlanningWellbore.1.0.0.md) | WellboreID | one |  |
 | Referred to by | [Wellbore.1.1.0](Wellbore.1.1.0.md) | KickOffWellbore | one |  |
 | Referred to by | [Wellbore.1.1.1](Wellbore.1.1.1.md) | KickOffWellbore | one |  |
+| Referred to by | [Wellbore.1.2.0](Wellbore.1.2.0.md) | KickOffWellbore | one |  |
 | Referred to by | [WellboreArchitecture.1.0.0](WellboreArchitecture.1.0.0.md) | WellboreID | one |  |
 | Referred to by | [WellboreIntervalSet.1.0.0](../work-product-component/WellboreIntervalSet.1.0.0.md) | WellboreID | one |  |
 | Referred to by | [WellboreMarkerSet.1.0.0](../work-product-component/WellboreMarkerSet.1.0.0.md) | WellboreID | one |  |
@@ -281,35 +312,8 @@ A hole in the ground extending from a point at the earth's surface to the maximu
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-# E-R Diagram Wellbore
-
-
-## Outgoing Relationships for Wellbore
-
-![Wellbore](../_diagrams/master-data/Wellbore.1.0.0.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Wellbore Referenced by other Entities
-
-![Wellbore](../_diagrams/master-data/Wellbore.1.0.0.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
- 
 # About the Report
- 
+
 The report presents the un-wrapped schema, i.e. any schema fragment inclusions are chased and included. The nested structure of the schema is represented by a "." notation. Example:
 ```
 {
@@ -320,13 +324,13 @@ The report presents the un-wrapped schema, i.e. any schema fragment inclusions a
 ```
 This results into the "Cumulative Name" `PropertyBlock.NestedProperty`.
 The documentation of the `PropertyBlock` object will appear in _italic_.
- 
+
 DEPRECATED properties or sub-structures are marked with ~~strike through text~~.
- 
+
 Arrays are indicated in "Cumulative Name" by `[]`.
- 
+
 In some places the schema uses the `oneOf` JSON schema keyword. The array members represent schema options or alternatives. Only one option is realized in a specific record. For the documentation the alternatives are listed in the "Parent Type" column with the `oneOf[n]` label; "n" represents the running number of the option in the `oneOf` array.
- 
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

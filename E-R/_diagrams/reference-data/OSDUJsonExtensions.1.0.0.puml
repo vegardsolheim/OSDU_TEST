@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "OSDUJsonExtensions Out-going Relationships View" <<rectangle>>
+package "OSDUJsonExtensions Outgoing Relationships View" <<rectangle>>
 {
 class "<size:16>OSDUJsonExtensions</size>" as OSDUJsonExtensions <<reference-data>>
 class "Organisation" <<master-data>>

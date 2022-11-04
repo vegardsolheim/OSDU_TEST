@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "ActivityTemplateArc Out-going Relationships View" <<rectangle>>
+package "ActivityTemplateArc Outgoing Relationships View" <<rectangle>>
 {
 class "<size:24>ActivityTemplateArc</size>" as ActivityTemplateArc <<master-data>>
 class "ActivityTemplate" <<master-data>>

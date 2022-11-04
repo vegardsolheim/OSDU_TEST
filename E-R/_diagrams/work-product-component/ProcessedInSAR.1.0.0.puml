@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "ProcessedInSAR Out-going Relationships View" <<rectangle>>
+package "ProcessedInSAR Outgoing Relationships View" <<rectangle>>
 {
 class "<size:36>ProcessedInSAR</size>" as ProcessedInSAR <<work-product-component>>
 class "AnyGroupTypeObject" <<any-group-type>>
@@ -54,9 +54,7 @@ class "Play" <<master-data>>
 class "Prospect" <<master-data>>
 "GeoContexts[]" --> "1" "Prospect" : "ProspectID"
 class "AnyWorkProductComponent" <<work-product-component>>
-abstract "RawInSARID" <<nested>>
-"ProcessedInSAR" *-- "1" "RawInSARID"
-"RawInSARID" --> "1" "AnyWorkProductComponent" : "RawInSARID"
+"ProcessedInSAR" --> "1" "AnyWorkProductComponent" : "RawInSARID"
 
 class "Reference Data Relationships" <<reference-data>> {
 ==

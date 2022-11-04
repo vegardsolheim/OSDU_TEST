@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "PressureMeasurementType Out-going Relationships View" <<rectangle>>
+package "PressureMeasurementType Outgoing Relationships View" <<rectangle>>
 {
 class "<size:16>PressureMeasurementType</size>" as PressureMeasurementType <<reference-data>>
 class "Organisation" <<master-data>>

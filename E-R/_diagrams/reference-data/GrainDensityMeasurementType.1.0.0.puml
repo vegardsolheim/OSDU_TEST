@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "GrainDensityMeasurementType Out-going Relationships View" <<rectangle>>
+package "GrainDensityMeasurementType Outgoing Relationships View" <<rectangle>>
 {
 class "<size:16>GrainDensityMeasurementType</size>" as GrainDensityMeasurementType <<reference-data>>
 class "Organisation" <<master-data>>

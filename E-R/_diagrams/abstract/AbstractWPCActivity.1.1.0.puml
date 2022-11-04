@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "AbstractWPCActivity Out-going Relationships View" <<rectangle>>
+package "AbstractWPCActivity Outgoing Relationships View" <<rectangle>>
 {
 abstract "<size:24>AbstractWPCActivity</size>" as AbstractWPCActivity <<Abstraction>>
 class "AnyGroupTypeObject" <<any-group-type>>
@@ -35,16 +35,10 @@ abstract "Keys[]" <<nested array>>
 class "ActivityTemplate" <<master-data>>
 "AbstractWPCActivity" --> "1" "ActivityTemplate" : "ActivityTemplateID"
 class "AnyMasterData" <<master-data>>
-abstract "ParentProjectID" <<nested>>
-"AbstractWPCActivity" *-- "1" "ParentProjectID"
-"ParentProjectID" --> "1" "AnyMasterData" : "ParentProjectID"
+"AbstractWPCActivity" --> "1" "AnyMasterData" : "ParentProjectID"
 class "AnyWorkProductComponent" <<work-product-component>>
-abstract "ParentActivityID" <<nested>>
-"AbstractWPCActivity" *-- "1" "ParentActivityID"
-"ParentActivityID" --> "1" "AnyWorkProductComponent" : "ParentActivityID"
-abstract "PriorActivityIDs[]" <<nested array>>
-"AbstractWPCActivity" *-- "*" "PriorActivityIDs[]"
-"PriorActivityIDs[]" --> "*" "AnyWorkProductComponent" : "PriorActivityIDs[]"
+"AbstractWPCActivity" --> "1" "AnyWorkProductComponent" : "ParentActivityID"
+"AbstractWPCActivity" --> "*" "AnyWorkProductComponent" : "PriorActivityIDs[]"
 
 class "Reference Data Relationships" <<reference-data>> {
 ==

@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "AbstractFacilityEvent Out-going Relationships View" <<rectangle>>
+package "AbstractFacilityEvent Outgoing Relationships View" <<rectangle>>
 {
 abstract "<size:16>AbstractFacilityEvent</size>" as AbstractFacilityEvent <<abstract>>
 

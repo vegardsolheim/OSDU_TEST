@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "AbstractReferenceLevel Out-going Relationships View" <<rectangle>>
+package "AbstractReferenceLevel Outgoing Relationships View" <<rectangle>>
 {
 abstract "<size:16>AbstractReferenceLevel</size>" as AbstractReferenceLevel <<abstract>>
 class "WellboreTrajectory" <<work-product-component>>

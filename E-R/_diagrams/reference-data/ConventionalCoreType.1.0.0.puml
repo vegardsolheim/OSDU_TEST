@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "ConventionalCoreType Out-going Relationships View" <<rectangle>>
+package "ConventionalCoreType Outgoing Relationships View" <<rectangle>>
 {
 class "<size:16>ConventionalCoreType</size>" as ConventionalCoreType <<reference-data>>
 class "Organisation" <<master-data>>

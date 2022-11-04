@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "GeoReferencedImage Out-going Relationships View" <<rectangle>>
+package "GeoReferencedImage Outgoing Relationships View" <<rectangle>>
 {
 class "<size:48>GeoReferencedImage</size>" as GeoReferencedImage <<work-product-component>>
 class "AnyGroupTypeObject" <<any-group-type>>
@@ -35,9 +35,7 @@ abstract "Artefacts[]" <<nested array>>
 "Artefacts[]" --> "1" "AnyDataset" : "ResourceID"
 "GeoReferencedImage" --> "*" "AnyDataset" : "Datasets[]"
 class "AnyMasterData" <<master-data>>
-abstract "AssociatedObjectID" <<nested>>
-"GeoReferencedImage" *-- "1" "AssociatedObjectID"
-"AssociatedObjectID" --> "1" "AnyMasterData" : "AssociatedObjectID"
+"GeoReferencedImage" --> "1" "AnyMasterData" : "AssociatedObjectID"
 class "Basin" <<master-data>>
 abstract "GeoContexts[]" <<nested array>>
 "GeoReferencedImage" *-- "*" "GeoContexts[]"
@@ -59,9 +57,9 @@ class "Prospect" <<master-data>>
 class "ReferenceLevel" <<master-data>>
 "GeoReferencedImage" --> "1" "ReferenceLevel" : "SharedReferenceLevelID"
 class "AnyWorkProduct" <<work-product>>
-"AssociatedObjectID" --> "1" "AnyWorkProduct" : "AssociatedObjectID"
+"GeoReferencedImage" --> "1" "AnyWorkProduct" : "AssociatedObjectID"
 class "AnyWorkProductComponent" <<work-product-component>>
-"AssociatedObjectID" --> "1" "AnyWorkProductComponent" : "AssociatedObjectID"
+"GeoReferencedImage" --> "1" "AnyWorkProductComponent" : "AssociatedObjectID"
 class "SeismicBinGrid" <<work-product-component>>
 "GeoReferencedImage" --> "1" "SeismicBinGrid" : "SharedBinGridID"
 class "WellboreTrajectory" <<work-product-component>>
@@ -73,7 +71,7 @@ class "Reference Data Relationships" <<reference-data>> {
 ==
 "data.Artefacts[].RoleID" → ArtefactRole
 ==
-"data.AssociatedObjectID.AssociatedObjectID" → AnyObject
+"data.AssociatedObjectID" → AnyObject
 ==
 "data.EmbeddedBinGrid.ABCDBinGridSpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID" → CoordinateReferenceSystem
 "data.EmbeddedBinGrid.ABCDBinGridSpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID" → CoordinateReferenceSystem

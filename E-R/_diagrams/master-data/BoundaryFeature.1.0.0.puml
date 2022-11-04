@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "BoundaryFeature Out-going Relationships View" <<rectangle>>
+package "BoundaryFeature Outgoing Relationships View" <<rectangle>>
 {
 class "<size:24>BoundaryFeature</size>" as BoundaryFeature <<master-data>>
 class "Basin" <<master-data>>

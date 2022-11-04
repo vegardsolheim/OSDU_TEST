@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "File·Image·JPEG Out-going Relationships View" <<rectangle>>
+package "File·Image·JPEG Outgoing Relationships View" <<rectangle>>
 {
 class "<size:16>File·Image·JPEG</size>" as File·Image·JPEG <<dataset>>
 

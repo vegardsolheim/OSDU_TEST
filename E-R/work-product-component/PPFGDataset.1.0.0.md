@@ -17,6 +17,36 @@ Pore Pressure and Fracture (Pressure) Gradient (PPFG) data describes the predict
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams PPFGDataset
+
+
+## Outgoing Relationships for PPFGDataset
+
+![PPFGDataset](../_diagrams/work-product-component/PPFGDataset.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## PPFGDataset Referenced by other Entities
+
+![PPFGDataset](../_diagrams/work-product-component/PPFGDataset.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# PPFGDataset Properties
+
 ## 1. Table of PPFGDataset System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -149,14 +179,14 @@ Pore Pressure and Fracture (Pressure) Gradient (PPFG) data describes the predict
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
-|data.WellID &rarr; [Well](../master-data/Well.1.1.0.md)| |string|optional|Well Id|ID from the Well where the PPFG Work Product Component was recorded|<code>^[\w\-\.]+:master-data\-\-Well:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Well](../master-data/Well.1.1.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.WellboreID &rarr; [Wellbore](../master-data/Wellbore.1.1.1.md)| |string|optional|Wellbore Id|ID from the Wellbore where the PPFG Work Product Component was recorded|<code>^[\w\-\.]+:master-data\-\-Wellbore:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Wellbore](../master-data/Wellbore.1.1.1.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.WellID &rarr; [Well](../master-data/Well.1.2.0.md)| |string|optional|Well Id|ID from the Well where the PPFG Work Product Component was recorded|<code>^[\w\-\.]+:master-data\-\-Well:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Well](../master-data/Well.1.2.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.WellboreID &rarr; [Wellbore](../master-data/Wellbore.1.2.0.md)| |string|optional|Wellbore Id|ID from the Wellbore where the PPFG Work Product Component was recorded|<code>^[\w\-\.]+:master-data\-\-Wellbore:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Wellbore](../master-data/Wellbore.1.2.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.RecordDate| |string|optional|Record Date|The date that the PPFG data set was created by the PPFG practitioner or contractor|(No pattern)|date-time|DateTime|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.ContextTypeID &rarr; [PPFGContextType](../reference-data/PPFGContextType.1.0.0.md)| |string|optional|Context Type Id|ID that reflects the context of the PPFG  data set, for example 'Pre-Drill' or 'Post-Drill'|<code>^[\w\-\.]+:reference-data\-\-PPFGContextType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [PPFGContextType](../reference-data/PPFGContextType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.ServiceCompanyID &rarr; [Organisation](../master-data/Organisation.1.1.0.md)| |string|optional|Service Company Id|ID of the service Company that acquired the PPFG|<code>^[\w\-\.]+:master-data\-\-Organisation:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Organisation](../master-data/Organisation.1.1.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Comment| |string|optional|Comment|Open comments from the calculation team|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.ReferenceWellTrajectoryID &rarr; [WellboreTrajectory](WellboreTrajectory.1.1.0.md)| |string|optional|Reference Well Trajectory Id|Id of the Reference WellTrajectory used for TVD's calculation|<code>^[\w\-\.]+:work-product-component\-\-WellboreTrajectory:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [WellboreTrajectory](WellboreTrajectory.1.1.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.OffsetWellboreIDs[] &rarr; [Wellbore](../master-data/Wellbore.1.1.1.md)| |string|optional|Offset Wellbore I Ds|IDs of the offset Wellbores included in the context and calculations of this PPFG data set|<code>^[\w\-\.]+:master-data\-\-Wellbore:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Wellbore](../master-data/Wellbore.1.1.1.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.OffsetWellboreIDs[] &rarr; [Wellbore](../master-data/Wellbore.1.2.0.md)| |string|optional|Offset Wellbore I Ds|IDs of the offset Wellbores included in the context and calculations of this PPFG data set|<code>^[\w\-\.]+:master-data\-\-Wellbore:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Wellbore](../master-data/Wellbore.1.2.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.PrimaryReferenceCurveID| |string|optional|Primary Reference Curve Id|ID of the PPFG curve that is the primary reference or index. Derived from the PPFG curve ID |(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.PrimaryReferenceType| |string|optional|Primary Reference Type|The type of the primary reference, for example 'TVDSS',  'MD' , 'TWT'|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AbsentValueCharacters| |string|optional|Absent Value Characters|The characters that represent absent curve values in this data set, for example  '-999', 'NULL', '0', etc. Typically for legacy data |(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -221,35 +251,8 @@ Pore Pressure and Fracture (Pressure) Gradient (PPFG) data describes the predict
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-# E-R Diagram PPFGDataset
-
-
-## Outgoing Relationships for PPFGDataset
-
-![PPFGDataset](../_diagrams/work-product-component/PPFGDataset.1.0.0.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## PPFGDataset Referenced by other Entities
-
-![PPFGDataset](../_diagrams/work-product-component/PPFGDataset.1.0.0.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
- 
 # About the Report
- 
+
 The report presents the un-wrapped schema, i.e. any schema fragment inclusions are chased and included. The nested structure of the schema is represented by a "." notation. Example:
 ```
 {
@@ -260,13 +263,13 @@ The report presents the un-wrapped schema, i.e. any schema fragment inclusions a
 ```
 This results into the "Cumulative Name" `PropertyBlock.NestedProperty`.
 The documentation of the `PropertyBlock` object will appear in _italic_.
- 
+
 DEPRECATED properties or sub-structures are marked with ~~strike through text~~.
- 
+
 Arrays are indicated in "Cumulative Name" by `[]`.
- 
+
 In some places the schema uses the `oneOf` JSON schema keyword. The array members represent schema options or alternatives. Only one option is realized in a specific record. For the documentation the alternatives are listed in the "Parent Type" column with the `oneOf[n]` label; "n" represents the running number of the option in the `oneOf` array.
- 
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

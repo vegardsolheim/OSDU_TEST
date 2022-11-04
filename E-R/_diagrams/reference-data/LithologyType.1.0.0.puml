@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "LithologyType Out-going Relationships View" <<rectangle>>
+package "LithologyType Outgoing Relationships View" <<rectangle>>
 {
 class "<size:16>LithologyType</size>" as LithologyType <<reference-data>>
 class "Organisation" <<master-data>>

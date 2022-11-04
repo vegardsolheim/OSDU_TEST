@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "OrderingCriteriaType Out-going Relationships View" <<rectangle>>
+package "OrderingCriteriaType Outgoing Relationships View" <<rectangle>>
 {
 class "<size:16>OrderingCriteriaType</size>" as OrderingCriteriaType <<reference-data>>
 class "Organisation" <<master-data>>

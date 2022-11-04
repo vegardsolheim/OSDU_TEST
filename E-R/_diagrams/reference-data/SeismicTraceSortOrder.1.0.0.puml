@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "SeismicTraceSortOrder Out-going Relationships View" <<rectangle>>
+package "SeismicTraceSortOrder Outgoing Relationships View" <<rectangle>>
 {
 class "<size:16>SeismicTraceSortOrder</size>" as SeismicTraceSortOrder <<reference-data>>
 class "Organisation" <<master-data>>

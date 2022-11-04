@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "CatalogMapStateType Out-going Relationships View" <<rectangle>>
+package "CatalogMapStateType Outgoing Relationships View" <<rectangle>>
 {
 class "<size:16>CatalogMapStateType</size>" as CatalogMapStateType <<reference-data>>
 class "Organisation" <<master-data>>

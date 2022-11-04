@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "CurveIndexDimensionType Out-going Relationships View" <<rectangle>>
+package "CurveIndexDimensionType Outgoing Relationships View" <<rectangle>>
 {
 class "<size:16>CurveIndexDimensionType</size>" as CurveIndexDimensionType <<reference-data>>
 class "Organisation" <<master-data>>

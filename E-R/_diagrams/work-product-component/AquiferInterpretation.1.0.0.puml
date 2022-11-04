@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "AquiferInterpretation Out-going Relationships View" <<rectangle>>
+package "AquiferInterpretation Outgoing Relationships View" <<rectangle>>
 {
 class "<size:48>AquiferInterpretation</size>" as AquiferInterpretation <<work-product-component>>
 class "AnyGroupTypeObject" <<any-group-type>>

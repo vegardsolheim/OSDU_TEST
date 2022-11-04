@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "VerticalMeasurementType Out-going Relationships View" <<rectangle>>
+package "VerticalMeasurementType Outgoing Relationships View" <<rectangle>>
 {
 class "<size:16>VerticalMeasurementType</size>" as VerticalMeasurementType <<reference-data>>
 class "Organisation" <<master-data>>

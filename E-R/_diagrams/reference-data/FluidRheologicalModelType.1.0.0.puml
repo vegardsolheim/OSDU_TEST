@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "FluidRheologicalModelType Out-going Relationships View" <<rectangle>>
+package "FluidRheologicalModelType Outgoing Relationships View" <<rectangle>>
 {
 class "<size:16>FluidRheologicalModelType</size>" as FluidRheologicalModelType <<reference-data>>
 class "Organisation" <<master-data>>

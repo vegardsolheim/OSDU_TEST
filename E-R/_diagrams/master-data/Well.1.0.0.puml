@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "Well Out-going Relationships View" <<rectangle>>
+package "Well Outgoing Relationships View" <<rectangle>>
 {
 class "<size:36>Well</size>" as Well <<master-data>>
 class "Basin" <<master-data>>

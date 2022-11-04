@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "PlayType Out-going Relationships View" <<rectangle>>
+package "PlayType Outgoing Relationships View" <<rectangle>>
 {
 class "<size:16>PlayType</size>" as PlayType <<reference-data>>
 class "Organisation" <<master-data>>

@@ -106,6 +106,8 @@ class Report(object):
         lines.extend(self.__report_type_meta(schema))
         self.__links_to_json_schemas(kind, entity, path, md_path, lines)
         self.__back_to_overview(lines)
+        self.__add_diagrams(title, path, md_path, lines)
+        lines.extend(['', f'# {title} Properties', ''])
         cn, n = self.__count_number_of_headers(all_properties)
         lines.extend(
             (f'## {cn}Table of {title}{self.__system_or_not_system_properties(schema)} Properties (Version {version})',
@@ -125,7 +127,6 @@ class Report(object):
 
         self.__reference_values(lines)
         self.__used_by_table(lines)
-        self.__add_diagrams(title, path, md_path, lines)
         self.__back_to_overview(lines)
         self.__report_notes(lines)
         self.__back_to_overview(lines)
@@ -138,8 +139,8 @@ class Report(object):
     def __add_diagrams(self, title: str, generated_json_path: str, md_path: str, lines: list):
         sections = SimpleErDiagram.get_image_references(title, generated_json_path, md_path)
         for section in sections:
-            self.__back_to_overview(lines)
             lines.extend(section)
+            self.__back_to_overview(lines)
 
     @staticmethod
     def __count_number_of_headers(all_properties: list) -> Tuple[str, int]:
@@ -188,26 +189,26 @@ class Report(object):
     def __report_notes(lines: list):
         lines.extend(
             (
-                ' ',
+                '',
                 '# About the Report',
-                ' ',
+                '',
                 'The report presents the un-wrapped schema, i.e. any schema fragment inclusions are '
                 'chased and included. The nested structure of the schema is represented by a "." notation. '
                 'Example:',
                 '```\n{\n  "PropertyBlock": {\n    "NestedProperty": "Value"\n  }\n}\n```',
                 'This results into the "Cumulative Name" `PropertyBlock.NestedProperty`.',
                 'The documentation of the `PropertyBlock` object will appear in _italic_.',
-                ' ',
+                '',
                 'DEPRECATED properties or sub-structures are marked with ~~strike through text~~.',
-                ' ',
+                '',
                 'Arrays are indicated in "Cumulative Name" by `[]`.',
-                ' ',
+                '',
                 'In some places the schema uses the `oneOf` JSON schema keyword. The array '
                 'members represent schema options or alternatives. Only one option is realized '
                 'in a specific record. For the documentation the alternatives are listed in '
                 'the "Parent Type" column with the `oneOf[n]` label; "n" represents the running '
                 'number of the option in the `oneOf` array.',
-                ' ',
+                ''
             )
         )
 

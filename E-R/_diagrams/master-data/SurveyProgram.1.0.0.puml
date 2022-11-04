@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "SurveyProgram Out-going Relationships View" <<rectangle>>
+package "SurveyProgram Outgoing Relationships View" <<rectangle>>
 {
 class "<size:24>SurveyProgram</size>" as SurveyProgram <<master-data>>
 class "Agreement" <<master-data>>

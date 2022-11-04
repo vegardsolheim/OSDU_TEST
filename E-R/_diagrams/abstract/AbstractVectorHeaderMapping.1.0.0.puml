@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "AbstractVectorHeaderMapping Out-going Relationships View" <<rectangle>>
+package "AbstractVectorHeaderMapping Outgoing Relationships View" <<rectangle>>
 {
 abstract "<size:16>AbstractVectorHeaderMapping</size>" as AbstractVectorHeaderMapping <<abstract>>
 

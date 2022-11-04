@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "AbstractColumnLayerGridPatch Out-going Relationships View" <<rectangle>>
+package "AbstractColumnLayerGridPatch Outgoing Relationships View" <<rectangle>>
 {
 abstract "<size:16>AbstractColumnLayerGridPatch</size>" as AbstractColumnLayerGridPatch <<abstract>>
 

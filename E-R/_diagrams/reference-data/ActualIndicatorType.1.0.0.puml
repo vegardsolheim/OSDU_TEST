@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "ActualIndicatorType Out-going Relationships View" <<rectangle>>
+package "ActualIndicatorType Outgoing Relationships View" <<rectangle>>
 {
 class "<size:16>ActualIndicatorType</size>" as ActualIndicatorType <<reference-data>>
 class "Organisation" <<master-data>>

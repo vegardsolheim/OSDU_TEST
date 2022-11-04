@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "StratigraphicColumnRankUnitType Out-going Relationships View" <<rectangle>>
+package "StratigraphicColumnRankUnitType Outgoing Relationships View" <<rectangle>>
 {
 class "<size:16>StratigraphicColumnRankUnitType</size>" as StratigraphicColumnRankUnitType <<reference-data>>
 class "Organisation" <<master-data>>

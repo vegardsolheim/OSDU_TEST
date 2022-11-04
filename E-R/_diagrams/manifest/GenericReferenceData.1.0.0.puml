@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "GenericReferenceData Out-going Relationships View" <<rectangle>>
+package "GenericReferenceData Outgoing Relationships View" <<rectangle>>
 {
 class "<size:16>GenericReferenceData</size>" as GenericReferenceData <<reference-data>>
 class "AnyGroupTypeObject" <<any-group-type>>

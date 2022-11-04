@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "BinGridDefinitionMethodType Out-going Relationships View" <<rectangle>>
+package "BinGridDefinitionMethodType Outgoing Relationships View" <<rectangle>>
 {
 class "<size:16>BinGridDefinitionMethodType</size>" as BinGridDefinitionMethodType <<reference-data>>
 class "Organisation" <<master-data>>

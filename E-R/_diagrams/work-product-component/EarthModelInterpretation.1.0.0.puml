@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "EarthModelInterpretation Out-going Relationships View" <<rectangle>>
+package "EarthModelInterpretation Outgoing Relationships View" <<rectangle>>
 {
 class "<size:48>EarthModelInterpretation</size>" as EarthModelInterpretation <<work-product-component>>
 class "AnyGroupTypeObject" <<any-group-type>>

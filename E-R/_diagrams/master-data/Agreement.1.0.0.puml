@@ -22,15 +22,12 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "Agreement Out-going Relationships View" <<rectangle>>
+package "Agreement Outgoing Relationships View" <<rectangle>>
 {
 class "<size:24>Agreement</size>" as Agreement <<master-data>>
 class "AnyGroupTypeObject" <<any-group-type>>
 abstract "RestrictedResources[]" <<nested array>>
 "Agreement" *-- "*" "RestrictedResources[]"
-abstract "ResourceID" <<nested>>
-"RestrictedResources[]" *-- "1" "ResourceID"
-"ResourceID" *-- "*" "RestrictedResources[]"
 "RestrictedResources[]" --> "1" "AnyGroupTypeObject" : "ResourceID"
 class "Agreement" <<master-data>>
 "Agreement" --> "1" "Agreement" : "AgreementParentID"

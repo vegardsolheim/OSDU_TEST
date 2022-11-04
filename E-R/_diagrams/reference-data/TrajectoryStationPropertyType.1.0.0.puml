@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "TrajectoryStationPropertyType Out-going Relationships View" <<rectangle>>
+package "TrajectoryStationPropertyType Outgoing Relationships View" <<rectangle>>
 {
 class "<size:16>TrajectoryStationPropertyType</size>" as TrajectoryStationPropertyType <<reference-data>>
 class "Organisation" <<master-data>>

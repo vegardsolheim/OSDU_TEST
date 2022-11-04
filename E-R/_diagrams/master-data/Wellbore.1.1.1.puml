@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "Wellbore Out-going Relationships View" <<rectangle>>
+package "Wellbore Outgoing Relationships View" <<rectangle>>
 {
 class "<size:36>Wellbore</size>" as Wellbore <<master-data>>
 class "Basin" <<master-data>>
@@ -66,6 +66,7 @@ class "Reference Data Relationships" <<reference-data>> {
 "data.ConditionID" → WellCondition
 ==
 "data.DrillingReasons[].DrillingReasonTypeID" → DrillingReasonType
+"data.DrillingReasons[].LaheeClassID" → LaheeClass
 ==
 "data.FacilityEvents[].FacilityEventTypeID" → FacilityEventType
 ==

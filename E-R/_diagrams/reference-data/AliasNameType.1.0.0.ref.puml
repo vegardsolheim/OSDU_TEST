@@ -105,6 +105,7 @@ ActivityOutcome  →  NameAlias[].AliasNameTypeID
 ActivityOutcomeDetail  →  NameAlias[].AliasNameTypeID
 ActivityStatus  →  NameAlias[].AliasNameTypeID
 ActivityType  →  NameAlias[].AliasNameTypeID
+AdditiveRole  →  NameAlias[].AliasNameTypeID
 AdditiveType  →  NameAlias[].AliasNameTypeID
 AgreementType  →  NameAlias[].AliasNameTypeID
 AliasNameType  →  NameAlias[].AliasNameTypeID
@@ -143,6 +144,7 @@ DataRuleDimensionType  →  NameAlias[].AliasNameTypeID
 DataRulePurposeType  →  NameAlias[].AliasNameTypeID
 DepositionGeometryType  →  NameAlias[].AliasNameTypeID
 DimensionType  →  NameAlias[].AliasNameTypeID
+DiscoverabilityBySearch  →  NameAlias[].AliasNameTypeID
 DiscretisationSchemeType  →  NameAlias[].AliasNameTypeID
 DocumentType  →  NameAlias[].AliasNameTypeID
 DomainType  →  NameAlias[].AliasNameTypeID
@@ -188,6 +190,7 @@ IndexableElement  →  NameAlias[].AliasNameTypeID
 InterpolationMethod  →  NameAlias[].AliasNameTypeID
 IsolatedIntervalType  →  NameAlias[].AliasNameTypeID
 KDirectionType  →  NameAlias[].AliasNameTypeID
+LaheeClass  →  NameAlias[].AliasNameTypeID
 LegalStatus  →  NameAlias[].AliasNameTypeID
 LicenseState  →  NameAlias[].AliasNameTypeID
 LineageRelationshipType  →  NameAlias[].AliasNameTypeID
@@ -258,6 +261,7 @@ QualityDataRule  →  NameAlias[].AliasNameTypeID
 QualityDataRuleSet  →  NameAlias[].AliasNameTypeID
 QuantitativeAccuracyBand  →  NameAlias[].AliasNameTypeID
 ReasonTripType  →  NameAlias[].AliasNameTypeID
+ReferenceValueUpgradeLookUp  →  NameAlias[].AliasNameTypeID
 RepresentationRole  →  NameAlias[].AliasNameTypeID
 RepresentationType  →  NameAlias[].AliasNameTypeID
 ResourceCurationStatus  →  NameAlias[].AliasNameTypeID
@@ -274,11 +278,14 @@ RiskSubCategory  →  NameAlias[].AliasNameTypeID
 RiskType  →  NameAlias[].AliasNameTypeID
 RockSampleAnalysisType  →  NameAlias[].AliasNameTypeID
 RockSampleType  →  NameAlias[].AliasNameTypeID
+SEGY-HeaderMappingTemplate  →  NameAlias[].AliasNameTypeID
 SampleOrientationType  →  NameAlias[].AliasNameTypeID
 SatelliteGeometry  →  NameAlias[].AliasNameTypeID
 SatelliteMission  →  NameAlias[].AliasNameTypeID
 SaturationMethodType  →  NameAlias[].AliasNameTypeID
 SchemaFormatType  →  NameAlias[].AliasNameTypeID
+SchemaUpgradeChain  →  NameAlias[].AliasNameTypeID
+SchemaUpgradeSpecification  →  NameAlias[].AliasNameTypeID
 SectionType  →  NameAlias[].AliasNameTypeID
 SecuritySchemeType  →  NameAlias[].AliasNameTypeID
 SeismicAcquisitionType  →  NameAlias[].AliasNameTypeID

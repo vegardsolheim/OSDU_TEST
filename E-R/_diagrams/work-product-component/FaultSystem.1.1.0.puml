@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "FaultSystem Out-going Relationships View" <<rectangle>>
+package "FaultSystem Outgoing Relationships View" <<rectangle>>
 {
 class "<size:36>FaultSystem</size>" as FaultSystem <<work-product-component>>
 class "AnyGroupTypeObject" <<any-group-type>>

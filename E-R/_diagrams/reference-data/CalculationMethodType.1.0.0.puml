@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "CalculationMethodType Out-going Relationships View" <<rectangle>>
+package "CalculationMethodType Outgoing Relationships View" <<rectangle>>
 {
 class "<size:16>CalculationMethodType</size>" as CalculationMethodType <<reference-data>>
 class "Organisation" <<master-data>>

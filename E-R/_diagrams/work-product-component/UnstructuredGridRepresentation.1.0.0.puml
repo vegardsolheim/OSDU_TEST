@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "UnstructuredGridRepresentation Out-going Relationships View" <<rectangle>>
+package "UnstructuredGridRepresentation Outgoing Relationships View" <<rectangle>>
 {
 class "<size:48>UnstructuredGridRepresentation</size>" as UnstructuredGridRepresentation <<work-product-component>>
 class "AnyGroupTypeObject" <<any-group-type>>

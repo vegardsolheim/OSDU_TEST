@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "StructuralOrganizationInterpretation Out-going Relationships View" <<rectangle>>
+package "StructuralOrganizationInterpretation Outgoing Relationships View" <<rectangle>>
 {
 class "<size:48>StructuralOrganizationInterpretation</size>" as StructuralOrganizationInterpretation <<work-product-component>>
 class "AnyGroupTypeObject" <<any-group-type>>

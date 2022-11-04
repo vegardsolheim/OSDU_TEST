@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "SeismicTraceData Out-going Relationships View" <<rectangle>>
+package "SeismicTraceData Outgoing Relationships View" <<rectangle>>
 {
 class "<size:48>SeismicTraceData</size>" as SeismicTraceData <<work-product-component>>
 class "AnyGroupTypeObject" <<any-group-type>>
@@ -34,9 +34,7 @@ abstract "Artefacts[]" <<nested array>>
 "SeismicTraceData" *-- "*" "Artefacts[]"
 "Artefacts[]" --> "1" "AnyDataset" : "ResourceID"
 "SeismicTraceData" --> "*" "AnyDataset" : "Datasets[]"
-abstract "TraceRelationFileID" <<nested>>
-"SeismicTraceData" *-- "1" "TraceRelationFileID"
-"TraceRelationFileID" --> "1" "AnyDataset" : "TraceRelationFileID"
+"SeismicTraceData" --> "1" "AnyDataset" : "TraceRelationFileID"
 class "Basin" <<master-data>>
 abstract "GeoContexts[]" <<nested array>>
 "SeismicTraceData" *-- "*" "GeoContexts[]"

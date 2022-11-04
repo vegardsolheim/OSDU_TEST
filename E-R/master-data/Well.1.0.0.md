@@ -8,19 +8,46 @@ The origin of a set of wellbores.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--Well:1.0.0`
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
-* **Superseded by** &rarr; [`osdu:wks:master-data--Well:1.1.0`](Well.1.1.0.md)
+* **Superseded by** &rarr; [`osdu:wks:master-data--Well:1.1.0`](Well.1.1.0.md); **latest version**  &rarr; [`osdu:wks:master-data--Well:1.2.0`](Well.1.2.0.md)
 * **Migration Guide** [`osdu:wks:master-data--Well:1.0.0` &rarr; `osdu:wks:master-data--Well:1.1.0`](../../Guides/MigrationGuides/M12/Well.1.0.0.md)
 * Link to &rarr; [Authoring Schema Well.1.0.0.json](../../Authoring/master-data/Well.1.0.0.json)
 * Link to &rarr; [Generated Schema Well.1.0.0.json](../../Generated/master-data/Well.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource Well.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//master-data/Well.1.0.0.json)
 * Link to &rarr; [Example Record Well.1.0.0.json](../../Examples/master-data/Well.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 * Link to worked examples in context &rarr; [Topic: Summary of Geomatics in OSDU Schemas](../../Examples/WorkedExamples/Geomatics/README.md)
-* Link to worked examples in context &rarr; [Topic: Vertical References Usage](../../Examples/WorkedExamples/VerticalReferenceUsage/README.md)
-* Link to worked examples in context &rarr; [Topic: Well Planning Worked Examples](../../Examples/WorkedExamples/WellPlanning/README.md)
-* Link to worked examples in context &rarr; [Topic: Trajectory Usage](../../Examples/WorkedExamples/WellboreTrajectory/README.md)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams Well
+
+
+## Outgoing Relationships for Well
+
+![Well](../_diagrams/master-data/Well.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Well Referenced by other Entities
+
+![Well](../_diagrams/master-data/Well.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# Well Properties
+
 ## 1. Table of Well System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -207,39 +234,13 @@ The origin of a set of wellbores.
 | Referred to by | [Wellbore.1.0.0](Wellbore.1.0.0.md) | WellID | one |  |
 | Referred to by | [Wellbore.1.1.0](Wellbore.1.1.0.md) | WellID | one |  |
 | Referred to by | [Wellbore.1.1.1](Wellbore.1.1.1.md) | WellID | one |  |
+| Referred to by | [Wellbore.1.2.0](Wellbore.1.2.0.md) | WellID | one |  |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-# E-R Diagram Well
-
-
-## Outgoing Relationships for Well
-
-![Well](../_diagrams/master-data/Well.1.0.0.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Well Referenced by other Entities
-
-![Well](../_diagrams/master-data/Well.1.0.0.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
- 
 # About the Report
- 
+
 The report presents the un-wrapped schema, i.e. any schema fragment inclusions are chased and included. The nested structure of the schema is represented by a "." notation. Example:
 ```
 {
@@ -250,13 +251,13 @@ The report presents the un-wrapped schema, i.e. any schema fragment inclusions a
 ```
 This results into the "Cumulative Name" `PropertyBlock.NestedProperty`.
 The documentation of the `PropertyBlock` object will appear in _italic_.
- 
+
 DEPRECATED properties or sub-structures are marked with ~~strike through text~~.
- 
+
 Arrays are indicated in "Cumulative Name" by `[]`.
- 
+
 In some places the schema uses the `oneOf` JSON schema keyword. The array members represent schema options or alternatives. Only one option is realized in a specific record. For the documentation the alternatives are listed in the "Parent Type" column with the `oneOf[n]` label; "n" represents the running number of the option in the `oneOf` array.
- 
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

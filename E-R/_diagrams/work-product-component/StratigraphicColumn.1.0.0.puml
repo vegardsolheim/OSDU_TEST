@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "StratigraphicColumn Out-going Relationships View" <<rectangle>>
+package "StratigraphicColumn Outgoing Relationships View" <<rectangle>>
 {
 class "<size:36>StratigraphicColumn</size>" as StratigraphicColumn <<work-product-component>>
 class "AnyGroupTypeObject" <<any-group-type>>

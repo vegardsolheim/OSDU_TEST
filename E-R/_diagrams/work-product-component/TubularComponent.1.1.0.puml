@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "TubularComponent Out-going Relationships View" <<rectangle>>
+package "TubularComponent Outgoing Relationships View" <<rectangle>>
 {
 class "<size:36>TubularComponent</size>" as TubularComponent <<work-product-component>>
 class "AnyGroupTypeObject" <<any-group-type>>

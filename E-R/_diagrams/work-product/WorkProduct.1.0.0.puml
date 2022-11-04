@@ -22,20 +22,15 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "WorkProduct Out-going Relationships View" <<rectangle>>
+package "WorkProduct Outgoing Relationships View" <<rectangle>>
 {
 class "<size:16>WorkProduct</size>" as WorkProduct <<work-product>>
 class "AnyGroupTypeObject" <<any-group-type>>
 abstract "LineageAssertions[]" <<nested array>>
 "WorkProduct" *-- "*" "LineageAssertions[]"
-abstract "ID" <<nested>>
-"LineageAssertions[]" *-- "1" "ID"
-"ID" *-- "*" "LineageAssertions[]"
 "LineageAssertions[]" --> "1" "AnyGroupTypeObject" : "ID"
 class "AnyWorkProductComponent" <<work-product-component>>
-abstract "Components[]" <<nested array>>
-"WorkProduct" *-- "*" "Components[]"
-"Components[]" --> "*" "AnyWorkProductComponent" : "Components[]"
+"WorkProduct" --> "*" "AnyWorkProductComponent" : "Components[]"
 
 class "Reference Data Relationships" <<reference-data>> {
 ==

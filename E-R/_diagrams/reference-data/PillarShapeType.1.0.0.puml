@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "PillarShapeType Out-going Relationships View" <<rectangle>>
+package "PillarShapeType Outgoing Relationships View" <<rectangle>>
 {
 class "<size:16>PillarShapeType</size>" as PillarShapeType <<reference-data>>
 class "Organisation" <<master-data>>

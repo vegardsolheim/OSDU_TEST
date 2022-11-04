@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "AbstractBinGrid Out-going Relationships View" <<rectangle>>
+package "AbstractBinGrid Outgoing Relationships View" <<rectangle>>
 {
 abstract "<size:16>AbstractBinGrid</size>" as AbstractBinGrid <<abstract>>
 

@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "SeismicHorizon Out-going Relationships View" <<rectangle>>
+package "SeismicHorizon Outgoing Relationships View" <<rectangle>>
 {
 class "<size:48>SeismicHorizon</size>" as SeismicHorizon <<work-product-component>>
 class "AnyGroupTypeObject" <<any-group-type>>
