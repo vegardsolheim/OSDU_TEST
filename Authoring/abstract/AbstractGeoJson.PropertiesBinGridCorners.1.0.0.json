@@ -38,7 +38,7 @@
             "type": "string",
             "title": "Label",
             "description": "An optional label string associated to the corner point.",
-            "example": "I:9742,C:1692"
+            "example": "A  (min IL, min XL)"
           }
         }
       }

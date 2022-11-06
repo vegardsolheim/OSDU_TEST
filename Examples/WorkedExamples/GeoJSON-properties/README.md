@@ -55,7 +55,7 @@ the `data.ABCDBinGridSpatialLocation.AsIngestedCoordinates` as individual featur
                 {
                   "Inline": 9985,
                   "Crossline": 1932,
-                  "Label": "A I:9985 C:1932"
+                  "Label": "A  (min IL, min XL)"
                 }
               ]
             },
@@ -95,7 +95,7 @@ the `data.ABCDBinGridSpatialLocation.AsIngestedCoordinates` as individual featur
                 {
                   "Inline": 10369,
                   "Crossline": 1932,
-                  "Label": "C I:10369 C:1932"
+                  "Label": "C  (max IL, min XL)"
                 }
               ]
             },
@@ -135,7 +135,7 @@ the `data.ABCDBinGridSpatialLocation.AsIngestedCoordinates` as individual featur
                 {
                   "Inline": 10369,
                   "Crossline": 2536,
-                  "Label": "D I:10369 C:2536"
+                  "Label": "D  (max IL, max XL)"
                 }
               ]
             },
@@ -175,7 +175,7 @@ the `data.ABCDBinGridSpatialLocation.AsIngestedCoordinates` as individual featur
                 {
                   "Inline": 9745,
                   "Crossline": 2536,
-                  "Label": "B I:9742 C:2536"
+                  "Label": "B  (min IL, max XL)"
                 }
               ]
             },

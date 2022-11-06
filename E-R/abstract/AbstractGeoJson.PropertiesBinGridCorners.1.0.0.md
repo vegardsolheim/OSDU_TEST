@@ -53,7 +53,7 @@ A compact BinGrid corner point annotation, which is used to validate orthogonali
 |_PointProperties[]_| |_object_|_optional_|_PointProperties_|_Corner point information for each point in the Feature/AnyCrsFeature._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_object (default)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |PointProperties[].Inline| |number|optional|Inline Number|The inline number associated with the bin location (usually an integer) number. Mandatory.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|9745|
 |PointProperties[].Crossline| |number|optional|Crossline Number|The crossline number associated with the bin location (usually an integer) number. Mandatory.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|1692|
-|PointProperties[].Label| |string|optional|Label|An optional label string associated to the corner point.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|I:9742,C:1692|
+|PointProperties[].Label| |string|optional|Label|An optional label string associated to the corner point.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|A  (min IL, min XL)|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
