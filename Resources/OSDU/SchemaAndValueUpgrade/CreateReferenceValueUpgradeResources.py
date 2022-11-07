@@ -24,12 +24,14 @@ class CreateReferenceValueUpgradeResources(object):
     USING_KINDS = 'UsingKinds'
     IS_COMPLEX = 'IsComplexUpgrade'
     HAS_MAPPINGS = 'HasUpgradeMappings'
+    UNPACK_JSON = 'UNPACK_JSON:'
 
     def __init__(self):
         warnings.filterwarnings('ignore', category=UserWarning, module='openpyxl')
         self.__header_row = -1
         self.__header_lut = {}
         self.__sheet = None
+        self.__alignment = Alignment(wrap_text=True, vertical='top')
         self.__wb_path = self.__workbook_path()
         self.__regenerate = Regenerate().must_regenerate
         if not self.__regenerate:
@@ -54,7 +56,7 @@ class CreateReferenceValueUpgradeResources(object):
         for row in self.__wb[sheet]:
             for cell in row:
                 column_name = str(cell.value)
-                if column_name in must_find.keys():
+                if column_name in must_find:
                     must_find[column_name] = True
                     self.__header_row = cell.row
             if self.__header_row != -1:
@@ -79,40 +81,50 @@ class CreateReferenceValueUpgradeResources(object):
         return ''
 
     def __populate(self):
-        unpack = 'UNPACK_JSON:'
-        alignment = Alignment(wrap_text=True, vertical='top')
+        all_kinds = []
+        done_kinds = []
         files = self.__find_configurations()
         for path in files:
             entity = os.path.basename(path)[:-5]  # strip .json
             look_up = Utility.load_json(path)
-            is_complex = self.__is_complex_lookup(look_up)
+            is_complex, other_kinds = self.__is_complex_lookup(look_up)
+            all_kinds.extend(other_kinds)
             usage = self.__usage.get(entity)
             if look_up and usage:
-                print(f'Updating configuration for {entity}')
-                row = self.__header_row + 1
-                self.__header_row = row
-                col = self.__header_lut[self.USING_KINDS]
-                cell = self.__sheet.cell(row, col, f'{unpack}\n{json.dumps(usage, indent=1)}')
-                cell.alignment = alignment
-                self.__sheet.column_dimensions[cell.column_letter].width = 50.0
-                col = self.__header_lut[self.LOOK_UP]
-                cell = self.__sheet.cell(row, col, f'{unpack}\n{json.dumps(look_up, indent=1)}')
-                cell.alignment = alignment
-                self.__sheet.column_dimensions[cell.column_letter].width = 50.0
-                col = self.__header_lut[self.NAME]
-                cell = self.__sheet.cell(row, col, entity)
-                cell.alignment = alignment
-                col = self.__header_lut[self.CODE]
-                cell = self.__sheet.cell(row, col, entity)
-                cell.alignment = alignment
-                col = self.__header_lut[self.DESCRIPTION]
-                cell = self.__sheet.cell(row, col,
-                                         f'Reference value upgrade look-up table and usage references for {entity}.')
-                cell.alignment = alignment
-                self.__sheet.column_dimensions[cell.column_letter].width = 25.0
-                col = self.__header_lut[self.IS_COMPLEX]
-                cell = self.__sheet.cell(row, col, is_complex)
-                cell.alignment = alignment
+                done_kinds.append(entity)
+                self.__add_one_row(entity, look_up, usage, is_complex)
+        for kind in all_kinds:
+            if kind not in done_kinds:
+                if usage := self.__usage.get(kind):
+                    self.__add_one_row(kind, None, usage, False)
+
+    def __add_one_row(self, entity, look_up, usage, is_complex):
+        print(f'Updating configuration for {entity}')
+        row = self.__header_row + 1
+        self.__header_row = row
+        col = self.__header_lut[self.USING_KINDS]
+        cell = self.__sheet.cell(row, col, f'{self.UNPACK_JSON}\n{json.dumps(usage, indent=1)}')
+        cell.alignment = self.__alignment
+        self.__sheet.column_dimensions[cell.column_letter].width = 50.0
+        if look_up:
+            col = self.__header_lut[self.LOOK_UP]
+            cell = self.__sheet.cell(row, col, f'{self.UNPACK_JSON}\n{json.dumps(look_up, indent=1)}')
+            cell.alignment = self.__alignment
+            self.__sheet.column_dimensions[cell.column_letter].width = 50.0
+        col = self.__header_lut[self.NAME]
+        cell = self.__sheet.cell(row, col, entity)
+        cell.alignment = self.__alignment
+        col = self.__header_lut[self.CODE]
+        cell = self.__sheet.cell(row, col, entity)
+        cell.alignment = self.__alignment
+        col = self.__header_lut[self.DESCRIPTION]
+        cell = self.__sheet.cell(row, col,
+                                 f'Reference value upgrade look-up table and usage references for {entity}.')
+        cell.alignment = self.__alignment
+        self.__sheet.column_dimensions[cell.column_letter].width = 25.0
+        col = self.__header_lut[self.IS_COMPLEX]
+        cell = self.__sheet.cell(row, col, is_complex)
+        cell.alignment = self.__alignment
 
     def __find_configurations(self):
         found = []
@@ -132,13 +144,17 @@ class CreateReferenceValueUpgradeResources(object):
                 print(f'Error: no permission to write {self.__wb_path} - file opened in Excel?')
 
     @staticmethod
-    def __is_complex_lookup(look_up: dict) -> bool:
+    def __is_complex_lookup(look_up: dict) -> [bool, list[str]]:
+        other_kinds = []
         is_complex = False
         for lut in look_up.values():
             is_complex = CreateReferenceValueUpgradeResources.__MIGRATE_TO_KIND in lut
-            if is_complex:
-                return is_complex
-        return is_complex
+            if ok := lut.get(CreateReferenceValueUpgradeResources.__MIGRATE_TO_KIND):
+                is_complex = True
+                other_kind = ok.split(':')[2].split('--')[-1]
+                if other_kind not in other_kinds:
+                    other_kinds.append(other_kind)
+        return is_complex, other_kinds
 
 
 class Regenerate(object):
@@ -149,8 +165,7 @@ class Regenerate(object):
                                    CreateReferenceValueUpgradeResources.VALUE_UPGRADE_RESOURCES,
                                    f'{self.__REGENERATE_KEY}.json')
         self.__regenerate = {self.__REGENERATE_KEY: True}
-        load = Utility.load_json(self.__path)
-        if load:
+        if load := Utility.load_json(self.__path):
             self.__regenerate = load
 
     @property

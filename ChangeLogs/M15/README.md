@@ -316,11 +316,11 @@ mistake - have been removed. Instead, three state types were added:
 
 The schema was patched to version 1.0.1 to align with PPDM's type description.
 
-| Deprecated `id`                                           | Superseded by `id`                                                     | Superseded Name   | Description                                                                                                                                                                                                                                                                                                                              |
-|-----------------------------------------------------------|------------------------------------------------------------------------|-------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| partition-id:reference-data--VerticalMeasurementPath:ELEV | Not endorsed by PPDM                                                   | -                 | Measurement is in the positive vertical direction and therefore represents an elevation                                                                                                                                                                                                                                                  |
-| partition-id:reference-data--VerticalMeasurementPath:MD   | partition-id:reference-data--VerticalMeasurementPath:MeasuredDepth     | MeasuredDepth     | DEPRECATED: Please use Code="MeasuredDepth" with Name="MeasuredDepth" instead. Measured depth is the measured distance along a wellbore path from the reference point. Unless the wellbore is perfectly aligned to the vertical plane, measured depth is not strictly a vertical measurement.                                            |
-| partition-id:reference-data--VerticalMeasurementPath:TVD  | partition-id:reference-data--VerticalMeasurementPath:TrueVerticalDepth | TrueVerticalDepth | DEPRECATED: Please use Code="TrueVerticalDepth" with Name="TrueVerticalDepth" instead. True vertical depth is the distance in the vertical plane from the horizontal plane of the reference datum to a point within a wellbore. TVD is not reported for wells that are deemed to be vertical and/or have no wellbore directional survey. |
+| Deprecated `id`                                           | Superseded by `id`                                                      | Superseded Name    | Description                                                                                                                                                                                                                                                                                                                              |
+|-----------------------------------------------------------|-------------------------------------------------------------------------|--------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| partition-id:reference-data--VerticalMeasurementPath:ELEV | partition-id:reference-data--VerticalMeasurementPath:TrueVerticalHeight | TrueVerticalHeight | DEPRECATED: Please use Code="TrueVerticalHeight" with Name="TrueVerticalHeight" instead. Measurement is in the positive vertical direction and therefore represents an elevation                                                                                                                                                         |
+| partition-id:reference-data--VerticalMeasurementPath:MD   | partition-id:reference-data--VerticalMeasurementPath:MeasuredDepth      | MeasuredDepth      | DEPRECATED: Please use Code="MeasuredDepth" with Name="MeasuredDepth" instead. Measured depth is the measured distance along a wellbore path from the reference point. Unless the wellbore is perfectly aligned to the vertical plane, measured depth is not strictly a vertical measurement.                                            |
+| partition-id:reference-data--VerticalMeasurementPath:TVD  | partition-id:reference-data--VerticalMeasurementPath:TrueVerticalDepth  | TrueVerticalDepth  | DEPRECATED: Please use Code="TrueVerticalDepth" with Name="TrueVerticalDepth" instead. True vertical depth is the distance in the vertical plane from the horizontal plane of the reference datum to a point within a wellbore. TVD is not reported for wells that are deemed to be vertical and/or have no wellbore directional survey. |
 
 
 [Back to TOC](#TOC)
@@ -335,6 +335,62 @@ to be alias name objects:
 | `id`                                                              | Name          | Description                                                                                                      | Deprecated? |
 |-------------------------------------------------------------------|---------------|------------------------------------------------------------------------------------------------------------------|-------------|
 | partition-id:reference-data--VerticalMeasurementType:KellyBushing | Kelly bushing | A device on top of the rotary table, used to transmit torque to the kelly (a special section of the drill pipe.) | -           |
+
+[Back to TOC](#TOC)
+
+---
+
+## WellBusinessIntention:1.0.0
+
+PPDM augmented the list with `Reacquire`:
+
+| `id`                                                         | Name       | Description                                                                                                                                                                                     |
+|--------------------------------------------------------------|------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| partition-id:reference-data--WellBusinessIntention:Reacquire | Re-acquire | A well drilled to intersect another well for the purpose of extending the utility of a well whose surface borehole has been lost or damaged.                                                    |-|
+
+
+[Back to TOC](#TOC)
+
+---
+
+# Schema Upgrade Resources
+
+M15 introduces an initial set of resources, which is supposed to facilitate Storage record upgrades addressing
+structural upgrades due to schema evolution and reference-value upgrades due to deprecations. 
+
+The resources are auto-generated (by default) but can be augmented by OSDU and operators as the governance model is
+LOCAL.
+
+## Schema Upgrades: SchemaUpgradeSpecification:1.0.0
+
+**New:** _A reference list containing schema upgrade specifications feeding the OSDU schema upgrade service._ For each
+incremental schema version such a record is created and populated with a default JOLT operation to update the `kind`
+property. the content is generated by the Schema Upgrades step in the OsduSchemaComposer on the schema repository.
+
+### Supporting: SchemaUpgradeChain:1.0.0
+
+**New Helper Catalog:** _Given a kind (via the Code/id), list the SchemaUpgradeSpecification ids, to which upgrade
+specifications exist and list the source kinds, which can ultimately be upgraded to the current (target) kind._
+
+## Reference Value Upgrades: ReferenceValueUpgradeLookUp:1.0.0
+
+**New:** _ReferenceValueUpgradeLookUp provides a list of reference-data usages, associated to a look-up table from
+deprecated to superseded reference values._ This reference value list is created from the deprecation/superseded by
+information from individual reference values and is merged with usage information derived from the schemas.
+
+### Supporting: DiscoverabilityBySearch:1.0.0 (FIXED)
+
+**New:** _The enumeration of different levels of query discoverability from simple queries, flattened array queries,
+nested array queries or no discoverability at all (no-indexed arrays of objects)._ The list comes with the following 
+four values:
+
+| `id`                                                                | Name            | Description                                                                                                                                                                                                                               |
+|---------------------------------------------------------------------|-----------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| partition-id:reference-data--DiscoverabilityBySearch:None           | None            | The property in context is located in an object inside an array, which is not indexed, see https://community.opengroup.org/osdu/platform/system/search-service/-/blob/master/docs/tutorial/ArrayOfObjects.md#default-1.                   |-|
+| partition-id:reference-data--DiscoverabilityBySearch:QueryFlattened | Query Flattened | The property in context is located in an object inside an array, which is indexed as flattened', see https://community.opengroup.org/osdu/platform/system/search-service/-/blob/master/docs/tutorial/ArrayOfObjects.md#flattened-queries. |-|
+| partition-id:reference-data--DiscoverabilityBySearch:QueryNested    | Query Nested    | The property in context is located in an object inside an array, which is indexed as 'nested', see https://community.opengroup.org/osdu/platform/system/search-service/-/blob/master/docs/tutorial/ArrayOfObjects.md#nested-queries.      |-|
+| partition-id:reference-data--DiscoverabilityBySearch:QuerySimple    | Query Simple    | The property in context is not part of an array of objects and is discoverable via simple queries, see https://community.opengroup.org/osdu/platform/system/search-service/-/blob/master/docs/tutorial/SearchService.md#text-queries.     |-|
+
 
 [Back to TOC](#TOC)
 
