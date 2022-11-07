@@ -62,9 +62,7 @@
         "Checksum": {
           "type": "string",
           "title": "MD5 Checksum",
-          "description": "MD5 checksum of file bytes - a 32 byte hexadecimal number.",
-          "example": "d41d8cd98f00b204e9800998ecf8427e",
-          "pattern": "^[0-9a-fA-F]{32}"
+          "description": "DEPRECATED: Please use the data.DatasetProperties.FileSourceInfos[].Checksum or data.DatasetProperties.FileSourceInfos[].PartialChecksums instead, which allow the specification of the checksum method. (MD5 checksum of file bytes - a 32 byte hexadecimal number.)"
         }
       },
       "required": [
