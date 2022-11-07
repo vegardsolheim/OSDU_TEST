@@ -866,6 +866,7 @@ class EpsgManifestGenerator(object):
     #  Avoid conflict with the workbook-generated manifests - for the moment
     ROOT = os.path.dirname(__file__)
     REF_ROOT = os.path.dirname(os.path.dirname(ROOT))
+    TOKEN = None
     MANIFEST_KIND = 'osdu:wks:Manifest:1.0.0'
     OSDU_CRS_CT_CATALOG_XLS = 'CRS_CT_EBCRS_list_OSDU.xlsx'
     CRS_WB = [REF_ROOT, 'Authoring', 'CoordinateReferenceSystem.1.1.0.xlsx']
@@ -907,8 +908,8 @@ class EpsgManifestGenerator(object):
         parser.add_argument('-url', help='The url to the GeoRepository API (including a trailing "/").',
                             default='https://apps.epsg.org/api/v1/')
         parser.add_argument('-token', type=str,
-                            help='Token for GeoRepository',
-                            default=None)                            
+                            help="Authentication token generated for the GeoRepository API using a client ID and client secret.",
+                            default=None)
         parser.add_argument('-doAnyCRSs', type=str,
                             help='Create any CRSs as defined in the GeoRepository - '
                                  'requires a value "*" for all or a keyword search query value. '
