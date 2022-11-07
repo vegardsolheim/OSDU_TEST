@@ -8,6 +8,7 @@ Schema describing a WITSML file resource.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:dataset--File.WITSML:1.0.0`
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
+* **Superseded by** &rarr; [`osdu:wks:dataset--File.WITSML:1.1.0`](File.WITSML.1.1.0.md)
 * Link to &rarr; [Proposal workbook File.WITSML.1.0.0.xlsx](../../Proposals/dataset/File.WITSML.1.0.0.xlsx) — (the link is only navigable in the Member GitLab)
 * Link to &rarr; [Authoring Schema File.WITSML.1.0.0.json](../../Authoring/dataset/File.WITSML.1.0.0.json)
 * Link to &rarr; [Generated Schema File.WITSML.1.0.0.json](../../Generated/dataset/File.WITSML.1.0.0.json)

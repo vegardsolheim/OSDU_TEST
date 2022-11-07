@@ -1,0 +1,46 @@
+@startuml
+hide methods
+skinparam groupInheritance 2
+skinparam class {
+    ArrowColor Black
+    BorderColor Black
+    BackgroundColor<<master-data>> LightSalmon
+    BackgroundColor<<work-product-component>> Gold
+    BackgroundColor<<abstract>> LightSteelBlue
+    BackgroundColor<<dataset>> Ivory
+    BackgroundColor<<reference-data>> Turquoise
+    BackgroundColor<<Abstraction>> LightSkyBlue
+    BackgroundColor<<error>> Red
+    BackgroundColor<<Activity>> LightSkyBlue
+    BackgroundColor<<ReferenceType>> LightSkyBlue
+    BackgroundColor<<WorkProductComponent>> LightSkyBlue
+    BackgroundColor<<Project>> LightSkyBlue
+    BackgroundColor<<File>> LightSkyBlue
+    BackgroundColor<<FileCollection>> LightSkyBlue
+    BackgroundColor<<MasterData>> LightSkyBlue
+    BackgroundColor<<nested array>> WhiteSmoke
+    BackgroundColor<<nested>> WhiteSmoke
+    packageStyle rectangle
+}
+package "File·Image·WorldFile Outgoing Relationships View" <<rectangle>>
+{
+class "<size:16>File·Image·WorldFile</size>" as File·Image·WorldFile <<dataset>>
+
+class "Reference Data Relationships" <<reference-data>> {
+==
+"data.EncodingFormatTypeID" → EncodingFormatType
+==
+"data.FileSourceInfo.EncodingFormatTypeID" → EncodingFormatType
+==
+"data.SchemaFormatTypeID" → SchemaFormatType
+==
+"data.SpatialReference.CoordinateReferenceSystemID" → CoordinateReferenceSystem
+"data.SpatialReference.VerticalCoordinateReferenceSystemID" → CoordinateReferenceSystem
+}
+"File·Image·WorldFile" .up.> "Reference Data Relationships"
+abstract "AbstractDataset" <<Abstraction>>
+"File·Image·WorldFile" -right-|>  "AbstractDataset"
+abstract "AbstractFile" <<Abstraction>>
+"File·Image·WorldFile" -right-|>  "AbstractFile"
+}
+@enduml

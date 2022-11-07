@@ -43,7 +43,11 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:AbstractFacility:1.1.0](abstract/AbstractFacility.1.1.0.md)|FacilitySpecifications[]|flattened|-|
 |&rarr; [osdu:wks:AbstractFeatureCollection:1.0.0](abstract/AbstractFeatureCollection.1.0.0.md)|features[]|object (default)|FeatureCollection-like structure indexed as GeoJSON|
 |&rarr; [osdu:wks:AbstractFeatureCollection:1.0.0](abstract/AbstractFeatureCollection.1.0.0.md)|features[].geometry.geometries[]|object (default)|FeatureCollection-like structure indexed as GeoJSON|
+|&rarr; [osdu:wks:AbstractFile:1.1.0](abstract/AbstractFile.1.1.0.md)|DatasetProperties.FileSourceInfo.PartialChecksums[]|object (default)|-|
 |&rarr; [osdu:wks:AbstractFileCollection:1.0.0](abstract/AbstractFileCollection.1.0.0.md)|DatasetProperties.FileSourceInfos[]|object (default)|-|
+|&rarr; [osdu:wks:AbstractFileCollection:1.1.0](abstract/AbstractFileCollection.1.1.0.md)|DatasetProperties.FileSourceInfos[]|object (default)|-|
+|&rarr; [osdu:wks:AbstractFileCollection:1.1.0](abstract/AbstractFileCollection.1.1.0.md)|DatasetProperties.FileSourceInfos[].PartialChecksums[]|object (default)|-|
+|&rarr; [osdu:wks:AbstractFileSourceInfo:1.1.0](abstract/AbstractFileSourceInfo.1.1.0.md)|PartialChecksums[]|object (default)|-|
 |&rarr; [osdu:wks:AbstractGridRepresentation:1.0.0](abstract/AbstractGridRepresentation.1.0.0.md)|IndexableElementCount[]|object (default)|-|
 |&rarr; [osdu:wks:AbstractMaster:1.0.0](abstract/AbstractMaster.1.0.0.md)|NameAliases[]|nested|-|
 |&rarr; [osdu:wks:AbstractMaster:1.0.0](abstract/AbstractMaster.1.0.0.md)|GeoContexts[]|nested|-|
@@ -109,12 +113,31 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |Kind|Cumulative Name|Indexer Hint|Comment|
 |----|----|----|----|
 |&rarr; [osdu:wks:dataset--File.CompressedVectorHeaders:1.0.0](dataset/File.CompressedVectorHeaders.1.0.0.md)|data.VectorHeaderMapping[]|object (default)|-|
+|&rarr; [osdu:wks:dataset--File.Generic:1.1.0](dataset/File.Generic.1.1.0.md)|data.DatasetProperties.FileSourceInfo.PartialChecksums[]|object (default)|-|
+|&rarr; [osdu:wks:dataset--File.GeoJSON:1.1.0](dataset/File.GeoJSON.1.1.0.md)|data.DatasetProperties.FileSourceInfo.PartialChecksums[]|object (default)|-|
+|&rarr; [osdu:wks:dataset--File.Image.JPEG:1.1.0](dataset/File.Image.JPEG.1.1.0.md)|data.DatasetProperties.FileSourceInfo.PartialChecksums[]|object (default)|-|
+|&rarr; [osdu:wks:dataset--File.Image.PNG:1.1.0](dataset/File.Image.PNG.1.1.0.md)|data.DatasetProperties.FileSourceInfo.PartialChecksums[]|object (default)|-|
+|&rarr; [osdu:wks:dataset--File.Image.TIFF:1.1.0](dataset/File.Image.TIFF.1.1.0.md)|data.DatasetProperties.FileSourceInfo.PartialChecksums[]|object (default)|-|
+|&rarr; [osdu:wks:dataset--File.Image.WorldFile:1.1.0](dataset/File.Image.WorldFile.1.1.0.md)|data.DatasetProperties.FileSourceInfo.PartialChecksums[]|object (default)|-|
+|&rarr; [osdu:wks:dataset--File.OGC.GeoTIFF:1.1.0](dataset/File.OGC.GeoTIFF.1.1.0.md)|data.DatasetProperties.FileSourceInfo.PartialChecksums[]|object (default)|-|
+|&rarr; [osdu:wks:dataset--File.WITSML:1.1.0](dataset/File.WITSML.1.1.0.md)|data.DatasetProperties.FileSourceInfo.PartialChecksums[]|object (default)|-|
 |&rarr; [osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.0.0](dataset/FileCollection.Bluware.OpenVDS.1.0.0.md)|data.DatasetProperties.FileSourceInfos[]|object (default)|-|
+|&rarr; [osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.1.0](dataset/FileCollection.Bluware.OpenVDS.1.1.0.md)|data.DatasetProperties.FileSourceInfos[]|object (default)|-|
+|&rarr; [osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.1.0](dataset/FileCollection.Bluware.OpenVDS.1.1.0.md)|data.DatasetProperties.FileSourceInfos[].PartialChecksums[]|object (default)|-|
 |&rarr; [osdu:wks:dataset--FileCollection.Esri.Shape:1.0.0](dataset/FileCollection.Esri.Shape.1.0.0.md)|data.DatasetProperties.FileSourceInfos[]|object (default)|-|
+|&rarr; [osdu:wks:dataset--FileCollection.Esri.Shape:1.1.0](dataset/FileCollection.Esri.Shape.1.1.0.md)|data.DatasetProperties.FileSourceInfos[]|object (default)|-|
+|&rarr; [osdu:wks:dataset--FileCollection.Esri.Shape:1.1.0](dataset/FileCollection.Esri.Shape.1.1.0.md)|data.DatasetProperties.FileSourceInfos[].PartialChecksums[]|object (default)|-|
 |&rarr; [osdu:wks:dataset--FileCollection.Generic:1.0.0](dataset/FileCollection.Generic.1.0.0.md)|data.DatasetProperties.FileSourceInfos[]|object (default)|-|
+|&rarr; [osdu:wks:dataset--FileCollection.Generic:1.1.0](dataset/FileCollection.Generic.1.1.0.md)|data.DatasetProperties.FileSourceInfos[]|object (default)|-|
+|&rarr; [osdu:wks:dataset--FileCollection.Generic:1.1.0](dataset/FileCollection.Generic.1.1.0.md)|data.DatasetProperties.FileSourceInfos[].PartialChecksums[]|object (default)|-|
 |&rarr; [osdu:wks:dataset--FileCollection.SEGY:1.0.0](dataset/FileCollection.SEGY.1.0.0.md)|data.DatasetProperties.FileSourceInfos[]|object (default)|-|
 |&rarr; [osdu:wks:dataset--FileCollection.SEGY:1.0.0](dataset/FileCollection.SEGY.1.0.0.md)|data.VectorHeaderMapping[]|object (default)|-|
+|&rarr; [osdu:wks:dataset--FileCollection.SEGY:1.1.0](dataset/FileCollection.SEGY.1.1.0.md)|data.DatasetProperties.FileSourceInfos[]|object (default)|-|
+|&rarr; [osdu:wks:dataset--FileCollection.SEGY:1.1.0](dataset/FileCollection.SEGY.1.1.0.md)|data.DatasetProperties.FileSourceInfos[].PartialChecksums[]|object (default)|-|
+|&rarr; [osdu:wks:dataset--FileCollection.SEGY:1.1.0](dataset/FileCollection.SEGY.1.1.0.md)|data.VectorHeaderMapping[]|object (default)|-|
 |&rarr; [osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.0.0](dataset/FileCollection.Slb.OpenZGY.1.0.0.md)|data.DatasetProperties.FileSourceInfos[]|object (default)|-|
+|&rarr; [osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.1.0](dataset/FileCollection.Slb.OpenZGY.1.1.0.md)|data.DatasetProperties.FileSourceInfos[]|object (default)|-|
+|&rarr; [osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.1.0](dataset/FileCollection.Slb.OpenZGY.1.1.0.md)|data.DatasetProperties.FileSourceInfos[].PartialChecksums[]|object (default)|-|
 
 [Back to TOC](#TOC)
 

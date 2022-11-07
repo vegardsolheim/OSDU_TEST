@@ -8,6 +8,7 @@ File.OGC.GeoTIFF represents a standard, tagged image file format defined by the 
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:dataset--File.OGC.GeoTIFF:1.0.0`
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
+* **Superseded by** &rarr; [`osdu:wks:dataset--File.OGC.GeoTIFF:1.1.0`](File.OGC.GeoTIFF.1.1.0.md)
 * Link to &rarr; [Proposal workbook File.OGC.GeoTIFF.1.0.0.xlsx](../../Proposals/dataset/File.OGC.GeoTIFF.1.0.0.xlsx) — (the link is only navigable in the Member GitLab)
 * Link to &rarr; [Authoring Schema File.OGC.GeoTIFF.1.0.0.json](../../Authoring/dataset/File.OGC.GeoTIFF.1.0.0.json)
 * Link to &rarr; [Generated Schema File.OGC.GeoTIFF.1.0.0.json](../../Generated/dataset/File.OGC.GeoTIFF.1.0.0.json)

@@ -42,8 +42,18 @@
     "features[]": "object",
     "features[].geometry.geometries[]": "object"
   },
+  "osdu:wks:AbstractFile:1.1.0": {
+    "DatasetProperties.FileSourceInfo.PartialChecksums[]": "object"
+  },
   "osdu:wks:AbstractFileCollection:1.0.0": {
     "DatasetProperties.FileSourceInfos[]": "object"
+  },
+  "osdu:wks:AbstractFileCollection:1.1.0": {
+    "DatasetProperties.FileSourceInfos[]": "object",
+    "DatasetProperties.FileSourceInfos[].PartialChecksums[]": "object"
+  },
+  "osdu:wks:AbstractFileSourceInfo:1.1.0": {
+    "PartialChecksums[]": "object"
   },
   "osdu:wks:AbstractGridRepresentation:1.0.0": {
     "IndexableElementCount[]": "object"
@@ -630,21 +640,66 @@
   "osdu:wks:dataset--File.CompressedVectorHeaders:1.0.0": {
     "data.VectorHeaderMapping[]": "object"
   },
+  "osdu:wks:dataset--File.Generic:1.1.0": {
+    "data.DatasetProperties.FileSourceInfo.PartialChecksums[]": "object"
+  },
+  "osdu:wks:dataset--File.GeoJSON:1.1.0": {
+    "data.DatasetProperties.FileSourceInfo.PartialChecksums[]": "object"
+  },
+  "osdu:wks:dataset--File.Image.JPEG:1.1.0": {
+    "data.DatasetProperties.FileSourceInfo.PartialChecksums[]": "object"
+  },
+  "osdu:wks:dataset--File.Image.PNG:1.1.0": {
+    "data.DatasetProperties.FileSourceInfo.PartialChecksums[]": "object"
+  },
+  "osdu:wks:dataset--File.Image.TIFF:1.1.0": {
+    "data.DatasetProperties.FileSourceInfo.PartialChecksums[]": "object"
+  },
+  "osdu:wks:dataset--File.Image.WorldFile:1.1.0": {
+    "data.DatasetProperties.FileSourceInfo.PartialChecksums[]": "object"
+  },
+  "osdu:wks:dataset--File.OGC.GeoTIFF:1.1.0": {
+    "data.DatasetProperties.FileSourceInfo.PartialChecksums[]": "object"
+  },
+  "osdu:wks:dataset--File.WITSML:1.1.0": {
+    "data.DatasetProperties.FileSourceInfo.PartialChecksums[]": "object"
+  },
   "osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.0.0": {
     "data.DatasetProperties.FileSourceInfos[]": "object"
+  },
+  "osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.1.0": {
+    "data.DatasetProperties.FileSourceInfos[]": "object",
+    "data.DatasetProperties.FileSourceInfos[].PartialChecksums[]": "object"
   },
   "osdu:wks:dataset--FileCollection.Esri.Shape:1.0.0": {
     "data.DatasetProperties.FileSourceInfos[]": "object"
   },
+  "osdu:wks:dataset--FileCollection.Esri.Shape:1.1.0": {
+    "data.DatasetProperties.FileSourceInfos[]": "object",
+    "data.DatasetProperties.FileSourceInfos[].PartialChecksums[]": "object"
+  },
   "osdu:wks:dataset--FileCollection.Generic:1.0.0": {
     "data.DatasetProperties.FileSourceInfos[]": "object"
+  },
+  "osdu:wks:dataset--FileCollection.Generic:1.1.0": {
+    "data.DatasetProperties.FileSourceInfos[]": "object",
+    "data.DatasetProperties.FileSourceInfos[].PartialChecksums[]": "object"
   },
   "osdu:wks:dataset--FileCollection.SEGY:1.0.0": {
     "data.DatasetProperties.FileSourceInfos[]": "object",
     "data.VectorHeaderMapping[]": "object"
   },
+  "osdu:wks:dataset--FileCollection.SEGY:1.1.0": {
+    "data.DatasetProperties.FileSourceInfos[]": "object",
+    "data.DatasetProperties.FileSourceInfos[].PartialChecksums[]": "object",
+    "data.VectorHeaderMapping[]": "object"
+  },
   "osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.0.0": {
     "data.DatasetProperties.FileSourceInfos[]": "object"
+  },
+  "osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.1.0": {
+    "data.DatasetProperties.FileSourceInfos[]": "object",
+    "data.DatasetProperties.FileSourceInfos[].PartialChecksums[]": "object"
   },
   "osdu:wks:reference-data--FluidPhaseType:1.0.0": {
     "data.NameAlias[]": "nested"

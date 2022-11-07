@@ -8,6 +8,7 @@ An image file in JPEG format, https://en.wikipedia.org/wiki/JPEG.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:dataset--File.Image.JPEG:1.0.0`
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
+* **Superseded by** &rarr; [`osdu:wks:dataset--File.Image.JPEG:1.1.0`](File.Image.JPEG.1.1.0.md)
 * Link to &rarr; [Proposal workbook File.Image.JPEG.1.0.0.xlsx](../../Proposals/dataset/File.Image.JPEG.1.0.0.xlsx) — (the link is only navigable in the Member GitLab)
 * Link to &rarr; [Authoring Schema File.Image.JPEG.1.0.0.json](../../Authoring/dataset/File.Image.JPEG.1.0.0.json)
 * Link to &rarr; [Generated Schema File.Image.JPEG.1.0.0.json](../../Generated/dataset/File.Image.JPEG.1.0.0.json)

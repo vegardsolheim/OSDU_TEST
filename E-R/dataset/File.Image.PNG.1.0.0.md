@@ -8,6 +8,7 @@ An image file in Portable Network Graphics (PNG) format, https://en.wikipedia.or
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:dataset--File.Image.PNG:1.0.0`
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
+* **Superseded by** &rarr; [`osdu:wks:dataset--File.Image.PNG:1.1.0`](File.Image.PNG.1.1.0.md)
 * Link to &rarr; [Proposal workbook File.Image.PNG.1.0.0.xlsx](../../Proposals/dataset/File.Image.PNG.1.0.0.xlsx) — (the link is only navigable in the Member GitLab)
 * Link to &rarr; [Authoring Schema File.Image.PNG.1.0.0.json](../../Authoring/dataset/File.Image.PNG.1.0.0.json)
 * Link to &rarr; [Generated Schema File.Image.PNG.1.0.0.json](../../Generated/dataset/File.Image.PNG.1.0.0.json)

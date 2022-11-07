@@ -377,6 +377,8 @@ Used to describe any kind of coordinate reference system. The type is identified
 | Referred to by | [FaultSystem.1.2.0](../work-product-component/FaultSystem.1.2.0.md) | HorizontalCRSID | one |  |
 | Referred to by | [File.OGC.GeoTIFF.1.0.0](../dataset/File.OGC.GeoTIFF.1.0.0.md) | CoordinateReferenceSystemID | one |  |
 | Referred to by | [File.OGC.GeoTIFF.1.0.0](../dataset/File.OGC.GeoTIFF.1.0.0.md) | VerticalCoordinateReferenceSystemID | one |  |
+| Referred to by | [File.OGC.GeoTIFF.1.1.0](../dataset/File.OGC.GeoTIFF.1.1.0.md) | CoordinateReferenceSystemID | one |  |
+| Referred to by | [File.OGC.GeoTIFF.1.1.0](../dataset/File.OGC.GeoTIFF.1.1.0.md) | VerticalCoordinateReferenceSystemID | one |  |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
