@@ -1,6 +1,6 @@
 {
   "id": "partition-id:master-data--Wellbore:KKS1",
-  "kind": "osdu:wks:master-data--Wellbore:1.0.0",
+  "kind": "osdu:wks:master-data--Wellbore:1.2.0",
   "meta": [
     {
       "kind": "Unit",
@@ -60,7 +60,7 @@
         "VerticalMeasurementID": "ZDP",
         "VerticalMeasurement": 28.7,
         "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:RotaryTable:",
-        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:ELEV:",
+        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:TrueVerticalHeight:",
         "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
         "VerticalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:VerticalCRS::EPSG::5714:"
       },
@@ -68,7 +68,7 @@
         "VerticalMeasurementID": "TD-Post-Drill",
         "VerticalMeasurement": 3065.0,
         "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:TotalDepth:",
-        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:MD:",
+        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:MeasuredDepth:",
         "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
         "VerticalReferenceID": "ZDP"
       },
@@ -76,7 +76,7 @@
         "VerticalMeasurementID": "TD-TVD",
         "VerticalMeasurement": 3064.5,
         "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:TotalDepth:",
-        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:TVD:",
+        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:TrueVerticalDepth:",
         "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
         "VerticalReferenceID": "Measured_From"
       }
@@ -84,7 +84,7 @@
     "DefaultVerticalMeasurementID": "ZDP",
     "DrillingReasons": [
       {
-        "DrillingReasonTypeID": "partition-id:reference-data--DrillingReasonType:StratigraphicTest:"
+        "LaheeClassID": "partition-id:reference-data--LaheeClass:StratigraphicTest:"
       }
     ],
     "TrajectoryTypeID": "partition-id:reference-data--WellboreTrajectoryType:Vertical:",

@@ -1,6 +1,6 @@
 {
   "id": "partition-id:work-product-component--RockSampleAnalysis:KK1-Core1-10A",
-  "kind": "osdu:wks:work-product-component--RockSampleAnalysis:1.0.0",
+  "kind": "osdu:wks:work-product-component--RockSampleAnalysis:1.1.0",
   "meta": [
     {
       "kind": "Unit",
@@ -145,7 +145,7 @@
     "VerticalMeasurement": {
       "VerticalReferenceID": "ZDP",
       "VerticalMeasurement": 0.0,
-      "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:MD:",
+      "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:MeasuredDepth:",
       "VerticalMeasurementSourceID": "partition-id:reference-data--VerticalMeasurementSource:DRL:",
       "VerticalMeasurementDescription": "Same vertical reference as wellbore ZDP, Measured Depth, Drillers Depth."
     },
@@ -154,6 +154,7 @@
     "BottomDepth": 2423.26,
     "DepthShiftsID": "partition-id:work-product-component--WellLog:WellLog-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
     "SampleOrientationID": "partition-id:reference-data--SampleOrientationType:Horizontal:",
+    "AnalysisTypeIDs":["partition-id:reference-data--RockSampleAnalysisType:RoutineCoreAnalysis:"],
     "RoutineCoreAnalysis": {
       "GrainDensity": 2.643,
       "GrainDensityMeasurementTypeID": "partition-id:reference-data--GrainDensityMeasurementType:BoylesLaw:",

@@ -8,13 +8,44 @@ Definition of a collection of hexahedra which are organized and indexable by mea
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--IjkGridRepresentation:1.0.0`
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
-* Link to &rarr; [Proposal workbook IjkGridRepresentation.1.0.0.xlsx](../../Proposals/work-product-component/IjkGridRepresentation.1.0.0.xlsx)
+* Link to &rarr; [Proposal workbook IjkGridRepresentation.1.0.0.xlsx](../../Proposals/work-product-component/IjkGridRepresentation.1.0.0.xlsx) — (the link is only navigable in the Member GitLab)
 * Link to &rarr; [Authoring Schema IjkGridRepresentation.1.0.0.json](../../Authoring/work-product-component/IjkGridRepresentation.1.0.0.json)
 * Link to &rarr; [Generated Schema IjkGridRepresentation.1.0.0.json](../../Generated/work-product-component/IjkGridRepresentation.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource IjkGridRepresentation.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//work-product-component/IjkGridRepresentation.1.0.0.json)
 * Link to &rarr; [Example Record IjkGridRepresentation.1.0.0.json](../../Examples/work-product-component/IjkGridRepresentation.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams IjkGridRepresentation
+
+
+## Outgoing Relationships for IjkGridRepresentation
+
+![IjkGridRepresentation](../_diagrams/work-product-component/IjkGridRepresentation.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## IjkGridRepresentation Referenced by other Entities
+
+![IjkGridRepresentation](../_diagrams/work-product-component/IjkGridRepresentation.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# IjkGridRepresentation Properties
+
 ## 1. Table of IjkGridRepresentation System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -254,6 +285,8 @@ Definition of a collection of hexahedra which are organized and indexable by mea
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractGridRepresentation.1.0.0](../abstract/AbstractGridRepresentation.1.0.0.md) | ParentGridID | one |  |
 | Referred to by | [AbstractIjkGridFlowSimulationBoundaryConnection.1.0.0](../abstract/AbstractIjkGridFlowSimulationBoundaryConnection.1.0.0.md) | GridID | one |  |
+| Referred to by | [AbstractWPCActivity.1.1.0](../abstract/AbstractWPCActivity.1.1.0.md) | ParentActivityID | one | Untyped relationship |
+| Referred to by | [AbstractWPCActivity.1.1.0](../abstract/AbstractWPCActivity.1.1.0.md) | PriorActivityIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [DataQuality.1.0.0](DataQuality.1.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.1.0](DataQuality.1.1.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
@@ -268,17 +301,9 @@ Definition of a collection of hexahedra which are organized and indexable by mea
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
-# E-R Diagram IjkGridRepresentation
- 
-![IjkGridRepresentation.1.0.0](../_diagrams/work-product-component/IjkGridRepresentation.1.0.0.png)
- 
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
- 
+
 # About the Report
- 
+
 The report presents the un-wrapped schema, i.e. any schema fragment inclusions are chased and included. The nested structure of the schema is represented by a "." notation. Example:
 ```
 {
@@ -289,13 +314,13 @@ The report presents the un-wrapped schema, i.e. any schema fragment inclusions a
 ```
 This results into the "Cumulative Name" `PropertyBlock.NestedProperty`.
 The documentation of the `PropertyBlock` object will appear in _italic_.
- 
+
 DEPRECATED properties or sub-structures are marked with ~~strike through text~~.
- 
+
 Arrays are indicated in "Cumulative Name" by `[]`.
- 
+
 In some places the schema uses the `oneOf` JSON schema keyword. The array members represent schema options or alternatives. Only one option is realized in a specific record. For the documentation the alternatives are listed in the "Parent Type" column with the `oneOf[n]` label; "n" represents the running number of the option in the `oneOf` array.
- 
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

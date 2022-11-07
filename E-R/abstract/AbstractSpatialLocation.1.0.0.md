@@ -11,11 +11,42 @@ A geographic object which can be described by a set of points.
 * **Migration Guide** [`osdu:wks:AbstractSpatialLocation:1.0.0` &rarr; `osdu:wks:AbstractSpatialLocation:1.1.0`](../../Guides/MigrationGuides/M12/AbstractSpatialLocation.1.0.0.md)
 * Link to &rarr; [Authoring Schema AbstractSpatialLocation.1.0.0.json](../../Authoring/abstract/AbstractSpatialLocation.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractSpatialLocation.1.0.0.json](../../Generated/abstract/AbstractSpatialLocation.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource AbstractSpatialLocation.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//abstract/AbstractSpatialLocation.1.0.0.json)
 * Link to worked examples in context &rarr; [Topic: Generic Geometries](../../Examples/WorkedExamples/GenericGeometries/README.md)
 * Link to worked examples in context &rarr; [Topic: Summary of Geomatics in OSDU Schemas](../../Examples/WorkedExamples/Geomatics/README.md)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams AbstractSpatialLocation
+
+
+## Outgoing Relationships for AbstractSpatialLocation
+
+![AbstractSpatialLocation](../_diagrams/abstract/AbstractSpatialLocation.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## AbstractSpatialLocation Referenced by other Entities
+
+![AbstractSpatialLocation](../_diagrams/abstract/AbstractSpatialLocation.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# AbstractSpatialLocation Properties
+
 ## Table of AbstractSpatialLocation Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -58,17 +89,9 @@ A geographic object which can be described by a set of points.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
-# E-R Diagram AbstractSpatialLocation
- 
-![AbstractSpatialLocation.1.0.0](../_diagrams/abstract/AbstractSpatialLocation.1.0.0.png)
- 
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
- 
+
 # About the Report
- 
+
 The report presents the un-wrapped schema, i.e. any schema fragment inclusions are chased and included. The nested structure of the schema is represented by a "." notation. Example:
 ```
 {
@@ -79,13 +102,13 @@ The report presents the un-wrapped schema, i.e. any schema fragment inclusions a
 ```
 This results into the "Cumulative Name" `PropertyBlock.NestedProperty`.
 The documentation of the `PropertyBlock` object will appear in _italic_.
- 
+
 DEPRECATED properties or sub-structures are marked with ~~strike through text~~.
- 
+
 Arrays are indicated in "Cumulative Name" by `[]`.
- 
+
 In some places the schema uses the `oneOf` JSON schema keyword. The array members represent schema options or alternatives. Only one option is realized in a specific record. For the documentation the alternatives are listed in the "Parent Type" column with the `oneOf[n]` label; "n" represents the running number of the option in the `oneOf` array.
- 
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

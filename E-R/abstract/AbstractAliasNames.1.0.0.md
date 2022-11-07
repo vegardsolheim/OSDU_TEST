@@ -7,12 +7,43 @@
 A list of alternative names for an object.  The preferred name is in a separate, scalar property.  It may or may not be repeated in the alias list, though a best practice is to include it if the list is present, but to omit the list if there are no other names.  Note that the abstract entity is an array so the $ref to it is a simple property reference.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractAliasNames:1.0.0`
 * Schema status: PUBLISHED
-* Link to &rarr; [Proposal workbook AbstractAliasNames.1.0.0.xlsx](../../Proposals/abstract/AbstractAliasNames.1.0.0.xlsx)
+* Link to &rarr; [Proposal workbook AbstractAliasNames.1.0.0.xlsx](../../Proposals/abstract/AbstractAliasNames.1.0.0.xlsx) — (the link is only navigable in the Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractAliasNames.1.0.0.json](../../Authoring/abstract/AbstractAliasNames.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractAliasNames.1.0.0.json](../../Generated/abstract/AbstractAliasNames.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource AbstractAliasNames.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//abstract/AbstractAliasNames.1.0.0.json)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams AbstractAliasNames
+
+
+## Outgoing Relationships for AbstractAliasNames
+
+![AbstractAliasNames](../_diagrams/abstract/AbstractAliasNames.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## AbstractAliasNames Referenced by other Entities
+
+![AbstractAliasNames](../_diagrams/abstract/AbstractAliasNames.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# AbstractAliasNames Properties
+
 ## Table of AbstractAliasNames Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -31,6 +62,7 @@ A list of alternative names for an object.  The preferred name is in a separate,
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Included by | [AbstractFacility.1.0.0](AbstractFacility.1.0.0.md) | FacilityNameAliases[] | many (as array) | Deprecated |
+| Included by | [AbstractFacility.1.1.0](AbstractFacility.1.1.0.md) | FacilityNameAliases[] | many (as array) | Deprecated |
 | Included by | [AbstractMaster.1.0.0](AbstractMaster.1.0.0.md) | NameAliases[] | many (as array) |  |
 | Included by | [AbstractMaster.1.1.0](AbstractMaster.1.1.0.md) | NameAliases[] | many (as array) |  |
 | Included by | [AbstractProject.1.0.0](AbstractProject.1.0.0.md) | ProjectNames[] | many (as array) | Deprecated |
@@ -45,17 +77,9 @@ A list of alternative names for an object.  The preferred name is in a separate,
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
-# E-R Diagram AbstractAliasNames
- 
-![AbstractAliasNames.1.0.0](../_diagrams/abstract/AbstractAliasNames.1.0.0.png)
- 
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
- 
+
 # About the Report
- 
+
 The report presents the un-wrapped schema, i.e. any schema fragment inclusions are chased and included. The nested structure of the schema is represented by a "." notation. Example:
 ```
 {
@@ -66,13 +90,13 @@ The report presents the un-wrapped schema, i.e. any schema fragment inclusions a
 ```
 This results into the "Cumulative Name" `PropertyBlock.NestedProperty`.
 The documentation of the `PropertyBlock` object will appear in _italic_.
- 
+
 DEPRECATED properties or sub-structures are marked with ~~strike through text~~.
- 
+
 Arrays are indicated in "Cumulative Name" by `[]`.
- 
+
 In some places the schema uses the `oneOf` JSON schema keyword. The array members represent schema options or alternatives. Only one option is realized in a specific record. For the documentation the alternatives are listed in the "Parent Type" column with the `oneOf[n]` label; "n" represents the running number of the option in the `oneOf` array.
- 
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

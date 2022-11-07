@@ -10,15 +10,47 @@ Load manifest applicable for all types defined as 'kind', i.e. registered as sch
 * Governance Authorities: OSDU
 * Link to &rarr; [Authoring Schema Manifest.1.0.0.json](../../Authoring/manifest/Manifest.1.0.0.json)
 * Link to &rarr; [Generated Schema Manifest.1.0.0.json](../../Generated/manifest/Manifest.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource Manifest.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//manifest/Manifest.1.0.0.json)
 * Link to &rarr; [Example Record Manifest.1.0.0.json](../../Examples/manifest/Manifest.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 * Link to worked examples in context &rarr; [Topic: Time Depth Curves and VSP](../../Examples/WorkedExamples/CheckshotVSP/README.md)
 * Link to worked examples in context &rarr; [Topic: 4D Seismic Definition & Examples](../../Examples/WorkedExamples/Seismic4D/README.md)
 * Link to worked examples in context &rarr; [Topic: Seismic Manifest Loading](../../Examples/WorkedExamples/SeismicLoadingManifests/README.md)
 * Link to worked examples in context &rarr; [Topic: Seismic Pre-Stack](../../Examples/WorkedExamples/SeismicPreStack/README.md)
-* Link to worked examples in context &rarr; [Topic: Usage of `work-product-component--WellboreMarkerSet:1.1.0`](../../Examples/WorkedExamples/WellboreMarkerSet/README.md)
+* Link to worked examples in context &rarr; [Topic: Well Completion Life Cycle](../../Examples/WorkedExamples/WellCompletions/README.md)
+* Link to worked examples in context &rarr; [Topic: Usage of `work-product-component--WellboreMarkerSet`](../../Examples/WorkedExamples/WellboreMarkerSet/README.md)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams Load Manifest Schema
+
+
+## Outgoing Relationships for Load Manifest Schema
+
+![Load Manifest Schema](../_diagrams/manifest/Manifest.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Load Manifest Schema Referenced by other Entities
+
+![Load Manifest Schema](../_diagrams/manifest/Manifest.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# Load Manifest Schema Properties
+
 ## 1. Table of Load Manifest Schema Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -230,17 +262,9 @@ Load manifest applicable for all types defined as 'kind', i.e. registered as sch
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
-# E-R Diagram Load Manifest Schema
- 
-![Manifest.1.0.0](../_diagrams/manifest/Manifest.1.0.0.png)
- 
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
- 
+
 # About the Report
- 
+
 The report presents the un-wrapped schema, i.e. any schema fragment inclusions are chased and included. The nested structure of the schema is represented by a "." notation. Example:
 ```
 {
@@ -251,13 +275,13 @@ The report presents the un-wrapped schema, i.e. any schema fragment inclusions a
 ```
 This results into the "Cumulative Name" `PropertyBlock.NestedProperty`.
 The documentation of the `PropertyBlock` object will appear in _italic_.
- 
+
 DEPRECATED properties or sub-structures are marked with ~~strike through text~~.
- 
+
 Arrays are indicated in "Cumulative Name" by `[]`.
- 
+
 In some places the schema uses the `oneOf` JSON schema keyword. The array members represent schema options or alternatives. Only one option is realized in a specific record. For the documentation the alternatives are listed in the "Parent Type" column with the `oneOf[n]` label; "n" represents the running number of the option in the `oneOf` array.
- 
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

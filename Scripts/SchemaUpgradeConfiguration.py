@@ -1,0 +1,428 @@
+import os
+import pathlib
+from typing import Union
+from Scripts.Utility import Utility
+from Scripts.Constants import Constants
+from Scripts.Progress import Progress
+from Scripts.EntityDependencies import EntityDependencies
+from Scripts.Logger import FatalOsduComposerException
+from Scripts.SemanticVersionComparison import SemanticVersionComparison
+from Scripts.ReferenceValueProposalWorkbook import ReferenceValueProposalWorkbook
+from Scripts.ReferenceValueRepoScanner import ReferenceValueRepoScanner
+from Scripts.IndexerHintsReport import IndexerHintsReport
+
+
+class VersionComparator(object):
+    def __init__(self, versioned_entity: str):
+        self.__versioned_entity = versioned_entity
+
+    def __lt__(self, other) -> bool:
+        return SemanticVersionComparison.compare(self.__versioned_entity, other) < 0 if isinstance(other, str) \
+            else False
+
+    def __eq__(self, other):
+        return SemanticVersionComparison.compare(self.__versioned_entity, other) == 0 if isinstance(other, str) \
+            else False
+
+
+class JoltConfiguration(object):
+    SOURCE_KIND_KEY = 'SourceKind'
+    TARGET_KIND_KEY = 'TargetKind'
+
+    def __init__(self, source_kind: str, target_kind: str, jolt_operations=None, expected_results=None):
+        self.__source_kind = source_kind
+        self.__target_kind = target_kind
+        if jolt_operations:
+            self.__jolt_operations = jolt_operations
+        else:
+            self.__set_default_jolt_operations()
+        self.__expected_results = expected_results or {Constants.SYS_KIND: self.__target_kind}
+
+    @classmethod
+    def from_dict(cls, resource_as_dict: dict, file: str):
+        source_kind = ''
+        target_kind = ''
+        operations = None
+        expected = None
+        for key, value in resource_as_dict.items():
+            if key == JoltConfiguration.SOURCE_KIND_KEY:
+                source_kind = value
+            elif key == JoltConfiguration.TARGET_KIND_KEY:
+                target_kind = value
+            elif key == Constants.JOLT_CONFIGURATIONS:
+                operations = value
+            elif key == Constants.EXPECTED:
+                expected = value
+        if not source_kind or not target_kind:
+            raise FatalOsduComposerException(f'Fatal error in JoltConfiguration: '
+                                             f'could not extract source or target kind: {file}.')
+        return cls(source_kind, target_kind, operations, expected)
+
+    def __to_json(self) -> dict:
+        return {self.SOURCE_KIND_KEY: self.__source_kind,
+                self.TARGET_KIND_KEY: self.__target_kind,
+                Constants.JOLT_CONFIGURATIONS: self.__jolt_operations,
+                Constants.EXPECTED: self.__expected_results}
+
+    def __set_default_jolt_operations(self):
+        target = self.__target_kind.replace('.', '\\.')
+        target = f"#{target}"
+        self.__jolt_operations = [{"operation": "remove", "spec": {"kind": ""}},
+                                  {"operation": "shift", "spec": {"*": "&", target: "kind"}}]
+
+    def to_json(self) -> dict:
+        return self.__to_json()
+
+    @property
+    def source_kind(self) -> str:
+        return self.__source_kind
+
+    @property
+    def target_kind(self) -> str:
+        return self.__target_kind
+
+    @property
+    def jolt_operations(self) -> list:
+        return self.__jolt_operations
+
+    @property
+    def expected_results(self) -> dict:
+        return self.__expected_results
+
+
+class UpgradeSpecCompare(object):
+    def __init__(self, spec: dict, record: dict):
+        self.__same = True
+        self.__compare_spec_content(spec, record)
+
+    def __compare_spec_content(self, spec, record):
+        if not self.__same:
+            return
+        if isinstance(spec, dict):
+            for key, value in spec.items():
+                other_value = record.get(key)
+                if other_value is not None:
+                    self.__compare_spec_content(value, other_value)
+                else:
+                    self.__same = False
+        elif isinstance(spec, list):
+            for i, value in enumerate(spec):
+                if isinstance(record, list) and i < len(record):
+                    self.__compare_spec_content(value, record[i])
+                else:
+                    self.__same = False
+        elif isinstance(spec, (str, int, float, bool)):
+            self.__same = type(spec) == type(record) and spec == record
+
+    @property
+    def is_different(self):
+        return not self.__same
+
+
+class SchemaUpgradeConfiguration(object):
+    MIGRATION_RESOURCES = 'SchemaUpgradeResources'
+    RESOURCE_PATH = os.path.join(Constants.SCHEMA_ROOT, MIGRATION_RESOURCES)
+    TEMP_PATH_NAME = '_temp'
+    TEMP_PATH = os.path.join(RESOURCE_PATH, TEMP_PATH_NAME)
+    CONFIGURATION_FILE = os.path.join(RESOURCE_PATH, 'SchemaUpgradeConfiguration.json')
+    REF_USAGE_FILE = os.path.join(RESOURCE_PATH, 'ReferenceDataUsage.json')
+    READ_ME_FILE = os.path.join(RESOURCE_PATH, 'README.md')
+
+    def __init__(self):
+        self.__incrementer_func = Progress.increment_schema_upgrade
+        self.__dependencies = EntityDependencies().ENTITY_DEPENDENCIES
+        ReferenceValueUsage(self.REF_USAGE_FILE)
+        self.__report_items = {}
+        self.__preliminary_configuration = {}
+        self.__version_configuration = {}
+        self.__nof_configurations = 0
+        self.__how_much_to_do()
+        Progress.SCHEMA_UPGRADE_RANGE = 2 * self.__nof_configurations
+        self.__create_configuration()
+        self.__sort_configuration()
+
+    @property
+    def nof_configuration(self):
+        return self.__nof_configurations
+
+    @property
+    def entity_versions_to_upgrade(self) -> list:
+        return list(self.__preliminary_configuration.keys())
+
+    def __how_much_to_do(self):
+        n = 0
+        for old_version, dep in self.__dependencies.items():
+            if dep.get(EntityDependencies.ENTITY_GROUP) == Constants.ABSTRACT:
+                continue  # ignore abstract group-type
+            if Constants.SUPERSEDED_BY in dep:
+                n += 1
+        self.__nof_configurations = n
+
+    def __create_configuration(self):
+        for old_version, dep in self.__dependencies.items():
+            if dep.get(EntityDependencies.ENTITY_GROUP) == Constants.ABSTRACT:
+                continue  # ignore abstract group-type
+            if Constants.SUPERSEDED_BY in dep:
+                next_version = dep.get(Constants.SUPERSEDED_BY)
+                self.__append_version(next_version, old_version)
+                self.__set_default_configuration(next_version, old_version)
+                self.__incrementer_func()
+
+    def __append_version(self, next_version: str, old_version: str):
+        previous_list = self.__preliminary_configuration.get(next_version, [])
+        previous_list.append(old_version)
+        self.__preliminary_configuration[next_version] = previous_list
+        if next_version_after := self.__dependencies.get(next_version, {}).get(Constants.SUPERSEDED_BY):
+            self.__append_version(next_version_after, old_version)
+
+    def __sort_configuration(self):
+        for next_version, sorted_versions in self.__preliminary_configuration.items():
+            sorted_versions.sort(key=VersionComparator)
+            if new_kind := self.__dependencies.get(next_version, {}).get(Constants.SYS_KIND):
+                final_list = []
+                for version in sorted_versions:
+                    if old_kind := self.__dependencies.get(version, {}).get(Constants.SYS_KIND):
+                        final_list.append(old_kind)
+                self.__version_configuration[new_kind] = final_list
+
+    def __entity_version_to_kind(self, entity_version: str) -> Union[str, None]:
+        return self.__dependencies.get(entity_version, {}).get(Constants.SYS_KIND)
+
+    def __entity_version_to_group_type(self, entity_version: str) -> Union[str, None]:
+        return self.__dependencies.get(entity_version, {}).get(EntityDependencies.ENTITY_GROUP)
+
+    def save(self):
+        Utility.save_json(self.__version_configuration, self.CONFIGURATION_FILE)
+        self.__save_report()
+
+    def __set_default_configuration(self, target_version: str, source_version: str):
+        source_kind = self.__entity_version_to_kind(source_version)
+        target_kind = self.__entity_version_to_kind(target_version)
+        if source_kind and target_kind:
+            if group_type := self.__entity_version_to_group_type(target_version):
+                if group_type == Constants.ABSTRACT:
+                    return  # the including actual types will be versioned to include new fragment versions
+                path = os.path.join(self.RESOURCE_PATH, group_type, f'{target_version}{Constants.JSON_EXTENSION}')
+                if configuration := JoltConfiguration(source_kind, target_kind).to_json():
+                    self.__create_report_item(target_kind, path, configuration)
+                    if os.path.exists(path):
+                        return  # do not overwrite existing configuration, which may contain custom content
+                    Utility.save_json(configuration, path)
+
+    def __create_report_item(self, kind: str, configuration_path: str, new_configuration: dict):
+        status = '_Default_'
+        if os.path.exists(configuration_path):
+            existing = Utility.load_json(configuration_path)
+            if existing != new_configuration:
+                status = '**Customized**'
+        rel_path = pathlib.Path(Utility.get_relative_path(configuration_path, self.RESOURCE_PATH)).as_posix()
+        self.__report_items[kind] = '|'.join(['', f'[{kind}]({rel_path})', status, ''])
+
+    def __save_report(self):
+        cfg = os.path.basename(self.CONFIGURATION_FILE)
+        lines = ['# Schema Upgrade Configuration Resources', '',
+                 f'List of [upgrade target `kind`s and their sources]({cfg}).',
+                 'The table below is also organized by Target `kind`.'
+                 'The source `kind` is identified inside the configuration, '
+                 'followed by the JOLT upgrade configurations.', '',
+                 f'There are {len(self.__report_items)} configurations defined.', '',
+                 '| Target `kind` | Configuration State |',
+                 '|---|---|', *sorted(self.__report_items.values())]
+        Utility.save_md(lines, self.READ_ME_FILE)
+
+
+class ReferenceValueUsage(object):
+    __MODES = {'simple': '{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:',
+               'nested': '{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:',
+               'flattened': '{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:',
+               'object': '{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:'}
+    PATH = 'Path'
+    MODE = 'SearchModeID'
+
+    def __init__(self, path: str):
+        self.__dependencies = EntityDependencies().ENTITY_DEPENDENCIES
+        reference_data_types = self.__find_reference_data_types()
+        reference_data_types_usage = self.__scan_usage(reference_data_types)
+        Utility.save_json(reference_data_types_usage, path, sort_keys=True)
+        if Constants.REFERENCE_VALUES_REPO:
+            r_path = os.path.join(Constants.REFERENCE_VALUES_REPO, 'Resources', 'OSDU',
+                                  'SchemaAndValueUpgrade', 'ReferenceDataUsage', os.path.basename(path))
+            os.makedirs(os.path.dirname(r_path), exist_ok=True)
+            Utility.save_json(reference_data_types_usage, r_path, sort_keys=True)
+
+    def __find_reference_data_types(self) -> list:
+        result = []
+        for entity_version, dep in self.__dependencies.items():
+            if et := dep.get(EntityDependencies.ENTITY_NAME):
+                if dep.get(EntityDependencies.ENTITY_GROUP, '') == Constants.REFERENCE_DATA_GROUP_TYPE and \
+                        et not in result:
+                    result.append(et)
+        return result
+
+    def __scan_usage(self, reference_data_types: list) -> dict:
+        result = {}
+        for reference_data_type in reference_data_types:
+            all_references = {}
+            result[reference_data_type] = self.__find_all_usages(reference_data_type, 'data', all_references)
+        return result
+
+    def __find_all_usages(self, reference_data_type: str, prefix: str, all_references: dict) -> dict:
+        for entity_version, dep in self.__dependencies.items():
+            if dep.get(EntityDependencies.ENTITY_GROUP, '') == Constants.ABSTRACT:
+                continue
+            self.__scan_dependencies('', reference_data_type, prefix, dep, all_references)
+        return all_references
+
+    def __scan_dependencies(self, kind: str, reference_data_type: str, prefix: str, dep: dict, all_references: dict):
+        if relations := dep.get('relations'):
+            for relation in relations:
+                if kind == '':
+                    kind = dep.get(Constants.SYS_KIND)
+                name = relation.get(Constants.NAME, '')
+                typ = relation.get(Constants.TYPE)
+                if typ == 'relation' and \
+                        relation.get('targetGroup', '') == Constants.REFERENCE_DATA_GROUP_TYPE and \
+                        relation.get('targetEntity', '') == reference_data_type and kind and name:
+                    self.__augment_usages(kind, name, prefix, all_references)
+                elif typ == 'composition':
+                    n_prefix = self.__composite_name(prefix, name)
+                    self.__recursive_find_composition_usage(kind, reference_data_type, n_prefix,
+                                                            relation, all_references)
+
+    def __augment_usages(self, kind: str, name: str, prefix: str, all_references: dict):
+        value = self.__composite_name(prefix, name)
+        mode = self.__MODES.get(IndexerHintsReport.get_indexing_mode(kind, value), self.__MODES['object'])
+        usages = all_references.get(kind, [])
+        found = False
+        for usage in usages:
+            found = usage.get(self.PATH) == value and usage.get(self.MODE) == mode
+            if found:
+                break
+        if not found:
+            usages.append({self.PATH: value, self.MODE: mode})
+        all_references[kind] = usages
+
+    @staticmethod
+    def __composite_name(prefix: str, name: str) -> str:
+        result = []
+        for part in [prefix, name]:
+            if part:
+                for one in [Constants.ALL_OF, Constants.ONE_OF, Constants.ANY_OF]:
+                    if one in part:
+                        part = part.replace(one, '').replace('..', '.')
+                        part = part[:-1] if part.endswith('.') else part
+            if part:
+                result.append(part)
+        return '.'.join(result)
+
+    def __recursive_find_composition_usage(self, kind: str, reference_data_type: str, prefix: str,
+                                           relation: dict, all_references: dict):
+        abstract_et = relation.get('targetEntity', '')
+        if other_def := self.__dependencies.get(abstract_et):
+            name = other_def.get(Constants.NAME)
+            n_prefix = prefix if (name in [Constants.ALL_OF, Constants.ONE_OF, Constants.ANY_OF] or name is None) \
+                else f'{prefix}.{name}'
+            self.__scan_dependencies(kind, reference_data_type, n_prefix, other_def, all_references)
+
+
+class SchemaUpgradeReferenceCatalog(object):
+    __UPGRADE_SPEC = 'SchemaUpgradeSpecification.1.0.0'
+    __UPGRADE_SPEC_CHAIN = 'SchemaUpgradeChain.1.0.0'
+    __SOURCE_KINDS = 'SourceKinds'
+    __UPGRADE_SPEC_IDS = 'SchemaUpgradeSpecificationIDs'
+    __UPGRADE_SPEC_KIND = Constants.REFERENCE_DATA_GROUP_TYPE + Constants.SEPARATOR_UNESCAPED + \
+                          __UPGRADE_SPEC.split('.')[0]
+
+    def __init__(self):
+        self.__write_the_wb = False
+        self.__scanner = ReferenceValueRepoScanner(['Published', 'Authoring'])
+        self.__reference_records = {}
+        self.__wb = ReferenceValueProposalWorkbook(self.__UPGRADE_SPEC, overwrite=True)
+        self.__process_upgrade_resources()
+        self.__save_wb()
+        self.__write_the_wb = False
+        self.__wb = ReferenceValueProposalWorkbook(self.__UPGRADE_SPEC_CHAIN, overwrite=True)
+        self.__process_upgrade_chain_resources()
+        self.__save_wb()
+
+    def __process_upgrade_resources(self):
+        self.__reference_records = self.__get_manifest_file(self.__UPGRADE_SPEC)
+        resource_files = Utility.find_files([], SchemaUpgradeConfiguration.RESOURCE_PATH)
+        for file in sorted(resource_files):
+            if file in [SchemaUpgradeConfiguration.CONFIGURATION_FILE, SchemaUpgradeConfiguration.REF_USAGE_FILE] \
+                    or file.startswith(SchemaUpgradeConfiguration.TEMP_PATH):
+                continue
+            resource = JoltConfiguration.from_dict(Utility.load_json(file), file)
+            if isinstance(resource, JoltConfiguration):
+                self.__add_one_upgrade_resource(resource)
+
+    def __add_one_upgrade_resource(self, resource: JoltConfiguration):
+        code = resource.target_kind
+        name = resource.target_kind
+        description = f'Schema upgrade instructions for Storage records from kind ' \
+                      f'{resource.source_kind} to {resource.target_kind}'
+        resource_as_dict = resource.to_json()
+        self.__compare_to_manifest(self.__UPGRADE_SPEC, resource.target_kind, resource_as_dict)
+        self.__wb.add_record(code, name, description, resource_as_dict)
+
+    def __process_upgrade_chain_resources(self):
+        self.__reference_records = self.__get_manifest_file(self.__UPGRADE_SPEC_CHAIN)
+        resource = Utility.load_json(SchemaUpgradeConfiguration.CONFIGURATION_FILE)
+        result = {target_kind: {self.__SOURCE_KINDS: old_kinds, self.__UPGRADE_SPEC_IDS: []}
+                  for target_kind, old_kinds in resource.items()}
+
+        for target_kind, old_kinds in resource.items():
+            upgrade_id = self.__relationship_to(target_kind)
+            for kind in old_kinds:
+                item = result.get(kind, {})
+                spec_ids = item.get(self.__UPGRADE_SPEC_IDS, [])
+                spec_ids.append(upgrade_id)
+                item[self.__UPGRADE_SPEC_IDS] = spec_ids
+                result[kind] = item
+        for target_kind, spec in result.items():
+            self.__add_one_upgrade_chain_resource(target_kind, spec)
+
+    @staticmethod
+    def __relationship_to(kind) -> str:
+        return f'{Constants.MANIFEST_SRN_NAMESPACE}:' \
+               f'{SchemaUpgradeReferenceCatalog.__UPGRADE_SPEC_KIND}:{kind}:'
+
+    def __add_one_upgrade_chain_resource(self, target_kind: str, resource: dict):
+        description = f'Schema upgrade chain(s) for Storage records from and to kind {target_kind}. ' \
+                      f'{self.__SOURCE_KINDS} specify the sourced, from which upgrades are possible ' \
+                      f'(empty for initial versions). {self.__UPGRADE_SPEC_IDS} specify the upgrade ' \
+                      f'record IDs, wo which upgrade specifications are available (empty for latest ' \
+                      f'schema versions).'
+        self.__compare_to_manifest(self.__UPGRADE_SPEC_CHAIN, target_kind, resource)
+        self.__wb.add_record(target_kind, target_kind, description, resource)
+
+    def __get_manifest_file(self, entity_version) -> list:
+        if path := self.__scanner.manifests.get(entity_version):
+            manifest = Utility.load_json(path)
+            return manifest.get(Constants.MANIFEST_REF_DATA)
+        return []
+
+    def __compare_to_manifest(self, reference_data_type: str, target_kind: str, resource_as_dict: dict):
+        if self.__write_the_wb:
+            return  # no need to spend the effort, need to write anyway
+        et = f'{Constants.REFERENCE_DATA_GROUP_TYPE}{Constants.SEPARATOR_UNESCAPED}{reference_data_type.split(".")[0]}'
+        rid = f'{Constants.MANIFEST_SRN_NAMESPACE}:{et}:{target_kind}'
+        found = {}
+        for record in self.__reference_records:
+            if m_rid := record.get(Constants.SYS_ID):
+                if m_rid == rid:
+                    found = record.get(Constants.SYS_DATA, {})
+                    break
+        self.__write_the_wb = UpgradeSpecCompare(resource_as_dict, found).is_different
+
+    def __save_wb(self):
+        if self.__write_the_wb:
+            self.__wb.save_wb()
+        else:
+            print(f'No update required for {self.__wb.xls_path}')
+
+
+if __name__ == '__main__':
+    ReferenceValueUsage(SchemaUpgradeConfiguration.REF_USAGE_FILE)
+    SchemaUpgradeReferenceCatalog()
+    SchemaUpgradeConfiguration().save()

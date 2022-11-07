@@ -8,13 +8,44 @@ The utilization of a rig during the drilling phase of a section
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--RigUtilization:1.0.0`
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
-* Link to &rarr; [Proposal workbook RigUtilization.1.0.0.xlsx](../../Proposals/master-data/RigUtilization.1.0.0.xlsx)
+* Link to &rarr; [Proposal workbook RigUtilization.1.0.0.xlsx](../../Proposals/master-data/RigUtilization.1.0.0.xlsx) — (the link is only navigable in the Member GitLab)
 * Link to &rarr; [Authoring Schema RigUtilization.1.0.0.json](../../Authoring/master-data/RigUtilization.1.0.0.json)
 * Link to &rarr; [Generated Schema RigUtilization.1.0.0.json](../../Generated/master-data/RigUtilization.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource RigUtilization.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//master-data/RigUtilization.1.0.0.json)
 * Link to &rarr; [Example Record RigUtilization.1.0.0.json](../../Examples/master-data/RigUtilization.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams RigUtilization
+
+
+## Outgoing Relationships for RigUtilization
+
+![RigUtilization](../_diagrams/master-data/RigUtilization.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## RigUtilization Referenced by other Entities
+
+![RigUtilization](../_diagrams/master-data/RigUtilization.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# RigUtilization Properties
+
 ## 1. Table of RigUtilization System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -148,8 +179,8 @@ The utilization of a rig during the drilling phase of a section
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
-|data.HoleSectionId &rarr; [HoleSection](HoleSection.1.1.0.md)| |string|optional|Hole Section ID|Identifier of the Hole Section that is being drilled|<code>^[\w\-\.]+:master-data\-\-HoleSection:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [HoleSection](HoleSection.1.1.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.RigID &rarr; [Rig](Rig.1.0.0.md)| |string|optional|Rig ID|The rig that is being utilized to drill this depth range of this section.|<code>^[\w\-\.]+:master-data\-\-Rig:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Rig](Rig.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.HoleSectionId &rarr; [HoleSection](HoleSection.1.0.0.md)| |string|optional|Hole Section ID|Identifier of the Hole Section that is being drilled|<code>^[\w\-\.]+:master-data\-\-HoleSection:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [HoleSection](HoleSection.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.RigID &rarr; [Rig](Rig.1.1.0.md)| |string|optional|Rig ID|The rig that is being utilized to drill this depth range of this section.|<code>^[\w\-\.]+:master-data\-\-Rig:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Rig](Rig.1.1.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.StartHoleDepth| |number|optional|Start Hole Depth|Measured depth of the wellbore when operations performed with this rig started. Depth relative to Planned wellbore ZDP. Navigate via HoleSectionId and WellboreID to the side-car WellPlanningWellbore, which holds the depth reference in data.VerticalMeasurement.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.EndHoleDepth| |number|optional|End Hole Depth|Measured depth of the wellbore when operations performed with this rig ended. Depth relative to Planned wellbore ZDP. Navigate via HoleSectionId and WellboreID to the side-car WellPlanningWellbore, which holds the depth reference in data.VerticalMeasurement.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.StartDateActivity| |string|optional|Dtm Start|The start date and time for the activity that this rig was utilized for|(No pattern)|date-time|DateTime|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -185,6 +216,8 @@ The utilization of a rig during the drilling phase of a section
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
+| Referred to by | [AbstractProjectActivity.1.1.0](../abstract/AbstractProjectActivity.1.1.0.md) | ParentProjectID | one | Untyped relationship |
+| Referred to by | [AbstractWPCActivity.1.1.0](../abstract/AbstractWPCActivity.1.1.0.md) | ParentProjectID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.0.0](../work-product-component/DataQuality.1.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.1.0](../work-product-component/DataQuality.1.1.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
@@ -194,17 +227,9 @@ The utilization of a rig during the drilling phase of a section
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
-# E-R Diagram RigUtilization
- 
-![RigUtilization.1.0.0](../_diagrams/master-data/RigUtilization.1.0.0.png)
- 
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
- 
+
 # About the Report
- 
+
 The report presents the un-wrapped schema, i.e. any schema fragment inclusions are chased and included. The nested structure of the schema is represented by a "." notation. Example:
 ```
 {
@@ -215,13 +240,13 @@ The report presents the un-wrapped schema, i.e. any schema fragment inclusions a
 ```
 This results into the "Cumulative Name" `PropertyBlock.NestedProperty`.
 The documentation of the `PropertyBlock` object will appear in _italic_.
- 
+
 DEPRECATED properties or sub-structures are marked with ~~strike through text~~.
- 
+
 Arrays are indicated in "Cumulative Name" by `[]`.
- 
+
 In some places the schema uses the `oneOf` JSON schema keyword. The array members represent schema options or alternatives. Only one option is realized in a specific record. For the documentation the alternatives are listed in the "Parent Type" column with the `oneOf[n]` label; "n" represents the running number of the option in the `oneOf` array.
- 
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

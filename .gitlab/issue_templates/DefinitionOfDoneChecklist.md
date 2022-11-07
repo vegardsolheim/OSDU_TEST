@@ -2,7 +2,7 @@
 
 The Data Definitions & Modeling (DD&M) Subcommittee "Definition of Done Criteria" functions as a checklist for the DD&M team to ensure that each new data type submitted for the OSDU platform has been fully modeled, vetted, documented, tested, and otherwise prepared for the OSDU forum and platform to use it.
 Gitlab Issues/Milestones will be used to track the status of items on this checklist.
-For general questions on the DD&M Subcommittee or the Definition of Done, contact James Pipe.
+For general questions on the DD&M Subcommittee or the Definition of Done, contact Pierrick Gaudin.
 
 ## Definition of Done Criteria
 - [ ] Schema Review Complete
@@ -15,7 +15,7 @@ For general questions on the DD&M Subcommittee or the Definition of Done, contac
 - [ ] Index Schema
 - [ ] Frame of Reference
 - [ ] Related Objects Identified
-- [ ] Documentation
+- [ ] Documentation, including WorkedExamples, Schema Usage Guide
 - [ ] Model-Process Alignment Review
 - [ ] Review of Existing Standards
 
@@ -41,7 +41,7 @@ Reference Data objects are identified, and reference values are defined
 Acceptable File Formats are proposed and template files where applicable are created. Are there `dataset--File` types to be created?
 
 ### JSON Object Created
-JSON object is created in accordance with agreed syntax standard. This is done via the `OsduSchemaComposer.py`, yet, the naming conventions have to be adhered to.
+JSON object is created in accordance with agreed syntax standard. This is done via the `python OsduSchemaComposer.py -app`, yet, the naming conventions have to be adhered to.
 
 ### Index Schema
 Index schema is defined in terms of any additional de-normalizations to support search use cases. **Pay attention to arrays of objects.**
@@ -52,8 +52,8 @@ Frame of Reference translations are defined – may already be defined if covere
 ### Related Objects Identified
 Any related objects required are identified and added to the backlog; e.g., new abstractions, or reference objects, etc.
 
-### Documentation
-Required supporting documentation is created including for business context, schema definition proposal consensus, release notes, etc. (see OSDU Documentation Team for specific details). Also consider the creation of Worked Examples in the [WorkedExamples](../..//tree/master/Examples/WorkedExamples) folder.
+### Documentation — including WorkedExamples, Schema Usage Guide
+Required supporting documentation is created including for business context, schema definition proposal consensus, release notes, etc. (see OSDU Documentation Team for specific details). Also consider the creation of Worked Examples in the [WorkedExamples](../../tree/master/Examples/WorkedExamples) folder. The [Schema Usage Guide is located here](../../tree/master/Guides/README.md).
 
 ### Model-Process Alignment Review
 Understand the business workflows that will interface with the OSDU data platform and specifically the nature of the searches and delivery requests, with criteria and responses (Elasticsearch)

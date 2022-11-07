@@ -1,6 +1,6 @@
 {
   "id": "partition-id:master-data--Well:8816",
-  "kind": "osdu:wks:master-data--Well:1.0.0",
+  "kind": "osdu:wks:master-data--Well:1.2.0",
   "version": 1621065020029332,
   "acl": {
     "owners": [
@@ -113,7 +113,7 @@
         "VerticalMeasurementID": "Rotary Table",
         "VerticalMeasurement": 42.51,
         "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:RotaryTable:",
-        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:ELEV:",
+        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:TrueVerticalHeight:",
         "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
         "VerticalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5714:"
       }

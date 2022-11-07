@@ -36,7 +36,7 @@
     "WorkProductComponents": [
       {
         "id": "surrogate-key:wpc-1",
-        "kind": "osdu:wks:work-product-component--SeismicTraceData:1.2.0",
+        "kind": "osdu:wks:work-product-component--SeismicTraceData:1.3.0",
         "acl": {
           "owners": [
             "someone@company.com"
@@ -103,8 +103,8 @@
           "SeismicMigrationTypeID": "partition-id:reference-data--SeismicMigrationType:PSDM-Kirch:",
           "SeismicStackingTypeID": "partition-id:reference-data--SeismicStackingType:Full:",
           "SeismicFilteringTypeID": "partition-id:reference-data--SeismicFilteringType:Taup:",
-          "Phase": "0",
-          "Polarity": "Normal",
+          "SeismicPhaseID": "partition-id:reference-data--SeismicPhase:ZeroPhase:",
+          "SeismicPolarityID": "partition-id:reference-data--SeismicPolarity:PositiveSEG:",
           "Difference": false,
           "StartTime": 0.0,
           "EndTime": 10200.0,
@@ -179,30 +179,44 @@
           },
           "VectorHeaderMapping": [
             {
-              "KeyName": "partition-id:reference-data--HeaderKeyName:INLINE:",
-              "WordFormat": "partition-id:reference-data--WordFormatType:INT32:",
-              "WordWidth": 4,
+              "KeyName": "partition-id:reference-data--HeaderKeyName:Inline:",
               "Position": 189,
-              "ScalarIndicator": "NOSCALE"
+              "ScalarIndicator": "NOSCALE",
+              "WordFormat": "partition-id:reference-data--WordFormatType:INT:",
+              "WordWidth": 4
             },
             {
-              "KeyName": "partition-id:reference-data--HeaderKeyName:XLINE:",
-              "WordFormat": "partition-id:reference-data--WordFormatType:INT32:",
-              "WordWidth": 4,
+              "KeyName": "partition-id:reference-data--HeaderKeyName:Crossline:",
               "Position": 193,
-              "ScalarIndicator": "NOSCALE"
+              "ScalarIndicator": "NOSCALE",
+              "WordFormat": "partition-id:reference-data--WordFormatType:INT:",
+              "WordWidth": 4
             },
             {
-              "KeyName": "partition-id:reference-data--HeaderKeyName:CDPY:",
+              "KeyName": "partition-id:reference-data--HeaderKeyName:CMPY:",
+              "Position": 181,
+              "ScalarIndicator": "OVERRIDE",
+              "ScalarOverride": -100,
+              "UoM": "partition-id:reference-data--UnitOfMeasure:m:",
               "WordFormat": "partition-id:reference-data--WordFormatType:UINT:",
-              "WordWidth": 4,
-              "Position": 181
+              "WordWidth": 4
             },
             {
-              "KeyName": "partition-id:reference-data--HeaderKeyName:CDPX:",
+              "KeyName": "partition-id:reference-data--HeaderKeyName:CMPX:",
+              "Position": 185,
+              "ScalarIndicator": "OVERRIDE",
+              "ScalarOverride": -100,
+              "UoM": "partition-id:reference-data--UnitOfMeasure:m:",
               "WordFormat": "partition-id:reference-data--WordFormatType:UINT:",
-              "WordWidth": 4,
-              "Position": 185
+              "WordWidth": 4
+            },
+            {
+              "KeyName": "partition-id:reference-data--HeaderKeyName:STARTTIME:",
+              "Position": 109,
+              "ScalarIndicator": "NOSCALE",
+              "UoM": "partition-id:reference-data--UnitOfMeasure:ms:",
+              "WordFormat": "partition-id:reference-data--WordFormatType:INT:",
+              "WordWidth": 2
             }
           ],
           "ExtensionProperties": {}

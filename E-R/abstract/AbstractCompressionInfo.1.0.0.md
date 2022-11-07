@@ -7,12 +7,43 @@
 A schema fragment containing information about the compression applied. This is typically included for types supporting compression in the dataset group-type.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractCompressionInfo:1.0.0`
 * Schema status: PUBLISHED
-* Link to &rarr; [Proposal workbook AbstractCompressionInfo.1.0.0.xlsx](../../Proposals/abstract/AbstractCompressionInfo.1.0.0.xlsx)
+* Link to &rarr; [Proposal workbook AbstractCompressionInfo.1.0.0.xlsx](../../Proposals/abstract/AbstractCompressionInfo.1.0.0.xlsx) — (the link is only navigable in the Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractCompressionInfo.1.0.0.json](../../Authoring/abstract/AbstractCompressionInfo.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractCompressionInfo.1.0.0.json](../../Generated/abstract/AbstractCompressionInfo.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource AbstractCompressionInfo.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//abstract/AbstractCompressionInfo.1.0.0.json)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams AbstractCompressionInfo
+
+
+## Outgoing Relationships for AbstractCompressionInfo
+
+![AbstractCompressionInfo](../_diagrams/abstract/AbstractCompressionInfo.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## AbstractCompressionInfo Referenced by other Entities
+
+![AbstractCompressionInfo](../_diagrams/abstract/AbstractCompressionInfo.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# AbstractCompressionInfo Properties
+
 ## Table of AbstractCompressionInfo Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -32,17 +63,9 @@ A schema fragment containing information about the compression applied. This is 
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
-# E-R Diagram AbstractCompressionInfo
- 
-![AbstractCompressionInfo.1.0.0](../_diagrams/abstract/AbstractCompressionInfo.1.0.0.png)
- 
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
- 
+
 # About the Report
- 
+
 The report presents the un-wrapped schema, i.e. any schema fragment inclusions are chased and included. The nested structure of the schema is represented by a "." notation. Example:
 ```
 {
@@ -53,13 +76,13 @@ The report presents the un-wrapped schema, i.e. any schema fragment inclusions a
 ```
 This results into the "Cumulative Name" `PropertyBlock.NestedProperty`.
 The documentation of the `PropertyBlock` object will appear in _italic_.
- 
+
 DEPRECATED properties or sub-structures are marked with ~~strike through text~~.
- 
+
 Arrays are indicated in "Cumulative Name" by `[]`.
- 
+
 In some places the schema uses the `oneOf` JSON schema keyword. The array members represent schema options or alternatives. Only one option is realized in a specific record. For the documentation the alternatives are listed in the "Parent Type" column with the `oneOf[n]` label; "n" represents the running number of the option in the `oneOf` array.
- 
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -9,13 +9,44 @@ A reference value type for Sidewall Cores.
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
-* Link to &rarr; [Proposal workbook SidewallCoreType.1.0.0.xlsx](../../Proposals/reference-data/SidewallCoreType.1.0.0.xlsx)
+* Link to &rarr; [Proposal workbook SidewallCoreType.1.0.0.xlsx](../../Proposals/reference-data/SidewallCoreType.1.0.0.xlsx) — (the link is only navigable in the Member GitLab)
 * Link to &rarr; [Authoring Schema SidewallCoreType.1.0.0.json](../../Authoring/reference-data/SidewallCoreType.1.0.0.json)
 * Link to &rarr; [Generated Schema SidewallCoreType.1.0.0.json](../../Generated/reference-data/SidewallCoreType.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource SidewallCoreType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//reference-data/SidewallCoreType.1.0.0.json)
 * Link to &rarr; [Example Record SidewallCoreType.1.0.0.json](../../Examples/reference-data/SidewallCoreType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams SidewallCoreType
+
+
+## Outgoing Relationships for SidewallCoreType
+
+![SidewallCoreType](../_diagrams/reference-data/SidewallCoreType.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## SidewallCoreType Referenced by other Entities
+
+![SidewallCoreType](../_diagrams/reference-data/SidewallCoreType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# SidewallCoreType Properties
+
 ## 1. Table of SidewallCoreType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -115,6 +146,7 @@ A reference value type for Sidewall Cores.
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
 | Referred to by | [Coring.1.0.0](../master-data/Coring.1.0.0.md) | CoreTypeID | one |  |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
@@ -122,17 +154,9 @@ A reference value type for Sidewall Cores.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
-# E-R Diagram SidewallCoreType
- 
-![SidewallCoreType.1.0.0](../_diagrams/reference-data/SidewallCoreType.1.0.0.png)
- 
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
- 
+
 # About the Report
- 
+
 The report presents the un-wrapped schema, i.e. any schema fragment inclusions are chased and included. The nested structure of the schema is represented by a "." notation. Example:
 ```
 {
@@ -143,13 +167,13 @@ The report presents the un-wrapped schema, i.e. any schema fragment inclusions a
 ```
 This results into the "Cumulative Name" `PropertyBlock.NestedProperty`.
 The documentation of the `PropertyBlock` object will appear in _italic_.
- 
+
 DEPRECATED properties or sub-structures are marked with ~~strike through text~~.
- 
+
 Arrays are indicated in "Cumulative Name" by `[]`.
- 
+
 In some places the schema uses the `oneOf` JSON schema keyword. The array members represent schema options or alternatives. Only one option is realized in a specific record. For the documentation the alternatives are listed in the "Parent Type" column with the `oneOf[n]` label; "n" represents the running number of the option in the `oneOf` array.
- 
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

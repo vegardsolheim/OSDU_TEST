@@ -9,14 +9,45 @@ The types of sorting orders for pre-stack seismic datasets. It describes the tra
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Link to &rarr; [Proposal workbook SeismicTraceSortOrder.1.0.0.xlsx](../../Proposals/reference-data/SeismicTraceSortOrder.1.0.0.xlsx)
+* Link to &rarr; [Proposal workbook SeismicTraceSortOrder.1.0.0.xlsx](../../Proposals/reference-data/SeismicTraceSortOrder.1.0.0.xlsx) — (the link is only navigable in the Member GitLab)
 * Link to &rarr; [Authoring Schema SeismicTraceSortOrder.1.0.0.json](../../Authoring/reference-data/SeismicTraceSortOrder.1.0.0.json)
 * Link to &rarr; [Generated Schema SeismicTraceSortOrder.1.0.0.json](../../Generated/reference-data/SeismicTraceSortOrder.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource SeismicTraceSortOrder.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//reference-data/SeismicTraceSortOrder.1.0.0.json)
 * Link to &rarr; [Example Record SeismicTraceSortOrder.1.0.0.json](../../Examples/reference-data/SeismicTraceSortOrder.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 * Link to worked examples in context &rarr; [Topic: Seismic Pre-Stack](../../Examples/WorkedExamples/SeismicPreStack/README.md)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams SeismicTraceSortOrder
+
+
+## Outgoing Relationships for SeismicTraceSortOrder
+
+![SeismicTraceSortOrder](../_diagrams/reference-data/SeismicTraceSortOrder.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## SeismicTraceSortOrder Referenced by other Entities
+
+![SeismicTraceSortOrder](../_diagrams/reference-data/SeismicTraceSortOrder.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# SeismicTraceSortOrder Properties
+
 ## 1. Table of SeismicTraceSortOrder System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -99,19 +130,21 @@ The types of sorting orders for pre-stack seismic datasets. It describes the tra
 
 * Status: Published
 * Governance: OPEN
-* The table below shows all 8 values in the reference-values repository's manifest.
+* The table below shows all 10 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--SeismicTraceSortOrder:`|Code|Name|Description|Source|CommitDate|NameAlias[].AliasName|
-|-----|-----|-----|-----|-----|-----|-----|
-|CMP.AbsoluteOffset|CMP.AbsoluteOffset|CMP/Absolute Offset|Traces are sorted by common mid or image point and increasing absolute source-receiver offset.|Workbook Published/SeismicTraceSortOrder.1.0.0.xlsx; commit SHA 3b2195ed.|2021-12-08T19:13:29+01:00|None|
-|CMP.Azimuth.Offset|CMP.Azimuth.Offset|CMP/Azimuth/Offset|For a common mid or image point, traces are sorted by increasing common azimuth and increasing offset (requires azimuth binning).|Workbook Published/SeismicTraceSortOrder.1.0.0.xlsx; commit SHA 3b2195ed.|2021-12-08T19:13:29+01:00|CACO|
-|CMP.Offset.Azimuth|CMP.Offset.Azimuth|CMP/Offset/Azimuth|For a common mid or image point, traces are sorted by increasing common offset and increasing azimuth (requires offset binning).|Workbook Published/SeismicTraceSortOrder.1.0.0.xlsx; commit SHA 3b2195ed.|2021-12-08T19:13:29+01:00|COCA|
-|CrossSpreadSort|CrossSpreadSort|Cross Spread Sort|Traces are sorted by increasing source line and source point and increasing detect line and detect point.|Workbook Published/SeismicTraceSortOrder.1.0.0.xlsx; commit SHA 3b2195ed.|2021-12-08T19:13:29+01:00|None|
-|DetectLine.DetectPoint.SourceLine.SourcePoint|DetectLine.DetectPoint.SourceLine.SourcePoint|Detect Line/Detect Point/Source Line/Source Point|Traces are sorted by detect line, detect point, source line and source point for multiple common receiver gathers in land/OBS acquisition case.|Workbook Published/SeismicTraceSortOrder.1.0.0.xlsx; commit SHA 3b2195ed.|2021-12-08T19:13:29+01:00|None|
-|DetectPoint.SourceLine.SourcePoint|DetectPoint.SourceLine.SourcePoint|Detect Point/Source Line/Source Point|Traces are sorted by detect point, source line and source point for single common receiver gather in land/OBS acquisition case.|Workbook Published/SeismicTraceSortOrder.1.0.0.xlsx; commit SHA 3b2195ed.|2021-12-08T19:13:29+01:00|None|
-|Receiver.Cable.Shot|Receiver.Cable.Shot|Receiver/Cable/Shot|Traces are sorted by receiver, cable and shot number in marine acquisition case.|Workbook Published/SeismicTraceSortOrder.1.0.0.xlsx; commit SHA 3b2195ed.|2021-12-08T19:13:29+01:00|None|
-|Shot.DetectLine.DetectPoint|Shot.DetectLine.DetectPoint|Shot/Detect Line/Detect Point|Traces are sorted by shot number, detect line or cable and detector point or receiver, depending on land or marine acquisition.|Workbook Published/SeismicTraceSortOrder.1.0.0.xlsx; commit SHA 3b2195ed.|2021-12-08T19:13:29+01:00|None|
+|`id` with prefix `namespace:reference-data--SeismicTraceSortOrder:`|Code|Name|Description|Source|CommitDate|NameAlias[].AliasName|AttributionAuthority|AttributionPublication|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|CMP.AbsoluteOffset|CMP.AbsoluteOffset|CMP/Absolute Offset|Traces are sorted by common mid or image point and increasing absolute source-receiver offset.|Workbook Published/SeismicTraceSortOrder.1.0.0.xlsx; commit SHA 3b2195ed.|2021-12-08T19:13:29+01:00|None|-|-|
+|CMP.Azimuth.Offset|CMP.Azimuth.Offset|CMP/Azimuth/Offset|For a common mid or image point, traces are sorted by increasing common azimuth and increasing offset (requires azimuth binning).|Workbook Published/SeismicTraceSortOrder.1.0.0.xlsx; commit SHA 3b2195ed.|2021-12-08T19:13:29+01:00|CACO|-|-|
+|CMP.Offset.Azimuth|CMP.Offset.Azimuth|CMP/Offset/Azimuth|For a common mid or image point, traces are sorted by increasing common offset and increasing azimuth (requires offset binning).|Workbook Published/SeismicTraceSortOrder.1.0.0.xlsx; commit SHA 3b2195ed.|2021-12-08T19:13:29+01:00|COCA|-|-|
+|CrossLine|CrossLine|CrossLine|Traces are sorted by crossline.  The sort order indicates the sorting of the primary dataset and may not be applicable to derived volumes. |Workbook Published/SeismicTraceSortOrder.1.0.0.xlsx; commit SHA 4d0e5334.|2022-08-29T08:23:14+02:00|None|SEG|SEG Wiki|
+|CrossSpreadSort|CrossSpreadSort|Cross Spread Sort|Traces are sorted by increasing source line and source point and increasing detect line and detect point.|Workbook Published/SeismicTraceSortOrder.1.0.0.xlsx; commit SHA 3b2195ed.|2021-12-08T19:13:29+01:00|None|-|-|
+|DetectLine.DetectPoint.SourceLine.SourcePoint|DetectLine.DetectPoint.SourceLine.SourcePoint|Detect Line/Detect Point/Source Line/Source Point|Traces are sorted by detect line, detect point, source line and source point for multiple common receiver gathers in land/OBS acquisition case.|Workbook Published/SeismicTraceSortOrder.1.0.0.xlsx; commit SHA 3b2195ed.|2021-12-08T19:13:29+01:00|None|-|-|
+|DetectPoint.SourceLine.SourcePoint|DetectPoint.SourceLine.SourcePoint|Detect Point/Source Line/Source Point|Traces are sorted by detect point, source line and source point for single common receiver gather in land/OBS acquisition case.|Workbook Published/SeismicTraceSortOrder.1.0.0.xlsx; commit SHA 3b2195ed.|2021-12-08T19:13:29+01:00|None|-|-|
+|InLine|InLine|InLine|Traces are sorted by inline number.   The sort order indicates the sorting of the primary dataset, and may not be applicable to derived volumes. |Workbook Published/SeismicTraceSortOrder.1.0.0.xlsx; commit SHA 4d0e5334.|2022-08-29T08:23:14+02:00|None|SEG|SEG Wiki|
+|Receiver.Cable.Shot|Receiver.Cable.Shot|Receiver/Cable/Shot|Traces are sorted by receiver, cable and shot number in marine acquisition case.|Workbook Published/SeismicTraceSortOrder.1.0.0.xlsx; commit SHA 3b2195ed.|2021-12-08T19:13:29+01:00|None|-|-|
+|Shot.DetectLine.DetectPoint|Shot.DetectLine.DetectPoint|Shot/Detect Line/Detect Point|Traces are sorted by shot number, detect line or cable and detector point or receiver, depending on land or marine acquisition.|Workbook Published/SeismicTraceSortOrder.1.0.0.xlsx; commit SHA 3b2195ed.|2021-12-08T19:13:29+01:00|None|-|-|
 
 
  
@@ -122,25 +155,19 @@ The types of sorting orders for pre-stack seismic datasets. It describes the tra
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [SeismicTraceData.1.1.0](../work-product-component/SeismicTraceData.1.1.0.md) | SortOrderID | one |  |
 | Referred to by | [SeismicTraceData.1.2.0](../work-product-component/SeismicTraceData.1.2.0.md) | SortOrderID | one |  |
+| Referred to by | [SeismicTraceData.1.3.0](../work-product-component/SeismicTraceData.1.3.0.md) | SortOrderID | one |  |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
-# E-R Diagram SeismicTraceSortOrder
- 
-![SeismicTraceSortOrder.1.0.0](../_diagrams/reference-data/SeismicTraceSortOrder.1.0.0.png)
- 
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
- 
+
 # About the Report
- 
+
 The report presents the un-wrapped schema, i.e. any schema fragment inclusions are chased and included. The nested structure of the schema is represented by a "." notation. Example:
 ```
 {
@@ -151,13 +178,13 @@ The report presents the un-wrapped schema, i.e. any schema fragment inclusions a
 ```
 This results into the "Cumulative Name" `PropertyBlock.NestedProperty`.
 The documentation of the `PropertyBlock` object will appear in _italic_.
- 
+
 DEPRECATED properties or sub-structures are marked with ~~strike through text~~.
- 
+
 Arrays are indicated in "Cumulative Name" by `[]`.
- 
+
 In some places the schema uses the `oneOf` JSON schema keyword. The array members represent schema options or alternatives. Only one option is realized in a specific record. For the documentation the alternatives are listed in the "Parent Type" column with the `oneOf[n]` label; "n" represents the running number of the option in the `oneOf` array.
- 
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -9,11 +9,42 @@ So-called persistable reference strings carry a serialized JSON structure simply
 * Schema status: PUBLISHED
 * Link to &rarr; [Authoring Schema AbstractPersistableReference.1.0.0.json](../../Authoring/abstract/AbstractPersistableReference.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractPersistableReference.1.0.0.json](../../Generated/abstract/AbstractPersistableReference.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource AbstractPersistableReference.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//abstract/AbstractPersistableReference.1.0.0.json)
 * Link to worked examples in context &rarr; [Topic: Frame Of Reference](../../Examples/WorkedExamples/FrameOfReference/README.md)
 * Link to worked examples in context &rarr; [Topic: Summary of Geomatics in OSDU Schemas](../../Examples/WorkedExamples/Geomatics/README.md)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams Persistable Reference
+
+
+## Outgoing Relationships for Persistable Reference
+
+![Persistable Reference](../_diagrams/abstract/AbstractPersistableReference.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Persistable Reference Referenced by other Entities
+
+![Persistable Reference](../_diagrams/abstract/AbstractPersistableReference.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# Persistable Reference Properties
+
 ## Table of Persistable Reference Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -194,17 +225,9 @@ So-called persistable reference strings carry a serialized JSON structure simply
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
-# E-R Diagram Persistable Reference
- 
-![AbstractPersistableReference.1.0.0](../_diagrams/abstract/AbstractPersistableReference.1.0.0.png)
- 
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
- 
+
 # About the Report
- 
+
 The report presents the un-wrapped schema, i.e. any schema fragment inclusions are chased and included. The nested structure of the schema is represented by a "." notation. Example:
 ```
 {
@@ -215,13 +238,13 @@ The report presents the un-wrapped schema, i.e. any schema fragment inclusions a
 ```
 This results into the "Cumulative Name" `PropertyBlock.NestedProperty`.
 The documentation of the `PropertyBlock` object will appear in _italic_.
- 
+
 DEPRECATED properties or sub-structures are marked with ~~strike through text~~.
- 
+
 Arrays are indicated in "Cumulative Name" by `[]`.
- 
+
 In some places the schema uses the `oneOf` JSON schema keyword. The array members represent schema options or alternatives. Only one option is realized in a specific record. For the documentation the alternatives are listed in the "Parent Type" column with the `oneOf[n]` label; "n" represents the running number of the option in the `oneOf` array.
- 
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

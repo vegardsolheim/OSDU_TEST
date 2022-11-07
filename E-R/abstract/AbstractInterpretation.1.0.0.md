@@ -7,12 +7,43 @@
 The group of properties shared by different kinds of interpretations
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractInterpretation:1.0.0`
 * Schema status: PUBLISHED
-* Link to &rarr; [Proposal workbook AbstractInterpretation.1.0.0.xlsx](../../Proposals/abstract/AbstractInterpretation.1.0.0.xlsx)
+* Link to &rarr; [Proposal workbook AbstractInterpretation.1.0.0.xlsx](../../Proposals/abstract/AbstractInterpretation.1.0.0.xlsx) — (the link is only navigable in the Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractInterpretation.1.0.0.json](../../Authoring/abstract/AbstractInterpretation.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractInterpretation.1.0.0.json](../../Generated/abstract/AbstractInterpretation.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource AbstractInterpretation.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//abstract/AbstractInterpretation.1.0.0.json)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams AbstractInterpretation
+
+
+## Outgoing Relationships for AbstractInterpretation
+
+![AbstractInterpretation](../_diagrams/abstract/AbstractInterpretation.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## AbstractInterpretation Referenced by other Entities
+
+![AbstractInterpretation](../_diagrams/abstract/AbstractInterpretation.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# AbstractInterpretation Properties
+
 ## Table of AbstractInterpretation Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -48,17 +79,9 @@ The group of properties shared by different kinds of interpretations
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
-# E-R Diagram AbstractInterpretation
- 
-![AbstractInterpretation.1.0.0](../_diagrams/abstract/AbstractInterpretation.1.0.0.png)
- 
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
- 
+
 # About the Report
- 
+
 The report presents the un-wrapped schema, i.e. any schema fragment inclusions are chased and included. The nested structure of the schema is represented by a "." notation. Example:
 ```
 {
@@ -69,13 +92,13 @@ The report presents the un-wrapped schema, i.e. any schema fragment inclusions a
 ```
 This results into the "Cumulative Name" `PropertyBlock.NestedProperty`.
 The documentation of the `PropertyBlock` object will appear in _italic_.
- 
+
 DEPRECATED properties or sub-structures are marked with ~~strike through text~~.
- 
+
 Arrays are indicated in "Cumulative Name" by `[]`.
- 
+
 In some places the schema uses the `oneOf` JSON schema keyword. The array members represent schema options or alternatives. Only one option is realized in a specific record. For the documentation the alternatives are listed in the "Parent Type" column with the `oneOf[n]` label; "n" represents the running number of the option in the `oneOf` array.
- 
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

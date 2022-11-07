@@ -1,6 +1,6 @@
 {
   "id": "partition-id:work-product-component--WellboreMarkerSet:15-3-7-SingleRank-",
-  "kind": "osdu:wks:work-product-component--WellboreMarkerSet:1.2.0",
+  "kind": "osdu:wks:work-product-component--WellboreMarkerSet:1.2.1",
   "version": 1562066009929332,
   "acl": {
     "owners": [
@@ -61,7 +61,7 @@
     "VerticalMeasurement": {
       "VerticalMeasurement": 18.0,
       "VerticalMeasurementTypeID": "partition_id:reference-data--VerticalMeasurementType:KellyBushing:",
-      "VerticalMeasurementPathID": "partition_id:reference-data--VerticalMeasurementPath:ELEV:",
+      "VerticalMeasurementPathID": "partition_id:reference-data--VerticalMeasurementPath:TrueVerticalHeight:",
       "VerticalMeasurementUnitOfMeasureID": "partition_id:reference-data--UnitOfMeasure:m:",
       "VerticalCRSID": "partition_id:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5714:",
       "VerticalReferenceID": "KB Aug 2001"

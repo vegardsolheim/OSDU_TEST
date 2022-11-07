@@ -9,14 +9,45 @@ Representation describing the vertical location of rock units in a particular ar
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Supported formats: `RESQML`
-* Link to &rarr; [Proposal workbook StratigraphicColumn.1.0.0.xlsx](../../Proposals/work-product-component/StratigraphicColumn.1.0.0.xlsx)
+* Link to &rarr; [Proposal workbook StratigraphicColumn.1.0.0.xlsx](../../Proposals/work-product-component/StratigraphicColumn.1.0.0.xlsx) — (the link is only navigable in the Member GitLab)
 * Link to &rarr; [Authoring Schema StratigraphicColumn.1.0.0.json](../../Authoring/work-product-component/StratigraphicColumn.1.0.0.json)
 * Link to &rarr; [Generated Schema StratigraphicColumn.1.0.0.json](../../Generated/work-product-component/StratigraphicColumn.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource StratigraphicColumn.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//work-product-component/StratigraphicColumn.1.0.0.json)
 * Link to &rarr; [Example Record StratigraphicColumn.1.0.0.json](../../Examples/work-product-component/StratigraphicColumn.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 * Link to worked examples in context &rarr; [Topic: Usage of `work-product-component--StratigraphicColumn:1.0.0`](../../Examples/WorkedExamples/Reservoir%20Data/Stratigraphy/README.md)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams StratigraphicColumn
+
+
+## Outgoing Relationships for StratigraphicColumn
+
+![StratigraphicColumn](../_diagrams/work-product-component/StratigraphicColumn.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## StratigraphicColumn Referenced by other Entities
+
+![StratigraphicColumn](../_diagrams/work-product-component/StratigraphicColumn.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# StratigraphicColumn Properties
+
 ## 1. Table of StratigraphicColumn System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -170,6 +201,8 @@ Representation describing the vertical location of rock units in a particular ar
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
+| Referred to by | [AbstractWPCActivity.1.1.0](../abstract/AbstractWPCActivity.1.1.0.md) | ParentActivityID | one | Untyped relationship |
+| Referred to by | [AbstractWPCActivity.1.1.0](../abstract/AbstractWPCActivity.1.1.0.md) | PriorActivityIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [DataQuality.1.0.0](DataQuality.1.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.1.0](DataQuality.1.1.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [EarthModelInterpretation.1.0.0](EarthModelInterpretation.1.0.0.md) | StratigraphicColumnID | one |  |
@@ -180,21 +213,14 @@ Representation describing the vertical location of rock units in a particular ar
 | Referred to by | [SubRepresentation.1.0.0](SubRepresentation.1.0.0.md) | SupportingRepresentationIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [WellboreIntervalSet.1.0.0](WellboreIntervalSet.1.0.0.md) | StratigraphicColumnID | one |  |
 | Referred to by | [WellboreMarkerSet.1.2.0](WellboreMarkerSet.1.2.0.md) | StratigraphicColumnID | one |  |
+| Referred to by | [WellboreMarkerSet.1.2.1](WellboreMarkerSet.1.2.1.md) | StratigraphicColumnID | one |  |
 | Referred to by | [WorkProduct.1.0.0](../work-product/WorkProduct.1.0.0.md) | Components[] | many (as array) | Untyped relationship |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
-# E-R Diagram StratigraphicColumn
- 
-![StratigraphicColumn.1.0.0](../_diagrams/work-product-component/StratigraphicColumn.1.0.0.png)
- 
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
- 
+
 # About the Report
- 
+
 The report presents the un-wrapped schema, i.e. any schema fragment inclusions are chased and included. The nested structure of the schema is represented by a "." notation. Example:
 ```
 {
@@ -205,13 +231,13 @@ The report presents the un-wrapped schema, i.e. any schema fragment inclusions a
 ```
 This results into the "Cumulative Name" `PropertyBlock.NestedProperty`.
 The documentation of the `PropertyBlock` object will appear in _italic_.
- 
+
 DEPRECATED properties or sub-structures are marked with ~~strike through text~~.
- 
+
 Arrays are indicated in "Cumulative Name" by `[]`.
- 
+
 In some places the schema uses the `oneOf` JSON schema keyword. The array members represent schema options or alternatives. Only one option is realized in a specific record. For the documentation the alternatives are listed in the "Parent Type" column with the `oneOf[n]` label; "n" represents the running number of the option in the `oneOf` array.
- 
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

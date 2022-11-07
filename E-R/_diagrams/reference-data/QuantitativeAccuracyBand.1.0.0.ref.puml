@@ -1,0 +1,222 @@
+@startuml
+hide methods
+skinparam groupInheritance 2
+skinparam class {
+    ArrowColor Black
+    BorderColor Black
+    BackgroundColor<<master-data>> LightSalmon
+    BackgroundColor<<work-product-component>> Gold
+    BackgroundColor<<abstract>> LightSteelBlue
+    BackgroundColor<<dataset>> Ivory
+    BackgroundColor<<reference-data>> Turquoise
+    BackgroundColor<<Abstraction>> LightSkyBlue
+    BackgroundColor<<error>> Red
+    BackgroundColor<<Activity>> LightSkyBlue
+    BackgroundColor<<ReferenceType>> LightSkyBlue
+    BackgroundColor<<WorkProductComponent>> LightSkyBlue
+    BackgroundColor<<Project>> LightSkyBlue
+    BackgroundColor<<File>> LightSkyBlue
+    BackgroundColor<<FileCollection>> LightSkyBlue
+    BackgroundColor<<MasterData>> LightSkyBlue
+    BackgroundColor<<nested array>> WhiteSmoke
+    BackgroundColor<<nested>> WhiteSmoke
+    packageStyle rectangle
+}
+package "QuantitativeAccuracyBand Referenced-by View" <<rectangle>>
+{
+class "<size:16>QuantitativeAccuracyBand</size>" as QuantitativeAccuracyBand <<reference-data>>
+left to right direction
+class "QuantitativeAccuracyBand" <<reference-data>>
+package "abstract Entities" as Abstract <<frame>>
+{
+abstract "AbstractBinGrid" <<abstract>> {
+GeoReferencedImage  →  EmbeddedBinGrid.ABCDBinGridSpatialLocation.QuantitativeAccuracyBandID
+SeismicBinGrid  →  ABCDBinGridSpatialLocation.QuantitativeAccuracyBandID
+}
+abstract "AbstractMaster" <<Abstraction>> {
+ActivityPlan  →  SpatialLocation.QuantitativeAccuracyBandID
+ActivityTemplate  →  SpatialLocation.QuantitativeAccuracyBandID
+ActivityTemplateArc  →  SpatialLocation.QuantitativeAccuracyBandID
+Agreement  →  SpatialLocation.QuantitativeAccuracyBandID
+BHARun  →  SpatialLocation.QuantitativeAccuracyBandID
+Basin  →  SpatialLocation.QuantitativeAccuracyBandID
+BoundaryFeature  →  SpatialLocation.QuantitativeAccuracyBandID
+CasingDesign  →  SpatialLocation.QuantitativeAccuracyBandID
+ConnectedSourceDataJob  →  SpatialLocation.QuantitativeAccuracyBandID
+ConnectedSourceRegistryEntry  →  SpatialLocation.QuantitativeAccuracyBandID
+Coring  →  SpatialLocation.QuantitativeAccuracyBandID
+EvaluationPlan  →  SpatialLocation.QuantitativeAccuracyBandID
+Field  →  SpatialLocation.QuantitativeAccuracyBandID
+FluidsProgram  →  SpatialLocation.QuantitativeAccuracyBandID
+FluidsReport  →  SpatialLocation.QuantitativeAccuracyBandID
+GeoPoliticalEntity  →  SpatialLocation.QuantitativeAccuracyBandID
+GeometricTargetSet  →  SpatialLocation.QuantitativeAccuracyBandID
+HoleSection  →  SpatialLocation.QuantitativeAccuracyBandID
+IsolatedInterval  →  SpatialLocation.QuantitativeAccuracyBandID
+ModelFeature  →  SpatialLocation.QuantitativeAccuracyBandID
+OperationsReport  →  SpatialLocation.QuantitativeAccuracyBandID
+Organisation  →  SpatialLocation.QuantitativeAccuracyBandID
+PerforationInterval  →  SpatialLocation.QuantitativeAccuracyBandID
+PerforationJob  →  SpatialLocation.QuantitativeAccuracyBandID
+PlannedCementJob  →  SpatialLocation.QuantitativeAccuracyBandID
+Play  →  SpatialLocation.QuantitativeAccuracyBandID
+Prospect  →  SpatialLocation.QuantitativeAccuracyBandID
+ReferenceLevel  →  SpatialLocation.QuantitativeAccuracyBandID
+Reservoir  →  SpatialLocation.QuantitativeAccuracyBandID
+ReservoirSegment  →  SpatialLocation.QuantitativeAccuracyBandID
+Rig  →  SpatialLocation.QuantitativeAccuracyBandID
+RigUtilization  →  SpatialLocation.QuantitativeAccuracyBandID
+Risk  →  SpatialLocation.QuantitativeAccuracyBandID
+RockSample  →  SpatialLocation.QuantitativeAccuracyBandID
+RockVolumeFeature  →  SpatialLocation.QuantitativeAccuracyBandID
+Seismic2DInterpretationSet  →  SpatialLocation.QuantitativeAccuracyBandID
+Seismic3DInterpretationSet  →  SpatialLocation.QuantitativeAccuracyBandID
+SeismicAcquisitionSurvey  →  SpatialLocation.QuantitativeAccuracyBandID
+SeismicProcessingProject  →  SpatialLocation.QuantitativeAccuracyBandID
+StorageFacility  →  SpatialLocation.QuantitativeAccuracyBandID
+SurveyProgram  →  SpatialLocation.QuantitativeAccuracyBandID
+Well  →  SpatialLocation.QuantitativeAccuracyBandID
+WellActivity  →  SpatialLocation.QuantitativeAccuracyBandID
+WellActivityProgram  →  SpatialLocation.QuantitativeAccuracyBandID
+WellBarrierElementTest  →  SpatialLocation.QuantitativeAccuracyBandID
+Wellbore  →  SpatialLocation.QuantitativeAccuracyBandID
+WellboreArchitecture  →  SpatialLocation.QuantitativeAccuracyBandID
+WellboreOpening  →  SpatialLocation.QuantitativeAccuracyBandID
+}
+abstract "AbstractSpatialLocation" <<abstract>> {
+GenericWorkProduct  →  SpatialArea.QuantitativeAccuracyBandID
+GenericWorkProduct  →  SpatialPoint.QuantitativeAccuracyBandID
+GeometricTargetSet  →  Targets[].Geometry.GeometrySections[].Location.QuantitativeAccuracyBandID
+GeometricTargetSet  →  Targets[].Location.QuantitativeAccuracyBandID
+Manifest  →  WorkProduct.SpatialArea.QuantitativeAccuracyBandID
+Manifest  →  WorkProduct.SpatialPoint.QuantitativeAccuracyBandID
+SeismicLineGeometry  →  FirstLocation.QuantitativeAccuracyBandID
+SeismicLineGeometry  →  LastLocation.QuantitativeAccuracyBandID
+SeismicTraceData  →  LiveTraceOutline.QuantitativeAccuracyBandID
+Wellbore  →  GeographicBottomHoleLocation.QuantitativeAccuracyBandID
+Wellbore  →  ProjectedBottomHoleLocation.QuantitativeAccuracyBandID
+WorkProduct  →  SpatialArea.QuantitativeAccuracyBandID
+WorkProduct  →  SpatialPoint.QuantitativeAccuracyBandID
+}
+abstract "AbstractWorkProductComponent" <<abstract>> {
+Activity  →  SpatialArea.QuantitativeAccuracyBandID
+Activity  →  SpatialPoint.QuantitativeAccuracyBandID
+AquiferInterpretation  →  SpatialArea.QuantitativeAccuracyBandID
+AquiferInterpretation  →  SpatialPoint.QuantitativeAccuracyBandID
+ColumnBasedTable  →  SpatialArea.QuantitativeAccuracyBandID
+ColumnBasedTable  →  SpatialPoint.QuantitativeAccuracyBandID
+DataQuality  →  SpatialArea.QuantitativeAccuracyBandID
+DataQuality  →  SpatialPoint.QuantitativeAccuracyBandID
+Document  →  SpatialArea.QuantitativeAccuracyBandID
+Document  →  SpatialPoint.QuantitativeAccuracyBandID
+EarthModelInterpretation  →  SpatialArea.QuantitativeAccuracyBandID
+EarthModelInterpretation  →  SpatialPoint.QuantitativeAccuracyBandID
+FaultInterpretation  →  SpatialArea.QuantitativeAccuracyBandID
+FaultInterpretation  →  SpatialPoint.QuantitativeAccuracyBandID
+FaultSystem  →  SpatialArea.QuantitativeAccuracyBandID
+FaultSystem  →  SpatialPoint.QuantitativeAccuracyBandID
+GenericImage  →  SpatialArea.QuantitativeAccuracyBandID
+GenericImage  →  SpatialPoint.QuantitativeAccuracyBandID
+GenericProperty  →  SpatialArea.QuantitativeAccuracyBandID
+GenericProperty  →  SpatialPoint.QuantitativeAccuracyBandID
+GenericRepresentation  →  SpatialArea.QuantitativeAccuracyBandID
+GenericRepresentation  →  SpatialPoint.QuantitativeAccuracyBandID
+GeoReferencedImage  →  SpatialArea.QuantitativeAccuracyBandID
+GeoReferencedImage  →  SpatialPoint.QuantitativeAccuracyBandID
+GeobodyBoundaryInterpretation  →  SpatialArea.QuantitativeAccuracyBandID
+GeobodyBoundaryInterpretation  →  SpatialPoint.QuantitativeAccuracyBandID
+GeobodyInterpretation  →  SpatialArea.QuantitativeAccuracyBandID
+GeobodyInterpretation  →  SpatialPoint.QuantitativeAccuracyBandID
+GeologicUnitOccurrenceInterpretation  →  SpatialArea.QuantitativeAccuracyBandID
+GeologicUnitOccurrenceInterpretation  →  SpatialPoint.QuantitativeAccuracyBandID
+GpGridRepresentation  →  SpatialArea.QuantitativeAccuracyBandID
+GpGridRepresentation  →  SpatialPoint.QuantitativeAccuracyBandID
+GridConnectionSetRepresentation  →  SpatialArea.QuantitativeAccuracyBandID
+GridConnectionSetRepresentation  →  SpatialPoint.QuantitativeAccuracyBandID
+HorizonInterpretation  →  SpatialArea.QuantitativeAccuracyBandID
+HorizonInterpretation  →  SpatialPoint.QuantitativeAccuracyBandID
+IjkGridNumericalAquiferRepresentation  →  SpatialArea.QuantitativeAccuracyBandID
+IjkGridNumericalAquiferRepresentation  →  SpatialPoint.QuantitativeAccuracyBandID
+IjkGridRepresentation  →  SpatialArea.QuantitativeAccuracyBandID
+IjkGridRepresentation  →  SpatialPoint.QuantitativeAccuracyBandID
+LocalBoundaryFeature  →  SpatialArea.QuantitativeAccuracyBandID
+LocalBoundaryFeature  →  SpatialPoint.QuantitativeAccuracyBandID
+LocalModelCompoundCrs  →  SpatialArea.QuantitativeAccuracyBandID
+LocalModelCompoundCrs  →  SpatialPoint.QuantitativeAccuracyBandID
+LocalModelFeature  →  SpatialArea.QuantitativeAccuracyBandID
+LocalModelFeature  →  SpatialPoint.QuantitativeAccuracyBandID
+LocalRockVolumeFeature  →  SpatialArea.QuantitativeAccuracyBandID
+LocalRockVolumeFeature  →  SpatialPoint.QuantitativeAccuracyBandID
+NotionalSeismicLine  →  SpatialArea.QuantitativeAccuracyBandID
+NotionalSeismicLine  →  SpatialPoint.QuantitativeAccuracyBandID
+PPFGDataset  →  SpatialArea.QuantitativeAccuracyBandID
+PPFGDataset  →  SpatialPoint.QuantitativeAccuracyBandID
+PersistedCollection  →  SpatialArea.QuantitativeAccuracyBandID
+PersistedCollection  →  SpatialPoint.QuantitativeAccuracyBandID
+PlannedLithology  →  SpatialArea.QuantitativeAccuracyBandID
+PlannedLithology  →  SpatialPoint.QuantitativeAccuracyBandID
+ProcessedInSAR  →  SpatialArea.QuantitativeAccuracyBandID
+ProcessedInSAR  →  SpatialPoint.QuantitativeAccuracyBandID
+ReservoirCompartmentInterpretation  →  SpatialArea.QuantitativeAccuracyBandID
+ReservoirCompartmentInterpretation  →  SpatialPoint.QuantitativeAccuracyBandID
+RockFluidOrganizationInterpretation  →  SpatialArea.QuantitativeAccuracyBandID
+RockFluidOrganizationInterpretation  →  SpatialPoint.QuantitativeAccuracyBandID
+RockFluidUnitInterpretation  →  SpatialArea.QuantitativeAccuracyBandID
+RockFluidUnitInterpretation  →  SpatialPoint.QuantitativeAccuracyBandID
+RockSampleAnalysis  →  SpatialArea.QuantitativeAccuracyBandID
+RockSampleAnalysis  →  SpatialPoint.QuantitativeAccuracyBandID
+SealedSurfaceFramework  →  SpatialArea.QuantitativeAccuracyBandID
+SealedSurfaceFramework  →  SpatialPoint.QuantitativeAccuracyBandID
+SeismicBinGrid  →  SpatialArea.QuantitativeAccuracyBandID
+SeismicBinGrid  →  SpatialPoint.QuantitativeAccuracyBandID
+SeismicFault  →  SpatialArea.QuantitativeAccuracyBandID
+SeismicFault  →  SpatialPoint.QuantitativeAccuracyBandID
+SeismicHorizon  →  SpatialArea.QuantitativeAccuracyBandID
+SeismicHorizon  →  SpatialPoint.QuantitativeAccuracyBandID
+SeismicLineGeometry  →  SpatialArea.QuantitativeAccuracyBandID
+SeismicLineGeometry  →  SpatialPoint.QuantitativeAccuracyBandID
+SeismicTraceData  →  SpatialArea.QuantitativeAccuracyBandID
+SeismicTraceData  →  SpatialPoint.QuantitativeAccuracyBandID
+StratigraphicColumn  →  SpatialArea.QuantitativeAccuracyBandID
+StratigraphicColumn  →  SpatialPoint.QuantitativeAccuracyBandID
+StratigraphicColumnRankInterpretation  →  SpatialArea.QuantitativeAccuracyBandID
+StratigraphicColumnRankInterpretation  →  SpatialPoint.QuantitativeAccuracyBandID
+StratigraphicUnitInterpretation  →  SpatialArea.QuantitativeAccuracyBandID
+StratigraphicUnitInterpretation  →  SpatialPoint.QuantitativeAccuracyBandID
+StructuralOrganizationInterpretation  →  SpatialArea.QuantitativeAccuracyBandID
+StructuralOrganizationInterpretation  →  SpatialPoint.QuantitativeAccuracyBandID
+SubRepresentation  →  SpatialArea.QuantitativeAccuracyBandID
+SubRepresentation  →  SpatialPoint.QuantitativeAccuracyBandID
+TimeSeries  →  SpatialArea.QuantitativeAccuracyBandID
+TimeSeries  →  SpatialPoint.QuantitativeAccuracyBandID
+TubularAssembly  →  SpatialArea.QuantitativeAccuracyBandID
+TubularAssembly  →  SpatialPoint.QuantitativeAccuracyBandID
+TubularComponent  →  SpatialArea.QuantitativeAccuracyBandID
+TubularComponent  →  SpatialPoint.QuantitativeAccuracyBandID
+TubularUmbilical  →  SpatialArea.QuantitativeAccuracyBandID
+TubularUmbilical  →  SpatialPoint.QuantitativeAccuracyBandID
+UnsealedSurfaceFramework  →  SpatialArea.QuantitativeAccuracyBandID
+UnsealedSurfaceFramework  →  SpatialPoint.QuantitativeAccuracyBandID
+UnstructuredColumnLayerGridRepresentation  →  SpatialArea.QuantitativeAccuracyBandID
+UnstructuredColumnLayerGridRepresentation  →  SpatialPoint.QuantitativeAccuracyBandID
+UnstructuredGridRepresentation  →  SpatialArea.QuantitativeAccuracyBandID
+UnstructuredGridRepresentation  →  SpatialPoint.QuantitativeAccuracyBandID
+VelocityModeling  →  SpatialArea.QuantitativeAccuracyBandID
+VelocityModeling  →  SpatialPoint.QuantitativeAccuracyBandID
+VoidageGroupInterpretation  →  SpatialArea.QuantitativeAccuracyBandID
+VoidageGroupInterpretation  →  SpatialPoint.QuantitativeAccuracyBandID
+WellLog  →  SpatialArea.QuantitativeAccuracyBandID
+WellLog  →  SpatialPoint.QuantitativeAccuracyBandID
+WellboreIntervalSet  →  SpatialArea.QuantitativeAccuracyBandID
+WellboreIntervalSet  →  SpatialPoint.QuantitativeAccuracyBandID
+WellboreMarkerSet  →  SpatialArea.QuantitativeAccuracyBandID
+WellboreMarkerSet  →  SpatialPoint.QuantitativeAccuracyBandID
+WellboreTrajectory  →  SpatialArea.QuantitativeAccuracyBandID
+WellboreTrajectory  →  SpatialPoint.QuantitativeAccuracyBandID
+}
+}
+"Abstract" -->  "QuantitativeAccuracyBand" 
+abstract "AbstractReferenceType" <<Abstraction>>
+"QuantitativeAccuracyBand" -right-|>  "AbstractReferenceType"
+}
+@enduml

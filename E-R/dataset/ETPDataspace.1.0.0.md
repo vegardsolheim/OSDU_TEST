@@ -8,13 +8,44 @@ Describes the location and attributes of a Dataspace accessible through ETP (Ene
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:dataset--ETPDataspace:1.0.0`
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
-* Link to &rarr; [Proposal workbook ETPDataspace.1.0.0.xlsx](../../Proposals/dataset/ETPDataspace.1.0.0.xlsx)
+* Link to &rarr; [Proposal workbook ETPDataspace.1.0.0.xlsx](../../Proposals/dataset/ETPDataspace.1.0.0.xlsx) — (the link is only navigable in the Member GitLab)
 * Link to &rarr; [Authoring Schema ETPDataspace.1.0.0.json](../../Authoring/dataset/ETPDataspace.1.0.0.json)
 * Link to &rarr; [Generated Schema ETPDataspace.1.0.0.json](../../Generated/dataset/ETPDataspace.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource ETPDataspace.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//dataset/ETPDataspace.1.0.0.json)
 * Link to &rarr; [Example Record ETPDataspace.1.0.0.json](../../Examples/dataset/ETPDataspace.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams ETPDataspace
+
+
+## Outgoing Relationships for ETPDataspace
+
+![ETPDataspace](../_diagrams/dataset/ETPDataspace.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## ETPDataspace Referenced by other Entities
+
+![ETPDataspace](../_diagrams/dataset/ETPDataspace.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# ETPDataspace Properties
+
 ## 1. Table of ETPDataspace System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -99,20 +130,13 @@ Describes the location and attributes of a Dataspace accessible through ETP (Ene
 | Referred to by | [SeismicTraceData.1.0.0](../work-product-component/SeismicTraceData.1.0.0.md) | TraceRelationFileID | one | Untyped relationship |
 | Referred to by | [SeismicTraceData.1.1.0](../work-product-component/SeismicTraceData.1.1.0.md) | TraceRelationFileID | one | Untyped relationship |
 | Referred to by | [SeismicTraceData.1.2.0](../work-product-component/SeismicTraceData.1.2.0.md) | TraceRelationFileID | one | Untyped relationship |
+| Referred to by | [SeismicTraceData.1.3.0](../work-product-component/SeismicTraceData.1.3.0.md) | TraceRelationFileID | one | Untyped relationship |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
-# E-R Diagram ETPDataspace
- 
-![ETPDataspace.1.0.0](../_diagrams/dataset/ETPDataspace.1.0.0.png)
- 
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
- 
+
 # About the Report
- 
+
 The report presents the un-wrapped schema, i.e. any schema fragment inclusions are chased and included. The nested structure of the schema is represented by a "." notation. Example:
 ```
 {
@@ -123,13 +147,13 @@ The report presents the un-wrapped schema, i.e. any schema fragment inclusions a
 ```
 This results into the "Cumulative Name" `PropertyBlock.NestedProperty`.
 The documentation of the `PropertyBlock` object will appear in _italic_.
- 
+
 DEPRECATED properties or sub-structures are marked with ~~strike through text~~.
- 
+
 Arrays are indicated in "Cumulative Name" by `[]`.
- 
+
 In some places the schema uses the `oneOf` JSON schema keyword. The array members represent schema options or alternatives. Only one option is realized in a specific record. For the documentation the alternatives are listed in the "Parent Type" column with the `oneOf[n]` label; "n" represents the running number of the option in the `oneOf` array.
- 
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

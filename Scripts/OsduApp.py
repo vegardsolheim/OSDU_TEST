@@ -18,6 +18,8 @@ from Scripts.Utility import Utility
 from Scripts.MarkdownJsonFragmentMerger import MarkdownJsonFragmentMerger
 from Scripts.GenerateProposedReferenceValueWorkbooks import GenerateProposedReferenceValueWorkbooks
 from Scripts.ReferenceDataOrphanCheck import ReferenceDataOrphanCheck
+from Scripts.SchemaUpgradeConfiguration import SchemaUpgradeConfiguration
+from Scripts.SchemaUpgradeConfigurationTester import SchemaUpgradeTester
 
 
 class PairedRepos(object):
@@ -98,6 +100,7 @@ class OsduApp(wx.Frame):
         self.__example_gauge(size)
         self.__documentation_gauge(size)
         self.__guide_examples_gauge(size)
+        self.__upgrade_resources_gauge(size)
         self.__log_window()
 
     @staticmethod
@@ -147,6 +150,17 @@ class OsduApp(wx.Frame):
         bs.Add(gauge, 3, wx.EXPAND | wx.ALL, 5)
         self.v_sizer.Add(bs, flag=wx.EXPAND | wx.LEFT | wx.RIGHT | wx.TOP, border=5)
 
+    def __upgrade_resources_gauge(self, size: wx.Size):
+        bs = wx.BoxSizer(wx.HORIZONTAL)
+        label = wx.StaticText(self.panel, label="Schema Upgrades:", style=wx.ALIGN_RIGHT, size=size)
+        bs.Add(label, 1, wx.EXPAND | wx.ALL, 10)
+        self.upgrades_to_run = self.__create_check_box(bs)
+        self.upgrades_to_run.SetValue(False)
+        gauge = wx.Gauge(self.panel)
+        Progress.set_gauge_schema_upgrade(gauge)
+        bs.Add(gauge, 3, wx.EXPAND | wx.ALL, 5)
+        self.v_sizer.Add(bs, flag=wx.EXPAND | wx.LEFT | wx.RIGHT | wx.TOP, border=5)
+
     def __create_check_box(self, bs: wx.BoxSizer) -> wx.CheckBox:
         cb = wx.CheckBox(self.panel)
         cb.SetValue(True)
@@ -179,7 +193,7 @@ class OsduApp(wx.Frame):
         m_widget = functions_menu.Append(wx.ID_ANY, 'Report Orphan Types',
                                          'Report types, which are not referred to by any other type.'
                                          'Unused reference-data types are considered real orphans.')
-        self.__populate_widget_function_lookup(m_widget, EntityDependencies.report_orphans,
+        self.__populate_widget_function_lookup(m_widget, self.__on_report_orphans,
                                                'Entity Types, which are not referred to by other types:\n')
         m_widget = functions_menu.Append(wx.ID_ANY, 'Analyse and report reference values schemas/workbooks/manifests',
                                          'Report types, which do not have schema and workbook and manifest.'
@@ -212,8 +226,8 @@ class OsduApp(wx.Frame):
 
     @staticmethod
     def __usage_guide_glossary_validate_hyperlinks():
-        Glossary()
-        UsageGuide()
+        ug = UsageGuide()
+        Glossary(ug)
         ValidateInternalLinks().validate()
 
     def __populate_widget_function_lookup(self, widget, function, message: str):
@@ -308,11 +322,15 @@ class OsduApp(wx.Frame):
 
     def __try_set_branch(self, repo_path: Union[str, None], branch: str) -> bool:
         repo = LocalRepo(repo_path)
+        if branch not in repo.repo.heads:
+            with wx.GenericMessageDialog(self, f'Branch {branch} no longer exists', style=wx.OK) as message:
+                message.ShowModal()
+            return False
         try:
             br = repo.repo.heads[branch]
             br.checkout()
         except GitCommandError as err:
-            with wx.GenericMessageDialog(self, 'GitLab Error\n{}'.format(str(err)), style=wx.OK) as message:
+            with wx.GenericMessageDialog(self, f'GitLab Error\n{str(err)}', style=wx.OK) as message:
                 message.ShowModal()
             return False
         return True
@@ -335,7 +353,7 @@ class OsduApp(wx.Frame):
                 with open(pathname, 'w') as file:
                     file.writelines('\n'.join(lines))
             except IOError:
-                wx.LogError("Cannot open file '{}'.".format(pathname))
+                wx.LogError(f"Cannot open file '{pathname}'.")
 
     def __ensure_ref_values_repo_defined(self) -> bool:
         with wx.DirDialog(self, "Select Path to Reference-Values Repository") as fileDialog:
@@ -352,10 +370,11 @@ class OsduApp(wx.Frame):
                     if sha is not None:
                         self.paired_repos.set_reference_value_repo(pathname)
                         return True
-                    msg = 'Error: The path is not a git repository or ' \
-                          'not the reference-value repository\npath: {}'.format(pathname)
+                    msg = f'Error: The path is not a git repository or not the reference-value repository\npath: ' \
+                          f'{pathname}'
+
                 except git.InvalidGitRepositoryError as err:
-                    msg = 'Error: The path is not a git repository\n{}'.format(str(err))
+                    msg = f'Error: The path is not a git repository\n{str(err)}'
             else:
                 msg = 'Error: Invalid path'
             with wx.GenericMessageDialog(self, msg, style=wx.OK) as message:
@@ -376,16 +395,14 @@ class OsduApp(wx.Frame):
                 Logger.report(report_spelling=False)
                 self.__start_and_finish_logging(start=False)
             except FatalOsduComposerException as err:
-                with wx.GenericMessageDialog(self, 'Fatal Error\n{}'.format(str(err)), style=wx.OK) as message:
+                with wx.GenericMessageDialog(self, f'Fatal Error\n{str(err)}', style=wx.OK) as message:
                     message.ShowModal()
         else:
             Logger.log_error_or_warning('Error: Could not figure out which function to execute.')
 
-    def __on_report_orphans(self, event):
-        Logger.reset()
-        self.__start_and_finish_logging(start=True, message='Entity Types, which are not referred to by other types: ')
+    @staticmethod
+    def __on_report_orphans():
         EntityDependencies.report_orphans()
-        self.__start_and_finish_logging(start=False)
 
     def __on_community_select(self, event):
         with wx.DirDialog(self, "Select Path to Community Mirror Repository") as fileDialog:
@@ -407,7 +424,7 @@ class OsduApp(wx.Frame):
                         self.community.AppendText(pathname)
                         self.paired_repos.set_community_mirror(pathname)
                 except git.InvalidGitRepositoryError as err:
-                    msg = 'GitLab error:\n{}'.format(str(err))
+                    msg = f'GitLab error:\n{str(err)}'
             if msg is not None:
                 with wx.GenericMessageDialog(self, msg, style=wx.OK) as message:
                     message.ShowModal()
@@ -418,7 +435,8 @@ class OsduApp(wx.Frame):
         self.__start_and_finish_logging(start=True)
         if isinstance(Logger.WIDGET, wx.TextCtrl):
             Logger.WIDGET.Clear()
-            Logger.WIDGET.AppendText('Started {}\n'.format(datetime.datetime.now(tz=get_localzone()).isoformat()))
+            Logger.WIDGET.AppendText(f'Started {datetime.datetime.now(tz=get_localzone()).isoformat()}\n')
+
         args = OsduSchemaComposer.arguments() if self.ARGUMENTS is None else self.ARGUMENTS
         args.speculative = self.speculative.GetValue()
         args.force = self.force.GetValue()
@@ -437,8 +455,13 @@ class OsduApp(wx.Frame):
                 for md in all_mds:
                     MarkdownJsonFragmentMerger.merge_json_fragments(md)
                     Progress.increment_guides_examples()
+            if self.upgrades_to_run.GetValue():
+                configuration = SchemaUpgradeConfiguration()
+                configuration.save()
+                SchemaUpgradeTester(configuration)
+                Logger.report(report_spelling=False)
         except FatalOsduComposerException as err:
-            with wx.GenericMessageDialog(self, 'Fatal Error\n{}'.format(str(err)), style=wx.OK) as message:
+            with wx.GenericMessageDialog(self, f'Fatal Error\n{str(err)}', style=wx.OK) as message:
                 message.ShowModal()
         self.__start_and_finish_logging(start=False)
 
@@ -454,8 +477,7 @@ class OsduApp(wx.Frame):
 
     @staticmethod
     def __report_reference_value_problems():
-        lines = ReferenceDataOrphanCheck().analyse()
-        if lines:
+        if lines := ReferenceDataOrphanCheck().analyse():
             Logger.WIDGET.AppendText('\nProblems:\n{}\n'.format('\n'.join(lines)))
             Logger.log_error_or_warning('Some problems, see above')
         else:
@@ -467,10 +489,10 @@ class OsduApp(wx.Frame):
             return
         if start:
             Logger.WIDGET.Clear()
-            Logger.WIDGET.AppendText('{}Started {}\n'.format(message,
-                                                             datetime.datetime.now(tz=get_localzone()).isoformat()))
+            Logger.WIDGET.AppendText(f'{message}Started {datetime.datetime.now(tz=get_localzone()).isoformat()}\n')
+
         else:
-            Logger.WIDGET.AppendText('\n\nFinished {}\n'.format(datetime.datetime.now(tz=get_localzone()).isoformat()))
+            Logger.WIDGET.AppendText(f'\n\nFinished {datetime.datetime.now(tz=get_localzone()).isoformat()}\n')
 
     def __branch_report(self):
         bsr = BranchStatusReport(None, Constants.REFERENCE_VALUES_REPO)

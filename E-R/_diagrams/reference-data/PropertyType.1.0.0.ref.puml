@@ -1,0 +1,63 @@
+@startuml
+hide methods
+skinparam groupInheritance 2
+skinparam class {
+    ArrowColor Black
+    BorderColor Black
+    BackgroundColor<<master-data>> LightSalmon
+    BackgroundColor<<work-product-component>> Gold
+    BackgroundColor<<abstract>> LightSteelBlue
+    BackgroundColor<<dataset>> Ivory
+    BackgroundColor<<reference-data>> Turquoise
+    BackgroundColor<<Abstraction>> LightSkyBlue
+    BackgroundColor<<error>> Red
+    BackgroundColor<<Activity>> LightSkyBlue
+    BackgroundColor<<ReferenceType>> LightSkyBlue
+    BackgroundColor<<WorkProductComponent>> LightSkyBlue
+    BackgroundColor<<Project>> LightSkyBlue
+    BackgroundColor<<File>> LightSkyBlue
+    BackgroundColor<<FileCollection>> LightSkyBlue
+    BackgroundColor<<MasterData>> LightSkyBlue
+    BackgroundColor<<nested array>> WhiteSmoke
+    BackgroundColor<<nested>> WhiteSmoke
+    packageStyle rectangle
+}
+package "PropertyType Referenced-by View" <<rectangle>>
+{
+class "<size:16>PropertyType</size>" as PropertyType <<reference-data>>
+left to right direction
+class "PropertyType" <<reference-data>>
+package "abstract Entities" as Abstract <<frame>>
+{
+abstract "AbstractColumnBasedTable" <<abstract>> {
+WellboreIntervalSet  →  IntervalProperties.Columns[].PropertyType.PropertyTypeID
+WellboreIntervalSet  →  IntervalProperties.KeyColumns[].PropertyType.PropertyTypeID
+}
+abstract "AbstractPropertyType" <<abstract>> {
+ActivityTemplate  →  Parameters[].PropertyType.PropertyTypeID
+LogCurveFamily  →  PropertyType.PropertyTypeID
+LogCurveType  →  PropertyType.PropertyTypeID
+UnitOfMeasureConfiguration  →  Configurations[].PropertyType.PropertyTypeID
+}
+abstract "AbstractReferencePropertyType" <<abstract>> {
+ColumnBasedTable  →  Columns[].PropertyType.PropertyTypeID
+ColumnBasedTable  →  KeyColumns[].PropertyType.PropertyTypeID
+ColumnBasedTableType  →  Columns[].PropertyType.PropertyTypeID
+ColumnBasedTableType  →  KeyColumns[].PropertyType.PropertyTypeID
+GenericProperty  →  PropertyType.PropertyTypeID
+MarkerPropertyType  →  PropertyType.PropertyTypeID
+TrajectoryStationPropertyType  →  PropertyType.PropertyTypeID
+}
+}
+package "reference-data Entities" as ReferenceData <<frame>>
+{
+class "PropertyType" <<reference-data>> {
+ParentPropertyTypeID
+}
+}
+"Abstract" -->  "PropertyType" 
+"ReferenceData" -->  "PropertyType" 
+abstract "AbstractReferenceType" <<Abstraction>>
+"PropertyType" -right-|>  "AbstractReferenceType"
+}
+@enduml

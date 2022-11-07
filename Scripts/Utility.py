@@ -1,3 +1,4 @@
+import contextlib
 import os
 import fnmatch
 import json
@@ -131,12 +132,10 @@ class Utility(object):
         if isinstance(version, str):
             parts = version.split('.')
             if len(parts) == 3:
-                try:
+                with contextlib.suppress(ValueError):
                     for part in parts:
                         int(part)
                     return True
-                except ValueError:
-                    pass
         return False
 
     @staticmethod

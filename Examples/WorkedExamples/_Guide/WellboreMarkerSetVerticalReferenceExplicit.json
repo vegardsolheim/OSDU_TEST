@@ -1,12 +1,12 @@
 {
   "id": "partition-id:work-product-component--WellboreMarkerSet:d5303b79-7904-5bfe-9c44-9a3ff41b6d6c",
-  "kind": "osdu:wks:work-product-component--WellboreMarkerSet:1.1.0",
+  "kind": "osdu:wks:work-product-component--WellboreMarkerSet:1.2.1",
   "data": {
     "WellboreID": "partition-id:master-data--Wellbore:AB1234-1:",
     "VerticalMeasurement": {
       "VerticalMeasurement": 80.0,
       "VerticalMeasurementTypeID": "partition_id:reference-data--VerticalMeasurementType:GroundLevel:",
-      "VerticalMeasurementPathID": "partition_id:reference-data--VerticalMeasurementPath:ELEV:",
+      "VerticalMeasurementPathID": "partition_id:reference-data--VerticalMeasurementPath:TrueVerticalHeight:",
       "VerticalMeasurementUnitOfMeasureID": "partition_id:reference-data--UnitOfMeasure:ft:",
       "VerticalReferenceID": "GL-Original",
       "VerticalReferenceEntityID": "partition-id:master-data--Wellbore:AB1234-1:"

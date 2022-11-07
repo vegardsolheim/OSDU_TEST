@@ -9,12 +9,43 @@ Generic reference object containing the universal properties of a Work Product C
 * Schema status: PUBLISHED
 * **Superseded by** &rarr; [`osdu:wks:AbstractWorkProductComponent:1.1.0`](AbstractWorkProductComponent.1.1.0.md)
 * **Migration Guide** [`osdu:wks:AbstractWorkProductComponent:1.0.0` &rarr; `osdu:wks:AbstractWorkProductComponent:1.1.0`](../../Guides/MigrationGuides/M12/AbstractWorkProductComponent.1.0.0.md)
-* Link to &rarr; [Proposal workbook AbstractWorkProductComponent.1.0.0.xlsx](../../Proposals/abstract/AbstractWorkProductComponent.1.0.0.xlsx)
+* Link to &rarr; [Proposal workbook AbstractWorkProductComponent.1.0.0.xlsx](../../Proposals/abstract/AbstractWorkProductComponent.1.0.0.xlsx) — (the link is only navigable in the Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractWorkProductComponent.1.0.0.json](../../Authoring/abstract/AbstractWorkProductComponent.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractWorkProductComponent.1.0.0.json](../../Generated/abstract/AbstractWorkProductComponent.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource AbstractWorkProductComponent.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//abstract/AbstractWorkProductComponent.1.0.0.json)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams AbstractWorkProductComponent
+
+
+## Outgoing Relationships for AbstractWorkProductComponent
+
+![AbstractWorkProductComponent](../_diagrams/abstract/AbstractWorkProductComponent.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## AbstractWorkProductComponent Referenced by other Entities
+
+![AbstractWorkProductComponent](../_diagrams/abstract/AbstractWorkProductComponent.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# AbstractWorkProductComponent Properties
+
 ## Table of AbstractWorkProductComponent Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -140,22 +171,15 @@ Generic reference object containing the universal properties of a Work Product C
 | Included by | [WellboreMarkerSet.1.0.0](../work-product-component/WellboreMarkerSet.1.0.0.md) | allOf | one |  |
 | Included by | [WellboreMarkerSet.1.1.0](../work-product-component/WellboreMarkerSet.1.1.0.md) | allOf | one |  |
 | Included by | [WellboreMarkerSet.1.2.0](../work-product-component/WellboreMarkerSet.1.2.0.md) | allOf | one |  |
+| Included by | [WellboreMarkerSet.1.2.1](../work-product-component/WellboreMarkerSet.1.2.1.md) | allOf | one |  |
 | Included by | [WellboreTrajectory.1.0.0](../work-product-component/WellboreTrajectory.1.0.0.md) | allOf | one |  |
 | Included by | [WellboreTrajectory.1.1.0](../work-product-component/WellboreTrajectory.1.1.0.md) | allOf | one |  |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
-# E-R Diagram AbstractWorkProductComponent
- 
-![AbstractWorkProductComponent.1.0.0](../_diagrams/abstract/AbstractWorkProductComponent.1.0.0.png)
- 
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
- 
+
 # About the Report
- 
+
 The report presents the un-wrapped schema, i.e. any schema fragment inclusions are chased and included. The nested structure of the schema is represented by a "." notation. Example:
 ```
 {
@@ -166,13 +190,13 @@ The report presents the un-wrapped schema, i.e. any schema fragment inclusions a
 ```
 This results into the "Cumulative Name" `PropertyBlock.NestedProperty`.
 The documentation of the `PropertyBlock` object will appear in _italic_.
- 
+
 DEPRECATED properties or sub-structures are marked with ~~strike through text~~.
- 
+
 Arrays are indicated in "Cumulative Name" by `[]`.
- 
+
 In some places the schema uses the `oneOf` JSON schema keyword. The array members represent schema options or alternatives. Only one option is realized in a specific record. For the documentation the alternatives are listed in the "Parent Type" column with the `oneOf[n]` label; "n" represents the running number of the option in the `oneOf` array.
- 
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

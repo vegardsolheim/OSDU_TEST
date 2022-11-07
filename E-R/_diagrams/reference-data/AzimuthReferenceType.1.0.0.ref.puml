@@ -1,0 +1,43 @@
+@startuml
+hide methods
+skinparam groupInheritance 2
+skinparam class {
+    ArrowColor Black
+    BorderColor Black
+    BackgroundColor<<master-data>> LightSalmon
+    BackgroundColor<<work-product-component>> Gold
+    BackgroundColor<<abstract>> LightSteelBlue
+    BackgroundColor<<dataset>> Ivory
+    BackgroundColor<<reference-data>> Turquoise
+    BackgroundColor<<Abstraction>> LightSkyBlue
+    BackgroundColor<<error>> Red
+    BackgroundColor<<Activity>> LightSkyBlue
+    BackgroundColor<<ReferenceType>> LightSkyBlue
+    BackgroundColor<<WorkProductComponent>> LightSkyBlue
+    BackgroundColor<<Project>> LightSkyBlue
+    BackgroundColor<<File>> LightSkyBlue
+    BackgroundColor<<FileCollection>> LightSkyBlue
+    BackgroundColor<<MasterData>> LightSkyBlue
+    BackgroundColor<<nested array>> WhiteSmoke
+    BackgroundColor<<nested>> WhiteSmoke
+    packageStyle rectangle
+}
+package "AzimuthReferenceType Referenced-by View" <<rectangle>>
+{
+class "<size:16>AzimuthReferenceType</size>" as AzimuthReferenceType <<reference-data>>
+left to right direction
+class "AzimuthReferenceType" <<reference-data>>
+package "work-product-component Entities" as WorkProductComponent <<frame>>
+{
+class "FaultInterpretation" <<work-product-component>> {
+NorthKind
+}
+class "WellboreTrajectory" <<work-product-component>> {
+AzimuthReferenceType
+}
+}
+"WorkProductComponent" -->  "AzimuthReferenceType" 
+abstract "AbstractReferenceType" <<Abstraction>>
+"AzimuthReferenceType" -right-|>  "AbstractReferenceType"
+}
+@enduml

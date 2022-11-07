@@ -254,9 +254,8 @@ class OsduProposalTemplate(object):
         return ws
 
     def __set_up_sheet(self, entity_prp, ws: WS, sheet_name: str):
-        self.sheets[sheet_name] = {self.SHEET: ws,
-                                   self.RECORDS: list(),
-                                   self.LAST_ROW: self.start_row}
+        self.sheets[sheet_name] = {self.SHEET: ws, self.RECORDS: [], self.LAST_ROW: self.start_row}
+
         for key, item in self.headers.items():
             c_no = item['no']
             ws.write(0, c_no, item[self.T_HDR_NAM], item[self.T_HDR_FMT])
@@ -281,7 +280,8 @@ class OsduProposalTemplate(object):
             'Priority': {'options': ['High', 'Medium', 'Low'], 'column': 2},
             'State': {'options': ['Accepted', 'Rejected', 'Deferred', 'Pending'], 'column': 4},
             'GroupType': {'options': Pgc.GROUP_TYPES, 'column': 6},
-            'Type': {'options': ['array', 'boolean', 'integer', 'number', 'object', 'string', 'None'], 'column': 8},
+            'Type': {'options': ['array', 'boolean', 'integer', 'number', 'object', 'string', 'None',
+                                 'object/patternProperties', 'object/additionalProperties'], 'column': 8},
             'TypeFormat': {'options': ['array', 'na', 'na', 'na', 'na', 'string', 'na'], 'column': 8, 'num_column': 2},
             'Format': {'options': ['n/a', 'object', 'items', 'string', 'number', 'integer', 'boolean', 'date-time',
                                    'date', 'time', 'email', 'idn-email', 'hostname', 'idn-hostname', 'ipv4', 'ipv6',
@@ -304,7 +304,7 @@ class OsduProposalTemplate(object):
         for name, definition in named_ranges.items():
             col = definition.get('column', 0)
             n_c = definition.get('num_column', 1)
-            ops = definition.get('options', list())
+            ops = definition.get('options', [])
             t_c = col + n_c - 1
             self.validation.write(0, t_c, name, self.bold)
             self.validation.write_column(1, t_c, ops)

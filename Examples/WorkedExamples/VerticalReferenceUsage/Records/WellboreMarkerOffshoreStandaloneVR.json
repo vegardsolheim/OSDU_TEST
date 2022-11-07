@@ -1,13 +1,13 @@
 {
   "id": "partition-id:work-product-component--WellboreMarkerSet:offshore-wellbore-referencing",
-  "kind": "osdu:wks:work-product-component--WellboreMarkerSet:1.0.0",
+  "kind": "osdu:wks:work-product-component--WellboreMarkerSet:1.2.1",
   "data": {
     "WellboreID": "partition-id:master-data--Wellbore:WellboreOffshore-1:",
     "VerticalMeasurement": {
       "VerticalMeasurement": 27.5,
       "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
       "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:DrillFloor:",
-      "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:ELEV:",
+      "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:TrueVerticalHeight:",
       "VerticalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5714"
     },
     "Markers": [

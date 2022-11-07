@@ -1,6 +1,6 @@
 [[_TOC_]]
 
-# Usage of `work-product-component--WellboreMarkerSet:1.1.0`
+# Usage of `work-product-component--WellboreMarkerSet`
 
 ## Overview, simplified Model
 
@@ -83,9 +83,9 @@ referring to the file would look like
 
 To make this dataset discoverable, it needs to be referred to by a
 
-* `work-product-component--WellboreMarkerSet` [record](dataset_and_wpc/MarkerSet-d5303b79-7904-5bfe-9c44-9a3ff41b6d6c.json)
-  . This record follows the new
-  schema [`osdu:wks:work-product-component--WellboreMarkerSet:1.1.0`](../../../E-R/work-product-component/WellboreMarkerSet.1.1.0.md)
+* `work-product-component--WellboreMarkerSet` [record](dataset_and_wpc/MarkerSet-d5303b79-7904-5bfe-9c44-9a3ff41b6d6c.json).
+  This record follows the 
+  schema [`osdu:wks:work-product-component--WellboreMarkerSet:1.1.0`](../../../E-R/work-product-component/WellboreMarkerSet.1.1.0.md) or higher.
 
 <details>
 
@@ -96,7 +96,7 @@ To make this dataset discoverable, it needs to be referred to by a
 ```json
 {
   "id": "partition-id:work-product-component--WellboreMarkerSet:d5303b79-7904-5bfe-9c44-9a3ff41b6d6c",
-  "kind": "osdu:wks:work-product-component--WellboreMarkerSet:1.1.0",
+  "kind": "osdu:wks:work-product-component--WellboreMarkerSet:1.2.1",
   "version": 1562066009929332,
   "acl": {
     "owners": [
@@ -266,7 +266,7 @@ To make this dataset discoverable, it needs to be referred to by a
     "VerticalMeasurement": {
       "VerticalMeasurement": 200.0,
       "VerticalMeasurementTypeID": "partition_id:reference-data--VerticalMeasurementType:KellyBushing:",
-      "VerticalMeasurementPathID": "partition_id:reference-data--VerticalMeasurementPath:ELEV:",
+      "VerticalMeasurementPathID": "partition_id:reference-data--VerticalMeasurementPath:TrueVerticalHeight:",
       "VerticalMeasurementUnitOfMeasureID": "partition_id:reference-data--UnitOfMeasure:ft%5BUS%5D:",
       "VerticalCRSID": "partition_id:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5714:",
       "VerticalReferenceID": "KB Feb 2020 New Drill"
@@ -558,7 +558,7 @@ assumed to have the following id and data properties
         "VerticalMeasurementID": "KB Feb 2020 New Drill",
         "VerticalMeasurement": 200.0,
         "VerticalMeasurementTypeID": "partition_id:reference-data--VerticalMeasurementType:KB:",
-        "VerticalMeasurementPathID": "partition_id:reference-data--VerticalMeasurementPath:ELEV:",
+        "VerticalMeasurementPathID": "partition_id:reference-data--VerticalMeasurementPath:TrueVerticalHeight:",
         "VerticalMeasurementUnitOfMeasureID": "partition_id:reference-data--UnitOfMeasure:ft%5BUS%5D:",
         "VerticalCRSID": "partition_id:reference-data--CoordinateReferenceSystem:Vertical::EPSG::5714:"
       }

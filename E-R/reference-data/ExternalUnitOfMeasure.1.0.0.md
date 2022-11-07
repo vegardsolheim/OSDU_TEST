@@ -9,14 +9,45 @@ A unit of measure description belonging to an external system, which is intended
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: LOCAL
-* Link to &rarr; [Proposal workbook ExternalUnitOfMeasure.1.0.0.xlsx](../../Proposals/reference-data/ExternalUnitOfMeasure.1.0.0.xlsx)
+* Link to &rarr; [Proposal workbook ExternalUnitOfMeasure.1.0.0.xlsx](../../Proposals/reference-data/ExternalUnitOfMeasure.1.0.0.xlsx) — (the link is only navigable in the Member GitLab)
 * Link to &rarr; [Authoring Schema ExternalUnitOfMeasure.1.0.0.json](../../Authoring/reference-data/ExternalUnitOfMeasure.1.0.0.json)
 * Link to &rarr; [Generated Schema ExternalUnitOfMeasure.1.0.0.json](../../Generated/reference-data/ExternalUnitOfMeasure.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource ExternalUnitOfMeasure.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//reference-data/ExternalUnitOfMeasure.1.0.0.json)
 * Link to &rarr; [Example Record ExternalUnitOfMeasure.1.0.0.json](../../Examples/reference-data/ExternalUnitOfMeasure.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 * Link to worked examples in context &rarr; [Topic: UnitOfMeasure Look-Up/Association](../../Examples/WorkedExamples/UnitOfMeasureLookUp/README.md)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams ExternalUnitOfMeasure
+
+
+## Outgoing Relationships for ExternalUnitOfMeasure
+
+![ExternalUnitOfMeasure](../_diagrams/reference-data/ExternalUnitOfMeasure.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## ExternalUnitOfMeasure Referenced by other Entities
+
+![ExternalUnitOfMeasure](../_diagrams/reference-data/ExternalUnitOfMeasure.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# ExternalUnitOfMeasure Properties
+
 ## 1. Table of ExternalUnitOfMeasure System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -230,23 +261,16 @@ A unit of measure description belonging to an external system, which is intended
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
-# E-R Diagram ExternalUnitOfMeasure
- 
-![ExternalUnitOfMeasure.1.0.0](../_diagrams/reference-data/ExternalUnitOfMeasure.1.0.0.png)
- 
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
- 
+
 # About the Report
- 
+
 The report presents the un-wrapped schema, i.e. any schema fragment inclusions are chased and included. The nested structure of the schema is represented by a "." notation. Example:
 ```
 {
@@ -257,13 +281,13 @@ The report presents the un-wrapped schema, i.e. any schema fragment inclusions a
 ```
 This results into the "Cumulative Name" `PropertyBlock.NestedProperty`.
 The documentation of the `PropertyBlock` object will appear in _italic_.
- 
+
 DEPRECATED properties or sub-structures are marked with ~~strike through text~~.
- 
+
 Arrays are indicated in "Cumulative Name" by `[]`.
- 
+
 In some places the schema uses the `oneOf` JSON schema keyword. The array members represent schema options or alternatives. Only one option is realized in a specific record. For the documentation the alternatives are listed in the "Parent Type" column with the `oneOf[n]` label; "n" represents the running number of the option in the `oneOf` array.
- 
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

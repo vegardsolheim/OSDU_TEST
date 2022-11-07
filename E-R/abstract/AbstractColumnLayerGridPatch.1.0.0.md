@@ -7,12 +7,43 @@
 The group of elements which all column grid layers (ijk or unstructured) contain
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractColumnLayerGridPatch:1.0.0`
 * Schema status: PUBLISHED
-* Link to &rarr; [Proposal workbook AbstractColumnLayerGridPatch.1.0.0.xlsx](../../Proposals/abstract/AbstractColumnLayerGridPatch.1.0.0.xlsx)
+* Link to &rarr; [Proposal workbook AbstractColumnLayerGridPatch.1.0.0.xlsx](../../Proposals/abstract/AbstractColumnLayerGridPatch.1.0.0.xlsx) — (the link is only navigable in the Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractColumnLayerGridPatch.1.0.0.json](../../Authoring/abstract/AbstractColumnLayerGridPatch.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractColumnLayerGridPatch.1.0.0.json](../../Generated/abstract/AbstractColumnLayerGridPatch.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource AbstractColumnLayerGridPatch.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//abstract/AbstractColumnLayerGridPatch.1.0.0.json)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams AbstractColumnLayerGridPatch
+
+
+## Outgoing Relationships for AbstractColumnLayerGridPatch
+
+![AbstractColumnLayerGridPatch](../_diagrams/abstract/AbstractColumnLayerGridPatch.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## AbstractColumnLayerGridPatch Referenced by other Entities
+
+![AbstractColumnLayerGridPatch](../_diagrams/abstract/AbstractColumnLayerGridPatch.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# AbstractColumnLayerGridPatch Properties
+
 ## Table of AbstractColumnLayerGridPatch Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -40,17 +71,9 @@ The group of elements which all column grid layers (ijk or unstructured) contain
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
-# E-R Diagram AbstractColumnLayerGridPatch
- 
-![AbstractColumnLayerGridPatch.1.0.0](../_diagrams/abstract/AbstractColumnLayerGridPatch.1.0.0.png)
- 
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
- 
+
 # About the Report
- 
+
 The report presents the un-wrapped schema, i.e. any schema fragment inclusions are chased and included. The nested structure of the schema is represented by a "." notation. Example:
 ```
 {
@@ -61,13 +84,13 @@ The report presents the un-wrapped schema, i.e. any schema fragment inclusions a
 ```
 This results into the "Cumulative Name" `PropertyBlock.NestedProperty`.
 The documentation of the `PropertyBlock` object will appear in _italic_.
- 
+
 DEPRECATED properties or sub-structures are marked with ~~strike through text~~.
- 
+
 Arrays are indicated in "Cumulative Name" by `[]`.
- 
+
 In some places the schema uses the `oneOf` JSON schema keyword. The array members represent schema options or alternatives. Only one option is realized in a specific record. For the documentation the alternatives are listed in the "Parent Type" column with the `oneOf[n]` label; "n" represents the running number of the option in the `oneOf` array.
- 
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -9,13 +9,46 @@ The type of vertical distance of a point in a well relative to a defined referen
 * Schema status: PUBLISHED
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
+* **Superseded by** &rarr; [`osdu:wks:reference-data--VerticalMeasurementPath:1.0.1`](VerticalMeasurementPath.1.0.1.md)
+* **Migration Guide** [`osdu:wks:reference-data--VerticalMeasurementPath:1.0.0` &rarr; `osdu:wks:reference-data--VerticalMeasurementPath:1.0.1`](../../Guides/MigrationGuides/M15/VerticalMeasurementPath.1.0.0.md)
 * Link to &rarr; [Authoring Schema VerticalMeasurementPath.1.0.0.json](../../Authoring/reference-data/VerticalMeasurementPath.1.0.0.json)
 * Link to &rarr; [Generated Schema VerticalMeasurementPath.1.0.0.json](../../Generated/reference-data/VerticalMeasurementPath.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource VerticalMeasurementPath.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//reference-data/VerticalMeasurementPath.1.0.0.json)
 * Link to &rarr; [Example Record VerticalMeasurementPath.1.0.0.json](../../Examples/reference-data/VerticalMeasurementPath.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 * Link to worked examples in context &rarr; [Topic: Vertical References Usage](../../Examples/WorkedExamples/VerticalReferenceUsage/README.md)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams VerticalMeasurementPath
+
+
+## Outgoing Relationships for VerticalMeasurementPath
+
+![VerticalMeasurementPath](../_diagrams/reference-data/VerticalMeasurementPath.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## VerticalMeasurementPath Referenced by other Entities
+
+![VerticalMeasurementPath](../_diagrams/reference-data/VerticalMeasurementPath.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# VerticalMeasurementPath Properties
+
 ## 1. Table of VerticalMeasurementPath System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -85,18 +118,22 @@ The type of vertical distance of a point in a well relative to a defined referen
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-# Reference Values for VerticalMeasurementPath.1.0.0
+# Reference Values for VerticalMeasurementPath.1.0.1
 
+* **Note:** The example records refer to a newer schema version VerticalMeasurementPath.1.0.1.
 * Status: Published
 * Governance: OPEN
-* The table below shows all 3 values in the reference-values repository's manifest.
+* The table below shows all 6 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--VerticalMeasurementPath:`|Code|Name|Description|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|
-|ELEV|ELEV|Elevation|Measurement is in the positive vertical direction and therefore represents an elevation|Workbook Published/VerticalMeasurementPath.1.0.0.xlsx; commit SHA fa4e1b57.|2022-05-05T08:06:06+02:00|
-|MD|MD|Measured Depth|Measurement follows the route taken by the channel being measured and therefore represents the distance travelled|Workbook Published/VerticalMeasurementPath.1.0.0.xlsx; commit SHA fa4e1b57.|2022-05-05T08:06:06+02:00|
-|TVD|TVD|True Vertical Depth|Measurement is in the negative vertical direction and therefore represents a depth, measured from an equivalent point at the reference data directly in line vertically with the measurement location at depth.|Workbook Published/VerticalMeasurementPath.1.0.0.xlsx; commit SHA fa4e1b57.|2022-05-05T08:06:06+02:00|
+|`id` with prefix `namespace:reference-data--VerticalMeasurementPath:`|Code|Name|NameAlias[].AliasName|NameAlias[].AliasNameTypeID|NameAlias[].DefinitionOrganisationID|Description|AttributionAuthority|AttributionPublication|Source|CommitDate|InactiveIndicator|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|ELEV|~~ELEV~~|~~Elevation~~|~~ELEV~~|~~AliasNameType:Abbreviation:~~|~~StandardsOrganisation:PPDM:~~|~~DEPRECATED: Please use Code=&quot;TrueVerticalHeight&quot; with Name=&quot;TrueVerticalHeight&quot; instead. Measurement is in the positive vertical direction and therefore represents an elevation~~|~~OSDU~~|~~-~~|~~Workbook Published/VerticalMeasurementPath.1.0.1.xlsx; commit SHA 85298ec8.~~|~~2022-10-29T11:09:22+02:00~~|~~True~~|
+|MD|~~MD~~|~~Measured Depth~~|~~MD~~|~~AliasNameType:Abbreviation:~~|~~StandardsOrganisation:PPDM:~~|~~DEPRECATED: Please use Code=&quot;MeasuredDepth&quot; with Name=&quot;MeasuredDepth&quot; instead. Measured depth is the measured distance along a wellbore path from the reference point. Unless the wellbore is perfectly aligned to the vertical plane, measured depth is not strictly a vertical measurement.~~|~~OSDU~~|~~https://en.wikipedia.org/wiki/Depth_in_a_well~~|~~Workbook Published/VerticalMeasurementPath.1.0.1.xlsx; commit SHA 802adfca.~~|~~2022-10-07T10:00:55+02:00~~|~~True~~|
+|MeasuredDepth|MeasuredDepth|Measured Depth|MD|AliasNameType:Abbreviation:|StandardsOrganisation:PPDM:|Measured depth is the measured distance along a wellbore path from the reference point. Unless the wellbore is perfectly aligned to the vertical plane, measured depth is not strictly a vertical measurement.|PPDM Members|https://en.wikipedia.org/wiki/Depth_in_a_well|Workbook Published/VerticalMeasurementPath.1.0.1.xlsx; commit SHA 802adfca.|2022-10-07T10:00:55+02:00|-|
+|TrueVerticalDepth|TrueVerticalDepth|True Vertical Depth|TVD|AliasNameType:Abbreviation:|StandardsOrganisation:PPDM:|True vertical depth is the distance in the vertical plane from the horizontal plane of the reference datum to a point within a wellbore. TVD is not reported for wells that are deemed to be vertical and/or have no wellbore directional survey.|PPDM Members|https://en.wikipedia.org/wiki/Depth_in_a_well|Workbook Published/VerticalMeasurementPath.1.0.1.xlsx; commit SHA 802adfca.|2022-10-07T10:00:55+02:00|-|
+|TrueVerticalHeight|TrueVerticalHeight|True Vertical Height|ELEV, <br>Elevation|AliasNameType:Abbreviation:, <br>AliasNameType:IndustryName:|StandardsOrganisation:PPDM:, <br>StandardsOrganisation:PPDM:|True vertical height is the distance (upwards positive) in the vertical plane above the horizontal plane of the reference datum.|PPDM Members|-|Workbook Published/VerticalMeasurementPath.1.0.1.xlsx; commit SHA 85298ec8.|2022-10-29T11:09:22+02:00|-|
+|TVD|~~TVD~~|~~True Vertical Depth~~|~~TVD~~|~~AliasNameType:Abbreviation:~~|~~StandardsOrganisation:PPDM:~~|~~DEPRECATED: Please use Code=&quot;TrueVerticalDepth&quot; with Name=&quot;TrueVerticalDepth&quot; instead. True vertical depth is the distance in the vertical plane from the horizontal plane of the reference datum to a point within a wellbore. TVD is not reported for wells that are deemed to be vertical and/or have no wellbore directional survey.~~|~~OSDU~~|~~https://en.wikipedia.org/wiki/Depth_in_a_well~~|~~Workbook Published/VerticalMeasurementPath.1.0.1.xlsx; commit SHA 802adfca.~~|~~2022-10-07T10:00:55+02:00~~|~~True~~|
 
 
  
@@ -109,23 +146,16 @@ The type of vertical distance of a point in a well relative to a defined referen
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractFacilityVerticalMeasurement.1.0.0](../abstract/AbstractFacilityVerticalMeasurement.1.0.0.md) | VerticalMeasurementPathID | one |  |
 | Referred to by | [AbstractReferenceLevel.1.0.0](../abstract/AbstractReferenceLevel.1.0.0.md) | VerticalMeasurementPathID | one |  |
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
-# E-R Diagram VerticalMeasurementPath
- 
-![VerticalMeasurementPath.1.0.0](../_diagrams/reference-data/VerticalMeasurementPath.1.0.0.png)
- 
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
- 
+
 # About the Report
- 
+
 The report presents the un-wrapped schema, i.e. any schema fragment inclusions are chased and included. The nested structure of the schema is represented by a "." notation. Example:
 ```
 {
@@ -136,13 +166,13 @@ The report presents the un-wrapped schema, i.e. any schema fragment inclusions a
 ```
 This results into the "Cumulative Name" `PropertyBlock.NestedProperty`.
 The documentation of the `PropertyBlock` object will appear in _italic_.
- 
+
 DEPRECATED properties or sub-structures are marked with ~~strike through text~~.
- 
+
 Arrays are indicated in "Cumulative Name" by `[]`.
- 
+
 In some places the schema uses the `oneOf` JSON schema keyword. The array members represent schema options or alternatives. Only one option is realized in a specific record. For the documentation the alternatives are listed in the "Parent Type" column with the `oneOf[n]` label; "n" represents the running number of the option in the `oneOf` array.
- 
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

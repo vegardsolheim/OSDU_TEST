@@ -52,7 +52,10 @@ The `kind`, or schema id, consists of four parts separated by a colon `:`
    part, see above. The entity type identifier is used to constrain the target object types in relationships (via a
    regular expression value associated with the `pattern` JSON schema keyword in the schema definition).
 4. The semantic version number of the schema. This is a three-part number separated by dots `.`. See also the 
-   [semantic version website](https://semver.org).
+   [semantic version website](https://semver.org). <br>**Note:** The version number is composed of
+   `{major}.{minor}.{patch}`numbers. In OSDU the `{major}` version `"0"` is understood as an **_experimental_** schema,
+   which is by definition treated as in status `DEVELOPMENT`. It is not recommended to use such schemas in production as
+   the schema content may change in place and require re-indexing.
 
 For references to the Schema Service, please refer to [Appendix A.2 OSDU System Services](90-References.md#appendix-a2-osdu-system-services).
 
@@ -261,6 +264,17 @@ Additional context that can be captured with Technical Assurance on WPCs:
 * **'EffectiveDate'** - Date for when the Technical Assurance value was determined
 * **'Comment'** - Any additional context for the determination of Technical Assurance
 
+The array usage of the [AbstractTechnicalAssurance](../../E-R/abstract/AbstractTechnicalAssurance.1.0.0.md) in 
+[AbstractWPCGroupType](../../E-R/abstract/AbstractWPCGroupType.1.0.0.md) implies the possibility of contradicting 
+`data.TechnicalAssurances[]` members. 
+
+**Recommendation:**
+
+> When there are multiple perspectives for TechnicalAssurance and they are in conflict with one another, the operator's
+> business process is responsible to resolve disagreements/conflicts. In these cases, applications should present the
+> context to the data consumer and the consumer will need to make a determination on the overall quality or trust for a
+> record.
+
 ### 6.3.3 Example Use Cases
 
 Below are a few example use cases on when providing additional context for Technical Assurance could be needed. They are
@@ -346,7 +360,7 @@ Only 6 of the 45 seismic volumes are recommended for this use and were indicated
 **Use Case 3**: The seismic interpreter wants to use the latest trusted seismic volumes that have been generated and
 finalized for stratigraphic analysis to compute the thickness of the reservoirs.
 
-Only 3 of the 45 volumes were identified and recommended for this use (Quad Phase Near to Mid Stack for example) and
+Only 3 of the 45 volumes were identified and recommended for this use (Quad Phase Near to Mid-Stack for example) and
 although the seismic volumes capture the thicknesses of reservoirs, they are not recommended for general seismic
 interpretation for creating regional horizons/surfaces. This was indicated by the following Technical Assurance update
 on a PersistentCollection record.
@@ -403,6 +417,283 @@ recommended to be used by the Stratigrapher for wellbore stratigraphy.
 | `TechnicalAssuranceTypeID` | Trusted                                                                                    |
 | `AcceptableUsage`          | `WorkflowUsage`: Final Drilling Report <br>`WorkflowPersona`: Operations Geologist         |
 | `UnacceptableUsage`        | `WorkflowUsage`: Wellbore Stratigraphy Interpretation <br>`WorkflowPersona`: Stratigrapher |
+
+---
+
+## 6.4 How to form Relationships
+
+### 6.4.1 Relationship Property Definition in the Schema
+
+Relationships in OSDU are defined as string properties. Generally, OSDU expects relationships to specific target types.
+Example: WellLog refers to the 'parent' Wellbore via the `data.WellboreID` string property. Expand the example section 
+below and notice:
+
+1. Property name definition `WellboreID` — OSDU convention is to suffix relationships with `ID` or to-many relationships
+   with suffix `IDs`.
+2. Property `type` is defined as `string`.
+3. A `pattern` definition with a regex expression to validate the correctness of the target object during schema
+   validation.
+4. A proprietary OSDU JSON schema extension tag `x-osdu-relationship`, (more details in [Appendix D.3.2 `x-osdu-relationship` - Relationship Decorators](93-OSDU-Schemas.md#appendix-d32-x-osdu-relationship-relationship-decorators))
+
+<details>
+
+<summary markdown="span">WellLog relationship to parent Wellbore.</summary>
+
+<OsduImportJSON>[WellLog, Full](../../Generated/work-product-component/WellLog.1.2.0.json#only.properties.data.allOf[3].properties.WellboreID)</OsduImportJSON>
+
+```json
+{
+  "properties": {
+    "data": {
+      "allOf": {
+        "properties": {
+          "WellboreID": {
+            "type": "string",
+            "description": "The Wellbore where the Well Log Work Product Component was recorded",
+            "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Wellbore:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+            "x-osdu-relationship": [
+              {
+                "GroupType": "master-data",
+                "EntityType": "Wellbore"
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}
+```
+
+</details>
+
+Further example sections below: 
+<details>
+
+<summary markdown="span">A to-many relationship from SeismicHorizon to many SeismicLineGeometry instances.</summary>
+
+<OsduImportJSON>[SeismicHorizon, Full](../../Generated/work-product-component/SeismicHorizon.1.1.0.json#only.properties.data.allOf[4].properties.SeismicLineGeometryIDs)</OsduImportJSON>
+
+```json
+{
+  "properties": {
+    "data": {
+      "allOf": {
+        "properties": {
+          "SeismicLineGeometryIDs": {
+            "type": "array",
+            "title": "Seismic Line Geometry IDs",
+            "description": "The list of explicit 2D seismic line geometries overriding any definitions inferred from Seismic2DInterpretationSet. If empty and Seismic2DInterpretationSetID is populated, Seismic2DInterpretationSet.SeismicLineGeometries[].SeismicLineGeometryID apply.",
+            "items": {
+              "type": "string",
+              "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-SeismicLineGeometry:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+              "x-osdu-relationship": [
+                {
+                  "GroupType": "work-product-component",
+                  "EntityType": "SeismicLineGeometry"
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  }
+}
+```
+
+</details>
+
+<details>
+
+<summary markdown="span">A relationship to specific, but multiple target types.</summary>
+
+<OsduImportJSON>[StratigraphicUnitInterpretation, Full](../../Generated/work-product-component/StratigraphicUnitInterpretation.1.0.0.json#only.properties.data.allOf[5].properties.FeatureID)</OsduImportJSON>
+
+```json
+{
+  "properties": {
+    "data": {
+      "allOf": {
+        "properties": {
+          "FeatureID": {
+            "type": "string",
+            "title": "Local Rock Volume Feature ID",
+            "description": "The reference to a local rock volume feature, to which this interpretation is associated.",
+            "example": "namespace:work-product-component--LocalRockVolumeFeature:85348741-3433-406B-9189-22B298C2A2D2:",
+            "pattern": "^[\\w\\-\\.]+:(master-data\\-\\-RockVolumeFeature|work-product-component\\-\\-LocalRockVolumeFeature):[\\w\\-\\.\\:\\%]+:[0-9]*$",
+            "x-osdu-relationship": [
+              {
+                "GroupType": "master-data",
+                "EntityType": "RockVolumeFeature"
+              },
+              {
+                "GroupType": "work-product-component",
+                "EntityType": "LocalRockVolumeFeature"
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}
+```
+
+</details>
+
+<details>
+
+<summary markdown="span">AbstractWorkProductComponent relationship to any target type: <code>LineageAssertions[].ID</code>.</summary>
+
+<OsduImportJSON>[WellLog, Full](../../Generated/abstract/AbstractWorkProductComponent.1.1.0.json#only.properties.LineageAssertions)</OsduImportJSON>
+
+```json
+{
+  "properties": {
+    "LineageAssertions": {
+      "type": "array",
+      "description": "Defines relationships with other objects (any kind of Resource) upon which this work product component depends.  The assertion is directed only from the asserting WPC to ancestor objects, not children.  It should not be used to refer to files or artefacts within the WPC -- the association within the WPC is sufficient and Artefacts are actually children of the main WPC file. They should be recorded in the data.Artefacts[] array.",
+      "x-osdu-indexing": {
+        "type": "flattened"
+      },
+      "items": {
+        "type": "object",
+        "title": "LineageAssertion",
+        "description": "Defines relationships with other objects (any kind of Resource) upon which this work product component depends.  The assertion is directed only from the asserting WPC to ancestor objects, not children.  It should not be used to refer to files or artefacts within the WPC -- the association within the WPC is sufficient and Artefacts are actually children of the main WPC file. They should be recorded in the data.Artefacts[] array.",
+        "properties": {
+          "ID": {
+            "type": "string",
+            "description": "The object reference identifying the DIRECT, INDIRECT, REFERENCE dependency.",
+            "pattern": "^[\\w\\-\\.]+:[\\w\\-\\.]+:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+            "x-osdu-relationship": []
+          },
+          "LineageRelationshipType": {
+            "type": "string",
+            "description": "Used by LineageAssertion to describe the nature of the line of descent of a work product component from a prior Resource, such as DIRECT, INDIRECT, REFERENCE.  It is not for proximity (number of nodes away), it is not to cover all the relationships in a full ontology or graph, and it is not to describe the type of activity that created the asserting WPC.  LineageAssertion does not encompass a full provenance, process history, or activity model.",
+            "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-LineageRelationshipType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+            "x-osdu-relationship": [
+              {
+                "GroupType": "reference-data",
+                "EntityType": "LineageRelationshipType"
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}
+```
+
+</details>
+
+### 6.4.2 Relationship Values in Records
+
+OSDU uses the following convention to encode relationships in Storage data records:
+
+```text
+{{record-id}}:{{record-version}}    for a references to specific record versions, or
+{{record-id}}:                      for the latest version of the target reference
+                                    Mind the training colon :
+```
+
+where 
+* `{{record-id}}` is the target record's `id` (system property); see [6.1.1 Record `id`](#611-record-id), and
+* `{{record-version}}` is the target record's `version` (system property); see [6.1.3 Record `version`](#613-record-version).
+
+Following the different relationship definitions in the schema above, below the corresponding record examples:
+
+<details>
+
+<summary markdown="span">WellLog relationship to parent Wellbore in an example record.</summary>
+
+<OsduImportJSON>[WellLog, Full](../../Examples/WorkedExamples/SeismicWellTie/records/WellLog.Synthetic.json#only.data.WellboreID)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "WellboreID": "partition-id:master-data--Wellbore:1013:"
+  }
+}
+```
+
+</details>
+
+<details>
+
+<summary markdown="span">A to-many relationship from SeismicHorizon to many SeismicLineGeometry instances in a record.</summary>
+
+<OsduImportJSON>[SeismicHorizon, Full](../../Examples/WorkedExamples/_Guide/SeismicHorizonFragment.json#only.data.SeismicLineGeometryIDs[])</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "SeismicLineGeometryIDs": [
+      "partition-id:work-product-component--SeismicLineGeometry:1ef722bb-09e3-439b-81dc-847b41eb2cbd:",
+      "partition-id:work-product-component--SeismicLineGeometry:005da015-8148-4de6-bd31-f8ea6dfb743a:",
+      "partition-id:work-product-component--SeismicLineGeometry:f868d4b2-191f-4066-b78e-10bc4f56547d:",
+      "partition-id:work-product-component--SeismicLineGeometry:d173abce-e684-40ce-a631-d592088790bc:",
+      "partition-id:work-product-component--SeismicLineGeometry:b93b79bb-8abb-44c1-adc4-07d61fcee5de:",
+      "partition-id:work-product-component--SeismicLineGeometry:6cd50524-19bf-46a6-bce1-d4a5dc5d7686:"
+    ]
+  }
+}
+```
+
+</details>
+
+<details>
+
+<summary markdown="span">A relationship to specific, but multiple target types - single choice in record.</summary>
+
+<OsduImportJSON>[StratigraphicUnitInterpretation, Full](../../Examples/WorkedExamples/Reservoir Data/Stratigraphy/Rank2/1-Sola.json#only.data.FeatureID)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "FeatureID": "partition-id:work-product-component--LocalRockVolumeFeature:Sola-:"
+  }
+}
+```
+
+</details>
+
+<details>
+
+<summary markdown="span">WellLog record with 3 relationships to any target type: <code>LineageAssertions[].ID</code>.</summary>
+
+<OsduImportJSON>[WellLog, Full](../../Examples/WorkedExamples/SeismicWellTie/records/WellLog.Synthetic.json#only.data.LineageAssertions[])</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "LineageAssertions": [
+      {
+        "ID": "partition-id:work-product-component--WellLog:Impedance--RC:",
+        "LineageRelationshipType": "partition-id:reference-data--LineageRelationshipType:Direct:"
+      },
+      {
+        "ID": "partition-id:work-product-component--WellLog:Ricker40:",
+        "LineageRelationshipType": "partition-id:reference-data--LineageRelationshipType:Direct:"
+      },
+      {
+        "ID": "partition-id:work-product-component--Activity:Synthetic-Example:",
+        "LineageRelationshipType": "partition-id:reference-data--LineageRelationshipType:Reference:"
+      }
+    ]
+  }
+}
+```
+
+</details>
+
+The examples above all use references to the latest version. Explicit version specification is optional for all OSDU
+relationships, except for the legal relationship in `ancestry.parents[]`, here the parent records'
+`id` and `version` are required : `{{record-id}}:{{record-version}}`. See also 
+[6.1.8 Record `ancestry`](#618-record-ancestry).
+
+> **_Mind the trailing colon for relationships to the latest record version!_**
 
 ---
 

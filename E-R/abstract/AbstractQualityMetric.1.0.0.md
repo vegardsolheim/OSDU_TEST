@@ -11,9 +11,40 @@ Generic quality metric schema fragment containing the universal properties for d
 * **Migration Guide** [`osdu:wks:AbstractQualityMetric:1.0.0` &rarr; `osdu:wks:AbstractQualityMetric:1.1.0`](../../Guides/MigrationGuides/M12/AbstractQualityMetric.1.0.0.md)
 * Link to &rarr; [Authoring Schema AbstractQualityMetric.1.0.0.json](../../Authoring/abstract/AbstractQualityMetric.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractQualityMetric.1.0.0.json](../../Generated/abstract/AbstractQualityMetric.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource AbstractQualityMetric.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//abstract/AbstractQualityMetric.1.0.0.json)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams AbstractQualityMetric
+
+
+## Outgoing Relationships for AbstractQualityMetric
+
+![AbstractQualityMetric](../_diagrams/abstract/AbstractQualityMetric.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## AbstractQualityMetric Referenced by other Entities
+
+![AbstractQualityMetric](../_diagrams/abstract/AbstractQualityMetric.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# AbstractQualityMetric Properties
+
 ## Table of AbstractQualityMetric Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -41,17 +72,9 @@ Generic quality metric schema fragment containing the universal properties for d
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
-# E-R Diagram AbstractQualityMetric
- 
-![AbstractQualityMetric.1.0.0](../_diagrams/abstract/AbstractQualityMetric.1.0.0.png)
- 
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
- 
+
 # About the Report
- 
+
 The report presents the un-wrapped schema, i.e. any schema fragment inclusions are chased and included. The nested structure of the schema is represented by a "." notation. Example:
 ```
 {
@@ -62,13 +85,13 @@ The report presents the un-wrapped schema, i.e. any schema fragment inclusions a
 ```
 This results into the "Cumulative Name" `PropertyBlock.NestedProperty`.
 The documentation of the `PropertyBlock` object will appear in _italic_.
- 
+
 DEPRECATED properties or sub-structures are marked with ~~strike through text~~.
- 
+
 Arrays are indicated in "Cumulative Name" by `[]`.
- 
+
 In some places the schema uses the `oneOf` JSON schema keyword. The array members represent schema options or alternatives. Only one option is realized in a specific record. For the documentation the alternatives are listed in the "Parent Type" column with the `oneOf[n]` label; "n" represents the running number of the option in the `oneOf` array.
- 
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -1,3 +1,4 @@
+import contextlib
 import os
 import copy
 from typing import Tuple, Union
@@ -18,6 +19,7 @@ class Constants(object):
     BOOLEAN = 'boolean'
     ALL_OF = 'allOf'
     ONE_OF = 'oneOf'
+    ANY_OF = 'anyOf'
     TYPE = 'type'
     OBJECT = 'object'
     ARRAY = 'array'
@@ -25,6 +27,8 @@ class Constants(object):
     FORMAT = 'format'
     EXAMPLE = 'example'
     PROPERTIES = 'properties'
+    ADDITIONAL_PROPERTIES = 'additionalProperties'
+    PATTERN_PROPERTIES = 'patternProperties'
     REQUIRED = 'required'
     TITLE = 'title'
     DESCRIPTION = 'description'
@@ -46,11 +50,14 @@ class Constants(object):
     MANIFESTS_FOLDER = ['Manifests']
     EXAMPLES_FOLDER = ['Examples']
     WORKED_EXAMPLES_FOLDER = ['Examples', 'WorkedExamples']
+    WORKED_EXAMPLES_GUIDE_FOLDER = [*WORKED_EXAMPLES_FOLDER, '_Guide']
     MIGRATION_FOLDER = ['Guides', 'MigrationGuides']
     REFERENCE_VALUES_REPO = os.getenv('REFERENCE_VALUES_REPO')
     PROPOSAL_TEMPLATE = 'Proposals_Template.xlsx'
     ER_FOLDER = ['E-R']
     DIAGRAMS_FOLDER = '_diagrams'
+    GEO_JSON_OSDU_PROPERTIES = 'GeoJsonWithOsduProperties'
+    ANY_CRS_GEO_JSON_OSDU_PROPERTIES = 'AnyCrsGeoJsonWithOsduProperties'
     RESOURCES = 'AbstractSystemProperties.1.0.0.json'
     COMMON_RESOURCES = {D_REF: '../abstract/AbstractCommonResources.1.0.0.json'}
     LICENSE_TEXT = 'License.txt'
@@ -61,6 +68,7 @@ class Constants(object):
     SYS_DATA = 'data'
     SYS_LEGAL = 'legal'
     SYS_ACL = 'acl'
+    INACTIVE_INDICATOR = 'InactiveIndicator'
     GROUP_TYPES = [
         'master-data',
         'work-product',
@@ -116,6 +124,7 @@ class Constants(object):
     ANY_GROUP_ENTITY_PATTERN_PREFIX = '[\\w\\-\\.]*'
     ANY_KIND_PATTERN = '^[\\w\\-\\.]+:[\\w\\-\\.]+:[\\w\\-\\.]+:[0-9]+.[0-9]+.[0-9]+$'
     ANY_KIND_PATTERN_OPT_SEMVER = '^[\\w\\-\\.]+:[\\w\\-\\.]+:[\\w\\-\\.]+:([0-9]+)?(\\.)?([0-9]+)?(\\.)?([0-9]+)?$'
+    ANY_REFERENCE_DATA_KIND = '^[\\w\\-\\.]+:[\\w\\-\\.]+:reference-data--[\\w\\-\\.]+:([0-9]+)?(.[0-9]+)?(.[0-9]+)?$'
     WILDCARD = '*'
     CARDINALITY_MANY = WILDCARD
     SURROGATE_KEY = '(surrogate-key:.+|'
@@ -125,6 +134,8 @@ class Constants(object):
     ENTITY_TYPE_LABEL = 'EntityType'
     SIDE_CAR_TO_REF = 'SideCarToPropertyName'
     DOLLAR_ID = 'https://schema.osdu.opengroup.org/json/{}/{}.{}.json'
+    COMMUNITY_RESOURCES = 'https://community.opengroup.org/osdu/data/data-definitions/-/tree' \
+                          '/master/SchemaRegistrationResources/shared-schemas/osdu/'
     SCHEMA_FILE_NAME = '{}.{}.json'
     JSON_SCHEMA_VERSION = "http://json-schema.org/draft-07/schema#"
     DUMMY_DATA_BLOCK = {TYPE: OBJECT,
@@ -166,12 +177,12 @@ class Constants(object):
     X_SUPPORTED_FORMATS = 'x-osdu-supported-file-formats'
     X_SIDE_CAR = 'x-osdu-side-car-type-to'
     ABSTRACT_SPATIAL_LOCATION = 'AbstractSpatialLocation'
+    # ABSTRACTIONS is for schema generation; only add new abstractions (not existing ones)
     ABSTRACTIONS = {'AbstractWPCActivity': 'Activity',
                     'AbstractProjectActivity': 'Activity',
                     'AbstractReferenceType': 'ReferenceType',
                     'AbstractWPCGroupType': 'WorkProductComponent',
                     'AbstractProject': 'Project',
-                    'AbstractSurvey': 'Survey',
                     'AbstractDataset': 'Dataset',
                     'AbstractFile': 'File',
                     'AbstractFileCollection': 'FileCollection'}  # they don't necessarily exist as type
@@ -188,6 +199,9 @@ class Constants(object):
     VIRTUAL_DEFAULT_LOCATION = 'data.VirtualProperties.DefaultLocation'
     VIRTUAL_PRIORITY = 'priority'
     PATH = 'path'
+    # Exception property names
+    JOLT_CONFIGURATIONS = 'JoltConfigurations'
+    EXPECTED = 'ExpectedResults'
     # frequently used
     TOC_ANCHOR = '<a name="TOC"></a>'
     BACK_TO_TOC = '[Back to TOC](#TOC)'
@@ -231,8 +245,9 @@ class Constants(object):
     def unpack_pattern(in_pattern: str) -> Tuple[list, list]:
         group_types = []
         entity_types = []
-        if in_pattern is None or in_pattern == Constants.ANY_KIND_PATTERN or \
-                in_pattern == Constants.ANY_KIND_PATTERN_OPT_SEMVER:
+        if in_pattern is None or in_pattern in [Constants.ANY_KIND_PATTERN,
+                                                Constants.ANY_REFERENCE_DATA_KIND,
+                                                Constants.ANY_KIND_PATTERN_OPT_SEMVER]:
             return group_types, entity_types
         elif in_pattern == Constants.ANY_RECORD_ID_PATTERN:
             group_types.append(Constants.ANY_GROUP)
@@ -352,75 +367,60 @@ class Constants(object):
 
     @staticmethod
     def is_schema_a_reference_data_type(schema: dict) -> bool:
-        try:
+        with contextlib.suppress(KeyError):
             for prp in schema[Constants.PROPERTIES][Constants.SYS_DATA][Constants.ALL_OF]:
                 if Constants.D_REF in prp and 'AbstractReferenceType' in prp[Constants.D_REF]:
                     return True
-        except KeyError:
-            pass
         return False
 
     @staticmethod
     def get_group_type(schema: dict) -> str:
-        try:
+        with contextlib.suppress(KeyError):
             kind = schema[Constants.X_SCHEMA_SOURCE]
             if Constants.SEPARATOR_UNESCAPED in kind.split(':')[2]:
                 return kind.split(':')[2].split(Constants.SEPARATOR_UNESCAPED)[0]
-        except KeyError:
-            pass
         return ''
 
     @staticmethod
     def get_entity_type(schema: dict) -> str:
-        try:
+        with contextlib.suppress(KeyError):
             kind = schema[Constants.X_SCHEMA_SOURCE]
-            if Constants.SEPARATOR_UNESCAPED in kind.split(':')[2]:
-                return kind.split(':')[2].split(Constants.SEPARATOR_UNESCAPED)[1]
-            else:
-                return kind.split(':')[2]
-        except KeyError:
-            pass
+            return kind.split(':')[2].split(Constants.SEPARATOR_UNESCAPED)[1] \
+                if Constants.SEPARATOR_UNESCAPED in kind.split(':')[2] \
+                else kind.split(':')[2]
         return ''
 
     @staticmethod
     def get_semantic_version(schema: dict) -> str:
-        try:
+        with contextlib.suppress(KeyError):
             kind = schema[Constants.X_SCHEMA_SOURCE]
             return kind.split(':')[3]
-        except KeyError:
-            pass
         return ''
 
     @staticmethod
     def get_kind(schema: dict) -> str:
-        try:
+        with contextlib.suppress(KeyError):
             return schema[Constants.X_SCHEMA_SOURCE]
-        except KeyError:
-            pass
         return ''
 
     @staticmethod
     def is_storage_kind(schema: dict) -> bool:
-        try:
+        with contextlib.suppress(KeyError):
             group = Constants.get_group_type(schema)
             if group != '':
                 return group not in Constants.NO_SYSTEM_PROPERTIES_GROUP_TYPES
-        except KeyError:
-            pass
         return False
 
     @staticmethod
     def get_governance_model(schema: dict) -> str:
         if Constants.is_schema_a_reference_data_type(schema):
-            try:
+            with contextlib.suppress(KeyError):
                 return schema.get(Constants.X_GOVERNANCE_MODEL, 'LOCAL')
-            except KeyError:
-                pass
         return ''
 
     @staticmethod
     def get_governance_authorities(schema: dict) -> list:
-        try:
+        with contextlib.suppress(KeyError):
             kind = Constants.get_kind(schema)
             group = Constants.get_group_type(schema)
             generic = f'{Constants.DEFAULT_KIND_AUTHORITY}:{Constants.WKS}:{group}{Constants.SEPARATOR_UNESCAPED}'
@@ -430,8 +430,6 @@ class Constants(object):
                 return schema.get(Constants.X_GOVERNANCE_AUTHORITIES, Constants.DEFAULT_AUTHORITY)
             elif kind.startswith(Constants.DATA_COLLECTION_KIND) or kind.startswith(Constants.MANIFEST_KIND):
                 return Constants.DEFAULT_AUTHORITY
-        except KeyError:
-            pass
         return []
 
     @staticmethod
@@ -445,3 +443,22 @@ class Constants(object):
     def entity_name_from_entity_version(entity_version: str) -> str:
         parts = entity_version.split('.')
         return '.'.join(parts[:-3]) if len(parts) > 3 else entity_version
+
+    @staticmethod
+    def entity_version_from_kind(kind: str) -> str:
+        entity_type = kind.split(':')[2].split(Constants.SEPARATOR_UNESCAPED)[-1]
+        version = kind.split(':')[3]
+        return f'{entity_type}.{version}'
+
+    @staticmethod
+    def major_version_from_kind(kind: str) -> str:
+        if kind == Constants.SYSTEM_PROPERTIES_KIND:
+            return '1'
+        return kind.split(':')[-1].split('.')[0]
+
+    @staticmethod
+    def doc_abstractions() -> dict:
+        abstractions = copy.deepcopy(Constants.ABSTRACTIONS)
+        abstractions['AbstractMaster'] = 'MasterData'
+        return abstractions
+

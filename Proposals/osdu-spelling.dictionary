@@ -16,6 +16,7 @@ annums
 aou
 asar
 asg
+astm
 auth
 autotracked
 avg
@@ -24,6 +25,8 @@ b
 baid
 barite
 bbox
+benchmarking
+bh
 bha
 bicubic
 binning
@@ -44,6 +47,7 @@ bwoc
 bwow
 c
 cc
+ccl
 ccs
 cdpx
 cec
@@ -124,6 +128,7 @@ eml
 emw
 endian
 endianness
+endpoints
 energistics
 enum
 enumerations
@@ -188,6 +193,7 @@ iana
 iaxis
 ics
 ijk
+incl
 incompliant
 increment
 indexable
@@ -216,12 +222,14 @@ jobset
 json
 k
 kb
+kg
 kickoff
 kirchhoff
 klinkenberg
 kompsat
 kr
 l
+lahee
 lb
 lbc
 lbs
@@ -233,6 +241,7 @@ lithological
 lithology
 lithostratigraphic
 lithostratigraphy
+lossrate
 lossy
 lpsa
 ls
@@ -260,6 +269,7 @@ monikers
 monotonic
 monotonically
 mph
+mpp
 msl
 mudline
 multilook
@@ -302,6 +312,7 @@ pb
 pc
 pdf
 pentane
+perfs
 persistable
 petrophysical
 petrophysicist
@@ -337,6 +348,7 @@ pswc
 pv
 pvt
 pwls
+qc
 radarsat
 raster
 ravinement
@@ -364,6 +376,7 @@ rulebase
 ruleset
 s
 sarid
+scalability
 schemas
 schlumberger
 segy
@@ -380,6 +393,7 @@ shx
 slabbed
 slackoff
 slb
+smtp
 southing
 sp
 spacings
@@ -389,7 +403,9 @@ spline
 srd
 srn
 ss
+ssl
 st
+starttls
 std
 steerable
 stewarding
@@ -421,6 +437,7 @@ tif
 timestamp
 titration
 tl
+tls
 tol
 topdrive
 topologically
@@ -441,7 +458,9 @@ twt
 uad
 uint
 unconformable
+unconformity
 underbalance
+underbalanced
 undrilled
 unevaluated
 unihead
@@ -495,6 +514,7 @@ wireline
 witsml
 wks
 wkt
+wl
 wlbr
 wob
 workflows

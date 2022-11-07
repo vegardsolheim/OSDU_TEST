@@ -5,6 +5,7 @@ from typing import Union
 
 from Scripts.Constants import Constants
 from Scripts.Utility import Utility
+from Scripts.Logger import Logger
 from Scripts.EntityDependencies import EntityDependencies
 
 
@@ -43,6 +44,7 @@ class MigrationGuideInventory(object):
         if MigrationGuideInventory.INVENTORY is None:
             MigrationGuideInventory()
         if guides := MigrationGuideInventory.INVENTORY.get(kind):
+            parts = {}
             for guide in guides:
                 fr_kind = guide.get(MigrationGuideInventory.FROM_SCHEMA)
                 to_kind = guide.get(MigrationGuideInventory.TO_SCHEMA)
@@ -50,9 +52,14 @@ class MigrationGuideInventory(object):
                 if fr_kind and to_kind and guide_md:
                     rel_g_md = pathlib.Path(os.path.relpath(guide_md, os.path.dirname(reference_path))).as_posix()
                     if fr_kind == to_kind:
-                        lines.append(f'* **Migration Guide** [`{fr_kind}`]({rel_g_md})')
+                        line = f'* **Migration Guide** [`{fr_kind}`]({rel_g_md})'
+                        idx = 0
                     else:
-                        lines.append(f'* **Migration Guide** [`{fr_kind}` &rarr; `{to_kind}`]({rel_g_md})')
+                        line = f'* **Migration Guide** [`{fr_kind}` &rarr; `{to_kind}`]({rel_g_md})'
+                        idx = 0 if kind == to_kind else 1
+                    parts[idx] = line
+            for key in sorted(parts.keys()):
+                lines.append(parts[key])
         return lines
 
     @staticmethod
@@ -64,7 +71,7 @@ class MigrationGuideInventory(object):
         with open(md_path, encoding=Constants.UTF8) as f:
             content = f.read()
         for line in content.split('\n'):
-            if to_kind := MigrationGuideInventory.__extract_kind_from_md_header(line, name):
+            if to_kind := MigrationGuideInventory.__extract_kind_from_md_header(line, name, os.path.basename(md_path)):
                 from_kind = MigrationGuideInventory.__kind_from_md_path(md_path)
                 return {MigrationGuideInventory.FROM_SCHEMA: from_kind,
                         MigrationGuideInventory.TO_SCHEMA: to_kind,
@@ -77,16 +84,20 @@ class MigrationGuideInventory(object):
         return EntityDependencies.ENTITY_DEPENDENCIES[entity].get(Constants.SYS_KIND)
 
     @staticmethod
-    def __extract_kind_from_md_header(line: str, name_to_search: str) -> Union[str, None]:
+    def __extract_kind_from_md_header(line: str, name_to_search: str, md_file: str) -> Union[str, None]:
         if line.startswith('# '):
             words = line.split()
             for word in words:
                 if 'osdu:wks:' in word:
                     fragment = word.replace('`', '') if name_to_search in word else None
-                    links = dict(MigrationGuideInventory.INLINE_LINK_RE.findall(fragment))
-                    for key, value in links.items():
-                        return key
-                    return fragment
+                    if fragment is not None:
+                        links = list(MigrationGuideInventory.INLINE_LINK_RE.findall(fragment))
+                        for key, value in links:
+                            return key
+                        return fragment
+                    else:
+                        Logger.log_error_or_warning(f'Suspected Migration Guide issue: '
+                                                    f'{name_to_search} not in "{word}"; file name: {md_file}')
         return None
 
     def __add_to_readme_to_dictionary(self, kinds_n_md: Union[dict, None], md: str):
