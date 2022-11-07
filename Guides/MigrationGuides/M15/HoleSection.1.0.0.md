@@ -12,7 +12,7 @@ to align the usage with e.g. WellLog, RockSample and other types, which carry a 
 an [AbstractFacilityVerticalMeasurement](../../../E-R/abstract/AbstractFacilityVerticalMeasurement.1.0.0.md) schema
 fragment.
 
-M13 adds the `VerticalMeasurement` property.
+M15 adds the `VerticalMeasurement` property:
 
 | Cumulative Name                                                                                                                             | Value Type | Description                                                                                     | Migration                                                                                                                                                                                                                                           |
 |---------------------------------------------------------------------------------------------------------------------------------------------|------------|-------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -25,6 +25,6 @@ M13 adds the `VerticalMeasurement` property.
 
 # Links
 
-* [Back to Milestone](README.md)
+* [Back to Milestone](../M13/README.md)
 * [Back to Migration Guides](../README.md)
 * [Back to Guides](../../README.md)

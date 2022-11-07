@@ -37,6 +37,7 @@ SeismicBinGrid  →  ABCDBinGridSpatialLocation.AsIngestedCoordinates.VerticalCo
 }
 abstract "AbstractFacilityVerticalMeasurement" <<abstract>> {
 Coring  →  VerticalMeasurement.VerticalCRSID
+HoleSection  →  VerticalMeasurement.VerticalCRSID
 IsolatedInterval  →  VerticalMeasurement.VerticalCRSID
 PPFGDataset  →  VerticalMeasurement.VerticalCRSID
 PerforationInterval  →  VerticalMeasurement.VerticalCRSID

@@ -31,6 +31,7 @@ package "abstract Entities" as Abstract <<frame>>
 {
 abstract "AbstractFacilityVerticalMeasurement" <<abstract>> {
 Coring  →  VerticalMeasurement.VerticalReferenceEntityID
+HoleSection  →  VerticalMeasurement.VerticalReferenceEntityID
 IsolatedInterval  →  VerticalMeasurement.VerticalReferenceEntityID
 PPFGDataset  →  VerticalMeasurement.VerticalReferenceEntityID
 PerforationInterval  →  VerticalMeasurement.VerticalReferenceEntityID
