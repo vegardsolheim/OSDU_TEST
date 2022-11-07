@@ -1,5 +1,5 @@
 {
-  "x-osdu-review-status": "Pending",
+  "x-osdu-review-status": "Accepted",
   "$id": "https://schema.osdu.opengroup.org/json/master-data/OperationsReport.1.2.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "OperationsReport",
@@ -722,7 +722,7 @@
               "MeasuredDepth": {
                 "type": "number",
                 "title": "Measured Depth",
-                "description": "The measured depth to the activity/operation.",
+                "description": "DEPRECATED: The measured depth to the activity/operation.  Use ActivityMDBase instead.",
                 "x-osdu-frame-of-reference": "UOM:length",
                 "x-osdu-attribution-authority": "The Open Group",
                 "x-osdu-attribution-publication": "The OSDU Data Platform",
@@ -731,7 +731,7 @@
               "TVD": {
                 "type": "number",
                 "title": "TVD",
-                "description": "True vertical depth to the activity/operation.",
+                "description": "DEPRECATED: True vertical depth to the activity/operation. Use ActivityTVDBase instead.",
                 "x-osdu-frame-of-reference": "UOM:length",
                 "x-osdu-attribution-authority": "The Open Group",
                 "x-osdu-attribution-publication": "The OSDU Data Platform",

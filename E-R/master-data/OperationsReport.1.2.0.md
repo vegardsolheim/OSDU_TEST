@@ -3,10 +3,10 @@
 
 [[_TOC_]]
 
-# OperationsReport [Status: Pending]
+# OperationsReport [Status: Accepted]
 A standard report of all drilling, completion or well work events conducted on a well during a given period, usually a 24-hour day.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--OperationsReport:1.2.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * **Migration Guide** [`osdu:wks:master-data--OperationsReport:1.1.0` &rarr; `osdu:wks:master-data--OperationsReport:1.2.0`](../../Guides/MigrationGuides/M15/OperationsReport.1.1.0.md)
 * Link to &rarr; [Proposal workbook OperationsReport.1.2.0.xlsx](../../Proposals/master-data/OperationsReport.1.2.0.xlsx) — (the link is only navigable in the Member GitLab)
@@ -210,8 +210,8 @@ A standard report of all drilling, completion or well work events conducted on a
 |data.OperationsActivity[].StartDateTime| |string|optional|Start Date Time|Date and time that activities started.|(No pattern)|date-time|DateTime|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.OperationsActivity[].EndDateTime| |string|optional|End Date Time|Date and time that activities ended.|(No pattern)|date-time|DateTime|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.OperationsActivity[].ActualDuration| |number|optional|Actual Duration|Actual duration of the activity.|(No pattern)|(No format)|UOM:time|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.OperationsActivity[].MeasuredDepth| |number|optional|Measured Depth|The measured depth to the activity/operation.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.OperationsActivity[].TVD| |number|optional|TVD|True vertical depth to the activity/operation.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|~~data.OperationsActivity[].MeasuredDepth~~| |~~number~~|~~optional~~|~~Measured Depth~~|~~DEPRECATED: The measured depth to the activity/operation.  Use ActivityMDBase instead.~~|~~(No pattern)~~|~~(No format)~~|~~UOM:length~~|~~(No indexing hint)~~|~~(Not derived)~~|~~(No natural key)~~|~~(No example)~~|
+|~~data.OperationsActivity[].TVD~~| |~~number~~|~~optional~~|~~TVD~~|~~DEPRECATED: True vertical depth to the activity/operation. Use ActivityTVDBase instead.~~|~~(No pattern)~~|~~(No format)~~|~~UOM:length~~|~~(No indexing hint)~~|~~(Not derived)~~|~~(No natural key)~~|~~(No example)~~|
 |data.OperationsActivity[].Phase| |string|optional|Phase|Phase refers to a large activity classification, e.g., drill surface hole.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.OperationsActivity[].ActivityCodeID &rarr; [ActivityCode](../reference-data/ActivityCode.1.0.0.md)| |string|optional|Activity Code|The activity code of the activity|<code>^[\w\-\.]+:reference-data\-\-ActivityCode:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [ActivityCode](../reference-data/ActivityCode.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.OperationsActivity[].DetailActivity| |string|optional|Detail Activity|Custom string to further define an activity.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|

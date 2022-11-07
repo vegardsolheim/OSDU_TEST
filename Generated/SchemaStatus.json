@@ -121,7 +121,7 @@
   "osdu:wks:master-data--ModelFeature:1.0.0": "PUBLISHED",
   "osdu:wks:master-data--OperationsReport:1.0.0": "PUBLISHED",
   "osdu:wks:master-data--OperationsReport:1.1.0": "PUBLISHED",
-  "osdu:wks:master-data--OperationsReport:1.2.0": "DEVELOPMENT",
+  "osdu:wks:master-data--OperationsReport:1.2.0": "PUBLISHED",
   "osdu:wks:master-data--Organisation:1.0.0": "PUBLISHED",
   "osdu:wks:master-data--Organisation:1.1.0": "PUBLISHED",
   "osdu:wks:master-data--PerforationInterval:1.0.0": "PUBLISHED",
