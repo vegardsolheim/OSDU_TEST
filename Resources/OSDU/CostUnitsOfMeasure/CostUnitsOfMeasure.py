@@ -1,4 +1,8 @@
+import os
 import json
+import urllib
+import openpyxl
+from typing import Tuple
 
 
 class UnitQuantity(object):
@@ -19,10 +23,29 @@ class UnitQuantity(object):
         return '|'.join(UnitQuantity.__HEADERS)
         
 
+class Currencies(object):
+    def __init__(self):
+        self.__codes = ['ARS', 'AUD', 'BRL', 'CAD', 'DKK', 'EUR', 'GBP', 'NOK', 'RUB', 'USD']
+        self.__names = ['Argentine Peso', 'Australian Dollar', 'Brazilian Real', 'Canadian Dollar', 'Danish Krone', 'Euro', 'Pound Sterling', 'Norwegian Krone', 'Russian Ruble', 'US Dollar']
+
+    @property
+    def currency_codes(self) -> list[str]:
+        return self.__codes
+
+    @property
+    def currency_names(self) -> list[str]:
+        return self.__names
+
+    def name_for_code(self, code: str) -> str:
+        idx = self.__codes.index(code)
+        return self.__names[idx]
+
+
 class UnitQuantityGenerator(object):
     def __init__(self):
-        currencies = ['', 'ARS', 'AUD', 'BRL', 'CAD', 'DKK', 'EUR', 'GBP', 'NOK', 'RUB', 'USD']
-        c_names = ['', 'Argentine Peso', 'Australian Dollar', 'Brazilian Real', 'Canadian Dollar', 'Danish Krone', 'Euro', 'Pound Sterling', 'Norwegian Krone', 'Russian Ruble', 'US Dollar']
+        currency_list = Currencies()
+        currencies = ['', *currency_list.currency_codes]
+        c_names = ['', *currency_list.currency_names]
         base_quantities =   ['cost', 'alternate cost', 'large cost', 'cost per volume', 'cost per standard volume', '(cost per volume) per time', 'cost per energy', 'cost per time', 'cost per length', 'cost per power', 'cost per mass']
         dimensions =        ['cost', 'cost',           'cost',       'cost/L3',         'cost/L3',                  'cost/L3T',                   'costT2/L2M',      'cost/T',        'cost/L',          'costT3/L2M',     'cost/M' ]
         parent_quantities = ['cost', 'cost',           'cost',       'cost/L3',         'cost/L3.cost per volume',  'cost/L3T',                   'costT2/L2M',      'cost/T',        'cost/L',          'costT3/L2M',     'cost/M' ]
@@ -49,5 +72,131 @@ class UnitQuantityGenerator(object):
             print(uq)
 
 
+class CostUnitSpreadsheet(object):
+    ENERGISTICS = 'InverseEnergistics'
+    NAMESPACE = '{{NAMESPACE}}'
+
+    def __init__(self):
+        self.__uom = self.__load_energistics_units()
+        file_path = 'CostUnitsOfMeasure.xlsx'
+        wb = openpyxl.load_workbook(filename=file_path, data_only=True)
+        self.__unit_quantities = self.__load_unit_quantities(wb['UnitQuantity'])
+        self.__unit_template = self.__load_unit_template(wb['CostUnitsTemplate'])
+        pass
+
+    def __load_unit_quantities(self, ws: openpyxl.workbook.workbook.Worksheet) -> dict:
+        columns = [
+            'Name',
+            'AliasName_1',
+            'AliasNameTypeID_1',
+            'DefinitionOrganisationID_1',
+            'EffectiveDateTime_1',
+            'TerminationDateTime_1',
+            'ID',
+            'InactiveIndicator',
+            'Description',
+            'Code',
+            'Authority',
+            'Publication',
+            'Revision',
+            'BaseForConversion',
+            'MemberUnits[]',
+            'ParentUnitQuantity',
+            'PersistableReference',
+            'UnitDimension']
+        lut = dict(enumerate(columns, start=1))
+        quantities = {}
+        for i, row in enumerate(ws):
+            if i > 0:
+                item = {lut[cell.column]: cell.value for cell in row if cell.value and cell.column < len(lut)}
+                if item and item.get('Code'):
+                    quantities[item['Code']] = item
+        return quantities
+
+    def __load_unit_template(self, ws: openpyxl.workbook.workbook.Worksheet) -> dict:
+        lut = {1: 'Symbol', 2: self.ENERGISTICS, 3: 'A', 4: 'B', 5: 'C', 6:'D', 7: 'UnitQuantity'}
+        units = {}
+        for i, row in enumerate(ws):
+            if i > 0:
+                item = {}
+                for cell in row:
+                    if key := lut.get(cell.column):
+                        item[key] = cell.value
+                unit = {'Code': item['Symbol']}
+                if item[self.ENERGISTICS] in self.__uom:
+                    uom = self.__uom[item[self.ENERGISTICS]]
+                    if uom['CoefficientB'] != float(item['C']):
+                        print(f'Error {item[self.ENERGISTICS]}:\n B: {uom["CoefficientB"]} != \n C: {item["C"]}')
+                    unit['Name'] = '{cur}' + f' per {uom["Name"]}'
+                    unit['CoefficientA'] = 0.0
+                    unit['CoefficientB'] = 1.0
+                    unit['CoefficientC'] = uom['CoefficientB']
+                elif item[self.ENERGISTICS] and '.' in item[self.ENERGISTICS]:
+                    factor = 1.0
+                    name = '{cur}'
+                    for sym in item[self.ENERGISTICS].split('.'):
+                        if sym == 'mo':
+                            uom = self.__uom['a']
+                            factor = factor * uom['CoefficientB']/12
+                            name += ' per month'
+                        else:
+                            uom = self.__uom[sym]
+                            factor = factor * uom['CoefficientB']
+                            name += f' per {uom["Name"]}'
+                    unit['Name'] = name
+                    if factor != item['C']:
+                        print(f'Error {item[self.ENERGISTICS]}:\n B: {factor} != \n C: {item["C"]}')
+                    unit['CoefficientA'] = 0.0
+                    unit['CoefficientB'] = 1.0
+                    unit['CoefficientC'] = factor
+                else:
+                    unit['Code'] = item['Symbol']
+                    unit['Name'] = item['Symbol'].replace('1000', 'thousand').replace('1E6', 'million')
+                    unit['CoefficientA'] = 0.0
+                    unit['CoefficientB'] = item['B']
+                    unit['CoefficientC'] = item['C']
+                unit['CoefficientD'] = 0.0
+                if '[@' in unit['Code']:
+                    condition = '[@' + unit['Code'].split('[@')[-1]
+                    unit['Name'] = f'{unit["Name"]} at standard condition {condition}'
+                unit['IsBaseUnit'] =  unit['CoefficientB'] == 1 and unit['CoefficientC'] == 1
+                rid, dim_name, dim_code, uq_pr = self.__get_unit_quantity_rid_dim_name_dim_code(item['UnitQuantity'])
+                unit['UnitQuantity'] = rid
+                unit['UnitDimensionCode'] = dim_code
+                unit['UnitDimensionName'] = dim_name
+                units[item['Symbol']] = unit
+        return units
+
+    def __load_energistics_units(self) -> dict:
+        cwd = os.path.dirname(os.path.abspath(__file__))
+        root = os.path.dirname(os.path.dirname(os.path.dirname(cwd)))
+        path = os.path.join(root, 'Manifests', 'reference-data', 'OPEN', 'UnitOfMeasure.1.0.0.json')
+        with open(path, "r", encoding='utf-8') as text_file:
+            manifest = json.load(text_file)
+        result = {}
+        for record in manifest.get('ReferenceData', []):
+            data_block = record.get('data', {})
+            if rid := data_block.get('Code'):
+                result[rid] = data_block
+        return result
+
+    def __get_unit_quantity_rid_dim_name_dim_code(self, in_code: str) -> Tuple[str, str, str, str]:
+        code = in_code.replace('{cur}', 'USD')
+        rid = f'Error: undefined UnitQuantity "{in_code}"'
+        dim_name = 'Error'
+        dim_code = 'Error'
+        uq_pr = '{"Error": "Error"}'
+        if code in self.__unit_quantities:
+            rid = f'{self.NAMESPACE}:reference-data--UnitQuantity:{urllib.parse.quote(code)}:'
+            rid = rid.replace('USD', 'cur')
+            uq_pr = self.__unit_quantities[code]['PersistableReference']
+            essence = json.loads(uq_pr)
+            uq_pr = uq_pr.replace('USD', '{cur}')
+            dim_code = essence['ancestry'].split('.')[0]
+            dim_name = essence['ancestry'].split('.')[-1].replace('USD', '{cur}')
+        return rid, dim_name, dim_code, uq_pr
+
+
 if __name__ == '__main__':
-    UnitQuantityGenerator()
+    # UnitQuantityGenerator()
+    CostUnitSpreadsheet()
