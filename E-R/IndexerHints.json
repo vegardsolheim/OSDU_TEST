@@ -13,6 +13,9 @@
   "osdu:wks:AbstractBinGrid:1.0.0": {
     "ABCDBinGridLocalCoordinates[]": "object"
   },
+  "osdu:wks:AbstractBinGrid:1.1.0": {
+    "ABCDBinGridLocalCoordinates[]": "object"
+  },
   "osdu:wks:AbstractBusinessRule:1.0.0": {
     "DataRuleSets[]": "nested",
     "DataRules[]": "nested"
@@ -44,6 +47,9 @@
   },
   "osdu:wks:AbstractFileCollection:1.0.0": {
     "DatasetProperties.FileSourceInfos[]": "object"
+  },
+  "osdu:wks:AbstractGeoJson.PropertiesBinGridCorners:1.0.0": {
+    "PointProperties[]": "object"
   },
   "osdu:wks:AbstractGridRepresentation:1.0.0": {
     "IndexableElementCount[]": "object"
@@ -740,6 +746,16 @@
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:work-product-component--GeoReferencedImage:1.0.0": {
+    "data.Artefacts[]": "flattened",
+    "data.TechnicalAssurances[]": "nested",
+    "data.TechnicalAssurances[].Reviewers[]": "object",
+    "data.TechnicalAssurances[].AcceptableUsage[]": "flattened",
+    "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened",
+    "data.GeoContexts[]": "nested",
+    "data.LineageAssertions[]": "flattened",
+    "data.EmbeddedBinGrid.ABCDBinGridLocalCoordinates[]": "object"
+  },
+  "osdu:wks:work-product-component--GeoReferencedImage:1.1.0": {
     "data.Artefacts[]": "flattened",
     "data.TechnicalAssurances[]": "nested",
     "data.TechnicalAssurances[].Reviewers[]": "object",
@@ -1649,6 +1665,16 @@
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:work-product-component--SeismicBinGrid:1.0.0": {
+    "data.Artefacts[]": "flattened",
+    "data.TechnicalAssurances[]": "nested",
+    "data.TechnicalAssurances[].Reviewers[]": "object",
+    "data.TechnicalAssurances[].AcceptableUsage[]": "flattened",
+    "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened",
+    "data.GeoContexts[]": "nested",
+    "data.LineageAssertions[]": "flattened",
+    "data.ABCDBinGridLocalCoordinates[]": "object"
+  },
+  "osdu:wks:work-product-component--SeismicBinGrid:1.1.0": {
     "data.Artefacts[]": "flattened",
     "data.TechnicalAssurances[]": "nested",
     "data.TechnicalAssurances[].Reviewers[]": "object",

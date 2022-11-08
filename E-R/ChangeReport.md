@@ -1039,6 +1039,10 @@ Changes to entity schemas:
       included in [dataset--FileCollection.SEGY](./dataset/FileCollection.SEGY.1.0.0.md). The 
       [worked example](../Examples/WorkedExamples/SeismicLoadingManifests/README.md) has been
       extended to cover the usage of this reference value type.
+   2. The recommended usage for BinGrid has been clarified. [AbstractBinGrid:1.1.0](./abstract/AbstractBinGrid.1.1.0.md)
+      captures these new usage. The improved bin grid definition is included by new schema versions of:
+      1. [`osdu:wks:work-product-component--GeoReferencedImage:1.1.0`](./work-product-component/GeoReferencedImage.1.1.0.md)
+      2. [`osdu:wks:work-product-component--SeismicBinGrid:1.1.0`](./work-product-component/SeismicBinGrid.1.1.0.md)
 5. **Facilities**<br>
    AbstractFacility includes a number of Facility-specific schema fragments, which carry status, event and operator
    history records. These fragments did not contain a free text `Remark` string capturing additional context. In M15 

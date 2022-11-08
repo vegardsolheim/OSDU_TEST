@@ -240,7 +240,51 @@
         "targetGroup": "abstract",
         "type": "composition"
       }
-    ]
+    ],
+    "superseded_by": "AbstractBinGrid.1.1.0",
+    "superseded_by_latest": "AbstractBinGrid.1.1.0"
+  },
+  "AbstractBinGrid.1.1.0": {
+    "dependencies": [
+      "AbstractCoordinates.1.0.0",
+      "AbstractSpatialLocation.1.1.0"
+    ],
+    "entity_name": "AbstractBinGrid",
+    "group": "abstract",
+    "inherited_from": [],
+    "kind": "osdu:wks:AbstractBinGrid:1.1.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "BinGridTypeID",
+        "targetEntity": "SeismicBinGridType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "BinGridDefinitionMethodTypeID",
+        "targetEntity": "BinGridDefinitionMethodType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "isDeprecated": true,
+        "name": "ABCDBinGridLocalCoordinates[]",
+        "targetEntity": "AbstractCoordinates.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "ABCDBinGridSpatialLocation",
+        "targetEntity": "AbstractSpatialLocation.1.1.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ],
+    "superseded_by_latest": "AbstractBinGrid.1.1.0"
   },
   "AbstractBusinessRule.1.0.0": {
     "dependencies": [],
@@ -994,6 +1038,14 @@
         "type": "relation"
       }
     ]
+  },
+  "AbstractGeoJson.PropertiesBinGridCorners.1.0.0": {
+    "dependencies": [],
+    "entity_name": "AbstractGeoJson.PropertiesBinGridCorners",
+    "group": "abstract",
+    "inherited_from": [],
+    "kind": "osdu:wks:AbstractGeoJson.PropertiesBinGridCorners:1.0.0",
+    "relations": []
   },
   "AbstractGeoPlayContext.1.0.0": {
     "dependencies": [],
@@ -8163,7 +8215,85 @@
         "targetGroup": "reference-data",
         "type": "relation"
       }
-    ]
+    ],
+    "superseded_by": "GeoReferencedImage.1.1.0",
+    "superseded_by_latest": "GeoReferencedImage.1.1.0"
+  },
+  "GeoReferencedImage.1.1.0": {
+    "dependencies": [
+      "AbstractWPCGroupType.1.0.0",
+      "AbstractWorkProductComponent.1.1.0",
+      "AbstractBinGrid.1.1.0",
+      "AbstractReferenceLevel.1.0.0"
+    ],
+    "entity_name": "GeoReferencedImage",
+    "group": "work-product-component",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractWPCGroupType:1.0.0",
+        "name": "WorkProductComponent"
+      }
+    ],
+    "kind": "osdu:wks:work-product-component--GeoReferencedImage:1.1.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWPCGroupType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWorkProductComponent.1.1.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "SharedBinGridID",
+        "targetEntity": "SeismicBinGrid",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "EmbeddedBinGrid",
+        "targetEntity": "AbstractBinGrid.1.1.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "EmbeddedReferenceLevel",
+        "targetEntity": "AbstractReferenceLevel.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "SharedReferenceLevelID",
+        "targetEntity": "ReferenceLevel",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "AssociatedObjectID",
+        "targetEntity": "AnyObject",
+        "targetGroup": "any-group-type",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ImageTypeID",
+        "targetEntity": "GeoReferencedImageType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      }
+    ],
+    "superseded_by_latest": "GeoReferencedImage.1.1.0"
   },
   "GeoReferencedImageType.1.0.0": {
     "dependencies": [
@@ -15365,7 +15495,49 @@
         "targetGroup": "abstract",
         "type": "composition"
       }
-    ]
+    ],
+    "superseded_by": "SeismicBinGrid.1.1.0",
+    "superseded_by_latest": "SeismicBinGrid.1.1.0"
+  },
+  "SeismicBinGrid.1.1.0": {
+    "dependencies": [
+      "AbstractWPCGroupType.1.0.0",
+      "AbstractWorkProductComponent.1.1.0",
+      "AbstractBinGrid.1.1.0"
+    ],
+    "entity_name": "SeismicBinGrid",
+    "group": "work-product-component",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractWPCGroupType:1.0.0",
+        "name": "WorkProductComponent"
+      }
+    ],
+    "kind": "osdu:wks:work-product-component--SeismicBinGrid:1.1.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWPCGroupType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWorkProductComponent.1.1.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractBinGrid.1.1.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ],
+    "superseded_by_latest": "SeismicBinGrid.1.1.0"
   },
   "SeismicBinGridType.1.0.0": {
     "dependencies": [
