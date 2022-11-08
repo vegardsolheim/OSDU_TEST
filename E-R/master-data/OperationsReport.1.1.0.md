@@ -8,13 +8,14 @@ A standard report of all drilling, completion or well work events conducted on a
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--OperationsReport:1.1.0`
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
+* **Superseded by** &rarr; [`osdu:wks:master-data--OperationsReport:1.2.0`](OperationsReport.1.2.0.md)
 * **Migration Guide** [`osdu:wks:master-data--OperationsReport:1.0.0` &rarr; `osdu:wks:master-data--OperationsReport:1.1.0`](../../Guides/MigrationGuides/M14/OperationsReport.1.0.0.md)
+* **Migration Guide** [`osdu:wks:master-data--OperationsReport:1.1.0` &rarr; `osdu:wks:master-data--OperationsReport:1.2.0`](../../Guides/MigrationGuides/M15/OperationsReport.1.1.0.md)
 * Link to &rarr; [Proposal workbook OperationsReport.1.1.0.xlsx](../../Proposals/master-data/OperationsReport.1.1.0.xlsx) — (the link is only navigable in the Member GitLab)
 * Link to &rarr; [Authoring Schema OperationsReport.1.1.0.json](../../Authoring/master-data/OperationsReport.1.1.0.json)
 * Link to &rarr; [Generated Schema OperationsReport.1.1.0.json](../../Generated/master-data/OperationsReport.1.1.0.json)
 * Link to &rarr; [Community Schema Registration Resource OperationsReport.1.1.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//master-data/OperationsReport.1.1.0.json)
 * Link to &rarr; [Example Record OperationsReport.1.1.0.json](../../Examples/master-data/OperationsReport.1.1.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
-* Link to worked examples in context &rarr; [Topic: Well Execution](../../Examples/WorkedExamples/WellExecution/README.md)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
