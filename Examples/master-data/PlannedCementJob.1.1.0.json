@@ -370,8 +370,8 @@
           "CementAdditives": [
             {
               "AdditiveName": "Example Additive Name",
-              "AdditiveTypeID": "namespace:reference-data--AdditiveType:Accelerator:",
-              "AdditiveRoleID": "namespace:reference-data--AdditiveRole:SomeUniqueAdditiveRoleID:",
+              "AdditiveTypeID": "namespace:reference-data--AdditiveType:Acid:",
+              "AdditiveRoleID": "namespace:reference-data--AdditiveRole:Accelerator:",
               "AdditiveFormulation": "Example Additive Formulation",
               "AdditiveDensity": 12345.6,
               "AdditiveAmount": 12345.6,

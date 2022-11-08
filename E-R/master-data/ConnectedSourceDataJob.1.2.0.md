@@ -3,10 +3,10 @@
 
 [[_TOC_]]
 
-# ConnectedSourceDataJob [Status: Accepted]
+# ConnectedSourceDataJob [Status: Pending]
 Scheduling, data fetch, and ingestion configuration for automated jobs against a registered connected data source.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--ConnectedSourceDataJob:1.2.0`
-* Schema status: PUBLISHED
+* Schema status: DEVELOPMENT
 * Governance Authorities: OSDU
 * **Migration Guide** [`osdu:wks:master-data--ConnectedSourceDataJob:1.1.0` &rarr; `osdu:wks:master-data--ConnectedSourceDataJob:1.2.0`](../../Guides/MigrationGuides/M15/ConnectedSourceDataJob.1.1.0.md)
 * Link to &rarr; [Proposal workbook ConnectedSourceDataJob.1.2.0.xlsx](../../Proposals/master-data/ConnectedSourceDataJob.1.2.0.xlsx) — (the link is only navigable in the Member GitLab)
@@ -158,8 +158,9 @@ Scheduling, data fetch, and ingestion configuration for automated jobs against a
 |data.OnIngestionAcl.viewers[]|[AbstractAccessControlList.1.0.0](../abstract/AbstractAccessControlList.1.0.0.md)|string|required|List of Viewers|The list of viewers to which this data record is accessible/visible/discoverable formatted as an email (core.common.model.storage.validation.ValidationDoc.EMAIL_REGEX).|<code>^[a-zA-Z0-9_+&amp;*-]+(?:\.[a-zA-Z0-9_+&amp;*-]+)*@(?:[a-zA-Z0-9-]+\.)+[a-zA-Z]{2,7}$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.LastSuccessfulRunDateUTC| |string|optional|Last successful run (UTC)|The last successful run date of the job (UTC)|(No pattern)|date-time|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|2020-02-01T09:28:56.321-10:00|
 |data.LimitRecords| |integer|optional|Limit Records|The maximum number of records to be processed in this job.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|10000|
-|data.FailedRecords[]| |string|optional|Failed Record List|A temporary solution before these references are stored in a related, external record for scalability: The data type/schema/kind of data being retrieved form the external source. The returned value should validate against the corresponding registered schema in the OSDU schema service.|<code>^[\w\-\.]+:[\w\-\.]+:[\w\-\.\:\%]+:[0-9]*$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|["osdu:master-data--Well:AutoTest_999627606747:", "osdu:master-data--Well:AutoTest_999759740759:"]|
+|data.FailedRecords[]| |string|optional|Failed Record List|A temporary solution before these references are stored in a related, external record for scalability: The data type/schema/kind of data being retrieved form the external source. The returned value should validate against the corresponding registered schema in the OSDU schema service.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|["master-data--Well:AutoTest_999627606747", "master-data--Well:AutoTest_999759740759"]|
 |data.OnIngestionSchemaAuthority| |string|optional|Target system schema authority|Consumer schema authority for the incoming data will be placed in.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|osdu|
+|data.CreateTimeMax| |string|optional|Max Create time for data records|The Max Create time for data records (UTC).|(No pattern)|date-time|DateTime|(No indexing hint)|(Not derived)|(No natural key)|2020-02-01T09:28:56.321-10:00|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

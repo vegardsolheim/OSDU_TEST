@@ -4497,13 +4497,6 @@
         "targetEntity": "AbstractAccessControlList.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
-      },
-      {
-        "cardinality": "*",
-        "name": "FailedRecords[]",
-        "targetEntity": "AnyObject",
-        "targetGroup": "any-group-type",
-        "type": "relation"
       }
     ],
     "superseded_by_latest": "ConnectedSourceDataJob.1.2.0"
