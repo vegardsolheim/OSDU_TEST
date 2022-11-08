@@ -23,7 +23,7 @@
 |&rarr; [`osdu:wks:AbstractAnyCrsFeatureCollection:1.0.0`](../abstract/AbstractAnyCrsFeatureCollection.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:AbstractAnyCrsFeatureCollection:1.1.0`](../abstract/AbstractAnyCrsFeatureCollection.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:AbstractBinGrid:1.0.0`](../abstract/AbstractBinGrid.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
-|&rarr; [`osdu:wks:AbstractBinGrid:1.1.0`](../abstract/AbstractBinGrid.1.1.0.md)|**New schema**; Conformal with semantic versioning|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:AbstractBinGrid:1.1.0`](../abstract/AbstractBinGrid.1.1.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:AbstractBusinessRule:1.0.0`](../abstract/AbstractBusinessRule.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:AbstractColumnBasedTable:1.0.0`](../abstract/AbstractColumnBasedTable.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:AbstractColumnLayerGridPatch:1.0.0`](../abstract/AbstractColumnLayerGridPatch.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
@@ -50,7 +50,7 @@
 |&rarr; [`osdu:wks:AbstractGeoBasinContext:1.0.0`](../abstract/AbstractGeoBasinContext.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:AbstractGeoContext:1.0.0`](../abstract/AbstractGeoContext.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:AbstractGeoFieldContext:1.0.0`](../abstract/AbstractGeoFieldContext.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
-|&rarr; [`osdu:wks:AbstractGeoJson.PropertiesBinGridCorners:1.0.0`](../abstract/AbstractGeoJson.PropertiesBinGridCorners.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:AbstractGeoJson.PropertiesBinGridCorners:1.0.0`](../abstract/AbstractGeoJson.PropertiesBinGridCorners.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:AbstractGeoPlayContext:1.0.0`](../abstract/AbstractGeoPlayContext.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:AbstractGeoPoliticalContext:1.0.0`](../abstract/AbstractGeoPoliticalContext.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:AbstractGeoProspectContext:1.0.0`](../abstract/AbstractGeoProspectContext.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
@@ -523,7 +523,7 @@
 |&rarr; [`osdu:wks:work-product-component--GenericProperty:1.0.0`](../work-product-component/GenericProperty.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--GenericRepresentation:1.0.0`](../work-product-component/GenericRepresentation.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--GeoReferencedImage:1.0.0`](../work-product-component/GeoReferencedImage.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
-|&rarr; [`osdu:wks:work-product-component--GeoReferencedImage:1.1.0`](../work-product-component/GeoReferencedImage.1.1.0.md)|**New schema**; Conformal with semantic versioning|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:work-product-component--GeoReferencedImage:1.1.0`](../work-product-component/GeoReferencedImage.1.1.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:work-product-component--GeobodyBoundaryInterpretation:1.0.0`](../work-product-component/GeobodyBoundaryInterpretation.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--GeobodyInterpretation:1.0.0`](../work-product-component/GeobodyInterpretation.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--GeologicUnitOccurrenceInterpretation:1.0.0`](../work-product-component/GeologicUnitOccurrenceInterpretation.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
@@ -548,7 +548,7 @@
 |&rarr; [`osdu:wks:work-product-component--RockSampleAnalysis:1.1.0`](../work-product-component/RockSampleAnalysis.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--SealedSurfaceFramework:1.0.0`](../work-product-component/SealedSurfaceFramework.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--SeismicBinGrid:1.0.0`](../work-product-component/SeismicBinGrid.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
-|&rarr; [`osdu:wks:work-product-component--SeismicBinGrid:1.1.0`](../work-product-component/SeismicBinGrid.1.1.0.md)|**New schema**; Conformal with semantic versioning|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:work-product-component--SeismicBinGrid:1.1.0`](../work-product-component/SeismicBinGrid.1.1.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:work-product-component--SeismicFault:1.0.0`](../work-product-component/SeismicFault.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--SeismicHorizon:1.0.0`](../work-product-component/SeismicHorizon.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--SeismicHorizon:1.1.0`](../work-product-component/SeismicHorizon.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
@@ -605,12 +605,12 @@
  
 |Kind|Status|Status Local|Status Community|
 |----|----|----|----|
-|&rarr; [`osdu:wks:AbstractBinGrid:1.1.0`](../abstract/AbstractBinGrid.1.1.0.md)|**New schema**; Conformal with semantic versioning|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:AbstractBinGrid:1.1.0`](../abstract/AbstractBinGrid.1.1.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:AbstractFacility:1.1.0`](../abstract/AbstractFacility.1.1.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:AbstractFacilityEvent:1.1.0`](../abstract/AbstractFacilityEvent.1.1.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:AbstractFacilityOperator:1.1.0`](../abstract/AbstractFacilityOperator.1.1.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:AbstractFacilityState:1.1.0`](../abstract/AbstractFacilityState.1.1.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
-|&rarr; [`osdu:wks:AbstractGeoJson.PropertiesBinGridCorners:1.0.0`](../abstract/AbstractGeoJson.PropertiesBinGridCorners.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:AbstractGeoJson.PropertiesBinGridCorners:1.0.0`](../abstract/AbstractGeoJson.PropertiesBinGridCorners.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:AbstractReferenceValueUpgrade:1.0.0`](../abstract/AbstractReferenceValueUpgrade.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:AbstractWellboreDrillingReason:1.1.0`](../abstract/AbstractWellboreDrillingReason.1.1.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:master-data--ConnectedSourceDataJob:1.2.0`](../master-data/ConnectedSourceDataJob.1.2.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
@@ -629,5 +629,5 @@
 |&rarr; [`osdu:wks:reference-data--SchemaUpgradeSpecification:1.0.0`](../reference-data/SchemaUpgradeSpecification.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--SeismicEnergySourceType:1.0.1`](../reference-data/SeismicEnergySourceType.1.0.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--VerticalMeasurementPath:1.0.1`](../reference-data/VerticalMeasurementPath.1.0.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
-|&rarr; [`osdu:wks:work-product-component--GeoReferencedImage:1.1.0`](../work-product-component/GeoReferencedImage.1.1.0.md)|**New schema**; Conformal with semantic versioning|DEVELOPMENT|-|
-|&rarr; [`osdu:wks:work-product-component--SeismicBinGrid:1.1.0`](../work-product-component/SeismicBinGrid.1.1.0.md)|**New schema**; Conformal with semantic versioning|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:work-product-component--GeoReferencedImage:1.1.0`](../work-product-component/GeoReferencedImage.1.1.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
+|&rarr; [`osdu:wks:work-product-component--SeismicBinGrid:1.1.0`](../work-product-component/SeismicBinGrid.1.1.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|

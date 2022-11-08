@@ -62,7 +62,7 @@
       "namespace:source_name:group_type--IndividualType:0.0.0"
     ],
     "SchemaUpgradeSpecificationIDs": [
-      "namespace:reference-data--SchemaUpgradeSpecification:osdu:wks:master-data--ActivityPlan:1.1.0:"
+      "namespace:reference-data--SchemaUpgradeSpecification:SomeUniqueSchemaUpgradeSpecificationID:"
     ],
     "ExtensionProperties": {}
   }

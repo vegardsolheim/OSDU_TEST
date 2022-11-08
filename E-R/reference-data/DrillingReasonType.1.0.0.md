@@ -123,16 +123,16 @@ Used to describe the type of drilling reasons.
 * The table below shows all 8 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--DrillingReasonType:`|Code|Name|InactiveIndicator|Description|AttributionAuthority|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|-----|
-|DeeperPoolTest|~~DeeperPoolTest~~|~~Deeper Pool Test~~|~~True~~|~~DEPRECATED: Please use Code=&quot;LaheeClass:DeeperPoolTest&quot; with Name=&quot;DeeperPoolTest&quot; instead. Exploratory well within known production but deeper than deepest test~~|~~AAPG~~|~~Workbook Published/DrillingReasonType.1.0.0.xlsx; commit SHA 52b6c8b9.~~|~~2022-10-21T12:23:39+02:00~~|
-|Development|~~Development~~|~~Development~~|~~True~~|~~DEPRECATED: Please use Code=&quot;LaheeClass:Development&quot; with Name=&quot;Development&quot; instead. A wellbore drilled in a zone in an area already proved productive. (POSC definition – Development)~~|~~AAPG~~|~~Workbook Published/DrillingReasonType.1.0.0.xlsx; commit SHA 52b6c8b9.~~|~~2022-10-21T12:23:39+02:00~~|
-|Extension|~~Extension~~|~~Extension~~|~~True~~|~~DEPRECATED: Please use Code=&quot;LaheeClass:Extension&quot; with Name=&quot;Extension&quot; instead. Well to significantly extend partly developed pool~~|~~AAPG~~|~~Workbook Published/DrillingReasonType.1.0.0.xlsx; commit SHA 52b6c8b9.~~|~~2022-10-21T12:23:39+02:00~~|
-|NewFieldWildcat|~~NewFieldWildcat~~|~~New-field Wildcat~~|~~True~~|~~DEPRECATED: Please use Code=&quot;LaheeClass:NewFieldWildcat&quot; with Name=&quot;NewFieldWildcat&quot; instead. Exploratory well on untested structure~~|~~AAPG~~|~~Workbook Published/DrillingReasonType.1.0.0.xlsx; commit SHA 52b6c8b9.~~|~~2022-10-21T12:23:39+02:00~~|
-|NewPoolWildcat|~~NewPoolWildcat~~|~~New-pool Wildcat~~|~~True~~|~~DEPRECATED: Please use Code=&quot;LaheeClass:NewFieldWildcat&quot; with Name=&quot;NewFieldWildcat&quot; instead. Exploratory well on tested structure outside known production~~|~~AAPG~~|~~Workbook Published/DrillingReasonType.1.0.0.xlsx; commit SHA 52b6c8b9.~~|~~2022-10-21T12:23:39+02:00~~|
-|Service|~~Service~~|~~Service~~|~~True~~|~~DEPRECATED: Please use Code=&quot;LaheeClass:Service&quot; with Name=&quot;Service&quot; instead. Well to support production (injection, disposal, observation)~~|~~OSDU~~|~~Workbook Published/DrillingReasonType.1.0.0.xlsx; commit SHA 52b6c8b9.~~|~~2022-10-21T12:23:39+02:00~~|
-|ShallowerPoolTest|~~ShallowerPoolTest~~|~~Shallower Pool Test~~|~~True~~|~~DEPRECATED: Please use Code=&quot;LaheeClass:ShallowerPoolTest&quot; with Name=&quot;ShallowerPoolTest&quot; instead. Exploratory well within known production but shallower than deepest test~~|~~AAPG~~|~~Workbook Published/DrillingReasonType.1.0.0.xlsx; commit SHA 52b6c8b9.~~|~~2022-10-21T12:23:39+02:00~~|
-|StratigraphicTest|~~StratigraphicTest~~|~~Stratigraphic Test~~|~~True~~|~~DEPRECATED: Please use Code=&quot;LaheeClass:StratigraphicTest&quot; with Name=&quot;StratigraphicTest&quot; instead. Wellbore drilled to test geology.~~|~~AAPG~~|~~Workbook Published/DrillingReasonType.1.0.0.xlsx; commit SHA 52b6c8b9.~~|~~2022-10-21T12:23:39+02:00~~|
+|`id` with prefix `namespace:reference-data--DrillingReasonType:`|Code|Name|Description|AttributionAuthority|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|
+|DeeperPoolTest|DeeperPoolTest|Deeper Pool Test|Exploratory well within known production but deeper than deepest test|AAPG|Workbook Published/DrillingReasonType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|Development|Development|Development |A wellbore drilled in a zone in an area already proved productive. (POSC definition – Development)|AAPG|Workbook Published/DrillingReasonType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|Extension|Extension|Extension|Well to significantly extend partly developed pool|AAPG|Workbook Published/DrillingReasonType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|NewFieldWildcat|NewFieldWildcat|New-field Wildcat|Exploratory well on untested structure|AAPG|Workbook Published/DrillingReasonType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|NewPoolWildcat|NewPoolWildcat|New-pool Wildcat|Exploratory well on tested structure outside known production|AAPG|Workbook Published/DrillingReasonType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|Service|Service|Service|Well to support production (injection, disposal, observation)|AAPG|Workbook Published/DrillingReasonType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|ShallowerPoolTest|ShallowerPoolTest|Shallower Pool Test|Exploratory well within known production but shallower than deepest test|AAPG|Workbook Published/DrillingReasonType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|StratigraphicTest|StratigraphicTest|Stratigraphic Test |Wellbore drilled to test geology.|AAPG|Workbook Published/DrillingReasonType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
 
 
  

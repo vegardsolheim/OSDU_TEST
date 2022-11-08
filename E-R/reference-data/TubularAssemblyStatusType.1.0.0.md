@@ -119,15 +119,69 @@ Used to describe the status of the Tubular Assembly, such as Pulled, Installed,.
 
 * Status: Published
 * Governance: LOCAL
-* The table below shows all 4 values in the reference-values repository's manifest.
+* The table below shows all 58 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--TubularAssemblyStatusType:`|Code|Name|Description|AttributionAuthority|Source|CommitDate|NameAlias[].AliasName|
-|-----|-----|-----|-----|-----|-----|-----|-----|
-|Installed|Installed|Installed|The TubularAssembly is deployed in the Wellbore.|OSDU|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA bbf290d2.|2022-10-26T12:48:58+02:00|None|
-|Planned|Planned|Planned|The TubularAssembly is in its planning stage. This value is redundant if the data.ExistenceKind is set to Planned.|OSDU|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA 61bda602.|2022-10-27T09:01:38+02:00|None|
-|Pulled.Partially|Pulled.Partially|Partially Pulled|A partial pull is where the casing/tubing is cut and pulled above the cut to recycle or sell for scrap. This is usually above the top of cement when cemented or above a stuck point if the tubing is stuck in hole. The casing/tubing below the cut is left in hole.|OSDU|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA bf9c1c61.|2022-10-27T09:13:01+02:00|Partial Pull|
-|Pulled|Pulled|Pulled|The TubularAssembly is no longer in place and has been pulled from the Wellbore.|OSDU|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA bbf290d2.|2022-10-26T12:48:58+02:00|None|
+|`id` with prefix `namespace:reference-data--TubularAssemblyStatusType:`|Code|Name|Source|CommitDate|NameAlias[].AliasName|
+|-----|-----|-----|-----|-----|-----|
+|CapillaryString|CapillaryString|Capillary String|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|None|
+|CasingPatch|CasingPatch|Casing Patch|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|casing|
+|CementedMonobore|CementedMonobore|Cemented Monobore|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|None|
+|CementingString|CementingString|Cementing String|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|cementing|
+|CleanoutString|CleanoutString|Cleanout String|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|clean out|
+|CoalProtectiveCasing|CoalProtectiveCasing|Coal Protective Casing|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|None|
+|CoiledTubingWithTractor|CoiledTubingWithTractor|Coiled Tubing with Tractor|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|None|
+|CoiledTubing|CoiledTubing|Coiled Tubing|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|None|
+|CompletionStringLong|CompletionStringLong|Completion String - Long|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|completion or testing|
+|CompletionStringShort|CompletionStringShort|Completion String - Short|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|completion or testing|
+|CompletionStringSingle|CompletionStringSingle|Completion String - Single|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|completion or testing|
+|CompositeCasing|CompositeCasing|Composite Casing|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|None|
+|ConditionMud|ConditionMud|Condition Mud|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|None|
+|ConductorDriven|ConductorDriven|Conductor - driven|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|tubing conveyed logging|
+|ConductorJet|ConductorJet|Conductor - jet|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|None|
+|ConductorRun|ConductorRun|Conductor - run|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|None|
+|Coring|Coring|Coring|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|None|
+|DirectionalDrillstring|DirectionalDrillstring|Directional Drillstring|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|directional drilling|
+|Drillstring|Drillstring|Drillstring|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|drilling|
+|DualConcentric|DualConcentric|Dual Concentric|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|None|
+|DualPackerWithTail|DualPackerWithTail|Dual Packer with Tail|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|None|
+|ExpandableCasing|ExpandableCasing|Expandable Casing|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|None|
+|ExpandableZonalInflowProfilerLiner|ExpandableZonalInflowProfilerLiner|Expandable Zonal Inflow Profiler Liner|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|None|
+|FishingString|FishingString|Fishing String|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|fishing|
+|Fish|Fish|Fish|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|None|
+|HoleOpening|HoleOpening|Hole Opening |Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|underreaming|
+|HotWaterCirculatingString|HotWaterCirculatingString|Hot Water Circulating String|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|None|
+|InstrumentString|InstrumentString|Instrument String|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|None|
+|IntermediateCasing|IntermediateCasing|Intermediate Casing|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|None|
+|IntermediateLiner|IntermediateLiner|Intermediate Liner|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|None|
+|Jetting|Jetting|Jetting|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|None|
+|KillString|KillString|Kill String|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|None|
+|LockdownAssembly|LockdownAssembly|Lockdown Assembly|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|None|
+|MechanicalItem|MechanicalItem|Mechanical Item|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|None|
+|MillingString|MillingString|Milling String|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|milling ; dressing ; cutting|
+|MillString|MillString|Mill String|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|None|
+|PackerlessLinerTopPBR|PackerlessLinerTopPBR|Packerless - Liner top PBR|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|None|
+|PackerWithTail|PackerWithTail|Packer with Tail|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|None|
+|ProductionCasing|ProductionCasing|Production Casing|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|None|
+|ProductionLiner|ProductionLiner|Production Liner|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|None|
+|ProductionPackerAssembly|ProductionPackerAssembly|Production Packer Assembly|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|None|
+|Riser|Riser|Riser|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|None|
+|SandScreens|SandScreens|Sand Screens|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|None|
+|ScabLiner|ScabLiner|Scab Liner|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|None|
+|SharedConductorDriven|SharedConductorDriven|Shared Conductor - Driven|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|None|
+|SharedConductorRun|SharedConductorRun|Shared Conductor - Run|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|None|
+|SlottedLiner|SlottedLiner|Slotted Liner|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|None|
+|StovePipe|StovePipe|Stove Pipe|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|None|
+|SuckerRods|SuckerRods|Sucker Rods|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|None|
+|SurfaceCasing|SurfaceCasing|Surface Casing|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|None|
+|SwagedCasing|SwagedCasing|Swaged Casing|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|None|
+|TaperedString|TaperedString|Tapered String|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|None|
+|TCPString|TCPString|TCP String|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|None|
+|TiebackString|TiebackString|Tieback String|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|None|
+|VelocityString|VelocityString|Velocity String|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|None|
+|Whipstock|Whipstock|Whipstock|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|None|
+|Wiper|Wiper|Wiper |Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|check ; reaming|
+|WirelineItem|WirelineItem|Wireline Item|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|None|
 
 
  

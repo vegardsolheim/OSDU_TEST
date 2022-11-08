@@ -125,31 +125,6 @@ A traditional, commonly accepted, scheme to categorize wells by the general degr
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-# Reference Values for LaheeClass.1.0.0
-
-* Status: Published
-* Governance: OPEN
-* The table below shows all 10 values in the reference-values repository's manifest.
-
-
-|`id` with prefix `namespace:reference-data--LaheeClass:`|Code|Name|NameAlias[].AliasName|NameAlias[].AliasNameTypeID|NameAlias[].DefinitionOrganisationID|Description|AttributionAuthority|AttributionPublication|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|DeeperPoolTest|DeeperPoolTest|Deeper pool test|Deeper pool wildcat|AliasNameType:IndustryName:|StandardsOrganisation:PPDM:|An exploratory well drilled in proximity to known pools of hydrocarbon, with the purpose of discovering new pools at deeper stratigraphic levels.|AAPG|AAPG (https://www.searchanddiscovery.com/documents/murray/index.htm)|Workbook Published/LaheeClass.1.0.0.xlsx; commit SHA 52b6c8b9.|2022-10-21T12:23:39+02:00|
-|Development|Development|Development|None|None|None|A well drilled to further exploit or expand a known pool (AER).  A wellbore drilled in a zone in an area already proved productive. (AAPG, POSC definition – Development)|AAPG|AER (https://static.aer.ca/prd/documents/manuals/Manual012.pdf), AAPG (https://www.searchanddiscovery.com/documents/murray/index.htm)|Workbook Published/LaheeClass.1.0.0.xlsx; commit SHA 52b6c8b9.|2022-10-21T12:23:39+02:00|
-|Extension|Extension|Extension|None|None|None|Well to significantly extend partly developed pool.  An exploratory well drilled to extend the limits of a known pool.|AAPG|AAPG|Workbook Published/LaheeClass.1.0.0.xlsx; commit SHA 52b6c8b9.|2022-10-21T12:23:39+02:00|
-|NewFieldWildcat|NewFieldWildcat|New field wildcat|None|None|None|An exploratory well located at a considerable distance beyond the limits of known pools, drilled to search for hydrocarbons.|AAPG|AAPG (https://www.searchanddiscovery.com/documents/murray/index.htm)|Workbook Published/LaheeClass.1.0.0.xlsx; commit SHA 52b6c8b9.|2022-10-21T12:23:39+02:00|
-|NewPoolWildcat|NewPoolWildcat|New pool wildcat|None|None|None|An exploratory well drilled to discover new pools in an already discovered field.  Such wells usually will be less than 2 miles from the nearest productive area.|AAPG|AAPG (https://www.searchanddiscovery.com/documents/murray/index.htm)|Workbook Published/LaheeClass.1.0.0.xlsx; commit SHA 52b6c8b9.|2022-10-21T12:23:39+02:00|
-|Other|Other|Other|None|None|None|A well drilled with the intent other than the production of oil or gas, or stimulation of hydrocarbons. This was not in the original Lahee classification.|PPDM members|-|Workbook Published/LaheeClass.1.0.0.xlsx; commit SHA 52b6c8b9.|2022-10-21T12:23:39+02:00|
-|Outpost|Outpost|Outpost|None|None|None|A well located and drilled with the expectation of extending for a considerable distance the productive area of a partly developed pool. It is usually 2 or more locations distant from the nearest productive site.|AAPG|https://www.searchanddiscovery.com/documents/murray/index.htm|Workbook Published/LaheeClass.1.0.0.xlsx; commit SHA 52b6c8b9.|2022-10-21T12:23:39+02:00|
-|Service|Service|Service|General service|AliasNameType:IndustryName:|StandardsOrganisation:PPDM:|Well to support production (injection, disposal, observation)|OSDU|-|Workbook Published/LaheeClass.1.0.0.xlsx; commit SHA 52b6c8b9.|2022-10-21T12:23:39+02:00|
-|ShallowerPoolTest|ShallowerPoolTest|Shallower pool test|Shallower pool wildcat|AliasNameType:IndustryName:|StandardsOrganisation:PPDM:|An exploratory well drilled in proximity to known pools of hydrocarbon, with the purpose of discovering new pools at shallower stratigraphic levels.|AAPG|AAPG (https://www.searchanddiscovery.com/documents/murray/index.htm)|Workbook Published/LaheeClass.1.0.0.xlsx; commit SHA 52b6c8b9.|2022-10-21T12:23:39+02:00|
-|StratigraphicTest|StratigraphicTest|Stratigraphic test|None|None|None|A well drilled with the purpose of gathering geological information on the stratigraphy of an area.|AAPG|AAPG (https://www.searchanddiscovery.com/documents/murray/index.htm)|Workbook Published/LaheeClass.1.0.0.xlsx; commit SHA 52b6c8b9.|2022-10-21T12:23:39+02:00|
-
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
 # LaheeClass.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
