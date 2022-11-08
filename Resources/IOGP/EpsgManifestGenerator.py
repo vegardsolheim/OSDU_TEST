@@ -431,6 +431,7 @@ class GeoRepository(object):
     GEO_REPOSITORY_URL_ROOT = 'https://apps.epsg.org/api/v1/'
     QUERY_FMT = '?{}includeDeprecated=true&includeWorld=true&page=0&pageSize=20000'
     GEO_REPOSITORY_URL = GEO_REPOSITORY_URL_ROOT + '{}/{}'
+    TOKEN = None
     LOCAL_CACHE = os.path.join(os.path.dirname(__file__), '.http_cache')
     CRS = 'CoordRefSystem'
     CRS_WGS84 = 'CoordRefSystem.WGS84'
@@ -480,6 +481,10 @@ class GeoRepository(object):
     ERROR_MSG = 'Error on request {}: {}.'
 
     @staticmethod
+    def set_token(token: str):
+        GeoRepository.TOKEN = token
+
+    @staticmethod
     def set_url(url: str):
         GeoRepository.GEO_REPOSITORY_URL_ROOT = url
         GeoRepository.GEO_REPOSITORY_URL = url + '{}/{}'
@@ -508,6 +513,8 @@ class GeoRepository(object):
     @staticmethod
     def __execute_query(inventory: str, path: str, url: str):
         print(f'Info: caching {inventory}')
+        if not GeoRepository.TOKEN is None:
+            GeoRepository.HEADERS['Authorization'] = 'Bearer ' + GeoRepository.TOKEN
         response = requests.request("GET", url, headers=GeoRepository.HEADERS, timeout=30)
         if response.status_code in range(200, 300):
             GeoRepository.__extract_all_items(inventory, path, response)
@@ -599,6 +606,8 @@ class GeoRepository(object):
     @staticmethod
     def __make_request(url: str, cache_path: Union[str, None]) -> Union[dict, list, None]:
         try:
+            if not GeoRepository.TOKEN is None:
+                GeoRepository.HEADERS['Authorization'] = 'Bearer ' + GeoRepository.TOKEN            
             response = requests.request("GET", url, headers=GeoRepository.HEADERS, timeout=20)
             if response.status_code in range(200, 300):
                 print(f'...Caching {url.replace(GeoRepository.GEO_REPOSITORY_URL_ROOT, "")}')
@@ -857,6 +866,7 @@ class EpsgManifestGenerator(object):
     #  Avoid conflict with the workbook-generated manifests - for the moment
     ROOT = os.path.dirname(__file__)
     REF_ROOT = os.path.dirname(os.path.dirname(ROOT))
+    TOKEN = None
     MANIFEST_KIND = 'osdu:wks:Manifest:1.0.0'
     OSDU_CRS_CT_CATALOG_XLS = 'CRS_CT_EBCRS_list_OSDU.xlsx'
     CRS_WB = [REF_ROOT, 'Authoring', 'CoordinateReferenceSystem.1.1.0.xlsx']
@@ -897,6 +907,9 @@ class EpsgManifestGenerator(object):
                         "The GeoRepository url is defaulted to https://apps.epsg.org/api/v1/")
         parser.add_argument('-url', help='The url to the GeoRepository API (including a trailing "/").',
                             default='https://apps.epsg.org/api/v1/')
+        parser.add_argument('-token', type=str,
+                            help="Authentication token generated for the GeoRepository API using a client ID and client secret.",
+                            default=None)
         parser.add_argument('-doAnyCRSs', type=str,
                             help='Create any CRSs as defined in the GeoRepository - '
                                  'requires a value "*" for all or a keyword search query value. '
@@ -1013,6 +1026,8 @@ class EpsgManifestGenerator(object):
             EpsgManifestGenerator.__encode_query(arguments.doBoundCRSs) \
                 if arguments.doBoundCRSs and arguments.doBoundCRSs != '*' \
                 else GeoRepository.WILD_CARD_QUERIES[GeoRepository.BOUND_CRS]
+        if not arguments.token is None:
+            GeoRepository.set_token(arguments.token)
         GeoRepository.set_url(arguments.url)
 
     @staticmethod
