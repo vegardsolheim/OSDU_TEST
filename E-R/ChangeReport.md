@@ -1029,6 +1029,9 @@ Changes to entity schemas:
        (non-breaking) enabling the migration of three string properties to number properties. The number properties have 
        new property names. Migration instructions and a detailed overview of the changes are given in the 
        [M15 migration guides](../Guides/MigrationGuides/M15/OperationsReport.1.1.0.md). 
+    4. **HoleSection**, augmented<br>
+       A VerticalMeasurement was added to [`osdu-wks-master-data--HoleSection:1.1.0`](./master-data/HoleSection.1.1.0.md)
+       to provide a firm zero-depth point.
 4. **Seismic Domain**
    1. A new [`osdu:wks:reference-data--SEGY-HeaderMappingTemplate:1.0.0`](./reference-data/SEGY-HeaderMappingTemplate.1.0.0.md)
       is added to enable definitions of frequently used header parameter settings for SEG-Y file parsing. The

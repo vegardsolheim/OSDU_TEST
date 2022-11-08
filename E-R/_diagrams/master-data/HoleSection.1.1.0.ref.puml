@@ -1,0 +1,58 @@
+@startuml
+hide methods
+skinparam groupInheritance 2
+skinparam class {
+    ArrowColor Black
+    BorderColor Black
+    BackgroundColor<<master-data>> LightSalmon
+    BackgroundColor<<work-product-component>> Gold
+    BackgroundColor<<abstract>> LightSteelBlue
+    BackgroundColor<<dataset>> Ivory
+    BackgroundColor<<reference-data>> Turquoise
+    BackgroundColor<<Abstraction>> LightSkyBlue
+    BackgroundColor<<error>> Red
+    BackgroundColor<<Activity>> LightSkyBlue
+    BackgroundColor<<ReferenceType>> LightSkyBlue
+    BackgroundColor<<WorkProductComponent>> LightSkyBlue
+    BackgroundColor<<Project>> LightSkyBlue
+    BackgroundColor<<File>> LightSkyBlue
+    BackgroundColor<<FileCollection>> LightSkyBlue
+    BackgroundColor<<MasterData>> LightSkyBlue
+    BackgroundColor<<nested array>> WhiteSmoke
+    BackgroundColor<<nested>> WhiteSmoke
+    packageStyle rectangle
+}
+package "HoleSection Referenced-by View" <<rectangle>>
+{
+class "<size:24>HoleSection</size>" as HoleSection <<master-data>>
+left to right direction
+class "HoleSection" <<master-data>>
+package "master-data Entities" as MasterData <<frame>>
+{
+class "BHARun" <<master-data>> {
+HoleSectionID
+}
+class "CasingDesign" <<master-data>> {
+HoleSectionID
+}
+class "EvaluationPlan" <<master-data>> {
+ReservoirEvaluations[].HoleSectionID
+}
+class "FluidsProgram" <<master-data>> {
+FluidIntervals[].HoleSectionID
+}
+class "RigUtilization" <<master-data>> {
+HoleSectionId
+}
+class "WellPlanningWellbore" <<master-data>> {
+HoleSectionID
+}
+class "WellboreArchitecture" <<master-data>> {
+HoleSectionIDs[]
+}
+}
+"MasterData" -->  "HoleSection" 
+abstract "AbstractMaster" <<Abstraction>>
+"HoleSection" -right-|>  "AbstractMaster"
+}
+@enduml
