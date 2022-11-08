@@ -1007,9 +1007,9 @@ Changes to entity schemas:
        contained by accident a copy of the `TubularAssemblyType` values. The TubularAssemblyStatusType values have been
        reduced to the three values `Planned`, `Installed` and `Pulled`.
 2. **External data Sources**
-    1. [`osdu:wks:master-data--ConnectedSourceDataJob:1.2.0`](./master-data/ConnectedSourceDataJob.1.2.0.md) has an
-       additional property compared to the previous version 1.1.0. It allows to specify the schema authority so that
-       the `kind` values for the EDS created records can be controlled.
+    1. [`osdu:wks:master-data--ConnectedSourceDataJob:1.2.0`](./master-data/ConnectedSourceDataJob.1.2.0.md) got
+       augmented by additional properties compared to the previous version 1.1.0. Detailed migration notes explaining
+       the changes are provided [here](../Guides/MigrationGuides/M15/ConnectedSourceDataJob.1.1.0.md).
 3. **Well Delivery**
     1. [`osdu:wks:master-data--PlannedCementJob:1.1.0`](./master-data/PlannedCementJob.1.1.0.md) has been created with
        an additional `AdditiveRoleID` referring to the new

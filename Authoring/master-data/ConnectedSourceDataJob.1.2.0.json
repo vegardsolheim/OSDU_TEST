@@ -1,5 +1,5 @@
 {
-  "x-osdu-review-status": "Pending",
+  "x-osdu-review-status": "Accepted",
   "$id": "https://schema.osdu.opengroup.org/json/master-data/ConnectedSourceDataJob.1.2.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "ConnectedSourceDataJob",
@@ -263,7 +263,7 @@
         "FailedRecords": {
           "type": "array",
           "title": "Failed Record List",
-          "description": "A temporary solution before these references are stored in a related, external record for scalability: The data type/schema/kind of data being retrieved form the external source. The returned value should validate against the corresponding registered schema in the OSDU schema service.",
+          "description": "A temporary solution before these references are stored in a related, external record for scalability: The data type/schema/kind of data being retrieved form the external source. The failed records list which is retrieved from the external source.",
           "example": [
             "master-data--Well:AutoTest_999627606747",
             "master-data--Well:AutoTest_999759740759"
@@ -286,8 +286,8 @@
         },
         "CreateTimeMax": {
           "type": "string",
-          "title": "Max Create time for data records",
-          "description": "The Max Create time for data records (UTC).",
+          "title": "Max Create/Update Time for Data Records",
+          "description": "The maximum create/update time for data records (UTC).",
           "format": "date-time",
           "example": "2020-02-01T09:28:56.321-10:00",
           "x-osdu-frame-of-reference": "DateTime",
