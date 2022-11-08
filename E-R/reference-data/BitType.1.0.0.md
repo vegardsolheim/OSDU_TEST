@@ -10,7 +10,7 @@ The IADC list of Bit Types
 * Governance Authorities: IADC
 * Reference value type, governance model: FIXED
 * **Superseded by** &rarr; [`osdu:wks:reference-data--BitType:1.0.1`](BitType.1.0.1.md)
-* **Migration Guide** [`osdu:wks:reference-data--BitType:1.0.0` &rarr; `osdu:wks:reference-data--BitType:1.0.1`](../../Guides/MigrationGuides/M15/BitType.1.0.0.md)
+* **Migration Guide** [`osdu:wks:reference-data--BitType:1.0.0` &rarr; `osdu:wks:reference-data--BitType:1.0.1`](../../Guides/MigrationGuides/M13/BitType.1.0.0.md)
 * Link to &rarr; [Proposal workbook BitType.1.0.0.xlsx](../../Proposals/reference-data/BitType.1.0.0.xlsx) — (the link is only navigable in the Member GitLab)
 * Link to &rarr; [Authoring Schema BitType.1.0.0.json](../../Authoring/reference-data/BitType.1.0.0.json)
 * Link to &rarr; [Generated Schema BitType.1.0.0.json](../../Generated/reference-data/BitType.1.0.0.json)
