@@ -158,10 +158,12 @@
 |&rarr; [`osdu:wks:master-data--GeoPoliticalEntity:1.0.0`](../master-data/GeoPoliticalEntity.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--GeometricTargetSet:1.0.0`](../master-data/GeometricTargetSet.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--HoleSection:1.0.0`](../master-data/HoleSection.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:master-data--HoleSection:1.1.0`](../master-data/HoleSection.1.1.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:master-data--IsolatedInterval:1.0.0`](../master-data/IsolatedInterval.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--ModelFeature:1.0.0`](../master-data/ModelFeature.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--OperationsReport:1.0.0`](../master-data/OperationsReport.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--OperationsReport:1.1.0`](../master-data/OperationsReport.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:master-data--OperationsReport:1.2.0`](../master-data/OperationsReport.1.2.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:master-data--Organisation:1.0.0`](../master-data/Organisation.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--Organisation:1.1.0`](../master-data/Organisation.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--PerforationInterval:1.0.0`](../master-data/PerforationInterval.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
@@ -601,7 +603,7 @@
 |&rarr; [`osdu:wks:work-product-component--WellboreMarkerSet:1.2.1`](../work-product-component/WellboreMarkerSet.1.2.1.md)|Changes: Differences: Different values for allOf.$ref; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
  
 # Summary of New Schemas
-**Number of new Schemas: 26**
+**Number of new Schemas: 28**
  
 |Kind|Status|Status Local|Status Community|
 |----|----|----|----|
@@ -614,6 +616,8 @@
 |&rarr; [`osdu:wks:AbstractReferenceValueUpgrade:1.0.0`](../abstract/AbstractReferenceValueUpgrade.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:AbstractWellboreDrillingReason:1.1.0`](../abstract/AbstractWellboreDrillingReason.1.1.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:master-data--ConnectedSourceDataJob:1.2.0`](../master-data/ConnectedSourceDataJob.1.2.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
+|&rarr; [`osdu:wks:master-data--HoleSection:1.1.0`](../master-data/HoleSection.1.1.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
+|&rarr; [`osdu:wks:master-data--OperationsReport:1.2.0`](../master-data/OperationsReport.1.2.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:master-data--PlannedCementJob:1.1.0`](../master-data/PlannedCementJob.1.1.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:master-data--Rig:1.1.0`](../master-data/Rig.1.1.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:master-data--StorageFacility:1.1.0`](../master-data/StorageFacility.1.1.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|

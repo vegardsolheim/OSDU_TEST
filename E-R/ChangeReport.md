@@ -1024,6 +1024,14 @@ Changes to entity schemas:
            include `AbstractWellboreDrillingReason:1.1.0`; this makes the LaheeClassID property available. In the same
            revision, `AbstractFacility:1.1.0` is included making the Remark string in `AbstractFacilityEvent:1.1.0`,
            `AbstractFacilityOperator:1.1.0` and `AbstractFacilityState:1.1.0` available.
+    3. **OperationsReport** with value type corrections<br>
+       Updated minor version [`osdu-wks-master-data--OperationsReport:1.2.0`](./master-data/OperationsReport.1.2.0.md) 
+       (non-breaking) enabling the migration of three string properties to number properties. The number properties have 
+       new property names. Migration instructions and a detailed overview of the changes are given in the 
+       [M15 migration guides](../Guides/MigrationGuides/M15/OperationsReport.1.1.0.md). 
+    4. **HoleSection**, augmented<br>
+       A VerticalMeasurement was added to [`osdu-wks-master-data--HoleSection:1.1.0`](./master-data/HoleSection.1.1.0.md)
+       to provide a firm zero-depth point.
 4. **Seismic Domain**
    1. A new [`osdu:wks:reference-data--SEGY-HeaderMappingTemplate:1.0.0`](./reference-data/SEGY-HeaderMappingTemplate.1.0.0.md)
       is added to enable definitions of frequently used header parameter settings for SEG-Y file parsing. The
