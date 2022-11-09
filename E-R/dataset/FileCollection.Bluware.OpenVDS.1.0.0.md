@@ -10,7 +10,7 @@ The dataset representation for optimized seismic access using the OpenVDS (Open 
 * Governance Authorities: Bluware
 * Supported formats: `OVDS`
 * **Superseded by** &rarr; [`osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.1.0`](FileCollection.Bluware.OpenVDS.1.1.0.md)
-* **Migration Guide** [`osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.0.0` &rarr; `osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.1.0`](../../Guides/MigrationGuides/M15/FileCollection.Bluware.OpenVDS.1.0.0.md)
+* **Migration Guide** [`osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.0.0` &rarr; `osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.1.0`](../../Guides/MigrationGuides/M16/FileCollection.Bluware.OpenVDS.1.0.0.md)
 * Link to &rarr; [Proposal workbook FileCollection.Bluware.OpenVDS.1.0.0.xlsx](../../Proposals/dataset/FileCollection.Bluware.OpenVDS.1.0.0.xlsx) — (the link is only navigable in the Member GitLab)
 * Link to &rarr; [Authoring Schema FileCollection.Bluware.OpenVDS.1.0.0.json](../../Authoring/dataset/FileCollection.Bluware.OpenVDS.1.0.0.json)
 * Link to &rarr; [Generated Schema FileCollection.Bluware.OpenVDS.1.0.0.json](../../Generated/dataset/FileCollection.Bluware.OpenVDS.1.0.0.json)

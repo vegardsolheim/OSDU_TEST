@@ -8,7 +8,7 @@ The Generic File template.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:dataset--File.Generic:1.1.0`
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
-* **Migration Guide** [`osdu:wks:dataset--File.Generic:1.0.0` &rarr; `osdu:wks:dataset--File.Generic:1.1.0`](../../Guides/MigrationGuides/M15/File.Generic.1.0.0.md)
+* **Migration Guide** [`osdu:wks:dataset--File.Generic:1.0.0` &rarr; `osdu:wks:dataset--File.Generic:1.1.0`](../../Guides/MigrationGuides/M16/File.Generic.1.0.0.md)
 * Link to &rarr; [Proposal workbook File.Generic.1.1.0.xlsx](../../Proposals/dataset/File.Generic.1.1.0.xlsx) — (the link is only navigable in the Member GitLab)
 * Link to &rarr; [Authoring Schema File.Generic.1.1.0.json](../../Authoring/dataset/File.Generic.1.1.0.json)
 * Link to &rarr; [Generated Schema File.Generic.1.1.0.json](../../Generated/dataset/File.Generic.1.1.0.json)

@@ -1078,7 +1078,12 @@ Changes to entity schemas:
       3. [`osdu:wks:reference-data--DiscoverabilityBySearch:1.0.0`](./reference-data/DiscoverabilityBySearch.1.0.0.md)
          is a new, FIXED reference list enumerating the discoverability of a given property in the UsingKinds of
          reference-data--ReferenceValueUpgradeLookUp.
-7. **Partial Checksums in dataset types**<br>
+
+# Snapshot 2022-11-09 (towards M16))
+
+Detailed report of changes _after_ [2022-11-09](./_ChangeReports/ChangeReport-2022-11-09.md).
+
+1. **Partial Checksums in dataset types**<br>
    Large files will challenge the checksum computation (see
    [File service issue #75](https://community.opengroup.org/osdu/platform/system/file/-/issues/75)). To address
    this, we added partial checksum structures to the common 

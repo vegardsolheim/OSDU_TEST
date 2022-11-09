@@ -9,7 +9,7 @@ A generic representation for  SEGY dataset represented as set of files, e.g. rep
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * **Superseded by** &rarr; [`osdu:wks:dataset--FileCollection.SEGY:1.1.0`](FileCollection.SEGY.1.1.0.md)
-* **Migration Guide** [`osdu:wks:dataset--FileCollection.SEGY:1.0.0` &rarr; `osdu:wks:dataset--FileCollection.SEGY:1.1.0`](../../Guides/MigrationGuides/M15/FileCollection.SEGY.1.0.0.md)
+* **Migration Guide** [`osdu:wks:dataset--FileCollection.SEGY:1.0.0` &rarr; `osdu:wks:dataset--FileCollection.SEGY:1.1.0`](../../Guides/MigrationGuides/M16/FileCollection.SEGY.1.0.0.md)
 * Link to &rarr; [Proposal workbook FileCollection.SEGY.1.0.0.xlsx](../../Proposals/dataset/FileCollection.SEGY.1.0.0.xlsx) — (the link is only navigable in the Member GitLab)
 * Link to &rarr; [Authoring Schema FileCollection.SEGY.1.0.0.json](../../Authoring/dataset/FileCollection.SEGY.1.0.0.json)
 * Link to &rarr; [Generated Schema FileCollection.SEGY.1.0.0.json](../../Generated/dataset/FileCollection.SEGY.1.0.0.json)
