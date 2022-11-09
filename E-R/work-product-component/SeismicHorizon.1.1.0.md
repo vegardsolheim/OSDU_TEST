@@ -9,7 +9,7 @@ A set of picks related to seismic processing geometry which define a surface.  T
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Supported formats: `RESQML`, `csv`
-* **Migration Guide** [`osdu:wks:work-product-component--SeismicHorizon:1.0.0` &rarr; `osdu:wks:work-product-component--SeismicHorizon:1.1.0`](../../Guides/MigrationGuides/M11/SeismicHorizon.1.0.0.md)
+* **Migration Guide (M11)** [`osdu:wks:work-product-component--SeismicHorizon:1.0.0` &rarr; `osdu:wks:work-product-component--SeismicHorizon:1.1.0`](../../Guides/MigrationGuides/M11/SeismicHorizon.1.0.0.md)
 * Link to &rarr; [Proposal workbook SeismicHorizon.1.1.0.xlsx](../../Proposals/work-product-component/SeismicHorizon.1.1.0.xlsx) — (the link is only navigable in the Member GitLab)
 * Link to &rarr; [Authoring Schema SeismicHorizon.1.1.0.json](../../Authoring/work-product-component/SeismicHorizon.1.1.0.json)
 * Link to &rarr; [Generated Schema SeismicHorizon.1.1.0.json](../../Generated/work-product-component/SeismicHorizon.1.1.0.json)

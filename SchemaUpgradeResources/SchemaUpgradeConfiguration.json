@@ -40,6 +40,12 @@
   "osdu:wks:master-data--FluidsReport:1.1.0": [
     "osdu:wks:master-data--FluidsReport:1.0.0"
   ],
+  "osdu:wks:work-product-component--GeoReferencedImage:1.1.0": [
+    "osdu:wks:work-product-component--GeoReferencedImage:1.0.0"
+  ],
+  "osdu:wks:master-data--HoleSection:1.1.0": [
+    "osdu:wks:master-data--HoleSection:1.0.0"
+  ],
   "osdu:wks:reference-data--LogCurveFamily:1.1.0": [
     "osdu:wks:reference-data--LogCurveFamily:1.0.0"
   ],
@@ -83,6 +89,9 @@
   "osdu:wks:master-data--SeismicAcquisitionSurvey:1.2.0": [
     "osdu:wks:master-data--SeismicAcquisitionSurvey:1.0.0",
     "osdu:wks:master-data--SeismicAcquisitionSurvey:1.1.0"
+  ],
+  "osdu:wks:work-product-component--SeismicBinGrid:1.1.0": [
+    "osdu:wks:work-product-component--SeismicBinGrid:1.0.0"
   ],
   "osdu:wks:reference-data--SeismicEnergySourceType:1.0.1": [
     "osdu:wks:reference-data--SeismicEnergySourceType:1.0.0"

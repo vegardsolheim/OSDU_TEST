@@ -9,7 +9,7 @@ Unsealed structural model representations associated to geometric elements such 
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * **Superseded by** &rarr; [`osdu:wks:work-product-component--UnsealedSurfaceFramework:1.1.0`](UnsealedSurfaceFramework.1.1.0.md)
-* **Migration Guide** [`osdu:wks:work-product-component--UnsealedSurfaceFramework:1.0.0` &rarr; `osdu:wks:work-product-component--UnsealedSurfaceFramework:1.1.0`](../../Guides/MigrationGuides/M11/UnsealedSurfaceFramework.1.0.0.md)
+* **Migration Guide (M11)** [`osdu:wks:work-product-component--UnsealedSurfaceFramework:1.0.0` &rarr; `osdu:wks:work-product-component--UnsealedSurfaceFramework:1.1.0`](../../Guides/MigrationGuides/M11/UnsealedSurfaceFramework.1.0.0.md)
 * Link to &rarr; [Proposal workbook UnsealedSurfaceFramework.1.0.0.xlsx](../../Proposals/work-product-component/UnsealedSurfaceFramework.1.0.0.xlsx) — (the link is only navigable in the Member GitLab)
 * Link to &rarr; [Authoring Schema UnsealedSurfaceFramework.1.0.0.json](../../Authoring/work-product-component/UnsealedSurfaceFramework.1.0.0.json)
 * Link to &rarr; [Generated Schema UnsealedSurfaceFramework.1.0.0.json](../../Generated/work-product-component/UnsealedSurfaceFramework.1.0.0.json)

@@ -12,7 +12,7 @@ definitions and Code styles. The previous OSDU values, which often used inconsis
 superseding values indicated. If operators want to migrate to the PPDM reference values a migration is required, which 
 is presented in the individual migration pages:
 
-1. [BitType:1.0.1 Migration](BitType.1.0.0.md)
+1. [BitType:1.0.1 Migration](BitType.1.0.1.md)
 2. [DrillingReasonType:1.0.0](DrillingReasonType.1.0.0.md) (deprecation)
 2. [SeismicEnergySourceType:1.0.1 Migration](SeismicEnergySourceType.1.0.0.md)
 3. [VerticalMeasurementPath:1.0.1 Migration](VerticalMeasurementPath.1.0.0.md)

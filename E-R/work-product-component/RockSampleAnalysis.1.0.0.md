@@ -9,7 +9,7 @@ The meta-data about a rock sample analysis related to core or outcrop rock sampl
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * **Superseded by** &rarr; [`osdu:wks:work-product-component--RockSampleAnalysis:1.1.0`](RockSampleAnalysis.1.1.0.md)
-* **Migration Guide** [`osdu:wks:work-product-component--RockSampleAnalysis:1.0.0` &rarr; `osdu:wks:work-product-component--RockSampleAnalysis:1.1.0`](../../Guides/MigrationGuides/M14/RockSampleAnalysis.1.0.0.md)
+* **Migration Guide (M14)** [`osdu:wks:work-product-component--RockSampleAnalysis:1.0.0` &rarr; `osdu:wks:work-product-component--RockSampleAnalysis:1.1.0`](../../Guides/MigrationGuides/M14/RockSampleAnalysis.1.0.0.md)
 * Link to &rarr; [Proposal workbook RockSampleAnalysis.1.0.0.xlsx](../../Proposals/work-product-component/RockSampleAnalysis.1.0.0.xlsx) — (the link is only navigable in the Member GitLab)
 * Link to &rarr; [Authoring Schema RockSampleAnalysis.1.0.0.json](../../Authoring/work-product-component/RockSampleAnalysis.1.0.0.json)
 * Link to &rarr; [Generated Schema RockSampleAnalysis.1.0.0.json](../../Generated/work-product-component/RockSampleAnalysis.1.0.0.json)

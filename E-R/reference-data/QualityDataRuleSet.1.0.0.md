@@ -9,7 +9,7 @@ A set of data quality rules to assess a specific aspect in the trustworthiness o
 * Schema status: PUBLISHED
 * Governance Authorities: None
 * **Superseded by** &rarr; [`osdu:wks:reference-data--QualityDataRuleSet:2.0.0`](QualityDataRuleSet.2.0.0.md)
-* **Migration Guide** [`osdu:wks:reference-data--QualityDataRuleSet:1.0.0` &rarr; `osdu:wks:reference-data--QualityDataRuleSet:2.0.0`](../../Guides/MigrationGuides/M12/QualityDataRuleSet.1.0.0.md)
+* **Migration Guide (M12)** [`osdu:wks:reference-data--QualityDataRuleSet:1.0.0` &rarr; `osdu:wks:reference-data--QualityDataRuleSet:2.0.0`](../../Guides/MigrationGuides/M12/QualityDataRuleSet.1.0.0.md)
 * Link to &rarr; [Authoring Schema QualityDataRuleSet.1.0.0.json](../../Authoring/reference-data/QualityDataRuleSet.1.0.0.json)
 * Link to &rarr; [Generated Schema QualityDataRuleSet.1.0.0.json](../../Generated/reference-data/QualityDataRuleSet.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource QualityDataRuleSet.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//reference-data/QualityDataRuleSet.1.0.0.json)
