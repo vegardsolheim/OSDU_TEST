@@ -7,7 +7,7 @@
 The business rule is a collection of one or more data rule sets with their run status as well as a collection of individual rules with their run status.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractBusinessRule:1.0.0`
 * Schema status: PUBLISHED
-* **Migration Guide** [`osdu:wks:AbstractBusinessRule:1.0.0`](../../Guides/MigrationGuides/M11/AbstractBusinessRule.1.0.0.md)
+* **Migration Guide (M11)** [`osdu:wks:AbstractBusinessRule:1.0.0`](../../Guides/MigrationGuides/M11/AbstractBusinessRule.1.0.0.md)
 * Link to &rarr; [Proposal workbook AbstractBusinessRule.1.0.0.xlsx](../../Proposals/abstract/AbstractBusinessRule.1.0.0.xlsx) — (the link is only navigable in the Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractBusinessRule.1.0.0.json](../../Authoring/abstract/AbstractBusinessRule.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractBusinessRule.1.0.0.json](../../Generated/abstract/AbstractBusinessRule.1.0.0.json)

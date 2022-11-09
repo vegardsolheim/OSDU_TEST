@@ -9,7 +9,7 @@ LogCurveFamily is the detailed Geological Physical Quantity Measured - such as n
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: LOCAL
-* **Migration Guide** [`osdu:wks:reference-data--LogCurveFamily:1.0.0` &rarr; `osdu:wks:reference-data--LogCurveFamily:1.1.0`](../../Guides/MigrationGuides/M10/LogCurveFamily.1.0.0.md)
+* **Migration Guide (M10)** [`osdu:wks:reference-data--LogCurveFamily:1.0.0` &rarr; `osdu:wks:reference-data--LogCurveFamily:1.1.0`](../../Guides/MigrationGuides/M10/LogCurveFamily.1.0.0.md)
 * Link to &rarr; [Proposal workbook LogCurveFamily.1.1.0.xlsx](../../Proposals/reference-data/LogCurveFamily.1.1.0.xlsx) — (the link is only navigable in the Member GitLab)
 * Link to &rarr; [Authoring Schema LogCurveFamily.1.1.0.json](../../Authoring/reference-data/LogCurveFamily.1.1.0.json)
 * Link to &rarr; [Generated Schema LogCurveFamily.1.1.0.json](../../Generated/reference-data/LogCurveFamily.1.1.0.json)

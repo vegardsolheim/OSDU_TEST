@@ -9,7 +9,7 @@ A representation of the surface positions for each subsurface node in a set of p
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Supported formats: `P6/11`, `csv`
-* **Migration Guide** [`osdu:wks:work-product-component--SeismicBinGrid:1.0.0` &rarr; `osdu:wks:work-product-component--SeismicBinGrid:1.1.0`](../../Guides/MigrationGuides/M15/SeismicBinGrid.1.0.0.md)
+* **Migration Guide (M15)** [`osdu:wks:work-product-component--SeismicBinGrid:1.0.0` &rarr; `osdu:wks:work-product-component--SeismicBinGrid:1.1.0`](../../Guides/MigrationGuides/M15/SeismicBinGrid.1.0.0.md)
 * Link to &rarr; [Proposal workbook SeismicBinGrid.1.1.0.xlsx](../../Proposals/work-product-component/SeismicBinGrid.1.1.0.xlsx) — (the link is only navigable in the Member GitLab)
 * Link to &rarr; [Authoring Schema SeismicBinGrid.1.1.0.json](../../Authoring/work-product-component/SeismicBinGrid.1.1.0.json)
 * Link to &rarr; [Generated Schema SeismicBinGrid.1.1.0.json](../../Generated/work-product-component/SeismicBinGrid.1.1.0.json)

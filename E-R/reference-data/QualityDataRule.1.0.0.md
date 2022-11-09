@@ -10,7 +10,7 @@ Generic reference object quality rule
 * Governance Authorities: namespace:reference-data/OrganisationType:osdu
 * Reference value type, governance model: LOCAL
 * **Superseded by** &rarr; [`osdu:wks:reference-data--QualityDataRule:1.1.0`](QualityDataRule.1.1.0.md)
-* **Migration Guide** [`osdu:wks:reference-data--QualityDataRule:1.0.0` &rarr; `osdu:wks:reference-data--QualityDataRule:1.1.0`](../../Guides/MigrationGuides/M12/QualityDataRule.1.0.0.md)
+* **Migration Guide (M12)** [`osdu:wks:reference-data--QualityDataRule:1.0.0` &rarr; `osdu:wks:reference-data--QualityDataRule:1.1.0`](../../Guides/MigrationGuides/M12/QualityDataRule.1.0.0.md)
 * Link to &rarr; [Authoring Schema QualityDataRule.1.0.0.json](../../Authoring/reference-data/QualityDataRule.1.0.0.json)
 * Link to &rarr; [Generated Schema QualityDataRule.1.0.0.json](../../Generated/reference-data/QualityDataRule.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource QualityDataRule.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//reference-data/QualityDataRule.1.0.0.json)

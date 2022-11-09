@@ -9,7 +9,7 @@ Wellbore Markers identify the depth in a wellbore, measured below a reference el
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Supported formats: `WITSML`, `RESQML`, `csv`
-* **Migration Guide** [`osdu:wks:work-product-component--WellboreMarkerSet:1.2.0` &rarr; `osdu:wks:work-product-component--WellboreMarkerSet:1.2.1`](../../Guides/MigrationGuides/M14/WellboreMarkerSet.1.2.0.md)
+* **Migration Guide (M14)** [`osdu:wks:work-product-component--WellboreMarkerSet:1.2.0` &rarr; `osdu:wks:work-product-component--WellboreMarkerSet:1.2.1`](../../Guides/MigrationGuides/M14/WellboreMarkerSet.1.2.0.md)
 * Link to &rarr; [Proposal workbook WellboreMarkerSet.1.2.1.xlsx](../../Proposals/work-product-component/WellboreMarkerSet.1.2.1.xlsx) — (the link is only navigable in the Member GitLab)
 * Link to &rarr; [Authoring Schema WellboreMarkerSet.1.2.1.json](../../Authoring/work-product-component/WellboreMarkerSet.1.2.1.json)
 * Link to &rarr; [Generated Schema WellboreMarkerSet.1.2.1.json](../../Generated/work-product-component/WellboreMarkerSet.1.2.1.json)

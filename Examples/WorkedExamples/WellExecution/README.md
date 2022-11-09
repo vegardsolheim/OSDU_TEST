@@ -554,8 +554,6 @@ object is definitely NOT restricted to just drilling operations.
         "StartDateTime": "2022-01-22T06:00:00.00Z",
         "EndDateTime": "2022-01-22T08:00:00.00Z",
         "ActualDuration": 12345.6,
-        "MeasuredDepth": 12345.6,
-        "TVD": 12345.6,
         "Phase": "Example Phase",
         "ActivityCodeID": "partition-id:reference-data--ActivityCode:Safetymeeting_wa_sw_cs_cw_wcic:",
         "DetailActivity": "Example Detail Activity",
