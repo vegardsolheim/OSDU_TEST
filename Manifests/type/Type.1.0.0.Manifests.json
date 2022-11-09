@@ -1303,8 +1303,8 @@
         "Name": "HoleSection",
         "Description": "A section of a wellbore of a constant diameter",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/HoleSection.1.0.0.json",
-        "SchemaKind": "osdu:wks:master-data--HoleSection:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/HoleSection.1.1.0.json",
+        "SchemaKind": "osdu:wks:master-data--HoleSection:1.1.0",
         "GroupType": "master-data",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -1399,8 +1399,8 @@
         "Name": "OperationsReport",
         "Description": "A standard report of all drilling, completion or well work events conducted on a well during a given period, usually a 24-hour day.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/OperationsReport.1.1.0.json",
-        "SchemaKind": "osdu:wks:master-data--OperationsReport:1.1.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/OperationsReport.1.2.0.json",
+        "SchemaKind": "osdu:wks:master-data--OperationsReport:1.2.0",
         "GroupType": "master-data",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -12732,8 +12732,8 @@
         "Name": "GeoReferencedImage",
         "Description": "An image representation which contains a coordinate reference system or relates the image map or aerial photo image to a coordinate reference system. With this reference it is possible to compute world coordinates for each image pixel position. The mapping from pixel to world coordinates is often provided by companion file, a so-called world file, see: https://en.wikipedia.org/wiki/World_file.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/GeoReferencedImage.1.0.0.json",
-        "SchemaKind": "osdu:wks:work-product-component--GeoReferencedImage:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/GeoReferencedImage.1.1.0.json",
+        "SchemaKind": "osdu:wks:work-product-component--GeoReferencedImage:1.1.0",
         "GroupType": "work-product-component",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -13469,8 +13469,8 @@
         "Name": "SeismicBinGrid",
         "Description": "A representation of the surface positions for each subsurface node in a set of processed trace data work product components with common positions.  Different sampling (spacing) and extents (ranges) in the trace data may be handled by the same bin grid.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/SeismicBinGrid.1.0.0.json",
-        "SchemaKind": "osdu:wks:work-product-component--SeismicBinGrid:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/SeismicBinGrid.1.1.0.json",
+        "SchemaKind": "osdu:wks:work-product-component--SeismicBinGrid:1.1.0",
         "GroupType": "work-product-component",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
