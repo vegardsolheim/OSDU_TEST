@@ -51,15 +51,15 @@
   "osdu:wks:AbstractFileCollection:1.0.0": {
     "DatasetProperties.FileSourceInfos[]": "object"
   },
-  "osdu:wks:AbstractGeoJson.PropertiesBinGridCorners:1.0.0": {
-    "PointProperties[]": "object"
-  },
   "osdu:wks:AbstractFileCollection:1.1.0": {
     "DatasetProperties.FileSourceInfos[]": "object",
     "DatasetProperties.FileSourceInfos[].PartialChecksums[]": "object"
   },
   "osdu:wks:AbstractFileSourceInfo:1.1.0": {
     "PartialChecksums[]": "object"
+  },
+  "osdu:wks:AbstractGeoJson.PropertiesBinGridCorners:1.0.0": {
+    "PointProperties[]": "object"
   },
   "osdu:wks:AbstractGridRepresentation:1.0.0": {
     "IndexableElementCount[]": "object"

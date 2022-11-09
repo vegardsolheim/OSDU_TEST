@@ -8,6 +8,7 @@ A file accompanying a File.Image.JPEG, File.Image.PNG or File.Image.TIFF contain
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:dataset--File.Image.WorldFile:1.1.0`
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
+* **Migration Guide** [`osdu:wks:dataset--File.Image.WorldFile:1.0.0` &rarr; `osdu:wks:dataset--File.Image.WorldFile:1.1.0`](../../Guides/MigrationGuides/M15/File.Image.WorldFile.1.0.0.md)
 * Link to &rarr; [Proposal workbook File.Image.WorldFile.1.1.0.xlsx](../../Proposals/dataset/File.Image.WorldFile.1.1.0.xlsx) — (the link is only navigable in the Member GitLab)
 * Link to &rarr; [Authoring Schema File.Image.WorldFile.1.1.0.json](../../Authoring/dataset/File.Image.WorldFile.1.1.0.json)
 * Link to &rarr; [Generated Schema File.Image.WorldFile.1.1.0.json](../../Generated/dataset/File.Image.WorldFile.1.1.0.json)

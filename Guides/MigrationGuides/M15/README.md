@@ -42,6 +42,18 @@ is presented in the individual migration pages:
 * Additional `data.VerticalMeasurement` for [`HoleSection:1.1.0`](HoleSection.1.0.0.md) to provide a firm zero-depth
   point.
 
+[Back to TOC](#TOC)
+
+---
+
+## dataset File and FileCollection
+
+From M15 on it is possible to capture checksums computed for the first N bytes of the file. This is achieved by an additional property in [AbstractFileSourceInfo]
+
+[Back to TOC](#TOC)
+
+---
+
 # Links
 
 * [Back to Migration Guides](../README.md)

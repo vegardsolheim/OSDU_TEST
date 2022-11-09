@@ -46,10 +46,10 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:AbstractFeatureCollection:1.0.0](abstract/AbstractFeatureCollection.1.0.0.md)|features[].geometry.geometries[]|object (default)|FeatureCollection-like structure indexed as GeoJSON|
 |&rarr; [osdu:wks:AbstractFile:1.1.0](abstract/AbstractFile.1.1.0.md)|DatasetProperties.FileSourceInfo.PartialChecksums[]|object (default)|-|
 |&rarr; [osdu:wks:AbstractFileCollection:1.0.0](abstract/AbstractFileCollection.1.0.0.md)|DatasetProperties.FileSourceInfos[]|object (default)|-|
-|&rarr; [osdu:wks:AbstractGeoJson.PropertiesBinGridCorners:1.0.0](abstract/AbstractGeoJson.PropertiesBinGridCorners.1.0.0.md)|PointProperties[]|object (default)|-|
 |&rarr; [osdu:wks:AbstractFileCollection:1.1.0](abstract/AbstractFileCollection.1.1.0.md)|DatasetProperties.FileSourceInfos[]|object (default)|-|
 |&rarr; [osdu:wks:AbstractFileCollection:1.1.0](abstract/AbstractFileCollection.1.1.0.md)|DatasetProperties.FileSourceInfos[].PartialChecksums[]|object (default)|-|
 |&rarr; [osdu:wks:AbstractFileSourceInfo:1.1.0](abstract/AbstractFileSourceInfo.1.1.0.md)|PartialChecksums[]|object (default)|-|
+|&rarr; [osdu:wks:AbstractGeoJson.PropertiesBinGridCorners:1.0.0](abstract/AbstractGeoJson.PropertiesBinGridCorners.1.0.0.md)|PointProperties[]|object (default)|-|
 |&rarr; [osdu:wks:AbstractGridRepresentation:1.0.0](abstract/AbstractGridRepresentation.1.0.0.md)|IndexableElementCount[]|object (default)|-|
 |&rarr; [osdu:wks:AbstractMaster:1.0.0](abstract/AbstractMaster.1.0.0.md)|NameAliases[]|nested|-|
 |&rarr; [osdu:wks:AbstractMaster:1.0.0](abstract/AbstractMaster.1.0.0.md)|GeoContexts[]|nested|-|

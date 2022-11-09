@@ -1078,3 +1078,22 @@ Changes to entity schemas:
       3. [`osdu:wks:reference-data--DiscoverabilityBySearch:1.0.0`](./reference-data/DiscoverabilityBySearch.1.0.0.md)
          is a new, FIXED reference list enumerating the discoverability of a given property in the UsingKinds of
          reference-data--ReferenceValueUpgradeLookUp.
+7. **Partial Checksums in dataset types**<br>
+   Large files will challenge the checksum computation (see
+   [File service issue #75](https://community.opengroup.org/osdu/platform/system/file/-/issues/75)). To address
+   this, we added partial checksum structures to the common 
+   [AbstractFileSourceInfo](./abstract/AbstractFileSourceInfo.1.1.0.md), which is included in virtually every
+   file and file collection type:
+   1. [`osdu:wks:dataset--File.Generic:1.1.0`](./dataset/File.Generic.1.1.0.md)
+   2. [`osdu:wks:dataset--File.GeoJSON:1.1.0`](./dataset/File.GeoJSON.1.1.0.md)
+   3. [`osdu:wks:dataset--File.Image.JPEG:1.1.0`](./dataset/File.Image.JPEG.1.1.0.md)
+   4. [`osdu:wks:dataset--File.Image.PNG:1.1.0`](./dataset/File.Image.PNG.1.1.0.md)
+   5. [`osdu:wks:dataset--File.Image.TIFF:1.1.0`](./dataset/File.Image.TIFF.1.1.0.md)
+   6. [`osdu:wks:dataset--File.Image.WorldFile:1.1.0`](./dataset/File.Image.WorldFile.1.1.0.md)
+   7. [`osdu:wks:dataset--File.OGC.GeoTIFF:1.1.0`](./dataset/File.OGC.GeoTIFF.1.1.0.md)
+   8. [`osdu:wks:dataset--File.WITSML:1.1.0`](./dataset/File.WITSML.1.1.0.md)
+   9. [`osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.1.0`](./dataset/FileCollection.Bluware.OpenVDS.1.1.0.md)
+   10. [`osdu:wks:dataset--FileCollection.Esri.Shape:1.1.0`](./dataset/FileCollection.Esri.Shape.1.1.0.md)
+   11. [`osdu:wks:dataset--FileCollection.Generic:1.1.0`](./dataset/FileCollection.Generic.1.1.0.md)
+   12. [`osdu:wks:dataset--FileCollection.SEGY:1.1.0`](./dataset/FileCollection.SEGY.1.1.0.md)
+   13. [`osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.1.0`](./dataset/FileCollection.Slb.OpenZGY.1.1.0.md)

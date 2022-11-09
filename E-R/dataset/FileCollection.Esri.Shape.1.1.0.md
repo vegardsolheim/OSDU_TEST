@@ -8,6 +8,7 @@ A dataset representing a shapefile format, i.e. a collection of files with speci
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:dataset--FileCollection.Esri.Shape:1.1.0`
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
+* **Migration Guide** [`osdu:wks:dataset--FileCollection.Esri.Shape:1.0.0` &rarr; `osdu:wks:dataset--FileCollection.Esri.Shape:1.1.0`](../../Guides/MigrationGuides/M15/FileCollection.Esri.Shape.1.0.0.md)
 * Link to &rarr; [Proposal workbook FileCollection.Esri.Shape.1.1.0.xlsx](../../Proposals/dataset/FileCollection.Esri.Shape.1.1.0.xlsx) — (the link is only navigable in the Member GitLab)
 * Link to &rarr; [Authoring Schema FileCollection.Esri.Shape.1.1.0.json](../../Authoring/dataset/FileCollection.Esri.Shape.1.1.0.json)
 * Link to &rarr; [Generated Schema FileCollection.Esri.Shape.1.1.0.json](../../Generated/dataset/FileCollection.Esri.Shape.1.1.0.json)

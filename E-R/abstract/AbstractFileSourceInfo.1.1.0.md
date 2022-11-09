@@ -7,6 +7,7 @@
 A schema fragment to describe file source information.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractFileSourceInfo:1.1.0`
 * Schema status: PUBLISHED
+* **Migration Guide** [`osdu:wks:AbstractFileSourceInfo:1.0.0` &rarr; `osdu:wks:AbstractFileSourceInfo:1.1.0`](../../Guides/MigrationGuides/M15/AbstractFileSourceInfo.1.0.0.md)
 * Link to &rarr; [Proposal workbook AbstractFileSourceInfo.1.1.0.xlsx](../../Proposals/abstract/AbstractFileSourceInfo.1.1.0.xlsx) — (the link is only navigable in the Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractFileSourceInfo.1.1.0.json](../../Authoring/abstract/AbstractFileSourceInfo.1.1.0.json)
 * Link to &rarr; [Generated Schema AbstractFileSourceInfo.1.1.0.json](../../Generated/abstract/AbstractFileSourceInfo.1.1.0.json)

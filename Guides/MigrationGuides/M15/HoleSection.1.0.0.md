@@ -25,6 +25,6 @@ M15 adds the `VerticalMeasurement` property:
 
 # Links
 
-* [Back to Milestone](../M13/README.md)
+* [Back to Milestone](README.md)
 * [Back to Migration Guides](../README.md)
 * [Back to Guides](../../README.md)
