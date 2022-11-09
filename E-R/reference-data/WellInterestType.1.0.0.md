@@ -9,7 +9,7 @@ Well Business Interest [Well Interest Type] describes whether a company currentl
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* **Migration Guide** [`osdu:wks:reference-data--WellInterestType:1.0.0`](../../Guides/MigrationGuides/M12/WellInterestType.1.0.0.md)
+* **Migration Guide (M12)** [`osdu:wks:reference-data--WellInterestType:1.0.0`](../../Guides/MigrationGuides/M12/WellInterestType.1.0.0.md)
 * Link to &rarr; [Proposal workbook WellInterestType.1.0.0.xlsx](../../Proposals/reference-data/WellInterestType.1.0.0.xlsx) — (the link is only navigable in the Member GitLab)
 * Link to &rarr; [Authoring Schema WellInterestType.1.0.0.json](../../Authoring/reference-data/WellInterestType.1.0.0.json)
 * Link to &rarr; [Generated Schema WellInterestType.1.0.0.json](../../Generated/reference-data/WellInterestType.1.0.0.json)

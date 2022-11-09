@@ -9,7 +9,7 @@ A horizontal plane of reference for well depth and elevation measurements.
 * Schema status: PUBLISHED
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
-* **Migration Guide** [`osdu:wks:reference-data--VerticalMeasurementType:1.0.1` &rarr; `osdu:wks:reference-data--VerticalMeasurementType:1.0.2`](../../Guides/MigrationGuides/M14/VerticalMeasurementType.1.0.1.md)
+* **Migration Guide (M14)** [`osdu:wks:reference-data--VerticalMeasurementType:1.0.1` &rarr; `osdu:wks:reference-data--VerticalMeasurementType:1.0.2`](../../Guides/MigrationGuides/M14/VerticalMeasurementType.1.0.1.md)
 * Link to &rarr; [Authoring Schema VerticalMeasurementType.1.0.2.json](../../Authoring/reference-data/VerticalMeasurementType.1.0.2.json)
 * Link to &rarr; [Generated Schema VerticalMeasurementType.1.0.2.json](../../Generated/reference-data/VerticalMeasurementType.1.0.2.json)
 * Link to &rarr; [Community Schema Registration Resource VerticalMeasurementType.1.0.2.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//reference-data/VerticalMeasurementType.1.0.2.json)

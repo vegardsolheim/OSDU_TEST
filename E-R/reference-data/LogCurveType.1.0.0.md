@@ -10,7 +10,7 @@ LogCurveType is the standard mnemonic chosen by the company - OSDU provides an i
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
 * **Superseded by** &rarr; [`osdu:wks:reference-data--LogCurveType:1.1.0`](LogCurveType.1.1.0.md)
-* **Migration Guide** [`osdu:wks:reference-data--LogCurveType:1.0.0` &rarr; `osdu:wks:reference-data--LogCurveType:1.1.0`](../../Guides/MigrationGuides/M10/LogCurveType.1.0.0.md)
+* **Migration Guide (M10)** [`osdu:wks:reference-data--LogCurveType:1.0.0` &rarr; `osdu:wks:reference-data--LogCurveType:1.1.0`](../../Guides/MigrationGuides/M10/LogCurveType.1.0.0.md)
 * Link to &rarr; [Authoring Schema LogCurveType.1.0.0.json](../../Authoring/reference-data/LogCurveType.1.0.0.json)
 * Link to &rarr; [Generated Schema LogCurveType.1.0.0.json](../../Generated/reference-data/LogCurveType.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource LogCurveType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//reference-data/LogCurveType.1.0.0.json)
