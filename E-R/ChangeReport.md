@@ -1007,9 +1007,9 @@ Changes to entity schemas:
        contained by accident a copy of the `TubularAssemblyType` values. The TubularAssemblyStatusType values have been
        reduced to the three values `Planned`, `Installed` and `Pulled`.
 2. **External data Sources**
-    1. [`osdu:wks:master-data--ConnectedSourceDataJob:1.2.0`](./master-data/ConnectedSourceDataJob.1.2.0.md) has an
-       additional property compared to the previous version 1.1.0. It allows to specify the schema authority so that
-       the `kind` values for the EDS created records can be controlled.
+    1. [`osdu:wks:master-data--ConnectedSourceDataJob:1.2.0`](./master-data/ConnectedSourceDataJob.1.2.0.md) got
+       augmented by additional properties compared to the previous version 1.1.0. Detailed migration notes explaining
+       the changes are provided [here](../Guides/MigrationGuides/M15/ConnectedSourceDataJob.1.1.0.md).
 3. **Well Delivery**
     1. [`osdu:wks:master-data--PlannedCementJob:1.1.0`](./master-data/PlannedCementJob.1.1.0.md) has been created with
        an additional `AdditiveRoleID` referring to the new
@@ -1024,6 +1024,14 @@ Changes to entity schemas:
            include `AbstractWellboreDrillingReason:1.1.0`; this makes the LaheeClassID property available. In the same
            revision, `AbstractFacility:1.1.0` is included making the Remark string in `AbstractFacilityEvent:1.1.0`,
            `AbstractFacilityOperator:1.1.0` and `AbstractFacilityState:1.1.0` available.
+    3. **OperationsReport** with value type corrections<br>
+       Updated minor version [`osdu-wks-master-data--OperationsReport:1.2.0`](./master-data/OperationsReport.1.2.0.md) 
+       (non-breaking) enabling the migration of three string properties to number properties. The number properties have 
+       new property names. Migration instructions and a detailed overview of the changes are given in the 
+       [M15 migration guides](../Guides/MigrationGuides/M15/OperationsReport.1.1.0.md). 
+    4. **HoleSection**, augmented<br>
+       A VerticalMeasurement was added to [`osdu-wks-master-data--HoleSection:1.1.0`](./master-data/HoleSection.1.1.0.md)
+       to provide a firm zero-depth point.
 4. **Seismic Domain**
    1. A new [`osdu:wks:reference-data--SEGY-HeaderMappingTemplate:1.0.0`](./reference-data/SEGY-HeaderMappingTemplate.1.0.0.md)
       is added to enable definitions of frequently used header parameter settings for SEG-Y file parsing. The
@@ -1031,6 +1039,10 @@ Changes to entity schemas:
       included in [dataset--FileCollection.SEGY](./dataset/FileCollection.SEGY.1.0.0.md). The 
       [worked example](../Examples/WorkedExamples/SeismicLoadingManifests/README.md) has been
       extended to cover the usage of this reference value type.
+   2. The recommended usage for BinGrid has been clarified. [AbstractBinGrid:1.1.0](./abstract/AbstractBinGrid.1.1.0.md)
+      captures these new usage. The improved bin grid definition is included by new schema versions of:
+      1. [`osdu:wks:work-product-component--GeoReferencedImage:1.1.0`](./work-product-component/GeoReferencedImage.1.1.0.md)
+      2. [`osdu:wks:work-product-component--SeismicBinGrid:1.1.0`](./work-product-component/SeismicBinGrid.1.1.0.md)
 5. **Facilities**<br>
    AbstractFacility includes a number of Facility-specific schema fragments, which carry status, event and operator
    history records. These fragments did not contain a free text `Remark` string capturing additional context. In M15 

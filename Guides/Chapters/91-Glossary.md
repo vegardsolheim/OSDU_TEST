@@ -814,7 +814,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Geo-Referenced-Image"></a>
 * **Geo Referenced Image**<br>
   (OSDU entity type **GeoReferencedImage** in group-type work-product-component) Description: _An image representation which contains a coordinate reference system or relates the image map or aerial photo image to a coordinate reference system. With this reference it is possible to compute world coordinates for each image pixel position. The mapping from pixel to world coordinates is often provided by companion file, a so-called world file, see: https://en.wikipedia.org/wiki/World_file._<br>
-    &rarr; _OSDU types/schemas:_ [work-product-component--GeoReferencedImage](../../E-R/work-product-component/GeoReferencedImage.1.0.0.md)
+    &rarr; _OSDU types/schemas:_ [work-product-component--GeoReferencedImage](../../E-R/work-product-component/GeoReferencedImage.1.1.0.md)
 <a name="Geo-Referenced-Image-Type"></a>
 * **Geo Referenced Image Type**<br>
   (OSDU entity type **GeoReferencedImageType** in group-type reference-data) Description: _The type of a geo-referenced image, like, e.g., horizontal map, vertical curtain._<br>
@@ -892,7 +892,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Hole-Section"></a>
 * **Hole Section**<br>
   (OSDU entity type **HoleSection** in group-type master-data) Description: _A section of a wellbore of a constant diameter_<br>
-    &rarr; _OSDU types/schemas:_ [master-data--HoleSection](../../E-R/master-data/HoleSection.1.0.0.md)
+    &rarr; _OSDU types/schemas:_ [master-data--HoleSection](../../E-R/master-data/HoleSection.1.1.0.md)
 <a name="Horizon-Interpretation"></a>
 * **Horizon Interpretation**<br>
   (OSDU entity type **HorizonInterpretation** in group-type work-product-component) Description: _Geologic information associated to horizon-related object types (marker, seismic picks, modeled objects etc…)_<br>
@@ -1235,7 +1235,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Operations-Report"></a>
 * **Operations Report**<br>
   (OSDU entity type **OperationsReport** in group-type master-data) Description: _A standard report of all drilling, completion or well work events conducted on a well during a given period, usually a 24-hour day._<br>
-    &rarr; _OSDU types/schemas:_ [master-data--OperationsReport](../../E-R/master-data/OperationsReport.1.1.0.md)
+    &rarr; _OSDU types/schemas:_ [master-data--OperationsReport](../../E-R/master-data/OperationsReport.1.2.0.md)
 <a name="Ordering-Criteria-Type"></a>
 * **Ordering Criteria Type**<br>
   (OSDU entity type **OrderingCriteriaType** in group-type reference-data) Description: _Enumeration used to specify the order of  GeologicalUnitOccurrenceInterpretation_<br>
@@ -1863,7 +1863,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Seismic-Bin-Grid"></a>
 * **Seismic Bin Grid**<br>
   (OSDU entity type **SeismicBinGrid** in group-type work-product-component) Description: _A representation of the surface positions for each subsurface node in a set of processed trace data work product components with common positions.  Different sampling (spacing) and extents (ranges) in the trace data may be handled by the same bin grid._<br>
-    &rarr; _OSDU types/schemas:_ [work-product-component--SeismicBinGrid](../../E-R/work-product-component/SeismicBinGrid.1.0.0.md)
+    &rarr; _OSDU types/schemas:_ [work-product-component--SeismicBinGrid](../../E-R/work-product-component/SeismicBinGrid.1.1.0.md)
 <a name="Seismic-Bin-Grid-Type"></a>
 * **Seismic Bin Grid Type**<br>
   (OSDU entity type **SeismicBinGridType** in group-type reference-data) Description: _Activity responsible for creating node list such as Acquisition, Processing, Velocity.  Usually Processing._<br>
