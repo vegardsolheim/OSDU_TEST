@@ -1078,3 +1078,7 @@ Changes to entity schemas:
       3. [`osdu:wks:reference-data--DiscoverabilityBySearch:1.0.0`](./reference-data/DiscoverabilityBySearch.1.0.0.md)
          is a new, FIXED reference list enumerating the discoverability of a given property in the UsingKinds of
          reference-data--ReferenceValueUpgradeLookUp.
+
+# Snapshot 2022-11-09 (towards M16)
+
+Detailed report of changes _after_ [2022-11-09](./_ChangeReports/ChangeReport-2022-11-09.md).
