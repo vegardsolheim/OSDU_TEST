@@ -8,7 +8,7 @@ An image file in Tagged Image File Format (TIFF), https://en.wikipedia.org/wiki/
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:dataset--File.Image.TIFF:1.1.0`
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
-* **Migration Guide** [`osdu:wks:dataset--File.Image.TIFF:1.0.0` &rarr; `osdu:wks:dataset--File.Image.TIFF:1.1.0`](../../Guides/MigrationGuides/M16/File.Image.TIFF.1.0.0.md)
+* **Migration Guide (M16)** [`osdu:wks:dataset--File.Image.TIFF:1.0.0` &rarr; `osdu:wks:dataset--File.Image.TIFF:1.1.0`](../../Guides/MigrationGuides/M16/File.Image.TIFF.1.0.0.md)
 * Link to &rarr; [Proposal workbook File.Image.TIFF.1.1.0.xlsx](../../Proposals/dataset/File.Image.TIFF.1.1.0.xlsx) — (the link is only navigable in the Member GitLab)
 * Link to &rarr; [Authoring Schema File.Image.TIFF.1.1.0.json](../../Authoring/dataset/File.Image.TIFF.1.1.0.json)
 * Link to &rarr; [Generated Schema File.Image.TIFF.1.1.0.json](../../Generated/dataset/File.Image.TIFF.1.1.0.json)
