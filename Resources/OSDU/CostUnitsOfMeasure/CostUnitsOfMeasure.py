@@ -2,9 +2,28 @@ import os
 import json
 import urllib
 import openpyxl
+from openpyxl.styles import NamedStyle, Font, Border, Side
 import warnings
 from typing import Tuple
-import copy
+
+
+class Utility(object):
+    def __init__(self):
+        pass
+
+    @staticmethod
+    def load_manifest(file_name: str) -> dict:
+        cwd = os.path.dirname(os.path.abspath(__file__))
+        root = os.path.dirname(os.path.dirname(os.path.dirname(cwd)))
+        path = os.path.join(root, 'Manifests', 'reference-data', 'OPEN', file_name)
+        with open(path, "r", encoding='utf-8') as text_file:
+            manifest = json.load(text_file)
+        result = {}
+        for record in manifest.get('ReferenceData', []):
+            data_block = record.get('data', {})
+            if rid := data_block.get('Code'):
+                result[rid] = data_block
+        return result
 
 
 class UnitQuantity(object):
@@ -30,9 +49,9 @@ class UnitQuantity(object):
 
 class Currencies(object):
     def __init__(self):
+        self.__currencies = Utility.load_manifest('Currency.1.0.0.json')
         self.__codes = ['ARS', 'AUD', 'BRL', 'CAD', 'DKK', 'EUR', 'GBP', 'NOK', 'RUB', 'USD']
-        self.__names = ['Argentine Peso', 'Australian Dollar', 'Brazilian Real', 'Canadian Dollar', 'Danish Krone',
-                        'Euro', 'Pound Sterling', 'Norwegian Krone', 'Russian Ruble', 'US Dollar']
+        self.__names = [self.__currencies.get(code, {}).get('Name', 'Error') for code in self.__codes]
 
     @property
     def currency_codes(self) -> list[str]:
@@ -45,6 +64,9 @@ class Currencies(object):
     def name_for_code(self, code: str) -> str:
         idx = self.__codes.index(code)
         return self.__names[idx]
+
+    def symbol_for_code(self, code: str) -> str:
+        return self.__currencies.get(code, {}).get('CurrencySymbolText', 'Symbol Error')
 
 
 class UnitQuantityGenerator(object):
@@ -88,6 +110,7 @@ class UnitQuantityGenerator(object):
 
 class CostUnitSpreadsheet(object):
     COST_UNITS = 'UnitsOfMeasure.CostUnits'
+    COST_QTY_S = 'UnitQuantity.CostUnits'
     ENERGISTICS = 'InverseEnergistics'
     NAMESPACE = '{{NAMESPACE}}'
     STRING = 'string'
@@ -112,24 +135,43 @@ class CostUnitSpreadsheet(object):
                  STRING, STRING]
 
     def __init__(self):
-        self.__uom = self.__load_energistics_units()
+        self.__dims = {}
+        self.__currencies = Currencies()
+        self.__uom = Utility.load_manifest('UnitOfMeasure.1.0.0.json')
         file_path = 'CostUnitsOfMeasure.xlsx'
         warnings.filterwarnings('ignore', category=UserWarning, module='openpyxl')
         wb = openpyxl.load_workbook(filename=file_path, data_only=True)
         self.__unit_quantities = self.__load_unit_quantities(wb['UnitQuantity'])
         self.__unit_template = self.__load_unit_template(wb['CostUnitsTemplate'])
-        if self.COST_UNITS not in wb.sheetnames:
-            final_ws = wb.create_sheet(self.COST_UNITS, 0)
-        else:
-            final_ws = wb[self.COST_UNITS]
-        self.__populate_cost_units(final_ws)
+        wb, ws = self.__create_workbook()
+        self.__populate_cost_units(ws)
+        o_path = f'{self.COST_UNITS}.xlsx'
+        self.__save_wb(o_path, wb)
+        pass
+
+    def __save_wb(self, o_path: str, wb: openpyxl.workbook.workbook.Workbook):
         if wb is not None:
-            o_path = file_path.replace('.xlsx', '.test.xlsx')
             try:
                 wb.save(o_path)
             except PermissionError:
                 print(f'Error: no permission to write {o_path} - file opened in Excel?')
-        pass
+
+    def __create_workbook(self) -> Tuple[openpyxl.workbook.workbook.Workbook, openpyxl.workbook.workbook.Worksheet]:
+        wb = openpyxl.Workbook()
+        self.__header = self.__header_style(wb)
+        active = wb.sheetnames[0]
+        ws = wb.create_sheet(self.COST_UNITS, 0)
+        wb.remove(wb[active])
+        return wb, ws
+
+    @staticmethod
+    def __header_style(wb: openpyxl.workbook.workbook.Workbook) -> NamedStyle:
+        header = NamedStyle(name="header_set")
+        header.font = Font(bold=True)
+        bd = Side(style='thin', color="000000")
+        header.border = Border(left=bd, top=bd, right=bd, bottom=bd)
+        wb.add_named_style(header)
+        return header
 
     def __load_unit_quantities(self, ws: openpyxl.workbook.workbook.Worksheet) -> dict:
         lut = dict(enumerate(self.Q_COLUMNS, start=1))
@@ -150,7 +192,10 @@ class CostUnitSpreadsheet(object):
                 for cell in row:
                     if key := lut.get(cell.column):
                         item[key] = cell.value
-                unit = {'Code': item['Symbol']}
+                unit = {'Code': item['Symbol'],
+                        'AliasName_1': item['Symbol'],
+                        'AliasNameTypeID_1': 'DisplayName',
+                        'DefinitionOrganisationID_1': 'OSDU'}
                 if item[self.ENERGISTICS] in self.__uom:
                     uom = self.__uom[item[self.ENERGISTICS]]
                     if uom['CoefficientB'] != float(item['C']):
@@ -189,24 +234,13 @@ class CostUnitSpreadsheet(object):
                     unit['Name'] = f'{unit["Name"]} at standard condition {condition}'
                 unit['IsBaseUnit'] = unit['CoefficientB'] == 1 and unit['CoefficientC'] == 1
                 rid, dim_name, dim_code, uq_pr = self.__get_unit_quantity_rid_dim_name_dim_code(item['UnitQuantity'])
-                unit['UnitQuantity'] = rid
+                unit['UnitQuantityID'] = rid
                 unit['UnitDimensionCode'] = dim_code
                 unit['UnitDimensionName'] = dim_name
+                unit['PersistableReference'] = uq_pr
+                unit['Description'] = unit['Name']  # later replace the name of the currency instead of currency code
                 units[item['Symbol']] = unit
         return units
-
-    def __load_energistics_units(self) -> dict:
-        cwd = os.path.dirname(os.path.abspath(__file__))
-        root = os.path.dirname(os.path.dirname(os.path.dirname(cwd)))
-        path = os.path.join(root, 'Manifests', 'reference-data', 'OPEN', 'UnitOfMeasure.1.0.0.json')
-        with open(path, "r", encoding='utf-8') as text_file:
-            manifest = json.load(text_file)
-        result = {}
-        for record in manifest.get('ReferenceData', []):
-            data_block = record.get('data', {})
-            if rid := data_block.get('Code'):
-                result[rid] = data_block
-        return result
 
     def __get_unit_quantity_rid_dim_name_dim_code(self, in_code: str) -> Tuple[str, str, str, str]:
         code = in_code.replace('{cur}', 'USD')
@@ -225,11 +259,11 @@ class CostUnitSpreadsheet(object):
         return rid, dim_name, dim_code, uq_pr
 
     def __populate_cost_units(self, ws: openpyxl.workbook.workbook.Worksheet):
-        lut = {col: i for i, col in enumerate(self.U_COLUMNS)}
+        lut = {col: i for i, col in enumerate(self.U_COLUMNS, start=1)}
         for i, hdr in enumerate(self.U_COLUMNS):
             v_type = self.U_V_TYPES[i]
-            ws.cell(1, i + 1, v_type)
-            ws.cell(2, i + 1, hdr)
+            ws.cell(1, i + 1, v_type).style = self.__header
+            ws.cell(2, i + 1, hdr).style = self.__header
         row = 3
         currencies = Currencies()
         for c_code in currencies.currency_codes:
@@ -238,18 +272,30 @@ class CostUnitSpreadsheet(object):
             for unit in units.values():
                 for column_name, value in unit.items():
                     if col := lut.get(column_name):
-                        ws.cell(row, col, value)
+                        cell = ws.cell(row, col, value)
+                        self.__dims[cell.column_letter] = max((self.__dims.get(cell.column_letter, 0),
+                                                               len(str(cell.value)) + 1))
                 row = row + 1
+        for col, value in self.__dims.items():
+            ws.column_dimensions[col].width = value + 1
+        ws.freeze_panes = 'B3'
 
     def __make_cost_units_for_currency(self, code: str, name: str) -> dict:
         result = {}
+        c_sym = self.__currencies.symbol_for_code(code)
         for u_key, unit in self.__unit_template.items():
             u_key = u_key.replace('{cur}', code)
             one_unit = {}
             for key, value in unit.items():
                 if isinstance(value, str):
-                    v = name if key == 'Description' else code
-                    one_unit[key] = value.replace('{cur}', v)
+                    to_replace = 'cur' if key == 'UnitQuantityID' else '{cur}'
+                    if key == 'Description':
+                        v = name
+                    elif key == 'AliasName_1':
+                        v = c_sym
+                    else:
+                        v = code
+                    one_unit[key] = value.replace(to_replace, v)
                 else:
                     one_unit[key] = value
             result[u_key] = one_unit
