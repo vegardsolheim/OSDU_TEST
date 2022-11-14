@@ -20,7 +20,8 @@ pip install -r requirements.txt
 ## EPSG Repository
 
 By default, the script makes requests to the EPSG GeoRepository URL `https://apps.epsg.org/api/v1/`, but requests can be
-re-directed by specifying the `-url` option. Make sure the URL ends with a `/`.
+re-directed by specifying the `-url` option. Make sure the URL ends with a `/`. If the GeoRepository is hosted in the cloud
+or off-site, an authentication token may be needed in order to authorize requests.
 
 The script chases dependencies, i.e. a projected CRS will refer to a BaseCRS, which is a dependency. This dependency
 will be added to the catalog automatically. To avoid unnecessary requests, the script will save the responses per
@@ -55,13 +56,14 @@ The following command provides the help:
 
 ```shell
 python EpsgManifestGenerator.py -h
-usage: EpsgManifestGenerator.py [-h] [-url URL] [-doAnyCRSs DOANYCRSS] [-doWgs84CRSs DOWGS84CRSS] [-doCTs DOCTS]
+usage: EpsgManifestGenerator.py [-h] [-url URL] [-token TOKEN] [-doAnyCRSs DOANYCRSS] [-doWgs84CRSs DOWGS84CRSS] [-doCTs DOCTS]
                                 [-doBoundCRSs DOBOUNDCRSS] [-crs CRS] [-trf TRF] [-ebcrsname EBCRSNAME]
                                 [-code_space CODE_SPACE] [-source SOURCE] [-start_from START_FROM]
                                 [-save_after SAVE_AFTER] [-check] [-workbook]
 
 The EpsgManifestGenerator creates or augments OSDU reference data manifests for CoordinatedReferenceSystem (CRS)
-and CoordinateTransformation (CT) while retrieving from an EPSG standard GeoRepository service. Different
+and CoordinateTransformation (CT) while retrieving from an EPSG standard GeoRepository service. If the GeoRepository is 
+hosted in the cloud or off-site, an authentication token may be needed in order to authorize requests. Different
 operational modes are available: 1) via keyword queries against CRSs, BoundCRSs and CTs; 2) via a workbook
 containing the CRS, CT and BoundCRS specifications for the 'desired catalog'; or 3) given individual EPSG code
 or codes, to create a late-bound CRS (only -crs defined) or a transformation (only -trf defined) or an early-
@@ -70,6 +72,8 @@ bound CRS, binding -trf to -crs.The GeoRepository url is defaulted to https://ap
 optional arguments:
   -h, --help            show this help message and exit
   -url URL              The url to the GeoRepository API (including a trailing "/").
+  -token TOKEN          Authentication token generated for the GeoRepository API using a client ID 
+                        and client secret.
   -doAnyCRSs DOANYCRSS  Create any CRSs as defined in the GeoRepository - requires a value "*" for all or a
                         keyword search query value. Caution: this option creates a large number of records
                         unless, e.g., a narrow code range is specified via the keyword query. An absent
