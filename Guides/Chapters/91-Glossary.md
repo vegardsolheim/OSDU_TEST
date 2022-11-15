@@ -1121,8 +1121,8 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
     &rarr; _OSDU types/schemas:_ [reference-data--MarkerPropertyType](../../E-R/reference-data/MarkerPropertyType.1.0.0.md)
 <a name="Marker-Type"></a>
 * **Marker Type**<br>
-  (OSDU entity type **MarkerType** in group-type reference-data) Description: _Used to describe the type of markers._<br>
-    &rarr; _OSDU types/schemas:_ [reference-data--MarkerType](../../E-R/reference-data/MarkerType.1.0.0.md)
+  (OSDU entity type **MarkerType** in group-type reference-data) Description: _Type of stratigraphic body for which a geologist picks a wellbore intersection depth._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--MarkerType](../../E-R/reference-data/MarkerType.1.0.1.md)
 <a name="Marker-Marker-Set"></a>
 * **Marker, Marker Set**<br>
   (OSDU) Interpretations and representations of intersections of boundary features with the wellbore path (trajectory).<br>

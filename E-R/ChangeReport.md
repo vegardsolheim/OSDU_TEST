@@ -1082,3 +1082,10 @@ Changes to entity schemas:
 # Snapshot 2022-11-09 (towards M16)
 
 Detailed report of changes _after_ [2022-11-09](./_ChangeReports/ChangeReport-2022-11-09.md).
+
+Changes to entity schemas:
+1. **Reference Value Changes/Updates**
+    1. [`osdu:wks:reference-data--MarkerType:1.0.1`](./reference-data/Markertype.1.0.1.md): PPDM has taken over
+       governance for this reference value list. The description has been improved and a revised reference value list
+       has been published. Deprecation information is available
+       in [this migration note](../Guides/MigrationGuides/M16/MarkerType.1.0.0.md).
