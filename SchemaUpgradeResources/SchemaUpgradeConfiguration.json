@@ -52,6 +52,9 @@
   "osdu:wks:reference-data--LogCurveType:1.1.0": [
     "osdu:wks:reference-data--LogCurveType:1.0.0"
   ],
+  "osdu:wks:reference-data--MarkerType:1.0.1": [
+    "osdu:wks:reference-data--MarkerType:1.0.0"
+  ],
   "osdu:wks:master-data--OperationsReport:1.1.0": [
     "osdu:wks:master-data--OperationsReport:1.0.0"
   ],
