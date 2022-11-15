@@ -46,6 +46,9 @@
     "https://www.searchanddiscovery.com/documents/murray/index.htm",
     "https://www.searchanddiscovery.com/documents/murray/index.htm"
   ],
+  "MarkerType.1.0.1": [
+    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Wellbore_Marker_Type"
+  ],
   "ObligationType.1.0.0": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Contract Provision Condition"
   ],
