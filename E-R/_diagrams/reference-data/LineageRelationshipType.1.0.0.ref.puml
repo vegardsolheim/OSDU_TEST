@@ -62,6 +62,7 @@ ProcessedInSAR  →  LineageAssertions[].LineageRelationshipType
 ReservoirCompartmentInterpretation  →  LineageAssertions[].LineageRelationshipType
 RockFluidOrganizationInterpretation  →  LineageAssertions[].LineageRelationshipType
 RockFluidUnitInterpretation  →  LineageAssertions[].LineageRelationshipType
+RockImage  →  LineageAssertions[].LineageRelationshipType
 RockSampleAnalysis  →  LineageAssertions[].LineageRelationshipType
 SealedSurfaceFramework  →  LineageAssertions[].LineageRelationshipType
 SeismicBinGrid  →  LineageAssertions[].LineageRelationshipType

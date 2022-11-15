@@ -14,9 +14,40 @@ An image taken of a rock sample such as a core, sidewall core or thin section sl
 * Link to &rarr; [Generated Schema RockImage.1.0.0.json](../../Generated/work-product-component/RockImage.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource RockImage.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//work-product-component/RockImage.1.0.0.json)
 * Link to &rarr; [Example Record RockImage.1.0.0.json](../../Examples/work-product-component/RockImage.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to worked examples in context &rarr; [Topic: Rock Image, Kentish Knock South 1](../../Examples/WorkedExamples/RockImage/README.md)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams RockImage
+
+
+## Outgoing Relationships for RockImage
+
+![RockImage](../_diagrams/work-product-component/RockImage.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## RockImage Referenced by other Entities
+
+![RockImage](../_diagrams/work-product-component/RockImage.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# RockImage Properties
+
 ## 1. Table of RockImage System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -150,7 +181,7 @@ An image taken of a rock sample such as a core, sidewall core or thin section sl
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.RockSampleIDs[] &rarr; [RockSample](../master-data/RockSample.1.0.0.md)| |string|optional|RockSampleID|The rock sample that this image relates to. One or many RockSample are permitted. Preferred relationship|<code>^[\w\-\.]+:master-data\-\-RockSample:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [RockSample](../master-data/RockSample.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.WellboreID &rarr; [Wellbore](../master-data/Wellbore.1.1.1.md)| |string|optional|WellboreID|The associated wellbore. Optional relationship if RockSampleID is populated and WellboreID is populated|<code>^[\w\-\.]+:master-data\-\-Wellbore:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Wellbore](../master-data/Wellbore.1.1.1.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.WellboreID &rarr; [Wellbore](../master-data/Wellbore.1.2.0.md)| |string|optional|WellboreID|The associated wellbore. Optional relationship if RockSampleID is populated and WellboreID is populated|<code>^[\w\-\.]+:master-data\-\-Wellbore:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Wellbore](../master-data/Wellbore.1.2.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.CoringID &rarr; [Coring](../master-data/Coring.1.0.0.md)| |string|optional|CoringID|The associated coring activity. Optional relationship if RockSampleID is populated and CoringID is populated|<code>^[\w\-\.]+:master-data\-\-Coring:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Coring](../master-data/Coring.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.RockImageTypeID &rarr; [RockImageType](../reference-data/RockImageType.1.0.0.md)| |string|optional|Rock Image Type ID|The type of rock image. Examples include Photograph, Computed Tomography (CT), Thin Section, etc|<code>^[\w\-\.]+:reference-data\-\-RockImageType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [RockImageType](../reference-data/RockImageType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.TopDepthMeasuredDepth| |number|optional|Top Depth Measured Depth|The measured top depth in a wellbore relevant to the image. For a singular point depth the top and base depth should be the same|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|3000|
@@ -194,17 +225,9 @@ An image taken of a rock sample such as a core, sidewall core or thin section sl
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
-# E-R Diagram RockImage
- 
-![RockImage.1.0.0](../_diagrams/work-product-component/RockImage.1.0.0.png)
- 
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
- 
+
 # About the Report
- 
+
 The report presents the un-wrapped schema, i.e. any schema fragment inclusions are chased and included. The nested structure of the schema is represented by a "." notation. Example:
 ```
 {
@@ -215,13 +238,13 @@ The report presents the un-wrapped schema, i.e. any schema fragment inclusions a
 ```
 This results into the "Cumulative Name" `PropertyBlock.NestedProperty`.
 The documentation of the `PropertyBlock` object will appear in _italic_.
- 
+
 DEPRECATED properties or sub-structures are marked with ~~strike through text~~.
- 
+
 Arrays are indicated in "Cumulative Name" by `[]`.
- 
+
 In some places the schema uses the `oneOf` JSON schema keyword. The array members represent schema options or alternatives. Only one option is realized in a specific record. For the documentation the alternatives are listed in the "Parent Type" column with the `oneOf[n]` label; "n" represents the running number of the option in the `oneOf` array.
- 
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -14,7 +14,7 @@ generic `work-product-component--Document` referring to a `dataset--File.Generic
 
 <summary markdown="span">Completion Report, <code>dataset--File.Generic</code> example.</summary>
 
-<OsduImportJSON>[Generic File (PDF), Full record](./dataset/File.Generic-KKS1-Report.json#only.data)</OsduImportJSON>
+<OsduImportJSON>[Generic File (PDF), Full record](../RockSampleAnalysis/dataset/File.Generic-KKS1-Report.json#only.data)</OsduImportJSON>
 
 ```json
 {
@@ -41,7 +41,7 @@ generic `work-product-component--Document` referring to a `dataset--File.Generic
 
 <summary markdown="span">Completion Report, <code>work-product-component--Document</code> example.</summary>
 
-<OsduImportJSON>[Document WPC, Full record](./work-product-component/Document-CompletionReport-KKS1.json#only.data)</OsduImportJSON>
+<OsduImportJSON>[Document WPC, Full record](../RockSampleAnalysis/work-product-component/Document-CompletionReport-KKS1.json#only.data)</OsduImportJSON>
 
 ```json
 {
@@ -155,7 +155,7 @@ generic `work-product-component--Document` referring to a `dataset--File.Generic
 
 #### Figure 1. Location Map
 
-![Illustrations/KKS1-location.png](Illustrations/KKS1-location.png)
+![Illustrations/KKS1-location.png](../RockSampleAnalysis/Illustrations/KKS1-location.png)
 
 #### Figure 2. Conceptual Model
 
@@ -168,15 +168,15 @@ Worked examples for Well, Wellbore and Coring are provided in the [RockSampleAna
 [12.1 Rock Samples](../../../Guides/Chapters/12-RockAndFluidSampleAnalysis.md#121-rock-samples) in the Schema Usage
 Guide.
 
-[12.1.2 Rock Sample Analysis](../../../Guides/Chapters/12-RockAndFluidSampleAnalysis.md:48) in the Schema Usage
+[12.1.2 Rock Sample Analysis](../../../Guides/Chapters/12-RockAndFluidSampleAnalysis.md#1212-rocksampleanalysis) in the Schema Usage
 Guide.
 
-[12.1.3 Rock Image](../../../Guides/Chapters/12-RockAndFluidSampleAnalysis.md:56) in the Schema Usage Guide.
+[12.1.3 Rock Image](../../../Guides/Chapters/12-RockAndFluidSampleAnalysis.md#1213-rockimage) in the Schema Usage Guide.
 
 ##Rock Image Schema
 The schema documentation for RockSampleAnalysis can be found
 [here](../../../E-R/work-product-component/RockImage.1.0.0.md). A rock image record captures an image of a particular [RockSample](../../../E-R/master-data/RockSample.1.0.0.md). The rock image record 
-**_refers_** to a wellbore, coring event (optional relationships) or a sample (perfered relationship)
+**_refers_** to a wellbore, coring event (optional relationships) or a sample (preferred relationship)
 
 ####Below is a schema fragment of the RockImage .data block with example values 
 
@@ -528,7 +528,7 @@ The schema documentation for RockSampleAnalysis can be found
     "TopDepthMeasuredDepth": 3000.0,
     "BaseDepthMeasuredDepth": 3000.0,
     "DepthShiftID": "namespace:work-product-component--WellLog:WellLog-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
-    "AcquisitionDate": 44813,
+    "AcquisitionDate": "2022-09-09",
     "ServiceCompanyID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
     "ReferenceIdentifier": "X12A",
     "Remark": "Natural light. Taken in the field.",

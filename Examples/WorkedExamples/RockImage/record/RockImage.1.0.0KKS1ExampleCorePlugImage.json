@@ -304,7 +304,7 @@
     "TopDepthMeasuredDepth": 3000.0,
     "BaseDepthMeasuredDepth": 3000.0,
     "DepthShiftID": "namespace:work-product-component--WellLog:WellLog-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
-    "AcquisitionDate": 44813,
+    "AcquisitionDate": "2022-09-09",
     "ServiceCompanyID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
     "ReferenceIdentifier": "X12A",
     "Remark": "Natural light. Taken in the field.",

@@ -112,6 +112,7 @@ ProcessedInSAR  →  GeoContexts[].GeoPoliticalEntityID
 ReservoirCompartmentInterpretation  →  GeoContexts[].GeoPoliticalEntityID
 RockFluidOrganizationInterpretation  →  GeoContexts[].GeoPoliticalEntityID
 RockFluidUnitInterpretation  →  GeoContexts[].GeoPoliticalEntityID
+RockImage  →  GeoContexts[].GeoPoliticalEntityID
 RockSampleAnalysis  →  GeoContexts[].GeoPoliticalEntityID
 SealedSurfaceFramework  →  GeoContexts[].GeoPoliticalEntityID
 SeismicBinGrid  →  GeoContexts[].GeoPoliticalEntityID

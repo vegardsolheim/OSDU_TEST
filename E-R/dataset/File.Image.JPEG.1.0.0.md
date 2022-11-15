@@ -14,6 +14,7 @@ An image file in JPEG format, https://en.wikipedia.org/wiki/JPEG.
 * Link to &rarr; [Community Schema Registration Resource File.Image.JPEG.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//dataset/File.Image.JPEG.1.0.0.json)
 * Link to &rarr; [Example Record File.Image.JPEG.1.0.0.json](../../Examples/dataset/File.Image.JPEG.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 * Link to worked examples in context &rarr; [Topic: Geo-Referenced Images](../../Examples/WorkedExamples/GeoReferencedImage/README.md)
+* Link to worked examples in context &rarr; [Topic: Rock Image, Kentish Knock South 1](../../Examples/WorkedExamples/RockImage/README.md)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
