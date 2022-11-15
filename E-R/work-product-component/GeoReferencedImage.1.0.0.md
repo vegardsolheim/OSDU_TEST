@@ -8,6 +8,8 @@ An image representation which contains a coordinate reference system or relates 
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--GeoReferencedImage:1.0.0`
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
+* **Superseded by** &rarr; [`osdu:wks:work-product-component--GeoReferencedImage:1.1.0`](GeoReferencedImage.1.1.0.md)
+* **Migration Guide (M15)** [`osdu:wks:work-product-component--GeoReferencedImage:1.0.0` &rarr; `osdu:wks:work-product-component--GeoReferencedImage:1.1.0`](../../Guides/MigrationGuides/M15/GeoReferencedImage.1.0.0.md)
 * Link to &rarr; [Proposal workbook GeoReferencedImage.1.0.0.xlsx](../../Proposals/work-product-component/GeoReferencedImage.1.0.0.xlsx) — (the link is only navigable in the Member GitLab)
 * Link to &rarr; [Authoring Schema GeoReferencedImage.1.0.0.json](../../Authoring/work-product-component/GeoReferencedImage.1.0.0.json)
 * Link to &rarr; [Generated Schema GeoReferencedImage.1.0.0.json](../../Generated/work-product-component/GeoReferencedImage.1.0.0.json)
@@ -17,6 +19,36 @@ An image representation which contains a coordinate reference system or relates 
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams GeoReferencedImage
+
+
+## Outgoing Relationships for GeoReferencedImage
+
+![GeoReferencedImage](../_diagrams/work-product-component/GeoReferencedImage.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## GeoReferencedImage Referenced by other Entities
+
+![GeoReferencedImage](../_diagrams/work-product-component/GeoReferencedImage.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# GeoReferencedImage Properties
+
 ## 1. Table of GeoReferencedImage System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -150,7 +182,7 @@ An image representation which contains a coordinate reference system or relates 
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.SourceBinGridExternalID| |string|optional|Source Bin Grid External ID|External identifier of the source bin grid as stored in a corporate database/application. This may be an integer in some systems or may be a string (e.g., the survey name if sourced from an application that does not use numbers).|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.SharedBinGridID &rarr; [SeismicBinGrid](SeismicBinGrid.1.0.0.md)| |string|optional|Shared Bin Grid ID|Identifies the bin grid associated with the image file, typically derived from seismic.|<code>^[\w\-\.]+:work-product-component\-\-SeismicBinGrid:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [SeismicBinGrid](SeismicBinGrid.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.SharedBinGridID &rarr; [SeismicBinGrid](SeismicBinGrid.1.1.0.md)| |string|optional|Shared Bin Grid ID|Identifies the bin grid associated with the image file, typically derived from seismic.|<code>^[\w\-\.]+:work-product-component\-\-SeismicBinGrid:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [SeismicBinGrid](SeismicBinGrid.1.1.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |_data.EmbeddedBinGrid_|_[AbstractBinGrid.1.0.0](../abstract/AbstractBinGrid.1.0.0.md)_|_object_|_optional_|_AbstractBinGrid_|_The embedded bin grid definition describing the mapping from pixel coordinate system to DataCRS ('world coordinates'). BinGrid member properties are only populated if BinGridID is absent. A populated BinGridID overrides any embedded BinGrid values. Fragment Description: The shared properties for a bin grid._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.EmbeddedBinGrid.BinGridName|[AbstractBinGrid.1.0.0](../abstract/AbstractBinGrid.1.0.0.md)|string|optional|Bin Grid Name|Name of bin grid (e.g., GEOCO_GREENCYN_PHV_2012).  Probably the name as it exists in a separate corporate store if OSDU is not main system.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.EmbeddedBinGrid.BinGridTypeID &rarr; [SeismicBinGridType](../reference-data/SeismicBinGridType.1.0.0.md)|[AbstractBinGrid.1.0.0](../abstract/AbstractBinGrid.1.0.0.md)|string|optional|Bin Grid Type Id|Type of bin grid (Acquisition, Processing, Velocity, MagGrav, Magnetics, Gravity, GeologicModel, Reprojected, etc.)|<code>^[\w\-\.]+:reference-data\-\-SeismicBinGridType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [SeismicBinGridType](../reference-data/SeismicBinGridType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -190,7 +222,7 @@ An image representation which contains a coordinate reference system or relates 
 |data.EmbeddedReferenceLevel.EffectiveDateTime|[AbstractReferenceLevel.1.0.0](../abstract/AbstractReferenceLevel.1.0.0.md)|string|optional|Effective Date Time|The date and time at which this reference level instance becomes effective.|(No pattern)|date-time|DateTime|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.EmbeddedReferenceLevel.TerminationDateTime|[AbstractReferenceLevel.1.0.0](../abstract/AbstractReferenceLevel.1.0.0.md)|string|optional|Termination Date Time|The date and time at which a reference level instance is no longer in effect.|(No pattern)|date-time|DateTime|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.EmbeddedReferenceLevel.VerticalMeasurementTypeID &rarr; [VerticalMeasurementType](../reference-data/VerticalMeasurementType.1.0.2.md)|[AbstractReferenceLevel.1.0.0](../abstract/AbstractReferenceLevel.1.0.0.md)|string|optional|Vertical Measurement Type ID|Specifies the type of vertical measurement (SRD, ES, GR, MSL,and many more).|<code>^[\w\-\.]+:reference-data\-\-VerticalMeasurementType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [VerticalMeasurementType](../reference-data/VerticalMeasurementType.1.0.2.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--VerticalMeasurementType:SRD:|
-|data.EmbeddedReferenceLevel.VerticalMeasurementPathID &rarr; [VerticalMeasurementPath](../reference-data/VerticalMeasurementPath.1.0.0.md)|[AbstractReferenceLevel.1.0.0](../abstract/AbstractReferenceLevel.1.0.0.md)|string|optional|Vertical Measurement Path ID|When used in context of a Wellbore, this specifies Measured Depth, True Vertical Depth, or Elevation.|<code>^[\w\-\.]+:reference-data\-\-VerticalMeasurementPath:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [VerticalMeasurementPath](../reference-data/VerticalMeasurementPath.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.EmbeddedReferenceLevel.VerticalMeasurementPathID &rarr; [VerticalMeasurementPath](../reference-data/VerticalMeasurementPath.1.0.1.md)|[AbstractReferenceLevel.1.0.0](../abstract/AbstractReferenceLevel.1.0.0.md)|string|optional|Vertical Measurement Path ID|When used in context of a Wellbore, this specifies Measured Depth, True Vertical Depth, or Elevation.|<code>^[\w\-\.]+:reference-data\-\-VerticalMeasurementPath:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [VerticalMeasurementPath](../reference-data/VerticalMeasurementPath.1.0.1.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.EmbeddedReferenceLevel.VerticalMeasurementSourceID &rarr; [VerticalMeasurementSource](../reference-data/VerticalMeasurementSource.1.0.0.md)|[AbstractReferenceLevel.1.0.0](../abstract/AbstractReferenceLevel.1.0.0.md)|string|optional|Vertical Measurement Source ID|When used in context of a Wellbore this specifies Driller vs Logger measurements.|<code>^[\w\-\.]+:reference-data\-\-VerticalMeasurementSource:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [VerticalMeasurementSource](../reference-data/VerticalMeasurementSource.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.EmbeddedReferenceLevel.WellboreTVDTrajectoryID &rarr; [WellboreTrajectory](WellboreTrajectory.1.1.0.md)|[AbstractReferenceLevel.1.0.0](../abstract/AbstractReferenceLevel.1.0.0.md)|string|optional|Wellbore TVD Trajectory ID|When used in context of a Wellbore this specifies what directional survey or wellpath was used to calculate the TVD.|<code>^[\w\-\.]+:work-product-component\-\-WellboreTrajectory:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [WellboreTrajectory](WellboreTrajectory.1.1.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.EmbeddedReferenceLevel.VerticalUncertainty|[AbstractReferenceLevel.1.0.0](../abstract/AbstractReferenceLevel.1.0.0.md)|number|optional|Vertical Uncertainty|The positional uncertainty in the vertical direction.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|0.3|
@@ -228,17 +260,9 @@ An image representation which contains a coordinate reference system or relates 
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
-# E-R Diagram GeoReferencedImage
- 
-![GeoReferencedImage.1.0.0](../_diagrams/work-product-component/GeoReferencedImage.1.0.0.png)
- 
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
- 
+
 # About the Report
- 
+
 The report presents the un-wrapped schema, i.e. any schema fragment inclusions are chased and included. The nested structure of the schema is represented by a "." notation. Example:
 ```
 {
@@ -249,13 +273,13 @@ The report presents the un-wrapped schema, i.e. any schema fragment inclusions a
 ```
 This results into the "Cumulative Name" `PropertyBlock.NestedProperty`.
 The documentation of the `PropertyBlock` object will appear in _italic_.
- 
+
 DEPRECATED properties or sub-structures are marked with ~~strike through text~~.
- 
+
 Arrays are indicated in "Cumulative Name" by `[]`.
- 
+
 In some places the schema uses the `oneOf` JSON schema keyword. The array members represent schema options or alternatives. Only one option is realized in a specific record. For the documentation the alternatives are listed in the "Parent Type" column with the `oneOf[n]` label; "n" represents the running number of the option in the `oneOf` array.
- 
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

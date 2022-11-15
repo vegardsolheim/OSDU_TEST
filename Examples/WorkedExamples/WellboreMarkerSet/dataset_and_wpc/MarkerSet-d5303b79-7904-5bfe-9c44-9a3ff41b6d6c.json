@@ -170,7 +170,7 @@
     "VerticalMeasurement": {
       "VerticalMeasurement": 200.0,
       "VerticalMeasurementTypeID": "partition_id:reference-data--VerticalMeasurementType:KellyBushing:",
-      "VerticalMeasurementPathID": "partition_id:reference-data--VerticalMeasurementPath:ELEV:",
+      "VerticalMeasurementPathID": "partition_id:reference-data--VerticalMeasurementPath:TrueVerticalHeight:",
       "VerticalMeasurementUnitOfMeasureID": "partition_id:reference-data--UnitOfMeasure:ft%5BUS%5D:",
       "VerticalCRSID": "partition_id:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5714:",
       "VerticalReferenceID": "KB Feb 2020 New Drill"

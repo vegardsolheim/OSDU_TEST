@@ -9,7 +9,7 @@ A single logical dataset containing seismic samples.
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Supported formats: `SEGY`, `OpenVDS`, `OpenZGY`
-* **Migration Guide** [`osdu:wks:work-product-component--SeismicTraceData:1.2.0` &rarr; `osdu:wks:work-product-component--SeismicTraceData:1.3.0`](../../Guides/MigrationGuides/M14/SeismicTraceData.1.2.0.md)
+* **Migration Guide (M14)** [`osdu:wks:work-product-component--SeismicTraceData:1.2.0` &rarr; `osdu:wks:work-product-component--SeismicTraceData:1.3.0`](../../Guides/MigrationGuides/M14/SeismicTraceData.1.2.0.md)
 * Link to &rarr; [Proposal workbook SeismicTraceData.1.3.0.xlsx](../../Proposals/work-product-component/SeismicTraceData.1.3.0.xlsx) — (the link is only navigable in the Member GitLab)
 * Link to &rarr; [Authoring Schema SeismicTraceData.1.3.0.json](../../Authoring/work-product-component/SeismicTraceData.1.3.0.json)
 * Link to &rarr; [Generated Schema SeismicTraceData.1.3.0.json](../../Generated/work-product-component/SeismicTraceData.1.3.0.json)
@@ -21,6 +21,36 @@ A single logical dataset containing seismic samples.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams SeismicTraceData
+
+
+## Outgoing Relationships for SeismicTraceData
+
+![SeismicTraceData](../_diagrams/work-product-component/SeismicTraceData.1.3.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## SeismicTraceData Referenced by other Entities
+
+![SeismicTraceData](../_diagrams/work-product-component/SeismicTraceData.1.3.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# SeismicTraceData Properties
+
 ## 1. Table of SeismicTraceData System Properties (Version 1.3.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -165,7 +195,7 @@ A single logical dataset containing seismic samples.
 |data.LiveTraceOutline.AppliedOperations[]|[AbstractSpatialLocation.1.1.0](../abstract/AbstractSpatialLocation.1.1.0.md)|string|optional|Operations Applied|The audit trail of operations applied to the coordinates from the original state to the current state. The list may contain operations applied prior to ingestion as well as the operations applied to produce the Wgs84Coordinates. The text elements refer to ESRI style CRS and Transformation names, which may have to be translated to EPSG standard names.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|["conversion from ED_1950_UTM_Zone_31N to GCS_European_1950; 1 points converted", "transformation GCS_European_1950 to GCS_WGS_1984 using ED_1950_To_WGS_1984_24; 1 points successfully transformed"]|
 |data.LiveTraceOutline.SpatialParameterTypeID &rarr; [SpatialParameterType](../reference-data/SpatialParameterType.1.0.0.md)|[AbstractSpatialLocation.1.1.0](../abstract/AbstractSpatialLocation.1.1.0.md)|string|optional|Spatial Parameter Type Id|A type of spatial representation of an object, often general (e.g. an Outline, which could be applied to Field, Reservoir, Facility, etc.) or sometimes specific (e.g. Onshore Outline, State Offshore Outline, Federal Offshore Outline, 3 spatial representations that may be used by Countries).|<code>^[\w\-\.]+:reference-data\-\-SpatialParameterType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [SpatialParameterType](../reference-data/SpatialParameterType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.LiveTraceOutline.SpatialGeometryTypeID &rarr; [SpatialGeometryType](../reference-data/SpatialGeometryType.1.0.0.md)|[AbstractSpatialLocation.1.1.0](../abstract/AbstractSpatialLocation.1.1.0.md)|string|optional|Spatial Geometry Type Id|Indicates the expected look of the SpatialParameterType, e.g. Point, MultiPoint, LineString, MultiLineString, Polygon, MultiPolygon. The value constrains the type of geometries in the GeoJSON Wgs84Coordinates and AsIngestedCoordinates.|<code>^[\w\-\.]+:reference-data\-\-SpatialGeometryType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [SpatialGeometryType](../reference-data/SpatialGeometryType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.BinGridID &rarr; [SeismicBinGrid](SeismicBinGrid.1.0.0.md)| |string|optional|Bin Grid Id|Reference to the WPC which describes the node positions of the processed bin centers.  These are indexed from the trace file using inline and crossline.|<code>^[\w\-\.]+:work-product-component\-\-SeismicBinGrid:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [SeismicBinGrid](SeismicBinGrid.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.BinGridID &rarr; [SeismicBinGrid](SeismicBinGrid.1.1.0.md)| |string|optional|Bin Grid Id|Reference to the WPC which describes the node positions of the processed bin centers.  These are indexed from the trace file using inline and crossline.|<code>^[\w\-\.]+:work-product-component\-\-SeismicBinGrid:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [SeismicBinGrid](SeismicBinGrid.1.1.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.HorizontalCRSID &rarr; [CoordinateReferenceSystem](../reference-data/CoordinateReferenceSystem.1.1.0.md)| |string|optional|Horizontal Crsid|Coordinate reference system of positions in trace header, which matches what is described in BinGrid but is repeated here for convenience and in case bin grid is not defined.  In case of conflict with Bin Grid, this value applies to the coordinates as written into CMPX, CMPY headers. Nevertheless, Bin Grid should be used for mapping purposes.|<code>^[\w\-\.]+:reference-data\-\-CoordinateReferenceSystem:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [CoordinateReferenceSystem](../reference-data/CoordinateReferenceSystem.1.1.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.SeismicLineGeometryID &rarr; [SeismicLineGeometry](SeismicLineGeometry.1.0.0.md)| |string|optional|Seismic Line Geometry Id|Reference to Seismic Line Geometry for 2D seismic processing which describes the node positions of the processed bin centers.  These are indexed from the trace file using CMP (not trace number).|<code>^[\w\-\.]+:work-product-component\-\-SeismicLineGeometry:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [SeismicLineGeometry](SeismicLineGeometry.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.TraceRelationFileID| |string|optional|Trace Relation File Id|The SRN of a file within the WPC that shows the relationship between trace index and CMP number if the trace data file CMP header is unreliable (for 2D).|<code>^[\w\-\.]+:dataset\-\-[\w\-\.]+:[\w\-\.\:\%]+:[0-9]*$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -276,17 +306,9 @@ A single logical dataset containing seismic samples.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
-# E-R Diagram SeismicTraceData
- 
-![SeismicTraceData.1.3.0](../_diagrams/work-product-component/SeismicTraceData.1.3.0.png)
- 
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
- 
+
 # About the Report
- 
+
 The report presents the un-wrapped schema, i.e. any schema fragment inclusions are chased and included. The nested structure of the schema is represented by a "." notation. Example:
 ```
 {
@@ -297,13 +319,13 @@ The report presents the un-wrapped schema, i.e. any schema fragment inclusions a
 ```
 This results into the "Cumulative Name" `PropertyBlock.NestedProperty`.
 The documentation of the `PropertyBlock` object will appear in _italic_.
- 
+
 DEPRECATED properties or sub-structures are marked with ~~strike through text~~.
- 
+
 Arrays are indicated in "Cumulative Name" by `[]`.
- 
+
 In some places the schema uses the `oneOf` JSON schema keyword. The array members represent schema options or alternatives. Only one option is realized in a specific record. For the documentation the alternatives are listed in the "Parent Type" column with the `oneOf[n]` label; "n" represents the running number of the option in the `oneOf` array.
- 
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

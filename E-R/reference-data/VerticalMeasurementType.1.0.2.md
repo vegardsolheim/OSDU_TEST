@@ -9,7 +9,7 @@ A horizontal plane of reference for well depth and elevation measurements.
 * Schema status: PUBLISHED
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
-* **Migration Guide** [`osdu:wks:reference-data--VerticalMeasurementType:1.0.1` &rarr; `osdu:wks:reference-data--VerticalMeasurementType:1.0.2`](../../Guides/MigrationGuides/M14/VerticalMeasurementType.1.0.1.md)
+* **Migration Guide (M14)** [`osdu:wks:reference-data--VerticalMeasurementType:1.0.1` &rarr; `osdu:wks:reference-data--VerticalMeasurementType:1.0.2`](../../Guides/MigrationGuides/M14/VerticalMeasurementType.1.0.1.md)
 * Link to &rarr; [Authoring Schema VerticalMeasurementType.1.0.2.json](../../Authoring/reference-data/VerticalMeasurementType.1.0.2.json)
 * Link to &rarr; [Generated Schema VerticalMeasurementType.1.0.2.json](../../Generated/reference-data/VerticalMeasurementType.1.0.2.json)
 * Link to &rarr; [Community Schema Registration Resource VerticalMeasurementType.1.0.2.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//reference-data/VerticalMeasurementType.1.0.2.json)
@@ -17,6 +17,36 @@ A horizontal plane of reference for well depth and elevation measurements.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams VerticalMeasurementType
+
+
+## Outgoing Relationships for VerticalMeasurementType
+
+![VerticalMeasurementType](../_diagrams/reference-data/VerticalMeasurementType.1.0.2.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## VerticalMeasurementType Referenced by other Entities
+
+![VerticalMeasurementType](../_diagrams/reference-data/VerticalMeasurementType.1.0.2.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# VerticalMeasurementType Properties
+
 ## 1. Table of VerticalMeasurementType System Properties (Version 1.0.2)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -162,6 +192,7 @@ A horizontal plane of reference for well depth and elevation measurements.
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractFacilityVerticalMeasurement.1.0.0](../abstract/AbstractFacilityVerticalMeasurement.1.0.0.md) | VerticalMeasurementTypeID | one |  |
 | Referred to by | [AbstractReferenceLevel.1.0.0](../abstract/AbstractReferenceLevel.1.0.0.md) | VerticalMeasurementTypeID | one |  |
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
 | Referred to by | [FaultSystem.1.0.0](../work-product-component/FaultSystem.1.0.0.md) | VerticalMeasurementTypeID | one |  |
 | Referred to by | [FaultSystem.1.1.0](../work-product-component/FaultSystem.1.1.0.md) | VerticalMeasurementTypeID | one |  |
 | Referred to by | [FaultSystem.1.2.0](../work-product-component/FaultSystem.1.2.0.md) | VerticalMeasurementTypeID | one |  |
@@ -180,17 +211,9 @@ A horizontal plane of reference for well depth and elevation measurements.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
-# E-R Diagram VerticalMeasurementType
- 
-![VerticalMeasurementType.1.0.2](../_diagrams/reference-data/VerticalMeasurementType.1.0.2.png)
- 
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
- 
+
 # About the Report
- 
+
 The report presents the un-wrapped schema, i.e. any schema fragment inclusions are chased and included. The nested structure of the schema is represented by a "." notation. Example:
 ```
 {
@@ -201,13 +224,13 @@ The report presents the un-wrapped schema, i.e. any schema fragment inclusions a
 ```
 This results into the "Cumulative Name" `PropertyBlock.NestedProperty`.
 The documentation of the `PropertyBlock` object will appear in _italic_.
- 
+
 DEPRECATED properties or sub-structures are marked with ~~strike through text~~.
- 
+
 Arrays are indicated in "Cumulative Name" by `[]`.
- 
+
 In some places the schema uses the `oneOf` JSON schema keyword. The array members represent schema options or alternatives. Only one option is realized in a specific record. For the documentation the alternatives are listed in the "Parent Type" column with the `oneOf[n]` label; "n" represents the running number of the option in the `oneOf` array.
- 
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

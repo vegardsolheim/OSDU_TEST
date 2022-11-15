@@ -27,6 +27,8 @@ class Constants(object):
     FORMAT = 'format'
     EXAMPLE = 'example'
     PROPERTIES = 'properties'
+    ADDITIONAL_PROPERTIES = 'additionalProperties'
+    PATTERN_PROPERTIES = 'patternProperties'
     REQUIRED = 'required'
     TITLE = 'title'
     DESCRIPTION = 'description'
@@ -66,6 +68,7 @@ class Constants(object):
     SYS_DATA = 'data'
     SYS_LEGAL = 'legal'
     SYS_ACL = 'acl'
+    INACTIVE_INDICATOR = 'InactiveIndicator'
     GROUP_TYPES = [
         'master-data',
         'work-product',
@@ -121,6 +124,7 @@ class Constants(object):
     ANY_GROUP_ENTITY_PATTERN_PREFIX = '[\\w\\-\\.]*'
     ANY_KIND_PATTERN = '^[\\w\\-\\.]+:[\\w\\-\\.]+:[\\w\\-\\.]+:[0-9]+.[0-9]+.[0-9]+$'
     ANY_KIND_PATTERN_OPT_SEMVER = '^[\\w\\-\\.]+:[\\w\\-\\.]+:[\\w\\-\\.]+:([0-9]+)?(\\.)?([0-9]+)?(\\.)?([0-9]+)?$'
+    ANY_REFERENCE_DATA_KIND = '^[\\w\\-\\.]+:[\\w\\-\\.]+:reference-data--[\\w\\-\\.]+:([0-9]+)?(.[0-9]+)?(.[0-9]+)?$'
     WILDCARD = '*'
     CARDINALITY_MANY = WILDCARD
     SURROGATE_KEY = '(surrogate-key:.+|'
@@ -173,12 +177,12 @@ class Constants(object):
     X_SUPPORTED_FORMATS = 'x-osdu-supported-file-formats'
     X_SIDE_CAR = 'x-osdu-side-car-type-to'
     ABSTRACT_SPATIAL_LOCATION = 'AbstractSpatialLocation'
+    # ABSTRACTIONS is for schema generation; only add new abstractions (not existing ones)
     ABSTRACTIONS = {'AbstractWPCActivity': 'Activity',
                     'AbstractProjectActivity': 'Activity',
                     'AbstractReferenceType': 'ReferenceType',
                     'AbstractWPCGroupType': 'WorkProductComponent',
                     'AbstractProject': 'Project',
-                    'AbstractSurvey': 'Survey',
                     'AbstractDataset': 'Dataset',
                     'AbstractFile': 'File',
                     'AbstractFileCollection': 'FileCollection'}  # they don't necessarily exist as type
@@ -241,8 +245,9 @@ class Constants(object):
     def unpack_pattern(in_pattern: str) -> Tuple[list, list]:
         group_types = []
         entity_types = []
-        if in_pattern is None or in_pattern == Constants.ANY_KIND_PATTERN or \
-                in_pattern == Constants.ANY_KIND_PATTERN_OPT_SEMVER:
+        if in_pattern is None or in_pattern in [Constants.ANY_KIND_PATTERN,
+                                                Constants.ANY_REFERENCE_DATA_KIND,
+                                                Constants.ANY_KIND_PATTERN_OPT_SEMVER]:
             return group_types, entity_types
         elif in_pattern == Constants.ANY_RECORD_ID_PATTERN:
             group_types.append(Constants.ANY_GROUP)
@@ -450,4 +455,10 @@ class Constants(object):
         if kind == Constants.SYSTEM_PROPERTIES_KIND:
             return '1'
         return kind.split(':')[-1].split('.')[0]
+
+    @staticmethod
+    def doc_abstractions() -> dict:
+        abstractions = copy.deepcopy(Constants.ABSTRACTIONS)
+        abstractions['AbstractMaster'] = 'MasterData'
+        return abstractions
 

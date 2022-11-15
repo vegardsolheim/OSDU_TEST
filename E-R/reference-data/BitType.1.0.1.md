@@ -9,7 +9,8 @@ The general type of drilling bit used to create a wellbore interval.
 * Schema status: PUBLISHED
 * Governance Authorities: PPDM
 * Reference value type, governance model: FIXED
-* **Migration Guide** [`osdu:wks:reference-data--BitType:1.0.0` &rarr; `osdu:wks:reference-data--BitType:1.0.1`](../../Guides/MigrationGuides/M13/BitType.1.0.0.md)
+* **Migration Guide (M15)** [`osdu:wks:reference-data--BitType:1.0.1`](../../Guides/MigrationGuides/M15/BitType.1.0.1.md)
+* **Migration Guide (M13)** [`osdu:wks:reference-data--BitType:1.0.0` &rarr; `osdu:wks:reference-data--BitType:1.0.1`](../../Guides/MigrationGuides/M13/BitType.1.0.0.md)
 * Link to &rarr; [Proposal workbook BitType.1.0.1.xlsx](../../Proposals/reference-data/BitType.1.0.1.xlsx) — (the link is only navigable in the Member GitLab)
 * Link to &rarr; [Authoring Schema BitType.1.0.1.json](../../Authoring/reference-data/BitType.1.0.1.json)
 * Link to &rarr; [Generated Schema BitType.1.0.1.json](../../Generated/reference-data/BitType.1.0.1.json)
@@ -18,6 +19,36 @@ The general type of drilling bit used to create a wellbore interval.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams BitType
+
+
+## Outgoing Relationships for BitType
+
+![BitType](../_diagrams/reference-data/BitType.1.0.1.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## BitType Referenced by other Entities
+
+![BitType](../_diagrams/reference-data/BitType.1.0.1.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# BitType Properties
+
 ## 1. Table of BitType System Properties (Version 1.0.1)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -116,7 +147,7 @@ The general type of drilling bit used to create a wellbore interval.
 |insert%20roller%20cone|~~insert roller cone~~|~~Insert roller cone~~|~~DEPRECATED: Please use Code=&quot;RollerCone&quot; with Name=&quot;Roller cone&quot; instead. Insert roller cone bit~~|~~OSDU~~|~~Workbook Published/BitType.1.0.1.xlsx; commit SHA 2f196795.~~|~~2022-07-11T12:48:46+02:00~~|~~http://www.rock-drill-bit.com/iadc-classification.html~~|~~None~~|~~None~~|~~None~~|~~True~~|
 |Mill|Mill|Mill|A bit for cutting metal, to create a window in casing or to break up junk or fish.|PPDM Members|Workbook Published/BitType.1.0.1.xlsx; commit SHA f8abc8fd.|2022-06-24T12:46:54+02:00|-|None|None|None|-|
 |Other|Other|Other|A general term to include many specialized types of bits.|PPDM Members|Workbook Published/BitType.1.0.1.xlsx; commit SHA f8abc8fd.|2022-06-24T12:46:54+02:00|-|None|None|None|-|
-|PDC%20core|~~PDC core~~|~~PDC core~~|~~polycrystalline diamond compact fixed cutter bit~~|~~OSDU~~|~~Workbook Published/BitType.1.0.1.xlsx; commit SHA f8abc8fd.~~|~~2022-06-24T12:46:54+02:00~~|~~http://www.rock-drill-bit.com/iadc-classification.html~~|~~None~~|~~None~~|~~None~~|~~True~~|
+|PDC%20core|~~PDC core~~|~~PDC core~~|~~DEPRECATED: Please use Code=&quot;PDC&quot; with Name=&quot;PDC&quot; instead. polycrystalline diamond compact fixed cutter bit~~|~~OSDU~~|~~Workbook Published/BitType.1.0.1.xlsx; commit SHA 2f196795.~~|~~2022-07-11T12:48:46+02:00~~|~~http://www.rock-drill-bit.com/iadc-classification.html~~|~~None~~|~~None~~|~~None~~|~~True~~|
 |PDC|PDC|Polycrystalline diamond compact|A cutter bit for hard rock, using diamond grit.|OSDU|Workbook Published/BitType.1.0.1.xlsx; commit SHA f8abc8fd.|2022-06-24T12:46:54+02:00|http://www.rock-drill-bit.com/iadc-classification.html|PDC, <br>PDC|AliasNameType:ShortName:, <br>AliasNameType:Abbreviation:|StandardsOrganisation:PPDM:, <br>StandardsOrganisation:PPDM:|-|
 |Reamer|Reamer|Reamer|A bit to enlarge the diameter of a pilot hole.|PPDM Members|Workbook Published/BitType.1.0.1.xlsx; commit SHA f8abc8fd.|2022-06-24T12:46:54+02:00|-|None|None|None|-|
 |roller%20cone|~~roller cone~~|~~Roller cone~~|~~DEPRECATED: Please use Code=&quot;RollerCone&quot; with Name=&quot;Roller cone&quot; instead. The bit has conical teeth, usually on 3 rollers (tricone.) Bicone is much less common.~~|~~OSDU~~|~~Workbook Published/BitType.1.0.1.xlsx; commit SHA 2f196795.~~|~~2022-07-11T12:48:46+02:00~~|~~http://www.rock-drill-bit.com/iadc-classification.html~~|~~Tricone, <br>Bicone~~|~~AliasNameType:IndustryName:, <br>AliasNameType:IndustryName:~~|~~StandardsOrganisation:PPDM:, <br>StandardsOrganisation:PPDM:~~|~~True~~|
@@ -134,25 +165,19 @@ The general type of drilling bit used to create a wellbore interval.
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [OperationsReport.1.0.0](../master-data/OperationsReport.1.0.0.md) | BitRecord[].TypeBit | many (as array) |  |
 | Referred to by | [OperationsReport.1.1.0](../master-data/OperationsReport.1.1.0.md) | BitRecord[].TypeBit | many (as array) |  |
+| Referred to by | [OperationsReport.1.2.0](../master-data/OperationsReport.1.2.0.md) | BitRecord[].TypeBit | many (as array) |  |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
-# E-R Diagram BitType
- 
-![BitType.1.0.1](../_diagrams/reference-data/BitType.1.0.1.png)
- 
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
- 
+
 # About the Report
- 
+
 The report presents the un-wrapped schema, i.e. any schema fragment inclusions are chased and included. The nested structure of the schema is represented by a "." notation. Example:
 ```
 {
@@ -163,13 +188,13 @@ The report presents the un-wrapped schema, i.e. any schema fragment inclusions a
 ```
 This results into the "Cumulative Name" `PropertyBlock.NestedProperty`.
 The documentation of the `PropertyBlock` object will appear in _italic_.
- 
+
 DEPRECATED properties or sub-structures are marked with ~~strike through text~~.
- 
+
 Arrays are indicated in "Cumulative Name" by `[]`.
- 
+
 In some places the schema uses the `oneOf` JSON schema keyword. The array members represent schema options or alternatives. Only one option is realized in a specific record. For the documentation the alternatives are listed in the "Parent Type" column with the `oneOf[n]` label; "n" represents the running number of the option in the `oneOf` array.
- 
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -1,0 +1,53 @@
+@startuml
+hide methods
+skinparam groupInheritance 2
+skinparam class {
+    ArrowColor Black
+    BorderColor Black
+    BackgroundColor<<master-data>> LightSalmon
+    BackgroundColor<<work-product-component>> Gold
+    BackgroundColor<<abstract>> LightSteelBlue
+    BackgroundColor<<dataset>> Ivory
+    BackgroundColor<<reference-data>> Turquoise
+    BackgroundColor<<Abstraction>> LightSkyBlue
+    BackgroundColor<<error>> Red
+    BackgroundColor<<Activity>> LightSkyBlue
+    BackgroundColor<<ReferenceType>> LightSkyBlue
+    BackgroundColor<<WorkProductComponent>> LightSkyBlue
+    BackgroundColor<<Project>> LightSkyBlue
+    BackgroundColor<<File>> LightSkyBlue
+    BackgroundColor<<FileCollection>> LightSkyBlue
+    BackgroundColor<<MasterData>> LightSkyBlue
+    BackgroundColor<<nested array>> WhiteSmoke
+    BackgroundColor<<nested>> WhiteSmoke
+    packageStyle rectangle
+}
+package "DomainType Referenced-by View" <<rectangle>>
+{
+class "<size:16>DomainType</size>" as DomainType <<reference-data>>
+left to right direction
+class "DomainType" <<reference-data>>
+package "abstract Entities" as Abstract <<frame>>
+{
+abstract "AbstractInterpretation" <<abstract>> {
+AquiferInterpretation  →  DomainTypeID
+EarthModelInterpretation  →  DomainTypeID
+FaultInterpretation  →  DomainTypeID
+GeobodyBoundaryInterpretation  →  DomainTypeID
+GeobodyInterpretation  →  DomainTypeID
+GeologicUnitOccurrenceInterpretation  →  DomainTypeID
+HorizonInterpretation  →  DomainTypeID
+ReservoirCompartmentInterpretation  →  DomainTypeID
+RockFluidOrganizationInterpretation  →  DomainTypeID
+RockFluidUnitInterpretation  →  DomainTypeID
+StratigraphicColumnRankInterpretation  →  DomainTypeID
+StratigraphicUnitInterpretation  →  DomainTypeID
+StructuralOrganizationInterpretation  →  DomainTypeID
+VoidageGroupInterpretation  →  DomainTypeID
+}
+}
+"Abstract" -->  "DomainType" 
+abstract "AbstractReferenceType" <<Abstraction>>
+"DomainType" -right-|>  "AbstractReferenceType"
+}
+@enduml

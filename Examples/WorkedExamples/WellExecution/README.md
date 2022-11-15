@@ -250,7 +250,7 @@ than being stored in the Operations Report directly.
 
 <summary markdown="span"><code>StartDateTime</code> = 2022-01-22T06:00:00.00Z JSON Schema Fragment Example</summary>
 
-<OsduImportJSON>[OperationsReport:1.1.0 JSON, Full](master-data/OperationsReport.1.1.0.json#only.data.StartDateTime)</OsduImportJSON>
+<OsduImportJSON>[OperationsReport JSON, Full](master-data/OperationsReport.json#only.data.StartDateTime)</OsduImportJSON>
 
 ```json
 {
@@ -266,7 +266,7 @@ than being stored in the Operations Report directly.
 
 <summary markdown="span"><code>EndDateTime</code> = 2022-01-23T06:00:00.00Z JSON Schema Fragment Example</summary>
 
-<OsduImportJSON>[OperationsReport:1.1.0 JSON, Full](master-data/OperationsReport.1.1.0.json#only.data.EndDateTime)</OsduImportJSON>
+<OsduImportJSON>[OperationsReport JSON, Full](master-data/OperationsReport.json#only.data.EndDateTime)</OsduImportJSON>
 
 ```json
 {
@@ -282,7 +282,7 @@ than being stored in the Operations Report directly.
 
 <summary markdown="span"><code>WellboreID</code> = GSK JSON Schema Fragment Example</summary>
 
-<OsduImportJSON>[OperationsReport:1.1.0 JSON, Full](master-data/OperationsReport.1.1.0.json#only.data.WellboreID)</OsduImportJSON>
+<OsduImportJSON>[OperationsReport JSON, Full](master-data/OperationsReport.json#only.data.WellboreID)</OsduImportJSON>
 
 ```json
 {
@@ -298,7 +298,7 @@ than being stored in the Operations Report directly.
 
 <summary markdown="span"><code>TotalCost</code> = 32967 JSON Schema Fragment Example</summary>
 
-<OsduImportJSON>[OperationsReport:1.1.0 JSON, Full](master-data/OperationsReport.1.1.0.json#only.data.TotalCost)</OsduImportJSON>
+<OsduImportJSON>[OperationsReport JSON, Full](master-data/OperationsReport.json#only.data.TotalCost)</OsduImportJSON>
 
 ```json
 {
@@ -313,7 +313,7 @@ than being stored in the Operations Report directly.
 
 <summary markdown="span"><code>TotalDays</code> = 5.98 JSON Schema Fragment Example</summary>
 
-<OsduImportJSON>[OperationsReport:1.1.0 JSON, Full](master-data/OperationsReport.1.1.0.json#only.data.TotalDays)</OsduImportJSON>
+<OsduImportJSON>[OperationsReport JSON, Full](master-data/OperationsReport.json#only.data.TotalDays)</OsduImportJSON>
 
 ```json
 {
@@ -330,7 +330,7 @@ than being stored in the Operations Report directly.
 
 <summary markdown="span"><code>TotalNPT</code> = 0.00 JSON Schema Fragment Example</summary>
 
-<OsduImportJSON>[OperationsReport:1.1.0 JSON, Full](master-data/OperationsReport.1.1.0.json#only.data.TotalNPT)</OsduImportJSON>
+<OsduImportJSON>[OperationsReport JSON, Full](master-data/OperationsReport.json#only.data.TotalNPT)</OsduImportJSON>
 
 ```json
 {
@@ -346,7 +346,7 @@ than being stored in the Operations Report directly.
 
 <summary markdown="span"><code>CostDay</code> = 2945 JSON Schema Fragment Example</summary>
 
-<OsduImportJSON>[OperationsReport:1.1.0 JSON, Full](master-data/OperationsReport.1.1.0.json#only.data.CostDay)</OsduImportJSON>
+<OsduImportJSON>[OperationsReport JSON, Full](master-data/OperationsReport.json#only.data.CostDay)</OsduImportJSON>
 
 ```json
 {
@@ -362,7 +362,7 @@ than being stored in the Operations Report directly.
 
 <summary markdown="span"><code>Name</code> = SDFN JSON Schema Fragment Example</summary>
 
-<OsduImportJSON>[OperationsReport:1.1.0 JSON, Full](master-data/OperationsReport.1.1.0.json#only.data.Name)</OsduImportJSON>
+<OsduImportJSON>[OperationsReport JSON, Full](master-data/OperationsReport.json#only.data.Name)</OsduImportJSON>
 
 ```json
 {
@@ -378,7 +378,7 @@ than being stored in the Operations Report directly.
 
 <summary markdown="span"><code>WellActivityID</code> = JSON Schema Fragment Example</summary>
 
-<OsduImportJSON>[OperationsReport:1.1.0 JSON, Full](master-data/OperationsReport.1.1.0.json#only.data.WellActivityID)</OsduImportJSON>
+<OsduImportJSON>[OperationsReport JSON, Full](master-data/OperationsReport.json#only.data.WellActivityID)</OsduImportJSON>
 
 ```json
 {
@@ -394,7 +394,7 @@ than being stored in the Operations Report directly.
 
 <summary markdown="span"><code>ReportNumber</code> = 12 JSON Schema Fragment Example</summary>
 
-<OsduImportJSON>[OperationsReport:1.1.0 JSON, Full](master-data/OperationsReport.1.1.0.json#only.data.ReportNumber)</OsduImportJSON>
+<OsduImportJSON>[OperationsReport JSON, Full](master-data/OperationsReport.json#only.data.ReportNumber)</OsduImportJSON>
 
 ```json
 {
@@ -410,7 +410,7 @@ than being stored in the Operations Report directly.
 
 <summary markdown="span"><code>ReportDescription</code> = Well Servicing Workover JSON Schema Fragment Example</summary>
 
-<OsduImportJSON>[OperationsReport:1.1.0 JSON, Full](master-data/OperationsReport.1.1.0.json#only.data.ReportDescription)</OsduImportJSON>
+<OsduImportJSON>[OperationsReport JSON, Full](master-data/OperationsReport.json#only.data.ReportDescription)</OsduImportJSON>
 
 ```json
 {
@@ -426,7 +426,7 @@ than being stored in the Operations Report directly.
 
 <summary markdown="span"><code>ReportRemarks</code> = JSON Schema Fragment Example</summary>
 
-<OsduImportJSON>[OperationsReport:1.1.0 JSON, Full](master-data/OperationsReport.1.1.0.json#only.data.ReportRemarks)</OsduImportJSON>
+<OsduImportJSON>[OperationsReport JSON, Full](master-data/OperationsReport.json#only.data.ReportRemarks)</OsduImportJSON>
 
 ```json
 {
@@ -452,7 +452,7 @@ information goes here.
 
 <summary markdown="span"><code>StatusInfo</code> for <code>Rig</code> = Slickline Unit JSON Schema Fragment Example</summary>
 
-<OsduImportJSON>[OperationsReport:1.1.0 JSON, Full](master-data/OperationsReport.1.1.0.json#only.data.StatusInfo)</OsduImportJSON>
+<OsduImportJSON>[OperationsReport JSON, Full](master-data/OperationsReport.json#only.data.StatusInfo)</OsduImportJSON>
 
 ```json
 {
@@ -543,7 +543,7 @@ object is definitely NOT restricted to just drilling operations.
 
 <summary markdown="span">Listing of All <code>OperationsActivity</code> JSON Schema Fragment Example</summary>
 
-<OsduImportJSON>[OperationsReport:1.1.0 JSON, Full](master-data/OperationsReport.1.1.0.json#only.data.OperationsActivity)</OsduImportJSON>
+<OsduImportJSON>[OperationsReport JSON, Full](master-data/OperationsReport.json#only.data.OperationsActivity)</OsduImportJSON>
 
 ```json
 {
@@ -554,8 +554,6 @@ object is definitely NOT restricted to just drilling operations.
         "StartDateTime": "2022-01-22T06:00:00.00Z",
         "EndDateTime": "2022-01-22T08:00:00.00Z",
         "ActualDuration": 12345.6,
-        "MeasuredDepth": 12345.6,
-        "TVD": 12345.6,
         "Phase": "Example Phase",
         "ActivityCodeID": "partition-id:reference-data--ActivityCode:Safetymeeting_wa_sw_cs_cw_wcic:",
         "DetailActivity": "Example Detail Activity",
@@ -674,7 +672,7 @@ personnel info.
 
 <summary markdown="span"><code>Personnel</code> data as captured in Status Info JSON Schema Fragment Example</summary>
 
-<OsduImportJSON>[OperationsReport:1.1.0 JSON, Full](master-data/OperationsReport.1.1.0.json#only.data.Personnel)</OsduImportJSON>
+<OsduImportJSON>[OperationsReport JSON, Full](master-data/OperationsReport.json#only.data.Personnel)</OsduImportJSON>
 
 ```json
 {
@@ -706,7 +704,7 @@ captured in the Job Contact object.
 
 <summary markdown="span"><code>JobContact</code> information for Key Personnel On Site JSON Schema Fragment Example</summary>
 
-<OsduImportJSON>[OperationsReport:1.1.0 JSON, Full](master-data/OperationsReport.1.1.0.json#only.data.JobContact)</OsduImportJSON>
+<OsduImportJSON>[OperationsReport JSON, Full](master-data/OperationsReport.json#only.data.JobContact)</OsduImportJSON>
 
 ```json
 {
@@ -779,7 +777,7 @@ object should be used.
 
 <summary markdown="span"><code>HSE</code> related to Safety Topic: Exercise JSON Schema Fragment Example</summary>
 
-<OsduImportJSON>[OperationsReport:1.1.0 JSON, Full](master-data/OperationsReport.1.1.0.json#only.data.HSE)</OsduImportJSON>
+<OsduImportJSON>[OperationsReport JSON, Full](master-data/OperationsReport.json#only.data.HSE)</OsduImportJSON>
 
 ```json
 {
@@ -838,7 +836,7 @@ This object may be relocated to be with the Well object in a future release.
 
 <summary markdown="span"><code>WellAlias.Identifier</code> = MN_ABC_2 JSON Schema Fragment Example</summary>
 
-<OsduImportJSON>[OperationsReport:1.1.0 JSON, Full](master-data/OperationsReport.1.1.0.json#only.data.WellAlias)</OsduImportJSON>
+<OsduImportJSON>[OperationsReport JSON, Full](master-data/OperationsReport.json#only.data.WellAlias)</OsduImportJSON>
 
 ```json
 {
@@ -864,7 +862,7 @@ This object may be relocated to be with the Wellbore object in a future release.
 
 <summary markdown="span"><code>WellboreAlias.Identifier</code> = MN_ABC_2 JSON Schema Fragment Example</summary>
 
-<OsduImportJSON>[OperationsReport:1.1.0 JSON, Full](master-data/OperationsReport.1.1.0.json#only.data.WellboreAlias)</OsduImportJSON>
+<OsduImportJSON>[OperationsReport JSON, Full](master-data/OperationsReport.json#only.data.WellboreAlias)</OsduImportJSON>
 
 ```json
 {

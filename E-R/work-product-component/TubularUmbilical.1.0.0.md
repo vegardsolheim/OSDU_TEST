@@ -17,6 +17,36 @@ An umbilical is any control, power or sensor cable or tube run through an outlet
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams TubularUmbilical
+
+
+## Outgoing Relationships for TubularUmbilical
+
+![TubularUmbilical](../_diagrams/work-product-component/TubularUmbilical.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## TubularUmbilical Referenced by other Entities
+
+![TubularUmbilical](../_diagrams/work-product-component/TubularUmbilical.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# TubularUmbilical Properties
+
 ## 1. Table of TubularUmbilical System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -149,7 +179,7 @@ An umbilical is any control, power or sensor cable or tube run through an outlet
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
-|data.ParentWellboreID &rarr; [Wellbore](../master-data/Wellbore.1.1.1.md)| |string|required|Parent Wellbore Identifier|Identifier of the Parent Wellbore|<code>^[\w\-\.]+:master-data\-\-Wellbore:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Wellbore](../master-data/Wellbore.1.1.1.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.ParentWellboreID &rarr; [Wellbore](../master-data/Wellbore.1.2.0.md)| |string|required|Parent Wellbore Identifier|Identifier of the Parent Wellbore|<code>^[\w\-\.]+:master-data\-\-Wellbore:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Wellbore](../master-data/Wellbore.1.2.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.ParentAssemblyID &rarr; [TubularAssembly](TubularAssembly.1.0.0.md)| |string|required|Parent Tubular Assembly Identifier|Identifier of the Parent Tubular Assembly|<code>^[\w\-\.]+:work-product-component\-\-TubularAssembly:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [TubularAssembly](TubularAssembly.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.ConnectedTubularComponentID &rarr; [TubularComponent](TubularComponent.1.1.0.md)| |string|required|Parent Tubular Component|Identifier of the Wellhead Outlet the Umbilical is connected to|<code>^[\w\-\.]+:work-product-component\-\-TubularComponent:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [TubularComponent](TubularComponent.1.1.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.WellheadOutletKeyID| |string|optional|WellHead Outlet Identifier|Identifier of the Wellhead Outlet the Umbilical is connected to|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -188,17 +218,9 @@ An umbilical is any control, power or sensor cable or tube run through an outlet
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
-# E-R Diagram TubularUmbilical
- 
-![TubularUmbilical.1.0.0](../_diagrams/work-product-component/TubularUmbilical.1.0.0.png)
- 
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
- 
+
 # About the Report
- 
+
 The report presents the un-wrapped schema, i.e. any schema fragment inclusions are chased and included. The nested structure of the schema is represented by a "." notation. Example:
 ```
 {
@@ -209,13 +231,13 @@ The report presents the un-wrapped schema, i.e. any schema fragment inclusions a
 ```
 This results into the "Cumulative Name" `PropertyBlock.NestedProperty`.
 The documentation of the `PropertyBlock` object will appear in _italic_.
- 
+
 DEPRECATED properties or sub-structures are marked with ~~strike through text~~.
- 
+
 Arrays are indicated in "Cumulative Name" by `[]`.
- 
+
 In some places the schema uses the `oneOf` JSON schema keyword. The array members represent schema options or alternatives. Only one option is realized in a specific record. For the documentation the alternatives are listed in the "Parent Type" column with the `oneOf[n]` label; "n" represents the running number of the option in the `oneOf` array.
- 
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

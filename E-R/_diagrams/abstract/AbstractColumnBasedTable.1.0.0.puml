@@ -1,8 +1,13 @@
 @startuml
+hide methods
+skinparam groupInheritance 2
 skinparam class {
+    ArrowColor Black
+    BorderColor Black
     BackgroundColor<<master-data>> LightSalmon
     BackgroundColor<<work-product-component>> Gold
     BackgroundColor<<abstract>> LightSteelBlue
+    BackgroundColor<<dataset>> Ivory
     BackgroundColor<<reference-data>> Turquoise
     BackgroundColor<<Abstraction>> LightSkyBlue
     BackgroundColor<<error>> Red
@@ -10,50 +15,35 @@ skinparam class {
     BackgroundColor<<ReferenceType>> LightSkyBlue
     BackgroundColor<<WorkProductComponent>> LightSkyBlue
     BackgroundColor<<Project>> LightSkyBlue
-    BackgroundColor<<Survey>> LightSkyBlue
-    BackgroundColor<<Dataset>> LightSkyBlue
     BackgroundColor<<File>> LightSkyBlue
     BackgroundColor<<FileCollection>> LightSkyBlue
+    BackgroundColor<<MasterData>> LightSkyBlue
+    BackgroundColor<<nested array>> WhiteSmoke
+    BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "AbstractColumnBasedTable.1.0.0 Entity" <<rectangle>>
+package "AbstractColumnBasedTable Outgoing Relationships View" <<rectangle>>
 {
-abstract class "AbstractColumnBasedTable" <<abstract>>
-   note top of "AbstractColumnBasedTable" : Class evaluated\nin this E-R diagram
-   abstract class "AbstractReferencePropertyType" <<abstract>>
-   abstract class "AbstractPropertyType" <<abstract>>
-   abstract class "AbstractFacet" <<abstract>>
-   class "FacetType" <<reference-data>>
-   "AbstractFacet" --> "1" "FacetType" : "FacetTypeID"
-   abstract class "AbstractReferenceType" <<abstract>>
-   "FacetType" *-- "1" "AbstractReferenceType" : "allOf"
-   class "FacetRole" <<reference-data>>
-   "AbstractFacet" --> "1" "FacetRole" : "FacetRoleID"
-   "FacetRole" *-- "1" "AbstractReferenceType" : "allOf"
-   abstract class "AbstractAliasNames" <<abstract>>
-   "AbstractReferenceType" *-- "*" "AbstractAliasNames" : "NameAlias[]"
-   "AbstractColumnBasedTable" *-- "*" "AbstractReferencePropertyType" : "KeyColumns[]"
-   "AbstractReferencePropertyType" *-- "1" "AbstractPropertyType" : "PropertyType"
-   "AbstractReferencePropertyType" *-- "*" "AbstractFacet" : "FacetIDs[]"
-   "AbstractColumnBasedTable" *-- "*" "AbstractReferencePropertyType" : "Columns[]"
-   class "ColumnBasedTableType" <<reference-data>>
-   "AbstractColumnBasedTable" --> "1" "ColumnBasedTableType" : "ColumnBasedTableType"
-   "ColumnBasedTableType" *-- "1" "AbstractReferenceType" : "allOf"
-   "ColumnBasedTableType" *-- "*" "AbstractReferencePropertyType" : "KeyColumns[]"
-   "ColumnBasedTableType" *-- "*" "AbstractReferencePropertyType" : "Columns[]"
+abstract "<size:16>AbstractColumnBasedTable</size>" as AbstractColumnBasedTable <<abstract>>
+
+class "Reference Data Relationships" <<reference-data>> {
+==
+"data.ColumnBasedTableType" → ColumnBasedTableType
+==
+"data.Columns[].FacetIDs[].FacetRoleID" → FacetRole
+"data.Columns[].FacetIDs[].FacetTypeID" → FacetType
+==
+"data.Columns[].PropertyType.PropertyTypeID" → PropertyType
+==
+"data.Columns[].UnitQuantityID" → UnitQuantity
+==
+"data.KeyColumns[].FacetIDs[].FacetRoleID" → FacetRole
+"data.KeyColumns[].FacetIDs[].FacetTypeID" → FacetType
+==
+"data.KeyColumns[].PropertyType.PropertyTypeID" → PropertyType
+==
+"data.KeyColumns[].UnitQuantityID" → UnitQuantity
 }
-package "Legend"  <<rectangle>> #EEEEEE {
-   abstract class "Super Type" <<Abstraction>>
-   class MasterDataEntity <<master-data>>
-   class WorkProductComponent <<work-product-component>>
-   abstract class AbstractEntity <<abstract>>
-   "Super Type" <|-- MasterDataEntity
-   MasterDataEntity *- "1" AbstractEntity : MasterDataEntity\nis composed of one\nAbstractEntity
-   WorkProductComponent *- "*" AbstractEntity : WorkProductComponent\nis composed of many\nAbstractEntities
-   MasterDataEntity "1" <-- WorkProductComponent : Relationship\nto one
-   class UnspecifiedEntity <<any-group-type>>
-   WorkProductComponent --> "*" UnspecifiedEntity: Named relationship\nto many
-   class ReferenceEntity << reference-data >>
-   WorkProductComponent --> "1" ReferenceEntity: Named relationship\nto one
+"AbstractColumnBasedTable" .up.> "Reference Data Relationships"
 }
 @enduml

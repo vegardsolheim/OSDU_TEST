@@ -1,6 +1,6 @@
 {
   "id": "partition-id:master-data--Wellbore:DemoWellbore",
-  "kind": "osdu:wks:master-data--Wellbore:1.1.1",
+  "kind": "osdu:wks:master-data--Wellbore:1.2.0",
   "data": {
     "FacilityTypeID": "partition-id:reference-data--FacilityType:Wellbore:",
     "WellID": "partition-id:master-data--Well:WellOnshore-1:",
@@ -10,8 +10,8 @@
         "VerticalMeasurementID": "NAVD88 EPSG:5703",
         "VerticalMeasurement": 0,
         "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:Energistics:m:",
-        "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:MeanSeaLevel::",
-        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:ELEV:",
+        "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:MeanSeaLevel:",
+        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:TrueVerticalHeight:",
         "VerticalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5703:"
       },
       {
@@ -19,7 +19,7 @@
         "VerticalMeasurement": 0.0,
         "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:ft:",
         "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:GroundLevel:",
-        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:ELEV:",
+        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:TrueVerticalHeight:",
         "VerticalReferenceEntityID": "partition-id:master-data--Well:WellOnshore-1:",
         "VerticalReferenceID": "GL 984.25 ft"
       },
@@ -28,7 +28,7 @@
         "VerticalMeasurement": 10.0,
         "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
         "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:RotaryTable:",
-        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:ELEV:",
+        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:TrueVerticalHeight:",
         "VerticalReferenceEntityID": "partition-id:master-data--Well:WellOnshore-1:",
         "VerticalReferenceID": "GL 984.25 ft"
       },
@@ -37,7 +37,7 @@
         "VerticalMeasurement": 1200.0,
         "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
         "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:TotalDepth:",
-        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:TVD:",
+        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:TrueVerticalDepth:",
         "VerticalReferenceEntityID": "partition-id:master-data--Well:WellOnshore-1:",
         "VerticalReferenceID": "NAVD88 EPSG:5703"
       },
@@ -46,7 +46,7 @@
         "VerticalMeasurement": 1510.0,
         "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
         "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:TotalDepth:",
-        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:TVD:",
+        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:TrueVerticalDepth:",
         "VerticalReferenceEntityID": "partition-id:master-data--Wellbore:DemoWellbore:",
         "VerticalReferenceID": "RT 10 m"
       }

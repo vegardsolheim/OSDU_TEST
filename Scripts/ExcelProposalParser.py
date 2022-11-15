@@ -1,3 +1,4 @@
+import contextlib
 import os
 import copy
 import json
@@ -244,9 +245,9 @@ class ExcelProposalParser(object):
                     f'Error: workbook {self.current_workbook}; forgot to set review State in sheet {rfo}?'
                 )
         else:
-            records = []
-            for key, sheet in self.named_objects.items():
-                records.append(f' Object Name: "{key}", in sheet: "{sheet.sheet.title}"')
+            records = [f' Object Name: "{key}", in sheet: "{sheet.sheet.title}"'
+                       for key, sheet in self.named_objects.items()]
+
             list_of_names = "\n----- ".join(records)
             Logger.log_error_or_warning(
                 f'Error: '
@@ -268,22 +269,33 @@ class ExcelProposalParser(object):
                 d = {Constants.TYPE: Constants.OBJECT}
             self.__add_nested_member(p, d)
             if all_of:
-                fragment = d.get(Constants.PROPERTIES, dict()).get(Constants.ALL_OF)
+                fragment = d.get(Constants.PROPERTIES, {}).get(Constants.ALL_OF)
                 if len(fragment) > 0:
                     prp_dict[Constants.ALL_OF].append(fragment)
 
     def __add_nested_member(self, p, prp_dict):
         self.spell.context = self.current_workbook
         proposal = ProposalRecord(p, self.__validate_inclusion, self.spell, self.context)
-        properties = prp_dict.get(Constants.PROPERTIES, dict())
+        properties = prp_dict.get(Constants.PROPERTIES, {})
         if proposal.is_valid() and proposal.name and p.get('State', 'n/a') != ProposalSheet.REJECTED:
             self.__create_nested_member(properties, proposal, prp_dict)
 
     def __create_nested_member(self, properties: dict, proposal, prp_dict: dict):
-        prp_dict[Constants.PROPERTIES] = properties
-        required = prp_dict.get(Constants.REQUIRED, list())
-        prp_dict[Constants.PROPERTIES][proposal.name] = {}
-        required.extend(proposal.set_record(self, prp_dict[Constants.PROPERTIES][proposal.name]))
+        if Constants.PATTERN_PROPERTIES in prp_dict:
+            key = Constants.PATTERN_PROPERTIES
+            prp_dict[key][proposal.name] = {}
+            fill_in_dict = prp_dict[key][proposal.name]
+        elif Constants.ADDITIONAL_PROPERTIES in prp_dict and \
+                not isinstance(prp_dict[Constants.ADDITIONAL_PROPERTIES], bool):
+            key = Constants.ADDITIONAL_PROPERTIES
+            fill_in_dict = prp_dict[key]
+        else:
+            key = Constants.PROPERTIES
+            prp_dict[key] = properties
+            prp_dict[key][proposal.name] = {}
+            fill_in_dict = prp_dict[key][proposal.name]
+        required = prp_dict.get(Constants.REQUIRED, [])
+        required.extend(proposal.set_record(self, fill_in_dict))
         if len(required) > 0:
             prp_dict[Constants.REQUIRED] = required
 
@@ -294,7 +306,7 @@ class ExcelProposalParser(object):
             )
             if entity_type.endswith(Constants.JSON_EXTENSION):
                 entity_type = entity_type.replace(Constants.JSON_EXTENSION, '')
-            to_rework = self.rework.get(self.pps.authoring, dict())
+            to_rework = self.rework.get(self.pps.authoring, {})
             to_rework[name] = entity_type
             self.rework[self.pps.authoring] = to_rework
         else:
@@ -309,7 +321,7 @@ class ExcelProposalParser(object):
                 )
 
                 entity_type = entity_type.split('.')[0]
-                to_rework = self.rework.get(self.pps.authoring, dict())
+                to_rework = self.rework.get(self.pps.authoring, {})
                 to_rework[name] = entity_type
                 self.rework[self.pps.authoring] = to_rework
         return entity_type
@@ -480,31 +492,30 @@ class ExcelProposalParser(object):
         return one_of
 
     def __find_one_of_in_nested(self, properties: list) -> Union[list, None]:
-        one_of = list()
-        to_delete = list()
-        for idx, value in enumerate(properties):
+        one_of = []
+        to_delete = []
+        for value in properties:
             target = value.get(ProposalConstants.HDR_PRP[ProposalConstants.HDR_PRP_RFO], None)
             g_type = value.get(ProposalConstants.HDR_PRP[ProposalConstants.HDR_PRP_GRP], None)
             is_set, version = ProposalRecord.is_defined(value, ProposalConstants.HDR_PRP_ROV)
-            if value.get(ProposalConstants.HDR_PRP[ProposalConstants.HDR_PRP_NAM], '').startswith(Constants.ONE_OF) \
-                    and target == Constants.ABSTRACT and version:
-                one = {Constants.D_REF: '../abstract/{}.{}{}'.format(target, version, Constants.JSON_EXTENSION)}
-                one_of.append(one)
-                to_delete.append(value)
-            elif value.get(ProposalConstants.HDR_PRP[ProposalConstants.HDR_PRP_NAM], '').startswith(Constants.ONE_OF) \
-                    and g_type == Constants.NESTED:
-                one = dict()
-                self.import_from_sheet(one, target, False)
-                one_of.append(one)
-                to_delete.append(value)
+            if value.get(ProposalConstants.HDR_PRP[ProposalConstants.HDR_PRP_NAM], '').startswith(Constants.ONE_OF):
+                if target == Constants.ABSTRACT and version:
+                    one = {Constants.D_REF: f'../abstract/{target}.{version}{Constants.JSON_EXTENSION}'}
+
+                    one_of.append(one)
+                    to_delete.append(value)
+                elif g_type == Constants.NESTED:
+                    one = {}
+                    self.import_from_sheet(one, target, False)
+                    one_of.append(one)
+                    to_delete.append(value)
         for record in to_delete:
             properties.remove(record)
-        if len(one_of) == 0:
+        if not one_of:
             return None
-        if len(properties) != 0:
-            Logger.log_error_or_warning(
-                'Error: {} additional properties in a "oneOf" schema fragment are not permitted.'.format(
-                    self.current_workbook))
+        if properties:
+            Logger.log_error_or_warning(f'Error: {self.current_workbook} additional properties in a "oneOf" schema fragment are not permitted.')
+
         return one_of
 
 
@@ -513,6 +524,7 @@ class ProposalRecord(object):
         self.context = context
         self.spell = spell
         self.default = None
+        self.additional_properties = None
         self.natural_key = None
         self.inclusion_validator = inclusion_validator
         self.prp = prp
@@ -560,29 +572,27 @@ class ProposalRecord(object):
     def __decode_example(self):
         if self.example is None or not isinstance(self.example, str):
             return
-        try:
+        with contextlib.suppress(json.JSONDecodeError):
             js = json.loads(self.example)
             if isinstance(js, dict):
                 self.pattern = js.get(Constants.PATTERN)
+                self.additional_properties = js.get(Constants.ADDITIONAL_PROPERTIES)
                 self.default = js.get(Constants.DEFAULT)
-                if self.pattern is not None or self.default is not None:  # only then change example
+                if self.pattern is not None or self.default is not None or \
+                            self.additional_properties is not None:  # only then change example
                     self.example = js.get(Constants.EXAMPLE)
                 elif self.type != Constants.STRING:  # else if target is a string, leave it untouched as string
                     self.example = js
             elif isinstance(js, list):
                 self.example = js
-        except json.JSONDecodeError:
-            pass
 
     def __decode_constant(self):
         if self.constant is not None and isinstance(self.constant, str):
-            try:
+            with contextlib.suppress(json.JSONDecodeError):
                 js = json.loads(self.constant)
                 if isinstance(js, dict):
                     self.natural_key = js.get(Constants.X_NATURAL_KEY)
                     self.constant = js.get(Constants.CONST)
-            except json.JSONDecodeError:
-                pass  # it was not a json, leave it
 
     def __check_spelling(self):
         errors = self.spell.check_text(self.name)
@@ -682,6 +692,14 @@ class ProposalRecord(object):
             prp_dict[Constants.CONST] = self.constant
         elif not self.__is_array() and self.__is_dollar_ref():
             self.create_pattern_or_dollar_ref(schema=prp_dict)
+        elif self.type == f'{Constants.OBJECT}/{Constants.PATTERN_PROPERTIES.lower()}':
+            prp_dict[Constants.TYPE] = Constants.OBJECT
+            prp_dict[Constants.PATTERN_PROPERTIES] = {}
+            prp_dict[Constants.ADDITIONAL_PROPERTIES] = False
+        elif self.type == f'{Constants.OBJECT}/{Constants.ADDITIONAL_PROPERTIES.lower()}':
+            prp_dict[Constants.TYPE] = Constants.OBJECT
+            prp_dict[Constants.ADDITIONAL_PROPERTIES] = {Constants.TYPE: Constants.OBJECT,
+                                                         Constants.ADDITIONAL_PROPERTIES: False}
         else:
             prp_dict[Constants.TYPE] = self.type
 
@@ -693,7 +711,7 @@ class ProposalRecord(object):
 
     def set_record_decorations(self, prp_dict: dict):
         if self.format in Constants.STRING_FORMATS or \
-                (isinstance(self.format, str) and self.format.startswith('int')):  # not pure JSON
+                    (isinstance(self.format, str) and self.format.startswith('int')):  # not pure JSON
             prp_dict[Constants.FORMAT] = self.format
             if self.format.startswith('int'):
                 prp_dict[Constants.PATTERN] = Constants.ANY_NUMBER_PATTERN
@@ -703,15 +721,15 @@ class ProposalRecord(object):
             prp_dict[Constants.PATTERN] = self.pattern
         if self.default is not None:
             prp_dict[Constants.DEFAULT] = self.default
+        if self.additional_properties is not None:
+            prp_dict[Constants.ADDITIONAL_PROPERTIES] = self.additional_properties
         derived = self.__is_derived_value_for_schema_definition()
         if derived is not None:
             prp_dict[Constants.OSDU_DERIVED_TAG] = derived
         if self.indexer_hint != Constants.INDEXER_DEFAULT_HINT:
-            try:
+            with contextlib.suppress(json.JSONDecodeError):
                 js = json.loads(self.indexer_hint)
                 prp_dict[Constants.OSDU_INDEXING_TAG] = js
-            except json.JSONDecodeError:
-                pass
         if self.frame_of_reference:
             prp_dict[Constants.OSDU_FOR_TAG] = self.frame_of_reference
         if self.natural_key is not None:

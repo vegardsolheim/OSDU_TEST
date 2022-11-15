@@ -1,18 +1,31 @@
+import itertools
 import json
 import os
 import re
-from typing import Union
+import copy
+from typing import Union, Tuple
 from Scripts.Constants import Constants
 from Scripts.Utility import Utility
 from Scripts.Logger import FatalOsduComposerException
 from Scripts.Logger import Logger
+from Scripts.SemanticVersionComparison import SemanticVersionComparison
 
 
 class EntityDependencies(object):
     ENTITY_DEPENDENCIES = None
     ENTITY_DEPENDENCIES_PATH = None
+    RELATIONS = 'relations'
+    COMPOSITION = 'composition'
+    RELATION = 'relation'
+    TARGET_GROUP = 'targetGroup'
+    TARGET_ENTITY = 'targetEntity'
+    NAME = 'name'
     ENTITY_NAME = 'entity_name'
     ENTITY_GROUP = Constants.GROUP
+    ASSOCIATE_DOMAIN = 'AssociatedDomains'
+    CARDINALITY = 'cardinality'
+    IS_DEPRECATED = 'isDeprecated'
+    MAIN_DOMAIN = 'MainDomain'
 
     def __init__(self):
         if EntityDependencies.ENTITY_DEPENDENCIES is None:
@@ -46,6 +59,45 @@ class EntityDependencies(object):
     @staticmethod
     def dependency_file():
         return EntityDependencies.ENTITY_DEPENDENCIES_PATH
+
+    @staticmethod
+    def look_up_by_kind(entity_dep: dict, kind: str) -> Tuple[str, dict]:
+        r_file = ''
+        r_dep = {}
+        p_sem_ver, d = SemanticVersionComparison.extract_semantic_version(kind)
+        for key, dep in entity_dep.items():
+            o_kind = dep.get(Constants.SYS_KIND, '')
+            if o_kind == kind:  # this only ever works with sem_ver populated
+                return key, dep
+            elif o_kind.startswith(kind):
+                c_sem_ver, d = SemanticVersionComparison.extract_semantic_version(o_kind)
+                if SemanticVersionComparison.is_higher_version(p_sem_ver, c_sem_ver):
+                    p_sem_ver = c_sem_ver
+                    r_file = key
+                    r_dep = dep
+        return r_file, r_dep
+
+    @staticmethod
+    def get_outward_relationship(entity_dep: dict, relation: dict) -> Tuple[str, dict]:
+        gt = relation.get(EntityDependencies.TARGET_GROUP)
+        if gt is not None and gt not in Constants.NO_SYSTEM_PROPERTIES_GROUP_TYPES:
+            t = f"{gt}{Constants.SEPARATOR_UNESCAPED}{relation.get(EntityDependencies.TARGET_ENTITY, '')}:"
+
+        else:
+            t = relation.get(EntityDependencies.TARGET_ENTITY, '')
+            t = EntityDependencies.__take_care_of_sem_version(t)
+        kind = ':'.join([Constants.DEFAULT_KIND_AUTHORITY, Constants.WKS, t])
+        return EntityDependencies.look_up_by_kind(entity_dep, kind)
+
+    @staticmethod
+    def __take_care_of_sem_version(entity_name: str) -> str:
+        result = entity_name
+        if ':' in entity_name:  # if it is already a kind we are done
+            return result
+        parts = entity_name.split('.')
+        if len(parts) > 3:  # semantic version number included
+            result = '.'.join(parts[:-3]) + ':' + '.'.join(parts[-3:])
+        return result
 
     @staticmethod
     def __find_orphaned_types() -> dict:
@@ -180,15 +232,26 @@ class EntityDependencies(object):
         return False
 
     @staticmethod
+    def __find_latest_version_for_name(entity_name: str) -> Union[str, None]:
+        if not EntityDependencies.ENTITY_DEPENDENCIES:
+            EntityDependencies()
+        candidates = [name_version for name_version in EntityDependencies.ENTITY_DEPENDENCIES.keys()
+                      if name_version.startswith(entity_name)]
+        for candidate in candidates:
+            if Constants.SUPERSEDED_BY_LATEST not in EntityDependencies.ENTITY_DEPENDENCIES[candidate]:
+                return EntityDependencies.ENTITY_DEPENDENCIES[candidate].get(Constants.SYS_KIND)
+            superseded = EntityDependencies.ENTITY_DEPENDENCIES[candidate][Constants.SUPERSEDED_BY_LATEST]
+            return EntityDependencies.ENTITY_DEPENDENCIES[superseded].get(Constants.SYS_KIND)
+        return None
+
+    @staticmethod
     def __check_description(js: dict) -> Union[str, None]:
         missing = 'entirely missing'
-        dummy = 'a meaningful description for'
         description = js.get(Constants.DESCRIPTION, missing)
         if description == missing or description.strip() == '':
             return missing
-        if dummy in description:
-            return description
-        return None
+        dummy = 'a meaningful description for'
+        return description if dummy in description else None
 
     @staticmethod
     def multi_target_relationships():
@@ -225,45 +288,6 @@ class EntityDependencies(object):
         print(json.dumps(report, indent=2))
 
     @staticmethod
-    def domain_association():
-        EntityDependencies()
-        types = ['master-data', 'work-product-component']
-        masters = []
-        wpc = []
-        for entity, dep in EntityDependencies.ENTITY_DEPENDENCIES.items():
-            en = dep.get(EntityDependencies.ENTITY_NAME)
-            gr = dep.get(EntityDependencies.ENTITY_GROUP)
-            if gr in types:
-                lst = masters if gr == types[0] else wpc
-                if en not in lst:
-                    lst.append(en)
-        result = {}
-        dtd = 'domain to be defined'
-        for en in sorted(masters, key=str.casefold):
-            key = f'master-data--{en}'
-            result[key] = dtd
-        for en in sorted(wpc, key=str.casefold):
-            key = f'work-product-component--{en}'
-            result[key] = dtd
-        print(json.dumps(result, indent=2))
-
-    @staticmethod
-    def __find_latest_version_for_name(entity_name: str) -> Union[str, None]:
-        if not EntityDependencies.ENTITY_DEPENDENCIES:
-            EntityDependencies()
-        candidates = []
-        for name_version in EntityDependencies.ENTITY_DEPENDENCIES.keys():
-            if name_version.startswith(entity_name):
-                candidates.append(name_version)
-        for candidate in candidates:
-            if Constants.SUPERSEDED_BY_LATEST in EntityDependencies.ENTITY_DEPENDENCIES[candidate]:
-                superseded = EntityDependencies.ENTITY_DEPENDENCIES[candidate][Constants.SUPERSEDED_BY_LATEST]
-                return EntityDependencies.ENTITY_DEPENDENCIES[superseded].get(Constants.SYS_KIND)
-            else:
-                return EntityDependencies.ENTITY_DEPENDENCIES[candidate].get(Constants.SYS_KIND)
-        return None
-
-    @staticmethod
     def determine_kind_from_json_record(record: dict) -> Union[str, None]:
         if kind := record.get(Constants.SYS_KIND):
             return kind
@@ -275,8 +299,114 @@ class EntityDependencies(object):
         return None
 
 
+class DomainAssociation(object):
+    OTHER_DOMAINS = 'OtherDomains'
+
+    def __init__(self):
+        EntityDependencies()
+        self.the_stack = []
+        self.visited = []
+        self.lut = {}
+        domains, self.assoc_seed = self.__build_assoc_seed()
+        domain_counters = {domain: 0 for domain in domains}
+        domain_assoc = {}
+        types = ['master-data', 'work-product-component', 'reference-data', 'abstract', 'dataset']
+        for entity, dep in EntityDependencies.ENTITY_DEPENDENCIES.items():
+            if '*' in entity:
+                continue
+            en = dep.get(EntityDependencies.ENTITY_NAME)
+            gr = dep.get(EntityDependencies.ENTITY_GROUP)
+            key = dep.get(Constants.SUPERSEDED_BY_LATEST, entity)
+            if gr in types:
+                main_domain = 'Dataset' if gr == 'dataset' else self.assoc_seed.get(en)
+                domain_assoc[key] = {EntityDependencies.MAIN_DOMAIN: main_domain,
+                                     EntityDependencies.ASSOCIATE_DOMAIN: copy.deepcopy(domain_counters)}
+                self.lut[en] = key
+        self.domain_assoc = domain_assoc
+        all_count = len(self.domain_assoc)
+        count = 0
+        for gt in types:
+            for key, associations in self.domain_assoc.items():
+                er = EntityDependencies.ENTITY_DEPENDENCIES[key]
+                if er[Constants.GROUP] == gt:  # proceed in order
+                    self.visited = []
+                    count += 1
+                    print(f'Working with {key} - {count} of {all_count}')
+                    relationships = EntityDependencies.ENTITY_DEPENDENCIES[key].get(EntityDependencies.RELATIONS, [])
+                    if gt != Constants.ABSTRACT:
+                        self.__update_assoc('AbstractCommonResources.1.0.0',
+                                            associations.get(EntityDependencies.MAIN_DOMAIN))
+                    for relationship in relationships:
+                        target_en = self.__get_name_without_version(relationship.get(EntityDependencies.TARGET_ENTITY))
+                        self.__update_assoc(target_en,
+                                            associations.get(EntityDependencies.MAIN_DOMAIN))
+        self.__post_process()
+        path = os.path.join(Constants.SCHEMA_ROOT, *Constants.ER_FOLDER, '_domains', 'DomainAssociationAnalysis.json')
+        Utility.save_json(self.domain_assoc, path)
+        self.all_items = []
+        for key in self.domain_assoc.keys():
+            gt = EntityDependencies.ENTITY_DEPENDENCIES[key][Constants.GROUP]
+            self.all_items.append(f'{gt},{key}')
+
+    def __post_process(self):
+        print('Post-processing')
+        for key, assoc in self.domain_assoc.items():
+            domain = assoc.get(EntityDependencies.MAIN_DOMAIN)
+            domain_counters = assoc.get(EntityDependencies.ASSOCIATE_DOMAIN)
+            if other_domains := self.__sort_domains(domain_counters):
+                guessed = other_domains[0] if domain_counters[other_domains[0]] else None
+                if domain and domain != guessed:
+                    print(f'{key}: mismatch {domain}, guessed: {guessed}')
+                assoc[EntityDependencies.MAIN_DOMAIN] = domain or guessed
+                if len(other_domains) > 1:
+                    if assoc[EntityDependencies.MAIN_DOMAIN]:
+                        other_domains.remove(assoc[EntityDependencies.MAIN_DOMAIN])
+                    if other_domains:
+                        assoc[self.OTHER_DOMAINS] = other_domains
+
+    @staticmethod
+    def __sort_domains(domain_counters: dict) -> list:
+        domains = []
+        svs = sorted(list(domain_counters.values()))
+        for sv, (k, v) in itertools.product(reversed(svs), domain_counters.items()):
+            if v == sv and v > 0 and k not in domains:
+                domains.append(k)
+        return domains
+
+    @staticmethod
+    def __build_assoc_seed() -> Tuple[list, dict]:
+        domains = []
+        seeds = {}
+        assoc_seed = Utility.load_json(os.path.join(Constants.SCHEMA_ROOT,
+                                                    *Constants.ER_FOLDER, '_domains', 'DomainAssociation.json'))
+        for key, item in assoc_seed.items():
+            en = key.split(Constants.SEPARATOR_UNESCAPED)[-1]
+            seeds[en] = item
+            if item not in domains:
+                domains.append(item)
+        domains.append('Dataset')
+        return domains, seeds
+
+    def __update_assoc(self, key: str, domain: Union[str, None]):
+        if not key or key in self.the_stack or key in self.visited:
+            return
+        if associations := self.domain_assoc.get(key):
+            self.the_stack.append(key)
+            if domain and domain in associations[EntityDependencies.ASSOCIATE_DOMAIN]:
+                associations[EntityDependencies.ASSOCIATE_DOMAIN][domain] = \
+                    associations[EntityDependencies.ASSOCIATE_DOMAIN][domain] + 1
+            for relationship in EntityDependencies.ENTITY_DEPENDENCIES[key].get(EntityDependencies.RELATIONS, []):
+                if target := self.__get_name_without_version(relationship.get(EntityDependencies.TARGET_ENTITY)):
+                    self.__update_assoc(target, domain)
+            self.the_stack.pop()
+        self.visited.append(key)  # been here done that.
+
+    def __get_name_without_version(self, name: str) -> str:
+        key = '.'.join(name.split('.')[:-3]) if name.count('.') >= 3 else name
+        return self.lut.get(key)
+
+
 if __name__ == '__main__':
-    EntityDependencies.domain_association()
-    # test EntityDependencies.multi_target_relationships()
-    # test EntityDependencies.report_orphans()
-    # test EntityDependencies.report_non_approved_schemas()
+    xx = DomainAssociation()
+    print('\n\n\n')
+    print('\n'.join(sorted(xx.all_items, key=str.casefold)))

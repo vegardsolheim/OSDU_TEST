@@ -50,16 +50,14 @@ class MigrationGuideInventory(object):
                 to_kind = guide.get(MigrationGuideInventory.TO_SCHEMA)
                 guide_md = guide.get(MigrationGuideInventory.MIGRATION_MD)
                 if fr_kind and to_kind and guide_md:
+                    milestone = MigrationGuideInventory.__milestone_from_md(guide_md)
                     rel_g_md = pathlib.Path(os.path.relpath(guide_md, os.path.dirname(reference_path))).as_posix()
                     if fr_kind == to_kind:
-                        line = f'* **Migration Guide** [`{fr_kind}`]({rel_g_md})'
-                        idx = 0
+                        line = f'* **Migration Guide (M{milestone})** [`{fr_kind}`]({rel_g_md})'
                     else:
-                        line = f'* **Migration Guide** [`{fr_kind}` &rarr; `{to_kind}`]({rel_g_md})'
-                        idx = 0 if kind == to_kind else 1
-                    parts[idx] = line
-            for key in sorted(parts.keys()):
-                lines.append(parts[key])
+                        line = f'* **Migration Guide (M{milestone})** [`{fr_kind}` &rarr; `{to_kind}`]({rel_g_md})'
+                    parts[milestone] = line
+            lines.extend(parts[key] for key in reversed(sorted(parts.keys())))
         return lines
 
     @staticmethod
@@ -117,6 +115,18 @@ class MigrationGuideInventory(object):
                 lst = self.kinds.get(to_kind, [])
                 lst.append(kinds_n_md)
                 self.kinds[to_kind] = lst
+
+    @staticmethod
+    def __milestone_from_md(path: str) -> int:
+        dir_name = os.path.dirname(path)
+        while dir_name:
+            base_name = os.path.basename(dir_name)
+            if base_name.startswith('M') and base_name[-1].isdigit():
+                return int(base_name[1:])
+            if dir_name == os.path.dirname(dir_name):
+                return -1
+            dir_name = os.path.dirname(dir_name)
+        return -1
 
 
 if __name__ == '__main__':

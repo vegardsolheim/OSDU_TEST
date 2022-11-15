@@ -1,0 +1,61 @@
+@startuml
+hide methods
+skinparam groupInheritance 2
+skinparam class {
+    ArrowColor Black
+    BorderColor Black
+    BackgroundColor<<master-data>> LightSalmon
+    BackgroundColor<<work-product-component>> Gold
+    BackgroundColor<<abstract>> LightSteelBlue
+    BackgroundColor<<dataset>> Ivory
+    BackgroundColor<<reference-data>> Turquoise
+    BackgroundColor<<Abstraction>> LightSkyBlue
+    BackgroundColor<<error>> Red
+    BackgroundColor<<Activity>> LightSkyBlue
+    BackgroundColor<<ReferenceType>> LightSkyBlue
+    BackgroundColor<<WorkProductComponent>> LightSkyBlue
+    BackgroundColor<<Project>> LightSkyBlue
+    BackgroundColor<<File>> LightSkyBlue
+    BackgroundColor<<FileCollection>> LightSkyBlue
+    BackgroundColor<<MasterData>> LightSkyBlue
+    BackgroundColor<<nested array>> WhiteSmoke
+    BackgroundColor<<nested>> WhiteSmoke
+    packageStyle rectangle
+}
+package "Agreement Referenced-by View" <<rectangle>>
+{
+class "<size:16>Agreement</size>" as Agreement <<master-data>>
+left to right direction
+class "Agreement" <<master-data>>
+package "abstract Entities" as Abstract <<frame>>
+{
+abstract "AbstractProject" <<Abstraction>> {
+ActivityPlan  →  ContractIDs[]
+BHARun  →  ContractIDs[]
+EvaluationPlan  →  ContractIDs[]
+RigUtilization  →  ContractIDs[]
+Seismic2DInterpretationSet  →  ContractIDs[]
+Seismic3DInterpretationSet  →  ContractIDs[]
+SeismicAcquisitionSurvey  →  ContractIDs[]
+SeismicProcessingProject  →  ContractIDs[]
+SurveyProgram  →  ContractIDs[]
+WellActivity  →  ContractIDs[]
+WellActivityProgram  →  ContractIDs[]
+WellBarrierElementTest  →  ContractIDs[]
+}
+}
+package "master-data Entities" as MasterData <<frame>>
+{
+class "Agreement" <<master-data>> {
+AgreementParentID
+}
+class "ConnectedSourceRegistryEntry" <<master-data>> {
+AgreementIDs[]
+}
+}
+"Abstract" -->  "Agreement" 
+"MasterData" -->  "Agreement" 
+abstract "AbstractMaster" <<Abstraction>>
+"Agreement" -right-|>  "AbstractMaster"
+}
+@enduml

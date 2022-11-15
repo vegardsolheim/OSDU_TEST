@@ -915,6 +915,7 @@ Detailed report of changes _after_ [2022-07-22](./_ChangeReports/ChangeReport-20
      1. [SeismicPhase](./reference-data/SeismicPhase.1.0.0.md), and
      2. [SeismicPolarity](./reference-data/SeismicPolarity.1.0.0.md), which are used by a revised
      3. [osdu:wks:work-product-component--SeismicTraceData:1.3.0](./work-product-component/SeismicTraceData.1.3.0.md) with new reference value relationships. [Migration details here](../Guides/MigrationGuides/M14/SeismicTraceData.1.2.0.md).
+     4. [osdu:wks:work-product-component--SeismicTraceData:1.0.0](./work-product-component/SeismicTraceData.1.0.0.md) was **_updated_** to meet the requirements of the indexer that changes to `x-osdu-indexing` are considered breaking changes. Unfortunately, the ProcessingParameter array was declared to be indexed as flattened structure, while in version 1.1.0 and higher the ProcessingParameter array is indexed just as object and not accessible via search queries. The 1.0.0 version is not changed in existing environments because of the `PUBLISHED` status. New environments will bootstrap the corrected version. 
    * Additional two reference values for [SeismicTraceSortOrder](./reference-data/SeismicTraceSortOrder.1.0.0.md) to support Crossline and Inline sort order for completeness.
 6. **WellCompletions**<br>
    _PerforationIntervals_ (M13) are now 'connected' to the surrounding reservoir via **_WellboreOpening_** and
@@ -952,7 +953,7 @@ Detailed report of changes _after_ [2022-07-22](./_ChangeReports/ChangeReport-20
       2. [`osdu:wks:reference-data--WellheadConnection:1.0.0`](./reference-data/WellheadConnection.1.0.0.md)
       3. [`osdu:wks:reference-data--WellTechnologyApplied:1.0.0`](./reference-data/WellTechnologyApplied.1.0.0.md)
 8. **Patch Changes in Well Domain** 
-   1. **WellboreMarkerSet** patch: [`osdu:wks:work-product-component--WellboreMarkerSet:1.2.1`](./work-product-component/WellboreMarkerSet.1.2.1.md) was patched with description string (`data.Markers[].Missing`), which was previously absent.
+   1. **WellboreMarkerSet** patch: [`osdu:wks:work-product-component--WellboreMarkerSet:1.2.1`](./work-product-component/WellboreMarkerSet.1.2.1.md) was patched with description string (`data.Markers[].Missing`), which was previously absent. In M14 v0.17.0 this schema contained breaking changes, which have been fixed in v0.17.1.
    2. **Wellbore** patch: the duplicate `data.WellboreTrajectoryTypeID` is deprecated in [`osdu:wks:master-data--Wellbore:1.1.1`](./master-data/Wellbore.1.1.1.md). Only the original `data.TrajectoryTypeID` (now with the PPDM description) should be used.
 
 
@@ -960,3 +961,124 @@ Detailed report of changes _after_ [2022-07-22](./_ChangeReports/ChangeReport-20
 # Snapshot 2022-09-23 (towards M15)
 
 Detailed report of changes _after_ [2022-09-23](./_ChangeReports/ChangeReport-2022-09-23.md).
+
+The E-R diagrams for all the entity reports have been revised and split into two separate views: 
+
+1. Given an entity or schema fragment, provide an **_Outgoing Relationships View_** focussing on the entities the entity
+   relates to. Reference-data relationships are grouped into a single block.
+2. Given an entity or schema fragment, provide a **_Referenced-by View_** focussing on the entities using/referencing
+   the entity/fragment in context. The using entities are organized by group-type with the property names holding the
+   references listed in the diagram.
+
+Changes to entity schemas:
+1. **Reference Value Changes/Updates**
+    1. [`osdu:wks:reference-data--BitType:1.0.1`](./reference-data/BitType.1.0.1.md)
+       schema patch to update the entity type description to
+       match PPDM's definition. PPDM reference values are also added, earlier OSDU values are deprecated with
+       instructions to replacements in the
+       respective [migration guide](../Guides/MigrationGuides/M15/BitType.1.0.1.md).
+       Migration is voluntary unless PPDM compliance is required.
+    2. [`osdu:wks:reference-data--SeismicEnergySourceType:1.0.1`](./reference-data/SeismicEnergySourceType.1.0.1.md)
+       schema patch to update the entity type description to match PPDM's definition and the governance mode is changed
+       to OPEN. New, refined PPDM reference values are also added, earlier OSDU values are deprecated
+       with instructions to replacements in the
+       respective [migration guide](../Guides/MigrationGuides/M15/SeismicEnergySourceType.1.0.0.md).
+       Migration is voluntary unless PPDM compliance is required.
+    3. [`osdu:wks:reference-data--VerticalMeasurmentPath:1.0.1`](./reference-data/VerticalMeasurementPath.1.0.1.md)
+       schema patch to update the entity type description to match PPDM's definition. PPDM standard reference values are
+       added, earlier OSDU values are deprecated with instructions to replacements in the
+       respective [migration guide](../Guides/MigrationGuides/M15/VerticalMeasurementPath.1.0.0.md).
+       Migration is voluntary unless PPDM compliance is required.
+    4. [`osdu:wks:reference-data--AdditiveType:1.0.1`](./reference-data/AdditiveType.1.0.1.md) has been patched to take
+       the PPDM definition of the reference list as description. The list is governed by PPDM and is changed to OPEN
+       governance. The previously used reference values were considered a mixture of types and roles. As a consequence,
+       a new PPDM governed reference list AdditiveRole has been prepared. The upgrade instructions are provided
+       in [this migration guide](../Guides/MigrationGuides/M15/AdditiveType.1.0.0.md).
+    5. New [`osdu:wks:reference-data--AddditiveRole:1.0.0`](./reference-data/AdditiveRole.1.0.0.md) was added containing
+       the role specific values. The list is OPEN governance by PPDM.
+    6. The reference value list content
+       of [`osdu:wks:reference-data--DrillingReasonType:1.0.0`](./reference-data/DrillingReasonType.1.0.0.md)
+       has been deprecated. The codes are transferred to the new
+       LaheeClass. [Upgrade information](../Guides/MigrationGuides/M15/DrillingReasonType.1.0.0.md).
+    7. New [`osdu:wks:reference-data--LaheeClass:1.0.0`](./reference-data/LaheeClass.1.0.0.md):
+       _A traditional, commonly accepted, scheme to categorize wells by the general degree of risk assumed by the
+       operator at the time of drilling._ This list replaces DrillingReasonType.
+    8. [`osdu:wks:reference-data--TubularAssemblyStatusType:1.0.0`](./reference-data/TubularAssemblyStatusType.1.0.0.md)
+       contained by accident a copy of the `TubularAssemblyType` values. The TubularAssemblyStatusType values have been
+       reduced to the three values `Planned`, `Installed` and `Pulled`.
+2. **External data Sources**
+    1. [`osdu:wks:master-data--ConnectedSourceDataJob:1.2.0`](./master-data/ConnectedSourceDataJob.1.2.0.md) got
+       augmented by additional properties compared to the previous version 1.1.0. Detailed migration notes explaining
+       the changes are provided [here](../Guides/MigrationGuides/M15/ConnectedSourceDataJob.1.1.0.md).
+3. **Well Delivery**
+    1. [`osdu:wks:master-data--PlannedCementJob:1.1.0`](./master-data/PlannedCementJob.1.1.0.md) has been created with
+       an additional `AdditiveRoleID` referring to the new
+       [`osdu:wks:reference-data--AddditiveRole:1.0.0`](./reference-data/AdditiveRole.1.0.0.md).
+    2. **DrillingReasons, LaheeClass** usage<br>
+       Effectively, the DrillingReasonType hs been deprecated and superseded by a new type, LaheeClass. LaheeClass has
+       the same codes as DrillingReasonType and a few new codes. As a consequence, Wellbore:1.2.0 is created, including
+       the schema fragment with the new LaheeClassID reference.
+        1. [`osdu:wks:AbstractWellboreDrillingReason:1.1.0`](./abstract/AbstractWellboreDrillingReason.1.1.0.md)
+           got `DrillingReasonTypeID` deprecated and superseded by the new `LaheeClassID`. `Remarks` were also added.
+        2. [`osdu:wks:master-data--Wellbore:1.2.0`](./master-data/Wellbore.1.2.0.md) was created to
+           include `AbstractWellboreDrillingReason:1.1.0`; this makes the LaheeClassID property available. In the same
+           revision, `AbstractFacility:1.1.0` is included making the Remark string in `AbstractFacilityEvent:1.1.0`,
+           `AbstractFacilityOperator:1.1.0` and `AbstractFacilityState:1.1.0` available.
+    3. **OperationsReport** with value type corrections<br>
+       Updated minor version [`osdu-wks-master-data--OperationsReport:1.2.0`](./master-data/OperationsReport.1.2.0.md) 
+       (non-breaking) enabling the migration of three string properties to number properties. The number properties have 
+       new property names. Migration instructions and a detailed overview of the changes are given in the 
+       [M15 migration guides](../Guides/MigrationGuides/M15/OperationsReport.1.1.0.md). 
+    4. **HoleSection**, augmented<br>
+       A VerticalMeasurement was added to [`osdu-wks-master-data--HoleSection:1.1.0`](./master-data/HoleSection.1.1.0.md)
+       to provide a firm zero-depth point.
+4. **Seismic Domain**
+   1. A new [`osdu:wks:reference-data--SEGY-HeaderMappingTemplate:1.0.0`](./reference-data/SEGY-HeaderMappingTemplate.1.0.0.md)
+      is added to enable definitions of frequently used header parameter settings for SEG-Y file parsing. The
+      template reuses the [AbstractVectorHeaderMapping](./abstract/AbstractVectorHeaderMapping.1.0.0.md), which is
+      included in [dataset--FileCollection.SEGY](./dataset/FileCollection.SEGY.1.0.0.md). The 
+      [worked example](../Examples/WorkedExamples/SeismicLoadingManifests/README.md) has been
+      extended to cover the usage of this reference value type.
+   2. The recommended usage for BinGrid has been clarified. [AbstractBinGrid:1.1.0](./abstract/AbstractBinGrid.1.1.0.md)
+      captures these new usage. The improved bin grid definition is included by new schema versions of:
+      1. [`osdu:wks:work-product-component--GeoReferencedImage:1.1.0`](./work-product-component/GeoReferencedImage.1.1.0.md)
+      2. [`osdu:wks:work-product-component--SeismicBinGrid:1.1.0`](./work-product-component/SeismicBinGrid.1.1.0.md)
+5. **Facilities**<br>
+   AbstractFacility includes a number of Facility-specific schema fragments, which carry status, event and operator
+   history records. These fragments did not contain a free text `Remark` string capturing additional context. In M15 
+   `Remark` strings are added. This causes a number if incremental versions for the consuming entity types:
+   1. [`osdu:wks:AbstractFacilityEvent:1.1.0`](./abstract/AbstractFacilityEvent.1.1.0.md) with added `Remark` string.
+   2. [`osdu:wks:AbstractFacilityOperator:1.1.0`](./abstract/AbstractFacilityOperator.1.1.0.md) with added `Remark` string.  
+   3. [`osdu:wks:AbstractFacilityState:1.1.0`](./abstract/AbstractFacilityState.1.1.0.md) with added `Remark` string.
+   4. [`osdu:wks:AbstractFacility:1.1.0`](./abstract/AbstractFacility.1.1.0.md) including the 1.1.0 fragments from 1. to 3.
+   5. [`osdu:wks:master-data--Rig:1.1.0`](./master-data/Rig.1.1.0.md) including AbstractFacility:1.1.0.
+   6. [`osdu:wks:master-data--StorageFacility:1.1.0`](./master-data/StorageFacility.1.1.0.md) including AbstractFacility:1.1.0.  
+   7. [`osdu:wks:master-data--Well:1.2.0`](./master-data/Well.1.2.0.md) including AbstractFacility:1.1.0.
+6. **Schema and Reference Value Upgrades**<br>
+   In preparation for the schema and reference-value upgrade 'tool' or 'service', Data Definitions paved the way by
+   adding reference value types, which can hold the upgrade instructions for records (structural changes) and reference
+   value upgrades (reference-value relationship changes). Default resources are generated by OSDU Data Definitions but
+   can be augmented by operators 'injecting contextual knowledge'. Thus, the reference value lists are declared under
+   LOCAL governance.<br>
+   Worked examples are presented in [Examples/WorkedExamples/Upgrades](../Examples/WorkedExamples/Upgrades/README.md).
+   <br>The following types are introduced:
+   1. Schema Upgrade Support:
+      1. [`osdu:wks:reference-data--SchemaUpgradeSpecification:1.0.0`](./reference-data/SchemaUpgradeSpecification.1.0.0.md)
+         the reference value list holding the JOLT operations list. Default resources are generated during schema
+         generation and located in this [sub-folder tree SchemaUpgradeResources](../SchemaUpgradeResources). By
+         convention, the reference-data record gets the target schema kind associated as record id.
+      2. [`osdu:wks:reference-data--SchemaUpgradeChain:1.0.0`](./reference-data/SchemaUpgradeChain.1.0.0.md) allows to
+         figure out which kinds can be upgraded to a target kind since there can be chains.
+   2. Reference Value Upgrade Support:
+      1. [`osdu:wks:reference-data--ReferenceValueUpgradeLookUp:1.0.0`](./reference-data/ReferenceValueUpgradeLookUp.1.0.0.md)
+         provides reference-data type usage information and look-up tables for deprecated values to be superseded by.
+         The main schema component of this reference-data type is :
+      2. [`osdu:wks:AbstractReferenceValueUpgrade:1.0.0`](./abstract/AbstractReferenceValueUpgrade.1.0.0.md) documenting
+         the reference-value upgrade usages and value look-up tables (deprecated to superseded by).
+      3. [`osdu:wks:reference-data--DiscoverabilityBySearch:1.0.0`](./reference-data/DiscoverabilityBySearch.1.0.0.md)
+         is a new, FIXED reference list enumerating the discoverability of a given property in the UsingKinds of
+         reference-data--ReferenceValueUpgradeLookUp.
+
+# Snapshot 2022-11-09 (towards M16)
+
+Detailed report of changes _after_ [2022-11-09](./_ChangeReports/ChangeReport-2022-11-09.md).

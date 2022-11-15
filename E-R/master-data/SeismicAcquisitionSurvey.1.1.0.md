@@ -9,8 +9,8 @@ A seismic acquisition project is a type of business project that deploys resourc
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * **Superseded by** &rarr; [`osdu:wks:master-data--SeismicAcquisitionSurvey:1.2.0`](SeismicAcquisitionSurvey.1.2.0.md)
-* **Migration Guide** [`osdu:wks:master-data--SeismicAcquisitionSurvey:1.0.0` &rarr; `osdu:wks:master-data--SeismicAcquisitionSurvey:1.1.0`](../../Guides/MigrationGuides/M10/SeismicAcquisitionSurvey.1.0.0.md)
-* **Migration Guide** [`osdu:wks:master-data--SeismicAcquisitionSurvey:1.1.0` &rarr; `osdu:wks:master-data--SeismicAcquisitionSurvey:1.2.0`](../../Guides/MigrationGuides/M12/SeismicAcquisitionSurvey.1.1.0.md)
+* **Migration Guide (M12)** [`osdu:wks:master-data--SeismicAcquisitionSurvey:1.1.0` &rarr; `osdu:wks:master-data--SeismicAcquisitionSurvey:1.2.0`](../../Guides/MigrationGuides/M12/SeismicAcquisitionSurvey.1.1.0.md)
+* **Migration Guide (M10)** [`osdu:wks:master-data--SeismicAcquisitionSurvey:1.0.0` &rarr; `osdu:wks:master-data--SeismicAcquisitionSurvey:1.1.0`](../../Guides/MigrationGuides/M10/SeismicAcquisitionSurvey.1.0.0.md)
 * Link to &rarr; [Proposal workbook SeismicAcquisitionSurvey.1.1.0.xlsx](../../Proposals/master-data/SeismicAcquisitionSurvey.1.1.0.xlsx) — (the link is only navigable in the Member GitLab)
 * Link to &rarr; [Authoring Schema SeismicAcquisitionSurvey.1.1.0.json](../../Authoring/master-data/SeismicAcquisitionSurvey.1.1.0.json)
 * Link to &rarr; [Generated Schema SeismicAcquisitionSurvey.1.1.0.json](../../Generated/master-data/SeismicAcquisitionSurvey.1.1.0.json)
@@ -20,6 +20,36 @@ A seismic acquisition project is a type of business project that deploys resourc
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams SeismicAcquisitionSurvey
+
+
+## Outgoing Relationships for SeismicAcquisitionSurvey
+
+![SeismicAcquisitionSurvey](../_diagrams/master-data/SeismicAcquisitionSurvey.1.1.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## SeismicAcquisitionSurvey Referenced by other Entities
+
+![SeismicAcquisitionSurvey](../_diagrams/master-data/SeismicAcquisitionSurvey.1.1.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# SeismicAcquisitionSurvey Properties
+
 ## 1. Table of SeismicAcquisitionSurvey System Properties (Version 1.1.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -188,7 +218,7 @@ A seismic acquisition project is a type of business project that deploys resourc
 |data.AreaCalculated| |number|optional|Area Calculated|The calculated are covered by the survey. This value is calculated during the loading of the survey.|(No pattern)|(No format)|UOM:area|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AreaNominal| |number|optional|Area Nominal|The nominal area covered by the survey. This value is usually entered by the end user.|(No pattern)|(No format)|UOM:area|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |~~data.ShotpointIncrementDistance~~| |~~number~~|~~optional~~|~~Shotpoint Increment Distance~~|~~DEPRECATED: Use SourceConfigurations[].ShotpointSpacing.  Horizontal distance between shotpoint locations.~~|~~(No pattern)~~|~~(No format)~~|~~UOM:length~~|~~(No indexing hint)~~|~~(Not derived)~~|~~(No natural key)~~|~~(No example)~~|
-|~~data.EnergySourceTypeID &rarr; [SeismicEnergySourceType](../reference-data/SeismicEnergySourceType.1.0.0.md)~~| |~~string~~|~~optional~~|~~Energy Source Type Id~~|~~DEPRECATED: Use SourceConfigurations[].EnergySourceTypeID.Seismic Source type. E.g.: Airgun, Vibroseis, Dynamite, Watergun.~~|~~<code>^[\w\-\.]+:reference-data\-\-SeismicEnergySourceType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [SeismicEnergySourceType](../reference-data/SeismicEnergySourceType.1.0.0.md)~~|~~(No format)~~|~~(No frame of reference)~~|~~(No indexing hint)~~|~~(Not derived)~~|~~(No natural key)~~|~~(No example)~~|
+|~~data.EnergySourceTypeID &rarr; [SeismicEnergySourceType](../reference-data/SeismicEnergySourceType.1.0.1.md)~~| |~~string~~|~~optional~~|~~Energy Source Type Id~~|~~DEPRECATED: Use SourceConfigurations[].EnergySourceTypeID.Seismic Source type. E.g.: Airgun, Vibroseis, Dynamite, Watergun.~~|~~<code>^[\w\-\.]+:reference-data\-\-SeismicEnergySourceType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [SeismicEnergySourceType](../reference-data/SeismicEnergySourceType.1.0.1.md)~~|~~(No format)~~|~~(No frame of reference)~~|~~(No indexing hint)~~|~~(Not derived)~~|~~(No natural key)~~|~~(No example)~~|
 |~~data.SourceArrayCount~~| |~~integer~~|~~optional~~|~~Source Array Count~~|~~DEPRECATED: Use SourceConfigurations[].SourceArrayCount. Number of energy sources.~~|~~(No pattern)~~|~~(No format)~~|~~(No frame of reference)~~|~~(No indexing hint)~~|~~(Not derived)~~|~~(No natural key)~~|~~(No example)~~|
 |~~data.SourceArraySeparationDistance~~| |~~number~~|~~optional~~|~~Source Array Separation Distance~~|~~DEPRECATED: Use SourceConfigurations[].SourceArraySpacing. Distance between energy Sources.~~|~~(No pattern)~~|~~(No format)~~|~~UOM:length~~|~~(No indexing hint)~~|~~(Not derived)~~|~~(No natural key)~~|~~(No example)~~|
 |data.SampleInterval| |number|optional|Sample Interval|Vertical sampling interval of data at time of acquisition.|(No pattern)|(No format)|UOM:time|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -204,7 +234,7 @@ A seismic acquisition project is a type of business project that deploys resourc
 |_data.SourceConfigurations[]_| |_object_|_optional_|_SeismicSourceConfiguration_|_The seismic source configurations used for this acquisition project. Fragment Description: Parameters characterizing the seismic source configuration._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_nested_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.SourceConfigurations[].VesselName| |string|optional|Vessel Name|Name of the source vessel (may be the same as the receiver).|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.SourceConfigurations[].ShotpointSpacing| |number|optional|Shotpoint Spacing|Horizontal distance between shotpoint locations.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.SourceConfigurations[].EnergySourceTypeID &rarr; [SeismicEnergySourceType](../reference-data/SeismicEnergySourceType.1.0.0.md)| |string|optional|Energy Source Type ID|Seismic Source type. E.g.: Airgun, Vibroseis, Dynamite,Watergun.|<code>^[\w\-\.]+:reference-data\-\-SeismicEnergySourceType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [SeismicEnergySourceType](../reference-data/SeismicEnergySourceType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.SourceConfigurations[].EnergySourceTypeID &rarr; [SeismicEnergySourceType](../reference-data/SeismicEnergySourceType.1.0.1.md)| |string|optional|Energy Source Type ID|Seismic Source type. E.g.: Airgun, Vibroseis, Dynamite,Watergun.|<code>^[\w\-\.]+:reference-data\-\-SeismicEnergySourceType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [SeismicEnergySourceType](../reference-data/SeismicEnergySourceType.1.0.1.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.SourceConfigurations[].SourceArrayCount| |integer|optional|Source Array Count|Number of energy sources.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.SourceConfigurations[].SourceArraySpacing| |number|optional|Source Array Spacing|Distance between energy sources.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.SourceConfigurations[].SourceArrayDepth| |number|optional|Source Array Depth|Depth of the energy source.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -258,17 +288,9 @@ A seismic acquisition project is a type of business project that deploys resourc
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
-# E-R Diagram SeismicAcquisitionSurvey
- 
-![SeismicAcquisitionSurvey.1.1.0](../_diagrams/master-data/SeismicAcquisitionSurvey.1.1.0.png)
- 
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
- 
+
 # About the Report
- 
+
 The report presents the un-wrapped schema, i.e. any schema fragment inclusions are chased and included. The nested structure of the schema is represented by a "." notation. Example:
 ```
 {
@@ -279,13 +301,13 @@ The report presents the un-wrapped schema, i.e. any schema fragment inclusions a
 ```
 This results into the "Cumulative Name" `PropertyBlock.NestedProperty`.
 The documentation of the `PropertyBlock` object will appear in _italic_.
- 
+
 DEPRECATED properties or sub-structures are marked with ~~strike through text~~.
- 
+
 Arrays are indicated in "Cumulative Name" by `[]`.
- 
+
 In some places the schema uses the `oneOf` JSON schema keyword. The array members represent schema options or alternatives. Only one option is realized in a specific record. For the documentation the alternatives are listed in the "Parent Type" column with the `oneOf[n]` label; "n" represents the running number of the option in the `oneOf` array.
- 
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

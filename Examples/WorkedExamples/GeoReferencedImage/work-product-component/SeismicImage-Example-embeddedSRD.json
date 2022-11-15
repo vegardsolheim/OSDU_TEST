@@ -174,7 +174,7 @@
       "Height": 0.0,
       "VerticalCoordinateReferenceSystemID": "partition-id:reference-data--CoordinateReferenceSystem:Vertical::EPSG::5714:",
       "VerticalMeasurementTypeID": "namespace:reference-data--VerticalMeasurementType:SeismicReferenceDatum:",
-      "VerticalMeasurementPathID": "namespace:reference-data--VerticalMeasurementPath:ELEV:",
+      "VerticalMeasurementPathID": "namespace:reference-data--VerticalMeasurementPath:TrueVerticalHeight:",
       "VerticalUncertainty": 0.3,
       "SeismicReplacementVelocity": 1480.0
     },

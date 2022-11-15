@@ -8,16 +8,47 @@ A standard report of all drilling, completion or well work events conducted on a
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--OperationsReport:1.1.0`
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
-* **Migration Guide** [`osdu:wks:master-data--OperationsReport:1.0.0` &rarr; `osdu:wks:master-data--OperationsReport:1.1.0`](../../Guides/MigrationGuides/M14/OperationsReport.1.0.0.md)
+* **Superseded by** &rarr; [`osdu:wks:master-data--OperationsReport:1.2.0`](OperationsReport.1.2.0.md)
+* **Migration Guide (M15)** [`osdu:wks:master-data--OperationsReport:1.1.0` &rarr; `osdu:wks:master-data--OperationsReport:1.2.0`](../../Guides/MigrationGuides/M15/OperationsReport.1.1.0.md)
+* **Migration Guide (M14)** [`osdu:wks:master-data--OperationsReport:1.0.0` &rarr; `osdu:wks:master-data--OperationsReport:1.1.0`](../../Guides/MigrationGuides/M14/OperationsReport.1.0.0.md)
 * Link to &rarr; [Proposal workbook OperationsReport.1.1.0.xlsx](../../Proposals/master-data/OperationsReport.1.1.0.xlsx) — (the link is only navigable in the Member GitLab)
 * Link to &rarr; [Authoring Schema OperationsReport.1.1.0.json](../../Authoring/master-data/OperationsReport.1.1.0.json)
 * Link to &rarr; [Generated Schema OperationsReport.1.1.0.json](../../Generated/master-data/OperationsReport.1.1.0.json)
 * Link to &rarr; [Community Schema Registration Resource OperationsReport.1.1.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//master-data/OperationsReport.1.1.0.json)
 * Link to &rarr; [Example Record OperationsReport.1.1.0.json](../../Examples/master-data/OperationsReport.1.1.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
-* Link to worked examples in context &rarr; [Topic: Well Execution](../../Examples/WorkedExamples/WellExecution/README.md)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams OperationsReport
+
+
+## Outgoing Relationships for OperationsReport
+
+![OperationsReport](../_diagrams/master-data/OperationsReport.1.1.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## OperationsReport Referenced by other Entities
+
+![OperationsReport](../_diagrams/master-data/OperationsReport.1.1.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# OperationsReport Properties
+
 ## 1. Table of OperationsReport System Properties (Version 1.1.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -216,8 +247,8 @@ A standard report of all drilling, completion or well work events conducted on a
 |data.OperationsActivity[].AttachmentIDs[] &rarr; [Document](../work-product-component/Document.1.0.0.md)| |string|optional|Attachment IDs|Attachments associated with the activity|<code>^[\w\-\.]+:work-product-component\-\-Document:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Document](../work-product-component/Document.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.OperationsActivity[].SectionDiameter| |number|optional|Section Diameter|The Diameter of the section in which the activity took place|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.OperationsActivity[].ObjectReference| |string|optional|Object Reference|link to an external object or document. For example Regulatory submission, Tour sheet.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.OperationsActivity[].WellboreID &rarr; [Wellbore](Wellbore.1.1.1.md)| |string|optional|Wellbore ID|A Reference to the wellbore in which the activities take place.|<code>^[\w\-\.]+:master-data\-\-Wellbore:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Wellbore](Wellbore.1.1.1.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.WellboreID &rarr; [Wellbore](Wellbore.1.1.1.md)| |string|required|Wellbore ID|A link to the wellbore in which these activities took place|<code>^[\w\-\.]+:master-data\-\-Wellbore:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Wellbore](Wellbore.1.1.1.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.OperationsActivity[].WellboreID &rarr; [Wellbore](Wellbore.1.2.0.md)| |string|optional|Wellbore ID|A Reference to the wellbore in which the activities take place.|<code>^[\w\-\.]+:master-data\-\-Wellbore:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Wellbore](Wellbore.1.2.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.WellboreID &rarr; [Wellbore](Wellbore.1.2.0.md)| |string|required|Wellbore ID|A link to the wellbore in which these activities took place|<code>^[\w\-\.]+:master-data\-\-Wellbore:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Wellbore](Wellbore.1.2.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |_data.WellAlias_| |_object_|_optional_|_Well Alias_|_Local name defined for the Well_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.WellAlias.Identifier| |string|required|Identifier|Identifier property|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.WellAlias.Description| |string|optional|Description|Description Property|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -528,17 +559,9 @@ A standard report of all drilling, completion or well work events conducted on a
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
-# E-R Diagram OperationsReport
- 
-![OperationsReport.1.1.0](../_diagrams/master-data/OperationsReport.1.1.0.png)
- 
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
- 
+
 # About the Report
- 
+
 The report presents the un-wrapped schema, i.e. any schema fragment inclusions are chased and included. The nested structure of the schema is represented by a "." notation. Example:
 ```
 {
@@ -549,13 +572,13 @@ The report presents the un-wrapped schema, i.e. any schema fragment inclusions a
 ```
 This results into the "Cumulative Name" `PropertyBlock.NestedProperty`.
 The documentation of the `PropertyBlock` object will appear in _italic_.
- 
+
 DEPRECATED properties or sub-structures are marked with ~~strike through text~~.
- 
+
 Arrays are indicated in "Cumulative Name" by `[]`.
- 
+
 In some places the schema uses the `oneOf` JSON schema keyword. The array members represent schema options or alternatives. Only one option is realized in a specific record. For the documentation the alternatives are listed in the "Parent Type" column with the `oneOf[n]` label; "n" represents the running number of the option in the `oneOf` array.
- 
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

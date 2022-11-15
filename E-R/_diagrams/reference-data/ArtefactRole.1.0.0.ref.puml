@@ -1,0 +1,110 @@
+@startuml
+hide methods
+skinparam groupInheritance 2
+skinparam class {
+    ArrowColor Black
+    BorderColor Black
+    BackgroundColor<<master-data>> LightSalmon
+    BackgroundColor<<work-product-component>> Gold
+    BackgroundColor<<abstract>> LightSteelBlue
+    BackgroundColor<<dataset>> Ivory
+    BackgroundColor<<reference-data>> Turquoise
+    BackgroundColor<<Abstraction>> LightSkyBlue
+    BackgroundColor<<error>> Red
+    BackgroundColor<<Activity>> LightSkyBlue
+    BackgroundColor<<ReferenceType>> LightSkyBlue
+    BackgroundColor<<WorkProductComponent>> LightSkyBlue
+    BackgroundColor<<Project>> LightSkyBlue
+    BackgroundColor<<File>> LightSkyBlue
+    BackgroundColor<<FileCollection>> LightSkyBlue
+    BackgroundColor<<MasterData>> LightSkyBlue
+    BackgroundColor<<nested array>> WhiteSmoke
+    BackgroundColor<<nested>> WhiteSmoke
+    packageStyle rectangle
+}
+package "ArtefactRole Referenced-by View" <<rectangle>>
+{
+class "<size:16>ArtefactRole</size>" as ArtefactRole <<reference-data>>
+left to right direction
+class "ArtefactRole" <<reference-data>>
+package "abstract Entities" as Abstract <<frame>>
+{
+abstract "AbstractWPCGroupType" <<Abstraction>> {
+Activity  →  Artefacts[].RoleID
+AquiferInterpretation  →  Artefacts[].RoleID
+ColumnBasedTable  →  Artefacts[].RoleID
+DataQuality  →  Artefacts[].RoleID
+Document  →  Artefacts[].RoleID
+EarthModelInterpretation  →  Artefacts[].RoleID
+FaultInterpretation  →  Artefacts[].RoleID
+FaultSystem  →  Artefacts[].RoleID
+GenericImage  →  Artefacts[].RoleID
+GenericProperty  →  Artefacts[].RoleID
+GenericRepresentation  →  Artefacts[].RoleID
+GeoReferencedImage  →  Artefacts[].RoleID
+GeobodyBoundaryInterpretation  →  Artefacts[].RoleID
+GeobodyInterpretation  →  Artefacts[].RoleID
+GeologicUnitOccurrenceInterpretation  →  Artefacts[].RoleID
+GpGridRepresentation  →  Artefacts[].RoleID
+GridConnectionSetRepresentation  →  Artefacts[].RoleID
+HorizonInterpretation  →  Artefacts[].RoleID
+IjkGridNumericalAquiferRepresentation  →  Artefacts[].RoleID
+IjkGridRepresentation  →  Artefacts[].RoleID
+LocalBoundaryFeature  →  Artefacts[].RoleID
+LocalModelCompoundCrs  →  Artefacts[].RoleID
+LocalModelFeature  →  Artefacts[].RoleID
+LocalRockVolumeFeature  →  Artefacts[].RoleID
+NotionalSeismicLine  →  Artefacts[].RoleID
+PPFGDataset  →  Artefacts[].RoleID
+PersistedCollection  →  Artefacts[].RoleID
+PlannedLithology  →  Artefacts[].RoleID
+ProcessedInSAR  →  Artefacts[].RoleID
+ReservoirCompartmentInterpretation  →  Artefacts[].RoleID
+RockFluidOrganizationInterpretation  →  Artefacts[].RoleID
+RockFluidUnitInterpretation  →  Artefacts[].RoleID
+RockSampleAnalysis  →  Artefacts[].RoleID
+SealedSurfaceFramework  →  Artefacts[].RoleID
+SeismicBinGrid  →  Artefacts[].RoleID
+SeismicFault  →  Artefacts[].RoleID
+SeismicHorizon  →  Artefacts[].RoleID
+SeismicLineGeometry  →  Artefacts[].RoleID
+SeismicTraceData  →  Artefacts[].RoleID
+StratigraphicColumn  →  Artefacts[].RoleID
+StratigraphicColumnRankInterpretation  →  Artefacts[].RoleID
+StratigraphicUnitInterpretation  →  Artefacts[].RoleID
+StructuralOrganizationInterpretation  →  Artefacts[].RoleID
+SubRepresentation  →  Artefacts[].RoleID
+TimeSeries  →  Artefacts[].RoleID
+TubularAssembly  →  Artefacts[].RoleID
+TubularComponent  →  Artefacts[].RoleID
+TubularUmbilical  →  Artefacts[].RoleID
+UnsealedSurfaceFramework  →  Artefacts[].RoleID
+UnstructuredColumnLayerGridRepresentation  →  Artefacts[].RoleID
+UnstructuredGridRepresentation  →  Artefacts[].RoleID
+VelocityModeling  →  Artefacts[].RoleID
+VoidageGroupInterpretation  →  Artefacts[].RoleID
+WellLog  →  Artefacts[].RoleID
+WellboreIntervalSet  →  Artefacts[].RoleID
+WellboreMarkerSet  →  Artefacts[].RoleID
+WellboreTrajectory  →  Artefacts[].RoleID
+}
+}
+package "Manifest Entities" as Manifest <<frame>>
+{
+class "Manifest" <<Manifest>> {
+WorkProductComponents[].Artefacts[].RoleID
+}
+}
+package "work-product-component Entities" as WorkProductComponent <<frame>>
+{
+class "GenericWorkProductComponent" <<work-product-component>> {
+Artefacts[].RoleID
+}
+}
+"Abstract" -->  "ArtefactRole" 
+"Manifest" -->  "ArtefactRole" 
+"WorkProductComponent" -->  "ArtefactRole" 
+abstract "AbstractReferenceType" <<Abstraction>>
+"ArtefactRole" -right-|>  "AbstractReferenceType"
+}
+@enduml

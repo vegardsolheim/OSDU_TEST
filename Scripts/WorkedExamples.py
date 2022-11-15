@@ -106,7 +106,7 @@ class WorkedExamples(object):
     @staticmethod
     def get_worked_examples(in_kind: str, ref_path: str) -> list:
         kind = in_kind
-        if in_kind == Constants.SYSTEM_PROPERTIES_KIND:
+        if kind == Constants.SYSTEM_PROPERTIES_KIND:
             kind = 'osdu:wks:AbstractSystemProperties:1.0.0'
         result = []
         if WorkedExamples.INVENTORY is None:
@@ -116,7 +116,7 @@ class WorkedExamples(object):
             for r in readmes:
                 title = WorkedExamples.__get_readme_title(r)
                 to_wex = pathlib.Path(os.path.relpath(r, os.path.dirname(ref_path))).as_posix().replace(' ', '%20')
-                lnk = '* Link to worked examples in context &rarr; [Topic: {}]({})'.format(title, to_wex)
+                lnk = f'* Link to worked examples in context &rarr; [Topic: {title}]({to_wex})'
                 result.append(lnk)
         return result
 
@@ -153,10 +153,9 @@ class WorkedExamples(object):
         versions = entity.split('.')
         entity = '.'.join(versions[:-3])
         sem_ver = '.'.join(versions[-3:])
-        k_part = [Constants.DEFAULT_KIND_AUTHORITY, Constants.WKS]
         if group not in Constants.NO_SYSTEM_PROPERTIES_GROUP_TYPES:
-            entity = '{}{}{}'.format(group, Constants.SEPARATOR_UNESCAPED, entity)
-        k_part.extend([entity, sem_ver])
+            entity = f'{group}{Constants.SEPARATOR_UNESCAPED}{entity}'
+        k_part = [Constants.DEFAULT_KIND_AUTHORITY, Constants.WKS, *[entity, sem_ver]]
         return ':'.join(k_part)
 
     def __sort_readme_references(self):

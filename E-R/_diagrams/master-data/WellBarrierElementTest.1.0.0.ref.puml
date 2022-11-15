@@ -1,0 +1,42 @@
+@startuml
+hide methods
+skinparam groupInheritance 2
+skinparam class {
+    ArrowColor Black
+    BorderColor Black
+    BackgroundColor<<master-data>> LightSalmon
+    BackgroundColor<<work-product-component>> Gold
+    BackgroundColor<<abstract>> LightSteelBlue
+    BackgroundColor<<dataset>> Ivory
+    BackgroundColor<<reference-data>> Turquoise
+    BackgroundColor<<Abstraction>> LightSkyBlue
+    BackgroundColor<<error>> Red
+    BackgroundColor<<Activity>> LightSkyBlue
+    BackgroundColor<<ReferenceType>> LightSkyBlue
+    BackgroundColor<<WorkProductComponent>> LightSkyBlue
+    BackgroundColor<<Project>> LightSkyBlue
+    BackgroundColor<<File>> LightSkyBlue
+    BackgroundColor<<FileCollection>> LightSkyBlue
+    BackgroundColor<<MasterData>> LightSkyBlue
+    BackgroundColor<<nested array>> WhiteSmoke
+    BackgroundColor<<nested>> WhiteSmoke
+    packageStyle rectangle
+}
+package "WellBarrierElementTest Referenced-by View" <<rectangle>>
+{
+class "<size:16>WellBarrierElementTest</size>" as WellBarrierElementTest <<master-data>>
+left to right direction
+class "WellBarrierElementTest" <<master-data>>
+package "master-data Entities" as MasterData <<frame>>
+{
+class "WellActivityProgram" <<master-data>> {
+Phases[].WellBarrierElementTestID
+}
+}
+"MasterData" -->  "WellBarrierElementTest" 
+abstract "AbstractMaster" <<Abstraction>>
+"WellBarrierElementTest" -right-|>  "AbstractMaster"
+abstract "AbstractProject" <<Abstraction>>
+"WellBarrierElementTest" -right-|>  "AbstractProject"
+}
+@enduml

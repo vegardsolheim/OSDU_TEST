@@ -126,7 +126,7 @@ In a Proposal Excel workbook, select `master-data/Facility` in the Group Type pu
         "VerticalMeasurementID": "Rotary Table",
         "VerticalMeasurement": 42.51,
         "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:RotaryTable:",
-        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:ELEV:",
+        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:TrueVerticalHeight:",
         "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
         "VerticalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5714:"
       }
@@ -587,7 +587,7 @@ In a Proposal Excel workbook, select `master-data` in the Group Type pull down m
         "VerticalMeasurementID": "Rotary Table",
         "VerticalMeasurement": 42.51,
         "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:RotaryTable:",
-        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:ELEV:",
+        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:TrueVerticalHeight:",
         "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
         "VerticalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5714:"
       }
@@ -623,7 +623,7 @@ In a Proposal Excel workbook, select `work-product-component` in the Group Type 
     "VerticalMeasurement": {
       "VerticalMeasurement": 80.0,
       "VerticalMeasurementTypeID": "partition_id:reference-data--VerticalMeasurementType:GroundLevel:",
-      "VerticalMeasurementPathID": "partition_id:reference-data--VerticalMeasurementPath:ELEV:",
+      "VerticalMeasurementPathID": "partition_id:reference-data--VerticalMeasurementPath:TrueVerticalHeight:",
       "VerticalMeasurementUnitOfMeasureID": "partition_id:reference-data--UnitOfMeasure:ft:",
       "VerticalReferenceID": "GL-Original",
       "VerticalReferenceEntityID": "partition-id:master-data--Wellbore:AB1234-1:"
@@ -1103,12 +1103,104 @@ the update example with Wellbore.1.1.0, updated versions are marked in the **Act
 
 ---
 
-## Appendix C.10 Deprecation
+## Appendix C.10 Dictionaries
+
+JSON dictionaries with complex objects as values are generally not supported by the indexer, thus invisible to search
+queries. Dictionaries are handled as a workaround by defining a separate `type` in the Type option list:
+
+* `object/patternProperties` to be used for dictionaries where the key has to match a pattern.
+* `object/additionalProperties` to be used for unconstrained keys.
+
+In both cases it is expected that the object is defined as [nested object](#appendix-c92-composition-by-nesting).
+
+In order to achieve strict validation, it is necessary to add restrictions by defining `"additionalProperties": false`
+(the default is true). This setting can be added via the Example column in the representation as JSON, see the next 
+chapter [Appendix C.11 Special Cases, Tricks](#appendix-c11-special-cases-tricks).
+
+---
+
+## Appendix C.11 Special Cases, Tricks
+
+In some exceptional cases it is necessary to convey extra payload to be included in the generated JSON schemas. This is
+achieved by encoding the additional specifications as JSON structure in the **Example** column associated to the
+property or object.
+
+### Appendix C.11.1 `pattern`
+
+An example for a pattern combined with an example is given in the 
+[AbstractFileSourceInfo](../../Generated/abstract/AbstractFileSourceInfo.1.0.0.json#L78-84):
+
+```json
+{
+  "Checksum": {
+    "type": "string",
+    "title": "Checksum",
+    "description": "Checksum of file bytes - a hexadecimal number with even number of bytes.",
+    "example": "d41d8cd98f00b204e9800998ecf8427e",
+    "pattern": "^([0-9a-fA-F]{2})+$"
+  }
+}
+```
+
+The `keywords` type, `title` and `description` find their dedicated columns in the proposal workbook,  `pattern`
+and `example`, however need to be turned into a JSON structure and added into the Example cell.
+
+| Property Name | Example                                                                             |
+|---------------|-------------------------------------------------------------------------------------|
+| `Checksum`    | `{"pattern": "^([0-9a-fA-F]{2})+$", "example": "d41d8cd98f00b204e9800998ecf8427e"}` |
+
+### Appendix C.11.2 `enum`
+
+Generally, enumerations with keyword `enum`are **_not_** used in OSDU. Instead, properties refer to reference-data
+record ids, typically with human-readable codes (natural keys).
+
+In the exceptional cases where `enum` is used, it does not compete or coincide with a pattern definition, or JSON
+example values needed — the permitted values are explicit. In this case enumerations are expressed simply by a keyword
+and a `|`-separated list:
+
+| Property Name | Example cell value     |
+|---------------|------------------------|
+| `Endian`      | `enum:BIG&#124;LITTLE` | 
+
+The resulting JSON structure is then (as in 
+[AbstractDataset](../../Generated/abstract/AbstractDataset.1.0.0.json#L57-64)):
+
+```json
+{
+  "Endian": {
+    "type": "string",
+    "description": "Endianness of binary value.  Enumeration: \"BIG\", \"LITTLE\".  If absent, applications will need to interpret from context indicators.",
+    "enum": [
+      "BIG",
+      "LITTLE"
+    ]
+  }
+}
+```
+
+### Appendix C.11.3 `additionalProperties`
+
+For dictionaries (not used frequently in OSDU) it is often necessary to constrain the value content. This can be
+achieved by adding the instruction `"additionalProperties": false`.
+
+````json
+{ "additionalProperties": false }
+````
+
+Note the combination of the `additionalProperties` and `example` keywords in the JSON fragment.
+
+| Property Name          | Example Cell Value                                                                                                                                                                                         |
+|------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| SomeDictionaryProperty | `{"additionalProperties": false, "example": {"osdu:wks:master-data--OperationsReport:1.0.0": ["data.BitRecord[].TypeBit"], "osdu:wks:master-data--OperationsReport:1.1.0": ["data.BitRecord[].TypeBit"]}}` |
+
+---
+
+## Appendix C.12 Deprecation
 
 OSDU Data Definitions may discourage usage of properties or entire entity types by declaring them **_DEPRECATED_**. The
 properties are still indexed and the schemas are still including the definitions.
 
-### Appendix C.10.1 Property Deprecation
+### Appendix C.12.1 Property Deprecation
 
 Properties in higher semantic versions are deprecated by prefixing the `description` with DEPRECATED in capital letters,
 typically followed by a colon and an instruction, which property to use instead.
@@ -1143,7 +1235,7 @@ Deprecated properties are
 * listed in the schema documentation in strike-through font, e.g.: ~~data.ShotpointIncrementDistance~~,
 * omitted in auto-generated example records.
 
-### Appendix C.10.2 Entity Type Deprecation
+### Appendix C.12.2 Entity Type Deprecation
 
 Similar to property deprecation, entity types deprecations works the same way: The entity type `description` property is
 prefixed by the string DEPRECATED.
