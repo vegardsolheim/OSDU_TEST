@@ -636,10 +636,10 @@
     "LastCommitDate": "2021-08-02T08:11:14+00:00"
   },
   {
-    "kind": "reference-data--MarkerType:1.0.0",
-    "Key": "MarkerType.1.0.0",
-    "FileName": "Manifests/reference-data/OPEN/MarkerType.1.0.0.json",
-    "LastCommitDate": "2021-02-25T09:18:48-05:00"
+    "kind": "reference-data--MarkerType:1.0.1",
+    "Key": "MarkerType.1.0.1",
+    "FileName": "Manifests/reference-data/OPEN/MarkerType.1.0.1.json",
+    "LastCommitDate": "2022-11-15T15:22:58+01:00"
   },
   {
     "kind": "reference-data--MudClass:1.0.0",
@@ -1107,13 +1107,13 @@
     "kind": "reference-data--SchemaUpgradeSpecification:1.0.0",
     "Key": "SchemaUpgradeSpecification.1.0.0",
     "FileName": "Manifests/reference-data/LOCAL/SchemaUpgradeSpecification.1.0.0.json",
-    "LastCommitDate": "2022-10-23T14:16:16+02:00"
+    "LastCommitDate": "2022-11-15T15:44:00+01:00"
   },
   {
     "kind": "reference-data--SchemaUpgradeChain:1.0.0",
     "Key": "SchemaUpgradeChain.1.0.0",
     "FileName": "Manifests/reference-data/LOCAL/SchemaUpgradeChain.1.0.0.json",
-    "LastCommitDate": "2022-10-23T14:16:16+02:00"
+    "LastCommitDate": "2022-11-15T15:44:00+01:00"
   },
   {
     "kind": "reference-data--SectionType:1.0.0",
@@ -1563,6 +1563,6 @@
     "kind": "reference-data--ReferenceValueUpgradeLookUp:1.0.0",
     "Key": "ReferenceValueUpgradeLookUp.1.0.0",
     "FileName": "Manifests/reference-data/LOCAL/ReferenceValueUpgradeLookUp.1.0.0.json",
-    "LastCommitDate": "2022-11-09T11:59:41+01:00"
+    "LastCommitDate": "2022-11-15T15:44:00+01:00"
   }
 ]

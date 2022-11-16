@@ -211,6 +211,10 @@
     "AliasName": "PPDM Table Name",
     "OSDU": "BasinType"
   },
+  "R_STRAT_TYPE": {
+    "AliasName": "PPDM Table Name",
+    "OSDU": "MarkerType"
+  },
   "R_VERTICAL_DATUM_TYPE": {
     "AliasName": "PPDM Table Name",
     "OSDU": "VerticalMeasurementType"
@@ -342,6 +346,10 @@
   "Well Role": {
     "AliasName": "PPDM List Name",
     "OSDU": "WellRole"
+  },
+  "Wellbore Marker Type": {
+    "AliasName": "PPDM List Name",
+    "OSDU": "MarkerType"
   },
   "Wellbore Trajectory Type": {
     "AliasName": "PPDM Alias/Alternate Name",

@@ -242,6 +242,76 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:reference-data--ReferenceValueUpgradeLookUp:MarkerType",
+      "kind": "osdu:wks:reference-data--ReferenceValueUpgradeLookUp:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "MarkerType",
+        "Description": "Reference value upgrade look-up table and usage references for MarkerType.",
+        "Code": "MarkerType",
+        "LookUp": {
+          "{{NAMESPACE}}:reference-data--MarkerType:BioStratigraphy:": {
+            "SupersededBy": "{{NAMESPACE}}:reference-data--MarkerType:Biostratigraphy:"
+          },
+          "{{NAMESPACE}}:reference-data--MarkerType:ChronoStratigraphy:": {
+            "SupersededBy": "{{NAMESPACE}}:reference-data--MarkerType:Chronostratigraphy:"
+          },
+          "{{NAMESPACE}}:reference-data--MarkerType:LithoStratigraphy:": {
+            "SupersededBy": "{{NAMESPACE}}:reference-data--MarkerType:Lithostratigraphy:"
+          },
+          "{{NAMESPACE}}:reference-data--MarkerType:MagnetoStratigraphy:": {
+            "SupersededBy": "{{NAMESPACE}}:reference-data--MarkerType:Magnetostratigraphy:"
+          },
+          "{{NAMESPACE}}:reference-data--MarkerType:Seismic:": {
+            "SupersededBy": "{{NAMESPACE}}:reference-data--MarkerType:SequenceStratigraphy:"
+          }
+        },
+        "UsingKinds": {
+          "osdu:wks:work-product-component--WellboreMarkerSet:1.0.0": [
+            {
+              "Path": "data.Markers[].MarkerTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+            }
+          ],
+          "osdu:wks:work-product-component--WellboreMarkerSet:1.1.0": [
+            {
+              "Path": "data.Markers[].MarkerTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+            }
+          ],
+          "osdu:wks:work-product-component--WellboreMarkerSet:1.2.0": [
+            {
+              "Path": "data.Markers[].MarkerTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+            }
+          ],
+          "osdu:wks:work-product-component--WellboreMarkerSet:1.2.1": [
+            {
+              "Path": "data.Markers[].MarkerTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+            }
+          ]
+        },
+        "Source": "Workbook Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA 90219082.",
+        "CommitDate": "2022-11-15T15:44:00+01:00"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:reference-data--ReferenceValueUpgradeLookUp:SeismicPickingType",
       "kind": "osdu:wks:reference-data--ReferenceValueUpgradeLookUp:1.0.0",
       "acl": {
