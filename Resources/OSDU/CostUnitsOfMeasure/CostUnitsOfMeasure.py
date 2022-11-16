@@ -2,6 +2,9 @@ import os
 import json
 import urllib
 import openpyxl
+from openpyxl.cell.cell import Cell
+from openpyxl.workbook.workbook import Workbook
+from openpyxl.worksheet.worksheet import Worksheet
 from openpyxl.styles import NamedStyle, Font, Border, Side
 import warnings
 from typing import Tuple
@@ -9,6 +12,7 @@ from typing import Tuple
 
 class Utility(object):
     def __init__(self):
+        # entirely static helper class
         pass
 
     @staticmethod
@@ -25,11 +29,25 @@ class Utility(object):
                 result[rid] = data_block
         return result
 
+    @staticmethod
+    def equal(x, y):
+        if isinstance(x, float) and isinstance(y, float):
+            return Utility.__almost_equal(x, y, 1e-15)
+        elif x is not None and y is not None:
+            return x == y
+        return False
+
+    @staticmethod
+    def __almost_equal(x: float, y: float, epsilon: float) -> bool:
+        rel_diff = abs(x - y) / (1.0 + 0.5 * (abs(x) + abs(y)))
+        return rel_diff == 0 if epsilon == 0 else rel_diff < epsilon
+
 
 class UnitQuantity(object):
+    MEMBER_UNITS = 'MemberUnits[]'
     __HEADERS = ['Name', 'AliasName_1', 'AliasNameTypeID_1', 'DefinitionOrganisationID_1', 'EffectiveDateTime_1',
                  'TerminationDateTime_1', 'ID', 'InactiveIndicator', 'Description', 'Code', 'Authority', 'Publication',
-                 'Revision', 'BaseForConversion', 'MemberUnits[]', 'ParentUnitQuantity', 'PersistableReference',
+                 'Revision', 'BaseForConversion', MEMBER_UNITS, 'ParentUnitQuantity', 'PersistableReference',
                  'UnitDimension', 'Action', 'Comment', '(COMPANY: insert comment)', 'State']
 
     def __init__(self, items: list):
@@ -70,6 +88,9 @@ class Currencies(object):
 
 
 class UnitQuantityGenerator(object):
+    CUR = '{cur}'
+    CL3 = 'cost/L3'
+
     def __init__(self):
         currency_list = Currencies()
         currencies = ['', *currency_list.currency_codes]
@@ -77,12 +98,13 @@ class UnitQuantityGenerator(object):
         base_quantities = ['cost', 'alternate cost', 'large cost', 'cost per volume', 'cost per standard volume',
                            '(cost per volume) per time', 'cost per energy', 'cost per time', 'cost per length',
                            'cost per power', 'cost per mass']
-        dimensions = ['cost', 'cost', 'cost', 'cost/L3', 'cost/L3', 'cost/L3T', 'costT2/L2M', 'cost/T', 'cost/L',
+        dimensions = ['cost', 'cost', 'cost', self.CL3, self.CL3, 'cost/L3T', 'costT2/L2M', 'cost/T', 'cost/L',
                       'costT3/L2M', 'cost/M']
-        parent_quantities = ['cost', 'cost', 'cost', 'cost/L3', 'cost/L3.cost per volume', 'cost/L3T', 'costT2/L2M',
+        parent_quantities = ['cost', 'cost', 'cost', self.CL3, 'cost/L3.cost per volume', 'cost/L3T', 'costT2/L2M',
                              'cost/T', 'cost/L', 'costT3/L2M', 'cost/M']
-        base_units = ['{cur}', '{cur}', '{cur}', '{cur}/m3', '{cur}/Sm3', '{cur}/(m3.s)', '{cur}/J', '{cur}/s',
-                      '{cur}/m', '{cur}/W', '{cur}/s', '{cur}/kg']
+        base_units = [self.CUR, self.CUR, self.CUR, f'{self.CUR}/m3', f'{self.CUR}/Sm3', f'{self.CUR}/(m3.s)',
+                      f'{self.CUR}/J', f'{self.CUR}/s', f'{self.CUR}/m', f'{self.CUR}/W', f'{self.CUR}/s',
+                      f'{self.CUR}/kg']
         aliases = ['Cost', 'Alternate Cost', 'Large Cost', 'Volumetric Cost', 'Cost per Standard Volume',
                    'Volumetric Cost per Time', 'Energy Cost', 'Cost per Time', 'Cost per Length', 'Power Cost',
                    'Cost per Mass']
@@ -94,7 +116,7 @@ class UnitQuantityGenerator(object):
                 bq = f'{currency} {bq}' if currency else bq
                 d = dimensions[i].replace("cost", cib) if currency else dimensions[i]
                 pq = parent_quantities[i]  # .replace('cost', cib) if currency else parent_quantities[i]
-                bu = base_units[i].replace('cur', currency) if currency else 'none'
+                bu = base_units[i].replace(self.CUR, currency) if currency else '0'
                 ac = bq if bq == pq else f'{pq}.{bq}'
                 pro = {'ancestry': ac, 'type': 'UM'}
                 pr = json.dumps(pro, separators=(',', ':'))
@@ -109,12 +131,13 @@ class UnitQuantityGenerator(object):
 
 
 class CostUnitSpreadsheet(object):
-    COST_UNITS = 'UnitsOfMeasure.CostUnits'
-    COST_QTY_S = 'UnitQuantity.CostUnits'
+    COST_UNITS = 'UnitOfMeasure.1.0.0.CostUnits'
+    COST_QTY_S = 'UnitQuantity.1.0.0.CostUnits'
     ENERGISTICS = 'InverseEnergistics'
     NAMESPACE = '{{NAMESPACE}}'
     STRING = 'string'
     STRING_ARRAY = '[string]'
+    CUR = '{cur}'
     U_COLUMNS = ['Name', 'AliasName_1', 'AliasNameTypeID_1', 'DefinitionOrganisationID_1', 'EffectiveDateTime_1',
                  'TerminationDateTime_1', 'ID', 'InactiveIndicator', 'Description', 'Code', 'Authority', 'Publication',
                  'Revision', 'CoefficientA', 'CoefficientB', 'CoefficientC', 'CoefficientD', 'IsBaseUnit',
@@ -127,14 +150,18 @@ class CostUnitSpreadsheet(object):
                  STRING, STRING, STRING]
     Q_COLUMNS = ['Name', 'AliasName_1', 'AliasNameTypeID_1', 'DefinitionOrganisationID_1', 'EffectiveDateTime_1',
                  'TerminationDateTime_1', 'ID', 'InactiveIndicator', 'Description', 'Code', 'Authority',
-                 'Publication', 'Revision', 'BaseForConversion', 'MemberUnits[]', 'ParentUnitQuantity',
+                 'Publication', 'Revision', 'BaseForConversion', UnitQuantity.MEMBER_UNITS, 'ParentUnitQuantity',
                  'PersistableReference', 'UnitDimension']
     Q_V_TYPES = [STRING, STRING_ARRAY, STRING_ARRAY, STRING_ARRAY, STRING_ARRAY,
                  STRING_ARRAY, STRING, 'boolean', STRING, STRING, STRING,
                  STRING, STRING, STRING, STRING_ARRAY, STRING,
                  STRING, STRING]
+    AUTHORITY = 'OSDU'
+    PUBLICATION = 'OSDU Data Definitions, Reference Data Work Stream'
+    REVISION = 'M16 v0.19'
 
     def __init__(self):
+        self.__must_write = False
         self.__dims = {}
         self.__currencies = Currencies()
         self.__uom = Utility.load_manifest('UnitOfMeasure.1.0.0.json')
@@ -143,47 +170,66 @@ class CostUnitSpreadsheet(object):
         wb = openpyxl.load_workbook(filename=file_path, data_only=True)
         self.__unit_quantities = self.__load_unit_quantities(wb['UnitQuantity'])
         self.__unit_template = self.__load_unit_template(wb['CostUnitsTemplate'])
-        wb, ws = self.__create_workbook()
-        self.__populate_cost_units(ws)
+        wb, ws = self.__create_workbook(self.COST_UNITS)
+        members = self.__populate_cost_units(ws)
         o_path = f'{self.COST_UNITS}.xlsx'
         self.__save_wb(o_path, wb)
-        pass
+        wb, ws = self.__create_workbook(self.COST_QTY_S)
+        self.__populate_cost_quantities(ws, members)
+        o_path = f'{self.COST_QTY_S}.xlsx'
+        self.__save_wb(o_path, wb)
 
-    def __save_wb(self, o_path: str, wb: openpyxl.workbook.workbook.Workbook):
-        if wb is not None:
+    def __set_cell_value(self, ws: Worksheet, row: int, col: int, value) -> Cell:
+        cell = ws.cell(row, col)
+        old_value = cell.value
+        if old_value is None or not Utility.equal(old_value, value):
+            cell = ws.cell(row, col, value)
+            self.__must_write = True
+        return cell
+
+    def __save_wb(self, o_path: str, wb: Workbook):
+        if wb is not None and self.__must_write:
             try:
                 wb.save(o_path)
             except PermissionError:
                 print(f'Error: no permission to write {o_path} - file opened in Excel?')
 
-    def __create_workbook(self) -> Tuple[openpyxl.workbook.workbook.Workbook, openpyxl.workbook.workbook.Worksheet]:
-        wb = openpyxl.Workbook()
+    def __create_workbook(self, name: str) -> Tuple[Workbook, Worksheet]:
+        file_path = f'{name}.xlsx'
+        self.__must_write = not os.path.exists(file_path)
+        if self.__must_write:
+            wb = openpyxl.Workbook()
+            active = wb.sheetnames[0]
+            ws = wb.create_sheet(name, 0)
+            wb.remove(wb[active])
+        else:
+            wb = openpyxl.load_workbook(filename=file_path, data_only=True)
+            ws = wb[name]
         self.__header = self.__header_style(wb)
-        active = wb.sheetnames[0]
-        ws = wb.create_sheet(self.COST_UNITS, 0)
-        wb.remove(wb[active])
         return wb, ws
 
-    @staticmethod
-    def __header_style(wb: openpyxl.workbook.workbook.Workbook) -> NamedStyle:
-        header = NamedStyle(name="header_set")
+    def __header_style(self, wb: Workbook) -> str:
+        name = 'header_set'
+        header = NamedStyle(name=name)
         header.font = Font(bold=True)
         bd = Side(style='thin', color="000000")
         header.border = Border(left=bd, top=bd, right=bd, bottom=bd)
-        wb.add_named_style(header)
-        return header
+        if self.__must_write:
+            wb.add_named_style(header)
+        return name
 
-    def __load_unit_quantities(self, ws: openpyxl.workbook.workbook.Worksheet) -> dict:
+    def __load_unit_quantities(self, ws: Worksheet) -> dict:
         lut = dict(enumerate(self.Q_COLUMNS, start=1))
         quantities = {}
         for i, row in enumerate(ws):
             if i > 0:
                 item = {lut[cell.column]: cell.value for cell in row if cell.value and cell.column < len(lut)}
+                self.__set_authority_etc(item)
                 if item and item.get('Code'):
                     quantities[item['Code']] = item
         return quantities
 
-    def __load_unit_template(self, ws: openpyxl.workbook.workbook.Worksheet) -> dict:
+    def __load_unit_template(self, ws: Worksheet) -> dict:
         lut = {1: 'Symbol', 2: self.ENERGISTICS, 3: 'A', 4: 'B', 5: 'C', 6: 'D', 7: 'UnitQuantity'}
         units = {}
         for i, row in enumerate(ws):
@@ -200,13 +246,13 @@ class CostUnitSpreadsheet(object):
                     uom = self.__uom[item[self.ENERGISTICS]]
                     if uom['CoefficientB'] != float(item['C']):
                         print(f'Error {item[self.ENERGISTICS]}:\n B: {uom["CoefficientB"]} != \n C: {item["C"]}')
-                    unit['Name'] = '{cur}' + f' per {uom["Name"]}'
+                    unit['Name'] = f'{self.CUR} per {uom["Name"]}'
                     unit['CoefficientA'] = 0.0
                     unit['CoefficientB'] = 1.0
                     unit['CoefficientC'] = uom['CoefficientB']
                 elif item[self.ENERGISTICS] and '.' in item[self.ENERGISTICS]:
                     factor = 1.0
-                    name = '{cur}'
+                    name = self.CUR
                     for sym in item[self.ENERGISTICS].split('.'):
                         if sym == 'mo':
                             uom = self.__uom['a']
@@ -239,11 +285,12 @@ class CostUnitSpreadsheet(object):
                 unit['UnitDimensionName'] = dim_name
                 unit['PersistableReference'] = uq_pr
                 unit['Description'] = unit['Name']  # later replace the name of the currency instead of currency code
+                self.__set_authority_etc(unit)
                 units[item['Symbol']] = unit
         return units
 
     def __get_unit_quantity_rid_dim_name_dim_code(self, in_code: str) -> Tuple[str, str, str, str]:
-        code = in_code.replace('{cur}', 'USD')
+        code = in_code.replace(self.CUR, 'USD')
         rid = f'Error: undefined UnitQuantity "{in_code}"'
         dim_name = 'Error'
         dim_code = 'Error'
@@ -253,12 +300,13 @@ class CostUnitSpreadsheet(object):
             rid = rid.replace('USD', 'cur')
             uq_pr = self.__unit_quantities[code]['PersistableReference']
             essence = json.loads(uq_pr)
-            uq_pr = uq_pr.replace('USD', '{cur}')
+            uq_pr = uq_pr.replace('USD', self.CUR)
             dim_code = essence['ancestry'].split('.')[0]
-            dim_name = essence['ancestry'].split('.')[-1].replace('USD', '{cur}')
+            dim_name = essence['ancestry'].split('.')[-1].replace('USD', self.CUR)
         return rid, dim_name, dim_code, uq_pr
 
-    def __populate_cost_units(self, ws: openpyxl.workbook.workbook.Worksheet):
+    def __populate_cost_units(self, ws: Worksheet) -> dict:
+        members = {}
         lut = {col: i for i, col in enumerate(self.U_COLUMNS, start=1)}
         for i, hdr in enumerate(self.U_COLUMNS):
             v_type = self.U_V_TYPES[i]
@@ -272,23 +320,54 @@ class CostUnitSpreadsheet(object):
             for unit in units.values():
                 for column_name, value in unit.items():
                     if col := lut.get(column_name):
-                        cell = ws.cell(row, col, value)
+                        cell = self.__set_cell_value(ws, row, col, value)
                         self.__dims[cell.column_letter] = max((self.__dims.get(cell.column_letter, 0),
                                                                len(str(cell.value)) + 1))
+                        if column_name == 'UnitDimensionName':
+                            ul = members.get(value, [])
+                            ul.append(unit['Code'])
+                            members[value] = ul
+                            if value.endswith('cost'):
+                                members[value.replace('cost', 'alternate cost')] = ul
+                                members[value.replace('cost', 'large cost')] = ul
                 row = row + 1
-        for col, value in self.__dims.items():
-            ws.column_dimensions[col].width = value + 1
-        ws.freeze_panes = 'B3'
+        if self.__must_write:
+            for col, value in self.__dims.items():
+                ws.column_dimensions[col].width = value + 1
+            ws.freeze_panes = 'B3'
+        return members
+
+    def __populate_cost_quantities(self, ws: Worksheet, members: dict):
+        self.__dims = {}
+        lut = {col: i for i, col in enumerate(self.Q_COLUMNS, start=1)}
+        for i, hdr in enumerate(self.Q_COLUMNS):
+            v_type = self.Q_V_TYPES[i]
+            ws.cell(1, i + 1, v_type).style = self.__header
+            ws.cell(2, i + 1, hdr).style = self.__header
+        row = 3
+        for key, properties in self.__unit_quantities.items():
+            for column_name, value in properties.items():
+                if col := lut.get(column_name):
+                    if column_name == UnitQuantity.MEMBER_UNITS:
+                        value = '|'.join(sorted(members.get(key, [])))
+                    cell = self.__set_cell_value(ws, row, col, value)
+                    self.__dims[cell.column_letter] = max((self.__dims.get(cell.column_letter, 0),
+                                                           len(str(cell.value)) + 1))
+            row = row + 1
+        if self.__must_write:
+            for col, value in self.__dims.items():
+                ws.column_dimensions[col].width = value + 1
+            ws.freeze_panes = 'B3'
 
     def __make_cost_units_for_currency(self, code: str, name: str) -> dict:
         result = {}
         c_sym = self.__currencies.symbol_for_code(code)
         for u_key, unit in self.__unit_template.items():
-            u_key = u_key.replace('{cur}', code)
+            u_key = u_key.replace(self.CUR, code)
             one_unit = {}
             for key, value in unit.items():
                 if isinstance(value, str):
-                    to_replace = 'cur' if key == 'UnitQuantityID' else '{cur}'
+                    to_replace = 'cur' if key == 'UnitQuantityID' else self.CUR
                     if key == 'Description':
                         v = name
                     elif key == 'AliasName_1':
@@ -296,10 +375,30 @@ class CostUnitSpreadsheet(object):
                     else:
                         v = code
                     one_unit[key] = value.replace(to_replace, v)
+                    if key == 'AliasName_1':
+                        one_unit[key] = self.__prettify_symbol(one_unit[key])
                 else:
                     one_unit[key] = value
             result[u_key] = one_unit
         return result
+
+    @staticmethod
+    def __prettify_symbol(symbol: str) -> str:
+        swap = {
+            "2": "\u00b2",
+            "3": "\u00b3",
+            "degC": "\u00b0C",
+            "degF": "\u00b0F"
+        }
+        for to_swap, swap_with in swap.items():
+            symbol = symbol.replace(to_swap, swap_with)
+        return symbol
+
+    @staticmethod
+    def __set_authority_etc(the_dict: dict):
+        the_dict['Authority'] = CostUnitSpreadsheet.AUTHORITY
+        the_dict['Publication'] = CostUnitSpreadsheet.PUBLICATION
+        the_dict['Revision'] = CostUnitSpreadsheet.REVISION
 
 
 if __name__ == '__main__':
