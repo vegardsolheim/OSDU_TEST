@@ -159,6 +159,9 @@ class CostUnitSpreadsheet(object):
     AUTHORITY = 'OSDU'
     PUBLICATION = 'OSDU Data Definitions, Reference Data Work Stream'
     REVISION = 'M16 v0.19'
+    CWD = os.path.dirname(os.path.abspath(__file__))
+    ROOT = os.path.dirname(os.path.dirname(os.path.dirname(CWD)))
+    PUBLISHED = os.path.join(ROOT, 'Published')
 
     def __init__(self):
         self.__must_write = False
@@ -172,11 +175,11 @@ class CostUnitSpreadsheet(object):
         self.__unit_template = self.__load_unit_template(wb['CostUnitsTemplate'])
         wb, ws = self.__create_workbook(self.COST_UNITS)
         members = self.__populate_cost_units(ws)
-        o_path = f'{self.COST_UNITS}.xlsx'
+        o_path = os.path.join(self.PUBLISHED, f'{self.COST_UNITS}.xlsx')
         self.__save_wb(o_path, wb)
         wb, ws = self.__create_workbook(self.COST_QTY_S)
         self.__populate_cost_quantities(ws, members)
-        o_path = f'{self.COST_QTY_S}.xlsx'
+        o_path = os.path.join(self.PUBLISHED, f'{self.COST_QTY_S}.xlsx')
         self.__save_wb(o_path, wb)
 
     def __set_cell_value(self, ws: Worksheet, row: int, col: int, value) -> Cell:
@@ -195,7 +198,7 @@ class CostUnitSpreadsheet(object):
                 print(f'Error: no permission to write {o_path} - file opened in Excel?')
 
     def __create_workbook(self, name: str) -> Tuple[Workbook, Worksheet]:
-        file_path = f'{name}.xlsx'
+        file_path = os.path.join(self.PUBLISHED, f'{name}.xlsx')
         self.__must_write = not os.path.exists(file_path)
         if self.__must_write:
             wb = openpyxl.Workbook()
