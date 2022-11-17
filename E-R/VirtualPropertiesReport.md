@@ -226,6 +226,7 @@ The tables below list entity types with spatial location information and/or name
 |&rarr; [osdu:wks:reference-data--LogType:1.0.0](reference-data/LogType.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--MarkerPropertyType:1.0.0](reference-data/MarkerPropertyType.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--MarkerType:1.0.0](reference-data/MarkerType.1.0.0.md) |  - | data.Name | No location defined in schema|
+|&rarr; [osdu:wks:reference-data--MarkerType:1.0.1](reference-data/MarkerType.1.0.1.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--MaterialType:1.0.0](reference-data/MaterialType.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--MudClass:1.0.0](reference-data/MudClass.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--OAuth2FlowType:1.0.0](reference-data/OAuth2FlowType.1.0.0.md) |  - | data.Name | No location defined in schema|

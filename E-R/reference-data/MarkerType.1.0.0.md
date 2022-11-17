@@ -9,6 +9,8 @@ Used to describe the type of markers.
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
+* **Superseded by** &rarr; [`osdu:wks:reference-data--MarkerType:1.0.1`](MarkerType.1.0.1.md)
+* **Migration Guide (M16)** [`osdu:wks:reference-data--MarkerType:1.0.0` &rarr; `osdu:wks:reference-data--MarkerType:1.0.1`](../../Guides/MigrationGuides/M16/MarkerType.1.0.0.md)
 * Link to &rarr; [Authoring Schema MarkerType.1.0.0.json](../../Authoring/reference-data/MarkerType.1.0.0.json)
 * Link to &rarr; [Generated Schema MarkerType.1.0.0.json](../../Generated/reference-data/MarkerType.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource MarkerType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//reference-data/MarkerType.1.0.0.json)
@@ -115,22 +117,28 @@ Used to describe the type of markers.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-# Reference Values for MarkerType.1.0.0
+# Reference Values for MarkerType.1.0.1
 
+* **Note:** The example records refer to a newer schema version MarkerType.1.0.1.
 * Status: Published
 * Governance: OPEN
-* The table below shows all 7 values in the reference-values repository's manifest.
+* The table below shows all 12 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--MarkerType:`|Code|Name|Description|AttributionAuthority|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|
-|BioStratigraphy|BioStratigraphy|Bio Stratigraphy|A bio-stratigraphic marker. Bio-stratigraphy is the branch of stratigraphy which focuses on correlating and assigning relative ages of rock strata by using the fossil assemblages contained within them.|OSDU|Workbook Published/MarkerType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|ChronoStratigraphy|ChronoStratigraphy|Chrono Stratigraphy|A chrono-stratigraphic marker. Chrono-stratigraphy is the branch of stratigraphy that studies the ages of rock strata in relation to time.|OSDU|Workbook Published/MarkerType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|FluidStratigraphy|FluidStratigraphy|Fluid Stratigraphy|A fluid stratigraphic marker. Typically identifying a change of pore fluid type.|OSDU|Workbook Published/MarkerType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|LithoStratigraphy|LithoStratigraphy|Litho Stratigraphy|A litho-stratigraphic marker. Litho-stratigraphy is a sub-discipline of stratigraphy, the geological science associated with the study of strata or rock layers.|OSDU|Workbook Published/MarkerType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|MagnetoStratigraphy|MagnetoStratigraphy|Magneto Stratigraphy|A magneto stratigraphic marker. Magneto-stratigraphy is a geophysical correlation technique used to date sedimentary and volcanic sequences.|OSDU|Workbook Published/MarkerType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|Seismic|Seismic|Seismic|A seismic marker, typically based on an interpretation of seismic reflection data.|OSDU|Workbook Published/MarkerType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|SequenceStratigraphy|SequenceStratigraphy|Sequence Stratigraphy|A sequence stratigraphic marker. Sequence stratigraphy is a branch of geology that attempts to subdivide and link sedimentary deposits into unconformity bound units on a variety of scales and explain these stratigraphic units in terms of variations in sediment supply and variations in the rate of change in accommodation space.|OSDU|Workbook Published/MarkerType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|`id` with prefix `namespace:reference-data--MarkerType:`|Code|Name|Description|AttributionAuthority|Source|CommitDate|InactiveIndicator|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|Biostratigraphy|Biostratigraphy|Biostratigraphy|A marker associated with a bio stratigraphic horizon. Biostratigraphy assigns relative ages of rock strata by using the fossil assemblages contained within them.|OSDU|Workbook Published/MarkerType.1.0.1.xlsx; commit SHA f165911d.|2022-11-15T15:22:58+01:00|-|
+|BioStratigraphy|~~BioStratigraphy~~|~~Bio Stratigraphy~~|~~DEPRECATED: Please use Code=&quot;Biostratigraphy&quot; with Name=&quot;Biostratigraphy&quot; instead. A bio-stratigraphic marker. Bio-stratigraphy is the branch of stratigraphy which focuses on correlating and assigning relative ages of rock strata by using the fossil assemblages contained within them.~~|~~OSDU~~|~~Workbook Published/MarkerType.1.0.1.xlsx; commit SHA f165911d.~~|~~2022-11-15T15:22:58+01:00~~|~~True~~|
+|Chronostratigraphy|Chronostratigraphy|Chronostratigraphy|A marker associated with a chronostratigraphic horizon. Chronostratigraphic studies the ages of rock strata in relation to time.|OSDU|Workbook Published/MarkerType.1.0.1.xlsx; commit SHA f165911d.|2022-11-15T15:22:58+01:00|-|
+|ChronoStratigraphy|~~ChronoStratigraphy~~|~~Chrono Stratigraphy~~|~~DEPRECATED: Please use Code=&quot;Chronostratigraphy&quot; with Name=&quot;Chronostratigraphy&quot; instead. A chrono-stratigraphic marker. Chrono-stratigraphy is the branch of stratigraphy that studies the ages of rock strata in relation to time.~~|~~OSDU~~|~~Workbook Published/MarkerType.1.0.1.xlsx; commit SHA f165911d.~~|~~2022-11-15T15:22:58+01:00~~|~~True~~|
+|FluidStratigraphy|FluidStratigraphy|Fluid Stratigraphy|A marker associated with seismic reflection related to a uniform fluid interface (e.g. oil-water contact).|OSDU|Workbook Published/MarkerType.1.0.1.xlsx; commit SHA f165911d.|2022-11-15T15:22:58+01:00|-|
+|Lithostratigraphy|Lithostratigraphy|Lithostratigraphy|A marker associated with a lithostratigraphic horizon. Lithostratigraphy studies rock layers on the basis of their physical composition and structure.|OSDU|Workbook Published/MarkerType.1.0.1.xlsx; commit SHA f165911d.|2022-11-15T15:22:58+01:00|-|
+|LithoStratigraphy|~~LithoStratigraphy~~|~~Litho Stratigraphy~~|~~DEPRECATED: Please use Code=&quot;Lithostratigraphy&quot; with Name=&quot;Lithostratigraphy&quot; instead. A litho-stratigraphic marker. Litho-stratigraphy is a sub-discipline of stratigraphy, the geological science associated with the study of strata or rock layers.~~|~~OSDU~~|~~Workbook Published/MarkerType.1.0.1.xlsx; commit SHA f165911d.~~|~~2022-11-15T15:22:58+01:00~~|~~True~~|
+|Magnetostratigraphy|Magnetostratigraphy|Magnetostratigraphy|A magneto stratigraphic marker. Magneto-stratigraphy is a geophysical correlation technique used to date sedimentary and volcanic sequences.|OSDU|Workbook Published/MarkerType.1.0.1.xlsx; commit SHA f165911d.|2022-11-15T15:22:58+01:00|-|
+|MagnetoStratigraphy|~~MagnetoStratigraphy~~|~~Magneto Stratigraphy~~|~~DEPRECATED: Please use Code=&quot;Magnetostratigraphy&quot; with Name=&quot;Magnetostratigraphy&quot; instead. A magneto stratigraphic marker. Magneto-stratigraphy is a geophysical correlation technique used to date sedimentary and volcanic sequences.~~|~~OSDU~~|~~Workbook Published/MarkerType.1.0.1.xlsx; commit SHA f165911d.~~|~~2022-11-15T15:22:58+01:00~~|~~True~~|
+|Seismic|~~Seismic~~|~~Seismic~~|~~DEPRECATED: Please use Code=&quot;SequenceStratigraphy&quot; with Name=&quot;SequenceStratigraphy&quot; instead. A seismic marker, typically based on an interpretation of seismic reflection data at a depth for well log correlation.~~|~~OSDU~~|~~Workbook Published/MarkerType.1.0.1.xlsx; commit SHA f165911d.~~|~~2022-11-15T15:22:58+01:00~~|~~True~~|
+|SequenceStratigraphy|SequenceStratigraphy|Sequence Stratigraphy|A marker in a sequence stratigraphy interpretation. Sequence stratigraphy divides sedimentary deposits into units separated by unconformity surfaces as a way to model the depositional history of a basin.|OSDU|Workbook Published/MarkerType.1.0.1.xlsx; commit SHA f165911d.|2022-11-15T15:22:58+01:00|-|
+|Unspecified|Unspecified|Unspecified|A general kind of seismic marker having no stratigraphic interpretation.|PPDM|Workbook Published/MarkerType.1.0.1.xlsx; commit SHA f165911d.|2022-11-15T15:22:58+01:00|-|
 
 
  
