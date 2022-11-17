@@ -80,6 +80,8 @@ class Currencies(object):
         return self.__names
 
     def name_for_code(self, code: str) -> str:
+        if not code:
+            return ''
         idx = self.__codes.index(code)
         return self.__names[idx]
 
@@ -94,7 +96,6 @@ class UnitQuantityGenerator(object):
     def __init__(self):
         currency_list = Currencies()
         currencies = ['', *currency_list.currency_codes]
-        c_names = ['', *currency_list.currency_names]
         base_quantities = ['cost', 'alternate cost', 'large cost', 'cost per volume', 'cost per standard volume',
                            '(cost per volume) per time', 'cost per energy', 'cost per time', 'cost per length',
                            'cost per power', 'cost per mass']
@@ -109,8 +110,10 @@ class UnitQuantityGenerator(object):
                    'Volumetric Cost per Time', 'Energy Cost', 'Cost per Time', 'Cost per Length', 'Power Cost',
                    'Cost per Mass']
         uqs = []
+        currencies_class = Currencies()
         for currency in currencies:
             cib = '{' + currency + '}'
+            currency_name = currencies_class.name_for_code(currency)
             for i, bq in enumerate(base_quantities):
                 name = bq.replace('cost', f'cost in {currency}') if currency else bq
                 bq = f'{currency} {bq}' if currency else bq
@@ -121,7 +124,7 @@ class UnitQuantityGenerator(object):
                 pro = {'ancestry': ac, 'type': 'UM'}
                 pr = json.dumps(pro, separators=(',', ':'))
                 alias = aliases[i].replace('Cost', f'Cost in {currency}') if currency else aliases[i]
-                description = alias.replace(currency, f'{c_names[i]} ({currency})') if currency else alias
+                description = alias.replace(currency, f'{currency_name} ({currency})') if currency else alias
                 parts = [name, alias, 'DisplayName', 'OSDU', '', '', bq, '', description, bq, '', '', '', bu, bu, pq,
                          pr, d]
                 uqs.append(UnitQuantity(parts))
@@ -138,24 +141,24 @@ class CostUnitSpreadsheet(object):
     STRING = 'string'
     STRING_ARRAY = '[string]'
     CUR = '{cur}'
+    REVIEW_PRP = ['Action', 'Comment', '(COMPANY: insert comment)', 'State']
+    REVIEW_TYP = [STRING, STRING, STRING, STRING]
     U_COLUMNS = ['Name', 'AliasName_1', 'AliasNameTypeID_1', 'DefinitionOrganisationID_1', 'EffectiveDateTime_1',
                  'TerminationDateTime_1', 'ID', 'InactiveIndicator', 'Description', 'Code', 'Authority', 'Publication',
                  'Revision', 'CoefficientA', 'CoefficientB', 'CoefficientC', 'CoefficientD', 'IsBaseUnit',
-                 'PersistableReference', 'UnitDimensionCode', 'UnitDimensionName', 'UnitQuantityID', 'Action',
-                 'Comment', '(COMPANY: insert comment)', 'State']
+                 'PersistableReference', 'UnitDimensionCode', 'UnitDimensionName', 'UnitQuantityID', *REVIEW_PRP]
     U_V_TYPES = [STRING, STRING_ARRAY, STRING_ARRAY, STRING_ARRAY, STRING_ARRAY,
                  STRING_ARRAY, STRING, 'boolean', STRING, STRING, STRING, STRING,
                  STRING, 'number', 'number', 'number', 'number', 'boolean',
-                 STRING, STRING, STRING, STRING, STRING,
-                 STRING, STRING, STRING]
+                 STRING, STRING, STRING, STRING, *REVIEW_TYP]
     Q_COLUMNS = ['Name', 'AliasName_1', 'AliasNameTypeID_1', 'DefinitionOrganisationID_1', 'EffectiveDateTime_1',
                  'TerminationDateTime_1', 'ID', 'InactiveIndicator', 'Description', 'Code', 'Authority',
                  'Publication', 'Revision', 'BaseForConversion', UnitQuantity.MEMBER_UNITS, 'ParentUnitQuantity',
-                 'PersistableReference', 'UnitDimension']
+                 'PersistableReference', 'UnitDimension', *REVIEW_PRP]
     Q_V_TYPES = [STRING, STRING_ARRAY, STRING_ARRAY, STRING_ARRAY, STRING_ARRAY,
                  STRING_ARRAY, STRING, 'boolean', STRING, STRING, STRING,
                  STRING, STRING, STRING, STRING_ARRAY, STRING,
-                 STRING, STRING]
+                 STRING, STRING, *REVIEW_TYP]
     AUTHORITY = 'OSDU'
     PUBLICATION = 'OSDU Data Definitions, Reference Data Work Stream'
     REVISION = 'M16 v0.19'
@@ -247,7 +250,7 @@ class CostUnitSpreadsheet(object):
                         'DefinitionOrganisationID_1': 'OSDU'}
                 if item[self.ENERGISTICS] in self.__uom:
                     uom = self.__uom[item[self.ENERGISTICS]]
-                    if uom['CoefficientB'] != float(item['C']):
+                    if not Utility.equal(uom['CoefficientB'], float(item['C'])):
                         print(f'Error {item[self.ENERGISTICS]}:\n B: {uom["CoefficientB"]} != \n C: {item["C"]}')
                     unit['Name'] = f'{self.CUR} per {uom["Name"]}'
                     unit['CoefficientA'] = 0.0
@@ -266,7 +269,7 @@ class CostUnitSpreadsheet(object):
                             factor = factor * uom['CoefficientB']
                             name += f' per {uom["Name"]}'
                     unit['Name'] = name
-                    if factor != item['C']:
+                    if not Utility.equal(float(factor), float(item['C'])):
                         print(f'Error {item[self.ENERGISTICS]}:\n B: {factor} != \n C: {item["C"]}')
                     unit['CoefficientA'] = 0.0
                     unit['CoefficientB'] = 1.0
