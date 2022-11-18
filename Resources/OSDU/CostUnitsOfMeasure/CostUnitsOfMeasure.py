@@ -31,11 +31,14 @@ class Utility(object):
 
     @staticmethod
     def equal(x, y):
-        if isinstance(x, float) and isinstance(y, float):
-            return Utility.__almost_equal(x, y, 1e-15)
-        elif x is not None and y is not None:
-            return x == y
-        return False
+        if x is not None and y is not None:
+            try:
+                x = float(x)
+                y = float(y)
+                return Utility.__almost_equal(x, y, 1e-15)
+            except ValueError:  # ok, it is not a number
+                return str(x) == str(y)
+        return not x and not y
 
     @staticmethod
     def __almost_equal(x: float, y: float, epsilon: float) -> bool:
@@ -92,8 +95,10 @@ class Currencies(object):
 class UnitQuantityGenerator(object):
     CUR = '{cur}'
     CL3 = 'cost/L3'
+    TEMPLATE = 'CostUnitsOfMeasure.xlsx'
 
     def __init__(self):
+        self.__must_write = False
         currency_list = Currencies()
         currencies = ['', *currency_list.currency_codes]
         base_quantities = ['cost', 'alternate cost', 'large cost', 'cost per volume', 'cost per standard volume',
@@ -109,16 +114,16 @@ class UnitQuantityGenerator(object):
         aliases = ['Cost', 'Alternate Cost', 'Large Cost', 'Volumetric Cost', 'Cost per Standard Volume',
                    'Volumetric Cost per Time', 'Energy Cost', 'Cost per Time', 'Cost per Length', 'Power Cost',
                    'Cost per Mass']
+
         uqs = []
         currencies_class = Currencies()
         for currency in currencies:
-            cib = '{' + currency + '}'
             currency_name = currencies_class.name_for_code(currency)
             for i, bq in enumerate(base_quantities):
                 name = bq.replace('cost', f'cost in {currency}') if currency else bq
                 bq = f'{currency} {bq}' if currency else bq
-                d = dimensions[i].replace("cost", cib) if currency else dimensions[i]
-                pq = parent_quantities[i]  # .replace('cost', cib) if currency else parent_quantities[i]
+                d = dimensions[i]
+                pq = parent_quantities[i]
                 bu = base_units[i].replace(self.CUR, currency) if currency else '0'
                 ac = bq if bq == pq else f'{pq}.{bq}'
                 pro = {'ancestry': ac, 'type': 'UM'}
@@ -128,9 +133,40 @@ class UnitQuantityGenerator(object):
                 parts = [name, alias, 'DisplayName', 'OSDU', '', '', bq, '', description, bq, '', '', '', bu, bu, pq,
                          pr, d]
                 uqs.append(UnitQuantity(parts))
-        print(UnitQuantity.headers())
-        for uq in uqs:
-            print(uq)
+        self.__save_if_needed(UnitQuantity.headers().split('|'), uqs)
+
+    def __save_if_needed(self, headers: list[str], uqs: list[UnitQuantity]):
+        warnings.filterwarnings('ignore', category=UserWarning, module='openpyxl')
+        file_path =  self.TEMPLATE
+        wb = openpyxl.load_workbook(filename=file_path, data_only=True)
+        ws = wb['UnitQuantity']
+        lut = {}
+        for ws_row in ws:
+            for cell in ws_row:
+                if cell.value and cell.value in headers:
+                    lut[cell.value] = cell.column
+            break
+        for row, uq in enumerate(uqs, start=2):
+            for key, value in uq.as_dict().items():
+                if col := lut.get(key):
+                    self.__set_cell_value(ws, row, col, value)
+        if self.__must_write:
+            try:
+                wb.save(file_path)
+                print(f'Updated {file_path}')
+            except PermissionError:
+                print(f'Error: no permission to write {file_path} - file opened in Excel?')
+
+    def __set_cell_value(self, ws: Worksheet, row: int, col: int, value) -> Cell:
+        cell = ws.cell(row, col)
+        old_value = cell.value
+        if not Utility.equal(old_value, value):
+            cell = ws.cell(row, col, value)
+            if not self.__must_write:
+                print(f'First difference in row={row}, column={col}; old={str(old_value)}, new={str(value)}')
+            self.__must_write = True
+        return cell
+
 
 
 class CostUnitSpreadsheet(object):
@@ -190,6 +226,8 @@ class CostUnitSpreadsheet(object):
         old_value = cell.value
         if old_value is None or not Utility.equal(old_value, value):
             cell = ws.cell(row, col, value)
+            if not self.__must_write:
+                print(f'First difference in row={row}, column={col}; old={str(old_value)}, new={str(value)}')
             self.__must_write = True
         return cell
 
@@ -197,6 +235,7 @@ class CostUnitSpreadsheet(object):
         if wb is not None and self.__must_write:
             try:
                 wb.save(o_path)
+                print(f'Updated {o_path}. Please re-run the ManifestGenerator')
             except PermissionError:
                 print(f'Error: no permission to write {o_path} - file opened in Excel?')
 
@@ -250,7 +289,7 @@ class CostUnitSpreadsheet(object):
                         'DefinitionOrganisationID_1': 'OSDU'}
                 if item[self.ENERGISTICS] in self.__uom:
                     uom = self.__uom[item[self.ENERGISTICS]]
-                    if not Utility.equal(uom['CoefficientB'], float(item['C'])):
+                    if not Utility.equal(float(uom['CoefficientB']), float(item['C'])):
                         print(f'Error {item[self.ENERGISTICS]}:\n B: {uom["CoefficientB"]} != \n C: {item["C"]}')
                     unit['Name'] = f'{self.CUR} per {uom["Name"]}'
                     unit['CoefficientA'] = 0.0
@@ -408,5 +447,5 @@ class CostUnitSpreadsheet(object):
 
 
 if __name__ == '__main__':
-    # UnitQuantityGenerator()
+    UnitQuantityGenerator()
     CostUnitSpreadsheet()
