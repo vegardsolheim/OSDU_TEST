@@ -494,9 +494,9 @@
         ],
         "ParentUnitQuantity": "cost",
         "PersistableReference": "{\"ancestry\":\"cost.ARS cost\",\"type\":\"UM\"}",
-        "UnitDimension": "{ARS}",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
-        "CommitDate": "2022-11-17T08:59:33+01:00"
+        "UnitDimension": "cost",
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 67551e36.",
+        "CommitDate": "2022-11-18T16:37:48+01:00"
       }
     },
     {
@@ -541,9 +541,9 @@
         ],
         "ParentUnitQuantity": "cost",
         "PersistableReference": "{\"ancestry\":\"cost.ARS alternate cost\",\"type\":\"UM\"}",
-        "UnitDimension": "{ARS}",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
-        "CommitDate": "2022-11-17T08:59:33+01:00"
+        "UnitDimension": "cost",
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 67551e36.",
+        "CommitDate": "2022-11-18T16:37:48+01:00"
       }
     },
     {
@@ -588,9 +588,9 @@
         ],
         "ParentUnitQuantity": "cost",
         "PersistableReference": "{\"ancestry\":\"cost.ARS large cost\",\"type\":\"UM\"}",
-        "UnitDimension": "{ARS}",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
-        "CommitDate": "2022-11-17T08:59:33+01:00"
+        "UnitDimension": "cost",
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 67551e36.",
+        "CommitDate": "2022-11-18T16:37:48+01:00"
       }
     },
     {
@@ -636,9 +636,9 @@
         ],
         "ParentUnitQuantity": "cost/L3",
         "PersistableReference": "{\"ancestry\":\"cost/L3.ARS cost per volume\",\"type\":\"UM\"}",
-        "UnitDimension": "{ARS}/L3",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
-        "CommitDate": "2022-11-17T08:59:33+01:00"
+        "UnitDimension": "cost/L3",
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 67551e36.",
+        "CommitDate": "2022-11-18T16:37:48+01:00"
       }
     },
     {
@@ -690,9 +690,9 @@
         ],
         "ParentUnitQuantity": "cost/L3.cost per volume",
         "PersistableReference": "{\"ancestry\":\"cost/L3.cost per volume.ARS cost per standard volume\",\"type\":\"UM\"}",
-        "UnitDimension": "{ARS}/L3",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
-        "CommitDate": "2022-11-17T08:59:33+01:00"
+        "UnitDimension": "cost/L3",
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 67551e36.",
+        "CommitDate": "2022-11-18T16:37:48+01:00"
       }
     },
     {
@@ -739,9 +739,9 @@
         ],
         "ParentUnitQuantity": "cost/L3T",
         "PersistableReference": "{\"ancestry\":\"cost/L3T.ARS (cost per volume) per time\",\"type\":\"UM\"}",
-        "UnitDimension": "{ARS}/L3T",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
-        "CommitDate": "2022-11-17T08:59:33+01:00"
+        "UnitDimension": "cost/L3T",
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 67551e36.",
+        "CommitDate": "2022-11-18T16:37:48+01:00"
       }
     },
     {
@@ -789,9 +789,9 @@
         ],
         "ParentUnitQuantity": "costT2/L2M",
         "PersistableReference": "{\"ancestry\":\"costT2/L2M.ARS cost per energy\",\"type\":\"UM\"}",
-        "UnitDimension": "{ARS}T2/L2M",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
-        "CommitDate": "2022-11-17T08:59:33+01:00"
+        "UnitDimension": "costT2/L2M",
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 67551e36.",
+        "CommitDate": "2022-11-18T16:37:48+01:00"
       }
     },
     {
@@ -836,9 +836,9 @@
         ],
         "ParentUnitQuantity": "cost/T",
         "PersistableReference": "{\"ancestry\":\"cost/T.ARS cost per time\",\"type\":\"UM\"}",
-        "UnitDimension": "{ARS}/T",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
-        "CommitDate": "2022-11-17T08:59:33+01:00"
+        "UnitDimension": "cost/T",
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 67551e36.",
+        "CommitDate": "2022-11-18T16:37:48+01:00"
       }
     },
     {
@@ -883,9 +883,9 @@
         ],
         "ParentUnitQuantity": "cost/L",
         "PersistableReference": "{\"ancestry\":\"cost/L.ARS cost per length\",\"type\":\"UM\"}",
-        "UnitDimension": "{ARS}/L",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
-        "CommitDate": "2022-11-17T08:59:33+01:00"
+        "UnitDimension": "cost/L",
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 67551e36.",
+        "CommitDate": "2022-11-18T16:37:48+01:00"
       }
     },
     {
@@ -931,9 +931,9 @@
         ],
         "ParentUnitQuantity": "costT3/L2M",
         "PersistableReference": "{\"ancestry\":\"costT3/L2M.ARS cost per power\",\"type\":\"UM\"}",
-        "UnitDimension": "{ARS}T3/L2M",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
-        "CommitDate": "2022-11-17T08:59:33+01:00"
+        "UnitDimension": "costT3/L2M",
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 67551e36.",
+        "CommitDate": "2022-11-18T16:37:48+01:00"
       }
     },
     {
@@ -979,9 +979,9 @@
         ],
         "ParentUnitQuantity": "cost/M",
         "PersistableReference": "{\"ancestry\":\"cost/M.ARS cost per mass\",\"type\":\"UM\"}",
-        "UnitDimension": "{ARS}/M",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
-        "CommitDate": "2022-11-17T08:59:33+01:00"
+        "UnitDimension": "cost/M",
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 67551e36.",
+        "CommitDate": "2022-11-18T16:37:48+01:00"
       }
     },
     {
@@ -1026,9 +1026,9 @@
         ],
         "ParentUnitQuantity": "cost",
         "PersistableReference": "{\"ancestry\":\"cost.AUD cost\",\"type\":\"UM\"}",
-        "UnitDimension": "{AUD}",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
-        "CommitDate": "2022-11-17T08:59:33+01:00"
+        "UnitDimension": "cost",
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 67551e36.",
+        "CommitDate": "2022-11-18T16:37:48+01:00"
       }
     },
     {
@@ -1073,9 +1073,9 @@
         ],
         "ParentUnitQuantity": "cost",
         "PersistableReference": "{\"ancestry\":\"cost.AUD alternate cost\",\"type\":\"UM\"}",
-        "UnitDimension": "{AUD}",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
-        "CommitDate": "2022-11-17T08:59:33+01:00"
+        "UnitDimension": "cost",
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 67551e36.",
+        "CommitDate": "2022-11-18T16:37:48+01:00"
       }
     },
     {
@@ -1120,9 +1120,9 @@
         ],
         "ParentUnitQuantity": "cost",
         "PersistableReference": "{\"ancestry\":\"cost.AUD large cost\",\"type\":\"UM\"}",
-        "UnitDimension": "{AUD}",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
-        "CommitDate": "2022-11-17T08:59:33+01:00"
+        "UnitDimension": "cost",
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 67551e36.",
+        "CommitDate": "2022-11-18T16:37:48+01:00"
       }
     },
     {
@@ -1168,9 +1168,9 @@
         ],
         "ParentUnitQuantity": "cost/L3",
         "PersistableReference": "{\"ancestry\":\"cost/L3.AUD cost per volume\",\"type\":\"UM\"}",
-        "UnitDimension": "{AUD}/L3",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
-        "CommitDate": "2022-11-17T08:59:33+01:00"
+        "UnitDimension": "cost/L3",
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 67551e36.",
+        "CommitDate": "2022-11-18T16:37:48+01:00"
       }
     },
     {
@@ -1222,9 +1222,9 @@
         ],
         "ParentUnitQuantity": "cost/L3.cost per volume",
         "PersistableReference": "{\"ancestry\":\"cost/L3.cost per volume.AUD cost per standard volume\",\"type\":\"UM\"}",
-        "UnitDimension": "{AUD}/L3",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
-        "CommitDate": "2022-11-17T08:59:33+01:00"
+        "UnitDimension": "cost/L3",
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 67551e36.",
+        "CommitDate": "2022-11-18T16:37:48+01:00"
       }
     },
     {
@@ -1271,9 +1271,9 @@
         ],
         "ParentUnitQuantity": "cost/L3T",
         "PersistableReference": "{\"ancestry\":\"cost/L3T.AUD (cost per volume) per time\",\"type\":\"UM\"}",
-        "UnitDimension": "{AUD}/L3T",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
-        "CommitDate": "2022-11-17T08:59:33+01:00"
+        "UnitDimension": "cost/L3T",
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 67551e36.",
+        "CommitDate": "2022-11-18T16:37:48+01:00"
       }
     },
     {
@@ -1321,9 +1321,9 @@
         ],
         "ParentUnitQuantity": "costT2/L2M",
         "PersistableReference": "{\"ancestry\":\"costT2/L2M.AUD cost per energy\",\"type\":\"UM\"}",
-        "UnitDimension": "{AUD}T2/L2M",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
-        "CommitDate": "2022-11-17T08:59:33+01:00"
+        "UnitDimension": "costT2/L2M",
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 67551e36.",
+        "CommitDate": "2022-11-18T16:37:48+01:00"
       }
     },
     {
@@ -1368,9 +1368,9 @@
         ],
         "ParentUnitQuantity": "cost/T",
         "PersistableReference": "{\"ancestry\":\"cost/T.AUD cost per time\",\"type\":\"UM\"}",
-        "UnitDimension": "{AUD}/T",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
-        "CommitDate": "2022-11-17T08:59:33+01:00"
+        "UnitDimension": "cost/T",
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 67551e36.",
+        "CommitDate": "2022-11-18T16:37:48+01:00"
       }
     },
     {
@@ -1415,9 +1415,9 @@
         ],
         "ParentUnitQuantity": "cost/L",
         "PersistableReference": "{\"ancestry\":\"cost/L.AUD cost per length\",\"type\":\"UM\"}",
-        "UnitDimension": "{AUD}/L",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
-        "CommitDate": "2022-11-17T08:59:33+01:00"
+        "UnitDimension": "cost/L",
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 67551e36.",
+        "CommitDate": "2022-11-18T16:37:48+01:00"
       }
     },
     {
@@ -1463,9 +1463,9 @@
         ],
         "ParentUnitQuantity": "costT3/L2M",
         "PersistableReference": "{\"ancestry\":\"costT3/L2M.AUD cost per power\",\"type\":\"UM\"}",
-        "UnitDimension": "{AUD}T3/L2M",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
-        "CommitDate": "2022-11-17T08:59:33+01:00"
+        "UnitDimension": "costT3/L2M",
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 67551e36.",
+        "CommitDate": "2022-11-18T16:37:48+01:00"
       }
     },
     {
@@ -1511,9 +1511,9 @@
         ],
         "ParentUnitQuantity": "cost/M",
         "PersistableReference": "{\"ancestry\":\"cost/M.AUD cost per mass\",\"type\":\"UM\"}",
-        "UnitDimension": "{AUD}/M",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
-        "CommitDate": "2022-11-17T08:59:33+01:00"
+        "UnitDimension": "cost/M",
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 67551e36.",
+        "CommitDate": "2022-11-18T16:37:48+01:00"
       }
     },
     {
@@ -1558,9 +1558,9 @@
         ],
         "ParentUnitQuantity": "cost",
         "PersistableReference": "{\"ancestry\":\"cost.BRL cost\",\"type\":\"UM\"}",
-        "UnitDimension": "{BRL}",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
-        "CommitDate": "2022-11-17T08:59:33+01:00"
+        "UnitDimension": "cost",
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 67551e36.",
+        "CommitDate": "2022-11-18T16:37:48+01:00"
       }
     },
     {
@@ -1605,9 +1605,9 @@
         ],
         "ParentUnitQuantity": "cost",
         "PersistableReference": "{\"ancestry\":\"cost.BRL alternate cost\",\"type\":\"UM\"}",
-        "UnitDimension": "{BRL}",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
-        "CommitDate": "2022-11-17T08:59:33+01:00"
+        "UnitDimension": "cost",
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 67551e36.",
+        "CommitDate": "2022-11-18T16:37:48+01:00"
       }
     },
     {
@@ -1652,9 +1652,9 @@
         ],
         "ParentUnitQuantity": "cost",
         "PersistableReference": "{\"ancestry\":\"cost.BRL large cost\",\"type\":\"UM\"}",
-        "UnitDimension": "{BRL}",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
-        "CommitDate": "2022-11-17T08:59:33+01:00"
+        "UnitDimension": "cost",
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 67551e36.",
+        "CommitDate": "2022-11-18T16:37:48+01:00"
       }
     },
     {
@@ -1700,9 +1700,9 @@
         ],
         "ParentUnitQuantity": "cost/L3",
         "PersistableReference": "{\"ancestry\":\"cost/L3.BRL cost per volume\",\"type\":\"UM\"}",
-        "UnitDimension": "{BRL}/L3",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
-        "CommitDate": "2022-11-17T08:59:33+01:00"
+        "UnitDimension": "cost/L3",
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 67551e36.",
+        "CommitDate": "2022-11-18T16:37:48+01:00"
       }
     },
     {
@@ -1754,9 +1754,9 @@
         ],
         "ParentUnitQuantity": "cost/L3.cost per volume",
         "PersistableReference": "{\"ancestry\":\"cost/L3.cost per volume.BRL cost per standard volume\",\"type\":\"UM\"}",
-        "UnitDimension": "{BRL}/L3",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
-        "CommitDate": "2022-11-17T08:59:33+01:00"
+        "UnitDimension": "cost/L3",
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 67551e36.",
+        "CommitDate": "2022-11-18T16:37:48+01:00"
       }
     },
     {
@@ -1803,9 +1803,9 @@
         ],
         "ParentUnitQuantity": "cost/L3T",
         "PersistableReference": "{\"ancestry\":\"cost/L3T.BRL (cost per volume) per time\",\"type\":\"UM\"}",
-        "UnitDimension": "{BRL}/L3T",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
-        "CommitDate": "2022-11-17T08:59:33+01:00"
+        "UnitDimension": "cost/L3T",
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 67551e36.",
+        "CommitDate": "2022-11-18T16:37:48+01:00"
       }
     },
     {
@@ -1853,9 +1853,9 @@
         ],
         "ParentUnitQuantity": "costT2/L2M",
         "PersistableReference": "{\"ancestry\":\"costT2/L2M.BRL cost per energy\",\"type\":\"UM\"}",
-        "UnitDimension": "{BRL}T2/L2M",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
-        "CommitDate": "2022-11-17T08:59:33+01:00"
+        "UnitDimension": "costT2/L2M",
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 67551e36.",
+        "CommitDate": "2022-11-18T16:37:48+01:00"
       }
     },
     {
@@ -1900,9 +1900,9 @@
         ],
         "ParentUnitQuantity": "cost/T",
         "PersistableReference": "{\"ancestry\":\"cost/T.BRL cost per time\",\"type\":\"UM\"}",
-        "UnitDimension": "{BRL}/T",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
-        "CommitDate": "2022-11-17T08:59:33+01:00"
+        "UnitDimension": "cost/T",
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 67551e36.",
+        "CommitDate": "2022-11-18T16:37:48+01:00"
       }
     },
     {
@@ -1947,9 +1947,9 @@
         ],
         "ParentUnitQuantity": "cost/L",
         "PersistableReference": "{\"ancestry\":\"cost/L.BRL cost per length\",\"type\":\"UM\"}",
-        "UnitDimension": "{BRL}/L",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
-        "CommitDate": "2022-11-17T08:59:33+01:00"
+        "UnitDimension": "cost/L",
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 67551e36.",
+        "CommitDate": "2022-11-18T16:37:48+01:00"
       }
     },
     {
@@ -1995,9 +1995,9 @@
         ],
         "ParentUnitQuantity": "costT3/L2M",
         "PersistableReference": "{\"ancestry\":\"costT3/L2M.BRL cost per power\",\"type\":\"UM\"}",
-        "UnitDimension": "{BRL}T3/L2M",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
-        "CommitDate": "2022-11-17T08:59:33+01:00"
+        "UnitDimension": "costT3/L2M",
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 67551e36.",
+        "CommitDate": "2022-11-18T16:37:48+01:00"
       }
     },
     {
@@ -2043,9 +2043,9 @@
         ],
         "ParentUnitQuantity": "cost/M",
         "PersistableReference": "{\"ancestry\":\"cost/M.BRL cost per mass\",\"type\":\"UM\"}",
-        "UnitDimension": "{BRL}/M",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
-        "CommitDate": "2022-11-17T08:59:33+01:00"
+        "UnitDimension": "cost/M",
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 67551e36.",
+        "CommitDate": "2022-11-18T16:37:48+01:00"
       }
     },
     {
@@ -2090,9 +2090,9 @@
         ],
         "ParentUnitQuantity": "cost",
         "PersistableReference": "{\"ancestry\":\"cost.CAD cost\",\"type\":\"UM\"}",
-        "UnitDimension": "{CAD}",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
-        "CommitDate": "2022-11-17T08:59:33+01:00"
+        "UnitDimension": "cost",
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 67551e36.",
+        "CommitDate": "2022-11-18T16:37:48+01:00"
       }
     },
     {
@@ -2137,9 +2137,9 @@
         ],
         "ParentUnitQuantity": "cost",
         "PersistableReference": "{\"ancestry\":\"cost.CAD alternate cost\",\"type\":\"UM\"}",
-        "UnitDimension": "{CAD}",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
-        "CommitDate": "2022-11-17T08:59:33+01:00"
+        "UnitDimension": "cost",
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 67551e36.",
+        "CommitDate": "2022-11-18T16:37:48+01:00"
       }
     },
     {
@@ -2184,9 +2184,9 @@
         ],
         "ParentUnitQuantity": "cost",
         "PersistableReference": "{\"ancestry\":\"cost.CAD large cost\",\"type\":\"UM\"}",
-        "UnitDimension": "{CAD}",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
-        "CommitDate": "2022-11-17T08:59:33+01:00"
+        "UnitDimension": "cost",
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 67551e36.",
+        "CommitDate": "2022-11-18T16:37:48+01:00"
       }
     },
     {
@@ -2232,9 +2232,9 @@
         ],
         "ParentUnitQuantity": "cost/L3",
         "PersistableReference": "{\"ancestry\":\"cost/L3.CAD cost per volume\",\"type\":\"UM\"}",
-        "UnitDimension": "{CAD}/L3",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
-        "CommitDate": "2022-11-17T08:59:33+01:00"
+        "UnitDimension": "cost/L3",
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 67551e36.",
+        "CommitDate": "2022-11-18T16:37:48+01:00"
       }
     },
     {
@@ -2286,9 +2286,9 @@
         ],
         "ParentUnitQuantity": "cost/L3.cost per volume",
         "PersistableReference": "{\"ancestry\":\"cost/L3.cost per volume.CAD cost per standard volume\",\"type\":\"UM\"}",
-        "UnitDimension": "{CAD}/L3",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
-        "CommitDate": "2022-11-17T08:59:33+01:00"
+        "UnitDimension": "cost/L3",
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 67551e36.",
+        "CommitDate": "2022-11-18T16:37:48+01:00"
       }
     },
     {
@@ -2335,9 +2335,9 @@
         ],
         "ParentUnitQuantity": "cost/L3T",
         "PersistableReference": "{\"ancestry\":\"cost/L3T.CAD (cost per volume) per time\",\"type\":\"UM\"}",
-        "UnitDimension": "{CAD}/L3T",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
-        "CommitDate": "2022-11-17T08:59:33+01:00"
+        "UnitDimension": "cost/L3T",
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 67551e36.",
+        "CommitDate": "2022-11-18T16:37:48+01:00"
       }
     },
     {
@@ -2385,9 +2385,9 @@
         ],
         "ParentUnitQuantity": "costT2/L2M",
         "PersistableReference": "{\"ancestry\":\"costT2/L2M.CAD cost per energy\",\"type\":\"UM\"}",
-        "UnitDimension": "{CAD}T2/L2M",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
-        "CommitDate": "2022-11-17T08:59:33+01:00"
+        "UnitDimension": "costT2/L2M",
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 67551e36.",
+        "CommitDate": "2022-11-18T16:37:48+01:00"
       }
     },
     {
@@ -2432,9 +2432,9 @@
         ],
         "ParentUnitQuantity": "cost/T",
         "PersistableReference": "{\"ancestry\":\"cost/T.CAD cost per time\",\"type\":\"UM\"}",
-        "UnitDimension": "{CAD}/T",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
-        "CommitDate": "2022-11-17T08:59:33+01:00"
+        "UnitDimension": "cost/T",
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 67551e36.",
+        "CommitDate": "2022-11-18T16:37:48+01:00"
       }
     },
     {
@@ -2479,9 +2479,9 @@
         ],
         "ParentUnitQuantity": "cost/L",
         "PersistableReference": "{\"ancestry\":\"cost/L.CAD cost per length\",\"type\":\"UM\"}",
-        "UnitDimension": "{CAD}/L",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
-        "CommitDate": "2022-11-17T08:59:33+01:00"
+        "UnitDimension": "cost/L",
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 67551e36.",
+        "CommitDate": "2022-11-18T16:37:48+01:00"
       }
     },
     {
@@ -2527,9 +2527,9 @@
         ],
         "ParentUnitQuantity": "costT3/L2M",
         "PersistableReference": "{\"ancestry\":\"costT3/L2M.CAD cost per power\",\"type\":\"UM\"}",
-        "UnitDimension": "{CAD}T3/L2M",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
-        "CommitDate": "2022-11-17T08:59:33+01:00"
+        "UnitDimension": "costT3/L2M",
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 67551e36.",
+        "CommitDate": "2022-11-18T16:37:48+01:00"
       }
     },
     {
@@ -2575,9 +2575,9 @@
         ],
         "ParentUnitQuantity": "cost/M",
         "PersistableReference": "{\"ancestry\":\"cost/M.CAD cost per mass\",\"type\":\"UM\"}",
-        "UnitDimension": "{CAD}/M",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
-        "CommitDate": "2022-11-17T08:59:33+01:00"
+        "UnitDimension": "cost/M",
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 67551e36.",
+        "CommitDate": "2022-11-18T16:37:48+01:00"
       }
     },
     {
@@ -2622,9 +2622,9 @@
         ],
         "ParentUnitQuantity": "cost",
         "PersistableReference": "{\"ancestry\":\"cost.DKK cost\",\"type\":\"UM\"}",
-        "UnitDimension": "{DKK}",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
-        "CommitDate": "2022-11-17T08:59:33+01:00"
+        "UnitDimension": "cost",
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 67551e36.",
+        "CommitDate": "2022-11-18T16:37:48+01:00"
       }
     },
     {
@@ -2669,9 +2669,9 @@
         ],
         "ParentUnitQuantity": "cost",
         "PersistableReference": "{\"ancestry\":\"cost.DKK alternate cost\",\"type\":\"UM\"}",
-        "UnitDimension": "{DKK}",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
-        "CommitDate": "2022-11-17T08:59:33+01:00"
+        "UnitDimension": "cost",
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 67551e36.",
+        "CommitDate": "2022-11-18T16:37:48+01:00"
       }
     },
     {
@@ -2716,9 +2716,9 @@
         ],
         "ParentUnitQuantity": "cost",
         "PersistableReference": "{\"ancestry\":\"cost.DKK large cost\",\"type\":\"UM\"}",
-        "UnitDimension": "{DKK}",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
-        "CommitDate": "2022-11-17T08:59:33+01:00"
+        "UnitDimension": "cost",
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 67551e36.",
+        "CommitDate": "2022-11-18T16:37:48+01:00"
       }
     },
     {
@@ -2764,9 +2764,9 @@
         ],
         "ParentUnitQuantity": "cost/L3",
         "PersistableReference": "{\"ancestry\":\"cost/L3.DKK cost per volume\",\"type\":\"UM\"}",
-        "UnitDimension": "{DKK}/L3",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
-        "CommitDate": "2022-11-17T08:59:33+01:00"
+        "UnitDimension": "cost/L3",
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 67551e36.",
+        "CommitDate": "2022-11-18T16:37:48+01:00"
       }
     },
     {
@@ -2818,9 +2818,9 @@
         ],
         "ParentUnitQuantity": "cost/L3.cost per volume",
         "PersistableReference": "{\"ancestry\":\"cost/L3.cost per volume.DKK cost per standard volume\",\"type\":\"UM\"}",
-        "UnitDimension": "{DKK}/L3",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
-        "CommitDate": "2022-11-17T08:59:33+01:00"
+        "UnitDimension": "cost/L3",
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 67551e36.",
+        "CommitDate": "2022-11-18T16:37:48+01:00"
       }
     },
     {
@@ -2867,9 +2867,9 @@
         ],
         "ParentUnitQuantity": "cost/L3T",
         "PersistableReference": "{\"ancestry\":\"cost/L3T.DKK (cost per volume) per time\",\"type\":\"UM\"}",
-        "UnitDimension": "{DKK}/L3T",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
-        "CommitDate": "2022-11-17T08:59:33+01:00"
+        "UnitDimension": "cost/L3T",
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 67551e36.",
+        "CommitDate": "2022-11-18T16:37:48+01:00"
       }
     },
     {
@@ -2917,9 +2917,9 @@
         ],
         "ParentUnitQuantity": "costT2/L2M",
         "PersistableReference": "{\"ancestry\":\"costT2/L2M.DKK cost per energy\",\"type\":\"UM\"}",
-        "UnitDimension": "{DKK}T2/L2M",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
-        "CommitDate": "2022-11-17T08:59:33+01:00"
+        "UnitDimension": "costT2/L2M",
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 67551e36.",
+        "CommitDate": "2022-11-18T16:37:48+01:00"
       }
     },
     {
@@ -2964,9 +2964,9 @@
         ],
         "ParentUnitQuantity": "cost/T",
         "PersistableReference": "{\"ancestry\":\"cost/T.DKK cost per time\",\"type\":\"UM\"}",
-        "UnitDimension": "{DKK}/T",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
-        "CommitDate": "2022-11-17T08:59:33+01:00"
+        "UnitDimension": "cost/T",
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 67551e36.",
+        "CommitDate": "2022-11-18T16:37:48+01:00"
       }
     },
     {
@@ -3011,9 +3011,9 @@
         ],
         "ParentUnitQuantity": "cost/L",
         "PersistableReference": "{\"ancestry\":\"cost/L.DKK cost per length\",\"type\":\"UM\"}",
-        "UnitDimension": "{DKK}/L",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
-        "CommitDate": "2022-11-17T08:59:33+01:00"
+        "UnitDimension": "cost/L",
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 67551e36.",
+        "CommitDate": "2022-11-18T16:37:48+01:00"
       }
     },
     {
@@ -3059,9 +3059,9 @@
         ],
         "ParentUnitQuantity": "costT3/L2M",
         "PersistableReference": "{\"ancestry\":\"costT3/L2M.DKK cost per power\",\"type\":\"UM\"}",
-        "UnitDimension": "{DKK}T3/L2M",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
-        "CommitDate": "2022-11-17T08:59:33+01:00"
+        "UnitDimension": "costT3/L2M",
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 67551e36.",
+        "CommitDate": "2022-11-18T16:37:48+01:00"
       }
     },
     {
@@ -3107,9 +3107,9 @@
         ],
         "ParentUnitQuantity": "cost/M",
         "PersistableReference": "{\"ancestry\":\"cost/M.DKK cost per mass\",\"type\":\"UM\"}",
-        "UnitDimension": "{DKK}/M",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
-        "CommitDate": "2022-11-17T08:59:33+01:00"
+        "UnitDimension": "cost/M",
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 67551e36.",
+        "CommitDate": "2022-11-18T16:37:48+01:00"
       }
     },
     {
@@ -3154,9 +3154,9 @@
         ],
         "ParentUnitQuantity": "cost",
         "PersistableReference": "{\"ancestry\":\"cost.EUR cost\",\"type\":\"UM\"}",
-        "UnitDimension": "{EUR}",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
-        "CommitDate": "2022-11-17T08:59:33+01:00"
+        "UnitDimension": "cost",
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 67551e36.",
+        "CommitDate": "2022-11-18T16:37:48+01:00"
       }
     },
     {
@@ -3201,9 +3201,9 @@
         ],
         "ParentUnitQuantity": "cost",
         "PersistableReference": "{\"ancestry\":\"cost.EUR alternate cost\",\"type\":\"UM\"}",
-        "UnitDimension": "{EUR}",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
-        "CommitDate": "2022-11-17T08:59:33+01:00"
+        "UnitDimension": "cost",
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 67551e36.",
+        "CommitDate": "2022-11-18T16:37:48+01:00"
       }
     },
     {
@@ -3248,9 +3248,9 @@
         ],
         "ParentUnitQuantity": "cost",
         "PersistableReference": "{\"ancestry\":\"cost.EUR large cost\",\"type\":\"UM\"}",
-        "UnitDimension": "{EUR}",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
-        "CommitDate": "2022-11-17T08:59:33+01:00"
+        "UnitDimension": "cost",
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 67551e36.",
+        "CommitDate": "2022-11-18T16:37:48+01:00"
       }
     },
     {
@@ -3296,9 +3296,9 @@
         ],
         "ParentUnitQuantity": "cost/L3",
         "PersistableReference": "{\"ancestry\":\"cost/L3.EUR cost per volume\",\"type\":\"UM\"}",
-        "UnitDimension": "{EUR}/L3",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
-        "CommitDate": "2022-11-17T08:59:33+01:00"
+        "UnitDimension": "cost/L3",
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 67551e36.",
+        "CommitDate": "2022-11-18T16:37:48+01:00"
       }
     },
     {
@@ -3350,9 +3350,9 @@
         ],
         "ParentUnitQuantity": "cost/L3.cost per volume",
         "PersistableReference": "{\"ancestry\":\"cost/L3.cost per volume.EUR cost per standard volume\",\"type\":\"UM\"}",
-        "UnitDimension": "{EUR}/L3",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
-        "CommitDate": "2022-11-17T08:59:33+01:00"
+        "UnitDimension": "cost/L3",
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 67551e36.",
+        "CommitDate": "2022-11-18T16:37:48+01:00"
       }
     },
     {
@@ -3399,9 +3399,9 @@
         ],
         "ParentUnitQuantity": "cost/L3T",
         "PersistableReference": "{\"ancestry\":\"cost/L3T.EUR (cost per volume) per time\",\"type\":\"UM\"}",
-        "UnitDimension": "{EUR}/L3T",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
-        "CommitDate": "2022-11-17T08:59:33+01:00"
+        "UnitDimension": "cost/L3T",
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 67551e36.",
+        "CommitDate": "2022-11-18T16:37:48+01:00"
       }
     },
     {
@@ -3449,9 +3449,9 @@
         ],
         "ParentUnitQuantity": "costT2/L2M",
         "PersistableReference": "{\"ancestry\":\"costT2/L2M.EUR cost per energy\",\"type\":\"UM\"}",
-        "UnitDimension": "{EUR}T2/L2M",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
-        "CommitDate": "2022-11-17T08:59:33+01:00"
+        "UnitDimension": "costT2/L2M",
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 67551e36.",
+        "CommitDate": "2022-11-18T16:37:48+01:00"
       }
     },
     {
@@ -3496,9 +3496,9 @@
         ],
         "ParentUnitQuantity": "cost/T",
         "PersistableReference": "{\"ancestry\":\"cost/T.EUR cost per time\",\"type\":\"UM\"}",
-        "UnitDimension": "{EUR}/T",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
-        "CommitDate": "2022-11-17T08:59:33+01:00"
+        "UnitDimension": "cost/T",
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 67551e36.",
+        "CommitDate": "2022-11-18T16:37:48+01:00"
       }
     },
     {
@@ -3543,9 +3543,9 @@
         ],
         "ParentUnitQuantity": "cost/L",
         "PersistableReference": "{\"ancestry\":\"cost/L.EUR cost per length\",\"type\":\"UM\"}",
-        "UnitDimension": "{EUR}/L",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
-        "CommitDate": "2022-11-17T08:59:33+01:00"
+        "UnitDimension": "cost/L",
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 67551e36.",
+        "CommitDate": "2022-11-18T16:37:48+01:00"
       }
     },
     {
@@ -3591,9 +3591,9 @@
         ],
         "ParentUnitQuantity": "costT3/L2M",
         "PersistableReference": "{\"ancestry\":\"costT3/L2M.EUR cost per power\",\"type\":\"UM\"}",
-        "UnitDimension": "{EUR}T3/L2M",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
-        "CommitDate": "2022-11-17T08:59:33+01:00"
+        "UnitDimension": "costT3/L2M",
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 67551e36.",
+        "CommitDate": "2022-11-18T16:37:48+01:00"
       }
     },
     {
@@ -3639,9 +3639,9 @@
         ],
         "ParentUnitQuantity": "cost/M",
         "PersistableReference": "{\"ancestry\":\"cost/M.EUR cost per mass\",\"type\":\"UM\"}",
-        "UnitDimension": "{EUR}/M",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
-        "CommitDate": "2022-11-17T08:59:33+01:00"
+        "UnitDimension": "cost/M",
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 67551e36.",
+        "CommitDate": "2022-11-18T16:37:48+01:00"
       }
     },
     {
@@ -3686,9 +3686,9 @@
         ],
         "ParentUnitQuantity": "cost",
         "PersistableReference": "{\"ancestry\":\"cost.GBP cost\",\"type\":\"UM\"}",
-        "UnitDimension": "{GBP}",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
-        "CommitDate": "2022-11-17T08:59:33+01:00"
+        "UnitDimension": "cost",
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 67551e36.",
+        "CommitDate": "2022-11-18T16:37:48+01:00"
       }
     },
     {
@@ -3733,9 +3733,9 @@
         ],
         "ParentUnitQuantity": "cost",
         "PersistableReference": "{\"ancestry\":\"cost.GBP alternate cost\",\"type\":\"UM\"}",
-        "UnitDimension": "{GBP}",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
-        "CommitDate": "2022-11-17T08:59:33+01:00"
+        "UnitDimension": "cost",
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 67551e36.",
+        "CommitDate": "2022-11-18T16:37:48+01:00"
       }
     },
     {
@@ -3780,9 +3780,9 @@
         ],
         "ParentUnitQuantity": "cost",
         "PersistableReference": "{\"ancestry\":\"cost.GBP large cost\",\"type\":\"UM\"}",
-        "UnitDimension": "{GBP}",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
-        "CommitDate": "2022-11-17T08:59:33+01:00"
+        "UnitDimension": "cost",
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 67551e36.",
+        "CommitDate": "2022-11-18T16:37:48+01:00"
       }
     },
     {
@@ -3828,9 +3828,9 @@
         ],
         "ParentUnitQuantity": "cost/L3",
         "PersistableReference": "{\"ancestry\":\"cost/L3.GBP cost per volume\",\"type\":\"UM\"}",
-        "UnitDimension": "{GBP}/L3",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
-        "CommitDate": "2022-11-17T08:59:33+01:00"
+        "UnitDimension": "cost/L3",
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 67551e36.",
+        "CommitDate": "2022-11-18T16:37:48+01:00"
       }
     },
     {
@@ -3882,9 +3882,9 @@
         ],
         "ParentUnitQuantity": "cost/L3.cost per volume",
         "PersistableReference": "{\"ancestry\":\"cost/L3.cost per volume.GBP cost per standard volume\",\"type\":\"UM\"}",
-        "UnitDimension": "{GBP}/L3",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
-        "CommitDate": "2022-11-17T08:59:33+01:00"
+        "UnitDimension": "cost/L3",
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 67551e36.",
+        "CommitDate": "2022-11-18T16:37:48+01:00"
       }
     },
     {
@@ -3931,9 +3931,9 @@
         ],
         "ParentUnitQuantity": "cost/L3T",
         "PersistableReference": "{\"ancestry\":\"cost/L3T.GBP (cost per volume) per time\",\"type\":\"UM\"}",
-        "UnitDimension": "{GBP}/L3T",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
-        "CommitDate": "2022-11-17T08:59:33+01:00"
+        "UnitDimension": "cost/L3T",
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 67551e36.",
+        "CommitDate": "2022-11-18T16:37:48+01:00"
       }
     },
     {
@@ -3981,9 +3981,9 @@
         ],
         "ParentUnitQuantity": "costT2/L2M",
         "PersistableReference": "{\"ancestry\":\"costT2/L2M.GBP cost per energy\",\"type\":\"UM\"}",
-        "UnitDimension": "{GBP}T2/L2M",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
-        "CommitDate": "2022-11-17T08:59:33+01:00"
+        "UnitDimension": "costT2/L2M",
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 67551e36.",
+        "CommitDate": "2022-11-18T16:37:48+01:00"
       }
     },
     {
@@ -4028,9 +4028,9 @@
         ],
         "ParentUnitQuantity": "cost/T",
         "PersistableReference": "{\"ancestry\":\"cost/T.GBP cost per time\",\"type\":\"UM\"}",
-        "UnitDimension": "{GBP}/T",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
-        "CommitDate": "2022-11-17T08:59:33+01:00"
+        "UnitDimension": "cost/T",
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 67551e36.",
+        "CommitDate": "2022-11-18T16:37:48+01:00"
       }
     },
     {
@@ -4075,9 +4075,9 @@
         ],
         "ParentUnitQuantity": "cost/L",
         "PersistableReference": "{\"ancestry\":\"cost/L.GBP cost per length\",\"type\":\"UM\"}",
-        "UnitDimension": "{GBP}/L",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
-        "CommitDate": "2022-11-17T08:59:33+01:00"
+        "UnitDimension": "cost/L",
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 67551e36.",
+        "CommitDate": "2022-11-18T16:37:48+01:00"
       }
     },
     {
@@ -4123,9 +4123,9 @@
         ],
         "ParentUnitQuantity": "costT3/L2M",
         "PersistableReference": "{\"ancestry\":\"costT3/L2M.GBP cost per power\",\"type\":\"UM\"}",
-        "UnitDimension": "{GBP}T3/L2M",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
-        "CommitDate": "2022-11-17T08:59:33+01:00"
+        "UnitDimension": "costT3/L2M",
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 67551e36.",
+        "CommitDate": "2022-11-18T16:37:48+01:00"
       }
     },
     {
@@ -4171,9 +4171,9 @@
         ],
         "ParentUnitQuantity": "cost/M",
         "PersistableReference": "{\"ancestry\":\"cost/M.GBP cost per mass\",\"type\":\"UM\"}",
-        "UnitDimension": "{GBP}/M",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
-        "CommitDate": "2022-11-17T08:59:33+01:00"
+        "UnitDimension": "cost/M",
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 67551e36.",
+        "CommitDate": "2022-11-18T16:37:48+01:00"
       }
     },
     {
@@ -4218,9 +4218,9 @@
         ],
         "ParentUnitQuantity": "cost",
         "PersistableReference": "{\"ancestry\":\"cost.NOK cost\",\"type\":\"UM\"}",
-        "UnitDimension": "{NOK}",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
-        "CommitDate": "2022-11-17T08:59:33+01:00"
+        "UnitDimension": "cost",
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 67551e36.",
+        "CommitDate": "2022-11-18T16:37:48+01:00"
       }
     },
     {
@@ -4265,9 +4265,9 @@
         ],
         "ParentUnitQuantity": "cost",
         "PersistableReference": "{\"ancestry\":\"cost.NOK alternate cost\",\"type\":\"UM\"}",
-        "UnitDimension": "{NOK}",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
-        "CommitDate": "2022-11-17T08:59:33+01:00"
+        "UnitDimension": "cost",
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 67551e36.",
+        "CommitDate": "2022-11-18T16:37:48+01:00"
       }
     },
     {
@@ -4312,9 +4312,9 @@
         ],
         "ParentUnitQuantity": "cost",
         "PersistableReference": "{\"ancestry\":\"cost.NOK large cost\",\"type\":\"UM\"}",
-        "UnitDimension": "{NOK}",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
-        "CommitDate": "2022-11-17T08:59:33+01:00"
+        "UnitDimension": "cost",
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 67551e36.",
+        "CommitDate": "2022-11-18T16:37:48+01:00"
       }
     },
     {
@@ -4360,9 +4360,9 @@
         ],
         "ParentUnitQuantity": "cost/L3",
         "PersistableReference": "{\"ancestry\":\"cost/L3.NOK cost per volume\",\"type\":\"UM\"}",
-        "UnitDimension": "{NOK}/L3",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
-        "CommitDate": "2022-11-17T08:59:33+01:00"
+        "UnitDimension": "cost/L3",
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 67551e36.",
+        "CommitDate": "2022-11-18T16:37:48+01:00"
       }
     },
     {
@@ -4414,9 +4414,9 @@
         ],
         "ParentUnitQuantity": "cost/L3.cost per volume",
         "PersistableReference": "{\"ancestry\":\"cost/L3.cost per volume.NOK cost per standard volume\",\"type\":\"UM\"}",
-        "UnitDimension": "{NOK}/L3",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
-        "CommitDate": "2022-11-17T08:59:33+01:00"
+        "UnitDimension": "cost/L3",
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 67551e36.",
+        "CommitDate": "2022-11-18T16:37:48+01:00"
       }
     },
     {
@@ -4463,9 +4463,9 @@
         ],
         "ParentUnitQuantity": "cost/L3T",
         "PersistableReference": "{\"ancestry\":\"cost/L3T.NOK (cost per volume) per time\",\"type\":\"UM\"}",
-        "UnitDimension": "{NOK}/L3T",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
-        "CommitDate": "2022-11-17T08:59:33+01:00"
+        "UnitDimension": "cost/L3T",
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 67551e36.",
+        "CommitDate": "2022-11-18T16:37:48+01:00"
       }
     },
     {
@@ -4513,9 +4513,9 @@
         ],
         "ParentUnitQuantity": "costT2/L2M",
         "PersistableReference": "{\"ancestry\":\"costT2/L2M.NOK cost per energy\",\"type\":\"UM\"}",
-        "UnitDimension": "{NOK}T2/L2M",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
-        "CommitDate": "2022-11-17T08:59:33+01:00"
+        "UnitDimension": "costT2/L2M",
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 67551e36.",
+        "CommitDate": "2022-11-18T16:37:48+01:00"
       }
     },
     {
@@ -4560,9 +4560,9 @@
         ],
         "ParentUnitQuantity": "cost/T",
         "PersistableReference": "{\"ancestry\":\"cost/T.NOK cost per time\",\"type\":\"UM\"}",
-        "UnitDimension": "{NOK}/T",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
-        "CommitDate": "2022-11-17T08:59:33+01:00"
+        "UnitDimension": "cost/T",
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 67551e36.",
+        "CommitDate": "2022-11-18T16:37:48+01:00"
       }
     },
     {
@@ -4607,9 +4607,9 @@
         ],
         "ParentUnitQuantity": "cost/L",
         "PersistableReference": "{\"ancestry\":\"cost/L.NOK cost per length\",\"type\":\"UM\"}",
-        "UnitDimension": "{NOK}/L",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
-        "CommitDate": "2022-11-17T08:59:33+01:00"
+        "UnitDimension": "cost/L",
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 67551e36.",
+        "CommitDate": "2022-11-18T16:37:48+01:00"
       }
     },
     {
@@ -4655,9 +4655,9 @@
         ],
         "ParentUnitQuantity": "costT3/L2M",
         "PersistableReference": "{\"ancestry\":\"costT3/L2M.NOK cost per power\",\"type\":\"UM\"}",
-        "UnitDimension": "{NOK}T3/L2M",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
-        "CommitDate": "2022-11-17T08:59:33+01:00"
+        "UnitDimension": "costT3/L2M",
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 67551e36.",
+        "CommitDate": "2022-11-18T16:37:48+01:00"
       }
     },
     {
@@ -4703,9 +4703,9 @@
         ],
         "ParentUnitQuantity": "cost/M",
         "PersistableReference": "{\"ancestry\":\"cost/M.NOK cost per mass\",\"type\":\"UM\"}",
-        "UnitDimension": "{NOK}/M",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
-        "CommitDate": "2022-11-17T08:59:33+01:00"
+        "UnitDimension": "cost/M",
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 67551e36.",
+        "CommitDate": "2022-11-18T16:37:48+01:00"
       }
     },
     {
@@ -4750,9 +4750,9 @@
         ],
         "ParentUnitQuantity": "cost",
         "PersistableReference": "{\"ancestry\":\"cost.RUB cost\",\"type\":\"UM\"}",
-        "UnitDimension": "{RUB}",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
-        "CommitDate": "2022-11-17T08:59:33+01:00"
+        "UnitDimension": "cost",
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 67551e36.",
+        "CommitDate": "2022-11-18T16:37:48+01:00"
       }
     },
     {
@@ -4797,9 +4797,9 @@
         ],
         "ParentUnitQuantity": "cost",
         "PersistableReference": "{\"ancestry\":\"cost.RUB alternate cost\",\"type\":\"UM\"}",
-        "UnitDimension": "{RUB}",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
-        "CommitDate": "2022-11-17T08:59:33+01:00"
+        "UnitDimension": "cost",
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 67551e36.",
+        "CommitDate": "2022-11-18T16:37:48+01:00"
       }
     },
     {
@@ -4844,9 +4844,9 @@
         ],
         "ParentUnitQuantity": "cost",
         "PersistableReference": "{\"ancestry\":\"cost.RUB large cost\",\"type\":\"UM\"}",
-        "UnitDimension": "{RUB}",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
-        "CommitDate": "2022-11-17T08:59:33+01:00"
+        "UnitDimension": "cost",
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 67551e36.",
+        "CommitDate": "2022-11-18T16:37:48+01:00"
       }
     },
     {
@@ -4892,9 +4892,9 @@
         ],
         "ParentUnitQuantity": "cost/L3",
         "PersistableReference": "{\"ancestry\":\"cost/L3.RUB cost per volume\",\"type\":\"UM\"}",
-        "UnitDimension": "{RUB}/L3",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
-        "CommitDate": "2022-11-17T08:59:33+01:00"
+        "UnitDimension": "cost/L3",
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 67551e36.",
+        "CommitDate": "2022-11-18T16:37:48+01:00"
       }
     },
     {
@@ -4946,9 +4946,9 @@
         ],
         "ParentUnitQuantity": "cost/L3.cost per volume",
         "PersistableReference": "{\"ancestry\":\"cost/L3.cost per volume.RUB cost per standard volume\",\"type\":\"UM\"}",
-        "UnitDimension": "{RUB}/L3",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
-        "CommitDate": "2022-11-17T08:59:33+01:00"
+        "UnitDimension": "cost/L3",
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 67551e36.",
+        "CommitDate": "2022-11-18T16:37:48+01:00"
       }
     },
     {
@@ -4995,9 +4995,9 @@
         ],
         "ParentUnitQuantity": "cost/L3T",
         "PersistableReference": "{\"ancestry\":\"cost/L3T.RUB (cost per volume) per time\",\"type\":\"UM\"}",
-        "UnitDimension": "{RUB}/L3T",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
-        "CommitDate": "2022-11-17T08:59:33+01:00"
+        "UnitDimension": "cost/L3T",
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 67551e36.",
+        "CommitDate": "2022-11-18T16:37:48+01:00"
       }
     },
     {
@@ -5045,9 +5045,9 @@
         ],
         "ParentUnitQuantity": "costT2/L2M",
         "PersistableReference": "{\"ancestry\":\"costT2/L2M.RUB cost per energy\",\"type\":\"UM\"}",
-        "UnitDimension": "{RUB}T2/L2M",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
-        "CommitDate": "2022-11-17T08:59:33+01:00"
+        "UnitDimension": "costT2/L2M",
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 67551e36.",
+        "CommitDate": "2022-11-18T16:37:48+01:00"
       }
     },
     {
@@ -5092,9 +5092,9 @@
         ],
         "ParentUnitQuantity": "cost/T",
         "PersistableReference": "{\"ancestry\":\"cost/T.RUB cost per time\",\"type\":\"UM\"}",
-        "UnitDimension": "{RUB}/T",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
-        "CommitDate": "2022-11-17T08:59:33+01:00"
+        "UnitDimension": "cost/T",
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 67551e36.",
+        "CommitDate": "2022-11-18T16:37:48+01:00"
       }
     },
     {
@@ -5139,9 +5139,9 @@
         ],
         "ParentUnitQuantity": "cost/L",
         "PersistableReference": "{\"ancestry\":\"cost/L.RUB cost per length\",\"type\":\"UM\"}",
-        "UnitDimension": "{RUB}/L",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
-        "CommitDate": "2022-11-17T08:59:33+01:00"
+        "UnitDimension": "cost/L",
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 67551e36.",
+        "CommitDate": "2022-11-18T16:37:48+01:00"
       }
     },
     {
@@ -5187,9 +5187,9 @@
         ],
         "ParentUnitQuantity": "costT3/L2M",
         "PersistableReference": "{\"ancestry\":\"costT3/L2M.RUB cost per power\",\"type\":\"UM\"}",
-        "UnitDimension": "{RUB}T3/L2M",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
-        "CommitDate": "2022-11-17T08:59:33+01:00"
+        "UnitDimension": "costT3/L2M",
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 67551e36.",
+        "CommitDate": "2022-11-18T16:37:48+01:00"
       }
     },
     {
@@ -5235,9 +5235,9 @@
         ],
         "ParentUnitQuantity": "cost/M",
         "PersistableReference": "{\"ancestry\":\"cost/M.RUB cost per mass\",\"type\":\"UM\"}",
-        "UnitDimension": "{RUB}/M",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
-        "CommitDate": "2022-11-17T08:59:33+01:00"
+        "UnitDimension": "cost/M",
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 67551e36.",
+        "CommitDate": "2022-11-18T16:37:48+01:00"
       }
     },
     {
@@ -5282,9 +5282,9 @@
         ],
         "ParentUnitQuantity": "cost",
         "PersistableReference": "{\"ancestry\":\"cost.USD cost\",\"type\":\"UM\"}",
-        "UnitDimension": "{USD}",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
-        "CommitDate": "2022-11-17T08:59:33+01:00"
+        "UnitDimension": "cost",
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 67551e36.",
+        "CommitDate": "2022-11-18T16:37:48+01:00"
       }
     },
     {
@@ -5329,9 +5329,9 @@
         ],
         "ParentUnitQuantity": "cost",
         "PersistableReference": "{\"ancestry\":\"cost.USD alternate cost\",\"type\":\"UM\"}",
-        "UnitDimension": "{USD}",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
-        "CommitDate": "2022-11-17T08:59:33+01:00"
+        "UnitDimension": "cost",
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 67551e36.",
+        "CommitDate": "2022-11-18T16:37:48+01:00"
       }
     },
     {
@@ -5376,9 +5376,9 @@
         ],
         "ParentUnitQuantity": "cost",
         "PersistableReference": "{\"ancestry\":\"cost.USD large cost\",\"type\":\"UM\"}",
-        "UnitDimension": "{USD}",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
-        "CommitDate": "2022-11-17T08:59:33+01:00"
+        "UnitDimension": "cost",
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 67551e36.",
+        "CommitDate": "2022-11-18T16:37:48+01:00"
       }
     },
     {
@@ -5424,9 +5424,9 @@
         ],
         "ParentUnitQuantity": "cost/L3",
         "PersistableReference": "{\"ancestry\":\"cost/L3.USD cost per volume\",\"type\":\"UM\"}",
-        "UnitDimension": "{USD}/L3",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
-        "CommitDate": "2022-11-17T08:59:33+01:00"
+        "UnitDimension": "cost/L3",
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 67551e36.",
+        "CommitDate": "2022-11-18T16:37:48+01:00"
       }
     },
     {
@@ -5478,9 +5478,9 @@
         ],
         "ParentUnitQuantity": "cost/L3.cost per volume",
         "PersistableReference": "{\"ancestry\":\"cost/L3.cost per volume.USD cost per standard volume\",\"type\":\"UM\"}",
-        "UnitDimension": "{USD}/L3",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
-        "CommitDate": "2022-11-17T08:59:33+01:00"
+        "UnitDimension": "cost/L3",
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 67551e36.",
+        "CommitDate": "2022-11-18T16:37:48+01:00"
       }
     },
     {
@@ -5527,9 +5527,9 @@
         ],
         "ParentUnitQuantity": "cost/L3T",
         "PersistableReference": "{\"ancestry\":\"cost/L3T.USD (cost per volume) per time\",\"type\":\"UM\"}",
-        "UnitDimension": "{USD}/L3T",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
-        "CommitDate": "2022-11-17T08:59:33+01:00"
+        "UnitDimension": "cost/L3T",
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 67551e36.",
+        "CommitDate": "2022-11-18T16:37:48+01:00"
       }
     },
     {
@@ -5577,9 +5577,9 @@
         ],
         "ParentUnitQuantity": "costT2/L2M",
         "PersistableReference": "{\"ancestry\":\"costT2/L2M.USD cost per energy\",\"type\":\"UM\"}",
-        "UnitDimension": "{USD}T2/L2M",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
-        "CommitDate": "2022-11-17T08:59:33+01:00"
+        "UnitDimension": "costT2/L2M",
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 67551e36.",
+        "CommitDate": "2022-11-18T16:37:48+01:00"
       }
     },
     {
@@ -5624,9 +5624,9 @@
         ],
         "ParentUnitQuantity": "cost/T",
         "PersistableReference": "{\"ancestry\":\"cost/T.USD cost per time\",\"type\":\"UM\"}",
-        "UnitDimension": "{USD}/T",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
-        "CommitDate": "2022-11-17T08:59:33+01:00"
+        "UnitDimension": "cost/T",
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 67551e36.",
+        "CommitDate": "2022-11-18T16:37:48+01:00"
       }
     },
     {
@@ -5671,9 +5671,9 @@
         ],
         "ParentUnitQuantity": "cost/L",
         "PersistableReference": "{\"ancestry\":\"cost/L.USD cost per length\",\"type\":\"UM\"}",
-        "UnitDimension": "{USD}/L",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
-        "CommitDate": "2022-11-17T08:59:33+01:00"
+        "UnitDimension": "cost/L",
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 67551e36.",
+        "CommitDate": "2022-11-18T16:37:48+01:00"
       }
     },
     {
@@ -5719,9 +5719,9 @@
         ],
         "ParentUnitQuantity": "costT3/L2M",
         "PersistableReference": "{\"ancestry\":\"costT3/L2M.USD cost per power\",\"type\":\"UM\"}",
-        "UnitDimension": "{USD}T3/L2M",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
-        "CommitDate": "2022-11-17T08:59:33+01:00"
+        "UnitDimension": "costT3/L2M",
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 67551e36.",
+        "CommitDate": "2022-11-18T16:37:48+01:00"
       }
     },
     {
@@ -5767,9 +5767,9 @@
         ],
         "ParentUnitQuantity": "cost/M",
         "PersistableReference": "{\"ancestry\":\"cost/M.USD cost per mass\",\"type\":\"UM\"}",
-        "UnitDimension": "{USD}/M",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
-        "CommitDate": "2022-11-17T08:59:33+01:00"
+        "UnitDimension": "cost/M",
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 67551e36.",
+        "CommitDate": "2022-11-18T16:37:48+01:00"
       }
     }
   ]
