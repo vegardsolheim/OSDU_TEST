@@ -168,7 +168,6 @@ class UnitQuantityGenerator(object):
         return cell
 
 
-
 class CostUnitSpreadsheet(object):
     COST_UNITS = 'UnitOfMeasure.1.0.0.CostUnits'
     COST_QTY_S = 'UnitQuantity.1.0.0.CostUnits'
