@@ -124,6 +124,7 @@ class Constants(object):
     REGENERATE = 'Regenerate'
     CHANGES_SINCE = 'Changes since:'
     PPDM_URL_NOTE = 'PPDM Association URL<br>_(Requires a PPDM member or guest account)_'
+    PPDM_URL_EXT = 'PPDM Reference'
 
     def __init__(self):
         value = os.getenv('SRN_NAMESPACE')
@@ -170,8 +171,7 @@ class Constants(object):
     @staticmethod
     def kind_to_id_prefix(kind: str) -> str:
         e_name = ':'.join(kind.split(':')[:-1])
-        e_name = e_name.replace(Constants.SCHEMA_AUTHORITY_SOURCE, Constants.SRN_NAMESPACE_PREFIX)
-        return e_name
+        return e_name.replace(Constants.SCHEMA_AUTHORITY_SOURCE, Constants.SRN_NAMESPACE_PREFIX)
 
     @staticmethod
     def load_json(file_path: str):
@@ -798,7 +798,10 @@ class PPDMWorkbook(object):
                     if value == self.ADMIN_ONLY:
                         break
                     if value.startswith('https://'):
-                        urls.extend(value.split('\n'))
+                        candidates = value.split('\n')
+                        for candidate in candidates:
+                            if candidate not in urls:
+                                urls.append(candidate)
                     if value in self.META_KEYS:
                         key = value
                     elif key is not None and value != '':
@@ -1878,13 +1881,11 @@ class ManifestGenerator(object):
         wb_link = [Constants.ARROW_LINK.format(wb_name, r_p)]
         key = wb_name.replace(self.XLSX_EXTENSION, '')
         if key in url_lookup:
-            wb_link.extend(
-                Constants.ARROW_LINK.format(
-                    Constants.PPDM_URL_NOTE, link.replace(' ', '%20')
-                )
-                for link in url_lookup.get(key, [])
-            )
-
+            for link in url_lookup.get(key, []):
+                if 'ppdm.org' in link:  # only these URLs require the note
+                    wb_link.append(Constants.ARROW_LINK.format(Constants.PPDM_URL_NOTE, link.replace(' ', '%20')))
+                else:  # external reference URL
+                    wb_link.append(Constants.ARROW_LINK.format(Constants.PPDM_URL_EXT, link.replace(' ', '%20')))
         return '<br>&nbsp;&nbsp;&nbsp;&nbsp;'.join(wb_link)
 
     def __get_json_manifests_links(self, d: dict) -> str:
