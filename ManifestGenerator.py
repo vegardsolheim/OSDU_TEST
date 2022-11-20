@@ -152,9 +152,20 @@ class Constants(object):
     @staticmethod
     def file_to_kind(path: str) -> str:
         name = os.path.splitext(os.path.basename(path))[0]
+        if '.' not in name:
+            return name  # this is an exceptional file, return as is
+        if not name.split('.')[-1].isdigit():
+            name = '.'.join(name.split('.')[:-1])
         e_name = '.'.join(name.split('.')[:-3])
         version = '.'.join(name.split('.')[-3:])
         return f'reference-data--{e_name}:{version}'
+
+    @staticmethod
+    def base_type(path: str) -> str:
+        name = os.path.splitext(os.path.basename(path))[0]
+        if not name.split('.')[-1].isdigit():
+            name = '.'.join(name.split('.')[:-1])
+        return name
 
     @staticmethod
     def kind_to_id_prefix(kind: str) -> str:
@@ -333,6 +344,11 @@ class JsonManifests(object):
             for vt, fn in look_up[i].items():
                 if vt not in self.preferred:
                     self.preferred[vt] = fn
+
+    def manifests_per_kind(self, kind: str) -> list[str]:
+        kind_as_file = kind.split(Constants.GROUP_TYPE_SEPARATOR)[-1].replace(':', '.')
+        scratch = {len(fn): fn for key, fn in self.all.items() if key.startswith(kind_as_file)}
+        return [scratch[key] for key in sorted(scratch.keys())]
 
     def manifest_for_value_type(self, value_type: str) -> Union[str, None]:
         return self.preferred.get(value_type)
@@ -609,7 +625,7 @@ class WorkbookReader(object):
 
     def read_by_file_path(self, file_path: str):
         self.wb = openpyxl.load_workbook(filename=file_path, data_only=True)
-        self.entity = os.path.splitext(os.path.basename(file_path))[0]
+        self.entity = Constants.base_type(file_path)
         self.state = os.path.basename(os.path.dirname(file_path))
         self.headers = []
         self.header_set = set()
@@ -1449,7 +1465,7 @@ class ManifestGenerator(object):
                     self.entity = reader.entity
                     Constants.CURRENT_ENTITY = reader.entity
                     Constants.SPELL.context = reader.entity
-                    m_file = self.__determine_manifest_path(reader.entity)
+                    m_file = self.__determine_manifest_path(os.path.basename(path))
                     self.__create_manifest_records(reader, m_file, d[Constants.SHA])
                     print(f'Generated {os.path.basename(m_file)}.')
                 elif Constants.OSDU_CRS_CT_CATALOG_XLS.replace(self.XLSX_EXTENSION, '') in path:
@@ -1500,7 +1516,7 @@ class ManifestGenerator(object):
         Constants.CURRENT_ENTITY = self.entity
         Constants.SPELL.context = self.entity
         fn = f'{self.entity}{Constants.JSON}'
-        versioned_type = self.__kind_fragment_from_file_name(self.entity)
+        versioned_type = self.__kind_fragment_from_file_name(fn)
         full_type = (
             f'{Constants.REF_DATA}{Constants.GROUP_TYPE_SEPARATOR}{versioned_type}'
         )
@@ -1890,7 +1906,7 @@ class ManifestGenerator(object):
 
     def __augment_record_data_existing_manifest(self, data: dict):
         manifests = self.__find_manifest(data.get(Constants.PATH, {}))
-        if Constants.MANIFEST not in data:
+        if Constants.MANIFEST not in data or not os.path.exists(data[Constants.MANIFEST]):
             for candidate in manifests:
                 data[Constants.MANIFEST] = candidate
                 break
@@ -1918,12 +1934,8 @@ class ManifestGenerator(object):
 
     @staticmethod
     def __kind_fragment_from_file_name(file_name: str) -> str:
-        name = file_name.replace(ManifestGenerator.XLSX_EXTENSION, '').replace(Constants.JSON, '')
-        parts = name.split('.')
-        if len(parts) > 3:
-            version = '.'.join(parts[-3:])
-            name = name.replace(f'.{version}', '') + ':' + version
-        return name
+        kind = Constants.file_to_kind(file_name)
+        return kind.split(Constants.GROUP_TYPE_SEPARATOR)[-1]
 
     @staticmethod
     def __get_relative_path(path: str, root=None) -> str:
@@ -2071,14 +2083,18 @@ class ManifestGenerator(object):
         result = []
         look_up = {}
         lcd = Constants.OSDU_R3_DATE
-        for i, key in enumerate(self.dependencies.ingestion_sequence()):
+        i = 0
+        for key in self.dependencies.ingestion_sequence():
             kind = self.scanner.json_manifests.file_name_to_kind(key)
-            if fn := self.scanner.json_manifests.all.get(key):
+            for fn in self.scanner.json_manifests.manifests_per_kind(kind):
+                # if fn := self.scanner.json_manifests.all.get(key):
                 last_commit_date = self.__get_last_commit_from_manifest(fn)
                 lcd = last_commit_date if last_commit_date > lcd else lcd
                 result.append({Constants.SYS_KIND: kind, 'Key': key, 'FileName': fn,
                                'LastCommitDate': last_commit_date.isoformat()})
-                look_up[key] = i
+                key_fn = os.path.basename(os.path.splitext(fn)[0])
+                look_up[key_fn] = i
+                i += 1
         Constants.save_json(self.ingestion_seq_path, result)
         self.last_commit_date = lcd
         print(f'Youngest commit date of all manifests: {lcd.isoformat()}')
