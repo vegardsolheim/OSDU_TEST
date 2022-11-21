@@ -4,10 +4,10 @@ from CostUnitsOfMeasure import Utility, CostUnitSpreadsheet
 
 class ABCD(object):
     def __init__(self, unit: dict):
-        self.__a = unit.get('CoefficientA', 0.0)
+        self.__a = unit.get('CoefficientA')
         self.__b = unit.get('CoefficientB')
         self.__c = unit.get('CoefficientC')
-        self.__d = unit.get('CoefficientD', 0.0)
+        self.__d = unit.get('CoefficientD')
 
     def is_ok(self) -> bool:
         return self.__a is not None and self.b is not None and self.__c is not None and self.__d is not None
