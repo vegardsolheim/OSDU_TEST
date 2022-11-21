@@ -1650,7 +1650,7 @@ class ManifestGenerator(object):
             k = key.split('.')[-1].replace('[]', '')
         else:
             k = key.replace('[]', '', 1)
-        if value:  # only add the property if not empty
+        if str(value) and str(value) != 'null' and str(value) != 'None':  # only add the property if not empty, but accept 0 and 0.0
             if isinstance(value, str) and value.startswith(Constants.UNPACK_JSON):
                 try:
                     actual = json.loads(value.replace(Constants.UNPACK_JSON, ''))
