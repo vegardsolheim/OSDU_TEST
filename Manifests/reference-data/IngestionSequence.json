@@ -1107,13 +1107,13 @@
     "kind": "reference-data--SchemaUpgradeSpecification:1.0.0",
     "Key": "SchemaUpgradeSpecification.1.0.0",
     "FileName": "Manifests/reference-data/LOCAL/SchemaUpgradeSpecification.1.0.0.json",
-    "LastCommitDate": "2022-11-15T15:44:00+01:00"
+    "LastCommitDate": "2022-11-22T08:22:08+01:00"
   },
   {
     "kind": "reference-data--SchemaUpgradeChain:1.0.0",
     "Key": "SchemaUpgradeChain.1.0.0",
     "FileName": "Manifests/reference-data/LOCAL/SchemaUpgradeChain.1.0.0.json",
-    "LastCommitDate": "2022-11-15T15:44:00+01:00"
+    "LastCommitDate": "2022-11-22T08:22:08+01:00"
   },
   {
     "kind": "reference-data--SectionType:1.0.0",
