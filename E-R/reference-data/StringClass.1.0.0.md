@@ -122,15 +122,15 @@ Used to describe the string classes.
 * The table below shows all 7 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--StringClass:`|Code|Name|Source|CommitDate|
-|-----|-----|-----|-----|-----|
-|Conductor|Conductor|Conductor|Workbook Published/StringClass.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|Drilling|Drilling|Drilling|Workbook Published/StringClass.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|Intermediate|Intermediate|Intermediate|Workbook Published/StringClass.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|Production|Production|Production|Workbook Published/StringClass.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|Protective|Protective|Protective|Workbook Published/StringClass.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|Surface|Surface|Surface|Workbook Published/StringClass.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|Tubing|Tubing|Tubing|Workbook Published/StringClass.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|`id` with prefix `namespace:reference-data--StringClass:`|Code|Name|Alias|Description|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|
+|Conductor|Conductor|Conductor|-|-|Workbook Published/StringClass.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|Drilling|Drilling|Drilling|-|-|Workbook Published/StringClass.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|Intermediate|Intermediate|Intermediate|-|-|Workbook Published/StringClass.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|Production|Production|Production|-|-|Workbook Published/StringClass.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|Protective|Protective|Protective|-|-|Workbook Published/StringClass.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|Surface|Surface|Surface|-|-|Workbook Published/StringClass.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|Tubing|Tubing|Tubing|-|-|Workbook Published/StringClass.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
 
 
  

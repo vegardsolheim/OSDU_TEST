@@ -132,12 +132,12 @@ Purpose of Cement Plug such as wellbore abandonment, side-tracking or kick-off.
 * The table below shows all 4 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--PlugType:`|Code|Name|Description|AttributionAuthority|ID|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|-----|
-|Abandonment|Abandonment|Abandonment|Well or wellbore abandonment|IADC|Abandonment|Workbook Published/PlugType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Kick-Off|Kick-Off|Kick-Off|Sidetracking or directional drilling|IADC|Kick-Off|Workbook Published/PlugType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Lost%20Circulation|Lost Circulation|Lost Circulation|Sealing off lost circulation zones|IADC|Lost%20Circulation|Workbook Published/PlugType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Well%20Control|Well Control|Well Control|Controlling influx|IADC|Well%20Control|Workbook Published/PlugType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|`id` with prefix `namespace:reference-data--PlugType:`|Code|Name|Alias|Description|AttributionAuthority|ID|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|Abandonment|Abandonment|Abandonment|-|Well or wellbore abandonment|IADC|Abandonment|Workbook Published/PlugType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Kick-Off|Kick-Off|Kick-Off|-|Sidetracking or directional drilling|IADC|Kick-Off|Workbook Published/PlugType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Lost%20Circulation|Lost Circulation|Lost Circulation|-|Sealing off lost circulation zones|IADC|Lost%20Circulation|Workbook Published/PlugType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Well%20Control|Well Control|Well Control|-|Controlling influx|IADC|Well%20Control|Workbook Published/PlugType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
 
 
  

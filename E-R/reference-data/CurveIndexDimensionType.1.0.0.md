@@ -123,11 +123,11 @@ DEPRECATED: (not used anywhere) Describes the physical dimension a curve index i
 * The table below shows all 3 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--CurveIndexDimensionType:`|Code|Name|Description|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|
-|Depth|Depth|Depth|Curve describing depth series|Workbook Published/CurveIndexDimensionType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|Time|Time |Time |Curve describing time series|Workbook Published/CurveIndexDimensionType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|Unitless|Unitless|Unitless|Curve describing series which sequence being not associated to any physical growth|Workbook Published/CurveIndexDimensionType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|`id` with prefix `namespace:reference-data--CurveIndexDimensionType:`|Code|Name|Alias|Description|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|
+|Depth|Depth|Depth|-|Curve describing depth series|Workbook Published/CurveIndexDimensionType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|Time|Time|Time|-|Curve describing time series|Workbook Published/CurveIndexDimensionType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|Unitless|Unitless|Unitless|-|Curve describing series which sequence being not associated to any physical growth|Workbook Published/CurveIndexDimensionType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
 
 
  

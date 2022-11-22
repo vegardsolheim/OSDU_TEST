@@ -122,18 +122,18 @@ Used to describe the type of tubular component connections.
 * The table below shows all 10 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--TubularComponentConnectionType:`|Code|Name|Description|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|
-|AnyCementedInPlace|AnyCementedInPlace|Any.Cemented-in-Place|Cemented in Place typed connection for any type of Tubular Component|Workbook Published/TubularComponentConnectionType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|box|box|box|Component connection from &#x27;box&#x27; type|Workbook Published/TubularComponentConnectionType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|CasingLanded|CasingLanded|Casing.Landed|Landed typed connection of a Casing Component|Workbook Published/TubularComponentConnectionType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|CasingSelfSealingThreaded|CasingSelfSealingThreaded|Casing.Self-Sealing-Threaded|Self-Sealing-Threaded  typed connection of a Casing Component|Workbook Published/TubularComponentConnectionType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|flange|flange|flange|Component connection from &#x27;flange&#x27; type|Workbook Published/TubularComponentConnectionType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|mandrel|mandrel|mandrel|Component connection from &#x27;mandrel&#x27; type|Workbook Published/TubularComponentConnectionType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|pin|pin|pin|Component connection from &#x27;pin&#x27; type|Workbook Published/TubularComponentConnectionType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|RodEatingNippleCup|RodEatingNippleCup|Rod.Eating Nipple-Cup|Eating Nipple-Cup  typed connection of a Rod Component|Workbook Published/TubularComponentConnectionType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|TubingDogsCompressionFitNotSealed|TubingDogsCompressionFitNotSealed|Tubing.DogsCompressionFit-NotSealed|Dogs Compression Fit NotSealed  typed connection of a Tubing Component|Workbook Published/TubularComponentConnectionType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|welded|welded|welded|Component connection from &#x27;welded&#x27; type|Workbook Published/TubularComponentConnectionType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|`id` with prefix `namespace:reference-data--TubularComponentConnectionType:`|Code|Name|Alias|Description|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|
+|AnyCementedInPlace|AnyCementedInPlace|Any.Cemented-in-Place|-|Cemented in Place typed connection for any type of Tubular Component|Workbook Published/TubularComponentConnectionType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|box|box|box|-|Component connection from &#x27;box&#x27; type|Workbook Published/TubularComponentConnectionType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|CasingLanded|CasingLanded|Casing.Landed|-|Landed typed connection of a Casing Component|Workbook Published/TubularComponentConnectionType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|CasingSelfSealingThreaded|CasingSelfSealingThreaded|Casing.Self-Sealing-Threaded|-|Self-Sealing-Threaded  typed connection of a Casing Component|Workbook Published/TubularComponentConnectionType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|flange|flange|flange|-|Component connection from &#x27;flange&#x27; type|Workbook Published/TubularComponentConnectionType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|mandrel|mandrel|mandrel|-|Component connection from &#x27;mandrel&#x27; type|Workbook Published/TubularComponentConnectionType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|pin|pin|pin|-|Component connection from &#x27;pin&#x27; type|Workbook Published/TubularComponentConnectionType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|RodEatingNippleCup|RodEatingNippleCup|Rod.Eating Nipple-Cup|-|Eating Nipple-Cup  typed connection of a Rod Component|Workbook Published/TubularComponentConnectionType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|TubingDogsCompressionFitNotSealed|TubingDogsCompressionFitNotSealed|Tubing.DogsCompressionFit-NotSealed|-|Dogs Compression Fit NotSealed  typed connection of a Tubing Component|Workbook Published/TubularComponentConnectionType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|welded|welded|welded|-|Component connection from &#x27;welded&#x27; type|Workbook Published/TubularComponentConnectionType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
 
 
  

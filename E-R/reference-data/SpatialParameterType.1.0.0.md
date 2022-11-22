@@ -122,12 +122,12 @@ Used to describe the type of spatial parameters.
 * The table below shows all 4 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--SpatialParameterType:`|Code|Name|Description|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|
-|FederalOffshoreOutline|FederalOffshoreOutline|Federal Offshore Outline|Federal Offshore Outline|Workbook Published/SpatialParameterType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|OnshoreOutline|OnshoreOutline|Onshore Outline|Onshore Outline|Workbook Published/SpatialParameterType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|Outline|Outline|Outline|Outline|Workbook Published/SpatialParameterType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|StateOffshoreOutline|StateOffshoreOutline|State Offshore Outline|State Offshore Outline|Workbook Published/SpatialParameterType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|`id` with prefix `namespace:reference-data--SpatialParameterType:`|Code|Name|Alias|Description|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|
+|FederalOffshoreOutline|FederalOffshoreOutline|Federal Offshore Outline|-|Federal Offshore Outline|Workbook Published/SpatialParameterType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|OnshoreOutline|OnshoreOutline|Onshore Outline|-|Onshore Outline|Workbook Published/SpatialParameterType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|Outline|Outline|Outline|-|Outline|Workbook Published/SpatialParameterType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|StateOffshoreOutline|StateOffshoreOutline|State Offshore Outline|-|State Offshore Outline|Workbook Published/SpatialParameterType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
 
 
  

@@ -122,11 +122,11 @@ Describes geometrically where in a discretised cell representation of a velocity
 * The table below shows all 3 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--DiscretisationSchemeType:`|Code|Name|Description|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|
-|Average|Average|Average|Average Based Discretisation Scheme|Workbook Published/DiscretisationSchemeType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|Center|Center|Center|Center Discretisation Scheme|Workbook Published/DiscretisationSchemeType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|Vertex|Vertex|Vertex|Vertex-Centered Discretisation Schema|Workbook Published/DiscretisationSchemeType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|`id` with prefix `namespace:reference-data--DiscretisationSchemeType:`|Code|Name|Alias|Description|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|
+|Average|Average|Average|-|Average Based Discretisation Scheme|Workbook Published/DiscretisationSchemeType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|Center|Center|Center|-|Center Discretisation Scheme|Workbook Published/DiscretisationSchemeType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|Vertex|Vertex|Vertex|-|Vertex-Centered Discretisation Schema|Workbook Published/DiscretisationSchemeType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
 
 
  

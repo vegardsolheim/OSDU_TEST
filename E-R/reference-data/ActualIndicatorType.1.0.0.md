@@ -123,11 +123,11 @@ DEPRECATED: (not used anywhere) Object that describes the actual planning status
 * The table below shows all 3 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--ActualIndicatorType:`|Code|Name|Description|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|
-|Concrete|Concrete|Concrete|The described object is in place, delivered and finalized|Workbook Published/ActualIndicatorType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|Planned|Planned|Planned|The described object is in a planning phase|Workbook Published/ActualIndicatorType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|Prototyped|Prototyped|Prototyped|The described object is in delivered but on a testing/prototype version|Workbook Published/ActualIndicatorType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|`id` with prefix `namespace:reference-data--ActualIndicatorType:`|Code|Name|Alias|Description|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|
+|Concrete|Concrete|Concrete|-|The described object is in place, delivered and finalized|Workbook Published/ActualIndicatorType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|Planned|Planned|Planned|-|The described object is in a planning phase|Workbook Published/ActualIndicatorType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|Prototyped|Prototyped|Prototyped|-|The described object is in delivered but on a testing/prototype version|Workbook Published/ActualIndicatorType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
 
 
  

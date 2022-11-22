@@ -132,10 +132,10 @@ A reference value type for Conventional Cores.
 * The table below shows all 2 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--ConventionalCoreType:`|Code|Name|NameAlias[].AliasName|Description|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|ConventionalCore|ConventionalCore|Conventional Core|CONV|Standard or routine cylindrical continuous core, typically cut in 2.375-5.5 inch diameters, and in 6 or 9 metre core barrel lengths.|OSDU Petrophysics|OSDU reference-values repository|OSDU M12 0.15|Workbook Published/ConventionalCoreType.1.0.0.xlsx; commit SHA c5c4b73e.|2022-05-19T15:16:22+02:00|
-|DropCore|DropCore|Drop Core|DROP, <br>Piston Core|Shallow sediment cores typically collected for geo-technical reasons, for example, rig stability or rig leg penetration.|OSDU Petrophysics|OSDU reference-values repository|OSDU M12 0.15|Workbook Published/ConventionalCoreType.1.0.0.xlsx; commit SHA c5c4b73e.|2022-05-19T15:16:22+02:00|
+|`id` with prefix `namespace:reference-data--ConventionalCoreType:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|ConventionalCore|ConventionalCore|Conventional Core|-|Standard or routine cylindrical continuous core, typically cut in 2.375-5.5 inch diameters, and in 6 or 9 metre core barrel lengths.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"CONV"<br>&nbsp;&nbsp;}<br>]|OSDU Petrophysics|OSDU reference-values repository|OSDU M12 0.15|Workbook Published/ConventionalCoreType.1.0.0.xlsx; commit SHA c5c4b73e.|2022-05-19T15:16:22+02:00|
+|DropCore|DropCore|Drop Core|-|Shallow sediment cores typically collected for geo-technical reasons, for example, rig stability or rig leg penetration.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"DROP"<br>&nbsp;&nbsp;},<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Piston&nbsp;Core"<br>&nbsp;&nbsp;}<br>]|OSDU Petrophysics|OSDU reference-values repository|OSDU M12 0.15|Workbook Published/ConventionalCoreType.1.0.0.xlsx; commit SHA c5c4b73e.|2022-05-19T15:16:22+02:00|
 
 
  

@@ -122,12 +122,12 @@ Purpose or intended use of a work product component, such as Stacking, Depth Mig
 * The table below shows all 4 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--ObjectiveType:`|Code|Name|Source|CommitDate|
-|-----|-----|-----|-----|-----|
-|DepthMigration|DepthMigration|Depth Migration|Workbook Published/ObjectiveType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|Stacking|Stacking|Stacking|Workbook Published/ObjectiveType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|TimeDepthConversion|TimeDepthConversion|Time Depth Conversion|Workbook Published/ObjectiveType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|TimeMigration|TimeMigration|Time Migration|Workbook Published/ObjectiveType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|`id` with prefix `namespace:reference-data--ObjectiveType:`|Code|Name|Alias|Description|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|
+|DepthMigration|DepthMigration|Depth Migration|-|-|Workbook Published/ObjectiveType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|Stacking|Stacking|Stacking|-|-|Workbook Published/ObjectiveType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|TimeDepthConversion|TimeDepthConversion|Time Depth Conversion|-|-|Workbook Published/ObjectiveType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|TimeMigration|TimeMigration|Time Migration|-|-|Workbook Published/ObjectiveType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
 
 
  

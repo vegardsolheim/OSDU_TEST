@@ -132,12 +132,12 @@ Mathematical model used in cement calculations
 * The table below shows all 4 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--FluidRheologicalModelType:`|Code|Name|Description|AttributionAuthority|ID|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|-----|
-|Bingham|Bingham|Bingham|Bingham|OSDU|Bingham|Workbook Published/FluidRheologicalModelType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Herschel%20Buckley|Herschel Buckley|Herschel Buckley|Herschel Buckley|OSDU|Herschel%20Buckley|Workbook Published/FluidRheologicalModelType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Newtonian|Newtonian|Newtonian|Newtonian|OSDU|Newtonian|Workbook Published/FluidRheologicalModelType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Power%20Law|Power Law|Power Law|Power Law|OSDU|Power%20Law|Workbook Published/FluidRheologicalModelType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|`id` with prefix `namespace:reference-data--FluidRheologicalModelType:`|Code|Name|Alias|Description|AttributionAuthority|ID|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|Bingham|Bingham|Bingham|-|Bingham|OSDU|Bingham|Workbook Published/FluidRheologicalModelType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Herschel%20Buckley|Herschel Buckley|Herschel Buckley|-|Herschel Buckley|OSDU|Herschel%20Buckley|Workbook Published/FluidRheologicalModelType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Newtonian|Newtonian|Newtonian|-|Newtonian|OSDU|Newtonian|Workbook Published/FluidRheologicalModelType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Power%20Law|Power Law|Power Law|-|Power Law|OSDU|Power%20Law|Workbook Published/FluidRheologicalModelType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
 
 
  

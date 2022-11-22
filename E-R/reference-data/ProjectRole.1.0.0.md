@@ -122,12 +122,12 @@ The role of an individual supporting a Project, such as Project Manager, Party C
 * The table below shows all 4 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--ProjectRole:`|Code|Name|Description|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|
-|ClientRep|ClientRep|Client Representative|Primary liason between contractor and operator.|Workbook Published/ProjectRole.1.0.0.xlsx; commit SHA 5a8010d1.|2020-09-29T12:29:35-04:00|
-|PartyChief|PartyChief|Party Chief|Leads crew responsible for execution.|Workbook Published/ProjectRole.1.0.0.xlsx; commit SHA 5a8010d1.|2020-09-29T12:29:35-04:00|
-|ProjMgr|ProjMgr|Project Manager|Leads project on behalf of operator.|Workbook Published/ProjectRole.1.0.0.xlsx; commit SHA 5a8010d1.|2020-09-29T12:29:35-04:00|
-|SnrObs|SnrObs|Senior Observer|Leads team responsible for recording (data acquisition).|Workbook Published/ProjectRole.1.0.0.xlsx; commit SHA 5a8010d1.|2020-09-29T12:29:35-04:00|
+|`id` with prefix `namespace:reference-data--ProjectRole:`|Code|Name|Alias|Description|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|
+|ClientRep|ClientRep|Client Representative|-|Primary liason between contractor and operator.|Workbook Published/ProjectRole.1.0.0.xlsx; commit SHA 5a8010d1.|2020-09-29T12:29:35-04:00|
+|PartyChief|PartyChief|Party Chief|-|Leads crew responsible for execution.|Workbook Published/ProjectRole.1.0.0.xlsx; commit SHA 5a8010d1.|2020-09-29T12:29:35-04:00|
+|ProjMgr|ProjMgr|Project Manager|-|Leads project on behalf of operator.|Workbook Published/ProjectRole.1.0.0.xlsx; commit SHA 5a8010d1.|2020-09-29T12:29:35-04:00|
+|SnrObs|SnrObs|Senior Observer|-|Leads team responsible for recording (data acquisition).|Workbook Published/ProjectRole.1.0.0.xlsx; commit SHA 5a8010d1.|2020-09-29T12:29:35-04:00|
 
 
  

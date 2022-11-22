@@ -122,15 +122,15 @@ Used to describe the type of features.
 * The table below shows all 7 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--FeatureType:`|Code|Name|Description|AttributionAuthority|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|
-|Base|Base|Base|An intersection with the base or bottom of a layer or an interval.|OSDU|Workbook Published/FeatureType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|Fault|Fault|Fault|An intersection with a fault, fracture or discontinuity. |OSDU|Workbook Published/FeatureType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|GasOilContact|GasOilContact|Gas-Oil Contact|The location where the pore fluid changes from gas to oil.|OSDU|Workbook Published/FeatureType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|GasWaterContact|GasWaterContact|Gas-Water Contact|The location where the pore fluid changes from gas to water.|OSDU|Workbook Published/FeatureType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|OilWaterContact|OilWaterContact|Oil-Water Contact|The location where the pore fluid changes from oil to water.|OSDU|Workbook Published/FeatureType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|Seafloor|Seafloor|Seafloor|Also known as seabed, is the bottom of the ocean.|OSDU|Workbook Published/FeatureType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|Top|Top|Top|An intersection the top or bottom of a layer or an interval.|OSDU|Workbook Published/FeatureType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|`id` with prefix `namespace:reference-data--FeatureType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|Base|Base|Base|-|An intersection with the base or bottom of a layer or an interval.|OSDU|Workbook Published/FeatureType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|Fault|Fault|Fault|-|An intersection with a fault, fracture or discontinuity.|OSDU|Workbook Published/FeatureType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|GasOilContact|GasOilContact|Gas-Oil Contact|-|The location where the pore fluid changes from gas to oil.|OSDU|Workbook Published/FeatureType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|GasWaterContact|GasWaterContact|Gas-Water Contact|-|The location where the pore fluid changes from gas to water.|OSDU|Workbook Published/FeatureType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|OilWaterContact|OilWaterContact|Oil-Water Contact|-|The location where the pore fluid changes from oil to water.|OSDU|Workbook Published/FeatureType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|Seafloor|Seafloor|Seafloor|-|Also known as seabed, is the bottom of the ocean.|OSDU|Workbook Published/FeatureType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|Top|Top|Top|-|An intersection the top or bottom of a layer or an interval.|OSDU|Workbook Published/FeatureType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
 
 
  

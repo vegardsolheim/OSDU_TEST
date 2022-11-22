@@ -132,11 +132,11 @@ Describes the workflows that the technical assurance value is valid or not valid
 * The table below shows all 3 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--WorkflowUsageType:`|Code|Name|Description|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|
-|All|All|All|All workflows without limitations.|Workbook Authoring/WorkflowUsageType.1.0.0.xlsx; commit SHA ac692cc8.|2022-05-04T09:17:30+02:00|
-|SeismicInterpretation|SeismicInterpretation|Seismic Interpretation|Workflows related to seismic interpretation.|Workbook Authoring/WorkflowUsageType.1.0.0.xlsx; commit SHA ac692cc8.|2022-05-04T09:17:30+02:00|
-|SeismicProcessing|SeismicProcessing|Seismic Processing|Workflows related to seismic processing.|Workbook Authoring/WorkflowUsageType.1.0.0.xlsx; commit SHA ac692cc8.|2022-05-04T09:17:30+02:00|
+|`id` with prefix `namespace:reference-data--WorkflowUsageType:`|Code|Name|Alias|Description|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|
+|All|All|All|-|All workflows without limitations.|Workbook Authoring/WorkflowUsageType.1.0.0.xlsx; commit SHA ac692cc8.|2022-05-04T09:17:30+02:00|
+|SeismicInterpretation|SeismicInterpretation|Seismic Interpretation|-|Workflows related to seismic interpretation.|Workbook Authoring/WorkflowUsageType.1.0.0.xlsx; commit SHA ac692cc8.|2022-05-04T09:17:30+02:00|
+|SeismicProcessing|SeismicProcessing|Seismic Processing|-|Workflows related to seismic processing.|Workbook Authoring/WorkflowUsageType.1.0.0.xlsx; commit SHA ac692cc8.|2022-05-04T09:17:30+02:00|
 
 
  
