@@ -122,16 +122,16 @@ Used to describe the type of sections.
 * The table below shows all 8 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--SectionType:`|Code|Name|Source|CommitDate|
-|-----|-----|-----|-----|-----|
-|CasingScraper|CasingScraper|Casing Scraper|Workbook Published/SectionType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|Casing|Casing|Casing|Workbook Published/SectionType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|FloatCollar|FloatCollar|Float Collar|Workbook Published/SectionType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|Hangers|Hangers|Hangers|Workbook Published/SectionType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|Packer|Packer|Packer|Workbook Published/SectionType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|PolishedBoreReceptacles|PolishedBoreReceptacles|Polished Bore Receptacles|Workbook Published/SectionType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|Unknown|Unknown|Unknown|Workbook Published/SectionType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|WellboreEquipment|WellboreEquipment|Wellbore Equipment|Workbook Published/SectionType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|`id` with prefix `namespace:reference-data--SectionType:`|Code|Name|Alias|Description|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|
+|CasingScraper|CasingScraper|Casing Scraper|-|-|Workbook Published/SectionType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|Casing|Casing|Casing|-|-|Workbook Published/SectionType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|FloatCollar|FloatCollar|Float Collar|-|-|Workbook Published/SectionType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|Hangers|Hangers|Hangers|-|-|Workbook Published/SectionType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|Packer|Packer|Packer|-|-|Workbook Published/SectionType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|PolishedBoreReceptacles|PolishedBoreReceptacles|Polished Bore Receptacles|-|-|Workbook Published/SectionType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|Unknown|Unknown|Unknown|-|-|Workbook Published/SectionType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|WellboreEquipment|WellboreEquipment|Wellbore Equipment|-|-|Workbook Published/SectionType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
 
 
  

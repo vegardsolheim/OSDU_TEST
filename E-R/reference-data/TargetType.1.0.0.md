@@ -132,13 +132,13 @@ Target Category such as geological target or driller target
 * The table below shows all 5 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--TargetType:`|Code|Name|Description|AttributionAuthority|ID|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|-----|
-|Drillers|Drillers|Drillers|Drillers|OSDU|Drillers|Workbook Published/TargetType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Geological|Geological|Geological|Geological|OSDU|Geological|Workbook Published/TargetType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Other|Other|Other|Other|OSDU|Other|Workbook Published/TargetType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Seismic|Seismic|Seismic|Seismic|OSDU|Seismic|Workbook Published/TargetType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Unknown|Unknown|Unknown|Unknown|OSDU|Unknown|Workbook Published/TargetType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|`id` with prefix `namespace:reference-data--TargetType:`|Code|Name|Alias|Description|AttributionAuthority|ID|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|Drillers|Drillers|Drillers|-|Drillers|OSDU|Drillers|Workbook Published/TargetType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Geological|Geological|Geological|-|Geological|OSDU|Geological|Workbook Published/TargetType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Other|Other|Other|-|Other|OSDU|Other|Workbook Published/TargetType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Seismic|Seismic|Seismic|-|Seismic|OSDU|Seismic|Workbook Published/TargetType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Unknown|Unknown|Unknown|-|Unknown|OSDU|Unknown|Workbook Published/TargetType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
 
 
  

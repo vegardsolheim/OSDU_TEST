@@ -122,12 +122,12 @@ Used to describe the status of the Tubular Assembly, such as Pulled, Installed,.
 * The table below shows all 4 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--TubularAssemblyStatusType:`|Code|Name|Description|AttributionAuthority|Source|CommitDate|NameAlias[].AliasName|
-|-----|-----|-----|-----|-----|-----|-----|-----|
-|Installed|Installed|Installed|The TubularAssembly is deployed in the Wellbore.|OSDU|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA bbf290d2.|2022-10-26T12:48:58+02:00|None|
-|Planned|Planned|Planned|The TubularAssembly is in its planning stage. This value is redundant if the data.ExistenceKind is set to Planned.|OSDU|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA 61bda602.|2022-10-27T09:01:38+02:00|None|
-|Pulled.Partially|Pulled.Partially|Partially Pulled|A partial pull is where the casing/tubing is cut and pulled above the cut to recycle or sell for scrap. This is usually above the top of cement when cemented or above a stuck point if the tubing is stuck in hole. The casing/tubing below the cut is left in hole.|OSDU|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA bf9c1c61.|2022-10-27T09:13:01+02:00|Partial Pull|
-|Pulled|Pulled|Pulled|The TubularAssembly is no longer in place and has been pulled from the Wellbore.|OSDU|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA bbf290d2.|2022-10-26T12:48:58+02:00|None|
+|`id` with prefix `namespace:reference-data--TubularAssemblyStatusType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|NameAlias|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|Installed|Installed|Installed|-|The TubularAssembly is deployed in the Wellbore.|OSDU|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA bbf290d2.|2022-10-26T12:48:58+02:00|-|
+|Planned|Planned|Planned|-|The TubularAssembly is in its planning stage. This value is redundant if the data.ExistenceKind is set to Planned.|OSDU|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA 61bda602.|2022-10-27T09:01:38+02:00|-|
+|Pulled.Partially|Pulled.Partially|Partially Pulled|-|A partial pull is where the casing/tubing is cut and pulled above the cut to recycle or sell for scrap. This is usually above the top of cement when cemented or above a stuck point if the tubing is stuck in hole. The casing/tubing below the cut is left in hole.|OSDU|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA bf9c1c61.|2022-10-27T09:13:01+02:00|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Partial&nbsp;Pull"<br>&nbsp;&nbsp;}<br>]|
+|Pulled|Pulled|Pulled|-|The TubularAssembly is no longer in place and has been pulled from the Wellbore.|OSDU|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA bbf290d2.|2022-10-26T12:48:58+02:00|-|
 
 
  

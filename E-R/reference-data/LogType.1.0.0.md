@@ -122,13 +122,13 @@ Used to describe the type of logs.
 * The table below shows all 5 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--LogType:`|Code|Name|Description|Source|CommitDate|(COMPANY: insert comment)|
-|-----|-----|-----|-----|-----|-----|-----|
-|Composite|Composite|Composite|A single log created by splicing together two logs of the same type run at different times in the well; or by splicing two different types of log run at the same time.|Workbook Published/LogType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|-|
-|Corrected|Corrected|Corrected|A log, which has been environmentally corrected.|Workbook Published/LogType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|-|
-|Edited|Edited|Edited|Logs, which have undergone depth shift, merge and other operations.|Workbook Published/LogType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|-|
-|Interpreted|Interpreted|Interpreted|An interpreted log.|Workbook Published/LogType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|Removed the synonymous &quot;Evaluated&quot;.|
-|Raw|Raw|Raw|As acquired from Field.|Workbook Published/LogType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|-|
+|`id` with prefix `namespace:reference-data--LogType:`|Code|Name|Alias|Description|Source|CommitDate|(COMPANY: insert comment)|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|Composite|Composite|Composite|-|A single log created by splicing together two logs of the same type run at different times in the well; or by splicing two different types of log run at the same time.|Workbook Published/LogType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|-|
+|Corrected|Corrected|Corrected|-|A log, which has been environmentally corrected.|Workbook Published/LogType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|-|
+|Edited|Edited|Edited|-|Logs, which have undergone depth shift, merge and other operations.|Workbook Published/LogType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|-|
+|Interpreted|Interpreted|Interpreted|-|An interpreted log.|Workbook Published/LogType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|Removed the synonymous &quot;Evaluated&quot;.|
+|Raw|Raw|Raw|-|As acquired from Field.|Workbook Published/LogType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|-|
 
 
  

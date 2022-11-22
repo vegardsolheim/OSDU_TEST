@@ -122,10 +122,10 @@ Used to describe the type of activity the data results - such as RunActivity, Pu
 * The table below shows all 2 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--ActivityType:`|Code|Name|Description|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|PullTubular|PullTubular|Pull Tubular|Pull tubular (casing, liner, production tubing or tie back string) out of hole and lay down joints. A tubular normally includes drillstring, but drillstring is not included in this activity, nor coiled tubing.|POSC|http://w3.energistics.org/archive/Epicentre/Epicentre_v3.0/DataModel/LogicalDictionary/StandardValues/activity_class.html|2.2.2|Workbook Published/ActivityType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|RunTubular|RunTubular|Run Tubular|Pick up casing/liner joints, make it up to a string and run in hole. Includes casing, liner, tie back string, centre pillar and production tubing Does not include drillstring or coiled tubing.|POSC|http://w3.energistics.org/archive/Epicentre/Epicentre_v3.0/DataModel/LogicalDictionary/StandardValues/activity_class.html|2.2.2|Workbook Published/ActivityType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|`id` with prefix `namespace:reference-data--ActivityType:`|Code|Name|Alias|Description|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|PullTubular|PullTubular|Pull Tubular|-|Pull tubular (casing, liner, production tubing or tie back string) out of hole and lay down joints. A tubular normally includes drillstring, but drillstring is not included in this activity, nor coiled tubing.|POSC|http://w3.energistics.org/archive/Epicentre/Epicentre_v3.0/DataModel/LogicalDictionary/StandardValues/activity_class.html|2.2.2|Workbook Published/ActivityType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|RunTubular|RunTubular|Run Tubular|-|Pick up casing/liner joints, make it up to a string and run in hole. Includes casing, liner, tie back string, centre pillar and production tubing Does not include drillstring or coiled tubing.|POSC|http://w3.energistics.org/archive/Epicentre/Epicentre_v3.0/DataModel/LogicalDictionary/StandardValues/activity_class.html|2.2.2|Workbook Published/ActivityType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
 
 
  

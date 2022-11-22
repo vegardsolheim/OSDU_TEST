@@ -122,12 +122,12 @@ The role of a contractor providing services, such as Recording, Line Clearing, P
 * The table below shows all 4 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--ContractorType:`|Code|Name|Description|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|
-|DataProcessing|DataProcessing|Data Processing|Transforms data.|Workbook Published/ContractorType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|LineClearing|LineClearing|Line Clearing|Prepares onshore swath access.|Workbook Published/ContractorType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|Position|Position|Positioning|Establishes location of surface equipment.|Workbook Published/ContractorType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|Record|Record|Recording|Performs data acquisition.|Workbook Published/ContractorType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|`id` with prefix `namespace:reference-data--ContractorType:`|Code|Name|Alias|Description|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|
+|DataProcessing|DataProcessing|Data Processing|-|Transforms data.|Workbook Published/ContractorType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|LineClearing|LineClearing|Line Clearing|-|Prepares onshore swath access.|Workbook Published/ContractorType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|Position|Position|Positioning|-|Establishes location of surface equipment.|Workbook Published/ContractorType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|Record|Record|Recording|-|Performs data acquisition.|Workbook Published/ContractorType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
 
 
  

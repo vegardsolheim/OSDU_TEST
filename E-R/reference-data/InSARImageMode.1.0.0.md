@@ -132,11 +132,11 @@ The reference value type defining the radar imaging mode utilised for image acqu
 * The table below shows all 3 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--InSARImageMode:`|Code|Name|Description|AttributionAuthority|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|
-|ScanSAR|ScanSAR|ScanSAR|An imaging mode which collects adjacent, slightly overlapping coverage at different ranges and then processes these into one image or scene. Typically low resolution and wide image area.|OSDU|Workbook Published/InSARImageMode.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
-|Spotlight|Spotlight|Spotlight|An imaging mode where the he radar beam is steered to increase the illumination time over the required scene area. Typically high resolution and smaller image area. |OSDU|Workbook Published/InSARImageMode.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
-|Stripmap|Stripmap|Stripmap|An imaging mode where the radar has fixed pointing direction and creates a continuous image over the flight line of the satellite. Typically medium resolution|OSDU|Workbook Published/InSARImageMode.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
+|`id` with prefix `namespace:reference-data--InSARImageMode:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|ScanSAR|ScanSAR|ScanSAR|-|An imaging mode which collects adjacent, slightly overlapping coverage at different ranges and then processes these into one image or scene. Typically low resolution and wide image area.|OSDU|Workbook Published/InSARImageMode.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
+|Spotlight|Spotlight|Spotlight|-|An imaging mode where the he radar beam is steered to increase the illumination time over the required scene area. Typically high resolution and smaller image area.|OSDU|Workbook Published/InSARImageMode.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
+|Stripmap|Stripmap|Stripmap|-|An imaging mode where the radar has fixed pointing direction and creates a continuous image over the flight line of the satellite. Typically medium resolution|OSDU|Workbook Published/InSARImageMode.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
 
 
  
