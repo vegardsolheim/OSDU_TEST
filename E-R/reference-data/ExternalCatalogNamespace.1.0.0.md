@@ -130,11 +130,12 @@ A namespace for a group of catalog records. This is used in conjunction with ext
 
 * Status: Published
 * Governance: LOCAL
-* The table below shows all 2 values in the reference-values repository's manifest.
+* The table below shows all 3 values in the reference-values repository's manifest.
 
 
 |`id` with prefix `namespace:reference-data--ExternalCatalogNamespace:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|EDS|EDS|EDS|-|An example namespace for External Data Sources to group reference value mappings.|-|OSDU|-|-|Workbook Published/ExternalCatalogNamespace.1.0.0.xlsx; commit SHA 7046ecc9.|2022-11-04T17:50:56+01:00|
 |LIS-LAS|LIS-LAS|LIS-LAS|-|A namespace for legacy unit of measure symbols frequently used in conjunction with LIS and LAS datasets.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"LIS",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:IndustryCode:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:Schlumberger:"<br>&nbsp;&nbsp;},<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"LAS",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:IndustryCode:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:CWLS:"<br>&nbsp;&nbsp;}<br>]|Schlumberger|Oilfield Services Data Dictionary|Extraction September 2021|Workbook Published/ExternalCatalogNamespace.1.0.0.xlsx; commit SHA 54e89405.|2022-02-05T15:50:17+01:00|
 |SLB-OSDD|SLB-OSDD|SLB-OSDD|-|A namespace for Schlumberger Oilfield Services Dictionary content.|-|Schlumberger|Oilfield Services Data Dictionary|Extraction October 8, 2021|Workbook Published/ExternalCatalogNamespace.1.0.0.xlsx; commit SHA 54e89405.|2022-02-05T15:50:17+01:00|
 
