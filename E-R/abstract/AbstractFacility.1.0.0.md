@@ -8,7 +8,7 @@ The schema fragment included by facilities. A facility is a grouping of equipmen
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractFacility:1.0.0`
 * Schema status: PUBLISHED
 * **Superseded by** &rarr; [`osdu:wks:AbstractFacility:1.1.0`](AbstractFacility.1.1.0.md)
-* **Migration Guide** [`osdu:wks:AbstractFacility:1.0.0`](../../Guides/MigrationGuides/M10/AbstractFacility.1.0.0.md)
+* **Migration Guide (M10)** [`osdu:wks:AbstractFacility:1.0.0`](../../Guides/MigrationGuides/M10/AbstractFacility.1.0.0.md)
 * Link to &rarr; [Proposal workbook AbstractFacility.1.0.0.xlsx](../../Proposals/abstract/AbstractFacility.1.0.0.xlsx) — (the link is only navigable in the Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractFacility.1.0.0.json](../../Authoring/abstract/AbstractFacility.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractFacility.1.0.0.json](../../Generated/abstract/AbstractFacility.1.0.0.json)

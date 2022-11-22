@@ -13,6 +13,9 @@
   "osdu:wks:AbstractBinGrid:1.0.0": {
     "ABCDBinGridLocalCoordinates[]": "object"
   },
+  "osdu:wks:AbstractBinGrid:1.1.0": {
+    "ABCDBinGridLocalCoordinates[]": "object"
+  },
   "osdu:wks:AbstractBusinessRule:1.0.0": {
     "DataRuleSets[]": "nested",
     "DataRules[]": "nested"
@@ -44,6 +47,9 @@
   },
   "osdu:wks:AbstractFileCollection:1.0.0": {
     "DatasetProperties.FileSourceInfos[]": "object"
+  },
+  "osdu:wks:AbstractGeoJson.PropertiesBinGridCorners:1.0.0": {
+    "PointProperties[]": "object"
   },
   "osdu:wks:AbstractGridRepresentation:1.0.0": {
     "IndexableElementCount[]": "object"
@@ -753,6 +759,16 @@
     "data.LineageAssertions[]": "flattened",
     "data.EmbeddedBinGrid.ABCDBinGridLocalCoordinates[]": "object"
   },
+  "osdu:wks:work-product-component--GeoReferencedImage:1.1.0": {
+    "data.Artefacts[]": "flattened",
+    "data.TechnicalAssurances[]": "nested",
+    "data.TechnicalAssurances[].Reviewers[]": "object",
+    "data.TechnicalAssurances[].AcceptableUsage[]": "flattened",
+    "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened",
+    "data.GeoContexts[]": "nested",
+    "data.LineageAssertions[]": "flattened",
+    "data.EmbeddedBinGrid.ABCDBinGridLocalCoordinates[]": "object"
+  },
   "osdu:wks:reference-data--GeoReferencedImageType:1.0.0": {
     "data.NameAlias[]": "nested"
   },
@@ -834,6 +850,10 @@
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:master-data--HoleSection:1.0.0": {
+    "data.NameAliases[]": "nested",
+    "data.GeoContexts[]": "nested"
+  },
+  "osdu:wks:master-data--HoleSection:1.1.0": {
     "data.NameAliases[]": "nested",
     "data.GeoContexts[]": "nested"
   },
@@ -1004,6 +1024,9 @@
   "osdu:wks:reference-data--MarkerType:1.0.0": {
     "data.NameAlias[]": "nested"
   },
+  "osdu:wks:reference-data--MarkerType:1.0.1": {
+    "data.NameAlias[]": "nested"
+  },
   "osdu:wks:reference-data--MaterialType:1.0.0": {
     "data.NameAlias[]": "nested"
   },
@@ -1063,6 +1086,29 @@
     "data.GasReading[]": "object"
   },
   "osdu:wks:master-data--OperationsReport:1.1.0": {
+    "data.NameAliases[]": "nested",
+    "data.GeoContexts[]": "nested",
+    "data.BitRecord[]": "object",
+    "data.DrillActivity[]": "object",
+    "data.DrillActivity[].ProprietaryActivityCode[]": "object",
+    "data.OperationsActivity[]": "object",
+    "data.OperationsActivity[].ProprietaryActivityCode[]": "object",
+    "data.WellboreAlias[]": "object",
+    "data.StatusInfo[]": "object",
+    "data.TimedComments[]": "object",
+    "data.Weather[]": "object",
+    "data.Personnel[]": "object",
+    "data.PumpOp[]": "object",
+    "data.MudVolume[]": "object",
+    "data.Inventory[]": "object",
+    "data.Cost[]": "object",
+    "data.HSE[]": "object",
+    "data.Incident[]": "object",
+    "data.MudLosses[]": "object",
+    "data.JobContact[]": "object",
+    "data.GasReading[]": "object"
+  },
+  "osdu:wks:master-data--OperationsReport:1.2.0": {
     "data.NameAliases[]": "nested",
     "data.GeoContexts[]": "nested",
     "data.BitRecord[]": "object",
@@ -1626,6 +1672,16 @@
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:work-product-component--SeismicBinGrid:1.0.0": {
+    "data.Artefacts[]": "flattened",
+    "data.TechnicalAssurances[]": "nested",
+    "data.TechnicalAssurances[].Reviewers[]": "object",
+    "data.TechnicalAssurances[].AcceptableUsage[]": "flattened",
+    "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened",
+    "data.GeoContexts[]": "nested",
+    "data.LineageAssertions[]": "flattened",
+    "data.ABCDBinGridLocalCoordinates[]": "object"
+  },
+  "osdu:wks:work-product-component--SeismicBinGrid:1.1.0": {
     "data.Artefacts[]": "flattened",
     "data.TechnicalAssurances[]": "nested",
     "data.TechnicalAssurances[].Reviewers[]": "object",

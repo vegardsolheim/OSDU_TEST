@@ -132,10 +132,10 @@ Possible outcomes from a drilling activity
 * The table below shows all 2 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--ActivityOutcome:`|Code|Name|Description|AttributionAuthority|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|
-|fail|fail|Fail|The operation failed|OSDU|Workbook Published/ActivityOutcome.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|OK|OK|OK|The operation completed successfully|OSDU|Workbook Published/ActivityOutcome.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
+|`id` with prefix `namespace:reference-data--ActivityOutcome:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|fail|fail|Fail|-|The operation failed|OSDU|Workbook Published/ActivityOutcome.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
+|OK|OK|OK|-|The operation completed successfully|OSDU|Workbook Published/ActivityOutcome.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
 
 
  
@@ -154,6 +154,8 @@ Possible outcomes from a drilling activity
 | Referred to by | [OperationsReport.1.0.0](../master-data/OperationsReport.1.0.0.md) | DrillActivity[].ActivityOutcomeID | many (as array) |  |
 | Referred to by | [OperationsReport.1.1.0](../master-data/OperationsReport.1.1.0.md) | DrillActivity[].ActivityOutcomeID | many (as array) |  |
 | Referred to by | [OperationsReport.1.1.0](../master-data/OperationsReport.1.1.0.md) | OperationsActivity[].ActivityOutcomeID | many (as array) |  |
+| Referred to by | [OperationsReport.1.2.0](../master-data/OperationsReport.1.2.0.md) | DrillActivity[].ActivityOutcomeID | many (as array) |  |
+| Referred to by | [OperationsReport.1.2.0](../master-data/OperationsReport.1.2.0.md) | OperationsActivity[].ActivityOutcomeID | many (as array) |  |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

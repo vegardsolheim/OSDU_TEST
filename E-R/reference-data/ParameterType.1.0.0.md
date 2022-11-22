@@ -144,10 +144,10 @@ Used to describe the type of parameters.
 * The table below shows all 2 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--ParameterType:`|Code|Name|Description|AttributionAuthority|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|
-|PermitNumber|PermitNumber|Permit Number|Permit Number|OSDU|Workbook Published/ParameterType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|SlotName|SlotName|Slot Name|Slot Name|OSDU|Workbook Published/ParameterType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|`id` with prefix `namespace:reference-data--ParameterType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|PermitNumber|PermitNumber|Permit Number|-|Permit Number|OSDU|Workbook Published/ParameterType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|SlotName|SlotName|Slot Name|-|Slot Name|OSDU|Workbook Published/ParameterType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
 
 
  

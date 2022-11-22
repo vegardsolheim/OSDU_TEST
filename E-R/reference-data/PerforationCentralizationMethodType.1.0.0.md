@@ -132,11 +132,11 @@ The Perforating Gun Centralization Method Type used in a perforation interval.
 * The table below shows all 3 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--PerforationCentralizationMethodType:`|Code|Name|Description|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|
-|FinnedSub|FinnedSub|Finned Sub |Finned Sub and Rings|Workbook Published/PerforationCentralizationMethodType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|MechanicalBowSpringCentralizer|MechanicalBowSpringCentralizer|Mechanical Bow Spring Centralizer|Mechanical Bow Spring Centralizer|Workbook Published/PerforationCentralizationMethodType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|None|None|None|None|Workbook Published/PerforationCentralizationMethodType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|`id` with prefix `namespace:reference-data--PerforationCentralizationMethodType:`|Code|Name|Alias|Description|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|
+|FinnedSub|FinnedSub|Finned Sub|-|Finned Sub and Rings|Workbook Published/PerforationCentralizationMethodType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|MechanicalBowSpringCentralizer|MechanicalBowSpringCentralizer|Mechanical Bow Spring Centralizer|-|Mechanical Bow Spring Centralizer|Workbook Published/PerforationCentralizationMethodType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|None|None|None|-|None|Workbook Published/PerforationCentralizationMethodType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
 
 
  

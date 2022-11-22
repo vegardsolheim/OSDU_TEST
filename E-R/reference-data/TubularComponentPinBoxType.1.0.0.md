@@ -122,12 +122,12 @@ The type of collar used to couple the tubular with another tubing string.
 * The table below shows all 4 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--TubularComponentPinBoxType:`|Code|Name|Description|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|
-|BoxBox|BoxBox|BoxBox|Component to component connection from &#x27;BoxBox&#x27; type|Workbook Published/TubularComponentPinBoxType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|BoxPin|BoxPin|BoxPin|Component to component connection from &#x27;BoxPin&#x27; type|Workbook Published/TubularComponentPinBoxType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|PinBox|PinBox|PinBox|Component to component connection from &#x27;PinBox&#x27; type|Workbook Published/TubularComponentPinBoxType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|PinPin|PinPin|PinPin|Component to component connection from &#x27;PinPin&#x27; type|Workbook Published/TubularComponentPinBoxType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|`id` with prefix `namespace:reference-data--TubularComponentPinBoxType:`|Code|Name|Alias|Description|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|
+|BoxBox|BoxBox|BoxBox|-|Component to component connection from &#x27;BoxBox&#x27; type|Workbook Published/TubularComponentPinBoxType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|BoxPin|BoxPin|BoxPin|-|Component to component connection from &#x27;BoxPin&#x27; type|Workbook Published/TubularComponentPinBoxType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|PinBox|PinBox|PinBox|-|Component to component connection from &#x27;PinBox&#x27; type|Workbook Published/TubularComponentPinBoxType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|PinPin|PinPin|PinPin|-|Component to component connection from &#x27;PinPin&#x27; type|Workbook Published/TubularComponentPinBoxType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
 
 
  

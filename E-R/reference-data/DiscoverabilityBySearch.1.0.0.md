@@ -132,12 +132,12 @@ The enumeration of different levels of query discoverability from simple queries
 * The table below shows all 4 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--DiscoverabilityBySearch:`|Code|Name|Description|AttributionAuthority|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|
-|None|None|None|The property in context is located in an object inside an array, which is not indexed, see https://community.opengroup.org/osdu/platform/system/search-service/-/blob/master/docs/tutorial/ArrayOfObjects.md#default-1.|OSDU|Workbook Published/DiscoverabilityBySearch.1.0.0.xlsx; commit SHA b6081fe8.|2022-11-02T12:53:39+01:00|
-|QueryFlattened|QueryFlattened|Query Flattened|The property in context is located in an object inside an array, which is indexed as flattened&#x27;, see https://community.opengroup.org/osdu/platform/system/search-service/-/blob/master/docs/tutorial/ArrayOfObjects.md#flattened-queries.|OSDU|Workbook Published/DiscoverabilityBySearch.1.0.0.xlsx; commit SHA b6081fe8.|2022-11-02T12:53:39+01:00|
-|QueryNested|QueryNested |Query Nested |The property in context is located in an object inside an array, which is indexed as &#x27;nested&#x27;, see https://community.opengroup.org/osdu/platform/system/search-service/-/blob/master/docs/tutorial/ArrayOfObjects.md#nested-queries.|OSDU|Workbook Published/DiscoverabilityBySearch.1.0.0.xlsx; commit SHA b6081fe8.|2022-11-02T12:53:39+01:00|
-|QuerySimple|QuerySimple|Query Simple|The property in context is not part of an array of objects and is discoverable via simple queries, see https://community.opengroup.org/osdu/platform/system/search-service/-/blob/master/docs/tutorial/SearchService.md#text-queries.|OSDU|Workbook Published/DiscoverabilityBySearch.1.0.0.xlsx; commit SHA b6081fe8.|2022-11-02T12:53:39+01:00|
+|`id` with prefix `namespace:reference-data--DiscoverabilityBySearch:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|None|None|None|-|The property in context is located in an object inside an array, which is not indexed, see https://community.opengroup.org/osdu/platform/system/search-service/-/blob/master/docs/tutorial/ArrayOfObjects.md#default-1.|OSDU|Workbook Published/DiscoverabilityBySearch.1.0.0.xlsx; commit SHA b6081fe8.|2022-11-02T12:53:39+01:00|
+|QueryFlattened|QueryFlattened|Query Flattened|-|The property in context is located in an object inside an array, which is indexed as flattened&#x27;, see https://community.opengroup.org/osdu/platform/system/search-service/-/blob/master/docs/tutorial/ArrayOfObjects.md#flattened-queries.|OSDU|Workbook Published/DiscoverabilityBySearch.1.0.0.xlsx; commit SHA b6081fe8.|2022-11-02T12:53:39+01:00|
+|QueryNested|QueryNested|Query Nested|-|The property in context is located in an object inside an array, which is indexed as &#x27;nested&#x27;, see https://community.opengroup.org/osdu/platform/system/search-service/-/blob/master/docs/tutorial/ArrayOfObjects.md#nested-queries.|OSDU|Workbook Published/DiscoverabilityBySearch.1.0.0.xlsx; commit SHA b6081fe8.|2022-11-02T12:53:39+01:00|
+|QuerySimple|QuerySimple|Query Simple|-|The property in context is not part of an array of objects and is discoverable via simple queries, see https://community.opengroup.org/osdu/platform/system/search-service/-/blob/master/docs/tutorial/SearchService.md#text-queries.|OSDU|Workbook Published/DiscoverabilityBySearch.1.0.0.xlsx; commit SHA b6081fe8.|2022-11-02T12:53:39+01:00|
 
 
  
@@ -150,8 +150,6 @@ The enumeration of different levels of query discoverability from simple queries
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | ^[\w\-\.]+:[\w\-\.]+:[\w\-\.]+:[0-9]+.[0-9]+.[0-9]+$[].SearchModeID | many (as array) |  |
 | Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |

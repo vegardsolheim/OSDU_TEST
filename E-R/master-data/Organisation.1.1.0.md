@@ -8,7 +8,7 @@ A legal or administrative body, institution, or company, or any of its divisions
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--Organisation:1.1.0`
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
-* **Migration Guide** [`osdu:wks:master-data--Organisation:1.0.0` &rarr; `osdu:wks:master-data--Organisation:1.1.0`](../../Guides/MigrationGuides/M11/Organisation.1.0.0.md)
+* **Migration Guide (M11)** [`osdu:wks:master-data--Organisation:1.0.0` &rarr; `osdu:wks:master-data--Organisation:1.1.0`](../../Guides/MigrationGuides/M11/Organisation.1.0.0.md)
 * Link to &rarr; [Proposal workbook Organisation.1.1.0.xlsx](../../Proposals/master-data/Organisation.1.1.0.xlsx) — (the link is only navigable in the Member GitLab)
 * Link to &rarr; [Authoring Schema Organisation.1.1.0.json](../../Authoring/master-data/Organisation.1.1.0.json)
 * Link to &rarr; [Generated Schema Organisation.1.1.0.json](../../Generated/master-data/Organisation.1.1.0.json)
@@ -208,6 +208,15 @@ A legal or administrative body, institution, or company, or any of its divisions
 | Referred to by | [OperationsReport.1.1.0](OperationsReport.1.1.0.md) | StewardingCompanyTeamID | one |  |
 | Referred to by | [OperationsReport.1.1.0](OperationsReport.1.1.0.md) | Personnel[].OrganizationID | many (as array) |  |
 | Referred to by | [OperationsReport.1.1.0](OperationsReport.1.1.0.md) | Incident[].OrganisationID | many (as array) |  |
+| Referred to by | [OperationsReport.1.2.0](OperationsReport.1.2.0.md) | DrillActivity[].OperatorID | many (as array) |  |
+| Referred to by | [OperationsReport.1.2.0](OperationsReport.1.2.0.md) | DrillActivity[].ServiceProviderID | many (as array) |  |
+| Referred to by | [OperationsReport.1.2.0](OperationsReport.1.2.0.md) | OperationsActivity[].OperatorID | many (as array) |  |
+| Referred to by | [OperationsReport.1.2.0](OperationsReport.1.2.0.md) | OperationsActivity[].ServiceProviderID | many (as array) |  |
+| Referred to by | [OperationsReport.1.2.0](OperationsReport.1.2.0.md) | CustomerId | one |  |
+| Referred to by | [OperationsReport.1.2.0](OperationsReport.1.2.0.md) | StewardingCompanyID | one |  |
+| Referred to by | [OperationsReport.1.2.0](OperationsReport.1.2.0.md) | StewardingCompanyTeamID | one |  |
+| Referred to by | [OperationsReport.1.2.0](OperationsReport.1.2.0.md) | Personnel[].OrganizationID | many (as array) |  |
+| Referred to by | [OperationsReport.1.2.0](OperationsReport.1.2.0.md) | Incident[].OrganisationID | many (as array) |  |
 | Referred to by | [PPFGDataset.1.0.0](../work-product-component/PPFGDataset.1.0.0.md) | ServiceCompanyID | one |  |
 | Referred to by | [PerforationInterval.1.0.0](PerforationInterval.1.0.0.md) | GunCarrierManufacturerID | one |  |
 | Referred to by | [PerforationInterval.1.0.0](PerforationInterval.1.0.0.md) | ChargeManufacturerID | one |  |

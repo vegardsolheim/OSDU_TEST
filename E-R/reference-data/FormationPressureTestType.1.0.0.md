@@ -132,16 +132,16 @@ FIT, LOT, XLOT etc. Proposed reference values: Formation Integrity Test, Leak Of
 * The table below shows all 8 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--FormationPressureTestType:`|Code|Name|Description|AttributionAuthority|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|
-|FIT|FIT|Formation Integrity Test|Standard Formation Integrity Test|OSDU|Workbook Published/FormationPressureTestType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|LFIT|LFIT|Leaky Formation Integrity/Leak Off Test|Leaky Formation Integrity/Leak Off Test|Shell|Workbook Published/FormationPressureTestType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|LOT|LOT|Leak Off Test|Leak Off Test|OSDU|Workbook Published/FormationPressureTestType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|MSFIT|MSFIT|Multi-slope Formation Integrity Test|Multi-slope Formation Integrity Test|Shell|Workbook Published/FormationPressureTestType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|OFIT|OFIT|Open Hole Formation Integrity Test|Open Hole Formation Integrity Test|Shell|Workbook Published/FormationPressureTestType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|OTHR|OTHR|Other type of test not listed|Other type of test not listed|Shell|Workbook Published/FormationPressureTestType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|PFPT|PFPT|Pore Fluid Pressure Test|Pore Fluid Pressure Test|Shell|Workbook Published/FormationPressureTestType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|XLOT|XLOT|Extended Leak Off Test|Extended Leak Off Test|OSDU|Workbook Published/FormationPressureTestType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|`id` with prefix `namespace:reference-data--FormationPressureTestType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|FIT|FIT|Formation Integrity Test|-|Standard Formation Integrity Test|OSDU|Workbook Published/FormationPressureTestType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|LFIT|LFIT|Leaky Formation Integrity/Leak Off Test|-|Leaky Formation Integrity/Leak Off Test|Shell|Workbook Published/FormationPressureTestType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|LOT|LOT|Leak Off Test|-|Leak Off Test|OSDU|Workbook Published/FormationPressureTestType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|MSFIT|MSFIT|Multi-slope Formation Integrity Test|-|Multi-slope Formation Integrity Test|Shell|Workbook Published/FormationPressureTestType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|OFIT|OFIT|Open Hole Formation Integrity Test|-|Open Hole Formation Integrity Test|Shell|Workbook Published/FormationPressureTestType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|OTHR|OTHR|Other type of test not listed|-|Other type of test not listed|Shell|Workbook Published/FormationPressureTestType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|PFPT|PFPT|Pore Fluid Pressure Test|-|Pore Fluid Pressure Test|Shell|Workbook Published/FormationPressureTestType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|XLOT|XLOT|Extended Leak Off Test|-|Extended Leak Off Test|OSDU|Workbook Published/FormationPressureTestType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
 
 
  

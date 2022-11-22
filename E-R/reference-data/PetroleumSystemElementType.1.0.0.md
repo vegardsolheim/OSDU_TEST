@@ -122,12 +122,12 @@ Petroleum system risk element such as Reservoir, Source, Seal, Structure (geomet
 * The table below shows all 4 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--PetroleumSystemElementType:`|Code|Name|Description|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|
-|Geometry|Geometry|Geometry|Geometry&#x27;  type element of the petroleum system description|Workbook Published/PetroleumSystemElementType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|Reservoir|Reservoir|Reservoir|&#x27;Reservoir&#x27;  type element of the petroleum system description|Workbook Published/PetroleumSystemElementType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|Seal|Seal|Seal|Seal&#x27;  type element of the petroleum system description|Workbook Published/PetroleumSystemElementType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|Source|Source|Source|Source&#x27;  type element of the petroleum system description|Workbook Published/PetroleumSystemElementType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|`id` with prefix `namespace:reference-data--PetroleumSystemElementType:`|Code|Name|Alias|Description|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|
+|Geometry|Geometry|Geometry|-|Geometry&#x27;  type element of the petroleum system description|Workbook Published/PetroleumSystemElementType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|Reservoir|Reservoir|Reservoir|-|&#x27;Reservoir&#x27;  type element of the petroleum system description|Workbook Published/PetroleumSystemElementType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|Seal|Seal|Seal|-|Seal&#x27;  type element of the petroleum system description|Workbook Published/PetroleumSystemElementType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|Source|Source|Source|-|Source&#x27;  type element of the petroleum system description|Workbook Published/PetroleumSystemElementType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
 
 
  

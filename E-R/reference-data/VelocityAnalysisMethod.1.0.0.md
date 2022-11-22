@@ -122,10 +122,10 @@ Type of algorithm used to derive velocities such as Stacking NMO, Tomography.
 * The table below shows all 2 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--VelocityAnalysisMethod:`|Code|Name|Description|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|
-|NMO|NMO|NMO|Indicates that the velocity analysis method uses NMO (Normal Moveout)|Workbook Published/VelocityAnalysisMethod.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|Tomography|Tomography|Tomography|Indicates that the velocity analysis method uses Tomography|Workbook Published/VelocityAnalysisMethod.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|`id` with prefix `namespace:reference-data--VelocityAnalysisMethod:`|Code|Name|Alias|Description|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|
+|NMO|NMO|NMO|-|Indicates that the velocity analysis method uses NMO (Normal Moveout)|Workbook Published/VelocityAnalysisMethod.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|Tomography|Tomography|Tomography|-|Indicates that the velocity analysis method uses Tomography|Workbook Published/VelocityAnalysisMethod.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
 
 
  

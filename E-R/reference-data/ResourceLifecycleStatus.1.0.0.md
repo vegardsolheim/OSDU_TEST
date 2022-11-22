@@ -122,12 +122,12 @@ Used to describe the resource lifecycle statuses, where the resource is in the p
 * The table below shows all 4 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--ResourceLifecycleStatus:`|Code|Name|Description|AttributionAuthority|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|
-|ACCEPTED|ACCEPTED|ACCEPTED|When the ingestion process has completed successfully.|OSDU|Workbook Published/ResourceLifecycleStatus.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|LOADING|LOADING|LOADING|When the ingestion process received a request to create a resource.|OSDU|Workbook Published/ResourceLifecycleStatus.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|RECIEVED|RECIEVED|RECIEVED|After RECEIVED, the resource records are created and the content file is placed into storage. |OSDU|Workbook Published/ResourceLifecycleStatus.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|RESCINDED|RESCINDED|RESCINDED|When a resource is logically deleted from the data platform.  This means that the data, metadata, and content file(s) should not be used. |OSDU|Workbook Published/ResourceLifecycleStatus.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|`id` with prefix `namespace:reference-data--ResourceLifecycleStatus:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|ACCEPTED|ACCEPTED|ACCEPTED|-|When the ingestion process has completed successfully.|OSDU|Workbook Published/ResourceLifecycleStatus.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|LOADING|LOADING|LOADING|-|When the ingestion process received a request to create a resource.|OSDU|Workbook Published/ResourceLifecycleStatus.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|RECIEVED|RECIEVED|RECIEVED|-|After RECEIVED, the resource records are created and the content file is placed into storage.|OSDU|Workbook Published/ResourceLifecycleStatus.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|RESCINDED|RESCINDED|RESCINDED|-|When a resource is logically deleted from the data platform.  This means that the data, metadata, and content file(s) should not be used.|OSDU|Workbook Published/ResourceLifecycleStatus.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
 
 
  

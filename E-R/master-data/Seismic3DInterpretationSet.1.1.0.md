@@ -8,7 +8,7 @@ A seismic 3D interpretation survey is a collection of trace datasets with a comm
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--Seismic3DInterpretationSet:1.1.0`
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
-* **Migration Guide** [`osdu:wks:master-data--Seismic3DInterpretationSet:1.0.0` &rarr; `osdu:wks:master-data--Seismic3DInterpretationSet:1.1.0`](../../Guides/MigrationGuides/M10/Seismic3DInterpretationSet.1.0.0.md)
+* **Migration Guide (M10)** [`osdu:wks:master-data--Seismic3DInterpretationSet:1.0.0` &rarr; `osdu:wks:master-data--Seismic3DInterpretationSet:1.1.0`](../../Guides/MigrationGuides/M10/Seismic3DInterpretationSet.1.0.0.md)
 * Link to &rarr; [Proposal workbook Seismic3DInterpretationSet.1.1.0.xlsx](../../Proposals/master-data/Seismic3DInterpretationSet.1.1.0.xlsx) — (the link is only navigable in the Member GitLab)
 * Link to &rarr; [Authoring Schema Seismic3DInterpretationSet.1.1.0.json](../../Authoring/master-data/Seismic3DInterpretationSet.1.1.0.json)
 * Link to &rarr; [Generated Schema Seismic3DInterpretationSet.1.1.0.json](../../Generated/master-data/Seismic3DInterpretationSet.1.1.0.json)
@@ -209,7 +209,7 @@ A seismic 3D interpretation survey is a collection of trace datasets with a comm
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
-|data.SeismicBinGridID &rarr; [SeismicBinGrid](../work-product-component/SeismicBinGrid.1.0.0.md)| |string|optional|Seismic Bin Grid Id|A reference to the Bin Grid that all the associated traces and horizons are based on.|<code>^[\w\-\.]+:work-product-component\-\-SeismicBinGrid:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [SeismicBinGrid](../work-product-component/SeismicBinGrid.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.SeismicBinGridID &rarr; [SeismicBinGrid](../work-product-component/SeismicBinGrid.1.1.0.md)| |string|optional|Seismic Bin Grid Id|A reference to the Bin Grid that all the associated traces and horizons are based on.|<code>^[\w\-\.]+:work-product-component\-\-SeismicBinGrid:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [SeismicBinGrid](../work-product-component/SeismicBinGrid.1.1.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

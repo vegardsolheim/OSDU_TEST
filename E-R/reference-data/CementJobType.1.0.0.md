@@ -132,12 +132,12 @@ A single cement job. Possible Values: Primary, Plug, Squeeze, Unknown
 * The table below shows all 4 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--CementJobType:`|Code|Name|Description|AttributionAuthority|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|
-|Plug|Plug|Plug|Cement plugs placed into the casing or the open hole for purposes including, Abandoning depleted zones, Sealing off lost circulation zones, Sidetracking or directional drilling and Abandoning the entire well or wellbore.|WITSML|Workbook Published/CementJobType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Primary|Primary|Primary|Cement slurry placed behind the casing. Can be performed using a range of methods, including single stage, multi-stage and inner string cementing.|WITSML|Workbook Published/CementJobType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Squeeze|Squeeze|Squeeze|Forcing the cement slurry through perforated casing into the annulus or the formation.|WITSML|Workbook Published/CementJobType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Unknown|Unknown|Unknown|Unknown or Other type of cement job.|WITSML|Workbook Published/CementJobType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|`id` with prefix `namespace:reference-data--CementJobType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|Plug|Plug|Plug|-|Cement plugs placed into the casing or the open hole for purposes including, Abandoning depleted zones, Sealing off lost circulation zones, Sidetracking or directional drilling and Abandoning the entire well or wellbore.|WITSML|Workbook Published/CementJobType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Primary|Primary|Primary|-|Cement slurry placed behind the casing. Can be performed using a range of methods, including single stage, multi-stage and inner string cementing.|WITSML|Workbook Published/CementJobType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Squeeze|Squeeze|Squeeze|-|Forcing the cement slurry through perforated casing into the annulus or the formation.|WITSML|Workbook Published/CementJobType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Unknown|Unknown|Unknown|-|Unknown or Other type of cement job.|WITSML|Workbook Published/CementJobType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
 
 
  

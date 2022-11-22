@@ -7,7 +7,7 @@
 Generic reference object containing the universal properties of a Work Product Component for inclusion in data type specific Work Product Component objects
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractWorkProductComponent:1.1.0`
 * Schema status: PUBLISHED
-* **Migration Guide** [`osdu:wks:AbstractWorkProductComponent:1.0.0` &rarr; `osdu:wks:AbstractWorkProductComponent:1.1.0`](../../Guides/MigrationGuides/M12/AbstractWorkProductComponent.1.0.0.md)
+* **Migration Guide (M12)** [`osdu:wks:AbstractWorkProductComponent:1.0.0` &rarr; `osdu:wks:AbstractWorkProductComponent:1.1.0`](../../Guides/MigrationGuides/M12/AbstractWorkProductComponent.1.0.0.md)
 * Link to &rarr; [Proposal workbook AbstractWorkProductComponent.1.1.0.xlsx](../../Proposals/abstract/AbstractWorkProductComponent.1.1.0.xlsx) — (the link is only navigable in the Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractWorkProductComponent.1.1.0.json](../../Authoring/abstract/AbstractWorkProductComponent.1.1.0.json)
 * Link to &rarr; [Generated Schema AbstractWorkProductComponent.1.1.0.json](../../Generated/abstract/AbstractWorkProductComponent.1.1.0.json)
@@ -109,9 +109,11 @@ Generic reference object containing the universal properties of a Work Product C
 | Included by | [Activity.1.1.0](../work-product-component/Activity.1.1.0.md) | allOf | one |  |
 | Included by | [DataQuality.1.1.0](../work-product-component/DataQuality.1.1.0.md) | allOf | one |  |
 | Included by | [FaultSystem.1.2.0](../work-product-component/FaultSystem.1.2.0.md) | allOf | one |  |
+| Included by | [GeoReferencedImage.1.1.0](../work-product-component/GeoReferencedImage.1.1.0.md) | allOf | one |  |
 | Included by | [ProcessedInSAR.1.0.0](../work-product-component/ProcessedInSAR.1.0.0.md) | allOf | one |  |
 | Included by | [RockSampleAnalysis.1.0.0](../work-product-component/RockSampleAnalysis.1.0.0.md) | allOf | one |  |
 | Included by | [RockSampleAnalysis.1.1.0](../work-product-component/RockSampleAnalysis.1.1.0.md) | allOf | one |  |
+| Included by | [SeismicBinGrid.1.1.0](../work-product-component/SeismicBinGrid.1.1.0.md) | allOf | one |  |
 | Included by | [SeismicTraceData.1.2.0](../work-product-component/SeismicTraceData.1.2.0.md) | allOf | one |  |
 | Included by | [SeismicTraceData.1.3.0](../work-product-component/SeismicTraceData.1.3.0.md) | allOf | one |  |
 | Included by | [VelocityModeling.1.1.0](../work-product-component/VelocityModeling.1.1.0.md) | allOf | one |  |

@@ -122,11 +122,11 @@ Activity responsible for creating node list such as Acquisition, Processing, Vel
 * The table below shows all 3 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--SeismicBinGridType:`|Code|Name|Description|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|
-|Acq|Acq|Acquisition|Created based on nominal acquisition design.|Workbook Published/SeismicBinGridType.1.0.0.xlsx; commit SHA 8fc6463d.|2021-01-26T09:06:35-05:00|
-|Proc|Proc|Processing|Created by data processing activity.|Workbook Published/SeismicBinGridType.1.0.0.xlsx; commit SHA 8fc6463d.|2021-01-26T09:06:35-05:00|
-|Vel|Vel|Velocity|Created from velocity modeling.|Workbook Published/SeismicBinGridType.1.0.0.xlsx; commit SHA 8fc6463d.|2021-01-26T09:06:35-05:00|
+|`id` with prefix `namespace:reference-data--SeismicBinGridType:`|Code|Name|Alias|Description|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|
+|Acq|Acq|Acquisition|-|Created based on nominal acquisition design.|Workbook Published/SeismicBinGridType.1.0.0.xlsx; commit SHA 8fc6463d.|2021-01-26T09:06:35-05:00|
+|Proc|Proc|Processing|-|Created by data processing activity.|Workbook Published/SeismicBinGridType.1.0.0.xlsx; commit SHA 8fc6463d.|2021-01-26T09:06:35-05:00|
+|Vel|Vel|Velocity|-|Created from velocity modeling.|Workbook Published/SeismicBinGridType.1.0.0.xlsx; commit SHA 8fc6463d.|2021-01-26T09:06:35-05:00|
 
 
  
@@ -138,6 +138,7 @@ Activity responsible for creating node list such as Acquisition, Processing, Vel
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractBinGrid.1.0.0](../abstract/AbstractBinGrid.1.0.0.md) | BinGridTypeID | one |  |
+| Referred to by | [AbstractBinGrid.1.1.0](../abstract/AbstractBinGrid.1.1.0.md) | BinGridTypeID | one |  |
 | Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
 | Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
 | Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |

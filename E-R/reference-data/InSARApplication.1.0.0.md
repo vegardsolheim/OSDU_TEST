@@ -132,18 +132,18 @@ The primary business application of the InSAR data set
 * The table below shows all 10 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--InSARApplication:`|Code|Name|NameAlias[].AliasName|Description|AttributionAuthority|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|-----|
-|Biomass|Biomass|Biomass Estimation|Biomass|Biomass estimation|OSDU|Workbook Published/InSARApplication.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
-|CCS|CCS|CCS Monitoring|CO2 Injection|CCS and CO2 injection monitoring|OSDU|Workbook Published/InSARApplication.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
-|Geomorphology|Geomorphology|Geomorphology|Geomorphology|Geomorphology|OSDU|Workbook Published/InSARApplication.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
-|IceFlow|IceFlow|Ice flow|Ice flows|Ice flow|OSDU|Workbook Published/InSARApplication.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
-|OilAndGas|OilAndGas|Oil &amp; Gas Field Injection|Injection|Oil &amp; Gas field injection|OSDU|Workbook Published/InSARApplication.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
-|ShipDetection|ShipDetection|Ship Detection|Ships|Ship detection|OSDU|Workbook Published/InSARApplication.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
-|Tectonic|Tectonic|Tectonic|Tectonics|Tectonic|OSDU|Workbook Published/InSARApplication.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
-|VegetationMonitoring|VegetationMonitoring|Vegetation Monitoring|Vegetation-Monitoring|Vegetation monitoring|OSDU|Workbook Published/InSARApplication.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
-|Volcanology|Volcanology|Volcanology|Volcanology|Volcanology|OSDU|Workbook Published/InSARApplication.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
-|WellboreCasingFailure|WellboreCasingFailure |Wellbore Casing Failure|Wellbore-Casing|Wellbore Casing Failure|OSDU|Workbook Published/InSARApplication.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
+|`id` with prefix `namespace:reference-data--InSARApplication:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|Biomass|Biomass|Biomass Estimation|-|Biomass estimation|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Biomass"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook Published/InSARApplication.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
+|CCS|CCS|CCS Monitoring|-|CCS and CO2 injection monitoring|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"CO2&nbsp;Injection"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook Published/InSARApplication.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
+|Geomorphology|Geomorphology|Geomorphology|-|Geomorphology|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Geomorphology"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook Published/InSARApplication.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
+|IceFlow|IceFlow|Ice flow|-|Ice flow|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Ice&nbsp;flows"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook Published/InSARApplication.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
+|OilAndGas|OilAndGas|Oil &amp; Gas Field Injection|-|Oil &amp; Gas field injection|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Injection"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook Published/InSARApplication.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
+|ShipDetection|ShipDetection|Ship Detection|-|Ship detection|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Ships"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook Published/InSARApplication.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
+|Tectonic|Tectonic|Tectonic|-|Tectonic|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Tectonics"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook Published/InSARApplication.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
+|VegetationMonitoring|VegetationMonitoring|Vegetation Monitoring|-|Vegetation monitoring|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Vegetation-Monitoring"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook Published/InSARApplication.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
+|Volcanology|Volcanology|Volcanology|-|Volcanology|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Volcanology"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook Published/InSARApplication.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
+|WellboreCasingFailure|WellboreCasingFailure|Wellbore Casing Failure|-|Wellbore Casing Failure|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Wellbore-Casing"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook Published/InSARApplication.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
 
 
  

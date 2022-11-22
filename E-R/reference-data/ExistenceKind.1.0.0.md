@@ -122,16 +122,16 @@ ExistenceKind describes at which stage the instance is in the cradle-to-grave sp
 * The table below shows all 8 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--ExistenceKind:`|Code|Name|Description|AttributionAuthority|Comment|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|-----|
-|Actual|Actual|Actual|The data describes a concrete, real implementation currently setup on field.|OSDU|Proposed for Tubular (Well Delivery Schema)|Workbook Published/ExistenceKind.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|Inactive|Inactive|Inactive|The data described are no longer active.|OSDU|-|Workbook Published/ExistenceKind.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|MarkedForDisposal|MarkedForDisposal|Marked for Disposal|The data are marked for disposal.|OSDU|-|Workbook Published/ExistenceKind.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|Planned|Planned|Planned|The data describes a planified implementation of object under study and/or analysis, subject to evolve - prior being concretely deployed.|OSDU|Proposed for Tubular (Well Delivery Schema)|Workbook Published/ExistenceKind.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|Predicted|Predicted|Predicted|The data describes a prediction or forecast.|OSDU|-|Workbook Published/ExistenceKind.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|Proposed|Proposed|Proposed|The data describes a proposed implementation of object under study and/or analysis, subject to evolve - prior to being planned.|OSDU|-|Workbook Published/ExistenceKind.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|Prototype|Prototype|Prototype|The data describes a concrete implementation currently setup on field for TEST purpose.|OSDU|Proposed for Tubular (Well Delivery Schema)|Workbook Published/ExistenceKind.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|Simulated|Simulated|Simulated|The data is generated as a result of a simulation.|OSDU|-|Workbook Published/ExistenceKind.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|`id` with prefix `namespace:reference-data--ExistenceKind:`|Code|Name|Alias|Description|AttributionAuthority|Comment|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|Actual|Actual|Actual|-|The data describes a concrete, real implementation currently setup on field.|OSDU|Proposed for Tubular (Well Delivery Schema)|Workbook Published/ExistenceKind.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|Inactive|Inactive|Inactive|-|The data described are no longer active.|OSDU|-|Workbook Published/ExistenceKind.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|MarkedForDisposal|MarkedForDisposal|Marked for Disposal|-|The data are marked for disposal.|OSDU|-|Workbook Published/ExistenceKind.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|Planned|Planned|Planned|-|The data describes a planified implementation of object under study and/or analysis, subject to evolve - prior being concretely deployed.|OSDU|Proposed for Tubular (Well Delivery Schema)|Workbook Published/ExistenceKind.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|Predicted|Predicted|Predicted|-|The data describes a prediction or forecast.|OSDU|-|Workbook Published/ExistenceKind.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|Proposed|Proposed|Proposed|-|The data describes a proposed implementation of object under study and/or analysis, subject to evolve - prior to being planned.|OSDU|-|Workbook Published/ExistenceKind.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|Prototype|Prototype|Prototype|-|The data describes a concrete implementation currently setup on field for TEST purpose.|OSDU|Proposed for Tubular (Well Delivery Schema)|Workbook Published/ExistenceKind.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|Simulated|Simulated|Simulated|-|The data is generated as a result of a simulation.|OSDU|-|Workbook Published/ExistenceKind.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
 
 
  

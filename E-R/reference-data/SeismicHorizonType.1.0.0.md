@@ -122,13 +122,13 @@ Position on waveform where horizon is picked such as Peak (pk), Trough (tr), Plu
 * The table below shows all 5 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--SeismicHorizonType:`|Code|Name|Description|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|
-|Env|Env|Envelope|Picked on peak of energy envelope.|Workbook Published/SeismicHorizonType.1.0.0.xlsx; commit SHA d1d02436.|2021-02-10T09:05:03+01:00|
-|Peak|Peak|Peak|Picked on local maximum.|Workbook Published/SeismicHorizonType.1.0.0.xlsx; commit SHA d1d02436.|2021-02-10T09:05:03+01:00|
-|Trough|Trough|Trough|Picked on local minimum.|Workbook Published/SeismicHorizonType.1.0.0.xlsx; commit SHA d1d02436.|2021-02-10T09:05:03+01:00|
-|ZeroDown|ZeroDown|Plus to Minus Zero Crossing|Picked on zero crossing, high to low.|Workbook Published/SeismicHorizonType.1.0.0.xlsx; commit SHA d1d02436.|2021-02-10T09:05:03+01:00|
-|ZeroUp|ZeroUp|Minus to Plus Zero Crossing|Picked on zero crossing, low to high.|Workbook Published/SeismicHorizonType.1.0.0.xlsx; commit SHA d1d02436.|2021-02-10T09:05:03+01:00|
+|`id` with prefix `namespace:reference-data--SeismicHorizonType:`|Code|Name|Alias|Description|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|
+|Env|Env|Envelope|-|Picked on peak of energy envelope.|Workbook Published/SeismicHorizonType.1.0.0.xlsx; commit SHA d1d02436.|2021-02-10T09:05:03+01:00|
+|Peak|Peak|Peak|-|Picked on local maximum.|Workbook Published/SeismicHorizonType.1.0.0.xlsx; commit SHA d1d02436.|2021-02-10T09:05:03+01:00|
+|Trough|Trough|Trough|-|Picked on local minimum.|Workbook Published/SeismicHorizonType.1.0.0.xlsx; commit SHA d1d02436.|2021-02-10T09:05:03+01:00|
+|ZeroDown|ZeroDown|Plus to Minus Zero Crossing|-|Picked on zero crossing, high to low.|Workbook Published/SeismicHorizonType.1.0.0.xlsx; commit SHA d1d02436.|2021-02-10T09:05:03+01:00|
+|ZeroUp|ZeroUp|Minus to Plus Zero Crossing|-|Picked on zero crossing, low to high.|Workbook Published/SeismicHorizonType.1.0.0.xlsx; commit SHA d1d02436.|2021-02-10T09:05:03+01:00|
 
 
  

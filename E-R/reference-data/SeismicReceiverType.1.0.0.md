@@ -132,14 +132,14 @@ A catalog member defining a receiver type in seismic data acquisition.
 * The table below shows all 6 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--SeismicReceiverType:`|Code|Name|Description|ID|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|
-|3-ComponentGeophone|3-ComponentGeophone|3-Component Geophone|Three-component (three mutually orthogonal) geophone.|3-ComponentGeophone|Workbook Published/SeismicReceiverType.1.0.0.xlsx; commit SHA 3b2195ed.|2021-12-08T19:13:29+01:00|
-|LandStreamer|LandStreamer|Land Streamer|A towable geophone configuration for use on land.|LandStreamer|Workbook Published/SeismicReceiverType.1.0.0.xlsx; commit SHA 3b2195ed.|2021-12-08T19:13:29+01:00|
-|MarineStreamer|MarineStreamer|Marine Streamer|A marine cable incorporating pressure sensors designed for continuous towing through the water.|MarineStreamer|Workbook Published/SeismicReceiverType.1.0.0.xlsx; commit SHA 3b2195ed.|2021-12-08T19:13:29+01:00|
-|OBC|OBC|Ocean Bottom Cable|A cable designed to be laid or dragged on the sea floor containing receivers for several stations, usually 3- or 4-component usually 3- or 4-component (three mutually orthogonal geophones plus a hydrophone)..|OBC|Workbook Published/SeismicReceiverType.1.0.0.xlsx; commit SHA 3b2195ed.|2021-12-08T19:13:29+01:00|
-|OBS|OBS|Ocean Bottom Seismometer|A seismometer designed for planting on the sea floor, usually 3- or 4-component (three mutually orthogonal geophones plus a hydrophone).|OBS|Workbook Published/SeismicReceiverType.1.0.0.xlsx; commit SHA 3b2195ed.|2021-12-08T19:13:29+01:00|
-|VerticalComponentGeophone|VerticalComponentGeophone|Vertical Component Geophone|A simple, single (vertical) component geophone.|VerticalComponentGeophone|Workbook Published/SeismicReceiverType.1.0.0.xlsx; commit SHA 3b2195ed.|2021-12-08T19:13:29+01:00|
+|`id` with prefix `namespace:reference-data--SeismicReceiverType:`|Code|Name|Alias|Description|ID|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|3-ComponentGeophone|3-ComponentGeophone|3-Component Geophone|-|Three-component (three mutually orthogonal) geophone.|3-ComponentGeophone|Workbook Published/SeismicReceiverType.1.0.0.xlsx; commit SHA 3b2195ed.|2021-12-08T19:13:29+01:00|
+|LandStreamer|LandStreamer|Land Streamer|-|A towable geophone configuration for use on land.|LandStreamer|Workbook Published/SeismicReceiverType.1.0.0.xlsx; commit SHA 3b2195ed.|2021-12-08T19:13:29+01:00|
+|MarineStreamer|MarineStreamer|Marine Streamer|-|A marine cable incorporating pressure sensors designed for continuous towing through the water.|MarineStreamer|Workbook Published/SeismicReceiverType.1.0.0.xlsx; commit SHA 3b2195ed.|2021-12-08T19:13:29+01:00|
+|OBC|OBC|Ocean Bottom Cable|-|A cable designed to be laid or dragged on the sea floor containing receivers for several stations, usually 3- or 4-component usually 3- or 4-component (three mutually orthogonal geophones plus a hydrophone)..|OBC|Workbook Published/SeismicReceiverType.1.0.0.xlsx; commit SHA 3b2195ed.|2021-12-08T19:13:29+01:00|
+|OBS|OBS|Ocean Bottom Seismometer|-|A seismometer designed for planting on the sea floor, usually 3- or 4-component (three mutually orthogonal geophones plus a hydrophone).|OBS|Workbook Published/SeismicReceiverType.1.0.0.xlsx; commit SHA 3b2195ed.|2021-12-08T19:13:29+01:00|
+|VerticalComponentGeophone|VerticalComponentGeophone|Vertical Component Geophone|-|A simple, single (vertical) component geophone.|VerticalComponentGeophone|Workbook Published/SeismicReceiverType.1.0.0.xlsx; commit SHA 3b2195ed.|2021-12-08T19:13:29+01:00|
 
 
  

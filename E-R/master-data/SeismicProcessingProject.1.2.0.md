@@ -8,7 +8,7 @@ A seismic processing project is a type of business project which manages the cre
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--SeismicProcessingProject:1.2.0`
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
-* **Migration Guide** [`osdu:wks:master-data--SeismicProcessingProject:1.1.0` &rarr; `osdu:wks:master-data--SeismicProcessingProject:1.2.0`](../../Guides/MigrationGuides/M13/SeismicProcessingProject.1.1.0.md)
+* **Migration Guide (M13)** [`osdu:wks:master-data--SeismicProcessingProject:1.1.0` &rarr; `osdu:wks:master-data--SeismicProcessingProject:1.2.0`](../../Guides/MigrationGuides/M13/SeismicProcessingProject.1.1.0.md)
 * Link to &rarr; [Proposal workbook SeismicProcessingProject.1.2.0.xlsx](../../Proposals/master-data/SeismicProcessingProject.1.2.0.xlsx) — (the link is only navigable in the Member GitLab)
 * Link to &rarr; [Authoring Schema SeismicProcessingProject.1.2.0.json](../../Authoring/master-data/SeismicProcessingProject.1.2.0.json)
 * Link to &rarr; [Generated Schema SeismicProcessingProject.1.2.0.json](../../Generated/master-data/SeismicProcessingProject.1.2.0.json)
@@ -210,7 +210,7 @@ A seismic processing project is a type of business project which manages the cre
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.SeismicAcquisitionSurveys[] &rarr; [SeismicAcquisitionSurvey](SeismicAcquisitionSurvey.1.2.0.md)| |string|optional|Seismic Acquisition Surveys|List of seismic acquisition projects (surveys) that originated the underlying data used in Processing Project.  Trace data work product components have an explicit child relationship.  Other affiliated objects may use Lineage.|<code>^[\w\-\.]+:master-data\-\-SeismicAcquisitionSurvey:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [SeismicAcquisitionSurvey](SeismicAcquisitionSurvey.1.2.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.BinGridID &rarr; [SeismicBinGrid](../work-product-component/SeismicBinGrid.1.0.0.md)| |string|optional|Bin Grid Id|For 3D projects, BinGridID relates to the primary bin grid geometry for the processing; for 3D merge projects, it relates to the final (re-)projection and re-binning geometry.|<code>^[\w\-\.]+:work-product-component\-\-SeismicBinGrid:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [SeismicBinGrid](../work-product-component/SeismicBinGrid.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.BinGridID &rarr; [SeismicBinGrid](../work-product-component/SeismicBinGrid.1.1.0.md)| |string|optional|Bin Grid Id|For 3D projects, BinGridID relates to the primary bin grid geometry for the processing; for 3D merge projects, it relates to the final (re-)projection and re-binning geometry.|<code>^[\w\-\.]+:work-product-component\-\-SeismicBinGrid:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [SeismicBinGrid](../work-product-component/SeismicBinGrid.1.1.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

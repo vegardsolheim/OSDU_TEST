@@ -122,12 +122,12 @@ Geological type of fault geometry, such as Thrust (thr), Reverse (rev), Normal(n
 * The table below shows all 4 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--SeismicFaultType:`|Code|Name|Description|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|
-|Normal|Normal|Normal|Dip-slip fault with hanging wall moving down relative to foot wall.|Workbook Published/SeismicFaultType.1.0.0.xlsx; commit SHA 8a70fc32.|2021-02-08T21:10:16-05:00|
-|Reverse|Reverse|Reverse|High angle dip-slip fault with hanging wall moving up relative to footwall.|Workbook Published/SeismicFaultType.1.0.0.xlsx; commit SHA 8a70fc32.|2021-02-08T21:10:16-05:00|
-|Strikeslip|Strikeslip|Strike-slip|Fault with lateral slip.|Workbook Published/SeismicFaultType.1.0.0.xlsx; commit SHA 8a70fc32.|2021-02-08T21:10:16-05:00|
-|Thrust|Thrust|Thrust|Low angle dip-slip fault with hanging wall moving up relative to footwall.|Workbook Published/SeismicFaultType.1.0.0.xlsx; commit SHA 8a70fc32.|2021-02-08T21:10:16-05:00|
+|`id` with prefix `namespace:reference-data--SeismicFaultType:`|Code|Name|Alias|Description|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|
+|Normal|Normal|Normal|-|Dip-slip fault with hanging wall moving down relative to foot wall.|Workbook Published/SeismicFaultType.1.0.0.xlsx; commit SHA 8a70fc32.|2021-02-08T21:10:16-05:00|
+|Reverse|Reverse|Reverse|-|High angle dip-slip fault with hanging wall moving up relative to footwall.|Workbook Published/SeismicFaultType.1.0.0.xlsx; commit SHA 8a70fc32.|2021-02-08T21:10:16-05:00|
+|Strikeslip|Strikeslip|Strike-slip|-|Fault with lateral slip.|Workbook Published/SeismicFaultType.1.0.0.xlsx; commit SHA 8a70fc32.|2021-02-08T21:10:16-05:00|
+|Thrust|Thrust|Thrust|-|Low angle dip-slip fault with hanging wall moving up relative to footwall.|Workbook Published/SeismicFaultType.1.0.0.xlsx; commit SHA 8a70fc32.|2021-02-08T21:10:16-05:00|
 
 
  

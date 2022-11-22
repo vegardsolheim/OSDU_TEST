@@ -132,14 +132,14 @@ ParameterKind describes the value type of the parameter. Known values are intege
 * The table below shows all 6 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--ParameterKind:`|Code|Name|NameAlias[].AliasName|Description|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|DataObject|DataObject|Data Object|dataObject|The activity parameter is of type object-reference; DataObjectParameter is expected to carry the reference to the involved object.|Energistics|energyml|2.1|Workbook Published/ParameterKind.1.0.0.xlsx; commit SHA 030c2d9c.|2021-06-15T11:10:32+00:00|
-|Double|Double|Double|double|The activity parameter is of type floating point (double); DataQuantityParameter is expected to carry the value.|Energistics|energyml|2.1|Workbook Published/ParameterKind.1.0.0.xlsx; commit SHA 030c2d9c.|2021-06-15T11:10:32+00:00|
-|Integer|Integer|Integer|integer|The activity parameter is of type integer; IntegerQuantityParameter is expected to carry the value.|Energistics|energyml|2.1|Workbook Published/ParameterKind.1.0.0.xlsx; commit SHA 030c2d9c.|2021-06-15T11:10:32+00:00|
-|String|String|String|string|The activity parameter is of type string; StringParameter is expected to carry the value.|Energistics|energyml|2.1|Workbook Published/ParameterKind.1.0.0.xlsx; commit SHA 030c2d9c.|2021-06-15T11:10:32+00:00|
-|SubActivity|SubActivity|Sub Activity|subActivity|The activity parameter is of type object-reference; DataObjectParameter is expected to carry the reference to the sub-activity.|Energistics|energyml|2.1|Workbook Published/ParameterKind.1.0.0.xlsx; commit SHA 030c2d9c.|2021-06-15T11:10:32+00:00|
-|Timestamp|Timestamp|Timestamp|timestamp|The activity parameter is of type timestamp; TimeIndexParameter is expected to carry the value.|Energistics|energyml|2.1|Workbook Published/ParameterKind.1.0.0.xlsx; commit SHA 030c2d9c.|2021-06-15T11:10:32+00:00|
+|`id` with prefix `namespace:reference-data--ParameterKind:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|DataObject|DataObject|Data Object|-|The activity parameter is of type object-reference; DataObjectParameter is expected to carry the reference to the involved object.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"dataObject"<br>&nbsp;&nbsp;}<br>]|Energistics|energyml|2.1|Workbook Published/ParameterKind.1.0.0.xlsx; commit SHA 030c2d9c.|2021-06-15T11:10:32+00:00|
+|Double|Double|Double|-|The activity parameter is of type floating point (double); DataQuantityParameter is expected to carry the value.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"double"<br>&nbsp;&nbsp;}<br>]|Energistics|energyml|2.1|Workbook Published/ParameterKind.1.0.0.xlsx; commit SHA 030c2d9c.|2021-06-15T11:10:32+00:00|
+|Integer|Integer|Integer|-|The activity parameter is of type integer; IntegerQuantityParameter is expected to carry the value.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"integer"<br>&nbsp;&nbsp;}<br>]|Energistics|energyml|2.1|Workbook Published/ParameterKind.1.0.0.xlsx; commit SHA 030c2d9c.|2021-06-15T11:10:32+00:00|
+|String|String|String|-|The activity parameter is of type string; StringParameter is expected to carry the value.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"string"<br>&nbsp;&nbsp;}<br>]|Energistics|energyml|2.1|Workbook Published/ParameterKind.1.0.0.xlsx; commit SHA 030c2d9c.|2021-06-15T11:10:32+00:00|
+|SubActivity|SubActivity|Sub Activity|-|The activity parameter is of type object-reference; DataObjectParameter is expected to carry the reference to the sub-activity.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"subActivity"<br>&nbsp;&nbsp;}<br>]|Energistics|energyml|2.1|Workbook Published/ParameterKind.1.0.0.xlsx; commit SHA 030c2d9c.|2021-06-15T11:10:32+00:00|
+|Timestamp|Timestamp|Timestamp|-|The activity parameter is of type timestamp; TimeIndexParameter is expected to carry the value.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"timestamp"<br>&nbsp;&nbsp;}<br>]|Energistics|energyml|2.1|Workbook Published/ParameterKind.1.0.0.xlsx; commit SHA 030c2d9c.|2021-06-15T11:10:32+00:00|
 
 
  

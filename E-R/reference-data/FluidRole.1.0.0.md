@@ -132,19 +132,19 @@ Purpose the fluid will play in the wellbore, such as Cement Displacement, Hole C
 * The table below shows all 11 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--FluidRole:`|Code|Name|Description|AttributionAuthority|ID|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|-----|
-|Cement%20Displacement|Cement Displacement|Cement Displacement|Cement Displacement|OSDU|Cement%20Displacement|Workbook Published/FluidRole.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Chemical%20Wash|Chemical Wash|Chemical Wash|Chemical Wash|OSDU|Chemical%20Wash|Workbook Published/FluidRole.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Completion%20Fluid|Completion Fluid|Completion Fluid|Completion Fluid|OSDU|Completion%20Fluid|Workbook Published/FluidRole.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Drilling%20Fluid|Drilling Fluid|Drilling Fluid|Drilling Fluid|OSDU|Drilling%20Fluid|Workbook Published/FluidRole.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Flush|Flush|Flush|Flush|OSDU|Flush|Workbook Published/FluidRole.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Hole%20Cleaning%20Sweep|Hole Cleaning Sweep|Hole Cleaning Sweep|Hole Cleaning Sweep|OSDU|Hole%20Cleaning%20Sweep|Workbook Published/FluidRole.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Packer%20Fluid|Packer Fluid|Packer Fluid|Packer Fluid|OSDU|Packer%20Fluid|Workbook Published/FluidRole.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Pipe%20Release%20Pill|Pipe Release Pill|Pipe Release Pill|Pipe Release Pill|OSDU|Pipe%20Release%20Pill|Workbook Published/FluidRole.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Plug|Plug|Plug|Plug|OSDU|Plug|Workbook Published/FluidRole.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Spacer|Spacer|Spacer|Spacer|OSDU|Spacer|Workbook Published/FluidRole.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Suspension%20Fluid|Suspension Fluid|Suspension Fluid|Suspension Fluid|OSDU|Suspension%20Fluid|Workbook Published/FluidRole.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|`id` with prefix `namespace:reference-data--FluidRole:`|Code|Name|Alias|Description|AttributionAuthority|ID|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|Cement%20Displacement|Cement Displacement|Cement Displacement|-|Cement Displacement|OSDU|Cement%20Displacement|Workbook Published/FluidRole.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Chemical%20Wash|Chemical Wash|Chemical Wash|-|Chemical Wash|OSDU|Chemical%20Wash|Workbook Published/FluidRole.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Completion%20Fluid|Completion Fluid|Completion Fluid|-|Completion Fluid|OSDU|Completion%20Fluid|Workbook Published/FluidRole.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Drilling%20Fluid|Drilling Fluid|Drilling Fluid|-|Drilling Fluid|OSDU|Drilling%20Fluid|Workbook Published/FluidRole.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Flush|Flush|Flush|-|Flush|OSDU|Flush|Workbook Published/FluidRole.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Hole%20Cleaning%20Sweep|Hole Cleaning Sweep|Hole Cleaning Sweep|-|Hole Cleaning Sweep|OSDU|Hole%20Cleaning%20Sweep|Workbook Published/FluidRole.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Packer%20Fluid|Packer Fluid|Packer Fluid|-|Packer Fluid|OSDU|Packer%20Fluid|Workbook Published/FluidRole.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Pipe%20Release%20Pill|Pipe Release Pill|Pipe Release Pill|-|Pipe Release Pill|OSDU|Pipe%20Release%20Pill|Workbook Published/FluidRole.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Plug|Plug|Plug|-|Plug|OSDU|Plug|Workbook Published/FluidRole.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Spacer|Spacer|Spacer|-|Spacer|OSDU|Spacer|Workbook Published/FluidRole.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Suspension%20Fluid|Suspension Fluid|Suspension Fluid|-|Suspension Fluid|OSDU|Suspension%20Fluid|Workbook Published/FluidRole.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
 
 
  

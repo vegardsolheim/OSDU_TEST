@@ -58,6 +58,7 @@ A geographic position on the surface of the earth.
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Included by | [AbstractBinGrid.1.0.0](AbstractBinGrid.1.0.0.md) | ABCDBinGridLocalCoordinates[] | many (as array) |  |
+| Included by | [AbstractBinGrid.1.1.0](AbstractBinGrid.1.1.0.md) | ABCDBinGridLocalCoordinates[] | many (as array) | Deprecated |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

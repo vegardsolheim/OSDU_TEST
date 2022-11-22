@@ -132,13 +132,13 @@ Type of Organisational Role that a person can perform
 * The table below shows all 5 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--PersonnelOrganisationRole:`|Code|Name|Description|AttributionAuthority|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|
-|operator|operator|Operator|Personnel working for the operating company that the well is being drilled for|OSDU|Workbook Published/PersonnelOrganisationRole.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|regulatory|regulatory|Regulatory|Personnel from a government/regulatory authority|OSDU|Workbook Published/PersonnelOrganisationRole.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|rig_contractor|rig_contractor|Rig Contractor|Personnel working for the rig contractor executing the work on behalf of the operator|OSDU|Workbook Published/PersonnelOrganisationRole.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|security|security|Security|Security contractor personnel|OSDU|Workbook Published/PersonnelOrganisationRole.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|service_company|service_company|Service Company|Service contractor personnel|OSDU|Workbook Published/PersonnelOrganisationRole.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
+|`id` with prefix `namespace:reference-data--PersonnelOrganisationRole:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|operator|operator|Operator|-|Personnel working for the operating company that the well is being drilled for|OSDU|Workbook Published/PersonnelOrganisationRole.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
+|regulatory|regulatory|Regulatory|-|Personnel from a government/regulatory authority|OSDU|Workbook Published/PersonnelOrganisationRole.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
+|rig_contractor|rig_contractor|Rig Contractor|-|Personnel working for the rig contractor executing the work on behalf of the operator|OSDU|Workbook Published/PersonnelOrganisationRole.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
+|security|security|Security|-|Security contractor personnel|OSDU|Workbook Published/PersonnelOrganisationRole.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
+|service_company|service_company|Service Company|-|Service contractor personnel|OSDU|Workbook Published/PersonnelOrganisationRole.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
 
 
  
@@ -156,6 +156,7 @@ Type of Organisational Role that a person can perform
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [OperationsReport.1.0.0](../master-data/OperationsReport.1.0.0.md) | Personnel[].OrganizationRole | many (as array) |  |
 | Referred to by | [OperationsReport.1.1.0](../master-data/OperationsReport.1.1.0.md) | Personnel[].OrganizationRole | many (as array) |  |
+| Referred to by | [OperationsReport.1.2.0](../master-data/OperationsReport.1.2.0.md) | Personnel[].OrganizationRole | many (as array) |  |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

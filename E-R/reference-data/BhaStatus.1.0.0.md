@@ -132,10 +132,10 @@ The status of the Bottom Hole Assembly. Proposed reference values: final, progre
 * The table below shows all 2 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--BhaStatus:`|Code|Name|Description|AttributionAuthority|ID|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|-----|
-|Final|Final|Final|Status as during execution|WITSML|Final|Workbook Published/BhaStatus.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Planned|Planned|Planned|Status in the planning phase|WITSML|Planned|Workbook Published/BhaStatus.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|`id` with prefix `namespace:reference-data--BhaStatus:`|Code|Name|Alias|Description|AttributionAuthority|ID|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|Final|Final|Final|-|Status as during execution|WITSML|Final|Workbook Published/BhaStatus.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Planned|Planned|Planned|-|Status in the planning phase|WITSML|Planned|Workbook Published/BhaStatus.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
 
 
  

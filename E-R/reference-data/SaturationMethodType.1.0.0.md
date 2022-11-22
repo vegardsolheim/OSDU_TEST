@@ -132,11 +132,11 @@ The method used to obtain the saturation measurement values, e.g., Dean Stark, R
 * The table below shows all 3 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--SaturationMethodType:`|Code|Name|Description|AttributionPublication|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|
-|DeanStark|DeanStark|Dean Stark|A method for the measurement of fluid saturations in a core sample by distillation extraction.|Schlumberger Oilfield Glossary: https://glossary.oilfield.slb.com/en/terms/d/dean-stark_extraction|Workbook Published/SaturationMethodType.1.0.0.xlsx; commit SHA c5c4b73e.|2022-05-19T15:16:22+02:00|
-|KarlFischer|KarlFischer|Karl Fischer|Method for determining fluid saturations by means of titration using solvents, typically methanol and toluene.|-|Workbook Published/SaturationMethodType.1.0.0.xlsx; commit SHA c5c4b73e.|2022-05-19T15:16:22+02:00|
-|Retort|Retort|Retort|A technique for measuring the fluid saturations in a core sample by heating the sample and measuring the volumes of water and oil driven off. |Schlumberger Oilfield Glossary: https://glossary.oilfield.slb.com/en/terms/r/retort_method|Workbook Published/SaturationMethodType.1.0.0.xlsx; commit SHA c5c4b73e.|2022-05-19T15:16:22+02:00|
+|`id` with prefix `namespace:reference-data--SaturationMethodType:`|Code|Name|Alias|Description|AttributionPublication|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|DeanStark|DeanStark|Dean Stark|-|A method for the measurement of fluid saturations in a core sample by distillation extraction.|Schlumberger Oilfield Glossary: https://glossary.oilfield.slb.com/en/terms/d/dean-stark_extraction|Workbook Published/SaturationMethodType.1.0.0.xlsx; commit SHA c5c4b73e.|2022-05-19T15:16:22+02:00|
+|KarlFischer|KarlFischer|Karl Fischer|-|Method for determining fluid saturations by means of titration using solvents, typically methanol and toluene.|-|Workbook Published/SaturationMethodType.1.0.0.xlsx; commit SHA c5c4b73e.|2022-05-19T15:16:22+02:00|
+|Retort|Retort|Retort|-|A technique for measuring the fluid saturations in a core sample by heating the sample and measuring the volumes of water and oil driven off.|Schlumberger Oilfield Glossary: https://glossary.oilfield.slb.com/en/terms/r/retort_method|Workbook Published/SaturationMethodType.1.0.0.xlsx; commit SHA c5c4b73e.|2022-05-19T15:16:22+02:00|
 
 
  

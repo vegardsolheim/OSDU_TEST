@@ -12,7 +12,7 @@ definitions and Code styles. The previous OSDU values, which often used inconsis
 superseding values indicated. If operators want to migrate to the PPDM reference values a migration is required, which 
 is presented in the individual migration pages:
 
-1. [BitType:1.0.1 Migration](BitType.1.0.0.md)
+1. [BitType:1.0.1 Migration](BitType.1.0.1.md)
 2. [DrillingReasonType:1.0.0](DrillingReasonType.1.0.0.md) (deprecation)
 2. [SeismicEnergySourceType:1.0.1 Migration](SeismicEnergySourceType.1.0.0.md)
 3. [VerticalMeasurementPath:1.0.1 Migration](VerticalMeasurementPath.1.0.0.md)
@@ -34,6 +34,13 @@ is presented in the individual migration pages:
 
 * One new property in `osdu:wks:master-data--ConnectedSourceDataJob:1.2.0`, details in 
   [this page](ConnectedSourceDataJob.1.1.0.md).
+
+## Well Delivery
+
+* Value type corrections for [`OperationsReport:1.2.0`](OperationsReport.1.1.0.md), combined with a number of title and
+  description improvements.
+* Additional `data.VerticalMeasurement` for [`HoleSection:1.1.0`](HoleSection.1.0.0.md) to provide a firm zero-depth
+  point.
 
 # Links
 

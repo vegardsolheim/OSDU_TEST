@@ -132,14 +132,14 @@ The value type of well log curve samples, e.g. Float, double, string.
 * The table below shows all 6 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--CurveSampleType:`|Code|Name|Description|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|
-|boolean|boolean|Boolean|Curve samples are represented as boolean values.|Workbook Published/CurveSampleType.1.0.0.xlsx; commit SHA b1a6b16e.|2022-03-04T06:15:00-06:00|
-|datetime|datetime|Date-Time|Curve samples are represented as date-time values.|Workbook Published/CurveSampleType.1.0.0.xlsx; commit SHA b1a6b16e.|2022-03-04T06:15:00-06:00|
-|double|double|Double Precision Floating Point|Curve samples are represented as double precision numbers.|Workbook Published/CurveSampleType.1.0.0.xlsx; commit SHA b1a6b16e.|2022-03-04T06:15:00-06:00|
-|float|float|Floating Point|Curve samples are represented as floating point numbers.|Workbook Published/CurveSampleType.1.0.0.xlsx; commit SHA b1a6b16e.|2022-03-04T06:15:00-06:00|
-|int|int|Integer|Curve samples are represented as integer numbers.|Workbook Published/CurveSampleType.1.0.0.xlsx; commit SHA b1a6b16e.|2022-03-04T06:15:00-06:00|
-|string|string|String|Curve samples are represented as text strings.|Workbook Published/CurveSampleType.1.0.0.xlsx; commit SHA b1a6b16e.|2022-03-04T06:15:00-06:00|
+|`id` with prefix `namespace:reference-data--CurveSampleType:`|Code|Name|Alias|Description|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|
+|boolean|boolean|Boolean|-|Curve samples are represented as boolean values.|Workbook Published/CurveSampleType.1.0.0.xlsx; commit SHA b1a6b16e.|2022-03-04T06:15:00-06:00|
+|datetime|datetime|Date-Time|-|Curve samples are represented as date-time values.|Workbook Published/CurveSampleType.1.0.0.xlsx; commit SHA b1a6b16e.|2022-03-04T06:15:00-06:00|
+|double|double|Double Precision Floating Point|-|Curve samples are represented as double precision numbers.|Workbook Published/CurveSampleType.1.0.0.xlsx; commit SHA b1a6b16e.|2022-03-04T06:15:00-06:00|
+|float|float|Floating Point|-|Curve samples are represented as floating point numbers.|Workbook Published/CurveSampleType.1.0.0.xlsx; commit SHA b1a6b16e.|2022-03-04T06:15:00-06:00|
+|int|int|Integer|-|Curve samples are represented as integer numbers.|Workbook Published/CurveSampleType.1.0.0.xlsx; commit SHA b1a6b16e.|2022-03-04T06:15:00-06:00|
+|string|string|String|-|Curve samples are represented as text strings.|Workbook Published/CurveSampleType.1.0.0.xlsx; commit SHA b1a6b16e.|2022-03-04T06:15:00-06:00|
 
 
  

@@ -132,10 +132,10 @@ A type of security scheme, such as OAuth2, used to generate access credentials t
 * The table below shows all 2 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--SecuritySchemeType:`|Code|Name|Description|AttributionAuthority|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|
-|Bearer|Bearer|Bearer Token|Requests are authorized using an access key, such as a JSON Web Token (JWT).|OSDU|Workbook Published/SecuritySchemeType.1.0.0.xlsx; commit SHA a32f0561.|2022-07-01T11:30:40-05:00|
-|OAuth2|OAuth2|OAuth 2.0|Requests are authorized using open, industry-standard OAuth 2.0 authorization flows.|OSDU|Workbook Published/SecuritySchemeType.1.0.0.xlsx; commit SHA a32f0561.|2022-07-01T11:30:40-05:00|
+|`id` with prefix `namespace:reference-data--SecuritySchemeType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|Bearer|Bearer|Bearer Token|-|Requests are authorized using an access key, such as a JSON Web Token (JWT).|OSDU|Workbook Published/SecuritySchemeType.1.0.0.xlsx; commit SHA a32f0561.|2022-07-01T11:30:40-05:00|
+|OAuth2|OAuth2|OAuth 2.0|-|Requests are authorized using open, industry-standard OAuth 2.0 authorization flows.|OSDU|Workbook Published/SecuritySchemeType.1.0.0.xlsx; commit SHA a32f0561.|2022-07-01T11:30:40-05:00|
 
 
  

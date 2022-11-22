@@ -132,12 +132,12 @@ Fluid Direction [Well Fluid Direction] is the flow direction of the wellhead str
 * The table below shows all 4 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--WellFluidDirection:`|Code|Name|Description|AttributionAuthority|AttributionPublication|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|-----|
-|DualFlow|DualFlow|Dual flow|A Dual Flow Fluid Direction indicates that the well is capable of both inflow and outflow, either simultaneously or cyclically.|PPDM WSC v3|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|Workbook Published/WellFluidDirection.1.0.0.xlsx; commit SHA f15fa6a4.|2022-04-27T12:05:47+02:00|
-|Inflow|Inflow|Inflow|The Inflow Fluid Direction indicates that fluids from the surface are moved downhole.|PPDM WSC v3|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|Workbook Published/WellFluidDirection.1.0.0.xlsx; commit SHA f15fa6a4.|2022-04-27T12:05:47+02:00|
-|Outflow|Outflow|Outflow|The Outflow Fluid Direction indicates that fluids from downhole are moved to the surface.|PPDM WSC v3|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|Workbook Published/WellFluidDirection.1.0.0.xlsx; commit SHA f15fa6a4.|2022-04-27T12:05:47+02:00|
-|Static|Static|Static|A Static Fluid Direction indicates that there is no movement of fluids.|PPDM WSC v3|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|Workbook Published/WellFluidDirection.1.0.0.xlsx; commit SHA f15fa6a4.|2022-04-27T12:05:47+02:00|
+|`id` with prefix `namespace:reference-data--WellFluidDirection:`|Code|Name|Alias|Description|AttributionAuthority|AttributionPublication|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|DualFlow|DualFlow|Dual flow|-|A Dual Flow Fluid Direction indicates that the well is capable of both inflow and outflow, either simultaneously or cyclically.|PPDM WSC v3|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|Workbook Published/WellFluidDirection.1.0.0.xlsx; commit SHA f15fa6a4.|2022-04-27T12:05:47+02:00|
+|Inflow|Inflow|Inflow|-|The Inflow Fluid Direction indicates that fluids from the surface are moved downhole.|PPDM WSC v3|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|Workbook Published/WellFluidDirection.1.0.0.xlsx; commit SHA f15fa6a4.|2022-04-27T12:05:47+02:00|
+|Outflow|Outflow|Outflow|-|The Outflow Fluid Direction indicates that fluids from downhole are moved to the surface.|PPDM WSC v3|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|Workbook Published/WellFluidDirection.1.0.0.xlsx; commit SHA f15fa6a4.|2022-04-27T12:05:47+02:00|
+|Static|Static|Static|-|A Static Fluid Direction indicates that there is no movement of fluids.|PPDM WSC v3|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|Workbook Published/WellFluidDirection.1.0.0.xlsx; commit SHA f15fa6a4.|2022-04-27T12:05:47+02:00|
 
 
  

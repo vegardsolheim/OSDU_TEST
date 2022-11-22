@@ -132,11 +132,11 @@ Reference value used by QualityDataRule to indicate the purpose and expected rea
 * The table below shows all 3 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--DataRulePurposeType:`|Code|Name|NameAlias[].AliasName|ID|Description|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|-----|
-|Error|Error|Error|ERROR|Error|Failing to pass the QualityDataRule causes an error.|Workbook Published/DataRulePurposeType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|Information|Information|Information|INFORMATION|Information|Failing to pass the QualityDataRule is informational only.|Workbook Published/DataRulePurposeType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|Warning|Warning|Warning|WARN|Warning|Failing to pass the QualityDataRule causes a warning.|Workbook Published/DataRulePurposeType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|`id` with prefix `namespace:reference-data--DataRulePurposeType:`|Code|Name|Alias|Description|NameAlias|ID|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|Error|Error|Error|-|Failing to pass the QualityDataRule causes an error.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"ERROR"<br>&nbsp;&nbsp;}<br>]|Error|Workbook Published/DataRulePurposeType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|Information|Information|Information|-|Failing to pass the QualityDataRule is informational only.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"INFORMATION"<br>&nbsp;&nbsp;}<br>]|Information|Workbook Published/DataRulePurposeType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|Warning|Warning|Warning|-|Failing to pass the QualityDataRule causes a warning.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"WARN"<br>&nbsp;&nbsp;}<br>]|Warning|Workbook Published/DataRulePurposeType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
 
 
  

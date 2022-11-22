@@ -132,18 +132,18 @@ Proposed reference values: L1, L2, L3, L4, L5, L6
 * The table below shows all 10 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--ActivityLevel:`|Code|Name|Description|AttributionAuthority|ID|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|-----|
-|L10|L10|L10|Spare4|SLB|L10|Workbook Published/ActivityLevel.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|L1|L1|L1|Value Stream|SLB|L1|Workbook Published/ActivityLevel.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|L2|L2|L2|Process|SLB|L2|Workbook Published/ActivityLevel.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|L3|L3|L3|Sub-Process|SLB|L3|Workbook Published/ActivityLevel.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|L4|L4|L4|Activity|SLB|L4|Workbook Published/ActivityLevel.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|L5|L5|L5|Activity Pond|SLB|L5|Workbook Published/ActivityLevel.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|L6|L6|L6|Task Pond|SLB|L6|Workbook Published/ActivityLevel.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|L7|L7|L7|Spare1|SLB|L7|Workbook Published/ActivityLevel.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|L8|L8|L8|Spare2|SLB|L8|Workbook Published/ActivityLevel.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|L9|L9|L9|Spare3|SLB|L9|Workbook Published/ActivityLevel.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|`id` with prefix `namespace:reference-data--ActivityLevel:`|Code|Name|Alias|Description|AttributionAuthority|ID|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|L10|L10|L10|-|Spare4|SLB|L10|Workbook Published/ActivityLevel.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|L1|L1|L1|-|Value Stream|SLB|L1|Workbook Published/ActivityLevel.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|L2|L2|L2|-|Process|SLB|L2|Workbook Published/ActivityLevel.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|L3|L3|L3|-|Sub-Process|SLB|L3|Workbook Published/ActivityLevel.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|L4|L4|L4|-|Activity|SLB|L4|Workbook Published/ActivityLevel.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|L5|L5|L5|-|Activity Pond|SLB|L5|Workbook Published/ActivityLevel.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|L6|L6|L6|-|Task Pond|SLB|L6|Workbook Published/ActivityLevel.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|L7|L7|L7|-|Spare1|SLB|L7|Workbook Published/ActivityLevel.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|L8|L8|L8|-|Spare2|SLB|L8|Workbook Published/ActivityLevel.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|L9|L9|L9|-|Spare3|SLB|L9|Workbook Published/ActivityLevel.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
 
 
  

@@ -122,10 +122,10 @@ Mathematical model describing generation of nodes for a regular grid.  Either 4 
 * The table below shows all 2 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--BinGridDefinitionMethodType:`|Code|Name|Description|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|
-|4Corner|4Corner|4 Corner Points|Grid defined in metadata by ABCD properties.|Workbook Published/BinGridDefinitionMethodType.1.0.0.xlsx; commit SHA 49916c87.|2021-02-08T21:36:40-05:00|
-|P6|P6|P6|Grid defined in metadata by SEG P6 properties.|Workbook Published/BinGridDefinitionMethodType.1.0.0.xlsx; commit SHA 49916c87.|2021-02-08T21:36:40-05:00|
+|`id` with prefix `namespace:reference-data--BinGridDefinitionMethodType:`|Code|Name|Alias|Description|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|
+|4Corner|4Corner|4 Corner Points|-|Grid defined in metadata by ABCD properties.|Workbook Published/BinGridDefinitionMethodType.1.0.0.xlsx; commit SHA 49916c87.|2021-02-08T21:36:40-05:00|
+|P6|P6|P6|-|Grid defined in metadata by SEG P6 properties.|Workbook Published/BinGridDefinitionMethodType.1.0.0.xlsx; commit SHA 49916c87.|2021-02-08T21:36:40-05:00|
 
 
  
@@ -137,6 +137,7 @@ Mathematical model describing generation of nodes for a regular grid.  Either 4 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractBinGrid.1.0.0](../abstract/AbstractBinGrid.1.0.0.md) | BinGridDefinitionMethodTypeID | one |  |
+| Referred to by | [AbstractBinGrid.1.1.0](../abstract/AbstractBinGrid.1.1.0.md) | BinGridDefinitionMethodTypeID | one |  |
 | Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
 | Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
 | Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |

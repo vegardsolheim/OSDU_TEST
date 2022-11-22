@@ -10,7 +10,7 @@ This is used to store result from a run of Data Quality Metric Evaluation engine
 * Governance Authorities: OSDU
 * Supported formats: `csv`
 * **Superseded by** &rarr; [`osdu:wks:work-product-component--DataQuality:1.1.0`](DataQuality.1.1.0.md)
-* **Migration Guide** [`osdu:wks:work-product-component--DataQuality:1.0.0` &rarr; `osdu:wks:work-product-component--DataQuality:1.1.0`](../../Guides/MigrationGuides/M12/DataQuality.1.0.0.md)
+* **Migration Guide (M12)** [`osdu:wks:work-product-component--DataQuality:1.0.0` &rarr; `osdu:wks:work-product-component--DataQuality:1.1.0`](../../Guides/MigrationGuides/M12/DataQuality.1.0.0.md)
 * Link to &rarr; [Authoring Schema DataQuality.1.0.0.json](../../Authoring/work-product-component/DataQuality.1.0.0.json)
 * Link to &rarr; [Generated Schema DataQuality.1.0.0.json](../../Generated/work-product-component/DataQuality.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource DataQuality.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//work-product-component/DataQuality.1.0.0.json)

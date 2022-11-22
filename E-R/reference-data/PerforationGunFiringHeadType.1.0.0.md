@@ -132,11 +132,11 @@ The Perforating Gun Firing Head Type used in a perforation interval.
 * The table below shows all 3 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--PerforationGunFiringHeadType:`|Code|Name|Description|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|
-|DetonatingBar|DetonatingBar|Detonating Bar|Detonating Bar|Workbook Published/PerforationGunFiringHeadType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|Electronic|Electronic|Electronic|Electronic|Workbook Published/PerforationGunFiringHeadType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|Hydraulic|Hydraulic|Hydraulic|Hydraulic|Workbook Published/PerforationGunFiringHeadType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|`id` with prefix `namespace:reference-data--PerforationGunFiringHeadType:`|Code|Name|Alias|Description|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|
+|DetonatingBar|DetonatingBar|Detonating Bar|-|Detonating Bar|Workbook Published/PerforationGunFiringHeadType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|Electronic|Electronic|Electronic|-|Electronic|Workbook Published/PerforationGunFiringHeadType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|Hydraulic|Hydraulic|Hydraulic|-|Hydraulic|Workbook Published/PerforationGunFiringHeadType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
 
 
  

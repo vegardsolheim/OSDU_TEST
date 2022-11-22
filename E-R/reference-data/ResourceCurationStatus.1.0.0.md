@@ -122,11 +122,11 @@ Used to describe the resource curation statuses.
 * The table below shows all 3 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--ResourceCurationStatus:`|Code|Name|Description|AttributionAuthority|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|
-|CREATED|CREATED|CREATED|The resource instance has been created, but ingestion has not yet started.|OSDU|Workbook Published/ResourceCurationStatus.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|CURATED|CURATED|CURATED|The curation process has completed.  |OSDU|Workbook Published/ResourceCurationStatus.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|CURATING|CURATING|CURATING|The curation process is in progress. E.g. A Document ingestion is going through the process of extracting artefact, collecting metadata needed, etc.|OSDU|Workbook Published/ResourceCurationStatus.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|`id` with prefix `namespace:reference-data--ResourceCurationStatus:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|CREATED|CREATED|CREATED|-|The resource instance has been created, but ingestion has not yet started.|OSDU|Workbook Published/ResourceCurationStatus.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|CURATED|CURATED|CURATED|-|The curation process has completed.|OSDU|Workbook Published/ResourceCurationStatus.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|CURATING|CURATING|CURATING|-|The curation process is in progress. E.g. A Document ingestion is going through the process of extracting artefact, collecting metadata needed, etc.|OSDU|Workbook Published/ResourceCurationStatus.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
 
 
  

@@ -132,10 +132,10 @@ A reference value catalog containing the names of the nested analysis objects in
 * The table below shows all 2 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--RockSampleAnalysisType:`|Code|Name|Description|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|
-|GrainSizeAnalysis|GrainSizeAnalysis|GrainSizeAnalysis|Indicates the presence of a GrainSizeAnalysis data structure in a work-product-component--RockSampleAnalysis record. The analysis details including grain size distributions are kept in associated datasets.|Workbook Published/RockSampleAnalysisType.1.0.0.xlsx; commit SHA 1a1d0623.|2022-08-18T12:29:57+02:00|
-|RoutineCoreAnalysis|RoutineCoreAnalysis|RoutineCoreAnalysis|Indicates the presence of a RoutineCoreAnalysis data structure in a work-product-component-RockSampleAnalysis containing porosity, grain density, permeability measurement with their associated measurement conditions.|Workbook Published/RockSampleAnalysisType.1.0.0.xlsx; commit SHA 1a1d0623.|2022-08-18T12:29:57+02:00|
+|`id` with prefix `namespace:reference-data--RockSampleAnalysisType:`|Code|Name|Alias|Description|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|
+|GrainSizeAnalysis|GrainSizeAnalysis|GrainSizeAnalysis|-|Indicates the presence of a GrainSizeAnalysis data structure in a work-product-component--RockSampleAnalysis record. The analysis details including grain size distributions are kept in associated datasets.|Workbook Published/RockSampleAnalysisType.1.0.0.xlsx; commit SHA 1a1d0623.|2022-08-18T12:29:57+02:00|
+|RoutineCoreAnalysis|RoutineCoreAnalysis|RoutineCoreAnalysis|-|Indicates the presence of a RoutineCoreAnalysis data structure in a work-product-component-RockSampleAnalysis containing porosity, grain density, permeability measurement with their associated measurement conditions.|Workbook Published/RockSampleAnalysisType.1.0.0.xlsx; commit SHA 1a1d0623.|2022-08-18T12:29:57+02:00|
 
 
  

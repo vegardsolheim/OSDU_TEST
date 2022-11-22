@@ -132,12 +132,12 @@ Standard values for the general geometrical layout of the seismic acquisition su
 * The table below shows all 4 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--SeismicGeometryType:`|Code|Name|Description|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|
-|2D|2D|2D|Receivers and energy sources roughly colinear in single line near Earth&#x27;s surface.|Workbook Published/SeismicGeometryType.1.0.0.xlsx; commit SHA a5ad04fc.|2021-02-08T21:05:43-05:00|
-|3D|3D|3D|Receivers and energy source distributed spatially near Earth&#x27;s surface.|Workbook Published/SeismicGeometryType.1.0.0.xlsx; commit SHA a5ad04fc.|2021-02-08T21:05:43-05:00|
-|4D|4D|4D|Recorded intentionally with time lapse.|Workbook Published/SeismicGeometryType.1.0.0.xlsx; commit SHA a5ad04fc.|2021-02-08T21:05:43-05:00|
-|Borehole|Borehole|Borehole|Receivers and/or energy sources in wellbore(s).|Workbook Published/SeismicGeometryType.1.0.0.xlsx; commit SHA a5ad04fc.|2021-02-08T21:05:43-05:00|
+|`id` with prefix `namespace:reference-data--SeismicGeometryType:`|Code|Name|Alias|Description|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|
+|2D|2D|2D|-|Receivers and energy sources roughly colinear in single line near Earth&#x27;s surface.|Workbook Published/SeismicGeometryType.1.0.0.xlsx; commit SHA a5ad04fc.|2021-02-08T21:05:43-05:00|
+|3D|3D|3D|-|Receivers and energy source distributed spatially near Earth&#x27;s surface.|Workbook Published/SeismicGeometryType.1.0.0.xlsx; commit SHA a5ad04fc.|2021-02-08T21:05:43-05:00|
+|4D|4D|4D|-|Recorded intentionally with time lapse.|Workbook Published/SeismicGeometryType.1.0.0.xlsx; commit SHA a5ad04fc.|2021-02-08T21:05:43-05:00|
+|Borehole|Borehole|Borehole|-|Receivers and/or energy sources in wellbore(s).|Workbook Published/SeismicGeometryType.1.0.0.xlsx; commit SHA a5ad04fc.|2021-02-08T21:05:43-05:00|
 
 
  

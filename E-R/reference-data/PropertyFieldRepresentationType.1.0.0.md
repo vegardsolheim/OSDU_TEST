@@ -122,11 +122,11 @@ The type of topology used to represent the discrete velocity observations, such 
 * The table below shows all 3 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--PropertyFieldRepresentationType:`|Code|Name|Description|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|
-|Grid|Grid|Grid|Regularized set of nodes positioned with constant spacing along every cartesian axis.|Workbook Published/PropertyFieldRepresentationType.1.0.0.xlsx; commit SHA 6375f0f6.|2021-02-08T21:35:15-05:00|
-|Mesh|Mesh|Mesh|Irregular cloud of discrete velocity nodes.|Workbook Published/PropertyFieldRepresentationType.1.0.0.xlsx; commit SHA 6375f0f6.|2021-02-08T21:35:15-05:00|
-|Profile|Profile|Profile|Velocities specified at set of spatial locations and velocities vertically below this may be irregularly spaced, and different from each location.|Workbook Published/PropertyFieldRepresentationType.1.0.0.xlsx; commit SHA 6375f0f6.|2021-02-08T21:35:15-05:00|
+|`id` with prefix `namespace:reference-data--PropertyFieldRepresentationType:`|Code|Name|Alias|Description|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|
+|Grid|Grid|Grid|-|Regularized set of nodes positioned with constant spacing along every cartesian axis.|Workbook Published/PropertyFieldRepresentationType.1.0.0.xlsx; commit SHA 6375f0f6.|2021-02-08T21:35:15-05:00|
+|Mesh|Mesh|Mesh|-|Irregular cloud of discrete velocity nodes.|Workbook Published/PropertyFieldRepresentationType.1.0.0.xlsx; commit SHA 6375f0f6.|2021-02-08T21:35:15-05:00|
+|Profile|Profile|Profile|-|Velocities specified at set of spatial locations and velocities vertically below this may be irregularly spaced, and different from each location.|Workbook Published/PropertyFieldRepresentationType.1.0.0.xlsx; commit SHA 6375f0f6.|2021-02-08T21:35:15-05:00|
 
 
  

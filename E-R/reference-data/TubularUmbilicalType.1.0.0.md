@@ -122,10 +122,10 @@ Used to describe the type of tubular umbilical.
 * The table below shows all 2 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--TubularUmbilicalType:`|Code|Name|Source|CommitDate|
-|-----|-----|-----|-----|-----|
-|BottomToTop|BottomToTop|Bottom to Top|Workbook Published/TubularUmbilicalType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|TopToBottom|TopToBottom|Top to Bottom|Workbook Published/TubularUmbilicalType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|`id` with prefix `namespace:reference-data--TubularUmbilicalType:`|Code|Name|Alias|Description|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|
+|BottomToTop|BottomToTop|Bottom to Top|-|-|Workbook Published/TubularUmbilicalType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|TopToBottom|TopToBottom|Top to Bottom|-|-|Workbook Published/TubularUmbilicalType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
 
 
  

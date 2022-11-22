@@ -7,7 +7,7 @@
 Properties shared with all master-data schema instances.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractMaster:1.1.0`
 * Schema status: PUBLISHED
-* **Migration Guide** [`osdu:wks:AbstractMaster:1.0.0` &rarr; `osdu:wks:AbstractMaster:1.1.0`](../../Guides/MigrationGuides/M12/AbstractMaster.1.0.0.md)
+* **Migration Guide (M12)** [`osdu:wks:AbstractMaster:1.0.0` &rarr; `osdu:wks:AbstractMaster:1.1.0`](../../Guides/MigrationGuides/M12/AbstractMaster.1.0.0.md)
 * Link to &rarr; [Proposal workbook AbstractMaster.1.1.0.xlsx](../../Proposals/abstract/AbstractMaster.1.1.0.xlsx) — (the link is only navigable in the Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractMaster.1.1.0.json](../../Authoring/abstract/AbstractMaster.1.1.0.json)
 * Link to &rarr; [Generated Schema AbstractMaster.1.1.0.json](../../Generated/abstract/AbstractMaster.1.1.0.json)
@@ -99,8 +99,10 @@ Properties shared with all master-data schema instances.
 | Included by | [ConnectedSourceRegistryEntry.1.0.0](../master-data/ConnectedSourceRegistryEntry.1.0.0.md) | allOf | one |  |
 | Included by | [ConnectedSourceRegistryEntry.1.1.0](../master-data/ConnectedSourceRegistryEntry.1.1.0.md) | allOf | one |  |
 | Included by | [Coring.1.0.0](../master-data/Coring.1.0.0.md) | allOf | one |  |
+| Included by | [HoleSection.1.1.0](../master-data/HoleSection.1.1.0.md) | allOf | one |  |
 | Included by | [IsolatedInterval.1.0.0](../master-data/IsolatedInterval.1.0.0.md) | allOf | one |  |
 | Included by | [OperationsReport.1.1.0](../master-data/OperationsReport.1.1.0.md) | allOf | one |  |
+| Included by | [OperationsReport.1.2.0](../master-data/OperationsReport.1.2.0.md) | allOf | one |  |
 | Included by | [PerforationInterval.1.0.0](../master-data/PerforationInterval.1.0.0.md) | allOf | one |  |
 | Included by | [PerforationJob.1.0.0](../master-data/PerforationJob.1.0.0.md) | allOf | one |  |
 | Included by | [PlannedCementJob.1.1.0](../master-data/PlannedCementJob.1.1.0.md) | allOf | one |  |

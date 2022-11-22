@@ -132,14 +132,14 @@ Describes the status of the action such as In progress, done, cancelled…
 * The table below shows all 6 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--RiskResponseStatus:`|Code|Name|Description|AttributionAuthority|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|
-|Cancelled|Cancelled|Cancelled|Cancelled|OSDU|Workbook Published/RiskResponseStatus.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Closed|Closed|Closed|Closed|OSDU|Workbook Published/RiskResponseStatus.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Deferred|Deferred|Deferred|Deferred|OSDU|Workbook Published/RiskResponseStatus.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|In%20Progress|In Progress|In Progress|In Progress|OSDU|Workbook Published/RiskResponseStatus.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Not%20Started|Not Started|Not Started|Not Started|OSDU|Workbook Published/RiskResponseStatus.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|On%20Hold|On Hold|On Hold|On Hold|OSDU|Workbook Published/RiskResponseStatus.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|`id` with prefix `namespace:reference-data--RiskResponseStatus:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|Cancelled|Cancelled|Cancelled|-|Cancelled|OSDU|Workbook Published/RiskResponseStatus.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Closed|Closed|Closed|-|Closed|OSDU|Workbook Published/RiskResponseStatus.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Deferred|Deferred|Deferred|-|Deferred|OSDU|Workbook Published/RiskResponseStatus.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|In%20Progress|In Progress|In Progress|-|In Progress|OSDU|Workbook Published/RiskResponseStatus.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Not%20Started|Not Started|Not Started|-|Not Started|OSDU|Workbook Published/RiskResponseStatus.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|On%20Hold|On Hold|On Hold|-|On Hold|OSDU|Workbook Published/RiskResponseStatus.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
 
 
  

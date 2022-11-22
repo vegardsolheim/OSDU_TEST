@@ -9,8 +9,8 @@ The origin of a set of wellbores.
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * **Superseded by** &rarr; [`osdu:wks:master-data--Well:1.2.0`](Well.1.2.0.md)
-* **Migration Guide** [`osdu:wks:master-data--Well:1.0.0` &rarr; `osdu:wks:master-data--Well:1.1.0`](../../Guides/MigrationGuides/M12/Well.1.0.0.md)
-* **Migration Guide** [`osdu:wks:master-data--Well:1.1.0` &rarr; `osdu:wks:master-data--Well:1.2.0`](../../Guides/MigrationGuides/M15/Well.1.1.0.md)
+* **Migration Guide (M15)** [`osdu:wks:master-data--Well:1.1.0` &rarr; `osdu:wks:master-data--Well:1.2.0`](../../Guides/MigrationGuides/M15/Well.1.1.0.md)
+* **Migration Guide (M12)** [`osdu:wks:master-data--Well:1.0.0` &rarr; `osdu:wks:master-data--Well:1.1.0`](../../Guides/MigrationGuides/M12/Well.1.0.0.md)
 * Link to &rarr; [Proposal workbook Well.1.1.0.xlsx](../../Proposals/master-data/Well.1.1.0.xlsx) — (the link is only navigable in the Member GitLab)
 * Link to &rarr; [Authoring Schema Well.1.1.0.json](../../Authoring/master-data/Well.1.1.0.json)
 * Link to &rarr; [Generated Schema Well.1.1.0.json](../../Generated/master-data/Well.1.1.0.json)
