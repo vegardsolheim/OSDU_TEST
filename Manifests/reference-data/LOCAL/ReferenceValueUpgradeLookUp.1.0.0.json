@@ -24,6 +24,7 @@
         "Name": "VerticalMeasurementPath",
         "Description": "Reference value upgrade look-up table and usage references for VerticalMeasurementPath.",
         "Code": "VerticalMeasurementPath",
+        "IsComplexUpgrade": false,
         "LookUp": {
           "{{NAMESPACE}}:reference-data--VerticalMeasurementPath:ELEV:": {
             "SupersededBy": "{{NAMESPACE}}:reference-data--VerticalMeasurementPath:TrueVerticalHeight:"
@@ -237,8 +238,79 @@
             }
           ]
         },
-        "Source": "Workbook Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA be89c03a.",
-        "CommitDate": "2022-11-09T11:59:41+01:00"
+        "Source": "Workbook Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA 90219082.",
+        "CommitDate": "2022-11-15T15:44:00+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ReferenceValueUpgradeLookUp:MarkerType",
+      "kind": "osdu:wks:reference-data--ReferenceValueUpgradeLookUp:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "MarkerType",
+        "Description": "Reference value upgrade look-up table and usage references for MarkerType.",
+        "Code": "MarkerType",
+        "IsComplexUpgrade": false,
+        "LookUp": {
+          "{{NAMESPACE}}:reference-data--MarkerType:BioStratigraphy:": {
+            "SupersededBy": "{{NAMESPACE}}:reference-data--MarkerType:Biostratigraphy:"
+          },
+          "{{NAMESPACE}}:reference-data--MarkerType:ChronoStratigraphy:": {
+            "SupersededBy": "{{NAMESPACE}}:reference-data--MarkerType:Chronostratigraphy:"
+          },
+          "{{NAMESPACE}}:reference-data--MarkerType:LithoStratigraphy:": {
+            "SupersededBy": "{{NAMESPACE}}:reference-data--MarkerType:Lithostratigraphy:"
+          },
+          "{{NAMESPACE}}:reference-data--MarkerType:MagnetoStratigraphy:": {
+            "SupersededBy": "{{NAMESPACE}}:reference-data--MarkerType:Magnetostratigraphy:"
+          },
+          "{{NAMESPACE}}:reference-data--MarkerType:Seismic:": {
+            "SupersededBy": "{{NAMESPACE}}:reference-data--MarkerType:SequenceStratigraphy:"
+          }
+        },
+        "UsingKinds": {
+          "osdu:wks:work-product-component--WellboreMarkerSet:1.0.0": [
+            {
+              "Path": "data.Markers[].MarkerTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+            }
+          ],
+          "osdu:wks:work-product-component--WellboreMarkerSet:1.1.0": [
+            {
+              "Path": "data.Markers[].MarkerTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+            }
+          ],
+          "osdu:wks:work-product-component--WellboreMarkerSet:1.2.0": [
+            {
+              "Path": "data.Markers[].MarkerTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+            }
+          ],
+          "osdu:wks:work-product-component--WellboreMarkerSet:1.2.1": [
+            {
+              "Path": "data.Markers[].MarkerTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+            }
+          ]
+        },
+        "Source": "Workbook Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA 90219082.",
+        "CommitDate": "2022-11-15T15:44:00+01:00"
       }
     },
     {
@@ -264,6 +336,7 @@
         "Name": "SeismicPickingType",
         "Description": "Reference value upgrade look-up table and usage references for SeismicPickingType.",
         "Code": "SeismicPickingType",
+        "IsComplexUpgrade": false,
         "LookUp": {
           "{{NAMESPACE}}:reference-data--SeismicPickingType:Autotracked:": {
             "SupersededBy": "{{NAMESPACE}}:reference-data--SeismicPickingType:Automatic:"
@@ -325,8 +398,8 @@
             }
           ]
         },
-        "Source": "Workbook Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA 1c5eb8a5.",
-        "CommitDate": "2022-10-23T14:16:16+02:00"
+        "Source": "Workbook Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA 90219082.",
+        "CommitDate": "2022-11-15T15:44:00+01:00"
       }
     },
     {
@@ -352,6 +425,7 @@
         "Name": "SeismicMigrationType",
         "Description": "Reference value upgrade look-up table and usage references for SeismicMigrationType.",
         "Code": "SeismicMigrationType",
+        "IsComplexUpgrade": false,
         "LookUp": {
           "{{NAMESPACE}}:reference-data--SeismicMigrationType:DepthMig-Kirch:": {
             "SupersededBy": "{{NAMESPACE}}:reference-data--SeismicMigrationType:PoststackDepthKirchhoff:"
@@ -404,8 +478,8 @@
             }
           ]
         },
-        "Source": "Workbook Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA 1c5eb8a5.",
-        "CommitDate": "2022-10-23T14:16:16+02:00"
+        "Source": "Workbook Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA 90219082.",
+        "CommitDate": "2022-11-15T15:44:00+01:00"
       }
     },
     {
@@ -643,6 +717,7 @@
         "Name": "SeismicWaveType",
         "Description": "Reference value upgrade look-up table and usage references for SeismicWaveType.",
         "Code": "SeismicWaveType",
+        "IsComplexUpgrade": false,
         "LookUp": {
           "{{NAMESPACE}}:reference-data--SeismicWaveType:P:": {
             "SupersededBy": "{{NAMESPACE}}:reference-data--SeismicWaveType:PressureWave:"
@@ -686,8 +761,8 @@
             }
           ]
         },
-        "Source": "Workbook Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA 1c5eb8a5.",
-        "CommitDate": "2022-10-23T14:16:16+02:00"
+        "Source": "Workbook Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA 90219082.",
+        "CommitDate": "2022-11-15T15:44:00+01:00"
       }
     },
     {
@@ -713,6 +788,7 @@
         "Name": "VerticalMeasurementType",
         "Description": "Reference value upgrade look-up table and usage references for VerticalMeasurementType.",
         "Code": "VerticalMeasurementType",
+        "IsComplexUpgrade": false,
         "LookUp": {
           "{{NAMESPACE}}:reference-data--VerticalMeasurementType:AP:": {
             "SupersededBy": "{{NAMESPACE}}:reference-data--VerticalMeasurementType:ArbitraryPoint:"
@@ -1064,8 +1140,8 @@
             }
           ]
         },
-        "Source": "Workbook Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA be89c03a.",
-        "CommitDate": "2022-11-09T11:59:41+01:00"
+        "Source": "Workbook Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA 90219082.",
+        "CommitDate": "2022-11-15T15:44:00+01:00"
       }
     },
     {
@@ -1179,6 +1255,7 @@
         "Name": "SeismicEnergySourceType",
         "Description": "Reference value upgrade look-up table and usage references for SeismicEnergySourceType.",
         "Code": "SeismicEnergySourceType",
+        "IsComplexUpgrade": false,
         "LookUp": {
           "{{NAMESPACE}}:reference-data--SeismicEnergySourceType:Airgun:": {
             "SupersededBy": "{{NAMESPACE}}:reference-data--SeismicEnergySourceType:AirGun:"
@@ -1221,8 +1298,8 @@
             }
           ]
         },
-        "Source": "Workbook Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA 1c5eb8a5.",
-        "CommitDate": "2022-10-23T14:16:16+02:00"
+        "Source": "Workbook Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA 90219082.",
+        "CommitDate": "2022-11-15T15:44:00+01:00"
       }
     },
     {
@@ -1248,6 +1325,7 @@
         "Name": "BitType",
         "Description": "Reference value upgrade look-up table and usage references for BitType.",
         "Code": "BitType",
+        "IsComplexUpgrade": false,
         "LookUp": {
           "{{NAMESPACE}}:reference-data--BitType:PDC%20core:": {
             "SupersededBy": "{{NAMESPACE}}:reference-data--BitType:PDC:"
@@ -1285,8 +1363,8 @@
             }
           ]
         },
-        "Source": "Workbook Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA be89c03a.",
-        "CommitDate": "2022-11-09T11:59:41+01:00"
+        "Source": "Workbook Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA 90219082.",
+        "CommitDate": "2022-11-15T15:44:00+01:00"
       }
     },
     {
@@ -1312,6 +1390,7 @@
         "Name": "AdditiveRole",
         "Description": "Reference value upgrade look-up table and usage references for AdditiveRole.",
         "Code": "AdditiveRole",
+        "IsComplexUpgrade": false,
         "UsingKinds": {
           "osdu:wks:master-data--PlannedCementJob:1.1.0": [
             {
@@ -1320,8 +1399,8 @@
             }
           ]
         },
-        "Source": "Workbook Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA 09b61b0f.",
-        "CommitDate": "2022-10-23T15:33:59+02:00"
+        "Source": "Workbook Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA 90219082.",
+        "CommitDate": "2022-11-15T15:44:00+01:00"
       }
     },
     {
@@ -1347,6 +1426,7 @@
         "Name": "LaheeClass",
         "Description": "Reference value upgrade look-up table and usage references for LaheeClass.",
         "Code": "LaheeClass",
+        "IsComplexUpgrade": false,
         "UsingKinds": {
           "osdu:wks:master-data--Wellbore:1.2.0": [
             {
@@ -1355,8 +1435,8 @@
             }
           ]
         },
-        "Source": "Workbook Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA d95ec0da.",
-        "CommitDate": "2022-10-31T08:47:15+01:00"
+        "Source": "Workbook Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA 90219082.",
+        "CommitDate": "2022-11-15T15:44:00+01:00"
       }
     }
   ]
