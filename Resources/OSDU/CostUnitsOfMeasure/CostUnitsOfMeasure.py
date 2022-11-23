@@ -274,7 +274,7 @@ class CostUnitSpreadsheet(object):
         return quantities
 
     def __load_unit_template(self, ws: Worksheet) -> dict:
-        lut = {1: 'Symbol', 2: self.ENERGISTICS, 3: 'A', 4: 'B', 5: 'C', 6: 'D', 7: 'UnitQuantity'}
+        lut = {1: 'Symbol', 2: self.ENERGISTICS, 3: 'A', 4: 'B', 5: 'C', 6: 'D', 7: 'UnitQuantity', 8: 'DisplayName'}
         units = {}
         for i, row in enumerate(ws):
             if i > 0:
@@ -283,7 +283,7 @@ class CostUnitSpreadsheet(object):
                     if key := lut.get(cell.column):
                         item[key] = cell.value
                 unit = {'Code': item['Symbol'],
-                        'AliasName_1': item['Symbol'],
+                        'AliasName_1': item['DisplayName'],
                         'AliasNameTypeID_1': 'DisplayName',
                         'DefinitionOrganisationID_1': 'OSDU'}
                 if item[self.ENERGISTICS] in self.__uom:
