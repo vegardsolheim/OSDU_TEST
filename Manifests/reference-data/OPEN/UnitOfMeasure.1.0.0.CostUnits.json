@@ -1542,7 +1542,7 @@
         "Name": "ARS per cubic metre at standard condition [@15degC,1atm]",
         "NameAlias": [
           {
-            "AliasName": "$/m\u00b3[@15\u00b0C,1atm]",
+            "AliasName": "$/Sm\u00b3",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:OSDU:"
           }
@@ -1561,8 +1561,8 @@
         "UnitDimensionCode": "cost/L3",
         "UnitDimensionName": "ARS cost per standard volume",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:ARS%20cost%20per%20standard%20volume:",
-        "Source": "Workbook Published/UnitOfMeasure.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
-        "CommitDate": "2022-11-17T08:59:33+01:00"
+        "Source": "Workbook Published/UnitOfMeasure.1.0.0.CostUnits.xlsx; commit SHA 965f7998.",
+        "CommitDate": "2022-11-23T18:05:52+01:00"
       }
     },
     {
@@ -1680,7 +1680,7 @@
         "Name": "ARS per cubic foot at standard condition [@60degF,1atm]",
         "NameAlias": [
           {
-            "AliasName": "$/ft\u00b3[@60\u00b0F,1atm]",
+            "AliasName": "$/scf",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:OSDU:"
           }
@@ -1699,8 +1699,8 @@
         "UnitDimensionCode": "cost/L3",
         "UnitDimensionName": "ARS cost per standard volume",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:ARS%20cost%20per%20standard%20volume:",
-        "Source": "Workbook Published/UnitOfMeasure.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
-        "CommitDate": "2022-11-17T08:59:33+01:00"
+        "Source": "Workbook Published/UnitOfMeasure.1.0.0.CostUnits.xlsx; commit SHA 965f7998.",
+        "CommitDate": "2022-11-23T18:05:52+01:00"
       }
     },
     {
@@ -1818,7 +1818,7 @@
         "Name": "ARS per barrel at standard condition [@60degF,1atm]",
         "NameAlias": [
           {
-            "AliasName": "$/bbl[@60\u00b0F,1atm]",
+            "AliasName": "$/stb",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:OSDU:"
           }
@@ -1837,8 +1837,8 @@
         "UnitDimensionCode": "cost/L3",
         "UnitDimensionName": "ARS cost per standard volume",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:ARS%20cost%20per%20standard%20volume:",
-        "Source": "Workbook Published/UnitOfMeasure.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
-        "CommitDate": "2022-11-17T08:59:33+01:00"
+        "Source": "Workbook Published/UnitOfMeasure.1.0.0.CostUnits.xlsx; commit SHA 965f7998.",
+        "CommitDate": "2022-11-23T18:05:52+01:00"
       }
     },
     {
@@ -1931,6 +1931,190 @@
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:ARS%20cost%20per%20standard%20volume:",
         "Source": "Workbook Published/UnitOfMeasure.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
         "CommitDate": "2022-11-17T08:59:33+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--UnitOfMeasure:ARS%2FL%5B%400degC%2C1bar%5D",
+      "kind": "osdu:wks:reference-data--UnitOfMeasure:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "ARS per litre at standard condition [@0degC,1bar]",
+        "NameAlias": [
+          {
+            "AliasName": "$/L[@0\u00b0C,1bar]",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:OSDU:"
+          }
+        ],
+        "Description": "Argentine Peso per litre at standard condition [@0degC,1bar]",
+        "Code": "ARS/L[@0degC,1bar]",
+        "AttributionAuthority": "OSDU",
+        "AttributionPublication": "OSDU Data Definitions, Reference Data Work Stream",
+        "AttributionRevision": "M16 v0.19",
+        "CoefficientA": 0,
+        "CoefficientB": 1,
+        "CoefficientC": 0.001,
+        "CoefficientD": 0,
+        "IsBaseUnit": false,
+        "PersistableReference": "{\"ancestry\":\"cost/L3.cost per volume.ARS cost per standard volume\",\"type\":\"UM\"}",
+        "UnitDimensionCode": "cost/L3",
+        "UnitDimensionName": "ARS cost per standard volume",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:ARS%20cost%20per%20standard%20volume:",
+        "Source": "Workbook Published/UnitOfMeasure.1.0.0.CostUnits.xlsx; commit SHA 965f7998.",
+        "CommitDate": "2022-11-23T18:05:52+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--UnitOfMeasure:ARS%2Fm3%5B%400degC%2C1bar%5D",
+      "kind": "osdu:wks:reference-data--UnitOfMeasure:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "ARS per cubic metre at standard condition [@0degC,1bar]",
+        "NameAlias": [
+          {
+            "AliasName": "$/m\u00b3[@0\u00b0C,1bar]",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:OSDU:"
+          }
+        ],
+        "Description": "Argentine Peso per cubic metre at standard condition [@0degC,1bar]",
+        "Code": "ARS/m3[@0degC,1bar]",
+        "AttributionAuthority": "OSDU",
+        "AttributionPublication": "OSDU Data Definitions, Reference Data Work Stream",
+        "AttributionRevision": "M16 v0.19",
+        "CoefficientA": 0,
+        "CoefficientB": 1,
+        "CoefficientC": 1,
+        "CoefficientD": 0,
+        "IsBaseUnit": true,
+        "PersistableReference": "{\"ancestry\":\"cost/L3.cost per volume.ARS cost per standard volume\",\"type\":\"UM\"}",
+        "UnitDimensionCode": "cost/L3",
+        "UnitDimensionName": "ARS cost per standard volume",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:ARS%20cost%20per%20standard%20volume:",
+        "Source": "Workbook Published/UnitOfMeasure.1.0.0.CostUnits.xlsx; commit SHA 965f7998.",
+        "CommitDate": "2022-11-23T18:05:52+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--UnitOfMeasure:ARS%2F1000%20m3%5B%400degC%2C1bar%5D",
+      "kind": "osdu:wks:reference-data--UnitOfMeasure:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "ARS per thousand cubic metre at standard condition [@0degC,1bar]",
+        "NameAlias": [
+          {
+            "AliasName": "$/1000 m\u00b3[@0\u00b0C,1bar]",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:OSDU:"
+          }
+        ],
+        "Description": "Argentine Peso per thousand cubic metre at standard condition [@0degC,1bar]",
+        "Code": "ARS/1000 m3[@0degC,1bar]",
+        "AttributionAuthority": "OSDU",
+        "AttributionPublication": "OSDU Data Definitions, Reference Data Work Stream",
+        "AttributionRevision": "M16 v0.19",
+        "CoefficientA": 0,
+        "CoefficientB": 1,
+        "CoefficientC": 1000,
+        "CoefficientD": 0,
+        "IsBaseUnit": false,
+        "PersistableReference": "{\"ancestry\":\"cost/L3.cost per volume.ARS cost per standard volume\",\"type\":\"UM\"}",
+        "UnitDimensionCode": "cost/L3",
+        "UnitDimensionName": "ARS cost per standard volume",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:ARS%20cost%20per%20standard%20volume:",
+        "Source": "Workbook Published/UnitOfMeasure.1.0.0.CostUnits.xlsx; commit SHA 965f7998.",
+        "CommitDate": "2022-11-23T18:05:52+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--UnitOfMeasure:ARS%2F1E6%20m3%5B%400degC%2C1bar%5D",
+      "kind": "osdu:wks:reference-data--UnitOfMeasure:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "ARS per million cubic metre at standard condition [@0degC,1bar]",
+        "NameAlias": [
+          {
+            "AliasName": "$/1E6 m\u00b3[@0\u00b0C,1bar]",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:OSDU:"
+          }
+        ],
+        "Description": "Argentine Peso per million cubic metre at standard condition [@0degC,1bar]",
+        "Code": "ARS/1E6 m3[@0degC,1bar]",
+        "AttributionAuthority": "OSDU",
+        "AttributionPublication": "OSDU Data Definitions, Reference Data Work Stream",
+        "AttributionRevision": "M16 v0.19",
+        "CoefficientA": 0,
+        "CoefficientB": 1,
+        "CoefficientC": 1000000,
+        "CoefficientD": 0,
+        "IsBaseUnit": false,
+        "PersistableReference": "{\"ancestry\":\"cost/L3.cost per volume.ARS cost per standard volume\",\"type\":\"UM\"}",
+        "UnitDimensionCode": "cost/L3",
+        "UnitDimensionName": "ARS cost per standard volume",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:ARS%20cost%20per%20standard%20volume:",
+        "Source": "Workbook Published/UnitOfMeasure.1.0.0.CostUnits.xlsx; commit SHA 965f7998.",
+        "CommitDate": "2022-11-23T18:05:52+01:00"
       }
     },
     {
@@ -3474,7 +3658,7 @@
         "Name": "AUD per cubic metre at standard condition [@15degC,1atm]",
         "NameAlias": [
           {
-            "AliasName": "$/m\u00b3[@15\u00b0C,1atm]",
+            "AliasName": "$/Sm\u00b3",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:OSDU:"
           }
@@ -3493,8 +3677,8 @@
         "UnitDimensionCode": "cost/L3",
         "UnitDimensionName": "AUD cost per standard volume",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:AUD%20cost%20per%20standard%20volume:",
-        "Source": "Workbook Published/UnitOfMeasure.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
-        "CommitDate": "2022-11-17T08:59:33+01:00"
+        "Source": "Workbook Published/UnitOfMeasure.1.0.0.CostUnits.xlsx; commit SHA 965f7998.",
+        "CommitDate": "2022-11-23T18:05:52+01:00"
       }
     },
     {
@@ -3612,7 +3796,7 @@
         "Name": "AUD per cubic foot at standard condition [@60degF,1atm]",
         "NameAlias": [
           {
-            "AliasName": "$/ft\u00b3[@60\u00b0F,1atm]",
+            "AliasName": "$/scf",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:OSDU:"
           }
@@ -3631,8 +3815,8 @@
         "UnitDimensionCode": "cost/L3",
         "UnitDimensionName": "AUD cost per standard volume",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:AUD%20cost%20per%20standard%20volume:",
-        "Source": "Workbook Published/UnitOfMeasure.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
-        "CommitDate": "2022-11-17T08:59:33+01:00"
+        "Source": "Workbook Published/UnitOfMeasure.1.0.0.CostUnits.xlsx; commit SHA 965f7998.",
+        "CommitDate": "2022-11-23T18:05:52+01:00"
       }
     },
     {
@@ -3750,7 +3934,7 @@
         "Name": "AUD per barrel at standard condition [@60degF,1atm]",
         "NameAlias": [
           {
-            "AliasName": "$/bbl[@60\u00b0F,1atm]",
+            "AliasName": "$/stb",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:OSDU:"
           }
@@ -3769,8 +3953,8 @@
         "UnitDimensionCode": "cost/L3",
         "UnitDimensionName": "AUD cost per standard volume",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:AUD%20cost%20per%20standard%20volume:",
-        "Source": "Workbook Published/UnitOfMeasure.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
-        "CommitDate": "2022-11-17T08:59:33+01:00"
+        "Source": "Workbook Published/UnitOfMeasure.1.0.0.CostUnits.xlsx; commit SHA 965f7998.",
+        "CommitDate": "2022-11-23T18:05:52+01:00"
       }
     },
     {
@@ -3863,6 +4047,190 @@
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:AUD%20cost%20per%20standard%20volume:",
         "Source": "Workbook Published/UnitOfMeasure.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
         "CommitDate": "2022-11-17T08:59:33+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--UnitOfMeasure:AUD%2FL%5B%400degC%2C1bar%5D",
+      "kind": "osdu:wks:reference-data--UnitOfMeasure:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "AUD per litre at standard condition [@0degC,1bar]",
+        "NameAlias": [
+          {
+            "AliasName": "$/L[@0\u00b0C,1bar]",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:OSDU:"
+          }
+        ],
+        "Description": "Australian Dollar per litre at standard condition [@0degC,1bar]",
+        "Code": "AUD/L[@0degC,1bar]",
+        "AttributionAuthority": "OSDU",
+        "AttributionPublication": "OSDU Data Definitions, Reference Data Work Stream",
+        "AttributionRevision": "M16 v0.19",
+        "CoefficientA": 0,
+        "CoefficientB": 1,
+        "CoefficientC": 0.001,
+        "CoefficientD": 0,
+        "IsBaseUnit": false,
+        "PersistableReference": "{\"ancestry\":\"cost/L3.cost per volume.AUD cost per standard volume\",\"type\":\"UM\"}",
+        "UnitDimensionCode": "cost/L3",
+        "UnitDimensionName": "AUD cost per standard volume",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:AUD%20cost%20per%20standard%20volume:",
+        "Source": "Workbook Published/UnitOfMeasure.1.0.0.CostUnits.xlsx; commit SHA 965f7998.",
+        "CommitDate": "2022-11-23T18:05:52+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--UnitOfMeasure:AUD%2Fm3%5B%400degC%2C1bar%5D",
+      "kind": "osdu:wks:reference-data--UnitOfMeasure:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "AUD per cubic metre at standard condition [@0degC,1bar]",
+        "NameAlias": [
+          {
+            "AliasName": "$/m\u00b3[@0\u00b0C,1bar]",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:OSDU:"
+          }
+        ],
+        "Description": "Australian Dollar per cubic metre at standard condition [@0degC,1bar]",
+        "Code": "AUD/m3[@0degC,1bar]",
+        "AttributionAuthority": "OSDU",
+        "AttributionPublication": "OSDU Data Definitions, Reference Data Work Stream",
+        "AttributionRevision": "M16 v0.19",
+        "CoefficientA": 0,
+        "CoefficientB": 1,
+        "CoefficientC": 1,
+        "CoefficientD": 0,
+        "IsBaseUnit": true,
+        "PersistableReference": "{\"ancestry\":\"cost/L3.cost per volume.AUD cost per standard volume\",\"type\":\"UM\"}",
+        "UnitDimensionCode": "cost/L3",
+        "UnitDimensionName": "AUD cost per standard volume",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:AUD%20cost%20per%20standard%20volume:",
+        "Source": "Workbook Published/UnitOfMeasure.1.0.0.CostUnits.xlsx; commit SHA 965f7998.",
+        "CommitDate": "2022-11-23T18:05:52+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--UnitOfMeasure:AUD%2F1000%20m3%5B%400degC%2C1bar%5D",
+      "kind": "osdu:wks:reference-data--UnitOfMeasure:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "AUD per thousand cubic metre at standard condition [@0degC,1bar]",
+        "NameAlias": [
+          {
+            "AliasName": "$/1000 m\u00b3[@0\u00b0C,1bar]",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:OSDU:"
+          }
+        ],
+        "Description": "Australian Dollar per thousand cubic metre at standard condition [@0degC,1bar]",
+        "Code": "AUD/1000 m3[@0degC,1bar]",
+        "AttributionAuthority": "OSDU",
+        "AttributionPublication": "OSDU Data Definitions, Reference Data Work Stream",
+        "AttributionRevision": "M16 v0.19",
+        "CoefficientA": 0,
+        "CoefficientB": 1,
+        "CoefficientC": 1000,
+        "CoefficientD": 0,
+        "IsBaseUnit": false,
+        "PersistableReference": "{\"ancestry\":\"cost/L3.cost per volume.AUD cost per standard volume\",\"type\":\"UM\"}",
+        "UnitDimensionCode": "cost/L3",
+        "UnitDimensionName": "AUD cost per standard volume",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:AUD%20cost%20per%20standard%20volume:",
+        "Source": "Workbook Published/UnitOfMeasure.1.0.0.CostUnits.xlsx; commit SHA 965f7998.",
+        "CommitDate": "2022-11-23T18:05:52+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--UnitOfMeasure:AUD%2F1E6%20m3%5B%400degC%2C1bar%5D",
+      "kind": "osdu:wks:reference-data--UnitOfMeasure:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "AUD per million cubic metre at standard condition [@0degC,1bar]",
+        "NameAlias": [
+          {
+            "AliasName": "$/1E6 m\u00b3[@0\u00b0C,1bar]",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:OSDU:"
+          }
+        ],
+        "Description": "Australian Dollar per million cubic metre at standard condition [@0degC,1bar]",
+        "Code": "AUD/1E6 m3[@0degC,1bar]",
+        "AttributionAuthority": "OSDU",
+        "AttributionPublication": "OSDU Data Definitions, Reference Data Work Stream",
+        "AttributionRevision": "M16 v0.19",
+        "CoefficientA": 0,
+        "CoefficientB": 1,
+        "CoefficientC": 1000000,
+        "CoefficientD": 0,
+        "IsBaseUnit": false,
+        "PersistableReference": "{\"ancestry\":\"cost/L3.cost per volume.AUD cost per standard volume\",\"type\":\"UM\"}",
+        "UnitDimensionCode": "cost/L3",
+        "UnitDimensionName": "AUD cost per standard volume",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:AUD%20cost%20per%20standard%20volume:",
+        "Source": "Workbook Published/UnitOfMeasure.1.0.0.CostUnits.xlsx; commit SHA 965f7998.",
+        "CommitDate": "2022-11-23T18:05:52+01:00"
       }
     },
     {
@@ -5406,7 +5774,7 @@
         "Name": "BRL per cubic metre at standard condition [@15degC,1atm]",
         "NameAlias": [
           {
-            "AliasName": "R$/m\u00b3[@15\u00b0C,1atm]",
+            "AliasName": "R$/Sm\u00b3",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:OSDU:"
           }
@@ -5425,8 +5793,8 @@
         "UnitDimensionCode": "cost/L3",
         "UnitDimensionName": "BRL cost per standard volume",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:BRL%20cost%20per%20standard%20volume:",
-        "Source": "Workbook Published/UnitOfMeasure.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
-        "CommitDate": "2022-11-17T08:59:33+01:00"
+        "Source": "Workbook Published/UnitOfMeasure.1.0.0.CostUnits.xlsx; commit SHA 965f7998.",
+        "CommitDate": "2022-11-23T18:05:52+01:00"
       }
     },
     {
@@ -5544,7 +5912,7 @@
         "Name": "BRL per cubic foot at standard condition [@60degF,1atm]",
         "NameAlias": [
           {
-            "AliasName": "R$/ft\u00b3[@60\u00b0F,1atm]",
+            "AliasName": "R$/scf",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:OSDU:"
           }
@@ -5563,8 +5931,8 @@
         "UnitDimensionCode": "cost/L3",
         "UnitDimensionName": "BRL cost per standard volume",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:BRL%20cost%20per%20standard%20volume:",
-        "Source": "Workbook Published/UnitOfMeasure.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
-        "CommitDate": "2022-11-17T08:59:33+01:00"
+        "Source": "Workbook Published/UnitOfMeasure.1.0.0.CostUnits.xlsx; commit SHA 965f7998.",
+        "CommitDate": "2022-11-23T18:05:52+01:00"
       }
     },
     {
@@ -5682,7 +6050,7 @@
         "Name": "BRL per barrel at standard condition [@60degF,1atm]",
         "NameAlias": [
           {
-            "AliasName": "R$/bbl[@60\u00b0F,1atm]",
+            "AliasName": "R$/stb",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:OSDU:"
           }
@@ -5701,8 +6069,8 @@
         "UnitDimensionCode": "cost/L3",
         "UnitDimensionName": "BRL cost per standard volume",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:BRL%20cost%20per%20standard%20volume:",
-        "Source": "Workbook Published/UnitOfMeasure.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
-        "CommitDate": "2022-11-17T08:59:33+01:00"
+        "Source": "Workbook Published/UnitOfMeasure.1.0.0.CostUnits.xlsx; commit SHA 965f7998.",
+        "CommitDate": "2022-11-23T18:05:52+01:00"
       }
     },
     {
@@ -5795,6 +6163,190 @@
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:BRL%20cost%20per%20standard%20volume:",
         "Source": "Workbook Published/UnitOfMeasure.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
         "CommitDate": "2022-11-17T08:59:33+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--UnitOfMeasure:BRL%2FL%5B%400degC%2C1bar%5D",
+      "kind": "osdu:wks:reference-data--UnitOfMeasure:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "BRL per litre at standard condition [@0degC,1bar]",
+        "NameAlias": [
+          {
+            "AliasName": "R$/L[@0\u00b0C,1bar]",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:OSDU:"
+          }
+        ],
+        "Description": "Brazilian Real per litre at standard condition [@0degC,1bar]",
+        "Code": "BRL/L[@0degC,1bar]",
+        "AttributionAuthority": "OSDU",
+        "AttributionPublication": "OSDU Data Definitions, Reference Data Work Stream",
+        "AttributionRevision": "M16 v0.19",
+        "CoefficientA": 0,
+        "CoefficientB": 1,
+        "CoefficientC": 0.001,
+        "CoefficientD": 0,
+        "IsBaseUnit": false,
+        "PersistableReference": "{\"ancestry\":\"cost/L3.cost per volume.BRL cost per standard volume\",\"type\":\"UM\"}",
+        "UnitDimensionCode": "cost/L3",
+        "UnitDimensionName": "BRL cost per standard volume",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:BRL%20cost%20per%20standard%20volume:",
+        "Source": "Workbook Published/UnitOfMeasure.1.0.0.CostUnits.xlsx; commit SHA 965f7998.",
+        "CommitDate": "2022-11-23T18:05:52+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--UnitOfMeasure:BRL%2Fm3%5B%400degC%2C1bar%5D",
+      "kind": "osdu:wks:reference-data--UnitOfMeasure:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "BRL per cubic metre at standard condition [@0degC,1bar]",
+        "NameAlias": [
+          {
+            "AliasName": "R$/m\u00b3[@0\u00b0C,1bar]",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:OSDU:"
+          }
+        ],
+        "Description": "Brazilian Real per cubic metre at standard condition [@0degC,1bar]",
+        "Code": "BRL/m3[@0degC,1bar]",
+        "AttributionAuthority": "OSDU",
+        "AttributionPublication": "OSDU Data Definitions, Reference Data Work Stream",
+        "AttributionRevision": "M16 v0.19",
+        "CoefficientA": 0,
+        "CoefficientB": 1,
+        "CoefficientC": 1,
+        "CoefficientD": 0,
+        "IsBaseUnit": true,
+        "PersistableReference": "{\"ancestry\":\"cost/L3.cost per volume.BRL cost per standard volume\",\"type\":\"UM\"}",
+        "UnitDimensionCode": "cost/L3",
+        "UnitDimensionName": "BRL cost per standard volume",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:BRL%20cost%20per%20standard%20volume:",
+        "Source": "Workbook Published/UnitOfMeasure.1.0.0.CostUnits.xlsx; commit SHA 965f7998.",
+        "CommitDate": "2022-11-23T18:05:52+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--UnitOfMeasure:BRL%2F1000%20m3%5B%400degC%2C1bar%5D",
+      "kind": "osdu:wks:reference-data--UnitOfMeasure:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "BRL per thousand cubic metre at standard condition [@0degC,1bar]",
+        "NameAlias": [
+          {
+            "AliasName": "R$/1000 m\u00b3[@0\u00b0C,1bar]",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:OSDU:"
+          }
+        ],
+        "Description": "Brazilian Real per thousand cubic metre at standard condition [@0degC,1bar]",
+        "Code": "BRL/1000 m3[@0degC,1bar]",
+        "AttributionAuthority": "OSDU",
+        "AttributionPublication": "OSDU Data Definitions, Reference Data Work Stream",
+        "AttributionRevision": "M16 v0.19",
+        "CoefficientA": 0,
+        "CoefficientB": 1,
+        "CoefficientC": 1000,
+        "CoefficientD": 0,
+        "IsBaseUnit": false,
+        "PersistableReference": "{\"ancestry\":\"cost/L3.cost per volume.BRL cost per standard volume\",\"type\":\"UM\"}",
+        "UnitDimensionCode": "cost/L3",
+        "UnitDimensionName": "BRL cost per standard volume",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:BRL%20cost%20per%20standard%20volume:",
+        "Source": "Workbook Published/UnitOfMeasure.1.0.0.CostUnits.xlsx; commit SHA 965f7998.",
+        "CommitDate": "2022-11-23T18:05:52+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--UnitOfMeasure:BRL%2F1E6%20m3%5B%400degC%2C1bar%5D",
+      "kind": "osdu:wks:reference-data--UnitOfMeasure:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "BRL per million cubic metre at standard condition [@0degC,1bar]",
+        "NameAlias": [
+          {
+            "AliasName": "R$/1E6 m\u00b3[@0\u00b0C,1bar]",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:OSDU:"
+          }
+        ],
+        "Description": "Brazilian Real per million cubic metre at standard condition [@0degC,1bar]",
+        "Code": "BRL/1E6 m3[@0degC,1bar]",
+        "AttributionAuthority": "OSDU",
+        "AttributionPublication": "OSDU Data Definitions, Reference Data Work Stream",
+        "AttributionRevision": "M16 v0.19",
+        "CoefficientA": 0,
+        "CoefficientB": 1,
+        "CoefficientC": 1000000,
+        "CoefficientD": 0,
+        "IsBaseUnit": false,
+        "PersistableReference": "{\"ancestry\":\"cost/L3.cost per volume.BRL cost per standard volume\",\"type\":\"UM\"}",
+        "UnitDimensionCode": "cost/L3",
+        "UnitDimensionName": "BRL cost per standard volume",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:BRL%20cost%20per%20standard%20volume:",
+        "Source": "Workbook Published/UnitOfMeasure.1.0.0.CostUnits.xlsx; commit SHA 965f7998.",
+        "CommitDate": "2022-11-23T18:05:52+01:00"
       }
     },
     {
@@ -7338,7 +7890,7 @@
         "Name": "CAD per cubic metre at standard condition [@15degC,1atm]",
         "NameAlias": [
           {
-            "AliasName": "$/m\u00b3[@15\u00b0C,1atm]",
+            "AliasName": "$/Sm\u00b3",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:OSDU:"
           }
@@ -7357,8 +7909,8 @@
         "UnitDimensionCode": "cost/L3",
         "UnitDimensionName": "CAD cost per standard volume",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:CAD%20cost%20per%20standard%20volume:",
-        "Source": "Workbook Published/UnitOfMeasure.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
-        "CommitDate": "2022-11-17T08:59:33+01:00"
+        "Source": "Workbook Published/UnitOfMeasure.1.0.0.CostUnits.xlsx; commit SHA 965f7998.",
+        "CommitDate": "2022-11-23T18:05:52+01:00"
       }
     },
     {
@@ -7476,7 +8028,7 @@
         "Name": "CAD per cubic foot at standard condition [@60degF,1atm]",
         "NameAlias": [
           {
-            "AliasName": "$/ft\u00b3[@60\u00b0F,1atm]",
+            "AliasName": "$/scf",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:OSDU:"
           }
@@ -7495,8 +8047,8 @@
         "UnitDimensionCode": "cost/L3",
         "UnitDimensionName": "CAD cost per standard volume",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:CAD%20cost%20per%20standard%20volume:",
-        "Source": "Workbook Published/UnitOfMeasure.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
-        "CommitDate": "2022-11-17T08:59:33+01:00"
+        "Source": "Workbook Published/UnitOfMeasure.1.0.0.CostUnits.xlsx; commit SHA 965f7998.",
+        "CommitDate": "2022-11-23T18:05:52+01:00"
       }
     },
     {
@@ -7614,7 +8166,7 @@
         "Name": "CAD per barrel at standard condition [@60degF,1atm]",
         "NameAlias": [
           {
-            "AliasName": "$/bbl[@60\u00b0F,1atm]",
+            "AliasName": "$/stb",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:OSDU:"
           }
@@ -7633,8 +8185,8 @@
         "UnitDimensionCode": "cost/L3",
         "UnitDimensionName": "CAD cost per standard volume",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:CAD%20cost%20per%20standard%20volume:",
-        "Source": "Workbook Published/UnitOfMeasure.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
-        "CommitDate": "2022-11-17T08:59:33+01:00"
+        "Source": "Workbook Published/UnitOfMeasure.1.0.0.CostUnits.xlsx; commit SHA 965f7998.",
+        "CommitDate": "2022-11-23T18:05:52+01:00"
       }
     },
     {
@@ -7727,6 +8279,190 @@
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:CAD%20cost%20per%20standard%20volume:",
         "Source": "Workbook Published/UnitOfMeasure.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
         "CommitDate": "2022-11-17T08:59:33+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--UnitOfMeasure:CAD%2FL%5B%400degC%2C1bar%5D",
+      "kind": "osdu:wks:reference-data--UnitOfMeasure:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "CAD per litre at standard condition [@0degC,1bar]",
+        "NameAlias": [
+          {
+            "AliasName": "$/L[@0\u00b0C,1bar]",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:OSDU:"
+          }
+        ],
+        "Description": "Canadian Dollar per litre at standard condition [@0degC,1bar]",
+        "Code": "CAD/L[@0degC,1bar]",
+        "AttributionAuthority": "OSDU",
+        "AttributionPublication": "OSDU Data Definitions, Reference Data Work Stream",
+        "AttributionRevision": "M16 v0.19",
+        "CoefficientA": 0,
+        "CoefficientB": 1,
+        "CoefficientC": 0.001,
+        "CoefficientD": 0,
+        "IsBaseUnit": false,
+        "PersistableReference": "{\"ancestry\":\"cost/L3.cost per volume.CAD cost per standard volume\",\"type\":\"UM\"}",
+        "UnitDimensionCode": "cost/L3",
+        "UnitDimensionName": "CAD cost per standard volume",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:CAD%20cost%20per%20standard%20volume:",
+        "Source": "Workbook Published/UnitOfMeasure.1.0.0.CostUnits.xlsx; commit SHA 965f7998.",
+        "CommitDate": "2022-11-23T18:05:52+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--UnitOfMeasure:CAD%2Fm3%5B%400degC%2C1bar%5D",
+      "kind": "osdu:wks:reference-data--UnitOfMeasure:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "CAD per cubic metre at standard condition [@0degC,1bar]",
+        "NameAlias": [
+          {
+            "AliasName": "$/m\u00b3[@0\u00b0C,1bar]",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:OSDU:"
+          }
+        ],
+        "Description": "Canadian Dollar per cubic metre at standard condition [@0degC,1bar]",
+        "Code": "CAD/m3[@0degC,1bar]",
+        "AttributionAuthority": "OSDU",
+        "AttributionPublication": "OSDU Data Definitions, Reference Data Work Stream",
+        "AttributionRevision": "M16 v0.19",
+        "CoefficientA": 0,
+        "CoefficientB": 1,
+        "CoefficientC": 1,
+        "CoefficientD": 0,
+        "IsBaseUnit": true,
+        "PersistableReference": "{\"ancestry\":\"cost/L3.cost per volume.CAD cost per standard volume\",\"type\":\"UM\"}",
+        "UnitDimensionCode": "cost/L3",
+        "UnitDimensionName": "CAD cost per standard volume",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:CAD%20cost%20per%20standard%20volume:",
+        "Source": "Workbook Published/UnitOfMeasure.1.0.0.CostUnits.xlsx; commit SHA 965f7998.",
+        "CommitDate": "2022-11-23T18:05:52+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--UnitOfMeasure:CAD%2F1000%20m3%5B%400degC%2C1bar%5D",
+      "kind": "osdu:wks:reference-data--UnitOfMeasure:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "CAD per thousand cubic metre at standard condition [@0degC,1bar]",
+        "NameAlias": [
+          {
+            "AliasName": "$/1000 m\u00b3[@0\u00b0C,1bar]",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:OSDU:"
+          }
+        ],
+        "Description": "Canadian Dollar per thousand cubic metre at standard condition [@0degC,1bar]",
+        "Code": "CAD/1000 m3[@0degC,1bar]",
+        "AttributionAuthority": "OSDU",
+        "AttributionPublication": "OSDU Data Definitions, Reference Data Work Stream",
+        "AttributionRevision": "M16 v0.19",
+        "CoefficientA": 0,
+        "CoefficientB": 1,
+        "CoefficientC": 1000,
+        "CoefficientD": 0,
+        "IsBaseUnit": false,
+        "PersistableReference": "{\"ancestry\":\"cost/L3.cost per volume.CAD cost per standard volume\",\"type\":\"UM\"}",
+        "UnitDimensionCode": "cost/L3",
+        "UnitDimensionName": "CAD cost per standard volume",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:CAD%20cost%20per%20standard%20volume:",
+        "Source": "Workbook Published/UnitOfMeasure.1.0.0.CostUnits.xlsx; commit SHA 965f7998.",
+        "CommitDate": "2022-11-23T18:05:52+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--UnitOfMeasure:CAD%2F1E6%20m3%5B%400degC%2C1bar%5D",
+      "kind": "osdu:wks:reference-data--UnitOfMeasure:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "CAD per million cubic metre at standard condition [@0degC,1bar]",
+        "NameAlias": [
+          {
+            "AliasName": "$/1E6 m\u00b3[@0\u00b0C,1bar]",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:OSDU:"
+          }
+        ],
+        "Description": "Canadian Dollar per million cubic metre at standard condition [@0degC,1bar]",
+        "Code": "CAD/1E6 m3[@0degC,1bar]",
+        "AttributionAuthority": "OSDU",
+        "AttributionPublication": "OSDU Data Definitions, Reference Data Work Stream",
+        "AttributionRevision": "M16 v0.19",
+        "CoefficientA": 0,
+        "CoefficientB": 1,
+        "CoefficientC": 1000000,
+        "CoefficientD": 0,
+        "IsBaseUnit": false,
+        "PersistableReference": "{\"ancestry\":\"cost/L3.cost per volume.CAD cost per standard volume\",\"type\":\"UM\"}",
+        "UnitDimensionCode": "cost/L3",
+        "UnitDimensionName": "CAD cost per standard volume",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:CAD%20cost%20per%20standard%20volume:",
+        "Source": "Workbook Published/UnitOfMeasure.1.0.0.CostUnits.xlsx; commit SHA 965f7998.",
+        "CommitDate": "2022-11-23T18:05:52+01:00"
       }
     },
     {
@@ -9270,7 +10006,7 @@
         "Name": "DKK per cubic metre at standard condition [@15degC,1atm]",
         "NameAlias": [
           {
-            "AliasName": "kr/m\u00b3[@15\u00b0C,1atm]",
+            "AliasName": "kr/Sm\u00b3",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:OSDU:"
           }
@@ -9289,8 +10025,8 @@
         "UnitDimensionCode": "cost/L3",
         "UnitDimensionName": "DKK cost per standard volume",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:DKK%20cost%20per%20standard%20volume:",
-        "Source": "Workbook Published/UnitOfMeasure.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
-        "CommitDate": "2022-11-17T08:59:33+01:00"
+        "Source": "Workbook Published/UnitOfMeasure.1.0.0.CostUnits.xlsx; commit SHA 965f7998.",
+        "CommitDate": "2022-11-23T18:05:52+01:00"
       }
     },
     {
@@ -9408,7 +10144,7 @@
         "Name": "DKK per cubic foot at standard condition [@60degF,1atm]",
         "NameAlias": [
           {
-            "AliasName": "kr/ft\u00b3[@60\u00b0F,1atm]",
+            "AliasName": "kr/scf",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:OSDU:"
           }
@@ -9427,8 +10163,8 @@
         "UnitDimensionCode": "cost/L3",
         "UnitDimensionName": "DKK cost per standard volume",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:DKK%20cost%20per%20standard%20volume:",
-        "Source": "Workbook Published/UnitOfMeasure.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
-        "CommitDate": "2022-11-17T08:59:33+01:00"
+        "Source": "Workbook Published/UnitOfMeasure.1.0.0.CostUnits.xlsx; commit SHA 965f7998.",
+        "CommitDate": "2022-11-23T18:05:52+01:00"
       }
     },
     {
@@ -9546,7 +10282,7 @@
         "Name": "DKK per barrel at standard condition [@60degF,1atm]",
         "NameAlias": [
           {
-            "AliasName": "kr/bbl[@60\u00b0F,1atm]",
+            "AliasName": "kr/stb",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:OSDU:"
           }
@@ -9565,8 +10301,8 @@
         "UnitDimensionCode": "cost/L3",
         "UnitDimensionName": "DKK cost per standard volume",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:DKK%20cost%20per%20standard%20volume:",
-        "Source": "Workbook Published/UnitOfMeasure.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
-        "CommitDate": "2022-11-17T08:59:33+01:00"
+        "Source": "Workbook Published/UnitOfMeasure.1.0.0.CostUnits.xlsx; commit SHA 965f7998.",
+        "CommitDate": "2022-11-23T18:05:52+01:00"
       }
     },
     {
@@ -9659,6 +10395,190 @@
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:DKK%20cost%20per%20standard%20volume:",
         "Source": "Workbook Published/UnitOfMeasure.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
         "CommitDate": "2022-11-17T08:59:33+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--UnitOfMeasure:DKK%2FL%5B%400degC%2C1bar%5D",
+      "kind": "osdu:wks:reference-data--UnitOfMeasure:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "DKK per litre at standard condition [@0degC,1bar]",
+        "NameAlias": [
+          {
+            "AliasName": "kr/L[@0\u00b0C,1bar]",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:OSDU:"
+          }
+        ],
+        "Description": "Danish Krone per litre at standard condition [@0degC,1bar]",
+        "Code": "DKK/L[@0degC,1bar]",
+        "AttributionAuthority": "OSDU",
+        "AttributionPublication": "OSDU Data Definitions, Reference Data Work Stream",
+        "AttributionRevision": "M16 v0.19",
+        "CoefficientA": 0,
+        "CoefficientB": 1,
+        "CoefficientC": 0.001,
+        "CoefficientD": 0,
+        "IsBaseUnit": false,
+        "PersistableReference": "{\"ancestry\":\"cost/L3.cost per volume.DKK cost per standard volume\",\"type\":\"UM\"}",
+        "UnitDimensionCode": "cost/L3",
+        "UnitDimensionName": "DKK cost per standard volume",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:DKK%20cost%20per%20standard%20volume:",
+        "Source": "Workbook Published/UnitOfMeasure.1.0.0.CostUnits.xlsx; commit SHA 965f7998.",
+        "CommitDate": "2022-11-23T18:05:52+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--UnitOfMeasure:DKK%2Fm3%5B%400degC%2C1bar%5D",
+      "kind": "osdu:wks:reference-data--UnitOfMeasure:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "DKK per cubic metre at standard condition [@0degC,1bar]",
+        "NameAlias": [
+          {
+            "AliasName": "kr/m\u00b3[@0\u00b0C,1bar]",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:OSDU:"
+          }
+        ],
+        "Description": "Danish Krone per cubic metre at standard condition [@0degC,1bar]",
+        "Code": "DKK/m3[@0degC,1bar]",
+        "AttributionAuthority": "OSDU",
+        "AttributionPublication": "OSDU Data Definitions, Reference Data Work Stream",
+        "AttributionRevision": "M16 v0.19",
+        "CoefficientA": 0,
+        "CoefficientB": 1,
+        "CoefficientC": 1,
+        "CoefficientD": 0,
+        "IsBaseUnit": true,
+        "PersistableReference": "{\"ancestry\":\"cost/L3.cost per volume.DKK cost per standard volume\",\"type\":\"UM\"}",
+        "UnitDimensionCode": "cost/L3",
+        "UnitDimensionName": "DKK cost per standard volume",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:DKK%20cost%20per%20standard%20volume:",
+        "Source": "Workbook Published/UnitOfMeasure.1.0.0.CostUnits.xlsx; commit SHA 965f7998.",
+        "CommitDate": "2022-11-23T18:05:52+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--UnitOfMeasure:DKK%2F1000%20m3%5B%400degC%2C1bar%5D",
+      "kind": "osdu:wks:reference-data--UnitOfMeasure:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "DKK per thousand cubic metre at standard condition [@0degC,1bar]",
+        "NameAlias": [
+          {
+            "AliasName": "kr/1000 m\u00b3[@0\u00b0C,1bar]",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:OSDU:"
+          }
+        ],
+        "Description": "Danish Krone per thousand cubic metre at standard condition [@0degC,1bar]",
+        "Code": "DKK/1000 m3[@0degC,1bar]",
+        "AttributionAuthority": "OSDU",
+        "AttributionPublication": "OSDU Data Definitions, Reference Data Work Stream",
+        "AttributionRevision": "M16 v0.19",
+        "CoefficientA": 0,
+        "CoefficientB": 1,
+        "CoefficientC": 1000,
+        "CoefficientD": 0,
+        "IsBaseUnit": false,
+        "PersistableReference": "{\"ancestry\":\"cost/L3.cost per volume.DKK cost per standard volume\",\"type\":\"UM\"}",
+        "UnitDimensionCode": "cost/L3",
+        "UnitDimensionName": "DKK cost per standard volume",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:DKK%20cost%20per%20standard%20volume:",
+        "Source": "Workbook Published/UnitOfMeasure.1.0.0.CostUnits.xlsx; commit SHA 965f7998.",
+        "CommitDate": "2022-11-23T18:05:52+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--UnitOfMeasure:DKK%2F1E6%20m3%5B%400degC%2C1bar%5D",
+      "kind": "osdu:wks:reference-data--UnitOfMeasure:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "DKK per million cubic metre at standard condition [@0degC,1bar]",
+        "NameAlias": [
+          {
+            "AliasName": "kr/1E6 m\u00b3[@0\u00b0C,1bar]",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:OSDU:"
+          }
+        ],
+        "Description": "Danish Krone per million cubic metre at standard condition [@0degC,1bar]",
+        "Code": "DKK/1E6 m3[@0degC,1bar]",
+        "AttributionAuthority": "OSDU",
+        "AttributionPublication": "OSDU Data Definitions, Reference Data Work Stream",
+        "AttributionRevision": "M16 v0.19",
+        "CoefficientA": 0,
+        "CoefficientB": 1,
+        "CoefficientC": 1000000,
+        "CoefficientD": 0,
+        "IsBaseUnit": false,
+        "PersistableReference": "{\"ancestry\":\"cost/L3.cost per volume.DKK cost per standard volume\",\"type\":\"UM\"}",
+        "UnitDimensionCode": "cost/L3",
+        "UnitDimensionName": "DKK cost per standard volume",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:DKK%20cost%20per%20standard%20volume:",
+        "Source": "Workbook Published/UnitOfMeasure.1.0.0.CostUnits.xlsx; commit SHA 965f7998.",
+        "CommitDate": "2022-11-23T18:05:52+01:00"
       }
     },
     {
@@ -11202,7 +12122,7 @@
         "Name": "EUR per cubic metre at standard condition [@15degC,1atm]",
         "NameAlias": [
           {
-            "AliasName": "\u20ac/m\u00b3[@15\u00b0C,1atm]",
+            "AliasName": "\u20ac/Sm\u00b3",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:OSDU:"
           }
@@ -11221,8 +12141,8 @@
         "UnitDimensionCode": "cost/L3",
         "UnitDimensionName": "EUR cost per standard volume",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:EUR%20cost%20per%20standard%20volume:",
-        "Source": "Workbook Published/UnitOfMeasure.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
-        "CommitDate": "2022-11-17T08:59:33+01:00"
+        "Source": "Workbook Published/UnitOfMeasure.1.0.0.CostUnits.xlsx; commit SHA 965f7998.",
+        "CommitDate": "2022-11-23T18:05:52+01:00"
       }
     },
     {
@@ -11340,7 +12260,7 @@
         "Name": "EUR per cubic foot at standard condition [@60degF,1atm]",
         "NameAlias": [
           {
-            "AliasName": "\u20ac/ft\u00b3[@60\u00b0F,1atm]",
+            "AliasName": "\u20ac/scf",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:OSDU:"
           }
@@ -11359,8 +12279,8 @@
         "UnitDimensionCode": "cost/L3",
         "UnitDimensionName": "EUR cost per standard volume",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:EUR%20cost%20per%20standard%20volume:",
-        "Source": "Workbook Published/UnitOfMeasure.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
-        "CommitDate": "2022-11-17T08:59:33+01:00"
+        "Source": "Workbook Published/UnitOfMeasure.1.0.0.CostUnits.xlsx; commit SHA 965f7998.",
+        "CommitDate": "2022-11-23T18:05:52+01:00"
       }
     },
     {
@@ -11478,7 +12398,7 @@
         "Name": "EUR per barrel at standard condition [@60degF,1atm]",
         "NameAlias": [
           {
-            "AliasName": "\u20ac/bbl[@60\u00b0F,1atm]",
+            "AliasName": "\u20ac/stb",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:OSDU:"
           }
@@ -11497,8 +12417,8 @@
         "UnitDimensionCode": "cost/L3",
         "UnitDimensionName": "EUR cost per standard volume",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:EUR%20cost%20per%20standard%20volume:",
-        "Source": "Workbook Published/UnitOfMeasure.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
-        "CommitDate": "2022-11-17T08:59:33+01:00"
+        "Source": "Workbook Published/UnitOfMeasure.1.0.0.CostUnits.xlsx; commit SHA 965f7998.",
+        "CommitDate": "2022-11-23T18:05:52+01:00"
       }
     },
     {
@@ -11591,6 +12511,190 @@
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:EUR%20cost%20per%20standard%20volume:",
         "Source": "Workbook Published/UnitOfMeasure.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
         "CommitDate": "2022-11-17T08:59:33+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--UnitOfMeasure:EUR%2FL%5B%400degC%2C1bar%5D",
+      "kind": "osdu:wks:reference-data--UnitOfMeasure:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "EUR per litre at standard condition [@0degC,1bar]",
+        "NameAlias": [
+          {
+            "AliasName": "\u20ac/L[@0\u00b0C,1bar]",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:OSDU:"
+          }
+        ],
+        "Description": "Euro per litre at standard condition [@0degC,1bar]",
+        "Code": "EUR/L[@0degC,1bar]",
+        "AttributionAuthority": "OSDU",
+        "AttributionPublication": "OSDU Data Definitions, Reference Data Work Stream",
+        "AttributionRevision": "M16 v0.19",
+        "CoefficientA": 0,
+        "CoefficientB": 1,
+        "CoefficientC": 0.001,
+        "CoefficientD": 0,
+        "IsBaseUnit": false,
+        "PersistableReference": "{\"ancestry\":\"cost/L3.cost per volume.EUR cost per standard volume\",\"type\":\"UM\"}",
+        "UnitDimensionCode": "cost/L3",
+        "UnitDimensionName": "EUR cost per standard volume",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:EUR%20cost%20per%20standard%20volume:",
+        "Source": "Workbook Published/UnitOfMeasure.1.0.0.CostUnits.xlsx; commit SHA 965f7998.",
+        "CommitDate": "2022-11-23T18:05:52+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--UnitOfMeasure:EUR%2Fm3%5B%400degC%2C1bar%5D",
+      "kind": "osdu:wks:reference-data--UnitOfMeasure:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "EUR per cubic metre at standard condition [@0degC,1bar]",
+        "NameAlias": [
+          {
+            "AliasName": "\u20ac/m\u00b3[@0\u00b0C,1bar]",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:OSDU:"
+          }
+        ],
+        "Description": "Euro per cubic metre at standard condition [@0degC,1bar]",
+        "Code": "EUR/m3[@0degC,1bar]",
+        "AttributionAuthority": "OSDU",
+        "AttributionPublication": "OSDU Data Definitions, Reference Data Work Stream",
+        "AttributionRevision": "M16 v0.19",
+        "CoefficientA": 0,
+        "CoefficientB": 1,
+        "CoefficientC": 1,
+        "CoefficientD": 0,
+        "IsBaseUnit": true,
+        "PersistableReference": "{\"ancestry\":\"cost/L3.cost per volume.EUR cost per standard volume\",\"type\":\"UM\"}",
+        "UnitDimensionCode": "cost/L3",
+        "UnitDimensionName": "EUR cost per standard volume",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:EUR%20cost%20per%20standard%20volume:",
+        "Source": "Workbook Published/UnitOfMeasure.1.0.0.CostUnits.xlsx; commit SHA 965f7998.",
+        "CommitDate": "2022-11-23T18:05:52+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--UnitOfMeasure:EUR%2F1000%20m3%5B%400degC%2C1bar%5D",
+      "kind": "osdu:wks:reference-data--UnitOfMeasure:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "EUR per thousand cubic metre at standard condition [@0degC,1bar]",
+        "NameAlias": [
+          {
+            "AliasName": "\u20ac/1000 m\u00b3[@0\u00b0C,1bar]",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:OSDU:"
+          }
+        ],
+        "Description": "Euro per thousand cubic metre at standard condition [@0degC,1bar]",
+        "Code": "EUR/1000 m3[@0degC,1bar]",
+        "AttributionAuthority": "OSDU",
+        "AttributionPublication": "OSDU Data Definitions, Reference Data Work Stream",
+        "AttributionRevision": "M16 v0.19",
+        "CoefficientA": 0,
+        "CoefficientB": 1,
+        "CoefficientC": 1000,
+        "CoefficientD": 0,
+        "IsBaseUnit": false,
+        "PersistableReference": "{\"ancestry\":\"cost/L3.cost per volume.EUR cost per standard volume\",\"type\":\"UM\"}",
+        "UnitDimensionCode": "cost/L3",
+        "UnitDimensionName": "EUR cost per standard volume",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:EUR%20cost%20per%20standard%20volume:",
+        "Source": "Workbook Published/UnitOfMeasure.1.0.0.CostUnits.xlsx; commit SHA 965f7998.",
+        "CommitDate": "2022-11-23T18:05:52+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--UnitOfMeasure:EUR%2F1E6%20m3%5B%400degC%2C1bar%5D",
+      "kind": "osdu:wks:reference-data--UnitOfMeasure:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "EUR per million cubic metre at standard condition [@0degC,1bar]",
+        "NameAlias": [
+          {
+            "AliasName": "\u20ac/1E6 m\u00b3[@0\u00b0C,1bar]",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:OSDU:"
+          }
+        ],
+        "Description": "Euro per million cubic metre at standard condition [@0degC,1bar]",
+        "Code": "EUR/1E6 m3[@0degC,1bar]",
+        "AttributionAuthority": "OSDU",
+        "AttributionPublication": "OSDU Data Definitions, Reference Data Work Stream",
+        "AttributionRevision": "M16 v0.19",
+        "CoefficientA": 0,
+        "CoefficientB": 1,
+        "CoefficientC": 1000000,
+        "CoefficientD": 0,
+        "IsBaseUnit": false,
+        "PersistableReference": "{\"ancestry\":\"cost/L3.cost per volume.EUR cost per standard volume\",\"type\":\"UM\"}",
+        "UnitDimensionCode": "cost/L3",
+        "UnitDimensionName": "EUR cost per standard volume",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:EUR%20cost%20per%20standard%20volume:",
+        "Source": "Workbook Published/UnitOfMeasure.1.0.0.CostUnits.xlsx; commit SHA 965f7998.",
+        "CommitDate": "2022-11-23T18:05:52+01:00"
       }
     },
     {
@@ -13134,7 +14238,7 @@
         "Name": "GBP per cubic metre at standard condition [@15degC,1atm]",
         "NameAlias": [
           {
-            "AliasName": "\u00a3/m\u00b3[@15\u00b0C,1atm]",
+            "AliasName": "\u00a3/Sm\u00b3",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:OSDU:"
           }
@@ -13153,8 +14257,8 @@
         "UnitDimensionCode": "cost/L3",
         "UnitDimensionName": "GBP cost per standard volume",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:GBP%20cost%20per%20standard%20volume:",
-        "Source": "Workbook Published/UnitOfMeasure.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
-        "CommitDate": "2022-11-17T08:59:33+01:00"
+        "Source": "Workbook Published/UnitOfMeasure.1.0.0.CostUnits.xlsx; commit SHA 965f7998.",
+        "CommitDate": "2022-11-23T18:05:52+01:00"
       }
     },
     {
@@ -13272,7 +14376,7 @@
         "Name": "GBP per cubic foot at standard condition [@60degF,1atm]",
         "NameAlias": [
           {
-            "AliasName": "\u00a3/ft\u00b3[@60\u00b0F,1atm]",
+            "AliasName": "\u00a3/scf",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:OSDU:"
           }
@@ -13291,8 +14395,8 @@
         "UnitDimensionCode": "cost/L3",
         "UnitDimensionName": "GBP cost per standard volume",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:GBP%20cost%20per%20standard%20volume:",
-        "Source": "Workbook Published/UnitOfMeasure.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
-        "CommitDate": "2022-11-17T08:59:33+01:00"
+        "Source": "Workbook Published/UnitOfMeasure.1.0.0.CostUnits.xlsx; commit SHA 965f7998.",
+        "CommitDate": "2022-11-23T18:05:52+01:00"
       }
     },
     {
@@ -13410,7 +14514,7 @@
         "Name": "GBP per barrel at standard condition [@60degF,1atm]",
         "NameAlias": [
           {
-            "AliasName": "\u00a3/bbl[@60\u00b0F,1atm]",
+            "AliasName": "\u00a3/stb",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:OSDU:"
           }
@@ -13429,8 +14533,8 @@
         "UnitDimensionCode": "cost/L3",
         "UnitDimensionName": "GBP cost per standard volume",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:GBP%20cost%20per%20standard%20volume:",
-        "Source": "Workbook Published/UnitOfMeasure.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
-        "CommitDate": "2022-11-17T08:59:33+01:00"
+        "Source": "Workbook Published/UnitOfMeasure.1.0.0.CostUnits.xlsx; commit SHA 965f7998.",
+        "CommitDate": "2022-11-23T18:05:52+01:00"
       }
     },
     {
@@ -13523,6 +14627,190 @@
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:GBP%20cost%20per%20standard%20volume:",
         "Source": "Workbook Published/UnitOfMeasure.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
         "CommitDate": "2022-11-17T08:59:33+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--UnitOfMeasure:GBP%2FL%5B%400degC%2C1bar%5D",
+      "kind": "osdu:wks:reference-data--UnitOfMeasure:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "GBP per litre at standard condition [@0degC,1bar]",
+        "NameAlias": [
+          {
+            "AliasName": "\u00a3/L[@0\u00b0C,1bar]",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:OSDU:"
+          }
+        ],
+        "Description": "Pound Sterling per litre at standard condition [@0degC,1bar]",
+        "Code": "GBP/L[@0degC,1bar]",
+        "AttributionAuthority": "OSDU",
+        "AttributionPublication": "OSDU Data Definitions, Reference Data Work Stream",
+        "AttributionRevision": "M16 v0.19",
+        "CoefficientA": 0,
+        "CoefficientB": 1,
+        "CoefficientC": 0.001,
+        "CoefficientD": 0,
+        "IsBaseUnit": false,
+        "PersistableReference": "{\"ancestry\":\"cost/L3.cost per volume.GBP cost per standard volume\",\"type\":\"UM\"}",
+        "UnitDimensionCode": "cost/L3",
+        "UnitDimensionName": "GBP cost per standard volume",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:GBP%20cost%20per%20standard%20volume:",
+        "Source": "Workbook Published/UnitOfMeasure.1.0.0.CostUnits.xlsx; commit SHA 965f7998.",
+        "CommitDate": "2022-11-23T18:05:52+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--UnitOfMeasure:GBP%2Fm3%5B%400degC%2C1bar%5D",
+      "kind": "osdu:wks:reference-data--UnitOfMeasure:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "GBP per cubic metre at standard condition [@0degC,1bar]",
+        "NameAlias": [
+          {
+            "AliasName": "\u00a3/m\u00b3[@0\u00b0C,1bar]",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:OSDU:"
+          }
+        ],
+        "Description": "Pound Sterling per cubic metre at standard condition [@0degC,1bar]",
+        "Code": "GBP/m3[@0degC,1bar]",
+        "AttributionAuthority": "OSDU",
+        "AttributionPublication": "OSDU Data Definitions, Reference Data Work Stream",
+        "AttributionRevision": "M16 v0.19",
+        "CoefficientA": 0,
+        "CoefficientB": 1,
+        "CoefficientC": 1,
+        "CoefficientD": 0,
+        "IsBaseUnit": true,
+        "PersistableReference": "{\"ancestry\":\"cost/L3.cost per volume.GBP cost per standard volume\",\"type\":\"UM\"}",
+        "UnitDimensionCode": "cost/L3",
+        "UnitDimensionName": "GBP cost per standard volume",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:GBP%20cost%20per%20standard%20volume:",
+        "Source": "Workbook Published/UnitOfMeasure.1.0.0.CostUnits.xlsx; commit SHA 965f7998.",
+        "CommitDate": "2022-11-23T18:05:52+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--UnitOfMeasure:GBP%2F1000%20m3%5B%400degC%2C1bar%5D",
+      "kind": "osdu:wks:reference-data--UnitOfMeasure:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "GBP per thousand cubic metre at standard condition [@0degC,1bar]",
+        "NameAlias": [
+          {
+            "AliasName": "\u00a3/1000 m\u00b3[@0\u00b0C,1bar]",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:OSDU:"
+          }
+        ],
+        "Description": "Pound Sterling per thousand cubic metre at standard condition [@0degC,1bar]",
+        "Code": "GBP/1000 m3[@0degC,1bar]",
+        "AttributionAuthority": "OSDU",
+        "AttributionPublication": "OSDU Data Definitions, Reference Data Work Stream",
+        "AttributionRevision": "M16 v0.19",
+        "CoefficientA": 0,
+        "CoefficientB": 1,
+        "CoefficientC": 1000,
+        "CoefficientD": 0,
+        "IsBaseUnit": false,
+        "PersistableReference": "{\"ancestry\":\"cost/L3.cost per volume.GBP cost per standard volume\",\"type\":\"UM\"}",
+        "UnitDimensionCode": "cost/L3",
+        "UnitDimensionName": "GBP cost per standard volume",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:GBP%20cost%20per%20standard%20volume:",
+        "Source": "Workbook Published/UnitOfMeasure.1.0.0.CostUnits.xlsx; commit SHA 965f7998.",
+        "CommitDate": "2022-11-23T18:05:52+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--UnitOfMeasure:GBP%2F1E6%20m3%5B%400degC%2C1bar%5D",
+      "kind": "osdu:wks:reference-data--UnitOfMeasure:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "GBP per million cubic metre at standard condition [@0degC,1bar]",
+        "NameAlias": [
+          {
+            "AliasName": "\u00a3/1E6 m\u00b3[@0\u00b0C,1bar]",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:OSDU:"
+          }
+        ],
+        "Description": "Pound Sterling per million cubic metre at standard condition [@0degC,1bar]",
+        "Code": "GBP/1E6 m3[@0degC,1bar]",
+        "AttributionAuthority": "OSDU",
+        "AttributionPublication": "OSDU Data Definitions, Reference Data Work Stream",
+        "AttributionRevision": "M16 v0.19",
+        "CoefficientA": 0,
+        "CoefficientB": 1,
+        "CoefficientC": 1000000,
+        "CoefficientD": 0,
+        "IsBaseUnit": false,
+        "PersistableReference": "{\"ancestry\":\"cost/L3.cost per volume.GBP cost per standard volume\",\"type\":\"UM\"}",
+        "UnitDimensionCode": "cost/L3",
+        "UnitDimensionName": "GBP cost per standard volume",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:GBP%20cost%20per%20standard%20volume:",
+        "Source": "Workbook Published/UnitOfMeasure.1.0.0.CostUnits.xlsx; commit SHA 965f7998.",
+        "CommitDate": "2022-11-23T18:05:52+01:00"
       }
     },
     {
@@ -15066,7 +16354,7 @@
         "Name": "NOK per cubic metre at standard condition [@15degC,1atm]",
         "NameAlias": [
           {
-            "AliasName": "kr/m\u00b3[@15\u00b0C,1atm]",
+            "AliasName": "kr/Sm\u00b3",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:OSDU:"
           }
@@ -15085,8 +16373,8 @@
         "UnitDimensionCode": "cost/L3",
         "UnitDimensionName": "NOK cost per standard volume",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:NOK%20cost%20per%20standard%20volume:",
-        "Source": "Workbook Published/UnitOfMeasure.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
-        "CommitDate": "2022-11-17T08:59:33+01:00"
+        "Source": "Workbook Published/UnitOfMeasure.1.0.0.CostUnits.xlsx; commit SHA 965f7998.",
+        "CommitDate": "2022-11-23T18:05:52+01:00"
       }
     },
     {
@@ -15204,7 +16492,7 @@
         "Name": "NOK per cubic foot at standard condition [@60degF,1atm]",
         "NameAlias": [
           {
-            "AliasName": "kr/ft\u00b3[@60\u00b0F,1atm]",
+            "AliasName": "kr/scf",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:OSDU:"
           }
@@ -15223,8 +16511,8 @@
         "UnitDimensionCode": "cost/L3",
         "UnitDimensionName": "NOK cost per standard volume",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:NOK%20cost%20per%20standard%20volume:",
-        "Source": "Workbook Published/UnitOfMeasure.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
-        "CommitDate": "2022-11-17T08:59:33+01:00"
+        "Source": "Workbook Published/UnitOfMeasure.1.0.0.CostUnits.xlsx; commit SHA 965f7998.",
+        "CommitDate": "2022-11-23T18:05:52+01:00"
       }
     },
     {
@@ -15342,7 +16630,7 @@
         "Name": "NOK per barrel at standard condition [@60degF,1atm]",
         "NameAlias": [
           {
-            "AliasName": "kr/bbl[@60\u00b0F,1atm]",
+            "AliasName": "kr/stb",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:OSDU:"
           }
@@ -15361,8 +16649,8 @@
         "UnitDimensionCode": "cost/L3",
         "UnitDimensionName": "NOK cost per standard volume",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:NOK%20cost%20per%20standard%20volume:",
-        "Source": "Workbook Published/UnitOfMeasure.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
-        "CommitDate": "2022-11-17T08:59:33+01:00"
+        "Source": "Workbook Published/UnitOfMeasure.1.0.0.CostUnits.xlsx; commit SHA 965f7998.",
+        "CommitDate": "2022-11-23T18:05:52+01:00"
       }
     },
     {
@@ -15455,6 +16743,190 @@
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:NOK%20cost%20per%20standard%20volume:",
         "Source": "Workbook Published/UnitOfMeasure.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
         "CommitDate": "2022-11-17T08:59:33+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--UnitOfMeasure:NOK%2FL%5B%400degC%2C1bar%5D",
+      "kind": "osdu:wks:reference-data--UnitOfMeasure:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "NOK per litre at standard condition [@0degC,1bar]",
+        "NameAlias": [
+          {
+            "AliasName": "kr/L[@0\u00b0C,1bar]",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:OSDU:"
+          }
+        ],
+        "Description": "Norwegian Krone per litre at standard condition [@0degC,1bar]",
+        "Code": "NOK/L[@0degC,1bar]",
+        "AttributionAuthority": "OSDU",
+        "AttributionPublication": "OSDU Data Definitions, Reference Data Work Stream",
+        "AttributionRevision": "M16 v0.19",
+        "CoefficientA": 0,
+        "CoefficientB": 1,
+        "CoefficientC": 0.001,
+        "CoefficientD": 0,
+        "IsBaseUnit": false,
+        "PersistableReference": "{\"ancestry\":\"cost/L3.cost per volume.NOK cost per standard volume\",\"type\":\"UM\"}",
+        "UnitDimensionCode": "cost/L3",
+        "UnitDimensionName": "NOK cost per standard volume",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:NOK%20cost%20per%20standard%20volume:",
+        "Source": "Workbook Published/UnitOfMeasure.1.0.0.CostUnits.xlsx; commit SHA 965f7998.",
+        "CommitDate": "2022-11-23T18:05:52+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--UnitOfMeasure:NOK%2Fm3%5B%400degC%2C1bar%5D",
+      "kind": "osdu:wks:reference-data--UnitOfMeasure:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "NOK per cubic metre at standard condition [@0degC,1bar]",
+        "NameAlias": [
+          {
+            "AliasName": "kr/m\u00b3[@0\u00b0C,1bar]",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:OSDU:"
+          }
+        ],
+        "Description": "Norwegian Krone per cubic metre at standard condition [@0degC,1bar]",
+        "Code": "NOK/m3[@0degC,1bar]",
+        "AttributionAuthority": "OSDU",
+        "AttributionPublication": "OSDU Data Definitions, Reference Data Work Stream",
+        "AttributionRevision": "M16 v0.19",
+        "CoefficientA": 0,
+        "CoefficientB": 1,
+        "CoefficientC": 1,
+        "CoefficientD": 0,
+        "IsBaseUnit": true,
+        "PersistableReference": "{\"ancestry\":\"cost/L3.cost per volume.NOK cost per standard volume\",\"type\":\"UM\"}",
+        "UnitDimensionCode": "cost/L3",
+        "UnitDimensionName": "NOK cost per standard volume",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:NOK%20cost%20per%20standard%20volume:",
+        "Source": "Workbook Published/UnitOfMeasure.1.0.0.CostUnits.xlsx; commit SHA 965f7998.",
+        "CommitDate": "2022-11-23T18:05:52+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--UnitOfMeasure:NOK%2F1000%20m3%5B%400degC%2C1bar%5D",
+      "kind": "osdu:wks:reference-data--UnitOfMeasure:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "NOK per thousand cubic metre at standard condition [@0degC,1bar]",
+        "NameAlias": [
+          {
+            "AliasName": "kr/1000 m\u00b3[@0\u00b0C,1bar]",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:OSDU:"
+          }
+        ],
+        "Description": "Norwegian Krone per thousand cubic metre at standard condition [@0degC,1bar]",
+        "Code": "NOK/1000 m3[@0degC,1bar]",
+        "AttributionAuthority": "OSDU",
+        "AttributionPublication": "OSDU Data Definitions, Reference Data Work Stream",
+        "AttributionRevision": "M16 v0.19",
+        "CoefficientA": 0,
+        "CoefficientB": 1,
+        "CoefficientC": 1000,
+        "CoefficientD": 0,
+        "IsBaseUnit": false,
+        "PersistableReference": "{\"ancestry\":\"cost/L3.cost per volume.NOK cost per standard volume\",\"type\":\"UM\"}",
+        "UnitDimensionCode": "cost/L3",
+        "UnitDimensionName": "NOK cost per standard volume",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:NOK%20cost%20per%20standard%20volume:",
+        "Source": "Workbook Published/UnitOfMeasure.1.0.0.CostUnits.xlsx; commit SHA 965f7998.",
+        "CommitDate": "2022-11-23T18:05:52+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--UnitOfMeasure:NOK%2F1E6%20m3%5B%400degC%2C1bar%5D",
+      "kind": "osdu:wks:reference-data--UnitOfMeasure:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "NOK per million cubic metre at standard condition [@0degC,1bar]",
+        "NameAlias": [
+          {
+            "AliasName": "kr/1E6 m\u00b3[@0\u00b0C,1bar]",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:OSDU:"
+          }
+        ],
+        "Description": "Norwegian Krone per million cubic metre at standard condition [@0degC,1bar]",
+        "Code": "NOK/1E6 m3[@0degC,1bar]",
+        "AttributionAuthority": "OSDU",
+        "AttributionPublication": "OSDU Data Definitions, Reference Data Work Stream",
+        "AttributionRevision": "M16 v0.19",
+        "CoefficientA": 0,
+        "CoefficientB": 1,
+        "CoefficientC": 1000000,
+        "CoefficientD": 0,
+        "IsBaseUnit": false,
+        "PersistableReference": "{\"ancestry\":\"cost/L3.cost per volume.NOK cost per standard volume\",\"type\":\"UM\"}",
+        "UnitDimensionCode": "cost/L3",
+        "UnitDimensionName": "NOK cost per standard volume",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:NOK%20cost%20per%20standard%20volume:",
+        "Source": "Workbook Published/UnitOfMeasure.1.0.0.CostUnits.xlsx; commit SHA 965f7998.",
+        "CommitDate": "2022-11-23T18:05:52+01:00"
       }
     },
     {
@@ -16998,7 +18470,7 @@
         "Name": "RUB per cubic metre at standard condition [@15degC,1atm]",
         "NameAlias": [
           {
-            "AliasName": "\u0440\u0443\u0431./m\u00b3[@15\u00b0C,1atm]",
+            "AliasName": "\u0440\u0443\u0431./Sm\u00b3",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:OSDU:"
           }
@@ -17017,8 +18489,8 @@
         "UnitDimensionCode": "cost/L3",
         "UnitDimensionName": "RUB cost per standard volume",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:RUB%20cost%20per%20standard%20volume:",
-        "Source": "Workbook Published/UnitOfMeasure.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
-        "CommitDate": "2022-11-17T08:59:33+01:00"
+        "Source": "Workbook Published/UnitOfMeasure.1.0.0.CostUnits.xlsx; commit SHA 965f7998.",
+        "CommitDate": "2022-11-23T18:05:52+01:00"
       }
     },
     {
@@ -17136,7 +18608,7 @@
         "Name": "RUB per cubic foot at standard condition [@60degF,1atm]",
         "NameAlias": [
           {
-            "AliasName": "\u0440\u0443\u0431./ft\u00b3[@60\u00b0F,1atm]",
+            "AliasName": "\u0440\u0443\u0431./scf",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:OSDU:"
           }
@@ -17155,8 +18627,8 @@
         "UnitDimensionCode": "cost/L3",
         "UnitDimensionName": "RUB cost per standard volume",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:RUB%20cost%20per%20standard%20volume:",
-        "Source": "Workbook Published/UnitOfMeasure.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
-        "CommitDate": "2022-11-17T08:59:33+01:00"
+        "Source": "Workbook Published/UnitOfMeasure.1.0.0.CostUnits.xlsx; commit SHA 965f7998.",
+        "CommitDate": "2022-11-23T18:05:52+01:00"
       }
     },
     {
@@ -17274,7 +18746,7 @@
         "Name": "RUB per barrel at standard condition [@60degF,1atm]",
         "NameAlias": [
           {
-            "AliasName": "\u0440\u0443\u0431./bbl[@60\u00b0F,1atm]",
+            "AliasName": "\u0440\u0443\u0431./stb",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:OSDU:"
           }
@@ -17293,8 +18765,8 @@
         "UnitDimensionCode": "cost/L3",
         "UnitDimensionName": "RUB cost per standard volume",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:RUB%20cost%20per%20standard%20volume:",
-        "Source": "Workbook Published/UnitOfMeasure.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
-        "CommitDate": "2022-11-17T08:59:33+01:00"
+        "Source": "Workbook Published/UnitOfMeasure.1.0.0.CostUnits.xlsx; commit SHA 965f7998.",
+        "CommitDate": "2022-11-23T18:05:52+01:00"
       }
     },
     {
@@ -17387,6 +18859,190 @@
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:RUB%20cost%20per%20standard%20volume:",
         "Source": "Workbook Published/UnitOfMeasure.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
         "CommitDate": "2022-11-17T08:59:33+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--UnitOfMeasure:RUB%2FL%5B%400degC%2C1bar%5D",
+      "kind": "osdu:wks:reference-data--UnitOfMeasure:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "RUB per litre at standard condition [@0degC,1bar]",
+        "NameAlias": [
+          {
+            "AliasName": "\u0440\u0443\u0431./L[@0\u00b0C,1bar]",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:OSDU:"
+          }
+        ],
+        "Description": "Russian Ruble per litre at standard condition [@0degC,1bar]",
+        "Code": "RUB/L[@0degC,1bar]",
+        "AttributionAuthority": "OSDU",
+        "AttributionPublication": "OSDU Data Definitions, Reference Data Work Stream",
+        "AttributionRevision": "M16 v0.19",
+        "CoefficientA": 0,
+        "CoefficientB": 1,
+        "CoefficientC": 0.001,
+        "CoefficientD": 0,
+        "IsBaseUnit": false,
+        "PersistableReference": "{\"ancestry\":\"cost/L3.cost per volume.RUB cost per standard volume\",\"type\":\"UM\"}",
+        "UnitDimensionCode": "cost/L3",
+        "UnitDimensionName": "RUB cost per standard volume",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:RUB%20cost%20per%20standard%20volume:",
+        "Source": "Workbook Published/UnitOfMeasure.1.0.0.CostUnits.xlsx; commit SHA 965f7998.",
+        "CommitDate": "2022-11-23T18:05:52+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--UnitOfMeasure:RUB%2Fm3%5B%400degC%2C1bar%5D",
+      "kind": "osdu:wks:reference-data--UnitOfMeasure:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "RUB per cubic metre at standard condition [@0degC,1bar]",
+        "NameAlias": [
+          {
+            "AliasName": "\u0440\u0443\u0431./m\u00b3[@0\u00b0C,1bar]",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:OSDU:"
+          }
+        ],
+        "Description": "Russian Ruble per cubic metre at standard condition [@0degC,1bar]",
+        "Code": "RUB/m3[@0degC,1bar]",
+        "AttributionAuthority": "OSDU",
+        "AttributionPublication": "OSDU Data Definitions, Reference Data Work Stream",
+        "AttributionRevision": "M16 v0.19",
+        "CoefficientA": 0,
+        "CoefficientB": 1,
+        "CoefficientC": 1,
+        "CoefficientD": 0,
+        "IsBaseUnit": true,
+        "PersistableReference": "{\"ancestry\":\"cost/L3.cost per volume.RUB cost per standard volume\",\"type\":\"UM\"}",
+        "UnitDimensionCode": "cost/L3",
+        "UnitDimensionName": "RUB cost per standard volume",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:RUB%20cost%20per%20standard%20volume:",
+        "Source": "Workbook Published/UnitOfMeasure.1.0.0.CostUnits.xlsx; commit SHA 965f7998.",
+        "CommitDate": "2022-11-23T18:05:52+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--UnitOfMeasure:RUB%2F1000%20m3%5B%400degC%2C1bar%5D",
+      "kind": "osdu:wks:reference-data--UnitOfMeasure:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "RUB per thousand cubic metre at standard condition [@0degC,1bar]",
+        "NameAlias": [
+          {
+            "AliasName": "\u0440\u0443\u0431./1000 m\u00b3[@0\u00b0C,1bar]",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:OSDU:"
+          }
+        ],
+        "Description": "Russian Ruble per thousand cubic metre at standard condition [@0degC,1bar]",
+        "Code": "RUB/1000 m3[@0degC,1bar]",
+        "AttributionAuthority": "OSDU",
+        "AttributionPublication": "OSDU Data Definitions, Reference Data Work Stream",
+        "AttributionRevision": "M16 v0.19",
+        "CoefficientA": 0,
+        "CoefficientB": 1,
+        "CoefficientC": 1000,
+        "CoefficientD": 0,
+        "IsBaseUnit": false,
+        "PersistableReference": "{\"ancestry\":\"cost/L3.cost per volume.RUB cost per standard volume\",\"type\":\"UM\"}",
+        "UnitDimensionCode": "cost/L3",
+        "UnitDimensionName": "RUB cost per standard volume",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:RUB%20cost%20per%20standard%20volume:",
+        "Source": "Workbook Published/UnitOfMeasure.1.0.0.CostUnits.xlsx; commit SHA 965f7998.",
+        "CommitDate": "2022-11-23T18:05:52+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--UnitOfMeasure:RUB%2F1E6%20m3%5B%400degC%2C1bar%5D",
+      "kind": "osdu:wks:reference-data--UnitOfMeasure:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "RUB per million cubic metre at standard condition [@0degC,1bar]",
+        "NameAlias": [
+          {
+            "AliasName": "\u0440\u0443\u0431./1E6 m\u00b3[@0\u00b0C,1bar]",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:OSDU:"
+          }
+        ],
+        "Description": "Russian Ruble per million cubic metre at standard condition [@0degC,1bar]",
+        "Code": "RUB/1E6 m3[@0degC,1bar]",
+        "AttributionAuthority": "OSDU",
+        "AttributionPublication": "OSDU Data Definitions, Reference Data Work Stream",
+        "AttributionRevision": "M16 v0.19",
+        "CoefficientA": 0,
+        "CoefficientB": 1,
+        "CoefficientC": 1000000,
+        "CoefficientD": 0,
+        "IsBaseUnit": false,
+        "PersistableReference": "{\"ancestry\":\"cost/L3.cost per volume.RUB cost per standard volume\",\"type\":\"UM\"}",
+        "UnitDimensionCode": "cost/L3",
+        "UnitDimensionName": "RUB cost per standard volume",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:RUB%20cost%20per%20standard%20volume:",
+        "Source": "Workbook Published/UnitOfMeasure.1.0.0.CostUnits.xlsx; commit SHA 965f7998.",
+        "CommitDate": "2022-11-23T18:05:52+01:00"
       }
     },
     {
@@ -18930,7 +20586,7 @@
         "Name": "USD per cubic metre at standard condition [@15degC,1atm]",
         "NameAlias": [
           {
-            "AliasName": "$/m\u00b3[@15\u00b0C,1atm]",
+            "AliasName": "$/Sm\u00b3",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:OSDU:"
           }
@@ -18949,8 +20605,8 @@
         "UnitDimensionCode": "cost/L3",
         "UnitDimensionName": "USD cost per standard volume",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:USD%20cost%20per%20standard%20volume:",
-        "Source": "Workbook Published/UnitOfMeasure.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
-        "CommitDate": "2022-11-17T08:59:33+01:00"
+        "Source": "Workbook Published/UnitOfMeasure.1.0.0.CostUnits.xlsx; commit SHA 965f7998.",
+        "CommitDate": "2022-11-23T18:05:52+01:00"
       }
     },
     {
@@ -19068,7 +20724,7 @@
         "Name": "USD per cubic foot at standard condition [@60degF,1atm]",
         "NameAlias": [
           {
-            "AliasName": "$/ft\u00b3[@60\u00b0F,1atm]",
+            "AliasName": "$/scf",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:OSDU:"
           }
@@ -19087,8 +20743,8 @@
         "UnitDimensionCode": "cost/L3",
         "UnitDimensionName": "USD cost per standard volume",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:USD%20cost%20per%20standard%20volume:",
-        "Source": "Workbook Published/UnitOfMeasure.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
-        "CommitDate": "2022-11-17T08:59:33+01:00"
+        "Source": "Workbook Published/UnitOfMeasure.1.0.0.CostUnits.xlsx; commit SHA 965f7998.",
+        "CommitDate": "2022-11-23T18:05:52+01:00"
       }
     },
     {
@@ -19206,7 +20862,7 @@
         "Name": "USD per barrel at standard condition [@60degF,1atm]",
         "NameAlias": [
           {
-            "AliasName": "$/bbl[@60\u00b0F,1atm]",
+            "AliasName": "$/stb",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:OSDU:"
           }
@@ -19225,8 +20881,8 @@
         "UnitDimensionCode": "cost/L3",
         "UnitDimensionName": "USD cost per standard volume",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:USD%20cost%20per%20standard%20volume:",
-        "Source": "Workbook Published/UnitOfMeasure.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
-        "CommitDate": "2022-11-17T08:59:33+01:00"
+        "Source": "Workbook Published/UnitOfMeasure.1.0.0.CostUnits.xlsx; commit SHA 965f7998.",
+        "CommitDate": "2022-11-23T18:05:52+01:00"
       }
     },
     {
@@ -19319,6 +20975,190 @@
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:USD%20cost%20per%20standard%20volume:",
         "Source": "Workbook Published/UnitOfMeasure.1.0.0.CostUnits.xlsx; commit SHA 135033e6.",
         "CommitDate": "2022-11-17T08:59:33+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--UnitOfMeasure:USD%2FL%5B%400degC%2C1bar%5D",
+      "kind": "osdu:wks:reference-data--UnitOfMeasure:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "USD per litre at standard condition [@0degC,1bar]",
+        "NameAlias": [
+          {
+            "AliasName": "$/L[@0\u00b0C,1bar]",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:OSDU:"
+          }
+        ],
+        "Description": "US Dollar per litre at standard condition [@0degC,1bar]",
+        "Code": "USD/L[@0degC,1bar]",
+        "AttributionAuthority": "OSDU",
+        "AttributionPublication": "OSDU Data Definitions, Reference Data Work Stream",
+        "AttributionRevision": "M16 v0.19",
+        "CoefficientA": 0,
+        "CoefficientB": 1,
+        "CoefficientC": 0.001,
+        "CoefficientD": 0,
+        "IsBaseUnit": false,
+        "PersistableReference": "{\"ancestry\":\"cost/L3.cost per volume.USD cost per standard volume\",\"type\":\"UM\"}",
+        "UnitDimensionCode": "cost/L3",
+        "UnitDimensionName": "USD cost per standard volume",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:USD%20cost%20per%20standard%20volume:",
+        "Source": "Workbook Published/UnitOfMeasure.1.0.0.CostUnits.xlsx; commit SHA 965f7998.",
+        "CommitDate": "2022-11-23T18:05:52+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--UnitOfMeasure:USD%2Fm3%5B%400degC%2C1bar%5D",
+      "kind": "osdu:wks:reference-data--UnitOfMeasure:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "USD per cubic metre at standard condition [@0degC,1bar]",
+        "NameAlias": [
+          {
+            "AliasName": "$/m\u00b3[@0\u00b0C,1bar]",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:OSDU:"
+          }
+        ],
+        "Description": "US Dollar per cubic metre at standard condition [@0degC,1bar]",
+        "Code": "USD/m3[@0degC,1bar]",
+        "AttributionAuthority": "OSDU",
+        "AttributionPublication": "OSDU Data Definitions, Reference Data Work Stream",
+        "AttributionRevision": "M16 v0.19",
+        "CoefficientA": 0,
+        "CoefficientB": 1,
+        "CoefficientC": 1,
+        "CoefficientD": 0,
+        "IsBaseUnit": true,
+        "PersistableReference": "{\"ancestry\":\"cost/L3.cost per volume.USD cost per standard volume\",\"type\":\"UM\"}",
+        "UnitDimensionCode": "cost/L3",
+        "UnitDimensionName": "USD cost per standard volume",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:USD%20cost%20per%20standard%20volume:",
+        "Source": "Workbook Published/UnitOfMeasure.1.0.0.CostUnits.xlsx; commit SHA 965f7998.",
+        "CommitDate": "2022-11-23T18:05:52+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--UnitOfMeasure:USD%2F1000%20m3%5B%400degC%2C1bar%5D",
+      "kind": "osdu:wks:reference-data--UnitOfMeasure:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "USD per thousand cubic metre at standard condition [@0degC,1bar]",
+        "NameAlias": [
+          {
+            "AliasName": "$/1000 m\u00b3[@0\u00b0C,1bar]",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:OSDU:"
+          }
+        ],
+        "Description": "US Dollar per thousand cubic metre at standard condition [@0degC,1bar]",
+        "Code": "USD/1000 m3[@0degC,1bar]",
+        "AttributionAuthority": "OSDU",
+        "AttributionPublication": "OSDU Data Definitions, Reference Data Work Stream",
+        "AttributionRevision": "M16 v0.19",
+        "CoefficientA": 0,
+        "CoefficientB": 1,
+        "CoefficientC": 1000,
+        "CoefficientD": 0,
+        "IsBaseUnit": false,
+        "PersistableReference": "{\"ancestry\":\"cost/L3.cost per volume.USD cost per standard volume\",\"type\":\"UM\"}",
+        "UnitDimensionCode": "cost/L3",
+        "UnitDimensionName": "USD cost per standard volume",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:USD%20cost%20per%20standard%20volume:",
+        "Source": "Workbook Published/UnitOfMeasure.1.0.0.CostUnits.xlsx; commit SHA 965f7998.",
+        "CommitDate": "2022-11-23T18:05:52+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--UnitOfMeasure:USD%2F1E6%20m3%5B%400degC%2C1bar%5D",
+      "kind": "osdu:wks:reference-data--UnitOfMeasure:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "USD per million cubic metre at standard condition [@0degC,1bar]",
+        "NameAlias": [
+          {
+            "AliasName": "$/1E6 m\u00b3[@0\u00b0C,1bar]",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:OSDU:"
+          }
+        ],
+        "Description": "US Dollar per million cubic metre at standard condition [@0degC,1bar]",
+        "Code": "USD/1E6 m3[@0degC,1bar]",
+        "AttributionAuthority": "OSDU",
+        "AttributionPublication": "OSDU Data Definitions, Reference Data Work Stream",
+        "AttributionRevision": "M16 v0.19",
+        "CoefficientA": 0,
+        "CoefficientB": 1,
+        "CoefficientC": 1000000,
+        "CoefficientD": 0,
+        "IsBaseUnit": false,
+        "PersistableReference": "{\"ancestry\":\"cost/L3.cost per volume.USD cost per standard volume\",\"type\":\"UM\"}",
+        "UnitDimensionCode": "cost/L3",
+        "UnitDimensionName": "USD cost per standard volume",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:USD%20cost%20per%20standard%20volume:",
+        "Source": "Workbook Published/UnitOfMeasure.1.0.0.CostUnits.xlsx; commit SHA 965f7998.",
+        "CommitDate": "2022-11-23T18:05:52+01:00"
       }
     }
   ]

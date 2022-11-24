@@ -679,20 +679,24 @@
         "MemberUnits": [
           "ARS/1000 bbl[@60degF,1atm]",
           "ARS/1000 ft3[@60degF,1atm]",
+          "ARS/1000 m3[@0degC,1bar]",
           "ARS/1000 m3[@15degC,1atm]",
           "ARS/1E6 bbl[@60degF,1atm]",
           "ARS/1E6 ft3[@60degF,1atm]",
+          "ARS/1E6 m3[@0degC,1bar]",
           "ARS/1E6 m3[@15degC,1atm]",
+          "ARS/L[@0degC,1bar]",
           "ARS/L[@15degC,1atm]",
           "ARS/bbl[@60degF,1atm]",
           "ARS/ft3[@60degF,1atm]",
+          "ARS/m3[@0degC,1bar]",
           "ARS/m3[@15degC,1atm]"
         ],
         "ParentUnitQuantity": "cost/L3.cost per volume",
         "PersistableReference": "{\"ancestry\":\"cost/L3.cost per volume.ARS cost per standard volume\",\"type\":\"UM\"}",
         "UnitDimension": "cost/L3",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 67551e36.",
-        "CommitDate": "2022-11-18T16:37:48+01:00"
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 965f7998.",
+        "CommitDate": "2022-11-23T18:05:52+01:00"
       }
     },
     {
@@ -1211,20 +1215,24 @@
         "MemberUnits": [
           "AUD/1000 bbl[@60degF,1atm]",
           "AUD/1000 ft3[@60degF,1atm]",
+          "AUD/1000 m3[@0degC,1bar]",
           "AUD/1000 m3[@15degC,1atm]",
           "AUD/1E6 bbl[@60degF,1atm]",
           "AUD/1E6 ft3[@60degF,1atm]",
+          "AUD/1E6 m3[@0degC,1bar]",
           "AUD/1E6 m3[@15degC,1atm]",
+          "AUD/L[@0degC,1bar]",
           "AUD/L[@15degC,1atm]",
           "AUD/bbl[@60degF,1atm]",
           "AUD/ft3[@60degF,1atm]",
+          "AUD/m3[@0degC,1bar]",
           "AUD/m3[@15degC,1atm]"
         ],
         "ParentUnitQuantity": "cost/L3.cost per volume",
         "PersistableReference": "{\"ancestry\":\"cost/L3.cost per volume.AUD cost per standard volume\",\"type\":\"UM\"}",
         "UnitDimension": "cost/L3",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 67551e36.",
-        "CommitDate": "2022-11-18T16:37:48+01:00"
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 965f7998.",
+        "CommitDate": "2022-11-23T18:05:52+01:00"
       }
     },
     {
@@ -1743,20 +1751,24 @@
         "MemberUnits": [
           "BRL/1000 bbl[@60degF,1atm]",
           "BRL/1000 ft3[@60degF,1atm]",
+          "BRL/1000 m3[@0degC,1bar]",
           "BRL/1000 m3[@15degC,1atm]",
           "BRL/1E6 bbl[@60degF,1atm]",
           "BRL/1E6 ft3[@60degF,1atm]",
+          "BRL/1E6 m3[@0degC,1bar]",
           "BRL/1E6 m3[@15degC,1atm]",
+          "BRL/L[@0degC,1bar]",
           "BRL/L[@15degC,1atm]",
           "BRL/bbl[@60degF,1atm]",
           "BRL/ft3[@60degF,1atm]",
+          "BRL/m3[@0degC,1bar]",
           "BRL/m3[@15degC,1atm]"
         ],
         "ParentUnitQuantity": "cost/L3.cost per volume",
         "PersistableReference": "{\"ancestry\":\"cost/L3.cost per volume.BRL cost per standard volume\",\"type\":\"UM\"}",
         "UnitDimension": "cost/L3",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 67551e36.",
-        "CommitDate": "2022-11-18T16:37:48+01:00"
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 965f7998.",
+        "CommitDate": "2022-11-23T18:05:52+01:00"
       }
     },
     {
@@ -2275,20 +2287,24 @@
         "MemberUnits": [
           "CAD/1000 bbl[@60degF,1atm]",
           "CAD/1000 ft3[@60degF,1atm]",
+          "CAD/1000 m3[@0degC,1bar]",
           "CAD/1000 m3[@15degC,1atm]",
           "CAD/1E6 bbl[@60degF,1atm]",
           "CAD/1E6 ft3[@60degF,1atm]",
+          "CAD/1E6 m3[@0degC,1bar]",
           "CAD/1E6 m3[@15degC,1atm]",
+          "CAD/L[@0degC,1bar]",
           "CAD/L[@15degC,1atm]",
           "CAD/bbl[@60degF,1atm]",
           "CAD/ft3[@60degF,1atm]",
+          "CAD/m3[@0degC,1bar]",
           "CAD/m3[@15degC,1atm]"
         ],
         "ParentUnitQuantity": "cost/L3.cost per volume",
         "PersistableReference": "{\"ancestry\":\"cost/L3.cost per volume.CAD cost per standard volume\",\"type\":\"UM\"}",
         "UnitDimension": "cost/L3",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 67551e36.",
-        "CommitDate": "2022-11-18T16:37:48+01:00"
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 965f7998.",
+        "CommitDate": "2022-11-23T18:05:52+01:00"
       }
     },
     {
@@ -2807,20 +2823,24 @@
         "MemberUnits": [
           "DKK/1000 bbl[@60degF,1atm]",
           "DKK/1000 ft3[@60degF,1atm]",
+          "DKK/1000 m3[@0degC,1bar]",
           "DKK/1000 m3[@15degC,1atm]",
           "DKK/1E6 bbl[@60degF,1atm]",
           "DKK/1E6 ft3[@60degF,1atm]",
+          "DKK/1E6 m3[@0degC,1bar]",
           "DKK/1E6 m3[@15degC,1atm]",
+          "DKK/L[@0degC,1bar]",
           "DKK/L[@15degC,1atm]",
           "DKK/bbl[@60degF,1atm]",
           "DKK/ft3[@60degF,1atm]",
+          "DKK/m3[@0degC,1bar]",
           "DKK/m3[@15degC,1atm]"
         ],
         "ParentUnitQuantity": "cost/L3.cost per volume",
         "PersistableReference": "{\"ancestry\":\"cost/L3.cost per volume.DKK cost per standard volume\",\"type\":\"UM\"}",
         "UnitDimension": "cost/L3",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 67551e36.",
-        "CommitDate": "2022-11-18T16:37:48+01:00"
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 965f7998.",
+        "CommitDate": "2022-11-23T18:05:52+01:00"
       }
     },
     {
@@ -3339,20 +3359,24 @@
         "MemberUnits": [
           "EUR/1000 bbl[@60degF,1atm]",
           "EUR/1000 ft3[@60degF,1atm]",
+          "EUR/1000 m3[@0degC,1bar]",
           "EUR/1000 m3[@15degC,1atm]",
           "EUR/1E6 bbl[@60degF,1atm]",
           "EUR/1E6 ft3[@60degF,1atm]",
+          "EUR/1E6 m3[@0degC,1bar]",
           "EUR/1E6 m3[@15degC,1atm]",
+          "EUR/L[@0degC,1bar]",
           "EUR/L[@15degC,1atm]",
           "EUR/bbl[@60degF,1atm]",
           "EUR/ft3[@60degF,1atm]",
+          "EUR/m3[@0degC,1bar]",
           "EUR/m3[@15degC,1atm]"
         ],
         "ParentUnitQuantity": "cost/L3.cost per volume",
         "PersistableReference": "{\"ancestry\":\"cost/L3.cost per volume.EUR cost per standard volume\",\"type\":\"UM\"}",
         "UnitDimension": "cost/L3",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 67551e36.",
-        "CommitDate": "2022-11-18T16:37:48+01:00"
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 965f7998.",
+        "CommitDate": "2022-11-23T18:05:52+01:00"
       }
     },
     {
@@ -3871,20 +3895,24 @@
         "MemberUnits": [
           "GBP/1000 bbl[@60degF,1atm]",
           "GBP/1000 ft3[@60degF,1atm]",
+          "GBP/1000 m3[@0degC,1bar]",
           "GBP/1000 m3[@15degC,1atm]",
           "GBP/1E6 bbl[@60degF,1atm]",
           "GBP/1E6 ft3[@60degF,1atm]",
+          "GBP/1E6 m3[@0degC,1bar]",
           "GBP/1E6 m3[@15degC,1atm]",
+          "GBP/L[@0degC,1bar]",
           "GBP/L[@15degC,1atm]",
           "GBP/bbl[@60degF,1atm]",
           "GBP/ft3[@60degF,1atm]",
+          "GBP/m3[@0degC,1bar]",
           "GBP/m3[@15degC,1atm]"
         ],
         "ParentUnitQuantity": "cost/L3.cost per volume",
         "PersistableReference": "{\"ancestry\":\"cost/L3.cost per volume.GBP cost per standard volume\",\"type\":\"UM\"}",
         "UnitDimension": "cost/L3",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 67551e36.",
-        "CommitDate": "2022-11-18T16:37:48+01:00"
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 965f7998.",
+        "CommitDate": "2022-11-23T18:05:52+01:00"
       }
     },
     {
@@ -4403,20 +4431,24 @@
         "MemberUnits": [
           "NOK/1000 bbl[@60degF,1atm]",
           "NOK/1000 ft3[@60degF,1atm]",
+          "NOK/1000 m3[@0degC,1bar]",
           "NOK/1000 m3[@15degC,1atm]",
           "NOK/1E6 bbl[@60degF,1atm]",
           "NOK/1E6 ft3[@60degF,1atm]",
+          "NOK/1E6 m3[@0degC,1bar]",
           "NOK/1E6 m3[@15degC,1atm]",
+          "NOK/L[@0degC,1bar]",
           "NOK/L[@15degC,1atm]",
           "NOK/bbl[@60degF,1atm]",
           "NOK/ft3[@60degF,1atm]",
+          "NOK/m3[@0degC,1bar]",
           "NOK/m3[@15degC,1atm]"
         ],
         "ParentUnitQuantity": "cost/L3.cost per volume",
         "PersistableReference": "{\"ancestry\":\"cost/L3.cost per volume.NOK cost per standard volume\",\"type\":\"UM\"}",
         "UnitDimension": "cost/L3",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 67551e36.",
-        "CommitDate": "2022-11-18T16:37:48+01:00"
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 965f7998.",
+        "CommitDate": "2022-11-23T18:05:52+01:00"
       }
     },
     {
@@ -4935,20 +4967,24 @@
         "MemberUnits": [
           "RUB/1000 bbl[@60degF,1atm]",
           "RUB/1000 ft3[@60degF,1atm]",
+          "RUB/1000 m3[@0degC,1bar]",
           "RUB/1000 m3[@15degC,1atm]",
           "RUB/1E6 bbl[@60degF,1atm]",
           "RUB/1E6 ft3[@60degF,1atm]",
+          "RUB/1E6 m3[@0degC,1bar]",
           "RUB/1E6 m3[@15degC,1atm]",
+          "RUB/L[@0degC,1bar]",
           "RUB/L[@15degC,1atm]",
           "RUB/bbl[@60degF,1atm]",
           "RUB/ft3[@60degF,1atm]",
+          "RUB/m3[@0degC,1bar]",
           "RUB/m3[@15degC,1atm]"
         ],
         "ParentUnitQuantity": "cost/L3.cost per volume",
         "PersistableReference": "{\"ancestry\":\"cost/L3.cost per volume.RUB cost per standard volume\",\"type\":\"UM\"}",
         "UnitDimension": "cost/L3",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 67551e36.",
-        "CommitDate": "2022-11-18T16:37:48+01:00"
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 965f7998.",
+        "CommitDate": "2022-11-23T18:05:52+01:00"
       }
     },
     {
@@ -5467,20 +5503,24 @@
         "MemberUnits": [
           "USD/1000 bbl[@60degF,1atm]",
           "USD/1000 ft3[@60degF,1atm]",
+          "USD/1000 m3[@0degC,1bar]",
           "USD/1000 m3[@15degC,1atm]",
           "USD/1E6 bbl[@60degF,1atm]",
           "USD/1E6 ft3[@60degF,1atm]",
+          "USD/1E6 m3[@0degC,1bar]",
           "USD/1E6 m3[@15degC,1atm]",
+          "USD/L[@0degC,1bar]",
           "USD/L[@15degC,1atm]",
           "USD/bbl[@60degF,1atm]",
           "USD/ft3[@60degF,1atm]",
+          "USD/m3[@0degC,1bar]",
           "USD/m3[@15degC,1atm]"
         ],
         "ParentUnitQuantity": "cost/L3.cost per volume",
         "PersistableReference": "{\"ancestry\":\"cost/L3.cost per volume.USD cost per standard volume\",\"type\":\"UM\"}",
         "UnitDimension": "cost/L3",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 67551e36.",
-        "CommitDate": "2022-11-18T16:37:48+01:00"
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 965f7998.",
+        "CommitDate": "2022-11-23T18:05:52+01:00"
       }
     },
     {
