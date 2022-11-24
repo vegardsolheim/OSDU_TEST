@@ -18,7 +18,7 @@ from Scripts.Utility import Utility
 from Scripts.MarkdownJsonFragmentMerger import MarkdownJsonFragmentMerger
 from Scripts.GenerateProposedReferenceValueWorkbooks import GenerateProposedReferenceValueWorkbooks
 from Scripts.ReferenceDataOrphanCheck import ReferenceDataOrphanCheck
-from Scripts.SchemaUpgradeConfiguration import SchemaUpgradeConfiguration
+from Scripts.SchemaUpgradeConfiguration import SchemaUpgradeConfiguration, SchemaUpgradeReferenceCatalog
 from Scripts.SchemaUpgradeConfigurationTester import SchemaUpgradeTester
 
 
@@ -388,10 +388,10 @@ class OsduApp(wx.Frame):
         mid = event.GetId()
         if mid in self.widget_to_function:
             try:
-                function, message = self.widget_to_function[mid]
+                menubar_function, message = self.widget_to_function[mid]
                 Logger.reset()
                 self.__start_and_finish_logging(start=True, message=message)
-                function()
+                menubar_function()
                 Logger.report(report_spelling=False)
                 self.__start_and_finish_logging(start=False)
             except FatalOsduComposerException as err:
@@ -456,6 +456,7 @@ class OsduApp(wx.Frame):
                     MarkdownJsonFragmentMerger.merge_json_fragments(md)
                     Progress.increment_guides_examples()
             if self.upgrades_to_run.GetValue():
+                SchemaUpgradeReferenceCatalog()
                 configuration = SchemaUpgradeConfiguration()
                 configuration.save()
                 SchemaUpgradeTester(configuration)
