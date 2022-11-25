@@ -139,11 +139,11 @@
             "AliasName": "Regular Height Field"
           }
         ],
-        "Description": "A regular 2D grid which is not based on a seismic lattice. If your 2d grid is based on a seismic lattice, please use SeismicHorizon instead.",
+        "Description": "A 2D representation based on a regular lattice defined in the (typically projected) coordinate reference system associated to the entity. The lattice may be matching a SeismicBinGrid when used in the context of seismic interpretations.",
         "Code": "Regular2DGrid",
         "AttributionAuthority": "Energistics ",
-        "Source": "Workbook Published/RepresentationType.1.0.0.xlsx; commit SHA 285303df.",
-        "CommitDate": "2022-01-06T09:31:36+01:00"
+        "Source": "Workbook Published/RepresentationType.1.0.0.xlsx; commit SHA 2f40c019.",
+        "CommitDate": "2022-11-25T07:57:06+01:00"
       }
     },
     {
