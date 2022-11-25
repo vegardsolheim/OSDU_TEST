@@ -83,7 +83,7 @@ class Currencies(object):
         return self.__names
 
     def name_for_code(self, code: str) -> str:
-        if not code:
+        if not code or code == 'CURRENCY':
             return ''
         idx = self.__codes.index(code)
         return self.__names[idx]
@@ -96,17 +96,18 @@ class UnitQuantityGenerator(object):
     CUR = '{cur}'
     CL3 = 'cost/L3'
     TEMPLATE = 'CostUnitsOfMeasure.xlsx'
+    __CUR = 'CURRENCY'
 
     def __init__(self):
         self.__must_write = False
         currency_list = Currencies()
-        currencies = ['', *currency_list.currency_codes]
+        currencies = [self.__CUR, *currency_list.currency_codes]  # first code: create the base UnitQuantity items
         base_quantities = ['cost', 'alternate cost', 'large cost', 'cost per volume', 'cost per standard volume',
                            '(cost per volume) per time', 'cost per energy', 'cost per time', 'cost per length',
                            'cost per power', 'cost per mass']
         dimensions = ['cost', 'cost', 'cost', self.CL3, self.CL3, 'cost/L3T', 'costT2/L2M', 'cost/T', 'cost/L',
                       'costT3/L2M', 'cost/M']
-        parent_quantities = ['cost', 'cost', 'cost', self.CL3, 'cost/L3.cost per volume', 'cost/L3T', 'costT2/L2M',
+        parent_quantities = ['cost', 'cost', 'cost', self.CL3, 'cost/L3', 'cost/L3T', 'costT2/L2M',
                              'cost/T', 'cost/L', 'costT3/L2M', 'cost/M']
         base_units = [self.CUR, self.CUR, self.CUR, f'{self.CUR}/m3', f'{self.CUR}/Sm3', f'{self.CUR}/(m3.s)',
                       f'{self.CUR}/J', f'{self.CUR}/s', f'{self.CUR}/m', f'{self.CUR}/W', f'{self.CUR}/s',
@@ -119,19 +120,25 @@ class UnitQuantityGenerator(object):
         currencies_class = Currencies()
         for currency in currencies:
             currency_name = currencies_class.name_for_code(currency)
-            for i, bq in enumerate(base_quantities):
-                name = bq.replace('cost', f'cost in {currency}') if currency else bq
-                bq = f'{currency} {bq}' if currency else bq
+            for i, base_q in enumerate(base_quantities):
+                name = base_q.replace('cost', f'cost in {currency}')
+                bq = base_q.replace('cost', currency)
                 d = dimensions[i]
                 pq = parent_quantities[i]
-                bu = base_units[i].replace(self.CUR, currency) if currency else '0'
-                ac = bq if bq == pq else f'{pq}.{bq}'
-                pro = {'ancestry': ac, 'type': 'UM'}
+                bu = '0' if currency == self.__CUR else base_units[i].replace(self.CUR, currency)
+                ancestry = f'{pq}.{bq}'
+                pro = {'ancestry': ancestry, 'type': 'UM'}
                 pr = json.dumps(pro, separators=(',', ':'))
-                alias = aliases[i].replace('Cost', f'Cost in {currency}') if currency else aliases[i]
+                alias = aliases[i] if currency == self.__CUR else aliases[i].replace('Cost', f'Cost in {currency}')
                 description = alias.replace(currency, f'{currency_name} ({currency})') if currency else alias
-                parts = [name, alias, 'DisplayName', 'OSDU', '', '', bq, '', description, bq, '', '', '', bu, bu, pq,
-                         pr, d]
+                if currency == self.__CUR:  # create the dimension
+                    pro = {'ancestry': pq, 'type': 'UM'}
+                    pr_b = json.dumps(pro, separators=(',', ':'))
+                    parts = [name, '', '', '', '', '', d, '', description, d, '', '', '',
+                             bu, bu, pq, pr_b, d]
+                    uqs.append(UnitQuantity(parts))
+                parts = [name, alias, 'DisplayName', 'OSDU', '', '', bq, '', description, bq, '', '', '',
+                         bu, bu, pq, pr, d]
                 uqs.append(UnitQuantity(parts))
         self.__save_if_needed(UnitQuantity.headers().split('|'), uqs)
 
@@ -327,7 +334,7 @@ class CostUnitSpreadsheet(object):
                 unit['UnitQuantityID'] = rid
                 unit['UnitDimensionCode'] = dim_code
                 unit['UnitDimensionName'] = dim_name
-                unit['PersistableReference'] = uq_pr
+                unit['PersistableReference'] = self.__unit_of_measure_persistable_reference(unit, uq_pr)
                 unit['Description'] = unit['Name']  # later replace the name of the currency instead of currency code
                 self.__set_authority_etc(unit)
                 units[item['Symbol']] = unit
@@ -348,6 +355,18 @@ class CostUnitSpreadsheet(object):
             dim_code = essence['ancestry'].split('.')[0]
             dim_name = essence['ancestry'].split('.')[-1].replace('USD', self.CUR)
         return rid, dim_name, dim_code, uq_pr
+
+    @staticmethod
+    def __unit_of_measure_persistable_reference(unit: dict, unit_quantity_pr: str) -> str:
+        uq_essence = json.loads(unit_quantity_pr)
+        essence =  {'abcd': {'a': unit.get('CoefficientA', 0.0),
+                         'b': unit.get('CoefficientB'),
+                         'c': unit.get('CoefficientC'),
+                         'd': unit.get('CoefficientD', 0.0)},
+                'symbol': unit.get('Code'),
+                'baseMeasurement': uq_essence,
+                'type': 'UAD'}
+        return json.dumps(essence, separators=(',', ':'))
 
     def __populate_cost_units(self, ws: Worksheet) -> dict:
         members = {}
