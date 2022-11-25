@@ -360,6 +360,7 @@ WellSiteProductType  →  NameAlias[].AliasNameTypeID
 WellStatusSummary  →  NameAlias[].AliasNameTypeID
 WellTechnologyApplied  →  NameAlias[].AliasNameTypeID
 WellboreOpeningStateType  →  NameAlias[].AliasNameTypeID
+WellboreReason  →  NameAlias[].AliasNameTypeID
 WellboreTrajectoryType  →  NameAlias[].AliasNameTypeID
 WellheadConnection  →  NameAlias[].AliasNameTypeID
 WordFormatType  →  NameAlias[].AliasNameTypeID

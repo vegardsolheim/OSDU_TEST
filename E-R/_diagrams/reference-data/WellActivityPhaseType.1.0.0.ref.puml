@@ -35,6 +35,9 @@ Cost[].ActivityPhaseID
 class "WellActivityProgram" <<master-data>> {
 Phases[].TypeID
 }
+class "Wellbore" <<master-data>> {
+WellboreCosts[].ActivityTypeID
+}
 }
 "MasterData" -->  "WellActivityPhaseType" 
 abstract "AbstractReferenceType" <<Abstraction>>

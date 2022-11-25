@@ -62,6 +62,7 @@ Purpose for drilling a wellbore, which often is an indication of the level of ri
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Included by | [Wellbore.1.2.0](../master-data/Wellbore.1.2.0.md) | DrillingReasons[] | many (as array) |  |
+| Included by | [Wellbore.1.3.0](../master-data/Wellbore.1.3.0.md) | DrillingReasons[] | many (as array) |  |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
