@@ -95,8 +95,16 @@ class ReferenceValueExamples(object):
             dim = item.get(Constants.SYS_DATA, {}).get('UnitDimension')
             uqs = ReferenceValueExamples.UQ.get(dim, {})
             name = item.get(Constants.SYS_DATA, {}).get('Name', 'Error')
-            if name not in uqs:
-                uqs[name] = item.get(Constants.SYS_DATA, {}).get('BaseForConversion', 'Error')
+            unit_name = item.get(Constants.SYS_DATA, {}).get('BaseForConversion')
+            if name not in uqs and unit_name is not None:
+                uqs[name] = unit_name
+                uqs[code] = unit_name
+                if 'USD' in code:
+                    base_code = code.replace('USD', 'CURRENCY')  # pseudo base UnitQuantity
+                    uqs[base_code] = unit_name  # default to USD currency
+                    base_code = name.replace('USD', 'CURRENCY')  # pseudo base UnitQuantity
+                    uqs[base_code] = unit_name  # default to USD currency
+                    uqs[dim] = unit_name  # default to USD currency
             ReferenceValueExamples.UQ[dim] = uqs
 
     @staticmethod
