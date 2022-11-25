@@ -37,3 +37,15 @@ MarkerType is now under PPDM governance (OPEN OSDU governance mode).
 [Back to TOC](#TOC)
 
 ---
+
+## RepresentationType
+
+The description for code Regular2DGrid is corrected:
+
+| `id`                                                          | Name            | Description                                                                                                                                                                                                                                 |
+|---------------------------------------------------------------|-----------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| partition-id:reference-data--RepresentationType:Regular2DGrid | Regular 2D Grid | A 2D representation based on a regular lattice defined in the (typically projected) coordinate reference system associated to the entity. The lattice may be matching a SeismicBinGrid when used in the context of seismic interpretations. |
+
+[Back to TOC](#TOC)
+
+---
