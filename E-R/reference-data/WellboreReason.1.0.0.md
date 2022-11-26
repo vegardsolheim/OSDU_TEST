@@ -135,19 +135,19 @@ The reason why a Wellbore has been drilled.
 
 |`id` with prefix `namespace:reference-data--WellboreReason:`|Code|Name|Alias|Description|AttributionAuthority|AttributionPublication|AttributionRevision|IsTechnicalSideTrack|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|AccidentalStrk|AccidentalStrk|Accidental Strk|-|Wellbore was accidentally drilled from parent wellbore - unintentional sidetrack|Shell|Donation|M16|False|Workbook Authoring/WellboreReason.1.0.0.xlsx; commit SHA 30025575.|2022-11-25T11:02:53+01:00|
+|AccidentalSidetrack|AccidentalSidetrack|Accidental Sidetrack|-|Wellbore was accidentally drilled from parent wellbore - unintentional sidetrack|Shell|Donation|M16|False|Workbook Authoring/WellboreReason.1.0.0.xlsx; commit SHA 2a739801.|2022-11-26T13:04:04+01:00|
 |CollisionRisk|CollisionRisk|Collision Risk|-|Wellbore drilled to address anti-collision risk of previous wellbore|Shell|Donation|M16|False|Workbook Authoring/WellboreReason.1.0.0.xlsx; commit SHA 30025575.|2022-11-25T11:02:53+01:00|
-|DevControl|DevControl|Dev. Control|-|Wellbore constructed to resolve wellbore trajectory problem e.g. off plan|Shell|Donation|M16|False|Workbook Authoring/WellboreReason.1.0.0.xlsx; commit SHA 30025575.|2022-11-25T11:02:53+01:00|
+|DeviationControl|DeviationControl|Deviation Control|-|Wellbore constructed to resolve wellbore trajectory problem e.g. off plan|Shell|Donation|M16|False|Workbook Authoring/WellboreReason.1.0.0.xlsx; commit SHA 2b3f1f30.|2022-11-26T13:00:30+01:00|
 |HoleCondition|HoleCondition|Hole Condition|-|Wellbore constructed due to hole condition issues in previous wellbore|Shell|Donation|M16|False|Workbook Authoring/WellboreReason.1.0.0.xlsx; commit SHA 30025575.|2022-11-25T11:02:53+01:00|
 |LocatorHole|LocatorHole|Locator Hole|-|Wellbore drilled as subsurface locator|Shell|Donation|M16|False|Workbook Authoring/WellboreReason.1.0.0.xlsx; commit SHA 30025575.|2022-11-25T11:02:53+01:00|
 |LostHole|LostHole|Lost Hole|-|Wellbore was abandoned e.g. bypassed|Shell|Donation|M16|False|Workbook Authoring/WellboreReason.1.0.0.xlsx; commit SHA 30025575.|2022-11-25T11:02:53+01:00|
 |MainWellbore|MainWellbore|Main Wellbore|-|Initial Wellbore planned for the Well|Shell|Donation|M16|False|Workbook Authoring/WellboreReason.1.0.0.xlsx; commit SHA 30025575.|2022-11-25T11:02:53+01:00|
-|NewGeolTarget|NewGeolTarget|New Geol Target|-|Wellbore constructed to drill to changed/new subsurface target location|Shell|Donation|M16|True|Workbook Authoring/WellboreReason.1.0.0.xlsx; commit SHA 30025575.|2022-11-25T11:02:53+01:00|
+|NewGeologicalTarget|NewGeologicalTarget|New Geological Target|-|Wellbore constructed to drill to changed/new subsurface target location|Shell|Donation|M16|True|Workbook Authoring/WellboreReason.1.0.0.xlsx; commit SHA 2b3f1f30.|2022-11-26T13:00:30+01:00|
 |NewLateralLeg|NewLateralLeg|New Lateral Leg|-|Wellbore constructed as a leg in a multi-lateral well|Shell|Donation|M16|True|Workbook Authoring/WellboreReason.1.0.0.xlsx; commit SHA 30025575.|2022-11-25T11:02:53+01:00|
 |PilotHole|PilotHole|Pilot Hole|-|Wellbore drilled as a small diameter pilot hole|Shell|Donation|M16|False|Workbook Authoring/WellboreReason.1.0.0.xlsx; commit SHA 30025575.|2022-11-25T11:02:53+01:00|
 |ProgrammeChange|ProgrammeChange|Programme Change|-|Wellbore constructed due to change in well programme|Shell|Donation|M16|True|Workbook Authoring/WellboreReason.1.0.0.xlsx; commit SHA 30025575.|2022-11-25T11:02:53+01:00|
 |ReSpudded|ReSpudded|Re-spudded|-|Initial wellbore for re-spudded well e.g. previous well lost due to surface hole problem|Shell|Donation|M16|False|Workbook Authoring/WellboreReason.1.0.0.xlsx; commit SHA 30025575.|2022-11-25T11:02:53+01:00|
-|StrkDueToFish|StrkDueToFish|Strk due to Fish|-|Wellbore drilled due to previous wellbore being lost due to equipment left in hole.|Shell|Donation|M16|False|Workbook Authoring/WellboreReason.1.0.0.xlsx; commit SHA 30025575.|2022-11-25T11:02:53+01:00|
+|SidetrackDueToFish|SidetrackDueToFish|Sidetrack due to Fish|-|Wellbore drilled due to previous wellbore being lost due to equipment left in hole.|Shell|Donation|M16|False|Workbook Authoring/WellboreReason.1.0.0.xlsx; commit SHA 2b3f1f30.|2022-11-26T13:00:30+01:00|
 |Unspecified|Unspecified|Unspecified|-|Reason for Wellbore not known|Shell|Donation|M16|False|Workbook Authoring/WellboreReason.1.0.0.xlsx; commit SHA 30025575.|2022-11-25T11:02:53+01:00|
 
 
