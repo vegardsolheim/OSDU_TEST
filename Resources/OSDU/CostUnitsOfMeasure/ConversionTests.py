@@ -149,34 +149,34 @@ class UnitQuantityCatalog(object):
 
 
 class AllToAllTester(object):
-    def __init__(self):
+    def __init__(self, print_log: bool):
         result = []
         header = []
         first = True
         cnv = Converter()
         uq_catalog = UnitQuantityCatalog()
         self.__units = Utility.load_manifest(f'{CostUnitSpreadsheet.COST_UNITS}.json')
+        o_value = 123.4
         for source_code in self.__units.keys():
             if not uq_catalog.check_unit_uq(source_code):
                 print(f'UnitQuantity error for {source_code}')
                 exit(-1)
-            o_value = 123.4
             for target_code in self.__units.keys():
                 parts = [source_code, target_code, str(o_value)]
                 source_pr = self.__units[source_code]['PersistableReference']
                 target_pr = self.__units[target_code]['PersistableReference']
                 value_u = cnv.convert(source_code, target_code, o_value)
                 value_p = cnv.convert_pr(source_pr, target_pr, o_value)
-                assert(self.__almost_equal(value_p, value_u))
+                assert (self.__almost_equal(value_p, value_u))
                 parts.extend([cnv.last_error, str(value_u)])
                 value_u = cnv.convert(target_code, source_code, value_u)
                 value_p = cnv.convert_pr(target_pr, source_pr, value_p)
-                assert(self.__almost_equal(value_p, value_u))
+                assert (self.__almost_equal(value_p, value_u))
                 parts.extend([cnv.last_error, str(value_u)])
                 if value_u is not None:
-                    assert(self.__almost_equal(o_value, value_u))
+                    assert (self.__almost_equal(o_value, value_u))
                 if value_p is not None:
-                    assert(self.__almost_equal(o_value, value_p))
+                    assert (self.__almost_equal(o_value, value_p))
                 if first:
                     header = ['Source Unit Code', 'Target Unit Code', 'Start Value',
                               'Forward Error', 'Forward Converted Value',
@@ -187,9 +187,10 @@ class AllToAllTester(object):
                 bfc = uq_catalog.base_for_conversion(source_code)
                 value_u = cnv.convert(source_code, bfc, 1.0)
                 b_c = self.__units[source_code]['CoefficientB'] / self.__units[source_code]['CoefficientC']
-                assert(self.__almost_equal(value_u, b_c))
-        for item in result:
-            print(item)
+                assert (self.__almost_equal(value_u, b_c))
+        if print_log:
+            for item in result:
+                print(item)
 
     @staticmethod
     def __almost_equal(x: Union[float, int, None], y: Union[float, int, None], epsilon=1.0e-10) -> bool:
@@ -201,6 +202,5 @@ class AllToAllTester(object):
         return False
 
 
-
 if __name__ == '__main__':
-    AllToAllTester()
+    AllToAllTester(False)

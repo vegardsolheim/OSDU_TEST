@@ -133,14 +133,14 @@ class UnitQuantityGenerator(object):
                 pr = json.dumps(pro, separators=(',', ':'))
                 alias = aliases[i] if currency == self.__CUR else aliases[i].replace('Cost', f'Cost in {currency}')
                 description = alias.replace(currency, f'{currency_name} ({currency})') if currency else alias
-                if currency == self.__CUR:  # create the dimension
+                if currency == self.__CUR:  # create only the dimension
                     pro = {'ancestry': pq, 'type': 'UM'}
                     pr_b = json.dumps(pro, separators=(',', ':'))
-                    parts = [name, '', '', '', '', '', d, '', description, d, '', '', '',
+                    parts = [name, alias, 'DisplayName', 'OSDU', '', '', d, '', description, d, '', '', '',
                              bu, bu, pq, pr_b, d]
-                    uqs.append(UnitQuantity(parts))
-                parts = [name, alias, 'DisplayName', 'OSDU', '', '', bq, '', description, bq, '', '', '',
-                         bu, bu, pq, pr, d]
+                else:
+                    parts = [name, alias, 'DisplayName', 'OSDU', '', '', bq, '', description, bq, '', '', '',
+                             bu, bu, pq, pr, d]
                 uqs.append(UnitQuantity(parts))
         self.__save_if_needed(UnitQuantity.headers().split('|'), uqs)
 
