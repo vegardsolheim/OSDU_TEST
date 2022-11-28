@@ -21,16 +21,16 @@
         ]
       },
       "data": {
-        "Name": "large cost in CURRENCY",
+        "Name": "cost in CURRENCY",
         "NameAlias": [
           {
-            "AliasName": "Large Cost",
+            "AliasName": "Cost",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:OSDU:"
           }
         ],
         "ID": "cost",
-        "Description": "Large Cost",
+        "Description": "Cost",
         "Code": "cost",
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "OSDU Data Definitions, Reference Data Work Stream",
@@ -39,8 +39,8 @@
         "ParentUnitQuantity": "cost",
         "PersistableReference": "{\"ancestry\":\"cost\",\"type\":\"UM\"}",
         "UnitDimension": "cost",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA a684ab67.",
-        "CommitDate": "2022-11-28T14:39:46+01:00"
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 461f5819.",
+        "CommitDate": "2022-11-28T17:32:13+01:00"
       }
     },
     {
@@ -63,16 +63,16 @@
         ]
       },
       "data": {
-        "Name": "cost in CURRENCY per standard volume",
+        "Name": "cost in CURRENCY per volume",
         "NameAlias": [
           {
-            "AliasName": "Cost per Standard Volume",
+            "AliasName": "Volumetric Cost",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:OSDU:"
           }
         ],
         "ID": "cost/L3",
-        "Description": "Cost per Standard Volume",
+        "Description": "Volumetric Cost",
         "Code": "cost/L3",
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "OSDU Data Definitions, Reference Data Work Stream",
@@ -81,8 +81,8 @@
         "ParentUnitQuantity": "cost/L3",
         "PersistableReference": "{\"ancestry\":\"cost/L3\",\"type\":\"UM\"}",
         "UnitDimension": "cost/L3",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA a684ab67.",
-        "CommitDate": "2022-11-28T14:39:46+01:00"
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 461f5819.",
+        "CommitDate": "2022-11-28T17:32:13+01:00"
       }
     },
     {
