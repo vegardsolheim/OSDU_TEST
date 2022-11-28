@@ -147,20 +147,32 @@ class UnitQuantityCatalog(object):
                     return uq.get('BaseForConversion')
         return None
 
+    def is_unit_quantity_hierarchy_ok(self, code: str) -> bool:
+        if unit := self.__units.get(code):
+            if uq_id := unit.get('UnitQuantityID'):
+                uq_code = urllib.parse.unquote(uq_id[43:-1])
+                if uq := self.__uqs.get(uq_code):
+                    if p_uq := uq.get('ParentUnitQuantity'):
+                        return True if p_uq == uq_code else self.is_unit_quantity_hierarchy_ok(p_uq)
+        elif uq := self.__uqs.get(code):
+            if p_uq := uq.get('ParentUnitQuantity'):
+                return True if p_uq == code else self.is_unit_quantity_hierarchy_ok(p_uq)
+        return False
+
 
 class AllToAllTester(object):
     def __init__(self, print_log: bool):
         result = []
-        header = []
         first = True
         cnv = Converter()
         uq_catalog = UnitQuantityCatalog()
         self.__units = Utility.load_manifest(f'{CostUnitSpreadsheet.COST_UNITS}.json')
         o_value = 123.4
         for source_code in self.__units.keys():
-            if not uq_catalog.check_unit_uq(source_code):
-                print(f'UnitQuantity error for {source_code}')
-                exit(-1)
+            assert uq_catalog.check_unit_uq(source_code), \
+                'Unit is not associated with a valid UnitQuantity or not in the MemberUnits'
+            assert uq_catalog.is_unit_quantity_hierarchy_ok(source_code), \
+                'Broken UnitQuantity hierarchy'
             for target_code in self.__units.keys():
                 parts = [source_code, target_code, str(o_value)]
                 source_pr = self.__units[source_code]['PersistableReference']
@@ -174,9 +186,9 @@ class AllToAllTester(object):
                 assert (self.__almost_equal(value_p, value_u))
                 parts.extend([cnv.last_error, str(value_u)])
                 if value_u is not None:
-                    assert (self.__almost_equal(o_value, value_u))
+                    assert self.__almost_equal(o_value, value_u), 'Unit conversion (via object) failed'
                 if value_p is not None:
-                    assert (self.__almost_equal(o_value, value_p))
+                    assert self.__almost_equal(o_value, value_p), 'Unit conversion (via PersistableReference) failed'
                 if first:
                     header = ['Source Unit Code', 'Target Unit Code', 'Start Value',
                               'Forward Error', 'Forward Converted Value',
@@ -187,7 +199,7 @@ class AllToAllTester(object):
                 bfc = uq_catalog.base_for_conversion(source_code)
                 value_u = cnv.convert(source_code, bfc, 1.0)
                 b_c = self.__units[source_code]['CoefficientB'] / self.__units[source_code]['CoefficientC']
-                assert (self.__almost_equal(value_u, b_c))
+                assert self.__almost_equal(value_u, b_c), 'Unit conversion inconsistency with BaseForConversion'
         if print_log:
             for item in result:
                 print(item)

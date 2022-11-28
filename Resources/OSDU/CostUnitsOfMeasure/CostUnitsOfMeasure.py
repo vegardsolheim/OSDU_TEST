@@ -119,6 +119,7 @@ class UnitQuantityGenerator(object):
                    'Cost per Length', 'Power Cost', 'Cost per Mass']
 
         uqs = []
+        dims_done = []
         currencies_class = Currencies()
         for currency in currencies:
             currency_name = currencies_class.name_for_code(currency)
@@ -134,6 +135,9 @@ class UnitQuantityGenerator(object):
                 alias = aliases[i] if currency == self.__CUR else aliases[i].replace('Cost', f'Cost in {currency}')
                 description = alias.replace(currency, f'{currency_name} ({currency})') if currency else alias
                 if currency == self.__CUR:  # create only the dimension
+                    if d in dims_done:
+                        continue
+                    dims_done.append(d)
                     pro = {'ancestry': pq, 'type': 'UM'}
                     pr_b = json.dumps(pro, separators=(',', ':'))
                     parts = [name, alias, 'DisplayName', 'OSDU', '', '', d, '', description, d, '', '', '',
