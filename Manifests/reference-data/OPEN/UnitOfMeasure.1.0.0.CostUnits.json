@@ -1474,6 +1474,52 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:reference-data--UnitOfMeasure:ARS%2FSm3",
+      "kind": "osdu:wks:reference-data--UnitOfMeasure:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "ARS per cubic metre",
+        "NameAlias": [
+          {
+            "AliasName": "$/Sm\u00b3",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:OSDU:"
+          }
+        ],
+        "Description": "Argentine Peso per cubic metre",
+        "Code": "ARS/Sm3",
+        "AttributionAuthority": "OSDU",
+        "AttributionPublication": "OSDU Data Definitions, Reference Data Work Stream",
+        "AttributionRevision": "M16 v0.19",
+        "CoefficientA": 0,
+        "CoefficientB": 1,
+        "CoefficientC": 1,
+        "CoefficientD": 0,
+        "IsBaseUnit": true,
+        "PersistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1,\"d\":0.0},\"symbol\":\"ARS/Sm3\",\"baseMeasurement\":{\"ancestry\":\"cost/L3.ARS per standard volume\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+        "UnitDimensionCode": "cost/L3",
+        "UnitDimensionName": "ARS per standard volume",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:ARS%20per%20standard%20volume:",
+        "Source": "Workbook Published/UnitOfMeasure.1.0.0.CostUnits.xlsx; commit SHA 443dad7a.",
+        "CommitDate": "2022-11-28T13:59:35+01:00"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:reference-data--UnitOfMeasure:ARS%2FL%5B%4015degC%2C1atm%5D",
       "kind": "osdu:wks:reference-data--UnitOfMeasure:1.0.0",
       "acl": {
@@ -3587,6 +3633,52 @@
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:AUD%20per%20energy:",
         "Source": "Workbook Published/UnitOfMeasure.1.0.0.CostUnits.xlsx; commit SHA e8c5145d.",
         "CommitDate": "2022-11-25T16:31:51+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--UnitOfMeasure:AUD%2FSm3",
+      "kind": "osdu:wks:reference-data--UnitOfMeasure:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "AUD per cubic metre",
+        "NameAlias": [
+          {
+            "AliasName": "$/Sm\u00b3",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:OSDU:"
+          }
+        ],
+        "Description": "Australian Dollar per cubic metre",
+        "Code": "AUD/Sm3",
+        "AttributionAuthority": "OSDU",
+        "AttributionPublication": "OSDU Data Definitions, Reference Data Work Stream",
+        "AttributionRevision": "M16 v0.19",
+        "CoefficientA": 0,
+        "CoefficientB": 1,
+        "CoefficientC": 1,
+        "CoefficientD": 0,
+        "IsBaseUnit": true,
+        "PersistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1,\"d\":0.0},\"symbol\":\"AUD/Sm3\",\"baseMeasurement\":{\"ancestry\":\"cost/L3.AUD per standard volume\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+        "UnitDimensionCode": "cost/L3",
+        "UnitDimensionName": "AUD per standard volume",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:AUD%20per%20standard%20volume:",
+        "Source": "Workbook Published/UnitOfMeasure.1.0.0.CostUnits.xlsx; commit SHA 443dad7a.",
+        "CommitDate": "2022-11-28T13:59:35+01:00"
       }
     },
     {
@@ -5706,6 +5798,52 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:reference-data--UnitOfMeasure:BRL%2FSm3",
+      "kind": "osdu:wks:reference-data--UnitOfMeasure:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "BRL per cubic metre",
+        "NameAlias": [
+          {
+            "AliasName": "R$/Sm\u00b3",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:OSDU:"
+          }
+        ],
+        "Description": "Brazilian Real per cubic metre",
+        "Code": "BRL/Sm3",
+        "AttributionAuthority": "OSDU",
+        "AttributionPublication": "OSDU Data Definitions, Reference Data Work Stream",
+        "AttributionRevision": "M16 v0.19",
+        "CoefficientA": 0,
+        "CoefficientB": 1,
+        "CoefficientC": 1,
+        "CoefficientD": 0,
+        "IsBaseUnit": true,
+        "PersistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1,\"d\":0.0},\"symbol\":\"BRL/Sm3\",\"baseMeasurement\":{\"ancestry\":\"cost/L3.BRL per standard volume\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+        "UnitDimensionCode": "cost/L3",
+        "UnitDimensionName": "BRL per standard volume",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:BRL%20per%20standard%20volume:",
+        "Source": "Workbook Published/UnitOfMeasure.1.0.0.CostUnits.xlsx; commit SHA 443dad7a.",
+        "CommitDate": "2022-11-28T13:59:35+01:00"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:reference-data--UnitOfMeasure:BRL%2FL%5B%4015degC%2C1atm%5D",
       "kind": "osdu:wks:reference-data--UnitOfMeasure:1.0.0",
       "acl": {
@@ -7819,6 +7957,52 @@
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:CAD%20per%20energy:",
         "Source": "Workbook Published/UnitOfMeasure.1.0.0.CostUnits.xlsx; commit SHA e8c5145d.",
         "CommitDate": "2022-11-25T16:31:51+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--UnitOfMeasure:CAD%2FSm3",
+      "kind": "osdu:wks:reference-data--UnitOfMeasure:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "CAD per cubic metre",
+        "NameAlias": [
+          {
+            "AliasName": "$/Sm\u00b3",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:OSDU:"
+          }
+        ],
+        "Description": "Canadian Dollar per cubic metre",
+        "Code": "CAD/Sm3",
+        "AttributionAuthority": "OSDU",
+        "AttributionPublication": "OSDU Data Definitions, Reference Data Work Stream",
+        "AttributionRevision": "M16 v0.19",
+        "CoefficientA": 0,
+        "CoefficientB": 1,
+        "CoefficientC": 1,
+        "CoefficientD": 0,
+        "IsBaseUnit": true,
+        "PersistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1,\"d\":0.0},\"symbol\":\"CAD/Sm3\",\"baseMeasurement\":{\"ancestry\":\"cost/L3.CAD per standard volume\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+        "UnitDimensionCode": "cost/L3",
+        "UnitDimensionName": "CAD per standard volume",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:CAD%20per%20standard%20volume:",
+        "Source": "Workbook Published/UnitOfMeasure.1.0.0.CostUnits.xlsx; commit SHA 443dad7a.",
+        "CommitDate": "2022-11-28T13:59:35+01:00"
       }
     },
     {
@@ -9938,6 +10122,52 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:reference-data--UnitOfMeasure:DKK%2FSm3",
+      "kind": "osdu:wks:reference-data--UnitOfMeasure:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "DKK per cubic metre",
+        "NameAlias": [
+          {
+            "AliasName": "kr/Sm\u00b3",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:OSDU:"
+          }
+        ],
+        "Description": "Danish Krone per cubic metre",
+        "Code": "DKK/Sm3",
+        "AttributionAuthority": "OSDU",
+        "AttributionPublication": "OSDU Data Definitions, Reference Data Work Stream",
+        "AttributionRevision": "M16 v0.19",
+        "CoefficientA": 0,
+        "CoefficientB": 1,
+        "CoefficientC": 1,
+        "CoefficientD": 0,
+        "IsBaseUnit": true,
+        "PersistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1,\"d\":0.0},\"symbol\":\"DKK/Sm3\",\"baseMeasurement\":{\"ancestry\":\"cost/L3.DKK per standard volume\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+        "UnitDimensionCode": "cost/L3",
+        "UnitDimensionName": "DKK per standard volume",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:DKK%20per%20standard%20volume:",
+        "Source": "Workbook Published/UnitOfMeasure.1.0.0.CostUnits.xlsx; commit SHA 443dad7a.",
+        "CommitDate": "2022-11-28T13:59:35+01:00"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:reference-data--UnitOfMeasure:DKK%2FL%5B%4015degC%2C1atm%5D",
       "kind": "osdu:wks:reference-data--UnitOfMeasure:1.0.0",
       "acl": {
@@ -12051,6 +12281,52 @@
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:EUR%20per%20energy:",
         "Source": "Workbook Published/UnitOfMeasure.1.0.0.CostUnits.xlsx; commit SHA e8c5145d.",
         "CommitDate": "2022-11-25T16:31:51+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--UnitOfMeasure:EUR%2FSm3",
+      "kind": "osdu:wks:reference-data--UnitOfMeasure:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "EUR per cubic metre",
+        "NameAlias": [
+          {
+            "AliasName": "\u20ac/Sm\u00b3",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:OSDU:"
+          }
+        ],
+        "Description": "Euro per cubic metre",
+        "Code": "EUR/Sm3",
+        "AttributionAuthority": "OSDU",
+        "AttributionPublication": "OSDU Data Definitions, Reference Data Work Stream",
+        "AttributionRevision": "M16 v0.19",
+        "CoefficientA": 0,
+        "CoefficientB": 1,
+        "CoefficientC": 1,
+        "CoefficientD": 0,
+        "IsBaseUnit": true,
+        "PersistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1,\"d\":0.0},\"symbol\":\"EUR/Sm3\",\"baseMeasurement\":{\"ancestry\":\"cost/L3.EUR per standard volume\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+        "UnitDimensionCode": "cost/L3",
+        "UnitDimensionName": "EUR per standard volume",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:EUR%20per%20standard%20volume:",
+        "Source": "Workbook Published/UnitOfMeasure.1.0.0.CostUnits.xlsx; commit SHA 443dad7a.",
+        "CommitDate": "2022-11-28T13:59:35+01:00"
       }
     },
     {
@@ -14170,6 +14446,52 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:reference-data--UnitOfMeasure:GBP%2FSm3",
+      "kind": "osdu:wks:reference-data--UnitOfMeasure:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "GBP per cubic metre",
+        "NameAlias": [
+          {
+            "AliasName": "\u00a3/Sm\u00b3",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:OSDU:"
+          }
+        ],
+        "Description": "Pound Sterling per cubic metre",
+        "Code": "GBP/Sm3",
+        "AttributionAuthority": "OSDU",
+        "AttributionPublication": "OSDU Data Definitions, Reference Data Work Stream",
+        "AttributionRevision": "M16 v0.19",
+        "CoefficientA": 0,
+        "CoefficientB": 1,
+        "CoefficientC": 1,
+        "CoefficientD": 0,
+        "IsBaseUnit": true,
+        "PersistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1,\"d\":0.0},\"symbol\":\"GBP/Sm3\",\"baseMeasurement\":{\"ancestry\":\"cost/L3.GBP per standard volume\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+        "UnitDimensionCode": "cost/L3",
+        "UnitDimensionName": "GBP per standard volume",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:GBP%20per%20standard%20volume:",
+        "Source": "Workbook Published/UnitOfMeasure.1.0.0.CostUnits.xlsx; commit SHA 443dad7a.",
+        "CommitDate": "2022-11-28T13:59:35+01:00"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:reference-data--UnitOfMeasure:GBP%2FL%5B%4015degC%2C1atm%5D",
       "kind": "osdu:wks:reference-data--UnitOfMeasure:1.0.0",
       "acl": {
@@ -16283,6 +16605,52 @@
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:NOK%20per%20energy:",
         "Source": "Workbook Published/UnitOfMeasure.1.0.0.CostUnits.xlsx; commit SHA e8c5145d.",
         "CommitDate": "2022-11-25T16:31:51+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--UnitOfMeasure:NOK%2FSm3",
+      "kind": "osdu:wks:reference-data--UnitOfMeasure:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "NOK per cubic metre",
+        "NameAlias": [
+          {
+            "AliasName": "kr/Sm\u00b3",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:OSDU:"
+          }
+        ],
+        "Description": "Norwegian Krone per cubic metre",
+        "Code": "NOK/Sm3",
+        "AttributionAuthority": "OSDU",
+        "AttributionPublication": "OSDU Data Definitions, Reference Data Work Stream",
+        "AttributionRevision": "M16 v0.19",
+        "CoefficientA": 0,
+        "CoefficientB": 1,
+        "CoefficientC": 1,
+        "CoefficientD": 0,
+        "IsBaseUnit": true,
+        "PersistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1,\"d\":0.0},\"symbol\":\"NOK/Sm3\",\"baseMeasurement\":{\"ancestry\":\"cost/L3.NOK per standard volume\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+        "UnitDimensionCode": "cost/L3",
+        "UnitDimensionName": "NOK per standard volume",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:NOK%20per%20standard%20volume:",
+        "Source": "Workbook Published/UnitOfMeasure.1.0.0.CostUnits.xlsx; commit SHA 443dad7a.",
+        "CommitDate": "2022-11-28T13:59:35+01:00"
       }
     },
     {
@@ -18402,6 +18770,52 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:reference-data--UnitOfMeasure:RUB%2FSm3",
+      "kind": "osdu:wks:reference-data--UnitOfMeasure:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "RUB per cubic metre",
+        "NameAlias": [
+          {
+            "AliasName": "\u0440\u0443\u0431./Sm\u00b3",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:OSDU:"
+          }
+        ],
+        "Description": "Russian Ruble per cubic metre",
+        "Code": "RUB/Sm3",
+        "AttributionAuthority": "OSDU",
+        "AttributionPublication": "OSDU Data Definitions, Reference Data Work Stream",
+        "AttributionRevision": "M16 v0.19",
+        "CoefficientA": 0,
+        "CoefficientB": 1,
+        "CoefficientC": 1,
+        "CoefficientD": 0,
+        "IsBaseUnit": true,
+        "PersistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1,\"d\":0.0},\"symbol\":\"RUB/Sm3\",\"baseMeasurement\":{\"ancestry\":\"cost/L3.RUB per standard volume\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+        "UnitDimensionCode": "cost/L3",
+        "UnitDimensionName": "RUB per standard volume",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:RUB%20per%20standard%20volume:",
+        "Source": "Workbook Published/UnitOfMeasure.1.0.0.CostUnits.xlsx; commit SHA 443dad7a.",
+        "CommitDate": "2022-11-28T13:59:35+01:00"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:reference-data--UnitOfMeasure:RUB%2FL%5B%4015degC%2C1atm%5D",
       "kind": "osdu:wks:reference-data--UnitOfMeasure:1.0.0",
       "acl": {
@@ -20515,6 +20929,52 @@
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:USD%20per%20energy:",
         "Source": "Workbook Published/UnitOfMeasure.1.0.0.CostUnits.xlsx; commit SHA e8c5145d.",
         "CommitDate": "2022-11-25T16:31:51+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--UnitOfMeasure:USD%2FSm3",
+      "kind": "osdu:wks:reference-data--UnitOfMeasure:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "USD per cubic metre",
+        "NameAlias": [
+          {
+            "AliasName": "$/Sm\u00b3",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:OSDU:"
+          }
+        ],
+        "Description": "US Dollar per cubic metre",
+        "Code": "USD/Sm3",
+        "AttributionAuthority": "OSDU",
+        "AttributionPublication": "OSDU Data Definitions, Reference Data Work Stream",
+        "AttributionRevision": "M16 v0.19",
+        "CoefficientA": 0,
+        "CoefficientB": 1,
+        "CoefficientC": 1,
+        "CoefficientD": 0,
+        "IsBaseUnit": true,
+        "PersistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1,\"d\":0.0},\"symbol\":\"USD/Sm3\",\"baseMeasurement\":{\"ancestry\":\"cost/L3.USD per standard volume\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+        "UnitDimensionCode": "cost/L3",
+        "UnitDimensionName": "USD per standard volume",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:USD%20per%20standard%20volume:",
+        "Source": "Workbook Published/UnitOfMeasure.1.0.0.CostUnits.xlsx; commit SHA 443dad7a.",
+        "CommitDate": "2022-11-28T13:59:35+01:00"
       }
     },
     {

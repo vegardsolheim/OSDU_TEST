@@ -1024,6 +1024,7 @@
           "ARS/1E6 m3[@15degC,1atm]",
           "ARS/L[@0degC,1bar]",
           "ARS/L[@15degC,1atm]",
+          "ARS/Sm3",
           "ARS/bbl[@60degF,1atm]",
           "ARS/ft3[@60degF,1atm]",
           "ARS/m3[@0degC,1bar]",
@@ -1032,8 +1033,8 @@
         "ParentUnitQuantity": "cost/L3",
         "PersistableReference": "{\"ancestry\":\"cost/L3.ARS per standard volume\",\"type\":\"UM\"}",
         "UnitDimension": "cost/L3",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA e8c5145d.",
-        "CommitDate": "2022-11-25T16:31:51+01:00"
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 443dad7a.",
+        "CommitDate": "2022-11-28T13:59:35+01:00"
       }
     },
     {
@@ -1311,7 +1312,7 @@
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "OSDU Data Definitions, Reference Data Work Stream",
         "AttributionRevision": "M16 v0.19",
-        "BaseForConversion": "ARS/s",
+        "BaseForConversion": "ARS/kg",
         "MemberUnits": [
           "ARS/kg",
           "ARS/lbm",
@@ -1321,8 +1322,8 @@
         "ParentUnitQuantity": "cost/M",
         "PersistableReference": "{\"ancestry\":\"cost/M.ARS per mass\",\"type\":\"UM\"}",
         "UnitDimension": "cost/M",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA e8c5145d.",
-        "CommitDate": "2022-11-25T16:31:51+01:00"
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 443dad7a.",
+        "CommitDate": "2022-11-28T13:59:35+01:00"
       }
     },
     {
@@ -1550,6 +1551,7 @@
           "AUD/1E6 m3[@15degC,1atm]",
           "AUD/L[@0degC,1bar]",
           "AUD/L[@15degC,1atm]",
+          "AUD/Sm3",
           "AUD/bbl[@60degF,1atm]",
           "AUD/ft3[@60degF,1atm]",
           "AUD/m3[@0degC,1bar]",
@@ -1558,8 +1560,8 @@
         "ParentUnitQuantity": "cost/L3",
         "PersistableReference": "{\"ancestry\":\"cost/L3.AUD per standard volume\",\"type\":\"UM\"}",
         "UnitDimension": "cost/L3",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA e8c5145d.",
-        "CommitDate": "2022-11-25T16:31:51+01:00"
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 443dad7a.",
+        "CommitDate": "2022-11-28T13:59:35+01:00"
       }
     },
     {
@@ -1837,7 +1839,7 @@
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "OSDU Data Definitions, Reference Data Work Stream",
         "AttributionRevision": "M16 v0.19",
-        "BaseForConversion": "AUD/s",
+        "BaseForConversion": "AUD/kg",
         "MemberUnits": [
           "AUD/kg",
           "AUD/lbm",
@@ -1847,8 +1849,8 @@
         "ParentUnitQuantity": "cost/M",
         "PersistableReference": "{\"ancestry\":\"cost/M.AUD per mass\",\"type\":\"UM\"}",
         "UnitDimension": "cost/M",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA e8c5145d.",
-        "CommitDate": "2022-11-25T16:31:51+01:00"
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 443dad7a.",
+        "CommitDate": "2022-11-28T13:59:35+01:00"
       }
     },
     {
@@ -2076,6 +2078,7 @@
           "BRL/1E6 m3[@15degC,1atm]",
           "BRL/L[@0degC,1bar]",
           "BRL/L[@15degC,1atm]",
+          "BRL/Sm3",
           "BRL/bbl[@60degF,1atm]",
           "BRL/ft3[@60degF,1atm]",
           "BRL/m3[@0degC,1bar]",
@@ -2084,8 +2087,8 @@
         "ParentUnitQuantity": "cost/L3",
         "PersistableReference": "{\"ancestry\":\"cost/L3.BRL per standard volume\",\"type\":\"UM\"}",
         "UnitDimension": "cost/L3",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA e8c5145d.",
-        "CommitDate": "2022-11-25T16:31:51+01:00"
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 443dad7a.",
+        "CommitDate": "2022-11-28T13:59:35+01:00"
       }
     },
     {
@@ -2363,7 +2366,7 @@
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "OSDU Data Definitions, Reference Data Work Stream",
         "AttributionRevision": "M16 v0.19",
-        "BaseForConversion": "BRL/s",
+        "BaseForConversion": "BRL/kg",
         "MemberUnits": [
           "BRL/kg",
           "BRL/lbm",
@@ -2373,8 +2376,8 @@
         "ParentUnitQuantity": "cost/M",
         "PersistableReference": "{\"ancestry\":\"cost/M.BRL per mass\",\"type\":\"UM\"}",
         "UnitDimension": "cost/M",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA e8c5145d.",
-        "CommitDate": "2022-11-25T16:31:51+01:00"
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 443dad7a.",
+        "CommitDate": "2022-11-28T13:59:35+01:00"
       }
     },
     {
@@ -2602,6 +2605,7 @@
           "CAD/1E6 m3[@15degC,1atm]",
           "CAD/L[@0degC,1bar]",
           "CAD/L[@15degC,1atm]",
+          "CAD/Sm3",
           "CAD/bbl[@60degF,1atm]",
           "CAD/ft3[@60degF,1atm]",
           "CAD/m3[@0degC,1bar]",
@@ -2610,8 +2614,8 @@
         "ParentUnitQuantity": "cost/L3",
         "PersistableReference": "{\"ancestry\":\"cost/L3.CAD per standard volume\",\"type\":\"UM\"}",
         "UnitDimension": "cost/L3",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA e8c5145d.",
-        "CommitDate": "2022-11-25T16:31:51+01:00"
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 443dad7a.",
+        "CommitDate": "2022-11-28T13:59:35+01:00"
       }
     },
     {
@@ -2889,7 +2893,7 @@
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "OSDU Data Definitions, Reference Data Work Stream",
         "AttributionRevision": "M16 v0.19",
-        "BaseForConversion": "CAD/s",
+        "BaseForConversion": "CAD/kg",
         "MemberUnits": [
           "CAD/kg",
           "CAD/lbm",
@@ -2899,8 +2903,8 @@
         "ParentUnitQuantity": "cost/M",
         "PersistableReference": "{\"ancestry\":\"cost/M.CAD per mass\",\"type\":\"UM\"}",
         "UnitDimension": "cost/M",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA e8c5145d.",
-        "CommitDate": "2022-11-25T16:31:51+01:00"
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 443dad7a.",
+        "CommitDate": "2022-11-28T13:59:35+01:00"
       }
     },
     {
@@ -3128,6 +3132,7 @@
           "DKK/1E6 m3[@15degC,1atm]",
           "DKK/L[@0degC,1bar]",
           "DKK/L[@15degC,1atm]",
+          "DKK/Sm3",
           "DKK/bbl[@60degF,1atm]",
           "DKK/ft3[@60degF,1atm]",
           "DKK/m3[@0degC,1bar]",
@@ -3136,8 +3141,8 @@
         "ParentUnitQuantity": "cost/L3",
         "PersistableReference": "{\"ancestry\":\"cost/L3.DKK per standard volume\",\"type\":\"UM\"}",
         "UnitDimension": "cost/L3",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA e8c5145d.",
-        "CommitDate": "2022-11-25T16:31:51+01:00"
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 443dad7a.",
+        "CommitDate": "2022-11-28T13:59:35+01:00"
       }
     },
     {
@@ -3415,7 +3420,7 @@
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "OSDU Data Definitions, Reference Data Work Stream",
         "AttributionRevision": "M16 v0.19",
-        "BaseForConversion": "DKK/s",
+        "BaseForConversion": "DKK/kg",
         "MemberUnits": [
           "DKK/kg",
           "DKK/lbm",
@@ -3425,8 +3430,8 @@
         "ParentUnitQuantity": "cost/M",
         "PersistableReference": "{\"ancestry\":\"cost/M.DKK per mass\",\"type\":\"UM\"}",
         "UnitDimension": "cost/M",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA e8c5145d.",
-        "CommitDate": "2022-11-25T16:31:51+01:00"
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 443dad7a.",
+        "CommitDate": "2022-11-28T13:59:35+01:00"
       }
     },
     {
@@ -3654,6 +3659,7 @@
           "EUR/1E6 m3[@15degC,1atm]",
           "EUR/L[@0degC,1bar]",
           "EUR/L[@15degC,1atm]",
+          "EUR/Sm3",
           "EUR/bbl[@60degF,1atm]",
           "EUR/ft3[@60degF,1atm]",
           "EUR/m3[@0degC,1bar]",
@@ -3662,8 +3668,8 @@
         "ParentUnitQuantity": "cost/L3",
         "PersistableReference": "{\"ancestry\":\"cost/L3.EUR per standard volume\",\"type\":\"UM\"}",
         "UnitDimension": "cost/L3",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA e8c5145d.",
-        "CommitDate": "2022-11-25T16:31:51+01:00"
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 443dad7a.",
+        "CommitDate": "2022-11-28T13:59:35+01:00"
       }
     },
     {
@@ -3941,7 +3947,7 @@
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "OSDU Data Definitions, Reference Data Work Stream",
         "AttributionRevision": "M16 v0.19",
-        "BaseForConversion": "EUR/s",
+        "BaseForConversion": "EUR/kg",
         "MemberUnits": [
           "EUR/kg",
           "EUR/lbm",
@@ -3951,8 +3957,8 @@
         "ParentUnitQuantity": "cost/M",
         "PersistableReference": "{\"ancestry\":\"cost/M.EUR per mass\",\"type\":\"UM\"}",
         "UnitDimension": "cost/M",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA e8c5145d.",
-        "CommitDate": "2022-11-25T16:31:51+01:00"
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 443dad7a.",
+        "CommitDate": "2022-11-28T13:59:35+01:00"
       }
     },
     {
@@ -4180,6 +4186,7 @@
           "GBP/1E6 m3[@15degC,1atm]",
           "GBP/L[@0degC,1bar]",
           "GBP/L[@15degC,1atm]",
+          "GBP/Sm3",
           "GBP/bbl[@60degF,1atm]",
           "GBP/ft3[@60degF,1atm]",
           "GBP/m3[@0degC,1bar]",
@@ -4188,8 +4195,8 @@
         "ParentUnitQuantity": "cost/L3",
         "PersistableReference": "{\"ancestry\":\"cost/L3.GBP per standard volume\",\"type\":\"UM\"}",
         "UnitDimension": "cost/L3",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA e8c5145d.",
-        "CommitDate": "2022-11-25T16:31:51+01:00"
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 443dad7a.",
+        "CommitDate": "2022-11-28T13:59:35+01:00"
       }
     },
     {
@@ -4467,7 +4474,7 @@
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "OSDU Data Definitions, Reference Data Work Stream",
         "AttributionRevision": "M16 v0.19",
-        "BaseForConversion": "GBP/s",
+        "BaseForConversion": "GBP/kg",
         "MemberUnits": [
           "GBP/kg",
           "GBP/lbm",
@@ -4477,8 +4484,8 @@
         "ParentUnitQuantity": "cost/M",
         "PersistableReference": "{\"ancestry\":\"cost/M.GBP per mass\",\"type\":\"UM\"}",
         "UnitDimension": "cost/M",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA e8c5145d.",
-        "CommitDate": "2022-11-25T16:31:51+01:00"
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 443dad7a.",
+        "CommitDate": "2022-11-28T13:59:35+01:00"
       }
     },
     {
@@ -4706,6 +4713,7 @@
           "NOK/1E6 m3[@15degC,1atm]",
           "NOK/L[@0degC,1bar]",
           "NOK/L[@15degC,1atm]",
+          "NOK/Sm3",
           "NOK/bbl[@60degF,1atm]",
           "NOK/ft3[@60degF,1atm]",
           "NOK/m3[@0degC,1bar]",
@@ -4714,8 +4722,8 @@
         "ParentUnitQuantity": "cost/L3",
         "PersistableReference": "{\"ancestry\":\"cost/L3.NOK per standard volume\",\"type\":\"UM\"}",
         "UnitDimension": "cost/L3",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA e8c5145d.",
-        "CommitDate": "2022-11-25T16:31:51+01:00"
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 443dad7a.",
+        "CommitDate": "2022-11-28T13:59:35+01:00"
       }
     },
     {
@@ -4993,7 +5001,7 @@
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "OSDU Data Definitions, Reference Data Work Stream",
         "AttributionRevision": "M16 v0.19",
-        "BaseForConversion": "NOK/s",
+        "BaseForConversion": "NOK/kg",
         "MemberUnits": [
           "NOK/kg",
           "NOK/lbm",
@@ -5003,8 +5011,8 @@
         "ParentUnitQuantity": "cost/M",
         "PersistableReference": "{\"ancestry\":\"cost/M.NOK per mass\",\"type\":\"UM\"}",
         "UnitDimension": "cost/M",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA e8c5145d.",
-        "CommitDate": "2022-11-25T16:31:51+01:00"
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 443dad7a.",
+        "CommitDate": "2022-11-28T13:59:35+01:00"
       }
     },
     {
@@ -5232,6 +5240,7 @@
           "RUB/1E6 m3[@15degC,1atm]",
           "RUB/L[@0degC,1bar]",
           "RUB/L[@15degC,1atm]",
+          "RUB/Sm3",
           "RUB/bbl[@60degF,1atm]",
           "RUB/ft3[@60degF,1atm]",
           "RUB/m3[@0degC,1bar]",
@@ -5240,8 +5249,8 @@
         "ParentUnitQuantity": "cost/L3",
         "PersistableReference": "{\"ancestry\":\"cost/L3.RUB per standard volume\",\"type\":\"UM\"}",
         "UnitDimension": "cost/L3",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA e8c5145d.",
-        "CommitDate": "2022-11-25T16:31:51+01:00"
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 443dad7a.",
+        "CommitDate": "2022-11-28T13:59:35+01:00"
       }
     },
     {
@@ -5519,7 +5528,7 @@
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "OSDU Data Definitions, Reference Data Work Stream",
         "AttributionRevision": "M16 v0.19",
-        "BaseForConversion": "RUB/s",
+        "BaseForConversion": "RUB/kg",
         "MemberUnits": [
           "RUB/kg",
           "RUB/lbm",
@@ -5529,8 +5538,8 @@
         "ParentUnitQuantity": "cost/M",
         "PersistableReference": "{\"ancestry\":\"cost/M.RUB per mass\",\"type\":\"UM\"}",
         "UnitDimension": "cost/M",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA e8c5145d.",
-        "CommitDate": "2022-11-25T16:31:51+01:00"
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 443dad7a.",
+        "CommitDate": "2022-11-28T13:59:35+01:00"
       }
     },
     {
@@ -5758,6 +5767,7 @@
           "USD/1E6 m3[@15degC,1atm]",
           "USD/L[@0degC,1bar]",
           "USD/L[@15degC,1atm]",
+          "USD/Sm3",
           "USD/bbl[@60degF,1atm]",
           "USD/ft3[@60degF,1atm]",
           "USD/m3[@0degC,1bar]",
@@ -5766,8 +5776,8 @@
         "ParentUnitQuantity": "cost/L3",
         "PersistableReference": "{\"ancestry\":\"cost/L3.USD per standard volume\",\"type\":\"UM\"}",
         "UnitDimension": "cost/L3",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA e8c5145d.",
-        "CommitDate": "2022-11-25T16:31:51+01:00"
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 443dad7a.",
+        "CommitDate": "2022-11-28T13:59:35+01:00"
       }
     },
     {
@@ -6045,7 +6055,7 @@
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "OSDU Data Definitions, Reference Data Work Stream",
         "AttributionRevision": "M16 v0.19",
-        "BaseForConversion": "USD/s",
+        "BaseForConversion": "USD/kg",
         "MemberUnits": [
           "USD/kg",
           "USD/lbm",
@@ -6055,8 +6065,8 @@
         "ParentUnitQuantity": "cost/M",
         "PersistableReference": "{\"ancestry\":\"cost/M.USD per mass\",\"type\":\"UM\"}",
         "UnitDimension": "cost/M",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA e8c5145d.",
-        "CommitDate": "2022-11-25T16:31:51+01:00"
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 443dad7a.",
+        "CommitDate": "2022-11-28T13:59:35+01:00"
       }
     }
   ]
