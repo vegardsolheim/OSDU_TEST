@@ -24,7 +24,7 @@
         "Name": "large cost in CURRENCY",
         "NameAlias": [
           {
-            "AliasName": "Cost",
+            "AliasName": "Large Cost",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:OSDU:"
           }
@@ -39,134 +39,8 @@
         "ParentUnitQuantity": "cost",
         "PersistableReference": "{\"ancestry\":\"cost\",\"type\":\"UM\"}",
         "UnitDimension": "cost",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 734c2581.",
-        "CommitDate": "2022-11-25T14:22:04+01:00"
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--UnitQuantity:CURRENCY",
-      "kind": "osdu:wks:reference-data--UnitQuantity:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "cost in CURRENCY",
-        "NameAlias": [
-          {
-            "AliasName": "Cost",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:",
-            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:OSDU:"
-          }
-        ],
-        "ID": "CURRENCY",
-        "Description": "Cost",
-        "Code": "CURRENCY",
-        "AttributionAuthority": "OSDU",
-        "AttributionPublication": "OSDU Data Definitions, Reference Data Work Stream",
-        "AttributionRevision": "M16 v0.19",
-        "BaseForConversion": "0",
-        "ParentUnitQuantity": "cost",
-        "PersistableReference": "{\"ancestry\":\"cost.CURRENCY\",\"type\":\"UM\"}",
-        "UnitDimension": "cost",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 734c2581.",
-        "CommitDate": "2022-11-25T14:22:04+01:00"
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--UnitQuantity:alternate%20CURRENCY",
-      "kind": "osdu:wks:reference-data--UnitQuantity:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "alternate cost in CURRENCY",
-        "NameAlias": [
-          {
-            "AliasName": "Alternate Cost",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:",
-            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:OSDU:"
-          }
-        ],
-        "ID": "alternate CURRENCY",
-        "Description": "Alternate Cost",
-        "Code": "alternate CURRENCY",
-        "AttributionAuthority": "OSDU",
-        "AttributionPublication": "OSDU Data Definitions, Reference Data Work Stream",
-        "AttributionRevision": "M16 v0.19",
-        "BaseForConversion": "0",
-        "ParentUnitQuantity": "cost",
-        "PersistableReference": "{\"ancestry\":\"cost.alternate CURRENCY\",\"type\":\"UM\"}",
-        "UnitDimension": "cost",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 734c2581.",
-        "CommitDate": "2022-11-25T14:22:04+01:00"
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--UnitQuantity:large%20CURRENCY",
-      "kind": "osdu:wks:reference-data--UnitQuantity:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "large cost in CURRENCY",
-        "NameAlias": [
-          {
-            "AliasName": "Large Cost",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:",
-            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:OSDU:"
-          }
-        ],
-        "ID": "large CURRENCY",
-        "Description": "Large Cost",
-        "Code": "large CURRENCY",
-        "AttributionAuthority": "OSDU",
-        "AttributionPublication": "OSDU Data Definitions, Reference Data Work Stream",
-        "AttributionRevision": "M16 v0.19",
-        "BaseForConversion": "0",
-        "ParentUnitQuantity": "cost",
-        "PersistableReference": "{\"ancestry\":\"cost.large CURRENCY\",\"type\":\"UM\"}",
-        "UnitDimension": "cost",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 734c2581.",
-        "CommitDate": "2022-11-25T14:22:04+01:00"
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA a684ab67.",
+        "CommitDate": "2022-11-28T14:39:46+01:00"
       }
     },
     {
@@ -207,138 +81,12 @@
         "ParentUnitQuantity": "cost/L3",
         "PersistableReference": "{\"ancestry\":\"cost/L3\",\"type\":\"UM\"}",
         "UnitDimension": "cost/L3",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 734c2581.",
-        "CommitDate": "2022-11-25T14:22:04+01:00"
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--UnitQuantity:CURRENCY%20per%20volume",
-      "kind": "osdu:wks:reference-data--UnitQuantity:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "cost in CURRENCY per volume",
-        "NameAlias": [
-          {
-            "AliasName": "Volumetric Cost",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:",
-            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:OSDU:"
-          }
-        ],
-        "ID": "CURRENCY per volume",
-        "Description": "Volumetric Cost",
-        "Code": "CURRENCY per volume",
-        "AttributionAuthority": "OSDU",
-        "AttributionPublication": "OSDU Data Definitions, Reference Data Work Stream",
-        "AttributionRevision": "M16 v0.19",
-        "BaseForConversion": "0",
-        "ParentUnitQuantity": "cost/L3",
-        "PersistableReference": "{\"ancestry\":\"cost/L3.CURRENCY per volume\",\"type\":\"UM\"}",
-        "UnitDimension": "cost/L3",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 734c2581.",
-        "CommitDate": "2022-11-25T14:22:04+01:00"
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--UnitQuantity:CURRENCY%20per%20standard%20volume",
-      "kind": "osdu:wks:reference-data--UnitQuantity:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "cost in CURRENCY per standard volume",
-        "NameAlias": [
-          {
-            "AliasName": "Cost per Standard Volume",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:",
-            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:OSDU:"
-          }
-        ],
-        "ID": "CURRENCY per standard volume",
-        "Description": "Cost per Standard Volume",
-        "Code": "CURRENCY per standard volume",
-        "AttributionAuthority": "OSDU",
-        "AttributionPublication": "OSDU Data Definitions, Reference Data Work Stream",
-        "AttributionRevision": "M16 v0.19",
-        "BaseForConversion": "0",
-        "ParentUnitQuantity": "cost/L3",
-        "PersistableReference": "{\"ancestry\":\"cost/L3.CURRENCY per standard volume\",\"type\":\"UM\"}",
-        "UnitDimension": "cost/L3",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 734c2581.",
-        "CommitDate": "2022-11-25T14:22:04+01:00"
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA a684ab67.",
+        "CommitDate": "2022-11-28T14:39:46+01:00"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data--UnitQuantity:cost%2FL3T",
-      "kind": "osdu:wks:reference-data--UnitQuantity:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "(cost in CURRENCY per volume) per time",
-        "NameAlias": [
-          {
-            "AliasName": "Cost per Time",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:",
-            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:OSDU:"
-          }
-        ],
-        "ID": "cost/L3T",
-        "Description": "Volumetric Cost per Time",
-        "Code": "cost/L3T",
-        "AttributionAuthority": "OSDU",
-        "AttributionPublication": "OSDU Data Definitions, Reference Data Work Stream",
-        "AttributionRevision": "M16 v0.19",
-        "BaseForConversion": "0",
-        "ParentUnitQuantity": "cost/L3T",
-        "PersistableReference": "{\"ancestry\":\"cost/L3T\",\"type\":\"UM\"}",
-        "UnitDimension": "cost/L3T",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 734c2581.",
-        "CommitDate": "2022-11-25T14:22:04+01:00"
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--UnitQuantity:%28CURRENCY%20per%20volume%29%20per%20time",
       "kind": "osdu:wks:reference-data--UnitQuantity:1.0.0",
       "acl": {
         "owners": [
@@ -365,64 +113,22 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:OSDU:"
           }
         ],
-        "ID": "(CURRENCY per volume) per time",
+        "ID": "cost/L3T",
         "Description": "Volumetric Cost per Time",
-        "Code": "(CURRENCY per volume) per time",
+        "Code": "cost/L3T",
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "OSDU Data Definitions, Reference Data Work Stream",
         "AttributionRevision": "M16 v0.19",
         "BaseForConversion": "0",
         "ParentUnitQuantity": "cost/L3T",
-        "PersistableReference": "{\"ancestry\":\"cost/L3T.(CURRENCY per volume) per time\",\"type\":\"UM\"}",
+        "PersistableReference": "{\"ancestry\":\"cost/L3T\",\"type\":\"UM\"}",
         "UnitDimension": "cost/L3T",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 734c2581.",
-        "CommitDate": "2022-11-25T14:22:04+01:00"
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA a684ab67.",
+        "CommitDate": "2022-11-28T14:39:46+01:00"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data--UnitQuantity:costT2%2FL2M",
-      "kind": "osdu:wks:reference-data--UnitQuantity:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "cost in CURRENCY per energy",
-        "NameAlias": [
-          {
-            "AliasName": "Power Cost",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:",
-            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:OSDU:"
-          }
-        ],
-        "ID": "costT2/L2M",
-        "Description": "Energy Cost",
-        "Code": "costT2/L2M",
-        "AttributionAuthority": "OSDU",
-        "AttributionPublication": "OSDU Data Definitions, Reference Data Work Stream",
-        "AttributionRevision": "M16 v0.19",
-        "BaseForConversion": "0",
-        "ParentUnitQuantity": "costT2/L2M",
-        "PersistableReference": "{\"ancestry\":\"costT2/L2M\",\"type\":\"UM\"}",
-        "UnitDimension": "costT2/L2M",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 734c2581.",
-        "CommitDate": "2022-11-25T14:22:04+01:00"
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--UnitQuantity:CURRENCY%20per%20energy",
       "kind": "osdu:wks:reference-data--UnitQuantity:1.0.0",
       "acl": {
         "owners": [
@@ -449,64 +155,22 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:OSDU:"
           }
         ],
-        "ID": "CURRENCY per energy",
+        "ID": "costT2/L2M",
         "Description": "Energy Cost",
-        "Code": "CURRENCY per energy",
+        "Code": "costT2/L2M",
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "OSDU Data Definitions, Reference Data Work Stream",
         "AttributionRevision": "M16 v0.19",
         "BaseForConversion": "0",
         "ParentUnitQuantity": "costT2/L2M",
-        "PersistableReference": "{\"ancestry\":\"costT2/L2M.CURRENCY per energy\",\"type\":\"UM\"}",
+        "PersistableReference": "{\"ancestry\":\"costT2/L2M\",\"type\":\"UM\"}",
         "UnitDimension": "costT2/L2M",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 734c2581.",
-        "CommitDate": "2022-11-25T14:22:04+01:00"
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA a684ab67.",
+        "CommitDate": "2022-11-28T14:39:46+01:00"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data--UnitQuantity:cost%2FT",
-      "kind": "osdu:wks:reference-data--UnitQuantity:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "cost in CURRENCY per time",
-        "NameAlias": [
-          {
-            "AliasName": "Cost in ARS",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:",
-            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:OSDU:"
-          }
-        ],
-        "ID": "cost/T",
-        "Description": "Cost per Time",
-        "Code": "cost/T",
-        "AttributionAuthority": "OSDU",
-        "AttributionPublication": "OSDU Data Definitions, Reference Data Work Stream",
-        "AttributionRevision": "M16 v0.19",
-        "BaseForConversion": "0",
-        "ParentUnitQuantity": "cost/T",
-        "PersistableReference": "{\"ancestry\":\"cost/T\",\"type\":\"UM\"}",
-        "UnitDimension": "cost/T",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 734c2581.",
-        "CommitDate": "2022-11-25T14:22:04+01:00"
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--UnitQuantity:CURRENCY%20per%20time",
       "kind": "osdu:wks:reference-data--UnitQuantity:1.0.0",
       "acl": {
         "owners": [
@@ -533,64 +197,22 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:OSDU:"
           }
         ],
-        "ID": "CURRENCY per time",
+        "ID": "cost/T",
         "Description": "Cost per Time",
-        "Code": "CURRENCY per time",
+        "Code": "cost/T",
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "OSDU Data Definitions, Reference Data Work Stream",
         "AttributionRevision": "M16 v0.19",
         "BaseForConversion": "0",
         "ParentUnitQuantity": "cost/T",
-        "PersistableReference": "{\"ancestry\":\"cost/T.CURRENCY per time\",\"type\":\"UM\"}",
+        "PersistableReference": "{\"ancestry\":\"cost/T\",\"type\":\"UM\"}",
         "UnitDimension": "cost/T",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 734c2581.",
-        "CommitDate": "2022-11-25T14:22:04+01:00"
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA a684ab67.",
+        "CommitDate": "2022-11-28T14:39:46+01:00"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data--UnitQuantity:cost%2FL",
-      "kind": "osdu:wks:reference-data--UnitQuantity:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "cost in CURRENCY per length",
-        "NameAlias": [
-          {
-            "AliasName": "Large Cost in ARS",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:",
-            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:OSDU:"
-          }
-        ],
-        "ID": "cost/L",
-        "Description": "Cost per Length",
-        "Code": "cost/L",
-        "AttributionAuthority": "OSDU",
-        "AttributionPublication": "OSDU Data Definitions, Reference Data Work Stream",
-        "AttributionRevision": "M16 v0.19",
-        "BaseForConversion": "0",
-        "ParentUnitQuantity": "cost/L",
-        "PersistableReference": "{\"ancestry\":\"cost/L\",\"type\":\"UM\"}",
-        "UnitDimension": "cost/L",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 734c2581.",
-        "CommitDate": "2022-11-25T14:22:04+01:00"
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--UnitQuantity:CURRENCY%20per%20length",
       "kind": "osdu:wks:reference-data--UnitQuantity:1.0.0",
       "acl": {
         "owners": [
@@ -617,64 +239,22 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:OSDU:"
           }
         ],
-        "ID": "CURRENCY per length",
+        "ID": "cost/L",
         "Description": "Cost per Length",
-        "Code": "CURRENCY per length",
+        "Code": "cost/L",
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "OSDU Data Definitions, Reference Data Work Stream",
         "AttributionRevision": "M16 v0.19",
         "BaseForConversion": "0",
         "ParentUnitQuantity": "cost/L",
-        "PersistableReference": "{\"ancestry\":\"cost/L.CURRENCY per length\",\"type\":\"UM\"}",
+        "PersistableReference": "{\"ancestry\":\"cost/L\",\"type\":\"UM\"}",
         "UnitDimension": "cost/L",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 734c2581.",
-        "CommitDate": "2022-11-25T14:22:04+01:00"
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA a684ab67.",
+        "CommitDate": "2022-11-28T14:39:46+01:00"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data--UnitQuantity:costT3%2FL2M",
-      "kind": "osdu:wks:reference-data--UnitQuantity:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "cost in CURRENCY per power",
-        "NameAlias": [
-          {
-            "AliasName": "Cost in ARS per Standard Volume",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:",
-            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:OSDU:"
-          }
-        ],
-        "ID": "costT3/L2M",
-        "Description": "Power Cost",
-        "Code": "costT3/L2M",
-        "AttributionAuthority": "OSDU",
-        "AttributionPublication": "OSDU Data Definitions, Reference Data Work Stream",
-        "AttributionRevision": "M16 v0.19",
-        "BaseForConversion": "0",
-        "ParentUnitQuantity": "costT3/L2M",
-        "PersistableReference": "{\"ancestry\":\"costT3/L2M\",\"type\":\"UM\"}",
-        "UnitDimension": "costT3/L2M",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 734c2581.",
-        "CommitDate": "2022-11-25T14:22:04+01:00"
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--UnitQuantity:CURRENCY%20per%20power",
       "kind": "osdu:wks:reference-data--UnitQuantity:1.0.0",
       "acl": {
         "owners": [
@@ -701,64 +281,22 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:OSDU:"
           }
         ],
-        "ID": "CURRENCY per power",
+        "ID": "costT3/L2M",
         "Description": "Power Cost",
-        "Code": "CURRENCY per power",
+        "Code": "costT3/L2M",
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "OSDU Data Definitions, Reference Data Work Stream",
         "AttributionRevision": "M16 v0.19",
         "BaseForConversion": "0",
         "ParentUnitQuantity": "costT3/L2M",
-        "PersistableReference": "{\"ancestry\":\"costT3/L2M.CURRENCY per power\",\"type\":\"UM\"}",
+        "PersistableReference": "{\"ancestry\":\"costT3/L2M\",\"type\":\"UM\"}",
         "UnitDimension": "costT3/L2M",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 734c2581.",
-        "CommitDate": "2022-11-25T14:22:04+01:00"
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA a684ab67.",
+        "CommitDate": "2022-11-28T14:39:46+01:00"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data--UnitQuantity:cost%2FM",
-      "kind": "osdu:wks:reference-data--UnitQuantity:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "cost in CURRENCY per mass",
-        "NameAlias": [
-          {
-            "AliasName": "Energy Cost in ARS",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:",
-            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:OSDU:"
-          }
-        ],
-        "ID": "cost/M",
-        "Description": "Cost per Mass",
-        "Code": "cost/M",
-        "AttributionAuthority": "OSDU",
-        "AttributionPublication": "OSDU Data Definitions, Reference Data Work Stream",
-        "AttributionRevision": "M16 v0.19",
-        "BaseForConversion": "0",
-        "ParentUnitQuantity": "cost/M",
-        "PersistableReference": "{\"ancestry\":\"cost/M\",\"type\":\"UM\"}",
-        "UnitDimension": "cost/M",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 734c2581.",
-        "CommitDate": "2022-11-25T14:22:04+01:00"
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--UnitQuantity:CURRENCY%20per%20mass",
       "kind": "osdu:wks:reference-data--UnitQuantity:1.0.0",
       "acl": {
         "owners": [
@@ -785,18 +323,18 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:OSDU:"
           }
         ],
-        "ID": "CURRENCY per mass",
+        "ID": "cost/M",
         "Description": "Cost per Mass",
-        "Code": "CURRENCY per mass",
+        "Code": "cost/M",
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "OSDU Data Definitions, Reference Data Work Stream",
         "AttributionRevision": "M16 v0.19",
         "BaseForConversion": "0",
         "ParentUnitQuantity": "cost/M",
-        "PersistableReference": "{\"ancestry\":\"cost/M.CURRENCY per mass\",\"type\":\"UM\"}",
+        "PersistableReference": "{\"ancestry\":\"cost/M\",\"type\":\"UM\"}",
         "UnitDimension": "cost/M",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 734c2581.",
-        "CommitDate": "2022-11-25T14:22:04+01:00"
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA a684ab67.",
+        "CommitDate": "2022-11-28T14:39:46+01:00"
       }
     },
     {
@@ -5627,8 +5165,8 @@
         "ParentUnitQuantity": "cost",
         "PersistableReference": "{\"ancestry\":\"cost.alternate USD\",\"type\":\"UM\"}",
         "UnitDimension": "cost",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 734c2581.",
-        "CommitDate": "2022-11-25T14:22:04+01:00"
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA a684ab67.",
+        "CommitDate": "2022-11-28T14:39:46+01:00"
       }
     },
     {
@@ -5669,8 +5207,8 @@
         "ParentUnitQuantity": "cost",
         "PersistableReference": "{\"ancestry\":\"cost.large USD\",\"type\":\"UM\"}",
         "UnitDimension": "cost",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 734c2581.",
-        "CommitDate": "2022-11-25T14:22:04+01:00"
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA a684ab67.",
+        "CommitDate": "2022-11-28T14:39:46+01:00"
       }
     },
     {
@@ -5717,8 +5255,8 @@
         "ParentUnitQuantity": "cost/L3",
         "PersistableReference": "{\"ancestry\":\"cost/L3.USD per volume\",\"type\":\"UM\"}",
         "UnitDimension": "cost/L3",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA e8c5145d.",
-        "CommitDate": "2022-11-25T16:31:51+01:00"
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA a684ab67.",
+        "CommitDate": "2022-11-28T14:39:46+01:00"
       }
     },
     {
@@ -5776,8 +5314,8 @@
         "ParentUnitQuantity": "cost/L3",
         "PersistableReference": "{\"ancestry\":\"cost/L3.USD per standard volume\",\"type\":\"UM\"}",
         "UnitDimension": "cost/L3",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 443dad7a.",
-        "CommitDate": "2022-11-28T13:59:35+01:00"
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA a684ab67.",
+        "CommitDate": "2022-11-28T14:39:46+01:00"
       }
     },
     {
@@ -5825,8 +5363,8 @@
         "ParentUnitQuantity": "cost/L3T",
         "PersistableReference": "{\"ancestry\":\"cost/L3T.(USD per volume) per time\",\"type\":\"UM\"}",
         "UnitDimension": "cost/L3T",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA e8c5145d.",
-        "CommitDate": "2022-11-25T16:31:51+01:00"
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA a684ab67.",
+        "CommitDate": "2022-11-28T14:39:46+01:00"
       }
     },
     {
@@ -5875,8 +5413,8 @@
         "ParentUnitQuantity": "costT2/L2M",
         "PersistableReference": "{\"ancestry\":\"costT2/L2M.USD per energy\",\"type\":\"UM\"}",
         "UnitDimension": "costT2/L2M",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA e8c5145d.",
-        "CommitDate": "2022-11-25T16:31:51+01:00"
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA a684ab67.",
+        "CommitDate": "2022-11-28T14:39:46+01:00"
       }
     },
     {
@@ -5922,8 +5460,8 @@
         "ParentUnitQuantity": "cost/T",
         "PersistableReference": "{\"ancestry\":\"cost/T.USD per time\",\"type\":\"UM\"}",
         "UnitDimension": "cost/T",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA e8c5145d.",
-        "CommitDate": "2022-11-25T16:31:51+01:00"
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA a684ab67.",
+        "CommitDate": "2022-11-28T14:39:46+01:00"
       }
     },
     {
@@ -5969,8 +5507,8 @@
         "ParentUnitQuantity": "cost/L",
         "PersistableReference": "{\"ancestry\":\"cost/L.USD per length\",\"type\":\"UM\"}",
         "UnitDimension": "cost/L",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA e8c5145d.",
-        "CommitDate": "2022-11-25T16:31:51+01:00"
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA a684ab67.",
+        "CommitDate": "2022-11-28T14:39:46+01:00"
       }
     },
     {
@@ -6017,8 +5555,8 @@
         "ParentUnitQuantity": "costT3/L2M",
         "PersistableReference": "{\"ancestry\":\"costT3/L2M.USD per power\",\"type\":\"UM\"}",
         "UnitDimension": "costT3/L2M",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA e8c5145d.",
-        "CommitDate": "2022-11-25T16:31:51+01:00"
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA a684ab67.",
+        "CommitDate": "2022-11-28T14:39:46+01:00"
       }
     },
     {
@@ -6065,8 +5603,8 @@
         "ParentUnitQuantity": "cost/M",
         "PersistableReference": "{\"ancestry\":\"cost/M.USD per mass\",\"type\":\"UM\"}",
         "UnitDimension": "cost/M",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 443dad7a.",
-        "CommitDate": "2022-11-28T13:59:35+01:00"
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA a684ab67.",
+        "CommitDate": "2022-11-28T14:39:46+01:00"
       }
     }
   ]
