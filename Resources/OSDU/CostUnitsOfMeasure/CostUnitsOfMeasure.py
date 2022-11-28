@@ -102,19 +102,21 @@ class UnitQuantityGenerator(object):
         self.__must_write = False
         currency_list = Currencies()
         currencies = [self.__CUR, *currency_list.currency_codes]  # first code: create the base UnitQuantity items
-        base_quantities = ['cost', 'alternate cost', 'large cost', 'cost per volume', 'cost per standard volume',
-                           '(cost per volume) per time', 'cost per energy', 'cost per time', 'cost per length',
-                           'cost per power', 'cost per mass']
-        dimensions = ['cost', 'cost', 'cost', self.CL3, self.CL3, 'cost/L3T', 'costT2/L2M', 'cost/T', 'cost/L',
-                      'costT3/L2M', 'cost/M']
-        parent_quantities = ['cost', 'cost', 'cost', self.CL3, 'cost/L3', 'cost/L3T', 'costT2/L2M',
-                             'cost/T', 'cost/L', 'costT3/L2M', 'cost/M']
-        base_units = [self.CUR, self.CUR, self.CUR, f'{self.CUR}/m3', f'{self.CUR}/Sm3', f'{self.CUR}/(m3.s)',
-                      f'{self.CUR}/J', f'{self.CUR}/s', f'{self.CUR}/m', f'{self.CUR}/W', f'{self.CUR}/s',
-                      f'{self.CUR}/kg']
-        aliases = ['Cost', 'Alternate Cost', 'Large Cost', 'Volumetric Cost', 'Cost per Standard Volume',
-                   'Volumetric Cost per Time', 'Energy Cost', 'Cost per Time', 'Cost per Length', 'Power Cost',
-                   'Cost per Mass']
+        base_quantities = ['cost', 'alternate cost', 'large cost', 'cost per volume',
+                           'cost per standard volume', '(cost per volume) per time', 'cost per energy', 'cost per time',
+                           'cost per length', 'cost per power', 'cost per mass']
+        dimensions = ['cost', 'cost', 'cost', self.CL3,
+                      self.CL3, 'cost/L3T', 'costT2/L2M', 'cost/T',
+                      'cost/L', 'costT3/L2M', 'cost/M']
+        parent_quantities = ['cost', 'cost', 'cost', self.CL3,
+                             'cost/L3', 'cost/L3T', 'costT2/L2M', 'cost/T',
+                             'cost/L', 'costT3/L2M', 'cost/M']
+        base_units = [self.CUR, self.CUR, self.CUR, f'{self.CUR}/m3',
+                      f'{self.CUR}/Sm3', f'{self.CUR}/(m3.s)', f'{self.CUR}/J', f'{self.CUR}/s',
+                      f'{self.CUR}/m', f'{self.CUR}/W', f'{self.CUR}/kg']
+        aliases = ['Cost', 'Alternate Cost', 'Large Cost', 'Volumetric Cost',
+                   'Cost per Standard Volume', 'Volumetric Cost per Time', 'Energy Cost', 'Cost per Time',
+                   'Cost per Length', 'Power Cost', 'Cost per Mass']
 
         uqs = []
         currencies_class = Currencies()
@@ -144,7 +146,7 @@ class UnitQuantityGenerator(object):
 
     def __save_if_needed(self, headers: list[str], uqs: list[UnitQuantity]):
         warnings.filterwarnings('ignore', category=UserWarning, module='openpyxl')
-        file_path =  self.TEMPLATE
+        file_path = self.TEMPLATE
         wb = openpyxl.load_workbook(filename=file_path, data_only=True)
         ws = wb['UnitQuantity']
         lut = {}
@@ -359,13 +361,13 @@ class CostUnitSpreadsheet(object):
     @staticmethod
     def __unit_of_measure_persistable_reference(unit: dict, unit_quantity_pr: str) -> str:
         uq_essence = json.loads(unit_quantity_pr)
-        essence =  {'abcd': {'a': unit.get('CoefficientA', 0.0),
-                         'b': unit.get('CoefficientB'),
-                         'c': unit.get('CoefficientC'),
-                         'd': unit.get('CoefficientD', 0.0)},
-                'symbol': unit.get('Code'),
-                'baseMeasurement': uq_essence,
-                'type': 'UAD'}
+        essence = {'abcd': {'a': unit.get('CoefficientA', 0.0),
+                            'b': unit.get('CoefficientB'),
+                            'c': unit.get('CoefficientC'),
+                            'd': unit.get('CoefficientD', 0.0)},
+                   'symbol': unit.get('Code'),
+                   'baseMeasurement': uq_essence,
+                   'type': 'UAD'}
         return json.dumps(essence, separators=(',', ':'))
 
     def __populate_cost_units(self, ws: Worksheet) -> dict:
