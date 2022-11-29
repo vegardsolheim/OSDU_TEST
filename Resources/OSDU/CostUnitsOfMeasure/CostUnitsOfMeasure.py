@@ -7,13 +7,23 @@ from openpyxl.workbook.workbook import Workbook
 from openpyxl.worksheet.worksheet import Worksheet
 from openpyxl.styles import NamedStyle, Font, Border, Side
 import warnings
-from typing import Tuple
+from typing import Tuple, Union
 
 
 class Utility(object):
     def __init__(self):
         # entirely static helper class
         pass
+
+    @staticmethod
+    def save_json(json_doc: Union[dict, list], path: str, sort_keys=False):
+        with open(path, "w") as text_file:
+            json.dump(json_doc, text_file, sort_keys=sort_keys, indent=2)
+
+    @staticmethod
+    def load_json(path: str) -> Union[dict, list]:
+        with open(path, "r", encoding='utf8') as text_file:
+            return json.load(text_file)
 
     @staticmethod
     def load_manifest(file_name: str) -> dict:
@@ -92,53 +102,61 @@ class Currencies(object):
         return self.__currencies.get(code, {}).get('CurrencySymbolText', 'Symbol Error')
 
 
+class SubUnitQuantity(object):
+    SPEC = {"alternate cost": {
+        "Code": "alternate cost",
+        "Name": "alternate cost in {cur}",
+        "AliasName_1": "Alternate Cost",
+        "AliasNameTypeID_1": "DisplayName",
+        "DefinitionOrganisationID_1": "OSDU",
+        "UnitDimension": "cost",
+        "Ancestry": "cost.alternate cost",
+        "ParentUnitQuantity": "cost",
+        "BaseForConversion": "{cur}"
+    },
+        "large cost": {
+            "Code": "large cost",
+            "Name": "large cost in {cur}",
+            "AliasName_1": "Large Cost",
+            "AliasNameTypeID_1": "DisplayName",
+            "DefinitionOrganisationID_1": "OSDU",
+            "UnitDimension": "cost",
+            "Ancestry": "cost.large cost",
+            "ParentUnitQuantity": "cost",
+            "BaseForConversion": "{cur}"
+        }
+    }
+
 class UnitQuantityGenerator(object):
     CUR = '{cur}'
     CL3 = 'cost/L3'
+    SPEC_FILE = 'CostUnitQuantitySpec.json'
     TEMPLATE = 'CostUnitsOfMeasure.xlsx'
     __CUR = 'CURRENCY'
 
     def __init__(self):
         self.__must_write = False
-        currency_list = Currencies()
-        currencies = [self.__CUR, *currency_list.currency_codes]  # first code: create the base UnitQuantity items
-        base_quantities = ['cost', 'alternate cost', 'large cost', 'cost per volume',
-                           'cost per standard volume', '(cost per volume) per time', 'cost per energy', 'cost per time',
-                           'cost per length', 'cost per power', 'cost per mass']
-        dimensions = ['cost', 'cost', 'cost', self.CL3,
-                      self.CL3, 'cost/L3T', 'costT2/L2M', 'cost/T',
-                      'cost/L', 'costT3/L2M', 'cost/M']
-        parent_quantities = ['cost', 'cost', 'cost', self.CL3,
-                             'cost/L3', 'cost/L3T', 'costT2/L2M', 'cost/T',
-                             'cost/L', 'costT3/L2M', 'cost/M']
-        base_units = [self.CUR, self.CUR, self.CUR, f'{self.CUR}/m3',
-                      f'{self.CUR}/Sm3', f'{self.CUR}/(m3.s)', f'{self.CUR}/J', f'{self.CUR}/s',
-                      f'{self.CUR}/m', f'{self.CUR}/W', f'{self.CUR}/kg']
-        aliases = ['Cost', 'Alternate Cost', 'Large Cost', 'Volumetric Cost',
-                   'Cost per Standard Volume', 'Volumetric Cost per Time', 'Energy Cost', 'Cost per Time',
-                   'Cost per Length', 'Power Cost', 'Cost per Mass']
+        spec = Utility.load_json(self.SPEC_FILE)
+        currencies = [self.__CUR, *spec['CurrencyCodes']]  # first code: create the base UnitQuantity items
 
         uqs = []
-        dims_done = []
         currencies_class = Currencies()
         for currency in currencies:
             currency_name = currencies_class.name_for_code(currency)
-            for i, base_q in enumerate(base_quantities):
-                name = base_q.replace('cost', f'cost in {currency}')
+            for base_q, uq_proto in spec['CostQuantities'].items():
+                name = uq_proto['Name'].replace(self.CUR, currency)
                 bq = base_q.replace('cost', currency)
-                d = dimensions[i]
-                pq = parent_quantities[i]
-                bu = '0' if currency == self.__CUR else base_units[i].replace(self.CUR, currency)
-                ancestry = f'{pq}.{bq}'
+                d = uq_proto['UnitDimension']
+                pq = uq_proto['Ancestry'].split('.')[-1]
+                bu = '0' if currency == self.__CUR else uq_proto['BaseForConversion'].replace(self.CUR, currency)
+                ancestry = f'{uq_proto["Ancestry"]}.{bq}'
                 pro = {'ancestry': ancestry, 'type': 'UM'}
                 pr = json.dumps(pro, separators=(',', ':'))
-                alias = aliases[i] if currency == self.__CUR else aliases[i].replace('Cost', f'Cost in {currency}')
+                alias = uq_proto['AliasName_1'] if currency == self.__CUR else uq_proto['AliasName_1'].replace('Cost',
+                                                                                                               f'Cost in {currency}')
                 description = alias.replace(currency, f'{currency_name} ({currency})') if currency else alias
-                if currency == self.__CUR:  # create only the dimension
-                    if d in dims_done:
-                        continue
-                    dims_done.append(d)
-                    pro = {'ancestry': pq, 'type': 'UM'}
+                if currency == self.__CUR:  # create the root dimension/quantity
+                    pro = {'ancestry': uq_proto['Ancestry'], 'type': 'UM'}
                     pr_b = json.dumps(pro, separators=(',', ':'))
                     parts = [name, alias, 'DisplayName', 'OSDU', '', '', d, '', description, d, '', '', '',
                              bu, bu, pq, pr_b, d]
@@ -402,7 +420,7 @@ class CostUnitSpreadsheet(object):
                 row = row + 1
         if self.__must_write:
             for col, value in self.__dims.items():
-                ws.column_dimensions[col].width = value + 1
+                ws.column_dimensions[col].width = min(value + 1, 50)
             ws.freeze_panes = 'B3'
         return members
 
@@ -425,7 +443,7 @@ class CostUnitSpreadsheet(object):
             row = row + 1
         if self.__must_write:
             for col, value in self.__dims.items():
-                ws.column_dimensions[col].width = value + 1
+                ws.column_dimensions[col].width = min(value + 1, 50)
             ws.freeze_panes = 'B3'
 
     def __make_cost_units_for_currency(self, code: str, name: str) -> dict:
