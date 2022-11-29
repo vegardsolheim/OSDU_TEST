@@ -63,16 +63,16 @@
         ]
       },
       "data": {
-        "Name": "cost in CURRENCY per volume",
+        "Name": "cost in CURRENCY per standard volume",
         "NameAlias": [
           {
-            "AliasName": "Volumetric Cost",
+            "AliasName": "Cost per Standard Volume",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:OSDU:"
           }
         ],
         "ID": "cost/L3",
-        "Description": "Volumetric Cost",
+        "Description": "Cost per Standard Volume",
         "Code": "cost/L3",
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "OSDU Data Definitions, Reference Data Work Stream",
@@ -81,8 +81,8 @@
         "ParentUnitQuantity": "cost/L3",
         "PersistableReference": "{\"ancestry\":\"cost/L3\",\"type\":\"UM\"}",
         "UnitDimension": "cost/L3",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 461f5819.",
-        "CommitDate": "2022-11-28T17:32:13+01:00"
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 0058d410.",
+        "CommitDate": "2022-11-29T10:00:22+01:00"
       }
     },
     {
@@ -382,90 +382,6 @@
         "UnitDimension": "cost",
         "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA e8c5145d.",
         "CommitDate": "2022-11-25T16:31:51+01:00"
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--UnitQuantity:alternate%20ARS",
-      "kind": "osdu:wks:reference-data--UnitQuantity:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "alternate cost in ARS",
-        "NameAlias": [
-          {
-            "AliasName": "Alternate Cost in ARS",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:",
-            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:OSDU:"
-          }
-        ],
-        "ID": "alternate ARS",
-        "Description": "Alternate Cost in Argentine Peso (ARS)",
-        "Code": "alternate ARS",
-        "AttributionAuthority": "OSDU",
-        "AttributionPublication": "OSDU Data Definitions, Reference Data Work Stream",
-        "AttributionRevision": "M16 v0.19",
-        "BaseForConversion": "ARS",
-        "ParentUnitQuantity": "cost",
-        "PersistableReference": "{\"ancestry\":\"cost.alternate ARS\",\"type\":\"UM\"}",
-        "UnitDimension": "cost",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 734c2581.",
-        "CommitDate": "2022-11-25T14:22:04+01:00"
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--UnitQuantity:large%20ARS",
-      "kind": "osdu:wks:reference-data--UnitQuantity:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "large cost in ARS",
-        "NameAlias": [
-          {
-            "AliasName": "Large Cost in ARS",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:",
-            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:OSDU:"
-          }
-        ],
-        "ID": "large ARS",
-        "Description": "Large Cost in Argentine Peso (ARS)",
-        "Code": "large ARS",
-        "AttributionAuthority": "OSDU",
-        "AttributionPublication": "OSDU Data Definitions, Reference Data Work Stream",
-        "AttributionRevision": "M16 v0.19",
-        "BaseForConversion": "ARS",
-        "ParentUnitQuantity": "cost",
-        "PersistableReference": "{\"ancestry\":\"cost.large ARS\",\"type\":\"UM\"}",
-        "UnitDimension": "cost",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 734c2581.",
-        "CommitDate": "2022-11-25T14:22:04+01:00"
       }
     },
     {
@@ -912,90 +828,6 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--UnitQuantity:alternate%20AUD",
-      "kind": "osdu:wks:reference-data--UnitQuantity:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "alternate cost in AUD",
-        "NameAlias": [
-          {
-            "AliasName": "Alternate Cost in AUD",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:",
-            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:OSDU:"
-          }
-        ],
-        "ID": "alternate AUD",
-        "Description": "Alternate Cost in Australian Dollar (AUD)",
-        "Code": "alternate AUD",
-        "AttributionAuthority": "OSDU",
-        "AttributionPublication": "OSDU Data Definitions, Reference Data Work Stream",
-        "AttributionRevision": "M16 v0.19",
-        "BaseForConversion": "AUD",
-        "ParentUnitQuantity": "cost",
-        "PersistableReference": "{\"ancestry\":\"cost.alternate AUD\",\"type\":\"UM\"}",
-        "UnitDimension": "cost",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 734c2581.",
-        "CommitDate": "2022-11-25T14:22:04+01:00"
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--UnitQuantity:large%20AUD",
-      "kind": "osdu:wks:reference-data--UnitQuantity:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "large cost in AUD",
-        "NameAlias": [
-          {
-            "AliasName": "Large Cost in AUD",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:",
-            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:OSDU:"
-          }
-        ],
-        "ID": "large AUD",
-        "Description": "Large Cost in Australian Dollar (AUD)",
-        "Code": "large AUD",
-        "AttributionAuthority": "OSDU",
-        "AttributionPublication": "OSDU Data Definitions, Reference Data Work Stream",
-        "AttributionRevision": "M16 v0.19",
-        "BaseForConversion": "AUD",
-        "ParentUnitQuantity": "cost",
-        "PersistableReference": "{\"ancestry\":\"cost.large AUD\",\"type\":\"UM\"}",
-        "UnitDimension": "cost",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 734c2581.",
-        "CommitDate": "2022-11-25T14:22:04+01:00"
-      }
-    },
-    {
       "id": "{{NAMESPACE}}:reference-data--UnitQuantity:AUD%20per%20volume",
       "kind": "osdu:wks:reference-data--UnitQuantity:1.0.0",
       "acl": {
@@ -1436,90 +1268,6 @@
         "UnitDimension": "cost",
         "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA e8c5145d.",
         "CommitDate": "2022-11-25T16:31:51+01:00"
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--UnitQuantity:alternate%20BRL",
-      "kind": "osdu:wks:reference-data--UnitQuantity:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "alternate cost in BRL",
-        "NameAlias": [
-          {
-            "AliasName": "Alternate Cost in BRL",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:",
-            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:OSDU:"
-          }
-        ],
-        "ID": "alternate BRL",
-        "Description": "Alternate Cost in Brazilian Real (BRL)",
-        "Code": "alternate BRL",
-        "AttributionAuthority": "OSDU",
-        "AttributionPublication": "OSDU Data Definitions, Reference Data Work Stream",
-        "AttributionRevision": "M16 v0.19",
-        "BaseForConversion": "BRL",
-        "ParentUnitQuantity": "cost",
-        "PersistableReference": "{\"ancestry\":\"cost.alternate BRL\",\"type\":\"UM\"}",
-        "UnitDimension": "cost",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 734c2581.",
-        "CommitDate": "2022-11-25T14:22:04+01:00"
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--UnitQuantity:large%20BRL",
-      "kind": "osdu:wks:reference-data--UnitQuantity:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "large cost in BRL",
-        "NameAlias": [
-          {
-            "AliasName": "Large Cost in BRL",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:",
-            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:OSDU:"
-          }
-        ],
-        "ID": "large BRL",
-        "Description": "Large Cost in Brazilian Real (BRL)",
-        "Code": "large BRL",
-        "AttributionAuthority": "OSDU",
-        "AttributionPublication": "OSDU Data Definitions, Reference Data Work Stream",
-        "AttributionRevision": "M16 v0.19",
-        "BaseForConversion": "BRL",
-        "ParentUnitQuantity": "cost",
-        "PersistableReference": "{\"ancestry\":\"cost.large BRL\",\"type\":\"UM\"}",
-        "UnitDimension": "cost",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 734c2581.",
-        "CommitDate": "2022-11-25T14:22:04+01:00"
       }
     },
     {
@@ -1966,90 +1714,6 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--UnitQuantity:alternate%20CAD",
-      "kind": "osdu:wks:reference-data--UnitQuantity:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "alternate cost in CAD",
-        "NameAlias": [
-          {
-            "AliasName": "Alternate Cost in CAD",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:",
-            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:OSDU:"
-          }
-        ],
-        "ID": "alternate CAD",
-        "Description": "Alternate Cost in Canadian Dollar (CAD)",
-        "Code": "alternate CAD",
-        "AttributionAuthority": "OSDU",
-        "AttributionPublication": "OSDU Data Definitions, Reference Data Work Stream",
-        "AttributionRevision": "M16 v0.19",
-        "BaseForConversion": "CAD",
-        "ParentUnitQuantity": "cost",
-        "PersistableReference": "{\"ancestry\":\"cost.alternate CAD\",\"type\":\"UM\"}",
-        "UnitDimension": "cost",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 734c2581.",
-        "CommitDate": "2022-11-25T14:22:04+01:00"
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--UnitQuantity:large%20CAD",
-      "kind": "osdu:wks:reference-data--UnitQuantity:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "large cost in CAD",
-        "NameAlias": [
-          {
-            "AliasName": "Large Cost in CAD",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:",
-            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:OSDU:"
-          }
-        ],
-        "ID": "large CAD",
-        "Description": "Large Cost in Canadian Dollar (CAD)",
-        "Code": "large CAD",
-        "AttributionAuthority": "OSDU",
-        "AttributionPublication": "OSDU Data Definitions, Reference Data Work Stream",
-        "AttributionRevision": "M16 v0.19",
-        "BaseForConversion": "CAD",
-        "ParentUnitQuantity": "cost",
-        "PersistableReference": "{\"ancestry\":\"cost.large CAD\",\"type\":\"UM\"}",
-        "UnitDimension": "cost",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 734c2581.",
-        "CommitDate": "2022-11-25T14:22:04+01:00"
-      }
-    },
-    {
       "id": "{{NAMESPACE}}:reference-data--UnitQuantity:CAD%20per%20volume",
       "kind": "osdu:wks:reference-data--UnitQuantity:1.0.0",
       "acl": {
@@ -2490,90 +2154,6 @@
         "UnitDimension": "cost",
         "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA e8c5145d.",
         "CommitDate": "2022-11-25T16:31:51+01:00"
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--UnitQuantity:alternate%20DKK",
-      "kind": "osdu:wks:reference-data--UnitQuantity:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "alternate cost in DKK",
-        "NameAlias": [
-          {
-            "AliasName": "Alternate Cost in DKK",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:",
-            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:OSDU:"
-          }
-        ],
-        "ID": "alternate DKK",
-        "Description": "Alternate Cost in Danish Krone (DKK)",
-        "Code": "alternate DKK",
-        "AttributionAuthority": "OSDU",
-        "AttributionPublication": "OSDU Data Definitions, Reference Data Work Stream",
-        "AttributionRevision": "M16 v0.19",
-        "BaseForConversion": "DKK",
-        "ParentUnitQuantity": "cost",
-        "PersistableReference": "{\"ancestry\":\"cost.alternate DKK\",\"type\":\"UM\"}",
-        "UnitDimension": "cost",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 734c2581.",
-        "CommitDate": "2022-11-25T14:22:04+01:00"
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--UnitQuantity:large%20DKK",
-      "kind": "osdu:wks:reference-data--UnitQuantity:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "large cost in DKK",
-        "NameAlias": [
-          {
-            "AliasName": "Large Cost in DKK",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:",
-            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:OSDU:"
-          }
-        ],
-        "ID": "large DKK",
-        "Description": "Large Cost in Danish Krone (DKK)",
-        "Code": "large DKK",
-        "AttributionAuthority": "OSDU",
-        "AttributionPublication": "OSDU Data Definitions, Reference Data Work Stream",
-        "AttributionRevision": "M16 v0.19",
-        "BaseForConversion": "DKK",
-        "ParentUnitQuantity": "cost",
-        "PersistableReference": "{\"ancestry\":\"cost.large DKK\",\"type\":\"UM\"}",
-        "UnitDimension": "cost",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 734c2581.",
-        "CommitDate": "2022-11-25T14:22:04+01:00"
       }
     },
     {
@@ -3020,90 +2600,6 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--UnitQuantity:alternate%20EUR",
-      "kind": "osdu:wks:reference-data--UnitQuantity:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "alternate cost in EUR",
-        "NameAlias": [
-          {
-            "AliasName": "Alternate Cost in EUR",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:",
-            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:OSDU:"
-          }
-        ],
-        "ID": "alternate EUR",
-        "Description": "Alternate Cost in Euro (EUR)",
-        "Code": "alternate EUR",
-        "AttributionAuthority": "OSDU",
-        "AttributionPublication": "OSDU Data Definitions, Reference Data Work Stream",
-        "AttributionRevision": "M16 v0.19",
-        "BaseForConversion": "EUR",
-        "ParentUnitQuantity": "cost",
-        "PersistableReference": "{\"ancestry\":\"cost.alternate EUR\",\"type\":\"UM\"}",
-        "UnitDimension": "cost",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 734c2581.",
-        "CommitDate": "2022-11-25T14:22:04+01:00"
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--UnitQuantity:large%20EUR",
-      "kind": "osdu:wks:reference-data--UnitQuantity:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "large cost in EUR",
-        "NameAlias": [
-          {
-            "AliasName": "Large Cost in EUR",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:",
-            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:OSDU:"
-          }
-        ],
-        "ID": "large EUR",
-        "Description": "Large Cost in Euro (EUR)",
-        "Code": "large EUR",
-        "AttributionAuthority": "OSDU",
-        "AttributionPublication": "OSDU Data Definitions, Reference Data Work Stream",
-        "AttributionRevision": "M16 v0.19",
-        "BaseForConversion": "EUR",
-        "ParentUnitQuantity": "cost",
-        "PersistableReference": "{\"ancestry\":\"cost.large EUR\",\"type\":\"UM\"}",
-        "UnitDimension": "cost",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 734c2581.",
-        "CommitDate": "2022-11-25T14:22:04+01:00"
-      }
-    },
-    {
       "id": "{{NAMESPACE}}:reference-data--UnitQuantity:EUR%20per%20volume",
       "kind": "osdu:wks:reference-data--UnitQuantity:1.0.0",
       "acl": {
@@ -3544,90 +3040,6 @@
         "UnitDimension": "cost",
         "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA e8c5145d.",
         "CommitDate": "2022-11-25T16:31:51+01:00"
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--UnitQuantity:alternate%20GBP",
-      "kind": "osdu:wks:reference-data--UnitQuantity:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "alternate cost in GBP",
-        "NameAlias": [
-          {
-            "AliasName": "Alternate Cost in GBP",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:",
-            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:OSDU:"
-          }
-        ],
-        "ID": "alternate GBP",
-        "Description": "Alternate Cost in Pound Sterling (GBP)",
-        "Code": "alternate GBP",
-        "AttributionAuthority": "OSDU",
-        "AttributionPublication": "OSDU Data Definitions, Reference Data Work Stream",
-        "AttributionRevision": "M16 v0.19",
-        "BaseForConversion": "GBP",
-        "ParentUnitQuantity": "cost",
-        "PersistableReference": "{\"ancestry\":\"cost.alternate GBP\",\"type\":\"UM\"}",
-        "UnitDimension": "cost",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 734c2581.",
-        "CommitDate": "2022-11-25T14:22:04+01:00"
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--UnitQuantity:large%20GBP",
-      "kind": "osdu:wks:reference-data--UnitQuantity:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "large cost in GBP",
-        "NameAlias": [
-          {
-            "AliasName": "Large Cost in GBP",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:",
-            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:OSDU:"
-          }
-        ],
-        "ID": "large GBP",
-        "Description": "Large Cost in Pound Sterling (GBP)",
-        "Code": "large GBP",
-        "AttributionAuthority": "OSDU",
-        "AttributionPublication": "OSDU Data Definitions, Reference Data Work Stream",
-        "AttributionRevision": "M16 v0.19",
-        "BaseForConversion": "GBP",
-        "ParentUnitQuantity": "cost",
-        "PersistableReference": "{\"ancestry\":\"cost.large GBP\",\"type\":\"UM\"}",
-        "UnitDimension": "cost",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 734c2581.",
-        "CommitDate": "2022-11-25T14:22:04+01:00"
       }
     },
     {
@@ -4074,90 +3486,6 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--UnitQuantity:alternate%20NOK",
-      "kind": "osdu:wks:reference-data--UnitQuantity:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "alternate cost in NOK",
-        "NameAlias": [
-          {
-            "AliasName": "Alternate Cost in NOK",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:",
-            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:OSDU:"
-          }
-        ],
-        "ID": "alternate NOK",
-        "Description": "Alternate Cost in Norwegian Krone (NOK)",
-        "Code": "alternate NOK",
-        "AttributionAuthority": "OSDU",
-        "AttributionPublication": "OSDU Data Definitions, Reference Data Work Stream",
-        "AttributionRevision": "M16 v0.19",
-        "BaseForConversion": "NOK",
-        "ParentUnitQuantity": "cost",
-        "PersistableReference": "{\"ancestry\":\"cost.alternate NOK\",\"type\":\"UM\"}",
-        "UnitDimension": "cost",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 734c2581.",
-        "CommitDate": "2022-11-25T14:22:04+01:00"
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--UnitQuantity:large%20NOK",
-      "kind": "osdu:wks:reference-data--UnitQuantity:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "large cost in NOK",
-        "NameAlias": [
-          {
-            "AliasName": "Large Cost in NOK",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:",
-            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:OSDU:"
-          }
-        ],
-        "ID": "large NOK",
-        "Description": "Large Cost in Norwegian Krone (NOK)",
-        "Code": "large NOK",
-        "AttributionAuthority": "OSDU",
-        "AttributionPublication": "OSDU Data Definitions, Reference Data Work Stream",
-        "AttributionRevision": "M16 v0.19",
-        "BaseForConversion": "NOK",
-        "ParentUnitQuantity": "cost",
-        "PersistableReference": "{\"ancestry\":\"cost.large NOK\",\"type\":\"UM\"}",
-        "UnitDimension": "cost",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 734c2581.",
-        "CommitDate": "2022-11-25T14:22:04+01:00"
-      }
-    },
-    {
       "id": "{{NAMESPACE}}:reference-data--UnitQuantity:NOK%20per%20volume",
       "kind": "osdu:wks:reference-data--UnitQuantity:1.0.0",
       "acl": {
@@ -4601,90 +3929,6 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--UnitQuantity:alternate%20RUB",
-      "kind": "osdu:wks:reference-data--UnitQuantity:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "alternate cost in RUB",
-        "NameAlias": [
-          {
-            "AliasName": "Alternate Cost in RUB",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:",
-            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:OSDU:"
-          }
-        ],
-        "ID": "alternate RUB",
-        "Description": "Alternate Cost in Russian Ruble (RUB)",
-        "Code": "alternate RUB",
-        "AttributionAuthority": "OSDU",
-        "AttributionPublication": "OSDU Data Definitions, Reference Data Work Stream",
-        "AttributionRevision": "M16 v0.19",
-        "BaseForConversion": "RUB",
-        "ParentUnitQuantity": "cost",
-        "PersistableReference": "{\"ancestry\":\"cost.alternate RUB\",\"type\":\"UM\"}",
-        "UnitDimension": "cost",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 734c2581.",
-        "CommitDate": "2022-11-25T14:22:04+01:00"
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--UnitQuantity:large%20RUB",
-      "kind": "osdu:wks:reference-data--UnitQuantity:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "large cost in RUB",
-        "NameAlias": [
-          {
-            "AliasName": "Large Cost in RUB",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:",
-            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:OSDU:"
-          }
-        ],
-        "ID": "large RUB",
-        "Description": "Large Cost in Russian Ruble (RUB)",
-        "Code": "large RUB",
-        "AttributionAuthority": "OSDU",
-        "AttributionPublication": "OSDU Data Definitions, Reference Data Work Stream",
-        "AttributionRevision": "M16 v0.19",
-        "BaseForConversion": "RUB",
-        "ParentUnitQuantity": "cost",
-        "PersistableReference": "{\"ancestry\":\"cost.large RUB\",\"type\":\"UM\"}",
-        "UnitDimension": "cost",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 734c2581.",
-        "CommitDate": "2022-11-25T14:22:04+01:00"
-      }
-    },
-    {
       "id": "{{NAMESPACE}}:reference-data--UnitQuantity:RUB%20per%20volume",
       "kind": "osdu:wks:reference-data--UnitQuantity:1.0.0",
       "acl": {
@@ -5125,90 +4369,6 @@
         "UnitDimension": "cost",
         "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA e8c5145d.",
         "CommitDate": "2022-11-25T16:31:51+01:00"
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--UnitQuantity:alternate%20USD",
-      "kind": "osdu:wks:reference-data--UnitQuantity:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "alternate cost in USD",
-        "NameAlias": [
-          {
-            "AliasName": "Alternate Cost in USD",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:",
-            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:OSDU:"
-          }
-        ],
-        "ID": "alternate USD",
-        "Description": "Alternate Cost in US Dollar (USD)",
-        "Code": "alternate USD",
-        "AttributionAuthority": "OSDU",
-        "AttributionPublication": "OSDU Data Definitions, Reference Data Work Stream",
-        "AttributionRevision": "M16 v0.19",
-        "BaseForConversion": "USD",
-        "ParentUnitQuantity": "cost",
-        "PersistableReference": "{\"ancestry\":\"cost.alternate USD\",\"type\":\"UM\"}",
-        "UnitDimension": "cost",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA a684ab67.",
-        "CommitDate": "2022-11-28T14:39:46+01:00"
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--UnitQuantity:large%20USD",
-      "kind": "osdu:wks:reference-data--UnitQuantity:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "large cost in USD",
-        "NameAlias": [
-          {
-            "AliasName": "Large Cost in USD",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:",
-            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:OSDU:"
-          }
-        ],
-        "ID": "large USD",
-        "Description": "Large Cost in US Dollar (USD)",
-        "Code": "large USD",
-        "AttributionAuthority": "OSDU",
-        "AttributionPublication": "OSDU Data Definitions, Reference Data Work Stream",
-        "AttributionRevision": "M16 v0.19",
-        "BaseForConversion": "USD",
-        "ParentUnitQuantity": "cost",
-        "PersistableReference": "{\"ancestry\":\"cost.large USD\",\"type\":\"UM\"}",
-        "UnitDimension": "cost",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA a684ab67.",
-        "CommitDate": "2022-11-28T14:39:46+01:00"
       }
     },
     {
