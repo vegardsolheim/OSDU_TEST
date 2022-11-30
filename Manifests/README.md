@@ -5,7 +5,7 @@ Please use the arrow keys on your keyboard or the scrollbar below the table to s
 
 There are some interdependencies between different reference value types, which require a specific manifest processing/loading sequence. This sequence is published in &rarr; [IngestionSequence](reference-data/IngestionSequence.json).
  
-**Youngest commit date for all manifests: 2022-11-15T14:44:00+00:00 UTC**
+**Youngest commit date for all manifests: 2022-11-25T06:57:06+00:00 UTC**
  
 |Reference Value Type (Schema Version)|Governance Model|Source Folder|Value Count|Commit SHA|Status|Workbook|Manifest<br>[Sequence No.]|Last Commit Date (UTC)|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -176,7 +176,7 @@ There are some interdependencies between different reference value types, which 
 |ReasonTripType:1.0.0|OPEN|Published|20|`951f2a10`|Committed|&rarr; [ReasonTripType.1.0.0.xlsx](../Published/ReasonTripType.1.0.0.xlsx)|&rarr; [ReasonTripType.1.0.0.json](reference-data/OPEN/ReasonTripType.1.0.0.json) [160]|<tt>2021&#8209;12&#8209;06T10:34:44</tt>|
 |ReferenceValueUpgradeLookUp:1.0.0|LOCAL|Authoring|12|`87106d63`|Committed|&rarr; [ReferenceValueUpgradeLookUp.1.0.0.xlsx](../Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx)|&rarr; [ReferenceValueUpgradeLookUp.1.0.0.json](reference-data/LOCAL/ReferenceValueUpgradeLookUp.1.0.0.json) [261]|<tt>2022&#8209;11&#8209;22T08:58:08</tt>|
 |RepresentationRole:1.0.0|OPEN|Published|12|`285303df`|Committed|&rarr; [RepresentationRole.1.0.0.xlsx](../Published/RepresentationRole.1.0.0.xlsx)|&rarr; [RepresentationRole.1.0.0.json](reference-data/OPEN/RepresentationRole.1.0.0.json) [161]|<tt>2022&#8209;01&#8209;06T08:31:36</tt>|
-|RepresentationType:1.0.0|OPEN|Published|11|`ced93ae7`|Committed|&rarr; [RepresentationType.1.0.0.xlsx](../Published/RepresentationType.1.0.0.xlsx)|&rarr; [RepresentationType.1.0.0.json](reference-data/OPEN/RepresentationType.1.0.0.json) [162]|<tt>2022&#8209;01&#8209;14T07:02:38</tt>|
+|RepresentationType:1.0.0|OPEN|Published|11|`2f40c019`|Committed|&rarr; [RepresentationType.1.0.0.xlsx](../Published/RepresentationType.1.0.0.xlsx)|&rarr; [RepresentationType.1.0.0.json](reference-data/OPEN/RepresentationType.1.0.0.json) [162]|<tt>2022&#8209;11&#8209;25T06:57:06</tt>|
 |ResourceCurationStatus:1.0.0|FIXED|Published|3|`38615b34`|Committed|&rarr; [ResourceCurationStatus.1.0.0.xlsx](../Published/ResourceCurationStatus.1.0.0.xlsx)|&rarr; [ResourceCurationStatus.1.0.0.json](reference-data/FIXED/ResourceCurationStatus.1.0.0.json) [163]|<tt>2021&#8209;02&#8209;25T14:18:48</tt>|
 |ResourceLifecycleStatus:1.0.0|FIXED|Published|4|`38615b34`|Committed|&rarr; [ResourceLifecycleStatus.1.0.0.xlsx](../Published/ResourceLifecycleStatus.1.0.0.xlsx)|&rarr; [ResourceLifecycleStatus.1.0.0.json](reference-data/FIXED/ResourceLifecycleStatus.1.0.0.json) [164]|<tt>2021&#8209;02&#8209;25T14:18:48</tt>|
 |ResourceSecurityClassification:1.0.0|LOCAL|Published|8|`c1d72417`|Committed|&rarr; [ResourceSecurityClassification.1.0.0.xlsx](../Published/ResourceSecurityClassification.1.0.0.xlsx)|&rarr; [ResourceSecurityClassification.1.0.0.json](reference-data/LOCAL/ResourceSecurityClassification.1.0.0.json) [165]|<tt>2021&#8209;03&#8209;16T10:23:02</tt>|
