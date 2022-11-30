@@ -53,9 +53,9 @@ class ReferenceValueExamples(object):
         all_files = Utility.find_files(directory_parts=None, root=path, search_expression='*.json')
         files = ['', '']
         for file in all_files:
-            if 'UnitQuantity' in file:
+            if 'UnitQuantity' in file and file.count('.') == 4:
                 files[0] = file
-            elif 'UnitOfMeasure' in file:
+            elif 'UnitOfMeasure' in file and file.count('.') == 4:
                 files[1] = file
             else:
                 files.append(file)
@@ -89,7 +89,9 @@ class ReferenceValueExamples(object):
     @staticmethod
     def __built_uq_references(et: str, item: dict, iid: str):
         if et == 'UnitQuantity':
-            ReferenceValueExamples.EXAMPLE[et]['default'] = iid
+            code = item.get(Constants.SYS_DATA, {}).get('Code', 'Error')
+            if 'default' not in ReferenceValueExamples.EXAMPLE[et] and code == 'length':
+                ReferenceValueExamples.EXAMPLE[et]['default'] = iid
             dim = item.get(Constants.SYS_DATA, {}).get('UnitDimension')
             uqs = ReferenceValueExamples.UQ.get(dim, {})
             name = item.get(Constants.SYS_DATA, {}).get('Name', 'Error')
