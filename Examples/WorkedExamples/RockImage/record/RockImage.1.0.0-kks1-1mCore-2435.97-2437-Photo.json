@@ -296,24 +296,24 @@
       }
     ],
     "RockSampleIDs": [
-      "namespace:master-data--RockSample:SomeUniqueRockSampleID:"
+      "namespace:master-data--kks1-core2-2435.97-2437:"
     ],
     "WellboreID": "namespace:master-data--Wellbore:SomeUniqueWellboreID:",
     "CoringID": "namespace:master-data--Coring:SomeUniqueCoringID:",
-    "RockImageTypeID": "namespace:reference-data--RockImageType:SomeUniqueRockImageTypeID:",
-    "TopDepthMeasuredDepth": 3000.0,
-    "BaseDepthMeasuredDepth": 3000.0,
+    "RockImageTypeID": "namespace:reference-data--RockImageType:Photograph:",
+    "TopDepthMeasuredDepth": 2435.97,
+    "BaseDepthMeasuredDepth": 2437,
     "DepthShiftID": "namespace:work-product-component--WellLog:WellLog-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
     "AcquisitionDate": "2022-09-09",
     "ServiceCompanyID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
-    "ReferenceIdentifier": "X12A",
-    "Remark": "Natural light. Taken in the field.",
-    "FormatInterval": 4.0,
+    "ReferenceIdentifier": "JOB 112",
+    "Remark": "1m interval. Taken in lab.",
+    "FormatInterval": 1.0,
     "TextualHeader": [
       "File Size: 322 kB\nFile Type: JPEG\nMIME Type: image/jpeg\nImage Width: 1231\nImage Height: 927\nEncoding Process: Baseline DCT, Huffman coding\nBits Per Sample: 8\nColor Components: 3\nX Resolution: 1\nY Resolution: 1\nSoftware: Google\nYCbCr Sub Sampling: YCbCr4:2:0 (2 2)"
     ],
     "LightingConditionID": "namespace:reference-data--ImageLightingCondition:Ultraviolet:",
-    "Magnification": 5.0,
+    "Magnification": 1.0,
     "ExtensionProperties": {}
   }
 }

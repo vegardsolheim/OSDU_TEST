@@ -173,10 +173,10 @@ Guide.
 
 [12.1.3 Rock Image](../../../Guides/Chapters/12-RockAndFluidSampleAnalysis.md#1213-rockimage) in the Schema Usage Guide.
 
-##Rock Image Schema
-The schema documentation for RockSampleAnalysis can be found
-[here](../../../E-R/work-product-component/RockImage.1.0.0.md). A rock image record captures an image of a particular [RockSample](../../../E-R/master-data/RockSample.1.0.0.md). The rock image record 
-**_refers_** to a wellbore, coring event (optional relationships) or a sample (preferred relationship)
+##RockImage Schema
+The schema documentation for RockImage can be found
+[here](../../../E-R/work-product-component/RockImage.1.0.0.md). A RockImage record captures an image of a particular [RockSample](../../../E-R/master-data/RockSample.1.0.0.md). The rock image record 
+**_refers_** to a wellbore, a rock sample (preferred relationship) or coring event (optional relationship).
 
 ####Below is a schema fragment of the RockImage .data block with example values 
 
@@ -184,7 +184,7 @@ The schema documentation for RockSampleAnalysis can be found
 
 <summary markdown="span">RockImage - Data Block, <code>work-product-component--RockImage</code> example.</summary>
 
-<OsduImportJSON>[RockImage](record/RockImage.1.0.0KKS1ExampleCorePlugImage.json#only.data.RockSampleIDs|WellboreID|CoringID|RockImageTypeID|TopDepthMeasuredDepth|BaseDepthMeasuredDepth|DepthShiftID|ServiceCompanyID|ReferenceIdentifier|Remark|FormatInterval|TextualHeader|LightingConditionID|Magnification)</OsduImportJSON>
+<OsduImportJSON>[RockImage](record/RockImage.1.0.0-kks1-1mCore-2435.97-2437-Photo.json#only.data.RockSampleIDs|WellboreID|CoringID|RockImageTypeID|TopDepthMeasuredDepth|BaseDepthMeasuredDepth|DepthShiftID|ServiceCompanyID|ReferenceIdentifier|Remark|FormatInterval|TextualHeader|LightingConditionID|Magnification)</OsduImportJSON>
 
 ```json
 {
@@ -219,7 +219,7 @@ The schema documentation for RockSampleAnalysis can be found
 
 <summary markdown="span">RockImage - Generated, <code>work-product-component--RockImage</code> example.</summary>
 
-<OsduImportJSON>[RockImage](record/RockImage.1.0.0KKS1ExampleCorePlugImage.json)</OsduImportJSON>
+<OsduImportJSON>[RockImage](record/RockImage.1.0.0-kks1-1mCore-2435.97-2437-Photo.json)</OsduImportJSON>
 
 ```json
 {
@@ -542,7 +542,20 @@ The schema documentation for RockSampleAnalysis can be found
   }
 }
 ```
-
 </details>
+
+##Example RockImages
+Figure 3 below is an example 1 metre interval core photograph RockImage from the KKS1 wellbore. This RockImage is associated to the [RockSample.1.0.0-kks1-core2-2435.97-2437](record/RockSample.1.0.0-kks1-core2-2435.97-2437.json) RockSample record and to the [File.Image.JPEG-KKS1-CorePhoto](dataset/File.Image.JPEG-KKS1-CorePhoto.json)  dataset.
+#### Figure 3. 1-metre core photograph image
+![1m Core Photograph Image](dataset/RockImage-kks1-CorePhoto-1m-Interval-2435.97-2437.jpg)
+
+Figure 4 below is an example 1 metre interval core CT (JPEG image file) RockImage from the KKS1 wellbore. This RockImage is associated to the [RockSample.1.0.0-kks1-core2-2435.97-2437](record/RockSample.1.0.0-kks1-core2-2435.97-2437.json)  RockSample record and to the [File.Image.JPEG-KKS1-CoreCT](dataset/File.Image.JPEG-KKS1-CoreCT.json)  dataset. CT parameters can be captured in the RockImage data.Remark property, for example "kV130, mA125, Slice Window 1200, Slice Level 1350"
+#### Figure 4. 1-metre core CT image
+![1m Core CT Image](dataset/RockImage-kks1-CT-1m-Interval-2435.97-2437.jpg)
+
+Figure 5 below is an example 4 metre interval core photograph RockImage from the KKS1 wellbore. This RockImage record can be associated to one or more RockSamples and/or a Coring records, as an array. For example, this RockImage can be associated to several RockSample records representing the 2434.97-2435.97m, 2435.97-2437m, 2537-2438m and 2438-2439m depth range as illustrated in the core photograph.
+
+#### Figure 5. 4-metre interval core photograph image
+![4m Interval Core Photograph](dataset/RockImage-kks1-CorePhoto-4m-Interval-2434.97-2439.jpg)
 
 [Back to TOC](#TOC)
