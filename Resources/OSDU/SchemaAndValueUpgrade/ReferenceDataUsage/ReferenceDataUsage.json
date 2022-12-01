@@ -1147,6 +1147,12 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
       }
     ],
+    "osdu:wks:reference-data--ExternalReferenceValueMapping:1.0.0": [
+      {
+        "Path": "data.NameAlias[].AliasNameTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+      }
+    ],
     "osdu:wks:reference-data--ExternalUnitOfMeasure:1.0.0": [
       {
         "Path": "data.NameAlias[].AliasNameTypeID",
@@ -4099,6 +4105,12 @@
     ]
   },
   "CatalogMapStateType": {
+    "osdu:wks:reference-data--ExternalReferenceValueMapping:1.0.0": [
+      {
+        "Path": "data.MapStateID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      }
+    ],
     "osdu:wks:reference-data--ExternalUnitOfMeasure:1.0.0": [
       {
         "Path": "data.MapStateID",
@@ -8146,6 +8158,12 @@
     ]
   },
   "ExternalCatalogNamespace": {
+    "osdu:wks:reference-data--ExternalReferenceValueMapping:1.0.0": [
+      {
+        "Path": "data.NamespaceID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      }
+    ],
     "osdu:wks:reference-data--ExternalUnitOfMeasure:1.0.0": [
       {
         "Path": "data.NamespaceID",
@@ -8159,6 +8177,7 @@
       }
     ]
   },
+  "ExternalReferenceValueMapping": {},
   "ExternalUnitOfMeasure": {
     "osdu:wks:reference-data--ExternalUnitOfMeasure:1.0.0": [
       {
@@ -21193,6 +21212,12 @@
       }
     ],
     "osdu:wks:reference-data--ExternalCatalogNamespace:1.0.0": [
+      {
+        "Path": "data.NameAlias[].DefinitionOrganisationID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+      }
+    ],
+    "osdu:wks:reference-data--ExternalReferenceValueMapping:1.0.0": [
       {
         "Path": "data.NameAlias[].DefinitionOrganisationID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"

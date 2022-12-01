@@ -351,7 +351,7 @@
     "kind": "reference-data--ExternalCatalogNamespace:1.0.0",
     "Key": "ExternalCatalogNamespace.1.0.0",
     "FileName": "Manifests/reference-data/LOCAL/ExternalCatalogNamespace.1.0.0.json",
-    "LastCommitDate": "2022-02-05T15:50:17+01:00"
+    "LastCommitDate": "2022-11-04T17:50:56+01:00"
   },
   {
     "kind": "reference-data--ExternalUnitQuantity:1.0.0",
@@ -975,7 +975,7 @@
     "kind": "reference-data--RepresentationType:1.0.0",
     "Key": "RepresentationType.1.0.0",
     "FileName": "Manifests/reference-data/OPEN/RepresentationType.1.0.0.json",
-    "LastCommitDate": "2022-01-14T08:02:38+01:00"
+    "LastCommitDate": "2022-11-25T07:57:06+01:00"
   },
   {
     "kind": "reference-data--ResourceCurationStatus:1.0.0",
@@ -1558,6 +1558,12 @@
     "Key": "WorkflowUsageType.1.0.0",
     "FileName": "Manifests/reference-data/LOCAL/WorkflowUsageType.1.0.0.json",
     "LastCommitDate": "2022-05-04T09:17:30+02:00"
+  },
+  {
+    "kind": "reference-data--ExternalReferenceValueMapping:1.0.0",
+    "Key": "ExternalReferenceValueMapping.1.0.0",
+    "FileName": "Manifests/reference-data/LOCAL/ExternalReferenceValueMapping.1.0.0.json",
+    "LastCommitDate": "2022-11-30T14:34:44+01:00"
   },
   {
     "kind": "reference-data--ReferenceValueUpgradeLookUp:1.0.0",
