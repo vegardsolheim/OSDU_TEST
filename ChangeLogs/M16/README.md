@@ -8,9 +8,43 @@ Changes since: 2022-11-09
 
 # Reference Value Changes
 
-## MarkerType:1.0.0
+## ExternalReferenceValueMapping:1.0.0 (New)
 
-MarkerType is now under PPDM governance (OPEN OSDU governance mode).
+This reference value list only contains examples - not to be taken seriously even as a starting point. The example
+records only explain three ways of usage.
+
+* The examples use the `ExternalCatalogNamespace:EDS`. For completeness, EDS has been added to the
+  ExternalCatalogNamespace list (LOCAL governance).
+* The data.Description explains the class/purpose of the example:
+
+| `id`                                                                                          | Name                               | Description                                                                                                   |
+|-----------------------------------------------------------------------------------------------|------------------------------------|---------------------------------------------------------------------------------------------------------------|
+| partition-id:reference-data--ExternalReferenceValueMapping:EDS.Global.Added                   | EDS.Global.Added                   | Example of multiple ResourceCurationStatus mapping records without NameAlias (many records, simpler look-up). |-|
+| partition-id:reference-data--ExternalReferenceValueMapping:EDS.Global.Created                 | EDS.Global.Created                 | Example of multiple ResourceCurationStatus mapping records without NameAlias (many records, simpler look-up). |-|
+| partition-id:reference-data--ExternalReferenceValueMapping:EDS.Global.OFFSHORE                | EDS.Global.OFFSHORE                | Example of multiple OperatingEnvironment mapping records without NameAlias (many records, simpler look-up).   |-|
+| partition-id:reference-data--ExternalReferenceValueMapping:EDS.Global.Offshore                | EDS.Global.Offshore                | Example of multiple OperatingEnvironment mapping records without NameAlias (many records, simpler look-up).   |-|
+| partition-id:reference-data--ExternalReferenceValueMapping:EDS.Global.Off                     | EDS.Global.Off                     | Example of multiple OperatingEnvironment mapping records without NameAlias (many records, simpler look-up).   |-|
+| partition-id:reference-data--ExternalReferenceValueMapping:EDS.Global.OFF                     | EDS.Global.OFF                     | Example of multiple OperatingEnvironment mapping records without NameAlias (many records, simpler look-up).   |-|
+| partition-id:reference-data--ExternalReferenceValueMapping:EDS.Global.ONSHORE                 | EDS.Global.ONSHORE                 | Example of multiple OperatingEnvironment mapping records without NameAlias (many records, simpler look-up).   |-|
+| partition-id:reference-data--ExternalReferenceValueMapping:EDS.Global.onshore                 | EDS.Global.onshore                 | Example of multiple OperatingEnvironment mapping records without NameAlias (many records, simpler look-up).   |-|
+| partition-id:reference-data--ExternalReferenceValueMapping:EDS.Global.ON                      | EDS.Global.ON                      | Example of multiple OperatingEnvironment mapping records without NameAlias (many records, simpler look-up).   |-|
+| partition-id:reference-data--ExternalReferenceValueMapping:EDS.Global.on                      | EDS.Global.on                      | Example of multiple OperatingEnvironment mapping records without NameAlias (many records, simpler look-up).   |-|
+| partition-id:reference-data--ExternalReferenceValueMapping:EDS.Global.OpsEnvironment.Offshore | EDS.Global.OpsEnvironment.Offshore | Example of a single OperatingEnvironment mapping record with NameAlias (less records, more complex query).    |-|
+| partition-id:reference-data--ExternalReferenceValueMapping:EDS.Global.OpsEnvironment.Onshore  | EDS.Global.OpsEnvironment.Onshore  | Example of a single OperatingEnvironment mapping record with NameAlias (less records, more complex query).    |-|
+| partition-id:reference-data--ExternalReferenceValueMapping:EDS.Global.SpudDate                | EDS.Global.SpudDate                | Example of multiple FacilityEventType mapping records without NameAlias (many records, simpler look-up).      |-|
+| partition-id:reference-data--ExternalReferenceValueMapping:EDS.Global.Spuddet                 | EDS.Global.Spuddet                 | Example of multiple FacilityEventType mapping records without NameAlias (many records, simpler look-up).      |-|
+| partition-id:reference-data--ExternalReferenceValueMapping:EDS.Global.TDR                     | EDS.Global.TDR                     | Example of multiple FacilityEventType mapping records without NameAlias (many records, simpler look-up).      |-|
+| partition-id:reference-data--ExternalReferenceValueMapping:EDS.Global.Well                    | EDS.Global.Well                    | Mapping example for an entity type to FacilityType.                                                           |-|
+| partition-id:reference-data--ExternalReferenceValueMapping:EDS.Wellbore.Status.GAS-IDLE       | EDS.Wellbore.Status.GAS-IDLE       | Example for a complex mapping record from one source value to multiple property/value pairs.                  |-|
+
+
+[Back to TOC](#TOC)
+
+---
+
+## MarkerType:1.0.1
+
+MarkerType is now under PPDM governance (OPEN OSDU governance mode). The schema is patched to carry PPDM's description text. 
 
 ### Recommended MarkerType Values 
 
@@ -38,7 +72,7 @@ MarkerType is now under PPDM governance (OPEN OSDU governance mode).
 
 ---
 
-## RepresentationType
+## RepresentationType:1.0.0
 
 The description for code Regular2DGrid is corrected:
 
@@ -49,3 +83,4 @@ The description for code Regular2DGrid is corrected:
 [Back to TOC](#TOC)
 
 ---
+
