@@ -173,12 +173,12 @@ Guide.
 
 [12.1.3 Rock Image](../../../Guides/Chapters/12-RockAndFluidSampleAnalysis.md#1213-rockimage) in the Schema Usage Guide.
 
-##RockImage Schema
+## RockImage Schema
 The schema documentation for RockImage can be found
 [here](../../../E-R/work-product-component/RockImage.1.0.0.md). A RockImage record captures an image of a particular [RockSample](../../../E-R/master-data/RockSample.1.0.0.md). The rock image record 
 **_refers_** to a wellbore, a rock sample (preferred relationship) or coring event (optional relationship).
 
-####Below is a schema fragment of the RockImage .data block with example values 
+#### Below is a schema fragment of the RockImage .data block with example values 
 
 <details>
 
@@ -213,7 +213,7 @@ The schema documentation for RockImage can be found
 </details>
 
 
-####Below is a complete generated schema with example values
+#### Below is a complete generated schema with example values
 
 <details>
 
@@ -544,7 +544,7 @@ The schema documentation for RockImage can be found
 ```
 </details>
 
-##Example RockImages
+## Example RockImages
 Figure 3 below is an example 1 metre interval core photograph RockImage from the KKS1 wellbore. This RockImage is associated to the [RockSample.1.0.0-kks1-core2-2435.97-2437](record/RockSample.1.0.0-kks1-core2-2435.97-2437.json) RockSample record and to the [File.Image.JPEG-KKS1-CorePhoto](dataset/File.Image.JPEG-KKS1-CorePhoto.json)  dataset.
 #### Figure 3. 1-metre core photograph image
 ![1m Core Photograph Image](dataset/RockImage-kks1-CorePhoto-1m-Interval-2435.97-2437.jpg)
