@@ -561,6 +561,10 @@
   "osdu:wks:reference-data--ExternalCatalogNamespace:1.0.0": {
     "data.NameAlias[]": "nested"
   },
+  "osdu:wks:reference-data--ExternalReferenceValueMapping:1.0.0": {
+    "data.NameAlias[]": "nested",
+    "data.ComplexMappings[]": "flattened"
+  },
   "osdu:wks:reference-data--ExternalUnitOfMeasure:1.0.0": {
     "data.NameAlias[]": "nested"
   },
