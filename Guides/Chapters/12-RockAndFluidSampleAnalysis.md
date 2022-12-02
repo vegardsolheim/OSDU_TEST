@@ -20,11 +20,11 @@ relates to a [master-data--Coring](../../E-R/master-data/Coring.1.0.0.md). Corin
 (i.e., it includes the [AbstractProjectActivity](../../E-R/abstract/AbstractProjectActivity.1.0.0.md)). In case 4. the
 RockSample is not related to a Coring, neither to a Wellbore, but carries its own location in `data.SpatialLocation`
 
-The [work-product-component--RockSampleAnalysis](../../E-R/work-product-component/RockSampleAnalysis.1.1.0.md), a 
-specialized Activity including [AbstractWPCActivity](../../E-R/abstract/AbstractWPCActivity.1.0.0.md).
-RockSampleAnalysis holds analysis results relevant for data discovery. Detailed content is — as usual for
+The [work-product-component--RockSampleAnalysis](../../E-R/work-product-component/RockSampleAnalysis.1.1.0.md) and  [work-product-component--RockImage](../../E-R/work-product-component/RockImage.1.0.0.md) are 
+specialized activities including [AbstractWPCActivity](../../E-R/abstract/AbstractWPCActivity.1.0.0.md).
+RockSampleAnalysis and RockImage holds analysis results relevant for data discovery. Detailed content is — as usual for
 work-product-component — managed via the `data.Datasets[]` relationship to dataset records. Spreadsheets, CSV or PDF
-documents can hold the original analysis results.
+documents can hold the original analysis results, and JPEG and TIFF image files hold the images.
 
 The conceptual model is shown below
 
@@ -63,7 +63,7 @@ image types and associated datasets continues to grow.
 ### 12.1.4 Worked Examples
 
 The power and flexibility of the model is best explained in action. The 
-[WorkedExamples/RockSampleAnalysis](../../Examples/WorkedExamples/RockSampleAnalysis/README.md) uses public data to 
+[WorkedExamples/RockSampleAnalysis](../../Examples/WorkedExamples/RockSampleAnalysis/README.md) and [WorkedExamples/RockImage](../../Examples/WorkedExamples/RockImage/README.md) uses public data to 
 create example records.
 
 ---
