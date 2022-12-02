@@ -132,12 +132,12 @@ The type of drilling activity classes
 * The table below shows all 4 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--DrillingActivityClassType:`|Code|Name|Description|AttributionAuthority|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|
-|downtime|downtime|downtime|The activity was non productive time|WITSML|Workbook Published/DrillingActivityClassType.1.0.0.xlsx; commit SHA c2a15141.|2022-01-13T17:50:52+01:00|
-|planned|planned|planned|The activity was planned to have been performed|WITSML|Workbook Published/DrillingActivityClassType.1.0.0.xlsx; commit SHA c2a15141.|2022-01-13T17:50:52+01:00|
-|unknown|unknown|unknown|The value is not known. This value should not be used in normal situations. All reasonable attempts should be made to determine the appropriate value. Use of this value may result in rejection in some situations.|WITSML|Workbook Published/DrillingActivityClassType.1.0.0.xlsx; commit SHA c2a15141.|2022-01-13T17:50:52+01:00|
-|unplanned|unplanned|unplanned|The activity was not planned to have been performed|WITSML|Workbook Published/DrillingActivityClassType.1.0.0.xlsx; commit SHA c2a15141.|2022-01-13T17:50:52+01:00|
+|`id` with prefix `namespace:reference-data--DrillingActivityClassType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|downtime|downtime|downtime|-|The activity was non productive time|WITSML|Workbook Published/DrillingActivityClassType.1.0.0.xlsx; commit SHA c2a15141.|2022-01-13T17:50:52+01:00|
+|planned|planned|planned|-|The activity was planned to have been performed|WITSML|Workbook Published/DrillingActivityClassType.1.0.0.xlsx; commit SHA c2a15141.|2022-01-13T17:50:52+01:00|
+|unknown|unknown|unknown|-|The value is not known. This value should not be used in normal situations. All reasonable attempts should be made to determine the appropriate value. Use of this value may result in rejection in some situations.|WITSML|Workbook Published/DrillingActivityClassType.1.0.0.xlsx; commit SHA c2a15141.|2022-01-13T17:50:52+01:00|
+|unplanned|unplanned|unplanned|-|The activity was not planned to have been performed|WITSML|Workbook Published/DrillingActivityClassType.1.0.0.xlsx; commit SHA c2a15141.|2022-01-13T17:50:52+01:00|
 
 
  
@@ -149,6 +149,8 @@ The type of drilling activity classes
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [OperationsReport.1.0.0](../master-data/OperationsReport.1.0.0.md) | DrillActivity[].TypeActivityClassID | many (as array) |  |

@@ -122,12 +122,12 @@ The record's license state. Typical values are: "Proprietary", "Licensed", "Unli
 * The table below shows all 4 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--LicenseState:`|Code|Name|Description|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|
-|Licensed|Licensed|Licensed|The data usage is under control of a license agreement (owned by other)|Workbook Published/LicenseState.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|Open|Open|Open|The data is under control of an open licensing|Workbook Published/LicenseState.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|Proprietary|Proprietary|Proprietary|The data is owned by the company|Workbook Published/LicenseState.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|Unlicensed|Unlicensed|Unlicensed|The data is public - without any license usage right that apply|Workbook Published/LicenseState.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|`id` with prefix `namespace:reference-data--LicenseState:`|Code|Name|Alias|Description|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|
+|Licensed|Licensed|Licensed|-|The data usage is under control of a license agreement (owned by other)|Workbook Published/LicenseState.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|Open|Open|Open|-|The data is under control of an open licensing|Workbook Published/LicenseState.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|Proprietary|Proprietary|Proprietary|-|The data is owned by the company|Workbook Published/LicenseState.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|Unlicensed|Unlicensed|Unlicensed|-|The data is public - without any license usage right that apply|Workbook Published/LicenseState.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
 
 
  
@@ -139,6 +139,8 @@ The record's license state. Typical values are: "Proprietary", "Licensed", "Unli
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |

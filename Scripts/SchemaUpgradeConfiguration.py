@@ -2,6 +2,7 @@ import os
 import pathlib
 from typing import Union
 from Scripts.Utility import Utility
+from Scripts.Logger import Logger
 from Scripts.Constants import Constants
 from Scripts.Progress import Progress
 from Scripts.EntityDependencies import EntityDependencies
@@ -418,8 +419,10 @@ class SchemaUpgradeReferenceCatalog(object):
     def __save_wb(self):
         if self.__write_the_wb:
             self.__wb.save_wb()
+            Logger.log_error_or_warning(f'\nAttention: Please run the ManifestGenerator after committing '
+                                        f'{self.__wb.xls_path}.\n')
         else:
-            print(f'No update required for {self.__wb.xls_path}')
+            Logger.log_error_or_warning(f'\nNo manifest update required for {self.__wb.xls_path}.\n')
 
 
 if __name__ == '__main__':

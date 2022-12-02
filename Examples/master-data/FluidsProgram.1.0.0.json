@@ -192,7 +192,7 @@
                   "FluidPropertyFacetNameID": "namespace:reference-data--FluidPropertyFacetName:Measured:",
                   "FluidPropertyValue": 12345.6,
                   "FluidPropertyUnit": "namespace:reference-data--UnitOfMeasure:m:",
-                  "MeasuredPropertyID": "namespace:reference-data--UnitQuantity:API%20neutron:"
+                  "MeasuredPropertyID": "namespace:reference-data--UnitQuantity:length:"
                 }
               ]
             }

@@ -132,10 +132,10 @@ The Method used to calculate or measure bottomhole pressure during perforation j
 * The table below shows all 2 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--BottomHolePressureType:`|Code|Name|Description|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|
-|Calculated|Calculated|Calculated|Bottom hole pressure was calculated using Mud Weight and TVD.|Workbook Published/BottomHolePressureType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|Gauge|Gauge|Gauge|Bottom hole pressure was measured by a downhole gauge.|Workbook Published/BottomHolePressureType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|`id` with prefix `namespace:reference-data--BottomHolePressureType:`|Code|Name|Alias|Description|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|
+|Calculated|Calculated|Calculated|-|Bottom hole pressure was calculated using Mud Weight and TVD.|Workbook Published/BottomHolePressureType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|Gauge|Gauge|Gauge|-|Bottom hole pressure was measured by a downhole gauge.|Workbook Published/BottomHolePressureType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
 
 
  
@@ -147,6 +147,8 @@ The Method used to calculate or measure bottomhole pressure during perforation j
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PerforationInterval.1.0.0](../master-data/PerforationInterval.1.0.0.md) | BHPressureTypeID | one |  |

@@ -132,11 +132,11 @@ The Perforating Gun Category used in a perforation interval.
 * The table below shows all 3 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--PerforationGunCarrierCategory:`|Code|Name|Description|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|
-|Expendable|Expendable|Expendable|Expendable or non-retrievable guns have charges that are exposed to well fluids and pressures run on a strip or link carrier. When the gun is fired, the charges and mounting assembly are left as debris in the hole (Expendable).|Workbook Published/PerforationGunCarrierCategory.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|Retrievable|Retrievable|Retrievable|Exposed or hollow carrier perforation gun carrier which can be retrieved to surface after firing.|Workbook Published/PerforationGunCarrierCategory.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|Semiexpendable|Semiexpendable|Semiexpendable|Semiexpandable charges in sealed cases are secured on a retrievable wire carrier or metal bar.|Workbook Published/PerforationGunCarrierCategory.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|`id` with prefix `namespace:reference-data--PerforationGunCarrierCategory:`|Code|Name|Alias|Description|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|
+|Expendable|Expendable|Expendable|-|Expendable or non-retrievable guns have charges that are exposed to well fluids and pressures run on a strip or link carrier. When the gun is fired, the charges and mounting assembly are left as debris in the hole (Expendable).|Workbook Published/PerforationGunCarrierCategory.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|Retrievable|Retrievable|Retrievable|-|Exposed or hollow carrier perforation gun carrier which can be retrieved to surface after firing.|Workbook Published/PerforationGunCarrierCategory.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|Semiexpendable|Semiexpendable|Semiexpendable|-|Semiexpandable charges in sealed cases are secured on a retrievable wire carrier or metal bar.|Workbook Published/PerforationGunCarrierCategory.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
 
 
  
@@ -148,6 +148,8 @@ The Perforating Gun Category used in a perforation interval.
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PerforationInterval.1.0.0](../master-data/PerforationInterval.1.0.0.md) | GunCarrierCategoryTypeID | one |  |

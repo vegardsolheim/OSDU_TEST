@@ -132,14 +132,14 @@ The Perforating Gun Charge Shape used in a perforation interval.
 * The table below shows all 6 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--PerforationGunChargeShape:`|Code|Name|Description|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|
-|BigHole|BigHole|Big Hole|Big Hole charges produce larger hole size to maximise area open to flow.|Workbook Published/PerforationGunChargeShape.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|DeepPenetrating|DeepPenetrating|Deep Penetrating|Deep Penetrating charges shoot deep into the formation.|Workbook Published/PerforationGunChargeShape.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|EqualHole|EqualHole|Equal Hole|Equal Hole charges have the same uniform casing entry hole diameter independent of shot phasing and gun positioning.|Workbook Published/PerforationGunChargeShape.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|GoodHole|GoodHole|Good Hole|Good Hole charges balance penetration and hole size.|Workbook Published/PerforationGunChargeShape.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|Puncher|Puncher|Puncher|Puncher or circulation charges to establish circulation.|Workbook Published/PerforationGunChargeShape.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|RectangularSlot|RectangularSlot|Rectangular Slot|Rectangular Slot charges create rectangular slots in casing with no penetration into formation.|Workbook Published/PerforationGunChargeShape.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|`id` with prefix `namespace:reference-data--PerforationGunChargeShape:`|Code|Name|Alias|Description|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|
+|BigHole|BigHole|Big Hole|-|Big Hole charges produce larger hole size to maximise area open to flow.|Workbook Published/PerforationGunChargeShape.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|DeepPenetrating|DeepPenetrating|Deep Penetrating|-|Deep Penetrating charges shoot deep into the formation.|Workbook Published/PerforationGunChargeShape.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|EqualHole|EqualHole|Equal Hole|-|Equal Hole charges have the same uniform casing entry hole diameter independent of shot phasing and gun positioning.|Workbook Published/PerforationGunChargeShape.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|GoodHole|GoodHole|Good Hole|-|Good Hole charges balance penetration and hole size.|Workbook Published/PerforationGunChargeShape.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|Puncher|Puncher|Puncher|-|Puncher or circulation charges to establish circulation.|Workbook Published/PerforationGunChargeShape.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|RectangularSlot|RectangularSlot|Rectangular Slot|-|Rectangular Slot charges create rectangular slots in casing with no penetration into formation.|Workbook Published/PerforationGunChargeShape.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
 
 
  
@@ -151,6 +151,8 @@ The Perforating Gun Charge Shape used in a perforation interval.
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PerforationInterval.1.0.0](../master-data/PerforationInterval.1.0.0.md) | ChargeShapeID | one |  |

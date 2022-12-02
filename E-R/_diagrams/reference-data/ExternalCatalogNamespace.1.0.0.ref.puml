@@ -29,6 +29,9 @@ left to right direction
 class "ExternalCatalogNamespace" <<reference-data>>
 package "reference-data Entities" as ReferenceData <<frame>>
 {
+class "ExternalReferenceValueMapping" <<reference-data>> {
+NamespaceID
+}
 class "ExternalUnitOfMeasure" <<reference-data>> {
 NamespaceID
 }

@@ -122,10 +122,10 @@ Type of algorithm used to derive velocities such as Stacking NMO, Tomography.
 * The table below shows all 2 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--VelocityAnalysisMethod:`|Code|Name|Description|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|
-|NMO|NMO|NMO|Indicates that the velocity analysis method uses NMO (Normal Moveout)|Workbook Published/VelocityAnalysisMethod.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|Tomography|Tomography|Tomography|Indicates that the velocity analysis method uses Tomography|Workbook Published/VelocityAnalysisMethod.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|`id` with prefix `namespace:reference-data--VelocityAnalysisMethod:`|Code|Name|Alias|Description|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|
+|NMO|NMO|NMO|-|Indicates that the velocity analysis method uses NMO (Normal Moveout)|Workbook Published/VelocityAnalysisMethod.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|Tomography|Tomography|Tomography|-|Indicates that the velocity analysis method uses Tomography|Workbook Published/VelocityAnalysisMethod.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
 
 
  
@@ -137,6 +137,8 @@ Type of algorithm used to derive velocities such as Stacking NMO, Tomography.
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |

@@ -132,84 +132,84 @@ The Perforating Gun Carrier Model used in a perforation interval.
 * The table below shows all 76 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--PerforationGunCarrierModel:`|Code|Name|Description|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|
-|38C-CleanPACK-HMX-HSD|38C-CleanPACK-HMX-HSD|38C CleanPACK, HMX, HSD|38C CleanPACK, HMX, HSD|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|38CCleanPACK-RDX-HSD|38CCleanPACK-RDX-HSD|38C CleanPACK, RDX, HSD|38C CleanPACK, RDX, HSD|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|AlphaJet4202|AlphaJet4202|Alpha Jet 4202|Alpha Jet 4202|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|AlphaJet4207|AlphaJet4207|Alpha Jet 4207|Alpha Jet 4207|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|AlphaJet4209|AlphaJet4209|Alpha Jet 4209|Alpha Jet 4209|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|BarDi-Kone|BarDi-Kone|Bar Di-Kone|Bar Di-Kone|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|BHCharge|BHCharge|BH Charge|Big Hole Charge|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|BlueJet|BlueJet|Blue Jet|Blue Jet|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|BurrfreeGun|BurrfreeGun|Burrfree Gun|Burrfree Gun|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|CapsuleGun|CapsuleGun|Capsule Gun|Capsule Gun|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|CarrierBigHole|CarrierBigHole|Carrier Big Hole|Carrier Big Hole|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|CarrierHollowSteel|CarrierHollowSteel|Carrier Hollow Steel|Carrier Hollow Steel|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|Carrier|Carrier|Carrier|Carrier|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|CasedHoleFormationTester|CasedHoleFormationTester|Cased Hole Formation Tester|Cased Hole Formation Tester|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|ChemicalCutter|ChemicalCutter|Chemical Cutter|Chemical Cutter|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|Connex|Connex|Connex|Connex|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|D.P.II|D.P.II|D.P. II|D.P. II|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|D.P.Posi-Jet|D.P.Posi-Jet|D.P. Posi-Jet|D.P. Posi-Jet|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|DeepPenetrating|DeepPenetrating|Deep Penetrating|Deep Penetrating|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|DML-XXIII|DML-XXIII|DML XXIII|DML XXIII|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|DominatorGun|DominatorGun|Dominator Gun|Dominator Gun|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|DynaCap|DynaCap|Dyna Cap|Dyna Cap|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|DynaStrip|DynaStrip|Dyna Strip|Dyna Strip|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|EnerjetII|EnerjetII|Enerjet II|Enerjet II|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|Enerjet|Enerjet|Enerjet|Enerjet|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|Flojet|Flojet|Flojet|Flojet|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|HighShotDensityGun|HighShotDensityGun|High Shot Density Gun|High Shot Density Gun|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|HollowCarrierGun|HollowCarrierGun|Hollow Carrier Gun|Hollow Carrier Gun|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|HSC-X-PML|HSC-X-PML|Hollow Steel Carrier X PML|Hollow Steel Carrier X PML|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|HSC-XXIII-PML|HSC-XXIII-PML|Hollow Steel Carrier XXIII PML|Hollow Steel Carrier XXIII PML|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|HyperdomeII|HyperdomeII|Hyperdome II|Hyperdome II|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|Hyperjet-III|Hyperjet-III|Hyperjet III|Hyperjet III|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|Hyperjet-II|Hyperjet-II|Hyperjet II|Hyperjet II|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|Hyperjet|Hyperjet|Hyperjet|Hyperjet|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|JUMBO-II-Jet|JUMBO-II-Jet|JUMBO II Jet|JUMBO II Jet|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|MechanicalTubingPunch|MechanicalTubingPunch|Mechanical Tubing Punch|Mechanical Tubing Punch|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|NCFV-JumboJet|NCFV-JumboJet|NCF V Jumbo Jet|NCF V Jumbo Jet|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|Omega|Omega|Omega|Omega|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|Omnikone|Omnikone|Omnikone|Omnikone|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|PivotGun|PivotGun|Pivot Gun|Pivot Gun|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|Powerflow2306-HMX-HSD|Powerflow2306-HMX-HSD|Powerflow 2306, HMX, HSD|Powerflow 2306, HMX, HSD|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|PowerGun|PowerGun|Power Gun|Power Gun|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|Powerjet1606-HMX-HSD|Powerjet1606-HMX-HSD|Powerjet 1606, HMX, HSD|Powerjet 1606, HMX, HSD|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|Powerjet2006-HMX-HSD|Powerjet2006-HMX-HSD|Powerjet 2006, HMX, HSD|Powerjet 2006, HMX, HSD|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|Powerjet2306-HMX-HSD|Powerjet2306-HMX-HSD|Powerjet 2306, HMX, HSD|Powerjet 2306, HMX, HSD|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|Powerjet2506-HMX-HSD|Powerjet2506-HMX-HSD|Powerjet 2506, HMX, HSD|Powerjet 2506, HMX, HSD|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|Powerjet2906-HMX-HSD|Powerjet2906-HMX-HSD|Powerjet 2906, HMX, HSD|Powerjet 2906, HMX, HSD|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|Powerjet3406-HMX-HSD|Powerjet3406-HMX-HSD|Powerjet 3406, HMX, HSD|Powerjet 3406, HMX, HSD|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|Powerjet4505-HMX-HSD|Powerjet4505-HMX-HSD|Powerjet 4505, HMX, HSD|Powerjet 4505, HMX, HSD|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|PowerjetNova3406|PowerjetNova3406|Powerjet Nova 3406|Powerjet Nova 3406|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|PowerjetOmega2006-HMX-HSD|PowerjetOmega2006-HMX-HSD|Powerjet Omega 2006, HMX, HSD|Powerjet Omega 2006, HMX, HSD|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|PowerjetOmega2906-HMX-HSD|PowerjetOmega2906-HMX-HSD|Powerjet Omega 2906, HMX, HSD|Powerjet Omega 2906, HMX, HSD|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|PowerjetOmega3506-HMX-HSD-Gas|PowerjetOmega3506-HMX-HSD-Gas|Powerjet Omega 3506, HMX, HSD (Gas)|Powerjet Omega 3506, HMX, HSD (Gas)|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|PowerjetOmega3506-HMX-HSD|PowerjetOmega3506-HMX-HSD|Powerjet Omega 3506, HMX, HSD|Powerjet Omega 3506, HMX, HSD|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|PowerjetOmega4512-HMX-HSD|PowerjetOmega4512-HMX-HSD|Powerjet Omega 4512, HMX, HSD|Powerjet Omega 4512, HMX, HSD|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|PowerSpiralEJ-HMX-Powerspiral|PowerSpiralEJ-HMX-Powerspiral|PowerSpiral EJ, HMX, Powerspiral|PowerSpiral EJ, HMX, Powerspiral|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|Predator|Predator|Predator|Predator|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|PuncherGun|PuncherGun|Puncher Gun|Puncher Gun|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|RadioActiveBulletGun|RadioActiveBulletGun|Radio Active Bullet Gun|Radio Active Bullet Gun|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|RTG-PML-RC|RTG-PML-RC|RTG PML RC|Retrievable Tubing Gun PML RC|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|RTG-PML|RTG-PML|RTG PML|Retrievable Tubing Gun PML|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|ScallopBigHole|ScallopBigHole|Scallop Big Hole|Scallop Big Hole|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|Scallop|Scallop|Scallop|Scallop|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|ShogunStrip|ShogunStrip|Shogun Strip|Shogun Strip|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|Silverjet|Silverjet|Silverjet|Silverjet|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|Slimkone|Slimkone|Slimkone|Slimkone|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|SMM|SMM|SMM|SMM|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|SSB-BH|SSB-BH|SSB Big Hole|SSB Big Hole|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|SSB-III|SSB-III|SSB III|SSB III|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|SSB-II|SSB-II|SSB II|SSB II|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|Stripjet|Stripjet|Stripjet|Stripjet|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|TrueJetDML|TrueJetDML|True Jet DML|True Jet DML|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|TubingConveyedGunTypeUnknown|TubingConveyedGunTypeUnknown|Tubing Conveyed Gun Type Unknown|Tubing Conveyed Gun Type Unknown|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|Ultrajet25A|Ultrajet25A|Ultrajet 25A|Ultrajet 25A|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|Unijet|Unijet|Unijet|Unijet|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|UnknownJetType|UnknownJetType|Unknown Jet Type|Unknown Jet Type|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|`id` with prefix `namespace:reference-data--PerforationGunCarrierModel:`|Code|Name|Alias|Description|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|
+|38C-CleanPACK-HMX-HSD|38C-CleanPACK-HMX-HSD|38C CleanPACK, HMX, HSD|-|38C CleanPACK, HMX, HSD|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|38CCleanPACK-RDX-HSD|38CCleanPACK-RDX-HSD|38C CleanPACK, RDX, HSD|-|38C CleanPACK, RDX, HSD|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|AlphaJet4202|AlphaJet4202|Alpha Jet 4202|-|Alpha Jet 4202|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|AlphaJet4207|AlphaJet4207|Alpha Jet 4207|-|Alpha Jet 4207|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|AlphaJet4209|AlphaJet4209|Alpha Jet 4209|-|Alpha Jet 4209|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|BarDi-Kone|BarDi-Kone|Bar Di-Kone|-|Bar Di-Kone|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|BHCharge|BHCharge|BH Charge|-|Big Hole Charge|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|BlueJet|BlueJet|Blue Jet|-|Blue Jet|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|BurrfreeGun|BurrfreeGun|Burrfree Gun|-|Burrfree Gun|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|CapsuleGun|CapsuleGun|Capsule Gun|-|Capsule Gun|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|CarrierBigHole|CarrierBigHole|Carrier Big Hole|-|Carrier Big Hole|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|CarrierHollowSteel|CarrierHollowSteel|Carrier Hollow Steel|-|Carrier Hollow Steel|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|Carrier|Carrier|Carrier|-|Carrier|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|CasedHoleFormationTester|CasedHoleFormationTester|Cased Hole Formation Tester|-|Cased Hole Formation Tester|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|ChemicalCutter|ChemicalCutter|Chemical Cutter|-|Chemical Cutter|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|Connex|Connex|Connex|-|Connex|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|D.P.II|D.P.II|D.P. II|-|D.P. II|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|D.P.Posi-Jet|D.P.Posi-Jet|D.P. Posi-Jet|-|D.P. Posi-Jet|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|DeepPenetrating|DeepPenetrating|Deep Penetrating|-|Deep Penetrating|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|DML-XXIII|DML-XXIII|DML XXIII|-|DML XXIII|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|DominatorGun|DominatorGun|Dominator Gun|-|Dominator Gun|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|DynaCap|DynaCap|Dyna Cap|-|Dyna Cap|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|DynaStrip|DynaStrip|Dyna Strip|-|Dyna Strip|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|EnerjetII|EnerjetII|Enerjet II|-|Enerjet II|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|Enerjet|Enerjet|Enerjet|-|Enerjet|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|Flojet|Flojet|Flojet|-|Flojet|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|HighShotDensityGun|HighShotDensityGun|High Shot Density Gun|-|High Shot Density Gun|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|HollowCarrierGun|HollowCarrierGun|Hollow Carrier Gun|-|Hollow Carrier Gun|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|HSC-X-PML|HSC-X-PML|Hollow Steel Carrier X PML|-|Hollow Steel Carrier X PML|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|HSC-XXIII-PML|HSC-XXIII-PML|Hollow Steel Carrier XXIII PML|-|Hollow Steel Carrier XXIII PML|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|HyperdomeII|HyperdomeII|Hyperdome II|-|Hyperdome II|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|Hyperjet-III|Hyperjet-III|Hyperjet III|-|Hyperjet III|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|Hyperjet-II|Hyperjet-II|Hyperjet II|-|Hyperjet II|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|Hyperjet|Hyperjet|Hyperjet|-|Hyperjet|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|JUMBO-II-Jet|JUMBO-II-Jet|JUMBO II Jet|-|JUMBO II Jet|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|MechanicalTubingPunch|MechanicalTubingPunch|Mechanical Tubing Punch|-|Mechanical Tubing Punch|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|NCFV-JumboJet|NCFV-JumboJet|NCF V Jumbo Jet|-|NCF V Jumbo Jet|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|Omega|Omega|Omega|-|Omega|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|Omnikone|Omnikone|Omnikone|-|Omnikone|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|PivotGun|PivotGun|Pivot Gun|-|Pivot Gun|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|Powerflow2306-HMX-HSD|Powerflow2306-HMX-HSD|Powerflow 2306, HMX, HSD|-|Powerflow 2306, HMX, HSD|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|PowerGun|PowerGun|Power Gun|-|Power Gun|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|Powerjet1606-HMX-HSD|Powerjet1606-HMX-HSD|Powerjet 1606, HMX, HSD|-|Powerjet 1606, HMX, HSD|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|Powerjet2006-HMX-HSD|Powerjet2006-HMX-HSD|Powerjet 2006, HMX, HSD|-|Powerjet 2006, HMX, HSD|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|Powerjet2306-HMX-HSD|Powerjet2306-HMX-HSD|Powerjet 2306, HMX, HSD|-|Powerjet 2306, HMX, HSD|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|Powerjet2506-HMX-HSD|Powerjet2506-HMX-HSD|Powerjet 2506, HMX, HSD|-|Powerjet 2506, HMX, HSD|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|Powerjet2906-HMX-HSD|Powerjet2906-HMX-HSD|Powerjet 2906, HMX, HSD|-|Powerjet 2906, HMX, HSD|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|Powerjet3406-HMX-HSD|Powerjet3406-HMX-HSD|Powerjet 3406, HMX, HSD|-|Powerjet 3406, HMX, HSD|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|Powerjet4505-HMX-HSD|Powerjet4505-HMX-HSD|Powerjet 4505, HMX, HSD|-|Powerjet 4505, HMX, HSD|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|PowerjetNova3406|PowerjetNova3406|Powerjet Nova 3406|-|Powerjet Nova 3406|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|PowerjetOmega2006-HMX-HSD|PowerjetOmega2006-HMX-HSD|Powerjet Omega 2006, HMX, HSD|-|Powerjet Omega 2006, HMX, HSD|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|PowerjetOmega2906-HMX-HSD|PowerjetOmega2906-HMX-HSD|Powerjet Omega 2906, HMX, HSD|-|Powerjet Omega 2906, HMX, HSD|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|PowerjetOmega3506-HMX-HSD-Gas|PowerjetOmega3506-HMX-HSD-Gas|Powerjet Omega 3506, HMX, HSD (Gas)|-|Powerjet Omega 3506, HMX, HSD (Gas)|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|PowerjetOmega3506-HMX-HSD|PowerjetOmega3506-HMX-HSD|Powerjet Omega 3506, HMX, HSD|-|Powerjet Omega 3506, HMX, HSD|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|PowerjetOmega4512-HMX-HSD|PowerjetOmega4512-HMX-HSD|Powerjet Omega 4512, HMX, HSD|-|Powerjet Omega 4512, HMX, HSD|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|PowerSpiralEJ-HMX-Powerspiral|PowerSpiralEJ-HMX-Powerspiral|PowerSpiral EJ, HMX, Powerspiral|-|PowerSpiral EJ, HMX, Powerspiral|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|Predator|Predator|Predator|-|Predator|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|PuncherGun|PuncherGun|Puncher Gun|-|Puncher Gun|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|RadioActiveBulletGun|RadioActiveBulletGun|Radio Active Bullet Gun|-|Radio Active Bullet Gun|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|RTG-PML-RC|RTG-PML-RC|RTG PML RC|-|Retrievable Tubing Gun PML RC|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|RTG-PML|RTG-PML|RTG PML|-|Retrievable Tubing Gun PML|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|ScallopBigHole|ScallopBigHole|Scallop Big Hole|-|Scallop Big Hole|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|Scallop|Scallop|Scallop|-|Scallop|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|ShogunStrip|ShogunStrip|Shogun Strip|-|Shogun Strip|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|Silverjet|Silverjet|Silverjet|-|Silverjet|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|Slimkone|Slimkone|Slimkone|-|Slimkone|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|SMM|SMM|SMM|-|SMM|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|SSB-BH|SSB-BH|SSB Big Hole|-|SSB Big Hole|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|SSB-III|SSB-III|SSB III|-|SSB III|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|SSB-II|SSB-II|SSB II|-|SSB II|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|Stripjet|Stripjet|Stripjet|-|Stripjet|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|TrueJetDML|TrueJetDML|True Jet DML|-|True Jet DML|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|TubingConveyedGunTypeUnknown|TubingConveyedGunTypeUnknown|Tubing Conveyed Gun Type Unknown|-|Tubing Conveyed Gun Type Unknown|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|Ultrajet25A|Ultrajet25A|Ultrajet 25A|-|Ultrajet 25A|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|Unijet|Unijet|Unijet|-|Unijet|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|UnknownJetType|UnknownJetType|Unknown Jet Type|-|Unknown Jet Type|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
 
 
  
@@ -221,6 +221,8 @@ The Perforating Gun Carrier Model used in a perforation interval.
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PerforationInterval.1.0.0](../master-data/PerforationInterval.1.0.0.md) | GunCarrierModelID | one |  |

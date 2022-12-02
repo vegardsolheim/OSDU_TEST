@@ -132,20 +132,20 @@ Type of fluid in wellbore at time of perforation job.
 * The table below shows all 12 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--AnnularFluidType:`|Code|Name|Description|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|
-|CaBr|CaBr|CaBr|Calcium Bromide|Workbook Published/AnnularFluidType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|CaCl2-Water|CaCl2-Water|CaCl2 Water|Calcium Chloride Water|Workbook Published/AnnularFluidType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|CO2-DryHole|CO2-DryHole|CO2 (Dry Hole)|Carbon Dioxide (Dry Hole)|Workbook Published/AnnularFluidType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|CrudeOil|CrudeOil|Crude Oil|Crude Oil|Workbook Published/AnnularFluidType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|Diesel|Diesel|Diesel|Diesel|Workbook Published/AnnularFluidType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|DrillingMud-Oil|DrillingMud-Oil|Drilling Mud (Oil)|Drilling Mud (Oil)|Workbook Published/AnnularFluidType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|DrillingMud-Water|DrillingMud-Water|Drilling Mud (Water)|Drilling Mud (Water)|Workbook Published/AnnularFluidType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|Fresh-Water|Fresh-Water|Fresh Water|Fresh Water|Workbook Published/AnnularFluidType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|KCl-Water|KCl-Water|KCl Water|Potassium Chloride Water|Workbook Published/AnnularFluidType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|NaCl-Water|NaCl-Water|NaCl Water|Sodium Chloride (Salt) Water|Workbook Published/AnnularFluidType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|Produced-Water|Produced-Water|Produced Water|Produced Water|Workbook Published/AnnularFluidType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|ZnBr|ZnBr|ZnBr|Zinc Bromide|Workbook Published/AnnularFluidType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|`id` with prefix `namespace:reference-data--AnnularFluidType:`|Code|Name|Alias|Description|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|
+|CaBr|CaBr|CaBr|-|Calcium Bromide|Workbook Published/AnnularFluidType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|CaCl2-Water|CaCl2-Water|CaCl2 Water|-|Calcium Chloride Water|Workbook Published/AnnularFluidType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|CO2-DryHole|CO2-DryHole|CO2 (Dry Hole)|-|Carbon Dioxide (Dry Hole)|Workbook Published/AnnularFluidType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|CrudeOil|CrudeOil|Crude Oil|-|Crude Oil|Workbook Published/AnnularFluidType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|Diesel|Diesel|Diesel|-|Diesel|Workbook Published/AnnularFluidType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|DrillingMud-Oil|DrillingMud-Oil|Drilling Mud (Oil)|-|Drilling Mud (Oil)|Workbook Published/AnnularFluidType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|DrillingMud-Water|DrillingMud-Water|Drilling Mud (Water)|-|Drilling Mud (Water)|Workbook Published/AnnularFluidType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|Fresh-Water|Fresh-Water|Fresh Water|-|Fresh Water|Workbook Published/AnnularFluidType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|KCl-Water|KCl-Water|KCl Water|-|Potassium Chloride Water|Workbook Published/AnnularFluidType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|NaCl-Water|NaCl-Water|NaCl Water|-|Sodium Chloride (Salt) Water|Workbook Published/AnnularFluidType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|Produced-Water|Produced-Water|Produced Water|-|Produced Water|Workbook Published/AnnularFluidType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|ZnBr|ZnBr|ZnBr|-|Zinc Bromide|Workbook Published/AnnularFluidType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
 
 
  
@@ -157,6 +157,8 @@ Type of fluid in wellbore at time of perforation job.
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PerforationJob.1.0.0](../master-data/PerforationJob.1.0.0.md) | AnnulusFluidTypeID | one |  |

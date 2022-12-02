@@ -84,7 +84,7 @@
         "MarkerID": "f3b7116a-09ee-4d55-b92f-09864e811cd5",
         "MarkerMeasuredDepth": 3752.0,
         "MarkerSubSeaVerticalDepth": 3733.93,
-        "MarkerTypeID": "partition-id:reference-data--MarkerType:LithoStratigraphy:",
+        "MarkerTypeID": "partition-id:reference-data--MarkerType:Lithostratigraphy:",
         "FeatureTypeID": "partition-id:reference-data--FeatureType:Top:",
         "FeatureName": "Rødby",
         "InterpretationID": "partition-id:work-product-component--HorizonInterpretation:Top-Roedby-:"
@@ -94,7 +94,7 @@
         "MarkerID": "816ee728-f026-4f7e-9594-146d3d41b274",
         "MarkerMeasuredDepth": 3867.0,
         "MarkerSubSeaVerticalDepth": 3848.92,
-        "MarkerTypeID": "partition-id:reference-data--MarkerType:LithoStratigraphy:",
+        "MarkerTypeID": "partition-id:reference-data--MarkerType:Lithostratigraphy:",
         "FeatureTypeID": "partition-id:reference-data--FeatureType:Top:",
         "FeatureName": "Sola",
         "InterpretationID": "partition-id:work-product-component--HorizonInterpretation:Top-Sola-:"
@@ -104,7 +104,7 @@
         "MarkerID": "6ceea2d0-6238-4d65-bc87-8bc183e03180",
         "MarkerMeasuredDepth": 3895.0,
         "MarkerSubSeaVerticalDepth": 3876.91,
-        "MarkerTypeID": "partition-id:reference-data--MarkerType:LithoStratigraphy:",
+        "MarkerTypeID": "partition-id:reference-data--MarkerType:Lithostratigraphy:",
         "FeatureTypeID": "partition-id:reference-data--FeatureType:Top:",
         "FeatureName": "Åsgard",
         "InterpretationID": "partition-id:work-product-component--HorizonInterpretation:Top-Aasgard-:"
@@ -114,7 +114,7 @@
         "MarkerID": "a580a3bb-c2db-4845-bbc1-050b417307c0",
         "MarkerMeasuredDepth": 4049.0,
         "MarkerSubSeaVerticalDepth": 4030.90,
-        "MarkerTypeID": "partition-id:reference-data--MarkerType:LithoStratigraphy:",
+        "MarkerTypeID": "partition-id:reference-data--MarkerType:Lithostratigraphy:",
         "FeatureTypeID": "partition-id:reference-data--FeatureType:Top:",
         "FeatureName": "Draupne",
         "InterpretationID": "partition-id:work-product-component--HorizonInterpretation:Top-Draupne-:"
@@ -124,7 +124,7 @@
         "MarkerID": "7699229b-36e8-4aed-884f-a1e844e5b9d7",
         "MarkerMeasuredDepth": 4502.0,
         "MarkerSubSeaVerticalDepth": 4483.85,
-        "MarkerTypeID": "partition-id:reference-data--MarkerType:LithoStratigraphy:",
+        "MarkerTypeID": "partition-id:reference-data--MarkerType:Lithostratigraphy:",
         "FeatureTypeID": "partition-id:reference-data--FeatureType:Top:",
         "FeatureName": "Heather",
         "InterpretationID": "partition-id:work-product-component--HorizonInterpretation:Top-Heather-:"
@@ -134,7 +134,7 @@
         "MarkerID": "a2be6ed2-c5dd-4d79-8bc7-a216ca133603",
         "MarkerMeasuredDepth": 4607.0,
         "MarkerSubSeaVerticalDepth": 4588.84,
-        "MarkerTypeID": "partition-id:reference-data--MarkerType:LithoStratigraphy:",
+        "MarkerTypeID": "partition-id:reference-data--MarkerType:Lithostratigraphy:",
         "FeatureTypeID": "partition-id:reference-data--FeatureType:Top:",
         "FeatureName": "Hugin",
         "InterpretationID": "partition-id:work-product-component--HorizonInterpretation:Top-Hugin-:"
@@ -144,7 +144,7 @@
         "MarkerID": "435a81c8-0e48-4ed7-b9d7-16966b35c3f5",
         "MarkerMeasuredDepth": 4793.0,
         "MarkerSubSeaVerticalDepth": 4774.82,
-        "MarkerTypeID": "partition-id:reference-data--MarkerType:LithoStratigraphy:",
+        "MarkerTypeID": "partition-id:reference-data--MarkerType:Lithostratigraphy:",
         "FeatureTypeID": "partition-id:reference-data--FeatureType:Top:",
         "FeatureName": "Sleipner",
         "InterpretationID": "partition-id:work-product-component--HorizonInterpretation:Top-Sleipner-:"

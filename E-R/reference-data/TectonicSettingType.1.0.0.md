@@ -122,15 +122,15 @@ Reference object to offer a list of values to describe the Tectonic Setting - wh
 * The table below shows all 7 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--TectonicSettingType:`|Code|Name|Description|AttributionAuthority|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|
-|Compressional|Compressional|Compressional|Dataset computed within a compressional tectonic context|OSDU|Workbook Published/TectonicSettingType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|Extensional|Extensional|Extensional|Dataset computed within an extensional tectonic context|OSDU|Workbook Published/TectonicSettingType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|Inversion|Inversion|Inversion|Dataset computed within a inversion tectonic context|OSDU|Workbook Published/TectonicSettingType.1.0.0.xlsx; commit SHA 8553c83d.|2021-07-30T08:33:57+02:00|
-|SaltTectonics|SaltTectonics|Salt Tectonics|Dataset computed within a salt-tectonic context|OSDU|Workbook Published/TectonicSettingType.1.0.0.xlsx; commit SHA 8553c83d.|2021-07-30T08:33:57+02:00|
-|StrikeSlip|StrikeSlip|Strike Slip|Dataset computed within a StrikeSlip tectonic context|OSDU|Workbook Published/TectonicSettingType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|Transpressional|Transpressional|Transpressional|Dataset computed within a transpressional tectonic context|OSDU|Workbook Published/TectonicSettingType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|Transtensional|Transtensional|Transtensional|Dataset computed within a transtensional tectonic context|OSDU|Workbook Published/TectonicSettingType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|`id` with prefix `namespace:reference-data--TectonicSettingType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|Compressional|Compressional|Compressional|-|Dataset computed within a compressional tectonic context|OSDU|Workbook Published/TectonicSettingType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|Extensional|Extensional|Extensional|-|Dataset computed within an extensional tectonic context|OSDU|Workbook Published/TectonicSettingType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|Inversion|Inversion|Inversion|-|Dataset computed within a inversion tectonic context|OSDU|Workbook Published/TectonicSettingType.1.0.0.xlsx; commit SHA 8553c83d.|2021-07-30T08:33:57+02:00|
+|SaltTectonics|SaltTectonics|Salt Tectonics|-|Dataset computed within a salt-tectonic context|OSDU|Workbook Published/TectonicSettingType.1.0.0.xlsx; commit SHA 8553c83d.|2021-07-30T08:33:57+02:00|
+|StrikeSlip|StrikeSlip|Strike Slip|-|Dataset computed within a StrikeSlip tectonic context|OSDU|Workbook Published/TectonicSettingType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|Transpressional|Transpressional|Transpressional|-|Dataset computed within a transpressional tectonic context|OSDU|Workbook Published/TectonicSettingType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|Transtensional|Transtensional|Transtensional|-|Dataset computed within a transtensional tectonic context|OSDU|Workbook Published/TectonicSettingType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
 
 
  
@@ -142,6 +142,8 @@ Reference object to offer a list of values to describe the Tectonic Setting - wh
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PPFGDataset.1.0.0](../work-product-component/PPFGDataset.1.0.0.md) | TectonicSetting | one |  |

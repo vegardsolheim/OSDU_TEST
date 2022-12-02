@@ -132,11 +132,11 @@ The classification of an IsolatedInterval (aka. Completion). Values are CasedHol
 * The table below shows all 3 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--IsolatedIntervalType:`|Code|Name|NameAlias[].AliasName|Description|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|
-|CasedHole.FullString|CasedHole.FullString|CasedHole, FullString|FS|Completion by Cased Hole, Full String.|Workbook Published/IsolatedIntervalType.1.0.0.xlsx; commit SHA c28000e6.|2022-09-14T11:28:34+02:00|
-|CasedHole.ProductionLiner|CasedHole.ProductionLiner|CasedHole, ProductionLiner|PL|Completion by Cased Hole with Production Liner.|Workbook Published/IsolatedIntervalType.1.0.0.xlsx; commit SHA c28000e6.|2022-09-14T11:28:34+02:00|
-|OpenHole|OpenHole|OpenHole|OH|Open-hole completion.|Workbook Published/IsolatedIntervalType.1.0.0.xlsx; commit SHA c28000e6.|2022-09-14T11:28:34+02:00|
+|`id` with prefix `namespace:reference-data--IsolatedIntervalType:`|Code|Name|Alias|Description|NameAlias|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|CasedHole.FullString|CasedHole.FullString|CasedHole, FullString|-|Completion by Cased Hole, Full String.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"FS"<br>&nbsp;&nbsp;}<br>]|Workbook Published/IsolatedIntervalType.1.0.0.xlsx; commit SHA c28000e6.|2022-09-14T11:28:34+02:00|
+|CasedHole.ProductionLiner|CasedHole.ProductionLiner|CasedHole, ProductionLiner|-|Completion by Cased Hole with Production Liner.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"PL"<br>&nbsp;&nbsp;}<br>]|Workbook Published/IsolatedIntervalType.1.0.0.xlsx; commit SHA c28000e6.|2022-09-14T11:28:34+02:00|
+|OpenHole|OpenHole|OpenHole|-|Open-hole completion.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"OH"<br>&nbsp;&nbsp;}<br>]|Workbook Published/IsolatedIntervalType.1.0.0.xlsx; commit SHA c28000e6.|2022-09-14T11:28:34+02:00|
 
 
  
@@ -148,6 +148,8 @@ The classification of an IsolatedInterval (aka. Completion). Values are CasedHol
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [IsolatedInterval.1.0.0](../master-data/IsolatedInterval.1.0.0.md) | IsolatedIntervalTypeID | one |  |

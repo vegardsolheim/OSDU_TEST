@@ -132,13 +132,13 @@ The status of the fluid liquid. Proposed reference values: water based, oil base
 * The table below shows all 5 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--MudClass:`|Code|Name|Description|AttributionAuthority|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|
-|oil%20based|oil based|oil based|A drilling fluid in which oil is the continuous phase.|WITSML|Workbook Published/MudClass.1.0.0.xlsx; commit SHA 3cedce91.|2022-01-13T17:47:11+01:00|
-|other|other|other|A drilling fluid in which neither water nor oil is the continous phase.|WITSML|Workbook Published/MudClass.1.0.0.xlsx; commit SHA 3cedce91.|2022-01-13T17:47:11+01:00|
-|pneumatic|pneumatic|pneumatic|A drilling fluid which is gas-based.|WITSML|Workbook Published/MudClass.1.0.0.xlsx; commit SHA 3cedce91.|2022-01-13T17:47:11+01:00|
-|unknown|unknown|unknown|The value is not known. This value should not be used in normal situations. All reasonable attempts should be made to determine the appropriate value. Use of this value may result in rejection in some situations.|WITSML|Workbook Published/MudClass.1.0.0.xlsx; commit SHA 3cedce91.|2022-01-13T17:47:11+01:00|
-|water%20based|water based|water based|A drilling fluid in which water is the continuous phase.|WITSML|Workbook Published/MudClass.1.0.0.xlsx; commit SHA 3cedce91.|2022-01-13T17:47:11+01:00|
+|`id` with prefix `namespace:reference-data--MudClass:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|oil%20based|oil based|oil based|-|A drilling fluid in which oil is the continuous phase.|WITSML|Workbook Published/MudClass.1.0.0.xlsx; commit SHA 3cedce91.|2022-01-13T17:47:11+01:00|
+|other|other|other|-|A drilling fluid in which neither water nor oil is the continous phase.|WITSML|Workbook Published/MudClass.1.0.0.xlsx; commit SHA 3cedce91.|2022-01-13T17:47:11+01:00|
+|pneumatic|pneumatic|pneumatic|-|A drilling fluid which is gas-based.|WITSML|Workbook Published/MudClass.1.0.0.xlsx; commit SHA 3cedce91.|2022-01-13T17:47:11+01:00|
+|unknown|unknown|unknown|-|The value is not known. This value should not be used in normal situations. All reasonable attempts should be made to determine the appropriate value. Use of this value may result in rejection in some situations.|WITSML|Workbook Published/MudClass.1.0.0.xlsx; commit SHA 3cedce91.|2022-01-13T17:47:11+01:00|
+|water%20based|water based|water based|-|A drilling fluid in which water is the continuous phase.|WITSML|Workbook Published/MudClass.1.0.0.xlsx; commit SHA 3cedce91.|2022-01-13T17:47:11+01:00|
 
 
  
@@ -151,6 +151,8 @@ The status of the fluid liquid. Proposed reference values: water based, oil base
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
 | Referred to by | [BHARun.1.0.0](../master-data/BHARun.1.0.0.md) | DrillingParams[].MudClass | many (as array) |  |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [FluidsReport.1.0.0](../master-data/FluidsReport.1.0.0.md) | Fluid[].MudClass | many (as array) |  |
 | Referred to by | [FluidsReport.1.1.0](../master-data/FluidsReport.1.1.0.md) | Fluid[].MudClass | many (as array) |  |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |

@@ -122,14 +122,14 @@ Geometry along which a velocity model is defined, such as line (could be checksh
 * The table below shows all 6 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--DimensionType:`|Code|Name|Description|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|
-|1DTL|1DTL|1D_TL|Unidimensional TimeLogged Dataset|Workbook Published/DimensionType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|1D|1D|1D|Unidimensional Dataset|Workbook Published/DimensionType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|2DTL|2DTL|2D_TL|Bidimensional TimeLogged Dataset|Workbook Published/DimensionType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|2D|2D|2D|Bidimensional Dataset|Workbook Published/DimensionType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|3DTL|3DTL|3D_TL|Tridimensional TimeLogged Dataset|Workbook Published/DimensionType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|3D|3D|3D|Tridimensional Dataset|Workbook Published/DimensionType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|`id` with prefix `namespace:reference-data--DimensionType:`|Code|Name|Alias|Description|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|
+|1DTL|1DTL|1D_TL|-|Unidimensional TimeLogged Dataset|Workbook Published/DimensionType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|1D|1D|1D|-|Unidimensional Dataset|Workbook Published/DimensionType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|2DTL|2DTL|2D_TL|-|Bidimensional TimeLogged Dataset|Workbook Published/DimensionType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|2D|2D|2D|-|Bidimensional Dataset|Workbook Published/DimensionType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|3DTL|3DTL|3D_TL|-|Tridimensional TimeLogged Dataset|Workbook Published/DimensionType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|3D|3D|3D|-|Tridimensional Dataset|Workbook Published/DimensionType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
 
 
  
@@ -141,6 +141,8 @@ Geometry along which a velocity model is defined, such as line (could be checksh
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |

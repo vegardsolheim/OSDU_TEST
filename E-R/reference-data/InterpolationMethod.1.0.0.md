@@ -122,16 +122,16 @@ Mathematical form of velocity interpolation between discretely sample nodes, suc
 * The table below shows all 8 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--InterpolationMethod:`|Code|Name|Description|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|
-|BicubicSpline|BicubicSpline|Bicubic Spline|Double Surface based interpolation piecewise defined from 3rd degrees polynomials.|Workbook Published/InterpolationMethod.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|ConstantVerticallyDown|ConstantVerticallyDown|Constant Vertically Down|Same constant applied vertically, Downward|Workbook Published/InterpolationMethod.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|ConstantVerticallyMidway|ConstantVerticallyMidway|Constant Vertically Midway|Same constant applied vertically, Midway|Workbook Published/InterpolationMethod.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|ConstantVerticallyUp|ConstantVerticallyUp|Constant Vertically Up|Same constant applied vertically, Upward|Workbook Published/InterpolationMethod.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|HorizonBased|HorizonBased|Horizon Based|Seismic Horizon steered/constrained type of interpolation|Workbook Published/InterpolationMethod.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|LinearInSpace|LinearInSpace|Linear In Space|Linear interpolation between 3D references points (X;Y;Z)|Workbook Published/InterpolationMethod.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|LinearInTime|LinearInTime|Linear In Time|Linear interpolation between multiple &#x27;time locations&#x27;.|Workbook Published/InterpolationMethod.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|Trilinear|Trilinear|Trilinear|3D interpolation built from three dependent 1D equations.|Workbook Published/InterpolationMethod.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|`id` with prefix `namespace:reference-data--InterpolationMethod:`|Code|Name|Alias|Description|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|
+|BicubicSpline|BicubicSpline|Bicubic Spline|-|Double Surface based interpolation piecewise defined from 3rd degrees polynomials.|Workbook Published/InterpolationMethod.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|ConstantVerticallyDown|ConstantVerticallyDown|Constant Vertically Down|-|Same constant applied vertically, Downward|Workbook Published/InterpolationMethod.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|ConstantVerticallyMidway|ConstantVerticallyMidway|Constant Vertically Midway|-|Same constant applied vertically, Midway|Workbook Published/InterpolationMethod.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|ConstantVerticallyUp|ConstantVerticallyUp|Constant Vertically Up|-|Same constant applied vertically, Upward|Workbook Published/InterpolationMethod.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|HorizonBased|HorizonBased|Horizon Based|-|Seismic Horizon steered/constrained type of interpolation|Workbook Published/InterpolationMethod.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|LinearInSpace|LinearInSpace|Linear In Space|-|Linear interpolation between 3D references points (X;Y;Z)|Workbook Published/InterpolationMethod.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|LinearInTime|LinearInTime|Linear In Time|-|Linear interpolation between multiple &#x27;time locations&#x27;.|Workbook Published/InterpolationMethod.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|Trilinear|Trilinear|Trilinear|-|3D interpolation built from three dependent 1D equations.|Workbook Published/InterpolationMethod.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
 
 
  
@@ -143,6 +143,8 @@ Mathematical form of velocity interpolation between discretely sample nodes, suc
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |

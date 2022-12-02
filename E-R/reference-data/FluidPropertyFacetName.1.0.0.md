@@ -132,13 +132,13 @@ Reference list of facet names, includes items such as such as  Minimum, Maximum 
 * The table below shows all 5 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--FluidPropertyFacetName:`|Code|Name|Description|AttributionAuthority|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|
-|Average|Average|Average|The average value of the property measured over the period of time or depth|OSDU|Workbook Published/FluidPropertyFacetName.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Estimated|Estimated|Estimated|The estimated value of the property|OSDU|Workbook Published/FluidPropertyFacetName.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Maximum|Maximum|Maximum|The maximum value of the property measured over the period of time or depth|OSDU|Workbook Published/FluidPropertyFacetName.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Measured|Measured|Measured|The measured value of the property|OSDU|Workbook Published/FluidPropertyFacetName.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Minimum|Minimum|Minimum|The minimum value of the property measured over the period of time or depth|OSDU|Workbook Published/FluidPropertyFacetName.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|`id` with prefix `namespace:reference-data--FluidPropertyFacetName:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|Average|Average|Average|-|The average value of the property measured over the period of time or depth|OSDU|Workbook Published/FluidPropertyFacetName.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Estimated|Estimated|Estimated|-|The estimated value of the property|OSDU|Workbook Published/FluidPropertyFacetName.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Maximum|Maximum|Maximum|-|The maximum value of the property measured over the period of time or depth|OSDU|Workbook Published/FluidPropertyFacetName.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Measured|Measured|Measured|-|The measured value of the property|OSDU|Workbook Published/FluidPropertyFacetName.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Minimum|Minimum|Minimum|-|The minimum value of the property measured over the period of time or depth|OSDU|Workbook Published/FluidPropertyFacetName.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
 
 
  
@@ -150,6 +150,8 @@ Reference list of facet names, includes items such as such as  Minimum, Maximum 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [FluidsProgram.1.0.0](../master-data/FluidsProgram.1.0.0.md) | FluidIntervals[].FluidsSystem.FluidProperties[].FluidFacets[].FluidPropertyFacetNameID | many (as array) |  |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |

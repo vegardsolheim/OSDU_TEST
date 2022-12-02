@@ -122,16 +122,16 @@ Describes the level of processing each PPFG curve went through
 * The table below shows all 8 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--PPFGCurveProcessingType:`|Code|Name|Description|AttributionAuthority|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|
-|Calibrated|Calibrated|Calibrated|Applies to PPFG Dataset that has been calibrated|OSDU|Workbook Published/PPFGCurveProcessingType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|Corrected|Corrected|Corrected|Applies to PPFG Dataset that has been corrected|OSDU|Workbook Published/PPFGCurveProcessingType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|Filtered|Filtered|Filtered|Applies to PPFG Dataset that has been filtered|OSDU|Workbook Published/PPFGCurveProcessingType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|Interpolated|Interpolated|Interpolated|Applies to PPFG Dataset that has been interpolated|OSDU|Workbook Published/PPFGCurveProcessingType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|Interpreted|Interpreted|Interpreted|Applies to PPFG Dataset that has been interpreted|OSDU|Workbook Published/PPFGCurveProcessingType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|Normalized|Normalized|Normalized|Applies to PPFG Dataset that has been normalized|OSDU|Workbook Published/PPFGCurveProcessingType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|Smoothed|Smoothed|Smoothed|Applies to PPFG Dataset that has been smoothed|OSDU|Workbook Published/PPFGCurveProcessingType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|Transformed|Transformed|Transformed|Applies to PPFG Dataset that has been transformed|OSDU|Workbook Published/PPFGCurveProcessingType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|`id` with prefix `namespace:reference-data--PPFGCurveProcessingType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|Calibrated|Calibrated|Calibrated|-|Applies to PPFG Dataset that has been calibrated|OSDU|Workbook Published/PPFGCurveProcessingType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|Corrected|Corrected|Corrected|-|Applies to PPFG Dataset that has been corrected|OSDU|Workbook Published/PPFGCurveProcessingType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|Filtered|Filtered|Filtered|-|Applies to PPFG Dataset that has been filtered|OSDU|Workbook Published/PPFGCurveProcessingType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|Interpolated|Interpolated|Interpolated|-|Applies to PPFG Dataset that has been interpolated|OSDU|Workbook Published/PPFGCurveProcessingType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|Interpreted|Interpreted|Interpreted|-|Applies to PPFG Dataset that has been interpreted|OSDU|Workbook Published/PPFGCurveProcessingType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|Normalized|Normalized|Normalized|-|Applies to PPFG Dataset that has been normalized|OSDU|Workbook Published/PPFGCurveProcessingType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|Smoothed|Smoothed|Smoothed|-|Applies to PPFG Dataset that has been smoothed|OSDU|Workbook Published/PPFGCurveProcessingType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|Transformed|Transformed|Transformed|-|Applies to PPFG Dataset that has been transformed|OSDU|Workbook Published/PPFGCurveProcessingType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
 
 
  
@@ -143,6 +143,8 @@ Describes the level of processing each PPFG curve went through
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PPFGDataset.1.0.0](../work-product-component/PPFGDataset.1.0.0.md) | Curves[].CurveDataProcessingTypeIDs[] | many (as array) |  |

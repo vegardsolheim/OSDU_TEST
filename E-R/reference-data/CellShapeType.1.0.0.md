@@ -132,13 +132,13 @@ An enumeration of cell shape types based on the RESQML model, i.e. tetrahedral, 
 * The table below shows all 5 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--CellShapeType:`|Code|Name|Description|AttributionAuthority|AttributionPublication|ID|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|hexahedral|hexahedral|hexahedral|A cell composed of 6 quadrilateral faces|Energistics|From RESQML 2.0.1 Data Exchange format|hexahedral|Workbook Published/CellShapeType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
-|polyhedral|polyhedral|polyhedral|A cell which is not tetrahedral, pyramidal, prism, neither hexahedral|Energistics|From RESQML 2.0.1 Data Exchange format|polyhedral|Workbook Published/CellShapeType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
-|prism|prism|prism|A cell composed of 3 quadrilateral and 2 triangular faces|Energistics|From RESQML 2.0.1 Data Exchange format|prism|Workbook Published/CellShapeType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
-|pyramidal|pyramidal|pyramidal|A cell composed of one quadrilateral and 4 triangular faces.|Energistics|From RESQML 2.0.1 Data Exchange format|pyramidal|Workbook Published/CellShapeType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
-|tetrahedral|tetrahedral|tetrahedral|A cell composed of 4 triangular faces.|Energistics|From RESQML 2.0.1 Data Exchange format|tetrahedral|Workbook Published/CellShapeType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
+|`id` with prefix `namespace:reference-data--CellShapeType:`|Code|Name|Alias|Description|AttributionAuthority|AttributionPublication|ID|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|hexahedral|hexahedral|hexahedral|-|A cell composed of 6 quadrilateral faces|Energistics|From RESQML 2.0.1 Data Exchange format|hexahedral|Workbook Published/CellShapeType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
+|polyhedral|polyhedral|polyhedral|-|A cell which is not tetrahedral, pyramidal, prism, neither hexahedral|Energistics|From RESQML 2.0.1 Data Exchange format|polyhedral|Workbook Published/CellShapeType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
+|prism|prism|prism|-|A cell composed of 3 quadrilateral and 2 triangular faces|Energistics|From RESQML 2.0.1 Data Exchange format|prism|Workbook Published/CellShapeType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
+|pyramidal|pyramidal|pyramidal|-|A cell composed of one quadrilateral and 4 triangular faces.|Energistics|From RESQML 2.0.1 Data Exchange format|pyramidal|Workbook Published/CellShapeType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
+|tetrahedral|tetrahedral|tetrahedral|-|A cell composed of 4 triangular faces.|Energistics|From RESQML 2.0.1 Data Exchange format|tetrahedral|Workbook Published/CellShapeType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
 
 
  
@@ -151,6 +151,8 @@ An enumeration of cell shape types based on the RESQML model, i.e. tetrahedral, 
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
 | Referred to by | [AbstractUnstructuredGridPatch.1.0.0](../abstract/AbstractUnstructuredGridPatch.1.0.0.md) | CellShapeID | one |  |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |

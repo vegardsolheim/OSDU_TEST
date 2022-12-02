@@ -132,12 +132,12 @@ the reference value type defining the radar polarisation utilised for the image 
 * The table below shows all 4 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--InSARPolarisation:`|Code|Name|NameAlias[].AliasName|Description|AttributionAuthority|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|-----|
-|HH|HH|HH|Horizonal Horizonal|Horizontally transmitted waves that are received back at the sensor horizontally|OSDU|Workbook Published/InSARPolarisation.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
-|HV|HV|HV|Horizonal Vertical|Horizontally transmitted waves that are received back at the sensor vertically|OSDU|Workbook Published/InSARPolarisation.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
-|VH|VH|VH|Vertical Horizonal|Vertically transmitted waves that are received back at the sensor horizontally|OSDU|Workbook Published/InSARPolarisation.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
-|VV|VV|VV|Vertical Vertical|Vertically transmitted waves that are received back at the sensor vertically|OSDU|Workbook Published/InSARPolarisation.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
+|`id` with prefix `namespace:reference-data--InSARPolarisation:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|HH|HH|HH|-|Horizontally transmitted waves that are received back at the sensor horizontally|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Horizonal&nbsp;Horizonal"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook Published/InSARPolarisation.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
+|HV|HV|HV|-|Horizontally transmitted waves that are received back at the sensor vertically|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Horizonal&nbsp;Vertical"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook Published/InSARPolarisation.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
+|VH|VH|VH|-|Vertically transmitted waves that are received back at the sensor horizontally|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Vertical&nbsp;Horizonal"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook Published/InSARPolarisation.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
+|VV|VV|VV|-|Vertically transmitted waves that are received back at the sensor vertically|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Vertical&nbsp;Vertical"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook Published/InSARPolarisation.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
 
 
  
@@ -149,6 +149,8 @@ the reference value type defining the radar polarisation utilised for the image 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |

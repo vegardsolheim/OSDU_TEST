@@ -584,6 +584,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **External Data Source**<br>
   (OSDU) OSDU platform support for external, connected data sources.<br>
     &rarr; _OSDU types/schemas:_ [master-data--ConnectedSourceDataJob](../../E-R/master-data/ConnectedSourceDataJob.1.2.0.md), [master-data--ConnectedSourceRegistryEntry](../../E-R/master-data/ConnectedSourceRegistryEntry.1.1.0.md), [dataset--ConnectedSource.Generic](../../E-R/dataset/ConnectedSource.Generic.1.0.0.md)
+<a name="External-Reference-Value-Mapping"></a>
+* **External Reference Value Mapping**<br>
+  (OSDU entity type **ExternalReferenceValueMapping** in group-type reference-data) Description: _This entity is used to provide a mapping of external reference values to the current platform instance reference values. The scope can be global or specific to an external entity type. It can provide simple mappings or complex mappings, which maps the source value to multiple property values — well status and classification is an example for such complex mappings._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--ExternalReferenceValueMapping](../../E-R/reference-data/ExternalReferenceValueMapping.1.0.0.md)
 <a name="External-Unit-Of-Measure"></a>
 * **External Unit Of Measure**<br>
   (OSDU entity type **ExternalUnitOfMeasure** in group-type reference-data) Description: _A unit of measure description belonging to an external system, which is intended to be mapped or related to a platform-standard UnitOfMeasure record. Mappings can be exact or not. This is expressed by he MapStatus. MapStatus:identical means that the external unit reference can be swapped out by the platform standard reference. MapStatus:corrected indicates same concept but differences in the conversion parameters. Data must be treated or re-labeled; the decision can only be taken on a case by case basis. Finally  MapStatus:unsupported means that there is no equivalent platform standard reference. An ExternalUnitOfMeasure record can be seen as an 'alias' for the UnitOfMeasureID it refers to. Adding NameAliases to UnitOfMeasure is, however, not recommended because local overrides may be lost when new OSDU updates are shipped._<br>
@@ -1125,8 +1129,8 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
     &rarr; _OSDU types/schemas:_ [reference-data--MarkerPropertyType](../../E-R/reference-data/MarkerPropertyType.1.0.0.md)
 <a name="Marker-Type"></a>
 * **Marker Type**<br>
-  (OSDU entity type **MarkerType** in group-type reference-data) Description: _Used to describe the type of markers._<br>
-    &rarr; _OSDU types/schemas:_ [reference-data--MarkerType](../../E-R/reference-data/MarkerType.1.0.0.md)
+  (OSDU entity type **MarkerType** in group-type reference-data) Description: _Type of stratigraphic body for which a geologist picks a wellbore intersection depth._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--MarkerType](../../E-R/reference-data/MarkerType.1.0.1.md)
 <a name="Marker-Marker-Set"></a>
 * **Marker, Marker Set**<br>
   (OSDU) Interpretations and representations of intersections of boundary features with the wellbore path (trajectory).<br>

@@ -132,21 +132,21 @@ Type of drilling service that a person can perform
 * The table below shows all 13 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--PersonnelServiceType:`|Code|Name|Description|AttributionAuthority|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|
-|bit|bit|Bit|Drill Bit service company personnel|OSDU|Workbook Published/PersonnelServiceType.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|casing|casing|Casing|Casing service company personnel|OSDU|Workbook Published/PersonnelServiceType.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|cementing|cementing|Cementing|Cementing service company personnel|OSDU|Workbook Published/PersonnelServiceType.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|coring|coring|Coring|Coring service personnel|OSDU|Workbook Published/PersonnelServiceType.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|directional|directional|Directional|Directional service company personnel|OSDU|Workbook Published/PersonnelServiceType.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|fishing_milling|fishing_milling|Fishing/Milling|Fishing or milling service company personnel|OSDU|Workbook Published/PersonnelServiceType.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|fracturing|fracturing|Fracturing|Fracturing service company personnel|OSDU|Workbook Published/PersonnelServiceType.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|logging|logging|Logging|Wireline Logging service company personnel|OSDU|Workbook Published/PersonnelServiceType.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|maintenance|maintenance|Maintenance|Maintenance service company personnel|OSDU|Workbook Published/PersonnelServiceType.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|mudlogging|mudlogging|MudLogging|Mud Logging service personnel|OSDU|Workbook Published/PersonnelServiceType.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|mud|mud|Mud|Drilling fluids / mud service company personnel|OSDU|Workbook Published/PersonnelServiceType.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|mwd|mwd|MWD|MWD service company personnel|OSDU|Workbook Published/PersonnelServiceType.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|perforating|perforating|Perforating|Perforation tool service company personnel|OSDU|Workbook Published/PersonnelServiceType.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
+|`id` with prefix `namespace:reference-data--PersonnelServiceType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|bit|bit|Bit|-|Drill Bit service company personnel|OSDU|Workbook Published/PersonnelServiceType.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
+|casing|casing|Casing|-|Casing service company personnel|OSDU|Workbook Published/PersonnelServiceType.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
+|cementing|cementing|Cementing|-|Cementing service company personnel|OSDU|Workbook Published/PersonnelServiceType.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
+|coring|coring|Coring|-|Coring service personnel|OSDU|Workbook Published/PersonnelServiceType.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
+|directional|directional|Directional|-|Directional service company personnel|OSDU|Workbook Published/PersonnelServiceType.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
+|fishing_milling|fishing_milling|Fishing/Milling|-|Fishing or milling service company personnel|OSDU|Workbook Published/PersonnelServiceType.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
+|fracturing|fracturing|Fracturing|-|Fracturing service company personnel|OSDU|Workbook Published/PersonnelServiceType.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
+|logging|logging|Logging|-|Wireline Logging service company personnel|OSDU|Workbook Published/PersonnelServiceType.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
+|maintenance|maintenance|Maintenance|-|Maintenance service company personnel|OSDU|Workbook Published/PersonnelServiceType.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
+|mudlogging|mudlogging|MudLogging|-|Mud Logging service personnel|OSDU|Workbook Published/PersonnelServiceType.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
+|mud|mud|Mud|-|Drilling fluids / mud service company personnel|OSDU|Workbook Published/PersonnelServiceType.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
+|mwd|mwd|MWD|-|MWD service company personnel|OSDU|Workbook Published/PersonnelServiceType.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
+|perforating|perforating|Perforating|-|Perforation tool service company personnel|OSDU|Workbook Published/PersonnelServiceType.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
 
 
  
@@ -158,6 +158,8 @@ Type of drilling service that a person can perform
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [OperationsReport.1.0.0](../master-data/OperationsReport.1.0.0.md) | Personnel[].ServiceType | many (as array) |  |

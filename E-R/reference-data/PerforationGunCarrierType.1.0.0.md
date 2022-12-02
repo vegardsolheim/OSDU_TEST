@@ -132,10 +132,10 @@ The Perforating Gun Carrier Type  used in a perforation interval.
 * The table below shows all 2 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--PerforationGunCarrierType:`|Code|Name|Description|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|
-|Exposed-Strip|Exposed-Strip|Exposed (Strip)|Exposed gun systems with the individual shaped charges sealed in pressure-tight protective capsules mounted on a carrier strip or links that are exposed to the well environment.|Workbook Published/PerforationGunCarrierType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|HollowCarrier|HollowCarrier|HollowCarrier|A perforating gun, consisting of a loading tube and shaped charges. The shaped charges are housed inside a metal tube or pipe known as a carrier. The carrier protects the charges against well fluids.|Workbook Published/PerforationGunCarrierType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|`id` with prefix `namespace:reference-data--PerforationGunCarrierType:`|Code|Name|Alias|Description|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|
+|Exposed-Strip|Exposed-Strip|Exposed (Strip)|-|Exposed gun systems with the individual shaped charges sealed in pressure-tight protective capsules mounted on a carrier strip or links that are exposed to the well environment.|Workbook Published/PerforationGunCarrierType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|HollowCarrier|HollowCarrier|HollowCarrier|-|A perforating gun, consisting of a loading tube and shaped charges. The shaped charges are housed inside a metal tube or pipe known as a carrier. The carrier protects the charges against well fluids.|Workbook Published/PerforationGunCarrierType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
 
 
  
@@ -147,6 +147,8 @@ The Perforating Gun Carrier Type  used in a perforation interval.
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PerforationInterval.1.0.0](../master-data/PerforationInterval.1.0.0.md) | GunCarrierTypeID | one |  |

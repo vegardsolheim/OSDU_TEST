@@ -132,13 +132,13 @@ Current wellhead connection
 * The table below shows all 5 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--WellheadConnection:`|Code|Name|Description|AttributionAuthority|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|
-|2g_acme|2g_acme|2G Acme|2G Acme|OSDU|Workbook Published/WellheadConnection.1.0.0.xlsx; commit SHA 47d1e1d2.|2022-09-22T09:02:27+02:00|
-|4g_acme|4g_acme|4G Acme|4G Acme|OSDU|Workbook Published/WellheadConnection.1.0.0.xlsx; commit SHA 47d1e1d2.|2022-09-22T09:02:27+02:00|
-|4g_stub_acme|4g_stub_acme|4G Stub Acme|4G Stub Acme|OSDU|Workbook Published/WellheadConnection.1.0.0.xlsx; commit SHA 47d1e1d2.|2022-09-22T09:02:27+02:00|
-|blind_flange|blind_flange|Blind Flange|Blind Flange|OSDU|Workbook Published/WellheadConnection.1.0.0.xlsx; commit SHA 47d1e1d2.|2022-09-22T09:02:27+02:00|
-|h4|h4|H4|H4|OSDU|Workbook Published/WellheadConnection.1.0.0.xlsx; commit SHA 47d1e1d2.|2022-09-22T09:02:27+02:00|
+|`id` with prefix `namespace:reference-data--WellheadConnection:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|2g_acme|2g_acme|2G Acme|-|2G Acme|OSDU|Workbook Published/WellheadConnection.1.0.0.xlsx; commit SHA 47d1e1d2.|2022-09-22T09:02:27+02:00|
+|4g_acme|4g_acme|4G Acme|-|4G Acme|OSDU|Workbook Published/WellheadConnection.1.0.0.xlsx; commit SHA 47d1e1d2.|2022-09-22T09:02:27+02:00|
+|4g_stub_acme|4g_stub_acme|4G Stub Acme|-|4G Stub Acme|OSDU|Workbook Published/WellheadConnection.1.0.0.xlsx; commit SHA 47d1e1d2.|2022-09-22T09:02:27+02:00|
+|blind_flange|blind_flange|Blind Flange|-|Blind Flange|OSDU|Workbook Published/WellheadConnection.1.0.0.xlsx; commit SHA 47d1e1d2.|2022-09-22T09:02:27+02:00|
+|h4|h4|H4|-|H4|OSDU|Workbook Published/WellheadConnection.1.0.0.xlsx; commit SHA 47d1e1d2.|2022-09-22T09:02:27+02:00|
 
 
  
@@ -150,6 +150,8 @@ Current wellhead connection
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |

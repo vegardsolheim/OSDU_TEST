@@ -2,6 +2,7 @@ import json
 import os
 import html
 import copy
+from typing import Union
 
 from Scripts.Utility import Utility
 from Scripts.Constants import Constants
@@ -40,7 +41,7 @@ class ReferenceValueManifestReader(object):
             self.manifest_records = []
             self.entity_name = Constants.entity_name_from_entity_version(entity)
             id_name = f'`id` with prefix `namespace:reference-data--{self.entity_name}:`'
-            self.headers = [id_name, 'Code']
+            self.headers = [id_name, 'Code', 'Name', 'Alias', 'Description']
             if os.path.isfile(file_path):
                 manifest = Utility.load_json(file_path)
                 self.manifest_records = manifest.get(Constants.MANIFEST_REF_DATA)
@@ -59,7 +60,7 @@ class ReferenceValueManifestReader(object):
                         break
 
     def __default_reference_value(self, manifest_record, record: dict, n: int) -> int:
-        for k, v in manifest_record.get(Constants.SYS_DATA, dict()).items():
+        for k, v in manifest_record.get(Constants.SYS_DATA, {}).items():
             self.__flatten_manifest_record(record, k, v)
         self.table.append(record)
         n += 1
@@ -72,7 +73,7 @@ class ReferenceValueManifestReader(object):
             return n
         to_report = ['Code', 'Kind', 'Name', 'CoordinateReferenceSystemType',
                      'CoordinateTransformationType', 'PreferredUsage']
-        for k, v in manifest_record.get(Constants.SYS_DATA, dict()).items():
+        for k, v in manifest_record.get(Constants.SYS_DATA, {}).items():
             if k in to_report:
                 self.__flatten_manifest_record(record, k, v)
 
@@ -84,12 +85,12 @@ class ReferenceValueManifestReader(object):
 
     def __uom_configuration_reference_value(self, manifest_record, record: dict, n: int) -> int:
         config = 'Configurations'
-        for k, v in manifest_record.get(Constants.SYS_DATA, dict()).items():
+        for k, v in manifest_record.get(Constants.SYS_DATA, {}).items():
             if k != config:
                 self.__flatten_manifest_record(record, k, v)
         proto_record = copy.deepcopy(record)
         i = 0
-        for item in manifest_record.get(Constants.SYS_DATA, dict()).get(config):
+        for item in manifest_record.get(Constants.SYS_DATA, {}).get(config):
             i_record = copy.deepcopy(proto_record)
             self.__flatten_manifest_record(i_record, config, item)
             self.table.append(i_record)
@@ -104,15 +105,14 @@ class ReferenceValueManifestReader(object):
 
     def __flatten_manifest_record(self, record: dict, key: str, value):
         if key in [Constants.JOLT_CONFIGURATIONS, Constants.EXPECTED]:
-            record[key] = json.dumps(value).replace('\n', '<br>')
-            if key not in self.headers:
-                self.headers.append(key)
+            self.__format_as_json(key, value, record)
         elif isinstance(value, dict):
-            for k, v in value.items():
-                self.__flatten_manifest_record(record, f'{key}.{k}', v)
-        elif isinstance(value, list):
+            self.__format_as_json(key, value, record)
+        elif value and isinstance(value, list) and isinstance(value[0], (str, int, float, bool)):
             for v in value:
                 self.__flatten_manifest_record(record, f'{key}[]', v)
+        elif isinstance(value, list):
+            self.__format_as_json(key, value, record)
         else:
             v = value if isinstance(value, str) else str(value)
             v = html.escape(v.replace('\n', ' ').replace('\r', ' ')).replace('\\&quot;', '&bsol;&quot;')
@@ -124,6 +124,11 @@ class ReferenceValueManifestReader(object):
                 record[key] = v
             if key not in self.headers:
                 self.headers.append(key)
+
+    def __format_as_json(self, key: str, value: Union[list, dict], record: dict):
+        record[key] = json.dumps(value, indent=2).replace('\n', '<br>').replace(' ', '&nbsp;')
+        if key not in self.headers:
+            self.headers.append(key)
 
     def is_ok(self) -> bool:
         return len(self.headers) > 0 and len(self.table) > 0
@@ -143,7 +148,7 @@ class ReferenceValueManifestReader(object):
         lines = []
         if self.is_ok():
             last = '\n'
-            lines.append('\n# Reference Values for {}\n'.format(self.entity))
+            lines.append(f'\n# Reference Values for {self.entity}\n')
             if self.original_entity != self.entity:
                 lines.append(f'* **Note:** The example records refer to a newer schema version {self.entity}.')
             lines.extend((f'* Status: {self.state}', f'* Governance: {self.governance}'))
@@ -171,12 +176,12 @@ class ReferenceValueManifestReader(object):
                     else:
                         value = '-'
                     decorator = '' if key == self.headers[0] or not deprecated else self.STRIKE
-                    elements.append(f'{decorator}{value}{decorator}')
+                    elements.append(f'{decorator}{value.strip()}{decorator}')
                 line = self.COL_SEP + self.COL_SEP.join(elements) + self.COL_SEP
                 ref_records.append(line.replace('{{NAMESPACE}}:reference-data--', ''))  # declutter
             if self.truncated:
                 last = '\n**_This reference value type contains more than 100 entries and is therefore ' \
-                       'truncated. See the reference-values repository for the complete list._**\n'
+                           'truncated. See the reference-values repository for the complete list._**\n'
             lines.extend(sorted(ref_records, key=str.casefold))
             lines.append(last)
         return lines

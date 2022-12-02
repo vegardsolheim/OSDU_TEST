@@ -122,12 +122,12 @@ Petroleum system risk element such as Reservoir, Source, Seal, Structure (geomet
 * The table below shows all 4 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--PetroleumSystemElementType:`|Code|Name|Description|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|
-|Geometry|Geometry|Geometry|Geometry&#x27;  type element of the petroleum system description|Workbook Published/PetroleumSystemElementType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|Reservoir|Reservoir|Reservoir|&#x27;Reservoir&#x27;  type element of the petroleum system description|Workbook Published/PetroleumSystemElementType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|Seal|Seal|Seal|Seal&#x27;  type element of the petroleum system description|Workbook Published/PetroleumSystemElementType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|Source|Source|Source|Source&#x27;  type element of the petroleum system description|Workbook Published/PetroleumSystemElementType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|`id` with prefix `namespace:reference-data--PetroleumSystemElementType:`|Code|Name|Alias|Description|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|
+|Geometry|Geometry|Geometry|-|Geometry&#x27;  type element of the petroleum system description|Workbook Published/PetroleumSystemElementType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|Reservoir|Reservoir|Reservoir|-|&#x27;Reservoir&#x27;  type element of the petroleum system description|Workbook Published/PetroleumSystemElementType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|Seal|Seal|Seal|-|Seal&#x27;  type element of the petroleum system description|Workbook Published/PetroleumSystemElementType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|Source|Source|Source|-|Source&#x27;  type element of the petroleum system description|Workbook Published/PetroleumSystemElementType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
 
 
  
@@ -139,6 +139,8 @@ Petroleum system risk element such as Reservoir, Source, Seal, Structure (geomet
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |

@@ -132,15 +132,15 @@ Reason why the perforation interval was constructed.
 * The table below shows all 7 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--PerforationIntervalReason:`|Code|Name|Description|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|
-|CementSqueeze|CementSqueeze|Cement Squeeze|Perforations created to enable cement squeeze behind casing.|Workbook Published/PerforationIntervalReason.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|ChemicalInjection|ChemicalInjection|Chemical Injection|Perforations created to enable Chemical Injection.|Workbook Published/PerforationIntervalReason.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|Circulation|Circulation|Circulation|Perforations created to enable circulation behind pipe.|Workbook Published/PerforationIntervalReason.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|GasLift|GasLift|Gas Lift|Perforations created to support Gas Lift.|Workbook Published/PerforationIntervalReason.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|Injection|Injection|Injection|Perforations created to enable injection into reservoir.|Workbook Published/PerforationIntervalReason.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|Production|Production|Production|Perforations created to enable production from reservoir.|Workbook Published/PerforationIntervalReason.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|RePerforation|RePerforation|Re-Perforation|Perforations created to re-perforate an interval.|Workbook Published/PerforationIntervalReason.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|`id` with prefix `namespace:reference-data--PerforationIntervalReason:`|Code|Name|Alias|Description|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|
+|CementSqueeze|CementSqueeze|Cement Squeeze|-|Perforations created to enable cement squeeze behind casing.|Workbook Published/PerforationIntervalReason.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|ChemicalInjection|ChemicalInjection|Chemical Injection|-|Perforations created to enable Chemical Injection.|Workbook Published/PerforationIntervalReason.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|Circulation|Circulation|Circulation|-|Perforations created to enable circulation behind pipe.|Workbook Published/PerforationIntervalReason.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|GasLift|GasLift|Gas Lift|-|Perforations created to support Gas Lift.|Workbook Published/PerforationIntervalReason.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|Injection|Injection|Injection|-|Perforations created to enable injection into reservoir.|Workbook Published/PerforationIntervalReason.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|Production|Production|Production|-|Perforations created to enable production from reservoir.|Workbook Published/PerforationIntervalReason.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|RePerforation|RePerforation|Re-Perforation|-|Perforations created to re-perforate an interval.|Workbook Published/PerforationIntervalReason.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
 
 
  
@@ -152,6 +152,8 @@ Reason why the perforation interval was constructed.
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PerforationInterval.1.0.0](../master-data/PerforationInterval.1.0.0.md) | IntervalReasonTypeID | one |  |

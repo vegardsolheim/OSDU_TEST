@@ -132,10 +132,10 @@ Describes the boundary relation of a body with surrounding stratigraphic units: 
 * The table below shows all 2 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--BoundaryRelationType:`|Code|Name|Description|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|
-|Conformable|Conformable|Conformable|Unbroken deposition, no break or hiatus. The surface strata resulting is called a conformity.|Workbook Published/BoundaryRelationType.1.0.0.xlsx; commit SHA b751e829.|2022-01-07T08:21:42+00:00|
-|Unconformable|Unconformable|Unconformable|Period of erosion/non-deposition. The surface stratum resulting is called an unconformity|Workbook Published/BoundaryRelationType.1.0.0.xlsx; commit SHA b751e829.|2022-01-07T08:21:42+00:00|
+|`id` with prefix `namespace:reference-data--BoundaryRelationType:`|Code|Name|Alias|Description|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|
+|Conformable|Conformable|Conformable|-|Unbroken deposition, no break or hiatus. The surface strata resulting is called a conformity.|Workbook Published/BoundaryRelationType.1.0.0.xlsx; commit SHA b751e829.|2022-01-07T08:21:42+00:00|
+|Unconformable|Unconformable|Unconformable|-|Period of erosion/non-deposition. The surface stratum resulting is called an unconformity|Workbook Published/BoundaryRelationType.1.0.0.xlsx; commit SHA b751e829.|2022-01-07T08:21:42+00:00|
 
 
  
@@ -147,6 +147,8 @@ Describes the boundary relation of a body with surrounding stratigraphic units: 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeobodyBoundaryInterpretation.1.0.0](../work-product-component/GeobodyBoundaryInterpretation.1.0.0.md) | BoundaryRelationTypeID | one |  |

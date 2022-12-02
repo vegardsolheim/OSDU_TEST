@@ -122,13 +122,13 @@ Position on waveform where horizon is picked such as Peak (pk), Trough (tr), Plu
 * The table below shows all 5 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--SeismicHorizonType:`|Code|Name|Description|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|
-|Env|Env|Envelope|Picked on peak of energy envelope.|Workbook Published/SeismicHorizonType.1.0.0.xlsx; commit SHA d1d02436.|2021-02-10T09:05:03+01:00|
-|Peak|Peak|Peak|Picked on local maximum.|Workbook Published/SeismicHorizonType.1.0.0.xlsx; commit SHA d1d02436.|2021-02-10T09:05:03+01:00|
-|Trough|Trough|Trough|Picked on local minimum.|Workbook Published/SeismicHorizonType.1.0.0.xlsx; commit SHA d1d02436.|2021-02-10T09:05:03+01:00|
-|ZeroDown|ZeroDown|Plus to Minus Zero Crossing|Picked on zero crossing, high to low.|Workbook Published/SeismicHorizonType.1.0.0.xlsx; commit SHA d1d02436.|2021-02-10T09:05:03+01:00|
-|ZeroUp|ZeroUp|Minus to Plus Zero Crossing|Picked on zero crossing, low to high.|Workbook Published/SeismicHorizonType.1.0.0.xlsx; commit SHA d1d02436.|2021-02-10T09:05:03+01:00|
+|`id` with prefix `namespace:reference-data--SeismicHorizonType:`|Code|Name|Alias|Description|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|
+|Env|Env|Envelope|-|Picked on peak of energy envelope.|Workbook Published/SeismicHorizonType.1.0.0.xlsx; commit SHA d1d02436.|2021-02-10T09:05:03+01:00|
+|Peak|Peak|Peak|-|Picked on local maximum.|Workbook Published/SeismicHorizonType.1.0.0.xlsx; commit SHA d1d02436.|2021-02-10T09:05:03+01:00|
+|Trough|Trough|Trough|-|Picked on local minimum.|Workbook Published/SeismicHorizonType.1.0.0.xlsx; commit SHA d1d02436.|2021-02-10T09:05:03+01:00|
+|ZeroDown|ZeroDown|Plus to Minus Zero Crossing|-|Picked on zero crossing, high to low.|Workbook Published/SeismicHorizonType.1.0.0.xlsx; commit SHA d1d02436.|2021-02-10T09:05:03+01:00|
+|ZeroUp|ZeroUp|Minus to Plus Zero Crossing|-|Picked on zero crossing, low to high.|Workbook Published/SeismicHorizonType.1.0.0.xlsx; commit SHA d1d02436.|2021-02-10T09:05:03+01:00|
 
 
  
@@ -140,6 +140,8 @@ Position on waveform where horizon is picked such as Peak (pk), Trough (tr), Plu
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |

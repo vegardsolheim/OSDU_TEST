@@ -132,11 +132,11 @@ the reference value type defining the orbit or flight direction of the satellite
 * The table below shows all 3 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--SatelliteGeometry:`|Code|Name|Description|AttributionAuthority|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|
-|Ascending|Ascending|Ascending|The satellite is travelling South to North and imaging to the East|OSDU|Workbook Published/SatelliteGeometry.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
-|Descending|Descending|Descending|The satellite is travelling North to South and imaging to the West|OSDU|Workbook Published/SatelliteGeometry.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
-|GeoStationary|GeoStationary|GeoStationary|The orbital period of the satellite is equal to Earth&#x27;s rotational period, one sidereal day. Appears motionless.|OSDU|Workbook Published/SatelliteGeometry.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
+|`id` with prefix `namespace:reference-data--SatelliteGeometry:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|Ascending|Ascending|Ascending|-|The satellite is travelling South to North and imaging to the East|OSDU|Workbook Published/SatelliteGeometry.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
+|Descending|Descending|Descending|-|The satellite is travelling North to South and imaging to the West|OSDU|Workbook Published/SatelliteGeometry.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
+|GeoStationary|GeoStationary|GeoStationary|-|The orbital period of the satellite is equal to Earth&#x27;s rotational period, one sidereal day. Appears motionless.|OSDU|Workbook Published/SatelliteGeometry.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
 
 
  
@@ -148,6 +148,8 @@ the reference value type defining the orbit or flight direction of the satellite
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |

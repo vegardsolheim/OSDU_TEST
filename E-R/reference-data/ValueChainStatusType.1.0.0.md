@@ -132,12 +132,12 @@ Phase of the value chain where the custom stratigraphic column has been produced
 * The table below shows all 4 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--ValueChainStatusType:`|Code|Name|NameAlias[].DefinitionOrganisationID|Description|AttributionRevision|(COMPANY: insert comment)|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|Exploration|Exploration|Exploration|StandardsOrganisation:EQN:|Stratigraphic Column used in exploration phase|1|EQN|Workbook Published/ValueChainStatusType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
-|FieldDevelopment|FieldDevelopment|FieldDevelopment|StandardsOrganisation:EQN:|Stratigraphic Column used in field development phase|1|EQN|Workbook Published/ValueChainStatusType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
-|LateLife|LateLife|LateLife|StandardsOrganisation:EQN:|Stratigraphic Column used in field late life phase|1|EQN|Workbook Published/ValueChainStatusType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
-|Production|Production|Production|StandardsOrganisation:EQN:|Stratigraphic Column used in field production phase|1|EQN|Workbook Published/ValueChainStatusType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
+|`id` with prefix `namespace:reference-data--ValueChainStatusType:`|Code|Name|Alias|Description|NameAlias|AttributionRevision|(COMPANY: insert comment)|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|Exploration|Exploration|Exploration|-|Stratigraphic Column used in exploration phase|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:EQN:"<br>&nbsp;&nbsp;}<br>]|1|EQN|Workbook Published/ValueChainStatusType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
+|FieldDevelopment|FieldDevelopment|FieldDevelopment|-|Stratigraphic Column used in field development phase|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:EQN:"<br>&nbsp;&nbsp;}<br>]|1|EQN|Workbook Published/ValueChainStatusType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
+|LateLife|LateLife|LateLife|-|Stratigraphic Column used in field late life phase|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:EQN:"<br>&nbsp;&nbsp;}<br>]|1|EQN|Workbook Published/ValueChainStatusType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
+|Production|Production|Production|-|Stratigraphic Column used in field production phase|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:EQN:"<br>&nbsp;&nbsp;}<br>]|1|EQN|Workbook Published/ValueChainStatusType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
 
 
  
@@ -149,6 +149,8 @@ Phase of the value chain where the custom stratigraphic column has been produced
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |

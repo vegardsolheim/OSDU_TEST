@@ -132,12 +132,12 @@ Mathematical model used in cement calculations
 * The table below shows all 4 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--FluidRheologicalModelType:`|Code|Name|Description|AttributionAuthority|ID|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|-----|
-|Bingham|Bingham|Bingham|Bingham|OSDU|Bingham|Workbook Published/FluidRheologicalModelType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Herschel%20Buckley|Herschel Buckley|Herschel Buckley|Herschel Buckley|OSDU|Herschel%20Buckley|Workbook Published/FluidRheologicalModelType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Newtonian|Newtonian|Newtonian|Newtonian|OSDU|Newtonian|Workbook Published/FluidRheologicalModelType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Power%20Law|Power Law|Power Law|Power Law|OSDU|Power%20Law|Workbook Published/FluidRheologicalModelType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|`id` with prefix `namespace:reference-data--FluidRheologicalModelType:`|Code|Name|Alias|Description|AttributionAuthority|ID|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|Bingham|Bingham|Bingham|-|Bingham|OSDU|Bingham|Workbook Published/FluidRheologicalModelType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Herschel%20Buckley|Herschel Buckley|Herschel Buckley|-|Herschel Buckley|OSDU|Herschel%20Buckley|Workbook Published/FluidRheologicalModelType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Newtonian|Newtonian|Newtonian|-|Newtonian|OSDU|Newtonian|Workbook Published/FluidRheologicalModelType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Power%20Law|Power Law|Power Law|-|Power Law|OSDU|Power%20Law|Workbook Published/FluidRheologicalModelType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
 
 
  
@@ -149,6 +149,8 @@ Mathematical model used in cement calculations
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |

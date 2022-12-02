@@ -132,13 +132,13 @@ Target shape such as point, rectangular etc.
 * The table below shows all 5 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--TargetShape:`|Code|Name|Description|AttributionAuthority|ID|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|-----|
-|Circle|Circle|Circle|A circle or a semicircle or a pie-slice|OSDU|Circle|Workbook Published/TargetShape.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Ellipse|Ellipse|Ellipse|An ellipse or a semi-ellipse|OSDU|Ellipse|Workbook Published/TargetShape.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Point|Point|Point|A point at the location specified|OSDU|Point|Workbook Published/TargetShape.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Polygon|Polygon|Polygon|User defined shape|OSDU|Polygon|Workbook Published/TargetShape.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Rectangle|Rectangle|Rectangle|A square or rectangle|OSDU|Rectangle|Workbook Published/TargetShape.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|`id` with prefix `namespace:reference-data--TargetShape:`|Code|Name|Alias|Description|AttributionAuthority|ID|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|Circle|Circle|Circle|-|A circle or a semicircle or a pie-slice|OSDU|Circle|Workbook Published/TargetShape.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Ellipse|Ellipse|Ellipse|-|An ellipse or a semi-ellipse|OSDU|Ellipse|Workbook Published/TargetShape.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Point|Point|Point|-|A point at the location specified|OSDU|Point|Workbook Published/TargetShape.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Polygon|Polygon|Polygon|-|User defined shape|OSDU|Polygon|Workbook Published/TargetShape.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Rectangle|Rectangle|Rectangle|-|A square or rectangle|OSDU|Rectangle|Workbook Published/TargetShape.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
 
 
  
@@ -150,6 +150,8 @@ Target shape such as point, rectangular etc.
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeometricTargetSet.1.0.0](../master-data/GeometricTargetSet.1.0.0.md) | Targets[].Geometry.Shape | many (as array) |  |

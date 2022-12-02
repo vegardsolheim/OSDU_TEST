@@ -132,13 +132,13 @@ Proposed reference values: risk, event, near miss, best practice, lessons learne
 * The table below shows all 5 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--RiskType:`|Code|Name|Description|AttributionAuthority|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|
-|BP|BP|Best Practice|For use when using the Risk object to record or summarise a Best Practice|WITSML|Workbook Published/RiskType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|EVENT|EVENT|Event|Use when reporting an actual event occurring on a wellbore|WITSML|Workbook Published/RiskType.1.0.0.xlsx; commit SHA 6d56d60b.|2022-01-03T15:16:25+01:00|
-|LL|LL|Lesson Learned|For use when using the Risk object to record or summarise a Lesson Learned|WITSML|Workbook Published/RiskType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|OBS|OBS|Observation|For use when using the Risk object to record an Observation|WITSML|Workbook Published/RiskType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|RISK|RISK|Risk|Use when the Risk entry relates to the possibility the something unwanted will occur|WITSML|Workbook Published/RiskType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|`id` with prefix `namespace:reference-data--RiskType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|BP|BP|Best Practice|-|For use when using the Risk object to record or summarise a Best Practice|WITSML|Workbook Published/RiskType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|EVENT|EVENT|Event|-|Use when reporting an actual event occurring on a wellbore|WITSML|Workbook Published/RiskType.1.0.0.xlsx; commit SHA 6d56d60b.|2022-01-03T15:16:25+01:00|
+|LL|LL|Lesson Learned|-|For use when using the Risk object to record or summarise a Lesson Learned|WITSML|Workbook Published/RiskType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|OBS|OBS|Observation|-|For use when using the Risk object to record an Observation|WITSML|Workbook Published/RiskType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|RISK|RISK|Risk|-|Use when the Risk entry relates to the possibility the something unwanted will occur|WITSML|Workbook Published/RiskType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
 
 
  
@@ -150,6 +150,8 @@ Proposed reference values: risk, event, near miss, best practice, lessons learne
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |

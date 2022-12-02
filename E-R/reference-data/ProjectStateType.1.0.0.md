@@ -122,16 +122,16 @@ The Project life cycle state from planning to completion.
 * The table below shows all 8 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--ProjectStateType:`|Code|Name|Description|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|
-|Demob|Demob|Demobilization|Project goals completed or terminated and execution components getting removed.|Workbook Published/ProjectStateType.1.0.0.xlsx; commit SHA 10cfd82a.|2020-09-29T12:40:17-04:00|
-|Exec|Exec|Execution|Project underway.|Workbook Published/ProjectStateType.1.0.0.xlsx; commit SHA 10cfd82a.|2020-09-29T12:40:17-04:00|
-|Mob|Mob|Mobilization|Execution approved and getting staged.|Workbook Published/ProjectStateType.1.0.0.xlsx; commit SHA 10cfd82a.|2020-09-29T12:40:17-04:00|
-|Plan|Plan|Planning|Provisionally accepted while details are fleshed out.|Workbook Published/ProjectStateType.1.0.0.xlsx; commit SHA 10cfd82a.|2020-09-29T12:40:17-04:00|
-|Postmort|Postmort|Postmortem|Execution completed and under review.|Workbook Published/ProjectStateType.1.0.0.xlsx; commit SHA 10cfd82a.|2020-09-29T12:40:17-04:00|
-|Proc|Proc|Procurement|Funding approved and materiel and personnel getting acquired.|Workbook Published/ProjectStateType.1.0.0.xlsx; commit SHA 10cfd82a.|2020-09-29T12:40:17-04:00|
-|Prop|Prop|Proposal|Under consideration for action.|Workbook Published/ProjectStateType.1.0.0.xlsx; commit SHA 10cfd82a.|2020-09-29T12:40:17-04:00|
-|Reg|Reg|Regulatory|Government approvals in progress.|Workbook Published/ProjectStateType.1.0.0.xlsx; commit SHA 10cfd82a.|2020-09-29T12:40:17-04:00|
+|`id` with prefix `namespace:reference-data--ProjectStateType:`|Code|Name|Alias|Description|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|
+|Demob|Demob|Demobilization|-|Project goals completed or terminated and execution components getting removed.|Workbook Published/ProjectStateType.1.0.0.xlsx; commit SHA 10cfd82a.|2020-09-29T12:40:17-04:00|
+|Exec|Exec|Execution|-|Project underway.|Workbook Published/ProjectStateType.1.0.0.xlsx; commit SHA 10cfd82a.|2020-09-29T12:40:17-04:00|
+|Mob|Mob|Mobilization|-|Execution approved and getting staged.|Workbook Published/ProjectStateType.1.0.0.xlsx; commit SHA 10cfd82a.|2020-09-29T12:40:17-04:00|
+|Plan|Plan|Planning|-|Provisionally accepted while details are fleshed out.|Workbook Published/ProjectStateType.1.0.0.xlsx; commit SHA 10cfd82a.|2020-09-29T12:40:17-04:00|
+|Postmort|Postmort|Postmortem|-|Execution completed and under review.|Workbook Published/ProjectStateType.1.0.0.xlsx; commit SHA 10cfd82a.|2020-09-29T12:40:17-04:00|
+|Proc|Proc|Procurement|-|Funding approved and materiel and personnel getting acquired.|Workbook Published/ProjectStateType.1.0.0.xlsx; commit SHA 10cfd82a.|2020-09-29T12:40:17-04:00|
+|Prop|Prop|Proposal|-|Under consideration for action.|Workbook Published/ProjectStateType.1.0.0.xlsx; commit SHA 10cfd82a.|2020-09-29T12:40:17-04:00|
+|Reg|Reg|Regulatory|-|Government approvals in progress.|Workbook Published/ProjectStateType.1.0.0.xlsx; commit SHA 10cfd82a.|2020-09-29T12:40:17-04:00|
 
 
  
@@ -144,6 +144,8 @@ The Project life cycle state from planning to completion.
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractProject.1.0.0](../abstract/AbstractProject.1.0.0.md) | ProjectStates[].ProjectStateTypeID | many (as array) |  |
 | Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |

@@ -132,11 +132,11 @@ The vertical domain type of models, interpretations and representations.
 * The table below shows all 3 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--DomainType:`|Code|Name|Description|AttributionAuthority|AttributionPublication|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|-----|
-|Depth|Depth|Depth|Indicates that the interpretation contains representations in depth domain - the CRS will define whether data is defined in elevation or depth|Energistics|From RESQML 2.2 Data Exchange format|Workbook Published/DomainType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
-|Mixed|Mixed|Mixed|Indicates that the interpretation contains representations in both time and depth domains|Energistics|From RESQML 2.2 Data Exchange format|Workbook Published/DomainType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
-|Time|Time|Time|Indicates that the interpretation contains representations in time domain|Energistics|From RESQML 2.2 Data Exchange format|Workbook Published/DomainType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
+|`id` with prefix `namespace:reference-data--DomainType:`|Code|Name|Alias|Description|AttributionAuthority|AttributionPublication|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|Depth|Depth|Depth|-|Indicates that the interpretation contains representations in depth domain - the CRS will define whether data is defined in elevation or depth|Energistics|From RESQML 2.2 Data Exchange format|Workbook Published/DomainType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
+|Mixed|Mixed|Mixed|-|Indicates that the interpretation contains representations in both time and depth domains|Energistics|From RESQML 2.2 Data Exchange format|Workbook Published/DomainType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
+|Time|Time|Time|-|Indicates that the interpretation contains representations in time domain|Energistics|From RESQML 2.2 Data Exchange format|Workbook Published/DomainType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
 
 
  
@@ -149,6 +149,8 @@ The vertical domain type of models, interpretations and representations.
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractInterpretation.1.0.0](../abstract/AbstractInterpretation.1.0.0.md) | DomainTypeID | one |  |
 | Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |

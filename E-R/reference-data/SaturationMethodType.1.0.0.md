@@ -132,11 +132,11 @@ The method used to obtain the saturation measurement values, e.g., Dean Stark, R
 * The table below shows all 3 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--SaturationMethodType:`|Code|Name|Description|AttributionPublication|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|
-|DeanStark|DeanStark|Dean Stark|A method for the measurement of fluid saturations in a core sample by distillation extraction.|Schlumberger Oilfield Glossary: https://glossary.oilfield.slb.com/en/terms/d/dean-stark_extraction|Workbook Published/SaturationMethodType.1.0.0.xlsx; commit SHA c5c4b73e.|2022-05-19T15:16:22+02:00|
-|KarlFischer|KarlFischer|Karl Fischer|Method for determining fluid saturations by means of titration using solvents, typically methanol and toluene.|-|Workbook Published/SaturationMethodType.1.0.0.xlsx; commit SHA c5c4b73e.|2022-05-19T15:16:22+02:00|
-|Retort|Retort|Retort|A technique for measuring the fluid saturations in a core sample by heating the sample and measuring the volumes of water and oil driven off. |Schlumberger Oilfield Glossary: https://glossary.oilfield.slb.com/en/terms/r/retort_method|Workbook Published/SaturationMethodType.1.0.0.xlsx; commit SHA c5c4b73e.|2022-05-19T15:16:22+02:00|
+|`id` with prefix `namespace:reference-data--SaturationMethodType:`|Code|Name|Alias|Description|AttributionPublication|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|DeanStark|DeanStark|Dean Stark|-|A method for the measurement of fluid saturations in a core sample by distillation extraction.|Schlumberger Oilfield Glossary: https://glossary.oilfield.slb.com/en/terms/d/dean-stark_extraction|Workbook Published/SaturationMethodType.1.0.0.xlsx; commit SHA c5c4b73e.|2022-05-19T15:16:22+02:00|
+|KarlFischer|KarlFischer|Karl Fischer|-|Method for determining fluid saturations by means of titration using solvents, typically methanol and toluene.|-|Workbook Published/SaturationMethodType.1.0.0.xlsx; commit SHA c5c4b73e.|2022-05-19T15:16:22+02:00|
+|Retort|Retort|Retort|-|A technique for measuring the fluid saturations in a core sample by heating the sample and measuring the volumes of water and oil driven off.|Schlumberger Oilfield Glossary: https://glossary.oilfield.slb.com/en/terms/r/retort_method|Workbook Published/SaturationMethodType.1.0.0.xlsx; commit SHA c5c4b73e.|2022-05-19T15:16:22+02:00|
 
 
  
@@ -148,6 +148,8 @@ The method used to obtain the saturation measurement values, e.g., Dean Stark, R
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |

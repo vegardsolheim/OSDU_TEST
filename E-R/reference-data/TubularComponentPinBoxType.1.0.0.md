@@ -122,12 +122,12 @@ The type of collar used to couple the tubular with another tubing string.
 * The table below shows all 4 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--TubularComponentPinBoxType:`|Code|Name|Description|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|
-|BoxBox|BoxBox|BoxBox|Component to component connection from &#x27;BoxBox&#x27; type|Workbook Published/TubularComponentPinBoxType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|BoxPin|BoxPin|BoxPin|Component to component connection from &#x27;BoxPin&#x27; type|Workbook Published/TubularComponentPinBoxType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|PinBox|PinBox|PinBox|Component to component connection from &#x27;PinBox&#x27; type|Workbook Published/TubularComponentPinBoxType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|PinPin|PinPin|PinPin|Component to component connection from &#x27;PinPin&#x27; type|Workbook Published/TubularComponentPinBoxType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|`id` with prefix `namespace:reference-data--TubularComponentPinBoxType:`|Code|Name|Alias|Description|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|
+|BoxBox|BoxBox|BoxBox|-|Component to component connection from &#x27;BoxBox&#x27; type|Workbook Published/TubularComponentPinBoxType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|BoxPin|BoxPin|BoxPin|-|Component to component connection from &#x27;BoxPin&#x27; type|Workbook Published/TubularComponentPinBoxType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|PinBox|PinBox|PinBox|-|Component to component connection from &#x27;PinBox&#x27; type|Workbook Published/TubularComponentPinBoxType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|PinPin|PinPin|PinPin|-|Component to component connection from &#x27;PinPin&#x27; type|Workbook Published/TubularComponentPinBoxType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
 
 
  
@@ -139,6 +139,8 @@ The type of collar used to couple the tubular with another tubing string.
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |

@@ -132,12 +132,12 @@ Seismic polarity describes the appearance of the seismic response to an isolated
 * The table below shows all 4 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--SeismicPolarity:`|Code|Name|Description|AttributionAuthority|AttributionPublication|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|-----|
-|NegativeEU|NegativeEU|NegativeEU|For a positive reflection, the seismic response to a boundary across which there is an increase in acoustic impedance, a minimum-phase wavelet  begins with a down-kick; the center of a positive symmetrical (zero-phase) wavelet  is a peak.|-|https://wiki.seg.org/wiki/Phase_and_polarity_assessment_of_seismic_data#Polarity:_Assessment_and_examples|Workbook Published/SeismicPolarity.1.0.0.xlsx; commit SHA 3ad5cc86.|2022-09-19T14:23:56+02:00|
-|NegativeSEG|NegativeSEG|NegativeSEG|For a positive reflection, the seismic response to a boundary across which there is an increase in acoustic impedance, a minimum-phase wavelet  begins with an up-kick; the center of a positive symmetrical (zero-phase) wavelet  is a trough.|SEG|https://wiki.seg.org/wiki/Phase_and_polarity_assessment_of_seismic_data#Polarity:_Assessment_and_examples|Workbook Published/SeismicPolarity.1.0.0.xlsx; commit SHA 3ad5cc86.|2022-09-19T14:23:56+02:00|
-|PositiveEU|PositiveEU|PositiveEU|For a positive reflection, the seismic response to a boundary across which there is an increase in acoustic impedance, a minimum-phase wavelet  begins with an up-kick; the center of a positive symmetrical (zero-phase) wavelet  is a trough.|-|https://wiki.seg.org/wiki/Phase_and_polarity_assessment_of_seismic_data#Polarity:_Assessment_and_examples|Workbook Published/SeismicPolarity.1.0.0.xlsx; commit SHA 3ad5cc86.|2022-09-19T14:23:56+02:00|
-|PositiveSEG|PositiveSEG|PositiveSEG|For a positive reflection, the seismic response to a boundary across which there is an increase in acoustic impedance, a minimum-phase wavelet  begins with a down-kick; the center of a positive symmetrical (zero-phase) wavelet  is a peak.|SEG|https://wiki.seg.org/wiki/Phase_and_polarity_assessment_of_seismic_data#Polarity:_Assessment_and_examples|Workbook Published/SeismicPolarity.1.0.0.xlsx; commit SHA 3ad5cc86.|2022-09-19T14:23:56+02:00|
+|`id` with prefix `namespace:reference-data--SeismicPolarity:`|Code|Name|Alias|Description|AttributionAuthority|AttributionPublication|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|NegativeEU|NegativeEU|NegativeEU|-|For a positive reflection, the seismic response to a boundary across which there is an increase in acoustic impedance, a minimum-phase wavelet  begins with a down-kick; the center of a positive symmetrical (zero-phase) wavelet  is a peak.|-|https://wiki.seg.org/wiki/Phase_and_polarity_assessment_of_seismic_data#Polarity:_Assessment_and_examples|Workbook Published/SeismicPolarity.1.0.0.xlsx; commit SHA 3ad5cc86.|2022-09-19T14:23:56+02:00|
+|NegativeSEG|NegativeSEG|NegativeSEG|-|For a positive reflection, the seismic response to a boundary across which there is an increase in acoustic impedance, a minimum-phase wavelet  begins with an up-kick; the center of a positive symmetrical (zero-phase) wavelet  is a trough.|SEG|https://wiki.seg.org/wiki/Phase_and_polarity_assessment_of_seismic_data#Polarity:_Assessment_and_examples|Workbook Published/SeismicPolarity.1.0.0.xlsx; commit SHA 3ad5cc86.|2022-09-19T14:23:56+02:00|
+|PositiveEU|PositiveEU|PositiveEU|-|For a positive reflection, the seismic response to a boundary across which there is an increase in acoustic impedance, a minimum-phase wavelet  begins with an up-kick; the center of a positive symmetrical (zero-phase) wavelet  is a trough.|-|https://wiki.seg.org/wiki/Phase_and_polarity_assessment_of_seismic_data#Polarity:_Assessment_and_examples|Workbook Published/SeismicPolarity.1.0.0.xlsx; commit SHA 3ad5cc86.|2022-09-19T14:23:56+02:00|
+|PositiveSEG|PositiveSEG|PositiveSEG|-|For a positive reflection, the seismic response to a boundary across which there is an increase in acoustic impedance, a minimum-phase wavelet  begins with a down-kick; the center of a positive symmetrical (zero-phase) wavelet  is a peak.|SEG|https://wiki.seg.org/wiki/Phase_and_polarity_assessment_of_seismic_data#Polarity:_Assessment_and_examples|Workbook Published/SeismicPolarity.1.0.0.xlsx; commit SHA 3ad5cc86.|2022-09-19T14:23:56+02:00|
 
 
  
@@ -149,6 +149,8 @@ Seismic polarity describes the appearance of the seismic response to an isolated
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |

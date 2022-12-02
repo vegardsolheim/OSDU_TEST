@@ -132,11 +132,11 @@ Liquid pill pumped to optimise perforation job, e.g., debris prevention.
 * The table below shows all 3 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--PerforationPillType:`|Code|Name|NameAlias[].AliasName|NameAlias[].AliasNameTypeID|Description|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--PerforationPillType:`|Code|Name|Alias|Description|NameAlias|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
-|CalciumCarbonate|CalciumCarbonate|CaCO3 (Calcium Carbonate)|CaCO3|AliasNameType:Abbreviation:|CaCO3 (Calcium Carbonate)|Workbook Published/PerforationPillType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|HydroxyethylCellulose|HydroxyethylCellulose|HEC (Hydroxyethyl Cellulose)|HEC|AliasNameType:Abbreviation:|HEC (Hydroxyethyl Cellulose)|Workbook Published/PerforationPillType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|SizedSalt|SizedSalt|Sized Salt|None|None|Sized Salt|Workbook Published/PerforationPillType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|CalciumCarbonate|CalciumCarbonate|CaCO3 (Calcium Carbonate)|-|CaCO3 (Calcium Carbonate)|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"CaCO3",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:Abbreviation:"<br>&nbsp;&nbsp;}<br>]|Workbook Published/PerforationPillType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|HydroxyethylCellulose|HydroxyethylCellulose|HEC (Hydroxyethyl Cellulose)|-|HEC (Hydroxyethyl Cellulose)|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"HEC",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:Abbreviation:"<br>&nbsp;&nbsp;}<br>]|Workbook Published/PerforationPillType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|SizedSalt|SizedSalt|Sized Salt|-|Sized Salt|-|Workbook Published/PerforationPillType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
 
 
  
@@ -148,6 +148,8 @@ Liquid pill pumped to optimise perforation job, e.g., debris prevention.
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PerforationJob.1.0.0](../master-data/PerforationJob.1.0.0.md) | PillTypeID | one |  |

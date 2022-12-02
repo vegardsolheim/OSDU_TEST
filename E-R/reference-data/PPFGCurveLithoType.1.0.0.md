@@ -122,14 +122,14 @@ Reflects the lithological unit a PPFG curve is representing
 * The table below shows all 6 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--PPFGCurveLithoType:`|Code|Name|Description|AttributionAuthority|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|
-|Carbonate|Carbonate|Carbonate|Curve associated to a carbonate dominant lithology|OSDU|Workbook Published/PPFGCurveLithoType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|Composite|Composite|Composite|Curve associated to a composite lithology|OSDU|Workbook Published/PPFGCurveLithoType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|Igneous|Igneous|Igneous|Curve associated to a igneous rock dominant lithology|OSDU|Workbook Published/PPFGCurveLithoType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|Salt|Salt|Salt|Curve associated to a salt dominant lithology|OSDU|Workbook Published/PPFGCurveLithoType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|Sand|Sand|Sand|Curve associated to a sand dominant lithology|OSDU|Workbook Published/PPFGCurveLithoType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|Shale|Shale|Shale|Curve associated to a shale dominant lithology|OSDU|Workbook Published/PPFGCurveLithoType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|`id` with prefix `namespace:reference-data--PPFGCurveLithoType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|Carbonate|Carbonate|Carbonate|-|Curve associated to a carbonate dominant lithology|OSDU|Workbook Published/PPFGCurveLithoType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|Composite|Composite|Composite|-|Curve associated to a composite lithology|OSDU|Workbook Published/PPFGCurveLithoType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|Igneous|Igneous|Igneous|-|Curve associated to a igneous rock dominant lithology|OSDU|Workbook Published/PPFGCurveLithoType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|Salt|Salt|Salt|-|Curve associated to a salt dominant lithology|OSDU|Workbook Published/PPFGCurveLithoType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|Sand|Sand|Sand|-|Curve associated to a sand dominant lithology|OSDU|Workbook Published/PPFGCurveLithoType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|Shale|Shale|Shale|-|Curve associated to a shale dominant lithology|OSDU|Workbook Published/PPFGCurveLithoType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
 
 
  
@@ -141,6 +141,8 @@ Reflects the lithological unit a PPFG curve is representing
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PPFGDataset.1.0.0](../work-product-component/PPFGDataset.1.0.0.md) | Curves[].CurveLithologyID | many (as array) |  |

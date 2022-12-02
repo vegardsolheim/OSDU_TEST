@@ -132,17 +132,17 @@ Detailed outcomes from a drilling activity
 * The table below shows all 9 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--ActivityOutcomeDetail:`|Code|Name|Description|AttributionAuthority|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|
-|circulation%20loss|circulation loss|Circulation Loss|Circulation lost to the formation.|OSDU|Workbook Published/ActivityOutcomeDetail.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|equipment%20failure|equipment failure|Equipment Failure|Equipment failure occurred.|OSDU|Workbook Published/ActivityOutcomeDetail.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|equipment%20hang|equipment hang|Equipment Hang|Operations had to be aborted due to an equipment issue|OSDU|Workbook Published/ActivityOutcomeDetail.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|injury|injury|Injury|Personnel injury in connection with drilling and/or drilling  related operations.|OSDU|Workbook Published/ActivityOutcomeDetail.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|kick|kick|Kick|Formation fluid invading the wellbore.|OSDU|Workbook Published/ActivityOutcomeDetail.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|mud%20loss|mud loss|Mud Loss|Circulation impossible due to plugging or failure of equipment.|OSDU|Workbook Published/ActivityOutcomeDetail.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|operation%20failed|operation failed|Operation Failed|Operation failed to achieve objective.|OSDU|Workbook Published/ActivityOutcomeDetail.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|stuck%20equipment|stuck equipment|Stuck Equipment|Equipment got stuck in the hole.|OSDU|Workbook Published/ActivityOutcomeDetail.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|success|success|Success|Operation achieved  the objective.|OSDU|Workbook Published/ActivityOutcomeDetail.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
+|`id` with prefix `namespace:reference-data--ActivityOutcomeDetail:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|circulation%20loss|circulation loss|Circulation Loss|-|Circulation lost to the formation.|OSDU|Workbook Published/ActivityOutcomeDetail.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
+|equipment%20failure|equipment failure|Equipment Failure|-|Equipment failure occurred.|OSDU|Workbook Published/ActivityOutcomeDetail.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
+|equipment%20hang|equipment hang|Equipment Hang|-|Operations had to be aborted due to an equipment issue|OSDU|Workbook Published/ActivityOutcomeDetail.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
+|injury|injury|Injury|-|Personnel injury in connection with drilling and/or drilling  related operations.|OSDU|Workbook Published/ActivityOutcomeDetail.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
+|kick|kick|Kick|-|Formation fluid invading the wellbore.|OSDU|Workbook Published/ActivityOutcomeDetail.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
+|mud%20loss|mud loss|Mud Loss|-|Circulation impossible due to plugging or failure of equipment.|OSDU|Workbook Published/ActivityOutcomeDetail.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
+|operation%20failed|operation failed|Operation Failed|-|Operation failed to achieve objective.|OSDU|Workbook Published/ActivityOutcomeDetail.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
+|stuck%20equipment|stuck equipment|Stuck Equipment|-|Equipment got stuck in the hole.|OSDU|Workbook Published/ActivityOutcomeDetail.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
+|success|success|Success|-|Operation achieved  the objective.|OSDU|Workbook Published/ActivityOutcomeDetail.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
 
 
  
@@ -154,6 +154,8 @@ Detailed outcomes from a drilling activity
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [OperationsReport.1.0.0](../master-data/OperationsReport.1.0.0.md) | DrillActivity[].ActivityOutcomeDetailID | many (as array) |  |

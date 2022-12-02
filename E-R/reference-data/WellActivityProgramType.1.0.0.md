@@ -132,10 +132,10 @@ Type of well activity program. Can be "Primary" or "Contingency"
 * The table below shows all 2 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--WellActivityProgramType:`|Code|Name|Description|AttributionAuthority|Source|CommitDate|NameAlias[].AliasName|
-|-----|-----|-----|-----|-----|-----|-----|-----|
-|CONT|CONT|Contingency|Secondary or Backup program|OSDU|Workbook Published/WellActivityProgramType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|Backup|
-|PRIM|PRIM|Primary|Primary or Principal program|OSDU|Workbook Published/WellActivityProgramType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|None|
+|`id` with prefix `namespace:reference-data--WellActivityProgramType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|NameAlias|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|CONT|CONT|Contingency|-|Secondary or Backup program|OSDU|Workbook Published/WellActivityProgramType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Backup"<br>&nbsp;&nbsp;}<br>]|
+|PRIM|PRIM|Primary|-|Primary or Principal program|OSDU|Workbook Published/WellActivityProgramType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|-|
 
 
  
@@ -147,6 +147,8 @@ Type of well activity program. Can be "Primary" or "Contingency"
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |

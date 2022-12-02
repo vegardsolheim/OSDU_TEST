@@ -132,11 +132,11 @@ Name of the role or personas that the record is technical assurance value is val
 * The table below shows all 3 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--WorkflowPersonaType:`|Code|Name|Description|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|
-|All|All|All|All personas, without any limitations.|Workbook Authoring/WorkflowPersonaType.1.0.0.xlsx; commit SHA ac692cc8.|2022-05-04T09:17:30+02:00|
-|SeismicInterpreter|SeismicInterpreter|Seismic Interpreter|Persona engaged with seismic interpretation.|Workbook Authoring/WorkflowPersonaType.1.0.0.xlsx; commit SHA ac692cc8.|2022-05-04T09:17:30+02:00|
-|SeismicProcessor|SeismicProcessor|Seismic Processor|Persona engaged with seismic processing.|Workbook Authoring/WorkflowPersonaType.1.0.0.xlsx; commit SHA ac692cc8.|2022-05-04T09:17:30+02:00|
+|`id` with prefix `namespace:reference-data--WorkflowPersonaType:`|Code|Name|Alias|Description|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|
+|All|All|All|-|All personas, without any limitations.|Workbook Authoring/WorkflowPersonaType.1.0.0.xlsx; commit SHA ac692cc8.|2022-05-04T09:17:30+02:00|
+|SeismicInterpreter|SeismicInterpreter|Seismic Interpreter|-|Persona engaged with seismic interpretation.|Workbook Authoring/WorkflowPersonaType.1.0.0.xlsx; commit SHA ac692cc8.|2022-05-04T09:17:30+02:00|
+|SeismicProcessor|SeismicProcessor|Seismic Processor|-|Persona engaged with seismic processing.|Workbook Authoring/WorkflowPersonaType.1.0.0.xlsx; commit SHA ac692cc8.|2022-05-04T09:17:30+02:00|
 
 
  
@@ -150,6 +150,8 @@ Name of the role or personas that the record is technical assurance value is val
 | Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
 | Referred to by | [AbstractTechnicalAssurance.1.0.0](../abstract/AbstractTechnicalAssurance.1.0.0.md) | AcceptableUsage[].WorkflowPersona | many (as array) |  |
 | Referred to by | [AbstractTechnicalAssurance.1.0.0](../abstract/AbstractTechnicalAssurance.1.0.0.md) | UnacceptableUsage[].WorkflowPersona | many (as array) |  |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |

@@ -122,18 +122,18 @@ Used to describe the service the umbilical is designed for (such as "Standard", 
 * The table below shows all 10 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--TubularUmbilicalServiceType:`|Code|Name|Source|CommitDate|
-|-----|-----|-----|-----|-----|
-|CO2Service|CO2Service|CO2 Service|Workbook Published/TubularUmbilicalServiceType.1.0.0.xlsx; commit SHA 633c18d7.|2021-04-12T20:33:02+02:00|
-|E1|E1|E1|Workbook Published/TubularUmbilicalServiceType.1.0.0.xlsx; commit SHA 633c18d7.|2021-04-12T20:33:02+02:00|
-|E2|E2|E2|Workbook Published/TubularUmbilicalServiceType.1.0.0.xlsx; commit SHA 633c18d7.|2021-04-12T20:33:02+02:00|
-|E3|E3|E3|Workbook Published/TubularUmbilicalServiceType.1.0.0.xlsx; commit SHA 633c18d7.|2021-04-12T20:33:02+02:00|
-|E4|E4|E4|Workbook Published/TubularUmbilicalServiceType.1.0.0.xlsx; commit SHA 633c18d7.|2021-04-12T20:33:02+02:00|
-|E5|E5|E5|Workbook Published/TubularUmbilicalServiceType.1.0.0.xlsx; commit SHA 633c18d7.|2021-04-12T20:33:02+02:00|
-|H2SSourService|H2SSourService|H2S Sour Service|Workbook Published/TubularUmbilicalServiceType.1.0.0.xlsx; commit SHA 633c18d7.|2021-04-12T20:33:02+02:00|
-|H2SSour|H2SSour|H2S Sour|Workbook Published/TubularUmbilicalServiceType.1.0.0.xlsx; commit SHA 633c18d7.|2021-04-12T20:33:02+02:00|
-|SpecialService|SpecialService|Special Service|Workbook Published/TubularUmbilicalServiceType.1.0.0.xlsx; commit SHA 633c18d7.|2021-04-12T20:33:02+02:00|
-|StandardService|StandardService|Standard Service|Workbook Published/TubularUmbilicalServiceType.1.0.0.xlsx; commit SHA 633c18d7.|2021-04-12T20:33:02+02:00|
+|`id` with prefix `namespace:reference-data--TubularUmbilicalServiceType:`|Code|Name|Alias|Description|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|
+|CO2Service|CO2Service|CO2 Service|-|-|Workbook Published/TubularUmbilicalServiceType.1.0.0.xlsx; commit SHA 633c18d7.|2021-04-12T20:33:02+02:00|
+|E1|E1|E1|-|-|Workbook Published/TubularUmbilicalServiceType.1.0.0.xlsx; commit SHA 633c18d7.|2021-04-12T20:33:02+02:00|
+|E2|E2|E2|-|-|Workbook Published/TubularUmbilicalServiceType.1.0.0.xlsx; commit SHA 633c18d7.|2021-04-12T20:33:02+02:00|
+|E3|E3|E3|-|-|Workbook Published/TubularUmbilicalServiceType.1.0.0.xlsx; commit SHA 633c18d7.|2021-04-12T20:33:02+02:00|
+|E4|E4|E4|-|-|Workbook Published/TubularUmbilicalServiceType.1.0.0.xlsx; commit SHA 633c18d7.|2021-04-12T20:33:02+02:00|
+|E5|E5|E5|-|-|Workbook Published/TubularUmbilicalServiceType.1.0.0.xlsx; commit SHA 633c18d7.|2021-04-12T20:33:02+02:00|
+|H2SSourService|H2SSourService|H2S Sour Service|-|-|Workbook Published/TubularUmbilicalServiceType.1.0.0.xlsx; commit SHA 633c18d7.|2021-04-12T20:33:02+02:00|
+|H2SSour|H2SSour|H2S Sour|-|-|Workbook Published/TubularUmbilicalServiceType.1.0.0.xlsx; commit SHA 633c18d7.|2021-04-12T20:33:02+02:00|
+|SpecialService|SpecialService|Special Service|-|-|Workbook Published/TubularUmbilicalServiceType.1.0.0.xlsx; commit SHA 633c18d7.|2021-04-12T20:33:02+02:00|
+|StandardService|StandardService|Standard Service|-|-|Workbook Published/TubularUmbilicalServiceType.1.0.0.xlsx; commit SHA 633c18d7.|2021-04-12T20:33:02+02:00|
 
 
  
@@ -145,6 +145,8 @@ Used to describe the service the umbilical is designed for (such as "Standard", 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |

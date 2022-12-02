@@ -29,6 +29,9 @@ left to right direction
 class "CatalogMapStateType" <<reference-data>>
 package "reference-data Entities" as ReferenceData <<frame>>
 {
+class "ExternalReferenceValueMapping" <<reference-data>> {
+MapStateID
+}
 class "ExternalUnitOfMeasure" <<reference-data>> {
 MapStateID
 }

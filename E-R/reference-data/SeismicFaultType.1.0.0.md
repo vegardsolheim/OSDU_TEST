@@ -122,12 +122,12 @@ Geological type of fault geometry, such as Thrust (thr), Reverse (rev), Normal(n
 * The table below shows all 4 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--SeismicFaultType:`|Code|Name|Description|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|
-|Normal|Normal|Normal|Dip-slip fault with hanging wall moving down relative to foot wall.|Workbook Published/SeismicFaultType.1.0.0.xlsx; commit SHA 8a70fc32.|2021-02-08T21:10:16-05:00|
-|Reverse|Reverse|Reverse|High angle dip-slip fault with hanging wall moving up relative to footwall.|Workbook Published/SeismicFaultType.1.0.0.xlsx; commit SHA 8a70fc32.|2021-02-08T21:10:16-05:00|
-|Strikeslip|Strikeslip|Strike-slip|Fault with lateral slip.|Workbook Published/SeismicFaultType.1.0.0.xlsx; commit SHA 8a70fc32.|2021-02-08T21:10:16-05:00|
-|Thrust|Thrust|Thrust|Low angle dip-slip fault with hanging wall moving up relative to footwall.|Workbook Published/SeismicFaultType.1.0.0.xlsx; commit SHA 8a70fc32.|2021-02-08T21:10:16-05:00|
+|`id` with prefix `namespace:reference-data--SeismicFaultType:`|Code|Name|Alias|Description|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|
+|Normal|Normal|Normal|-|Dip-slip fault with hanging wall moving down relative to foot wall.|Workbook Published/SeismicFaultType.1.0.0.xlsx; commit SHA 8a70fc32.|2021-02-08T21:10:16-05:00|
+|Reverse|Reverse|Reverse|-|High angle dip-slip fault with hanging wall moving up relative to footwall.|Workbook Published/SeismicFaultType.1.0.0.xlsx; commit SHA 8a70fc32.|2021-02-08T21:10:16-05:00|
+|Strikeslip|Strikeslip|Strike-slip|-|Fault with lateral slip.|Workbook Published/SeismicFaultType.1.0.0.xlsx; commit SHA 8a70fc32.|2021-02-08T21:10:16-05:00|
+|Thrust|Thrust|Thrust|-|Low angle dip-slip fault with hanging wall moving up relative to footwall.|Workbook Published/SeismicFaultType.1.0.0.xlsx; commit SHA 8a70fc32.|2021-02-08T21:10:16-05:00|
 
 
  
@@ -139,6 +139,8 @@ Geological type of fault geometry, such as Thrust (thr), Reverse (rev), Normal(n
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [FaultSystem.1.0.0](../work-product-component/FaultSystem.1.0.0.md) | Faults[].SeismicFaultTypeID | many (as array) |  |
 | Referred to by | [FaultSystem.1.1.0](../work-product-component/FaultSystem.1.1.0.md) | Faults[].SeismicFaultTypeID | many (as array) |  |
 | Referred to by | [FaultSystem.1.2.0](../work-product-component/FaultSystem.1.2.0.md) | Faults[].SeismicFaultTypeID | many (as array) |  |

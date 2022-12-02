@@ -122,12 +122,12 @@ The dimensionality of trace data sets (not as acquired but as in the dataset), s
 * The table below shows all 4 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--SeismicTraceDataDimensionalityType:`|Code|Name|Description|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|
-|1D|1D|1D|Trace dataset represents a single depth point (e.g. seismogram)|Workbook Published/SeismicTraceDataDimensionalityType.1.0.0.xlsx; commit SHA 8c7c5f5c.|2020-12-09T08:37:52-05:00|
-|2D|2D|2D|Trace dataset represents depth points along a line (e.g. section)|Workbook Published/SeismicTraceDataDimensionalityType.1.0.0.xlsx; commit SHA 8c7c5f5c.|2020-12-09T08:37:52-05:00|
-|3D|3D|3D|Trace dataset represents  depth points across a plane (e.g. volume)|Workbook Published/SeismicTraceDataDimensionalityType.1.0.0.xlsx; commit SHA 8c7c5f5c.|2020-12-09T08:37:52-05:00|
-|4D|4D|4D|Trace dataset represents depth points with time lapse|Workbook Published/SeismicTraceDataDimensionalityType.1.0.0.xlsx; commit SHA 8c7c5f5c.|2020-12-09T08:37:52-05:00|
+|`id` with prefix `namespace:reference-data--SeismicTraceDataDimensionalityType:`|Code|Name|Alias|Description|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|
+|1D|1D|1D|-|Trace dataset represents a single depth point (e.g. seismogram)|Workbook Published/SeismicTraceDataDimensionalityType.1.0.0.xlsx; commit SHA 8c7c5f5c.|2020-12-09T08:37:52-05:00|
+|2D|2D|2D|-|Trace dataset represents depth points along a line (e.g. section)|Workbook Published/SeismicTraceDataDimensionalityType.1.0.0.xlsx; commit SHA 8c7c5f5c.|2020-12-09T08:37:52-05:00|
+|3D|3D|3D|-|Trace dataset represents  depth points across a plane (e.g. volume)|Workbook Published/SeismicTraceDataDimensionalityType.1.0.0.xlsx; commit SHA 8c7c5f5c.|2020-12-09T08:37:52-05:00|
+|4D|4D|4D|-|Trace dataset represents depth points with time lapse|Workbook Published/SeismicTraceDataDimensionalityType.1.0.0.xlsx; commit SHA 8c7c5f5c.|2020-12-09T08:37:52-05:00|
 
 
  
@@ -139,6 +139,8 @@ The dimensionality of trace data sets (not as acquired but as in the dataset), s
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |

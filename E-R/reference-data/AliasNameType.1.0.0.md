@@ -133,24 +133,24 @@ Used to describe the type of name aliases.
 * The table below shows all 16 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--AliasNameType:`|Code|Name|Description|AttributionAuthority|AliasNameUniqueValueIndicator|AliasNameTypeClassID|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|Abbreviation|Abbreviation|Abbreviation|A shortened form of a word or phrase.|OSDU|False|AliasNameTypeClass:Abbreviation:|Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA a087c15b.|2021-05-21T07:16:42+00:00|
-|Acronym|Acronym|Acronym|An abbreviation formed from the initial letters of the full name and pronounced as a word.|OSDU|False|AliasNameTypeClass:Acronym:|Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA a087c15b.|2021-05-21T07:16:42+00:00|
-|CommonName|CommonName|Common Name|A common name by which a person, company, or other entity is known.|OSDU|False|-|Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA a087c15b.|2021-05-21T07:16:42+00:00|
-|DisplayName|DisplayName|DisplayName|A name string alias designed to be used for display purposes. |OSDU|False|AliasNameTypeClass:Acronym:|Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA a087c15b.|2021-05-21T07:16:42+00:00|
-|IndustryCode|IndustryCode|Industry Code|Short identifier from industry standard register|OSDU|False|-|Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA a087c15b.|2021-05-21T07:16:42+00:00|
-|IndustryName|IndustryName|Industry Name|Name from industry standard register. |OSDU|False|-|Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA a087c15b.|2021-05-21T07:16:42+00:00|
-|LeaseIdentifier|LeaseIdentifier|Lease Identifier|A name usually associated with the lease or block, the leaseholder, or other entity associated with the lease.|OSDU|False|-|Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA a087c15b.|2021-05-21T07:16:42+00:00|
-|LocalLanguageName|LocalLanguageName|Local Language Name|An alias name in local language.|OSDU|False|-|Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA a087c15b.|2021-05-21T07:16:42+00:00|
-|PreferredName|PreferredName|Preferred Name|Preferred name assigned by the firm. |OSDU|False|-|Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA a087c15b.|2021-05-21T07:16:42+00:00|
-|ProjectNumber|ProjectNumber|Project Number|This is the number by which a project is known.|OSDU|True|AliasNameTypeClass:SystemIdentifier:|Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA a087c15b.|2021-05-21T07:16:42+00:00|
-|RegulatoryIdentifier|RegulatoryIdentifier|Regulatory Identifier|The identifier assigned and used by the regulatory agency that permitted the facility (e.g. well, wellbore, completion).|OSDU|True|AliasNameTypeClass:StandardIdentifier:|Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA a087c15b.|2021-05-21T07:16:42+00:00|
-|RegulatoryName|RegulatoryName|Regulatory Name|The name assigned and used by the regulatory agency that permitted the facility (e.g. well).|OSDU|False|-|Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA a087c15b.|2021-05-21T07:16:42+00:00|
-|ShortName|ShortName|Short Name|A short name or abbreviated name.|OSDU|False|-|Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA a087c15b.|2021-05-21T07:16:42+00:00|
-|SubscriptionWellName|SubscriptionWellName|Subscription Well Name|Well name supplied by subscription organisation. |OSDU|False|-|Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA a087c15b.|2021-05-21T07:16:42+00:00|
-|UniqueIdentifier|UniqueIdentifier|Unique Identifier|Unique company identifier tagged to an object throughout it&#x27;s lifecycle. (e.g. well, wellbore) |OSDU|True|AliasNameTypeClass:SystemIdentifier:|Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA a087c15b.|2021-05-21T07:16:42+00:00|
-|WellboreNumber|WellboreNumber|Wellbore Number|A wellbore identifier in context of a regulatory agency, e.g. NPD, OGA.|OSDU|True|AliasNameTypeClass:SystemIdentifier:|Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA a087c15b.|2021-05-21T07:16:42+00:00|
+|`id` with prefix `namespace:reference-data--AliasNameType:`|Code|Name|Alias|Description|AttributionAuthority|AliasNameUniqueValueIndicator|AliasNameTypeClassID|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|Abbreviation|Abbreviation|Abbreviation|-|A shortened form of a word or phrase.|OSDU|False|AliasNameTypeClass:Abbreviation:|Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA a087c15b.|2021-05-21T07:16:42+00:00|
+|Acronym|Acronym|Acronym|-|An abbreviation formed from the initial letters of the full name and pronounced as a word.|OSDU|False|AliasNameTypeClass:Acronym:|Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA a087c15b.|2021-05-21T07:16:42+00:00|
+|CommonName|CommonName|Common Name|-|A common name by which a person, company, or other entity is known.|OSDU|False|-|Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA a087c15b.|2021-05-21T07:16:42+00:00|
+|DisplayName|DisplayName|DisplayName|-|A name string alias designed to be used for display purposes.|OSDU|False|AliasNameTypeClass:Acronym:|Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA a087c15b.|2021-05-21T07:16:42+00:00|
+|IndustryCode|IndustryCode|Industry Code|-|Short identifier from industry standard register|OSDU|False|-|Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA a087c15b.|2021-05-21T07:16:42+00:00|
+|IndustryName|IndustryName|Industry Name|-|Name from industry standard register.|OSDU|False|-|Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA a087c15b.|2021-05-21T07:16:42+00:00|
+|LeaseIdentifier|LeaseIdentifier|Lease Identifier|-|A name usually associated with the lease or block, the leaseholder, or other entity associated with the lease.|OSDU|False|-|Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA a087c15b.|2021-05-21T07:16:42+00:00|
+|LocalLanguageName|LocalLanguageName|Local Language Name|-|An alias name in local language.|OSDU|False|-|Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA a087c15b.|2021-05-21T07:16:42+00:00|
+|PreferredName|PreferredName|Preferred Name|-|Preferred name assigned by the firm.|OSDU|False|-|Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA a087c15b.|2021-05-21T07:16:42+00:00|
+|ProjectNumber|ProjectNumber|Project Number|-|This is the number by which a project is known.|OSDU|True|AliasNameTypeClass:SystemIdentifier:|Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA a087c15b.|2021-05-21T07:16:42+00:00|
+|RegulatoryIdentifier|RegulatoryIdentifier|Regulatory Identifier|-|The identifier assigned and used by the regulatory agency that permitted the facility (e.g. well, wellbore, completion).|OSDU|True|AliasNameTypeClass:StandardIdentifier:|Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA a087c15b.|2021-05-21T07:16:42+00:00|
+|RegulatoryName|RegulatoryName|Regulatory Name|-|The name assigned and used by the regulatory agency that permitted the facility (e.g. well).|OSDU|False|-|Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA a087c15b.|2021-05-21T07:16:42+00:00|
+|ShortName|ShortName|Short Name|-|A short name or abbreviated name.|OSDU|False|-|Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA a087c15b.|2021-05-21T07:16:42+00:00|
+|SubscriptionWellName|SubscriptionWellName|Subscription Well Name|-|Well name supplied by subscription organisation.|OSDU|False|-|Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA a087c15b.|2021-05-21T07:16:42+00:00|
+|UniqueIdentifier|UniqueIdentifier|Unique Identifier|-|Unique company identifier tagged to an object throughout it&#x27;s lifecycle. (e.g. well, wellbore)|OSDU|True|AliasNameTypeClass:SystemIdentifier:|Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA a087c15b.|2021-05-21T07:16:42+00:00|
+|WellboreNumber|WellboreNumber|Wellbore Number|-|A wellbore identifier in context of a regulatory agency, e.g. NPD, OGA.|OSDU|True|AliasNameTypeClass:SystemIdentifier:|Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA a087c15b.|2021-05-21T07:16:42+00:00|
 
 
  
@@ -163,6 +163,8 @@ Used to describe the type of name aliases.
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md) | AliasNameTypeID | one |  |
 | Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |

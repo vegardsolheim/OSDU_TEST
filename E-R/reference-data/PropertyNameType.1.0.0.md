@@ -122,15 +122,15 @@ Name of a measured or observed property, such as Vp, Vs, epsilon, delta, eta.
 * The table below shows all 7 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--PropertyNameType:`|Code|Name|Description|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|
-|Delta|Delta|Delta|Anisotropy parameter - near offset |Workbook Published/PropertyNameType.1.0.0.xlsx; commit SHA 447bff85.|2021-02-08T21:23:56-05:00|
-|Epsilon|Epsilon|Epsilon|Anisotropy parameter - horizontal versus vertical difference|Workbook Published/PropertyNameType.1.0.0.xlsx; commit SHA 447bff85.|2021-02-08T21:23:56-05:00|
-|Eta|Eta|Eta|Anisotropy parameter - long offset deviation from nmo|Workbook Published/PropertyNameType.1.0.0.xlsx; commit SHA 447bff85.|2021-02-08T21:23:56-05:00|
-|V0|V0|V0|Velocity parameter - zero offset|Workbook Published/PropertyNameType.1.0.0.xlsx; commit SHA 447bff85.|2021-02-08T21:23:56-05:00|
-|Vnmo|Vnmo|Vnmo|Velocity parameter - hyperbolic moveout|Workbook Published/PropertyNameType.1.0.0.xlsx; commit SHA 447bff85.|2021-02-08T21:23:56-05:00|
-|Vp|Vp|Vp|Velocity parameter - primary wave group velocity|Workbook Published/PropertyNameType.1.0.0.xlsx; commit SHA 447bff85.|2021-02-08T21:23:56-05:00|
-|Vs|Vs|Vs|Velocity parameter - shear wave group velocity|Workbook Published/PropertyNameType.1.0.0.xlsx; commit SHA 447bff85.|2021-02-08T21:23:56-05:00|
+|`id` with prefix `namespace:reference-data--PropertyNameType:`|Code|Name|Alias|Description|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|
+|Delta|Delta|Delta|-|Anisotropy parameter - near offset|Workbook Published/PropertyNameType.1.0.0.xlsx; commit SHA 447bff85.|2021-02-08T21:23:56-05:00|
+|Epsilon|Epsilon|Epsilon|-|Anisotropy parameter - horizontal versus vertical difference|Workbook Published/PropertyNameType.1.0.0.xlsx; commit SHA 447bff85.|2021-02-08T21:23:56-05:00|
+|Eta|Eta|Eta|-|Anisotropy parameter - long offset deviation from nmo|Workbook Published/PropertyNameType.1.0.0.xlsx; commit SHA 447bff85.|2021-02-08T21:23:56-05:00|
+|V0|V0|V0|-|Velocity parameter - zero offset|Workbook Published/PropertyNameType.1.0.0.xlsx; commit SHA 447bff85.|2021-02-08T21:23:56-05:00|
+|Vnmo|Vnmo|Vnmo|-|Velocity parameter - hyperbolic moveout|Workbook Published/PropertyNameType.1.0.0.xlsx; commit SHA 447bff85.|2021-02-08T21:23:56-05:00|
+|Vp|Vp|Vp|-|Velocity parameter - primary wave group velocity|Workbook Published/PropertyNameType.1.0.0.xlsx; commit SHA 447bff85.|2021-02-08T21:23:56-05:00|
+|Vs|Vs|Vs|-|Velocity parameter - shear wave group velocity|Workbook Published/PropertyNameType.1.0.0.xlsx; commit SHA 447bff85.|2021-02-08T21:23:56-05:00|
 
 
  
@@ -142,6 +142,8 @@ Name of a measured or observed property, such as Vp, Vs, epsilon, delta, eta.
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |

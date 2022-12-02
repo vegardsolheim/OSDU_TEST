@@ -133,14 +133,14 @@ A qualification of a mapping between catalog items. Mappings can be between 'ide
 * The table below shows all 6 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--CatalogMapStateType:`|Code|Name|Description|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|conditional|conditional|conditional|Indicates a mapping to a similar alternative with a different underlying conversion factor in the less significant digits. Other mapping alternatives may be available.|Energistics|Energistics Unit of Measure Standard|1.0|Workbook Published/CatalogMapStateType.1.0.0.xlsx; commit SHA 54e89405.|2022-02-05T15:50:17+01:00|
-|conversion|conversion|conversion|A direct mapping is not specified, but the value can be converted to a supported item if the source definition is presumed to be valid.|Energistics|Energistics Unit of Measure Standard|1.0|Workbook Published/CatalogMapStateType.1.0.0.xlsx; commit SHA 54e89405.|2022-02-05T15:50:17+01:00|
-|corrected|corrected|corrected|Indicates that the target conversion factor represents a correction to the source conversion factor. That is, the source conversion factor has a problem. The value should be treated the same as for a state of precision.|Energistics|Energistics Unit of Measure Standard|1.0|Workbook Published/CatalogMapStateType.1.0.0.xlsx; commit SHA 54e89405.|2022-02-05T15:50:17+01:00|
-|identical|identical|identical|Indicates that the target conversion factor is identical to the source conversion factor. A copy of the value should be assigned the target unit.|Energistics|Energistics Unit of Measure Standard|1.0|Workbook Published/CatalogMapStateType.1.0.0.xlsx; commit SHA 54e89405.|2022-02-05T15:50:17+01:00|
-|precision|precision|precision|Indicates that the target conversion factor has greater precision (i.e., changes in least significant digits). If there is knowledge that the value was converted from a different unit in the source dictionary, then consider using that conversion factor to reproduce the original value before converting to the target unit using a more precise target conversion factor. Otherwise, a copy of the value should be assigned the unit mapsTo.|Energistics|Energistics Unit of Measure Standard|1.0|Workbook Published/CatalogMapStateType.1.0.0.xlsx; commit SHA 54e89405.|2022-02-05T15:50:17+01:00|
-|unsupported|unsupported|unsupported|A mapping is not specified because the underlying concept is not supported.|Energistics|Energistics Unit of Measure Standard|1.0|Workbook Published/CatalogMapStateType.1.0.0.xlsx; commit SHA 54e89405.|2022-02-05T15:50:17+01:00|
+|`id` with prefix `namespace:reference-data--CatalogMapStateType:`|Code|Name|Alias|Description|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|conditional|conditional|conditional|-|Indicates a mapping to a similar alternative with a different underlying conversion factor in the less significant digits. Other mapping alternatives may be available.|Energistics|Energistics Unit of Measure Standard|1.0|Workbook Published/CatalogMapStateType.1.0.0.xlsx; commit SHA 54e89405.|2022-02-05T15:50:17+01:00|
+|conversion|conversion|conversion|-|A direct mapping is not specified, but the value can be converted to a supported item if the source definition is presumed to be valid.|Energistics|Energistics Unit of Measure Standard|1.0|Workbook Published/CatalogMapStateType.1.0.0.xlsx; commit SHA 54e89405.|2022-02-05T15:50:17+01:00|
+|corrected|corrected|corrected|-|Indicates that the target conversion factor represents a correction to the source conversion factor. That is, the source conversion factor has a problem. The value should be treated the same as for a state of precision.|Energistics|Energistics Unit of Measure Standard|1.0|Workbook Published/CatalogMapStateType.1.0.0.xlsx; commit SHA 54e89405.|2022-02-05T15:50:17+01:00|
+|identical|identical|identical|-|Indicates that the target conversion factor is identical to the source conversion factor. A copy of the value should be assigned the target unit.|Energistics|Energistics Unit of Measure Standard|1.0|Workbook Published/CatalogMapStateType.1.0.0.xlsx; commit SHA 54e89405.|2022-02-05T15:50:17+01:00|
+|precision|precision|precision|-|Indicates that the target conversion factor has greater precision (i.e., changes in least significant digits). If there is knowledge that the value was converted from a different unit in the source dictionary, then consider using that conversion factor to reproduce the original value before converting to the target unit using a more precise target conversion factor. Otherwise, a copy of the value should be assigned the unit mapsTo.|Energistics|Energistics Unit of Measure Standard|1.0|Workbook Published/CatalogMapStateType.1.0.0.xlsx; commit SHA 54e89405.|2022-02-05T15:50:17+01:00|
+|unsupported|unsupported|unsupported|-|A mapping is not specified because the underlying concept is not supported.|Energistics|Energistics Unit of Measure Standard|1.0|Workbook Published/CatalogMapStateType.1.0.0.xlsx; commit SHA 54e89405.|2022-02-05T15:50:17+01:00|
 
 
  
@@ -152,6 +152,9 @@ A qualification of a mapping between catalog items. Mappings can be between 'ide
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | MapStateID | one |  |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [ExternalUnitOfMeasure.1.0.0](ExternalUnitOfMeasure.1.0.0.md) | MapStateID | one |  |
 | Referred to by | [ExternalUnitQuantity.1.0.0](ExternalUnitQuantity.1.0.0.md) | MapStateID | one |  |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |

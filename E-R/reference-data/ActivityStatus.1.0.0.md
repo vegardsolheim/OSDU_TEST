@@ -134,13 +134,13 @@ Workflow status for the state of the Activity, e.g., Planned, InProgress, Comple
 * The table below shows all 5 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--ActivityStatus:`|Code|Name|Description|AttributionAuthority|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|
-|Aborted|Aborted|Aborted|The activity state transitioned from Planned, InProgress or Suspended to an aborted state. The activity is not completed, the final state.|-|Workbook Published/ActivityStatus.1.0.0.xlsx; commit SHA c95af075.|2022-09-21T09:03:43+02:00|
-|Completed|Completed|Completed|The ongoing (InProgress) activity transitioned into the completed state. This is the final ActivityStatus for a successful completion.|OSDU|Workbook Published/ActivityStatus.1.0.0.xlsx; commit SHA f16e66cd.|2022-09-23T08:52:02+02:00|
-|InProgress|InProgress|In Progress|A Planned or Suspended activity has changed state to InProgress, which means the activity is ongoing but neither Completed, Suspended nor Aborted.|OSDU|Workbook Published/ActivityStatus.1.0.0.xlsx; commit SHA f16e66cd.|2022-09-23T08:52:02+02:00|
-|Planned|Planned|Planned|The activity is in planned state, the first of all states in the activity life cycle.|OSDU|Workbook Published/ActivityStatus.1.0.0.xlsx; commit SHA b458f4b5.|2022-09-20T19:57:51+02:00|
-|Suspended|Suspended|Suspended|The activity was previously in InProgress state but has been paused temporarily. The next state transition is to InProgress (continue) or Aborted.|OSDU|Workbook Published/ActivityStatus.1.0.0.xlsx; commit SHA b458f4b5.|2022-09-20T19:57:51+02:00|
+|`id` with prefix `namespace:reference-data--ActivityStatus:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|Aborted|Aborted|Aborted|-|The activity state transitioned from Planned, InProgress or Suspended to an aborted state. The activity is not completed, the final state.|-|Workbook Published/ActivityStatus.1.0.0.xlsx; commit SHA c95af075.|2022-09-21T09:03:43+02:00|
+|Completed|Completed|Completed|-|The ongoing (InProgress) activity transitioned into the completed state. This is the final ActivityStatus for a successful completion.|OSDU|Workbook Published/ActivityStatus.1.0.0.xlsx; commit SHA f16e66cd.|2022-09-23T08:52:02+02:00|
+|InProgress|InProgress|In Progress|-|A Planned or Suspended activity has changed state to InProgress, which means the activity is ongoing but neither Completed, Suspended nor Aborted.|OSDU|Workbook Published/ActivityStatus.1.0.0.xlsx; commit SHA f16e66cd.|2022-09-23T08:52:02+02:00|
+|Planned|Planned|Planned|-|The activity is in planned state, the first of all states in the activity life cycle.|OSDU|Workbook Published/ActivityStatus.1.0.0.xlsx; commit SHA b458f4b5.|2022-09-20T19:57:51+02:00|
+|Suspended|Suspended|Suspended|-|The activity was previously in InProgress state but has been paused temporarily. The next state transition is to InProgress (continue) or Aborted.|OSDU|Workbook Published/ActivityStatus.1.0.0.xlsx; commit SHA b458f4b5.|2022-09-20T19:57:51+02:00|
 
 
  
@@ -153,6 +153,8 @@ Workflow status for the state of the Activity, e.g., Planned, InProgress, Comple
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractActivityState.1.0.0](../abstract/AbstractActivityState.1.0.0.md) | ActivityStatusID | one |  |
 | Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |

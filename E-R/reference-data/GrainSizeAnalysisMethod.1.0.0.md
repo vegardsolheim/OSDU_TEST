@@ -132,10 +132,10 @@ A reference-value record describing a GrainSizeAnalysis method.
 * The table below shows all 2 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--GrainSizeAnalysisMethod:`|Code|Name|Description|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|
-|LPSA|LPSA|LPSA|Laser particle size analysis, LPSA, is an optical sieve technique.|Workbook Published/GrainSizeAnalysisMethod.1.0.0.xlsx; commit SHA cab01380.|2022-08-18T10:39:13+02:00|
-|SieveAnalysis|SieveAnalysis|Sieve Analysis|A method using a set of sieves with decreasing opening sizes, simply shaking the sample in sieves until the amount retained becomes more or less constant.|Workbook Published/GrainSizeAnalysisMethod.1.0.0.xlsx; commit SHA cab01380.|2022-08-18T10:39:13+02:00|
+|`id` with prefix `namespace:reference-data--GrainSizeAnalysisMethod:`|Code|Name|Alias|Description|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|
+|LPSA|LPSA|LPSA|-|Laser particle size analysis, LPSA, is an optical sieve technique.|Workbook Published/GrainSizeAnalysisMethod.1.0.0.xlsx; commit SHA cab01380.|2022-08-18T10:39:13+02:00|
+|SieveAnalysis|SieveAnalysis|Sieve Analysis|-|A method using a set of sieves with decreasing opening sizes, simply shaking the sample in sieves until the amount retained becomes more or less constant.|Workbook Published/GrainSizeAnalysisMethod.1.0.0.xlsx; commit SHA cab01380.|2022-08-18T10:39:13+02:00|
 
 
  
@@ -147,6 +147,8 @@ A reference-value record describing a GrainSizeAnalysis method.
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |

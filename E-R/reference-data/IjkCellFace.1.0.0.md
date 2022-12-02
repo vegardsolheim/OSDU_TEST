@@ -132,14 +132,14 @@ An enumeration of the face of a cell in an IJK grid.
 * The table below shows all 6 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--IjkCellFace:`|Code|Name|Description|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|
-|I_MINUS|I_MINUS|I_MINUS|The face of the IJK cell (hexahedron) which is on the descending I direction|Workbook Published/IjkCellFace.1.0.0.xlsx; commit SHA e668e1c0.|2022-01-25T11:50:16+01:00|
-|I_PLUS|I_PLUS|I_PLUS|The face of the IJK cell (hexahedron) which is on the ascending I direction|Workbook Published/IjkCellFace.1.0.0.xlsx; commit SHA e668e1c0.|2022-01-25T11:50:16+01:00|
-|J_MINUS|J_MINUS|J_MINUS|The face of the IJK cell (hexahedron) which is on the descending J direction|Workbook Published/IjkCellFace.1.0.0.xlsx; commit SHA e668e1c0.|2022-01-25T11:50:16+01:00|
-|J_PLUS|J_PLUS|J_PLUS|The face of the IJK cell (hexahedron) which is on the ascending J direction|Workbook Published/IjkCellFace.1.0.0.xlsx; commit SHA e668e1c0.|2022-01-25T11:50:16+01:00|
-|K_MINUS|K_MINUS|K_MINUS|The face of the IJK cell (hexahedron) which is on the descending K direction|Workbook Published/IjkCellFace.1.0.0.xlsx; commit SHA e668e1c0.|2022-01-25T11:50:16+01:00|
-|K_PLUS|K_PLUS|K_PLUS|The face of the IJK cell (hexahedron) which is on the ascending K direction|Workbook Published/IjkCellFace.1.0.0.xlsx; commit SHA e668e1c0.|2022-01-25T11:50:16+01:00|
+|`id` with prefix `namespace:reference-data--IjkCellFace:`|Code|Name|Alias|Description|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|
+|I_MINUS|I_MINUS|I_MINUS|-|The face of the IJK cell (hexahedron) which is on the descending I direction|Workbook Published/IjkCellFace.1.0.0.xlsx; commit SHA e668e1c0.|2022-01-25T11:50:16+01:00|
+|I_PLUS|I_PLUS|I_PLUS|-|The face of the IJK cell (hexahedron) which is on the ascending I direction|Workbook Published/IjkCellFace.1.0.0.xlsx; commit SHA e668e1c0.|2022-01-25T11:50:16+01:00|
+|J_MINUS|J_MINUS|J_MINUS|-|The face of the IJK cell (hexahedron) which is on the descending J direction|Workbook Published/IjkCellFace.1.0.0.xlsx; commit SHA e668e1c0.|2022-01-25T11:50:16+01:00|
+|J_PLUS|J_PLUS|J_PLUS|-|The face of the IJK cell (hexahedron) which is on the ascending J direction|Workbook Published/IjkCellFace.1.0.0.xlsx; commit SHA e668e1c0.|2022-01-25T11:50:16+01:00|
+|K_MINUS|K_MINUS|K_MINUS|-|The face of the IJK cell (hexahedron) which is on the descending K direction|Workbook Published/IjkCellFace.1.0.0.xlsx; commit SHA e668e1c0.|2022-01-25T11:50:16+01:00|
+|K_PLUS|K_PLUS|K_PLUS|-|The face of the IJK cell (hexahedron) which is on the ascending K direction|Workbook Published/IjkCellFace.1.0.0.xlsx; commit SHA e668e1c0.|2022-01-25T11:50:16+01:00|
 
 
  
@@ -152,6 +152,8 @@ An enumeration of the face of a cell in an IJK grid.
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractIjkGridFlowSimulationBoundaryConnection.1.0.0](../abstract/AbstractIjkGridFlowSimulationBoundaryConnection.1.0.0.md) | Face | one |  |
 | Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |

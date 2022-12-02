@@ -132,10 +132,10 @@ A type of security scheme, such as OAuth2, used to generate access credentials t
 * The table below shows all 2 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--SecuritySchemeType:`|Code|Name|Description|AttributionAuthority|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|
-|Bearer|Bearer|Bearer Token|Requests are authorized using an access key, such as a JSON Web Token (JWT).|OSDU|Workbook Published/SecuritySchemeType.1.0.0.xlsx; commit SHA a32f0561.|2022-07-01T11:30:40-05:00|
-|OAuth2|OAuth2|OAuth 2.0|Requests are authorized using open, industry-standard OAuth 2.0 authorization flows.|OSDU|Workbook Published/SecuritySchemeType.1.0.0.xlsx; commit SHA a32f0561.|2022-07-01T11:30:40-05:00|
+|`id` with prefix `namespace:reference-data--SecuritySchemeType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|Bearer|Bearer|Bearer Token|-|Requests are authorized using an access key, such as a JSON Web Token (JWT).|OSDU|Workbook Published/SecuritySchemeType.1.0.0.xlsx; commit SHA a32f0561.|2022-07-01T11:30:40-05:00|
+|OAuth2|OAuth2|OAuth 2.0|-|Requests are authorized using open, industry-standard OAuth 2.0 authorization flows.|OSDU|Workbook Published/SecuritySchemeType.1.0.0.xlsx; commit SHA a32f0561.|2022-07-01T11:30:40-05:00|
 
 
  
@@ -149,6 +149,8 @@ A type of security scheme, such as OAuth2, used to generate access credentials t
 | Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
 | Referred to by | [ConnectedSourceRegistryEntry.1.0.0](../master-data/ConnectedSourceRegistryEntry.1.0.0.md) | SecuritySchemes[].TypeID | many (as array) |  |
 | Referred to by | [ConnectedSourceRegistryEntry.1.1.0](../master-data/ConnectedSourceRegistryEntry.1.1.0.md) | SecuritySchemes[].TypeID | many (as array) |  |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |

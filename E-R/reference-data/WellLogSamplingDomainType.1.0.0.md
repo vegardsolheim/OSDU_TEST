@@ -133,14 +133,14 @@ The reference type for the well log, e.g. the domain of the reference curve. The
 * The table below shows all 6 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--WellLogSamplingDomainType:`|Code|Name|Description|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|Depth|Depth|Depth|Sampling is along the wellbore from the vertical reference point as defined in WellLog data.VerticalMeasurement.|OSDU|OSDU|M7|Workbook Published/WellLogSamplingDomainType.1.0.0.xlsx; commit SHA 8263ec72.|2021-05-14T06:41:10+00:00|
-|SeismicOneWayTravelTime|SeismicOneWayTravelTime|Seismic One-Way Travel Time|Sampling is in seismic one-way travel-time from the zero-time reference given by WellLog data.SeismicReferenceDatum.|OSDU|OSDU|M7|Workbook Published/WellLogSamplingDomainType.1.0.0.xlsx; commit SHA 8263ec72.|2021-05-14T06:41:10+00:00|
-|SeismicTwoWayTravelTime|SeismicTwoWayTravelTime|Seismic Two Way Travel Time|Sampling is in seismic two-way travel-time from the zero-time reference given by WellLog data.SeismicReferenceDatum.|OSDU|OSDU|M7|Workbook Published/WellLogSamplingDomainType.1.0.0.xlsx; commit SHA 8263ec72.|2021-05-14T06:41:10+00:00|
-|TimePast-1900-01-01|TimePast-1900-01-01|Time past Jan 1, 1900|Sampling is  in time past the Network Time Protocol epoch January 1, 1900. If WellLog data.ZeroTime is populated, it is measured relative to data.ZeroTime.|OSDU|OSDU|M7|Workbook Published/WellLogSamplingDomainType.1.0.0.xlsx; commit SHA 8263ec72.|2021-05-14T06:41:10+00:00|
-|TimePast-1970-01-01|TimePast-1970-01-01|Time past Jan 1, 1970|Sampling is in time past 1970-01-01T00:00:00, the UNIX epoch. If WellLog data.ZeroTime is populated, it is measured relative to data.ZeroTime.|OSDU|OSDU|M7|Workbook Published/WellLogSamplingDomainType.1.0.0.xlsx; commit SHA 8263ec72.|2021-05-14T06:41:10+00:00|
-|TimeUnreferenced|TimeUnreferenced|Time Unreferenced|Sampling is in non-absolute time, e.g. a simulated calendar time.|OSDU|OSDU|M7|Workbook Published/WellLogSamplingDomainType.1.0.0.xlsx; commit SHA 8263ec72.|2021-05-14T06:41:10+00:00|
+|`id` with prefix `namespace:reference-data--WellLogSamplingDomainType:`|Code|Name|Alias|Description|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|Depth|Depth|Depth|-|Sampling is along the wellbore from the vertical reference point as defined in WellLog data.VerticalMeasurement.|OSDU|OSDU|M7|Workbook Published/WellLogSamplingDomainType.1.0.0.xlsx; commit SHA 8263ec72.|2021-05-14T06:41:10+00:00|
+|SeismicOneWayTravelTime|SeismicOneWayTravelTime|Seismic One-Way Travel Time|-|Sampling is in seismic one-way travel-time from the zero-time reference given by WellLog data.SeismicReferenceDatum.|OSDU|OSDU|M7|Workbook Published/WellLogSamplingDomainType.1.0.0.xlsx; commit SHA 8263ec72.|2021-05-14T06:41:10+00:00|
+|SeismicTwoWayTravelTime|SeismicTwoWayTravelTime|Seismic Two Way Travel Time|-|Sampling is in seismic two-way travel-time from the zero-time reference given by WellLog data.SeismicReferenceDatum.|OSDU|OSDU|M7|Workbook Published/WellLogSamplingDomainType.1.0.0.xlsx; commit SHA 8263ec72.|2021-05-14T06:41:10+00:00|
+|TimePast-1900-01-01|TimePast-1900-01-01|Time past Jan 1, 1900|-|Sampling is  in time past the Network Time Protocol epoch January 1, 1900. If WellLog data.ZeroTime is populated, it is measured relative to data.ZeroTime.|OSDU|OSDU|M7|Workbook Published/WellLogSamplingDomainType.1.0.0.xlsx; commit SHA 8263ec72.|2021-05-14T06:41:10+00:00|
+|TimePast-1970-01-01|TimePast-1970-01-01|Time past Jan 1, 1970|-|Sampling is in time past 1970-01-01T00:00:00, the UNIX epoch. If WellLog data.ZeroTime is populated, it is measured relative to data.ZeroTime.|OSDU|OSDU|M7|Workbook Published/WellLogSamplingDomainType.1.0.0.xlsx; commit SHA 8263ec72.|2021-05-14T06:41:10+00:00|
+|TimeUnreferenced|TimeUnreferenced|Time Unreferenced|-|Sampling is in non-absolute time, e.g. a simulated calendar time.|OSDU|OSDU|M7|Workbook Published/WellLogSamplingDomainType.1.0.0.xlsx; commit SHA 8263ec72.|2021-05-14T06:41:10+00:00|
 
 
  
@@ -152,6 +152,8 @@ The reference type for the well log, e.g. the domain of the reference curve. The
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |

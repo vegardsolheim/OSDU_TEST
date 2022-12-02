@@ -132,11 +132,11 @@ An enumeration for column shape types based on RESQML, i.e. triangular, quadrila
 * The table below shows all 3 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--ColumnShapeType:`|Code|Name|Description|AttributionAuthority|AttributionPublication|ID|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|polygonal|polygonal|polygonal|A column looking as a stack of polygons|Energistics|From RESQML 2.0.1 Data Exchange format|polygonal|Workbook Published/ColumnShapeType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
-|quadrilateral|quadrilateral|quadrilateral|A column looking as a stack of quadrilaterals|Energistics|From RESQML 2.0.1 Data Exchange format|quadrilateral|Workbook Published/ColumnShapeType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
-|triangular|triangular|triangular|A column looking as a stack of triangles|Energistics|From RESQML 2.0.1 Data Exchange format|triangular|Workbook Published/ColumnShapeType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
+|`id` with prefix `namespace:reference-data--ColumnShapeType:`|Code|Name|Alias|Description|AttributionAuthority|AttributionPublication|ID|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|polygonal|polygonal|polygonal|-|A column looking as a stack of polygons|Energistics|From RESQML 2.0.1 Data Exchange format|polygonal|Workbook Published/ColumnShapeType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
+|quadrilateral|quadrilateral|quadrilateral|-|A column looking as a stack of quadrilaterals|Energistics|From RESQML 2.0.1 Data Exchange format|quadrilateral|Workbook Published/ColumnShapeType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
+|triangular|triangular|triangular|-|A column looking as a stack of triangles|Energistics|From RESQML 2.0.1 Data Exchange format|triangular|Workbook Published/ColumnShapeType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
 
 
  
@@ -149,6 +149,8 @@ An enumeration for column shape types based on RESQML, i.e. triangular, quadrila
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
 | Referred to by | [AbstractUnstructuredColumnLayerGridPatch.1.0.0](../abstract/AbstractUnstructuredColumnLayerGridPatch.1.0.0.md) | ColumnShapeID | one |  |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
