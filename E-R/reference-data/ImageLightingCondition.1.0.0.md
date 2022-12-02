@@ -132,11 +132,11 @@ The type of lighting conditions captured in the image.
 * The table below shows all 3 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--ImageLightingCondition:`|Code|Name|Description|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|
-|Natural|Natural|Natural|Hmm, how is this different from White? Sunlight, daylight?|Workbook Authoring/ImageLightingCondition.1.0.0.xlsx; commit SHA 595c8764.|2022-10-06T11:54:28+02:00|
-|Ultraviolet|Ultraviolet|Ultraviolet|The image was taken with ultraviolet light, i.e., wavelengths between 10 -400 nm.|Workbook Authoring/ImageLightingCondition.1.0.0.xlsx; commit SHA 595c8764.|2022-10-06T11:54:28+02:00|
-|White|White|White|White light is a combination of lights of different wavelengths.|Workbook Authoring/ImageLightingCondition.1.0.0.xlsx; commit SHA 595c8764.|2022-10-06T11:54:28+02:00|
+|`id` with prefix `namespace:reference-data--ImageLightingCondition:`|Code|Name|Alias|Description|NameAlias|ID|AttributionAuthority|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|Natural|Natural|Natural|-|Image collected in natural light.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Natural"<br>&nbsp;&nbsp;}<br>]|Natural|OSDU|Workbook Authoring/ImageLightingCondition.1.0.0.xlsx; commit SHA 63b9a7d1.|2022-11-29T19:20:51+08:00|
+|Ultraviolet|Ultraviolet|Ultraviolet|-|Image collected in Ultraviolet light, of wavelengths between 10 -400 nm.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"UV"<br>&nbsp;&nbsp;}<br>]|Ultraviolet|OSDU|Workbook Authoring/ImageLightingCondition.1.0.0.xlsx; commit SHA 63b9a7d1.|2022-11-29T19:20:51+08:00|
+|White|White|White|-|Image collected in artificial white light.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"White"<br>&nbsp;&nbsp;}<br>]|White|OSDU|Workbook Authoring/ImageLightingCondition.1.0.0.xlsx; commit SHA 63b9a7d1.|2022-11-29T19:20:51+08:00|
 
 
  
@@ -148,6 +148,8 @@ The type of lighting conditions captured in the image.
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |

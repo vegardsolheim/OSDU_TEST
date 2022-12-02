@@ -129,14 +129,19 @@ The type of image taken of a rock sample. For example a photograph or CT image
 
 * Status: Authoring
 * Governance: OPEN
-* The table below shows all 3 values in the reference-values repository's manifest.
+* The table below shows all 8 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--RockImageType:`|Code|Name|NameAlias[].AliasName|ID|Description|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|-----|
-|CT|CT|Computed Tomography |CT|CT|An image created using an x-ray source|Workbook Authoring/RockImageType.1.0.0.xlsx; commit SHA bf52f60e.|2022-09-09T17:53:05+08:00|
-|Micro|Micrograph|Photomicrograph|Micrograph |Micro|An image created through a microscope and a microscopy camera |Workbook Authoring/RockImageType.1.0.0.xlsx; commit SHA bf52f60e.|2022-09-09T17:53:05+08:00|
-|Photo|Photo|Photograph|Photo|Photo|An image created using a camera|Workbook Authoring/RockImageType.1.0.0.xlsx; commit SHA bf52f60e.|2022-09-09T17:53:05+08:00|
+|`id` with prefix `namespace:reference-data--RockImageType:`|Code|Name|Alias|Description|NameAlias|ID|AttributionAuthority|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|CT|CT|Computed Tomography|-|An image created using an x-ray source|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"CT"<br>&nbsp;&nbsp;}<br>]|CT|OSDU|Workbook Authoring/RockImageType.1.0.0.xlsx; commit SHA 80ad5ab2.|2022-11-30T16:04:49+08:00|
+|Hyperspectral|Hyperspectral|Hyperspectral|-|An image created using a Hyperspectral source|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Hyperspectral"<br>&nbsp;&nbsp;}<br>]|Hyperspectral|OSDU|Workbook Authoring/RockImageType.1.0.0.xlsx; commit SHA 80ad5ab2.|2022-11-30T16:04:49+08:00|
+|Image|Image|General|-|A general image. Use only when a more descriptive image type does not yet exist|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Image"<br>&nbsp;&nbsp;}<br>]|Image|Image|Workbook Authoring/RockImageType.1.0.0.xlsx; commit SHA 80ad5ab2.|2022-11-30T16:04:49+08:00|
+|Micro.CrossedPolar|Micro.CrossedPolar|Photomicrograph.CrossedPolar|-|An image created through a microscope and a microscopy camera using a Nicol Prism polariser|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Crosspolar"<br>&nbsp;&nbsp;}<br>]|Micro.CrossedPolar|OSDU|Workbook Authoring/RockImageType.1.0.0.xlsx; commit SHA 80ad5ab2.|2022-11-30T16:04:49+08:00|
+|Micro.Standard|Micro.Standard|Photomicrograph.Standard|-|An image created through a microscope and a microscopy camera|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Micrograph"<br>&nbsp;&nbsp;}<br>]|Micro.Standard|OSDU|Workbook Authoring/RockImageType.1.0.0.xlsx; commit SHA 80ad5ab2.|2022-11-30T16:04:49+08:00|
+|Photo|Photo|Photograph|-|An image created using a camera|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Photo"<br>&nbsp;&nbsp;}<br>]|Photo|OSDU|Workbook Authoring/RockImageType.1.0.0.xlsx; commit SHA 80ad5ab2.|2022-11-30T16:04:49+08:00|
+|SEM.BackScattered|SEM.BackScattered|ScanningElectronMicroscope.BackScattered|-|An image created using a Back-scattered Light Scanning electron Microscope|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"BSEM"<br>&nbsp;&nbsp;}<br>]|SEM.BackScattered|OSDU|Workbook Authoring/RockImageType.1.0.0.xlsx; commit SHA 80ad5ab2.|2022-11-30T16:04:49+08:00|
+|SEM.FocussedIonBeam|SEM.FocussedIonBeam|ScanningElectronMicroscope.FocussedIonBeam|-|An image created using a Focussed Ion Beam Scanning Electron Microscope|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"FIBSEM"<br>&nbsp;&nbsp;}<br>]|SEM.FocussedIonBeam|OSDU|Workbook Authoring/RockImageType.1.0.0.xlsx; commit SHA 80ad5ab2.|2022-11-30T16:04:49+08:00|
 
 
  
@@ -148,6 +153,8 @@ The type of image taken of a rock sample. For example a photograph or CT image
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
