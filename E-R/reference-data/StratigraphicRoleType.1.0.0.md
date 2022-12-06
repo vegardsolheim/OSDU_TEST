@@ -18,6 +18,36 @@ The role or type of stratigraphy, e.g., Chronostratigraphic, Lithostratigraphic,
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams StratigraphicRoleType
+
+
+## Outgoing Relationships for StratigraphicRoleType
+
+![StratigraphicRoleType](../_diagrams/reference-data/StratigraphicRoleType.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## StratigraphicRoleType Referenced by other Entities
+
+![StratigraphicRoleType](../_diagrams/reference-data/StratigraphicRoleType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# StratigraphicRoleType Properties
+
 ## 1. Table of StratigraphicRoleType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -103,14 +133,14 @@ The role or type of stratigraphy, e.g., Chronostratigraphic, Lithostratigraphic,
 * The table below shows all 6 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--StratigraphicRoleType:`|Code|Name|NameAlias[].AliasName|Description|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|Biostratigraphic|Biostratigraphic|Biostratigraphic|biostratigraphic|Organizations  that are defined or characterized on the basis of their contained fossils|Energistics|RESQML|2|Workbook Published/StratigraphicRoleType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Chemostratigraphic|Chemostratigraphic|Chemostratigraphic|chemostratigraphic|Organizations that are defined or characterized on the basis of their chemical content|Energistics|RESQML|2|Workbook Published/StratigraphicRoleType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Chronostratigraphic|Chronostratigraphic|Chronostratigraphic|chronostratigraphic|Organizations, layered or unlayered, that were formed during a specified interval of geologic time|Energistics|RESQML|2|Workbook Published/StratigraphicRoleType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Lithostratigraphic|Lithostratigraphic|Lithostratigraphic|lithostratigraphic|Organizations, bedded or unbedded, that are defined and characterized on the basis of their lithologic properties and their stratigraphic relations|Energistics|RESQML|2|Workbook Published/StratigraphicRoleType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Magnetostratigraphic|Magnetostratigraphic|Magnetostratigraphic|magnetostratigraphic|Organizations unified by similar magnetic characteristics which allow it to be differentiated from adjacent rock bodies|Energistics|RESQML|2|Workbook Published/StratigraphicRoleType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Seismicstratigraphic|Seismicstratigraphic|Seismicstratigraphic|seismicstratigraphic|Organizations unified by similar seismic characteristics which allow it to be differentiated from adjacent rock bodies|Energistics|RESQML|2|Workbook Published/StratigraphicRoleType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|`id` with prefix `namespace:reference-data--StratigraphicRoleType:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|Biostratigraphic|Biostratigraphic|Biostratigraphic|-|Organizations  that are defined or characterized on the basis of their contained fossils|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"biostratigraphic"<br>&nbsp;&nbsp;}<br>]|Energistics|RESQML|2|Workbook Published/StratigraphicRoleType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Chemostratigraphic|Chemostratigraphic|Chemostratigraphic|-|Organizations that are defined or characterized on the basis of their chemical content|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"chemostratigraphic"<br>&nbsp;&nbsp;}<br>]|Energistics|RESQML|2|Workbook Published/StratigraphicRoleType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Chronostratigraphic|Chronostratigraphic|Chronostratigraphic|-|Organizations, layered or unlayered, that were formed during a specified interval of geologic time|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"chronostratigraphic"<br>&nbsp;&nbsp;}<br>]|Energistics|RESQML|2|Workbook Published/StratigraphicRoleType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Lithostratigraphic|Lithostratigraphic|Lithostratigraphic|-|Organizations, bedded or unbedded, that are defined and characterized on the basis of their lithologic properties and their stratigraphic relations|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"lithostratigraphic"<br>&nbsp;&nbsp;}<br>]|Energistics|RESQML|2|Workbook Published/StratigraphicRoleType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Magnetostratigraphic|Magnetostratigraphic|Magnetostratigraphic|-|Organizations unified by similar magnetic characteristics which allow it to be differentiated from adjacent rock bodies|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"magnetostratigraphic"<br>&nbsp;&nbsp;}<br>]|Energistics|RESQML|2|Workbook Published/StratigraphicRoleType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Seismicstratigraphic|Seismicstratigraphic|Seismicstratigraphic|-|Organizations unified by similar seismic characteristics which allow it to be differentiated from adjacent rock bodies|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"seismicstratigraphic"<br>&nbsp;&nbsp;}<br>]|Energistics|RESQML|2|Workbook Published/StratigraphicRoleType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
 
 
  
@@ -121,6 +151,9 @@ The role or type of stratigraphy, e.g., Chronostratigraphic, Lithostratigraphic,
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [HorizonInterpretation.1.0.0](../work-product-component/HorizonInterpretation.1.0.0.md) | StratigraphicRoleTypeID | one |  |
@@ -132,17 +165,9 @@ The role or type of stratigraphy, e.g., Chronostratigraphic, Lithostratigraphic,
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
-# E-R Diagram StratigraphicRoleType
- 
-![StratigraphicRoleType.1.0.0](../_diagrams/reference-data/StratigraphicRoleType.1.0.0.png)
- 
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
- 
+
 # About the Report
- 
+
 The report presents the un-wrapped schema, i.e. any schema fragment inclusions are chased and included. The nested structure of the schema is represented by a "." notation. Example:
 ```
 {
@@ -153,13 +178,13 @@ The report presents the un-wrapped schema, i.e. any schema fragment inclusions a
 ```
 This results into the "Cumulative Name" `PropertyBlock.NestedProperty`.
 The documentation of the `PropertyBlock` object will appear in _italic_.
- 
+
 DEPRECATED properties or sub-structures are marked with ~~strike through text~~.
- 
+
 Arrays are indicated in "Cumulative Name" by `[]`.
- 
+
 In some places the schema uses the `oneOf` JSON schema keyword. The array members represent schema options or alternatives. Only one option is realized in a specific record. For the documentation the alternatives are listed in the "Parent Type" column with the `oneOf[n]` label; "n" represents the running number of the option in the `oneOf` array.
- 
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

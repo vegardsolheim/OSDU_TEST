@@ -16,6 +16,36 @@ Used to describe the resource security classifications.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams ResourceSecurityClassification
+
+
+## Outgoing Relationships for ResourceSecurityClassification
+
+![ResourceSecurityClassification](../_diagrams/reference-data/ResourceSecurityClassification.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## ResourceSecurityClassification Referenced by other Entities
+
+![ResourceSecurityClassification](../_diagrams/reference-data/ResourceSecurityClassification.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# ResourceSecurityClassification Properties
+
 ## 1. Table of ResourceSecurityClassification System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -92,16 +122,16 @@ Used to describe the resource security classifications.
 * The table below shows all 8 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--ResourceSecurityClassification:`|Code|Name|Description|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|CLASSIFIED|CLASSIFIED|CLASSIFIED|Original SDU classification label &#x27;classified&#x27;.|The Open Group|SDU|R1|Workbook Published/ResourceSecurityClassification.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|Confidential|Confidential|Confidential|Applies to information which, if disclosed, would be prejudicial to the interests of the company or would cause serious damage to the interest of the company or its employees. A security incident involving unauthorized access to Confidential information will have a severity level of Major or Catastrophic, depending on the financial or time-to-recover impact, but never less than Major.|The Open Group|OSDU|R3|Workbook Published/ResourceSecurityClassification.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|CONFIDENTIAL|CONFIDENTIAL|CONFIDENTIAL|Original SDU classification label &#x27;confidential&#x27;.|The Open Group|SDU|R1|Workbook Published/ResourceSecurityClassification.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|MOST-CONFIDENTIAL|MOST-CONFIDENTIAL|MOST-CONFIDENTIAL|Original SDU classification label &#x27;most-confidential&#x27;.|The Open Group|SDU|R1|Workbook Published/ResourceSecurityClassification.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|Private|Private|Private|Applies to information available to employees and authorized third parties (e.g. contractors, interns) as part of routine business. A security incident involving unauthorized access to private information will have a severity level of Serious or Major, depending on the financial or time-to-recover impact, but never less than Serious. Unlabeled Information Assets are considered private by default.|The Open Group|OSDU|R3|Workbook Published/ResourceSecurityClassification.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|Public|Public|Public|Applies to information which the company or individual routinely makes available to customers and third parties. |The Open Group|OSDU|R3|Workbook Published/ResourceSecurityClassification.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|RESTRICTED|RESTRICTED|RESTRICTED|Original SDU classification label &#x27;restricted&#x27;.|The Open Group|SDU|R1|Workbook Published/ResourceSecurityClassification.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|Secret|Secret|Secret|Information is classified as Secret when it provides the company with a significant competitive edge, or shows specific business strategies and organizational directions, or is essential to the technical or financial success of a specific product or service. Unauthorized disclosure would cause serious damage to the interests of the company. The severity of an information security incident involving unauthorized access to Secret information will be reported as Catastrophic or Multi-Catastrophic, depending on the financial or time-to-recover impact, but never less than Catastrophic. |The Open Group|OSDU|R3|Workbook Published/ResourceSecurityClassification.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|`id` with prefix `namespace:reference-data--ResourceSecurityClassification:`|Code|Name|Alias|Description|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|CLASSIFIED|CLASSIFIED|CLASSIFIED|-|Original SDU classification label &#x27;classified&#x27;.|The Open Group|SDU|R1|Workbook Published/ResourceSecurityClassification.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|Confidential|Confidential|Confidential|-|Applies to information which, if disclosed, would be prejudicial to the interests of the company or would cause serious damage to the interest of the company or its employees. A security incident involving unauthorized access to Confidential information will have a severity level of Major or Catastrophic, depending on the financial or time-to-recover impact, but never less than Major.|The Open Group|OSDU|R3|Workbook Published/ResourceSecurityClassification.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|CONFIDENTIAL|CONFIDENTIAL|CONFIDENTIAL|-|Original SDU classification label &#x27;confidential&#x27;.|The Open Group|SDU|R1|Workbook Published/ResourceSecurityClassification.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|MOST-CONFIDENTIAL|MOST-CONFIDENTIAL|MOST-CONFIDENTIAL|-|Original SDU classification label &#x27;most-confidential&#x27;.|The Open Group|SDU|R1|Workbook Published/ResourceSecurityClassification.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|Private|Private|Private|-|Applies to information available to employees and authorized third parties (e.g. contractors, interns) as part of routine business. A security incident involving unauthorized access to private information will have a severity level of Serious or Major, depending on the financial or time-to-recover impact, but never less than Serious. Unlabeled Information Assets are considered private by default.|The Open Group|OSDU|R3|Workbook Published/ResourceSecurityClassification.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|Public|Public|Public|-|Applies to information which the company or individual routinely makes available to customers and third parties.|The Open Group|OSDU|R3|Workbook Published/ResourceSecurityClassification.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|RESTRICTED|RESTRICTED|RESTRICTED|-|Original SDU classification label &#x27;restricted&#x27;.|The Open Group|SDU|R1|Workbook Published/ResourceSecurityClassification.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|Secret|Secret|Secret|-|Information is classified as Secret when it provides the company with a significant competitive edge, or shows specific business strategies and organizational directions, or is essential to the technical or financial success of a specific product or service. Unauthorized disclosure would cause serious damage to the interests of the company. The severity of an information security incident involving unauthorized access to Secret information will be reported as Catastrophic or Multi-Catastrophic, depending on the financial or time-to-recover impact, but never less than Catastrophic.|The Open Group|OSDU|R3|Workbook Published/ResourceSecurityClassification.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
 
 
  
@@ -113,23 +143,18 @@ Used to describe the resource security classifications.
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractCommonResources.1.0.0](../abstract/AbstractCommonResources.1.0.0.md) | ResourceSecurityClassification | one |  |
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
-# E-R Diagram ResourceSecurityClassification
- 
-![ResourceSecurityClassification.1.0.0](../_diagrams/reference-data/ResourceSecurityClassification.1.0.0.png)
- 
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
- 
+
 # About the Report
- 
+
 The report presents the un-wrapped schema, i.e. any schema fragment inclusions are chased and included. The nested structure of the schema is represented by a "." notation. Example:
 ```
 {
@@ -140,13 +165,13 @@ The report presents the un-wrapped schema, i.e. any schema fragment inclusions a
 ```
 This results into the "Cumulative Name" `PropertyBlock.NestedProperty`.
 The documentation of the `PropertyBlock` object will appear in _italic_.
- 
+
 DEPRECATED properties or sub-structures are marked with ~~strike through text~~.
- 
+
 Arrays are indicated in "Cumulative Name" by `[]`.
- 
+
 In some places the schema uses the `oneOf` JSON schema keyword. The array members represent schema options or alternatives. Only one option is realized in a specific record. For the documentation the alternatives are listed in the "Parent Type" column with the `oneOf[n]` label; "n" represents the running number of the option in the `oneOf` array.
- 
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

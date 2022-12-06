@@ -9,7 +9,7 @@ Well Tubular data contains information on the tubular assemblies and their compo
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Supported formats: `WITSML`
-* **Migration Guide** [`osdu:wks:work-product-component--TubularComponent:1.0.0` &rarr; `osdu:wks:work-product-component--TubularComponent:1.1.0`](../../Guides/MigrationGuides/M12/TubularComponent.1.0.0.md)
+* **Migration Guide (M12)** [`osdu:wks:work-product-component--TubularComponent:1.0.0` &rarr; `osdu:wks:work-product-component--TubularComponent:1.1.0`](../../Guides/MigrationGuides/M12/TubularComponent.1.0.0.md)
 * Link to &rarr; [Proposal workbook TubularComponent.1.1.0.xlsx](../../Proposals/work-product-component/TubularComponent.1.1.0.xlsx) — (the link is only navigable in the Member GitLab)
 * Link to &rarr; [Authoring Schema TubularComponent.1.1.0.json](../../Authoring/work-product-component/TubularComponent.1.1.0.json)
 * Link to &rarr; [Generated Schema TubularComponent.1.1.0.json](../../Generated/work-product-component/TubularComponent.1.1.0.json)
@@ -18,6 +18,36 @@ Well Tubular data contains information on the tubular assemblies and their compo
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams TubularComponent
+
+
+## Outgoing Relationships for TubularComponent
+
+![TubularComponent](../_diagrams/work-product-component/TubularComponent.1.1.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## TubularComponent Referenced by other Entities
+
+![TubularComponent](../_diagrams/work-product-component/TubularComponent.1.1.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# TubularComponent Properties
+
 ## 1. Table of TubularComponent System Properties (Version 1.1.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -150,7 +180,7 @@ Well Tubular data contains information on the tubular assemblies and their compo
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
-|data.ParentWellboreID &rarr; [Wellbore](../master-data/Wellbore.1.1.0.md)| |string|optional|Parent Wellbore Id|Identifier of the wellbore the Component is standing in.|<code>^[\w\-\.]+:master-data\-\-Wellbore:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Wellbore](../master-data/Wellbore.1.1.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.ParentWellboreID &rarr; [Wellbore](../master-data/Wellbore.1.2.0.md)| |string|optional|Parent Wellbore Id|Identifier of the wellbore the Component is standing in.|<code>^[\w\-\.]+:master-data\-\-Wellbore:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Wellbore](../master-data/Wellbore.1.2.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.ParentAssemblyID &rarr; [TubularAssembly](TubularAssembly.1.0.0.md)| |string|optional|Parent Assembly Id|Identifier of the Assembly the component is taking part on.|<code>^[\w\-\.]+:work-product-component\-\-TubularAssembly:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [TubularAssembly](TubularAssembly.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.TubularComponentSequence| |integer|optional|Tubular Component Sequence|The sequence within which the components entered the hole. That is, a sequence number of 1 entered first, 2 entered next, etc.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.TubularComponentNominalSize| |number|optional|Tubular Component Nominal Size|Nominal size (diameter) of the component, e.g. 9.625", 12.25|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -196,12 +226,15 @@ Well Tubular data contains information on the tubular assemblies and their compo
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
+| Referred to by | [AbstractWPCActivity.1.1.0](../abstract/AbstractWPCActivity.1.1.0.md) | ParentActivityID | one | Untyped relationship |
+| Referred to by | [AbstractWPCActivity.1.1.0](../abstract/AbstractWPCActivity.1.1.0.md) | PriorActivityIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [DataQuality.1.0.0](DataQuality.1.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.1.0](DataQuality.1.1.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PlannedCementJob.1.0.0](../master-data/PlannedCementJob.1.0.0.md) | CementToolTubularComponentID | one |  |
+| Referred to by | [PlannedCementJob.1.1.0](../master-data/PlannedCementJob.1.1.0.md) | CementToolTubularComponentID | one |  |
 | Referred to by | [ProcessedInSAR.1.0.0](ProcessedInSAR.1.0.0.md) | RawInSARID | one | Untyped relationship |
 | Referred to by | [SubRepresentation.1.0.0](SubRepresentation.1.0.0.md) | SupportingRepresentationIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [TubularUmbilical.1.0.0](TubularUmbilical.1.0.0.md) | ConnectedTubularComponentID | one |  |
@@ -209,17 +242,9 @@ Well Tubular data contains information on the tubular assemblies and their compo
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
-# E-R Diagram TubularComponent
- 
-![TubularComponent.1.1.0](../_diagrams/work-product-component/TubularComponent.1.1.0.png)
- 
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
- 
+
 # About the Report
- 
+
 The report presents the un-wrapped schema, i.e. any schema fragment inclusions are chased and included. The nested structure of the schema is represented by a "." notation. Example:
 ```
 {
@@ -230,13 +255,13 @@ The report presents the un-wrapped schema, i.e. any schema fragment inclusions a
 ```
 This results into the "Cumulative Name" `PropertyBlock.NestedProperty`.
 The documentation of the `PropertyBlock` object will appear in _italic_.
- 
+
 DEPRECATED properties or sub-structures are marked with ~~strike through text~~.
- 
+
 Arrays are indicated in "Cumulative Name" by `[]`.
- 
+
 In some places the schema uses the `oneOf` JSON schema keyword. The array members represent schema options or alternatives. Only one option is realized in a specific record. For the documentation the alternatives are listed in the "Parent Type" column with the `oneOf[n]` label; "n" represents the running number of the option in the `oneOf` array.
- 
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

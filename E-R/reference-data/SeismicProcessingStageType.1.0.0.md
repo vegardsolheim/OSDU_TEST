@@ -10,7 +10,7 @@ Describes what main process or workflow manipulated the data before arriving at 
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * **Superseded by** &rarr; [`osdu:wks:reference-data--SeismicProcessingStageType:1.0.1`](SeismicProcessingStageType.1.0.1.md)
-* **Migration Guide** [`osdu:wks:reference-data--SeismicProcessingStageType:1.0.0` &rarr; `osdu:wks:reference-data--SeismicProcessingStageType:1.0.1`](../../Guides/MigrationGuides/M14/SeismicProcessingStageType.1.0.0.md)
+* **Migration Guide (M14)** [`osdu:wks:reference-data--SeismicProcessingStageType:1.0.0` &rarr; `osdu:wks:reference-data--SeismicProcessingStageType:1.0.1`](../../Guides/MigrationGuides/M14/SeismicProcessingStageType.1.0.0.md)
 * Link to &rarr; [Authoring Schema SeismicProcessingStageType.1.0.0.json](../../Authoring/reference-data/SeismicProcessingStageType.1.0.0.json)
 * Link to &rarr; [Generated Schema SeismicProcessingStageType.1.0.0.json](../../Generated/reference-data/SeismicProcessingStageType.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource SeismicProcessingStageType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//reference-data/SeismicProcessingStageType.1.0.0.json)
@@ -18,6 +18,36 @@ Describes what main process or workflow manipulated the data before arriving at 
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams SeismicProcessingStageType
+
+
+## Outgoing Relationships for SeismicProcessingStageType
+
+![SeismicProcessingStageType](../_diagrams/reference-data/SeismicProcessingStageType.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## SeismicProcessingStageType Referenced by other Entities
+
+![SeismicProcessingStageType](../_diagrams/reference-data/SeismicProcessingStageType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# SeismicProcessingStageType Properties
+
 ## 1. Table of SeismicProcessingStageType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -95,19 +125,19 @@ Describes what main process or workflow manipulated the data before arriving at 
 * The table below shows all 11 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--SeismicProcessingStageType:`|Code|Name|Description|AttributionAuthority|AttributionPublication|Source|CommitDate|InactiveIndicator|
-|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|Deconvolution|Deconvolution|Deconvolution|A process designed to restore a waveshape to the form it had before it underwent a linear filtering action (convolution)|PPDM Members|SEG Wiki|Workbook Published/SeismicProcessingStageType.1.0.1.xlsx; commit SHA aa58c60f.|2022-07-27T11:36:00+02:00|-|
-|Demultiplex|Demultiplex|Demultiplex|Corrections applied to seismic data to compensate for the effects of variations in elevation, near-surface low-velocity-layer (weathering) thickness, weathering velocity, and/or reference to a datumTo separate the individual component channels that have been multiplexed.|PPDM Members|SEG Wiki|Workbook Published/SeismicProcessingStageType.1.0.1.xlsx; commit SHA aa58c60f.|2022-07-27T11:36:00+02:00|-|
-|Demultiple|Demultiple|Demultiple|Corrections applied to seismic data to compensate for the effects of multiple reflections|PPDM Members|-|Workbook Published/SeismicProcessingStageType.1.0.1.xlsx; commit SHA aa58c60f.|2022-07-27T11:36:00+02:00|-|
-|Field|Field|Field|Processing performed at the time of data acquisition site.|OSDU|SEG Wiki|Workbook Published/SeismicProcessingStageType.1.0.1.xlsx; commit SHA aa58c60f.|2022-07-27T11:36:00+02:00|-|
-|Inversion|Inversion|Inversion|Deriving from field data a model to describe the subsurface that is consistent with the data; determining the cause from observation of effects.|OSDU|SEG Wiki|Workbook Published/SeismicProcessingStageType.1.0.1.xlsx; commit SHA aa58c60f.|2022-07-27T11:36:00+02:00|-|
-|Migration|Migration|Migration|An inversion operation involving rearrangement of seismic information elements so that reflections and diffractions are plotted at their true locations.|OSDU|SEG Wiki|Workbook Published/SeismicProcessingStageType.1.0.1.xlsx; commit SHA aa58c60f.|2022-07-27T11:36:00+02:00|-|
-|ModelingResult|~~ModelingResult~~|~~Modeling result~~|~~Indicates that the Seismic processing is at the Modeling Result stage~~|~~OSDU~~|~~-~~|~~Workbook Published/SeismicProcessingStageType.1.0.1.xlsx; commit SHA aa58c60f.~~|~~2022-07-27T11:36:00+02:00~~|~~True~~|
-|PhaseRotation|PhaseRotation|Phase rotation|Phase distortion imposed on the received seismic signal by the data-acquisition system must be accounted for and corrected.|OSDU|SEG Wiki|Workbook Published/SeismicProcessingStageType.1.0.1.xlsx; commit SHA aa58c60f.|2022-07-27T11:36:00+02:00|-|
-|Stack|Stack|Stack|A composite record made by combining traces from different records.|OSDU|SEG Wiki|Workbook Published/SeismicProcessingStageType.1.0.1.xlsx; commit SHA aa58c60f.|2022-07-27T11:36:00+02:00|-|
-|Statics|Statics|Statics|Often called statics, a bulk shift of a seismic trace in time during seismic processing. A common static correction is the weathering correction, which compensates for a layer of low seismic velocity material near the surface of the Earth.|PPDM Members|-|Workbook Published/SeismicProcessingStageType.1.0.1.xlsx; commit SHA aa58c60f.|2022-07-27T11:36:00+02:00|-|
-|SyntheticModel|~~SyntheticModel~~|~~Synthetic model~~|~~Indicates that the Seismic processing is at the Synthetic modeling stage~~|~~OSDU~~|~~-~~|~~Workbook Published/SeismicProcessingStageType.1.0.1.xlsx; commit SHA aa58c60f.~~|~~2022-07-27T11:36:00+02:00~~|~~True~~|
+|`id` with prefix `namespace:reference-data--SeismicProcessingStageType:`|Code|Name|Alias|Description|AttributionAuthority|AttributionPublication|Source|CommitDate|InactiveIndicator|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|Deconvolution|Deconvolution|Deconvolution|-|A process designed to restore a waveshape to the form it had before it underwent a linear filtering action (convolution)|PPDM Members|SEG Wiki|Workbook Published/SeismicProcessingStageType.1.0.1.xlsx; commit SHA aa58c60f.|2022-07-27T11:36:00+02:00|-|
+|Demultiplex|Demultiplex|Demultiplex|-|Corrections applied to seismic data to compensate for the effects of variations in elevation, near-surface low-velocity-layer (weathering) thickness, weathering velocity, and/or reference to a datumTo separate the individual component channels that have been multiplexed.|PPDM Members|SEG Wiki|Workbook Published/SeismicProcessingStageType.1.0.1.xlsx; commit SHA aa58c60f.|2022-07-27T11:36:00+02:00|-|
+|Demultiple|Demultiple|Demultiple|-|Corrections applied to seismic data to compensate for the effects of multiple reflections|PPDM Members|-|Workbook Published/SeismicProcessingStageType.1.0.1.xlsx; commit SHA aa58c60f.|2022-07-27T11:36:00+02:00|-|
+|Field|Field|Field|-|Processing performed at the time of data acquisition site.|OSDU|SEG Wiki|Workbook Published/SeismicProcessingStageType.1.0.1.xlsx; commit SHA aa58c60f.|2022-07-27T11:36:00+02:00|-|
+|Inversion|Inversion|Inversion|-|Deriving from field data a model to describe the subsurface that is consistent with the data; determining the cause from observation of effects.|OSDU|SEG Wiki|Workbook Published/SeismicProcessingStageType.1.0.1.xlsx; commit SHA aa58c60f.|2022-07-27T11:36:00+02:00|-|
+|Migration|Migration|Migration|-|An inversion operation involving rearrangement of seismic information elements so that reflections and diffractions are plotted at their true locations.|OSDU|SEG Wiki|Workbook Published/SeismicProcessingStageType.1.0.1.xlsx; commit SHA aa58c60f.|2022-07-27T11:36:00+02:00|-|
+|ModelingResult|~~ModelingResult~~|~~Modeling result~~|~~-~~|~~Indicates that the Seismic processing is at the Modeling Result stage~~|~~OSDU~~|~~-~~|~~Workbook Published/SeismicProcessingStageType.1.0.1.xlsx; commit SHA aa58c60f.~~|~~2022-07-27T11:36:00+02:00~~|~~True~~|
+|PhaseRotation|PhaseRotation|Phase rotation|-|Phase distortion imposed on the received seismic signal by the data-acquisition system must be accounted for and corrected.|OSDU|SEG Wiki|Workbook Published/SeismicProcessingStageType.1.0.1.xlsx; commit SHA aa58c60f.|2022-07-27T11:36:00+02:00|-|
+|Stack|Stack|Stack|-|A composite record made by combining traces from different records.|OSDU|SEG Wiki|Workbook Published/SeismicProcessingStageType.1.0.1.xlsx; commit SHA aa58c60f.|2022-07-27T11:36:00+02:00|-|
+|Statics|Statics|Statics|-|Often called statics, a bulk shift of a seismic trace in time during seismic processing. A common static correction is the weathering correction, which compensates for a layer of low seismic velocity material near the surface of the Earth.|PPDM Members|-|Workbook Published/SeismicProcessingStageType.1.0.1.xlsx; commit SHA aa58c60f.|2022-07-27T11:36:00+02:00|-|
+|SyntheticModel|~~SyntheticModel~~|~~Synthetic model~~|~~-~~|~~Indicates that the Seismic processing is at the Synthetic modeling stage~~|~~OSDU~~|~~-~~|~~Workbook Published/SeismicProcessingStageType.1.0.1.xlsx; commit SHA aa58c60f.~~|~~2022-07-27T11:36:00+02:00~~|~~True~~|
 
 
  
@@ -118,26 +148,22 @@ Describes what main process or workflow manipulated the data before arriving at 
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [SeismicTraceData.1.0.0](../work-product-component/SeismicTraceData.1.0.0.md) | SeismicProcessingStageTypeID | one |  |
 | Referred to by | [SeismicTraceData.1.1.0](../work-product-component/SeismicTraceData.1.1.0.md) | SeismicProcessingStageTypeID | one |  |
 | Referred to by | [SeismicTraceData.1.2.0](../work-product-component/SeismicTraceData.1.2.0.md) | SeismicProcessingStageTypeID | one |  |
+| Referred to by | [SeismicTraceData.1.3.0](../work-product-component/SeismicTraceData.1.3.0.md) | SeismicProcessingStageTypeID | one |  |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
-# E-R Diagram SeismicProcessingStageType
- 
-![SeismicProcessingStageType.1.0.0](../_diagrams/reference-data/SeismicProcessingStageType.1.0.0.png)
- 
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
- 
+
 # About the Report
- 
+
 The report presents the un-wrapped schema, i.e. any schema fragment inclusions are chased and included. The nested structure of the schema is represented by a "." notation. Example:
 ```
 {
@@ -148,13 +174,13 @@ The report presents the un-wrapped schema, i.e. any schema fragment inclusions a
 ```
 This results into the "Cumulative Name" `PropertyBlock.NestedProperty`.
 The documentation of the `PropertyBlock` object will appear in _italic_.
- 
+
 DEPRECATED properties or sub-structures are marked with ~~strike through text~~.
- 
+
 Arrays are indicated in "Cumulative Name" by `[]`.
- 
+
 In some places the schema uses the `oneOf` JSON schema keyword. The array members represent schema options or alternatives. Only one option is realized in a specific record. For the documentation the alternatives are listed in the "Parent Type" column with the `oneOf[n]` label; "n" represents the running number of the option in the `oneOf` array.
- 
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

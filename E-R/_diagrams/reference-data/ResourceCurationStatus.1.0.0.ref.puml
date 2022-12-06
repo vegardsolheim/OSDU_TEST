@@ -1,0 +1,49 @@
+@startuml
+hide methods
+skinparam groupInheritance 2
+skinparam class {
+    ArrowColor Black
+    BorderColor Black
+    BackgroundColor<<master-data>> LightSalmon
+    BackgroundColor<<work-product-component>> Gold
+    BackgroundColor<<abstract>> LightSteelBlue
+    BackgroundColor<<dataset>> Ivory
+    BackgroundColor<<reference-data>> Turquoise
+    BackgroundColor<<Abstraction>> LightSkyBlue
+    BackgroundColor<<error>> Red
+    BackgroundColor<<Activity>> LightSkyBlue
+    BackgroundColor<<ReferenceType>> LightSkyBlue
+    BackgroundColor<<WorkProductComponent>> LightSkyBlue
+    BackgroundColor<<Project>> LightSkyBlue
+    BackgroundColor<<File>> LightSkyBlue
+    BackgroundColor<<FileCollection>> LightSkyBlue
+    BackgroundColor<<MasterData>> LightSkyBlue
+    BackgroundColor<<nested array>> WhiteSmoke
+    BackgroundColor<<nested>> WhiteSmoke
+    packageStyle rectangle
+}
+package "ResourceCurationStatus Referenced-by View" <<rectangle>>
+{
+class "<size:16>ResourceCurationStatus</size>" as ResourceCurationStatus <<reference-data>>
+left to right direction
+class "ResourceCurationStatus" <<reference-data>>
+package "abstract Entities" as Abstract <<frame>>
+{
+abstract "AbstractCommonResources" <<abstract>> {
+GenericDataset  →  ResourceCurationStatus
+GenericMasterData  →  ResourceCurationStatus
+GenericReferenceData  →  ResourceCurationStatus
+GenericWorkProduct  →  ResourceCurationStatus
+GenericWorkProductComponent  →  ResourceCurationStatus
+Manifest  →  Datasets[].ResourceCurationStatus
+Manifest  →  MasterData[].ResourceCurationStatus
+Manifest  →  ReferenceData[].ResourceCurationStatus
+Manifest  →  WorkProduct.ResourceCurationStatus
+Manifest  →  WorkProductComponents[].ResourceCurationStatus
+}
+}
+"Abstract" -->  "ResourceCurationStatus" 
+abstract "AbstractReferenceType" <<Abstraction>>
+"ResourceCurationStatus" -right-|>  "AbstractReferenceType"
+}
+@enduml

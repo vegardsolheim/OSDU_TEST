@@ -6,7 +6,7 @@
 # WellPlanningWell [Status: Accepted]
 Information about a single well. A well is a unique surface location from which wellbores are drilled into the Earth for the purpose of either (1) finding or producing underground resources; or (2) providing services related to the production of underground resources.
 * **This is a side-car object**, which delivers bounded context for the domain, extending:
-   * `osdu:wks:master-data--Well:*.*.*` &rarr; [Well](Well.1.1.0.md) via relationship property `WellID`
+   * `osdu:wks:master-data--Well:*.*.*` &rarr; [Well](Well.1.2.0.md) via relationship property `WellID`
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--WellPlanningWell:1.0.0`
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
@@ -19,6 +19,36 @@ Information about a single well. A well is a unique surface location from which 
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams WellPlanningWell
+
+
+## Outgoing Relationships for WellPlanningWell
+
+![WellPlanningWell](../_diagrams/master-data/WellPlanningWell.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## WellPlanningWell Referenced by other Entities
+
+![WellPlanningWell](../_diagrams/master-data/WellPlanningWell.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# WellPlanningWell Properties
+
 ## 1. Table of WellPlanningWell System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -60,7 +90,7 @@ Information about a single well. A well is a unique surface location from which 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
-|data.WellID &rarr; [Well](Well.1.1.0.md)| |string|optional|Well ID|Identifier of the parent well.|<code>^[\w\-\.]+:master-data\-\-Well:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Well](Well.1.1.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.WellID &rarr; [Well](Well.1.2.0.md)| |string|optional|Well ID|Identifier of the parent well.|<code>^[\w\-\.]+:master-data\-\-Well:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Well](Well.1.2.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.TimeZone| |string|optional|Time Zone|The UTC time zone in which  well is located - expressed as ISO 8601.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.TypeWell| |string|optional|Type Well|Proposed values : Mining, Petroleum, Scientific, Geothermal, Storage, Surface Coring, Water well|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.LicenceName| |string|optional|Licence Name|Legal name of the well as described within the Licence|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -86,6 +116,8 @@ Information about a single well. A well is a unique surface location from which 
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
+| Referred to by | [AbstractProjectActivity.1.1.0](../abstract/AbstractProjectActivity.1.1.0.md) | ParentProjectID | one | Untyped relationship |
+| Referred to by | [AbstractWPCActivity.1.1.0](../abstract/AbstractWPCActivity.1.1.0.md) | ParentProjectID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.0.0](../work-product-component/DataQuality.1.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.1.0](../work-product-component/DataQuality.1.1.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
@@ -96,17 +128,9 @@ Information about a single well. A well is a unique surface location from which 
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
-# E-R Diagram WellPlanningWell
- 
-![WellPlanningWell.1.0.0](../_diagrams/master-data/WellPlanningWell.1.0.0.png)
- 
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
- 
+
 # About the Report
- 
+
 The report presents the un-wrapped schema, i.e. any schema fragment inclusions are chased and included. The nested structure of the schema is represented by a "." notation. Example:
 ```
 {
@@ -117,13 +141,13 @@ The report presents the un-wrapped schema, i.e. any schema fragment inclusions a
 ```
 This results into the "Cumulative Name" `PropertyBlock.NestedProperty`.
 The documentation of the `PropertyBlock` object will appear in _italic_.
- 
+
 DEPRECATED properties or sub-structures are marked with ~~strike through text~~.
- 
+
 Arrays are indicated in "Cumulative Name" by `[]`.
- 
+
 In some places the schema uses the `oneOf` JSON schema keyword. The array members represent schema options or alternatives. Only one option is realized in a specific record. For the documentation the alternatives are listed in the "Parent Type" column with the `oneOf[n]` label; "n" represents the running number of the option in the `oneOf` array.
- 
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

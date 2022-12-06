@@ -17,6 +17,36 @@ The vertical domain type of models, interpretations and representations.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams DomainType
+
+
+## Outgoing Relationships for DomainType
+
+![DomainType](../_diagrams/reference-data/DomainType.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## DomainType Referenced by other Entities
+
+![DomainType](../_diagrams/reference-data/DomainType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# DomainType Properties
+
 ## 1. Table of DomainType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -102,11 +132,11 @@ The vertical domain type of models, interpretations and representations.
 * The table below shows all 3 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--DomainType:`|Code|Name|Description|AttributionAuthority|AttributionPublication|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|-----|
-|Depth|Depth|Depth|Indicates that the interpretation contains representations in depth domain - the CRS will define whether data is defined in elevation or depth|Energistics|From RESQML 2.2 Data Exchange format|Workbook Published/DomainType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
-|Mixed|Mixed|Mixed|Indicates that the interpretation contains representations in both time and depth domains|Energistics|From RESQML 2.2 Data Exchange format|Workbook Published/DomainType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
-|Time|Time|Time|Indicates that the interpretation contains representations in time domain|Energistics|From RESQML 2.2 Data Exchange format|Workbook Published/DomainType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
+|`id` with prefix `namespace:reference-data--DomainType:`|Code|Name|Alias|Description|AttributionAuthority|AttributionPublication|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|Depth|Depth|Depth|-|Indicates that the interpretation contains representations in depth domain - the CRS will define whether data is defined in elevation or depth|Energistics|From RESQML 2.2 Data Exchange format|Workbook Published/DomainType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
+|Mixed|Mixed|Mixed|-|Indicates that the interpretation contains representations in both time and depth domains|Energistics|From RESQML 2.2 Data Exchange format|Workbook Published/DomainType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
+|Time|Time|Time|-|Indicates that the interpretation contains representations in time domain|Energistics|From RESQML 2.2 Data Exchange format|Workbook Published/DomainType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
 
 
  
@@ -118,23 +148,18 @@ The vertical domain type of models, interpretations and representations.
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractInterpretation.1.0.0](../abstract/AbstractInterpretation.1.0.0.md) | DomainTypeID | one |  |
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
-# E-R Diagram DomainType
- 
-![DomainType.1.0.0](../_diagrams/reference-data/DomainType.1.0.0.png)
- 
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
- 
+
 # About the Report
- 
+
 The report presents the un-wrapped schema, i.e. any schema fragment inclusions are chased and included. The nested structure of the schema is represented by a "." notation. Example:
 ```
 {
@@ -145,13 +170,13 @@ The report presents the un-wrapped schema, i.e. any schema fragment inclusions a
 ```
 This results into the "Cumulative Name" `PropertyBlock.NestedProperty`.
 The documentation of the `PropertyBlock` object will appear in _italic_.
- 
+
 DEPRECATED properties or sub-structures are marked with ~~strike through text~~.
- 
+
 Arrays are indicated in "Cumulative Name" by `[]`.
- 
+
 In some places the schema uses the `oneOf` JSON schema keyword. The array members represent schema options or alternatives. Only one option is realized in a specific record. For the documentation the alternatives are listed in the "Parent Type" column with the `oneOf[n]` label; "n" represents the running number of the option in the `oneOf` array.
- 
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

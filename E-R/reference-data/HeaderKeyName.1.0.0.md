@@ -16,6 +16,36 @@ Reference data for header names of standard fields used in storage file formats,
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams HeaderKeyName
+
+
+## Outgoing Relationships for HeaderKeyName
+
+![HeaderKeyName](../_diagrams/reference-data/HeaderKeyName.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## HeaderKeyName Referenced by other Entities
+
+![HeaderKeyName](../_diagrams/reference-data/HeaderKeyName.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# HeaderKeyName Properties
+
 ## 1. Table of HeaderKeyName System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -92,32 +122,32 @@ Reference data for header names of standard fields used in storage file formats,
 * The table below shows all 24 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--HeaderKeyName:`|Code|Name|Description|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|
-|CMPX|CMPX|CMPX|X coordinate of bin center|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|CMPY|CMPY|CMPY|Y coordinate of bin center|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|CMP|CMP|CMP|Bin number for 2D|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|Crossline|Crossline|Crossline|Crossline coordinate of bin center|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|DATUMELEVREC|DATUMELEVREC|Datum Elevation REC|Elevation of vertical datum at receiver, referenced to geodetic datum of CRS|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|DATUMELEVSRC|DATUMELEVSRC|Datum Elevation SRC|Elevation of vertical datum at source, referenced to geodetic datum of CRS|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|Inline|Inline|Inline|Inline coordinate of bin center|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|NSAMP|NSAMP|NSAMP|Number of samples|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|RECELEV|RECELEV|REC-Elev|Receiver elevation|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|RECWATERZ|RECWATERZ|REC-Water-Z|Receiver water depth|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|RECX|RECX|RECX|X coordinate of receiver|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|RECY|RECY|RECY|Y coordinate of receiver|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|SAMPINT|SAMPINT|SAMPINT|Sample interval|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|SPSCALAR|SPSCALAR|SP-Scalar|Scalar for Shotpoint number|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|SP|SP|SP|Shotpoint number|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|SRCELEV|SRCELEV|SRC-Elev|Source ground elevation|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|SRCWATERZ|SRCWATERZ|SRC-Water-Z|Source water depth|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|SRCX|SRCX|SRCX|X coordinate of energy source|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|SRCY|SRCY|SRCY|Y coordinate of energy source|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|SRCZ|SRCZ|SRCZ|Source depth|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|STARTTIME|STARTTIME|Start Time|The time associated with the first sample, often the delay recording time.|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|TIMEDATUM|TIMEDATUM|Time Datum|Elevation at zero time, usually referenced to MSL.|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|XYSCALAR|XYSCALAR|XY-Scalar|Scalar for position coordinates|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|ZSCALAR|ZSCALAR|Z-Scalar|Scalar for elevations|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|`id` with prefix `namespace:reference-data--HeaderKeyName:`|Code|Name|Alias|Description|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|
+|CMPX|CMPX|CMPX|-|X coordinate of bin center|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|CMPY|CMPY|CMPY|-|Y coordinate of bin center|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|CMP|CMP|CMP|-|Bin number for 2D|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|Crossline|Crossline|Crossline|-|Crossline coordinate of bin center|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|DATUMELEVREC|DATUMELEVREC|Datum Elevation REC|-|Elevation of vertical datum at receiver, referenced to geodetic datum of CRS|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|DATUMELEVSRC|DATUMELEVSRC|Datum Elevation SRC|-|Elevation of vertical datum at source, referenced to geodetic datum of CRS|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|Inline|Inline|Inline|-|Inline coordinate of bin center|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|NSAMP|NSAMP|NSAMP|-|Number of samples|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|RECELEV|RECELEV|REC-Elev|-|Receiver elevation|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|RECWATERZ|RECWATERZ|REC-Water-Z|-|Receiver water depth|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|RECX|RECX|RECX|-|X coordinate of receiver|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|RECY|RECY|RECY|-|Y coordinate of receiver|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|SAMPINT|SAMPINT|SAMPINT|-|Sample interval|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|SPSCALAR|SPSCALAR|SP-Scalar|-|Scalar for Shotpoint number|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|SP|SP|SP|-|Shotpoint number|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|SRCELEV|SRCELEV|SRC-Elev|-|Source ground elevation|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|SRCWATERZ|SRCWATERZ|SRC-Water-Z|-|Source water depth|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|SRCX|SRCX|SRCX|-|X coordinate of energy source|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|SRCY|SRCY|SRCY|-|Y coordinate of energy source|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|SRCZ|SRCZ|SRCZ|-|Source depth|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|STARTTIME|STARTTIME|Start Time|-|The time associated with the first sample, often the delay recording time.|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|TIMEDATUM|TIMEDATUM|Time Datum|-|Elevation at zero time, usually referenced to MSL.|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|XYSCALAR|XYSCALAR|XY-Scalar|-|Scalar for position coordinates|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|ZSCALAR|ZSCALAR|Z-Scalar|-|Scalar for elevations|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
 
 
  
@@ -128,24 +158,19 @@ Reference data for header names of standard fields used in storage file formats,
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
 | Referred to by | [AbstractVectorHeaderMapping.1.0.0](../abstract/AbstractVectorHeaderMapping.1.0.0.md) | VectorHeaderMapping[].KeyName | many (as array) |  |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
-# E-R Diagram HeaderKeyName
- 
-![HeaderKeyName.1.0.0](../_diagrams/reference-data/HeaderKeyName.1.0.0.png)
- 
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
- 
+
 # About the Report
- 
+
 The report presents the un-wrapped schema, i.e. any schema fragment inclusions are chased and included. The nested structure of the schema is represented by a "." notation. Example:
 ```
 {
@@ -156,13 +181,13 @@ The report presents the un-wrapped schema, i.e. any schema fragment inclusions a
 ```
 This results into the "Cumulative Name" `PropertyBlock.NestedProperty`.
 The documentation of the `PropertyBlock` object will appear in _italic_.
- 
+
 DEPRECATED properties or sub-structures are marked with ~~strike through text~~.
- 
+
 Arrays are indicated in "Cumulative Name" by `[]`.
- 
+
 In some places the schema uses the `oneOf` JSON schema keyword. The array members represent schema options or alternatives. Only one option is realized in a specific record. For the documentation the alternatives are listed in the "Parent Type" column with the `oneOf[n]` label; "n" represents the running number of the option in the `oneOf` array.
- 
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

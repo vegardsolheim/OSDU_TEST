@@ -9,7 +9,7 @@ A legal or administrative body, institution, or company, or any of its divisions
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * **Superseded by** &rarr; [`osdu:wks:master-data--Organisation:1.1.0`](Organisation.1.1.0.md)
-* **Migration Guide** [`osdu:wks:master-data--Organisation:1.0.0` &rarr; `osdu:wks:master-data--Organisation:1.1.0`](../../Guides/MigrationGuides/M11/Organisation.1.0.0.md)
+* **Migration Guide (M11)** [`osdu:wks:master-data--Organisation:1.0.0` &rarr; `osdu:wks:master-data--Organisation:1.1.0`](../../Guides/MigrationGuides/M11/Organisation.1.0.0.md)
 * Link to &rarr; [Authoring Schema Organisation.1.0.0.json](../../Authoring/master-data/Organisation.1.0.0.json)
 * Link to &rarr; [Generated Schema Organisation.1.0.0.json](../../Generated/master-data/Organisation.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource Organisation.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//master-data/Organisation.1.0.0.json)
@@ -17,6 +17,36 @@ A legal or administrative body, institution, or company, or any of its divisions
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams Organisation
+
+
+## Outgoing Relationships for Organisation
+
+![Organisation](../_diagrams/master-data/Organisation.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Organisation Referenced by other Entities
+
+![Organisation](../_diagrams/master-data/Organisation.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# Organisation Properties
+
 ## 1. Table of Organisation System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -138,11 +168,17 @@ A legal or administrative body, institution, or company, or any of its divisions
 | Referred to by | [AbstractFacility.1.0.0](../abstract/AbstractFacility.1.0.0.md) | InitialOperatorID | one |  |
 | Referred to by | [AbstractFacility.1.0.0](../abstract/AbstractFacility.1.0.0.md) | CurrentOperatorID | one |  |
 | Referred to by | [AbstractFacility.1.0.0](../abstract/AbstractFacility.1.0.0.md) | DataSourceOrganisationID | one |  |
+| Referred to by | [AbstractFacility.1.1.0](../abstract/AbstractFacility.1.1.0.md) | InitialOperatorID | one |  |
+| Referred to by | [AbstractFacility.1.1.0](../abstract/AbstractFacility.1.1.0.md) | CurrentOperatorID | one |  |
+| Referred to by | [AbstractFacility.1.1.0](../abstract/AbstractFacility.1.1.0.md) | DataSourceOrganisationID | one |  |
 | Referred to by | [AbstractFacilityOperator.1.0.0](../abstract/AbstractFacilityOperator.1.0.0.md) | FacilityOperatorOrganisationID | one |  |
+| Referred to by | [AbstractFacilityOperator.1.1.0](../abstract/AbstractFacilityOperator.1.1.0.md) | FacilityOperatorOrganisationID | one |  |
 | Referred to by | [AbstractProject.1.0.0](../abstract/AbstractProject.1.0.0.md) | Operator | one |  |
 | Referred to by | [AbstractProject.1.0.0](../abstract/AbstractProject.1.0.0.md) | Contractors[].ContractorOrganisationID | many (as array) |  |
 | Referred to by | [AbstractProject.1.0.0](../abstract/AbstractProject.1.0.0.md) | Personnel[].CompanyOrganisationID | many (as array) |  |
+| Referred to by | [AbstractProjectActivity.1.1.0](../abstract/AbstractProjectActivity.1.1.0.md) | ParentProjectID | one | Untyped relationship |
 | Referred to by | [AbstractStorageLocation.1.0.0](../abstract/AbstractStorageLocation.1.0.0.md) | StorageOrganisationID | one |  |
+| Referred to by | [AbstractWPCActivity.1.1.0](../abstract/AbstractWPCActivity.1.1.0.md) | ParentProjectID | one | Untyped relationship |
 | Referred to by | [Agreement.1.0.0](Agreement.1.0.0.md) | Counterparties[] | many (as array) |  |
 | Referred to by | [ConnectedSourceRegistryEntry.1.0.0](ConnectedSourceRegistryEntry.1.0.0.md) | SourceOrganisationID | one |  |
 | Referred to by | [ConnectedSourceRegistryEntry.1.1.0](ConnectedSourceRegistryEntry.1.1.0.md) | SourceOrganisationID | one |  |
@@ -161,6 +197,24 @@ A legal or administrative body, institution, or company, or any of its divisions
 | Referred to by | [OperationsReport.1.0.0](OperationsReport.1.0.0.md) | StewardingCompanyTeamID | one |  |
 | Referred to by | [OperationsReport.1.0.0](OperationsReport.1.0.0.md) | Personnel[].OrganizationID | many (as array) |  |
 | Referred to by | [OperationsReport.1.0.0](OperationsReport.1.0.0.md) | Incident[].OrganisationID | many (as array) |  |
+| Referred to by | [OperationsReport.1.1.0](OperationsReport.1.1.0.md) | DrillActivity[].OperatorID | many (as array) |  |
+| Referred to by | [OperationsReport.1.1.0](OperationsReport.1.1.0.md) | DrillActivity[].ServiceProviderID | many (as array) |  |
+| Referred to by | [OperationsReport.1.1.0](OperationsReport.1.1.0.md) | OperationsActivity[].OperatorID | many (as array) |  |
+| Referred to by | [OperationsReport.1.1.0](OperationsReport.1.1.0.md) | OperationsActivity[].ServiceProviderID | many (as array) |  |
+| Referred to by | [OperationsReport.1.1.0](OperationsReport.1.1.0.md) | CustomerId | one |  |
+| Referred to by | [OperationsReport.1.1.0](OperationsReport.1.1.0.md) | StewardingCompanyID | one |  |
+| Referred to by | [OperationsReport.1.1.0](OperationsReport.1.1.0.md) | StewardingCompanyTeamID | one |  |
+| Referred to by | [OperationsReport.1.1.0](OperationsReport.1.1.0.md) | Personnel[].OrganizationID | many (as array) |  |
+| Referred to by | [OperationsReport.1.1.0](OperationsReport.1.1.0.md) | Incident[].OrganisationID | many (as array) |  |
+| Referred to by | [OperationsReport.1.2.0](OperationsReport.1.2.0.md) | DrillActivity[].OperatorID | many (as array) |  |
+| Referred to by | [OperationsReport.1.2.0](OperationsReport.1.2.0.md) | DrillActivity[].ServiceProviderID | many (as array) |  |
+| Referred to by | [OperationsReport.1.2.0](OperationsReport.1.2.0.md) | OperationsActivity[].OperatorID | many (as array) |  |
+| Referred to by | [OperationsReport.1.2.0](OperationsReport.1.2.0.md) | OperationsActivity[].ServiceProviderID | many (as array) |  |
+| Referred to by | [OperationsReport.1.2.0](OperationsReport.1.2.0.md) | CustomerId | one |  |
+| Referred to by | [OperationsReport.1.2.0](OperationsReport.1.2.0.md) | StewardingCompanyID | one |  |
+| Referred to by | [OperationsReport.1.2.0](OperationsReport.1.2.0.md) | StewardingCompanyTeamID | one |  |
+| Referred to by | [OperationsReport.1.2.0](OperationsReport.1.2.0.md) | Personnel[].OrganizationID | many (as array) |  |
+| Referred to by | [OperationsReport.1.2.0](OperationsReport.1.2.0.md) | Incident[].OrganisationID | many (as array) |  |
 | Referred to by | [Organisation.1.1.0](Organisation.1.1.0.md) | ParentOrganisationID | one |  |
 | Referred to by | [PPFGDataset.1.0.0](../work-product-component/PPFGDataset.1.0.0.md) | ServiceCompanyID | one |  |
 | Referred to by | [PerforationInterval.1.0.0](PerforationInterval.1.0.0.md) | GunCarrierManufacturerID | one |  |
@@ -168,8 +222,10 @@ A legal or administrative body, institution, or company, or any of its divisions
 | Referred to by | [PerforationJob.1.0.0](PerforationJob.1.0.0.md) | ContractorID | one |  |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PlannedCementJob.1.0.0](PlannedCementJob.1.0.0.md) | ContractorID | one |  |
+| Referred to by | [PlannedCementJob.1.1.0](PlannedCementJob.1.1.0.md) | ContractorID | one |  |
 | Referred to by | [ProcessedInSAR.1.0.0](../work-product-component/ProcessedInSAR.1.0.0.md) | ServiceCompanyID | one |  |
 | Referred to by | [Rig.1.0.0](Rig.1.0.0.md) | OwnerID | one |  |
+| Referred to by | [Rig.1.1.0](Rig.1.1.0.md) | OwnerID | one |  |
 | Referred to by | [Risk.1.0.0](Risk.1.0.0.md) | AffectedPersonnel | one |  |
 | Referred to by | [RockSample.1.0.0](RockSample.1.0.0.md) | SampleOwnerID | one |  |
 | Referred to by | [RockSampleAnalysis.1.0.0](../work-product-component/RockSampleAnalysis.1.0.0.md) | AnalysisOrganisationID | one |  |
@@ -190,17 +246,9 @@ A legal or administrative body, institution, or company, or any of its divisions
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
-# E-R Diagram Organisation
- 
-![Organisation.1.0.0](../_diagrams/master-data/Organisation.1.0.0.png)
- 
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
- 
+
 # About the Report
- 
+
 The report presents the un-wrapped schema, i.e. any schema fragment inclusions are chased and included. The nested structure of the schema is represented by a "." notation. Example:
 ```
 {
@@ -211,13 +259,13 @@ The report presents the un-wrapped schema, i.e. any schema fragment inclusions a
 ```
 This results into the "Cumulative Name" `PropertyBlock.NestedProperty`.
 The documentation of the `PropertyBlock` object will appear in _italic_.
- 
+
 DEPRECATED properties or sub-structures are marked with ~~strike through text~~.
- 
+
 Arrays are indicated in "Cumulative Name" by `[]`.
- 
+
 In some places the schema uses the `oneOf` JSON schema keyword. The array members represent schema options or alternatives. Only one option is realized in a specific record. For the documentation the alternatives are listed in the "Parent Type" column with the `oneOf[n]` label; "n" represents the running number of the option in the `oneOf` array.
- 
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

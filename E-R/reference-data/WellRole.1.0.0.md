@@ -17,6 +17,36 @@ Role [Well Role] is the current purpose, whether planned or actual. If there are
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams WellRole
+
+
+## Outgoing Relationships for WellRole
+
+![WellRole](../_diagrams/reference-data/WellRole.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## WellRole Referenced by other Entities
+
+![WellRole](../_diagrams/reference-data/WellRole.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# WellRole Properties
+
 ## 1. Table of WellRole System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -102,23 +132,23 @@ Role [Well Role] is the current purpose, whether planned or actual. If there are
 * The table below shows all 15 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--WellRole:`|Code|Name|Description|AttributionAuthority|AttributionPublication|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|-----|
-|Inject.MultipleProducts|Inject.MultipleProducts|Inject.Multiple Products|In a Multiple Products injector, the injection alternates between products.|PPDM WSC v3|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|Workbook Published/WellRole.1.0.0.xlsx; commit SHA f15fa6a4.|2022-04-27T12:05:47+02:00|
-|Inject.SingleProduct|Inject.SingleProduct|Inject.Single Product|In a Single Product injector, the injection does not alternate between products.|PPDM WSC v3|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|Workbook Published/WellRole.1.0.0.xlsx; commit SHA f15fa6a4.|2022-04-27T12:05:47+02:00|
-|Inject|Inject|Inject|A Role of Inject is to force fluids into the reservoir to enhance recovery of hydrocarbons.|PPDM WSC v3|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|Workbook Published/WellRole.1.0.0.xlsx; commit SHA f15fa6a4.|2022-04-27T12:05:47+02:00|
-|NoRole|NoRole|No role|A facet value of No Role indicates the well or component does not have a current configuration that would accomplish any specific purpose.|PPDM WSC v3|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|Workbook Published/WellRole.1.0.0.xlsx; commit SHA f15fa6a4.|2022-04-27T12:05:47+02:00|
-|ProduceInject.Cyclic|ProduceInject.Cyclic|Produce/Inject.Cyclic|Cyclic allows a well to alternate between the roles of Produce and Inject. A well with a qualifier of cyclic does not require regulatory approvals to change between producing and injecting.|PPDM WSC v3|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|Workbook Published/WellRole.1.0.0.xlsx; commit SHA f15fa6a4.|2022-04-27T12:05:47+02:00|
-|ProduceInject.Simultaneous|ProduceInject.Simultaneous|Produce/Inject.Simultaneous|Simultaneous may be used when a well or a wellbore is simultaneously producing and injecting to and from the subsurface. This may be by a dual string installation, or by an annulus and production string combination.|PPDM WSC v3|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|Workbook Published/WellRole.1.0.0.xlsx; commit SHA f15fa6a4.|2022-04-27T12:05:47+02:00|
-|ProduceInject|ProduceInject|Produce/Inject|A Role of Produce/Inject can both produce and inject, either cyclically or simultaneously.|PPDM WSC v3|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|Workbook Published/WellRole.1.0.0.xlsx; commit SHA f15fa6a4.|2022-04-27T12:05:47+02:00|
-|Produce|Produce|Produce|A Role of Produce is to extract products for commercial purposes.|PPDM WSC v3|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|Workbook Published/WellRole.1.0.0.xlsx; commit SHA f15fa6a4.|2022-04-27T12:05:47+02:00|
-|Research|Research|Research|A Role of Research describes a well drilled primarily with the intention of gathering data. The information may include stratigraphy, temperature gradient, or evaluation of new technologies.|PPDM WSC v3|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|Workbook Published/WellRole.1.0.0.xlsx; commit SHA f15fa6a4.|2022-04-27T12:05:47+02:00|
-|Service.Disposal|Service.Disposal|Service.Disposal|Disposal is for the purpose of permanent injection of a waste fluid into a reservoir.|PPDM WSC v3|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|Workbook Published/WellRole.1.0.0.xlsx; commit SHA f15fa6a4.|2022-04-27T12:05:47+02:00|
-|Service.Observation|Service.Observation|Service.Observation|Observation is for the purpose of monitoring subsurface conditions.|PPDM WSC v3|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|Workbook Published/WellRole.1.0.0.xlsx; commit SHA f15fa6a4.|2022-04-27T12:05:47+02:00|
-|Service.Relief|Service.Relief|Service.Relief|Relief is for the purpose of intersecting another well where control has been or may be lost (e.g. blowout).|PPDM WSC v3|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|Workbook Published/WellRole.1.0.0.xlsx; commit SHA f15fa6a4.|2022-04-27T12:05:47+02:00|
-|Service.Storage|Service.Storage|Service.Storage|Storage is for the purpose of injection and subsequent recovery of a fluid into / out of a reservoir.|PPDM WSC v3|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|Workbook Published/WellRole.1.0.0.xlsx; commit SHA f15fa6a4.|2022-04-27T12:05:47+02:00|
-|Service.Supply|Service.Supply|Service.Supply|Supply is for the purpose of obtaining fluids for operations.|PPDM WSC v3|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|Workbook Published/WellRole.1.0.0.xlsx; commit SHA f15fa6a4.|2022-04-27T12:05:47+02:00|
-|Service|Service|Service|A Role of Service provides maintenance and monitoring; for example, fluid monitoring, blowout relief, borehole re-acquisition.|PPDM WSC v3|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|Workbook Published/WellRole.1.0.0.xlsx; commit SHA f15fa6a4.|2022-04-27T12:05:47+02:00|
+|`id` with prefix `namespace:reference-data--WellRole:`|Code|Name|Alias|Description|AttributionAuthority|AttributionPublication|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|Inject.MultipleProducts|Inject.MultipleProducts|Inject.Multiple Products|-|In a Multiple Products injector, the injection alternates between products.|PPDM WSC v3|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|Workbook Published/WellRole.1.0.0.xlsx; commit SHA f15fa6a4.|2022-04-27T12:05:47+02:00|
+|Inject.SingleProduct|Inject.SingleProduct|Inject.Single Product|-|In a Single Product injector, the injection does not alternate between products.|PPDM WSC v3|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|Workbook Published/WellRole.1.0.0.xlsx; commit SHA f15fa6a4.|2022-04-27T12:05:47+02:00|
+|Inject|Inject|Inject|-|A Role of Inject is to force fluids into the reservoir to enhance recovery of hydrocarbons.|PPDM WSC v3|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|Workbook Published/WellRole.1.0.0.xlsx; commit SHA f15fa6a4.|2022-04-27T12:05:47+02:00|
+|NoRole|NoRole|No role|-|A facet value of No Role indicates the well or component does not have a current configuration that would accomplish any specific purpose.|PPDM WSC v3|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|Workbook Published/WellRole.1.0.0.xlsx; commit SHA f15fa6a4.|2022-04-27T12:05:47+02:00|
+|ProduceInject.Cyclic|ProduceInject.Cyclic|Produce/Inject.Cyclic|-|Cyclic allows a well to alternate between the roles of Produce and Inject. A well with a qualifier of cyclic does not require regulatory approvals to change between producing and injecting.|PPDM WSC v3|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|Workbook Published/WellRole.1.0.0.xlsx; commit SHA f15fa6a4.|2022-04-27T12:05:47+02:00|
+|ProduceInject.Simultaneous|ProduceInject.Simultaneous|Produce/Inject.Simultaneous|-|Simultaneous may be used when a well or a wellbore is simultaneously producing and injecting to and from the subsurface. This may be by a dual string installation, or by an annulus and production string combination.|PPDM WSC v3|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|Workbook Published/WellRole.1.0.0.xlsx; commit SHA f15fa6a4.|2022-04-27T12:05:47+02:00|
+|ProduceInject|ProduceInject|Produce/Inject|-|A Role of Produce/Inject can both produce and inject, either cyclically or simultaneously.|PPDM WSC v3|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|Workbook Published/WellRole.1.0.0.xlsx; commit SHA f15fa6a4.|2022-04-27T12:05:47+02:00|
+|Produce|Produce|Produce|-|A Role of Produce is to extract products for commercial purposes.|PPDM WSC v3|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|Workbook Published/WellRole.1.0.0.xlsx; commit SHA f15fa6a4.|2022-04-27T12:05:47+02:00|
+|Research|Research|Research|-|A Role of Research describes a well drilled primarily with the intention of gathering data. The information may include stratigraphy, temperature gradient, or evaluation of new technologies.|PPDM WSC v3|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|Workbook Published/WellRole.1.0.0.xlsx; commit SHA f15fa6a4.|2022-04-27T12:05:47+02:00|
+|Service.Disposal|Service.Disposal|Service.Disposal|-|Disposal is for the purpose of permanent injection of a waste fluid into a reservoir.|PPDM WSC v3|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|Workbook Published/WellRole.1.0.0.xlsx; commit SHA f15fa6a4.|2022-04-27T12:05:47+02:00|
+|Service.Observation|Service.Observation|Service.Observation|-|Observation is for the purpose of monitoring subsurface conditions.|PPDM WSC v3|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|Workbook Published/WellRole.1.0.0.xlsx; commit SHA f15fa6a4.|2022-04-27T12:05:47+02:00|
+|Service.Relief|Service.Relief|Service.Relief|-|Relief is for the purpose of intersecting another well where control has been or may be lost (e.g. blowout).|PPDM WSC v3|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|Workbook Published/WellRole.1.0.0.xlsx; commit SHA f15fa6a4.|2022-04-27T12:05:47+02:00|
+|Service.Storage|Service.Storage|Service.Storage|-|Storage is for the purpose of injection and subsequent recovery of a fluid into / out of a reservoir.|PPDM WSC v3|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|Workbook Published/WellRole.1.0.0.xlsx; commit SHA f15fa6a4.|2022-04-27T12:05:47+02:00|
+|Service.Supply|Service.Supply|Service.Supply|-|Supply is for the purpose of obtaining fluids for operations.|PPDM WSC v3|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|Workbook Published/WellRole.1.0.0.xlsx; commit SHA f15fa6a4.|2022-04-27T12:05:47+02:00|
+|Service|Service|Service|-|A Role of Service provides maintenance and monitoring; for example, fluid monitoring, blowout relief, borehole re-acquisition.|PPDM WSC v3|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|Workbook Published/WellRole.1.0.0.xlsx; commit SHA f15fa6a4.|2022-04-27T12:05:47+02:00|
 
 
  
@@ -129,26 +159,24 @@ Role [Well Role] is the current purpose, whether planned or actual. If there are
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [Well.1.1.0](../master-data/Well.1.1.0.md) | RoleID | one |  |
+| Referred to by | [Well.1.2.0](../master-data/Well.1.2.0.md) | RoleID | one |  |
 | Referred to by | [WellStatusSummary.1.0.0](WellStatusSummary.1.0.0.md) | RoleID | one |  |
 | Referred to by | [Wellbore.1.1.0](../master-data/Wellbore.1.1.0.md) | RoleID | one |  |
+| Referred to by | [Wellbore.1.1.1](../master-data/Wellbore.1.1.1.md) | RoleID | one |  |
+| Referred to by | [Wellbore.1.2.0](../master-data/Wellbore.1.2.0.md) | RoleID | one |  |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
-# E-R Diagram WellRole
- 
-![WellRole.1.0.0](../_diagrams/reference-data/WellRole.1.0.0.png)
- 
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
- 
+
 # About the Report
- 
+
 The report presents the un-wrapped schema, i.e. any schema fragment inclusions are chased and included. The nested structure of the schema is represented by a "." notation. Example:
 ```
 {
@@ -159,13 +187,13 @@ The report presents the un-wrapped schema, i.e. any schema fragment inclusions a
 ```
 This results into the "Cumulative Name" `PropertyBlock.NestedProperty`.
 The documentation of the `PropertyBlock` object will appear in _italic_.
- 
+
 DEPRECATED properties or sub-structures are marked with ~~strike through text~~.
- 
+
 Arrays are indicated in "Cumulative Name" by `[]`.
- 
+
 In some places the schema uses the `oneOf` JSON schema keyword. The array members represent schema options or alternatives. Only one option is realized in a specific record. For the documentation the alternatives are listed in the "Parent Type" column with the `oneOf[n]` label; "n" represents the running number of the option in the `oneOf` array.
- 
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

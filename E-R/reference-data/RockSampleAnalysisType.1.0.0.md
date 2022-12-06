@@ -17,6 +17,36 @@ A reference value catalog containing the names of the nested analysis objects in
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams RockSampleAnalysisType
+
+
+## Outgoing Relationships for RockSampleAnalysisType
+
+![RockSampleAnalysisType](../_diagrams/reference-data/RockSampleAnalysisType.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## RockSampleAnalysisType Referenced by other Entities
+
+![RockSampleAnalysisType](../_diagrams/reference-data/RockSampleAnalysisType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# RockSampleAnalysisType Properties
+
 ## 1. Table of RockSampleAnalysisType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -102,10 +132,10 @@ A reference value catalog containing the names of the nested analysis objects in
 * The table below shows all 2 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--RockSampleAnalysisType:`|Code|Name|Description|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|
-|GrainSizeAnalysis|GrainSizeAnalysis|GrainSizeAnalysis|Indicates the presence of a GrainSizeAnalysis data structure in a work-product-component--RockSampleAnalysis record. The analysis details including grain size distributions are kept in associated datasets.|Workbook Published/RockSampleAnalysisType.1.0.0.xlsx; commit SHA 1a1d0623.|2022-08-18T12:29:57+02:00|
-|RoutineCoreAnalysis|RoutineCoreAnalysis|RoutineCoreAnalysis|Indicates the presence of a RoutineCoreAnalysis data structure in a work-product-component-RockSampleAnalysis containing porosity, grain density, permeability measurement with their associated measurement conditions.|Workbook Published/RockSampleAnalysisType.1.0.0.xlsx; commit SHA 1a1d0623.|2022-08-18T12:29:57+02:00|
+|`id` with prefix `namespace:reference-data--RockSampleAnalysisType:`|Code|Name|Alias|Description|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|
+|GrainSizeAnalysis|GrainSizeAnalysis|GrainSizeAnalysis|-|Indicates the presence of a GrainSizeAnalysis data structure in a work-product-component--RockSampleAnalysis record. The analysis details including grain size distributions are kept in associated datasets.|Workbook Published/RockSampleAnalysisType.1.0.0.xlsx; commit SHA 1a1d0623.|2022-08-18T12:29:57+02:00|
+|RoutineCoreAnalysis|RoutineCoreAnalysis|RoutineCoreAnalysis|-|Indicates the presence of a RoutineCoreAnalysis data structure in a work-product-component-RockSampleAnalysis containing porosity, grain density, permeability measurement with their associated measurement conditions.|Workbook Published/RockSampleAnalysisType.1.0.0.xlsx; commit SHA 1a1d0623.|2022-08-18T12:29:57+02:00|
 
 
  
@@ -116,6 +146,9 @@ A reference value catalog containing the names of the nested analysis objects in
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
@@ -123,9 +156,9 @@ A reference value catalog containing the names of the nested analysis objects in
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # About the Report
- 
+
 The report presents the un-wrapped schema, i.e. any schema fragment inclusions are chased and included. The nested structure of the schema is represented by a "." notation. Example:
 ```
 {
@@ -136,13 +169,13 @@ The report presents the un-wrapped schema, i.e. any schema fragment inclusions a
 ```
 This results into the "Cumulative Name" `PropertyBlock.NestedProperty`.
 The documentation of the `PropertyBlock` object will appear in _italic_.
- 
+
 DEPRECATED properties or sub-structures are marked with ~~strike through text~~.
- 
+
 Arrays are indicated in "Cumulative Name" by `[]`.
- 
+
 In some places the schema uses the `oneOf` JSON schema keyword. The array members represent schema options or alternatives. Only one option is realized in a specific record. For the documentation the alternatives are listed in the "Parent Type" column with the `oneOf[n]` label; "n" represents the running number of the option in the `oneOf` array.
- 
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

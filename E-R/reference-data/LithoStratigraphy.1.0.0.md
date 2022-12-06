@@ -17,6 +17,36 @@ Name of lithostratigraphy, regionally dependent
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams LithoStratigraphy
+
+
+## Outgoing Relationships for LithoStratigraphy
+
+![LithoStratigraphy](../_diagrams/reference-data/LithoStratigraphy.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## LithoStratigraphy Referenced by other Entities
+
+![LithoStratigraphy](../_diagrams/reference-data/LithoStratigraphy.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# LithoStratigraphy Properties
+
 ## 1. Table of LithoStratigraphy System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -102,13 +132,13 @@ Name of lithostratigraphy, regionally dependent
 * The table below shows all 5 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--LithoStratigraphy:`|Code|Name|Description|AttributionAuthority|ID|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|-----|
-|Bed|Bed|Bed|A bed is a lithologically distinct layer within a member or formation and is the smallest recognisable stratigraphic unit. These are not normally named, but may be in the case of a marker horizon|OSDU|Bed|Workbook Published/LithoStratigraphy.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Formation|Formation|Formation|Formations are the primary units used in the subdivision of a sequence and may vary in scale from tens of centimetres to kilometres. They should be distinct lithologically from other formations, although the boundaries do not need to be sharp. To be formally recognised, a formation must have sufficient extent to be useful in mapping an area.|OSDU|Formation|Workbook Published/LithoStratigraphy.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Group|Group|Group|A group is a set of two or more formations that share certain lithological characteristics. A group may be made up of different formations in different geographical areas and individual formations may appear in more than one group|OSDU|Group|Workbook Published/LithoStratigraphy.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Member|Member|Member|A member is a named lithologically distinct part of a formation. Not all formations are subdivided in this way and even where they are recognized, they may only form part of the formation. A member need not be mappable at the same scale as a formation.|OSDU|Member|Workbook Published/LithoStratigraphy.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Supergroup|Supergroup|Supergroup|A supergroup is a set of two or more associated groups and/or formations that share certain lithological characteristics. A supergroup may be made up of different groups in different geographical areas|OSDU|Supergroup|Workbook Published/LithoStratigraphy.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|`id` with prefix `namespace:reference-data--LithoStratigraphy:`|Code|Name|Alias|Description|AttributionAuthority|ID|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|Bed|Bed|Bed|-|A bed is a lithologically distinct layer within a member or formation and is the smallest recognisable stratigraphic unit. These are not normally named, but may be in the case of a marker horizon|OSDU|Bed|Workbook Published/LithoStratigraphy.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Formation|Formation|Formation|-|Formations are the primary units used in the subdivision of a sequence and may vary in scale from tens of centimetres to kilometres. They should be distinct lithologically from other formations, although the boundaries do not need to be sharp. To be formally recognised, a formation must have sufficient extent to be useful in mapping an area.|OSDU|Formation|Workbook Published/LithoStratigraphy.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Group|Group|Group|-|A group is a set of two or more formations that share certain lithological characteristics. A group may be made up of different formations in different geographical areas and individual formations may appear in more than one group|OSDU|Group|Workbook Published/LithoStratigraphy.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Member|Member|Member|-|A member is a named lithologically distinct part of a formation. Not all formations are subdivided in this way and even where they are recognized, they may only form part of the formation. A member need not be mappable at the same scale as a formation.|OSDU|Member|Workbook Published/LithoStratigraphy.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Supergroup|Supergroup|Supergroup|-|A supergroup is a set of two or more associated groups and/or formations that share certain lithological characteristics. A supergroup may be made up of different groups in different geographical areas|OSDU|Supergroup|Workbook Published/LithoStratigraphy.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
 
 
  
@@ -119,6 +149,9 @@ Name of lithostratigraphy, regionally dependent
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
@@ -126,17 +159,9 @@ Name of lithostratigraphy, regionally dependent
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
-# E-R Diagram LithoStratigraphy
- 
-![LithoStratigraphy.1.0.0](../_diagrams/reference-data/LithoStratigraphy.1.0.0.png)
- 
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
- 
+
 # About the Report
- 
+
 The report presents the un-wrapped schema, i.e. any schema fragment inclusions are chased and included. The nested structure of the schema is represented by a "." notation. Example:
 ```
 {
@@ -147,13 +172,13 @@ The report presents the un-wrapped schema, i.e. any schema fragment inclusions a
 ```
 This results into the "Cumulative Name" `PropertyBlock.NestedProperty`.
 The documentation of the `PropertyBlock` object will appear in _italic_.
- 
+
 DEPRECATED properties or sub-structures are marked with ~~strike through text~~.
- 
+
 Arrays are indicated in "Cumulative Name" by `[]`.
- 
+
 In some places the schema uses the `oneOf` JSON schema keyword. The array members represent schema options or alternatives. Only one option is realized in a specific record. For the documentation the alternatives are listed in the "Parent Type" column with the `oneOf[n]` label; "n" represents the running number of the option in the `oneOf` array.
- 
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -17,6 +17,36 @@ The fluid phase present in a geological unit's pore space. Examples: aquifer, ga
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams FluidPhaseType
+
+
+## Outgoing Relationships for FluidPhaseType
+
+![FluidPhaseType](../_diagrams/reference-data/FluidPhaseType.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## FluidPhaseType Referenced by other Entities
+
+![FluidPhaseType](../_diagrams/reference-data/FluidPhaseType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# FluidPhaseType Properties
+
 ## 1. Table of FluidPhaseType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -102,12 +132,12 @@ The fluid phase present in a geological unit's pore space. Examples: aquifer, ga
 * The table below shows all 4 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--FluidPhaseType:`|Code|Name|NameAlias[].AliasName|NameAlias[].AliasNameTypeID|NameAlias[].DefinitionOrganisationID|Description|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|Aquifer|Aquifer|Aquifer|aquifer|AliasNameType:IndustryCode:|StandardsOrganisation:Energistics%20RESQML%20201:|Volume of the hydrostatic column for which only the aqueous phase is mobile. Typically below the Pc(hydrocarbon-water)=0 free fluid surface.|Energistics|RESQML|2|Workbook Published/FluidPhaseType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
-|GasCap|GasCap|Gas Cap|gas cap|AliasNameType:IndustryCode:|StandardsOrganisation:Energistics%20RESQML%20201:|Volume of the hydrostatic column for which only the gaseous phase is mobile. Typically above the Pc(gas-oil)=0 free fluid surface.|Energistics|RESQML|2|Workbook Published/FluidPhaseType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
-|OilColumn|OilColumn|Oil Column|oil column|AliasNameType:IndustryCode:|StandardsOrganisation:Energistics%20RESQML%20201:|Volume of the hydrostatic column for which only the oil and aqueous phases may be mobile. Typically below Pc(gas-oil)=0 free fluid surface.|Energistics|RESQML|2|Workbook Published/FluidPhaseType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
-|Seal|Seal|Seal|seal|AliasNameType:IndustryCode:|StandardsOrganisation:Energistics%20RESQML%20201:|Impermeable volume that provides the seal for a hydrostatic fluid column.|Energistics|RESQML|2|Workbook Published/FluidPhaseType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
+|`id` with prefix `namespace:reference-data--FluidPhaseType:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|Aquifer|Aquifer|Aquifer|-|Volume of the hydrostatic column for which only the aqueous phase is mobile. Typically below the Pc(hydrocarbon-water)=0 free fluid surface.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"aquifer",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:IndustryCode:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:Energistics%20RESQML%20201:"<br>&nbsp;&nbsp;}<br>]|Energistics|RESQML|2|Workbook Published/FluidPhaseType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
+|GasCap|GasCap|Gas Cap|-|Volume of the hydrostatic column for which only the gaseous phase is mobile. Typically above the Pc(gas-oil)=0 free fluid surface.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"gas&nbsp;cap",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:IndustryCode:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:Energistics%20RESQML%20201:"<br>&nbsp;&nbsp;}<br>]|Energistics|RESQML|2|Workbook Published/FluidPhaseType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
+|OilColumn|OilColumn|Oil Column|-|Volume of the hydrostatic column for which only the oil and aqueous phases may be mobile. Typically below Pc(gas-oil)=0 free fluid surface.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"oil&nbsp;column",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:IndustryCode:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:Energistics%20RESQML%20201:"<br>&nbsp;&nbsp;}<br>]|Energistics|RESQML|2|Workbook Published/FluidPhaseType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
+|Seal|Seal|Seal|-|Impermeable volume that provides the seal for a hydrostatic fluid column.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"seal",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:IndustryCode:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:Energistics%20RESQML%20201:"<br>&nbsp;&nbsp;}<br>]|Energistics|RESQML|2|Workbook Published/FluidPhaseType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
 
 
  
@@ -118,6 +148,9 @@ The fluid phase present in a geological unit's pore space. Examples: aquifer, ga
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
@@ -125,17 +158,9 @@ The fluid phase present in a geological unit's pore space. Examples: aquifer, ga
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
-# E-R Diagram FluidPhaseType
- 
-![FluidPhaseType.1.0.0](../_diagrams/reference-data/FluidPhaseType.1.0.0.png)
- 
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
- 
+
 # About the Report
- 
+
 The report presents the un-wrapped schema, i.e. any schema fragment inclusions are chased and included. The nested structure of the schema is represented by a "." notation. Example:
 ```
 {
@@ -146,13 +171,13 @@ The report presents the un-wrapped schema, i.e. any schema fragment inclusions a
 ```
 This results into the "Cumulative Name" `PropertyBlock.NestedProperty`.
 The documentation of the `PropertyBlock` object will appear in _italic_.
- 
+
 DEPRECATED properties or sub-structures are marked with ~~strike through text~~.
- 
+
 Arrays are indicated in "Cumulative Name" by `[]`.
- 
+
 In some places the schema uses the `oneOf` JSON schema keyword. The array members represent schema options or alternatives. Only one option is realized in a specific record. For the documentation the alternatives are listed in the "Parent Type" column with the `oneOf[n]` label; "n" represents the running number of the option in the `oneOf` array.
- 
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

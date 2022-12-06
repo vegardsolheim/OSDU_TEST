@@ -20,6 +20,7 @@ from Scripts.SupportedFormatsReport import SupportedFormatsReport
 from Scripts.ProposalInventory import ProposalInventory
 from Scripts.MigrationGuideInventory import MigrationGuideInventory
 from Scripts.SchemaInfo import SchemaInfo
+from Scripts.ErDiagram import SimpleErDiagram
 
 
 class Report(object):
@@ -105,6 +106,8 @@ class Report(object):
         lines.extend(self.__report_type_meta(schema))
         self.__links_to_json_schemas(kind, entity, path, md_path, lines)
         self.__back_to_overview(lines)
+        self.__add_diagrams(title, path, md_path, lines)
+        lines.extend(['', f'# {title} Properties', ''])
         cn, n = self.__count_number_of_headers(all_properties)
         lines.extend(
             (f'## {cn}Table of {title}{self.__system_or_not_system_properties(schema)} Properties (Version {version})',
@@ -124,13 +127,7 @@ class Report(object):
 
         self.__reference_values(lines)
         self.__used_by_table(lines)
-        png = Report.__get_e_r_png(path, md_path)
         self.__back_to_overview(lines)
-        if png:
-            lines.append(' ')
-            lines.extend((f'# E-R Diagram {title}', ' '))
-            lines.extend((f'![{entity}]({png})', ' '))
-            self.__back_to_overview(lines)
         self.__report_notes(lines)
         self.__back_to_overview(lines)
         lines.append('# Copyright Notice')
@@ -138,6 +135,12 @@ class Report(object):
         lines.append(f'_**{license_text[0].strip()}**_ <br/>')
         lines.append(f'_{license_text[-1].strip()}_')
         Utility.save_md(lines, md_path)
+
+    def __add_diagrams(self, title: str, generated_json_path: str, md_path: str, lines: list):
+        sections = SimpleErDiagram.get_image_references(title, generated_json_path, md_path)
+        for section in sections:
+            lines.extend(section)
+            self.__back_to_overview(lines)
 
     @staticmethod
     def __count_number_of_headers(all_properties: list) -> Tuple[str, int]:
@@ -186,26 +189,26 @@ class Report(object):
     def __report_notes(lines: list):
         lines.extend(
             (
-                ' ',
+                '',
                 '# About the Report',
-                ' ',
+                '',
                 'The report presents the un-wrapped schema, i.e. any schema fragment inclusions are '
                 'chased and included. The nested structure of the schema is represented by a "." notation. '
                 'Example:',
                 '```\n{\n  "PropertyBlock": {\n    "NestedProperty": "Value"\n  }\n}\n```',
                 'This results into the "Cumulative Name" `PropertyBlock.NestedProperty`.',
                 'The documentation of the `PropertyBlock` object will appear in _italic_.',
-                ' ',
+                '',
                 'DEPRECATED properties or sub-structures are marked with ~~strike through text~~.',
-                ' ',
+                '',
                 'Arrays are indicated in "Cumulative Name" by `[]`.',
-                ' ',
+                '',
                 'In some places the schema uses the `oneOf` JSON schema keyword. The array '
                 'members represent schema options or alternatives. Only one option is realized '
                 'in a specific record. For the documentation the alternatives are listed in '
                 'the "Parent Type" column with the `oneOf[n]` label; "n" represents the running '
                 'number of the option in the `oneOf` array.',
-                ' ',
+                ''
             )
         )
 
@@ -396,10 +399,12 @@ class Report(object):
 
     def __watch_deprecation(self, cumulative_name, schema):
         description = schema.get(Constants.DESCRIPTION, '')
+        deprecated = False
         if Constants.DEPRECATED in description or Constants.DEPRECATED in '; '.join(self.description_in_context):
+            deprecated = True
             self.is_deprecated = cumulative_name
-            self.is_deprecated_prefix = cumulative_name
-        self.is_deprecated = cumulative_name.startswith(self.is_deprecated_prefix)
+            self.is_deprecated_prefix = f'{cumulative_name}.'
+        self.is_deprecated = cumulative_name.startswith(self.is_deprecated_prefix) or deprecated
 
     def __add_object_description(self, schema: dict, cumulative_name: str, all_properties: list, parent_type,
                                  parent_schema, required):
@@ -735,9 +740,7 @@ class Report(object):
                         dependencies.append(dep['targetEntity'])
                         md_files.append(pathlib.Path(
                             Utility.get_relative_path(md_file, os.path.dirname(self.md_path))).as_posix())
-        if not md_files:
-            return None, None
-        return dependencies, md_files
+        return (dependencies, md_files) if md_files else (None, None)
 
     def __find_relations_by_pattern(self, pattern: str):
         ets = self.__extract_entity_types_from_pattern(pattern)
@@ -760,11 +763,11 @@ class Report(object):
             return parts[-1].replace(Constants.JSON_EXTENSION, '')
 
     def __get_referenced_schema(self, ref: str):
-        file = ref.split('/')[-1]
+        path = ref.split('/')[-1]
         schema = None
         if ref.startswith(Constants.HASH_DEFINITIONS):
-            schema = self.definitions.get(file)
-        elif path := Utility.get_generated_path(file):
+            schema = self.definitions.get(path)
+        elif path := Utility.get_generated_path(path):
             schema = Utility.load_json(path)
         return schema
 
@@ -776,14 +779,6 @@ class Report(object):
     def __camel_case_split(text):
         words = re.sub(r'((?<=[a-z])[A-Z]|(?<!\A)[A-Z](?=[a-z]))', r' \1', text)
         return words.title()
-
-    @staticmethod
-    def __get_e_r_png(path, md_path):
-        path = Utility.get_target_path(path, Constants.ER_FOLDER[0], Constants.DIAGRAMS_FOLDER)
-        path = path.replace(Constants.JSON_EXTENSION, '.png')
-        if os.path.isfile(path):
-            return pathlib.Path(os.path.relpath(path, os.path.dirname(md_path))).as_posix()
-        return None
 
     @staticmethod
     def __get_authoring_schema(path, md_path):
@@ -885,10 +880,10 @@ class Report(object):
 
     @staticmethod
     def __get_description(entity: str) -> str:
-        file = Report.ENTITY_TYPE_TO_MD.entity_json.get(entity)
-        if file is None:
+        path = Report.ENTITY_TYPE_TO_MD.entity_json.get(entity)
+        if path is None:
             return ''
-        schema = Utility.load_json(file)
+        schema = Utility.load_json(path)
         description = schema.get(Constants.DESCRIPTION)
         if description is None:
             return ''

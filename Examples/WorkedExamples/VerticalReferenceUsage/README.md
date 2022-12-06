@@ -64,8 +64,8 @@ possible via data.`VerticalMeasurement.VerticalMeasurementID`.
 
 The `VerticalMeasurementPathID` property carries the notion of a direction. Examples:
 
-* `VerticalMeasurementPath:ELEV` is an Elevation positive upwards (a height),
-* `VerticalMeasurementPath:TVD` is True Vertical Depth positive downwards (a depth).
+* `VerticalMeasurementPath:TrueVerticalHeight` is an Elevation positive upwards (a height),
+* `VerticalMeasurementPath:TrueVerticalDepth` is True Vertical Depth positive downwards (a depth).
 
 The direction only applies to the `VerticalMeasurement`. It does not apply to the data referring to this
 `AbstractFacilityVerticalMeasurement`.
@@ -123,8 +123,8 @@ Below, please find extracted record fragments from an example well record:
       {
         "VerticalMeasurementID": "MSL EPSG:5714",
         "VerticalMeasurement": 0,
-        "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:MeanSeaLevel::",
-        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:ELEV:",
+        "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:MeanSeaLevel:",
+        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:TrueVerticalHeight:",
         "VerticalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5714:"
       }
     ]
@@ -147,8 +147,8 @@ Below, please find extracted record fragments from an example well record:
       {
         "VerticalMeasurementID": "MSL EPSG:5714",
         "VerticalMeasurement": 0,
-        "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:MeanSeaLevel::",
-        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:ELEV:",
+        "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:MeanSeaLevel:",
+        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:TrueVerticalHeight:",
         "VerticalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5714:"
       },
       {
@@ -156,7 +156,7 @@ Below, please find extracted record fragments from an example well record:
         "VerticalMeasurement": 25.0,
         "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
         "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:DrillFloor:",
-        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:ELEV:",
+        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:TrueVerticalHeight:",
         "VerticalReferenceEntityID": "partition-id:master-data--Wellbore:WellboreOffshore-1:",
         "VerticalReferenceID": "MSL EPSG:5714"
       },
@@ -164,8 +164,8 @@ Below, please find extracted record fragments from an example well record:
         "VerticalMeasurementID": "SF 76.5 m",
         "VerticalMeasurement": 76.5,
         "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
-        "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:MeanSeaLevel::",
-        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:TVD:",
+        "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:MeanSeaLevel:",
+        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:TrueVerticalDepth:",
         "VerticalReferenceEntityID": "partition-id:master-data--Wellbore:WellboreOffshore-1:",
         "VerticalReferenceID": "MSL EPSG:5714"
       },
@@ -174,7 +174,7 @@ Below, please find extracted record fragments from an example well record:
         "VerticalMeasurement": 1300.0,
         "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
         "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:TotalDepth:",
-        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:TVD:",
+        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:TrueVerticalDepth:",
         "VerticalReferenceEntityID": "partition-id:master-data--Wellbore:WellboreOffshore-1:",
         "VerticalReferenceID": "MSL EPSG:5714"
       },
@@ -183,7 +183,7 @@ Below, please find extracted record fragments from an example well record:
         "VerticalMeasurement": 1325.0,
         "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
         "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:TotalDepth:",
-        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:TVD:",
+        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:TrueVerticalDepth:",
         "VerticalReferenceEntityID": "partition-id:master-data--Wellbore:WellboreOffshore-1:",
         "VerticalReferenceID": "DF 25 m"
       }
@@ -207,8 +207,8 @@ Below, please find extracted record fragments from an example well record:
       {
         "VerticalMeasurementID": "MSL EPSG:5714",
         "VerticalMeasurement": 0,
-        "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:MeanSeaLevel::",
-        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:ELEV:",
+        "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:MeanSeaLevel:",
+        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:TrueVerticalHeight:",
         "VerticalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5714:"
       }
     ]
@@ -233,7 +233,7 @@ Below, please find extracted record fragments from an example well record:
         "VerticalMeasurement": 25.0,
         "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
         "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:DrillFloor:",
-        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:ELEV:",
+        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:TrueVerticalHeight:",
         "VerticalReferenceEntityID": "partition-id:master-data--Wellbore:WellboreOffshore-1:",
         "VerticalReferenceID": "MSL EPSG:5714"
       }
@@ -257,8 +257,8 @@ Below, please find extracted record fragments from an example well record:
         "VerticalMeasurementID": "SF 76.5 m",
         "VerticalMeasurement": 76.5,
         "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
-        "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:MeanSeaLevel::",
-        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:TVD:",
+        "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:MeanSeaLevel:",
+        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:TrueVerticalDepth:",
         "VerticalReferenceEntityID": "partition-id:master-data--Wellbore:WellboreOffshore-1:",
         "VerticalReferenceID": "MSL EPSG:5714"
       }
@@ -284,7 +284,7 @@ Below, please find extracted record fragments from an example well record:
         "VerticalMeasurement": 1300.0,
         "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
         "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:TotalDepth:",
-        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:TVD:",
+        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:TrueVerticalDepth:",
         "VerticalReferenceEntityID": "partition-id:master-data--Wellbore:WellboreOffshore-1:",
         "VerticalReferenceID": "MSL EPSG:5714"
       }
@@ -310,7 +310,7 @@ Below, please find extracted record fragments from an example well record:
         "VerticalMeasurement": 1325.0,
         "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
         "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:TotalDepth:",
-        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:TVD:",
+        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:TrueVerticalDepth:",
         "VerticalReferenceEntityID": "partition-id:master-data--Wellbore:WellboreOffshore-1:",
         "VerticalReferenceID": "DF 25 m"
       }
@@ -353,7 +353,7 @@ Below, please find extracted record fragments from an example well record:
       "VerticalMeasurement": 27.5,
       "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
       "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:DrillFloor:",
-      "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:ELEV:",
+      "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:TrueVerticalHeight:",
       "VerticalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5714"
     }
   }
@@ -419,8 +419,8 @@ The links open the example records, the expandable sections above show the fragm
         "VerticalMeasurementID": "NAVD88 EPSG:5703",
         "VerticalMeasurement": 0,
         "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:Energistics:m:",
-        "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:MeanSeaLevel::",
-        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:ELEV:",
+        "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:MeanSeaLevel:",
+        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:TrueVerticalHeight:",
         "VerticalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5703:"
       },
       {
@@ -428,7 +428,7 @@ The links open the example records, the expandable sections above show the fragm
         "VerticalMeasurement": 984.25,
         "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:Energistics:ft:",
         "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:GroundLevel:",
-        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:ELEV:",
+        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:TrueVerticalHeight:",
         "VerticalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5703:"
       }
     ]
@@ -452,8 +452,8 @@ The links open the example records, the expandable sections above show the fragm
         "VerticalMeasurementID": "NAVD88 EPSG:5703",
         "VerticalMeasurement": 0,
         "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:Energistics:m:",
-        "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:MeanSeaLevel::",
-        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:ELEV:",
+        "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:MeanSeaLevel:",
+        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:TrueVerticalHeight:",
         "VerticalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5703:"
       }
     ]
@@ -478,7 +478,7 @@ The links open the example records, the expandable sections above show the fragm
         "VerticalMeasurement": 0.0,
         "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:ft:",
         "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:GroundLevel:",
-        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:ELEV:",
+        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:TrueVerticalHeight:",
         "VerticalReferenceEntityID": "partition-id:master-data--Well:WellOnshore-1:",
         "VerticalReferenceID": "GL 984.25 ft"
       }
@@ -504,7 +504,7 @@ The links open the example records, the expandable sections above show the fragm
         "VerticalMeasurement": 10.0,
         "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
         "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:RotaryTable:",
-        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:ELEV:",
+        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:TrueVerticalHeight:",
         "VerticalReferenceEntityID": "partition-id:master-data--Well:WellOnshore-1:",
         "VerticalReferenceID": "GL 984.25 ft"
       }
@@ -530,7 +530,7 @@ The links open the example records, the expandable sections above show the fragm
         "VerticalMeasurement": 1200.0,
         "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
         "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:TotalDepth:",
-        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:TVD:",
+        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:TrueVerticalDepth:",
         "VerticalReferenceEntityID": "partition-id:master-data--Well:WellOnshore-1:",
         "VerticalReferenceID": "NAVD88 EPSG:5703"
       }
@@ -556,7 +556,7 @@ The links open the example records, the expandable sections above show the fragm
         "VerticalMeasurement": 1510.0,
         "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
         "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:TotalDepth:",
-        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:TVD:",
+        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:TrueVerticalDepth:",
         "VerticalReferenceEntityID": "partition-id:master-data--Wellbore:DemoWellbore:",
         "VerticalReferenceID": "RT 10 m"
       }

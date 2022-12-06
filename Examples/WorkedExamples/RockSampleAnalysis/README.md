@@ -6,7 +6,7 @@
 
 ## File and Document
 
-The examples are built based on the [Kentish_Knock_South_1_WCR_Basic_Data_Rev_0.pdf](https://gitlab.opengroup.org/osdu/subcommittees/data-def/projects/Petrophysics/docs/-/blob/master/Design%20Documents/Kentish%20Knock%20South%201%20-%20Example%20Well/Kentish_Knock_South_1_WCR_Basic_Data_Rev_0.pdf)
+The examples are built based on the [Basic_WCR_Kentish_Knock_South_1_Rev_0.pdf](https://gitlab.opengroup.org/osdu/subcommittees/data-def/projects/Petrophysics/docs/-/blob/master/Design%20Documents/Kentish%20Knock%20South%201%20-%20Example%20Well/Basic_WCR_Kentish_Knock_South_1_Rev_0.pdf)
 located int the Petrophysics work-stream repository in the OSDU Member GitLab. The document itself is represented by a 
 generic `work-product-component--Document` referring to a `dataset--File.Generic` as PDF.
 
@@ -199,7 +199,7 @@ provided with this Core record fragment:
     "VerticalMeasurement": {
       "VerticalReferenceID": "ZDP",
       "VerticalMeasurement": 0.0,
-      "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:MD:",
+      "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:MeasuredDepth:",
       "VerticalMeasurementSourceID": "partition-id:reference-data--VerticalMeasurementSource:DRL:",
       "VerticalMeasurementDescription": "Same vertical reference as wellbore ZDP, Measured Depth, Drillers Depth."
     }
@@ -485,7 +485,7 @@ Sidewall cores have a distinctly different detailed structure. Instead of `data.
     "VerticalMeasurement": {
       "VerticalReferenceID": "ZDP",
       "VerticalMeasurement": 0.0,
-      "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:MD:",
+      "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:MeasuredDepth:",
       "VerticalMeasurementSourceID": "partition-id:reference-data--VerticalMeasurementSource:LOG:",
       "VerticalMeasurementDescription": "Same vertical reference as wellbore ZDP, Measured Depth, Logger's Depth."
     }
@@ -685,7 +685,7 @@ and `BottomDepth` are set to the same value.
     "VerticalMeasurement": {
       "VerticalReferenceID": "ZDP",
       "VerticalMeasurement": 0.0,
-      "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:MD:",
+      "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:MeasuredDepth:",
       "VerticalMeasurementSourceID": "partition-id:reference-data--VerticalMeasurementSource:DRL:",
       "VerticalMeasurementDescription": "Same vertical reference as wellbore ZDP, Measured Depth, Drillers Depth."
     },
@@ -786,7 +786,7 @@ example record describes one (sample 22) of the 26 samples taken. Sidewall core 
     "VerticalMeasurement": {
       "VerticalReferenceID": "ZDP",
       "VerticalMeasurement": 0.0,
-      "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:MD:",
+      "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:MeasuredDepth:",
       "VerticalMeasurementSourceID": "partition-id:reference-data--VerticalMeasurementSource:DRL:",
       "VerticalMeasurementDescription": "Same vertical reference as wellbore ZDP, Measured Depth, Drillers Depth."
     },
@@ -892,7 +892,7 @@ schema. 4 example cuttings samples are provided, representing the interval 2415-
     "VerticalMeasurement": {
       "VerticalReferenceID": "ZDP",
       "VerticalMeasurement": 0.0,
-      "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:MD:",
+      "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:MeasuredDepth:",
       "VerticalMeasurementSourceID": "partition-id:reference-data--VerticalMeasurementSource:DRL:",
       "VerticalMeasurementDescription": "Same vertical reference as wellbore ZDP, Measured Depth, Drillers Depth."
     },
@@ -985,7 +985,7 @@ schema. 4 example cuttings samples are provided, representing the interval 2415-
     "VerticalMeasurement": {
       "VerticalReferenceID": "ZDP",
       "VerticalMeasurement": 0.0,
-      "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:MD:",
+      "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:MeasuredDepth:",
       "VerticalMeasurementSourceID": "partition-id:reference-data--VerticalMeasurementSource:DRL:",
       "VerticalMeasurementDescription": "Same vertical reference as wellbore ZDP, Measured Depth, Drillers Depth."
     },
@@ -1138,7 +1138,7 @@ Note, that the Cuttings 2420-2425 interval, Set D went into storage in Carlisle,
     "VerticalMeasurement": {
       "VerticalReferenceID": "ZDP",
       "VerticalMeasurement": 0.0,
-      "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:MD:",
+      "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:MeasuredDepth:",
       "VerticalMeasurementSourceID": "partition-id:reference-data--VerticalMeasurementSource:DRL:",
       "VerticalMeasurementDescription": "Same vertical reference as wellbore ZDP, Measured Depth, Drillers Depth."
     },
@@ -1225,7 +1225,7 @@ Note, that the Cuttings 2420-2425 interval, Set D went into storage in Carlisle,
     "VerticalMeasurement": {
       "VerticalReferenceID": "ZDP",
       "VerticalMeasurement": 0.0,
-      "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:MD:",
+      "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:MeasuredDepth:",
       "VerticalMeasurementSourceID": "partition-id:reference-data--VerticalMeasurementSource:DRL:",
       "VerticalMeasurementDescription": "Same vertical reference as wellbore ZDP, Measured Depth, Drillers Depth."
     },
@@ -1315,7 +1315,7 @@ an [ActivityTemplate](../../../E-R/master-data/ActivityTemplate.1.0.0.md) record
 
 In the example above, the embedded activity behavior is used to capture relevant information about the cleaning and
 drying. This is useful when this information is used in context of the analysis. Alternatively, a standalone 
-[Activity](../../../E-R/work-product-component/Activity.1.0.0.md) record can record this information for the entire set 
+[Activity](../../../E-R/work-product-component/Activity.1.1.0.md) record can record this information for the entire set 
 of analyses with references to the analysis records. This option is not worked out.
 
 ##### General Information Plug 10A
@@ -1496,7 +1496,7 @@ an [ActivityTemplate](../../../E-R/master-data/ActivityTemplate.1.0.0.md) record
 
 In the example above, the embedded activity behavior is used to capture relevant information about the cleaning and
 drying. This is useful when this information is used in context of the analysis. Alternatively, a standalone 
-[Activity](../../../E-R/work-product-component/Activity.1.0.0.md) record can record this information for the entire set 
+[Activity](../../../E-R/work-product-component/Activity.1.1.0.md) record can record this information for the entire set 
 of analyses with references to the analysis records. This option is not worked out.
 
 

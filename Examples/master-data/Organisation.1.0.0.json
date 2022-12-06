@@ -153,7 +153,7 @@
     "OrganisationDescription": "Example OrganisationDescription",
     "EffectiveDate": "2020-02-13T09:13:15.55Z",
     "TerminationDate": "2020-02-13T09:13:15.55Z",
-    "OrganisationTypeID": "namespace:reference-data--OrganisationType:AcademicInstitution:",
+    "OrganisationTypeID": "namespace:reference-data--OrganisationType:Academy:",
     "ExtensionProperties": {}
   }
 }

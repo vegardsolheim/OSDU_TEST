@@ -16,6 +16,36 @@ The type of topology used to represent the discrete velocity observations, such 
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams PropertyFieldRepresentationType
+
+
+## Outgoing Relationships for PropertyFieldRepresentationType
+
+![PropertyFieldRepresentationType](../_diagrams/reference-data/PropertyFieldRepresentationType.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## PropertyFieldRepresentationType Referenced by other Entities
+
+![PropertyFieldRepresentationType](../_diagrams/reference-data/PropertyFieldRepresentationType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# PropertyFieldRepresentationType Properties
+
 ## 1. Table of PropertyFieldRepresentationType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -92,11 +122,11 @@ The type of topology used to represent the discrete velocity observations, such 
 * The table below shows all 3 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--PropertyFieldRepresentationType:`|Code|Name|Description|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|
-|Grid|Grid|Grid|Regularized set of nodes positioned with constant spacing along every cartesian axis.|Workbook Published/PropertyFieldRepresentationType.1.0.0.xlsx; commit SHA 6375f0f6.|2021-02-08T21:35:15-05:00|
-|Mesh|Mesh|Mesh|Irregular cloud of discrete velocity nodes.|Workbook Published/PropertyFieldRepresentationType.1.0.0.xlsx; commit SHA 6375f0f6.|2021-02-08T21:35:15-05:00|
-|Profile|Profile|Profile|Velocities specified at set of spatial locations and velocities vertically below this may be irregularly spaced, and different from each location.|Workbook Published/PropertyFieldRepresentationType.1.0.0.xlsx; commit SHA 6375f0f6.|2021-02-08T21:35:15-05:00|
+|`id` with prefix `namespace:reference-data--PropertyFieldRepresentationType:`|Code|Name|Alias|Description|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|
+|Grid|Grid|Grid|-|Regularized set of nodes positioned with constant spacing along every cartesian axis.|Workbook Published/PropertyFieldRepresentationType.1.0.0.xlsx; commit SHA 6375f0f6.|2021-02-08T21:35:15-05:00|
+|Mesh|Mesh|Mesh|-|Irregular cloud of discrete velocity nodes.|Workbook Published/PropertyFieldRepresentationType.1.0.0.xlsx; commit SHA 6375f0f6.|2021-02-08T21:35:15-05:00|
+|Profile|Profile|Profile|-|Velocities specified at set of spatial locations and velocities vertically below this may be irregularly spaced, and different from each location.|Workbook Published/PropertyFieldRepresentationType.1.0.0.xlsx; commit SHA 6375f0f6.|2021-02-08T21:35:15-05:00|
 
 
  
@@ -107,6 +137,9 @@ The type of topology used to represent the discrete velocity observations, such 
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
@@ -115,17 +148,9 @@ The type of topology used to represent the discrete velocity observations, such 
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
-# E-R Diagram PropertyFieldRepresentationType
- 
-![PropertyFieldRepresentationType.1.0.0](../_diagrams/reference-data/PropertyFieldRepresentationType.1.0.0.png)
- 
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
- 
+
 # About the Report
- 
+
 The report presents the un-wrapped schema, i.e. any schema fragment inclusions are chased and included. The nested structure of the schema is represented by a "." notation. Example:
 ```
 {
@@ -136,13 +161,13 @@ The report presents the un-wrapped schema, i.e. any schema fragment inclusions a
 ```
 This results into the "Cumulative Name" `PropertyBlock.NestedProperty`.
 The documentation of the `PropertyBlock` object will appear in _italic_.
- 
+
 DEPRECATED properties or sub-structures are marked with ~~strike through text~~.
- 
+
 Arrays are indicated in "Cumulative Name" by `[]`.
- 
+
 In some places the schema uses the `oneOf` JSON schema keyword. The array members represent schema options or alternatives. Only one option is realized in a specific record. For the documentation the alternatives are listed in the "Parent Type" column with the `oneOf[n]` label; "n" represents the running number of the option in the `oneOf` array.
- 
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

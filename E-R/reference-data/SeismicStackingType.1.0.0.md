@@ -17,6 +17,36 @@ Class of trace stacking state - the dimension stacked along, like partial (offse
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams SeismicStackingType
+
+
+## Outgoing Relationships for SeismicStackingType
+
+![SeismicStackingType](../_diagrams/reference-data/SeismicStackingType.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## SeismicStackingType Referenced by other Entities
+
+![SeismicStackingType](../_diagrams/reference-data/SeismicStackingType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# SeismicStackingType Properties
+
 ## 1. Table of SeismicStackingType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -93,15 +123,15 @@ Class of trace stacking state - the dimension stacked along, like partial (offse
 * The table below shows all 7 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--SeismicStackingType:`|Code|Name|Description|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|
-|AngStk|AngStk|Partial Stack - Angle|A limited range of traces in depth point gather - defined by incident angle - are summed|Workbook Published/SeismicStackingType.1.0.0.xlsx; commit SHA 587eb648.|2020-09-30T18:02:36-04:00|
-|AzmStk|AzmStk|Partial Stack - Azimuth|A limited range of traces in depth point gather - defined by shot-receiver azimuth - are summed|Workbook Published/SeismicStackingType.1.0.0.xlsx; commit SHA 587eb648.|2020-09-30T18:02:36-04:00|
-|DivStk|DivStk|Diversity Stack|Traces are summed using diversity algorithm (weighting by inverse energy level)|Workbook Published/SeismicStackingType.1.0.0.xlsx; commit SHA 587eb648.|2020-09-30T18:02:36-04:00|
-|MedStk|MedStk|Median Stack|Trace average of gather based on median rather than mean|Workbook Published/SeismicStackingType.1.0.0.xlsx; commit SHA 587eb648.|2020-09-30T18:02:36-04:00|
-|OffStk|OffStk|Partial Stack - Offset|A limited range of traces in depth point gather - defined by shot-receiver offset - are summed|Workbook Published/SeismicStackingType.1.0.0.xlsx; commit SHA 587eb648.|2020-09-30T18:02:36-04:00|
-|PartStk|PartStk|Partial Stack|A limited range of traces in depth point gather are summed|Workbook Published/SeismicStackingType.1.0.0.xlsx; commit SHA 587eb648.|2020-09-30T18:02:36-04:00|
-|Stk|Stk|Full Stack|All traces in depth point gather are summed|Workbook Published/SeismicStackingType.1.0.0.xlsx; commit SHA 587eb648.|2020-09-30T18:02:36-04:00|
+|`id` with prefix `namespace:reference-data--SeismicStackingType:`|Code|Name|Alias|Description|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|
+|AngStk|AngStk|Partial Stack - Angle|-|A limited range of traces in depth point gather - defined by incident angle - are summed|Workbook Published/SeismicStackingType.1.0.0.xlsx; commit SHA 587eb648.|2020-09-30T18:02:36-04:00|
+|AzmStk|AzmStk|Partial Stack - Azimuth|-|A limited range of traces in depth point gather - defined by shot-receiver azimuth - are summed|Workbook Published/SeismicStackingType.1.0.0.xlsx; commit SHA 587eb648.|2020-09-30T18:02:36-04:00|
+|DivStk|DivStk|Diversity Stack|-|Traces are summed using diversity algorithm (weighting by inverse energy level)|Workbook Published/SeismicStackingType.1.0.0.xlsx; commit SHA 587eb648.|2020-09-30T18:02:36-04:00|
+|MedStk|MedStk|Median Stack|-|Trace average of gather based on median rather than mean|Workbook Published/SeismicStackingType.1.0.0.xlsx; commit SHA 587eb648.|2020-09-30T18:02:36-04:00|
+|OffStk|OffStk|Partial Stack - Offset|-|A limited range of traces in depth point gather - defined by shot-receiver offset - are summed|Workbook Published/SeismicStackingType.1.0.0.xlsx; commit SHA 587eb648.|2020-09-30T18:02:36-04:00|
+|PartStk|PartStk|Partial Stack|-|A limited range of traces in depth point gather are summed|Workbook Published/SeismicStackingType.1.0.0.xlsx; commit SHA 587eb648.|2020-09-30T18:02:36-04:00|
+|Stk|Stk|Full Stack|-|All traces in depth point gather are summed|Workbook Published/SeismicStackingType.1.0.0.xlsx; commit SHA 587eb648.|2020-09-30T18:02:36-04:00|
 
 
  
@@ -112,26 +142,22 @@ Class of trace stacking state - the dimension stacked along, like partial (offse
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [SeismicTraceData.1.0.0](../work-product-component/SeismicTraceData.1.0.0.md) | SeismicStackingTypeID | one |  |
 | Referred to by | [SeismicTraceData.1.1.0](../work-product-component/SeismicTraceData.1.1.0.md) | SeismicStackingTypeID | one |  |
 | Referred to by | [SeismicTraceData.1.2.0](../work-product-component/SeismicTraceData.1.2.0.md) | SeismicStackingTypeID | one |  |
+| Referred to by | [SeismicTraceData.1.3.0](../work-product-component/SeismicTraceData.1.3.0.md) | SeismicStackingTypeID | one |  |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
-# E-R Diagram SeismicStackingType
- 
-![SeismicStackingType.1.0.0](../_diagrams/reference-data/SeismicStackingType.1.0.0.png)
- 
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
- 
+
 # About the Report
- 
+
 The report presents the un-wrapped schema, i.e. any schema fragment inclusions are chased and included. The nested structure of the schema is represented by a "." notation. Example:
 ```
 {
@@ -142,13 +168,13 @@ The report presents the un-wrapped schema, i.e. any schema fragment inclusions a
 ```
 This results into the "Cumulative Name" `PropertyBlock.NestedProperty`.
 The documentation of the `PropertyBlock` object will appear in _italic_.
- 
+
 DEPRECATED properties or sub-structures are marked with ~~strike through text~~.
- 
+
 Arrays are indicated in "Cumulative Name" by `[]`.
- 
+
 In some places the schema uses the `oneOf` JSON schema keyword. The array members represent schema options or alternatives. Only one option is realized in a specific record. For the documentation the alternatives are listed in the "Parent Type" column with the `oneOf[n]` label; "n" represents the running number of the option in the `oneOf` array.
- 
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

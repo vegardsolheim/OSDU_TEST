@@ -1,0 +1,46 @@
+@startuml
+hide methods
+skinparam groupInheritance 2
+skinparam class {
+    ArrowColor Black
+    BorderColor Black
+    BackgroundColor<<master-data>> LightSalmon
+    BackgroundColor<<work-product-component>> Gold
+    BackgroundColor<<abstract>> LightSteelBlue
+    BackgroundColor<<dataset>> Ivory
+    BackgroundColor<<reference-data>> Turquoise
+    BackgroundColor<<Abstraction>> LightSkyBlue
+    BackgroundColor<<error>> Red
+    BackgroundColor<<Activity>> LightSkyBlue
+    BackgroundColor<<ReferenceType>> LightSkyBlue
+    BackgroundColor<<WorkProductComponent>> LightSkyBlue
+    BackgroundColor<<Project>> LightSkyBlue
+    BackgroundColor<<File>> LightSkyBlue
+    BackgroundColor<<FileCollection>> LightSkyBlue
+    BackgroundColor<<MasterData>> LightSkyBlue
+    BackgroundColor<<nested array>> WhiteSmoke
+    BackgroundColor<<nested>> WhiteSmoke
+    packageStyle rectangle
+}
+package "CatalogMapStateType Referenced-by View" <<rectangle>>
+{
+class "<size:16>CatalogMapStateType</size>" as CatalogMapStateType <<reference-data>>
+left to right direction
+class "CatalogMapStateType" <<reference-data>>
+package "reference-data Entities" as ReferenceData <<frame>>
+{
+class "ExternalReferenceValueMapping" <<reference-data>> {
+MapStateID
+}
+class "ExternalUnitOfMeasure" <<reference-data>> {
+MapStateID
+}
+class "ExternalUnitQuantity" <<reference-data>> {
+MapStateID
+}
+}
+"ReferenceData" -->  "CatalogMapStateType" 
+abstract "AbstractReferenceType" <<Abstraction>>
+"CatalogMapStateType" -right-|>  "AbstractReferenceType"
+}
+@enduml

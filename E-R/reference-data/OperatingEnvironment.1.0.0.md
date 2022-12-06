@@ -16,6 +16,36 @@ The geographic environment in which operations occur or data is collected.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams OperatingEnvironment
+
+
+## Outgoing Relationships for OperatingEnvironment
+
+![OperatingEnvironment](../_diagrams/reference-data/OperatingEnvironment.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## OperatingEnvironment Referenced by other Entities
+
+![OperatingEnvironment](../_diagrams/reference-data/OperatingEnvironment.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# OperatingEnvironment Properties
+
 ## 1. Table of OperatingEnvironment System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -92,20 +122,20 @@ The geographic environment in which operations occur or data is collected.
 * The table below shows all 12 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--OperatingEnvironment:`|Code|Name|Description|AttributionAuthority|Source|CommitDate|NameAlias[].AliasName|NameAlias[].AliasNameTypeID|NameAlias[].DefinitionOrganisationID|
-|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|Midshore.Transition|Midshore.Transition|Midshore.Transition|-|PPDM|Workbook Published/OperatingEnvironment.1.0.0.xlsx; commit SHA 95947839.|2022-06-10T10:29:35+02:00|Tidal waters, <br>Delta, <br>Estuary, <br>shallow water|AliasNameType:IndustryName:, <br>AliasNameType:IndustryName:, <br>AliasNameType:IndustryName:, <br>AliasNameType:IndustryName:|StandardsOrganisation:PPDM:, <br>StandardsOrganisation:PPDM:, <br>StandardsOrganisation:PPDM:, <br>StandardsOrganisation:PPDM:|
-|Midshore|Midshore|Midshore|A transitional marine environment.|OSDU|Workbook Published/OperatingEnvironment.1.0.0.xlsx; commit SHA d14af85f.|2022-01-30T16:04:24+01:00|None|None|None|
-|Offshore|Offshore|Offshore|A marine area beyond the influence of the shore.|OSDU|Workbook Published/OperatingEnvironment.1.0.0.xlsx; commit SHA d14af85f.|2022-01-30T16:04:24+01:00|Marine|AliasNameType:IndustryName:|StandardsOrganisation:PPDM:|
-|Onshore.Desert|Onshore.Desert|Onshore.Desert|A barren landscape of very little precipitation and vegetation.|PPDM|Workbook Published/OperatingEnvironment.1.0.0.xlsx; commit SHA d14af85f.|2022-01-30T16:04:24+01:00|None|None|None|
-|Onshore.FlowingWater|Onshore.FlowingWater|Onshore.Flowing Water|A natural flowing watercourse.|PPDM|Workbook Published/OperatingEnvironment.1.0.0.xlsx; commit SHA d14af85f.|2022-01-30T16:04:24+01:00|River, <br>Creek, <br>Stream|AliasNameType:IndustryName:, <br>AliasNameType:IndustryName:, <br>AliasNameType:IndustryName:|StandardsOrganisation:PPDM:, <br>StandardsOrganisation:PPDM:, <br>StandardsOrganisation:PPDM:|
-|Onshore.Forest|Onshore.Forest|Onshore.Forest|A land area dominated by trees.|PPDM|Workbook Published/OperatingEnvironment.1.0.0.xlsx; commit SHA 95947839.|2022-06-10T10:29:35+02:00|Jungle, <br>Rainforest, <br>Boreal|AliasNameType:IndustryName:, <br>AliasNameType:IndustryName:, <br>AliasNameType:IndustryName:|StandardsOrganisation:PPDM:, <br>StandardsOrganisation:PPDM:, <br>StandardsOrganisation:PPDM:|
-|Onshore.Grassland|Onshore.Grassland|Onshore.Grassland|-|PPDM|Workbook Published/OperatingEnvironment.1.0.0.xlsx; commit SHA 95947839.|2022-06-10T10:29:35+02:00|Prairie, <br>Savannah, <br>Steppe|AliasNameType:IndustryName:, <br>AliasNameType:IndustryName:, <br>AliasNameType:IndustryName:|StandardsOrganisation:PPDM:, <br>StandardsOrganisation:PPDM:, <br>StandardsOrganisation:PPDM:|
-|Onshore.Lake|Onshore.Lake|Onshore.Lake|A basin of water surrounded by land.|PPDM|Workbook Published/OperatingEnvironment.1.0.0.xlsx; commit SHA d14af85f.|2022-01-30T16:04:24+01:00|Pond|AliasNameType:IndustryName:|StandardsOrganisation:PPDM:|
-|Onshore.Marsh|Onshore.Marsh|Onshore.Marsh|A wetland dominated by herbaceous plants.|PPDM|Workbook Published/OperatingEnvironment.1.0.0.xlsx; commit SHA 95947839.|2022-06-10T10:29:35+02:00|Bog, <br>Wetland, <br>Swamp, <br>Taiga|AliasNameType:IndustryName:, <br>AliasNameType:IndustryName:, <br>AliasNameType:IndustryName:, <br>AliasNameType:IndustryName:|StandardsOrganisation:PPDM:, <br>StandardsOrganisation:PPDM:, <br>StandardsOrganisation:PPDM:, <br>StandardsOrganisation:PPDM:|
-|Onshore.Permafrost|Onshore.Permafrost|Onshore.Permafrost|An area where a thick subsurface layer of soil and other materials remains frozen all year.|PPDM|Workbook Published/OperatingEnvironment.1.0.0.xlsx; commit SHA d14af85f.|2022-01-30T16:04:24+01:00|None|None|None|
-|Onshore.Tundra|Onshore.Tundra|Onshore.Tundra|A region where tree growth is hindered by cold climate.|PPDM|Workbook Published/OperatingEnvironment.1.0.0.xlsx; commit SHA d14af85f.|2022-01-30T16:04:24+01:00|None|None|None|
-|Onshore|Onshore|Onshore|Any land area|OSDU|Workbook Published/OperatingEnvironment.1.0.0.xlsx; commit SHA d14af85f.|2022-01-30T16:04:24+01:00|Land|AliasNameType:IndustryName:|StandardsOrganisation:PPDM:|
+|`id` with prefix `namespace:reference-data--OperatingEnvironment:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|NameAlias|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|Midshore.Transition|Midshore.Transition|Midshore.Transition|-|-|PPDM|Workbook Published/OperatingEnvironment.1.0.0.xlsx; commit SHA 95947839.|2022-06-10T10:29:35+02:00|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Tidal&nbsp;waters",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:IndustryName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;},<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Delta",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:IndustryName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;},<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Estuary",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:IndustryName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;},<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"shallow&nbsp;water",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:IndustryName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|
+|Midshore|Midshore|Midshore|-|A transitional marine environment.|OSDU|Workbook Published/OperatingEnvironment.1.0.0.xlsx; commit SHA d14af85f.|2022-01-30T16:04:24+01:00|-|
+|Offshore|Offshore|Offshore|-|A marine area beyond the influence of the shore.|OSDU|Workbook Published/OperatingEnvironment.1.0.0.xlsx; commit SHA d14af85f.|2022-01-30T16:04:24+01:00|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Marine",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:IndustryName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|
+|Onshore.Desert|Onshore.Desert|Onshore.Desert|-|A barren landscape of very little precipitation and vegetation.|PPDM|Workbook Published/OperatingEnvironment.1.0.0.xlsx; commit SHA d14af85f.|2022-01-30T16:04:24+01:00|-|
+|Onshore.FlowingWater|Onshore.FlowingWater|Onshore.Flowing Water|-|A natural flowing watercourse.|PPDM|Workbook Published/OperatingEnvironment.1.0.0.xlsx; commit SHA d14af85f.|2022-01-30T16:04:24+01:00|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"River",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:IndustryName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;},<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Creek",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:IndustryName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;},<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Stream",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:IndustryName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|
+|Onshore.Forest|Onshore.Forest|Onshore.Forest|-|A land area dominated by trees.|PPDM|Workbook Published/OperatingEnvironment.1.0.0.xlsx; commit SHA 95947839.|2022-06-10T10:29:35+02:00|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Jungle",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:IndustryName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;},<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Rainforest",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:IndustryName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;},<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Boreal",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:IndustryName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|
+|Onshore.Grassland|Onshore.Grassland|Onshore.Grassland|-|-|PPDM|Workbook Published/OperatingEnvironment.1.0.0.xlsx; commit SHA 95947839.|2022-06-10T10:29:35+02:00|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Prairie",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:IndustryName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;},<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Savannah",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:IndustryName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;},<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Steppe",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:IndustryName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|
+|Onshore.Lake|Onshore.Lake|Onshore.Lake|-|A basin of water surrounded by land.|PPDM|Workbook Published/OperatingEnvironment.1.0.0.xlsx; commit SHA d14af85f.|2022-01-30T16:04:24+01:00|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Pond",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:IndustryName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|
+|Onshore.Marsh|Onshore.Marsh|Onshore.Marsh|-|A wetland dominated by herbaceous plants.|PPDM|Workbook Published/OperatingEnvironment.1.0.0.xlsx; commit SHA 95947839.|2022-06-10T10:29:35+02:00|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Bog",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:IndustryName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;},<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Wetland",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:IndustryName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;},<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Swamp",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:IndustryName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;},<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Taiga",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:IndustryName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|
+|Onshore.Permafrost|Onshore.Permafrost|Onshore.Permafrost|-|An area where a thick subsurface layer of soil and other materials remains frozen all year.|PPDM|Workbook Published/OperatingEnvironment.1.0.0.xlsx; commit SHA d14af85f.|2022-01-30T16:04:24+01:00|-|
+|Onshore.Tundra|Onshore.Tundra|Onshore.Tundra|-|A region where tree growth is hindered by cold climate.|PPDM|Workbook Published/OperatingEnvironment.1.0.0.xlsx; commit SHA d14af85f.|2022-01-30T16:04:24+01:00|-|
+|Onshore|Onshore|Onshore|-|Any land area|OSDU|Workbook Published/OperatingEnvironment.1.0.0.xlsx; commit SHA d14af85f.|2022-01-30T16:04:24+01:00|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Land",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:IndustryName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|
 
 
  
@@ -117,6 +147,10 @@ The geographic environment in which operations occur or data is collected.
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractFacility.1.0.0](../abstract/AbstractFacility.1.0.0.md) | OperatingEnvironmentID | one |  |
+| Referred to by | [AbstractFacility.1.1.0](../abstract/AbstractFacility.1.1.0.md) | OperatingEnvironmentID | one |  |
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
@@ -126,17 +160,9 @@ The geographic environment in which operations occur or data is collected.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
-# E-R Diagram OperatingEnvironment
- 
-![OperatingEnvironment.1.0.0](../_diagrams/reference-data/OperatingEnvironment.1.0.0.png)
- 
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
- 
+
 # About the Report
- 
+
 The report presents the un-wrapped schema, i.e. any schema fragment inclusions are chased and included. The nested structure of the schema is represented by a "." notation. Example:
 ```
 {
@@ -147,13 +173,13 @@ The report presents the un-wrapped schema, i.e. any schema fragment inclusions a
 ```
 This results into the "Cumulative Name" `PropertyBlock.NestedProperty`.
 The documentation of the `PropertyBlock` object will appear in _italic_.
- 
+
 DEPRECATED properties or sub-structures are marked with ~~strike through text~~.
- 
+
 Arrays are indicated in "Cumulative Name" by `[]`.
- 
+
 In some places the schema uses the `oneOf` JSON schema keyword. The array members represent schema options or alternatives. Only one option is realized in a specific record. For the documentation the alternatives are listed in the "Parent Type" column with the `oneOf[n]` label; "n" represents the running number of the option in the `oneOf` array.
- 
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

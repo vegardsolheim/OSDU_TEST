@@ -167,7 +167,7 @@ including P1/90, and P1/11.
     "SourceConfigurations": [
       {
         "VesselName": "Atwood Eagle Rig",
-        "EnergySourceTypeID": "partition-id:reference-data--SeismicEnergySourceType:Airgun:",
+        "EnergySourceTypeID": "partition-id:reference-data--SeismicEnergySourceType:AirGun:",
         "SourceArrayCount": 3,
         "SourceArrayDepth": 5.7,
         "SourceArrayVolume": 750.0,

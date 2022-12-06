@@ -17,6 +17,36 @@ A specification of the role, which the representation in context plays. For exam
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams RepresentationRole
+
+
+## Outgoing Relationships for RepresentationRole
+
+![RepresentationRole](../_diagrams/reference-data/RepresentationRole.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## RepresentationRole Referenced by other Entities
+
+![RepresentationRole](../_diagrams/reference-data/RepresentationRole.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# RepresentationRole Properties
+
 ## 1. Table of RepresentationRole System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -102,20 +132,20 @@ A specification of the role, which the representation in context plays. For exam
 * The table below shows all 12 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--RepresentationRole:`|Code|Name|Description|AttributionAuthority|Source|CommitDate|Comment|
-|-----|-----|-----|-----|-----|-----|-----|-----|
-|Contact|Contact|Contact|Used to represent non-sealed contact interpretation parts defined by a horizon/fault intersection.|Energistics |Workbook Published/RepresentationRole.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|-|
-|DepositionLine|DepositionLine|Deposition Line|Used to represent non-sealed contact interpretation parts defined by a horizon/horizon intersection where a deposition stops|Energistics |Workbook Published/RepresentationRole.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|-|
-|ErosionLine|ErosionLine|Erosion Line|Used to represent non-sealed contact interpretation parts defined by a horizon/horizon intersection where an erosion stops|Energistics |Workbook Published/RepresentationRole.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|-|
-|FaultCenterLine|FaultCenterLine|Fault Center Line|Represents fault lineaments on horizons.|Energistics |Workbook Published/RepresentationRole.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|-|
-|FaultSticks|FaultSticks|Fault Sticks|Used to represent a set of fault polylines, typically picked on vertical sections, ideally oriented perpendicular to the fault. |-|Workbook Published/RepresentationRole.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|-|
-|InnerRing|InnerRing|Inner Ring|Closed polyline that delineates a hole in a surface|Energistics |Workbook Published/RepresentationRole.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|-|
-|Map|Map|Map|Representation support for properties|Energistics |Workbook Published/RepresentationRole.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|-|
-|OuterRing|OuterRing|Outer Ring|Closed polyline that delineates the extension of a surface|Energistics |Workbook Published/RepresentationRole.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|-|
-|Pick|Pick|Pick|Representation support for 3D points picked in 2D or 3D.|Energistics |Workbook Published/RepresentationRole.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|-|
-|StructuralClosure|StructuralClosure|Structural Closure|A polyline representing the isobath of the structure&#x27;s spill point|-|Workbook Published/RepresentationRole.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|Repsol: for Basin Modeling purpose|
-|TopOfStructure|TopOfStructure|Top of Structure|A point that represents the apex of the structure|-|Workbook Published/RepresentationRole.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|Repsol: for Basin Modeling purpose|
-|Trajectory|Trajectory|Trajectory|Polyline that is used to represent a well trajectory representation.|Energistics |Workbook Published/RepresentationRole.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|-|
+|`id` with prefix `namespace:reference-data--RepresentationRole:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|Comment|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|Contact|Contact|Contact|-|Used to represent non-sealed contact interpretation parts defined by a horizon/fault intersection.|Energistics|Workbook Published/RepresentationRole.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|-|
+|DepositionLine|DepositionLine|Deposition Line|-|Used to represent non-sealed contact interpretation parts defined by a horizon/horizon intersection where a deposition stops|Energistics|Workbook Published/RepresentationRole.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|-|
+|ErosionLine|ErosionLine|Erosion Line|-|Used to represent non-sealed contact interpretation parts defined by a horizon/horizon intersection where an erosion stops|Energistics|Workbook Published/RepresentationRole.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|-|
+|FaultCenterLine|FaultCenterLine|Fault Center Line|-|Represents fault lineaments on horizons.|Energistics|Workbook Published/RepresentationRole.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|-|
+|FaultSticks|FaultSticks|Fault Sticks|-|Used to represent a set of fault polylines, typically picked on vertical sections, ideally oriented perpendicular to the fault.|-|Workbook Published/RepresentationRole.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|-|
+|InnerRing|InnerRing|Inner Ring|-|Closed polyline that delineates a hole in a surface|Energistics|Workbook Published/RepresentationRole.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|-|
+|Map|Map|Map|-|Representation support for properties|Energistics|Workbook Published/RepresentationRole.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|-|
+|OuterRing|OuterRing|Outer Ring|-|Closed polyline that delineates the extension of a surface|Energistics|Workbook Published/RepresentationRole.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|-|
+|Pick|Pick|Pick|-|Representation support for 3D points picked in 2D or 3D.|Energistics|Workbook Published/RepresentationRole.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|-|
+|StructuralClosure|StructuralClosure|Structural Closure|-|A polyline representing the isobath of the structure&#x27;s spill point|-|Workbook Published/RepresentationRole.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|Repsol: for Basin Modeling purpose|
+|TopOfStructure|TopOfStructure|Top of Structure|-|A point that represents the apex of the structure|-|Workbook Published/RepresentationRole.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|Repsol: for Basin Modeling purpose|
+|Trajectory|Trajectory|Trajectory|-|Polyline that is used to represent a well trajectory representation.|Energistics|Workbook Published/RepresentationRole.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|-|
 
 
  
@@ -126,6 +156,9 @@ A specification of the role, which the representation in context plays. For exam
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [FaultSystem.1.1.0](../work-product-component/FaultSystem.1.1.0.md) | Faults[].Role | many (as array) |  |
 | Referred to by | [FaultSystem.1.2.0](../work-product-component/FaultSystem.1.2.0.md) | Faults[].Role | many (as array) |  |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
@@ -137,17 +170,9 @@ A specification of the role, which the representation in context plays. For exam
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
-# E-R Diagram RepresentationRole
- 
-![RepresentationRole.1.0.0](../_diagrams/reference-data/RepresentationRole.1.0.0.png)
- 
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
- 
+
 # About the Report
- 
+
 The report presents the un-wrapped schema, i.e. any schema fragment inclusions are chased and included. The nested structure of the schema is represented by a "." notation. Example:
 ```
 {
@@ -158,13 +183,13 @@ The report presents the un-wrapped schema, i.e. any schema fragment inclusions a
 ```
 This results into the "Cumulative Name" `PropertyBlock.NestedProperty`.
 The documentation of the `PropertyBlock` object will appear in _italic_.
- 
+
 DEPRECATED properties or sub-structures are marked with ~~strike through text~~.
- 
+
 Arrays are indicated in "Cumulative Name" by `[]`.
- 
+
 In some places the schema uses the `oneOf` JSON schema keyword. The array members represent schema options or alternatives. Only one option is realized in a specific record. For the documentation the alternatives are listed in the "Parent Type" column with the `oneOf[n]` label; "n" represents the running number of the option in the `oneOf` array.
- 
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

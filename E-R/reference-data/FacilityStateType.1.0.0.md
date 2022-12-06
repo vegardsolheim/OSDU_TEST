@@ -17,6 +17,36 @@ Life Cycle [Facility State Type] is a set of major phases that are significant t
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams FacilityStateType
+
+
+## Outgoing Relationships for FacilityStateType
+
+![FacilityStateType](../_diagrams/reference-data/FacilityStateType.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## FacilityStateType Referenced by other Entities
+
+![FacilityStateType](../_diagrams/reference-data/FacilityStateType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# FacilityStateType Properties
+
 ## 1. Table of FacilityStateType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -102,13 +132,13 @@ Life Cycle [Facility State Type] is a set of major phases that are significant t
 * The table below shows all 5 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--FacilityStateType:`|Code|Name|Description|AttributionAuthority|AttributionPublication|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|-----|
-|Closed|Closed|Closed|Closed is the phase of the Life Cycle when the well  or component [or other facility] is permanently incapable of performing any Role.|PPDM WSC v3|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|Workbook Published/FacilityStateType.1.0.0.xlsx; commit SHA f15fa6a4.|2022-04-27T12:05:47+02:00|
-|Closing|Closing|Closing|Closing is the set of activities of the Life Cycle to make the well or component [or other facility] permanently incapable of any Role.|PPDM WSC v3|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|Workbook Published/FacilityStateType.1.0.0.xlsx; commit SHA f15fa6a4.|2022-04-27T12:05:47+02:00|
-|Constructing|Constructing|Constructing|Constructing is the approved activities of the Life Cycle prior to operation.|PPDM WSC v3|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|Workbook Published/FacilityStateType.1.0.0.xlsx; commit SHA f15fa6a4.|2022-04-27T12:05:47+02:00|
-|Operating|Operating|Operating|Operating is the activities of the Life Cycle while the well or component [or other facility] is capable of performing its intended Role. It includes periods where the well is temporarily shut in.|PPDM WSC v3|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|Workbook Published/FacilityStateType.1.0.0.xlsx; commit SHA f15fa6a4.|2022-04-27T12:05:47+02:00|
-|Planning|Planning|Planning|Planning is all the activities of the Life Cycle before construction has commenced. It includes designing a well [or other facility] and obtaining management and regulatory approvals.|PPDM WSC v3|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|Workbook Published/FacilityStateType.1.0.0.xlsx; commit SHA f15fa6a4.|2022-04-27T12:05:47+02:00|
+|`id` with prefix `namespace:reference-data--FacilityStateType:`|Code|Name|Alias|Description|AttributionAuthority|AttributionPublication|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|Closed|Closed|Closed|-|Closed is the phase of the Life Cycle when the well  or component [or other facility] is permanently incapable of performing any Role.|PPDM WSC v3|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|Workbook Published/FacilityStateType.1.0.0.xlsx; commit SHA f15fa6a4.|2022-04-27T12:05:47+02:00|
+|Closing|Closing|Closing|-|Closing is the set of activities of the Life Cycle to make the well or component [or other facility] permanently incapable of any Role.|PPDM WSC v3|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|Workbook Published/FacilityStateType.1.0.0.xlsx; commit SHA f15fa6a4.|2022-04-27T12:05:47+02:00|
+|Constructing|Constructing|Constructing|-|Constructing is the approved activities of the Life Cycle prior to operation.|PPDM WSC v3|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|Workbook Published/FacilityStateType.1.0.0.xlsx; commit SHA f15fa6a4.|2022-04-27T12:05:47+02:00|
+|Operating|Operating|Operating|-|Operating is the activities of the Life Cycle while the well or component [or other facility] is capable of performing its intended Role. It includes periods where the well is temporarily shut in.|PPDM WSC v3|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|Workbook Published/FacilityStateType.1.0.0.xlsx; commit SHA f15fa6a4.|2022-04-27T12:05:47+02:00|
+|Planning|Planning|Planning|-|Planning is all the activities of the Life Cycle before construction has commenced. It includes designing a well [or other facility] and obtaining management and regulatory approvals.|PPDM WSC v3|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|Workbook Published/FacilityStateType.1.0.0.xlsx; commit SHA f15fa6a4.|2022-04-27T12:05:47+02:00|
 
 
  
@@ -120,6 +150,10 @@ Life Cycle [Facility State Type] is a set of major phases that are significant t
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractFacilityState.1.0.0](../abstract/AbstractFacilityState.1.0.0.md) | FacilityStateTypeID | one |  |
+| Referred to by | [AbstractFacilityState.1.1.0](../abstract/AbstractFacilityState.1.1.0.md) | FacilityStateTypeID | one |  |
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
@@ -127,17 +161,9 @@ Life Cycle [Facility State Type] is a set of major phases that are significant t
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
-# E-R Diagram FacilityStateType
- 
-![FacilityStateType.1.0.0](../_diagrams/reference-data/FacilityStateType.1.0.0.png)
- 
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
- 
+
 # About the Report
- 
+
 The report presents the un-wrapped schema, i.e. any schema fragment inclusions are chased and included. The nested structure of the schema is represented by a "." notation. Example:
 ```
 {
@@ -148,13 +174,13 @@ The report presents the un-wrapped schema, i.e. any schema fragment inclusions a
 ```
 This results into the "Cumulative Name" `PropertyBlock.NestedProperty`.
 The documentation of the `PropertyBlock` object will appear in _italic_.
- 
+
 DEPRECATED properties or sub-structures are marked with ~~strike through text~~.
- 
+
 Arrays are indicated in "Cumulative Name" by `[]`.
- 
+
 In some places the schema uses the `oneOf` JSON schema keyword. The array members represent schema options or alternatives. Only one option is realized in a specific record. For the documentation the alternatives are listed in the "Parent Type" column with the `oneOf[n]` label; "n" represents the running number of the option in the `oneOf` array.
- 
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

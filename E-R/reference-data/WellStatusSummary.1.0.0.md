@@ -17,6 +17,36 @@ Identifies the status of a well component in a way that may combine and-or summa
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams WellStatusSummary
+
+
+## Outgoing Relationships for WellStatusSummary
+
+![WellStatusSummary](../_diagrams/reference-data/WellStatusSummary.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## WellStatusSummary Referenced by other Entities
+
+![WellStatusSummary](../_diagrams/reference-data/WellStatusSummary.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# WellStatusSummary Properties
+
 ## 1. Table of WellStatusSummary System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -112,20 +142,20 @@ Identifies the status of a well component in a way that may combine and-or summa
 * The table below shows all 12 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--WellStatusSummary:`|Code|Name|NameAlias[].AliasName|ConditionID|LifecyclePhaseID|Source|CommitDate|FluidDirectionID|PrimaryProductTypeIDs[]|PrimaryProductTypeID|RoleID|PlayTypeID|ShowProductTypeID|BusinessIntentionID|
-|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|Drilling|Drilling|Drilling|DRILLING|WellCondition:Active:|FacilityStateType:Constructing:|Workbook Published/WellStatusSummary.1.0.0.xlsx; commit SHA f15fa6a4.|2022-04-27T12:05:47+02:00|-|None|-|-|-|-|-|
-|Gas-Injector-Extend|Gas-Injector-Extend|Gas Injector, Extend|GAS-INJ-EXT|WellCondition:Active:|FacilityStateType:Operating:|Workbook Published/WellStatusSummary.1.0.0.xlsx; commit SHA f15fa6a4.|2022-04-27T12:05:47+02:00|WellFluidDirection:Inflow:|WellProductType:Gas:|WellProductType:Gas:|WellRole:Inject:|-|-|WellBusinessIntention:Extend:|
-|Gas-Injector-UnderDevelopment|Gas-Injector-UnderDevelopment|Gas Injector, under Development|GAS-INJ-DEV|WellCondition:Active:|FacilityStateType:Operating:|Workbook Published/WellStatusSummary.1.0.0.xlsx; commit SHA f15fa6a4.|2022-04-27T12:05:47+02:00|WellFluidDirection:Inflow:|WellProductType:Gas:|WellProductType:Gas:|WellRole:Inject:|-|-|WellBusinessIntention:Develop:|
-|Gas-Injector|Gas-Injector|Gas Injector|GAS-INJ|WellCondition:Active:|FacilityStateType:Operating:|Workbook Published/WellStatusSummary.1.0.0.xlsx; commit SHA f15fa6a4.|2022-04-27T12:05:47+02:00|WellFluidDirection:Inflow:|WellProductType:Gas:|WellProductType:Gas:|WellRole:Inject:|-|-|-|
-|Gas-Producer-Idle|Gas-Producer-Idle|Gas Producer, Idle|GAS-IDLE|WellCondition:Inactive.Idle:|FacilityStateType:Operating:|Workbook Published/WellStatusSummary.1.0.0.xlsx; commit SHA f15fa6a4.|2022-04-27T12:05:47+02:00|WellFluidDirection:Outflow:|WellProductType:Gas:|WellProductType:Gas:|WellRole:Produce:|-|-|-|
-|Gas-Producer-ShutIn|Gas-Producer-ShutIn|Gas Producer, Shut-in|GAS-SHUT-IN|WellCondition:Inactive.Shutin:|FacilityStateType:Operating:|Workbook Published/WellStatusSummary.1.0.0.xlsx; commit SHA f15fa6a4.|2022-04-27T12:05:47+02:00|WellFluidDirection:Outflow:|WellProductType:Gas:|WellProductType:Gas:|WellRole:Produce:|-|-|-|
-|Gas-Producer|Gas-Producer|Gas Producer|GAS-PROD|WellCondition:Active:|FacilityStateType:Operating:|Workbook Published/WellStatusSummary.1.0.0.xlsx; commit SHA f15fa6a4.|2022-04-27T12:05:47+02:00|WellFluidDirection:Outflow:|WellProductType:Gas:|WellProductType:Gas:|WellRole:Produce:|-|-|-|
-|OilProducing|OilProducing|Oil Producing|OIL-PROD|WellCondition:Active:|FacilityStateType:Operating:|Workbook Published/WellStatusSummary.1.0.0.xlsx; commit SHA f15fa6a4.|2022-04-27T12:05:47+02:00|WellFluidDirection:Outflow:|WellProductType:Oil:|WellProductType:Oil:|WellRole:Produce:|-|-|-|
-|Pilot|Pilot|Pilot|PILOT|WellCondition:Active:|FacilityStateType:Operating:|Workbook Published/WellStatusSummary.1.0.0.xlsx; commit SHA f15fa6a4.|2022-04-27T12:05:47+02:00|WellFluidDirection:Static:|None|-|WellRole:Research:|-|-|-|
-|Planning|Planning|Planning|PLANNING|WellCondition:Active:|FacilityStateType:Planning:|Workbook Published/WellStatusSummary.1.0.0.xlsx; commit SHA f15fa6a4.|2022-04-27T12:05:47+02:00|-|None|-|-|-|-|-|
-|Shale-LightOil-Producing|Shale-LightOil-Producing|Shale, Light Oil Producing|OIL-PROD-LIGHT-SHALE|WellCondition:Active:|FacilityStateType:Operating:|Workbook Published/WellStatusSummary.1.0.0.xlsx; commit SHA f15fa6a4.|2022-04-27T12:05:47+02:00|WellFluidDirection:Outflow:|WellProductType:Oil.Light:, <br>WellProductType:Oil.FineLight:, <br>WellProductType:Oil.PremiumLight:|WellProductType:Oil.Light:|WellRole:Produce:|PlayType:Shale.ShaleOil:|-|-|
-|Shale-OilProducing-GasShow|Shale-OilProducing-GasShow|Shale, Oil producing, Gas Show|OIL-PROD-SHALE-GAS-SHOW|WellCondition:Active:|FacilityStateType:Operating:|Workbook Published/WellStatusSummary.1.0.0.xlsx; commit SHA f15fa6a4.|2022-04-27T12:05:47+02:00|WellFluidDirection:Outflow:|WellProductType:Oil:|WellProductType:Oil:|WellRole:Produce:|PlayType:Shale.ShaleOil:|WellProductType:Gas:|-|
+|`id` with prefix `namespace:reference-data--WellStatusSummary:`|Code|Name|Alias|Description|NameAlias|ConditionID|LifecyclePhaseID|Source|CommitDate|FluidDirectionID|PrimaryProductTypeIDs[]|PrimaryProductTypeID|RoleID|PlayTypeID|ShowProductTypeID|BusinessIntentionID|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|Drilling|Drilling|Drilling|-|-|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"DRILLING"<br>&nbsp;&nbsp;}<br>]|WellCondition:Active:|FacilityStateType:Constructing:|Workbook Published/WellStatusSummary.1.0.0.xlsx; commit SHA f15fa6a4.|2022-04-27T12:05:47+02:00|-|None|-|-|-|-|-|
+|Gas-Injector-Extend|Gas-Injector-Extend|Gas Injector, Extend|-|-|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"GAS-INJ-EXT"<br>&nbsp;&nbsp;}<br>]|WellCondition:Active:|FacilityStateType:Operating:|Workbook Published/WellStatusSummary.1.0.0.xlsx; commit SHA f15fa6a4.|2022-04-27T12:05:47+02:00|WellFluidDirection:Inflow:|WellProductType:Gas:|WellProductType:Gas:|WellRole:Inject:|-|-|WellBusinessIntention:Extend:|
+|Gas-Injector-UnderDevelopment|Gas-Injector-UnderDevelopment|Gas Injector, under Development|-|-|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"GAS-INJ-DEV"<br>&nbsp;&nbsp;}<br>]|WellCondition:Active:|FacilityStateType:Operating:|Workbook Published/WellStatusSummary.1.0.0.xlsx; commit SHA f15fa6a4.|2022-04-27T12:05:47+02:00|WellFluidDirection:Inflow:|WellProductType:Gas:|WellProductType:Gas:|WellRole:Inject:|-|-|WellBusinessIntention:Develop:|
+|Gas-Injector|Gas-Injector|Gas Injector|-|-|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"GAS-INJ"<br>&nbsp;&nbsp;}<br>]|WellCondition:Active:|FacilityStateType:Operating:|Workbook Published/WellStatusSummary.1.0.0.xlsx; commit SHA f15fa6a4.|2022-04-27T12:05:47+02:00|WellFluidDirection:Inflow:|WellProductType:Gas:|WellProductType:Gas:|WellRole:Inject:|-|-|-|
+|Gas-Producer-Idle|Gas-Producer-Idle|Gas Producer, Idle|-|-|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"GAS-IDLE"<br>&nbsp;&nbsp;}<br>]|WellCondition:Inactive.Idle:|FacilityStateType:Operating:|Workbook Published/WellStatusSummary.1.0.0.xlsx; commit SHA f15fa6a4.|2022-04-27T12:05:47+02:00|WellFluidDirection:Outflow:|WellProductType:Gas:|WellProductType:Gas:|WellRole:Produce:|-|-|-|
+|Gas-Producer-ShutIn|Gas-Producer-ShutIn|Gas Producer, Shut-in|-|-|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"GAS-SHUT-IN"<br>&nbsp;&nbsp;}<br>]|WellCondition:Inactive.Shutin:|FacilityStateType:Operating:|Workbook Published/WellStatusSummary.1.0.0.xlsx; commit SHA f15fa6a4.|2022-04-27T12:05:47+02:00|WellFluidDirection:Outflow:|WellProductType:Gas:|WellProductType:Gas:|WellRole:Produce:|-|-|-|
+|Gas-Producer|Gas-Producer|Gas Producer|-|-|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"GAS-PROD"<br>&nbsp;&nbsp;}<br>]|WellCondition:Active:|FacilityStateType:Operating:|Workbook Published/WellStatusSummary.1.0.0.xlsx; commit SHA f15fa6a4.|2022-04-27T12:05:47+02:00|WellFluidDirection:Outflow:|WellProductType:Gas:|WellProductType:Gas:|WellRole:Produce:|-|-|-|
+|OilProducing|OilProducing|Oil Producing|-|-|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"OIL-PROD"<br>&nbsp;&nbsp;}<br>]|WellCondition:Active:|FacilityStateType:Operating:|Workbook Published/WellStatusSummary.1.0.0.xlsx; commit SHA f15fa6a4.|2022-04-27T12:05:47+02:00|WellFluidDirection:Outflow:|WellProductType:Oil:|WellProductType:Oil:|WellRole:Produce:|-|-|-|
+|Pilot|Pilot|Pilot|-|-|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"PILOT"<br>&nbsp;&nbsp;}<br>]|WellCondition:Active:|FacilityStateType:Operating:|Workbook Published/WellStatusSummary.1.0.0.xlsx; commit SHA f15fa6a4.|2022-04-27T12:05:47+02:00|WellFluidDirection:Static:|None|-|WellRole:Research:|-|-|-|
+|Planning|Planning|Planning|-|-|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"PLANNING"<br>&nbsp;&nbsp;}<br>]|WellCondition:Active:|FacilityStateType:Planning:|Workbook Published/WellStatusSummary.1.0.0.xlsx; commit SHA f15fa6a4.|2022-04-27T12:05:47+02:00|-|None|-|-|-|-|-|
+|Shale-LightOil-Producing|Shale-LightOil-Producing|Shale, Light Oil Producing|-|-|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"OIL-PROD-LIGHT-SHALE"<br>&nbsp;&nbsp;}<br>]|WellCondition:Active:|FacilityStateType:Operating:|Workbook Published/WellStatusSummary.1.0.0.xlsx; commit SHA f15fa6a4.|2022-04-27T12:05:47+02:00|WellFluidDirection:Outflow:|WellProductType:Oil.Light:, <br>WellProductType:Oil.FineLight:, <br>WellProductType:Oil.PremiumLight:|WellProductType:Oil.Light:|WellRole:Produce:|PlayType:Shale.ShaleOil:|-|-|
+|Shale-OilProducing-GasShow|Shale-OilProducing-GasShow|Shale, Oil producing, Gas Show|-|-|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"OIL-PROD-SHALE-GAS-SHOW"<br>&nbsp;&nbsp;}<br>]|WellCondition:Active:|FacilityStateType:Operating:|Workbook Published/WellStatusSummary.1.0.0.xlsx; commit SHA f15fa6a4.|2022-04-27T12:05:47+02:00|WellFluidDirection:Outflow:|WellProductType:Oil:|WellProductType:Oil:|WellRole:Produce:|PlayType:Shale.ShaleOil:|WellProductType:Gas:|-|
 
 
  
@@ -136,25 +166,23 @@ Identifies the status of a well component in a way that may combine and-or summa
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [Well.1.1.0](../master-data/Well.1.1.0.md) | StatusSummaryID | one |  |
+| Referred to by | [Well.1.2.0](../master-data/Well.1.2.0.md) | StatusSummaryID | one |  |
 | Referred to by | [Wellbore.1.1.0](../master-data/Wellbore.1.1.0.md) | StatusSummaryID | one |  |
+| Referred to by | [Wellbore.1.1.1](../master-data/Wellbore.1.1.1.md) | StatusSummaryID | one |  |
+| Referred to by | [Wellbore.1.2.0](../master-data/Wellbore.1.2.0.md) | StatusSummaryID | one |  |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
-# E-R Diagram WellStatusSummary
- 
-![WellStatusSummary.1.0.0](../_diagrams/reference-data/WellStatusSummary.1.0.0.png)
- 
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
- 
+
 # About the Report
- 
+
 The report presents the un-wrapped schema, i.e. any schema fragment inclusions are chased and included. The nested structure of the schema is represented by a "." notation. Example:
 ```
 {
@@ -165,13 +193,13 @@ The report presents the un-wrapped schema, i.e. any schema fragment inclusions a
 ```
 This results into the "Cumulative Name" `PropertyBlock.NestedProperty`.
 The documentation of the `PropertyBlock` object will appear in _italic_.
- 
+
 DEPRECATED properties or sub-structures are marked with ~~strike through text~~.
- 
+
 Arrays are indicated in "Cumulative Name" by `[]`.
- 
+
 In some places the schema uses the `oneOf` JSON schema keyword. The array members represent schema options or alternatives. Only one option is realized in a specific record. For the documentation the alternatives are listed in the "Parent Type" column with the `oneOf[n]` label; "n" represents the running number of the option in the `oneOf` array.
- 
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

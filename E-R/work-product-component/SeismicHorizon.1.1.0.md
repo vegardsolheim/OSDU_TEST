@@ -9,7 +9,7 @@ A set of picks related to seismic processing geometry which define a surface.  T
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Supported formats: `RESQML`, `csv`
-* **Migration Guide** [`osdu:wks:work-product-component--SeismicHorizon:1.0.0` &rarr; `osdu:wks:work-product-component--SeismicHorizon:1.1.0`](../../Guides/MigrationGuides/M11/SeismicHorizon.1.0.0.md)
+* **Migration Guide (M11)** [`osdu:wks:work-product-component--SeismicHorizon:1.0.0` &rarr; `osdu:wks:work-product-component--SeismicHorizon:1.1.0`](../../Guides/MigrationGuides/M11/SeismicHorizon.1.0.0.md)
 * Link to &rarr; [Proposal workbook SeismicHorizon.1.1.0.xlsx](../../Proposals/work-product-component/SeismicHorizon.1.1.0.xlsx) — (the link is only navigable in the Member GitLab)
 * Link to &rarr; [Authoring Schema SeismicHorizon.1.1.0.json](../../Authoring/work-product-component/SeismicHorizon.1.1.0.json)
 * Link to &rarr; [Generated Schema SeismicHorizon.1.1.0.json](../../Generated/work-product-component/SeismicHorizon.1.1.0.json)
@@ -18,6 +18,36 @@ A set of picks related to seismic processing geometry which define a surface.  T
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams SeismicHorizon
+
+
+## Outgoing Relationships for SeismicHorizon
+
+![SeismicHorizon](../_diagrams/work-product-component/SeismicHorizon.1.1.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## SeismicHorizon Referenced by other Entities
+
+![SeismicHorizon](../_diagrams/work-product-component/SeismicHorizon.1.1.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# SeismicHorizon Properties
+
 ## 1. Table of SeismicHorizon System Properties (Version 1.1.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -196,8 +226,8 @@ A set of picks related to seismic processing geometry which define a surface.  T
 |data.CrosslineMax| |number|optional|Crossline Max|Largest crossline picked in surface.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Remark| |string|optional|Remark|Optional comment providing thoughts from the interpreter.  Description is to provide a general explanation of the horizon.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Interpreter| |string|optional|Interpreter|The person or team who interpreted the fault data.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.SeismicTraceDataID[] &rarr; [SeismicTraceData](SeismicTraceData.1.2.0.md)| |string|optional|Seismic Trace Data Id|Seismic Volumes picked against.  Only applies to 3D.|<code>^[\w\-\.]+:work-product-component\-\-SeismicTraceData:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [SeismicTraceData](SeismicTraceData.1.2.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.BinGridID &rarr; [SeismicBinGrid](SeismicBinGrid.1.0.0.md)| |string|optional|Bin Grid ID|The explicit bin grid geometry for this horizon overriding the geometry defined by the parent Seismic3DInterpretationSet. If empty and Seismic3DInterpretationSetID is populated, the Seismic3DInterpretationSet.SeismicBinGridID applies.|<code>^[\w\-\.]+:work-product-component\-\-SeismicBinGrid:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [SeismicBinGrid](SeismicBinGrid.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.SeismicTraceDataID[] &rarr; [SeismicTraceData](SeismicTraceData.1.3.0.md)| |string|optional|Seismic Trace Data Id|Seismic Volumes picked against.  Only applies to 3D.|<code>^[\w\-\.]+:work-product-component\-\-SeismicTraceData:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [SeismicTraceData](SeismicTraceData.1.3.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.BinGridID &rarr; [SeismicBinGrid](SeismicBinGrid.1.1.0.md)| |string|optional|Bin Grid ID|The explicit bin grid geometry for this horizon overriding the geometry defined by the parent Seismic3DInterpretationSet. If empty and Seismic3DInterpretationSetID is populated, the Seismic3DInterpretationSet.SeismicBinGridID applies.|<code>^[\w\-\.]+:work-product-component\-\-SeismicBinGrid:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [SeismicBinGrid](SeismicBinGrid.1.1.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.SeismicLineGeometryIDs[] &rarr; [SeismicLineGeometry](SeismicLineGeometry.1.0.0.md)| |string|optional|Seismic Line Geometry IDs|The list of explicit 2D seismic line geometries overriding any definitions inferred from Seismic2DInterpretationSet. If empty and Seismic2DInterpretationSetID is populated, Seismic2DInterpretationSet.SeismicLineGeometries[].SeismicLineGeometryID apply.|<code>^[\w\-\.]+:work-product-component\-\-SeismicLineGeometry:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [SeismicLineGeometry](SeismicLineGeometry.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Role &rarr; [RepresentationRole](../reference-data/RepresentationRole.1.0.0.md)| |string|optional|Representation Role|The RepresentationRole assigned to this SeismicHorizon. Examples: Pick, Map.|<code>^[\w\-\.]+:reference-data\-\-RepresentationRole:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [RepresentationRole](../reference-data/RepresentationRole.1.0.0.md)|uri-reference|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--RepresentationRole:Pick:|
 |data.Type &rarr; [RepresentationType](../reference-data/RepresentationType.1.0.0.md)| |string|optional|Representation Type|The RepresentationType for this SeismicHorizon. Examples: PointSet, PolylineSet, Regular2DGrid, Irregular2DGrid, TriangulatedSurface.|<code>^[\w\-\.]+:reference-data\-\-RepresentationType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [RepresentationType](../reference-data/RepresentationType.1.0.0.md)|uri-reference|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--RepresentationType:Regular2DGrid:|
@@ -218,6 +248,8 @@ A set of picks related to seismic processing geometry which define a surface.  T
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
+| Referred to by | [AbstractWPCActivity.1.1.0](../abstract/AbstractWPCActivity.1.1.0.md) | ParentActivityID | one | Untyped relationship |
+| Referred to by | [AbstractWPCActivity.1.1.0](../abstract/AbstractWPCActivity.1.1.0.md) | PriorActivityIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [DataQuality.1.0.0](DataQuality.1.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.1.0](DataQuality.1.1.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
@@ -232,17 +264,9 @@ A set of picks related to seismic processing geometry which define a surface.  T
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
-# E-R Diagram SeismicHorizon
- 
-![SeismicHorizon.1.1.0](../_diagrams/work-product-component/SeismicHorizon.1.1.0.png)
- 
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
- 
+
 # About the Report
- 
+
 The report presents the un-wrapped schema, i.e. any schema fragment inclusions are chased and included. The nested structure of the schema is represented by a "." notation. Example:
 ```
 {
@@ -253,13 +277,13 @@ The report presents the un-wrapped schema, i.e. any schema fragment inclusions a
 ```
 This results into the "Cumulative Name" `PropertyBlock.NestedProperty`.
 The documentation of the `PropertyBlock` object will appear in _italic_.
- 
+
 DEPRECATED properties or sub-structures are marked with ~~strike through text~~.
- 
+
 Arrays are indicated in "Cumulative Name" by `[]`.
- 
+
 In some places the schema uses the `oneOf` JSON schema keyword. The array members represent schema options or alternatives. Only one option is realized in a specific record. For the documentation the alternatives are listed in the "Parent Type" column with the `oneOf[n]` label; "n" represents the running number of the option in the `oneOf` array.
- 
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

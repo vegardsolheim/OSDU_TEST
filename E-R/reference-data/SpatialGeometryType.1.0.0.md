@@ -16,6 +16,36 @@ Used to describe the type of spatial geometries.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams SpatialGeometryType
+
+
+## Outgoing Relationships for SpatialGeometryType
+
+![SpatialGeometryType](../_diagrams/reference-data/SpatialGeometryType.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## SpatialGeometryType Referenced by other Entities
+
+![SpatialGeometryType](../_diagrams/reference-data/SpatialGeometryType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# SpatialGeometryType Properties
+
 ## 1. Table of SpatialGeometryType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -92,18 +122,18 @@ Used to describe the type of spatial geometries.
 * The table below shows all 10 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--SpatialGeometryType:`|Code|Name|InactiveIndicator|Description|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|LineString|LineString|LineString|False|A LineString contains an array of two or  more 2D or 3D positions.|IETF|The GeoJSON Format|https://tools.ietf.org/html/rfc7946|Workbook Published/SpatialGeometryType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|Line|~~Line~~|~~Line~~|~~True~~|~~Line, superseded by LineString.~~|~~OSDU~~|~~-~~|~~-~~|~~Workbook Published/SpatialGeometryType.1.0.0.xlsx; commit SHA c1d72417.~~|~~2021-03-16T11:23:02+01:00~~|
-|MultiLine%20Segment|~~MultiLine Segment~~|~~MultiLine Segment~~|~~True~~|~~Geometry PolylineSegment defines a homogeneous segment of a Geometry Polyline. Each Geometry PolylineSegment shall be in, at most, one Geometry Polyline (adapted from ISO/TC 211). Superseded by LineString.~~|~~OSDU~~|~~-~~|~~-~~|~~Workbook Published/SpatialGeometryType.1.0.0.xlsx; commit SHA c1d72417.~~|~~2021-03-16T11:23:02+01:00~~|
-|MultiLineString|MultiLineString|MultiLineString|False|A MultiLineString is an array of LineString, each containing an array of two or  more 2D or 3D positions.|IETF|The GeoJSON Format|https://tools.ietf.org/html/rfc7946|Workbook Published/SpatialGeometryType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|MultiLine|~~MultiLine~~|~~MultiLine~~|~~True~~|~~MultiLine, superseded by MultiLineString.~~|~~OSDU~~|~~-~~|~~-~~|~~Workbook Published/SpatialGeometryType.1.0.0.xlsx; commit SHA c1d72417.~~|~~2021-03-16T11:23:02+01:00~~|
-|MultiPoint|MultiPoint|MultiPoint|False|MultiPoint, representing a point set with 2D or 3D coordinates.|IETF|The GeoJSON Format|https://tools.ietf.org/html/rfc7946|Workbook Published/SpatialGeometryType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|MultiPolygon|MultiPolygon|MultiPolygon|False|A MultiPolygon is an array of Polygon instances. A single Polygon is a closed LineString, also known as linear ring with four or more positions. The first and last positions are equivalent, and they MUST contain identical values; their representation SHOULD also be identical.  A linear ring MUST follow the right-hand rule with respect to the area it bounds, i.e., exterior rings are clockwise, and holes are counterclockwise. For Polygons with more than one of these rings, the first MUST be the exterior ring, and any others MUST be interior rings.  The exterior ring bounds the surface, and the interior rings (if present) bound holes within the surface.|IETF|The GeoJSON Format|https://tools.ietf.org/html/rfc7946, https://www.rfc-editor.org/errata/rfc7946|Workbook Published/SpatialGeometryType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|Point|Point|Point|False|Point, representing a single position in 2D or 3D.|IETF|The GeoJSON Format|https://tools.ietf.org/html/rfc7946|Workbook Published/SpatialGeometryType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|Polygon|Polygon|Polygon|False|A Polygon is a closed LineString, also known as linear ring with four or more positions. The first and last positions are equivalent, and they MUST contain identical values; their representation SHOULD also be identical.  A linear ring MUST follow the right-hand rule with respect to the area it bounds, i.e., exterior rings are clockwise, and holes are counterclockwise. For Polygons with more than one of these rings, the first MUST be the exterior ring, and any others MUST be interior rings.  The exterior ring bounds the surface, and the interior rings (if present) bound holes within the surface.|IETF|The GeoJSON Format|https://tools.ietf.org/html/rfc7946, https://www.rfc-editor.org/errata/rfc7946|Workbook Published/SpatialGeometryType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|Ring|~~Ring~~|~~Ring~~|~~True~~|~~A Geometry Ring is a closed curve made of one or several Geometry Polylines connected in a cycle. The EndPoint of each Geometry Polyline in the sequence is the StartPoint of the next Geometry Polyline in the sequence (adapted from ISO/TC 211). Geometry Polylines in a Geometry Ring do not intersect each other. Superseded by Polygon and MultiPolygon.~~|~~OSDU~~|~~-~~|~~-~~|~~Workbook Published/SpatialGeometryType.1.0.0.xlsx; commit SHA c1d72417.~~|~~2021-03-16T11:23:02+01:00~~|
+|`id` with prefix `namespace:reference-data--SpatialGeometryType:`|Code|Name|Alias|Description|InactiveIndicator|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|LineString|LineString|LineString|-|A LineString contains an array of two or  more 2D or 3D positions.|False|IETF|The GeoJSON Format|https://tools.ietf.org/html/rfc7946|Workbook Published/SpatialGeometryType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|Line|~~Line~~|~~Line~~|~~-~~|~~Line, superseded by LineString.~~|~~True~~|~~OSDU~~|~~-~~|~~-~~|~~Workbook Published/SpatialGeometryType.1.0.0.xlsx; commit SHA c1d72417.~~|~~2021-03-16T11:23:02+01:00~~|
+|MultiLine%20Segment|~~MultiLine Segment~~|~~MultiLine Segment~~|~~-~~|~~Geometry PolylineSegment defines a homogeneous segment of a Geometry Polyline. Each Geometry PolylineSegment shall be in, at most, one Geometry Polyline (adapted from ISO/TC 211). Superseded by LineString.~~|~~True~~|~~OSDU~~|~~-~~|~~-~~|~~Workbook Published/SpatialGeometryType.1.0.0.xlsx; commit SHA c1d72417.~~|~~2021-03-16T11:23:02+01:00~~|
+|MultiLineString|MultiLineString|MultiLineString|-|A MultiLineString is an array of LineString, each containing an array of two or  more 2D or 3D positions.|False|IETF|The GeoJSON Format|https://tools.ietf.org/html/rfc7946|Workbook Published/SpatialGeometryType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|MultiLine|~~MultiLine~~|~~MultiLine~~|~~-~~|~~MultiLine, superseded by MultiLineString.~~|~~True~~|~~OSDU~~|~~-~~|~~-~~|~~Workbook Published/SpatialGeometryType.1.0.0.xlsx; commit SHA c1d72417.~~|~~2021-03-16T11:23:02+01:00~~|
+|MultiPoint|MultiPoint|MultiPoint|-|MultiPoint, representing a point set with 2D or 3D coordinates.|False|IETF|The GeoJSON Format|https://tools.ietf.org/html/rfc7946|Workbook Published/SpatialGeometryType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|MultiPolygon|MultiPolygon|MultiPolygon|-|A MultiPolygon is an array of Polygon instances. A single Polygon is a closed LineString, also known as linear ring with four or more positions. The first and last positions are equivalent, and they MUST contain identical values; their representation SHOULD also be identical.  A linear ring MUST follow the right-hand rule with respect to the area it bounds, i.e., exterior rings are clockwise, and holes are counterclockwise. For Polygons with more than one of these rings, the first MUST be the exterior ring, and any others MUST be interior rings.  The exterior ring bounds the surface, and the interior rings (if present) bound holes within the surface.|False|IETF|The GeoJSON Format|https://tools.ietf.org/html/rfc7946, https://www.rfc-editor.org/errata/rfc7946|Workbook Published/SpatialGeometryType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|Point|Point|Point|-|Point, representing a single position in 2D or 3D.|False|IETF|The GeoJSON Format|https://tools.ietf.org/html/rfc7946|Workbook Published/SpatialGeometryType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|Polygon|Polygon|Polygon|-|A Polygon is a closed LineString, also known as linear ring with four or more positions. The first and last positions are equivalent, and they MUST contain identical values; their representation SHOULD also be identical.  A linear ring MUST follow the right-hand rule with respect to the area it bounds, i.e., exterior rings are clockwise, and holes are counterclockwise. For Polygons with more than one of these rings, the first MUST be the exterior ring, and any others MUST be interior rings.  The exterior ring bounds the surface, and the interior rings (if present) bound holes within the surface.|False|IETF|The GeoJSON Format|https://tools.ietf.org/html/rfc7946, https://www.rfc-editor.org/errata/rfc7946|Workbook Published/SpatialGeometryType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|Ring|~~Ring~~|~~Ring~~|~~-~~|~~A Geometry Ring is a closed curve made of one or several Geometry Polylines connected in a cycle. The EndPoint of each Geometry Polyline in the sequence is the StartPoint of the next Geometry Polyline in the sequence (adapted from ISO/TC 211). Geometry Polylines in a Geometry Ring do not intersect each other. Superseded by Polygon and MultiPolygon.~~|~~True~~|~~OSDU~~|~~-~~|~~-~~|~~Workbook Published/SpatialGeometryType.1.0.0.xlsx; commit SHA c1d72417.~~|~~2021-03-16T11:23:02+01:00~~|
 
 
  
@@ -114,25 +144,20 @@ Used to describe the type of spatial geometries.
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
 | Referred to by | [AbstractSpatialLocation.1.0.0](../abstract/AbstractSpatialLocation.1.0.0.md) | SpatialGeometryTypeID | one |  |
 | Referred to by | [AbstractSpatialLocation.1.1.0](../abstract/AbstractSpatialLocation.1.1.0.md) | SpatialGeometryTypeID | one |  |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
-# E-R Diagram SpatialGeometryType
- 
-![SpatialGeometryType.1.0.0](../_diagrams/reference-data/SpatialGeometryType.1.0.0.png)
- 
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
- 
+
 # About the Report
- 
+
 The report presents the un-wrapped schema, i.e. any schema fragment inclusions are chased and included. The nested structure of the schema is represented by a "." notation. Example:
 ```
 {
@@ -143,13 +168,13 @@ The report presents the un-wrapped schema, i.e. any schema fragment inclusions a
 ```
 This results into the "Cumulative Name" `PropertyBlock.NestedProperty`.
 The documentation of the `PropertyBlock` object will appear in _italic_.
- 
+
 DEPRECATED properties or sub-structures are marked with ~~strike through text~~.
- 
+
 Arrays are indicated in "Cumulative Name" by `[]`.
- 
+
 In some places the schema uses the `oneOf` JSON schema keyword. The array members represent schema options or alternatives. Only one option is realized in a specific record. For the documentation the alternatives are listed in the "Parent Type" column with the `oneOf[n]` label; "n" represents the running number of the option in the `oneOf` array.
- 
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

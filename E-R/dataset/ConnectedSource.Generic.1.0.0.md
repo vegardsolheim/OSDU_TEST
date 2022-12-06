@@ -17,6 +17,36 @@ The dataset linked to a connected source.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams ConnectedSource.Generic
+
+
+## Outgoing Relationships for ConnectedSource.Generic
+
+![ConnectedSource.Generic](../_diagrams/dataset/ConnectedSource.Generic.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## ConnectedSource.Generic Referenced by other Entities
+
+![ConnectedSource.Generic](../_diagrams/dataset/ConnectedSource.Generic.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# ConnectedSource.Generic Properties
+
 ## 1. Table of ConnectedSource.Generic System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -77,7 +107,7 @@ The dataset linked to a connected source.
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |_data.DatasetProperties_| |_object_|_required_|_Dataset Properties_|_Properties specific to a dataset via a connected source._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.DatasetProperties.ConnectedSourceRegistryEntryID &rarr; [ConnectedSourceRegistryEntry](../master-data/ConnectedSourceRegistryEntry.1.1.0.md)| |string|required|Connected Source Registry Entity ID|The relationship to the OSDU -compliant external, connected data source.|<code>^[\w\-\.]+:master-data\-\-ConnectedSourceRegistryEntry:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [ConnectedSourceRegistryEntry](../master-data/ConnectedSourceRegistryEntry.1.1.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.DatasetProperties.ConnectedSourceDataJobID &rarr; [ConnectedSourceDataJob](../master-data/ConnectedSourceDataJob.1.0.0.md)| |string|required|Connected Source Data Job ID|The relationship to the scheduling, fetch and ingestion configuration.|<code>^[\w\-\.]+:master-data\-\-ConnectedSourceDataJob:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [ConnectedSourceDataJob](../master-data/ConnectedSourceDataJob.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.DatasetProperties.ConnectedSourceDataJobID &rarr; [ConnectedSourceDataJob](../master-data/ConnectedSourceDataJob.1.2.0.md)| |string|required|Connected Source Data Job ID|The relationship to the scheduling, fetch and ingestion configuration.|<code>^[\w\-\.]+:master-data\-\-ConnectedSourceDataJob:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [ConnectedSourceDataJob](../master-data/ConnectedSourceDataJob.1.2.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.DatasetProperties.SourceDataPartitionID| |string|required|Connected Source Data Partition ID|The ID of the external data partition|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.DatasetProperties.SourceRecordID| |string|required|Connected Source Record ID|The original ID of the dataset record in the external source|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
  
@@ -102,20 +132,13 @@ The dataset linked to a connected source.
 | Referred to by | [SeismicTraceData.1.0.0](../work-product-component/SeismicTraceData.1.0.0.md) | TraceRelationFileID | one | Untyped relationship |
 | Referred to by | [SeismicTraceData.1.1.0](../work-product-component/SeismicTraceData.1.1.0.md) | TraceRelationFileID | one | Untyped relationship |
 | Referred to by | [SeismicTraceData.1.2.0](../work-product-component/SeismicTraceData.1.2.0.md) | TraceRelationFileID | one | Untyped relationship |
+| Referred to by | [SeismicTraceData.1.3.0](../work-product-component/SeismicTraceData.1.3.0.md) | TraceRelationFileID | one | Untyped relationship |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
-# E-R Diagram ConnectedSource.Generic
- 
-![ConnectedSource.Generic.1.0.0](../_diagrams/dataset/ConnectedSource.Generic.1.0.0.png)
- 
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
- 
+
 # About the Report
- 
+
 The report presents the un-wrapped schema, i.e. any schema fragment inclusions are chased and included. The nested structure of the schema is represented by a "." notation. Example:
 ```
 {
@@ -126,13 +149,13 @@ The report presents the un-wrapped schema, i.e. any schema fragment inclusions a
 ```
 This results into the "Cumulative Name" `PropertyBlock.NestedProperty`.
 The documentation of the `PropertyBlock` object will appear in _italic_.
- 
+
 DEPRECATED properties or sub-structures are marked with ~~strike through text~~.
- 
+
 Arrays are indicated in "Cumulative Name" by `[]`.
- 
+
 In some places the schema uses the `oneOf` JSON schema keyword. The array members represent schema options or alternatives. Only one option is realized in a specific record. For the documentation the alternatives are listed in the "Parent Type" column with the `oneOf[n]` label; "n" represents the running number of the option in the `oneOf` array.
- 
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

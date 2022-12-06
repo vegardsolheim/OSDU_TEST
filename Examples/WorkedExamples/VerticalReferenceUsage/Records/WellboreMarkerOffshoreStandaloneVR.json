@@ -7,7 +7,7 @@
       "VerticalMeasurement": 27.5,
       "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
       "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:DrillFloor:",
-      "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:ELEV:",
+      "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:TrueVerticalHeight:",
       "VerticalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5714"
     },
     "Markers": [
@@ -16,7 +16,7 @@
         "MarkerMeasuredDepth": 1237.1,
         "MarkerDate": "2020-02-13T09:13:15.55Z",
         "MarkerObservationNumber": 1,
-        "MarkerTypeID": "partition-id:reference-data--MarkerType:LITHOSTRATIGRAPHY:",
+        "MarkerTypeID": "partition-id:reference-data--MarkerType:Lithostratigraphy:",
         "FeatureTypeID": "partition-id:reference-data--FeatureType:Top:",
         "FeatureName": "FeatureName",
         "GeologicalAge": "Cretaceous"

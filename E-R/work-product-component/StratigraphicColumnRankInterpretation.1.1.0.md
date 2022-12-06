@@ -9,7 +9,7 @@ A global hierarchy containing an ordered list of stratigraphic unit interpretati
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Supported formats: `RESQML`
-* **Migration Guide** [`osdu:wks:work-product-component--StratigraphicColumnRankInterpretation:1.0.0` &rarr; `osdu:wks:work-product-component--StratigraphicColumnRankInterpretation:1.1.0`](../../Guides/MigrationGuides/M11/StratigraphicColumnRankInterpretation.1.0.0.md)
+* **Migration Guide (M11)** [`osdu:wks:work-product-component--StratigraphicColumnRankInterpretation:1.0.0` &rarr; `osdu:wks:work-product-component--StratigraphicColumnRankInterpretation:1.1.0`](../../Guides/MigrationGuides/M11/StratigraphicColumnRankInterpretation.1.0.0.md)
 * Link to &rarr; [Proposal workbook StratigraphicColumnRankInterpretation.1.1.0.xlsx](../../Proposals/work-product-component/StratigraphicColumnRankInterpretation.1.1.0.xlsx) — (the link is only navigable in the Member GitLab)
 * Link to &rarr; [Authoring Schema StratigraphicColumnRankInterpretation.1.1.0.json](../../Authoring/work-product-component/StratigraphicColumnRankInterpretation.1.1.0.json)
 * Link to &rarr; [Generated Schema StratigraphicColumnRankInterpretation.1.1.0.json](../../Generated/work-product-component/StratigraphicColumnRankInterpretation.1.1.0.json)
@@ -19,6 +19,36 @@ A global hierarchy containing an ordered list of stratigraphic unit interpretati
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams StratigraphicColumnRankInterpretation
+
+
+## Outgoing Relationships for StratigraphicColumnRankInterpretation
+
+![StratigraphicColumnRankInterpretation](../_diagrams/work-product-component/StratigraphicColumnRankInterpretation.1.1.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## StratigraphicColumnRankInterpretation Referenced by other Entities
+
+![StratigraphicColumnRankInterpretation](../_diagrams/work-product-component/StratigraphicColumnRankInterpretation.1.1.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# StratigraphicColumnRankInterpretation Properties
+
 ## 1. Table of StratigraphicColumnRankInterpretation System Properties (Version 1.1.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -188,6 +218,8 @@ A global hierarchy containing an ordered list of stratigraphic unit interpretati
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractGridRepresentation.1.0.0](../abstract/AbstractGridRepresentation.1.0.0.md) | StratigraphicColumnRankInterpretationID | one |  |
+| Referred to by | [AbstractWPCActivity.1.1.0](../abstract/AbstractWPCActivity.1.1.0.md) | ParentActivityID | one | Untyped relationship |
+| Referred to by | [AbstractWPCActivity.1.1.0](../abstract/AbstractWPCActivity.1.1.0.md) | PriorActivityIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [DataQuality.1.0.0](DataQuality.1.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.1.0](DataQuality.1.1.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
@@ -205,17 +237,9 @@ A global hierarchy containing an ordered list of stratigraphic unit interpretati
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
-# E-R Diagram StratigraphicColumnRankInterpretation
- 
-![StratigraphicColumnRankInterpretation.1.1.0](../_diagrams/work-product-component/StratigraphicColumnRankInterpretation.1.1.0.png)
- 
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
- 
+
 # About the Report
- 
+
 The report presents the un-wrapped schema, i.e. any schema fragment inclusions are chased and included. The nested structure of the schema is represented by a "." notation. Example:
 ```
 {
@@ -226,13 +250,13 @@ The report presents the un-wrapped schema, i.e. any schema fragment inclusions a
 ```
 This results into the "Cumulative Name" `PropertyBlock.NestedProperty`.
 The documentation of the `PropertyBlock` object will appear in _italic_.
- 
+
 DEPRECATED properties or sub-structures are marked with ~~strike through text~~.
- 
+
 Arrays are indicated in "Cumulative Name" by `[]`.
- 
+
 In some places the schema uses the `oneOf` JSON schema keyword. The array members represent schema options or alternatives. Only one option is realized in a specific record. For the documentation the alternatives are listed in the "Parent Type" column with the `oneOf[n]` label; "n" represents the running number of the option in the `oneOf` array.
- 
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

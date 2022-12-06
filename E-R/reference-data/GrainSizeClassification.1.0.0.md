@@ -17,6 +17,36 @@ The textual label of a grain size classification interval. GrainSizeClassificati
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams GrainSizeClassification
+
+
+## Outgoing Relationships for GrainSizeClassification
+
+![GrainSizeClassification](../_diagrams/reference-data/GrainSizeClassification.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## GrainSizeClassification Referenced by other Entities
+
+![GrainSizeClassification](../_diagrams/reference-data/GrainSizeClassification.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# GrainSizeClassification Properties
+
 ## 1. Table of GrainSizeClassification System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -102,40 +132,40 @@ The textual label of a grain size classification interval. GrainSizeClassificati
 * The table below shows all 32 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--GrainSizeClassification:`|Code|Name|NameAlias[].AliasName|NameAlias[].AliasNameTypeID|Description|AttributionAuthority|AttributionPublication|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--GrainSizeClassification:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|AttributionPublication|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|ISO.Boulder|ISO.Boulder|Boulder|Bo|AliasNameType:Abbreviation:|ISO 14668-1 scale: Grain size between 200 mm and 630 mm.|ISO|ISO 14688-1|Workbook Published/GrainSizeClassification.1.0.0.xlsx; commit SHA cab01380.|2022-08-18T10:39:13+02:00|
-|ISO.Clay|ISO.Clay|Clay|Cl|AliasNameType:Abbreviation:|ISO 14668-1 scale: Grain size below 0.002 mm.|ISO|ISO 14688-1|Workbook Published/GrainSizeClassification.1.0.0.xlsx; commit SHA cab01380.|2022-08-18T10:39:13+02:00|
-|ISO.Cobble|ISO.Cobble|Cobble|Co|AliasNameType:Abbreviation:|ISO 14668-1 scale: Grain size between 63 mm and 200 mm.|ISO|ISO 14688-1|Workbook Published/GrainSizeClassification.1.0.0.xlsx; commit SHA cab01380.|2022-08-18T10:39:13+02:00|
-|ISO.Gravel.CoarseGravel|ISO.Gravel.CoarseGravel|Coarse gravel|CGr|AliasNameType:Abbreviation:|ISO 14668-1 scale: Grain size between 20 mm and 63 mm.|ISO|ISO 14688-1|Workbook Published/GrainSizeClassification.1.0.0.xlsx; commit SHA cab01380.|2022-08-18T10:39:13+02:00|
-|ISO.Gravel.FineGravel|ISO.Gravel.FineGravel|Fine gravel|FGr|AliasNameType:Abbreviation:|ISO 14668-1 scale: Grain size between 2.0 mm and 6.3 mm.|ISO|ISO 14688-1|Workbook Published/GrainSizeClassification.1.0.0.xlsx; commit SHA cab01380.|2022-08-18T10:39:13+02:00|
-|ISO.Gravel.MediumGravel|ISO.Gravel.MediumGravel|Medium gravel|MGr|AliasNameType:Abbreviation:|ISO 14668-1 scale: Grain size between 6.3 mm and 20 mm.|ISO|ISO 14688-1|Workbook Published/GrainSizeClassification.1.0.0.xlsx; commit SHA cab01380.|2022-08-18T10:39:13+02:00|
-|ISO.Gravel|ISO.Gravel|Gravel|Gr|AliasNameType:Abbreviation:|ISO 14668-1 scale: Grain size between 2.0 mm and 63 mm.|ISO|ISO 14688-1|Workbook Published/GrainSizeClassification.1.0.0.xlsx; commit SHA cab01380.|2022-08-18T10:39:13+02:00|
-|ISO.LargeBoulder|ISO.LargeBoulder|Large boulder|LBo|AliasNameType:Abbreviation:|ISO 14668-1 scale: Grain size greater than 630 mm.|ISO|ISO 14688-1|Workbook Published/GrainSizeClassification.1.0.0.xlsx; commit SHA cab01380.|2022-08-18T10:39:13+02:00|
-|ISO.Sand.CoarseSand|ISO.Sand.CoarseSand|Coarse sand|CSa|AliasNameType:Abbreviation:|ISO 14668-1 scale: Grain size between 0.63 mm and 2.0 mm.|ISO|ISO 14688-1|Workbook Published/GrainSizeClassification.1.0.0.xlsx; commit SHA cab01380.|2022-08-18T10:39:13+02:00|
-|ISO.Sand.FineSand|ISO.Sand.FineSand|Fine sand|FSa|AliasNameType:Abbreviation:|ISO 14668-1 scale: Grain size between 0.063 mm and 0.2 mm.|ISO|ISO 14688-1|Workbook Published/GrainSizeClassification.1.0.0.xlsx; commit SHA cab01380.|2022-08-18T10:39:13+02:00|
-|ISO.Sand.MediumSand|ISO.Sand.MediumSand|Medium sand|MSa|AliasNameType:Abbreviation:|ISO 14668-1 scale: Grain size between 0.2 mm and 0.63 mm.|ISO|ISO 14688-1|Workbook Published/GrainSizeClassification.1.0.0.xlsx; commit SHA cab01380.|2022-08-18T10:39:13+02:00|
-|ISO.Sand|ISO.Sand|Sand|Sa|AliasNameType:Abbreviation:|ISO 14668-1 scale: Grain size between 0.0063 mm and 2.0 mm.|ISO|ISO 14688-1|Workbook Published/GrainSizeClassification.1.0.0.xlsx; commit SHA cab01380.|2022-08-18T10:39:13+02:00|
-|ISO.Silt.CoarseSilt|ISO.Silt.CoarseSilt|Coarse silt|CSi|AliasNameType:Abbreviation:|ISO 14668-1 scale: Grain size between 0.02 mm and 0.063 mm.|ISO|ISO 14688-1|Workbook Published/GrainSizeClassification.1.0.0.xlsx; commit SHA cab01380.|2022-08-18T10:39:13+02:00|
-|ISO.Silt.FineSilt|ISO.Silt.FineSilt|Fine silt|FSi|AliasNameType:Abbreviation:|ISO 14668-1 scale: Grain size between 0.002 mm and 0.0063 mm.|ISO|ISO 14688-1|Workbook Published/GrainSizeClassification.1.0.0.xlsx; commit SHA cab01380.|2022-08-18T10:39:13+02:00|
-|ISO.Silt.MediumSilt|ISO.Silt.MediumSilt|Medium silt|MSi|AliasNameType:Abbreviation:|ISO 14668-1 scale: Grain size between 0.0063 mm and 0.02 mm.|ISO|ISO 14688-1|Workbook Published/GrainSizeClassification.1.0.0.xlsx; commit SHA cab01380.|2022-08-18T10:39:13+02:00|
-|ISO.Silt|ISO.Silt|Silt|Si|AliasNameType:Abbreviation:|ISO 14668-1 scale: Grain size between 0.0002 mm and 0.063 mm.|ISO|ISO 14688-1|Workbook Published/GrainSizeClassification.1.0.0.xlsx; commit SHA cab01380.|2022-08-18T10:39:13+02:00|
-|Wentworth.Boulder|Wentworth.Boulder|Boulder|None|None|Wentworth scale: Grain size larger than 256 mm|-|Wentworth, C. K. (1922). &quot;A Scale of Grade and Class Terms for Clastic Sediments&quot;. The Journal of Geology. 30 (5): 377–392. |Workbook Published/GrainSizeClassification.1.0.0.xlsx; commit SHA cab01380.|2022-08-18T10:39:13+02:00|
-|Wentworth.Clay|Wentworth.Clay|Clay|Mud|AliasNameType:CommonName:|Wentworth scale: Grain size between 0.98 μm and 3.9 μm.|-|Wentworth, C. K. (1922). &quot;A Scale of Grade and Class Terms for Clastic Sediments&quot;. The Journal of Geology. 30 (5): 377–392. |Workbook Published/GrainSizeClassification.1.0.0.xlsx; commit SHA cab01380.|2022-08-18T10:39:13+02:00|
-|Wentworth.CoarseSand|Wentworth.CoarseSand|Coarse sand|None|None|Wentworth scale: Grain size between 0.5 mm and 1 mm.|-|Wentworth, C. K. (1922). &quot;A Scale of Grade and Class Terms for Clastic Sediments&quot;. The Journal of Geology. 30 (5): 377–392. |Workbook Published/GrainSizeClassification.1.0.0.xlsx; commit SHA cab01380.|2022-08-18T10:39:13+02:00|
-|Wentworth.Cobble|Wentworth.Cobble|Cobble|None|None|Wentworth scale: Grain size between 64 mm and 256 mm.|-|Wentworth, C. K. (1922). &quot;A Scale of Grade and Class Terms for Clastic Sediments&quot;. The Journal of Geology. 30 (5): 377–392. |Workbook Published/GrainSizeClassification.1.0.0.xlsx; commit SHA cab01380.|2022-08-18T10:39:13+02:00|
-|Wentworth.Colloid|Wentworth.Colloid|Colloid|Mud|AliasNameType:CommonName:|Wentworth scale: Grain size between 0.95 nm and 977 nm.|-|Wentworth, C. K. (1922). &quot;A Scale of Grade and Class Terms for Clastic Sediments&quot;. The Journal of Geology. 30 (5): 377–392. |Workbook Published/GrainSizeClassification.1.0.0.xlsx; commit SHA cab01380.|2022-08-18T10:39:13+02:00|
-|Wentworth.FineSand|Wentworth.FineSand|Fine sand|None|None|Wentworth scale: Grain size between 0.125 mm and 0.250 mm.|-|Wentworth, C. K. (1922). &quot;A Scale of Grade and Class Terms for Clastic Sediments&quot;. The Journal of Geology. 30 (5): 377–392. |Workbook Published/GrainSizeClassification.1.0.0.xlsx; commit SHA cab01380.|2022-08-18T10:39:13+02:00|
-|Wentworth.MediumSand|Wentworth.MediumSand|Medium sand|None|None|Wentworth scale: Grain size between 0.25 mm and 0.5 mm.|-|Wentworth, C. K. (1922). &quot;A Scale of Grade and Class Terms for Clastic Sediments&quot;. The Journal of Geology. 30 (5): 377–392. |Workbook Published/GrainSizeClassification.1.0.0.xlsx; commit SHA cab01380.|2022-08-18T10:39:13+02:00|
-|Wentworth.Pebble.CoarseGravel|Wentworth.Pebble.CoarseGravel|Coarse gravel|Pebble|AliasNameType:CommonName:|Wentworth scale: Grain size between 16 mm and 32 mm.|-|Wentworth, C. K. (1922). &quot;A Scale of Grade and Class Terms for Clastic Sediments&quot;. The Journal of Geology. 30 (5): 377–392. |Workbook Published/GrainSizeClassification.1.0.0.xlsx; commit SHA cab01380.|2022-08-18T10:39:13+02:00|
-|Wentworth.Pebble.FineGravel|Wentworth.Pebble.FineGravel|Fine gravel|Pebble|AliasNameType:CommonName:|Wentworth scale: Grain size between 4 mm and 8 mm.|-|Wentworth, C. K. (1922). &quot;A Scale of Grade and Class Terms for Clastic Sediments&quot;. The Journal of Geology. 30 (5): 377–392. |Workbook Published/GrainSizeClassification.1.0.0.xlsx; commit SHA cab01380.|2022-08-18T10:39:13+02:00|
-|Wentworth.Pebble.MediumGravel|Wentworth.Pebble.MediumGravel|Medium gravel|Pebble|AliasNameType:CommonName:|Wentworth scale: Grain size between 8 mm and 16 mm.|-|Wentworth, C. K. (1922). &quot;A Scale of Grade and Class Terms for Clastic Sediments&quot;. The Journal of Geology. 30 (5): 377–392. |Workbook Published/GrainSizeClassification.1.0.0.xlsx; commit SHA cab01380.|2022-08-18T10:39:13+02:00|
-|Wentworth.Pebble.VeryCoarseGravel|Wentworth.Pebble.VeryCoarseGravel|Very coarse gravel|Pebble|AliasNameType:CommonName:|Wentworth scale: Grain size between 32 mm and 64 mm.|-|Wentworth, C. K. (1922). &quot;A Scale of Grade and Class Terms for Clastic Sediments&quot;. The Journal of Geology. 30 (5): 377–392. |Workbook Published/GrainSizeClassification.1.0.0.xlsx; commit SHA cab01380.|2022-08-18T10:39:13+02:00|
-|Wentworth.Pebble.VeryFineGravel|Wentworth.Pebble.VeryFineGravel|Very fine gravel|Granule|AliasNameType:CommonName:|Wentworth scale: Grain size between 2 mm and 4 mm.|-|Wentworth, C. K. (1922). &quot;A Scale of Grade and Class Terms for Clastic Sediments&quot;. The Journal of Geology. 30 (5): 377–392. |Workbook Published/GrainSizeClassification.1.0.0.xlsx; commit SHA cab01380.|2022-08-18T10:39:13+02:00|
-|Wentworth.Pebble|Wentworth.Pebble|Pebble|None|None|Wentworth scale: Grain size between 2 mm and 64 mm.|-|Wentworth, C. K. (1922). &quot;A Scale of Grade and Class Terms for Clastic Sediments&quot;. The Journal of Geology. 30 (5): 377–392. |Workbook Published/GrainSizeClassification.1.0.0.xlsx; commit SHA cab01380.|2022-08-18T10:39:13+02:00|
-|Wentworth.Silt|Wentworth.Silt|Silt|Mud|AliasNameType:CommonName:|Wentworth scale: Grain size between 0.0039 mm and 0.0625 mm.|-|Wentworth, C. K. (1922). &quot;A Scale of Grade and Class Terms for Clastic Sediments&quot;. The Journal of Geology. 30 (5): 377–392. |Workbook Published/GrainSizeClassification.1.0.0.xlsx; commit SHA cab01380.|2022-08-18T10:39:13+02:00|
-|Wentworth.VeryCoarseSand|Wentworth.VeryCoarseSand|Very coarse sand|None|None|Wentworth scale: Grain size between 1mm and 2 mm.|-|Wentworth, C. K. (1922). &quot;A Scale of Grade and Class Terms for Clastic Sediments&quot;. The Journal of Geology. 30 (5): 377–392. |Workbook Published/GrainSizeClassification.1.0.0.xlsx; commit SHA cab01380.|2022-08-18T10:39:13+02:00|
-|Wentworth.VeryFineSand|Wentworth.VeryFineSand|Very fine sand|None|None|Wentworth scale: Grain size between 0.0625 mm and 0.125 mm.|-|Wentworth, C. K. (1922). &quot;A Scale of Grade and Class Terms for Clastic Sediments&quot;. The Journal of Geology. 30 (5): 377–392. |Workbook Published/GrainSizeClassification.1.0.0.xlsx; commit SHA cab01380.|2022-08-18T10:39:13+02:00|
+|ISO.Boulder|ISO.Boulder|Boulder|-|ISO 14668-1 scale: Grain size between 200 mm and 630 mm.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Bo",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:Abbreviation:"<br>&nbsp;&nbsp;}<br>]|ISO|ISO 14688-1|Workbook Published/GrainSizeClassification.1.0.0.xlsx; commit SHA cab01380.|2022-08-18T10:39:13+02:00|
+|ISO.Clay|ISO.Clay|Clay|-|ISO 14668-1 scale: Grain size below 0.002 mm.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Cl",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:Abbreviation:"<br>&nbsp;&nbsp;}<br>]|ISO|ISO 14688-1|Workbook Published/GrainSizeClassification.1.0.0.xlsx; commit SHA cab01380.|2022-08-18T10:39:13+02:00|
+|ISO.Cobble|ISO.Cobble|Cobble|-|ISO 14668-1 scale: Grain size between 63 mm and 200 mm.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Co",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:Abbreviation:"<br>&nbsp;&nbsp;}<br>]|ISO|ISO 14688-1|Workbook Published/GrainSizeClassification.1.0.0.xlsx; commit SHA cab01380.|2022-08-18T10:39:13+02:00|
+|ISO.Gravel.CoarseGravel|ISO.Gravel.CoarseGravel|Coarse gravel|-|ISO 14668-1 scale: Grain size between 20 mm and 63 mm.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"CGr",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:Abbreviation:"<br>&nbsp;&nbsp;}<br>]|ISO|ISO 14688-1|Workbook Published/GrainSizeClassification.1.0.0.xlsx; commit SHA cab01380.|2022-08-18T10:39:13+02:00|
+|ISO.Gravel.FineGravel|ISO.Gravel.FineGravel|Fine gravel|-|ISO 14668-1 scale: Grain size between 2.0 mm and 6.3 mm.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"FGr",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:Abbreviation:"<br>&nbsp;&nbsp;}<br>]|ISO|ISO 14688-1|Workbook Published/GrainSizeClassification.1.0.0.xlsx; commit SHA cab01380.|2022-08-18T10:39:13+02:00|
+|ISO.Gravel.MediumGravel|ISO.Gravel.MediumGravel|Medium gravel|-|ISO 14668-1 scale: Grain size between 6.3 mm and 20 mm.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"MGr",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:Abbreviation:"<br>&nbsp;&nbsp;}<br>]|ISO|ISO 14688-1|Workbook Published/GrainSizeClassification.1.0.0.xlsx; commit SHA cab01380.|2022-08-18T10:39:13+02:00|
+|ISO.Gravel|ISO.Gravel|Gravel|-|ISO 14668-1 scale: Grain size between 2.0 mm and 63 mm.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Gr",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:Abbreviation:"<br>&nbsp;&nbsp;}<br>]|ISO|ISO 14688-1|Workbook Published/GrainSizeClassification.1.0.0.xlsx; commit SHA cab01380.|2022-08-18T10:39:13+02:00|
+|ISO.LargeBoulder|ISO.LargeBoulder|Large boulder|-|ISO 14668-1 scale: Grain size greater than 630 mm.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"LBo",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:Abbreviation:"<br>&nbsp;&nbsp;}<br>]|ISO|ISO 14688-1|Workbook Published/GrainSizeClassification.1.0.0.xlsx; commit SHA cab01380.|2022-08-18T10:39:13+02:00|
+|ISO.Sand.CoarseSand|ISO.Sand.CoarseSand|Coarse sand|-|ISO 14668-1 scale: Grain size between 0.63 mm and 2.0 mm.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"CSa",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:Abbreviation:"<br>&nbsp;&nbsp;}<br>]|ISO|ISO 14688-1|Workbook Published/GrainSizeClassification.1.0.0.xlsx; commit SHA cab01380.|2022-08-18T10:39:13+02:00|
+|ISO.Sand.FineSand|ISO.Sand.FineSand|Fine sand|-|ISO 14668-1 scale: Grain size between 0.063 mm and 0.2 mm.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"FSa",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:Abbreviation:"<br>&nbsp;&nbsp;}<br>]|ISO|ISO 14688-1|Workbook Published/GrainSizeClassification.1.0.0.xlsx; commit SHA cab01380.|2022-08-18T10:39:13+02:00|
+|ISO.Sand.MediumSand|ISO.Sand.MediumSand|Medium sand|-|ISO 14668-1 scale: Grain size between 0.2 mm and 0.63 mm.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"MSa",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:Abbreviation:"<br>&nbsp;&nbsp;}<br>]|ISO|ISO 14688-1|Workbook Published/GrainSizeClassification.1.0.0.xlsx; commit SHA cab01380.|2022-08-18T10:39:13+02:00|
+|ISO.Sand|ISO.Sand|Sand|-|ISO 14668-1 scale: Grain size between 0.0063 mm and 2.0 mm.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Sa",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:Abbreviation:"<br>&nbsp;&nbsp;}<br>]|ISO|ISO 14688-1|Workbook Published/GrainSizeClassification.1.0.0.xlsx; commit SHA cab01380.|2022-08-18T10:39:13+02:00|
+|ISO.Silt.CoarseSilt|ISO.Silt.CoarseSilt|Coarse silt|-|ISO 14668-1 scale: Grain size between 0.02 mm and 0.063 mm.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"CSi",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:Abbreviation:"<br>&nbsp;&nbsp;}<br>]|ISO|ISO 14688-1|Workbook Published/GrainSizeClassification.1.0.0.xlsx; commit SHA cab01380.|2022-08-18T10:39:13+02:00|
+|ISO.Silt.FineSilt|ISO.Silt.FineSilt|Fine silt|-|ISO 14668-1 scale: Grain size between 0.002 mm and 0.0063 mm.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"FSi",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:Abbreviation:"<br>&nbsp;&nbsp;}<br>]|ISO|ISO 14688-1|Workbook Published/GrainSizeClassification.1.0.0.xlsx; commit SHA cab01380.|2022-08-18T10:39:13+02:00|
+|ISO.Silt.MediumSilt|ISO.Silt.MediumSilt|Medium silt|-|ISO 14668-1 scale: Grain size between 0.0063 mm and 0.02 mm.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"MSi",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:Abbreviation:"<br>&nbsp;&nbsp;}<br>]|ISO|ISO 14688-1|Workbook Published/GrainSizeClassification.1.0.0.xlsx; commit SHA cab01380.|2022-08-18T10:39:13+02:00|
+|ISO.Silt|ISO.Silt|Silt|-|ISO 14668-1 scale: Grain size between 0.0002 mm and 0.063 mm.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Si",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:Abbreviation:"<br>&nbsp;&nbsp;}<br>]|ISO|ISO 14688-1|Workbook Published/GrainSizeClassification.1.0.0.xlsx; commit SHA cab01380.|2022-08-18T10:39:13+02:00|
+|Wentworth.Boulder|Wentworth.Boulder|Boulder|-|Wentworth scale: Grain size larger than 256 mm|-|-|Wentworth, C. K. (1922). &quot;A Scale of Grade and Class Terms for Clastic Sediments&quot;. The Journal of Geology. 30 (5): 377–392.|Workbook Published/GrainSizeClassification.1.0.0.xlsx; commit SHA cab01380.|2022-08-18T10:39:13+02:00|
+|Wentworth.Clay|Wentworth.Clay|Clay|-|Wentworth scale: Grain size between 0.98 μm and 3.9 μm.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Mud",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:CommonName:"<br>&nbsp;&nbsp;}<br>]|-|Wentworth, C. K. (1922). &quot;A Scale of Grade and Class Terms for Clastic Sediments&quot;. The Journal of Geology. 30 (5): 377–392.|Workbook Published/GrainSizeClassification.1.0.0.xlsx; commit SHA cab01380.|2022-08-18T10:39:13+02:00|
+|Wentworth.CoarseSand|Wentworth.CoarseSand|Coarse sand|-|Wentworth scale: Grain size between 0.5 mm and 1 mm.|-|-|Wentworth, C. K. (1922). &quot;A Scale of Grade and Class Terms for Clastic Sediments&quot;. The Journal of Geology. 30 (5): 377–392.|Workbook Published/GrainSizeClassification.1.0.0.xlsx; commit SHA cab01380.|2022-08-18T10:39:13+02:00|
+|Wentworth.Cobble|Wentworth.Cobble|Cobble|-|Wentworth scale: Grain size between 64 mm and 256 mm.|-|-|Wentworth, C. K. (1922). &quot;A Scale of Grade and Class Terms for Clastic Sediments&quot;. The Journal of Geology. 30 (5): 377–392.|Workbook Published/GrainSizeClassification.1.0.0.xlsx; commit SHA cab01380.|2022-08-18T10:39:13+02:00|
+|Wentworth.Colloid|Wentworth.Colloid|Colloid|-|Wentworth scale: Grain size between 0.95 nm and 977 nm.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Mud",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:CommonName:"<br>&nbsp;&nbsp;}<br>]|-|Wentworth, C. K. (1922). &quot;A Scale of Grade and Class Terms for Clastic Sediments&quot;. The Journal of Geology. 30 (5): 377–392.|Workbook Published/GrainSizeClassification.1.0.0.xlsx; commit SHA cab01380.|2022-08-18T10:39:13+02:00|
+|Wentworth.FineSand|Wentworth.FineSand|Fine sand|-|Wentworth scale: Grain size between 0.125 mm and 0.250 mm.|-|-|Wentworth, C. K. (1922). &quot;A Scale of Grade and Class Terms for Clastic Sediments&quot;. The Journal of Geology. 30 (5): 377–392.|Workbook Published/GrainSizeClassification.1.0.0.xlsx; commit SHA cab01380.|2022-08-18T10:39:13+02:00|
+|Wentworth.MediumSand|Wentworth.MediumSand|Medium sand|-|Wentworth scale: Grain size between 0.25 mm and 0.5 mm.|-|-|Wentworth, C. K. (1922). &quot;A Scale of Grade and Class Terms for Clastic Sediments&quot;. The Journal of Geology. 30 (5): 377–392.|Workbook Published/GrainSizeClassification.1.0.0.xlsx; commit SHA cab01380.|2022-08-18T10:39:13+02:00|
+|Wentworth.Pebble.CoarseGravel|Wentworth.Pebble.CoarseGravel|Coarse gravel|-|Wentworth scale: Grain size between 16 mm and 32 mm.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Pebble",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:CommonName:"<br>&nbsp;&nbsp;}<br>]|-|Wentworth, C. K. (1922). &quot;A Scale of Grade and Class Terms for Clastic Sediments&quot;. The Journal of Geology. 30 (5): 377–392.|Workbook Published/GrainSizeClassification.1.0.0.xlsx; commit SHA cab01380.|2022-08-18T10:39:13+02:00|
+|Wentworth.Pebble.FineGravel|Wentworth.Pebble.FineGravel|Fine gravel|-|Wentworth scale: Grain size between 4 mm and 8 mm.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Pebble",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:CommonName:"<br>&nbsp;&nbsp;}<br>]|-|Wentworth, C. K. (1922). &quot;A Scale of Grade and Class Terms for Clastic Sediments&quot;. The Journal of Geology. 30 (5): 377–392.|Workbook Published/GrainSizeClassification.1.0.0.xlsx; commit SHA cab01380.|2022-08-18T10:39:13+02:00|
+|Wentworth.Pebble.MediumGravel|Wentworth.Pebble.MediumGravel|Medium gravel|-|Wentworth scale: Grain size between 8 mm and 16 mm.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Pebble",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:CommonName:"<br>&nbsp;&nbsp;}<br>]|-|Wentworth, C. K. (1922). &quot;A Scale of Grade and Class Terms for Clastic Sediments&quot;. The Journal of Geology. 30 (5): 377–392.|Workbook Published/GrainSizeClassification.1.0.0.xlsx; commit SHA cab01380.|2022-08-18T10:39:13+02:00|
+|Wentworth.Pebble.VeryCoarseGravel|Wentworth.Pebble.VeryCoarseGravel|Very coarse gravel|-|Wentworth scale: Grain size between 32 mm and 64 mm.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Pebble",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:CommonName:"<br>&nbsp;&nbsp;}<br>]|-|Wentworth, C. K. (1922). &quot;A Scale of Grade and Class Terms for Clastic Sediments&quot;. The Journal of Geology. 30 (5): 377–392.|Workbook Published/GrainSizeClassification.1.0.0.xlsx; commit SHA cab01380.|2022-08-18T10:39:13+02:00|
+|Wentworth.Pebble.VeryFineGravel|Wentworth.Pebble.VeryFineGravel|Very fine gravel|-|Wentworth scale: Grain size between 2 mm and 4 mm.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Granule",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:CommonName:"<br>&nbsp;&nbsp;}<br>]|-|Wentworth, C. K. (1922). &quot;A Scale of Grade and Class Terms for Clastic Sediments&quot;. The Journal of Geology. 30 (5): 377–392.|Workbook Published/GrainSizeClassification.1.0.0.xlsx; commit SHA cab01380.|2022-08-18T10:39:13+02:00|
+|Wentworth.Pebble|Wentworth.Pebble|Pebble|-|Wentworth scale: Grain size between 2 mm and 64 mm.|-|-|Wentworth, C. K. (1922). &quot;A Scale of Grade and Class Terms for Clastic Sediments&quot;. The Journal of Geology. 30 (5): 377–392.|Workbook Published/GrainSizeClassification.1.0.0.xlsx; commit SHA cab01380.|2022-08-18T10:39:13+02:00|
+|Wentworth.Silt|Wentworth.Silt|Silt|-|Wentworth scale: Grain size between 0.0039 mm and 0.0625 mm.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Mud",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:CommonName:"<br>&nbsp;&nbsp;}<br>]|-|Wentworth, C. K. (1922). &quot;A Scale of Grade and Class Terms for Clastic Sediments&quot;. The Journal of Geology. 30 (5): 377–392.|Workbook Published/GrainSizeClassification.1.0.0.xlsx; commit SHA cab01380.|2022-08-18T10:39:13+02:00|
+|Wentworth.VeryCoarseSand|Wentworth.VeryCoarseSand|Very coarse sand|-|Wentworth scale: Grain size between 1mm and 2 mm.|-|-|Wentworth, C. K. (1922). &quot;A Scale of Grade and Class Terms for Clastic Sediments&quot;. The Journal of Geology. 30 (5): 377–392.|Workbook Published/GrainSizeClassification.1.0.0.xlsx; commit SHA cab01380.|2022-08-18T10:39:13+02:00|
+|Wentworth.VeryFineSand|Wentworth.VeryFineSand|Very fine sand|-|Wentworth scale: Grain size between 0.0625 mm and 0.125 mm.|-|-|Wentworth, C. K. (1922). &quot;A Scale of Grade and Class Terms for Clastic Sediments&quot;. The Journal of Geology. 30 (5): 377–392.|Workbook Published/GrainSizeClassification.1.0.0.xlsx; commit SHA cab01380.|2022-08-18T10:39:13+02:00|
 
 
  
@@ -146,6 +176,9 @@ The textual label of a grain size classification interval. GrainSizeClassificati
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GrainSizeClassificationScheme.1.0.0](GrainSizeClassificationScheme.1.0.0.md) | GrainSizeClassificationIDs[] | many (as array) |  |
@@ -154,9 +187,9 @@ The textual label of a grain size classification interval. GrainSizeClassificati
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # About the Report
- 
+
 The report presents the un-wrapped schema, i.e. any schema fragment inclusions are chased and included. The nested structure of the schema is represented by a "." notation. Example:
 ```
 {
@@ -167,13 +200,13 @@ The report presents the un-wrapped schema, i.e. any schema fragment inclusions a
 ```
 This results into the "Cumulative Name" `PropertyBlock.NestedProperty`.
 The documentation of the `PropertyBlock` object will appear in _italic_.
- 
+
 DEPRECATED properties or sub-structures are marked with ~~strike through text~~.
- 
+
 Arrays are indicated in "Cumulative Name" by `[]`.
- 
+
 In some places the schema uses the `oneOf` JSON schema keyword. The array members represent schema options or alternatives. Only one option is realized in a specific record. For the documentation the alternatives are listed in the "Parent Type" column with the `oneOf[n]` label; "n" represents the running number of the option in the `oneOf` array.
- 
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

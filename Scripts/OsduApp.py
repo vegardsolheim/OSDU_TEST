@@ -18,6 +18,8 @@ from Scripts.Utility import Utility
 from Scripts.MarkdownJsonFragmentMerger import MarkdownJsonFragmentMerger
 from Scripts.GenerateProposedReferenceValueWorkbooks import GenerateProposedReferenceValueWorkbooks
 from Scripts.ReferenceDataOrphanCheck import ReferenceDataOrphanCheck
+from Scripts.SchemaUpgradeConfiguration import SchemaUpgradeConfiguration, SchemaUpgradeReferenceCatalog
+from Scripts.SchemaUpgradeConfigurationTester import SchemaUpgradeTester
 
 
 class PairedRepos(object):
@@ -98,6 +100,7 @@ class OsduApp(wx.Frame):
         self.__example_gauge(size)
         self.__documentation_gauge(size)
         self.__guide_examples_gauge(size)
+        self.__upgrade_resources_gauge(size)
         self.__log_window()
 
     @staticmethod
@@ -144,6 +147,17 @@ class OsduApp(wx.Frame):
         self.guides_to_run.SetValue(False)
         gauge = wx.Gauge(self.panel)
         Progress.set_gauge_guides_examples(gauge)
+        bs.Add(gauge, 3, wx.EXPAND | wx.ALL, 5)
+        self.v_sizer.Add(bs, flag=wx.EXPAND | wx.LEFT | wx.RIGHT | wx.TOP, border=5)
+
+    def __upgrade_resources_gauge(self, size: wx.Size):
+        bs = wx.BoxSizer(wx.HORIZONTAL)
+        label = wx.StaticText(self.panel, label="Schema Upgrades:", style=wx.ALIGN_RIGHT, size=size)
+        bs.Add(label, 1, wx.EXPAND | wx.ALL, 10)
+        self.upgrades_to_run = self.__create_check_box(bs)
+        self.upgrades_to_run.SetValue(False)
+        gauge = wx.Gauge(self.panel)
+        Progress.set_gauge_schema_upgrade(gauge)
         bs.Add(gauge, 3, wx.EXPAND | wx.ALL, 5)
         self.v_sizer.Add(bs, flag=wx.EXPAND | wx.LEFT | wx.RIGHT | wx.TOP, border=5)
 
@@ -308,6 +322,10 @@ class OsduApp(wx.Frame):
 
     def __try_set_branch(self, repo_path: Union[str, None], branch: str) -> bool:
         repo = LocalRepo(repo_path)
+        if branch not in repo.repo.heads:
+            with wx.GenericMessageDialog(self, f'Branch {branch} no longer exists', style=wx.OK) as message:
+                message.ShowModal()
+            return False
         try:
             br = repo.repo.heads[branch]
             br.checkout()
@@ -370,10 +388,10 @@ class OsduApp(wx.Frame):
         mid = event.GetId()
         if mid in self.widget_to_function:
             try:
-                function, message = self.widget_to_function[mid]
+                menubar_function, message = self.widget_to_function[mid]
                 Logger.reset()
                 self.__start_and_finish_logging(start=True, message=message)
-                function()
+                menubar_function()
                 Logger.report(report_spelling=False)
                 self.__start_and_finish_logging(start=False)
             except FatalOsduComposerException as err:
@@ -437,6 +455,12 @@ class OsduApp(wx.Frame):
                 for md in all_mds:
                     MarkdownJsonFragmentMerger.merge_json_fragments(md)
                     Progress.increment_guides_examples()
+            if self.upgrades_to_run.GetValue():
+                SchemaUpgradeReferenceCatalog()
+                configuration = SchemaUpgradeConfiguration()
+                configuration.save()
+                SchemaUpgradeTester(configuration)
+                Logger.report(report_spelling=False)
         except FatalOsduComposerException as err:
             with wx.GenericMessageDialog(self, f'Fatal Error\n{str(err)}', style=wx.OK) as message:
                 message.ShowModal()

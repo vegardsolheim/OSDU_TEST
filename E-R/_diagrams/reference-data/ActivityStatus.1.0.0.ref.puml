@@ -1,0 +1,45 @@
+@startuml
+hide methods
+skinparam groupInheritance 2
+skinparam class {
+    ArrowColor Black
+    BorderColor Black
+    BackgroundColor<<master-data>> LightSalmon
+    BackgroundColor<<work-product-component>> Gold
+    BackgroundColor<<abstract>> LightSteelBlue
+    BackgroundColor<<dataset>> Ivory
+    BackgroundColor<<reference-data>> Turquoise
+    BackgroundColor<<Abstraction>> LightSkyBlue
+    BackgroundColor<<error>> Red
+    BackgroundColor<<Activity>> LightSkyBlue
+    BackgroundColor<<ReferenceType>> LightSkyBlue
+    BackgroundColor<<WorkProductComponent>> LightSkyBlue
+    BackgroundColor<<Project>> LightSkyBlue
+    BackgroundColor<<File>> LightSkyBlue
+    BackgroundColor<<FileCollection>> LightSkyBlue
+    BackgroundColor<<MasterData>> LightSkyBlue
+    BackgroundColor<<nested array>> WhiteSmoke
+    BackgroundColor<<nested>> WhiteSmoke
+    packageStyle rectangle
+}
+package "ActivityStatus Referenced-by View" <<rectangle>>
+{
+class "<size:16>ActivityStatus</size>" as ActivityStatus <<reference-data>>
+left to right direction
+class "ActivityStatus" <<reference-data>>
+package "abstract Entities" as Abstract <<frame>>
+{
+abstract "AbstractProjectActivity" <<Abstraction>> {
+WellActivity  →  ActivityStates[].ActivityStatusID
+WellActivity  →  LastActivityState.ActivityStatusID
+}
+abstract "AbstractWPCActivity" <<Abstraction>> {
+Activity  →  ActivityStates[].ActivityStatusID
+Activity  →  LastActivityState.ActivityStatusID
+}
+}
+"Abstract" -->  "ActivityStatus" 
+abstract "AbstractReferenceType" <<Abstraction>>
+"ActivityStatus" -right-|>  "AbstractReferenceType"
+}
+@enduml

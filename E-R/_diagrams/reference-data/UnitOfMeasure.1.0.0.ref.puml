@@ -1,0 +1,268 @@
+@startuml
+hide methods
+skinparam groupInheritance 2
+skinparam class {
+    ArrowColor Black
+    BorderColor Black
+    BackgroundColor<<master-data>> LightSalmon
+    BackgroundColor<<work-product-component>> Gold
+    BackgroundColor<<abstract>> LightSteelBlue
+    BackgroundColor<<dataset>> Ivory
+    BackgroundColor<<reference-data>> Turquoise
+    BackgroundColor<<Abstraction>> LightSkyBlue
+    BackgroundColor<<error>> Red
+    BackgroundColor<<Activity>> LightSkyBlue
+    BackgroundColor<<ReferenceType>> LightSkyBlue
+    BackgroundColor<<WorkProductComponent>> LightSkyBlue
+    BackgroundColor<<Project>> LightSkyBlue
+    BackgroundColor<<File>> LightSkyBlue
+    BackgroundColor<<FileCollection>> LightSkyBlue
+    BackgroundColor<<MasterData>> LightSkyBlue
+    BackgroundColor<<nested array>> WhiteSmoke
+    BackgroundColor<<nested>> WhiteSmoke
+    packageStyle rectangle
+}
+package "UnitOfMeasure Referenced-by View" <<rectangle>>
+{
+class "<size:48>UnitOfMeasure</size>" as UnitOfMeasure <<reference-data>>
+left to right direction
+class "UnitOfMeasure" <<reference-data>>
+package "abstract Entities" as Abstract <<frame>>
+{
+abstract "AbstractActivityParameter" <<abstract>> {
+ActivityTemplate  →  Parameters[].DefaultValue.DataQuantityParameterUOMID
+}
+abstract "AbstractBinGrid" <<abstract>> {
+GeoReferencedImage  →  EmbeddedBinGrid.ABCDBinGridSpatialLocation.AsIngestedCoordinates.VerticalUnitID
+SeismicBinGrid  →  ABCDBinGridSpatialLocation.AsIngestedCoordinates.VerticalUnitID
+}
+abstract "AbstractFacility" <<abstract>> {
+IsolatedInterval  →  FacilitySpecifications[].UnitOfMeasureID
+Rig  →  FacilitySpecifications[].UnitOfMeasureID
+StorageFacility  →  FacilitySpecifications[].UnitOfMeasureID
+Well  →  FacilitySpecifications[].UnitOfMeasureID
+Wellbore  →  FacilitySpecifications[].UnitOfMeasureID
+}
+abstract "AbstractFacilityVerticalMeasurement" <<abstract>> {
+Coring  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
+HoleSection  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
+IsolatedInterval  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
+PPFGDataset  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
+PerforationInterval  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
+PerforationJob  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
+RockSample  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
+RockSampleAnalysis  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
+SeismicAcquisitionSurvey  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
+Well  →  VerticalMeasurements[].VerticalMeasurementUnitOfMeasureID
+WellLog  →  SeismicReferenceElevation.VerticalMeasurementUnitOfMeasureID
+WellLog  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
+WellPlanningWellbore  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
+Wellbore  →  VerticalMeasurements[].VerticalMeasurementUnitOfMeasureID
+WellboreIntervalSet  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
+WellboreMarkerSet  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
+WellboreOpening  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
+WellboreTrajectory  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
+}
+abstract "AbstractMaster" <<Abstraction>> {
+ActivityPlan  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
+ConnectedSourceDataJob  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
+ConnectedSourceRegistryEntry  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
+Coring  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
+HoleSection  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
+IsolatedInterval  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
+OperationsReport  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
+PerforationInterval  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
+PerforationJob  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
+PlannedCementJob  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
+Reservoir  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
+ReservoirSegment  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
+Rig  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
+RockSample  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
+SeismicAcquisitionSurvey  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
+SeismicProcessingProject  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
+StorageFacility  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
+Well  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
+WellActivity  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
+Wellbore  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
+WellboreOpening  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
+}
+abstract "AbstractMetaItem" <<abstract>> {
+GenericDataset  →  meta[].unitOfMeasureID
+GenericMasterData  →  meta[].unitOfMeasureID
+GenericReferenceData  →  meta[].unitOfMeasureID
+GenericWorkProduct  →  meta[].unitOfMeasureID
+GenericWorkProductComponent  →  meta[].unitOfMeasureID
+Manifest  →  Datasets[].meta[].unitOfMeasureID
+Manifest  →  MasterData[].meta[].unitOfMeasureID
+Manifest  →  ReferenceData[].meta[].unitOfMeasureID
+Manifest  →  WorkProduct.meta[].unitOfMeasureID
+Manifest  →  WorkProductComponents[].meta[].unitOfMeasureID
+}
+abstract "AbstractProject" <<Abstraction>> {
+ActivityPlan  →  ProjectSpecifications[].UnitOfMeasureID
+BHARun  →  ProjectSpecifications[].UnitOfMeasureID
+EvaluationPlan  →  ProjectSpecifications[].UnitOfMeasureID
+RigUtilization  →  ProjectSpecifications[].UnitOfMeasureID
+Seismic2DInterpretationSet  →  ProjectSpecifications[].UnitOfMeasureID
+Seismic3DInterpretationSet  →  ProjectSpecifications[].UnitOfMeasureID
+SeismicAcquisitionSurvey  →  ProjectSpecifications[].UnitOfMeasureID
+SeismicProcessingProject  →  ProjectSpecifications[].UnitOfMeasureID
+SurveyProgram  →  ProjectSpecifications[].UnitOfMeasureID
+WellActivity  →  ProjectSpecifications[].UnitOfMeasureID
+WellActivityProgram  →  ProjectSpecifications[].UnitOfMeasureID
+WellBarrierElementTest  →  ProjectSpecifications[].UnitOfMeasureID
+}
+abstract "AbstractProjectActivity" <<Abstraction>> {
+Coring  →  Parameters[].DataQuantityParameterUOMID
+Seismic2DInterpretationSet  →  Parameters[].DataQuantityParameterUOMID
+Seismic3DInterpretationSet  →  Parameters[].DataQuantityParameterUOMID
+SeismicAcquisitionSurvey  →  Parameters[].DataQuantityParameterUOMID
+SeismicProcessingProject  →  Parameters[].DataQuantityParameterUOMID
+WellActivity  →  Parameters[].DataQuantityParameterUOMID
+}
+abstract "AbstractSpatialLocation" <<abstract>> {
+SeismicTraceData  →  LiveTraceOutline.AsIngestedCoordinates.VerticalUnitID
+Wellbore  →  GeographicBottomHoleLocation.AsIngestedCoordinates.VerticalUnitID
+Wellbore  →  ProjectedBottomHoleLocation.AsIngestedCoordinates.VerticalUnitID
+}
+abstract "AbstractVectorHeaderMapping" <<abstract>> {
+File.CompressedVectorHeaders  →  VectorHeaderMapping[].UoM
+FileCollection.SEGY  →  VectorHeaderMapping[].UoM
+SEGY-HeaderMappingTemplate  →  VectorHeaderMapping[].UoM
+}
+abstract "AbstractWPCActivity" <<Abstraction>> {
+Activity  →  Parameters[].DataQuantityParameterUOMID
+RockSampleAnalysis  →  Parameters[].DataQuantityParameterUOMID
+}
+abstract "AbstractWorkProductComponent" <<abstract>> {
+Activity  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
+Activity  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
+DataQuality  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
+DataQuality  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
+FaultSystem  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
+FaultSystem  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
+GeoReferencedImage  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
+GeoReferencedImage  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
+ProcessedInSAR  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
+ProcessedInSAR  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
+RockSampleAnalysis  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
+RockSampleAnalysis  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
+SeismicBinGrid  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
+SeismicBinGrid  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
+SeismicTraceData  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
+SeismicTraceData  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
+VelocityModeling  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
+VelocityModeling  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
+}
+}
+package "master-data Entities" as MasterData <<frame>>
+{
+class "BHARun" <<master-data>> {
+RunParameterPlans[].OperationParameterPlan.FlowratePumpGroup.MaximumFlowratePump.Point[].PointsSources[].ValueUnitID
+RunParameterPlans[].OperationParameterPlan.FlowratePumpGroup.MaximumFlowratePump.Point[].ValueUnitID
+RunParameterPlans[].OperationParameterPlan.FlowratePumpGroup.MinimumFlowratePump.Point[].PointsSources[].ValueUnitID
+RunParameterPlans[].OperationParameterPlan.FlowratePumpGroup.MinimumFlowratePump.Point[].ValueUnitID
+RunParameterPlans[].OperationParameterPlan.FlowratePumpGroup.RecommendedFlowratePump.Point[].PointsSources[].ValueUnitID
+RunParameterPlans[].OperationParameterPlan.FlowratePumpGroup.RecommendedFlowratePump.Point[].ValueUnitID
+RunParameterPlans[].OperationParameterPlan.ROPGroup.MaximumROP.Point[].PointsSources[].ValueUnitID
+RunParameterPlans[].OperationParameterPlan.ROPGroup.MaximumROP.Point[].ValueUnitID
+RunParameterPlans[].OperationParameterPlan.ROPGroup.MinimumROP.Point[].PointsSources[].ValueUnitID
+RunParameterPlans[].OperationParameterPlan.ROPGroup.MinimumROP.Point[].ValueUnitID
+RunParameterPlans[].OperationParameterPlan.ROPGroup.RecommendedROP.Point[].PointsSources[].ValueUnitID
+RunParameterPlans[].OperationParameterPlan.ROPGroup.RecommendedROP.Point[].ValueUnitID
+RunParameterPlans[].OperationParameterPlan.RPMGroup.DownHoleMaximumRPM.Point[].PointsSources[].ValueUnitID
+RunParameterPlans[].OperationParameterPlan.RPMGroup.DownHoleMaximumRPM.Point[].ValueUnitID
+RunParameterPlans[].OperationParameterPlan.RPMGroup.DownHoleMinimumRPM.Point[].PointsSources[].ValueUnitID
+RunParameterPlans[].OperationParameterPlan.RPMGroup.DownHoleMinimumRPM.Point[].ValueUnitID
+RunParameterPlans[].OperationParameterPlan.RPMGroup.DownHoleRecommendedRPM.Point[].PointsSources[].ValueUnitID
+RunParameterPlans[].OperationParameterPlan.RPMGroup.DownHoleRecommendedRPM.Point[].ValueUnitID
+RunParameterPlans[].OperationParameterPlan.RPMGroup.MaximumRPM.Point[].PointsSources[].ValueUnitID
+RunParameterPlans[].OperationParameterPlan.RPMGroup.MaximumRPM.Point[].ValueUnitID
+RunParameterPlans[].OperationParameterPlan.RPMGroup.MinimumRPM.Point[].PointsSources[].ValueUnitID
+RunParameterPlans[].OperationParameterPlan.RPMGroup.MinimumRPM.Point[].ValueUnitID
+RunParameterPlans[].OperationParameterPlan.RPMGroup.RecommendedRPM.Point[].PointsSources[].ValueUnitID
+RunParameterPlans[].OperationParameterPlan.RPMGroup.RecommendedRPM.Point[].ValueUnitID
+RunParameterPlans[].OperationParameterPlan.TorqueOnBottomGroup.MaximumTorqueOnBottom.Point[].PointsSources[].ValueUnitID
+RunParameterPlans[].OperationParameterPlan.TorqueOnBottomGroup.MaximumTorqueOnBottom.Point[].ValueUnitID
+RunParameterPlans[].OperationParameterPlan.TorqueOnBottomGroup.MinimumTorqueOnBottom.Point[].PointsSources[].ValueUnitID
+RunParameterPlans[].OperationParameterPlan.TorqueOnBottomGroup.MinimumTorqueOnBottom.Point[].ValueUnitID
+RunParameterPlans[].OperationParameterPlan.WOBGroup.MaximumWOB.Point[].PointsSources[].ValueUnitID
+RunParameterPlans[].OperationParameterPlan.WOBGroup.MaximumWOB.Point[].ValueUnitID
+RunParameterPlans[].OperationParameterPlan.WOBGroup.MinimumWOB.Point[].PointsSources[].ValueUnitID
+RunParameterPlans[].OperationParameterPlan.WOBGroup.MinimumWOB.Point[].ValueUnitID
+RunParameterPlans[].OperationParameterPlan.WOBGroup.RecommendedWOB.Point[].PointsSources[].ValueUnitID
+RunParameterPlans[].OperationParameterPlan.WOBGroup.RecommendedWOB.Point[].ValueUnitID
+}
+class "FluidsProgram" <<master-data>> {
+FluidIntervals[].FluidsSystem.BarrelFormulation[].ConcentrationUnitOfMeasure
+FluidIntervals[].FluidsSystem.BarrelFormulation[].ProductUnitOfMeasure
+FluidIntervals[].FluidsSystem.FluidProperties[].FluidFacets[].FluidPropertyUnit
+}
+}
+package "reference-data Entities" as ReferenceData <<frame>>
+{
+class "CoordinateReferenceSystem" <<reference-data>> {
+HorizontalAxisUnitID
+VerticalAxisUnitID
+}
+class "ExternalUnitOfMeasure" <<reference-data>> {
+UnitOfMeasureID
+}
+class "ParameterType" <<reference-data>> {
+DefaultUnitOfMeasureID
+}
+class "UnitOfMeasureConfiguration" <<reference-data>> {
+Configurations[].DefaultUnitID
+Configurations[].PreferredUnitIDs[]
+}
+}
+package "work-product-component Entities" as WorkProductComponent <<frame>>
+{
+class "FaultSystem" <<work-product-component>> {
+Faults[].FaultHeaveNumberUOM
+Faults[].FaultNetSlipNumberUOM
+Faults[].SeismicFaultLengthUOM
+Faults[].SeismicFaultSurfaceAreaUOM
+Faults[].StratigraphicFaultOffsetUOM
+Faults[].VerticalFaultDipAngleUOM
+SeismicDomainUOM
+}
+class "GenericProperty" <<work-product-component>> {
+PropertyUnitID
+}
+class "PPFGDataset" <<work-product-component>> {
+Curves[].CurveUOM
+}
+class "RockSampleAnalysis" <<work-product-component>> {
+RCAMeasurements[].OtherMeasurements[].UnitOfMeasureID
+}
+class "SeismicHorizon" <<work-product-component>> {
+SeismicAttributes[].SeismicAttributeUOM
+SeismicDomainUOM
+}
+class "SeismicTraceData" <<work-product-component>> {
+TraceDomainUOM
+}
+class "VelocityModeling" <<work-product-component>> {
+PropertyUOMIDs[]
+SeismicDomainUOM
+}
+class "WellLog" <<work-product-component>> {
+Curves[].CurveUnit
+Curves[].DepthUnit
+}
+class "WellboreMarkerSet" <<work-product-component>> {
+AvailableMarkerProperties[].MarkerPropertyUnitID
+}
+class "WellboreTrajectory" <<work-product-component>> {
+AvailableTrajectoryStationProperties[].StationPropertyUnitID
+}
+}
+"Abstract" -->  "UnitOfMeasure" 
+"MasterData" -->  "UnitOfMeasure" 
+"ReferenceData" -->  "UnitOfMeasure" 
+"WorkProductComponent" -->  "UnitOfMeasure" 
+abstract "AbstractReferenceType" <<Abstraction>>
+"UnitOfMeasure" -right-|>  "AbstractReferenceType"
+}
+@enduml

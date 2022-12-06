@@ -8,7 +8,7 @@ A seismic 2D interpretation set is a collection of logical processed lines and a
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--Seismic2DInterpretationSet:1.1.0`
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
-* **Migration Guide** [`osdu:wks:master-data--Seismic2DInterpretationSet:1.0.0` &rarr; `osdu:wks:master-data--Seismic2DInterpretationSet:1.1.0`](../../Guides/MigrationGuides/M10/Seismic2DInterpretationSet.1.0.0.md)
+* **Migration Guide (M10)** [`osdu:wks:master-data--Seismic2DInterpretationSet:1.0.0` &rarr; `osdu:wks:master-data--Seismic2DInterpretationSet:1.1.0`](../../Guides/MigrationGuides/M10/Seismic2DInterpretationSet.1.0.0.md)
 * Link to &rarr; [Proposal workbook Seismic2DInterpretationSet.1.1.0.xlsx](../../Proposals/master-data/Seismic2DInterpretationSet.1.1.0.xlsx) — (the link is only navigable in the Member GitLab)
 * Link to &rarr; [Authoring Schema Seismic2DInterpretationSet.1.1.0.json](../../Authoring/master-data/Seismic2DInterpretationSet.1.1.0.json)
 * Link to &rarr; [Generated Schema Seismic2DInterpretationSet.1.1.0.json](../../Generated/master-data/Seismic2DInterpretationSet.1.1.0.json)
@@ -17,6 +17,36 @@ A seismic 2D interpretation set is a collection of logical processed lines and a
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams Seismic2DInterpretationSet
+
+
+## Outgoing Relationships for Seismic2DInterpretationSet
+
+![Seismic2DInterpretationSet](../_diagrams/master-data/Seismic2DInterpretationSet.1.1.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Seismic2DInterpretationSet Referenced by other Entities
+
+![Seismic2DInterpretationSet](../_diagrams/master-data/Seismic2DInterpretationSet.1.1.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# Seismic2DInterpretationSet Properties
+
 ## 1. Table of Seismic2DInterpretationSet System Properties (Version 1.1.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -199,6 +229,8 @@ A seismic 2D interpretation set is a collection of logical processed lines and a
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
+| Referred to by | [AbstractProjectActivity.1.1.0](../abstract/AbstractProjectActivity.1.1.0.md) | ParentProjectID | one | Untyped relationship |
+| Referred to by | [AbstractWPCActivity.1.1.0](../abstract/AbstractWPCActivity.1.1.0.md) | ParentProjectID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.0.0](../work-product-component/DataQuality.1.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.1.0](../work-product-component/DataQuality.1.1.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
@@ -210,20 +242,13 @@ A seismic 2D interpretation set is a collection of logical processed lines and a
 | Referred to by | [SeismicTraceData.1.0.0](../work-product-component/SeismicTraceData.1.0.0.md) | Preferred2DInterpretationSetID | one |  |
 | Referred to by | [SeismicTraceData.1.1.0](../work-product-component/SeismicTraceData.1.1.0.md) | Preferred2DInterpretationSetID | one |  |
 | Referred to by | [SeismicTraceData.1.2.0](../work-product-component/SeismicTraceData.1.2.0.md) | Preferred2DInterpretationSetID | one |  |
+| Referred to by | [SeismicTraceData.1.3.0](../work-product-component/SeismicTraceData.1.3.0.md) | Preferred2DInterpretationSetID | one |  |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
-# E-R Diagram Seismic2DInterpretationSet
- 
-![Seismic2DInterpretationSet.1.1.0](../_diagrams/master-data/Seismic2DInterpretationSet.1.1.0.png)
- 
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
- 
+
 # About the Report
- 
+
 The report presents the un-wrapped schema, i.e. any schema fragment inclusions are chased and included. The nested structure of the schema is represented by a "." notation. Example:
 ```
 {
@@ -234,13 +259,13 @@ The report presents the un-wrapped schema, i.e. any schema fragment inclusions a
 ```
 This results into the "Cumulative Name" `PropertyBlock.NestedProperty`.
 The documentation of the `PropertyBlock` object will appear in _italic_.
- 
+
 DEPRECATED properties or sub-structures are marked with ~~strike through text~~.
- 
+
 Arrays are indicated in "Cumulative Name" by `[]`.
- 
+
 In some places the schema uses the `oneOf` JSON schema keyword. The array members represent schema options or alternatives. Only one option is realized in a specific record. For the documentation the alternatives are listed in the "Parent Type" column with the `oneOf[n]` label; "n" represents the running number of the option in the `oneOf` array.
- 
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

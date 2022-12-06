@@ -17,6 +17,36 @@ Used to identify and describe the type of facility. A facility is a grouping of 
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams FacilityType
+
+
+## Outgoing Relationships for FacilityType
+
+![FacilityType](../_diagrams/reference-data/FacilityType.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## FacilityType Referenced by other Entities
+
+![FacilityType](../_diagrams/reference-data/FacilityType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# FacilityType Properties
+
 ## 1. Table of FacilityType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -99,16 +129,17 @@ Used to identify and describe the type of facility. A facility is a grouping of 
 
 * Status: Published
 * Governance: OPEN
-* The table below shows all 5 values in the reference-values repository's manifest.
+* The table below shows all 6 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--FacilityType:`|Code|Name|Description|AttributionAuthority|AttributionPublication|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|-----|
-|Heliport|Heliport|Heliport|An airport or take-off and landing place for helicopters.|Wikipedia|https://en.wikipedia.org/wiki/Heliport|Workbook Published/FacilityType.1.0.0.xlsx; commit SHA 52aa3710.|-|
-|Rig|Rig|Rig|The facility or machine used to drill a wellbore. In onshore operations, the rig includes virtually everything except living quarters. Major components of the rig include the mud tanks, the mud pumps, the derrick or mast, the drawworks, the rotary table or topdrive, the drillstring, the power generation equipment and auxiliary equipment. Offshore, the rig includes the same components as onshore, but not those of the vessel or drilling platform itself. The rig is sometimes referred to as the drilling package, particularly offshore.|Schlumberger|https://glossary.oilfield.slb.com/en/terms/r/rig|Workbook Published/FacilityType.1.0.0.xlsx; commit SHA 52aa3710.|-|
-|Storage|Storage|Storage|A facility to store artefacts, e.g. rock samples from cores or outcrops. |OSDU|-|Workbook Published/FacilityType.1.0.0.xlsx; commit SHA 1561ebbe.|2021-09-26T13:26:30+02:00|
-|Wellbore|Wellbore|Wellbore|A Wellbore is a path of drilled footage, from the Well (top/start) to a terminating point (bottom/end).|PPDM|https://whatisawell.ppdm.org/components|Workbook Published/FacilityType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|Well|Well|Well|A Well is a permitted or actual drilled hole in the ground designed to exchange (or facilitate the exchange of) fluids between a subsurface reservoir and the surface (or another reservoir), or to enable the detection and measurement of rock properties.|PPDM|https://whatisawell.ppdm.org/components|Workbook Published/FacilityType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|`id` with prefix `namespace:reference-data--FacilityType:`|Code|Name|Alias|Description|AttributionAuthority|AttributionPublication|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|Heliport|Heliport|Heliport|-|An airport or take-off and landing place for helicopters.|Wikipedia|https://en.wikipedia.org/wiki/Heliport|Workbook Published/FacilityType.1.0.0.xlsx; commit SHA 52aa3710.|-|
+|IsolatedInterval|IsolatedInterval|IsolatedInterval|-|An isolated interval, aka. completion,  in one or more Wellbores that functions to produce or inject fluids. The isolated interval must be capable of isolating a fluid flow for continuous measurement.|OSDU|-|Workbook Published/FacilityType.1.0.0.xlsx; commit SHA 2004507b.|2022-09-07T10:48:01+02:00|
+|Rig|Rig|Rig|-|The facility or machine used to drill a wellbore. In onshore operations, the rig includes virtually everything except living quarters. Major components of the rig include the mud tanks, the mud pumps, the derrick or mast, the drawworks, the rotary table or topdrive, the drillstring, the power generation equipment and auxiliary equipment. Offshore, the rig includes the same components as onshore, but not those of the vessel or drilling platform itself. The rig is sometimes referred to as the drilling package, particularly offshore.|Schlumberger|https://glossary.oilfield.slb.com/en/terms/r/rig|Workbook Published/FacilityType.1.0.0.xlsx; commit SHA 52aa3710.|-|
+|Storage|Storage|Storage|-|A facility to store artefacts, e.g. rock samples from cores or outcrops.|OSDU|-|Workbook Published/FacilityType.1.0.0.xlsx; commit SHA 1561ebbe.|2021-09-26T13:26:30+02:00|
+|Wellbore|Wellbore|Wellbore|-|A Wellbore is a path of drilled footage, from the Well (top/start) to a terminating point (bottom/end).|PPDM|https://whatisawell.ppdm.org/components|Workbook Published/FacilityType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|Well|Well|Well|-|A Well is a permitted or actual drilled hole in the ground designed to exchange (or facilitate the exchange of) fluids between a subsurface reservoir and the surface (or another reservoir), or to enable the detection and measurement of rock properties.|PPDM|https://whatisawell.ppdm.org/components|Workbook Published/FacilityType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
 
 
  
@@ -120,23 +151,19 @@ Used to identify and describe the type of facility. A facility is a grouping of 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractFacility.1.0.0](../abstract/AbstractFacility.1.0.0.md) | FacilityTypeID | one |  |
+| Referred to by | [AbstractFacility.1.1.0](../abstract/AbstractFacility.1.1.0.md) | FacilityTypeID | one |  |
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
-# E-R Diagram FacilityType
- 
-![FacilityType.1.0.0](../_diagrams/reference-data/FacilityType.1.0.0.png)
- 
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
- 
+
 # About the Report
- 
+
 The report presents the un-wrapped schema, i.e. any schema fragment inclusions are chased and included. The nested structure of the schema is represented by a "." notation. Example:
 ```
 {
@@ -147,13 +174,13 @@ The report presents the un-wrapped schema, i.e. any schema fragment inclusions a
 ```
 This results into the "Cumulative Name" `PropertyBlock.NestedProperty`.
 The documentation of the `PropertyBlock` object will appear in _italic_.
- 
+
 DEPRECATED properties or sub-structures are marked with ~~strike through text~~.
- 
+
 Arrays are indicated in "Cumulative Name" by `[]`.
- 
+
 In some places the schema uses the `oneOf` JSON schema keyword. The array members represent schema options or alternatives. Only one option is realized in a specific record. For the documentation the alternatives are listed in the "Parent Type" column with the `oneOf[n]` label; "n" represents the running number of the option in the `oneOf` array.
- 
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

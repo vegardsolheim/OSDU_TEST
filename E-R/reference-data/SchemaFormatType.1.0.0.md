@@ -16,6 +16,36 @@ Used to describe the type of schema formats.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams SchemaFormatType
+
+
+## Outgoing Relationships for SchemaFormatType
+
+![SchemaFormatType](../_diagrams/reference-data/SchemaFormatType.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## SchemaFormatType Referenced by other Entities
+
+![SchemaFormatType](../_diagrams/reference-data/SchemaFormatType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# SchemaFormatType Properties
+
 ## 1. Table of SchemaFormatType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -92,27 +122,27 @@ Used to describe the type of schema formats.
 * The table below shows all 19 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--SchemaFormatType:`|Code|Name|NameAlias[].AliasName|Description|AttributionAuthority|AttributionPublication|Source|CommitDate|AttributionRevision|
-|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|CWLS%20LAS2|CWLS LAS2|CWLS LAS2|LAS 2|Log ASCII Standard version 2.0|CWLS|https://www.cwls.org/wp-content/uploads/2014/09/LAS_20_Update_Jan2014.pdf|Workbook Published/SchemaFormatType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|2014-01-01 00:00:00|
-|CWLS%20LAS3|CWLS LAS3|CWLS LAS3|LAS 3|Log ASCII Standard version 3.0|CWLS|https://www.cwls.org/wp-content/uploads/2014/09/LAS_3_File_Structure.pdf|Workbook Published/SchemaFormatType.1.0.0.xlsx; commit SHA 2a4694e4.|2021-08-16T07:46:09+02:00|2000-06-06 00:00:00|
-|Energistics.WITSML.v1.3|Energistics.WITSML.v1.3|Energistics WITSML v1.3|WITSML v1.3.x, <br>WITSML v1.3.1.1, <br>WITSML 1.3, <br>WITSML 1.3.1.1|Energistics WITSML Standard version 1.3.x for specifying and exchanging data for wells and well-related operations and objects, such as drilling, logging and mud logging|Energistics|http://w3.energistics.org/schema/witsml_v1.3.1.1_data/doc/WITSML_Schema_docu.htm http://w3.energistics.org/schema/witsml_v1.3.1_data/doc/WITSML_Schema_docu.htm|Workbook Published/SchemaFormatType.1.0.0.xlsx; commit SHA 293f2745.|2022-03-17T15:49:08+01:00|v1.3 2007|
-|Energistics.WITSML.v1.4|Energistics.WITSML.v1.4|Energistics WITSML v1.4|WITSML v1.4.x, <br>WITSML v1.4.1.1, <br>WITSML 1.4, <br>WITSML 1.4.1.1|Energistics WITSML Standard version 1.4.x for specifying and exchanging data for wells and well-related operations and objects, such as drilling, logging and mud logging|Energistics|http://w3.energistics.org/schema/witsml_v1.4.1_data/doc/witsml_schema_overview.html http://w3.energistics.org/schema/witsml_v1.4.0_data/index_witsml_schema.html|Workbook Published/SchemaFormatType.1.0.0.xlsx; commit SHA 293f2745.|2022-03-17T15:49:08+01:00|v1.4 2014|
-|Energistics.WITSML.v2.0|Energistics.WITSML.v2.0|Energistics WITSML v2.0|WITSML v2.0, <br>WITSML 2.0|Energistics WITSML Standard version 2.0 for specifying and exchanging data for wells and well-related operations and objects, such as drilling, logging and mud logging|Energistics|http://w3.energistics.org/energyML/data/witsml/v2.0/doc/witsml_schema_overview.html|Workbook Published/SchemaFormatType.1.0.0.xlsx; commit SHA 293f2745.|2022-03-17T15:49:08+01:00|v2.0 2016|
-|Energistics.WITSML.v2.1|Energistics.WITSML.v2.1|Energistics WITSML v2.1|WITSML v2.1, <br>WITSML 2.1|Energistics WITSML Standard version 2.1 for specifying and exchanging data for wells and well-related operations and objects, such as drilling, logging and mud logging|Energistics|https://www.energistics.org/release-candidate/|Workbook Published/SchemaFormatType.1.0.0.xlsx; commit SHA 293f2745.|2022-03-17T15:49:08+01:00|Not published yet.|
-|Esri.ShapeFile|Esri.ShapeFile|Esri Shapefile|None|The format specification for Esri shape files, a vector data format for geographic information systems.|Esri|https://www.esri.com/content/dam/esrisites/sitecore-archive/Files/Pdfs/library/whitepapers/pdfs/shapefile.pdf|Workbook Published/SchemaFormatType.1.0.0.xlsx; commit SHA 2a4694e4.|2021-08-16T07:46:09+02:00|ESRI Shapefile Technical Description, July 1998|
-|GeoJSON.FeatureCollection|GeoJSON.FeatureCollection|GeoJSON.FeatureCollection|None|The format definition for GeoJSON FeatureCollection as JSON schema for draft-07: https://geojson.org/schema/FeatureCollection.json.|geojson.org|https://geojson.org/schema/FeatureCollection.json|Workbook Published/SchemaFormatType.1.0.0.xlsx; commit SHA 2a4694e4.|2021-08-16T07:46:09+02:00|-|
-|Image.JPEG|Image.JPEG|JPEG Image|jpg, <br>JPG, <br>jpeg, <br>JPEG, <br>jif, <br>JIF|The most widely used digital image format using a lossy compression method introduced by the Joint Photography Experts Group in 1992.|-|http://www.jpeg.org/jpeg/|Workbook Published/SchemaFormatType.1.0.0.xlsx; commit SHA 2a4694e4.|2021-08-16T07:46:09+02:00|JPEG 1, 1994|
-|Image.OGC.TIFF|Image.OGC.TIFF|OGC TIFF Image|None|The tagged image file format (TIFF), which includes embedded OGC standard metadata for the geo-reference. OGC GeoTIFF is the OSDU preferred format for GeoTIFF.|OGC|https://www.ogc.org/standards/geotiff|Workbook Published/SchemaFormatType.1.0.0.xlsx; commit SHA 2a4694e4.|2021-08-16T07:46:09+02:00|OGC GeoTIFF 1.1 2019-09-14|
-|Image.PNG|Image.PNG|PNG Image|png, <br>PNG|PNG, portable network graphics, is a raster-graphics file format that supports lossless data compression. PNG was developed as an improved, non-patented replacement for Graphics Interchange Format (GIF).|-|https://www.rfc-editor.org/info/rfc2083|Workbook Published/SchemaFormatType.1.0.0.xlsx; commit SHA 2a4694e4.|2021-08-16T07:46:09+02:00|PNG Version 1.0, 1997-06|
-|Image.TIFF|Image.TIFF|TIFF Image|tif, <br>tiff, <br>TIF, <br>TIFF|The format of a tagged image file (TIFF).|-|https://www.adobe.io/content/dam/udp/en/open/standards/tiff/TIFF6.pdf|Workbook Published/SchemaFormatType.1.0.0.xlsx; commit SHA 2a4694e4.|2021-08-16T07:46:09+02:00|TIFF Revision 6.0, 1992-06-03|
-|IOGP%20P1%2F11|IOGP P1/11|IOGP P1/11|P1/11|Seismic line navigation format P1/11.|IOGP|https://www.iogp.org/bookstore/product/ogp-p111-geophysical-position-data-exchange-format/|Workbook Published/SchemaFormatType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|2012-11-01 00:00:00|
-|IOGP%20P6%2F11|IOGP P6/11|IOGP P6/11|P6/11|Seismic bin grid exchange format.|IOGP|https://www.iogp.org/bookstore/product/ogp-p611-seismic-bin-grid-data-exchange-format/|Workbook Published/SchemaFormatType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|2017-07-01 00:00:00|
-|PDF|PDF|Portable Document Format|PDF, <br>pdf|Portable Document Format (PDF), standardized as ISO 32000, is a file format developed by Adobe in 1993 to present documents, including text formatting and images, in a manner independent of application software, hardware, and operating systems.|Adobe|www.iso.org/standard/75839.html|Workbook Published/SchemaFormatType.1.0.0.xlsx; commit SHA 2a4694e4.|2021-08-16T07:46:09+02:00|ISO 32000-2:2020, December 2020|
-|SEG-D|SEG-D|SEG-D|SEGD|A digital field tape format developed by the Society of Exploration Geophysicists (SEG). It is an open standard, and is controlled by the SEG Technical Standards Committee, a non-profit organization. The value SEG-D does not imply a specific revision of the SEG-D standard.|SEG|https://library.seg.org/seg-technical-standards|Workbook Published/SchemaFormatType.1.0.0.xlsx; commit SHA 5f5763b9.|2022-06-15T20:21:07+02:00|1975-|
-|SEG-Y|SEG-Y|SEG-Y|SEGY|The SEG-Y file format is one of several standards developed by the Society of Exploration Geophysicists (SEG) for storing geophysical data. It is an open standard, and is controlled by the SEG Technical Standards Committee, a non-profit organization. The value SEG-Y does not imply a specific revision of the SEG-Y standard.|SEG|https://library.seg.org/seg-technical-standards|Workbook Published/SchemaFormatType.1.0.0.xlsx; commit SHA 5f5763b9.|2022-06-15T20:21:07+02:00|1975-|
-|UKOOA%20P1%2F84|UKOOA P1/84|UKOOA P1/84|P1/84|Seismic line navigation format P1/84.|UKOOA|https://32zn56499nov99m251h4e9t8-wpengine.netdna-ssl.com/wp-content/uploads/2016/12/UKOOA_P184.pdf|Workbook Published/SchemaFormatType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|-|
-|UKOOA%20P1%2F90|UKOOA P1/90|UKOOA P1/90|P1/90|Seismic line navigation format P1/90.|UKOOA|https://www.iogp.org/wp-content/uploads/2016/12/P1.pdf|Workbook Published/SchemaFormatType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|1990-06-28 00:00:00|
+|`id` with prefix `namespace:reference-data--SchemaFormatType:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|AttributionPublication|Source|CommitDate|AttributionRevision|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|CWLS%20LAS2|CWLS LAS2|CWLS LAS2|-|Log ASCII Standard version 2.0|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"LAS&nbsp;2"<br>&nbsp;&nbsp;}<br>]|CWLS|https://www.cwls.org/wp-content/uploads/2014/09/LAS_20_Update_Jan2014.pdf|Workbook Published/SchemaFormatType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|2014-01-01 00:00:00|
+|CWLS%20LAS3|CWLS LAS3|CWLS LAS3|-|Log ASCII Standard version 3.0|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"LAS&nbsp;3"<br>&nbsp;&nbsp;}<br>]|CWLS|https://www.cwls.org/wp-content/uploads/2014/09/LAS_3_File_Structure.pdf|Workbook Published/SchemaFormatType.1.0.0.xlsx; commit SHA 2a4694e4.|2021-08-16T07:46:09+02:00|2000-06-06 00:00:00|
+|Energistics.WITSML.v1.3|Energistics.WITSML.v1.3|Energistics WITSML v1.3|-|Energistics WITSML Standard version 1.3.x for specifying and exchanging data for wells and well-related operations and objects, such as drilling, logging and mud logging|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"WITSML&nbsp;v1.3.x"<br>&nbsp;&nbsp;},<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"WITSML&nbsp;v1.3.1.1"<br>&nbsp;&nbsp;},<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"WITSML&nbsp;1.3"<br>&nbsp;&nbsp;},<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"WITSML&nbsp;1.3.1.1"<br>&nbsp;&nbsp;}<br>]|Energistics|http://w3.energistics.org/schema/witsml_v1.3.1.1_data/doc/WITSML_Schema_docu.htm http://w3.energistics.org/schema/witsml_v1.3.1_data/doc/WITSML_Schema_docu.htm|Workbook Published/SchemaFormatType.1.0.0.xlsx; commit SHA 293f2745.|2022-03-17T15:49:08+01:00|v1.3 2007|
+|Energistics.WITSML.v1.4|Energistics.WITSML.v1.4|Energistics WITSML v1.4|-|Energistics WITSML Standard version 1.4.x for specifying and exchanging data for wells and well-related operations and objects, such as drilling, logging and mud logging|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"WITSML&nbsp;v1.4.x"<br>&nbsp;&nbsp;},<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"WITSML&nbsp;v1.4.1.1"<br>&nbsp;&nbsp;},<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"WITSML&nbsp;1.4"<br>&nbsp;&nbsp;},<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"WITSML&nbsp;1.4.1.1"<br>&nbsp;&nbsp;}<br>]|Energistics|http://w3.energistics.org/schema/witsml_v1.4.1_data/doc/witsml_schema_overview.html http://w3.energistics.org/schema/witsml_v1.4.0_data/index_witsml_schema.html|Workbook Published/SchemaFormatType.1.0.0.xlsx; commit SHA 293f2745.|2022-03-17T15:49:08+01:00|v1.4 2014|
+|Energistics.WITSML.v2.0|Energistics.WITSML.v2.0|Energistics WITSML v2.0|-|Energistics WITSML Standard version 2.0 for specifying and exchanging data for wells and well-related operations and objects, such as drilling, logging and mud logging|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"WITSML&nbsp;v2.0"<br>&nbsp;&nbsp;},<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"WITSML&nbsp;2.0"<br>&nbsp;&nbsp;}<br>]|Energistics|http://w3.energistics.org/energyML/data/witsml/v2.0/doc/witsml_schema_overview.html|Workbook Published/SchemaFormatType.1.0.0.xlsx; commit SHA 293f2745.|2022-03-17T15:49:08+01:00|v2.0 2016|
+|Energistics.WITSML.v2.1|Energistics.WITSML.v2.1|Energistics WITSML v2.1|-|Energistics WITSML Standard version 2.1 for specifying and exchanging data for wells and well-related operations and objects, such as drilling, logging and mud logging|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"WITSML&nbsp;v2.1"<br>&nbsp;&nbsp;},<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"WITSML&nbsp;2.1"<br>&nbsp;&nbsp;}<br>]|Energistics|https://www.energistics.org/release-candidate/|Workbook Published/SchemaFormatType.1.0.0.xlsx; commit SHA 293f2745.|2022-03-17T15:49:08+01:00|Not published yet.|
+|Esri.ShapeFile|Esri.ShapeFile|Esri Shapefile|-|The format specification for Esri shape files, a vector data format for geographic information systems.|-|Esri|https://www.esri.com/content/dam/esrisites/sitecore-archive/Files/Pdfs/library/whitepapers/pdfs/shapefile.pdf|Workbook Published/SchemaFormatType.1.0.0.xlsx; commit SHA 2a4694e4.|2021-08-16T07:46:09+02:00|ESRI Shapefile Technical Description, July 1998|
+|GeoJSON.FeatureCollection|GeoJSON.FeatureCollection|GeoJSON.FeatureCollection|-|The format definition for GeoJSON FeatureCollection as JSON schema for draft-07: https://geojson.org/schema/FeatureCollection.json.|-|geojson.org|https://geojson.org/schema/FeatureCollection.json|Workbook Published/SchemaFormatType.1.0.0.xlsx; commit SHA 2a4694e4.|2021-08-16T07:46:09+02:00|-|
+|Image.JPEG|Image.JPEG|JPEG Image|-|The most widely used digital image format using a lossy compression method introduced by the Joint Photography Experts Group in 1992.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"jpg"<br>&nbsp;&nbsp;},<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"JPG"<br>&nbsp;&nbsp;},<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"jpeg"<br>&nbsp;&nbsp;},<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"JPEG"<br>&nbsp;&nbsp;},<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"jif"<br>&nbsp;&nbsp;},<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"JIF"<br>&nbsp;&nbsp;}<br>]|-|http://www.jpeg.org/jpeg/|Workbook Published/SchemaFormatType.1.0.0.xlsx; commit SHA 2a4694e4.|2021-08-16T07:46:09+02:00|JPEG 1, 1994|
+|Image.OGC.TIFF|Image.OGC.TIFF|OGC TIFF Image|-|The tagged image file format (TIFF), which includes embedded OGC standard metadata for the geo-reference. OGC GeoTIFF is the OSDU preferred format for GeoTIFF.|-|OGC|https://www.ogc.org/standards/geotiff|Workbook Published/SchemaFormatType.1.0.0.xlsx; commit SHA 2a4694e4.|2021-08-16T07:46:09+02:00|OGC GeoTIFF 1.1 2019-09-14|
+|Image.PNG|Image.PNG|PNG Image|-|PNG, portable network graphics, is a raster-graphics file format that supports lossless data compression. PNG was developed as an improved, non-patented replacement for Graphics Interchange Format (GIF).|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"png"<br>&nbsp;&nbsp;},<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"PNG"<br>&nbsp;&nbsp;}<br>]|-|https://www.rfc-editor.org/info/rfc2083|Workbook Published/SchemaFormatType.1.0.0.xlsx; commit SHA 2a4694e4.|2021-08-16T07:46:09+02:00|PNG Version 1.0, 1997-06|
+|Image.TIFF|Image.TIFF|TIFF Image|-|The format of a tagged image file (TIFF).|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"tif"<br>&nbsp;&nbsp;},<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"tiff"<br>&nbsp;&nbsp;},<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"TIF"<br>&nbsp;&nbsp;},<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"TIFF"<br>&nbsp;&nbsp;}<br>]|-|https://www.adobe.io/content/dam/udp/en/open/standards/tiff/TIFF6.pdf|Workbook Published/SchemaFormatType.1.0.0.xlsx; commit SHA 2a4694e4.|2021-08-16T07:46:09+02:00|TIFF Revision 6.0, 1992-06-03|
+|IOGP%20P1%2F11|IOGP P1/11|IOGP P1/11|-|Seismic line navigation format P1/11.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"P1/11"<br>&nbsp;&nbsp;}<br>]|IOGP|https://www.iogp.org/bookstore/product/ogp-p111-geophysical-position-data-exchange-format/|Workbook Published/SchemaFormatType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|2012-11-01 00:00:00|
+|IOGP%20P6%2F11|IOGP P6/11|IOGP P6/11|-|Seismic bin grid exchange format.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"P6/11"<br>&nbsp;&nbsp;}<br>]|IOGP|https://www.iogp.org/bookstore/product/ogp-p611-seismic-bin-grid-data-exchange-format/|Workbook Published/SchemaFormatType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|2017-07-01 00:00:00|
+|PDF|PDF|Portable Document Format|-|Portable Document Format (PDF), standardized as ISO 32000, is a file format developed by Adobe in 1993 to present documents, including text formatting and images, in a manner independent of application software, hardware, and operating systems.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"PDF"<br>&nbsp;&nbsp;},<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"pdf"<br>&nbsp;&nbsp;}<br>]|Adobe|www.iso.org/standard/75839.html|Workbook Published/SchemaFormatType.1.0.0.xlsx; commit SHA 2a4694e4.|2021-08-16T07:46:09+02:00|ISO 32000-2:2020, December 2020|
+|SEG-D|SEG-D|SEG-D|-|A digital field tape format developed by the Society of Exploration Geophysicists (SEG). It is an open standard, and is controlled by the SEG Technical Standards Committee, a non-profit organization. The value SEG-D does not imply a specific revision of the SEG-D standard.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"SEGD"<br>&nbsp;&nbsp;}<br>]|SEG|https://library.seg.org/seg-technical-standards|Workbook Published/SchemaFormatType.1.0.0.xlsx; commit SHA 5f5763b9.|2022-06-15T20:21:07+02:00|1975-|
+|SEG-Y|SEG-Y|SEG-Y|-|The SEG-Y file format is one of several standards developed by the Society of Exploration Geophysicists (SEG) for storing geophysical data. It is an open standard, and is controlled by the SEG Technical Standards Committee, a non-profit organization. The value SEG-Y does not imply a specific revision of the SEG-Y standard.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"SEGY"<br>&nbsp;&nbsp;}<br>]|SEG|https://library.seg.org/seg-technical-standards|Workbook Published/SchemaFormatType.1.0.0.xlsx; commit SHA 5f5763b9.|2022-06-15T20:21:07+02:00|1975-|
+|UKOOA%20P1%2F84|UKOOA P1/84|UKOOA P1/84|-|Seismic line navigation format P1/84.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"P1/84"<br>&nbsp;&nbsp;}<br>]|UKOOA|https://32zn56499nov99m251h4e9t8-wpengine.netdna-ssl.com/wp-content/uploads/2016/12/UKOOA_P184.pdf|Workbook Published/SchemaFormatType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|-|
+|UKOOA%20P1%2F90|UKOOA P1/90|UKOOA P1/90|-|Seismic line navigation format P1/90.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"P1/90"<br>&nbsp;&nbsp;}<br>]|UKOOA|https://www.iogp.org/wp-content/uploads/2016/12/P1.pdf|Workbook Published/SchemaFormatType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|1990-06-28 00:00:00|
 
 
  
@@ -124,6 +154,9 @@ Used to describe the type of schema formats.
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractDataset.1.0.0](../abstract/AbstractDataset.1.0.0.md) | SchemaFormatTypeID | one |  |
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericDataset.1.0.0](../manifest/GenericDataset.1.0.0.md) | SchemaFormatTypeID | one |  |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
@@ -131,17 +164,9 @@ Used to describe the type of schema formats.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
-# E-R Diagram SchemaFormatType
- 
-![SchemaFormatType.1.0.0](../_diagrams/reference-data/SchemaFormatType.1.0.0.png)
- 
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
- 
+
 # About the Report
- 
+
 The report presents the un-wrapped schema, i.e. any schema fragment inclusions are chased and included. The nested structure of the schema is represented by a "." notation. Example:
 ```
 {
@@ -152,13 +177,13 @@ The report presents the un-wrapped schema, i.e. any schema fragment inclusions a
 ```
 This results into the "Cumulative Name" `PropertyBlock.NestedProperty`.
 The documentation of the `PropertyBlock` object will appear in _italic_.
- 
+
 DEPRECATED properties or sub-structures are marked with ~~strike through text~~.
- 
+
 Arrays are indicated in "Cumulative Name" by `[]`.
- 
+
 In some places the schema uses the `oneOf` JSON schema keyword. The array members represent schema options or alternatives. Only one option is realized in a specific record. For the documentation the alternatives are listed in the "Parent Type" column with the `oneOf[n]` label; "n" represents the running number of the option in the `oneOf` array.
- 
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

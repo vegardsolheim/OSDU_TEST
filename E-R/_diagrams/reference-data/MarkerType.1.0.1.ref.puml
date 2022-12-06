@@ -1,0 +1,40 @@
+@startuml
+hide methods
+skinparam groupInheritance 2
+skinparam class {
+    ArrowColor Black
+    BorderColor Black
+    BackgroundColor<<master-data>> LightSalmon
+    BackgroundColor<<work-product-component>> Gold
+    BackgroundColor<<abstract>> LightSteelBlue
+    BackgroundColor<<dataset>> Ivory
+    BackgroundColor<<reference-data>> Turquoise
+    BackgroundColor<<Abstraction>> LightSkyBlue
+    BackgroundColor<<error>> Red
+    BackgroundColor<<Activity>> LightSkyBlue
+    BackgroundColor<<ReferenceType>> LightSkyBlue
+    BackgroundColor<<WorkProductComponent>> LightSkyBlue
+    BackgroundColor<<Project>> LightSkyBlue
+    BackgroundColor<<File>> LightSkyBlue
+    BackgroundColor<<FileCollection>> LightSkyBlue
+    BackgroundColor<<MasterData>> LightSkyBlue
+    BackgroundColor<<nested array>> WhiteSmoke
+    BackgroundColor<<nested>> WhiteSmoke
+    packageStyle rectangle
+}
+package "MarkerType Referenced-by View" <<rectangle>>
+{
+class "<size:16>MarkerType</size>" as MarkerType <<reference-data>>
+left to right direction
+class "MarkerType" <<reference-data>>
+package "work-product-component Entities" as WorkProductComponent <<frame>>
+{
+class "WellboreMarkerSet" <<work-product-component>> {
+Markers[].MarkerTypeID
+}
+}
+"WorkProductComponent" -->  "MarkerType" 
+abstract "AbstractReferenceType" <<Abstraction>>
+"MarkerType" -right-|>  "AbstractReferenceType"
+}
+@enduml

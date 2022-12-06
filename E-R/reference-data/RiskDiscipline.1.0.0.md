@@ -17,6 +17,36 @@ Organisational unit accountable for maintaining appropriate focus on a risk and 
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams RiskDiscipline
+
+
+## Outgoing Relationships for RiskDiscipline
+
+![RiskDiscipline](../_diagrams/reference-data/RiskDiscipline.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## RiskDiscipline Referenced by other Entities
+
+![RiskDiscipline](../_diagrams/reference-data/RiskDiscipline.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# RiskDiscipline Properties
+
 ## 1. Table of RiskDiscipline System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -102,20 +132,20 @@ Organisational unit accountable for maintaining appropriate focus on a risk and 
 * The table below shows all 12 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--RiskDiscipline:`|Code|Name|Description|AttributionAuthority|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|
-|CEM|CEM|Cementing|discipline with specific expertise in wellbore cement and cementing operations|OSDU|Workbook Published/RiskDiscipline.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|DIRLWD|DIRLWD|Well Placement|discipline with specific expertise in placement of the wellbore in 3d space and formation measurement/logging while drilling|OSDU|Workbook Published/RiskDiscipline.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|EVAL|EVAL|Formation Evaluation|Discipline with specific expertise in downhole formation measurement, sampling and evaluation|OSDU|Workbook Published/RiskDiscipline.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|FLUID|FLUID|Drilling Fluids|discipline with specific expertise in the fluids used during wellbore construction and interventions|OSDU|Workbook Published/RiskDiscipline.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|GEOL|GEOL|Geology|discipline with specific expertise in wellbore geology|OSDU|Workbook Published/RiskDiscipline.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|GEOMAT|GEOMAT|Geomatics|discipline with specific expertise in geomatics|OSDU|Workbook Published/RiskDiscipline.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|GEOMECH|GEOMECH|Geomechanics|discipline with specific expertise in wellbore stability and geomechanics|OSDU|Workbook Published/RiskDiscipline.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|LEGAL|LEGAL|Legal|discipline with specific expertise in legal matters|OSDU|Workbook Published/RiskDiscipline.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|LOGIST|LOGIST|Logistics|discipline with specific expertise in logistics|OSDU|Workbook Published/RiskDiscipline.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|MLOG|MLOG|Mud Logging|discipline with specific expertise in surface data logging and rock cuttings sample analysis|OSDU|Workbook Published/RiskDiscipline.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|PP|PP|Pore Pressure|discipline with specific expertise in formation pressures and their management|OSDU|Workbook Published/RiskDiscipline.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|SCHAIN|SCHAIN|Supply Chain|discipline with specific expertise in supply chain|OSDU|Workbook Published/RiskDiscipline.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|`id` with prefix `namespace:reference-data--RiskDiscipline:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|CEM|CEM|Cementing|-|discipline with specific expertise in wellbore cement and cementing operations|OSDU|Workbook Published/RiskDiscipline.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|DIRLWD|DIRLWD|Well Placement|-|discipline with specific expertise in placement of the wellbore in 3d space and formation measurement/logging while drilling|OSDU|Workbook Published/RiskDiscipline.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|EVAL|EVAL|Formation Evaluation|-|Discipline with specific expertise in downhole formation measurement, sampling and evaluation|OSDU|Workbook Published/RiskDiscipline.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|FLUID|FLUID|Drilling Fluids|-|discipline with specific expertise in the fluids used during wellbore construction and interventions|OSDU|Workbook Published/RiskDiscipline.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|GEOL|GEOL|Geology|-|discipline with specific expertise in wellbore geology|OSDU|Workbook Published/RiskDiscipline.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|GEOMAT|GEOMAT|Geomatics|-|discipline with specific expertise in geomatics|OSDU|Workbook Published/RiskDiscipline.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|GEOMECH|GEOMECH|Geomechanics|-|discipline with specific expertise in wellbore stability and geomechanics|OSDU|Workbook Published/RiskDiscipline.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|LEGAL|LEGAL|Legal|-|discipline with specific expertise in legal matters|OSDU|Workbook Published/RiskDiscipline.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|LOGIST|LOGIST|Logistics|-|discipline with specific expertise in logistics|OSDU|Workbook Published/RiskDiscipline.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|MLOG|MLOG|Mud Logging|-|discipline with specific expertise in surface data logging and rock cuttings sample analysis|OSDU|Workbook Published/RiskDiscipline.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|PP|PP|Pore Pressure|-|discipline with specific expertise in formation pressures and their management|OSDU|Workbook Published/RiskDiscipline.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|SCHAIN|SCHAIN|Supply Chain|-|discipline with specific expertise in supply chain|OSDU|Workbook Published/RiskDiscipline.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
 
 
  
@@ -126,6 +156,9 @@ Organisational unit accountable for maintaining appropriate focus on a risk and 
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
@@ -133,17 +166,9 @@ Organisational unit accountable for maintaining appropriate focus on a risk and 
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
-# E-R Diagram RiskDiscipline
- 
-![RiskDiscipline.1.0.0](../_diagrams/reference-data/RiskDiscipline.1.0.0.png)
- 
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
- 
+
 # About the Report
- 
+
 The report presents the un-wrapped schema, i.e. any schema fragment inclusions are chased and included. The nested structure of the schema is represented by a "." notation. Example:
 ```
 {
@@ -154,13 +179,13 @@ The report presents the un-wrapped schema, i.e. any schema fragment inclusions a
 ```
 This results into the "Cumulative Name" `PropertyBlock.NestedProperty`.
 The documentation of the `PropertyBlock` object will appear in _italic_.
- 
+
 DEPRECATED properties or sub-structures are marked with ~~strike through text~~.
- 
+
 Arrays are indicated in "Cumulative Name" by `[]`.
- 
+
 In some places the schema uses the `oneOf` JSON schema keyword. The array members represent schema options or alternatives. Only one option is realized in a specific record. For the documentation the alternatives are listed in the "Parent Type" column with the `oneOf[n]` label; "n" represents the running number of the option in the `oneOf` array.
- 
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

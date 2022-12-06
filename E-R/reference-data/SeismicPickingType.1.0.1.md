@@ -9,7 +9,7 @@ The method that is used to make the seismic picks.
 * Schema status: PUBLISHED
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
-* **Migration Guide** [`osdu:wks:reference-data--SeismicPickingType:1.0.0` &rarr; `osdu:wks:reference-data--SeismicPickingType:1.0.1`](../../Guides/MigrationGuides/M13/SeismicPickingType.1.0.0.md)
+* **Migration Guide (M13)** [`osdu:wks:reference-data--SeismicPickingType:1.0.0` &rarr; `osdu:wks:reference-data--SeismicPickingType:1.0.1`](../../Guides/MigrationGuides/M13/SeismicPickingType.1.0.0.md)
 * Link to &rarr; [Authoring Schema SeismicPickingType.1.0.1.json](../../Authoring/reference-data/SeismicPickingType.1.0.1.json)
 * Link to &rarr; [Generated Schema SeismicPickingType.1.0.1.json](../../Generated/reference-data/SeismicPickingType.1.0.1.json)
 * Link to &rarr; [Community Schema Registration Resource SeismicPickingType.1.0.1.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//reference-data/SeismicPickingType.1.0.1.json)
@@ -17,6 +17,36 @@ The method that is used to make the seismic picks.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams SeismicPickingType
+
+
+## Outgoing Relationships for SeismicPickingType
+
+![SeismicPickingType](../_diagrams/reference-data/SeismicPickingType.1.0.1.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## SeismicPickingType Referenced by other Entities
+
+![SeismicPickingType](../_diagrams/reference-data/SeismicPickingType.1.0.1.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# SeismicPickingType Properties
+
 ## 1. Table of SeismicPickingType System Properties (Version 1.0.1)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -93,14 +123,14 @@ The method that is used to make the seismic picks.
 * The table below shows all 6 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--SeismicPickingType:`|Code|Name|Description|AttributionAuthority|AttributionPublication|Source|CommitDate|InactiveIndicator|
-|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|Automatic|Automatic|Automatic|Automatic timing of a seismic event along a section or throughout a volume based on specifying a seed point to indicate the event to be picked|OSDU|https://wiki.seg.org|Workbook Published/SeismicPickingType.1.0.1.xlsx; commit SHA 4bab5ae7.|2022-06-25T15:58:03+02:00|-|
-|Autotracked|~~Autotracked~~|~~Autotracked~~|~~DEPRECATED: Please use Code=&quot;Automatic&quot; with Name=&quot;Automatic&quot; instead. Seismic picking performed using autotracking method~~|~~OSDU~~|~~-~~|~~Workbook Published/SeismicPickingType.1.0.1.xlsx; commit SHA 4bab5ae7.~~|~~2022-06-25T15:58:03+02:00~~|~~True~~|
-|InterpolatedSeed|~~InterpolatedSeed~~|~~Interpolated Seed~~|~~DEPRECATED: Please use Code=&quot;Mixed&quot; with Name=&quot;Mixed&quot; instead. Interpolated Seed used as Seismic picking method~~|~~-~~|~~-~~|~~Workbook Published/SeismicPickingType.1.0.1.xlsx; commit SHA 4bab5ae7.~~|~~2022-06-25T15:58:03+02:00~~|~~True~~|
-|Manual|Manual|Manual|An event selected on a seismic record by a user|PPDM Members|https://wiki.seg.org|Workbook Published/SeismicPickingType.1.0.1.xlsx; commit SHA 4bab5ae7.|2022-06-25T15:58:03+02:00|-|
-|Mixed|Mixed|Mixed|Seismic picking method used mixed methods|OSDU|https://wiki.seg.org|Workbook Published/SeismicPickingType.1.0.1.xlsx; commit SHA 4bab5ae7.|2022-06-25T15:58:03+02:00|-|
-|PrimarySeed|~~PrimarySeed~~|~~Primary Seed~~|~~DEPRECATED: Please use Code=&quot;Automatic&quot; with Name=&quot;Automatic&quot; instead. Primary Seed used as Seismic picking method~~|~~OSDU~~|~~-~~|~~Workbook Published/SeismicPickingType.1.0.1.xlsx; commit SHA 4bab5ae7.~~|~~2022-06-25T15:58:03+02:00~~|~~True~~|
+|`id` with prefix `namespace:reference-data--SeismicPickingType:`|Code|Name|Alias|Description|AttributionAuthority|AttributionPublication|Source|CommitDate|InactiveIndicator|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|Automatic|Automatic|Automatic|-|Automatic timing of a seismic event along a section or throughout a volume based on specifying a seed point to indicate the event to be picked|OSDU|https://wiki.seg.org|Workbook Published/SeismicPickingType.1.0.1.xlsx; commit SHA 4bab5ae7.|2022-06-25T15:58:03+02:00|-|
+|Autotracked|~~Autotracked~~|~~Autotracked~~|~~-~~|~~DEPRECATED: Please use Code=&quot;Automatic&quot; with Name=&quot;Automatic&quot; instead. Seismic picking performed using autotracking method~~|~~OSDU~~|~~-~~|~~Workbook Published/SeismicPickingType.1.0.1.xlsx; commit SHA 4bab5ae7.~~|~~2022-06-25T15:58:03+02:00~~|~~True~~|
+|InterpolatedSeed|~~InterpolatedSeed~~|~~Interpolated Seed~~|~~-~~|~~DEPRECATED: Please use Code=&quot;Mixed&quot; with Name=&quot;Mixed&quot; instead. Interpolated Seed used as Seismic picking method~~|~~-~~|~~-~~|~~Workbook Published/SeismicPickingType.1.0.1.xlsx; commit SHA 4bab5ae7.~~|~~2022-06-25T15:58:03+02:00~~|~~True~~|
+|Manual|Manual|Manual|-|An event selected on a seismic record by a user|PPDM Members|https://wiki.seg.org|Workbook Published/SeismicPickingType.1.0.1.xlsx; commit SHA 4bab5ae7.|2022-06-25T15:58:03+02:00|-|
+|Mixed|Mixed|Mixed|-|Seismic picking method used mixed methods|OSDU|https://wiki.seg.org|Workbook Published/SeismicPickingType.1.0.1.xlsx; commit SHA 4bab5ae7.|2022-06-25T15:58:03+02:00|-|
+|PrimarySeed|~~PrimarySeed~~|~~Primary Seed~~|~~-~~|~~DEPRECATED: Please use Code=&quot;Automatic&quot; with Name=&quot;Automatic&quot; instead. Primary Seed used as Seismic picking method~~|~~OSDU~~|~~-~~|~~Workbook Published/SeismicPickingType.1.0.1.xlsx; commit SHA 4bab5ae7.~~|~~2022-06-25T15:58:03+02:00~~|~~True~~|
 
 
  
@@ -111,6 +141,9 @@ The method that is used to make the seismic picks.
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [FaultSystem.1.0.0](../work-product-component/FaultSystem.1.0.0.md) | SeismicPickingTypeID | one |  |
 | Referred to by | [FaultSystem.1.0.0](../work-product-component/FaultSystem.1.0.0.md) | Faults[].SeismicPickingTypeID | many (as array) |  |
 | Referred to by | [FaultSystem.1.1.0](../work-product-component/FaultSystem.1.1.0.md) | SeismicPickingTypeID | one |  |
@@ -126,17 +159,9 @@ The method that is used to make the seismic picks.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
-# E-R Diagram SeismicPickingType
- 
-![SeismicPickingType.1.0.1](../_diagrams/reference-data/SeismicPickingType.1.0.1.png)
- 
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
- 
+
 # About the Report
- 
+
 The report presents the un-wrapped schema, i.e. any schema fragment inclusions are chased and included. The nested structure of the schema is represented by a "." notation. Example:
 ```
 {
@@ -147,13 +172,13 @@ The report presents the un-wrapped schema, i.e. any schema fragment inclusions a
 ```
 This results into the "Cumulative Name" `PropertyBlock.NestedProperty`.
 The documentation of the `PropertyBlock` object will appear in _italic_.
- 
+
 DEPRECATED properties or sub-structures are marked with ~~strike through text~~.
- 
+
 Arrays are indicated in "Cumulative Name" by `[]`.
- 
+
 In some places the schema uses the `oneOf` JSON schema keyword. The array members represent schema options or alternatives. Only one option is realized in a specific record. For the documentation the alternatives are listed in the "Parent Type" column with the `oneOf[n]` label; "n" represents the running number of the option in the `oneOf` array.
- 
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

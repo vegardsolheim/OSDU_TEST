@@ -246,7 +246,7 @@
     "AreaCalculated": 12345.6,
     "AreaNominal": 12345.6,
     "ShotpointIncrementDistance": 12345.6,
-    "EnergySourceTypeID": "namespace:reference-data--SeismicEnergySourceType:Airgun:",
+    "EnergySourceTypeID": "namespace:reference-data--SeismicEnergySourceType:AirGun:",
     "SourceArrayCount": 2,
     "SourceArraySeparationDistance": 12345.6,
     "SampleInterval": 12345.6,

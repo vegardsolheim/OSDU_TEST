@@ -184,6 +184,14 @@
     * [Appendix C.9.1 Fragments included by `$ref`](Chapters/92-Proposals.md#appendix-c91-fragments-included-by-$ref)
     * [Appendix C.9.2 Composition by Nesting](Chapters/92-Proposals.md#appendix-c92-composition-by-nesting)
     * [Appendix C.9.3 Schema Fragment Versioning, Updates](Chapters/92-Proposals.md#appendix-c93-schema-fragment-versioning-updates)
+  * [Appendix C.10 Dictionaries](Chapters/92-Proposals.md#appendix-c10-dictionaries)
+  * [Appendix C.11 Special Cases, Tricks](Chapters/92-Proposals.md#appendix-c11-special-cases-tricks)
+    * [Appendix C.11.1 `pattern`](Chapters/92-Proposals.md#appendix-c111-pattern)
+    * [Appendix C.11.2 `enum`](Chapters/92-Proposals.md#appendix-c112-enum)
+    * [Appendix C.11.3 `additionalProperties`](Chapters/92-Proposals.md#appendix-c113-additionalproperties)
+  * [Appendix C.12 Deprecation](Chapters/92-Proposals.md#appendix-c12-deprecation)
+    * [Appendix C.12.1 Property Deprecation](Chapters/92-Proposals.md#appendix-c121-property-deprecation)
+    * [Appendix C.12.2 Entity Type Deprecation](Chapters/92-Proposals.md#appendix-c122-entity-type-deprecation)
 * [Appendix D OSDU Schemas](Chapters/93-OSDU-Schemas.md#appendix-d-osdu-schemas)
   * [Appendix D.1 Basics](Chapters/93-OSDU-Schemas.md#appendix-d1-basics)
     * [Appendix D.1.1 Known Deviations](Chapters/93-OSDU-Schemas.md#appendix-d11-known-deviations)
@@ -200,6 +208,9 @@
     * [Appendix D.3.4 `x-osdu-side-car-type-to` Side-Car Relationship](Chapters/93-OSDU-Schemas.md#appendix-d34-x-osdu-side-car-type-to-side-car-relationship)
     * [Appendix D.3.5 `x-osdu-schema-source` Source](Chapters/93-OSDU-Schemas.md#appendix-d35-x-osdu-schema-source-source)
     * [Appendix D.3.6 Other Decorators](Chapters/93-OSDU-Schemas.md#appendix-d36-other-decorators)
+  * [Appendix D.4 Schema Upgrade](Chapters/93-OSDU-Schemas.md#appendix-d4-schema-upgrade)
+    * [Appendix D.4.1 Schema Upgrade](Chapters/93-OSDU-Schemas.md#appendix-d41-schema-upgrade)
+    * [Appendix D.4.2 Reference Value Upgrade](Chapters/93-OSDU-Schemas.md#appendix-d42-reference-value-upgrade)
 
 # Appendix
 

@@ -9,6 +9,7 @@ Used to describe the type of drilling reasons.
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
+* **Migration Guide (M15)** [`osdu:wks:reference-data--DrillingReasonType:1.0.0`](../../Guides/MigrationGuides/M15/DrillingReasonType.1.0.0.md)
 * Link to &rarr; [Authoring Schema DrillingReasonType.1.0.0.json](../../Authoring/reference-data/DrillingReasonType.1.0.0.json)
 * Link to &rarr; [Generated Schema DrillingReasonType.1.0.0.json](../../Generated/reference-data/DrillingReasonType.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource DrillingReasonType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//reference-data/DrillingReasonType.1.0.0.json)
@@ -16,6 +17,36 @@ Used to describe the type of drilling reasons.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams DrillingReasonType
+
+
+## Outgoing Relationships for DrillingReasonType
+
+![DrillingReasonType](../_diagrams/reference-data/DrillingReasonType.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## DrillingReasonType Referenced by other Entities
+
+![DrillingReasonType](../_diagrams/reference-data/DrillingReasonType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# DrillingReasonType Properties
+
 ## 1. Table of DrillingReasonType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -92,16 +123,16 @@ Used to describe the type of drilling reasons.
 * The table below shows all 8 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--DrillingReasonType:`|Code|Name|Description|AttributionAuthority|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|
-|DeeperPoolTest|DeeperPoolTest|Deeper Pool Test|Exploratory well within known production but deeper than deepest test|AAPG|Workbook Published/DrillingReasonType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|Development|Development|Development |A wellbore drilled in a zone in an area already proved productive. (POSC definition – Development)|AAPG|Workbook Published/DrillingReasonType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|Extension|Extension|Extension|Well to significantly extend partly developed pool|AAPG|Workbook Published/DrillingReasonType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|NewFieldWildcat|NewFieldWildcat|New-field Wildcat|Exploratory well on untested structure|AAPG|Workbook Published/DrillingReasonType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|NewPoolWildcat|NewPoolWildcat|New-pool Wildcat|Exploratory well on tested structure outside known production|AAPG|Workbook Published/DrillingReasonType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|Service|Service|Service|Well to support production (injection, disposal, observation)|AAPG|Workbook Published/DrillingReasonType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|ShallowerPoolTest|ShallowerPoolTest|Shallower Pool Test|Exploratory well within known production but shallower than deepest test|AAPG|Workbook Published/DrillingReasonType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|StratigraphicTest|StratigraphicTest|Stratigraphic Test |Wellbore drilled to test geology.|AAPG|Workbook Published/DrillingReasonType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|`id` with prefix `namespace:reference-data--DrillingReasonType:`|Code|Name|Alias|Description|InactiveIndicator|AttributionAuthority|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|DeeperPoolTest|~~DeeperPoolTest~~|~~Deeper Pool Test~~|~~-~~|~~DEPRECATED: Please use Code=&quot;LaheeClass:DeeperPoolTest&quot; with Name=&quot;DeeperPoolTest&quot; instead. Exploratory well within known production but deeper than deepest test~~|~~True~~|~~AAPG~~|~~Workbook Published/DrillingReasonType.1.0.0.xlsx; commit SHA 52b6c8b9.~~|~~2022-10-21T12:23:39+02:00~~|
+|Development|~~Development~~|~~Development~~|~~-~~|~~DEPRECATED: Please use Code=&quot;LaheeClass:Development&quot; with Name=&quot;Development&quot; instead. A wellbore drilled in a zone in an area already proved productive. (POSC definition – Development)~~|~~True~~|~~AAPG~~|~~Workbook Published/DrillingReasonType.1.0.0.xlsx; commit SHA 52b6c8b9.~~|~~2022-10-21T12:23:39+02:00~~|
+|Extension|~~Extension~~|~~Extension~~|~~-~~|~~DEPRECATED: Please use Code=&quot;LaheeClass:Extension&quot; with Name=&quot;Extension&quot; instead. Well to significantly extend partly developed pool~~|~~True~~|~~AAPG~~|~~Workbook Published/DrillingReasonType.1.0.0.xlsx; commit SHA 52b6c8b9.~~|~~2022-10-21T12:23:39+02:00~~|
+|NewFieldWildcat|~~NewFieldWildcat~~|~~New-field Wildcat~~|~~-~~|~~DEPRECATED: Please use Code=&quot;LaheeClass:NewFieldWildcat&quot; with Name=&quot;NewFieldWildcat&quot; instead. Exploratory well on untested structure~~|~~True~~|~~AAPG~~|~~Workbook Published/DrillingReasonType.1.0.0.xlsx; commit SHA 52b6c8b9.~~|~~2022-10-21T12:23:39+02:00~~|
+|NewPoolWildcat|~~NewPoolWildcat~~|~~New-pool Wildcat~~|~~-~~|~~DEPRECATED: Please use Code=&quot;LaheeClass:NewFieldWildcat&quot; with Name=&quot;NewFieldWildcat&quot; instead. Exploratory well on tested structure outside known production~~|~~True~~|~~AAPG~~|~~Workbook Published/DrillingReasonType.1.0.0.xlsx; commit SHA 52b6c8b9.~~|~~2022-10-21T12:23:39+02:00~~|
+|Service|~~Service~~|~~Service~~|~~-~~|~~DEPRECATED: Please use Code=&quot;LaheeClass:Service&quot; with Name=&quot;Service&quot; instead. Well to support production (injection, disposal, observation)~~|~~True~~|~~OSDU~~|~~Workbook Published/DrillingReasonType.1.0.0.xlsx; commit SHA 52b6c8b9.~~|~~2022-10-21T12:23:39+02:00~~|
+|ShallowerPoolTest|~~ShallowerPoolTest~~|~~Shallower Pool Test~~|~~-~~|~~DEPRECATED: Please use Code=&quot;LaheeClass:ShallowerPoolTest&quot; with Name=&quot;ShallowerPoolTest&quot; instead. Exploratory well within known production but shallower than deepest test~~|~~True~~|~~AAPG~~|~~Workbook Published/DrillingReasonType.1.0.0.xlsx; commit SHA 52b6c8b9.~~|~~2022-10-21T12:23:39+02:00~~|
+|StratigraphicTest|~~StratigraphicTest~~|~~Stratigraphic Test~~|~~-~~|~~DEPRECATED: Please use Code=&quot;LaheeClass:StratigraphicTest&quot; with Name=&quot;StratigraphicTest&quot; instead. Wellbore drilled to test geology.~~|~~True~~|~~AAPG~~|~~Workbook Published/DrillingReasonType.1.0.0.xlsx; commit SHA 52b6c8b9.~~|~~2022-10-21T12:23:39+02:00~~|
 
 
  
@@ -112,24 +143,20 @@ Used to describe the type of drilling reasons.
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
 | Referred to by | [AbstractWellboreDrillingReason.1.0.0](../abstract/AbstractWellboreDrillingReason.1.0.0.md) | DrillingReasonTypeID | one |  |
+| Referred to by | [AbstractWellboreDrillingReason.1.1.0](../abstract/AbstractWellboreDrillingReason.1.1.0.md) | DrillingReasonTypeID | one |  |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
-# E-R Diagram DrillingReasonType
- 
-![DrillingReasonType.1.0.0](../_diagrams/reference-data/DrillingReasonType.1.0.0.png)
- 
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
- 
+
 # About the Report
- 
+
 The report presents the un-wrapped schema, i.e. any schema fragment inclusions are chased and included. The nested structure of the schema is represented by a "." notation. Example:
 ```
 {
@@ -140,13 +167,13 @@ The report presents the un-wrapped schema, i.e. any schema fragment inclusions a
 ```
 This results into the "Cumulative Name" `PropertyBlock.NestedProperty`.
 The documentation of the `PropertyBlock` object will appear in _italic_.
- 
+
 DEPRECATED properties or sub-structures are marked with ~~strike through text~~.
- 
+
 Arrays are indicated in "Cumulative Name" by `[]`.
- 
+
 In some places the schema uses the `oneOf` JSON schema keyword. The array members represent schema options or alternatives. Only one option is realized in a specific record. For the documentation the alternatives are listed in the "Parent Type" column with the `oneOf[n]` label; "n" represents the running number of the option in the `oneOf` array.
- 
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

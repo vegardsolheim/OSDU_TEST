@@ -16,6 +16,36 @@ A representation of some or all of an original product adapted to a purpose.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams ArtefactRole
+
+
+## Outgoing Relationships for ArtefactRole
+
+![ArtefactRole](../_diagrams/reference-data/ArtefactRole.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## ArtefactRole Referenced by other Entities
+
+![ArtefactRole](../_diagrams/reference-data/ArtefactRole.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# ArtefactRole Properties
+
 ## 1. Table of ArtefactRole System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -92,24 +122,24 @@ A representation of some or all of an original product adapted to a purpose.
 * The table below shows all 16 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--ArtefactRole:`|Code|Name|Description|AttributionAuthority|Source|CommitDate|NameAlias[].AliasName|NameAlias[].AliasNameTypeID|NameAlias[].DefinitionOrganisationID|
-|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|AdaptedContent|AdaptedContent|Adapted Content|Original content modified for a new purpose.|PPDM Members|Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|None|None|None|
-|AlternateFormat|AlternateFormat|Alternate Format|A full representation of the original content|OSDU Data Definitions subcommittee|Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA b5174bd3.|2022-03-11T16:54:04+01:00|None|None|None|
-|ContentMetadata|ContentMetadata|Content Metadata|Information about the content, e.g. format, date, storage location.|PPDM Members|Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|None|None|None|
-|ContentOverview|ContentOverview|Content Overview|Used for preview of a map, core photograph, satellite image, etc.|OSDU Data Definitions subcommittee|Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA b5174bd3.|2022-03-11T16:54:04+01:00|Thumbnail|AliasNameType:IndustryName:|StandardsOrganisation:PPDM:|
-|ContentSummary|ContentSummary|Content Summary|Original content reduced to its essentials.|PPDM Members|Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|None|None|None|
-|ConvertedContent|ConvertedContent|Converted Content|A different presentation of the original content, e.g. OVDS or OpenZGY for SEG Y data|OSDU Data Definitions subcommittee|Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|None|None|None|
-|DigitizedContent|DigitizedContent|Digitized Content|Original analog record converted to a digital record, e.g. well log|OSDU Data Definitions subcommittee|Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|None|None|None|
-|EmbeddedCaption|EmbeddedCaption|Embedded Caption|A description added to a document to explain some content, e.g. chart or photograph.|OSDU Data Definitions subcommittee|Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|None|None|None|
-|EmbeddedImage|EmbeddedImage|Embedded Image|Image from another source placed in a document|OSDU Data Definitions subcommittee|Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|None|None|None|
-|EmbeddedText|EmbeddedText|Embedded Text|Text content from another source placed in a document|OSDU Data Definitions subcommittee|Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|None|None|None|
-|ExtractedContent|ExtractedContent|Extracted Content|A portion of the original content, e.g. trace header from a large SEG Y file|PPDM Members|Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|None|None|None|
-|FullIndex|FullIndex|Full Index|Index created for or extracted from a document|OSDU Data Definitions subcommittee|Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|None|None|None|
-|ProjectedImage|ProjectedImage|Projected Image|Original image displayed in a different projection.|OSDU Data Definitions subcommittee|Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|None|None|None|
-|ProjectedMap|ProjectedMap|Projected Map|Original map content displayed in a different projection.|OSDU Data Definitions subcommittee|Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|None|None|None|
-|ScaledImage|ScaledImage|Scaled Image|Original image displayed at a different scale.|OSDU Data Definitions subcommittee|Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|None|None|None|
-|ScaledMap|ScaledMap|Scaled Map|Original map content displayed at a different scale.|OSDU Data Definitions subcommittee|Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|None|None|None|
+|`id` with prefix `namespace:reference-data--ArtefactRole:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|NameAlias|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|AdaptedContent|AdaptedContent|Adapted Content|-|Original content modified for a new purpose.|PPDM Members|Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|-|
+|AlternateFormat|AlternateFormat|Alternate Format|-|A full representation of the original content|OSDU Data Definitions subcommittee|Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA b5174bd3.|2022-03-11T16:54:04+01:00|-|
+|ContentMetadata|ContentMetadata|Content Metadata|-|Information about the content, e.g. format, date, storage location.|PPDM Members|Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|-|
+|ContentOverview|ContentOverview|Content Overview|-|Used for preview of a map, core photograph, satellite image, etc.|OSDU Data Definitions subcommittee|Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA b5174bd3.|2022-03-11T16:54:04+01:00|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Thumbnail",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:IndustryName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|
+|ContentSummary|ContentSummary|Content Summary|-|Original content reduced to its essentials.|PPDM Members|Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|-|
+|ConvertedContent|ConvertedContent|Converted Content|-|A different presentation of the original content, e.g. OVDS or OpenZGY for SEG Y data|OSDU Data Definitions subcommittee|Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|-|
+|DigitizedContent|DigitizedContent|Digitized Content|-|Original analog record converted to a digital record, e.g. well log|OSDU Data Definitions subcommittee|Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|-|
+|EmbeddedCaption|EmbeddedCaption|Embedded Caption|-|A description added to a document to explain some content, e.g. chart or photograph.|OSDU Data Definitions subcommittee|Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|-|
+|EmbeddedImage|EmbeddedImage|Embedded Image|-|Image from another source placed in a document|OSDU Data Definitions subcommittee|Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|-|
+|EmbeddedText|EmbeddedText|Embedded Text|-|Text content from another source placed in a document|OSDU Data Definitions subcommittee|Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|-|
+|ExtractedContent|ExtractedContent|Extracted Content|-|A portion of the original content, e.g. trace header from a large SEG Y file|PPDM Members|Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|-|
+|FullIndex|FullIndex|Full Index|-|Index created for or extracted from a document|OSDU Data Definitions subcommittee|Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|-|
+|ProjectedImage|ProjectedImage|Projected Image|-|Original image displayed in a different projection.|OSDU Data Definitions subcommittee|Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|-|
+|ProjectedMap|ProjectedMap|Projected Map|-|Original map content displayed in a different projection.|OSDU Data Definitions subcommittee|Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|-|
+|ScaledImage|ScaledImage|Scaled Image|-|Original image displayed at a different scale.|OSDU Data Definitions subcommittee|Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|-|
+|ScaledMap|ScaledMap|Scaled Map|-|Original map content displayed at a different scale.|OSDU Data Definitions subcommittee|Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|-|
 
 
  
@@ -120,7 +150,10 @@ A representation of some or all of an original product adapted to a purpose.
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
 | Referred to by | [AbstractWPCGroupType.1.0.0](../abstract/AbstractWPCGroupType.1.0.0.md) | Artefacts[].RoleID | many (as array) |  |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericWorkProductComponent.1.0.0](../manifest/GenericWorkProductComponent.1.0.0.md) | Artefacts[].RoleID | many (as array) |  |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
@@ -128,17 +161,9 @@ A representation of some or all of an original product adapted to a purpose.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
-# E-R Diagram ArtefactRole
- 
-![ArtefactRole.1.0.0](../_diagrams/reference-data/ArtefactRole.1.0.0.png)
- 
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
- 
+
 # About the Report
- 
+
 The report presents the un-wrapped schema, i.e. any schema fragment inclusions are chased and included. The nested structure of the schema is represented by a "." notation. Example:
 ```
 {
@@ -149,13 +174,13 @@ The report presents the un-wrapped schema, i.e. any schema fragment inclusions a
 ```
 This results into the "Cumulative Name" `PropertyBlock.NestedProperty`.
 The documentation of the `PropertyBlock` object will appear in _italic_.
- 
+
 DEPRECATED properties or sub-structures are marked with ~~strike through text~~.
- 
+
 Arrays are indicated in "Cumulative Name" by `[]`.
- 
+
 In some places the schema uses the `oneOf` JSON schema keyword. The array members represent schema options or alternatives. Only one option is realized in a specific record. For the documentation the alternatives are listed in the "Parent Type" column with the `oneOf[n]` label; "n" represents the running number of the option in the `oneOf` array.
- 
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

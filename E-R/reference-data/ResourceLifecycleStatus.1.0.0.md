@@ -16,6 +16,36 @@ Used to describe the resource lifecycle statuses, where the resource is in the p
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams ResourceLifecycleStatus
+
+
+## Outgoing Relationships for ResourceLifecycleStatus
+
+![ResourceLifecycleStatus](../_diagrams/reference-data/ResourceLifecycleStatus.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## ResourceLifecycleStatus Referenced by other Entities
+
+![ResourceLifecycleStatus](../_diagrams/reference-data/ResourceLifecycleStatus.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# ResourceLifecycleStatus Properties
+
 ## 1. Table of ResourceLifecycleStatus System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -92,12 +122,12 @@ Used to describe the resource lifecycle statuses, where the resource is in the p
 * The table below shows all 4 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--ResourceLifecycleStatus:`|Code|Name|Description|AttributionAuthority|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|
-|ACCEPTED|ACCEPTED|ACCEPTED|When the ingestion process has completed successfully.|OSDU|Workbook Published/ResourceLifecycleStatus.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|LOADING|LOADING|LOADING|When the ingestion process received a request to create a resource.|OSDU|Workbook Published/ResourceLifecycleStatus.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|RECIEVED|RECIEVED|RECIEVED|After RECEIVED, the resource records are created and the content file is placed into storage. |OSDU|Workbook Published/ResourceLifecycleStatus.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|RESCINDED|RESCINDED|RESCINDED|When a resource is logically deleted from the data platform.  This means that the data, metadata, and content file(s) should not be used. |OSDU|Workbook Published/ResourceLifecycleStatus.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|`id` with prefix `namespace:reference-data--ResourceLifecycleStatus:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|ACCEPTED|ACCEPTED|ACCEPTED|-|When the ingestion process has completed successfully.|OSDU|Workbook Published/ResourceLifecycleStatus.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|LOADING|LOADING|LOADING|-|When the ingestion process received a request to create a resource.|OSDU|Workbook Published/ResourceLifecycleStatus.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|RECIEVED|RECIEVED|RECIEVED|-|After RECEIVED, the resource records are created and the content file is placed into storage.|OSDU|Workbook Published/ResourceLifecycleStatus.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|RESCINDED|RESCINDED|RESCINDED|-|When a resource is logically deleted from the data platform.  This means that the data, metadata, and content file(s) should not be used.|OSDU|Workbook Published/ResourceLifecycleStatus.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
 
 
  
@@ -109,23 +139,18 @@ Used to describe the resource lifecycle statuses, where the resource is in the p
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractCommonResources.1.0.0](../abstract/AbstractCommonResources.1.0.0.md) | ResourceLifecycleStatus | one |  |
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
-# E-R Diagram ResourceLifecycleStatus
- 
-![ResourceLifecycleStatus.1.0.0](../_diagrams/reference-data/ResourceLifecycleStatus.1.0.0.png)
- 
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
- 
+
 # About the Report
- 
+
 The report presents the un-wrapped schema, i.e. any schema fragment inclusions are chased and included. The nested structure of the schema is represented by a "." notation. Example:
 ```
 {
@@ -136,13 +161,13 @@ The report presents the un-wrapped schema, i.e. any schema fragment inclusions a
 ```
 This results into the "Cumulative Name" `PropertyBlock.NestedProperty`.
 The documentation of the `PropertyBlock` object will appear in _italic_.
- 
+
 DEPRECATED properties or sub-structures are marked with ~~strike through text~~.
- 
+
 Arrays are indicated in "Cumulative Name" by `[]`.
- 
+
 In some places the schema uses the `oneOf` JSON schema keyword. The array members represent schema options or alternatives. Only one option is realized in a specific record. For the documentation the alternatives are listed in the "Parent Type" column with the `oneOf[n]` label; "n" represents the running number of the option in the `oneOf` array.
- 
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

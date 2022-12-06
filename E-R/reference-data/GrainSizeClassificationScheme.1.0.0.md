@@ -17,6 +17,36 @@ GrainSizeClassificationScheme contains a table of particle size to GrainSizeClas
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams GrainSizeClassificationScheme
+
+
+## Outgoing Relationships for GrainSizeClassificationScheme
+
+![GrainSizeClassificationScheme](../_diagrams/reference-data/GrainSizeClassificationScheme.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## GrainSizeClassificationScheme Referenced by other Entities
+
+![GrainSizeClassificationScheme](../_diagrams/reference-data/GrainSizeClassificationScheme.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# GrainSizeClassificationScheme Properties
+
 ## 1. Table of GrainSizeClassificationScheme System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -106,10 +136,10 @@ GrainSizeClassificationScheme contains a table of particle size to GrainSizeClas
 * The table below shows all 2 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--GrainSizeClassificationScheme:`|Code|Name|Description|Count|GrainSizeClassificationIDs[]|GrainSizes[]|SieveNumbers[]|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|CompleteISO-Scheme|CompleteISO-Scheme|Complete ISO GrainSize Scheme|A scheme based on the finest level of ISO grain size classifications. The sieve numbers refer to the next finest ASTM sieve number, when not exactly matching the ISO sizes.|-|GrainSizeClassification:ISO.LargeBoulder:, <br>GrainSizeClassification:ISO.Boulder:, <br>GrainSizeClassification:ISO.Cobble:, <br>GrainSizeClassification:ISO.Gravel.CoarseGravel:, <br>GrainSizeClassification:ISO.Gravel.MediumGravel:, <br>GrainSizeClassification:ISO.Gravel.FineGravel:, <br>GrainSizeClassification:ISO.Sand.CoarseSand:, <br>GrainSizeClassification:ISO.Sand.MediumSand:, <br>GrainSizeClassification:ISO.Sand.FineSand:, <br>GrainSizeClassification:ISO.Silt.CoarseSilt:, <br>GrainSizeClassification:ISO.Silt.MediumSilt:, <br>GrainSizeClassification:ISO.Silt.FineSilt:, <br>GrainSizeClassification:ISO.Clay:|630, <br>200, <br>63, <br>20, <br>6.3, <br>2, <br>0.63, <br>0.2, <br>0.063, <br>0.02, <br>0.0063, <br>0.002|&gt; 63 cm, <br>&gt; 20 cm, <br>2 1/2&quot;, <br>3/4&quot;, <br>1/4&quot;, <br># 10, <br># 30, <br># 80, <br># 230, <br># 635, <br>&gt; 6.3 micron, <br>&gt; 2 micron|Workbook Published/GrainSizeClassificationScheme.1.0.0.xlsx; commit SHA cab01380.|2022-08-18T10:39:13+02:00|
-|WesternAustraliaOffshore-6-Classes|WesternAustraliaOffshore-6-Classes|WesternAustralia (offshore) 6 Classes|The classification schema using 6 classes, typically applied in offshore Western Australia.|6|GrainSizeClassification:ISO.Gravel:, <br>GrainSizeClassification:ISO.Sand.CoarseSand:, <br>GrainSizeClassification:ISO.Sand.MediumSand:, <br>GrainSizeClassification:ISO.Sand.FineSand:, <br>GrainSizeClassification:ISO.Silt:, <br>GrainSizeClassification:ISO.Clay:|4.75, <br>2.0, <br>0, <br>425, <br>0.075, <br>0.005|# 4, <br># 10, <br># 40, <br># 200, <br>&gt; 0.005mm|Workbook Published/GrainSizeClassificationScheme.1.0.0.xlsx; commit SHA cab01380.|2022-08-18T10:39:13+02:00|
+|`id` with prefix `namespace:reference-data--GrainSizeClassificationScheme:`|Code|Name|Alias|Description|Count|GrainSizeClassificationIDs[]|GrainSizes[]|SieveNumbers[]|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|CompleteISO-Scheme|CompleteISO-Scheme|Complete ISO GrainSize Scheme|-|A scheme based on the finest level of ISO grain size classifications. The sieve numbers refer to the next finest ASTM sieve number, when not exactly matching the ISO sizes.|-|GrainSizeClassification:ISO.LargeBoulder:, <br>GrainSizeClassification:ISO.Boulder:, <br>GrainSizeClassification:ISO.Cobble:, <br>GrainSizeClassification:ISO.Gravel.CoarseGravel:, <br>GrainSizeClassification:ISO.Gravel.MediumGravel:, <br>GrainSizeClassification:ISO.Gravel.FineGravel:, <br>GrainSizeClassification:ISO.Sand.CoarseSand:, <br>GrainSizeClassification:ISO.Sand.MediumSand:, <br>GrainSizeClassification:ISO.Sand.FineSand:, <br>GrainSizeClassification:ISO.Silt.CoarseSilt:, <br>GrainSizeClassification:ISO.Silt.MediumSilt:, <br>GrainSizeClassification:ISO.Silt.FineSilt:, <br>GrainSizeClassification:ISO.Clay:|630, <br>200, <br>63, <br>20, <br>6.3, <br>2, <br>0.63, <br>0.2, <br>0.063, <br>0.02, <br>0.0063, <br>0.002|&gt; 63 cm, <br>&gt; 20 cm, <br>2 1/2&quot;, <br>3/4&quot;, <br>1/4&quot;, <br># 10, <br># 30, <br># 80, <br># 230, <br># 635, <br>&gt; 6.3 micron, <br>&gt; 2 micron|Workbook Published/GrainSizeClassificationScheme.1.0.0.xlsx; commit SHA cab01380.|2022-08-18T10:39:13+02:00|
+|WesternAustraliaOffshore-6-Classes|WesternAustraliaOffshore-6-Classes|WesternAustralia (offshore) 6 Classes|-|The classification schema using 6 classes, typically applied in offshore Western Australia.|6|GrainSizeClassification:ISO.Gravel:, <br>GrainSizeClassification:ISO.Sand.CoarseSand:, <br>GrainSizeClassification:ISO.Sand.MediumSand:, <br>GrainSizeClassification:ISO.Sand.FineSand:, <br>GrainSizeClassification:ISO.Silt:, <br>GrainSizeClassification:ISO.Clay:|4.75, <br>2.0, <br>0, <br>425, <br>0.075, <br>0.005|# 4, <br># 10, <br># 40, <br># 200, <br>&gt; 0.005mm|Workbook Published/GrainSizeClassificationScheme.1.0.0.xlsx; commit SHA cab01380.|2022-08-18T10:39:13+02:00|
 
 
  
@@ -120,6 +150,9 @@ GrainSizeClassificationScheme contains a table of particle size to GrainSizeClas
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
@@ -127,9 +160,9 @@ GrainSizeClassificationScheme contains a table of particle size to GrainSizeClas
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # About the Report
- 
+
 The report presents the un-wrapped schema, i.e. any schema fragment inclusions are chased and included. The nested structure of the schema is represented by a "." notation. Example:
 ```
 {
@@ -140,13 +173,13 @@ The report presents the un-wrapped schema, i.e. any schema fragment inclusions a
 ```
 This results into the "Cumulative Name" `PropertyBlock.NestedProperty`.
 The documentation of the `PropertyBlock` object will appear in _italic_.
- 
+
 DEPRECATED properties or sub-structures are marked with ~~strike through text~~.
- 
+
 Arrays are indicated in "Cumulative Name" by `[]`.
- 
+
 In some places the schema uses the `oneOf` JSON schema keyword. The array members represent schema options or alternatives. Only one option is realized in a specific record. For the documentation the alternatives are listed in the "Parent Type" column with the `oneOf[n]` label; "n" represents the running number of the option in the `oneOf` array.
- 
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -18,6 +18,36 @@ A set of data quality rules to assess a specific aspect in the trustworthiness o
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams DataRuleDimensionType
+
+
+## Outgoing Relationships for DataRuleDimensionType
+
+![DataRuleDimensionType](../_diagrams/reference-data/DataRuleDimensionType.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## DataRuleDimensionType Referenced by other Entities
+
+![DataRuleDimensionType](../_diagrams/reference-data/DataRuleDimensionType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# DataRuleDimensionType Properties
+
 ## 1. Table of DataRuleDimensionType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -103,17 +133,17 @@ A set of data quality rules to assess a specific aspect in the trustworthiness o
 * The table below shows all 9 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--DataRuleDimensionType:`|Code|Name|Description|AttributionAuthority|AttributionPublication|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|-----|
-|Accuracy|Accuracy|Accuracy|is the data correctly representing the real world entity or event?|W3C|https://www.w3.org/TR/2015/WD-vocab-dqv-20151217/dqvdiff-20151214.html#DimentsionsMetricsHints|Workbook Published/DataRuleDimensionType.1.0.0.xlsx; commit SHA 9a7b564b.|2022-03-24T10:01:35-05:00|
-|Availability|Availability|Availability|Can the data be accessed now and over time?|W3C|https://www.w3.org/TR/2015/WD-vocab-dqv-20151217/dqvdiff-20151214.html#DimentsionsMetricsHints|Workbook Published/DataRuleDimensionType.1.0.0.xlsx; commit SHA 9a7b564b.|2022-03-24T10:01:35-05:00|
-|Completeness|Completeness|Completeness|Does the date include all the data items representing an entity or event?|W3C|https://www.w3.org/TR/2015/WD-vocab-dqv-20151217/dqvdiff-20151214.html#DimentsionsMetricsHints|Workbook Published/DataRuleDimensionType.1.0.0.xlsx; commit SHA 9a7b564b.|2022-03-24T10:01:35-05:00|
-|Conformance|Conformance|Conformance|Is the data following accepted standards?|W3C|https://www.w3.org/TR/2015/WD-vocab-dqv-20151217/dqvdiff-20151214.html#DimentsionsMetricsHints|Workbook Published/DataRuleDimensionType.1.0.0.xlsx; commit SHA 9a7b564b.|2022-03-24T10:01:35-05:00|
-|Consistency|Consistency|Consistency|Is the data not containing contradictions?|W3C|https://www.w3.org/TR/2015/WD-vocab-dqv-20151217/dqvdiff-20151214.html#DimentsionsMetricsHints|Workbook Published/DataRuleDimensionType.1.0.0.xlsx; commit SHA 9a7b564b.|2022-03-24T10:01:35-05:00|
-|Processability|Processability|Processability|Is the data machine readable?|W3C|https://www.w3.org/TR/2015/WD-vocab-dqv-20151217/dqvdiff-20151214.html#DimentsionsMetricsHints|Workbook Published/DataRuleDimensionType.1.0.0.xlsx; commit SHA 9a7b564b.|2022-03-24T10:01:35-05:00|
-|Relevance|Relevance|Relevance|Does the dataset include an appropriate amount of data?|W3C|https://www.w3.org/TR/2015/WD-vocab-dqv-20151217/dqvdiff-20151214.html#DimentsionsMetricsHints|Workbook Published/DataRuleDimensionType.1.0.0.xlsx; commit SHA 9a7b564b.|2022-03-24T10:01:35-05:00|
-|Statistics|Statistics|Statistics|Data assessment is based on a statistical analysis (outliers are identified).|W3C|https://www.w3.org/TR/2015/WD-vocab-dqv-20151217/dqvdiff-20151214.html#DimentsionsMetricsHints|Workbook Published/DataRuleDimensionType.1.0.0.xlsx; commit SHA 9a7b564b.|2022-03-24T10:01:35-05:00|
-|Timeliness|Timeliness|Timeliness|is the data representing the actual situation and is it published soon enough?|W3C|https://www.w3.org/TR/2015/WD-vocab-dqv-20151217/dqvdiff-20151214.html#DimentsionsMetricsHints|Workbook Published/DataRuleDimensionType.1.0.0.xlsx; commit SHA 9a7b564b.|2022-03-24T10:01:35-05:00|
+|`id` with prefix `namespace:reference-data--DataRuleDimensionType:`|Code|Name|Alias|Description|AttributionAuthority|AttributionPublication|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|Accuracy|Accuracy|Accuracy|-|is the data correctly representing the real world entity or event?|W3C|https://www.w3.org/TR/2015/WD-vocab-dqv-20151217/dqvdiff-20151214.html#DimentsionsMetricsHints|Workbook Published/DataRuleDimensionType.1.0.0.xlsx; commit SHA 9a7b564b.|2022-03-24T10:01:35-05:00|
+|Availability|Availability|Availability|-|Can the data be accessed now and over time?|W3C|https://www.w3.org/TR/2015/WD-vocab-dqv-20151217/dqvdiff-20151214.html#DimentsionsMetricsHints|Workbook Published/DataRuleDimensionType.1.0.0.xlsx; commit SHA 9a7b564b.|2022-03-24T10:01:35-05:00|
+|Completeness|Completeness|Completeness|-|Does the date include all the data items representing an entity or event?|W3C|https://www.w3.org/TR/2015/WD-vocab-dqv-20151217/dqvdiff-20151214.html#DimentsionsMetricsHints|Workbook Published/DataRuleDimensionType.1.0.0.xlsx; commit SHA 9a7b564b.|2022-03-24T10:01:35-05:00|
+|Conformance|Conformance|Conformance|-|Is the data following accepted standards?|W3C|https://www.w3.org/TR/2015/WD-vocab-dqv-20151217/dqvdiff-20151214.html#DimentsionsMetricsHints|Workbook Published/DataRuleDimensionType.1.0.0.xlsx; commit SHA 9a7b564b.|2022-03-24T10:01:35-05:00|
+|Consistency|Consistency|Consistency|-|Is the data not containing contradictions?|W3C|https://www.w3.org/TR/2015/WD-vocab-dqv-20151217/dqvdiff-20151214.html#DimentsionsMetricsHints|Workbook Published/DataRuleDimensionType.1.0.0.xlsx; commit SHA 9a7b564b.|2022-03-24T10:01:35-05:00|
+|Processability|Processability|Processability|-|Is the data machine readable?|W3C|https://www.w3.org/TR/2015/WD-vocab-dqv-20151217/dqvdiff-20151214.html#DimentsionsMetricsHints|Workbook Published/DataRuleDimensionType.1.0.0.xlsx; commit SHA 9a7b564b.|2022-03-24T10:01:35-05:00|
+|Relevance|Relevance|Relevance|-|Does the dataset include an appropriate amount of data?|W3C|https://www.w3.org/TR/2015/WD-vocab-dqv-20151217/dqvdiff-20151214.html#DimentsionsMetricsHints|Workbook Published/DataRuleDimensionType.1.0.0.xlsx; commit SHA 9a7b564b.|2022-03-24T10:01:35-05:00|
+|Statistics|Statistics|Statistics|-|Data assessment is based on a statistical analysis (outliers are identified).|W3C|https://www.w3.org/TR/2015/WD-vocab-dqv-20151217/dqvdiff-20151214.html#DimentsionsMetricsHints|Workbook Published/DataRuleDimensionType.1.0.0.xlsx; commit SHA 9a7b564b.|2022-03-24T10:01:35-05:00|
+|Timeliness|Timeliness|Timeliness|-|is the data representing the actual situation and is it published soon enough?|W3C|https://www.w3.org/TR/2015/WD-vocab-dqv-20151217/dqvdiff-20151214.html#DimentsionsMetricsHints|Workbook Published/DataRuleDimensionType.1.0.0.xlsx; commit SHA 9a7b564b.|2022-03-24T10:01:35-05:00|
 
 
  
@@ -124,6 +154,9 @@ A set of data quality rules to assess a specific aspect in the trustworthiness o
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
@@ -131,9 +164,9 @@ A set of data quality rules to assess a specific aspect in the trustworthiness o
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # About the Report
- 
+
 The report presents the un-wrapped schema, i.e. any schema fragment inclusions are chased and included. The nested structure of the schema is represented by a "." notation. Example:
 ```
 {
@@ -144,13 +177,13 @@ The report presents the un-wrapped schema, i.e. any schema fragment inclusions a
 ```
 This results into the "Cumulative Name" `PropertyBlock.NestedProperty`.
 The documentation of the `PropertyBlock` object will appear in _italic_.
- 
+
 DEPRECATED properties or sub-structures are marked with ~~strike through text~~.
- 
+
 Arrays are indicated in "Cumulative Name" by `[]`.
- 
+
 In some places the schema uses the `oneOf` JSON schema keyword. The array members represent schema options or alternatives. Only one option is realized in a specific record. For the documentation the alternatives are listed in the "Parent Type" column with the `oneOf[n]` label; "n" represents the running number of the option in the `oneOf` array.
- 
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

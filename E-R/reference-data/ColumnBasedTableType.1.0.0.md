@@ -17,6 +17,36 @@ ColumnBasedTableType holds the values for the various possible and non exhaustiv
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams ColumnBasedTableType
+
+
+## Outgoing Relationships for ColumnBasedTableType
+
+![ColumnBasedTableType](../_diagrams/reference-data/ColumnBasedTableType.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## ColumnBasedTableType Referenced by other Entities
+
+![ColumnBasedTableType](../_diagrams/reference-data/ColumnBasedTableType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# ColumnBasedTableType Properties
+
 ## 1. Table of ColumnBasedTableType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -124,9 +154,9 @@ ColumnBasedTableType holds the values for the various possible and non exhaustiv
 * The table below shows all 1 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--ColumnBasedTableType:`|Code|Name|Description|AttributionAuthority|Columns[].PropertyType.Name|Columns[].PropertyType.PropertyTypeID|Columns[].UnitQuantityID|Columns[].ValueCount|Columns[].ValueType|KeyColumns[].PropertyType.Name|KeyColumns[].PropertyType.PropertyTypeID|KeyColumns[].UnitQuantityID|KeyColumns[].ValueCount|KeyColumns[].ValueType|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|Facies|Facies|Facies|A table consisting of a lookup between an integer code and a facies|OSDU Data Definitions subcommittee|facies type|PropertyType:838b1a9b-2fca-4e2e-aae3-323ef1bc59c7:|UnitQuantity:non-dimensional:|1|string|ordinal number|PropertyType:323df361-784e-4062-a346-ff4ba80a78f0:|UnitQuantity:non-dimensional:|1|integer|Workbook Published/ColumnBasedTableType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
+|`id` with prefix `namespace:reference-data--ColumnBasedTableType:`|Code|Name|Alias|Description|AttributionAuthority|Columns|KeyColumns|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|Facies|Facies|Facies|-|A table consisting of a lookup between an integer code and a facies|OSDU Data Definitions subcommittee|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"PropertyType":&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"Name":&nbsp;"facies&nbsp;type",<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"PropertyTypeID":&nbsp;"PropertyType:838b1a9b-2fca-4e2e-aae3-323ef1bc59c7:"<br>&nbsp;&nbsp;&nbsp;&nbsp;},<br>&nbsp;&nbsp;&nbsp;&nbsp;"UnitQuantityID":&nbsp;"UnitQuantity:non-dimensional:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"ValueCount":&nbsp;1,<br>&nbsp;&nbsp;&nbsp;&nbsp;"ValueType":&nbsp;"string"<br>&nbsp;&nbsp;}<br>]|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"PropertyType":&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"Name":&nbsp;"ordinal&nbsp;number",<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"PropertyTypeID":&nbsp;"PropertyType:323df361-784e-4062-a346-ff4ba80a78f0:"<br>&nbsp;&nbsp;&nbsp;&nbsp;},<br>&nbsp;&nbsp;&nbsp;&nbsp;"UnitQuantityID":&nbsp;"UnitQuantity:non-dimensional:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"ValueCount":&nbsp;1,<br>&nbsp;&nbsp;&nbsp;&nbsp;"ValueType":&nbsp;"integer"<br>&nbsp;&nbsp;}<br>]|Workbook Published/ColumnBasedTableType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
 
 
  
@@ -138,24 +168,19 @@ ColumnBasedTableType holds the values for the various possible and non exhaustiv
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractColumnBasedTable.1.0.0](../abstract/AbstractColumnBasedTable.1.0.0.md) | ColumnBasedTableType | one |  |
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
 | Referred to by | [ColumnBasedTable.1.0.0](../work-product-component/ColumnBasedTable.1.0.0.md) | ColumnBasedTableType | one |  |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
-# E-R Diagram ColumnBasedTableType
- 
-![ColumnBasedTableType.1.0.0](../_diagrams/reference-data/ColumnBasedTableType.1.0.0.png)
- 
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
- 
+
 # About the Report
- 
+
 The report presents the un-wrapped schema, i.e. any schema fragment inclusions are chased and included. The nested structure of the schema is represented by a "." notation. Example:
 ```
 {
@@ -166,13 +191,13 @@ The report presents the un-wrapped schema, i.e. any schema fragment inclusions a
 ```
 This results into the "Cumulative Name" `PropertyBlock.NestedProperty`.
 The documentation of the `PropertyBlock` object will appear in _italic_.
- 
+
 DEPRECATED properties or sub-structures are marked with ~~strike through text~~.
- 
+
 Arrays are indicated in "Cumulative Name" by `[]`.
- 
+
 In some places the schema uses the `oneOf` JSON schema keyword. The array members represent schema options or alternatives. Only one option is realized in a specific record. For the documentation the alternatives are listed in the "Parent Type" column with the `oneOf[n]` label; "n" represents the running number of the option in the `oneOf` array.
- 
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -1,0 +1,52 @@
+@startuml
+hide methods
+skinparam groupInheritance 2
+skinparam class {
+    ArrowColor Black
+    BorderColor Black
+    BackgroundColor<<master-data>> LightSalmon
+    BackgroundColor<<work-product-component>> Gold
+    BackgroundColor<<abstract>> LightSteelBlue
+    BackgroundColor<<dataset>> Ivory
+    BackgroundColor<<reference-data>> Turquoise
+    BackgroundColor<<Abstraction>> LightSkyBlue
+    BackgroundColor<<error>> Red
+    BackgroundColor<<Activity>> LightSkyBlue
+    BackgroundColor<<ReferenceType>> LightSkyBlue
+    BackgroundColor<<WorkProductComponent>> LightSkyBlue
+    BackgroundColor<<Project>> LightSkyBlue
+    BackgroundColor<<File>> LightSkyBlue
+    BackgroundColor<<FileCollection>> LightSkyBlue
+    BackgroundColor<<MasterData>> LightSkyBlue
+    BackgroundColor<<nested array>> WhiteSmoke
+    BackgroundColor<<nested>> WhiteSmoke
+    packageStyle rectangle
+}
+package "ParameterRole Referenced-by View" <<rectangle>>
+{
+class "<size:16>ParameterRole</size>" as ParameterRole <<reference-data>>
+left to right direction
+class "ParameterRole" <<reference-data>>
+package "abstract Entities" as Abstract <<frame>>
+{
+abstract "AbstractActivityParameter" <<abstract>> {
+ActivityTemplate  →  Parameters[].DefaultValue.ParameterRoleID
+}
+abstract "AbstractProjectActivity" <<Abstraction>> {
+Coring  →  Parameters[].ParameterRoleID
+Seismic2DInterpretationSet  →  Parameters[].ParameterRoleID
+Seismic3DInterpretationSet  →  Parameters[].ParameterRoleID
+SeismicAcquisitionSurvey  →  Parameters[].ParameterRoleID
+SeismicProcessingProject  →  Parameters[].ParameterRoleID
+WellActivity  →  Parameters[].ParameterRoleID
+}
+abstract "AbstractWPCActivity" <<Abstraction>> {
+Activity  →  Parameters[].ParameterRoleID
+RockSampleAnalysis  →  Parameters[].ParameterRoleID
+}
+}
+"Abstract" -->  "ParameterRole" 
+abstract "AbstractReferenceType" <<Abstraction>>
+"ParameterRole" -right-|>  "AbstractReferenceType"
+}
+@enduml

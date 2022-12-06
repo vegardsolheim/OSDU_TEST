@@ -1,0 +1,44 @@
+@startuml
+hide methods
+skinparam groupInheritance 2
+skinparam class {
+    ArrowColor Black
+    BorderColor Black
+    BackgroundColor<<master-data>> LightSalmon
+    BackgroundColor<<work-product-component>> Gold
+    BackgroundColor<<abstract>> LightSteelBlue
+    BackgroundColor<<dataset>> Ivory
+    BackgroundColor<<reference-data>> Turquoise
+    BackgroundColor<<Abstraction>> LightSkyBlue
+    BackgroundColor<<error>> Red
+    BackgroundColor<<Activity>> LightSkyBlue
+    BackgroundColor<<ReferenceType>> LightSkyBlue
+    BackgroundColor<<WorkProductComponent>> LightSkyBlue
+    BackgroundColor<<Project>> LightSkyBlue
+    BackgroundColor<<File>> LightSkyBlue
+    BackgroundColor<<FileCollection>> LightSkyBlue
+    BackgroundColor<<MasterData>> LightSkyBlue
+    BackgroundColor<<nested array>> WhiteSmoke
+    BackgroundColor<<nested>> WhiteSmoke
+    packageStyle rectangle
+}
+package "Document Referenced-by View" <<rectangle>>
+{
+class "<size:16>Document</size>" as Document <<work-product-component>>
+left to right direction
+class "Document" <<work-product-component>>
+package "master-data Entities" as MasterData <<frame>>
+{
+class "OperationsReport" <<master-data>> {
+DrillActivity[].AttachmentIDs[]
+OperationsActivity[].AttachmentIDs[]
+}
+class "WellBarrierElementTest" <<master-data>> {
+TestSteps[].SchematicID
+}
+}
+"MasterData" -->  "Document" 
+abstract "AbstractWPCGroupType" <<Abstraction>>
+"Document" -right-|>  "AbstractWPCGroupType"
+}
+@enduml

@@ -17,6 +17,36 @@ The method type used during the perforation of an interval.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams PerforationIntervalType
+
+
+## Outgoing Relationships for PerforationIntervalType
+
+![PerforationIntervalType](../_diagrams/reference-data/PerforationIntervalType.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## PerforationIntervalType Referenced by other Entities
+
+![PerforationIntervalType](../_diagrams/reference-data/PerforationIntervalType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# PerforationIntervalType Properties
+
 ## 1. Table of PerforationIntervalType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -102,14 +132,14 @@ The method type used during the perforation of an interval.
 * The table below shows all 6 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--PerforationIntervalType:`|Code|Name|Description|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|
-|Abrasive-HP-FluidJet|Abrasive-HP-FluidJet|Abrasive HP Fluid Jet|Abrasive High Pressure Fluid Jet.|Workbook Published/PerforationIntervalType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|BulletPerf|BulletPerf|BulletPerf|An early perforating method that used a hardened steel bullet or projectile, propelled by an explosive charge, to create a perforation tunnel. This method creates a low-permeability crushed zone and leaves the bullet and associated debris jammed at the end of the tunnel.|Workbook Published/PerforationIntervalType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|HPFluidJet|HPFluidJet|HPFluidJet|High Pressure Water Jet.|Workbook Published/PerforationIntervalType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|JetPerforate|JetPerforate|Jet Perforate|The use of shaped explosive charges to create perforation tunnels. The explosive charge produces an extremely high-pressure jet that penetrates the casing or liner to shoot into the reservoir formation.|Workbook Published/PerforationIntervalType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|T-C-Punch|T-C-Punch|T/C Punch|Tubing Perforator Punch.|Workbook Published/PerforationIntervalType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|Undefined|Undefined|Undefined|Undefined|Workbook Published/PerforationIntervalType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|`id` with prefix `namespace:reference-data--PerforationIntervalType:`|Code|Name|Alias|Description|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|
+|Abrasive-HP-FluidJet|Abrasive-HP-FluidJet|Abrasive HP Fluid Jet|-|Abrasive High Pressure Fluid Jet.|Workbook Published/PerforationIntervalType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|BulletPerf|BulletPerf|BulletPerf|-|An early perforating method that used a hardened steel bullet or projectile, propelled by an explosive charge, to create a perforation tunnel. This method creates a low-permeability crushed zone and leaves the bullet and associated debris jammed at the end of the tunnel.|Workbook Published/PerforationIntervalType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|HPFluidJet|HPFluidJet|HPFluidJet|-|High Pressure Water Jet.|Workbook Published/PerforationIntervalType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|JetPerforate|JetPerforate|Jet Perforate|-|The use of shaped explosive charges to create perforation tunnels. The explosive charge produces an extremely high-pressure jet that penetrates the casing or liner to shoot into the reservoir formation.|Workbook Published/PerforationIntervalType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|T-C-Punch|T-C-Punch|T/C Punch|-|Tubing Perforator Punch.|Workbook Published/PerforationIntervalType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|Undefined|Undefined|Undefined|-|Undefined|Workbook Published/PerforationIntervalType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
 
 
  
@@ -120,6 +150,9 @@ The method type used during the perforation of an interval.
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PerforationInterval.1.0.0](../master-data/PerforationInterval.1.0.0.md) | IntervalTypeID | one |  |
@@ -128,9 +161,9 @@ The method type used during the perforation of an interval.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # About the Report
- 
+
 The report presents the un-wrapped schema, i.e. any schema fragment inclusions are chased and included. The nested structure of the schema is represented by a "." notation. Example:
 ```
 {
@@ -141,13 +174,13 @@ The report presents the un-wrapped schema, i.e. any schema fragment inclusions a
 ```
 This results into the "Cumulative Name" `PropertyBlock.NestedProperty`.
 The documentation of the `PropertyBlock` object will appear in _italic_.
- 
+
 DEPRECATED properties or sub-structures are marked with ~~strike through text~~.
- 
+
 Arrays are indicated in "Cumulative Name" by `[]`.
- 
+
 In some places the schema uses the `oneOf` JSON schema keyword. The array members represent schema options or alternatives. Only one option is realized in a specific record. For the documentation the alternatives are listed in the "Parent Type" column with the `oneOf[n]` label; "n" represents the running number of the option in the `oneOf` array.
- 
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

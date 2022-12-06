@@ -1,4 +1,5 @@
 import wx
+from typing import Union
 
 
 class Progress(object):
@@ -14,6 +15,9 @@ class Progress(object):
     GUIDES_EXAMPLES = 0
     GUIDES_EXAMPLES_RANGE = 0
     __GUIDES_EXAMPLES_GAUGE = None
+    SCHEMA_UPGRADE = 0
+    SCHEMA_UPGRADE_RANGE = 0
+    __SCHEMA_UPGRADE_GAUGE = None
 
     @staticmethod
     def increment_schemas():
@@ -32,15 +36,21 @@ class Progress(object):
 
     @staticmethod
     def increment_guides_examples():
-        Progress.DOCUMENTATIONS += 1
+        Progress.GUIDES_EXAMPLES += 1
         Progress.__update_gauge(Progress.__GUIDES_EXAMPLES_GAUGE, Progress.GUIDES_EXAMPLES_RANGE,
                                 Progress.GUIDES_EXAMPLES)
 
     @staticmethod
-    def __update_gauge(gauge: wx.Gauge, range: int, value: int):
+    def increment_schema_upgrade():
+        Progress.SCHEMA_UPGRADE += 1
+        Progress.__update_gauge(Progress.__SCHEMA_UPGRADE_GAUGE, Progress.SCHEMA_UPGRADE_RANGE,
+                                Progress.SCHEMA_UPGRADE)
+
+    @staticmethod
+    def __update_gauge(gauge: wx.Gauge, range_value: int, value: int):
         if gauge is None:
             return
-        gauge.SetRange(range)
+        gauge.SetRange(range_value)
         mx = min(gauge.GetRange(), value)
         gauge.SetValue(mx)
         wx.Yield()
@@ -62,6 +72,17 @@ class Progress(object):
         Progress.__GUIDES_EXAMPLES_GAUGE = gauge
 
     @staticmethod
+    def set_gauge_schema_upgrade(gauge: wx.Gauge):
+        Progress.__SCHEMA_UPGRADE_GAUGE = gauge
+
+    @staticmethod
+    def __set_default(gauge: Union[wx.Gauge, None]):
+        if gauge is not None:
+            gauge.SetValue(0)
+            gauge.SetRange(100)
+            wx.Yield()
+
+    @staticmethod
     def reset():
         Progress.SCHEMA_RANGE = 0
         Progress.SCHEMAS = 0
@@ -69,19 +90,10 @@ class Progress(object):
         Progress.EXAMPLES = 0
         Progress.DOCUMENTATION_RANGE = 0
         Progress.DOCUMENTATIONS = 0
-        if Progress.__SCHEMA_GAUGE is not None:
-            Progress.__SCHEMA_GAUGE.SetRange(100)
-            Progress.__SCHEMA_GAUGE.SetValue(0)
-            wx.Yield()
-        if Progress.__EXAMPLE_GAUGE is not None:
-            Progress.__EXAMPLE_GAUGE.SetRange(100)
-            Progress.__EXAMPLE_GAUGE.SetValue(0)
-            wx.Yield()
-        if Progress.__DOCUMENTATION_GAUGE is not None:
-            Progress.__DOCUMENTATION_GAUGE.SetRange(100)
-            Progress.__DOCUMENTATION_GAUGE.SetValue(0)
-            wx.Yield()
-        if Progress.__GUIDES_EXAMPLES_GAUGE is not None:
-            Progress.__GUIDES_EXAMPLES_GAUGE.SetRange(100)
-            Progress.__GUIDES_EXAMPLES_GAUGE.SetValue(0)
-            wx.Yield()
+        Progress.SCHEMA_UPGRADE = 0
+        Progress.SCHEMA_UPGRADE_RANGE = 0
+        Progress.__set_default(Progress.__SCHEMA_GAUGE)
+        Progress.__set_default(Progress.__EXAMPLE_GAUGE)
+        Progress.__set_default(Progress.__DOCUMENTATION_GAUGE)
+        Progress.__set_default(Progress.__GUIDES_EXAMPLES_GAUGE)
+        Progress.__set_default(Progress.__SCHEMA_UPGRADE_GAUGE)

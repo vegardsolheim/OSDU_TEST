@@ -16,6 +16,36 @@ A number to express the proximity of a measurement to the true value.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams QuantitativeAccuracyBand
+
+
+## Outgoing Relationships for QuantitativeAccuracyBand
+
+![QuantitativeAccuracyBand](../_diagrams/reference-data/QuantitativeAccuracyBand.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## QuantitativeAccuracyBand Referenced by other Entities
+
+![QuantitativeAccuracyBand](../_diagrams/reference-data/QuantitativeAccuracyBand.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# QuantitativeAccuracyBand Properties
+
 ## 1. Table of QuantitativeAccuracyBand System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -92,30 +122,30 @@ A number to express the proximity of a measurement to the true value.
 * The table below shows all 22 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--QuantitativeAccuracyBand:`|Code|Name|NameAlias[].AliasName|Description|Source|CommitDate|AttributionAuthority|
-|-----|-----|-----|-----|-----|-----|-----|-----|
-|Length.GreaterThan500m|Length.GreaterThan500m|Greater than 500 m|&gt;500 m|Applicable to coordinates of which accuracy and quality cannot be verified.|Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA ff55882e.|2022-03-13T18:10:57+01:00|-|
-|Length.LessThan100m|Length.LessThan100m|Less than 100 m|&lt;100 m|Legacy well surveyed with e.g. offshore radio positioning for an exploration well in 1970. Well locations digitized from a map scale 1:200,000.|Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA ff55882e.|2022-03-13T18:10:57+01:00|-|
-|Length.LessThan10m|Length.LessThan10m|Less than 10 m|&lt;10 m|Unambiguous CRS, with inhomogeneous geodetic control network, but uncertainty of applied transformation. Or for example a GPS surface tie of the rig, but wellhead coordinates on seabed have a lower accuracy. Or for example USBL (ultra-short baseline) at 2000 m water depth (~ 0.5% of depth).|Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA ff55882e.|2022-03-13T18:10:57+01:00|-|
-|Length.LessThan1m|Length.LessThan1m|Less than 1 m|&lt;1 m|Modern onshore wells, positioned with GPS; homogeneous geodetic control network.|Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA ff55882e.|2022-03-13T18:10:57+01:00|-|
-|Length.LessThan250m|Length.LessThan250m|Less than 250 m|&lt;250 m|Well survey with less accurate methods, e.g., offshore radio positioning for an exploration well early 1970s (e.g. Decca Main Chain). Ambiguity in CRS.|Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA ff55882e.|2022-03-13T18:10:57+01:00|-|
-|Length.LessThan25m|Length.LessThan25m|Less than 25 m|&lt;25 m|Unambiguous CRS, but uncertainty of applied transformation. Well locations digitized from a map scale 1:50,000.|Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA ff55882e.|2022-03-13T18:10:57+01:00|-|
-|Length.LessThan2m|Length.LessThan2m|Less than 2 m|&lt;2 m|Accurate offshore wells.|Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA ff55882e.|2022-03-13T18:10:57+01:00|-|
-|Length.LessThan500m|Length.LessThan500m|Less than 500 m|&lt;500 m|Ambiguity in CRSs, e.g. typical assigned to IHS data if not further confirmed.|Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA ff55882e.|2022-03-13T18:10:57+01:00|-|
-|Length.LessThan50m|Length.LessThan50m|Less than 50 m|&lt;50 m|Well survey e.g. in past with less accurate methods, e.g., offshore radio positioning for an exploration well in 1970.Well locations digitized from a map scale 1:100,000.|Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA ff55882e.|2022-03-13T18:10:57+01:00|-|
-|Length.LessThan5m|Length.LessThan5m|Less than 5 m|&lt;5 m|Modern onshore wells, positioned with GPS; traditional, inhomogeneous geodetic control network. Deepwater wells.|Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA ff55882e.|2022-03-13T18:10:57+01:00|-|
-|Mass.10gr|Mass.10gr|10 Grams|10 g|Quantitative accuracy for mass|Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA ff55882e.|2022-03-13T18:10:57+01:00|PPDM Members|
-|Mass.1g|Mass.1g|1 Gram|1 g|Quantitative accuracy for mass|Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA ff55882e.|2022-03-13T18:10:57+01:00|PPDM Members|
-|Mass.1kg|Mass.1kg|1 Kilogram|1 kg|Quantitative accuracy for mass|Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA ff55882e.|2022-03-13T18:10:57+01:00|PPDM Members|
-|Time.10ms|Time.10ms|10 Milliseconds|10 ms|Quantitative accuracy for time|Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA ff55882e.|2022-03-13T18:10:57+01:00|PPDM Members|
-|Time.10s|Time.10s|10 Seconds|10 s|Quantitative accuracy for time|Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA ff55882e.|2022-03-13T18:10:57+01:00|PPDM Members|
-|Time.1min|Time.1min|1 Minute|1 min|Quantitative accuracy for time|Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA ff55882e.|2022-03-13T18:10:57+01:00|PPDM Members|
-|Time.1ms|Time.1ms|1 Millisecond|1 ms|Quantitative accuracy for time|Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA ff55882e.|2022-03-13T18:10:57+01:00|PPDM Members|
-|Time.1s|Time.1s|1 Second|1 s|Quantitative accuracy for time|Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA ff55882e.|2022-03-13T18:10:57+01:00|PPDM Members|
-|Time.2ms|Time.2ms|2 Milliseconds|2 ms|Quantitative accuracy for time|Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA ff55882e.|2022-03-13T18:10:57+01:00|PPDM Members|
-|Time.2s|Time.2s|2 Seconds|2 s|Quantitative accuracy for time|Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA ff55882e.|2022-03-13T18:10:57+01:00|PPDM Members|
-|Time.LessThan1min|Time.LessThan1min|Less than 1 Minute|&lt; 1 min|Quantitative accuracy for time|Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA ff55882e.|2022-03-13T18:10:57+01:00|PPDM Members|
-|Time.LessThan1s|Time.LessThan1s|Less than 1 Second|&lt; 1 s|Quantitative accuracy for time|Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA ff55882e.|2022-03-13T18:10:57+01:00|PPDM Members|
+|`id` with prefix `namespace:reference-data--QuantitativeAccuracyBand:`|Code|Name|Alias|Description|NameAlias|Source|CommitDate|AttributionAuthority|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|Length.GreaterThan500m|Length.GreaterThan500m|Greater than 500 m|-|Applicable to coordinates of which accuracy and quality cannot be verified.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;">500&nbsp;m"<br>&nbsp;&nbsp;}<br>]|Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA ff55882e.|2022-03-13T18:10:57+01:00|-|
+|Length.LessThan100m|Length.LessThan100m|Less than 100 m|-|Legacy well surveyed with e.g. offshore radio positioning for an exploration well in 1970. Well locations digitized from a map scale 1:200,000.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"<100&nbsp;m"<br>&nbsp;&nbsp;}<br>]|Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA ff55882e.|2022-03-13T18:10:57+01:00|-|
+|Length.LessThan10m|Length.LessThan10m|Less than 10 m|-|Unambiguous CRS, with inhomogeneous geodetic control network, but uncertainty of applied transformation. Or for example a GPS surface tie of the rig, but wellhead coordinates on seabed have a lower accuracy. Or for example USBL (ultra-short baseline) at 2000 m water depth (~ 0.5% of depth).|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"<10&nbsp;m"<br>&nbsp;&nbsp;}<br>]|Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA ff55882e.|2022-03-13T18:10:57+01:00|-|
+|Length.LessThan1m|Length.LessThan1m|Less than 1 m|-|Modern onshore wells, positioned with GPS; homogeneous geodetic control network.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"<1&nbsp;m"<br>&nbsp;&nbsp;}<br>]|Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA ff55882e.|2022-03-13T18:10:57+01:00|-|
+|Length.LessThan250m|Length.LessThan250m|Less than 250 m|-|Well survey with less accurate methods, e.g., offshore radio positioning for an exploration well early 1970s (e.g. Decca Main Chain). Ambiguity in CRS.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"<250&nbsp;m"<br>&nbsp;&nbsp;}<br>]|Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA ff55882e.|2022-03-13T18:10:57+01:00|-|
+|Length.LessThan25m|Length.LessThan25m|Less than 25 m|-|Unambiguous CRS, but uncertainty of applied transformation. Well locations digitized from a map scale 1:50,000.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"<25&nbsp;m"<br>&nbsp;&nbsp;}<br>]|Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA ff55882e.|2022-03-13T18:10:57+01:00|-|
+|Length.LessThan2m|Length.LessThan2m|Less than 2 m|-|Accurate offshore wells.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"<2&nbsp;m"<br>&nbsp;&nbsp;}<br>]|Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA ff55882e.|2022-03-13T18:10:57+01:00|-|
+|Length.LessThan500m|Length.LessThan500m|Less than 500 m|-|Ambiguity in CRSs, e.g. typical assigned to IHS data if not further confirmed.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"<500&nbsp;m"<br>&nbsp;&nbsp;}<br>]|Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA ff55882e.|2022-03-13T18:10:57+01:00|-|
+|Length.LessThan50m|Length.LessThan50m|Less than 50 m|-|Well survey e.g. in past with less accurate methods, e.g., offshore radio positioning for an exploration well in 1970.Well locations digitized from a map scale 1:100,000.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"<50&nbsp;m"<br>&nbsp;&nbsp;}<br>]|Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA ff55882e.|2022-03-13T18:10:57+01:00|-|
+|Length.LessThan5m|Length.LessThan5m|Less than 5 m|-|Modern onshore wells, positioned with GPS; traditional, inhomogeneous geodetic control network. Deepwater wells.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"<5&nbsp;m"<br>&nbsp;&nbsp;}<br>]|Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA ff55882e.|2022-03-13T18:10:57+01:00|-|
+|Mass.10gr|Mass.10gr|10 Grams|-|Quantitative accuracy for mass|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"10&nbsp;g"<br>&nbsp;&nbsp;}<br>]|Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA ff55882e.|2022-03-13T18:10:57+01:00|PPDM Members|
+|Mass.1g|Mass.1g|1 Gram|-|Quantitative accuracy for mass|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"1&nbsp;g"<br>&nbsp;&nbsp;}<br>]|Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA ff55882e.|2022-03-13T18:10:57+01:00|PPDM Members|
+|Mass.1kg|Mass.1kg|1 Kilogram|-|Quantitative accuracy for mass|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"1&nbsp;kg"<br>&nbsp;&nbsp;}<br>]|Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA ff55882e.|2022-03-13T18:10:57+01:00|PPDM Members|
+|Time.10ms|Time.10ms|10 Milliseconds|-|Quantitative accuracy for time|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"10&nbsp;ms"<br>&nbsp;&nbsp;}<br>]|Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA ff55882e.|2022-03-13T18:10:57+01:00|PPDM Members|
+|Time.10s|Time.10s|10 Seconds|-|Quantitative accuracy for time|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"10&nbsp;s"<br>&nbsp;&nbsp;}<br>]|Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA ff55882e.|2022-03-13T18:10:57+01:00|PPDM Members|
+|Time.1min|Time.1min|1 Minute|-|Quantitative accuracy for time|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"1&nbsp;min"<br>&nbsp;&nbsp;}<br>]|Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA ff55882e.|2022-03-13T18:10:57+01:00|PPDM Members|
+|Time.1ms|Time.1ms|1 Millisecond|-|Quantitative accuracy for time|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"1&nbsp;ms"<br>&nbsp;&nbsp;}<br>]|Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA ff55882e.|2022-03-13T18:10:57+01:00|PPDM Members|
+|Time.1s|Time.1s|1 Second|-|Quantitative accuracy for time|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"1&nbsp;s"<br>&nbsp;&nbsp;}<br>]|Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA ff55882e.|2022-03-13T18:10:57+01:00|PPDM Members|
+|Time.2ms|Time.2ms|2 Milliseconds|-|Quantitative accuracy for time|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"2&nbsp;ms"<br>&nbsp;&nbsp;}<br>]|Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA ff55882e.|2022-03-13T18:10:57+01:00|PPDM Members|
+|Time.2s|Time.2s|2 Seconds|-|Quantitative accuracy for time|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"2&nbsp;s"<br>&nbsp;&nbsp;}<br>]|Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA ff55882e.|2022-03-13T18:10:57+01:00|PPDM Members|
+|Time.LessThan1min|Time.LessThan1min|Less than 1 Minute|-|Quantitative accuracy for time|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"<&nbsp;1&nbsp;min"<br>&nbsp;&nbsp;}<br>]|Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA ff55882e.|2022-03-13T18:10:57+01:00|PPDM Members|
+|Time.LessThan1s|Time.LessThan1s|Less than 1 Second|-|Quantitative accuracy for time|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"<&nbsp;1&nbsp;s"<br>&nbsp;&nbsp;}<br>]|Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA ff55882e.|2022-03-13T18:10:57+01:00|PPDM Members|
 
 
  
@@ -126,25 +156,20 @@ A number to express the proximity of a measurement to the true value.
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
 | Referred to by | [AbstractSpatialLocation.1.0.0](../abstract/AbstractSpatialLocation.1.0.0.md) | QuantitativeAccuracyBandID | one |  |
 | Referred to by | [AbstractSpatialLocation.1.1.0](../abstract/AbstractSpatialLocation.1.1.0.md) | QuantitativeAccuracyBandID | one |  |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
-# E-R Diagram QuantitativeAccuracyBand
- 
-![QuantitativeAccuracyBand.1.0.0](../_diagrams/reference-data/QuantitativeAccuracyBand.1.0.0.png)
- 
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
- 
+
 # About the Report
- 
+
 The report presents the un-wrapped schema, i.e. any schema fragment inclusions are chased and included. The nested structure of the schema is represented by a "." notation. Example:
 ```
 {
@@ -155,13 +180,13 @@ The report presents the un-wrapped schema, i.e. any schema fragment inclusions a
 ```
 This results into the "Cumulative Name" `PropertyBlock.NestedProperty`.
 The documentation of the `PropertyBlock` object will appear in _italic_.
- 
+
 DEPRECATED properties or sub-structures are marked with ~~strike through text~~.
- 
+
 Arrays are indicated in "Cumulative Name" by `[]`.
- 
+
 In some places the schema uses the `oneOf` JSON schema keyword. The array members represent schema options or alternatives. Only one option is realized in a specific record. For the documentation the alternatives are listed in the "Parent Type" column with the `oneOf[n]` label; "n" represents the running number of the option in the `oneOf` array.
- 
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -1,8 +1,13 @@
 @startuml
+hide methods
+skinparam groupInheritance 2
 skinparam class {
+    ArrowColor Black
+    BorderColor Black
     BackgroundColor<<master-data>> LightSalmon
     BackgroundColor<<work-product-component>> Gold
     BackgroundColor<<abstract>> LightSteelBlue
+    BackgroundColor<<dataset>> Ivory
     BackgroundColor<<reference-data>> Turquoise
     BackgroundColor<<Abstraction>> LightSkyBlue
     BackgroundColor<<error>> Red
@@ -10,33 +15,21 @@ skinparam class {
     BackgroundColor<<ReferenceType>> LightSkyBlue
     BackgroundColor<<WorkProductComponent>> LightSkyBlue
     BackgroundColor<<Project>> LightSkyBlue
-    BackgroundColor<<Survey>> LightSkyBlue
-    BackgroundColor<<Dataset>> LightSkyBlue
     BackgroundColor<<File>> LightSkyBlue
     BackgroundColor<<FileCollection>> LightSkyBlue
+    BackgroundColor<<MasterData>> LightSkyBlue
+    BackgroundColor<<nested array>> WhiteSmoke
+    BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "AbstractFacilityEvent.1.0.0 Entity" <<rectangle>>
+package "AbstractFacilityEvent Outgoing Relationships View" <<rectangle>>
 {
-abstract class "AbstractFacilityEvent" <<abstract>>
-   note top of "AbstractFacilityEvent" : Class evaluated\nin this E-R diagram
-   class "FacilityEventType" <<reference-data>>
-   "AbstractFacilityEvent" --> "1" "FacilityEventType" : "FacilityEventTypeID"
-   abstract class "AbstractReferenceType" <<abstract>>
-   "FacilityEventType" *-- "1" "AbstractReferenceType" : "allOf"
+abstract "<size:16>AbstractFacilityEvent</size>" as AbstractFacilityEvent <<abstract>>
+
+class "Reference Data Relationships" <<reference-data>> {
+==
+"data.FacilityEventTypeID" → FacilityEventType
 }
-package "Legend"  <<rectangle>> #EEEEEE {
-   abstract class "Super Type" <<Abstraction>>
-   class MasterDataEntity <<master-data>>
-   class WorkProductComponent <<work-product-component>>
-   abstract class AbstractEntity <<abstract>>
-   "Super Type" <|-- MasterDataEntity
-   MasterDataEntity *- "1" AbstractEntity : MasterDataEntity\nis composed of one\nAbstractEntity
-   WorkProductComponent *- "*" AbstractEntity : WorkProductComponent\nis composed of many\nAbstractEntities
-   MasterDataEntity "1" <-- WorkProductComponent : Relationship\nto one
-   class UnspecifiedEntity <<any-group-type>>
-   WorkProductComponent --> "*" UnspecifiedEntity: Named relationship\nto many
-   class ReferenceEntity << reference-data >>
-   WorkProductComponent --> "1" ReferenceEntity: Named relationship\nto one
+"AbstractFacilityEvent" .up.> "Reference Data Relationships"
 }
 @enduml

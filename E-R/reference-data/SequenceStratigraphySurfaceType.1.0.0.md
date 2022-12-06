@@ -17,6 +17,36 @@ Describes the horizon sequence stratigraphic information (flooding, ravinement, 
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams SequenceStratigraphySurfaceType
+
+
+## Outgoing Relationships for SequenceStratigraphySurfaceType
+
+![SequenceStratigraphySurfaceType](../_diagrams/reference-data/SequenceStratigraphySurfaceType.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## SequenceStratigraphySurfaceType Referenced by other Entities
+
+![SequenceStratigraphySurfaceType](../_diagrams/reference-data/SequenceStratigraphySurfaceType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# SequenceStratigraphySurfaceType Properties
+
 ## 1. Table of SequenceStratigraphySurfaceType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -102,17 +132,17 @@ Describes the horizon sequence stratigraphic information (flooding, ravinement, 
 * The table below shows all 9 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--SequenceStratigraphySurfaceType:`|Code|Name|Description|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|
-|Abandonment|Abandonment|Abandonment|A subaqueous deep water surface representing a significant change in stacking patterns similar to a maximum flood surface, but not particularly influenced by sea level changes or shoreline position. We typically find abandonment surfaces in deep water where major avulsions updip redirect the deposition elsewhere because of a change in gradient, failures on the slope, mass transport deposits, or gravity driven compensational stacking.|Workbook Published/SequenceStratigraphySurfaceType.1.0.0.xlsx; commit SHA 14f7d976.|2022-01-14T08:00:22+01:00|
-|CorrelativeConformity|CorrelativeConformity|Correlative Conformity|The depositional surface that correlates to a subaerial unconformity.|Workbook Published/SequenceStratigraphySurfaceType.1.0.0.xlsx; commit SHA 14f7d976.|2022-01-14T08:00:22+01:00|
-|Flooding|Flooding|Flooding|Flooding separates overlying younger strata with deep-water facies from underlying older strata with shallow-water facies.|Workbook Published/SequenceStratigraphySurfaceType.1.0.0.xlsx; commit SHA 14f7d976.|2022-01-14T08:00:22+01:00|
-|MaximumFlooding|MaximumFlooding|Maximum Flooding|Maximum Flooding marks the transition from a transgression to a regression.|Workbook Published/SequenceStratigraphySurfaceType.1.0.0.xlsx; commit SHA 14f7d976.|2022-01-14T08:00:22+01:00|
-|MaximumRegressive|MaximumRegressive|Maximum Regressive|Maximum Regressive marks the transition from a transgression to a regression representing the maximum landward position of the shoreline or maximum transgression.|Workbook Published/SequenceStratigraphySurfaceType.1.0.0.xlsx; commit SHA 14f7d976.|2022-01-14T08:00:22+01:00|
-|Ravinement|Ravinement|Ravinement|A diachronous subaqueous erosional surface resulting from nearshore marine and shoreline erosion associated with a sea-level rise.|Workbook Published/SequenceStratigraphySurfaceType.1.0.0.xlsx; commit SHA 14f7d976.|2022-01-14T08:00:22+01:00|
-|Regressive|Regressive |Regressive |Subaqueous surface of marine erosion formed during a relative sea-level fall.|Workbook Published/SequenceStratigraphySurfaceType.1.0.0.xlsx; commit SHA 14f7d976.|2022-01-14T08:00:22+01:00|
-|SequenceBoundary|SequenceBoundary|Sequence Boundary|The erosional surface that separates cycles of deposition.|Workbook Published/SequenceStratigraphySurfaceType.1.0.0.xlsx; commit SHA 14f7d976.|2022-01-14T08:00:22+01:00|
-|Transgressive|Transgressive|Transgressive|The first major flooding surface following the lowstand systems tract.|Workbook Published/SequenceStratigraphySurfaceType.1.0.0.xlsx; commit SHA 14f7d976.|2022-01-14T08:00:22+01:00|
+|`id` with prefix `namespace:reference-data--SequenceStratigraphySurfaceType:`|Code|Name|Alias|Description|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|
+|Abandonment|Abandonment|Abandonment|-|A subaqueous deep water surface representing a significant change in stacking patterns similar to a maximum flood surface, but not particularly influenced by sea level changes or shoreline position. We typically find abandonment surfaces in deep water where major avulsions updip redirect the deposition elsewhere because of a change in gradient, failures on the slope, mass transport deposits, or gravity driven compensational stacking.|Workbook Published/SequenceStratigraphySurfaceType.1.0.0.xlsx; commit SHA 14f7d976.|2022-01-14T08:00:22+01:00|
+|CorrelativeConformity|CorrelativeConformity|Correlative Conformity|-|The depositional surface that correlates to a subaerial unconformity.|Workbook Published/SequenceStratigraphySurfaceType.1.0.0.xlsx; commit SHA 14f7d976.|2022-01-14T08:00:22+01:00|
+|Flooding|Flooding|Flooding|-|Flooding separates overlying younger strata with deep-water facies from underlying older strata with shallow-water facies.|Workbook Published/SequenceStratigraphySurfaceType.1.0.0.xlsx; commit SHA 14f7d976.|2022-01-14T08:00:22+01:00|
+|MaximumFlooding|MaximumFlooding|Maximum Flooding|-|Maximum Flooding marks the transition from a transgression to a regression.|Workbook Published/SequenceStratigraphySurfaceType.1.0.0.xlsx; commit SHA 14f7d976.|2022-01-14T08:00:22+01:00|
+|MaximumRegressive|MaximumRegressive|Maximum Regressive|-|Maximum Regressive marks the transition from a transgression to a regression representing the maximum landward position of the shoreline or maximum transgression.|Workbook Published/SequenceStratigraphySurfaceType.1.0.0.xlsx; commit SHA 14f7d976.|2022-01-14T08:00:22+01:00|
+|Ravinement|Ravinement|Ravinement|-|A diachronous subaqueous erosional surface resulting from nearshore marine and shoreline erosion associated with a sea-level rise.|Workbook Published/SequenceStratigraphySurfaceType.1.0.0.xlsx; commit SHA 14f7d976.|2022-01-14T08:00:22+01:00|
+|Regressive|Regressive|Regressive|-|Subaqueous surface of marine erosion formed during a relative sea-level fall.|Workbook Published/SequenceStratigraphySurfaceType.1.0.0.xlsx; commit SHA 14f7d976.|2022-01-14T08:00:22+01:00|
+|SequenceBoundary|SequenceBoundary|Sequence Boundary|-|The erosional surface that separates cycles of deposition.|Workbook Published/SequenceStratigraphySurfaceType.1.0.0.xlsx; commit SHA 14f7d976.|2022-01-14T08:00:22+01:00|
+|Transgressive|Transgressive|Transgressive|-|The first major flooding surface following the lowstand systems tract.|Workbook Published/SequenceStratigraphySurfaceType.1.0.0.xlsx; commit SHA 14f7d976.|2022-01-14T08:00:22+01:00|
 
 
  
@@ -123,6 +153,9 @@ Describes the horizon sequence stratigraphic information (flooding, ravinement, 
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [HorizonInterpretation.1.0.0](../work-product-component/HorizonInterpretation.1.0.0.md) | SequenceStratigraphySurfaceTypeID | one |  |
@@ -130,17 +163,9 @@ Describes the horizon sequence stratigraphic information (flooding, ravinement, 
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
-# E-R Diagram SequenceStratigraphySurfaceType
- 
-![SequenceStratigraphySurfaceType.1.0.0](../_diagrams/reference-data/SequenceStratigraphySurfaceType.1.0.0.png)
- 
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
- 
+
 # About the Report
- 
+
 The report presents the un-wrapped schema, i.e. any schema fragment inclusions are chased and included. The nested structure of the schema is represented by a "." notation. Example:
 ```
 {
@@ -151,13 +176,13 @@ The report presents the un-wrapped schema, i.e. any schema fragment inclusions a
 ```
 This results into the "Cumulative Name" `PropertyBlock.NestedProperty`.
 The documentation of the `PropertyBlock` object will appear in _italic_.
- 
+
 DEPRECATED properties or sub-structures are marked with ~~strike through text~~.
- 
+
 Arrays are indicated in "Cumulative Name" by `[]`.
- 
+
 In some places the schema uses the `oneOf` JSON schema keyword. The array members represent schema options or alternatives. Only one option is realized in a specific record. For the documentation the alternatives are listed in the "Parent Type" column with the `oneOf[n]` label; "n" represents the running number of the option in the `oneOf` array.
- 
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

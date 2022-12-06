@@ -17,6 +17,36 @@ Reference value type describing how an activity  parameter was used by an activi
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams ParameterRole
+
+
+## Outgoing Relationships for ParameterRole
+
+![ParameterRole](../_diagrams/reference-data/ParameterRole.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## ParameterRole Referenced by other Entities
+
+![ParameterRole](../_diagrams/reference-data/ParameterRole.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# ParameterRole Properties
+
 ## 1. Table of ParameterRole System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -102,18 +132,18 @@ Reference value type describing how an activity  parameter was used by an activi
 * The table below shows all 10 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--ParameterRole:`|Code|Name|Description|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|Agent|Agent|Agent|The related object is an agent to the activity.|OSDU|evergreen|R3|Workbook Published/ParameterRole.1.0.0.xlsx; commit SHA 030c2d9c.|2021-06-15T11:10:32+00:00|
-|Constraint|Constraint|Constraint|The related object &#x27;constrains&#x27; the activity.|OSDU|evergreen|R3|Workbook Published/ParameterRole.1.0.0.xlsx; commit SHA 030c2d9c.|2021-06-15T11:10:32+00:00|
-|Control|Control|Control|The related object &#x27;controls&#x27; the activity.|OSDU|evergreen|R3|Workbook Published/ParameterRole.1.0.0.xlsx; commit SHA 030c2d9c.|2021-06-15T11:10:32+00:00|
-|InputDirect|InputDirect|Input Direct|The related object is a direct input to the activity|OSDU|evergreen|R3|Workbook Published/ParameterRole.1.0.0.xlsx; commit SHA 030c2d9c.|2021-06-15T11:10:32+00:00|
-|InputIndirect|InputIndirect|Input Indirect|The related object is a indirect input to the activity|OSDU|evergreen|R3|Workbook Published/ParameterRole.1.0.0.xlsx; commit SHA 030c2d9c.|2021-06-15T11:10:32+00:00|
-|InputReference|InputReference|Input Reference|The related object is a reference used as input to the activity|OSDU|evergreen|R3|Workbook Published/ParameterRole.1.0.0.xlsx; commit SHA 030c2d9c.|2021-06-15T11:10:32+00:00|
-|Input|Input|Input|The related object is an input to the activity where is unknown if the type is direct, indirect, or reference. |OSDU|evergreen|R3|Workbook Published/ParameterRole.1.0.0.xlsx; commit SHA 030c2d9c.|2021-06-15T11:10:32+00:00|
-|Output|Output|Output|The related object is an output to the activity.|OSDU|evergreen|R3|Workbook Published/ParameterRole.1.0.0.xlsx; commit SHA 030c2d9c.|2021-06-15T11:10:32+00:00|
-|Predecessor|Predecessor|Predecessor|The related object is a predecessor to the activity.|OSDU|evergreen|R3|Workbook Published/ParameterRole.1.0.0.xlsx; commit SHA 030c2d9c.|2021-06-15T11:10:32+00:00|
-|Successor|Successor|Successor|The related object is a successor to the activity.|OSDU|evergreen|R3|Workbook Published/ParameterRole.1.0.0.xlsx; commit SHA 030c2d9c.|2021-06-15T11:10:32+00:00|
+|`id` with prefix `namespace:reference-data--ParameterRole:`|Code|Name|Alias|Description|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|Agent|Agent|Agent|-|The related object is an agent to the activity.|OSDU|evergreen|R3|Workbook Published/ParameterRole.1.0.0.xlsx; commit SHA 030c2d9c.|2021-06-15T11:10:32+00:00|
+|Constraint|Constraint|Constraint|-|The related object &#x27;constrains&#x27; the activity.|OSDU|evergreen|R3|Workbook Published/ParameterRole.1.0.0.xlsx; commit SHA 030c2d9c.|2021-06-15T11:10:32+00:00|
+|Control|Control|Control|-|The related object &#x27;controls&#x27; the activity.|OSDU|evergreen|R3|Workbook Published/ParameterRole.1.0.0.xlsx; commit SHA 030c2d9c.|2021-06-15T11:10:32+00:00|
+|InputDirect|InputDirect|Input Direct|-|The related object is a direct input to the activity|OSDU|evergreen|R3|Workbook Published/ParameterRole.1.0.0.xlsx; commit SHA 030c2d9c.|2021-06-15T11:10:32+00:00|
+|InputIndirect|InputIndirect|Input Indirect|-|The related object is a indirect input to the activity|OSDU|evergreen|R3|Workbook Published/ParameterRole.1.0.0.xlsx; commit SHA 030c2d9c.|2021-06-15T11:10:32+00:00|
+|InputReference|InputReference|Input Reference|-|The related object is a reference used as input to the activity|OSDU|evergreen|R3|Workbook Published/ParameterRole.1.0.0.xlsx; commit SHA 030c2d9c.|2021-06-15T11:10:32+00:00|
+|Input|Input|Input|-|The related object is an input to the activity where is unknown if the type is direct, indirect, or reference.|OSDU|evergreen|R3|Workbook Published/ParameterRole.1.0.0.xlsx; commit SHA 030c2d9c.|2021-06-15T11:10:32+00:00|
+|Output|Output|Output|-|The related object is an output to the activity.|OSDU|evergreen|R3|Workbook Published/ParameterRole.1.0.0.xlsx; commit SHA 030c2d9c.|2021-06-15T11:10:32+00:00|
+|Predecessor|Predecessor|Predecessor|-|The related object is a predecessor to the activity.|OSDU|evergreen|R3|Workbook Published/ParameterRole.1.0.0.xlsx; commit SHA 030c2d9c.|2021-06-15T11:10:32+00:00|
+|Successor|Successor|Successor|-|The related object is a successor to the activity.|OSDU|evergreen|R3|Workbook Published/ParameterRole.1.0.0.xlsx; commit SHA 030c2d9c.|2021-06-15T11:10:32+00:00|
 
 
  
@@ -125,23 +155,18 @@ Reference value type describing how an activity  parameter was used by an activi
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractActivityParameter.1.0.0](../abstract/AbstractActivityParameter.1.0.0.md) | ParameterRoleID | one |  |
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
-# E-R Diagram ParameterRole
- 
-![ParameterRole.1.0.0](../_diagrams/reference-data/ParameterRole.1.0.0.png)
- 
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
- 
+
 # About the Report
- 
+
 The report presents the un-wrapped schema, i.e. any schema fragment inclusions are chased and included. The nested structure of the schema is represented by a "." notation. Example:
 ```
 {
@@ -152,13 +177,13 @@ The report presents the un-wrapped schema, i.e. any schema fragment inclusions a
 ```
 This results into the "Cumulative Name" `PropertyBlock.NestedProperty`.
 The documentation of the `PropertyBlock` object will appear in _italic_.
- 
+
 DEPRECATED properties or sub-structures are marked with ~~strike through text~~.
- 
+
 Arrays are indicated in "Cumulative Name" by `[]`.
- 
+
 In some places the schema uses the `oneOf` JSON schema keyword. The array members represent schema options or alternatives. Only one option is realized in a specific record. For the documentation the alternatives are listed in the "Parent Type" column with the `oneOf[n]` label; "n" represents the running number of the option in the `oneOf` array.
- 
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

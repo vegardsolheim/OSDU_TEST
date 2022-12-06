@@ -17,6 +17,36 @@ Well Barrier Element test types
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams TestType
+
+
+## Outgoing Relationships for TestType
+
+![TestType](../_diagrams/reference-data/TestType.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## TestType Referenced by other Entities
+
+![TestType](../_diagrams/reference-data/TestType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# TestType Properties
+
 ## 1. Table of TestType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -102,27 +132,27 @@ Well Barrier Element test types
 * The table below shows all 19 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--TestType:`|Code|Name|Description|AttributionAuthority|ID|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|-----|
-|Annulus%20Access%20Valve|Annulus Access Valve|Annulus Access Valve|Annulus Access Valve|Shell|Annulus%20Access%20Valve|Workbook Published/TestType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Annulus|Annulus|Annulus|Annulus|Shell|Annulus|Workbook Published/TestType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|BOP%20-%20Stump|BOP - Stump|BOP - Stump|BOP (Stump)|IPTGlobal|BOP%20-%20Stump|Workbook Published/TestType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|BOP%20-%20SubSea|BOP - SubSea|BOP - SubSea|BOP (SubSea)|IPTGlobal|BOP%20-%20SubSea|Workbook Published/TestType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Casing|Casing|Casing|Casing|IPTGlobal|Casing|Workbook Published/TestType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Coil%20Tubing|Coil Tubing|Coil Tubing|Coil Tubing|IPTGlobal|Coil%20Tubing|Workbook Published/TestType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Completion|Completion|Completion|Completion|IPTGlobal|Completion|Workbook Published/TestType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Control%20Line|Control Line|Control Line|Control Line|Shell|Control%20Line|Workbook Published/TestType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Deck|Deck|Deck|Deck|IPTGlobal|Deck|Workbook Published/TestType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Fluid%20Isolation%20Valve|Fluid Isolation Valve|Fluid Isolation Valve|Fluid Isolation Valve|Shell|Fluid%20Isolation%20Valve|Workbook Published/TestType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Function|Function|Function|Function|IPTGlobal|Function|Workbook Published/TestType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Inflow|Inflow|Inflow|Inflow|IPTGlobal|Inflow|Workbook Published/TestType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Liner%20Top|Liner Top|Liner Top|Liner Top|Shell|Liner%20Top|Workbook Published/TestType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Lower%20Completions%20Packer|Lower Completions Packer|Lower Completions Packer|Lower Completions Packer|Shell|Lower%20Completions%20Packer|Workbook Published/TestType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Pressure%20Record|Pressure Record|Pressure Record|Pressure Record|IPTGlobal|Pressure%20Record|Workbook Published/TestType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Production%20Tubing|Production Tubing|Production Tubing|Production Tubing|Shell|Production%20Tubing|Workbook Published/TestType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Tubing%20Hanger|Tubing Hanger|Tubing Hanger|Tubing Hanger|Shell|Tubing%20Hanger|Workbook Published/TestType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Upper%20Completions%20Packer|Upper Completions Packer|Upper Completions Packer|Upper Completions Packer|Shell|Upper%20Completions%20Packer|Workbook Published/TestType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Wellbore%20Component|Wellbore Component|Wellbore Component|Wellbore Component|IPTGlobal|Wellbore%20Component|Workbook Published/TestType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|`id` with prefix `namespace:reference-data--TestType:`|Code|Name|Alias|Description|AttributionAuthority|ID|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|Annulus%20Access%20Valve|Annulus Access Valve|Annulus Access Valve|-|Annulus Access Valve|Shell|Annulus%20Access%20Valve|Workbook Published/TestType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Annulus|Annulus|Annulus|-|Annulus|Shell|Annulus|Workbook Published/TestType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|BOP%20-%20Stump|BOP - Stump|BOP - Stump|-|BOP (Stump)|IPTGlobal|BOP%20-%20Stump|Workbook Published/TestType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|BOP%20-%20SubSea|BOP - SubSea|BOP - SubSea|-|BOP (SubSea)|IPTGlobal|BOP%20-%20SubSea|Workbook Published/TestType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Casing|Casing|Casing|-|Casing|IPTGlobal|Casing|Workbook Published/TestType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Coil%20Tubing|Coil Tubing|Coil Tubing|-|Coil Tubing|IPTGlobal|Coil%20Tubing|Workbook Published/TestType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Completion|Completion|Completion|-|Completion|IPTGlobal|Completion|Workbook Published/TestType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Control%20Line|Control Line|Control Line|-|Control Line|Shell|Control%20Line|Workbook Published/TestType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Deck|Deck|Deck|-|Deck|IPTGlobal|Deck|Workbook Published/TestType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Fluid%20Isolation%20Valve|Fluid Isolation Valve|Fluid Isolation Valve|-|Fluid Isolation Valve|Shell|Fluid%20Isolation%20Valve|Workbook Published/TestType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Function|Function|Function|-|Function|IPTGlobal|Function|Workbook Published/TestType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Inflow|Inflow|Inflow|-|Inflow|IPTGlobal|Inflow|Workbook Published/TestType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Liner%20Top|Liner Top|Liner Top|-|Liner Top|Shell|Liner%20Top|Workbook Published/TestType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Lower%20Completions%20Packer|Lower Completions Packer|Lower Completions Packer|-|Lower Completions Packer|Shell|Lower%20Completions%20Packer|Workbook Published/TestType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Pressure%20Record|Pressure Record|Pressure Record|-|Pressure Record|IPTGlobal|Pressure%20Record|Workbook Published/TestType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Production%20Tubing|Production Tubing|Production Tubing|-|Production Tubing|Shell|Production%20Tubing|Workbook Published/TestType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Tubing%20Hanger|Tubing Hanger|Tubing Hanger|-|Tubing Hanger|Shell|Tubing%20Hanger|Workbook Published/TestType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Upper%20Completions%20Packer|Upper Completions Packer|Upper Completions Packer|-|Upper Completions Packer|Shell|Upper%20Completions%20Packer|Workbook Published/TestType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Wellbore%20Component|Wellbore Component|Wellbore Component|-|Wellbore Component|IPTGlobal|Wellbore%20Component|Workbook Published/TestType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
 
 
  
@@ -133,6 +163,9 @@ Well Barrier Element test types
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
@@ -140,17 +173,9 @@ Well Barrier Element test types
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
-# E-R Diagram TestType
- 
-![TestType.1.0.0](../_diagrams/reference-data/TestType.1.0.0.png)
- 
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
- 
+
 # About the Report
- 
+
 The report presents the un-wrapped schema, i.e. any schema fragment inclusions are chased and included. The nested structure of the schema is represented by a "." notation. Example:
 ```
 {
@@ -161,13 +186,13 @@ The report presents the un-wrapped schema, i.e. any schema fragment inclusions a
 ```
 This results into the "Cumulative Name" `PropertyBlock.NestedProperty`.
 The documentation of the `PropertyBlock` object will appear in _italic_.
- 
+
 DEPRECATED properties or sub-structures are marked with ~~strike through text~~.
- 
+
 Arrays are indicated in "Cumulative Name" by `[]`.
- 
+
 In some places the schema uses the `oneOf` JSON schema keyword. The array members represent schema options or alternatives. Only one option is realized in a specific record. For the documentation the alternatives are listed in the "Parent Type" column with the `oneOf[n]` label; "n" represents the running number of the option in the `oneOf` array.
- 
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

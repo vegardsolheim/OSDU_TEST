@@ -17,6 +17,36 @@ Sequence Stratigraphic Schema type, valid if Stratigraphic Column role type is s
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams SequenceStratigraphicSchemaType
+
+
+## Outgoing Relationships for SequenceStratigraphicSchemaType
+
+![SequenceStratigraphicSchemaType](../_diagrams/reference-data/SequenceStratigraphicSchemaType.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## SequenceStratigraphicSchemaType Referenced by other Entities
+
+![SequenceStratigraphicSchemaType](../_diagrams/reference-data/SequenceStratigraphicSchemaType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# SequenceStratigraphicSchemaType Properties
+
 ## 1. Table of SequenceStratigraphicSchemaType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -102,14 +132,14 @@ Sequence Stratigraphic Schema type, valid if Stratigraphic Column role type is s
 * The table below shows all 6 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--SequenceStratigraphicSchemaType:`|Code|Name|NameAlias[].DefinitionOrganisationID|Description|AttributionRevision|(COMPANY: insert comment)|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|DepositionalSequence1|DepositionalSequence1|DepositionalSequence1|StandardsOrganisation:EQN:|Depositional Sequence stratigraphy (seismic stratigraphy) as defined by Mitchum et al 1977|1|EQN|Workbook Published/SequenceStratigraphicSchemaType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
-|DepositionalSequence2|DepositionalSequence2|DepositionalSequence2|StandardsOrganisation:EQN:|Depositional Sequence stratigraphy as defined by Haq et al 1987, Posamentier 1988|1|EQN|Workbook Published/SequenceStratigraphicSchemaType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
-|DepositionalSequence3|DepositionalSequence3|DepositionalSequence3|StandardsOrganisation:EQN:|Depositional Sequence stratigraphy as defined by Van Wagoner et al 1988, 1990, and Christie-Blick 1991|1|EQN|Workbook Published/SequenceStratigraphicSchemaType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
-|DepositionalSequence4|DepositionalSequence4|DepositionalSequence4|StandardsOrganisation:EQN:|Depositional Sequence stratigraphy as defined by Hunt&amp;Tucker 1992, 1995, and Helland-Hansen and Gjelberg 1994|1|EQN|Workbook Published/SequenceStratigraphicSchemaType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
-|GeneticSequence|GeneticSequence|GeneticSequence|StandardsOrganisation:EQN:|Genetic Sequence stratigraphy as defined by  Frazier 1974, Galloway 1989|1|EQN|Workbook Published/SequenceStratigraphicSchemaType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
-|TR-Sequence|TR-Sequence|TR-Sequence|StandardsOrganisation:EQN:|TR-Sequence stratigraphy as defined by Johnson &amp; Murphy 1984, Embry and Johannessen 1992|1|EQN|Workbook Published/SequenceStratigraphicSchemaType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
+|`id` with prefix `namespace:reference-data--SequenceStratigraphicSchemaType:`|Code|Name|Alias|Description|NameAlias|AttributionRevision|(COMPANY: insert comment)|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|DepositionalSequence1|DepositionalSequence1|DepositionalSequence1|-|Depositional Sequence stratigraphy (seismic stratigraphy) as defined by Mitchum et al 1977|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:EQN:"<br>&nbsp;&nbsp;}<br>]|1|EQN|Workbook Published/SequenceStratigraphicSchemaType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
+|DepositionalSequence2|DepositionalSequence2|DepositionalSequence2|-|Depositional Sequence stratigraphy as defined by Haq et al 1987, Posamentier 1988|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:EQN:"<br>&nbsp;&nbsp;}<br>]|1|EQN|Workbook Published/SequenceStratigraphicSchemaType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
+|DepositionalSequence3|DepositionalSequence3|DepositionalSequence3|-|Depositional Sequence stratigraphy as defined by Van Wagoner et al 1988, 1990, and Christie-Blick 1991|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:EQN:"<br>&nbsp;&nbsp;}<br>]|1|EQN|Workbook Published/SequenceStratigraphicSchemaType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
+|DepositionalSequence4|DepositionalSequence4|DepositionalSequence4|-|Depositional Sequence stratigraphy as defined by Hunt&amp;Tucker 1992, 1995, and Helland-Hansen and Gjelberg 1994|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:EQN:"<br>&nbsp;&nbsp;}<br>]|1|EQN|Workbook Published/SequenceStratigraphicSchemaType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
+|GeneticSequence|GeneticSequence|GeneticSequence|-|Genetic Sequence stratigraphy as defined by  Frazier 1974, Galloway 1989|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:EQN:"<br>&nbsp;&nbsp;}<br>]|1|EQN|Workbook Published/SequenceStratigraphicSchemaType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
+|TR-Sequence|TR-Sequence|TR-Sequence|-|TR-Sequence stratigraphy as defined by Johnson &amp; Murphy 1984, Embry and Johannessen 1992|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:EQN:"<br>&nbsp;&nbsp;}<br>]|1|EQN|Workbook Published/SequenceStratigraphicSchemaType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
 
 
  
@@ -120,6 +150,9 @@ Sequence Stratigraphic Schema type, valid if Stratigraphic Column role type is s
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
@@ -128,17 +161,9 @@ Sequence Stratigraphic Schema type, valid if Stratigraphic Column role type is s
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
-# E-R Diagram SequenceStratigraphicSchemaType
- 
-![SequenceStratigraphicSchemaType.1.0.0](../_diagrams/reference-data/SequenceStratigraphicSchemaType.1.0.0.png)
- 
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
- 
+
 # About the Report
- 
+
 The report presents the un-wrapped schema, i.e. any schema fragment inclusions are chased and included. The nested structure of the schema is represented by a "." notation. Example:
 ```
 {
@@ -149,13 +174,13 @@ The report presents the un-wrapped schema, i.e. any schema fragment inclusions a
 ```
 This results into the "Cumulative Name" `PropertyBlock.NestedProperty`.
 The documentation of the `PropertyBlock` object will appear in _italic_.
- 
+
 DEPRECATED properties or sub-structures are marked with ~~strike through text~~.
- 
+
 Arrays are indicated in "Cumulative Name" by `[]`.
- 
+
 In some places the schema uses the `oneOf` JSON schema keyword. The array members represent schema options or alternatives. Only one option is realized in a specific record. For the documentation the alternatives are listed in the "Parent Type" column with the `oneOf[n]` label; "n" represents the running number of the option in the `oneOf` array.
- 
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

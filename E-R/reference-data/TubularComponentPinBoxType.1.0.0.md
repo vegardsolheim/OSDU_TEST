@@ -16,6 +16,36 @@ The type of collar used to couple the tubular with another tubing string.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams TubularComponentPinBoxType
+
+
+## Outgoing Relationships for TubularComponentPinBoxType
+
+![TubularComponentPinBoxType](../_diagrams/reference-data/TubularComponentPinBoxType.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## TubularComponentPinBoxType Referenced by other Entities
+
+![TubularComponentPinBoxType](../_diagrams/reference-data/TubularComponentPinBoxType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# TubularComponentPinBoxType Properties
+
 ## 1. Table of TubularComponentPinBoxType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -92,12 +122,12 @@ The type of collar used to couple the tubular with another tubing string.
 * The table below shows all 4 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--TubularComponentPinBoxType:`|Code|Name|Description|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|
-|BoxBox|BoxBox|BoxBox|Component to component connection from &#x27;BoxBox&#x27; type|Workbook Published/TubularComponentPinBoxType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|BoxPin|BoxPin|BoxPin|Component to component connection from &#x27;BoxPin&#x27; type|Workbook Published/TubularComponentPinBoxType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|PinBox|PinBox|PinBox|Component to component connection from &#x27;PinBox&#x27; type|Workbook Published/TubularComponentPinBoxType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|PinPin|PinPin|PinPin|Component to component connection from &#x27;PinPin&#x27; type|Workbook Published/TubularComponentPinBoxType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|`id` with prefix `namespace:reference-data--TubularComponentPinBoxType:`|Code|Name|Alias|Description|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|
+|BoxBox|BoxBox|BoxBox|-|Component to component connection from &#x27;BoxBox&#x27; type|Workbook Published/TubularComponentPinBoxType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|BoxPin|BoxPin|BoxPin|-|Component to component connection from &#x27;BoxPin&#x27; type|Workbook Published/TubularComponentPinBoxType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|PinBox|PinBox|PinBox|-|Component to component connection from &#x27;PinBox&#x27; type|Workbook Published/TubularComponentPinBoxType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|PinPin|PinPin|PinPin|-|Component to component connection from &#x27;PinPin&#x27; type|Workbook Published/TubularComponentPinBoxType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
 
 
  
@@ -108,6 +138,9 @@ The type of collar used to couple the tubular with another tubing string.
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
@@ -116,17 +149,9 @@ The type of collar used to couple the tubular with another tubing string.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
-# E-R Diagram TubularComponentPinBoxType
- 
-![TubularComponentPinBoxType.1.0.0](../_diagrams/reference-data/TubularComponentPinBoxType.1.0.0.png)
- 
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
- 
+
 # About the Report
- 
+
 The report presents the un-wrapped schema, i.e. any schema fragment inclusions are chased and included. The nested structure of the schema is represented by a "." notation. Example:
 ```
 {
@@ -137,13 +162,13 @@ The report presents the un-wrapped schema, i.e. any schema fragment inclusions a
 ```
 This results into the "Cumulative Name" `PropertyBlock.NestedProperty`.
 The documentation of the `PropertyBlock` object will appear in _italic_.
- 
+
 DEPRECATED properties or sub-structures are marked with ~~strike through text~~.
- 
+
 Arrays are indicated in "Cumulative Name" by `[]`.
- 
+
 In some places the schema uses the `oneOf` JSON schema keyword. The array members represent schema options or alternatives. Only one option is realized in a specific record. For the documentation the alternatives are listed in the "Parent Type" column with the `oneOf[n]` label; "n" represents the running number of the option in the `oneOf` array.
- 
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

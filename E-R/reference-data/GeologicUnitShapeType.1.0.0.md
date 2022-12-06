@@ -17,6 +17,36 @@ GeologicUnitShapeType holds the values for 3D shape classifications correspondin
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams GeologicUnitShapeType
+
+
+## Outgoing Relationships for GeologicUnitShapeType
+
+![GeologicUnitShapeType](../_diagrams/reference-data/GeologicUnitShapeType.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## GeologicUnitShapeType Referenced by other Entities
+
+![GeologicUnitShapeType](../_diagrams/reference-data/GeologicUnitShapeType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# GeologicUnitShapeType Properties
+
 ## 1. Table of GeologicUnitShapeType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -102,18 +132,18 @@ GeologicUnitShapeType holds the values for 3D shape classifications correspondin
 * The table below shows all 10 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--GeologicUnitShapeType:`|Code|Name|NameAlias[].AliasName|NameAlias[].AliasNameTypeID|NameAlias[].DefinitionOrganisationID|Description|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|Channel|Channel|Channel|channel|AliasNameType:IndustryCode:|StandardsOrganisation:Energistics%20RESQML%20201:|A linear, commonly concave-based depression through which water and sediment flow and into which sediment can be deposited in distinctive, often elongated bodies|Energistics|RESQML|2|Workbook Published/GeologicUnitShapeType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
-|Delta|Delta|Delta|delta|AliasNameType:IndustryCode:|StandardsOrganisation:Energistics%20RESQML%20201:|Fan-shaped area at the mouth, or lower end, of a river, formed by eroded material that has been carried downstream and dropped in quantities that can not be carried off by tides or currents.|Energistics|RESQML|2|Workbook Published/GeologicUnitShapeType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
-|Dome|Dome|Dome|dome|AliasNameType:IndustryCode:|StandardsOrganisation:Energistics%20RESQML%20201:|Curved rock formation or structure|Energistics|RESQML|2|Workbook Published/GeologicUnitShapeType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
-|Dune|Dune|Dune|dune|AliasNameType:IndustryCode:|StandardsOrganisation:Energistics%20RESQML%20201:|Landform composed of wind- or water-driven sand. It typically takes the form of a mound, ridge, or hill|Energistics|RESQML|2|Workbook Published/GeologicUnitShapeType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
-|Dyke|Dyke|Dyke|dyke|AliasNameType:IndustryCode:|StandardsOrganisation:Energistics%20RESQML%20201:|Sheet of rock that is formed in a fracture of a pre-existing rock body.|Energistics|RESQML|2|Workbook Published/GeologicUnitShapeType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
-|Fan|Fan|Fan|fan|AliasNameType:IndustryCode:|StandardsOrganisation:Energistics%20RESQML%20201:|Triangle-shaped deposit of gravel, sand, and even smaller pieces of sediment, such as silt|Energistics|RESQML|2|Workbook Published/GeologicUnitShapeType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
-|Mushroom|Mushroom|Mushroom|mushroom|AliasNameType:IndustryCode:|StandardsOrganisation:Energistics%20RESQML%20201:|Naturally occurring rock whose shape, as its name implies, resembles a mushroom|Energistics|RESQML|2|Workbook Published/GeologicUnitShapeType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
-|Reef|Reef|Reef|reef|AliasNameType:IndustryCode:|StandardsOrganisation:Energistics%20RESQML%20201:|Ridge or shoal of rock, coral or similar relatively stable material, lying beneath the surface of a natural body of water|Energistics|RESQML|2|Workbook Published/GeologicUnitShapeType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
-|Sheet|Sheet|Sheet|sheet|AliasNameType:IndustryCode:|StandardsOrganisation:Energistics%20RESQML%20201:|Flat-shaped rocks|Energistics|RESQML|2|Workbook Published/GeologicUnitShapeType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
-|Wedge|Wedge|Wedge|wedge|AliasNameType:IndustryCode:|StandardsOrganisation:Energistics%20RESQML%20201:|Prism-shaped mass of sediments and rock fragments which has accumulated where a downgoing oceanic plate meets an overriding plate at a subduction zone|Energistics|RESQML|2|Workbook Published/GeologicUnitShapeType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
+|`id` with prefix `namespace:reference-data--GeologicUnitShapeType:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|Channel|Channel|Channel|-|A linear, commonly concave-based depression through which water and sediment flow and into which sediment can be deposited in distinctive, often elongated bodies|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"channel",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:IndustryCode:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:Energistics%20RESQML%20201:"<br>&nbsp;&nbsp;}<br>]|Energistics|RESQML|2|Workbook Published/GeologicUnitShapeType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
+|Delta|Delta|Delta|-|Fan-shaped area at the mouth, or lower end, of a river, formed by eroded material that has been carried downstream and dropped in quantities that can not be carried off by tides or currents.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"delta",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:IndustryCode:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:Energistics%20RESQML%20201:"<br>&nbsp;&nbsp;}<br>]|Energistics|RESQML|2|Workbook Published/GeologicUnitShapeType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
+|Dome|Dome|Dome|-|Curved rock formation or structure|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"dome",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:IndustryCode:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:Energistics%20RESQML%20201:"<br>&nbsp;&nbsp;}<br>]|Energistics|RESQML|2|Workbook Published/GeologicUnitShapeType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
+|Dune|Dune|Dune|-|Landform composed of wind- or water-driven sand. It typically takes the form of a mound, ridge, or hill|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"dune",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:IndustryCode:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:Energistics%20RESQML%20201:"<br>&nbsp;&nbsp;}<br>]|Energistics|RESQML|2|Workbook Published/GeologicUnitShapeType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
+|Dyke|Dyke|Dyke|-|Sheet of rock that is formed in a fracture of a pre-existing rock body.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"dyke",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:IndustryCode:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:Energistics%20RESQML%20201:"<br>&nbsp;&nbsp;}<br>]|Energistics|RESQML|2|Workbook Published/GeologicUnitShapeType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
+|Fan|Fan|Fan|-|Triangle-shaped deposit of gravel, sand, and even smaller pieces of sediment, such as silt|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"fan",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:IndustryCode:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:Energistics%20RESQML%20201:"<br>&nbsp;&nbsp;}<br>]|Energistics|RESQML|2|Workbook Published/GeologicUnitShapeType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
+|Mushroom|Mushroom|Mushroom|-|Naturally occurring rock whose shape, as its name implies, resembles a mushroom|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"mushroom",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:IndustryCode:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:Energistics%20RESQML%20201:"<br>&nbsp;&nbsp;}<br>]|Energistics|RESQML|2|Workbook Published/GeologicUnitShapeType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
+|Reef|Reef|Reef|-|Ridge or shoal of rock, coral or similar relatively stable material, lying beneath the surface of a natural body of water|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"reef",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:IndustryCode:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:Energistics%20RESQML%20201:"<br>&nbsp;&nbsp;}<br>]|Energistics|RESQML|2|Workbook Published/GeologicUnitShapeType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
+|Sheet|Sheet|Sheet|-|Flat-shaped rocks|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"sheet",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:IndustryCode:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:Energistics%20RESQML%20201:"<br>&nbsp;&nbsp;}<br>]|Energistics|RESQML|2|Workbook Published/GeologicUnitShapeType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
+|Wedge|Wedge|Wedge|-|Prism-shaped mass of sediments and rock fragments which has accumulated where a downgoing oceanic plate meets an overriding plate at a subduction zone|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"wedge",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:IndustryCode:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:Energistics%20RESQML%20201:"<br>&nbsp;&nbsp;}<br>]|Energistics|RESQML|2|Workbook Published/GeologicUnitShapeType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
 
 
  
@@ -125,23 +155,18 @@ GeologicUnitShapeType holds the values for 3D shape classifications correspondin
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractGeologicUnitInterpretation.1.0.0](../abstract/AbstractGeologicUnitInterpretation.1.0.0.md) | GeologicUnitShapeTypeID | one |  |
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
-# E-R Diagram GeologicUnitShapeType
- 
-![GeologicUnitShapeType.1.0.0](../_diagrams/reference-data/GeologicUnitShapeType.1.0.0.png)
- 
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
- 
+
 # About the Report
- 
+
 The report presents the un-wrapped schema, i.e. any schema fragment inclusions are chased and included. The nested structure of the schema is represented by a "." notation. Example:
 ```
 {
@@ -152,13 +177,13 @@ The report presents the un-wrapped schema, i.e. any schema fragment inclusions a
 ```
 This results into the "Cumulative Name" `PropertyBlock.NestedProperty`.
 The documentation of the `PropertyBlock` object will appear in _italic_.
- 
+
 DEPRECATED properties or sub-structures are marked with ~~strike through text~~.
- 
+
 Arrays are indicated in "Cumulative Name" by `[]`.
- 
+
 In some places the schema uses the `oneOf` JSON schema keyword. The array members represent schema options or alternatives. Only one option is realized in a specific record. For the documentation the alternatives are listed in the "Parent Type" column with the `oneOf[n]` label; "n" represents the running number of the option in the `oneOf` array.
- 
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

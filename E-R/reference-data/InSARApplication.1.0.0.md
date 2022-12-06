@@ -17,6 +17,36 @@ The primary business application of the InSAR data set
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams InSARApplication
+
+
+## Outgoing Relationships for InSARApplication
+
+![InSARApplication](../_diagrams/reference-data/InSARApplication.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## InSARApplication Referenced by other Entities
+
+![InSARApplication](../_diagrams/reference-data/InSARApplication.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# InSARApplication Properties
+
 ## 1. Table of InSARApplication System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -102,18 +132,18 @@ The primary business application of the InSAR data set
 * The table below shows all 10 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--InSARApplication:`|Code|Name|NameAlias[].AliasName|Description|AttributionAuthority|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|-----|
-|Biomass|Biomass|Biomass Estimation|Biomass |Biomass estimation|OSDU|Workbook Published/InSARApplication.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
-|CCS|CCS|CCS Monitoring|CO2 Injection|CCS and CO2 injection monitoring|OSDU|Workbook Published/InSARApplication.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
-|Geomorphology|Geomorphology|Geomorphology|Geomorphology|Geomorphology|OSDU|Workbook Published/InSARApplication.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
-|IceFlow|IceFlow|Ice flow|Ice flows|Ice flow|OSDU|Workbook Published/InSARApplication.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
-|OilAndGas|OilAndGas|Oil &amp; Gas Field Injection|Injection|Oil &amp; Gas field injection|OSDU|Workbook Published/InSARApplication.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
-|ShipDetection|ShipDetection|Ship Detection|Ships|Ship detection|OSDU|Workbook Published/InSARApplication.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
-|Tectonic|Tectonic|Tectonic|Tectonics|Tectonic|OSDU|Workbook Published/InSARApplication.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
-|VegetationMonitoring|VegetationMonitoring|Vegetation Monitoring|Vegetation-Monitoring|Vegetation monitoring|OSDU|Workbook Published/InSARApplication.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
-|Volcanology|Volcanology|Volcanology|Volcanology|Volcanology|OSDU|Workbook Published/InSARApplication.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
-|WellboreCasingFailure|WellboreCasingFailure |Wellbore Casing Failure|Wellbore-Casing |Wellbore Casing Failure|OSDU|Workbook Published/InSARApplication.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
+|`id` with prefix `namespace:reference-data--InSARApplication:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|Biomass|Biomass|Biomass Estimation|-|Biomass estimation|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Biomass"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook Published/InSARApplication.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
+|CCS|CCS|CCS Monitoring|-|CCS and CO2 injection monitoring|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"CO2&nbsp;Injection"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook Published/InSARApplication.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
+|Geomorphology|Geomorphology|Geomorphology|-|Geomorphology|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Geomorphology"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook Published/InSARApplication.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
+|IceFlow|IceFlow|Ice flow|-|Ice flow|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Ice&nbsp;flows"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook Published/InSARApplication.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
+|OilAndGas|OilAndGas|Oil &amp; Gas Field Injection|-|Oil &amp; Gas field injection|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Injection"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook Published/InSARApplication.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
+|ShipDetection|ShipDetection|Ship Detection|-|Ship detection|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Ships"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook Published/InSARApplication.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
+|Tectonic|Tectonic|Tectonic|-|Tectonic|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Tectonics"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook Published/InSARApplication.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
+|VegetationMonitoring|VegetationMonitoring|Vegetation Monitoring|-|Vegetation monitoring|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Vegetation-Monitoring"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook Published/InSARApplication.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
+|Volcanology|Volcanology|Volcanology|-|Volcanology|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Volcanology"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook Published/InSARApplication.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
+|WellboreCasingFailure|WellboreCasingFailure|Wellbore Casing Failure|-|Wellbore Casing Failure|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Wellbore-Casing"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook Published/InSARApplication.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
 
 
  
@@ -124,6 +154,9 @@ The primary business application of the InSAR data set
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
@@ -131,17 +164,9 @@ The primary business application of the InSAR data set
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
-# E-R Diagram InSARApplication
- 
-![InSARApplication.1.0.0](../_diagrams/reference-data/InSARApplication.1.0.0.png)
- 
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
- 
+
 # About the Report
- 
+
 The report presents the un-wrapped schema, i.e. any schema fragment inclusions are chased and included. The nested structure of the schema is represented by a "." notation. Example:
 ```
 {
@@ -152,13 +177,13 @@ The report presents the un-wrapped schema, i.e. any schema fragment inclusions a
 ```
 This results into the "Cumulative Name" `PropertyBlock.NestedProperty`.
 The documentation of the `PropertyBlock` object will appear in _italic_.
- 
+
 DEPRECATED properties or sub-structures are marked with ~~strike through text~~.
- 
+
 Arrays are indicated in "Cumulative Name" by `[]`.
- 
+
 In some places the schema uses the `oneOf` JSON schema keyword. The array members represent schema options or alternatives. Only one option is realized in a specific record. For the documentation the alternatives are listed in the "Parent Type" column with the `oneOf[n]` label; "n" represents the running number of the option in the `oneOf` array.
- 
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

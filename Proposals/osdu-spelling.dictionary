@@ -25,6 +25,7 @@ b
 baid
 barite
 bbox
+benchmarking
 bh
 bha
 bicubic
@@ -228,11 +229,13 @@ klinkenberg
 kompsat
 kr
 l
+lahee
 lb
 lbc
 lbs
 lcm
 legaltags
+linearity
 listric
 lithologic
 lithological
@@ -293,6 +296,7 @@ ogc
 openhole
 optionally
 orig
+orthogonality
 orthorhombic
 osdu
 ovds
@@ -346,6 +350,7 @@ pswc
 pv
 pvt
 pwls
+qc
 radarsat
 raster
 ravinement
@@ -373,6 +378,7 @@ rulebase
 ruleset
 s
 sarid
+scalability
 schemas
 schlumberger
 segy

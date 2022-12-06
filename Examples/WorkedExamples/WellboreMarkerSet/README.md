@@ -266,7 +266,7 @@ To make this dataset discoverable, it needs to be referred to by a
     "VerticalMeasurement": {
       "VerticalMeasurement": 200.0,
       "VerticalMeasurementTypeID": "partition_id:reference-data--VerticalMeasurementType:KellyBushing:",
-      "VerticalMeasurementPathID": "partition_id:reference-data--VerticalMeasurementPath:ELEV:",
+      "VerticalMeasurementPathID": "partition_id:reference-data--VerticalMeasurementPath:TrueVerticalHeight:",
       "VerticalMeasurementUnitOfMeasureID": "partition_id:reference-data--UnitOfMeasure:ft%5BUS%5D:",
       "VerticalCRSID": "partition_id:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5714:",
       "VerticalReferenceID": "KB Feb 2020 New Drill"
@@ -509,7 +509,7 @@ To make this dataset discoverable, it needs to be referred to by a
         "MarkerDate": "2020-Feb-2",
         "MarkerObservationNumber": 1,
         "MarkerInterpreter": "Jane_Smith",
-        "MarkerTypeID": "partition-id:reference-data--MarkerType:LithoStratigraphy:",
+        "MarkerTypeID": "partition-id:reference-data--MarkerType:Lithostratigraphy:",
         "FeatureTypeID": "partition-id:reference-data--FeatureType:Top:",
         "FeatureName": "Bone Spring",
         "PositiveVerticalDelta": 5.2,
@@ -525,7 +525,7 @@ To make this dataset discoverable, it needs to be referred to by a
         "MarkerDate": "2020-Feb-2",
         "MarkerObservationNumber": 2,
         "MarkerInterpreter": "Jane_Smith",
-        "MarkerTypeID": "partition-id:reference-data--MarkerType:LithoStratigraphy:",
+        "MarkerTypeID": "partition-id:reference-data--MarkerType:Lithostratigraphy:",
         "FeatureTypeID": "partition-id:reference-data--FeatureType:Top:",
         "FeatureName": "Wolfcamp",
         "PositiveVerticalDelta": 7,
@@ -558,7 +558,7 @@ assumed to have the following id and data properties
         "VerticalMeasurementID": "KB Feb 2020 New Drill",
         "VerticalMeasurement": 200.0,
         "VerticalMeasurementTypeID": "partition_id:reference-data--VerticalMeasurementType:KB:",
-        "VerticalMeasurementPathID": "partition_id:reference-data--VerticalMeasurementPath:ELEV:",
+        "VerticalMeasurementPathID": "partition_id:reference-data--VerticalMeasurementPath:TrueVerticalHeight:",
         "VerticalMeasurementUnitOfMeasureID": "partition_id:reference-data--UnitOfMeasure:ft%5BUS%5D:",
         "VerticalCRSID": "partition_id:reference-data--CoordinateReferenceSystem:Vertical::EPSG::5714:"
       }

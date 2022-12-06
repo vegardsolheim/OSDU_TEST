@@ -1,0 +1,72 @@
+@startuml
+hide methods
+skinparam groupInheritance 2
+skinparam class {
+    ArrowColor Black
+    BorderColor Black
+    BackgroundColor<<master-data>> LightSalmon
+    BackgroundColor<<work-product-component>> Gold
+    BackgroundColor<<abstract>> LightSteelBlue
+    BackgroundColor<<dataset>> Ivory
+    BackgroundColor<<reference-data>> Turquoise
+    BackgroundColor<<Abstraction>> LightSkyBlue
+    BackgroundColor<<error>> Red
+    BackgroundColor<<Activity>> LightSkyBlue
+    BackgroundColor<<ReferenceType>> LightSkyBlue
+    BackgroundColor<<WorkProductComponent>> LightSkyBlue
+    BackgroundColor<<Project>> LightSkyBlue
+    BackgroundColor<<File>> LightSkyBlue
+    BackgroundColor<<FileCollection>> LightSkyBlue
+    BackgroundColor<<MasterData>> LightSkyBlue
+    BackgroundColor<<nested array>> WhiteSmoke
+    BackgroundColor<<nested>> WhiteSmoke
+    packageStyle rectangle
+}
+package "LocalRockVolumeFeature Referenced-by View" <<rectangle>>
+{
+class "<size:24>LocalRockVolumeFeature</size>" as LocalRockVolumeFeature <<work-product-component>>
+left to right direction
+class "LocalRockVolumeFeature" <<work-product-component>>
+package "abstract Entities" as Abstract <<frame>>
+{
+abstract "AbstractInterpretation" <<abstract>> {
+AquiferInterpretation  →  FeatureID
+EarthModelInterpretation  →  FeatureID
+FaultInterpretation  →  FeatureID
+GeobodyBoundaryInterpretation  →  FeatureID
+GeobodyInterpretation  →  FeatureID
+GeologicUnitOccurrenceInterpretation  →  FeatureID
+HorizonInterpretation  →  FeatureID
+ReservoirCompartmentInterpretation  →  FeatureID
+RockFluidOrganizationInterpretation  →  FeatureID
+RockFluidUnitInterpretation  →  FeatureID
+StratigraphicColumnRankInterpretation  →  FeatureID
+StratigraphicUnitInterpretation  →  FeatureID
+StructuralOrganizationInterpretation  →  FeatureID
+VoidageGroupInterpretation  →  FeatureID
+}
+}
+package "work-product-component Entities" as WorkProductComponent <<frame>>
+{
+class "AquiferInterpretation" <<work-product-component>> {
+FeatureID
+}
+class "GeobodyInterpretation" <<work-product-component>> {
+FeatureID
+}
+class "ReservoirCompartmentInterpretation" <<work-product-component>> {
+FeatureID
+}
+class "RockFluidUnitInterpretation" <<work-product-component>> {
+FeatureID
+}
+class "StratigraphicUnitInterpretation" <<work-product-component>> {
+FeatureID
+}
+}
+"Abstract" -->  "LocalRockVolumeFeature" 
+"WorkProductComponent" -->  "LocalRockVolumeFeature" 
+abstract "AbstractWPCGroupType" <<Abstraction>>
+"LocalRockVolumeFeature" -right-|>  "AbstractWPCGroupType"
+}
+@enduml

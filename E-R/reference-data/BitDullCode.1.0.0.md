@@ -17,6 +17,36 @@ The IADC bit dull codes
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams BitDullCode
+
+
+## Outgoing Relationships for BitDullCode
+
+![BitDullCode](../_diagrams/reference-data/BitDullCode.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## BitDullCode Referenced by other Entities
+
+![BitDullCode](../_diagrams/reference-data/BitDullCode.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# BitDullCode Properties
+
 ## 1. Table of BitDullCode System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -102,35 +132,35 @@ The IADC bit dull codes
 * The table below shows all 27 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--BitDullCode:`|Code|Name|Description|AttributionAuthority|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|
-|BC|BC|BC|Broken Cone|IADC|Workbook Published/BitDullCode.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|BT|BT|BT|Broken teeth/cutters|IADC|Workbook Published/BitDullCode.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|BU|BU|BU|Balled Up|IADC|Workbook Published/BitDullCode.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|CC|CC|CC|Cracked Cone|IADC|Workbook Published/BitDullCode.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|CD|CD|CD|Cone Dragged|IADC|Workbook Published/BitDullCode.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|CI|CI|CI|Cone Interference|IADC|Workbook Published/BitDullCode.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|CR|CR|CR|Cored|IADC|Workbook Published/BitDullCode.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|CT|CT|CT|Chipped Teeth|IADC|Workbook Published/BitDullCode.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|ER|ER|ER|Erosion|IADC|Workbook Published/BitDullCode.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|FC|FC|FC|Flat Crested Wear|IADC|Workbook Published/BitDullCode.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|HC|HC|HC|Heat Checking|IADC|Workbook Published/BitDullCode.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|JD|JD|JD|Junk Damage|IADC|Workbook Published/BitDullCode.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|LC|LC|LC|Lost Cone|IADC|Workbook Published/BitDullCode.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|LN|LN|LN|Lost Nozzle|IADC|Workbook Published/BitDullCode.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|LT|LT|LT|Lost Teeth/Cutters|IADC|Workbook Published/BitDullCode.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|NO|NO|NO|No Dull/No Other Wear|IADC|Workbook Published/BitDullCode.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|OC|OC|OC|Off-Center Wear|IADC|Workbook Published/BitDullCode.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|PB|PB|PB|Pinched Bit|IADC|Workbook Published/BitDullCode.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|PN|PN|PN|Plugged Nozzle|IADC|Workbook Published/BitDullCode.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|RG|RG|RG|Rounded Gauge|IADC|Workbook Published/BitDullCode.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|RO|RO|RO|Ring Out|IADC|Workbook Published/BitDullCode.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|SD|SD|SD|Shirttail Damage|IADC|Workbook Published/BitDullCode.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|SS|SS|SS|Self-Sharpening Wear|IADC|Workbook Published/BitDullCode.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|TR|TR|TR|Tracking|IADC|Workbook Published/BitDullCode.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|unknown|unknown|unknown|The value is not known. This value should not be used in normal situations. All reasonable attempts should be made to determine the appropriate                value. Use of this value may result in rejection in some situations.|IADC|Workbook Published/BitDullCode.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|WO|WO|WO|WashOut on Bit|IADC|Workbook Published/BitDullCode.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|WT|WT|WT|Worn Teeth/Cutters|IADC|Workbook Published/BitDullCode.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
+|`id` with prefix `namespace:reference-data--BitDullCode:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|BC|BC|BC|-|Broken Cone|IADC|Workbook Published/BitDullCode.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
+|BT|BT|BT|-|Broken teeth/cutters|IADC|Workbook Published/BitDullCode.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
+|BU|BU|BU|-|Balled Up|IADC|Workbook Published/BitDullCode.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
+|CC|CC|CC|-|Cracked Cone|IADC|Workbook Published/BitDullCode.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
+|CD|CD|CD|-|Cone Dragged|IADC|Workbook Published/BitDullCode.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
+|CI|CI|CI|-|Cone Interference|IADC|Workbook Published/BitDullCode.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
+|CR|CR|CR|-|Cored|IADC|Workbook Published/BitDullCode.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
+|CT|CT|CT|-|Chipped Teeth|IADC|Workbook Published/BitDullCode.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
+|ER|ER|ER|-|Erosion|IADC|Workbook Published/BitDullCode.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
+|FC|FC|FC|-|Flat Crested Wear|IADC|Workbook Published/BitDullCode.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
+|HC|HC|HC|-|Heat Checking|IADC|Workbook Published/BitDullCode.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
+|JD|JD|JD|-|Junk Damage|IADC|Workbook Published/BitDullCode.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
+|LC|LC|LC|-|Lost Cone|IADC|Workbook Published/BitDullCode.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
+|LN|LN|LN|-|Lost Nozzle|IADC|Workbook Published/BitDullCode.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
+|LT|LT|LT|-|Lost Teeth/Cutters|IADC|Workbook Published/BitDullCode.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
+|NO|NO|NO|-|No Dull/No Other Wear|IADC|Workbook Published/BitDullCode.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
+|OC|OC|OC|-|Off-Center Wear|IADC|Workbook Published/BitDullCode.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
+|PB|PB|PB|-|Pinched Bit|IADC|Workbook Published/BitDullCode.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
+|PN|PN|PN|-|Plugged Nozzle|IADC|Workbook Published/BitDullCode.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
+|RG|RG|RG|-|Rounded Gauge|IADC|Workbook Published/BitDullCode.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
+|RO|RO|RO|-|Ring Out|IADC|Workbook Published/BitDullCode.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
+|SD|SD|SD|-|Shirttail Damage|IADC|Workbook Published/BitDullCode.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
+|SS|SS|SS|-|Self-Sharpening Wear|IADC|Workbook Published/BitDullCode.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
+|TR|TR|TR|-|Tracking|IADC|Workbook Published/BitDullCode.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
+|unknown|unknown|unknown|-|The value is not known. This value should not be used in normal situations. All reasonable attempts should be made to determine the appropriate                value. Use of this value may result in rejection in some situations.|IADC|Workbook Published/BitDullCode.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
+|WO|WO|WO|-|WashOut on Bit|IADC|Workbook Published/BitDullCode.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
+|WT|WT|WT|-|Worn Teeth/Cutters|IADC|Workbook Published/BitDullCode.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
 
 
  
@@ -141,25 +171,24 @@ The IADC bit dull codes
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [OperationsReport.1.0.0](../master-data/OperationsReport.1.0.0.md) | BitRecord[].InitialConditionDull | many (as array) |  |
 | Referred to by | [OperationsReport.1.0.0](../master-data/OperationsReport.1.0.0.md) | BitRecord[].FinalConditionDull | many (as array) |  |
+| Referred to by | [OperationsReport.1.1.0](../master-data/OperationsReport.1.1.0.md) | BitRecord[].InitialConditionDull | many (as array) |  |
+| Referred to by | [OperationsReport.1.1.0](../master-data/OperationsReport.1.1.0.md) | BitRecord[].FinalConditionDull | many (as array) |  |
+| Referred to by | [OperationsReport.1.2.0](../master-data/OperationsReport.1.2.0.md) | BitRecord[].InitialConditionDull | many (as array) |  |
+| Referred to by | [OperationsReport.1.2.0](../master-data/OperationsReport.1.2.0.md) | BitRecord[].FinalConditionDull | many (as array) |  |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
-# E-R Diagram BitDullCode
- 
-![BitDullCode.1.0.0](../_diagrams/reference-data/BitDullCode.1.0.0.png)
- 
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
- 
+
 # About the Report
- 
+
 The report presents the un-wrapped schema, i.e. any schema fragment inclusions are chased and included. The nested structure of the schema is represented by a "." notation. Example:
 ```
 {
@@ -170,13 +199,13 @@ The report presents the un-wrapped schema, i.e. any schema fragment inclusions a
 ```
 This results into the "Cumulative Name" `PropertyBlock.NestedProperty`.
 The documentation of the `PropertyBlock` object will appear in _italic_.
- 
+
 DEPRECATED properties or sub-structures are marked with ~~strike through text~~.
- 
+
 Arrays are indicated in "Cumulative Name" by `[]`.
- 
+
 In some places the schema uses the `oneOf` JSON schema keyword. The array members represent schema options or alternatives. Only one option is realized in a specific record. For the documentation the alternatives are listed in the "Parent Type" column with the `oneOf[n]` label; "n" represents the running number of the option in the `oneOf` array.
- 
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

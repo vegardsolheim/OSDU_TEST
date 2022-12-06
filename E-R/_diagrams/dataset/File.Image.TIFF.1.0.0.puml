@@ -1,8 +1,13 @@
 @startuml
+hide methods
+skinparam groupInheritance 2
 skinparam class {
+    ArrowColor Black
+    BorderColor Black
     BackgroundColor<<master-data>> LightSalmon
     BackgroundColor<<work-product-component>> Gold
     BackgroundColor<<abstract>> LightSteelBlue
+    BackgroundColor<<dataset>> Ivory
     BackgroundColor<<reference-data>> Turquoise
     BackgroundColor<<Abstraction>> LightSkyBlue
     BackgroundColor<<error>> Red
@@ -10,39 +15,29 @@ skinparam class {
     BackgroundColor<<ReferenceType>> LightSkyBlue
     BackgroundColor<<WorkProductComponent>> LightSkyBlue
     BackgroundColor<<Project>> LightSkyBlue
-    BackgroundColor<<Survey>> LightSkyBlue
-    BackgroundColor<<Dataset>> LightSkyBlue
     BackgroundColor<<File>> LightSkyBlue
     BackgroundColor<<FileCollection>> LightSkyBlue
+    BackgroundColor<<MasterData>> LightSkyBlue
+    BackgroundColor<<nested array>> WhiteSmoke
+    BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "File.Image.TIFF.1.0.0 Entity" <<rectangle>>
+package "File·Image·TIFF Outgoing Relationships View" <<rectangle>>
 {
-abstract class "Abstraction of Dataset" <<Dataset>>
-"Abstraction of Dataset" <|-- "File:Image:TIFF"
-abstract class "Abstraction of File" <<File>>
-"Abstraction of File" <|-- "File:Image:TIFF"
-class "File:Image:TIFF" <<dataset>>
-   note top of "File:Image:TIFF" : Class evaluated\nin this E-R diagram
-   abstract class "AbstractDataset" <<abstract>>
-   abstract class "AbstractFile" <<abstract>>
-   abstract class "AbstractFileSourceInfo" <<abstract>>
-   "AbstractFile" *-- "1" "AbstractFileSourceInfo" : "FileSourceInfo"
-   "File:Image:TIFF" *-- "1" "AbstractDataset" : "allOf"
-   "File:Image:TIFF" *-- "1" "AbstractFile" : "allOf"
+class "<size:16>File·Image·TIFF</size>" as File·Image·TIFF <<dataset>>
+
+class "Reference Data Relationships" <<reference-data>> {
+==
+"data.EncodingFormatTypeID" → EncodingFormatType
+==
+"data.FileSourceInfo.EncodingFormatTypeID" → EncodingFormatType
+==
+"data.SchemaFormatTypeID" → SchemaFormatType
 }
-package "Legend"  <<rectangle>> #EEEEEE {
-   abstract class "Super Type" <<Abstraction>>
-   class MasterDataEntity <<master-data>>
-   class WorkProductComponent <<work-product-component>>
-   abstract class AbstractEntity <<abstract>>
-   "Super Type" <|-- MasterDataEntity
-   MasterDataEntity *- "1" AbstractEntity : MasterDataEntity\nis composed of one\nAbstractEntity
-   WorkProductComponent *- "*" AbstractEntity : WorkProductComponent\nis composed of many\nAbstractEntities
-   MasterDataEntity "1" <-- WorkProductComponent : Relationship\nto one
-   class UnspecifiedEntity <<any-group-type>>
-   WorkProductComponent --> "*" UnspecifiedEntity: Named relationship\nto many
-   class ReferenceEntity << reference-data >>
-   WorkProductComponent --> "1" ReferenceEntity: Named relationship\nto one
+"File·Image·TIFF" .up.> "Reference Data Relationships"
+abstract "AbstractDataset" <<Abstraction>>
+"File·Image·TIFF" -right-|>  "AbstractDataset"
+abstract "AbstractFile" <<Abstraction>>
+"File·Image·TIFF" -right-|>  "AbstractFile"
 }
 @enduml

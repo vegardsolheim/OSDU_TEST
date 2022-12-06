@@ -17,6 +17,36 @@ The Perforating Gun Charge Size used in a perforation interval. The value is a n
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams PerforationGunChargeSize
+
+
+## Outgoing Relationships for PerforationGunChargeSize
+
+![PerforationGunChargeSize](../_diagrams/reference-data/PerforationGunChargeSize.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## PerforationGunChargeSize Referenced by other Entities
+
+![PerforationGunChargeSize](../_diagrams/reference-data/PerforationGunChargeSize.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# PerforationGunChargeSize Properties
+
 ## 1. Table of PerforationGunChargeSize System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -102,46 +132,46 @@ The Perforating Gun Charge Size used in a perforation interval. The value is a n
 * The table below shows all 38 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--PerforationGunChargeSize:`|Code|Name|Description|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|
-|1-gm|1-gm|1|1 gm|Workbook Published/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|10-gm|10-gm|10|10 gm|Workbook Published/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|11-gm|11-gm|11|11 gm|Workbook Published/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|11.5-gm|11.5-gm|11.5|11.5 gm|Workbook Published/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|12-gm|12-gm|12|12 gm|Workbook Published/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|12.5-gm|12.5-gm|12.5|12.5 gm|Workbook Published/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|13-gm|13-gm|13|13 gm|Workbook Published/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|14-gm|14-gm|14|14 gm|Workbook Published/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|15-gm|15-gm|15|15 gm|Workbook Published/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|16-gm|16-gm|16|16 gm|Workbook Published/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|17-gm|17-gm|17|17 gm|Workbook Published/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|18-gm|18-gm|18|18 gm|Workbook Published/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|19-gm|19-gm|19|19 gm|Workbook Published/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|2.5-gm|2.5-gm|2.5|2.5 gm|Workbook Published/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|2.7-gm|2.7-gm|2.7|2.7 gm|Workbook Published/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|20-gm|20-gm|20|20 gm|Workbook Published/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|20.5-gm|20.5-gm|20.5|20.5 gm|Workbook Published/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|22-gm|22-gm|22|22 gm|Workbook Published/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|22.7-gm|22.7-gm|22.7|22.7 gm|Workbook Published/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|23-gm|23-gm|23|23 gm|Workbook Published/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|25-gm|25-gm|25|25 gm|Workbook Published/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|26-gm|26-gm|26|26 gm|Workbook Published/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|27.7-gm|27.7-gm|27.7|27.7 gm|Workbook Published/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|29-gm|29-gm|29|29 gm|Workbook Published/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|3-gm|3-gm|3|3 gm|Workbook Published/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|3.4-gm|3.4-gm|3.4|3.4 gm|Workbook Published/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|32-gm|32-gm|32|32 gm|Workbook Published/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|39-gm|39-gm|39|39 gm|Workbook Published/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|4-gm|4-gm|4|4 gm|Workbook Published/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|5-gm|5-gm|5|5 gm|Workbook Published/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|5.5-gm|5.5-gm|5.5|5.5 gm|Workbook Published/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|52-gm|52-gm|52|52 gm|Workbook Published/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|6-gm|6-gm|6|6 gm|Workbook Published/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|6.5-gm|6.5-gm|6.5|6.5 gm|Workbook Published/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|6.8-gm|6.8-gm|6.8|6.8 gm|Workbook Published/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|7-gm|7-gm|7|7 gm|Workbook Published/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|7.5-gm|7.5-gm|7.5|7.5 gm|Workbook Published/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|8-gm|8-gm|8|8 gm|Workbook Published/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|`id` with prefix `namespace:reference-data--PerforationGunChargeSize:`|Code|Name|Alias|Description|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|
+|1-gm|1-gm|1|-|1 gm|Workbook Published/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|10-gm|10-gm|10|-|10 gm|Workbook Published/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|11-gm|11-gm|11|-|11 gm|Workbook Published/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|11.5-gm|11.5-gm|11.5|-|11.5 gm|Workbook Published/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|12-gm|12-gm|12|-|12 gm|Workbook Published/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|12.5-gm|12.5-gm|12.5|-|12.5 gm|Workbook Published/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|13-gm|13-gm|13|-|13 gm|Workbook Published/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|14-gm|14-gm|14|-|14 gm|Workbook Published/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|15-gm|15-gm|15|-|15 gm|Workbook Published/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|16-gm|16-gm|16|-|16 gm|Workbook Published/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|17-gm|17-gm|17|-|17 gm|Workbook Published/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|18-gm|18-gm|18|-|18 gm|Workbook Published/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|19-gm|19-gm|19|-|19 gm|Workbook Published/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|2.5-gm|2.5-gm|2.5|-|2.5 gm|Workbook Published/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|2.7-gm|2.7-gm|2.7|-|2.7 gm|Workbook Published/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|20-gm|20-gm|20|-|20 gm|Workbook Published/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|20.5-gm|20.5-gm|20.5|-|20.5 gm|Workbook Published/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|22-gm|22-gm|22|-|22 gm|Workbook Published/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|22.7-gm|22.7-gm|22.7|-|22.7 gm|Workbook Published/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|23-gm|23-gm|23|-|23 gm|Workbook Published/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|25-gm|25-gm|25|-|25 gm|Workbook Published/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|26-gm|26-gm|26|-|26 gm|Workbook Published/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|27.7-gm|27.7-gm|27.7|-|27.7 gm|Workbook Published/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|29-gm|29-gm|29|-|29 gm|Workbook Published/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|3-gm|3-gm|3|-|3 gm|Workbook Published/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|3.4-gm|3.4-gm|3.4|-|3.4 gm|Workbook Published/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|32-gm|32-gm|32|-|32 gm|Workbook Published/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|39-gm|39-gm|39|-|39 gm|Workbook Published/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|4-gm|4-gm|4|-|4 gm|Workbook Published/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|5-gm|5-gm|5|-|5 gm|Workbook Published/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|5.5-gm|5.5-gm|5.5|-|5.5 gm|Workbook Published/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|52-gm|52-gm|52|-|52 gm|Workbook Published/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|6-gm|6-gm|6|-|6 gm|Workbook Published/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|6.5-gm|6.5-gm|6.5|-|6.5 gm|Workbook Published/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|6.8-gm|6.8-gm|6.8|-|6.8 gm|Workbook Published/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|7-gm|7-gm|7|-|7 gm|Workbook Published/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|7.5-gm|7.5-gm|7.5|-|7.5 gm|Workbook Published/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|8-gm|8-gm|8|-|8 gm|Workbook Published/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
 
 
  
@@ -152,6 +182,9 @@ The Perforating Gun Charge Size used in a perforation interval. The value is a n
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PerforationInterval.1.0.0](../master-data/PerforationInterval.1.0.0.md) | ChargeSize | one |  |
@@ -159,9 +192,9 @@ The Perforating Gun Charge Size used in a perforation interval. The value is a n
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # About the Report
- 
+
 The report presents the un-wrapped schema, i.e. any schema fragment inclusions are chased and included. The nested structure of the schema is represented by a "." notation. Example:
 ```
 {
@@ -172,13 +205,13 @@ The report presents the un-wrapped schema, i.e. any schema fragment inclusions a
 ```
 This results into the "Cumulative Name" `PropertyBlock.NestedProperty`.
 The documentation of the `PropertyBlock` object will appear in _italic_.
- 
+
 DEPRECATED properties or sub-structures are marked with ~~strike through text~~.
- 
+
 Arrays are indicated in "Cumulative Name" by `[]`.
- 
+
 In some places the schema uses the `oneOf` JSON schema keyword. The array members represent schema options or alternatives. Only one option is realized in a specific record. For the documentation the alternatives are listed in the "Parent Type" column with the `oneOf[n]` label; "n" represents the running number of the option in the `oneOf` array.
- 
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

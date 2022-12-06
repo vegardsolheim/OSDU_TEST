@@ -474,6 +474,41 @@ explained by `data.Description`. The scope of the value is given.
 
 ---
 
+## Appendix D.4 Schema Upgrade
+
+OSDU schemas undergo evolutionary growth following the principles of semantic versioning, 
+[https://semver.org](https://semver.org). To enable (automated) upgrades, OSDU data Definitions provides resources to
+enable upgrade. Very often, better upgrades can be performed with contextual knowledge, i.e., knowledge about usage
+patterns, custom reference-data values present in the platform.
+
+The resources support two kinds of upgrades, structural upgrades and reference-data value mappings.
+
+### Appendix D.4.1 Schema Upgrade
+
+OSDU data Definitions provides default schema upgrade configurations in the 
+[SchemaUpgradeResources folder](../../SchemaUpgradeResources). Instructions are expressed as
+[JOLT operations](https://github.com/bazaarvoice/jolt#readme). The default transformation changes the record kind from
+the previous version to the next version. An expected value is added so that the data Definitions script can test that
+the values was actually transformed.
+
+OSDU data Definitions and Operators can augment the operations list - the JOLT operations are kept in 
+[reference-data--SchemaUpgradeSpecification](../../E-R/reference-data/SchemaUpgradeSpecification.1.0.0.md), which is 
+under LOCAL governance. For detailed examples, please see the 
+[WorkedExamples/Upgrades](../../Examples/WorkedExamples/Upgrades/README.md).
+
+### Appendix D.4.2 Reference Value Upgrade
+
+Over time, OSDU in collaboration with PPDM have improved reference-value lists. This means that a number of reference
+values have been deprecated and superseded by better codes.
+
+OSDU Data Definitions transforms the deprecation information into upgrade look-up tables. At the same time, the usage of
+the reference-data types is known via the schema definitions. This usage information is packaged together with the value
+look-up into [reference-data--ReferenceValueUpgradeLookUp](../../E-R/reference-data/ReferenceValueUpgradeLookUp.1.0.0.md)) to feed the Schema Upgrade Service. 
+
+A number of examples have been worked out in the [WorkedExamples/Upgrades](../../Examples/WorkedExamples/Upgrades/README.md).
+
+---
+
 ## Links
 
 1. Return to the [Beginning of the Chapter](#TOC)

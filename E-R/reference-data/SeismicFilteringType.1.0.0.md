@@ -16,6 +16,36 @@ Class of final applied filters, for ex. high cut, low cut, spiking deconvolution
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams SeismicFilteringType
+
+
+## Outgoing Relationships for SeismicFilteringType
+
+![SeismicFilteringType](../_diagrams/reference-data/SeismicFilteringType.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## SeismicFilteringType Referenced by other Entities
+
+![SeismicFilteringType](../_diagrams/reference-data/SeismicFilteringType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# SeismicFilteringType Properties
+
 ## 1. Table of SeismicFilteringType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -92,21 +122,21 @@ Class of final applied filters, for ex. high cut, low cut, spiking deconvolution
 * The table below shows all 13 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--SeismicFilteringType:`|Code|Name|Description|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|
-|Bandpass|Bandpass|Bandpass|Lower and upper frequencies filtered out.|Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436.|2021-02-10T09:05:03+01:00|
-|Decon|Decon|Spiking Deconvolution|Time-domain, least squares prediction of flat spectrum..|Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436.|2021-02-10T09:05:03+01:00|
-|Demultiple|Demultiple|Multiple Elimination|General class of multiple removal.|Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436.|2021-02-10T09:05:03+01:00|
-|FK|FK|F-K|Signal removal in frequency-wavenumber space.|Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436.|2021-02-10T09:05:03+01:00|
-|HighCut|HighCut|High Cut|Upper frequencies filtered out (aka Low pass)|Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436.|2021-02-10T09:05:03+01:00|
-|KL|KL|K-L|Karhunen–Loève filter.|Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436.|2021-02-10T09:05:03+01:00|
-|LowCut|LowCut|Low Cut|Lower frequencies filtered out (aka High pass)|Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436.|2021-02-10T09:05:03+01:00|
-|MaxEntropy|MaxEntropy|Maximum Entropy|Signal prediction with maximum uncertainty using burg method.|Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436.|2021-02-10T09:05:03+01:00|
-|MinEntropy|MinEntropy|Minimum Entropy|Signal prediction maximizing spikiness.|Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436.|2021-02-10T09:05:03+01:00|
-|Notch|Notch|Notch|Specific, narrow band of frequencies filtered out.|Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436.|2021-02-10T09:05:03+01:00|
-|PredDecon|PredDecon|Predictive Deconvolution|Time domain, least squares prediction and removal of time shifted signal.|Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436.|2021-02-10T09:05:03+01:00|
-|TauP|TauP|Tau-P|Signal removal in ray parameter-intercept time space.|Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436.|2021-02-10T09:05:03+01:00|
-|Wiener|Wiener|Wiener|General class least-squares filtering using wiener-levinson method.|Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436.|2021-02-10T09:05:03+01:00|
+|`id` with prefix `namespace:reference-data--SeismicFilteringType:`|Code|Name|Alias|Description|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|
+|Bandpass|Bandpass|Bandpass|-|Lower and upper frequencies filtered out.|Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436.|2021-02-10T09:05:03+01:00|
+|Decon|Decon|Spiking Deconvolution|-|Time-domain, least squares prediction of flat spectrum..|Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436.|2021-02-10T09:05:03+01:00|
+|Demultiple|Demultiple|Multiple Elimination|-|General class of multiple removal.|Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436.|2021-02-10T09:05:03+01:00|
+|FK|FK|F-K|-|Signal removal in frequency-wavenumber space.|Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436.|2021-02-10T09:05:03+01:00|
+|HighCut|HighCut|High Cut|-|Upper frequencies filtered out (aka Low pass)|Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436.|2021-02-10T09:05:03+01:00|
+|KL|KL|K-L|-|Karhunen–Loève filter.|Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436.|2021-02-10T09:05:03+01:00|
+|LowCut|LowCut|Low Cut|-|Lower frequencies filtered out (aka High pass)|Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436.|2021-02-10T09:05:03+01:00|
+|MaxEntropy|MaxEntropy|Maximum Entropy|-|Signal prediction with maximum uncertainty using burg method.|Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436.|2021-02-10T09:05:03+01:00|
+|MinEntropy|MinEntropy|Minimum Entropy|-|Signal prediction maximizing spikiness.|Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436.|2021-02-10T09:05:03+01:00|
+|Notch|Notch|Notch|-|Specific, narrow band of frequencies filtered out.|Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436.|2021-02-10T09:05:03+01:00|
+|PredDecon|PredDecon|Predictive Deconvolution|-|Time domain, least squares prediction and removal of time shifted signal.|Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436.|2021-02-10T09:05:03+01:00|
+|TauP|TauP|Tau-P|-|Signal removal in ray parameter-intercept time space.|Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436.|2021-02-10T09:05:03+01:00|
+|Wiener|Wiener|Wiener|-|General class least-squares filtering using wiener-levinson method.|Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436.|2021-02-10T09:05:03+01:00|
 
 
  
@@ -117,26 +147,22 @@ Class of final applied filters, for ex. high cut, low cut, spiking deconvolution
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [SeismicTraceData.1.0.0](../work-product-component/SeismicTraceData.1.0.0.md) | SeismicFilteringTypeID | one |  |
 | Referred to by | [SeismicTraceData.1.1.0](../work-product-component/SeismicTraceData.1.1.0.md) | SeismicFilteringTypeID | one |  |
 | Referred to by | [SeismicTraceData.1.2.0](../work-product-component/SeismicTraceData.1.2.0.md) | SeismicFilteringTypeID | one |  |
+| Referred to by | [SeismicTraceData.1.3.0](../work-product-component/SeismicTraceData.1.3.0.md) | SeismicFilteringTypeID | one |  |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
-# E-R Diagram SeismicFilteringType
- 
-![SeismicFilteringType.1.0.0](../_diagrams/reference-data/SeismicFilteringType.1.0.0.png)
- 
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
- 
+
 # About the Report
- 
+
 The report presents the un-wrapped schema, i.e. any schema fragment inclusions are chased and included. The nested structure of the schema is represented by a "." notation. Example:
 ```
 {
@@ -147,13 +173,13 @@ The report presents the un-wrapped schema, i.e. any schema fragment inclusions a
 ```
 This results into the "Cumulative Name" `PropertyBlock.NestedProperty`.
 The documentation of the `PropertyBlock` object will appear in _italic_.
- 
+
 DEPRECATED properties or sub-structures are marked with ~~strike through text~~.
- 
+
 Arrays are indicated in "Cumulative Name" by `[]`.
- 
+
 In some places the schema uses the `oneOf` JSON schema keyword. The array members represent schema options or alternatives. Only one option is realized in a specific record. For the documentation the alternatives are listed in the "Parent Type" column with the `oneOf[n]` label; "n" represents the running number of the option in the `oneOf` array.
- 
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
