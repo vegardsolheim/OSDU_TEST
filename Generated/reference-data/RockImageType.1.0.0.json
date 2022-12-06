@@ -122,7 +122,7 @@
   "x-osdu-review-status": "Accepted",
   "x-osdu-governance-model": "OPEN",
   "x-osdu-governance-authorities": [
-    "SomeAuthority"
+    "OSDU"
   ],
   "x-osdu-virtual-properties": {
     "data.VirtualProperties.DefaultName": {

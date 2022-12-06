@@ -2,6 +2,8 @@
   "x-osdu-review-status": "Accepted",
   "x-osdu-supported-file-formats": [
     "JPEG",
+    "PNG",
+    "TIFF",
     "DICOM"
   ],
   "$id": "https://schema.osdu.opengroup.org/json/work-product-component/RockImage.1.0.0.json",
