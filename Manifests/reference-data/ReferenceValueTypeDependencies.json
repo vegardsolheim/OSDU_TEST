@@ -303,6 +303,7 @@
     "WellheadConnection.1.0.0",
     "WorkflowPersonaType.1.0.0",
     "WorkflowUsageType.1.0.0",
+    "ExternalReferenceValueMapping.1.0.0",
     "ReferenceValueUpgradeLookUp.1.0.0"
   ],
   "ManifestsToBeInternallyOrdered": [
