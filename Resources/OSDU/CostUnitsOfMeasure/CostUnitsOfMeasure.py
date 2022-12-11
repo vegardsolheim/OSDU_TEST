@@ -254,7 +254,7 @@ class CostUnitSpreadsheet(object):
     def __set_cell_value(self, ws: Worksheet, row: int, col: int, value) -> Cell:
         cell = ws.cell(row, col)
         old_value = cell.value
-        if old_value is None or not Utility.equal(old_value, value):
+        if not Utility.equal(old_value, value):
             cell = ws.cell(row, col, value)
             if not self.__must_write:
                 print(f'First difference in row={row}, column={col}; old={str(old_value)}, new={str(value)}')
@@ -352,7 +352,9 @@ class CostUnitSpreadsheet(object):
                 unit['CoefficientD'] = 0.0
                 if '[@' in unit['Code']:
                     condition = '[@' + unit['Code'].split('[@')[-1]
-                    unit['Name'] = f'{unit["Name"]} at standard condition {condition}'
+                    which_condition = 'normal' if condition.startswith('[@0deg') \
+                else 'standard'  # distinguish name like in symbol: S/standard versus N/normal
+                    unit['Name'] = f'{unit["Name"]} at {which_condition} condition {condition}'
                 unit['IsBaseUnit'] = unit['CoefficientB'] == 1 and unit['CoefficientC'] == 1
                 rid, dim_name, dim_code, uq_pr = self.__get_unit_quantity_rid_dim_name_dim_code(item['UnitQuantity'])
                 unit['UnitQuantityID'] = rid
