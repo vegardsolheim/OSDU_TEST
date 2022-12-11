@@ -478,7 +478,6 @@
           "ARS/1E6 m3[@15degC,1atm]",
           "ARS/L[@0degC,1bar]",
           "ARS/L[@15degC,1atm]",
-          "ARS/Sm3",
           "ARS/bbl[@60degF,1atm]",
           "ARS/ft3[@60degF,1atm]",
           "ARS/m3[@0degC,1bar]",
@@ -487,8 +486,8 @@
         "ParentUnitQuantity": "cost/L3",
         "PersistableReference": "{\"ancestry\":\"cost/L3.ARS per standard volume\",\"type\":\"UM\"}",
         "UnitDimension": "cost/L3",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 443dad7a.",
-        "CommitDate": "2022-11-28T13:59:35+01:00"
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA c30d6376.",
+        "CommitDate": "2022-12-11T17:35:27+01:00"
       }
     },
     {
@@ -921,7 +920,6 @@
           "AUD/1E6 m3[@15degC,1atm]",
           "AUD/L[@0degC,1bar]",
           "AUD/L[@15degC,1atm]",
-          "AUD/Sm3",
           "AUD/bbl[@60degF,1atm]",
           "AUD/ft3[@60degF,1atm]",
           "AUD/m3[@0degC,1bar]",
@@ -930,8 +928,8 @@
         "ParentUnitQuantity": "cost/L3",
         "PersistableReference": "{\"ancestry\":\"cost/L3.AUD per standard volume\",\"type\":\"UM\"}",
         "UnitDimension": "cost/L3",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 443dad7a.",
-        "CommitDate": "2022-11-28T13:59:35+01:00"
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA c30d6376.",
+        "CommitDate": "2022-12-11T17:35:27+01:00"
       }
     },
     {
@@ -1364,7 +1362,6 @@
           "BRL/1E6 m3[@15degC,1atm]",
           "BRL/L[@0degC,1bar]",
           "BRL/L[@15degC,1atm]",
-          "BRL/Sm3",
           "BRL/bbl[@60degF,1atm]",
           "BRL/ft3[@60degF,1atm]",
           "BRL/m3[@0degC,1bar]",
@@ -1373,8 +1370,8 @@
         "ParentUnitQuantity": "cost/L3",
         "PersistableReference": "{\"ancestry\":\"cost/L3.BRL per standard volume\",\"type\":\"UM\"}",
         "UnitDimension": "cost/L3",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 443dad7a.",
-        "CommitDate": "2022-11-28T13:59:35+01:00"
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA c30d6376.",
+        "CommitDate": "2022-12-11T17:35:27+01:00"
       }
     },
     {
@@ -1807,7 +1804,6 @@
           "CAD/1E6 m3[@15degC,1atm]",
           "CAD/L[@0degC,1bar]",
           "CAD/L[@15degC,1atm]",
-          "CAD/Sm3",
           "CAD/bbl[@60degF,1atm]",
           "CAD/ft3[@60degF,1atm]",
           "CAD/m3[@0degC,1bar]",
@@ -1816,8 +1812,8 @@
         "ParentUnitQuantity": "cost/L3",
         "PersistableReference": "{\"ancestry\":\"cost/L3.CAD per standard volume\",\"type\":\"UM\"}",
         "UnitDimension": "cost/L3",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 443dad7a.",
-        "CommitDate": "2022-11-28T13:59:35+01:00"
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA c30d6376.",
+        "CommitDate": "2022-12-11T17:35:27+01:00"
       }
     },
     {
@@ -2250,7 +2246,6 @@
           "DKK/1E6 m3[@15degC,1atm]",
           "DKK/L[@0degC,1bar]",
           "DKK/L[@15degC,1atm]",
-          "DKK/Sm3",
           "DKK/bbl[@60degF,1atm]",
           "DKK/ft3[@60degF,1atm]",
           "DKK/m3[@0degC,1bar]",
@@ -2259,8 +2254,8 @@
         "ParentUnitQuantity": "cost/L3",
         "PersistableReference": "{\"ancestry\":\"cost/L3.DKK per standard volume\",\"type\":\"UM\"}",
         "UnitDimension": "cost/L3",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 443dad7a.",
-        "CommitDate": "2022-11-28T13:59:35+01:00"
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA c30d6376.",
+        "CommitDate": "2022-12-11T17:35:27+01:00"
       }
     },
     {
@@ -2693,7 +2688,6 @@
           "EUR/1E6 m3[@15degC,1atm]",
           "EUR/L[@0degC,1bar]",
           "EUR/L[@15degC,1atm]",
-          "EUR/Sm3",
           "EUR/bbl[@60degF,1atm]",
           "EUR/ft3[@60degF,1atm]",
           "EUR/m3[@0degC,1bar]",
@@ -2702,8 +2696,8 @@
         "ParentUnitQuantity": "cost/L3",
         "PersistableReference": "{\"ancestry\":\"cost/L3.EUR per standard volume\",\"type\":\"UM\"}",
         "UnitDimension": "cost/L3",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 443dad7a.",
-        "CommitDate": "2022-11-28T13:59:35+01:00"
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA c30d6376.",
+        "CommitDate": "2022-12-11T17:35:27+01:00"
       }
     },
     {
@@ -3136,7 +3130,6 @@
           "GBP/1E6 m3[@15degC,1atm]",
           "GBP/L[@0degC,1bar]",
           "GBP/L[@15degC,1atm]",
-          "GBP/Sm3",
           "GBP/bbl[@60degF,1atm]",
           "GBP/ft3[@60degF,1atm]",
           "GBP/m3[@0degC,1bar]",
@@ -3145,8 +3138,8 @@
         "ParentUnitQuantity": "cost/L3",
         "PersistableReference": "{\"ancestry\":\"cost/L3.GBP per standard volume\",\"type\":\"UM\"}",
         "UnitDimension": "cost/L3",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 443dad7a.",
-        "CommitDate": "2022-11-28T13:59:35+01:00"
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA c30d6376.",
+        "CommitDate": "2022-12-11T17:35:27+01:00"
       }
     },
     {
@@ -3579,7 +3572,6 @@
           "NOK/1E6 m3[@15degC,1atm]",
           "NOK/L[@0degC,1bar]",
           "NOK/L[@15degC,1atm]",
-          "NOK/Sm3",
           "NOK/bbl[@60degF,1atm]",
           "NOK/ft3[@60degF,1atm]",
           "NOK/m3[@0degC,1bar]",
@@ -3588,8 +3580,8 @@
         "ParentUnitQuantity": "cost/L3",
         "PersistableReference": "{\"ancestry\":\"cost/L3.NOK per standard volume\",\"type\":\"UM\"}",
         "UnitDimension": "cost/L3",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 443dad7a.",
-        "CommitDate": "2022-11-28T13:59:35+01:00"
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA c30d6376.",
+        "CommitDate": "2022-12-11T17:35:27+01:00"
       }
     },
     {
@@ -4022,7 +4014,6 @@
           "RUB/1E6 m3[@15degC,1atm]",
           "RUB/L[@0degC,1bar]",
           "RUB/L[@15degC,1atm]",
-          "RUB/Sm3",
           "RUB/bbl[@60degF,1atm]",
           "RUB/ft3[@60degF,1atm]",
           "RUB/m3[@0degC,1bar]",
@@ -4031,8 +4022,8 @@
         "ParentUnitQuantity": "cost/L3",
         "PersistableReference": "{\"ancestry\":\"cost/L3.RUB per standard volume\",\"type\":\"UM\"}",
         "UnitDimension": "cost/L3",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA 443dad7a.",
-        "CommitDate": "2022-11-28T13:59:35+01:00"
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA c30d6376.",
+        "CommitDate": "2022-12-11T17:35:27+01:00"
       }
     },
     {
@@ -4465,7 +4456,6 @@
           "USD/1E6 m3[@15degC,1atm]",
           "USD/L[@0degC,1bar]",
           "USD/L[@15degC,1atm]",
-          "USD/Sm3",
           "USD/bbl[@60degF,1atm]",
           "USD/ft3[@60degF,1atm]",
           "USD/m3[@0degC,1bar]",
@@ -4474,8 +4464,8 @@
         "ParentUnitQuantity": "cost/L3",
         "PersistableReference": "{\"ancestry\":\"cost/L3.USD per standard volume\",\"type\":\"UM\"}",
         "UnitDimension": "cost/L3",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA a684ab67.",
-        "CommitDate": "2022-11-28T14:39:46+01:00"
+        "Source": "Workbook Published/UnitQuantity.1.0.0.CostUnits.xlsx; commit SHA c30d6376.",
+        "CommitDate": "2022-12-11T17:35:27+01:00"
       }
     },
     {
