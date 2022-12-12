@@ -43,7 +43,7 @@
       "UnitDimension": "cost/L3",
       "Ancestry": "cost/L3",
       "ParentUnitQuantity": "cost/L3",
-      "BaseForConversion": "{cur}/Sm3"
+      "BaseForConversion": "{cur}/m3[@15degC,1atm]"
     },
     "(cost per volume) per time": {
       "Code": "(cost per volume) per time",
