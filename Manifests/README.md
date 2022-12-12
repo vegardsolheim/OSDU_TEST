@@ -5,7 +5,7 @@ Please use the arrow keys on your keyboard or the scrollbar below the table to s
 
 There are some interdependencies between different reference value types, which require a specific manifest processing/loading sequence. This sequence is published in &rarr; [IngestionSequence](reference-data/IngestionSequence.json).
  
-**Youngest commit date for all manifests: 2022-12-11T16:35:27+00:00 UTC**
+**Youngest commit date for all manifests: 2022-12-12T12:41:19+00:00 UTC**
  
 |Reference Value Type (Schema Version)|Governance Model|Source Folder|Value Count|Commit SHA|Status|Workbook|Manifest<br>[Sequence No.]|Last Commit Date (UTC)|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -250,7 +250,7 @@ There are some interdependencies between different reference value types, which 
 |TubularUmbilicalType:1.0.0|LOCAL|Published|2|`c1d72417`|Committed|&rarr; [TubularUmbilicalType.1.0.0.xlsx](../Published/TubularUmbilicalType.1.0.0.xlsx)|&rarr; [TubularUmbilicalType.1.0.0.json](reference-data/LOCAL/TubularUmbilicalType.1.0.0.json) [233]|<tt>2021&#8209;03&#8209;16T10:23:02</tt>|
 |UnitOfMeasure:1.0.0|OPEN|Published|460|`c30d6376`|Committed|&rarr; [UnitOfMeasure.1.0.0.CostUnits.xlsx](../Published/UnitOfMeasure.1.0.0.CostUnits.xlsx)|&rarr; [UnitOfMeasure.1.0.0.CostUnits.json](reference-data/OPEN/UnitOfMeasure.1.0.0.CostUnits.json) [43]|<tt>2022&#8209;12&#8209;11T16:35:27</tt>|
 |UnitOfMeasure:1.0.0|OPEN|Published|1442|`4b3c8e86`|Committed|&rarr; [UnitOfMeasure.1.0.0.xlsx](../Published/UnitOfMeasure.1.0.0.xlsx)|&rarr; [UnitOfMeasure.1.0.0.json](reference-data/OPEN/UnitOfMeasure.1.0.0.json) [42]|<tt>2021&#8209;10&#8209;30T14:40:06</tt>|
-|UnitQuantity:1.0.0|OPEN|Published|98|`c30d6376`|Committed|&rarr; [UnitQuantity.1.0.0.CostUnits.xlsx](../Published/UnitQuantity.1.0.0.CostUnits.xlsx)|&rarr; [UnitQuantity.1.0.0.CostUnits.json](reference-data/OPEN/UnitQuantity.1.0.0.CostUnits.json) [34]|<tt>2022&#8209;12&#8209;11T16:35:27</tt>|
+|UnitQuantity:1.0.0|OPEN|Published|98|`8a8287f0`|Committed|&rarr; [UnitQuantity.1.0.0.CostUnits.xlsx](../Published/UnitQuantity.1.0.0.CostUnits.xlsx)|&rarr; [UnitQuantity.1.0.0.CostUnits.json](reference-data/OPEN/UnitQuantity.1.0.0.CostUnits.json) [34]|<tt>2022&#8209;12&#8209;12T12:41:19</tt>|
 |UnitQuantity:1.0.0|OPEN|Published|305|`4b3c8e86`|Committed|&rarr; [UnitQuantity.1.0.0.xlsx](../Published/UnitQuantity.1.0.0.xlsx)|&rarr; [UnitQuantity.1.0.0.json](reference-data/OPEN/UnitQuantity.1.0.0.json) [33]|<tt>2021&#8209;10&#8209;30T14:40:06</tt>|
 |ValueChainStatusType:1.0.0|FIXED|Published|4|`285303df`|Committed|&rarr; [ValueChainStatusType.1.0.0.xlsx](../Published/ValueChainStatusType.1.0.0.xlsx)|&rarr; [ValueChainStatusType.1.0.0.json](reference-data/FIXED/ValueChainStatusType.1.0.0.json) [235]|<tt>2022&#8209;01&#8209;06T08:31:36</tt>|
 |VelocityAnalysisMethod:1.0.0|OPEN|Published|2|`38615b34`|Committed|&rarr; [VelocityAnalysisMethod.1.0.0.xlsx](../Published/VelocityAnalysisMethod.1.0.0.xlsx)|&rarr; [VelocityAnalysisMethod.1.0.0.json](reference-data/OPEN/VelocityAnalysisMethod.1.0.0.json) [236]|<tt>2021&#8209;02&#8209;25T14:18:48</tt>|
