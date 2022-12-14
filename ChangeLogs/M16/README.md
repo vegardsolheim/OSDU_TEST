@@ -84,3 +84,215 @@ The description for code Regular2DGrid is corrected:
 
 ---
 
+## UnitQuantity CostUnits
+
+A separate workbook is provided to generate separate UnitQuantity manifests, which can be loaded on demand on top of the
+Energistics Unit of Measure Standard V1.0 unit quantities.
+
+Cost UnitQuantity share a root UnitQuantity, which no units relate to (dimension is set to `"0"`). Specific currency
+codes are then declared as children of the root UnitQuantity. The currency code specific UnitQuantity records have
+MemberUnits. This design prevents conversions between currencies (provided the converter implementations pay attention
+to the unit's UnitQuantity relationship).
+
+### Root UnitQuantity for Costs
+
+| `id`                                                   | Name                                   | Description              |
+|--------------------------------------------------------|----------------------------------------|--------------------------|
+| partition-id:reference-data--UnitQuantity:cost%2FL3T   | (cost in CURRENCY per volume) per time | Volumetric Cost per Time |-|
+| partition-id:reference-data--UnitQuantity:cost%2FL3    | cost in CURRENCY per standard volume   | Cost per Standard Volume |-|
+| partition-id:reference-data--UnitQuantity:cost%2FL     | cost in CURRENCY per length            | Cost per Length          |-|
+| partition-id:reference-data--UnitQuantity:cost%2FM     | cost in CURRENCY per mass              | Cost per Mass            |-|
+| partition-id:reference-data--UnitQuantity:cost%2FT     | cost in CURRENCY per time              | Cost per Time            |-|
+| partition-id:reference-data--UnitQuantity:costT2%2FL2M | cost in CURRENCY per energy            | Energy Cost              |-|
+| partition-id:reference-data--UnitQuantity:costT3%2FL2M | cost in CURRENCY per power             | Power Cost               |-|
+| partition-id:reference-data--UnitQuantity:cost         | cost in CURRENCY                       | Cost                     |-|
+
+### Currency Specific UnitQuantity
+
+The list is alphabetically sorted.
+
+The following list of currencies are provided by OSDU (OSDU governance in contrast to the Energistics QunitQuantity
+definitions from Unit of Measure Standard V1.0):
+* `ARS` — Argentine Peso
+* `AUD` — Australian Dollar
+* `BRL` — Brazilian Real
+* `CAD` — Canadian Dollar
+* `DKK` — Danish Krone
+* `EUR` — Euro
+* `GBP` — Pound Sterling
+* `NOK` — Norwegian Krone
+* `RUB` — Russian Ruble
+* `USD` — US Dollar
+
+The currency symbols and names are derived from the [Currency:1.0.0](../../Manifests/reference-data/OPEN/Currency.1.0.0.json) manifest.
+
+| `id`                                                                            | Name                              | Description                                         |
+|---------------------------------------------------------------------------------|-----------------------------------|-----------------------------------------------------|
+| partition-id:reference-data--UnitQuantity:%28ARS%20per%20volume%29%20per%20time | (cost in ARS per volume) per time | Volumetric Cost in Argentine Peso (ARS) per Time    |-|
+| partition-id:reference-data--UnitQuantity:%28AUD%20per%20volume%29%20per%20time | (cost in AUD per volume) per time | Volumetric Cost in Australian Dollar (AUD) per Time |-|
+| partition-id:reference-data--UnitQuantity:%28BRL%20per%20volume%29%20per%20time | (cost in BRL per volume) per time | Volumetric Cost in Brazilian Real (BRL) per Time    |-|
+| partition-id:reference-data--UnitQuantity:%28CAD%20per%20volume%29%20per%20time | (cost in CAD per volume) per time | Volumetric Cost in Canadian Dollar (CAD) per Time   |-|
+| partition-id:reference-data--UnitQuantity:%28DKK%20per%20volume%29%20per%20time | (cost in DKK per volume) per time | Volumetric Cost in Danish Krone (DKK) per Time      |-|
+| partition-id:reference-data--UnitQuantity:%28EUR%20per%20volume%29%20per%20time | (cost in EUR per volume) per time | Volumetric Cost in Euro (EUR) per Time              |-|
+| partition-id:reference-data--UnitQuantity:%28GBP%20per%20volume%29%20per%20time | (cost in GBP per volume) per time | Volumetric Cost in Pound Sterling (GBP) per Time    |-|
+| partition-id:reference-data--UnitQuantity:%28NOK%20per%20volume%29%20per%20time | (cost in NOK per volume) per time | Volumetric Cost in Norwegian Krone (NOK) per Time   |-|
+| partition-id:reference-data--UnitQuantity:%28RUB%20per%20volume%29%20per%20time | (cost in RUB per volume) per time | Volumetric Cost in Russian Ruble (RUB) per Time     |-|
+| partition-id:reference-data--UnitQuantity:%28USD%20per%20volume%29%20per%20time | (cost in USD per volume) per time | Volumetric Cost in US Dollar (USD) per Time         |-|
+| partition-id:reference-data--UnitQuantity:ARS%20per%20energy                    | cost in ARS per energy            | Energy Cost in Argentine Peso (ARS)                 |-|
+| partition-id:reference-data--UnitQuantity:ARS%20per%20length                    | cost in ARS per length            | Cost in Argentine Peso (ARS) per Length             |-|
+| partition-id:reference-data--UnitQuantity:ARS%20per%20mass                      | cost in ARS per mass              | Cost in Argentine Peso (ARS) per Mass               |-|
+| partition-id:reference-data--UnitQuantity:ARS%20per%20power                     | cost in ARS per power             | Power Cost in Argentine Peso (ARS)                  |-|
+| partition-id:reference-data--UnitQuantity:ARS%20per%20standard%20volume         | cost in ARS per standard volume   | Cost in Argentine Peso (ARS) per Standard Volume    |-|
+| partition-id:reference-data--UnitQuantity:ARS%20per%20time                      | cost in ARS per time              | Cost in Argentine Peso (ARS) per Time               |-|
+| partition-id:reference-data--UnitQuantity:ARS%20per%20volume                    | cost in ARS per volume            | Volumetric Cost in Argentine Peso (ARS)             |-|
+| partition-id:reference-data--UnitQuantity:ARS                                   | cost in ARS                       | Cost in Argentine Peso (ARS)                        |-|
+| partition-id:reference-data--UnitQuantity:AUD%20per%20energy                    | cost in AUD per energy            | Energy Cost in Australian Dollar (AUD)              |-|
+| partition-id:reference-data--UnitQuantity:AUD%20per%20length                    | cost in AUD per length            | Cost in Australian Dollar (AUD) per Length          |-|
+| partition-id:reference-data--UnitQuantity:AUD%20per%20mass                      | cost in AUD per mass              | Cost in Australian Dollar (AUD) per Mass            |-|
+| partition-id:reference-data--UnitQuantity:AUD%20per%20power                     | cost in AUD per power             | Power Cost in Australian Dollar (AUD)               |-|
+| partition-id:reference-data--UnitQuantity:AUD%20per%20standard%20volume         | cost in AUD per standard volume   | Cost in Australian Dollar (AUD) per Standard Volume |-|
+| partition-id:reference-data--UnitQuantity:AUD%20per%20time                      | cost in AUD per time              | Cost in Australian Dollar (AUD) per Time            |-|
+| partition-id:reference-data--UnitQuantity:AUD%20per%20volume                    | cost in AUD per volume            | Volumetric Cost in Australian Dollar (AUD)          |-|
+| partition-id:reference-data--UnitQuantity:AUD                                   | cost in AUD                       | Cost in Australian Dollar (AUD)                     |-|
+| partition-id:reference-data--UnitQuantity:BRL%20per%20energy                    | cost in BRL per energy            | Energy Cost in Brazilian Real (BRL)                 |-|
+| partition-id:reference-data--UnitQuantity:BRL%20per%20length                    | cost in BRL per length            | Cost in Brazilian Real (BRL) per Length             |-|
+| partition-id:reference-data--UnitQuantity:BRL%20per%20mass                      | cost in BRL per mass              | Cost in Brazilian Real (BRL) per Mass               |-|
+| partition-id:reference-data--UnitQuantity:BRL%20per%20power                     | cost in BRL per power             | Power Cost in Brazilian Real (BRL)                  |-|
+| partition-id:reference-data--UnitQuantity:BRL%20per%20standard%20volume         | cost in BRL per standard volume   | Cost in Brazilian Real (BRL) per Standard Volume    |-|
+| partition-id:reference-data--UnitQuantity:BRL%20per%20time                      | cost in BRL per time              | Cost in Brazilian Real (BRL) per Time               |-|
+| partition-id:reference-data--UnitQuantity:BRL%20per%20volume                    | cost in BRL per volume            | Volumetric Cost in Brazilian Real (BRL)             |-|
+| partition-id:reference-data--UnitQuantity:BRL                                   | cost in BRL                       | Cost in Brazilian Real (BRL)                        |-|
+| partition-id:reference-data--UnitQuantity:CAD%20per%20energy                    | cost in CAD per energy            | Energy Cost in Canadian Dollar (CAD)                |-|
+| partition-id:reference-data--UnitQuantity:CAD%20per%20length                    | cost in CAD per length            | Cost in Canadian Dollar (CAD) per Length            |-|
+| partition-id:reference-data--UnitQuantity:CAD%20per%20mass                      | cost in CAD per mass              | Cost in Canadian Dollar (CAD) per Mass              |-|
+| partition-id:reference-data--UnitQuantity:CAD%20per%20power                     | cost in CAD per power             | Power Cost in Canadian Dollar (CAD)                 |-|
+| partition-id:reference-data--UnitQuantity:CAD%20per%20standard%20volume         | cost in CAD per standard volume   | Cost in Canadian Dollar (CAD) per Standard Volume   |-|
+| partition-id:reference-data--UnitQuantity:CAD%20per%20time                      | cost in CAD per time              | Cost in Canadian Dollar (CAD) per Time              |-|
+| partition-id:reference-data--UnitQuantity:CAD%20per%20volume                    | cost in CAD per volume            | Volumetric Cost in Canadian Dollar (CAD)            |-|
+| partition-id:reference-data--UnitQuantity:CAD                                   | cost in CAD                       | Cost in Canadian Dollar (CAD)                       |-|
+| partition-id:reference-data--UnitQuantity:DKK%20per%20energy                    | cost in DKK per energy            | Energy Cost in Danish Krone (DKK)                   |-|
+| partition-id:reference-data--UnitQuantity:DKK%20per%20length                    | cost in DKK per length            | Cost in Danish Krone (DKK) per Length               |-|
+| partition-id:reference-data--UnitQuantity:DKK%20per%20mass                      | cost in DKK per mass              | Cost in Danish Krone (DKK) per Mass                 |-|
+| partition-id:reference-data--UnitQuantity:DKK%20per%20power                     | cost in DKK per power             | Power Cost in Danish Krone (DKK)                    |-|
+| partition-id:reference-data--UnitQuantity:DKK%20per%20standard%20volume         | cost in DKK per standard volume   | Cost in Danish Krone (DKK) per Standard Volume      |-|
+| partition-id:reference-data--UnitQuantity:DKK%20per%20time                      | cost in DKK per time              | Cost in Danish Krone (DKK) per Time                 |-|
+| partition-id:reference-data--UnitQuantity:DKK%20per%20volume                    | cost in DKK per volume            | Volumetric Cost in Danish Krone (DKK)               |-|
+| partition-id:reference-data--UnitQuantity:DKK                                   | cost in DKK                       | Cost in Danish Krone (DKK)                          |-|
+| partition-id:reference-data--UnitQuantity:EUR%20per%20energy                    | cost in EUR per energy            | Energy Cost in Euro (EUR)                           |-|
+| partition-id:reference-data--UnitQuantity:EUR%20per%20length                    | cost in EUR per length            | Cost in Euro (EUR) per Length                       |-|
+| partition-id:reference-data--UnitQuantity:EUR%20per%20mass                      | cost in EUR per mass              | Cost in Euro (EUR) per Mass                         |-|
+| partition-id:reference-data--UnitQuantity:EUR%20per%20power                     | cost in EUR per power             | Power Cost in Euro (EUR)                            |-|
+| partition-id:reference-data--UnitQuantity:EUR%20per%20standard%20volume         | cost in EUR per standard volume   | Cost in Euro (EUR) per Standard Volume              |-|
+| partition-id:reference-data--UnitQuantity:EUR%20per%20time                      | cost in EUR per time              | Cost in Euro (EUR) per Time                         |-|
+| partition-id:reference-data--UnitQuantity:EUR%20per%20volume                    | cost in EUR per volume            | Volumetric Cost in Euro (EUR)                       |-|
+| partition-id:reference-data--UnitQuantity:EUR                                   | cost in EUR                       | Cost in Euro (EUR)                                  |-|
+| partition-id:reference-data--UnitQuantity:GBP%20per%20energy                    | cost in GBP per energy            | Energy Cost in Pound Sterling (GBP)                 |-|
+| partition-id:reference-data--UnitQuantity:GBP%20per%20length                    | cost in GBP per length            | Cost in Pound Sterling (GBP) per Length             |-|
+| partition-id:reference-data--UnitQuantity:GBP%20per%20mass                      | cost in GBP per mass              | Cost in Pound Sterling (GBP) per Mass               |-|
+| partition-id:reference-data--UnitQuantity:GBP%20per%20power                     | cost in GBP per power             | Power Cost in Pound Sterling (GBP)                  |-|
+| partition-id:reference-data--UnitQuantity:GBP%20per%20standard%20volume         | cost in GBP per standard volume   | Cost in Pound Sterling (GBP) per Standard Volume    |-|
+| partition-id:reference-data--UnitQuantity:GBP%20per%20time                      | cost in GBP per time              | Cost in Pound Sterling (GBP) per Time               |-|
+| partition-id:reference-data--UnitQuantity:GBP%20per%20volume                    | cost in GBP per volume            | Volumetric Cost in Pound Sterling (GBP)             |-|
+| partition-id:reference-data--UnitQuantity:GBP                                   | cost in GBP                       | Cost in Pound Sterling (GBP)                        |-|
+| partition-id:reference-data--UnitQuantity:NOK%20per%20energy                    | cost in NOK per energy            | Energy Cost in Norwegian Krone (NOK)                |-|
+| partition-id:reference-data--UnitQuantity:NOK%20per%20length                    | cost in NOK per length            | Cost in Norwegian Krone (NOK) per Length            |-|
+| partition-id:reference-data--UnitQuantity:NOK%20per%20mass                      | cost in NOK per mass              | Cost in Norwegian Krone (NOK) per Mass              |-|
+| partition-id:reference-data--UnitQuantity:NOK%20per%20power                     | cost in NOK per power             | Power Cost in Norwegian Krone (NOK)                 |-|
+| partition-id:reference-data--UnitQuantity:NOK%20per%20standard%20volume         | cost in NOK per standard volume   | Cost in Norwegian Krone (NOK) per Standard Volume   |-|
+| partition-id:reference-data--UnitQuantity:NOK%20per%20time                      | cost in NOK per time              | Cost in Norwegian Krone (NOK) per Time              |-|
+| partition-id:reference-data--UnitQuantity:NOK%20per%20volume                    | cost in NOK per volume            | Volumetric Cost in Norwegian Krone (NOK)            |-|
+| partition-id:reference-data--UnitQuantity:NOK                                   | cost in NOK                       | Cost in Norwegian Krone (NOK)                       |-|
+| partition-id:reference-data--UnitQuantity:RUB%20per%20energy                    | cost in RUB per energy            | Energy Cost in Russian Ruble (RUB)                  |-|
+| partition-id:reference-data--UnitQuantity:RUB%20per%20length                    | cost in RUB per length            | Cost in Russian Ruble (RUB) per Length              |-|
+| partition-id:reference-data--UnitQuantity:RUB%20per%20mass                      | cost in RUB per mass              | Cost in Russian Ruble (RUB) per Mass                |-|
+| partition-id:reference-data--UnitQuantity:RUB%20per%20power                     | cost in RUB per power             | Power Cost in Russian Ruble (RUB)                   |-|
+| partition-id:reference-data--UnitQuantity:RUB%20per%20standard%20volume         | cost in RUB per standard volume   | Cost in Russian Ruble (RUB) per Standard Volume     |-|
+| partition-id:reference-data--UnitQuantity:RUB%20per%20time                      | cost in RUB per time              | Cost in Russian Ruble (RUB) per Time                |-|
+| partition-id:reference-data--UnitQuantity:RUB%20per%20volume                    | cost in RUB per volume            | Volumetric Cost in Russian Ruble (RUB)              |-|
+| partition-id:reference-data--UnitQuantity:RUB                                   | cost in RUB                       | Cost in Russian Ruble (RUB)                         |-|
+| partition-id:reference-data--UnitQuantity:USD%20per%20energy                    | cost in USD per energy            | Energy Cost in US Dollar (USD)                      |-|
+| partition-id:reference-data--UnitQuantity:USD%20per%20length                    | cost in USD per length            | Cost in US Dollar (USD) per Length                  |-|
+| partition-id:reference-data--UnitQuantity:USD%20per%20mass                      | cost in USD per mass              | Cost in US Dollar (USD) per Mass                    |-|
+| partition-id:reference-data--UnitQuantity:USD%20per%20power                     | cost in USD per power             | Power Cost in US Dollar (USD)                       |-|
+| partition-id:reference-data--UnitQuantity:USD%20per%20standard%20volume         | cost in USD per standard volume   | Cost in US Dollar (USD) per Standard Volume         |-|
+| partition-id:reference-data--UnitQuantity:USD%20per%20time                      | cost in USD per time              | Cost in US Dollar (USD) per Time                    |-|
+| partition-id:reference-data--UnitQuantity:USD%20per%20volume                    | cost in USD per volume            | Volumetric Cost in US Dollar (USD)                  |-|
+| partition-id:reference-data--UnitQuantity:USD                                   | cost in USD                       | Cost in US Dollar (USD)                             |-|
+
+
+[Back to TOC](#TOC)
+
+---
+
+## UnitOfMeasure CostUnits
+
+The cost related units refer to the currency specific UnitQuantity via the `data.UnitQuantityID` relationship. Details 
+are available [above](#currency-specific-unitquantity).The scale factors were - where possible - derived from the 
+inverse units from the Energistics Unit of Measure Standard V1.0.
+
+Unit Codes use the same symbols as the Energistics sources. The record `id`s are — as the Energistics units — encoded
+because they often include characters, which are not permitted as part of OSDU record `id`s.
+
+All cost units contain `DisplayName` alias definitions, which use the currency symbol derived from the 
+[Currency:1.0.0](../../Manifests/reference-data/OPEN/Currency.1.0.0.json) manifest.
+
+### Example values for US Dollar
+
+Units for the other currencies are defined accordingly. All units are provided as 
+[UnitOfMeasure manifest](../../Manifests/reference-data/OPEN/UnitOfMeasure.1.0.0.CostUnits.json). The list below is 
+sorted alphabetically.
+
+| `id`                                                                              | Name                                                              | Description                                                             |
+|-----------------------------------------------------------------------------------|-------------------------------------------------------------------|-------------------------------------------------------------------------|
+| partition-id:reference-data--UnitOfMeasure:1000%20USD                             | thousand USD                                                      | thousand US Dollar                                                      |-|
+| partition-id:reference-data--UnitOfMeasure:1E6%20USD                              | million USD                                                       | million US Dollar                                                       |-|
+| partition-id:reference-data--UnitOfMeasure:USD%2F%28bbl.d%29                      | USD per barrel per day                                            | US Dollar per barrel per day                                            |-|
+| partition-id:reference-data--UnitOfMeasure:USD%2F%28bbl.mo%29                     | USD per barrel per month                                          | US Dollar per barrel per month                                          |-|
+| partition-id:reference-data--UnitOfMeasure:USD%2F%28ft3.d%29                      | USD per cubic foot per day                                        | US Dollar per cubic foot per day                                        |-|
+| partition-id:reference-data--UnitOfMeasure:USD%2F%28kW.h%29                       | USD per kilowatt hour                                             | US Dollar per kilowatt hour                                             |-|
+| partition-id:reference-data--UnitOfMeasure:USD%2F%28m3.d%29                       | USD per cubic metre per day                                       | US Dollar per cubic metre per day                                       |-|
+| partition-id:reference-data--UnitOfMeasure:USD%2F%28m3.s%29                       | USD per cubic metre per second                                    | US Dollar per cubic metre per second                                    |-|
+| partition-id:reference-data--UnitOfMeasure:USD%2F%28MW.h%29                       | USD per megawatt hour                                             | US Dollar per megawatt hour                                             |-|
+| partition-id:reference-data--UnitOfMeasure:USD%2F1000%20bbl%5B%4060degF%2C1atm%5D | USD per thousand barrel at standard condition [@60degF,1atm]      | US Dollar per thousand barrel at standard condition [@60degF,1atm]      |-|
+| partition-id:reference-data--UnitOfMeasure:USD%2F1000%20ft3%5B%4060degF%2C1atm%5D | USD per thousand cubic foot at standard condition [@60degF,1atm]  | US Dollar per thousand cubic foot at standard condition [@60degF,1atm]  |-|
+| partition-id:reference-data--UnitOfMeasure:USD%2F1000%20m3%5B%400degC%2C1bar%5D   | USD per thousand cubic metre at standard condition [@0degC,1bar]  | US Dollar per thousand cubic metre at standard condition [@0degC,1bar]  |-|
+| partition-id:reference-data--UnitOfMeasure:USD%2F1000%20m3%5B%4015degC%2C1atm%5D  | USD per thousand cubic metre at standard condition [@15degC,1atm] | US Dollar per thousand cubic metre at standard condition [@15degC,1atm] |-|
+| partition-id:reference-data--UnitOfMeasure:USD%2F1E6%20bbl%5B%4060degF%2C1atm%5D  | USD per million barrel at standard condition [@60degF,1atm]       | US Dollar per million barrel at standard condition [@60degF,1atm]       |-|
+| partition-id:reference-data--UnitOfMeasure:USD%2F1E6%20Btu%5BIT%5D                | USD per million BTU                                               | US Dollar per million BTU                                               |-|
+| partition-id:reference-data--UnitOfMeasure:USD%2F1E6%20ft3%5B%4060degF%2C1atm%5D  | USD per million cubic foot at standard condition [@60degF,1atm]   | US Dollar per million cubic foot at standard condition [@60degF,1atm]   |-|
+| partition-id:reference-data--UnitOfMeasure:USD%2F1E6%20m3%5B%400degC%2C1bar%5D    | USD per million cubic metre at standard condition [@0degC,1bar]   | US Dollar per million cubic metre at standard condition [@0degC,1bar]   |-|
+| partition-id:reference-data--UnitOfMeasure:USD%2F1E6%20m3%5B%4015degC%2C1atm%5D   | USD per million cubic metre at standard condition [@15degC,1atm]  | US Dollar per million cubic metre at standard condition [@15degC,1atm]  |-|
+| partition-id:reference-data--UnitOfMeasure:USD%2Fbbl%5B%4060degF%2C1atm%5D        | USD per barrel at standard condition [@60degF,1atm]               | US Dollar per barrel at standard condition [@60degF,1atm]               |-|
+| partition-id:reference-data--UnitOfMeasure:USD%2Fbbl                              | USD per barrel                                                    | US Dollar per barrel                                                    |-|
+| partition-id:reference-data--UnitOfMeasure:USD%2FBtu%5BIT%5D                      | USD per British thermal unit                                      | US Dollar per British thermal unit                                      |-|
+| partition-id:reference-data--UnitOfMeasure:USD%2Fd                                | USD per day                                                       | US Dollar per day                                                       |-|
+| partition-id:reference-data--UnitOfMeasure:USD%2Fft3%5B%4060degF%2C1atm%5D        | USD per cubic foot at standard condition [@60degF,1atm]           | US Dollar per cubic foot at standard condition [@60degF,1atm]           |-|
+| partition-id:reference-data--UnitOfMeasure:USD%2Fft3                              | USD per cubic foot                                                | US Dollar per cubic foot                                                |-|
+| partition-id:reference-data--UnitOfMeasure:USD%2Fft                               | USD per foot                                                      | US Dollar per foot                                                      |-|
+| partition-id:reference-data--UnitOfMeasure:USD%2Fgal%5BUS%5D                      | USD per US gallon                                                 | US Dollar per US gallon                                                 |-|
+| partition-id:reference-data--UnitOfMeasure:USD%2Fhp%5Bhyd%5D                      | USD per hydraulic-horsepower                                      | US Dollar per hydraulic-horsepower                                      |-|
+| partition-id:reference-data--UnitOfMeasure:USD%2Fhp                               | USD per horsepower                                                | US Dollar per horsepower                                                |-|
+| partition-id:reference-data--UnitOfMeasure:USD%2Fh                                | USD per hour                                                      | US Dollar per hour                                                      |-|
+| partition-id:reference-data--UnitOfMeasure:USD%2FJ                                | USD per joule                                                     | US Dollar per joule                                                     |-|
+| partition-id:reference-data--UnitOfMeasure:USD%2Fkg                               | USD per kilogram                                                  | US Dollar per kilogram                                                  |-|
+| partition-id:reference-data--UnitOfMeasure:USD%2FkJ                               | USD per kilojoule                                                 | US Dollar per kilojoule                                                 |-|
+| partition-id:reference-data--UnitOfMeasure:USD%2FkW                               | USD per kilowatt                                                  | US Dollar per kilowatt                                                  |-|
+| partition-id:reference-data--UnitOfMeasure:USD%2FL%5B%400degC%2C1bar%5D           | USD per litre at standard condition [@0degC,1bar]                 | US Dollar per litre at standard condition [@0degC,1bar]                 |-|
+| partition-id:reference-data--UnitOfMeasure:USD%2FL%5B%4015degC%2C1atm%5D          | USD per litre at standard condition [@15degC,1atm]                | US Dollar per litre at standard condition [@15degC,1atm]                |-|
+| partition-id:reference-data--UnitOfMeasure:USD%2Flbm                              | USD per pound-mass                                                | US Dollar per pound-mass                                                |-|
+| partition-id:reference-data--UnitOfMeasure:USD%2Fm3%5B%400degC%2C1bar%5D          | USD per cubic metre at standard condition [@0degC,1bar]           | US Dollar per cubic metre at standard condition [@0degC,1bar]           |-|
+| partition-id:reference-data--UnitOfMeasure:USD%2Fm3%5B%4015degC%2C1atm%5D         | USD per cubic metre at standard condition [@15degC,1atm]          | US Dollar per cubic metre at standard condition [@15degC,1atm]          |-|
+| partition-id:reference-data--UnitOfMeasure:USD%2Fm3                               | USD per cubic metre                                               | US Dollar per cubic metre                                               |-|
+| partition-id:reference-data--UnitOfMeasure:USD%2Fmi                               | USD per mile                                                      | US Dollar per mile                                                      |-|
+| partition-id:reference-data--UnitOfMeasure:USD%2Fm                                | USD per metre                                                     | US Dollar per metre                                                     |-|
+| partition-id:reference-data--UnitOfMeasure:USD%2FSm3                              | USD per cubic metre                                               | US Dollar per cubic metre                                               |-|
+| partition-id:reference-data--UnitOfMeasure:USD%2Fs                                | USD per second                                                    | US Dollar per second                                                    |-|
+| partition-id:reference-data--UnitOfMeasure:USD%2Fton%5BUS%5D                      | USD per US ton-mass                                               | US Dollar per US ton-mass                                               |-|
+| partition-id:reference-data--UnitOfMeasure:USD%2Ft                                | USD per tonne                                                     | US Dollar per tonne                                                     |-|
+| partition-id:reference-data--UnitOfMeasure:USD%2FW                                | USD per watt                                                      | US Dollar per watt                                                      |-|
+| partition-id:reference-data--UnitOfMeasure:USD                                    | USD                                                               | US Dollar                                                               |-|
+
+
+[Back to TOC](#TOC)
+
+---
