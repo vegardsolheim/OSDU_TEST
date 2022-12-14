@@ -107,7 +107,7 @@ generic `work-product-component--Document` referring to a `dataset--File.Generic
         "GeoTypeID": "partition-id:reference-data--BasinType:PassiveMargin:"
       },
       {
-        "BasinID": "partition-id:master-data--Field:Gorgon:",
+        "FieldID": "partition-id:master-data--Field:Gorgon:",
         "GeoTypeID": "Field"
       }
     ],
@@ -647,7 +647,7 @@ and `BottomDepth` are set to the same value.
         "GeoTypeID": "partition-id:reference-data--BasinType:PassiveMargin:"
       },
       {
-        "BasinID": "partition-id:master-data--Field:Gorgon:",
+        "FieldID": "partition-id:master-data--Field:Gorgon:",
         "GeoTypeID": "Field"
       }
     ],
@@ -748,7 +748,7 @@ example record describes one (sample 22) of the 26 samples taken. Sidewall core 
         "GeoTypeID": "partition-id:reference-data--BasinType:PassiveMargin:"
       },
       {
-        "BasinID": "partition-id:master-data--Field:Gorgon:",
+        "FieldID": "partition-id:master-data--Field:Gorgon:",
         "GeoTypeID": "Field"
       }
     ],
@@ -854,7 +854,7 @@ schema. 4 example cuttings samples are provided, representing the interval 2415-
         "GeoTypeID": "partition-id:reference-data--BasinType:PassiveMargin:"
       },
       {
-        "BasinID": "partition-id:master-data--Field:Gorgon:",
+        "FieldID": "partition-id:master-data--Field:Gorgon:",
         "GeoTypeID": "Field"
       }
     ],
@@ -947,7 +947,7 @@ schema. 4 example cuttings samples are provided, representing the interval 2415-
         "GeoTypeID": "partition-id:reference-data--BasinType:PassiveMargin:"
       },
       {
-        "BasinID": "partition-id:master-data--Field:Gorgon:",
+        "FieldID": "partition-id:master-data--Field:Gorgon:",
         "GeoTypeID": "Field"
       }
     ],
@@ -1100,7 +1100,7 @@ Note, that the Cuttings 2420-2425 interval, Set D went into storage in Carlisle,
         "GeoTypeID": "partition-id:reference-data--BasinType:PassiveMargin:"
       },
       {
-        "BasinID": "partition-id:master-data--Field:Gorgon:",
+        "FieldID": "partition-id:master-data--Field:Gorgon:",
         "GeoTypeID": "Field"
       }
     ],
@@ -1187,7 +1187,7 @@ Note, that the Cuttings 2420-2425 interval, Set D went into storage in Carlisle,
         "GeoTypeID": "partition-id:reference-data--BasinType:PassiveMargin:"
       },
       {
-        "BasinID": "partition-id:master-data--Field:Gorgon:",
+        "FieldID": "partition-id:master-data--Field:Gorgon:",
         "GeoTypeID": "Field"
       }
     ],
