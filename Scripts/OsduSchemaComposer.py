@@ -234,7 +234,8 @@ class OsduSchemaComposer(object):
     @staticmethod
     def __kind_from_entity_info(entity_info: EntityInfo):
         parts = []
-        if entity_info.group_type_folder not in Constants.NO_SYSTEM_PROPERTIES_GROUP_TYPES:
+        if entity_info.group_type_folder not in Constants.NO_SYSTEM_PROPERTIES_GROUP_TYPES or \
+                entity_info.group_type in Constants.EXCEPTIONAL_GROUP_TYPES:
             parts.append(entity_info.group_type)
         parts.append(entity_info.entity_type)
         entity_type = Constants.SEPARATOR_UNESCAPED.join(parts)
@@ -881,26 +882,7 @@ class OsduSchemaComposer(object):
     def __get_entity_info(schema, path):
         if isinstance(schema, dict) and Constants.D_ID in schema:
             path = pathlib.Path(path).as_posix()
-            ei = EntityInfo()
-            did = schema[Constants.D_ID].replace(Constants.JSON_EXTENSION, '')  # strip extension
-            #   "$id": "https://schema.osdu.opengroup.org/json/smds/master-data/Wellbore.1.0.0.json",
-            entity_id = did.split('/')[-1]
-            group_id = did.split('/')[-2]
-            entity_path = path.split('/')[-1].replace(Constants.JSON_EXTENSION, '')
-            group_path = path.split('/')[-2]
-            OsduSchemaComposer._report_inconsistencies(group_id, group_path, entity_id, entity_path)
-            ei.group_type = group_path
-            ei.group_type_folder = group_path
-            versions = entity_path.split('.')
-            try:
-                ei.major_version = int(versions[-3])
-                ei.minor_version = int(versions[-2])
-                ei.patch_version = int(versions[-1])
-                sem_version = '.' + '.'.join(versions[-3:])
-                ei.entity_type = entity_path.replace(sem_version, '')
-            except (ValueError, IndexError) as err:
-                Logger.error_abort(f'Error: Invalid version {entity_path} for schema in {path}. {str(err)}')
-
+            ei = EntityInfo.from_path(path)
             # title
             if Constants.TITLE in schema:
                 ei.title = schema[Constants.TITLE]
@@ -935,6 +917,9 @@ class OsduSchemaComposer(object):
         unique_names = {}
         for file in all_files:
             entity = os.path.basename(file).split('.')[0]
+            group_type = os.path.basename(os.path.dirname(file))
+            entity = f'{group_type}{Constants.SEPARATOR_UNESCAPED}{entity}' \
+                if group_type in Constants.EXCEPTIONAL_GROUP_TYPES else entity
             if entity not in unique_names:
                 unique_names[entity] = []
             unique_names[entity].append(file)

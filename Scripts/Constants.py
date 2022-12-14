@@ -78,11 +78,17 @@ class Constants(object):
         'dataset',
         'type',
         'nested',
-        'nested-allOf'
+        'nested-allOf',
+        'content',
+        'index'
     ]
     MIXED_GROUP_TYPES = 'Entity-derived group-type'
+    CONTENT = GROUP_TYPES[9]
+    INDEX = GROUP_TYPES[10]
+    EXCEPTIONAL_GROUP_TYPES = [CONTENT, INDEX]
+    NO_SYSTEM_PROPERTIES_GROUP_TYPES = ['abstract', 'manifest', 'data-collection',
+                                        'content', 'index']  # they are NOT group-types having system properties!
     SIDE_CAR = 'SideCar'
-    NO_SYSTEM_PROPERTIES_GROUP_TYPES = ['abstract', 'manifest', 'data-collection']  # they are NOT group-types!
     GENERIC = 'Generic'
     MASTER_DATA_GROUP_TYPE = GROUP_TYPES[0]
     WP_GROUP_TYPE = GROUP_TYPES[1]
@@ -285,11 +291,8 @@ class Constants(object):
     def __remove_standard_elements(pattern: str) -> str:
         if Constants.SURROGATE_KEY in pattern:  # SURROGATE_KEY  '(surrogate-key:.+|'
             pattern = pattern.replace(Constants.SURROGATE_KEY, '').replace(')$', '$')
-        pattern = pattern.replace(
-            f'{Constants.SRN_NAMESPACE_PREFIX_P}:', ''
-        ).replace(f':{Constants.ANY_PATTERN}:{Constants.ANY_VERSION_OR_NONE}', '')
-
-        return pattern
+        return pattern.replace(f'{Constants.SRN_NAMESPACE_PREFIX_P}:', '').replace(
+            f':{Constants.ANY_PATTERN}:{Constants.ANY_VERSION_OR_NONE}', '')
 
     @staticmethod
     def __handle_wildcards(entity_type: str, part: int) -> str:
