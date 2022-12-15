@@ -448,13 +448,13 @@
     "SeismicTraceDataDimensionalityTypeID": "namespace:reference-data--SeismicTraceDataDimensionalityType:1D:",
     "SeismicDomainTypeID": "namespace:reference-data--SeismicDomainType:Time:",
     "Seismic2DName": "Example Seismic2DName",
-    "SeismicMigrationTypeID": "namespace:reference-data--SeismicMigrationType:PoststackDepth:",
+    "SeismicMigrationTypeID": "namespace:reference-data--SeismicMigrationType:TimeMig:",
     "SeismicStackingTypeID": "namespace:reference-data--SeismicStackingType:Stk:",
     "SeismicAttributeTypeID": "namespace:reference-data--SeismicAttributeType:Amplitude:",
     "SeismicFilteringTypeID": "namespace:reference-data--SeismicFilteringType:LowCut:",
     "SeismicPhaseID": "namespace:reference-data--SeismicPhase:ZeroPhase:",
     "SeismicPolarityID": "namespace:reference-data--SeismicPolarity:PositiveSEG:",
-    "SeismicProcessingStageTypeID": "namespace:reference-data--SeismicProcessingStageType:Deconvolution:",
+    "SeismicProcessingStageTypeID": "namespace:reference-data--SeismicProcessingStageType:Migration:",
     "SampleInterval": 12345.6,
     "SampleCount": 2,
     "Difference": true,
@@ -476,7 +476,7 @@
     "InlineIncrement": 12345.6,
     "CrosslineIncrement": 12345.6,
     "VerticalDatumOffset": 12345.6,
-    "VerticalMeasurementTypeID": "namespace:reference-data--VerticalMeasurementType:ArbitraryPoint:",
+    "VerticalMeasurementTypeID": "namespace:reference-data--VerticalMeasurementType:PBD:",
     "ReplacementVelocity": 12345.6,
     "ShiftApplied": 12345.6,
     "Precision": {
@@ -501,7 +501,7 @@
     "StackAzimuthRangeMin": 12345.6,
     "StackOffsetRangeMax": 12345.6,
     "StackOffsetRangeMin": 12345.6,
-    "SeismicWaveTypeID": "namespace:reference-data--SeismicWaveType:HorizontalShearWave:",
+    "SeismicWaveTypeID": "namespace:reference-data--SeismicWaveType:P:",
     "StackAngleRanges": [
       {
         "Minimum": 12345.6,

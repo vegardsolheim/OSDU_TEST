@@ -401,8 +401,8 @@
       "EffectiveDateTime": "2020-02-13T09:13:15.55Z",
       "VerticalMeasurement": 12345.6,
       "TerminationDateTime": "2020-02-13T09:13:15.55Z",
-      "VerticalMeasurementTypeID": "namespace:reference-data--VerticalMeasurementType:ArbitraryPoint:",
-      "VerticalMeasurementPathID": "namespace:reference-data--VerticalMeasurementPath:MeasuredDepth:",
+      "VerticalMeasurementTypeID": "namespace:reference-data--VerticalMeasurementType:PBD:",
+      "VerticalMeasurementPathID": "namespace:reference-data--VerticalMeasurementPath:MD:",
       "VerticalMeasurementSourceID": "namespace:reference-data--VerticalMeasurementSource:DRL:",
       "WellboreTVDTrajectoryID": "namespace:work-product-component--WellboreTrajectory:WellboreTrajectory-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
       "VerticalMeasurementUnitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:",
@@ -461,9 +461,9 @@
       "WeightOfSalt": 12345.6
     },
     "GrainSizeAnalysis": {
-      "GrainSizeMethodTypeID": "namespace:reference-data--GrainSizeAnalysisMethod:LPSA:",
-      "GrainSizeClassificationSchemeID": "namespace:reference-data--GrainSizeClassificationScheme:WesternAustraliaOffshore-6-Classes:",
-      "MeanGrainSizeClassificationID": "namespace:reference-data--GrainSizeClassification:ISO.LargeBoulder:",
+      "GrainSizeMethodTypeID": "namespace:reference-data--GrainSizeAnalysisMethod:SomeUniqueGrainSizeAnalysisMethodID:",
+      "GrainSizeClassificationSchemeID": "namespace:reference-data--GrainSizeClassificationScheme:SomeUniqueGrainSizeClassificationSchemeID:",
+      "MeanGrainSizeClassificationID": "namespace:reference-data--GrainSizeClassification:SomeUniqueGrainSizeClassificationID:",
       "MedianGrainSize": 12345.6
     },
     "LaboratoryName": "Example Laboratory Name",
@@ -477,7 +477,7 @@
       }
     ],
     "AnalysisTypeIDs": [
-      "namespace:reference-data--RockSampleAnalysisType:RoutineCoreAnalysis:"
+      "namespace:reference-data--RockSampleAnalysisType:SomeUniqueRockSampleAnalysisTypeID:"
     ],
     "ExtensionProperties": {}
   }

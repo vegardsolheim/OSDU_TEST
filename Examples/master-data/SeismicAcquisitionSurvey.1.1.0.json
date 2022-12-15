@@ -307,7 +307,7 @@
       {
         "VesselName": "Example Vessel Name",
         "ShotpointSpacing": 12345.6,
-        "EnergySourceTypeID": "namespace:reference-data--SeismicEnergySourceType:AirGun:",
+        "EnergySourceTypeID": "namespace:reference-data--SeismicEnergySourceType:Airgun:",
         "SourceArrayCount": 2,
         "SourceArraySpacing": 12345.6,
         "SourceArrayDepth": 12345.6,

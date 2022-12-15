@@ -410,7 +410,7 @@
         "DiameterPassThrough": 12345.6,
         "DiameterPilot": 12345.6,
         "Manufacturer": "Example Manufacturer",
-        "TypeBit": "namespace:reference-data--BitType:BiCenter:",
+        "TypeBit": "namespace:reference-data--BitType:diamond:",
         "Cost": 12345.6,
         "CostCurrency": "Example Cost Currency",
         "MfgCode": "Example Manufacturer Code",

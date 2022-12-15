@@ -340,7 +340,7 @@
     "VelocityAnalysisMethodID": "namespace:reference-data--VelocityAnalysisMethod:NMO:",
     "FloatingDatumIndicator": true,
     "VerticalDatumOffset": 12345.6,
-    "VerticalMeasurementTypeID": "namespace:reference-data--VerticalMeasurementType:ArbitraryPoint:",
+    "VerticalMeasurementTypeID": "namespace:reference-data--VerticalMeasurementType:PBD:",
     "ReplacementVelocity": 12345.6,
     "BinGridID": "namespace:work-product-component--SeismicBinGrid:SeismicBinGrid-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
     "SeismicLineGeometries": [
