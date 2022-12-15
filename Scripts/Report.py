@@ -723,12 +723,15 @@ class Report(object):
         superseded = EntityDependencies.ENTITY_DEPENDENCIES[entity].get(Constants.SUPERSEDED_BY)
         latest_superseded = EntityDependencies.ENTITY_DEPENDENCIES[entity].get(Constants.SUPERSEDED_BY_LATEST)
         if superseded and superseded != entity and superseded in EntityDependencies.ENTITY_DEPENDENCIES:
-            s_md = md_path.replace(entity, superseded)
+            f_entity = entity.split(Constants.SEPARATOR_UNESCAPED)[-1]
+            f_superseded = superseded.split(Constants.SEPARATOR_UNESCAPED)[-1]
+            s_md = md_path.replace(f_entity, f_superseded)
             rel_s_md = pathlib.Path(os.path.relpath(s_md, os.path.dirname(md_path))).as_posix()
             s_kd = EntityDependencies.ENTITY_DEPENDENCIES[superseded].get(Constants.SYS_KIND, 'Error')
             line = f'* **Superseded by** &rarr; [`{s_kd}`]({rel_s_md})'
             if latest_superseded and latest_superseded != superseded:
-                s_md = md_path.replace(entity, latest_superseded)
+                f_latest_superseded = latest_superseded.split(Constants.SEPARATOR_UNESCAPED)[-1]
+                s_md = md_path.replace(f_entity, f_latest_superseded)
                 rel_s_md = pathlib.Path(os.path.relpath(s_md, os.path.dirname(md_path))).as_posix()
                 s_kd = EntityDependencies.ENTITY_DEPENDENCIES[latest_superseded].get(Constants.SYS_KIND, 'Error')
                 line = f'{line}; **latest version**  &rarr; [`{s_kd}`]({rel_s_md})'
