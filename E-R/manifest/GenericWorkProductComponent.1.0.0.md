@@ -11,10 +11,39 @@ An auto-generated placeholder schema representing work-product-component group-t
 * Link to &rarr; [Generated Schema GenericWorkProductComponent.1.0.0.json](../../Generated/manifest/GenericWorkProductComponent.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource GenericWorkProductComponent.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//manifest/GenericWorkProductComponent.1.0.0.json)
 * Link to &rarr; [Example Record GenericWorkProductComponent.1.0.0.json](../../Examples/manifest/GenericWorkProductComponent.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
-* Link to worked examples in context &rarr; [Topic: Sample Records for the Usage Guide](../../Examples/WorkedExamples/_Guide/README.md)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams GenericWorkProductComponent
+
+
+## Outgoing Relationships for GenericWorkProductComponent
+
+![GenericWorkProductComponent](../_diagrams/manifest/GenericWorkProductComponent.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## GenericWorkProductComponent Referenced by other Entities
+
+![GenericWorkProductComponent](../_diagrams/manifest/GenericWorkProductComponent.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# GenericWorkProductComponent Properties
+
 ## 1. Table of GenericWorkProductComponent System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -92,17 +121,9 @@ An auto-generated placeholder schema representing work-product-component group-t
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
-# E-R Diagram GenericWorkProductComponent
- 
-![GenericWorkProductComponent.1.0.0](../_diagrams/manifest/GenericWorkProductComponent.1.0.0.png)
- 
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
- 
+
 # About the Report
- 
+
 The report presents the un-wrapped schema, i.e. any schema fragment inclusions are chased and included. The nested structure of the schema is represented by a "." notation. Example:
 ```
 {
@@ -113,13 +134,13 @@ The report presents the un-wrapped schema, i.e. any schema fragment inclusions a
 ```
 This results into the "Cumulative Name" `PropertyBlock.NestedProperty`.
 The documentation of the `PropertyBlock` object will appear in _italic_.
- 
+
 DEPRECATED properties or sub-structures are marked with ~~strike through text~~.
- 
+
 Arrays are indicated in "Cumulative Name" by `[]`.
- 
+
 In some places the schema uses the `oneOf` JSON schema keyword. The array members represent schema options or alternatives. Only one option is realized in a specific record. For the documentation the alternatives are listed in the "Parent Type" column with the `oneOf[n]` label; "n" represents the running number of the option in the `oneOf` array.
- 
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

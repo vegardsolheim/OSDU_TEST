@@ -17,6 +17,36 @@ The Perforating Gun Category used in a perforation interval.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams PerforationGunCarrierCategory
+
+
+## Outgoing Relationships for PerforationGunCarrierCategory
+
+![PerforationGunCarrierCategory](../_diagrams/reference-data/PerforationGunCarrierCategory.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## PerforationGunCarrierCategory Referenced by other Entities
+
+![PerforationGunCarrierCategory](../_diagrams/reference-data/PerforationGunCarrierCategory.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# PerforationGunCarrierCategory Properties
+
 ## 1. Table of PerforationGunCarrierCategory System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -97,16 +127,16 @@ The Perforating Gun Category used in a perforation interval.
 
 # Reference Values for PerforationGunCarrierCategory.1.0.0
 
-* Status: Authoring
+* Status: Published
 * Governance: FIXED
 * The table below shows all 3 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--PerforationGunCarrierCategory:`|Code|Name|Description|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|
-|Expendable|Expendable|Expendable|Expendable|Workbook Authoring/PerforationGunCarrierCategory.1.0.0.xlsx; commit SHA ce633bb8.|2022-07-15T13:22:17+02:00|
-|Retrievable|Retrievable|Retrievable|Retrievable|Workbook Authoring/PerforationGunCarrierCategory.1.0.0.xlsx; commit SHA ce633bb8.|2022-07-15T13:22:17+02:00|
-|Semiexpendable|Semiexpendable|Semiexpendable|Semiexpendable|Workbook Authoring/PerforationGunCarrierCategory.1.0.0.xlsx; commit SHA ce633bb8.|2022-07-15T13:22:17+02:00|
+|`id` with prefix `namespace:reference-data--PerforationGunCarrierCategory:`|Code|Name|Alias|Description|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|
+|Expendable|Expendable|Expendable|-|Expendable or non-retrievable guns have charges that are exposed to well fluids and pressures run on a strip or link carrier. When the gun is fired, the charges and mounting assembly are left as debris in the hole (Expendable).|Workbook Published/PerforationGunCarrierCategory.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|Retrievable|Retrievable|Retrievable|-|Exposed or hollow carrier perforation gun carrier which can be retrieved to surface after firing.|Workbook Published/PerforationGunCarrierCategory.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|Semiexpendable|Semiexpendable|Semiexpendable|-|Semiexpandable charges in sealed cases are secured on a retrievable wire carrier or metal bar.|Workbook Published/PerforationGunCarrierCategory.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
 
 
  
@@ -117,7 +147,9 @@ The Perforating Gun Category used in a perforation interval.
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
-| Referred to by | [DenormalizationAndCounterConfiguration.1.0.0](DenormalizationAndCounterConfiguration.1.0.0.md) | Configurations[].PrioritizedIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PerforationInterval.1.0.0](../master-data/PerforationInterval.1.0.0.md) | GunCarrierCategoryTypeID | one |  |
@@ -125,9 +157,9 @@ The Perforating Gun Category used in a perforation interval.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # About the Report
- 
+
 The report presents the un-wrapped schema, i.e. any schema fragment inclusions are chased and included. The nested structure of the schema is represented by a "." notation. Example:
 ```
 {
@@ -138,13 +170,13 @@ The report presents the un-wrapped schema, i.e. any schema fragment inclusions a
 ```
 This results into the "Cumulative Name" `PropertyBlock.NestedProperty`.
 The documentation of the `PropertyBlock` object will appear in _italic_.
- 
+
 DEPRECATED properties or sub-structures are marked with ~~strike through text~~.
- 
+
 Arrays are indicated in "Cumulative Name" by `[]`.
- 
+
 In some places the schema uses the `oneOf` JSON schema keyword. The array members represent schema options or alternatives. Only one option is realized in a specific record. For the documentation the alternatives are listed in the "Parent Type" column with the `oneOf[n]` label; "n" represents the running number of the option in the `oneOf` array.
- 
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

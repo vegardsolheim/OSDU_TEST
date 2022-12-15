@@ -7,7 +7,7 @@
 A geographic object which can be described by a set of points.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractSpatialLocation:1.1.0`
 * Schema status: PUBLISHED
-* **Migration Guide** [`osdu:wks:AbstractSpatialLocation:1.0.0` &rarr; `osdu:wks:AbstractSpatialLocation:1.1.0`](../../Guides/MigrationGuides/M12/AbstractSpatialLocation.1.0.0.md)
+* **Migration Guide (M12)** [`osdu:wks:AbstractSpatialLocation:1.0.0` &rarr; `osdu:wks:AbstractSpatialLocation:1.1.0`](../../Guides/MigrationGuides/M12/AbstractSpatialLocation.1.0.0.md)
 * Link to &rarr; [Proposal workbook AbstractSpatialLocation.1.1.0.xlsx](../../Proposals/abstract/AbstractSpatialLocation.1.1.0.xlsx) — (the link is only navigable in the Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractSpatialLocation.1.1.0.json](../../Authoring/abstract/AbstractSpatialLocation.1.1.0.json)
 * Link to &rarr; [Generated Schema AbstractSpatialLocation.1.1.0.json](../../Generated/abstract/AbstractSpatialLocation.1.1.0.json)
@@ -15,6 +15,36 @@ A geographic object which can be described by a set of points.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams AbstractSpatialLocation
+
+
+## Outgoing Relationships for AbstractSpatialLocation
+
+![AbstractSpatialLocation](../_diagrams/abstract/AbstractSpatialLocation.1.1.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## AbstractSpatialLocation Referenced by other Entities
+
+![AbstractSpatialLocation](../_diagrams/abstract/AbstractSpatialLocation.1.1.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# AbstractSpatialLocation Properties
+
 ## Table of AbstractSpatialLocation Properties (Version 1.1.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -38,28 +68,24 @@ A geographic object which can be described by a set of points.
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
+| Included by | [AbstractBinGrid.1.1.0](AbstractBinGrid.1.1.0.md) | ABCDBinGridSpatialLocation | one |  |
 | Included by | [AbstractMaster.1.1.0](AbstractMaster.1.1.0.md) | SpatialLocation | one |  |
 | Included by | [AbstractWorkProductComponent.1.1.0](AbstractWorkProductComponent.1.1.0.md) | SpatialPoint | one |  |
 | Included by | [AbstractWorkProductComponent.1.1.0](AbstractWorkProductComponent.1.1.0.md) | SpatialArea | one |  |
 | Included by | [SeismicTraceData.1.2.0](../work-product-component/SeismicTraceData.1.2.0.md) | LiveTraceOutline | one |  |
+| Included by | [SeismicTraceData.1.3.0](../work-product-component/SeismicTraceData.1.3.0.md) | LiveTraceOutline | one |  |
 | Included by | [Wellbore.1.1.0](../master-data/Wellbore.1.1.0.md) | ProjectedBottomHoleLocation | one |  |
 | Included by | [Wellbore.1.1.0](../master-data/Wellbore.1.1.0.md) | GeographicBottomHoleLocation | one |  |
+| Included by | [Wellbore.1.1.1](../master-data/Wellbore.1.1.1.md) | ProjectedBottomHoleLocation | one |  |
+| Included by | [Wellbore.1.1.1](../master-data/Wellbore.1.1.1.md) | GeographicBottomHoleLocation | one |  |
 | Included by | [Wellbore.1.2.0](../master-data/Wellbore.1.2.0.md) | ProjectedBottomHoleLocation | one |  |
 | Included by | [Wellbore.1.2.0](../master-data/Wellbore.1.2.0.md) | GeographicBottomHoleLocation | one |  |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
-# E-R Diagram AbstractSpatialLocation
- 
-![AbstractSpatialLocation.1.1.0](../_diagrams/abstract/AbstractSpatialLocation.1.1.0.png)
- 
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
- 
+
 # About the Report
- 
+
 The report presents the un-wrapped schema, i.e. any schema fragment inclusions are chased and included. The nested structure of the schema is represented by a "." notation. Example:
 ```
 {
@@ -70,13 +96,13 @@ The report presents the un-wrapped schema, i.e. any schema fragment inclusions a
 ```
 This results into the "Cumulative Name" `PropertyBlock.NestedProperty`.
 The documentation of the `PropertyBlock` object will appear in _italic_.
- 
+
 DEPRECATED properties or sub-structures are marked with ~~strike through text~~.
- 
+
 Arrays are indicated in "Cumulative Name" by `[]`.
- 
+
 In some places the schema uses the `oneOf` JSON schema keyword. The array members represent schema options or alternatives. Only one option is realized in a specific record. For the documentation the alternatives are listed in the "Parent Type" column with the `oneOf[n]` label; "n" represents the running number of the option in the `oneOf` array.
- 
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

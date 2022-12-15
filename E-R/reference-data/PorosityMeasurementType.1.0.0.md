@@ -17,6 +17,36 @@ The kind of porosity measurement applied in, e.g., routine core analysis.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams PorosityMeasurementType
+
+
+## Outgoing Relationships for PorosityMeasurementType
+
+![PorosityMeasurementType](../_diagrams/reference-data/PorosityMeasurementType.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## PorosityMeasurementType Referenced by other Entities
+
+![PorosityMeasurementType](../_diagrams/reference-data/PorosityMeasurementType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# PorosityMeasurementType Properties
+
 ## 1. Table of PorosityMeasurementType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -102,10 +132,10 @@ The kind of porosity measurement applied in, e.g., routine core analysis.
 * The table below shows all 2 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--PorosityMeasurementType:`|Code|Name|NameAlias[].AliasName|Description|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|BrineSaturation|BrineSaturation|Brine Saturation|BRINE|Method for measuring the pore volume directly using brine as the saturating fluid divided by a bulk volume measurement.  Brine will saturate the connected pore volume generally connected for primary depletion, as well as not causing the in situ clays to swell.  |OSDU Petrophysics|OSDU reference-values repository|OSDU M12 0.15|Workbook Published/PorosityMeasurementType.1.0.0.xlsx; commit SHA c5c4b73e.|2022-05-19T15:16:22+02:00|
-|HeliumInjection|HeliumInjection|Helium Injection|HELIUM|Method for measuring the pore volume directly using helium as the saturating fluid divided by a bulk volume measurement.  With the smaller molecule, additional isolated pore volumes will be included in the volume.  |OSDU Petrophysics|OSDU reference-values repository|OSDU M12 0.15|Workbook Published/PorosityMeasurementType.1.0.0.xlsx; commit SHA c5c4b73e.|2022-05-19T15:16:22+02:00|
+|`id` with prefix `namespace:reference-data--PorosityMeasurementType:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|BrineSaturation|BrineSaturation|Brine Saturation|-|Method for measuring the pore volume directly using brine as the saturating fluid divided by a bulk volume measurement.  Brine will saturate the connected pore volume generally connected for primary depletion, as well as not causing the in situ clays to swell.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"BRINE"<br>&nbsp;&nbsp;}<br>]|OSDU Petrophysics|OSDU reference-values repository|OSDU M12 0.15|Workbook Published/PorosityMeasurementType.1.0.0.xlsx; commit SHA c5c4b73e.|2022-05-19T15:16:22+02:00|
+|HeliumInjection|HeliumInjection|Helium Injection|-|Method for measuring the pore volume directly using helium as the saturating fluid divided by a bulk volume measurement.  With the smaller molecule, additional isolated pore volumes will be included in the volume.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"HELIUM"<br>&nbsp;&nbsp;}<br>]|OSDU Petrophysics|OSDU reference-values repository|OSDU M12 0.15|Workbook Published/PorosityMeasurementType.1.0.0.xlsx; commit SHA c5c4b73e.|2022-05-19T15:16:22+02:00|
 
 
  
@@ -116,25 +146,20 @@ The kind of porosity measurement applied in, e.g., routine core analysis.
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
-| Referred to by | [DenormalizationAndCounterConfiguration.1.0.0](DenormalizationAndCounterConfiguration.1.0.0.md) | Configurations[].PrioritizedIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [RockSampleAnalysis.1.0.0](../work-product-component/RockSampleAnalysis.1.0.0.md) | RCAMeasurements[].PorosityMeasurementTypeID | many (as array) |  |
+| Referred to by | [RockSampleAnalysis.1.1.0](../work-product-component/RockSampleAnalysis.1.1.0.md) | RCAMeasurements[].PorosityMeasurementTypeID | many (as array) |  |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
-# E-R Diagram PorosityMeasurementType
- 
-![PorosityMeasurementType.1.0.0](../_diagrams/reference-data/PorosityMeasurementType.1.0.0.png)
- 
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
- 
+
 # About the Report
- 
+
 The report presents the un-wrapped schema, i.e. any schema fragment inclusions are chased and included. The nested structure of the schema is represented by a "." notation. Example:
 ```
 {
@@ -145,13 +170,13 @@ The report presents the un-wrapped schema, i.e. any schema fragment inclusions a
 ```
 This results into the "Cumulative Name" `PropertyBlock.NestedProperty`.
 The documentation of the `PropertyBlock` object will appear in _italic_.
- 
+
 DEPRECATED properties or sub-structures are marked with ~~strike through text~~.
- 
+
 Arrays are indicated in "Cumulative Name" by `[]`.
- 
+
 In some places the schema uses the `oneOf` JSON schema keyword. The array members represent schema options or alternatives. Only one option is realized in a specific record. For the documentation the alternatives are listed in the "Parent Type" column with the `oneOf[n]` label; "n" represents the running number of the option in the `oneOf` array.
- 
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

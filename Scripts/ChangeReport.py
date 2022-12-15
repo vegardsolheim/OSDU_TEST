@@ -7,10 +7,12 @@ from Scripts.Constants import Constants
 from Scripts.CommunityRepo import CommunityRepo
 from Scripts.Utility import Utility
 from Scripts.Logger import Logger
+from Scripts.Progress import Progress
 from Scripts.EntityTypeToMarkdown import EntityTypeToMarkdown
 from Scripts.BreakingChangeDetection import BreakingChangeDetection
 from Scripts.SemanticVersionComparison import SemanticVersionComparison
 from Scripts.SchemaInfo import SchemaInfo
+from Scripts.ProposalSheet import ProposalSheet
 
 
 class ChangeReport(object):
@@ -79,13 +81,17 @@ class ChangeReport(object):
         summary_chg = []
         for file in sorted(all_files):
             if os.path.basename(os.path.dirname(file)) == Constants.GENERATED_FOLDER[0]:
+                Progress.increment_schemas()
                 continue
             schema = Utility.load_json(file)
             kind = schema.get(Constants.X_SCHEMA_SOURCE)
+            review_status = schema.get(Constants.OSDU_REVIEW_STATUS,
+                                       ProposalSheet.ACCEPTED)
+            # old schemas, not processed via Proposal workbooks are assumed to be ACCEPTED
             if kind in self.SKIP:
                 continue
             if kind is not None:
-                SchemaInfo.set_schema_status_default(kind)
+                SchemaInfo.set_schema_status(kind, review_status)
             status_loc = SchemaInfo.get_schema_status(kind)
             sem_version_report = self.__check_semantic_version(older, file)
             older = file
@@ -110,6 +116,7 @@ class ChangeReport(object):
 
                 self.lines.append(new_schema)
                 summary_new.append(new_schema)
+            Progress.increment_schemas()
         self.__add_summary_changed_and_new(summary_new, summary_chg)
 
     def __add_summary_changed_and_new(self, summary_new: list, summary_chg: list):
@@ -162,7 +169,7 @@ class ChangeReport(object):
     def __save_report(self):
         path = self.__get_change_report_path_with_date()
         os.makedirs(os.path.dirname(path), exist_ok=True)
-        with open(path, "w", encoding=Constants.UTF8, newline='\n') as text_file:
+        with open(path, "w", encoding=Constants.UTF8) as text_file:
             text_file.writelines('\n'.join(self.lines))
         path = self.get_change_report_path()
         with open(path, encoding=Constants.UTF8) as f:
@@ -177,7 +184,7 @@ class ChangeReport(object):
                 return  # we found a header already
         content.extend(
             ['\n', '\n', search_hdr + '\n', '\n', search_lnk + '\n'])  # add a header and link to the new change report
-        with open(path, "w", encoding=Constants.UTF8, newline='\n') as text_file:
+        with open(path, "w", encoding=Constants.UTF8) as text_file:
             text_file.writelines(''.join(content))
 
     def __analyse(self, kind: str, schema: dict) -> str:

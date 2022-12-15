@@ -5,7 +5,9 @@ from typing import Union
 
 from Scripts.Constants import Constants
 from Scripts.Utility import Utility
+from Scripts.Logger import Logger
 from Scripts.EntityTypeToMarkdown import EntityTypeToMarkdown
+from Scripts.EntityDependencies import EntityDependencies
 
 
 class WorkedExamples(object):
@@ -33,22 +35,28 @@ class WorkedExamples(object):
         WorkedExamples.INVENTORY = None
 
     def __get_all_mds(self):
+        ignore = os.path.join(*Constants.WORKED_EXAMPLES_GUIDE_FOLDER)
         files = Utility.find_files(Constants.WORKED_EXAMPLES_FOLDER, Constants.SCHEMA_ROOT, self.README)  # all README
         self.mds = files
         for file in files:
+            if ignore in file:
+                continue
             kinds = self.__get_readme_referenced_kinds(file)
             for kind in kinds:
                 self.__add_to_readme_to_dictionary(kind, file)
 
     def __get_all_json(self):
+        ignore = os.path.join(*Constants.WORKED_EXAMPLES_GUIDE_FOLDER)
         files = Utility.find_files(Constants.WORKED_EXAMPLES_FOLDER, Constants.SCHEMA_ROOT)  # all .json
         for file in files:
+            if ignore in file:
+                continue
             js = Utility.load_json(file)
             if isinstance(js, dict):
-                kind = js.get(Constants.SYS_KIND)
-                self.__add_to_kind_dictionary(kind, file)
-                if kind and kind.startswith('osdu:wks:Manifest'):
-                    self.__scan_manifest_for_kinds(js, file)
+                if kind := EntityDependencies.determine_kind_from_json_record(js):
+                    self.__add_to_kind_dictionary(kind, file)
+                    if kind and kind.startswith('osdu:wks:Manifest'):
+                        self.__scan_manifest_for_kinds(js, file)
 
     def __add_to_kind_dictionary(self, kind: Union[str, None], file: str):
         if kind is not None and kind not in ['Unit', 'CRS', 'DateTime', 'AzimuthReference']:
@@ -84,6 +92,9 @@ class WorkedExamples(object):
             if md in self.mds:
                 return md
             path = os.path.dirname(path)
+            if path == os.path.dirname(path):
+                Logger.log_error_or_warning(f'Warning: {file} could not be associated with a WorkedExample README.md')
+                return None
         return None
 
     def get_jsons_to_validate(self) -> list:
@@ -95,7 +106,7 @@ class WorkedExamples(object):
     @staticmethod
     def get_worked_examples(in_kind: str, ref_path: str) -> list:
         kind = in_kind
-        if in_kind == Constants.SYSTEM_PROPERTIES_KIND:
+        if kind == Constants.SYSTEM_PROPERTIES_KIND:
             kind = 'osdu:wks:AbstractSystemProperties:1.0.0'
         result = []
         if WorkedExamples.INVENTORY is None:
@@ -105,7 +116,7 @@ class WorkedExamples(object):
             for r in readmes:
                 title = WorkedExamples.__get_readme_title(r)
                 to_wex = pathlib.Path(os.path.relpath(r, os.path.dirname(ref_path))).as_posix().replace(' ', '%20')
-                lnk = '* Link to worked examples in context &rarr; [Topic: {}]({})'.format(title, to_wex)
+                lnk = f'* Link to worked examples in context &rarr; [Topic: {title}]({to_wex})'
                 result.append(lnk)
         return result
 
@@ -125,8 +136,8 @@ class WorkedExamples(object):
         if os.path.isfile(md_path):
             with open(md_path, encoding=Constants.UTF8) as f:
                 content = f.read()
-            links = dict(WorkedExamples.INLINE_LINK_RE.findall(content))
-            for key, value in links.items():
+            links = list(WorkedExamples.INLINE_LINK_RE.findall(content))
+            for key, value in links:
                 if Constants.ER_FOLDER[0] in value:
                     kind = WorkedExamples.__kind_from_rel_path(value)
                     if kind not in result:
@@ -142,10 +153,9 @@ class WorkedExamples(object):
         versions = entity.split('.')
         entity = '.'.join(versions[:-3])
         sem_ver = '.'.join(versions[-3:])
-        k_part = [Constants.DEFAULT_KIND_AUTHORITY, Constants.WKS]
         if group not in Constants.NO_SYSTEM_PROPERTIES_GROUP_TYPES:
-            entity = '{}{}{}'.format(group, Constants.SEPARATOR_UNESCAPED, entity)
-        k_part.extend([entity, sem_ver])
+            entity = f'{group}{Constants.SEPARATOR_UNESCAPED}{entity}'
+        k_part = [Constants.DEFAULT_KIND_AUTHORITY, Constants.WKS, *[entity, sem_ver]]
         return ':'.join(k_part)
 
     def __sort_readme_references(self):

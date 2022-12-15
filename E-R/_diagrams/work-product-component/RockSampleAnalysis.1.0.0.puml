@@ -1,8 +1,13 @@
 @startuml
+hide methods
+skinparam groupInheritance 2
 skinparam class {
+    ArrowColor Black
+    BorderColor Black
     BackgroundColor<<master-data>> LightSalmon
     BackgroundColor<<work-product-component>> Gold
     BackgroundColor<<abstract>> LightSteelBlue
+    BackgroundColor<<dataset>> Ivory
     BackgroundColor<<reference-data>> Turquoise
     BackgroundColor<<Abstraction>> LightSkyBlue
     BackgroundColor<<error>> Red
@@ -10,295 +15,145 @@ skinparam class {
     BackgroundColor<<ReferenceType>> LightSkyBlue
     BackgroundColor<<WorkProductComponent>> LightSkyBlue
     BackgroundColor<<Project>> LightSkyBlue
-    BackgroundColor<<Survey>> LightSkyBlue
-    BackgroundColor<<Dataset>> LightSkyBlue
     BackgroundColor<<File>> LightSkyBlue
     BackgroundColor<<FileCollection>> LightSkyBlue
+    BackgroundColor<<MasterData>> LightSkyBlue
+    BackgroundColor<<nested array>> WhiteSmoke
+    BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "RockSampleAnalysis.1.0.0 Entity" <<rectangle>>
+package "RockSampleAnalysis Outgoing Relationships View" <<rectangle>>
 {
-abstract class "Abstraction of WorkProductComponent" <<WorkProductComponent>>
-"Abstraction of WorkProductComponent" <|-- "RockSampleAnalysis"
-abstract class "Abstraction of Activity" <<Activity>>
-"Abstraction of Activity" <|-- "RockSampleAnalysis"
-class "RockSampleAnalysis" <<work-product-component>>
-   note top of "RockSampleAnalysis" : Class evaluated\nin this E-R diagram
-   abstract class "AbstractWPCGroupType" <<abstract>>
-   abstract class "AbstractTechnicalAssurance" <<abstract>>
-   abstract class "AbstractContact" <<abstract>>
-   class "Organisation" <<master-data>>
-   "AbstractContact" --> "1" "Organisation" : "OrganisationID"
-   abstract class "AbstractMaster" <<abstract>>
-   "Organisation" *-- "1" "AbstractMaster" : "allOf"
-   abstract class "AbstractAliasNames" <<abstract>>
-   "AbstractMaster" *-- "*" "AbstractAliasNames" : "NameAliases[]"
-   class "StandardsOrganisation" <<reference-data>>
-   "AbstractAliasNames" --> "1" "StandardsOrganisation" : "DefinitionOrganisationID"
-   "AbstractAliasNames" --> "1" "Organisation" : "DefinitionOrganisationID"
-   "Organisation" *-- "*" "AbstractAliasNames" : "OrganisationNameAliases[]"
-   "Organisation" --> "1" "Organisation" : "ParentOrganisationID"
-   abstract class "AbstractGeoContext" <<abstract>>
-   "AbstractMaster" *-- "*" "AbstractGeoContext" : "GeoContexts[]"
-   abstract class "AbstractGeoPoliticalContext" <<abstract>>
-   "AbstractGeoContext" *-- "1" "AbstractGeoPoliticalContext" : "oneOf"
-   class "GeoPoliticalEntity" <<master-data>>
-   "AbstractGeoPoliticalContext" --> "1" "GeoPoliticalEntity" : "GeoPoliticalEntityID"
-   "GeoPoliticalEntity" *-- "1" "AbstractMaster" : "allOf"
-   abstract class "AbstractSpatialLocation" <<abstract>>
-   "AbstractMaster" *-- "1" "AbstractSpatialLocation" : "SpatialLocation"
-   class "QuantitativeAccuracyBand" <<reference-data>>
-   "AbstractSpatialLocation" --> "1" "QuantitativeAccuracyBand" : "QuantitativeAccuracyBandID"
-   abstract class "AbstractAnyCrsFeatureCollection" <<abstract>>
-   "AbstractSpatialLocation" *-- "1" "AbstractAnyCrsFeatureCollection" : "AsIngestedCoordinates"
-   class "CoordinateReferenceSystem" <<reference-data>>
-   "AbstractAnyCrsFeatureCollection" --> "1" "CoordinateReferenceSystem" : "CoordinateReferenceSystemID"
-   "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "HorizontalCRSID"
-   "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "VerticalCRSID"
-   class "CoordinateTransformation" <<reference-data>>
-   "CoordinateReferenceSystem" --> "1" "CoordinateTransformation" : "TransformationID"
-   "CoordinateTransformation" --> "*" "CoordinateTransformation" : "ConcatenatedTransformations[].TransformationID"
-   "CoordinateTransformation" --> "1" "CoordinateReferenceSystem" : "SourceCRSID"
-   "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "BaseCRSID"
-   "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "SourceCRSID"
-   "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "TargetCRSID"
-   class "UnitOfMeasure" <<reference-data>>
-   "CoordinateReferenceSystem" --> "1" "UnitOfMeasure" : "HorizontalAxisUnitID"
-   class "UnitQuantity" <<reference-data>>
-   "UnitOfMeasure" --> "1" "UnitQuantity" : "UnitQuantityID"
-   "CoordinateReferenceSystem" --> "1" "UnitOfMeasure" : "VerticalAxisUnitID"
-   abstract class "AbstractFeatureCollection" <<abstract>>
-   "CoordinateReferenceSystem" *-- "1" "AbstractFeatureCollection" : "Wgs84Coordinates"
-   "CoordinateTransformation" --> "1" "CoordinateReferenceSystem" : "TargetCRSID"
-   "CoordinateTransformation" *-- "1" "AbstractFeatureCollection" : "Wgs84Coordinates"
-   "AbstractAnyCrsFeatureCollection" --> "1" "CoordinateReferenceSystem" : "VerticalCoordinateReferenceSystemID"
-   "AbstractSpatialLocation" *-- "1" "AbstractFeatureCollection" : "Wgs84Coordinates"
-   "GeoPoliticalEntity" *-- "*" "AbstractAliasNames" : "GeoPoliticalEntityNameAliases[]"
-   "GeoPoliticalEntity" --> "1" "GeoPoliticalEntity" : "ParentGeoPoliticalEntityID"
-   abstract class "AbstractGeoBasinContext" <<abstract>>
-   "AbstractGeoContext" *-- "1" "AbstractGeoBasinContext" : "oneOf"
-   class "Basin" <<master-data>>
-   "AbstractGeoBasinContext" --> "1" "Basin" : "BasinID"
-   "Basin" *-- "1" "AbstractMaster" : "allOf"
-   "Basin" *-- "*" "AbstractAliasNames" : "BasinNameAliases[]"
-   "Basin" --> "1" "Basin" : "ParentBasinID"
-   abstract class "AbstractGeoFieldContext" <<abstract>>
-   "AbstractGeoContext" *-- "1" "AbstractGeoFieldContext" : "oneOf"
-   class "Field" <<master-data>>
-   "AbstractGeoFieldContext" --> "1" "Field" : "FieldID"
-   "Field" *-- "1" "AbstractMaster" : "allOf"
-   "Field" *-- "*" "AbstractAliasNames" : "FieldNameAliases[]"
-   abstract class "AbstractGeoPlayContext" <<abstract>>
-   "AbstractGeoContext" *-- "1" "AbstractGeoPlayContext" : "oneOf"
-   class "Play" <<master-data>>
-   "AbstractGeoPlayContext" --> "1" "Play" : "PlayID"
-   "Play" *-- "1" "AbstractMaster" : "allOf"
-   "Play" *-- "*" "AbstractAliasNames" : "PlayNameAliases[]"
-   abstract class "AbstractGeoProspectContext" <<abstract>>
-   "AbstractGeoContext" *-- "1" "AbstractGeoProspectContext" : "oneOf"
-   class "Prospect" <<master-data>>
-   "AbstractGeoProspectContext" --> "1" "Prospect" : "ProspectID"
-   "Prospect" *-- "1" "AbstractMaster" : "allOf"
-   "Prospect" *-- "*" "AbstractAliasNames" : "ProspectNameAliases[]"
-   "AbstractTechnicalAssurance" *-- "*" "AbstractContact" : "Reviewers[]"
-   class "dataset/AnyObject" <<dataset>>
-   "AbstractWPCGroupType" --> "*" "dataset/AnyObject" : "Datasets[]"
-   class "ArtefactRole" <<reference-data>>
-   "AbstractWPCGroupType" --> "*" "ArtefactRole" : "Artefacts[].RoleID"
-   "AbstractWPCGroupType" --> "*" "dataset/AnyObject" : "Artefacts[].ResourceID"
-   "AbstractWPCGroupType" *-- "*" "AbstractTechnicalAssurance" : "TechnicalAssurances[]"
-   abstract class "AbstractWorkProductComponent" <<abstract>>
-   abstract class "AbstractSpatialLocation" <<abstract>>
-   abstract class "AbstractAnyCrsFeatureCollection" <<abstract>>
-   "AbstractAnyCrsFeatureCollection" --> "1" "UnitOfMeasure" : "VerticalUnitID"
-   abstract class "AbstractFeatureCollection" <<abstract>>
-   abstract class "AbstractGeoContext" <<abstract>>
-   abstract class "AbstractGeoPoliticalContext" <<abstract>>
-   abstract class "AbstractGeoBasinContext" <<abstract>>
-   abstract class "AbstractGeoFieldContext" <<abstract>>
-   abstract class "AbstractGeoPlayContext" <<abstract>>
-   abstract class "AbstractGeoProspectContext" <<abstract>>
-   "AbstractWorkProductComponent" *-- "1" "AbstractSpatialLocation" : "SpatialPoint"
-   "AbstractWorkProductComponent" *-- "1" "AbstractSpatialLocation" : "SpatialArea"
-   "AbstractWorkProductComponent" *-- "*" "AbstractGeoContext" : "GeoContexts[]"
-   class "any-group-type/AnyObject" <<any-group-type>>
-   "AbstractWorkProductComponent" --> "*" "any-group-type/AnyObject" : "LineageAssertions[].ID"
-   abstract class "AbstractWPCActivity" <<abstract>>
-   abstract class "AbstractActivityParameter" <<abstract>>
-   "AbstractActivityParameter" --> "*" "any-group-type/AnyObject" : "Keys[].ObjectParameterKey"
-   "AbstractActivityParameter" --> "1" "any-group-type/AnyObject" : "DataObjectParameter"
-   class "ParameterKind" <<reference-data>>
-   "AbstractActivityParameter" --> "1" "ParameterKind" : "ParameterKindID"
-   class "ParameterRole" <<reference-data>>
-   "AbstractActivityParameter" --> "1" "ParameterRole" : "ParameterRoleID"
-   "AbstractActivityParameter" --> "1" "UnitOfMeasure" : "DataQuantityParameterUOMID"
-   class "ActivityTemplate" <<master-data>>
-   "AbstractWPCActivity" --> "1" "ActivityTemplate" : "ActivityTemplateID"
-   "ActivityTemplate" *-- "1" "AbstractMaster" : "allOf"
-   "ActivityTemplate" --> "*" "ParameterKind" : "Parameters[].AllowedParameterKind"
-   "ActivityTemplate" *-- "*" "AbstractActivityParameter" : "Parameters[].DefaultValue"
-   "ActivityTemplate" --> "*" "UnitQuantity" : "Parameters[].UnitQuantityID"
-   class "*Project*" <<master-data>>
-   "AbstractWPCActivity" --> "1" "*Project*" : "ParentProjectID"
-   class "*Survey*" <<master-data>>
-   "AbstractWPCActivity" --> "1" "*Survey*" : "ParentProjectID"
-   class "*Activity*" <<work-product-component>>
-   "AbstractWPCActivity" --> "1" "*Activity*" : "ParentActivityID"
-   "AbstractWPCActivity" *-- "*" "AbstractActivityParameter" : "Parameters[]"
-   "AbstractWPCActivity" --> "*" "*Activity*" : "PriorActivityIDs[]"
-   abstract class "AbstractFacilityVerticalMeasurement" <<abstract>>
-   class "VerticalMeasurementPath" <<reference-data>>
-   "AbstractFacilityVerticalMeasurement" --> "1" "VerticalMeasurementPath" : "VerticalMeasurementPathID"
-   class "VerticalMeasurementSource" <<reference-data>>
-   "AbstractFacilityVerticalMeasurement" --> "1" "VerticalMeasurementSource" : "VerticalMeasurementSourceID"
-   class "WellboreTrajectory" <<work-product-component>>
-   "AbstractFacilityVerticalMeasurement" --> "1" "WellboreTrajectory" : "WellboreTVDTrajectoryID"
-   "WellboreTrajectory" *-- "1" "AbstractWPCGroupType" : "allOf"
-   "WellboreTrajectory" *-- "1" "AbstractWorkProductComponent" : "allOf"
-   "WellboreTrajectory" --> "1" "Organisation" : "ServiceCompanyID"
-   class "Wellbore" <<master-data>>
-   "WellboreTrajectory" --> "1" "Wellbore" : "WellboreID"
-   "Wellbore" *-- "1" "AbstractMaster" : "allOf"
-   abstract class "AbstractFacility" <<abstract>>
-   "Wellbore" *-- "1" "AbstractFacility" : "allOf"
-   abstract class "AbstractFacilityOperator" <<abstract>>
-   "AbstractFacility" *-- "*" "AbstractFacilityOperator" : "FacilityOperators[]"
-   "AbstractFacilityOperator" --> "1" "Organisation" : "FacilityOperatorOrganisationID"
-   "AbstractFacility" --> "1" "Organisation" : "InitialOperatorID"
-   "AbstractFacility" --> "1" "Organisation" : "CurrentOperatorID"
-   "AbstractFacility" --> "1" "Organisation" : "DataSourceOrganisationID"
-   class "OperatingEnvironment" <<reference-data>>
-   "AbstractFacility" --> "1" "OperatingEnvironment" : "OperatingEnvironmentID"
-   "AbstractFacility" *-- "*" "AbstractAliasNames" : "FacilityNameAliases[]"
-   abstract class "AbstractFacilityState" <<abstract>>
-   "AbstractFacility" *-- "*" "AbstractFacilityState" : "FacilityStates[]"
-   abstract class "AbstractFacilityEvent" <<abstract>>
-   "AbstractFacility" *-- "*" "AbstractFacilityEvent" : "FacilityEvents[]"
-   abstract class "AbstractFacilitySpecification" <<abstract>>
-   "AbstractFacility" *-- "*" "AbstractFacilitySpecification" : "FacilitySpecifications[]"
-   "AbstractFacilitySpecification" --> "1" "UnitOfMeasure" : "UnitOfMeasureID"
-   class "Well" <<master-data>>
-   "Wellbore" --> "1" "Well" : "WellID"
-   "Well" *-- "1" "AbstractMaster" : "allOf"
-   "Well" *-- "1" "AbstractFacility" : "allOf"
-   "Well" --> "1" "CoordinateReferenceSystem" : "DefaultVerticalCRSID"
-   class "Rig" <<master-data>>
-   "Well" --> "1" "Rig" : "RigID"
-   "Rig" *-- "1" "AbstractMaster" : "allOf"
-   "Rig" *-- "1" "AbstractFacility" : "allOf"
-   "Rig" --> "1" "Organisation" : "OwnerID"
-   "Well" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurements[].allOf"
-   "AbstractFacilityVerticalMeasurement" --> "1" "UnitOfMeasure" : "VerticalMeasurementUnitOfMeasureID"
-   "AbstractFacilityVerticalMeasurement" --> "1" "CoordinateReferenceSystem" : "VerticalCRSID"
-   "AbstractFacilityVerticalMeasurement" --> "1" "Wellbore" : "VerticalReferenceEntityID"
-   "Wellbore" --> "1" "Rig" : "RigID"
-   "Wellbore" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurements[].allOf"
-   "AbstractFacilityVerticalMeasurement" --> "1" "Well" : "VerticalReferenceEntityID"
-   class "WellBusinessIntention" <<reference-data>>
-   "Well" --> "1" "WellBusinessIntention" : "BusinessIntentionID"
-   class "WellRole" <<reference-data>>
-   "Well" --> "1" "WellRole" : "RoleID"
-   class "WellCondition" <<reference-data>>
-   "Well" --> "1" "WellCondition" : "ConditionID"
-   class "WellBusinessIntentionOutcome" <<reference-data>>
-   "Well" --> "1" "WellBusinessIntentionOutcome" : "OutcomeID"
-   class "WellStatusSummary" <<reference-data>>
-   "Well" --> "1" "WellStatusSummary" : "StatusSummaryID"
-   class "WellFluidDirection" <<reference-data>>
-   "WellStatusSummary" --> "1" "WellFluidDirection" : "FluidDirectionID"
-   "WellStatusSummary" --> "1" "WellRole" : "RoleID"
-   "WellStatusSummary" --> "1" "WellCondition" : "ConditionID"
-   "WellStatusSummary" --> "1" "WellBusinessIntention" : "BusinessIntentionID"
-   "Well" --> "1" "GeoPoliticalEntity" : "CountryID"
-   "Well" --> "1" "Field" : "FieldID"
-   "AbstractFacilityVerticalMeasurement" --> "1" "Rig" : "VerticalReferenceEntityID"
-   abstract class "AbstractWellboreDrillingReason" <<abstract>>
-   "Wellbore" *-- "*" "AbstractWellboreDrillingReason" : "DrillingReasons[]"
-   "Wellbore" --> "1" "Wellbore" : "KickOffWellbore"
-   "Wellbore" --> "1" "WellboreTrajectory" : "DefinitiveTrajectoryID"
-   "WellboreTrajectory" --> "1" "CoordinateReferenceSystem" : "ProjectedCRSID"
-   "WellboreTrajectory" --> "1" "CoordinateReferenceSystem" : "GeographicCRSID"
-   "WellboreTrajectory" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurement"
-   "WellboreTrajectory" --> "*" "UnitOfMeasure" : "AvailableTrajectoryStationProperties[].StationPropertyUnitID"
-   "WellboreTrajectory" --> "1" "Organisation" : "CompanyID"
-   class "GeologicalFormation" <<reference-data>>
-   "Wellbore" --> "1" "GeologicalFormation" : "TargetFormation"
-   "Wellbore" *-- "1" "AbstractSpatialLocation" : "ProjectedBottomHoleLocation"
-   "Wellbore" *-- "1" "AbstractSpatialLocation" : "GeographicBottomHoleLocation"
-   "Wellbore" --> "1" "WellBusinessIntention" : "BusinessIntentionID"
-   "Wellbore" --> "1" "WellRole" : "RoleID"
-   "Wellbore" --> "1" "WellCondition" : "ConditionID"
-   "Wellbore" --> "1" "WellFluidDirection" : "FluidDirectionID"
-   "Wellbore" --> "1" "WellBusinessIntentionOutcome" : "OutcomeID"
-   "Wellbore" --> "1" "WellStatusSummary" : "StatusSummaryID"
-   "Wellbore" --> "1" "GeoPoliticalEntity" : "CountryID"
-   "Wellbore" --> "1" "Field" : "FieldID"
-   "RockSampleAnalysis" *-- "1" "AbstractWPCGroupType" : "allOf"
-   "RockSampleAnalysis" *-- "1" "AbstractWorkProductComponent" : "allOf"
-   "RockSampleAnalysis" *-- "1" "AbstractWPCActivity" : "allOf"
-   "RockSampleAnalysis" --> "1" "Wellbore" : "WellboreID"
-   class "Coring" <<master-data>>
-   "RockSampleAnalysis" --> "1" "Coring" : "CoringID"
-   "Coring" *-- "1" "AbstractMaster" : "allOf"
-   abstract class "AbstractProjectActivity" <<abstract>>
-   "Coring" *-- "1" "AbstractProjectActivity" : "allOf"
-   "AbstractProjectActivity" --> "1" "ActivityTemplate" : "ActivityTemplateID"
-   "AbstractProjectActivity" --> "1" "*Project*" : "ParentProjectID"
-   "AbstractProjectActivity" --> "1" "*Survey*" : "ParentProjectID"
-   "AbstractProjectActivity" *-- "*" "AbstractActivityParameter" : "Parameters[]"
-   "Coring" --> "1" "Wellbore" : "WellboreID"
-   "Coring" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurement"
-   "Coring" --> "1" "Organisation" : "ServiceCompanyID"
-   class "WellLog" <<work-product-component>>
-   "Coring" --> "1" "WellLog" : "PreferredDepthShiftsID"
-   "WellLog" *-- "1" "AbstractWPCGroupType" : "allOf"
-   "WellLog" *-- "1" "AbstractWorkProductComponent" : "allOf"
-   "WellLog" --> "1" "Wellbore" : "WellboreID"
-   "WellLog" --> "1" "Organisation" : "ServiceCompanyID"
-   "WellLog" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurement"
-   "WellLog" --> "*" "UnitOfMeasure" : "Curves[].DepthUnit"
-   "WellLog" --> "*" "UnitOfMeasure" : "Curves[].CurveUnit"
-   class "LogCurveBusinessValue" <<reference-data>>
-   "WellLog" --> "*" "LogCurveBusinessValue" : "Curves[].LogCurveBusinessValueID"
-   class "LogCurveMainFamily" <<reference-data>>
-   "WellLog" --> "*" "LogCurveMainFamily" : "Curves[].LogCurveMainFamilyID"
-   class "LogCurveFamily" <<reference-data>>
-   "WellLog" --> "*" "LogCurveFamily" : "Curves[].LogCurveFamilyID"
-   "LogCurveFamily" --> "1" "UnitQuantity" : "UnitQuantityID"
-   "WellLog" --> "1" "Organisation" : "CompanyID"
-   "WellLog" *-- "1" "AbstractFacilityVerticalMeasurement" : "SeismicReferenceElevation"
-   class "RockSample" <<master-data>>
-   "RockSampleAnalysis" --> "1" "RockSample" : "RockSampleID"
-   "RockSample" *-- "1" "AbstractMaster" : "allOf"
-   "RockSample" --> "1" "Wellbore" : "WellboreID"
-   "RockSample" --> "1" "Coring" : "CoringID"
-   "RockSample" --> "1" "RockSample" : "ParentSampleID"
-   "RockSample" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurement"
-   abstract class "AbstractStorageLocation" <<abstract>>
-   "RockSample" *-- "*" "AbstractStorageLocation" : "SampleStorageLocations[]"
-   class "StorageFacility" <<master-data>>
-   "AbstractStorageLocation" --> "1" "StorageFacility" : "StorageFacilityID"
-   "StorageFacility" *-- "1" "AbstractMaster" : "allOf"
-   "StorageFacility" *-- "1" "AbstractFacility" : "allOf"
-   "AbstractStorageLocation" --> "1" "Organisation" : "StorageOrganisationID"
-   "RockSample" --> "1" "Organisation" : "SampleOwnerID"
-   "RockSampleAnalysis" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurement"
-   "RockSampleAnalysis" --> "1" "WellLog" : "DepthShiftsID"
-   "RockSampleAnalysis" --> "*" "UnitOfMeasure" : "RCAMeasurements[].OtherMeasurements[].UnitOfMeasureID"
-   "RockSampleAnalysis" --> "1" "Organisation" : "AnalysisOrganisationID"
+class "<size:48>RockSampleAnalysis</size>" as RockSampleAnalysis <<work-product-component>>
+class "AnyGroupTypeObject" <<any-group-type>>
+abstract "LineageAssertions[]" <<nested array>>
+"RockSampleAnalysis" *-- "*" "LineageAssertions[]"
+"LineageAssertions[]" --> "1" "AnyGroupTypeObject" : "ID"
+abstract "Parameters[]" <<nested array>>
+"RockSampleAnalysis" *-- "*" "Parameters[]"
+"Parameters[]" --> "1" "AnyGroupTypeObject" : "DataObjectParameter"
+abstract "Keys[]" <<nested array>>
+"Parameters[]" *-- "*" "Keys[]"
+"Keys[]" --> "1" "AnyGroupTypeObject" : "ObjectParameterKey"
+class "AnyDataset" <<dataset>>
+abstract "Artefacts[]" <<nested array>>
+"RockSampleAnalysis" *-- "*" "Artefacts[]"
+"Artefacts[]" --> "1" "AnyDataset" : "ResourceID"
+"RockSampleAnalysis" --> "*" "AnyDataset" : "Datasets[]"
+class "ActivityTemplate" <<master-data>>
+"RockSampleAnalysis" --> "1" "ActivityTemplate" : "ActivityTemplateID"
+class "AnyMasterData" <<master-data>>
+"RockSampleAnalysis" --> "1" "AnyMasterData" : "ParentProjectID"
+class "Basin" <<master-data>>
+abstract "GeoContexts[]" <<nested array>>
+"RockSampleAnalysis" *-- "*" "GeoContexts[]"
+"GeoContexts[]" --> "1" "Basin" : "BasinID"
+class "Coring" <<master-data>>
+"RockSampleAnalysis" --> "1" "Coring" : "CoringID"
+class "Field" <<master-data>>
+"GeoContexts[]" --> "1" "Field" : "FieldID"
+class "GeoPoliticalEntity" <<master-data>>
+"GeoContexts[]" --> "1" "GeoPoliticalEntity" : "GeoPoliticalEntityID"
+class "Organisation" <<master-data>>
+"RockSampleAnalysis" --> "1" "Organisation" : "AnalysisOrganisationID"
+abstract "TechnicalAssurances[]" <<nested array>>
+"RockSampleAnalysis" *-- "*" "TechnicalAssurances[]"
+abstract "Reviewers[]" <<nested array>>
+"TechnicalAssurances[]" *-- "*" "Reviewers[]"
+"Reviewers[]" --> "1" "Organisation" : "OrganisationID"
+class "Play" <<master-data>>
+"GeoContexts[]" --> "1" "Play" : "PlayID"
+class "Prospect" <<master-data>>
+"GeoContexts[]" --> "1" "Prospect" : "ProspectID"
+class "Rig" <<master-data>>
+abstract "VerticalMeasurement" <<nested>>
+"RockSampleAnalysis" *-- "1" "VerticalMeasurement"
+"VerticalMeasurement" --> "1" "Rig" : "VerticalReferenceEntityID"
+class "RockSample" <<master-data>>
+"RockSampleAnalysis" --> "1" "RockSample" : "RockSampleID"
+class "Well" <<master-data>>
+"VerticalMeasurement" --> "1" "Well" : "VerticalReferenceEntityID"
+class "Wellbore" <<master-data>>
+"VerticalMeasurement" --> "1" "Wellbore" : "VerticalReferenceEntityID"
+"RockSampleAnalysis" --> "1" "Wellbore" : "WellboreID"
+class "AnyWorkProductComponent" <<work-product-component>>
+"RockSampleAnalysis" --> "1" "AnyWorkProductComponent" : "ParentActivityID"
+"RockSampleAnalysis" --> "*" "AnyWorkProductComponent" : "PriorActivityIDs[]"
+class "WellLog" <<work-product-component>>
+"RockSampleAnalysis" --> "1" "WellLog" : "DepthShiftsID"
+class "WellboreTrajectory" <<work-product-component>>
+"VerticalMeasurement" --> "1" "WellboreTrajectory" : "WellboreTVDTrajectoryID"
+
+class "Reference Data Relationships" <<reference-data>> {
+==
+"data.ActivityStates[].ActivityStatusID" → ActivityStatus
+==
+"data.Artefacts[].RoleID" → ArtefactRole
+==
+"data.GeoContexts[].GeoTypeID" → BasinType
+"data.GeoContexts[].GeoTypeID" → GeoPoliticalEntityType
+"data.GeoContexts[].GeoTypeID" → PlayType
+"data.GeoContexts[].GeoTypeID" → ProspectType
+==
+"data.GrainDensityMeasurementTypeID" → GrainDensityMeasurementType
+==
+"data.LastActivityState.ActivityStatusID" → ActivityStatus
+==
+"data.LineageAssertions[].LineageRelationshipType" → LineageRelationshipType
+==
+"data.Parameters[].DataQuantityParameterUOMID" → UnitOfMeasure
+"data.Parameters[].ParameterKindID" → ParameterKind
+"data.Parameters[].ParameterRoleID" → ParameterRole
+==
+"data.RCAMeasurements[].Conditions.PressureMeasurementTypeID" → PressureMeasurementType
+==
+"data.RCAMeasurements[].OtherMeasurements[].ParameterTypeID" → ParameterType
+"data.RCAMeasurements[].OtherMeasurements[].UnitOfMeasureID" → UnitOfMeasure
+==
+"data.RCAMeasurements[].PermeabilityMeasurementTypeID" → PermeabilityMeasurementType
+"data.RCAMeasurements[].PorosityMeasurementTypeID" → PorosityMeasurementType
+==
+"data.SampleOrientationID" → SampleOrientationType
+"data.SaturationMethodTypeID" → SaturationMethodType
+==
+"data.SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID" → CoordinateReferenceSystem
+"data.SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID" → CoordinateReferenceSystem
+"data.SpatialArea.AsIngestedCoordinates.VerticalUnitID" → UnitOfMeasure
+==
+"data.SpatialArea.QualitativeSpatialAccuracyTypeID" → QualitativeSpatialAccuracyType
+"data.SpatialArea.QuantitativeAccuracyBandID" → QuantitativeAccuracyBand
+"data.SpatialArea.SpatialGeometryTypeID" → SpatialGeometryType
+"data.SpatialArea.SpatialParameterTypeID" → SpatialParameterType
+==
+"data.SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID" → CoordinateReferenceSystem
+"data.SpatialPoint.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID" → CoordinateReferenceSystem
+"data.SpatialPoint.AsIngestedCoordinates.VerticalUnitID" → UnitOfMeasure
+==
+"data.SpatialPoint.QualitativeSpatialAccuracyTypeID" → QualitativeSpatialAccuracyType
+"data.SpatialPoint.QuantitativeAccuracyBandID" → QuantitativeAccuracyBand
+"data.SpatialPoint.SpatialGeometryTypeID" → SpatialGeometryType
+"data.SpatialPoint.SpatialParameterTypeID" → SpatialParameterType
+==
+"data.TechnicalAssurances[].AcceptableUsage[].WorkflowPersona" → WorkflowPersonaType
+"data.TechnicalAssurances[].AcceptableUsage[].WorkflowUsage" → WorkflowUsageType
+==
+"data.TechnicalAssurances[].Reviewers[].RoleTypeID" → ContactRoleType
+==
+"data.TechnicalAssurances[].TechnicalAssuranceTypeID" → TechnicalAssuranceType
+==
+"data.TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona" → WorkflowPersonaType
+"data.TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage" → WorkflowUsageType
+==
+"data.VerticalMeasurement.VerticalCRSID" → CoordinateReferenceSystem
+"data.VerticalMeasurement.VerticalMeasurementPathID" → VerticalMeasurementPath
+"data.VerticalMeasurement.VerticalMeasurementSourceID" → VerticalMeasurementSource
+"data.VerticalMeasurement.VerticalMeasurementTypeID" → VerticalMeasurementType
+"data.VerticalMeasurement.VerticalMeasurementUnitOfMeasureID" → UnitOfMeasure
 }
-package "Legend"  <<rectangle>> #EEEEEE {
-   abstract class "Super Type" <<Abstraction>>
-   class MasterDataEntity <<master-data>>
-   class WorkProductComponent <<work-product-component>>
-   abstract class AbstractEntity <<abstract>>
-   "Super Type" <|-- MasterDataEntity
-   MasterDataEntity *- "1" AbstractEntity : MasterDataEntity\nis composed of one\nAbstractEntity
-   WorkProductComponent *- "*" AbstractEntity : WorkProductComponent\nis composed of many\nAbstractEntities
-   MasterDataEntity "1" <-- WorkProductComponent : Relationship\nto one
-   class UnspecifiedEntity <<any-group-type>>
-   WorkProductComponent --> "*" UnspecifiedEntity: Named relationship\nto many
-   class ReferenceEntity << reference-data >>
-   WorkProductComponent --> "1" ReferenceEntity: Named relationship\nto one
+"RockSampleAnalysis" .up.> "Reference Data Relationships"
+abstract "AbstractWPCActivity" <<Abstraction>>
+"RockSampleAnalysis" -right-|>  "AbstractWPCActivity"
+abstract "AbstractWPCGroupType" <<Abstraction>>
+"RockSampleAnalysis" -right-|>  "AbstractWPCGroupType"
 }
 @enduml

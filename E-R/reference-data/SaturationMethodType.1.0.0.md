@@ -17,6 +17,36 @@ The method used to obtain the saturation measurement values, e.g., Dean Stark, R
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams SaturationMethodType
+
+
+## Outgoing Relationships for SaturationMethodType
+
+![SaturationMethodType](../_diagrams/reference-data/SaturationMethodType.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## SaturationMethodType Referenced by other Entities
+
+![SaturationMethodType](../_diagrams/reference-data/SaturationMethodType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# SaturationMethodType Properties
+
 ## 1. Table of SaturationMethodType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -102,11 +132,11 @@ The method used to obtain the saturation measurement values, e.g., Dean Stark, R
 * The table below shows all 3 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--SaturationMethodType:`|Code|Name|Description|AttributionPublication|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|
-|DeanStark|DeanStark|Dean Stark|A method for the measurement of fluid saturations in a core sample by distillation extraction.|Schlumberger Oilfield Glossary: https://glossary.oilfield.slb.com/en/terms/d/dean-stark_extraction|Workbook Published/SaturationMethodType.1.0.0.xlsx; commit SHA c5c4b73e.|2022-05-19T15:16:22+02:00|
-|KarlFischer|KarlFischer|Karl Fischer|Method for determining fluid saturations by means of titration using solvents, typically methanol and toluene.|-|Workbook Published/SaturationMethodType.1.0.0.xlsx; commit SHA c5c4b73e.|2022-05-19T15:16:22+02:00|
-|Retort|Retort|Retort|A technique for measuring the fluid saturations in a core sample by heating the sample and measuring the volumes of water and oil driven off. |Schlumberger Oilfield Glossary: https://glossary.oilfield.slb.com/en/terms/r/retort_method|Workbook Published/SaturationMethodType.1.0.0.xlsx; commit SHA c5c4b73e.|2022-05-19T15:16:22+02:00|
+|`id` with prefix `namespace:reference-data--SaturationMethodType:`|Code|Name|Alias|Description|AttributionPublication|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|DeanStark|DeanStark|Dean Stark|-|A method for the measurement of fluid saturations in a core sample by distillation extraction.|Schlumberger Oilfield Glossary: https://glossary.oilfield.slb.com/en/terms/d/dean-stark_extraction|Workbook Published/SaturationMethodType.1.0.0.xlsx; commit SHA c5c4b73e.|2022-05-19T15:16:22+02:00|
+|KarlFischer|KarlFischer|Karl Fischer|-|Method for determining fluid saturations by means of titration using solvents, typically methanol and toluene.|-|Workbook Published/SaturationMethodType.1.0.0.xlsx; commit SHA c5c4b73e.|2022-05-19T15:16:22+02:00|
+|Retort|Retort|Retort|-|A technique for measuring the fluid saturations in a core sample by heating the sample and measuring the volumes of water and oil driven off.|Schlumberger Oilfield Glossary: https://glossary.oilfield.slb.com/en/terms/r/retort_method|Workbook Published/SaturationMethodType.1.0.0.xlsx; commit SHA c5c4b73e.|2022-05-19T15:16:22+02:00|
 
 
  
@@ -117,25 +147,20 @@ The method used to obtain the saturation measurement values, e.g., Dean Stark, R
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
-| Referred to by | [DenormalizationAndCounterConfiguration.1.0.0](DenormalizationAndCounterConfiguration.1.0.0.md) | Configurations[].PrioritizedIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [RockSampleAnalysis.1.0.0](../work-product-component/RockSampleAnalysis.1.0.0.md) | SaturationMethodTypeID | one |  |
+| Referred to by | [RockSampleAnalysis.1.1.0](../work-product-component/RockSampleAnalysis.1.1.0.md) | SaturationMethodTypeID | one |  |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
-# E-R Diagram SaturationMethodType
- 
-![SaturationMethodType.1.0.0](../_diagrams/reference-data/SaturationMethodType.1.0.0.png)
- 
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
- 
+
 # About the Report
- 
+
 The report presents the un-wrapped schema, i.e. any schema fragment inclusions are chased and included. The nested structure of the schema is represented by a "." notation. Example:
 ```
 {
@@ -146,13 +171,13 @@ The report presents the un-wrapped schema, i.e. any schema fragment inclusions a
 ```
 This results into the "Cumulative Name" `PropertyBlock.NestedProperty`.
 The documentation of the `PropertyBlock` object will appear in _italic_.
- 
+
 DEPRECATED properties or sub-structures are marked with ~~strike through text~~.
- 
+
 Arrays are indicated in "Cumulative Name" by `[]`.
- 
+
 In some places the schema uses the `oneOf` JSON schema keyword. The array members represent schema options or alternatives. Only one option is realized in a specific record. For the documentation the alternatives are listed in the "Parent Type" column with the `oneOf[n]` label; "n" represents the running number of the option in the `oneOf` array.
- 
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

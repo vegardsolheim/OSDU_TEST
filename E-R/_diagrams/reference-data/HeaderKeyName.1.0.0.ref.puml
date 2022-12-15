@@ -1,0 +1,42 @@
+@startuml
+hide methods
+skinparam groupInheritance 2
+skinparam class {
+    ArrowColor Black
+    BorderColor Black
+    BackgroundColor<<master-data>> LightSalmon
+    BackgroundColor<<work-product-component>> Gold
+    BackgroundColor<<abstract>> LightSteelBlue
+    BackgroundColor<<dataset>> Ivory
+    BackgroundColor<<reference-data>> Turquoise
+    BackgroundColor<<Abstraction>> LightSkyBlue
+    BackgroundColor<<error>> Red
+    BackgroundColor<<Activity>> LightSkyBlue
+    BackgroundColor<<ReferenceType>> LightSkyBlue
+    BackgroundColor<<WorkProductComponent>> LightSkyBlue
+    BackgroundColor<<Project>> LightSkyBlue
+    BackgroundColor<<File>> LightSkyBlue
+    BackgroundColor<<FileCollection>> LightSkyBlue
+    BackgroundColor<<MasterData>> LightSkyBlue
+    BackgroundColor<<nested array>> WhiteSmoke
+    BackgroundColor<<nested>> WhiteSmoke
+    packageStyle rectangle
+}
+package "HeaderKeyName Referenced-by View" <<rectangle>>
+{
+class "<size:16>HeaderKeyName</size>" as HeaderKeyName <<reference-data>>
+left to right direction
+class "HeaderKeyName" <<reference-data>>
+package "abstract Entities" as Abstract <<frame>>
+{
+abstract "AbstractVectorHeaderMapping" <<abstract>> {
+File.CompressedVectorHeaders  →  VectorHeaderMapping[].KeyName
+FileCollection.SEGY  →  VectorHeaderMapping[].KeyName
+SEGY-HeaderMappingTemplate  →  VectorHeaderMapping[].KeyName
+}
+}
+"Abstract" -->  "HeaderKeyName" 
+abstract "AbstractReferenceType" <<Abstraction>>
+"HeaderKeyName" -right-|>  "AbstractReferenceType"
+}
+@enduml

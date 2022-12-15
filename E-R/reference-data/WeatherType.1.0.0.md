@@ -17,6 +17,36 @@ Type of weather observed during the operations reporting period
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams WeatherType
+
+
+## Outgoing Relationships for WeatherType
+
+![WeatherType](../_diagrams/reference-data/WeatherType.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## WeatherType Referenced by other Entities
+
+![WeatherType](../_diagrams/reference-data/WeatherType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# WeatherType Properties
+
 ## 1. Table of WeatherType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -102,24 +132,24 @@ Type of weather observed during the operations reporting period
 * The table below shows all 16 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--WeatherType:`|Code|Name|Description|AttributionAuthority|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|
-|cloudy|cloudy|Cloudy|When the predominant/average sky condition is covered completely by opaque (not transparent) clouds. In other words, 8 octants of the sky is covered by opaque clouds.|www.weather.gov|Workbook Published/WeatherType.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|drizzle|drizzle|Drizzle|Fairly uniform precipitation composed exclusively of fine drops very close together. Drizzle appears to float while following air currents, but unlike fog droplets, it falls to the ground. Quite often fog and drizzle occur together.|www.weather.gov|Workbook Published/WeatherType.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|dust_storm|dust_storm|Dust Storm|A severe weather condition characterized by strong winds and dust-filled air over an extensive area.|www.weather.gov|Workbook Published/WeatherType.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|fog|fog|Fog|Visible minute water particles (droplets) at the Earth&#x27;s surface that reduce horizontal visibility to less than 5/8th mile (1 km). Unlike drizzle, fog does not fall to the ground but remains suspended.|www.weather.gov|Workbook Published/WeatherType.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|hail|hail|Hail|Precipitation in the form of small balls or other pieces of ice falling separately or frozen together in irregular lumps. Associated with thunderstorms, individual hail stones are ¼ inch (5 mm) or greater in diameter. Hail sizes of 1 inch (2.5 cm) or more are indicative of severe thunderstorms.|www.weather.gov|Workbook Published/WeatherType.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|haze|haze|Haze|A suspension in the air of extremely small, dry particles that are invisible to the naked eye and sufficiently numerous to give the air an opalescent appearance. That is the scientific way of saying haze is air pollution. There is often not much difference in the appearance of &#x27;haze&#x27; and &#x27;mist&#x27;. When the difference between the air temperature and dew point is greater than 3°F (1.7°C) the obscuration is usually called &#x27;haze&#x27;.|www.weather.gov|Workbook Published/WeatherType.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|ice_crystals|ice_crystals|Ice Crystals|Generally occurring in very cold regions, they are falling crystals of ice in the form of needles, columns, or plates. Also called &#x27;diamond dust&#x27;, ice crystals appear like fog with individual water particles forming directly as ice. The shape of the individual ice crystals causes the &#x27;light pillar&#x27; optical effect above the light source.|www.weather.gov|Workbook Published/WeatherType.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|ice_pellets|ice_pellets|Ice Pellets (Sleet)|Precipitation of transparent or translucent pellets of ice, which are round or irregular hard grains of ice consisting of frozen raindrops, or largely melted then refrozen snowflakes.  Also known as sleet.|www.weather.gov|Workbook Published/WeatherType.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|mist|mist|Mist|Visible minute water particles suspended in the atmosphere that reduce visibility to fewer than 7 miles (11 km) but more than or equal to 5/8thmile (1 km). There is often not much difference in the appearance of &#x27;haze&#x27; and &#x27;mist&#x27;. When the difference between the air temperature and dewpoint is 3°F (1.7°C) or less then the obscuration is usually called &#x27;mist&#x27;.|www.weather.gov|Workbook Published/WeatherType.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|no_precipitation|no_precipitation|No Precipitation|No product of the condensation of atmospheric water vapor that falls under gravitational pull from clouds. |wikipedia|Workbook Published/WeatherType.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|no_readings|no_readings|No Readings|No Readings|OSDU|Workbook Published/WeatherType.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|other|other|Other|Other|OSDU|Workbook Published/WeatherType.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|rain|rain|Rain|Most commonly observed, drops larger than drizzle (0.02 inch / 0.5 mm or more) are considered rain. However, smaller drops are also considered raindrops if, in contrast to drizzle, they are widely separated.|www.weather.gov|Workbook Published/WeatherType.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|sand_storm|sand_storm|Sand Storm|Particles of sand carried aloft by a strong wind. The sand particles are mostly confined to the lowest ten feet, and rarely rise more than fifty feet above the ground.|www.weather.gov|Workbook Published/WeatherType.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|snow|snow|Snow|Precipitation of snow crystals that are mostly branched and in the form of six-pointed stars.|www.weather.gov|Workbook Published/WeatherType.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|sunny|sunny|Sunny|When there are no opaque (not transparent) clouds.|www.weather.gov|Workbook Published/WeatherType.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
+|`id` with prefix `namespace:reference-data--WeatherType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|cloudy|cloudy|Cloudy|-|When the predominant/average sky condition is covered completely by opaque (not transparent) clouds. In other words, 8 octants of the sky is covered by opaque clouds.|www.weather.gov|Workbook Published/WeatherType.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
+|drizzle|drizzle|Drizzle|-|Fairly uniform precipitation composed exclusively of fine drops very close together. Drizzle appears to float while following air currents, but unlike fog droplets, it falls to the ground. Quite often fog and drizzle occur together.|www.weather.gov|Workbook Published/WeatherType.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
+|dust_storm|dust_storm|Dust Storm|-|A severe weather condition characterized by strong winds and dust-filled air over an extensive area.|www.weather.gov|Workbook Published/WeatherType.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
+|fog|fog|Fog|-|Visible minute water particles (droplets) at the Earth&#x27;s surface that reduce horizontal visibility to less than 5/8th mile (1 km). Unlike drizzle, fog does not fall to the ground but remains suspended.|www.weather.gov|Workbook Published/WeatherType.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
+|hail|hail|Hail|-|Precipitation in the form of small balls or other pieces of ice falling separately or frozen together in irregular lumps. Associated with thunderstorms, individual hail stones are ¼ inch (5 mm) or greater in diameter. Hail sizes of 1 inch (2.5 cm) or more are indicative of severe thunderstorms.|www.weather.gov|Workbook Published/WeatherType.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
+|haze|haze|Haze|-|A suspension in the air of extremely small, dry particles that are invisible to the naked eye and sufficiently numerous to give the air an opalescent appearance. That is the scientific way of saying haze is air pollution. There is often not much difference in the appearance of &#x27;haze&#x27; and &#x27;mist&#x27;. When the difference between the air temperature and dew point is greater than 3°F (1.7°C) the obscuration is usually called &#x27;haze&#x27;.|www.weather.gov|Workbook Published/WeatherType.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
+|ice_crystals|ice_crystals|Ice Crystals|-|Generally occurring in very cold regions, they are falling crystals of ice in the form of needles, columns, or plates. Also called &#x27;diamond dust&#x27;, ice crystals appear like fog with individual water particles forming directly as ice. The shape of the individual ice crystals causes the &#x27;light pillar&#x27; optical effect above the light source.|www.weather.gov|Workbook Published/WeatherType.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
+|ice_pellets|ice_pellets|Ice Pellets (Sleet)|-|Precipitation of transparent or translucent pellets of ice, which are round or irregular hard grains of ice consisting of frozen raindrops, or largely melted then refrozen snowflakes.  Also known as sleet.|www.weather.gov|Workbook Published/WeatherType.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
+|mist|mist|Mist|-|Visible minute water particles suspended in the atmosphere that reduce visibility to fewer than 7 miles (11 km) but more than or equal to 5/8thmile (1 km). There is often not much difference in the appearance of &#x27;haze&#x27; and &#x27;mist&#x27;. When the difference between the air temperature and dewpoint is 3°F (1.7°C) or less then the obscuration is usually called &#x27;mist&#x27;.|www.weather.gov|Workbook Published/WeatherType.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
+|no_precipitation|no_precipitation|No Precipitation|-|No product of the condensation of atmospheric water vapor that falls under gravitational pull from clouds.|wikipedia|Workbook Published/WeatherType.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
+|no_readings|no_readings|No Readings|-|No Readings|OSDU|Workbook Published/WeatherType.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
+|other|other|Other|-|Other|OSDU|Workbook Published/WeatherType.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
+|rain|rain|Rain|-|Most commonly observed, drops larger than drizzle (0.02 inch / 0.5 mm or more) are considered rain. However, smaller drops are also considered raindrops if, in contrast to drizzle, they are widely separated.|www.weather.gov|Workbook Published/WeatherType.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
+|sand_storm|sand_storm|Sand Storm|-|Particles of sand carried aloft by a strong wind. The sand particles are mostly confined to the lowest ten feet, and rarely rise more than fifty feet above the ground.|www.weather.gov|Workbook Published/WeatherType.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
+|snow|snow|Snow|-|Precipitation of snow crystals that are mostly branched and in the form of six-pointed stars.|www.weather.gov|Workbook Published/WeatherType.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
+|sunny|sunny|Sunny|-|When there are no opaque (not transparent) clouds.|www.weather.gov|Workbook Published/WeatherType.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
 
 
  
@@ -130,25 +160,21 @@ Type of weather observed during the operations reporting period
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
-| Referred to by | [DenormalizationAndCounterConfiguration.1.0.0](DenormalizationAndCounterConfiguration.1.0.0.md) | Configurations[].PrioritizedIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [OperationsReport.1.0.0](../master-data/OperationsReport.1.0.0.md) | Weather[].WeatherType | many (as array) |  |
+| Referred to by | [OperationsReport.1.1.0](../master-data/OperationsReport.1.1.0.md) | Weather[].WeatherType | many (as array) |  |
+| Referred to by | [OperationsReport.1.2.0](../master-data/OperationsReport.1.2.0.md) | Weather[].WeatherType | many (as array) |  |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
-# E-R Diagram WeatherType
- 
-![WeatherType.1.0.0](../_diagrams/reference-data/WeatherType.1.0.0.png)
- 
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
- 
+
 # About the Report
- 
+
 The report presents the un-wrapped schema, i.e. any schema fragment inclusions are chased and included. The nested structure of the schema is represented by a "." notation. Example:
 ```
 {
@@ -159,13 +185,13 @@ The report presents the un-wrapped schema, i.e. any schema fragment inclusions a
 ```
 This results into the "Cumulative Name" `PropertyBlock.NestedProperty`.
 The documentation of the `PropertyBlock` object will appear in _italic_.
- 
+
 DEPRECATED properties or sub-structures are marked with ~~strike through text~~.
- 
+
 Arrays are indicated in "Cumulative Name" by `[]`.
- 
+
 In some places the schema uses the `oneOf` JSON schema keyword. The array members represent schema options or alternatives. Only one option is realized in a specific record. For the documentation the alternatives are listed in the "Parent Type" column with the `oneOf[n]` label; "n" represents the running number of the option in the `oneOf` array.
- 
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

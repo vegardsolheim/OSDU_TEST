@@ -7,12 +7,43 @@
 Purpose for drilling a wellbore, which often is an indication of the level of risk.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractWellboreDrillingReason:1.0.0`
 * Schema status: PUBLISHED
+* **Superseded by** &rarr; [`osdu:wks:AbstractWellboreDrillingReason:1.1.0`](AbstractWellboreDrillingReason.1.1.0.md)
 * Link to &rarr; [Authoring Schema AbstractWellboreDrillingReason.1.0.0.json](../../Authoring/abstract/AbstractWellboreDrillingReason.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractWellboreDrillingReason.1.0.0.json](../../Generated/abstract/AbstractWellboreDrillingReason.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource AbstractWellboreDrillingReason.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//abstract/AbstractWellboreDrillingReason.1.0.0.json)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams AbstractWellboreDrillingReason
+
+
+## Outgoing Relationships for AbstractWellboreDrillingReason
+
+![AbstractWellboreDrillingReason](../_diagrams/abstract/AbstractWellboreDrillingReason.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## AbstractWellboreDrillingReason Referenced by other Entities
+
+![AbstractWellboreDrillingReason](../_diagrams/abstract/AbstractWellboreDrillingReason.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# AbstractWellboreDrillingReason Properties
+
 ## Table of AbstractWellboreDrillingReason Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -30,21 +61,13 @@ Purpose for drilling a wellbore, which often is an indication of the level of ri
 |-----|-----|-----|-----|-----|
 | Included by | [Wellbore.1.0.0](../master-data/Wellbore.1.0.0.md) | DrillingReasons[] | many (as array) |  |
 | Included by | [Wellbore.1.1.0](../master-data/Wellbore.1.1.0.md) | DrillingReasons[] | many (as array) |  |
-| Included by | [Wellbore.1.2.0](../master-data/Wellbore.1.2.0.md) | DrillingReasons[] | many (as array) |  |
+| Included by | [Wellbore.1.1.1](../master-data/Wellbore.1.1.1.md) | DrillingReasons[] | many (as array) |  |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
-# E-R Diagram AbstractWellboreDrillingReason
- 
-![AbstractWellboreDrillingReason.1.0.0](../_diagrams/abstract/AbstractWellboreDrillingReason.1.0.0.png)
- 
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
- 
+
 # About the Report
- 
+
 The report presents the un-wrapped schema, i.e. any schema fragment inclusions are chased and included. The nested structure of the schema is represented by a "." notation. Example:
 ```
 {
@@ -55,13 +78,13 @@ The report presents the un-wrapped schema, i.e. any schema fragment inclusions a
 ```
 This results into the "Cumulative Name" `PropertyBlock.NestedProperty`.
 The documentation of the `PropertyBlock` object will appear in _italic_.
- 
+
 DEPRECATED properties or sub-structures are marked with ~~strike through text~~.
- 
+
 Arrays are indicated in "Cumulative Name" by `[]`.
- 
+
 In some places the schema uses the `oneOf` JSON schema keyword. The array members represent schema options or alternatives. Only one option is realized in a specific record. For the documentation the alternatives are listed in the "Parent Type" column with the `oneOf[n]` label; "n" represents the running number of the option in the `oneOf` array.
- 
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -17,6 +17,36 @@ A representation of a single fault picked on the basis of seismic data. The reco
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams SeismicFault
+
+
+## Outgoing Relationships for SeismicFault
+
+![SeismicFault](../_diagrams/work-product-component/SeismicFault.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## SeismicFault Referenced by other Entities
+
+![SeismicFault](../_diagrams/work-product-component/SeismicFault.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# SeismicFault Properties
+
 ## 1. Table of SeismicFault System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -170,12 +200,12 @@ A representation of a single fault picked on the basis of seismic data. The reco
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.SeismicPickingTypeID &rarr; [SeismicPickingType](../reference-data/SeismicPickingType.1.0.1.md)| |string|optional|Seismic Picking Type ID|Method used to pick faults. E.g.Autotracked, Grid, Manual Picked|<code>^[\w\-\.]+:reference-data\-\-SeismicPickingType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [SeismicPickingType](../reference-data/SeismicPickingType.1.0.1.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Remark| |string|optional|Remark|Optional comment to capture interpreter thoughts.  Distinguished from Description which is a general explanation of the object.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.SeismicTraceDataIDs[] &rarr; [SeismicTraceData](SeismicTraceData.1.2.0.md)| |string|optional|Seismic Trace Data IDs|Seismic Volumes picked against|<code>^[\w\-\.]+:work-product-component\-\-SeismicTraceData:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [SeismicTraceData](SeismicTraceData.1.2.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.SeismicTraceDataIDs[] &rarr; [SeismicTraceData](SeismicTraceData.1.3.0.md)| |string|optional|Seismic Trace Data IDs|Seismic Volumes picked against|<code>^[\w\-\.]+:work-product-component\-\-SeismicTraceData:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [SeismicTraceData](SeismicTraceData.1.3.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.SeismicDomainTypeID &rarr; [SeismicDomainType](../reference-data/SeismicDomainType.1.0.0.md)| |string|optional|Seismic Domain Type ID|Vertical domain of faults.  E.g. Time, Depth|<code>^[\w\-\.]+:reference-data\-\-SeismicDomainType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [SeismicDomainType](../reference-data/SeismicDomainType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.BinGridID &rarr; [SeismicBinGrid](SeismicBinGrid.1.0.0.md)| |string|optional|Bin Grid ID|the Bin Grid of the Fault System when coordinates are specified in seismic bin inline/crossline.|<code>^[\w\-\.]+:work-product-component\-\-SeismicBinGrid:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [SeismicBinGrid](SeismicBinGrid.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.BinGridID &rarr; [SeismicBinGrid](SeismicBinGrid.1.1.0.md)| |string|optional|Bin Grid ID|the Bin Grid of the Fault System when coordinates are specified in seismic bin inline/crossline.|<code>^[\w\-\.]+:work-product-component\-\-SeismicBinGrid:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [SeismicBinGrid](SeismicBinGrid.1.1.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.SeismicLineGeometryIDs[]| |string|optional|Seismic Line Geometry IDs|The list of explicit 2D seismic line geometries overriding any definitions inferred from Seismic2DInterpretationSet. If empty and Seismic2DInterpretationSetID is populated, Seismic2DInterpretationSet.SeismicLineGeometries[].SeismicLineGeometryID apply.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.VerticalDatumOffset| |number|optional|Vertical Datum Offset|Datum value, the elevation of zero time/depth on the vertical axis in the domain of seismicdomaintype relative to the vertical reference datum used (usually MSL). Positive is upward from zero elevation to seismic datum).|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.VerticalMeasurementTypeID &rarr; [VerticalMeasurementType](../reference-data/VerticalMeasurementType.1.0.1.md)| |string|optional|Vertical Measurement Type ID|Identifies a vertical reference datum type. E.g. mean sea level, ground level, mudline.|<code>^[\w\-\.]+:reference-data\-\-VerticalMeasurementType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [VerticalMeasurementType](../reference-data/VerticalMeasurementType.1.0.1.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.VerticalMeasurementTypeID &rarr; [VerticalMeasurementType](../reference-data/VerticalMeasurementType.1.0.2.md)| |string|optional|Vertical Measurement Type ID|Identifies a vertical reference datum type. E.g. mean sea level, ground level, mudline.|<code>^[\w\-\.]+:reference-data\-\-VerticalMeasurementType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [VerticalMeasurementType](../reference-data/VerticalMeasurementType.1.0.2.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.ReplacementVelocity| |number|optional|Replacement Velocity|Value used to produce vertical static shifts in data.|(No pattern)|(No format)|UOM:length per time|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.SeismicFaultTypeID &rarr; [SeismicFaultType](../reference-data/SeismicFaultType.1.0.0.md)| |string|optional|Seismic Fault Type ID|Geological type of fault geometry. E.g. Thrust (thr), Reverse (rev), Normal(norm)|<code>^[\w\-\.]+:reference-data\-\-SeismicFaultType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [SeismicFaultType](../reference-data/SeismicFaultType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.SeismicFaultLength| |number|optional|Seismic Fault Length|Maximum linear dimension measured along strike of the slip surface|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -204,6 +234,8 @@ A representation of a single fault picked on the basis of seismic data. The reco
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
+| Referred to by | [AbstractWPCActivity.1.1.0](../abstract/AbstractWPCActivity.1.1.0.md) | ParentActivityID | one | Untyped relationship |
+| Referred to by | [AbstractWPCActivity.1.1.0](../abstract/AbstractWPCActivity.1.1.0.md) | PriorActivityIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [DataQuality.1.0.0](DataQuality.1.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.1.0](DataQuality.1.1.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
@@ -217,17 +249,9 @@ A representation of a single fault picked on the basis of seismic data. The reco
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
-# E-R Diagram SeismicFault
- 
-![SeismicFault.1.0.0](../_diagrams/work-product-component/SeismicFault.1.0.0.png)
- 
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
- 
+
 # About the Report
- 
+
 The report presents the un-wrapped schema, i.e. any schema fragment inclusions are chased and included. The nested structure of the schema is represented by a "." notation. Example:
 ```
 {
@@ -238,13 +262,13 @@ The report presents the un-wrapped schema, i.e. any schema fragment inclusions a
 ```
 This results into the "Cumulative Name" `PropertyBlock.NestedProperty`.
 The documentation of the `PropertyBlock` object will appear in _italic_.
- 
+
 DEPRECATED properties or sub-structures are marked with ~~strike through text~~.
- 
+
 Arrays are indicated in "Cumulative Name" by `[]`.
- 
+
 In some places the schema uses the `oneOf` JSON schema keyword. The array members represent schema options or alternatives. Only one option is realized in a specific record. For the documentation the alternatives are listed in the "Parent Type" column with the `oneOf[n]` label; "n" represents the running number of the option in the `oneOf` array.
- 
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -17,6 +17,36 @@ Wireline Diameter as string value, always measured in inches  (=0.0254 m).
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams PerforationIntervalWLSize
+
+
+## Outgoing Relationships for PerforationIntervalWLSize
+
+![PerforationIntervalWLSize](../_diagrams/reference-data/PerforationIntervalWLSize.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## PerforationIntervalWLSize Referenced by other Entities
+
+![PerforationIntervalWLSize](../_diagrams/reference-data/PerforationIntervalWLSize.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# PerforationIntervalWLSize Properties
+
 ## 1. Table of PerforationIntervalWLSize System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -97,22 +127,22 @@ Wireline Diameter as string value, always measured in inches  (=0.0254 m).
 
 # Reference Values for PerforationIntervalWLSize.1.0.0
 
-* Status: Authoring
+* Status: Published
 * Governance: OPEN
 * The table below shows all 9 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--PerforationIntervalWLSize:`|Code|Name|Description|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|
-|0.082-in|0.082-in|0.082|0.082 in|Workbook Authoring/PerforationIntervalWLSize.1.0.0.xlsx; commit SHA ce633bb8.|2022-07-15T13:22:17+02:00|
-|0.092-in|0.092-in|0.092|0.092 in|Workbook Authoring/PerforationIntervalWLSize.1.0.0.xlsx; commit SHA ce633bb8.|2022-07-15T13:22:17+02:00|
-|0.105-in|0.105-in|0.105|0.105 in|Workbook Authoring/PerforationIntervalWLSize.1.0.0.xlsx; commit SHA ce633bb8.|2022-07-15T13:22:17+02:00|
-|0.108-in|0.108-in|0.108|0.108 in|Workbook Authoring/PerforationIntervalWLSize.1.0.0.xlsx; commit SHA ce633bb8.|2022-07-15T13:22:17+02:00|
-|0.125-in|0.125-in|0.125|0.125 in|Workbook Authoring/PerforationIntervalWLSize.1.0.0.xlsx; commit SHA ce633bb8.|2022-07-15T13:22:17+02:00|
-|0.1875-in|0.1875-in|0.1875|0.1875 in|Workbook Authoring/PerforationIntervalWLSize.1.0.0.xlsx; commit SHA ce633bb8.|2022-07-15T13:22:17+02:00|
-|0.21875-in|0.21875-in|0.21875|0.21875 in|Workbook Authoring/PerforationIntervalWLSize.1.0.0.xlsx; commit SHA ce633bb8.|2022-07-15T13:22:17+02:00|
-|0.25-in|0.25-in|0.25|0.25 in|Workbook Authoring/PerforationIntervalWLSize.1.0.0.xlsx; commit SHA ce633bb8.|2022-07-15T13:22:17+02:00|
-|0.3125-in|0.3125-in|0.3125|0.3125 in|Workbook Authoring/PerforationIntervalWLSize.1.0.0.xlsx; commit SHA ce633bb8.|2022-07-15T13:22:17+02:00|
+|`id` with prefix `namespace:reference-data--PerforationIntervalWLSize:`|Code|Name|Alias|Description|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|
+|0.082-in|0.082-in|0.082|-|0.082 in|Workbook Published/PerforationIntervalWLSize.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|0.092-in|0.092-in|0.092|-|0.092 in|Workbook Published/PerforationIntervalWLSize.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|0.105-in|0.105-in|0.105|-|0.105 in|Workbook Published/PerforationIntervalWLSize.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|0.108-in|0.108-in|0.108|-|0.108 in|Workbook Published/PerforationIntervalWLSize.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|0.125-in|0.125-in|0.125|-|0.125 in|Workbook Published/PerforationIntervalWLSize.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|0.1875-in|0.1875-in|0.1875|-|0.1875 in|Workbook Published/PerforationIntervalWLSize.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|0.21875-in|0.21875-in|0.21875|-|0.21875 in|Workbook Published/PerforationIntervalWLSize.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|0.25-in|0.25-in|0.25|-|0.25 in|Workbook Published/PerforationIntervalWLSize.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|0.3125-in|0.3125-in|0.3125|-|0.3125 in|Workbook Published/PerforationIntervalWLSize.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
 
 
  
@@ -123,7 +153,9 @@ Wireline Diameter as string value, always measured in inches  (=0.0254 m).
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
-| Referred to by | [DenormalizationAndCounterConfiguration.1.0.0](DenormalizationAndCounterConfiguration.1.0.0.md) | Configurations[].PrioritizedIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PerforationInterval.1.0.0](../master-data/PerforationInterval.1.0.0.md) | WirelineDiameterTypeID | one |  |
@@ -131,9 +163,9 @@ Wireline Diameter as string value, always measured in inches  (=0.0254 m).
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # About the Report
- 
+
 The report presents the un-wrapped schema, i.e. any schema fragment inclusions are chased and included. The nested structure of the schema is represented by a "." notation. Example:
 ```
 {
@@ -144,13 +176,13 @@ The report presents the un-wrapped schema, i.e. any schema fragment inclusions a
 ```
 This results into the "Cumulative Name" `PropertyBlock.NestedProperty`.
 The documentation of the `PropertyBlock` object will appear in _italic_.
- 
+
 DEPRECATED properties or sub-structures are marked with ~~strike through text~~.
- 
+
 Arrays are indicated in "Cumulative Name" by `[]`.
- 
+
 In some places the schema uses the `oneOf` JSON schema keyword. The array members represent schema options or alternatives. Only one option is realized in a specific record. For the documentation the alternatives are listed in the "Parent Type" column with the `oneOf[n]` label; "n" represents the running number of the option in the `oneOf` array.
- 
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

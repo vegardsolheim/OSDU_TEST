@@ -17,6 +17,36 @@ Fluid Direction [Well Fluid Direction] is the flow direction of the wellhead str
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams WellFluidDirection
+
+
+## Outgoing Relationships for WellFluidDirection
+
+![WellFluidDirection](../_diagrams/reference-data/WellFluidDirection.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## WellFluidDirection Referenced by other Entities
+
+![WellFluidDirection](../_diagrams/reference-data/WellFluidDirection.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# WellFluidDirection Properties
+
 ## 1. Table of WellFluidDirection System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -102,12 +132,12 @@ Fluid Direction [Well Fluid Direction] is the flow direction of the wellhead str
 * The table below shows all 4 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--WellFluidDirection:`|Code|Name|Description|AttributionAuthority|AttributionPublication|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|-----|
-|DualFlow|DualFlow|Dual flow|A Dual Flow Fluid Direction indicates that the well is capable of both inflow and outflow, either simultaneously or cyclically.|PPDM WSC v3|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|Workbook Published/WellFluidDirection.1.0.0.xlsx; commit SHA f15fa6a4.|2022-04-27T12:05:47+02:00|
-|Inflow|Inflow|Inflow|The Inflow Fluid Direction indicates that fluids from the surface are moved downhole.|PPDM WSC v3|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|Workbook Published/WellFluidDirection.1.0.0.xlsx; commit SHA f15fa6a4.|2022-04-27T12:05:47+02:00|
-|Outflow|Outflow|Outflow|The Outflow Fluid Direction indicates that fluids from downhole are moved to the surface.|PPDM WSC v3|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|Workbook Published/WellFluidDirection.1.0.0.xlsx; commit SHA f15fa6a4.|2022-04-27T12:05:47+02:00|
-|Static|Static|Static|A Static Fluid Direction indicates that there is no movement of fluids.|PPDM WSC v3|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|Workbook Published/WellFluidDirection.1.0.0.xlsx; commit SHA f15fa6a4.|2022-04-27T12:05:47+02:00|
+|`id` with prefix `namespace:reference-data--WellFluidDirection:`|Code|Name|Alias|Description|AttributionAuthority|AttributionPublication|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|DualFlow|DualFlow|Dual flow|-|A Dual Flow Fluid Direction indicates that the well is capable of both inflow and outflow, either simultaneously or cyclically.|PPDM WSC v3|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|Workbook Published/WellFluidDirection.1.0.0.xlsx; commit SHA f15fa6a4.|2022-04-27T12:05:47+02:00|
+|Inflow|Inflow|Inflow|-|The Inflow Fluid Direction indicates that fluids from the surface are moved downhole.|PPDM WSC v3|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|Workbook Published/WellFluidDirection.1.0.0.xlsx; commit SHA f15fa6a4.|2022-04-27T12:05:47+02:00|
+|Outflow|Outflow|Outflow|-|The Outflow Fluid Direction indicates that fluids from downhole are moved to the surface.|PPDM WSC v3|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|Workbook Published/WellFluidDirection.1.0.0.xlsx; commit SHA f15fa6a4.|2022-04-27T12:05:47+02:00|
+|Static|Static|Static|-|A Static Fluid Direction indicates that there is no movement of fluids.|PPDM WSC v3|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|Workbook Published/WellFluidDirection.1.0.0.xlsx; commit SHA f15fa6a4.|2022-04-27T12:05:47+02:00|
 
 
  
@@ -118,27 +148,22 @@ Fluid Direction [Well Fluid Direction] is the flow direction of the wellhead str
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
-| Referred to by | [DenormalizationAndCounterConfiguration.1.0.0](DenormalizationAndCounterConfiguration.1.0.0.md) | Configurations[].PrioritizedIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [WellStatusSummary.1.0.0](WellStatusSummary.1.0.0.md) | FluidDirectionID | one |  |
 | Referred to by | [Wellbore.1.1.0](../master-data/Wellbore.1.1.0.md) | FluidDirectionID | one |  |
+| Referred to by | [Wellbore.1.1.1](../master-data/Wellbore.1.1.1.md) | FluidDirectionID | one |  |
 | Referred to by | [Wellbore.1.2.0](../master-data/Wellbore.1.2.0.md) | FluidDirectionID | one |  |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
-# E-R Diagram WellFluidDirection
- 
-![WellFluidDirection.1.0.0](../_diagrams/reference-data/WellFluidDirection.1.0.0.png)
- 
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
- 
+
 # About the Report
- 
+
 The report presents the un-wrapped schema, i.e. any schema fragment inclusions are chased and included. The nested structure of the schema is represented by a "." notation. Example:
 ```
 {
@@ -149,13 +174,13 @@ The report presents the un-wrapped schema, i.e. any schema fragment inclusions a
 ```
 This results into the "Cumulative Name" `PropertyBlock.NestedProperty`.
 The documentation of the `PropertyBlock` object will appear in _italic_.
- 
+
 DEPRECATED properties or sub-structures are marked with ~~strike through text~~.
- 
+
 Arrays are indicated in "Cumulative Name" by `[]`.
- 
+
 In some places the schema uses the `oneOf` JSON schema keyword. The array members represent schema options or alternatives. Only one option is realized in a specific record. For the documentation the alternatives are listed in the "Parent Type" column with the `oneOf[n]` label; "n" represents the running number of the option in the `oneOf` array.
- 
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

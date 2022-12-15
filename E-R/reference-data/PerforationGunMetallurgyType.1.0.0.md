@@ -17,6 +17,36 @@ The Perforating Gun Metallurgy Type used in a perforation interval.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams PerforationGunMetallurgyType
+
+
+## Outgoing Relationships for PerforationGunMetallurgyType
+
+![PerforationGunMetallurgyType](../_diagrams/reference-data/PerforationGunMetallurgyType.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## PerforationGunMetallurgyType Referenced by other Entities
+
+![PerforationGunMetallurgyType](../_diagrams/reference-data/PerforationGunMetallurgyType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# PerforationGunMetallurgyType Properties
+
 ## 1. Table of PerforationGunMetallurgyType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -97,17 +127,17 @@ The Perforating Gun Metallurgy Type used in a perforation interval.
 
 # Reference Values for PerforationGunMetallurgyType.1.0.0
 
-* Status: Authoring
+* Status: Published
 * Governance: OPEN
 * The table below shows all 4 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--PerforationGunMetallurgyType:`|Code|Name|NameAlias[].AliasName|Description|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--PerforationGunMetallurgyType:`|Code|Name|Alias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
-|25Mn2V|25Mn2V|25Mn2V|25Mn2V|25Mn2V|Workbook Authoring/PerforationGunMetallurgyType.1.0.0.xlsx; commit SHA 0030e161.|2022-07-10T12:53:25+02:00|
-|30CrMo|30CrMo|30CrMo|30CrMo|30CrMo|Workbook Authoring/PerforationGunMetallurgyType.1.0.0.xlsx; commit SHA 0030e161.|2022-07-10T12:53:25+02:00|
-|32CrMo4|32CrMo4|32CrMo4|32CrMo4|32CrMo4|Workbook Authoring/PerforationGunMetallurgyType.1.0.0.xlsx; commit SHA 0030e161.|2022-07-10T12:53:25+02:00|
-|JST110Q|JST110Q|JST110Q|JST110Q|JST110Q|Workbook Authoring/PerforationGunMetallurgyType.1.0.0.xlsx; commit SHA 0030e161.|2022-07-10T12:53:25+02:00|
+|25Mn2V|25Mn2V|25Mn2V|-|25Mn2V|Workbook Published/PerforationGunMetallurgyType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|30CrMo|30CrMo|30CrMo|-|30CrMo|Workbook Published/PerforationGunMetallurgyType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|32CrMo4|32CrMo4|32CrMo4|-|32CrMo4|Workbook Published/PerforationGunMetallurgyType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|JST110Q|JST110Q|JST110Q|-|JST110Q|Workbook Published/PerforationGunMetallurgyType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
 
 
  
@@ -118,7 +148,9 @@ The Perforating Gun Metallurgy Type used in a perforation interval.
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
-| Referred to by | [DenormalizationAndCounterConfiguration.1.0.0](DenormalizationAndCounterConfiguration.1.0.0.md) | Configurations[].PrioritizedIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PerforationInterval.1.0.0](../master-data/PerforationInterval.1.0.0.md) | GunMetallurgyTypeID | one |  |
@@ -126,9 +158,9 @@ The Perforating Gun Metallurgy Type used in a perforation interval.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # About the Report
- 
+
 The report presents the un-wrapped schema, i.e. any schema fragment inclusions are chased and included. The nested structure of the schema is represented by a "." notation. Example:
 ```
 {
@@ -139,13 +171,13 @@ The report presents the un-wrapped schema, i.e. any schema fragment inclusions a
 ```
 This results into the "Cumulative Name" `PropertyBlock.NestedProperty`.
 The documentation of the `PropertyBlock` object will appear in _italic_.
- 
+
 DEPRECATED properties or sub-structures are marked with ~~strike through text~~.
- 
+
 Arrays are indicated in "Cumulative Name" by `[]`.
- 
+
 In some places the schema uses the `oneOf` JSON schema keyword. The array members represent schema options or alternatives. Only one option is realized in a specific record. For the documentation the alternatives are listed in the "Parent Type" column with the `oneOf[n]` label; "n" represents the running number of the option in the `oneOf` array.
- 
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

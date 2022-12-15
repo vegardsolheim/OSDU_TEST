@@ -37,7 +37,7 @@
         "GeoTypeID": "partition-id:reference-data--BasinType:PassiveMargin:"
       },
       {
-        "BasinID": "partition-id:master-data--Field:Gorgon:",
+        "FieldID": "partition-id:master-data--Field:Gorgon:",
         "GeoTypeID": "Field"
       }
     ],
@@ -74,7 +74,7 @@
     "VerticalMeasurement": {
       "VerticalReferenceID": "ZDP",
       "VerticalMeasurement": 0.0,
-      "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:MD:",
+      "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:MeasuredDepth:",
       "VerticalMeasurementSourceID": "partition-id:reference-data--VerticalMeasurementSource:DRL:",
       "VerticalMeasurementDescription": "Same vertical reference as wellbore ZDP, Measured Depth, Drillers Depth."
     },

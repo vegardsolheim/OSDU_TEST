@@ -17,6 +17,36 @@ Describes what main process or workflow manipulated the data before arriving at 
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams InSARProcessingType
+
+
+## Outgoing Relationships for InSARProcessingType
+
+![InSARProcessingType](../_diagrams/reference-data/InSARProcessingType.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## InSARProcessingType Referenced by other Entities
+
+![InSARProcessingType](../_diagrams/reference-data/InSARProcessingType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# InSARProcessingType Properties
+
 ## 1. Table of InSARProcessingType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -102,16 +132,16 @@ Describes what main process or workflow manipulated the data before arriving at 
 * The table below shows all 8 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--InSARProcessingType:`|Code|Name|Description|AttributionAuthority|Source|CommitDate|NameAlias[].AliasName|AttributionPublication|
-|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|Coherence|Coherence|Coherence|Coherence or coherence change detection (CCD) expresses the similarity of the radar reflection between a temporal pair of SAR images. Any changes in the complex reflectivity function of the scene are manifested as a decorrelation in the phase of the appropriate pixels between the two images.|OSDU|Workbook Published/InSARProcessingType.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|None|-|
-|DInSAR|DInSAR|Differential SAR Interferometry |Differential Interferometry Synthetic Aperture Radar (DInSAR) is a remote sensing technique used to measure and monitor terrain deformations. It consists in the comparison of the interferometric phase of two SAR radar images acquired over the same area on different dates.|Gabriel et al. 1989|Workbook Published/InSARProcessingType.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|DInSAR|https://agupubs.onlinelibrary.wiley.com/doi/abs/10.1029/JB094iB07p09183|
-|InSAR|InSAR|SAR Interferometry|In this processing configuration, two SAR systems image the same scene from slightly different positions in space, leading to two-dimensional SAR data. In this way, the phase difference between the two acquisitions is proportional to the terrain’s topography. This configuration is extensively employed nowadays to obtain Digital Elevation Models (DEMs) of the terrain.|Bamler and Hartl 1998|Workbook Published/InSARProcessingType.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|InSAR|https://iopscience.iop.org/article/10.1088/0266-5611/14/4/001/meta|
-|Multifrequency|Multifrequency|Multifrequency SAR|This method uses several SAR images acquired at different frequencies, to extract the maximum amount of information concerning a scatterer.|Sarabandi 1997; Lee et al. 1991|Workbook Published/InSARProcessingType.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|None|https://ieeexplore.ieee.org/abstract/document/628793; https://ieeexplore.ieee.org/abstract/document/135815|
-|Multilook|Multilook|Multilook|Multilook is an averaging and decimation step that improves the quality of the SAR image by reducing the speckle and acquiring a square pixel on the output image. Either in range or azimuth direction or both the directions, subsequent lines are averaged to get a better image.|OSDU|Workbook Published/InSARProcessingType.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|None|-|
-|PolInSAR|PolInSAR|Polarimetric SAR Interferometry  |This technique tries to combine both the advantages of InSAR and PolSAR. On the one hand, the introduction of interferometric diversity makes possible the data to be sensible to the structure of the target in the vertical dimension. On the other hand, the data are related to different scattering mechanisms in the same resolution cell, thanks to the polarimetric capabilities of the acquisition system. Hence, PolInSAR data are sensible to different scattering mechanisms in the same image pixel, located at different heights. The introduction of simple scattering models allows to extract relevant information about the scatterer under study. Among the possible applications of this technique, the most important is the extraction of parameters related to the vegetation cover which allow biomass estimation. In terms of data dimensionality, PolInSAR data consist of six-dimensional data if backscattering is considered, whereas they are eight-dimensional data for forward scattering.|Cloude and Papathanassiou 1998|Workbook Published/InSARProcessingType.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|PolInSAR|https://ieeexplore.ieee.org/abstract/document/718859|
-|PolSAR|PolSAR|SAR Polarimetry |In this process, the parameters which vary between the different information channels are the polarization of the transmitted wave and the polarization with which the scattered wave by the terrain is collected. A set of two orthogonal polarization states are employed, being the most common the pair of horizontal and vertical polarizations. The most important property of polarimetry is that the polarimetric response to any polarization state of the incident wave of a given scatterer can be derived from the response to a pair of orthogonal polarization states. This SAR configuration exploits the fact that scatterers present different responses to different polarizations of the incident wave. For backscattering in which waves are transmitted and collected in the same position and by considering the reciprocity theorem, PolSAR leads to three-dimensional data. On the contrary, when scattered waves are collected in a different position with respect to the transmitted one, i.e. forward scattering, PolSAR data are four-dimensional data.|Ulaby and Elachi 1990|Workbook Published/InSARProcessingType.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|PolSAR|https://www.tandfonline.com/doi/abs/10.1080/10106049009354274?journalCode=tgei20|
-|TomoSAR|TomoSAR|SAR Tomography |SAR tomography is a technique directed to achieve a real three-dimensional reconstruction of the scene under observation. Both the SAR data acquisition and processing are based on the generation and processing of a synthetic aperture in the azimuth direction to reconstruct the object in this direction. In the same way, SAR tomography is based on the synthesis of an aperture in the dimension perpendicular to the plane formed by the azimuth and range dimensions, by acquiring several SAR images in the vertical dimension. Consequently, the phase information of these images can be employed to reconstruct, with enough spatial resolution, the vertical structure of the scatterer.|Reigber and Moreira 2000|Workbook Published/InSARProcessingType.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|TomoSAR|https://ieeexplore.ieee.org/abstract/document/868873|
+|`id` with prefix `namespace:reference-data--InSARProcessingType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|NameAlias|AttributionPublication|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|Coherence|Coherence|Coherence|-|Coherence or coherence change detection (CCD) expresses the similarity of the radar reflection between a temporal pair of SAR images. Any changes in the complex reflectivity function of the scene are manifested as a decorrelation in the phase of the appropriate pixels between the two images.|OSDU|Workbook Published/InSARProcessingType.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|-|-|
+|DInSAR|DInSAR|Differential SAR Interferometry|-|Differential Interferometry Synthetic Aperture Radar (DInSAR) is a remote sensing technique used to measure and monitor terrain deformations. It consists in the comparison of the interferometric phase of two SAR radar images acquired over the same area on different dates.|Gabriel et al. 1989|Workbook Published/InSARProcessingType.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"DInSAR"<br>&nbsp;&nbsp;}<br>]|https://agupubs.onlinelibrary.wiley.com/doi/abs/10.1029/JB094iB07p09183|
+|InSAR|InSAR|SAR Interferometry|-|In this processing configuration, two SAR systems image the same scene from slightly different positions in space, leading to two-dimensional SAR data. In this way, the phase difference between the two acquisitions is proportional to the terrain’s topography. This configuration is extensively employed nowadays to obtain Digital Elevation Models (DEMs) of the terrain.|Bamler and Hartl 1998|Workbook Published/InSARProcessingType.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"InSAR"<br>&nbsp;&nbsp;}<br>]|https://iopscience.iop.org/article/10.1088/0266-5611/14/4/001/meta|
+|Multifrequency|Multifrequency|Multifrequency SAR|-|This method uses several SAR images acquired at different frequencies, to extract the maximum amount of information concerning a scatterer.|Sarabandi 1997; Lee et al. 1991|Workbook Published/InSARProcessingType.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|-|https://ieeexplore.ieee.org/abstract/document/628793; https://ieeexplore.ieee.org/abstract/document/135815|
+|Multilook|Multilook|Multilook|-|Multilook is an averaging and decimation step that improves the quality of the SAR image by reducing the speckle and acquiring a square pixel on the output image. Either in range or azimuth direction or both the directions, subsequent lines are averaged to get a better image.|OSDU|Workbook Published/InSARProcessingType.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|-|-|
+|PolInSAR|PolInSAR|Polarimetric SAR Interferometry|-|This technique tries to combine both the advantages of InSAR and PolSAR. On the one hand, the introduction of interferometric diversity makes possible the data to be sensible to the structure of the target in the vertical dimension. On the other hand, the data are related to different scattering mechanisms in the same resolution cell, thanks to the polarimetric capabilities of the acquisition system. Hence, PolInSAR data are sensible to different scattering mechanisms in the same image pixel, located at different heights. The introduction of simple scattering models allows to extract relevant information about the scatterer under study. Among the possible applications of this technique, the most important is the extraction of parameters related to the vegetation cover which allow biomass estimation. In terms of data dimensionality, PolInSAR data consist of six-dimensional data if backscattering is considered, whereas they are eight-dimensional data for forward scattering.|Cloude and Papathanassiou 1998|Workbook Published/InSARProcessingType.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"PolInSAR"<br>&nbsp;&nbsp;}<br>]|https://ieeexplore.ieee.org/abstract/document/718859|
+|PolSAR|PolSAR|SAR Polarimetry|-|In this process, the parameters which vary between the different information channels are the polarization of the transmitted wave and the polarization with which the scattered wave by the terrain is collected. A set of two orthogonal polarization states are employed, being the most common the pair of horizontal and vertical polarizations. The most important property of polarimetry is that the polarimetric response to any polarization state of the incident wave of a given scatterer can be derived from the response to a pair of orthogonal polarization states. This SAR configuration exploits the fact that scatterers present different responses to different polarizations of the incident wave. For backscattering in which waves are transmitted and collected in the same position and by considering the reciprocity theorem, PolSAR leads to three-dimensional data. On the contrary, when scattered waves are collected in a different position with respect to the transmitted one, i.e. forward scattering, PolSAR data are four-dimensional data.|Ulaby and Elachi 1990|Workbook Published/InSARProcessingType.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"PolSAR"<br>&nbsp;&nbsp;}<br>]|https://www.tandfonline.com/doi/abs/10.1080/10106049009354274?journalCode=tgei20|
+|TomoSAR|TomoSAR|SAR Tomography|-|SAR tomography is a technique directed to achieve a real three-dimensional reconstruction of the scene under observation. Both the SAR data acquisition and processing are based on the generation and processing of a synthetic aperture in the azimuth direction to reconstruct the object in this direction. In the same way, SAR tomography is based on the synthesis of an aperture in the dimension perpendicular to the plane formed by the azimuth and range dimensions, by acquiring several SAR images in the vertical dimension. Consequently, the phase information of these images can be employed to reconstruct, with enough spatial resolution, the vertical structure of the scatterer.|Reigber and Moreira 2000|Workbook Published/InSARProcessingType.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"TomoSAR"<br>&nbsp;&nbsp;}<br>]|https://ieeexplore.ieee.org/abstract/document/868873|
 
 
  
@@ -122,7 +152,9 @@ Describes what main process or workflow manipulated the data before arriving at 
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
-| Referred to by | [DenormalizationAndCounterConfiguration.1.0.0](DenormalizationAndCounterConfiguration.1.0.0.md) | Configurations[].PrioritizedIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
@@ -130,17 +162,9 @@ Describes what main process or workflow manipulated the data before arriving at 
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
-# E-R Diagram InSARProcessingType
- 
-![InSARProcessingType.1.0.0](../_diagrams/reference-data/InSARProcessingType.1.0.0.png)
- 
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
- 
+
 # About the Report
- 
+
 The report presents the un-wrapped schema, i.e. any schema fragment inclusions are chased and included. The nested structure of the schema is represented by a "." notation. Example:
 ```
 {
@@ -151,13 +175,13 @@ The report presents the un-wrapped schema, i.e. any schema fragment inclusions a
 ```
 This results into the "Cumulative Name" `PropertyBlock.NestedProperty`.
 The documentation of the `PropertyBlock` object will appear in _italic_.
- 
+
 DEPRECATED properties or sub-structures are marked with ~~strike through text~~.
- 
+
 Arrays are indicated in "Cumulative Name" by `[]`.
- 
+
 In some places the schema uses the `oneOf` JSON schema keyword. The array members represent schema options or alternatives. Only one option is realized in a specific record. For the documentation the alternatives are listed in the "Parent Type" column with the `oneOf[n]` label; "n" represents the running number of the option in the `oneOf` array.
- 
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

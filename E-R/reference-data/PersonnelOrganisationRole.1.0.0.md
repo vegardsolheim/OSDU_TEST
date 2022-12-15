@@ -17,6 +17,36 @@ Type of Organisational Role that a person can perform
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams PersonnelOrganisationRole
+
+
+## Outgoing Relationships for PersonnelOrganisationRole
+
+![PersonnelOrganisationRole](../_diagrams/reference-data/PersonnelOrganisationRole.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## PersonnelOrganisationRole Referenced by other Entities
+
+![PersonnelOrganisationRole](../_diagrams/reference-data/PersonnelOrganisationRole.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# PersonnelOrganisationRole Properties
+
 ## 1. Table of PersonnelOrganisationRole System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -102,13 +132,13 @@ Type of Organisational Role that a person can perform
 * The table below shows all 5 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--PersonnelOrganisationRole:`|Code|Name|Description|AttributionAuthority|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|
-|operator|operator|Operator|Personnel working for the operating company that the well is being drilled for|OSDU|Workbook Published/PersonnelOrganisationRole.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|regulatory|regulatory|Regulatory|Personnel from a government/regulatory authority|OSDU|Workbook Published/PersonnelOrganisationRole.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|rig_contractor|rig_contractor|Rig Contractor|Personnel working for the rig contractor executing the work on behalf of the operator|OSDU|Workbook Published/PersonnelOrganisationRole.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|security|security|Security|Security contractor personnel|OSDU|Workbook Published/PersonnelOrganisationRole.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|service_company|service_company|Service Company|Service contractor personnel|OSDU|Workbook Published/PersonnelOrganisationRole.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
+|`id` with prefix `namespace:reference-data--PersonnelOrganisationRole:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|operator|operator|Operator|-|Personnel working for the operating company that the well is being drilled for|OSDU|Workbook Published/PersonnelOrganisationRole.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
+|regulatory|regulatory|Regulatory|-|Personnel from a government/regulatory authority|OSDU|Workbook Published/PersonnelOrganisationRole.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
+|rig_contractor|rig_contractor|Rig Contractor|-|Personnel working for the rig contractor executing the work on behalf of the operator|OSDU|Workbook Published/PersonnelOrganisationRole.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
+|security|security|Security|-|Security contractor personnel|OSDU|Workbook Published/PersonnelOrganisationRole.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
+|service_company|service_company|Service Company|-|Service contractor personnel|OSDU|Workbook Published/PersonnelOrganisationRole.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
 
 
  
@@ -119,25 +149,21 @@ Type of Organisational Role that a person can perform
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
-| Referred to by | [DenormalizationAndCounterConfiguration.1.0.0](DenormalizationAndCounterConfiguration.1.0.0.md) | Configurations[].PrioritizedIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [OperationsReport.1.0.0](../master-data/OperationsReport.1.0.0.md) | Personnel[].OrganizationRole | many (as array) |  |
+| Referred to by | [OperationsReport.1.1.0](../master-data/OperationsReport.1.1.0.md) | Personnel[].OrganizationRole | many (as array) |  |
+| Referred to by | [OperationsReport.1.2.0](../master-data/OperationsReport.1.2.0.md) | Personnel[].OrganizationRole | many (as array) |  |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
-# E-R Diagram PersonnelOrganisationRole
- 
-![PersonnelOrganisationRole.1.0.0](../_diagrams/reference-data/PersonnelOrganisationRole.1.0.0.png)
- 
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
- 
+
 # About the Report
- 
+
 The report presents the un-wrapped schema, i.e. any schema fragment inclusions are chased and included. The nested structure of the schema is represented by a "." notation. Example:
 ```
 {
@@ -148,13 +174,13 @@ The report presents the un-wrapped schema, i.e. any schema fragment inclusions a
 ```
 This results into the "Cumulative Name" `PropertyBlock.NestedProperty`.
 The documentation of the `PropertyBlock` object will appear in _italic_.
- 
+
 DEPRECATED properties or sub-structures are marked with ~~strike through text~~.
- 
+
 Arrays are indicated in "Cumulative Name" by `[]`.
- 
+
 In some places the schema uses the `oneOf` JSON schema keyword. The array members represent schema options or alternatives. Only one option is realized in a specific record. For the documentation the alternatives are listed in the "Parent Type" column with the `oneOf[n]` label; "n" represents the running number of the option in the `oneOf` array.
- 
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

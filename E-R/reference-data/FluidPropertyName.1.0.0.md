@@ -17,6 +17,36 @@ Fluid properties such as Ph, Pv, Yp, Oil/Water Ratio
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams FluidPropertyName
+
+
+## Outgoing Relationships for FluidPropertyName
+
+![FluidPropertyName](../_diagrams/reference-data/FluidPropertyName.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## FluidPropertyName Referenced by other Entities
+
+![FluidPropertyName](../_diagrams/reference-data/FluidPropertyName.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# FluidPropertyName Properties
+
 ## 1. Table of FluidPropertyName System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -102,29 +132,29 @@ Fluid properties such as Ph, Pv, Yp, Oil/Water Ratio
 * The table below shows all 21 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--FluidPropertyName:`|Code|Name|Description|ID|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|
-|6%20rpm|6 rpm|6 rpm|6 rpm|6%20rpm|Workbook Published/FluidPropertyName.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Chlorides|Chlorides|Chlorides|Chlorides|Chlorides|Workbook Published/FluidPropertyName.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Comments|Comments|Comments|Comments|Comments|Workbook Published/FluidPropertyName.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Density|Density|Density|Density|Density|Workbook Published/FluidPropertyName.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|ElectStab|ElectStab|ElectStab|ElectStab|ElectStab|Workbook Published/FluidPropertyName.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Filtrate%20API%20FL|Filtrate API FL|Filtrate API FL|Filtrate API FL|Filtrate%20API%20FL|Workbook Published/FluidPropertyName.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|FiltrateHthp|FiltrateHthp|FiltrateHthp|FiltrateHthp|FiltrateHthp|Workbook Published/FluidPropertyName.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Gel10Min|Gel10Min|Gel10Min|Gel10Min|Gel10Min|Workbook Published/FluidPropertyName.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Gel10Sec|Gel10Sec|Gel10Sec|Gel10Sec|Gel10Sec|Workbook Published/FluidPropertyName.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Gel30Min|Gel30Min|Gel30Min|Gel30Min|Gel30Min|Workbook Published/FluidPropertyName.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|HTHP%20Temp%20%28Deg%20F%29|HTHP Temp (Deg F)|HTHP Temp (Deg F)|HTHP Temp (Deg F)|HTHP%20Temp%20%28Deg%20F%29|Workbook Published/FluidPropertyName.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Lime|Lime|Lime|Lime|Lime|Workbook Published/FluidPropertyName.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Oil%2FWater%20Ratio|Oil/Water Ratio|Oil/Water Ratio|Oil/Water Ratio|Oil%2FWater%20Ratio|Workbook Published/FluidPropertyName.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Ph|Ph|Ph|Ph|Ph|Workbook Published/FluidPropertyName.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Potassium|Potassium|Potassium|Potassium|Potassium|Workbook Published/FluidPropertyName.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Pv|Pv|Pv|Pv|Pv|Workbook Published/FluidPropertyName.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Tau0|Tau0|Tau0|Tau0|Tau0|Workbook Published/FluidPropertyName.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|TCT|TCT|TCT|TCT|TCT|Workbook Published/FluidPropertyName.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|TSS|TSS|TSS|TSS|TSS|Workbook Published/FluidPropertyName.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Type|Type|Type|Type|Type|Workbook Published/FluidPropertyName.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Yp|Yp|Yp|Yp|Yp|Workbook Published/FluidPropertyName.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|`id` with prefix `namespace:reference-data--FluidPropertyName:`|Code|Name|Alias|Description|ID|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|6%20rpm|6 rpm|6 rpm|-|6 rpm|6%20rpm|Workbook Published/FluidPropertyName.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Chlorides|Chlorides|Chlorides|-|Chlorides|Chlorides|Workbook Published/FluidPropertyName.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Comments|Comments|Comments|-|Comments|Comments|Workbook Published/FluidPropertyName.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Density|Density|Density|-|Density|Density|Workbook Published/FluidPropertyName.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|ElectStab|ElectStab|ElectStab|-|ElectStab|ElectStab|Workbook Published/FluidPropertyName.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Filtrate%20API%20FL|Filtrate API FL|Filtrate API FL|-|Filtrate API FL|Filtrate%20API%20FL|Workbook Published/FluidPropertyName.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|FiltrateHthp|FiltrateHthp|FiltrateHthp|-|FiltrateHthp|FiltrateHthp|Workbook Published/FluidPropertyName.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Gel10Min|Gel10Min|Gel10Min|-|Gel10Min|Gel10Min|Workbook Published/FluidPropertyName.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Gel10Sec|Gel10Sec|Gel10Sec|-|Gel10Sec|Gel10Sec|Workbook Published/FluidPropertyName.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Gel30Min|Gel30Min|Gel30Min|-|Gel30Min|Gel30Min|Workbook Published/FluidPropertyName.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|HTHP%20Temp%20%28Deg%20F%29|HTHP Temp (Deg F)|HTHP Temp (Deg F)|-|HTHP Temp (Deg F)|HTHP%20Temp%20%28Deg%20F%29|Workbook Published/FluidPropertyName.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Lime|Lime|Lime|-|Lime|Lime|Workbook Published/FluidPropertyName.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Oil%2FWater%20Ratio|Oil/Water Ratio|Oil/Water Ratio|-|Oil/Water Ratio|Oil%2FWater%20Ratio|Workbook Published/FluidPropertyName.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Ph|Ph|Ph|-|Ph|Ph|Workbook Published/FluidPropertyName.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Potassium|Potassium|Potassium|-|Potassium|Potassium|Workbook Published/FluidPropertyName.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Pv|Pv|Pv|-|Pv|Pv|Workbook Published/FluidPropertyName.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Tau0|Tau0|Tau0|-|Tau0|Tau0|Workbook Published/FluidPropertyName.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|TCT|TCT|TCT|-|TCT|TCT|Workbook Published/FluidPropertyName.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|TSS|TSS|TSS|-|TSS|TSS|Workbook Published/FluidPropertyName.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Type|Type|Type|-|Type|Type|Workbook Published/FluidPropertyName.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Yp|Yp|Yp|-|Yp|Yp|Workbook Published/FluidPropertyName.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
 
 
  
@@ -135,7 +165,9 @@ Fluid properties such as Ph, Pv, Yp, Oil/Water Ratio
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
-| Referred to by | [DenormalizationAndCounterConfiguration.1.0.0](DenormalizationAndCounterConfiguration.1.0.0.md) | Configurations[].PrioritizedIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [FluidsProgram.1.0.0](../master-data/FluidsProgram.1.0.0.md) | FluidIntervals[].FluidsSystem.FluidProperties[].FluidPropertyNameID | many (as array) |  |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
@@ -143,17 +175,9 @@ Fluid properties such as Ph, Pv, Yp, Oil/Water Ratio
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
-# E-R Diagram FluidPropertyName
- 
-![FluidPropertyName.1.0.0](../_diagrams/reference-data/FluidPropertyName.1.0.0.png)
- 
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
- 
+
 # About the Report
- 
+
 The report presents the un-wrapped schema, i.e. any schema fragment inclusions are chased and included. The nested structure of the schema is represented by a "." notation. Example:
 ```
 {
@@ -164,13 +188,13 @@ The report presents the un-wrapped schema, i.e. any schema fragment inclusions a
 ```
 This results into the "Cumulative Name" `PropertyBlock.NestedProperty`.
 The documentation of the `PropertyBlock` object will appear in _italic_.
- 
+
 DEPRECATED properties or sub-structures are marked with ~~strike through text~~.
- 
+
 Arrays are indicated in "Cumulative Name" by `[]`.
- 
+
 In some places the schema uses the `oneOf` JSON schema keyword. The array members represent schema options or alternatives. Only one option is realized in a specific record. For the documentation the alternatives are listed in the "Parent Type" column with the `oneOf[n]` label; "n" represents the running number of the option in the `oneOf` array.
- 
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -17,6 +17,36 @@ An enumeration for the K-Direction based on the RESQML model, i.e. up, down, not
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams KDirectionType
+
+
+## Outgoing Relationships for KDirectionType
+
+![KDirectionType](../_diagrams/reference-data/KDirectionType.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## KDirectionType Referenced by other Entities
+
+![KDirectionType](../_diagrams/reference-data/KDirectionType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# KDirectionType Properties
+
 ## 1. Table of KDirectionType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -102,11 +132,11 @@ An enumeration for the K-Direction based on the RESQML model, i.e. up, down, not
 * The table below shows all 3 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--KDirectionType:`|Code|Name|Description|AttributionAuthority|AttributionPublication|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|-----|
-|down|down|down|Grid K axis direction is downwards|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Published/KDirectionType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
-|not%20monotonic|not monotonic|not monotonic|K axis direction goes sometimes upwards and sometimes downwards in a grid context|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Published/KDirectionType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
-|up|up|up|Grid K axis direction is upwards|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Published/KDirectionType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
+|`id` with prefix `namespace:reference-data--KDirectionType:`|Code|Name|Alias|Description|AttributionAuthority|AttributionPublication|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|down|down|down|-|Grid K axis direction is downwards|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Published/KDirectionType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
+|not%20monotonic|not monotonic|not monotonic|-|K axis direction goes sometimes upwards and sometimes downwards in a grid context|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Published/KDirectionType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
+|up|up|up|-|Grid K axis direction is upwards|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Published/KDirectionType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
 
 
  
@@ -118,24 +148,18 @@ An enumeration for the K-Direction based on the RESQML model, i.e. up, down, not
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractColumnLayerGridPatch.1.0.0](../abstract/AbstractColumnLayerGridPatch.1.0.0.md) | KDirectionID | one |  |
-| Referred to by | [DenormalizationAndCounterConfiguration.1.0.0](DenormalizationAndCounterConfiguration.1.0.0.md) | Configurations[].PrioritizedIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
-# E-R Diagram KDirectionType
- 
-![KDirectionType.1.0.0](../_diagrams/reference-data/KDirectionType.1.0.0.png)
- 
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
- 
+
 # About the Report
- 
+
 The report presents the un-wrapped schema, i.e. any schema fragment inclusions are chased and included. The nested structure of the schema is represented by a "." notation. Example:
 ```
 {
@@ -146,13 +170,13 @@ The report presents the un-wrapped schema, i.e. any schema fragment inclusions a
 ```
 This results into the "Cumulative Name" `PropertyBlock.NestedProperty`.
 The documentation of the `PropertyBlock` object will appear in _italic_.
- 
+
 DEPRECATED properties or sub-structures are marked with ~~strike through text~~.
- 
+
 Arrays are indicated in "Cumulative Name" by `[]`.
- 
+
 In some places the schema uses the `oneOf` JSON schema keyword. The array members represent schema options or alternatives. Only one option is realized in a specific record. For the documentation the alternatives are listed in the "Parent Type" column with the `oneOf[n]` label; "n" represents the running number of the option in the `oneOf` array.
- 
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

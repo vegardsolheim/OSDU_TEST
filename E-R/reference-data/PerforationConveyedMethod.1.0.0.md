@@ -17,6 +17,36 @@ Equipment type used to run perforation equipment downhole.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams PerforationConveyedMethod
+
+
+## Outgoing Relationships for PerforationConveyedMethod
+
+![PerforationConveyedMethod](../_diagrams/reference-data/PerforationConveyedMethod.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## PerforationConveyedMethod Referenced by other Entities
+
+![PerforationConveyedMethod](../_diagrams/reference-data/PerforationConveyedMethod.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# PerforationConveyedMethod Properties
+
 ## 1. Table of PerforationConveyedMethod System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -97,21 +127,21 @@ Equipment type used to run perforation equipment downhole.
 
 # Reference Values for PerforationConveyedMethod.1.0.0
 
-* Status: Authoring
+* Status: Published
 * Governance: OPEN
 * The table below shows all 8 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--PerforationConveyedMethod:`|Code|Name|Description|Source|CommitDate|NameAlias[].AliasName|
+|`id` with prefix `namespace:reference-data--PerforationConveyedMethod:`|Code|Name|Alias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
-|BraidedLine|BraidedLine|Braided Line|Braided Line|Workbook Authoring/PerforationConveyedMethod.1.0.0.xlsx; commit SHA ce633bb8.|2022-07-15T13:22:17+02:00|None|
-|CoiledTubing|CoiledTubing|Coiled Tubing|Coiled Tubing|Workbook Authoring/PerforationConveyedMethod.1.0.0.xlsx; commit SHA ce633bb8.|2022-07-15T13:22:17+02:00|None|
-|DigitalSlickline|DigitalSlickline|Digital Slickline|Digital Slickline|Workbook Authoring/PerforationConveyedMethod.1.0.0.xlsx; commit SHA ce633bb8.|2022-07-15T13:22:17+02:00|None|
-|DrillPipe|DrillPipe|Drill Pipe|Drill Pipe|Workbook Authoring/PerforationConveyedMethod.1.0.0.xlsx; commit SHA ce633bb8.|2022-07-15T13:22:17+02:00|None|
-|Slickline|Slickline|Slickline|Slickline|Workbook Authoring/PerforationConveyedMethod.1.0.0.xlsx; commit SHA 232666a6.|2022-07-12T18:00:07+02:00|Slickline|
-|Tubing|Tubing|Tubing|Tubing aka TCP|Workbook Authoring/PerforationConveyedMethod.1.0.0.xlsx; commit SHA 232666a6.|2022-07-12T18:00:07+02:00|Tubing|
-|Undefined|Undefined|Undefined|Undefined|Workbook Authoring/PerforationConveyedMethod.1.0.0.xlsx; commit SHA 232666a6.|2022-07-12T18:00:07+02:00|Undefined|
-|Wireline|Wireline|Wireline|Wireline|Workbook Authoring/PerforationConveyedMethod.1.0.0.xlsx; commit SHA 232666a6.|2022-07-12T18:00:07+02:00|Wireline|
+|BraidedLine|BraidedLine|Braided Line|-|A type of multistrand wireline used for slickline applications in which higher tension or weight-carrying ability is required.|Workbook Published/PerforationConveyedMethod.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|CoiledTubing|CoiledTubing|Coiled Tubing|-|A very long metal pipe, normally 1 to 3.25 in (25 to 83 mm) in diameter which is spooled on a large reel used to run/pull tubing in/out of hole.|Workbook Published/PerforationConveyedMethod.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|DigitalSlickline|DigitalSlickline|Digital Slickline|-|Digital Slickline is an advance of regular slickline where the surface coating of the cable is used to transmit data to/from surface to tools/sensors being run on the slickline.|Workbook Published/PerforationConveyedMethod.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|DrillPipe|DrillPipe|Drill Pipe|-|Hollow pipe used by the rig to convey and support the Bottom Hole Assembly (BHA) down the wellbore.|Workbook Published/PerforationConveyedMethod.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|Slickline|Slickline|Slickline|-|Slickline is a thin cable run into a well to place/install and/or retrieve tools downhole.|Workbook Published/PerforationConveyedMethod.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|Tubing|Tubing|Tubing|-|Hollow pipe installed in the wellbore as part of the completion for the purpose of fluid production or injection. Tubing Conveyed Perforating or &#x27;TCP&#x27; is where the perforating guns are installed part of the tubing assembly and run in hole.|Workbook Published/PerforationConveyedMethod.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|Undefined|Undefined|Undefined|-|The placement method for the perforations is unknown or not recorded.|Workbook Published/PerforationConveyedMethod.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|Wireline|Wireline|Wireline|-|Wireline is an electrical cable used to lower subsurface measurement and other tools into the wellbore and transmit data back to surface in realtime.|Workbook Published/PerforationConveyedMethod.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
 
 
  
@@ -122,7 +152,9 @@ Equipment type used to run perforation equipment downhole.
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
-| Referred to by | [DenormalizationAndCounterConfiguration.1.0.0](DenormalizationAndCounterConfiguration.1.0.0.md) | Configurations[].PrioritizedIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PerforationJob.1.0.0](../master-data/PerforationJob.1.0.0.md) | ConveyedMethodID | one |  |
@@ -130,9 +162,9 @@ Equipment type used to run perforation equipment downhole.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # About the Report
- 
+
 The report presents the un-wrapped schema, i.e. any schema fragment inclusions are chased and included. The nested structure of the schema is represented by a "." notation. Example:
 ```
 {
@@ -143,13 +175,13 @@ The report presents the un-wrapped schema, i.e. any schema fragment inclusions a
 ```
 This results into the "Cumulative Name" `PropertyBlock.NestedProperty`.
 The documentation of the `PropertyBlock` object will appear in _italic_.
- 
+
 DEPRECATED properties or sub-structures are marked with ~~strike through text~~.
- 
+
 Arrays are indicated in "Cumulative Name" by `[]`.
- 
+
 In some places the schema uses the `oneOf` JSON schema keyword. The array members represent schema options or alternatives. Only one option is realized in a specific record. For the documentation the alternatives are listed in the "Parent Type" column with the `oneOf[n]` label; "n" represents the running number of the option in the `oneOf` array.
- 
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

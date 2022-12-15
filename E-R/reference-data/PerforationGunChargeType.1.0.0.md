@@ -17,6 +17,36 @@ The Perforating Gun Charge Type used in a perforation interval.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams PerforationGunChargeType
+
+
+## Outgoing Relationships for PerforationGunChargeType
+
+![PerforationGunChargeType](../_diagrams/reference-data/PerforationGunChargeType.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## PerforationGunChargeType Referenced by other Entities
+
+![PerforationGunChargeType](../_diagrams/reference-data/PerforationGunChargeType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# PerforationGunChargeType Properties
+
 ## 1. Table of PerforationGunChargeType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -97,17 +127,17 @@ The Perforating Gun Charge Type used in a perforation interval.
 
 # Reference Values for PerforationGunChargeType.1.0.0
 
-* Status: Authoring
+* Status: Published
 * Governance: OPEN
 * The table below shows all 4 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--PerforationGunChargeType:`|Code|Name|NameAlias[].AliasName|NameAlias[].AliasNameTypeID|Description|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--PerforationGunChargeType:`|Code|Name|Alias|Description|NameAlias|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
-|BisDinotropyridine|BisDinotropyridine|Bis Dinotropyridine|Bis Dinotropyridine, <br>PYX|AliasNameType:IndustryCode:, <br>AliasNameType:Acronym:|Bis Dinotropyridine|Workbook Authoring/PerforationGunChargeType.1.0.0.xlsx; commit SHA ce633bb8.|2022-07-15T13:22:17+02:00|
-|Hexanitrosilbene|Hexanitrosilbene|Hexanitrosilbene|Hexanitrosilbene, <br>HNS|AliasNameType:IndustryCode:, <br>AliasNameType:Acronym:|Hexanitrosilbene|Workbook Authoring/PerforationGunChargeType.1.0.0.xlsx; commit SHA ce633bb8.|2022-07-15T13:22:17+02:00|
-|HigherMolecularWeightRDX|HigherMolecularWeightRDX|Higher Molecular Weight RDX|Cyclotetramethylene Trinitramine, <br>HMX|AliasNameType:IndustryCode:, <br>AliasNameType:Acronym:|Higher Molecular Weight RDX|Workbook Authoring/PerforationGunChargeType.1.0.0.xlsx; commit SHA ce633bb8.|2022-07-15T13:22:17+02:00|
-|ResearchDepartmentCompositionX|ResearchDepartmentCompositionX|Research Department Composition X|Cyclotrimethylene Trinitramine, <br>RDX|AliasNameType:IndustryCode:, <br>AliasNameType:Acronym:|Research Department Composition X|Workbook Authoring/PerforationGunChargeType.1.0.0.xlsx; commit SHA ce633bb8.|2022-07-15T13:22:17+02:00|
+|BisDinotropyridine|BisDinotropyridine|PYX|-|Bis Dinotropyridine|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Bis&nbsp;Dinotropyridine",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:IndustryCode:"<br>&nbsp;&nbsp;},<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"PYX",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:Acronym:"<br>&nbsp;&nbsp;}<br>]|Workbook Published/PerforationGunChargeType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|Hexanitrosilbene|Hexanitrosilbene|HNS|-|Hexanitrosilbene|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Hexanitrosilbene",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:IndustryCode:"<br>&nbsp;&nbsp;},<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"HNS",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:Acronym:"<br>&nbsp;&nbsp;}<br>]|Workbook Published/PerforationGunChargeType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|HigherMolecularWeightRDX|HigherMolecularWeightRDX|HMX|-|Higher Molecular Weight RDX|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Cyclotetramethylene&nbsp;Trinitramine",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:IndustryCode:"<br>&nbsp;&nbsp;},<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"HMX",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:Acronym:"<br>&nbsp;&nbsp;}<br>]|Workbook Published/PerforationGunChargeType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|ResearchDepartmentCompositionX|ResearchDepartmentCompositionX|RDX|-|Research Department Composition X|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Cyclotrimethylene&nbsp;Trinitramine",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:IndustryCode:"<br>&nbsp;&nbsp;},<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"RDX",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:Acronym:"<br>&nbsp;&nbsp;}<br>]|Workbook Published/PerforationGunChargeType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
 
 
  
@@ -118,7 +148,9 @@ The Perforating Gun Charge Type used in a perforation interval.
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
-| Referred to by | [DenormalizationAndCounterConfiguration.1.0.0](DenormalizationAndCounterConfiguration.1.0.0.md) | Configurations[].PrioritizedIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PerforationInterval.1.0.0](../master-data/PerforationInterval.1.0.0.md) | ChargeTypeID | one |  |
@@ -126,9 +158,9 @@ The Perforating Gun Charge Type used in a perforation interval.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # About the Report
- 
+
 The report presents the un-wrapped schema, i.e. any schema fragment inclusions are chased and included. The nested structure of the schema is represented by a "." notation. Example:
 ```
 {
@@ -139,13 +171,13 @@ The report presents the un-wrapped schema, i.e. any schema fragment inclusions a
 ```
 This results into the "Cumulative Name" `PropertyBlock.NestedProperty`.
 The documentation of the `PropertyBlock` object will appear in _italic_.
- 
+
 DEPRECATED properties or sub-structures are marked with ~~strike through text~~.
- 
+
 Arrays are indicated in "Cumulative Name" by `[]`.
- 
+
 In some places the schema uses the `oneOf` JSON schema keyword. The array members represent schema options or alternatives. Only one option is realized in a specific record. For the documentation the alternatives are listed in the "Parent Type" column with the `oneOf[n]` label; "n" represents the running number of the option in the `oneOf` array.
- 
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

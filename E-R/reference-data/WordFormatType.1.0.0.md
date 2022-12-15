@@ -16,6 +16,36 @@ Reference data for primitive data format types which describe the computer inter
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams WordFormatType
+
+
+## Outgoing Relationships for WordFormatType
+
+![WordFormatType](../_diagrams/reference-data/WordFormatType.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## WordFormatType Referenced by other Entities
+
+![WordFormatType](../_diagrams/reference-data/WordFormatType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# WordFormatType Properties
+
 ## 1. Table of WordFormatType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -92,21 +122,21 @@ Reference data for primitive data format types which describe the computer inter
 * The table below shows all 13 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--WordFormatType:`|Code|Name|Description|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|
-|ASCII|ASCII|ASCII|ASCII character (only - cannot represent additional unicodes)|Workbook Published/WordFormatType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|EBCDIC|EBCDIC|EBCDIC|EBCDIC character|Workbook Published/WordFormatType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|FIXEDPOINTGAIN|FIXEDPOINTGAIN|FIXED_POINT_GAIN|Fixed point using one byte to hold binary gain values.|Workbook Published/WordFormatType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|FIXEDPOINT|FIXEDPOINT|FIXED_POINT|Signed integer using a sign bit|Workbook Published/WordFormatType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|IBMFLOAT|IBMFLOAT|IBM_FLOAT|IBM Floating point|Workbook Published/WordFormatType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|IEEEFLOAT|IEEEFLOAT|IEEE_FLOAT|IEEE Floating point|Workbook Published/WordFormatType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|INT|INT|INT|Signed two&#x27;s complement integer|Workbook Published/WordFormatType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|NATIVE|NATIVE|NATIVE|Word format is non-standard but follows the rules of the file&#x27;s format specification and is deduced from context|Workbook Published/WordFormatType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|UCS2|UCS2|UCS-2|Universal character of 2 bytes|Workbook Published/WordFormatType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|UINT|UINT|UINT|Unsigned integer|Workbook Published/WordFormatType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|UTF16|UTF16|UTF-16|Unicode character of 2 or 4 bytes|Workbook Published/WordFormatType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|UTF32|UTF32|UTF-32|Unicode character of 4 bytes|Workbook Published/WordFormatType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|UTF8|UTF8|UTF-8|Unicode character of 1-4 bytes|Workbook Published/WordFormatType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|`id` with prefix `namespace:reference-data--WordFormatType:`|Code|Name|Alias|Description|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|
+|ASCII|ASCII|ASCII|-|ASCII character (only - cannot represent additional unicodes)|Workbook Published/WordFormatType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|EBCDIC|EBCDIC|EBCDIC|-|EBCDIC character|Workbook Published/WordFormatType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|FIXEDPOINTGAIN|FIXEDPOINTGAIN|FIXED_POINT_GAIN|-|Fixed point using one byte to hold binary gain values.|Workbook Published/WordFormatType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|FIXEDPOINT|FIXEDPOINT|FIXED_POINT|-|Signed integer using a sign bit|Workbook Published/WordFormatType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|IBMFLOAT|IBMFLOAT|IBM_FLOAT|-|IBM Floating point|Workbook Published/WordFormatType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|IEEEFLOAT|IEEEFLOAT|IEEE_FLOAT|-|IEEE Floating point|Workbook Published/WordFormatType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|INT|INT|INT|-|Signed two&#x27;s complement integer|Workbook Published/WordFormatType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|NATIVE|NATIVE|NATIVE|-|Word format is non-standard but follows the rules of the file&#x27;s format specification and is deduced from context|Workbook Published/WordFormatType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|UCS2|UCS2|UCS-2|-|Universal character of 2 bytes|Workbook Published/WordFormatType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|UINT|UINT|UINT|-|Unsigned integer|Workbook Published/WordFormatType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|UTF16|UTF16|UTF-16|-|Unicode character of 2 or 4 bytes|Workbook Published/WordFormatType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|UTF32|UTF32|UTF-32|-|Unicode character of 4 bytes|Workbook Published/WordFormatType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|UTF8|UTF8|UTF-8|-|Unicode character of 1-4 bytes|Workbook Published/WordFormatType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
 
 
  
@@ -117,28 +147,23 @@ Reference data for primitive data format types which describe the computer inter
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
 | Referred to by | [AbstractVectorHeaderMapping.1.0.0](../abstract/AbstractVectorHeaderMapping.1.0.0.md) | VectorHeaderMapping[].WordFormat | many (as array) |  |
-| Referred to by | [DenormalizationAndCounterConfiguration.1.0.0](DenormalizationAndCounterConfiguration.1.0.0.md) | Configurations[].PrioritizedIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [SeismicTraceData.1.0.0](../work-product-component/SeismicTraceData.1.0.0.md) | WordFormat | one |  |
 | Referred to by | [SeismicTraceData.1.1.0](../work-product-component/SeismicTraceData.1.1.0.md) | WordFormat | one |  |
 | Referred to by | [SeismicTraceData.1.2.0](../work-product-component/SeismicTraceData.1.2.0.md) | WordFormat | one |  |
+| Referred to by | [SeismicTraceData.1.3.0](../work-product-component/SeismicTraceData.1.3.0.md) | WordFormat | one |  |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
-# E-R Diagram WordFormatType
- 
-![WordFormatType.1.0.0](../_diagrams/reference-data/WordFormatType.1.0.0.png)
- 
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
- 
+
 # About the Report
- 
+
 The report presents the un-wrapped schema, i.e. any schema fragment inclusions are chased and included. The nested structure of the schema is represented by a "." notation. Example:
 ```
 {
@@ -149,13 +174,13 @@ The report presents the un-wrapped schema, i.e. any schema fragment inclusions a
 ```
 This results into the "Cumulative Name" `PropertyBlock.NestedProperty`.
 The documentation of the `PropertyBlock` object will appear in _italic_.
- 
+
 DEPRECATED properties or sub-structures are marked with ~~strike through text~~.
- 
+
 Arrays are indicated in "Cumulative Name" by `[]`.
- 
+
 In some places the schema uses the `oneOf` JSON schema keyword. The array members represent schema options or alternatives. Only one option is realized in a specific record. For the documentation the alternatives are listed in the "Parent Type" column with the `oneOf[n]` label; "n" represents the running number of the option in the `oneOf` array.
- 
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

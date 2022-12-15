@@ -1,0 +1,50 @@
+{
+  "x-osdu-review-status": "Accepted",
+  "x-osdu-governance-model": "LOCAL",
+  "x-osdu-governance-authorities": [
+    "OSDU"
+  ],
+  "$id": "https://schema.osdu.opengroup.org/json/reference-data/SchemaUpgradeChain.1.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "SchemaUpgradeChain",
+  "description": "Given a kind (via the Code/id), list the SchemaUpgradeSpecification ids, to which upgrade specifications exist and list the source kinds, which can ultimately be upgraded to the current (target) kind.",
+  "type": "object",
+  "x-osdu-virtual-properties": {
+    "data.VirtualProperties.DefaultName": {
+      "type": "string",
+      "priority": [
+        {
+          "path": "data.Name"
+        }
+      ]
+    }
+  },
+  "allOf": [
+    {
+      "$ref": "../abstract/AbstractReferenceType.1.0.0.json"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "SourceKinds": {
+          "type": "array",
+          "title": "Source Kinds",
+          "description": "The list of schema IDs, aka. `kind`, which can be schema-upgraded to the kind specified in `data.Code`.",
+          "items": {
+            "pattern": "^[\\w\\-\\.]+:[\\w\\-\\.]+:[\\w\\-\\.]+:[0-9]+.[0-9]+.[0-9]+$",
+            "type": "string"
+          }
+        },
+        "SchemaUpgradeSpecificationIDs": {
+          "type": "array",
+          "title": "Schema Upgrade Specification IDs",
+          "description": "The schema upgrade specification IDs, to which this kind (given in `data.Code`) can be upgraded to.",
+          "items": {
+            "type": "string",
+            "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-SchemaUpgradeSpecification:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+          }
+        }
+      }
+    }
+  ]
+}

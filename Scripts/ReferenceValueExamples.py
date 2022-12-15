@@ -6,9 +6,9 @@ from Scripts.Utility import Utility
 
 class ReferenceValueExamples(object):
     INITIALIZED = False
-    EXAMPLE = dict()
-    UOM = dict()
-    UQ = dict()
+    EXAMPLE = {}
+    UOM = {}
+    UQ = {}
 
     def __init__(self):
         pass  # static
@@ -29,6 +29,9 @@ class ReferenceValueExamples(object):
             for item in values:
                 if item.get(Constants.SYS_DATA, {}).get('Code', '') == deterministic:
                     return ReferenceValueExamples.__treat_id(item)
+        for i, item in enumerate(values):
+            if not item.get(Constants.SYS_DATA, {}).get(Constants.INACTIVE_INDICATOR, False):
+                return ReferenceValueExamples.__treat_id(values[i])
         return ReferenceValueExamples.__treat_id(values[0])  # take the first
 
     @staticmethod
@@ -50,9 +53,10 @@ class ReferenceValueExamples(object):
         all_files = Utility.find_files(directory_parts=None, root=path, search_expression='*.json')
         files = ['', '']
         for file in all_files:
-            if 'UnitQuantity' in file:
+            base_name = os.path.basename(file)
+            if 'UnitQuantity' in base_name and base_name.count('.') == 4:  # e.g. UnitQuantity.1.2.3.json
                 files[0] = file
-            elif 'UnitOfMeasure' in file:
+            elif 'UnitOfMeasure' in base_name and base_name.count('.') == 4:  # e.g. UnitOfMeasure.3.4.12.json
                 files[1] = file
             else:
                 files.append(file)
@@ -65,6 +69,8 @@ class ReferenceValueExamples(object):
 
     @staticmethod
     def __parse_one_file(file: str):
+        if not file:  # if the expected UnitQuantity.i.j.k.json or UnitOfMeasure.i.j.k.json are not found
+            return  # give up
         et = os.path.basename(file).split('.')[0]
         manifest = Utility.load_json(file)
         if manifest and Constants.MANIFEST_REF_DATA in manifest:
@@ -86,12 +92,14 @@ class ReferenceValueExamples(object):
     @staticmethod
     def __built_uq_references(et: str, item: dict, iid: str):
         if et == 'UnitQuantity':
-            ReferenceValueExamples.EXAMPLE[et]['default'] = iid
-            dim = item.get(Constants.SYS_DATA, dict()).get('UnitDimension')
-            uqs = ReferenceValueExamples.UQ.get(dim, dict())
-            name = item.get(Constants.SYS_DATA, dict()).get('Name', 'Error')
+            code = item.get(Constants.SYS_DATA, {}).get('Code', 'Error')
+            if 'default' not in ReferenceValueExamples.EXAMPLE[et] and code == 'length':
+                ReferenceValueExamples.EXAMPLE[et]['default'] = iid
+            dim = item.get(Constants.SYS_DATA, {}).get('UnitDimension')
+            uqs = ReferenceValueExamples.UQ.get(dim, {})
+            name = item.get(Constants.SYS_DATA, {}).get('Name', 'Error')
             if name not in uqs:
-                uqs[name] = item.get(Constants.SYS_DATA, dict()).get('BaseForConversion', 'Error')
+                uqs[name] = item.get(Constants.SYS_DATA, {}).get('BaseForConversion', 'Error')
             ReferenceValueExamples.UQ[dim] = uqs
 
     @staticmethod
@@ -100,11 +108,11 @@ class ReferenceValueExamples(object):
         for dim, uqs in ReferenceValueExamples.UQ.items():
             for uq, unit_code in uqs.items():
                 for item in items:
-                    code = item.get(Constants.SYS_DATA, dict()).get('Code')
+                    code = item.get(Constants.SYS_DATA, {}).get('Code')
                     if code == unit_code:
                         iid = item.get(Constants.SYS_ID).replace(Constants.MANIFEST_SRN_NAMESPACE,
                                                                  Constants.SRN_NAMESPACE_PREFIX)
-                        pr = item.get(Constants.SYS_DATA, dict()).get('PersistableReference')
+                        pr = item.get(Constants.SYS_DATA, {}).get('PersistableReference')
                         ReferenceValueExamples.UOM[uq] = {Constants.SYS_ID: iid,
                                                           'persistableReference': pr,
                                                           'name': code}

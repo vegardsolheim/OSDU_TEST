@@ -9,6 +9,8 @@ A representation of the surface positions for each subsurface node in a set of p
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Supported formats: `P6/11`, `csv`
+* **Superseded by** &rarr; [`osdu:wks:work-product-component--SeismicBinGrid:1.1.0`](SeismicBinGrid.1.1.0.md)
+* **Migration Guide (M15)** [`osdu:wks:work-product-component--SeismicBinGrid:1.0.0` &rarr; `osdu:wks:work-product-component--SeismicBinGrid:1.1.0`](../../Guides/MigrationGuides/M15/SeismicBinGrid.1.0.0.md)
 * Link to &rarr; [Authoring Schema SeismicBinGrid.1.0.0.json](../../Authoring/work-product-component/SeismicBinGrid.1.0.0.json)
 * Link to &rarr; [Generated Schema SeismicBinGrid.1.0.0.json](../../Generated/work-product-component/SeismicBinGrid.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource SeismicBinGrid.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//work-product-component/SeismicBinGrid.1.0.0.json)
@@ -16,6 +18,36 @@ A representation of the surface positions for each subsurface node in a set of p
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams SeismicBinGrid
+
+
+## Outgoing Relationships for SeismicBinGrid
+
+![SeismicBinGrid](../_diagrams/work-product-component/SeismicBinGrid.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## SeismicBinGrid Referenced by other Entities
+
+![SeismicBinGrid](../_diagrams/work-product-component/SeismicBinGrid.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# SeismicBinGrid Properties
+
 ## 1. Table of SeismicBinGrid System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -197,6 +229,8 @@ A representation of the surface positions for each subsurface node in a set of p
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
+| Referred to by | [AbstractWPCActivity.1.1.0](../abstract/AbstractWPCActivity.1.1.0.md) | ParentActivityID | one | Untyped relationship |
+| Referred to by | [AbstractWPCActivity.1.1.0](../abstract/AbstractWPCActivity.1.1.0.md) | PriorActivityIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [DataQuality.1.0.0](DataQuality.1.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.1.0](DataQuality.1.1.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [FaultSystem.1.0.0](FaultSystem.1.0.0.md) | BinGridID | one |  |
@@ -205,6 +239,7 @@ A representation of the surface positions for each subsurface node in a set of p
 | Referred to by | [GenericImage.1.0.0](GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](GeoReferencedImage.1.0.0.md) | SharedBinGridID | one |  |
 | Referred to by | [GeoReferencedImage.1.0.0](GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
+| Referred to by | [GeoReferencedImage.1.1.0](GeoReferencedImage.1.1.0.md) | SharedBinGridID | one |  |
 | Referred to by | [PersistedCollection.1.0.0](PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [ProcessedInSAR.1.0.0](ProcessedInSAR.1.0.0.md) | RawInSARID | one | Untyped relationship |
 | Referred to by | [Seismic3DInterpretationSet.1.0.0](../master-data/Seismic3DInterpretationSet.1.0.0.md) | SeismicBinGridID | one |  |
@@ -216,6 +251,7 @@ A representation of the surface positions for each subsurface node in a set of p
 | Referred to by | [SeismicTraceData.1.0.0](SeismicTraceData.1.0.0.md) | BinGridID | one |  |
 | Referred to by | [SeismicTraceData.1.1.0](SeismicTraceData.1.1.0.md) | BinGridID | one |  |
 | Referred to by | [SeismicTraceData.1.2.0](SeismicTraceData.1.2.0.md) | BinGridID | one |  |
+| Referred to by | [SeismicTraceData.1.3.0](SeismicTraceData.1.3.0.md) | BinGridID | one |  |
 | Referred to by | [SubRepresentation.1.0.0](SubRepresentation.1.0.0.md) | SupportingRepresentationIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [VelocityModeling.1.0.0](VelocityModeling.1.0.0.md) | BinGridID | one |  |
 | Referred to by | [VelocityModeling.1.1.0](VelocityModeling.1.1.0.md) | BinGridID | one |  |
@@ -223,17 +259,9 @@ A representation of the surface positions for each subsurface node in a set of p
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
-# E-R Diagram SeismicBinGrid
- 
-![SeismicBinGrid.1.0.0](../_diagrams/work-product-component/SeismicBinGrid.1.0.0.png)
- 
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
- 
+
 # About the Report
- 
+
 The report presents the un-wrapped schema, i.e. any schema fragment inclusions are chased and included. The nested structure of the schema is represented by a "." notation. Example:
 ```
 {
@@ -244,13 +272,13 @@ The report presents the un-wrapped schema, i.e. any schema fragment inclusions a
 ```
 This results into the "Cumulative Name" `PropertyBlock.NestedProperty`.
 The documentation of the `PropertyBlock` object will appear in _italic_.
- 
+
 DEPRECATED properties or sub-structures are marked with ~~strike through text~~.
- 
+
 Arrays are indicated in "Cumulative Name" by `[]`.
- 
+
 In some places the schema uses the `oneOf` JSON schema keyword. The array members represent schema options or alternatives. Only one option is realized in a specific record. For the documentation the alternatives are listed in the "Parent Type" column with the `oneOf[n]` label; "n" represents the running number of the option in the `oneOf` array.
- 
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

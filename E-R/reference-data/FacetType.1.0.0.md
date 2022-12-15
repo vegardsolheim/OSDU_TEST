@@ -17,6 +17,36 @@ Enumerations of the type of qualifier that applies to a property type to provide
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams FacetType
+
+
+## Outgoing Relationships for FacetType
+
+![FacetType](../_diagrams/reference-data/FacetType.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## FacetType Referenced by other Entities
+
+![FacetType](../_diagrams/reference-data/FacetType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# FacetType Properties
+
 ## 1. Table of FacetType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -102,14 +132,14 @@ Enumerations of the type of qualifier that applies to a property type to provide
 * The table below shows all 6 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--FacetType:`|Code|Name|Description|AttributionAuthority|AttributionPublication|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|-----|
-|conditions|conditions|conditions|Indicates condition of how the property was acquired (surface or reservoir conditions)|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Published/FacetType.1.0.0.xlsx; commit SHA a4c25dd2.|2022-01-07T07:56:27+00:00|
-|direction|direction|direction|Indicates that the property is directional. Common values are X, Y, or Z for vectors; I, J, or K for properties on a grid; or tensorial coordinates, e.g., XX or IJ. For example, vertical permeability vs. horizontal permeability.|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Published/FacetType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
-|netgross|netgross|netgross|Indicates that the property is of kind net or gross, i.e., indicates that the spatial support of a property is averaged only over the net rock or all of the rock.|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Published/FacetType.1.0.0.xlsx; commit SHA 6e6316e6.|2022-01-14T08:01:38+01:00|
-|qualifier|qualifier|qualifier|Used to capture any other context not covered by the other facet types listed here.|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Published/FacetType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
-|statistics|statistics|statistics|Indicates values such as minimum, maximum, average, etc.|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Published/FacetType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
-|what|what|what|Indicates the element that is measured, for example, the concentration of a mineral.|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Published/FacetType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
+|`id` with prefix `namespace:reference-data--FacetType:`|Code|Name|Alias|Description|AttributionAuthority|AttributionPublication|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|conditions|conditions|conditions|-|Indicates condition of how the property was acquired (surface or reservoir conditions)|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Published/FacetType.1.0.0.xlsx; commit SHA a4c25dd2.|2022-01-07T07:56:27+00:00|
+|direction|direction|direction|-|Indicates that the property is directional. Common values are X, Y, or Z for vectors; I, J, or K for properties on a grid; or tensorial coordinates, e.g., XX or IJ. For example, vertical permeability vs. horizontal permeability.|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Published/FacetType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
+|netgross|netgross|netgross|-|Indicates that the property is of kind net or gross, i.e., indicates that the spatial support of a property is averaged only over the net rock or all of the rock.|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Published/FacetType.1.0.0.xlsx; commit SHA 6e6316e6.|2022-01-14T08:01:38+01:00|
+|qualifier|qualifier|qualifier|-|Used to capture any other context not covered by the other facet types listed here.|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Published/FacetType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
+|statistics|statistics|statistics|-|Indicates values such as minimum, maximum, average, etc.|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Published/FacetType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
+|what|what|what|-|Indicates the element that is measured, for example, the concentration of a mineral.|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Published/FacetType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
 
 
  
@@ -121,24 +151,18 @@ Enumerations of the type of qualifier that applies to a property type to provide
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractFacet.1.0.0](../abstract/AbstractFacet.1.0.0.md) | FacetTypeID | one |  |
-| Referred to by | [DenormalizationAndCounterConfiguration.1.0.0](DenormalizationAndCounterConfiguration.1.0.0.md) | Configurations[].PrioritizedIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
-# E-R Diagram FacetType
- 
-![FacetType.1.0.0](../_diagrams/reference-data/FacetType.1.0.0.png)
- 
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
- 
+
 # About the Report
- 
+
 The report presents the un-wrapped schema, i.e. any schema fragment inclusions are chased and included. The nested structure of the schema is represented by a "." notation. Example:
 ```
 {
@@ -149,13 +173,13 @@ The report presents the un-wrapped schema, i.e. any schema fragment inclusions a
 ```
 This results into the "Cumulative Name" `PropertyBlock.NestedProperty`.
 The documentation of the `PropertyBlock` object will appear in _italic_.
- 
+
 DEPRECATED properties or sub-structures are marked with ~~strike through text~~.
- 
+
 Arrays are indicated in "Cumulative Name" by `[]`.
- 
+
 In some places the schema uses the `oneOf` JSON schema keyword. The array members represent schema options or alternatives. Only one option is realized in a specific record. For the documentation the alternatives are listed in the "Parent Type" column with the `oneOf[n]` label; "n" represents the running number of the option in the `oneOf` array.
- 
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

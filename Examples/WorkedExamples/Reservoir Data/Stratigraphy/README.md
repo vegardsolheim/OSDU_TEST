@@ -142,7 +142,7 @@ with the intention to create a columns of non-overlapping intervals. Typically, 
     "ColumnStratigraphicHorizonBaseID": "partition-id:work-product-component--HorizonInterpretation:Top-Sola-:",
     "GeoContexts": [
       {
-        "BasinID": "partition-id:master-data--Field:Gudrun:",
+        "FieldID": "partition-id:master-data--Field:Gudrun:",
         "GeoTypeID": "Field"
       }
     ],
@@ -245,7 +245,7 @@ Note: The SubSeaMeasured depth values are faked simulating a near vertical wellb
         "MarkerID": "a2be6ed2-c5dd-4d79-8bc7-a216ca133603",
         "MarkerMeasuredDepth": 4607.0,
         "MarkerSubSeaVerticalDepth": 4588.84,
-        "MarkerTypeID": "partition-id:reference-data--MarkerType:LithoStratigraphy:",
+        "MarkerTypeID": "partition-id:reference-data--MarkerType:Lithostratigraphy:",
         "FeatureTypeID": "partition-id:reference-data--FeatureType:Top:",
         "FeatureName": "Hugin",
         "InterpretationID": "partition-id:work-product-component--HorizonInterpretation:Top-Hugin-:"

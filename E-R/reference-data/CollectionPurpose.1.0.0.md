@@ -17,6 +17,36 @@ A governed purpose code for collections, e.g. 'Flow simulation output properties
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams CollectionPurpose
+
+
+## Outgoing Relationships for CollectionPurpose
+
+![CollectionPurpose](../_diagrams/reference-data/CollectionPurpose.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## CollectionPurpose Referenced by other Entities
+
+![CollectionPurpose](../_diagrams/reference-data/CollectionPurpose.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# CollectionPurpose Properties
+
 ## 1. Table of CollectionPurpose System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -102,13 +132,13 @@ A governed purpose code for collections, e.g. 'Flow simulation output properties
 * The table below shows all 5 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--CollectionPurpose:`|Code|Name|Description|AttributionAuthority|Source|CommitDate|AttributionPublication|
-|-----|-----|-----|-----|-----|-----|-----|-----|
-|Folder|Folder|Folder|A collection which a human being has created to arbitrarily differentiate some data especially in a UI tree view of its data.|Energistics|Workbook Published/CollectionPurpose.1.0.0.xlsx; commit SHA 5ce162db.|2021-07-06T16:02:04+00:00|From RESQML 2.2 Data Exchange format|
-|Project|Project |Project |A Project generally contains one to multiple collections. A Project is often the highest hierarchical level of collections.|OSDU|Workbook Published/CollectionPurpose.1.0.0.xlsx; commit SHA 5ce162db.|2021-07-06T16:02:04+00:00|-|
-|Realization|Realization|Realization|A collection of members within a case representing a given parameter combination.|Energistics|Workbook Published/CollectionPurpose.1.0.0.xlsx; commit SHA 5ce162db.|2021-07-06T16:02:04+00:00|From RESQML 2.2 Data Exchange format|
-|Scenario|Scenario|Scenario|A collection containing members of scenario, which is a group of realizations, often based on multiple hypothesis. A scenario may be modelled all the way to one or multiple cases (that differ in the values drawn from the same statistical distributions of parameters). |Energistics|Workbook Published/CollectionPurpose.1.0.0.xlsx; commit SHA 5ce162db.|2021-07-06T16:02:04+00:00|From RESQML 2.2 Data Exchange format|
-|Study|Study|Study|A collection containing members of a same analysis context.|Energistics|Workbook Published/CollectionPurpose.1.0.0.xlsx; commit SHA 5ce162db.|2021-07-06T16:02:04+00:00|From RESQML 2.2 Data Exchange format|
+|`id` with prefix `namespace:reference-data--CollectionPurpose:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|AttributionPublication|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|Folder|Folder|Folder|-|A collection which a human being has created to arbitrarily differentiate some data especially in a UI tree view of its data.|Energistics|Workbook Published/CollectionPurpose.1.0.0.xlsx; commit SHA 5ce162db.|2021-07-06T16:02:04+00:00|From RESQML 2.2 Data Exchange format|
+|Project|Project|Project|-|A Project generally contains one to multiple collections. A Project is often the highest hierarchical level of collections.|OSDU|Workbook Published/CollectionPurpose.1.0.0.xlsx; commit SHA 5ce162db.|2021-07-06T16:02:04+00:00|-|
+|Realization|Realization|Realization|-|A collection of members within a case representing a given parameter combination.|Energistics|Workbook Published/CollectionPurpose.1.0.0.xlsx; commit SHA 5ce162db.|2021-07-06T16:02:04+00:00|From RESQML 2.2 Data Exchange format|
+|Scenario|Scenario|Scenario|-|A collection containing members of scenario, which is a group of realizations, often based on multiple hypothesis. A scenario may be modelled all the way to one or multiple cases (that differ in the values drawn from the same statistical distributions of parameters).|Energistics|Workbook Published/CollectionPurpose.1.0.0.xlsx; commit SHA 5ce162db.|2021-07-06T16:02:04+00:00|From RESQML 2.2 Data Exchange format|
+|Study|Study|Study|-|A collection containing members of a same analysis context.|Energistics|Workbook Published/CollectionPurpose.1.0.0.xlsx; commit SHA 5ce162db.|2021-07-06T16:02:04+00:00|From RESQML 2.2 Data Exchange format|
 
 
  
@@ -119,7 +149,9 @@ A governed purpose code for collections, e.g. 'Flow simulation output properties
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
-| Referred to by | [DenormalizationAndCounterConfiguration.1.0.0](DenormalizationAndCounterConfiguration.1.0.0.md) | Configurations[].PrioritizedIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
@@ -127,17 +159,9 @@ A governed purpose code for collections, e.g. 'Flow simulation output properties
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
-# E-R Diagram CollectionPurpose
- 
-![CollectionPurpose.1.0.0](../_diagrams/reference-data/CollectionPurpose.1.0.0.png)
- 
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
- 
+
 # About the Report
- 
+
 The report presents the un-wrapped schema, i.e. any schema fragment inclusions are chased and included. The nested structure of the schema is represented by a "." notation. Example:
 ```
 {
@@ -148,13 +172,13 @@ The report presents the un-wrapped schema, i.e. any schema fragment inclusions a
 ```
 This results into the "Cumulative Name" `PropertyBlock.NestedProperty`.
 The documentation of the `PropertyBlock` object will appear in _italic_.
- 
+
 DEPRECATED properties or sub-structures are marked with ~~strike through text~~.
- 
+
 Arrays are indicated in "Cumulative Name" by `[]`.
- 
+
 In some places the schema uses the `oneOf` JSON schema keyword. The array members represent schema options or alternatives. Only one option is realized in a specific record. For the documentation the alternatives are listed in the "Parent Type" column with the `oneOf[n]` label; "n" represents the running number of the option in the `oneOf` array.
- 
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

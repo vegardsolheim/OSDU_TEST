@@ -16,6 +16,36 @@ Used to describe the type of encoding formats.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams EncodingFormatType
+
+
+## Outgoing Relationships for EncodingFormatType
+
+![EncodingFormatType](../_diagrams/reference-data/EncodingFormatType.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## EncodingFormatType Referenced by other Entities
+
+![EncodingFormatType](../_diagrams/reference-data/EncodingFormatType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# EncodingFormatType Properties
+
 ## 1. Table of EncodingFormatType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -92,18 +122,18 @@ Used to describe the type of encoding formats.
 * The table below shows all 10 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--EncodingFormatType:`|Code|Name|NameAlias[].AliasName|Description|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|application%2Fgeo%2Bjson|application/geo+json|application/geo+json|GeoJSON|GeoJSON is an open standard format designed for representing simple geographical features, along with their non-spatial attributes. It is based on the JSON format.|geojson.org|https://datatracker.ietf.org/doc/html/rfc7946|RFC 7946, August 2016 (with errata)|Workbook Published/EncodingFormatType.1.0.0.xlsx; commit SHA 2a4694e4.|2021-08-16T07:46:09+02:00|
-|application%2Fpdf|application/pdf|application/pdf|pdf, <br>PDF|Media type for portable document format (PDF).|IANA|https://www.rfc-editor.org/rfc/rfc8118.html|RFC 8118, March 2017|Workbook Published/EncodingFormatType.1.0.0.xlsx; commit SHA 2a4694e4.|2021-08-16T07:46:09+02:00|
-|application%2Fvnd.openxmlformats-officedocument.spreadsheetml.sheet|application/vnd.openxmlformats-officedocument.spreadsheetml.sheet|application/vnd.openxmlformats-officedocument.spreadsheetml.sheet|XLSX|Excel or OpenOffice spreadsheets.|IANA|https://www.iana.org/assignments/media-types/application/vnd.openxmlformats-officedocument.spreadsheetml.sheet|MURATA Makoto, 2011-03-16|Workbook Published/EncodingFormatType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|image%2Fjpeg|image/jpeg|image/jpeg|jpg, <br>JPG, <br>jpeg, <br>JPEG, <br>jif, <br>JIF|Media type (previously mime type) for JPEG images.|IANA|https://www.rfc-editor.org/rfc/rfc2046.html|RFC 2046, November 1996|Workbook Published/EncodingFormatType.1.0.0.xlsx; commit SHA 2a4694e4.|2021-08-16T07:46:09+02:00|
-|image%2Fpng|image/png|image/png|png, <br>PNG|Media type for portable network graphic images.|W3C|https://www.w3.org/TR/PNG/#A-Media-type|PNG Specification W3C, Recommendation 10 November 2003|Workbook Published/EncodingFormatType.1.0.0.xlsx; commit SHA 2a4694e4.|2021-08-16T07:46:09+02:00|
-|image%2Ftiff|image/tiff|image/tiff|tif, <br>tiff, <br>TIF, <br>TIFF|Media type for TIFF (Tag Image File Format) Revision 6.0 is defined in detail by  Adobe.  The documentation can be obtained from Adobe at http://partners.adobe.com/asn/developer/PDFS/TN/TIFF6.pdf.|IANA|https://www.rfc-editor.org/rfc/rfc3302.html|RFC 3302, September 2002|Workbook Published/EncodingFormatType.1.0.0.xlsx; commit SHA 2a4694e4.|2021-08-16T07:46:09+02:00|
-|text%2Fcsv|text/csv|text/csv|CSV|Text with comma-separated values.|IANA|https://tools.ietf.org/html/rfc4180|RFC 4180, October 2005|Workbook Published/EncodingFormatType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|text%2Fmarkdown|text/markdown|text/markdown|MD|Text as markdown.|-|https://tools.ietf.org/html/rfc7763|RFC 7763, March 2016|Workbook Published/EncodingFormatType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|text%2Fxml|text/xml|text/xml|XML|Text as Extensible Markup Language (XML).|-|https://tools.ietf.org/html/rfc7303|RFC 7303, July 2014|Workbook Published/EncodingFormatType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|x-gis%2Fx-shapefile|x-gis/x-shapefile|x-gis/x-shapefile|shapefile|The media type for Esri shapefiles, a vector data format for geographic information systems.|Esri|https://www.esri.com/content/dam/esrisites/sitecore-archive/Files/Pdfs/library/whitepapers/pdfs/shapefile.pdf|ESRI Shapefile Technical Description, July 1998|Workbook Published/EncodingFormatType.1.0.0.xlsx; commit SHA 2a4694e4.|2021-08-16T07:46:09+02:00|
+|`id` with prefix `namespace:reference-data--EncodingFormatType:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|application%2Fgeo%2Bjson|application/geo+json|application/geo+json|-|GeoJSON is an open standard format designed for representing simple geographical features, along with their non-spatial attributes. It is based on the JSON format.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"GeoJSON"<br>&nbsp;&nbsp;}<br>]|geojson.org|https://datatracker.ietf.org/doc/html/rfc7946|RFC 7946, August 2016 (with errata)|Workbook Published/EncodingFormatType.1.0.0.xlsx; commit SHA 2a4694e4.|2021-08-16T07:46:09+02:00|
+|application%2Fpdf|application/pdf|application/pdf|-|Media type for portable document format (PDF).|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"pdf"<br>&nbsp;&nbsp;},<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"PDF"<br>&nbsp;&nbsp;}<br>]|IANA|https://www.rfc-editor.org/rfc/rfc8118.html|RFC 8118, March 2017|Workbook Published/EncodingFormatType.1.0.0.xlsx; commit SHA 2a4694e4.|2021-08-16T07:46:09+02:00|
+|application%2Fvnd.openxmlformats-officedocument.spreadsheetml.sheet|application/vnd.openxmlformats-officedocument.spreadsheetml.sheet|application/vnd.openxmlformats-officedocument.spreadsheetml.sheet|-|Excel or OpenOffice spreadsheets.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"XLSX"<br>&nbsp;&nbsp;}<br>]|IANA|https://www.iana.org/assignments/media-types/application/vnd.openxmlformats-officedocument.spreadsheetml.sheet|MURATA Makoto, 2011-03-16|Workbook Published/EncodingFormatType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|image%2Fjpeg|image/jpeg|image/jpeg|-|Media type (previously mime type) for JPEG images.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"jpg"<br>&nbsp;&nbsp;},<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"JPG"<br>&nbsp;&nbsp;},<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"jpeg"<br>&nbsp;&nbsp;},<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"JPEG"<br>&nbsp;&nbsp;},<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"jif"<br>&nbsp;&nbsp;},<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"JIF"<br>&nbsp;&nbsp;}<br>]|IANA|https://www.rfc-editor.org/rfc/rfc2046.html|RFC 2046, November 1996|Workbook Published/EncodingFormatType.1.0.0.xlsx; commit SHA 2a4694e4.|2021-08-16T07:46:09+02:00|
+|image%2Fpng|image/png|image/png|-|Media type for portable network graphic images.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"png"<br>&nbsp;&nbsp;},<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"PNG"<br>&nbsp;&nbsp;}<br>]|W3C|https://www.w3.org/TR/PNG/#A-Media-type|PNG Specification W3C, Recommendation 10 November 2003|Workbook Published/EncodingFormatType.1.0.0.xlsx; commit SHA 2a4694e4.|2021-08-16T07:46:09+02:00|
+|image%2Ftiff|image/tiff|image/tiff|-|Media type for TIFF (Tag Image File Format) Revision 6.0 is defined in detail by  Adobe.  The documentation can be obtained from Adobe at http://partners.adobe.com/asn/developer/PDFS/TN/TIFF6.pdf.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"tif"<br>&nbsp;&nbsp;},<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"tiff"<br>&nbsp;&nbsp;},<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"TIF"<br>&nbsp;&nbsp;},<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"TIFF"<br>&nbsp;&nbsp;}<br>]|IANA|https://www.rfc-editor.org/rfc/rfc3302.html|RFC 3302, September 2002|Workbook Published/EncodingFormatType.1.0.0.xlsx; commit SHA 2a4694e4.|2021-08-16T07:46:09+02:00|
+|text%2Fcsv|text/csv|text/csv|-|Text with comma-separated values.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"CSV"<br>&nbsp;&nbsp;}<br>]|IANA|https://tools.ietf.org/html/rfc4180|RFC 4180, October 2005|Workbook Published/EncodingFormatType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|text%2Fmarkdown|text/markdown|text/markdown|-|Text as markdown.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"MD"<br>&nbsp;&nbsp;}<br>]|-|https://tools.ietf.org/html/rfc7763|RFC 7763, March 2016|Workbook Published/EncodingFormatType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|text%2Fxml|text/xml|text/xml|-|Text as Extensible Markup Language (XML).|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"XML"<br>&nbsp;&nbsp;}<br>]|-|https://tools.ietf.org/html/rfc7303|RFC 7303, July 2014|Workbook Published/EncodingFormatType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|x-gis%2Fx-shapefile|x-gis/x-shapefile|x-gis/x-shapefile|-|The media type for Esri shapefiles, a vector data format for geographic information systems.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"shapefile"<br>&nbsp;&nbsp;}<br>]|Esri|https://www.esri.com/content/dam/esrisites/sitecore-archive/Files/Pdfs/library/whitepapers/pdfs/shapefile.pdf|ESRI Shapefile Technical Description, July 1998|Workbook Published/EncodingFormatType.1.0.0.xlsx; commit SHA 2a4694e4.|2021-08-16T07:46:09+02:00|
 
 
  
@@ -116,7 +146,9 @@ Used to describe the type of encoding formats.
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractDataset.1.0.0](../abstract/AbstractDataset.1.0.0.md) | EncodingFormatTypeID | one |  |
 | Referred to by | [AbstractFileSourceInfo.1.0.0](../abstract/AbstractFileSourceInfo.1.0.0.md) | EncodingFormatTypeID | one |  |
-| Referred to by | [DenormalizationAndCounterConfiguration.1.0.0](DenormalizationAndCounterConfiguration.1.0.0.md) | Configurations[].PrioritizedIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericDataset.1.0.0](../manifest/GenericDataset.1.0.0.md) | EncodingFormatTypeID | one |  |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
@@ -124,17 +156,9 @@ Used to describe the type of encoding formats.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
-# E-R Diagram EncodingFormatType
- 
-![EncodingFormatType.1.0.0](../_diagrams/reference-data/EncodingFormatType.1.0.0.png)
- 
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
- 
+
 # About the Report
- 
+
 The report presents the un-wrapped schema, i.e. any schema fragment inclusions are chased and included. The nested structure of the schema is represented by a "." notation. Example:
 ```
 {
@@ -145,13 +169,13 @@ The report presents the un-wrapped schema, i.e. any schema fragment inclusions a
 ```
 This results into the "Cumulative Name" `PropertyBlock.NestedProperty`.
 The documentation of the `PropertyBlock` object will appear in _italic_.
- 
+
 DEPRECATED properties or sub-structures are marked with ~~strike through text~~.
- 
+
 Arrays are indicated in "Cumulative Name" by `[]`.
- 
+
 In some places the schema uses the `oneOf` JSON schema keyword. The array members represent schema options or alternatives. Only one option is realized in a specific record. For the documentation the alternatives are listed in the "Parent Type" column with the `oneOf[n]` label; "n" represents the running number of the option in the `oneOf` array.
- 
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

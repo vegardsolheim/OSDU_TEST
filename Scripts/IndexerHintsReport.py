@@ -3,6 +3,7 @@ import pathlib
 from typing import Union
 
 from Scripts.Constants import Constants
+from Scripts.Utility import Utility
 from Scripts.Logger import Logger
 from Scripts.EntityTypeToMarkdown import EntityTypeToMarkdown
 
@@ -10,10 +11,12 @@ from Scripts.EntityTypeToMarkdown import EntityTypeToMarkdown
 class IndexerHintsReport(object):
     __FMT = '|{}|'
     HINTS = {}
+    MODES = {}
 
     @staticmethod
     def reset():
         IndexerHintsReport.HINTS = {}
+        IndexerHintsReport.MODES = {}
 
     def __init__(self):
         pass  # all static
@@ -26,12 +29,15 @@ class IndexerHintsReport(object):
             ih = 'object (default)'
         else:
             ih = indexer_hint.get(Constants.TYPE, 'Incorrect indexer hint')
-        if comment == '':
+        if not comment:
             comment = '-'
         record = IndexerHintsReport.__FMT.format('|'.join([kind, ck, ih, comment]))
         if kind not in IndexerHintsReport.HINTS:
             IndexerHintsReport.HINTS[kind] = []
         IndexerHintsReport.HINTS[kind].append(record)
+        modes = IndexerHintsReport.MODES.get(kind, {})
+        modes[ck] = ih.split(' ')[0]
+        IndexerHintsReport.MODES[kind] = modes
 
     @staticmethod
     def hint_per_kind_and_cumulative(kind: str, cumulative: str) -> str:
@@ -64,7 +70,7 @@ class IndexerHintsReport(object):
         e_r_path = os.path.dirname(IndexerHintsReport.path())
         for k in sorted(IndexerHintsReport.HINTS.keys()):
             gt_it = k.split(':')[2]
-            et = gt_it.split(Constants.SEPARATOR_UNESCAPED)[-1] + '.' + k.split(':')[-1]
+            et = f'{gt_it.split(Constants.SEPARATOR_UNESCAPED)[-1]}.' + k.split(':')[-1]
             md = et_to_md.find_markdown_for_entity(et)
             if Constants.SEPARATOR_UNESCAPED in k:
                 gt = gt_it.split(Constants.SEPARATOR_UNESCAPED)[0]
@@ -75,18 +81,18 @@ class IndexerHintsReport(object):
             else:
                 gt = 'unknown group-type'
             if gt != last_gt:
-                lines.extend(['', Constants.BACK_TO_TOC, '', '## {}'.format(gt)])
+                lines.extend(['', Constants.BACK_TO_TOC, '', f'## {gt}'])
                 last_gt = gt
                 lines.extend(IndexerHintsReport.__header())
             if md is not None:
                 ref = pathlib.Path(os.path.relpath(md, e_r_path)).as_posix()
-                link = '&rarr; [{}]({})'.format(k, ref)
+                link = f'&rarr; [{k}]({ref})'
                 for r in IndexerHintsReport.HINTS[k]:
                     r = r.replace(k, link)
                     lines.append(r)
             else:
                 et_to_md.set_re_run_flag()
-                Logger.log_error_or_warning('Warning: md-file for {} does not yet exist. Re-run.'.format(k))
+                Logger.log_error_or_warning(f'Warning: md-file for {k} does not yet exist. Re-run.')
         lines.extend(['', Constants.BACK_TO_TOC])
         return lines
 
@@ -95,8 +101,25 @@ class IndexerHintsReport(object):
         return os.path.join(Constants.SCHEMA_ROOT, *Constants.ER_FOLDER, 'IndexerHintsReport.md')
 
     @staticmethod
+    def __json_path() -> str:
+        return os.path.join(Constants.SCHEMA_ROOT, *Constants.ER_FOLDER, 'IndexerHints.json')
+
+    @staticmethod
     def save(e_to_md: EntityTypeToMarkdown):
         path = IndexerHintsReport.path()
         os.makedirs(os.path.dirname(path), exist_ok=True)
-        with open(path, "w", encoding=Constants.UTF8, newline='\n') as text_file:
-            text_file.writelines('\n'.join(IndexerHintsReport.report(e_to_md)))
+        Utility.save_json(IndexerHintsReport.MODES, IndexerHintsReport.__json_path())
+        Utility.save_md(IndexerHintsReport.report(e_to_md), path)
+
+    @staticmethod
+    def get_indexing_mode(kind: str, property_path: str) -> str:
+        if '[]' not in property_path:
+            return 'simple'
+        if not IndexerHintsReport.MODES:
+            IndexerHintsReport.MODES = Utility.load_json(IndexerHintsReport.__json_path())
+        if modes := IndexerHintsReport.MODES.get(kind, {}):
+            r_p = reversed(modes.keys())
+            for path in r_p:
+                if property_path.startswith(path):
+                    return modes[path]
+        return 'object'

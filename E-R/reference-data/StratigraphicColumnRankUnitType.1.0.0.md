@@ -18,6 +18,36 @@ The reference value type defining a column position in a stratigraphic chart, wh
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams StratigraphicColumnRankUnitType
+
+
+## Outgoing Relationships for StratigraphicColumnRankUnitType
+
+![StratigraphicColumnRankUnitType](../_diagrams/reference-data/StratigraphicColumnRankUnitType.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## StratigraphicColumnRankUnitType Referenced by other Entities
+
+![StratigraphicColumnRankUnitType](../_diagrams/reference-data/StratigraphicColumnRankUnitType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# StratigraphicColumnRankUnitType Properties
+
 ## 1. Table of StratigraphicColumnRankUnitType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -105,23 +135,23 @@ The reference value type defining a column position in a stratigraphic chart, wh
 * The table below shows all 15 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--StratigraphicColumnRankUnitType:`|Code|Name|NameAlias[].AliasName|Description|AttributionPublication|Rank|StratigraphicRoleTypeID|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|Biostratigraphic.Unknown|Biostratigraphic.Unknown|Unknown|None|The reference value to be used for unknown Biostratigraphic StratigraphicColumnRankUnitType values.|-|-1|StratigraphicRoleType:Biostratigraphic:|Workbook Published/StratigraphicColumnRankUnitType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Chemostratigraphic.Unknown|Chemostratigraphic.Unknown|Unknown|None|The reference value to be used for unknown Chemostratigraphic StratigraphicColumnRankUnitType values.|-|-1|StratigraphicRoleType:Chemostratigraphic:|Workbook Published/StratigraphicColumnRankUnitType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Chronostratigraphic.Chronozone|Chronostratigraphic.Chronozone|Chronozone|Chron|A chronozone or chron is a unit in chronostratigraphy, defined by events such as geomagnetic reversals (magnetozones), or based on the presence of specific fossils (biozone or biochronozone). According to the International Commission on Stratigraphy, the term &quot;chronozone&quot; refers to the rocks formed during a particular time period, while &quot;chron&quot; refers to that time period|https://en.wikipedia.org/wiki/Chronozone|5|StratigraphicRoleType:Chronostratigraphic:|Workbook Published/StratigraphicColumnRankUnitType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Chronostratigraphic.Eonothem|Chronostratigraphic.Eonothem|Eonothem|Eon|In stratigraphy and geology, an eonothem is the totality of rock strata laid down in the stratigraphic record deposited during a certain eon of the continuous geologic timescale.|https://en.wikipedia.org/wiki/Eonothem|0|StratigraphicRoleType:Chronostratigraphic:|Workbook Published/StratigraphicColumnRankUnitType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Chronostratigraphic.Erathem|Chronostratigraphic.Erathem|Erathem|Era|In stratigraphy, paleontology, geology, and geobiology an erathem is the total stratigraphic unit deposited during a certain corresponding span of time during an era in the geologic timescale.|https://en.wikipedia.org/wiki/Erathem|1|StratigraphicRoleType:Chronostratigraphic:|Workbook Published/StratigraphicColumnRankUnitType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Chronostratigraphic.Series|Chronostratigraphic.Series|Series|Epoch|Series are subdivisions of rock layers based on the age of the rock and formally defined by international conventions of the geological timescale. A series is therefore a sequence of strata defining a chronostratigraphic unit. Series are subdivisions of systems and are themselves divided into stages.|https://en.wikipedia.org/wiki/Series_(stratigraphy)|3|StratigraphicRoleType:Chronostratigraphic:|Workbook Published/StratigraphicColumnRankUnitType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Chronostratigraphic.Stage|Chronostratigraphic.Stage|Stage|Age|In chronostratigraphy, a stage is a succession of rock strata laid down in a single age on the geologic timescale, which usually represents millions of years of deposition. A given stage of rock and the corresponding age of time will by convention have the same name, and the same boundaries.|https://en.wikipedia.org/wiki/Stage_(stratigraphy)|4|StratigraphicRoleType:Chronostratigraphic:|Workbook Published/StratigraphicColumnRankUnitType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Chronostratigraphic.System|Chronostratigraphic.System|System|Period|A system in stratigraphy is a unit of rock layers that were laid down together within the same corresponding geological period. The associated period is a chronological time unit, a part of the geological time scale, while the system is a unit of chronostratigraphy. Systems are unrelated to lithostratigraphy, which subdivides rock layers on their lithology. Systems are subdivisions of erathems and are themselves divided into series and stages.|https://en.wikipedia.org/wiki/System_(stratigraphy)|2|StratigraphicRoleType:Chronostratigraphic:|Workbook Published/StratigraphicColumnRankUnitType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Chronostratigraphic.Unknown|Chronostratigraphic.Unknown|Unknown|None|The reference value to be used for unknown Chronostratigraphic StratigraphicColumnRankUnitType values.|-|-1|StratigraphicRoleType:Chronostratigraphic:|Workbook Published/StratigraphicColumnRankUnitType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Lithostratigraphic.Formation|Lithostratigraphic.Formation|Formation|None|The fundamental unit of lithostratigraphy. A body of rock that is sufficiently distinctive and continuous that it can be mapped. In stratigraphy, a formation is a body of strata of predominantly one type or combination of types; multiple formations form groups, and subdivisions of formations are members.|https://glossary.oilfield.slb.com/en/terms/f/formation|1|StratigraphicRoleType:Lithostratigraphic:|Workbook Published/StratigraphicColumnRankUnitType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Lithostratigraphic.Group|Lithostratigraphic.Group|Group|None|A group is a lithostratigraphic unit, a part of the geologic record preserved in rock strata. Groups are generally divided into individual formations. Groups may sometimes be combined into supergroups.|https://en.wikipedia.org/wiki/Group_(stratigraphy)|0|StratigraphicRoleType:Lithostratigraphic:|Workbook Published/StratigraphicColumnRankUnitType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Lithostratigraphic.Member|Lithostratigraphic.Member|Member|None|A subdivision of a formation (see Lithostratigraphic.Formation)|-|2|StratigraphicRoleType:Lithostratigraphic:|Workbook Published/StratigraphicColumnRankUnitType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Lithostratigraphic.Unknown|Lithostratigraphic.Unknown|Unknown|None|The reference value to be used for unknown Lithostratigraphic StratigraphicColumnRankUnitType values.|-|-1|StratigraphicRoleType:Lithostratigraphic:|Workbook Published/StratigraphicColumnRankUnitType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Magnetostratigraphic.Unknown|Magnetostratigraphic.Unknown|Unknown|None|The reference value to be used for unknown Magnetostratigraphic StratigraphicColumnRankUnitType values.|-|-1|StratigraphicRoleType:Magnetostratigraphic:|Workbook Published/StratigraphicColumnRankUnitType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Seismicstratigraphic.Unknown|Seismicstratigraphic.Unknown|Unknown|None|The reference value to be used for unknown Seismicstratigraphic StratigraphicColumnRankUnitType values.|-|-1|StratigraphicRoleType:Seismicstratigraphic:|Workbook Published/StratigraphicColumnRankUnitType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|`id` with prefix `namespace:reference-data--StratigraphicColumnRankUnitType:`|Code|Name|Alias|Description|NameAlias|AttributionPublication|Rank|StratigraphicRoleTypeID|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|Biostratigraphic.Unknown|Biostratigraphic.Unknown|Unknown|-|The reference value to be used for unknown Biostratigraphic StratigraphicColumnRankUnitType values.|-|-|-1|StratigraphicRoleType:Biostratigraphic:|Workbook Published/StratigraphicColumnRankUnitType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Chemostratigraphic.Unknown|Chemostratigraphic.Unknown|Unknown|-|The reference value to be used for unknown Chemostratigraphic StratigraphicColumnRankUnitType values.|-|-|-1|StratigraphicRoleType:Chemostratigraphic:|Workbook Published/StratigraphicColumnRankUnitType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Chronostratigraphic.Chronozone|Chronostratigraphic.Chronozone|Chronozone|-|A chronozone or chron is a unit in chronostratigraphy, defined by events such as geomagnetic reversals (magnetozones), or based on the presence of specific fossils (biozone or biochronozone). According to the International Commission on Stratigraphy, the term &quot;chronozone&quot; refers to the rocks formed during a particular time period, while &quot;chron&quot; refers to that time period|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Chron"<br>&nbsp;&nbsp;}<br>]|https://en.wikipedia.org/wiki/Chronozone|5|StratigraphicRoleType:Chronostratigraphic:|Workbook Published/StratigraphicColumnRankUnitType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Chronostratigraphic.Eonothem|Chronostratigraphic.Eonothem|Eonothem|-|In stratigraphy and geology, an eonothem is the totality of rock strata laid down in the stratigraphic record deposited during a certain eon of the continuous geologic timescale.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Eon"<br>&nbsp;&nbsp;}<br>]|https://en.wikipedia.org/wiki/Eonothem|0|StratigraphicRoleType:Chronostratigraphic:|Workbook Published/StratigraphicColumnRankUnitType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Chronostratigraphic.Erathem|Chronostratigraphic.Erathem|Erathem|-|In stratigraphy, paleontology, geology, and geobiology an erathem is the total stratigraphic unit deposited during a certain corresponding span of time during an era in the geologic timescale.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Era"<br>&nbsp;&nbsp;}<br>]|https://en.wikipedia.org/wiki/Erathem|1|StratigraphicRoleType:Chronostratigraphic:|Workbook Published/StratigraphicColumnRankUnitType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Chronostratigraphic.Series|Chronostratigraphic.Series|Series|-|Series are subdivisions of rock layers based on the age of the rock and formally defined by international conventions of the geological timescale. A series is therefore a sequence of strata defining a chronostratigraphic unit. Series are subdivisions of systems and are themselves divided into stages.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Epoch"<br>&nbsp;&nbsp;}<br>]|https://en.wikipedia.org/wiki/Series_(stratigraphy)|3|StratigraphicRoleType:Chronostratigraphic:|Workbook Published/StratigraphicColumnRankUnitType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Chronostratigraphic.Stage|Chronostratigraphic.Stage|Stage|-|In chronostratigraphy, a stage is a succession of rock strata laid down in a single age on the geologic timescale, which usually represents millions of years of deposition. A given stage of rock and the corresponding age of time will by convention have the same name, and the same boundaries.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Age"<br>&nbsp;&nbsp;}<br>]|https://en.wikipedia.org/wiki/Stage_(stratigraphy)|4|StratigraphicRoleType:Chronostratigraphic:|Workbook Published/StratigraphicColumnRankUnitType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Chronostratigraphic.System|Chronostratigraphic.System|System|-|A system in stratigraphy is a unit of rock layers that were laid down together within the same corresponding geological period. The associated period is a chronological time unit, a part of the geological time scale, while the system is a unit of chronostratigraphy. Systems are unrelated to lithostratigraphy, which subdivides rock layers on their lithology. Systems are subdivisions of erathems and are themselves divided into series and stages.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Period"<br>&nbsp;&nbsp;}<br>]|https://en.wikipedia.org/wiki/System_(stratigraphy)|2|StratigraphicRoleType:Chronostratigraphic:|Workbook Published/StratigraphicColumnRankUnitType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Chronostratigraphic.Unknown|Chronostratigraphic.Unknown|Unknown|-|The reference value to be used for unknown Chronostratigraphic StratigraphicColumnRankUnitType values.|-|-|-1|StratigraphicRoleType:Chronostratigraphic:|Workbook Published/StratigraphicColumnRankUnitType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Lithostratigraphic.Formation|Lithostratigraphic.Formation|Formation|-|The fundamental unit of lithostratigraphy. A body of rock that is sufficiently distinctive and continuous that it can be mapped. In stratigraphy, a formation is a body of strata of predominantly one type or combination of types; multiple formations form groups, and subdivisions of formations are members.|-|https://glossary.oilfield.slb.com/en/terms/f/formation|1|StratigraphicRoleType:Lithostratigraphic:|Workbook Published/StratigraphicColumnRankUnitType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Lithostratigraphic.Group|Lithostratigraphic.Group|Group|-|A group is a lithostratigraphic unit, a part of the geologic record preserved in rock strata. Groups are generally divided into individual formations. Groups may sometimes be combined into supergroups.|-|https://en.wikipedia.org/wiki/Group_(stratigraphy)|0|StratigraphicRoleType:Lithostratigraphic:|Workbook Published/StratigraphicColumnRankUnitType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Lithostratigraphic.Member|Lithostratigraphic.Member|Member|-|A subdivision of a formation (see Lithostratigraphic.Formation)|-|-|2|StratigraphicRoleType:Lithostratigraphic:|Workbook Published/StratigraphicColumnRankUnitType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Lithostratigraphic.Unknown|Lithostratigraphic.Unknown|Unknown|-|The reference value to be used for unknown Lithostratigraphic StratigraphicColumnRankUnitType values.|-|-|-1|StratigraphicRoleType:Lithostratigraphic:|Workbook Published/StratigraphicColumnRankUnitType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Magnetostratigraphic.Unknown|Magnetostratigraphic.Unknown|Unknown|-|The reference value to be used for unknown Magnetostratigraphic StratigraphicColumnRankUnitType values.|-|-|-1|StratigraphicRoleType:Magnetostratigraphic:|Workbook Published/StratigraphicColumnRankUnitType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Seismicstratigraphic.Unknown|Seismicstratigraphic.Unknown|Unknown|-|The reference value to be used for unknown Seismicstratigraphic StratigraphicColumnRankUnitType values.|-|-|-1|StratigraphicRoleType:Seismicstratigraphic:|Workbook Published/StratigraphicColumnRankUnitType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
 
 
  
@@ -132,8 +162,10 @@ The reference value type defining a column position in a stratigraphic chart, wh
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
 | Referred to by | [ChronoStratigraphy.1.0.0](ChronoStratigraphy.1.0.0.md) | StratigraphicColumnRankUnitTypeID | one |  |
-| Referred to by | [DenormalizationAndCounterConfiguration.1.0.0](DenormalizationAndCounterConfiguration.1.0.0.md) | Configurations[].PrioritizedIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
@@ -142,17 +174,9 @@ The reference value type defining a column position in a stratigraphic chart, wh
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
-# E-R Diagram StratigraphicColumnRankUnitType
- 
-![StratigraphicColumnRankUnitType.1.0.0](../_diagrams/reference-data/StratigraphicColumnRankUnitType.1.0.0.png)
- 
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
- 
+
 # About the Report
- 
+
 The report presents the un-wrapped schema, i.e. any schema fragment inclusions are chased and included. The nested structure of the schema is represented by a "." notation. Example:
 ```
 {
@@ -163,13 +187,13 @@ The report presents the un-wrapped schema, i.e. any schema fragment inclusions a
 ```
 This results into the "Cumulative Name" `PropertyBlock.NestedProperty`.
 The documentation of the `PropertyBlock` object will appear in _italic_.
- 
+
 DEPRECATED properties or sub-structures are marked with ~~strike through text~~.
- 
+
 Arrays are indicated in "Cumulative Name" by `[]`.
- 
+
 In some places the schema uses the `oneOf` JSON schema keyword. The array members represent schema options or alternatives. Only one option is realized in a specific record. For the documentation the alternatives are listed in the "Parent Type" column with the `oneOf[n]` label; "n" represents the running number of the option in the `oneOf` array.
- 
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

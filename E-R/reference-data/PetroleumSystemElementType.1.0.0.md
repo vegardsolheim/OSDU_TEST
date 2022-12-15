@@ -16,6 +16,36 @@ Petroleum system risk element such as Reservoir, Source, Seal, Structure (geomet
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams PetroleumSystemElementType
+
+
+## Outgoing Relationships for PetroleumSystemElementType
+
+![PetroleumSystemElementType](../_diagrams/reference-data/PetroleumSystemElementType.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## PetroleumSystemElementType Referenced by other Entities
+
+![PetroleumSystemElementType](../_diagrams/reference-data/PetroleumSystemElementType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# PetroleumSystemElementType Properties
+
 ## 1. Table of PetroleumSystemElementType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -92,12 +122,12 @@ Petroleum system risk element such as Reservoir, Source, Seal, Structure (geomet
 * The table below shows all 4 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--PetroleumSystemElementType:`|Code|Name|Description|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|
-|Geometry|Geometry|Geometry|Geometry&#x27;  type element of the petroleum system description|Workbook Published/PetroleumSystemElementType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|Reservoir|Reservoir|Reservoir|&#x27;Reservoir&#x27;  type element of the petroleum system description|Workbook Published/PetroleumSystemElementType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|Seal|Seal|Seal|Seal&#x27;  type element of the petroleum system description|Workbook Published/PetroleumSystemElementType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|Source|Source|Source|Source&#x27;  type element of the petroleum system description|Workbook Published/PetroleumSystemElementType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|`id` with prefix `namespace:reference-data--PetroleumSystemElementType:`|Code|Name|Alias|Description|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|
+|Geometry|Geometry|Geometry|-|Geometry&#x27;  type element of the petroleum system description|Workbook Published/PetroleumSystemElementType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|Reservoir|Reservoir|Reservoir|-|&#x27;Reservoir&#x27;  type element of the petroleum system description|Workbook Published/PetroleumSystemElementType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|Seal|Seal|Seal|-|Seal&#x27;  type element of the petroleum system description|Workbook Published/PetroleumSystemElementType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|Source|Source|Source|-|Source&#x27;  type element of the petroleum system description|Workbook Published/PetroleumSystemElementType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
 
 
  
@@ -108,7 +138,9 @@ Petroleum system risk element such as Reservoir, Source, Seal, Structure (geomet
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
-| Referred to by | [DenormalizationAndCounterConfiguration.1.0.0](DenormalizationAndCounterConfiguration.1.0.0.md) | Configurations[].PrioritizedIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
@@ -117,17 +149,9 @@ Petroleum system risk element such as Reservoir, Source, Seal, Structure (geomet
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
-# E-R Diagram PetroleumSystemElementType
- 
-![PetroleumSystemElementType.1.0.0](../_diagrams/reference-data/PetroleumSystemElementType.1.0.0.png)
- 
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
- 
+
 # About the Report
- 
+
 The report presents the un-wrapped schema, i.e. any schema fragment inclusions are chased and included. The nested structure of the schema is represented by a "." notation. Example:
 ```
 {
@@ -138,13 +162,13 @@ The report presents the un-wrapped schema, i.e. any schema fragment inclusions a
 ```
 This results into the "Cumulative Name" `PropertyBlock.NestedProperty`.
 The documentation of the `PropertyBlock` object will appear in _italic_.
- 
+
 DEPRECATED properties or sub-structures are marked with ~~strike through text~~.
- 
+
 Arrays are indicated in "Cumulative Name" by `[]`.
- 
+
 In some places the schema uses the `oneOf` JSON schema keyword. The array members represent schema options or alternatives. Only one option is realized in a specific record. For the documentation the alternatives are listed in the "Parent Type" column with the `oneOf[n]` label; "n" represents the running number of the option in the `oneOf` array.
- 
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

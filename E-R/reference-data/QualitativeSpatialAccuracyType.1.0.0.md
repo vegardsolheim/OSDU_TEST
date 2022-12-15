@@ -16,6 +16,36 @@ The level of confidence that the spatial feature is correctly located.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams QualitativeSpatialAccuracyType
+
+
+## Outgoing Relationships for QualitativeSpatialAccuracyType
+
+![QualitativeSpatialAccuracyType](../_diagrams/reference-data/QualitativeSpatialAccuracyType.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## QualitativeSpatialAccuracyType Referenced by other Entities
+
+![QualitativeSpatialAccuracyType](../_diagrams/reference-data/QualitativeSpatialAccuracyType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# QualitativeSpatialAccuracyType Properties
+
 ## 1. Table of QualitativeSpatialAccuracyType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -92,13 +122,13 @@ The level of confidence that the spatial feature is correctly located.
 * The table below shows all 5 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--QualitativeSpatialAccuracyType:`|Code|Name|Description|AttributionAuthority|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|
-|Assumed|Assumed|Assumed|The location is probably correct but has not been validated by independent data.|PPDM Members|Workbook Published/QualitativeSpatialAccuracyType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|Confirmed|Confirmed|Confirmed|The location is validated directly by a trusted survey.|PPDM Members|Workbook Published/QualitativeSpatialAccuracyType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|Doubtful|Doubtful|Doubtful|The location is probably incorrect but the evidence is incomplete.|PPDM Members|Workbook Published/QualitativeSpatialAccuracyType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|Questioned|Questioned|Questioned|The location is challenged by other information or interpretation.|PPDM Members|Workbook Published/QualitativeSpatialAccuracyType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|Wrong|Wrong|Wrong|The location is known to be incorrect but the record has not been updated.|PPDM Members|Workbook Published/QualitativeSpatialAccuracyType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|`id` with prefix `namespace:reference-data--QualitativeSpatialAccuracyType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|Assumed|Assumed|Assumed|-|The location is probably correct but has not been validated by independent data.|PPDM Members|Workbook Published/QualitativeSpatialAccuracyType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|Confirmed|Confirmed|Confirmed|-|The location is validated directly by a trusted survey.|PPDM Members|Workbook Published/QualitativeSpatialAccuracyType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|Doubtful|Doubtful|Doubtful|-|The location is probably incorrect but the evidence is incomplete.|PPDM Members|Workbook Published/QualitativeSpatialAccuracyType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|Questioned|Questioned|Questioned|-|The location is challenged by other information or interpretation.|PPDM Members|Workbook Published/QualitativeSpatialAccuracyType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|Wrong|Wrong|Wrong|-|The location is known to be incorrect but the record has not been updated.|PPDM Members|Workbook Published/QualitativeSpatialAccuracyType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
 
 
  
@@ -109,26 +139,20 @@ The level of confidence that the spatial feature is correctly located.
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
 | Referred to by | [AbstractSpatialLocation.1.0.0](../abstract/AbstractSpatialLocation.1.0.0.md) | QualitativeSpatialAccuracyTypeID | one |  |
 | Referred to by | [AbstractSpatialLocation.1.1.0](../abstract/AbstractSpatialLocation.1.1.0.md) | QualitativeSpatialAccuracyTypeID | one |  |
-| Referred to by | [DenormalizationAndCounterConfiguration.1.0.0](DenormalizationAndCounterConfiguration.1.0.0.md) | Configurations[].PrioritizedIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
-# E-R Diagram QualitativeSpatialAccuracyType
- 
-![QualitativeSpatialAccuracyType.1.0.0](../_diagrams/reference-data/QualitativeSpatialAccuracyType.1.0.0.png)
- 
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
- 
+
 # About the Report
- 
+
 The report presents the un-wrapped schema, i.e. any schema fragment inclusions are chased and included. The nested structure of the schema is represented by a "." notation. Example:
 ```
 {
@@ -139,13 +163,13 @@ The report presents the un-wrapped schema, i.e. any schema fragment inclusions a
 ```
 This results into the "Cumulative Name" `PropertyBlock.NestedProperty`.
 The documentation of the `PropertyBlock` object will appear in _italic_.
- 
+
 DEPRECATED properties or sub-structures are marked with ~~strike through text~~.
- 
+
 Arrays are indicated in "Cumulative Name" by `[]`.
- 
+
 In some places the schema uses the `oneOf` JSON schema keyword. The array members represent schema options or alternatives. Only one option is realized in a specific record. For the documentation the alternatives are listed in the "Parent Type" column with the `oneOf[n]` label; "n" represents the running number of the option in the `oneOf` array.
- 
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

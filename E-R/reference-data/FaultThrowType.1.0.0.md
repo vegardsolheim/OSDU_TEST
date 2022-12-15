@@ -17,6 +17,36 @@ Classification of the fault throw type, e.g. reverse, normal etc.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams FaultThrowType
+
+
+## Outgoing Relationships for FaultThrowType
+
+![FaultThrowType](../_diagrams/reference-data/FaultThrowType.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## FaultThrowType Referenced by other Entities
+
+![FaultThrowType](../_diagrams/reference-data/FaultThrowType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# FaultThrowType Properties
+
 ## 1. Table of FaultThrowType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -102,14 +132,14 @@ Classification of the fault throw type, e.g. reverse, normal etc.
 * The table below shows all 6 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--FaultThrowType:`|Code|Name|Description|AttributionAuthority|AttributionPublication|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|-----|
-|Normal|Normal|Normal|Indicates that the fault has a normal throw.|Energistics|From RESQML 2.2 Data Exchange format|Workbook Published/FaultThrowType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
-|Reverse|Reverse|Reverse|Indicates that the fault has a reverse throw.|Energistics|From RESQML 2.2 Data Exchange format|Workbook Published/FaultThrowType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
-|Scissor|Scissor|Scissor|Indicates that the fault is a scissor fault.|Energistics|From RESQML 2.2 Data Exchange format|Workbook Published/FaultThrowType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
-|StrikeSlip|StrikeSlip|Strike-Slip|Indicates that the fault is a strike-slip fault.|Energistics|From RESQML 2.2 Data Exchange format|Workbook Published/FaultThrowType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
-|Thrust|Thrust|Thrust|Indicates that the fault is a thrust fault.|Energistics|From RESQML 2.2 Data Exchange format|Workbook Published/FaultThrowType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
-|Variable|Variable|Variable|Indicates that the fault throw has a variable fault throw type.|Energistics|From RESQML 2.2 Data Exchange format|Workbook Published/FaultThrowType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
+|`id` with prefix `namespace:reference-data--FaultThrowType:`|Code|Name|Alias|Description|AttributionAuthority|AttributionPublication|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|Normal|Normal|Normal|-|Indicates that the fault has a normal throw.|Energistics|From RESQML 2.2 Data Exchange format|Workbook Published/FaultThrowType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
+|Reverse|Reverse|Reverse|-|Indicates that the fault has a reverse throw.|Energistics|From RESQML 2.2 Data Exchange format|Workbook Published/FaultThrowType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
+|Scissor|Scissor|Scissor|-|Indicates that the fault is a scissor fault.|Energistics|From RESQML 2.2 Data Exchange format|Workbook Published/FaultThrowType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
+|StrikeSlip|StrikeSlip|Strike-Slip|-|Indicates that the fault is a strike-slip fault.|Energistics|From RESQML 2.2 Data Exchange format|Workbook Published/FaultThrowType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
+|Thrust|Thrust|Thrust|-|Indicates that the fault is a thrust fault.|Energistics|From RESQML 2.2 Data Exchange format|Workbook Published/FaultThrowType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
+|Variable|Variable|Variable|-|Indicates that the fault throw has a variable fault throw type.|Energistics|From RESQML 2.2 Data Exchange format|Workbook Published/FaultThrowType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
 
 
  
@@ -120,7 +150,9 @@ Classification of the fault throw type, e.g. reverse, normal etc.
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
-| Referred to by | [DenormalizationAndCounterConfiguration.1.0.0](DenormalizationAndCounterConfiguration.1.0.0.md) | Configurations[].PrioritizedIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [FaultInterpretation.1.0.0](../work-product-component/FaultInterpretation.1.0.0.md) | FaultThrowDescriptions[].FaultThrowTypeID | many (as array) |  |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
@@ -128,17 +160,9 @@ Classification of the fault throw type, e.g. reverse, normal etc.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
-# E-R Diagram FaultThrowType
- 
-![FaultThrowType.1.0.0](../_diagrams/reference-data/FaultThrowType.1.0.0.png)
- 
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
- 
+
 # About the Report
- 
+
 The report presents the un-wrapped schema, i.e. any schema fragment inclusions are chased and included. The nested structure of the schema is represented by a "." notation. Example:
 ```
 {
@@ -149,13 +173,13 @@ The report presents the un-wrapped schema, i.e. any schema fragment inclusions a
 ```
 This results into the "Cumulative Name" `PropertyBlock.NestedProperty`.
 The documentation of the `PropertyBlock` object will appear in _italic_.
- 
+
 DEPRECATED properties or sub-structures are marked with ~~strike through text~~.
- 
+
 Arrays are indicated in "Cumulative Name" by `[]`.
- 
+
 In some places the schema uses the `oneOf` JSON schema keyword. The array members represent schema options or alternatives. Only one option is realized in a specific record. For the documentation the alternatives are listed in the "Parent Type" column with the `oneOf[n]` label; "n" represents the running number of the option in the `oneOf` array.
- 
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

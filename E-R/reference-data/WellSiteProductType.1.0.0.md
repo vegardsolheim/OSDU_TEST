@@ -17,6 +17,36 @@ Type of product produced in context of the well site.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams WellSiteProductType
+
+
+## Outgoing Relationships for WellSiteProductType
+
+![WellSiteProductType](../_diagrams/reference-data/WellSiteProductType.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## WellSiteProductType Referenced by other Entities
+
+![WellSiteProductType](../_diagrams/reference-data/WellSiteProductType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# WellSiteProductType Properties
+
 ## 1. Table of WellSiteProductType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -102,14 +132,14 @@ Type of product produced in context of the well site.
 * The table below shows all 6 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--WellSiteProductType:`|Code|Name|Description|AttributionAuthority|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|
-|bha_lwd_not_in_standard_bha|bha_lwd_not_in_standard_bha|BHA: LWD not in standard BHA|The lower portion of the drillstring, consisting of (from the bottom up in a vertical well) the bit, bit sub, a mud motor (in certain cases), stabilizers, drill collar, heavy-weight drillpipe, jarring devices (&quot;jars&quot;), and crossovers for various threadforms. The bottomhole assembly must provide force for the bit to break the rock (weight on bit), survive a hostile mechanical environment, and provide the driller with directional control of the well. Oftentimes the assembly includes a mud motor, directional drilling and measuring equipment, measurements-while-drilling tools, logging-while-drilling tools and other specialized devices.|oilgasglossary.com|Workbook Published/WellSiteProductType.1.0.0.xlsx; commit SHA 817fb433.|2022-01-10T17:09:15+01:00|
-|call_out|call_out|Call out|Call out resources to inspect, repair, maintain the well|OSDU|Workbook Published/WellSiteProductType.1.0.0.xlsx; commit SHA 817fb433.|2022-01-10T17:09:15+01:00|
-|cement|cement|Cement |A powder, consisting of alumina, silica, lime, and other substances that hardens when mixed with water.  Extensively used in the oil industry to bond casing to the walls of the wellbore.|oilgasglossary.com|Workbook Published/WellSiteProductType.1.0.0.xlsx; commit SHA 817fb433.|2022-01-10T17:09:15+01:00|
-|core|core|Core|A cylindrical sample of geologic formation, usually reservoir rock, taken during or after drilling a well. Cores can be full-diameter cores (that is, they are nearly as large in diameter as the drill bit) taken at the time of drilling the zone, or sidewall cores (generally less than 1 in. [2.5 cm] in diameter) taken after a hole has been drilled.|glossary.oilfield.slb.com|Workbook Published/WellSiteProductType.1.0.0.xlsx; commit SHA 817fb433.|2022-01-10T17:09:15+01:00|
-|logistics|logistics|Logistics|Anything that requires transport to a well location.|OSDU|Workbook Published/WellSiteProductType.1.0.0.xlsx; commit SHA 817fb433.|2022-01-10T17:09:15+01:00|
-|mud|mud|Mud/Fluids|A specially compounded liquid circulated through the wellbore during rotary drilling operations.|oilgasglossary.com|Workbook Published/WellSiteProductType.1.0.0.xlsx; commit SHA 817fb433.|2022-01-10T17:09:15+01:00|
+|`id` with prefix `namespace:reference-data--WellSiteProductType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|bha_lwd_not_in_standard_bha|bha_lwd_not_in_standard_bha|BHA: LWD not in standard BHA|-|The lower portion of the drillstring, consisting of (from the bottom up in a vertical well) the bit, bit sub, a mud motor (in certain cases), stabilizers, drill collar, heavy-weight drillpipe, jarring devices (&quot;jars&quot;), and crossovers for various threadforms. The bottomhole assembly must provide force for the bit to break the rock (weight on bit), survive a hostile mechanical environment, and provide the driller with directional control of the well. Oftentimes the assembly includes a mud motor, directional drilling and measuring equipment, measurements-while-drilling tools, logging-while-drilling tools and other specialized devices.|oilgasglossary.com|Workbook Published/WellSiteProductType.1.0.0.xlsx; commit SHA 817fb433.|2022-01-10T17:09:15+01:00|
+|call_out|call_out|Call out|-|Call out resources to inspect, repair, maintain the well|OSDU|Workbook Published/WellSiteProductType.1.0.0.xlsx; commit SHA 817fb433.|2022-01-10T17:09:15+01:00|
+|cement|cement|Cement|-|A powder, consisting of alumina, silica, lime, and other substances that hardens when mixed with water.  Extensively used in the oil industry to bond casing to the walls of the wellbore.|oilgasglossary.com|Workbook Published/WellSiteProductType.1.0.0.xlsx; commit SHA 817fb433.|2022-01-10T17:09:15+01:00|
+|core|core|Core|-|A cylindrical sample of geologic formation, usually reservoir rock, taken during or after drilling a well. Cores can be full-diameter cores (that is, they are nearly as large in diameter as the drill bit) taken at the time of drilling the zone, or sidewall cores (generally less than 1 in. [2.5 cm] in diameter) taken after a hole has been drilled.|glossary.oilfield.slb.com|Workbook Published/WellSiteProductType.1.0.0.xlsx; commit SHA 817fb433.|2022-01-10T17:09:15+01:00|
+|logistics|logistics|Logistics|-|Anything that requires transport to a well location.|OSDU|Workbook Published/WellSiteProductType.1.0.0.xlsx; commit SHA 817fb433.|2022-01-10T17:09:15+01:00|
+|mud|mud|Mud/Fluids|-|A specially compounded liquid circulated through the wellbore during rotary drilling operations.|oilgasglossary.com|Workbook Published/WellSiteProductType.1.0.0.xlsx; commit SHA 817fb433.|2022-01-10T17:09:15+01:00|
 
 
  
@@ -120,25 +150,21 @@ Type of product produced in context of the well site.
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
-| Referred to by | [DenormalizationAndCounterConfiguration.1.0.0](DenormalizationAndCounterConfiguration.1.0.0.md) | Configurations[].PrioritizedIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [OperationsReport.1.0.0](../master-data/OperationsReport.1.0.0.md) | Cost[].ProductType | many (as array) |  |
+| Referred to by | [OperationsReport.1.1.0](../master-data/OperationsReport.1.1.0.md) | Cost[].ProductType | many (as array) |  |
+| Referred to by | [OperationsReport.1.2.0](../master-data/OperationsReport.1.2.0.md) | Cost[].ProductType | many (as array) |  |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
-# E-R Diagram WellSiteProductType
- 
-![WellSiteProductType.1.0.0](../_diagrams/reference-data/WellSiteProductType.1.0.0.png)
- 
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
- 
+
 # About the Report
- 
+
 The report presents the un-wrapped schema, i.e. any schema fragment inclusions are chased and included. The nested structure of the schema is represented by a "." notation. Example:
 ```
 {
@@ -149,13 +175,13 @@ The report presents the un-wrapped schema, i.e. any schema fragment inclusions a
 ```
 This results into the "Cumulative Name" `PropertyBlock.NestedProperty`.
 The documentation of the `PropertyBlock` object will appear in _italic_.
- 
+
 DEPRECATED properties or sub-structures are marked with ~~strike through text~~.
- 
+
 Arrays are indicated in "Cumulative Name" by `[]`.
- 
+
 In some places the schema uses the `oneOf` JSON schema keyword. The array members represent schema options or alternatives. Only one option is realized in a specific record. For the documentation the alternatives are listed in the "Parent Type" column with the `oneOf[n]` label; "n" represents the running number of the option in the `oneOf` array.
- 
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

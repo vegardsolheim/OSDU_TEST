@@ -58,7 +58,7 @@ class Utility(object):
     def save_json(schema, path, sort_keys=False):
         """Save a JSON schema to a file given as path"""
         os.makedirs(os.path.dirname(path), exist_ok=True)
-        with open(path, "w", encoding=Constants.UTF8, newline='\n') as text_file:
+        with open(path, "w", encoding=Constants.UTF8) as text_file:
             json.dump(schema, text_file, sort_keys=sort_keys, indent=2)
 
     @staticmethod
@@ -147,5 +147,5 @@ class Utility(object):
     @staticmethod
     def save_md(lines, path):
         os.makedirs(os.path.dirname(path), exist_ok=True)
-        with open(path, "w", encoding=Constants.UTF8, newline='\n') as text_file:
+        with open(path, "w", encoding=Constants.UTF8) as text_file:
             text_file.writelines('\n'.join(lines))

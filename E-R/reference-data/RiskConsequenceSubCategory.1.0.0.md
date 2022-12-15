@@ -17,6 +17,36 @@ References the consequence sub-category of the risk. Possible effects arising we
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams RiskConsequenceSubCategory
+
+
+## Outgoing Relationships for RiskConsequenceSubCategory
+
+![RiskConsequenceSubCategory](../_diagrams/reference-data/RiskConsequenceSubCategory.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## RiskConsequenceSubCategory Referenced by other Entities
+
+![RiskConsequenceSubCategory](../_diagrams/reference-data/RiskConsequenceSubCategory.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# RiskConsequenceSubCategory Properties
+
 ## 1. Table of RiskConsequenceSubCategory System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -103,46 +133,46 @@ References the consequence sub-category of the risk. Possible effects arising we
 * The table below shows all 38 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--RiskConsequenceSubCategory:`|Code|Name|Description|AttributionAuthority|RiskConsequenceCategoryID|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|-----|
-|Asset-3rdParty|Asset-3rdParty|Asset - 3rd Party|Consequences related to Assets - 3rd Party, with examples of 3rd party: equipment leased from a 3rd party ...|Well Delivery Schema Group|RiskConsequenceCategory:Asset:|Workbook Published/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Asset-Computer|Asset-Computer|Asset - Computer|Consequences related to Assets - Computer, with examples of computer: laptops, PC&#x27;s ...|Well Delivery Schema Group|RiskConsequenceCategory:Asset:|Workbook Published/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Asset-Equipment|Asset-Equipment|Asset - Equipment|Consequences related to Assets - Equipment, with examples of equipment: facilities, drilling rig surface equipment, BOP&#x27;s …|Well Delivery Schema Group|RiskConsequenceCategory:Asset:|Workbook Published/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Asset-Products|Asset-Products|Asset - Products|Consequences related to Assets - Products, with examples of products: chemicals, drill bits …|Well Delivery Schema Group|RiskConsequenceCategory:Asset:|Workbook Published/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|AutomotiveHeavy|AutomotiveHeavy|Automotive Heavy|Consequences related to Automotive Heavy, defined as vehicles weighing greater than 3.5 - 7 tonnes|Well Delivery Schema Group|RiskConsequenceCategory:HealthAndSafety:|Workbook Published/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|AutomotiveLight|AutomotiveLight|Automotive Light|Consequences related to Automotive Light, defined as vehicles weighing less than 3.5 - 7 tonnes|Well Delivery Schema Group|RiskConsequenceCategory:HealthAndSafety:|Workbook Published/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Business-Financial|Business-Financial|Business - Financial|Financial consequences should the risk occur|Well Delivery Schema Group|RiskConsequenceCategory:BusinessAndReputation:|Workbook Published/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Business-Non-Financial-AccountingAndControl|Business-Non-Financial-AccountingAndControl|Business - Non-Financial - AccountingAndControl|Consequences related to financial audit findings and/or incorrect financial reporting should the risk occur|Well Delivery Schema Group|RiskConsequenceCategory:BusinessAndReputation:|Workbook Published/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Business-Non-Financial-Government-Legal-RegulatoryEnforcement|Business-Non-Financial-Government-Legal-RegulatoryEnforcement|Business - Non-Financial - Government, Legal, Regulatory Enforcement|Government, legal and or regulatory consequences should the risk occur|Well Delivery Schema Group|RiskConsequenceCategory:BusinessAndReputation:|Workbook Published/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Business-Non-Financial-KeyStakeholderReaction|Business-Non-Financial-KeyStakeholderReaction|Business - Non-Financial - Key Stakeholder Reaction|Consequences related to damaged relationships with key stakeholders should the risk occur|Well Delivery Schema Group|RiskConsequenceCategory:BusinessAndReputation:|Workbook Published/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Business-Non-Financial-MediaAndPublicReaction|Business-Non-Financial-MediaAndPublicReaction|Business - Non-Financial - MediaAndPublic Reaction|Media and reputational consequences should the risk occur|Well Delivery Schema Group|RiskConsequenceCategory:BusinessAndReputation:|Workbook Published/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|BusinessProcess|BusinessProcess|Business Process|Consequences related to Process, with examples being: generation of scrap during a manufacturing process, containment failure …|Well Delivery Schema Group|RiskConsequenceCategory:BusinessAndReputation:|Workbook Published/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Environment-AccidentalDischarge|Environment-AccidentalDischarge|Environment - Accidental Discharge|Consequences related to Environment - Accidental Discharge, with examples being: a fluid breaching a pipeline / tank, a gas being released into the atmosphere …|Well Delivery Schema Group|RiskConsequenceCategory:Environment:|Workbook Published/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Environment-InappropriateDisposal|Environment-InappropriateDisposal|Environment - Inappropriate Disposal|Consequences related to Environment - Inappropriate Disposal, with examples being: drilled cuttings disposal …|Well Delivery Schema Group|RiskConsequenceCategory:Environment:|Workbook Published/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Environment-PhysicalDamage|Environment-PhysicalDamage|Environment - Physical Damage|Consequences related to Environment - Physical Damage, with examples being: damage fauna or flora …|Well Delivery Schema Group|RiskConsequenceCategory:Environment:|Workbook Published/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Environment-SanctionsAndScrutiny|Environment-SanctionsAndScrutiny|Environment - Sanctions and Scrutiny|Consequences related to Environment - Sanctions and Scrutiny, with examples being: trade barriers, tariffs, restrictions on financial transactions …|Well Delivery Schema Group|RiskConsequenceCategory:Environment:|Workbook Published/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Export-LoadingSystemShutdown|Export-LoadingSystemShutdown|Export/Loading system shutdown|Shut-down of export / loading systems|Well Delivery Schema Group|RiskConsequenceCategory:BusinessAndReputation:|Workbook Published/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Fine-Penalties|Fine-Penalties|Fine/Penalties|Consequences related to Fine/Penalties, with examples being: regulatory fines|Well Delivery Schema Group|RiskConsequenceCategory:BusinessAndReputation:|Workbook Published/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Flaring-NoProductionLoss|Flaring-NoProductionLoss|Flaring - no production loss|Flaring but with no loss of production|Well Delivery Schema Group|RiskConsequenceCategory:Environment:|Workbook Published/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Flaring-ProductionLoss|Flaring-ProductionLoss|Flaring - production loss|Flaring and loss of production|Well Delivery Schema Group|RiskConsequenceCategory:Environment:|Workbook Published/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Information-3rdParty|Information-3rdParty|Information - 3rd Party|Consequences related to Information - 3rd Party, with examples being: lost data due to mishandling, storage of data under unsuitable conditions …|Well Delivery Schema Group|RiskConsequenceCategory:Information:|Workbook Published/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Information-Client|Information-Client|Information - Client|Consequences related to Information - Client, with examples being:  incomplete data acquisition, lost data due to mishandling, storage of data under unsuitable conditions …|Well Delivery Schema Group|RiskConsequenceCategory:Information:|Workbook Published/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Information-Schlumberger|Information-Schlumberger|Information - Schlumberger|Consequences related to Information - Schlumberger, with examples being: lost data due to mishandling, storage of data under unsuitable conditions …|Well Delivery Schema Group|RiskConsequenceCategory:Information:|Workbook Published/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|InjectionShutdown-GasOrWaterInjection|InjectionShutdown-GasOrWaterInjection|Injection shutdown (gas or water injection)|Shut down of injection (gas or water)|Well Delivery Schema Group|RiskConsequenceCategory:BusinessAndReputation:|Workbook Published/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|NPT3rdParty|NPT3rdParty|NPT 3rd Party|Consequences related to NPT 3rd Party, with an example being financial loss associated with Non-Productive Time during operations|Well Delivery Schema Group|RiskConsequenceCategory:BusinessAndReputation:|Workbook Published/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|NPTClient|NPTClient|NPT Client|Consequences related to NPT Client, with an example being financial loss associated with Non-Productive Time during operations|Well Delivery Schema Group|RiskConsequenceCategory:BusinessAndReputation:|Workbook Published/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|PersonnelInjury|PersonnelInjury|Personnel Injury|Consequences related to Personnel Injury, with examples being; time away from work, ability to perform a restricted scope of work|Well Delivery Schema Group|RiskConsequenceCategory:HealthAndSafety:|Workbook Published/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|PersonnelNon-OccupationalIllness|PersonnelNon-OccupationalIllness|Personnel Non-Occupational Illness|Consequences related to Personnel Non-Occupational Illness, with examples being; heart disease, diabetes …|Well Delivery Schema Group|RiskConsequenceCategory:HealthAndSafety:|Workbook Published/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|PersonnelOccupationalIllness|PersonnelOccupationalIllness|Personnel Occupational Illness|Consequences related to Personnel Occupational Illness, with examples being; skin or respiratory irritation from exposure to chemicals …|Well Delivery Schema Group|RiskConsequenceCategory:HealthAndSafety:|Workbook Published/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|ProductionShutdown-OilAnd-OrGasSystem|ProductionShutdown-OilAnd-OrGasSystem|Production shutdown (oil and/or gas system)|Shut down of production oil and/or gas)|Well Delivery Schema Group|RiskConsequenceCategory:BusinessAndReputation:|Workbook Published/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|PublicHealthAndSafety|PublicHealthAndSafety|Public HealthAndSafety|Consequences related to the health and safety of the public|Well Delivery Schema Group|RiskConsequenceCategory:HealthAndSafety:|Workbook Published/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|ReducedExport-Loading|ReducedExport-Loading|Reduced export/loading|Reduction in export/loading|Well Delivery Schema Group|RiskConsequenceCategory:BusinessAndReputation:|Workbook Published/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|ReducedInjection-GasOrWaterInjection|ReducedInjection-GasOrWaterInjection|Reduced injection (gas or water injection)|Reduction in injection (gas or water)|Well Delivery Schema Group|RiskConsequenceCategory:BusinessAndReputation:|Workbook Published/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|ReducedProduction-OilAnd-OrGasSystem|ReducedProduction-OilAnd-OrGasSystem|Reduced production(oil and/or gas system)|Reduction of production (oil and/or gas)|Well Delivery Schema Group|RiskConsequenceCategory:BusinessAndReputation:|Workbook Published/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Redundancy-SpareCapacityReducedOrLost|Redundancy-SpareCapacityReducedOrLost|Redundancy, spare capacity reduced or lost|Reduction or loss of spare capacity|Well Delivery Schema Group|RiskConsequenceCategory:BusinessAndReputation:|Workbook Published/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|ShutdownOfMultipleWells|ShutdownOfMultipleWells|Shutdown of multiple wells|Multiple wells shut down|Well Delivery Schema Group|RiskConsequenceCategory:BusinessAndReputation:|Workbook Published/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|ShutdownOfSingleWell|ShutdownOfSingleWell|Shutdown of single well|a single well shut down|Well Delivery Schema Group|RiskConsequenceCategory:BusinessAndReputation:|Workbook Published/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|WorkforceHealthAndSafety|WorkforceHealthAndSafety|Workforce HealthAndSafety|Consequences related to the health and safety of the work force|Well Delivery Schema Group|RiskConsequenceCategory:HealthAndSafety:|Workbook Published/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|`id` with prefix `namespace:reference-data--RiskConsequenceSubCategory:`|Code|Name|Alias|Description|AttributionAuthority|RiskConsequenceCategoryID|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|Asset-3rdParty|Asset-3rdParty|Asset - 3rd Party|-|Consequences related to Assets - 3rd Party, with examples of 3rd party: equipment leased from a 3rd party ...|Well Delivery Schema Group|RiskConsequenceCategory:Asset:|Workbook Published/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Asset-Computer|Asset-Computer|Asset - Computer|-|Consequences related to Assets - Computer, with examples of computer: laptops, PC&#x27;s ...|Well Delivery Schema Group|RiskConsequenceCategory:Asset:|Workbook Published/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Asset-Equipment|Asset-Equipment|Asset - Equipment|-|Consequences related to Assets - Equipment, with examples of equipment: facilities, drilling rig surface equipment, BOP&#x27;s …|Well Delivery Schema Group|RiskConsequenceCategory:Asset:|Workbook Published/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Asset-Products|Asset-Products|Asset - Products|-|Consequences related to Assets - Products, with examples of products: chemicals, drill bits …|Well Delivery Schema Group|RiskConsequenceCategory:Asset:|Workbook Published/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|AutomotiveHeavy|AutomotiveHeavy|Automotive Heavy|-|Consequences related to Automotive Heavy, defined as vehicles weighing greater than 3.5 - 7 tonnes|Well Delivery Schema Group|RiskConsequenceCategory:HealthAndSafety:|Workbook Published/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|AutomotiveLight|AutomotiveLight|Automotive Light|-|Consequences related to Automotive Light, defined as vehicles weighing less than 3.5 - 7 tonnes|Well Delivery Schema Group|RiskConsequenceCategory:HealthAndSafety:|Workbook Published/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Business-Financial|Business-Financial|Business - Financial|-|Financial consequences should the risk occur|Well Delivery Schema Group|RiskConsequenceCategory:BusinessAndReputation:|Workbook Published/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Business-Non-Financial-AccountingAndControl|Business-Non-Financial-AccountingAndControl|Business - Non-Financial - AccountingAndControl|-|Consequences related to financial audit findings and/or incorrect financial reporting should the risk occur|Well Delivery Schema Group|RiskConsequenceCategory:BusinessAndReputation:|Workbook Published/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Business-Non-Financial-Government-Legal-RegulatoryEnforcement|Business-Non-Financial-Government-Legal-RegulatoryEnforcement|Business - Non-Financial - Government, Legal, Regulatory Enforcement|-|Government, legal and or regulatory consequences should the risk occur|Well Delivery Schema Group|RiskConsequenceCategory:BusinessAndReputation:|Workbook Published/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Business-Non-Financial-KeyStakeholderReaction|Business-Non-Financial-KeyStakeholderReaction|Business - Non-Financial - Key Stakeholder Reaction|-|Consequences related to damaged relationships with key stakeholders should the risk occur|Well Delivery Schema Group|RiskConsequenceCategory:BusinessAndReputation:|Workbook Published/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Business-Non-Financial-MediaAndPublicReaction|Business-Non-Financial-MediaAndPublicReaction|Business - Non-Financial - MediaAndPublic Reaction|-|Media and reputational consequences should the risk occur|Well Delivery Schema Group|RiskConsequenceCategory:BusinessAndReputation:|Workbook Published/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|BusinessProcess|BusinessProcess|Business Process|-|Consequences related to Process, with examples being: generation of scrap during a manufacturing process, containment failure …|Well Delivery Schema Group|RiskConsequenceCategory:BusinessAndReputation:|Workbook Published/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Environment-AccidentalDischarge|Environment-AccidentalDischarge|Environment - Accidental Discharge|-|Consequences related to Environment - Accidental Discharge, with examples being: a fluid breaching a pipeline / tank, a gas being released into the atmosphere …|Well Delivery Schema Group|RiskConsequenceCategory:Environment:|Workbook Published/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Environment-InappropriateDisposal|Environment-InappropriateDisposal|Environment - Inappropriate Disposal|-|Consequences related to Environment - Inappropriate Disposal, with examples being: drilled cuttings disposal …|Well Delivery Schema Group|RiskConsequenceCategory:Environment:|Workbook Published/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Environment-PhysicalDamage|Environment-PhysicalDamage|Environment - Physical Damage|-|Consequences related to Environment - Physical Damage, with examples being: damage fauna or flora …|Well Delivery Schema Group|RiskConsequenceCategory:Environment:|Workbook Published/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Environment-SanctionsAndScrutiny|Environment-SanctionsAndScrutiny|Environment - Sanctions and Scrutiny|-|Consequences related to Environment - Sanctions and Scrutiny, with examples being: trade barriers, tariffs, restrictions on financial transactions …|Well Delivery Schema Group|RiskConsequenceCategory:Environment:|Workbook Published/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Export-LoadingSystemShutdown|Export-LoadingSystemShutdown|Export/Loading system shutdown|-|Shut-down of export / loading systems|Well Delivery Schema Group|RiskConsequenceCategory:BusinessAndReputation:|Workbook Published/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Fine-Penalties|Fine-Penalties|Fine/Penalties|-|Consequences related to Fine/Penalties, with examples being: regulatory fines|Well Delivery Schema Group|RiskConsequenceCategory:BusinessAndReputation:|Workbook Published/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Flaring-NoProductionLoss|Flaring-NoProductionLoss|Flaring - no production loss|-|Flaring but with no loss of production|Well Delivery Schema Group|RiskConsequenceCategory:Environment:|Workbook Published/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Flaring-ProductionLoss|Flaring-ProductionLoss|Flaring - production loss|-|Flaring and loss of production|Well Delivery Schema Group|RiskConsequenceCategory:Environment:|Workbook Published/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Information-3rdParty|Information-3rdParty|Information - 3rd Party|-|Consequences related to Information - 3rd Party, with examples being: lost data due to mishandling, storage of data under unsuitable conditions …|Well Delivery Schema Group|RiskConsequenceCategory:Information:|Workbook Published/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Information-Client|Information-Client|Information - Client|-|Consequences related to Information - Client, with examples being:  incomplete data acquisition, lost data due to mishandling, storage of data under unsuitable conditions …|Well Delivery Schema Group|RiskConsequenceCategory:Information:|Workbook Published/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Information-Schlumberger|Information-Schlumberger|Information - Schlumberger|-|Consequences related to Information - Schlumberger, with examples being: lost data due to mishandling, storage of data under unsuitable conditions …|Well Delivery Schema Group|RiskConsequenceCategory:Information:|Workbook Published/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|InjectionShutdown-GasOrWaterInjection|InjectionShutdown-GasOrWaterInjection|Injection shutdown (gas or water injection)|-|Shut down of injection (gas or water)|Well Delivery Schema Group|RiskConsequenceCategory:BusinessAndReputation:|Workbook Published/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|NPT3rdParty|NPT3rdParty|NPT 3rd Party|-|Consequences related to NPT 3rd Party, with an example being financial loss associated with Non-Productive Time during operations|Well Delivery Schema Group|RiskConsequenceCategory:BusinessAndReputation:|Workbook Published/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|NPTClient|NPTClient|NPT Client|-|Consequences related to NPT Client, with an example being financial loss associated with Non-Productive Time during operations|Well Delivery Schema Group|RiskConsequenceCategory:BusinessAndReputation:|Workbook Published/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|PersonnelInjury|PersonnelInjury|Personnel Injury|-|Consequences related to Personnel Injury, with examples being; time away from work, ability to perform a restricted scope of work|Well Delivery Schema Group|RiskConsequenceCategory:HealthAndSafety:|Workbook Published/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|PersonnelNon-OccupationalIllness|PersonnelNon-OccupationalIllness|Personnel Non-Occupational Illness|-|Consequences related to Personnel Non-Occupational Illness, with examples being; heart disease, diabetes …|Well Delivery Schema Group|RiskConsequenceCategory:HealthAndSafety:|Workbook Published/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|PersonnelOccupationalIllness|PersonnelOccupationalIllness|Personnel Occupational Illness|-|Consequences related to Personnel Occupational Illness, with examples being; skin or respiratory irritation from exposure to chemicals …|Well Delivery Schema Group|RiskConsequenceCategory:HealthAndSafety:|Workbook Published/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|ProductionShutdown-OilAnd-OrGasSystem|ProductionShutdown-OilAnd-OrGasSystem|Production shutdown (oil and/or gas system)|-|Shut down of production oil and/or gas)|Well Delivery Schema Group|RiskConsequenceCategory:BusinessAndReputation:|Workbook Published/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|PublicHealthAndSafety|PublicHealthAndSafety|Public HealthAndSafety|-|Consequences related to the health and safety of the public|Well Delivery Schema Group|RiskConsequenceCategory:HealthAndSafety:|Workbook Published/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|ReducedExport-Loading|ReducedExport-Loading|Reduced export/loading|-|Reduction in export/loading|Well Delivery Schema Group|RiskConsequenceCategory:BusinessAndReputation:|Workbook Published/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|ReducedInjection-GasOrWaterInjection|ReducedInjection-GasOrWaterInjection|Reduced injection (gas or water injection)|-|Reduction in injection (gas or water)|Well Delivery Schema Group|RiskConsequenceCategory:BusinessAndReputation:|Workbook Published/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|ReducedProduction-OilAnd-OrGasSystem|ReducedProduction-OilAnd-OrGasSystem|Reduced production(oil and/or gas system)|-|Reduction of production (oil and/or gas)|Well Delivery Schema Group|RiskConsequenceCategory:BusinessAndReputation:|Workbook Published/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Redundancy-SpareCapacityReducedOrLost|Redundancy-SpareCapacityReducedOrLost|Redundancy, spare capacity reduced or lost|-|Reduction or loss of spare capacity|Well Delivery Schema Group|RiskConsequenceCategory:BusinessAndReputation:|Workbook Published/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|ShutdownOfMultipleWells|ShutdownOfMultipleWells|Shutdown of multiple wells|-|Multiple wells shut down|Well Delivery Schema Group|RiskConsequenceCategory:BusinessAndReputation:|Workbook Published/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|ShutdownOfSingleWell|ShutdownOfSingleWell|Shutdown of single well|-|a single well shut down|Well Delivery Schema Group|RiskConsequenceCategory:BusinessAndReputation:|Workbook Published/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|WorkforceHealthAndSafety|WorkforceHealthAndSafety|Workforce HealthAndSafety|-|Consequences related to the health and safety of the work force|Well Delivery Schema Group|RiskConsequenceCategory:HealthAndSafety:|Workbook Published/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
 
 
  
@@ -153,7 +183,9 @@ References the consequence sub-category of the risk. Possible effects arising we
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
-| Referred to by | [DenormalizationAndCounterConfiguration.1.0.0](DenormalizationAndCounterConfiguration.1.0.0.md) | Configurations[].PrioritizedIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
@@ -161,17 +193,9 @@ References the consequence sub-category of the risk. Possible effects arising we
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
-# E-R Diagram RiskConsequenceSubCategory
- 
-![RiskConsequenceSubCategory.1.0.0](../_diagrams/reference-data/RiskConsequenceSubCategory.1.0.0.png)
- 
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
- 
+
 # About the Report
- 
+
 The report presents the un-wrapped schema, i.e. any schema fragment inclusions are chased and included. The nested structure of the schema is represented by a "." notation. Example:
 ```
 {
@@ -182,13 +206,13 @@ The report presents the un-wrapped schema, i.e. any schema fragment inclusions a
 ```
 This results into the "Cumulative Name" `PropertyBlock.NestedProperty`.
 The documentation of the `PropertyBlock` object will appear in _italic_.
- 
+
 DEPRECATED properties or sub-structures are marked with ~~strike through text~~.
- 
+
 Arrays are indicated in "Cumulative Name" by `[]`.
- 
+
 In some places the schema uses the `oneOf` JSON schema keyword. The array members represent schema options or alternatives. Only one option is realized in a specific record. For the documentation the alternatives are listed in the "Parent Type" column with the `oneOf[n]` label; "n" represents the running number of the option in the `oneOf` array.
- 
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

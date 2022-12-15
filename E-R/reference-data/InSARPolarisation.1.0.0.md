@@ -17,6 +17,36 @@ the reference value type defining the radar polarisation utilised for the image 
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams InSARPolarisation
+
+
+## Outgoing Relationships for InSARPolarisation
+
+![InSARPolarisation](../_diagrams/reference-data/InSARPolarisation.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## InSARPolarisation Referenced by other Entities
+
+![InSARPolarisation](../_diagrams/reference-data/InSARPolarisation.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# InSARPolarisation Properties
+
 ## 1. Table of InSARPolarisation System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -102,12 +132,12 @@ the reference value type defining the radar polarisation utilised for the image 
 * The table below shows all 4 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--InSARPolarisation:`|Code|Name|NameAlias[].AliasName|Description|AttributionAuthority|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|-----|
-|HH|HH|HH|Horizonal Horizonal|Horizontally transmitted waves that are received back at the sensor horizontally|OSDU|Workbook Published/InSARPolarisation.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
-|HV|HV|HV|Horizonal Vertical|Horizontally transmitted waves that are received back at the sensor vertically|OSDU|Workbook Published/InSARPolarisation.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
-|VH|VH|VH|Vertical Horizonal|Vertically transmitted waves that are received back at the sensor horizontally|OSDU|Workbook Published/InSARPolarisation.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
-|VV|VV|VV|Vertical Vertical|Vertically transmitted waves that are received back at the sensor vertically|OSDU|Workbook Published/InSARPolarisation.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
+|`id` with prefix `namespace:reference-data--InSARPolarisation:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|HH|HH|HH|-|Horizontally transmitted waves that are received back at the sensor horizontally|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Horizonal&nbsp;Horizonal"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook Published/InSARPolarisation.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
+|HV|HV|HV|-|Horizontally transmitted waves that are received back at the sensor vertically|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Horizonal&nbsp;Vertical"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook Published/InSARPolarisation.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
+|VH|VH|VH|-|Vertically transmitted waves that are received back at the sensor horizontally|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Vertical&nbsp;Horizonal"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook Published/InSARPolarisation.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
+|VV|VV|VV|-|Vertically transmitted waves that are received back at the sensor vertically|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Vertical&nbsp;Vertical"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook Published/InSARPolarisation.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
 
 
  
@@ -118,7 +148,9 @@ the reference value type defining the radar polarisation utilised for the image 
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
-| Referred to by | [DenormalizationAndCounterConfiguration.1.0.0](DenormalizationAndCounterConfiguration.1.0.0.md) | Configurations[].PrioritizedIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
@@ -126,17 +158,9 @@ the reference value type defining the radar polarisation utilised for the image 
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
-# E-R Diagram InSARPolarisation
- 
-![InSARPolarisation.1.0.0](../_diagrams/reference-data/InSARPolarisation.1.0.0.png)
- 
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
- 
+
 # About the Report
- 
+
 The report presents the un-wrapped schema, i.e. any schema fragment inclusions are chased and included. The nested structure of the schema is represented by a "." notation. Example:
 ```
 {
@@ -147,13 +171,13 @@ The report presents the un-wrapped schema, i.e. any schema fragment inclusions a
 ```
 This results into the "Cumulative Name" `PropertyBlock.NestedProperty`.
 The documentation of the `PropertyBlock` object will appear in _italic_.
- 
+
 DEPRECATED properties or sub-structures are marked with ~~strike through text~~.
- 
+
 Arrays are indicated in "Cumulative Name" by `[]`.
- 
+
 In some places the schema uses the `oneOf` JSON schema keyword. The array members represent schema options or alternatives. Only one option is realized in a specific record. For the documentation the alternatives are listed in the "Parent Type" column with the `oneOf[n]` label; "n" represents the running number of the option in the `oneOf` array.
- 
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

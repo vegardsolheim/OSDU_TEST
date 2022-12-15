@@ -1,0 +1,47 @@
+@startuml
+hide methods
+skinparam groupInheritance 2
+skinparam class {
+    ArrowColor Black
+    BorderColor Black
+    BackgroundColor<<master-data>> LightSalmon
+    BackgroundColor<<work-product-component>> Gold
+    BackgroundColor<<abstract>> LightSteelBlue
+    BackgroundColor<<dataset>> Ivory
+    BackgroundColor<<reference-data>> Turquoise
+    BackgroundColor<<Abstraction>> LightSkyBlue
+    BackgroundColor<<error>> Red
+    BackgroundColor<<Activity>> LightSkyBlue
+    BackgroundColor<<ReferenceType>> LightSkyBlue
+    BackgroundColor<<WorkProductComponent>> LightSkyBlue
+    BackgroundColor<<Project>> LightSkyBlue
+    BackgroundColor<<File>> LightSkyBlue
+    BackgroundColor<<FileCollection>> LightSkyBlue
+    BackgroundColor<<MasterData>> LightSkyBlue
+    BackgroundColor<<nested array>> WhiteSmoke
+    BackgroundColor<<nested>> WhiteSmoke
+    packageStyle rectangle
+}
+package "RockSample Referenced-by View" <<rectangle>>
+{
+class "<size:16>RockSample</size>" as RockSample <<master-data>>
+left to right direction
+class "RockSample" <<master-data>>
+package "master-data Entities" as MasterData <<frame>>
+{
+class "RockSample" <<master-data>> {
+ParentSampleID
+}
+}
+package "work-product-component Entities" as WorkProductComponent <<frame>>
+{
+class "RockSampleAnalysis" <<work-product-component>> {
+RockSampleID
+}
+}
+"MasterData" -->  "RockSample" 
+"WorkProductComponent" -->  "RockSample" 
+abstract "AbstractMaster" <<Abstraction>>
+"RockSample" -right-|>  "AbstractMaster"
+}
+@enduml

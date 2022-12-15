@@ -7,7 +7,8 @@
 The schema fragment included by facilities. A facility is a grouping of equipment that is located within a specific geographic boundary or site and that is used in the context of energy-related activities such as exploration, extraction, generation, storage, processing, disposal, supply, or transfer. Clarifications: (1) A facility may be surface or subsurface located. (2) Usually facility equipment is commonly owned or operated. (3) Industry definitions may vary and differ from this one. This schema fragment is included by Well, Wellbore, Rig, as well as Tank Batteries, Compression Stations, Storage Facilities, Wind Farms, Wind Turbines, Mining Facilities, etc., once these types are included in to the OSDU.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractFacility:1.0.0`
 * Schema status: PUBLISHED
-* **Migration Guide** [`osdu:wks:AbstractFacility:1.0.0`](../../Guides/MigrationGuides/M10/AbstractFacility.1.0.0.md)
+* **Superseded by** &rarr; [`osdu:wks:AbstractFacility:1.1.0`](AbstractFacility.1.1.0.md)
+* **Migration Guide (M10)** [`osdu:wks:AbstractFacility:1.0.0`](../../Guides/MigrationGuides/M10/AbstractFacility.1.0.0.md)
 * Link to &rarr; [Proposal workbook AbstractFacility.1.0.0.xlsx](../../Proposals/abstract/AbstractFacility.1.0.0.xlsx) — (the link is only navigable in the Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractFacility.1.0.0.json](../../Authoring/abstract/AbstractFacility.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractFacility.1.0.0.json](../../Generated/abstract/AbstractFacility.1.0.0.json)
@@ -15,6 +16,36 @@ The schema fragment included by facilities. A facility is a grouping of equipmen
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams AbstractFacility
+
+
+## Outgoing Relationships for AbstractFacility
+
+![AbstractFacility](../_diagrams/abstract/AbstractFacility.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## AbstractFacility Referenced by other Entities
+
+![AbstractFacility](../_diagrams/abstract/AbstractFacility.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# AbstractFacility Properties
+
 ## Table of AbstractFacility Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -62,28 +93,20 @@ The schema fragment included by facilities. A facility is a grouping of equipmen
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
+| Included by | [IsolatedInterval.1.0.0](../master-data/IsolatedInterval.1.0.0.md) | allOf | one |  |
 | Included by | [Rig.1.0.0](../master-data/Rig.1.0.0.md) | allOf | one |  |
 | Included by | [StorageFacility.1.0.0](../master-data/StorageFacility.1.0.0.md) | allOf | one |  |
 | Included by | [Well.1.0.0](../master-data/Well.1.0.0.md) | allOf | one |  |
 | Included by | [Well.1.1.0](../master-data/Well.1.1.0.md) | allOf | one |  |
-| Included by | [Well.1.2.0](../master-data/Well.1.2.0.md) | allOf | one |  |
 | Included by | [Wellbore.1.0.0](../master-data/Wellbore.1.0.0.md) | allOf | one |  |
 | Included by | [Wellbore.1.1.0](../master-data/Wellbore.1.1.0.md) | allOf | one |  |
-| Included by | [Wellbore.1.2.0](../master-data/Wellbore.1.2.0.md) | allOf | one |  |
+| Included by | [Wellbore.1.1.1](../master-data/Wellbore.1.1.1.md) | allOf | one |  |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
-# E-R Diagram AbstractFacility
- 
-![AbstractFacility.1.0.0](../_diagrams/abstract/AbstractFacility.1.0.0.png)
- 
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
- 
+
 # About the Report
- 
+
 The report presents the un-wrapped schema, i.e. any schema fragment inclusions are chased and included. The nested structure of the schema is represented by a "." notation. Example:
 ```
 {
@@ -94,13 +117,13 @@ The report presents the un-wrapped schema, i.e. any schema fragment inclusions a
 ```
 This results into the "Cumulative Name" `PropertyBlock.NestedProperty`.
 The documentation of the `PropertyBlock` object will appear in _italic_.
- 
+
 DEPRECATED properties or sub-structures are marked with ~~strike through text~~.
- 
+
 Arrays are indicated in "Cumulative Name" by `[]`.
- 
+
 In some places the schema uses the `oneOf` JSON schema keyword. The array members represent schema options or alternatives. Only one option is realized in a specific record. For the documentation the alternatives are listed in the "Parent Type" column with the `oneOf[n]` label; "n" represents the running number of the option in the `oneOf` array.
- 
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

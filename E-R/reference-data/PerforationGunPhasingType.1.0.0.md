@@ -17,6 +17,36 @@ The Perforating Gun Phasing (the angle between perforations), always measured in
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams PerforationGunPhasingType
+
+
+## Outgoing Relationships for PerforationGunPhasingType
+
+![PerforationGunPhasingType](../_diagrams/reference-data/PerforationGunPhasingType.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## PerforationGunPhasingType Referenced by other Entities
+
+![PerforationGunPhasingType](../_diagrams/reference-data/PerforationGunPhasingType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# PerforationGunPhasingType Properties
+
 ## 1. Table of PerforationGunPhasingType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -97,24 +127,24 @@ The Perforating Gun Phasing (the angle between perforations), always measured in
 
 # Reference Values for PerforationGunPhasingType.1.0.0
 
-* Status: Authoring
+* Status: Published
 * Governance: OPEN
 * The table below shows all 11 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--PerforationGunPhasingType:`|Code|Name|Description|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|
-|0-deg|0-deg|0|0 deg|Workbook Authoring/PerforationGunPhasingType.1.0.0.xlsx; commit SHA d510211b.|2022-07-19T10:22:03+02:00|
-|120-deg|120-deg|120|120 deg|Workbook Authoring/PerforationGunPhasingType.1.0.0.xlsx; commit SHA ce633bb8.|2022-07-15T13:22:17+02:00|
-|180-deg|180-deg|180|180 deg|Workbook Authoring/PerforationGunPhasingType.1.0.0.xlsx; commit SHA ce633bb8.|2022-07-15T13:22:17+02:00|
-|20-deg|20-deg|20|20 deg|Workbook Authoring/PerforationGunPhasingType.1.0.0.xlsx; commit SHA ce633bb8.|2022-07-15T13:22:17+02:00|
-|30-deg|30-deg|30|30 deg|Workbook Authoring/PerforationGunPhasingType.1.0.0.xlsx; commit SHA ce633bb8.|2022-07-15T13:22:17+02:00|
-|45-deg|45-deg|45|45 deg|Workbook Authoring/PerforationGunPhasingType.1.0.0.xlsx; commit SHA ce633bb8.|2022-07-15T13:22:17+02:00|
-|5-deg|5-deg|5|5 deg|Workbook Authoring/PerforationGunPhasingType.1.0.0.xlsx; commit SHA ce633bb8.|2022-07-15T13:22:17+02:00|
-|60-deg|60-deg|60|60 deg|Workbook Authoring/PerforationGunPhasingType.1.0.0.xlsx; commit SHA ce633bb8.|2022-07-15T13:22:17+02:00|
-|72-deg|72-deg|72|72 deg|Workbook Authoring/PerforationGunPhasingType.1.0.0.xlsx; commit SHA ce633bb8.|2022-07-15T13:22:17+02:00|
-|8-deg|8-deg|8|8 deg|Workbook Authoring/PerforationGunPhasingType.1.0.0.xlsx; commit SHA ce633bb8.|2022-07-15T13:22:17+02:00|
-|90-deg|90-deg|90|90 deg|Workbook Authoring/PerforationGunPhasingType.1.0.0.xlsx; commit SHA ce633bb8.|2022-07-15T13:22:17+02:00|
+|`id` with prefix `namespace:reference-data--PerforationGunPhasingType:`|Code|Name|Alias|Description|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|
+|0-deg|0-deg|0|-|0 deg|Workbook Published/PerforationGunPhasingType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|120-deg|120-deg|120|-|120 deg|Workbook Published/PerforationGunPhasingType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|180-deg|180-deg|180|-|180 deg|Workbook Published/PerforationGunPhasingType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|20-deg|20-deg|20|-|20 deg|Workbook Published/PerforationGunPhasingType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|30-deg|30-deg|30|-|30 deg|Workbook Published/PerforationGunPhasingType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|45-deg|45-deg|45|-|45 deg|Workbook Published/PerforationGunPhasingType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|5-deg|5-deg|5|-|5 deg|Workbook Published/PerforationGunPhasingType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|60-deg|60-deg|60|-|60 deg|Workbook Published/PerforationGunPhasingType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|72-deg|72-deg|72|-|72 deg|Workbook Published/PerforationGunPhasingType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|8-deg|8-deg|8|-|8 deg|Workbook Published/PerforationGunPhasingType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|90-deg|90-deg|90|-|90 deg|Workbook Published/PerforationGunPhasingType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
 
 
  
@@ -125,7 +155,9 @@ The Perforating Gun Phasing (the angle between perforations), always measured in
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
-| Referred to by | [DenormalizationAndCounterConfiguration.1.0.0](DenormalizationAndCounterConfiguration.1.0.0.md) | Configurations[].PrioritizedIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PerforationInterval.1.0.0](../master-data/PerforationInterval.1.0.0.md) | GunCarrierPhasing | one |  |
@@ -133,9 +165,9 @@ The Perforating Gun Phasing (the angle between perforations), always measured in
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # About the Report
- 
+
 The report presents the un-wrapped schema, i.e. any schema fragment inclusions are chased and included. The nested structure of the schema is represented by a "." notation. Example:
 ```
 {
@@ -146,13 +178,13 @@ The report presents the un-wrapped schema, i.e. any schema fragment inclusions a
 ```
 This results into the "Cumulative Name" `PropertyBlock.NestedProperty`.
 The documentation of the `PropertyBlock` object will appear in _italic_.
- 
+
 DEPRECATED properties or sub-structures are marked with ~~strike through text~~.
- 
+
 Arrays are indicated in "Cumulative Name" by `[]`.
- 
+
 In some places the schema uses the `oneOf` JSON schema keyword. The array members represent schema options or alternatives. Only one option is realized in a specific record. For the documentation the alternatives are listed in the "Parent Type" column with the `oneOf[n]` label; "n" represents the running number of the option in the `oneOf` array.
- 
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

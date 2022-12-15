@@ -16,6 +16,7 @@ annums
 aou
 asar
 asg
+astm
 auth
 autotracked
 avg
@@ -24,6 +25,7 @@ b
 baid
 barite
 bbox
+benchmarking
 bh
 bha
 bicubic
@@ -126,6 +128,7 @@ eml
 emw
 endian
 endianness
+endpoints
 energistics
 enum
 enumerations
@@ -140,8 +143,6 @@ extensible
 f
 facies
 favored
-fd
-fefe
 fiber
 filtrate
 finalization
@@ -228,11 +229,13 @@ klinkenberg
 kompsat
 kr
 l
+lahee
 lb
 lbc
 lbs
 lcm
 legaltags
+linearity
 listric
 lithologic
 lithological
@@ -293,6 +296,7 @@ ogc
 openhole
 optionally
 orig
+orthogonality
 orthorhombic
 osdu
 ovds
@@ -346,6 +350,7 @@ pswc
 pv
 pvt
 pwls
+qc
 radarsat
 raster
 ravinement
@@ -373,7 +378,7 @@ rulebase
 ruleset
 s
 sarid
-sc
+scalability
 schemas
 schlumberger
 segy
@@ -390,6 +395,7 @@ shx
 slabbed
 slackoff
 slb
+smtp
 southing
 sp
 spacings
@@ -399,7 +405,9 @@ spline
 srd
 srn
 ss
+ssl
 st
+starttls
 std
 steerable
 stewarding
@@ -431,6 +439,7 @@ tif
 timestamp
 titration
 tl
+tls
 tol
 topdrive
 topologically
@@ -451,6 +460,7 @@ twt
 uad
 uint
 unconformable
+unconformity
 underbalance
 underbalanced
 undrilled
@@ -470,7 +480,6 @@ utils
 utm
 uuid
 uwbi
-uwi
 v
 v0
 vds

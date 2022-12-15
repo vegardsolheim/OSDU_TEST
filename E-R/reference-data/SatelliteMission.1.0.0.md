@@ -17,6 +17,36 @@ The reference value type defining the satellite mission and the operational peri
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams SatelliteMission
+
+
+## Outgoing Relationships for SatelliteMission
+
+![SatelliteMission](../_diagrams/reference-data/SatelliteMission.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## SatelliteMission Referenced by other Entities
+
+![SatelliteMission](../_diagrams/reference-data/SatelliteMission.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# SatelliteMission Properties
+
 ## 1. Table of SatelliteMission System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -105,19 +135,19 @@ The reference value type defining the satellite mission and the operational peri
 * The table below shows all 11 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--SatelliteMission:`|Code|Name|OperationalPeriod[].StartYear|Description|AttributionAuthority|Source|CommitDate|OperationalPeriod[].EndYear|
+|`id` with prefix `namespace:reference-data--SatelliteMission:`|Code|Name|Alias|Description|OperationalPeriod|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|ALOS|ALOS|ALOS|2006|ALOS|OSDU|Workbook Published/SatelliteMission.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|None|
-|COSMOSkyMedSecondGeneration|COSMOSkyMedSecondGeneration|COSMO-SkyMed Second Generation|2019|COSMO-SkyMed Second Generation|OSDU|Workbook Published/SatelliteMission.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|None|
-|COSMOSkyMed|COSMOSkyMed|COSMO-SkyMed|2007|COSMO-SkyMed|OSDU|Workbook Published/SatelliteMission.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|None|
-|ENVISAT|ENVISAT|ENVISAT|2002|ENVISAT|OSDU|Workbook Published/SatelliteMission.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|2012|
-|ERS|ERS|ERS|1991|ERS|OSDU|Workbook Published/SatelliteMission.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|2011|
-|KOMPSAT|KOMPSAT|KOMPSAT|2013|KOMPSAT|OSDU|Workbook Published/SatelliteMission.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|None|
-|RADARSAT|RADARSAT|RADARSAT|1995|RADARSAT |OSDU|Workbook Published/SatelliteMission.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|None|
-|RISAT|RISAT|RISAT|2009|RISAT|OSDU|Workbook Published/SatelliteMission.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|None|
-|Sentinel|Sentinel|Sentinel-1|2014|Sentinel|OSDU|Workbook Published/SatelliteMission.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|None|
-|TanDEMX|TanDEMX|TanDEM-X|2010|TanDEM-X|OSDU|Workbook Published/SatelliteMission.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|None|
-|TerraSARX|TerraSARX|TerraSAR-X|2007|TerraSAR-X|OSDU|Workbook Published/SatelliteMission.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|None|
+|ALOS|ALOS|ALOS|-|ALOS|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"StartYear":&nbsp;2006<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook Published/SatelliteMission.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
+|COSMOSkyMedSecondGeneration|COSMOSkyMedSecondGeneration|COSMO-SkyMed Second Generation|-|COSMO-SkyMed Second Generation|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"StartYear":&nbsp;2019<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook Published/SatelliteMission.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
+|COSMOSkyMed|COSMOSkyMed|COSMO-SkyMed|-|COSMO-SkyMed|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"StartYear":&nbsp;2007<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook Published/SatelliteMission.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
+|ENVISAT|ENVISAT|ENVISAT|-|ENVISAT|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"EndYear":&nbsp;2012,<br>&nbsp;&nbsp;&nbsp;&nbsp;"StartYear":&nbsp;2002<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook Published/SatelliteMission.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
+|ERS|ERS|ERS|-|ERS|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"EndYear":&nbsp;2011,<br>&nbsp;&nbsp;&nbsp;&nbsp;"StartYear":&nbsp;1991<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook Published/SatelliteMission.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
+|KOMPSAT|KOMPSAT|KOMPSAT|-|KOMPSAT|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"StartYear":&nbsp;2013<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook Published/SatelliteMission.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
+|RADARSAT|RADARSAT|RADARSAT|-|RADARSAT|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"StartYear":&nbsp;1995<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook Published/SatelliteMission.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
+|RISAT|RISAT|RISAT|-|RISAT|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"StartYear":&nbsp;2009<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook Published/SatelliteMission.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
+|Sentinel|Sentinel|Sentinel-1|-|Sentinel|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"StartYear":&nbsp;2014<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook Published/SatelliteMission.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
+|TanDEMX|TanDEMX|TanDEM-X|-|TanDEM-X|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"StartYear":&nbsp;2010<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook Published/SatelliteMission.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
+|TerraSARX|TerraSARX|TerraSAR-X|-|TerraSAR-X|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"StartYear":&nbsp;2007<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook Published/SatelliteMission.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
 
 
  
@@ -128,7 +158,9 @@ The reference value type defining the satellite mission and the operational peri
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
-| Referred to by | [DenormalizationAndCounterConfiguration.1.0.0](DenormalizationAndCounterConfiguration.1.0.0.md) | Configurations[].PrioritizedIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
@@ -136,17 +168,9 @@ The reference value type defining the satellite mission and the operational peri
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
-# E-R Diagram SatelliteMission
- 
-![SatelliteMission.1.0.0](../_diagrams/reference-data/SatelliteMission.1.0.0.png)
- 
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
- 
+
 # About the Report
- 
+
 The report presents the un-wrapped schema, i.e. any schema fragment inclusions are chased and included. The nested structure of the schema is represented by a "." notation. Example:
 ```
 {
@@ -157,13 +181,13 @@ The report presents the un-wrapped schema, i.e. any schema fragment inclusions a
 ```
 This results into the "Cumulative Name" `PropertyBlock.NestedProperty`.
 The documentation of the `PropertyBlock` object will appear in _italic_.
- 
+
 DEPRECATED properties or sub-structures are marked with ~~strike through text~~.
- 
+
 Arrays are indicated in "Cumulative Name" by `[]`.
- 
+
 In some places the schema uses the `oneOf` JSON schema keyword. The array members represent schema options or alternatives. Only one option is realized in a specific record. For the documentation the alternatives are listed in the "Parent Type" column with the `oneOf[n]` label; "n" represents the running number of the option in the `oneOf` array.
- 
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

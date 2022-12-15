@@ -17,6 +17,36 @@ The type of a representation, such as, for example, 'PointSet', 'Polyline', 'Pol
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams RepresentationType
+
+
+## Outgoing Relationships for RepresentationType
+
+![RepresentationType](../_diagrams/reference-data/RepresentationType.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## RepresentationType Referenced by other Entities
+
+![RepresentationType](../_diagrams/reference-data/RepresentationType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# RepresentationType Properties
+
 ## 1. Table of RepresentationType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -102,19 +132,19 @@ The type of a representation, such as, for example, 'PointSet', 'Polyline', 'Pol
 * The table below shows all 11 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--RepresentationType:`|Code|Name|Description|AttributionAuthority|Source|CommitDate|NameAlias[].AliasName|
-|-----|-----|-----|-----|-----|-----|-----|-----|
-|Graph2D|Graph2D|Graph 2D|A representation composed of connected edges. Similar to Polyline Set where the polylines are connected to each other.|Energistics |Workbook Published/RepresentationType.1.0.0.xlsx; commit SHA ced93ae7.|2022-01-14T08:02:38+01:00|None|
-|Irregular2DGrid|Irregular2DGrid|Irregular 2D Grid|2D grid representation where the I axis and J axis are not cartesian ones.|Energistics |Workbook Published/RepresentationType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|None|
-|NonSealedSurfaceFramework|NonSealedSurfaceFramework|Non-Sealed Surface Framework|An organization of surfacic representations which all together correspond to a non-sealed representation of a structural model (not topographically fully consistent).|Energistics |Workbook Published/RepresentationType.1.0.0.xlsx; commit SHA ced93ae7.|2022-01-14T08:02:38+01:00|None|
-|PlaneSet|PlaneSet|Plane Set|2D plane, horizontal or tilted, used to represent fluid contacts.|Energistics |Workbook Published/RepresentationType.1.0.0.xlsx; commit SHA ced93ae7.|2022-01-14T08:02:38+01:00|None|
-|PointSet|PointSet|Point Set|1D representation composed of a set of points.|Energistics |Workbook Published/RepresentationType.1.0.0.xlsx; commit SHA ced93ae7.|2022-01-14T08:02:38+01:00|None|
-|PolylineSet|PolylineSet|Polyline Set|2D representation: Set of polylines (used to define the same geological object).|Energistics |Workbook Published/RepresentationType.1.0.0.xlsx; commit SHA ced93ae7.|2022-01-14T08:02:38+01:00|None|
-|Polyline|Polyline|Polyline|2D representation: continuous line composed of one or more line segments.|Energistics |Workbook Published/RepresentationType.1.0.0.xlsx; commit SHA ced93ae7.|2022-01-14T08:02:38+01:00|None|
-|Regular2DGrid|Regular2DGrid|Regular 2D Grid|A regular 2D grid which is not based on a seismic lattice. If your 2d grid is based on a seismic lattice, please use SeismicHorizon instead.|Energistics |Workbook Published/RepresentationType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|Regular Height Field|
-|SealedSurfaceFramework|SealedSurfaceFramework|Sealed Surface Framework|An organization of surfacic representations which all together correspond to a  sealed representation of a structural model.|Energistics |Workbook Published/RepresentationType.1.0.0.xlsx; commit SHA ced93ae7.|2022-01-14T08:02:38+01:00|None|
-|SealedVolumeFramework|SealedVolumeFramework|Sealed Volume Framework|A boundary representation (BREP) which represents the volume region of a structural model.|Energistics |Workbook Published/RepresentationType.1.0.0.xlsx; commit SHA ced93ae7.|2022-01-14T08:02:38+01:00|None|
-|TriangulatedSurface|TriangulatedSurface|Triangulated Surface|2D representation composed of a set of triangles.|Energistics |Workbook Published/RepresentationType.1.0.0.xlsx; commit SHA ced93ae7.|2022-01-14T08:02:38+01:00|None|
+|`id` with prefix `namespace:reference-data--RepresentationType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|NameAlias|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|Graph2D|Graph2D|Graph 2D|-|A representation composed of connected edges. Similar to Polyline Set where the polylines are connected to each other.|Energistics|Workbook Published/RepresentationType.1.0.0.xlsx; commit SHA ced93ae7.|2022-01-14T08:02:38+01:00|-|
+|Irregular2DGrid|Irregular2DGrid|Irregular 2D Grid|-|2D grid representation where the I axis and J axis are not cartesian ones.|Energistics|Workbook Published/RepresentationType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|-|
+|NonSealedSurfaceFramework|NonSealedSurfaceFramework|Non-Sealed Surface Framework|-|An organization of surfacic representations which all together correspond to a non-sealed representation of a structural model (not topographically fully consistent).|Energistics|Workbook Published/RepresentationType.1.0.0.xlsx; commit SHA ced93ae7.|2022-01-14T08:02:38+01:00|-|
+|PlaneSet|PlaneSet|Plane Set|-|2D plane, horizontal or tilted, used to represent fluid contacts.|Energistics|Workbook Published/RepresentationType.1.0.0.xlsx; commit SHA ced93ae7.|2022-01-14T08:02:38+01:00|-|
+|PointSet|PointSet|Point Set|-|1D representation composed of a set of points.|Energistics|Workbook Published/RepresentationType.1.0.0.xlsx; commit SHA ced93ae7.|2022-01-14T08:02:38+01:00|-|
+|PolylineSet|PolylineSet|Polyline Set|-|2D representation: Set of polylines (used to define the same geological object).|Energistics|Workbook Published/RepresentationType.1.0.0.xlsx; commit SHA ced93ae7.|2022-01-14T08:02:38+01:00|-|
+|Polyline|Polyline|Polyline|-|2D representation: continuous line composed of one or more line segments.|Energistics|Workbook Published/RepresentationType.1.0.0.xlsx; commit SHA ced93ae7.|2022-01-14T08:02:38+01:00|-|
+|Regular2DGrid|Regular2DGrid|Regular 2D Grid|-|A 2D representation based on a regular lattice defined in the (typically projected) coordinate reference system associated to the entity. The lattice may be matching a SeismicBinGrid when used in the context of seismic interpretations.|Energistics|Workbook Published/RepresentationType.1.0.0.xlsx; commit SHA 2f40c019.|2022-11-25T07:57:06+01:00|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Regular&nbsp;Height&nbsp;Field"<br>&nbsp;&nbsp;}<br>]|
+|SealedSurfaceFramework|SealedSurfaceFramework|Sealed Surface Framework|-|An organization of surfacic representations which all together correspond to a  sealed representation of a structural model.|Energistics|Workbook Published/RepresentationType.1.0.0.xlsx; commit SHA ced93ae7.|2022-01-14T08:02:38+01:00|-|
+|SealedVolumeFramework|SealedVolumeFramework|Sealed Volume Framework|-|A boundary representation (BREP) which represents the volume region of a structural model.|Energistics|Workbook Published/RepresentationType.1.0.0.xlsx; commit SHA ced93ae7.|2022-01-14T08:02:38+01:00|-|
+|TriangulatedSurface|TriangulatedSurface|Triangulated Surface|-|2D representation composed of a set of triangles.|Energistics|Workbook Published/RepresentationType.1.0.0.xlsx; commit SHA ced93ae7.|2022-01-14T08:02:38+01:00|-|
 
 
  
@@ -125,7 +155,9 @@ The type of a representation, such as, for example, 'PointSet', 'Polyline', 'Pol
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
-| Referred to by | [DenormalizationAndCounterConfiguration.1.0.0](DenormalizationAndCounterConfiguration.1.0.0.md) | Configurations[].PrioritizedIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [FaultSystem.1.1.0](../work-product-component/FaultSystem.1.1.0.md) | Faults[].Type | many (as array) |  |
 | Referred to by | [FaultSystem.1.2.0](../work-product-component/FaultSystem.1.2.0.md) | Faults[].Type | many (as array) |  |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
@@ -137,17 +169,9 @@ The type of a representation, such as, for example, 'PointSet', 'Polyline', 'Pol
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
-# E-R Diagram RepresentationType
- 
-![RepresentationType.1.0.0](../_diagrams/reference-data/RepresentationType.1.0.0.png)
- 
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
- 
+
 # About the Report
- 
+
 The report presents the un-wrapped schema, i.e. any schema fragment inclusions are chased and included. The nested structure of the schema is represented by a "." notation. Example:
 ```
 {
@@ -158,13 +182,13 @@ The report presents the un-wrapped schema, i.e. any schema fragment inclusions a
 ```
 This results into the "Cumulative Name" `PropertyBlock.NestedProperty`.
 The documentation of the `PropertyBlock` object will appear in _italic_.
- 
+
 DEPRECATED properties or sub-structures are marked with ~~strike through text~~.
- 
+
 Arrays are indicated in "Cumulative Name" by `[]`.
- 
+
 In some places the schema uses the `oneOf` JSON schema keyword. The array members represent schema options or alternatives. Only one option is realized in a specific record. For the documentation the alternatives are listed in the "Parent Type" column with the `oneOf[n]` label; "n" represents the running number of the option in the `oneOf` array.
- 
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

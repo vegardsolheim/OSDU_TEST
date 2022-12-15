@@ -16,6 +16,36 @@ Reflects the context of the PPFG acquired data (may be Pre-Drill/Post-Drill...)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams PPFGContextType
+
+
+## Outgoing Relationships for PPFGContextType
+
+![PPFGContextType](../_diagrams/reference-data/PPFGContextType.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## PPFGContextType Referenced by other Entities
+
+![PPFGContextType](../_diagrams/reference-data/PPFGContextType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# PPFGContextType Properties
+
 ## 1. Table of PPFGContextType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -92,16 +122,16 @@ Reflects the context of the PPFG acquired data (may be Pre-Drill/Post-Drill...)
 * The table below shows all 8 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--PPFGContextType:`|Code|Name|Description|AttributionAuthority|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|
-|BasinModel|BasinModel|Basin Model|Dataset resulting from a general basin modeling|OSDU|Workbook Published/PPFGContextType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|Estimated|Estimated|Estimated|Dataset built as an estimation from other datasource|OSDU|Workbook Published/PPFGContextType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|Inferred|Inferred|Inferred|Dataset deducted from a parent data|OSDU|Workbook Published/PPFGContextType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|InterpretationPostDrill|InterpretationPostDrill|Interpretation- PostDrill|Dataset resulting from a PostDrill Interpretation|OSDU|Workbook Published/PPFGContextType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|InterpretationPreDrill|InterpretationPreDrill|Interpretation- PreDrill|Dataset resulting from a PreDrill Interpretation|OSDU|Workbook Published/PPFGContextType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|Measured|Measured|Measured|Dataset resulting from raw measurement on site|OSDU|Workbook Published/PPFGContextType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|RealTime|RealTime|RealTime|Raw dataset resulting from a real time acquisition|OSDU|Workbook Published/PPFGContextType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|Transform|Transform|Transform|Dataset resulting from a transformation|OSDU|Workbook Published/PPFGContextType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|`id` with prefix `namespace:reference-data--PPFGContextType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|BasinModel|BasinModel|Basin Model|-|Dataset resulting from a general basin modeling|OSDU|Workbook Published/PPFGContextType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|Estimated|Estimated|Estimated|-|Dataset built as an estimation from other datasource|OSDU|Workbook Published/PPFGContextType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|Inferred|Inferred|Inferred|-|Dataset deducted from a parent data|OSDU|Workbook Published/PPFGContextType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|InterpretationPostDrill|InterpretationPostDrill|Interpretation- PostDrill|-|Dataset resulting from a PostDrill Interpretation|OSDU|Workbook Published/PPFGContextType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|InterpretationPreDrill|InterpretationPreDrill|Interpretation- PreDrill|-|Dataset resulting from a PreDrill Interpretation|OSDU|Workbook Published/PPFGContextType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|Measured|Measured|Measured|-|Dataset resulting from raw measurement on site|OSDU|Workbook Published/PPFGContextType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|RealTime|RealTime|RealTime|-|Raw dataset resulting from a real time acquisition|OSDU|Workbook Published/PPFGContextType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|Transform|Transform|Transform|-|Dataset resulting from a transformation|OSDU|Workbook Published/PPFGContextType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
 
 
  
@@ -112,7 +142,9 @@ Reflects the context of the PPFG acquired data (may be Pre-Drill/Post-Drill...)
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
-| Referred to by | [DenormalizationAndCounterConfiguration.1.0.0](DenormalizationAndCounterConfiguration.1.0.0.md) | Configurations[].PrioritizedIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PPFGDataset.1.0.0](../work-product-component/PPFGDataset.1.0.0.md) | ContextTypeID | one |  |
@@ -120,17 +152,9 @@ Reflects the context of the PPFG acquired data (may be Pre-Drill/Post-Drill...)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
-# E-R Diagram PPFGContextType
- 
-![PPFGContextType.1.0.0](../_diagrams/reference-data/PPFGContextType.1.0.0.png)
- 
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
- 
+
 # About the Report
- 
+
 The report presents the un-wrapped schema, i.e. any schema fragment inclusions are chased and included. The nested structure of the schema is represented by a "." notation. Example:
 ```
 {
@@ -141,13 +165,13 @@ The report presents the un-wrapped schema, i.e. any schema fragment inclusions a
 ```
 This results into the "Cumulative Name" `PropertyBlock.NestedProperty`.
 The documentation of the `PropertyBlock` object will appear in _italic_.
- 
+
 DEPRECATED properties or sub-structures are marked with ~~strike through text~~.
- 
+
 Arrays are indicated in "Cumulative Name" by `[]`.
- 
+
 In some places the schema uses the `oneOf` JSON schema keyword. The array members represent schema options or alternatives. Only one option is realized in a specific record. For the documentation the alternatives are listed in the "Parent Type" column with the `oneOf[n]` label; "n" represents the running number of the option in the `oneOf` array.
- 
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

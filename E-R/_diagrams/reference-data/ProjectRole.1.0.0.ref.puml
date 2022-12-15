@@ -1,0 +1,51 @@
+@startuml
+hide methods
+skinparam groupInheritance 2
+skinparam class {
+    ArrowColor Black
+    BorderColor Black
+    BackgroundColor<<master-data>> LightSalmon
+    BackgroundColor<<work-product-component>> Gold
+    BackgroundColor<<abstract>> LightSteelBlue
+    BackgroundColor<<dataset>> Ivory
+    BackgroundColor<<reference-data>> Turquoise
+    BackgroundColor<<Abstraction>> LightSkyBlue
+    BackgroundColor<<error>> Red
+    BackgroundColor<<Activity>> LightSkyBlue
+    BackgroundColor<<ReferenceType>> LightSkyBlue
+    BackgroundColor<<WorkProductComponent>> LightSkyBlue
+    BackgroundColor<<Project>> LightSkyBlue
+    BackgroundColor<<File>> LightSkyBlue
+    BackgroundColor<<FileCollection>> LightSkyBlue
+    BackgroundColor<<MasterData>> LightSkyBlue
+    BackgroundColor<<nested array>> WhiteSmoke
+    BackgroundColor<<nested>> WhiteSmoke
+    packageStyle rectangle
+}
+package "ProjectRole Referenced-by View" <<rectangle>>
+{
+class "<size:16>ProjectRole</size>" as ProjectRole <<reference-data>>
+left to right direction
+class "ProjectRole" <<reference-data>>
+package "abstract Entities" as Abstract <<frame>>
+{
+abstract "AbstractProject" <<Abstraction>> {
+ActivityPlan  →  Personnel[].ProjectRoleID
+BHARun  →  Personnel[].ProjectRoleID
+EvaluationPlan  →  Personnel[].ProjectRoleID
+RigUtilization  →  Personnel[].ProjectRoleID
+Seismic2DInterpretationSet  →  Personnel[].ProjectRoleID
+Seismic3DInterpretationSet  →  Personnel[].ProjectRoleID
+SeismicAcquisitionSurvey  →  Personnel[].ProjectRoleID
+SeismicProcessingProject  →  Personnel[].ProjectRoleID
+SurveyProgram  →  Personnel[].ProjectRoleID
+WellActivity  →  Personnel[].ProjectRoleID
+WellActivityProgram  →  Personnel[].ProjectRoleID
+WellBarrierElementTest  →  Personnel[].ProjectRoleID
+}
+}
+"Abstract" -->  "ProjectRole" 
+abstract "AbstractReferenceType" <<Abstraction>>
+"ProjectRole" -right-|>  "AbstractReferenceType"
+}
+@enduml

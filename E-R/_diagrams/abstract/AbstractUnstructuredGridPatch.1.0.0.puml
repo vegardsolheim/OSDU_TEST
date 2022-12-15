@@ -1,8 +1,13 @@
 @startuml
+hide methods
+skinparam groupInheritance 2
 skinparam class {
+    ArrowColor Black
+    BorderColor Black
     BackgroundColor<<master-data>> LightSalmon
     BackgroundColor<<work-product-component>> Gold
     BackgroundColor<<abstract>> LightSteelBlue
+    BackgroundColor<<dataset>> Ivory
     BackgroundColor<<reference-data>> Turquoise
     BackgroundColor<<Abstraction>> LightSkyBlue
     BackgroundColor<<error>> Red
@@ -10,33 +15,21 @@ skinparam class {
     BackgroundColor<<ReferenceType>> LightSkyBlue
     BackgroundColor<<WorkProductComponent>> LightSkyBlue
     BackgroundColor<<Project>> LightSkyBlue
-    BackgroundColor<<Survey>> LightSkyBlue
-    BackgroundColor<<Dataset>> LightSkyBlue
     BackgroundColor<<File>> LightSkyBlue
     BackgroundColor<<FileCollection>> LightSkyBlue
+    BackgroundColor<<MasterData>> LightSkyBlue
+    BackgroundColor<<nested array>> WhiteSmoke
+    BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "AbstractUnstructuredGridPatch.1.0.0 Entity" <<rectangle>>
+package "AbstractUnstructuredGridPatch Outgoing Relationships View" <<rectangle>>
 {
-abstract class "AbstractUnstructuredGridPatch" <<abstract>>
-   note top of "AbstractUnstructuredGridPatch" : Class evaluated\nin this E-R diagram
-   class "CellShapeType" <<reference-data>>
-   "AbstractUnstructuredGridPatch" --> "1" "CellShapeType" : "CellShapeID"
-   abstract class "AbstractReferenceType" <<abstract>>
-   "CellShapeType" *-- "1" "AbstractReferenceType" : "allOf"
+abstract "<size:16>AbstractUnstructuredGridPatch</size>" as AbstractUnstructuredGridPatch <<abstract>>
+
+class "Reference Data Relationships" <<reference-data>> {
+==
+"data.CellShapeID" → CellShapeType
 }
-package "Legend"  <<rectangle>> #EEEEEE {
-   abstract class "Super Type" <<Abstraction>>
-   class MasterDataEntity <<master-data>>
-   class WorkProductComponent <<work-product-component>>
-   abstract class AbstractEntity <<abstract>>
-   "Super Type" <|-- MasterDataEntity
-   MasterDataEntity *- "1" AbstractEntity : MasterDataEntity\nis composed of one\nAbstractEntity
-   WorkProductComponent *- "*" AbstractEntity : WorkProductComponent\nis composed of many\nAbstractEntities
-   MasterDataEntity "1" <-- WorkProductComponent : Relationship\nto one
-   class UnspecifiedEntity <<any-group-type>>
-   WorkProductComponent --> "*" UnspecifiedEntity: Named relationship\nto many
-   class ReferenceEntity << reference-data >>
-   WorkProductComponent --> "1" ReferenceEntity: Named relationship\nto one
+"AbstractUnstructuredGridPatch" .up.> "Reference Data Relationships"
 }
 @enduml

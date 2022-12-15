@@ -17,6 +17,36 @@ The reference value type defining the frequency band of the radar used for the i
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams InSARFrequencyBand
+
+
+## Outgoing Relationships for InSARFrequencyBand
+
+![InSARFrequencyBand](../_diagrams/reference-data/InSARFrequencyBand.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## InSARFrequencyBand Referenced by other Entities
+
+![InSARFrequencyBand](../_diagrams/reference-data/InSARFrequencyBand.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# InSARFrequencyBand Properties
+
 ## 1. Table of InSARFrequencyBand System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -102,19 +132,19 @@ The reference value type defining the frequency band of the radar used for the i
 * The table below shows all 11 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--InSARFrequencyBand:`|Code|Name|Description|AttributionAuthority|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|
-|C|C|C|4 - 8 GHz; 37.5-75mm wavelength range |OSDU|Workbook Published/InSARFrequencyBand.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
-|Ka|Ka|Ka|26.5-40 GHz; 7.5-11.3mm wavelength range  |OSDU|Workbook Published/InSARFrequencyBand.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
-|Ku|Ku|Ku|12.5-18 GHz; 16.7-24mm wavelength range |OSDU|Workbook Published/InSARFrequencyBand.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
-|K|K|K|18-26.5 GHz; 11.3-16.7mm wavelength range |OSDU|Workbook Published/InSARFrequencyBand.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
-|L|L|L|1-2 GHz; 150-300 mm wavelength range |OSDU|Workbook Published/InSARFrequencyBand.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
-|Millimeter|Millimeter|Millimeter|110-300 GHz; 1.0-2.73mm wavelength range |OSDU|Workbook Published/InSARFrequencyBand.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
-|P|P|P|230 MHz-1GHz; 300-1300mm wavelength range |OSDU|Workbook Published/InSARFrequencyBand.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
-|S|S|S|2-4 GHz; 75-150mm wavelength range |OSDU|Workbook Published/InSARFrequencyBand.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
-|V|V|V|40-75 GHz; 4.0-7.5mm wavelength range |OSDU|Workbook Published/InSARFrequencyBand.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
-|W|W|W|75-110 GHz; 2.73-4.0mm wavelength range |OSDU|Workbook Published/InSARFrequencyBand.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
-|X|X|X|8 - 12.5 GHz; 24-37.5mm wavelength range |OSDU|Workbook Published/InSARFrequencyBand.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
+|`id` with prefix `namespace:reference-data--InSARFrequencyBand:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|C|C|C|-|4 - 8 GHz; 37.5-75mm wavelength range|OSDU|Workbook Published/InSARFrequencyBand.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
+|Ka|Ka|Ka|-|26.5-40 GHz; 7.5-11.3mm wavelength range|OSDU|Workbook Published/InSARFrequencyBand.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
+|Ku|Ku|Ku|-|12.5-18 GHz; 16.7-24mm wavelength range|OSDU|Workbook Published/InSARFrequencyBand.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
+|K|K|K|-|18-26.5 GHz; 11.3-16.7mm wavelength range|OSDU|Workbook Published/InSARFrequencyBand.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
+|L|L|L|-|1-2 GHz; 150-300 mm wavelength range|OSDU|Workbook Published/InSARFrequencyBand.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
+|Millimeter|Millimeter|Millimeter|-|110-300 GHz; 1.0-2.73mm wavelength range|OSDU|Workbook Published/InSARFrequencyBand.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
+|P|P|P|-|230 MHz-1GHz; 300-1300mm wavelength range|OSDU|Workbook Published/InSARFrequencyBand.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
+|S|S|S|-|2-4 GHz; 75-150mm wavelength range|OSDU|Workbook Published/InSARFrequencyBand.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
+|V|V|V|-|40-75 GHz; 4.0-7.5mm wavelength range|OSDU|Workbook Published/InSARFrequencyBand.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
+|W|W|W|-|75-110 GHz; 2.73-4.0mm wavelength range|OSDU|Workbook Published/InSARFrequencyBand.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
+|X|X|X|-|8 - 12.5 GHz; 24-37.5mm wavelength range|OSDU|Workbook Published/InSARFrequencyBand.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
 
 
  
@@ -125,7 +155,9 @@ The reference value type defining the frequency band of the radar used for the i
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
-| Referred to by | [DenormalizationAndCounterConfiguration.1.0.0](DenormalizationAndCounterConfiguration.1.0.0.md) | Configurations[].PrioritizedIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
@@ -133,17 +165,9 @@ The reference value type defining the frequency band of the radar used for the i
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
-# E-R Diagram InSARFrequencyBand
- 
-![InSARFrequencyBand.1.0.0](../_diagrams/reference-data/InSARFrequencyBand.1.0.0.png)
- 
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
- 
+
 # About the Report
- 
+
 The report presents the un-wrapped schema, i.e. any schema fragment inclusions are chased and included. The nested structure of the schema is represented by a "." notation. Example:
 ```
 {
@@ -154,13 +178,13 @@ The report presents the un-wrapped schema, i.e. any schema fragment inclusions a
 ```
 This results into the "Cumulative Name" `PropertyBlock.NestedProperty`.
 The documentation of the `PropertyBlock` object will appear in _italic_.
- 
+
 DEPRECATED properties or sub-structures are marked with ~~strike through text~~.
- 
+
 Arrays are indicated in "Cumulative Name" by `[]`.
- 
+
 In some places the schema uses the `oneOf` JSON schema keyword. The array members represent schema options or alternatives. Only one option is realized in a specific record. For the documentation the alternatives are listed in the "Parent Type" column with the `oneOf[n]` label; "n" represents the running number of the option in the `oneOf` array.
- 
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

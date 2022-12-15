@@ -17,6 +17,36 @@ The Deposition Geometry classification (corresponding to Energistics RESQML Depo
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams DepositionGeometryType
+
+
+## Outgoing Relationships for DepositionGeometryType
+
+![DepositionGeometryType](../_diagrams/reference-data/DepositionGeometryType.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## DepositionGeometryType Referenced by other Entities
+
+![DepositionGeometryType](../_diagrams/reference-data/DepositionGeometryType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# DepositionGeometryType Properties
+
 ## 1. Table of DepositionGeometryType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -102,12 +132,12 @@ The Deposition Geometry classification (corresponding to Energistics RESQML Depo
 * The table below shows all 4 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--DepositionGeometryType:`|Code|Name|NameAlias[].AliasName|NameAlias[].AliasNameTypeID|NameAlias[].DefinitionOrganisationID|Description|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|ParallelToAnotherBoundary|ParallelToAnotherBoundary|Parallel to another Boundary|parallel to another boundary|AliasNameType:IndustryCode:|StandardsOrganisation:Energistics%20RESQML%20201:|Indicates that the layering of the unit is parallel to a boundary which is not the top nor the bottom of the unit|Energistics|RESQML|2|Workbook Published/DepositionGeometryType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
-|ParallelToBottom|ParallelToBottom|Parallel to Bottom|parallel to bottom|AliasNameType:IndustryCode:|StandardsOrganisation:Energistics%20RESQML%20201:|Indicates that the layering of the unit is parallel to the bottom of the unit|Energistics|RESQML|2|Workbook Published/DepositionGeometryType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
-|ParallelToTop|ParallelToTop|Parallel to Top|parallel to top|AliasNameType:IndustryCode:|StandardsOrganisation:Energistics%20RESQML%20201:|Indicates that the layering of the unit is parallel to the top of the unit|Energistics|RESQML|2|Workbook Published/DepositionGeometryType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
-|ProportionalBetweenTopAndBottom|ProportionalBetweenTopAndBottom|Proportional between Top and Bottom|proportional between top and bottom|AliasNameType:IndustryCode:|StandardsOrganisation:Energistics%20RESQML%20201:|Indicates that the layering of the unit is proportional between the top and the bottom of the unit|Energistics|RESQML|2|Workbook Published/DepositionGeometryType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
+|`id` with prefix `namespace:reference-data--DepositionGeometryType:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|ParallelToAnotherBoundary|ParallelToAnotherBoundary|Parallel to another Boundary|-|Indicates that the layering of the unit is parallel to a boundary which is not the top nor the bottom of the unit|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"parallel&nbsp;to&nbsp;another&nbsp;boundary",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:IndustryCode:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:Energistics%20RESQML%20201:"<br>&nbsp;&nbsp;}<br>]|Energistics|RESQML|2|Workbook Published/DepositionGeometryType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
+|ParallelToBottom|ParallelToBottom|Parallel to Bottom|-|Indicates that the layering of the unit is parallel to the bottom of the unit|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"parallel&nbsp;to&nbsp;bottom",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:IndustryCode:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:Energistics%20RESQML%20201:"<br>&nbsp;&nbsp;}<br>]|Energistics|RESQML|2|Workbook Published/DepositionGeometryType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
+|ParallelToTop|ParallelToTop|Parallel to Top|-|Indicates that the layering of the unit is parallel to the top of the unit|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"parallel&nbsp;to&nbsp;top",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:IndustryCode:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:Energistics%20RESQML%20201:"<br>&nbsp;&nbsp;}<br>]|Energistics|RESQML|2|Workbook Published/DepositionGeometryType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
+|ProportionalBetweenTopAndBottom|ProportionalBetweenTopAndBottom|Proportional between Top and Bottom|-|Indicates that the layering of the unit is proportional between the top and the bottom of the unit|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"proportional&nbsp;between&nbsp;top&nbsp;and&nbsp;bottom",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:IndustryCode:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:Energistics%20RESQML%20201:"<br>&nbsp;&nbsp;}<br>]|Energistics|RESQML|2|Workbook Published/DepositionGeometryType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
 
 
  
@@ -118,7 +148,9 @@ The Deposition Geometry classification (corresponding to Energistics RESQML Depo
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
-| Referred to by | [DenormalizationAndCounterConfiguration.1.0.0](DenormalizationAndCounterConfiguration.1.0.0.md) | Configurations[].PrioritizedIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
@@ -126,17 +158,9 @@ The Deposition Geometry classification (corresponding to Energistics RESQML Depo
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
-# E-R Diagram DepositionGeometryType
- 
-![DepositionGeometryType.1.0.0](../_diagrams/reference-data/DepositionGeometryType.1.0.0.png)
- 
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
- 
+
 # About the Report
- 
+
 The report presents the un-wrapped schema, i.e. any schema fragment inclusions are chased and included. The nested structure of the schema is represented by a "." notation. Example:
 ```
 {
@@ -147,13 +171,13 @@ The report presents the un-wrapped schema, i.e. any schema fragment inclusions a
 ```
 This results into the "Cumulative Name" `PropertyBlock.NestedProperty`.
 The documentation of the `PropertyBlock` object will appear in _italic_.
- 
+
 DEPRECATED properties or sub-structures are marked with ~~strike through text~~.
- 
+
 Arrays are indicated in "Cumulative Name" by `[]`.
- 
+
 In some places the schema uses the `oneOf` JSON schema keyword. The array members represent schema options or alternatives. Only one option is realized in a specific record. For the documentation the alternatives are listed in the "Parent Type" column with the `oneOf[n]` label; "n" represents the running number of the option in the `oneOf` array.
- 
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

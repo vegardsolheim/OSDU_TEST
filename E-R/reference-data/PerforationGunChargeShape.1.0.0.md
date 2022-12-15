@@ -17,6 +17,36 @@ The Perforating Gun Charge Shape used in a perforation interval.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams PerforationGunChargeShape
+
+
+## Outgoing Relationships for PerforationGunChargeShape
+
+![PerforationGunChargeShape](../_diagrams/reference-data/PerforationGunChargeShape.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## PerforationGunChargeShape Referenced by other Entities
+
+![PerforationGunChargeShape](../_diagrams/reference-data/PerforationGunChargeShape.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# PerforationGunChargeShape Properties
+
 ## 1. Table of PerforationGunChargeShape System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -97,19 +127,19 @@ The Perforating Gun Charge Shape used in a perforation interval.
 
 # Reference Values for PerforationGunChargeShape.1.0.0
 
-* Status: Authoring
+* Status: Published
 * Governance: OPEN
 * The table below shows all 6 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--PerforationGunChargeShape:`|Code|Name|Description|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|
-|BigHole|BigHole|Big Hole|Big Hole|Workbook Authoring/PerforationGunChargeShape.1.0.0.xlsx; commit SHA ce633bb8.|2022-07-15T13:22:17+02:00|
-|DeepPenetrating|DeepPenetrating|Deep Penetrating|Deep Penetrating|Workbook Authoring/PerforationGunChargeShape.1.0.0.xlsx; commit SHA ce633bb8.|2022-07-15T13:22:17+02:00|
-|EqualHole|EqualHole|Equal Hole|Equal Hole|Workbook Authoring/PerforationGunChargeShape.1.0.0.xlsx; commit SHA ce633bb8.|2022-07-15T13:22:17+02:00|
-|GoodHole|GoodHole|Good Hole|Good Hole|Workbook Authoring/PerforationGunChargeShape.1.0.0.xlsx; commit SHA ce633bb8.|2022-07-15T13:22:17+02:00|
-|Puncher|Puncher|Puncher|Puncher|Workbook Authoring/PerforationGunChargeShape.1.0.0.xlsx; commit SHA ce633bb8.|2022-07-15T13:22:17+02:00|
-|RectangularSlot|RectangularSlot|RectangularSlot|RectangularSlot|Workbook Authoring/PerforationGunChargeShape.1.0.0.xlsx; commit SHA ce633bb8.|2022-07-15T13:22:17+02:00|
+|`id` with prefix `namespace:reference-data--PerforationGunChargeShape:`|Code|Name|Alias|Description|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|
+|BigHole|BigHole|Big Hole|-|Big Hole charges produce larger hole size to maximise area open to flow.|Workbook Published/PerforationGunChargeShape.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|DeepPenetrating|DeepPenetrating|Deep Penetrating|-|Deep Penetrating charges shoot deep into the formation.|Workbook Published/PerforationGunChargeShape.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|EqualHole|EqualHole|Equal Hole|-|Equal Hole charges have the same uniform casing entry hole diameter independent of shot phasing and gun positioning.|Workbook Published/PerforationGunChargeShape.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|GoodHole|GoodHole|Good Hole|-|Good Hole charges balance penetration and hole size.|Workbook Published/PerforationGunChargeShape.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|Puncher|Puncher|Puncher|-|Puncher or circulation charges to establish circulation.|Workbook Published/PerforationGunChargeShape.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|RectangularSlot|RectangularSlot|Rectangular Slot|-|Rectangular Slot charges create rectangular slots in casing with no penetration into formation.|Workbook Published/PerforationGunChargeShape.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
 
 
  
@@ -120,7 +150,9 @@ The Perforating Gun Charge Shape used in a perforation interval.
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
-| Referred to by | [DenormalizationAndCounterConfiguration.1.0.0](DenormalizationAndCounterConfiguration.1.0.0.md) | Configurations[].PrioritizedIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PerforationInterval.1.0.0](../master-data/PerforationInterval.1.0.0.md) | ChargeShapeID | one |  |
@@ -128,9 +160,9 @@ The Perforating Gun Charge Shape used in a perforation interval.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # About the Report
- 
+
 The report presents the un-wrapped schema, i.e. any schema fragment inclusions are chased and included. The nested structure of the schema is represented by a "." notation. Example:
 ```
 {
@@ -141,13 +173,13 @@ The report presents the un-wrapped schema, i.e. any schema fragment inclusions a
 ```
 This results into the "Cumulative Name" `PropertyBlock.NestedProperty`.
 The documentation of the `PropertyBlock` object will appear in _italic_.
- 
+
 DEPRECATED properties or sub-structures are marked with ~~strike through text~~.
- 
+
 Arrays are indicated in "Cumulative Name" by `[]`.
- 
+
 In some places the schema uses the `oneOf` JSON schema keyword. The array members represent schema options or alternatives. Only one option is realized in a specific record. For the documentation the alternatives are listed in the "Parent Type" column with the `oneOf[n]` label; "n" represents the running number of the option in the `oneOf` array.
- 
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

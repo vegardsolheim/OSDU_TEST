@@ -9,8 +9,8 @@ A single logical dataset containing seismic samples.
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Supported formats: `SEGY`, `OpenVDS`, `OpenZGY`
-* **Superseded by** &rarr; [`osdu:wks:work-product-component--SeismicTraceData:1.1.0`](SeismicTraceData.1.1.0.md); **latest version**  &rarr; [`osdu:wks:work-product-component--SeismicTraceData:1.2.0`](SeismicTraceData.1.2.0.md)
-* **Migration Guide** [`osdu:wks:work-product-component--SeismicTraceData:1.0.0` &rarr; `osdu:wks:work-product-component--SeismicTraceData:1.1.0`](../../Guides/MigrationGuides/M10/SeismicTraceData.1.0.0.md)
+* **Superseded by** &rarr; [`osdu:wks:work-product-component--SeismicTraceData:1.1.0`](SeismicTraceData.1.1.0.md); **latest version**  &rarr; [`osdu:wks:work-product-component--SeismicTraceData:1.3.0`](SeismicTraceData.1.3.0.md)
+* **Migration Guide (M10)** [`osdu:wks:work-product-component--SeismicTraceData:1.0.0` &rarr; `osdu:wks:work-product-component--SeismicTraceData:1.1.0`](../../Guides/MigrationGuides/M10/SeismicTraceData.1.0.0.md)
 * Link to &rarr; [Authoring Schema SeismicTraceData.1.0.0.json](../../Authoring/work-product-component/SeismicTraceData.1.0.0.json)
 * Link to &rarr; [Generated Schema SeismicTraceData.1.0.0.json](../../Generated/work-product-component/SeismicTraceData.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource SeismicTraceData.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//work-product-component/SeismicTraceData.1.0.0.json)
@@ -19,6 +19,36 @@ A single logical dataset containing seismic samples.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams SeismicTraceData
+
+
+## Outgoing Relationships for SeismicTraceData
+
+![SeismicTraceData](../_diagrams/work-product-component/SeismicTraceData.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## SeismicTraceData Referenced by other Entities
+
+![SeismicTraceData](../_diagrams/work-product-component/SeismicTraceData.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# SeismicTraceData Properties
+
 ## 1. Table of SeismicTraceData System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -163,7 +193,7 @@ A single logical dataset containing seismic samples.
 |data.LiveTraceOutline.AppliedOperations[]|[AbstractSpatialLocation.1.0.0](../abstract/AbstractSpatialLocation.1.0.0.md)|string|optional|Operations Applied|The audit trail of operations applied to the coordinates from the original state to the current state. The list may contain operations applied prior to ingestion as well as the operations applied to produce the Wgs84Coordinates. The text elements refer to ESRI style CRS and Transformation names, which may have to be translated to EPSG standard names.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|["conversion from ED_1950_UTM_Zone_31N to GCS_European_1950; 1 points converted", "transformation GCS_European_1950 to GCS_WGS_1984 using ED_1950_To_WGS_1984_24; 1 points successfully transformed"]|
 |data.LiveTraceOutline.SpatialParameterTypeID &rarr; [SpatialParameterType](../reference-data/SpatialParameterType.1.0.0.md)|[AbstractSpatialLocation.1.0.0](../abstract/AbstractSpatialLocation.1.0.0.md)|string|optional|Spatial Parameter Type Id|A type of spatial representation of an object, often general (e.g. an Outline, which could be applied to Field, Reservoir, Facility, etc.) or sometimes specific (e.g. Onshore Outline, State Offshore Outline, Federal Offshore Outline, 3 spatial representations that may be used by Countries).|<code>^[\w\-\.]+:reference-data\-\-SpatialParameterType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [SpatialParameterType](../reference-data/SpatialParameterType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.LiveTraceOutline.SpatialGeometryTypeID &rarr; [SpatialGeometryType](../reference-data/SpatialGeometryType.1.0.0.md)|[AbstractSpatialLocation.1.0.0](../abstract/AbstractSpatialLocation.1.0.0.md)|string|optional|Spatial Geometry Type Id|Indicates the expected look of the SpatialParameterType, e.g. Point, MultiPoint, LineString, MultiLineString, Polygon, MultiPolygon. The value constrains the type of geometries in the GeoJSON Wgs84Coordinates and AsIngestedCoordinates.|<code>^[\w\-\.]+:reference-data\-\-SpatialGeometryType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [SpatialGeometryType](../reference-data/SpatialGeometryType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.BinGridID &rarr; [SeismicBinGrid](SeismicBinGrid.1.0.0.md)| |string|optional|Bin Grid Id|Reference to the WPC which describes the node positions of the processed bin centers.  These are indexed from the trace file using inline and crossline. |<code>^[\w\-\.]+:work-product-component\-\-SeismicBinGrid:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [SeismicBinGrid](SeismicBinGrid.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.BinGridID &rarr; [SeismicBinGrid](SeismicBinGrid.1.1.0.md)| |string|optional|Bin Grid Id|Reference to the WPC which describes the node positions of the processed bin centers.  These are indexed from the trace file using inline and crossline. |<code>^[\w\-\.]+:work-product-component\-\-SeismicBinGrid:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [SeismicBinGrid](SeismicBinGrid.1.1.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.HorizontalCRSID &rarr; [CoordinateReferenceSystem](../reference-data/CoordinateReferenceSystem.1.1.0.md)| |string|optional|Horizontal Crsid|Coordinate reference system of positions in trace header, which matches what is described in BinGrid but is repeated here for convenience and in case bin grid is not defined.  In case of conflict with Bin Grid, this value applies to the coordinates as written into CMPX, CMPY headers. Nevertheless, Bin Grid should be used for mapping purposes.|<code>^[\w\-\.]+:reference-data\-\-CoordinateReferenceSystem:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [CoordinateReferenceSystem](../reference-data/CoordinateReferenceSystem.1.1.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.SeismicLineGeometryID &rarr; [SeismicLineGeometry](SeismicLineGeometry.1.0.0.md)| |string|optional|Seismic Line Geometry Id|Reference to Seismic Line Geometry for 2D seismic processing which describes the node positions of the processed bin centers.  These are indexed from the trace file using CMP (not trace number).|<code>^[\w\-\.]+:work-product-component\-\-SeismicLineGeometry:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [SeismicLineGeometry](SeismicLineGeometry.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.TraceRelationFileID| |string|optional|Trace Relation File Id|The SRN of a file within the WPC that shows the relationship between trace index and CMP number if the trace data file CMP header is unreliable (for 2D).|<code>^[\w\-\.]+:dataset\-\-[\w\-\.]+:[\w\-\.\:\%]+:[0-9]*$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -180,7 +210,7 @@ A single logical dataset containing seismic samples.
 |data.SeismicFilteringTypeID &rarr; [SeismicFilteringType](../reference-data/SeismicFilteringType.1.0.0.md)| |string|optional|Seismic Filtering Type Id|ID of the Seismic Filtering Type|<code>^[\w\-\.]+:reference-data\-\-SeismicFilteringType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [SeismicFilteringType](../reference-data/SeismicFilteringType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Phase| |string|optional|Phase|Amount of phase rotation applied to data|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Polarity| |string|optional|Polarity|Reflection polarity of embedded wavelet.  Normal, Reverse, Plus 90, Minus 90 according to SEG standard.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.SeismicProcessingStageTypeID &rarr; [SeismicProcessingStageType](../reference-data/SeismicProcessingStageType.1.0.0.md)| |string|optional|Seismic Processing Stage Type Id|It specifies if the seismic is as acquired, or has been manipulated by a process or workflow before arriving at its current state.|<code>^[\w\-\.]+:reference-data\-\-SeismicProcessingStageType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [SeismicProcessingStageType](../reference-data/SeismicProcessingStageType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.SeismicProcessingStageTypeID &rarr; [SeismicProcessingStageType](../reference-data/SeismicProcessingStageType.1.0.1.md)| |string|optional|Seismic Processing Stage Type Id|It specifies if the seismic is as acquired, or has been manipulated by a process or workflow before arriving at its current state.|<code>^[\w\-\.]+:reference-data\-\-SeismicProcessingStageType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [SeismicProcessingStageType](../reference-data/SeismicProcessingStageType.1.0.1.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.SampleInterval| |number|optional|Sample Interval|Vertical sampling interval of data.|(No pattern)|(No format)|UOM_via_property:TraceDomainUOM|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.SampleCount| |integer|optional|Sample Count|Number of samples in the vertical direction.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Difference| |boolean|optional|Difference|Indicates if the volume is a product of the difference between 4D surveys|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -202,13 +232,13 @@ A single logical dataset containing seismic samples.
 |data.InlineIncrement| |number|optional|Inline Increment|Sampling interval of inlines in this dataset (difference in labels between neighboring inlines).|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.CrosslineIncrement| |number|optional|Crossline Increment|Sampling interval of crosslines in this dataset (difference in labels between neighboring crosslines).|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.VerticalDatumOffset| |number|optional|Vertical Datum Offset|Datum value, the elevation of zero time/depth on the vertical axis in the domain of SeismicDomainType relative to the vertical reference datum used (usually MSL). Positive is upward from zero elevation to seismic datum).|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.VerticalMeasurementTypeID &rarr; [VerticalMeasurementType](../reference-data/VerticalMeasurementType.1.0.1.md)| |string|optional|Vertical Measurement Type Id|Identifies a vertical reference datum type. E.g. mean sea level, ground level, mudline.|<code>^[\w\-\.]+:reference-data\-\-VerticalMeasurementType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [VerticalMeasurementType](../reference-data/VerticalMeasurementType.1.0.1.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.VerticalMeasurementTypeID &rarr; [VerticalMeasurementType](../reference-data/VerticalMeasurementType.1.0.2.md)| |string|optional|Vertical Measurement Type Id|Identifies a vertical reference datum type. E.g. mean sea level, ground level, mudline.|<code>^[\w\-\.]+:reference-data\-\-VerticalMeasurementType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [VerticalMeasurementType](../reference-data/VerticalMeasurementType.1.0.2.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.ReplacementVelocity| |number|optional|Replacement Velocity|Value used to produce vertical static shifts in data|(No pattern)|(No format)|UOM:length per time|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.ShiftApplied| |number|optional|Shift Applied|Indicates how much the data has been shifted from the Vertical Datum (seismic reference datum) in the domain and units of SeismicDomainType and in the sense that a positive number causes a sample to move downward in physical space (lower elevation).|(No pattern)|(No format)|UOM_via_property:TraceDomainUOM|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |_data.Precision_| |_object_|_optional_|_Precision_|_Sample data format in terms of sample value precision 8bit Integer, 16bit Floating Point etc._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.Precision.WordFormat &rarr; [WordFormatType](../reference-data/WordFormatType.1.0.0.md)| |string|optional|Word Format|SRN of a reference value for binary data types, such as INT, UINT, FLOAT, IBM_FLOAT, ASCII, EBCDIC.|<code>^[\w\-\.]+:reference-data\-\-WordFormatType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [WordFormatType](../reference-data/WordFormatType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Precision.WordWidth| |integer|optional|Word Width|Size of the word in bytes.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|_data.ProcessingParameters[]_| |_object_|_optional_|_Processing Parameters_|_Processing Parameters to simply capture process history until full provenance model can be implemented._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_flattened_|_(Not derived)_|_(No natural key)_|_(No example)_|
+|_data.ProcessingParameters[]_| |_object_|_optional_|_Processing Parameters_|_Processing Parameters to simply capture process history until full provenance model can be implemented._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_object (default)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.ProcessingParameters[].ProcessingParameterTypeID &rarr; [ProcessingParameterType](../reference-data/ProcessingParameterType.1.0.0.md)| |string|optional|Processing Parameter Type Id|Processing Parameter Type|<code>^[\w\-\.]+:reference-data\-\-ProcessingParameterType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [ProcessingParameterType](../reference-data/ProcessingParameterType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.ProcessingParameters[].ProcessingParameterValue| |string|optional|Processing Parameter Value|The quantity for the processing parameter. May include units, ordering, and other descriptions.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.CoveragePercent| |number|optional|Coverage Percent|Actual nominal fold of the trace data set as processed, expressed as the mode in percentage points (60 fold = 6000%).|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -239,6 +269,8 @@ A single logical dataset containing seismic samples.
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
+| Referred to by | [AbstractWPCActivity.1.1.0](../abstract/AbstractWPCActivity.1.1.0.md) | ParentActivityID | one | Untyped relationship |
+| Referred to by | [AbstractWPCActivity.1.1.0](../abstract/AbstractWPCActivity.1.1.0.md) | PriorActivityIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [DataQuality.1.0.0](DataQuality.1.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.1.0](DataQuality.1.1.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [FaultSystem.1.0.0](FaultSystem.1.0.0.md) | SeismicTraceDataIDs[] | many (as array) |  |
@@ -256,17 +288,9 @@ A single logical dataset containing seismic samples.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
-# E-R Diagram SeismicTraceData
- 
-![SeismicTraceData.1.0.0](../_diagrams/work-product-component/SeismicTraceData.1.0.0.png)
- 
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
- 
+
 # About the Report
- 
+
 The report presents the un-wrapped schema, i.e. any schema fragment inclusions are chased and included. The nested structure of the schema is represented by a "." notation. Example:
 ```
 {
@@ -277,13 +301,13 @@ The report presents the un-wrapped schema, i.e. any schema fragment inclusions a
 ```
 This results into the "Cumulative Name" `PropertyBlock.NestedProperty`.
 The documentation of the `PropertyBlock` object will appear in _italic_.
- 
+
 DEPRECATED properties or sub-structures are marked with ~~strike through text~~.
- 
+
 Arrays are indicated in "Cumulative Name" by `[]`.
- 
+
 In some places the schema uses the `oneOf` JSON schema keyword. The array members represent schema options or alternatives. Only one option is realized in a specific record. For the documentation the alternatives are listed in the "Parent Type" column with the `oneOf[n]` label; "n" represents the running number of the option in the `oneOf` array.
- 
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

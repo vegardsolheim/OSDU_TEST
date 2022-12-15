@@ -16,6 +16,36 @@ Used to reflect the type of Artificial Lift the data went out - 'Surface Pump', 
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams ArtificialLiftType
+
+
+## Outgoing Relationships for ArtificialLiftType
+
+![ArtificialLiftType](../_diagrams/reference-data/ArtificialLiftType.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## ArtificialLiftType Referenced by other Entities
+
+![ArtificialLiftType](../_diagrams/reference-data/ArtificialLiftType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# ArtificialLiftType Properties
+
 ## 1. Table of ArtificialLiftType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -92,14 +122,14 @@ Used to reflect the type of Artificial Lift the data went out - 'Surface Pump', 
 * The table below shows all 6 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--ArtificialLiftType:`|Code|Name|Description|AttributionAuthority|Source|CommitDate|NameAlias[].AliasName|NameAlias[].AliasNameTypeID|Comment|
+|`id` with prefix `namespace:reference-data--ArtificialLiftType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|NameAlias|Comment|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|BeamPump|BeamPump|Beam Pump|Artificial lift applied with beam (or sucker-rod) pump.|OSDU|Workbook Published/ArtificialLiftType.1.0.0.xlsx; commit SHA a087c15b.|2021-05-21T07:16:42+00:00|Sucker-Rod Pump|None|-|
-|ElectricalSubmersiblePump|ElectricalSubmersiblePump|Electrical Submersible Pump|Artificial lift applied with an electrical, submersible, pump.|OSDU|Workbook Published/ArtificialLiftType.1.0.0.xlsx; commit SHA a087c15b.|2021-05-21T07:16:42+00:00|ESP|AliasNameType:Abbreviation:|Acronym -&gt; Abbreviation|
-|GasLift|GasLift|Gas Lift|Artificial lift applied with gas.|OSDU|Workbook Published/ArtificialLiftType.1.0.0.xlsx; commit SHA a087c15b.|2021-05-21T07:16:42+00:00|None|None|-|
-|NoArtificialLift|NoArtificialLift|No Artificial Lift|No artificial lift used|OSDU|Workbook Published/ArtificialLiftType.1.0.0.xlsx; commit SHA a087c15b.|2021-05-21T07:16:42+00:00|None|None|-|
-|OtherLiftType|OtherLiftType|Other Lift Type|Artificial lift applied with an unreferenced method|OSDU|Workbook Published/ArtificialLiftType.1.0.0.xlsx; commit SHA a087c15b.|2021-05-21T07:16:42+00:00|None|None|-|
-|ProgressiveCavityPump|ProgressiveCavityPump|Progressive Cavity Pump|Artificial lift applied with a progressive cavity pump|OSDU|Workbook Published/ArtificialLiftType.1.0.0.xlsx; commit SHA a087c15b.|2021-05-21T07:16:42+00:00|PCP|AliasNameType:Abbreviation:|Acronym -&gt; Abbreviation|
+|BeamPump|BeamPump|Beam Pump|-|Artificial lift applied with beam (or sucker-rod) pump.|OSDU|Workbook Published/ArtificialLiftType.1.0.0.xlsx; commit SHA a087c15b.|2021-05-21T07:16:42+00:00|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Sucker-Rod&nbsp;Pump"<br>&nbsp;&nbsp;}<br>]|-|
+|ElectricalSubmersiblePump|ElectricalSubmersiblePump|Electrical Submersible Pump|-|Artificial lift applied with an electrical, submersible, pump.|OSDU|Workbook Published/ArtificialLiftType.1.0.0.xlsx; commit SHA a087c15b.|2021-05-21T07:16:42+00:00|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"ESP",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:Abbreviation:"<br>&nbsp;&nbsp;}<br>]|Acronym -&gt; Abbreviation|
+|GasLift|GasLift|Gas Lift|-|Artificial lift applied with gas.|OSDU|Workbook Published/ArtificialLiftType.1.0.0.xlsx; commit SHA a087c15b.|2021-05-21T07:16:42+00:00|-|-|
+|NoArtificialLift|NoArtificialLift|No Artificial Lift|-|No artificial lift used|OSDU|Workbook Published/ArtificialLiftType.1.0.0.xlsx; commit SHA a087c15b.|2021-05-21T07:16:42+00:00|-|-|
+|OtherLiftType|OtherLiftType|Other Lift Type|-|Artificial lift applied with an unreferenced method|OSDU|Workbook Published/ArtificialLiftType.1.0.0.xlsx; commit SHA a087c15b.|2021-05-21T07:16:42+00:00|-|-|
+|ProgressiveCavityPump|ProgressiveCavityPump|Progressive Cavity Pump|-|Artificial lift applied with a progressive cavity pump|OSDU|Workbook Published/ArtificialLiftType.1.0.0.xlsx; commit SHA a087c15b.|2021-05-21T07:16:42+00:00|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"PCP",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:Abbreviation:"<br>&nbsp;&nbsp;}<br>]|Acronym -&gt; Abbreviation|
 
 
  
@@ -110,7 +140,9 @@ Used to reflect the type of Artificial Lift the data went out - 'Surface Pump', 
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
-| Referred to by | [DenormalizationAndCounterConfiguration.1.0.0](DenormalizationAndCounterConfiguration.1.0.0.md) | Configurations[].PrioritizedIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
@@ -118,17 +150,9 @@ Used to reflect the type of Artificial Lift the data went out - 'Surface Pump', 
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
-# E-R Diagram ArtificialLiftType
- 
-![ArtificialLiftType.1.0.0](../_diagrams/reference-data/ArtificialLiftType.1.0.0.png)
- 
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
- 
+
 # About the Report
- 
+
 The report presents the un-wrapped schema, i.e. any schema fragment inclusions are chased and included. The nested structure of the schema is represented by a "." notation. Example:
 ```
 {
@@ -139,13 +163,13 @@ The report presents the un-wrapped schema, i.e. any schema fragment inclusions a
 ```
 This results into the "Cumulative Name" `PropertyBlock.NestedProperty`.
 The documentation of the `PropertyBlock` object will appear in _italic_.
- 
+
 DEPRECATED properties or sub-structures are marked with ~~strike through text~~.
- 
+
 Arrays are indicated in "Cumulative Name" by `[]`.
- 
+
 In some places the schema uses the `oneOf` JSON schema keyword. The array members represent schema options or alternatives. Only one option is realized in a specific record. For the documentation the alternatives are listed in the "Parent Type" column with the `oneOf[n]` label; "n" represents the running number of the option in the `oneOf` array.
- 
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -61,7 +61,7 @@
     "CreationDateTime": "2020-02-13T09:13:15.55Z",
     "GeoContexts": [
       {
-        "BasinID": "partition-id:master-data--Field:Gudrun:",
+        "FieldID": "partition-id:master-data--Field:Gudrun:",
         "GeoTypeID": "Field"
       }
     ],
@@ -69,7 +69,7 @@
     "VerticalMeasurement": {
       "VerticalMeasurement": 18.0,
       "VerticalMeasurementTypeID": "partition_id:reference-data--VerticalMeasurementType:KellyBushing:",
-      "VerticalMeasurementPathID": "partition_id:reference-data--VerticalMeasurementPath:ELEV:",
+      "VerticalMeasurementPathID": "partition_id:reference-data--VerticalMeasurementPath:TrueVerticalHeight:",
       "VerticalMeasurementUnitOfMeasureID": "partition_id:reference-data--UnitOfMeasure:m:",
       "VerticalCRSID": "partition_id:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5714:",
       "VerticalReferenceID": "KB Aug 2001"

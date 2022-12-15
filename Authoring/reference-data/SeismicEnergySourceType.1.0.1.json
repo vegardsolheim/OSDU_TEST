@@ -1,0 +1,16 @@
+{
+  "$id": "https://schema.osdu.opengroup.org/json/reference-data/SeismicEnergySourceType.1.0.1.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "SeismicEnergySourceType",
+  "description": "The method of introducing seismic energy  into the earth. This list is about types of sources, not about types of seismic energy.",
+  "x-osdu-governance-authorities": [
+    "None"
+  ],
+  "x-osdu-governance-model": "OPEN",
+  "type": "object",
+  "allOf": [
+    {
+      "$ref": "../abstract/AbstractReferenceType.1.0.0.json"
+    }
+  ]
+}

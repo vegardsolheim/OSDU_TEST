@@ -1,6 +1,6 @@
 {
   "id": "partition-id:master-data--ConnectedSourceRegistryEntry:0ae7be1c-5df7-5656-98c3-f7c5509a7dfa",
-  "kind": "osdu:wks:master-data--ConnectedSourceRegistryEntry:1.0.0",
+  "kind": "osdu:wks:master-data--ConnectedSourceRegistryEntry:1.1.0",
   "version": 1562066009929332,
   "acl": {
     "owners": [
@@ -80,6 +80,27 @@
         "UsernameKeyName": "tgs_account_username",
         "PasswordKeyName": "tgs_account_password",
         "SecretRepoUrl": "https://myvault.vault.azure.net/secrets/"
+      }
+    ],
+    "AirflowStableAPIUrl": "https://r3m11.osdu-aws-coe.com/api/airflow/api/v1",
+    "SmtpSchemes": [
+      {
+        "Name": "TGS account",
+        "SmtpUserKeyName": "tgs_account_smtp_username",
+        "SmtpPasswordKeyName": "tgs_account_smtp_password",
+        "SmtpSenderMail": "smptsender@gmail.com",
+        "SmtpTimeOut": 30,
+        "SmtpRetryLimit": 5,
+        "SmtpHostKeyName": "smtp.gmail.com",
+        "SmtpStartTLS": true,
+        "SmtpSSL": false,
+        "SmtpPort": 587,
+        "SmtpReceiverMail": [
+          "smptreceivername1@gmail.com",
+          "smptreceivername2@gmail.com"
+        ],
+        "ReportStartDate": "2022-07-22T00:00:00.000000",
+        "ReportEndDate": "2022-07-24T00:00:00.000000"
       }
     ],
     "SourceOrganisationID": "partition-id:master-data--Organisation:TGS:",

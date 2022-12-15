@@ -17,6 +17,36 @@ Flows, or grants, supported within the OAuth 2.0 authorization framework.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams OAuth2FlowType
+
+
+## Outgoing Relationships for OAuth2FlowType
+
+![OAuth2FlowType](../_diagrams/reference-data/OAuth2FlowType.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## OAuth2FlowType Referenced by other Entities
+
+![OAuth2FlowType](../_diagrams/reference-data/OAuth2FlowType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# OAuth2FlowType Properties
+
 ## 1. Table of OAuth2FlowType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -102,13 +132,13 @@ Flows, or grants, supported within the OAuth 2.0 authorization framework.
 * The table below shows all 5 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--OAuth2FlowType:`|Code|Name|Description|AttributionAuthority|AttributionPublication|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|-----|
-|AuthorizationCode|AuthorizationCode|Authorization Code|The Authorization Code grant type is used by confidential and public clients to exchange an authorization code for an access token.|Internet Engineering Task Force (IETF)|https://datatracker.ietf.org/doc/html/rfc6749|Workbook Published/OAuth2FlowType.1.0.0.xlsx; commit SHA a32f0561.|2022-07-01T11:30:40-05:00|
-|ClientCredentials|ClientCredentials|Client Credentials|The Client Credentials grant type is used by clients to obtain an access token outside of the context of a user.  This is typically used by clients to access resources about themselves rather than to access a user&#x27;s resources.|Internet Engineering Task Force (IETF)|https://datatracker.ietf.org/doc/html/rfc6749|Workbook Published/OAuth2FlowType.1.0.0.xlsx; commit SHA a32f0561.|2022-07-01T11:30:40-05:00|
-|PasswordCredentials|PasswordCredentials|Password Grant|The Password grant type is a way to exchange a user&#x27;s credentials for an access token. Because the client application has to collect the user&#x27;s password and send it to the authorization server, it is not recommended that this grant be used at all anymore. NOTE: The latest OAuth 2.0 Security Best Current Practice disallows the password grant entirely. |Internet Engineering Task Force (IETF)|https://datatracker.ietf.org/doc/html/rfc6749|Workbook Published/OAuth2FlowType.1.0.0.xlsx; commit SHA a32f0561.|2022-07-01T11:30:40-05:00|
-|PKCE|PKCE|PKCE|PKCE (RFC 7636) is an extension to the Authorization Code flow to prevent several attacks and to be able to securely perform the OAuth exchange from public clients.|Internet Engineering Task Force (IETF)|https://datatracker.ietf.org/doc/html/rfc6749|Workbook Published/OAuth2FlowType.1.0.0.xlsx; commit SHA a32f0561.|2022-07-01T11:30:40-05:00|
-|RefreshToken|RefreshToken|Refresh Token|The Refresh Token grant type is used by clients to exchange a refresh token for an access token when the access token has expired.  This allows clients to continue to have a valid access token without further interaction with the user.|Internet Engineering Task Force (IETF)|https://datatracker.ietf.org/doc/html/rfc6749|Workbook Published/OAuth2FlowType.1.0.0.xlsx; commit SHA a32f0561.|2022-07-01T11:30:40-05:00|
+|`id` with prefix `namespace:reference-data--OAuth2FlowType:`|Code|Name|Alias|Description|AttributionAuthority|AttributionPublication|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|AuthorizationCode|AuthorizationCode|Authorization Code|-|The Authorization Code grant type is used by confidential and public clients to exchange an authorization code for an access token.|Internet Engineering Task Force (IETF)|https://datatracker.ietf.org/doc/html/rfc6749|Workbook Published/OAuth2FlowType.1.0.0.xlsx; commit SHA a32f0561.|2022-07-01T11:30:40-05:00|
+|ClientCredentials|ClientCredentials|Client Credentials|-|The Client Credentials grant type is used by clients to obtain an access token outside of the context of a user.  This is typically used by clients to access resources about themselves rather than to access a user&#x27;s resources.|Internet Engineering Task Force (IETF)|https://datatracker.ietf.org/doc/html/rfc6749|Workbook Published/OAuth2FlowType.1.0.0.xlsx; commit SHA a32f0561.|2022-07-01T11:30:40-05:00|
+|PasswordCredentials|PasswordCredentials|Password Grant|-|The Password grant type is a way to exchange a user&#x27;s credentials for an access token. Because the client application has to collect the user&#x27;s password and send it to the authorization server, it is not recommended that this grant be used at all anymore. NOTE: The latest OAuth 2.0 Security Best Current Practice disallows the password grant entirely.|Internet Engineering Task Force (IETF)|https://datatracker.ietf.org/doc/html/rfc6749|Workbook Published/OAuth2FlowType.1.0.0.xlsx; commit SHA a32f0561.|2022-07-01T11:30:40-05:00|
+|PKCE|PKCE|PKCE|-|PKCE (RFC 7636) is an extension to the Authorization Code flow to prevent several attacks and to be able to securely perform the OAuth exchange from public clients.|Internet Engineering Task Force (IETF)|https://datatracker.ietf.org/doc/html/rfc6749|Workbook Published/OAuth2FlowType.1.0.0.xlsx; commit SHA a32f0561.|2022-07-01T11:30:40-05:00|
+|RefreshToken|RefreshToken|Refresh Token|-|The Refresh Token grant type is used by clients to exchange a refresh token for an access token when the access token has expired.  This allows clients to continue to have a valid access token without further interaction with the user.|Internet Engineering Task Force (IETF)|https://datatracker.ietf.org/doc/html/rfc6749|Workbook Published/OAuth2FlowType.1.0.0.xlsx; commit SHA a32f0561.|2022-07-01T11:30:40-05:00|
 
 
  
@@ -119,25 +149,20 @@ Flows, or grants, supported within the OAuth 2.0 authorization framework.
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
 | Referred to by | [ConnectedSourceRegistryEntry.1.0.0](../master-data/ConnectedSourceRegistryEntry.1.0.0.md) | SecuritySchemes[].FlowTypeID | many (as array) |  |
-| Referred to by | [DenormalizationAndCounterConfiguration.1.0.0](DenormalizationAndCounterConfiguration.1.0.0.md) | Configurations[].PrioritizedIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [ConnectedSourceRegistryEntry.1.1.0](../master-data/ConnectedSourceRegistryEntry.1.1.0.md) | SecuritySchemes[].FlowTypeID | many (as array) |  |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
-# E-R Diagram OAuth2FlowType
- 
-![OAuth2FlowType.1.0.0](../_diagrams/reference-data/OAuth2FlowType.1.0.0.png)
- 
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
- 
+
 # About the Report
- 
+
 The report presents the un-wrapped schema, i.e. any schema fragment inclusions are chased and included. The nested structure of the schema is represented by a "." notation. Example:
 ```
 {
@@ -148,13 +173,13 @@ The report presents the un-wrapped schema, i.e. any schema fragment inclusions a
 ```
 This results into the "Cumulative Name" `PropertyBlock.NestedProperty`.
 The documentation of the `PropertyBlock` object will appear in _italic_.
- 
+
 DEPRECATED properties or sub-structures are marked with ~~strike through text~~.
- 
+
 Arrays are indicated in "Cumulative Name" by `[]`.
- 
+
 In some places the schema uses the `oneOf` JSON schema keyword. The array members represent schema options or alternatives. Only one option is realized in a specific record. For the documentation the alternatives are listed in the "Parent Type" column with the `oneOf[n]` label; "n" represents the running number of the option in the `oneOf` array.
- 
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

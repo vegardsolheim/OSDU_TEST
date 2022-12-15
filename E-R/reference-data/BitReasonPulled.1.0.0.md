@@ -17,6 +17,36 @@ The IADC list of reasons why a bit might have been pulled
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams BitReasonPulled
+
+
+## Outgoing Relationships for BitReasonPulled
+
+![BitReasonPulled](../_diagrams/reference-data/BitReasonPulled.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## BitReasonPulled Referenced by other Entities
+
+![BitReasonPulled](../_diagrams/reference-data/BitReasonPulled.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# BitReasonPulled Properties
+
 ## 1. Table of BitReasonPulled System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -102,27 +132,27 @@ The IADC list of reasons why a bit might have been pulled
 * The table below shows all 19 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--BitReasonPulled:`|Code|Name|Description|AttributionAuthority|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|
-|BHA|BHA|BHA|Change Bottom Hole Assembly|IADC|Workbook Published/BitReasonPulled.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|CM|CM|CM|Condition Mud|IADC|Workbook Published/BitReasonPulled.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|CP|CP|CP|Core Point|IADC|Workbook Published/BitReasonPulled.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|DMF|DMF|DMF|Downhole Motor Failure|IADC|Workbook Published/BitReasonPulled.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|DP|DP|DP|Drill Plug|IADC|Workbook Published/BitReasonPulled.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|DST|DST|DST|Drill Stem Test|IADC|Workbook Published/BitReasonPulled.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|DTF|DTF|DTF|Downhole Tool Failure|IADC|Workbook Published/BitReasonPulled.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|FM|FM|FM|Formation Change|IADC|Workbook Published/BitReasonPulled.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|HP|HP|HP|Hole Problems|IADC|Workbook Published/BitReasonPulled.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|HR|HR|HR|Hours on Bit|IADC|Workbook Published/BitReasonPulled.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|LOG|LOG|LOG|Run Logs|IADC|Workbook Published/BitReasonPulled.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|PP|PP|PP|Pump Pressure|IADC|Workbook Published/BitReasonPulled.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|PR|PR|PR|Penetration Rate|IADC|Workbook Published/BitReasonPulled.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|RIG|RIG|RIG|Rig Repairs|IADC|Workbook Published/BitReasonPulled.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|TD|TD|TD|Total Depth/Casing Depth|IADC|Workbook Published/BitReasonPulled.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|TQ|TQ|TQ|Torque|IADC|Workbook Published/BitReasonPulled.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|TW|TW|TW|Twist Off|IADC|Workbook Published/BitReasonPulled.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|unknown|unknown|unknown|The value is not known. This value should not be used in normal situations. All reasonable attempts should be made to determine the appropriate                value. Use of this value may result in rejection in some situations.|IADC|Workbook Published/BitReasonPulled.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|WC|WC|WC|Weather Conditions|IADC|Workbook Published/BitReasonPulled.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
+|`id` with prefix `namespace:reference-data--BitReasonPulled:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|BHA|BHA|BHA|-|Change Bottom Hole Assembly|IADC|Workbook Published/BitReasonPulled.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
+|CM|CM|CM|-|Condition Mud|IADC|Workbook Published/BitReasonPulled.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
+|CP|CP|CP|-|Core Point|IADC|Workbook Published/BitReasonPulled.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
+|DMF|DMF|DMF|-|Downhole Motor Failure|IADC|Workbook Published/BitReasonPulled.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
+|DP|DP|DP|-|Drill Plug|IADC|Workbook Published/BitReasonPulled.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
+|DST|DST|DST|-|Drill Stem Test|IADC|Workbook Published/BitReasonPulled.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
+|DTF|DTF|DTF|-|Downhole Tool Failure|IADC|Workbook Published/BitReasonPulled.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
+|FM|FM|FM|-|Formation Change|IADC|Workbook Published/BitReasonPulled.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
+|HP|HP|HP|-|Hole Problems|IADC|Workbook Published/BitReasonPulled.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
+|HR|HR|HR|-|Hours on Bit|IADC|Workbook Published/BitReasonPulled.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
+|LOG|LOG|LOG|-|Run Logs|IADC|Workbook Published/BitReasonPulled.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
+|PP|PP|PP|-|Pump Pressure|IADC|Workbook Published/BitReasonPulled.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
+|PR|PR|PR|-|Penetration Rate|IADC|Workbook Published/BitReasonPulled.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
+|RIG|RIG|RIG|-|Rig Repairs|IADC|Workbook Published/BitReasonPulled.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
+|TD|TD|TD|-|Total Depth/Casing Depth|IADC|Workbook Published/BitReasonPulled.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
+|TQ|TQ|TQ|-|Torque|IADC|Workbook Published/BitReasonPulled.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
+|TW|TW|TW|-|Twist Off|IADC|Workbook Published/BitReasonPulled.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
+|unknown|unknown|unknown|-|The value is not known. This value should not be used in normal situations. All reasonable attempts should be made to determine the appropriate                value. Use of this value may result in rejection in some situations.|IADC|Workbook Published/BitReasonPulled.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
+|WC|WC|WC|-|Weather Conditions|IADC|Workbook Published/BitReasonPulled.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
 
 
  
@@ -133,26 +163,24 @@ The IADC list of reasons why a bit might have been pulled
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
-| Referred to by | [DenormalizationAndCounterConfiguration.1.0.0](DenormalizationAndCounterConfiguration.1.0.0.md) | Configurations[].PrioritizedIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [OperationsReport.1.0.0](../master-data/OperationsReport.1.0.0.md) | BitRecord[].InitialConditionReason | many (as array) |  |
 | Referred to by | [OperationsReport.1.0.0](../master-data/OperationsReport.1.0.0.md) | BitRecord[].FinalConditionReason | many (as array) |  |
+| Referred to by | [OperationsReport.1.1.0](../master-data/OperationsReport.1.1.0.md) | BitRecord[].InitialConditionReason | many (as array) |  |
+| Referred to by | [OperationsReport.1.1.0](../master-data/OperationsReport.1.1.0.md) | BitRecord[].FinalConditionReason | many (as array) |  |
+| Referred to by | [OperationsReport.1.2.0](../master-data/OperationsReport.1.2.0.md) | BitRecord[].InitialConditionReason | many (as array) |  |
+| Referred to by | [OperationsReport.1.2.0](../master-data/OperationsReport.1.2.0.md) | BitRecord[].FinalConditionReason | many (as array) |  |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
-# E-R Diagram BitReasonPulled
- 
-![BitReasonPulled.1.0.0](../_diagrams/reference-data/BitReasonPulled.1.0.0.png)
- 
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
- 
+
 # About the Report
- 
+
 The report presents the un-wrapped schema, i.e. any schema fragment inclusions are chased and included. The nested structure of the schema is represented by a "." notation. Example:
 ```
 {
@@ -163,13 +191,13 @@ The report presents the un-wrapped schema, i.e. any schema fragment inclusions a
 ```
 This results into the "Cumulative Name" `PropertyBlock.NestedProperty`.
 The documentation of the `PropertyBlock` object will appear in _italic_.
- 
+
 DEPRECATED properties or sub-structures are marked with ~~strike through text~~.
- 
+
 Arrays are indicated in "Cumulative Name" by `[]`.
- 
+
 In some places the schema uses the `oneOf` JSON schema keyword. The array members represent schema options or alternatives. Only one option is realized in a specific record. For the documentation the alternatives are listed in the "Parent Type" column with the `oneOf[n]` label; "n" represents the running number of the option in the `oneOf` array.
- 
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

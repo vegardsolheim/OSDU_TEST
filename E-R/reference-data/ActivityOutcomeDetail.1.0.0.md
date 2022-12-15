@@ -17,6 +17,36 @@ Detailed outcomes from a drilling activity
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams ActivityOutcomeDetail
+
+
+## Outgoing Relationships for ActivityOutcomeDetail
+
+![ActivityOutcomeDetail](../_diagrams/reference-data/ActivityOutcomeDetail.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## ActivityOutcomeDetail Referenced by other Entities
+
+![ActivityOutcomeDetail](../_diagrams/reference-data/ActivityOutcomeDetail.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# ActivityOutcomeDetail Properties
+
 ## 1. Table of ActivityOutcomeDetail System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -102,17 +132,17 @@ Detailed outcomes from a drilling activity
 * The table below shows all 9 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--ActivityOutcomeDetail:`|Code|Name|Description|AttributionAuthority|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|
-|circulation%20loss|circulation loss|Circulation Loss|Circulation lost to the formation.|OSDU|Workbook Published/ActivityOutcomeDetail.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|equipment%20failure|equipment failure|Equipment Failure|Equipment failure occurred.|OSDU|Workbook Published/ActivityOutcomeDetail.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|equipment%20hang|equipment hang|Equipment Hang|Operations had to be aborted due to an equipment issue|OSDU|Workbook Published/ActivityOutcomeDetail.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|injury|injury|Injury|Personnel injury in connection with drilling and/or drilling  related operations.|OSDU|Workbook Published/ActivityOutcomeDetail.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|kick|kick|Kick|Formation fluid invading the wellbore.|OSDU|Workbook Published/ActivityOutcomeDetail.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|mud%20loss|mud loss|Mud Loss|Circulation impossible due to plugging or failure of equipment.|OSDU|Workbook Published/ActivityOutcomeDetail.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|operation%20failed|operation failed|Operation Failed|Operation failed to achieve objective.|OSDU|Workbook Published/ActivityOutcomeDetail.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|stuck%20equipment|stuck equipment|Stuck Equipment|Equipment got stuck in the hole.|OSDU|Workbook Published/ActivityOutcomeDetail.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|success|success|Success|Operation achieved  the objective.|OSDU|Workbook Published/ActivityOutcomeDetail.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
+|`id` with prefix `namespace:reference-data--ActivityOutcomeDetail:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|circulation%20loss|circulation loss|Circulation Loss|-|Circulation lost to the formation.|OSDU|Workbook Published/ActivityOutcomeDetail.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
+|equipment%20failure|equipment failure|Equipment Failure|-|Equipment failure occurred.|OSDU|Workbook Published/ActivityOutcomeDetail.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
+|equipment%20hang|equipment hang|Equipment Hang|-|Operations had to be aborted due to an equipment issue|OSDU|Workbook Published/ActivityOutcomeDetail.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
+|injury|injury|Injury|-|Personnel injury in connection with drilling and/or drilling  related operations.|OSDU|Workbook Published/ActivityOutcomeDetail.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
+|kick|kick|Kick|-|Formation fluid invading the wellbore.|OSDU|Workbook Published/ActivityOutcomeDetail.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
+|mud%20loss|mud loss|Mud Loss|-|Circulation impossible due to plugging or failure of equipment.|OSDU|Workbook Published/ActivityOutcomeDetail.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
+|operation%20failed|operation failed|Operation Failed|-|Operation failed to achieve objective.|OSDU|Workbook Published/ActivityOutcomeDetail.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
+|stuck%20equipment|stuck equipment|Stuck Equipment|-|Equipment got stuck in the hole.|OSDU|Workbook Published/ActivityOutcomeDetail.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
+|success|success|Success|-|Operation achieved  the objective.|OSDU|Workbook Published/ActivityOutcomeDetail.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
 
 
  
@@ -123,25 +153,23 @@ Detailed outcomes from a drilling activity
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
-| Referred to by | [DenormalizationAndCounterConfiguration.1.0.0](DenormalizationAndCounterConfiguration.1.0.0.md) | Configurations[].PrioritizedIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [OperationsReport.1.0.0](../master-data/OperationsReport.1.0.0.md) | DrillActivity[].ActivityOutcomeDetailID | many (as array) |  |
+| Referred to by | [OperationsReport.1.1.0](../master-data/OperationsReport.1.1.0.md) | DrillActivity[].ActivityOutcomeDetailID | many (as array) |  |
+| Referred to by | [OperationsReport.1.1.0](../master-data/OperationsReport.1.1.0.md) | OperationsActivity[].ActivityOutcomeDetailID | many (as array) |  |
+| Referred to by | [OperationsReport.1.2.0](../master-data/OperationsReport.1.2.0.md) | DrillActivity[].ActivityOutcomeDetailID | many (as array) |  |
+| Referred to by | [OperationsReport.1.2.0](../master-data/OperationsReport.1.2.0.md) | OperationsActivity[].ActivityOutcomeDetailID | many (as array) |  |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
-# E-R Diagram ActivityOutcomeDetail
- 
-![ActivityOutcomeDetail.1.0.0](../_diagrams/reference-data/ActivityOutcomeDetail.1.0.0.png)
- 
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
- 
+
 # About the Report
- 
+
 The report presents the un-wrapped schema, i.e. any schema fragment inclusions are chased and included. The nested structure of the schema is represented by a "." notation. Example:
 ```
 {
@@ -152,13 +180,13 @@ The report presents the un-wrapped schema, i.e. any schema fragment inclusions a
 ```
 This results into the "Cumulative Name" `PropertyBlock.NestedProperty`.
 The documentation of the `PropertyBlock` object will appear in _italic_.
- 
+
 DEPRECATED properties or sub-structures are marked with ~~strike through text~~.
- 
+
 Arrays are indicated in "Cumulative Name" by `[]`.
- 
+
 In some places the schema uses the `oneOf` JSON schema keyword. The array members represent schema options or alternatives. Only one option is realized in a specific record. For the documentation the alternatives are listed in the "Parent Type" column with the `oneOf[n]` label; "n" represents the running number of the option in the `oneOf` array.
- 
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
