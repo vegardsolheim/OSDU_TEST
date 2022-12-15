@@ -17,8 +17,8 @@ class ExampleGenerator(object):
     def __init__(self, schema, schema_id, all_properties=None, sub_schema_stack=None):
         self.meta_items = []
         ReferenceValueExamples.initialize()
-        self.all_properties = all_properties or list()
-        self.sub_schema_stack = sub_schema_stack or list()
+        self.all_properties = all_properties or []
+        self.sub_schema_stack = sub_schema_stack or []
         self.__where_we_have_been = []
         self.__schema = schema
         self.__schema_id = schema_id
@@ -42,17 +42,18 @@ class ExampleGenerator(object):
         return example
 
     def __update_meta(self, example: dict):
-        if 'meta' in example:
-            example['meta'] = self.meta_items
+        if Constants.SYS_META in example:
+            example[Constants.SYS_META] = self.meta_items
 
     def __adjust_kind(self, example: dict):
-        entity = self.__schema_id.split(os.path.sep)[-1]
-        parts = entity.split('.')
-        if len(parts) >= 4:
-            sem_version = '.'.join(parts[-4:-1])  # .json removed
-            kind_parts = example[Constants.SYS_KIND].split(':')
-            kind_parts[-1] = sem_version
-            example[Constants.SYS_KIND] = ':'.join(kind_parts)
+        if Constants.SYS_KIND in example:
+            entity = self.__schema_id.split(os.path.sep)[-1]
+            parts = entity.split('.')
+            if len(parts) >= 4:
+                sem_version = '.'.join(parts[-4:-1])  # .json removed
+                kind_parts = example[Constants.SYS_KIND].split(':')
+                kind_parts[-1] = sem_version
+                example[Constants.SYS_KIND] = ':'.join(kind_parts)
 
     def de_schema(self):
         schema = [
