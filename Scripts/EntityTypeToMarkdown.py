@@ -1,5 +1,6 @@
+import contextlib
 import os
-from typing import Union
+from typing import Union, Tuple
 
 from Scripts.Constants import Constants
 from Scripts.Utility import Utility
@@ -21,18 +22,20 @@ class EntityTypeToMarkdown(object):
     def __build_dictionaries(target_dict: dict, mode: str):
         folder = Constants.ER_FOLDER if mode == '*.md' else Constants.GENERATED_FOLDER
         for file in Utility.find_files(folder, Constants.SCHEMA_ROOT, mode):
-            name = EntityTypeToMarkdown.__strip_semantic_version(file)
-            entity_version = os.path.basename(os.path.splitext(file)[0])
+            name, entity_version = EntityTypeToMarkdown.__get_name_and_entity_version(file)
             target_dict[entity_version] = file
             if EntityTypeToMarkdown.__is_md_version_higher_or_equal(file, target_dict.get(name, file)):
                 target_dict[name] = file
 
     @staticmethod
-    def __strip_semantic_version(path: str) -> str:
+    def __get_name_and_entity_version(path: str) -> Tuple[str, str]:
         parts = os.path.splitext(os.path.basename(path))[0].split('.')
-        if len(parts) > 3:
-            return '.'.join(parts[:-3])
-        return path
+        gt = os.path.basename(os.path.dirname(path))
+        if gt in Constants.EXCEPTIONAL_GROUP_TYPES:
+            parts[0] = f'{gt}{Constants.SEPARATOR_UNESCAPED}{parts[0]}'
+        name = '.'.join(parts[:-3]) if len(parts) > 3 else path
+        entity_version = '.'.join(parts)
+        return name, entity_version
 
     @staticmethod
     def __is_md_version_higher_or_equal(this_version: str, reference_version: str):
@@ -58,15 +61,13 @@ class EntityTypeToMarkdown(object):
 
     @staticmethod
     def __compare(s1: str, s2: str) -> str:
-        try:
+        with contextlib.suppress(ValueError):
             i1 = int(s1)
             i2 = int(s2)
             if i1 > i2:
                 return EntityTypeToMarkdown.GT
             elif i1 < i2:
                 return EntityTypeToMarkdown.LT
-        except ValueError:
-            pass
         return EntityTypeToMarkdown.EQ
 
     def find_markdown_for_entity(self, entity: str) -> Union[str, None]:

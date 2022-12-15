@@ -18,6 +18,7 @@ from Scripts.MigrationGuideInventory import MigrationGuideInventory
 from Scripts.WorkedExamples import WorkedExamples
 from Scripts.SchemaInfo import SchemaInfo
 from Scripts.ErDiagram import SimpleErDiagram, ErDefinition
+from Scripts.EntityInfo import EntityInfo
 
 
 class ErAnalyzerArguments(object):
@@ -133,7 +134,7 @@ class ErAnalyzer(object):
         paths = Utility.find_files(Constants.GENERATED_FOLDER, Constants.SCHEMA_ROOT)  # all .json
         entities = []
         for path in paths:
-            entity = os.path.basename(path).replace(Constants.JSON_EXTENSION, '')
-            if not Constants.skip_this(entity):
-                entities.append(entity)
+            if not Constants.skip_this(os.path.splitext(os.path.basename(path))[0]):
+                ei = EntityInfo.from_path(path)
+                entities.append(ei.entity_version())
         return sorted(entities)

@@ -8,6 +8,7 @@ from Scripts.Logger import FatalOsduComposerException
 from Scripts.Constants import Constants
 from Scripts.Utility import Utility
 from Scripts.EntityDependencies import EntityDependencies
+from Scripts.EntityInfo import EntityInfo
 
 
 class PumlHelper(object):
@@ -85,7 +86,10 @@ class PumlHelper(object):
     @staticmethod
     def class_definition_from_kind(kind: str, main=False, size=0) -> Tuple[str, str]:
         parts = kind.split(':')
-        entity = parts[2].split(Constants.SEPARATOR_UNESCAPED)[-1]
+        entity = parts[2]
+        if Constants.SEPARATOR_UNESCAPED in parts[2] and \
+                parts[2].split(Constants.SEPARATOR_UNESCAPED)[0] not in Constants.EXCEPTIONAL_GROUP_TYPES:
+            entity = parts[2].split(Constants.SEPARATOR_UNESCAPED)[-1]
         if entity.startswith(Constants.ABSTRACT.title()):
             stereotype = 'Abstraction' if entity in Constants.doc_abstractions().keys() else 'abstract'
             c_type = Constants.ABSTRACT
@@ -322,12 +326,15 @@ class ErDefinition(object):
         for entity, dep in self.__all_entity_dependencies.items():
             if e_kind := dep.get(Constants.SYS_KIND):
                 if e_kind == kind:
+                    ei = EntityInfo.from_kind(kind)
                     self.__main_entity_dep = dep
                     self.__main_entity_kind = kind
-                    self.__name = dep.get(EntityDependencies.ENTITY_NAME)
+                    self.__name = ei.kind_entity_type() \
+                        if ei.group_type in Constants.EXCEPTIONAL_GROUP_TYPES \
+                        else ei.entity_type
                     self.__main_group_type = self.__main_entity_dep.get(EntityDependencies.ENTITY_GROUP)
-                    self.__main_entity_type = self.__main_entity_dep.get(EntityDependencies.ENTITY_NAME)
-                    self.__file_name = entity
+                    self.__main_entity_type = self.__name
+                    self.__file_name = entity.split(Constants.SEPARATOR_UNESCAPED)[-1]
                     break
         self.__abstractions = {}
         self.__out_going_kinds = {}
@@ -513,7 +520,11 @@ class ErDefinition(object):
         for key, rel_def in EntityDependencies().ENTITY_DEPENDENCIES.items():
             superseded = rel_def.get(Constants.SUPERSEDED_BY_LATEST)
             result[key] = superseded if superseded is not None else key
-            name = rel_def.get(EntityDependencies.ENTITY_NAME)
+            if rel_def.get(EntityDependencies.ENTITY_GROUP, '') in Constants.EXCEPTIONAL_GROUP_TYPES:
+                name = f'{rel_def[EntityDependencies.ENTITY_GROUP]}{Constants.SEPARATOR_UNESCAPED}' \
+                       f'{rel_def.get(EntityDependencies.ENTITY_NAME)}'
+            else:
+                name = rel_def.get(EntityDependencies.ENTITY_NAME)
             if name is not None:
                 result[name] = result[key]
         return result
@@ -626,13 +637,13 @@ class SimpleErDiagram(object):
                 self.records.append(class_def)
             PumlHelper.relationships_from_properties(main_name, kind, properties, self.records)
 
-        self.records.extend(['', 'class "Reference Data Relationships" <<reference-data>> {'])
-        ref_data = PumlHelper.create_reference_relationship_list(
-            e_r.get_outgoing_reference_data_relationships_by_property_path())
-        self.records.extend(ref_data)
-        et = e_r.main_entity_kind.split(':')[2].split(Constants.SEPARATOR_UNESCAPED)[-1]
-        et = PumlHelper.swap_dots_remove_version_no(et)
-        self.records.extend(['}', f'"{et}" .up.> "Reference Data Relationships"'])
+        if ref_data := PumlHelper.create_reference_relationship_list(
+                e_r.get_outgoing_reference_data_relationships_by_property_path()):
+            self.records.extend(['', 'class "Reference Data Relationships" <<reference-data>> {'])
+            self.records.extend(ref_data)
+            et = e_r.name  # e_r.main_entity_kind.split(':')[2].split(Constants.SEPARATOR_UNESCAPED)[-1]
+            et = PumlHelper.swap_dots_remove_version_no(et)
+            self.records.extend(['}', f'"{et}" .up.> "Reference Data Relationships"'])
 
     def __referencing_relationships(self, main_name: str, e_r: ErDefinition):
         class_def, name = PumlHelper.class_definition_from_kind(e_r.kind)

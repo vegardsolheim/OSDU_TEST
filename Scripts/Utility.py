@@ -2,6 +2,7 @@ import contextlib
 import os
 import fnmatch
 import json
+import copy
 from typing import Union
 
 from Scripts.Constants import Constants
@@ -93,13 +94,18 @@ class Utility(object):
         return path
 
     @staticmethod
-    def __get_path_given_a_folder(name: str, folder_path: list, exit_on_error) -> Union[str, None]:
-        if name is None:
+    def __get_path_given_a_folder(ori_name: str, root_folders: list, exit_on_error) -> Union[str, None]:
+        if ori_name is None:
             return None
-        name = Utility.make_json_extension(name)
+        name = Utility.make_json_extension(ori_name)
+        folder_path = copy.deepcopy(root_folders)
+        if Constants.SEPARATOR_UNESCAPED in name:  # exception for index and content group-types
+            parts = name.split(Constants.SEPARATOR_UNESCAPED)
+            folder_path.append(parts[0])
+            name = parts[1]
         path = Utility.find_file(name, folder_path, Constants.SCHEMA_ROOT)
         if path is None and exit_on_error:
-            Logger.error_abort(f'Error no file for entity with name {name} found.')
+            Logger.error_abort(f'Error no file for entity with name {ori_name} found.')
         return path
 
     @staticmethod

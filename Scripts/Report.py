@@ -363,39 +363,46 @@ class Report(object):
         return non_blanks
 
     def __record_indexer_hints(self, cumulative_name: str, parent_schema):
-        if isinstance(parent_schema, dict) and parent_schema.get(Constants.TYPE, '') == Constants.ARRAY:
-            items = parent_schema.get(Constants.ITEMS, {})
-            if items.get(Constants.TYPE, '') == Constants.OBJECT or \
-                    items.get(Constants.ALL_OF) is not None or \
-                    items.get(Constants.ONE_OF) is not None or \
-                    items.get(Constants.D_REF) is not None:
-                hint = parent_schema.get(Constants.OSDU_INDEXING_TAG)
-                comments = []
-                if self.is_deprecated:
-                    comments.append('Deprecated')
-                if 'FeatureCollection' in self.entity:
-                    comments.append('FeatureCollection-like structure indexed as GeoJSON')
-                if 'Manifest' in self.entity:
-                    comments.append('Not persisted, thus not indexed')
-                IndexerHintsReport.add_indexer_hint(self.kind, cumulative_name, hint, ', '.join(comments))
+        if not isinstance(parent_schema, dict) or parent_schema.get(Constants.TYPE, '') != Constants.ARRAY:
+            return
+        items = parent_schema.get(Constants.ITEMS, {})
+        if items.get(Constants.TYPE, '') == Constants.OBJECT or \
+                        items.get(Constants.ALL_OF) is not None or \
+                        items.get(Constants.ONE_OF) is not None or \
+                        items.get(Constants.D_REF) is not None:
+            self.___record_indexer_hints_with_comments(parent_schema, cumulative_name)
+
+    def ___record_indexer_hints_with_comments(self, parent_schema, cumulative_name):
+        hint = parent_schema.get(Constants.OSDU_INDEXING_TAG)
+        comments = []
+        if self.is_deprecated:
+            comments.append('Deprecated')
+        if 'FeatureCollection' in self.entity:
+            comments.append('FeatureCollection-like structure indexed as GeoJSON')
+        if 'Manifest' in self.entity:
+            comments.append('Not persisted, thus not indexed')
+        IndexerHintsReport.add_indexer_hint(self.kind, cumulative_name, hint, ', '.join(comments))
 
     def __record_virtual_property(self, cumulative_name: str, schema):
         if cumulative_name == ' ':
             VirtualPropertiesReport.add_virtual_from_schema(self.kind, schema)
         if isinstance(schema, dict) and Constants.ABSTRACT_SPATIAL_LOCATION in schema.get(Constants.D_REF, ''):
-            idx = len(self.spatial_priority_actual)
-            comment = 'Not in list'
-            if isinstance(self.spatial_priority, list) and cumulative_name in self.spatial_priority:
-                idx = self.spatial_priority.index(cumulative_name)
-                comment = 'Spatial priority as per schema'
-            if idx in self.spatial_priority_actual:
-                comment += f' conflict with {self.spatial_priority_actual[idx]}'
-            self.spatial_priority_actual[idx] = {VirtualPropertiesReport.NAME: cumulative_name,
-                                                 VirtualPropertiesReport.COMMENT: comment}
-            VirtualPropertiesReport.add_virtual_location(self.kind, cumulative_name,
-                                                         self.spatial_priority_actual)
+            self.__record_virtual_spatial_property(cumulative_name)
         elif cumulative_name in self.name_priority:
             VirtualPropertiesReport.add_virtual_name(self.kind, cumulative_name, self.name_priority)
+
+    def __record_virtual_spatial_property(self, cumulative_name: str):
+        idx = len(self.spatial_priority_actual)
+        comment = 'Not in list'
+        if isinstance(self.spatial_priority, list) and cumulative_name in self.spatial_priority:
+            idx = self.spatial_priority.index(cumulative_name)
+            comment = 'Spatial priority as per schema'
+        if idx in self.spatial_priority_actual:
+            comment += f' conflict with {self.spatial_priority_actual[idx]}'
+        self.spatial_priority_actual[idx] = {VirtualPropertiesReport.NAME: cumulative_name,
+                                             VirtualPropertiesReport.COMMENT: comment}
+        VirtualPropertiesReport.add_virtual_location(self.kind, cumulative_name,
+                                                     self.spatial_priority_actual)
 
     def __watch_deprecation(self, cumulative_name, schema):
         description = schema.get(Constants.DESCRIPTION, '')
@@ -875,8 +882,7 @@ class Report(object):
     def __skip_it(path: str, e_r: str) -> bool:
         skip = Constants.PROPOSAL_TEMPLATE.split('.')[0] in path or ChangeReport.CHANGE_REPORTS_FOLDER in path
         skip = skip or os.path.basename(os.path.dirname(path)) == e_r
-        skip = skip or os.path.basename(path) == os.path.basename(Constants.get_overview_readme_path())
-        return skip
+        return skip or os.path.basename(path) == os.path.basename(Constants.get_overview_readme_path())
 
     @staticmethod
     def __get_description(entity: str) -> str:
