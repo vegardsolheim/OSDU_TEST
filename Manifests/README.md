@@ -5,7 +5,7 @@ Please use the arrow keys on your keyboard or the scrollbar below the table to s
 
 There are some interdependencies between different reference value types, which require a specific manifest processing/loading sequence. This sequence is published in &rarr; [IngestionSequence](reference-data/IngestionSequence.json).
  
-**Youngest commit date for all manifests: 2022-12-12T12:41:19+00:00 UTC**
+**Youngest commit date for all manifests: 2022-12-16T08:16:43+00:00 UTC**
  
 |Reference Value Type (Schema Version)|Governance Model|Source Folder|Value Count|Commit SHA|Status|Workbook|Manifest<br>[Sequence No.]|Last Commit Date (UTC)|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -229,7 +229,7 @@ There are some interdependencies between different reference value types, which 
 |StandardsOrganisation:1.0.0|OPEN|Published|30|`83d41052`|Committed|&rarr; [StandardsOrganisation.1.0.0.xlsx](../Published/StandardsOrganisation.1.0.0.xlsx)|&rarr; [StandardsOrganisation.1.0.0.json](reference-data/OPEN/StandardsOrganisation.1.0.0.json)<br>merged into<br>&rarr; [ANT_ANTC_SO.json](reference-data/OPEN/ANT_ANTC_SO.json) [0]|<tt>2021&#8209;12&#8209;22T08:23:30</tt>|
 |StratigraphicColumnRankUnitType:1.0.0|OPEN|Published|15|`951f2a10`|Committed|&rarr; [StratigraphicColumnRankUnitType.1.0.0.xlsx](../Published/StratigraphicColumnRankUnitType.1.0.0.xlsx)|&rarr; [StratigraphicColumnRankUnitType.1.0.0.json](reference-data/OPEN/StratigraphicColumnRankUnitType.1.0.0.json) [28]|<tt>2021&#8209;12&#8209;06T10:34:44</tt>|
 |StratigraphicColumnValidityAreaType:1.0.0|FIXED|Published|5|`285303df`|Committed|&rarr; [StratigraphicColumnValidityAreaType.1.0.0.xlsx](../Published/StratigraphicColumnValidityAreaType.1.0.0.xlsx)|&rarr; [StratigraphicColumnValidityAreaType.1.0.0.json](reference-data/FIXED/StratigraphicColumnValidityAreaType.1.0.0.json) [215]|<tt>2022&#8209;01&#8209;06T08:31:36</tt>|
-|StratigraphicRoleType:1.0.0|FIXED|Published|6|`951f2a10`|Committed|&rarr; [StratigraphicRoleType.1.0.0.xlsx](../Published/StratigraphicRoleType.1.0.0.xlsx)|&rarr; [StratigraphicRoleType.1.0.0.json](reference-data/FIXED/StratigraphicRoleType.1.0.0.json) [27]|<tt>2021&#8209;12&#8209;06T10:34:44</tt>|
+|StratigraphicRoleType:1.0.0|FIXED|Published|7|`56e0beab`|Committed|&rarr; [StratigraphicRoleType.1.0.0.xlsx](../Published/StratigraphicRoleType.1.0.0.xlsx)|&rarr; [StratigraphicRoleType.1.0.0.json](reference-data/FIXED/StratigraphicRoleType.1.0.0.json) [27]|<tt>2022&#8209;12&#8209;16T08:16:43</tt>|
 |StringClass:1.0.0|LOCAL|Published|7|`c1d72417`|Committed|&rarr; [StringClass.1.0.0.xlsx](../Published/StringClass.1.0.0.xlsx)|&rarr; [StringClass.1.0.0.json](reference-data/LOCAL/StringClass.1.0.0.json) [216]|<tt>2021&#8209;03&#8209;16T10:23:02</tt>|
 |SurveyToolType:1.0.0|OPEN|Published|101|`12d77090`|Committed|&rarr; [SurveyToolType.1.0.0.xlsx](../Published/SurveyToolType.1.0.0.xlsx)|&rarr; [SurveyToolType.1.0.0.json](reference-data/OPEN/SurveyToolType.1.0.0.json) [217]|<tt>2021&#8209;09&#8209;23T07:55:08</tt>|
 |TargetShape:1.0.0|OPEN|Published|5|`951f2a10`|Committed|&rarr; [TargetShape.1.0.0.xlsx](../Published/TargetShape.1.0.0.xlsx)|&rarr; [TargetShape.1.0.0.json](reference-data/OPEN/TargetShape.1.0.0.json) [218]|<tt>2021&#8209;12&#8209;06T10:34:44</tt>|
