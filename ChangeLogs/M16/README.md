@@ -84,6 +84,25 @@ The description for code Regular2DGrid is corrected:
 
 ---
 
+## StratigraphicRoleType
+
+The reference value list was extended by one new code `Sequencestratigraphic`, see 
+[manifest](../../Manifests/reference-data/FIXED/StratigraphicRoleType.1.0.0.json).
+
+| `id`                                                                     | Name                  | Description                                                                                                                                                                                                                                                                     | Comment   |
+|--------------------------------------------------------------------------|-----------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------|
+| partition-id:reference-data--StratigraphicRoleType:Biostratigraphic      | Biostratigraphic      | Organizations  that are defined or characterized on the basis of their contained fossils                                                                                                                                                                                        | Unchanged |
+| partition-id:reference-data--StratigraphicRoleType:Chemostratigraphic    | Chemostratigraphic    | Organizations that are defined or characterized on the basis of their chemical content                                                                                                                                                                                          | Unchanged |
+| partition-id:reference-data--StratigraphicRoleType:Chronostratigraphic   | Chronostratigraphic   | Organizations, layered or unlayered, that were formed during a specified interval of geologic time                                                                                                                                                                              | Unchanged |
+| partition-id:reference-data--StratigraphicRoleType:Lithostratigraphic    | Lithostratigraphic    | Organizations, bedded or unbedded, that are defined and characterized on the basis of their lithologic properties and their stratigraphic relations                                                                                                                             | Unchanged |
+| partition-id:reference-data--StratigraphicRoleType:Magnetostratigraphic  | Magnetostratigraphic  | Organizations unified by similar magnetic characteristics which allow it to be differentiated from adjacent rock bodies                                                                                                                                                         | Unchanged |
+| partition-id:reference-data--StratigraphicRoleType:Seismicstratigraphic  | Seismicstratigraphic  | Organizations unified by similar seismic characteristics which allow it to be differentiated from adjacent rock bodies                                                                                                                                                          | Unchanged |
+| partition-id:reference-data--StratigraphicRoleType:Sequencestratigraphic | Sequencestratigraphic | Organizations that contain repetitive, genetically related strata that are bounded by key stratigraphic surfaces. These key surfaces can be surfaces of erosion or non-deposition (or their correlative conformities), Maximum Flooding Surfaces or Maximum Regressive Surfaces | **New**   |
+
+[Back to TOC](#TOC)
+
+---
+
 ## UnitQuantity CostUnits
 
 A separate workbook is provided to generate separate UnitQuantity manifests, which can be loaded on demand on top of the
