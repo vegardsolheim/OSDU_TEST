@@ -25,9 +25,5 @@ skinparam class {
 package "AbstractLegalTags Outgoing Relationships View" <<rectangle>>
 {
 abstract "<size:16>AbstractLegalTags</size>" as AbstractLegalTags <<abstract>>
-
-class "Reference Data Relationships" <<reference-data>> {
-}
-"AbstractLegalTags" .up.> "Reference Data Relationships"
 }
 @enduml

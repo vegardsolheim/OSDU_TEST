@@ -25,9 +25,5 @@ skinparam class {
 package "AbstractAccessControlList Outgoing Relationships View" <<rectangle>>
 {
 abstract "<size:16>AbstractAccessControlList</size>" as AbstractAccessControlList <<abstract>>
-
-class "Reference Data Relationships" <<reference-data>> {
-}
-"AbstractAccessControlList" .up.> "Reference Data Relationships"
 }
 @enduml
