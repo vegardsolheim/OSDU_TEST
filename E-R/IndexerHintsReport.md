@@ -47,6 +47,7 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:AbstractFileCollection:1.0.0](abstract/AbstractFileCollection.1.0.0.md)|DatasetProperties.FileSourceInfos[]|object (default)|-|
 |&rarr; [osdu:wks:AbstractGeoJson.PropertiesBinGridCorners:1.0.0](abstract/AbstractGeoJson.PropertiesBinGridCorners.1.0.0.md)|PointProperties[]|object (default)|-|
 |&rarr; [osdu:wks:AbstractGridRepresentation:1.0.0](abstract/AbstractGridRepresentation.1.0.0.md)|IndexableElementCount[]|object (default)|-|
+|&rarr; [osdu:wks:AbstractIndexPropertyConfiguration:1.0.0](abstract/AbstractIndexPropertyConfiguration.1.0.0.md)|x-osdu-index-property-configuration[]|object (default)|-|
 |&rarr; [osdu:wks:AbstractMaster:1.0.0](abstract/AbstractMaster.1.0.0.md)|NameAliases[]|nested|-|
 |&rarr; [osdu:wks:AbstractMaster:1.0.0](abstract/AbstractMaster.1.0.0.md)|GeoContexts[]|nested|-|
 |&rarr; [osdu:wks:AbstractMaster:1.1.0](abstract/AbstractMaster.1.1.0.md)|NameAliases[]|nested|-|
@@ -641,6 +642,7 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:master-data--WellboreOpening:1.0.0](master-data/WellboreOpening.1.0.0.md)|data.NameAliases[]|nested|-|
 |&rarr; [osdu:wks:master-data--WellboreOpening:1.0.0](master-data/WellboreOpening.1.0.0.md)|data.GeoContexts[]|nested|-|
 |&rarr; [osdu:wks:master-data--WellboreOpening:1.0.0](master-data/WellboreOpening.1.0.0.md)|data.WellboreOpeningStates[]|nested|-|
+|&rarr; [osdu:wks:master-data--WellboreSC:1.0.0](master-data/WellboreSC.1.0.0.md)|data.Counters[]|nested|-|
 
 [Back to TOC](#TOC)
 
@@ -706,6 +708,8 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:reference-data--CurveSampleType:1.0.0](reference-data/CurveSampleType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--DataRuleDimensionType:1.0.0](reference-data/DataRuleDimensionType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--DataRulePurposeType:1.0.0](reference-data/DataRulePurposeType.1.0.0.md)|data.NameAlias[]|nested|-|
+|&rarr; [osdu:wks:reference-data--DenormalizationAndCounterConfiguration:1.0.0](reference-data/DenormalizationAndCounterConfiguration.1.0.0.md)|data.NameAlias[]|nested|-|
+|&rarr; [osdu:wks:reference-data--DenormalizationAndCounterConfiguration:1.0.0](reference-data/DenormalizationAndCounterConfiguration.1.0.0.md)|data.Configurations[]|nested|-|
 |&rarr; [osdu:wks:reference-data--DepositionGeometryType:1.0.0](reference-data/DepositionGeometryType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--DimensionType:1.0.0](reference-data/DimensionType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--DiscoverabilityBySearch:1.0.0](reference-data/DiscoverabilityBySearch.1.0.0.md)|data.NameAlias[]|nested|-|
@@ -751,6 +755,8 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:reference-data--InSARImageMode:1.0.0](reference-data/InSARImageMode.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--InSARPolarisation:1.0.0](reference-data/InSARPolarisation.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--InSARProcessingType:1.0.0](reference-data/InSARProcessingType.1.0.0.md)|data.NameAlias[]|nested|-|
+|&rarr; [osdu:wks:reference-data--IndexPropertyPathConfiguration:1.0.0](reference-data/IndexPropertyPathConfiguration.1.0.0.md)|data.NameAlias[]|nested|-|
+|&rarr; [osdu:wks:reference-data--IndexPropertyPathConfiguration:1.0.0](reference-data/IndexPropertyPathConfiguration.1.0.0.md)|data.Paths[]|object (default)|-|
 |&rarr; [osdu:wks:reference-data--IndexableElement:1.0.0](reference-data/IndexableElement.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--InterpolationMethod:1.0.0](reference-data/InterpolationMethod.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--IsolatedIntervalType:1.0.0](reference-data/IsolatedIntervalType.1.0.0.md)|data.NameAlias[]|nested|-|

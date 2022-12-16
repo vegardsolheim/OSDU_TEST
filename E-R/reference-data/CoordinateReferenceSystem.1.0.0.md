@@ -372,6 +372,7 @@ Used to describe any kind of coordinate reference system. The type is identified
 | Referred to by | [CoordinateTransformation.1.0.0](CoordinateTransformation.1.0.0.md) | TargetCRSID | one |  |
 | Referred to by | [CoordinateTransformation.1.1.0](CoordinateTransformation.1.1.0.md) | SourceCRSID | one |  |
 | Referred to by | [CoordinateTransformation.1.1.0](CoordinateTransformation.1.1.0.md) | TargetCRSID | one |  |
+| Referred to by | [DenormalizationAndCounterConfiguration.1.0.0](DenormalizationAndCounterConfiguration.1.0.0.md) | Configurations[].PrioritizedIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
 | Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [FaultSystem.1.0.0](../work-product-component/FaultSystem.1.0.0.md) | HorizontalCRSID | one |  |

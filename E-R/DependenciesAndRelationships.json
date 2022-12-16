@@ -1247,6 +1247,22 @@
       }
     ]
   },
+  "AbstractIndexPropertyConfiguration.1.0.0": {
+    "dependencies": [],
+    "entity_name": "AbstractIndexPropertyConfiguration",
+    "group": "abstract",
+    "inherited_from": [],
+    "kind": "osdu:wks:AbstractIndexPropertyConfiguration:1.0.0",
+    "relations": [
+      {
+        "cardinality": "*",
+        "name": "x-osdu-index-property-configuration[].Configuration",
+        "targetEntity": "IndexPropertyPathConfiguration",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      }
+    ]
+  },
   "AbstractInterpretation.1.0.0": {
     "dependencies": [],
     "entity_name": "AbstractInterpretation",
@@ -5309,6 +5325,36 @@
       }
     ]
   },
+  "DenormalizationAndCounterConfiguration.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "DenormalizationAndCounterConfiguration",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--DenormalizationAndCounterConfiguration:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "Configurations[].PrioritizedIDs[]",
+        "targetEntity": "AnyObject",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      }
+    ]
+  },
   "DepositionGeometryType.1.0.0": {
     "dependencies": [
       "AbstractReferenceType.1.0.0"
@@ -9301,6 +9347,29 @@
       }
     ],
     "kind": "osdu:wks:reference-data--InSARProcessingType:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "IndexPropertyPathConfiguration.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "IndexPropertyPathConfiguration",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--IndexPropertyPathConfiguration:1.0.0",
     "relations": [
       {
         "cardinality": "1",
@@ -22836,6 +22905,51 @@
         "targetEntity": "AbstractReferenceType.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
+      }
+    ]
+  },
+  "WellboreSC.1.0.0": {
+    "dependencies": [],
+    "entity_name": "WellboreSC",
+    "group": "master-data",
+    "inherited_from": [],
+    "kind": "osdu:wks:master-data--WellboreSC:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "WellboreID",
+        "targetEntity": "Wellbore",
+        "targetGroup": "master-data",
+        "type": "relation",
+        "x-osdu-side-car-type-to": true
+      },
+      {
+        "cardinality": "1",
+        "name": "ConfigurationID",
+        "targetEntity": "DenormalizationAndCounterConfiguration",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "CountryID",
+        "targetEntity": "GeoPoliticalEntity",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "FieldID",
+        "targetEntity": "Field",
+        "targetGroup": "master-data",
+        "type": "relation"
+      }
+    ],
+    "x-osdu-side-car-type-to": [
+      {
+        "EntityType": "Wellbore",
+        "GroupType": "master-data",
+        "SideCarToPropertyName": "WellboreID"
       }
     ]
   },

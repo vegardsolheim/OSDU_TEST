@@ -142,6 +142,7 @@ Currency  →  NameAlias[].DefinitionOrganisationID
 CurveSampleType  →  NameAlias[].DefinitionOrganisationID
 DataRuleDimensionType  →  NameAlias[].DefinitionOrganisationID
 DataRulePurposeType  →  NameAlias[].DefinitionOrganisationID
+DenormalizationAndCounterConfiguration  →  NameAlias[].DefinitionOrganisationID
 DepositionGeometryType  →  NameAlias[].DefinitionOrganisationID
 DimensionType  →  NameAlias[].DefinitionOrganisationID
 DiscoverabilityBySearch  →  NameAlias[].DefinitionOrganisationID
@@ -186,6 +187,7 @@ InSARFrequencyBand  →  NameAlias[].DefinitionOrganisationID
 InSARImageMode  →  NameAlias[].DefinitionOrganisationID
 InSARPolarisation  →  NameAlias[].DefinitionOrganisationID
 InSARProcessingType  →  NameAlias[].DefinitionOrganisationID
+IndexPropertyPathConfiguration  →  NameAlias[].DefinitionOrganisationID
 IndexableElement  →  NameAlias[].DefinitionOrganisationID
 InterpolationMethod  →  NameAlias[].DefinitionOrganisationID
 IsolatedIntervalType  →  NameAlias[].DefinitionOrganisationID
