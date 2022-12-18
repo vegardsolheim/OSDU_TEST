@@ -4,6 +4,7 @@ from typing import Union, Tuple
 
 from Scripts.Constants import Constants
 from Scripts.Utility import Utility
+from Scripts.EntityInfo import EntityInfo
 
 
 class EntityTypeToMarkdown(object):
@@ -31,8 +32,7 @@ class EntityTypeToMarkdown(object):
     def __get_name_and_entity_version(path: str) -> Tuple[str, str]:
         parts = os.path.splitext(os.path.basename(path))[0].split('.')
         gt = os.path.basename(os.path.dirname(path))
-        if gt in Constants.EXCEPTIONAL_GROUP_TYPES:
-            parts[0] = f'{gt}{Constants.SEPARATOR_UNESCAPED}{parts[0]}'
+        parts[0] = f'{gt}{Constants.SEPARATOR_UNESCAPED}{parts[0]}'
         name = '.'.join(parts[:-3]) if len(parts) > 3 else path
         entity_version = '.'.join(parts)
         return name, entity_version
@@ -71,12 +71,16 @@ class EntityTypeToMarkdown(object):
         return EntityTypeToMarkdown.EQ
 
     def find_markdown_for_entity(self, entity: str) -> Union[str, None]:
-        return self.entity_md.get(entity)
+        if entity in self.entity_md:
+            return self.entity_md.get(entity)
+        if entity.startswith(Constants.ABSTRACT.title()):
+            return self.entity_md.get(f'{Constants.ABSTRACT}{Constants.SEPARATOR_UNESCAPED}{entity}')
+        return None # self.entity_md.get(entity)
 
     def find_markdown_for_kind(self, kind: str) -> Union[str, None]:
         if isinstance(kind, str) and len(kind.split(':')) == 4:
-            entity_version = kind.split(':')[-2] + '.' + kind.split(':')[-1]
-            entity_version = entity_version.split(Constants.SEPARATOR_UNESCAPED)[-1]
+            ei = EntityInfo.from_kind(kind)
+            entity_version = f'{ei.kind_entity_type()}.{ei.major_version}.{ei.minor_version}.{ei.patch_version}'
             return self.entity_md.get(entity_version)
         return None
 

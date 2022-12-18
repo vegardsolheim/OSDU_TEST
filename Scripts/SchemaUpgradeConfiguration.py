@@ -275,17 +275,17 @@ class ReferenceValueUsage(object):
         return all_references
 
     def __scan_dependencies(self, kind: str, reference_data_type: str, prefix: str, dep: dict, all_references: dict):
-        if relations := dep.get('relations'):
+        if relations := dep.get(EntityDependencies.RELATIONS):
             for relation in relations:
                 if kind == '':
                     kind = dep.get(Constants.SYS_KIND)
                 name = relation.get(Constants.NAME, '')
                 typ = relation.get(Constants.TYPE)
-                if typ == 'relation' and \
-                        relation.get('targetGroup', '') == Constants.REFERENCE_DATA_GROUP_TYPE and \
-                        relation.get('targetEntity', '') == reference_data_type and kind and name:
+                if typ == EntityDependencies.RELATION and \
+                        relation.get(EntityDependencies.TARGET_GROUP, '') == Constants.REFERENCE_DATA_GROUP_TYPE and \
+                        relation.get(EntityDependencies.TARGET_ENTITY, '') == reference_data_type and kind and name:
                     self.__augment_usages(kind, name, prefix, all_references)
-                elif typ == 'composition':
+                elif typ == EntityDependencies.COMPOSITION:
                     n_prefix = self.__composite_name(prefix, name)
                     self.__recursive_find_composition_usage(kind, reference_data_type, n_prefix,
                                                             relation, all_references)
@@ -318,7 +318,7 @@ class ReferenceValueUsage(object):
 
     def __recursive_find_composition_usage(self, kind: str, reference_data_type: str, prefix: str,
                                            relation: dict, all_references: dict):
-        abstract_et = relation.get('targetEntity', '')
+        abstract_et = relation.get(EntityDependencies.TARGET_ENTITY, '')
         if other_def := self.__dependencies.get(abstract_et):
             name = other_def.get(Constants.NAME)
             n_prefix = prefix if (name in [Constants.ALL_OF, Constants.ONE_OF, Constants.ANY_OF] or name is None) \

@@ -1,9 +1,12 @@
 import os
 from Scripts.Constants import Constants
 from Scripts.Logger import Logger
+from typing import Tuple
 
 
 class EntityInfo(object):
+    __GENERIC_ENTITIES = Constants.generic_group_type_entity_names()
+
     def __init__(self):
         self.group_type_folder = None
         self.group_type = None
@@ -22,14 +25,29 @@ class EntityInfo(object):
         if len(parts) != 4:
             Logger.error_abort(f'Error: Invalid parts separated by ":" in {context}. Expected 4, found {len(parts)}')
         etp = parts[2].split(Constants.SEPARATOR_UNESCAPED)
-        gt = etp[0] if len(etp) > 1 else 'abstract'
         ei.entity_type = etp[-1]
+        gt = EntityInfo.__guess_group_type(etp)
         ei.group_type = gt
         ei.group_type_folder = gt
         ei._set_sem_version(parts[3], context)
         ei.title = ei.entity_type
         ei.description = f'Dummy description for {ei.title}'
         return ei
+
+    @staticmethod
+    def __guess_group_type(etp: list[str]) -> str:
+        if len(etp) > 1:
+            return Constants.MANIFEST if etp[1] in EntityInfo.__GENERIC_ENTITIES else etp[0]
+        elif etp[0].startswith(Constants.MANIFEST.title()):
+            return Constants.MANIFEST
+        elif etp[0].startswith('DataCollection'):
+            return Constants.DATA_COLLECTION
+        elif etp[0].startswith(Constants.TYPE.title()):
+            return Constants.TYPE
+        elif etp[0].startswith(Constants.ABSTRACT.title()):
+            return Constants.ABSTRACT
+        else:
+            return 'unknown group-type'
 
     @classmethod
     def from_path(cls, path: str):
@@ -60,20 +78,17 @@ class EntityInfo(object):
         return f'{self.major_version}.{self.minor_version}.{self.patch_version}'
 
     def entity_version(self) -> str:
-        # allow the same entity names in index/content pseudo-group-types by prefixing pseudo-group-type
-        et = self.kind_entity_type() if self.group_type in Constants.EXCEPTIONAL_GROUP_TYPES else self.entity_type
-        return f'{et}.{self.version()}'
+        # allow the same entity names in different group-type folders
+        return f'{self.kind_entity_type()}.{self.version()}'
 
     def kind_entity_type(self) -> str:
-        parts = []
-        if self.group_type not in Constants.NO_SYSTEM_PROPERTIES_GROUP_TYPES or \
-                self.group_type in Constants.EXCEPTIONAL_GROUP_TYPES:
-            parts.append(self.group_type)
-        parts.append(self.entity_type)
-        return Constants.SEPARATOR_UNESCAPED.join(parts)
+        return Constants.SEPARATOR_UNESCAPED.join([self.group_type, self.entity_type])
 
     def kind(self) -> str:
         return f'{Constants.DEFAULT_KIND_AUTHORITY}:{Constants.WKS}:{self.kind_entity_type()}:{self.version()}'
+
+    def name_with_version(self) -> str:
+        return f'{self.entity_type}.{self.version()}'
 
     def __str__(self) -> str:
         return self.kind()
@@ -88,3 +103,10 @@ class EntityInfo(object):
                 self.patch_version is not None and \
                 self.description is not None and \
                 self.title is not None
+
+    @staticmethod
+    def complete_entity_type_given_name(entity_name: str) -> str:
+        name = entity_name.split('.')[0]
+        if name in Constants.generic_group_type_entity_names():
+            return f'{Constants.MANIFEST}{Constants.SEPARATOR_UNESCAPED}{entity_name}'
+        return entity_name

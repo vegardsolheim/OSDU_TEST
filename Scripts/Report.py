@@ -20,6 +20,7 @@ from Scripts.SupportedFormatsReport import SupportedFormatsReport
 from Scripts.ProposalInventory import ProposalInventory
 from Scripts.MigrationGuideInventory import MigrationGuideInventory
 from Scripts.SchemaInfo import SchemaInfo
+from Scripts.EntityInfo import EntityInfo
 from Scripts.ErDiagram import SimpleErDiagram
 
 
@@ -60,6 +61,7 @@ class Report(object):
         self.dependencies = dependencies
         self.suppressed_items = suppressed_items
         self.entity = entity
+        self.entity_wo_group = entity.split(Constants.SEPARATOR_UNESCAPED)[-1]
         self.definitions = None
         self.is_deprecated = False
         self.is_deprecated_prefix = 'None'
@@ -173,8 +175,9 @@ class Report(object):
                 sc_name = f'{Constants.DEFAULT_KIND_AUTHORITY}:{Constants.WKS}:' \
                           f'{group_type}{Constants.SEPARATOR_UNESCAPED}{entity}:*.*.*'
                 prp_name = sc.get(Constants.SIDE_CAR_TO_REF, '')
+                entity_type = f'{group_type}{Constants.SEPARATOR_UNESCAPED}{entity}'
                 if entity != Constants.ANY_OBJECT:
-                    md_file = self.ENTITY_TYPE_TO_MD.find_markdown_for_entity(entity)
+                    md_file = self.ENTITY_TYPE_TO_MD.find_markdown_for_entity(entity_type)
                     md_file = pathlib.Path(Utility.get_relative_path(md_file, os.path.dirname(self.md_path))).as_posix()
                     lines.append(f'   * `{sc_name}` &rarr; [{entity}]({md_file}) '
                                  f'via relationship property `{prp_name}`')
@@ -274,28 +277,33 @@ class Report(object):
     def __used_by_table(self, lines: list):
         entity_version = self.entity
         entity = entity_version.split('.')[0]
-        usage = []
+        usage = {}
         for key, dep in EntityDependencies().ENTITY_DEPENDENCIES.items():
-            relations = dep.get('relations', [])
+            relations = dep.get(EntityDependencies.RELATIONS, [])
             if key != entity_version:
                 for item in relations:
                     self.__used_by_records(key, entity_version, entity, item, usage)
         if usage:
+            items_to_sort = []
+            for key in sorted(usage.keys(), key=str.casefold):
+                items_to_sort.extend(usage[key])
             self.__usage_table_header(lines)
-            lines.extend(usage)
+            lines.extend(items_to_sort)
 
     def __used_by_records(self, other_entity: str, entity_version: str, entity_name: str, dependency: dict,
-                          lines: list):
-        target = dependency.get('targetEntity', '')
-        target_group = dependency.get('targetGroup', '')
+                          lines: dict):
+        target = dependency.get(EntityDependencies.TARGET_ENTITY, '')
+        target_group = dependency.get(EntityDependencies.TARGET_GROUP, '')
+        target_entity_type = f'{target_group}{Constants.SEPARATOR_UNESCAPED}{target}'
         cardinality = dependency.get('cardinality', '')
         name = dependency.get('name', '')
         is_deprecated = dependency.get('isDeprecated', False)
         notes = ['Deprecated'] if is_deprecated else []
         how = None
-        if entity_version == target:
+        if entity_version == target_entity_type:
             how = 'Included by'
-        elif entity_name == target or (target == Constants.ANY_OBJECT and target_group == self.group_type):
+        elif entity_name.split(Constants.SEPARATOR_UNESCAPED)[-1] == target or (
+                target == Constants.ANY_OBJECT and target_group == self.group_type):
             if dependency.get(Constants.X_SIDE_CAR, False):
                 how = 'Side-Car extension'
             else:
@@ -306,13 +314,15 @@ class Report(object):
         if how is not None and md_file is not None:
             rel_path = pathlib.Path(Utility.get_relative_path(md_file, os.path.dirname(self.md_path))).as_posix()
             what = 'many (as array)' if cardinality == '*' else 'one'
-            lines.append(
-                f"| {how} | [{other_entity}]({rel_path}) | {name} | {what} | {'; '.join(notes)} |"
-            )
+            other_entity_name = other_entity.split(Constants.SEPARATOR_UNESCAPED)[-1]
+            items = lines.get(other_entity_name, [])
+            items.append(f"| {how} | [{other_entity_name}]({rel_path}) | {name} | {what} | {'; '.join(notes)} |")
+            lines[other_entity_name] = items
+
 
     def __usage_table_header(self, lines: list):
         self.__back_to_overview(lines)
-        lines.append(f'\n# {self.entity} Usage\n')
+        lines.append(f'\n# {self.entity_wo_group} Usage\n')
         headers = ['Usage Kind', 'Target Entity', 'Target Property', 'Cardinality', 'Note']
         Report.__add_table_header(lines, headers)
 
@@ -568,21 +578,19 @@ class Report(object):
         info[pp] = info[pp].replace('\n', ' ').replace('\t', ' ').replace('|', '&#124;')
 
     def __set_info_pattern_link(self, info, pp):
-        pattern = info[pp]
-        if pattern.startswith('^'):
-            pattern = f'<code>{html.escape(pattern)}</code>'
-            if info[self.COLUMNS[self.CUM_NAME]] != Constants.SYS_ID:
-                entity_types, md_paths = self.__find_relations_by_pattern(pattern)
+        raw_pattern = info[pp]
+        pattern = raw_pattern if 'No pattern' in raw_pattern else f'<code>{html.escape(raw_pattern)}</code>'
+        if raw_pattern.startswith('^') and info[self.COLUMNS[self.CUM_NAME]] != Constants.SYS_ID:
+            entity_types, md_paths = self.__find_relations_by_pattern(raw_pattern)
+            if entity_types:
                 for i in range(len(entity_types)):
                     pattern += self.RELATIONSHIP.format('', entity_types[i], md_paths[i])
-        elif 'No pattern' not in pattern:
-            return f'<code>{html.escape(pattern)}</code>'
         return pattern
 
     @staticmethod
     def __extract_entity_types_from_pattern(pattern: str) -> list:
-        last_part = pattern.replace(f'{Constants.SRN_NAMESPACE_PREFIX_P}:', '').split(Constants.SLASH_SEPARATOR)[-1]
-
+        last_part = pattern.replace(f'{Constants.SRN_NAMESPACE_PREFIX_P}:', '').\
+            replace(Constants.SLASH_SEPARATOR, Constants.SEPARATOR_UNESCAPED)
         if '|' in last_part:
             return last_part.split(':')[0].replace('(', '').replace(')', '').split('|')
         else:
@@ -669,7 +677,8 @@ class Report(object):
         parent_type = info[self.COLUMNS[self.PARENT_TYPE]].split(' ')  # there may be oneOf/anyOf comments to preserve
         final = []
         for p_t in parent_type:
-            md_file = self.ENTITY_TYPE_TO_MD.find_markdown_for_entity(p_t)
+            pt = EntityInfo.complete_entity_type_given_name(p_t)
+            md_file = self.ENTITY_TYPE_TO_MD.find_markdown_for_entity(pt)
             if md_file is not None:
                 ref = pathlib.Path(os.path.relpath(md_file, dir_path)).as_posix()
                 final.append(f'[{p_t}]({ref})')
@@ -700,15 +709,16 @@ class Report(object):
         authoring = Report.__get_authoring_schema(path, md_path)
         generated = pathlib.Path(os.path.relpath(path, os.path.dirname(md_path))).as_posix()
         example_p = Report.__get_example_record_path(path, md_path)
-        Report.__report_proposal(entity, path, md_path, lines)
-        lines.append(f'* Link to &rarr; [Authoring Schema {entity}{Constants.JSON_EXTENSION}]({authoring})')
-        lines.append(f'* Link to &rarr; [Generated Schema {entity}{Constants.JSON_EXTENSION}]({generated})')
+        entity_file = EntityInfo.from_path(path).name_with_version()
+        Report.__report_proposal(entity_file, path, md_path, lines)
+        lines.append(f'* Link to &rarr; [Authoring Schema {entity_file}{Constants.JSON_EXTENSION}]({authoring})')
+        lines.append(f'* Link to &rarr; [Generated Schema {entity_file}{Constants.JSON_EXTENSION}]({generated})')
         community_resource = f'{Constants.COMMUNITY_RESOURCES}{generated.replace("../../Generated", "")}'
         lines.append(f'* Link to &rarr; [Community Schema Registration Resource '
-                     f'{entity}{Constants.JSON_EXTENSION}]({community_resource})')
+                     f'{entity_file}{Constants.JSON_EXTENSION}]({community_resource})')
 
         if example_p is not None:
-            lines.append(f'* Link to &rarr; [Example Record {entity}{Constants.JSON_EXTENSION}]({example_p})'
+            lines.append(f'* Link to &rarr; [Example Record {entity_file}{Constants.JSON_EXTENSION}]({example_p})'
                          f' **Note:** this is auto-generated and not intended to be meaningful from a '
                          f'domain perspective.')
         wex = WorkedExamples.get_worked_examples(kind, md_path)
@@ -742,12 +752,12 @@ class Report(object):
         md_files = []
         parts = cumulative.split('.')
         prp = parts[-1].replace('[]', '')  # remove the array marker of the last element of cumulative
-        if self.dependencies is not None and 'relations' in self.dependencies:
-            for dep in self.dependencies['relations']:
-                if dep['name'] == prp and dep[Constants.TYPE] == 'relation' and dep['targetEntity'] is not None:
-                    md_file = self.ENTITY_TYPE_TO_MD.find_markdown_for_entity(dep['targetEntity'])
+        if self.dependencies is not None and EntityDependencies.RELATIONS in self.dependencies:
+            for dep in self.dependencies[EntityDependencies.RELATIONS]:
+                if dep['name'] == prp and dep[Constants.TYPE] == EntityDependencies.RELATION and dep[EntityDependencies.TARGET_ENTITY] is not None:
+                    md_file = self.ENTITY_TYPE_TO_MD.find_markdown_for_entity(dep[EntityDependencies.TARGET_ENTITY])
                     if md_file is not None:
-                        dependencies.append(dep['targetEntity'])
+                        dependencies.append(dep[EntityDependencies.TARGET_ENTITY])
                         md_files.append(pathlib.Path(
                             Utility.get_relative_path(md_file, os.path.dirname(self.md_path))).as_posix())
         return (dependencies, md_files) if md_files else (None, None)
@@ -761,7 +771,7 @@ class Report(object):
             if target_file is not None:
                 md_paths.append(pathlib.Path(
                     Utility.get_relative_path(target_file, os.path.dirname(self.md_path))).as_posix())
-                entity_types.append(entity_type)
+                entity_types.append(entity_type.split(Constants.SEPARATOR_UNESCAPED)[-1])
         return entity_types, md_paths
 
     @staticmethod
@@ -818,19 +828,20 @@ class Report(object):
         group = ''
         er_dep = EntityDependencies().ENTITY_DEPENDENCIES
         for file in sorted(files, key=str.casefold):
-            if Report.__skip_it(file, e_r):  # Constants.PROPOSAL_TEMPLATE.split('.')[0] in file:
+            if Report.__skip_it(file, e_r):
                 continue
             if os.path.basename(os.path.dirname(file)) != e_r and \
                     os.path.basename(file) != os.path.basename(path):  # ignore the README.md and siblings
                 ref = pathlib.Path(os.path.relpath(file, dir_path)).as_posix()
+                entity_version = EntityInfo.from_path(ref).entity_version()
                 entity = os.path.basename(os.path.splitext(file)[0])
-                description = Report.__get_description(entity)
+                description = Report.__get_description(entity_version)
                 new_group = os.path.basename(os.path.dirname(file))
                 if new_group != group:
                     lines.extend(['', Constants.BACK_TO_TOC, '', f'## "{new_group}" Schemas', ''])
                     group = new_group
                 line = Report.FMT.format(entity, ref) + description
-                superseded = er_dep.get(entity, {}).get(Constants.SUPERSEDED_BY)
+                superseded = er_dep.get(entity_version, {}).get(Constants.SUPERSEDED_BY)
                 if superseded:
                     superseded = superseded != entity
                 if superseded:

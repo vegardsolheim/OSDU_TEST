@@ -234,8 +234,8 @@ class OsduSchemaComposer(object):
     @staticmethod
     def __kind_from_entity_info(entity_info: EntityInfo):
         parts = []
-        if entity_info.group_type_folder not in Constants.NO_SYSTEM_PROPERTIES_GROUP_TYPES or \
-                entity_info.group_type in Constants.EXCEPTIONAL_GROUP_TYPES:
+        if entity_info.group_type not in Constants.NO_SYSTEM_PROPERTIES_GROUP_TYPES and \
+                entity_info.group_type not in Constants.EXCEPTIONAL_GROUP_TYPES:
             parts.append(entity_info.group_type)
         parts.append(entity_info.entity_type)
         entity_type = Constants.SEPARATOR_UNESCAPED.join(parts)
@@ -381,7 +381,7 @@ class OsduSchemaComposer(object):
             key = Constants.WILDCARD + value + Constants.WILDCARD
             self.entity_dependencies[key] = {'dependencies': [],
                                              'inherited_from': [],
-                                             'relations': [],
+                                             EntityDependencies.RELATIONS: [],
                                              'entity_name': value,
                                              'group': Constants.ABSTRACT}
 
@@ -396,7 +396,7 @@ class OsduSchemaComposer(object):
         deprecated = self.raw_schema.get(Constants.DESCRIPTION, '').startswith(Constants.DEPRECATED)
         self.entity_dependencies[self.entity_info.entity_version()] = {'dependencies': my_dependencies,
                                                                        'inherited_from': self.inherited_from,
-                                                                       'relations': my_relations,
+                                                                       EntityDependencies.RELATIONS: my_relations,
                                                                        'entity_name': self.entity_info.entity_type,
                                                                        'group': self.entity_info.group_type}
         if deprecated:
@@ -495,7 +495,7 @@ class OsduSchemaComposer(object):
                 Logger.log_error_or_warning(
                     f'Error on entity {self.entity_info.entity_type}, property {root}: target entity {entity} is not defined as schema.')
 
-            r = {'name': root, 'targetGroup': group, 'targetEntity': entity, Constants.TYPE: 'relation',
+            r = {'name': root, EntityDependencies.TARGET_GROUP: group, EntityDependencies.TARGET_ENTITY: entity, Constants.TYPE: EntityDependencies.RELATION,
                  'cardinality': cardinality}
             self.__set_side_car_relation_flag(entity, group, r)
             my_relations.append(r)
@@ -518,7 +518,7 @@ class OsduSchemaComposer(object):
                     my_dependencies.append(entity)
                     self.__update_inherited_from(entity)
                 name = root
-                relation = {'name': name, 'targetGroup': group, 'targetEntity': entity, Constants.TYPE: 'composition',
+                relation = {'name': name, EntityDependencies.TARGET_GROUP: group, EntityDependencies.TARGET_ENTITY: entity, Constants.TYPE: EntityDependencies.COMPOSITION,
                             'cardinality': cardinality}
                 if is_deprecated:
                     relation['isDeprecated'] = True
@@ -916,10 +916,8 @@ class OsduSchemaComposer(object):
         all_files = Utility.find_files(Constants.AUTHORING_FOLDER, Constants.SCHEMA_ROOT)
         unique_names = {}
         for file in all_files:
-            entity = os.path.basename(file).split('.')[0]
-            group_type = os.path.basename(os.path.dirname(file))
-            entity = f'{group_type}{Constants.SEPARATOR_UNESCAPED}{entity}' \
-                if group_type in Constants.EXCEPTIONAL_GROUP_TYPES else entity
+            ei = EntityInfo.from_path(file)
+            entity = ei.name_with_version()
             if entity not in unique_names:
                 unique_names[entity] = []
             unique_names[entity].append(file)
@@ -928,19 +926,18 @@ class OsduSchemaComposer(object):
             if len(value) > 1:
                 unique = OsduSchemaComposer.__check_whether_files_are_in_different_group_types(key, unique, value)
         if not unique:
-            Logger.error_abort('Error: entities must not exist in multiple folders.')
+            Logger.log_error_or_warning('Warning: entities should not exist in multiple folders.')
 
     @staticmethod
-    def __check_whether_files_are_in_different_group_types(key, unique, value):
+    def __check_whether_files_are_in_different_group_types(key, unique: bool, files: list[str]) -> bool:
         # check whether the files are in different folders (=group-types)
         group_type = None
-        for file in value:
-            gt = file.split(os.sep)[-2]
-            if group_type is None:
-                group_type = gt
+        for file in files:
+            ei = EntityInfo.from_path(file)
+            gt = ei.group_type
             unique = unique and gt == group_type
             if gt != group_type:
-                Logger.log_error_or_warning(f"Error: {key} in {', '.join(value)}")
+                Logger.log_error_or_warning(f"Warning: {key} in {', '.join(files)}")
         return unique
 
     def __decorate_relationships(self, schema):
@@ -1080,12 +1077,11 @@ class OsduSchemaComposer(object):
 
     @staticmethod
     def __make_generic_name(group_type: str) -> str:
-        name = ''.join(part.title() for part in group_type.split('-'))
-        return Constants.GENERIC + name
+        return Constants.make_generic_group_type_entity_name(group_type)
 
     @staticmethod
     def __create_authoring_manifest_record_path(entity_info: EntityInfo) -> str:
-        f_name = f'{entity_info.entity_version()}{Constants.JSON_EXTENSION}'
+        f_name = f'{entity_info.entity_version().split(Constants.SEPARATOR_UNESCAPED)[-1]}{Constants.JSON_EXTENSION}'
         return os.path.join(
             Constants.SCHEMA_ROOT, *Constants.AUTHORING_FOLDER, 'manifest', f_name
         )
@@ -1161,7 +1157,7 @@ class OsduSchemaComposer(object):
 
     def __get_reference_value_relations(self, key: str) -> list:
         self.__current_ref_type = key
-        rel_info = self.entity_dependencies.get(key).get('relations', [])
+        rel_info = self.entity_dependencies.get(key).get(EntityDependencies.RELATIONS, [])
         related_types = []
         self.__related_types(rel_info, related_types, [])
         self.__current_ref_type = None
@@ -1170,7 +1166,7 @@ class OsduSchemaComposer(object):
     def __related_types(self, rel_info: list, related_types: list, visited: list):
         self.recursion_level += 1
         for rel in rel_info:
-            self.__search_related_types(rel.get('targetEntity', ''), related_types, visited)
+            self.__search_related_types(rel.get(EntityDependencies.TARGET_ENTITY, ''), related_types, visited)
         self.recursion_level -= 1
 
     def __search_related_types(self, target: str, related_ones: list, visited: list):
@@ -1179,7 +1175,7 @@ class OsduSchemaComposer(object):
         visited.append(target)
         if target in self.entity_dependencies:
             grp = self.entity_dependencies.get(target).get('group', '')
-            dep = self.entity_dependencies.get(target).get('relations', [])
+            dep = self.entity_dependencies.get(target).get(EntityDependencies.RELATIONS, [])
             if (
                     grp == Constants.REFERENCE_DATA_GROUP_TYPE
                     and target in related_ones
@@ -1198,7 +1194,7 @@ class OsduSchemaComposer(object):
                         related_ones.insert(0, fn)
                     else:
                         break
-                    self.__related_types(dep.get('relations', []), related_ones, visited)
+                    self.__related_types(dep.get(EntityDependencies.RELATIONS, []), related_ones, visited)
 
     @staticmethod
     def __merged_manifest_name(components: list) -> str:

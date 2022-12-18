@@ -81,24 +81,29 @@ class Constants(object):
         'nested',
         'nested-allOf',
         'content',
-        'index'
+        'index',
+
     ]
     MIXED_GROUP_TYPES = 'Entity-derived group-type'
-    CONTENT = GROUP_TYPES[9]
-    INDEX = GROUP_TYPES[10]
-    EXCEPTIONAL_GROUP_TYPES = [CONTENT, INDEX]
-    NO_SYSTEM_PROPERTIES_GROUP_TYPES = ['abstract', 'manifest', 'data-collection',
-                                        'content', 'index']  # they are NOT group-types having system properties!
-    SIDE_CAR = 'SideCar'
-    GENERIC = 'Generic'
     MASTER_DATA_GROUP_TYPE = GROUP_TYPES[0]
     WP_GROUP_TYPE = GROUP_TYPES[1]
     WPC_GROUP_TYPE = GROUP_TYPES[2]
     REFERENCE_DATA_GROUP_TYPE = GROUP_TYPES[3]  # watch that reference-data stays
+    DATA_COLLECTION = GROUP_TYPES[4]
     DATASET_DATA_GROUP_TYPE = GROUP_TYPES[5]  # watch that dataset stays
     TYPE_GROUP_TYPE = GROUP_TYPES[6]
     NESTED = GROUP_TYPES[7]  # watch that nested stays
     NESTED_ALL_OF = GROUP_TYPES[8]  # watch that nested stays
+    CONTENT = GROUP_TYPES[9]
+    INDEX = GROUP_TYPES[10]
+    # special group-type
+    ABSTRACT = 'abstract'
+    MANIFEST = 'manifest'
+    EXCEPTIONAL_GROUP_TYPES = [CONTENT, INDEX]
+    NO_SYSTEM_PROPERTIES_GROUP_TYPES = [ABSTRACT, MANIFEST, DATA_COLLECTION,
+                                        CONTENT, INDEX]  # they are NOT group-types having system properties!
+    SIDE_CAR = 'SideCar'
+    GENERIC = 'Generic'
     NESTED_OPTIONS = [NESTED, NESTED_ALL_OF]
     ANY_OBJECT = 'AnyObject'
     ANY_GROUP = 'any-group-type'
@@ -117,8 +122,6 @@ class Constants(object):
                       'uri', 'uri-reference', 'iri', 'iri-reference', 'uri-template', 'json-pointer',
                       'relative-json-pointer', 'regex']
     HASH_DEFINITIONS = '#/definitions/'
-    # special group-type
-    ABSTRACT = 'abstract'
     SRN_NAMESPACE_PREFIX = 'namespace'
     SRN_NAMESPACE_PREFIX_P = '^[\\w\\-\\.]+'
     SLASH_SEPARATOR = '\\-\\-'
@@ -466,3 +469,15 @@ class Constants(object):
         abstractions['AbstractMaster'] = 'MasterData'
         return abstractions
 
+    @staticmethod
+    def make_generic_group_type_entity_name(group_type: str) -> str:
+        name = ''.join(part.title() for part in group_type.split('-'))
+        return Constants.GENERIC + name
+
+    @staticmethod
+    def generic_group_type_entity_names() -> list[str]:
+        return [Constants.make_generic_group_type_entity_name(gt) for gt in [Constants.MASTER_DATA_GROUP_TYPE,
+                                                                             Constants.DATASET_DATA_GROUP_TYPE,
+                                                                             Constants.REFERENCE_DATA_GROUP_TYPE,
+                                                                             Constants.WP_GROUP_TYPE,
+                                                                             Constants.WPC_GROUP_TYPE]]

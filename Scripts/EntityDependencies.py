@@ -70,9 +70,9 @@ class EntityDependencies(object):
         for key, value in e_dep.ENTITY_DEPENDENCIES.items():
             if '*' not in key:
                 kind = value.get(Constants.SYS_KIND, 'ErrorKind')
-                for relation in value.get('relations', []):
-                    tg = relation.get('targetGroup')
-                    te = relation.get('targetEntity')
+                for relation in value.get(EntityDependencies.RELATIONS, []):
+                    tg = relation.get(EntityDependencies.TARGET_GROUP)
+                    te = relation.get(EntityDependencies.TARGET_ENTITY)
                     if tg is not None and te is not None:
                         if has_semver.search(te):
                             te = '.'.join(te.split('.')[:-3])
@@ -221,11 +221,11 @@ class EntityDependencies(object):
         for entity, dep in EntityDependencies.ENTITY_DEPENDENCIES.items():
             relations = {}
             kind = dep.get(Constants.SYS_KIND)
-            for rel in dep.get('relations', []):
+            for rel in dep.get(EntityDependencies.RELATIONS, []):
                 prp = rel.get('name')
-                if rel.get(Constants.TYPE, '') == 'relation':
+                if rel.get(Constants.TYPE, '') == EntityDependencies.RELATION:
                     groups = relations.get(prp, [])
-                    groups.append(rel.get('targetGroup'))
+                    groups.append(rel.get(EntityDependencies.TARGET_GROUP))
                     relations[prp] = groups
             r_single = []
             r_multi = []
@@ -258,6 +258,15 @@ class EntityDependencies(object):
             elif r_type == 'AnyCrsFeatureCollection':
                 return EntityDependencies.__find_latest_version_for_name(Constants.ANY_CRS_GEO_JSON_OSDU_PROPERTIES)
         return None
+
+    @staticmethod
+    def entity_keys_given_files_name(path: str) -> Union[list[str]]:
+        base_name = os.path.splitext(os.path.basename(path))[0]
+        if base_name in EntityDependencies.ENTITY_DEPENDENCIES:
+            return [base_name]
+        if candidates := [key for key in EntityDependencies.ENTITY_DEPENDENCIES.keys() if key.endswith(base_name)]:
+            return candidates
+        return []
 
 
 class DomainAssociation(object):

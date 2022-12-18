@@ -30,34 +30,37 @@ class ReferenceValueManifestReader(object):
     def read_manifest(self, original_entity: str):
         self.table.clear()
         self.headers.clear()
+        original_entity = original_entity.split(Constants.SEPARATOR_UNESCAPED)[-1]  # from now on group-type is same
         entity = original_entity if original_entity in self.scanner.manifests else \
-            self.scanner.find_latest_manifest_version(original_entity)
+                self.scanner.find_latest_manifest_version(original_entity)
         if entity:
-            self.truncated = False
-            self.entity = entity
-            self.original_entity = original_entity
-            file_path = self.scanner.manifests[entity]
-            self.state, self.governance = self.scanner.get_state__and_governance_for_entity(entity)
-            self.manifest_records = []
-            self.entity_name = Constants.entity_name_from_entity_version(entity)
-            id_name = f'`id` with prefix `namespace:reference-data--{self.entity_name}:`'
-            self.headers = [id_name, 'Code', 'Name', 'Alias', 'Description']
-            if os.path.isfile(file_path):
-                manifest = Utility.load_json(file_path)
-                self.manifest_records = manifest.get(Constants.MANIFEST_REF_DATA)
-                n = 0
-                for manifest_record in self.manifest_records:
-                    id_code = manifest_record.get(Constants.SYS_ID).split(':', 2)[-1]
-                    record = {id_name: id_code}
-                    if self.entity_name == 'UnitOfMeasureConfiguration':
-                        n = self.__uom_configuration_reference_value(manifest_record, record, n)
-                    elif self.entity_name in ['CoordinateReferenceSystem', 'CoordinateTransformation']:
-                        n = self.__geomatics_items(manifest_record, record, n)
-                    else:
-                        n = self.__default_reference_value(manifest_record, record, n)
+            self.__read_manifest_file(entity, original_entity)
 
-                    if self.truncated:
-                        break
+    def __read_manifest_file(self, entity, original_entity):
+        self.truncated = False
+        self.entity = entity
+        self.original_entity = original_entity
+        file_path = self.scanner.manifests[entity]
+        self.state, self.governance = self.scanner.get_state__and_governance_for_entity(entity)
+        self.manifest_records = []
+        self.entity_name = Constants.entity_name_from_entity_version(entity)
+        id_name = f'`id` with prefix `namespace:reference-data--{self.entity_name}:`'
+        self.headers = [id_name, 'Code', 'Name', 'Alias', 'Description']
+        if os.path.isfile(file_path):
+            manifest = Utility.load_json(file_path)
+            self.manifest_records = manifest.get(Constants.MANIFEST_REF_DATA)
+            n = 0
+            for manifest_record in self.manifest_records:
+                id_code = manifest_record.get(Constants.SYS_ID).split(':', 2)[-1]
+                record = {id_name: id_code}
+                if self.entity_name == 'UnitOfMeasureConfiguration':
+                    n = self.__uom_configuration_reference_value(manifest_record, record, n)
+                elif self.entity_name in ['CoordinateReferenceSystem', 'CoordinateTransformation']:
+                    n = self.__geomatics_items(manifest_record, record, n)
+                else:
+                    n = self.__default_reference_value(manifest_record, record, n)
+                if self.truncated:
+                    break
 
     def __default_reference_value(self, manifest_record, record: dict, n: int) -> int:
         for k, v in manifest_record.get(Constants.SYS_DATA, {}).items():
