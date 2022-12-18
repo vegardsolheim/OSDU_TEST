@@ -74,11 +74,11 @@ class ReferenceDataOrphanCheck(object):
     @staticmethod
     def __get_merged_manifests() -> list:
         path = os.path.join(Constants.REFERENCE_VALUES_REPO, *Constants.MANIFESTS_FOLDER,
-                            Constants.REFERENCE_DATA_GROUP_TYPE, 'ReferenceValueTypeDependencies.json')
+                            Constants.REFERENCE_DATA_GROUP_TYPE, Constants.REF_VALUE_INGESTION_SEQUENCE)
         dependencies = Utility.load_json(path)
         result = []
-        for entity, merge_info in dependencies.get('MergedManifests', {}).items():
-            merged = merge_info.get('MergedManifest')
+        for entity, merge_info in dependencies.get(Constants.MERGED_MANIFESTS, {}).items():
+            merged = merge_info.get(Constants.MERGED_MANIFEST)
             if merged is not None and merged not in result:
                 result.append(merged)
         return result

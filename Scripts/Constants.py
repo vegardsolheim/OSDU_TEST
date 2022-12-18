@@ -109,6 +109,9 @@ class Constants(object):
     ANY_GROUP = 'any-group-type'
     EMPTY_OBJECT = {'type': 'object'}
     DEPENDENCIES = 'DependenciesAndRelationships.json'
+    REF_VALUE_INGESTION_SEQUENCE = 'ReferenceValueTypeDependencies.json'
+    MERGED_MANIFESTS = 'MergedManifests'
+    MERGED_MANIFEST = 'MergedManifest'
     SUPERSEDED_BY = 'superseded_by'
     SUPERSEDED_BY_LATEST = 'superseded_by_latest'
     TYPE_MANIFESTS = '{}.Manifests.json'
