@@ -7,27 +7,24 @@ from Scripts.EntityDependencies import EntityDependencies
 
 class ReferenceDataOrphanCheck(object):
     def __init__(self):
-        if Constants.REFERENCE_VALUES_REPO is not None:
-            manifests = Utility.find_files(['Manifests', 'reference-data', 'LOCAL'], Constants.REFERENCE_VALUES_REPO,
-                                           search_expression='*' + Constants.JSON_EXTENSION)
-            manifests.extend(
-                Utility.find_files(['Manifests', 'reference-data', 'OPEN'], Constants.REFERENCE_VALUES_REPO,
-                                   search_expression='*' + Constants.JSON_EXTENSION))
-
-            manifests.extend(
-                Utility.find_files(['Manifests', 'reference-data', 'FIXED'], Constants.REFERENCE_VALUES_REPO,
-                                   search_expression='*' + Constants.JSON_EXTENSION))
-            manifests.extend(
-                Utility.find_files(['Manifests', 'reference-data', 'Missing'], Constants.REFERENCE_VALUES_REPO,
-                                   search_expression='*' + Constants.JSON_EXTENSION))
-            self.manifests = manifests
-            workbooks = Utility.find_files(['Authoring'], Constants.REFERENCE_VALUES_REPO,
-                                           search_expression='*' + Constants.EXCEL_EXTENSION)
-            workbooks.extend(Utility.find_files(['Published'], Constants.REFERENCE_VALUES_REPO,
-                                                search_expression='*' + Constants.EXCEL_EXTENSION))
-            self.workbooks = workbooks
-            self.reference_schemas = self.__get_reference_schemas()
-            self.merged_manifests = self.__get_merged_manifests()
+        if Constants.REFERENCE_VALUES_REPO is None:
+            return
+        manifests = Utility.find_files(['Manifests', 'reference-data', 'LOCAL'], Constants.REFERENCE_VALUES_REPO,
+                                       search_expression=f'*{Constants.JSON_EXTENSION}')
+        manifests.extend(Utility.find_files(['Manifests', 'reference-data', 'OPEN'], Constants.REFERENCE_VALUES_REPO,
+                                            search_expression=f'*{Constants.JSON_EXTENSION}'))
+        manifests.extend(Utility.find_files(['Manifests', 'reference-data', 'FIXED'], Constants.REFERENCE_VALUES_REPO,
+                                            search_expression=f'*{Constants.JSON_EXTENSION}'))
+        manifests.extend(Utility.find_files(['Manifests', 'reference-data', 'Missing'], Constants.REFERENCE_VALUES_REPO,
+                                            search_expression=f'*{Constants.JSON_EXTENSION}'))
+        self.manifests = manifests
+        workbooks = Utility.find_files(['Authoring'], Constants.REFERENCE_VALUES_REPO,
+                                       search_expression=f'*{Constants.EXCEL_EXTENSION}')
+        workbooks.extend(Utility.find_files(['Published'], Constants.REFERENCE_VALUES_REPO,
+                                            search_expression=f'*{Constants.EXCEL_EXTENSION}'))
+        self.workbooks = workbooks
+        self.reference_schemas = self.__get_reference_schemas()
+        self.merged_manifests = self.__get_merged_manifests()
 
     def reset(self):
         self.workbooks = None
@@ -57,19 +54,19 @@ class ReferenceDataOrphanCheck(object):
         for entity, findings in all_entities.items():
             if len(findings) != 3 and entity not in self.merged_manifests:
                 lines.append(entity)
-                for key in ['schema', 'workbook', 'manifest']:
-                    lines.append('...{}: {}'.format(key, findings.get(key, '-')))
+                lines.extend(f"...{key}: {findings.get(key, '-')}" for key in ['schema', 'workbook', 'manifest'])
         if len(duplicate_manifests) > 0:
-            if lines:
-                lines.append('')
-            lines.append('Duplicate Manifest Files:')
-            lines.extend(duplicate_manifests)
+            self.__duplicate_summary(lines, 'Duplicate Manifest Files:', duplicate_manifests)
         if len(duplicate_workbooks) > 0:
-            if lines:
-                lines.append('')
-            lines.append('Duplicate Reference Value Workbook Files:')
-            lines.extend(duplicate_workbooks)
+            self.__duplicate_summary(lines, 'Duplicate Reference Value Workbook Files:', duplicate_workbooks)
         return lines
+
+    @staticmethod
+    def __duplicate_summary(lines: list[str], header: str, duplicates: list[str]):
+        if lines:
+            lines.append('')
+        lines.append(header)
+        lines.extend(duplicates)
 
     @staticmethod
     def __get_merged_manifests() -> list:
