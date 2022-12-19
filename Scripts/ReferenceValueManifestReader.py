@@ -136,7 +136,7 @@ class ReferenceValueManifestReader(object):
     def is_ok(self) -> bool:
         return len(self.headers) > 0 and len(self.table) > 0
 
-    def __not_about_table(self) -> str:
+    def __note_about_table(self) -> str:
         n_all = len(self.manifest_records)
         if self.entity.startswith('UnitOfMeasureConfiguration'):
             return f'* The table below shows _flattened_ configuration elements of the first few configurations ' \
@@ -150,14 +150,14 @@ class ReferenceValueManifestReader(object):
     def create_markdown(self) -> list:
         lines = []
         if self.is_ok():
-            last = '\n'
-            lines.append(f'\n# Reference Values for {self.entity}\n')
+            last = ['']
+            lines.extend(['', f'# Reference Values for {self.entity}', ''])
             if self.original_entity != self.entity:
                 lines.append(f'* **Note:** The example records refer to a newer schema version {self.entity}.')
             lines.extend((f'* Status: {self.state}', f'* Governance: {self.governance}'))
 
             if self.manifest_records:
-                lines.append(self.__not_about_table())
+                lines.append(self.__note_about_table())
             lines.extend(self.__add_table_header())
             ref_records = []
             for item in self.table:
@@ -183,14 +183,14 @@ class ReferenceValueManifestReader(object):
                 line = self.COL_SEP + self.COL_SEP.join(elements) + self.COL_SEP
                 ref_records.append(line.replace('{{NAMESPACE}}:reference-data--', ''))  # declutter
             if self.truncated:
-                last = '\n**_This reference value type contains more than 100 entries and is therefore ' \
-                           'truncated. See the reference-values repository for the complete list._**\n'
+                last.extend(['**_This reference value type contains more than 100 entries and is therefore ' \
+                           'truncated. See the reference-values repository for the complete list._**', ''])
             lines.extend(sorted(ref_records, key=str.casefold))
-            lines.append(last)
+            lines.extend(last)
         return lines
 
     def __add_table_header(self) -> list:
-        lines = ['\n', self.COL_SEP + self.COL_SEP.join(self.headers) + self.COL_SEP]
+        lines = [ '', self.COL_SEP + self.COL_SEP.join(self.headers) + self.COL_SEP]
         sep = ['-----' for _ in range(len(self.headers))]
         lines.append(self.COL_SEP + self.COL_SEP.join(sep) + self.COL_SEP)
         return lines

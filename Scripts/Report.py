@@ -95,12 +95,12 @@ class Report(object):
 
         title, schema_status = self.__get_title_and_status(entity, schema)
         lines = [
-            '<a name="TOC"></a>\n### Table of Contents\n\n[[_TOC_]]\n',
+            '<a name="TOC"></a>', '','### Table of Contents', '', '[[_TOC_]]', '',
             f'# {title} {schema_status}',
         ]
 
         if Constants.DESCRIPTION in schema:
-            lines.append(schema[Constants.DESCRIPTION])
+            lines.extend(schema[Constants.DESCRIPTION].split('\n'))
         self.__report_side_car_info(schema, lines)
         if Constants.DEPRECATED in schema.get(Constants.DESCRIPTION):
             lines.append('* **_Warning: Stop using this entity._**')
@@ -112,8 +112,8 @@ class Report(object):
         lines.extend(['', f'# {title} Properties', ''])
         cn, n = self.__count_number_of_headers(all_properties)
         lines.extend(
-            (f'## {cn}Table of {title}{self.__system_or_not_system_properties(schema)} Properties (Version {version})',
-             ' ',)
+            [f'## {cn}Table of {title}{self.__system_or_not_system_properties(schema)} Properties (Version {version})',
+             ' ',]
         )
 
         self.__add_table_header(lines, Report.COLUMN_HS)
@@ -121,7 +121,7 @@ class Report(object):
             if isinstance(item, str):  # new table
                 self.__back_to_overview(lines)
                 n += 1
-                lines.append(f'\n## {n}. Table of {title} Data Properties, Section {item}\n')
+                lines.extend(['', f'## {n}. Table of {title} Data Properties, Section {item}', ''])
                 self.__add_table_header(lines, Report.COLUMN_HS)
             else:
                 parts = [item[p] for p in Report.COLUMNS]
@@ -198,7 +198,13 @@ class Report(object):
                 'The report presents the un-wrapped schema, i.e. any schema fragment inclusions are '
                 'chased and included. The nested structure of the schema is represented by a "." notation. '
                 'Example:',
-                '```\n{\n  "PropertyBlock": {\n    "NestedProperty": "Value"\n  }\n}\n```',
+                '```',
+                '{',
+                '  "PropertyBlock": {',
+                '    "NestedProperty": "Value"',
+                '  }',
+                '}',
+                '```',
                 'This results into the "Cumulative Name" `PropertyBlock.NestedProperty`.',
                 'The documentation of the `PropertyBlock` object will appear in _italic_.',
                 '',
@@ -322,7 +328,7 @@ class Report(object):
 
     def __usage_table_header(self, lines: list):
         self.__back_to_overview(lines)
-        lines.append(f'\n# {self.entity_wo_group} Usage\n')
+        lines.extend(['', f'# {self.entity_wo_group} Usage', ''])
         headers = ['Usage Kind', 'Target Entity', 'Target Property', 'Cardinality', 'Note']
         Report.__add_table_header(lines, headers)
 
@@ -850,11 +856,8 @@ class Report(object):
                     lines.append(line)
         Report.__make_other_reports_section(dir_path, lines)
         lines.extend(['', Constants.BACK_TO_TOC, '', '# Superseded Entity Schemas', '',
-                      '\n'.join(superseded_lines), '', Constants.BACK_TO_TOC])
-
-        os.makedirs(os.path.dirname(path), exist_ok=True)
-        with open(path, "w", encoding=Constants.UTF8) as text_file:
-            text_file.writelines('\n'.join(lines))
+                      *superseded_lines, '', Constants.BACK_TO_TOC])
+        Utility.save_md(lines, path)
 
     @staticmethod
     def __make_other_reports_section(dir_path, lines):

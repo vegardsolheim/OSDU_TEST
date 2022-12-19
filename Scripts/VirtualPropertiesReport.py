@@ -4,6 +4,7 @@ import copy
 from typing import Tuple
 
 from Scripts.Constants import Constants
+from Scripts.Utility import Utility
 from Scripts.Logger import Logger
 from Scripts.VirtualProperties import VirtualProperties
 from Scripts.EntityTypeToMarkdown import EntityTypeToMarkdown
@@ -163,10 +164,7 @@ class VirtualPropertiesReport(object):
 
     @staticmethod
     def save(e_to_md: EntityTypeToMarkdown):
-        path = VirtualPropertiesReport.path()
-        os.makedirs(os.path.dirname(path), exist_ok=True)
-        with open(path, "w", encoding=Constants.UTF8) as text_file:
-            text_file.writelines('\n'.join(VirtualPropertiesReport.report(e_to_md)))
+        Utility.save_md(VirtualPropertiesReport.report(e_to_md), VirtualPropertiesReport.path())
 
     @staticmethod
     def finalize(kind: str):

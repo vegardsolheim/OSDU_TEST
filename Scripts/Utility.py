@@ -59,15 +59,18 @@ class Utility(object):
     def save_json(schema, path, sort_keys=False):
         """Save a JSON schema to a file given as path"""
         os.makedirs(os.path.dirname(path), exist_ok=True)
-        if Constants.LICENSE_KEY in schema and os.path.isfile(path):
-            new_license = schema[Constants.LICENSE_KEY]
+        if os.path.isfile(path):
             prv_schema = Utility.load_json(path)
-            if lic := prv_schema.get(Constants.LICENSE_KEY):
-                # temporarily set the new schema license to the old license
-                schema[Constants.LICENSE_KEY] = lic
+            if Constants.LICENSE_KEY in schema:  # Generated schemas
+                new_license = schema[Constants.LICENSE_KEY]
+                if lic := prv_schema.get(Constants.LICENSE_KEY):
+                    # temporarily set the new schema license to the old license
+                    schema[Constants.LICENSE_KEY] = lic
                 if json.dumps(schema) == json.dumps(prv_schema):
                     return
-            schema[Constants.LICENSE_KEY] = new_license
+                schema[Constants.LICENSE_KEY] = new_license
+            if json.dumps(schema) == json.dumps(prv_schema):  # any other json files
+                return
         with open(path, "w", encoding=Constants.UTF8) as text_file:
             json.dump(schema, text_file, sort_keys=sort_keys, indent=2)
 
@@ -160,7 +163,27 @@ class Utility(object):
         return path
 
     @staticmethod
+    def load_md(path: str) -> list[str]:
+        with open(path, encoding=Constants.UTF8) as f:
+            lines = [line.rstrip() for line in f]
+        return lines
+
+    @staticmethod
     def save_md(lines, path):
+        for i, line in enumerate(lines):
+            if '\n' in line:
+                print(f'{i}: {line}')
+        lines = [line.rstrip() for line in lines]
         os.makedirs(os.path.dirname(path), exist_ok=True)
+        if os.path.isfile(path):
+            previous_lines = Utility.load_md(path)
+            if len(previous_lines) == len(lines):
+                same = True
+                for i, line in enumerate(lines):
+                    same = line == previous_lines[i]
+                    if not same:
+                        break
+                if same:
+                    return
         with open(path, "w", encoding=Constants.UTF8) as text_file:
             text_file.writelines('\n'.join(lines))
