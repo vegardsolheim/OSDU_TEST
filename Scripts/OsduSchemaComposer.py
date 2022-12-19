@@ -60,7 +60,7 @@ class OsduSchemaComposer(object):
         self.spell = OsduSpellChecker()
         all_files = Utility.find_files(Constants.AUTHORING_FOLDER, Constants.SCHEMA_ROOT)
         self.__nof_schemas = len(all_files)
-        Progress.SCHEMA_RANGE = 3 * self.__nof_schemas if arguments.speculative else 4 * self.__nof_schemas
+        Progress.SCHEMAS_RANGE = 3 * self.__nof_schemas if arguments.speculative else 4 * self.__nof_schemas
         ExcelProposalParser(self.spell, arguments.force)
         self.assert_file_name_uniqueness()
         self.entity_dependencies = {}

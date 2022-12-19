@@ -83,7 +83,7 @@ class ErAnalyzer(object):
             self.skip_filter = re.compile('.+Type')  # drop all entities with Type in the name
         self.do_all = arguments.e is None
         entities = self.__all_entities() if self.do_all else arguments.e.split(',')
-        Progress.DOCUMENTATION_RANGE = 2 * len(entities)
+        Progress.DOCUMENTATIONS_RANGE = 2 * len(entities)
         # round 1, make e-r puml
         self.__create_e_r_diagrams(entities)
         self.__create_reports(entities)
@@ -125,7 +125,7 @@ class ErAnalyzer(object):
             do_reporting = Report.ENTITY_TYPE_TO_MD.re_run_flag and count < 2
             if do_reporting:
                 Logger.report(report_spelling=False)
-                Progress.DOCUMENTATION_RANGE += len(entities)
+                Progress.DOCUMENTATIONS_RANGE += len(entities)
                 count += 1  # emergency break
         Report.create_e_r_readme()
 

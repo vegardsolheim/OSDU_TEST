@@ -41,7 +41,7 @@ class ExcelProposalParser(object):
         else:
             repo = LocalRepo()
             all_files = repo.find_files_to_update('.xlsx')
-        Progress.SCHEMA_RANGE += len(all_files)
+        Progress.SCHEMAS_RANGE += len(all_files)
         for file in all_files:
             if self.__parse_this_workbook(file):
                 self.__parse_one_proposal_file(file)

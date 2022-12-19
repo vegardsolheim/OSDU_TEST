@@ -3,14 +3,14 @@ from typing import Union
 
 
 class Progress(object):
-    SCHEMA_RANGE = 0
+    SCHEMAS_RANGE = 0
     SCHEMAS = 0
     __SCHEMA_GAUGE = None
     EXAMPLES = 0
     EXAMPLES_RANGE = 0
     __EXAMPLE_GAUGE = None
     DOCUMENTATIONS = 0
-    DOCUMENTATION_RANGE = 0
+    DOCUMENTATIONS_RANGE = 0
     __DOCUMENTATION_GAUGE = None
     GUIDES_EXAMPLES = 0
     GUIDES_EXAMPLES_RANGE = 0
@@ -22,10 +22,10 @@ class Progress(object):
     @staticmethod
     def increment_schemas(finish=False):
         if finish:
-            Progress.SCHEMAS = Progress.SCHEMA_RANGE
+            Progress.SCHEMAS = Progress.SCHEMAS_RANGE
         else:
             Progress.SCHEMAS += 1
-        Progress.__update_gauge(Progress.__SCHEMA_GAUGE, Progress.SCHEMA_RANGE, Progress.SCHEMAS)
+        Progress.__update_gauge(Progress.__SCHEMA_GAUGE, Progress.SCHEMAS_RANGE, Progress.SCHEMAS)
 
     @staticmethod
     def increment_examples(finish=False):
@@ -41,7 +41,7 @@ class Progress(object):
             Progress.DOCUMENTATIONS = Progress.DOCUMENTATIONS_RANGE
         else:
             Progress.DOCUMENTATIONS += 1
-        Progress.__update_gauge(Progress.__DOCUMENTATION_GAUGE, Progress.DOCUMENTATION_RANGE, Progress.DOCUMENTATIONS)
+        Progress.__update_gauge(Progress.__DOCUMENTATION_GAUGE, Progress.DOCUMENTATIONS_RANGE, Progress.DOCUMENTATIONS)
 
     @staticmethod
     def increment_guides_examples(finish=False):
@@ -99,11 +99,11 @@ class Progress(object):
 
     @staticmethod
     def reset():
-        Progress.SCHEMA_RANGE = 0
+        Progress.SCHEMAS_RANGE = 0
         Progress.SCHEMAS = 0
         Progress.EXAMPLES_RANGE = 0
         Progress.EXAMPLES = 0
-        Progress.DOCUMENTATION_RANGE = 0
+        Progress.DOCUMENTATIONS_RANGE = 0
         Progress.DOCUMENTATIONS = 0
         Progress.SCHEMA_UPGRADE = 0
         Progress.SCHEMA_UPGRADE_RANGE = 0

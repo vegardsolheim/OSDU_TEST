@@ -457,7 +457,7 @@ class OsduApp(wx.Frame):
                 Progress.increment_documentations(finish=True)
             if self.guides_to_run.GetValue():
                 all_mds = MarkdownJsonFragmentMerger.all_markdowns_to_check_for_merging()
-                Progress.SCHEMA_RANGE = len(all_mds)
+                Progress.GUIDES_EXAMPLES_RANGE = len(all_mds)
                 for md in all_mds:
                     MarkdownJsonFragmentMerger.merge_json_fragments(md)
                     Progress.increment_guides_examples()
