@@ -2503,12 +2503,6 @@
     ]
   },
   "ArtefactRole": {
-    "osdu:wks:Manifest:1.0.0": [
-      {
-        "Path": "data.WorkProductComponents[].Artefacts[].RoleID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
-      }
-    ],
     "osdu:wks:work-product-component--Activity:1.0.0": [
       {
         "Path": "data.Artefacts[].RoleID",
@@ -4173,12 +4167,6 @@
     ]
   },
   "ContactRoleType": {
-    "osdu:wks:Manifest:1.0.0": [
-      {
-        "Path": "data.WorkProductComponents[].TechnicalAssurances[].Reviewers[].RoleTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
-      }
-    ],
     "osdu:wks:master-data--OperationsReport:1.0.0": [
       {
         "Path": "data.JobContact[].RoleTypeID",
@@ -4811,44 +4799,6 @@
     ]
   },
   "CoordinateReferenceSystem": {
-    "osdu:wks:Manifest:1.0.0": [
-      {
-        "Path": "data.ReferenceData[].meta[].coordinateReferenceSystemID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
-      },
-      {
-        "Path": "data.MasterData[].meta[].coordinateReferenceSystemID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
-      },
-      {
-        "Path": "data.WorkProduct.meta[].coordinateReferenceSystemID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
-      },
-      {
-        "Path": "data.WorkProduct.SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
-      },
-      {
-        "Path": "data.WorkProduct.SpatialPoint.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
-      },
-      {
-        "Path": "data.WorkProduct.SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
-      },
-      {
-        "Path": "data.WorkProduct.SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
-      },
-      {
-        "Path": "data.WorkProductComponents[].meta[].coordinateReferenceSystemID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
-      },
-      {
-        "Path": "data.Datasets[].meta[].coordinateReferenceSystemID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
-      }
-    ],
     "osdu:wks:dataset--File.Image.WorldFile:1.0.0": [
       {
         "Path": "data.SpatialReference.CoordinateReferenceSystemID",
@@ -7874,12 +7824,6 @@
     ]
   },
   "EncodingFormatType": {
-    "osdu:wks:Manifest:1.0.0": [
-      {
-        "Path": "data.Datasets[].EncodingFormatTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
-      }
-    ],
     "osdu:wks:dataset--ConnectedSource.Generic:1.0.0": [
       {
         "Path": "data.EncodingFormatTypeID",
@@ -8040,28 +7984,6 @@
     ]
   },
   "ExistenceKind": {
-    "osdu:wks:Manifest:1.0.0": [
-      {
-        "Path": "data.ReferenceData[].ExistenceKind",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
-      },
-      {
-        "Path": "data.MasterData[].ExistenceKind",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
-      },
-      {
-        "Path": "data.WorkProduct.ExistenceKind",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
-      },
-      {
-        "Path": "data.WorkProductComponents[].ExistenceKind",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
-      },
-      {
-        "Path": "data.Datasets[].ExistenceKind",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
-      }
-    ],
     "osdu:wks:dataset--GenericDataset:1.0.0": [
       {
         "Path": "data.ExistenceKind",
@@ -9791,12 +9713,6 @@
   "LegalStatus": {},
   "LicenseState": {},
   "LineageRelationshipType": {
-    "osdu:wks:Manifest:1.0.0": [
-      {
-        "Path": "data.WorkProduct.LineageAssertions[].LineageRelationshipType",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
-      }
-    ],
     "osdu:wks:work-product--GenericWorkProduct:1.0.0": [
       {
         "Path": "data.LineageAssertions[].LineageRelationshipType",
@@ -10538,48 +10454,6 @@
   },
   "OSDUJsonExtensions": {},
   "OSDURegion": {
-    "osdu:wks:Manifest:1.0.0": [
-      {
-        "Path": "data.ReferenceData[].ResourceHomeRegionID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
-      },
-      {
-        "Path": "data.ReferenceData[].ResourceHostRegionIDs[]",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
-      },
-      {
-        "Path": "data.MasterData[].ResourceHomeRegionID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
-      },
-      {
-        "Path": "data.MasterData[].ResourceHostRegionIDs[]",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
-      },
-      {
-        "Path": "data.WorkProduct.ResourceHomeRegionID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
-      },
-      {
-        "Path": "data.WorkProduct.ResourceHostRegionIDs[]",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
-      },
-      {
-        "Path": "data.WorkProductComponents[].ResourceHomeRegionID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
-      },
-      {
-        "Path": "data.WorkProductComponents[].ResourceHostRegionIDs[]",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
-      },
-      {
-        "Path": "data.Datasets[].ResourceHomeRegionID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
-      },
-      {
-        "Path": "data.Datasets[].ResourceHostRegionIDs[]",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
-      }
-    ],
     "osdu:wks:dataset--GenericDataset:1.0.0": [
       {
         "Path": "data.ResourceHomeRegionID",
@@ -13676,16 +13550,6 @@
     ]
   },
   "QualitativeSpatialAccuracyType": {
-    "osdu:wks:Manifest:1.0.0": [
-      {
-        "Path": "data.WorkProduct.SpatialPoint.QualitativeSpatialAccuracyTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
-      },
-      {
-        "Path": "data.WorkProduct.SpatialArea.QualitativeSpatialAccuracyTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
-      }
-    ],
     "osdu:wks:master-data--ActivityPlan:1.0.0": [
       {
         "Path": "data.SpatialLocation.QualitativeSpatialAccuracyTypeID",
@@ -15034,16 +14898,6 @@
     ]
   },
   "QuantitativeAccuracyBand": {
-    "osdu:wks:Manifest:1.0.0": [
-      {
-        "Path": "data.WorkProduct.SpatialPoint.QuantitativeAccuracyBandID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
-      },
-      {
-        "Path": "data.WorkProduct.SpatialArea.QuantitativeAccuracyBandID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
-      }
-    ],
     "osdu:wks:master-data--ActivityPlan:1.0.0": [
       {
         "Path": "data.SpatialLocation.QuantitativeAccuracyBandID",
@@ -16425,28 +16279,6 @@
     ]
   },
   "ResourceCurationStatus": {
-    "osdu:wks:Manifest:1.0.0": [
-      {
-        "Path": "data.ReferenceData[].ResourceCurationStatus",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
-      },
-      {
-        "Path": "data.MasterData[].ResourceCurationStatus",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
-      },
-      {
-        "Path": "data.WorkProduct.ResourceCurationStatus",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
-      },
-      {
-        "Path": "data.WorkProductComponents[].ResourceCurationStatus",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
-      },
-      {
-        "Path": "data.Datasets[].ResourceCurationStatus",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
-      }
-    ],
     "osdu:wks:dataset--GenericDataset:1.0.0": [
       {
         "Path": "data.ResourceCurationStatus",
@@ -16479,28 +16311,6 @@
     ]
   },
   "ResourceLifecycleStatus": {
-    "osdu:wks:Manifest:1.0.0": [
-      {
-        "Path": "data.ReferenceData[].ResourceLifecycleStatus",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
-      },
-      {
-        "Path": "data.MasterData[].ResourceLifecycleStatus",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
-      },
-      {
-        "Path": "data.WorkProduct.ResourceLifecycleStatus",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
-      },
-      {
-        "Path": "data.WorkProductComponents[].ResourceLifecycleStatus",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
-      },
-      {
-        "Path": "data.Datasets[].ResourceLifecycleStatus",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
-      }
-    ],
     "osdu:wks:dataset--GenericDataset:1.0.0": [
       {
         "Path": "data.ResourceLifecycleStatus",
@@ -16533,28 +16343,6 @@
     ]
   },
   "ResourceSecurityClassification": {
-    "osdu:wks:Manifest:1.0.0": [
-      {
-        "Path": "data.ReferenceData[].ResourceSecurityClassification",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
-      },
-      {
-        "Path": "data.MasterData[].ResourceSecurityClassification",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
-      },
-      {
-        "Path": "data.WorkProduct.ResourceSecurityClassification",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
-      },
-      {
-        "Path": "data.WorkProductComponents[].ResourceSecurityClassification",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
-      },
-      {
-        "Path": "data.Datasets[].ResourceSecurityClassification",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
-      }
-    ],
     "osdu:wks:dataset--GenericDataset:1.0.0": [
       {
         "Path": "data.ResourceSecurityClassification",
@@ -16748,12 +16536,6 @@
     ]
   },
   "SchemaFormatType": {
-    "osdu:wks:Manifest:1.0.0": [
-      {
-        "Path": "data.Datasets[].SchemaFormatTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
-      }
-    ],
     "osdu:wks:dataset--ConnectedSource.Generic:1.0.0": [
       {
         "Path": "data.SchemaFormatTypeID",
@@ -17447,16 +17229,6 @@
     ]
   },
   "SpatialGeometryType": {
-    "osdu:wks:Manifest:1.0.0": [
-      {
-        "Path": "data.WorkProduct.SpatialPoint.SpatialGeometryTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
-      },
-      {
-        "Path": "data.WorkProduct.SpatialArea.SpatialGeometryTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
-      }
-    ],
     "osdu:wks:master-data--ActivityPlan:1.0.0": [
       {
         "Path": "data.SpatialLocation.SpatialGeometryTypeID",
@@ -18765,16 +18537,6 @@
     ]
   },
   "SpatialParameterType": {
-    "osdu:wks:Manifest:1.0.0": [
-      {
-        "Path": "data.WorkProduct.SpatialPoint.SpatialParameterTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
-      },
-      {
-        "Path": "data.WorkProduct.SpatialArea.SpatialParameterTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
-      }
-    ],
     "osdu:wks:master-data--ActivityPlan:1.0.0": [
       {
         "Path": "data.SpatialLocation.SpatialParameterTypeID",
@@ -22481,32 +22243,6 @@
     ]
   },
   "TechnicalAssuranceType": {
-    "osdu:wks:Manifest:1.0.0": [
-      {
-        "Path": "data.ReferenceData[].TechnicalAssuranceID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
-      },
-      {
-        "Path": "data.MasterData[].TechnicalAssuranceID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
-      },
-      {
-        "Path": "data.WorkProduct.TechnicalAssuranceID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
-      },
-      {
-        "Path": "data.WorkProductComponents[].TechnicalAssuranceID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
-      },
-      {
-        "Path": "data.WorkProductComponents[].TechnicalAssurances[].TechnicalAssuranceTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
-      },
-      {
-        "Path": "data.Datasets[].TechnicalAssuranceID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
-      }
-    ],
     "osdu:wks:dataset--GenericDataset:1.0.0": [
       {
         "Path": "data.TechnicalAssuranceID",
@@ -23579,28 +23315,6 @@
     ]
   },
   "UnitOfMeasure": {
-    "osdu:wks:Manifest:1.0.0": [
-      {
-        "Path": "data.ReferenceData[].meta[].unitOfMeasureID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
-      },
-      {
-        "Path": "data.MasterData[].meta[].unitOfMeasureID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
-      },
-      {
-        "Path": "data.WorkProduct.meta[].unitOfMeasureID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
-      },
-      {
-        "Path": "data.WorkProductComponents[].meta[].unitOfMeasureID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
-      },
-      {
-        "Path": "data.Datasets[].meta[].unitOfMeasureID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
-      }
-    ],
     "osdu:wks:dataset--File.CompressedVectorHeaders:1.0.0": [
       {
         "Path": "data.VectorHeaderMapping[].UoM",
@@ -26115,16 +25829,6 @@
     ]
   },
   "WorkflowPersonaType": {
-    "osdu:wks:Manifest:1.0.0": [
-      {
-        "Path": "data.WorkProductComponents[].TechnicalAssurances[].AcceptableUsage[].WorkflowPersona",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
-      },
-      {
-        "Path": "data.WorkProductComponents[].TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
-      }
-    ],
     "osdu:wks:work-product-component--Activity:1.0.0": [
       {
         "Path": "data.TechnicalAssurances[].AcceptableUsage[].WorkflowPersona",
@@ -26917,16 +26621,6 @@
     ]
   },
   "WorkflowUsageType": {
-    "osdu:wks:Manifest:1.0.0": [
-      {
-        "Path": "data.WorkProductComponents[].TechnicalAssurances[].AcceptableUsage[].WorkflowUsage",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
-      },
-      {
-        "Path": "data.WorkProductComponents[].TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
-      }
-    ],
     "osdu:wks:work-product-component--Activity:1.0.0": [
       {
         "Path": "data.TechnicalAssurances[].AcceptableUsage[].WorkflowUsage",
