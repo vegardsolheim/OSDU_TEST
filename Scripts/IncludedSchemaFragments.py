@@ -1,11 +1,8 @@
-import os
-import openpyxl
-from openpyxl.workbook.workbook import Workbook
 from openpyxl.worksheet.worksheet import Worksheet
 from typing import Union, Tuple
 from Scripts.Constants import Constants
-from Scripts.Utility import Utility
 from Scripts.EntityDependencies import EntityDependencies
+from Scripts.EntityInfo import EntityInfo
 
 
 class IncludedSchemaFragments(object):
@@ -49,10 +46,11 @@ class IncludedSchemaFragments(object):
             return
         for one in all_of:
             if d_ref := one.get(Constants.D_REF):
-                e_version = os.path.splitext(os.path.basename(d_ref))[0]
+                ei = EntityInfo.from_path(d_ref)
+                e_version = ei.entity_version()
                 er_dep = self.er.get(e_version)
                 version = '.'.join(e_version.split('.')[-3:])
-                name = e_version.replace(f'.{version}', '')
+                name = ei.kind_entity_type()
                 if fragment := self.fragments.get(name):
                     fragment[self.USED] = 'Used'
                     if new_version:

@@ -6,6 +6,7 @@ from typing import Union, Tuple
 # noinspection PyPep8Naming
 import xlsxwriter.worksheet as WS
 import openpyxl
+from openpyxl.worksheet.worksheet import Worksheet
 
 from Scripts.Constants import Constants
 from Scripts.Utility import Utility
@@ -116,14 +117,14 @@ class ProposalGenerator(object):
         os.makedirs(os.path.dirname(self.workbook_path), exist_ok=True)
         self.workbook.save()
 
-    def __setup_main_sheet(self, schema=None) -> openpyxl.workbook.workbook.Worksheet:
+    def __setup_main_sheet(self, schema=None) -> Worksheet:
         ws = self.workbook.add_main_sheet(self.entity_prp)
         self.__scan_properties(ws, schema)
         self.workbook.validation.hide()
         self.__set_auto_filters()
         return ws
 
-    def __setup_nested_sheet(self) -> openpyxl.workbook.workbook.Worksheet:
+    def __setup_nested_sheet(self) -> Worksheet:
         return self.workbook.add_nested_sheet(self.entity_prp)
 
     def __set_auto_filters(self):
@@ -162,7 +163,7 @@ class ProposalGenerator(object):
             for k, p in prp.items():
                 if isinstance(p, bool) and k == Constants.ADDITIONAL_PROPERTIES:
                     continue  # skip this, it will have been added in the Example column
-                record = self.__make_property_record(k, p, required)
+                record = self.__make_property_record_start(k, p, required)
                 self.workbook.add_record_to_sheet(ws, record, start_idx)
                 start_idx += 1
         return start_idx
@@ -179,7 +180,7 @@ class ProposalGenerator(object):
         for test in Pgc.ABSTRACTIONS:
             is_abstraction = is_abstraction or test in ref
         if not is_abstraction:
-            record = self.__make_property_record('allOf', schema, [])
+            record = self.__make_property_record_start('allOf', schema, [])
             self.workbook.add_record_to_sheet(ws, record, start_idx)
             start_idx += 1
         return start_idx
@@ -194,35 +195,40 @@ class ProposalGenerator(object):
                 Constants.TYPE) == Constants.OBJECT
         return result
 
-    def __make_property_record(self, name: str, prp: dict, required: list) -> dict:
+    def __make_property_record_start(self, name: str, prp: dict, required: list) -> dict:
         result = {Pgc.REC_NAM: name}
         if isinstance(prp, dict)  and 'oneOf' in prp:
             Logger.error_abort('Error: Proposals do not support "oneOf" JSON keywords. '
                                'Please edit JSON in Authoring manually.')
         else:
-            result[Pgc.REC_TIT] = prp.get(Constants.TITLE, '')
-            result[Pgc.REC_DSC] = prp.get(Constants.DESCRIPTION, '')
-            example = self.__prepare_example(prp)
-            result[Pgc.REC_EXA] = example
-            if 'enum' in prp:
-                result[Pgc.REC_EXA] = f"{Constants.ENUM}:{'|'.join(prp.get(Constants.ENUM, []))}"
-
-            result[Pgc.REC_ACT] = OsduProposalTemplate.NO_CHANGE  # this is default
-            self.__set_flags(name, required, prp, result)
-            self.__set_attribution_and_standard(prp, result)
-            is_const = self.__make_constant(prp, result)
-            if not is_const:
-                t = ''
-                if Constants.D_REF in prp or Constants.ALL_OF in prp:
-                    t = Constants.OBJECT  # default for $ref is object
-                result[Pgc.REC_TYP] = prp.get(Constants.TYPE, t)
-                result[Pgc.REC_TYP] = self.__get_dictionary_type(prp, result[Pgc.REC_TYP])
-                t = result[Pgc.REC_TYP]
-                if t == Constants.ARRAY:
-                    self.__make_array(prp, result, name)
-                else:
-                    self.__make_simple_property(prp, result)
+            self.__make_property_record(prp, result, name, required)
         return result
+
+    def __make_property_record(self, prp, result, name, required):
+        result[Pgc.REC_TIT] = prp.get(Constants.TITLE, '')
+        result[Pgc.REC_DSC] = prp.get(Constants.DESCRIPTION, '')
+        example = self.__prepare_example(prp)
+        result[Pgc.REC_EXA] = example
+        if 'enum' in prp:
+            result[Pgc.REC_EXA] = f"{Constants.ENUM}:{'|'.join(prp.get(Constants.ENUM, []))}"
+        result[Pgc.REC_ACT] = OsduProposalTemplate.NO_CHANGE  # this is default
+        self.__set_flags(name, required, prp, result)
+        self.__set_attribution_and_standard(prp, result)
+        is_const = self.__make_constant(prp, result)
+        if not is_const:
+            self.__make_non_const_property_record(prp, result, name)
+
+    def __make_non_const_property_record(self, prp, result, name):
+        t = ''
+        if Constants.D_REF in prp or Constants.ALL_OF in prp:
+            t = Constants.OBJECT  # default for $ref is object
+        result[Pgc.REC_TYP] = prp.get(Constants.TYPE, t)
+        result[Pgc.REC_TYP] = self.__get_dictionary_type(prp, result[Pgc.REC_TYP])
+        t = result[Pgc.REC_TYP]
+        if t == Constants.ARRAY:
+            self.__make_array(prp, result, name)
+        else:
+            self.__make_simple_property(prp, result)
 
     @staticmethod
     def __get_dictionary_type(schema: dict, default_type: str) -> str:
@@ -638,7 +644,7 @@ class ProposalGenerator(object):
             self.workbook.add_virtual_properties_sheet(self.virtual_properties)
         wb.close()
 
-    def __update_sheet(self, sheet: openpyxl.workbook.workbook.Worksheet, sheet_name: str):
+    def __update_sheet(self, sheet: Worksheet, sheet_name: str):
         self.entity_prp = self.__extract_header_properties_from_sheet(sheet)
         if sheet_name == Pc.VIRTUAL_PROPERTIES_SHEET:
             self.workbook.add_virtual_properties_sheet(self.virtual_properties)
@@ -650,7 +656,7 @@ class ProposalGenerator(object):
         headers, properties, override = self.__extract_properties_from_sheet(sheet)
         self.__copy_sheet_values(ws, headers, properties, override)
 
-    def __copy_sheet_values(self, sheet: openpyxl.workbook.workbook.Worksheet, headers: dict, properties: list,
+    def __copy_sheet_values(self, sheet: Worksheet, headers: dict, properties: list,
                             override: bool):
         for start_idx, row in enumerate(properties):
             record = {col: row[col] for col in Pc.HDR_PRP if col in headers and col in row}
@@ -666,7 +672,7 @@ class ProposalGenerator(object):
         self.workbook.set_auto_filters_and_add_empty_records()
 
     @staticmethod
-    def __extract_header_properties_from_sheet(sheet: openpyxl.workbook.workbook.Worksheet) -> dict:
+    def __extract_header_properties_from_sheet(sheet: Worksheet) -> dict:
         result = {}
         headers = {}
         for row in sheet.iter_rows():
@@ -689,7 +695,7 @@ class ProposalGenerator(object):
                 return result
         return result
 
-    def __extract_properties_from_sheet(self, sheet: openpyxl.workbook.workbook.Worksheet) -> Tuple[dict, list, bool]:
+    def __extract_properties_from_sheet(self, sheet: Worksheet) -> Tuple[dict, list, bool]:
         override = False
         rows = []
         headers = {}
