@@ -388,17 +388,20 @@ class OsduApp(wx.Frame):
         mid = event.GetId()
         if mid in self.widget_to_function:
             try:
-                menubar_function, message = self.widget_to_function[mid]
-                Logger.reset()
-                self.__start_and_finish_logging(start=True, message=message)
-                menubar_function()
-                Logger.report(report_spelling=False)
-                self.__start_and_finish_logging(start=False)
+                self.__execute_menubar_function(mid)
             except FatalOsduComposerException as err:
                 with wx.GenericMessageDialog(self, f'Fatal Error\n{str(err)}', style=wx.OK) as message:
                     message.ShowModal()
         else:
             Logger.log_error_or_warning('Error: Could not figure out which function to execute.')
+
+    def __execute_menubar_function(self, mid):
+        menubar_function, message = self.widget_to_function[mid]
+        Logger.reset()
+        self.__start_and_finish_logging(start=True, message=message)
+        menubar_function()
+        Logger.report(report_spelling=False)
+        self.__start_and_finish_logging(start=False)
 
     @staticmethod
     def __on_report_orphans():
@@ -443,28 +446,37 @@ class OsduApp(wx.Frame):
         try:
             if self.composer_to_run.GetValue():
                 OsduSchemaComposer(arguments=args)
+                Progress.increment_schemas(finish=True)
             if self.example_to_run.GetValue():
                 example_args = ExampleGeneratorArguments()
                 MainExampleGenerator(example_args)
+                Progress.increment_examples(finish=True)
             if self.documentation_to_run.GetValue():
                 er_arguments = ErAnalyzerArguments()
                 ErAnalyzer(er_arguments)
+                Progress.increment_documentations(finish=True)
             if self.guides_to_run.GetValue():
                 all_mds = MarkdownJsonFragmentMerger.all_markdowns_to_check_for_merging()
                 Progress.SCHEMA_RANGE = len(all_mds)
                 for md in all_mds:
                     MarkdownJsonFragmentMerger.merge_json_fragments(md)
                     Progress.increment_guides_examples()
+                Progress.increment_guides_examples(finish=True)
             if self.upgrades_to_run.GetValue():
-                SchemaUpgradeReferenceCatalog()
-                configuration = SchemaUpgradeConfiguration()
-                configuration.save()
-                SchemaUpgradeTester(configuration)
-                Logger.report(report_spelling=False)
+                self.__run_schema_upgrades()
         except FatalOsduComposerException as err:
             with wx.GenericMessageDialog(self, f'Fatal Error\n{str(err)}', style=wx.OK) as message:
                 message.ShowModal()
         self.__start_and_finish_logging(start=False)
+
+    @staticmethod
+    def __run_schema_upgrades():
+        SchemaUpgradeReferenceCatalog()
+        configuration = SchemaUpgradeConfiguration()
+        configuration.save()
+        SchemaUpgradeTester(configuration)
+        Logger.report(report_spelling=False)
+        Progress.increment_schema_upgrade(finish=True)
 
     @staticmethod
     def __create_missing_reference_value_workbooks():

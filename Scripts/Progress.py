@@ -20,29 +20,44 @@ class Progress(object):
     __SCHEMA_UPGRADE_GAUGE = None
 
     @staticmethod
-    def increment_schemas():
-        Progress.SCHEMAS += 1
+    def increment_schemas(finish=False):
+        if finish:
+            Progress.SCHEMAS = Progress.SCHEMA_RANGE
+        else:
+            Progress.SCHEMAS += 1
         Progress.__update_gauge(Progress.__SCHEMA_GAUGE, Progress.SCHEMA_RANGE, Progress.SCHEMAS)
 
     @staticmethod
-    def increment_examples():
-        Progress.EXAMPLES += 1
+    def increment_examples(finish=False):
+        if finish:
+            Progress.EXAMPLES = Progress.EXAMPLES_RANGE
+        else:
+            Progress.EXAMPLES += 1
         Progress.__update_gauge(Progress.__EXAMPLE_GAUGE, Progress.EXAMPLES_RANGE, Progress.EXAMPLES)
 
     @staticmethod
-    def increment_documentations():
-        Progress.DOCUMENTATIONS += 1
+    def increment_documentations(finish=False):
+        if finish:
+            Progress.DOCUMENTATIONS = Progress.DOCUMENTATIONS_RANGE
+        else:
+            Progress.DOCUMENTATIONS += 1
         Progress.__update_gauge(Progress.__DOCUMENTATION_GAUGE, Progress.DOCUMENTATION_RANGE, Progress.DOCUMENTATIONS)
 
     @staticmethod
-    def increment_guides_examples():
-        Progress.GUIDES_EXAMPLES += 1
+    def increment_guides_examples(finish=False):
+        if finish:
+            Progress.GUIDES_EXAMPLES = Progress.GUIDES_EXAMPLES_RANGE
+        else:
+            Progress.GUIDES_EXAMPLES += 1
         Progress.__update_gauge(Progress.__GUIDES_EXAMPLES_GAUGE, Progress.GUIDES_EXAMPLES_RANGE,
                                 Progress.GUIDES_EXAMPLES)
 
     @staticmethod
-    def increment_schema_upgrade():
-        Progress.SCHEMA_UPGRADE += 1
+    def increment_schema_upgrade(finish=False):
+        if finish:
+            Progress.SCHEMA_UPGRADE = Progress.SCHEMA_UPGRADE_RANGE
+        else:
+            Progress.SCHEMA_UPGRADE += 1
         Progress.__update_gauge(Progress.__SCHEMA_UPGRADE_GAUGE, Progress.SCHEMA_UPGRADE_RANGE,
                                 Progress.SCHEMA_UPGRADE)
 
