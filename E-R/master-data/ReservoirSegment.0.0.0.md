@@ -9,7 +9,7 @@ Preliminary placeholder for the ReservoirSegment schema.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--ReservoirSegment:0.0.0`
 * Schema status: DEVELOPMENT - Experimental schema, which will be updated in place and require re-indexing of data.
 * Governance Authorities: OSDU
-* Link to &rarr; [Proposal workbook ReservoirSegment.0.0.0.xlsx](../../Proposals/master-data/ReservoirSegment.0.0.0.xlsx) — (the link is only navigable in the Member GitLab)
+* Link to &rarr; Proposal workbook [ReservoirSegment.0.0.0.xlsx](../../Proposals/master-data/ReservoirSegment.0.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema ReservoirSegment.0.0.0.json](../../Authoring/master-data/ReservoirSegment.0.0.0.json)
 * Link to &rarr; [Generated Schema ReservoirSegment.0.0.0.json](../../Generated/master-data/ReservoirSegment.0.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource ReservoirSegment.0.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//master-data/ReservoirSegment.0.0.0.json)

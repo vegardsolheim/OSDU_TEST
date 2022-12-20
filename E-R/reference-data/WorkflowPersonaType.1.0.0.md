@@ -10,7 +10,7 @@ Name of the role or personas that the record is technical assurance value is val
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: LOCAL
-* Link to &rarr; [Proposal workbook WorkflowPersonaType.1.0.0.xlsx](../../Proposals/reference-data/WorkflowPersonaType.1.0.0.xlsx) — (the link is only navigable in the Member GitLab)
+* Link to &rarr; Proposal workbook [schema-WorkflowPersonaType.1.0.0.xlsx](../../Proposals/reference-data/schema-WorkflowPersonaType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema WorkflowPersonaType.1.0.0.json](../../Authoring/reference-data/WorkflowPersonaType.1.0.0.json)
 * Link to &rarr; [Generated Schema WorkflowPersonaType.1.0.0.json](../../Generated/reference-data/WorkflowPersonaType.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource WorkflowPersonaType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//reference-data/WorkflowPersonaType.1.0.0.json)

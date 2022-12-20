@@ -9,7 +9,7 @@ Description of the fluids program design
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--FluidsProgram:1.0.0`
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
-* Link to &rarr; [Proposal workbook FluidsProgram.1.0.0.xlsx](../../Proposals/master-data/FluidsProgram.1.0.0.xlsx) — (the link is only navigable in the Member GitLab)
+* Link to &rarr; Proposal workbook [FluidsProgram.1.0.0.xlsx](../../Proposals/master-data/FluidsProgram.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema FluidsProgram.1.0.0.json](../../Authoring/master-data/FluidsProgram.1.0.0.json)
 * Link to &rarr; [Generated Schema FluidsProgram.1.0.0.json](../../Generated/master-data/FluidsProgram.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource FluidsProgram.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//master-data/FluidsProgram.1.0.0.json)

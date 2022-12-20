@@ -12,7 +12,7 @@ The general type of drilling bit used to create a wellbore interval.
 * Reference value type, governance model: FIXED
 * **Migration Guide (M15)** [`osdu:wks:reference-data--BitType:1.0.1`](../../Guides/MigrationGuides/M15/BitType.1.0.1.md)
 * **Migration Guide (M13)** [`osdu:wks:reference-data--BitType:1.0.0` &rarr; `osdu:wks:reference-data--BitType:1.0.1`](../../Guides/MigrationGuides/M13/BitType.1.0.0.md)
-* Link to &rarr; [Proposal workbook BitType.1.0.1.xlsx](../../Proposals/reference-data/BitType.1.0.1.xlsx) — (the link is only navigable in the Member GitLab)
+* Link to &rarr; Proposal workbook [schema-BitType.1.0.1.xlsx](../../Proposals/reference-data/schema-BitType.1.0.1.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema BitType.1.0.1.json](../../Authoring/reference-data/BitType.1.0.1.json)
 * Link to &rarr; [Generated Schema BitType.1.0.1.json](../../Generated/reference-data/BitType.1.0.1.json)
 * Link to &rarr; [Community Schema Registration Resource BitType.1.0.1.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//reference-data/BitType.1.0.1.json)

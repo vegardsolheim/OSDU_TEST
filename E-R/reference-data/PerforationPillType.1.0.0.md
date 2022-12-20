@@ -10,7 +10,7 @@ Liquid pill pumped to optimise perforation job, e.g., debris prevention.
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: LOCAL
-* Link to &rarr; [Proposal workbook PerforationPillType.1.0.0.xlsx](../../Proposals/reference-data/PerforationPillType.1.0.0.xlsx) — (the link is only navigable in the Member GitLab)
+* Link to &rarr; Proposal workbook [schema-PerforationPillType.1.0.0.xlsx](../../Proposals/reference-data/schema-PerforationPillType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema PerforationPillType.1.0.0.json](../../Authoring/reference-data/PerforationPillType.1.0.0.json)
 * Link to &rarr; [Generated Schema PerforationPillType.1.0.0.json](../../Generated/reference-data/PerforationPillType.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource PerforationPillType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//reference-data/PerforationPillType.1.0.0.json)

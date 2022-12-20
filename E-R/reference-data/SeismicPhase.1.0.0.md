@@ -10,7 +10,7 @@ Seismic phase describes the phase of the seismic wavelet.  The seismic wavelet c
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
-* Link to &rarr; [Proposal workbook SeismicPhase.1.0.0.xlsx](../../Proposals/reference-data/SeismicPhase.1.0.0.xlsx) — (the link is only navigable in the Member GitLab)
+* Link to &rarr; Proposal workbook [schema-SeismicPhase.1.0.0.xlsx](../../Proposals/reference-data/schema-SeismicPhase.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema SeismicPhase.1.0.0.json](../../Authoring/reference-data/SeismicPhase.1.0.0.json)
 * Link to &rarr; [Generated Schema SeismicPhase.1.0.0.json](../../Generated/reference-data/SeismicPhase.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource SeismicPhase.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//reference-data/SeismicPhase.1.0.0.json)

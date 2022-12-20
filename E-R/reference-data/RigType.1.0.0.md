@@ -10,7 +10,7 @@ Types of Drilling Rigs. Possible reference values: Barge, Coiled Tubing, Floater
 * Schema status: PUBLISHED
 * Governance Authorities: osdu
 * Reference value type, governance model: OPEN
-* Link to &rarr; [Proposal workbook RigType.1.0.0.xlsx](../../Proposals/reference-data/RigType.1.0.0.xlsx) — (the link is only navigable in the Member GitLab)
+* Link to &rarr; Proposal workbook [schema-RigType.1.0.0.xlsx](../../Proposals/reference-data/schema-RigType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema RigType.1.0.0.json](../../Authoring/reference-data/RigType.1.0.0.json)
 * Link to &rarr; [Generated Schema RigType.1.0.0.json](../../Generated/reference-data/RigType.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource RigType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//reference-data/RigType.1.0.0.json)

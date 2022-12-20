@@ -13,7 +13,7 @@ Wellbore Markers identify the depth in a wellbore, measured below a reference el
 * **Superseded by** &rarr; [`osdu:wks:work-product-component--WellboreMarkerSet:1.2.1`](WellboreMarkerSet.1.2.1.md)
 * **Migration Guide (M14)** [`osdu:wks:work-product-component--WellboreMarkerSet:1.2.0` &rarr; `osdu:wks:work-product-component--WellboreMarkerSet:1.2.1`](../../Guides/MigrationGuides/M14/WellboreMarkerSet.1.2.0.md)
 * **Migration Guide (M11)** [`osdu:wks:work-product-component--WellboreMarkerSet:1.1.0` &rarr; `osdu:wks:work-product-component--WellboreMarkerSet:1.2.0`](../../Guides/MigrationGuides/M11/WellboreMarkerSet.1.1.0.md)
-* Link to &rarr; [Proposal workbook WellboreMarkerSet.1.2.0.xlsx](../../Proposals/work-product-component/WellboreMarkerSet.1.2.0.xlsx) — (the link is only navigable in the Member GitLab)
+* Link to &rarr; Proposal workbook [WellboreMarkerSet.1.2.0.xlsx](../../Proposals/work-product-component/WellboreMarkerSet.1.2.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema WellboreMarkerSet.1.2.0.json](../../Authoring/work-product-component/WellboreMarkerSet.1.2.0.json)
 * Link to &rarr; [Generated Schema WellboreMarkerSet.1.2.0.json](../../Generated/work-product-component/WellboreMarkerSet.1.2.0.json)
 * Link to &rarr; [Community Schema Registration Resource WellboreMarkerSet.1.2.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//work-product-component/WellboreMarkerSet.1.2.0.json)

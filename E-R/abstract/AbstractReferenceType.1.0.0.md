@@ -9,7 +9,7 @@ Generic reference object containing the universal properties of reference data, 
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractReferenceType:1.0.0`
 * Schema status: PUBLISHED
 * **Migration Guide (M10)** [`osdu:wks:AbstractReferenceType:1.0.0`](../../Guides/MigrationGuides/M10/AbstractReferenceType.1.0.0.md)
-* Link to &rarr; [Proposal workbook AbstractReferenceType.1.0.0.xlsx](../../Proposals/abstract/AbstractReferenceType.1.0.0.xlsx) — (the link is only navigable in the Member GitLab)
+* Link to &rarr; Proposal workbook [AbstractReferenceType.1.0.0.xlsx](../../Proposals/abstract/AbstractReferenceType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractReferenceType.1.0.0.json](../../Authoring/abstract/AbstractReferenceType.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractReferenceType.1.0.0.json](../../Generated/abstract/AbstractReferenceType.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource AbstractReferenceType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//abstract/AbstractReferenceType.1.0.0.json)

@@ -10,7 +10,7 @@ Condition [Well Condition] is the operational state of a well component relative
 * Schema status: PUBLISHED
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
-* Link to &rarr; [Proposal workbook WellCondition.1.0.0.xlsx](../../Proposals/reference-data/WellCondition.1.0.0.xlsx) — (the link is only navigable in the Member GitLab)
+* Link to &rarr; Proposal workbook [schema-WellCondition.1.0.0.xlsx](../../Proposals/reference-data/schema-WellCondition.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema WellCondition.1.0.0.json](../../Authoring/reference-data/WellCondition.1.0.0.json)
 * Link to &rarr; [Generated Schema WellCondition.1.0.0.json](../../Generated/reference-data/WellCondition.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource WellCondition.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//reference-data/WellCondition.1.0.0.json)

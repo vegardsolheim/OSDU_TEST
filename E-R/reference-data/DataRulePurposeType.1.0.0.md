@@ -10,7 +10,7 @@ Reference value used by QualityDataRule to indicate the purpose and expected rea
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
-* Link to &rarr; [Proposal workbook DataRulePurposeType.1.0.0.xlsx](../../Proposals/reference-data/DataRulePurposeType.1.0.0.xlsx) — (the link is only navigable in the Member GitLab)
+* Link to &rarr; Proposal workbook [schema-DataRulePurposeType.1.0.0.xlsx](../../Proposals/reference-data/schema-DataRulePurposeType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema DataRulePurposeType.1.0.0.json](../../Authoring/reference-data/DataRulePurposeType.1.0.0.json)
 * Link to &rarr; [Generated Schema DataRulePurposeType.1.0.0.json](../../Generated/reference-data/DataRulePurposeType.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource DataRulePurposeType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//reference-data/DataRulePurposeType.1.0.0.json)

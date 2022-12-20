@@ -10,7 +10,7 @@ The fluid phase present in a geological unit's pore space. Examples: aquifer, ga
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU, Energistics
 * Reference value type, governance model: OPEN
-* Link to &rarr; [Proposal workbook FluidPhaseType.1.0.0.xlsx](../../Proposals/reference-data/FluidPhaseType.1.0.0.xlsx) — (the link is only navigable in the Member GitLab)
+* Link to &rarr; Proposal workbook [schema-FluidPhaseType.1.0.0.xlsx](../../Proposals/reference-data/schema-FluidPhaseType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema FluidPhaseType.1.0.0.json](../../Authoring/reference-data/FluidPhaseType.1.0.0.json)
 * Link to &rarr; [Generated Schema FluidPhaseType.1.0.0.json](../../Generated/reference-data/FluidPhaseType.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource FluidPhaseType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//reference-data/FluidPhaseType.1.0.0.json)

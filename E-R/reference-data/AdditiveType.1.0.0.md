@@ -12,7 +12,7 @@ Items added to cement slurry or cement spacers, washes and fluids
 * Reference value type, governance model: FIXED
 * **Superseded by** &rarr; [`osdu:wks:reference-data--AdditiveType:1.0.1`](AdditiveType.1.0.1.md)
 * **Migration Guide (M15)** [`osdu:wks:reference-data--AdditiveType:1.0.0` &rarr; `osdu:wks:reference-data--AdditiveType:1.0.1`](../../Guides/MigrationGuides/M15/AdditiveType.1.0.0.md)
-* Link to &rarr; [Proposal workbook AdditiveType.1.0.0.xlsx](../../Proposals/reference-data/AdditiveType.1.0.0.xlsx) — (the link is only navigable in the Member GitLab)
+* Link to &rarr; Proposal workbook [schema-AdditiveType.1.0.0.xlsx](../../Proposals/reference-data/schema-AdditiveType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema AdditiveType.1.0.0.json](../../Authoring/reference-data/AdditiveType.1.0.0.json)
 * Link to &rarr; [Generated Schema AdditiveType.1.0.0.json](../../Generated/reference-data/AdditiveType.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource AdditiveType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//reference-data/AdditiveType.1.0.0.json)

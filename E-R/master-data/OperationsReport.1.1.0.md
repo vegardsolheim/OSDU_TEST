@@ -12,7 +12,7 @@ A standard report of all drilling, completion or well work events conducted on a
 * **Superseded by** &rarr; [`osdu:wks:master-data--OperationsReport:1.2.0`](OperationsReport.1.2.0.md)
 * **Migration Guide (M15)** [`osdu:wks:master-data--OperationsReport:1.1.0` &rarr; `osdu:wks:master-data--OperationsReport:1.2.0`](../../Guides/MigrationGuides/M15/OperationsReport.1.1.0.md)
 * **Migration Guide (M14)** [`osdu:wks:master-data--OperationsReport:1.0.0` &rarr; `osdu:wks:master-data--OperationsReport:1.1.0`](../../Guides/MigrationGuides/M14/OperationsReport.1.0.0.md)
-* Link to &rarr; [Proposal workbook OperationsReport.1.1.0.xlsx](../../Proposals/master-data/OperationsReport.1.1.0.xlsx) — (the link is only navigable in the Member GitLab)
+* Link to &rarr; Proposal workbook [OperationsReport.1.1.0.xlsx](../../Proposals/master-data/OperationsReport.1.1.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema OperationsReport.1.1.0.json](../../Authoring/master-data/OperationsReport.1.1.0.json)
 * Link to &rarr; [Generated Schema OperationsReport.1.1.0.json](../../Generated/master-data/OperationsReport.1.1.0.json)
 * Link to &rarr; [Community Schema Registration Resource OperationsReport.1.1.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//master-data/OperationsReport.1.1.0.json)

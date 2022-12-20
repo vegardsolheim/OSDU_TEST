@@ -10,7 +10,7 @@ A single cement job description for the purpose of planning.
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * **Superseded by** &rarr; [`osdu:wks:master-data--PlannedCementJob:1.1.0`](PlannedCementJob.1.1.0.md)
-* Link to &rarr; [Proposal workbook PlannedCementJob.1.0.0.xlsx](../../Proposals/master-data/PlannedCementJob.1.0.0.xlsx) — (the link is only navigable in the Member GitLab)
+* Link to &rarr; Proposal workbook [PlannedCementJob.1.0.0.xlsx](../../Proposals/master-data/PlannedCementJob.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema PlannedCementJob.1.0.0.json](../../Authoring/master-data/PlannedCementJob.1.0.0.json)
 * Link to &rarr; [Generated Schema PlannedCementJob.1.0.0.json](../../Generated/master-data/PlannedCementJob.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource PlannedCementJob.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//master-data/PlannedCementJob.1.0.0.json)

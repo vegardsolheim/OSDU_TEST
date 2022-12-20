@@ -10,7 +10,7 @@ Interferometric Synthetic Aperture Radar (InSAR) is a representation of surface 
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Supported formats: `shp`, `tiff`, `pdf`, `csv`
-* Link to &rarr; [Proposal workbook ProcessedInSAR.1.0.0.xlsx](../../Proposals/work-product-component/ProcessedInSAR.1.0.0.xlsx) — (the link is only navigable in the Member GitLab)
+* Link to &rarr; Proposal workbook [ProcessedInSAR.1.0.0.xlsx](../../Proposals/work-product-component/ProcessedInSAR.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema ProcessedInSAR.1.0.0.json](../../Authoring/work-product-component/ProcessedInSAR.1.0.0.json)
 * Link to &rarr; [Generated Schema ProcessedInSAR.1.0.0.json](../../Generated/work-product-component/ProcessedInSAR.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource ProcessedInSAR.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//work-product-component/ProcessedInSAR.1.0.0.json)

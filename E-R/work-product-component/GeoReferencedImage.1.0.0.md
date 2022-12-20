@@ -11,7 +11,7 @@ An image representation which contains a coordinate reference system or relates 
 * Governance Authorities: OSDU
 * **Superseded by** &rarr; [`osdu:wks:work-product-component--GeoReferencedImage:1.1.0`](GeoReferencedImage.1.1.0.md)
 * **Migration Guide (M15)** [`osdu:wks:work-product-component--GeoReferencedImage:1.0.0` &rarr; `osdu:wks:work-product-component--GeoReferencedImage:1.1.0`](../../Guides/MigrationGuides/M15/GeoReferencedImage.1.0.0.md)
-* Link to &rarr; [Proposal workbook GeoReferencedImage.1.0.0.xlsx](../../Proposals/work-product-component/GeoReferencedImage.1.0.0.xlsx) — (the link is only navigable in the Member GitLab)
+* Link to &rarr; Proposal workbook [GeoReferencedImage.1.0.0.xlsx](../../Proposals/work-product-component/GeoReferencedImage.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema GeoReferencedImage.1.0.0.json](../../Authoring/work-product-component/GeoReferencedImage.1.0.0.json)
 * Link to &rarr; [Generated Schema GeoReferencedImage.1.0.0.json](../../Generated/work-product-component/GeoReferencedImage.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource GeoReferencedImage.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//work-product-component/GeoReferencedImage.1.0.0.json)

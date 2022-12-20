@@ -8,7 +8,7 @@
 Purpose for drilling a wellbore, which often is an indication of the level of risk.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractWellboreDrillingReason:1.1.0`
 * Schema status: PUBLISHED
-* Link to &rarr; [Proposal workbook AbstractWellboreDrillingReason.1.1.0.xlsx](../../Proposals/abstract/AbstractWellboreDrillingReason.1.1.0.xlsx) — (the link is only navigable in the Member GitLab)
+* Link to &rarr; Proposal workbook [AbstractWellboreDrillingReason.1.1.0.xlsx](../../Proposals/abstract/AbstractWellboreDrillingReason.1.1.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractWellboreDrillingReason.1.1.0.json](../../Authoring/abstract/AbstractWellboreDrillingReason.1.1.0.json)
 * Link to &rarr; [Generated Schema AbstractWellboreDrillingReason.1.1.0.json](../../Generated/abstract/AbstractWellboreDrillingReason.1.1.0.json)
 * Link to &rarr; [Community Schema Registration Resource AbstractWellboreDrillingReason.1.1.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//abstract/AbstractWellboreDrillingReason.1.1.0.json)

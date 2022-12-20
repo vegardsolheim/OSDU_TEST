@@ -10,7 +10,7 @@ The reference type for the well log, e.g. the domain of the reference curve. The
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Link to &rarr; [Proposal workbook WellLogSamplingDomainType.1.0.0.xlsx](../../Proposals/reference-data/WellLogSamplingDomainType.1.0.0.xlsx) — (the link is only navigable in the Member GitLab)
+* Link to &rarr; Proposal workbook [schema-WellLogSamplingDomainType.1.0.0.xlsx](../../Proposals/reference-data/schema-WellLogSamplingDomainType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema WellLogSamplingDomainType.1.0.0.json](../../Authoring/reference-data/WellLogSamplingDomainType.1.0.0.json)
 * Link to &rarr; [Generated Schema WellLogSamplingDomainType.1.0.0.json](../../Generated/reference-data/WellLogSamplingDomainType.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource WellLogSamplingDomainType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//reference-data/WellLogSamplingDomainType.1.0.0.json)

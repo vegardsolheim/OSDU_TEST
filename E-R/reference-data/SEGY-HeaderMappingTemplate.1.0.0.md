@@ -10,7 +10,7 @@ The template for SEG-Y trace header mappings to facilitate SEG-Y trace header pa
 * Schema status: PUBLISHED
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
-* Link to &rarr; [Proposal workbook SEGY-HeaderMappingTemplate.1.0.0.xlsx](../../Proposals/reference-data/SEGY-HeaderMappingTemplate.1.0.0.xlsx) — (the link is only navigable in the Member GitLab)
+* Link to &rarr; Proposal workbook [schema-SEGY-HeaderMappingTemplate.1.0.0.xlsx](../../Proposals/reference-data/schema-SEGY-HeaderMappingTemplate.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema SEGY-HeaderMappingTemplate.1.0.0.json](../../Authoring/reference-data/SEGY-HeaderMappingTemplate.1.0.0.json)
 * Link to &rarr; [Generated Schema SEGY-HeaderMappingTemplate.1.0.0.json](../../Generated/reference-data/SEGY-HeaderMappingTemplate.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource SEGY-HeaderMappingTemplate.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//reference-data/SEGY-HeaderMappingTemplate.1.0.0.json)

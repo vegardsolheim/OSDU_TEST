@@ -10,7 +10,7 @@ Wireline Diameter as string value, always measured in inches  (=0.0254 m).
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Link to &rarr; [Proposal workbook PerforationIntervalWLSize.1.0.0.xlsx](../../Proposals/reference-data/PerforationIntervalWLSize.1.0.0.xlsx) — (the link is only navigable in the Member GitLab)
+* Link to &rarr; Proposal workbook [schema-PerforationIntervalWLSize.1.0.0.xlsx](../../Proposals/reference-data/schema-PerforationIntervalWLSize.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema PerforationIntervalWLSize.1.0.0.json](../../Authoring/reference-data/PerforationIntervalWLSize.1.0.0.json)
 * Link to &rarr; [Generated Schema PerforationIntervalWLSize.1.0.0.json](../../Generated/reference-data/PerforationIntervalWLSize.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource PerforationIntervalWLSize.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//reference-data/PerforationIntervalWLSize.1.0.0.json)

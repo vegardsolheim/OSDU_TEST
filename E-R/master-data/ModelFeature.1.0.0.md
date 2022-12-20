@@ -9,7 +9,7 @@ A ModelFeature is an explicit description of the relationships between geologic 
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--ModelFeature:1.0.0`
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
-* Link to &rarr; [Proposal workbook ModelFeature.1.0.0.xlsx](../../Proposals/master-data/ModelFeature.1.0.0.xlsx) — (the link is only navigable in the Member GitLab)
+* Link to &rarr; Proposal workbook [ModelFeature.1.0.0.xlsx](../../Proposals/master-data/ModelFeature.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema ModelFeature.1.0.0.json](../../Authoring/master-data/ModelFeature.1.0.0.json)
 * Link to &rarr; [Generated Schema ModelFeature.1.0.0.json](../../Generated/master-data/ModelFeature.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource ModelFeature.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//master-data/ModelFeature.1.0.0.json)

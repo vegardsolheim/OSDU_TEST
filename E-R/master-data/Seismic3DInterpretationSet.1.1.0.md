@@ -10,7 +10,7 @@ A seismic 3D interpretation survey is a collection of trace datasets with a comm
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * **Migration Guide (M10)** [`osdu:wks:master-data--Seismic3DInterpretationSet:1.0.0` &rarr; `osdu:wks:master-data--Seismic3DInterpretationSet:1.1.0`](../../Guides/MigrationGuides/M10/Seismic3DInterpretationSet.1.0.0.md)
-* Link to &rarr; [Proposal workbook Seismic3DInterpretationSet.1.1.0.xlsx](../../Proposals/master-data/Seismic3DInterpretationSet.1.1.0.xlsx) — (the link is only navigable in the Member GitLab)
+* Link to &rarr; Proposal workbook [Seismic3DInterpretationSet.1.1.0.xlsx](../../Proposals/master-data/Seismic3DInterpretationSet.1.1.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema Seismic3DInterpretationSet.1.1.0.json](../../Authoring/master-data/Seismic3DInterpretationSet.1.1.0.json)
 * Link to &rarr; [Generated Schema Seismic3DInterpretationSet.1.1.0.json](../../Generated/master-data/Seismic3DInterpretationSet.1.1.0.json)
 * Link to &rarr; [Community Schema Registration Resource Seismic3DInterpretationSet.1.1.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//master-data/Seismic3DInterpretationSet.1.1.0.json)

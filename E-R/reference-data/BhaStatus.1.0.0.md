@@ -10,7 +10,7 @@ The status of the Bottom Hole Assembly. Proposed reference values: final, progre
 * Schema status: PUBLISHED
 * Governance Authorities: osdu
 * Reference value type, governance model: OPEN
-* Link to &rarr; [Proposal workbook BhaStatus.1.0.0.xlsx](../../Proposals/reference-data/BhaStatus.1.0.0.xlsx) — (the link is only navigable in the Member GitLab)
+* Link to &rarr; Proposal workbook [schema-BhaStatus.1.0.0.xlsx](../../Proposals/reference-data/schema-BhaStatus.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema BhaStatus.1.0.0.json](../../Authoring/reference-data/BhaStatus.1.0.0.json)
 * Link to &rarr; [Generated Schema BhaStatus.1.0.0.json](../../Generated/reference-data/BhaStatus.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource BhaStatus.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//reference-data/BhaStatus.1.0.0.json)

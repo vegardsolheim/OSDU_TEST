@@ -10,7 +10,7 @@ Name of lithostratigraphy, regionally dependent
 * Schema status: PUBLISHED
 * Governance Authorities: osdu
 * Reference value type, governance model: OPEN
-* Link to &rarr; [Proposal workbook LithoStratigraphy.1.0.0.xlsx](../../Proposals/reference-data/LithoStratigraphy.1.0.0.xlsx) — (the link is only navigable in the Member GitLab)
+* Link to &rarr; Proposal workbook [schema-LithoStratigraphy.1.0.0.xlsx](../../Proposals/reference-data/schema-LithoStratigraphy.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema LithoStratigraphy.1.0.0.json](../../Authoring/reference-data/LithoStratigraphy.1.0.0.json)
 * Link to &rarr; [Generated Schema LithoStratigraphy.1.0.0.json](../../Generated/reference-data/LithoStratigraphy.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource LithoStratigraphy.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//reference-data/LithoStratigraphy.1.0.0.json)

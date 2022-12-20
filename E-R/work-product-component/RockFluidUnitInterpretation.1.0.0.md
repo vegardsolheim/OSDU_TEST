@@ -10,7 +10,7 @@ A type of rock fluid feature-interpretation , this class identifies a rock fluid
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU, Energistics
 * Supported formats: `RESQML`
-* Link to &rarr; [Proposal workbook RockFluidUnitInterpretation.1.0.0.xlsx](../../Proposals/work-product-component/RockFluidUnitInterpretation.1.0.0.xlsx) — (the link is only navigable in the Member GitLab)
+* Link to &rarr; Proposal workbook [RockFluidUnitInterpretation.1.0.0.xlsx](../../Proposals/work-product-component/RockFluidUnitInterpretation.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema RockFluidUnitInterpretation.1.0.0.json](../../Authoring/work-product-component/RockFluidUnitInterpretation.1.0.0.json)
 * Link to &rarr; [Generated Schema RockFluidUnitInterpretation.1.0.0.json](../../Generated/work-product-component/RockFluidUnitInterpretation.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource RockFluidUnitInterpretation.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//work-product-component/RockFluidUnitInterpretation.1.0.0.json)

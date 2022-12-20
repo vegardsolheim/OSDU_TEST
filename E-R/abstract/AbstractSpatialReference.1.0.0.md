@@ -8,7 +8,7 @@
 A schema fragment providing a spatial reference context, i.e. relationship(s) to CoordinateReferenceSystem instances and persistable reference strings (self-contained, engine consumable CRS definitions).
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractSpatialReference:1.0.0`
 * Schema status: PUBLISHED
-* Link to &rarr; [Proposal workbook AbstractSpatialReference.1.0.0.xlsx](../../Proposals/abstract/AbstractSpatialReference.1.0.0.xlsx) — (the link is only navigable in the Member GitLab)
+* Link to &rarr; Proposal workbook [AbstractSpatialReference.1.0.0.xlsx](../../Proposals/abstract/AbstractSpatialReference.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractSpatialReference.1.0.0.json](../../Authoring/abstract/AbstractSpatialReference.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractSpatialReference.1.0.0.json](../../Generated/abstract/AbstractSpatialReference.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource AbstractSpatialReference.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//abstract/AbstractSpatialReference.1.0.0.json)

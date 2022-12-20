@@ -11,7 +11,7 @@ A set of data quality rules to assess a specific aspect in the trustworthiness o
 * Governance Authorities: OSDU
 * Reference value type, governance model: LOCAL
 * **Migration Guide (M12)** [`osdu:wks:reference-data--QualityDataRuleSet:1.0.0` &rarr; `osdu:wks:reference-data--QualityDataRuleSet:2.0.0`](../../Guides/MigrationGuides/M12/QualityDataRuleSet.1.0.0.md)
-* Link to &rarr; [Proposal workbook QualityDataRuleSet.2.0.0.xlsx](../../Proposals/reference-data/QualityDataRuleSet.2.0.0.xlsx) — (the link is only navigable in the Member GitLab)
+* Link to &rarr; Proposal workbook [schema-QualityDataRuleSet.2.0.0.xlsx](../../Proposals/reference-data/schema-QualityDataRuleSet.2.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema QualityDataRuleSet.2.0.0.json](../../Authoring/reference-data/QualityDataRuleSet.2.0.0.json)
 * Link to &rarr; [Generated Schema QualityDataRuleSet.2.0.0.json](../../Generated/reference-data/QualityDataRuleSet.2.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource QualityDataRuleSet.2.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//reference-data/QualityDataRuleSet.2.0.0.json)

@@ -10,7 +10,7 @@ The reference value type describing a record's overall suitability for general b
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
-* Link to &rarr; [Proposal workbook TechnicalAssuranceType.1.0.0.xlsx](../../Proposals/reference-data/TechnicalAssuranceType.1.0.0.xlsx) — (the link is only navigable in the Member GitLab)
+* Link to &rarr; Proposal workbook [schema-TechnicalAssuranceType.1.0.0.xlsx](../../Proposals/reference-data/schema-TechnicalAssuranceType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema TechnicalAssuranceType.1.0.0.json](../../Authoring/reference-data/TechnicalAssuranceType.1.0.0.json)
 * Link to &rarr; [Generated Schema TechnicalAssuranceType.1.0.0.json](../../Generated/reference-data/TechnicalAssuranceType.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource TechnicalAssuranceType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//reference-data/TechnicalAssuranceType.1.0.0.json)

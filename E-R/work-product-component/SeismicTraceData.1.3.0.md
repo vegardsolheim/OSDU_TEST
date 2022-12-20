@@ -11,7 +11,7 @@ A single logical dataset containing seismic samples.
 * Governance Authorities: OSDU
 * Supported formats: `SEGY`, `OpenVDS`, `OpenZGY`
 * **Migration Guide (M14)** [`osdu:wks:work-product-component--SeismicTraceData:1.2.0` &rarr; `osdu:wks:work-product-component--SeismicTraceData:1.3.0`](../../Guides/MigrationGuides/M14/SeismicTraceData.1.2.0.md)
-* Link to &rarr; [Proposal workbook SeismicTraceData.1.3.0.xlsx](../../Proposals/work-product-component/SeismicTraceData.1.3.0.xlsx) — (the link is only navigable in the Member GitLab)
+* Link to &rarr; Proposal workbook [SeismicTraceData.1.3.0.xlsx](../../Proposals/work-product-component/SeismicTraceData.1.3.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema SeismicTraceData.1.3.0.json](../../Authoring/work-product-component/SeismicTraceData.1.3.0.json)
 * Link to &rarr; [Generated Schema SeismicTraceData.1.3.0.json](../../Generated/work-product-component/SeismicTraceData.1.3.0.json)
 * Link to &rarr; [Community Schema Registration Resource SeismicTraceData.1.3.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//work-product-component/SeismicTraceData.1.3.0.json)

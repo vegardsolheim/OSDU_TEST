@@ -10,7 +10,7 @@ ActivityCode for Well Construction and Intervention (for L1), Construct well (fo
 * Schema status: PUBLISHED
 * Governance Authorities: osdu
 * Reference value type, governance model: FIXED
-* Link to &rarr; [Proposal workbook ActivityCode.1.0.0.xlsx](../../Proposals/reference-data/ActivityCode.1.0.0.xlsx) — (the link is only navigable in the Member GitLab)
+* Link to &rarr; Proposal workbook [schema-ActivityCode.1.0.0.xlsx](../../Proposals/reference-data/schema-ActivityCode.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema ActivityCode.1.0.0.json](../../Authoring/reference-data/ActivityCode.1.0.0.json)
 * Link to &rarr; [Generated Schema ActivityCode.1.0.0.json](../../Generated/reference-data/ActivityCode.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource ActivityCode.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//reference-data/ActivityCode.1.0.0.json)

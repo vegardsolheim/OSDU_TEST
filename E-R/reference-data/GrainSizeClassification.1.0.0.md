@@ -10,7 +10,7 @@ The textual label of a grain size classification interval. GrainSizeClassificati
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Link to &rarr; [Proposal workbook GrainSizeClassification.1.0.0.xlsx](../../Proposals/reference-data/GrainSizeClassification.1.0.0.xlsx) — (the link is only navigable in the Member GitLab)
+* Link to &rarr; Proposal workbook [schema-GrainSizeClassification.1.0.0.xlsx](../../Proposals/reference-data/schema-GrainSizeClassification.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema GrainSizeClassification.1.0.0.json](../../Authoring/reference-data/GrainSizeClassification.1.0.0.json)
 * Link to &rarr; [Generated Schema GrainSizeClassification.1.0.0.json](../../Generated/reference-data/GrainSizeClassification.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource GrainSizeClassification.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//reference-data/GrainSizeClassification.1.0.0.json)

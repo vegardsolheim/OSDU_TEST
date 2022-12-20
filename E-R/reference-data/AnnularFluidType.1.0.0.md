@@ -10,7 +10,7 @@ Type of fluid in wellbore at time of perforation job.
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Link to &rarr; [Proposal workbook AnnularFluidType.1.0.0.xlsx](../../Proposals/reference-data/AnnularFluidType.1.0.0.xlsx) — (the link is only navigable in the Member GitLab)
+* Link to &rarr; Proposal workbook [schema-AnnularFluidType.1.0.0.xlsx](../../Proposals/reference-data/schema-AnnularFluidType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema AnnularFluidType.1.0.0.json](../../Authoring/reference-data/AnnularFluidType.1.0.0.json)
 * Link to &rarr; [Generated Schema AnnularFluidType.1.0.0.json](../../Generated/reference-data/AnnularFluidType.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource AnnularFluidType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//reference-data/AnnularFluidType.1.0.0.json)

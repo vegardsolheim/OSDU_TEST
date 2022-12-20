@@ -10,7 +10,7 @@ A governed purpose code for collections, e.g. 'Flow simulation output properties
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Link to &rarr; [Proposal workbook CollectionPurpose.1.0.0.xlsx](../../Proposals/reference-data/CollectionPurpose.1.0.0.xlsx) — (the link is only navigable in the Member GitLab)
+* Link to &rarr; Proposal workbook [schema-CollectionPurpose.1.0.0.xlsx](../../Proposals/reference-data/schema-CollectionPurpose.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema CollectionPurpose.1.0.0.json](../../Authoring/reference-data/CollectionPurpose.1.0.0.json)
 * Link to &rarr; [Generated Schema CollectionPurpose.1.0.0.json](../../Generated/reference-data/CollectionPurpose.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource CollectionPurpose.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//reference-data/CollectionPurpose.1.0.0.json)

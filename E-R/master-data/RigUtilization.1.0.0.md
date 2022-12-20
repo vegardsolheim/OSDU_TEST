@@ -9,7 +9,7 @@ The utilization of a rig during the drilling phase of a section
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--RigUtilization:1.0.0`
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
-* Link to &rarr; [Proposal workbook RigUtilization.1.0.0.xlsx](../../Proposals/master-data/RigUtilization.1.0.0.xlsx) — (the link is only navigable in the Member GitLab)
+* Link to &rarr; Proposal workbook [RigUtilization.1.0.0.xlsx](../../Proposals/master-data/RigUtilization.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema RigUtilization.1.0.0.json](../../Authoring/master-data/RigUtilization.1.0.0.json)
 * Link to &rarr; [Generated Schema RigUtilization.1.0.0.json](../../Generated/master-data/RigUtilization.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource RigUtilization.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//master-data/RigUtilization.1.0.0.json)

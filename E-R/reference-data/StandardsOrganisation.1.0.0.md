@@ -10,7 +10,7 @@ The reference-data type holding a StandardsOrganisation, e.g. ISO, IOGP, Energis
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Link to &rarr; [Proposal workbook StandardsOrganisation.1.0.0.xlsx](../../Proposals/reference-data/StandardsOrganisation.1.0.0.xlsx) — (the link is only navigable in the Member GitLab)
+* Link to &rarr; Proposal workbook [schema-StandardsOrganisation.1.0.0.xlsx](../../Proposals/reference-data/schema-StandardsOrganisation.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema StandardsOrganisation.1.0.0.json](../../Authoring/reference-data/StandardsOrganisation.1.0.0.json)
 * Link to &rarr; [Generated Schema StandardsOrganisation.1.0.0.json](../../Generated/reference-data/StandardsOrganisation.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource StandardsOrganisation.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//reference-data/StandardsOrganisation.1.0.0.json)

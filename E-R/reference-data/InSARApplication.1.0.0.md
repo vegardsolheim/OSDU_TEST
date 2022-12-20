@@ -10,7 +10,7 @@ The primary business application of the InSAR data set
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: LOCAL
-* Link to &rarr; [Proposal workbook InSARApplication.1.0.0.xlsx](../../Proposals/reference-data/InSARApplication.1.0.0.xlsx) — (the link is only navigable in the Member GitLab)
+* Link to &rarr; Proposal workbook [schema-InSARApplication.1.0.0.xlsx](../../Proposals/reference-data/schema-InSARApplication.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema InSARApplication.1.0.0.json](../../Authoring/reference-data/InSARApplication.1.0.0.json)
 * Link to &rarr; [Generated Schema InSARApplication.1.0.0.json](../../Generated/reference-data/InSARApplication.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource InSARApplication.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//reference-data/InSARApplication.1.0.0.json)

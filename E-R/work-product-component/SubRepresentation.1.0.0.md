@@ -9,7 +9,7 @@ An ordered list of indexable elements and/or indexable element pairs of existing
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--SubRepresentation:1.0.0`
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
-* Link to &rarr; [Proposal workbook SubRepresentation.1.0.0.xlsx](../../Proposals/work-product-component/SubRepresentation.1.0.0.xlsx) — (the link is only navigable in the Member GitLab)
+* Link to &rarr; Proposal workbook [SubRepresentation.1.0.0.xlsx](../../Proposals/work-product-component/SubRepresentation.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema SubRepresentation.1.0.0.json](../../Authoring/work-product-component/SubRepresentation.1.0.0.json)
 * Link to &rarr; [Generated Schema SubRepresentation.1.0.0.json](../../Generated/work-product-component/SubRepresentation.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource SubRepresentation.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//work-product-component/SubRepresentation.1.0.0.json)

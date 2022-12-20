@@ -10,7 +10,7 @@ The chief purpose or reason for adding a substance to a fluid used in a downhole
 * Schema status: PUBLISHED
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
-* Link to &rarr; [Proposal workbook AdditiveRole.1.0.0.xlsx](../../Proposals/reference-data/AdditiveRole.1.0.0.xlsx) — (the link is only navigable in the Member GitLab)
+* Link to &rarr; Proposal workbook [schema-AdditiveRole.1.0.0.xlsx](../../Proposals/reference-data/schema-AdditiveRole.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema AdditiveRole.1.0.0.json](../../Authoring/reference-data/AdditiveRole.1.0.0.json)
 * Link to &rarr; [Generated Schema AdditiveRole.1.0.0.json](../../Generated/reference-data/AdditiveRole.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource AdditiveRole.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//reference-data/AdditiveRole.1.0.0.json)

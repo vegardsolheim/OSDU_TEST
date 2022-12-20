@@ -11,7 +11,7 @@ Information about a single well. A well is a unique surface location from which 
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--WellPlanningWell:1.0.0`
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
-* Link to &rarr; [Proposal workbook WellPlanningWell.1.0.0.xlsx](../../Proposals/master-data/WellPlanningWell.1.0.0.xlsx) — (the link is only navigable in the Member GitLab)
+* Link to &rarr; Proposal workbook [WellPlanningWell.1.0.0.xlsx](../../Proposals/master-data/WellPlanningWell.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema WellPlanningWell.1.0.0.json](../../Authoring/master-data/WellPlanningWell.1.0.0.json)
 * Link to &rarr; [Generated Schema WellPlanningWell.1.0.0.json](../../Generated/master-data/WellPlanningWell.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource WellPlanningWell.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//master-data/WellPlanningWell.1.0.0.json)
