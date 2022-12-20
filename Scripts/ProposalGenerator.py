@@ -69,20 +69,20 @@ class ProposalGenerator(object):
 
         if isinstance(arguments.e, str):
             if self.update:
-                self.__update_proposal(arguments.e)
+                self.__update_proposal(arguments.g, arguments.e)
                 return  # done
-            else:
-                source = Utility.get_generated_path(arguments.e, False)
+            et = f'{arguments.g}{Constants.SEPARATOR_UNESCAPED}{arguments.e}' if arguments.g else arguments.e
+            source = Utility.get_generated_path(et, False)
             if source is not None and os.path.isfile(source):
                 self.workbook_path = source
                 self.generated = Utility.load_json(source)
                 print(f'Generating proposal based on {arguments.e}.')
                 self.__generate(source)
-            elif arguments.g in Pgc.GROUP_TYPES:
-                js = Utility.make_json_extension(arguments.e)
-                wb = js.replace(Constants.JSON_EXTENSION, Constants.EXCEL_EXTENSION)
-                g_folder = arguments.g.split('/')[0]
-                wb_path = os.path.join(Constants.SCHEMA_ROOT, *Constants.PROPOSALS_FOLDER, g_folder, wb)
+            elif arguments.g in Constants.GROUP_TYPES and arguments.g not in Constants.NESTED_OPTIONS:
+                wb = f'{arguments.e}{Constants.EXCEL_EXTENSION}'
+                wb = f'{Constants.REF_DATA_SCHEMA_WORKBOOK_PREFIX}{wb}' \
+                    if arguments.g == Constants.REFERENCE_DATA_GROUP_TYPE else wb
+                wb_path = os.path.join(Constants.SCHEMA_ROOT, *Constants.PROPOSALS_FOLDER, arguments.g, wb)
                 self.__create_new(wb_path, arguments.g)
             else:
                 gt = arguments.g
@@ -453,7 +453,8 @@ class ProposalGenerator(object):
         source = self.__adjust_sem_version_number_in_path(source)
         entity = os.path.basename(source).replace(Constants.JSON_EXTENSION, Constants.EXCEL_EXTENSION)
         self.folder = os.path.basename(os.path.dirname(source))
-        wb_path = os.path.join(Constants.SCHEMA_ROOT, *Constants.PROPOSALS_FOLDER, self.folder, entity)
+        fn = f'{Constants.REF_DATA_SCHEMA_WORKBOOK_PREFIX}{entity}' if self.folder == Constants.REFERENCE_DATA_GROUP_TYPE else entity
+        wb_path = os.path.join(Constants.SCHEMA_ROOT, *Constants.PROPOSALS_FOLDER, self.folder, fn)
         if os.path.isfile(wb_path):
             if self.overwrite:
                 print(f'Warning: overwrite existing {wb_path}')
@@ -469,7 +470,7 @@ class ProposalGenerator(object):
                 f"Incorrect entity.version structure {fn.replace(Constants.EXCEL_EXTENSION, '')}"
                 f" - it should be SomeEntity.2.3.4")
         version = '.'.join(parts[-3:])  # with xlsx extension
-        en = fn.replace(f'.{version}', '')
+        en = fn.replace(f'.{version}', '').replace(Constants.REF_DATA_SCHEMA_WORKBOOK_PREFIX, '')
         result = {
             Pgc.HDR_VER: version,
             Pgc.HDR_NAM: en,
@@ -610,10 +611,12 @@ class ProposalGenerator(object):
             Pgc.HDR_VER: '0.0.0' if parent_name == '' else parent_name,
         }
 
-    def __update_proposal(self, entity_name: str):
+    def __update_proposal(self, group_type: str, entity_name: str):
         if not entity_name:
             exit('Error: no proposal to update.')
-        proposal_source = Utility.get_proposal_path(entity_name, False)
+        et = entity_name if Constants.SEPARATOR_UNESCAPED in entity_name \
+            else f'{group_type}{Constants.SEPARATOR_UNESCAPED}{entity_name}'
+        proposal_source = Utility.get_proposal_path(et, False)
         if not proposal_source:
             exit('Error: no proposal to update.')
         schema_source = Utility.get_generated_path(entity_name, False)
@@ -678,11 +681,7 @@ class ProposalGenerator(object):
         for row in sheet.iter_rows():
             row_no = row[0].row
             if row_no == Pc.HDR_OBJ_ROW:
-                for cell in row:
-                    if cell.value is not None:
-                        headers[cell.column] = cell.value
-                        if cell.value not in headers:
-                            headers[cell.value] = cell.column
+                ProposalGenerator.__read_sheet_header(row, headers)
             elif row_no == Pc.HDR_OBJ_ROW + 1:
                 for cell in row:
                     col = headers.get(cell.column)
@@ -702,30 +701,37 @@ class ProposalGenerator(object):
         for row in sheet.iter_rows():
             row_no = row[0].row
             if row_no == Pc.HDR_PRP_ROW:
-                for cell in row:
-                    if cell.value is not None:
-                        headers[cell.column] = cell.value
-                        if cell.value not in headers:
-                            headers[cell.value] = cell.column
+                self.__read_sheet_header(row, headers)
             elif row_no > Pc.HDR_PRP_ROW:
-                result = {}
-                for cell in row:
-                    col = headers.get(cell.column)
-                    if col is not None and cell.value is not None:
-                        if col not in result:
-                            result[col] = cell.value
-                        elif result[col] != cell.value:
-                            result[cell.column] = cell.value
-                            override = True
-                            if self.no_override:
-                                action = 'Overrides removed'
-                            else:
-                                action = 'Overrides kept and highlighted.'
-                            Logger.log_error_or_warning(
-                                f'Warning: final values were overridden: {result[col]} -> {cell.value}. '
-                                f'Action: {action}'
-                            )
-
+                result, override = self.__read_and_detect_overrides_in_row(row, headers, override)
                 if result:
                     rows.append(result)
         return headers, rows, override
+
+    def __read_and_detect_overrides_in_row(self, row, headers, override) -> Tuple[dict, bool]:
+        result = {}
+        for cell in row:
+            col = headers.get(cell.column)
+            if col is not None and cell.value is not None:
+                if col not in result:
+                    result[col] = cell.value
+                elif result[col] != cell.value:
+                    result[cell.column] = cell.value
+                    override = True
+                    if self.no_override:
+                        action = 'Overrides removed'
+                    else:
+                        action = 'Overrides kept and highlighted.'
+                    Logger.log_error_or_warning(
+                        f'Warning: final values were overridden: {result[col]} -> {cell.value}. '
+                        f'Action: {action}'
+                    )
+        return result, override
+
+    @staticmethod
+    def __read_sheet_header(row, headers: dict):
+        for cell in row:
+            if cell.value is not None:
+                headers[cell.column] = cell.value
+                if cell.value not in headers:
+                    headers[cell.value] = cell.column

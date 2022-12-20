@@ -19,6 +19,7 @@ from Scripts.WorkedExamples import WorkedExamples
 from Scripts.SchemaInfo import SchemaInfo
 from Scripts.ErDiagram import SimpleErDiagram, ErDefinition
 from Scripts.EntityInfo import EntityInfo
+from Scripts.LocalRepo import LocalRepo
 
 
 class ErAnalyzerArguments(object):
@@ -67,6 +68,7 @@ class ErAnalyzer(object):
             arguments = ErAnalyzerArguments()
         ProposalInventory.reset()
         EntityDependencies.reset()  # force Re-load
+        Report.COMMUNITY_LINK = LocalRepo().branch_name == 'master'  # Proposal links from community to member GitLab
         e_dep = EntityDependencies()
         self.dependency_file = e_dep.ENTITY_DEPENDENCIES_PATH
         self.entity_dependencies = e_dep.ENTITY_DEPENDENCIES

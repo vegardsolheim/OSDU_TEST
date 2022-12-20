@@ -100,7 +100,10 @@ class Utility(object):
     def get_proposal_path(name, exit_on_error=True) -> Union[str, None]:
         if not name.endswith(Constants.EXCEL_EXTENSION):
             name += Constants.EXCEL_EXTENSION
-        path = Utility.find_file(name, Constants.PROPOSALS_FOLDER, Constants.SCHEMA_ROOT)
+        gt = name.split(Constants.SEPARATOR_UNESCAPED)[0] if Constants.SEPARATOR_UNESCAPED in name else ''
+        prefix = Constants.REF_DATA_SCHEMA_WORKBOOK_PREFIX if gt == Constants.REFERENCE_DATA_GROUP_TYPE else ''
+        wb_name = f'{gt}{Constants.SEPARATOR_UNESCAPED}{prefix}{name.split(Constants.SEPARATOR_UNESCAPED)[-1]}'
+        path = Utility.__get_path_given_group_and_entity(wb_name, Constants.PROPOSALS_FOLDER)
         if path is None and exit_on_error:
             Logger.error_abort(f'Error no file for entity with name {name} found.')
         return path
@@ -110,15 +113,19 @@ class Utility(object):
         if ori_name is None:
             return None
         name = Utility.make_json_extension(ori_name)
+        path = Utility.__get_path_given_group_and_entity(name, root_folders)
+        if path is None and exit_on_error:
+            Logger.error_abort(f'Error no file for entity with name {ori_name} found.')
+        return path
+
+    @staticmethod
+    def __get_path_given_group_and_entity(name: str, root_folders: list[str]) -> Union[str, None]:
         folder_path = copy.deepcopy(root_folders)
         if Constants.SEPARATOR_UNESCAPED in name:  # exception for index and content group-types
             parts = name.split(Constants.SEPARATOR_UNESCAPED)
             folder_path.append(parts[0])
             name = parts[1]
-        path = Utility.find_file(name, folder_path, Constants.SCHEMA_ROOT)
-        if path is None and exit_on_error:
-            Logger.error_abort(f'Error no file for entity with name {ori_name} found.')
-        return path
+        return Utility.find_file(name, folder_path, Constants.SCHEMA_ROOT)
 
     @staticmethod
     def make_json_extension(name: str):

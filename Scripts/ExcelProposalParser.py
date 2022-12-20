@@ -122,7 +122,7 @@ class ExcelProposalParser(object):
             )
 
     def __validate_name_consistency(self, authoring_path: str):
-        e_xls = os.path.basename(self.current_xlsx)[:-5]
+        e_xls = os.path.basename(self.current_xlsx)[:-5].replace(Constants.REF_DATA_SCHEMA_WORKBOOK_PREFIX, '')
         e_jsn = os.path.basename(authoring_path)[:-5]
         g_xls = os.path.basename(os.path.dirname(self.current_xlsx))
         g_jsn = os.path.basename(os.path.dirname(authoring_path))

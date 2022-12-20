@@ -53,6 +53,7 @@ class Report(object):
     COL_SEP = '|'
     STRIKE = '~~'
     FMT = '* [{}]({})'
+    COMMUNITY_LINK = True
 
     def __init__(self, entity: str, dependencies: dict, workbook_reader: ReferenceValueManifestReader,
                  suppressed_items: list):
@@ -95,7 +96,7 @@ class Report(object):
 
         title, schema_status = self.__get_title_and_status(entity, schema)
         lines = [
-            '<a name="TOC"></a>', '','### Table of Contents', '', '[[_TOC_]]', '',
+            '<a name="TOC"></a>', '', '### Table of Contents', '', '[[_TOC_]]', '',
             f'# {title} {schema_status}',
         ]
 
@@ -113,7 +114,7 @@ class Report(object):
         cn, n = self.__count_number_of_headers(all_properties)
         lines.extend(
             [f'## {cn}Table of {title}{self.__system_or_not_system_properties(schema)} Properties (Version {version})',
-             ' ',]
+             ' ', ]
         )
 
         self.__add_table_header(lines, Report.COLUMN_HS)
@@ -154,16 +155,21 @@ class Report(object):
         return ch, n
 
     @staticmethod
-    def __report_proposal(entity: str, path: str, md_path: str, lines: list):
+    def __report_proposal(path: str, md_path: str, lines: list):
         folder = os.path.basename(os.path.dirname(path))
         generated_schema = os.path.basename(path)
-        xls = ProposalInventory.get_proposal(folder, generated_schema)
-        if xls is not None:
-            proposal = pathlib.Path(os.path.relpath(xls, os.path.dirname(md_path))).as_posix()
+        if xls := ProposalInventory.get_proposal(folder, generated_schema):
+            folder, file_name = Report.__proposal_dir_and_file_name(xls)
+            proposal = f'{Constants.MEMBER_PROPOSALS_URL}{folder}/{file_name}' if Report.COMMUNITY_LINK \
+                else pathlib.Path(os.path.relpath(xls, os.path.dirname(md_path))).as_posix()
             lines.append(
-                f'* Link to &rarr; [Proposal workbook {entity}{Constants.EXCEL_EXTENSION}]({proposal})'
-                f' — (the link is only navigable in the Member GitLab)'
+                f'* Link to &rarr; Proposal workbook [{file_name}]({proposal})'
+                f' — (the link refers to a resource in the OSDU Member GitLab)'
             )
+
+    @staticmethod
+    def __proposal_dir_and_file_name(xls_path:str)->Tuple[str, str]:
+        return os.path.basename(os.path.dirname(xls_path)), os.path.basename(xls_path)
 
     def __report_side_car_info(self, schema: dict, lines: list):
         side_car = schema.get(Constants.X_SIDE_CAR)
@@ -325,7 +331,6 @@ class Report(object):
             items.append(f"| {how} | [{other_entity_name}]({rel_path}) | {name} | {what} | {'; '.join(notes)} |")
             lines[other_entity_name] = items
 
-
     def __usage_table_header(self, lines: list):
         self.__back_to_overview(lines)
         lines.extend(['', f'# {self.entity_wo_group} Usage', ''])
@@ -383,9 +388,9 @@ class Report(object):
             return
         items = parent_schema.get(Constants.ITEMS, {})
         if items.get(Constants.TYPE, '') == Constants.OBJECT or \
-                        items.get(Constants.ALL_OF) is not None or \
-                        items.get(Constants.ONE_OF) is not None or \
-                        items.get(Constants.D_REF) is not None:
+                items.get(Constants.ALL_OF) is not None or \
+                items.get(Constants.ONE_OF) is not None or \
+                items.get(Constants.D_REF) is not None:
             self.___record_indexer_hints_with_comments(parent_schema, cumulative_name)
 
     def ___record_indexer_hints_with_comments(self, parent_schema, cumulative_name):
@@ -595,7 +600,7 @@ class Report(object):
 
     @staticmethod
     def __extract_entity_types_from_pattern(pattern: str) -> list:
-        last_part = pattern.replace(f'{Constants.SRN_NAMESPACE_PREFIX_P}:', '').\
+        last_part = pattern.replace(f'{Constants.SRN_NAMESPACE_PREFIX_P}:', ''). \
             replace(Constants.SLASH_SEPARATOR, Constants.SEPARATOR_UNESCAPED)
         if '|' in last_part:
             return last_part.split(':')[0].replace('(', '').replace(')', '').split('|')
@@ -716,7 +721,7 @@ class Report(object):
         generated = pathlib.Path(os.path.relpath(path, os.path.dirname(md_path))).as_posix()
         example_p = Report.__get_example_record_path(path, md_path)
         entity_file = EntityInfo.from_path(path).name_with_version()
-        Report.__report_proposal(entity_file, path, md_path, lines)
+        Report.__report_proposal(path, md_path, lines)
         lines.append(f'* Link to &rarr; [Authoring Schema {entity_file}{Constants.JSON_EXTENSION}]({authoring})')
         lines.append(f'* Link to &rarr; [Generated Schema {entity_file}{Constants.JSON_EXTENSION}]({generated})')
         community_resource = f'{Constants.COMMUNITY_RESOURCES}{generated.replace("../../Generated", "")}'
@@ -760,7 +765,8 @@ class Report(object):
         prp = parts[-1].replace('[]', '')  # remove the array marker of the last element of cumulative
         if self.dependencies is not None and EntityDependencies.RELATIONS in self.dependencies:
             for dep in self.dependencies[EntityDependencies.RELATIONS]:
-                if dep['name'] == prp and dep[Constants.TYPE] == EntityDependencies.RELATION and dep[EntityDependencies.TARGET_ENTITY] is not None:
+                if dep['name'] == prp and dep[Constants.TYPE] == EntityDependencies.RELATION and dep[
+                    EntityDependencies.TARGET_ENTITY] is not None:
                     md_file = self.ENTITY_TYPE_TO_MD.find_markdown_for_entity(dep[EntityDependencies.TARGET_ENTITY])
                     if md_file is not None:
                         dependencies.append(dep[EntityDependencies.TARGET_ENTITY])

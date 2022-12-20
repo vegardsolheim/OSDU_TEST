@@ -102,6 +102,7 @@ class Constants(object):
     EXCEPTIONAL_GROUP_TYPES = [CONTENT, INDEX]
     NO_SYSTEM_PROPERTIES_GROUP_TYPES = [ABSTRACT, MANIFEST, DATA_COLLECTION,
                                         CONTENT, INDEX]  # they are NOT group-types having system properties!
+    REF_DATA_SCHEMA_WORKBOOK_PREFIX = 'schema-'
     SIDE_CAR = 'SideCar'
     GENERIC = 'Generic'
     NESTED_OPTIONS = [NESTED, NESTED_ALL_OF]
@@ -218,7 +219,9 @@ class Constants(object):
     # frequently used
     TOC_ANCHOR = '<a name="TOC"></a>'
     BACK_TO_TOC = '[Back to TOC](#TOC)'
-
+    # OSDU Community mirror URL
+    MEMBER_PROPOSALS_URL = 'https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/' \
+                           'schema/-/tree/master/Proposals/'
     @staticmethod
     def create_virtual_property_structure(p_type: str, priority: list) -> dict:
         return {Constants.TYPE: p_type, Constants.VIRTUAL_PRIORITY: priority}
@@ -233,7 +236,7 @@ class Constants(object):
 
     @staticmethod
     def skip_this(entity: str) -> bool:
-        return bool(entity.startswith('ProposalTest') or entity == 'SchemaStatus')
+        return entity.startswith('ProposalTest') or entity in {'SchemaStatus', 'Proposals_Template'}
 
     @staticmethod
     def create_pattern(group_type: str, entity_type: str) -> str:
