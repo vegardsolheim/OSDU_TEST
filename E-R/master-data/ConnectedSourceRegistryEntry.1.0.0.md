@@ -8,7 +8,7 @@ System-level object containing business and technical metadata for an external O
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--ConnectedSourceRegistryEntry:1.0.0`
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
-* **Superseded by** &rarr; [`osdu:wks:master-data--ConnectedSourceRegistryEntry:1.1.0`](ConnectedSourceRegistryEntry.1.1.0.md)
+* **Superseded by** &rarr; [`osdu:wks:master-data--ConnectedSourceRegistryEntry:1.1.0`](ConnectedSourceRegistryEntry.1.1.0.md); **latest version**  &rarr; [`osdu:wks:master-data--ConnectedSourceRegistryEntry:1.2.0`](ConnectedSourceRegistryEntry.1.2.0.md)
 * **Migration Guide (M14)** [`osdu:wks:master-data--ConnectedSourceRegistryEntry:1.0.0` &rarr; `osdu:wks:master-data--ConnectedSourceRegistryEntry:1.1.0`](../../Guides/MigrationGuides/M14/ConnectedSourceRegistryEntry.1.0.0.md)
 * Link to &rarr; [Proposal workbook ConnectedSourceRegistryEntry.1.0.0.xlsx](../../Proposals/master-data/ConnectedSourceRegistryEntry.1.0.0.xlsx) — (the link is only navigable in the Member GitLab)
 * Link to &rarr; [Authoring Schema ConnectedSourceRegistryEntry.1.0.0.json](../../Authoring/master-data/ConnectedSourceRegistryEntry.1.0.0.json)
@@ -178,6 +178,7 @@ System-level object containing business and technical metadata for an external O
 | Referred to by | [ConnectedSourceDataJob.1.0.0](ConnectedSourceDataJob.1.0.0.md) | ConnectedSourceRegistryEntryID | one |  |
 | Referred to by | [ConnectedSourceDataJob.1.1.0](ConnectedSourceDataJob.1.1.0.md) | ConnectedSourceRegistryEntryID | one |  |
 | Referred to by | [ConnectedSourceDataJob.1.2.0](ConnectedSourceDataJob.1.2.0.md) | ConnectedSourceRegistryEntryID | one |  |
+| Referred to by | [ConnectedSourceDataJob.1.3.0](ConnectedSourceDataJob.1.3.0.md) | ConnectedSourceRegistryEntryID | one |  |
 | Referred to by | [DataQuality.1.0.0](../work-product-component/DataQuality.1.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.1.0](../work-product-component/DataQuality.1.1.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |

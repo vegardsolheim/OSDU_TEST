@@ -30,6 +30,10 @@ class "ActivityStatus" <<reference-data>>
 package "abstract Entities" as Abstract <<frame>>
 {
 abstract "AbstractProjectActivity" <<Abstraction>> {
+ConnectedSourceDataJob  →  ActivityStates[].ActivityStatusID
+ConnectedSourceDataJob  →  LastActivityState.ActivityStatusID
+ConnectedSourceRegistryEntry  →  ActivityStates[].ActivityStatusID
+ConnectedSourceRegistryEntry  →  LastActivityState.ActivityStatusID
 WellActivity  →  ActivityStates[].ActivityStatusID
 WellActivity  →  LastActivityState.ActivityStatusID
 }

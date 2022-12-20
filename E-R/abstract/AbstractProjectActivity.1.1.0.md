@@ -11,6 +11,7 @@ The activity abstraction for projects and surveys (master-data).
 * Link to &rarr; [Authoring Schema AbstractProjectActivity.1.1.0.json](../../Authoring/abstract/AbstractProjectActivity.1.1.0.json)
 * Link to &rarr; [Generated Schema AbstractProjectActivity.1.1.0.json](../../Generated/abstract/AbstractProjectActivity.1.1.0.json)
 * Link to &rarr; [Community Schema Registration Resource AbstractProjectActivity.1.1.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//abstract/AbstractProjectActivity.1.1.0.json)
+* Link to worked examples in context &rarr; [Topic: External Data Services](../../Examples/WorkedExamples/ExternalDataServices/README.md)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -86,6 +87,8 @@ The activity abstraction for projects and surveys (master-data).
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
+| Included by | [ConnectedSourceDataJob.1.3.0](../master-data/ConnectedSourceDataJob.1.3.0.md) | allOf | one |  |
+| Included by | [ConnectedSourceRegistryEntry.1.2.0](../master-data/ConnectedSourceRegistryEntry.1.2.0.md) | allOf | one |  |
 | Included by | [WellActivity.1.0.0](../master-data/WellActivity.1.0.0.md) | allOf | one |  |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
