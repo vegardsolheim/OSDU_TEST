@@ -164,26 +164,28 @@ class Utility(object):
 
     @staticmethod
     def load_md(path: str) -> list[str]:
+        """load a text file and return a list of lines/records"""
         with open(path, encoding=Constants.UTF8) as f:
             lines = [line.rstrip() for line in f]
         return lines
 
     @staticmethod
-    def save_md(lines, path):
-        for i, line in enumerate(lines):
-            if '\n' in line:
-                print(f'{i}: {line}')
+    def __is_content_different(records: list, old_records: list) -> bool:
+        if len(records) != len(old_records):
+            return True
+        return any(record.strip() != records[i].strip() for i, record in enumerate(old_records))
+
+    @staticmethod
+    def save_md(lines, path) -> bool:
+        """write the text lines/records if the previous content does not exist or has changed.
+        Return true, if the file was written"""
         lines = [line.rstrip() for line in lines]
         os.makedirs(os.path.dirname(path), exist_ok=True)
         if os.path.isfile(path):
             previous_lines = Utility.load_md(path)
-            if len(previous_lines) == len(lines):
-                same = True
-                for i, line in enumerate(lines):
-                    same = line == previous_lines[i]
-                    if not same:
-                        break
-                if same:
-                    return
+            must_write = Utility.__is_content_different(lines, previous_lines)
+            if not must_write:
+                return must_write
         with open(path, "w", encoding=Constants.UTF8) as text_file:
             text_file.writelines('\n'.join(lines))
+        return True

@@ -219,28 +219,13 @@ class PumlHelper(object):
 
     @staticmethod
     def save_and_generate_png(path: str, records: list):
-        old_records = []
-        if os.path.exists(path):
-            with open(path, "r", encoding='utf-8') as text_file:
-                old_records = text_file.readlines()
-        do_image = False
-        if PumlHelper.__is_content_different(records, old_records):
-            with open(path, "w", encoding='utf-8') as text_file:
-                text_file.write('\n'.join(records))
-            do_image = True
-        do_image = do_image or not os.path.exists(PumlHelper.__puml_to_png_path(path))
-        if do_image:
+        do_image = Utility.save_md(records, path)
+        if _ := do_image or not os.path.exists(PumlHelper.__puml_to_png_path(path)):
             PumlHelper.__process_one_puml(path)
 
     @staticmethod
     def __puml_to_png_path(path: str) -> str:
         return f'{path[:-5]}.png'
-
-    @staticmethod
-    def __is_content_different(records: list, old_records: list) -> bool:
-        if len(records) != len(old_records):
-            return True
-        return any(record.strip() != records[i].strip() for i, record in enumerate(old_records))
 
     @staticmethod
     def __process_one_puml(path: str):
