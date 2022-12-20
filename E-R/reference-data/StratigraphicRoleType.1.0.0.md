@@ -130,7 +130,7 @@ The role or type of stratigraphy, e.g., Chronostratigraphic, Lithostratigraphic,
 
 * Status: Published
 * Governance: FIXED
-* The table below shows all 6 values in the reference-values repository's manifest.
+* The table below shows all 7 values in the reference-values repository's manifest.
 
 
 |`id` with prefix `namespace:reference-data--StratigraphicRoleType:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
@@ -141,6 +141,7 @@ The role or type of stratigraphy, e.g., Chronostratigraphic, Lithostratigraphic,
 |Lithostratigraphic|Lithostratigraphic|Lithostratigraphic|-|Organizations, bedded or unbedded, that are defined and characterized on the basis of their lithologic properties and their stratigraphic relations|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"lithostratigraphic"<br>&nbsp;&nbsp;}<br>]|Energistics|RESQML|2|Workbook Published/StratigraphicRoleType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
 |Magnetostratigraphic|Magnetostratigraphic|Magnetostratigraphic|-|Organizations unified by similar magnetic characteristics which allow it to be differentiated from adjacent rock bodies|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"magnetostratigraphic"<br>&nbsp;&nbsp;}<br>]|Energistics|RESQML|2|Workbook Published/StratigraphicRoleType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
 |Seismicstratigraphic|Seismicstratigraphic|Seismicstratigraphic|-|Organizations unified by similar seismic characteristics which allow it to be differentiated from adjacent rock bodies|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"seismicstratigraphic"<br>&nbsp;&nbsp;}<br>]|Energistics|RESQML|2|Workbook Published/StratigraphicRoleType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Sequencestratigraphic|Sequencestratigraphic|Sequencestratigraphic|-|Organizations that contain repetitive, genetically related strata that are bounded by key stratigraphic surfaces. These key surfaces can be surfaces of erosion or non-deposition (or their correlative conformities), Maximum Flooding Surfaces or Maximum Regressive Surfaces|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"sequencestratigraphic"<br>&nbsp;&nbsp;}<br>]|Shell|Shell|1|Workbook Published/StratigraphicRoleType.1.0.0.xlsx; commit SHA 56e0beab.|2022-12-16T09:16:43+01:00|
 
 
  
