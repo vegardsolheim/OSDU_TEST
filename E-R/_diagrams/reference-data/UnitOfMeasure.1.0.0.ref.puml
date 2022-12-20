@@ -151,6 +151,8 @@ SeismicBinGrid  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
 SeismicBinGrid  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
 SeismicTraceData  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
 SeismicTraceData  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
+SoilGasMonitoring  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
+SoilGasMonitoring  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
 VelocityModeling  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
 VelocityModeling  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
 }

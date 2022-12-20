@@ -69,6 +69,7 @@ SeismicFault  →  LineageAssertions[].LineageRelationshipType
 SeismicHorizon  →  LineageAssertions[].LineageRelationshipType
 SeismicLineGeometry  →  LineageAssertions[].LineageRelationshipType
 SeismicTraceData  →  LineageAssertions[].LineageRelationshipType
+SoilGasMonitoring  →  LineageAssertions[].LineageRelationshipType
 StratigraphicColumn  →  LineageAssertions[].LineageRelationshipType
 StratigraphicColumnRankInterpretation  →  LineageAssertions[].LineageRelationshipType
 StratigraphicUnitInterpretation  →  LineageAssertions[].LineageRelationshipType

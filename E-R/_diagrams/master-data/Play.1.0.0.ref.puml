@@ -119,6 +119,7 @@ SeismicFault  →  GeoContexts[].PlayID
 SeismicHorizon  →  GeoContexts[].PlayID
 SeismicLineGeometry  →  GeoContexts[].PlayID
 SeismicTraceData  →  GeoContexts[].PlayID
+SoilGasMonitoring  →  GeoContexts[].PlayID
 StratigraphicColumn  →  GeoContexts[].PlayID
 StratigraphicColumnRankInterpretation  →  GeoContexts[].PlayID
 StratigraphicUnitInterpretation  →  GeoContexts[].PlayID

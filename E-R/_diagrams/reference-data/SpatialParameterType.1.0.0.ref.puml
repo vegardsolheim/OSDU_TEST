@@ -177,6 +177,8 @@ SeismicLineGeometry  →  SpatialArea.SpatialParameterTypeID
 SeismicLineGeometry  →  SpatialPoint.SpatialParameterTypeID
 SeismicTraceData  →  SpatialArea.SpatialParameterTypeID
 SeismicTraceData  →  SpatialPoint.SpatialParameterTypeID
+SoilGasMonitoring  →  SpatialArea.SpatialParameterTypeID
+SoilGasMonitoring  →  SpatialPoint.SpatialParameterTypeID
 StratigraphicColumn  →  SpatialArea.SpatialParameterTypeID
 StratigraphicColumn  →  SpatialPoint.SpatialParameterTypeID
 StratigraphicColumnRankInterpretation  →  SpatialArea.SpatialParameterTypeID

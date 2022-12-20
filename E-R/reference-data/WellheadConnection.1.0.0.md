@@ -125,26 +125,6 @@ Current wellhead connection
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-# Reference Values for WellheadConnection.1.0.0
-
-* Status: Published
-* Governance: OPEN
-* The table below shows all 5 values in the reference-values repository's manifest.
-
-
-|`id` with prefix `namespace:reference-data--WellheadConnection:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|-----|
-|2g_acme|2g_acme|2G Acme|-|2G Acme|OSDU|Workbook Published/WellheadConnection.1.0.0.xlsx; commit SHA 47d1e1d2.|2022-09-22T09:02:27+02:00|
-|4g_acme|4g_acme|4G Acme|-|4G Acme|OSDU|Workbook Published/WellheadConnection.1.0.0.xlsx; commit SHA 47d1e1d2.|2022-09-22T09:02:27+02:00|
-|4g_stub_acme|4g_stub_acme|4G Stub Acme|-|4G Stub Acme|OSDU|Workbook Published/WellheadConnection.1.0.0.xlsx; commit SHA 47d1e1d2.|2022-09-22T09:02:27+02:00|
-|blind_flange|blind_flange|Blind Flange|-|Blind Flange|OSDU|Workbook Published/WellheadConnection.1.0.0.xlsx; commit SHA 47d1e1d2.|2022-09-22T09:02:27+02:00|
-|h4|h4|H4|-|H4|OSDU|Workbook Published/WellheadConnection.1.0.0.xlsx; commit SHA 47d1e1d2.|2022-09-22T09:02:27+02:00|
-
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
 # WellheadConnection.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|

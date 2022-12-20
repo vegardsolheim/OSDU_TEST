@@ -119,6 +119,7 @@ SeismicFault  →  GeoContexts[].ProspectID
 SeismicHorizon  →  GeoContexts[].ProspectID
 SeismicLineGeometry  →  GeoContexts[].ProspectID
 SeismicTraceData  →  GeoContexts[].ProspectID
+SoilGasMonitoring  →  GeoContexts[].ProspectID
 StratigraphicColumn  →  GeoContexts[].ProspectID
 StratigraphicColumnRankInterpretation  →  GeoContexts[].ProspectID
 StratigraphicUnitInterpretation  →  GeoContexts[].ProspectID

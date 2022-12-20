@@ -358,6 +358,9 @@ SeismicWaveType  →  NameAlias[].DefinitionOrganisationID
 SequenceStratigraphicSchemaType  →  NameAlias[].DefinitionOrganisationID
 SequenceStratigraphySurfaceType  →  NameAlias[].DefinitionOrganisationID
 SidewallCoreType  →  NameAlias[].DefinitionOrganisationID
+SoilGasAnalysisType  →  NameAlias[].DefinitionOrganisationID
+SoilGasApplication  →  NameAlias[].DefinitionOrganisationID
+SoilGasSamplingMethod  →  NameAlias[].DefinitionOrganisationID
 SpatialGeometryType  →  NameAlias[].DefinitionOrganisationID
 SpatialParameterType  →  NameAlias[].DefinitionOrganisationID
 StandardsOrganisation  →  NameAlias[].DefinitionOrganisationID
@@ -461,6 +464,7 @@ SeismicFault  →  TechnicalAssurances[].Reviewers[].OrganisationID
 SeismicHorizon  →  TechnicalAssurances[].Reviewers[].OrganisationID
 SeismicLineGeometry  →  TechnicalAssurances[].Reviewers[].OrganisationID
 SeismicTraceData  →  TechnicalAssurances[].Reviewers[].OrganisationID
+SoilGasMonitoring  →  TechnicalAssurances[].Reviewers[].OrganisationID
 StratigraphicColumn  →  TechnicalAssurances[].Reviewers[].OrganisationID
 StratigraphicColumnRankInterpretation  →  TechnicalAssurances[].Reviewers[].OrganisationID
 StratigraphicUnitInterpretation  →  TechnicalAssurances[].Reviewers[].OrganisationID

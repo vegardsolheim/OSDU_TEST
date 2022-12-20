@@ -125,24 +125,6 @@ The classification of an IsolatedInterval (aka. Completion). Values are CasedHol
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-# Reference Values for IsolatedIntervalType.1.0.0
-
-* Status: Published
-* Governance: FIXED
-* The table below shows all 3 values in the reference-values repository's manifest.
-
-
-|`id` with prefix `namespace:reference-data--IsolatedIntervalType:`|Code|Name|Alias|Description|NameAlias|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|-----|
-|CasedHole.FullString|CasedHole.FullString|CasedHole, FullString|-|Completion by Cased Hole, Full String.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"FS"<br>&nbsp;&nbsp;}<br>]|Workbook Published/IsolatedIntervalType.1.0.0.xlsx; commit SHA c28000e6.|2022-09-14T11:28:34+02:00|
-|CasedHole.ProductionLiner|CasedHole.ProductionLiner|CasedHole, ProductionLiner|-|Completion by Cased Hole with Production Liner.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"PL"<br>&nbsp;&nbsp;}<br>]|Workbook Published/IsolatedIntervalType.1.0.0.xlsx; commit SHA c28000e6.|2022-09-14T11:28:34+02:00|
-|OpenHole|OpenHole|OpenHole|-|Open-hole completion.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"OH"<br>&nbsp;&nbsp;}<br>]|Workbook Published/IsolatedIntervalType.1.0.0.xlsx; commit SHA c28000e6.|2022-09-14T11:28:34+02:00|
-
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
 # IsolatedIntervalType.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|

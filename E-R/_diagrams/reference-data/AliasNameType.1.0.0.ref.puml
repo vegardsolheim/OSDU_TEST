@@ -311,6 +311,9 @@ SeismicWaveType  →  NameAlias[].AliasNameTypeID
 SequenceStratigraphicSchemaType  →  NameAlias[].AliasNameTypeID
 SequenceStratigraphySurfaceType  →  NameAlias[].AliasNameTypeID
 SidewallCoreType  →  NameAlias[].AliasNameTypeID
+SoilGasAnalysisType  →  NameAlias[].AliasNameTypeID
+SoilGasApplication  →  NameAlias[].AliasNameTypeID
+SoilGasSamplingMethod  →  NameAlias[].AliasNameTypeID
 SpatialGeometryType  →  NameAlias[].AliasNameTypeID
 SpatialParameterType  →  NameAlias[].AliasNameTypeID
 StandardsOrganisation  →  NameAlias[].AliasNameTypeID

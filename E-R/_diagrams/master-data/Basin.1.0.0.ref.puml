@@ -119,6 +119,7 @@ SeismicFault  →  GeoContexts[].BasinID
 SeismicHorizon  →  GeoContexts[].BasinID
 SeismicLineGeometry  →  GeoContexts[].BasinID
 SeismicTraceData  →  GeoContexts[].BasinID
+SoilGasMonitoring  →  GeoContexts[].BasinID
 StratigraphicColumn  →  GeoContexts[].BasinID
 StratigraphicColumnRankInterpretation  →  GeoContexts[].BasinID
 StratigraphicUnitInterpretation  →  GeoContexts[].BasinID

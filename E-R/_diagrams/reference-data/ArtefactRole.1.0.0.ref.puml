@@ -69,6 +69,7 @@ SeismicFault  →  Artefacts[].RoleID
 SeismicHorizon  →  Artefacts[].RoleID
 SeismicLineGeometry  →  Artefacts[].RoleID
 SeismicTraceData  →  Artefacts[].RoleID
+SoilGasMonitoring  →  Artefacts[].RoleID
 StratigraphicColumn  →  Artefacts[].RoleID
 StratigraphicColumnRankInterpretation  →  Artefacts[].RoleID
 StratigraphicUnitInterpretation  →  Artefacts[].RoleID

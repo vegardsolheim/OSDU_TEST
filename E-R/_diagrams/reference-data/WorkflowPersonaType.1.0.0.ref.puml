@@ -114,6 +114,8 @@ SeismicLineGeometry  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPerson
 SeismicLineGeometry  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona
 SeismicTraceData  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
 SeismicTraceData  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona
+SoilGasMonitoring  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
+SoilGasMonitoring  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona
 StratigraphicColumn  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
 StratigraphicColumn  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona
 StratigraphicColumnRankInterpretation  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona

@@ -78,7 +78,7 @@
         "Comment": "This is free form text from reviewer, e.g. restrictions on use"
       }
     ],
-    "Name": "Example Name",
+    "Name": "Soil sampling project 1A",
     "Description": "Example Description",
     "CreationDateTime": "2020-02-13T09:13:15.55Z",
     "Tags": [
@@ -292,14 +292,14 @@
       "namespace:master-data--Wellbore:SomeUniqueWellboreID:"
     ],
     "AnalysisMethodID": "namespace:reference-data--SoilGasAnalysisType:SomeUniqueSoilGasAnalysisTypeID:",
-    "DepthTag": "Example Depth Tag",
+    "DepthTag": "Surface",
     "ApplicationID": "namespace:reference-data--SoilGasApplication:SomeUniqueSoilGasApplicationID:",
     "SamplingMethodID": "namespace:reference-data--SoilGasSamplingMethod:SomeUniqueSoilGasSamplingMethodID:",
     "IsBaseline": true,
     "AcquisitionDateRanges": [
       {
-        "StartDate": 44907,
-        "EndDate": 44907,
+        "StartDate": "2022-12-12",
+        "EndDate": "2022-12-12",
         "Remark": "Started and finished on the same day"
       }
     ],

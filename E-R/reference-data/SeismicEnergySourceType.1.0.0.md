@@ -117,39 +117,19 @@ Seismic energy source, such as Airgun, Vibroseis,  Dynamite, Watergun.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-# Reference Values for SeismicEnergySourceType.1.0.1
+# Reference Values for SeismicEnergySourceType.1.0.0
 
-* **Note:** The example records refer to a newer schema version SeismicEnergySourceType.1.0.1.
 * Status: Published
-* Governance: OPEN
-* The table below shows all 23 values in the reference-values repository's manifest.
+* Governance: LOCAL
+* The table below shows all 4 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--SeismicEnergySourceType:`|Code|Name|Alias|Description|AttributionAuthority|AttributionPublication|Source|CommitDate|NameAlias|InactiveIndicator|
-|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|AirGun.Cage|AirGun.Cage|Air gun.Cage|-|An air gun in a perforated steel cage to reduce the bubble effect.|PPDM Members|https://wiki.seg.org/wiki/Dictionary:Cage|Workbook Published/SeismicEnergySourceType.1.0.1.xlsx; commit SHA 02e50c4f.|2022-10-07T13:54:57+02:00|-|-|
-|AirGun.GasGun|AirGun.GasGun|Air gun.Gas gun|-|A seismic energy source in which a mixture of propane or butane with oxygen or air is exploded under the water.|PPDM Members|https://wiki.seg.org/wiki/Dictionary:Gas_exploder|Workbook Published/SeismicEnergySourceType.1.0.1.xlsx; commit SHA 02e50c4f.|2022-10-07T13:54:57+02:00|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Gas&nbsp;Exploder",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:IndustryName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|-|
-|AirGun.MiniShallowAirGun|AirGun.MiniShallowAirGun|Air gun.Mini-shallow air gun|-|An air gun designed for shallow exploration.|PPDM Members|-|Workbook Published/SeismicEnergySourceType.1.0.1.xlsx; commit SHA 02e50c4f.|2022-10-07T13:54:57+02:00|-|-|
-|AirGun|AirGun|Air gun|-|Compressed air is released from a chamber towed by a ship. Originally developed by Bolt Technology.|OSDU|https://wiki.seg.org/wiki/Air_Gun|Workbook Published/SeismicEnergySourceType.1.0.1.xlsx; commit SHA 02e50c4f.|2022-10-07T13:54:57+02:00|-|-|
-|Airgun|~~Airgun~~|~~Air gun~~|~~-~~|~~DEPRECATED: Please use Code=&quot;AirGun&quot; with Name=&quot;AirGun&quot; instead. Compressed air is released from a chamber towed by a ship. Originally developed by Bolt Technology.~~|~~OSDU~~|~~-~~|~~Workbook Published/SeismicEnergySourceType.1.0.1.xlsx; commit SHA 02e50c4f.~~|~~2022-10-07T13:54:57+02:00~~|~~-~~|~~True~~|
-|Dynamite|~~Dynamite~~|~~Dynamite~~|~~-~~|~~DEPRECATED: Please use Code=&quot;Explosion.Dynamite&quot; with Name=&quot;Explosion.Dynamite&quot; instead. A high energy chemical explosive.~~|~~OSDU~~|~~-~~|~~Workbook Published/SeismicEnergySourceType.1.0.1.xlsx; commit SHA 02e50c4f.~~|~~2022-10-07T13:54:57+02:00~~|~~-~~|~~True~~|
-|Explosion.Cord|Explosion.Cord|Explosion.Cord|-|An explosive rope. A detonation at one end starts an explosion wave traveling down the cord, detonating other explosives that may be attached to the cord.|PPDM Members|https://wiki.seg.org/wiki/Dictionary:Detonating_cord|Workbook Published/SeismicEnergySourceType.1.0.1.xlsx; commit SHA 02e50c4f.|2022-10-07T13:54:57+02:00|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Detonating&nbsp;Cord",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:IndustryName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|-|
-|Explosion.Dynamite|Explosion.Dynamite|Explosion.Dynamite|-|A high energy chemical explosive.|PPDM Members|-|Workbook Published/SeismicEnergySourceType.1.0.1.xlsx; commit SHA 02e50c4f.|2022-10-07T13:54:57+02:00|-|-|
-|Explosion|Explosion|Explosion|-|-|-|-|Workbook Published/SeismicEnergySourceType.1.0.1.xlsx; commit SHA 02e50c4f.|2022-10-07T13:54:57+02:00|-|-|
-|Implosion.WaterGun|Implosion.WaterGun|Implosion.Water gun|-|A seismic source that propels a slug of water into the water mass, producing an implosive effect.|PPDM Members|https://wiki.seg.org/wiki/Dictionary:Watergun|Workbook Published/SeismicEnergySourceType.1.0.1.xlsx; commit SHA 02e50c4f.|2022-10-07T13:54:57+02:00|-|-|
-|Implosion|Implosion|Implosion|-|-|-|-|Workbook Published/SeismicEnergySourceType.1.0.1.xlsx; commit SHA 02e50c4f.|2022-10-07T13:54:57+02:00|-|-|
-|PlasmaSound.Sparker|PlasmaSound.Sparker|Plasma sound.Sparker|-|The discharge between two electrodes in salt water generates heat to vaporize the water (to plasma) which then condenses to create an implosion.|PPDM Members|https://wiki.seg.org/wiki/Dictionary:Sparker|Workbook Published/SeismicEnergySourceType.1.0.1.xlsx; commit SHA 02e50c4f.|2022-10-07T13:54:57+02:00|-|-|
-|PlasmaSound|PlasmaSound|Plasma Sound|-|-|-|-|Workbook Published/SeismicEnergySourceType.1.0.1.xlsx; commit SHA 02e50c4f.|2022-10-07T13:54:57+02:00|-|-|
-|Vibrator.Electromagnetic|Vibrator.Electromagnetic|Vibrator.Electromagnetic|-|Vibrations are created by a electromagnetic linear motor.|PPDM Members|https://seismic-mechatronics.com/seismic-sources/|Workbook Published/SeismicEnergySourceType.1.0.1.xlsx; commit SHA 02e50c4f.|2022-10-07T13:54:57+02:00|-|-|
-|Vibrator.Electromechanical|Vibrator.Electromechanical|Vibrator.Electromechanical|-|Vibrations are created by a electromechanical device.|PPDM Members|https://seismic-mechatronics.com/seismic-sources/|Workbook Published/SeismicEnergySourceType.1.0.1.xlsx; commit SHA 02e50c4f.|2022-10-07T13:54:57+02:00|-|-|
-|Vibrator.Vibroseis|Vibrator.Vibroseis|Vibrator.Vibroseis|-|A seismic method in which a vibrator is used as an energy source to generate a controlled wave train. Developed by Conoco, but the term Vibroseis is no longer a trademark.|PPDM Members|https://wiki.seg.org/wiki/Dictionary:Vibroseis_or_vibroseis|Workbook Published/SeismicEnergySourceType.1.0.1.xlsx; commit SHA 02e50c4f.|2022-10-07T13:54:57+02:00|-|-|
-|Vibrator|Vibrator|Vibrator|-|A seismic method in which a vibrator is used as an energy source to generate a controlled wave train|PPDM Members|https://wiki.seg.org/wiki/Dictionary:Vibroseis_or_vibroseis|Workbook Published/SeismicEnergySourceType.1.0.1.xlsx; commit SHA 02e50c4f.|2022-10-07T13:54:57+02:00|-|-|
-|Vibroseis|~~Vibroseis~~|~~Vibroseis~~|~~-~~|~~DEPRECATED: Please use Code=&quot;Vibrator.Vibroseis&quot; with Name=&quot;Vibrator.Vibroseis&quot; instead. Uses oscillating mass coupled to Earth&#x27;s surface onshore.~~|~~OSDU~~|~~-~~|~~Workbook Published/SeismicEnergySourceType.1.0.1.xlsx; commit SHA 02e50c4f.~~|~~2022-10-07T13:54:57+02:00~~|~~-~~|~~True~~|
-|Watergun|~~Watergun~~|~~Water gun~~|~~-~~|~~DEPRECATED: Please use Code=&quot;Implosion.WaterGun&quot; with Name=&quot;Implosion.WaterGun&quot; instead. A seismic source that propels a slug of water into the water mass, producing an implosive effect.~~|~~OSDU~~|~~-~~|~~Workbook Published/SeismicEnergySourceType.1.0.1.xlsx; commit SHA 02e50c4f.~~|~~2022-10-07T13:54:57+02:00~~|~~-~~|~~True~~|
-|WeightDrop.InclinedImpactor|WeightDrop.InclinedImpactor|Weight drop.Inclined impactor|-|A vehicle-transported surface seismic source wherein an impact mass is propelled along the shooting path to strike an earth-contacting base plate at a predetermined angle.|PPDM Members|https://www.osti.gov/biblio/6264161-control-system-inclined-impact-type-surface-seismic-source|Workbook Published/SeismicEnergySourceType.1.0.1.xlsx; commit SHA 02e50c4f.|2022-10-07T13:54:57+02:00|-|-|
-|WeightDrop.PShooter|WeightDrop.PShooter|Weight drop.P shooter|-|A weight-drop system with additional acceleration provided by a spring and designed to work at a very fast rate.|PPDM Members|-|Workbook Published/SeismicEnergySourceType.1.0.1.xlsx; commit SHA 02e50c4f.|2022-10-07T13:54:57+02:00|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Shooter",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:IndustryName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|-|
-|WeightDrop.Whacker|WeightDrop.Whacker|Weight drop.Whacker|-|An earth impactor used as a seismic source for shallow-penetration studies.|PPDM Members|https://wiki.seg.org/wiki/Dictionary:Whacker|Workbook Published/SeismicEnergySourceType.1.0.1.xlsx; commit SHA 02e50c4f.|2022-10-07T13:54:57+02:00|-|-|
-|WeightDrop|WeightDrop|Weight drop|-|-|-|-|Workbook Published/SeismicEnergySourceType.1.0.1.xlsx; commit SHA 02e50c4f.|2022-10-07T13:54:57+02:00|-|-|
+|`id` with prefix `namespace:reference-data--SeismicEnergySourceType:`|Code|Name|Alias|Description|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|
+|Airgun|Airgun|Airgun|-|Uses impulsive release of compressed gas within water column.|Workbook Published/SeismicEnergySourceType.1.0.0.xlsx; commit SHA 77a991c8.|2021-02-08T21:11:43-05:00|
+|Dynamite|Dynamite|Dynamite|-|Uses chemical explosives.|Workbook Published/SeismicEnergySourceType.1.0.0.xlsx; commit SHA 77a991c8.|2021-02-08T21:11:43-05:00|
+|Vibroseis|Vibroseis|Vibroseis|-|Uses oscillating mass coupled to Earth&#x27;s surface onshore.|Workbook Published/SeismicEnergySourceType.1.0.0.xlsx; commit SHA 77a991c8.|2021-02-08T21:11:43-05:00|
+|Watergun|Watergun|Watergun|-|Uses impulsive release of water within water column.|Workbook Published/SeismicEnergySourceType.1.0.0.xlsx; commit SHA 77a991c8.|2021-02-08T21:11:43-05:00|
 
 
  

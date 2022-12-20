@@ -125,24 +125,6 @@ The Perforating Gun Category used in a perforation interval.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-# Reference Values for PerforationGunCarrierCategory.1.0.0
-
-* Status: Published
-* Governance: FIXED
-* The table below shows all 3 values in the reference-values repository's manifest.
-
-
-|`id` with prefix `namespace:reference-data--PerforationGunCarrierCategory:`|Code|Name|Alias|Description|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|
-|Expendable|Expendable|Expendable|-|Expendable or non-retrievable guns have charges that are exposed to well fluids and pressures run on a strip or link carrier. When the gun is fired, the charges and mounting assembly are left as debris in the hole (Expendable).|Workbook Published/PerforationGunCarrierCategory.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|Retrievable|Retrievable|Retrievable|-|Exposed or hollow carrier perforation gun carrier which can be retrieved to surface after firing.|Workbook Published/PerforationGunCarrierCategory.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|Semiexpendable|Semiexpendable|Semiexpendable|-|Semiexpandable charges in sealed cases are secured on a retrievable wire carrier or metal bar.|Workbook Published/PerforationGunCarrierCategory.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
 # PerforationGunCarrierCategory.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
