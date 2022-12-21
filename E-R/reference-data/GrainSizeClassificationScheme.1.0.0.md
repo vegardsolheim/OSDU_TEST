@@ -1,4 +1,5 @@
 <a name="TOC"></a>
+
 ### Table of Contents
 
 [[_TOC_]]
@@ -9,14 +10,14 @@ GrainSizeClassificationScheme contains a table of particle size to GrainSizeClas
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: LOCAL
-* Link to &rarr; [Proposal workbook GrainSizeClassificationScheme.1.0.0.xlsx](../../Proposals/reference-data/GrainSizeClassificationScheme.1.0.0.xlsx) — (the link is only navigable in the Member GitLab)
+* Link to &rarr; Proposal workbook [schema-GrainSizeClassificationScheme.1.0.0.xlsx](../../Proposals/reference-data/schema-GrainSizeClassificationScheme.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema GrainSizeClassificationScheme.1.0.0.json](../../Authoring/reference-data/GrainSizeClassificationScheme.1.0.0.json)
 * Link to &rarr; [Generated Schema GrainSizeClassificationScheme.1.0.0.json](../../Generated/reference-data/GrainSizeClassificationScheme.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource GrainSizeClassificationScheme.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//reference-data/GrainSizeClassificationScheme.1.0.0.json)
 * Link to &rarr; [Example Record GrainSizeClassificationScheme.1.0.0.json](../../Examples/reference-data/GrainSizeClassificationScheme.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
- 
+
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
+
 
 # E-R Diagrams GrainSizeClassificationScheme
 
@@ -25,30 +26,30 @@ GrainSizeClassificationScheme contains a table of particle size to GrainSizeClas
 
 ![GrainSizeClassificationScheme](../_diagrams/reference-data/GrainSizeClassificationScheme.1.0.0.png)
 
- 
+
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
+
 
 ## GrainSizeClassificationScheme Referenced by other Entities
 
 ![GrainSizeClassificationScheme](../_diagrams/reference-data/GrainSizeClassificationScheme.1.0.0.ref.png)
 
- 
+
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
+
 
 ## Legend
 
 ![Legend](../_diagrams/Legend.png)
 
- 
+
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
+
 
 # GrainSizeClassificationScheme Properties
 
 ## 1. Table of GrainSizeClassificationScheme System Properties (Version 1.0.0)
- 
+
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |id| |string|optional|Entity ID|Previously called ResourceID or SRN which identifies this OSDU resource object without version.|<code>^[\w\-\.]+:reference-data\-\-GrainSizeClassificationScheme:[\w\-\.\:\%]+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--GrainSizeClassificationScheme:e6a4a674-7e28-56d3-b50a-c8fcda96071d|
@@ -70,18 +71,18 @@ GrainSizeClassificationScheme contains a table of particle size to GrainSizeClas
 |_ancestry_|_[AbstractLegalParentList.1.0.0](../abstract/AbstractLegalParentList.1.0.0.md)_|_object_|_optional_|_Parent List_|_The links to data, which constitute the inputs, from which this record instance is derived. Fragment Description: A list of entity id:version references to record instances recorded in the data platform, from which the current record is derived and from which the legal tags must be derived. This structure is included by the SystemProperties "ancestry", which is part of all OSDU records. Not extensible._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |ancestry.parents[]|[AbstractLegalParentList.1.0.0](../abstract/AbstractLegalParentList.1.0.0.md)|string|optional|Parents|An array of none, one or many entity references of 'direct parents' in the data platform, which mark the current record as a derivative. In contrast to other relationships, the source record version is required. During record creation or update the ancestry.parents[] relationships are used to collect the legal tags from the sources and aggregate them in the legal.legaltags[] array. As a consequence, should e.g., one or more of the legal tags of the source data expire, the access to the derivatives is also terminated. For details, see ComplianceService tutorial, 'Creating derivative Records'.|<code>^[\w\-\.]+:[\w\-\.]+:[\w\-\.\:\%]+:[0-9]+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|[]|
 |_meta[]_|_[AbstractMetaItem.1.0.0](../abstract/AbstractMetaItem.1.0.0.md) (nested structure, follow link for details)_|_object_|_optional_|_Frame of Reference Meta Data Item_|_The Frame of Reference meta data section linking the named properties to self-contained definitions. Fragment Description: A meta data item, which allows the association of named properties or property values to a Unit/Measurement/CRS/Azimuth/Time context._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
- 
+
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
+
 
 ## 2. Table of GrainSizeClassificationScheme Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_|_[AbstractCommonResources.1.0.0](../abstract/AbstractCommonResources.1.0.0.md) (nested structure, follow link for details)_|_object_|_optional_|_OSDU Common Resources_|_Common resources to be injected at root 'data' level for every entity, which is persistable in Storage. The insertion is performed by the OsduSchemaComposer script._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
- 
+
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
+
 
 ## 3. Table of GrainSizeClassificationScheme Data Properties, Section AbstractReferenceType
 
@@ -92,7 +93,7 @@ GrainSizeClassificationScheme contains a table of particle size to GrainSizeClas
 |_data.NameAlias[]_|_[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)_|_object_|_optional_|_AbstractAliasNames_|_Alternative names, including historical, by which this entity instance is/has been known. Fragment Description: A list of alternative names for an object.  The preferred name is in a separate, scalar property.  It may or may not be repeated in the alias list, though a best practice is to include it if the list is present, but to omit the list if there are no other names.  Note that the abstract entity is an array so the $ref to it is a simple property reference._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_nested_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.NameAlias[].AliasName|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)|string|optional|Alias Name|Alternative Name value of defined name type for an object.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.NameAlias[].AliasNameTypeID &rarr; [AliasNameType](AliasNameType.1.0.0.md)|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)|string|optional|Alias Name Type Id|A classification of alias names such as by role played or type of source, such as regulatory name, regulatory code, company code, international standard name, etc.|<code>^[\w\-\.]+:reference-data\-\-AliasNameType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [AliasNameType](AliasNameType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.NameAlias[].DefinitionOrganisationID|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)|string|optional|Definition Organisation Id|The StandardsOrganisation (reference-data) or Organisation (master-data) that provided the name (the source).|<code>^[\w\-\.]+:(reference-data\-\-StandardsOrganisation&#124;master-data\-\-Organisation):[\w\-\.\:\%]+:[0-9]*$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.NameAlias[].DefinitionOrganisationID &rarr; [StandardsOrganisation](StandardsOrganisation.1.0.0.md) &rarr; [Organisation](../master-data/Organisation.1.1.0.md)|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)|string|optional|Definition Organisation Id|The StandardsOrganisation (reference-data) or Organisation (master-data) that provided the name (the source).|<code>^[\w\-\.]+:(reference-data\-\-StandardsOrganisation&#124;master-data\-\-Organisation):[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [StandardsOrganisation](StandardsOrganisation.1.0.0.md) &rarr; [Organisation](../master-data/Organisation.1.1.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.NameAlias[].EffectiveDateTime|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)|string|optional|Effective Date Time|The date and time when an alias name becomes effective.|(No pattern)|date-time|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.NameAlias[].TerminationDateTime|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)|string|optional|Termination Date Time|The data and time when an alias name is no longer in effect.|(No pattern)|date-time|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.ID|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|External Identifier|Native identifier from a Master Data Management System or other trusted source external to OSDU - stored here in order to allow for multi-system connection and synchronization. If used, the "Source" property should identify that source system.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -103,9 +104,9 @@ GrainSizeClassificationScheme contains a table of particle size to GrainSizeClas
 |data.AttributionPublication|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Publication|Name, URL, or other identifier of the publication, or repository, of the attribution source organisation from which the entity value is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Revision|The distinct instance of the attribution publication, by version number, sequence number, date of publication, etc., that was used for the entity value.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.CommitDate|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Commit Date|For reference values published and governed by OSDU: The date and time the record was committed into the OSDU member GitLab reference-values repository. The sole purpose of this date is to optimise the OSDU milestone upgrades. It allows the upgrade code to figure out whether or not the record must be PUT into reference value storage.|(No pattern)|date-time|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|2021-02-08T21:36:40-05:00|
- 
+
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
+
 
 ## 4. Table of GrainSizeClassificationScheme Data Properties, Section IndividualProperties
 
@@ -116,18 +117,18 @@ GrainSizeClassificationScheme contains a table of particle size to GrainSizeClas
 |data.GrainSizeClassificationIDs[] &rarr; [GrainSizeClassification](GrainSizeClassification.1.0.0.md)| |string|optional|Grain Size Classification IDs|The array of GrainSizeClassification associated to the GrainSizes array values. The list is ordered by the coarsest category first followed by finer categories. The array has the length Count;  GrainSizes and SieveNumbers have one element less, Count-1.|<code>^[\w\-\.]+:reference-data\-\-GrainSizeClassification:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [GrainSizeClassification](GrainSizeClassification.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.GrainSizes[]| |number|optional|Minimum Grain Sizes|The array of minimum grain size diameters, which implicitly defines a continuous ste of intervals. The array has the length Count-1. GrainSizes is ordered by descending values. The first interval is open ended, i.e., larger than GrainSizes[0], the last interval is open ended, i.e., smaller than GranSizes[Count-2].|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.SieveNumbers[]| |string|optional|ASTM Sieve Numbers|A string array holding the ASTM E11 sieve numbers (or range size codes). SieveNumbers strings are ordered the same way as the GrainSizeCategories and GrainSizes arrays had has the array length Count-1.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
- 
+
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
+
 
 ## 5. Table of GrainSizeClassificationScheme Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
- 
+
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
+
 
 # Reference Values for GrainSizeClassificationScheme.1.0.0
 
@@ -135,16 +136,14 @@ GrainSizeClassificationScheme contains a table of particle size to GrainSizeClas
 * Governance: LOCAL
 * The table below shows all 2 values in the reference-values repository's manifest.
 
-
 |`id` with prefix `namespace:reference-data--GrainSizeClassificationScheme:`|Code|Name|Alias|Description|Count|GrainSizeClassificationIDs[]|GrainSizes[]|SieveNumbers[]|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |CompleteISO-Scheme|CompleteISO-Scheme|Complete ISO GrainSize Scheme|-|A scheme based on the finest level of ISO grain size classifications. The sieve numbers refer to the next finest ASTM sieve number, when not exactly matching the ISO sizes.|-|GrainSizeClassification:ISO.LargeBoulder:, <br>GrainSizeClassification:ISO.Boulder:, <br>GrainSizeClassification:ISO.Cobble:, <br>GrainSizeClassification:ISO.Gravel.CoarseGravel:, <br>GrainSizeClassification:ISO.Gravel.MediumGravel:, <br>GrainSizeClassification:ISO.Gravel.FineGravel:, <br>GrainSizeClassification:ISO.Sand.CoarseSand:, <br>GrainSizeClassification:ISO.Sand.MediumSand:, <br>GrainSizeClassification:ISO.Sand.FineSand:, <br>GrainSizeClassification:ISO.Silt.CoarseSilt:, <br>GrainSizeClassification:ISO.Silt.MediumSilt:, <br>GrainSizeClassification:ISO.Silt.FineSilt:, <br>GrainSizeClassification:ISO.Clay:|630, <br>200, <br>63, <br>20, <br>6.3, <br>2, <br>0.63, <br>0.2, <br>0.063, <br>0.02, <br>0.0063, <br>0.002|&gt; 63 cm, <br>&gt; 20 cm, <br>2 1/2&quot;, <br>3/4&quot;, <br>1/4&quot;, <br># 10, <br># 30, <br># 80, <br># 230, <br># 635, <br>&gt; 6.3 micron, <br>&gt; 2 micron|Workbook Published/GrainSizeClassificationScheme.1.0.0.xlsx; commit SHA cab01380.|2022-08-18T10:39:13+02:00|
 |WesternAustraliaOffshore-6-Classes|WesternAustraliaOffshore-6-Classes|WesternAustralia (offshore) 6 Classes|-|The classification schema using 6 classes, typically applied in offshore Western Australia.|6|GrainSizeClassification:ISO.Gravel:, <br>GrainSizeClassification:ISO.Sand.CoarseSand:, <br>GrainSizeClassification:ISO.Sand.MediumSand:, <br>GrainSizeClassification:ISO.Sand.FineSand:, <br>GrainSizeClassification:ISO.Silt:, <br>GrainSizeClassification:ISO.Clay:|4.75, <br>2.0, <br>0, <br>425, <br>0.075, <br>0.005|# 4, <br># 10, <br># 40, <br># 200, <br>&gt; 0.005mm|Workbook Published/GrainSizeClassificationScheme.1.0.0.xlsx; commit SHA cab01380.|2022-08-18T10:39:13+02:00|
 
 
- 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
+
 
 # GrainSizeClassificationScheme.1.0.0 Usage
 
@@ -157,9 +156,9 @@ GrainSizeClassificationScheme contains a table of particle size to GrainSizeClas
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [RockSampleAnalysis.1.1.0](../work-product-component/RockSampleAnalysis.1.1.0.md) | GrainSizeClassificationSchemeID | one |  |
- 
+
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
+
 
 # About the Report
 
@@ -180,9 +179,9 @@ Arrays are indicated in "Cumulative Name" by `[]`.
 
 In some places the schema uses the `oneOf` JSON schema keyword. The array members represent schema options or alternatives. Only one option is realized in a specific record. For the documentation the alternatives are listed in the "Parent Type" column with the `oneOf[n]` label; "n" represents the running number of the option in the `oneOf` array.
 
- 
+
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
+
 # Copyright Notice
 _**Copyright 2022, The Open Group**_ <br/>
 _Licensed under the Apache License, Version 2.0 (the "License"); you may not use this file except in compliance with the License. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0 . Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License._

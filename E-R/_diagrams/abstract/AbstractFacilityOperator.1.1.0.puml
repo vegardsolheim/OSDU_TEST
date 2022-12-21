@@ -27,9 +27,5 @@ package "AbstractFacilityOperator Outgoing Relationships View" <<rectangle>>
 abstract "<size:16>AbstractFacilityOperator</size>" as AbstractFacilityOperator <<abstract>>
 class "Organisation" <<master-data>>
 "AbstractFacilityOperator" --> "1" "Organisation" : "FacilityOperatorOrganisationID"
-
-class "Reference Data Relationships" <<reference-data>> {
-}
-"AbstractFacilityOperator" .up.> "Reference Data Relationships"
 }
 @enduml

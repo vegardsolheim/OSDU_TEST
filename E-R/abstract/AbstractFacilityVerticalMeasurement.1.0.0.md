@@ -1,4 +1,5 @@
 <a name="TOC"></a>
+
 ### Table of Contents
 
 [[_TOC_]]
@@ -8,15 +9,15 @@ A location along a wellbore, _usually_ associated with some aspect of the drilli
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractFacilityVerticalMeasurement:1.0.0`
 * Schema status: PUBLISHED
 * **Migration Guide (M12)** [`osdu:wks:AbstractFacilityVerticalMeasurement:1.0.0`](../../Guides/MigrationGuides/M12/AbstractFacilityVerticalMeasurement.1.0.0.md)
-* Link to &rarr; [Proposal workbook AbstractFacilityVerticalMeasurement.1.0.0.xlsx](../../Proposals/abstract/AbstractFacilityVerticalMeasurement.1.0.0.xlsx) — (the link is only navigable in the Member GitLab)
+* Link to &rarr; Proposal workbook [AbstractFacilityVerticalMeasurement.1.0.0.xlsx](../../Proposals/abstract/AbstractFacilityVerticalMeasurement.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractFacilityVerticalMeasurement.1.0.0.json](../../Authoring/abstract/AbstractFacilityVerticalMeasurement.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractFacilityVerticalMeasurement.1.0.0.json](../../Generated/abstract/AbstractFacilityVerticalMeasurement.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource AbstractFacilityVerticalMeasurement.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//abstract/AbstractFacilityVerticalMeasurement.1.0.0.json)
 * Link to worked examples in context &rarr; [Topic: Summary of Geomatics in OSDU Schemas](../../Examples/WorkedExamples/Geomatics/README.md)
 * Link to worked examples in context &rarr; [Topic: Usage of `work-product-component--WellLog`](../../Examples/WorkedExamples/WellLog/README.md)
- 
+
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
+
 
 # E-R Diagrams AbstractFacilityVerticalMeasurement
 
@@ -25,30 +26,30 @@ A location along a wellbore, _usually_ associated with some aspect of the drilli
 
 ![AbstractFacilityVerticalMeasurement](../_diagrams/abstract/AbstractFacilityVerticalMeasurement.1.0.0.png)
 
- 
+
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
+
 
 ## AbstractFacilityVerticalMeasurement Referenced by other Entities
 
 ![AbstractFacilityVerticalMeasurement](../_diagrams/abstract/AbstractFacilityVerticalMeasurement.1.0.0.ref.png)
 
- 
+
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
+
 
 ## Legend
 
 ![Legend](../_diagrams/Legend.png)
 
- 
+
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
+
 
 # AbstractFacilityVerticalMeasurement Properties
 
 ## Table of AbstractFacilityVerticalMeasurement Properties (Version 1.0.0)
- 
+
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |EffectiveDateTime| |string|optional|Effective Date Time|The date and time at which a vertical measurement instance becomes effective.|(No pattern)|date-time|DateTime|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -61,11 +62,11 @@ A location along a wellbore, _usually_ associated with some aspect of the drilli
 |VerticalMeasurementUnitOfMeasureID &rarr; [UnitOfMeasure](../reference-data/UnitOfMeasure.1.0.0.md)| |string|optional|Vertical Measurement Unit Of Measure Id|The unit of measure for the vertical measurement. If a unit of measure and a vertical CRS are provided, the unit of measure provided is taken over the unit of measure from the CRS.|<code>^[\w\-\.]+:reference-data\-\-UnitOfMeasure:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [UnitOfMeasure](../reference-data/UnitOfMeasure.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |VerticalCRSID &rarr; [CoordinateReferenceSystem](../reference-data/CoordinateReferenceSystem.1.1.0.md)| |string|optional|Vertical Crsid|A vertical coordinate reference system defines the origin for height or depth values. It is expected that either VerticalCRSID or VerticalReferenceID reference is provided in a given vertical measurement array object, but not both.|<code>^[\w\-\.]+:reference-data\-\-CoordinateReferenceSystem:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [CoordinateReferenceSystem](../reference-data/CoordinateReferenceSystem.1.1.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |VerticalReferenceID| |string|optional|Vertical Reference Id|The reference point from which the relative vertical measurement is made. This is only populated if the measurement has no VerticalCRSID specified. The value entered must match the VerticalMeasurementID for another vertical measurement array element in Wellbore or Well or in a related parent facility. The relationship should be  declared explicitly in VerticalReferenceEntityID. Any chain of measurements must ultimately resolve to a Vertical CRS. It is expected that a VerticalCRSID or a VerticalReferenceID is provided in a given vertical measurement array object, but not both.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|VerticalReferenceEntityID &rarr; [Wellbore](../master-data/Wellbore.1.2.0.md) &rarr; [Well](../master-data/Well.1.2.0.md) &rarr; [Rig](../master-data/Rig.1.1.0.md)| |string|optional|Vertical Reference Entity Id|This relationship identifies the entity (aka record) in which the VerticalReferenceID is found; It could be a different OSDU entity or a self-reference. For example, a Wellbore VerticalMeasurement may reference a member of a VerticalMeasurements[] array in its parent Well record. Alternatively, VerticalReferenceEntityID may be populated with the ID of its own Wellbore record to make explicit that VerticalReferenceID is intended to be found in this record, not another.|<code>^[\w\-\.]+:(master-data\-\-Wellbore&#124;master-data\-\-Well&#124;master-data\-\-Rig):[\w\-\.\:\%]+:[0-9]*$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|VerticalReferenceEntityID &rarr; [Wellbore](../master-data/Wellbore.1.2.0.md) &rarr; [Well](../master-data/Well.1.2.0.md) &rarr; [Rig](../master-data/Rig.1.1.0.md)| |string|optional|Vertical Reference Entity Id|This relationship identifies the entity (aka record) in which the VerticalReferenceID is found; It could be a different OSDU entity or a self-reference. For example, a Wellbore VerticalMeasurement may reference a member of a VerticalMeasurements[] array in its parent Well record. Alternatively, VerticalReferenceEntityID may be populated with the ID of its own Wellbore record to make explicit that VerticalReferenceID is intended to be found in this record, not another.|<code>^[\w\-\.]+:(master-data\-\-Wellbore&#124;master-data\-\-Well&#124;master-data\-\-Rig):[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Wellbore](../master-data/Wellbore.1.2.0.md) &rarr; [Well](../master-data/Well.1.2.0.md) &rarr; [Rig](../master-data/Rig.1.1.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |VerticalMeasurementDescription| |string|optional|Vertical Measurement Description|Text which describes a vertical measurement in detail.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
- 
+
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
+
 
 # AbstractFacilityVerticalMeasurement.1.0.0 Usage
 
@@ -74,9 +75,9 @@ A location along a wellbore, _usually_ associated with some aspect of the drilli
 | Included by | [Coring.1.0.0](../master-data/Coring.1.0.0.md) | VerticalMeasurement | one |  |
 | Included by | [HoleSection.1.1.0](../master-data/HoleSection.1.1.0.md) | VerticalMeasurement | one |  |
 | Included by | [IsolatedInterval.1.0.0](../master-data/IsolatedInterval.1.0.0.md) | VerticalMeasurement | one |  |
-| Included by | [PPFGDataset.1.0.0](../work-product-component/PPFGDataset.1.0.0.md) | VerticalMeasurement | one |  |
 | Included by | [PerforationInterval.1.0.0](../master-data/PerforationInterval.1.0.0.md) | VerticalMeasurement | one |  |
 | Included by | [PerforationJob.1.0.0](../master-data/PerforationJob.1.0.0.md) | VerticalMeasurement | one |  |
+| Included by | [PPFGDataset.1.0.0](../work-product-component/PPFGDataset.1.0.0.md) | VerticalMeasurement | one |  |
 | Included by | [RockSample.1.0.0](../master-data/RockSample.1.0.0.md) | VerticalMeasurement | one |  |
 | Included by | [RockSampleAnalysis.1.0.0](../work-product-component/RockSampleAnalysis.1.0.0.md) | VerticalMeasurement | one |  |
 | Included by | [RockSampleAnalysis.1.1.0](../work-product-component/RockSampleAnalysis.1.1.0.md) | VerticalMeasurement | one |  |
@@ -84,12 +85,6 @@ A location along a wellbore, _usually_ associated with some aspect of the drilli
 | Included by | [Well.1.0.0](../master-data/Well.1.0.0.md) | VerticalMeasurements[].allOf | one |  |
 | Included by | [Well.1.1.0](../master-data/Well.1.1.0.md) | VerticalMeasurements[].allOf | one |  |
 | Included by | [Well.1.2.0](../master-data/Well.1.2.0.md) | VerticalMeasurements[].allOf | one |  |
-| Included by | [WellLog.1.0.0](../work-product-component/WellLog.1.0.0.md) | VerticalMeasurement | one |  |
-| Included by | [WellLog.1.1.0](../work-product-component/WellLog.1.1.0.md) | VerticalMeasurement | one |  |
-| Included by | [WellLog.1.1.0](../work-product-component/WellLog.1.1.0.md) | SeismicReferenceElevation | one |  |
-| Included by | [WellLog.1.2.0](../work-product-component/WellLog.1.2.0.md) | VerticalMeasurement | one |  |
-| Included by | [WellLog.1.2.0](../work-product-component/WellLog.1.2.0.md) | SeismicReferenceElevation | one |  |
-| Included by | [WellPlanningWellbore.1.0.0](../master-data/WellPlanningWellbore.1.0.0.md) | VerticalMeasurement | one |  |
 | Included by | [Wellbore.1.0.0](../master-data/Wellbore.1.0.0.md) | VerticalMeasurements[].allOf | one |  |
 | Included by | [Wellbore.1.1.0](../master-data/Wellbore.1.1.0.md) | VerticalMeasurements[].allOf | one |  |
 | Included by | [Wellbore.1.1.1](../master-data/Wellbore.1.1.1.md) | VerticalMeasurements[].allOf | one |  |
@@ -102,9 +97,15 @@ A location along a wellbore, _usually_ associated with some aspect of the drilli
 | Included by | [WellboreOpening.1.0.0](../master-data/WellboreOpening.1.0.0.md) | VerticalMeasurement | one |  |
 | Included by | [WellboreTrajectory.1.0.0](../work-product-component/WellboreTrajectory.1.0.0.md) | VerticalMeasurement | one |  |
 | Included by | [WellboreTrajectory.1.1.0](../work-product-component/WellboreTrajectory.1.1.0.md) | VerticalMeasurement | one |  |
- 
+| Included by | [WellLog.1.0.0](../work-product-component/WellLog.1.0.0.md) | VerticalMeasurement | one |  |
+| Included by | [WellLog.1.1.0](../work-product-component/WellLog.1.1.0.md) | VerticalMeasurement | one |  |
+| Included by | [WellLog.1.1.0](../work-product-component/WellLog.1.1.0.md) | SeismicReferenceElevation | one |  |
+| Included by | [WellLog.1.2.0](../work-product-component/WellLog.1.2.0.md) | VerticalMeasurement | one |  |
+| Included by | [WellLog.1.2.0](../work-product-component/WellLog.1.2.0.md) | SeismicReferenceElevation | one |  |
+| Included by | [WellPlanningWellbore.1.0.0](../master-data/WellPlanningWellbore.1.0.0.md) | VerticalMeasurement | one |  |
+
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
+
 
 # About the Report
 
@@ -125,9 +126,9 @@ Arrays are indicated in "Cumulative Name" by `[]`.
 
 In some places the schema uses the `oneOf` JSON schema keyword. The array members represent schema options or alternatives. Only one option is realized in a specific record. For the documentation the alternatives are listed in the "Parent Type" column with the `oneOf[n]` label; "n" represents the running number of the option in the `oneOf` array.
 
- 
+
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
+
 # Copyright Notice
 _**Copyright 2022, The Open Group**_ <br/>
 _Licensed under the Apache License, Version 2.0 (the "License"); you may not use this file except in compliance with the License. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0 . Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License._

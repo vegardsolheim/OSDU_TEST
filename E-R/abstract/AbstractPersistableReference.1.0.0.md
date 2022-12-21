@@ -1,9 +1,10 @@
 <a name="TOC"></a>
+
 ### Table of Contents
 
 [[_TOC_]]
 
-# Persistable Reference 
+# Persistable Reference
 So-called persistable reference strings carry a serialized JSON structure simply for convenience of transport; the carrier does not need to understand the internal details. This schema declares the structure of this self-contained reference value payload. PersistableReferences come in various specializations. All variants contain a property "type", which can be used to parse into a specific class. The JSON string-serialized structures are used e.g. in abstract/AbstractMetaItem and in some reference-data entities.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractPersistableReference:1.0.0`
 * Schema status: PUBLISHED
@@ -12,9 +13,9 @@ So-called persistable reference strings carry a serialized JSON structure simply
 * Link to &rarr; [Community Schema Registration Resource AbstractPersistableReference.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//abstract/AbstractPersistableReference.1.0.0.json)
 * Link to worked examples in context &rarr; [Topic: Frame Of Reference](../../Examples/WorkedExamples/FrameOfReference/README.md)
 * Link to worked examples in context &rarr; [Topic: Summary of Geomatics in OSDU Schemas](../../Examples/WorkedExamples/Geomatics/README.md)
- 
+
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
+
 
 # E-R Diagrams Persistable Reference
 
@@ -23,30 +24,30 @@ So-called persistable reference strings carry a serialized JSON structure simply
 
 ![Persistable Reference](../_diagrams/abstract/AbstractPersistableReference.1.0.0.png)
 
- 
+
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
+
 
 ## Persistable Reference Referenced by other Entities
 
 ![Persistable Reference](../_diagrams/abstract/AbstractPersistableReference.1.0.0.ref.png)
 
- 
+
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
+
 
 ## Legend
 
 ![Legend](../_diagrams/Legend.png)
 
- 
+
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
+
 
 # Persistable Reference Properties
 
 ## Table of Persistable Reference Properties (Version 1.0.0)
- 
+
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |type|oneOf[0]|enum string|required|Type of Persistable Reference|The type identifier and discriminator, fixed for a specific type'.|<code>LBC&#124;EBC&#124;CC&#124;ST&#124;CT&#124;AOU&#124;UM&#124;USO&#124;UAD&#124;DTM&#124;DAT&#124;AZR</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|LBC|
@@ -222,9 +223,9 @@ So-called persistable reference strings carry a serialized JSON structure simply
 |timeZone|oneOf[5] dateTime|string|optional|Time Zone|The time zone reference specification. For data in UTC or with UTC offset this is 'UTC' or the serialized Windows TimeZoneInfo.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|Antarctica/South Pole Standard Time;720;(GMT+12:00) Antarctica/South Pole;Antarctica/South Pole Standard Time;Antarctica/South Pole Daylight Time;[10:01:1989;12:31:9999;60;[0;02:00:00;10;1;0;];[0;02:00:00;3;3;0;];];|
 |type|oneOf[6] azimuthReference|enum string|required|Type of Persistable Reference|The type identifier. Fixed to 'AZR'.|<code>AZR</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|AZR|
 |code|oneOf[6] azimuthReference|string|required|Azimuth Reference Code|The azimuth reference code, e.g. TrueNorth, GridNorth, MagneticNorth. Depending on the code other properties required like projected CRS and geo-magnetic model with observation date. Only TrueNorth does not require any additional properties.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|TrueNorth|
- 
+
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
+
 
 # About the Report
 
@@ -245,9 +246,9 @@ Arrays are indicated in "Cumulative Name" by `[]`.
 
 In some places the schema uses the `oneOf` JSON schema keyword. The array members represent schema options or alternatives. Only one option is realized in a specific record. For the documentation the alternatives are listed in the "Parent Type" column with the `oneOf[n]` label; "n" represents the running number of the option in the `oneOf` array.
 
- 
+
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
+
 # Copyright Notice
 _**Copyright 2022, The Open Group**_ <br/>
 _Licensed under the Apache License, Version 2.0 (the "License"); you may not use this file except in compliance with the License. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0 . Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License._

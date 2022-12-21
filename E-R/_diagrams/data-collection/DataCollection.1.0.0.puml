@@ -27,9 +27,5 @@ package "DataCollection Outgoing Relationships View" <<rectangle>>
 class "<size:16>DataCollection</size>" as DataCollection <<DataCollection>>
 class "AnyGroupTypeObject" <<any-group-type>>
 "DataCollection" --> "*" "AnyGroupTypeObject" : "Resources[]"
-
-class "Reference Data Relationships" <<reference-data>> {
-}
-"DataCollection" .up.> "Reference Data Relationships"
 }
 @enduml

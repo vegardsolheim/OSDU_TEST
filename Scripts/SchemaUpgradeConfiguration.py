@@ -203,7 +203,8 @@ class SchemaUpgradeConfiguration(object):
             if group_type := self.__entity_version_to_group_type(target_version):
                 if group_type == Constants.ABSTRACT:
                     return  # the including actual types will be versioned to include new fragment versions
-                path = os.path.join(self.RESOURCE_PATH, group_type, f'{target_version}{Constants.JSON_EXTENSION}')
+                fn = target_version.split(Constants.SEPARATOR_UNESCAPED)[-1]
+                path = os.path.join(self.RESOURCE_PATH, group_type, f'{fn}{Constants.JSON_EXTENSION}')
                 if configuration := JoltConfiguration(source_kind, target_kind).to_json():
                     self.__create_report_item(target_kind, path, configuration)
                     if os.path.exists(path):
@@ -275,23 +276,23 @@ class ReferenceValueUsage(object):
         return all_references
 
     def __scan_dependencies(self, kind: str, reference_data_type: str, prefix: str, dep: dict, all_references: dict):
-        if relations := dep.get('relations'):
+        if relations := dep.get(EntityDependencies.RELATIONS):
             for relation in relations:
                 if kind == '':
                     kind = dep.get(Constants.SYS_KIND)
                 name = relation.get(Constants.NAME, '')
                 typ = relation.get(Constants.TYPE)
-                if typ == 'relation' and \
-                        relation.get('targetGroup', '') == Constants.REFERENCE_DATA_GROUP_TYPE and \
-                        relation.get('targetEntity', '') == reference_data_type and kind and name:
+                if typ == EntityDependencies.RELATION and \
+                        relation.get(EntityDependencies.TARGET_GROUP, '') == Constants.REFERENCE_DATA_GROUP_TYPE and \
+                        relation.get(EntityDependencies.TARGET_ENTITY, '') == reference_data_type and kind and name:
                     self.__augment_usages(kind, name, prefix, all_references)
-                elif typ == 'composition':
-                    n_prefix = self.__composite_name(prefix, name)
+                elif typ == EntityDependencies.COMPOSITION:
+                    n_prefix = self.__cumulative_name(prefix, name)
                     self.__recursive_find_composition_usage(kind, reference_data_type, n_prefix,
                                                             relation, all_references)
 
     def __augment_usages(self, kind: str, name: str, prefix: str, all_references: dict):
-        value = self.__composite_name(prefix, name)
+        value = self.__cumulative_name(prefix, name)
         mode = self.__MODES.get(IndexerHintsReport.get_indexing_mode(kind, value), self.__MODES['object'])
         usages = all_references.get(kind, [])
         found = False
@@ -304,7 +305,7 @@ class ReferenceValueUsage(object):
         all_references[kind] = usages
 
     @staticmethod
-    def __composite_name(prefix: str, name: str) -> str:
+    def __cumulative_name(prefix: str, name: str) -> str:
         result = []
         for part in [prefix, name]:
             if part:
@@ -318,7 +319,8 @@ class ReferenceValueUsage(object):
 
     def __recursive_find_composition_usage(self, kind: str, reference_data_type: str, prefix: str,
                                            relation: dict, all_references: dict):
-        abstract_et = relation.get('targetEntity', '')
+        abstract_et = f'{Constants.ABSTRACT}{Constants.SEPARATOR_UNESCAPED}' \
+                      f'{relation.get(EntityDependencies.TARGET_ENTITY, "")}'
         if other_def := self.__dependencies.get(abstract_et):
             name = other_def.get(Constants.NAME)
             n_prefix = prefix if (name in [Constants.ALL_OF, Constants.ONE_OF, Constants.ANY_OF] or name is None) \

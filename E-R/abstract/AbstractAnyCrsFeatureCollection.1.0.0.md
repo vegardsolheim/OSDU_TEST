@@ -1,9 +1,10 @@
 <a name="TOC"></a>
+
 ### Table of Contents
 
 [[_TOC_]]
 
-# AbstractAnyCrsFeatureCollection 
+# AbstractAnyCrsFeatureCollection
 A schema like GeoJSON FeatureCollection with a non-WGS 84 CRS context; based on https://geojson.org/schema/FeatureCollection.json. Attention: the coordinate order is fixed: Longitude/Easting/Westing/X first, followed by Latitude/Northing/Southing/Y, optionally height as third coordinate.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractAnyCrsFeatureCollection:1.0.0`
 * Schema status: PUBLISHED
@@ -14,9 +15,9 @@ A schema like GeoJSON FeatureCollection with a non-WGS 84 CRS context; based on 
 * Link to &rarr; [Community Schema Registration Resource AbstractAnyCrsFeatureCollection.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//abstract/AbstractAnyCrsFeatureCollection.1.0.0.json)
 * Link to worked examples in context &rarr; [Topic: Frame Of Reference](../../Examples/WorkedExamples/FrameOfReference/README.md)
 * Link to worked examples in context &rarr; [Topic: Summary of Geomatics in OSDU Schemas](../../Examples/WorkedExamples/Geomatics/README.md)
- 
+
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
+
 
 # E-R Diagrams AbstractAnyCrsFeatureCollection
 
@@ -25,30 +26,30 @@ A schema like GeoJSON FeatureCollection with a non-WGS 84 CRS context; based on 
 
 ![AbstractAnyCrsFeatureCollection](../_diagrams/abstract/AbstractAnyCrsFeatureCollection.1.0.0.png)
 
- 
+
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
+
 
 ## AbstractAnyCrsFeatureCollection Referenced by other Entities
 
 ![AbstractAnyCrsFeatureCollection](../_diagrams/abstract/AbstractAnyCrsFeatureCollection.1.0.0.ref.png)
 
- 
+
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
+
 
 ## Legend
 
 ![Legend](../_diagrams/Legend.png)
 
- 
+
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
+
 
 # AbstractAnyCrsFeatureCollection Properties
 
 ## 1. Table of AbstractAnyCrsFeatureCollection Properties (Version 1.0.0)
- 
+
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |type| |enum string|required|Type|(No description)|<code>AnyCrsFeatureCollection</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|AnyCrsFeatureCollection|
@@ -60,9 +61,9 @@ A schema like GeoJSON FeatureCollection with a non-WGS 84 CRS context; based on 
 |_features[]_| |_object_|_required_|_AnyCrsGeoJSON Feature_|_-_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_object (default)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |features[].type| |enum string|required|Type|(No description)|<code>AnyCrsFeature</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|AnyCrsFeature|
 |features[].properties|oneOf[1]|object|required|Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
- 
+
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
+
 
 ## 2. Table of AbstractAnyCrsFeatureCollection Data Properties, Section AnyCrsGeoJSON Point
 
@@ -72,9 +73,9 @@ A schema like GeoJSON FeatureCollection with a non-WGS 84 CRS context; based on 
 |features[].geometry.type|oneOf[1]|enum string|required|Type|(No description)|<code>AnyCrsPoint</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|AnyCrsPoint|
 |features[].geometry.coordinates[]|oneOf[1]|number|required|Coordinates|-|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |features[].geometry.bbox[]|oneOf[1]|number|optional|Bbox|-|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
- 
+
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
+
 
 ## 3. Table of AbstractAnyCrsFeatureCollection Data Properties, Section AnyCrsGeoJSON LineString
 
@@ -84,9 +85,9 @@ A schema like GeoJSON FeatureCollection with a non-WGS 84 CRS context; based on 
 |features[].geometry.type|oneOf[2]|enum string|required|Type|(No description)|<code>AnyCrsLineString</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|AnyCrsLineString|
 |features[].geometry.coordinates[][]|oneOf[2]|number|required|Coordinates|-|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |features[].geometry.bbox[]|oneOf[2]|number|optional|Bbox|-|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
- 
+
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
+
 
 ## 4. Table of AbstractAnyCrsFeatureCollection Data Properties, Section AnyCrsGeoJSON Polygon
 
@@ -96,9 +97,9 @@ A schema like GeoJSON FeatureCollection with a non-WGS 84 CRS context; based on 
 |features[].geometry.type|oneOf[3]|enum string|required|Type|(No description)|<code>AnyCrsPolygon</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|AnyCrsPolygon|
 |features[].geometry.coordinates[][][]|oneOf[3]|number|required|Coordinates|-|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |features[].geometry.bbox[]|oneOf[3]|number|optional|Bbox|-|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
- 
+
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
+
 
 ## 5. Table of AbstractAnyCrsFeatureCollection Data Properties, Section AnyCrsGeoJSON MultiPoint
 
@@ -108,9 +109,9 @@ A schema like GeoJSON FeatureCollection with a non-WGS 84 CRS context; based on 
 |features[].geometry.type|oneOf[4]|enum string|required|Type|(No description)|<code>AnyCrsMultiPoint</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|AnyCrsMultiPoint|
 |features[].geometry.coordinates[][]|oneOf[4]|number|required|Coordinates|-|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |features[].geometry.bbox[]|oneOf[4]|number|optional|Bbox|-|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
- 
+
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
+
 
 ## 6. Table of AbstractAnyCrsFeatureCollection Data Properties, Section AnyCrsGeoJSON MultiLineString
 
@@ -120,9 +121,9 @@ A schema like GeoJSON FeatureCollection with a non-WGS 84 CRS context; based on 
 |features[].geometry.type|oneOf[5]|enum string|required|Type|(No description)|<code>AnyCrsMultiLineString</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|AnyCrsMultiLineString|
 |features[].geometry.coordinates[][][]|oneOf[5]|number|required|Coordinates|-|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |features[].geometry.bbox[]|oneOf[5]|number|optional|Bbox|-|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
- 
+
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
+
 
 ## 7. Table of AbstractAnyCrsFeatureCollection Data Properties, Section AnyCrsGeoJSON MultiPolygon
 
@@ -132,9 +133,9 @@ A schema like GeoJSON FeatureCollection with a non-WGS 84 CRS context; based on 
 |features[].geometry.type|oneOf[6]|enum string|required|Type|(No description)|<code>AnyCrsMultiPolygon</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|AnyCrsMultiPolygon|
 |features[].geometry.coordinates[][][][]|oneOf[6]|number|required|Coordinates|-|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |features[].geometry.bbox[]|oneOf[6]|number|optional|Bbox|-|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
- 
+
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
+
 
 ## 8. Table of AbstractAnyCrsFeatureCollection Data Properties, Section AnyCrsGeoJSON GeometryCollection
 
@@ -142,9 +143,9 @@ A schema like GeoJSON FeatureCollection with a non-WGS 84 CRS context; based on 
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_features[].geometry_|_oneOf[7]_|_object_|_required_|_AnyCrsGeoJSON GeometryCollection_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |features[].geometry.type|oneOf[7]|enum string|required|Type|(No description)|<code>AnyCrsGeometryCollection</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|AnyCrsGeometryCollection|
- 
+
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
+
 
 ## 9. Table of AbstractAnyCrsFeatureCollection Data Properties, Section AnyCrsGeoJSON Point
 
@@ -154,9 +155,9 @@ A schema like GeoJSON FeatureCollection with a non-WGS 84 CRS context; based on 
 |features[].geometry.geometries[].type|oneOf[7] oneOf[0]|enum string|required|Type|(No description)|<code>AnyCrsPoint</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|AnyCrsPoint|
 |features[].geometry.geometries[].coordinates[]|oneOf[7] oneOf[0]|number|required|Coordinates|-|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |features[].geometry.geometries[].bbox[]|oneOf[7] oneOf[0]|number|optional|Bbox|-|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
- 
+
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
+
 
 ## 10. Table of AbstractAnyCrsFeatureCollection Data Properties, Section AnyCrsGeoJSON LineString
 
@@ -166,9 +167,9 @@ A schema like GeoJSON FeatureCollection with a non-WGS 84 CRS context; based on 
 |features[].geometry.geometries[].type|oneOf[7] oneOf[1]|enum string|required|Type|(No description)|<code>AnyCrsLineString</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|AnyCrsLineString|
 |features[].geometry.geometries[].coordinates[][]|oneOf[7] oneOf[1]|number|required|Coordinates|-|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |features[].geometry.geometries[].bbox[]|oneOf[7] oneOf[1]|number|optional|Bbox|-|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
- 
+
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
+
 
 ## 11. Table of AbstractAnyCrsFeatureCollection Data Properties, Section AnyCrsGeoJSON Polygon
 
@@ -178,9 +179,9 @@ A schema like GeoJSON FeatureCollection with a non-WGS 84 CRS context; based on 
 |features[].geometry.geometries[].type|oneOf[7] oneOf[2]|enum string|required|Type|(No description)|<code>AnyCrsPolygon</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|AnyCrsPolygon|
 |features[].geometry.geometries[].coordinates[][][]|oneOf[7] oneOf[2]|number|required|Coordinates|-|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |features[].geometry.geometries[].bbox[]|oneOf[7] oneOf[2]|number|optional|Bbox|-|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
- 
+
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
+
 
 ## 12. Table of AbstractAnyCrsFeatureCollection Data Properties, Section AnyCrsGeoJSON MultiPoint
 
@@ -190,9 +191,9 @@ A schema like GeoJSON FeatureCollection with a non-WGS 84 CRS context; based on 
 |features[].geometry.geometries[].type|oneOf[7] oneOf[3]|enum string|required|Type|(No description)|<code>AnyCrsMultiPoint</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|AnyCrsMultiPoint|
 |features[].geometry.geometries[].coordinates[][]|oneOf[7] oneOf[3]|number|required|Coordinates|-|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |features[].geometry.geometries[].bbox[]|oneOf[7] oneOf[3]|number|optional|Bbox|-|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
- 
+
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
+
 
 ## 13. Table of AbstractAnyCrsFeatureCollection Data Properties, Section AnyCrsGeoJSON MultiLineString
 
@@ -202,9 +203,9 @@ A schema like GeoJSON FeatureCollection with a non-WGS 84 CRS context; based on 
 |features[].geometry.geometries[].type|oneOf[7] oneOf[4]|enum string|required|Type|(No description)|<code>AnyCrsMultiLineString</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|AnyCrsMultiLineString|
 |features[].geometry.geometries[].coordinates[][][]|oneOf[7] oneOf[4]|number|required|Coordinates|-|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |features[].geometry.geometries[].bbox[]|oneOf[7] oneOf[4]|number|optional|Bbox|-|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
- 
+
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
+
 
 ## 14. Table of AbstractAnyCrsFeatureCollection Data Properties, Section AnyCrsGeoJSON MultiPolygon
 
@@ -217,18 +218,18 @@ A schema like GeoJSON FeatureCollection with a non-WGS 84 CRS context; based on 
 |features[].geometry.bbox[]|oneOf[7]|number|optional|Bbox|-|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |features[].bbox[]| |number|optional|Bbox|-|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |bbox[]| |number|optional|Bbox|-|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
- 
+
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
+
 
 # AbstractAnyCrsFeatureCollection.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Included by | [AbstractSpatialLocation.1.0.0](AbstractSpatialLocation.1.0.0.md) | AsIngestedCoordinates | one |  |
- 
+
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
+
 
 # About the Report
 
@@ -249,9 +250,9 @@ Arrays are indicated in "Cumulative Name" by `[]`.
 
 In some places the schema uses the `oneOf` JSON schema keyword. The array members represent schema options or alternatives. Only one option is realized in a specific record. For the documentation the alternatives are listed in the "Parent Type" column with the `oneOf[n]` label; "n" represents the running number of the option in the `oneOf` array.
 
- 
+
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
+
 # Copyright Notice
 _**Copyright 2022, The Open Group**_ <br/>
 _Licensed under the Apache License, Version 2.0 (the "License"); you may not use this file except in compliance with the License. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0 . Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License._

@@ -775,7 +775,7 @@ class OsduProposalTemplate(object):
         ws.freeze_panes(1, 2)
         for key, value in fragments.fragments.items():
             row += 1
-            ws.write(row, 0, key, self.r_row_std)
+            ws.write(row, 0, key.split(Constants.SEPARATOR_UNESCAPED)[-1], self.r_row_std)
             for c_key, v in value.items():
                 if col := col_lut.get(c_key):
                     ws.write(row, col, v, self.r_row_std)

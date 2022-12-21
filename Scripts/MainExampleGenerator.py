@@ -76,7 +76,7 @@ class MainExampleGenerator(object):
         if arguments.v is None and arguments.e is None:
             we = WorkedExamples()
             all_jsons = we.get_jsons_to_validate()
-            all_entities = self.__all_entities()
+            all_entities = self.__all_example_entities()
             Progress.EXAMPLES_RANGE = len(all_entities) + len(all_jsons)
             for file in all_jsons:
                 if arguments.file:
@@ -360,19 +360,24 @@ class MainExampleGenerator(object):
         return result
 
     @staticmethod
-    def __all_entities():
+    def __all_example_entities():
         paths = Utility.find_files(Constants.GENERATED_FOLDER, Constants.SCHEMA_ROOT)  # all .json
         entities = []
         for path in paths:
             schema = Utility.load_json(path)
-            if isinstance(schema, dict):
-                if schema.get(Constants.PROPERTIES, {}).get(Constants.SYS_ID) is not None:
-                    entities.append(path)
-                else:
-                    kind = schema.get(Constants.X_SCHEMA_SOURCE, '')
-                    if kind.startswith('osdu:wks:Manifest'):
-                        entities.append(path)
+            if isinstance(schema, dict) and \
+                    schema.get(Constants.PROPERTIES, {}).get(Constants.SYS_ID) is not None or \
+                    MainExampleGenerator.__other_example_candidate(schema.get(Constants.X_SCHEMA_SOURCE, '')):
+                entities.append(path)
         return sorted(entities)
+
+    @staticmethod
+    def __other_example_candidate(kind: str) -> bool:
+        parts = kind.split(':')
+        if len(parts) != 4:
+            return False
+        gt = parts[2].split(Constants.SEPARATOR_UNESCAPED)[0]
+        return gt in Constants.EXCEPTIONAL_GROUP_TYPES
 
     @staticmethod
     def __selected_entities(csv: str) -> list:

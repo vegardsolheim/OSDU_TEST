@@ -13,6 +13,7 @@ from Scripts.BreakingChangeDetection import BreakingChangeDetection
 from Scripts.SemanticVersionComparison import SemanticVersionComparison
 from Scripts.SchemaInfo import SchemaInfo
 from Scripts.ProposalSheet import ProposalSheet
+from Scripts.EntityInfo import EntityInfo
 
 
 class ChangeReport(object):
@@ -39,6 +40,7 @@ class ChangeReport(object):
         return os.path.join(Constants.SCHEMA_ROOT, *path_parts)
 
     def __init__(self, dependencies: dict):
+        self.home_group_type = ''  # the 'folder' of the current schema
         self.last_upd = ''
         SchemaInfo.reset()
         SchemaInfo.load_schema_status_dictionary()
@@ -146,7 +148,7 @@ class ChangeReport(object):
         if kind in self.baseline_schemas:
             bls = Utility.load_json(self.baseline_schemas[kind])
             if isinstance(bls, dict):
-                status = bls.get('schemaInfo', dict()).get('status', status)
+                status = bls.get('schemaInfo', {}).get('status', status)
         return status
 
     @staticmethod
@@ -188,6 +190,7 @@ class ChangeReport(object):
             text_file.writelines(''.join(content))
 
     def __analyse(self, kind: str, schema: dict) -> str:
+        self.home_group_type = EntityInfo.from_kind(kind).group_type
         b_schema = Utility.load_json(self.baseline_schemas[kind])
         self.__swap_file_with_kind_reference(schema)
         a_as_str = json.dumps(schema)
@@ -212,7 +215,11 @@ class ChangeReport(object):
         if isinstance(schema, dict):
             for key, val in schema.items():
                 if key == Constants.D_REF:
-                    dep = self.dependencies.get(val.split('/')[-1].replace(Constants.JSON_EXTENSION, ''))
+                    gt = os.path.basename(os.path.dirname(val))
+                    if not gt:
+                        gt = self.home_group_type
+                    entity_version = os.path.basename(os.path.splitext(val)[0])
+                    dep = self.dependencies.get(f'{gt}{Constants.SEPARATOR_UNESCAPED}{entity_version}')
                     if dep is not None:
                         schema[key] = dep[Constants.SYS_KIND]
                 elif isinstance(val, (list, dict)):

@@ -29,9 +29,5 @@ class "GeoPoliticalEntity" <<master-data>>
 "WellPlanningWell" --> "1" "GeoPoliticalEntity" : "BlockID"
 class "Well" <<master-data>>
 "WellPlanningWell" --> "1" "Well" : "WellID"
-
-class "Reference Data Relationships" <<reference-data>> {
-}
-"WellPlanningWell" .up.> "Reference Data Relationships"
 }
 @enduml

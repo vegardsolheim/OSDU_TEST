@@ -18,6 +18,8 @@ from Scripts.MigrationGuideInventory import MigrationGuideInventory
 from Scripts.WorkedExamples import WorkedExamples
 from Scripts.SchemaInfo import SchemaInfo
 from Scripts.ErDiagram import SimpleErDiagram, ErDefinition
+from Scripts.EntityInfo import EntityInfo
+from Scripts.LocalRepo import LocalRepo
 
 
 class ErAnalyzerArguments(object):
@@ -66,6 +68,7 @@ class ErAnalyzer(object):
             arguments = ErAnalyzerArguments()
         ProposalInventory.reset()
         EntityDependencies.reset()  # force Re-load
+        Report.COMMUNITY_LINK = LocalRepo().branch_name == 'master'  # Proposal links from community to member GitLab
         e_dep = EntityDependencies()
         self.dependency_file = e_dep.ENTITY_DEPENDENCIES_PATH
         self.entity_dependencies = e_dep.ENTITY_DEPENDENCIES
@@ -82,7 +85,7 @@ class ErAnalyzer(object):
             self.skip_filter = re.compile('.+Type')  # drop all entities with Type in the name
         self.do_all = arguments.e is None
         entities = self.__all_entities() if self.do_all else arguments.e.split(',')
-        Progress.DOCUMENTATION_RANGE = 2 * len(entities)
+        Progress.DOCUMENTATIONS_RANGE = 2 * len(entities)
         # round 1, make e-r puml
         self.__create_e_r_diagrams(entities)
         self.__create_reports(entities)
@@ -124,7 +127,7 @@ class ErAnalyzer(object):
             do_reporting = Report.ENTITY_TYPE_TO_MD.re_run_flag and count < 2
             if do_reporting:
                 Logger.report(report_spelling=False)
-                Progress.DOCUMENTATION_RANGE += len(entities)
+                Progress.DOCUMENTATIONS_RANGE += len(entities)
                 count += 1  # emergency break
         Report.create_e_r_readme()
 
@@ -133,7 +136,7 @@ class ErAnalyzer(object):
         paths = Utility.find_files(Constants.GENERATED_FOLDER, Constants.SCHEMA_ROOT)  # all .json
         entities = []
         for path in paths:
-            entity = os.path.basename(path).replace(Constants.JSON_EXTENSION, '')
-            if not Constants.skip_this(entity):
-                entities.append(entity)
+            if not Constants.skip_this(os.path.splitext(os.path.basename(path))[0]):
+                ei = EntityInfo.from_path(path)
+                entities.append(ei.entity_version())
         return sorted(entities)
