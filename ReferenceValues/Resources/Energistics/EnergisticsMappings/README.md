@@ -3,8 +3,8 @@
 The original source is taken from https://www.energistics.org/energistics-unit-of-measure-standard/.
 
 The `Map_*` xml files have been converted to JSON and placed in sub-folders
-* [UQ-Mappings](./UQ-Mappings) for `UnitQuantity`, and
-* [UoM-Mappings](./UoM-Mappings) for `UnitQuantity`.
+* [UQ-Mappings](UQ-Mappings) for `UnitQuantity`, and
+* [UoM-Mappings](UoM-Mappings) for `UnitQuantity`.
 
 The mappings - where the state declared as `identical` - will be added as NameAliases members for the `UnitQuantity` and `UnitOfMeasure` records.
 

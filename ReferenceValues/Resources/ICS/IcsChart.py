@@ -2,8 +2,7 @@ import json
 import os
 import csv
 import re
-from typing import Tuple
-from ManifestGenerator import Constants, ReferenceCatalogs
+from ReferenceValues.ManifestGenerator import Constants
 
 
 class IcsChart(object):

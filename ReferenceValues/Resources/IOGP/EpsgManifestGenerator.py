@@ -1998,7 +1998,7 @@ class EpsgManifestGenerator(object):
                     name = wkt.split(',')[0].split('"')[1].strip('\\')
                     auth_code = PersistableReference.AuthorityCode(authority, code)
                     pr = PersistableReference.SingleCT(name, PersistableReference.SingleCTType.ST, wkt,
-                                                           auth_code, self.PR_VERSION)
+                                                       auth_code, self.PR_VERSION)
         if pr:
             return json.dumps(pr.to_dict(), sort_keys=True, separators=(',', ':'))
         return None

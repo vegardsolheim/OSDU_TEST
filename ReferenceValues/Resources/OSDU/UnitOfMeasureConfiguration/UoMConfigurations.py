@@ -9,7 +9,7 @@ import json
 from git import Repo
 from typing import Union, Tuple
 from openpyxl.worksheet.worksheet import Worksheet
-from Resources.OSDU.UnitOfMeasureConfiguration.UnitOfMeasureConfigurationData import UnitOfMeasureConfigurationData, \
+from UnitOfMeasureConfigurationData import UnitOfMeasureConfigurationData, \
     Configuration, AbstractPropertyType
 
 

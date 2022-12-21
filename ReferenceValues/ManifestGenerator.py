@@ -1417,7 +1417,7 @@ class ManifestGenerator(object):
         ReferenceCatalogs()
         if arguments.report_community is not None:
             community_folder = arguments.report_community if arguments.report_community.endswith(
-                'ReferenceValues') else os.path.join(arguments.report_community, 'ReferenceValues')
+                'ReferenceValues') else os.path.join(arguments.report_community, '')
             community = ReferenceCatalogs(community_folder)
             community.scan_and_compare()
             return

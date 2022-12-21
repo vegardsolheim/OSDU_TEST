@@ -32,7 +32,7 @@ are moved prior to preparing a merge request.
 ### ChangeLogs Folder
 
 This folder contains the change documentation organised by OSDU platform milestones, e.g. M7, M9, M10. The entry point
-is the [ChangeLogs/README.md](./ChangeLogs/README.md).
+is the [ChangeLogs/README.md](ChangeLogs/README.md).
 
 [Back to TOC](#TOC)
 
@@ -95,12 +95,12 @@ names like enumerations. In other cases the schema may express relationships to 
 relationships are built into the schema.
 
 Reference value type declarations, specifically the OSDU Governance mode, are defined in the schema and then published
-into the [type/Type.1.0.0.Manifests](./Manifests/type/Type.1.0.0.Manifests.json) - each time
+into the [type/Type.1.0.0.Manifests](Manifests/type/Type.1.0.0.Manifests.json) - each time
 the [OsduSchemaComposer](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/blob/master/_doc/OsduSchemaComposer.md)
 is run. The OsduSchemaComposer also manages interdependencies, which allows the manifest generation to figure out the
 ingestion sequence and which types have to be merged due to interdependencies. This resource is made available to the
 reference-values repository
-as [ReferenceValueTypeDependencies.json](./Manifests/reference-data/ReferenceValueTypeDependencies.json)
+as [ReferenceValueTypeDependencies.json](Manifests/reference-data/ReferenceValueTypeDependencies.json)
 
 The [schema](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/tree/master)
 repository contains the Python script `ErAnalyzer.py`, which offers the command line option `-ref_val_workbooks`; with
@@ -116,7 +116,7 @@ be added using `git`, of course.
 
 The [schema documentation](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/blob/master/E-R/README.md)
 include the reference values (or at least up to 100 example values) in a tabular form as declared in the manifests
-located in [Manifests/reference-data](./Manifests/reference-data) folder. This is to make the schema documentation more
+located in [Manifests/reference-data](Manifests/reference-data) folder. This is to make the schema documentation more
 relevant for data architects and developers.
 
 [Back to TOC](#TOC)
@@ -171,8 +171,8 @@ Typically, the `ManifestGenerator` is executed at least twice in the editing pro
 3. If no spelling mistakes or other errors are reported, **_commit_** the changed Excel workbooks.
 4. Re-run `python ManifestGenerator.py -r "Value1Type.1.0.0.xlsx,Value2Type.1.0.0.xlsx"`, which will put the correct
    commit SHA into the `Source` properties of any added/updated records. This will also update
-   the [Manifests/README.md](./Manifests/README.md) report.
-5. If the [Manifests/README.md](./Manifests/README.md)  does not contain any uncommitted workbooks and does not contain
+   the [Manifests/README.md](Manifests/README.md) report.
+5. If the [Manifests/README.md](Manifests/README.md)  does not contain any uncommitted workbooks and does not contain
    any manifests in the Missing Governance folder - the commits can be pushed to the branch.
 
 [Back to TOC](#TOC)
@@ -242,7 +242,7 @@ date. Example
 }
 ```
 
-The milestone reference date can be found in the [Manifests/README.md](./Manifests/README.md) as in this example
+The milestone reference date can be found in the [Manifests/README.md](Manifests/README.md) as in this example
 statement above the main table:
 
 > **Youngest commit date for all manifests: 2021-12-10T07:42:03+00:00 UTC**

@@ -2,7 +2,7 @@
 /venv/
 
 /CompareToArea/
-Compare.py
+ReferenceValues/Compare.py
 .sha.dictionary.json
 
 # PyCharm/IntellIJ
@@ -15,9 +15,9 @@ Compare.py
 ~$*
 
 # Spelling mistakes?
-/Resources/osdu-spelling-error-report.txt
-/Resources/osdu-spelling.new.dictionary
+/ReferenceValues/Resources/osdu-spelling-error-report.txt
+/ReferenceValues/Resources/osdu-spelling.new.dictionary
 
 
 # local cache for http reponses
-/Resources/IOGP/.http_cache/
+/ReferenceValues/Resources/IOGP/.http_cache/
