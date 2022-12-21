@@ -1,0 +1,11 @@
+{
+  "{{NAMESPACE}}:reference-data--VerticalMeasurementPath:ELEV:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--VerticalMeasurementPath:TrueVerticalHeight:"
+  },
+  "{{NAMESPACE}}:reference-data--VerticalMeasurementPath:MD:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--VerticalMeasurementPath:MeasuredDepth:"
+  },
+  "{{NAMESPACE}}:reference-data--VerticalMeasurementPath:TVD:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--VerticalMeasurementPath:TrueVerticalDepth:"
+  }
+}

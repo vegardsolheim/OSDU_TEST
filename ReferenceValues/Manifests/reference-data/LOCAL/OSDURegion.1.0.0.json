@@ -1,0 +1,113 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--OSDURegion:AWSEastUSA",
+      "kind": "osdu:wks:reference-data--OSDURegion:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "AWSEastUSA",
+        "Description": "Amazon Web Services - Region for East USA (Ohio)",
+        "Code": "AWSEastUSA",
+        "Source": "Workbook Published/OSDURegion.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--OSDURegion:AWSEuropeMilano",
+      "kind": "osdu:wks:reference-data--OSDURegion:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "AWSEuropeMilano",
+        "Description": "Amazon Web Services - European Region for Milano area",
+        "Code": "AWSEuropeMilano",
+        "Source": "Workbook Published/OSDURegion.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--OSDURegion:AzureNorthEurope",
+      "kind": "osdu:wks:reference-data--OSDURegion:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "AzureNorthEurope",
+        "Description": "Microsoft Azure region for Northern Europe",
+        "Code": "AzureNorthEurope",
+        "Source": "Workbook Published/OSDURegion.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--OSDURegion:AzureAustralia",
+      "kind": "osdu:wks:reference-data--OSDURegion:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "AzureAustralia",
+        "Description": "Microsoft Azure region for Australia",
+        "Code": "AzureAustralia",
+        "Source": "Workbook Published/OSDURegion.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
+      }
+    }
+  ]
+}

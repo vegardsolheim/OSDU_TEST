@@ -1,0 +1,115 @@
+{
+  "CurrencyCodes": [
+    "ARS",
+    "AUD",
+    "BRL",
+    "CAD",
+    "DKK",
+    "EUR",
+    "GBP",
+    "NOK",
+    "RUB",
+    "USD"
+  ],
+  "CostQuantities": {
+    "cost": {
+      "Code": "cost",
+      "Name": "cost in {cur}",
+      "AliasName_1": "Cost",
+      "AliasNameTypeID_1": "DisplayName",
+      "DefinitionOrganisationID_1": "OSDU",
+      "UnitDimension": "cost",
+      "Ancestry": "cost",
+      "ParentUnitQuantity": "cost",
+        "BaseForConversion": "{cur}"
+    },
+    "cost per volume": {
+      "Code": "cost per volume",
+      "Name": "cost in {cur} per volume",
+      "AliasName_1": "Volumetric Cost",
+      "AliasNameTypeID_1": "DisplayName",
+      "DefinitionOrganisationID_1": "OSDU",
+      "UnitDimension": "cost/L3",
+      "Ancestry": "cost/L3",
+      "ParentUnitQuantity": "cost/L3",
+      "BaseForConversion": "{cur}/m3"
+    },
+    "cost per standard volume": {
+      "Code": "cost per standard volume",
+      "Name": "cost in {cur} per standard volume",
+      "AliasName_1": "Cost per Standard Volume",
+      "AliasNameTypeID_1": "DisplayName",
+      "DefinitionOrganisationID_1": "OSDU",
+      "UnitDimension": "cost/L3",
+      "Ancestry": "cost/L3",
+      "ParentUnitQuantity": "cost/L3",
+      "BaseForConversion": "{cur}/m3[@15degC,1atm]"
+    },
+    "(cost per volume) per time": {
+      "Code": "(cost per volume) per time",
+      "Name": "(cost in {cur} per volume) per time",
+      "AliasName_1": "Volumetric Cost per Time",
+      "AliasNameTypeID_1": "DisplayName",
+      "DefinitionOrganisationID_1": "OSDU",
+      "UnitDimension": "cost/L3T",
+      "Ancestry": "cost/L3T",
+      "ParentUnitQuantity": "cost/L3T",
+      "BaseForConversion": "{cur}/(m3.s)"
+    },
+    "cost per energy": {
+      "Code": "cost per energy",
+      "Name": "cost in {cur} per energy",
+      "AliasName_1": "Energy Cost",
+      "AliasNameTypeID_1": "DisplayName",
+      "DefinitionOrganisationID_1": "OSDU",
+      "UnitDimension": "costT2/L2M",
+      "Ancestry": "costT2/L2M",
+      "ParentUnitQuantity": "costT2/L2M",
+      "BaseForConversion": "{cur}/J"
+    },
+    "cost per time": {
+      "Code": "cost per time",
+      "Name": "cost in {cur} per time",
+      "AliasName_1": "Cost per Time",
+      "AliasNameTypeID_1": "DisplayName",
+      "DefinitionOrganisationID_1": "OSDU",
+      "UnitDimension": "cost/T",
+      "Ancestry": "cost/T",
+      "ParentUnitQuantity": "cost/T",
+      "BaseForConversion": "{cur}/s"
+    },
+    "cost per length": {
+      "Code": "cost per length",
+      "Name": "cost in {cur} per length",
+      "AliasName_1": "Cost per Length",
+      "AliasNameTypeID_1": "DisplayName",
+      "DefinitionOrganisationID_1": "OSDU",
+      "UnitDimension": "cost/L",
+      "Ancestry": "cost/L",
+      "ParentUnitQuantity": "cost/L",
+      "BaseForConversion": "{cur}/m"
+    },
+    "cost per power": {
+      "Code": "cost per power",
+      "Name": "cost in {cur} per power",
+      "AliasName_1": "Power Cost",
+      "AliasNameTypeID_1": "DisplayName",
+      "DefinitionOrganisationID_1": "OSDU",
+      "UnitDimension": "costT3/L2M",
+      "Ancestry": "costT3/L2M",
+      "ParentUnitQuantity": "costT3/L2M",
+      "BaseForConversion": "{cur}/W"
+    },
+    "cost per mass": {
+      "Code": "cost per mass",
+      "Name": "cost in {cur} per mass",
+      "AliasName_1": "Cost per Mass",
+      "AliasNameTypeID_1": "DisplayName",
+      "DefinitionOrganisationID_1": "OSDU",
+      "UnitDimension": "cost/M",
+      "Ancestry": "cost/M",
+      "ParentUnitQuantity": "cost/M",
+      "BaseForConversion": "{cur}/kg"
+    }
+  }
+}

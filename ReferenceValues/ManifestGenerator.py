@@ -1,0 +1,2294 @@
+import contextlib
+import copy
+import sys
+import datetime
+from datetime import timezone
+import pytz
+import json
+import os
+import openpyxl
+import re
+import pathlib
+import urllib
+import fnmatch
+import argparse
+import warnings
+from Resources.OSDU.UnitOfMeasureConfiguration.UoMConfigurations import UoMConfigurations
+from typing import Union, Tuple
+
+from git import Repo
+# noinspection PyPackageRequirements
+from spellchecker import SpellChecker  # this is weird but the package is called pyspellchecker in requirements.txt
+
+
+class Constants(object):
+    COMMIT = 'commit'
+    DATE = 'date'
+    DATA_SOURCE = 'Source'
+    DATA_SOURCE_FMT = 'Workbook {}; commit SHA {}.'
+    COMMIT_DATE = 'CommitDate'
+    SHA = 'sha'
+    BRANCH = 'branch'
+    SHA_DICT = 'sha_dictionary'
+    PATH = 'path'
+    MANIFEST = 'manifest'
+    NO_OF_RECORDS = 'numberOfRecords'
+    # relevant folders
+    AUTHORING = 'Authoring'
+    PUBLISHED = 'Published'
+    MANIFESTS = 'Manifests'
+    RESOURCES = 'Resources'
+    CHANGE_LOGS = 'ChangeLogs'
+    COMPARE_TO_AREA = 'CompareToArea'
+    ROOT = os.path.abspath(os.path.dirname(__file__))
+    MANIFEST_KIND = 'osdu:wks:Manifest:1.0.0'  # the schema version of the Manifest
+    REFERENCE_DATA = 'ReferenceData'
+    REF_DATA = 'reference-data'
+    README = 'README.md'
+    JSON = '.json'
+    UNPACK_JSON = 'UNPACK_JSON:'
+    DEPENDENCIES = 'ReferenceValueTypeDependencies'
+    INGESTION = 'IngestionSequence'
+    TO_ORDER = 'ManifestsToBeInternallyOrdered'
+    # dictionary
+    DICTIONARY_EXT = '.dictionary'
+    DICTIONARY = 'osdu-spelling' + DICTIONARY_EXT
+    DICTIONARY_NEW_WORDS_EXT = '.new' + DICTIONARY_EXT
+    SPELLING_ERROR_REPORT = 'osdu-spelling-error-report.txt'
+    # schema symbols
+    ARRAY = '[]'
+    NESTED = '.'
+    GROUP_TYPE_SEPARATOR = '--'
+    ARRAY_LIST_SEPARATOR = '|'
+    GOV_CODES = ['FIXED', 'OPEN', 'LOCAL']
+    # constants to be replaced
+    SRN_NAMESPACE_PREFIX = '{{NAMESPACE}}'
+    SRN_NAMESPACE_PREFIX_VALUE = SRN_NAMESPACE_PREFIX
+    SCHEMA_AUTHORITY_SOURCE = 'osdu:wks'
+    SCHEMA_AUTHORITY_SOURCE_VALUE = SCHEMA_AUTHORITY_SOURCE
+    DATA_OWNERS_GROUP = '{{DATA_OWNERS_GROUP}}'
+    DATA_OWNERS_GROUP_VALUE = DATA_OWNERS_GROUP
+    DATA_VIEWERS_GROUP = '{{DATA_VIEWERS_GROUP}}'
+    DATA_VIEWERS_GROUP_VALUE = DATA_VIEWERS_GROUP
+    ISO_3166_ALPHA_2_CODE = '{{ISO_3166_ALPHA_2_CODE}}'
+    ISO_3166_ALPHA_2_CODE_VALUE = ISO_3166_ALPHA_2_CODE
+    LEGAL_TAG = '{{LEGAL_TAG}}'
+    LEGAL_TAG_VALUE = LEGAL_TAG
+    TAGS_TO_SWAP = [SRN_NAMESPACE_PREFIX, SCHEMA_AUTHORITY_SOURCE, DATA_OWNERS_GROUP, DATA_VIEWERS_GROUP,
+                    ISO_3166_ALPHA_2_CODE, LEGAL_TAG]
+    VALUES_FOR_TAGS = []
+    META_KEY = 'meta[]'
+    # composed, fixed values
+    ACL = {'owners': [DATA_OWNERS_GROUP], 'viewers': [DATA_VIEWERS_GROUP]}
+    LEGAL = {'legaltags': [LEGAL_TAG], 'otherRelevantDataCountries': [ISO_3166_ALPHA_2_CODE]}
+    UTF8 = 'utf-8'
+    # exclusions
+    EXCLUDED_COLUMNS = ['Action', 'Comment (COMPANY: insert comment)', 'State', '(COMMENTS: insert comment)',
+                        META_KEY]
+    OSDU_CRS_CT_CATALOG_XLS = 'CRS_CT_EBCRS_list_OSDU.xlsx'
+    EXCEPTION_WORKBOOKS = ['UnitOfMeasureConfiguration.1.0.0.xlsx']
+    UOM_CONFIG = EXCEPTION_WORKBOOKS[0]
+    EXCLUDED_WORKBOOKS = ['Validation.1.0.0.xlsx', 'Issues-' + OSDU_CRS_CT_CATALOG_XLS, *EXCEPTION_WORKBOOKS]
+    ACTION = EXCLUDED_COLUMNS[0]
+    STATE = EXCLUDED_COLUMNS[2]
+    DO_NOT_ADD = ['Rejected', 'Deferred', 'Skip', 'Remove']
+    #
+    CODE = 'Code'
+    NAME = 'Name'
+    DESCRIPTION = 'Description'
+    UNIT = 'Unit'
+    ID = 'ID'
+    SYS_ID = 'id'
+    SYS_KIND = 'kind'
+    SYS_DATA = 'data'
+    ARROW_LINK = '&rarr; [{}]({})'
+    SYMBOLS = [',', ';', '[', ']', '{', '}', '(', ')', '°', '&', '@', '#', '/', '|', '\\', '!', '+', '$',
+               "'", '"', '=', '<', '>', '?', ':', '%', '*', '“', '”', '…', '~']
+    RX = '[' + re.escape(''.join(SYMBOLS)) + ']'
+    OSDU_R3_DATE = datetime.datetime(year=2020, month=9, day=1, hour=12, minute=0, second=0, tzinfo=pytz.UTC)
+    KEEP_ORIGINAL_ID = True
+    FANCY_ID = False
+    ADD_ENERGISTICS_PREFIX = False
+    # context
+    CURRENT_ENTITY = ''
+    SPELL = None
+    YOUNGEST_COMMIT = 'youngest_commit'
+    SHA_DICTIONARY = '.sha.dictionary.json'
+    TYPE_MAPPINGS_PATH = 'TypeMappings.json'
+    PPDM_URL_MAPPINGS_PATH = 'PPDM-URL-Mappings.json'
+    CHANGE_LOG = 'ChangeLog'
+    SYS_LAST_UPDATED = 'LastUpdated'
+    SYS_UPDATE_MESSAGE = 'UpdateMessage'
+    SYS_SUPERSEDED_BY = 'SupersededBy'
+    SYS_MIGRATE_TO = 'MigrateToKind'
+    REGENERATE = 'Regenerate'
+    CHANGES_SINCE = 'Changes since:'
+    PPDM_URL_NOTE = 'PPDM Association URL<br>_(Requires a PPDM member or guest account)_'
+    PPDM_URL_EXT = 'PPDM Reference'
+
+    def __init__(self):
+        value = os.getenv('SRN_NAMESPACE')
+        if value is not None:
+            Constants.SRN_NAMESPACE_PREFIX_VALUE = value
+        value = os.getenv('SCHEMA_AUTHORITY_SOURCE')
+        if value is not None:
+            Constants.SCHEMA_AUTHORITY_SOURCE_VALUE = value
+        value = os.getenv('DATA_OWNERS_GROUP')
+        if value is not None:
+            Constants.DATA_OWNERS_GROUP_VALUE = value
+        value = os.getenv('DATA_VIEWERS_GROUP')
+        if value is not None:
+            Constants.DATA_VIEWERS_GROUP_VALUE = value
+        value = os.getenv('ISO_3166_ALPHA_2_CODE')
+        if value is not None:
+            Constants.ISO_3166_ALPHA_2_CODE_VALUE = value
+        value = os.getenv('LEGAL_TAG')
+        if value is not None:
+            Constants.LEGAL_TAG_VALUE = value
+        Constants.VALUES_FOR_TAGS = [Constants.SRN_NAMESPACE_PREFIX_VALUE, Constants.SCHEMA_AUTHORITY_SOURCE_VALUE,
+                                     Constants.DATA_OWNERS_GROUP_VALUE, Constants.DATA_VIEWERS_GROUP_VALUE,
+                                     Constants.ISO_3166_ALPHA_2_CODE_VALUE, Constants.LEGAL_TAG_VALUE]
+        Constants.SPELL = OsduSpellChecker()
+
+    @staticmethod
+    def file_to_kind(path: str) -> str:
+        name = os.path.splitext(os.path.basename(path))[0]
+        if '.' not in name:
+            return name  # this is an exceptional file, return as is
+        if not name.split('.')[-1].isdigit():
+            name = '.'.join(name.split('.')[:-1])
+        e_name = '.'.join(name.split('.')[:-3])
+        version = '.'.join(name.split('.')[-3:])
+        return f'reference-data--{e_name}:{version}'
+
+    @staticmethod
+    def base_type(path: str) -> str:
+        name = os.path.splitext(os.path.basename(path))[0]
+        if not name.split('.')[-1].isdigit():
+            name = '.'.join(name.split('.')[:-1])
+        return name
+
+    @staticmethod
+    def kind_to_id_prefix(kind: str) -> str:
+        e_name = ':'.join(kind.split(':')[:-1])
+        return e_name.replace(Constants.SCHEMA_AUTHORITY_SOURCE, Constants.SRN_NAMESPACE_PREFIX)
+
+    @staticmethod
+    def load_json(file_path: str):
+        result = None
+        if os.path.isfile(file_path):
+            with open(file_path, "r", encoding=Constants.UTF8) as text_file:
+                result = json.load(text_file)
+        return result
+
+    @staticmethod
+    def save_json(path, records, sort_keys=False):
+        """Save a JSON schema to a file given as path"""
+        os.makedirs(os.path.dirname(path), exist_ok=True)
+        with open(path, "w", encoding=Constants.UTF8) as text_file:
+            json.dump(records, text_file, sort_keys=sort_keys, indent=2)
+
+    @staticmethod
+    def read_md(path) -> list:
+        with open(path, 'r', encoding=Constants.UTF8) as text_file:
+            content = text_file.readlines()
+        return content
+
+    @staticmethod
+    def save_md(lines, path):
+        os.makedirs(os.path.dirname(path), exist_ok=True)
+        with open(path, "w", encoding=Constants.UTF8) as text_file:
+            text_file.writelines('\n'.join(lines))
+
+    @staticmethod
+    def get_relative_path(path: str, root=None) -> str:
+        root = Constants.ROOT if root is None else root
+        base_path = os.path.abspath(root)
+        rel_path = os.path.relpath(path, base_path)
+        return pathlib.Path(rel_path).as_posix()
+
+    @staticmethod
+    def add_type_mapping(mapping: dict):
+        path = os.path.join(Constants.ROOT, Constants.RESOURCES, Constants.TYPE_MAPPINGS_PATH)
+        mappings = Constants.load_json(path) if os.path.exists(path) else {}
+        for key in mapping:
+            if key != 'No PPDM Table':
+                Constants.__merge_one_mapping_into_mappings(mapping, mappings)
+        Constants.save_json(path, mappings, sort_keys=True)
+
+    @staticmethod
+    def __merge_one_mapping_into_mappings(one_mapping: dict, mappings: dict):
+        for in_key, mapping in one_mapping.items():
+            keys = in_key.split(',')
+            for key in keys:
+                key = key.strip()
+                existing = mappings.get(key, {})
+                if existing:
+                    for k, v in mapping.items():
+                        if ev := existing.get(k):
+                            parts = ev.split('|')
+                            if v not in parts:
+                                parts.append(v)
+                            else:
+                                parts = [v]
+                        else:
+                            parts = [v]
+                        existing[k] = '|'.join(sorted(parts, key=str.casefold))
+                else:
+                    existing = mapping
+                mappings[key] = existing
+
+    @staticmethod
+    def add_url_mapping(mapping: dict):
+        path = os.path.join(Constants.ROOT, Constants.RESOURCES, Constants.PPDM_URL_MAPPINGS_PATH)
+        mappings = Constants.load_json(path) if os.path.exists(path) else {}
+        for key, value in mapping.items():
+            mappings[key] = value
+        Constants.save_json(path, mappings, sort_keys=True)
+
+    @staticmethod
+    def get_url_mappings() -> dict:
+        path = os.path.join(Constants.ROOT, Constants.RESOURCES, Constants.PPDM_URL_MAPPINGS_PATH)
+        return Constants.load_json(path) if os.path.exists(path) else {}
+
+    @staticmethod
+    def create_id(in_code: str) -> str:
+        return urllib.parse.quote(in_code, safe=':', encoding=Constants.UTF8)
+
+
+class Logger(object):
+    SPELLING = list()
+    ERRORS = list()
+    CONTEXT = ''
+
+    def __init__(self):
+        """Static class, no init required"""
+        pass
+
+    @staticmethod
+    def log_spelling(text: str):
+        Logger.SPELLING.append(text)
+
+    @staticmethod
+    def log_error_or_warning(text: str):
+        msg = text if Logger.CONTEXT == '' else f'{Logger.CONTEXT}: {text}'
+        print(msg)
+        Logger.ERRORS.append(msg)
+
+    @staticmethod
+    def report(report_spelling=True):
+        print('\n')
+        if len(Logger.SPELLING) > 0:
+            print('\nSpelling mistakes?')
+            print('\n'.join(Logger.SPELLING))
+            path = os.path.join(Constants.RESOURCES, Constants.SPELLING_ERROR_REPORT)
+            with open(path, "w", encoding=Constants.UTF8) as text_file:
+                text_file.write('\n'.join(Logger.SPELLING))
+        elif report_spelling:
+            print('No spelling errors found.')
+        if len(Logger.ERRORS) > 0:
+            print('\nErrors and warnings (summary):')
+            print('\n'.join(Logger.ERRORS))
+        else:
+            print('Success: No Errors or Warnings.')
+
+    @staticmethod
+    def error_abort(error_message: str):
+        Logger.log_error_or_warning(error_message)
+        Logger.report()
+        exit(-1)
+
+
+class ReferenceValueTypeDependencies(object):
+    def __init__(self):
+        path = os.path.join(Constants.ROOT, Constants.MANIFESTS, Constants.REF_DATA,
+                            Constants.DEPENDENCIES + Constants.JSON)
+        self.__dependencies = Constants.load_json(path)
+        self.__merged_manifests = self.__dependencies.get('MergedManifests', {})
+        self.__ingestion_sequence = self.__dependencies.get(Constants.INGESTION, [])
+        self.__manifests_to_be_ordered = self.__dependencies.get(Constants.TO_ORDER, [])
+        self.merged_manifests = {}
+        for value in self.__merged_manifests.values():
+            mm = value.get('MergedManifest')
+            if mm is not None and mm not in self.merged_manifests:
+                self.merged_manifests[mm] = value.get('Components', [])
+
+    def ingestion_sequence(self) -> list:
+        return self.__ingestion_sequence
+
+    def manifests_to_be_ordered(self) -> list:
+        return self.__manifests_to_be_ordered
+
+    def get_merged_manifest(self, value_type) -> Union[str, None]:
+        return self.__merged_manifests.get(value_type, {}).get('MergedManifest')
+
+
+class JsonManifests(object):
+    def __init__(self, repo: Repo):
+        self.fixed = {}
+        self.open = {}
+        self.local = {}
+        self.all = {}
+        look_up = [self.fixed, self.open, self.local]
+        self.preferred = {}
+        gov_dicts = [self.fixed, self.open, self.local]
+        for (_path, _stage) in repo.index.entries.keys():
+            if _path.startswith(Constants.MANIFESTS):
+                for i, gov in enumerate(Constants.GOV_CODES):
+                    if gov in _path:
+                        fn = os.path.basename(_path).replace(Constants.JSON, '')
+                        d = gov_dicts[i]
+                        d[fn] = _path
+                        self.all[fn] = _path
+        for i in range(len(Constants.GOV_CODES)):
+            for vt, fn in look_up[i].items():
+                if vt not in self.preferred:
+                    self.preferred[vt] = fn
+
+    def manifests_per_kind(self, kind: str) -> list[str]:
+        kind_as_file = kind.split(Constants.GROUP_TYPE_SEPARATOR)[-1].replace(':', '.')
+        scratch = {len(fn): fn for key, fn in self.all.items() if key.startswith(kind_as_file)}
+        return [scratch[key] for key in sorted(scratch.keys())]
+
+    def manifest_for_value_type(self, value_type: str) -> Union[str, None]:
+        return self.preferred.get(value_type)
+
+    @staticmethod
+    def file_name_to_kind(file_name: str) -> str:
+        n = -3
+        parts = file_name.split('.')
+        if len(parts) > -n:
+            return f"{Constants.REF_DATA}--{'.'.join(parts[:n])}:{'.'.join(parts[n:])}"
+        return file_name
+
+    @staticmethod
+    def file_name_to_id_match(file_name: str) -> str:
+        kind = JsonManifests.file_name_to_kind(file_name)
+        return ':'.join(kind.split(':')[:-1]).replace('.', '\\.')
+
+
+class OrderManifestForReferentialIntegrity(object):
+    def __init__(self, dependencies: ReferenceValueTypeDependencies, look_up: JsonManifests):
+        self.__dependencies = dependencies
+        self.__manifest_look_up = look_up
+
+    def order_manifest(self, value_type: str):
+        fn = self.__manifest_look_up.manifest_for_value_type(value_type)
+        if fn is not None and os.path.isfile(fn):
+            manifest = Constants.load_json(fn)
+            types_to_watch = self.__types_to_watch(value_type)
+            records = manifest.get(Constants.REFERENCE_DATA, [])
+            rewrite, values = self.__sort_manifest(records, types_to_watch)
+            if rewrite:
+                jm = {Constants.SYS_KIND: Constants.MANIFEST_KIND, Constants.REFERENCE_DATA: values}
+                path = fn
+                if len(values) != len(records):
+                    path = f'{fn}.truncated{Constants.JSON}'
+                    Logger.log_error_or_warning(f'Error: {value_type} contains unresolved references.\n'
+                                                f'   Original# {len(records)}, valid# {len(values)}\n'
+                                                f'   Scratch manifest: {path}')
+                Constants.save_json(path, jm)
+
+    def __types_to_watch(self, value_type: str) -> re.Pattern:
+        to_watch = self.__dependencies.merged_manifests.get(value_type)
+        if to_watch is None:
+            to_watch = [value_type]
+        kinds = [JsonManifests.file_name_to_id_match(vt) for vt in to_watch]
+        match = f"^.+:({'|'.join(kinds)}):.+$"
+        return re.compile(match)
+
+    def __sort_manifest(self, records: list, types_to_watch: re.Pattern) -> Tuple[bool, list]:
+        already_done_ids = []
+        do_records_later = []
+        final_records = []
+        self.__sort_one_cycle(records, types_to_watch, already_done_ids, do_records_later, final_records)
+        to_do = len(do_records_later)
+        limit = 100
+        n = 0
+        while to_do > 0:
+            to_do_records = do_records_later
+            do_records_later = []
+            self.__sort_one_cycle(to_do_records, types_to_watch, already_done_ids, do_records_later, final_records,
+                                  n == limit)
+            to_do = len(do_records_later)
+            n += 1
+            if n > limit:
+                break
+        result = final_records
+        return n > 0, result
+
+    def __sort_one_cycle(self, records: list, types_to_watch: re.Pattern,
+                         already_done_ids: list, do_records_later: list, final_records: list, report=False):
+        for record in records:
+            msg = []
+            rid = record['id']
+            all_referenced_ids = []
+            self.__get_all_relationship_ids(record[Constants.SYS_DATA], types_to_watch, all_referenced_ids)
+            ok = True
+            for ref_id in all_referenced_ids:
+                if ref_id[:-1] == rid:
+                    pass  # self-references must be tolerated (PropertyType)
+                elif ref_id[:-1] not in already_done_ids:
+                    ok = False
+                    if report:
+                        msg.append(ref_id)
+            if ok:
+                already_done_ids.append(rid)
+                final_records.append(record)
+            else:
+                do_records_later.append(record)
+            if report:
+                Logger.log_error_or_warning('Unresolved Reference(s) in record id {}:\n{}'.format(rid, '\n'.join(msg)))
+
+    @staticmethod
+    def __get_all_relationship_ids(data: dict, types_to_watch: re.Pattern, all_relationships: list):
+        for value in data.values():
+            OrderManifestForReferentialIntegrity.__get_all_relationship_ids_any(value, types_to_watch,
+                                                                                all_relationships)
+
+    @staticmethod
+    def __get_all_relationship_ids_any(value, types_to_watch: re.Pattern, all_relationships: list):
+        if isinstance(value, str) and types_to_watch.match(value):
+            if value not in all_relationships:
+                all_relationships.append(value)
+        elif isinstance(value, list):
+            OrderManifestForReferentialIntegrity.__get_all_relationship_ids_list(value, types_to_watch,
+                                                                                 all_relationships)
+        elif isinstance(value, dict):
+            OrderManifestForReferentialIntegrity.__get_all_relationship_ids(value, types_to_watch,
+                                                                            all_relationships)
+
+    @staticmethod
+    def __get_all_relationship_ids_list(data: list, types_to_watch: re.Pattern, all_relationships: list):
+        for value in data:
+            OrderManifestForReferentialIntegrity.__get_all_relationship_ids_any(value, types_to_watch,
+                                                                                all_relationships)
+
+
+class OsduSpellChecker(object):
+    SYMBOLS = [',', '.', ';', '[', ']', '{', '}', '(', ')', '-', '_', '°', '&', '@', '#', '/', '|', '\\', '!', '+', '$',
+               "'", '"', '=', '<', '>', '?', ':', '%', '*', '“', '”', '…', '–', '~', '^', '’', '‘']
+    GUID = '[a-fA-F0-9]{8}-[a-fA-F0-9]{4}-[a-fA-F0-9]{4}-[a-fA-F0-9]{4}-[a-fA-F0-9]{12}'
+    KNOWN_MISTAKES = {'DataRuleDimensionType': ['dimentsions'],
+                      'ResourceLifecycleStatus': ['recieved'],
+                      'LogCurveType': ['reciever', 'receiverd']}
+
+    def __init__(self):
+        self.is_guid_f = re.compile(self.GUID)
+        for i in range(10):
+            self.SYMBOLS.append(str(i))
+        self.context = ''
+        self.spell = SpellChecker(language='en', case_sensitive=False)
+        self.word_list = set()
+        self.curated_word_list = set()
+        self.dictionary_path = os.path.join(Constants.RESOURCES, Constants.DICTIONARY)
+        self.rx = '[' + re.escape(''.join(self.SYMBOLS)) + ']'
+        if os.path.exists(self.dictionary_path):
+            with open(self.dictionary_path, "r", encoding=Constants.UTF8) as text_file:
+                temp = text_file.read().splitlines()
+                self.word_list = set(temp)
+                self.curated_word_list = sorted(list(self.word_list))
+                self.spell.word_frequency.load_words(self.word_list)
+            with open(self.dictionary_path, "w", encoding=Constants.UTF8) as text_file:
+                text_file.write('\n'.join(self.curated_word_list))
+
+    def check_text(self, text):
+        errors = set()
+        if isinstance(text, str):
+            if self.__is_guid(text):
+                return errors
+            text = self.__remove_symbols(text)
+            words = text.split()
+            split_words = []
+            for word in words:
+                split_words.extend(OsduSpellChecker.__camel_case_split(word))
+            errors = self.spell.unknown(split_words)
+            errors = self.__filter_known_errors(errors)
+            self.word_list.update(errors)
+        return errors
+
+    def __filter_known_errors(self, errors: set) -> set:
+        if not errors:
+            return errors
+        for k, known_errors in self.KNOWN_MISTAKES.items():
+            if self.context.startswith(k):
+                for ke in known_errors:
+                    if ke in errors:
+                        errors.remove(ke)
+        return errors
+
+    def __is_guid(self, text: str) -> bool:
+        return self.is_guid_f.search(text) is not None
+
+    def __remove_symbols(self, text):
+        return re.sub(self.rx, ' ', text)
+
+    def export(self):
+        new_words = {
+            word for word in self.word_list if word not in self.curated_word_list
+        }
+        new_words = sorted(new_words)
+        new_path = self.dictionary_path.replace(Constants.DICTIONARY_EXT, Constants.DICTIONARY_NEW_WORDS_EXT)
+        with open(new_path, "w", encoding=Constants.UTF8) as text_file:
+            text_file.write('\n'.join(new_words))
+
+    @staticmethod
+    def __camel_case_split(text):
+        words = re.sub(r'((?<=[a-z])[A-Z]|(?<!\A)[A-Z](?=[a-z]))', r' \1', text)
+        return words.split()
+
+
+class TypeCatalog(object):
+    TYPE = 'type'
+    FILE_MANIFEST = 'Type.1.0.0.Manifests'
+
+    def __init__(self):
+        path = os.path.join(Constants.ROOT, Constants.MANIFESTS, self.TYPE, self.FILE_MANIFEST + Constants.JSON)
+        types = Constants.load_json(path)
+        self.__types = self.__read(types.get(Constants.REFERENCE_DATA, []))
+
+    @staticmethod
+    def __read(types: list) -> dict:
+        result = {}
+        for t in types:
+            data = t.get(Constants.SYS_DATA)
+            if data and data.get('IsReferenceValueType', False):
+                kind_parts = data['SchemaKind'].split(':')[2:]  # strip osdu:wks
+                kind = ':'.join(kind_parts)
+                result[kind] = {Constants.SYS_KIND: kind,
+                                'GovernanceModel': data.get('GovernanceModel', 'Missing'),
+                                'EntityDescription': data.get('Description', '')}
+                un_versioned_kind = ':'.join(kind.split(':')[:-1])
+                result[un_versioned_kind] = result[kind]
+        return result
+
+    @property
+    def reference_types(self) -> list[str]:
+        return list(self.__types.keys())
+
+    @property
+    def reference_type_names(self) -> list[str]:
+        return [kind.split(':')[0].split(Constants.GROUP_TYPE_SEPARATOR)[-1] for kind in self.__types.keys()]
+
+    def governance_model(self, kind: str) -> str:
+        if Constants.OSDU_CRS_CT_CATALOG_XLS.replace('.xlsx', '') in kind:
+            t = self.__types.get(Constants.REF_DATA + Constants.GROUP_TYPE_SEPARATOR + 'CoordinateReferenceSystem')
+        else:
+            t = self.__types.get(kind)
+        if t:
+            return t.get('GovernanceModel', 'Missing')
+        un_versioned_kind = ':'.join(kind.split(':')[:-1])
+        t = self.__types.get(un_versioned_kind)
+        return 'Missing' if t is None else t.get('GovernanceModel', 'Missing')
+
+    def entity_description(self, kind: str) -> str:
+        return self.__extract_type_property(kind, 'EntityDescription', '')
+
+    def __extract_type_property(self, kind: str, what: str, missing='Missing') -> str:
+        t = self.__types.get(kind)
+        if t:
+            return t.get(what, missing)
+        un_versioned_kind = ':'.join(kind.split(':')[:-1])
+        t = self.__types.get(un_versioned_kind)
+        return missing if t is None else t.get(what, missing)
+
+
+class WorkbookReader(object):
+    DEFAULT_HDR = ['Name', 'AliasName_1', 'AliasNameTypeID_1', 'DefinitionOrganisationID_1',
+                   'EffectiveDateTime_1', 'TerminationDateTime_1', 'ID',
+                   'InactiveIndicator', 'Description', 'Code', 'Authority', 'Publication', 'Revision', 'Action']
+    DEFAULT_PRP = ['Name', 'AliasName', 'AliasNameTypeID', 'DefinitionOrganisationID',
+                   'EffectiveDateTime', 'TerminationDateTime', 'ID',
+                   'InactiveIndicator', 'Description', 'Code', 'AttributionAuthority', 'AttributionPublication',
+                   'AttributionRevision', 'Action']
+    NAME = 0
+    ALIAS_NAMES = DEFAULT_PRP[1]
+    ALIAS_NAME_TYPES = DEFAULT_PRP[2]
+    DEFINITION_ORG = DEFAULT_PRP[3]
+    ID = 6
+    INACTIVE_INDICATOR = DEFAULT_PRP[7]
+    DESCRIPTION = 8
+    CODE = 9
+    ATTRIBUTION_AUTHORITY = 10
+    ATTRIBUTION_PUBLICATION = 11
+
+    def __init__(self, file_path: str, entity_description: str):
+        self.path = file_path
+        self.entity_description = entity_description
+        self.wb = None
+        self.entity = None
+        self.state = None
+        self.headers = None
+        self.header_set = None
+        self.table = None
+        self.read_by_file_path(file_path)
+
+    def read_by_file_path(self, file_path: str):
+        self.wb = openpyxl.load_workbook(filename=file_path, data_only=True)
+        self.entity = Constants.base_type(file_path)
+        self.state = os.path.basename(os.path.dirname(file_path))
+        self.headers = []
+        self.header_set = set()
+        self.table = []
+        ppdm = PPDMWorkbook(self.wb, self.entity, self.entity_description)
+        if ppdm.is_ppdm():
+            self.table = ppdm.parse_workbook()
+        else:
+            self.__parse_osdu_workbook()
+
+    def __parse_osdu_workbook(self):
+        header_complete = False
+        look_up = {}
+        for i, row in enumerate(self.wb.active):
+            if i == 0 or not header_complete:
+                header_complete = self.__create_columns_look_up(look_up, row)
+            else:
+                record = {}
+                for cell in row:
+                    if cell.value is not None:
+                        col_name = look_up[cell.column].strip()
+                        self.header_set.add(col_name)
+                        val = self.__avoid_non_json_types(cell)
+                        val = self.__make_default_properties_schema_compliant(col_name, val)
+                        record[col_name] = val
+                if record:
+                    self.table.append(record)
+
+    @staticmethod
+    def __avoid_non_json_types(cell):
+        val = cell.value
+        if isinstance(val, datetime.datetime):
+            val = str(val)
+        return val
+
+    def is_ok(self) -> bool:
+        return self.table is not None and len(self.table) > 0
+
+    @staticmethod
+    def __create_columns_look_up(look_up: dict, row: tuple) -> bool:
+        for cell in row:
+            if cell.value is not None:
+                value = str(cell.value).strip()
+                if value in WorkbookReader.DEFAULT_HDR:
+                    i = WorkbookReader.DEFAULT_HDR.index(value)
+                    value = WorkbookReader.DEFAULT_PRP[i]
+                look_up[value] = cell.column
+                look_up[cell.column] = value
+        ok = True
+        for header in WorkbookReader.DEFAULT_PRP:
+            ok = ok and header in look_up
+            if not ok:
+                break
+        return ok
+
+    def __make_default_properties_schema_compliant(self, col_name: str, val):
+        result = val
+        if col_name in self.DEFAULT_PRP:
+            if col_name == self.INACTIVE_INDICATOR:
+                result = bool(val)
+            elif not isinstance(val, str):
+                result = str(val)
+        return result
+
+
+class PPDMWorkbook(object):
+    SUPERSEDED_BY = 'SUPERSEDED BY'
+    HDR = ['NAME1', 'NAME2', 'NAME3', 'ALIAS', 'NAME4', 'PARENT REFERENCE LIST VALUE', 'HIERARCHY_PARENT', 'REMARK',
+           'SOURCE', 'RESOURCE', 'UPDATED ON\n(YYYYMMDD)', 'UPDATE TYPE', 'VALUE_STATUS', 'DEFINITION', 'COMMENT',
+           'SORT', SUPERSEDED_BY]
+    METADATA = 'Metadata'
+    DATA_SHEET_1 = 'List values'
+    DATA_SHEET_2 = 'All Values'
+    PPDM_NAME = 'List Name'
+    ALTERNATE_NAME = 'Alias/Alternate Name'
+    TYPE_DESCRIPTION = ['Description', 'Definition']
+    OSDU_TYPE_NAME = 'OSDU Name'
+    OSDU_RESOURCE_NAME = 'OSDU Resource'
+    OSDU_OBJECT_NAME = 'OSDU Object'
+    PPDM_TBL_NAME = 'PPDM Table Name'
+    LIST_AUTHORITY_INFO = 'List Authority'
+    PARENT_PROPERTY_KEY = 'OSDU Parent Property Name'
+    META_KEYS = [*TYPE_DESCRIPTION, OSDU_TYPE_NAME, LIST_AUTHORITY_INFO, PARENT_PROPERTY_KEY, PPDM_NAME, PPDM_TBL_NAME,
+                 ALTERNATE_NAME, OSDU_RESOURCE_NAME, OSDU_OBJECT_NAME]
+    PPDM_CONTEXT = {PPDM_NAME: 'PPDM ' + PPDM_NAME, PPDM_TBL_NAME: PPDM_TBL_NAME,
+                    ALTERNATE_NAME: 'PPDM ' + ALTERNATE_NAME}
+    ADMIN_ONLY = 'ADMIN ONLY'
+    VST_REJECTED = 'Rejected'
+    VST_DEPRECATED = 'Deprecated'
+    VST_DUPLICATE = 'Duplicate/Alias'
+    ALIAS_SPLIT_DEFAULT = '|'
+    ALIAS_WITH_COMMAS = ['BitType']
+    NAME1 = HDR[0]
+    NAME2 = HDR[1]
+    NAME3 = HDR[2]
+    ALIAS = HDR[3]
+    NAME4 = HDR[4]
+    PARENT = HDR[6]
+    DESCRIPTION = HDR[7]
+    SOURCE = HDR[8]
+    RESOURCE = HDR[9]
+    LAST_UPDATED = HDR[10]
+    UPDATED_NOTE = HDR[11]
+    VALUE_STATUS = HDR[12]
+    DEFINITION = HDR[13]
+    COMMENT = HDR[14]
+
+    def __init__(self, wb: openpyxl.workbook.Workbook, osdu_entity_file_name: str, osdu_entity_description: str):
+        self.ppdm_data_sheet_name = ''
+        self.wb = wb
+        self.ok = self.is_ppdm()
+        self.osdu_entity_file_name = osdu_entity_file_name
+        osdu_entity_type_name = '.'.join(osdu_entity_file_name.split('.')[:-3])
+        self.alias_split = ',' if osdu_entity_type_name in self.ALIAS_WITH_COMMAS else self.ALIAS_SPLIT_DEFAULT
+        self.osdu_entity_type_name = osdu_entity_type_name
+        self.entity_type_name = ''
+        self.entity_description = ''
+        self.parent_property = ''
+        self.parent_property_set = False
+        self.list_authority = ''
+        self.look_up = {}
+        if self.ok:
+            self.first_data_row = self.__first_data_row() + 1
+            if osdu_entity_type_name != self.entity_type_name:
+                Logger.log_error_or_warning(
+                    f'Warning: Mismatch in entity names OSDU: {osdu_entity_type_name}, PPDM: {self.entity_type_name}'
+                )
+
+            if osdu_entity_description != self.entity_description:
+                Logger.log_error_or_warning(
+                    f'Warning: Mismatch in entity descriptions for {osdu_entity_type_name}:'
+                    f'\n  OSDU: {osdu_entity_description}\n  PPDM: {self.entity_description}'
+                )
+
+    def is_ppdm(self) -> bool:
+        ppdm = self.METADATA in self.wb.sheetnames
+        ppdm = ppdm and (self.DATA_SHEET_1 in self.wb.sheetnames or self.DATA_SHEET_2 in self.wb.sheetnames)
+        if ppdm:
+            self.ppdm_data_sheet_name = self.DATA_SHEET_1 if self.DATA_SHEET_1 in self.wb.sheetnames \
+                else self.DATA_SHEET_2
+        return ppdm
+
+    def __first_data_row(self) -> int:
+        self.__read_metadata_sheet()
+        for i, row in enumerate(self.wb[self.ppdm_data_sheet_name]):
+            is_header = True
+            for cell in row:
+                if isinstance(cell.value, str):
+                    value = cell.value.strip().replace('_x000D_', '\n')  # sometimes line breaks come like this
+                    if value.startswith(self.LAST_UPDATED[:9]):
+                        value = value.replace('-', '')  # this must match self.LAST_UPDATED
+                    elif value == 'SUPERCEDED BY':  # a persistent misspelling
+                        value = 'SUPERSEDED BY'
+                    is_header = is_header and value in self.HDR
+                    if is_header:
+                        self.look_up[value] = cell.column
+                        self.look_up[cell.column] = value
+            if is_header and self.look_up:
+                return i
+        return -1
+
+    def __read_metadata_sheet(self):
+        mapping = {}
+        urls = []
+        for row in self.wb[self.METADATA]:
+            key = None
+            for cell in row:
+                if isinstance(cell.value, str):
+                    value = cell.value.strip()
+                    if value == self.ADMIN_ONLY:
+                        break
+                    if value.startswith('https://'):
+                        candidates = value.split('\n')
+                        for candidate in candidates:
+                            if candidate not in urls:
+                                urls.append(candidate)
+                    if value in self.META_KEYS:
+                        key = value
+                    elif key is not None and value != '':
+                        if key in self.TYPE_DESCRIPTION:
+                            self.entity_description = value
+                        elif key == self.LIST_AUTHORITY_INFO:
+                            self.list_authority = value
+                        elif key in [self.OSDU_TYPE_NAME, self.OSDU_RESOURCE_NAME, self.OSDU_OBJECT_NAME]:
+                            self.entity_type_name = value
+                        elif key == self.PARENT_PROPERTY_KEY:
+                            self.parent_property = value
+                            self.parent_property_set = True
+                        elif key in [self.PPDM_NAME, self.PPDM_TBL_NAME, self.ALTERNATE_NAME]:
+                            mapping[value] = {'AliasName': self.PPDM_CONTEXT[key], 'OSDU': self.osdu_entity_type_name}
+                        break
+        self.parent_property = (
+            f'{self.entity_type_name}ID'
+            if self.parent_property == ''
+            else self.parent_property
+        )
+
+        Constants.add_type_mapping(mapping)
+        if urls:
+            Constants.add_url_mapping({self.osdu_entity_file_name: urls})
+
+    def parse_workbook(self) -> list:
+        if not self.is_ppdm():
+            return []
+        table = []
+        for i, row in enumerate(self.wb[self.ppdm_data_sheet_name]):
+            if i >= self.first_data_row:
+                self.__add_record(row, table)
+        self.__post_process_table(table)
+        return table
+
+    def __post_process_table(self, table: list):
+        for record in table:
+            dsc = record.get(Constants.DESCRIPTION, '')
+            if superseded := record.get(Constants.CHANGE_LOG, {}).get(Constants.SYS_SUPERSEDED_BY):
+                if ':' in superseded:
+                    name = superseded.split(':', maxsplit=1)[-1]
+                    record[Constants.DESCRIPTION] = f'DEPRECATED: Please use Code="{superseded}" with ' \
+                                                    f'Name="{name}" instead. {dsc}'
+                else:
+                    for replacement in table:
+                        if superseded in [replacement.get(Constants.NAME), replacement.get(Constants.CODE)]:
+                            code = replacement.get(Constants.CODE)
+                            record[Constants.DESCRIPTION] = f'DEPRECATED: Please use Code="{code}" with ' \
+                                                            f'Name="{superseded}" instead. {dsc}'
+                            break  # stop here, assuming that the non-deprecated values are at the top of the table
+
+    def __add_record(self, row: tuple, table: list):
+        record = {}
+        hierarchy_parent = None
+        name1 = None
+        for cell in row:
+            if cell.value is None:
+                continue
+            value = cell.value.strip() if isinstance(cell.value, str) else cell.value
+            if self.look_up[cell.column] == self.NAME1:
+                record[WorkbookReader.DEFAULT_PRP[WorkbookReader.NAME]] = value
+                name1 = value
+            elif self.look_up[cell.column] == self.NAME2:
+                self.__add_alias_name(record.get(WorkbookReader.DEFAULT_PRP[WorkbookReader.NAME]), 'ShortName', record)
+                record[WorkbookReader.DEFAULT_PRP[WorkbookReader.NAME]] = value  # use long name instead
+            elif self.look_up[cell.column] == self.NAME3:
+                self.__add_alias_name(value, 'Abbreviation', record)
+            elif self.look_up[cell.column] == self.ALIAS:
+                self.__add_alias_name(value, 'IndustryName', record)
+            elif self.look_up[cell.column] == self.NAME4:
+                record[WorkbookReader.DEFAULT_PRP[WorkbookReader.CODE]] = value
+            elif self.look_up[cell.column] == self.PARENT:
+                hierarchy_parent = value
+                if self.parent_property_set:
+                    record[self.parent_property] = value
+            elif self.look_up[cell.column] in [self.DESCRIPTION, self.DEFINITION]:
+                record[WorkbookReader.DEFAULT_PRP[WorkbookReader.DESCRIPTION]] = value
+            elif self.look_up[cell.column] == self.VALUE_STATUS:
+                if value in [self.VST_REJECTED, self.VST_DUPLICATE]:
+                    record = {}
+                    break
+                elif value == self.VST_DEPRECATED:
+                    record[WorkbookReader.INACTIVE_INDICATOR] = True
+                # else leave it - default is INACTIVE_INDICATOR = False
+            elif self.look_up[cell.column] == self.SOURCE:
+                record[WorkbookReader.DEFAULT_PRP[WorkbookReader.ATTRIBUTION_AUTHORITY]] = value
+            elif self.look_up[cell.column] == self.RESOURCE:
+                record[WorkbookReader.DEFAULT_PRP[WorkbookReader.ATTRIBUTION_PUBLICATION]] = value
+            elif self.look_up[cell.column] == self.LAST_UPDATED:
+                self.__add_change_log(value, Constants.SYS_LAST_UPDATED, record)
+            elif self.look_up[cell.column] == self.UPDATED_NOTE:
+                self.__add_change_log(value, Constants.SYS_UPDATE_MESSAGE, record)
+            elif self.look_up[cell.column] == self.SUPERSEDED_BY:
+                self.__add_change_log(value, Constants.SYS_SUPERSEDED_BY, record)
+        if record:
+            if hierarchy_parent is not None:
+                record[
+                    WorkbookReader.DEFAULT_PRP[WorkbookReader.NAME]
+                ] = f'{hierarchy_parent}.{name1}'
+
+            table.append(record)
+
+    def __add_alias_name(self, value: str, alias_type: str, record: dict):
+        splitter = self.alias_split
+        alias_names = [] if WorkbookReader.ALIAS_NAMES not in record else \
+            record[WorkbookReader.ALIAS_NAMES].split(splitter)
+        alias_name_types = [] if WorkbookReader.ALIAS_NAME_TYPES not in record else \
+            record[WorkbookReader.ALIAS_NAME_TYPES].split(splitter)
+        definition_org = [] if WorkbookReader.DEFINITION_ORG not in record else \
+            record[WorkbookReader.DEFINITION_ORG].split(splitter)
+        n = len(value.split(splitter))
+        alias_names.extend(value.split(splitter))
+        if n > len(alias_type.split(splitter)):
+            for _ in range(n):
+                alias_name_types.append(alias_type)
+        else:
+            alias_name_types.extend(alias_type.split(splitter))
+        for _ in range(n):
+            definition_org.append('PPDM')
+        record[WorkbookReader.ALIAS_NAMES] = self.ALIAS_SPLIT_DEFAULT.join(
+            PPDMWorkbook.__strip_string_values_in_array(alias_names))
+        record[WorkbookReader.ALIAS_NAME_TYPES] = self.ALIAS_SPLIT_DEFAULT.join(
+            PPDMWorkbook.__strip_string_values_in_array(alias_name_types))
+        record[WorkbookReader.DEFINITION_ORG] = self.ALIAS_SPLIT_DEFAULT.join(
+            PPDMWorkbook.__strip_string_values_in_array(definition_org))
+
+    @staticmethod
+    def __strip_string_values_in_array(values: list) -> list:
+        result = []
+        for value in values:
+            if isinstance(value, str):
+                result.append(value.strip())
+            else:
+                result.append(value)
+        return result
+
+    @staticmethod
+    def __add_change_log(value, key: str, record: dict):
+        upd = record.get(Constants.CHANGE_LOG, {})
+        value = value.date().isoformat() if isinstance(value, datetime.datetime) else value
+        if isinstance(value, str):
+            value = value.replace('\n', '<br>')
+            upd[Constants.SYS_ID] = record.get(Constants.CODE)
+            upd[key] = value
+            record[Constants.CHANGE_LOG] = upd
+        else:
+            print(f'Error in date parsing: {key}')
+
+
+class ChangesSince(object):
+    def __init__(self):
+        self.since_date, self.md_path, self.details_md_path = self.__changes_since()
+        self.change_dict = {}
+        kind = None
+        if os.path.exists(self.details_md_path):
+            lines = Constants.read_md(self.details_md_path)
+            for line in lines:
+                if line.startswith('## '):
+                    kind = line.split('`')[1]
+                    self.change_dict[kind] = {}
+
+                if not kind:
+                    continue
+                if change := self.__change_log_record(line.strip()):
+                    rid = f'{Constants.kind_to_id_prefix(kind)}:{change[Constants.SYS_ID]}'
+                    change[Constants.SYS_ID] = rid  # update the id
+                    self.change_dict[kind][rid] = change
+
+    @staticmethod
+    def __change_log_record(line: str) -> Union[dict, None]:
+        parts = line.split('|')
+        if len(parts) > 4 and 'Record `id`' not in parts[1] and '---' not in parts[1]:
+            return {Constants.SYS_ID: parts[1],
+                    Constants.SYS_LAST_UPDATED: parts[2],
+                    Constants.SYS_UPDATE_MESSAGE: parts[3],
+                    Constants.SYS_SUPERSEDED_BY: parts[4]}
+        return None
+
+    def add_one_change_log_record(self, kind: str, rid: str, changes: dict):
+        changes_per_kind = self.change_dict.get(kind, {})
+        changes_per_kind[rid] = changes
+        self.change_dict[kind] = changes_per_kind
+
+    @staticmethod
+    def __changes_since() -> Tuple[datetime.date, str, str]:
+        read_mes = ReferenceCatalogs.find_files([Constants.CHANGE_LOGS], search_expression='README.md')
+        prev_dt = datetime.date.min
+        path = ''
+        changes_since_path = ''
+        for read_me in read_mes:
+            dt = ChangesSince.__read_changes_since(read_me)
+            if dt > prev_dt:
+                prev_dt = dt
+                path = read_me
+                changes_since_path = os.path.join(os.path.dirname(path), f'ChangesAfter-{str(prev_dt)}.md')
+        return prev_dt, path, changes_since_path
+
+    @staticmethod
+    def __read_changes_since(md_path: str) -> datetime.date:
+        if os.path.isfile(md_path):
+            with open(md_path, encoding=Constants.UTF8) as f:
+                content = f.readlines()
+            for line in content:
+                if line.startswith(Constants.CHANGES_SINCE):
+                    dts = line.replace(Constants.CHANGES_SINCE, '').strip().split(' ')[0]
+                    return datetime.date.fromisoformat(dts)
+        return datetime.date.min
+
+    @staticmethod
+    def __changes_with_supersedes(changes: dict) -> bool:
+        any_superseded = False
+        for change in changes.values():
+            any_superseded = any_superseded or change.get(Constants.SYS_SUPERSEDED_BY)
+            if any_superseded:
+                return any_superseded
+        return any_superseded
+
+    @staticmethod
+    def __create_table(kind: str, changes: dict, lines: list, since: datetime.date):
+        add_header = True
+        add_link = False
+        any_superseded = ChangesSince.__changes_with_supersedes(changes)
+        hdr1 = '|Record `id` | Date | Change Note |'
+        hdr2 = '|---|---|---|'
+        fmt = '|{}|{}|{}|'
+        if any_superseded:
+            hdr1 += ' Superseded by Name |'
+            hdr2 += '---|'
+            fmt += '{}|'
+        for rid, change in changes.items():
+            chg_str = change.get(Constants.SYS_LAST_UPDATED, '1900-01-01')
+            chg_date = datetime.date.fromisoformat(chg_str)
+            if chg_date >= since:
+                if add_header:
+                    add_header = False
+                    add_link = True
+                    lines.extend(['', f'## `{kind}`', '', hdr1, hdr2])
+                columns = [rid.split(':', 2)[-1],
+                           change.get(Constants.SYS_LAST_UPDATED, '-'),
+                           change.get(Constants.SYS_UPDATE_MESSAGE, '-')]
+                if any_superseded:
+                    columns.append(change.get(Constants.SYS_SUPERSEDED_BY, ' '))
+                lines.append(fmt.format(*columns))
+        if add_link:
+            lines.extend(['', '[Back to TOC](#TOC)'])
+
+    def __update_milestone_readme(self):
+        if not os.path.isfile(self.md_path):
+            return
+        with open(self.md_path, encoding=Constants.UTF8) as f:
+            content = f.read().splitlines()
+        found = any(line.startswith('* [Detailed Change Log') for line in content)
+        if not found:
+            idx = next((i + 1 for i, line in enumerate(content) if line.startswith(Constants.CHANGES_SINCE)), None)
+            info = f'* [Detailed Change Log]({os.path.basename(self.details_md_path)}) for reference values.'
+            content.insert(idx + 1, '')
+            content.insert(idx + 1, info)
+            Constants.save_md(content, self.md_path)
+
+    def save(self):
+        if self.since_date == datetime.date.min:
+            return  # give up
+        lines = ['<a name="TOC"></a>', '', '[[_TOC_]]', '', '# Reference Value Changes']
+        for kind, changes in self.change_dict.items():
+            self.__create_table(kind, changes, lines, self.since_date)
+        Constants.save_md(lines, self.details_md_path)
+        self.__update_milestone_readme()
+
+
+class MigrationResources(object):
+    UPGRADE_FOLDER = 'SchemaAndValueUpgrade'
+    UPGRADE_RESOURCES = 'ValueUpgradeResources'
+    CONFIGURATIONS = 'Configurations'
+    DEPRECATED_RE = re.compile('DEPRECATED: Please use Code=\"([^\]]+)\" with Name=\"([^\]]+)\" instead.')
+    PARTITION_ID = Constants.SRN_NAMESPACE_PREFIX  # use the same variable as in the rest of the system.
+    RESOURCES_PATH = os.path.join(Constants.ROOT, Constants.RESOURCES, 'OSDU', UPGRADE_FOLDER, UPGRADE_RESOURCES)
+    CONFIGURATION_PATH = os.path.join(RESOURCES_PATH, CONFIGURATIONS)
+
+    def __init__(self):
+        self.__regenerate = MigrationConfigurationsChanged()
+        self.__type_inventory = TypeCatalog().reference_type_names
+        self.__migration_resources = {}
+        for folder in ['FIXED', 'OPEN', 'LOCAL']:
+            files = ReferenceCatalogs.find_files([Constants.MANIFESTS, Constants.REF_DATA, folder], Constants.ROOT,
+                                                 search_expression='*.json')
+            for file in files:
+                manifest = Constants.load_json(file)
+                for record in manifest.get(Constants.REFERENCE_DATA, []):
+                    self.__scan(record)
+        self.__save()
+        self.__regenerate.save()
+
+    def __scan(self, record: dict):
+        rid = record.get(Constants.SYS_ID)
+        description = record.get(Constants.SYS_DATA, {}).get(Constants.DESCRIPTION)
+        if rid and description:
+            if result := self.DEPRECATED_RE.findall(description):
+                code, name = result[0]
+                target_type, code = self.__fish_target_type_from_superseded_code(code)
+                with contextlib.suppress(IndexError):
+                    parts = rid.split(':')
+                    parts[-1] = code
+                    if target_type:
+                        parts[-2] = target_type
+                    deprecated = rid
+                    superseded = ':'.join(parts)
+                    source_kind = f'{Constants.SCHEMA_AUTHORITY_SOURCE}:{deprecated.split(":")[1]}'
+                    target_kind = f'{Constants.SCHEMA_AUTHORITY_SOURCE}:{superseded.split(":")[1]}:' \
+                        if target_type else None
+                    deprecated = self.__handle_partition(deprecated)
+                    superseded = self.__handle_partition(superseded)
+                    self.__add_one_mapping(source_kind, target_kind, deprecated, superseded)
+
+    def __fish_target_type_from_superseded_code(self, code: str) -> Tuple[Union[str, None], str]:
+        code_out = code
+        target_type = None
+        if ':' in code:
+            target_type = code.split(':')[0]
+            if target_type in self.__type_inventory:
+                target_type = f'{Constants.REF_DATA}{Constants.GROUP_TYPE_SEPARATOR}{target_type}'
+                code_out = code.split(':', 1)[-1]
+            else:
+                target_type = None
+        return target_type, code_out
+
+    def __add_one_mapping(self, source_kind: str, target_kind: Union[str, None], deprecated: str, superseded: str):
+        source_kind_config = self.__migration_resources.get(source_kind, {})
+        if deprecated in source_kind_config:
+            Logger.log_error_or_warning(f'Warning: duplicate deprecation for {deprecated}')
+        source_kind_config[deprecated] = {Constants.SYS_SUPERSEDED_BY: superseded}
+        if target_kind:
+            source_kind_config[deprecated][Constants.SYS_MIGRATE_TO] = target_kind
+        self.__migration_resources[source_kind] = source_kind_config
+
+    def __save(self):
+        md_path = os.path.join(self.RESOURCES_PATH, Constants.README)
+        lines = []
+        for source_kind, configuration in self.__migration_resources.items():
+            file_name = f'{source_kind.split(Constants.GROUP_TYPE_SEPARATOR)[1]}{Constants.JSON}'
+            path = os.path.join(self.CONFIGURATION_PATH, file_name)
+            rel_path = Constants.get_relative_path(path, os.path.dirname(md_path))
+            self.__check_for_changes_and_save(path, configuration)
+            lines.append(f'| [{source_kind}]({rel_path}) | {len(configuration)} |')
+        lines = sorted(lines, key=str.casefold)
+        lines = ['# Reference Value Migration Resources', '',
+                 f'In total {len(self.__migration_resources)} reference-value lists provide migration configurations:',
+                 '',
+                 '| `kind` with Migration Configurations | Number of Configurations |',
+                 '|---|---:|',
+                 *lines]
+        Constants.save_md(lines, md_path)
+
+    def __check_for_changes_and_save(self, path: str, configuration: dict):
+        if not self.__regenerate.must_regenerate:
+            old_configuration = Constants.load_json(path) if os.path.exists(path) else {}
+            different = False
+            for k, v in configuration.items():
+                ov = old_configuration.get(k)
+                if not ov:
+                    different = True
+                    break
+                different = len(v) != len(ov)
+                if different:
+                    break
+                for kk, vv in v.items():
+                    different = ov.get(kk) != vv
+                    if different:
+                        break
+            if different:
+                self.__regenerate.set_regenerate(different)
+        Constants.save_json(path, configuration, sort_keys=True)
+
+    @staticmethod
+    def __handle_partition(record_id: str) -> str:
+        parts = record_id.split(':')
+        parts[0] = MigrationResources.PARTITION_ID
+        return ':'.join(parts) + ':'
+
+
+class MigrationConfigurationsChanged(object):
+    __INDICATOR_FILE = os.path.join(MigrationResources.RESOURCES_PATH, 'Regenerate.json' )
+
+    def __init__(self):
+        if os.path.exists(MigrationConfigurationsChanged.__INDICATOR_FILE):
+            self.__regenerate = Constants.load_json(MigrationConfigurationsChanged.__INDICATOR_FILE)
+        else:
+            self.__regenerate = { Constants.REGENERATE: True}
+
+    @property
+    def must_regenerate(self) -> bool:
+        return self.__regenerate.get(Constants.REGENERATE, True)
+
+    def set_regenerate(self, must_regenerate: bool):
+        self.__regenerate[Constants.REGENERATE] = must_regenerate
+
+    def save(self):
+        Constants.save_json(MigrationConfigurationsChanged.__INDICATOR_FILE, self.__regenerate)
+
+
+class IntegrityTest(object):
+    def __init__(self, ingestion_sequence_path: str):
+        self.known_ids = []
+        ingestion_sequence = Constants.load_json(ingestion_sequence_path)
+        self.current_record_id = None
+        print('Starting referential integrity test...')
+        self.missing_references = []
+        for item in ingestion_sequence:
+            vt = item.get('Key')
+            rp = item.get('FileName')
+            self.current_kind = item.get(Constants.SYS_KIND, 'Error in kind')
+            if vt is not None and rp is not None:
+                if rp == 'Missing':
+                    continue
+                print(f'...{self.current_kind}')
+                catalog = Constants.load_json(rp)
+                unique_ids = []
+                for member in catalog.get(Constants.REFERENCE_DATA, []):
+                    mid = member.get(Constants.SYS_ID)
+                    self.current_record_id = mid
+                    if mid is None:
+                        Logger.log_error_or_warning(f'Error: missing record id in {rp}')
+                        continue
+                    elif mid not in unique_ids:
+                        unique_ids.append(mid)
+                        if mid not in self.known_ids:
+                            self.known_ids.append(mid)
+                    else:
+                        Logger.log_error_or_warning(f'Error: duplicate record id {mid} in {rp}')
+                    self.__check_referential_integrity_dict(member)
+        if self.missing_references:
+            Logger.log_error_or_warning(
+                'Summary of missing record ids:\n{}'.format('\n   '.join(sorted(self.missing_references))))
+        print('Finished referential integrity test')
+
+    def __check_referential_integrity_dict(self, record: dict):
+        for key, value in record.items():
+            if key not in [Constants.SYS_ID, Constants.SYS_KIND, Constants.DESCRIPTION, 'RelationshipTargetKind']:
+                self.__scan_external_references(value)
+
+    def __scan_external_references(self, value):
+        if isinstance(value, dict):
+            self.__check_referential_integrity_dict(value)
+        elif isinstance(value, list):
+            self.__check_referential_integrity_list(value)
+        elif isinstance(value, str) and Constants.REF_DATA in value and Constants.GROUP_TYPE_SEPARATOR in value and \
+                not value.startswith(Constants.SCHEMA_AUTHORITY_SOURCE):
+            sid = value[:-1]  # strip the colon
+            if sid not in self.known_ids:
+                Logger.log_error_or_warning(
+                    f'Error: Catalog {self.current_kind} member {self.current_record_id} refers to non-existing {sid}'
+                )
+                if sid not in self.missing_references:
+                    self.missing_references.append(sid)
+
+    def __check_referential_integrity_list(self, record: list):
+        for value in record:
+            self.__scan_external_references(value)
+
+
+class ReferenceCatalogs(object):
+    FILES = {}
+    OTHER_CATALOGS = {}
+    COMMUNITY_FILES = {}
+    IGNORE_PS = ['ID', 'AliasNameTypeID']
+
+    def __init__(self, root=os.path.dirname(os.path.abspath(__file__))):
+        self.community = {}
+        all_files = self.find_files(['Manifests', Constants.REF_DATA], root)
+        file_dict = {}
+        for one in reversed(all_files):
+            t = '.'.join(os.path.basename(one).replace(Constants.JSON, '').split('.')[:-3])
+            if t not in file_dict:
+                file_dict[t] = one
+        if root == os.path.dirname(os.path.abspath(__file__)):
+            ReferenceCatalogs.FILES = file_dict
+        else:
+            self.community = file_dict
+
+    def scan_and_compare(self):
+        count = 'Count'
+        values = 'Values'
+        changed = "Changed Items"
+        dropped = 'Dropped Items'
+        new_one = 'New Items'
+        changes = {}
+        for catalog, c_path in self.community.items():
+            l_path = ReferenceCatalogs.FILES.get(catalog)
+            if l_path is not None:
+                c_records = self.__load_catalog(c_path)
+                l_records = self.__load_catalog(l_path)
+                one_catalog = {}
+                for sys_id, c_record in c_records.items():
+                    if sys_id not in l_records:
+                        missing = one_catalog.get(dropped, {count: 0, values: []})
+                        missing[count] += 1
+                        missing[values].append(sys_id)
+                        one_catalog[dropped] = missing
+                    elif not ManifestGenerator.compare_records(l_records[sys_id], c_record):
+                        chg = one_catalog.get(changed, {count: 0, values: []})
+                        chg[count] += 1
+                        chg[values].append(sys_id)
+                        one_catalog[changed] = chg
+                for sys_id, l_record in l_records.items():
+                    if sys_id not in c_records:
+                        added = one_catalog.get(new_one, {count: 0, values: []})
+                        added[count] += 1
+                        added[values].append(sys_id)
+                        one_catalog[new_one] = added
+                if catalog and one_catalog:
+                    changes[catalog] = one_catalog
+        path = os.path.join(Constants.ROOT, Constants.COMPARE_TO_AREA, 'ChangeDetails.json')
+        Constants.save_json(path, changes, sort_keys=True)
+
+    @staticmethod
+    def look_up(catalog: str, value: str) -> str:
+        result = value
+        if catalog not in ReferenceCatalogs.IGNORE_PS and catalog.endswith('ID') and '|' not in value:
+            ct = catalog.split('.')[-1][:-2]
+            if ct in ReferenceCatalogs.FILES:
+                if ct not in ReferenceCatalogs.OTHER_CATALOGS:
+                    ReferenceCatalogs.OTHER_CATALOGS[ct] = ReferenceCatalogs.load_manifest_records(
+                        ReferenceCatalogs.FILES[ct])
+                identifier = 'ID' if ct == 'PropertyType' else 'Code'
+                identity = ReferenceCatalogs.__look_up(ReferenceCatalogs.OTHER_CATALOGS[ct], value, identifier)
+                if identity != '':
+                    result = f'{identity}:'
+        return result
+
+    @staticmethod
+    def __look_up(records: list, value: str, identifier: str) -> str:
+        for item in records:
+            the_id = item.get(Constants.SYS_DATA, {}).get(identifier, '')
+            if the_id == value:
+                return item.get('id', '')
+        return ''
+
+    @staticmethod
+    def load_manifest_records(path: str):
+        if os.path.isfile(path):
+            try:
+                j_obj = Constants.load_json(path)
+                return j_obj.get(Constants.REFERENCE_DATA)
+            except json.decoder.JSONDecodeError as err:
+                print(f'Error loading JSON {path}: {str(err)}.')
+        return []
+
+    @staticmethod
+    def __load_catalog(path: str) -> dict:
+        if os.path.isfile(path):
+            try:
+                j_obj = Constants.load_json(path)
+                return {
+                    record.get(Constants.SYS_ID): record
+                    for record in j_obj.get(Constants.REFERENCE_DATA)
+                }
+            except json.decoder.JSONDecodeError as err:
+                print(f'Error loading JSON {path}: {str(err)}.')
+        return {}
+
+    @staticmethod
+    def find_files(directory_parts=None, root=os.path.dirname(os.path.abspath(__file__)), search_expression='*.json'):
+        """Find all JSON files in optional sub-path components and root"""
+        found = []
+        if directory_parts is None:
+            directory_parts = []
+        path = os.path.abspath(root)
+        for part in directory_parts:
+            path = os.path.join(path, part)
+        for root, dirs, files in os.walk(path):
+            found.extend(
+                os.path.join(root, one_file)
+                for one_file in fnmatch.filter(files, search_expression)
+            )
+
+        return found
+
+
+class ManifestGenerator(object):
+    XLSX_EXTENSION = '.xlsx'
+    ALIAS_PRP = ['AliasName', 'AliasNameTypeID', 'DefinitionOrganisationID', 'EffectiveDateTime', 'TerminationDateTime']
+    NAME_ALIAS = 'NameAlias'
+
+    def __init__(self):
+        parser = argparse.ArgumentParser(
+            description="Given Authoring and Published workbooks, create reference value load manifests.")
+        parser.add_argument('-r', type=str,
+                            help='The reference value type name to parse the workbook(s) and '
+                                 'generate the manifest(s) for (comma-separated filenames without extension); '
+                                 'no argument: generate all manifests.',
+                            default=None)
+        parser.add_argument('-force', help='Force the re-generation of manifests, ignoring dates.',
+                            action='store_true', default=False)
+        parser.add_argument('-report_community', type=str,
+                            help='Analyse the current local manifests for dropped/changed value records '
+                                 'against the supplied path to the cloned community repo path.',
+                            default=None)
+        parser.add_argument('-no_manifests', help='Do not generate manifests, just update the README.md',
+                            action='store_true', default=False)
+        parser.add_argument('-no_integrity_tests', help='Do not run the referential integrity tests',
+                            action='store_true', default=False)
+        self.ingestion_seq_path = os.path.join(Constants.ROOT, Constants.MANIFESTS, Constants.REF_DATA,
+                                               Constants.INGESTION + Constants.JSON)
+        arguments = parser.parse_args()
+        self.force = arguments.force
+        self.to_process = arguments.r
+        if arguments.r is not None and isinstance(arguments.r, str):
+            items = arguments.r.split(',')
+            self.to_process = ['MergedManifests']  # merge anyway
+            self.to_process.extend(item.strip() for item in items)
+        Constants()  # initialize constants using the environment
+        self.last_commit_date = Constants.OSDU_R3_DATE
+        self.dependencies = ReferenceValueTypeDependencies()
+        ReferenceCatalogs()
+        if arguments.report_community is not None:
+            community_folder = arguments.report_community if arguments.report_community.endswith(
+                'ReferenceValues') else os.path.join(arguments.report_community, '')
+            community = ReferenceCatalogs(community_folder)
+            community.scan_and_compare()
+            return
+        self.entity = None
+        self.scanner = GitScanner()
+        self.data = self.scanner.data
+        self.type_catalog = TypeCatalog()
+        self.change_report = {}
+        self.change_report_dict = ChangesSince()
+        if not arguments.no_manifests or arguments.r is not None:
+            self.process()
+        self.sequence_look_up = self.__create_ingestion_sequence()
+        if not arguments.no_integrity_tests:
+            IntegrityTest(self.ingestion_seq_path)
+        self.report()
+        MigrationResources()  # update the migration resources based on the ChangeLog information.
+        if self.scanner.untracked_or_uncommitted:
+            warn = 'Warning: one or more reference value workbooks contain uncommitted changes.\n' \
+                   '- Please commit changed workbooks and re-run to update the manifests and report:\n' \
+                   '- >>> python ManifestGenerator.py -r "<ValueType1.1.0.0.xlsx,ValueType2.1.0.0.xlsx>"\n' \
+                   '- and commit the updated manifests and Manifests/README.md.'
+            Logger.log_error_or_warning(warn)
+        Logger.report()
+        Constants.SPELL.export()
+
+    def process(self):
+        warnings.filterwarnings('ignore', category=UserWarning, module='openpyxl')
+        for key, data in self.data.items():
+            d, folder = self.__get_folder_and_record(data)
+            if not self.__process_this_one(key):
+                if d is None or folder is None:
+                    continue
+                self.__handle_exceptions(key)
+                m_file = self.__determine_manifest_path(key)
+                d[Constants.MANIFEST] = m_file
+                continue
+            if d and Constants.PATH in d:
+                manifest_date = self.__manifest_last_modified(key)
+                source_date = self.__source_file_date(d)
+                if not self.force and source_date < manifest_date:
+                    print(f'Skipped {key}, - already up to date.')
+                    continue
+                print(f'Reading {os.path.basename(d[Constants.PATH])}...')
+                path = d[Constants.PATH]
+                reader = WorkbookReader(path,
+                                        self.type_catalog.entity_description(Constants.file_to_kind(d[Constants.PATH])))
+                if reader.is_ok():
+                    self.entity = reader.entity
+                    Constants.CURRENT_ENTITY = reader.entity
+                    Constants.SPELL.context = reader.entity
+                    m_file = self.__determine_manifest_path(os.path.basename(path))
+                    self.__create_manifest_records(reader, m_file, d[Constants.SHA])
+                    print(f'Generated {os.path.basename(m_file)}.')
+                elif Constants.OSDU_CRS_CT_CATALOG_XLS.replace(self.XLSX_EXTENSION, '') in path:
+                    self.entity = key.replace(self.XLSX_EXTENSION, '')
+                    m_file = self.__set_up_manifest_file_path(data)
+                    self.__copy_from_iogp_resources(m_file)
+                    print(f'Copied {os.path.basename(m_file)}.')
+                else:
+                    print('No manifest created - empty workbook.')
+        if self.to_process is None or 'MergedManifests' in self.to_process:
+            self.__merge_manifests()
+
+        self.change_report_dict.save()
+        self.__order_manifests()
+
+    @staticmethod
+    def __source_file_date(source_info: dict) -> datetime.datetime:
+        date_string = source_info.get(Constants.DATE, '-')
+        if source_info.get(Constants.SHA, GitScanner.NO_SHA) == GitScanner.NO_SHA:
+            return datetime.datetime.now(timezone.utc)  # make it always re-generate
+        return datetime.datetime.fromisoformat(source_info[Constants.DATE]) \
+            if date_string != '-' \
+            else datetime.datetime.now(timezone.utc)
+
+    def __manifest_last_modified(self, versioned_entity: str) -> datetime.datetime:
+        m_file = self.__determine_manifest_path(versioned_entity)
+        return datetime.datetime.fromtimestamp(os.path.getctime(m_file), timezone.utc) if \
+            os.path.exists(m_file) else \
+            datetime.datetime(year=datetime.MINYEAR, month=1, day=1, hour=00, minute=0, second=0, tzinfo=pytz.UTC)
+
+    def __determine_manifest_path(self, versioned_entity: str) -> str:
+        fn = f"{versioned_entity.replace(ManifestGenerator.XLSX_EXTENSION, '')}{Constants.JSON}"
+
+        versioned_type = self.__kind_fragment_from_file_name(versioned_entity)
+        full_type = (
+            f'{Constants.REF_DATA}{Constants.GROUP_TYPE_SEPARATOR}{versioned_type}'
+        )
+
+        gov = self.type_catalog.governance_model(full_type)
+        return os.path.join(Constants.MANIFESTS, Constants.REF_DATA, gov, fn)
+
+    @staticmethod
+    def __handle_exceptions(ref_value_workbook: str):
+        if ref_value_workbook == Constants.UOM_CONFIG:
+            UoMConfigurations()
+
+    def __set_up_manifest_file_path(self, d: dict):
+        Constants.CURRENT_ENTITY = self.entity
+        Constants.SPELL.context = self.entity
+        fn = f'{self.entity}{Constants.JSON}'
+        versioned_type = self.__kind_fragment_from_file_name(fn)
+        full_type = (
+            f'{Constants.REF_DATA}{Constants.GROUP_TYPE_SEPARATOR}{versioned_type}'
+        )
+
+        gov = self.type_catalog.governance_model(full_type)
+        m_file = os.path.join(Constants.MANIFESTS, Constants.REF_DATA, gov, fn)
+        d[Constants.MANIFEST] = m_file
+        return m_file
+
+    def __copy_from_iogp_resources(self, path: str):
+        if Constants.OSDU_CRS_CT_CATALOG_XLS.replace(self.XLSX_EXTENSION, '') in path:
+            return
+        fn = os.path.basename(path)
+        src = os.path.join(Constants.ROOT, Constants.RESOURCES, 'IOGP', Constants.MANIFESTS, Constants.REF_DATA, fn)
+        trg = os.path.join(Constants.ROOT, path)
+        if os.path.exists(src) and os.path.exists(trg):
+            self.__copy_and_update_crs_manifests(src, trg)
+        else:
+            Logger.log_error_or_warning(f'Error: one or both of the files do not exist: \n\t{src}\n\t{trg}')
+
+    def __copy_and_update_crs_manifests(self, src: str, trg: str):
+        all_records = []
+        src_sha, src_ctd = GitScanner.last_commit(src)
+        look_up, previous_records = self.__read_previous_manifest_records(trg)
+        src_m = Constants.load_json(src)
+        for item in src_m.get(Constants.REFERENCE_DATA):
+            record = self.__check_record_for_change(look_up, previous_records, item, src, src_sha, True)
+            all_records.append(record)
+        manifest = {Constants.SYS_KIND: Constants.MANIFEST_KIND, Constants.REFERENCE_DATA: all_records}
+        Constants.save_json(trg, manifest)
+
+    def __process_this_one(self, ref_value_workbook: str) -> bool:
+        if self.to_process is None:
+            return ref_value_workbook not in Constants.EXCEPTION_WORKBOOKS
+        if ref_value_workbook not in Constants.EXCEPTION_WORKBOOKS:
+            t = ref_value_workbook.replace(self.XLSX_EXTENSION, '')
+            return t in self.to_process
+        return False
+
+    def __create_manifest_records(self, reader: WorkbookReader, file_path: str, sha: str):
+        look_up, previous_records = self.__read_previous_manifest_records(file_path)
+        previous_count = len(previous_records)
+        records = []
+        ids = []
+        n = 2
+        for row in reader.table:
+            identity = self.__make_id(reader, row, n)
+            if identity is not None:
+                Logger.CONTEXT = identity
+                n += 1
+                data, add_me = self.__create_data_block(row)
+                if add_me:
+                    new_record = self.__create_manifest_record(reader.entity, identity, data, reader.path, sha)
+                    self.__populate_meta(row, new_record)
+                    new_record = self.__check_record_for_change(look_up, previous_records, new_record, reader.path, sha)
+                    self.__report_changes(new_record, data)
+                    records.append(new_record)
+                    if identity in ids:
+                        Logger.log_error_or_warning(f'Error: duplicate id: {identity}')
+                    else:
+                        ids.append(identity)
+        records = self.__swap_placeholders(records)
+        if len(records) < previous_count:
+            wbn = os.path.basename(file_path).replace(Constants.JSON, '')
+            Logger.log_error_or_warning(
+                f'Error (likely): the current workbook {wbn} produced less records ({len(records)}) then earlier {previous_count}.'
+            )
+        Constants.save_json(file_path, {Constants.SYS_KIND: Constants.MANIFEST_KIND, Constants.REFERENCE_DATA: records})
+        Logger.CONTEXT = ''
+
+    @staticmethod
+    def __populate_meta(row: dict, new_record: dict):
+        meta_block = []
+        if Constants.META_KEY in row:
+            value = row.get(Constants.META_KEY, [])
+            try:
+                meta_block = json.loads(value)
+                if not isinstance(meta_block, list):
+                    Logger.log_error_or_warning(f'Error: meta[] is expected to be a JSON array:\n"{value}".')
+                    meta_block = []
+            except json.decoder.JSONDecodeError as e:
+                Logger.log_error_or_warning(f'Error: JSON format error in:\n"{value}"\n{str(e)}')
+        if meta_block:
+            new_record['meta'] = meta_block
+
+    @staticmethod
+    def __read_previous_manifest_records(file_path: str) -> Tuple[dict, list]:
+        records = ReferenceCatalogs.load_manifest_records(file_path)
+        look_up = {}
+        for i, record in enumerate(records):
+            record_id = record.get(Constants.SYS_ID)
+            if record_id is not None:
+                look_up[record_id] = i
+        return look_up, records
+
+    @staticmethod
+    def __create_data_block(row: dict) -> Tuple[dict, bool]:
+        result = {}
+        add_me = True
+        for key, value in row.items():
+            if key not in Constants.EXCLUDED_COLUMNS:
+                value = ReferenceCatalogs.look_up(key, value)
+                if Constants.ARRAY in key:
+                    elements = ManifestGenerator.__extract_array_elements(value)
+                    ManifestGenerator.__add_array_structure(result, key, elements)
+                elif key in ManifestGenerator.ALIAS_PRP:
+                    aliases = ManifestGenerator.__build_name_alias(key, value, result)
+                    result[ManifestGenerator.NAME_ALIAS] = aliases
+                else:
+                    ManifestGenerator.__add_nested_value(result, key, value)
+            elif key == Constants.ACTION and value in Constants.DO_NOT_ADD:
+                add_me = False
+            elif key == Constants.STATE and value in Constants.DO_NOT_ADD:
+                add_me = False
+        ManifestGenerator.__consolidate(result)
+        ManifestGenerator.__check_spelling(result)
+        return result, add_me
+
+    @staticmethod
+    def __add_nested_value(result: dict, key: str, value):
+        r = result
+        if '.' in key:
+            for ky in key.split('.')[:-1]:
+                ky = ky.replace('[]', '')
+                if ky not in r:
+                    r[ky] = {}
+                r = r[ky]
+            k = key.split('.')[-1].replace('[]', '')
+        else:
+            k = key.replace('[]', '', 1)
+        if str(value) and str(value) != 'null' and str(value) != 'None':  # only add the property if not empty, but accept 0 and 0.0
+            if isinstance(value, str) and value.startswith(Constants.UNPACK_JSON):
+                try:
+                    actual = json.loads(value.replace(Constants.UNPACK_JSON, ''))
+                except json.JSONDecodeError:
+                    actual = value
+            else:
+                actual = value
+            r[k] = actual
+
+    @staticmethod
+    def __add_array_structure(result: dict, key: str, values: list):
+        parts = key.split(f'{Constants.ARRAY}.')
+        part = parts[0]
+        if len(parts) > 1:
+            part1 = parts[1]
+        else:
+            result[key.replace(Constants.ARRAY, '')] = values  # simple case
+            return
+        if '.' in part:
+            part, result = ManifestGenerator.__create_nested_structure(part, result)
+        elif part not in result:
+            result[part] = []
+        for i, val in enumerate(values):
+            if i >= len(result[part]):
+                result[part].append({})
+            ManifestGenerator.__add_nested_value(result[part][i], part1, val)
+
+    @staticmethod
+    def __create_nested_structure(part, result):
+        d_parts = part.split('.')
+        for d_part in d_parts[:-1]:
+            if d_part not in result:
+                result[d_part] = {}
+            result = result[d_part]
+        if d_parts[-1] not in result:
+            result[d_parts[-1]] = []
+        part = d_parts[-1]
+        return part, result
+
+    @staticmethod
+    def __build_name_alias(key, value, result):
+        aliases = result.get(ManifestGenerator.NAME_ALIAS, [])
+        values = ManifestGenerator.__extract_array_elements(value)
+        for i, v in enumerate(values):
+            val = Constants.create_id(v)
+            if i + 1 > len(aliases):
+                aliases.append({})
+            alias = aliases[i]
+            if key == 'AliasNameTypeID':
+                alias[
+                    key] = f'{Constants.SRN_NAMESPACE_PREFIX}:reference-data{Constants.GROUP_TYPE_SEPARATOR}AliasNameType:{val}:'
+
+            elif key == 'DefinitionOrganisationID':
+                alias[
+                    key] = f'{Constants.SRN_NAMESPACE_PREFIX}:reference-data{Constants.GROUP_TYPE_SEPARATOR}StandardsOrganisation:{val}:'
+
+            else:
+                alias[key] = v
+        return aliases
+
+    @staticmethod
+    def __consolidate(data: dict):
+        code = data.get(Constants.CODE)
+        name = data.get(Constants.NAME)
+        internal_id = data.get(Constants.ID)
+        if internal_id is not None:
+            data[Constants.ID] = internal_id
+        if code is None and name is not None:
+            data[Constants.CODE] = name
+        if name is None and code is not None:
+            data[Constants.NAME] = code
+
+    @staticmethod
+    def __check_spelling(data: dict):
+        errors = set()
+        for key, value in data.items():
+            if isinstance(value, str) and key != Constants.ID:
+                errors.update(Constants.SPELL.check_text(value))
+        if errors:
+            record_id = data.get(Constants.CODE, 'No record Code found')
+            record_id = urllib.parse.unquote(record_id)
+            Logger.log_spelling(f"Proposal {Constants.SPELL.context} Spelling [{record_id}]: {', '.join(errors)}")
+
+    @staticmethod
+    def __extract_array_elements(value: Union[str, int, float]) -> list:
+        if isinstance(value, (int, float)):
+            return [value]
+        trimmed = value.strip()
+        if trimmed.startswith('[') and trimmed.endswith(']') or trimmed.startswith('{') and trimmed.endswith('}'):
+            # json array or dictionary
+            try:
+                return json.loads(value)
+            except json.decoder.JSONDecodeError as e:
+                Logger.log_error_or_warning(f'Error: JSON format error in:\n"{value}"\n{str(e)}')
+                return []
+        else:
+            parts = trimmed.split(Constants.ARRAY_LIST_SEPARATOR)
+            for i in range(len(parts)):
+                parts[i] = parts[i].strip()
+            return parts
+
+    @staticmethod
+    def __create_manifest_record(entity: str, identity: str, data: dict, path: str, sha: str) -> dict:
+        # date is not used - Storage will record the actual record creation/version dates
+        parts = entity.split('.')
+        version = '.'.join(parts[-3:])
+        kind = entity.replace(f'.{version}', '') + ':' + version
+        data_block = copy.deepcopy(data)
+        if Constants.CHANGE_LOG in data_block:
+            del data_block[Constants.CHANGE_LOG]
+        data_block['Source'] = f'Workbook {path}; commit SHA {sha}.'
+        return {Constants.SYS_ID: identity,
+                Constants.SYS_KIND:
+                    f'{Constants.SCHEMA_AUTHORITY_SOURCE}:reference-data{Constants.GROUP_TYPE_SEPARATOR}{kind}',
+                'acl': Constants.ACL, 'legal': Constants.LEGAL, Constants.SYS_DATA: data_block}
+
+    @staticmethod
+    def __make_id(reader: WorkbookReader, row: dict, n: int) -> Union[str, None]:
+        column = reader.DEFAULT_PRP[reader.ID]
+        is_unit = Constants.UNIT in reader.entity
+        id_candidate = row.get(column, row.get(column.lower()))
+        if id_candidate is None or is_unit:  # if is_unit take the code
+            id_candidate = row.get(
+                reader.DEFAULT_PRP[reader.CODE],
+                row.get(reader.DEFAULT_PRP[reader.NAME]),
+            )
+
+        if id_candidate is None:
+            print(f'Warning: workbook # {n} row did not yield an id: {reader.entity}')
+            return None
+        else:
+            proposed = id_candidate
+            id_candidate = ManifestGenerator.__make_id_make_storage_compliant(id_candidate, is_unit,
+                                                                              row.get('AttributionAuthority', ''))
+            id_candidate = Constants.create_id(id_candidate)
+            regex = '^[\\w\\-\\.\\:\\%]+$'  # This is the pattern used in the schemas
+            f = re.compile(regex)
+            matches = f.search(str(id_candidate)) is not None
+            if not matches:
+                print(f'Error: Entity: {reader.entity} invalid id; code: "{proposed}"  generated id: "{id_candidate}"')
+                exit(-1)
+        en = ManifestGenerator.__strip_version_from_entity_version(reader.entity)
+        return \
+            f'{Constants.SRN_NAMESPACE_PREFIX}:{Constants.REF_DATA}{Constants.GROUP_TYPE_SEPARATOR}{en}:{id_candidate}'
+
+    @staticmethod
+    def __strip_version_from_entity_version(entity_version: str) -> str:
+        versions = entity_version.split('.')
+        try:
+            sem_version = '.' + '.'.join(versions[-3:])
+            return entity_version.replace(sem_version, '')
+        except (ValueError, IndexError):
+            return entity_version
+
+    @staticmethod
+    def __make_id_make_storage_compliant(candidate: str, is_unit: bool, attr_auth: str) -> str:
+        value = candidate.strip()
+        if is_unit and Constants.ADD_ENERGISTICS_PREFIX:
+            value = f'{attr_auth}:{value}'
+        if not Constants.KEEP_ORIGINAL_ID:
+            value = Constants.create_id(value)
+        elif Constants.FANCY_ID:
+            value = re.sub(Constants.RX, ' ', value)  # replace fancy symbols with blanks
+            value = value.replace('–', '-')  # pretty dash to simple dash
+            parts = value.split(' ')
+            for i, part in enumerate(parts):
+                parts[i] = part.title()
+            value = ''.join(parts)
+        if value != candidate:
+            print(f'Modified "{candidate}" -> "{value}"')
+        return value
+
+    def report(self):
+        url_lookup = Constants.get_url_mappings()
+        tbl = '|{}|'
+        print('Updating the report...')
+        lcd = self.last_commit_date.astimezone(pytz.UTC).isoformat()
+        r_p = self.__get_relative_path(os.path.abspath(self.ingestion_seq_path))
+        lines = ['# List of Reference Value Workbooks and Manifests', '', '',
+                 'Please use the arrow keys on your keyboard or the scrollbar below the table to scroll horizontally. ' 
+                 'Some columns may not fit on the screen.', '',
+                 f'There are some interdependencies between different reference value types, which require a specific '
+                 f'manifest processing/loading sequence. This sequence is published in '
+                 f'{Constants.ARROW_LINK.format(Constants.INGESTION, r_p)}.', ' ',
+                 f'**Youngest commit date for all manifests: {lcd} UTC**', ' ']
+
+        header = ['Reference Value Type (Schema Version)', 'Governance Model', 'Source Folder', 'Value Count',
+                  'Commit SHA', 'Status', 'Workbook', 'Manifest<br>[Sequence No.]', 'Last Commit Date (UTC)']
+        lines.extend((tbl.format('|'.join(header)), tbl.format('|'.join('-----' for _ in range(len(header))))))
+
+        sorted_keys = sorted(self.data.keys())
+        strike = '~~'
+        for key in sorted_keys:
+            if key in Constants.EXCLUDED_WORKBOOKS:
+                continue
+            data = self.data.get(key)
+            versioned_type = self.__kind_fragment_from_file_name(key)
+            full_type = f'{Constants.REF_DATA}{Constants.GROUP_TYPE_SEPARATOR}{versioned_type}'
+
+            gov_model = self.type_catalog.governance_model(full_type)
+            description = self.type_catalog.entity_description(full_type)
+            deprecated = description.startswith('DEPRECATED:')
+            d, folder = self.__get_folder_and_record(data)
+            if d is not None:
+                self.__augment_record_data_existing_manifest(d)
+                if Constants.PATH in d:
+                    wb_link = self.__get_workbook_link_and_urls(d, key, url_lookup)
+                else:
+                    wb_link = 'Workbook path not found'
+                if Constants.MANIFEST in d:
+                    mf_link = self.__get_json_manifests_links(d)
+                else:
+                    mf_link = 'Empty workbook, no manifest file.'
+                n_records = d.get(Constants.NO_OF_RECORDS, 'None')
+                last_committed = d.get(Constants.DATE, '-').replace('+00:00', '').replace('-', '&#8209;')
+                versioned_type = f'{strike}{versioned_type}{strike}' if deprecated else versioned_type
+                gov_model = f'{strike}{gov_model} (DEPRECATED){strike}' if deprecated else gov_model
+                folder = f'{strike}{folder}{strike}' if deprecated else folder
+                parts = [versioned_type, gov_model, folder, n_records, f"`{d.get(Constants.SHA, 'SHA not found')}`",
+                         d.get(Constants.COMMIT, 'commit status not found'),
+                         wb_link, mf_link, f'<tt>{last_committed}</tt>']
+                lines.append(tbl.format('|'.join(parts)))
+        path = os.path.join(Constants.MANIFESTS, Constants.README)
+        Constants.save_md(lines, path)
+
+    def __get_workbook_link_and_urls(self, d: dict, wb_name: str, url_lookup: dict):
+        r_p = self.__get_relative_path(os.path.abspath(d[Constants.PATH]))
+        wb_link = [Constants.ARROW_LINK.format(wb_name, r_p)]
+        key = wb_name.replace(self.XLSX_EXTENSION, '')
+        if key in url_lookup:
+            for link in url_lookup.get(key, []):
+                if 'ppdm.org' in link:  # only these URLs require the note
+                    wb_link.append(Constants.ARROW_LINK.format(Constants.PPDM_URL_NOTE, link.replace(' ', '%20')))
+                else:  # external reference URL
+                    wb_link.append(Constants.ARROW_LINK.format(Constants.PPDM_URL_EXT, link.replace(' ', '%20')))
+        return '<br>&nbsp;&nbsp;&nbsp;&nbsp;'.join(wb_link)
+
+    def __get_json_manifests_links(self, d: dict) -> str:
+        r_p = self.__get_relative_path(os.path.abspath(d[Constants.MANIFEST]))
+        make_link = os.path.isfile(d[Constants.MANIFEST])
+        k = os.path.basename(d[Constants.MANIFEST])
+        bn = os.path.splitext(os.path.basename(d[Constants.MANIFEST]))[0]
+        sn = self.sequence_look_up.get(bn)
+        sn = f' [{sn}]' if sn is not None else ''
+        mf_link = f'&rarr; [{k}]({r_p}){sn}' if make_link else d[Constants.MANIFEST]
+        merged = self.dependencies.get_merged_manifest(bn)
+        if merged is not None and (found := ReferenceCatalogs.find_files(search_expression=merged + Constants.JSON)):
+            sn = self.sequence_look_up.get(merged)
+            sn = f' [{sn}]' if sn is not None else ''
+            r_p = self.__get_relative_path(found[0])
+            mmf_link = f'&rarr; [{merged + Constants.JSON}]({r_p}){sn}'
+            mf_link = f'{mf_link}<br>merged into<br>{mmf_link}'
+        return mf_link
+
+    def __augment_record_data_existing_manifest(self, data: dict):
+        manifests = self.__find_manifest(data.get(Constants.PATH, {}))
+        if Constants.MANIFEST not in data or not os.path.exists(data[Constants.MANIFEST]):
+            for candidate in manifests:
+                data[Constants.MANIFEST] = candidate
+                break
+        if Constants.NO_OF_RECORDS not in data and data.get(Constants.MANIFEST) is not None:
+            manifest = Constants.load_json(data[Constants.MANIFEST])
+            if manifest is not None:
+                data[Constants.NO_OF_RECORDS] = str(len(manifest.get(Constants.REFERENCE_DATA, [])))
+        if len(manifests) > 1:
+            Logger.log_error_or_warning(f"Warning: multiple manifests for same type: {', '.join(manifests)}")
+
+    @staticmethod
+    def __find_manifest(search: str) -> list:
+        found = []
+        if Constants.OSDU_CRS_CT_CATALOG_XLS in search:
+            return ['See CoordinateReferenceSystem,<br>see CoordinateTransformation']
+        path = os.path.join(Constants.ROOT, Constants.MANIFESTS)
+        search_for = os.path.basename(search)
+        search_for = search_for.rsplit(ManifestGenerator.XLSX_EXTENSION, 1)[0] + Constants.JSON
+        for root, dirs, files in os.walk(path):
+            for one_file in fnmatch.filter(files, search_for):
+                path = os.path.join(root, one_file)
+                if 'Resources' not in path:  # There may be interim, similar JSONs in the Resources folder
+                    found.append(path)
+        return found
+
+    @staticmethod
+    def __kind_fragment_from_file_name(file_name: str) -> str:
+        kind = Constants.file_to_kind(file_name)
+        return kind.split(Constants.GROUP_TYPE_SEPARATOR)[-1]
+
+    @staticmethod
+    def __get_relative_path(path: str, root=None) -> str:
+        root = Constants.MANIFESTS if root is None else root
+        base_path = os.path.abspath(root)
+        rel_path = os.path.relpath(path, base_path)
+        return pathlib.Path(rel_path).as_posix()
+
+    def __get_folder_and_record(self, data) -> Tuple[Union[dict, None], Union[str, None]]:
+        exceptional, d, folder = self.__check_exceptional_types(data)
+        if exceptional:
+            return d, folder
+        if Constants.PUBLISHED in data:
+            d = data[Constants.PUBLISHED]
+            folder = Constants.PUBLISHED
+        elif Constants.AUTHORING in data:
+            d = data[Constants.AUTHORING]
+            folder = Constants.AUTHORING
+        return d, folder
+
+    def __check_exceptional_types(self, data: dict) -> Tuple[bool, Union[dict, None], Union[str, None]]:
+        exceptional = False
+        folder = Constants.PUBLISHED
+        d = data.get(folder)
+        if not d:
+            folder = Constants.AUTHORING
+            d = data.get(folder)
+        if not d:
+            return self.__desired_osdu_crs_catalog_exception(data)
+        if 'Coordinate' in d.get(Constants.PATH, ''):
+            return self.__coordinate_catalog_exceptions(d, folder)
+        folder = d.get(Constants.PATH)
+        return exceptional, d, folder
+
+    def __desired_osdu_crs_catalog_exception(self, data: dict) -> Tuple[bool, Union[dict, None], Union[str, None]]:
+        exceptional = True
+        d = None
+        folder = None
+        for k, v in data.items():
+            if Constants.OSDU_CRS_CT_CATALOG_XLS in v.get(Constants.PATH, ''):
+                d = v
+                folder = k
+                break
+        if d is not None:  # overwrite the date by the CRS_CT.json last change
+            seq = Constants.load_json(self.ingestion_seq_path)
+            for one_type in seq:
+                if one_type.get(Constants.SYS_KIND, '') == 'CRS_CT':
+                    if lcd := one_type.get('LastCommitDate'):
+                        d['date'] = datetime.datetime.fromisoformat(lcd).astimezone(pytz.utc).isoformat()
+        return exceptional, d, folder
+
+    def __coordinate_catalog_exceptions(self, d: dict, folder: str) -> Tuple[bool, Union[dict, None], Union[str, None]]:
+        path = d.get(Constants.PATH, '')
+        exceptional = True
+        for k, v in self.data.get(Constants.OSDU_CRS_CT_CATALOG_XLS, {}).items():
+            d = copy.deepcopy(v)
+            folder = k
+            if manifests := self.__find_manifest(path):
+                d[Constants.MANIFEST] = manifests[0]
+            break
+        return exceptional, d, folder
+
+    @staticmethod
+    def __swap_placeholders(records: list) -> list:
+        serialized = json.dumps(records, indent=0)
+        for idx, tag in enumerate(Constants.TAGS_TO_SWAP):
+            swap = Constants.VALUES_FOR_TAGS[idx]
+            if tag != swap:
+                serialized = serialized.replace(tag, swap)
+        return json.loads(serialized)
+
+    def __check_record_for_change(self, look_up: dict, previous_records: list, new_record: dict, path: str,
+                                  sha: str, always_set_source=False) -> dict:
+        result = new_record
+        rid = new_record.get('id')
+        if rid in look_up:
+            record = previous_records[look_up[rid]]
+            if ManifestGenerator.__compare_records(new_record, record):
+                result = record
+                always_set_source = False
+        self.__patch_commit_date(result, path, sha, always_set_source)
+        return result
+
+    @staticmethod
+    def compare_records(new_record: dict, old_record: dict) -> bool:
+        return ManifestGenerator.__compare_records(new_record, old_record)
+
+    def __patch_commit_date(self, record: dict, current_path: str, workbook_sha: str, always_set_source: bool):
+        src = record.get(Constants.SYS_DATA, {}).get(Constants.DATA_SOURCE, f'{GitScanner.NO_SHA}.')
+        if src.startswith(GitScanner.NO_SHA):
+            always_set_source = True
+        committed_path = src.split(';')[0].split(' ')[-1]
+        cdt = None
+        if not src[:-1].endswith(GitScanner.NO_SHA) or always_set_source:
+            if committed_path != current_path and committed_path.startswith('Authoring'):  # Authoring > Published
+                sha = workbook_sha  # take workbook sha, update 'Source'
+                record[Constants.SYS_DATA][Constants.DATA_SOURCE] = Constants.DATA_SOURCE_FMT.format(current_path,
+                                                                                                     workbook_sha)
+            elif always_set_source:
+                rel_path = self.__get_relative_path(current_path, Constants.ROOT)
+                record[Constants.SYS_DATA][Constants.DATA_SOURCE] = Constants.DATA_SOURCE_FMT.format(rel_path,
+                                                                                                     workbook_sha)
+                sha = workbook_sha
+            else:
+                sha = src[:-1].split(' ')[-1]
+            cdt = self.scanner.commit_lut.get(sha)
+        if cdt is not None:
+            record[Constants.SYS_DATA][Constants.COMMIT_DATE] = cdt.isoformat()
+
+    @staticmethod
+    def __compare_records(new_record, old_record):
+        if isinstance(new_record, dict) and isinstance(old_record, dict):
+            for key, value in new_record.items():
+                if key == Constants.DATA_SOURCE:
+                    o_value = old_record.get(key, '')
+                    if o_value[:-1].endswith(GitScanner.NO_SHA):
+                        return False  # This needs updating due to earlier uncommitted changes
+                    continue
+                elif key == Constants.COMMIT_DATE:  # skip in comparison, not significant
+                    continue
+                if not ManifestGenerator.__compare_records(value, old_record.get(key)):
+                    return False
+            return True
+        elif isinstance(new_record, list) and isinstance(old_record, list):
+            if len(new_record) != len(old_record):
+                return False
+            else:
+                return all(
+                    ManifestGenerator.__compare_records(
+                        new_record[i], old_record[i]
+                    )
+                    for i in range(len(new_record))
+                )
+
+        elif isinstance(new_record, str) and isinstance(old_record, str):
+            return new_record == old_record
+        elif isinstance(new_record, int) and isinstance(old_record, int):
+            return new_record == old_record
+        elif isinstance(new_record, float) and isinstance(old_record, float):
+            return new_record == old_record
+        else:
+            return False
+
+    def __create_ingestion_sequence(self) -> dict:
+        result = []
+        look_up = {}
+        lcd = Constants.OSDU_R3_DATE
+        i = 0
+        for key in self.dependencies.ingestion_sequence():
+            kind = self.scanner.json_manifests.file_name_to_kind(key)
+            for fn in self.scanner.json_manifests.manifests_per_kind(kind):
+                # if fn := self.scanner.json_manifests.all.get(key):
+                last_commit_date = self.__get_last_commit_from_manifest(fn)
+                lcd = last_commit_date if last_commit_date > lcd else lcd
+                result.append({Constants.SYS_KIND: kind, 'Key': key, 'FileName': fn,
+                               'LastCommitDate': last_commit_date.isoformat()})
+                key_fn = os.path.basename(os.path.splitext(fn)[0])
+                look_up[key_fn] = i
+                i += 1
+        Constants.save_json(self.ingestion_seq_path, result)
+        self.last_commit_date = lcd
+        print(f'Youngest commit date of all manifests: {lcd.isoformat()}')
+        return look_up
+
+    @staticmethod
+    def __get_last_commit_from_manifest(path: str) -> datetime:
+        last_commit = Constants.OSDU_R3_DATE
+        records = Constants.load_json(path).get(Constants.REFERENCE_DATA, [])
+        for record in records:
+            if cdt_string := record.get(Constants.SYS_DATA, {}).get(Constants.COMMIT_DATE):
+                cdt = datetime.datetime.fromisoformat(cdt_string)
+                if cdt > last_commit:
+                    last_commit = cdt
+        return last_commit
+
+    def __merge_manifests(self):
+        look_ups = [self.scanner.json_manifests.fixed,
+                    self.scanner.json_manifests.open,
+                    self.scanner.json_manifests.local]
+        for manifest, to_merge in self.dependencies.merged_manifests.items():
+            counts = [0, 0, 0]
+            for one in to_merge:
+                for i, look_up in enumerate(look_ups):
+                    if look_up.get(one) is not None:
+                        counts[i] += 1
+            gov = self.__determine_merged_governance(counts)
+            m_file = os.path.join(Constants.MANIFESTS, Constants.REF_DATA, gov, manifest + Constants.JSON)
+            records = []
+            for one in to_merge:
+                for look_up in look_ups:
+                    m_path = look_up.get(one)
+                    if m_path is not None:
+                        to_merge_manifest = Constants.load_json(m_path)
+                        records.extend(to_merge_manifest.get(Constants.REFERENCE_DATA, []))
+                        break
+            Constants.save_json(m_file,
+                                {Constants.SYS_KIND: Constants.MANIFEST_KIND, Constants.REFERENCE_DATA: records})
+
+    @staticmethod
+    def __determine_merged_governance(counts: list) -> str:
+        last_count = 0
+        last_gov = ''
+        for i, count in enumerate(counts):
+            if count > 0 and count > last_count:
+                last_count += 1
+                last_gov = Constants.GOV_CODES[i]
+        return last_gov
+
+    def __order_manifests(self):
+        order = OrderManifestForReferentialIntegrity(self.dependencies, self.scanner.json_manifests)
+        for manifest in self.dependencies.manifests_to_be_ordered():
+            file_name = self.scanner.json_manifests.preferred.get(manifest)
+            if file_name is not None:
+                order.order_manifest(manifest)
+                print(f'ordering {file_name}')
+
+    def __report_changes(self, record: dict, data: dict):
+        change = data.get(Constants.CHANGE_LOG)
+        kind = record.get(Constants.SYS_KIND)
+        rid = record.get(Constants.SYS_ID)
+        if change and kind and rid:
+            self.change_report_dict.add_one_change_log_record(kind, rid, change)
+
+
+class GitScanner(object):
+    UNCOMMITTED_CHANGES = 'Uncommitted changes'
+    NO_SHA = 'No SHA yet'
+
+    def __init__(self):
+        self.data = {}
+        self.repo = Repo()
+        self.commit_lut = self.__make_sha_look_up()
+        print('Scanning repository')
+        self.last_commit_sha = self.repo.git.rev_parse(self.repo.head.object.hexsha, short=8)
+        self.untracked_or_uncommitted = False
+        self.active_branch = self.repo.active_branch
+        self.uncommitted = [item.a_path for item in self.repo.index.diff(None)]
+        count = 0
+        for (_path, _stage), entry in self.repo.index.entries.items():
+            folder, workbook = self.__get_folder_and_workbook(_path)
+            if folder and workbook:
+                if workbook not in Constants.EXCLUDED_WORKBOOKS:
+                    print('.', end='')
+                    count += 1
+                    if count % 50 == 0:
+                        print('')
+                    sys.stdout.flush()
+                    data = self.data.get(workbook, {})
+                    data[folder] = {}
+                    status = self.UNCOMMITTED_CHANGES if _path in self.uncommitted else 'Committed'
+                    data[folder][Constants.COMMIT] = status
+                    log = self.repo.git.log(_path)
+                    if len(log) > 0:
+                        commit_id = self.repo.git.log(_path).splitlines()[0].split(' ')[-1]
+                        commit = self.repo.commit(commit_id)
+                        data[folder][Constants.DATE] = commit.committed_datetime.astimezone(pytz.UTC).isoformat()
+                        if status == self.UNCOMMITTED_CHANGES:
+                            sha = self.NO_SHA
+                            self.untracked_or_uncommitted = True
+                        else:
+                            sha = self.repo.git.rev_parse(commit_id, short=8)
+                        data[folder][Constants.SHA] = sha
+                    else:  # new or renamed
+                        data[folder][Constants.DATE] = '-'
+                        data[folder][Constants.SHA] = self.NO_SHA
+                        self.untracked_or_uncommitted = True
+                    data[folder][Constants.PATH] = _path
+                    self.data[workbook] = data
+                elif workbook == Constants.UOM_CONFIG:
+                    l_cdt = UoMConfigurations.get_commit_date()
+                    l_sha = next((sha for sha, cdt in self.commit_lut.items() if cdt == l_cdt), '-')
+                    data = self.data.get(workbook, {})
+                    data[folder] = {}
+                    data[folder][Constants.DATE] = l_cdt.astimezone(pytz.UTC).isoformat()
+                    data[folder][Constants.SHA] = l_sha
+                    data[folder][Constants.COMMIT] = 'Multiple input workbooks'
+                    data[folder][Constants.PATH] = _path
+                    self.data[workbook] = data
+                elif workbook in Constants.EXCEPTION_WORKBOOKS:
+                    data = self.data.get(workbook, {})
+                    data[folder] = {
+                        Constants.DATE: '-',
+                        Constants.SHA: 'No content in workbook',
+                        Constants.COMMIT: 'Content only in manifest',
+                    }
+
+                    data[folder][Constants.PATH] = _path
+                    self.data[workbook] = data
+
+        self.json_manifests = JsonManifests(self.repo)
+        print('\nFinished scanning the repository.\n')
+
+    def __make_sha_look_up(self) -> dict:
+        path = os.path.join(Constants.ROOT, Constants.SHA_DICTIONARY)
+        branch_name = str(self.repo.active_branch)
+        current = None
+        go_back_to = Constants.OSDU_R3_DATE
+        commit_dict = {}
+        if os.path.exists(path):
+            commit_sha_dict = Constants.load_json(path)
+            cache_branch = commit_sha_dict.get(Constants.BRANCH, '')
+            if cache_branch == branch_name:
+                commit_dict = self.__convert_dates(commit_sha_dict.get(Constants.SHA_DICT, {}), to_file=False)
+                go_back_to = datetime.datetime.fromisoformat(
+                    commit_sha_dict.get(Constants.YOUNGEST_COMMIT, str(Constants.OSDU_R3_DATE)))
+        else:
+            commit_dict = {}
+        if not commit_dict:
+            print('Generating commit SHA look-up.')
+        else:
+            print('Using cached commit SHA look-up.')
+
+        last_commit = None
+        for c in self.repo.iter_commits(branch_name):
+            k = c.hexsha
+            k = self.repo.git.rev_parse(k, short=8)
+            last_commit = last_commit or c.committed_datetime
+            if current is None:
+                current = c.committed_datetime
+            else:
+                current = c.committed_datetime if c.committed_datetime < current else current
+            commit_dict[k] = c.committed_datetime
+            if go_back_to >= current:
+                break
+        Constants.save_json(path, {Constants.BRANCH: branch_name,
+                                   Constants.YOUNGEST_COMMIT: str(last_commit),
+                                   Constants.SHA_DICT: self.__convert_dates(commit_dict, to_file=True)})
+        return commit_dict
+
+    @staticmethod
+    def __convert_dates(in_dict: dict, to_file=True) -> dict:
+        return {key: str(value) if to_file else datetime.datetime.fromisoformat(value) for key, value in
+                in_dict.items()}
+
+    @staticmethod
+    def __get_folder_and_workbook(rel_path):
+        folder = None
+        workbook = None
+        if rel_path.endswith(ManifestGenerator.XLSX_EXTENSION):
+            folder = os.path.dirname(rel_path)
+            workbook = os.path.basename(rel_path)
+        return folder, workbook
+
+    @staticmethod
+    def last_commit(path: str) -> Tuple[Union[str, None], Union[datetime.datetime, None]]:
+        with contextlib.suppress(ValueError):
+            repo = Repo()
+            commits = repo.iter_commits(paths=path)
+            for commit in commits:
+                return repo.git.rev_parse(commit, short=8), commit.committed_datetime
+        return None, None
+
+
+if __name__ == '__main__':
+    mg = ManifestGenerator()
