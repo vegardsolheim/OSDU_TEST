@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "AbstractSystemProperties Outgoing Relationships View" <<rectangle>>
+package "entity-type Outgoing Relationships View" <<rectangle>>
 {
 class "<size:16>entity-type</size>" as entity-type <<entity-type>>
 class "AnyGroupTypeObject" <<any-group-type>>

@@ -13,7 +13,7 @@ class SemanticVersionComparison(object):
         return self.older_entity == self.young_entity
 
     def report_context(self) -> str:
-        return '{}.{} -> {}'.format(self.older_entity, '.'.join(self.older_versions_s), '.'.join(self.young_versions_s))
+        return f"{self.older_entity}.{'.'.join(self.older_versions_s)} -> {'.'.join(self.young_versions_s)}"
 
     @staticmethod
     def compare(item1, item2) -> int:

@@ -1,4 +1,5 @@
 <a name="TOC"></a>
+
 ### Table of Contents
 
 [[_TOC_]]
@@ -8,13 +9,13 @@ A geographic object which can be described by a set of points.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractSpatialLocation:1.1.0`
 * Schema status: PUBLISHED
 * **Migration Guide (M12)** [`osdu:wks:AbstractSpatialLocation:1.0.0` &rarr; `osdu:wks:AbstractSpatialLocation:1.1.0`](../../Guides/MigrationGuides/M12/AbstractSpatialLocation.1.0.0.md)
-* Link to &rarr; [Proposal workbook AbstractSpatialLocation.1.1.0.xlsx](../../Proposals/abstract/AbstractSpatialLocation.1.1.0.xlsx) — (the link is only navigable in the Member GitLab)
+* Link to &rarr; Proposal workbook [AbstractSpatialLocation.1.1.0.xlsx](../../Proposals/abstract/AbstractSpatialLocation.1.1.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractSpatialLocation.1.1.0.json](../../Authoring/abstract/AbstractSpatialLocation.1.1.0.json)
 * Link to &rarr; [Generated Schema AbstractSpatialLocation.1.1.0.json](../../Generated/abstract/AbstractSpatialLocation.1.1.0.json)
 * Link to &rarr; [Community Schema Registration Resource AbstractSpatialLocation.1.1.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//abstract/AbstractSpatialLocation.1.1.0.json)
- 
+
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
+
 
 # E-R Diagrams AbstractSpatialLocation
 
@@ -23,30 +24,30 @@ A geographic object which can be described by a set of points.
 
 ![AbstractSpatialLocation](../_diagrams/abstract/AbstractSpatialLocation.1.1.0.png)
 
- 
+
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
+
 
 ## AbstractSpatialLocation Referenced by other Entities
 
 ![AbstractSpatialLocation](../_diagrams/abstract/AbstractSpatialLocation.1.1.0.ref.png)
 
- 
+
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
+
 
 ## Legend
 
 ![Legend](../_diagrams/Legend.png)
 
- 
+
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
+
 
 # AbstractSpatialLocation Properties
 
 ## Table of AbstractSpatialLocation Properties (Version 1.1.0)
- 
+
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |SpatialLocationCoordinatesDate| |string|optional|Spatial Location Coordinates Date|Date when coordinates were measured or retrieved.|(No pattern)|date-time|DateTime|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -60,9 +61,9 @@ A geographic object which can be described by a set of points.
 |AppliedOperations[]| |string|optional|Operations Applied|The audit trail of operations applied to the coordinates from the original state to the current state. The list may contain operations applied prior to ingestion as well as the operations applied to produce the Wgs84Coordinates. The text elements refer to ESRI style CRS and Transformation names, which may have to be translated to EPSG standard names.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|["conversion from ED_1950_UTM_Zone_31N to GCS_European_1950; 1 points converted", "transformation GCS_European_1950 to GCS_WGS_1984 using ED_1950_To_WGS_1984_24; 1 points successfully transformed"]|
 |SpatialParameterTypeID &rarr; [SpatialParameterType](../reference-data/SpatialParameterType.1.0.0.md)| |string|optional|Spatial Parameter Type Id|A type of spatial representation of an object, often general (e.g. an Outline, which could be applied to Field, Reservoir, Facility, etc.) or sometimes specific (e.g. Onshore Outline, State Offshore Outline, Federal Offshore Outline, 3 spatial representations that may be used by Countries).|<code>^[\w\-\.]+:reference-data\-\-SpatialParameterType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [SpatialParameterType](../reference-data/SpatialParameterType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |SpatialGeometryTypeID &rarr; [SpatialGeometryType](../reference-data/SpatialGeometryType.1.0.0.md)| |string|optional|Spatial Geometry Type Id|Indicates the expected look of the SpatialParameterType, e.g. Point, MultiPoint, LineString, MultiLineString, Polygon, MultiPolygon. The value constrains the type of geometries in the GeoJSON Wgs84Coordinates and AsIngestedCoordinates.|<code>^[\w\-\.]+:reference-data\-\-SpatialGeometryType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [SpatialGeometryType](../reference-data/SpatialGeometryType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
- 
+
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
+
 
 # AbstractSpatialLocation.1.1.0 Usage
 
@@ -80,9 +81,9 @@ A geographic object which can be described by a set of points.
 | Included by | [Wellbore.1.1.1](../master-data/Wellbore.1.1.1.md) | GeographicBottomHoleLocation | one |  |
 | Included by | [Wellbore.1.2.0](../master-data/Wellbore.1.2.0.md) | ProjectedBottomHoleLocation | one |  |
 | Included by | [Wellbore.1.2.0](../master-data/Wellbore.1.2.0.md) | GeographicBottomHoleLocation | one |  |
- 
+
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
+
 
 # About the Report
 
@@ -103,9 +104,9 @@ Arrays are indicated in "Cumulative Name" by `[]`.
 
 In some places the schema uses the `oneOf` JSON schema keyword. The array members represent schema options or alternatives. Only one option is realized in a specific record. For the documentation the alternatives are listed in the "Parent Type" column with the `oneOf[n]` label; "n" represents the running number of the option in the `oneOf` array.
 
- 
+
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
+
 # Copyright Notice
 _**Copyright 2022, The Open Group**_ <br/>
 _Licensed under the Apache License, Version 2.0 (the "License"); you may not use this file except in compliance with the License. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0 . Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License._

@@ -41,7 +41,7 @@ class ExcelProposalParser(object):
         else:
             repo = LocalRepo()
             all_files = repo.find_files_to_update('.xlsx')
-        Progress.SCHEMA_RANGE += len(all_files)
+        Progress.SCHEMAS_RANGE += len(all_files)
         for file in all_files:
             if self.__parse_this_workbook(file):
                 self.__parse_one_proposal_file(file)
@@ -122,7 +122,7 @@ class ExcelProposalParser(object):
             )
 
     def __validate_name_consistency(self, authoring_path: str):
-        e_xls = os.path.basename(self.current_xlsx)[:-5]
+        e_xls = os.path.basename(self.current_xlsx)[:-5].replace(Constants.REF_DATA_SCHEMA_WORKBOOK_PREFIX, '')
         e_jsn = os.path.basename(authoring_path)[:-5]
         g_xls = os.path.basename(os.path.dirname(self.current_xlsx))
         g_jsn = os.path.basename(os.path.dirname(authoring_path))
@@ -306,9 +306,7 @@ class ExcelProposalParser(object):
             )
             if entity_type.endswith(Constants.JSON_EXTENSION):
                 entity_type = entity_type.replace(Constants.JSON_EXTENSION, '')
-            to_rework = self.rework.get(self.pps.authoring, {})
-            to_rework[name] = entity_type
-            self.rework[self.pps.authoring] = to_rework
+            self.__validate_inclusion_set_rework(entity_type, name)
         else:
             # do we have a version number?
             parts = entity_type.split('.')
@@ -319,12 +317,14 @@ class ExcelProposalParser(object):
                 Logger.log_error_or_warning(
                     f'Warning {self.current_workbook}: this schema version is unexpected: {entity_type}'
                 )
-
                 entity_type = entity_type.split('.')[0]
-                to_rework = self.rework.get(self.pps.authoring, {})
-                to_rework[name] = entity_type
-                self.rework[self.pps.authoring] = to_rework
+                self.__validate_inclusion_set_rework(entity_type, name)
         return entity_type
+
+    def __validate_inclusion_set_rework(self, entity_type, name):
+        to_rework = self.rework.get(self.pps.authoring, {})
+        to_rework[name] = entity_type
+        self.rework[self.pps.authoring] = to_rework
 
     def __create_entity_schema_header(self):
         gov_model = self.pps.header_obj_values.get(

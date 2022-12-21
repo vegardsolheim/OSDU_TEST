@@ -1,3 +1,4 @@
+import contextlib
 import os
 import datetime
 import csv
@@ -61,7 +62,7 @@ class CsvReader(object):
 class IssuesReport(CsvReader):
     def __init__(self, rep_name: str):
         super().__init__()
-        search = 'osdu-subcommittees-data-def-work-products-{}_issues_*.csv'.format(rep_name)
+        search = f'osdu-subcommittees-data-def-work-products-{rep_name}_issues_*.csv'
         files = Utility.find_files(['_doc', 'GitLabBranches'], Constants.SCHEMA_ROOT, search)
         if not files:
             Logger.error_abort('No issue reports found.\n'
@@ -88,7 +89,7 @@ class BranchResponsibilities(CsvReader):
         if os.path.isfile(path):
             self.responsibilities = self.read(path, ['Repo', 'Branch'])
         else:
-            Logger.error_abort('Expected BranchResponsibilities.csv is missing: {}'.format(path))
+            Logger.error_abort(f'Expected BranchResponsibilities.csv is missing: {path}')
 
     def get_info(self, repo_name: str, branch: str):
         key = '.'.join([repo_name, branch])
@@ -155,16 +156,14 @@ class LocalRepo(object):
     def remove_credentials(git_url: str) -> str:
         result = git_url
         if result.startswith('https://oauth2'):
-            result = 'https://{}'.format('@'.join(result.split('@')[1:]))
+            result = f"https://{'@'.join(result.split('@')[1:])}"
         return result
 
     def last_commit(self, path: str) -> Tuple[Union[str, None], Union[datetime.datetime, None]]:
-        try:
+        with contextlib.suppress(ValueError):
             commits = self.repo.iter_commits(paths=path)
             for commit in commits:
                 return self.repo.git.rev_parse(commit, short=8), commit.committed_datetime
-        except ValueError:
-            pass
         return None, None
 
     @staticmethod
@@ -220,11 +219,15 @@ class LocalRepo(object):
             branch = row_key.split('.')[-1]
             if branch not in all_branches.keys():
                 responsibilities.set_branch_deleted_state(repo_name, branch, 'Deleted')
-        lines = ['# "{}" Repository Branch Status'.format(repo_name), '',
-                 '* Issues Report date {}'.format(issues.get_report_date()),
-                 '* Branch Report date {}'.format(datetime.datetime.utcnow().isoformat()), '',
-                 self.__format_row(columns),
-                 self.__format_row(['---' for i in range(len(columns))])]
+        lines = [
+            f'# "{repo_name}" Repository Branch Status',
+            '',
+            f'* Issues Report date {issues.get_report_date()}',
+            f'* Branch Report date {datetime.datetime.now(datetime.timezone.utc).isoformat()}',
+            '',
+            self.__format_row(columns),
+            self.__format_row(['---' for _ in range(len(columns))]),
+        ]
         for key in sorted(all_branches.keys(), key=str.casefold):
             branch = all_branches[key]
             elements = [branch.get(key) for key in columns]
@@ -234,18 +237,14 @@ class LocalRepo(object):
 
     @staticmethod
     def __branch_link(repo_name: str, branch_name) -> str:
-        url = 'https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/{}/-/tree/{}'.format(
-            repo_name, branch_name
-        )
+        url = f'https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/{repo_name}/-/tree/{branch_name}'
         return LocalRepo.__link_fmt().format(branch_name, url)
 
     @staticmethod
     def __issue_link(repo_name: str, issue) -> str:
         if issue == '-':
             return issue
-        url = 'https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/{}/-/issues/{}'.format(
-            repo_name, issue
-        )
+        url = f'https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/{repo_name}/-/issues/{issue}'
         return LocalRepo.__link_fmt().format(issue, url)
 
     @staticmethod
@@ -261,7 +260,7 @@ class LocalRepo(object):
         results = list(self.repo.iter_commits(commit_range))
         ahead = 0
         behind = 0
-        print('Branch {} has {} commits differences'.format(branch_name, str(len(results))))
+        print(f'Branch {branch_name} has {len(results)} commits differences')
         if LocalRepo.QUICK:
             return str(len(results))
         for commit in results:
@@ -272,11 +271,11 @@ class LocalRepo(object):
                 ahead += 1
             else:
                 behind += 1
-        return '-{} +{}'.format(behind, ahead)
+        return f'-{behind} +{ahead}'
 
     @staticmethod
     def __format_row(elements: list) -> str:
-        return '| {} |'.format(' | '.join(elements))
+        return f"| {' | '.join(elements)} |"
 
 
 class BranchStatusReport(object):

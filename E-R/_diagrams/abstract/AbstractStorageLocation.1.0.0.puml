@@ -29,9 +29,5 @@ class "Organisation" <<master-data>>
 "AbstractStorageLocation" --> "1" "Organisation" : "StorageOrganisationID"
 class "StorageFacility" <<master-data>>
 "AbstractStorageLocation" --> "1" "StorageFacility" : "StorageFacilityID"
-
-class "Reference Data Relationships" <<reference-data>> {
-}
-"AbstractStorageLocation" .up.> "Reference Data Relationships"
 }
 @enduml

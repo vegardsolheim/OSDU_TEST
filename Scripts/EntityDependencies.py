@@ -61,45 +61,6 @@ class EntityDependencies(object):
         return EntityDependencies.ENTITY_DEPENDENCIES_PATH
 
     @staticmethod
-    def look_up_by_kind(entity_dep: dict, kind: str) -> Tuple[str, dict]:
-        r_file = ''
-        r_dep = {}
-        p_sem_ver, d = SemanticVersionComparison.extract_semantic_version(kind)
-        for key, dep in entity_dep.items():
-            o_kind = dep.get(Constants.SYS_KIND, '')
-            if o_kind == kind:  # this only ever works with sem_ver populated
-                return key, dep
-            elif o_kind.startswith(kind):
-                c_sem_ver, d = SemanticVersionComparison.extract_semantic_version(o_kind)
-                if SemanticVersionComparison.is_higher_version(p_sem_ver, c_sem_ver):
-                    p_sem_ver = c_sem_ver
-                    r_file = key
-                    r_dep = dep
-        return r_file, r_dep
-
-    @staticmethod
-    def get_outward_relationship(entity_dep: dict, relation: dict) -> Tuple[str, dict]:
-        gt = relation.get(EntityDependencies.TARGET_GROUP)
-        if gt is not None and gt not in Constants.NO_SYSTEM_PROPERTIES_GROUP_TYPES:
-            t = f"{gt}{Constants.SEPARATOR_UNESCAPED}{relation.get(EntityDependencies.TARGET_ENTITY, '')}:"
-
-        else:
-            t = relation.get(EntityDependencies.TARGET_ENTITY, '')
-            t = EntityDependencies.__take_care_of_sem_version(t)
-        kind = ':'.join([Constants.DEFAULT_KIND_AUTHORITY, Constants.WKS, t])
-        return EntityDependencies.look_up_by_kind(entity_dep, kind)
-
-    @staticmethod
-    def __take_care_of_sem_version(entity_name: str) -> str:
-        result = entity_name
-        if ':' in entity_name:  # if it is already a kind we are done
-            return result
-        parts = entity_name.split('.')
-        if len(parts) > 3:  # semantic version number included
-            result = '.'.join(parts[:-3]) + ':' + '.'.join(parts[-3:])
-        return result
-
-    @staticmethod
     def __find_orphaned_types() -> dict:
         prefix = f'^{Constants.DEFAULT_KIND_AUTHORITY}:{Constants.WKS}:'
         has_semver = re.compile('^.+\\.\\d+\\.\\d+\\.\\d+$')  # in the schema we use [0-9] but this is same as \d
@@ -109,9 +70,9 @@ class EntityDependencies(object):
         for key, value in e_dep.ENTITY_DEPENDENCIES.items():
             if '*' not in key:
                 kind = value.get(Constants.SYS_KIND, 'ErrorKind')
-                for relation in value.get('relations', []):
-                    tg = relation.get('targetGroup')
-                    te = relation.get('targetEntity')
+                for relation in value.get(EntityDependencies.RELATIONS, []):
+                    tg = relation.get(EntityDependencies.TARGET_GROUP)
+                    te = relation.get(EntityDependencies.TARGET_ENTITY)
                     if tg is not None and te is not None:
                         if has_semver.search(te):
                             te = '.'.join(te.split('.')[:-3])
@@ -260,11 +221,11 @@ class EntityDependencies(object):
         for entity, dep in EntityDependencies.ENTITY_DEPENDENCIES.items():
             relations = {}
             kind = dep.get(Constants.SYS_KIND)
-            for rel in dep.get('relations', []):
+            for rel in dep.get(EntityDependencies.RELATIONS, []):
                 prp = rel.get('name')
-                if rel.get(Constants.TYPE, '') == 'relation':
+                if rel.get(Constants.TYPE, '') == EntityDependencies.RELATION:
                     groups = relations.get(prp, [])
-                    groups.append(rel.get('targetGroup'))
+                    groups.append(rel.get(EntityDependencies.TARGET_GROUP))
                     relations[prp] = groups
             r_single = []
             r_multi = []
@@ -297,6 +258,15 @@ class EntityDependencies(object):
             elif r_type == 'AnyCrsFeatureCollection':
                 return EntityDependencies.__find_latest_version_for_name(Constants.ANY_CRS_GEO_JSON_OSDU_PROPERTIES)
         return None
+
+    @staticmethod
+    def entity_keys_given_files_name(path: str) -> Union[list[str]]:
+        base_name = os.path.splitext(os.path.basename(path))[0]
+        if base_name in EntityDependencies.ENTITY_DEPENDENCIES:
+            return [base_name]
+        if candidates := [key for key in EntityDependencies.ENTITY_DEPENDENCIES.keys() if key.endswith(base_name)]:
+            return candidates
+        return []
 
 
 class DomainAssociation(object):

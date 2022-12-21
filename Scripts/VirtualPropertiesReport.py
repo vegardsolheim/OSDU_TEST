@@ -4,9 +4,11 @@ import copy
 from typing import Tuple
 
 from Scripts.Constants import Constants
+from Scripts.Utility import Utility
 from Scripts.Logger import Logger
 from Scripts.VirtualProperties import VirtualProperties
 from Scripts.EntityTypeToMarkdown import EntityTypeToMarkdown
+from Scripts.EntityInfo import EntityInfo
 
 
 class VirtualPropertiesReport(object):
@@ -53,8 +55,8 @@ class VirtualPropertiesReport(object):
 
     @staticmethod
     def __header() -> list:
-        h_loc = '`{}`<br>({})'.format(Constants.VIRTUAL_DEFAULT_LOCATION, 'Priority List')
-        h_nam = '`{}`<br>({})'.format(Constants.VIRTUAL_DEFAULT_NAME, 'Priority List')
+        h_loc = f'`{Constants.VIRTUAL_DEFAULT_LOCATION}`<br>(Priority List)'
+        h_nam = f'`{Constants.VIRTUAL_DEFAULT_NAME}`<br>(Priority List)'
         return [VirtualPropertiesReport.__FMT.format('|'.join(['Kind', h_loc, h_nam, 'Comment'])),
                 VirtualPropertiesReport.__FMT.format('|'.join(['----', '----', '----', '----']))]
 
@@ -78,37 +80,28 @@ class VirtualPropertiesReport(object):
         last_gt = ''
         e_r_path = os.path.dirname(VirtualPropertiesReport.path())
         for k in sorted(VirtualPropertiesReport.SPC_PRIORITY.keys()):
-            gt_it = k.split(':')[2]
-            et = f'{gt_it.split(Constants.SEPARATOR_UNESCAPED)[-1]}.' + k.split(':')[-1]
+            ei = EntityInfo.from_kind(k)
+            gt = ei.group_type
+            et = ei.entity_version()
             md = et_to_md.find_markdown_for_entity(et)
-            if Constants.SEPARATOR_UNESCAPED in k:
-                gt = gt_it.split(Constants.SEPARATOR_UNESCAPED)[0]
-            elif 'Abstract' in k:
-                gt = 'abstract'
-            elif gt_it == 'Manifest':
-                gt = gt_it.lower()
-            else:
-                gt = 'unknown group-type'
             generic = VirtualPropertiesReport.__generic_kind(k, gt)
             if gt in ['unknown group-type', Constants.TYPE, *Constants.NO_SYSTEM_PROPERTIES_GROUP_TYPES] or \
-                    k == generic:
+                                k == generic:
                 continue  # skip this
             pr, pc, nm = VirtualPropertiesReport.__get_priority_order_and_comments(k)
             if gt != last_gt:
-                lines.extend(['', Constants.BACK_TO_TOC, '', '## {}'.format(gt)])
+                lines.extend(['', Constants.BACK_TO_TOC, '', f'## {gt}'])
                 last_gt = gt
                 lines.extend(VirtualPropertiesReport.__header())
 
             if md is not None:
                 ref = pathlib.Path(os.path.relpath(md, e_r_path)).as_posix()
-                link = '&rarr; [{}]({})'.format(k, ref)
+                link = f'&rarr; [{k}]({ref})'
             else:
                 et_to_md.set_re_run_flag()
                 link = k
-                Logger.log_error_or_warning(
-                    'Warning: md-file for {} does not yet exist. Re-run.'.format(link)
-                )
-            r = '{} | {} | {} | {}'.format(link, '<br>'.join(pr), '<br>'.join(nm), '<br>'.join(pc))
+                Logger.log_error_or_warning(f'Warning: md-file for {link} does not yet exist. Re-run.')
+            r = f"{link} | {'<br>'.join(pr)} | {'<br>'.join(nm)} | {'<br>'.join(pc)}"
             r = VirtualPropertiesReport.__FMT.format(r)
             lines.append(r)
         lines.extend(['', Constants.BACK_TO_TOC])
@@ -123,11 +116,11 @@ class VirtualPropertiesReport(object):
         if len(VirtualPropertiesReport.SPC_PRIORITY[k].get(VirtualPropertiesReport.SCHEMA_LOC, [])) == 0:
             lc_prefix = VirtualPropertiesReport.NO_LOC + sep
         elif len(VirtualPropertiesReport.SPC_PRIORITY[k].get(VirtualPropertiesReport.ACTUAL_LOC, [])) < \
-                len(VirtualPropertiesReport.SPC_PRIORITY[k].get(VirtualPropertiesReport.SCHEMA_LOC, [])):
-            lc_prefix = 'Incorrect spatial priority definition' + sep
+                            len(VirtualPropertiesReport.SPC_PRIORITY[k].get(VirtualPropertiesReport.SCHEMA_LOC, [])):
+            lc_prefix = f'Incorrect spatial priority definition{sep}'
         for idx in sorted(VirtualPropertiesReport.SPC_PRIORITY[k].get(VirtualPropertiesReport.ACTUAL_LOC, {}).keys()):
             item = VirtualPropertiesReport.SPC_PRIORITY[k][VirtualPropertiesReport.ACTUAL_LOC][idx]
-            loc_pr.append('{}: {}'.format(idx + 1, item.get(VirtualPropertiesReport.NAME, 'error')))
+            loc_pr.append(f"{idx + 1}: {item.get(VirtualPropertiesReport.NAME, 'error')}")
             pca = item.get(VirtualPropertiesReport.COMMENT, 'error')
             if pca == VirtualPropertiesReport.NO_LOC and lc_prefix.startswith(VirtualPropertiesReport.NO_LOC):
                 loc_cc.append(pca)
@@ -145,22 +138,21 @@ class VirtualPropertiesReport(object):
         elif VirtualPropertiesReport.__all_equal_in_list(loc_cc):
             loc_cc = [loc_cc[0]] if loc_cc else []
         if lc_prefix not in ['', VirtualPropertiesReport.NO_LOC + sep]:
-            Logger.log_error_or_warning('Error {} for kind {}'.format(lc_prefix, k))
+            Logger.log_error_or_warning(f'Error {lc_prefix} for kind {k}')
         return loc_pr, [*loc_cc, *nm_cc], nm_ac
 
     @staticmethod
     def __check_default_names(nm_ac: list, nm_sc: list) -> list:
-        if len(nm_ac) == len(nm_sc):
-            if len(nm_ac) == 1 and nm_ac[0] == nm_sc[0]:
-                return []
-            else:
-                nm_ac_sorted = sorted(nm_ac)
-                nm_sc_sorted = sorted(nm_sc)
-                ok = True
-                for i, nma in enumerate(nm_ac_sorted):
-                    ok = ok and nma == nm_sc_sorted[i]
-                return [] if ok else ['Incoherent names']
-        return ['Incoherent names']
+        if len(nm_ac) != len(nm_sc):
+            return ['Incoherent names']
+        if len(nm_ac) == 1 and nm_ac[0] == nm_sc[0]:
+            return []
+        nm_ac_sorted = sorted(nm_ac)
+        nm_sc_sorted = sorted(nm_sc)
+        ok = True
+        for i, nma in enumerate(nm_ac_sorted):
+            ok = ok and nma == nm_sc_sorted[i]
+        return [] if ok else ['Incoherent names']
 
     @staticmethod
     def __all_equal_in_list(lst):
@@ -172,10 +164,7 @@ class VirtualPropertiesReport(object):
 
     @staticmethod
     def save(e_to_md: EntityTypeToMarkdown):
-        path = VirtualPropertiesReport.path()
-        os.makedirs(os.path.dirname(path), exist_ok=True)
-        with open(path, "w", encoding=Constants.UTF8) as text_file:
-            text_file.writelines('\n'.join(VirtualPropertiesReport.report(e_to_md)))
+        Utility.save_md(VirtualPropertiesReport.report(e_to_md), VirtualPropertiesReport.path())
 
     @staticmethod
     def finalize(kind: str):
