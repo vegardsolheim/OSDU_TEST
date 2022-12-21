@@ -1,15 +1,9 @@
 # Python virtualenv
 /venv/
 
-/CompareToArea/
-ReferenceValues/Compare.py
+/ReferenceValues/CompareToArea/
+/ReferenceValues/Compare.py
 .sha.dictionary.json
-
-# PyCharm/IntellIJ
-.idea
-
-# cache
-/__pycache__/
 
 # Excel opened spreadsheet temporary files
 ~$*
@@ -17,7 +11,6 @@ ReferenceValues/Compare.py
 # Spelling mistakes?
 /ReferenceValues/Resources/osdu-spelling-error-report.txt
 /ReferenceValues/Resources/osdu-spelling.new.dictionary
-
 
 # local cache for http reponses
 /ReferenceValues/Resources/IOGP/.http_cache/
