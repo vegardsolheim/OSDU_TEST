@@ -1187,7 +1187,7 @@ class OsduSchemaComposer(object):
                 return
             self.__related_types(dep, related_ones, visited)
         else:
-            if target == Constants.ANY_OBJECT and self.__current_ref_type not in self.depend_on_all_reference_data:
+            if Constants.ANY_OBJECT in target and self.__current_ref_type not in self.depend_on_all_reference_data:
                 self.depend_on_all_reference_data.append(self.__current_ref_type)
                 return
             for fn, dep in self.entity_dependencies.items():
@@ -1219,8 +1219,8 @@ class OsduSchemaComposer(object):
         for key, values in merge.items():
             name = self.__merged_manifest_name(values)
             ets = [value.split(Constants.SEPARATOR_UNESCAPED)[-1] for value in values]
-            merged_manifests[key.split(Constants.SEPARATOR_UNESCAPED)[-1]] = {'Components': sorted(ets),
-                                                                              'MergedManifest': name}
+            merged_manifests[key.split(Constants.SEPARATOR_UNESCAPED)[-1]] = {Constants.COMPONENTS: sorted(ets),
+                                                                              Constants.MERGED_MANIFEST: name}
             for val in values:
                 if val not in merged_types:
                     merged_types.append(val)
@@ -1229,7 +1229,7 @@ class OsduSchemaComposer(object):
         for vt in ref_value_types:
             et = vt.split(Constants.SEPARATOR_UNESCAPED)[-1]
             if et in merged_manifests:
-                mm = merged_manifests[et]['MergedManifest']
+                mm = merged_manifests[et][Constants.MERGED_MANIFEST]
                 if not in_sequence[mm]:
                     sequence.append(mm)
                     if mm not in must_be_ordered:

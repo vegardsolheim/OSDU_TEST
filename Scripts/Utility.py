@@ -44,7 +44,7 @@ class Utility(object):
         return os.path.abspath(os.path.dirname(root)) if os.path.isfile(root) else root
 
     @staticmethod
-    def load_json(path):
+    def load_json(path: str) -> Union[dict, list]:
         """Load a JSON file given as path"""
         if path is None:
             Logger.error_abort('Error loading JSON - source schema does not exist')

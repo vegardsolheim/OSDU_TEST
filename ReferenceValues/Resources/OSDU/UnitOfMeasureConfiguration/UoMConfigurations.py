@@ -11,13 +11,15 @@ from typing import Union, Tuple
 from openpyxl.worksheet.worksheet import Worksheet
 from UnitOfMeasureConfigurationData import UnitOfMeasureConfigurationData, \
     Configuration, AbstractPropertyType
+from Scripts.Constants import Constants
 
 
 class Utility(object):
     EPSILON = 1e-07
-    ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
-    REL_PATH = ['Resources', 'OSDU', 'UnitOfMeasureConfiguration']
-    ENERGISTICS_MAPPING_PATH = ['Resources', 'Energistics', 'EnergisticsMappings', 'UoM-Mappings']
+    ROOT = os.path.dirname(
+        os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))))
+    REL_PATH = ['ReferenceValues', 'Resources', 'OSDU', 'UnitOfMeasureConfiguration']
+    ENERGISTICS_MAPPING_PATH = ['ReferenceValues', 'Resources', 'Energistics', 'EnergisticsMappings', 'UoM-Mappings']
     UTF8 = 'utf-8'
 
     @staticmethod
@@ -96,7 +98,7 @@ class UoM(object):
 
     def __init__(self):
         self.mappings = AllEnergisticsMaps()
-        directory = os.path.join(Utility.ROOT, 'Manifests', 'reference-data', 'OPEN')
+        directory = os.path.join(Utility.ROOT, 'ReferenceValues', 'Manifests', 'reference-data', 'OPEN')
         records = Utility.load_json(os.path.join(directory, 'UnitQuantity.1.0.0.json')).get('ReferenceData', [])
         self.unit_quantity = self.__create_dictionary(records)
         records = Utility.load_json(os.path.join(directory, 'UnitOfMeasure.1.0.0.json')).get('ReferenceData', [])
@@ -228,7 +230,7 @@ class RootConfiguration(object):
         if pty is not None:
             pty_name = pty['Name']
             pty_id = pty[self.SYS_ID]
-            cfg.property_type = AbstractPropertyType(name=pty_name, property_type_id=pty_id + ':')
+            cfg.property_type = AbstractPropertyType(name=pty_name, property_type_id=f'{pty_id}:')
             return True
         return False
 
@@ -524,7 +526,7 @@ class ExxonMobilConfiguration(RootConfiguration):
 
 
 class UoMConfigurations(object):
-    PATH = ['Manifests', 'reference-data', 'LOCAL', 'UnitOfMeasureConfiguration.1.0.0.json']
+    PATH = ['ReferenceValues', 'Manifests', 'reference-data', 'LOCAL', 'UnitOfMeasureConfiguration.1.0.0.json']
 
     def __init__(self):
         uom = UoM()

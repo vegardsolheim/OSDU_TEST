@@ -49,6 +49,7 @@ class Constants(object):
     PROPOSALS_FOLDER = ['Proposals']
     MANIFESTS_FOLDER = ['Manifests']
     EXAMPLES_FOLDER = ['Examples']
+    REFERENCE_VALUES = 'ReferenceValues'
     WORKED_EXAMPLES_FOLDER = ['Examples', 'WorkedExamples']
     WORKED_EXAMPLES_GUIDE_FOLDER = [*WORKED_EXAMPLES_FOLDER, '_Guide']
     MIGRATION_FOLDER = ['Guides', 'MigrationGuides']
@@ -113,6 +114,7 @@ class Constants(object):
     REF_VALUE_INGESTION_SEQUENCE = 'ReferenceValueTypeDependencies.json'
     MERGED_MANIFESTS = 'MergedManifests'
     MERGED_MANIFEST = 'MergedManifest'
+    COMPONENTS = 'Components'
     SUPERSEDED_BY = 'superseded_by'
     SUPERSEDED_BY_LATEST = 'superseded_by_latest'
     TYPE_MANIFESTS = '{}.Manifests.json'

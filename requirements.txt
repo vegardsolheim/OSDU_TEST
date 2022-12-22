@@ -6,4 +6,6 @@ XlsxWriter
 GitPython
 wxPython
 tzlocal
+pytz
+python-dateutil
 

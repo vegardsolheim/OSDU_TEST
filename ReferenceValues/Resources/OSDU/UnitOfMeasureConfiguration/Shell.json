@@ -22,7 +22,7 @@
       },
       "data": {
         "AttributionAuthority": "Shell",
-        "AttributionPublication": "Resources/OSDU/UnitOfMeasureConfiguration/Shell.xlsx",
+        "AttributionPublication": "ReferenceValues/Resources/OSDU/UnitOfMeasureConfiguration/Shell.xlsx",
         "AttributionRevision": "1.0",
         "Configurations": [
           {
@@ -2663,8 +2663,8 @@
           }
         ],
         "Name": "Shell UoM Config",
-        "Source": "Workbook Resources/OSDU/UnitOfMeasureConfiguration/Shell.xlsx; commit SHA 83d12194.",
-        "CommitDate": "2022-01-29T06:59:47+01:00"
+        "Source": "Workbook ReferenceValues/Resources/OSDU/UnitOfMeasureConfiguration/Shell.xlsx; commit SHA ad1bf0bf.",
+        "CommitDate": "2022-12-21T08:41:03+01:00"
       }
     }
   ]

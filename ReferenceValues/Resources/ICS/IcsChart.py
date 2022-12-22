@@ -2,15 +2,15 @@ import json
 import os
 import csv
 import re
-from ReferenceValues.ManifestGenerator import Constants
+from ManifestGenerator import RvConstants
 
 
 class IcsChart(object):
     def __init__(self):
         path = os.path.join('Data', 'time_interval_data.json')
-        self.intervals = Constants.load_json(path)
+        self.intervals = RvConstants.load_json(path)
         path = os.path.join('Data', 'timeline_data.json')
-        self.members = self.__make_dictionary(Constants.load_json(path))
+        self.members = self.__make_dictionary(RvConstants.load_json(path))
         self.chart = {}
         self.__create_chart()
         self.__write_chart()
@@ -57,7 +57,7 @@ class IcsChart(object):
                 fill = member['fill']
                 description = 'The {} {} [{}-{}]'.format(name, member['type'].title(), begin, end)
                 relationship = ':reference-data--ChronoStratigraphy:{}:'
-                parents = [Constants.SRN_NAMESPACE_PREFIX + relationship.format(self.__make_flattened_name(p)) for p in
+                parents = [RvConstants.SRN_NAMESPACE_PREFIX + relationship.format(self.__make_flattened_name(p)) for p in
                            member['broad']]
                 children = [self.__make_flattened_name(p) for p in member['narrow']]
                 self.chart[key] = {
