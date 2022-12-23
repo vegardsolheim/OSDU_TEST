@@ -1103,18 +1103,21 @@ class MigrationResources(object):
                 code, name = result[0]
                 target_type, code = self.__fish_target_type_from_superseded_code(code)
                 with contextlib.suppress(IndexError):
-                    parts = rid.split(':')
-                    parts[-1] = code
-                    if target_type:
-                        parts[-2] = target_type
-                    deprecated = rid
-                    superseded = ':'.join(parts)
-                    source_kind = f'{RvConstants.SCHEMA_AUTHORITY_SOURCE}:{deprecated.split(":")[1]}'
-                    target_kind = f'{RvConstants.SCHEMA_AUTHORITY_SOURCE}:{superseded.split(":")[1]}:' \
-                        if target_type else None
-                    deprecated = self.__handle_partition(deprecated)
-                    superseded = self.__handle_partition(superseded)
-                    self.__add_one_mapping(source_kind, target_kind, deprecated, superseded)
+                    self.__scan_for_superseded(rid, code, target_type)
+
+    def __scan_for_superseded(self, rid: str, code: str, target_type: str):
+        parts = rid.split(':')
+        parts[-1] = code
+        if target_type:
+            parts[-2] = target_type
+        deprecated = rid
+        superseded = ':'.join(parts)
+        source_kind = f'{RvConstants.SCHEMA_AUTHORITY_SOURCE}:{deprecated.split(":")[1]}'
+        target_kind = f'{RvConstants.SCHEMA_AUTHORITY_SOURCE}:{superseded.split(":")[1]}:' \
+                if target_type else None
+        deprecated = self.__handle_partition(deprecated)
+        superseded = self.__handle_partition(superseded)
+        self.__add_one_mapping(source_kind, target_kind, deprecated, superseded)
 
     def __fish_target_type_from_superseded_code(self, code: str) -> Tuple[Union[str, None], str]:
         code_out = code
@@ -1269,6 +1272,8 @@ class ReferenceCatalogs(object):
     OTHER_CATALOGS = {}
     COMMUNITY_FILES = {}
     IGNORE_PS = ['ID', 'AliasNameTypeID']
+    #         "Source": "Workbook Published/BitDullCode.1.0.0.xlsx; commit SHA f5dc1f98.",
+    SOURCE_RE = re.compile('Workbook ([^\]]+); commit SHA ([^\]]+).')
 
     def __init__(self, root=Constants.SCHEMA_ROOT):
         self.community = {}
@@ -1344,11 +1349,11 @@ class ReferenceCatalogs(object):
         return ''
 
     @staticmethod
-    def load_manifest_records(path: str):
+    def load_manifest_records(path: str) -> list:
         if os.path.isfile(path):
             try:
                 j_obj = Utility.load_json(path)
-                return j_obj.get(RvConstants.REFERENCE_DATA)
+                return j_obj.get(RvConstants.REFERENCE_DATA) if isinstance(j_obj, dict) else []
             except json.decoder.JSONDecodeError as err:
                 print(f'Error loading JSON {path}: {str(err)}.')
         return []
@@ -1367,20 +1372,18 @@ class ReferenceCatalogs(object):
         return {}
 
     @staticmethod
-    def find_files(directory_parts=None, root=os.path.dirname(os.path.abspath(__file__)), search_expression='*.json'):
+    def find_files(directory_parts=None, root=os.path.join(Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES),
+                   search_expression='*.json'):
         """Find all JSON files in optional sub-path components and root"""
         found = []
         if directory_parts is None:
             directory_parts = []
-        path = os.path.abspath(root)
-        for part in directory_parts:
-            path = os.path.join(path, part)
+        path = os.path.join(os.path.abspath(root), *directory_parts)
         for root, dirs, files in os.walk(path):
             found.extend(
                 os.path.join(root, one_file)
                 for one_file in fnmatch.filter(files, search_expression)
             )
-
         return found
 
 
@@ -1772,7 +1775,7 @@ class ManifestGenerator(object):
         data_block = copy.deepcopy(data)
         if RvConstants.CHANGE_LOG in data_block:
             del data_block[RvConstants.CHANGE_LOG]
-        data_block['Source'] = f'Workbook {path}; commit SHA {sha}.'
+        data_block[RvConstants.DATA_SOURCE] = f'Workbook {path}; commit SHA {sha}.'
         return {RvConstants.SYS_ID: identity,
                 RvConstants.SYS_KIND:
                     f'{RvConstants.SCHEMA_AUTHORITY_SOURCE}:reference-data{RvConstants.GROUP_TYPE_SEPARATOR}{kind}',
@@ -2045,7 +2048,7 @@ class ManifestGenerator(object):
         cdt = None
         if not src[:-1].endswith(GitScanner.NO_SHA) or always_set_source:
             if committed_path != current_path and committed_path.startswith('Authoring'):  # Authoring > Published
-                sha = workbook_sha  # take workbook sha, update 'Source'
+                sha = workbook_sha  # take workbook sha, update RvConstants.DATA_SOURCE
                 record[RvConstants.SYS_DATA][RvConstants.DATA_SOURCE] = RvConstants.DATA_SOURCE_FMT.format(current_path,
                                                                                                            workbook_sha)
             elif always_set_source:
@@ -2245,24 +2248,22 @@ class GitScanner(object):
         print('\nFinished scanning the repository.\n')
 
     def __make_sha_look_up(self) -> dict:
-        path = os.path.join(RvConstants.ROOT, RvConstants.SHA_DICTIONARY)
+        path = os.path.join(Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES,RvConstants.SHA_DICTIONARY)
         branch_name = str(self.repo.active_branch)
         current = None
         go_back_to = RvConstants.OSDU_R3_DATE
         commit_dict = {}
-        if os.path.exists(path):
+        if os.path.exists(path) and os.path.isfile(path):
             commit_sha_dict = Utility.load_json(path)
             cache_branch = commit_sha_dict.get(RvConstants.BRANCH, '')
             if cache_branch == branch_name:
                 commit_dict = self.__convert_dates(commit_sha_dict.get(RvConstants.SHA_DICT, {}), to_file=False)
                 go_back_to = datetime.datetime.fromisoformat(
                     commit_sha_dict.get(RvConstants.YOUNGEST_COMMIT, str(RvConstants.OSDU_R3_DATE)))
+                print('Using cached commit SHA look-up.')
         else:
-            commit_dict = {}
-        if not commit_dict:
             print('Generating commit SHA look-up.')
-        else:
-            print('Using cached commit SHA look-up.')
+            commit_dict, go_back_to = self.__scan_manifests_for_dates()
 
         last_commit = None
         for c in self.repo.iter_commits(branch_name):
@@ -2282,6 +2283,29 @@ class GitScanner(object):
         return commit_dict
 
     @staticmethod
+    def __scan_manifests_for_dates() -> Tuple[dict, datetime.datetime]:
+        commit_dict = {}
+        go_back_to = RvConstants.OSDU_R3_DATE
+        for file in ReferenceCatalogs.find_files([Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES,
+                                                  RvConstants.MANIFESTS, RvConstants.REF_DATA]):
+            if records := ReferenceCatalogs.load_manifest_records(file):
+                for record in records:
+                    src = record.get(Constants.SYS_DATA, {}).get(RvConstants.DATA_SOURCE)
+                    lud = record.get(Constants.SYS_DATA, {}).get(RvConstants.COMMIT_DATE)
+                    if src and lud:
+                        match = ReferenceCatalogs.SOURCE_RE.findall(src)
+                        wb, sha = match[0]
+                        sha = sha.strip()
+                        dt = datetime.datetime.fromisoformat(lud)
+                        if sha not in commit_dict:
+                            if dt > go_back_to:
+                                go_back_to = dt
+                            commit_dict[sha] = dt
+                        elif str(dt) != str(commit_dict[sha]):
+                            commit_dict[sha] = dt if dt < commit_dict[sha] else commit_dict[sha]
+        return commit_dict, go_back_to
+
+    @staticmethod
     def __convert_dates(in_dict: dict, to_file=True) -> dict:
         return {key: str(value) if to_file else datetime.datetime.fromisoformat(value) for key, value in
                 in_dict.items()}
@@ -2298,7 +2322,7 @@ class GitScanner(object):
     @staticmethod
     def last_commit(path: str) -> Tuple[Union[str, None], Union[datetime.datetime, None]]:
         with contextlib.suppress(ValueError):
-            repo = Repo()
+            repo = Repo(Constants.SCHEMA_ROOT)
             commits = repo.iter_commits(paths=path)
             for commit in commits:
                 return repo.git.rev_parse(commit, short=8), commit.committed_datetime
