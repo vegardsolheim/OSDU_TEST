@@ -2046,14 +2046,14 @@ class ManifestGenerator(object):
             always_set_source = True
         committed_path = src.split(';')[0].split(' ')[-1]
         cdt = None
+        old_rel_path, new_rel_path = self.__get_relative_paths(current_path)
         if not src[:-1].endswith(GitScanner.NO_SHA) or always_set_source:
-            if committed_path != current_path and committed_path.startswith('Authoring'):  # Authoring > Published
+            if (committed_path != old_rel_path or committed_path != new_rel_path) and committed_path.startswith('Authoring'):  # Authoring > Published
                 sha = workbook_sha  # take workbook sha, update RvConstants.DATA_SOURCE
-                record[RvConstants.SYS_DATA][RvConstants.DATA_SOURCE] = RvConstants.DATA_SOURCE_FMT.format(current_path,
+                record[RvConstants.SYS_DATA][RvConstants.DATA_SOURCE] = RvConstants.DATA_SOURCE_FMT.format(old_rel_path,
                                                                                                            workbook_sha)
             elif always_set_source:
-                rel_path = self.__get_relative_path(current_path, RvConstants.ROOT)
-                record[RvConstants.SYS_DATA][RvConstants.DATA_SOURCE] = RvConstants.DATA_SOURCE_FMT.format(rel_path,
+                record[RvConstants.SYS_DATA][RvConstants.DATA_SOURCE] = RvConstants.DATA_SOURCE_FMT.format(old_rel_path,
                                                                                                            workbook_sha)
                 sha = workbook_sha
             else:
@@ -2061,6 +2061,15 @@ class ManifestGenerator(object):
             cdt = self.scanner.commit_lut.get(sha)
         if cdt is not None:
             record[RvConstants.SYS_DATA][RvConstants.COMMIT_DATE] = cdt.isoformat()
+
+
+    @staticmethod
+    def __get_relative_paths(current_path: str) -> Tuple[str, str]:
+        new_reference_values_path = os.path.join(Constants.SCHEMA_ROOT)
+        old_reference_values_path = os.path.join(Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES)
+        new_rel_path = Utility.get_relative_path(current_path, new_reference_values_path)
+        old_rel_path = Utility.get_relative_path(current_path, old_reference_values_path)
+        return old_rel_path, new_rel_path
 
     @staticmethod
     def __compare_records(new_record, old_record):
