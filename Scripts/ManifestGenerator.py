@@ -196,9 +196,12 @@ class RvConstants(object):
 
     @staticmethod
     def read_log_file() -> str:
-        with open(RvConstants.LOG_FILE_PATH, 'r', encoding=Constants.UTF8) as text_file:
-            content = text_file.readlines()
-        return '; '.join(content)
+        try:
+            with open(RvConstants.LOG_FILE_PATH, 'r', encoding=Constants.UTF8) as text_file:
+                content = text_file.readlines()
+            return '; '.join(content)
+        except PermissionError:
+            return ''
 
     @staticmethod
     def get_relative_path(path: str, root=None) -> str:
@@ -2080,6 +2083,8 @@ class ManifestGenerator(object):
         old_reference_values_path = os.path.join(Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES)
         new_rel_path = Utility.get_relative_path(current_path, new_reference_values_path)
         old_rel_path = Utility.get_relative_path(current_path, old_reference_values_path)
+        new_rel_path = pathlib.Path(new_rel_path).as_posix()
+        old_rel_path = pathlib.Path(old_rel_path).as_posix()
         return old_rel_path, new_rel_path
 
     @staticmethod
