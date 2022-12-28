@@ -16,6 +16,7 @@ import argparse
 import warnings
 from Scripts.Constants import Constants
 from Scripts.Utility import Utility
+from Scripts.Logger import Logger
 from ReferenceValues.Resources.OSDU.UnitOfMeasureConfiguration.UoMConfigurations import UoMConfigurations
 from typing import Union, Tuple
 
@@ -129,6 +130,10 @@ class RvConstants(object):
     PPDM_URL_NOTE = 'PPDM Association URL<br>_(Requires a PPDM member or guest account)_'
     PPDM_URL_EXT = 'PPDM Reference'
     LOG_FILE_PATH = os.path.join(Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES, '.ManifestGenerator.txt')
+    PROGRESS = 0
+    PROGRESS_RANGE = 0
+    __LAST_PROGRESS_MESSAGE = '0|0|None'
+
     def __init__(self):
         value = os.getenv('SRN_NAMESPACE')
         if value is not None:
@@ -178,30 +183,27 @@ class RvConstants(object):
         return e_name.replace(RvConstants.SCHEMA_AUTHORITY_SOURCE, RvConstants.SRN_NAMESPACE_PREFIX)
 
     @staticmethod
-    def read_md(path) -> list:
-        with open(path, 'r', encoding=Constants.UTF8) as text_file:
-            content = text_file.readlines()
-        return content
-
-    @staticmethod
-    def save_md(lines, path):
-        os.makedirs(os.path.dirname(path), exist_ok=True)
-        with open(path, "w", encoding=Constants.UTF8) as text_file:
-            text_file.writelines('\n'.join(lines))
-
-    @staticmethod
-    def prn(message: str):
+    def prn(message: str, no_count=False):
+        if message == 'Completed':
+            RvConstants.PROGRESS = RvConstants.PROGRESS_RANGE
+        elif not no_count:
+            RvConstants.PROGRESS += 1
+        text = f'{RvConstants.PROGRESS}|{RvConstants.PROGRESS_RANGE}|{message}'
         with open(RvConstants.LOG_FILE_PATH, "w", encoding=Constants.UTF8) as text_file:
-            text_file.writelines([message])
+            text_file.writelines([text])
 
     @staticmethod
-    def read_log_file() -> str:
+    def read_log_file() -> Tuple[int, int, str]:
         try:
             with open(RvConstants.LOG_FILE_PATH, 'r', encoding=Constants.UTF8) as text_file:
                 content = text_file.readlines()
-            return '; '.join(content)
+            parts = content[0].split('|')
         except PermissionError:
-            return ''
+            parts = RvConstants.__LAST_PROGRESS_MESSAGE.split('|')
+        counter = int(parts[0])
+        total = int(parts[1])
+        text = '|'.join(parts[2:])
+        return counter, total, text
 
     @staticmethod
     def get_relative_path(path: str, root=None) -> str:
@@ -260,50 +262,6 @@ class RvConstants(object):
     @staticmethod
     def create_id(in_code: str) -> str:
         return urllib.parse.quote(in_code, safe=':', encoding=Constants.UTF8)
-
-
-class Logger(object):
-    SPELLING = list()
-    ERRORS = list()
-    CONTEXT = ''
-
-    def __init__(self):
-        """Static class, no init required"""
-        pass
-
-    @staticmethod
-    def log_spelling(text: str):
-        Logger.SPELLING.append(text)
-
-    @staticmethod
-    def log_error_or_warning(text: str):
-        msg = text if Logger.CONTEXT == '' else f'{Logger.CONTEXT}: {text}'
-        print(msg)
-        Logger.ERRORS.append(msg)
-
-    @staticmethod
-    def report(report_spelling=True):
-        print('\n')
-        if len(Logger.SPELLING) > 0:
-            print('\nSpelling mistakes?')
-            print('\n'.join(Logger.SPELLING))
-            path = os.path.join(Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES,
-                                RvConstants.RESOURCES, RvConstants.SPELLING_ERROR_REPORT)
-            with open(path, "w", encoding=Constants.UTF8) as text_file:
-                text_file.write('\n'.join(Logger.SPELLING))
-        elif report_spelling:
-            print('No spelling errors found.')
-        if len(Logger.ERRORS) > 0:
-            print('\nErrors and warnings (summary):')
-            print('\n'.join(Logger.ERRORS))
-        else:
-            print('Success: No Errors or Warnings.')
-
-    @staticmethod
-    def error_abort(error_message: str):
-        Logger.log_error_or_warning(error_message)
-        Logger.report()
-        exit(-1)
 
 
 class ReferenceValueTypeDependencies(object):
@@ -967,7 +925,7 @@ class ChangesSince(object):
         self.change_dict = {}
         kind = None
         if os.path.exists(self.details_md_path):
-            lines = RvConstants.read_md(self.details_md_path)
+            lines = Utility.load_md(self.details_md_path)
             for line in lines:
                 if line.startswith('## '):
                     kind = line.split('`')[1]
@@ -1078,7 +1036,7 @@ class ChangesSince(object):
         lines = ['<a name="TOC"></a>', '', '[[_TOC_]]', '', '# Reference Value Changes']
         for kind, changes in self.change_dict.items():
             self.__create_table(kind, changes, lines, self.since_date)
-        RvConstants.save_md(lines, self.details_md_path)
+        Utility.save_md(lines, self.details_md_path)
         self.__update_milestone_readme()
 
 
@@ -1128,7 +1086,7 @@ class MigrationResources(object):
         superseded = ':'.join(parts)
         source_kind = f'{RvConstants.SCHEMA_AUTHORITY_SOURCE}:{deprecated.split(":")[1]}'
         target_kind = f'{RvConstants.SCHEMA_AUTHORITY_SOURCE}:{superseded.split(":")[1]}:' \
-                if target_type else None
+            if target_type else None
         deprecated = self.__handle_partition(deprecated)
         superseded = self.__handle_partition(superseded)
         self.__add_one_mapping(source_kind, target_kind, deprecated, superseded)
@@ -1171,7 +1129,7 @@ class MigrationResources(object):
                  '| `kind` with Migration Configurations | Number of Configurations |',
                  '|---|---:|',
                  *lines]
-        RvConstants.save_md(lines, md_path)
+        Utility.save_md(lines, md_path)
 
     def __check_for_changes_and_save(self, path: str, configuration: dict):
         if not self.__regenerate.must_regenerate:
@@ -1296,13 +1254,18 @@ class ReferenceCatalogs(object):
         file_dict = {}
         for one in reversed(all_files):
             bn = os.path.basename(os.path.splitext(one)[0])
-            t = '.'.join(bn.split('.')[:-3])
+            t = self.__extract_name(bn)
             if t not in file_dict:
                 file_dict[t] = one
         if root == Constants.SCHEMA_ROOT:
             ReferenceCatalogs.FILES = file_dict
         else:
             self.community = file_dict
+
+    @staticmethod
+    def __extract_name(name_version: str) -> str:
+        result = [part for part in name_version.split('.') if not part.isnumeric()]
+        return '.'.join(result)
 
     def scan_and_compare(self):
         count = 'Count'
@@ -1427,6 +1390,9 @@ class ManifestGenerator(object):
                                                RvConstants.MANIFESTS, RvConstants.REF_DATA,
                                                RvConstants.INGESTION + RvConstants.JSON)
         arguments = parser.parse_args()
+        self.n = self.__count_workbooks()
+        RvConstants.PROGRESS = 0  # reset
+        RvConstants.PROGRESS_RANGE = self.__compute_amount_of_work(arguments)
         self.force = arguments.force
         self.to_process = arguments.r
         if arguments.r is not None and isinstance(arguments.r, str):
@@ -1436,6 +1402,7 @@ class ManifestGenerator(object):
         RvConstants()  # initialize constants using the environment
         self.last_commit_date = RvConstants.OSDU_R3_DATE
         self.dependencies = ReferenceValueTypeDependencies()
+        RvConstants.PROGRESS_RANGE += len(self.dependencies.manifests_to_be_ordered())
         ReferenceCatalogs()
         if arguments.report_community is not None:
             community_folder = arguments.report_community if arguments.report_community.endswith(
@@ -1464,6 +1431,28 @@ class ManifestGenerator(object):
             Logger.log_error_or_warning(warn)
         Logger.report()
         RvConstants.SPELL.export()
+        RvConstants.prn('Completed')
+
+    @staticmethod
+    def __count_workbooks() -> int:
+        search = f'*{Constants.EXCEL_EXTENSION}'
+        fs = Utility.find_files([Constants.REFERENCE_VALUES, RvConstants.AUTHORING], Constants.SCHEMA_ROOT, search)
+        n = len(fs)
+        fs = Utility.find_files([Constants.REFERENCE_VALUES, RvConstants.PUBLISHED], Constants.SCHEMA_ROOT, search)
+        n += len(fs)
+        fs = Utility.find_files([Constants.REFERENCE_VALUES, RvConstants.RESOURCES], Constants.SCHEMA_ROOT, search)
+        n += len(fs)
+        return n
+
+    @staticmethod
+    def __compute_amount_of_work(arguments: argparse.Namespace) -> int:
+        n = ManifestGenerator.__count_workbooks()
+        total = 2 * n
+        if not arguments.no_integrity_tests:
+            total += n
+        if not arguments.no_manifests:
+            total += n
+        return total
 
     def process(self):
         warnings.filterwarnings('ignore', category=UserWarning, module='openpyxl')
@@ -1482,7 +1471,7 @@ class ManifestGenerator(object):
                 if not self.force and source_date < manifest_date:
                     RvConstants.prn(f'Skipped {key}, - already up to date.')
                     continue
-                RvConstants.prn(f'Reading {os.path.basename(d[RvConstants.PATH])}...')
+                RvConstants.prn(f'Reading {os.path.basename(d[RvConstants.PATH])}...', no_count=True)
                 path = os.path.join(Constants.SCHEMA_ROOT, d[RvConstants.PATH])
                 reader = WorkbookReader(path,
                                         self.type_catalog.entity_description(
@@ -1818,7 +1807,8 @@ class ManifestGenerator(object):
             f = re.compile(regex)
             matches = f.search(str(id_candidate)) is not None
             if not matches:
-                RvConstants.prn(f'Error: Entity: {reader.entity} invalid id; code: "{proposed}"  generated id: "{id_candidate}"')
+                RvConstants.prn(
+                    f'Error: Entity: {reader.entity} invalid id; code: "{proposed}"  generated id: "{id_candidate}"')
                 exit(-1)
         en = ManifestGenerator.__strip_version_from_entity_version(reader.entity)
         return \
@@ -1854,7 +1844,7 @@ class ManifestGenerator(object):
     def report(self):
         url_lookup = RvConstants.get_url_mappings()
         tbl = '|{}|'
-        RvConstants.prn('Updating the report...')
+        RvConstants.prn('Updating the report...', no_count=True)
         lcd = self.last_commit_date.astimezone(pytz.UTC).isoformat()
         r_p = self.__get_relative_path(os.path.abspath(self.ingestion_seq_path))
         lines = ['# List of Reference Value Workbooks and Manifests', '', '',
@@ -1900,10 +1890,11 @@ class ManifestGenerator(object):
                 parts = [versioned_type, gov_model, folder, n_records, f"`{d.get(RvConstants.SHA, 'SHA not found')}`",
                          d.get(RvConstants.COMMIT, 'commit status not found'),
                          wb_link, mf_link, f'<tt>{last_committed}</tt>']
+                RvConstants.prn(f'Reporting {versioned_type}')
                 lines.append(tbl.format('|'.join(parts)))
         path = os.path.join(Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES,
                             RvConstants.MANIFESTS, RvConstants.README)
-        RvConstants.save_md(lines, path)
+        Utility.save_md(lines, path)
 
     def __get_workbook_link_and_urls(self, d: dict, wb_name: str, url_lookup: dict):
         r_p = self.__get_relative_path(os.path.abspath(d[RvConstants.PATH]))
@@ -2062,7 +2053,8 @@ class ManifestGenerator(object):
         cdt = None
         old_rel_path, new_rel_path = self.__get_relative_paths(current_path)
         if not src[:-1].endswith(GitScanner.NO_SHA) or always_set_source:
-            if (committed_path != old_rel_path or committed_path != new_rel_path) and committed_path.startswith('Authoring'):  # Authoring > Published
+            if (committed_path != old_rel_path or committed_path != new_rel_path) and committed_path.startswith(
+                    'Authoring'):  # Authoring > Published
                 sha = workbook_sha  # take workbook sha, update RvConstants.DATA_SOURCE
                 record[RvConstants.SYS_DATA][RvConstants.DATA_SOURCE] = RvConstants.DATA_SOURCE_FMT.format(old_rel_path,
                                                                                                            workbook_sha)
@@ -2075,7 +2067,6 @@ class ManifestGenerator(object):
             cdt = self.scanner.commit_lut.get(sha)
         if cdt is not None:
             record[RvConstants.SYS_DATA][RvConstants.COMMIT_DATE] = cdt.isoformat()
-
 
     @staticmethod
     def __get_relative_paths(current_path: str) -> Tuple[str, str]:
@@ -2139,7 +2130,7 @@ class ManifestGenerator(object):
                 i += 1
         Utility.save_json(result, self.ingestion_seq_path)
         self.last_commit_date = lcd
-        RvConstants.prn(f'Youngest commit date of all manifests: {lcd.isoformat()}')
+        RvConstants.prn(f'Youngest commit date of all manifests: {lcd.isoformat()}', no_count=True)
         return look_up
 
     @staticmethod
@@ -2212,7 +2203,7 @@ class GitScanner(object):
         self.data = {}
         self.repo = Repo(Constants.SCHEMA_ROOT)
         self.commit_lut = self.__make_sha_look_up()
-        RvConstants.prn('Scanning repository')
+        RvConstants.prn('Scanning repository', no_count=True)
         self.last_commit_sha = self.repo.git.rev_parse(self.repo.head.object.hexsha, short=8)
         self.untracked_or_uncommitted = False
         self.active_branch = self.repo.active_branch
@@ -2222,18 +2213,13 @@ class GitScanner(object):
             folder, workbook = self.__get_folder_and_workbook(_path)
             if folder and workbook:
                 if workbook not in RvConstants.EXCLUDED_WORKBOOKS:
-                    print('.', end='')
-                    count += 1
-                    if count % 50 == 0:
-                        print('')
-                    sys.stdout.flush()
                     data = self.data.get(workbook, {})
                     data[folder] = {}
                     status = self.UNCOMMITTED_CHANGES if _path in self.uncommitted else 'Committed'
                     data[folder][RvConstants.COMMIT] = status
                     log = self.repo.git.log(_path)
                     if len(log) > 0:
-                        commit_id = self.repo.git.log(_path).splitlines()[0].split(' ')[-1]
+                        commit_id = log.splitlines()[0].split(' ')[-1]
                         commit = self.repo.commit(commit_id)
                         data[folder][RvConstants.DATE] = commit.committed_datetime.astimezone(pytz.UTC).isoformat()
                         if status == self.UNCOMMITTED_CHANGES:
@@ -2265,15 +2251,14 @@ class GitScanner(object):
                         RvConstants.SHA: 'No content in workbook',
                         RvConstants.COMMIT: 'Content only in manifest',
                     }
-
                     data[folder][RvConstants.PATH] = _path
                     self.data[workbook] = data
-
+                RvConstants.prn(workbook)
         self.json_manifests = JsonManifests(self.repo)
-        RvConstants.prn('\nFinished scanning the repository.\n')
+        RvConstants.prn('Finished scanning the repository.', no_count=True)
 
     def __make_sha_look_up(self) -> dict:
-        path = os.path.join(Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES,RvConstants.SHA_DICTIONARY)
+        path = os.path.join(Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES, RvConstants.SHA_DICTIONARY)
         branch_name = str(self.repo.active_branch)
         current = None
         go_back_to = RvConstants.OSDU_R3_DATE

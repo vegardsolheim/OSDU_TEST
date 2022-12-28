@@ -48,7 +48,8 @@ if __name__ == '__main__':
     runner = ManifestGeneratorRunner()
     while runner.is_still_running():
         sleep(1.0)
-        last_message = RvConstants.read_log_file()
-        print(f'{datetime.datetime.now(datetime.timezone.utc)} - {last_message}')
+        n, total, last_message = RvConstants.read_log_file()
+        partial = 100*n/total
+        print(f'{datetime.datetime.now(datetime.timezone.utc)} - {partial:.2f}% {last_message}')
     print(f'Errors:\n{runner.get_errors()}')
     print(f'\nOutput:\n{runner.get_response()}')
