@@ -2,6 +2,8 @@ import wx
 import os
 import git
 import datetime
+import threading
+from time import sleep
 from tzlocal import get_localzone
 from git import GitCommandError
 from typing import Tuple, Union
@@ -20,6 +22,7 @@ from Scripts.GenerateProposedReferenceValueWorkbooks import GenerateProposedRefe
 from Scripts.ReferenceDataOrphanCheck import ReferenceDataOrphanCheck
 from Scripts.SchemaUpgradeConfiguration import SchemaUpgradeConfiguration, SchemaUpgradeReferenceCatalog
 from Scripts.SchemaUpgradeConfigurationTester import SchemaUpgradeTester
+from Scripts.ManifestGeneratorRunner import ManifestGeneratorRunner
 
 
 class PairedRepos(object):
@@ -63,15 +66,39 @@ class PairedRepos(object):
         Utility.save_json(self.setup, self.PATH, True)
 
 
+class ManifestGeneratorOptions(wx.Dialog):
+    """"""
+
+    #----------------------------------------------------------------------
+    def __init__(self, force=False, integrity=True, report=True):
+        """Constructor"""
+        wx.Dialog.__init__(self, None, title="Manifest Generator Options")
+
+        cb1 = wx.CheckBox( self, -1, "Force re-parsing of all workbooks", style = wx.RB_GROUP )
+        cb1.SetValue(force)
+        cb2 = wx.CheckBox( self, -1, "Perform integrity tests" )
+        cb2.SetValue(integrity)
+        cb3 = wx.CheckBox( self, -1, "Report update only" )
+        cb3.SetValue(report)
+        sizer = wx.BoxSizer(wx.VERTICAL)
+        sizer.Add(cb1, 0, wx.ALL, 3)
+        sizer.Add(cb2, 0, wx.ALL, 3)
+        sizer.Add(cb3, 0, wx.ALL, 3)
+
+        self.SetSizer(sizer)
+
+
 class OsduApp(wx.Frame):
     ARGUMENTS = None
 
     def __init__(self):
+        self.__runner = None
+        self.__runner_thread = None
+        self.__last_generator_message = ''
+        self.__manifest_generator_options = None
         self.widget_to_function = {}
-        self.reference_value_repo_branch = None
         self.schema_repo_branch = None
         self.schema_branch_combo = None
-        self.ref_value_branch_combo = None
         self.community = None
         self.paired_repos = PairedRepos()
         community_repo = self.paired_repos.get_community_mirror()
@@ -83,7 +110,6 @@ class OsduApp(wx.Frame):
             wx.Frame.__init__(self, None, title="OSDU Schema Generation", size=(750, 600))
         self.SetMinSize(wx.Size(750, 600))
         self._schema_repo_sid = None
-        self._ref_values_repo_sid = None
         self.panel = wx.Panel(self)
         self.v_sizer = wx.BoxSizer(wx.VERTICAL)
         self.panel.SetSizer(self.v_sizer)
@@ -93,10 +119,10 @@ class OsduApp(wx.Frame):
         try_again = Constants.REFERENCE_VALUES_REPO is None
         while try_again:
             try_again = not self.__ensure_ref_values_repo_defined()
-        self.__ref_values_repo()
         self.__community_repo()
         self.force, self.speculative = self.__options()
         size = self.__compose_btn()
+        self.__reference_value_gauge(size)
         self.__example_gauge(size)
         self.__documentation_gauge(size)
         self.__guide_examples_gauge(size)
@@ -118,6 +144,16 @@ class OsduApp(wx.Frame):
         bs.Add(gauge, 3, wx.EXPAND | wx.ALL, 5)
         self.v_sizer.Add(bs, flag=wx.EXPAND | wx.LEFT | wx.RIGHT | wx.TOP, border=5)
         return btn.GetSize()
+
+    def __reference_value_gauge(self, size: wx.Size):
+        bs = wx.BoxSizer(wx.HORIZONTAL)
+        label = wx.StaticText(self.panel, label="Reference Values:", style=wx.ALIGN_RIGHT, size=size)
+        bs.Add(label, 1, wx.EXPAND | wx.ALL, 10)
+        self.reference_values_to_run = self.__create_check_box(bs, preset=False)
+        gauge = wx.Gauge(self.panel)
+        Progress.set_gauge_reference_values(gauge)
+        bs.Add(gauge, 3, wx.EXPAND | wx.ALL, 5)
+        self.v_sizer.Add(bs, flag=wx.EXPAND | wx.LEFT | wx.RIGHT | wx.TOP, border=5)
 
     def __example_gauge(self, size: wx.Size):
         bs = wx.BoxSizer(wx.HORIZONTAL)
@@ -143,8 +179,7 @@ class OsduApp(wx.Frame):
         bs = wx.BoxSizer(wx.HORIZONTAL)
         label = wx.StaticText(self.panel, label="Guides/JSON Injection:", style=wx.ALIGN_RIGHT, size=size)
         bs.Add(label, 1, wx.EXPAND | wx.ALL, 10)
-        self.guides_to_run = self.__create_check_box(bs)
-        self.guides_to_run.SetValue(False)
+        self.guides_to_run = self.__create_check_box(bs, preset=False)
         gauge = wx.Gauge(self.panel)
         Progress.set_gauge_guides_examples(gauge)
         bs.Add(gauge, 3, wx.EXPAND | wx.ALL, 5)
@@ -154,16 +189,15 @@ class OsduApp(wx.Frame):
         bs = wx.BoxSizer(wx.HORIZONTAL)
         label = wx.StaticText(self.panel, label="Schema Upgrades:", style=wx.ALIGN_RIGHT, size=size)
         bs.Add(label, 1, wx.EXPAND | wx.ALL, 10)
-        self.upgrades_to_run = self.__create_check_box(bs)
-        self.upgrades_to_run.SetValue(False)
+        self.upgrades_to_run = self.__create_check_box(bs, preset=False)
         gauge = wx.Gauge(self.panel)
         Progress.set_gauge_schema_upgrade(gauge)
         bs.Add(gauge, 3, wx.EXPAND | wx.ALL, 5)
         self.v_sizer.Add(bs, flag=wx.EXPAND | wx.LEFT | wx.RIGHT | wx.TOP, border=5)
 
-    def __create_check_box(self, bs: wx.BoxSizer) -> wx.CheckBox:
+    def __create_check_box(self, bs: wx.BoxSizer, preset=True) -> wx.CheckBox:
         cb = wx.CheckBox(self.panel)
-        cb.SetValue(True)
+        cb.SetValue(preset)
         bs.Add(cb, 0, wx.EXPAND | wx.ALL, 1)
         return cb
 
@@ -189,6 +223,40 @@ class OsduApp(wx.Frame):
         exit_menu = file_menu.Append(wx.ID_ANY, 'Exit', 'Exit the application')
         self.Bind(wx.EVT_MENU, self.__on_exit, exit_menu)
         menu_bar.Append(file_menu, "&File")
+        self.__setup_function_menu(menu_bar)
+        self.__manifest_generator_option_widgets = self.__setup_manifest_generator_options(menu_bar)
+        self.SetMenuBar(menu_bar)
+
+    def __setup_manifest_generator_options(self, menu_bar) -> dict:
+        options = wx.Menu()
+        m_widget = options.Append(wx.ID_ANY, 'Force re-parsing of all workbooks',
+                                  'Independent of the last modification dates, re-parse the '
+                                  'reference value workbooks to generate the manifests.',
+                                  kind=wx.ITEM_CHECK)
+        options.Check(m_widget.Id, True)
+        result = {'Reparse': m_widget.Id}
+        self.__populate_widget_function_lookup(m_widget, self.__generator_options,
+                                               'Force re-parsing of all workbooks.\n')
+        m_widget = options.Append(wx.ID_ANY, 'Run integrity tests on generated manifests',
+                                  'Check manifests for referential integrity',
+                                  kind=wx.ITEM_CHECK)
+        options.Check(m_widget.Id, False)
+        result['IntegrityTest'] = m_widget.Id
+        self.__populate_widget_function_lookup(m_widget, self.__generator_options,
+                                               'Run integrity tests on manifests.\n')
+        menu_bar.Append(options, "&Manifest Generator Options")
+        self.__manifest_generator_options = options
+        return result
+
+    def __get_manifest_generator_options(self) -> str:
+        options = []
+        if not self.__manifest_generator_options.IsChecked(self.__manifest_generator_option_widgets['IntegrityTest']):
+            options.append('-no_integrity_tests')
+        if self.__manifest_generator_options.IsChecked(self.__manifest_generator_option_widgets['Reparse']):
+            options.append('-force')
+        return ' '.join(options)
+
+    def __setup_function_menu(self, menu_bar: wx.MenuBar):
         functions_menu = wx.Menu()
         m_widget = functions_menu.Append(wx.ID_ANY, 'Report Orphan Types',
                                          'Report types, which are not referred to by any other type.'
@@ -222,7 +290,6 @@ class OsduApp(wx.Frame):
         self.__populate_widget_function_lookup(m_widget, self.__branch_report,
                                                'Creating a status report about the remote branches.\n')
         menu_bar.Append(functions_menu, "&Functions")
-        self.SetMenuBar(menu_bar)
 
     @staticmethod
     def __usage_guide_glossary_validate_hyperlinks():
@@ -242,16 +309,6 @@ class OsduApp(wx.Frame):
         self._schema_repo_sid = combo.GetId()
         self.schema_repo_branch = self.schema_repo.branch_name
         self.reference_value_repo_branch = self.paired_repos.get_reference_value_branch(self.schema_repo.branch_name)
-
-    def __ref_values_repo(self):
-        self.ref_value_repo = LocalRepo(Constants.REFERENCE_VALUES_REPO)
-        bs = wx.BoxSizer(wx.HORIZONTAL)
-        label = wx.StaticText(self.panel, label="Reference Values Repo Branch:", style=wx.ALIGN_RIGHT)
-        combo = self.__create_combo(bs, label, self.ref_value_repo)
-        self.ref_value_branch_combo = combo
-        self._ref_values_repo_sid = combo.GetId()
-        if self.reference_value_repo_branch is not None:
-            self.__set_branch(self._ref_values_repo_sid, self.reference_value_repo_branch)
 
     def __community_repo(self):
         bs = wx.BoxSizer(wx.HORIZONTAL)
@@ -294,12 +351,8 @@ class OsduApp(wx.Frame):
         self.__set_branch(cid, branch)
 
     def __on_schema_repo_dropdown(self, event):
-        if event.EventObject.GetId() == self._ref_values_repo_sid:
-            repo = self.ref_value_repo
-            widget = self.ref_value_branch_combo
-        else:
-            repo = self.schema_repo
-            widget = self.schema_branch_combo
+        repo = self.schema_repo
+        widget = self.schema_branch_combo
         branches = [str(branch) for branch in repo.repo.heads]
         already_known = widget.Items
         for branch in branches:
@@ -307,18 +360,13 @@ class OsduApp(wx.Frame):
                 widget.Append(branch)
 
     def __set_branch(self, cid: int, branch: str):
-        if cid == self._ref_values_repo_sid:
-            if self.__try_set_branch(Constants.REFERENCE_VALUES_REPO, branch):
-                self.reference_value_repo_branch = branch
-        elif cid == self._schema_repo_sid:
-            if self.__try_set_branch(None, branch):
-                self.schema_repo_branch = branch
-                rvb = self.paired_repos.get_reference_value_branch(branch)
-                if rvb is not None and self.__try_set_branch(Constants.REFERENCE_VALUES_REPO, rvb):
-                    self.reference_value_repo_branch = rvb
-        else:
+        if cid != self._schema_repo_sid:
             return
-        self.__update_branches(self.schema_repo_branch, self.reference_value_repo_branch)
+        if self.__try_set_branch(None, branch):
+            self.schema_repo_branch = branch
+        if self.schema_branch_combo is not None and branch is not None:
+            self.schema_branch_combo.ChangeValue(branch)
+
 
     def __try_set_branch(self, repo_path: Union[str, None], branch: str) -> bool:
         repo = LocalRepo(repo_path)
@@ -334,13 +382,6 @@ class OsduApp(wx.Frame):
                 message.ShowModal()
             return False
         return True
-
-    def __update_branches(self, schema_branch, reference_branch):
-        if self.ref_value_branch_combo is not None and reference_branch is not None:
-            self.ref_value_branch_combo.ChangeValue(reference_branch)
-        if self.schema_branch_combo is not None and schema_branch is not None:
-            self.schema_branch_combo.ChangeValue(schema_branch)
-        self.paired_repos.set_branch_pair(schema_branch, reference_branch)
 
     def __on_save(self, event):
         with wx.FileDialog(self, "Save the log", wildcard="XYZ files (*.log)|*.txt",
@@ -444,30 +485,35 @@ class OsduApp(wx.Frame):
         args.speculative = self.speculative.GetValue()
         args.force = self.force.GetValue()
         try:
-            if self.composer_to_run.GetValue():
-                OsduSchemaComposer(arguments=args)
-                Progress.increment_schemas(finish=True)
-            if self.example_to_run.GetValue():
-                example_args = ExampleGeneratorArguments()
-                MainExampleGenerator(example_args)
-                Progress.increment_examples(finish=True)
-            if self.documentation_to_run.GetValue():
-                er_arguments = ErAnalyzerArguments()
-                ErAnalyzer(er_arguments)
-                Progress.increment_documentations(finish=True)
-            if self.guides_to_run.GetValue():
-                all_mds = MarkdownJsonFragmentMerger.all_markdowns_to_check_for_merging()
-                Progress.GUIDES_EXAMPLES_RANGE = len(all_mds)
-                for md in all_mds:
-                    MarkdownJsonFragmentMerger.merge_json_fragments(md)
-                    Progress.increment_guides_examples()
-                Progress.increment_guides_examples(finish=True)
-            if self.upgrades_to_run.GetValue():
-                self.__run_schema_upgrades()
+            self.__execute_selected_steps(args)
         except FatalOsduComposerException as err:
             with wx.GenericMessageDialog(self, f'Fatal Error\n{str(err)}', style=wx.OK) as message:
                 message.ShowModal()
         self.__start_and_finish_logging(start=False)
+
+    def __execute_selected_steps(self, args):
+        if self.composer_to_run.GetValue():
+            OsduSchemaComposer(arguments=args)
+            Progress.increment_schemas(finish=True)
+        if self.reference_values_to_run.GetValue():
+            self.__launch_manifest_generator()
+        if self.example_to_run.GetValue():
+            example_args = ExampleGeneratorArguments()
+            MainExampleGenerator(example_args)
+            Progress.increment_examples(finish=True)
+        if self.documentation_to_run.GetValue():
+            er_arguments = ErAnalyzerArguments()
+            ErAnalyzer(er_arguments)
+            Progress.increment_documentations(finish=True)
+        if self.guides_to_run.GetValue():
+            all_mds = MarkdownJsonFragmentMerger.all_markdowns_to_check_for_merging()
+            Progress.GUIDES_EXAMPLES_RANGE = len(all_mds)
+            for md in all_mds:
+                MarkdownJsonFragmentMerger.merge_json_fragments(md)
+                Progress.increment_guides_examples()
+            Progress.increment_guides_examples(finish=True)
+        if self.upgrades_to_run.GetValue():
+            self.__run_schema_upgrades()
 
     @staticmethod
     def __run_schema_upgrades():
@@ -496,8 +542,7 @@ class OsduApp(wx.Frame):
         else:
             Logger.WIDGET.AppendText('No anomalies: perfect.')
 
-    @staticmethod
-    def __start_and_finish_logging(start: bool, message=''):
+    def __start_and_finish_logging(self, start: bool, message=''):
         if not isinstance(Logger.WIDGET, wx.TextCtrl):
             return
         if start:
@@ -505,13 +550,20 @@ class OsduApp(wx.Frame):
             Logger.WIDGET.AppendText(f'{message}Started {datetime.datetime.now(tz=get_localzone()).isoformat()}\n')
 
         else:
-            Logger.WIDGET.AppendText(f'\n\nFinished {datetime.datetime.now(tz=get_localzone()).isoformat()}\n')
+            status = 'Finished'
+            if self.__runner and self.__runner.is_still_running():
+                status = f'{status}, ManifestGenerator still running'
+            Logger.WIDGET.AppendText(f'\n\n{status} {datetime.datetime.now(tz=get_localzone()).isoformat()}\n')
 
     def __branch_report(self):
         bsr = BranchStatusReport(None, Constants.REFERENCE_VALUES_REPO)
         with wx.ProgressDialog('Branch Report Progress', 'Computing Branch Status...', parent=self,
                                style=wx.PD_AUTO_HIDE | wx.PD_APP_MODAL | wx.CANCEL) as progress:
             bsr.report(progress)
+
+    @staticmethod
+    def __generator_options():
+        pass  # no action
 
     @staticmethod
     def launch_app(arguments=None):
@@ -523,6 +575,45 @@ class OsduApp(wx.Frame):
         frame.Update()
         frame.Refresh()
         app.MainLoop()
+
+    def __launch_manifest_generator(self):
+        if self.__runner_thread is None:
+            options = self.__get_manifest_generator_options()
+            Logger.log_error_or_warning(f'Executing command "python ManifestGenerator.py {options}" in the background',
+                                        immediate=True)
+            self.__runner_thread = threading.Thread(target=self.__run_manifest_generator)
+            self.__runner_thread.setDaemon(True)
+            self.__runner_thread.start()
+        else:
+            Logger.log_error_or_warning('Manifest Generator is already running.')
+
+    def __run_manifest_generator(self):
+        if self.__runner is not None:
+            return
+        options = self.__get_manifest_generator_options()
+        self.__runner = ManifestGeneratorRunner(options)
+        while self.__runner.is_still_running():
+            sleep(0.5)
+            args = ''
+            kwargs = {}
+            wx.CallAfter(self.__update_manifest_generator_gauge, args, kwargs)
+        errors = self.__runner.get_errors()
+        response = self.__runner.get_response()
+        if errors:
+            Logger.log_error_or_warning(f'ManifestGenerator Errors:\n{errors}')
+        Logger.log_error_or_warning(f'\n\nManifestGenerator Response:\n{response}')
+        Logger.report(report_spelling=True)
+        self.__runner_thread = None
+        self.__runner = None
+
+    def __update_manifest_generator_gauge(self, args, kwargs):
+        n, total, last_message = Utility.read_log_file()
+        if total != 0:
+            Progress.set_gauge_reference_values_gauge_values(n, total)
+            partial = 100 * n / total
+            if self.__last_generator_message != last_message:
+                print(f'{datetime.datetime.now(datetime.timezone.utc)} - {partial:.2f}% {last_message}')
+                self.__last_generator_message = last_message
 
 
 if __name__ == '__main__':

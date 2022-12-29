@@ -4,19 +4,21 @@ import datetime
 import subprocess
 from time import sleep
 from typing import Union
-from Scripts.ManifestGenerator import RvConstants
+from Scripts.Constants import Constants
+from Scripts.Utility import Utility
+
 
 class ManifestGeneratorRunner(object):
-    def __init__(self):
+    def __init__(self, command_args='-no_integrity_tests'):
         self.response = None
         self.errors = None
-        scripts_folder = os.path.abspath(os.path.dirname(__file__))
-        root = os.path.abspath(os.path.dirname(os.path.dirname(__file__)))
-        sys.path.append(root)
+        scripts_folder = os.path.join(Constants.SCHEMA_ROOT, Constants.SCRIPTS)
+        sys.path.append(Constants.SCHEMA_ROOT)
         sys.path.append(scripts_folder)
-        sys.path.append(os.path.join(root, 'ReferenceValues', 'Resources', 'OSDU', 'UnitOfMeasureConfiguration'))
+        sys.path.append(os.path.join(Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES,
+                                     'Resources', 'OSDU', 'UnitOfMeasureConfiguration'))
         os.environ['PYTHONPATH'] = os.pathsep.join(sys.path)
-        command = 'python ManifestGenerator.py -no_integrity_tests'
+        command = f'python ManifestGenerator.py {command_args}'
         self.process = subprocess.Popen(command,
                                         shell=True,
                                         env=os.environ,
@@ -48,7 +50,7 @@ if __name__ == '__main__':
     runner = ManifestGeneratorRunner()
     while runner.is_still_running():
         sleep(1.0)
-        n, total, last_message = RvConstants.read_log_file()
+        n, total, last_message = Utility.read_log_file()
         partial = 100*n/total
         print(f'{datetime.datetime.now(datetime.timezone.utc)} - {partial:.2f}% {last_message}')
     print(f'Errors:\n{runner.get_errors()}')

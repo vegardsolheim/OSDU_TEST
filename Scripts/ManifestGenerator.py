@@ -129,10 +129,6 @@ class RvConstants(object):
     CHANGES_SINCE = 'Changes since:'
     PPDM_URL_NOTE = 'PPDM Association URL<br>_(Requires a PPDM member or guest account)_'
     PPDM_URL_EXT = 'PPDM Reference'
-    LOG_FILE_PATH = os.path.join(Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES, '.ManifestGenerator.txt')
-    PROGRESS = 0
-    PROGRESS_RANGE = 0
-    __LAST_PROGRESS_MESSAGE = '0|0|None'
 
     def __init__(self):
         value = os.getenv('SRN_NAMESPACE')
@@ -185,25 +181,12 @@ class RvConstants(object):
     @staticmethod
     def prn(message: str, no_count=False):
         if message == 'Completed':
-            RvConstants.PROGRESS = RvConstants.PROGRESS_RANGE
+            Constants.PROGRESS = Constants.PROGRESS_RANGE
         elif not no_count:
-            RvConstants.PROGRESS += 1
-        text = f'{RvConstants.PROGRESS}|{RvConstants.PROGRESS_RANGE}|{message}'
-        with open(RvConstants.LOG_FILE_PATH, "w", encoding=Constants.UTF8) as text_file:
+            Constants.PROGRESS += 1
+        text = f'{Constants.PROGRESS}|{Constants.PROGRESS_RANGE}|{message}'
+        with open(Constants.LOG_FILE_PATH, "w", encoding=Constants.UTF8) as text_file:
             text_file.writelines([text])
-
-    @staticmethod
-    def read_log_file() -> Tuple[int, int, str]:
-        try:
-            with open(RvConstants.LOG_FILE_PATH, 'r', encoding=Constants.UTF8) as text_file:
-                content = text_file.readlines()
-            parts = content[0].split('|')
-        except PermissionError:
-            parts = RvConstants.__LAST_PROGRESS_MESSAGE.split('|')
-        counter = int(parts[0])
-        total = int(parts[1])
-        text = '|'.join(parts[2:])
-        return counter, total, text
 
     @staticmethod
     def get_relative_path(path: str, root=None) -> str:
@@ -1369,30 +1352,14 @@ class ManifestGenerator(object):
     NAME_ALIAS = 'NameAlias'
 
     def __init__(self):
-        parser = argparse.ArgumentParser(
-            description="Given Authoring and Published workbooks, create reference value load manifests.")
-        parser.add_argument('-r', type=str,
-                            help='The reference value type name to parse the workbook(s) and '
-                                 'generate the manifest(s) for (comma-separated filenames without extension); '
-                                 'no argument: generate all manifests.',
-                            default=None)
-        parser.add_argument('-force', help='Force the re-generation of manifests, ignoring dates.',
-                            action='store_true', default=False)
-        parser.add_argument('-report_community', type=str,
-                            help='Analyse the current local manifests for dropped/changed value records '
-                                 'against the supplied path to the cloned community repo path.',
-                            default=None)
-        parser.add_argument('-no_manifests', help='Do not generate manifests, just update the README.md',
-                            action='store_true', default=False)
-        parser.add_argument('-no_integrity_tests', help='Do not run the referential integrity tests',
-                            action='store_true', default=False)
+        arguments = self.__cli_arguments()
         self.ingestion_seq_path = os.path.join(Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES,
                                                RvConstants.MANIFESTS, RvConstants.REF_DATA,
                                                RvConstants.INGESTION + RvConstants.JSON)
-        arguments = parser.parse_args()
         self.n = self.__count_workbooks()
-        RvConstants.PROGRESS = 0  # reset
-        RvConstants.PROGRESS_RANGE = self.__compute_amount_of_work(arguments)
+        Constants.LAST_PROGRESS_MESSAGE = '0|0|None'
+        Constants.PROGRESS = 0  # reset
+        Constants.PROGRESS_RANGE = self.__compute_amount_of_work(arguments)
         self.force = arguments.force
         self.to_process = arguments.r
         if arguments.r is not None and isinstance(arguments.r, str):
@@ -1402,7 +1369,7 @@ class ManifestGenerator(object):
         RvConstants()  # initialize constants using the environment
         self.last_commit_date = RvConstants.OSDU_R3_DATE
         self.dependencies = ReferenceValueTypeDependencies()
-        RvConstants.PROGRESS_RANGE += len(self.dependencies.manifests_to_be_ordered())
+        Constants.PROGRESS_RANGE += len(self.dependencies.manifests_to_be_ordered())
         ReferenceCatalogs()
         if arguments.report_community is not None:
             community_folder = arguments.report_community if arguments.report_community.endswith(
@@ -1432,6 +1399,26 @@ class ManifestGenerator(object):
         Logger.report()
         RvConstants.SPELL.export()
         RvConstants.prn('Completed')
+
+    def __cli_arguments(self) -> argparse.Namespace:
+        parser = argparse.ArgumentParser(
+            description="Given Authoring and Published workbooks, create reference value load manifests.")
+        parser.add_argument('-r', type=str,
+                            help='The reference value type name to parse the workbook(s) and '
+                                 'generate the manifest(s) for (comma-separated filenames without extension); '
+                                 'no argument: generate all manifests.',
+                            default=None)
+        parser.add_argument('-force', help='Force the re-generation of manifests, ignoring dates.',
+                            action='store_true', default=False)
+        parser.add_argument('-report_community', type=str,
+                            help='Analyse the current local manifests for dropped/changed value records '
+                                 'against the supplied path to the cloned community repo path.',
+                            default=None)
+        parser.add_argument('-no_manifests', help='Do not generate manifests, just update the README.md',
+                            action='store_true', default=False)
+        parser.add_argument('-no_integrity_tests', help='Do not run the referential integrity tests',
+                            action='store_true', default=False)
+        return parser.parse_args()
 
     @staticmethod
     def __count_workbooks() -> int:
@@ -1897,7 +1884,8 @@ class ManifestGenerator(object):
         Utility.save_md(lines, path)
 
     def __get_workbook_link_and_urls(self, d: dict, wb_name: str, url_lookup: dict):
-        r_p = self.__get_relative_path(os.path.abspath(d[RvConstants.PATH]))
+        path = os.path.join(Constants.SCHEMA_ROOT, d[RvConstants.PATH])
+        r_p = self.__get_relative_path(path)
         wb_link = [RvConstants.ARROW_LINK.format(wb_name, r_p)]
         key = wb_name.replace(Constants.EXCEL_EXTENSION, '')
         if key in url_lookup:
@@ -1961,7 +1949,8 @@ class ManifestGenerator(object):
 
     @staticmethod
     def __get_relative_path(path: str, root=None) -> str:
-        root = RvConstants.MANIFESTS if root is None else root
+        root = os.path.join(Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES, RvConstants.MANIFESTS) if root is None \
+            else root
         base_path = os.path.abspath(root)
         rel_path = os.path.relpath(path, base_path)
         return pathlib.Path(rel_path).as_posix()

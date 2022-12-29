@@ -6,6 +6,9 @@ class Progress(object):
     SCHEMAS_RANGE = 0
     SCHEMAS = 0
     __SCHEMA_GAUGE = None
+    REF_VALUES = 0
+    REF_VALUES_RANGE = 0
+    __REFERENCE_VALUE_GAUGE = None
     EXAMPLES = 0
     EXAMPLES_RANGE = 0
     __EXAMPLE_GAUGE = None
@@ -62,6 +65,10 @@ class Progress(object):
                                 Progress.SCHEMA_UPGRADE)
 
     @staticmethod
+    def set_gauge_reference_values_gauge_values(current: int, total: int):
+        Progress.__update_gauge(Progress.__REFERENCE_VALUE_GAUGE, total, current)
+
+    @staticmethod
     def __update_gauge(gauge: wx.Gauge, range_value: int, value: int):
         if gauge is None:
             return
@@ -73,6 +80,10 @@ class Progress(object):
     @staticmethod
     def set_gauge_schemas(gauge: wx.Gauge):
         Progress.__SCHEMA_GAUGE = gauge
+
+    @staticmethod
+    def set_gauge_reference_values(gauge: wx.Gauge):
+        Progress.__REFERENCE_VALUE_GAUGE = gauge
 
     @staticmethod
     def set_gauge_examples(gauge: wx.Gauge):

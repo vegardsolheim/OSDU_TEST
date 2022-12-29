@@ -49,11 +49,12 @@ class Constants(object):
     PROPOSALS_FOLDER = ['Proposals']
     MANIFESTS_FOLDER = ['Manifests']
     EXAMPLES_FOLDER = ['Examples']
+    SCRIPTS = 'Scripts'
     REFERENCE_VALUES = 'ReferenceValues'
+    REFERENCE_VALUES_REPO = os.path.join(SCHEMA_ROOT, REFERENCE_VALUES)
     WORKED_EXAMPLES_FOLDER = ['Examples', 'WorkedExamples']
     WORKED_EXAMPLES_GUIDE_FOLDER = [*WORKED_EXAMPLES_FOLDER, '_Guide']
     MIGRATION_FOLDER = ['Guides', 'MigrationGuides']
-    REFERENCE_VALUES_REPO = os.getenv('REFERENCE_VALUES_REPO')
     PROPOSAL_TEMPLATE = 'Proposals_Template.xlsx'
     ER_FOLDER = ['E-R']
     DIAGRAMS_FOLDER = '_diagrams'
@@ -224,6 +225,12 @@ class Constants(object):
     # OSDU Community mirror URL
     MEMBER_PROPOSALS_URL = 'https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/' \
                            'schema/-/tree/master/Proposals/'
+    # ManifestGenerator
+    LOG_FILE_PATH = os.path.join(SCHEMA_ROOT, REFERENCE_VALUES, '.ManifestGenerator.txt')
+    PROGRESS = 0
+    PROGRESS_RANGE = 0
+    LAST_PROGRESS_MESSAGE = '0|0|None'
+
     @staticmethod
     def create_virtual_property_structure(p_type: str, priority: list) -> dict:
         return {Constants.TYPE: p_type, Constants.VIRTUAL_PRIORITY: priority}

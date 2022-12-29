@@ -33,10 +33,13 @@ class Logger(object):
             Logger.SPELLING.append(text)
 
     @staticmethod
-    def log_error_or_warning(text: str):
+    def log_error_or_warning(text: str, immediate=False):
         print(text)
-        if text not in Logger.ERRORS:
+        if not immediate and text not in Logger.ERRORS:
             Logger.ERRORS.append(text)
+        if immediate and Logger.WIDGET is not None:
+            Logger.WIDGET.AppendText(f'\n{text}')
+
 
     @staticmethod
     def report(report_spelling=True):

@@ -3,7 +3,7 @@ import os
 import fnmatch
 import json
 import copy
-from typing import Union
+from typing import Union, Tuple
 
 from Scripts.Constants import Constants
 from Scripts.Logger import Logger
@@ -196,3 +196,18 @@ class Utility(object):
         with open(path, "w", encoding=Constants.UTF8) as text_file:
             text_file.writelines('\n'.join(lines))
         return True
+
+    @staticmethod
+    def read_log_file() -> Tuple[int, int, str]:
+        try:
+            with open(Constants.LOG_FILE_PATH, 'r', encoding=Constants.UTF8) as text_file:
+                content = text_file.readlines()
+            parts = content[0].split('|')
+        except PermissionError|IndexError:
+            parts = Constants.LAST_PROGRESS_MESSAGE.split('|')
+        counter = int(parts[0])
+        total = int(parts[1])
+        text = '|'.join(parts[2:])
+        return counter, total, text
+
+

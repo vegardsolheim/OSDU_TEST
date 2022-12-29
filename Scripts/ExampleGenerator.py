@@ -516,8 +516,8 @@ class ExampleGenerator(object):
             uq = 'plane angle'
         else:
             uq = 'length'
-        uom = ReferenceValueExamples.UOM.get(uq)
-        self.__add_property_reference_to_meta(key, uom)
+        if uom := ReferenceValueExamples.UOM.get(uq):
+            self.__add_property_reference_to_meta(key, uom)
 
     def __add_property_reference_to_meta(self, key: str, uom: dict):
         found = False
