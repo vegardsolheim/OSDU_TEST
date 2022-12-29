@@ -589,7 +589,7 @@ class ValidateInternalLinks(object):
             if line.startswith('#'):
                 anchor_str = self.clean_anchor(line)
                 parts = [t.lower() for t in anchor_str.split()]
-                anchor_str = '-'.join(parts)
+                anchor_str = '-'.join(parts).replace('--', '-')  # double -- are reduced to single -
             elif '<a name="' in line:  # hand-crafted anchors
                 anchor_str = line[line.index('<a name=') + 9:].split('"')[0]
             if anchor_str is not None:
