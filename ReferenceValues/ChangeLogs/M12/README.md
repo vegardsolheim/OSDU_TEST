@@ -4,7 +4,7 @@
 
 Changes since: 2022-03-18
 
-* [Detailed Change Log](ChangesAfter-2022-03-18.md) for reference values.
+* [Detailed Change Log](./ChangesAfter-2022-03-18.md) for reference values.
 
 # LogCurveFamily
 
@@ -349,23 +349,23 @@ One new value was added: `lines`. It supports counting the number of lines in a 
 
 * **AgreementType**  — reference values are now sourced from PPDM. Some codes were deprecated and standard values were 
   added. Details can be found in 
-  [ChangesAfter-2022-03-28](ChangesAfter-2022-03-18.md#osduwksreference-data-agreementtype100).
+  [ChangesAfter-2022-03-28](./ChangesAfter-2022-03-18.md#osduwksreference-data-agreementtype100).
 * **ArtefactRoleType** — reference values are now sourced from PPDM.
 * **BasinType** — reference values are now sourced from PPDM.
 * **CalculationMethodType** — reference values are now sourced from PPDM. Many new values have been added, some 
   deprecated. For more details, see 
-  [ChangesAfter-2022-03-28](ChangesAfter-2022-03-18.md#osduwksreference-data-calculationmethodtype100).
+  [ChangesAfter-2022-03-18](./ChangesAfter-2022-03-18.md#osduwksreference-data-calculationmethodtype100).
 * The **MaterialType** catalog is a conglomerate of materials, which are never all applicable to specific uses as for
   example in Wellbore and TubularComponent. Therefore, MaterialType is deprecated altogether; all reference values got
   their `data.InactiveIndicator` property set to True (=deprecated). Instead, specific new material types are
   introduced.
 * **ObligationType** — reference values are now sourced from PPDM. Value definitions/descriptions have been updated.
-* **OrganisationType**  — reference values are now sourced from PPDM. Details can be found in [ChangesAfter-2022-03-18](ChangesAfter-2022-03-18.md#osduwksreference-data-organisationtype100).
-* **PlayType** — reference values are now sourced from PPDM. Details can be found in [ChangesAfter-2022-03-18](ChangesAfter-2022-03-18.md#osduwksreference-data-playtype100).
+* **OrganisationType**  — reference values are now sourced from PPDM. Details can be found in [./ChangesAfter-2022-03-18](./ChangesAfter-2022-03-18.md#osduwksreference-data-organisationtype100).
+* **PlayType** — reference values are now sourced from PPDM. Details can be found in [./ChangesAfter-2022-03-18](./ChangesAfter-2022-03-18.md#osduwksreference-data-playtype100).
 * **ProcessingParameterType** — reference values are now sourced from PPDM.
 * **ProspectType** — reference values are now sourced from PPDM. Some codes were deprecated and standard values were 
   added. Details can be found in 
-  [ChangesAfter-2022-03-28](ChangesAfter-2022-03-18.md#osduwksreference-data-prospecttype100).
+  [ChangesAfter-2022-03-18](./ChangesAfter-2022-03-18.md#osduwksreference-data-prospecttype100).
 * **QualitativeSpatialAccuracyType** — reference values are now sourced from PPDM. 
 * **TubularMaterialType**: The general or specific description of the material used to make tubular goods (casing, pipe,
   etc.)
@@ -377,7 +377,7 @@ One new value was added: `lines`. It supports counting the number of lines in a 
 [Back to TOC](#TOC)
 # WellInterestType
 
-The reference values are now sourced from PPDM, [details here](../M11/ChangesAfter-2021-11-16.md#osduwksreference-data-wellinteresttype100).
+The reference values are now sourced from PPDM, [details here](../M11/ChangesAfter-2021-11-16.md#osduwksreference-data-wellinteresttype100)(../M11/ChangesAfter-2021-11-16.md#osduwksreference-data-wellinteresttype100).
 
 [Back to TOC](#TOC)
 
