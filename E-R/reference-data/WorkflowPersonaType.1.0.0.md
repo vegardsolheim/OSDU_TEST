@@ -134,9 +134,9 @@ Name of the role or personas that the record is technical assurance value is val
 
 |`id` with prefix `namespace:reference-data--WorkflowPersonaType:`|Code|Name|Alias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
-|All|All|All|-|All personas, without any limitations.|Workbook Authoring/WorkflowPersonaType.1.0.0.xlsx; commit SHA ac692cc8.|2022-05-04T09:17:30+02:00|
-|SeismicInterpreter|SeismicInterpreter|Seismic Interpreter|-|Persona engaged with seismic interpretation.|Workbook Authoring/WorkflowPersonaType.1.0.0.xlsx; commit SHA ac692cc8.|2022-05-04T09:17:30+02:00|
-|SeismicProcessor|SeismicProcessor|Seismic Processor|-|Persona engaged with seismic processing.|Workbook Authoring/WorkflowPersonaType.1.0.0.xlsx; commit SHA ac692cc8.|2022-05-04T09:17:30+02:00|
+|All|All|All|-|All personas, without any limitations.|Workbook Authoring/WorkflowPersonaType.1.0.0.xlsx; commit SHA ad1bf0bf.|2022-12-21T08:41:03+01:00|
+|SeismicInterpreter|SeismicInterpreter|Seismic Interpreter|-|Persona engaged with seismic interpretation.|Workbook Authoring/WorkflowPersonaType.1.0.0.xlsx; commit SHA ad1bf0bf.|2022-12-21T08:41:03+01:00|
+|SeismicProcessor|SeismicProcessor|Seismic Processor|-|Persona engaged with seismic processing.|Workbook Authoring/WorkflowPersonaType.1.0.0.xlsx; commit SHA ad1bf0bf.|2022-12-21T08:41:03+01:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
