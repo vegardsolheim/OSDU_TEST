@@ -243,7 +243,7 @@ class OsduApp(wx.Frame):
                                   'Independent of the last modification dates, re-parse the '
                                   'reference value workbooks to generate the manifests.',
                                   kind=wx.ITEM_CHECK)
-        options.Check(m_widget.Id, True)
+        options.Check(m_widget.Id, False)
         result = {'Reparse': m_widget.Id}
         self.__populate_widget_function_lookup(m_widget, self.__generator_options,
                                                'Force re-parsing of all workbooks.\n')

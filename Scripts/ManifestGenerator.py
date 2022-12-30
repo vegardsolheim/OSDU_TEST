@@ -1398,10 +1398,12 @@ class ManifestGenerator(object):
         self.report()
         MigrationResources()  # update the migration resources based on the ChangeLog information.
         if self.scanner.untracked_or_uncommitted:
-            warn = 'Warning: one or more reference value workbooks contain uncommitted changes.\n' \
-                   '- Please commit changed workbooks and re-run to update the manifests and report:\n' \
-                   '- >>> python ManifestGenerator.py -r "<ValueType1.1.0.0.xlsx,ValueType2.1.0.0.xlsx>"\n' \
-                   '- and commit the updated manifests and ReferenceValues/Manifests/README.md.'
+            list_of_wb = '\n- '.join(self.scanner.to_be_commited)
+            warn = f'Warning: one or more reference value workbooks contain uncommitted changes.\n' \
+                   f'- Please commit changed workbooks:\n' \
+                   f'- {list_of_wb}\n' \
+                   f'Then check "Reference Values", run "Schema Generation"\n' \
+                   f'- and commit the updated manifests and ReferenceValues/Manifests/README.md.'
             Logger.log_error_or_warning(warn)
         Logger.report()
         RvConstants.SPELL.export()
@@ -2196,6 +2198,7 @@ class GitScanner(object):
     NO_SHA = 'No SHA yet'
 
     def __init__(self):
+        self.to_be_commited = []
         self.data = {}
         self.repo = Repo(Constants.SCHEMA_ROOT)
         self.commit_lut = self.__make_sha_look_up()
@@ -2204,7 +2207,6 @@ class GitScanner(object):
         self.untracked_or_uncommitted = False
         self.active_branch = self.repo.active_branch
         self.uncommitted = [item.a_path for item in self.repo.index.diff(None)]
-        count = 0
         for (_path, _stage), entry in self.repo.index.entries.items():
             folder, workbook = self.__get_folder_and_workbook(_path)
             if folder and workbook:
@@ -2221,6 +2223,7 @@ class GitScanner(object):
                         if status == self.UNCOMMITTED_CHANGES:
                             sha = self.NO_SHA
                             self.untracked_or_uncommitted = True
+                            self.to_be_commited.append(os.path.join(folder, workbook))
                         else:
                             sha = self.repo.git.rev_parse(commit_id, short=8)
                         data[folder][RvConstants.SHA] = sha
@@ -2228,6 +2231,7 @@ class GitScanner(object):
                         data[folder][RvConstants.DATE] = '-'
                         data[folder][RvConstants.SHA] = self.NO_SHA
                         self.untracked_or_uncommitted = True
+                        self.to_be_commited.append(os.path.join(folder, workbook))
                     data[folder][RvConstants.PATH] = _path
                     self.data[workbook] = data
                 elif workbook == RvConstants.UOM_CONFIG:
