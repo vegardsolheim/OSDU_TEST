@@ -114,6 +114,5 @@ class ReferenceDataOrphanCheck(object):
 
 
 if __name__ == '__main__':
-    os.environ['REFERENCE_VALUES_REPO'] = '/Users/admin/Public/PyCharm/osdu-ref-values'
-    Constants.REFERENCE_VALUES_REPO = '/Users/admin/Public/PyCharm/osdu-ref-values'
+    os.environ['REFERENCE_VALUES_REPO'] = Constants.REFERENCE_VALUES_REPO
     print('\n'.join(ReferenceDataOrphanCheck().analyse()))

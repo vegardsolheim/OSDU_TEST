@@ -203,7 +203,7 @@ class Utility(object):
             with open(Constants.LOG_FILE_PATH, 'r', encoding=Constants.UTF8) as text_file:
                 content = text_file.readlines()
             parts = content[0].split('|')
-        except PermissionError|IndexError:
+        except (PermissionError, IndexError):
             parts = Constants.LAST_PROGRESS_MESSAGE.split('|')
         counter = int(parts[0])
         total = int(parts[1])

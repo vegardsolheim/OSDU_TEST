@@ -36,7 +36,6 @@ class PairedRepos(object):
         self.PATH = os.path.join(Constants.SCHEMA_ROOT, self.PR_SETUP)
         if os.path.exists(self.PATH):
             self.setup = Utility.load_json(self.PATH)
-            Constants.REFERENCE_VALUES_REPO = self.setup.get(self.RV_REPO)
         else:
             self.setup = {self.RV_REPO: None, self.BRANCH_PAIRS: {}}
 
@@ -95,9 +94,6 @@ class OsduApp(wx.Frame):
         self.schema_repo = LocalRepo()
         self.__set_up_menubar()
         self.__schema_repo()
-        try_again = Constants.REFERENCE_VALUES_REPO is None
-        while try_again:
-            try_again = not self.__ensure_ref_values_repo_defined()
         self.__community_repo()
         self.force, self.speculative = self.__options()
         size = self.__compose_btn()
@@ -389,32 +385,6 @@ class OsduApp(wx.Frame):
                     file.writelines('\n'.join(lines))
             except IOError:
                 wx.LogError(f"Cannot open file '{pathname}'.")
-
-    def __ensure_ref_values_repo_defined(self) -> bool:
-        with wx.DirDialog(self, "Select Path to Reference-Values Repository") as fileDialog:
-            if fileDialog.ShowModal() == wx.ID_CANCEL:
-                self.Close()  # the user changed their mind
-            pathname = fileDialog.GetPath()
-            if os.path.exists(pathname):
-                try:
-                    repo = LocalRepo(path=pathname)
-                    os.environ['REFERENCE_VALUES_REPO'] = pathname
-                    Constants.REFERENCE_VALUES_REPO = pathname
-                    readme = os.path.join('Manifests', 'README.md')
-                    sha, time = repo.last_commit(readme)
-                    if sha is not None:
-                        self.paired_repos.set_reference_value_repo(pathname)
-                        return True
-                    msg = f'Error: The path is not a git repository or not the reference-value repository\npath: ' \
-                          f'{pathname}'
-
-                except git.InvalidGitRepositoryError as err:
-                    msg = f'Error: The path is not a git repository\n{str(err)}'
-            else:
-                msg = 'Error: Invalid path'
-            with wx.GenericMessageDialog(self, msg, style=wx.OK) as message:
-                message.ShowModal()
-            return False
 
     def __on_exit(self, event):
         self.Close()
