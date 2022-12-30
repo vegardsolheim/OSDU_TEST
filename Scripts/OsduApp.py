@@ -66,34 +66,13 @@ class PairedRepos(object):
         Utility.save_json(self.setup, self.PATH, True)
 
 
-class ManifestGeneratorOptions(wx.Dialog):
-    """"""
-
-    #----------------------------------------------------------------------
-    def __init__(self, force=False, integrity=True, report=True):
-        """Constructor"""
-        wx.Dialog.__init__(self, None, title="Manifest Generator Options")
-
-        cb1 = wx.CheckBox( self, -1, "Force re-parsing of all workbooks", style = wx.RB_GROUP )
-        cb1.SetValue(force)
-        cb2 = wx.CheckBox( self, -1, "Perform integrity tests" )
-        cb2.SetValue(integrity)
-        cb3 = wx.CheckBox( self, -1, "Report update only" )
-        cb3.SetValue(report)
-        sizer = wx.BoxSizer(wx.VERTICAL)
-        sizer.Add(cb1, 0, wx.ALL, 3)
-        sizer.Add(cb2, 0, wx.ALL, 3)
-        sizer.Add(cb3, 0, wx.ALL, 3)
-
-        self.SetSizer(sizer)
-
-
 class OsduApp(wx.Frame):
     ARGUMENTS = None
 
     def __init__(self):
         self.__runner = None
         self.__runner_thread = None
+        self.__override_manifest_generator_option = None
         self.__last_generator_message = ''
         self.__manifest_generator_options = None
         self.widget_to_function = {}
@@ -227,35 +206,6 @@ class OsduApp(wx.Frame):
         self.__manifest_generator_option_widgets = self.__setup_manifest_generator_options(menu_bar)
         self.SetMenuBar(menu_bar)
 
-    def __setup_manifest_generator_options(self, menu_bar) -> dict:
-        options = wx.Menu()
-        m_widget = options.Append(wx.ID_ANY, 'Force re-parsing of all workbooks',
-                                  'Independent of the last modification dates, re-parse the '
-                                  'reference value workbooks to generate the manifests.',
-                                  kind=wx.ITEM_CHECK)
-        options.Check(m_widget.Id, True)
-        result = {'Reparse': m_widget.Id}
-        self.__populate_widget_function_lookup(m_widget, self.__generator_options,
-                                               'Force re-parsing of all workbooks.\n')
-        m_widget = options.Append(wx.ID_ANY, 'Run integrity tests on generated manifests',
-                                  'Check manifests for referential integrity',
-                                  kind=wx.ITEM_CHECK)
-        options.Check(m_widget.Id, False)
-        result['IntegrityTest'] = m_widget.Id
-        self.__populate_widget_function_lookup(m_widget, self.__generator_options,
-                                               'Run integrity tests on manifests.\n')
-        menu_bar.Append(options, "&Manifest Generator Options")
-        self.__manifest_generator_options = options
-        return result
-
-    def __get_manifest_generator_options(self) -> str:
-        options = []
-        if not self.__manifest_generator_options.IsChecked(self.__manifest_generator_option_widgets['IntegrityTest']):
-            options.append('-no_integrity_tests')
-        if self.__manifest_generator_options.IsChecked(self.__manifest_generator_option_widgets['Reparse']):
-            options.append('-force')
-        return ' '.join(options)
-
     def __setup_function_menu(self, menu_bar: wx.MenuBar):
         functions_menu = wx.Menu()
         m_widget = functions_menu.Append(wx.ID_ANY, 'Report Orphan Types',
@@ -290,6 +240,50 @@ class OsduApp(wx.Frame):
         self.__populate_widget_function_lookup(m_widget, self.__branch_report,
                                                'Creating a status report about the remote branches.\n')
         menu_bar.Append(functions_menu, "&Functions")
+
+    def __setup_manifest_generator_options(self, menu_bar) -> dict:
+        options = wx.Menu()
+        m_widget = options.Append(wx.ID_ANY, 'Force re-parsing of all workbooks',
+                                  'Independent of the last modification dates, re-parse the '
+                                  'reference value workbooks to generate the manifests.',
+                                  kind=wx.ITEM_CHECK)
+        options.Check(m_widget.Id, True)
+        result = {'Reparse': m_widget.Id}
+        self.__populate_widget_function_lookup(m_widget, self.__generator_options,
+                                               'Force re-parsing of all workbooks.\n')
+        m_widget = options.Append(wx.ID_ANY, 'Run integrity tests on generated manifests',
+                                  'Check manifests for referential integrity and record sequence.',
+                                  kind=wx.ITEM_CHECK)
+        options.Check(m_widget.Id, False)
+        result['IntegrityTest'] = m_widget.Id
+        self.__populate_widget_function_lookup(m_widget, self.__generator_options,
+                                               'Run integrity tests on manifests.\n')
+        options.AppendSeparator()
+        options.AppendSeparator()
+        m_widget = options.Append(wx.ID_ANY, 'Compare against Community Repo',
+                                  'Check manifests against Community Repository and '
+                                  'compute changed, added and dropped records (the latter are clearly undesirable).')
+        result['CommunityCompare'] = m_widget.Id
+        self.__populate_widget_function_lookup(m_widget, self.__generator_options,
+                                               'Run integrity tests on manifests.\n')
+
+        menu_bar.Append(options, "&Manifest Generator Options")
+
+        self.__manifest_generator_options = options
+        return result
+
+    def __set_manifest_generator_option(self, option: str):
+        self.__override_manifest_generator_option = option
+
+    def __get_manifest_generator_options(self) -> str:
+        options = []
+        if self.__override_manifest_generator_option:
+            return self.__override_manifest_generator_option
+        if not self.__manifest_generator_options.IsChecked(self.__manifest_generator_option_widgets['IntegrityTest']):
+            options.append('-no_integrity_tests')
+        if self.__manifest_generator_options.IsChecked(self.__manifest_generator_option_widgets['Reparse']):
+            options.append('-force')
+        return ' '.join(options)
 
     @staticmethod
     def __usage_guide_glossary_validate_hyperlinks():
@@ -440,7 +434,7 @@ class OsduApp(wx.Frame):
         menubar_function, message = self.widget_to_function[mid]
         Logger.reset()
         self.__start_and_finish_logging(start=True, message=message)
-        menubar_function()
+        menubar_function(mid)
         Logger.report(report_spelling=False)
         self.__start_and_finish_logging(start=False)
 
@@ -561,9 +555,11 @@ class OsduApp(wx.Frame):
                                style=wx.PD_AUTO_HIDE | wx.PD_APP_MODAL | wx.CANCEL) as progress:
             bsr.report(progress)
 
-    @staticmethod
-    def __generator_options():
-        pass  # no action
+    def __generator_options(self, mid):
+        if self.__manifest_generator_option_widgets['CommunityCompare'] == mid:
+            path = os.path.join(self.paired_repos.get_community_mirror(), Constants.REFERENCE_VALUES)
+            self.__set_manifest_generator_option(f'-report_community "{path}"')
+            self.__launch_manifest_generator()
 
     @staticmethod
     def launch_app(arguments=None):
@@ -592,6 +588,7 @@ class OsduApp(wx.Frame):
             return
         options = self.__get_manifest_generator_options()
         self.__runner = ManifestGeneratorRunner(options)
+        self.__override_manifest_generator_option = None  # reset
         while self.__runner.is_still_running():
             sleep(0.5)
             args = ''

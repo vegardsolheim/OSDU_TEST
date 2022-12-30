@@ -1230,17 +1230,16 @@ class ReferenceCatalogs(object):
     #         "Source": "Workbook Published/BitDullCode.1.0.0.xlsx; commit SHA f5dc1f98.",
     SOURCE_RE = re.compile('Workbook ([^\]]+); commit SHA ([^\]]+).')
 
-    def __init__(self, root=Constants.SCHEMA_ROOT):
+    def __init__(self, root=os.path.join(Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES)):
         self.community = {}
-        all_files = self.find_files([Constants.REFERENCE_VALUES, 'Manifests', RvConstants.REF_DATA],
-                                    Constants.SCHEMA_ROOT)
+        all_files = self.find_files(['Manifests', RvConstants.REF_DATA], root)
         file_dict = {}
         for one in reversed(all_files):
             bn = os.path.basename(os.path.splitext(one)[0])
             t = self.__extract_name(bn)
             if t not in file_dict:
                 file_dict[t] = one
-        if root == Constants.SCHEMA_ROOT:
+        if root == os.path.join(Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES):
             ReferenceCatalogs.FILES = file_dict
         else:
             self.community = file_dict
@@ -1282,7 +1281,8 @@ class ReferenceCatalogs(object):
                         one_catalog[new_one] = added
                 if catalog and one_catalog:
                     changes[catalog] = one_catalog
-        path = os.path.join(RvConstants.ROOT, RvConstants.COMPARE_TO_AREA, 'ChangeDetails.json')
+        path = os.path.join(Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES, RvConstants.COMPARE_TO_AREA,
+                            'ChangeDetails.json')
         Utility.save_json(changes, path, sort_keys=True)
 
     @staticmethod
@@ -1323,6 +1323,8 @@ class ReferenceCatalogs(object):
         if os.path.isfile(path):
             try:
                 j_obj = Utility.load_json(path)
+                if j_obj is None or not isinstance(j_obj, dict) or RvConstants.REFERENCE_DATA not in j_obj:
+                    return {}  # not a manifest
                 return {
                     record.get(RvConstants.SYS_ID): record
                     for record in j_obj.get(RvConstants.REFERENCE_DATA)
@@ -1372,8 +1374,13 @@ class ManifestGenerator(object):
         Constants.PROGRESS_RANGE += len(self.dependencies.manifests_to_be_ordered())
         ReferenceCatalogs()
         if arguments.report_community is not None:
-            community_folder = arguments.report_community if arguments.report_community.endswith(
-                'ReferenceValues') else os.path.join(arguments.report_community, '')
+            if arguments.report_community.startswith('..'):
+                folder = os.path.abspath(os.path.join(Constants.SCHEMA_ROOT, arguments.report_community))
+            else:
+                folder = arguments.report_community
+            community_folder = folder if folder.endswith(Constants.REFERENCE_VALUES) \
+                else os.path.join(folder, Constants.REFERENCE_VALUES)
+            print(f'Community report/compare: {community_folder}')
             community = ReferenceCatalogs(community_folder)
             community.scan_and_compare()
             return
