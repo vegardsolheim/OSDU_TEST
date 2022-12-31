@@ -9,7 +9,8 @@ class ExtractPropertyList(object):
     def __init__(self, entity: str):
         self.property_set = set()
         self.path = None
-        path = Utility.find_files(Constants.GENERATED_FOLDER, Constants.SCHEMA_ROOT, search_expression=entity + '*')
+        folders = [*Constants.GENERATED_FOLDER, Constants.REFERENCE_DATA_GROUP_TYPE]
+        path = Utility.find_files(folders, Constants.SCHEMA_ROOT, search_expression=entity + '*')
         if path is not None and len(path) > 0:
             self.path = path[0]
             self.schema = Utility.load_json(self.path)

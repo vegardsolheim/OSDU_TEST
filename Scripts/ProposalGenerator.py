@@ -19,6 +19,17 @@ from Scripts.VirtualProperties import VirtualProperties
 from Scripts.IncludedSchemaFragments import IncludedSchemaFragments
 
 
+class Arguments(argparse.Namespace):
+    def __init__(self):
+        super().__init__()
+        self.g = None
+        self.e = None
+        self.v = None
+        self.overwrite = False
+        self.update = False
+        self.update_no_override = False
+
+
 class ProposalGenerator(object):
     UPDATE_MESSAGE = '\n\nUpdated/Upgraded the {} proposal to\n{}\n\n' \
                      'Please open the updated/upgraded proposal workbook in Excel and save it.\n' \
@@ -26,30 +37,31 @@ class ProposalGenerator(object):
                      'be populated and the OsduSchemaComposer would throw errors on it.\n' \
                      'If everything appears correct, save the ".upd.xlsx" as the original proposal workbook.'
 
-    def __init__(self):
-        parser = argparse.ArgumentParser(
-            description="Create a Schema Review Proposal workbook.")
-        parser.add_argument('-e', type=str,
-                            help='The entity name to generate the proposal for '
-                                 '(without -g it must match an existing schema file name); ',
-                            default=None)
-        parser.add_argument('-g', type=str,
-                            help='The group type or folder to create the new proposal for.',
-                            default=None)
-        parser.add_argument('-v', type=str,
-                            help='The semantic version number for the new proposal; default "1.0.0".',
-                            default=None)
-        parser.add_argument('-overwrite', action='store_true',
-                            help='Overwrite the proposal file; default: fail on overwrite.',
-                            default=False)
-        parser.add_argument('-update', action='store_true',
-                            help='Update the proposal to latest proposal version; no update.',
-                            default=False)
-        parser.add_argument('-update_no_override', action='store_true',
-                            help='Do not override the final values, use formula only. Default: keep overrides, '
-                                 'but mark them with red cell background for easy spotting.',
-                            default=False)
-        arguments = parser.parse_args()
+    def __init__(self, arguments=None):
+        if arguments is None:
+            parser = argparse.ArgumentParser(
+                description="Create a Schema Review Proposal workbook.")
+            parser.add_argument('-e', type=str,
+                                help='The entity name to generate the proposal for '
+                                     '(without -g it must match an existing schema file name); ',
+                                default=None)
+            parser.add_argument('-g', type=str,
+                                help='The group type or folder to create the new proposal for.',
+                                default=None)
+            parser.add_argument('-v', type=str,
+                                help='The semantic version number for the new proposal; default "1.0.0".',
+                                default=None)
+            parser.add_argument('-overwrite', action='store_true',
+                                help='Overwrite the proposal file; default: fail on overwrite.',
+                                default=False)
+            parser.add_argument('-update', action='store_true',
+                                help='Update the proposal to latest proposal version; no update.',
+                                default=False)
+            parser.add_argument('-update_no_override', action='store_true',
+                                help='Do not override the final values, use formula only. Default: keep overrides, '
+                                     'but mark them with red cell background for easy spotting.',
+                                default=False)
+            arguments = parser.parse_args()
         self.overwrite = arguments.overwrite
         self.folder = '<group-type>'
         self.entity_prp = None

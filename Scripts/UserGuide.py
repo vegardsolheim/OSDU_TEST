@@ -597,7 +597,7 @@ class ValidateInternalLinks(object):
                 anchors.append(anchor_str)
                 self.anchors[md_path] = anchors
 
-    def validate(self):
+    def validate(self, mid):
         self.__reload()
         for md_path, out_specs in self.outgoings.items():
             for text, link in out_specs:

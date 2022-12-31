@@ -8,6 +8,8 @@ from time import sleep
 from tzlocal import get_localzone
 from git import GitCommandError
 from typing import Tuple, Union
+
+from Scripts.ProposalGenerator import ProposalGenerator, Arguments
 from Scripts.Constants import Constants
 from Scripts.LocalRepo import LocalRepo, BranchStatusReport
 from Scripts.OsduSchemaComposer import OsduSchemaComposer
@@ -73,6 +75,7 @@ class ProposalSelector(wx.Dialog):
     UPD_TYPE = 'UpdateType'
 
     def __init__(self, parent, dialog_type: str):
+        self.dialog_type = dialog_type
         title = 'Proposal Workbook Generation' if dialog_type == self.NEW_TYPE \
             else 'Upgrade Proposal Workbook Generation'
         size = wx.Size(450, 140) if dialog_type == self.NEW_TYPE \
@@ -131,26 +134,63 @@ class ProposalSelector(wx.Dialog):
         self.panel.SetSizer(panel_sizer)
         self.sizer.Add(self.sizerB, border=5, flag= wx.ALIGN_RIGHT | wx.ALL) # wx.EXPAND |
         self.SetSizer(self.sizer)
+        self.__validate()
 
     def __on_group_type_select(self, event):
         cid = event.EventObject.GetId()
         self.group_type = event.EventObject.GetValue()
         self.entity_name_version = self.env_txt_ctrl.GetLineText(0)
-        print (self.GetSize())
+        self.__validate()
 
     def __on_text_edit(self, event):
         txt = event.EventObject.GetValue()
         self.entity_name_version = txt
-        m = re.match(self.PATTERN, txt)
+        self.__validate()
+
+    def __validate(self):
+        m = re.match(self.PATTERN, self.entity_name_version)
         color = wx.RED if m is None else wx.BLACK
+        if color == wx.BLACK:
+            if self.dialog_type == self.NEW_TYPE:
+                color = wx.RED if self.__check_existence() else wx.BLACK
+            else:
+                color = wx.BLACK if self.__check_existence() else wx.RED
+        ok = color == wx.BLACK
         self.env_txt_ctrl.SetForegroundColour(color)
+        if self.dialog_type == self.UPD_TYPE:
+            m = re.match(self.VERSION_PATTERN, self.version)
+            color = wx.RED if m is None else wx.BLACK
+            if color == wx.BLACK:
+                color = wx.BLACK if self.__validate_version() else wx.RED
+            self.ver_txt_ctrl.SetForegroundColour(color)
+            ok = ok and color == wx.BLACK
+        if ok:
+            self.buttonOk.Enable()
+        else:
+            self.buttonOk.Disable()
+
+    def __validate_version(self) -> bool:
+        old_v = self.entity_name_version.split(':')[-3:]
+        new_v = self.version.split('.')
+        if int(old_v[0]) > int(new_v[0]):
+            return True
+        elif int(old_v[0]) == int(new_v[0]) and int(old_v[1]) > int(new_v[1]):
+            return True
+        elif int(old_v[0]) == int(new_v[0]) and int(old_v[1]) == int(new_v[1]) and int(old_v[2]) > int(new_v[2]):
+            return True
+        return False
 
     def __on_version_edit(self, event):
         txt = event.EventObject.GetValue()
         self.version = txt
-        m = re.match(self.VERSION_PATTERN, txt)
-        color = wx.RED if m is None else wx.BLACK
-        self.ver_txt_ctrl.SetForegroundColour(color)
+        self.__validate()
+
+    def __check_existence(self) -> bool:
+        if not EntityDependencies.ENTITY_DEPENDENCIES:
+            EntityDependencies()
+        key = f'{self.group_type}{Constants.SEPARATOR_UNESCAPED}{self.entity_name_version}'
+        return key in EntityDependencies.ENTITY_DEPENDENCIES.keys()
+
 
 
 class OsduApp(wx.Frame):
@@ -383,7 +423,7 @@ class OsduApp(wx.Frame):
         return ' '.join(options)
 
     @staticmethod
-    def __usage_guide_glossary_validate_hyperlinks():
+    def __usage_guide_glossary_validate_hyperlinks(mid):
         ug = UsageGuide()
         Glossary(ug)
         ValidateInternalLinks().validate()
@@ -509,7 +549,7 @@ class OsduApp(wx.Frame):
         self.__start_and_finish_logging(start=False)
 
     @staticmethod
-    def __on_report_orphans():
+    def __on_report_orphans(mid):
         EntityDependencies.report_orphans()
 
     def __on_community_select(self, event):
@@ -589,7 +629,7 @@ class OsduApp(wx.Frame):
         Progress.increment_schema_upgrade(finish=True)
 
     @staticmethod
-    def __create_missing_reference_value_workbooks():
+    def __create_missing_reference_value_workbooks(mid):
         EntityDependencies.reset()
         EntityDependencies()
         generator = GenerateProposedReferenceValueWorkbooks()
@@ -599,7 +639,7 @@ class OsduApp(wx.Frame):
             Logger.WIDGET.AppendText('\nCreated:\n{}\n'.format('\n'.join(generator.generated)))
 
     @staticmethod
-    def __report_reference_value_problems():
+    def __report_reference_value_problems(mid):
         if lines := ReferenceDataOrphanCheck().analyse():
             Logger.WIDGET.AppendText('\nProblems:\n{}\n'.format('\n'.join(lines)))
             Logger.log_error_or_warning('Some problems, see above')
@@ -619,7 +659,7 @@ class OsduApp(wx.Frame):
                 status = f'{status}, ManifestGenerator still running'
             Logger.WIDGET.AppendText(f'\n\n{status} {datetime.datetime.now(tz=get_localzone()).isoformat()}\n')
 
-    def __branch_report(self):
+    def __branch_report(self, mid):
         bsr = BranchStatusReport(None, Constants.REFERENCE_VALUES_REPO)
         with wx.ProgressDialog('Branch Report Progress', 'Computing Branch Status...', parent=self,
                                style=wx.PD_AUTO_HIDE | wx.PD_APP_MODAL | wx.CANCEL) as progress:
@@ -635,6 +675,10 @@ class OsduApp(wx.Frame):
         with ProposalSelector(self.panel, ProposalSelector.NEW_TYPE) as dlg:
             if dlg.ShowModal() == wx.ID_OK:
                 print(f'Ok selected: group-type: {dlg.group_type}--{dlg.entity_name_version}')
+                args = Arguments()
+                args.g = dlg.group_type
+                args.e = dlg.entity_name_version
+                ProposalGenerator(args)
             else:
                 print('Gave up')
 
@@ -642,7 +686,7 @@ class OsduApp(wx.Frame):
         with ProposalSelector(self.panel, ProposalSelector.UPD_TYPE) as dlg:
             if dlg.ShowModal() == wx.ID_OK:
                 print(f'Ok selected: group-type: {dlg.group_type}--{dlg.entity_name_version} '
-                      f'new version {dlg.new_version}')
+                      f'new version {dlg.version}')
             else:
                 print('Gave up')
 
