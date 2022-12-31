@@ -1,5 +1,6 @@
 import wx
 import os
+import re
 import git
 import datetime
 import threading
@@ -65,6 +66,93 @@ class PairedRepos(object):
         Utility.save_json(self.setup, self.PATH, True)
 
 
+class ProposalSelector(wx.Dialog):
+    PATTERN = "^[\w\-\.]+.[0-9]+.[0-9]+.[0-9]+$"
+    VERSION_PATTERN = "^[0-9]+.[0-9]+.[0-9]+$"
+    NEW_TYPE = 'NewType'
+    UPD_TYPE = 'UpdateType'
+
+    def __init__(self, parent, dialog_type: str):
+        title = 'Proposal Workbook Generation' if dialog_type == self.NEW_TYPE \
+            else 'Upgrade Proposal Workbook Generation'
+        size = wx.Size(450, 140) if dialog_type == self.NEW_TYPE \
+            else wx.Size(450, 170)
+        super().__init__(parent=parent, title=title,
+                         size=size,
+                         style=wx.DEFAULT_DIALOG_STYLE | wx.RESIZE_BORDER)
+        self.entity_name_version = 'EntityName.1.0.0'
+        self.version = '.'.join(self.entity_name_version.split('.')[-3:])
+        self.SetMinSize(size)
+        self.panel = wx.Panel(self)
+        self.buttonOk = wx.Button(self, wx.ID_OK)
+        self.buttonCancel = wx.Button(self, wx.ID_CANCEL)
+        #
+        self.sizerB = wx.StdDialogButtonSizer()
+        self.sizerB.AddButton(self.buttonCancel)
+        self.sizerB.AddButton(self.buttonOk)
+        self.sizerB.Realize()
+
+        self.sizer = wx.BoxSizer(wx.VERTICAL)
+        panel_sizer = wx.BoxSizer(wx.VERTICAL)
+        # Group-type Combo
+        bs0 = wx.BoxSizer(wx.HORIZONTAL)
+        label_et = wx.StaticText(self.panel, label="Entity Name and Version:", style=wx.ALIGN_RIGHT)
+        l_size = label_et.GetSize()
+        label_gt = wx.StaticText(self.panel, label="Group Type:", style=wx.ALIGN_RIGHT, size=l_size)
+        bs0.Add(label_gt, 1, wx.EXPAND | wx.ALL, 5)
+        style = 0 if OsduApp.on_windows() else wx.CB_READONLY
+        branches = Constants.GROUP_TYPES
+        combo = wx.ComboBox(self.panel, choices=branches, style=style, name='GroupType')
+        self.group_type = Constants.REFERENCE_DATA_GROUP_TYPE
+        combo.ChangeValue(self.group_type)
+        bs0.Add(combo, 2, wx.EXPAND | wx.ALL, 5)
+        panel_sizer.Add(bs0, flag=wx.EXPAND | wx.LEFT | wx.RIGHT, border=5)
+        combo.Bind(wx.EVT_COMBOBOX, self.__on_group_type_select)
+        # EntityName.Version
+        bs1 = wx.BoxSizer(wx.HORIZONTAL)
+        bs1.Add(label_et, 1, wx.EXPAND | wx.ALL, 5)
+        self.env_txt_ctrl = wx.TextCtrl(self.panel, id=-1, value=self.entity_name_version, pos=wx.DefaultPosition,
+                                          style=wx.TE_DONTWRAP | wx.SUNKEN_BORDER | wx.TE_RICH)
+        self.env_txt_ctrl.Bind(wx.EVT_TEXT, self.__on_text_edit)
+        bs1.Add(self.env_txt_ctrl, 2, wx.EXPAND | wx.ALL, 5)
+        panel_sizer.Add(bs1, flag=wx.EXPAND | wx.LEFT | wx.RIGHT, border=5)
+        # update version
+        if dialog_type == self.UPD_TYPE:
+            label = wx.StaticText(self.panel, label="New Semantic Version:", style=wx.ALIGN_RIGHT, size=l_size)
+            bs2 = wx.BoxSizer(wx.HORIZONTAL)
+            bs2.Add(label, 1, wx.EXPAND | wx.ALL, 5)
+            self.ver_txt_ctrl = wx.TextCtrl(self.panel, id=-1, value=self.version, pos=wx.DefaultPosition,
+                                            style=wx.TE_DONTWRAP | wx.SUNKEN_BORDER | wx.TE_RICH)
+            self.ver_txt_ctrl.Bind(wx.EVT_TEXT, self.__on_version_edit)
+            bs2.Add(self.ver_txt_ctrl, 2, wx.EXPAND | wx.ALL, 5)
+            panel_sizer.Add(bs2, flag=wx.EXPAND | wx.LEFT | wx.RIGHT, border=5)
+
+        self.sizer.Add(self.panel, border=5, flag=wx.EXPAND | wx.ALIGN_LEFT | wx.ALL)
+        self.panel.SetSizer(panel_sizer)
+        self.sizer.Add(self.sizerB, border=5, flag= wx.ALIGN_RIGHT | wx.ALL) # wx.EXPAND |
+        self.SetSizer(self.sizer)
+
+    def __on_group_type_select(self, event):
+        cid = event.EventObject.GetId()
+        self.group_type = event.EventObject.GetValue()
+        self.entity_name_version = self.env_txt_ctrl.GetLineText(0)
+        print (self.GetSize())
+
+    def __on_text_edit(self, event):
+        txt = event.EventObject.GetValue()
+        self.entity_name_version = txt
+        m = re.match(self.PATTERN, txt)
+        color = wx.RED if m is None else wx.BLACK
+        self.env_txt_ctrl.SetForegroundColour(color)
+
+    def __on_version_edit(self, event):
+        txt = event.EventObject.GetValue()
+        self.version = txt
+        m = re.match(self.VERSION_PATTERN, txt)
+        color = wx.RED if m is None else wx.BLACK
+        self.ver_txt_ctrl.SetForegroundColour(color)
+
+
 class OsduApp(wx.Frame):
     ARGUMENTS = None
 
@@ -82,7 +170,7 @@ class OsduApp(wx.Frame):
         community_repo = self.paired_repos.get_community_mirror()
         if community_repo is not None:
             os.environ['COMMUNITY_SCHEMA_REPO'] = community_repo
-        if self.__on_windows():
+        if self.on_windows():
             wx.Frame.__init__(self, None, title="OSDU Schema Generation")
         else:
             wx.Frame.__init__(self, None, title="OSDU Schema Generation", size=(750, 600))
@@ -105,7 +193,7 @@ class OsduApp(wx.Frame):
         self.__log_window()
 
     @staticmethod
-    def __on_windows() -> bool:
+    def on_windows() -> bool:
         return os.name == 'nt'
 
     def __compose_btn(self) -> wx.Size:
@@ -200,6 +288,7 @@ class OsduApp(wx.Frame):
         menu_bar.Append(file_menu, "&File")
         self.__setup_function_menu(menu_bar)
         self.__manifest_generator_option_widgets = self.__setup_manifest_generator_options(menu_bar)
+        self.__setup_proposal_options(menu_bar)
         self.SetMenuBar(menu_bar)
 
     def __setup_function_menu(self, menu_bar: wx.MenuBar):
@@ -236,6 +325,18 @@ class OsduApp(wx.Frame):
         self.__populate_widget_function_lookup(m_widget, self.__branch_report,
                                                'Creating a status report about the remote branches.\n')
         menu_bar.Append(functions_menu, "&Functions")
+
+    def __setup_proposal_options(self, menu_bar):
+        options = wx.Menu()
+        m_widget = options.Append(wx.ID_ANY, 'Create new proposal',
+                                  'Create a new proposal workbook.\n')
+        self.__populate_widget_function_lookup(m_widget, self.__new_proposal,
+                                               'Creating a new proposal workbook.\n')
+        m_widget = options.Append(wx.ID_ANY, 'Create new version proposal from an existing schema',
+                                  'Create a new proposal workbook for an existing schema.\n')
+        self.__populate_widget_function_lookup(m_widget, self.__update_proposal,
+                                               'New version proposal workbook.\n')
+        menu_bar.Append(options, "&Proposals")
 
     def __setup_manifest_generator_options(self, menu_bar) -> dict:
         options = wx.Menu()
@@ -313,7 +414,7 @@ class OsduApp(wx.Frame):
     def __create_combo(self, bs: wx.BoxSizer, label: wx.StaticText, repo: LocalRepo) -> wx.ComboBox:
         branches = [str(branch) for branch in repo.repo.heads]
         bs.Add(label, 1, wx.EXPAND | wx.ALL, 10)
-        style = 0 if self.__on_windows() else wx.CB_READONLY
+        style = 0 if self.on_windows() else wx.CB_READONLY
         combo = wx.ComboBox(self.panel, choices=branches, style=style, name=str(LocalRepo))
         combo.ChangeValue(repo.branch_name)
         bs.Add(combo, 2, wx.EXPAND | wx.ALL, 5)
@@ -356,7 +457,6 @@ class OsduApp(wx.Frame):
             self.schema_repo_branch = branch
         if self.schema_branch_combo is not None and branch is not None:
             self.schema_branch_combo.ChangeValue(branch)
-
 
     def __try_set_branch(self, repo_path: Union[str, None], branch: str) -> bool:
         repo = LocalRepo(repo_path)
@@ -530,6 +630,21 @@ class OsduApp(wx.Frame):
             path = os.path.join(self.paired_repos.get_community_mirror(), Constants.REFERENCE_VALUES)
             self.__set_manifest_generator_option(f'-report_community "{path}"')
             self.__launch_manifest_generator()
+
+    def __new_proposal(self, mid):
+        with ProposalSelector(self.panel, ProposalSelector.NEW_TYPE) as dlg:
+            if dlg.ShowModal() == wx.ID_OK:
+                print(f'Ok selected: group-type: {dlg.group_type}--{dlg.entity_name_version}')
+            else:
+                print('Gave up')
+
+    def __update_proposal(self, mid):
+        with ProposalSelector(self.panel, ProposalSelector.UPD_TYPE) as dlg:
+            if dlg.ShowModal() == wx.ID_OK:
+                print(f'Ok selected: group-type: {dlg.group_type}--{dlg.entity_name_version} '
+                      f'new version {dlg.new_version}')
+            else:
+                print('Gave up')
 
     @staticmethod
     def launch_app(arguments=None):
