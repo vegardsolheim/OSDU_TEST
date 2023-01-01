@@ -138,17 +138,17 @@ class LocalRepo(object):
             for url in remote.urls:
                 self.remote_url = self.remove_credentials(url)
 
-    def find_files_to_update(self, extension: str) -> list:
+    def find_files_to_update(self, top_folder: str, extension: str) -> list:
         result = [
-            item for item in self.repo.untracked_files if item.endswith(extension)
+            item for item in self.repo.untracked_files if item.startswith(top_folder) and item.endswith(extension)
         ]
 
         for item in self.repo.index.diff(None):  # inplace changes, normal edits
-            if item.b_path.endswith(extension):
+            if item.b_path.startswith(top_folder) and item.b_path.endswith(extension):
                 result.append(item.b_path)
         if len(self.repo.heads) > 0:  # started from a new, empty repo?
             for item in self.repo.index.diff('HEAD'):  # renames
-                if item.b_path.endswith(extension):
+                if item.b_path.startswith(top_folder) and item.b_path.endswith(extension):
                     result.append(item.b_path)
         return result
 

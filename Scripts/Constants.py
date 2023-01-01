@@ -52,6 +52,7 @@ class Constants(object):
     SCRIPTS = 'Scripts'
     REFERENCE_VALUES = 'ReferenceValues'
     REFERENCE_VALUES_REPO = os.path.join(SCHEMA_ROOT, REFERENCE_VALUES)
+    REFERENCE_VALUES_RESOURCES = 'Resources'
     WORKED_EXAMPLES_FOLDER = ['Examples', 'WorkedExamples']
     WORKED_EXAMPLES_GUIDE_FOLDER = [*WORKED_EXAMPLES_FOLDER, '_Guide']
     MIGRATION_FOLDER = ['Guides', 'MigrationGuides']

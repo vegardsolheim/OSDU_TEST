@@ -10,7 +10,7 @@ class ExtractPropertyList(object):
         self.property_set = set()
         self.path = None
         folders = [*Constants.GENERATED_FOLDER, Constants.REFERENCE_DATA_GROUP_TYPE]
-        path = Utility.find_files(folders, Constants.SCHEMA_ROOT, search_expression=entity + '*')
+        path = Utility.find_files(folders, Constants.SCHEMA_ROOT, search_expression=f'{entity}*')
         if path is not None and len(path) > 0:
             self.path = path[0]
             self.schema = Utility.load_json(self.path)
@@ -43,12 +43,12 @@ class ExtractPropertyList(object):
             self.property_set.add(cumulative_name)
         elif typ == 'array':
             items = schema['items']
-            self.__process_schema(items, cumulative_name + '[]', parent_type)
+            self.__process_schema(items, f'{cumulative_name}[]', parent_type)
         elif 'oneOf' in schema or 'anyOf' in schema or 'allOf' in schema:
             self.__process_schema_of(cumulative_name, parent_type, schema)
         elif typ == 'object' and \
-                cumulative_name.startswith(Constants.SYS_DATA) and \
-                cumulative_name != f'{Constants.SYS_DATA}.{Constants.EXTENSION_PROPERTIES}':
+                    cumulative_name.startswith(Constants.SYS_DATA) and \
+                    cumulative_name != f'{Constants.SYS_DATA}.{Constants.EXTENSION_PROPERTIES}':
             self.property_set.add(cumulative_name)
 
     def __process_schema_properties(self, cumulative_name: str, parent_type: str, schema: dict):
@@ -69,20 +69,16 @@ class ExtractPropertyList(object):
         is_definition = ref.startswith(Constants.HASH_DEFINITIONS)
         schema_fragment = ref.split('/')[-1]
         if is_definition:
-            schema = self.schema.get('definitions', dict()).get(schema_fragment)
-        else:
-            path = Utility.get_generated_path(schema_fragment)
-            if path:
-                schema = Utility.load_json(path)
+            schema = self.schema.get('definitions', {}).get(schema_fragment)
+        elif path := Utility.get_generated_path(schema_fragment):
+            schema = Utility.load_json(path)
         if schema is None:
             schema = {}
         return schema
 
     @staticmethod
     def __make_cumulative_name(prefix: str, name: str) -> str:
-        if prefix == ' ':
-            return name
-        return '.'.join([prefix, name])
+        return name if prefix == ' ' else '.'.join([prefix, name])
 
     def property_list(self) -> list:
         return sorted(list(self.property_set))
