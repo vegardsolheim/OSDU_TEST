@@ -112,6 +112,8 @@ class Progress(object):
     def reset():
         Progress.SCHEMAS_RANGE = 0
         Progress.SCHEMAS = 0
+        Progress.REF_VALUES = 0
+        Progress.REF_VALUES_RANGE = 0
         Progress.EXAMPLES_RANGE = 0
         Progress.EXAMPLES = 0
         Progress.DOCUMENTATIONS_RANGE = 0
@@ -119,6 +121,7 @@ class Progress(object):
         Progress.SCHEMA_UPGRADE = 0
         Progress.SCHEMA_UPGRADE_RANGE = 0
         Progress.__set_default(Progress.__SCHEMA_GAUGE)
+        Progress.__set_default(Progress.__REFERENCE_VALUE_GAUGE)
         Progress.__set_default(Progress.__EXAMPLE_GAUGE)
         Progress.__set_default(Progress.__DOCUMENTATION_GAUGE)
         Progress.__set_default(Progress.__GUIDES_EXAMPLES_GAUGE)
