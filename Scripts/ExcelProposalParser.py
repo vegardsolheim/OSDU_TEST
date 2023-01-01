@@ -40,7 +40,7 @@ class ExcelProposalParser(object):
                                            search_expression='*.xlsx')
         else:
             repo = LocalRepo()
-            all_files = repo.find_files_to_update('.xlsx')
+            all_files = repo.find_files_to_update(Constants.PROPOSALS_FOLDER[0], Constants.EXCEL_EXTENSION)
         Progress.SCHEMAS_RANGE += len(all_files)
         for file in all_files:
             if self.__parse_this_workbook(file):
