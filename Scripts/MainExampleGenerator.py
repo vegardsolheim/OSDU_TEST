@@ -39,6 +39,7 @@ class MainExampleGenerator(object):
 
     def __init__(self, in_app=None):
         just_initialize = False
+        self.__suppress_known_errors = False
         if in_app is None:
             parser = argparse.ArgumentParser(
                 description="Given the generated schemas, create example records, or validate records. "
@@ -63,6 +64,7 @@ class MainExampleGenerator(object):
         elif isinstance(in_app, ExampleGeneratorArguments):
             arguments = in_app
             just_initialize = in_app.just_initialize
+            self.__suppress_known_errors = True
         else:
             arguments = ExampleGeneratorArguments()
         AllSchemaProperties.reset()
@@ -140,37 +142,35 @@ class MainExampleGenerator(object):
                 return
         Logger.log_error_or_warning(f'Warning: kind {kind} did not resolve to a schema definition.')
 
-    @staticmethod
-    def __validate(arguments: argparse.Namespace):
-        records = MainExampleGenerator.__extract_records(arguments)
+    def __validate(self, arguments: argparse.Namespace):
+        records = self.__extract_records(arguments)
         for record in records:
             kind = EntityDependencies.determine_kind_from_json_record(record)
             if kind is None:
                 Logger.log_error_or_warning('Error: kind not found in record.')
                 continue
             try:
-                entity, version = MainExampleGenerator.__extract_entity_name(arguments, kind)
+                entity, version = self.__extract_entity_name(arguments, kind)
                 search = f'{entity}.{version}.*'
                 paths = Utility.find_files(Constants.GENERATED_FOLDER, Constants.SCHEMA_ROOT, search)
                 if len(paths) > 0:
-                    MainExampleGenerator.__validate_one(paths[0], record)
+                    self.__validate_one(paths[0], record)
                 else:
-                    MainExampleGenerator.__log_resolution_error_for_kind(kind)
+                    self.__log_resolution_error_for_kind(kind)
             except IndexError:
                 msg = 'Error: invalid kind format, must be {namespace}:{context}:{entity}:{semantic-version}'
                 Logger.log_error_or_warning(msg)
 
-    @staticmethod
-    def __validate_one_json_record(record: dict):
+    def __validate_one_json_record(self, record: dict):
         kind = EntityDependencies.determine_kind_from_json_record(record)
         if kind is None:
             Logger.log_error_or_warning('Error: kind not found in record.')
             return
-        path = MainExampleGenerator.__get_schema_path(kind)
+        path = self.__get_schema_path(kind)
         if path is not None:
-            MainExampleGenerator.__validate_one(path, record)
+            self.__validate_one(path, record)
         else:
-            MainExampleGenerator.__log_resolution_error_for_kind(kind)
+            self.__log_resolution_error_for_kind(kind)
 
     @staticmethod
     def __extract_records(arguments: argparse.Namespace) -> list:
@@ -180,20 +180,19 @@ class MainExampleGenerator(object):
         MainExampleGenerator.RECORD_IN_CONTEXT = arguments.v
         return record if isinstance(record, list) else [record]
 
-    @staticmethod
-    def __validate_one(path: str, record):
+    def __validate_one(self, path: str, record):
         scs = SelfContainedSchema(Utility.load_json(path), {})
         schema = scs.create()
-        record = MainExampleGenerator.__replace_curly_variables(record)
-        MainExampleGenerator.__handle_surrogate_keys_dict(record)
-        MainExampleGenerator.__match_generic_kind(schema, record)
-        validator = ExampleValidator(schema, record)
+        record = self.__replace_curly_variables(record)
+        self.__handle_surrogate_keys_dict(record)
+        self.__match_generic_kind(schema, record)
+        validator = ExampleValidator(schema, record, self.__suppress_known_errors)
         if validator.validate():
             kind = EntityDependencies.determine_kind_from_json_record(record)
             kind = kind or ''
             if 'wks:Manifest' in kind:
                 print('Manifest schema validation passed, analysing manifest components.')
-                MainExampleGenerator.__validate_manifest(record)
+                self.__validate_manifest(record)
             else:
                 app = AllSchemaProperties(schema)
                 app.scan_record(record, MainExampleGenerator.RECORD_IN_CONTEXT)
@@ -213,35 +212,33 @@ class MainExampleGenerator(object):
             parts = [Constants.SRN_NAMESPACE_PREFIX_P, record_kind.split(':')[2], Constants.ANY_PATTERN]
             schema[Constants.PROPERTIES][Constants.SYS_ID][Constants.PATTERN] = ':'.join(parts) + '$'
 
-    @staticmethod
-    def __validate_manifest(manifest: dict):
+    def __validate_manifest(self, manifest: dict):
         for record in manifest.get(Constants.MANIFEST_REF_DATA, []):
             kind = record.get(Constants.SYS_KIND)
-            path = MainExampleGenerator.__get_schema_path(kind)
-            MainExampleGenerator.__validate_one(path, record)
+            path = self.__get_schema_path(kind)
+            self.__validate_one(path, record)
         for record in manifest.get("MasterData", []):
             kind = record.get(Constants.SYS_KIND)
-            path = MainExampleGenerator.__get_schema_path(kind)
-            MainExampleGenerator.__validate_one(path, record)
+            path = self.__get_schema_path(kind)
+            self.__validate_one(path, record)
         data = manifest.get('Data')
         if data is not None:
-            MainExampleGenerator.__validate_manifest_wpc(data)
+            self.__validate_manifest_wpc(data)
 
-    @staticmethod
-    def __validate_manifest_wpc(data: dict):
+    def __validate_manifest_wpc(self, data: dict):
         record = data.get('WorkProduct')
         if record is not None:
             kind = record.get(Constants.SYS_KIND)
-            path = MainExampleGenerator.__get_schema_path(kind)
-            MainExampleGenerator.__validate_one(path, record)
+            path = self.__get_schema_path(kind)
+            self.__validate_one(path, record)
         for record in data.get('WorkProductComponents', []):
             kind = record.get(Constants.SYS_KIND)
-            path = MainExampleGenerator.__get_schema_path(kind)
-            MainExampleGenerator.__validate_one(path, record)
+            path = self.__get_schema_path(kind)
+            self.__validate_one(path, record)
         for record in data.get('Datasets', []):
             kind = record.get(Constants.SYS_KIND)
-            path = MainExampleGenerator.__get_schema_path(kind)
-            MainExampleGenerator.__validate_one(path, record)
+            path = self.__get_schema_path(kind)
+            self.__validate_one(path, record)
 
     @staticmethod
     def __get_schema_path(kind: str) -> Union[str, None]:
