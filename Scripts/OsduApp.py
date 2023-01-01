@@ -104,7 +104,9 @@ class ProposalSelector(wx.Dialog):
         label_gt = wx.StaticText(self.panel, label="Group Type:", style=wx.ALIGN_RIGHT, size=l_size)
         bs0.Add(label_gt, 1, wx.EXPAND | wx.ALL, 5)
         style = 0 if OsduApp.on_windows() else wx.CB_READONLY
-        branches = Constants.GROUP_TYPES
+        branches = [Constants.ABSTRACT, Constants.DATASET_DATA_GROUP_TYPE, Constants.MASTER_DATA_GROUP_TYPE,
+                    Constants.REFERENCE_DATA_GROUP_TYPE, Constants.WPC_GROUP_TYPE, Constants.WP_GROUP_TYPE,
+                    Constants.CONTENT, Constants.INDEX]
         combo = wx.ComboBox(self.panel, choices=branches, style=style, name='GroupType')
         self.group_type = Constants.REFERENCE_DATA_GROUP_TYPE
         combo.ChangeValue(self.group_type)
