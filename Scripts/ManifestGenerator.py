@@ -105,7 +105,6 @@ class RvConstants(object):
     SYS_ID = 'id'
     SYS_KIND = 'kind'
     SYS_DATA = 'data'
-    ARROW_LINK = '&rarr; [{}]({})'
     SYMBOLS = [',', ';', '[', ']', '{', '}', '(', ')', '°', '&', '@', '#', '/', '|', '\\', '!', '+', '$',
                "'", '"', '=', '<', '>', '?', ':', '%', '*', '“', '”', '…', '~']
     RX = '[' + re.escape(''.join(SYMBOLS)) + ']'
@@ -1807,7 +1806,7 @@ class ManifestGenerator(object):
                  'Some columns may not fit on the screen.', '',
                  f'There are some interdependencies between different reference value types, which require a specific '
                  f'manifest processing/loading sequence. This sequence is published in '
-                 f'{RvConstants.ARROW_LINK.format(RvConstants.INGESTION, r_p)}.', ' ',
+                 f'{Constants.ARROW_LINK.format(RvConstants.INGESTION, r_p)}.', ' ',
                  f'**Youngest commit date for all manifests: {lcd} UTC**', ' ']
 
         header = ['Reference Value Type (Schema Version)', 'Governance Model', 'Source Folder', 'Value Count',
@@ -1854,14 +1853,14 @@ class ManifestGenerator(object):
     def __get_workbook_link_and_urls(self, d: dict, wb_name: str, url_lookup: dict):
         path = os.path.join(Constants.SCHEMA_ROOT, d[RvConstants.PATH])
         r_p = self.__get_relative_path(path)
-        wb_link = [RvConstants.ARROW_LINK.format(wb_name, r_p)]
+        wb_link = [Constants.ARROW_LINK.format(wb_name, r_p)]
         key = wb_name.replace(Constants.EXCEL_EXTENSION, '')
         if key in url_lookup:
             for link in url_lookup.get(key, []):
                 if 'ppdm.org' in link:  # only these URLs require the note
-                    wb_link.append(RvConstants.ARROW_LINK.format(RvConstants.PPDM_URL_NOTE, link.replace(' ', '%20')))
+                    wb_link.append(Constants.ARROW_LINK.format(RvConstants.PPDM_URL_NOTE, link.replace(' ', '%20')))
                 else:  # external reference URL
-                    wb_link.append(RvConstants.ARROW_LINK.format(RvConstants.PPDM_URL_EXT, link.replace(' ', '%20')))
+                    wb_link.append(Constants.ARROW_LINK.format(RvConstants.PPDM_URL_EXT, link.replace(' ', '%20')))
         return '<br>&nbsp;&nbsp;&nbsp;&nbsp;'.join(wb_link)
 
     def __get_json_manifests_links(self, d: dict) -> str:
