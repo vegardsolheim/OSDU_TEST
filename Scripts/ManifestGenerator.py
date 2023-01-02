@@ -1035,7 +1035,6 @@ class MigrationResources(object):
     CONFIGURATION_PATH = os.path.join(RESOURCES_PATH, CONFIGURATIONS)
 
     def __init__(self):
-        self.__regenerate = MigrationConfigurationsChanged()
         self.__type_inventory = TypeCatalog().reference_type_names
         self.__migration_resources = {}
         for folder in ['FIXED', 'OPEN', 'LOCAL']:
@@ -1048,7 +1047,6 @@ class MigrationResources(object):
                 for record in manifest.get(RvConstants.REFERENCE_DATA, []):
                     self.__scan(record)
         self.__save()
-        self.__regenerate.save()
 
     def __scan(self, record: dict):
         rid = record.get(RvConstants.SYS_ID)
@@ -1103,7 +1101,7 @@ class MigrationResources(object):
             file_name = f'{source_kind.split(RvConstants.GROUP_TYPE_SEPARATOR)[1]}{RvConstants.JSON}'
             path = os.path.join(self.CONFIGURATION_PATH, file_name)
             rel_path = RvConstants.get_relative_path(path, os.path.dirname(md_path))
-            self.__check_for_changes_and_save(path, configuration)
+            Utility.save_json(configuration, path, sort_keys=True)
             lines.append(f'| [{source_kind}]({rel_path}) | {len(configuration)} |')
         lines = sorted(lines, key=str.casefold)
         lines = ['# Reference Value Migration Resources', '',
@@ -1114,52 +1112,11 @@ class MigrationResources(object):
                  *lines]
         Utility.save_md(lines, md_path)
 
-    def __check_for_changes_and_save(self, path: str, configuration: dict):
-        if not self.__regenerate.must_regenerate:
-            old_configuration = Utility.load_json(path) if os.path.exists(path) else {}
-            different = False
-            for k, v in configuration.items():
-                ov = old_configuration.get(k)
-                if not ov:
-                    different = True
-                    break
-                different = len(v) != len(ov)
-                if different:
-                    break
-                for kk, vv in v.items():
-                    different = ov.get(kk) != vv
-                    if different:
-                        break
-            if different:
-                self.__regenerate.set_regenerate(different)
-        Utility.save_json(configuration, path, sort_keys=True)
-
     @staticmethod
     def __handle_partition(record_id: str) -> str:
         parts = record_id.split(':')
         parts[0] = MigrationResources.PARTITION_ID
         return ':'.join(parts) + ':'
-
-
-class MigrationConfigurationsChanged(object):
-    __INDICATOR_FILE = os.path.join(Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES,
-                                    MigrationResources.RESOURCES_PATH, 'Regenerate.json')
-
-    def __init__(self):
-        if os.path.exists(MigrationConfigurationsChanged.__INDICATOR_FILE):
-            self.__regenerate = Utility.load_json(MigrationConfigurationsChanged.__INDICATOR_FILE)
-        else:
-            self.__regenerate = {RvConstants.REGENERATE: True}
-
-    @property
-    def must_regenerate(self) -> bool:
-        return self.__regenerate.get(RvConstants.REGENERATE, True)
-
-    def set_regenerate(self, must_regenerate: bool):
-        self.__regenerate[RvConstants.REGENERATE] = must_regenerate
-
-    def save(self):
-        Utility.save_json(self.__regenerate, MigrationConfigurationsChanged.__INDICATOR_FILE)
 
 
 class IntegrityTest(object):
@@ -1769,13 +1726,14 @@ class ManifestGenerator(object):
     @staticmethod
     def __create_manifest_record(entity: str, identity: str, data: dict, path: str, sha: str) -> dict:
         # date is not used - Storage will record the actual record creation/version dates
+        rel_path = pathlib.Path(Utility.get_relative_path(path, Constants.SCHEMA_ROOT)).as_posix()
         parts = entity.split('.')
         version = '.'.join(parts[-3:])
         kind = entity.replace(f'.{version}', '') + ':' + version
         data_block = copy.deepcopy(data)
         if RvConstants.CHANGE_LOG in data_block:
             del data_block[RvConstants.CHANGE_LOG]
-        data_block[RvConstants.DATA_SOURCE] = f'Workbook {path}; commit SHA {sha}.'
+        data_block[RvConstants.DATA_SOURCE] = f'Workbook {rel_path}; commit SHA {sha}.'
         return {RvConstants.SYS_ID: identity,
                 RvConstants.SYS_KIND:
                     f'{RvConstants.SCHEMA_AUTHORITY_SOURCE}:reference-data{RvConstants.GROUP_TYPE_SEPARATOR}{kind}',

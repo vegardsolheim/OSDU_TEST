@@ -252,11 +252,6 @@ class ReferenceValueUsage(object):
         reference_data_types = self.__find_reference_data_types()
         reference_data_types_usage = self.__scan_usage(reference_data_types)
         Utility.save_json(reference_data_types_usage, path, sort_keys=True)
-        if Constants.REFERENCE_VALUES_REPO:
-            r_path = os.path.join(Constants.REFERENCE_VALUES_REPO, 'Resources', 'OSDU',
-                                  'SchemaAndValueUpgrade', 'ReferenceDataUsage', os.path.basename(path))
-            os.makedirs(os.path.dirname(r_path), exist_ok=True)
-            Utility.save_json(reference_data_types_usage, r_path, sort_keys=True)
 
     def __find_reference_data_types(self) -> list:
         result = []
@@ -461,8 +456,8 @@ class CreateReferenceValueUpgradeResources(object):
         self.__sheet = None
         self.__alignment = Alignment(wrap_text=True, vertical='top')
         self.__wb_path = self.__workbook_path()
-        self.__usage = Utility.load_json(os.path.join(self.ROOT, self.REFERENCE_DATA_USAGE,
-                                                      f'{self.REFERENCE_DATA_USAGE}.json'))
+        path = SchemaUpgradeConfiguration.REF_USAGE_FILE
+        self.__usage = Utility.load_json(path)
         Logger.log_error_or_warning(f'Evaluating regeneration of {self.__WORKBOOK}...')
         if os.path.isfile(self.__wb_path):
             self.__wb = openpyxl.load_workbook(filename=self.__wb_path, data_only=True)
@@ -523,7 +518,7 @@ class CreateReferenceValueUpgradeResources(object):
                     self.__add_one_row(kind, None, usage, False)
 
     def __add_one_row(self, entity, look_up, usage, is_complex):
-        print(f'Updating configuration for {entity}')
+        print(f'Working on configuration for {entity}')
         row = self.__header_row + 1
         self.__header_row = row
         sheet = self.__sheet
@@ -567,14 +562,7 @@ class CreateReferenceValueUpgradeResources(object):
         return not same
 
     def __find_configurations(self):
-        found = []
-        root = os.path.join(self.ROOT, self.VALUE_UPGRADE_RESOURCES, self.CONFIGURATIONS)
-        for root, dirs, files in os.walk(root):
-            found.extend(
-                os.path.join(root, one_file)
-                for one_file in fnmatch.filter(files, '*.json')
-            )
-        return found
+        return Utility.find_files([self.VALUE_UPGRADE_RESOURCES, self.CONFIGURATIONS], self.ROOT)
 
     def __save_wb(self):
         if self.__write and self.__wb is not None:
@@ -605,4 +593,3 @@ if __name__ == '__main__':
     ReferenceValueUsage(SchemaUpgradeConfiguration.REF_USAGE_FILE)
     SchemaUpgradeReferenceCatalog()
     SchemaUpgradeConfiguration().save()
-    CreateReferenceValueUpgradeResources()
