@@ -1362,6 +1362,7 @@ class ManifestGenerator(object):
         Constants.LAST_PROGRESS_MESSAGE = '0|0|None'
         Constants.PROGRESS = 0  # reset
         Constants.PROGRESS_RANGE = self.__compute_amount_of_work(arguments)
+        RvConstants.prn(f'Starting')
         self.force = arguments.force
         self.to_process = arguments.r
         if arguments.r is not None and isinstance(arguments.r, str):
@@ -1941,7 +1942,7 @@ class ManifestGenerator(object):
         found = []
         if RvConstants.OSDU_CRS_CT_CATALOG_XLS in search:
             return ['See CoordinateReferenceSystem,<br>see CoordinateTransformation']
-        path = os.path.join(RvConstants.ROOT, RvConstants.MANIFESTS)
+        path = os.path.join(Constants.REFERENCE_VALUES_REPO, RvConstants.MANIFESTS)
         search_for = os.path.basename(search)
         search_for = search_for.rsplit(Constants.EXCEL_EXTENSION, 1)[0] + RvConstants.JSON
         for root, dirs, files in os.walk(path):
