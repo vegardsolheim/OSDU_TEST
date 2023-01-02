@@ -131,6 +131,7 @@ Well Barrier Element test types
 * Status: Published
 * Governance: FIXED
 * The table below shows all 19 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [TestType](../../ReferenceValues/Manifests/reference-data/FIXED/TestType.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--TestType:`|Code|Name|Alias|Description|AttributionAuthority|ID|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|

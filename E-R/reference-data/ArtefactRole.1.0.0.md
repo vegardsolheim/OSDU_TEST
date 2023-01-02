@@ -121,6 +121,7 @@ A representation of some or all of an original product adapted to a purpose.
 * Status: Published
 * Governance: LOCAL
 * The table below shows all 16 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [ArtefactRole](../../ReferenceValues/Manifests/reference-data/LOCAL/ArtefactRole.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--ArtefactRole:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|NameAlias|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|

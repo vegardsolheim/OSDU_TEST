@@ -131,6 +131,7 @@ The chief purpose or reason for adding a substance to a fluid used in a downhole
 * Status: Published
 * Governance: OPEN
 * The table below shows all 84 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [AdditiveRole](../../ReferenceValues/Manifests/reference-data/OPEN/AdditiveRole.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--AdditiveRole:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|AttributionPublication|NameAlias|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

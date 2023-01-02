@@ -121,6 +121,7 @@ A geologic region where an accumulation of deposited sediments has depressed or 
 * Status: Published
 * Governance: OPEN
 * The table below shows all 30 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [BasinType](../../ReferenceValues/Manifests/reference-data/OPEN/BasinType.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--BasinType:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|AttributionPublication|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

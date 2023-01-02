@@ -131,6 +131,7 @@ Enumeration used to specify the order of  GeologicalUnitOccurrenceInterpretation
 * Status: Published
 * Governance: FIXED
 * The table below shows all 3 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [OrderingCriteriaType](../../ReferenceValues/Manifests/reference-data/FIXED/OrderingCriteriaType.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--OrderingCriteriaType:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

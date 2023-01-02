@@ -137,6 +137,7 @@ A single unit quantity class representing a superclass of mutually comparable qu
 * Status: Published
 * Governance: OPEN
 * The table below **is truncated** and shows only 100 of total 305 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [UnitQuantity](../../ReferenceValues/Manifests/reference-data/OPEN/UnitQuantity.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--UnitQuantity:`|Code|Name|Alias|Description|ID|InactiveIndicator|AttributionAuthority|AttributionPublication|AttributionRevision|BaseForConversion|ParentUnitQuantity|PersistableReference|UnitDimension|Source|CommitDate|NameAlias|MemberUnits[]|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

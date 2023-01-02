@@ -131,6 +131,7 @@ Flows, or grants, supported within the OAuth 2.0 authorization framework.
 * Status: Published
 * Governance: OPEN
 * The table below shows all 5 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [OAuth2FlowType](../../ReferenceValues/Manifests/reference-data/OPEN/OAuth2FlowType.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--OAuth2FlowType:`|Code|Name|Alias|Description|AttributionAuthority|AttributionPublication|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|

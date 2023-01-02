@@ -121,6 +121,7 @@ Used to describe the type of alias name types. AliasNameTypeClass is intended to
 * Status: Published
 * Governance: OPEN
 * The table below shows all 5 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [AliasNameTypeClass](../../ReferenceValues/Manifests/reference-data/OPEN/AliasNameTypeClass.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--AliasNameTypeClass:`|Code|Name|Alias|Description|ID|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|

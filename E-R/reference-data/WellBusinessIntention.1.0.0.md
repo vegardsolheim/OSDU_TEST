@@ -131,6 +131,7 @@ Business Intention [Well Business Intention] is the general purpose for which re
 * Status: Published
 * Governance: OPEN
 * The table below shows all 5 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [WellBusinessIntention](../../ReferenceValues/Manifests/reference-data/OPEN/WellBusinessIntention.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--WellBusinessIntention:`|Code|Name|Alias|Description|AttributionAuthority|AttributionPublication|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|

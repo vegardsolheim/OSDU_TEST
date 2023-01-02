@@ -131,6 +131,7 @@ The Perforating Gun Phasing (the angle between perforations), always measured in
 * Status: Published
 * Governance: OPEN
 * The table below shows all 11 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [PerforationGunPhasingType](../../ReferenceValues/Manifests/reference-data/OPEN/PerforationGunPhasingType.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--PerforationGunPhasingType:`|Code|Name|Alias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|

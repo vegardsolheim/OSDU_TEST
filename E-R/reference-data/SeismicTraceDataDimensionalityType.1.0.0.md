@@ -121,6 +121,7 @@ The dimensionality of trace data sets (not as acquired but as in the dataset), s
 * Status: Published
 * Governance: OPEN
 * The table below shows all 4 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [SeismicTraceDataDimensionalityType](../../ReferenceValues/Manifests/reference-data/OPEN/SeismicTraceDataDimensionalityType.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--SeismicTraceDataDimensionalityType:`|Code|Name|Alias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|

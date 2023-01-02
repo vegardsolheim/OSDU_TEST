@@ -121,6 +121,7 @@ The definition of north in a spatial reference survey. A reference table identif
 * Status: Published
 * Governance: OPEN
 * The table below shows all 12 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [AzimuthReferenceType](../../ReferenceValues/Manifests/reference-data/OPEN/AzimuthReferenceType.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--AzimuthReferenceType:`|Code|Name|Alias|Description|AttributionAuthority|AttributionPublication|Source|CommitDate|NameAlias|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

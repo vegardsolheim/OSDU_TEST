@@ -121,6 +121,7 @@ Id of tubing grade - eg. the tensile strength of the tubing material. A system o
 * Status: Published
 * Governance: LOCAL
 * The table below **is truncated** and shows only 100 of total 127 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [TubularComponentGrade](../../ReferenceValues/Manifests/reference-data/LOCAL/TubularComponentGrade.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--TubularComponentGrade:`|Code|Name|Alias|Description|NameAlias|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|

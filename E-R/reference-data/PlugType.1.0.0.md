@@ -131,6 +131,7 @@ Purpose of Cement Plug such as wellbore abandonment, side-tracking or kick-off.
 * Status: Published
 * Governance: FIXED
 * The table below shows all 4 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [PlugType](../../ReferenceValues/Manifests/reference-data/FIXED/PlugType.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--PlugType:`|Code|Name|Alias|Description|AttributionAuthority|ID|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|

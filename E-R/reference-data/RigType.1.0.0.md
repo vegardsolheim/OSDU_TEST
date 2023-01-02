@@ -131,6 +131,7 @@ Types of Drilling Rigs. Possible reference values: Barge, Coiled Tubing, Floater
 * Status: Published
 * Governance: OPEN
 * The table below shows all 40 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [RigType](../../ReferenceValues/Manifests/reference-data/OPEN/RigType.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--RigType:`|Code|Name|Alias|Description|AttributionAuthority|ID|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|

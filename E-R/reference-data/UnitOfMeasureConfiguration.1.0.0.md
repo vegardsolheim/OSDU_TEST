@@ -145,6 +145,7 @@ A UnitOfMeasure configuration allowing to associate preferred units and default 
 * Status: Published
 * Governance: LOCAL
 * The table below shows _flattened_ configuration elements of the first few configurations of in total 5 configurations.
+* Link to the full reference value manifest for &rarr; [UnitOfMeasureConfiguration](../../ReferenceValues/Manifests/reference-data/LOCAL/UnitOfMeasureConfiguration.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--UnitOfMeasureConfiguration:`|Code|Name|Alias|Description|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|Configurations|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

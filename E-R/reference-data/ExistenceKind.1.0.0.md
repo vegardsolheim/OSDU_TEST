@@ -121,6 +121,7 @@ ExistenceKind describes at which stage the instance is in the cradle-to-grave sp
 * Status: Published
 * Governance: OPEN
 * The table below shows all 8 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [ExistenceKind](../../ReferenceValues/Manifests/reference-data/OPEN/ExistenceKind.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--ExistenceKind:`|Code|Name|Alias|Description|AttributionAuthority|Comment|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|

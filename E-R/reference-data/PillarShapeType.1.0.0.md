@@ -131,6 +131,7 @@ An enumeration of the pillar shape type based on the RESQML model, i.e., vertica
 * Status: Published
 * Governance: FIXED
 * The table below shows all 3 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [PillarShapeType](../../ReferenceValues/Manifests/reference-data/FIXED/PillarShapeType.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--PillarShapeType:`|Code|Name|Alias|Description|AttributionAuthority|AttributionPublication|ID|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

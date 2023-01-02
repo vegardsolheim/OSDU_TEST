@@ -131,6 +131,7 @@ The fluid phase present in a geological unit's pore space. Examples: aquifer, ga
 * Status: Published
 * Governance: OPEN
 * The table below shows all 4 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [FluidPhaseType](../../ReferenceValues/Manifests/reference-data/OPEN/FluidPhaseType.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--FluidPhaseType:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

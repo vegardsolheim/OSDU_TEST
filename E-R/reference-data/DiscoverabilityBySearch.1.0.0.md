@@ -131,6 +131,7 @@ The enumeration of different levels of query discoverability from simple queries
 * Status: Published
 * Governance: FIXED
 * The table below shows all 4 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [DiscoverabilityBySearch](../../ReferenceValues/Manifests/reference-data/FIXED/DiscoverabilityBySearch.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--DiscoverabilityBySearch:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|

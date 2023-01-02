@@ -121,6 +121,7 @@ The PPFG Curve Family reflects the level of probability associated to the Curve 
 * Status: Published
 * Governance: LOCAL
 * The table below shows all 10 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [PPFGCurveProbability](../../ReferenceValues/Manifests/reference-data/LOCAL/PPFGCurveProbability.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--PPFGCurveProbability:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|

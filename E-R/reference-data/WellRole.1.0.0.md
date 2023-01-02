@@ -131,6 +131,7 @@ Role [Well Role] is the current purpose, whether planned or actual. If there are
 * Status: Published
 * Governance: OPEN
 * The table below shows all 15 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [WellRole](../../ReferenceValues/Manifests/reference-data/OPEN/WellRole.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--WellRole:`|Code|Name|Alias|Description|AttributionAuthority|AttributionPublication|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|

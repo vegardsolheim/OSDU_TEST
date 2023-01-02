@@ -131,6 +131,7 @@ Member where the custom stratigraphic column has been produced.
 * Status: Published
 * Governance: FIXED
 * The table below shows all 5 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [StratigraphicColumnValidityAreaType](../../ReferenceValues/Manifests/reference-data/FIXED/StratigraphicColumnValidityAreaType.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--StratigraphicColumnValidityAreaType:`|Code|Name|Alias|Description|NameAlias|AttributionRevision|(COMPANY: insert comment)|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

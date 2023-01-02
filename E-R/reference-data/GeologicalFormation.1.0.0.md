@@ -121,6 +121,7 @@ The name given to a body of rock having a consistent set of physical (litho-stra
 * Status: Published
 * Governance: LOCAL
 * The table below shows all 14 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [GeologicalFormation](../../ReferenceValues/Manifests/reference-data/LOCAL/GeologicalFormation.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--GeologicalFormation:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|AttributionPublication|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

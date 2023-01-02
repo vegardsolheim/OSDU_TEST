@@ -139,6 +139,7 @@ An external unit quantity definition to map to a platform standard UnitQuantity 
 * Status: Published
 * Governance: LOCAL
 * The table below **is truncated** and shows only 100 of total 164 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [ExternalUnitQuantity](../../ReferenceValues/Manifests/reference-data/LOCAL/ExternalUnitQuantity.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--ExternalUnitQuantity:`|Code|Name|Alias|Description|ID|AttributionAuthority|AttributionRevision|MapStateID|NamespaceID|PersistableReference|UnitQuantityID|UnitDimension|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

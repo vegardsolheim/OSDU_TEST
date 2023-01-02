@@ -121,6 +121,7 @@ Used to describe the type of tubular umbilical.
 * Status: Published
 * Governance: LOCAL
 * The table below shows all 2 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [TubularUmbilicalType](../../ReferenceValues/Manifests/reference-data/LOCAL/TubularUmbilicalType.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--TubularUmbilicalType:`|Code|Name|Alias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|

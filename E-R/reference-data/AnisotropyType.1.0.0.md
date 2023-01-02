@@ -121,6 +121,7 @@ Describes the anisotropy model assumed and solved for such as Isotropic, VTI, HT
 * Status: Published
 * Governance: OPEN
 * The table below shows all 5 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [AnisotropyType](../../ReferenceValues/Manifests/reference-data/OPEN/AnisotropyType.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--AnisotropyType:`|Code|Name|Alias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|

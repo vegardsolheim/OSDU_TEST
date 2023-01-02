@@ -121,6 +121,7 @@ The Project life cycle state from planning to completion.
 * Status: Published
 * Governance: LOCAL
 * The table below shows all 8 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [ProjectStateType](../../ReferenceValues/Manifests/reference-data/LOCAL/ProjectStateType.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--ProjectStateType:`|Code|Name|Alias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|

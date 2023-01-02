@@ -131,6 +131,7 @@ Type of Organisational Role that a person can perform
 * Status: Published
 * Governance: FIXED
 * The table below shows all 5 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [PersonnelOrganisationRole](../../ReferenceValues/Manifests/reference-data/FIXED/PersonnelOrganisationRole.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--PersonnelOrganisationRole:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|

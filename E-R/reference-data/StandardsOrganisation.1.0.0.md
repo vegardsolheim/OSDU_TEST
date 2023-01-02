@@ -131,6 +131,7 @@ The reference-data type holding a StandardsOrganisation, e.g. ISO, IOGP, Energis
 * Status: Published
 * Governance: OPEN
 * The table below shows all 30 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [StandardsOrganisation](../../ReferenceValues/Manifests/reference-data/OPEN/StandardsOrganisation.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--StandardsOrganisation:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|AttributionPublication|AttributionRevision|NameAlias|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

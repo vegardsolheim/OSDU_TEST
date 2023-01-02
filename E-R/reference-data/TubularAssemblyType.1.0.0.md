@@ -121,6 +121,7 @@ Used to describe the type of tubular assemblies.
 * Status: Published
 * Governance: LOCAL
 * The table below shows all 58 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [TubularAssemblyType](../../ReferenceValues/Manifests/reference-data/LOCAL/TubularAssemblyType.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--TubularAssemblyType:`|Code|Name|Alias|Description|Source|CommitDate|NameAlias|
 |-----|-----|-----|-----|-----|-----|-----|-----|

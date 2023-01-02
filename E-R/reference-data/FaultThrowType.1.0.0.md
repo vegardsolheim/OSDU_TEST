@@ -131,6 +131,7 @@ Classification of the fault throw type, e.g. reverse, normal etc.
 * Status: Published
 * Governance: FIXED
 * The table below shows all 6 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [FaultThrowType](../../ReferenceValues/Manifests/reference-data/FIXED/FaultThrowType.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--FaultThrowType:`|Code|Name|Alias|Description|AttributionAuthority|AttributionPublication|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|

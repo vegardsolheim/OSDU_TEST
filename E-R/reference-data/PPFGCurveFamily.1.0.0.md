@@ -121,6 +121,7 @@ The PPFG Curve Family reflects the 'Detailed' Geological Physical Quantity Measu
 * Status: Published
 * Governance: LOCAL
 * The table below shows all 97 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [PPFGCurveFamily](../../ReferenceValues/Manifests/reference-data/LOCAL/PPFGCurveFamily.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--PPFGCurveFamily:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|

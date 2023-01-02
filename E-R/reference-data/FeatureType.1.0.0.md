@@ -121,6 +121,7 @@ Used to describe the type of features.
 * Status: Published
 * Governance: OPEN
 * The table below shows all 7 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [FeatureType](../../ReferenceValues/Manifests/reference-data/OPEN/FeatureType.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--FeatureType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|

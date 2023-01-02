@@ -122,6 +122,7 @@ A horizontal plane of reference for well depth and elevation measurements.
 * Status: Published
 * Governance: OPEN
 * The table below shows all 55 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [VerticalMeasurementType](../../ReferenceValues/Manifests/reference-data/OPEN/VerticalMeasurementType.1.0.2.json).
 
 |`id` with prefix `namespace:reference-data--VerticalMeasurementType:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|Source|CommitDate|InactiveIndicator|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

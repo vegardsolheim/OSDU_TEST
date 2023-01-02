@@ -133,6 +133,7 @@ Workflow status for the state of the Activity, e.g., Planned, InProgress, Comple
 * Status: Published
 * Governance: OPEN
 * The table below shows all 5 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [ActivityStatus](../../ReferenceValues/Manifests/reference-data/OPEN/ActivityStatus.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--ActivityStatus:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|

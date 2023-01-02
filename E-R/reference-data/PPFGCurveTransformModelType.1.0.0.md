@@ -121,6 +121,7 @@ Name of the empirical calibrated model used for pressure calculation from a petr
 * Status: Published
 * Governance: LOCAL
 * The table below shows all 8 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [PPFGCurveTransformModelType](../../ReferenceValues/Manifests/reference-data/LOCAL/PPFGCurveTransformModelType.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--PPFGCurveTransformModelType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|

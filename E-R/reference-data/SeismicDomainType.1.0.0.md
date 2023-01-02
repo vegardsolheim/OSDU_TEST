@@ -121,6 +121,7 @@ Nature of the vertical axis in the trace data set, usually Depth or Time.  Indic
 * Status: Published
 * Governance: FIXED
 * The table below shows all 2 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [SeismicDomainType](../../ReferenceValues/Manifests/reference-data/FIXED/SeismicDomainType.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--SeismicDomainType:`|Code|Name|Alias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|

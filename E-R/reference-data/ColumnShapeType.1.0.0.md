@@ -131,6 +131,7 @@ An enumeration for column shape types based on RESQML, i.e. triangular, quadrila
 * Status: Published
 * Governance: FIXED
 * The table below shows all 3 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [ColumnShapeType](../../ReferenceValues/Manifests/reference-data/FIXED/ColumnShapeType.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--ColumnShapeType:`|Code|Name|Alias|Description|AttributionAuthority|AttributionPublication|ID|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

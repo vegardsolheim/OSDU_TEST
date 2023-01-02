@@ -131,6 +131,7 @@ the reference value type defining the radar polarisation utilised for the image 
 * Status: Published
 * Governance: FIXED
 * The table below shows all 4 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [InSARPolarisation](../../ReferenceValues/Manifests/reference-data/FIXED/InSARPolarisation.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--InSARPolarisation:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|

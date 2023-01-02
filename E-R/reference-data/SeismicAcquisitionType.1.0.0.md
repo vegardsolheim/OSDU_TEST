@@ -131,6 +131,7 @@ The SeismicAcquisitionType, e.g. Conventional, Wide Azimuth, Multi Azimuth etc.
 * Status: Published
 * Governance: OPEN
 * The table below shows all 15 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [SeismicAcquisitionType](../../ReferenceValues/Manifests/reference-data/OPEN/SeismicAcquisitionType.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--SeismicAcquisitionType:`|Code|Name|Alias|Description|ID|Source|CommitDate|NameAlias|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|

@@ -132,6 +132,7 @@ Well Business Interest [Well Interest Type] describes whether a company currentl
 * Status: Published
 * Governance: OPEN
 * The table below shows all 9 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [WellInterestType](../../ReferenceValues/Manifests/reference-data/OPEN/WellInterestType.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--WellInterestType:`|Code|Name|Alias|Description|AttributionAuthority|AttributionPublication|Source|CommitDate|InactiveIndicator|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

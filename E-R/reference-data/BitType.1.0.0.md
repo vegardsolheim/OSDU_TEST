@@ -134,6 +134,7 @@ The IADC list of Bit Types
 * Status: Published
 * Governance: FIXED
 * The table below shows all 19 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [BitType](../../ReferenceValues/Manifests/reference-data/FIXED/BitType.1.0.1.json).
 
 |`id` with prefix `namespace:reference-data--BitType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|AttributionPublication|NameAlias|InactiveIndicator|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

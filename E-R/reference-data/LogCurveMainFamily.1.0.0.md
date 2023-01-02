@@ -121,6 +121,7 @@ LogCurveMainFamily is the Geological Physical Quantity Measured - such as porosi
 * Status: Published
 * Governance: LOCAL
 * The table below shows all 53 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [LogCurveMainFamily](../../ReferenceValues/Manifests/reference-data/LOCAL/LogCurveMainFamily.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--LogCurveMainFamily:`|Code|Name|Alias|Description|AttributionAuthority|AttributionRevision|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|

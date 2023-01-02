@@ -131,6 +131,7 @@ The status of the fluid liquid. Proposed reference values: water based, oil base
 * Status: Published
 * Governance: OPEN
 * The table below shows all 5 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [MudClass](../../ReferenceValues/Manifests/reference-data/OPEN/MudClass.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--MudClass:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|

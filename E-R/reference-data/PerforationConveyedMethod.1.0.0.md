@@ -131,6 +131,7 @@ Equipment type used to run perforation equipment downhole.
 * Status: Published
 * Governance: OPEN
 * The table below shows all 8 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [PerforationConveyedMethod](../../ReferenceValues/Manifests/reference-data/OPEN/PerforationConveyedMethod.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--PerforationConveyedMethod:`|Code|Name|Alias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|

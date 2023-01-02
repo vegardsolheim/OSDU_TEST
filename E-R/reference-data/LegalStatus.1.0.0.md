@@ -121,6 +121,7 @@ The status of a legal status evaluation. Typical values are "compliant" and "inc
 * Status: Published
 * Governance: FIXED
 * The table below shows all 2 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [LegalStatus](../../ReferenceValues/Manifests/reference-data/FIXED/LegalStatus.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--LegalStatus:`|Code|Name|Alias|Description|AttributionAuthority|AttributionRevision|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|

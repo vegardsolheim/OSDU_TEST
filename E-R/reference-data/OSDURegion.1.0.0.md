@@ -121,6 +121,7 @@ Used to describe the OSDU regions.
 * Status: Published
 * Governance: LOCAL
 * The table below shows all 4 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [OSDURegion](../../ReferenceValues/Manifests/reference-data/LOCAL/OSDURegion.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--OSDURegion:`|Code|Name|Alias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|

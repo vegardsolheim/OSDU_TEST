@@ -122,6 +122,7 @@ Class of trace stacking state - the dimension stacked along, like partial (offse
 * Status: Published
 * Governance: LOCAL
 * The table below shows all 7 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [SeismicStackingType](../../ReferenceValues/Manifests/reference-data/LOCAL/SeismicStackingType.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--SeismicStackingType:`|Code|Name|Alias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|

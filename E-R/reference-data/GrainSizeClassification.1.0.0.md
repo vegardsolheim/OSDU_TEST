@@ -131,6 +131,7 @@ The textual label of a grain size classification interval. GrainSizeClassificati
 * Status: Published
 * Governance: OPEN
 * The table below shows all 32 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [GrainSizeClassification](../../ReferenceValues/Manifests/reference-data/OPEN/GrainSizeClassification.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--GrainSizeClassification:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|AttributionPublication|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

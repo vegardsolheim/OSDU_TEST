@@ -131,6 +131,7 @@ Mathematical model used in cement calculations
 * Status: Published
 * Governance: FIXED
 * The table below shows all 4 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [FluidRheologicalModelType](../../ReferenceValues/Manifests/reference-data/FIXED/FluidRheologicalModelType.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--FluidRheologicalModelType:`|Code|Name|Alias|Description|AttributionAuthority|ID|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|

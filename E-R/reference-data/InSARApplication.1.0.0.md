@@ -131,6 +131,7 @@ The primary business application of the InSAR data set
 * Status: Published
 * Governance: LOCAL
 * The table below shows all 10 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [InSARApplication](../../ReferenceValues/Manifests/reference-data/LOCAL/InSARApplication.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--InSARApplication:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|

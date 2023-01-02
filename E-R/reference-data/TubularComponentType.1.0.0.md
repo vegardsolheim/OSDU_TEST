@@ -121,6 +121,7 @@ Specifies the types of components that can be used in a tubular string. These ar
 * Status: Published
 * Governance: LOCAL
 * The table below **is truncated** and shows only 100 of total 207 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [TubularComponentType](../../ReferenceValues/Manifests/reference-data/LOCAL/TubularComponentType.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--TubularComponentType:`|Code|Name|Alias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|

@@ -131,6 +131,7 @@ Describes the status of the action such as In progress, done, cancelled…
 * Status: Published
 * Governance: OPEN
 * The table below shows all 6 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [RiskResponseStatus](../../ReferenceValues/Manifests/reference-data/OPEN/RiskResponseStatus.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--RiskResponseStatus:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|

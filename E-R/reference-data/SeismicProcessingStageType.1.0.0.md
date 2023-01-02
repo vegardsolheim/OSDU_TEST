@@ -124,6 +124,7 @@ Describes what main process or workflow manipulated the data before arriving at 
 * Status: Published
 * Governance: OPEN
 * The table below shows all 11 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [SeismicProcessingStageType](../../ReferenceValues/Manifests/reference-data/OPEN/SeismicProcessingStageType.1.0.1.json).
 
 |`id` with prefix `namespace:reference-data--SeismicProcessingStageType:`|Code|Name|Alias|Description|AttributionAuthority|AttributionPublication|Source|CommitDate|InactiveIndicator|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

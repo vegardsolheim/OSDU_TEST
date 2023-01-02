@@ -131,6 +131,7 @@ Purpose the fluid will play in the wellbore, such as Cement Displacement, Hole C
 * Status: Published
 * Governance: OPEN
 * The table below shows all 11 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [FluidRole](../../ReferenceValues/Manifests/reference-data/OPEN/FluidRole.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--FluidRole:`|Code|Name|Alias|Description|AttributionAuthority|ID|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|

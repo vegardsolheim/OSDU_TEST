@@ -121,6 +121,7 @@ Used to describe the resource lifecycle statuses, where the resource is in the p
 * Status: Published
 * Governance: FIXED
 * The table below shows all 4 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [ResourceLifecycleStatus](../../ReferenceValues/Manifests/reference-data/FIXED/ResourceLifecycleStatus.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--ResourceLifecycleStatus:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|

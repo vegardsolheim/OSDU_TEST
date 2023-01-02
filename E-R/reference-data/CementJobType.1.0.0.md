@@ -131,6 +131,7 @@ A single cement job. Possible Values: Primary, Plug, Squeeze, Unknown
 * Status: Published
 * Governance: OPEN
 * The table below shows all 4 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [CementJobType](../../ReferenceValues/Manifests/reference-data/OPEN/CementJobType.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--CementJobType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|

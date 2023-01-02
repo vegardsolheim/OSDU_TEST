@@ -141,6 +141,7 @@ Identifies the status of a well component in a way that may combine and-or summa
 * Status: Published
 * Governance: LOCAL
 * The table below shows all 12 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [WellStatusSummary](../../ReferenceValues/Manifests/reference-data/LOCAL/WellStatusSummary.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--WellStatusSummary:`|Code|Name|Alias|Description|NameAlias|ConditionID|LifecyclePhaseID|Source|CommitDate|FluidDirectionID|PrimaryProductTypeIDs[]|PrimaryProductTypeID|RoleID|PlayTypeID|ShowProductTypeID|BusinessIntentionID|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

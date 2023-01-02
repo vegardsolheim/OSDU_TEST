@@ -121,6 +121,7 @@ Describes the level of processing each PPFG curve went through
 * Status: Published
 * Governance: LOCAL
 * The table below shows all 8 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [PPFGCurveProcessingType](../../ReferenceValues/Manifests/reference-data/LOCAL/PPFGCurveProcessingType.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--PPFGCurveProcessingType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|

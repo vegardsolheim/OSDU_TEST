@@ -121,6 +121,7 @@ Used to describe the type of schema formats.
 * Status: Published
 * Governance: OPEN
 * The table below shows all 19 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [SchemaFormatType](../../ReferenceValues/Manifests/reference-data/OPEN/SchemaFormatType.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--SchemaFormatType:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|AttributionPublication|Source|CommitDate|AttributionRevision|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

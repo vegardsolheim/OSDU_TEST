@@ -122,6 +122,7 @@ DEPRECATED: (not used anywhere) Object that describes the actual planning status
 * Status: Published
 * Governance: LOCAL
 * The table below shows all 3 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [ActualIndicatorType](../../ReferenceValues/Manifests/reference-data/LOCAL/ActualIndicatorType.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--ActualIndicatorType:`|Code|Name|Alias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|

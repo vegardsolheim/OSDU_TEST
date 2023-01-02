@@ -137,6 +137,7 @@ LogCurveType is the standard mnemonic chosen by the company - OSDU provides an i
 * Status: Published
 * Governance: LOCAL
 * The table below **is truncated** and shows only 100 of total 42920 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [LogCurveType](../../ReferenceValues/Manifests/reference-data/LOCAL/LogCurveType.1.1.0.json).
 
 |`id` with prefix `namespace:reference-data--LogCurveType:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|AttributionRevision|AcquisitionCompanyID|PropertyType|UnitQuantityID|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

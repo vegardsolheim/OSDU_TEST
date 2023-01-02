@@ -131,6 +131,7 @@ the reference value type defining the orbit or flight direction of the satellite
 * Status: Published
 * Governance: OPEN
 * The table below shows all 3 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [SatelliteGeometry](../../ReferenceValues/Manifests/reference-data/OPEN/SatelliteGeometry.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--SatelliteGeometry:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|

@@ -121,6 +121,7 @@ These records build the catalog of OSDU JSON extensions tags, which are known to
 * Status: Published
 * Governance: FIXED
 * The table below shows all 19 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [OSDUJsonExtensions](../../ReferenceValues/Manifests/reference-data/FIXED/OSDUJsonExtensions.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--OSDUJsonExtensions:`|Code|Name|Alias|Description|AttributionAuthority|AttributionPublication|Source|CommitDate|NameAlias|InactiveIndicator|AttributionRevision|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

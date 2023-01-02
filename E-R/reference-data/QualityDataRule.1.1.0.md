@@ -143,6 +143,7 @@ Generic reference object quality rule
 * Status: Published
 * Governance: LOCAL
 * The table below shows all 24 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [QualityDataRule](../../ReferenceValues/Manifests/reference-data/LOCAL/QualityDataRule.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--QualityDataRule:`|Code|Name|Alias|Description|AttributionAuthority|AttributionPublication|DataRuleCreatedBy|DataRuleStatement|DataRuleStatus|ExternalRuleID|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

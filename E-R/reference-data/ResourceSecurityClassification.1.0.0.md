@@ -121,6 +121,7 @@ Used to describe the resource security classifications.
 * Status: Published
 * Governance: LOCAL
 * The table below shows all 8 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [ResourceSecurityClassification](../../ReferenceValues/Manifests/reference-data/LOCAL/ResourceSecurityClassification.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--ResourceSecurityClassification:`|Code|Name|Alias|Description|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

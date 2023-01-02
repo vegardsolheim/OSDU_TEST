@@ -131,6 +131,7 @@ The value type of well log curve samples, e.g. Float, double, string.
 * Status: Published
 * Governance: FIXED
 * The table below shows all 6 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [CurveSampleType](../../ReferenceValues/Manifests/reference-data/FIXED/CurveSampleType.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--CurveSampleType:`|Code|Name|Alias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|

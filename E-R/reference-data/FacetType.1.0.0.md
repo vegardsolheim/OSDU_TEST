@@ -131,6 +131,7 @@ Enumerations of the type of qualifier that applies to a property type to provide
 * Status: Published
 * Governance: FIXED
 * The table below shows all 6 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [FacetType](../../ReferenceValues/Manifests/reference-data/FIXED/FacetType.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--FacetType:`|Code|Name|Alias|Description|AttributionAuthority|AttributionPublication|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|

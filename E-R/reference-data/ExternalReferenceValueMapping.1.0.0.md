@@ -144,6 +144,7 @@ This entity is used to provide a mapping of external reference values to the cur
 * Status: Published
 * Governance: LOCAL
 * The table below shows all 17 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [ExternalReferenceValueMapping](../../ReferenceValues/Manifests/reference-data/LOCAL/ExternalReferenceValueMapping.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--ExternalReferenceValueMapping:`|Code|Name|Alias|Description|NameAlias|NamespaceID|HasGlobalScope|Scope|MapStateID|SimpleMap|Source|CommitDate|ComplexMappings|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

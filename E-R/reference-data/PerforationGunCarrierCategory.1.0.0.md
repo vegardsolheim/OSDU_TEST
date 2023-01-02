@@ -131,6 +131,7 @@ The Perforating Gun Category used in a perforation interval.
 * Status: Published
 * Governance: FIXED
 * The table below shows all 3 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [PerforationGunCarrierCategory](../../ReferenceValues/Manifests/reference-data/FIXED/PerforationGunCarrierCategory.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--PerforationGunCarrierCategory:`|Code|Name|Alias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|

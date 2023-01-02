@@ -121,6 +121,7 @@ A kind of potential trap that must be evaluated by drilling to determine whether
 * Status: Published
 * Governance: LOCAL
 * The table below shows all 23 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [ProspectType](../../ReferenceValues/Manifests/reference-data/LOCAL/ProspectType.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--ProspectType:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|Source|CommitDate|AttributionPublication|InactiveIndicator|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

@@ -121,6 +121,7 @@ Used to describe the string classes.
 * Status: Published
 * Governance: LOCAL
 * The table below shows all 7 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [StringClass](../../ReferenceValues/Manifests/reference-data/LOCAL/StringClass.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--StringClass:`|Code|Name|Alias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|

@@ -122,6 +122,7 @@ DEPRECATED: Used to describe the type of materials. This catalog contains a mixt
 * Status: Published
 * Governance: OPEN
 * The table below shows all 48 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [MaterialType](../../ReferenceValues/Manifests/reference-data/OPEN/MaterialType.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--MaterialType:`|Code|Name|Alias|Description|InactiveIndicator|AttributionAuthority|Comment|Source|CommitDate|NameAlias|AttributionPublication|AttributionRevision|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

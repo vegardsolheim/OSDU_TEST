@@ -121,6 +121,7 @@ Used to describe the service the umbilical is designed for (such as "Standard", 
 * Status: Published
 * Governance: LOCAL
 * The table below shows all 10 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [TubularUmbilicalServiceType](../../ReferenceValues/Manifests/reference-data/LOCAL/TubularUmbilicalServiceType.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--TubularUmbilicalServiceType:`|Code|Name|Alias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|

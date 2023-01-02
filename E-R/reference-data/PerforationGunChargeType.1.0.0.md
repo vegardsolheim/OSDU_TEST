@@ -131,6 +131,7 @@ The Perforating Gun Charge Type used in a perforation interval.
 * Status: Published
 * Governance: OPEN
 * The table below shows all 4 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [PerforationGunChargeType](../../ReferenceValues/Manifests/reference-data/OPEN/PerforationGunChargeType.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--PerforationGunChargeType:`|Code|Name|Alias|Description|NameAlias|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|

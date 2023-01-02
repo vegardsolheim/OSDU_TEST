@@ -131,6 +131,7 @@ Standardized Type of survey tool used. The content is generally derived from the
 * Status: Published
 * Governance: OPEN
 * The table below **is truncated** and shows only 100 of total 101 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [SurveyToolType](../../ReferenceValues/Manifests/reference-data/OPEN/SurveyToolType.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--SurveyToolType:`|Code|Name|Alias|Description|NameAlias|ID|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

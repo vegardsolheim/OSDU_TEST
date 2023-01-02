@@ -131,6 +131,7 @@ Type of gas readings associated with an operations report
 * Status: Published
 * Governance: FIXED
 * The table below shows all 8 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [GasReadingType](../../ReferenceValues/Manifests/reference-data/FIXED/GasReadingType.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--GasReadingType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|

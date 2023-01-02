@@ -122,6 +122,7 @@ The method of introducing seismic energy  into the earth. This list is about typ
 * Status: Published
 * Governance: OPEN
 * The table below shows all 23 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [SeismicEnergySourceType](../../ReferenceValues/Manifests/reference-data/OPEN/SeismicEnergySourceType.1.0.1.json).
 
 |`id` with prefix `namespace:reference-data--SeismicEnergySourceType:`|Code|Name|Alias|Description|AttributionAuthority|AttributionPublication|Source|CommitDate|NameAlias|InactiveIndicator|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

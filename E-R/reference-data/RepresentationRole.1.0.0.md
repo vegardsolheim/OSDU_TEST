@@ -131,6 +131,7 @@ A specification of the role, which the representation in context plays. For exam
 * Status: Published
 * Governance: OPEN
 * The table below shows all 12 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [RepresentationRole](../../ReferenceValues/Manifests/reference-data/OPEN/RepresentationRole.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--RepresentationRole:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|Comment|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|

@@ -131,6 +131,7 @@ Describes the horizon sequence stratigraphic information (flooding, ravinement, 
 * Status: Published
 * Governance: OPEN
 * The table below shows all 9 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [SequenceStratigraphySurfaceType](../../ReferenceValues/Manifests/reference-data/OPEN/SequenceStratigraphySurfaceType.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--SequenceStratigraphySurfaceType:`|Code|Name|Alias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|

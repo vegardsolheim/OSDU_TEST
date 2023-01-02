@@ -131,6 +131,7 @@ The enumeration for PressureMeasurement types like Ambient or Overburden.
 * Status: Published
 * Governance: OPEN
 * The table below shows all 2 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [PressureMeasurementType](../../ReferenceValues/Manifests/reference-data/OPEN/PressureMeasurementType.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--PressureMeasurementType:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

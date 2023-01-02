@@ -132,6 +132,7 @@ The type of gathers represented in seismic pre-stack datasets.
 * Status: Published
 * Governance: OPEN
 * The table below shows all 10 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [SeismicGatherType](../../ReferenceValues/Manifests/reference-data/OPEN/SeismicGatherType.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--SeismicGatherType:`|Code|Name|Alias|Description|ID|Source|CommitDate|NameAlias|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|

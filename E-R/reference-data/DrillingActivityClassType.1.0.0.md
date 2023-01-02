@@ -131,6 +131,7 @@ The type of drilling activity classes
 * Status: Published
 * Governance: OPEN
 * The table below shows all 4 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [DrillingActivityClassType](../../ReferenceValues/Manifests/reference-data/OPEN/DrillingActivityClassType.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--DrillingActivityClassType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|

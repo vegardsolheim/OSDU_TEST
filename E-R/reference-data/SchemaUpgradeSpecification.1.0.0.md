@@ -137,6 +137,7 @@ A reference list containing schema upgrade specifications feeding the OSDU schem
 * Status: Authoring
 * Governance: LOCAL
 * The table below shows all 63 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [SchemaUpgradeSpecification](../../ReferenceValues/Manifests/reference-data/LOCAL/SchemaUpgradeSpecification.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--SchemaUpgradeSpecification:`|Code|Name|Alias|Description|ExpectedResults|JoltConfigurations|SourceKind|TargetKind|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

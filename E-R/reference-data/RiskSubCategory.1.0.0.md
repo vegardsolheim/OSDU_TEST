@@ -132,6 +132,7 @@ The reference values for risk sub-categories following the WITSML standard.
 * Status: Published
 * Governance: FIXED
 * The table below **is truncated** and shows only 100 of total 111 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [RiskSubCategory](../../ReferenceValues/Manifests/reference-data/FIXED/RiskSubCategory.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--RiskSubCategory:`|Code|Name|Alias|Description|RiskCategoryID|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|

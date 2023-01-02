@@ -131,6 +131,7 @@ The Perforating Gun Charge Shape used in a perforation interval.
 * Status: Published
 * Governance: OPEN
 * The table below shows all 6 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [PerforationGunChargeShape](../../ReferenceValues/Manifests/reference-data/OPEN/PerforationGunChargeShape.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--PerforationGunChargeShape:`|Code|Name|Alias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|

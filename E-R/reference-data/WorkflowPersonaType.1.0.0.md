@@ -131,6 +131,7 @@ Name of the role or personas that the record is technical assurance value is val
 * Status: Authoring
 * Governance: LOCAL
 * The table below shows all 3 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [WorkflowPersonaType](../../ReferenceValues/Manifests/reference-data/LOCAL/WorkflowPersonaType.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--WorkflowPersonaType:`|Code|Name|Alias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|

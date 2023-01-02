@@ -125,6 +125,7 @@ Class of imaging algorithm used, such as Kirchhoff, Full Wave Inversion, Reverse
 * Status: Published
 * Governance: OPEN
 * The table below shows all 16 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [SeismicMigrationType](../../ReferenceValues/Manifests/reference-data/OPEN/SeismicMigrationType.1.0.1.json).
 
 |`id` with prefix `namespace:reference-data--SeismicMigrationType:`|Code|Name|Alias|Description|InactiveIndicator|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|

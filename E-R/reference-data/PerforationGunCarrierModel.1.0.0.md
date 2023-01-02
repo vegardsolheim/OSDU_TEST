@@ -131,6 +131,7 @@ The Perforating Gun Carrier Model used in a perforation interval.
 * Status: Published
 * Governance: LOCAL
 * The table below shows all 76 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [PerforationGunCarrierModel](../../ReferenceValues/Manifests/reference-data/LOCAL/PerforationGunCarrierModel.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--PerforationGunCarrierModel:`|Code|Name|Alias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|

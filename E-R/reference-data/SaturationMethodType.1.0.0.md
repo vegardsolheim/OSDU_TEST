@@ -131,6 +131,7 @@ The method used to obtain the saturation measurement values, e.g., Dean Stark, R
 * Status: Published
 * Governance: OPEN
 * The table below shows all 3 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [SaturationMethodType](../../ReferenceValues/Manifests/reference-data/OPEN/SaturationMethodType.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--SaturationMethodType:`|Code|Name|Alias|Description|AttributionPublication|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|

@@ -131,6 +131,7 @@ The method type used during the perforation of an interval.
 * Status: Published
 * Governance: OPEN
 * The table below shows all 6 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [PerforationIntervalType](../../ReferenceValues/Manifests/reference-data/OPEN/PerforationIntervalType.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--PerforationIntervalType:`|Code|Name|Alias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|

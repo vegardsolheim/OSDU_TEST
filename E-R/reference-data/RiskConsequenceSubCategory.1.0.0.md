@@ -132,6 +132,7 @@ References the consequence sub-category of the risk. Possible effects arising we
 * Status: Published
 * Governance: OPEN
 * The table below shows all 38 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [RiskConsequenceSubCategory](../../ReferenceValues/Manifests/reference-data/OPEN/RiskConsequenceSubCategory.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--RiskConsequenceSubCategory:`|Code|Name|Alias|Description|AttributionAuthority|RiskConsequenceCategoryID|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|

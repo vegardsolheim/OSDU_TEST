@@ -131,6 +131,7 @@ Type of pump operations performed in the operations report
 * Status: Published
 * Governance: FIXED
 * The table below shows all 6 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [PumpOpType](../../ReferenceValues/Manifests/reference-data/FIXED/PumpOpType.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--PumpOpType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|

@@ -121,6 +121,7 @@ Reflects the lithological unit a PPFG curve is representing
 * Status: Published
 * Governance: LOCAL
 * The table below shows all 6 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [PPFGCurveLithoType](../../ReferenceValues/Manifests/reference-data/LOCAL/PPFGCurveLithoType.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--PPFGCurveLithoType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|

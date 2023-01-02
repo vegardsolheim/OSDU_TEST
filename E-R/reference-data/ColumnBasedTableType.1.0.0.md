@@ -153,6 +153,7 @@ ColumnBasedTableType holds the values for the various possible and non exhaustiv
 * Status: Published
 * Governance: OPEN
 * The table below shows all 1 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [ColumnBasedTableType](../../ReferenceValues/Manifests/reference-data/OPEN/ColumnBasedTableType.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--ColumnBasedTableType:`|Code|Name|Alias|Description|AttributionAuthority|Columns|KeyColumns|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

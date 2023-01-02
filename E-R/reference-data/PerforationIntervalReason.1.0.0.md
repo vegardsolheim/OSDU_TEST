@@ -131,6 +131,7 @@ Reason why the perforation interval was constructed.
 * Status: Published
 * Governance: OPEN
 * The table below shows all 7 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [PerforationIntervalReason](../../ReferenceValues/Manifests/reference-data/OPEN/PerforationIntervalReason.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--PerforationIntervalReason:`|Code|Name|Alias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|

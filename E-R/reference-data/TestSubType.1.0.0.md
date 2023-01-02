@@ -131,6 +131,7 @@ Well Barrier Element test sub-types for the barrier component being tested such 
 * Status: Published
 * Governance: FIXED
 * The table below shows all 48 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [TestSubType](../../ReferenceValues/Manifests/reference-data/FIXED/TestSubType.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--TestSubType:`|Code|Name|Alias|Description|AttributionAuthority|ID|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|

@@ -132,6 +132,7 @@ Used to describe the type of currencies.
 * Status: Published
 * Governance: OPEN
 * The table below **is truncated** and shows only 100 of total 179 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [Currency](../../ReferenceValues/Manifests/reference-data/OPEN/Currency.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--Currency:`|Code|Name|Alias|Description|AttributionAuthority|AttributionPublication|AttributionRevision|CurrencyCodeNumericNumber|CurrencySymbolText|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

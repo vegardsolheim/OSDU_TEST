@@ -121,6 +121,7 @@ Geological type of fault geometry, such as Thrust (thr), Reverse (rev), Normal(n
 * Status: Published
 * Governance: OPEN
 * The table below shows all 4 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [SeismicFaultType](../../ReferenceValues/Manifests/reference-data/OPEN/SeismicFaultType.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--SeismicFaultType:`|Code|Name|Alias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|

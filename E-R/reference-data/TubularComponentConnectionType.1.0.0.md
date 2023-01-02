@@ -121,6 +121,7 @@ Used to describe the type of tubular component connections.
 * Status: Published
 * Governance: LOCAL
 * The table below shows all 10 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [TubularComponentConnectionType](../../ReferenceValues/Manifests/reference-data/LOCAL/TubularComponentConnectionType.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--TubularComponentConnectionType:`|Code|Name|Alias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|

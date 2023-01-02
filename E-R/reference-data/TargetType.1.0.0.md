@@ -131,6 +131,7 @@ Target Category such as geological target or driller target
 * Status: Published
 * Governance: OPEN
 * The table below shows all 5 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [TargetType](../../ReferenceValues/Manifests/reference-data/OPEN/TargetType.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--TargetType:`|Code|Name|Alias|Description|AttributionAuthority|ID|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|

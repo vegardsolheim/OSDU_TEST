@@ -122,6 +122,7 @@ The kind of elastic wave resulting from a seismic energy impulse.
 * Status: Published
 * Governance: OPEN
 * The table below shows all 11 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [SeismicWaveType](../../ReferenceValues/Manifests/reference-data/OPEN/SeismicWaveType.1.0.1.json).
 
 |`id` with prefix `namespace:reference-data--SeismicWaveType:`|Code|Name|Alias|Description|InactiveIndicator|AttributionAuthority|Source|CommitDate|NameAlias|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

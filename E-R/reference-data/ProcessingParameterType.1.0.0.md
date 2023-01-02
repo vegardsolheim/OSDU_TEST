@@ -121,6 +121,7 @@ A variable that can be changed independently and often arbitrarily between calcu
 * Status: Published
 * Governance: LOCAL
 * The table below shows all 19 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [ProcessingParameterType](../../ReferenceValues/Manifests/reference-data/LOCAL/ProcessingParameterType.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--ProcessingParameterType:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|AttributionPublication|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

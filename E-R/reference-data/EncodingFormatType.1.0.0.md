@@ -121,6 +121,7 @@ Used to describe the type of encoding formats.
 * Status: Published
 * Governance: OPEN
 * The table below shows all 10 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [EncodingFormatType](../../ReferenceValues/Manifests/reference-data/OPEN/EncodingFormatType.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--EncodingFormatType:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

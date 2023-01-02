@@ -121,6 +121,7 @@ Reflects the Geological Physical Quantity measured within the PPFG Curve - can b
 * Status: Published
 * Governance: LOCAL
 * The table below shows all 21 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [PPFGCurveMainFamily](../../ReferenceValues/Manifests/reference-data/LOCAL/PPFGCurveMainFamily.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--PPFGCurveMainFamily:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|

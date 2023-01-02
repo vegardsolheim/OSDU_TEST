@@ -121,6 +121,7 @@ Used to describe the type of spatial geometries.
 * Status: Published
 * Governance: OPEN
 * The table below shows all 10 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [SpatialGeometryType](../../ReferenceValues/Manifests/reference-data/OPEN/SpatialGeometryType.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--SpatialGeometryType:`|Code|Name|Alias|Description|InactiveIndicator|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

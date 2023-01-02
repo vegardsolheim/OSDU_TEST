@@ -134,6 +134,7 @@ The reference value type defining a column position in a stratigraphic chart, wh
 * Status: Published
 * Governance: OPEN
 * The table below shows all 15 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [StratigraphicColumnRankUnitType](../../ReferenceValues/Manifests/reference-data/OPEN/StratigraphicColumnRankUnitType.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--StratigraphicColumnRankUnitType:`|Code|Name|Alias|Description|NameAlias|AttributionPublication|Rank|StratigraphicRoleTypeID|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

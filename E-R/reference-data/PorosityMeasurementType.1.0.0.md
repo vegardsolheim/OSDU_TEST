@@ -131,6 +131,7 @@ The kind of porosity measurement applied in, e.g., routine core analysis.
 * Status: Published
 * Governance: OPEN
 * The table below shows all 2 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [PorosityMeasurementType](../../ReferenceValues/Manifests/reference-data/OPEN/PorosityMeasurementType.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--PorosityMeasurementType:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

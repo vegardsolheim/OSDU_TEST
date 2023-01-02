@@ -121,6 +121,7 @@ The level of confidence that the spatial feature is correctly located.
 * Status: Published
 * Governance: LOCAL
 * The table below shows all 5 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [QualitativeSpatialAccuracyType](../../ReferenceValues/Manifests/reference-data/LOCAL/QualitativeSpatialAccuracyType.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--QualitativeSpatialAccuracyType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|

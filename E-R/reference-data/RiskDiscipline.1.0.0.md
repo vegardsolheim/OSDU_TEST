@@ -131,6 +131,7 @@ Organisational unit accountable for maintaining appropriate focus on a risk and 
 * Status: Published
 * Governance: FIXED
 * The table below shows all 12 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [RiskDiscipline](../../ReferenceValues/Manifests/reference-data/FIXED/RiskDiscipline.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--RiskDiscipline:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|

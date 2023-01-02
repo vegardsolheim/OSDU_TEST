@@ -131,6 +131,7 @@ The reference value type defining the radar imaging mode utilised for image acqu
 * Status: Published
 * Governance: LOCAL
 * The table below shows all 3 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [InSARImageMode](../../ReferenceValues/Manifests/reference-data/LOCAL/InSARImageMode.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--InSARImageMode:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|

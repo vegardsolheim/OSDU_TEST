@@ -131,6 +131,7 @@ Consequence category of the risk for possible effects on Asset, Business & Reput
 * Status: Published
 * Governance: OPEN
 * The table below shows all 5 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [RiskConsequenceCategory](../../ReferenceValues/Manifests/reference-data/OPEN/RiskConsequenceCategory.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--RiskConsequenceCategory:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|

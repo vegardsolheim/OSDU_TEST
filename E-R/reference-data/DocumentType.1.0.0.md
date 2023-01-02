@@ -121,6 +121,7 @@ A piece of printed or electronic material containing communication or evidence t
 * Status: Published
 * Governance: LOCAL
 * The table below shows all 27 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [DocumentType](../../ReferenceValues/Manifests/reference-data/LOCAL/DocumentType.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--DocumentType:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|Source|CommitDate|AttributionPublication|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

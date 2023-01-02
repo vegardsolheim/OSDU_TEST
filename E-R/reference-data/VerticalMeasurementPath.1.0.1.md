@@ -122,6 +122,7 @@ The type of distance of a point relative to a defined reference point.
 * Status: Published
 * Governance: OPEN
 * The table below shows all 6 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [VerticalMeasurementPath](../../ReferenceValues/Manifests/reference-data/OPEN/VerticalMeasurementPath.1.0.1.json).
 
 |`id` with prefix `namespace:reference-data--VerticalMeasurementPath:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|AttributionPublication|Source|CommitDate|InactiveIndicator|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

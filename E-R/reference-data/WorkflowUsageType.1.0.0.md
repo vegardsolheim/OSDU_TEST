@@ -131,6 +131,7 @@ Describes the workflows that the technical assurance value is valid or not valid
 * Status: Authoring
 * Governance: LOCAL
 * The table below shows all 3 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [WorkflowUsageType](../../ReferenceValues/Manifests/reference-data/LOCAL/WorkflowUsageType.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--WorkflowUsageType:`|Code|Name|Alias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|

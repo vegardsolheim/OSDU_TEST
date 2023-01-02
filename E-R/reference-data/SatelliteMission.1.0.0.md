@@ -134,6 +134,7 @@ The reference value type defining the satellite mission and the operational peri
 * Status: Published
 * Governance: LOCAL
 * The table below shows all 11 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [SatelliteMission](../../ReferenceValues/Manifests/reference-data/LOCAL/SatelliteMission.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--SatelliteMission:`|Code|Name|Alias|Description|OperationalPeriod|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|

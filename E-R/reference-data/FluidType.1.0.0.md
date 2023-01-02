@@ -131,6 +131,7 @@ Type of drilling or completions fluid
 * Status: Published
 * Governance: FIXED
 * The table below shows all 27 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [FluidType](../../ReferenceValues/Manifests/reference-data/FIXED/FluidType.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--FluidType:`|Code|Name|Alias|Description|AttributionAuthority|ID|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|

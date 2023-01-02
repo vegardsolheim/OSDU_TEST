@@ -131,6 +131,7 @@ A catalog member defining a receiver type in seismic data acquisition.
 * Status: Published
 * Governance: OPEN
 * The table below shows all 6 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [SeismicReceiverType](../../ReferenceValues/Manifests/reference-data/OPEN/SeismicReceiverType.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--SeismicReceiverType:`|Code|Name|Alias|Description|ID|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|

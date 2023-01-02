@@ -121,6 +121,7 @@ Used to reflect the type of Artificial Lift the data went out - 'Surface Pump', 
 * Status: Published
 * Governance: LOCAL
 * The table below shows all 6 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [ArtificialLiftType](../../ReferenceValues/Manifests/reference-data/LOCAL/ArtificialLiftType.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--ArtificialLiftType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|NameAlias|Comment|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

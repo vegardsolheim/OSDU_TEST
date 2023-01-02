@@ -121,6 +121,7 @@ A scheme for packing data into a smaller digital space.
 * Status: Published
 * Governance: LOCAL
 * The table below shows all 29 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [CompressionMethodType](../../ReferenceValues/Manifests/reference-data/LOCAL/CompressionMethodType.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--CompressionMethodType:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|AttributionPublication|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

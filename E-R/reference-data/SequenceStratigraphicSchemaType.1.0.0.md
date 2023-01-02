@@ -131,6 +131,7 @@ Sequence Stratigraphic Schema type, valid if Stratigraphic Column role type is s
 * Status: Published
 * Governance: FIXED
 * The table below shows all 6 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [SequenceStratigraphicSchemaType](../../ReferenceValues/Manifests/reference-data/FIXED/SequenceStratigraphicSchemaType.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--SequenceStratigraphicSchemaType:`|Code|Name|Alias|Description|NameAlias|AttributionRevision|(COMPANY: insert comment)|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

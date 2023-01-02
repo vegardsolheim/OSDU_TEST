@@ -132,6 +132,7 @@ The types of sorting orders for pre-stack seismic datasets. It describes the tra
 * Status: Published
 * Governance: OPEN
 * The table below shows all 10 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [SeismicTraceSortOrder](../../ReferenceValues/Manifests/reference-data/OPEN/SeismicTraceSortOrder.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--SeismicTraceSortOrder:`|Code|Name|Alias|Description|Source|CommitDate|NameAlias|AttributionAuthority|AttributionPublication|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

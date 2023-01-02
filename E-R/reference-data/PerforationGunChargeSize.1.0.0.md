@@ -131,6 +131,7 @@ The Perforating Gun Charge Size used in a perforation interval. The value is a n
 * Status: Published
 * Governance: OPEN
 * The table below shows all 38 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [PerforationGunChargeSize](../../ReferenceValues/Manifests/reference-data/OPEN/PerforationGunChargeSize.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--PerforationGunChargeSize:`|Code|Name|Alias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|

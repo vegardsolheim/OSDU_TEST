@@ -121,6 +121,7 @@ Name of a measured or observed property, such as Vp, Vs, epsilon, delta, eta.
 * Status: Published
 * Governance: OPEN
 * The table below shows all 7 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [PropertyNameType](../../ReferenceValues/Manifests/reference-data/OPEN/PropertyNameType.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--PropertyNameType:`|Code|Name|Alias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|

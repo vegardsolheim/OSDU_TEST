@@ -131,6 +131,7 @@ A type of security scheme, such as OAuth2, used to generate access credentials t
 * Status: Published
 * Governance: OPEN
 * The table below shows all 2 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [SecuritySchemeType](../../ReferenceValues/Manifests/reference-data/OPEN/SecuritySchemeType.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--SecuritySchemeType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|

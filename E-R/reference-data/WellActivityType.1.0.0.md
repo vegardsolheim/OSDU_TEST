@@ -131,6 +131,7 @@ The type of well activity being conducted.
 * Status: Published
 * Governance: FIXED
 * The table below shows all 12 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [WellActivityType](../../ReferenceValues/Manifests/reference-data/FIXED/WellActivityType.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--WellActivityType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|

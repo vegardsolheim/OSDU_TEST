@@ -121,6 +121,7 @@ Used to describe the type of activity the data results - such as RunActivity, Pu
 * Status: Published
 * Governance: LOCAL
 * The table below shows all 2 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [ActivityType](../../ReferenceValues/Manifests/reference-data/LOCAL/ActivityType.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--ActivityType:`|Code|Name|Alias|Description|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

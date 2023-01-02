@@ -131,6 +131,7 @@ Reference value used by QualityDataRule to indicate the purpose and expected rea
 * Status: Published
 * Governance: FIXED
 * The table below shows all 3 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [DataRulePurposeType](../../ReferenceValues/Manifests/reference-data/FIXED/DataRulePurposeType.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--DataRulePurposeType:`|Code|Name|Alias|Description|NameAlias|ID|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|

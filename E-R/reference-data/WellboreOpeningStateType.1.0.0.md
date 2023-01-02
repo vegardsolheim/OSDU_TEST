@@ -131,6 +131,7 @@ Wellbore Opening State Type describes the physical state history of the Wellbore
 * Status: Published
 * Governance: OPEN
 * The table below shows all 3 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [WellboreOpeningStateType](../../ReferenceValues/Manifests/reference-data/OPEN/WellboreOpeningStateType.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--WellboreOpeningStateType:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|

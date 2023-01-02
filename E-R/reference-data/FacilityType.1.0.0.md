@@ -131,6 +131,7 @@ Used to identify and describe the type of facility. A facility is a grouping of 
 * Status: Published
 * Governance: OPEN
 * The table below shows all 6 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [FacilityType](../../ReferenceValues/Manifests/reference-data/OPEN/FacilityType.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--FacilityType:`|Code|Name|Alias|Description|AttributionAuthority|AttributionPublication|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|

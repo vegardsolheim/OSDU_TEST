@@ -121,6 +121,7 @@ The mnemonic of the PPFG Curve is the value as received either from Raw Provider
 * Status: Published
 * Governance: LOCAL
 * The table below shows all 97 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [PPFGCurveMnemonic](../../ReferenceValues/Manifests/reference-data/LOCAL/PPFGCurveMnemonic.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--PPFGCurveMnemonic:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|

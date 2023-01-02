@@ -131,6 +131,7 @@ Target shape such as point, rectangular etc.
 * Status: Published
 * Governance: OPEN
 * The table below shows all 5 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [TargetShape](../../ReferenceValues/Manifests/reference-data/OPEN/TargetShape.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--TargetShape:`|Code|Name|Alias|Description|AttributionAuthority|ID|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|

@@ -131,6 +131,7 @@ Type of well activity program. Can be "Primary" or "Contingency"
 * Status: Published
 * Governance: OPEN
 * The table below shows all 2 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [WellActivityProgramType](../../ReferenceValues/Manifests/reference-data/OPEN/WellActivityProgramType.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--WellActivityProgramType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|NameAlias|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|

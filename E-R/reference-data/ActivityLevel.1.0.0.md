@@ -131,6 +131,7 @@ Proposed reference values: L1, L2, L3, L4, L5, L6
 * Status: Published
 * Governance: FIXED
 * The table below shows all 10 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [ActivityLevel](../../ReferenceValues/Manifests/reference-data/FIXED/ActivityLevel.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--ActivityLevel:`|Code|Name|Alias|Description|AttributionAuthority|ID|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|

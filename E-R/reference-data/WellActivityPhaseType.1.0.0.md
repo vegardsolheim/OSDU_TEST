@@ -131,6 +131,7 @@ Key milestones in a well activity program, usually based on the major sections o
 * Status: Published
 * Governance: OPEN
 * The table below shows all 23 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [WellActivityPhaseType](../../ReferenceValues/Manifests/reference-data/OPEN/WellActivityPhaseType.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--WellActivityPhaseType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|

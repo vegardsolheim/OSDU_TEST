@@ -121,6 +121,7 @@ The record's license state. Typical values are: "Proprietary", "Licensed", "Unli
 * Status: Published
 * Governance: LOCAL
 * The table below shows all 4 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [LicenseState](../../ReferenceValues/Manifests/reference-data/LOCAL/LicenseState.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--LicenseState:`|Code|Name|Alias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|

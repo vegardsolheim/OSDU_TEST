@@ -131,6 +131,7 @@ The status of the Bottom Hole Assembly. Proposed reference values: final, progre
 * Status: Published
 * Governance: OPEN
 * The table below shows all 2 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [BhaStatus](../../ReferenceValues/Manifests/reference-data/OPEN/BhaStatus.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--BhaStatus:`|Code|Name|Alias|Description|AttributionAuthority|ID|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|

@@ -131,6 +131,7 @@ The vertical domain type of models, interpretations and representations.
 * Status: Published
 * Governance: FIXED
 * The table below shows all 3 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [DomainType](../../ReferenceValues/Manifests/reference-data/FIXED/DomainType.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--DomainType:`|Code|Name|Alias|Description|AttributionAuthority|AttributionPublication|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|

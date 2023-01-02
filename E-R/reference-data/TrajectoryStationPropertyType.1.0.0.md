@@ -147,6 +147,7 @@ The trajectory station property catalog for e.g. WellboreTrajectory AvailableTra
 * Status: Published
 * Governance: OPEN
 * The table below shows all 30 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [TrajectoryStationPropertyType](../../ReferenceValues/Manifests/reference-data/OPEN/TrajectoryStationPropertyType.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--TrajectoryStationPropertyType:`|Code|Name|Alias|Description|NameAlias|PropertyType|UnitQuantityID|ValueCount|ValueType|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

@@ -131,6 +131,7 @@ GeologicUnitShapeType holds the values for 3D shape classifications correspondin
 * Status: Published
 * Governance: OPEN
 * The table below shows all 10 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [GeologicUnitShapeType](../../ReferenceValues/Manifests/reference-data/OPEN/GeologicUnitShapeType.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--GeologicUnitShapeType:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

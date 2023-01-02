@@ -132,6 +132,7 @@ The type of a geo-referenced image, like, e.g., horizontal map, vertical curtain
 * Status: Published
 * Governance: FIXED
 * The table below shows all 4 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [GeoReferencedImageType](../../ReferenceValues/Manifests/reference-data/FIXED/GeoReferencedImageType.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--GeoReferencedImageType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|

@@ -131,6 +131,7 @@ An enumeration for the K-Direction based on the RESQML model, i.e. up, down, not
 * Status: Published
 * Governance: FIXED
 * The table below shows all 3 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [KDirectionType](../../ReferenceValues/Manifests/reference-data/FIXED/KDirectionType.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--KDirectionType:`|Code|Name|Alias|Description|AttributionAuthority|AttributionPublication|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|

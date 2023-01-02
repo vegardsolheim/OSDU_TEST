@@ -131,6 +131,7 @@ Area within organisation where risks will be most applicable, includes Well-leve
 * Status: Published
 * Governance: FIXED
 * The table below shows all 4 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [RiskHierarchyLevel](../../ReferenceValues/Manifests/reference-data/FIXED/RiskHierarchyLevel.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--RiskHierarchyLevel:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|

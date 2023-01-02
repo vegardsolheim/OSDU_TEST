@@ -122,6 +122,7 @@ Used to describe the type of vertical measurement sources.
 * Status: Published
 * Governance: OPEN
 * The table below shows all 2 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [VerticalMeasurementSource](../../ReferenceValues/Manifests/reference-data/OPEN/VerticalMeasurementSource.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--VerticalMeasurementSource:`|Code|Name|Alias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|

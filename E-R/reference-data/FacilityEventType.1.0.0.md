@@ -121,6 +121,7 @@ Used to describe the type of facility events.
 * Status: Published
 * Governance: OPEN
 * The table below shows all 27 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [FacilityEventType](../../ReferenceValues/Manifests/reference-data/OPEN/FacilityEventType.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--FacilityEventType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|

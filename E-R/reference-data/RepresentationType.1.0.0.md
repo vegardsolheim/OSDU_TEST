@@ -131,6 +131,7 @@ The type of a representation, such as, for example, 'PointSet', 'Polyline', 'Pol
 * Status: Published
 * Governance: OPEN
 * The table below shows all 11 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [RepresentationType](../../ReferenceValues/Manifests/reference-data/OPEN/RepresentationType.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--RepresentationType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|NameAlias|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|

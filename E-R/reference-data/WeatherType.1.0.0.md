@@ -131,6 +131,7 @@ Type of weather observed during the operations reporting period
 * Status: Published
 * Governance: FIXED
 * The table below shows all 16 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [WeatherType](../../ReferenceValues/Manifests/reference-data/FIXED/WeatherType.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--WeatherType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|

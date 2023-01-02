@@ -131,6 +131,7 @@ Reference list of facet names, includes items such as such as  Minimum, Maximum 
 * Status: Published
 * Governance: OPEN
 * The table below shows all 5 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [FluidPropertyFacetName](../../ReferenceValues/Manifests/reference-data/OPEN/FluidPropertyFacetName.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--FluidPropertyFacetName:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|

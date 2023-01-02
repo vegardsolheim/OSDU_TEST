@@ -121,6 +121,7 @@ The method to calculate a wellbore path from the discrete station measurements o
 * Status: Published
 * Governance: OPEN
 * The table below shows all 23 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [CalculationMethodType](../../ReferenceValues/Manifests/reference-data/OPEN/CalculationMethodType.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--CalculationMethodType:`|Code|Name|Alias|Description|AttributionAuthority|AttributionPublication|Source|CommitDate|NameAlias|InactiveIndicator|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

@@ -131,6 +131,7 @@ Liquid pill pumped to optimise perforation job, e.g., debris prevention.
 * Status: Published
 * Governance: LOCAL
 * The table below shows all 3 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [PerforationPillType](../../ReferenceValues/Manifests/reference-data/LOCAL/PerforationPillType.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--PerforationPillType:`|Code|Name|Alias|Description|NameAlias|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|

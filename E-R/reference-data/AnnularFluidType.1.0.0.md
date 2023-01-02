@@ -131,6 +131,7 @@ Type of fluid in wellbore at time of perforation job.
 * Status: Published
 * Governance: OPEN
 * The table below shows all 12 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [AnnularFluidType](../../ReferenceValues/Manifests/reference-data/OPEN/AnnularFluidType.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--AnnularFluidType:`|Code|Name|Alias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|

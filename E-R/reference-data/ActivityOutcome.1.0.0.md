@@ -131,6 +131,7 @@ Possible outcomes from a drilling activity
 * Status: Published
 * Governance: FIXED
 * The table below shows all 2 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [ActivityOutcome](../../ReferenceValues/Manifests/reference-data/FIXED/ActivityOutcome.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--ActivityOutcome:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|

@@ -132,6 +132,7 @@ The reference type for the well log, e.g. the domain of the reference curve. The
 * Status: Published
 * Governance: OPEN
 * The table below shows all 6 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [WellLogSamplingDomainType](../../ReferenceValues/Manifests/reference-data/OPEN/WellLogSamplingDomainType.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--WellLogSamplingDomainType:`|Code|Name|Alias|Description|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

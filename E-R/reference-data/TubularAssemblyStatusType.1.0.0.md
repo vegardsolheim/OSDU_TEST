@@ -121,6 +121,7 @@ Used to describe the status of the Tubular Assembly, such as Pulled, Installed,.
 * Status: Published
 * Governance: LOCAL
 * The table below shows all 4 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [TubularAssemblyStatusType](../../ReferenceValues/Manifests/reference-data/LOCAL/TubularAssemblyStatusType.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--TubularAssemblyStatusType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|NameAlias|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|

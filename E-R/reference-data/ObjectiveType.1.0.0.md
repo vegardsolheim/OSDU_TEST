@@ -121,6 +121,7 @@ Purpose or intended use of a work product component, such as Stacking, Depth Mig
 * Status: Published
 * Governance: OPEN
 * The table below shows all 4 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [ObjectiveType](../../ReferenceValues/Manifests/reference-data/OPEN/ObjectiveType.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--ObjectiveType:`|Code|Name|Alias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|

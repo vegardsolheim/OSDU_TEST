@@ -121,6 +121,7 @@ A number to express the proximity of a measurement to the true value.
 * Status: Published
 * Governance: OPEN
 * The table below shows all 22 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [QuantitativeAccuracyBand](../../ReferenceValues/Manifests/reference-data/OPEN/QuantitativeAccuracyBand.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--QuantitativeAccuracyBand:`|Code|Name|Alias|Description|NameAlias|Source|CommitDate|AttributionAuthority|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|

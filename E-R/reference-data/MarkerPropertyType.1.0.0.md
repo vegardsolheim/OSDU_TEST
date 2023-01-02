@@ -147,6 +147,7 @@ The wellbore marker property catalog for e.g. WellboreMarkerSet data.AvailableMa
 * Status: Published
 * Governance: OPEN
 * The table below shows all 63 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [MarkerPropertyType](../../ReferenceValues/Manifests/reference-data/OPEN/MarkerPropertyType.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--MarkerPropertyType:`|Code|Name|Alias|Description|RelationshipTargetKind|ValueCount|ValueType|Source|CommitDate|PropertyType|UnitQuantityID|NameAlias|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

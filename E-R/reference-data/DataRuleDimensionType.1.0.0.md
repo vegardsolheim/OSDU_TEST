@@ -132,6 +132,7 @@ A set of data quality rules to assess a specific aspect in the trustworthiness o
 * Status: Published
 * Governance: OPEN
 * The table below shows all 9 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [DataRuleDimensionType](../../ReferenceValues/Manifests/reference-data/OPEN/DataRuleDimensionType.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--DataRuleDimensionType:`|Code|Name|Alias|Description|AttributionAuthority|AttributionPublication|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|

@@ -131,6 +131,7 @@ Reference value type describing how an activity  parameter was used by an activi
 * Status: Published
 * Governance: OPEN
 * The table below shows all 10 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [ParameterRole](../../ReferenceValues/Manifests/reference-data/OPEN/ParameterRole.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--ParameterRole:`|Code|Name|Alias|Description|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

@@ -131,6 +131,7 @@ Fluid properties such as Ph, Pv, Yp, Oil/Water Ratio
 * Status: Published
 * Governance: OPEN
 * The table below shows all 21 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [FluidPropertyName](../../ReferenceValues/Manifests/reference-data/OPEN/FluidPropertyName.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--FluidPropertyName:`|Code|Name|Alias|Description|ID|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|

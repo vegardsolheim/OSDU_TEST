@@ -131,6 +131,7 @@ A governed purpose code for collections, e.g. 'Flow simulation output properties
 * Status: Published
 * Governance: OPEN
 * The table below shows all 5 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [CollectionPurpose](../../ReferenceValues/Manifests/reference-data/OPEN/CollectionPurpose.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--CollectionPurpose:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|AttributionPublication|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|

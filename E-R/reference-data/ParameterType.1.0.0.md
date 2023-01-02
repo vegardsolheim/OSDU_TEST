@@ -143,6 +143,7 @@ Used to describe the type of parameters.
 * Status: Published
 * Governance: OPEN
 * The table below shows all 2 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [ParameterType](../../ReferenceValues/Manifests/reference-data/OPEN/ParameterType.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--ParameterType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|

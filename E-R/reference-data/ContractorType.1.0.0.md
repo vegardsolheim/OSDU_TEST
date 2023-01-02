@@ -121,6 +121,7 @@ The role of a contractor providing services, such as Recording, Line Clearing, P
 * Status: Published
 * Governance: LOCAL
 * The table below shows all 4 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [ContractorType](../../ReferenceValues/Manifests/reference-data/LOCAL/ContractorType.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--ContractorType:`|Code|Name|Alias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|

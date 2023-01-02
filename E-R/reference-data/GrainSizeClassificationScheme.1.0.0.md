@@ -135,6 +135,7 @@ GrainSizeClassificationScheme contains a table of particle size to GrainSizeClas
 * Status: Published
 * Governance: LOCAL
 * The table below shows all 2 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [GrainSizeClassificationScheme](../../ReferenceValues/Manifests/reference-data/LOCAL/GrainSizeClassificationScheme.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--GrainSizeClassificationScheme:`|Code|Name|Alias|Description|Count|GrainSizeClassificationIDs[]|GrainSizes[]|SieveNumbers[]|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

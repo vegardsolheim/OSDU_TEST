@@ -121,6 +121,7 @@ Used to describe the type of geopolitical entities.
 * Status: Published
 * Governance: OPEN
 * The table below shows all 50 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [GeoPoliticalEntityType](../../ReferenceValues/Manifests/reference-data/OPEN/GeoPoliticalEntityType.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--GeoPoliticalEntityType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|

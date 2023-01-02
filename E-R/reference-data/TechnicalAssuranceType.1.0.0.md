@@ -131,6 +131,7 @@ The reference value type describing a record's overall suitability for general b
 * Status: Published
 * Governance: FIXED
 * The table below shows all 5 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [TechnicalAssuranceType](../../ReferenceValues/Manifests/reference-data/FIXED/TechnicalAssuranceType.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--TechnicalAssuranceType:`|Code|Name|Alias|Description|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

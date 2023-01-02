@@ -131,6 +131,7 @@ Describes the boundary relation of a body with surrounding stratigraphic units: 
 * Status: Published
 * Governance: FIXED
 * The table below shows all 2 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [BoundaryRelationType](../../ReferenceValues/Manifests/reference-data/FIXED/BoundaryRelationType.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--BoundaryRelationType:`|Code|Name|Alias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|

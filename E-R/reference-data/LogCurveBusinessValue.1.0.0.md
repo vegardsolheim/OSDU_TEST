@@ -121,6 +121,7 @@ Used to describe the log curve business values.
 * Status: Published
 * Governance: LOCAL
 * The table below shows all 4 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [LogCurveBusinessValue](../../ReferenceValues/Manifests/reference-data/LOCAL/LogCurveBusinessValue.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--LogCurveBusinessValue:`|Code|Name|Alias|Description|AttributionAuthority|AttributionPublication|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|

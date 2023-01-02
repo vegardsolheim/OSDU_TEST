@@ -131,6 +131,7 @@ BHA trip reason such as Change Bottomhole Assembly, Downhole Motor Failure, Dril
 * Status: Published
 * Governance: OPEN
 * The table below shows all 20 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [ReasonTripType](../../ReferenceValues/Manifests/reference-data/OPEN/ReasonTripType.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--ReasonTripType:`|Code|Name|Alias|Description|AttributionAuthority|ID|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|

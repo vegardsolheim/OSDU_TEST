@@ -131,6 +131,7 @@ Seismic polarity describes the appearance of the seismic response to an isolated
 * Status: Published
 * Governance: FIXED
 * The table below shows all 4 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [SeismicPolarity](../../ReferenceValues/Manifests/reference-data/FIXED/SeismicPolarity.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--SeismicPolarity:`|Code|Name|Alias|Description|AttributionAuthority|AttributionPublication|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|

@@ -131,6 +131,7 @@ An enumeration of the face of a cell in an IJK grid.
 * Status: Published
 * Governance: FIXED
 * The table below shows all 6 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [IjkCellFace](../../ReferenceValues/Manifests/reference-data/FIXED/IjkCellFace.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--IjkCellFace:`|Code|Name|Alias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|

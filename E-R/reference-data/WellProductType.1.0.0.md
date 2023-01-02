@@ -132,6 +132,7 @@ Product Type [Well Product Type] is the physical product(s) that can be attribut
 * Status: Published
 * Governance: OPEN
 * The table below shows all 43 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [WellProductType](../../ReferenceValues/Manifests/reference-data/OPEN/WellProductType.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--WellProductType:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|AttributionPublication|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

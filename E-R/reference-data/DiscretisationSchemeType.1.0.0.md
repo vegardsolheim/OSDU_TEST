@@ -121,6 +121,7 @@ Describes geometrically where in a discretised cell representation of a velocity
 * Status: Published
 * Governance: OPEN
 * The table below shows all 3 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [DiscretisationSchemeType](../../ReferenceValues/Manifests/reference-data/OPEN/DiscretisationSchemeType.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--DiscretisationSchemeType:`|Code|Name|Alias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|

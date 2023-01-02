@@ -121,6 +121,7 @@ An article or clause [OSDU calls this Obligation Type] that introduces a conditi
 * Status: Published
 * Governance: LOCAL
 * The table below shows all 20 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [ObligationType](../../ReferenceValues/Manifests/reference-data/LOCAL/ObligationType.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--ObligationType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|AttributionPublication|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|

@@ -132,6 +132,7 @@ Used to describe the type of name aliases.
 * Status: Published
 * Governance: OPEN
 * The table below shows all 16 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [AliasNameType](../../ReferenceValues/Manifests/reference-data/OPEN/AliasNameType.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--AliasNameType:`|Code|Name|Alias|Description|AttributionAuthority|AliasNameUniqueValueIndicator|AliasNameTypeClassID|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

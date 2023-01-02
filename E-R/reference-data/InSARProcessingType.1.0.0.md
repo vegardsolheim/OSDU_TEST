@@ -131,6 +131,7 @@ Describes what main process or workflow manipulated the data before arriving at 
 * Status: Published
 * Governance: OPEN
 * The table below shows all 8 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [InSARProcessingType](../../ReferenceValues/Manifests/reference-data/OPEN/InSARProcessingType.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--InSARProcessingType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|NameAlias|AttributionPublication|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

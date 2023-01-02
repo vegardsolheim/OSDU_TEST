@@ -131,6 +131,7 @@ FIT, LOT, XLOT etc. Proposed reference values: Formation Integrity Test, Leak Of
 * Status: Published
 * Governance: OPEN
 * The table below shows all 8 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [FormationPressureTestType](../../ReferenceValues/Manifests/reference-data/OPEN/FormationPressureTestType.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--FormationPressureTestType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|

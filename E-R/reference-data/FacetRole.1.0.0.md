@@ -131,6 +131,7 @@ The role of a facet, e.g. maximum threshold, cumulative, surface condition, rese
 * Status: Published
 * Governance: OPEN
 * The table below shows all 34 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [FacetRole](../../ReferenceValues/Manifests/reference-data/OPEN/FacetRole.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--FacetRole:`|Code|Name|Alias|Description|AttributionAuthority|AttributionPublication|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|

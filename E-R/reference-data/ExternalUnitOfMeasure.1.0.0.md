@@ -146,6 +146,7 @@ A unit of measure description belonging to an external system, which is intended
 * Status: Published
 * Governance: LOCAL
 * The table below **is truncated** and shows only 100 of total 589 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [ExternalUnitOfMeasure](../../ReferenceValues/Manifests/reference-data/LOCAL/ExternalUnitOfMeasure.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--ExternalUnitOfMeasure:`|Code|Name|Alias|Description|ID|AttributionAuthority|AttributionRevision|CoefficientA|CoefficientB|CoefficientC|CoefficientD|ExternalUnitQuantityID|MapStateID|NamespaceID|PersistableReference|UnitOfMeasureID|Source|CommitDate|CorrectToExternalUnitOfMeasureID|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

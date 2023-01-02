@@ -131,6 +131,7 @@ Name of lithostratigraphy, regionally dependent
 * Status: Published
 * Governance: OPEN
 * The table below shows all 5 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [LithoStratigraphy](../../ReferenceValues/Manifests/reference-data/OPEN/LithoStratigraphy.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--LithoStratigraphy:`|Code|Name|Alias|Description|AttributionAuthority|ID|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|

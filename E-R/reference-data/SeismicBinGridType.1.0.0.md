@@ -121,6 +121,7 @@ Activity responsible for creating node list such as Acquisition, Processing, Vel
 * Status: Published
 * Governance: LOCAL
 * The table below shows all 3 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [SeismicBinGridType](../../ReferenceValues/Manifests/reference-data/LOCAL/SeismicBinGridType.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--SeismicBinGridType:`|Code|Name|Alias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|

@@ -121,6 +121,7 @@ A general category of an enterprise,  government or other industrial group.
 * Status: Published
 * Governance: OPEN
 * The table below shows all 13 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [OrganisationType](../../ReferenceValues/Manifests/reference-data/OPEN/OrganisationType.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--OrganisationType:`|Code|Name|Alias|Description|InactiveIndicator|AttributionAuthority|Source|CommitDate|NameAlias|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

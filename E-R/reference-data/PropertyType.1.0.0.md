@@ -135,6 +135,7 @@ PropertyType is part of Energistics PWLS 3, which defines a detailed hierarchy o
 * Status: Published
 * Governance: OPEN
 * The table below **is truncated** and shows only 100 of total 3629 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [PropertyType](../../ReferenceValues/Manifests/reference-data/OPEN/PropertyType.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--PropertyType:`|Code|Name|Alias|Description|NameAlias|ID|AttributionAuthority|AttributionRevision|ParentName|ParentPropertyTypeID|UnitQuantityID|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

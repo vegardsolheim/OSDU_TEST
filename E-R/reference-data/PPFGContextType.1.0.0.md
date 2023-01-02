@@ -121,6 +121,7 @@ Reflects the context of the PPFG acquired data (may be Pre-Drill/Post-Drill...)
 * Status: Published
 * Governance: LOCAL
 * The table below shows all 8 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [PPFGContextType](../../ReferenceValues/Manifests/reference-data/LOCAL/PPFGContextType.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--PPFGContextType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|

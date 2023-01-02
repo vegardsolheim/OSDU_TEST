@@ -131,6 +131,7 @@ ParameterKind describes the value type of the parameter. Known values are intege
 * Status: Published
 * Governance: OPEN
 * The table below shows all 6 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [ParameterKind](../../ReferenceValues/Manifests/reference-data/OPEN/ParameterKind.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--ParameterKind:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

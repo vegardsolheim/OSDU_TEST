@@ -139,6 +139,7 @@ The reference value type for Chronostratigraphic classification. The purpose of 
 * Status: Published
 * Governance: OPEN
 * The table below **is truncated** and shows only 100 of total 179 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [ChronoStratigraphy](../../ReferenceValues/Manifests/reference-data/OPEN/ChronoStratigraphy.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--ChronoStratigraphy:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|AttributionPublication|AttributionRevision|AgeBegin|AgeEnd|ChildCodes[]|Colour|StratigraphicColumnRankUnitTypeID|ParentIDs|Source|CommitDate|ParentIDs[]|ChildCodes|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

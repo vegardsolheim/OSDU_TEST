@@ -131,6 +131,7 @@ IndexableElement follows the RESQML pattern. IndexableElement is used to 1) cont
 * Status: Published
 * Governance: FIXED
 * The table below shows all 28 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [IndexableElement](../../ReferenceValues/Manifests/reference-data/FIXED/IndexableElement.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--IndexableElement:`|Code|Name|Alias|Description|AttributionAuthority|AttributionPublication|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|

@@ -121,6 +121,7 @@ Used to describe the type of logs.
 * Status: Published
 * Governance: LOCAL
 * The table below shows all 5 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [LogType](../../ReferenceValues/Manifests/reference-data/LOCAL/LogType.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--LogType:`|Code|Name|Alias|Description|Source|CommitDate|(COMPANY: insert comment)|
 |-----|-----|-----|-----|-----|-----|-----|-----|

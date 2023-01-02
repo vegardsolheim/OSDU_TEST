@@ -131,6 +131,7 @@ Seismic phase describes the phase of the seismic wavelet.  The seismic wavelet c
 * Status: Published
 * Governance: FIXED
 * The table below shows all 3 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [SeismicPhase](../../ReferenceValues/Manifests/reference-data/FIXED/SeismicPhase.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--SeismicPhase:`|Code|Name|Alias|Description|AttributionAuthority|AttributionPublication|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|

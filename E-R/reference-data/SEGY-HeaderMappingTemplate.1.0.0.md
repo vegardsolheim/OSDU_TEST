@@ -150,6 +150,7 @@ The template for SEG-Y trace header mappings to facilitate SEG-Y trace header pa
 * Status: Published
 * Governance: LOCAL
 * The table below shows all 8 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [SEGY-HeaderMappingTemplate](../../ReferenceValues/Manifests/reference-data/LOCAL/SEGY-HeaderMappingTemplate.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--SEGY-HeaderMappingTemplate:`|Code|Name|Alias|Description|NameAlias|SEGYRevision|VectorHeaderMapping|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

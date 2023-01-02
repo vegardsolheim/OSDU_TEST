@@ -131,6 +131,7 @@ The Method used to calculate or measure bottomhole pressure during perforation j
 * Status: Published
 * Governance: OPEN
 * The table below shows all 2 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [BottomHolePressureType](../../ReferenceValues/Manifests/reference-data/OPEN/BottomHolePressureType.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--BottomHolePressureType:`|Code|Name|Alias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|

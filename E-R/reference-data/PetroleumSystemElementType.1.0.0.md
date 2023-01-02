@@ -121,6 +121,7 @@ Petroleum system risk element such as Reservoir, Source, Seal, Structure (geomet
 * Status: Published
 * Governance: LOCAL
 * The table below shows all 4 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [PetroleumSystemElementType](../../ReferenceValues/Manifests/reference-data/LOCAL/PetroleumSystemElementType.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--PetroleumSystemElementType:`|Code|Name|Alias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|

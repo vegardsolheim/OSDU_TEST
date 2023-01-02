@@ -131,6 +131,7 @@ Proposed reference values: risk, event, near miss, best practice, lessons learne
 * Status: Published
 * Governance: FIXED
 * The table below shows all 5 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [RiskType](../../ReferenceValues/Manifests/reference-data/FIXED/RiskType.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--RiskType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|

@@ -131,6 +131,7 @@ Phase of the value chain where the custom stratigraphic column has been produced
 * Status: Published
 * Governance: FIXED
 * The table below shows all 4 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [ValueChainStatusType](../../ReferenceValues/Manifests/reference-data/FIXED/ValueChainStatusType.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--ValueChainStatusType:`|Code|Name|Alias|Description|NameAlias|AttributionRevision|(COMPANY: insert comment)|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
