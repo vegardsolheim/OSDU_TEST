@@ -249,6 +249,14 @@ class EntityDependencies(object):
         print(json.dumps(report, indent=2))
 
     @staticmethod
+    def dependency_by_kind(kind: str) -> Union[dict, None]:
+        for item in EntityDependencies.ENTITY_DEPENDENCIES.values():
+            item_kind = item.get(Constants.SYS_KIND)
+            if item_kind and item_kind == kind:
+                return item
+        return None
+
+    @staticmethod
     def determine_kind_from_json_record(record: dict) -> Union[str, None]:
         if kind := record.get(Constants.SYS_KIND):
             return kind

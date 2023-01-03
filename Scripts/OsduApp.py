@@ -623,6 +623,7 @@ class OsduApp(wx.Frame):
 
     @staticmethod
     def __run_schema_upgrades():
+        EntityDependencies.reset()
         SchemaUpgradeReferenceCatalog()
         configuration = SchemaUpgradeConfiguration()
         configuration.save()
