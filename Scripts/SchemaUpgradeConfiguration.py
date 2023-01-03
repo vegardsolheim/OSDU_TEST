@@ -503,7 +503,7 @@ class CreateReferenceValueUpgradeResources(object):
         all_kinds = []
         done_kinds = []
         files = self.__find_configurations()
-        for path in files:
+        for path in sorted(files, key=str.casefold):
             entity = os.path.basename(path)[:-5]  # strip .json
             look_up = Utility.load_json(path)
             is_complex, other_kinds = self.__is_complex_lookup(look_up)
@@ -512,7 +512,7 @@ class CreateReferenceValueUpgradeResources(object):
             if look_up and usage:
                 done_kinds.append(entity)
                 self.__add_one_row(entity, look_up, usage, is_complex)
-        for kind in all_kinds:
+        for kind in sorted(all_kinds, key=str.casefold):
             if kind not in done_kinds:
                 if usage := self.__usage.get(kind):
                     self.__add_one_row(kind, None, usage, False)
