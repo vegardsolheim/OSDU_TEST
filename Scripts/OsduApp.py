@@ -76,10 +76,10 @@ class ProposalSelector(wx.Dialog):
 
     def __init__(self, parent, dialog_type: str):
         self.dialog_type = dialog_type
-        title = 'Proposal Workbook Generation' if dialog_type == self.NEW_TYPE \
+        title = 'New Proposal Workbook Generation' if dialog_type == self.NEW_TYPE \
             else 'Upgrade Proposal Workbook Generation'
-        size = wx.Size(450, 140) if dialog_type == self.NEW_TYPE \
-            else wx.Size(450, 170)
+        size = wx.Size(450, 150) if dialog_type == self.NEW_TYPE \
+            else wx.Size(450, 180)
         super().__init__(parent=parent, title=title,
                          size=size,
                          style=wx.DEFAULT_DIALOG_STYLE | wx.RESIZE_BORDER)
@@ -172,13 +172,13 @@ class ProposalSelector(wx.Dialog):
             self.buttonOk.Disable()
 
     def __validate_version(self) -> bool:
-        old_v = self.entity_name_version.split(':')[-3:]
+        old_v = self.entity_name_version.split('.')[-3:]
         new_v = self.version.split('.')
-        if int(old_v[0]) > int(new_v[0]):
+        if int(old_v[0]) < int(new_v[0]):
             return True
-        elif int(old_v[0]) == int(new_v[0]) and int(old_v[1]) > int(new_v[1]):
+        elif int(old_v[0]) == int(new_v[0]) and int(old_v[1]) < int(new_v[1]):
             return True
-        elif int(old_v[0]) == int(new_v[0]) and int(old_v[1]) == int(new_v[1]) and int(old_v[2]) > int(new_v[2]):
+        elif int(old_v[0]) == int(new_v[0]) and int(old_v[1]) == int(new_v[1]) and int(old_v[2]) < int(new_v[2]):
             return True
         return False
 
