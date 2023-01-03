@@ -966,6 +966,12 @@
     "LastCommitDate": "2021-03-16T11:23:02+01:00"
   },
   {
+    "kind": "reference-data--QualityDataRule:1.1.0",
+    "Key": "QualityDataRule.1.1.0",
+    "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/QualityDataRule.1.1.0.json",
+    "LastCommitDate": "2023-01-03T11:28:05+01:00"
+  },
+  {
     "kind": "reference-data--QuantitativeAccuracyBand:1.0.0",
     "Key": "QuantitativeAccuracyBand.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/QuantitativeAccuracyBand.1.0.0.json",

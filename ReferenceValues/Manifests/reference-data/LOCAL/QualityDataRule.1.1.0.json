@@ -3,7 +3,7 @@
   "ReferenceData": [
     {
       "id": "{{NAMESPACE}}:reference-data--QualityDataRule:If%20the%20well%20status%20indicates%20production%2C%20the%20on-production%20date%20must%20not%20be%20null",
-      "kind": "osdu:wks:reference-data--QualityDataRule:1.0.0",
+      "kind": "osdu:wks:reference-data--QualityDataRule:1.1.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -30,13 +30,13 @@
         "DataRuleStatus": "Preliminary",
         "ExternalRuleID": "5",
         "Code": "If the well status indicates production, the on-production date must not be null",
-        "Source": "Workbook Published/QualityDataRule.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/QualityDataRule.1.1.0.xlsx; commit SHA 0a344d17.",
+        "CommitDate": "2023-01-03T11:28:05+01:00"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data--QualityDataRule:If%20a%20well%20has%20a%20status%20of%20completed%2C%20the%20completion%20date%20must%20not%20be%20null",
-      "kind": "osdu:wks:reference-data--QualityDataRule:1.0.0",
+      "kind": "osdu:wks:reference-data--QualityDataRule:1.1.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -63,13 +63,13 @@
         "DataRuleStatus": "Preliminary",
         "ExternalRuleID": "53",
         "Code": "If a well has a status of completed, the completion date must not be null",
-        "Source": "Workbook Published/QualityDataRule.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/QualityDataRule.1.1.0.xlsx; commit SHA 0a344d17.",
+        "CommitDate": "2023-01-03T11:28:05+01:00"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data--QualityDataRule:The%20geopolitical%20context%20for%20a%20facility%20must%20not%20be%20null.",
-      "kind": "osdu:wks:reference-data--QualityDataRule:1.0.0",
+      "kind": "osdu:wks:reference-data--QualityDataRule:1.1.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -96,13 +96,13 @@
         "DataRuleStatus": "Preliminary",
         "ExternalRuleID": "60",
         "Code": "The geopolitical context for a facility must not be null.",
-        "Source": "Workbook Published/QualityDataRule.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/QualityDataRule.1.1.0.xlsx; commit SHA 0a344d17.",
+        "CommitDate": "2023-01-03T11:28:05+01:00"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data--QualityDataRule:Total%20Depth%20must%20be%20a%20positive%20number%20greater%20than%20zero%20and%20less%20than%2050%2C000%20feet%20or%2015240%20meters.",
-      "kind": "osdu:wks:reference-data--QualityDataRule:1.0.0",
+      "kind": "osdu:wks:reference-data--QualityDataRule:1.1.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -129,13 +129,13 @@
         "DataRuleStatus": "Preliminary",
         "ExternalRuleID": "66",
         "Code": "Total Depth must be a positive number greater than zero and less than 50,000 feet or 15240 meters. ",
-        "Source": "Workbook Published/QualityDataRule.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/QualityDataRule.1.1.0.xlsx; commit SHA 0a344d17.",
+        "CommitDate": "2023-01-03T11:28:05+01:00"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data--QualityDataRule:The%20drilling%20floor%20elevation%20for%20an%20offshore%20well%20should%20be%20between%201%20and%2040%20m.",
-      "kind": "osdu:wks:reference-data--QualityDataRule:1.0.0",
+      "kind": "osdu:wks:reference-data--QualityDataRule:1.1.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -162,13 +162,13 @@
         "DataRuleStatus": "Preliminary",
         "ExternalRuleID": "76",
         "Code": "The drilling floor elevation for an offshore well should be between 1 and 40 m.",
-        "Source": "Workbook Published/QualityDataRule.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/QualityDataRule.1.1.0.xlsx; commit SHA 0a344d17.",
+        "CommitDate": "2023-01-03T11:28:05+01:00"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data--QualityDataRule:PPDM",
-      "kind": "osdu:wks:reference-data--QualityDataRule:1.0.0",
+      "kind": "osdu:wks:reference-data--QualityDataRule:1.1.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -194,13 +194,13 @@
         "DataRuleStatement": "VerticalMeasurement for a wellbore must be less than 3000 meters if OperatingEnvironment indicates onshore and VerticalMeasurementType is Derrick Floor, Kelly Bushing, or Rotary Table",
         "DataRuleStatus": "Preliminary",
         "Code": "PPDM",
-        "Source": "Workbook Published/QualityDataRule.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/QualityDataRule.1.1.0.xlsx; commit SHA 0a344d17.",
+        "CommitDate": "2023-01-03T11:28:05+01:00"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data--QualityDataRule:The%20basin%20name%20or%20code%20for%20a%20well%20should%20not%20be%20null.",
-      "kind": "osdu:wks:reference-data--QualityDataRule:1.0.0",
+      "kind": "osdu:wks:reference-data--QualityDataRule:1.1.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -227,13 +227,13 @@
         "DataRuleStatus": "Preliminary",
         "ExternalRuleID": "92",
         "Code": "The basin name or code for a well should not be null.",
-        "Source": "Workbook Published/QualityDataRule.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/QualityDataRule.1.1.0.xlsx; commit SHA 0a344d17.",
+        "CommitDate": "2023-01-03T11:28:05+01:00"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data--QualityDataRule:The%20ground%20elevation%20must%20be%20less%20than%20the%20kelly%20bushing%20elevation%20%28KB%29.",
-      "kind": "osdu:wks:reference-data--QualityDataRule:1.0.0",
+      "kind": "osdu:wks:reference-data--QualityDataRule:1.1.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -260,13 +260,13 @@
         "DataRuleStatus": "Preliminary",
         "ExternalRuleID": "95",
         "Code": "The ground elevation must be less than the kelly bushing elevation (KB).",
-        "Source": "Workbook Published/QualityDataRule.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/QualityDataRule.1.1.0.xlsx; commit SHA 0a344d17.",
+        "CommitDate": "2023-01-03T11:28:05+01:00"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data--QualityDataRule:Ground%20elevation%20should%20be%20less%20than%202000%20m.%20Remark:%20Make%20it%20a%20bigger%20number%2C%20to%20be%20on%20the%20safe%20side",
-      "kind": "osdu:wks:reference-data--QualityDataRule:1.0.0",
+      "kind": "osdu:wks:reference-data--QualityDataRule:1.1.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -293,13 +293,13 @@
         "DataRuleStatus": "Preliminary",
         "ExternalRuleID": "100",
         "Code": "Ground elevation should be less than 2000 m. Remark: Make it a bigger number, to be on the safe side",
-        "Source": "Workbook Published/QualityDataRule.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/QualityDataRule.1.1.0.xlsx; commit SHA 0a344d17.",
+        "CommitDate": "2023-01-03T11:28:05+01:00"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data--QualityDataRule:Well%20location%20type%20should%20not%20be%20null.%20Remark:%20with%20enum%20%3D%20INFORMATION",
-      "kind": "osdu:wks:reference-data--QualityDataRule:1.0.0",
+      "kind": "osdu:wks:reference-data--QualityDataRule:1.1.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -326,13 +326,13 @@
         "DataRuleStatus": "Preliminary",
         "ExternalRuleID": "117",
         "Code": "Well location type should not be null. Remark: with enum = INFORMATION",
-        "Source": "Workbook Published/QualityDataRule.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/QualityDataRule.1.1.0.xlsx; commit SHA 0a344d17.",
+        "CommitDate": "2023-01-03T11:28:05+01:00"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data--QualityDataRule:Well%20profile%20type%20should%20not%20be%20null.%20Remark:%20with%20enum%20%3D%20INFORMATION",
-      "kind": "osdu:wks:reference-data--QualityDataRule:1.0.0",
+      "kind": "osdu:wks:reference-data--QualityDataRule:1.1.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -359,13 +359,13 @@
         "DataRuleStatus": "Preliminary",
         "ExternalRuleID": "127",
         "Code": "Well profile type should not be null. Remark: with enum = INFORMATION",
-        "Source": "Workbook Published/QualityDataRule.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/QualityDataRule.1.1.0.xlsx; commit SHA 0a344d17.",
+        "CommitDate": "2023-01-03T11:28:05+01:00"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data--QualityDataRule:The%20well%20spud%20date%20should%20be%20later%20than%20year%201900.",
-      "kind": "osdu:wks:reference-data--QualityDataRule:1.0.0",
+      "kind": "osdu:wks:reference-data--QualityDataRule:1.1.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -392,13 +392,13 @@
         "DataRuleStatus": "Preliminary",
         "ExternalRuleID": "145",
         "Code": "The well spud date should be later than year 1900.",
-        "Source": "Workbook Published/QualityDataRule.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/QualityDataRule.1.1.0.xlsx; commit SHA 0a344d17.",
+        "CommitDate": "2023-01-03T11:28:05+01:00"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data--QualityDataRule:Spud%20date%20must%20be%20less%20than%20current%20date",
-      "kind": "osdu:wks:reference-data--QualityDataRule:1.0.0",
+      "kind": "osdu:wks:reference-data--QualityDataRule:1.1.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -425,13 +425,13 @@
         "DataRuleStatus": "Preliminary",
         "ExternalRuleID": "146",
         "Code": "Spud date must be less than current date",
-        "Source": "Workbook Published/QualityDataRule.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/QualityDataRule.1.1.0.xlsx; commit SHA 0a344d17.",
+        "CommitDate": "2023-01-03T11:28:05+01:00"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data--QualityDataRule:Spud%20date%20must%20be%20less%20than%20rig%20release%20date.",
-      "kind": "osdu:wks:reference-data--QualityDataRule:1.0.0",
+      "kind": "osdu:wks:reference-data--QualityDataRule:1.1.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -458,13 +458,13 @@
         "DataRuleStatus": "Preliminary",
         "ExternalRuleID": "151",
         "Code": "Spud date must be less than rig release date.",
-        "Source": "Workbook Published/QualityDataRule.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/QualityDataRule.1.1.0.xlsx; commit SHA 0a344d17.",
+        "CommitDate": "2023-01-03T11:28:05+01:00"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data--QualityDataRule:Well%20final%20drill%20date%20should%20be%20greater%20than%201900",
-      "kind": "osdu:wks:reference-data--QualityDataRule:1.0.0",
+      "kind": "osdu:wks:reference-data--QualityDataRule:1.1.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -491,13 +491,13 @@
         "DataRuleStatus": "Preliminary",
         "ExternalRuleID": "183",
         "Code": "Well final drill date should be greater than 1900",
-        "Source": "Workbook Published/QualityDataRule.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/QualityDataRule.1.1.0.xlsx; commit SHA 0a344d17.",
+        "CommitDate": "2023-01-03T11:28:05+01:00"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data--QualityDataRule:Well%20name%20should%20not%20be%20null",
-      "kind": "osdu:wks:reference-data--QualityDataRule:1.0.0",
+      "kind": "osdu:wks:reference-data--QualityDataRule:1.1.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -524,13 +524,13 @@
         "DataRuleStatus": "Preliminary",
         "ExternalRuleID": "188",
         "Code": "Well name should not be null",
-        "Source": "Workbook Published/QualityDataRule.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/QualityDataRule.1.1.0.xlsx; commit SHA 0a344d17.",
+        "CommitDate": "2023-01-03T11:28:05+01:00"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data--QualityDataRule:The%20name%20of%20the%20company%20that%20conducted%20a%20seismic%20survey%20should%20not%20be%20null",
-      "kind": "osdu:wks:reference-data--QualityDataRule:1.0.0",
+      "kind": "osdu:wks:reference-data--QualityDataRule:1.1.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -557,13 +557,13 @@
         "DataRuleStatus": "Preliminary",
         "ExternalRuleID": "27",
         "Code": "The name of the company that conducted a seismic survey should not be null",
-        "Source": "Workbook Published/QualityDataRule.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/QualityDataRule.1.1.0.xlsx; commit SHA 0a344d17.",
+        "CommitDate": "2023-01-03T11:28:05+01:00"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data--QualityDataRule:The%20seismic%20survey%20client%20company%20should%20not%20be%20null",
-      "kind": "osdu:wks:reference-data--QualityDataRule:1.0.0",
+      "kind": "osdu:wks:reference-data--QualityDataRule:1.1.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -590,13 +590,13 @@
         "DataRuleStatus": "Preliminary",
         "ExternalRuleID": "28",
         "Code": "The seismic survey client company should not be null",
-        "Source": "Workbook Published/QualityDataRule.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/QualityDataRule.1.1.0.xlsx; commit SHA 0a344d17.",
+        "CommitDate": "2023-01-03T11:28:05+01:00"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data--QualityDataRule:Seismic%20acquisition%20start%20date%20is%20less%20than%20completed%20date",
-      "kind": "osdu:wks:reference-data--QualityDataRule:1.0.0",
+      "kind": "osdu:wks:reference-data--QualityDataRule:1.1.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -623,13 +623,13 @@
         "DataRuleStatus": "Preliminary",
         "ExternalRuleID": "904",
         "Code": "Seismic acquisition start date is less than completed date",
-        "Source": "Workbook Published/QualityDataRule.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/QualityDataRule.1.1.0.xlsx; commit SHA 0a344d17.",
+        "CommitDate": "2023-01-03T11:28:05+01:00"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data--QualityDataRule:For%20a%20group%20of%20seismic%20points%2C%20the%20datum%20to%20which%20the%20elevations%20or%20depths%20have%20been%20referenced%20should%20be%20recorded.",
-      "kind": "osdu:wks:reference-data--QualityDataRule:1.0.0",
+      "kind": "osdu:wks:reference-data--QualityDataRule:1.1.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -656,13 +656,13 @@
         "DataRuleStatus": "Preliminary",
         "ExternalRuleID": "1852",
         "Code": "For a group of seismic points, the datum to which the elevations or depths have been referenced should be recorded.",
-        "Source": "Workbook Published/QualityDataRule.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/QualityDataRule.1.1.0.xlsx; commit SHA 0a344d17.",
+        "CommitDate": "2023-01-03T11:28:05+01:00"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data--QualityDataRule:In%20defining%20a%20seismic%20bin%20grid%20each%20corner%20must%20have%20a%20latitude%20and%20a%20longitude",
-      "kind": "osdu:wks:reference-data--QualityDataRule:1.0.0",
+      "kind": "osdu:wks:reference-data--QualityDataRule:1.1.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -689,13 +689,13 @@
         "DataRuleStatus": "Preliminary",
         "ExternalRuleID": "2357",
         "Code": "In defining a seismic bin grid each corner must have a latitude and a longitude",
-        "Source": "Workbook Published/QualityDataRule.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/QualityDataRule.1.1.0.xlsx; commit SHA 0a344d17.",
+        "CommitDate": "2023-01-03T11:28:05+01:00"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data--QualityDataRule:The%20end%20time%20of%20a%20seismic%20activity%20must%20have%20the%20time%20zone.",
-      "kind": "osdu:wks:reference-data--QualityDataRule:1.0.0",
+      "kind": "osdu:wks:reference-data--QualityDataRule:1.1.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -722,13 +722,13 @@
         "DataRuleStatus": "Preliminary",
         "ExternalRuleID": "2421",
         "Code": "The end time of a seismic activity must have the time zone.",
-        "Source": "Workbook Published/QualityDataRule.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/QualityDataRule.1.1.0.xlsx; commit SHA 0a344d17.",
+        "CommitDate": "2023-01-03T11:28:05+01:00"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data--QualityDataRule:The%20inline%20minimum%20number%20for%20a%20seismic%20bin%20grid%20is%20less%20than%20the%20inline%20maximum%20number",
-      "kind": "osdu:wks:reference-data--QualityDataRule:1.0.0",
+      "kind": "osdu:wks:reference-data--QualityDataRule:1.1.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -755,13 +755,13 @@
         "DataRuleStatus": "Preliminary",
         "ExternalRuleID": "2618",
         "Code": "The inline minimum number for a seismic bin grid is less than the inline maximum number",
-        "Source": "Workbook Published/QualityDataRule.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/QualityDataRule.1.1.0.xlsx; commit SHA 0a344d17.",
+        "CommitDate": "2023-01-03T11:28:05+01:00"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data--QualityDataRule:A%20seismic%20bin%20grid%20angle%20of%20rotation%20is%20less%20than%20360%20degrees.",
-      "kind": "osdu:wks:reference-data--QualityDataRule:1.0.0",
+      "kind": "osdu:wks:reference-data--QualityDataRule:1.1.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -788,8 +788,8 @@
         "DataRuleStatus": "Preliminary",
         "ExternalRuleID": "3052",
         "Code": "A seismic bin grid angle of rotation is less than 360 degrees.",
-        "Source": "Workbook Published/QualityDataRule.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/QualityDataRule.1.1.0.xlsx; commit SHA 0a344d17.",
+        "CommitDate": "2023-01-03T11:28:05+01:00"
       }
     }
   ]
