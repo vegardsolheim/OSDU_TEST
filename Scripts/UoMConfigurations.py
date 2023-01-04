@@ -5,63 +5,18 @@ import urllib.parse
 import pathlib
 import openpyxl
 import os
-import json
+import warnings
 from git import Repo
 from typing import Union, Tuple
 from openpyxl.worksheet.worksheet import Worksheet
-from ReferenceValues.Resources.OSDU.UnitOfMeasureConfiguration.UnitOfMeasureConfigurationData \
-    import UnitOfMeasureConfigurationData, Configuration, AbstractPropertyType
 from Scripts.Constants import Constants
-
-
-class Utility(object):
-    EPSILON = 1e-07
-    ROOT = os.path.dirname(
-        os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))))
-    REL_PATH = ['ReferenceValues', 'Resources', 'OSDU', 'UnitOfMeasureConfiguration']
-    ENERGISTICS_MAPPING_PATH = ['ReferenceValues', 'Resources', 'Energistics', 'EnergisticsMappings', 'UoM-Mappings']
-    UTF8 = 'utf-8'
-
-    @staticmethod
-    def load_json(file_path: str) -> Union[dict, list, None]:
-        result = None
-        if os.path.isfile(file_path):
-            with open(file_path, "r", encoding=Utility.UTF8) as text_file:
-                result = json.load(text_file)
-        return result
-
-    @staticmethod
-    def save_json(path, records, sort_keys=False):
-        """Save a JSON schema to a file given as path"""
-        os.makedirs(os.path.dirname(path), exist_ok=True)
-        with open(path, "w", encoding=Utility.UTF8) as text_file:
-            json.dump(records, text_file, sort_keys=sort_keys, indent=2)
-
-    @staticmethod
-    def manifest_record(identity: str, data: UnitOfMeasureConfigurationData, source: str, date: datetime.datetime):
-        records = Cleaner.clean_nones(data.to_dict())
-        records['Source'] = source
-        records['CommitDate'] = date.isoformat()
-        return {
-            'id': '{{NAMESPACE}}:reference-data--UnitOfMeasureConfiguration:' + urllib.parse.quote(identity, safe=':'),
-            'kind': 'osdu:wks:reference-data--UnitOfMeasureConfiguration:1.0.0',
-            'acl': {'owners': ['{{DATA_OWNERS_GROUP}}'], 'viewers': ['{{DATA_VIEWERS_GROUP}}']},
-            'legal': {'legaltags': ['{{LEGAL_TAG}}'], 'otherRelevantDataCountries': ['{{ISO_3166_ALPHA_2_CODE}}']},
-            'data': records,
-        }
-
-    @staticmethod
-    def almost_equal(x: float, y: float, epsilon=EPSILON) -> bool:
-        rel_diff = abs(x - y) / (1.0 + 0.5 * (abs(x) + abs(y)))
-        if epsilon == 0:
-            return rel_diff == 0
-        else:
-            return rel_diff < epsilon
+from Scripts.Utility import Utility
+from Scripts.UnitOfMeasureConfigurationData import UnitOfMeasureConfigurationData, Configuration, AbstractPropertyType
 
 
 class GitRepo(object):
     def __init__(self):
-        self.repo = Repo(path=Utility.ROOT)
+        self.repo = Repo(path=Constants.SCHEMA_ROOT)
 
     def last_commit(self, path: str) -> Tuple[str, datetime.datetime]:
         commits = self.repo.iter_commits(paths=path)
@@ -98,7 +53,7 @@ class UoM(object):
 
     def __init__(self):
         self.mappings = AllEnergisticsMaps()
-        directory = os.path.join(Utility.ROOT, 'ReferenceValues', 'Manifests', 'reference-data', 'OPEN')
+        directory = os.path.join(Constants.SCHEMA_ROOT, 'ReferenceValues', 'Manifests', 'reference-data', 'OPEN')
         records = Utility.load_json(os.path.join(directory, 'UnitQuantity.1.0.0.json')).get('ReferenceData', [])
         self.unit_quantity = self.__create_dictionary(records)
         records = Utility.load_json(os.path.join(directory, 'UnitOfMeasure.1.0.0.json')).get('ReferenceData', [])
@@ -111,8 +66,7 @@ class UoM(object):
         the_dict = {}
         for uq in records:
             data = uq.get('data', {})
-            code = data.get('Code')
-            if code:
+            if code := data.get('Code'):
                 rid = uq.get('id')
                 the_dict[code] = data
                 the_dict[code]['id'] = rid
@@ -135,16 +89,16 @@ class UoM(object):
         uom = self.unit_of_measure[code]
         msg = []
         if o_code not in self.unit_of_measure:
-            msg.append("'{}' mapped to Energistics '{}'".format(o_code, code))
+            msg.append(f"'{o_code}' mapped to Energistics '{code}'")
         ea = Utility.almost_equal(float(uom['CoefficientA']), float(a))
         if not ea:
-            msg.append('a-coefficient Energistics:{} XOM:{}'.format(uom['CoefficientA'], a))
+            msg.append(f"a-coefficient Energistics:{uom['CoefficientA']} XOM:{a}")
         eb = Utility.almost_equal(float(uom['CoefficientB']), float(b))
         if not eb:
-            msg.append('b-coefficient Energistics:{} XOM:{}'.format(uom['CoefficientB'], b))
+            msg.append(f"b-coefficient Energistics:{uom['CoefficientB']} XOM:{b}")
         ec = Utility.almost_equal(float(uom['CoefficientC']), float(c))
         if not ec:
-            msg.append('c-coefficient Energistics:{} XOM:{}'.format(uom['CoefficientC'], c))
+            msg.append(f"c-coefficient Energistics:{uom['CoefficientC']} XOM:{c}")
         ed = float(uom['CoefficientD']) == float(d)
         if not eb and not ec and c != 0:
             # try ratio
@@ -161,17 +115,19 @@ class UoM(object):
 
 
 class AllEnergisticsMaps(object):
+    ENERGISTICS_MAPPING_PATH = [Constants.REFERENCE_VALUES, Constants.REFERENCE_VALUES_RESOURCES,
+                                'Energistics', 'EnergisticsMappings', 'UoM-Mappings']
     PRINT_OUTS = False
 
     def __init__(self):
         self.__simple_mappings = {}
         self.__all_mappings = {}
         files = ['EPSG', 'OpenSpirit', 'POSC', 'RP66_V1', 'RP66_V2']
-        folder_path = os.path.join(Utility.ROOT, *Utility.ENERGISTICS_MAPPING_PATH)
+        folder_path = os.path.join(Constants.SCHEMA_ROOT, *self.ENERGISTICS_MAPPING_PATH)
         all_states = []
         warnings = []
         for file in files:
-            js = Utility.load_json(os.path.join(folder_path, file + '.json'))
+            js = Utility.load_json(os.path.join(folder_path, f'{file}.json'))
             for item in js.get('unitMappingSet', {}).get('unitMap', []):
                 m_from = item.get('mapsFrom')
                 m_to = item.get('mapsTo')
@@ -187,13 +143,14 @@ class AllEnergisticsMaps(object):
                     elif m_to != self.__simple_mappings[m_from] and m_from not in warnings:
                         warnings.append(m_from)
         if warnings and AllEnergisticsMaps.PRINT_OUTS:
-            print('{} ambiguous mappings:'.format(len(warnings)))
+            print(f'{len(warnings)} ambiguous mappings:')
             for warning in warnings:
                 for mapping in self.__all_mappings[warning]:
-                    print('"{}" --> "{}" {} {}'.format(warning, mapping['mapsTo'], mapping['namespace'],
-                                                       mapping['state']))
+                    print(
+                        f""""{warning}" --> "{mapping['mapsTo']}" {mapping['namespace']} {mapping['state']}"""
+                    )
         if AllEnergisticsMaps.PRINT_OUTS:
-            print('{}{}'.format('Accepted mapping qualities: ', ', '.join(all_states)))
+            print(f"Accepted mapping qualities: {', '.join(all_states)}")
 
     def look_up(self, symbol: str, namespace: str) -> Union[str, None]:
         if symbol in self.__simple_mappings:
@@ -204,24 +161,25 @@ class AllEnergisticsMaps(object):
 
 
 class RootConfiguration(object):
-    REFERENCE_DATA = 'ReferenceData'
+    REL_PATH = [Constants.REFERENCE_VALUES, Constants.REFERENCE_VALUES_RESOURCES,
+                'OSDU', 'UnitOfMeasureConfiguration']
     MANIFEST = {
         "kind": "osdu:wks:Manifest:1.0.0",
-        REFERENCE_DATA: []
+        Constants.MANIFEST_REF_DATA: []
     }
-    SYS_ID = 'id'
     DATA_SOURCE = 'Source'
     DATA_SOURCE_FMT = 'Workbook {}; commit SHA {}.'
     COMMIT_DATE = 'CommitDate'
 
     def __init__(self, path: str, uom: UoM):
+        warnings.filterwarnings('ignore', category=UserWarning, module='openpyxl')
         self.path = path
         self.repo = GitRepo()
         self.configurations = {}
         self.uom = uom
         self.wb = openpyxl.load_workbook(filename=path, data_only=True)
         fn = os.path.basename(path)
-        self.publication = pathlib.Path(os.path.join(*Utility.REL_PATH, fn)).as_posix()
+        self.publication = pathlib.Path(os.path.join(*RootConfiguration.REL_PATH, fn)).as_posix()
         sha, self.commit = self.repo.last_commit(self.publication)
         self.source = self.DATA_SOURCE_FMT.format(self.publication, sha)
 
@@ -229,15 +187,15 @@ class RootConfiguration(object):
         pty = self.uom.property_type.get(name)
         if pty is not None:
             pty_name = pty['Name']
-            pty_id = pty[self.SYS_ID]
+            pty_id = pty[Constants.SYS_ID]
             cfg.property_type = AbstractPropertyType(name=pty_name, property_type_id=f'{pty_id}:')
             return True
         return False
 
     def _save_manifest(self, records: list):
         manifest = copy.deepcopy(self.MANIFEST)
-        manifest[self.REFERENCE_DATA] = records
-        Utility.save_json(self.get_path(), manifest, sort_keys=False)
+        manifest[Constants.MANIFEST_REF_DATA] = records
+        Utility.save_json(manifest, self.get_path(), sort_keys=False)
 
     def get_path(self) -> str:
         return self.path.replace('.xlsx', '.json')
@@ -274,6 +232,19 @@ class RootConfiguration(object):
                     result.append(record)
         return result
 
+    @staticmethod
+    def manifest_record(identity: str, data: UnitOfMeasureConfigurationData, source: str, date: datetime.datetime):
+        records = Cleaner.clean_nones(data.to_dict())
+        records['Source'] = source
+        records['CommitDate'] = date.isoformat()
+        return {
+            'id': '{{NAMESPACE}}:reference-data--UnitOfMeasureConfiguration:' + urllib.parse.quote(identity, safe=':'),
+            'kind': 'osdu:wks:reference-data--UnitOfMeasureConfiguration:1.0.0',
+            'acl': {'owners': ['{{DATA_OWNERS_GROUP}}'], 'viewers': ['{{DATA_VIEWERS_GROUP}}']},
+            'legal': {'legaltags': ['{{LEGAL_TAG}}'], 'otherRelevantDataCountries': ['{{ISO_3166_ALPHA_2_CODE}}']},
+            'data': records,
+        }
+
 
 class ShellConfiguration(RootConfiguration):
     TBL_NAMES = ['Name (UI UnitQuantity subset)', 'UnitQuantityID(Energistics)', 'DefaultUnitID (Energistics)',
@@ -286,8 +257,8 @@ class ShellConfiguration(RootConfiguration):
     PRINT_OUTS = False
 
     def __init__(self, uom: UoM):
-        self.publication = os.path.join(*Utility.REL_PATH, 'Shell.xlsx')
-        path = os.path.join(Utility.ROOT, self.publication)
+        self.publication = os.path.join(*RootConfiguration.REL_PATH, 'Shell.xlsx')
+        path = os.path.join(Constants.SCHEMA_ROOT, self.publication)
         RootConfiguration.__init__(self, path, uom)
         if self.SHEET_NAME in self.wb:
             sheet = self.wb[self.SHEET_NAME]
@@ -304,8 +275,8 @@ class ShellConfiguration(RootConfiguration):
                                                  configurations=configurations,
                                                  name=name
                                                  )
-        identity = 'Shell-{}'.format(name.replace(' ', ''))
-        records = [Utility.manifest_record(identity, uom_cfg, self.source, self.commit)]
+        identity = f"Shell-{name.replace(' ', '')}"
+        records = [RootConfiguration.manifest_record(identity, uom_cfg, self.source, self.commit)]
         self._save_manifest(records)
 
     def __create_configurations(self):
@@ -327,22 +298,26 @@ class ShellConfiguration(RootConfiguration):
         if len(warnings) <= 0 or not ShellConfiguration.PRINT_OUTS:
             return
         n_warnings = sum(len(values) for values in warnings.values())
-        print('\n{} out of total {} configurations did not succeed.\n'.format(n_warnings, len(self.specification)))
+        print(
+            f'\n{n_warnings} out of total {len(self.specification)} configurations did not succeed.\n'
+        )
         for name, specs in warnings.items():
             for spec in specs:
                 n_qty = spec.get(self.C_UQ)
                 p_uom = self.__look_up_unit_symbol(spec.get(self.C_P_UOM))
                 d_uom = self.__look_up_unit_symbol(spec.get(self.C_DEFAULT)) if spec.get(
                     self.C_DEFAULT) != 'NA' else p_uom
-                print('No match {}: UnitQuantity={} Default={} Preferred={}'.format(
-                    name, spec.get(self.C_UQ), spec.get(self.C_DEFAULT), spec.get(self.C_P_UOM)))
-                print('         {}: UnitQuantity={} Default={} Preferred={}'.format(
-                    name, str(n_qty), str(d_uom), str(p_uom)))
+                print(
+                    f'No match {name}: UnitQuantity={spec.get(self.C_UQ)} Default={spec.get(self.C_DEFAULT)} Preferred={spec.get(self.C_P_UOM)}'
+                )
+                print(
+                    f'         {name}: UnitQuantity={str(n_qty)} Default={str(d_uom)} Preferred={str(p_uom)}'
+                )
 
     def __look_up_unit_symbol(self, symbol: str) -> Union[str, None]:
         found = self.uom.unit_of_measure.get(symbol)
         if found is not None:
-            return found.get(self.SYS_ID)
+            return found.get(Constants.SYS_ID)
         for namespace in self.uom.NAMESPACE_PRIORITY:
             found = self.uom.mappings.look_up(symbol, namespace)
             if found is not None:
@@ -350,14 +325,14 @@ class ShellConfiguration(RootConfiguration):
         return found
 
     def __configuration(self, name: str, qty_name: str, default_uni_id: str, preferred_uno_id):
-        qty_id = self.uom.unit_quantity.get(qty_name, {}).get(self.SYS_ID) + ':'
+        qty_id = f'{self.uom.unit_quantity.get(qty_name, {}).get(Constants.SYS_ID)}:'
         cfg = self.configurations.get(name)
         if cfg is None:
             cfg = Configuration(name=name, unit_quantity_id=qty_id, preferred_unit_i_ds=[])
         pu = cfg.preferred_unit_i_ds
-        pu.append(preferred_uno_id + ':')
+        pu.append(f'{preferred_uno_id}:')
         cfg.preferred_unit_i_ds = pu
-        cfg.default_unit_id = default_uni_id + ':'
+        cfg.default_unit_id = f'{default_uni_id}:'
         if not self._augment_property_type(qty_name, cfg):
             for pty in self.uom.property_type.values():
                 if pty.get('UnitQuantityID', '') == qty_id:
@@ -388,7 +363,7 @@ class ExxonMobilConfiguration(RootConfiguration):
     PRINT_OUTS = False
 
     def __init__(self, uom: UoM):
-        path = os.path.join(Utility.ROOT, *Utility.REL_PATH, 'ExxonMobil.xlsx')
+        path = os.path.join(Constants.SCHEMA_ROOT, *RootConfiguration.REL_PATH, 'ExxonMobil.xlsx')
         RootConfiguration.__init__(self, path, uom)
         required = ['Quantities', 'unitSystems', 'Unit Collections']
         ok = True
@@ -430,8 +405,8 @@ class ExxonMobilConfiguration(RootConfiguration):
                                                      configurations=cfg_s,
                                                      name=us
                                                      )
-            identity = 'ExxonMobil-{}'.format(us)
-            records.append(Utility.manifest_record(identity, uom_cfg, self.source, self.commit))
+            identity = f'ExxonMobil-{us}'
+            records.append(RootConfiguration.manifest_record(identity, uom_cfg, self.source, self.commit))
         return records
 
     def __set_default_units(self, uqs: dict, configurations: list):
@@ -442,7 +417,7 @@ class ExxonMobilConfiguration(RootConfiguration):
                 if unit_sym is not None:
                     unit_id, qty_id, msg = self.__find_unit(unit_sym)
                     if unit_id is not None:
-                        cfg.default_unit_id = unit_id + ':'
+                        cfg.default_unit_id = f'{unit_id}:'
 
     def __report_skipped(self):
         skipped_uc = []
@@ -453,9 +428,12 @@ class ExxonMobilConfiguration(RootConfiguration):
             uni_id, uqt_id, msg = self.__find_unit(uc[self.UC_SYM])
             if name not in self.configurations and name not in skipped_uc:
                 skipped_uc.append(name)
-            uc_us = '"{}" "{}"'.format(name, uc[self.UC_SYM]) \
-                if msg == '' else '"{}" "{}" Reason: {}'.format(name, uc[self.UC_SYM], msg)
-            uni_msg = '"{}","{}"'.format(uc[self.UC_SYM], msg)
+            uc_us = (
+                f'"{name}" "{uc[self.UC_SYM]}"'
+                if msg == ''
+                else f'"{name}" "{uc[self.UC_SYM]}" Reason: {msg}'
+            )
+            uni_msg = f'"{uc[self.UC_SYM]}","{msg}"'
             if uni_id is None and uc_us not in skipped_un:
                 skipped_un.append(uc_us)
             if (uni_id is None and uni_msg not in unit_issues) or \
@@ -467,7 +445,7 @@ class ExxonMobilConfiguration(RootConfiguration):
             print('\nThe following {} unit units did not resolve to an energistics unit:'
                   '\n  {}'.format(len(skipped_un), '\n  '.join(skipped_un)))
         unit_issues.insert(0, '"ExxonMobil Unit Symbol","Problem Description"')
-        path = os.path.join(Utility.ROOT, *Utility.REL_PATH, 'ExxonMobilUnitIssues.csv')
+        path = os.path.join(Constants.SCHEMA_ROOT, *RootConfiguration.REL_PATH, 'ExxonMobilUnitIssues.csv')
         with open(path, "w", encoding='utf-8') as text_file:
             text_file.writelines('\n'.join(unit_issues))
 
@@ -483,31 +461,39 @@ class ExxonMobilConfiguration(RootConfiguration):
     def __configuration(self, name: str, qty_id: str, uni_id: str):
         cfg = self.configurations.get(name)
         if cfg is None:
-            cfg = Configuration(name=name, unit_quantity_id=qty_id + ':',
-                                preferred_unit_i_ds=[])
+            cfg = Configuration(
+                name=name, unit_quantity_id=f'{qty_id}:', preferred_unit_i_ds=[]
+            )
         pu = cfg.preferred_unit_i_ds
-        pu.append(uni_id + ':')
+        pu.append(f'{uni_id}:')
         cfg.preferred_unit_i_ds = pu
         self._augment_property_type(name, cfg)
         self.configurations[name] = cfg
 
     def __find_qty(self, qty: str) -> Union[str, None]:
-        for item in self.qty_and_unit:
-            if item[self.QTY] == qty and item.get(self.QTY_ID, '') != '':
-                return item[self.QTY_ID][self.SYS_ID]
-        return None
+        return next(
+            (
+                item[self.QTY_ID][Constants.SYS_ID]
+                for item in self.qty_and_unit
+                if item[self.QTY] == qty and item.get(self.QTY_ID, '') != ''
+            ),
+            None,
+        )
 
     def __find_unit(self, sym: str) -> Tuple[Union[str, None], Union[str, None], str]:
         msg = 'Unit symbol not found'
         for item in self.qty_and_unit:
             if item[self.USY] == sym:
                 if item.get(self.UNIT_ID, '') != '':
-                    uq_id = item[self.UNIT_ID]['UnitQuantityID'][:-1]
-                    for uq in self.uom.unit_quantity.values():
-                        if sym in uq.get('MemberUnits', []):
-                            uq_id = uq[self.SYS_ID]
-                            break
-                    return item[self.UNIT_ID][self.SYS_ID], uq_id, item[self.MATCH_STATUS]
+                    uq_id = next(
+                        (
+                            uq[Constants.SYS_ID]
+                            for uq in self.uom.unit_quantity.values()
+                            if sym in uq.get('MemberUnits', [])
+                        ),
+                        item[self.UNIT_ID]['UnitQuantityID'][:-1],
+                    )
+                    return item[self.UNIT_ID][Constants.SYS_ID], uq_id, item[self.MATCH_STATUS]
                 else:
                     msg = item[self.MATCH_STATUS]
         return None, None, msg
@@ -532,19 +518,19 @@ class UoMConfigurations(object):
         uom = UoM()
         shl_cfg = ShellConfiguration(uom)
         xom_cfg = ExxonMobilConfiguration(uom)
-        records = Utility.load_json(shl_cfg.get_path()).get(RootConfiguration.REFERENCE_DATA, [])
-        records.extend(Utility.load_json(xom_cfg.get_path()).get(RootConfiguration.REFERENCE_DATA, []))
+        records = Utility.load_json(shl_cfg.get_path()).get(Constants.MANIFEST_REF_DATA, [])
+        records.extend(Utility.load_json(xom_cfg.get_path()).get(Constants.MANIFEST_REF_DATA, []))
         manifest = copy.deepcopy(RootConfiguration.MANIFEST)
-        manifest[RootConfiguration.REFERENCE_DATA] = records
-        path = os.path.join(Utility.ROOT, *self.PATH)
-        Utility.save_json(path, manifest)
+        manifest[Constants.MANIFEST_REF_DATA] = records
+        path = os.path.join(Constants.SCHEMA_ROOT, *self.PATH)
+        Utility.save_json(manifest, path,)
 
     @staticmethod
     def get_commit_date() -> datetime:
-        path = os.path.join(Utility.ROOT, *UoMConfigurations.PATH)
+        path = os.path.join(Constants.SCHEMA_ROOT, *UoMConfigurations.PATH)
         min_dt = datetime.datetime.min.replace(tzinfo=pytz.UTC)
         ref_dt = min_dt
-        for record in Utility.load_json(path).get(RootConfiguration.REFERENCE_DATA, []):
+        for record in Utility.load_json(path).get(Constants.MANIFEST_REF_DATA, []):
             cd = datetime.datetime.fromisoformat(record.get('data', {}).get('CommitDate', min_dt))
             if cd > ref_dt:
                 ref_dt = cd

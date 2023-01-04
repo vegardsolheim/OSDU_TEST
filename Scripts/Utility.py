@@ -10,7 +10,8 @@ from Scripts.Logger import Logger
 
 
 class Utility(object):
-    """Utility methods find, load and write JSON files."""
+    """Utility methods find, load and write JSON files and a lot of other stuff."""
+    EPSILON = 1e-07
 
     @staticmethod
     def find_file(file_name, directory_parts=None, root=os.path.dirname(os.path.abspath(__file__))):
@@ -198,16 +199,6 @@ class Utility(object):
         return True
 
     @staticmethod
-    def read_log_file() -> Tuple[int, int, str]:
-        try:
-            with open(Constants.LOG_FILE_PATH, 'r', encoding=Constants.UTF8) as text_file:
-                content = text_file.readlines()
-            parts = content[0].split('|')
-        except (PermissionError, IndexError):
-            parts = Constants.LAST_PROGRESS_MESSAGE.split('|')
-        counter = int(parts[0])
-        total = int(parts[1])
-        text = '|'.join(parts[2:])
-        return counter, total, text
-
-
+    def almost_equal(x: float, y: float, epsilon: float = EPSILON) -> bool:
+        rel_diff = abs(x - y) / (1.0 + 0.5 * (abs(x) + abs(y)))
+        return rel_diff == 0 if epsilon == 0 else rel_diff < epsilon

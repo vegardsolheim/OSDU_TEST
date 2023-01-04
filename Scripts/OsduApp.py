@@ -1,10 +1,10 @@
+import argparse
+
 import wx
 import os
 import re
 import git
 import datetime
-import threading
-from time import sleep
 from tzlocal import get_localzone
 from git import GitCommandError
 from typing import Tuple, Union
@@ -25,7 +25,7 @@ from Scripts.GenerateProposedReferenceValueWorkbooks import GenerateProposedRefe
 from Scripts.ReferenceDataOrphanCheck import ReferenceDataOrphanCheck
 from Scripts.SchemaUpgradeConfiguration import SchemaUpgradeConfiguration, SchemaUpgradeReferenceCatalog
 from Scripts.SchemaUpgradeConfigurationTester import SchemaUpgradeTester
-from Scripts.ManifestGeneratorRunner import ManifestGeneratorRunner
+from Scripts.ManifestGenerator import ManifestGenerator
 
 
 class PairedRepos(object):
@@ -117,7 +117,7 @@ class ProposalSelector(wx.Dialog):
         bs1 = wx.BoxSizer(wx.HORIZONTAL)
         bs1.Add(label_et, 1, wx.EXPAND | wx.ALL, 5)
         self.env_txt_ctrl = wx.TextCtrl(self.panel, id=-1, value=self.entity_name_version, pos=wx.DefaultPosition,
-                                          style=wx.TE_DONTWRAP | wx.SUNKEN_BORDER | wx.TE_RICH)
+                                        style=wx.TE_DONTWRAP | wx.SUNKEN_BORDER | wx.TE_RICH)
         self.env_txt_ctrl.Bind(wx.EVT_TEXT, self.__on_text_edit)
         bs1.Add(self.env_txt_ctrl, 2, wx.EXPAND | wx.ALL, 5)
         panel_sizer.Add(bs1, flag=wx.EXPAND | wx.LEFT | wx.RIGHT, border=5)
@@ -134,7 +134,7 @@ class ProposalSelector(wx.Dialog):
 
         self.sizer.Add(self.panel, border=5, flag=wx.EXPAND | wx.ALIGN_LEFT | wx.ALL)
         self.panel.SetSizer(panel_sizer)
-        self.sizer.Add(self.sizerB, border=5, flag= wx.ALIGN_RIGHT | wx.ALL) # wx.EXPAND |
+        self.sizer.Add(self.sizerB, border=5, flag=wx.ALIGN_RIGHT | wx.ALL)  # wx.EXPAND |
         self.SetSizer(self.sizer)
         self.__validate()
 
@@ -194,13 +194,11 @@ class ProposalSelector(wx.Dialog):
         return key in EntityDependencies.ENTITY_DEPENDENCIES.keys()
 
 
-
 class OsduApp(wx.Frame):
     ARGUMENTS = None
 
     def __init__(self):
-        self.__runner = None
-        self.__runner_thread = None
+        self.__start_date = datetime.datetime.now(datetime.timezone.utc)
         self.__override_manifest_generator_option = None
         self.__last_generator_message = ''
         self.__manifest_generator_options = None
@@ -335,100 +333,103 @@ class OsduApp(wx.Frame):
 
     def __setup_function_menu(self, menu_bar: wx.MenuBar):
         functions_menu = wx.Menu()
-        m_widget = functions_menu.Append(wx.ID_ANY, 'Report Orphan Types',
-                                         'Report types, which are not referred to by any other type.'
-                                         'Unused reference-data types are considered real orphans.')
+        label = 'Report Orphan Types'
+        help = 'Report types, which are not referred to by any other type. ' \
+               'Unused reference-data types are considered real orphans.'
+        m_widget = functions_menu.Append(wx.ID_ANY, label, help)
         self.__populate_widget_function_lookup(m_widget, self.__on_report_orphans,
-                                               'Entity Types, which are not referred to by other types:\n')
-        m_widget = functions_menu.Append(wx.ID_ANY, 'Analyse and report reference values schemas/workbooks/manifests',
-                                         'Report types, which do not have schema and workbook and manifest.'
-                                         'Also report duplicate workbook and manifest files (Authoring/Published).')
+                                               f'Function "{label}"\n{help}')
+        label = 'Analyse and report reference values schemas/workbooks/manifests'
+        help = 'Report types, which do not have schema and/or  reference-value workbook and/or manifest. ' \
+               'Also report duplicate workbook and manifest files (Authoring/Published or FIXED/OPEN/LOCAL/Missing).'
+        m_widget = functions_menu.Append(wx.ID_ANY, label, help)
         self.__populate_widget_function_lookup(m_widget, self.__report_reference_value_problems,
-                                               'Report types, which do not have schema and workbook and manifest.\n'
-                                               'Also report duplicate workbook and manifest files '
-                                               '(Authoring/Published or FIXED/OPEN/LOCAL/Missing).\n')
-        m_widget = functions_menu.Append(wx.ID_ANY, 'Validate Internal &Links',
-                                         'Look for broken hyperlinks in the repository.\n')
+                                               f'Function "{label}"\n{help}')
+        label = 'Validate Internal Links'
+        help = 'Look for broken hyperlinks in the repository.'
+        m_widget = functions_menu.Append(wx.ID_ANY, label, help)
         self.__populate_widget_function_lookup(m_widget, ValidateInternalLinks().validate,
-                                               'Validate internal Hyperlinks: ')
-        m_widget = functions_menu.Append(wx.ID_ANY, 'Refresh Usage Guide and Glossary, validate Hyperlinks',
-                                         'Refresh Usage Guide chapter numbering, update Glossary and index, '
-                                         'look for broken hyperlinks in the repository.\n')
+                                               f'Function "{label}"\n{help}')
+        label = 'Refresh Usage Guide and Glossary, validate Hyperlinks'
+        help = 'Refresh Usage Guide chapter numbering, update Glossary and index, ' \
+               'look for broken hyperlinks in the repository.'
+        m_widget = functions_menu.Append(wx.ID_ANY, label, help)
         self.__populate_widget_function_lookup(m_widget, self.__usage_guide_glossary_validate_hyperlinks,
-                                               'Usage Guide, Glossary: ')
+                                               f'Function "{label}"\n{help}')
         functions_menu.AppendSeparator()
-        m_widget = functions_menu.Append(wx.ID_ANY, 'Create Reference Value workbooks for new '
-                                                    'reference-data Schemas')
+        label = 'Create Reference Value workbooks for new reference-data schemas'
+        help = 'Create empty Reference Value workbooks for new reference-data schemas ' \
+               'with schema properties as sheet columns.'
+        m_widget = functions_menu.Append(wx.ID_ANY, label, help)
         self.__populate_widget_function_lookup(m_widget, self.__create_missing_reference_value_workbooks,
-                                               'Creating missing Excel workbooks in the reference-values repos.\n')
+                                               f'Function "{label}"\n{help}')
         functions_menu.AppendSeparator()
-        m_widget = functions_menu.Append(wx.ID_ANY, 'Create Remote Branch Report',
-                                         'Create Remote Branch Report.\n')
+        label = 'Create Remote Branch Report'
+        help = 'Create Remote Branch Report to identify stale branches.'
+        m_widget = functions_menu.Append(wx.ID_ANY, label, help)
         self.__populate_widget_function_lookup(m_widget, self.__branch_report,
-                                               'Creating a status report about the remote branches.\n')
+                                               f'Function "{label}"\n{help}')
         menu_bar.Append(functions_menu, "&Functions")
 
     def __setup_proposal_options(self, menu_bar):
         options = wx.Menu()
-        m_widget = options.Append(wx.ID_ANY, 'Create new proposal',
-                                  'Create a new proposal workbook.\n')
+        label = 'Create new proposal'
+        help = 'Create a new proposal workbook by specifying group-type and EntityType version ' \
+               '(file name format EntityType.1.0.0).'
+        m_widget = options.Append(wx.ID_ANY, label, help)
         self.__populate_widget_function_lookup(m_widget, self.__new_proposal,
-                                               'Creating a new proposal workbook.\n')
-        m_widget = options.Append(wx.ID_ANY, 'Create new version proposal from an existing schema',
-                                  'Create a new proposal workbook for an existing schema.\n')
+                                               f'Proposals menu "{label}"\n{help}')
+        label = 'Create new version proposal from an existing schema'
+        help = 'Create a new, incremental proposal workbook version for an existing schema version.'
+        m_widget = options.Append(wx.ID_ANY, label, help)
         self.__populate_widget_function_lookup(m_widget, self.__update_proposal,
-                                               'New version proposal workbook.\n')
+                                               f'Proposals menu "{label}"\n{help}')
         menu_bar.Append(options, "&Proposals")
 
     def __setup_manifest_generator_options(self, menu_bar) -> dict:
         options = wx.Menu()
-        m_widget = options.Append(wx.ID_ANY, 'Force re-parsing of all workbooks',
-                                  'Independent of the last modification dates, re-parse the '
-                                  'reference value workbooks to generate the manifests.',
-                                  kind=wx.ITEM_CHECK)
+        label = 'Force re-parsing of all workbooks (toggle)'
+        help = 'Independent of the last modification dates, re-parse the ' \
+               'reference value workbooks to generate the manifests if checked; else skip parsing.'
+        m_widget = options.Append(wx.ID_ANY, label, help, kind=wx.ITEM_CHECK)
         options.Check(m_widget.Id, False)
         result = {'Reparse': m_widget.Id}
         self.__populate_widget_function_lookup(m_widget, self.__generator_options,
-                                               'Force re-parsing of all workbooks.\n')
-        m_widget = options.Append(wx.ID_ANY, 'Run integrity tests on generated manifests',
-                                  'Check manifests for referential integrity and record sequence.',
-                                  kind=wx.ITEM_CHECK)
+                                               f'Manifest Generation option "{label}"\n{help}')
+        label = 'Run integrity tests on generated manifests (toggle)'
+        help = 'If checked, check manifests for referential integrity and record sequence. This is time consuming.'
+        m_widget = options.Append(wx.ID_ANY, label, help, kind=wx.ITEM_CHECK)
         options.Check(m_widget.Id, False)
         result['IntegrityTest'] = m_widget.Id
         self.__populate_widget_function_lookup(m_widget, self.__generator_options,
-                                               'Run integrity tests on manifests.\n')
+                                               f'Manifest Generation option "{label}"\n{help}')
         options.AppendSeparator()
         options.AppendSeparator()
-        m_widget = options.Append(wx.ID_ANY, 'Compare against Community Repo',
-                                  'Check manifests against Community Repository and '
-                                  'compute changed, added and dropped records (the latter are clearly undesirable).')
+        label = 'Compare against Community Repo'
+        help = 'Check manifests against Community Repository and ' \
+               'compute changed, added and dropped records (the latter are clearly undesirable).'
+        m_widget = options.Append(wx.ID_ANY, label, help)
         result['CommunityCompare'] = m_widget.Id
         self.__populate_widget_function_lookup(m_widget, self.__generator_options,
-                                               'Run integrity tests on manifests.\n')
-
-        menu_bar.Append(options, "&Manifest Generator Options")
+                                               f'Manifest Generation function "{label}"\n{help}')
+        menu_bar.Append(options, "&Manifest Generation")
 
         self.__manifest_generator_options = options
         return result
 
-    def __set_manifest_generator_option(self, option: str):
-        self.__override_manifest_generator_option = option
-
-    def __get_manifest_generator_options(self) -> str:
-        options = []
-        if self.__override_manifest_generator_option:
-            return self.__override_manifest_generator_option
-        if not self.__manifest_generator_options.IsChecked(self.__manifest_generator_option_widgets['IntegrityTest']):
-            options.append('-no_integrity_tests')
-        if self.__manifest_generator_options.IsChecked(self.__manifest_generator_option_widgets['Reparse']):
-            options.append('-force')
-        return ' '.join(options)
+    def __get_manifest_generator_options(self) -> argparse.Namespace:
+        args = ManifestGenerator.external_arguments()
+        args.no_integrity_tests = not \
+            self.__manifest_generator_options.IsChecked(self.__manifest_generator_option_widgets['IntegrityTest'])
+        args.force = \
+            self.__manifest_generator_options.IsChecked(self.__manifest_generator_option_widgets['Reparse'])
+        return args
 
     @staticmethod
     def __usage_guide_glossary_validate_hyperlinks(mid):
         ug = UsageGuide()
         Glossary(ug)
-        ValidateInternalLinks().validate()
+        ValidateInternalLinks().validate(mid)
 
     def __populate_widget_function_lookup(self, widget, function, message: str):
         self.widget_to_function[widget.GetId()] = (function, message)
@@ -585,7 +586,7 @@ class OsduApp(wx.Frame):
         self.__start_and_finish_logging(start=True)
         if isinstance(Logger.WIDGET, wx.TextCtrl):
             Logger.WIDGET.Clear()
-            Logger.WIDGET.AppendText(f'Started {datetime.datetime.now(tz=get_localzone()).isoformat()}\n')
+            Logger.WIDGET.AppendText(f'Started {self.__start_date.isoformat()}\n')
 
         args = OsduSchemaComposer.arguments() if self.ARGUMENTS is None else self.ARGUMENTS
         args.speculative = self.speculative.GetValue()
@@ -602,7 +603,8 @@ class OsduApp(wx.Frame):
             OsduSchemaComposer(arguments=args)
             Progress.increment_schemas(finish=True)
         if self.reference_values_to_run.GetValue():
-            self.__launch_manifest_generator()
+            arguments = self.__get_manifest_generator_options()
+            ManifestGenerator(arguments)
         if self.example_to_run.GetValue():
             example_args = ExampleGeneratorArguments()
             MainExampleGenerator(example_args)
@@ -653,14 +655,24 @@ class OsduApp(wx.Frame):
         if not isinstance(Logger.WIDGET, wx.TextCtrl):
             return
         if start:
+            self.__start_date = datetime.datetime.now(tz=get_localzone())
             Logger.WIDGET.Clear()
-            Logger.WIDGET.AppendText(f'{message}Started {datetime.datetime.now(tz=get_localzone()).isoformat()}\n')
-
+            text = f'Started {datetime.datetime.now(tz=get_localzone()).isoformat()}\n'
+            if message:
+                text = f'{text}{message}\n'
+            Logger.WIDGET.AppendText(text)
         else:
+            current = datetime.datetime.now(tz=get_localzone())
+            delta = current - self.__start_date
             status = 'Finished'
-            if self.__runner and self.__runner.is_still_running():
-                status = f'{status}, ManifestGenerator still running'
-            Logger.WIDGET.AppendText(f'\n\n{status} {datetime.datetime.now(tz=get_localzone()).isoformat()}\n')
+            Logger.WIDGET.AppendText(f'\n\n{status} {datetime.datetime.now(tz=get_localzone()).isoformat()}, '
+                                     f'runtime: {int(delta.total_seconds())} seconds\n')
+
+    @staticmethod
+    def __log_a_message(message: str):
+        if not isinstance(Logger.WIDGET, wx.TextCtrl):
+            return
+        Logger.WIDGET.AppendText(f'{message}\n')
 
     def __branch_report(self, mid):
         bsr = BranchStatusReport(None, Constants.REFERENCE_VALUES_REPO)
@@ -669,10 +681,24 @@ class OsduApp(wx.Frame):
             bsr.report(progress)
 
     def __generator_options(self, mid):
+        message = ''
         if self.__manifest_generator_option_widgets['CommunityCompare'] == mid:
             path = os.path.join(self.paired_repos.get_community_mirror(), Constants.REFERENCE_VALUES)
-            self.__set_manifest_generator_option(f'-report_community "{path}"')
-            self.__launch_manifest_generator()
+            args = ManifestGenerator.external_arguments()
+            args.report_community = path
+            ManifestGenerator(args)
+            message = f'Output to the following JSON file:\n{ManifestGenerator.CHANGE_DETAILS_PATH}.'
+        elif self.__manifest_generator_option_widgets['Reparse'] == mid:
+            state = self.__manifest_generator_options.IsChecked(mid)
+            message = 'Selected: Re-parsing all Reference Value workbooks' if state \
+                else 'Selected: Parsing only workbooks for recently committed Reference Value workbooks'
+        elif self.__manifest_generator_option_widgets['IntegrityTest'] == mid:
+            state = self.__manifest_generator_options.IsChecked(mid)
+            message = \
+                'Selected: (Time consuming) integrity tests are performed automatically after manifest generation' \
+                    if state else 'Selected: Integrity tests disabled'
+        if message:
+            self.__log_a_message(f'\n{message}')
 
     def __new_proposal(self, mid):
         with ProposalSelector(self.panel, ProposalSelector.NEW_TYPE) as dlg:
@@ -703,46 +729,6 @@ class OsduApp(wx.Frame):
         frame.Update()
         frame.Refresh()
         app.MainLoop()
-
-    def __launch_manifest_generator(self):
-        if self.__runner_thread is None:
-            options = self.__get_manifest_generator_options()
-            Logger.log_error_or_warning(f'Executing command "python ManifestGenerator.py {options}" in the background',
-                                        immediate=True)
-            self.__runner_thread = threading.Thread(target=self.__run_manifest_generator)
-            self.__runner_thread.setDaemon(True)
-            self.__runner_thread.start()
-        else:
-            Logger.log_error_or_warning('Manifest Generator is already running.')
-
-    def __run_manifest_generator(self):
-        if self.__runner is not None:
-            return
-        options = self.__get_manifest_generator_options()
-        self.__runner = ManifestGeneratorRunner(options)
-        self.__override_manifest_generator_option = None  # reset
-        while self.__runner.is_still_running():
-            sleep(0.5)
-            args = ''
-            kwargs = {}
-            wx.CallAfter(self.__update_manifest_generator_gauge, args, kwargs)
-        errors = self.__runner.get_errors()
-        response = self.__runner.get_response()
-        if errors:
-            Logger.log_error_or_warning(f'ManifestGenerator Errors:\n{errors}')
-        Logger.log_error_or_warning(f'\n\nManifestGenerator Response:\n{response}')
-        Logger.report(report_spelling=True)
-        self.__runner_thread = None
-        self.__runner = None
-
-    def __update_manifest_generator_gauge(self, args, kwargs):
-        n, total, last_message = Utility.read_log_file()
-        if total != 0:
-            Progress.set_gauge_reference_values_gauge_values(n, total)
-            partial = 100 * n / total
-            if self.__last_generator_message != last_message:
-                print(f'{datetime.datetime.now(datetime.timezone.utc)} - {partial:.2f}% {last_message}')
-                self.__last_generator_message = last_message
 
 
 if __name__ == '__main__':

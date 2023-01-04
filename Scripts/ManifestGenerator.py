@@ -1,13 +1,11 @@
 import contextlib
 import copy
-import sys
 import datetime
 from datetime import timezone
 import pytz
 import json
 import os
 import openpyxl
-import sys
 import re
 import pathlib
 import urllib
@@ -17,9 +15,9 @@ import warnings
 from Scripts.Constants import Constants
 from Scripts.Utility import Utility
 from Scripts.Logger import Logger
-from ReferenceValues.Resources.OSDU.UnitOfMeasureConfiguration.UoMConfigurations import UoMConfigurations
+from Scripts.Progress import Progress
+from Scripts.UoMConfigurations import UoMConfigurations
 from typing import Union, Tuple
-
 from git import Repo
 # noinspection PyPackageRequirements
 from spellchecker import SpellChecker  # this is weird but the package is called pyspellchecker in requirements.txt
@@ -128,6 +126,7 @@ class RvConstants(object):
     CHANGES_SINCE = 'Changes since:'
     PPDM_URL_NOTE = 'PPDM Association URL<br>_(Requires a PPDM member or guest account)_'
     PPDM_URL_EXT = 'PPDM Reference'
+    __LAST_UPD = datetime.datetime.now(timezone.utc)
 
     def __init__(self):
         value = os.getenv('SRN_NAMESPACE')
@@ -179,13 +178,19 @@ class RvConstants(object):
 
     @staticmethod
     def prn(message: str, no_count=False):
-        if message == 'Completed':
-            Constants.PROGRESS = Constants.PROGRESS_RANGE
+        if message:
+            print(message)
+        if message.endswith('Completed'):
+            Progress.REF_VALUES = Progress.REF_VALUES_RANGE
         elif not no_count:
-            Constants.PROGRESS += 1
-        text = f'{Constants.PROGRESS}|{Constants.PROGRESS_RANGE}|{message}'
-        with open(Constants.LOG_FILE_PATH, "w", encoding=Constants.UTF8) as text_file:
-            text_file.writelines([text])
+            Progress.REF_VALUES += 1
+        else:
+            current = datetime.datetime.now(timezone.utc)
+            delta = current - RvConstants.__LAST_UPD
+            if delta.total_seconds() < 2.0:
+                return  # skip all to frequent updates of the GUI, takes too much time.
+            RvConstants.__LAST_UPD = current
+        Progress.set_gauge_reference_values_gauge_values(Progress.REF_VALUES, Progress.REF_VALUES_RANGE)
 
     @staticmethod
     def get_relative_path(path: str, root=None) -> str:
@@ -898,7 +903,7 @@ class PPDMWorkbook(object):
             upd[key] = value
             record[RvConstants.CHANGE_LOG] = upd
         else:
-            RvConstants.prn(f'Error in date parsing: {key}')
+            print(f'Error in date parsing: {key}')
 
 
 class ChangesSince(object):
@@ -1123,7 +1128,7 @@ class IntegrityTest(object):
         self.known_ids = []
         ingestion_sequence = Utility.load_json(ingestion_sequence_path)
         self.current_record_id = None
-        RvConstants.prn('Starting referential integrity test...')
+        print('Starting referential integrity test...')
         self.missing_references = []
         for item in ingestion_sequence:
             vt = item.get('Key')
@@ -1135,7 +1140,7 @@ class IntegrityTest(object):
                 RvConstants.prn(f'...{self.current_kind}')
                 catalog = Utility.load_json(rp)
                 unique_ids = []
-                for member in catalog.get(RvConstants.REFERENCE_DATA, []):
+                for n, member in enumerate(catalog.get(RvConstants.REFERENCE_DATA, [])):
                     mid = member.get(RvConstants.SYS_ID)
                     self.current_record_id = mid
                     if mid is None:
@@ -1147,11 +1152,12 @@ class IntegrityTest(object):
                             self.known_ids.append(mid)
                     else:
                         Logger.log_error_or_warning(f'Error: duplicate record id {mid} in {rp}')
+                    RvConstants.prn('', True)  # GUI refresh at some intervals
                     self.__check_referential_integrity_dict(member)
         if self.missing_references:
             Logger.log_error_or_warning(
                 'Summary of missing record ids:\n{}'.format('\n   '.join(sorted(self.missing_references))))
-        RvConstants.prn('Finished referential integrity test')
+        RvConstants.prn('Finished Referential Integrity Test', True)
 
     def __check_referential_integrity_dict(self, record: dict):
         for key, value in record.items():
@@ -1237,9 +1243,7 @@ class ReferenceCatalogs(object):
                         one_catalog[new_one] = added
                 if catalog and one_catalog:
                     changes[catalog] = one_catalog
-        path = os.path.join(Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES, RvConstants.COMPARE_TO_AREA,
-                            'ChangeDetails.json')
-        Utility.save_json(changes, path, sort_keys=True)
+        Utility.save_json(changes, ManifestGenerator.CHANGE_DETAILS_PATH, sort_keys=True)
 
     @staticmethod
     def look_up(catalog: str, value: str) -> str:
@@ -1271,7 +1275,7 @@ class ReferenceCatalogs(object):
                 j_obj = Utility.load_json(path)
                 return j_obj.get(RvConstants.REFERENCE_DATA) if isinstance(j_obj, dict) else []
             except json.decoder.JSONDecodeError as err:
-                RvConstants.prn(f'Error loading JSON {path}: {str(err)}.')
+                print(f'Error loading JSON {path}: {str(err)}.')
         return []
 
     @staticmethod
@@ -1286,7 +1290,7 @@ class ReferenceCatalogs(object):
                     for record in j_obj.get(RvConstants.REFERENCE_DATA)
                 }
             except json.decoder.JSONDecodeError as err:
-                RvConstants.prn(f'Error loading JSON {path}: {str(err)}.')
+                print(f'Error loading JSON {path}: {str(err)}.')
         return {}
 
     @staticmethod
@@ -1308,17 +1312,18 @@ class ReferenceCatalogs(object):
 class ManifestGenerator(object):
     ALIAS_PRP = ['AliasName', 'AliasNameTypeID', 'DefinitionOrganisationID', 'EffectiveDateTime', 'TerminationDateTime']
     NAME_ALIAS = 'NameAlias'
+    CHANGE_DETAILS_PATH = os.path.join(Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES,
+                                       RvConstants.COMPARE_TO_AREA, 'ChangeDetails.json')
 
-    def __init__(self):
-        arguments = self.__cli_arguments()
+    def __init__(self, arguments=None):
+        arguments = self.__cli_arguments() if arguments is None else arguments
         self.ingestion_seq_path = os.path.join(Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES,
                                                RvConstants.MANIFESTS, RvConstants.REF_DATA,
                                                RvConstants.INGESTION + RvConstants.JSON)
         self.n = self.__count_workbooks()
-        Constants.LAST_PROGRESS_MESSAGE = '0|0|None'
-        Constants.PROGRESS = 0  # reset
-        Constants.PROGRESS_RANGE = self.__compute_amount_of_work(arguments)
-        RvConstants.prn(f'Starting')
+        Progress.REF_VALUES = 0  # reset
+        Progress.REF_VALUES_RANGE = 0
+        print('Starting Reference Value Manifest Generation', True)
         self.force = arguments.force
         self.to_process = arguments.r
         if arguments.r is not None and isinstance(arguments.r, str):
@@ -1328,7 +1333,6 @@ class ManifestGenerator(object):
         RvConstants()  # initialize constants using the environment
         self.last_commit_date = RvConstants.OSDU_R3_DATE
         self.dependencies = ReferenceValueTypeDependencies()
-        Constants.PROGRESS_RANGE += len(self.dependencies.manifests_to_be_ordered())
         ReferenceCatalogs()
         if arguments.report_community is not None:
             if arguments.report_community.startswith('..'):
@@ -1341,6 +1345,8 @@ class ManifestGenerator(object):
             community = ReferenceCatalogs(community_folder)
             community.scan_and_compare()
             return
+        range = len(self.dependencies.manifests_to_be_ordered())
+        Progress.REF_VALUES_RANGE = range + self.__compute_amount_of_work(arguments)
         self.entity = None
         self.scanner = GitScanner()
         self.data = self.scanner.data
@@ -1355,7 +1361,7 @@ class ManifestGenerator(object):
         self.report()
         MigrationResources()  # update the migration resources based on the ChangeLog information.
         if self.scanner.untracked_or_uncommitted:
-            list_of_wb = '\n- '.join(self.scanner.to_be_commited)
+            list_of_wb = '\n- '.join(self.scanner.to_be_committed)
             warn = f'Warning: one or more reference value workbooks contain uncommitted changes.\n' \
                    f'- Please commit changed workbooks:\n' \
                    f'- {list_of_wb}\n' \
@@ -1364,9 +1370,10 @@ class ManifestGenerator(object):
             Logger.log_error_or_warning(warn)
         Logger.report()
         RvConstants.SPELL.export()
-        RvConstants.prn('Completed')
+        RvConstants.prn('Reference Value Manifest Generation Completed')
 
-    def __cli_arguments(self) -> argparse.Namespace:
+    @staticmethod
+    def __cli_arguments() -> argparse.Namespace:
         parser = argparse.ArgumentParser(
             description="Given Authoring and Published workbooks, create reference value load manifests.")
         parser.add_argument('-r', type=str,
@@ -1385,6 +1392,12 @@ class ManifestGenerator(object):
         parser.add_argument('-no_integrity_tests', help='Do not run the referential integrity tests',
                             action='store_true', default=False)
         return parser.parse_args()
+
+    @staticmethod
+    def external_arguments() -> argparse.Namespace:
+        controls = {'r': None, 'force': False,
+                    'report_community': None, 'no_manifests': False, 'no_integrity_tests': True}
+        return argparse.Namespace(**controls)
 
     @staticmethod
     def __count_workbooks() -> int:
@@ -1424,7 +1437,7 @@ class ManifestGenerator(object):
                 if not self.force and source_date < manifest_date:
                     RvConstants.prn(f'Skipped {key}, - already up to date.')
                     continue
-                RvConstants.prn(f'Reading {os.path.basename(d[RvConstants.PATH])}...', no_count=True)
+                RvConstants.prn(f'Reading {os.path.basename(d[RvConstants.PATH])}...')
                 path = os.path.join(Constants.SCHEMA_ROOT, d[RvConstants.PATH])
                 reader = WorkbookReader(path,
                                         self.type_catalog.entity_description(
@@ -1435,14 +1448,14 @@ class ManifestGenerator(object):
                     RvConstants.SPELL.context = reader.entity
                     m_file = self.__determine_manifest_path(os.path.basename(path))
                     self.__create_manifest_records(reader, m_file, d[RvConstants.SHA])
-                    RvConstants.prn(f'Generated {os.path.basename(m_file)}.')
+                    print(f'Generated {os.path.basename(m_file)}.')
                 elif RvConstants.OSDU_CRS_CT_CATALOG_XLS.replace(Constants.EXCEL_EXTENSION, '') in path:
                     self.entity = key.replace(Constants.EXCEL_EXTENSION, '')
                     m_file = self.__set_up_manifest_file_path(data)
                     self.__copy_from_iogp_resources(m_file)
-                    RvConstants.prn(f'Copied {os.path.basename(m_file)}.')
+                    print(f'Copied {os.path.basename(m_file)}.')
                 else:
-                    RvConstants.prn('No manifest created - empty workbook.')
+                    print('No manifest created - empty workbook.')
         if self.to_process is None or Constants.MERGED_MANIFESTS in self.to_process:
             self.__merge_manifests()
 
@@ -1750,7 +1763,7 @@ class ManifestGenerator(object):
             )
 
         if id_candidate is None:
-            RvConstants.prn(f'Warning: workbook # {n} row did not yield an id: {reader.entity}')
+            print(f'Warning: workbook # {n} row did not yield an id: {reader.entity}')
             return None
         else:
             proposed = id_candidate
@@ -1761,7 +1774,7 @@ class ManifestGenerator(object):
             f = re.compile(regex)
             matches = f.search(str(id_candidate)) is not None
             if not matches:
-                RvConstants.prn(
+                print(
                     f'Error: Entity: {reader.entity} invalid id; code: "{proposed}"  generated id: "{id_candidate}"')
                 exit(-1)
         en = ManifestGenerator.__strip_version_from_entity_version(reader.entity)
@@ -1792,13 +1805,13 @@ class ManifestGenerator(object):
                 parts[i] = part.title()
             value = ''.join(parts)
         if value != candidate:
-            RvConstants.prn(f'Modified "{candidate}" -> "{value}"')
+            print(f'Modified "{candidate}" -> "{value}"')
         return value
 
     def report(self):
         url_lookup = RvConstants.get_url_mappings()
         tbl = '|{}|'
-        RvConstants.prn('Updating the report...', no_count=True)
+        print('Updating the report...')
         lcd = self.last_commit_date.astimezone(pytz.UTC).isoformat()
         r_p = self.__get_relative_path(os.path.abspath(self.ingestion_seq_path))
         lines = ['# List of Reference Value Workbooks and Manifests', '', '',
@@ -2086,7 +2099,7 @@ class ManifestGenerator(object):
                 i += 1
         Utility.save_json(result, self.ingestion_seq_path)
         self.last_commit_date = lcd
-        RvConstants.prn(f'Youngest commit date of all manifests: {lcd.isoformat()}', no_count=True)
+        print(f'Youngest commit date of all manifests: {lcd.isoformat()}')
         return look_up
 
     @staticmethod
@@ -2141,7 +2154,7 @@ class ManifestGenerator(object):
             file_name = self.scanner.json_manifests.preferred.get(manifest)
             if file_name is not None:
                 order.order_manifest(manifest)
-                RvConstants.prn(f'ordering {file_name}')
+                print(f'ordering {file_name}')
 
     def __report_changes(self, record: dict, data: dict):
         change = data.get(RvConstants.CHANGE_LOG)
@@ -2156,11 +2169,11 @@ class GitScanner(object):
     NO_SHA = 'No SHA yet'
 
     def __init__(self):
-        self.to_be_commited = []
+        self.to_be_committed = []
         self.data = {}
         self.repo = Repo(Constants.SCHEMA_ROOT)
         self.commit_lut = self.__make_sha_look_up()
-        RvConstants.prn('Scanning repository', no_count=True)
+        print('Scanning repository')
         self.last_commit_sha = self.repo.git.rev_parse(self.repo.head.object.hexsha, short=8)
         self.untracked_or_uncommitted = False
         self.active_branch = self.repo.active_branch
@@ -2181,7 +2194,7 @@ class GitScanner(object):
                         if status == self.UNCOMMITTED_CHANGES:
                             sha = self.NO_SHA
                             self.untracked_or_uncommitted = True
-                            self.to_be_commited.append(os.path.join(folder, workbook))
+                            self.to_be_committed.append(os.path.join(folder, workbook))
                         else:
                             sha = self.repo.git.rev_parse(commit_id, short=8)
                         data[folder][RvConstants.SHA] = sha
@@ -2189,7 +2202,7 @@ class GitScanner(object):
                         data[folder][RvConstants.DATE] = '-'
                         data[folder][RvConstants.SHA] = self.NO_SHA
                         self.untracked_or_uncommitted = True
-                        self.to_be_commited.append(os.path.join(folder, workbook))
+                        self.to_be_committed.append(os.path.join(folder, workbook))
                     data[folder][RvConstants.PATH] = _path
                     self.data[workbook] = data
                 elif workbook == RvConstants.UOM_CONFIG:
@@ -2211,9 +2224,9 @@ class GitScanner(object):
                     }
                     data[folder][RvConstants.PATH] = _path
                     self.data[workbook] = data
-                RvConstants.prn(workbook)
+                RvConstants.prn(f'Repo commit state: {workbook}')
         self.json_manifests = JsonManifests(self.repo)
-        RvConstants.prn('Finished scanning the repository.', no_count=True)
+        print('Finished scanning the repository.')
 
     def __make_sha_look_up(self) -> dict:
         path = os.path.join(Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES, RvConstants.SHA_DICTIONARY)
@@ -2228,9 +2241,9 @@ class GitScanner(object):
                 commit_dict = self.__convert_dates(commit_sha_dict.get(RvConstants.SHA_DICT, {}), to_file=False)
                 go_back_to = datetime.datetime.fromisoformat(
                     commit_sha_dict.get(RvConstants.YOUNGEST_COMMIT, str(RvConstants.OSDU_R3_DATE)))
-                RvConstants.prn('Using cached commit SHA look-up.')
+                print('Using cached commit SHA look-up.')
         else:
-            RvConstants.prn('Generating commit SHA look-up.')
+            print('Generating commit SHA look-up.')
             commit_dict, go_back_to = self.__scan_manifests_for_dates()
 
         last_commit = None
@@ -2298,4 +2311,4 @@ class GitScanner(object):
 
 
 if __name__ == '__main__':
-    mg = ManifestGenerator()
+    ManifestGenerator()
