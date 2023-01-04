@@ -86,6 +86,7 @@ class OsduSchemaComposer(object):
         else:
             all_files = Utility.find_files(Constants.AUTHORING_FOLDER, Constants.SCHEMA_ROOT)
         self.__add_super_classes()
+        Logger.stage_info_push('Generated JSON')
         for path in all_files:
             self.inherited_from = []
             self.raw_schema = Utility.load_json(path)
@@ -97,6 +98,7 @@ class OsduSchemaComposer(object):
             if not self.entity_info.is_ok():
                 Logger.error_abort(f'Essential properties are missing in the schema: {path}')
             if self.__chase_dependencies():
+                Logger.stage_info_push(self.entity_info.entity_version())
                 if self.__must_treat_as_abstract():
                     self.__customize_abstract()
                 else:
@@ -124,10 +126,12 @@ class OsduSchemaComposer(object):
                 if register:
                     self.__register_type(target)
                 Progress.increment_schemas()
+                Logger.stage_info_pop()
             else:
                 status = 'Failed:  '
                 Logger.log_error_or_warning(f'{status} {Utility.get_relative_path(target)}')
             print(f'{status} {Utility.get_relative_path(target)}')
+        Logger.stage_info_pop()
         self.__save_dependencies()
         self.__check_and_record_reference_value_dependencies()
         self.__save_type_repo()
@@ -169,8 +173,9 @@ class OsduSchemaComposer(object):
                 self.type_repo[entity] = target
 
     def __save_type_repo(self):
-        if Constants.REFERENCE_VALUES_REPO is None or self.do_one:
-            return
+        if self.do_one:
+            return  # incomplete, don't
+        Logger.stage_info_push('Create Type manifest')
         grp_type_constant = 'GroupType'
         type_version = pathlib.Path(self.type_repo.get('Type', '')).as_posix().split('/')[-1].replace(
             Constants.JSON_EXTENSION, '')
@@ -214,6 +219,7 @@ class OsduSchemaComposer(object):
         manifest = {Constants.SYS_KIND: 'osdu:wks:Manifest:1.0.0', Constants.MANIFEST_REF_DATA: self.type_manifests}
         Utility.save_json(manifest, path)
         print(f'Generated {path}')
+        Logger.stage_info_pop()
 
     def __customize_type_record(self, schema: dict, data_record: dict,
                                 governance_model: str, governance_authorities: list):
@@ -856,10 +862,11 @@ class OsduSchemaComposer(object):
                     'osdu:wks:reference-data--SomeType:1.0.0',
                     'osdu:wks:reference-data--SomeType:'
                     ]
-
+        Logger.stage_info_push('Regex examples')
         all_files = Utility.find_files(Constants.AUTHORING_FOLDER, Constants.SCHEMA_ROOT)
         for file in all_files:
             examples.extend(OsduSchemaComposer.__create_entity_ref_examples(file))
+        Logger.stage_info_pop()
         return examples
 
     @staticmethod
@@ -1103,6 +1110,7 @@ class OsduSchemaComposer(object):
         return any(d.startswith('AbstractReferenceType') for d in dep)
 
     def __check_and_record_reference_value_dependencies(self):
+        Logger.stage_info_push('Reference Value Dependencies')
         ref_value_types = [
             fn
             for fn, dep in self.entity_dependencies.items()
@@ -1153,9 +1161,8 @@ class OsduSchemaComposer(object):
             ref_value_types.extend(self.depend_on_all_reference_data)
         for _ in range(last_count, self.__nof_schemas):
             Progress.increment_schemas()
-        if Constants.REFERENCE_VALUES_REPO is None:
-            return
         self.__save_reference_value_sequence(ref_value_types, recursive_types)
+        Logger.stage_info_pop()
 
     def __get_reference_value_relations(self, key: str) -> list:
         self.__current_ref_type = key

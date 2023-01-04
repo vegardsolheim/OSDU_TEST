@@ -210,8 +210,8 @@ class OsduApp(wx.Frame):
         if self.on_windows():
             wx.Frame.__init__(self, None, title="OSDU Schema Generation")
         else:
-            wx.Frame.__init__(self, None, title="OSDU Schema Generation", size=(750, 600))
-        self.SetMinSize(wx.Size(750, 600))
+            wx.Frame.__init__(self, None, title="OSDU Schema Generation", size=(750, 650))
+        self.SetMinSize(wx.Size(750, 650))
         self._schema_repo_sid = None
         self.panel = wx.Panel(self)
         self.v_sizer = wx.BoxSizer(wx.VERTICAL)
@@ -307,8 +307,12 @@ class OsduApp(wx.Frame):
         btn.Bind(wx.EVT_BUTTON, self.__on_save)
         hbs.Add(btn, 1, wx.EXPAND | wx.ALL, 10)
         vbs = wx.BoxSizer(wx.VERTICAL)
+        self.stage_info = wx.StaticText(self.panel, label='',
+                                      style=wx.ALIGN_LEFT | wx.SUNKEN_BORDER |  wx.ST_NO_AUTORESIZE)
+        Logger.stage_info_widget_set(self.stage_info)
+        vbs.Add(self.stage_info, 1, wx.EXPAND | wx.ALL, 5)
         label = wx.StaticText(self.panel, label="Error and Warning Messages:", style=wx.ALIGN_LEFT)
-        vbs.Add(label, 1, wx.EXPAND | wx.ALL, 5)
+        vbs.Add(label, 2, wx.EXPAND | wx.ALL, 5)
         self.logs = wx.TextCtrl(self.panel, id=-1, value='', pos=wx.DefaultPosition,
                                 size=(2000, 800),
                                 style=wx.TE_MULTILINE | wx.SUNKEN_BORDER | wx.HSCROLL | wx.TE_READONLY)
@@ -597,38 +601,54 @@ class OsduApp(wx.Frame):
 
     def __execute_selected_steps(self, args):
         if self.composer_to_run.GetValue():
+            Logger.stage_info_push('Schema Generation')
             OsduSchemaComposer(arguments=args)
             Progress.increment_schemas(finish=True)
+            Logger.stage_info_pop()
         if self.reference_values_to_run.GetValue():
+            Logger.stage_info_push('Reference Value Manifests')
             arguments = self.__get_manifest_generator_options()
             ManifestGenerator(arguments)
+            Logger.stage_info_pop()
         if self.example_to_run.GetValue():
+            Logger.stage_info_push('Examples')
             example_args = ExampleGeneratorArguments()
             MainExampleGenerator(example_args)
             Progress.increment_examples(finish=True)
+            Logger.stage_info_pop()
         if self.documentation_to_run.GetValue():
+            Logger.stage_info_push('Documentation')
             er_arguments = ErAnalyzerArguments()
             ErAnalyzer(er_arguments)
             Progress.increment_documentations(finish=True)
+            Logger.stage_info_pop()
         if self.guides_to_run.GetValue():
+            Logger.stage_info_push('Update record examples')
             all_mds = MarkdownJsonFragmentMerger.all_markdowns_to_check_for_merging()
             Progress.GUIDES_EXAMPLES_RANGE = len(all_mds)
             for md in all_mds:
                 MarkdownJsonFragmentMerger.merge_json_fragments(md)
                 Progress.increment_guides_examples()
             Progress.increment_guides_examples(finish=True)
+            Logger.stage_info_pop()
         if self.upgrades_to_run.GetValue():
             self.__run_schema_upgrades()
 
     @staticmethod
     def __run_schema_upgrades():
         EntityDependencies.reset()
+        Logger.stage_info_push('Reference Value Upgrade-Lookup')
         SchemaUpgradeReferenceCatalog()
+        Logger.stage_info_pop()
+        Logger.stage_info_push('Schema Upgrade Configurations')
         configuration = SchemaUpgradeConfiguration()
         configuration.save()
+        Logger.stage_info_pop()
+        Logger.stage_info_push('Schema Upgrade Configuration Testing')
         SchemaUpgradeTester(configuration)
         Logger.report(report_spelling=False)
         Progress.increment_schema_upgrade(finish=True)
+        Logger.stage_info_pop()
 
     @staticmethod
     def __create_missing_reference_value_workbooks(mid):
@@ -680,11 +700,13 @@ class OsduApp(wx.Frame):
     def __generator_options(self, mid):
         message = ''
         if self.__manifest_generator_option_widgets['CommunityCompare'] == mid:
+            Logger.stage_info_push('Comparing reference values with Community repo')
             path = os.path.join(self.paired_repos.get_community_mirror(), Constants.REFERENCE_VALUES)
             args = ManifestGenerator.external_arguments()
             args.report_community = path
             ManifestGenerator(args)
             message = f'Output to the following JSON file:\n{ManifestGenerator.CHANGE_DETAILS_PATH}.'
+            Logger.stage_info_pop()
         elif self.__manifest_generator_option_widgets['Reparse'] == mid:
             state = self.__manifest_generator_options.IsChecked(mid)
             message = 'Selected: Re-parsing all Reference Value workbooks' if state \

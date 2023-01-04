@@ -4,7 +4,7 @@ import pathlib
 import subprocess
 from typing import Tuple, Union
 
-from Scripts.Logger import FatalOsduComposerException
+from Scripts.Logger import FatalOsduComposerException, Logger
 from Scripts.Constants import Constants
 from Scripts.Utility import Utility
 from Scripts.EntityDependencies import EntityDependencies
@@ -221,7 +221,9 @@ class PumlHelper(object):
     def save_and_generate_png(path: str, records: list):
         do_image = Utility.save_md(records, path)
         if _ := do_image or not os.path.exists(PumlHelper.__puml_to_png_path(path)):
+            Logger.stage_info_push(f'Creating image {os.path.basename(path)}')
             PumlHelper.__process_one_puml(path)
+            Logger.stage_info_pop()
 
     @staticmethod
     def __puml_to_png_path(path: str) -> str:

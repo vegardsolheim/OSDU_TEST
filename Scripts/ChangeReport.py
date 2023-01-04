@@ -40,6 +40,7 @@ class ChangeReport(object):
         return os.path.join(Constants.SCHEMA_ROOT, *path_parts)
 
     def __init__(self, dependencies: dict):
+        Logger.stage_info_push('Change Report')
         self.home_group_type = ''  # the 'folder' of the current schema
         self.last_upd = ''
         SchemaInfo.reset()
@@ -64,6 +65,7 @@ class ChangeReport(object):
             self.__load_local_schema_paths()
             self.__save_report()
             SchemaInfo.save_schema_status_dictionary()
+        Logger.stage_info_pop()
 
     def __load_reference_schema_paths(self):
         path = os.path.join(self.COMMUNITY, *self.LOAD_PATH, self.LOAD_SEQUENCE)
@@ -157,6 +159,7 @@ class ChangeReport(object):
         comparer = SemanticVersionComparison(older, younger)
         if older != '' and comparer.is_versioned():
             print(f'Checking {comparer.report_context()}')
+            Logger.stage_info_push(f'Checking {comparer.report_context()}')
             errors = BreakingChangeDetection.execute_comparison(older, younger)
             if len(errors) > 0:
                 result = f'Error: breaking change: {comparer.report_context()}'
@@ -166,6 +169,7 @@ class ChangeReport(object):
                 result = '; {}<br />{}'.format(result.replace('->', '&rarr;'), all_errors.replace('\n', '<br />'))
             else:
                 result = '; Conformal with semantic versioning'
+            Logger.stage_info_pop()
         return result
 
     def __save_report(self):

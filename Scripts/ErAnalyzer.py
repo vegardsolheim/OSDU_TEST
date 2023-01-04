@@ -87,8 +87,12 @@ class ErAnalyzer(object):
         entities = self.__all_entities() if self.do_all else arguments.e.split(',')
         Progress.DOCUMENTATIONS_RANGE = 2 * len(entities)
         # round 1, make e-r puml
+        Logger.stage_info_push('E-R Diagrams')
         self.__create_e_r_diagrams(entities)
+        Logger.stage_info_pop()
+        Logger.stage_info_push('Markdown')
         self.__create_reports(entities)
+        Logger.stage_info_pop()
         if arguments.ref_val_workbooks:
             GenerateProposedReferenceValueWorkbooks()
         supported_formats = SupportedFormatsReport()
@@ -130,6 +134,7 @@ class ErAnalyzer(object):
                 Progress.DOCUMENTATIONS_RANGE += len(entities)
                 count += 1  # emergency break
         Report.create_e_r_readme()
+
 
     @staticmethod
     def __all_entities():

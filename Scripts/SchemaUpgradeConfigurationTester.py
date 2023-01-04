@@ -40,8 +40,9 @@ class SchemaUpgradeConfigurationTester(object):
             if records := Utility.find_files(search_path, Constants.SCHEMA_ROOT,
                                              source_entity_version + Constants.JSON_EXTENSION):
                 record_path = records[0]
-                print(entity_version)
+                Logger.stage_info_push(entity_version)
                 self.__validate_one(entity_version, jolt_configuration, record_path)
+                Logger.stage_info_pop()
 
     @staticmethod
     def reset():

@@ -17,11 +17,14 @@ class Logger(object):
     SPELLING = []
     ERRORS = []
     WIDGET = None
+    __STAGE_INFO = []
+    __STAGE_INFO_WIDGET = None
 
     @staticmethod
     def reset():
         Logger.SPELLING = []
         Logger.ERRORS = []
+        Logger.state_info_reset()
 
     def __init__(self):
         """Static class, no init required"""
@@ -83,4 +86,30 @@ class Logger(object):
         else:
             Logger.log_error_or_warning(error_message)
             exit(-1)
+
+    @staticmethod
+    def stage_info_widget_set(widget):
+        Logger.__STAGE_INFO_WIDGET = widget
+
+    @staticmethod
+    def stage_info_push(info: str):
+        if not Logger.__STAGE_INFO_WIDGET:
+            return
+        Logger.__STAGE_INFO.append(info)
+        Logger.__STAGE_INFO_WIDGET.SetLabel(' - '.join(Logger.__STAGE_INFO))
+
+    @staticmethod
+    def stage_info_pop():
+        if not Logger.__STAGE_INFO_WIDGET:
+            return
+        if Logger.__STAGE_INFO:
+            Logger.__STAGE_INFO = Logger.__STAGE_INFO[:-1]
+        Logger.__STAGE_INFO_WIDGET.SetLabel(' - '.join(Logger.__STAGE_INFO))
+
+    @staticmethod
+    def state_info_reset():
+        if not Logger.__STAGE_INFO_WIDGET:
+            return
+        Logger.__STAGE_INFO = []
+        Logger.__STAGE_INFO_WIDGET.SetLabel('')
 

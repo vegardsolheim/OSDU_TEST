@@ -76,6 +76,7 @@ class MainExampleGenerator(object):
         if just_initialize:
             return
         if arguments.v is None and arguments.e is None:
+            Logger.stage_info_push('Validate worked example')
             we = WorkedExamples()
             all_jsons = we.get_jsons_to_validate()
             all_entities = self.__all_example_entities()
@@ -84,9 +85,12 @@ class MainExampleGenerator(object):
                 if arguments.file:
                     print(f'...validating file File {file}')
                 record = Utility.load_json(file)
+                Logger.stage_info_push(os.path.basename(file))
                 MainExampleGenerator.RECORD_IN_CONTEXT = file
                 self.__validate_one_json_record(record)
                 Progress.increment_examples()
+                Logger.stage_info_pop()
+            Logger.stage_info_pop()
         if arguments.e is None:
             entities = all_entities
         else:
@@ -96,9 +100,10 @@ class MainExampleGenerator(object):
         else:
             if len(entities) == 0:
                 Logger.log_error_or_warning('Error: no schema found.')
+            Logger.stage_info_push('Auto-generated example')
             for entity in entities:
                 print(f"Working with {os.path.basename(entity).replace(Constants.JSON_EXTENSION, '')}")
-
+                Logger.stage_info_push(os.path.basename(entity).replace(Constants.JSON_EXTENSION, ''))
                 scs = SelfContainedSchema(Utility.load_json(entity), {})
                 schema = scs.create()
                 p = entity.replace('Generated', 'SelfContainedSchemas')
@@ -118,6 +123,8 @@ class MainExampleGenerator(object):
                 self.__validate_reference_manifests(entity, schema, arguments)
                 self.__validate_spatial_catalogs(entity, schema, arguments)
                 Progress.increment_examples()
+                Logger.stage_info_pop()
+            Logger.stage_info_pop()
         AllSchemaProperties.report()
 
     @classmethod

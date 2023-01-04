@@ -253,6 +253,7 @@ class RvConstants(object):
 
 class ReferenceValueTypeDependencies(object):
     def __init__(self):
+        Logger.stage_info_push('ReferenceValueTypeDependencies')
         path = os.path.join(RvConstants.ROOT, Constants.REFERENCE_VALUES, RvConstants.MANIFESTS, RvConstants.REF_DATA,
                             RvConstants.DEPENDENCIES + RvConstants.JSON)
         self.__dependencies = Utility.load_json(path)
@@ -264,6 +265,7 @@ class ReferenceValueTypeDependencies(object):
             mm = value.get(Constants.MERGED_MANIFEST)
             if mm is not None and mm not in self.merged_manifests:
                 self.merged_manifests[mm] = value.get('Components', [])
+        Logger.stage_info_pop()
 
     def ingestion_sequence(self) -> list:
         return self.__ingestion_sequence
@@ -1125,6 +1127,7 @@ class MigrationResources(object):
 
 class IntegrityTest(object):
     def __init__(self, ingestion_sequence_path: str):
+        Logger.stage_info_push('Integrity Test')
         self.known_ids = []
         ingestion_sequence = Utility.load_json(ingestion_sequence_path)
         self.current_record_id = None
@@ -1132,6 +1135,7 @@ class IntegrityTest(object):
         self.missing_references = []
         for item in ingestion_sequence:
             vt = item.get('Key')
+            Logger.stage_info_push(vt)
             rp = os.path.join(Constants.SCHEMA_ROOT, item.get('FileName'))
             self.current_kind = item.get(RvConstants.SYS_KIND, 'Error in kind')
             if vt is not None and os.path.isfile(rp):
@@ -1154,10 +1158,12 @@ class IntegrityTest(object):
                         Logger.log_error_or_warning(f'Error: duplicate record id {mid} in {rp}')
                     RvConstants.prn('', True)  # GUI refresh at some intervals
                     self.__check_referential_integrity_dict(member)
+            Logger.stage_info_pop()
         if self.missing_references:
             Logger.log_error_or_warning(
                 'Summary of missing record ids:\n{}'.format('\n   '.join(sorted(self.missing_references))))
         RvConstants.prn('Finished Referential Integrity Test', True)
+        Logger.stage_info_pop()
 
     def __check_referential_integrity_dict(self, record: dict):
         for key, value in record.items():
@@ -1193,6 +1199,7 @@ class ReferenceCatalogs(object):
     SOURCE_RE = re.compile('Workbook ([^\]]+); commit SHA ([^\]]+).')
 
     def __init__(self, root=os.path.join(Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES)):
+        Logger.stage_info_push('Loading ReferenceCatalogs')
         self.community = {}
         all_files = self.find_files(['Manifests', RvConstants.REF_DATA], root)
         file_dict = {}
@@ -1205,6 +1212,7 @@ class ReferenceCatalogs(object):
             ReferenceCatalogs.FILES = file_dict
         else:
             self.community = file_dict
+        Logger.stage_info_pop()
 
     @staticmethod
     def __extract_name(name_version: str) -> str:
@@ -1221,6 +1229,7 @@ class ReferenceCatalogs(object):
         for catalog, c_path in self.community.items():
             l_path = ReferenceCatalogs.FILES.get(catalog)
             if l_path is not None:
+                Logger.stage_info_push(os.path.basename(l_path))
                 c_records = self.__load_catalog(c_path)
                 l_records = self.__load_catalog(l_path)
                 one_catalog = {}
@@ -1244,6 +1253,7 @@ class ReferenceCatalogs(object):
                 if catalog and one_catalog:
                     changes[catalog] = one_catalog
         Utility.save_json(changes, ManifestGenerator.CHANGE_DETAILS_PATH, sort_keys=True)
+        Logger.stage_info_pop()
 
     @staticmethod
     def look_up(catalog: str, value: str) -> str:
@@ -1323,7 +1333,6 @@ class ManifestGenerator(object):
         self.n = self.__count_workbooks()
         Progress.REF_VALUES = 0  # reset
         Progress.REF_VALUES_RANGE = 0
-        print('Starting Reference Value Manifest Generation', True)
         self.force = arguments.force
         self.to_process = arguments.r
         if arguments.r is not None and isinstance(arguments.r, str):
@@ -1345,8 +1354,8 @@ class ManifestGenerator(object):
             community = ReferenceCatalogs(community_folder)
             community.scan_and_compare()
             return
-        range = len(self.dependencies.manifests_to_be_ordered())
-        Progress.REF_VALUES_RANGE = range + self.__compute_amount_of_work(arguments)
+        rng = len(self.dependencies.manifests_to_be_ordered())
+        Progress.REF_VALUES_RANGE = rng + self.__compute_amount_of_work(arguments)
         self.entity = None
         self.scanner = GitScanner()
         self.data = self.scanner.data
@@ -1443,17 +1452,21 @@ class ManifestGenerator(object):
                                         self.type_catalog.entity_description(
                                             RvConstants.file_to_kind(d[RvConstants.PATH])))
                 if reader.is_ok():
+                    Logger.stage_info_push(f'Parsing {reader.entity}')
                     self.entity = reader.entity
                     RvConstants.CURRENT_ENTITY = reader.entity
                     RvConstants.SPELL.context = reader.entity
                     m_file = self.__determine_manifest_path(os.path.basename(path))
                     self.__create_manifest_records(reader, m_file, d[RvConstants.SHA])
                     print(f'Generated {os.path.basename(m_file)}.')
+                    Logger.stage_info_pop()
                 elif RvConstants.OSDU_CRS_CT_CATALOG_XLS.replace(Constants.EXCEL_EXTENSION, '') in path:
+                    Logger.stage_info_push('Copying CRS Catalog')
                     self.entity = key.replace(Constants.EXCEL_EXTENSION, '')
                     m_file = self.__set_up_manifest_file_path(data)
                     self.__copy_from_iogp_resources(m_file)
                     print(f'Copied {os.path.basename(m_file)}.')
+                    Logger.stage_info_pop()
                 else:
                     print('No manifest created - empty workbook.')
         if self.to_process is None or Constants.MERGED_MANIFESTS in self.to_process:
@@ -1809,6 +1822,7 @@ class ManifestGenerator(object):
         return value
 
     def report(self):
+        Logger.stage_info_push('Creating Manifest Report')
         url_lookup = RvConstants.get_url_mappings()
         tbl = '|{}|'
         print('Updating the report...')
@@ -1862,6 +1876,7 @@ class ManifestGenerator(object):
         path = os.path.join(Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES,
                             RvConstants.MANIFESTS, RvConstants.README)
         Utility.save_md(lines, path)
+        Logger.stage_info_pop()
 
     def __get_workbook_link_and_urls(self, d: dict, wb_name: str, url_lookup: dict):
         path = os.path.join(Constants.SCHEMA_ROOT, d[RvConstants.PATH])
@@ -2118,6 +2133,7 @@ class ManifestGenerator(object):
         look_ups = [self.scanner.json_manifests.fixed,
                     self.scanner.json_manifests.open,
                     self.scanner.json_manifests.local]
+        Logger.stage_info_push('Merging interdependent Manifests')
         for manifest, to_merge in self.dependencies.merged_manifests.items():
             counts = [0, 0, 0]
             for one in to_merge:
@@ -2137,6 +2153,8 @@ class ManifestGenerator(object):
                         break
             Utility.save_json({RvConstants.SYS_KIND: RvConstants.MANIFEST_KIND, RvConstants.REFERENCE_DATA: records},
                               m_file)
+        Logger.stage_info_pop()
+
 
     @staticmethod
     def __determine_merged_governance(counts: list) -> str:
@@ -2149,12 +2167,14 @@ class ManifestGenerator(object):
         return last_gov
 
     def __order_manifests(self):
+        Logger.stage_info_push('Ordering Manifests')
         order = OrderManifestForReferentialIntegrity(self.dependencies, self.scanner.json_manifests)
         for manifest in self.dependencies.manifests_to_be_ordered():
             file_name = self.scanner.json_manifests.preferred.get(manifest)
             if file_name is not None:
                 order.order_manifest(manifest)
                 print(f'ordering {file_name}')
+        Logger.stage_info_pop()
 
     def __report_changes(self, record: dict, data: dict):
         change = data.get(RvConstants.CHANGE_LOG)
@@ -2173,7 +2193,7 @@ class GitScanner(object):
         self.data = {}
         self.repo = Repo(Constants.SCHEMA_ROOT)
         self.commit_lut = self.__make_sha_look_up()
-        print('Scanning repository')
+        Logger.stage_info_push('Scanning commit state')
         self.last_commit_sha = self.repo.git.rev_parse(self.repo.head.object.hexsha, short=8)
         self.untracked_or_uncommitted = False
         self.active_branch = self.repo.active_branch
@@ -2181,6 +2201,7 @@ class GitScanner(object):
         for (_path, _stage), entry in self.repo.index.entries.items():
             folder, workbook = self.__get_folder_and_workbook(_path)
             if folder and workbook:
+                Logger.stage_info_push(workbook)
                 if workbook not in RvConstants.EXCLUDED_WORKBOOKS:
                     data = self.data.get(workbook, {})
                     data[folder] = {}
@@ -2225,10 +2246,13 @@ class GitScanner(object):
                     data[folder][RvConstants.PATH] = _path
                     self.data[workbook] = data
                 RvConstants.prn(f'Repo commit state: {workbook}')
+                Logger.stage_info_pop()
         self.json_manifests = JsonManifests(self.repo)
         print('Finished scanning the repository.')
+        Logger.stage_info_pop()
 
     def __make_sha_look_up(self) -> dict:
+        Logger.stage_info_push('SHA Look-up')
         path = os.path.join(Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES, RvConstants.SHA_DICTIONARY)
         branch_name = str(self.repo.active_branch)
         current = None
@@ -2247,24 +2271,30 @@ class GitScanner(object):
             commit_dict, go_back_to = self.__scan_manifests_for_dates()
 
         last_commit = None
+        Logger.stage_info_push('Looping over commits')
         for c in self.repo.iter_commits(branch_name):
             k = c.hexsha
             k = self.repo.git.rev_parse(k, short=8)
+            Logger.stage_info_push(str(c.committed_datetime))
             last_commit = last_commit or c.committed_datetime
             if current is None:
                 current = c.committed_datetime
             else:
                 current = c.committed_datetime if c.committed_datetime < current else current
             commit_dict[k] = c.committed_datetime
+            Logger.stage_info_pop()
             if go_back_to >= current:
                 break
+        Logger.stage_info_pop()
         Utility.save_json({RvConstants.BRANCH: branch_name,
                            RvConstants.YOUNGEST_COMMIT: str(last_commit),
                            RvConstants.SHA_DICT: self.__convert_dates(commit_dict, to_file=True)}, path)
+        Logger.stage_info_pop()
         return commit_dict
 
     @staticmethod
     def __scan_manifests_for_dates() -> Tuple[dict, datetime.datetime]:
+        Logger.stage_info_push('Scanning manifests for SHA')
         commit_dict = {}
         go_back_to = RvConstants.OSDU_R3_DATE
         for file in ReferenceCatalogs.find_files([Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES,
@@ -2284,6 +2314,7 @@ class GitScanner(object):
                             commit_dict[sha] = dt
                         elif str(dt) != str(commit_dict[sha]):
                             commit_dict[sha] = dt if dt < commit_dict[sha] else commit_dict[sha]
+        Logger.stage_info_pop()
         return commit_dict, go_back_to
 
     @staticmethod

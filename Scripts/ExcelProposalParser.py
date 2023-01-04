@@ -22,6 +22,7 @@ from Scripts.Progress import Progress
 class ExcelProposalParser(object):
 
     def __init__(self, spell_checker: OsduSpellChecker, parse_all=False):
+        Logger.stage_info_push('Parsing Proposal')
         self.spell = spell_checker
         self.parse_all = parse_all
         self.current_workbook = ''
@@ -44,10 +45,13 @@ class ExcelProposalParser(object):
         Progress.SCHEMAS_RANGE += len(all_files)
         for file in all_files:
             if self.__parse_this_workbook(file):
+                Logger.stage_info_push(os.path.basename(file))
                 self.__parse_one_proposal_file(file)
+                Logger.stage_info_pop()
             Progress.increment_schemas()
         self.__fix_un_versioned_references()
         self.spell.export()
+        Logger.stage_info_pop()
 
     @staticmethod
     def __parse_this_workbook(file: str) -> bool:
