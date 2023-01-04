@@ -104,10 +104,10 @@ class ProposalSelector(wx.Dialog):
         label_gt = wx.StaticText(self.panel, label="Group Type:", style=wx.ALIGN_RIGHT, size=l_size)
         bs0.Add(label_gt, 1, wx.EXPAND | wx.ALL, 5)
         style = 0 if OsduApp.on_windows() else wx.CB_READONLY
-        branches = [Constants.ABSTRACT, Constants.DATASET_DATA_GROUP_TYPE, Constants.MASTER_DATA_GROUP_TYPE,
-                    Constants.REFERENCE_DATA_GROUP_TYPE, Constants.WPC_GROUP_TYPE, Constants.WP_GROUP_TYPE,
-                    Constants.CONTENT, Constants.INDEX]
-        combo = wx.ComboBox(self.panel, choices=branches, style=style, name='GroupType')
+        groups = [Constants.ABSTRACT, Constants.DATASET_DATA_GROUP_TYPE, Constants.MASTER_DATA_GROUP_TYPE,
+                  Constants.REFERENCE_DATA_GROUP_TYPE, Constants.WPC_GROUP_TYPE, Constants.WP_GROUP_TYPE,
+                  Constants.CONTENT, Constants.INDEX]
+        combo = wx.ComboBox(self.panel, choices=groups, style=style, name='GroupType')
         self.group_type = Constants.REFERENCE_DATA_GROUP_TYPE
         combo.ChangeValue(self.group_type)
         bs0.Add(combo, 2, wx.EXPAND | wx.ALL, 5)
@@ -174,6 +174,8 @@ class ProposalSelector(wx.Dialog):
     def __validate_version(self) -> bool:
         old_v = self.entity_name_version.split('.')[-3:]
         new_v = self.version.split('.')
+        if len(old_v) != 3 or len(new_v) != 3:
+            return False
         if int(old_v[0]) < int(new_v[0]):
             return True
         elif int(old_v[0]) == int(new_v[0]) and int(old_v[1]) < int(new_v[1]):
@@ -707,17 +709,34 @@ class OsduApp(wx.Frame):
                 args = Arguments()
                 args.g = dlg.group_type
                 args.e = dlg.entity_name_version
-                ProposalGenerator(args)
+                pg = ProposalGenerator(args)
+                fn = os.path.basename(pg.workbook.path)
+                gt = os.path.basename(os.path.dirname(pg.workbook_path))
+                info = f'Please open the workbook {fn}\nin folder {gt}\n' \
+                       f'and save it before continuing with the schema generation.'
+                with wx.GenericMessageDialog(self, info, style=wx.OK) as message:
+                    message.ShowModal()
             else:
-                print('Gave up')
+                print('Gave up creating a new proposal workbook')
 
     def __update_proposal(self, mid):
         with ProposalSelector(self.panel, ProposalSelector.UPD_TYPE) as dlg:
             if dlg.ShowModal() == wx.ID_OK:
+                args = Arguments()
+                args.g = dlg.group_type
+                args.e = dlg.entity_name_version
+                args.v = dlg.version
+                pg = ProposalGenerator(args)
+                fn = os.path.basename(pg.workbook.path)
+                gt = os.path.basename(os.path.dirname(pg.workbook_path))
                 print(f'Ok selected: group-type: {dlg.group_type}--{dlg.entity_name_version} '
                       f'new version {dlg.version}')
+                info = f'Please open the workbook {fn}\nin folder {gt}\n' \
+                       f'and save it before continuing with the schema generation.'
+                with wx.GenericMessageDialog(self, info, style=wx.OK) as message:
+                    message.ShowModal()
             else:
-                print('Gave up')
+                print('Gave up incrementing a schema version')
 
     @staticmethod
     def launch_app(arguments=None):
