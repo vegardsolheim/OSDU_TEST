@@ -139,7 +139,6 @@ class ProposalSelector(wx.Dialog):
         self.__validate()
 
     def __on_group_type_select(self, event):
-        cid = event.EventObject.GetId()
         self.group_type = event.EventObject.GetValue()
         self.entity_name_version = self.env_txt_ctrl.GetLineText(0)
         self.__validate()
@@ -176,11 +175,9 @@ class ProposalSelector(wx.Dialog):
         new_v = self.version.split('.')
         if len(old_v) != 3 or len(new_v) != 3:
             return False
-        if int(old_v[0]) < int(new_v[0]):
-            return True
-        elif int(old_v[0]) == int(new_v[0]) and int(old_v[1]) < int(new_v[1]):
-            return True
-        elif int(old_v[0]) == int(new_v[0]) and int(old_v[1]) == int(new_v[1]) and int(old_v[2]) < int(new_v[2]):
+        if (int(old_v[0]) < int(new_v[0])) or \
+                (int(old_v[0]) == int(new_v[0]) and int(old_v[1]) < int(new_v[1])) or \
+                (int(old_v[0]) == int(new_v[0]) and int(old_v[1]) == int(new_v[1]) and int(old_v[2]) < int(new_v[2])):
             return True
         return False
 
@@ -201,8 +198,6 @@ class OsduApp(wx.Frame):
 
     def __init__(self):
         self.__start_date = datetime.datetime.now(datetime.timezone.utc)
-        self.__override_manifest_generator_option = None
-        self.__last_generator_message = ''
         self.__manifest_generator_options = None
         self.widget_to_function = {}
         self.schema_repo_branch = None
@@ -336,84 +331,84 @@ class OsduApp(wx.Frame):
     def __setup_function_menu(self, menu_bar: wx.MenuBar):
         functions_menu = wx.Menu()
         label = 'Report Orphan Types'
-        help = 'Report types, which are not referred to by any other type. ' \
+        c_hlp = 'Report types, which are not referred to by any other type. ' \
                'Unused reference-data types are considered real orphans.'
-        m_widget = functions_menu.Append(wx.ID_ANY, label, help)
+        m_widget = functions_menu.Append(wx.ID_ANY, label, c_hlp)
         self.__populate_widget_function_lookup(m_widget, self.__on_report_orphans,
-                                               f'Function "{label}"\n{help}')
+                                               f'Function "{label}"\n{c_hlp}')
         label = 'Analyse and report reference values schemas/workbooks/manifests'
-        help = 'Report types, which do not have schema and/or  reference-value workbook and/or manifest. ' \
+        c_hlp = 'Report types, which do not have schema and/or  reference-value workbook and/or manifest. ' \
                'Also report duplicate workbook and manifest files (Authoring/Published or FIXED/OPEN/LOCAL/Missing).'
-        m_widget = functions_menu.Append(wx.ID_ANY, label, help)
+        m_widget = functions_menu.Append(wx.ID_ANY, label, c_hlp)
         self.__populate_widget_function_lookup(m_widget, self.__report_reference_value_problems,
-                                               f'Function "{label}"\n{help}')
+                                               f'Function "{label}"\n{c_hlp}')
         label = 'Validate Internal Links'
-        help = 'Look for broken hyperlinks in the repository.'
-        m_widget = functions_menu.Append(wx.ID_ANY, label, help)
+        c_hlp = 'Look for broken hyperlinks in the repository.'
+        m_widget = functions_menu.Append(wx.ID_ANY, label, c_hlp)
         self.__populate_widget_function_lookup(m_widget, ValidateInternalLinks().validate,
-                                               f'Function "{label}"\n{help}')
+                                               f'Function "{label}"\n{c_hlp}')
         label = 'Refresh Usage Guide and Glossary, validate Hyperlinks'
-        help = 'Refresh Usage Guide chapter numbering, update Glossary and index, ' \
+        c_hlp = 'Refresh Usage Guide chapter numbering, update Glossary and index, ' \
                'look for broken hyperlinks in the repository.'
-        m_widget = functions_menu.Append(wx.ID_ANY, label, help)
+        m_widget = functions_menu.Append(wx.ID_ANY, label, c_hlp)
         self.__populate_widget_function_lookup(m_widget, self.__usage_guide_glossary_validate_hyperlinks,
-                                               f'Function "{label}"\n{help}')
+                                               f'Function "{label}"\n{c_hlp}')
         functions_menu.AppendSeparator()
         label = 'Create Reference Value workbooks for new reference-data schemas'
-        help = 'Create empty Reference Value workbooks for new reference-data schemas ' \
+        c_hlp = 'Create empty Reference Value workbooks for new reference-data schemas ' \
                'with schema properties as sheet columns.'
-        m_widget = functions_menu.Append(wx.ID_ANY, label, help)
+        m_widget = functions_menu.Append(wx.ID_ANY, label, c_hlp)
         self.__populate_widget_function_lookup(m_widget, self.__create_missing_reference_value_workbooks,
-                                               f'Function "{label}"\n{help}')
+                                               f'Function "{label}"\n{c_hlp}')
         functions_menu.AppendSeparator()
         label = 'Create Remote Branch Report'
-        help = 'Create Remote Branch Report to identify stale branches.'
-        m_widget = functions_menu.Append(wx.ID_ANY, label, help)
+        c_hlp = 'Create Remote Branch Report to identify stale branches.'
+        m_widget = functions_menu.Append(wx.ID_ANY, label, c_hlp)
         self.__populate_widget_function_lookup(m_widget, self.__branch_report,
-                                               f'Function "{label}"\n{help}')
+                                               f'Function "{label}"\n{c_hlp}')
         menu_bar.Append(functions_menu, "&Functions")
 
     def __setup_proposal_options(self, menu_bar):
         options = wx.Menu()
         label = 'Create new proposal'
-        help = 'Create a new proposal workbook by specifying group-type and EntityType version ' \
+        c_hlp = 'Create a new proposal workbook by specifying group-type and EntityType version ' \
                '(file name format EntityType.1.0.0).'
-        m_widget = options.Append(wx.ID_ANY, label, help)
+        m_widget = options.Append(wx.ID_ANY, label, c_hlp)
         self.__populate_widget_function_lookup(m_widget, self.__new_proposal,
-                                               f'Proposals menu "{label}"\n{help}')
+                                               f'Proposals menu "{label}"\n{c_hlp}')
         label = 'Create new version proposal from an existing schema'
-        help = 'Create a new, incremental proposal workbook version for an existing schema version.'
-        m_widget = options.Append(wx.ID_ANY, label, help)
+        c_hlp = 'Create a new, incremental proposal workbook version for an existing schema version.'
+        m_widget = options.Append(wx.ID_ANY, label, c_hlp)
         self.__populate_widget_function_lookup(m_widget, self.__update_proposal,
-                                               f'Proposals menu "{label}"\n{help}')
+                                               f'Proposals menu "{label}"\n{c_hlp}')
         menu_bar.Append(options, "&Proposals")
 
     def __setup_manifest_generator_options(self, menu_bar) -> dict:
         options = wx.Menu()
         label = 'Force re-parsing of all workbooks (toggle)'
-        help = 'Independent of the last modification dates, re-parse the ' \
-               'reference value workbooks to generate the manifests if checked; else skip parsing.'
-        m_widget = options.Append(wx.ID_ANY, label, help, kind=wx.ITEM_CHECK)
+        c_hlp = 'Independent of the last modification dates, re-parse the ' \
+                'reference value workbooks to generate the manifests if checked; else skip parsing.'
+        m_widget = options.Append(wx.ID_ANY, label, c_hlp, kind=wx.ITEM_CHECK)
         options.Check(m_widget.Id, False)
         result = {'Reparse': m_widget.Id}
         self.__populate_widget_function_lookup(m_widget, self.__generator_options,
-                                               f'Manifest Generation option "{label}"\n{help}')
+                                               f'Manifest Generation option "{label}"\n{c_hlp}')
         label = 'Run integrity tests on generated manifests (toggle)'
-        help = 'If checked, check manifests for referential integrity and record sequence. This is time consuming.'
-        m_widget = options.Append(wx.ID_ANY, label, help, kind=wx.ITEM_CHECK)
+        c_hlp = 'If checked, check manifests for referential integrity and record sequence. This is time consuming.'
+        m_widget = options.Append(wx.ID_ANY, label, c_hlp, kind=wx.ITEM_CHECK)
         options.Check(m_widget.Id, False)
         result['IntegrityTest'] = m_widget.Id
         self.__populate_widget_function_lookup(m_widget, self.__generator_options,
-                                               f'Manifest Generation option "{label}"\n{help}')
+                                               f'Manifest Generation option "{label}"\n{c_hlp}')
         options.AppendSeparator()
         options.AppendSeparator()
         label = 'Compare against Community Repo'
-        help = 'Check manifests against Community Repository and ' \
-               'compute changed, added and dropped records (the latter are clearly undesirable).'
-        m_widget = options.Append(wx.ID_ANY, label, help)
+        c_hlp = 'Check manifests against Community Repository and ' \
+                'compute changed, added and dropped records (the latter are clearly undesirable).'
+        m_widget = options.Append(wx.ID_ANY, label, c_hlp)
         result['CommunityCompare'] = m_widget.Id
         self.__populate_widget_function_lookup(m_widget, self.__generator_options,
-                                               f'Manifest Generation function "{label}"\n{help}')
+                                               f'Manifest Generation function "{label}"\n{c_hlp}')
         menu_bar.Append(options, "&Manifest Generation")
 
         self.__manifest_generator_options = options
