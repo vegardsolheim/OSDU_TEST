@@ -220,8 +220,7 @@ class SchemaServiceBootstrapper(object):
             return file_reference  # this is not a file reference
         fn = file_reference.split('/')[-1].replace(Constants.JSON_EXTENSION, '')
         gt = Constants.MANIFEST if fn.startswith(Constants.GENERIC) else Constants.ABSTRACT
-        etv = f'{gt}{Constants.SEPARATOR_UNESCAPED}{fn}'
-        return etv
+        return f'{gt}{Constants.SEPARATOR_UNESCAPED}{fn}'
 
     @staticmethod
     def __restore_old_order(new_order: list[str]) -> list[str]:

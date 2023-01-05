@@ -2,15 +2,16 @@ import json
 import os
 import csv
 import re
-from ManifestGenerator import RvConstants
+from Scripts.ManifestGenerator import RvConstants
+from Scripts.Utility import Utility
 
 
 class IcsChart(object):
     def __init__(self):
         path = os.path.join('Data', 'time_interval_data.json')
-        self.intervals = RvConstants.load_json(path)
+        self.intervals = Utility.load_json(path)
         path = os.path.join('Data', 'timeline_data.json')
-        self.members = self.__make_dictionary(RvConstants.load_json(path))
+        self.members = self.__make_dictionary(Utility.load_json(path))
         self.chart = {}
         self.__create_chart()
         self.__write_chart()
@@ -30,16 +31,14 @@ class IcsChart(object):
     def __make_dictionary(things: list) -> dict:
         result = {}
         for thing in things:
-            mid = thing.get('id')
-            if mid:
+            if mid := thing.get('id'):
                 result[mid] = thing
         return result
 
     def __create_chart(self):
         ranks = []
         for mid, member in self.members.items():
-            interval = self.intervals.get(mid)
-            if interval:
+            if interval := self.intervals.get(mid):
                 begin = interval['hasBeginning']
                 end = interval['hasEnd']
                 key = mid.split('/')[-1]
@@ -55,7 +54,7 @@ class IcsChart(object):
                 if hierarchy not in ranks:
                     ranks.append(hierarchy)
                 fill = member['fill']
-                description = 'The {} {} [{}-{}]'.format(name, member['type'].title(), begin, end)
+                description = f"The {name} {member['type'].title()} [{begin}-{end}]"
                 relationship = ':reference-data--ChronoStratigraphy:{}:'
                 parents = [RvConstants.SRN_NAMESPACE_PREFIX + relationship.format(self.__make_flattened_name(p)) for p in
                            member['broad']]
@@ -98,8 +97,7 @@ class IcsChart(object):
         go = True
         cid = mid
         while go:
-            member = self.members.get(cid)
-            if member:
+            if member := self.members.get(cid):
                 name = member['id'].split('/')[-1]
                 parts.append(name)
                 cis = member.get('broad')
@@ -124,7 +122,7 @@ class IcsChart(object):
             'age': 'Stage',
             'chron': 'Chronozone'
         }
-        return 'Chronostratigraphic.{}'.format(translate.get(h, h))
+        return f'Chronostratigraphic.{translate.get(h, h)}'
 
     @staticmethod
     def __camel_case_split(text):
