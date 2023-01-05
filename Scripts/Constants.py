@@ -170,7 +170,8 @@ class Constants(object):
     DEFAULT_AUTHORITY = ['OSDU']
     DEFAULT_SRN_NAMESPACE = 'namespace'
     DEFAULT_KIND_AUTHORITY = 'osdu'
-    SYSTEM_PROPERTIES_KIND = 'schema-namespace:source-context:entity-type:0.0.0'
+    SYSTEM_PROPERTIES_KIND = 'schema-namespace:source-context:entity-type:0.0.0'  # exception, acting as a pseudo kind
+    SYSTEM_PROPERTIES_KIND_SCHEMA = 'osdu:wks:AbstractSystemProperties:1.0.0'  # schema kind for the above
     DATA_COLLECTION_KIND = '{}:{}:DataCollection'.format(DEFAULT_KIND_AUTHORITY, WKS)
     MANIFEST_KIND = '{}:{}:Manifest'.format(DEFAULT_KIND_AUTHORITY, WKS)
     DATA_OWNERS_GROUP = '{{DATA_OWNERS_GROUP}}'

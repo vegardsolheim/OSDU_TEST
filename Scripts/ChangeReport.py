@@ -3,6 +3,7 @@ import json
 import pathlib
 from typing import Union
 
+import Scripts.EntityDependencies
 from Scripts.Constants import Constants
 from Scripts.CommunityRepo import CommunityRepo
 from Scripts.Utility import Utility
@@ -27,6 +28,8 @@ class ChangeReport(object):
     JSON_KEYS = ['description', 'title', 'pattern', 'example']
     SKIP = ['schema-namespace:source-context:entity-type:0.0.0', 'osdu:wks:Proposals--Proposals_Template:1.0.0']
     FIXED = '`{}`'
+    __MISSING_LINK = '|`'
+    __FIXED_TAG = '`'
     CHANGE_REPORTS_FOLDER = '_ChangeReports'
 
     @staticmethod
@@ -34,9 +37,9 @@ class ChangeReport(object):
         path_parts = [Constants.ER_FOLDER[0], 'ChangeReport.md']
         return os.path.join(Constants.SCHEMA_ROOT, *path_parts)
 
-    def __get_change_report_path_with_date(self):
-        path_parts = [Constants.ER_FOLDER[0], self.CHANGE_REPORTS_FOLDER, f'ChangeReport-{self.last_upd}.md']
-
+    @staticmethod
+    def __get_change_report_path_with_date(last_upd: str):
+        path_parts = [Constants.ER_FOLDER[0], ChangeReport.CHANGE_REPORTS_FOLDER, f'ChangeReport-{last_upd}.md']
         return os.path.join(Constants.SCHEMA_ROOT, *path_parts)
 
     def __init__(self, dependencies: dict):
@@ -49,7 +52,8 @@ class ChangeReport(object):
         self.COMMUNITY = os.getenv('COMMUNITY_SCHEMA_REPO')
         print(f'ChangeReport.COMMUNITY: {str(self.COMMUNITY)}')
         self.report_dir = os.path.dirname(self.get_change_report_path())
-        self.report_dir_w_date = os.path.dirname(self.__get_change_report_path_with_date())
+        self.last_upd = None
+        self.report_dir_w_date = None
         self.__count = 0
         self.__parent_key = ''
         self.baseline_schemas = {}
@@ -61,9 +65,11 @@ class ChangeReport(object):
             if community_repo.ok:
                 self.lines.extend(community_repo.report())
                 self.last_upd = community_repo.last_update_date()
+                self.report_dir_w_date = os.path.dirname(self.__get_change_report_path_with_date(self.last_upd))
             self.__load_reference_schema_paths()
             self.__load_local_schema_paths()
             self.__save_report()
+            SchemaInfo.remove_kinds_without_schema(self.local_schemas)
             SchemaInfo.save_schema_status_dictionary()
         Logger.stage_info_pop()
 
@@ -96,6 +102,7 @@ class ChangeReport(object):
                 continue
             if kind is not None:
                 SchemaInfo.set_schema_status(kind, review_status)
+                self.local_schemas[kind] = file
             status_loc = SchemaInfo.get_schema_status(kind)
             sem_version_report = self.__check_semantic_version(older, file)
             older = file
@@ -105,7 +112,7 @@ class ChangeReport(object):
                                    self.TBL_FMT.format(*self.TBL_SEP)])
 
                 last_gty = gty
-            fixed_kind = self.__hyperlinked_kind(e_to_md, kind)
+            fixed_kind = self.__hyperlinked_kind(e_to_md, kind, self.report_dir_w_date)
             if kind in self.baseline_schemas:
                 status_cty = self.__get_community_status(kind)
                 analysis = self.__analyse(kind, schema) + sem_version_report
@@ -137,11 +144,12 @@ class ChangeReport(object):
                                self.TBL_FMT.format(*self.TBL_HEADERS), self.TBL_FMT.format(*self.TBL_SEP)])
             self.lines.extend(summary_new)
 
-    def __hyperlinked_kind(self, e_to_md: EntityTypeToMarkdown, kind: str) -> str:
-        fixed_kind = self.FIXED.format(kind)
+    @staticmethod
+    def __hyperlinked_kind(e_to_md: EntityTypeToMarkdown, kind: str, report_dir: str) -> str:
+        fixed_kind = ChangeReport.FIXED.format(kind)
         md = e_to_md.find_markdown_for_kind(kind)
         if md is not None:
-            relative_md = pathlib.Path(os.path.relpath(md, self.report_dir_w_date)).as_posix()
+            relative_md = pathlib.Path(os.path.relpath(md, report_dir)).as_posix()
             fixed_kind = f'&rarr; [{fixed_kind}]({relative_md})'
         return fixed_kind
 
@@ -173,7 +181,9 @@ class ChangeReport(object):
         return result
 
     def __save_report(self):
-        path = self.__get_change_report_path_with_date()
+        if not self.last_upd:
+            return
+        path = self.__get_change_report_path_with_date(self.last_upd)
         os.makedirs(os.path.dirname(path), exist_ok=True)
         with open(path, "w", encoding=Constants.UTF8) as text_file:
             text_file.writelines('\n'.join(self.lines))
@@ -289,3 +299,35 @@ class ChangeReport(object):
             if key not in keys:
                 keys.append(key)
         return keys
+
+    @staticmethod
+    def update_change_report_links():
+        community_repo = CommunityRepo()
+        if not community_repo.ok:
+            return
+        write_md = False
+        last_upd = community_repo.last_update_date()
+        path = ChangeReport.__get_change_report_path_with_date(last_upd)
+        path_dir = os.path.dirname(path)
+        lines = Utility.load_md(path)
+        e_to_md = EntityTypeToMarkdown()
+        for i, line in enumerate(lines):
+            if line.startswith(ChangeReport.__MISSING_LINK):
+                parts = line.split(ChangeReport.__FIXED_TAG)
+                if len(parts) > 2:
+                    kind = parts[1]
+                    fixed_kind = f'|{ChangeReport.__hyperlinked_kind(e_to_md, kind, path_dir)}'
+                    non_link = f'{ChangeReport.__MISSING_LINK}{kind}{ChangeReport.__FIXED_TAG}'
+                    new_line = line.replace(non_link, fixed_kind)
+                    lines[i] = new_line
+                    write_md = True
+        if write_md:
+            Utility.save_md(lines, path)
+
+
+if __name__ == '__main__':
+    ChangeReport(Scripts.EntityDependencies.EntityDependencies().ENTITY_DEPENDENCIES)
+    # ChangeReport.update_change_report_links()
+
+
+

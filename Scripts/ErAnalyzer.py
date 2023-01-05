@@ -20,7 +20,7 @@ from Scripts.SchemaInfo import SchemaInfo
 from Scripts.ErDiagram import SimpleErDiagram, ErDefinition
 from Scripts.EntityInfo import EntityInfo
 from Scripts.LocalRepo import LocalRepo
-
+from Scripts.ChangeReport import ChangeReport
 
 class ErAnalyzerArguments(object):
     SUPPRESS_V = 'AbstractCommonResources,AbstractFeatureCollection,AbstractAnyCrsFeatureCollection,AbstractMetaItem'
@@ -134,7 +134,7 @@ class ErAnalyzer(object):
                 Progress.DOCUMENTATIONS_RANGE += len(entities)
                 count += 1  # emergency break
         Report.create_e_r_readme()
-
+        ChangeReport.update_change_report_links()  # now that we have the md files, make the missing links
 
     @staticmethod
     def __all_entities():
