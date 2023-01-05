@@ -11,7 +11,7 @@ from Scripts.Logger import Logger
 
 
 class SchemaServiceBootstrapper(object):
-    TARGET_FOLDERS = ['SchemaServiceBootstrap', 'shared-schemas', 'osdu']
+    TARGET_FOLDERS = ['SchemaRegistrationResources', 'shared-schemas', 'osdu']
     OSDU_WKS = 'osdu:wks:'
     SKIP = ['abstract--AbstractSystemProperties.1.0.0.json', 'AbstractSystemProperties.1.0.0.json',
             'SchemaStatus.json', 'Proposal_Template.1.0.0.json']
