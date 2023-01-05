@@ -239,9 +239,11 @@ class Report(object):
     def __report_type_meta(schema: dict) -> list:
         lines = []
         if kind := schema.get(Constants.X_SCHEMA_SOURCE):
-            status = SchemaInfo.get_schema_status(kind)
+            status = 'Never bootstrapped (not deployed)' \
+                if kind == Constants.SYSTEM_PROPERTIES_KIND \
+                else SchemaInfo.get_schema_status(kind)
             major = Constants.major_version_from_kind(kind)
-            is_experimental = ' - Experimental schema, which will be updated in place and require re-indexing of data.' \
+            is_experimental = ' - Experimental schema, which will be updated in place and require re-indexing of data.'\
                 if major == "0" else ''
             lines.append(f'* Schema status: {status}{is_experimental}')
 

@@ -7,7 +7,7 @@
 # OSDU System Properties
 System properties to be injected at root level by the OsduSchemaComposer script.
 * Source `kind` (`x-osdu-schema-source`): `schema-namespace:source-context:entity-type:0.0.0`
-* Schema status: PUBLISHED
+* Schema status: Never bootstrapped (not deployed)
 * Link to &rarr; [Authoring Schema AbstractSystemProperties.1.0.0.json](../../Authoring/abstract/AbstractSystemProperties.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractSystemProperties.1.0.0.json](../../Generated/abstract/AbstractSystemProperties.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource AbstractSystemProperties.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//abstract/AbstractSystemProperties.1.0.0.json)
