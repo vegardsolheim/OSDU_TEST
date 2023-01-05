@@ -16,18 +16,19 @@ class SchemaServiceBootstrapper(object):
     SKIP = ['abstract--AbstractSystemProperties.1.0.0.json', 'AbstractSystemProperties.1.0.0.json',
             'SchemaStatus.json', 'Proposal_Template.1.0.0.json']
 
-    def __init__(self):
-        parser = argparse.ArgumentParser(
-            description="Given the generated schemas, create bootstrap records for the Schema Service.")
-        parser.add_argument('-a', type=str,
-                            help='The schema authority or data-partition, which becomes the first part of the kind.'
-                                 ' no argument: {{schema-authority}} as variable',
-                            default='{{schema-authority}}')
-        parser.add_argument('-l', type=str,
-                            help='The name of the load_sequence file version (default 1.0.0)',
-                            default='1.0.0')
+    def __init__(self, arguments=None):
+        if arguments is None:
+            parser = argparse.ArgumentParser(
+                description="Given the generated schemas, create bootstrap records for the Schema Service.")
+            parser.add_argument('-a', type=str,
+                                help='The schema authority or data-partition, which becomes the first part of the kind.'
+                                     ' no argument: {{schema-authority}} as variable',
+                                default='{{schema-authority}}')
+            parser.add_argument('-l', type=str,
+                                help='The name of the load_sequence file version (default 1.0.0)',
+                                default='1.0.0')
 
-        arguments = parser.parse_args()
+            arguments = parser.parse_args()
         SchemaInfo.reset()
         SchemaInfo.set_schema_authority(arguments.a)
         self.custom_wks = f'{arguments.a}:wks:'
@@ -37,6 +38,7 @@ class SchemaServiceBootstrapper(object):
         dp = os.path.join(Constants.SCHEMA_ROOT, *Constants.ER_FOLDER, Constants.DEPENDENCIES)
         self.dependencies = Utility.load_json(dp)
 
+        Logger.stage_info_push('Creating Schema Bootstrap Registration Resources')
         paths = Utility.find_files(Constants.GENERATED_FOLDER, Constants.SCHEMA_ROOT)  # all .json
         for path in paths:
             if self.__do_not_skip_me(os.path.basename(path)):
@@ -44,8 +46,14 @@ class SchemaServiceBootstrapper(object):
                 self.__swap_file_reference_with_kind(schema)
                 schema_info = self.__make_schema_info(schema)
                 self.__save_bootstrap_file(schema_info, schema, path)
+        Logger.stage_info_pop()
         self.__build_dependency_list()
         Logger.report(False)
+
+    @staticmethod
+    def external_arguments() -> argparse.Namespace:
+        controls = {'a': '{{schema-authority}}', 'l': '1.0.0'}
+        return argparse.Namespace(**controls)
 
     def __make_schema_info(self, schema: dict) -> dict:
         kind = schema.get(Constants.X_SCHEMA_SOURCE)
@@ -56,6 +64,7 @@ class SchemaServiceBootstrapper(object):
         return SchemaInfo(kind).get_info()
 
     def __build_dependency_list(self):
+        Logger.stage_info_push('Compute Registration Sequence')
         done = []
         for key, dep_info in self.dependencies.items():
             if '*' not in key:  # no wildcard abstract types
@@ -66,6 +75,7 @@ class SchemaServiceBootstrapper(object):
         self.__validate_incremental_sequence(done)
         load_sequence = self.__make_load_sequence(done)
         Utility.save_json(load_sequence, self.load_seq_path)
+        Logger.stage_info_pop()
 
     @staticmethod
     def __validate_incremental_sequence(sequence: list):

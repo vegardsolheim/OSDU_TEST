@@ -26,6 +26,7 @@ from Scripts.ReferenceDataOrphanCheck import ReferenceDataOrphanCheck
 from Scripts.SchemaUpgradeConfiguration import SchemaUpgradeConfiguration, SchemaUpgradeReferenceCatalog
 from Scripts.SchemaUpgradeConfigurationTester import SchemaUpgradeTester
 from Scripts.ManifestGenerator import ManifestGenerator
+from Scripts.SchemaServiceBootstrapper import SchemaServiceBootstrapper
 
 
 class PairedRepos(object):
@@ -365,12 +366,18 @@ class OsduApp(wx.Frame):
         self.__populate_widget_function_lookup(m_widget, self.__create_missing_reference_value_workbooks,
                                                f'Function "{label}"\n{c_hlp}')
         functions_menu.AppendSeparator()
+        label = 'Create Bootstrap Resources'
+        c_hlp = 'Create the Schema Service bootstrap resources in ./SchemaRegistrationResources/shared-schemas/osdu.'
+        m_widget = functions_menu.Append(wx.ID_ANY, label, c_hlp)
+        self.__populate_widget_function_lookup(m_widget, self.__bootstrap,
+                                               f'Function "{label}"\n{c_hlp}')
+        menu_bar.Append(functions_menu, "&Functions")
+        functions_menu.AppendSeparator()
         label = 'Create Remote Branch Report'
         c_hlp = 'Create Remote Branch Report to identify stale branches.'
         m_widget = functions_menu.Append(wx.ID_ANY, label, c_hlp)
         self.__populate_widget_function_lookup(m_widget, self.__branch_report,
                                                f'Function "{label}"\n{c_hlp}')
-        menu_bar.Append(functions_menu, "&Functions")
 
     def __setup_proposal_options(self, menu_bar):
         options = wx.Menu()
@@ -696,6 +703,10 @@ class OsduApp(wx.Frame):
         with wx.ProgressDialog('Branch Report Progress', 'Computing Branch Status...', parent=self,
                                style=wx.PD_AUTO_HIDE | wx.PD_APP_MODAL | wx.CANCEL) as progress:
             bsr.report(progress)
+
+    def __bootstrap(self, mid):
+        arguments = SchemaServiceBootstrapper.external_arguments()
+        SchemaServiceBootstrapper(arguments)
 
     def __generator_options(self, mid):
         message = ''
