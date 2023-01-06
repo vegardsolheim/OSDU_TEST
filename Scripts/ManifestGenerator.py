@@ -2037,8 +2037,8 @@ class ManifestGenerator(object):
         cdt = None
         old_rel_path, new_rel_path = self.__get_relative_paths(current_path)
         if not src[:-1].endswith(GitScanner.NO_SHA) or always_set_source:
-            if (committed_path != old_rel_path or committed_path != new_rel_path) and committed_path.startswith(
-                    'Authoring'):  # Authoring > Published
+            moved = self.__moving_authoring_to_published(committed_path, old_rel_path, new_rel_path)
+            if moved:  # Authoring > Published
                 sha = workbook_sha  # take workbook sha, update RvConstants.DATA_SOURCE
                 record[RvConstants.SYS_DATA][RvConstants.DATA_SOURCE] = RvConstants.DATA_SOURCE_FMT.format(old_rel_path,
                                                                                                            workbook_sha)
@@ -2182,6 +2182,28 @@ class ManifestGenerator(object):
         rid = record.get(RvConstants.SYS_ID)
         if change and kind and rid:
             self.change_report_dict.add_one_change_log_record(kind, rid, change)
+
+    @staticmethod
+    def __moving_authoring_to_published(committed_path: str,
+                                        old_rel_path: str,
+                                        new_rel_path: str) -> bool:
+        committed_path_f = ManifestGenerator.__get_workbook_folder(committed_path)
+        old_rel_path_f = ManifestGenerator.__get_workbook_folder(old_rel_path)
+        new_rel_path_f = ManifestGenerator.__get_workbook_folder(new_rel_path)
+        if not committed_path_f or not old_rel_path_f or not new_rel_path_f:
+            return True
+        return (committed_path_f != old_rel_path_f or committed_path_f != new_rel_path_f) and \
+            committed_path_f == RvConstants.AUTHORING
+
+    @staticmethod
+    def __get_workbook_folder(repo_path: str) -> Union[str, None]:
+        path = os.path.split(repo_path)[0]
+        while(path):
+            parts = os.path.split(path)
+            if parts[-1] in [RvConstants.AUTHORING, RvConstants.PUBLISHED]:
+                return parts[-1]
+            path = parts[0]
+        return None
 
 
 class GitScanner(object):
