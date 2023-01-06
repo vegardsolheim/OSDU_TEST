@@ -1,0 +1,12 @@
+{
+  "Description": "Mappings using 'pretty' symbols, which are later encoded with \\u unicode. The actual mapping is done programmatically in EnergisticsPropertyConverter.py in order to capture all unit symbols. The actual mapping report is - for better usability converted into an Excel workbook (UnitOfMeasure-OilFieldFriendlySymbols.xlsx), which is manually created from the report output.",
+  "Swap": {
+    "1/2 ": "½ ",
+    "in2": "in²",
+    "in3": "in³",
+    "2": "²",
+    "3": "³",
+    "dega": "°",
+    " in": "\""
+  }
+}

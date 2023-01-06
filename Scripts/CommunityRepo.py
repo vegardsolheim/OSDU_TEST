@@ -3,13 +3,16 @@ from git import Repo, IndexFile, Remote, GitCommandError
 from typing import Tuple
 
 from Scripts.LocalRepo import LocalRepo
+from Scripts.Logger import Logger
 
 
 class CommunityRepo(object):
-    def __init__(self):
+    def __init__(self, path=None):
         self.ok = False
-        path = os.getenv('COMMUNITY_SCHEMA_REPO')
+        if path is None:
+            path = os.getenv('COMMUNITY_SCHEMA_REPO')
         if path is not None:
+            Logger.stage_info_push('Pulling Community GitLab Repo')
             self.community_repo = Repo(path)
             self.master = self.community_repo.heads.master
             self.index = IndexFile(self.community_repo)
@@ -25,27 +28,28 @@ class CommunityRepo(object):
                 self.url = LocalRepo.remove_credentials(item)
                 break
             self.ok = True
+            Logger.stage_info_pop()
 
     def report(self) -> list:
+        if not self.ok:
+            return []
         lines = []
-        if self.ok:
-            fmt = '|{}|{}|{}|'
-            link = '[{}]({})'
-            lines.append('\n')
-            dd_url = LocalRepo().remote_url
-            community = f'url: {link.format(self.url, self.url)}'
-            local = f'Data Definitions : {LocalRepo().branch_name}</br>url: {link.format(dd_url, dd_url)}'
+        fmt = '|{}|{}|{}|'
+        link = '[{}]({})'
+        lines.append('\n')
+        dd_url = LocalRepo().remote_url
+        community = f'url: {link.format(self.url, self.url)}'
+        local = f'Data Definitions : {LocalRepo().branch_name}</br>url: {link.format(dd_url, dd_url)}'
 
-            update_time, update_author, update_sha = self.__local_repo_info()
-            lines.extend((
-                fmt.format('Reference Information', 'Community Repository', 'Branch'),
-                fmt.format('----', '----', '----'),
-                fmt.format('Repository', community, local),
-                fmt.format('Last updated', str(self.commit.committed_datetime), update_time, ),
-                fmt.format('Last changed by', self.commit.author.name, update_author),
-                fmt.format('Commit SHA', self.commit.hexsha, update_sha),
-                '\n'))
-
+        update_time, update_author, update_sha = self.__local_repo_info()
+        lines.extend((
+            fmt.format('Reference Information', 'Community Repository', 'Branch'),
+            fmt.format('----', '----', '----'),
+            fmt.format('Repository', community, local),
+            fmt.format('Last updated', str(self.commit.committed_datetime), update_time, ),
+            fmt.format('Last changed by', self.commit.author.name, update_author),
+            fmt.format('Commit SHA', self.commit.hexsha, update_sha),
+            '\n'))
         return lines
 
     @staticmethod
@@ -54,10 +58,12 @@ class CommunityRepo(object):
         repo = LocalRepo()
         if repo.branch_name == 'master':
             return str(repo.repo.active_branch.commit.committed_datetime), \
-                   repo.repo.active_branch.commit.committer.name, \
-                   repo.repo.active_branch.commit.hexsha
+                repo.repo.active_branch.commit.committer.name, \
+                repo.repo.active_branch.commit.hexsha
         return upd, upd, upd
 
     def last_update_date(self) -> str:
+        if not self.ok:
+            return ''
         last_upd = self.commit.committed_datetime
         return last_upd.date().isoformat()

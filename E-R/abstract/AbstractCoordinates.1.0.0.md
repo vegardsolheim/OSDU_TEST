@@ -1,18 +1,19 @@
 <a name="TOC"></a>
+
 ### Table of Contents
 
 [[_TOC_]]
 
-# AbstractCoordinates 
+# AbstractCoordinates
 A geographic position on the surface of the earth.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractCoordinates:1.0.0`
 * Schema status: PUBLISHED
 * Link to &rarr; [Authoring Schema AbstractCoordinates.1.0.0.json](../../Authoring/abstract/AbstractCoordinates.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractCoordinates.1.0.0.json](../../Generated/abstract/AbstractCoordinates.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource AbstractCoordinates.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//abstract/AbstractCoordinates.1.0.0.json)
- 
+
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
+
 
 # E-R Diagrams AbstractCoordinates
 
@@ -21,37 +22,37 @@ A geographic position on the surface of the earth.
 
 ![AbstractCoordinates](../_diagrams/abstract/AbstractCoordinates.1.0.0.png)
 
- 
+
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
+
 
 ## AbstractCoordinates Referenced by other Entities
 
 ![AbstractCoordinates](../_diagrams/abstract/AbstractCoordinates.1.0.0.ref.png)
 
- 
+
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
+
 
 ## Legend
 
 ![Legend](../_diagrams/Legend.png)
 
- 
+
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
+
 
 # AbstractCoordinates Properties
 
 ## Table of AbstractCoordinates Properties (Version 1.0.0)
- 
+
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |X| |number|optional|X|x is Easting or Longitude.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |Y| |number|optional|Y|y is Northing or Latitude.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
- 
+
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
+
 
 # AbstractCoordinates.1.0.0 Usage
 
@@ -59,9 +60,9 @@ A geographic position on the surface of the earth.
 |-----|-----|-----|-----|-----|
 | Included by | [AbstractBinGrid.1.0.0](AbstractBinGrid.1.0.0.md) | ABCDBinGridLocalCoordinates[] | many (as array) |  |
 | Included by | [AbstractBinGrid.1.1.0](AbstractBinGrid.1.1.0.md) | ABCDBinGridLocalCoordinates[] | many (as array) | Deprecated |
- 
+
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
+
 
 # About the Report
 
@@ -82,9 +83,9 @@ Arrays are indicated in "Cumulative Name" by `[]`.
 
 In some places the schema uses the `oneOf` JSON schema keyword. The array members represent schema options or alternatives. Only one option is realized in a specific record. For the documentation the alternatives are listed in the "Parent Type" column with the `oneOf[n]` label; "n" represents the running number of the option in the `oneOf` array.
 
- 
+
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
+
 # Copyright Notice
 _**Copyright 2022, The Open Group**_ <br/>
 _Licensed under the Apache License, Version 2.0 (the "License"); you may not use this file except in compliance with the License. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0 . Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License._

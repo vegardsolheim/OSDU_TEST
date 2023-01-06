@@ -25,9 +25,5 @@ skinparam class {
 package "AbstractQualityMetric Outgoing Relationships View" <<rectangle>>
 {
 abstract "<size:16>AbstractQualityMetric</size>" as AbstractQualityMetric <<abstract>>
-
-class "Reference Data Relationships" <<reference-data>> {
-}
-"AbstractQualityMetric" .up.> "Reference Data Relationships"
 }
 @enduml

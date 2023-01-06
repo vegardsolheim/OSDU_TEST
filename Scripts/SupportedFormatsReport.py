@@ -3,6 +3,7 @@ import pathlib
 
 from Scripts.Constants import Constants
 from Scripts.Utility import Utility
+from Scripts.Logger import Logger
 
 
 class SupportedFormatsReport(object):
@@ -20,7 +21,9 @@ class SupportedFormatsReport(object):
             '| Schema ID (kind) | Description | Supported File Formats / Standards|',
             '|----|----|----|'])
 
+
     def create_report(self):
+        Logger.stage_info_push('Supported Formats Report')
         for item in self.generated:
             schema = Utility.load_json(item)
             kind = schema.get(Constants.X_SCHEMA_SOURCE, '')
@@ -35,6 +38,7 @@ class SupportedFormatsReport(object):
             self.lines.append(Constants.COL_SEP + Constants.COL_SEP.join(elements) + Constants.COL_SEP)
         self.__link_to_overview_md()
         Utility.save_md(self.lines, self.report_path)
+        Logger.stage_info_pop()
 
     def __link_to_md(self, kind: str, path: str) -> str:
         lnk = Utility.make_md_path(path)

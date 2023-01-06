@@ -1,4 +1,5 @@
 <a name="TOC"></a>
+
 ### Table of Contents
 
 [[_TOC_]]
@@ -8,13 +9,13 @@ The activity abstraction included by projects (master-data) and work-product-com
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractWPCActivity:1.0.0`
 * Schema status: PUBLISHED
 * **Superseded by** &rarr; [`osdu:wks:AbstractWPCActivity:1.1.0`](AbstractWPCActivity.1.1.0.md)
-* Link to &rarr; [Proposal workbook AbstractWPCActivity.1.0.0.xlsx](../../Proposals/abstract/AbstractWPCActivity.1.0.0.xlsx) — (the link is only navigable in the Member GitLab)
+* Link to &rarr; Proposal workbook [AbstractWPCActivity.1.0.0.xlsx](../../Proposals/abstract/AbstractWPCActivity.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractWPCActivity.1.0.0.json](../../Authoring/abstract/AbstractWPCActivity.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractWPCActivity.1.0.0.json](../../Generated/abstract/AbstractWPCActivity.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource AbstractWPCActivity.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//abstract/AbstractWPCActivity.1.0.0.json)
- 
+
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
+
 
 # E-R Diagrams AbstractWPCActivity
 
@@ -23,30 +24,30 @@ The activity abstraction included by projects (master-data) and work-product-com
 
 ![AbstractWPCActivity](../_diagrams/abstract/AbstractWPCActivity.1.0.0.png)
 
- 
+
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
+
 
 ## AbstractWPCActivity Referenced by other Entities
 
 ![AbstractWPCActivity](../_diagrams/abstract/AbstractWPCActivity.1.0.0.ref.png)
 
- 
+
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
+
 
 ## Legend
 
 ![Legend](../_diagrams/Legend.png)
 
- 
+
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
+
 
 # AbstractWPCActivity Properties
 
 ## Table of AbstractWPCActivity Properties (Version 1.0.0)
- 
+
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |ActivityTemplateID &rarr; [ActivityTemplate](../master-data/ActivityTemplate.1.0.0.md)| |string|optional|Activity Template ID|The relation to the ActivityTemplate carrying expected parameter definitions and default values.|<code>^[\w\-\.]+:master-data\-\-ActivityTemplate:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [ActivityTemplate](../master-data/ActivityTemplate.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -74,9 +75,9 @@ The activity abstraction included by projects (master-data) and work-product-com
 |_SoftwareSpecifications[]_| |_object_|_optional_|_Software_|_Software names and versions used. Fragment Description: The name and version of the software being executed in the context of this activity_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_flattened_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |SoftwareSpecifications[].SoftwareName| |string|optional|Software Name|The name of the software, application or plug-in used while performing this activity.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |SoftwareSpecifications[].Version| |string|optional|Software Version|The version of the software, application or plug-in used while performing this activity.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
- 
+
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
+
 
 # AbstractWPCActivity.1.0.0 Usage
 
@@ -85,9 +86,9 @@ The activity abstraction included by projects (master-data) and work-product-com
 | Included by | [Activity.1.0.0](../work-product-component/Activity.1.0.0.md) | allOf | one |  |
 | Included by | [RockSampleAnalysis.1.0.0](../work-product-component/RockSampleAnalysis.1.0.0.md) | allOf | one |  |
 | Included by | [RockSampleAnalysis.1.1.0](../work-product-component/RockSampleAnalysis.1.1.0.md) | allOf | one |  |
- 
+
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
+
 
 # About the Report
 
@@ -108,9 +109,9 @@ Arrays are indicated in "Cumulative Name" by `[]`.
 
 In some places the schema uses the `oneOf` JSON schema keyword. The array members represent schema options or alternatives. Only one option is realized in a specific record. For the documentation the alternatives are listed in the "Parent Type" column with the `oneOf[n]` label; "n" represents the running number of the option in the `oneOf` array.
 
- 
+
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
+
 # Copyright Notice
 _**Copyright 2022, The Open Group**_ <br/>
 _Licensed under the Apache License, Version 2.0 (the "License"); you may not use this file except in compliance with the License. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0 . Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License._

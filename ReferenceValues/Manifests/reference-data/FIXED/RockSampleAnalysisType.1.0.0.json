@@ -1,0 +1,59 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--RockSampleAnalysisType:RoutineCoreAnalysis",
+      "kind": "osdu:wks:reference-data--RockSampleAnalysisType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "RoutineCoreAnalysis",
+        "Description": "Indicates the presence of a RoutineCoreAnalysis data structure in a work-product-component-RockSampleAnalysis containing porosity, grain density, permeability measurement with their associated measurement conditions.",
+        "Code": "RoutineCoreAnalysis",
+        "Source": "Workbook Published/RockSampleAnalysisType.1.0.0.xlsx; commit SHA 1a1d0623.",
+        "CommitDate": "2022-08-18T12:29:57+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--RockSampleAnalysisType:GrainSizeAnalysis",
+      "kind": "osdu:wks:reference-data--RockSampleAnalysisType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "GrainSizeAnalysis",
+        "Description": "Indicates the presence of a GrainSizeAnalysis data structure in a work-product-component--RockSampleAnalysis record. The analysis details including grain size distributions are kept in associated datasets.",
+        "Code": "GrainSizeAnalysis",
+        "Source": "Workbook Published/RockSampleAnalysisType.1.0.0.xlsx; commit SHA 1a1d0623.",
+        "CommitDate": "2022-08-18T12:29:57+02:00"
+      }
+    }
+  ]
+}

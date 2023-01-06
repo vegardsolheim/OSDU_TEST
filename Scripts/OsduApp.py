@@ -1,10 +1,15 @@
+import argparse
+
 import wx
 import os
+import re
 import git
 import datetime
 from tzlocal import get_localzone
 from git import GitCommandError
 from typing import Tuple, Union
+
+from Scripts.ProposalGenerator import ProposalGenerator, Arguments
 from Scripts.Constants import Constants
 from Scripts.LocalRepo import LocalRepo, BranchStatusReport
 from Scripts.OsduSchemaComposer import OsduSchemaComposer
@@ -20,6 +25,8 @@ from Scripts.GenerateProposedReferenceValueWorkbooks import GenerateProposedRefe
 from Scripts.ReferenceDataOrphanCheck import ReferenceDataOrphanCheck
 from Scripts.SchemaUpgradeConfiguration import SchemaUpgradeConfiguration, SchemaUpgradeReferenceCatalog
 from Scripts.SchemaUpgradeConfigurationTester import SchemaUpgradeTester
+from Scripts.ManifestGenerator import ManifestGenerator
+from Scripts.SchemaServiceBootstrapper import SchemaServiceBootstrapper
 
 
 class PairedRepos(object):
@@ -33,7 +40,6 @@ class PairedRepos(object):
         self.PATH = os.path.join(Constants.SCHEMA_ROOT, self.PR_SETUP)
         if os.path.exists(self.PATH):
             self.setup = Utility.load_json(self.PATH)
-            Constants.REFERENCE_VALUES_REPO = self.setup.get(self.RV_REPO)
         else:
             self.setup = {self.RV_REPO: None, self.BRANCH_PAIRS: {}}
 
@@ -63,40 +69,161 @@ class PairedRepos(object):
         Utility.save_json(self.setup, self.PATH, True)
 
 
+class ProposalSelector(wx.Dialog):
+    PATTERN = "^[\w\-\.]+.[0-9]+.[0-9]+.[0-9]+$"
+    VERSION_PATTERN = "^[0-9]+.[0-9]+.[0-9]+$"
+    NEW_TYPE = 'NewType'
+    UPD_TYPE = 'UpdateType'
+
+    def __init__(self, parent, dialog_type: str):
+        self.dialog_type = dialog_type
+        title = 'New Proposal Workbook Generation' if dialog_type == self.NEW_TYPE \
+            else 'Upgrade Proposal Workbook Generation'
+        size = wx.Size(450, 150) if dialog_type == self.NEW_TYPE \
+            else wx.Size(450, 180)
+        super().__init__(parent=parent, title=title,
+                         size=size,
+                         style=wx.DEFAULT_DIALOG_STYLE | wx.RESIZE_BORDER)
+        self.entity_name_version = 'EntityName.1.0.0'
+        self.version = '.'.join(self.entity_name_version.split('.')[-3:])
+        self.SetMinSize(size)
+        self.panel = wx.Panel(self)
+        self.buttonOk = wx.Button(self, wx.ID_OK)
+        self.buttonCancel = wx.Button(self, wx.ID_CANCEL)
+        #
+        self.sizerB = wx.StdDialogButtonSizer()
+        self.sizerB.AddButton(self.buttonCancel)
+        self.sizerB.AddButton(self.buttonOk)
+        self.sizerB.Realize()
+
+        self.sizer = wx.BoxSizer(wx.VERTICAL)
+        panel_sizer = wx.BoxSizer(wx.VERTICAL)
+        # Group-type Combo
+        bs0 = wx.BoxSizer(wx.HORIZONTAL)
+        label_et = wx.StaticText(self.panel, label="Entity Name and Version:", style=wx.ALIGN_RIGHT)
+        l_size = label_et.GetSize()
+        label_gt = wx.StaticText(self.panel, label="Group Type:", style=wx.ALIGN_RIGHT, size=l_size)
+        bs0.Add(label_gt, 1, wx.EXPAND | wx.ALL, 5)
+        style = 0 if OsduApp.on_windows() else wx.CB_READONLY
+        groups = [Constants.ABSTRACT, Constants.DATASET_DATA_GROUP_TYPE, Constants.MASTER_DATA_GROUP_TYPE,
+                  Constants.REFERENCE_DATA_GROUP_TYPE, Constants.WPC_GROUP_TYPE, Constants.WP_GROUP_TYPE,
+                  Constants.CONTENT, Constants.INDEX]
+        combo = wx.ComboBox(self.panel, choices=groups, style=style, name='GroupType')
+        self.group_type = Constants.REFERENCE_DATA_GROUP_TYPE
+        combo.ChangeValue(self.group_type)
+        bs0.Add(combo, 2, wx.EXPAND | wx.ALL, 5)
+        panel_sizer.Add(bs0, flag=wx.EXPAND | wx.LEFT | wx.RIGHT, border=5)
+        combo.Bind(wx.EVT_COMBOBOX, self.__on_group_type_select)
+        # EntityName.Version
+        bs1 = wx.BoxSizer(wx.HORIZONTAL)
+        bs1.Add(label_et, 1, wx.EXPAND | wx.ALL, 5)
+        self.env_txt_ctrl = wx.TextCtrl(self.panel, id=-1, value=self.entity_name_version, pos=wx.DefaultPosition,
+                                        style=wx.TE_DONTWRAP | wx.SUNKEN_BORDER | wx.TE_RICH)
+        self.env_txt_ctrl.Bind(wx.EVT_TEXT, self.__on_text_edit)
+        bs1.Add(self.env_txt_ctrl, 2, wx.EXPAND | wx.ALL, 5)
+        panel_sizer.Add(bs1, flag=wx.EXPAND | wx.LEFT | wx.RIGHT, border=5)
+        # update version
+        if dialog_type == self.UPD_TYPE:
+            label = wx.StaticText(self.panel, label="New Semantic Version:", style=wx.ALIGN_RIGHT, size=l_size)
+            bs2 = wx.BoxSizer(wx.HORIZONTAL)
+            bs2.Add(label, 1, wx.EXPAND | wx.ALL, 5)
+            self.ver_txt_ctrl = wx.TextCtrl(self.panel, id=-1, value=self.version, pos=wx.DefaultPosition,
+                                            style=wx.TE_DONTWRAP | wx.SUNKEN_BORDER | wx.TE_RICH)
+            self.ver_txt_ctrl.Bind(wx.EVT_TEXT, self.__on_version_edit)
+            bs2.Add(self.ver_txt_ctrl, 2, wx.EXPAND | wx.ALL, 5)
+            panel_sizer.Add(bs2, flag=wx.EXPAND | wx.LEFT | wx.RIGHT, border=5)
+
+        self.sizer.Add(self.panel, border=5, flag=wx.EXPAND | wx.ALIGN_LEFT | wx.ALL)
+        self.panel.SetSizer(panel_sizer)
+        self.sizer.Add(self.sizerB, border=5, flag=wx.ALIGN_RIGHT | wx.ALL)  # wx.EXPAND |
+        self.SetSizer(self.sizer)
+        self.__validate()
+
+    def __on_group_type_select(self, event):
+        self.group_type = event.EventObject.GetValue()
+        self.entity_name_version = self.env_txt_ctrl.GetLineText(0)
+        self.__validate()
+
+    def __on_text_edit(self, event):
+        txt = event.EventObject.GetValue()
+        self.entity_name_version = txt
+        self.__validate()
+
+    def __validate(self):
+        m = re.match(self.PATTERN, self.entity_name_version)
+        color = wx.RED if m is None else wx.BLACK
+        if color == wx.BLACK:
+            if self.dialog_type == self.NEW_TYPE:
+                color = wx.RED if self.__check_existence() else wx.BLACK
+            else:
+                color = wx.BLACK if self.__check_existence() else wx.RED
+        ok = color == wx.BLACK
+        self.env_txt_ctrl.SetForegroundColour(color)
+        if self.dialog_type == self.UPD_TYPE:
+            m = re.match(self.VERSION_PATTERN, self.version)
+            color = wx.RED if m is None else wx.BLACK
+            if color == wx.BLACK:
+                color = wx.BLACK if self.__validate_version() else wx.RED
+            self.ver_txt_ctrl.SetForegroundColour(color)
+            ok = ok and color == wx.BLACK
+        if ok:
+            self.buttonOk.Enable()
+        else:
+            self.buttonOk.Disable()
+
+    def __validate_version(self) -> bool:
+        old_v = self.entity_name_version.split('.')[-3:]
+        new_v = self.version.split('.')
+        if len(old_v) != 3 or len(new_v) != 3:
+            return False
+        if (int(old_v[0]) < int(new_v[0])) or \
+                (int(old_v[0]) == int(new_v[0]) and int(old_v[1]) < int(new_v[1])) or \
+                (int(old_v[0]) == int(new_v[0]) and int(old_v[1]) == int(new_v[1]) and int(old_v[2]) < int(new_v[2])):
+            return True
+        return False
+
+    def __on_version_edit(self, event):
+        txt = event.EventObject.GetValue()
+        self.version = txt
+        self.__validate()
+
+    def __check_existence(self) -> bool:
+        if not EntityDependencies.ENTITY_DEPENDENCIES:
+            EntityDependencies()
+        key = f'{self.group_type}{Constants.SEPARATOR_UNESCAPED}{self.entity_name_version}'
+        return key in EntityDependencies.ENTITY_DEPENDENCIES.keys()
+
+
 class OsduApp(wx.Frame):
     ARGUMENTS = None
 
     def __init__(self):
+        self.__start_date = datetime.datetime.now(datetime.timezone.utc)
+        self.__manifest_generator_options = None
         self.widget_to_function = {}
-        self.reference_value_repo_branch = None
         self.schema_repo_branch = None
         self.schema_branch_combo = None
-        self.ref_value_branch_combo = None
         self.community = None
         self.paired_repos = PairedRepos()
         community_repo = self.paired_repos.get_community_mirror()
         if community_repo is not None:
             os.environ['COMMUNITY_SCHEMA_REPO'] = community_repo
-        if self.__on_windows():
+        if self.on_windows():
             wx.Frame.__init__(self, None, title="OSDU Schema Generation")
         else:
-            wx.Frame.__init__(self, None, title="OSDU Schema Generation", size=(750, 600))
-        self.SetMinSize(wx.Size(750, 600))
+            wx.Frame.__init__(self, None, title="OSDU Schema Generation", size=(750, 650))
+        self.SetMinSize(wx.Size(750, 650))
         self._schema_repo_sid = None
-        self._ref_values_repo_sid = None
         self.panel = wx.Panel(self)
         self.v_sizer = wx.BoxSizer(wx.VERTICAL)
         self.panel.SetSizer(self.v_sizer)
         self.schema_repo = LocalRepo()
         self.__set_up_menubar()
         self.__schema_repo()
-        try_again = Constants.REFERENCE_VALUES_REPO is None
-        while try_again:
-            try_again = not self.__ensure_ref_values_repo_defined()
-        self.__ref_values_repo()
         self.__community_repo()
         self.force, self.speculative = self.__options()
         size = self.__compose_btn()
+        self.__reference_value_gauge(size)
         self.__example_gauge(size)
         self.__documentation_gauge(size)
         self.__guide_examples_gauge(size)
@@ -104,7 +231,7 @@ class OsduApp(wx.Frame):
         self.__log_window()
 
     @staticmethod
-    def __on_windows() -> bool:
+    def on_windows() -> bool:
         return os.name == 'nt'
 
     def __compose_btn(self) -> wx.Size:
@@ -118,6 +245,16 @@ class OsduApp(wx.Frame):
         bs.Add(gauge, 3, wx.EXPAND | wx.ALL, 5)
         self.v_sizer.Add(bs, flag=wx.EXPAND | wx.LEFT | wx.RIGHT | wx.TOP, border=5)
         return btn.GetSize()
+
+    def __reference_value_gauge(self, size: wx.Size):
+        bs = wx.BoxSizer(wx.HORIZONTAL)
+        label = wx.StaticText(self.panel, label="Reference Values:", style=wx.ALIGN_RIGHT, size=size)
+        bs.Add(label, 1, wx.EXPAND | wx.ALL, 10)
+        self.reference_values_to_run = self.__create_check_box(bs, preset=False)
+        gauge = wx.Gauge(self.panel)
+        Progress.set_gauge_reference_values(gauge)
+        bs.Add(gauge, 3, wx.EXPAND | wx.ALL, 5)
+        self.v_sizer.Add(bs, flag=wx.EXPAND | wx.LEFT | wx.RIGHT | wx.TOP, border=5)
 
     def __example_gauge(self, size: wx.Size):
         bs = wx.BoxSizer(wx.HORIZONTAL)
@@ -143,8 +280,7 @@ class OsduApp(wx.Frame):
         bs = wx.BoxSizer(wx.HORIZONTAL)
         label = wx.StaticText(self.panel, label="Guides/JSON Injection:", style=wx.ALIGN_RIGHT, size=size)
         bs.Add(label, 1, wx.EXPAND | wx.ALL, 10)
-        self.guides_to_run = self.__create_check_box(bs)
-        self.guides_to_run.SetValue(False)
+        self.guides_to_run = self.__create_check_box(bs, preset=False)
         gauge = wx.Gauge(self.panel)
         Progress.set_gauge_guides_examples(gauge)
         bs.Add(gauge, 3, wx.EXPAND | wx.ALL, 5)
@@ -154,16 +290,15 @@ class OsduApp(wx.Frame):
         bs = wx.BoxSizer(wx.HORIZONTAL)
         label = wx.StaticText(self.panel, label="Schema Upgrades:", style=wx.ALIGN_RIGHT, size=size)
         bs.Add(label, 1, wx.EXPAND | wx.ALL, 10)
-        self.upgrades_to_run = self.__create_check_box(bs)
-        self.upgrades_to_run.SetValue(False)
+        self.upgrades_to_run = self.__create_check_box(bs, preset=False)
         gauge = wx.Gauge(self.panel)
         Progress.set_gauge_schema_upgrade(gauge)
         bs.Add(gauge, 3, wx.EXPAND | wx.ALL, 5)
         self.v_sizer.Add(bs, flag=wx.EXPAND | wx.LEFT | wx.RIGHT | wx.TOP, border=5)
 
-    def __create_check_box(self, bs: wx.BoxSizer) -> wx.CheckBox:
+    def __create_check_box(self, bs: wx.BoxSizer, preset=True) -> wx.CheckBox:
         cb = wx.CheckBox(self.panel)
-        cb.SetValue(True)
+        cb.SetValue(preset)
         bs.Add(cb, 0, wx.EXPAND | wx.ALL, 1)
         return cb
 
@@ -173,8 +308,12 @@ class OsduApp(wx.Frame):
         btn.Bind(wx.EVT_BUTTON, self.__on_save)
         hbs.Add(btn, 1, wx.EXPAND | wx.ALL, 10)
         vbs = wx.BoxSizer(wx.VERTICAL)
+        self.stage_info = wx.StaticText(self.panel, label='',
+                                      style=wx.ALIGN_LEFT | wx.SUNKEN_BORDER |  wx.ST_NO_AUTORESIZE)
+        Logger.stage_info_widget_set(self.stage_info)
+        vbs.Add(self.stage_info, 1, wx.EXPAND | wx.ALL, 5)
         label = wx.StaticText(self.panel, label="Error and Warning Messages:", style=wx.ALIGN_LEFT)
-        vbs.Add(label, 1, wx.EXPAND | wx.ALL, 5)
+        vbs.Add(label, 2, wx.EXPAND | wx.ALL, 5)
         self.logs = wx.TextCtrl(self.panel, id=-1, value='', pos=wx.DefaultPosition,
                                 size=(2000, 800),
                                 style=wx.TE_MULTILINE | wx.SUNKEN_BORDER | wx.HSCROLL | wx.TE_READONLY)
@@ -189,46 +328,116 @@ class OsduApp(wx.Frame):
         exit_menu = file_menu.Append(wx.ID_ANY, 'Exit', 'Exit the application')
         self.Bind(wx.EVT_MENU, self.__on_exit, exit_menu)
         menu_bar.Append(file_menu, "&File")
-        functions_menu = wx.Menu()
-        m_widget = functions_menu.Append(wx.ID_ANY, 'Report Orphan Types',
-                                         'Report types, which are not referred to by any other type.'
-                                         'Unused reference-data types are considered real orphans.')
-        self.__populate_widget_function_lookup(m_widget, self.__on_report_orphans,
-                                               'Entity Types, which are not referred to by other types:\n')
-        m_widget = functions_menu.Append(wx.ID_ANY, 'Analyse and report reference values schemas/workbooks/manifests',
-                                         'Report types, which do not have schema and workbook and manifest.'
-                                         'Also report duplicate workbook and manifest files (Authoring/Published).')
-        self.__populate_widget_function_lookup(m_widget, self.__report_reference_value_problems,
-                                               'Report types, which do not have schema and workbook and manifest.\n'
-                                               'Also report duplicate workbook and manifest files '
-                                               '(Authoring/Published or FIXED/OPEN/LOCAL/Missing).\n')
-        m_widget = functions_menu.Append(wx.ID_ANY, 'Validate Internal &Links',
-                                         'Look for broken hyperlinks in the repository.\n')
-        self.__populate_widget_function_lookup(m_widget, ValidateInternalLinks().validate,
-                                               'Validate internal Hyperlinks: ')
-        m_widget = functions_menu.Append(wx.ID_ANY, 'Refresh Usage Guide and Glossary, validate Hyperlinks',
-                                         'Refresh Usage Guide chapter numbering, update Glossary and index, '
-                                         'look for broken hyperlinks in the repository.\n')
-        self.__populate_widget_function_lookup(m_widget, self.__usage_guide_glossary_validate_hyperlinks,
-                                               'Usage Guide, Glossary: ')
-        functions_menu.AppendSeparator()
-        m_widget = functions_menu.Append(wx.ID_ANY, 'Create Reference Value workbooks for new '
-                                                    'reference-data Schemas')
-        self.__populate_widget_function_lookup(m_widget, self.__create_missing_reference_value_workbooks,
-                                               'Creating missing Excel workbooks in the reference-values repos.\n')
-        functions_menu.AppendSeparator()
-        m_widget = functions_menu.Append(wx.ID_ANY, 'Create Remote Branch Report',
-                                         'Create Remote Branch Report.\n')
-        self.__populate_widget_function_lookup(m_widget, self.__branch_report,
-                                               'Creating a status report about the remote branches.\n')
-        menu_bar.Append(functions_menu, "&Functions")
+        self.__setup_function_menu(menu_bar)
+        self.__manifest_generator_option_widgets = self.__setup_manifest_generator_options(menu_bar)
+        self.__setup_proposal_options(menu_bar)
         self.SetMenuBar(menu_bar)
 
+    def __setup_function_menu(self, menu_bar: wx.MenuBar):
+        functions_menu = wx.Menu()
+        label = 'Report Orphan Types'
+        c_hlp = 'Report types, which are not referred to by any other type. ' \
+               'Unused reference-data types are considered real orphans.'
+        m_widget = functions_menu.Append(wx.ID_ANY, label, c_hlp)
+        self.__populate_widget_function_lookup(m_widget, self.__on_report_orphans,
+                                               f'Function "{label}"\n{c_hlp}')
+        label = 'Analyse and report reference values schemas/workbooks/manifests'
+        c_hlp = 'Report types, which do not have schema and/or  reference-value workbook and/or manifest. ' \
+               'Also report duplicate workbook and manifest files (Authoring/Published or FIXED/OPEN/LOCAL/Missing).'
+        m_widget = functions_menu.Append(wx.ID_ANY, label, c_hlp)
+        self.__populate_widget_function_lookup(m_widget, self.__report_reference_value_problems,
+                                               f'Function "{label}"\n{c_hlp}')
+        label = 'Validate Internal Links'
+        c_hlp = 'Look for broken hyperlinks in the repository.'
+        m_widget = functions_menu.Append(wx.ID_ANY, label, c_hlp)
+        self.__populate_widget_function_lookup(m_widget, ValidateInternalLinks().validate,
+                                               f'Function "{label}"\n{c_hlp}')
+        label = 'Refresh Usage Guide and Glossary, validate Hyperlinks'
+        c_hlp = 'Refresh Usage Guide chapter numbering, update Glossary and index, ' \
+               'look for broken hyperlinks in the repository.'
+        m_widget = functions_menu.Append(wx.ID_ANY, label, c_hlp)
+        self.__populate_widget_function_lookup(m_widget, self.__usage_guide_glossary_validate_hyperlinks,
+                                               f'Function "{label}"\n{c_hlp}')
+        functions_menu.AppendSeparator()
+        label = 'Create Reference Value workbooks for new reference-data schemas'
+        c_hlp = 'Create empty Reference Value workbooks for new reference-data schemas ' \
+               'with schema properties as sheet columns.'
+        m_widget = functions_menu.Append(wx.ID_ANY, label, c_hlp)
+        self.__populate_widget_function_lookup(m_widget, self.__create_missing_reference_value_workbooks,
+                                               f'Function "{label}"\n{c_hlp}')
+        functions_menu.AppendSeparator()
+        label = 'Create Bootstrap Resources'
+        c_hlp = 'Create the Schema Service bootstrap resources in ./SchemaRegistrationResources/shared-schemas/osdu.'
+        m_widget = functions_menu.Append(wx.ID_ANY, label, c_hlp)
+        self.__populate_widget_function_lookup(m_widget, self.__bootstrap,
+                                               f'Function "{label}"\n{c_hlp}')
+        menu_bar.Append(functions_menu, "&Functions")
+        functions_menu.AppendSeparator()
+        label = 'Create Remote Branch Report'
+        c_hlp = 'Create Remote Branch Report to identify stale branches.'
+        m_widget = functions_menu.Append(wx.ID_ANY, label, c_hlp)
+        self.__populate_widget_function_lookup(m_widget, self.__branch_report,
+                                               f'Function "{label}"\n{c_hlp}')
+
+    def __setup_proposal_options(self, menu_bar):
+        options = wx.Menu()
+        label = 'Create new proposal'
+        c_hlp = 'Create a new proposal workbook by specifying group-type and EntityType version ' \
+               '(file name format EntityType.1.0.0).'
+        m_widget = options.Append(wx.ID_ANY, label, c_hlp)
+        self.__populate_widget_function_lookup(m_widget, self.__new_proposal,
+                                               f'Proposals menu "{label}"\n{c_hlp}')
+        label = 'Create new version proposal from an existing schema'
+        c_hlp = 'Create a new, incremental proposal workbook version for an existing schema version.'
+        m_widget = options.Append(wx.ID_ANY, label, c_hlp)
+        self.__populate_widget_function_lookup(m_widget, self.__update_proposal,
+                                               f'Proposals menu "{label}"\n{c_hlp}')
+        menu_bar.Append(options, "&Proposals")
+
+    def __setup_manifest_generator_options(self, menu_bar) -> dict:
+        options = wx.Menu()
+        label = 'Force re-parsing of all workbooks (toggle)'
+        c_hlp = 'Independent of the last modification dates, re-parse the ' \
+                'reference value workbooks to generate the manifests if checked; else skip parsing.'
+        m_widget = options.Append(wx.ID_ANY, label, c_hlp, kind=wx.ITEM_CHECK)
+        options.Check(m_widget.Id, False)
+        result = {'Reparse': m_widget.Id}
+        self.__populate_widget_function_lookup(m_widget, self.__generator_options,
+                                               f'Manifest Generation option "{label}"\n{c_hlp}')
+        label = 'Run integrity tests on generated manifests (toggle)'
+        c_hlp = 'If checked, check manifests for referential integrity and record sequence. This is time consuming.'
+        m_widget = options.Append(wx.ID_ANY, label, c_hlp, kind=wx.ITEM_CHECK)
+        options.Check(m_widget.Id, False)
+        result['IntegrityTest'] = m_widget.Id
+        self.__populate_widget_function_lookup(m_widget, self.__generator_options,
+                                               f'Manifest Generation option "{label}"\n{c_hlp}')
+        options.AppendSeparator()
+        options.AppendSeparator()
+        label = 'Compare against Community Repo'
+        c_hlp = 'Check manifests against Community Repository and ' \
+                'compute changed, added and dropped records (the latter are clearly undesirable).'
+        m_widget = options.Append(wx.ID_ANY, label, c_hlp)
+        result['CommunityCompare'] = m_widget.Id
+        self.__populate_widget_function_lookup(m_widget, self.__generator_options,
+                                               f'Manifest Generation function "{label}"\n{c_hlp}')
+        menu_bar.Append(options, "&Manifest Generation")
+
+        self.__manifest_generator_options = options
+        return result
+
+    def __get_manifest_generator_options(self) -> argparse.Namespace:
+        args = ManifestGenerator.external_arguments()
+        args.no_integrity_tests = not \
+            self.__manifest_generator_options.IsChecked(self.__manifest_generator_option_widgets['IntegrityTest'])
+        args.force = \
+            self.__manifest_generator_options.IsChecked(self.__manifest_generator_option_widgets['Reparse'])
+        return args
+
     @staticmethod
-    def __usage_guide_glossary_validate_hyperlinks():
+    def __usage_guide_glossary_validate_hyperlinks(mid):
         ug = UsageGuide()
         Glossary(ug)
-        ValidateInternalLinks().validate()
+        ValidateInternalLinks().validate(mid)
 
     def __populate_widget_function_lookup(self, widget, function, message: str):
         self.widget_to_function[widget.GetId()] = (function, message)
@@ -243,16 +452,6 @@ class OsduApp(wx.Frame):
         self.schema_repo_branch = self.schema_repo.branch_name
         self.reference_value_repo_branch = self.paired_repos.get_reference_value_branch(self.schema_repo.branch_name)
 
-    def __ref_values_repo(self):
-        self.ref_value_repo = LocalRepo(Constants.REFERENCE_VALUES_REPO)
-        bs = wx.BoxSizer(wx.HORIZONTAL)
-        label = wx.StaticText(self.panel, label="Reference Values Repo Branch:", style=wx.ALIGN_RIGHT)
-        combo = self.__create_combo(bs, label, self.ref_value_repo)
-        self.ref_value_branch_combo = combo
-        self._ref_values_repo_sid = combo.GetId()
-        if self.reference_value_repo_branch is not None:
-            self.__set_branch(self._ref_values_repo_sid, self.reference_value_repo_branch)
-
     def __community_repo(self):
         bs = wx.BoxSizer(wx.HORIZONTAL)
         btn = wx.Button(self.panel, label='Local OSDU Community Mirror Repository...')
@@ -266,7 +465,7 @@ class OsduApp(wx.Frame):
     def __create_combo(self, bs: wx.BoxSizer, label: wx.StaticText, repo: LocalRepo) -> wx.ComboBox:
         branches = [str(branch) for branch in repo.repo.heads]
         bs.Add(label, 1, wx.EXPAND | wx.ALL, 10)
-        style = 0 if self.__on_windows() else wx.CB_READONLY
+        style = 0 if self.on_windows() else wx.CB_READONLY
         combo = wx.ComboBox(self.panel, choices=branches, style=style, name=str(LocalRepo))
         combo.ChangeValue(repo.branch_name)
         bs.Add(combo, 2, wx.EXPAND | wx.ALL, 5)
@@ -294,12 +493,8 @@ class OsduApp(wx.Frame):
         self.__set_branch(cid, branch)
 
     def __on_schema_repo_dropdown(self, event):
-        if event.EventObject.GetId() == self._ref_values_repo_sid:
-            repo = self.ref_value_repo
-            widget = self.ref_value_branch_combo
-        else:
-            repo = self.schema_repo
-            widget = self.schema_branch_combo
+        repo = self.schema_repo
+        widget = self.schema_branch_combo
         branches = [str(branch) for branch in repo.repo.heads]
         already_known = widget.Items
         for branch in branches:
@@ -307,18 +502,12 @@ class OsduApp(wx.Frame):
                 widget.Append(branch)
 
     def __set_branch(self, cid: int, branch: str):
-        if cid == self._ref_values_repo_sid:
-            if self.__try_set_branch(Constants.REFERENCE_VALUES_REPO, branch):
-                self.reference_value_repo_branch = branch
-        elif cid == self._schema_repo_sid:
-            if self.__try_set_branch(None, branch):
-                self.schema_repo_branch = branch
-                rvb = self.paired_repos.get_reference_value_branch(branch)
-                if rvb is not None and self.__try_set_branch(Constants.REFERENCE_VALUES_REPO, rvb):
-                    self.reference_value_repo_branch = rvb
-        else:
+        if cid != self._schema_repo_sid:
             return
-        self.__update_branches(self.schema_repo_branch, self.reference_value_repo_branch)
+        if self.__try_set_branch(None, branch):
+            self.schema_repo_branch = branch
+        if self.schema_branch_combo is not None and branch is not None:
+            self.schema_branch_combo.ChangeValue(branch)
 
     def __try_set_branch(self, repo_path: Union[str, None], branch: str) -> bool:
         repo = LocalRepo(repo_path)
@@ -335,13 +524,6 @@ class OsduApp(wx.Frame):
             return False
         return True
 
-    def __update_branches(self, schema_branch, reference_branch):
-        if self.ref_value_branch_combo is not None and reference_branch is not None:
-            self.ref_value_branch_combo.ChangeValue(reference_branch)
-        if self.schema_branch_combo is not None and schema_branch is not None:
-            self.schema_branch_combo.ChangeValue(schema_branch)
-        self.paired_repos.set_branch_pair(schema_branch, reference_branch)
-
     def __on_save(self, event):
         with wx.FileDialog(self, "Save the log", wildcard="XYZ files (*.log)|*.txt",
                            style=wx.FD_SAVE) as fileDialog:
@@ -355,32 +537,6 @@ class OsduApp(wx.Frame):
             except IOError:
                 wx.LogError(f"Cannot open file '{pathname}'.")
 
-    def __ensure_ref_values_repo_defined(self) -> bool:
-        with wx.DirDialog(self, "Select Path to Reference-Values Repository") as fileDialog:
-            if fileDialog.ShowModal() == wx.ID_CANCEL:
-                self.Close()  # the user changed their mind
-            pathname = fileDialog.GetPath()
-            if os.path.exists(pathname):
-                try:
-                    repo = LocalRepo(path=pathname)
-                    os.environ['REFERENCE_VALUES_REPO'] = pathname
-                    Constants.REFERENCE_VALUES_REPO = pathname
-                    readme = os.path.join('Manifests', 'README.md')
-                    sha, time = repo.last_commit(readme)
-                    if sha is not None:
-                        self.paired_repos.set_reference_value_repo(pathname)
-                        return True
-                    msg = f'Error: The path is not a git repository or not the reference-value repository\npath: ' \
-                          f'{pathname}'
-
-                except git.InvalidGitRepositoryError as err:
-                    msg = f'Error: The path is not a git repository\n{str(err)}'
-            else:
-                msg = 'Error: Invalid path'
-            with wx.GenericMessageDialog(self, msg, style=wx.OK) as message:
-                message.ShowModal()
-            return False
-
     def __on_exit(self, event):
         self.Close()
 
@@ -388,20 +544,23 @@ class OsduApp(wx.Frame):
         mid = event.GetId()
         if mid in self.widget_to_function:
             try:
-                menubar_function, message = self.widget_to_function[mid]
-                Logger.reset()
-                self.__start_and_finish_logging(start=True, message=message)
-                menubar_function()
-                Logger.report(report_spelling=False)
-                self.__start_and_finish_logging(start=False)
+                self.__execute_menubar_function(mid)
             except FatalOsduComposerException as err:
                 with wx.GenericMessageDialog(self, f'Fatal Error\n{str(err)}', style=wx.OK) as message:
                     message.ShowModal()
         else:
             Logger.log_error_or_warning('Error: Could not figure out which function to execute.')
 
+    def __execute_menubar_function(self, mid):
+        menubar_function, message = self.widget_to_function[mid]
+        Logger.reset()
+        self.__start_and_finish_logging(start=True, message=message)
+        menubar_function(mid)
+        Logger.report(report_spelling=False)
+        self.__start_and_finish_logging(start=False)
+
     @staticmethod
-    def __on_report_orphans():
+    def __on_report_orphans(mid):
         EntityDependencies.report_orphans()
 
     def __on_community_select(self, event):
@@ -435,39 +594,71 @@ class OsduApp(wx.Frame):
         self.__start_and_finish_logging(start=True)
         if isinstance(Logger.WIDGET, wx.TextCtrl):
             Logger.WIDGET.Clear()
-            Logger.WIDGET.AppendText(f'Started {datetime.datetime.now(tz=get_localzone()).isoformat()}\n')
+            Logger.WIDGET.AppendText(f'Started {self.__start_date.isoformat()}\n')
 
         args = OsduSchemaComposer.arguments() if self.ARGUMENTS is None else self.ARGUMENTS
         args.speculative = self.speculative.GetValue()
         args.force = self.force.GetValue()
         try:
-            if self.composer_to_run.GetValue():
-                OsduSchemaComposer(arguments=args)
-            if self.example_to_run.GetValue():
-                example_args = ExampleGeneratorArguments()
-                MainExampleGenerator(example_args)
-            if self.documentation_to_run.GetValue():
-                er_arguments = ErAnalyzerArguments()
-                ErAnalyzer(er_arguments)
-            if self.guides_to_run.GetValue():
-                all_mds = MarkdownJsonFragmentMerger.all_markdowns_to_check_for_merging()
-                Progress.SCHEMA_RANGE = len(all_mds)
-                for md in all_mds:
-                    MarkdownJsonFragmentMerger.merge_json_fragments(md)
-                    Progress.increment_guides_examples()
-            if self.upgrades_to_run.GetValue():
-                SchemaUpgradeReferenceCatalog()
-                configuration = SchemaUpgradeConfiguration()
-                configuration.save()
-                SchemaUpgradeTester(configuration)
-                Logger.report(report_spelling=False)
+            self.__execute_selected_steps(args)
         except FatalOsduComposerException as err:
             with wx.GenericMessageDialog(self, f'Fatal Error\n{str(err)}', style=wx.OK) as message:
                 message.ShowModal()
         self.__start_and_finish_logging(start=False)
 
+    def __execute_selected_steps(self, args):
+        if self.composer_to_run.GetValue():
+            Logger.stage_info_push('Schema Generation')
+            OsduSchemaComposer(arguments=args)
+            Progress.increment_schemas(finish=True)
+            Logger.stage_info_pop()
+        if self.reference_values_to_run.GetValue():
+            Logger.stage_info_push('Reference Value Manifests')
+            arguments = self.__get_manifest_generator_options()
+            ManifestGenerator(arguments)
+            Logger.stage_info_pop()
+        if self.example_to_run.GetValue():
+            Logger.stage_info_push('Examples')
+            example_args = ExampleGeneratorArguments()
+            MainExampleGenerator(example_args)
+            Progress.increment_examples(finish=True)
+            Logger.stage_info_pop()
+        if self.documentation_to_run.GetValue():
+            Logger.stage_info_push('Documentation')
+            er_arguments = ErAnalyzerArguments()
+            ErAnalyzer(er_arguments)
+            Progress.increment_documentations(finish=True)
+            Logger.stage_info_pop()
+        if self.guides_to_run.GetValue():
+            Logger.stage_info_push('Update record examples')
+            all_mds = MarkdownJsonFragmentMerger.all_markdowns_to_check_for_merging()
+            Progress.GUIDES_EXAMPLES_RANGE = len(all_mds)
+            for md in all_mds:
+                MarkdownJsonFragmentMerger.merge_json_fragments(md)
+                Progress.increment_guides_examples()
+            Progress.increment_guides_examples(finish=True)
+            Logger.stage_info_pop()
+        if self.upgrades_to_run.GetValue():
+            self.__run_schema_upgrades()
+
     @staticmethod
-    def __create_missing_reference_value_workbooks():
+    def __run_schema_upgrades():
+        EntityDependencies.reset()
+        Logger.stage_info_push('Reference Value Upgrade-Lookup')
+        SchemaUpgradeReferenceCatalog()
+        Logger.stage_info_pop()
+        Logger.stage_info_push('Schema Upgrade Configurations')
+        configuration = SchemaUpgradeConfiguration()
+        configuration.save()
+        Logger.stage_info_pop()
+        Logger.stage_info_push('Schema Upgrade Configuration Testing')
+        SchemaUpgradeTester(configuration)
+        Logger.report(report_spelling=False)
+        Progress.increment_schema_upgrade(finish=True)
+        Logger.stage_info_pop()
+
+    @staticmethod
+    def __create_missing_reference_value_workbooks(mid):
         EntityDependencies.reset()
         EntityDependencies()
         generator = GenerateProposedReferenceValueWorkbooks()
@@ -477,29 +668,103 @@ class OsduApp(wx.Frame):
             Logger.WIDGET.AppendText('\nCreated:\n{}\n'.format('\n'.join(generator.generated)))
 
     @staticmethod
-    def __report_reference_value_problems():
+    def __report_reference_value_problems(mid):
         if lines := ReferenceDataOrphanCheck().analyse():
             Logger.WIDGET.AppendText('\nProblems:\n{}\n'.format('\n'.join(lines)))
             Logger.log_error_or_warning('Some problems, see above')
         else:
             Logger.WIDGET.AppendText('No anomalies: perfect.')
 
-    @staticmethod
-    def __start_and_finish_logging(start: bool, message=''):
+    def __start_and_finish_logging(self, start: bool, message=''):
         if not isinstance(Logger.WIDGET, wx.TextCtrl):
             return
         if start:
+            self.__start_date = datetime.datetime.now(tz=get_localzone())
             Logger.WIDGET.Clear()
-            Logger.WIDGET.AppendText(f'{message}Started {datetime.datetime.now(tz=get_localzone()).isoformat()}\n')
-
+            text = f'Started {datetime.datetime.now(tz=get_localzone()).isoformat()}\n'
+            if message:
+                text = f'{text}{message}\n'
+            Logger.WIDGET.AppendText(text)
         else:
-            Logger.WIDGET.AppendText(f'\n\nFinished {datetime.datetime.now(tz=get_localzone()).isoformat()}\n')
+            current = datetime.datetime.now(tz=get_localzone())
+            delta = current - self.__start_date
+            status = 'Finished'
+            Logger.WIDGET.AppendText(f'\n\n{status} {datetime.datetime.now(tz=get_localzone()).isoformat()}, '
+                                     f'runtime: {int(delta.total_seconds())} seconds\n')
 
-    def __branch_report(self):
+    @staticmethod
+    def __log_a_message(message: str):
+        if not isinstance(Logger.WIDGET, wx.TextCtrl):
+            return
+        Logger.WIDGET.AppendText(f'{message}\n')
+
+    def __branch_report(self, mid):
         bsr = BranchStatusReport(None, Constants.REFERENCE_VALUES_REPO)
         with wx.ProgressDialog('Branch Report Progress', 'Computing Branch Status...', parent=self,
                                style=wx.PD_AUTO_HIDE | wx.PD_APP_MODAL | wx.CANCEL) as progress:
             bsr.report(progress)
+
+    def __bootstrap(self, mid):
+        arguments = SchemaServiceBootstrapper.external_arguments()
+        SchemaServiceBootstrapper(arguments)
+
+    def __generator_options(self, mid):
+        message = ''
+        if self.__manifest_generator_option_widgets['CommunityCompare'] == mid:
+            Logger.stage_info_push('Comparing reference values with Community repo')
+            path = os.path.join(self.paired_repos.get_community_mirror(), Constants.REFERENCE_VALUES)
+            args = ManifestGenerator.external_arguments()
+            args.report_community = path
+            ManifestGenerator(args)
+            message = f'Output to the following JSON file:\n{ManifestGenerator.CHANGE_DETAILS_PATH}.'
+            Logger.stage_info_pop()
+        elif self.__manifest_generator_option_widgets['Reparse'] == mid:
+            state = self.__manifest_generator_options.IsChecked(mid)
+            message = 'Selected: Re-parsing all Reference Value workbooks' if state \
+                else 'Selected: Parsing only workbooks for recently committed Reference Value workbooks'
+        elif self.__manifest_generator_option_widgets['IntegrityTest'] == mid:
+            state = self.__manifest_generator_options.IsChecked(mid)
+            message = \
+                'Selected: (Time consuming) integrity tests are performed automatically after manifest generation' \
+                    if state else 'Selected: Integrity tests disabled'
+        if message:
+            self.__log_a_message(f'\n{message}')
+
+    def __new_proposal(self, mid):
+        with ProposalSelector(self.panel, ProposalSelector.NEW_TYPE) as dlg:
+            if dlg.ShowModal() == wx.ID_OK:
+                print(f'Ok selected: group-type: {dlg.group_type}--{dlg.entity_name_version}')
+                args = Arguments()
+                args.g = dlg.group_type
+                args.e = dlg.entity_name_version
+                pg = ProposalGenerator(args)
+                fn = os.path.basename(pg.workbook.path)
+                gt = os.path.basename(os.path.dirname(pg.workbook_path))
+                info = f'Please open the workbook {fn}\nin folder {gt}\n' \
+                       f'and save it before continuing with the schema generation.'
+                with wx.GenericMessageDialog(self, info, style=wx.OK) as message:
+                    message.ShowModal()
+            else:
+                print('Gave up creating a new proposal workbook')
+
+    def __update_proposal(self, mid):
+        with ProposalSelector(self.panel, ProposalSelector.UPD_TYPE) as dlg:
+            if dlg.ShowModal() == wx.ID_OK:
+                args = Arguments()
+                args.g = dlg.group_type
+                args.e = dlg.entity_name_version
+                args.v = dlg.version
+                pg = ProposalGenerator(args)
+                fn = os.path.basename(pg.workbook.path)
+                gt = os.path.basename(os.path.dirname(pg.workbook_path))
+                print(f'Ok selected: group-type: {dlg.group_type}--{dlg.entity_name_version} '
+                      f'new version {dlg.version}')
+                info = f'Please open the workbook {fn}\nin folder {gt}\n' \
+                       f'and save it before continuing with the schema generation.'
+                with wx.GenericMessageDialog(self, info, style=wx.OK) as message:
+                    message.ShowModal()
+            else:
+                print('Gave up incrementing a schema version')
 
     @staticmethod
     def launch_app(arguments=None):

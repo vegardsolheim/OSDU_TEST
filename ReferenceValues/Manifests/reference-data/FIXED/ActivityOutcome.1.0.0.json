@@ -1,0 +1,61 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--ActivityOutcome:OK",
+      "kind": "osdu:wks:reference-data--ActivityOutcome:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "OK",
+        "Description": "The operation completed successfully",
+        "Code": "OK",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook Published/ActivityOutcome.1.0.0.xlsx; commit SHA f5dc1f98.",
+        "CommitDate": "2022-01-10T17:09:39+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ActivityOutcome:fail",
+      "kind": "osdu:wks:reference-data--ActivityOutcome:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Fail",
+        "Description": "The operation failed",
+        "Code": "fail",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook Published/ActivityOutcome.1.0.0.xlsx; commit SHA f5dc1f98.",
+        "CommitDate": "2022-01-10T17:09:39+01:00"
+      }
+    }
+  ]
+}

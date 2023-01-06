@@ -2,14 +2,16 @@ import contextlib
 import os
 import fnmatch
 import json
-from typing import Union
+import copy
+from typing import Union, Tuple
 
 from Scripts.Constants import Constants
 from Scripts.Logger import Logger
 
 
 class Utility(object):
-    """Utility methods find, load and write JSON files."""
+    """Utility methods find, load and write JSON files and a lot of other stuff."""
+    EPSILON = 1e-07
 
     @staticmethod
     def find_file(file_name, directory_parts=None, root=os.path.dirname(os.path.abspath(__file__))):
@@ -43,7 +45,7 @@ class Utility(object):
         return os.path.abspath(os.path.dirname(root)) if os.path.isfile(root) else root
 
     @staticmethod
-    def load_json(path):
+    def load_json(path: str) -> Union[dict, list]:
         """Load a JSON file given as path"""
         if path is None:
             Logger.error_abort('Error loading JSON - source schema does not exist')
@@ -58,6 +60,18 @@ class Utility(object):
     def save_json(schema, path, sort_keys=False):
         """Save a JSON schema to a file given as path"""
         os.makedirs(os.path.dirname(path), exist_ok=True)
+        if os.path.isfile(path):
+            prv_schema = Utility.load_json(path)
+            if Constants.LICENSE_KEY in schema:  # Generated schemas
+                new_license = schema[Constants.LICENSE_KEY]
+                if lic := prv_schema.get(Constants.LICENSE_KEY):
+                    # temporarily set the new schema license to the old license
+                    schema[Constants.LICENSE_KEY] = lic
+                if json.dumps(schema) == json.dumps(prv_schema):
+                    return
+                schema[Constants.LICENSE_KEY] = new_license
+            if json.dumps(schema) == json.dumps(prv_schema):  # any other json files
+                return
         with open(path, "w", encoding=Constants.UTF8) as text_file:
             json.dump(schema, text_file, sort_keys=sort_keys, indent=2)
 
@@ -87,20 +101,32 @@ class Utility(object):
     def get_proposal_path(name, exit_on_error=True) -> Union[str, None]:
         if not name.endswith(Constants.EXCEL_EXTENSION):
             name += Constants.EXCEL_EXTENSION
-        path = Utility.find_file(name, Constants.PROPOSALS_FOLDER, Constants.SCHEMA_ROOT)
+        gt = name.split(Constants.SEPARATOR_UNESCAPED)[0] if Constants.SEPARATOR_UNESCAPED in name else ''
+        prefix = Constants.REF_DATA_SCHEMA_WORKBOOK_PREFIX if gt == Constants.REFERENCE_DATA_GROUP_TYPE else ''
+        wb_name = f'{gt}{Constants.SEPARATOR_UNESCAPED}{prefix}{name.split(Constants.SEPARATOR_UNESCAPED)[-1]}'
+        path = Utility.__get_path_given_group_and_entity(wb_name, Constants.PROPOSALS_FOLDER)
         if path is None and exit_on_error:
             Logger.error_abort(f'Error no file for entity with name {name} found.')
         return path
 
     @staticmethod
-    def __get_path_given_a_folder(name: str, folder_path: list, exit_on_error) -> Union[str, None]:
-        if name is None:
+    def __get_path_given_a_folder(ori_name: str, root_folders: list, exit_on_error) -> Union[str, None]:
+        if ori_name is None:
             return None
-        name = Utility.make_json_extension(name)
-        path = Utility.find_file(name, folder_path, Constants.SCHEMA_ROOT)
+        name = Utility.make_json_extension(ori_name)
+        path = Utility.__get_path_given_group_and_entity(name, root_folders)
         if path is None and exit_on_error:
-            Logger.error_abort(f'Error no file for entity with name {name} found.')
+            Logger.error_abort(f'Error no file for entity with name {ori_name} found.')
         return path
+
+    @staticmethod
+    def __get_path_given_group_and_entity(name: str, root_folders: list[str]) -> Union[str, None]:
+        folder_path = copy.deepcopy(root_folders)
+        if Constants.SEPARATOR_UNESCAPED in name:  # exception for index and content group-types
+            parts = name.split(Constants.SEPARATOR_UNESCAPED)
+            folder_path.append(parts[0])
+            name = parts[1]
+        return Utility.find_file(name, folder_path, Constants.SCHEMA_ROOT)
 
     @staticmethod
     def make_json_extension(name: str):
@@ -145,7 +171,34 @@ class Utility(object):
         return path
 
     @staticmethod
-    def save_md(lines, path):
+    def load_md(path: str) -> list[str]:
+        """load a text file and return a list of lines/records"""
+        with open(path, encoding=Constants.UTF8) as f:
+            lines = [line.rstrip() for line in f]
+        return lines
+
+    @staticmethod
+    def __is_content_different(records: list, old_records: list) -> bool:
+        if len(records) != len(old_records):
+            return True
+        return any(record.strip() != records[i].strip() for i, record in enumerate(old_records))
+
+    @staticmethod
+    def save_md(lines, path) -> bool:
+        """write the text lines/records if the previous content does not exist or has changed.
+        Return true, if the file was written"""
+        lines = [line.rstrip() for line in lines]
         os.makedirs(os.path.dirname(path), exist_ok=True)
+        if os.path.isfile(path):
+            previous_lines = Utility.load_md(path)
+            must_write = Utility.__is_content_different(lines, previous_lines)
+            if not must_write:
+                return must_write
         with open(path, "w", encoding=Constants.UTF8) as text_file:
             text_file.writelines('\n'.join(lines))
+        return True
+
+    @staticmethod
+    def almost_equal(x: float, y: float, epsilon: float = EPSILON) -> bool:
+        rel_diff = abs(x - y) / (1.0 + 0.5 * (abs(x) + abs(y)))
+        return rel_diff == 0 if epsilon == 0 else rel_diff < epsilon

@@ -1,0 +1,170 @@
+{
+  "{{NAMESPACE}}:reference-data--AdditiveType:Accelerator:": {
+    "MigrateToKind": "osdu:wks:reference-data--AdditiveRole:",
+    "SupersededBy": "{{NAMESPACE}}:reference-data--AdditiveRole:Accelerator:"
+  },
+  "{{NAMESPACE}}:reference-data--AdditiveType:Anti%20Foam:": {
+    "MigrateToKind": "osdu:wks:reference-data--AdditiveRole:",
+    "SupersededBy": "{{NAMESPACE}}:reference-data--AdditiveRole:Antifoam:"
+  },
+  "{{NAMESPACE}}:reference-data--AdditiveType:Anti%20Gelation:": {
+    "MigrateToKind": "osdu:wks:reference-data--AdditiveRole:",
+    "SupersededBy": "{{NAMESPACE}}:reference-data--AdditiveRole:AntiGelation:"
+  },
+  "{{NAMESPACE}}:reference-data--AdditiveType:Anti%20Settling:": {
+    "MigrateToKind": "osdu:wks:reference-data--AdditiveRole:",
+    "SupersededBy": "{{NAMESPACE}}:reference-data--AdditiveRole:AntiSettling:"
+  },
+  "{{NAMESPACE}}:reference-data--AdditiveType:Anti%20Static:": {
+    "MigrateToKind": "osdu:wks:reference-data--AdditiveRole:",
+    "SupersededBy": "{{NAMESPACE}}:reference-data--AdditiveRole:Antistatic:"
+  },
+  "{{NAMESPACE}}:reference-data--AdditiveType:Antifoam:": {
+    "MigrateToKind": "osdu:wks:reference-data--AdditiveRole:",
+    "SupersededBy": "{{NAMESPACE}}:reference-data--AdditiveRole:Antifoam:"
+  },
+  "{{NAMESPACE}}:reference-data--AdditiveType:Bactericide:": {
+    "MigrateToKind": "osdu:wks:reference-data--AdditiveRole:",
+    "SupersededBy": "{{NAMESPACE}}:reference-data--AdditiveRole:Biocide:"
+  },
+  "{{NAMESPACE}}:reference-data--AdditiveType:Bond%20Accelerator:": {
+    "MigrateToKind": "osdu:wks:reference-data--AdditiveRole:",
+    "SupersededBy": "{{NAMESPACE}}:reference-data--AdditiveRole:BondAccelerator:"
+  },
+  "{{NAMESPACE}}:reference-data--AdditiveType:Bonding%20Agent:": {
+    "MigrateToKind": "osdu:wks:reference-data--AdditiveRole:",
+    "SupersededBy": "{{NAMESPACE}}:reference-data--AdditiveRole:BondingAgent:"
+  },
+  "{{NAMESPACE}}:reference-data--AdditiveType:Corrosion%20Inhibitor:": {
+    "MigrateToKind": "osdu:wks:reference-data--AdditiveRole:",
+    "SupersededBy": "{{NAMESPACE}}:reference-data--AdditiveRole:CorrosionInhibitor:"
+  },
+  "{{NAMESPACE}}:reference-data--AdditiveType:Defoamer:": {
+    "MigrateToKind": "osdu:wks:reference-data--AdditiveRole:",
+    "SupersededBy": "{{NAMESPACE}}:reference-data--AdditiveRole:Defoamer:"
+  },
+  "{{NAMESPACE}}:reference-data--AdditiveType:Dispenser:": {
+    "MigrateToKind": "osdu:wks:reference-data--AdditiveRole:",
+    "SupersededBy": "{{NAMESPACE}}:reference-data--AdditiveRole:Dispersant:"
+  },
+  "{{NAMESPACE}}:reference-data--AdditiveType:Dispersant:": {
+    "MigrateToKind": "osdu:wks:reference-data--AdditiveRole:",
+    "SupersededBy": "{{NAMESPACE}}:reference-data--AdditiveRole:Dispersant:"
+  },
+  "{{NAMESPACE}}:reference-data--AdditiveType:Emulsifier:": {
+    "MigrateToKind": "osdu:wks:reference-data--AdditiveRole:",
+    "SupersededBy": "{{NAMESPACE}}:reference-data--AdditiveRole:Emulsifier:"
+  },
+  "{{NAMESPACE}}:reference-data--AdditiveType:Expansion:": {
+    "MigrateToKind": "osdu:wks:reference-data--AdditiveRole:",
+    "SupersededBy": "{{NAMESPACE}}:reference-data--AdditiveRole:Expansion:"
+  },
+  "{{NAMESPACE}}:reference-data--AdditiveType:Extender:": {
+    "MigrateToKind": "osdu:wks:reference-data--AdditiveRole:",
+    "SupersededBy": "{{NAMESPACE}}:reference-data--AdditiveRole:Extender:"
+  },
+  "{{NAMESPACE}}:reference-data--AdditiveType:Fe%20sequestering:": {
+    "MigrateToKind": "osdu:wks:reference-data--AdditiveRole:",
+    "SupersededBy": "{{NAMESPACE}}:reference-data--AdditiveRole:Chelant:"
+  },
+  "{{NAMESPACE}}:reference-data--AdditiveType:Flow%20Enhancer:": {
+    "MigrateToKind": "osdu:wks:reference-data--AdditiveRole:",
+    "SupersededBy": "{{NAMESPACE}}:reference-data--AdditiveRole:FlowEnhancer:"
+  },
+  "{{NAMESPACE}}:reference-data--AdditiveType:Fluid%20Loss:": {
+    "MigrateToKind": "osdu:wks:reference-data--AdditiveRole:",
+    "SupersededBy": "{{NAMESPACE}}:reference-data--AdditiveRole:FluidLoss:"
+  },
+  "{{NAMESPACE}}:reference-data--AdditiveType:Foaming%20Agent:": {
+    "MigrateToKind": "osdu:wks:reference-data--AdditiveRole:",
+    "SupersededBy": "{{NAMESPACE}}:reference-data--AdditiveRole:FoamingAgent:"
+  },
+  "{{NAMESPACE}}:reference-data--AdditiveType:Formation%20Sealer:": {
+    "MigrateToKind": "osdu:wks:reference-data--AdditiveRole:",
+    "SupersededBy": "{{NAMESPACE}}:reference-data--AdditiveRole:FormationSealer:"
+  },
+  "{{NAMESPACE}}:reference-data--AdditiveType:Free%20Water%20Ctrl:": {
+    "MigrateToKind": "osdu:wks:reference-data--AdditiveRole:",
+    "SupersededBy": "{{NAMESPACE}}:reference-data--AdditiveRole:FreeWaterControl:"
+  },
+  "{{NAMESPACE}}:reference-data--AdditiveType:Free%20Water:": {
+    "MigrateToKind": "osdu:wks:reference-data--AdditiveRole:",
+    "SupersededBy": "{{NAMESPACE}}:reference-data--AdditiveRole:FreeWaterControl:"
+  },
+  "{{NAMESPACE}}:reference-data--AdditiveType:Friction%20Reducing:": {
+    "MigrateToKind": "osdu:wks:reference-data--AdditiveRole:",
+    "SupersededBy": "{{NAMESPACE}}:reference-data--AdditiveRole:FrictionReducer:"
+  },
+  "{{NAMESPACE}}:reference-data--AdditiveType:Gas%20Migration:": {
+    "MigrateToKind": "osdu:wks:reference-data--AdditiveRole:",
+    "SupersededBy": "{{NAMESPACE}}:reference-data--AdditiveRole:GasMigration:"
+  },
+  "{{NAMESPACE}}:reference-data--AdditiveType:Gelling%20Agent:": {
+    "MigrateToKind": "osdu:wks:reference-data--AdditiveRole:",
+    "SupersededBy": "{{NAMESPACE}}:reference-data--AdditiveRole:Gellant:"
+  },
+  "{{NAMESPACE}}:reference-data--AdditiveType:Light%20Weight:": {
+    "MigrateToKind": "osdu:wks:reference-data--AdditiveRole:",
+    "SupersededBy": "{{NAMESPACE}}:reference-data--AdditiveRole:Lightweight:"
+  },
+  "{{NAMESPACE}}:reference-data--AdditiveType:Liquid%20Extender:": {
+    "MigrateToKind": "osdu:wks:reference-data--AdditiveRole:",
+    "SupersededBy": "{{NAMESPACE}}:reference-data--AdditiveRole:LiquidExtender:"
+  },
+  "{{NAMESPACE}}:reference-data--AdditiveType:Lost%20circulation:": {
+    "MigrateToKind": "osdu:wks:reference-data--AdditiveRole:",
+    "SupersededBy": "{{NAMESPACE}}:reference-data--AdditiveRole:LostCirculation:"
+  },
+  "{{NAMESPACE}}:reference-data--AdditiveType:Mixing%20Fluid:": {
+    "MigrateToKind": "osdu:wks:reference-data--AdditiveRole:",
+    "SupersededBy": "{{NAMESPACE}}:reference-data--AdditiveRole:MixingFluid:"
+  },
+  "{{NAMESPACE}}:reference-data--AdditiveType:Preflush:": {
+    "MigrateToKind": "osdu:wks:reference-data--AdditiveRole:",
+    "SupersededBy": "{{NAMESPACE}}:reference-data--AdditiveRole:Preflush:"
+  },
+  "{{NAMESPACE}}:reference-data--AdditiveType:Retarder%20Acc:": {
+    "MigrateToKind": "osdu:wks:reference-data--AdditiveRole:",
+    "SupersededBy": "{{NAMESPACE}}:reference-data--AdditiveRole:Retarder:"
+  },
+  "{{NAMESPACE}}:reference-data--AdditiveType:Retarder:": {
+    "MigrateToKind": "osdu:wks:reference-data--AdditiveRole:",
+    "SupersededBy": "{{NAMESPACE}}:reference-data--AdditiveRole:Retarder:"
+  },
+  "{{NAMESPACE}}:reference-data--AdditiveType:Scale%20Inhibitor:": {
+    "MigrateToKind": "osdu:wks:reference-data--AdditiveRole:",
+    "SupersededBy": "{{NAMESPACE}}:reference-data--AdditiveRole:ScaleInhibitor:"
+  },
+  "{{NAMESPACE}}:reference-data--AdditiveType:Spacer:": {
+    "MigrateToKind": "osdu:wks:reference-data--AdditiveRole:",
+    "SupersededBy": "{{NAMESPACE}}:reference-data--AdditiveRole:Spacer:"
+  },
+  "{{NAMESPACE}}:reference-data--AdditiveType:Stabilizer:": {
+    "MigrateToKind": "osdu:wks:reference-data--AdditiveRole:",
+    "SupersededBy": "{{NAMESPACE}}:reference-data--AdditiveRole:Stabilizer:"
+  },
+  "{{NAMESPACE}}:reference-data--AdditiveType:Surfactant:": {
+    "MigrateToKind": "osdu:wks:reference-data--AdditiveRole:",
+    "SupersededBy": "{{NAMESPACE}}:reference-data--AdditiveRole:Surfactant:"
+  },
+  "{{NAMESPACE}}:reference-data--AdditiveType:Suspending%20Agent:": {
+    "MigrateToKind": "osdu:wks:reference-data--AdditiveRole:",
+    "SupersededBy": "{{NAMESPACE}}:reference-data--AdditiveRole:SuspendingAgent:"
+  },
+  "{{NAMESPACE}}:reference-data--AdditiveType:Thixotropic:": {
+    "MigrateToKind": "osdu:wks:reference-data--AdditiveRole:",
+    "SupersededBy": "{{NAMESPACE}}:reference-data--AdditiveRole:Thixotropic:"
+  },
+  "{{NAMESPACE}}:reference-data--AdditiveType:Viscosifier:": {
+    "MigrateToKind": "osdu:wks:reference-data--AdditiveRole:",
+    "SupersededBy": "{{NAMESPACE}}:reference-data--AdditiveRole:Viscosifier:"
+  },
+  "{{NAMESPACE}}:reference-data--AdditiveType:Water%20sensitive:": {
+    "MigrateToKind": "osdu:wks:reference-data--AdditiveRole:",
+    "SupersededBy": "{{NAMESPACE}}:reference-data--AdditiveRole:ClayStabilizer:"
+  },
+  "{{NAMESPACE}}:reference-data--AdditiveType:Weighting%20agent:": {
+    "MigrateToKind": "osdu:wks:reference-data--AdditiveRole:",
+    "SupersededBy": "{{NAMESPACE}}:reference-data--AdditiveRole:WeightingAgent:"
+  }
+}

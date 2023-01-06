@@ -1,0 +1,63 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellBusinessIntentionOutcome:Achieved",
+      "kind": "osdu:wks:reference-data--WellBusinessIntentionOutcome:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Achieved",
+        "Code": "Achieved",
+        "Description": "An Outcome of Achieved means that the Business Intention was accomplished.",
+        "AttributionAuthority": "PPDM WSC v3",
+        "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
+        "Source": "Workbook Published/WellBusinessIntentionOutcome.1.0.0.xlsx; commit SHA f15fa6a4.",
+        "CommitDate": "2022-04-27T12:05:47+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellBusinessIntentionOutcome:Unachieved",
+      "kind": "osdu:wks:reference-data--WellBusinessIntentionOutcome:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Unachieved",
+        "Code": "Unachieved",
+        "Description": "An Outcome of Unachieved means that the Business Intention was not accomplished.",
+        "AttributionAuthority": "PPDM WSC v3",
+        "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
+        "Source": "Workbook Published/WellBusinessIntentionOutcome.1.0.0.xlsx; commit SHA f15fa6a4.",
+        "CommitDate": "2022-04-27T12:05:47+02:00"
+      }
+    }
+  ]
+}

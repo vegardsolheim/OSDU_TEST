@@ -1,0 +1,17 @@
+{
+  "{{NAMESPACE}}:reference-data--SeismicWaveType:P:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--SeismicWaveType:PressureWave:"
+  },
+  "{{NAMESPACE}}:reference-data--SeismicWaveType:PSh:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--SeismicWaveType:PressureHorizontalShearWave:"
+  },
+  "{{NAMESPACE}}:reference-data--SeismicWaveType:PSv:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--SeismicWaveType:PressureVerticalShearWave:"
+  },
+  "{{NAMESPACE}}:reference-data--SeismicWaveType:Sh:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--SeismicWaveType:HorizontalShearWave:"
+  },
+  "{{NAMESPACE}}:reference-data--SeismicWaveType:Sv:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--SeismicWaveType:VerticalShearWave:"
+  }
+}

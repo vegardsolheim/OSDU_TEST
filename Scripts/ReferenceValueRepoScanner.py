@@ -16,13 +16,19 @@ class ReferenceValueRepoScanner(object):
             self.type_catalog = self.__load_type_catalog()
             folders = [[item.strip()] for item in priority_list]
             for folder in reversed(folders):
-                files = Utility.find_files(folder, Constants.REFERENCE_VALUES_REPO,
-                                           search_expression='*' + Constants.EXCEL_EXTENSION)
+                files = Utility.find_files(
+                    folder,
+                    Constants.REFERENCE_VALUES_REPO,
+                    search_expression=f'*{Constants.EXCEL_EXTENSION}',
+                )
                 for file in files:
                     entity = os.path.splitext(os.path.basename(file))[0]
                     self.books[entity] = file
-            files = Utility.find_files(['Manifests', 'reference-data'], Constants.REFERENCE_VALUES_REPO,
-                                       search_expression='*' + Constants.JSON_EXTENSION)
+            files = Utility.find_files(
+                ['Manifests', 'reference-data'],
+                Constants.REFERENCE_VALUES_REPO,
+                search_expression=f'*{Constants.JSON_EXTENSION}',
+            )
             for file in files:
                 entity = os.path.splitext(os.path.basename(file))[0]
                 self.manifests[entity] = file
@@ -42,10 +48,10 @@ class ReferenceValueRepoScanner(object):
 
     def find_latest_manifest_version(self, entity: str) -> Union[str, None]:
         start_with = '.'.join(entity.split('.')[:-2])
-        for key in self.manifests.keys():
-            if key.startswith(start_with):
-                return key
-        return None
+        return next(
+            (key for key in self.manifests.keys() if key.startswith(start_with)),
+            None,
+        )
 
     @staticmethod
     def __load_type_catalog() -> dict:
@@ -59,12 +65,11 @@ class ReferenceValueRepoScanner(object):
             catalog = {}
             raw_catalog = Utility.load_json(path)
             for item in raw_catalog.get(Constants.MANIFEST_REF_DATA):
-                data = item.get(Constants.SYS_DATA, dict())
+                data = item.get(Constants.SYS_DATA, {})
                 name = data.get('Name', '')
                 if Constants.skip_this(name):
                     continue
-                key = data.get('SchemaKind', None)
-                if key:
+                if key := data.get('SchemaKind'):
                     g_a = data.get('GovernanceAuthorities', [])
                     for i, aut in enumerate(g_a):
                         g_a[i] = aut.replace(Constants.MANIFEST_SRN_NAMESPACE,
@@ -73,23 +78,23 @@ class ReferenceValueRepoScanner(object):
         return catalog
 
     def find_reference_value_workbook(self, entity: str) -> str:
-        if entity in self.books:
-            return self.books[entity]
-        return ''
+        return self.books[entity] if entity in self.books else ''
 
     def find_reference_value_manifest(self, entity: str) -> str:
-        if entity in self.manifests:
-            return self.manifests[entity]
-        return ''
+        return self.manifests[entity] if entity in self.manifests else ''
 
     def find_type_catalog_entry(self, kind: str) -> dict:
         if kind == 'ns:wks:None:0.0.0':
-            return dict()
+            return {}
         catalog_item = self.type_catalog.get(kind)
         if catalog_item is not None:
             return catalog_item
         search = ':'.join(kind.split(':')[:3])
-        for k, item in self.type_catalog.items():
-            if k.startswith(search):
-                return item
-        return dict()
+        return next(
+            (
+                item
+                for k, item in self.type_catalog.items()
+                if k.startswith(search)
+            ),
+            {},
+        )

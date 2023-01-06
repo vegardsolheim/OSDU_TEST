@@ -1,5 +1,11 @@
 import os
+import copy
+import json
 import pathlib
+import fnmatch
+import openpyxl
+import warnings
+from openpyxl.styles import Alignment
 from typing import Union
 from Scripts.Utility import Utility
 from Scripts.Logger import Logger
@@ -203,7 +209,8 @@ class SchemaUpgradeConfiguration(object):
             if group_type := self.__entity_version_to_group_type(target_version):
                 if group_type == Constants.ABSTRACT:
                     return  # the including actual types will be versioned to include new fragment versions
-                path = os.path.join(self.RESOURCE_PATH, group_type, f'{target_version}{Constants.JSON_EXTENSION}')
+                fn = target_version.split(Constants.SEPARATOR_UNESCAPED)[-1]
+                path = os.path.join(self.RESOURCE_PATH, group_type, f'{fn}{Constants.JSON_EXTENSION}')
                 if configuration := JoltConfiguration(source_kind, target_kind).to_json():
                     self.__create_report_item(target_kind, path, configuration)
                     if os.path.exists(path):
@@ -245,11 +252,6 @@ class ReferenceValueUsage(object):
         reference_data_types = self.__find_reference_data_types()
         reference_data_types_usage = self.__scan_usage(reference_data_types)
         Utility.save_json(reference_data_types_usage, path, sort_keys=True)
-        if Constants.REFERENCE_VALUES_REPO:
-            r_path = os.path.join(Constants.REFERENCE_VALUES_REPO, 'Resources', 'OSDU',
-                                  'SchemaAndValueUpgrade', 'ReferenceDataUsage', os.path.basename(path))
-            os.makedirs(os.path.dirname(r_path), exist_ok=True)
-            Utility.save_json(reference_data_types_usage, r_path, sort_keys=True)
 
     def __find_reference_data_types(self) -> list:
         result = []
@@ -275,23 +277,23 @@ class ReferenceValueUsage(object):
         return all_references
 
     def __scan_dependencies(self, kind: str, reference_data_type: str, prefix: str, dep: dict, all_references: dict):
-        if relations := dep.get('relations'):
+        if relations := dep.get(EntityDependencies.RELATIONS):
             for relation in relations:
                 if kind == '':
                     kind = dep.get(Constants.SYS_KIND)
                 name = relation.get(Constants.NAME, '')
                 typ = relation.get(Constants.TYPE)
-                if typ == 'relation' and \
-                        relation.get('targetGroup', '') == Constants.REFERENCE_DATA_GROUP_TYPE and \
-                        relation.get('targetEntity', '') == reference_data_type and kind and name:
+                if typ == EntityDependencies.RELATION and \
+                        relation.get(EntityDependencies.TARGET_GROUP, '') == Constants.REFERENCE_DATA_GROUP_TYPE and \
+                        relation.get(EntityDependencies.TARGET_ENTITY, '') == reference_data_type and kind and name:
                     self.__augment_usages(kind, name, prefix, all_references)
-                elif typ == 'composition':
-                    n_prefix = self.__composite_name(prefix, name)
+                elif typ == EntityDependencies.COMPOSITION:
+                    n_prefix = self.__cumulative_name(prefix, name)
                     self.__recursive_find_composition_usage(kind, reference_data_type, n_prefix,
                                                             relation, all_references)
 
     def __augment_usages(self, kind: str, name: str, prefix: str, all_references: dict):
-        value = self.__composite_name(prefix, name)
+        value = self.__cumulative_name(prefix, name)
         mode = self.__MODES.get(IndexerHintsReport.get_indexing_mode(kind, value), self.__MODES['object'])
         usages = all_references.get(kind, [])
         found = False
@@ -304,7 +306,7 @@ class ReferenceValueUsage(object):
         all_references[kind] = usages
 
     @staticmethod
-    def __composite_name(prefix: str, name: str) -> str:
+    def __cumulative_name(prefix: str, name: str) -> str:
         result = []
         for part in [prefix, name]:
             if part:
@@ -318,7 +320,8 @@ class ReferenceValueUsage(object):
 
     def __recursive_find_composition_usage(self, kind: str, reference_data_type: str, prefix: str,
                                            relation: dict, all_references: dict):
-        abstract_et = relation.get('targetEntity', '')
+        abstract_et = f'{Constants.ABSTRACT}{Constants.SEPARATOR_UNESCAPED}' \
+                      f'{relation.get(EntityDependencies.TARGET_ENTITY, "")}'
         if other_def := self.__dependencies.get(abstract_et):
             name = other_def.get(Constants.NAME)
             n_prefix = prefix if (name in [Constants.ALL_OF, Constants.ONE_OF, Constants.ANY_OF] or name is None) \
@@ -345,6 +348,7 @@ class SchemaUpgradeReferenceCatalog(object):
         self.__wb = ReferenceValueProposalWorkbook(self.__UPGRADE_SPEC_CHAIN, overwrite=True)
         self.__process_upgrade_chain_resources()
         self.__save_wb()
+        CreateReferenceValueUpgradeResources()
 
     def __process_upgrade_resources(self):
         self.__reference_records = self.__get_manifest_file(self.__UPGRADE_SPEC)
@@ -423,6 +427,166 @@ class SchemaUpgradeReferenceCatalog(object):
                                         f'{self.__wb.xls_path}.\n')
         else:
             Logger.log_error_or_warning(f'\nNo manifest update required for {self.__wb.xls_path}.\n')
+
+
+class CreateReferenceValueUpgradeResources(object):
+    REPO_ROOT = os.path.join(Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES)
+    ROOT = os.path.join(REPO_ROOT, Constants.REFERENCE_VALUES_RESOURCES, 'OSDU', 'SchemaAndValueUpgrade')
+    __WORKBOOK = 'ReferenceValueUpgradeLookUp.1.0.0.xlsx'
+    __CANDIDATES = ['Published', 'Authoring']  # prioritizing any published workbook
+    __MIGRATE_TO_KIND = 'MigrateToKind'
+    VALUE_UPGRADE_RESOURCES = 'ValueUpgradeResources'
+    CONFIGURATIONS = 'Configurations'
+    REFERENCE_DATA_USAGE = 'ReferenceDataUsage'
+    # Column Names
+    NAME = 'Name'
+    CODE = 'Code'
+    DESCRIPTION = 'Description'
+    LOOK_UP = 'LookUp'
+    USING_KINDS = 'UsingKinds'
+    IS_COMPLEX = 'IsComplexUpgrade'
+    HAS_MAPPINGS = 'HasUpgradeMappings'
+    UNPACK_JSON = 'UNPACK_JSON:'
+
+    def __init__(self):
+        warnings.filterwarnings('ignore', category=UserWarning, module='openpyxl')
+        self.__write = False
+        self.__header_row = -1
+        self.__header_lut = {}
+        self.__sheet = None
+        self.__alignment = Alignment(wrap_text=True, vertical='top')
+        self.__wb_path = self.__workbook_path()
+        path = SchemaUpgradeConfiguration.REF_USAGE_FILE
+        self.__usage = Utility.load_json(path)
+        Logger.log_error_or_warning(f'Evaluating regeneration of {self.__WORKBOOK}...')
+        if os.path.isfile(self.__wb_path):
+            self.__wb = openpyxl.load_workbook(filename=self.__wb_path, data_only=True)
+            if self.__read_header():
+                self.__populate()
+                self.__save_wb()
+
+    def __read_header(self) -> bool:
+        must_find = {'Name': False, 'Code': False, 'LookUp': False, 'UsingKinds': False}
+        sheet = None
+        for sheet in self.__wb.sheetnames:
+            if sheet.startswith(self.__WORKBOOK.split('.')[0]):
+                break
+        self.__sheet = self.__wb[sheet]
+        for row in self.__wb[sheet]:
+            for cell in row:
+                column_name = str(cell.value)
+                if column_name in must_find:
+                    must_find[column_name] = True
+                    self.__header_row = cell.row
+            if self.__header_row != -1:
+                all_there = True
+                for value in must_find.values():
+                    all_there = all_there and value
+                if not all_there:
+                    print('Having trouble finding the headers.')
+                    return False
+            for cell in row:
+                self.__header_lut[cell.column] = str(cell.value)
+                self.__header_lut[str(cell.value)] = cell.column
+        return self.__header_row != -1
+
+    @staticmethod
+    def __workbook_path() -> str:
+        for attempt in CreateReferenceValueUpgradeResources.__CANDIDATES:
+            path = os.path.join(CreateReferenceValueUpgradeResources.REPO_ROOT, attempt,
+                                CreateReferenceValueUpgradeResources.__WORKBOOK)
+            if os.path.exists(path):
+                return path
+        return ''
+
+    def __populate(self):
+        all_kinds = []
+        done_kinds = []
+        files = self.__find_configurations()
+        for path in sorted(files, key=str.casefold):
+            entity = os.path.basename(path)[:-5]  # strip .json
+            look_up = Utility.load_json(path)
+            is_complex, other_kinds = self.__is_complex_lookup(look_up)
+            all_kinds.extend(other_kinds)
+            usage = self.__usage.get(entity)
+            if look_up and usage:
+                done_kinds.append(entity)
+                self.__add_one_row(entity, look_up, usage, is_complex)
+        for kind in sorted(all_kinds, key=str.casefold):
+            if kind not in done_kinds:
+                if usage := self.__usage.get(kind):
+                    self.__add_one_row(kind, None, usage, False)
+
+    def __add_one_row(self, entity, look_up, usage, is_complex):
+        print(f'Working on configuration for {entity}')
+        row = self.__header_row + 1
+        self.__header_row = row
+        sheet = self.__sheet
+        previous_row = copy.deepcopy(sheet[row])
+        col = self.__header_lut[self.USING_KINDS]
+        cell = self.__sheet.cell(row, col, f'{self.UNPACK_JSON}\n{json.dumps(usage, indent=1)}')
+        cell.alignment = self.__alignment
+        self.__sheet.column_dimensions[cell.column_letter].width = 50.0
+        if look_up:
+            col = self.__header_lut[self.LOOK_UP]
+            cell = self.__sheet.cell(row, col, f'{self.UNPACK_JSON}\n{json.dumps(look_up, indent=1)}')
+            cell.alignment = self.__alignment
+            self.__sheet.column_dimensions[cell.column_letter].width = 50.0
+        col = self.__header_lut[self.NAME]
+        cell = self.__sheet.cell(row, col, entity)
+        cell.alignment = self.__alignment
+        col = self.__header_lut[self.CODE]
+        cell = self.__sheet.cell(row, col, entity)
+        cell.alignment = self.__alignment
+        col = self.__header_lut[self.DESCRIPTION]
+        cell = self.__sheet.cell(row, col,
+                                 f'Reference value upgrade look-up table and usage references for {entity}.')
+        cell.alignment = self.__alignment
+        self.__sheet.column_dimensions[cell.column_letter].width = 25.0
+        col = self.__header_lut[self.IS_COMPLEX]
+        cell = self.__sheet.cell(row, col, is_complex)
+        cell.alignment = self.__alignment
+        self.__write = self.__write or self.__rows_are_different(self.__sheet[row], previous_row)
+
+    @staticmethod
+    def __rows_are_different(current_row: tuple, previous_row: tuple) -> bool:
+        same = True
+        for i, current_cell in enumerate(current_row):
+            previous_cell = previous_row[i]
+            if current_cell.value is not None and previous_cell.value is not None:
+                same = same and str(current_cell.value) == str(previous_cell.value)
+            elif current_cell.value is not None or previous_cell.value is not None:
+                same = False
+            if not same:
+                break
+        return not same
+
+    def __find_configurations(self):
+        return Utility.find_files([self.VALUE_UPGRADE_RESOURCES, self.CONFIGURATIONS], self.ROOT)
+
+    def __save_wb(self):
+        if self.__write and self.__wb is not None:
+            try:
+                self.__wb.save(self.__wb_path)
+                Logger.log_error_or_warning(f'Updated {self.__wb_path}\n'
+                                            f'Please run "Reference Values" manifest regeneration.' )
+            except PermissionError:
+                Logger.log_error_or_warning(f'Error: no permission to write {self.__wb_path} - file opened in Excel?')
+        else:
+            Logger.log_error_or_warning(f'No update to {self.__wb_path} required.')
+
+    @staticmethod
+    def __is_complex_lookup(look_up: dict) -> [bool, list[str]]:
+        other_kinds = []
+        is_complex = False
+        for lut in look_up.values():
+            is_complex = CreateReferenceValueUpgradeResources.__MIGRATE_TO_KIND in lut
+            if ok := lut.get(CreateReferenceValueUpgradeResources.__MIGRATE_TO_KIND):
+                is_complex = True
+                other_kind = ok.split(':')[2].split('--')[-1]
+                if other_kind not in other_kinds:
+                    other_kinds.append(other_kind)
+        return is_complex, other_kinds
 
 
 if __name__ == '__main__':

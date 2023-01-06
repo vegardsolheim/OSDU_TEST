@@ -25,9 +25,5 @@ skinparam class {
 package "AbstractCoordinates Outgoing Relationships View" <<rectangle>>
 {
 abstract "<size:16>AbstractCoordinates</size>" as AbstractCoordinates <<abstract>>
-
-class "Reference Data Relationships" <<reference-data>> {
-}
-"AbstractCoordinates" .up.> "Reference Data Relationships"
 }
 @enduml

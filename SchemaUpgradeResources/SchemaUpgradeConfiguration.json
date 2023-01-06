@@ -1,15 +1,6 @@
 {
-  "osdu:wks:work-product-component--Activity:1.1.0": [
-    "osdu:wks:work-product-component--Activity:1.0.0"
-  ],
   "osdu:wks:master-data--ActivityPlan:1.1.0": [
     "osdu:wks:master-data--ActivityPlan:1.0.0"
-  ],
-  "osdu:wks:reference-data--AdditiveType:1.0.1": [
-    "osdu:wks:reference-data--AdditiveType:1.0.0"
-  ],
-  "osdu:wks:reference-data--BitType:1.0.1": [
-    "osdu:wks:reference-data--BitType:1.0.0"
   ],
   "osdu:wks:master-data--ConnectedSourceDataJob:1.1.0": [
     "osdu:wks:master-data--ConnectedSourceDataJob:1.0.0"
@@ -30,39 +21,11 @@
     "osdu:wks:master-data--ConnectedSourceRegistryEntry:1.0.0",
     "osdu:wks:master-data--ConnectedSourceRegistryEntry:1.1.0"
   ],
-  "osdu:wks:reference-data--CoordinateReferenceSystem:1.1.0": [
-    "osdu:wks:reference-data--CoordinateReferenceSystem:1.0.0"
-  ],
-  "osdu:wks:reference-data--CoordinateTransformation:1.1.0": [
-    "osdu:wks:reference-data--CoordinateTransformation:1.0.0"
-  ],
-  "osdu:wks:work-product-component--DataQuality:1.1.0": [
-    "osdu:wks:work-product-component--DataQuality:1.0.0"
-  ],
-  "osdu:wks:work-product-component--FaultSystem:1.1.0": [
-    "osdu:wks:work-product-component--FaultSystem:1.0.0"
-  ],
-  "osdu:wks:work-product-component--FaultSystem:1.2.0": [
-    "osdu:wks:work-product-component--FaultSystem:1.0.0",
-    "osdu:wks:work-product-component--FaultSystem:1.1.0"
-  ],
   "osdu:wks:master-data--FluidsReport:1.1.0": [
     "osdu:wks:master-data--FluidsReport:1.0.0"
   ],
-  "osdu:wks:work-product-component--GeoReferencedImage:1.1.0": [
-    "osdu:wks:work-product-component--GeoReferencedImage:1.0.0"
-  ],
   "osdu:wks:master-data--HoleSection:1.1.0": [
     "osdu:wks:master-data--HoleSection:1.0.0"
-  ],
-  "osdu:wks:reference-data--LogCurveFamily:1.1.0": [
-    "osdu:wks:reference-data--LogCurveFamily:1.0.0"
-  ],
-  "osdu:wks:reference-data--LogCurveType:1.1.0": [
-    "osdu:wks:reference-data--LogCurveType:1.0.0"
-  ],
-  "osdu:wks:reference-data--MarkerType:1.0.1": [
-    "osdu:wks:reference-data--MarkerType:1.0.0"
   ],
   "osdu:wks:master-data--OperationsReport:1.1.0": [
     "osdu:wks:master-data--OperationsReport:1.0.0"
@@ -77,17 +40,8 @@
   "osdu:wks:master-data--PlannedCementJob:1.1.0": [
     "osdu:wks:master-data--PlannedCementJob:1.0.0"
   ],
-  "osdu:wks:reference-data--QualityDataRule:1.1.0": [
-    "osdu:wks:reference-data--QualityDataRule:1.0.0"
-  ],
-  "osdu:wks:reference-data--QualityDataRuleSet:2.0.0": [
-    "osdu:wks:reference-data--QualityDataRuleSet:1.0.0"
-  ],
   "osdu:wks:master-data--Rig:1.1.0": [
     "osdu:wks:master-data--Rig:1.0.0"
-  ],
-  "osdu:wks:work-product-component--RockSampleAnalysis:1.1.0": [
-    "osdu:wks:work-product-component--RockSampleAnalysis:1.0.0"
   ],
   "osdu:wks:master-data--Seismic2DInterpretationSet:1.1.0": [
     "osdu:wks:master-data--Seismic2DInterpretationSet:1.0.0"
@@ -102,21 +56,6 @@
     "osdu:wks:master-data--SeismicAcquisitionSurvey:1.0.0",
     "osdu:wks:master-data--SeismicAcquisitionSurvey:1.1.0"
   ],
-  "osdu:wks:work-product-component--SeismicBinGrid:1.1.0": [
-    "osdu:wks:work-product-component--SeismicBinGrid:1.0.0"
-  ],
-  "osdu:wks:reference-data--SeismicEnergySourceType:1.0.1": [
-    "osdu:wks:reference-data--SeismicEnergySourceType:1.0.0"
-  ],
-  "osdu:wks:work-product-component--SeismicHorizon:1.1.0": [
-    "osdu:wks:work-product-component--SeismicHorizon:1.0.0"
-  ],
-  "osdu:wks:reference-data--SeismicMigrationType:1.0.1": [
-    "osdu:wks:reference-data--SeismicMigrationType:1.0.0"
-  ],
-  "osdu:wks:reference-data--SeismicPickingType:1.0.1": [
-    "osdu:wks:reference-data--SeismicPickingType:1.0.0"
-  ],
   "osdu:wks:master-data--SeismicProcessingProject:1.1.0": [
     "osdu:wks:master-data--SeismicProcessingProject:1.0.0"
   ],
@@ -124,8 +63,104 @@
     "osdu:wks:master-data--SeismicProcessingProject:1.0.0",
     "osdu:wks:master-data--SeismicProcessingProject:1.1.0"
   ],
+  "osdu:wks:master-data--StorageFacility:1.1.0": [
+    "osdu:wks:master-data--StorageFacility:1.0.0"
+  ],
+  "osdu:wks:master-data--Well:1.1.0": [
+    "osdu:wks:master-data--Well:1.0.0"
+  ],
+  "osdu:wks:master-data--Well:1.2.0": [
+    "osdu:wks:master-data--Well:1.0.0",
+    "osdu:wks:master-data--Well:1.1.0"
+  ],
+  "osdu:wks:master-data--Wellbore:1.1.0": [
+    "osdu:wks:master-data--Wellbore:1.0.0"
+  ],
+  "osdu:wks:master-data--Wellbore:1.1.1": [
+    "osdu:wks:master-data--Wellbore:1.0.0",
+    "osdu:wks:master-data--Wellbore:1.1.0"
+  ],
+  "osdu:wks:master-data--Wellbore:1.2.0": [
+    "osdu:wks:master-data--Wellbore:1.0.0",
+    "osdu:wks:master-data--Wellbore:1.1.0",
+    "osdu:wks:master-data--Wellbore:1.1.1"
+  ],
+  "osdu:wks:reference-data--AdditiveType:1.0.1": [
+    "osdu:wks:reference-data--AdditiveType:1.0.0"
+  ],
+  "osdu:wks:reference-data--BitType:1.0.1": [
+    "osdu:wks:reference-data--BitType:1.0.0"
+  ],
+  "osdu:wks:reference-data--CoordinateReferenceSystem:1.1.0": [
+    "osdu:wks:reference-data--CoordinateReferenceSystem:1.0.0"
+  ],
+  "osdu:wks:reference-data--CoordinateTransformation:1.1.0": [
+    "osdu:wks:reference-data--CoordinateTransformation:1.0.0"
+  ],
+  "osdu:wks:reference-data--LogCurveFamily:1.1.0": [
+    "osdu:wks:reference-data--LogCurveFamily:1.0.0"
+  ],
+  "osdu:wks:reference-data--LogCurveType:1.1.0": [
+    "osdu:wks:reference-data--LogCurveType:1.0.0"
+  ],
+  "osdu:wks:reference-data--MarkerType:1.0.1": [
+    "osdu:wks:reference-data--MarkerType:1.0.0"
+  ],
+  "osdu:wks:reference-data--QualityDataRule:1.1.0": [
+    "osdu:wks:reference-data--QualityDataRule:1.0.0"
+  ],
+  "osdu:wks:reference-data--QualityDataRuleSet:2.0.0": [
+    "osdu:wks:reference-data--QualityDataRuleSet:1.0.0"
+  ],
+  "osdu:wks:reference-data--SeismicEnergySourceType:1.0.1": [
+    "osdu:wks:reference-data--SeismicEnergySourceType:1.0.0"
+  ],
+  "osdu:wks:reference-data--SeismicMigrationType:1.0.1": [
+    "osdu:wks:reference-data--SeismicMigrationType:1.0.0"
+  ],
+  "osdu:wks:reference-data--SeismicPickingType:1.0.1": [
+    "osdu:wks:reference-data--SeismicPickingType:1.0.0"
+  ],
   "osdu:wks:reference-data--SeismicProcessingStageType:1.0.1": [
     "osdu:wks:reference-data--SeismicProcessingStageType:1.0.0"
+  ],
+  "osdu:wks:reference-data--SeismicWaveType:1.0.1": [
+    "osdu:wks:reference-data--SeismicWaveType:1.0.0"
+  ],
+  "osdu:wks:reference-data--VerticalMeasurementPath:1.0.1": [
+    "osdu:wks:reference-data--VerticalMeasurementPath:1.0.0"
+  ],
+  "osdu:wks:reference-data--VerticalMeasurementType:1.0.1": [
+    "osdu:wks:reference-data--VerticalMeasurementType:1.0.0"
+  ],
+  "osdu:wks:reference-data--VerticalMeasurementType:1.0.2": [
+    "osdu:wks:reference-data--VerticalMeasurementType:1.0.0",
+    "osdu:wks:reference-data--VerticalMeasurementType:1.0.1"
+  ],
+  "osdu:wks:work-product-component--Activity:1.1.0": [
+    "osdu:wks:work-product-component--Activity:1.0.0"
+  ],
+  "osdu:wks:work-product-component--DataQuality:1.1.0": [
+    "osdu:wks:work-product-component--DataQuality:1.0.0"
+  ],
+  "osdu:wks:work-product-component--FaultSystem:1.1.0": [
+    "osdu:wks:work-product-component--FaultSystem:1.0.0"
+  ],
+  "osdu:wks:work-product-component--FaultSystem:1.2.0": [
+    "osdu:wks:work-product-component--FaultSystem:1.0.0",
+    "osdu:wks:work-product-component--FaultSystem:1.1.0"
+  ],
+  "osdu:wks:work-product-component--GeoReferencedImage:1.1.0": [
+    "osdu:wks:work-product-component--GeoReferencedImage:1.0.0"
+  ],
+  "osdu:wks:work-product-component--RockSampleAnalysis:1.1.0": [
+    "osdu:wks:work-product-component--RockSampleAnalysis:1.0.0"
+  ],
+  "osdu:wks:work-product-component--SeismicBinGrid:1.1.0": [
+    "osdu:wks:work-product-component--SeismicBinGrid:1.0.0"
+  ],
+  "osdu:wks:work-product-component--SeismicHorizon:1.1.0": [
+    "osdu:wks:work-product-component--SeismicHorizon:1.0.0"
   ],
   "osdu:wks:work-product-component--SeismicTraceData:1.1.0": [
     "osdu:wks:work-product-component--SeismicTraceData:1.0.0"
@@ -139,12 +174,6 @@
     "osdu:wks:work-product-component--SeismicTraceData:1.1.0",
     "osdu:wks:work-product-component--SeismicTraceData:1.2.0"
   ],
-  "osdu:wks:reference-data--SeismicWaveType:1.0.1": [
-    "osdu:wks:reference-data--SeismicWaveType:1.0.0"
-  ],
-  "osdu:wks:master-data--StorageFacility:1.1.0": [
-    "osdu:wks:master-data--StorageFacility:1.0.0"
-  ],
   "osdu:wks:work-product-component--StratigraphicColumnRankInterpretation:1.1.0": [
     "osdu:wks:work-product-component--StratigraphicColumnRankInterpretation:1.0.0"
   ],
@@ -157,41 +186,12 @@
   "osdu:wks:work-product-component--VelocityModeling:1.1.0": [
     "osdu:wks:work-product-component--VelocityModeling:1.0.0"
   ],
-  "osdu:wks:reference-data--VerticalMeasurementPath:1.0.1": [
-    "osdu:wks:reference-data--VerticalMeasurementPath:1.0.0"
-  ],
-  "osdu:wks:reference-data--VerticalMeasurementType:1.0.1": [
-    "osdu:wks:reference-data--VerticalMeasurementType:1.0.0"
-  ],
-  "osdu:wks:reference-data--VerticalMeasurementType:1.0.2": [
-    "osdu:wks:reference-data--VerticalMeasurementType:1.0.0",
-    "osdu:wks:reference-data--VerticalMeasurementType:1.0.1"
-  ],
-  "osdu:wks:master-data--Well:1.1.0": [
-    "osdu:wks:master-data--Well:1.0.0"
-  ],
-  "osdu:wks:master-data--Well:1.2.0": [
-    "osdu:wks:master-data--Well:1.0.0",
-    "osdu:wks:master-data--Well:1.1.0"
-  ],
   "osdu:wks:work-product-component--WellLog:1.1.0": [
     "osdu:wks:work-product-component--WellLog:1.0.0"
   ],
   "osdu:wks:work-product-component--WellLog:1.2.0": [
     "osdu:wks:work-product-component--WellLog:1.0.0",
     "osdu:wks:work-product-component--WellLog:1.1.0"
-  ],
-  "osdu:wks:master-data--Wellbore:1.1.0": [
-    "osdu:wks:master-data--Wellbore:1.0.0"
-  ],
-  "osdu:wks:master-data--Wellbore:1.1.1": [
-    "osdu:wks:master-data--Wellbore:1.0.0",
-    "osdu:wks:master-data--Wellbore:1.1.0"
-  ],
-  "osdu:wks:master-data--Wellbore:1.2.0": [
-    "osdu:wks:master-data--Wellbore:1.0.0",
-    "osdu:wks:master-data--Wellbore:1.1.0",
-    "osdu:wks:master-data--Wellbore:1.1.1"
   ],
   "osdu:wks:work-product-component--WellboreMarkerSet:1.1.0": [
     "osdu:wks:work-product-component--WellboreMarkerSet:1.0.0"

@@ -107,7 +107,7 @@ class WorkedExamples(object):
     def get_worked_examples(in_kind: str, ref_path: str) -> list:
         kind = in_kind
         if kind == Constants.SYSTEM_PROPERTIES_KIND:
-            kind = 'osdu:wks:AbstractSystemProperties:1.0.0'
+            kind = Constants.SYSTEM_PROPERTIES_KIND_SCHEMA
         result = []
         if WorkedExamples.INVENTORY is None:
             WorkedExamples()

@@ -13,12 +13,13 @@ class ExampleGenerator(object):
     EMAIL_PATTERN = '^[a-zA-Z0-9_+&*-]+(?:\\.[a-zA-Z0-9_+&*-]+)*@(?:[a-zA-Z0-9-]+\\.)+[a-zA-Z]{2,7}$'
     ALPHA2_PATTERN = '^[A-Z]{2}$'
     CHECKSUM_PATTERN = '^[0-9a-fA-F]{32}$'
+    __DATA = '.data.'
 
     def __init__(self, schema, schema_id, all_properties=None, sub_schema_stack=None):
         self.meta_items = []
         ReferenceValueExamples.initialize()
-        self.all_properties = all_properties or list()
-        self.sub_schema_stack = sub_schema_stack or list()
+        self.all_properties = all_properties or []
+        self.sub_schema_stack = sub_schema_stack or []
         self.__where_we_have_been = []
         self.__schema = schema
         self.__schema_id = schema_id
@@ -42,17 +43,18 @@ class ExampleGenerator(object):
         return example
 
     def __update_meta(self, example: dict):
-        if 'meta' in example:
-            example['meta'] = self.meta_items
+        if Constants.SYS_META in example:
+            example[Constants.SYS_META] = self.meta_items
 
     def __adjust_kind(self, example: dict):
-        entity = self.__schema_id.split(os.path.sep)[-1]
-        parts = entity.split('.')
-        if len(parts) >= 4:
-            sem_version = '.'.join(parts[-4:-1])  # .json removed
-            kind_parts = example[Constants.SYS_KIND].split(':')
-            kind_parts[-1] = sem_version
-            example[Constants.SYS_KIND] = ':'.join(kind_parts)
+        if Constants.SYS_KIND in example:
+            entity = self.__schema_id.split(os.path.sep)[-1]
+            parts = entity.split('.')
+            if len(parts) >= 4:
+                sem_version = '.'.join(parts[-4:-1])  # .json removed
+                kind_parts = example[Constants.SYS_KIND].split(':')
+                kind_parts[-1] = sem_version
+                example[Constants.SYS_KIND] = ':'.join(kind_parts)
 
     def de_schema(self):
         schema = [
@@ -61,7 +63,7 @@ class ExampleGenerator(object):
             if 'kind' in prp
                and 'path' in prp
                and (
-                       prp['key'].startswith('.data.') or prp['key'].startswith('.Data.')
+                       prp['key'].startswith(self.__DATA) or prp['key'].startswith('.Data.')
                )
         ]
 
@@ -86,11 +88,6 @@ class ExampleGenerator(object):
         return p_l
 
     @staticmethod
-    def __strip_last_property(key):
-        parts = key.split('.')
-        return '.'.join(parts[:len(parts) - 1])
-
-    @staticmethod
     def __keep_last_property(key):
         parts = key.split('.')
         return parts[len(parts) - 1]
@@ -109,23 +106,18 @@ class ExampleGenerator(object):
             try:
                 v = float(v)
             except ValueError as err:
-                print('Error converting example value: {}'.format(err))
+                print(f'Error converting example value: {err}')
                 v = -123.0
             return v
         elif p_type == 'integer':
             return int(p_example)
         elif p_type == 'boolean':
             return bool(p_example)
-        if d_ref and isinstance(p_example, (dict, list)):
-            return p_example
-        return p_example  # for single type $ref
+        return p_example
 
     def __get_definition_by_ref(self, reference):
         ref = reference.replace('#/definitions/', '')
-        if ref in self.__definitions:
-            return self.__definitions[ref]
-        else:
-            return None
+        return self.__definitions[ref] if ref in self.__definitions else None
 
     @staticmethod
     def __reference_from_pattern(pattern: str, uom_hint: Union[str, None]):
@@ -143,21 +135,21 @@ class ExampleGenerator(object):
             pattern = pattern.replace('^(', '').replace(')$', '').replace('^', '').replace('$', '')
             return pattern.split('|')[0]
         else:
-            return 'pattern {}'.format(pattern)
+            return f'pattern {pattern}'
 
     @staticmethod
     def __reference_from_relationship_pattern(pattern: str, relationship_hint: Union[list, None]) -> str:
         if pattern == Constants.ANY_KIND_PATTERN:
-            return '{}:{}:{}:0.0.0'.format(Constants.SRN_NAMESPACE_PREFIX, 'source_name',
-                                           'group_type' + Constants.SEPARATOR_UNESCAPED + 'IndividualType')
+            return f'{Constants.SRN_NAMESPACE_PREFIX}:source_name:group_type' \
+                               f'{Constants.SEPARATOR_UNESCAPED}IndividualType:0.0.0'
+
         gt, ty = ExampleGenerator.__handle_pattern_wildcards(relationship_hint)
         reference = ExampleGenerator.__try_find_a_reference_value(gt, ty)
         if reference is None:
-            entity = 'SomeUnique{}ID'.format(ty)
+            entity = f'SomeUnique{ty}ID'
             if 'work-product' in gt or 'file' in gt:
-                entity = ty + '-911bb71f-06ab-4deb-8e68-b8c9229dc76b'
-            reference = '{}:{}{}{}:{}:'.format(Constants.SRN_NAMESPACE_PREFIX,
-                                               gt, Constants.SEPARATOR_UNESCAPED, ty, entity)
+                entity = f'{ty}-911bb71f-06ab-4deb-8e68-b8c9229dc76b'
+            reference = f'{Constants.SRN_NAMESPACE_PREFIX}:{gt}{Constants.SEPARATOR_UNESCAPED}{ty}:{entity}:'
         return reference
 
     @staticmethod
@@ -229,11 +221,11 @@ class ExampleGenerator(object):
             fmt = s_fragment[Constants.FORMAT]
             return '2020-02-13T09:13:15.55Z' if fmt == 'date-time' else '2020-02-13'
         elif Constants.TITLE in s_fragment:
-            return 'Example ' + s_fragment[Constants.TITLE]
+            return f'Example {s_fragment[Constants.TITLE]}'
         else:
             kps = key.split('.')
             k = kps[len(kps) - 1].replace('[]', '')
-            return 'Example ' + k
+            return f'Example {k}'
 
     @staticmethod
     def __is_base_type_array_item(schema_fragment):
@@ -321,7 +313,7 @@ class ExampleGenerator(object):
             self.__merge_example(example, key, val, Constants.STRING)
         elif Constants.PROPERTIES in schema_fragment:
             for p_k, value in schema_fragment[Constants.PROPERTIES].items():
-                self.__generate_recursive(example, key + '.' + p_k, value)
+                self.__generate_recursive(example, f'{key}.{p_k}', value)
         elif Constants.TYPE in schema_fragment and schema_fragment[Constants.TYPE] in self.basic_types:
             val = self.__auto_generate_simple_property(schema_fragment, key)
             v_type = self.__get_value_type_format(schema_fragment)
@@ -330,11 +322,12 @@ class ExampleGenerator(object):
             self.__generate_simple_array(example, key, schema_fragment, val)
         elif self.__is_array_array_item(schema_fragment):
             for p_k, value in schema_fragment.items():
-                self.__generate_recursive(example, key + '[]', value)
+                self.__generate_recursive(example, f'{key}[]', value)
         elif self.__is_object_type_array_item(schema_fragment):
             self.__generate_array(example, key, schema_fragment)
         elif self.__is_object_type_array_all_of_item(schema_fragment):
-            self.__generate_all_any_one_of(example, key + '[]', schema_fragment.get(Constants.ITEMS, dict()))
+            self.__generate_all_any_one_of(example, f'{key}[]', schema_fragment.get(Constants.ITEMS, {}))
+
         else:
             self.__generate_process_dictionary(example, key, schema_fragment)
 
@@ -372,29 +365,29 @@ class ExampleGenerator(object):
                 if Constants.D_REF in value:
                     v = value[Constants.D_REF]
                     if v not in self.__where_we_have_been:
-                        self.__generate_d_ref(example, key + '[]', v)
+                        self.__generate_d_ref(example, f'{key}[]', v)
             else:
-                self.__generate_recursive(example, key + '.' + p_k, value)
+                self.__generate_recursive(example, f'{key}.{p_k}', value)
 
     def __generate_array(self, example: dict, key: str, schema_fragment):
         if Constants.PROPERTIES not in schema_fragment[Constants.ITEMS]:  # this is an empty object
-            self.__generate_simple_array(example, key, schema_fragment, [dict()])
+            self.__generate_simple_array(example, key, schema_fragment, [{}])
             return
         for p_k, value in schema_fragment[Constants.ITEMS][Constants.PROPERTIES].items():
             if self.__is_deprecated(value):
                 continue
             v_type = self.__get_value_type_format(value)
-            k = '{}[].{}'.format(key, p_k)
+            k = f'{key}[].{p_k}'
             if v_type == '':
-                self.__generate_recursive(example, key + '.' + p_k, value)
+                self.__generate_recursive(example, f'{key}.{p_k}', value)
             elif v_type == Constants.OBJECT:
                 self.__generate_recursive(example, k, value)
-            elif v_type == Constants.ARRAY and \
-                    value.get(Constants.ITEMS, dict()).get(Constants.TYPE, '') == Constants.OBJECT:
+            elif v_type == Constants.ARRAY and value.get(Constants.ITEMS, {}).get(Constants.TYPE, '') == Constants.OBJECT:
                 self.__generate_array(example, k, value)
-            elif v_type == Constants.ARRAY and \
-                    value.get(Constants.ITEMS, dict()).get(Constants.D_REF, '') != '':
-                self.__generate_d_ref(example, k + '[]', value.get(Constants.ITEMS, dict()).get(Constants.D_REF, ''))
+            elif v_type == Constants.ARRAY and value.get(Constants.ITEMS, {}).get(Constants.D_REF, '') != '':
+                self.__generate_d_ref(example, f'{k}[]', value.get(Constants.ITEMS, {}).get(Constants.D_REF, ''))
+
+
             else:
                 val = self.__auto_generate_simple_property(schema_fragment[Constants.ITEMS][Constants.PROPERTIES][p_k],
                                                            k)
@@ -407,17 +400,14 @@ class ExampleGenerator(object):
             val = self.__get_typed_example(Constants.D_REF in schema_fragment[Constants.ITEMS], schema_fragment, val)
         if val is None:
             min_items = schema_fragment.get('minItems', 1)
-            val = self.__auto_generate_simple_property(schema_fragment[Constants.ITEMS], key + '[]')
+            val = self.__auto_generate_simple_property(schema_fragment[Constants.ITEMS], f'{key}[]')
             val = [val] * min_items
         self.__merge_example(example, key, val, v_type)
 
     @staticmethod
     def __get_sub_schema(value):
         parts = value.split('/')
-        if len(parts) == 3:
-            return parts[len(parts) - 1]
-        else:
-            return None
+        return parts[len(parts) - 1] if len(parts) == 3 else None
 
     def __generate_d_ref(self, example: dict, key: str, value):
         self.__where_we_have_been.append(value)
@@ -435,9 +425,9 @@ class ExampleGenerator(object):
         k = key_string.replace('.Data.', '')
         if k.endswith('[]'):
             if k.count('[]') == 1:
-                item['kind'] = '[]' + v_type
+                item['kind'] = f'[]{v_type}'
                 item['path'] = k.replace('[]', '')
-            # else  ignore, nexted arrays are not supported
+                # else  ignore, nexted arrays are not supported
         elif '[]' not in k:
             item['kind'] = v_type
             item['path'] = k
@@ -476,7 +466,7 @@ class ExampleGenerator(object):
     @staticmethod
     def __add_an_array_if_required(k, d):
         if k not in d:
-            d[k] = [dict()]
+            d[k] = [{}]
         d = d[k][0]
         return d
 
@@ -499,7 +489,7 @@ class ExampleGenerator(object):
         elif isinstance(d, list):
             d = d[0]
             if key not in d:
-                d[key] = dict()
+                d[key] = {}
         else:
             d[key] = {}
         return d
@@ -519,15 +509,15 @@ class ExampleGenerator(object):
                 self.__meta_with_unit_relationship(key, for_hint)
 
     def __meta_with_unit_relationship(self, key: str, for_hint: str):
-        key = key.replace('.data.', '').replace('[]', '[0]')
+        key = key.replace(self.__DATA, '').replace('[]', '[0]')
         if 'area' in for_hint.lower():
             uq = 'area'
         elif 'angle' in for_hint.lower():
             uq = 'plane angle'
         else:
             uq = 'length'
-        uom = ReferenceValueExamples.UOM.get(uq)
-        self.__add_property_reference_to_meta(key, uom)
+        if uom := ReferenceValueExamples.UOM.get(uq):
+            self.__add_property_reference_to_meta(key, uom)
 
     def __add_property_reference_to_meta(self, key: str, uom: dict):
         found = False
@@ -537,22 +527,20 @@ class ExampleGenerator(object):
                 found = True
                 break
         if not found:
-            self.meta_items.append({Constants.SYS_KIND: 'Unit',
-                                    'name': uom['name'],
-                                    'persistableReference': uom['persistableReference'],
-                                    'unitOfMeasureID': uom[Constants.SYS_ID] + ':',
-                                    'propertyNames': [key]})
+            self.meta_items.append(
+                {Constants.SYS_KIND: 'Unit', 'name': uom['name'], 'persistableReference': uom['persistableReference'],
+                 'unitOfMeasureID': f'{uom[Constants.SYS_ID]}:', 'propertyNames': [key]})
 
     def ___meta_with_unit_quantity_hint(self, key, for_hint):
-        key = key.replace('.data.', '')
+        key = key.replace(self.__DATA, '')
         um = for_hint.split(':')[-1]
         uom = ReferenceValueExamples.UOM.get(um)
         if uom is None:
             entity = os.path.splitext(os.path.basename(self.__schema_id))[0]
             if len(um) > 0:
-                Logger.log_error_or_warning(
-                    'Error in {}: {} uses an x-osdu-frame-of-reference "UOM:{}" - no match in UnitQuantity'.format(
-                        entity, key, um))
+                Logger.log_error_or_warning(f'Error in {entity}: {key} uses an x-osdu-frame-of-reference "UOM:{um}"'
+                                            f' - no match in UnitQuantity')
+
             um = 'dimensionless'
             uom = ReferenceValueExamples.UOM.get(um)
         if uom:
@@ -571,3 +559,8 @@ class ExampleGenerator(object):
         example['Data']['Datasets'][0][Constants.SYS_ID] = file_key
         example['Data']['Datasets'].append(copy.deepcopy(example['Data']['Datasets'][0]))
         example['Data']['Datasets'][1][Constants.SYS_ID] = artefact_key
+
+    @staticmethod
+    def __strip_last_property(key):
+        parts = key.split('.')
+        return '.'.join(parts[:-1])

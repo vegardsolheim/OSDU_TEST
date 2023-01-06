@@ -42,8 +42,9 @@ class GenerateProposedReferenceValueWorkbooks(object):
             entity = os.path.splitext(os.path.basename(file))[0]
             existing.add(entity)
         for entity in defined:
-            is_deprecated = EntityDependencies.ENTITY_DEPENDENCIES.get(entity, {}).get('superseded_by',
-                                                                                       entity) != entity
+            etv = f'{Constants.REFERENCE_DATA_GROUP_TYPE}{Constants.SEPARATOR_UNESCAPED}{entity}'
+            is_deprecated = EntityDependencies.ENTITY_DEPENDENCIES.get(etv, {}).get('superseded_by',
+                                                                                    etv) != etv
             if entity not in existing and entity not in self.EXCLUDED and not is_deprecated:
                 book = ReferenceValueProposalWorkbook(entity)
                 book.save_wb()
