@@ -335,7 +335,7 @@
     "SeismicDomainUOM": "namespace:reference-data--UnitOfMeasure:m:",
     "RecordLength": 12345.6,
     "HorizontalCRSID": "namespace:reference-data--CoordinateReferenceSystem:BoundProjected:EPSG::32021_EPSG::15851:",
-    "VelocityAnalysisMethodID": "namespace:reference-data--VelocityAnalysisMethod:NMO:",
+    "VelocityAnalysisMethodID": "namespace:reference-data--VelocityAnalysisMethod:DiffractionTomography:",
     "FloatingDatumIndicator": true,
     "VerticalDatumOffset": 12345.6,
     "VerticalMeasurementTypeID": "namespace:reference-data--VerticalMeasurementType:ArbitraryPoint:",
