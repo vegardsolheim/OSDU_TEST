@@ -40,6 +40,7 @@ class RvConstants(object):
     PUBLISHED = 'Published'
     MANIFESTS = 'Manifests'
     RESOURCES = 'Resources'
+    IOGP = 'IOGP'
     CHANGE_LOGS = 'ChangeLogs'
     COMPARE_TO_AREA = 'CompareToArea'
     ROOT = Constants.SCHEMA_ROOT  # os.path.abspath(os.path.dirname(__file__))
@@ -1526,7 +1527,7 @@ class ManifestGenerator(object):
             return
         fn = os.path.basename(path)
         src = os.path.join(Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES,
-                           RvConstants.RESOURCES, 'IOGP', RvConstants.MANIFESTS, RvConstants.REF_DATA,
+                           RvConstants.RESOURCES, RvConstants.IOGP, RvConstants.MANIFESTS, RvConstants.REF_DATA,
                            fn)
         trg = os.path.join(RvConstants.ROOT, path)
         if os.path.exists(src) and os.path.exists(trg):
@@ -1540,7 +1541,7 @@ class ManifestGenerator(object):
         look_up, previous_records = self.__read_previous_manifest_records(trg)
         src_m = Utility.load_json(src)
         for item in src_m.get(RvConstants.REFERENCE_DATA):
-            record = self.__check_record_for_change(look_up, previous_records, item, src, src_sha, True)
+            record = self.__check_record_for_change(look_up, previous_records, item, src, src_sha, False)
             all_records.append(record)
         manifest = {RvConstants.SYS_KIND: RvConstants.MANIFEST_KIND, RvConstants.REFERENCE_DATA: all_records}
         Utility.save_json(manifest, trg)
@@ -2037,8 +2038,7 @@ class ManifestGenerator(object):
         cdt = None
         old_rel_path, new_rel_path = self.__get_relative_paths(current_path)
         if not src[:-1].endswith(GitScanner.NO_SHA) or always_set_source:
-            moved = self.__moving_authoring_to_published(committed_path, old_rel_path, new_rel_path)
-            if moved:  # Authoring > Published
+            if self.__moving_authoring_to_published(committed_path, old_rel_path, new_rel_path):
                 sha = workbook_sha  # take workbook sha, update RvConstants.DATA_SOURCE
                 record[RvConstants.SYS_DATA][RvConstants.DATA_SOURCE] = RvConstants.DATA_SOURCE_FMT.format(old_rel_path,
                                                                                                            workbook_sha)
@@ -2155,7 +2155,6 @@ class ManifestGenerator(object):
                               m_file)
         Logger.stage_info_pop()
 
-
     @staticmethod
     def __determine_merged_governance(counts: list) -> str:
         last_count = 0
@@ -2187,20 +2186,22 @@ class ManifestGenerator(object):
     def __moving_authoring_to_published(committed_path: str,
                                         old_rel_path: str,
                                         new_rel_path: str) -> bool:
-        committed_path_f = ManifestGenerator.__get_workbook_folder(committed_path)
-        old_rel_path_f = ManifestGenerator.__get_workbook_folder(old_rel_path)
         new_rel_path_f = ManifestGenerator.__get_workbook_folder(new_rel_path)
+        if new_rel_path_f and new_rel_path_f == RvConstants.IOGP:
+            return False  # IOGP resources are exceptions
+        old_rel_path_f = ManifestGenerator.__get_workbook_folder(old_rel_path)
+        committed_path_f = ManifestGenerator.__get_workbook_folder(committed_path)
         if not committed_path_f or not old_rel_path_f or not new_rel_path_f:
-            return True
+            return True  # update
         return (committed_path_f != old_rel_path_f or committed_path_f != new_rel_path_f) and \
             committed_path_f == RvConstants.AUTHORING
 
     @staticmethod
     def __get_workbook_folder(repo_path: str) -> Union[str, None]:
         path = os.path.split(repo_path)[0]
-        while(path):
+        while (path):
             parts = os.path.split(path)
-            if parts[-1] in [RvConstants.AUTHORING, RvConstants.PUBLISHED]:
+            if parts[-1] in [RvConstants.AUTHORING, RvConstants.PUBLISHED, RvConstants.IOGP]:
                 return parts[-1]
             path = parts[0]
         return None
@@ -2233,13 +2234,16 @@ class GitScanner(object):
                     if len(log) > 0:
                         commit_id = log.splitlines()[0].split(' ')[-1]
                         commit = self.repo.commit(commit_id)
-                        data[folder][RvConstants.DATE] = commit.committed_datetime.astimezone(pytz.UTC).isoformat()
+                        cdt = commit.committed_datetime.astimezone(pytz.UTC)
+                        data[folder][RvConstants.DATE] = cdt.isoformat()
                         if status == self.UNCOMMITTED_CHANGES:
                             sha = self.NO_SHA
                             self.untracked_or_uncommitted = True
                             self.to_be_committed.append(os.path.join(folder, workbook))
                         else:
                             sha = self.repo.git.rev_parse(commit_id, short=8)
+                            if sha not in self.commit_lut:
+                                self.commit_lut[sha] = cdt
                         data[folder][RvConstants.SHA] = sha
                     else:  # new or renamed
                         data[folder][RvConstants.DATE] = '-'
@@ -2273,52 +2277,10 @@ class GitScanner(object):
         print('Finished scanning the repository.')
         Logger.stage_info_pop()
 
-    def __make_sha_look_up(self) -> dict:
-        Logger.stage_info_push('SHA Look-up')
-        path = os.path.join(Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES, RvConstants.SHA_DICTIONARY)
-        branch_name = str(self.repo.active_branch)
-        current = None
-        go_back_to = RvConstants.OSDU_R3_DATE
-        commit_dict = {}
-        if os.path.exists(path) and os.path.isfile(path):
-            commit_sha_dict = Utility.load_json(path)
-            cache_branch = commit_sha_dict.get(RvConstants.BRANCH, '')
-            if cache_branch == branch_name:
-                commit_dict = self.__convert_dates(commit_sha_dict.get(RvConstants.SHA_DICT, {}), to_file=False)
-                go_back_to = datetime.datetime.fromisoformat(
-                    commit_sha_dict.get(RvConstants.YOUNGEST_COMMIT, str(RvConstants.OSDU_R3_DATE)))
-                print('Using cached commit SHA look-up.')
-        else:
-            print('Generating commit SHA look-up.')
-            commit_dict, go_back_to = self.__scan_manifests_for_dates()
-
-        last_commit = None
-        Logger.stage_info_push('Looping over commits')
-        for c in self.repo.iter_commits(branch_name):
-            k = c.hexsha
-            k = self.repo.git.rev_parse(k, short=8)
-            Logger.stage_info_push(str(c.committed_datetime))
-            last_commit = last_commit or c.committed_datetime
-            if current is None:
-                current = c.committed_datetime
-            else:
-                current = c.committed_datetime if c.committed_datetime < current else current
-            commit_dict[k] = c.committed_datetime
-            Logger.stage_info_pop()
-            if go_back_to >= current:
-                break
-        Logger.stage_info_pop()
-        Utility.save_json({RvConstants.BRANCH: branch_name,
-                           RvConstants.YOUNGEST_COMMIT: str(last_commit),
-                           RvConstants.SHA_DICT: self.__convert_dates(commit_dict, to_file=True)}, path)
-        Logger.stage_info_pop()
-        return commit_dict
-
     @staticmethod
-    def __scan_manifests_for_dates() -> Tuple[dict, datetime.datetime]:
+    def __make_sha_look_up() -> dict:
         Logger.stage_info_push('Scanning manifests for SHA')
         commit_dict = {}
-        go_back_to = RvConstants.OSDU_R3_DATE
         for file in ReferenceCatalogs.find_files([Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES,
                                                   RvConstants.MANIFESTS, RvConstants.REF_DATA]):
             if records := ReferenceCatalogs.load_manifest_records(file):
@@ -2331,13 +2293,11 @@ class GitScanner(object):
                         sha = sha.strip()
                         dt = datetime.datetime.fromisoformat(lud)
                         if sha not in commit_dict:
-                            if dt > go_back_to:
-                                go_back_to = dt
                             commit_dict[sha] = dt
                         elif str(dt) != str(commit_dict[sha]):
                             commit_dict[sha] = dt if dt < commit_dict[sha] else commit_dict[sha]
         Logger.stage_info_pop()
-        return commit_dict, go_back_to
+        return commit_dict
 
     @staticmethod
     def __convert_dates(in_dict: dict, to_file=True) -> dict:
