@@ -36,6 +36,7 @@ Proposals/*/ProposalTest.xlsx
 /_doc/GitLabBranches/
 
 .PairedRepositories.json
+/Scripts/.FilesRequiringUpdates.json
 
 /SchemaUpgradeResources/_temp
 

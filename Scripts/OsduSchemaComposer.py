@@ -21,6 +21,7 @@ from Scripts.DerivedPropertiesAndRelationships import DerivedPropertiesAndRelati
 from Scripts.VirtualProperties import VirtualProperties
 from Scripts.SemanticVersionComparison import SemanticVersionComparison
 from Scripts.Progress import Progress
+from Scripts.ItemsRequiringUpdates import ItemsRequiringUpdates
 
 
 class OsduSchemaComposer(object):
@@ -51,6 +52,7 @@ class OsduSchemaComposer(object):
         return parser.parse_args()
 
     def __init__(self, arguments=None):
+        ItemsRequiringUpdates()
         if arguments is None:
             arguments = self.arguments()
         self.recursion_level = 0
@@ -349,6 +351,7 @@ class OsduSchemaComposer(object):
                 self.entity_dependencies[key] = value  # merge freshly processed
         self.__mark_superseded_types()
         Utility.save_json(self.entity_dependencies, path, sort_keys=True)  # save
+        EntityDependencies.ENTITY_DEPENDENCIES = self.entity_dependencies  # update with latest
 
     def __mark_superseded_types(self):
         names = {}

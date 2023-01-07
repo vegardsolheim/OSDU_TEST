@@ -27,7 +27,7 @@ from Scripts.SchemaUpgradeConfiguration import SchemaUpgradeConfiguration, Schem
 from Scripts.SchemaUpgradeConfigurationTester import SchemaUpgradeTester
 from Scripts.ManifestGenerator import ManifestGenerator
 from Scripts.SchemaServiceBootstrapper import SchemaServiceBootstrapper
-
+from Scripts.ItemsRequiringUpdates import ItemsRequiringUpdates
 
 class PairedRepos(object):
     PR_SETUP = '.PairedRepositories.json'
@@ -198,6 +198,7 @@ class OsduApp(wx.Frame):
     ARGUMENTS = None
 
     def __init__(self):
+        ItemsRequiringUpdates()
         self.__start_date = datetime.datetime.now(datetime.timezone.utc)
         self.__manifest_generator_options = None
         self.widget_to_function = {}
@@ -640,16 +641,16 @@ class OsduApp(wx.Frame):
             Logger.stage_info_pop()
         if self.upgrades_to_run.GetValue():
             self.__run_schema_upgrades()
+        ItemsRequiringUpdates.save()
 
     @staticmethod
     def __run_schema_upgrades():
-        EntityDependencies.reset()
-        Logger.stage_info_push('Reference Value Upgrade-Lookup')
-        SchemaUpgradeReferenceCatalog()
-        Logger.stage_info_pop()
         Logger.stage_info_push('Schema Upgrade Configurations')
         configuration = SchemaUpgradeConfiguration()
         configuration.save()
+        Logger.stage_info_pop()
+        Logger.stage_info_push('Reference Value Upgrade-Lookup')
+        SchemaUpgradeReferenceCatalog()
         Logger.stage_info_pop()
         Logger.stage_info_push('Schema Upgrade Configuration Testing')
         SchemaUpgradeTester(configuration)

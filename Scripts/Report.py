@@ -22,6 +22,7 @@ from Scripts.MigrationGuideInventory import MigrationGuideInventory
 from Scripts.SchemaInfo import SchemaInfo
 from Scripts.EntityInfo import EntityInfo
 from Scripts.ErDiagram import SimpleErDiagram
+from Scripts.ItemsRequiringUpdates import ItemsRequiringUpdates
 
 
 class Report(object):
@@ -138,6 +139,7 @@ class Report(object):
         lines.append(f'_**{license_text[0].strip()}**_ <br/>')
         lines.append(f'_{license_text[-1].strip()}_')
         Utility.save_md(lines, md_path)
+        ItemsRequiringUpdates.done_with_required_update(ItemsRequiringUpdates.DOCUMENTATION_MDS, md_path)
 
     def __add_diagrams(self, title: str, generated_json_path: str, md_path: str, lines: list):
         sections = SimpleErDiagram.get_image_references(title, generated_json_path, md_path)

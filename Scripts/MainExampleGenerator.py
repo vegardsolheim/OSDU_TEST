@@ -16,6 +16,7 @@ from Scripts.Logger import Logger
 from Scripts.AllSchemaProperties import AllSchemaProperties
 from Scripts.Progress import Progress
 from Scripts.EntityDependencies import EntityDependencies
+from Scripts.ItemsRequiringUpdates import ItemsRequiringUpdates
 
 
 class ExampleGeneratorArguments(object):
@@ -120,6 +121,8 @@ class MainExampleGenerator(object):
                 if not is_ok:
                     msg = MainExampleGenerator.VAL_ERROR.format(entity)
                     Logger.log_error_or_warning(msg)
+                else:
+                    ItemsRequiringUpdates.done_with_required_update(ItemsRequiringUpdates.GENERATED_EXAMPLES, p)
                 self.__validate_reference_manifests(entity, schema, arguments)
                 self.__validate_spatial_catalogs(entity, schema, arguments)
                 Progress.increment_examples()
