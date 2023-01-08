@@ -57,7 +57,7 @@ class Utility(object):
             Logger.error_abort(f'Error loading JSON {path}: {str(err)}.')
 
     @staticmethod
-    def save_json(schema, path, sort_keys=False):
+    def save_json(schema, path, sort_keys=False) -> bool:
         """Save a JSON schema to a file given as path"""
         os.makedirs(os.path.dirname(path), exist_ok=True)
         if os.path.isfile(path):
@@ -68,12 +68,13 @@ class Utility(object):
                     # temporarily set the new schema license to the old license
                     schema[Constants.LICENSE_KEY] = lic
                 if json.dumps(schema) == json.dumps(prv_schema):
-                    return
+                    return False
                 schema[Constants.LICENSE_KEY] = new_license
             if json.dumps(schema) == json.dumps(prv_schema):  # any other json files
-                return
+                return False
         with open(path, "w", encoding=Constants.UTF8) as text_file:
             json.dump(schema, text_file, sort_keys=sort_keys, indent=2)
+        return True
 
     @staticmethod
     def get_relative_path(path, base_path=Constants.SCHEMA_ROOT):

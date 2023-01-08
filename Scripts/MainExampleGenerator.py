@@ -16,16 +16,20 @@ from Scripts.Logger import Logger
 from Scripts.AllSchemaProperties import AllSchemaProperties
 from Scripts.Progress import Progress
 from Scripts.EntityDependencies import EntityDependencies
+from Scripts.ItemsRequiringUpdates import ItemsRequiringUpdates
 
 
-class ExampleGeneratorArguments(object):
+class ExampleGeneratorArguments(argparse.Namespace):
     def __init__(self):
+        super().__init__()
         self.e = None
         self.v = None
         self.q = True
         self.s = True
         self.file = False
         self.just_initialize = False
+        self.validate_worked_examples = False
+        self.auto_generate_examples = True
 
 
 class MainExampleGenerator(object):
@@ -60,6 +64,12 @@ class MainExampleGenerator(object):
             parser.add_argument('-file', action='store_true',
                                 help='print file name prior to validation (default false)',
                                 default=False)
+            parser.add_argument('-validate_worked_examples', action='store_true',
+                                help='Validate WorkedExample records against OSDU schemas (default false)',
+                                default=False)
+            parser.add_argument('-auto_generate_examples', action='store_true',
+                                help='Auto-generated example records for OSDU schemas (default false)',
+                                default=False)
             arguments = parser.parse_args()
         elif isinstance(in_app, ExampleGeneratorArguments):
             arguments = in_app
@@ -71,16 +81,16 @@ class MainExampleGenerator(object):
         ReferenceValueExamples.reset()
         ReferenceValueExamples.initialize()
         self.__errors = len(Logger.ERRORS)
-        all_entities = []
         self.fragments = {}
         if just_initialize:
             return
-        if arguments.v is None and arguments.e is None:
+        all_entities = self.__all_example_entities()
+        Progress.EXAMPLES_RANGE = len(all_entities) if arguments.auto_generate_examples else 0
+        if arguments.v is None and arguments.e is None and arguments.validate_worked_examples:
             Logger.stage_info_push('Validate worked example')
             we = WorkedExamples()
             all_jsons = we.get_jsons_to_validate()
-            all_entities = self.__all_example_entities()
-            Progress.EXAMPLES_RANGE = len(all_entities) + len(all_jsons)
+            Progress.EXAMPLES_RANGE += len(all_jsons)
             for file in all_jsons:
                 if arguments.file:
                     print(f'...validating file File {file}')
@@ -100,32 +110,37 @@ class MainExampleGenerator(object):
         else:
             if len(entities) == 0:
                 Logger.log_error_or_warning('Error: no schema found.')
-            Logger.stage_info_push('Auto-generated example')
-            for entity in entities:
-                print(f"Working with {os.path.basename(entity).replace(Constants.JSON_EXTENSION, '')}")
-                Logger.stage_info_push(os.path.basename(entity).replace(Constants.JSON_EXTENSION, ''))
-                scs = SelfContainedSchema(Utility.load_json(entity), {})
-                schema = scs.create()
-                p = entity.replace('Generated', 'SelfContainedSchemas')
-                if arguments.s:
-                    Utility.save_json(schema, p)
-                app = AllSchemaProperties(schema)
-                generator = ExampleGenerator(schema, entity)
-                example = self.__replace_curly_variables(generator.generate())
-                p = entity.replace('Generated', 'Examples')
-                Utility.save_json(example, p)
-                app.scan_record(example, p)
-                validator = ExampleValidator(schema, example)
-                is_ok = validator.validate()
-                if not is_ok:
-                    msg = MainExampleGenerator.VAL_ERROR.format(entity)
-                    Logger.log_error_or_warning(msg)
-                self.__validate_reference_manifests(entity, schema, arguments)
-                self.__validate_spatial_catalogs(entity, schema, arguments)
-                Progress.increment_examples()
-                Logger.stage_info_pop()
-            Logger.stage_info_pop()
+            if arguments.auto_generate_examples:
+                self.__auto_generate_entities(arguments, entities)
         AllSchemaProperties.report()
+
+    def __auto_generate_entities(self, arguments, entities):
+        Logger.stage_info_push('Auto-generated example')
+        for entity in entities:
+            print(f"Working with {os.path.basename(entity).replace(Constants.JSON_EXTENSION, '')}")
+            Logger.stage_info_push(os.path.basename(entity).replace(Constants.JSON_EXTENSION, ''))
+            scs = SelfContainedSchema(Utility.load_json(entity), {})
+            schema = scs.create()
+            p = entity.replace('Generated', 'SelfContainedSchemas')
+            if arguments.s:
+                Utility.save_json(schema, p)
+            app = AllSchemaProperties(schema)
+            generator = ExampleGenerator(schema, entity)
+            example = self.__replace_curly_variables(generator.generate())
+            p = entity.replace('Generated', 'Examples')
+            Utility.save_json(example, p)
+            app.scan_record(example, p)
+            validator = ExampleValidator(schema, example)
+            if validator.validate():
+                ItemsRequiringUpdates.done_with_required_update(ItemsRequiringUpdates.GENERATED_EXAMPLES, p)
+            else:
+                msg = MainExampleGenerator.VAL_ERROR.format(entity)
+                Logger.log_error_or_warning(msg)
+            self.__validate_reference_manifests(entity, schema, arguments)
+            self.__validate_spatial_catalogs(entity, schema, arguments)
+            Progress.increment_examples()
+            Logger.stage_info_pop()
+        Logger.stage_info_pop()
 
     @classmethod
     def multi_record_validator(cls):

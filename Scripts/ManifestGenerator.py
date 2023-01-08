@@ -12,15 +12,17 @@ import urllib
 import fnmatch
 import argparse
 import warnings
+from typing import Union, Tuple
+from git import Repo
+# noinspection PyPackageRequirements
+from spellchecker import SpellChecker  # this is weird but the package is called pyspellchecker in requirements.txt
+
 from Scripts.Constants import Constants
 from Scripts.Utility import Utility
 from Scripts.Logger import Logger
 from Scripts.Progress import Progress
 from Scripts.UoMConfigurations import UoMConfigurations
-from typing import Union, Tuple
-from git import Repo
-# noinspection PyPackageRequirements
-from spellchecker import SpellChecker  # this is weird but the package is called pyspellchecker in requirements.txt
+from Scripts.ItemsRequiringUpdates import ItemsRequiringUpdates
 
 
 class RvConstants(object):
@@ -1325,6 +1327,7 @@ class ManifestGenerator(object):
     NAME_ALIAS = 'NameAlias'
     CHANGE_DETAILS_PATH = os.path.join(Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES,
                                        RvConstants.COMPARE_TO_AREA, 'ChangeDetails.json')
+    SKIPPED = 'skipped'
 
     def __init__(self, arguments=None):
         arguments = self.__cli_arguments() if arguments is None else arguments
@@ -1442,18 +1445,19 @@ class ManifestGenerator(object):
                 d[RvConstants.MANIFEST] = m_file
                 continue
             if d and RvConstants.PATH in d:
+                path = os.path.join(Constants.SCHEMA_ROOT, d[RvConstants.PATH])
                 manifest_date = self.__manifest_last_modified(key)
                 source_date = self.__source_file_date(d)
                 if not self.force and source_date < manifest_date:
                     RvConstants.prn(f'Skipped {key}, - already up to date.')
+                    self.__handle_item_required(path, self.SKIPPED)
                     continue
                 RvConstants.prn(f'Reading {os.path.basename(d[RvConstants.PATH])}...')
-                path = os.path.join(Constants.SCHEMA_ROOT, d[RvConstants.PATH])
                 reader = WorkbookReader(path,
                                         self.type_catalog.entity_description(
                                             RvConstants.file_to_kind(d[RvConstants.PATH])))
                 if reader.is_ok():
-                    Logger.stage_info_push(f'Parsing {reader.entity}')
+                    Logger.stage_info_push(f'Parsing {reader.entity}', True)
                     self.entity = reader.entity
                     RvConstants.CURRENT_ENTITY = reader.entity
                     RvConstants.SPELL.context = reader.entity
@@ -1580,10 +1584,14 @@ class ManifestGenerator(object):
         if len(records) < previous_count:
             wbn = os.path.basename(file_path).replace(RvConstants.JSON, '')
             Logger.log_error_or_warning(
-                f'Error (likely): the current workbook {wbn} produced less records ({len(records)}) then earlier {previous_count}.'
+                f'Error (likely): the current workbook {wbn} produced less records ({len(records)}) '
+                f'than earlier {previous_count}.'
             )
-        Utility.save_json({RvConstants.SYS_KIND: RvConstants.MANIFEST_KIND, RvConstants.REFERENCE_DATA: records},
-                          file_path)
+        wrote = Utility.save_json({RvConstants.SYS_KIND: RvConstants.MANIFEST_KIND,
+                                   RvConstants.REFERENCE_DATA: records},
+                                  file_path)
+        if wrote or sha == GitScanner.NO_SHA:
+            self.__handle_item_required(file_path, sha)
         Logger.CONTEXT = ''
 
     @staticmethod
@@ -1821,6 +1829,20 @@ class ManifestGenerator(object):
         if value != candidate:
             print(f'Modified "{candidate}" -> "{value}"')
         return value
+
+    @staticmethod
+    def __handle_item_required(file_path: str, sha: str):
+        if sha != GitScanner.NO_SHA:
+            ItemsRequiringUpdates.done_with_required_update(ItemsRequiringUpdates.REFERENCE_VALUE_WORKBOOKS, file_path)
+        elif sha == ManifestGenerator.SKIPPED:
+            return
+        bn = os.path.basename(os.path.splitext(file_path)[0])
+        path = os.path.join(Constants.SCHEMA_ROOT, *Constants.EXAMPLES_FOLDER,
+                            Constants.REFERENCE_DATA_GROUP_TYPE, f'{bn}{Constants.JSON_EXTENSION}')
+        ItemsRequiringUpdates.add_required_update(ItemsRequiringUpdates.GENERATED_EXAMPLES, path)
+        path = os.path.join(Constants.SCHEMA_ROOT, *Constants.ER_FOLDER,
+                            Constants.REFERENCE_DATA_GROUP_TYPE, f'{bn}.md')
+        ItemsRequiringUpdates.add_required_update(ItemsRequiringUpdates.DOCUMENTATION_MDS, path)
 
     def report(self):
         Logger.stage_info_push('Creating Manifest Report')
@@ -2240,6 +2262,8 @@ class GitScanner(object):
                             sha = self.NO_SHA
                             self.untracked_or_uncommitted = True
                             self.to_be_committed.append(os.path.join(folder, workbook))
+                            ItemsRequiringUpdates.add_required_update(ItemsRequiringUpdates.REFERENCE_VALUE_WORKBOOKS,
+                                                                      os.path.join(Constants.SCHEMA_ROOT, _path))
                         else:
                             sha = self.repo.git.rev_parse(commit_id, short=8)
                             if sha not in self.commit_lut:
@@ -2250,6 +2274,8 @@ class GitScanner(object):
                         data[folder][RvConstants.SHA] = self.NO_SHA
                         self.untracked_or_uncommitted = True
                         self.to_be_committed.append(os.path.join(folder, workbook))
+                        ItemsRequiringUpdates.add_required_update(ItemsRequiringUpdates.REFERENCE_VALUE_WORKBOOKS,
+                                                                  os.path.join(Constants.SCHEMA_ROOT, _path))
                     data[folder][RvConstants.PATH] = _path
                     self.data[workbook] = data
                 elif workbook == RvConstants.UOM_CONFIG:

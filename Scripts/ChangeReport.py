@@ -5,6 +5,7 @@ from typing import Union
 
 import Scripts.EntityDependencies
 from Scripts.Constants import Constants
+from Scripts.LocalRepo import LocalRepo
 from Scripts.CommunityRepo import CommunityRepo
 from Scripts.Utility import Utility
 from Scripts.Logger import Logger
@@ -15,6 +16,7 @@ from Scripts.SemanticVersionComparison import SemanticVersionComparison
 from Scripts.SchemaInfo import SchemaInfo
 from Scripts.ProposalSheet import ProposalSheet
 from Scripts.EntityInfo import EntityInfo
+from Scripts.ItemsRequiringUpdates import ItemsRequiringUpdates
 
 
 class ChangeReport(object):
@@ -44,6 +46,7 @@ class ChangeReport(object):
 
     def __init__(self, dependencies: dict):
         Logger.stage_info_push('Change Report')
+        ItemsRequiringUpdates(LocalRepo().branch_name)
         self.home_group_type = ''  # the 'folder' of the current schema
         self.last_upd = ''
         SchemaInfo.reset()
