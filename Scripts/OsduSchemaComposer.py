@@ -349,6 +349,7 @@ class OsduSchemaComposer(object):
                 self.entity_dependencies[key] = value  # merge freshly processed
         self.__mark_superseded_types()
         Utility.save_json(self.entity_dependencies, path, sort_keys=True)  # save
+        EntityDependencies.ENTITY_DEPENDENCIES = self.entity_dependencies  # update with latest
 
     def __mark_superseded_types(self):
         names = {}
