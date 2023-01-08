@@ -10,6 +10,7 @@ A reference value type for Conventional Cores.
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
+* **Superseded by** &rarr; [`osdu:wks:reference-data--ConventionalCoreType:1.0.1`](ConventionalCoreType.1.0.1.md)
 * Link to &rarr; Proposal workbook [schema-ConventionalCoreType.1.0.0.xlsx](../../Proposals/reference-data/schema-ConventionalCoreType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema ConventionalCoreType.1.0.0.json](../../Authoring/reference-data/ConventionalCoreType.1.0.0.json)
 * Link to &rarr; [Generated Schema ConventionalCoreType.1.0.0.json](../../Generated/reference-data/ConventionalCoreType.1.0.0.json)
@@ -128,10 +129,10 @@ A reference value type for Conventional Cores.
 
 # Reference Values for ConventionalCoreType.1.0.0
 
-* Status: Published
-* Governance: FIXED
+* Status: Unknown
+* Governance: Unknown
 * The table below shows all 2 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [ConventionalCoreType](../../ReferenceValues/Manifests/reference-data/FIXED/ConventionalCoreType.1.0.0.json).
+* Link to the full reference value manifest for &rarr; [ConventionalCoreType](../../ReferenceValues/Manifests/reference-data/FIXED/ConventionalCoreType.1.0.1.json).
 
 |`id` with prefix `namespace:reference-data--ConventionalCoreType:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

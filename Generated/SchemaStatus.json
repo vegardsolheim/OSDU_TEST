@@ -210,6 +210,7 @@
   "osdu:wks:reference-data--ContactRoleType:1.0.0": "PUBLISHED",
   "osdu:wks:reference-data--ContractorType:1.0.0": "PUBLISHED",
   "osdu:wks:reference-data--ConventionalCoreType:1.0.0": "PUBLISHED",
+  "osdu:wks:reference-data--ConventionalCoreType:1.0.1": "PUBLISHED",
   "osdu:wks:reference-data--CoordinateReferenceSystem:1.0.0": "PUBLISHED",
   "osdu:wks:reference-data--CoordinateReferenceSystem:1.1.0": "PUBLISHED",
   "osdu:wks:reference-data--CoordinateTransformation:1.0.0": "PUBLISHED",

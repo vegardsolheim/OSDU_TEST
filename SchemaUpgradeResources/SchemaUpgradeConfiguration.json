@@ -91,6 +91,9 @@
   "osdu:wks:reference-data--BitType:1.0.1": [
     "osdu:wks:reference-data--BitType:1.0.0"
   ],
+  "osdu:wks:reference-data--ConventionalCoreType:1.0.1": [
+    "osdu:wks:reference-data--ConventionalCoreType:1.0.0"
+  ],
   "osdu:wks:reference-data--CoordinateReferenceSystem:1.1.0": [
     "osdu:wks:reference-data--CoordinateReferenceSystem:1.0.0"
   ],
