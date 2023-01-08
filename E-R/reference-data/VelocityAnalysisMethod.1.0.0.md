@@ -117,17 +117,25 @@ Type of algorithm used to derive velocities such as Stacking NMO, Tomography.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for VelocityAnalysisMethod.1.0.0
+# Reference Values for VelocityAnalysisMethod.1.0.1
 
-* Status: Unknown
-* Governance: Unknown
-* The table below shows all 2 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [VelocityAnalysisMethod](../../ReferenceValues/Manifests/reference-data/OPEN/VelocityAnalysisMethod.1.0.0.json).
+* **Note:** The example records refer to a newer schema version VelocityAnalysisMethod.1.0.1.
+* Status: Published
+* Governance: OPEN
+* The table below shows all 9 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [VelocityAnalysisMethod](../../ReferenceValues/Manifests/reference-data/OPEN/VelocityAnalysisMethod.1.0.1.json).
 
-|`id` with prefix `namespace:reference-data--VelocityAnalysisMethod:`|Code|Name|Alias|Description|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|
-|NMO|NMO|NMO|-|Indicates that the velocity analysis method uses NMO (Normal Moveout)|Workbook Published/VelocityAnalysisMethod.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|Tomography|Tomography|Tomography|-|Indicates that the velocity analysis method uses Tomography|Workbook Published/VelocityAnalysisMethod.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|`id` with prefix `namespace:reference-data--VelocityAnalysisMethod:`|Code|Name|Alias|Description|AttributionAuthority|AttributionPublication|Source|CommitDate|NameAlias|InactiveIndicator|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|DiffractionTomography|DiffractionTomography|Diffraction tomography|-|Velocity obtained by calculations assuming least-time travel paths according to Fermat’s principle rather than Snell’s law bending at cell boundaries.|PPDM Members|https://wiki.seg.org/wiki/Dictionary:Tomography|Workbook ReferenceValues/Published/VelocityAnalysisMethod.1.0.1.xlsx; commit SHA cf422137.|2023-01-06T11:58:03+00:00|-|-|
+|FullWaveformInversion|FullWaveformInversion|Full waveform inversion|-|Method involves iteratively minimising the difference between data that was acquired in a seismic survey and synthetic data that is generated from a wave simulator with an estimated (velocity) model of the subsurface.|PPDM Members|https://wiki.seg.org/wiki/Full-waveform_inversion,_Part_1:_Forward_modeling|Workbook ReferenceValues/Published/VelocityAnalysisMethod.1.0.1.xlsx; commit SHA cf422137.|2023-01-06T11:58:03+00:00|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"FWI",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:Abbreviation:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|-|
+|LayerBasedTomography|LayerBasedTomography|Layer-based tomography|-|Method divides the earth into layers, allowing for lateral variation of velocity within the layers, instead of subdivision into cells. Tomographic methods include the algebraic reconstruction technique (ART), the simultaneous reconstruction technique (SIRT), and Gauss Seidel methods (q.v.). See Ivansson (1986) and Lo and Inderwiesen (1994).|PPDM Members|https://wiki.seg.org/wiki/Dictionary:Tomography|Workbook ReferenceValues/Published/VelocityAnalysisMethod.1.0.1.xlsx; commit SHA cf422137.|2023-01-06T11:58:03+00:00|-|-|
+|NMO|~~NMO~~|~~NMO~~|~~-~~|~~DEPRECATED: Please use Code=&quot;NormalMoveout&quot; with Name=&quot;NormalMoveout&quot; instead. Indicates that the velocity analysis method uses NMO (Normal Moveout)~~|~~OSDU~~|~~-~~|~~Workbook ReferenceValues/Published/VelocityAnalysisMethod.1.0.1.xlsx; commit SHA cf422137.~~|~~2023-01-06T11:58:03+00:00~~|~~-~~|~~True~~|
+|NormalMoveout|NormalMoveout|Normal moveout|-|A method to adjust reflection arrival times to correct for the geophone-source distance (offset) using a NMO (Normal Moveout) constant velocity.|OSDU|https://wiki.seg.org/wiki/Velocity_analysis|Workbook ReferenceValues/Published/VelocityAnalysisMethod.1.0.1.xlsx; commit SHA cf422137.|2023-01-06T11:58:03+00:00|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"NMO",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:Abbreviation:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|-|
+|ReflectionTomography|ReflectionTomography|Reflection tomography|-|A method for finding the velocity and/or reflectivity distribution from observations of reflection events at various locations and source-receiver offsets.|PPDM Members|https://wiki.seg.org/wiki/Dictionary:Reflection_tomography|Workbook ReferenceValues/Published/VelocityAnalysisMethod.1.0.1.xlsx; commit SHA cf422137.|2023-01-06T11:58:03+00:00|-|-|
+|Refraction|Refraction|Refraction|-|Method using seismic refraction in order to obtain velocities of layers|PPDM Members|https://www.ucl.ac.uk/EarthSci/people/lidunka/GEOL2014/Geophysics4%20-%20Seismic%20waves/Seismology/An%20Introduction%20to%20Seismic%20Refraction%20Theory%20and%20Application.htm|Workbook ReferenceValues/Published/VelocityAnalysisMethod.1.0.1.xlsx; commit SHA cf422137.|2023-01-06T11:58:03+00:00|-|-|
+|Tomography|Tomography|Tomography|-|The velocity distribution model divides the space into cells and then computes line integrals along ray paths through the cells.|OSDU|-|Workbook ReferenceValues/Published/VelocityAnalysisMethod.1.0.1.xlsx; commit SHA cf422137.|2023-01-06T11:58:03+00:00|-|-|
+|TransmissionTomography|TransmissionTomography|Transmission tomography|-|Velocity obtained via borehole-to-borehole, surface-to-borehole, or surface-to-surface observations|PPDM Members|https://wiki.seg.org/wiki/Dictionary:Tomography|Workbook ReferenceValues/Published/VelocityAnalysisMethod.1.0.1.xlsx; commit SHA cf422137.|2023-01-06T11:58:03+00:00|-|-|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
