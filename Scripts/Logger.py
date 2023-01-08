@@ -92,11 +92,13 @@ class Logger(object):
         Logger.__STAGE_INFO_WIDGET = widget
 
     @staticmethod
-    def stage_info_push(info: str):
+    def stage_info_push(info: str, flush=False):
         if not Logger.__STAGE_INFO_WIDGET:
             return
         Logger.__STAGE_INFO.append(info)
         Logger.__STAGE_INFO_WIDGET.SetLabel(' - '.join(Logger.__STAGE_INFO))
+        if flush:
+            wx.Yield()
 
     @staticmethod
     def stage_info_pop():

@@ -21,7 +21,6 @@ from Scripts.DerivedPropertiesAndRelationships import DerivedPropertiesAndRelati
 from Scripts.VirtualProperties import VirtualProperties
 from Scripts.SemanticVersionComparison import SemanticVersionComparison
 from Scripts.Progress import Progress
-from Scripts.ItemsRequiringUpdates import ItemsRequiringUpdates
 
 
 class OsduSchemaComposer(object):
@@ -52,7 +51,6 @@ class OsduSchemaComposer(object):
         return parser.parse_args()
 
     def __init__(self, arguments=None):
-        ItemsRequiringUpdates()
         if arguments is None:
             arguments = self.arguments()
         self.recursion_level = 0

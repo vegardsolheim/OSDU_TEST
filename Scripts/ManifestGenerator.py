@@ -1445,6 +1445,7 @@ class ManifestGenerator(object):
                 d[RvConstants.MANIFEST] = m_file
                 continue
             if d and RvConstants.PATH in d:
+                path = os.path.join(Constants.SCHEMA_ROOT, d[RvConstants.PATH])
                 manifest_date = self.__manifest_last_modified(key)
                 source_date = self.__source_file_date(d)
                 if not self.force and source_date < manifest_date:
@@ -1452,12 +1453,11 @@ class ManifestGenerator(object):
                     self.__handle_item_required(path, self.SKIPPED)
                     continue
                 RvConstants.prn(f'Reading {os.path.basename(d[RvConstants.PATH])}...')
-                path = os.path.join(Constants.SCHEMA_ROOT, d[RvConstants.PATH])
                 reader = WorkbookReader(path,
                                         self.type_catalog.entity_description(
                                             RvConstants.file_to_kind(d[RvConstants.PATH])))
                 if reader.is_ok():
-                    Logger.stage_info_push(f'Parsing {reader.entity}')
+                    Logger.stage_info_push(f'Parsing {reader.entity}', True)
                     self.entity = reader.entity
                     RvConstants.CURRENT_ENTITY = reader.entity
                     RvConstants.SPELL.context = reader.entity
@@ -1833,7 +1833,7 @@ class ManifestGenerator(object):
     @staticmethod
     def __handle_item_required(file_path: str, sha: str):
         if sha != GitScanner.NO_SHA:
-            ItemsRequiringUpdates.done_with_required_update(ItemsRequiringUpdates.REFERENCE__VALUE_WORKBOOKS, file_path)
+            ItemsRequiringUpdates.done_with_required_update(ItemsRequiringUpdates.REFERENCE_VALUE_WORKBOOKS, file_path)
         elif sha == ManifestGenerator.SKIPPED:
             return
         bn = os.path.basename(os.path.splitext(file_path)[0])
@@ -2262,7 +2262,7 @@ class GitScanner(object):
                             sha = self.NO_SHA
                             self.untracked_or_uncommitted = True
                             self.to_be_committed.append(os.path.join(folder, workbook))
-                            ItemsRequiringUpdates.add_required_update(ItemsRequiringUpdates.REFERENCE__VALUE_WORKBOOKS,
+                            ItemsRequiringUpdates.add_required_update(ItemsRequiringUpdates.REFERENCE_VALUE_WORKBOOKS,
                                                                       os.path.join(Constants.SCHEMA_ROOT, _path))
                         else:
                             sha = self.repo.git.rev_parse(commit_id, short=8)
@@ -2274,7 +2274,7 @@ class GitScanner(object):
                         data[folder][RvConstants.SHA] = self.NO_SHA
                         self.untracked_or_uncommitted = True
                         self.to_be_committed.append(os.path.join(folder, workbook))
-                        ItemsRequiringUpdates.add_required_update(ItemsRequiringUpdates.REFERENCE__VALUE_WORKBOOKS,
+                        ItemsRequiringUpdates.add_required_update(ItemsRequiringUpdates.REFERENCE_VALUE_WORKBOOKS,
                                                                   os.path.join(Constants.SCHEMA_ROOT, _path))
                     data[folder][RvConstants.PATH] = _path
                     self.data[workbook] = data

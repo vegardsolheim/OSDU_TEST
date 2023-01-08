@@ -198,13 +198,13 @@ class OsduApp(wx.Frame):
     ARGUMENTS = None
 
     def __init__(self):
-        ItemsRequiringUpdates()
         self.__start_date = datetime.datetime.now(datetime.timezone.utc)
         self.__manifest_generator_options = None
         self.widget_to_function = {}
         self.schema_repo_branch = None
         self.schema_branch_combo = None
         self.community = None
+        min_size = wx.Size(800, 650)
         self.paired_repos = PairedRepos()
         community_repo = self.paired_repos.get_community_mirror()
         if community_repo is not None:
@@ -212,17 +212,24 @@ class OsduApp(wx.Frame):
         if self.on_windows():
             wx.Frame.__init__(self, None, title="OSDU Schema Generation")
         else:
-            wx.Frame.__init__(self, None, title="OSDU Schema Generation", size=(750, 650))
-        self.SetMinSize(wx.Size(750, 650))
+            wx.Frame.__init__(self, None, title="OSDU Schema Generation", size=min_size)
+        self.SetMinSize(min_size)
         self._schema_repo_sid = None
         self.panel = wx.Panel(self)
         self.v_sizer = wx.BoxSizer(wx.VERTICAL)
         self.panel.SetSizer(self.v_sizer)
         self.schema_repo = LocalRepo()
+        ItemsRequiringUpdates(self.schema_repo.branch_name)
         self.__set_up_menubar()
         self.__schema_repo()
         self.__community_repo()
-        self.force, self.speculative = self.__options()
+        self.force = None
+        self.speculative = None
+        self.validate_worked_examples = None
+        self.auto_generated_examples = None
+        self.re_parse_ref_value_workbooks = None
+        self.integrity_tests = None
+        self.__options()
         size = self.__compose_btn()
         self.__reference_value_gauge(size)
         self.__example_gauge(size)
@@ -397,41 +404,23 @@ class OsduApp(wx.Frame):
 
     def __setup_manifest_generator_options(self, menu_bar) -> dict:
         options = wx.Menu()
-        label = 'Force re-parsing of all workbooks (toggle)'
-        c_hlp = 'Independent of the last modification dates, re-parse the ' \
-                'reference value workbooks to generate the manifests if checked; else skip parsing.'
-        m_widget = options.Append(wx.ID_ANY, label, c_hlp, kind=wx.ITEM_CHECK)
-        options.Check(m_widget.Id, False)
-        result = {'Reparse': m_widget.Id}
-        self.__populate_widget_function_lookup(m_widget, self.__generator_options,
-                                               f'Manifest Generation option "{label}"\n{c_hlp}')
-        label = 'Run integrity tests on generated manifests (toggle)'
-        c_hlp = 'If checked, check manifests for referential integrity and record sequence. This is time consuming.'
-        m_widget = options.Append(wx.ID_ANY, label, c_hlp, kind=wx.ITEM_CHECK)
-        options.Check(m_widget.Id, False)
-        result['IntegrityTest'] = m_widget.Id
-        self.__populate_widget_function_lookup(m_widget, self.__generator_options,
-                                               f'Manifest Generation option "{label}"\n{c_hlp}')
-        options.AppendSeparator()
-        options.AppendSeparator()
+        result = {}
         label = 'Compare against Community Repo'
         c_hlp = 'Check manifests against Community Repository and ' \
                 'compute changed, added and dropped records (the latter are clearly undesirable).'
         m_widget = options.Append(wx.ID_ANY, label, c_hlp)
-        result['CommunityCompare'] = m_widget.Id
-        self.__populate_widget_function_lookup(m_widget, self.__generator_options,
+        result = {'CommunityCompare': m_widget.Id}
+        self.__populate_widget_function_lookup(m_widget, self.__manifest_generator_options,
                                                f'Manifest Generation function "{label}"\n{c_hlp}')
         menu_bar.Append(options, "&Manifest Generation")
 
         self.__manifest_generator_options = options
         return result
 
-    def __get_manifest_generator_options(self) -> argparse.Namespace:
+    def __manifest_generator_arguments(self) -> argparse.Namespace:
         args = ManifestGenerator.external_arguments()
-        args.no_integrity_tests = not \
-            self.__manifest_generator_options.IsChecked(self.__manifest_generator_option_widgets['IntegrityTest'])
-        args.force = \
-            self.__manifest_generator_options.IsChecked(self.__manifest_generator_option_widgets['Reparse'])
+        args.no_integrity_tests = not self.integrity_tests.GetValue()
+        args.force = self.re_parse_ref_value_workbooks.GetValue()
         return args
 
     @staticmethod
@@ -475,18 +464,52 @@ class OsduApp(wx.Frame):
         combo.Bind(wx.EVT_COMBOBOX_DROPDOWN, self.__on_schema_repo_dropdown)
         return combo
 
-    def __options(self) -> Tuple[wx.CheckBox, wx.CheckBox]:
+    def __options(self):
+        hbs = wx.BoxSizer(wx.HORIZONTAL)
+        vbs = self.__generate_options()
+        hbs.Add(vbs, 1, wx.EXPAND | wx.LEFT, 0)
+        vbs = self.__example_options()
+        hbs.Add(vbs, 2, wx.EXPAND | wx.LEFT, 0)
+        vbs = self.__ref_val_manifest_options()
+        hbs.Add(vbs, 3, wx.EXPAND | wx.LEFT, 0)
+        self.v_sizer.Add(hbs, flag=wx.EXPAND | wx.LEFT, border=15)
+
+    def __generate_options(self) -> wx.BoxSizer:
         vbs = wx.BoxSizer(wx.VERTICAL)
         hbs = wx.BoxSizer(wx.HORIZONTAL)
-        force = wx.CheckBox(self.panel, label='Re-parse Proposal Workbooks')
-        hbs.Add(force, 1, wx.EXPAND | wx.ALL, 1)
+        self.force = wx.CheckBox(self.panel, label='Re-parse Proposal Workbooks')
+        hbs.Add(self.force, 1, wx.EXPAND | wx.ALL, 1)
         vbs.Add(hbs, flag=wx.EXPAND | wx.LEFT | wx.RIGHT, border=0)
         hbs = wx.BoxSizer(wx.HORIZONTAL)
-        speculative = wx.CheckBox(self.panel, label='Proposal parsing is speculative')
-        hbs.Add(speculative, 1, wx.EXPAND | wx.ALL, 1)
+        self.speculative = wx.CheckBox(self.panel, label='Proposal parsing is speculative')
+        hbs.Add(self.speculative, 1, wx.EXPAND | wx.ALL, 1)
         vbs.Add(hbs, flag=wx.EXPAND | wx.LEFT | wx.RIGHT, border=0)
-        self.v_sizer.Add(vbs, flag=wx.EXPAND | wx.LEFT | wx.RIGHT, border=15)
-        return force, speculative
+        return vbs
+
+    def __example_options(self) -> wx.BoxSizer:
+        vbs = wx.BoxSizer(wx.VERTICAL)
+        hbs = wx.BoxSizer(wx.HORIZONTAL)
+        self.validate_worked_examples = wx.CheckBox(self.panel, label='Validate WorkedExamples')
+        hbs.Add(self.validate_worked_examples,  1, wx.EXPAND | wx.ALL, 1)
+        vbs.Add(hbs, flag=wx.EXPAND | wx.LEFT | wx.RIGHT, border=0)
+        hbs = wx.BoxSizer(wx.HORIZONTAL)
+        self.auto_generated_examples = wx.CheckBox(self.panel, label='Create auto-generated examples')
+        self.auto_generated_examples.SetValue(True)  # default on
+        hbs.Add(self.auto_generated_examples, 1, wx.EXPAND | wx.ALL, 1)
+        vbs.Add(hbs, flag=wx.EXPAND | wx.LEFT | wx.RIGHT, border=0)
+        return vbs
+
+    def __ref_val_manifest_options(self) -> wx.BoxSizer:
+        vbs = wx.BoxSizer(wx.VERTICAL)
+        hbs = wx.BoxSizer(wx.HORIZONTAL)
+        self.re_parse_ref_value_workbooks = wx.CheckBox(self.panel, label='Re-parse Reference Value Workbooks')
+        hbs.Add(self.re_parse_ref_value_workbooks, 1, wx.EXPAND | wx.ALL, 1)
+        vbs.Add(hbs, flag=wx.EXPAND | wx.LEFT | wx.RIGHT, border=0)
+        hbs = wx.BoxSizer(wx.HORIZONTAL)
+        self.integrity_tests = wx.CheckBox(self.panel, label='Run Integrity Tests on Reference Value Manifests')
+        hbs.Add(self.integrity_tests, 1, wx.EXPAND | wx.ALL, 1)
+        vbs.Add(hbs, flag=wx.EXPAND | wx.LEFT | wx.RIGHT, border=0)
+        return vbs
 
     def __on_schema_repo_branch_select(self, event):
         cid = event.EventObject.GetId()
@@ -596,31 +619,27 @@ class OsduApp(wx.Frame):
         if isinstance(Logger.WIDGET, wx.TextCtrl):
             Logger.WIDGET.Clear()
             Logger.WIDGET.AppendText(f'Started {self.__start_date.isoformat()}\n')
-
-        args = OsduSchemaComposer.arguments() if self.ARGUMENTS is None else self.ARGUMENTS
-        args.speculative = self.speculative.GetValue()
-        args.force = self.force.GetValue()
         try:
-            self.__execute_selected_steps(args)
+            self.__execute_selected_steps()
         except FatalOsduComposerException as err:
             with wx.GenericMessageDialog(self, f'Fatal Error\n{str(err)}', style=wx.OK) as message:
                 message.ShowModal()
         self.__start_and_finish_logging(start=False)
 
-    def __execute_selected_steps(self, args):
+    def __execute_selected_steps(self):
         if self.composer_to_run.GetValue():
             Logger.stage_info_push('Schema Generation')
-            OsduSchemaComposer(arguments=args)
+            OsduSchemaComposer(arguments=self.__schema_generator_arguments())
             Progress.increment_schemas(finish=True)
             Logger.stage_info_pop()
         if self.reference_values_to_run.GetValue():
             Logger.stage_info_push('Reference Value Manifests')
-            arguments = self.__get_manifest_generator_options()
+            arguments = self.__manifest_generator_arguments()
             ManifestGenerator(arguments)
             Logger.stage_info_pop()
         if self.example_to_run.GetValue():
             Logger.stage_info_push('Examples')
-            example_args = ExampleGeneratorArguments()
+            example_args = self.__example_arguments()
             MainExampleGenerator(example_args)
             Progress.increment_examples(finish=True)
             Logger.stage_info_pop()
@@ -631,17 +650,21 @@ class OsduApp(wx.Frame):
             Progress.increment_documentations(finish=True)
             Logger.stage_info_pop()
         if self.guides_to_run.GetValue():
-            Logger.stage_info_push('Update record examples')
-            all_mds = MarkdownJsonFragmentMerger.all_markdowns_to_check_for_merging()
-            Progress.GUIDES_EXAMPLES_RANGE = len(all_mds)
-            for md in all_mds:
-                MarkdownJsonFragmentMerger.merge_json_fragments(md)
-                Progress.increment_guides_examples()
-            Progress.increment_guides_examples(finish=True)
-            Logger.stage_info_pop()
+            self.__update_guides_and_worked_examples()
         if self.upgrades_to_run.GetValue():
             self.__run_schema_upgrades()
         ItemsRequiringUpdates.save()
+
+    @staticmethod
+    def __update_guides_and_worked_examples():
+        Logger.stage_info_push('Update record examples')
+        all_mds = MarkdownJsonFragmentMerger.all_markdowns_to_check_for_merging()
+        Progress.GUIDES_EXAMPLES_RANGE = len(all_mds)
+        for md in all_mds:
+            MarkdownJsonFragmentMerger.merge_json_fragments(md)
+            Progress.increment_guides_examples()
+        Progress.increment_guides_examples(finish=True)
+        Logger.stage_info_pop()
 
     @staticmethod
     def __run_schema_upgrades():
@@ -709,7 +732,7 @@ class OsduApp(wx.Frame):
         arguments = SchemaServiceBootstrapper.external_arguments()
         SchemaServiceBootstrapper(arguments)
 
-    def __generator_options(self, mid):
+    def __manifest_generator_options(self, mid):
         message = ''
         if self.__manifest_generator_option_widgets['CommunityCompare'] == mid:
             Logger.stage_info_push('Comparing reference values with Community repo')
@@ -719,17 +742,20 @@ class OsduApp(wx.Frame):
             ManifestGenerator(args)
             message = f'Output to the following JSON file:\n{ManifestGenerator.CHANGE_DETAILS_PATH}.'
             Logger.stage_info_pop()
-        elif self.__manifest_generator_option_widgets['Reparse'] == mid:
-            state = self.__manifest_generator_options.IsChecked(mid)
-            message = 'Selected: Re-parsing all Reference Value workbooks' if state \
-                else 'Selected: Parsing only workbooks for recently committed Reference Value workbooks'
-        elif self.__manifest_generator_option_widgets['IntegrityTest'] == mid:
-            state = self.__manifest_generator_options.IsChecked(mid)
-            message = \
-                'Selected: (Time consuming) integrity tests are performed automatically after manifest generation' \
-                    if state else 'Selected: Integrity tests disabled'
         if message:
             self.__log_a_message(f'\n{message}')
+
+    def __schema_generator_arguments(self) -> argparse.Namespace:
+        args = OsduSchemaComposer.arguments() if self.ARGUMENTS is None else self.ARGUMENTS
+        args.speculative = self.speculative.GetValue()
+        args.force = self.force.GetValue()
+        return args
+
+    def __example_arguments(self) -> argparse.Namespace:
+        args = ExampleGeneratorArguments()
+        args.validate_worked_examples = self.validate_worked_examples.GetValue()
+        args.auto_generate_examples = self.auto_generated_examples.GetValue()
+        return args
 
     def __new_proposal(self, mid):
         with ProposalSelector(self.panel, ProposalSelector.NEW_TYPE) as dlg:

@@ -426,7 +426,7 @@ class SchemaUpgradeReferenceCatalog(object):
             self.__wb.save_wb()
             Logger.log_error_or_warning(f'\nAttention: Please run the ManifestGenerator after committing '
                                         f'{self.__wb.xls_path}.\n')
-            ItemsRequiringUpdates.add_required_update(ItemsRequiringUpdates.REFERENCE__VALUE_WORKBOOKS,
+            ItemsRequiringUpdates.add_required_update(ItemsRequiringUpdates.REFERENCE_VALUE_WORKBOOKS,
                                                       self.__wb.xls_path)
         else:
             Logger.log_error_or_warning(f'\nNo manifest update required for {self.__wb.xls_path}.\n')
@@ -573,7 +573,7 @@ class CreateReferenceValueUpgradeResources(object):
                 self.__wb.save(self.__wb_path)
                 Logger.log_error_or_warning(f'Updated {self.__wb_path}\n'
                                             f'Please run "Reference Values" manifest regeneration.' )
-                ItemsRequiringUpdates.add_required_update(ItemsRequiringUpdates.REFERENCE__VALUE_WORKBOOKS,
+                ItemsRequiringUpdates.add_required_update(ItemsRequiringUpdates.REFERENCE_VALUE_WORKBOOKS,
                                                           self.__wb_path)
             except PermissionError:
                 Logger.log_error_or_warning(f'Error: no permission to write {self.__wb_path} - file opened in Excel?')
