@@ -342,8 +342,8 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
     &rarr; _OSDU types/schemas:_ [AbstractGeoPlayContext](../../E-R/abstract/AbstractGeoPlayContext.1.0.0.md), [master-data--Play](../../E-R/master-data/Play.1.0.0.md)
 <a name="Conventional-Core-Type"></a>
 * **Conventional Core Type**<br>
-  (OSDU entity type **ConventionalCoreType** in group-type reference-data) Description: _A reference value type for Conventional Cores._<br>
-    &rarr; _OSDU types/schemas:_ [reference-data--ConventionalCoreType](../../E-R/reference-data/ConventionalCoreType.1.0.0.md)
+  (OSDU entity type **ConventionalCoreType** in group-type reference-data) Description: _An interval of rock core extracted from the bottom of a wellbore._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--ConventionalCoreType](../../E-R/reference-data/ConventionalCoreType.1.0.1.md)
 <a name="Coordinate"></a>
 * **Coordinate**
   * **Coordinate**<br>

@@ -896,7 +896,8 @@
         "SourceKinds": [
           "osdu:wks:reference-data--ConventionalCoreType:1.0.0"
         ],
-        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.0.0.xlsx; commit SHA 3380d284.",
+        "CommitDate": "2023-01-08T11:57:31+00:00"
       }
     },
     {
@@ -2615,7 +2616,8 @@
         "SchemaUpgradeSpecificationIDs": [
           "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:reference-data--ConventionalCoreType:1.0.1:"
         ],
-        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.0.0.xlsx; commit SHA 3380d284.",
+        "CommitDate": "2023-01-08T11:57:31+00:00"
       }
     },
     {
