@@ -15,13 +15,18 @@ from Scripts.UnitOfMeasureConfigurationData import UnitOfMeasureConfigurationDat
 
 
 class GitRepo(object):
+    NO_SHA = 'No SHA yet'
+
     def __init__(self):
         self.repo = Repo(path=Constants.SCHEMA_ROOT)
 
     def last_commit(self, path: str) -> Tuple[str, datetime.datetime]:
         commits = self.repo.iter_commits(paths=path)
-        for commit in commits:
-            return self.repo.git.rev_parse(commit, short=8), commit.committed_datetime
+        if commits:
+            for commit in commits:
+                return self.repo.git.rev_parse(commit, short=8), commit.committed_datetime
+        else:
+            return self.NO_SHA, datetime.datetime.now(datetime.timezone.utc)
 
 
 class Cleaner(object):
@@ -180,7 +185,10 @@ class RootConfiguration(object):
         self.wb = openpyxl.load_workbook(filename=path, data_only=True)
         fn = os.path.basename(path)
         self.publication = pathlib.Path(os.path.join(*RootConfiguration.REL_PATH, fn)).as_posix()
-        sha, self.commit = self.repo.last_commit(self.publication)
+        sha = GitRepo.NO_SHA
+        self.commit = datetime.datetime.now(datetime.timezone.utc)
+        if self.repo:
+            sha, self.commit = self.repo.last_commit(self.publication)
         self.source = self.DATA_SOURCE_FMT.format(self.publication, sha)
 
     def _augment_property_type(self, name: str, cfg: Configuration) -> bool:
