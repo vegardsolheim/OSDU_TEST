@@ -11,6 +11,7 @@ Type of algorithm used to derive velocities such as Stacking NMO, Tomography.
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * **Superseded by** &rarr; [`osdu:wks:reference-data--VelocityAnalysisMethod:1.0.1`](VelocityAnalysisMethod.1.0.1.md)
+* **Migration Guide (M16)** [`osdu:wks:reference-data--VelocityAnalysisMethod:1.0.0` &rarr; `osdu:wks:reference-data--VelocityAnalysisMethod:1.0.1`](../../Guides/MigrationGuides/M16/VelocityAnalysisMethod.1.0.0.md)
 * Link to &rarr; [Authoring Schema VelocityAnalysisMethod.1.0.0.json](../../Authoring/reference-data/VelocityAnalysisMethod.1.0.0.json)
 * Link to &rarr; [Generated Schema VelocityAnalysisMethod.1.0.0.json](../../Generated/reference-data/VelocityAnalysisMethod.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource VelocityAnalysisMethod.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//reference-data/VelocityAnalysisMethod.1.0.0.json)
