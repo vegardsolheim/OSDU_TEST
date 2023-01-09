@@ -1,4 +1,5 @@
 import os
+from time import sleep
 from typing import Union
 from Scripts.Constants import Constants
 from Scripts.Utility import Utility
@@ -37,8 +38,8 @@ class ReferenceValueExamples(object):
     @staticmethod
     def initialize():
         if not ReferenceValueExamples.INITIALIZED and Constants.REFERENCE_VALUES_REPO:
-            folder = 'Manifests/reference-data'.split('/')
-            path = os.path.join(Constants.REFERENCE_VALUES_REPO, *folder)
+            path = os.path.join(Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES,
+                                *Constants.MANIFESTS_FOLDER, Constants.REFERENCE_DATA_GROUP_TYPE)
             files = ReferenceValueExamples.__find_manifest_files(path)
             for file in files:
                 ReferenceValueExamples.__parse_one_file(file)
@@ -72,7 +73,11 @@ class ReferenceValueExamples(object):
         if not file:  # if the expected UnitQuantity.i.j.k.json or UnitOfMeasure.i.j.k.json are not found
             return  # give up
         et = os.path.basename(file).split('.')[0]
-        manifest = Utility.load_json(file)
+        attempt = 0
+        manifest = None
+        while manifest is None and attempt < 5:
+            attempt += 1
+            manifest = Utility.load_json(file)  # this might fail because the file is written by the ManifestGenerator
         if manifest and Constants.MANIFEST_REF_DATA in manifest:
             items = manifest.get(Constants.MANIFEST_REF_DATA)
             for item in items:

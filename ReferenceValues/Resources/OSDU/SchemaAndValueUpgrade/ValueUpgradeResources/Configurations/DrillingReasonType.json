@@ -1,0 +1,34 @@
+{
+  "{{NAMESPACE}}:reference-data--DrillingReasonType:DeeperPoolTest:": {
+    "MigrateToKind": "osdu:wks:reference-data--LaheeClass:",
+    "SupersededBy": "{{NAMESPACE}}:reference-data--LaheeClass:DeeperPoolTest:"
+  },
+  "{{NAMESPACE}}:reference-data--DrillingReasonType:Development:": {
+    "MigrateToKind": "osdu:wks:reference-data--LaheeClass:",
+    "SupersededBy": "{{NAMESPACE}}:reference-data--LaheeClass:Development:"
+  },
+  "{{NAMESPACE}}:reference-data--DrillingReasonType:Extension:": {
+    "MigrateToKind": "osdu:wks:reference-data--LaheeClass:",
+    "SupersededBy": "{{NAMESPACE}}:reference-data--LaheeClass:Extension:"
+  },
+  "{{NAMESPACE}}:reference-data--DrillingReasonType:NewFieldWildcat:": {
+    "MigrateToKind": "osdu:wks:reference-data--LaheeClass:",
+    "SupersededBy": "{{NAMESPACE}}:reference-data--LaheeClass:NewFieldWildcat:"
+  },
+  "{{NAMESPACE}}:reference-data--DrillingReasonType:NewPoolWildcat:": {
+    "MigrateToKind": "osdu:wks:reference-data--LaheeClass:",
+    "SupersededBy": "{{NAMESPACE}}:reference-data--LaheeClass:NewFieldWildcat:"
+  },
+  "{{NAMESPACE}}:reference-data--DrillingReasonType:Service:": {
+    "MigrateToKind": "osdu:wks:reference-data--LaheeClass:",
+    "SupersededBy": "{{NAMESPACE}}:reference-data--LaheeClass:Service:"
+  },
+  "{{NAMESPACE}}:reference-data--DrillingReasonType:ShallowerPoolTest:": {
+    "MigrateToKind": "osdu:wks:reference-data--LaheeClass:",
+    "SupersededBy": "{{NAMESPACE}}:reference-data--LaheeClass:ShallowerPoolTest:"
+  },
+  "{{NAMESPACE}}:reference-data--DrillingReasonType:StratigraphicTest:": {
+    "MigrateToKind": "osdu:wks:reference-data--LaheeClass:",
+    "SupersededBy": "{{NAMESPACE}}:reference-data--LaheeClass:StratigraphicTest:"
+  }
+}

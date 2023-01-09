@@ -1,0 +1,92 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--SeismicPhase:ZeroPhase",
+      "kind": "osdu:wks:reference-data--SeismicPhase:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Zero Phase.",
+        "Description": "A wavelet that is symmetric around time=0 and has it peak amplitude at time=0 is zero-phase.",
+        "Code": "ZeroPhase",
+        "AttributionAuthority": "SEG",
+        "AttributionPublication": "https://wiki.seg.org/wiki/Phase_and_polarity_assessment_of_seismic_data#Phase:_Assessment_and_examples",
+        "Source": "Workbook Authoring/SeismicPhase.1.0.0.xlsx; commit SHA 4d0e5334.",
+        "CommitDate": "2022-08-29T08:23:14+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SeismicPhase:MinimumPhase",
+      "kind": "osdu:wks:reference-data--SeismicPhase:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Minimum Phase",
+        "Description": "If a wavelet has maximum energy at time=0 and no energy before time=0, it is minimum phase.",
+        "Code": "MinimumPhase",
+        "AttributionAuthority": "SEG",
+        "AttributionPublication": "https://wiki.seg.org/wiki/Phase_and_polarity_assessment_of_seismic_data#Phase:_Assessment_and_examples",
+        "Source": "Workbook Authoring/SeismicPhase.1.0.0.xlsx; commit SHA 4d0e5334.",
+        "CommitDate": "2022-08-29T08:23:14+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SeismicPhase:MaximumPhase",
+      "kind": "osdu:wks:reference-data--SeismicPhase:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Maximum Phase",
+        "Description": "If a wavelet has maximum energy is maximum at the end of the wavelet, it is maximum phase. ",
+        "Code": "MaximumPhase",
+        "AttributionAuthority": "SEG",
+        "AttributionPublication": "https://wiki.seg.org/wiki/Phase_and_polarity_assessment_of_seismic_data#Phase:_Assessment_and_examples",
+        "Source": "Workbook Authoring/SeismicPhase.1.0.0.xlsx; commit SHA 4d0e5334.",
+        "CommitDate": "2022-08-29T08:23:14+02:00"
+      }
+    }
+  ]
+}

@@ -113,6 +113,8 @@ WellActivityProgram  →  ProjectSpecifications[].UnitOfMeasureID
 WellBarrierElementTest  →  ProjectSpecifications[].UnitOfMeasureID
 }
 abstract "AbstractProjectActivity" <<Abstraction>> {
+ConnectedSourceDataJob  →  Parameters[].DataQuantityParameterUOMID
+ConnectedSourceRegistryEntry  →  Parameters[].DataQuantityParameterUOMID
 Coring  →  Parameters[].DataQuantityParameterUOMID
 Seismic2DInterpretationSet  →  Parameters[].DataQuantityParameterUOMID
 Seismic3DInterpretationSet  →  Parameters[].DataQuantityParameterUOMID

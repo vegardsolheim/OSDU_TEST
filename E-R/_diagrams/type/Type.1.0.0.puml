@@ -25,9 +25,5 @@ skinparam class {
 package "Type Outgoing Relationships View" <<rectangle>>
 {
 class "<size:16>Type</size>" as Type <<type>>
-
-class "Reference Data Relationships" <<reference-data>> {
-}
-"Type" .up.> "Reference Data Relationships"
 }
 @enduml

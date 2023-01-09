@@ -142,7 +142,7 @@ with the intention to create a columns of non-overlapping intervals. Typically, 
     "ColumnStratigraphicHorizonBaseID": "partition-id:work-product-component--HorizonInterpretation:Top-Sola-:",
     "GeoContexts": [
       {
-        "BasinID": "partition-id:master-data--Field:Gudrun:",
+        "FieldID": "partition-id:master-data--Field:Gudrun:",
         "GeoTypeID": "Field"
       }
     ],

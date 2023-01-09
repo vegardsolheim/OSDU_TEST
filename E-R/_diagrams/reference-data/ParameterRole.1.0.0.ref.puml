@@ -33,6 +33,8 @@ abstract "AbstractActivityParameter" <<abstract>> {
 ActivityTemplate  →  Parameters[].DefaultValue.ParameterRoleID
 }
 abstract "AbstractProjectActivity" <<Abstraction>> {
+ConnectedSourceDataJob  →  Parameters[].ParameterRoleID
+ConnectedSourceRegistryEntry  →  Parameters[].ParameterRoleID
 Coring  →  Parameters[].ParameterRoleID
 Seismic2DInterpretationSet  →  Parameters[].ParameterRoleID
 Seismic3DInterpretationSet  →  Parameters[].ParameterRoleID

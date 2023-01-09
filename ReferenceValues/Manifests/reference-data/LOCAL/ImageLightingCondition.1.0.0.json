@@ -1,0 +1,104 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--ImageLightingCondition:Natural",
+      "kind": "osdu:wks:reference-data--ImageLightingCondition:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Natural",
+        "NameAlias": [
+          {
+            "AliasName": "Natural"
+          }
+        ],
+        "ID": "Natural",
+        "Description": "Image collected in natural light.",
+        "Code": "Natural",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Authoring/ImageLightingCondition.1.0.0.xlsx; commit SHA No SHA yet."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ImageLightingCondition:Ultraviolet",
+      "kind": "osdu:wks:reference-data--ImageLightingCondition:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Ultraviolet",
+        "NameAlias": [
+          {
+            "AliasName": "UV"
+          }
+        ],
+        "ID": "Ultraviolet",
+        "Description": "Image collected in Ultraviolet light, of wavelengths between 10 -400 nm.",
+        "Code": "Ultraviolet",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Authoring/ImageLightingCondition.1.0.0.xlsx; commit SHA No SHA yet."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ImageLightingCondition:White",
+      "kind": "osdu:wks:reference-data--ImageLightingCondition:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "White",
+        "NameAlias": [
+          {
+            "AliasName": "White"
+          }
+        ],
+        "ID": "White",
+        "Description": "Image collected in artificial white light.",
+        "Code": "White",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Authoring/ImageLightingCondition.1.0.0.xlsx; commit SHA No SHA yet."
+      }
+    }
+  ]
+}

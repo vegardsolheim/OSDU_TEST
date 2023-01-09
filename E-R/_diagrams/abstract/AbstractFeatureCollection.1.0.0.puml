@@ -25,9 +25,5 @@ skinparam class {
 package "AbstractFeatureCollection Outgoing Relationships View" <<rectangle>>
 {
 abstract "<size:16>AbstractFeatureCollection</size>" as AbstractFeatureCollection <<abstract>>
-
-class "Reference Data Relationships" <<reference-data>> {
-}
-"AbstractFeatureCollection" .up.> "Reference Data Relationships"
 }
 @enduml

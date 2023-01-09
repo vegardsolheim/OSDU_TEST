@@ -1,7 +1,7 @@
 # Supported Bulk Standards
- 
+
 [Back to Overview README](../README.md)
- 
+
 | Schema ID (kind) | Description | Supported File Formats / Standards|
 |----|----|----|
 |&rarr; [osdu:wks:work-product-component--Activity:1.0.0](Activity.1.0.0.md)|Instance of a given activity||
@@ -41,7 +41,7 @@
 |&rarr; [osdu:wks:work-product-component--ReservoirCompartmentInterpretation:1.0.0](ReservoirCompartmentInterpretation.1.0.0.md)|A portion of a reservoir rock which is differentiated laterally from other portions of the same reservoir stratum. This differentiation could be due to being in a different fault block or a different channel or other stratigraphic or structural aspect. A reservoir compartment may or may not be in contact with other reservoir compartments.|`ENERGISTICS RESQML2.2`|
 |&rarr; [osdu:wks:work-product-component--RockFluidOrganizationInterpretation:1.0.0](RockFluidOrganizationInterpretation.1.0.0.md)|A collection of RockFluid unit interpretations which are part of a same organization i.e. which are inter related.||
 |&rarr; [osdu:wks:work-product-component--RockFluidUnitInterpretation:1.0.0](RockFluidUnitInterpretation.1.0.0.md)|A type of rock fluid feature-interpretation , this class identifies a rock fluid feature by its phase.|`RESQML`|
-|&rarr; [osdu:wks:work-product-component--RockImage:1.0.0](RockImage.1.0.0.md)|An image taken of a rock sample such as a core, sidewall core or thin section slide. An image could be a photograph, scan, etc representing a visual representation of the rock sample.|`JPEG`, `DICOM`|
+|&rarr; [osdu:wks:work-product-component--RockImage:1.0.0](RockImage.1.0.0.md)|An image taken of a rock sample such as a core, sidewall core or thin section slide. An image could be a photograph, scan, etc representing a visual representation of the rock sample.|`JPEG`, `PNG`, `TIFF`, `DICOM`|
 |&rarr; [osdu:wks:work-product-component--RockSampleAnalysis:1.0.0](RockSampleAnalysis.1.0.0.md)|The meta-data about a rock sample analysis related to core or outcrop rock samples.||
 |&rarr; [osdu:wks:work-product-component--RockSampleAnalysis:1.1.0](RockSampleAnalysis.1.1.0.md)|The meta-data about a rock sample analysis related to core or outcrop rock samples.||
 |&rarr; [osdu:wks:work-product-component--SealedSurfaceFramework:1.0.0](SealedSurfaceFramework.1.0.0.md)|Sealed structural model representations associated to geometric elements such as faults, horizons, and intrusions on a scale of meters to kilometers.||
@@ -83,6 +83,5 @@
 |&rarr; [osdu:wks:work-product-component--WellboreMarkerSet:1.2.1](WellboreMarkerSet.1.2.1.md)|Wellbore Markers identify the depth in a wellbore, measured below a reference elevation, at which a person or an automated process identifies a noteworthy observation, which is usually a change in the rock that intersects that wellbore. Formation Marker data includes attributes/properties that put these depths in context. Formation Markers are sometimes known as picks or formation tops.|`WITSML`, `RESQML`, `csv`|
 |&rarr; [osdu:wks:work-product-component--WellboreTrajectory:1.0.0](WellboreTrajectory.1.0.0.md)|Work Product Component describing an individual instance of a wellbore trajectory data object. Also called a deviation survey, wellbore trajectory is data that is used to calculate the position and spatial uncertainty of a planned or actual wellbore in 2-dimensional and 3-dimensional space.|`WITSML`, `P7/17`, `P7/2000`, `LAS2`, `LAS3`, `csv`|
 |&rarr; [osdu:wks:work-product-component--WellboreTrajectory:1.1.0](WellboreTrajectory.1.1.0.md)|Work Product Component describing an individual instance of a wellbore trajectory data object. Also called a deviation survey, wellbore trajectory is data that is used to calculate the position and spatial uncertainty of a planned or actual wellbore in 2-dimensional and 3-dimensional space.|`WITSML`, `P7/17`, `P7/2000`, `LAS2`, `LAS3`, `csv`|
- 
+
 [Back to Overview README](../README.md)
- 

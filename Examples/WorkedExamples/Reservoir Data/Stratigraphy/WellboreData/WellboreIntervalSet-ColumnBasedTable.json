@@ -61,7 +61,7 @@
     "CreationDateTime": "2020-02-13T09:13:15.55Z",
     "GeoContexts": [
       {
-        "BasinID": "partition-id:master-data--Field:Gudrun:",
+        "FieldID": "partition-id:master-data--Field:Gudrun:",
         "GeoTypeID": "Field"
       }
     ],

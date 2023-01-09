@@ -6,6 +6,7 @@ from typing import Union, Tuple
 # noinspection PyPep8Naming
 import xlsxwriter.worksheet as WS
 import openpyxl
+from openpyxl.worksheet.worksheet import Worksheet
 
 from Scripts.Constants import Constants
 from Scripts.Utility import Utility
@@ -18,6 +19,17 @@ from Scripts.VirtualProperties import VirtualProperties
 from Scripts.IncludedSchemaFragments import IncludedSchemaFragments
 
 
+class Arguments(argparse.Namespace):
+    def __init__(self):
+        super().__init__()
+        self.g = None
+        self.e = None
+        self.v = None
+        self.overwrite = False
+        self.update = False
+        self.update_no_override = False
+
+
 class ProposalGenerator(object):
     UPDATE_MESSAGE = '\n\nUpdated/Upgraded the {} proposal to\n{}\n\n' \
                      'Please open the updated/upgraded proposal workbook in Excel and save it.\n' \
@@ -25,30 +37,31 @@ class ProposalGenerator(object):
                      'be populated and the OsduSchemaComposer would throw errors on it.\n' \
                      'If everything appears correct, save the ".upd.xlsx" as the original proposal workbook.'
 
-    def __init__(self):
-        parser = argparse.ArgumentParser(
-            description="Create a Schema Review Proposal workbook.")
-        parser.add_argument('-e', type=str,
-                            help='The entity name to generate the proposal for '
-                                 '(without -g it must match an existing schema file name); ',
-                            default=None)
-        parser.add_argument('-g', type=str,
-                            help='The group type or folder to create the new proposal for.',
-                            default=None)
-        parser.add_argument('-v', type=str,
-                            help='The semantic version number for the new proposal; default "1.0.0".',
-                            default=None)
-        parser.add_argument('-overwrite', action='store_true',
-                            help='Overwrite the proposal file; default: fail on overwrite.',
-                            default=False)
-        parser.add_argument('-update', action='store_true',
-                            help='Update the proposal to latest proposal version; no update.',
-                            default=False)
-        parser.add_argument('-update_no_override', action='store_true',
-                            help='Do not override the final values, use formula only. Default: keep overrides, '
-                                 'but mark them with red cell background for easy spotting.',
-                            default=False)
-        arguments = parser.parse_args()
+    def __init__(self, arguments=None):
+        if arguments is None:
+            parser = argparse.ArgumentParser(
+                description="Create a Schema Review Proposal workbook.")
+            parser.add_argument('-e', type=str,
+                                help='The entity name to generate the proposal for '
+                                     '(without -g it must match an existing schema file name); ',
+                                default=None)
+            parser.add_argument('-g', type=str,
+                                help='The group type or folder to create the new proposal for.',
+                                default=None)
+            parser.add_argument('-v', type=str,
+                                help='The semantic version number for the new proposal; default "1.0.0".',
+                                default=None)
+            parser.add_argument('-overwrite', action='store_true',
+                                help='Overwrite the proposal file; default: fail on overwrite.',
+                                default=False)
+            parser.add_argument('-update', action='store_true',
+                                help='Update the proposal to latest proposal version; no update.',
+                                default=False)
+            parser.add_argument('-update_no_override', action='store_true',
+                                help='Do not override the final values, use formula only. Default: keep overrides, '
+                                     'but mark them with red cell background for easy spotting.',
+                                default=False)
+            arguments = parser.parse_args()
         self.overwrite = arguments.overwrite
         self.folder = '<group-type>'
         self.entity_prp = None
@@ -68,20 +81,20 @@ class ProposalGenerator(object):
 
         if isinstance(arguments.e, str):
             if self.update:
-                self.__update_proposal(arguments.e)
+                self.__update_proposal(arguments.g, arguments.e)
                 return  # done
-            else:
-                source = Utility.get_generated_path(arguments.e, False)
+            et = f'{arguments.g}{Constants.SEPARATOR_UNESCAPED}{arguments.e}' if arguments.g else arguments.e
+            source = Utility.get_generated_path(et, False)
             if source is not None and os.path.isfile(source):
                 self.workbook_path = source
                 self.generated = Utility.load_json(source)
                 print(f'Generating proposal based on {arguments.e}.')
                 self.__generate(source)
-            elif arguments.g in Pgc.GROUP_TYPES:
-                js = Utility.make_json_extension(arguments.e)
-                wb = js.replace(Constants.JSON_EXTENSION, Constants.EXCEL_EXTENSION)
-                g_folder = arguments.g.split('/')[0]
-                wb_path = os.path.join(Constants.SCHEMA_ROOT, *Constants.PROPOSALS_FOLDER, g_folder, wb)
+            elif arguments.g in Constants.GROUP_TYPES and arguments.g not in Constants.NESTED_OPTIONS:
+                wb = f'{arguments.e}{Constants.EXCEL_EXTENSION}'
+                wb = f'{Constants.REF_DATA_SCHEMA_WORKBOOK_PREFIX}{wb}' \
+                    if arguments.g == Constants.REFERENCE_DATA_GROUP_TYPE else wb
+                wb_path = os.path.join(Constants.SCHEMA_ROOT, *Constants.PROPOSALS_FOLDER, arguments.g, wb)
                 self.__create_new(wb_path, arguments.g)
             else:
                 gt = arguments.g
@@ -116,14 +129,14 @@ class ProposalGenerator(object):
         os.makedirs(os.path.dirname(self.workbook_path), exist_ok=True)
         self.workbook.save()
 
-    def __setup_main_sheet(self, schema=None) -> openpyxl.workbook.workbook.Worksheet:
+    def __setup_main_sheet(self, schema=None) -> Worksheet:
         ws = self.workbook.add_main_sheet(self.entity_prp)
         self.__scan_properties(ws, schema)
         self.workbook.validation.hide()
         self.__set_auto_filters()
         return ws
 
-    def __setup_nested_sheet(self) -> openpyxl.workbook.workbook.Worksheet:
+    def __setup_nested_sheet(self) -> Worksheet:
         return self.workbook.add_nested_sheet(self.entity_prp)
 
     def __set_auto_filters(self):
@@ -162,7 +175,7 @@ class ProposalGenerator(object):
             for k, p in prp.items():
                 if isinstance(p, bool) and k == Constants.ADDITIONAL_PROPERTIES:
                     continue  # skip this, it will have been added in the Example column
-                record = self.__make_property_record(k, p, required)
+                record = self.__make_property_record_start(k, p, required)
                 self.workbook.add_record_to_sheet(ws, record, start_idx)
                 start_idx += 1
         return start_idx
@@ -179,7 +192,7 @@ class ProposalGenerator(object):
         for test in Pgc.ABSTRACTIONS:
             is_abstraction = is_abstraction or test in ref
         if not is_abstraction:
-            record = self.__make_property_record('allOf', schema, [])
+            record = self.__make_property_record_start('allOf', schema, [])
             self.workbook.add_record_to_sheet(ws, record, start_idx)
             start_idx += 1
         return start_idx
@@ -194,35 +207,40 @@ class ProposalGenerator(object):
                 Constants.TYPE) == Constants.OBJECT
         return result
 
-    def __make_property_record(self, name: str, prp: dict, required: list) -> dict:
+    def __make_property_record_start(self, name: str, prp: dict, required: list) -> dict:
         result = {Pgc.REC_NAM: name}
         if isinstance(prp, dict)  and 'oneOf' in prp:
             Logger.error_abort('Error: Proposals do not support "oneOf" JSON keywords. '
                                'Please edit JSON in Authoring manually.')
         else:
-            result[Pgc.REC_TIT] = prp.get(Constants.TITLE, '')
-            result[Pgc.REC_DSC] = prp.get(Constants.DESCRIPTION, '')
-            example = self.__prepare_example(prp)
-            result[Pgc.REC_EXA] = example
-            if 'enum' in prp:
-                result[Pgc.REC_EXA] = f"{Constants.ENUM}:{'|'.join(prp.get(Constants.ENUM, []))}"
-
-            result[Pgc.REC_ACT] = OsduProposalTemplate.NO_CHANGE  # this is default
-            self.__set_flags(name, required, prp, result)
-            self.__set_attribution_and_standard(prp, result)
-            is_const = self.__make_constant(prp, result)
-            if not is_const:
-                t = ''
-                if Constants.D_REF in prp or Constants.ALL_OF in prp:
-                    t = Constants.OBJECT  # default for $ref is object
-                result[Pgc.REC_TYP] = prp.get(Constants.TYPE, t)
-                result[Pgc.REC_TYP] = self.__get_dictionary_type(prp, result[Pgc.REC_TYP])
-                t = result[Pgc.REC_TYP]
-                if t == Constants.ARRAY:
-                    self.__make_array(prp, result, name)
-                else:
-                    self.__make_simple_property(prp, result)
+            self.__make_property_record(prp, result, name, required)
         return result
+
+    def __make_property_record(self, prp, result, name, required):
+        result[Pgc.REC_TIT] = prp.get(Constants.TITLE, '')
+        result[Pgc.REC_DSC] = prp.get(Constants.DESCRIPTION, '')
+        example = self.__prepare_example(prp)
+        result[Pgc.REC_EXA] = example
+        if 'enum' in prp:
+            result[Pgc.REC_EXA] = f"{Constants.ENUM}:{'|'.join(prp.get(Constants.ENUM, []))}"
+        result[Pgc.REC_ACT] = OsduProposalTemplate.NO_CHANGE  # this is default
+        self.__set_flags(name, required, prp, result)
+        self.__set_attribution_and_standard(prp, result)
+        is_const = self.__make_constant(prp, result)
+        if not is_const:
+            self.__make_non_const_property_record(prp, result, name)
+
+    def __make_non_const_property_record(self, prp, result, name):
+        t = ''
+        if Constants.D_REF in prp or Constants.ALL_OF in prp:
+            t = Constants.OBJECT  # default for $ref is object
+        result[Pgc.REC_TYP] = prp.get(Constants.TYPE, t)
+        result[Pgc.REC_TYP] = self.__get_dictionary_type(prp, result[Pgc.REC_TYP])
+        t = result[Pgc.REC_TYP]
+        if t == Constants.ARRAY:
+            self.__make_array(prp, result, name)
+        else:
+            self.__make_simple_property(prp, result)
 
     @staticmethod
     def __get_dictionary_type(schema: dict, default_type: str) -> str:
@@ -447,7 +465,8 @@ class ProposalGenerator(object):
         source = self.__adjust_sem_version_number_in_path(source)
         entity = os.path.basename(source).replace(Constants.JSON_EXTENSION, Constants.EXCEL_EXTENSION)
         self.folder = os.path.basename(os.path.dirname(source))
-        wb_path = os.path.join(Constants.SCHEMA_ROOT, *Constants.PROPOSALS_FOLDER, self.folder, entity)
+        fn = f'{Constants.REF_DATA_SCHEMA_WORKBOOK_PREFIX}{entity}' if self.folder == Constants.REFERENCE_DATA_GROUP_TYPE else entity
+        wb_path = os.path.join(Constants.SCHEMA_ROOT, *Constants.PROPOSALS_FOLDER, self.folder, fn)
         if os.path.isfile(wb_path):
             if self.overwrite:
                 print(f'Warning: overwrite existing {wb_path}')
@@ -463,7 +482,7 @@ class ProposalGenerator(object):
                 f"Incorrect entity.version structure {fn.replace(Constants.EXCEL_EXTENSION, '')}"
                 f" - it should be SomeEntity.2.3.4")
         version = '.'.join(parts[-3:])  # with xlsx extension
-        en = fn.replace(f'.{version}', '')
+        en = fn.replace(f'.{version}', '').replace(Constants.REF_DATA_SCHEMA_WORKBOOK_PREFIX, '')
         result = {
             Pgc.HDR_VER: version,
             Pgc.HDR_NAM: en,
@@ -604,10 +623,12 @@ class ProposalGenerator(object):
             Pgc.HDR_VER: '0.0.0' if parent_name == '' else parent_name,
         }
 
-    def __update_proposal(self, entity_name: str):
+    def __update_proposal(self, group_type: str, entity_name: str):
         if not entity_name:
             exit('Error: no proposal to update.')
-        proposal_source = Utility.get_proposal_path(entity_name, False)
+        et = entity_name if Constants.SEPARATOR_UNESCAPED in entity_name \
+            else f'{group_type}{Constants.SEPARATOR_UNESCAPED}{entity_name}'
+        proposal_source = Utility.get_proposal_path(et, False)
         if not proposal_source:
             exit('Error: no proposal to update.')
         schema_source = Utility.get_generated_path(entity_name, False)
@@ -638,7 +659,7 @@ class ProposalGenerator(object):
             self.workbook.add_virtual_properties_sheet(self.virtual_properties)
         wb.close()
 
-    def __update_sheet(self, sheet: openpyxl.workbook.workbook.Worksheet, sheet_name: str):
+    def __update_sheet(self, sheet: Worksheet, sheet_name: str):
         self.entity_prp = self.__extract_header_properties_from_sheet(sheet)
         if sheet_name == Pc.VIRTUAL_PROPERTIES_SHEET:
             self.workbook.add_virtual_properties_sheet(self.virtual_properties)
@@ -650,7 +671,7 @@ class ProposalGenerator(object):
         headers, properties, override = self.__extract_properties_from_sheet(sheet)
         self.__copy_sheet_values(ws, headers, properties, override)
 
-    def __copy_sheet_values(self, sheet: openpyxl.workbook.workbook.Worksheet, headers: dict, properties: list,
+    def __copy_sheet_values(self, sheet: Worksheet, headers: dict, properties: list,
                             override: bool):
         for start_idx, row in enumerate(properties):
             record = {col: row[col] for col in Pc.HDR_PRP if col in headers and col in row}
@@ -666,17 +687,13 @@ class ProposalGenerator(object):
         self.workbook.set_auto_filters_and_add_empty_records()
 
     @staticmethod
-    def __extract_header_properties_from_sheet(sheet: openpyxl.workbook.workbook.Worksheet) -> dict:
+    def __extract_header_properties_from_sheet(sheet: Worksheet) -> dict:
         result = {}
         headers = {}
         for row in sheet.iter_rows():
             row_no = row[0].row
             if row_no == Pc.HDR_OBJ_ROW:
-                for cell in row:
-                    if cell.value is not None:
-                        headers[cell.column] = cell.value
-                        if cell.value not in headers:
-                            headers[cell.value] = cell.column
+                ProposalGenerator.__read_sheet_header(row, headers)
             elif row_no == Pc.HDR_OBJ_ROW + 1:
                 for cell in row:
                     col = headers.get(cell.column)
@@ -689,37 +706,44 @@ class ProposalGenerator(object):
                 return result
         return result
 
-    def __extract_properties_from_sheet(self, sheet: openpyxl.workbook.workbook.Worksheet) -> Tuple[dict, list, bool]:
+    def __extract_properties_from_sheet(self, sheet: Worksheet) -> Tuple[dict, list, bool]:
         override = False
         rows = []
         headers = {}
         for row in sheet.iter_rows():
             row_no = row[0].row
             if row_no == Pc.HDR_PRP_ROW:
-                for cell in row:
-                    if cell.value is not None:
-                        headers[cell.column] = cell.value
-                        if cell.value not in headers:
-                            headers[cell.value] = cell.column
+                self.__read_sheet_header(row, headers)
             elif row_no > Pc.HDR_PRP_ROW:
-                result = {}
-                for cell in row:
-                    col = headers.get(cell.column)
-                    if col is not None and cell.value is not None:
-                        if col not in result:
-                            result[col] = cell.value
-                        elif result[col] != cell.value:
-                            result[cell.column] = cell.value
-                            override = True
-                            if self.no_override:
-                                action = 'Overrides removed'
-                            else:
-                                action = 'Overrides kept and highlighted.'
-                            Logger.log_error_or_warning(
-                                f'Warning: final values were overridden: {result[col]} -> {cell.value}. '
-                                f'Action: {action}'
-                            )
-
+                result, override = self.__read_and_detect_overrides_in_row(row, headers, override)
                 if result:
                     rows.append(result)
         return headers, rows, override
+
+    def __read_and_detect_overrides_in_row(self, row, headers, override) -> Tuple[dict, bool]:
+        result = {}
+        for cell in row:
+            col = headers.get(cell.column)
+            if col is not None and cell.value is not None:
+                if col not in result:
+                    result[col] = cell.value
+                elif result[col] != cell.value:
+                    result[cell.column] = cell.value
+                    override = True
+                    if self.no_override:
+                        action = 'Overrides removed'
+                    else:
+                        action = 'Overrides kept and highlighted.'
+                    Logger.log_error_or_warning(
+                        f'Warning: final values were overridden: {result[col]} -> {cell.value}. '
+                        f'Action: {action}'
+                    )
+        return result, override
+
+    @staticmethod
+    def __read_sheet_header(row, headers: dict):
+        for cell in row:
+            if cell.value is not None:
+                headers[cell.column] = cell.value
+                if cell.value not in headers:
+                    headers[cell.value] = cell.column

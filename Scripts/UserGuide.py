@@ -365,11 +365,15 @@ class GlossaryItem(object):
         if self.related_objects() is not None:
             md_links = []
             for item in self.related_objects().split():
-                entity = item.split(Constants.SEPARATOR_UNESCAPED)[-1]  # get the entity name, drop group-type
-                md = Glossary.MD_KIND_LOOKUP.entity_md.get(entity)
+                md = Glossary.MD_KIND_LOOKUP.entity_md.get(item)
                 if md is not None:
+                    parts = item.split(Constants.SEPARATOR_UNESCAPED)
+                    if parts[0] in Constants.NO_SYSTEM_PROPERTIES_GROUP_TYPES:
+                        name = parts[-1]
+                    else:
+                        name = item
                     rel_path = Utility.get_relative_path(md, os.path.dirname(Glossary.GLOSSARY_PATH))
-                    md_links.append(UsageGuide.MD_LINK.format(item, pathlib.Path(rel_path).as_posix()))
+                    md_links.append(UsageGuide.MD_LINK.format(name, pathlib.Path(rel_path).as_posix()))
             if md_links:
                 references.append(f"&rarr; _OSDU types/schemas:_ {', '.join(md_links)}")
         return '   <br>'.join(references) if references else None
@@ -407,7 +411,7 @@ class Glossary(object):
         terms = {}
         for glossary_item in self.glossary_items:
             if glossary_item.mapping_kind() == GlossaryItem.SYNONYM_KIND and \
-                    glossary_item.explanation() is not None:
+                        glossary_item.explanation() is not None:
                 items = terms.get(glossary_item.term(), [])
                 parts = []
                 if glossary_item.osdu_entities() is not None:
@@ -423,7 +427,7 @@ class Glossary(object):
         for term in sorted(terms, key=str.casefold):
             if term.upper()[0] != letter:
                 letter = term.upper()[0]
-                toc_line += ' ' + UsageGuide.MD_LINK.format(letter, f'#{letter.lower()}')
+                toc_line += f" {UsageGuide.MD_LINK.format(letter, f'#{letter.lower()}')}"
                 lines.extend(['', self.LINK_TO_INDEX, '', f'## {letter}', ''])
             indent = '  ' if len(terms[term]) > 1 else ''
             target = '-'.join(ValidateInternalLinks.clean_anchor(term).split())
@@ -497,7 +501,8 @@ class Glossary(object):
     def __entity_type_list(self) -> list:
         headers = ['Term', 'MappingKind', 'OSDU-Entities', 'Explanation', 'RelatedObjects', 'UsageGuideLinks']
         items = []
-        for key, js_path in Glossary.MD_KIND_LOOKUP.entity_json.items():
+        for entity_version, js_path in Glossary.MD_KIND_LOOKUP.entity_json.items():
+            key = entity_version.split(Constants.SEPARATOR_UNESCAPED)[-1]
             gt = os.path.basename(os.path.dirname(js_path))
             if key[-1:].isalpha() and gt in self.GROUP_TYPES:
                 schema = Utility.load_json(js_path)
@@ -508,7 +513,7 @@ class Glossary(object):
                     item = {headers[0]: term, headers[1]: 'Synonym',
                             headers[2]: f'OSDU entity type **{key}** in group-type {gt}',
                             headers[3]: f'Description: _{description.strip()}_',
-                            headers[4]: f'{gt}{Constants.SEPARATOR_UNESCAPED}{key}',
+                            headers[4]: f'{entity_version}',
                             headers[5]: None}
                     items.append(GlossaryItem(item, self.__usage_guide))
         return items
@@ -584,7 +589,7 @@ class ValidateInternalLinks(object):
             if line.startswith('#'):
                 anchor_str = self.clean_anchor(line)
                 parts = [t.lower() for t in anchor_str.split()]
-                anchor_str = '-'.join(parts)
+                anchor_str = '-'.join(parts).replace('--', '-')  # double -- are reduced to single -
             elif '<a name="' in line:  # hand-crafted anchors
                 anchor_str = line[line.index('<a name=') + 9:].split('"')[0]
             if anchor_str is not None:
@@ -592,7 +597,7 @@ class ValidateInternalLinks(object):
                 anchors.append(anchor_str)
                 self.anchors[md_path] = anchors
 
-    def validate(self):
+    def validate(self, mid):
         self.__reload()
         for md_path, out_specs in self.outgoings.items():
             for text, link in out_specs:

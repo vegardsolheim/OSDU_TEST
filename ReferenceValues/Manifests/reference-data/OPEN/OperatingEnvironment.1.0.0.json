@@ -1,0 +1,455 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--OperatingEnvironment:Onshore.Desert",
+      "kind": "osdu:wks:reference-data--OperatingEnvironment:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Onshore.Desert",
+        "Code": "Onshore.Desert",
+        "Description": "A barren landscape of very little precipitation and vegetation.",
+        "AttributionAuthority": "PPDM",
+        "Source": "Workbook Published/OperatingEnvironment.1.0.0.xlsx; commit SHA d14af85f.",
+        "CommitDate": "2022-01-30T16:04:24+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--OperatingEnvironment:Onshore.FlowingWater",
+      "kind": "osdu:wks:reference-data--OperatingEnvironment:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Onshore.Flowing Water",
+        "NameAlias": [
+          {
+            "AliasName": "River",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
+          },
+          {
+            "AliasName": "Creek",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
+          },
+          {
+            "AliasName": "Stream",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
+          }
+        ],
+        "Code": "Onshore.FlowingWater",
+        "Description": "A natural flowing watercourse.",
+        "AttributionAuthority": "PPDM",
+        "Source": "Workbook Published/OperatingEnvironment.1.0.0.xlsx; commit SHA d14af85f.",
+        "CommitDate": "2022-01-30T16:04:24+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--OperatingEnvironment:Onshore.Forest",
+      "kind": "osdu:wks:reference-data--OperatingEnvironment:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Onshore.Forest",
+        "NameAlias": [
+          {
+            "AliasName": "Jungle",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
+          },
+          {
+            "AliasName": "Rainforest",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
+          },
+          {
+            "AliasName": "Boreal",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
+          }
+        ],
+        "Code": "Onshore.Forest",
+        "Description": "A land area dominated by trees.",
+        "AttributionAuthority": "PPDM",
+        "Source": "Workbook Published/OperatingEnvironment.1.0.0.xlsx; commit SHA 95947839.",
+        "CommitDate": "2022-06-10T10:29:35+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--OperatingEnvironment:Onshore.Grassland",
+      "kind": "osdu:wks:reference-data--OperatingEnvironment:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Onshore.Grassland",
+        "NameAlias": [
+          {
+            "AliasName": "Prairie",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
+          },
+          {
+            "AliasName": "Savannah",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
+          },
+          {
+            "AliasName": "Steppe",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
+          }
+        ],
+        "Code": "Onshore.Grassland",
+        "AttributionAuthority": "PPDM",
+        "Source": "Workbook Published/OperatingEnvironment.1.0.0.xlsx; commit SHA 95947839.",
+        "CommitDate": "2022-06-10T10:29:35+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--OperatingEnvironment:Onshore.Lake",
+      "kind": "osdu:wks:reference-data--OperatingEnvironment:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Onshore.Lake",
+        "NameAlias": [
+          {
+            "AliasName": "Pond",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
+          }
+        ],
+        "Code": "Onshore.Lake",
+        "Description": "A basin of water surrounded by land.",
+        "AttributionAuthority": "PPDM",
+        "Source": "Workbook Published/OperatingEnvironment.1.0.0.xlsx; commit SHA d14af85f.",
+        "CommitDate": "2022-01-30T16:04:24+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--OperatingEnvironment:Onshore.Marsh",
+      "kind": "osdu:wks:reference-data--OperatingEnvironment:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Onshore.Marsh",
+        "NameAlias": [
+          {
+            "AliasName": "Bog",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
+          },
+          {
+            "AliasName": "Wetland",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
+          },
+          {
+            "AliasName": "Swamp",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
+          },
+          {
+            "AliasName": "Taiga",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
+          }
+        ],
+        "Code": "Onshore.Marsh",
+        "Description": "A wetland dominated by herbaceous plants.",
+        "AttributionAuthority": "PPDM",
+        "Source": "Workbook Published/OperatingEnvironment.1.0.0.xlsx; commit SHA 95947839.",
+        "CommitDate": "2022-06-10T10:29:35+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--OperatingEnvironment:Midshore",
+      "kind": "osdu:wks:reference-data--OperatingEnvironment:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Midshore",
+        "Code": "Midshore",
+        "Description": "A transitional marine environment.",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook Published/OperatingEnvironment.1.0.0.xlsx; commit SHA d14af85f.",
+        "CommitDate": "2022-01-30T16:04:24+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--OperatingEnvironment:Offshore",
+      "kind": "osdu:wks:reference-data--OperatingEnvironment:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Offshore",
+        "NameAlias": [
+          {
+            "AliasName": "Marine",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
+          }
+        ],
+        "Code": "Offshore",
+        "Description": "A marine area beyond the influence of the shore.",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook Published/OperatingEnvironment.1.0.0.xlsx; commit SHA d14af85f.",
+        "CommitDate": "2022-01-30T16:04:24+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--OperatingEnvironment:Onshore",
+      "kind": "osdu:wks:reference-data--OperatingEnvironment:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Onshore",
+        "NameAlias": [
+          {
+            "AliasName": "Land",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
+          }
+        ],
+        "Code": "Onshore",
+        "Description": "Any land area",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook Published/OperatingEnvironment.1.0.0.xlsx; commit SHA d14af85f.",
+        "CommitDate": "2022-01-30T16:04:24+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--OperatingEnvironment:Onshore.Permafrost",
+      "kind": "osdu:wks:reference-data--OperatingEnvironment:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Onshore.Permafrost",
+        "Code": "Onshore.Permafrost",
+        "Description": "An area where a thick subsurface layer of soil and other materials remains frozen all year.",
+        "AttributionAuthority": "PPDM",
+        "Source": "Workbook Published/OperatingEnvironment.1.0.0.xlsx; commit SHA d14af85f.",
+        "CommitDate": "2022-01-30T16:04:24+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--OperatingEnvironment:Midshore.Transition",
+      "kind": "osdu:wks:reference-data--OperatingEnvironment:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Midshore.Transition",
+        "NameAlias": [
+          {
+            "AliasName": "Tidal waters",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
+          },
+          {
+            "AliasName": "Delta",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
+          },
+          {
+            "AliasName": "Estuary",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
+          },
+          {
+            "AliasName": "shallow water",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
+          }
+        ],
+        "Code": "Midshore.Transition",
+        "AttributionAuthority": "PPDM",
+        "Source": "Workbook Published/OperatingEnvironment.1.0.0.xlsx; commit SHA 95947839.",
+        "CommitDate": "2022-06-10T10:29:35+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--OperatingEnvironment:Onshore.Tundra",
+      "kind": "osdu:wks:reference-data--OperatingEnvironment:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Onshore.Tundra",
+        "Code": "Onshore.Tundra",
+        "Description": "A region where tree growth is hindered by cold climate.",
+        "AttributionAuthority": "PPDM",
+        "Source": "Workbook Published/OperatingEnvironment.1.0.0.xlsx; commit SHA d14af85f.",
+        "CommitDate": "2022-01-30T16:04:24+01:00"
+      }
+    }
+  ]
+}
