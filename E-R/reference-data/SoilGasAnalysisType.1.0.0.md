@@ -9,7 +9,7 @@ Analytical method used by laboratory to complete soil gas analysis testing
 * Schema status: DEVELOPMENT
 * Governance Authorities: OSDU
 * Reference value type, governance model: LOCAL
-* Link to &rarr; [Proposal workbook SoilGasAnalysisType.1.0.0.xlsx](../../Proposals/reference-data/SoilGasAnalysisType.1.0.0.xlsx) — (the link is only navigable in the Member GitLab)
+* Link to &rarr; [Proposal workbook SoilGasAnalysisType.1.0.0.xlsx](../../Proposals/reference-data/schema-SoilGasAnalysisType.1.0.0.xlsx) — (the link is only navigable in the Member GitLab)
 * Link to &rarr; [Authoring Schema SoilGasAnalysisType.1.0.0.json](../../Authoring/reference-data/SoilGasAnalysisType.1.0.0.json)
 * Link to &rarr; [Generated Schema SoilGasAnalysisType.1.0.0.json](../../Generated/reference-data/SoilGasAnalysisType.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource SoilGasAnalysisType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//reference-data/SoilGasAnalysisType.1.0.0.json)

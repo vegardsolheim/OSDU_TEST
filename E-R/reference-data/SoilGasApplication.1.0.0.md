@@ -9,7 +9,7 @@ The soil gas application or situational setting that the data is being used for 
 * Schema status: DEVELOPMENT
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Link to &rarr; [Proposal workbook SoilGasApplication.1.0.0.xlsx](../../Proposals/reference-data/SoilGasApplication.1.0.0.xlsx) — (the link is only navigable in the Member GitLab)
+* Link to &rarr; [Proposal workbook SoilGasApplication.1.0.0.xlsx](../../Proposals/reference-data/schema-SoilGasApplication.1.0.0.xlsx) — (the link is only navigable in the Member GitLab)
 * Link to &rarr; [Authoring Schema SoilGasApplication.1.0.0.json](../../Authoring/reference-data/SoilGasApplication.1.0.0.json)
 * Link to &rarr; [Generated Schema SoilGasApplication.1.0.0.json](../../Generated/reference-data/SoilGasApplication.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource SoilGasApplication.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//reference-data/SoilGasApplication.1.0.0.json)
