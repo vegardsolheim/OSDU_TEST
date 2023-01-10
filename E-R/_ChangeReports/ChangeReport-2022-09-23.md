@@ -163,7 +163,7 @@
 |&rarr; [`osdu:wks:master-data--ModelFeature:1.0.0`](../master-data/ModelFeature.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--OperationsReport:1.0.0`](../master-data/OperationsReport.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--OperationsReport:1.1.0`](../master-data/OperationsReport.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
-|&rarr; [`osdu:wks:master-data--OperationsReport:1.2.0`](../master-data/OperationsReport.1.2.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
+|&rarr; [`osdu:wks:master-data--OperationsReport:1.2.0`](../master-data/OperationsReport.1.2.0.md)|**New schema**; Conformal with semantic versioning; patched WavePeriod format in v0.18.1|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--Organisation:1.0.0`](../master-data/Organisation.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--Organisation:1.1.0`](../master-data/Organisation.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--PerforationInterval:1.0.0`](../master-data/PerforationInterval.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
@@ -617,7 +617,7 @@
 |&rarr; [`osdu:wks:AbstractWellboreDrillingReason:1.1.0`](../abstract/AbstractWellboreDrillingReason.1.1.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:master-data--ConnectedSourceDataJob:1.2.0`](../master-data/ConnectedSourceDataJob.1.2.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:master-data--HoleSection:1.1.0`](../master-data/HoleSection.1.1.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
-|&rarr; [`osdu:wks:master-data--OperationsReport:1.2.0`](../master-data/OperationsReport.1.2.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
+|&rarr; [`osdu:wks:master-data--OperationsReport:1.2.0`](../master-data/OperationsReport.1.2.0.md)|**New schema**; Conformal with semantic versioning; patched WavePeriod format in v0.18.1|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--PlannedCementJob:1.1.0`](../master-data/PlannedCementJob.1.1.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:master-data--Rig:1.1.0`](../master-data/Rig.1.1.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:master-data--StorageFacility:1.1.0`](../master-data/StorageFacility.1.1.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|

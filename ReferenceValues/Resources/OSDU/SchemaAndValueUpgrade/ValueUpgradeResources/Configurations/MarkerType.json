@@ -1,0 +1,17 @@
+{
+  "{{NAMESPACE}}:reference-data--MarkerType:BioStratigraphy:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--MarkerType:Biostratigraphy:"
+  },
+  "{{NAMESPACE}}:reference-data--MarkerType:ChronoStratigraphy:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--MarkerType:Chronostratigraphy:"
+  },
+  "{{NAMESPACE}}:reference-data--MarkerType:LithoStratigraphy:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--MarkerType:Lithostratigraphy:"
+  },
+  "{{NAMESPACE}}:reference-data--MarkerType:MagnetoStratigraphy:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--MarkerType:Magnetostratigraphy:"
+  },
+  "{{NAMESPACE}}:reference-data--MarkerType:Seismic:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--MarkerType:SequenceStratigraphy:"
+  }
+}

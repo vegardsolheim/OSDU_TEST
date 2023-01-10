@@ -29,7 +29,7 @@ class MigrationGuideInventory(object):
         self.mds = files
         for file in files:
             kinds = self.__get_readme_referenced_kinds(file)
-            self.__add_to_readme_to_dictionary(kinds, file)
+            self.__add_to_readme_to_dictionary_if_needed(kinds, file)
         MigrationGuideInventory.INVENTORY = self.kinds
 
     @staticmethod
@@ -70,16 +70,27 @@ class MigrationGuideInventory(object):
             content = f.read()
         for line in content.split('\n'):
             if to_kind := MigrationGuideInventory.__extract_kind_from_md_header(line, name, os.path.basename(md_path)):
-                from_kind = MigrationGuideInventory.__kind_from_md_path(md_path)
+                from_kind = MigrationGuideInventory.__kind_from_md_path(md_path, to_kind)
                 return {MigrationGuideInventory.FROM_SCHEMA: from_kind,
                         MigrationGuideInventory.TO_SCHEMA: to_kind,
                         MigrationGuideInventory.MIGRATION_MD: md_path}
         return {}
 
     @staticmethod
-    def __kind_from_md_path(path: str) -> str:
-        entity = os.path.splitext(os.path.basename(path))[0]
-        return EntityDependencies.ENTITY_DEPENDENCIES[entity].get(Constants.SYS_KIND)
+    def __kind_wo_version(kind: str) -> str:
+        parts = kind.split(':')
+        return ':'.join(parts[:3]) if len(parts) == 4 else ''
+
+    @staticmethod
+    def __kind_from_md_path(path: str, to_kind: str) -> Union[str, None]:
+        kind_wo_version = MigrationGuideInventory.__kind_wo_version(to_kind)
+        if candidates := EntityDependencies.entity_keys_given_files_name(path):
+            for candidate in candidates:
+                c_kind = EntityDependencies.ENTITY_DEPENDENCIES[candidate].get(Constants.SYS_KIND)
+                c_kind_wo_version = MigrationGuideInventory.__kind_wo_version(c_kind)
+                if c_kind_wo_version == kind_wo_version:
+                    return c_kind
+        return None
 
     @staticmethod
     def __extract_kind_from_md_header(line: str, name_to_search: str, md_file: str) -> Union[str, None]:
@@ -98,23 +109,23 @@ class MigrationGuideInventory(object):
                                                     f'{name_to_search} not in "{word}"; file name: {md_file}')
         return None
 
-    def __add_to_readme_to_dictionary(self, kinds_n_md: Union[dict, None], md: str):
-        if kinds_n_md and md:
-            fr_kind = kinds_n_md.get(self.FROM_SCHEMA)
-            to_kind = kinds_n_md.get(self.TO_SCHEMA)
-            if fr_kind and to_kind and fr_kind == to_kind:
-                lst = self.kinds.get(fr_kind, [])
-                lst.append(kinds_n_md)
-                self.kinds[fr_kind] = lst
-                return
-            if fr_kind:
-                lst = self.kinds.get(fr_kind, [])
-                lst.append(kinds_n_md)
-                self.kinds[fr_kind] = lst
-            if to_kind:
-                lst = self.kinds.get(to_kind, [])
-                lst.append(kinds_n_md)
-                self.kinds[to_kind] = lst
+    def __add_to_readme_to_dictionary_if_needed(self, kinds_n_md: Union[dict, None], md: str):
+        if not kinds_n_md or not md:
+            return
+        fr_kind = kinds_n_md.get(self.FROM_SCHEMA)
+        to_kind = kinds_n_md.get(self.TO_SCHEMA)
+        if fr_kind and to_kind and fr_kind == to_kind:
+            self.__add_to_readme_to_dictionary(fr_kind, kinds_n_md)
+            return
+        if fr_kind:
+            self.__add_to_readme_to_dictionary(fr_kind, kinds_n_md)
+        if to_kind:
+            self.__add_to_readme_to_dictionary(to_kind, kinds_n_md)
+
+    def __add_to_readme_to_dictionary(self, to_kind: str, kinds_n_md: Union[dict, None]):
+        lst = self.kinds.get(to_kind, [])
+        lst.append(kinds_n_md)
+        self.kinds[to_kind] = lst
 
     @staticmethod
     def __milestone_from_md(path: str) -> int:

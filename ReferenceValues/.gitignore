@@ -1,0 +1,16 @@
+# Python virtualenv
+/venv/
+
+/ReferenceValues/CompareToArea/
+/ReferenceValues/Compare.py
+.sha.dictionary.json
+
+# Excel opened spreadsheet temporary files
+~$*
+
+# Spelling mistakes?
+/ReferenceValues/Resources/osdu-spelling-error-report.txt
+/ReferenceValues/Resources/osdu-spelling.new.dictionary
+
+# local cache for http reponses
+/ReferenceValues/Resources/IOGP/.http_cache/

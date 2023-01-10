@@ -11,22 +11,24 @@ from Scripts.Logger import Logger
 
 
 class SchemaServiceBootstrapper(object):
-    TARGET_FOLDERS = ['SchemaServiceBootstrap', 'shared-schemas', 'osdu']
+    TARGET_FOLDERS = ['SchemaRegistrationResources', 'shared-schemas', 'osdu']
     OSDU_WKS = 'osdu:wks:'
-    SKIP = ['AbstractSystemProperties.1.0.0.json', 'SchemaStatus.json', 'Proposal_Template.1.0.0.json']
+    SKIP = ['abstract--AbstractSystemProperties.1.0.0.json', 'AbstractSystemProperties.1.0.0.json',
+            'SchemaStatus.json', 'Proposal_Template.1.0.0.json']
 
-    def __init__(self):
-        parser = argparse.ArgumentParser(
-            description="Given the generated schemas, create bootstrap records for the Schema Service.")
-        parser.add_argument('-a', type=str,
-                            help='The schema authority or data-partition, which becomes the first part of the kind.'
-                                 ' no argument: {{schema-authority}} as variable',
-                            default='{{schema-authority}}')
-        parser.add_argument('-l', type=str,
-                            help='The name of the load_sequence file version (default 1.0.0)',
-                            default='1.0.0')
+    def __init__(self, arguments=None):
+        if arguments is None:
+            parser = argparse.ArgumentParser(
+                description="Given the generated schemas, create bootstrap records for the Schema Service.")
+            parser.add_argument('-a', type=str,
+                                help='The schema authority or data-partition, which becomes the first part of the kind.'
+                                     ' no argument: {{schema-authority}} as variable',
+                                default='{{schema-authority}}')
+            parser.add_argument('-l', type=str,
+                                help='The name of the load_sequence file version (default 1.0.0)',
+                                default='1.0.0')
 
-        arguments = parser.parse_args()
+            arguments = parser.parse_args()
         SchemaInfo.reset()
         SchemaInfo.set_schema_authority(arguments.a)
         self.custom_wks = f'{arguments.a}:wks:'
@@ -36,6 +38,7 @@ class SchemaServiceBootstrapper(object):
         dp = os.path.join(Constants.SCHEMA_ROOT, *Constants.ER_FOLDER, Constants.DEPENDENCIES)
         self.dependencies = Utility.load_json(dp)
 
+        Logger.stage_info_push('Creating Schema Bootstrap Registration Resources')
         paths = Utility.find_files(Constants.GENERATED_FOLDER, Constants.SCHEMA_ROOT)  # all .json
         for path in paths:
             if self.__do_not_skip_me(os.path.basename(path)):
@@ -43,8 +46,14 @@ class SchemaServiceBootstrapper(object):
                 self.__swap_file_reference_with_kind(schema)
                 schema_info = self.__make_schema_info(schema)
                 self.__save_bootstrap_file(schema_info, schema, path)
+        Logger.stage_info_pop()
         self.__build_dependency_list()
         Logger.report(False)
+
+    @staticmethod
+    def external_arguments() -> argparse.Namespace:
+        controls = {'a': '{{schema-authority}}', 'l': '1.0.0'}
+        return argparse.Namespace(**controls)
 
     def __make_schema_info(self, schema: dict) -> dict:
         kind = schema.get(Constants.X_SCHEMA_SOURCE)
@@ -55,15 +64,18 @@ class SchemaServiceBootstrapper(object):
         return SchemaInfo(kind).get_info()
 
     def __build_dependency_list(self):
+        Logger.stage_info_push('Compute Registration Sequence')
         done = []
         for key, dep_info in self.dependencies.items():
             if '*' not in key:  # no wildcard abstract types
                 self.__insert_one_schema(dep_info, key, done)
-        done = self.__reverse_order_incremental_schemas(done)
+        done = self.__restore_old_order(done)
         done = self.__re_order_dependencies(done)
+        done = self.__reverse_order_incremental_schemas(done)
         self.__validate_incremental_sequence(done)
         load_sequence = self.__make_load_sequence(done)
         Utility.save_json(load_sequence, self.load_seq_path)
+        Logger.stage_info_pop()
 
     @staticmethod
     def __validate_incremental_sequence(sequence: list):
@@ -74,10 +86,10 @@ class SchemaServiceBootstrapper(object):
                 for i in range(1, len(value)):
                     i1 = value[i - 1]
                     i2 = value[i]
-                    cmp = SemanticVersionComparison.compare(i1, i2)
-                    if cmp <= 0:
+                    compare = SemanticVersionComparison.compare(i1, i2)
+                    if compare <= 0:
                         Logger.log_error_or_warning(f"Error: higher incremental versions should go first {i1}, {i2}")
-                    ok = ok and cmp > 0
+                    ok = ok and compare > 0
 
     @staticmethod
     def __reverse_order_incremental_schemas(sequence: list) -> list:
@@ -104,13 +116,15 @@ class SchemaServiceBootstrapper(object):
 
     @staticmethod
     def __insert_one_schema(dep_info: dict, key: str, done: list):
-        idx = done.index(key) if key in done else len(done)
+        etv = SchemaServiceBootstrapper.__make_entity_type_name_version(key)
+        idx = done.index(etv) if etv in done else len(done)
         for dep in dep_info["dependencies"]:
-            if dep not in done or SchemaServiceBootstrapper.__do_not_skip_me(dep):
-                done.insert(idx, dep)
+            d_etv = SchemaServiceBootstrapper.__make_entity_type_name_version(dep)
+            if d_etv not in done and SchemaServiceBootstrapper.__do_not_skip_me(d_etv):
+                done.insert(idx, d_etv)
                 idx = idx + 1
-        if key not in done:
-            done.append(key)
+        if etv not in done:
+            done.append(etv)
 
     @staticmethod
     def __do_not_skip_me(file_name_wo_ext: str) -> bool:
@@ -120,12 +134,12 @@ class SchemaServiceBootstrapper(object):
             fn = file_name_wo_ext + Constants.JSON_EXTENSION
         return fn not in SchemaServiceBootstrapper.SKIP
 
-    def __make_load_sequence(self, file_names: list) -> list:
+    def __make_load_sequence(self, entity_type_name_versions: list) -> list:
         top = os.path.join(Constants.SCHEMA_ROOT, SchemaServiceBootstrapper.TARGET_FOLDERS[0])
         ext = Constants.JSON_EXTENSION
         load_sequence = []
         ftp = self.__file_to_path()
-        for file_name in file_names:
+        for file_name in entity_type_name_versions:
             if self.__do_not_skip_me(file_name):
                 path = ftp.get(file_name + ext)
                 schema = Utility.load_json(path)
@@ -142,13 +156,15 @@ class SchemaServiceBootstrapper(object):
             swap = False
             give_up += 1
             for i, key in enumerate(done):
-                dep_info = self.dependencies.get(key)
+                etv = SchemaServiceBootstrapper.__make_entity_type_name_version(key)
+                dep_info = self.dependencies.get(etv)
                 for dep in dep_info["dependencies"]:
-                    if dep not in done[:i]:
-                        n_done.append(dep)
+                    d_etv = SchemaServiceBootstrapper.__make_entity_type_name_version(dep)
+                    if d_etv not in done[:i]:
+                        n_done.append(d_etv)
                         swap = True
-                if key not in n_done:
-                    n_done.append(key)
+                if etv not in n_done:
+                    n_done.append(etv)
             done = n_done
             n_done = []
         if give_up >= 5:
@@ -161,7 +177,9 @@ class SchemaServiceBootstrapper(object):
         paths = Utility.find_files(SchemaServiceBootstrapper.TARGET_FOLDERS, Constants.SCHEMA_ROOT)  # all load files
         for path in paths:
             file_name = os.path.basename(path)
-            file_to_path[file_name] = path
+            gt = os.path.basename(os.path.dirname(path))
+            etv = f'{gt}{Constants.SEPARATOR_UNESCAPED}{file_name}'
+            file_to_path[etv] = path
         return file_to_path
 
     @staticmethod
@@ -177,7 +195,8 @@ class SchemaServiceBootstrapper(object):
     def __swap_file_reference_with_kind(self, schema: dict):
         for key, value in schema.items():
             if key == Constants.D_REF and Constants.HASH_DEFINITIONS not in value:
-                dep = self.dependencies.get(value.split('/')[-1].replace(Constants.JSON_EXTENSION, ''))
+                etv = self.__make_entity_type_name_version(value)
+                dep = self.dependencies.get(etv)
                 assert (dep is not None)
                 kind = dep.get(Constants.SYS_KIND)
                 assert (kind is not None)
@@ -194,3 +213,26 @@ class SchemaServiceBootstrapper(object):
                 self.__swap_file_reference_with_kind(item)
             elif isinstance(item, list):
                 self.__swap_file_reference_with_kind_in_list(item)
+
+    @staticmethod
+    def __make_entity_type_name_version(file_reference: str) -> str:
+        if Constants.SEPARATOR_UNESCAPED in file_reference:
+            return file_reference  # this is not a file reference
+        fn = file_reference.split('/')[-1].replace(Constants.JSON_EXTENSION, '')
+        gt = Constants.MANIFEST if fn.startswith(Constants.GENERIC) else Constants.ABSTRACT
+        return f'{gt}{Constants.SEPARATOR_UNESCAPED}{fn}'
+
+    @staticmethod
+    def __restore_old_order(new_order: list[str]) -> list[str]:
+        old_order = []
+        etv_dict = {}
+        for etv in new_order:
+            key = etv.split(Constants.SEPARATOR_UNESCAPED)[-1]
+            etv_s = etv_dict.get(key, [])
+            etv_s.append(etv)
+            etv_dict[key] = etv_s
+        for key in sorted(etv_dict.keys()):
+            etv_s = etv_dict[key]
+            old_order.extend(etv_s)
+        return old_order
+

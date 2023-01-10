@@ -1,9 +1,10 @@
 <a name="TOC"></a>
+
 ### Table of Contents
 
 [[_TOC_]]
 
-# SeismicEnergySourceType 
+# SeismicEnergySourceType
 Seismic energy source, such as Airgun, Vibroseis,  Dynamite, Watergun.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--SeismicEnergySourceType:1.0.0`
 * Schema status: PUBLISHED
@@ -15,9 +16,9 @@ Seismic energy source, such as Airgun, Vibroseis,  Dynamite, Watergun.
 * Link to &rarr; [Generated Schema SeismicEnergySourceType.1.0.0.json](../../Generated/reference-data/SeismicEnergySourceType.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource SeismicEnergySourceType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//reference-data/SeismicEnergySourceType.1.0.0.json)
 * Link to &rarr; [Example Record SeismicEnergySourceType.1.0.0.json](../../Examples/reference-data/SeismicEnergySourceType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
- 
+
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
+
 
 # E-R Diagrams SeismicEnergySourceType
 
@@ -26,30 +27,30 @@ Seismic energy source, such as Airgun, Vibroseis,  Dynamite, Watergun.
 
 ![SeismicEnergySourceType](../_diagrams/reference-data/SeismicEnergySourceType.1.0.0.png)
 
- 
+
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
+
 
 ## SeismicEnergySourceType Referenced by other Entities
 
 ![SeismicEnergySourceType](../_diagrams/reference-data/SeismicEnergySourceType.1.0.0.ref.png)
 
- 
+
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
+
 
 ## Legend
 
 ![Legend](../_diagrams/Legend.png)
 
- 
+
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
+
 
 # SeismicEnergySourceType Properties
 
 ## 1. Table of SeismicEnergySourceType System Properties (Version 1.0.0)
- 
+
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |id| |string|optional|Entity ID|Previously called ResourceID or SRN which identifies this OSDU resource object without version.|<code>^[\w\-\.]+:reference-data\-\-SeismicEnergySourceType:[\w\-\.\:\%]+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--SeismicEnergySourceType:6def0a20-ba2a-5690-9bca-be5e5540002c|
@@ -71,18 +72,18 @@ Seismic energy source, such as Airgun, Vibroseis,  Dynamite, Watergun.
 |_ancestry_|_[AbstractLegalParentList.1.0.0](../abstract/AbstractLegalParentList.1.0.0.md)_|_object_|_optional_|_Parent List_|_The links to data, which constitute the inputs, from which this record instance is derived. Fragment Description: A list of entity id:version references to record instances recorded in the data platform, from which the current record is derived and from which the legal tags must be derived. This structure is included by the SystemProperties "ancestry", which is part of all OSDU records. Not extensible._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |ancestry.parents[]|[AbstractLegalParentList.1.0.0](../abstract/AbstractLegalParentList.1.0.0.md)|string|optional|Parents|An array of none, one or many entity references of 'direct parents' in the data platform, which mark the current record as a derivative. In contrast to other relationships, the source record version is required. During record creation or update the ancestry.parents[] relationships are used to collect the legal tags from the sources and aggregate them in the legal.legaltags[] array. As a consequence, should e.g., one or more of the legal tags of the source data expire, the access to the derivatives is also terminated. For details, see ComplianceService tutorial, 'Creating derivative Records'.|<code>^[\w\-\.]+:[\w\-\.]+:[\w\-\.\:\%]+:[0-9]+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|[]|
 |_meta[]_|_[AbstractMetaItem.1.0.0](../abstract/AbstractMetaItem.1.0.0.md) (nested structure, follow link for details)_|_object_|_optional_|_Frame of Reference Meta Data Item_|_The Frame of Reference meta data section linking the named properties to self-contained definitions. Fragment Description: A meta data item, which allows the association of named properties or property values to a Unit/Measurement/CRS/Azimuth/Time context._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
- 
+
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
+
 
 ## 2. Table of SeismicEnergySourceType Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_|_[AbstractCommonResources.1.0.0](../abstract/AbstractCommonResources.1.0.0.md) (nested structure, follow link for details)_|_object_|_optional_|_OSDU Common Resources_|_Common resources to be injected at root 'data' level for every entity, which is persistable in Storage. The insertion is performed by the OsduSchemaComposer script._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
- 
+
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
+
 
 ## 3. Table of SeismicEnergySourceType Data Properties, Section AbstractReferenceType
 
@@ -93,7 +94,7 @@ Seismic energy source, such as Airgun, Vibroseis,  Dynamite, Watergun.
 |_data.NameAlias[]_|_[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)_|_object_|_optional_|_AbstractAliasNames_|_Alternative names, including historical, by which this entity instance is/has been known. Fragment Description: A list of alternative names for an object.  The preferred name is in a separate, scalar property.  It may or may not be repeated in the alias list, though a best practice is to include it if the list is present, but to omit the list if there are no other names.  Note that the abstract entity is an array so the $ref to it is a simple property reference._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_nested_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.NameAlias[].AliasName|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)|string|optional|Alias Name|Alternative Name value of defined name type for an object.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.NameAlias[].AliasNameTypeID &rarr; [AliasNameType](AliasNameType.1.0.0.md)|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)|string|optional|Alias Name Type Id|A classification of alias names such as by role played or type of source, such as regulatory name, regulatory code, company code, international standard name, etc.|<code>^[\w\-\.]+:reference-data\-\-AliasNameType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [AliasNameType](AliasNameType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.NameAlias[].DefinitionOrganisationID|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)|string|optional|Definition Organisation Id|The StandardsOrganisation (reference-data) or Organisation (master-data) that provided the name (the source).|<code>^[\w\-\.]+:(reference-data\-\-StandardsOrganisation&#124;master-data\-\-Organisation):[\w\-\.\:\%]+:[0-9]*$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.NameAlias[].DefinitionOrganisationID &rarr; [StandardsOrganisation](StandardsOrganisation.1.0.0.md) &rarr; [Organisation](../master-data/Organisation.1.1.0.md)|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)|string|optional|Definition Organisation Id|The StandardsOrganisation (reference-data) or Organisation (master-data) that provided the name (the source).|<code>^[\w\-\.]+:(reference-data\-\-StandardsOrganisation&#124;master-data\-\-Organisation):[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [StandardsOrganisation](StandardsOrganisation.1.0.0.md) &rarr; [Organisation](../master-data/Organisation.1.1.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.NameAlias[].EffectiveDateTime|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)|string|optional|Effective Date Time|The date and time when an alias name becomes effective.|(No pattern)|date-time|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.NameAlias[].TerminationDateTime|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)|string|optional|Termination Date Time|The data and time when an alias name is no longer in effect.|(No pattern)|date-time|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.ID|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|External Identifier|Native identifier from a Master Data Management System or other trusted source external to OSDU - stored here in order to allow for multi-system connection and synchronization. If used, the "Source" property should identify that source system.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -104,37 +105,56 @@ Seismic energy source, such as Airgun, Vibroseis,  Dynamite, Watergun.
 |data.AttributionPublication|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Publication|Name, URL, or other identifier of the publication, or repository, of the attribution source organisation from which the entity value is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Revision|The distinct instance of the attribution publication, by version number, sequence number, date of publication, etc., that was used for the entity value.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.CommitDate|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Commit Date|For reference values published and governed by OSDU: The date and time the record was committed into the OSDU member GitLab reference-values repository. The sole purpose of this date is to optimise the OSDU milestone upgrades. It allows the upgrade code to figure out whether or not the record must be PUT into reference value storage.|(No pattern)|date-time|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|2021-02-08T21:36:40-05:00|
- 
+
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
+
 
 ## 4. Table of SeismicEnergySourceType Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
- 
+
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
 
-# Reference Values for SeismicEnergySourceType.1.0.0
 
+# Reference Values for SeismicEnergySourceType.1.0.1
+
+* **Note:** The example records refer to a newer schema version SeismicEnergySourceType.1.0.1.
 * Status: Published
-* Governance: LOCAL
-* The table below shows all 4 values in the reference-values repository's manifest.
+* Governance: OPEN
+* The table below shows all 23 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [SeismicEnergySourceType](../../ReferenceValues/Manifests/reference-data/OPEN/SeismicEnergySourceType.1.0.1.json).
+
+|`id` with prefix `namespace:reference-data--SeismicEnergySourceType:`|Code|Name|Alias|Description|AttributionAuthority|AttributionPublication|Source|CommitDate|NameAlias|InactiveIndicator|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|AirGun.Cage|AirGun.Cage|Air gun.Cage|-|An air gun in a perforated steel cage to reduce the bubble effect.|PPDM Members|https://wiki.seg.org/wiki/Dictionary:Cage|Workbook Published/SeismicEnergySourceType.1.0.1.xlsx; commit SHA 02e50c4f.|2022-10-07T13:54:57+02:00|-|-|
+|AirGun.GasGun|AirGun.GasGun|Air gun.Gas gun|-|A seismic energy source in which a mixture of propane or butane with oxygen or air is exploded under the water.|PPDM Members|https://wiki.seg.org/wiki/Dictionary:Gas_exploder|Workbook Published/SeismicEnergySourceType.1.0.1.xlsx; commit SHA 02e50c4f.|2022-10-07T13:54:57+02:00|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Gas&nbsp;Exploder",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:IndustryName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|-|
+|AirGun.MiniShallowAirGun|AirGun.MiniShallowAirGun|Air gun.Mini-shallow air gun|-|An air gun designed for shallow exploration.|PPDM Members|-|Workbook Published/SeismicEnergySourceType.1.0.1.xlsx; commit SHA 02e50c4f.|2022-10-07T13:54:57+02:00|-|-|
+|AirGun|AirGun|Air gun|-|Compressed air is released from a chamber towed by a ship. Originally developed by Bolt Technology.|OSDU|https://wiki.seg.org/wiki/Air_Gun|Workbook Published/SeismicEnergySourceType.1.0.1.xlsx; commit SHA 02e50c4f.|2022-10-07T13:54:57+02:00|-|-|
+|Airgun|~~Airgun~~|~~Air gun~~|~~-~~|~~DEPRECATED: Please use Code=&quot;AirGun&quot; with Name=&quot;AirGun&quot; instead. Compressed air is released from a chamber towed by a ship. Originally developed by Bolt Technology.~~|~~OSDU~~|~~-~~|~~Workbook Published/SeismicEnergySourceType.1.0.1.xlsx; commit SHA 02e50c4f.~~|~~2022-10-07T13:54:57+02:00~~|~~-~~|~~True~~|
+|Dynamite|~~Dynamite~~|~~Dynamite~~|~~-~~|~~DEPRECATED: Please use Code=&quot;Explosion.Dynamite&quot; with Name=&quot;Explosion.Dynamite&quot; instead. A high energy chemical explosive.~~|~~OSDU~~|~~-~~|~~Workbook Published/SeismicEnergySourceType.1.0.1.xlsx; commit SHA 02e50c4f.~~|~~2022-10-07T13:54:57+02:00~~|~~-~~|~~True~~|
+|Explosion.Cord|Explosion.Cord|Explosion.Cord|-|An explosive rope. A detonation at one end starts an explosion wave traveling down the cord, detonating other explosives that may be attached to the cord.|PPDM Members|https://wiki.seg.org/wiki/Dictionary:Detonating_cord|Workbook Published/SeismicEnergySourceType.1.0.1.xlsx; commit SHA 02e50c4f.|2022-10-07T13:54:57+02:00|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Detonating&nbsp;Cord",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:IndustryName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|-|
+|Explosion.Dynamite|Explosion.Dynamite|Explosion.Dynamite|-|A high energy chemical explosive.|PPDM Members|-|Workbook Published/SeismicEnergySourceType.1.0.1.xlsx; commit SHA 02e50c4f.|2022-10-07T13:54:57+02:00|-|-|
+|Explosion|Explosion|Explosion|-|-|-|-|Workbook Published/SeismicEnergySourceType.1.0.1.xlsx; commit SHA 02e50c4f.|2022-10-07T13:54:57+02:00|-|-|
+|Implosion.WaterGun|Implosion.WaterGun|Implosion.Water gun|-|A seismic source that propels a slug of water into the water mass, producing an implosive effect.|PPDM Members|https://wiki.seg.org/wiki/Dictionary:Watergun|Workbook Published/SeismicEnergySourceType.1.0.1.xlsx; commit SHA 02e50c4f.|2022-10-07T13:54:57+02:00|-|-|
+|Implosion|Implosion|Implosion|-|-|-|-|Workbook Published/SeismicEnergySourceType.1.0.1.xlsx; commit SHA 02e50c4f.|2022-10-07T13:54:57+02:00|-|-|
+|PlasmaSound.Sparker|PlasmaSound.Sparker|Plasma sound.Sparker|-|The discharge between two electrodes in salt water generates heat to vaporize the water (to plasma) which then condenses to create an implosion.|PPDM Members|https://wiki.seg.org/wiki/Dictionary:Sparker|Workbook Published/SeismicEnergySourceType.1.0.1.xlsx; commit SHA 02e50c4f.|2022-10-07T13:54:57+02:00|-|-|
+|PlasmaSound|PlasmaSound|Plasma Sound|-|-|-|-|Workbook Published/SeismicEnergySourceType.1.0.1.xlsx; commit SHA 02e50c4f.|2022-10-07T13:54:57+02:00|-|-|
+|Vibrator.Electromagnetic|Vibrator.Electromagnetic|Vibrator.Electromagnetic|-|Vibrations are created by a electromagnetic linear motor.|PPDM Members|https://seismic-mechatronics.com/seismic-sources/|Workbook Published/SeismicEnergySourceType.1.0.1.xlsx; commit SHA 02e50c4f.|2022-10-07T13:54:57+02:00|-|-|
+|Vibrator.Electromechanical|Vibrator.Electromechanical|Vibrator.Electromechanical|-|Vibrations are created by a electromechanical device.|PPDM Members|https://seismic-mechatronics.com/seismic-sources/|Workbook Published/SeismicEnergySourceType.1.0.1.xlsx; commit SHA 02e50c4f.|2022-10-07T13:54:57+02:00|-|-|
+|Vibrator.Vibroseis|Vibrator.Vibroseis|Vibrator.Vibroseis|-|A seismic method in which a vibrator is used as an energy source to generate a controlled wave train. Developed by Conoco, but the term Vibroseis is no longer a trademark.|PPDM Members|https://wiki.seg.org/wiki/Dictionary:Vibroseis_or_vibroseis|Workbook Published/SeismicEnergySourceType.1.0.1.xlsx; commit SHA 02e50c4f.|2022-10-07T13:54:57+02:00|-|-|
+|Vibrator|Vibrator|Vibrator|-|A seismic method in which a vibrator is used as an energy source to generate a controlled wave train|PPDM Members|https://wiki.seg.org/wiki/Dictionary:Vibroseis_or_vibroseis|Workbook Published/SeismicEnergySourceType.1.0.1.xlsx; commit SHA 02e50c4f.|2022-10-07T13:54:57+02:00|-|-|
+|Vibroseis|~~Vibroseis~~|~~Vibroseis~~|~~-~~|~~DEPRECATED: Please use Code=&quot;Vibrator.Vibroseis&quot; with Name=&quot;Vibrator.Vibroseis&quot; instead. Uses oscillating mass coupled to Earth&#x27;s surface onshore.~~|~~OSDU~~|~~-~~|~~Workbook Published/SeismicEnergySourceType.1.0.1.xlsx; commit SHA 02e50c4f.~~|~~2022-10-07T13:54:57+02:00~~|~~-~~|~~True~~|
+|Watergun|~~Watergun~~|~~Water gun~~|~~-~~|~~DEPRECATED: Please use Code=&quot;Implosion.WaterGun&quot; with Name=&quot;Implosion.WaterGun&quot; instead. A seismic source that propels a slug of water into the water mass, producing an implosive effect.~~|~~OSDU~~|~~-~~|~~Workbook Published/SeismicEnergySourceType.1.0.1.xlsx; commit SHA 02e50c4f.~~|~~2022-10-07T13:54:57+02:00~~|~~-~~|~~True~~|
+|WeightDrop.InclinedImpactor|WeightDrop.InclinedImpactor|Weight drop.Inclined impactor|-|A vehicle-transported surface seismic source wherein an impact mass is propelled along the shooting path to strike an earth-contacting base plate at a predetermined angle.|PPDM Members|https://www.osti.gov/biblio/6264161-control-system-inclined-impact-type-surface-seismic-source|Workbook Published/SeismicEnergySourceType.1.0.1.xlsx; commit SHA 02e50c4f.|2022-10-07T13:54:57+02:00|-|-|
+|WeightDrop.PShooter|WeightDrop.PShooter|Weight drop.P shooter|-|A weight-drop system with additional acceleration provided by a spring and designed to work at a very fast rate.|PPDM Members|-|Workbook Published/SeismicEnergySourceType.1.0.1.xlsx; commit SHA 02e50c4f.|2022-10-07T13:54:57+02:00|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Shooter",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:IndustryName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|-|
+|WeightDrop.Whacker|WeightDrop.Whacker|Weight drop.Whacker|-|An earth impactor used as a seismic source for shallow-penetration studies.|PPDM Members|https://wiki.seg.org/wiki/Dictionary:Whacker|Workbook Published/SeismicEnergySourceType.1.0.1.xlsx; commit SHA 02e50c4f.|2022-10-07T13:54:57+02:00|-|-|
+|WeightDrop|WeightDrop|Weight drop|-|-|-|-|Workbook Published/SeismicEnergySourceType.1.0.1.xlsx; commit SHA 02e50c4f.|2022-10-07T13:54:57+02:00|-|-|
 
 
-|`id` with prefix `namespace:reference-data--SeismicEnergySourceType:`|Code|Name|Alias|Description|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|
-|Airgun|Airgun|Airgun|-|Uses impulsive release of compressed gas within water column.|Workbook Published/SeismicEnergySourceType.1.0.0.xlsx; commit SHA 77a991c8.|2021-02-08T21:11:43-05:00|
-|Dynamite|Dynamite|Dynamite|-|Uses chemical explosives.|Workbook Published/SeismicEnergySourceType.1.0.0.xlsx; commit SHA 77a991c8.|2021-02-08T21:11:43-05:00|
-|Vibroseis|Vibroseis|Vibroseis|-|Uses oscillating mass coupled to Earth&#x27;s surface onshore.|Workbook Published/SeismicEnergySourceType.1.0.0.xlsx; commit SHA 77a991c8.|2021-02-08T21:11:43-05:00|
-|Watergun|Watergun|Watergun|-|Uses impulsive release of water within water column.|Workbook Published/SeismicEnergySourceType.1.0.0.xlsx; commit SHA 77a991c8.|2021-02-08T21:11:43-05:00|
-
-
- 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
+
 
 # SeismicEnergySourceType.1.0.0 Usage
 
@@ -151,9 +171,9 @@ Seismic energy source, such as Airgun, Vibroseis,  Dynamite, Watergun.
 | Referred to by | [SeismicAcquisitionSurvey.1.1.0](../master-data/SeismicAcquisitionSurvey.1.1.0.md) | SourceConfigurations[].EnergySourceTypeID | many (as array) |  |
 | Referred to by | [SeismicAcquisitionSurvey.1.2.0](../master-data/SeismicAcquisitionSurvey.1.2.0.md) | EnergySourceTypeID | one |  |
 | Referred to by | [SeismicAcquisitionSurvey.1.2.0](../master-data/SeismicAcquisitionSurvey.1.2.0.md) | SourceConfigurations[].EnergySourceTypeID | many (as array) |  |
- 
+
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
+
 
 # About the Report
 
@@ -174,9 +194,9 @@ Arrays are indicated in "Cumulative Name" by `[]`.
 
 In some places the schema uses the `oneOf` JSON schema keyword. The array members represent schema options or alternatives. Only one option is realized in a specific record. For the documentation the alternatives are listed in the "Parent Type" column with the `oneOf[n]` label; "n" represents the running number of the option in the `oneOf` array.
 
- 
+
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
+
 # Copyright Notice
 _**Copyright 2022, The Open Group**_ <br/>
 _Licensed under the Apache License, Version 2.0 (the "License"); you may not use this file except in compliance with the License. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0 . Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License._

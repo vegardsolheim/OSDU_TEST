@@ -1,4 +1,5 @@
 <a name="TOC"></a>
+
 ### Table of Contents
 
 [[_TOC_]]
@@ -9,15 +10,15 @@ This entity is used to provide a mapping of external reference values to the cur
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: LOCAL
-* Link to &rarr; [Proposal workbook ExternalReferenceValueMapping.1.0.0.xlsx](../../Proposals/reference-data/ExternalReferenceValueMapping.1.0.0.xlsx) — (the link is only navigable in the Member GitLab)
+* Link to &rarr; Proposal workbook [schema-ExternalReferenceValueMapping.1.0.0.xlsx](../../Proposals/reference-data/schema-ExternalReferenceValueMapping.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema ExternalReferenceValueMapping.1.0.0.json](../../Authoring/reference-data/ExternalReferenceValueMapping.1.0.0.json)
 * Link to &rarr; [Generated Schema ExternalReferenceValueMapping.1.0.0.json](../../Generated/reference-data/ExternalReferenceValueMapping.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource ExternalReferenceValueMapping.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//reference-data/ExternalReferenceValueMapping.1.0.0.json)
 * Link to &rarr; [Example Record ExternalReferenceValueMapping.1.0.0.json](../../Examples/reference-data/ExternalReferenceValueMapping.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 * Link to worked examples in context &rarr; [Topic: Reference Value Mappings (Ingestion)](../../Examples/WorkedExamples/ReferenceValueMappings/README.md)
- 
+
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
+
 
 # E-R Diagrams ExternalReferenceValueMapping
 
@@ -26,30 +27,30 @@ This entity is used to provide a mapping of external reference values to the cur
 
 ![ExternalReferenceValueMapping](../_diagrams/reference-data/ExternalReferenceValueMapping.1.0.0.png)
 
- 
+
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
+
 
 ## ExternalReferenceValueMapping Referenced by other Entities
 
 ![ExternalReferenceValueMapping](../_diagrams/reference-data/ExternalReferenceValueMapping.1.0.0.ref.png)
 
- 
+
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
+
 
 ## Legend
 
 ![Legend](../_diagrams/Legend.png)
 
- 
+
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
+
 
 # ExternalReferenceValueMapping Properties
 
 ## 1. Table of ExternalReferenceValueMapping System Properties (Version 1.0.0)
- 
+
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |id| |string|optional|Entity ID|Previously called ResourceID or SRN which identifies this OSDU resource object without version.|<code>^[\w\-\.]+:reference-data\-\-ExternalReferenceValueMapping:[\w\-\.\:\%]+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--ExternalReferenceValueMapping:75b9d0e6-1257-57d3-a581-ae82aa314297|
@@ -71,18 +72,18 @@ This entity is used to provide a mapping of external reference values to the cur
 |_ancestry_|_[AbstractLegalParentList.1.0.0](../abstract/AbstractLegalParentList.1.0.0.md)_|_object_|_optional_|_Parent List_|_The links to data, which constitute the inputs, from which this record instance is derived. Fragment Description: A list of entity id:version references to record instances recorded in the data platform, from which the current record is derived and from which the legal tags must be derived. This structure is included by the SystemProperties "ancestry", which is part of all OSDU records. Not extensible._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |ancestry.parents[]|[AbstractLegalParentList.1.0.0](../abstract/AbstractLegalParentList.1.0.0.md)|string|optional|Parents|An array of none, one or many entity references of 'direct parents' in the data platform, which mark the current record as a derivative. In contrast to other relationships, the source record version is required. During record creation or update the ancestry.parents[] relationships are used to collect the legal tags from the sources and aggregate them in the legal.legaltags[] array. As a consequence, should e.g., one or more of the legal tags of the source data expire, the access to the derivatives is also terminated. For details, see ComplianceService tutorial, 'Creating derivative Records'.|<code>^[\w\-\.]+:[\w\-\.]+:[\w\-\.\:\%]+:[0-9]+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|[]|
 |_meta[]_|_[AbstractMetaItem.1.0.0](../abstract/AbstractMetaItem.1.0.0.md) (nested structure, follow link for details)_|_object_|_optional_|_Frame of Reference Meta Data Item_|_The Frame of Reference meta data section linking the named properties to self-contained definitions. Fragment Description: A meta data item, which allows the association of named properties or property values to a Unit/Measurement/CRS/Azimuth/Time context._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
- 
+
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
+
 
 ## 2. Table of ExternalReferenceValueMapping Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_|_[AbstractCommonResources.1.0.0](../abstract/AbstractCommonResources.1.0.0.md) (nested structure, follow link for details)_|_object_|_optional_|_OSDU Common Resources_|_Common resources to be injected at root 'data' level for every entity, which is persistable in Storage. The insertion is performed by the OsduSchemaComposer script._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
- 
+
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
+
 
 ## 3. Table of ExternalReferenceValueMapping Data Properties, Section AbstractReferenceType
 
@@ -93,7 +94,7 @@ This entity is used to provide a mapping of external reference values to the cur
 |_data.NameAlias[]_|_[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)_|_object_|_optional_|_AbstractAliasNames_|_Alternative names, including historical, by which this entity instance is/has been known. Fragment Description: A list of alternative names for an object.  The preferred name is in a separate, scalar property.  It may or may not be repeated in the alias list, though a best practice is to include it if the list is present, but to omit the list if there are no other names.  Note that the abstract entity is an array so the $ref to it is a simple property reference._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_nested_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.NameAlias[].AliasName|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)|string|optional|Alias Name|Alternative Name value of defined name type for an object.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.NameAlias[].AliasNameTypeID &rarr; [AliasNameType](AliasNameType.1.0.0.md)|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)|string|optional|Alias Name Type Id|A classification of alias names such as by role played or type of source, such as regulatory name, regulatory code, company code, international standard name, etc.|<code>^[\w\-\.]+:reference-data\-\-AliasNameType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [AliasNameType](AliasNameType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.NameAlias[].DefinitionOrganisationID|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)|string|optional|Definition Organisation Id|The StandardsOrganisation (reference-data) or Organisation (master-data) that provided the name (the source).|<code>^[\w\-\.]+:(reference-data\-\-StandardsOrganisation&#124;master-data\-\-Organisation):[\w\-\.\:\%]+:[0-9]*$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.NameAlias[].DefinitionOrganisationID &rarr; [StandardsOrganisation](StandardsOrganisation.1.0.0.md) &rarr; [Organisation](../master-data/Organisation.1.1.0.md)|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)|string|optional|Definition Organisation Id|The StandardsOrganisation (reference-data) or Organisation (master-data) that provided the name (the source).|<code>^[\w\-\.]+:(reference-data\-\-StandardsOrganisation&#124;master-data\-\-Organisation):[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [StandardsOrganisation](StandardsOrganisation.1.0.0.md) &rarr; [Organisation](../master-data/Organisation.1.1.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.NameAlias[].EffectiveDateTime|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)|string|optional|Effective Date Time|The date and time when an alias name becomes effective.|(No pattern)|date-time|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.NameAlias[].TerminationDateTime|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)|string|optional|Termination Date Time|The data and time when an alias name is no longer in effect.|(No pattern)|date-time|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.ID|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|External Identifier|Native identifier from a Master Data Management System or other trusted source external to OSDU - stored here in order to allow for multi-system connection and synchronization. If used, the "Source" property should identify that source system.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -104,9 +105,9 @@ This entity is used to provide a mapping of external reference values to the cur
 |data.AttributionPublication|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Publication|Name, URL, or other identifier of the publication, or repository, of the attribution source organisation from which the entity value is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Revision|The distinct instance of the attribution publication, by version number, sequence number, date of publication, etc., that was used for the entity value.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.CommitDate|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Commit Date|For reference values published and governed by OSDU: The date and time the record was committed into the OSDU member GitLab reference-values repository. The sole purpose of this date is to optimise the OSDU milestone upgrades. It allows the upgrade code to figure out whether or not the record must be PUT into reference value storage.|(No pattern)|date-time|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|2021-02-08T21:36:40-05:00|
- 
+
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
+
 
 ## 4. Table of ExternalReferenceValueMapping Data Properties, Section IndividualProperties
 
@@ -125,18 +126,49 @@ This entity is used to provide a mapping of external reference values to the cur
 |data.ComplexMappings[].TargetKind| |string|optional|Target Kind|Optional, needed if the Scope is not Global: TargetKind defines the record kind in which the PropertyValue is assigned to the PropertyName. The kind does not require the specification of the full semantic version number. If specified, it denotes the first and implicitly higher versions, which are required, typically the version the PropertyValue was added.|<code>^[\w\-\.]+:[\w\-\.]+:[\w\-\.]+:([0-9]+)?(\.)?([0-9]+)?(\.)?([0-9]+)?$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|osdu:wks:master-data--Wellbore:|
 |data.ComplexMappings[].PropertyName| |string|optional|Property Name|Optional, needed if the Scope is not Global: PropertyName defines the cumulative path (dot-separated for nested structures, [] denoting arrays), to which the PropertyValue is to be assigned in the target record of kind TargetKind.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.ComplexMappings[].ReferenceValueID| |string|required|Reference Value ID|Mandatory: the mapped value (reference-data relationship) in the OSDU target platform instance.|<code>^[\w\-\.]+:reference-data\-\-[\w\-\.]+:[\w\-\.\:\%]+:[0-9]*$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
- 
+
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
+
 
 ## 5. Table of ExternalReferenceValueMapping Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
- 
+
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
+
+
+# Reference Values for ExternalReferenceValueMapping.1.0.0
+
+* Status: Published
+* Governance: LOCAL
+* The table below shows all 17 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [ExternalReferenceValueMapping](../../ReferenceValues/Manifests/reference-data/LOCAL/ExternalReferenceValueMapping.1.0.0.json).
+
+|`id` with prefix `namespace:reference-data--ExternalReferenceValueMapping:`|Code|Name|Alias|Description|NameAlias|NamespaceID|HasGlobalScope|Scope|MapStateID|SimpleMap|Source|CommitDate|ComplexMappings|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|EDS.Global.Added|EDS.Global.Added|EDS.Global.Added|-|Example of multiple ResourceCurationStatus mapping records without NameAlias (many records, simpler look-up).|-|ExternalCatalogNamespace:EDS:|True|Global|CatalogMapStateType:identical:|{<br>&nbsp;&nbsp;"ReferenceValueID":&nbsp;"ResourceCurationStatus:CREATED:"<br>}|Workbook Published/ExternalReferenceValueMapping.1.0.0.xlsx; commit SHA f892c581.|2022-11-30T14:34:44+01:00|-|
+|EDS.Global.Created|EDS.Global.Created|EDS.Global.Created|-|Example of multiple ResourceCurationStatus mapping records without NameAlias (many records, simpler look-up).|-|ExternalCatalogNamespace:EDS:|True|Global|CatalogMapStateType:identical:|{<br>&nbsp;&nbsp;"ReferenceValueID":&nbsp;"ResourceCurationStatus:CREATED:"<br>}|Workbook Published/ExternalReferenceValueMapping.1.0.0.xlsx; commit SHA f892c581.|2022-11-30T14:34:44+01:00|-|
+|EDS.Global.OFFSHORE|EDS.Global.OFFSHORE|EDS.Global.OFFSHORE|-|Example of multiple OperatingEnvironment mapping records without NameAlias (many records, simpler look-up).|-|ExternalCatalogNamespace:EDS:|True|Global|CatalogMapStateType:identical:|{<br>&nbsp;&nbsp;"ReferenceValueID":&nbsp;"OperatingEnvironment:Offshore:"<br>}|Workbook Published/ExternalReferenceValueMapping.1.0.0.xlsx; commit SHA f892c581.|2022-11-30T14:34:44+01:00|-|
+|EDS.Global.Offshore|EDS.Global.Offshore|EDS.Global.Offshore|-|Example of multiple OperatingEnvironment mapping records without NameAlias (many records, simpler look-up).|-|ExternalCatalogNamespace:EDS:|True|Global|CatalogMapStateType:identical:|{<br>&nbsp;&nbsp;"ReferenceValueID":&nbsp;"OperatingEnvironment:Offshore:"<br>}|Workbook Published/ExternalReferenceValueMapping.1.0.0.xlsx; commit SHA f892c581.|2022-11-30T14:34:44+01:00|-|
+|EDS.Global.Off|EDS.Global.Off|EDS.Global.Off|-|Example of multiple OperatingEnvironment mapping records without NameAlias (many records, simpler look-up).|-|ExternalCatalogNamespace:EDS:|True|Global|CatalogMapStateType:identical:|{<br>&nbsp;&nbsp;"ReferenceValueID":&nbsp;"OperatingEnvironment:Offshore:"<br>}|Workbook Published/ExternalReferenceValueMapping.1.0.0.xlsx; commit SHA f892c581.|2022-11-30T14:34:44+01:00|-|
+|EDS.Global.OFF|EDS.Global.OFF|EDS.Global.OFF|-|Example of multiple OperatingEnvironment mapping records without NameAlias (many records, simpler look-up).|-|ExternalCatalogNamespace:EDS:|True|Global|CatalogMapStateType:identical:|{<br>&nbsp;&nbsp;"ReferenceValueID":&nbsp;"OperatingEnvironment:Offshore:"<br>}|Workbook Published/ExternalReferenceValueMapping.1.0.0.xlsx; commit SHA f892c581.|2022-11-30T14:34:44+01:00|-|
+|EDS.Global.ONSHORE|EDS.Global.ONSHORE|EDS.Global.ONSHORE|-|Example of multiple OperatingEnvironment mapping records without NameAlias (many records, simpler look-up).|-|ExternalCatalogNamespace:EDS:|True|Global|CatalogMapStateType:identical:|{<br>&nbsp;&nbsp;"ReferenceValueID":&nbsp;"OperatingEnvironment:Onshore:"<br>}|Workbook Published/ExternalReferenceValueMapping.1.0.0.xlsx; commit SHA f892c581.|2022-11-30T14:34:44+01:00|-|
+|EDS.Global.onshore|EDS.Global.onshore|EDS.Global.onshore|-|Example of multiple OperatingEnvironment mapping records without NameAlias (many records, simpler look-up).|-|ExternalCatalogNamespace:EDS:|True|Global|CatalogMapStateType:identical:|{<br>&nbsp;&nbsp;"ReferenceValueID":&nbsp;"OperatingEnvironment:Onshore:"<br>}|Workbook Published/ExternalReferenceValueMapping.1.0.0.xlsx; commit SHA f892c581.|2022-11-30T14:34:44+01:00|-|
+|EDS.Global.ON|EDS.Global.ON|EDS.Global.ON|-|Example of multiple OperatingEnvironment mapping records without NameAlias (many records, simpler look-up).|-|ExternalCatalogNamespace:EDS:|True|Global|CatalogMapStateType:identical:|{<br>&nbsp;&nbsp;"ReferenceValueID":&nbsp;"OperatingEnvironment:Onshore:"<br>}|Workbook Published/ExternalReferenceValueMapping.1.0.0.xlsx; commit SHA f892c581.|2022-11-30T14:34:44+01:00|-|
+|EDS.Global.on|EDS.Global.on|EDS.Global.on|-|Example of multiple OperatingEnvironment mapping records without NameAlias (many records, simpler look-up).|-|ExternalCatalogNamespace:EDS:|True|Global|CatalogMapStateType:identical:|{<br>&nbsp;&nbsp;"ReferenceValueID":&nbsp;"OperatingEnvironment:Onshore:"<br>}|Workbook Published/ExternalReferenceValueMapping.1.0.0.xlsx; commit SHA f892c581.|2022-11-30T14:34:44+01:00|-|
+|EDS.Global.OpsEnvironment.Offshore|EDS.Global.OpsEnvironment.Offshore|EDS.Global.OpsEnvironment.Offshore|-|Example of a single OperatingEnvironment mapping record with NameAlias (less records, more complex query).|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"OFF"<br>&nbsp;&nbsp;},<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"off"<br>&nbsp;&nbsp;},<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Off"<br>&nbsp;&nbsp;},<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"OFFSHORE"<br>&nbsp;&nbsp;},<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"offshore"<br>&nbsp;&nbsp;},<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Offshore"<br>&nbsp;&nbsp;}<br>]|ExternalCatalogNamespace:EDS:|True|Global.OpsEnvironment|CatalogMapStateType:identical:|{<br>&nbsp;&nbsp;"ReferenceValueID":&nbsp;"OperatingEnvironment:Offshore:"<br>}|Workbook Published/ExternalReferenceValueMapping.1.0.0.xlsx; commit SHA f892c581.|2022-11-30T14:34:44+01:00|-|
+|EDS.Global.OpsEnvironment.Onshore|EDS.Global.OpsEnvironment.Onshore|EDS.Global.OpsEnvironment.Onshore|-|Example of a single OperatingEnvironment mapping record with NameAlias (less records, more complex query).|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"ON"<br>&nbsp;&nbsp;},<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"on"<br>&nbsp;&nbsp;},<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"On"<br>&nbsp;&nbsp;},<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"ONSHORE"<br>&nbsp;&nbsp;},<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"onshore"<br>&nbsp;&nbsp;},<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Onshore"<br>&nbsp;&nbsp;}<br>]|ExternalCatalogNamespace:EDS:|True|Global.OpsEnvironment|CatalogMapStateType:identical:|{<br>&nbsp;&nbsp;"ReferenceValueID":&nbsp;"OperatingEnvironment:Onshore:"<br>}|Workbook Published/ExternalReferenceValueMapping.1.0.0.xlsx; commit SHA f892c581.|2022-11-30T14:34:44+01:00|-|
+|EDS.Global.SpudDate|EDS.Global.SpudDate|EDS.Global.SpudDate|-|Example of multiple FacilityEventType mapping records without NameAlias (many records, simpler look-up).|-|ExternalCatalogNamespace:EDS:|True|Global|CatalogMapStateType:identical:|{<br>&nbsp;&nbsp;"ReferenceValueID":&nbsp;"FacilityEventType:Spud:"<br>}|Workbook Published/ExternalReferenceValueMapping.1.0.0.xlsx; commit SHA f892c581.|2022-11-30T14:34:44+01:00|-|
+|EDS.Global.Spuddet|EDS.Global.Spuddet|EDS.Global.Spuddet|-|Example of multiple FacilityEventType mapping records without NameAlias (many records, simpler look-up).|-|ExternalCatalogNamespace:EDS:|True|Global|CatalogMapStateType:identical:|{<br>&nbsp;&nbsp;"ReferenceValueID":&nbsp;"FacilityEventType:Spud:"<br>}|Workbook Published/ExternalReferenceValueMapping.1.0.0.xlsx; commit SHA f892c581.|2022-11-30T14:34:44+01:00|-|
+|EDS.Global.TDR|EDS.Global.TDR|EDS.Global.TDR|-|Example of multiple FacilityEventType mapping records without NameAlias (many records, simpler look-up).|-|ExternalCatalogNamespace:EDS:|True|Global|CatalogMapStateType:identical:|{<br>&nbsp;&nbsp;"ReferenceValueID":&nbsp;"FacilityEventType:TDReached:"<br>}|Workbook Published/ExternalReferenceValueMapping.1.0.0.xlsx; commit SHA f892c581.|2022-11-30T14:34:44+01:00|-|
+|EDS.Global.Well|EDS.Global.Well|EDS.Global.Well|-|Mapping example for an entity type to FacilityType.|-|ExternalCatalogNamespace:EDS:|True|Global|CatalogMapStateType:identical:|{<br>&nbsp;&nbsp;"ReferenceValueID":&nbsp;"FacilityType:Well:"<br>}|Workbook Published/ExternalReferenceValueMapping.1.0.0.xlsx; commit SHA f892c581.|2022-11-30T14:34:44+01:00|-|
+|EDS.Wellbore.Status.GAS-IDLE|EDS.Wellbore.Status.GAS-IDLE|EDS.Wellbore.Status.GAS-IDLE|-|Example for a complex mapping record from one source value to multiple property/value pairs.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Gas-Idle"<br>&nbsp;&nbsp;}<br>]|ExternalCatalogNamespace:EDS:|False|Wellbore.Status|CatalogMapStateType:identical:|-|Workbook Published/ExternalReferenceValueMapping.1.0.0.xlsx; commit SHA f892c581.|2022-11-30T14:34:44+01:00|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"PropertyName":&nbsp;"data.ConditionID",<br>&nbsp;&nbsp;&nbsp;&nbsp;"ReferenceValueID":&nbsp;"WellCondition:Inactive.Idle:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"TargetKind":&nbsp;"osdu:wks:master-data--Wellbore:1.1."<br>&nbsp;&nbsp;},<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"PropertyName":&nbsp;"data.LifecyclePhaseID",<br>&nbsp;&nbsp;&nbsp;&nbsp;"ReferenceValueID":&nbsp;"FacilityStateType:Operating:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"TargetKind":&nbsp;"osdu:wks:master-data--Wellbore:1.1."<br>&nbsp;&nbsp;},<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"PropertyName":&nbsp;"data.FluidDirectionID",<br>&nbsp;&nbsp;&nbsp;&nbsp;"ReferenceValueID":&nbsp;"WellFluidDirection:Outflow:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"TargetKind":&nbsp;"osdu:wks:master-data--Wellbore:1.1."<br>&nbsp;&nbsp;},<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"PropertyName":&nbsp;"data.PrimaryProductTypeID",<br>&nbsp;&nbsp;&nbsp;&nbsp;"ReferenceValueID":&nbsp;"WellProductType:Gas:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"TargetKind":&nbsp;"osdu:wks:master-data--Wellbore:1.1."<br>&nbsp;&nbsp;},<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"PropertyName":&nbsp;"data.RoleID",<br>&nbsp;&nbsp;&nbsp;&nbsp;"ReferenceValueID":&nbsp;"WellRole:Produce:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"TargetKind":&nbsp;"osdu:wks:master-data--Wellbore:1.1."<br>&nbsp;&nbsp;}<br>]|
+
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
 
 # ExternalReferenceValueMapping.1.0.0 Usage
 
@@ -146,9 +178,9 @@ This entity is used to provide a mapping of external reference values to the cur
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
- 
+
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
+
 
 # About the Report
 
@@ -169,9 +201,9 @@ Arrays are indicated in "Cumulative Name" by `[]`.
 
 In some places the schema uses the `oneOf` JSON schema keyword. The array members represent schema options or alternatives. Only one option is realized in a specific record. For the documentation the alternatives are listed in the "Parent Type" column with the `oneOf[n]` label; "n" represents the running number of the option in the `oneOf` array.
 
- 
+
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
+
 # Copyright Notice
 _**Copyright 2022, The Open Group**_ <br/>
 _Licensed under the Apache License, Version 2.0 (the "License"); you may not use this file except in compliance with the License. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0 . Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License._

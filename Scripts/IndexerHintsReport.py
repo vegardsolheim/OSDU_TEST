@@ -6,6 +6,7 @@ from Scripts.Constants import Constants
 from Scripts.Utility import Utility
 from Scripts.Logger import Logger
 from Scripts.EntityTypeToMarkdown import EntityTypeToMarkdown
+from Scripts.EntityInfo import EntityInfo
 
 
 class IndexerHintsReport(object):
@@ -68,20 +69,15 @@ class IndexerHintsReport(object):
                  '# Indexer Hints per Kind', ' ']
         last_gt = ''
         e_r_path = os.path.dirname(IndexerHintsReport.path())
-        for k in sorted(IndexerHintsReport.HINTS.keys()):
-            gt_it = k.split(':')[2]
-            et = f'{gt_it.split(Constants.SEPARATOR_UNESCAPED)[-1]}.' + k.split(':')[-1]
+        for k in sorted(IndexerHintsReport.HINTS.keys(), key=str.casefold):
+            ei = EntityInfo.from_kind(k)
+            et = ei.entity_version()
+            gt_by_kind = k.split(':')[2].split(Constants.SEPARATOR_UNESCAPED)[0]
+            gt = gt_by_kind if ei.group_type not in [gt_by_kind, Constants.ABSTRACT] else ei.group_type
+            prefix = 'Pseudo-' if gt.lower() in Constants.NO_SYSTEM_PROPERTIES_GROUP_TYPES else ''
             md = et_to_md.find_markdown_for_entity(et)
-            if Constants.SEPARATOR_UNESCAPED in k:
-                gt = gt_it.split(Constants.SEPARATOR_UNESCAPED)[0]
-            elif 'Abstract' in k:
-                gt = 'abstract'
-            elif gt_it == 'Manifest':
-                gt = gt_it
-            else:
-                gt = 'unknown group-type'
             if gt != last_gt:
-                lines.extend(['', Constants.BACK_TO_TOC, '', f'## {gt}'])
+                lines.extend(['', Constants.BACK_TO_TOC, '', f'## {prefix}Group-Type {gt.lower()}', ''])
                 last_gt = gt
                 lines.extend(IndexerHintsReport.__header())
             if md is not None:

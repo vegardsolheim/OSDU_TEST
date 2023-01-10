@@ -1,0 +1,121 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellFluidDirection:DualFlow",
+      "kind": "osdu:wks:reference-data--WellFluidDirection:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Dual flow",
+        "Code": "DualFlow",
+        "Description": "A Dual Flow Fluid Direction indicates that the well is capable of both inflow and outflow, either simultaneously or cyclically.",
+        "AttributionAuthority": "PPDM WSC v3",
+        "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
+        "Source": "Workbook Published/WellFluidDirection.1.0.0.xlsx; commit SHA f15fa6a4.",
+        "CommitDate": "2022-04-27T12:05:47+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellFluidDirection:Inflow",
+      "kind": "osdu:wks:reference-data--WellFluidDirection:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Inflow",
+        "Code": "Inflow",
+        "Description": "The Inflow Fluid Direction indicates that fluids from the surface are moved downhole.",
+        "AttributionAuthority": "PPDM WSC v3",
+        "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
+        "Source": "Workbook Published/WellFluidDirection.1.0.0.xlsx; commit SHA f15fa6a4.",
+        "CommitDate": "2022-04-27T12:05:47+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellFluidDirection:Outflow",
+      "kind": "osdu:wks:reference-data--WellFluidDirection:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Outflow",
+        "Code": "Outflow",
+        "Description": "The Outflow Fluid Direction indicates that fluids from downhole are moved to the surface.",
+        "AttributionAuthority": "PPDM WSC v3",
+        "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
+        "Source": "Workbook Published/WellFluidDirection.1.0.0.xlsx; commit SHA f15fa6a4.",
+        "CommitDate": "2022-04-27T12:05:47+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellFluidDirection:Static",
+      "kind": "osdu:wks:reference-data--WellFluidDirection:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Static",
+        "Code": "Static",
+        "Description": "A Static Fluid Direction indicates that there is no movement of fluids.",
+        "AttributionAuthority": "PPDM WSC v3",
+        "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
+        "Source": "Workbook Published/WellFluidDirection.1.0.0.xlsx; commit SHA f15fa6a4.",
+        "CommitDate": "2022-04-27T12:05:47+02:00"
+      }
+    }
+  ]
+}

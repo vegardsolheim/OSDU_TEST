@@ -1094,3 +1094,10 @@ Changes to entity schemas:
        enabling re-usable reference value look-ups, scoped by [ExternalCatalogNamespace](./reference-data/ExternalCatalogNamespace.1.0.0.md),
        which can be used both in context of EDS and general ingestion use cases. This mechanism supersedes 
        `data.ReferenceValueMappings` in [ConnectedSourceRegistryEntry](./master-data/ConnectedSourceRegistryEntry.1.1.0.md).
+    2. [`osdu:wks:master-data--ConnectedSourceDataJob:1.3.0`](./master-data/ConnectedSourceDataJob.1.3.0.md) includes
+       now [AbstractProjectActivity:1.1.0](./abstract/AbstractProjectActivity.1.1.0.md) for dynamic extensions and 
+       governance via ActivityTemplate, see [note](../Guides/MigrationGuides/M16/ConnectedSourceDataJob.1.2.0.md). 
+    3. [`osdu:wks:master-data--ConnectedSourceRegistryEntry:1.2.0`](./master-data/ConnectedSourceRegistryEntry.1.2.0.md) 
+       includes now
+       [AbstractProjectActivity:1.1.0](./abstract/AbstractProjectActivity.1.1.0.md) for dynamic extensions and 
+       governance via ActivityTemplate, see [note](../Guides/MigrationGuides/M16/ConnectedSourceRegistryEntry.1.1.0.md). 
