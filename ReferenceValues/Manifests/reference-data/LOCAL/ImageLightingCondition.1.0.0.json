@@ -31,7 +31,8 @@
         "Description": "Image collected in natural light.",
         "Code": "Natural",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/ImageLightingCondition.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/ImageLightingCondition.1.0.0.xlsx; commit SHA 64a7bcd7.",
+        "CommitDate": "2023-01-09T08:32:50+00:00"
       }
     },
     {
@@ -64,7 +65,8 @@
         "Description": "Image collected in Ultraviolet light, of wavelengths between 10 -400 nm.",
         "Code": "Ultraviolet",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/ImageLightingCondition.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/ImageLightingCondition.1.0.0.xlsx; commit SHA 64a7bcd7.",
+        "CommitDate": "2023-01-09T08:32:50+00:00"
       }
     },
     {
@@ -97,7 +99,8 @@
         "Description": "Image collected in artificial white light.",
         "Code": "White",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/ImageLightingCondition.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/ImageLightingCondition.1.0.0.xlsx; commit SHA 64a7bcd7.",
+        "CommitDate": "2023-01-09T08:32:50+00:00"
       }
     }
   ]

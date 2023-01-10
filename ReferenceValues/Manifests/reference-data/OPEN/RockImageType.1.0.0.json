@@ -31,7 +31,8 @@
         "Description": "An image created using a camera",
         "Code": "Photo",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/RockImageType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/RockImageType.1.0.0.xlsx; commit SHA 64a7bcd7.",
+        "CommitDate": "2023-01-09T08:32:50+00:00"
       }
     },
     {
@@ -64,7 +65,8 @@
         "Description": "An image created through a microscope and a microscopy camera",
         "Code": "Micro.Standard",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/RockImageType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/RockImageType.1.0.0.xlsx; commit SHA 64a7bcd7.",
+        "CommitDate": "2023-01-09T08:32:50+00:00"
       }
     },
     {
@@ -97,7 +99,8 @@
         "Description": "An image created through a microscope and a microscopy camera using a Nicol Prism polariser",
         "Code": "Micro.CrossedPolar",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/RockImageType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/RockImageType.1.0.0.xlsx; commit SHA 64a7bcd7.",
+        "CommitDate": "2023-01-09T08:32:50+00:00"
       }
     },
     {
@@ -130,7 +133,8 @@
         "Description": "A general image. Use only when a more descriptive image type does not yet exist ",
         "Code": "Image",
         "AttributionAuthority": "Image",
-        "Source": "Workbook ReferenceValues/Authoring/RockImageType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/RockImageType.1.0.0.xlsx; commit SHA 64a7bcd7.",
+        "CommitDate": "2023-01-09T08:32:50+00:00"
       }
     },
     {
@@ -163,7 +167,8 @@
         "Description": "An image created using a Hyperspectral source",
         "Code": "Hyperspectral",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/RockImageType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/RockImageType.1.0.0.xlsx; commit SHA 64a7bcd7.",
+        "CommitDate": "2023-01-09T08:32:50+00:00"
       }
     },
     {
@@ -196,7 +201,8 @@
         "Description": "An image created using an x-ray source",
         "Code": "CT",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/RockImageType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/RockImageType.1.0.0.xlsx; commit SHA 64a7bcd7.",
+        "CommitDate": "2023-01-09T08:32:50+00:00"
       }
     },
     {
@@ -229,7 +235,8 @@
         "Description": "An image created using a Back-scattered Light Scanning electron Microscope",
         "Code": "SEM.BackScattered",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/RockImageType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/RockImageType.1.0.0.xlsx; commit SHA 64a7bcd7.",
+        "CommitDate": "2023-01-09T08:32:50+00:00"
       }
     },
     {
@@ -262,7 +269,8 @@
         "Description": "An image created using a Focussed Ion Beam Scanning Electron Microscope",
         "Code": "SEM.FocussedIonBeam",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/RockImageType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/RockImageType.1.0.0.xlsx; commit SHA 64a7bcd7.",
+        "CommitDate": "2023-01-09T08:32:50+00:00"
       }
     }
   ]
