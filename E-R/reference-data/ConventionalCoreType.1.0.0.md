@@ -11,6 +11,7 @@ A reference value type for Conventional Cores.
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
 * **Superseded by** &rarr; [`osdu:wks:reference-data--ConventionalCoreType:1.0.1`](ConventionalCoreType.1.0.1.md)
+* **Migration Guide (M16)** [`osdu:wks:reference-data--ConventionalCoreType:1.0.0` &rarr; `osdu:wks:reference-data--ConventionalCoreType:1.0.1`](../../Guides/MigrationGuides/M16/ConventionalCoreType.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-ConventionalCoreType.1.0.0.xlsx](../../Proposals/reference-data/schema-ConventionalCoreType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema ConventionalCoreType.1.0.0.json](../../Authoring/reference-data/ConventionalCoreType.1.0.0.json)
 * Link to &rarr; [Generated Schema ConventionalCoreType.1.0.0.json](../../Generated/reference-data/ConventionalCoreType.1.0.0.json)
