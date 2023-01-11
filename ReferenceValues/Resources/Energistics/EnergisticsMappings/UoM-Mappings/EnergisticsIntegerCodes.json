@@ -1,0 +1,2031 @@
+{
+	"integerCodeSet": {
+		"@version": "1.0",
+		"title": "Energistics Integer Code V1.0",
+		"originator": "Energistics",
+		"description": "This specification assigns an integer code to Quantity Classes and to selected Units of Measure. \n\t\tThe data is intended to be used in binary formats which constrain the space available for defining \n\t\tclass and unit information. \n\t\tThe data contains references to the Energistics Unit of Measure Dictionary V1.0 specification. \n\t\tA code may be deprecated but will never be removed. \n\t\tHowever, only \"base for conversion\" unit symbols are assigned a code and the conversion base is \n\t\tconstrained to SI symbols so unit changes should be rare. \n\t\tIf new classes are added in the associated specification then new codes will be added to the Code \n\t\tspecification. \n\t\tThe associated class dictionary will assert the unit symbol of the conversion base for each class. \n\t\tThat is, this specification merely maps codes to the semantics defined in the associated dictionary. \n\t\tIf there are multiple quantity classes with the same dimension then only the (numerically \n\t\tequivalent) alternative base for a class might be represented. \n\t\tThis data is distributed under the Energistics License Agreement at http://www.energistics.org. \n\t\tUse of this file constitutes agreement with the Energistics License Agreement. \n\t\tCopyright (c) 2014 Energistics. \n\t\tAll rights reserved.\n\t",
+		"classCodeSet": {
+			"classCode": [
+				{
+					"term": "(mass per time) per area",
+					"code": 1001,
+					"unit": {
+						"@code": 2054,
+						"$": "kg/(m2.s)"
+					}
+				},
+				{
+					"term": "(mass per time) per length",
+					"code": 1002,
+					"unit": {
+						"@code": 2104,
+						"$": "Pa.s"
+					}
+				},
+				{
+					"term": "(mass per volume) per length",
+					"code": 1003,
+					"unit": {
+						"@code": 2059,
+						"$": "kg/m4"
+					}
+				},
+				{
+					"term": "(amount of substance per time) per area",
+					"code": 1004,
+					"unit": {
+						"@code": 2090,
+						"$": "mol/(s.m2)"
+					}
+				},
+				{
+					"term": "(volume per time) length",
+					"code": 1005,
+					"unit": {
+						"@code": 2088,
+						"$": "m4/s"
+					}
+				},
+				{
+					"term": "(volume per time) per area",
+					"code": 1006,
+					"unit": {
+						"@code": 2070,
+						"$": "m/s"
+					}
+				},
+				{
+					"term": "(volume per time) per length",
+					"code": 1007,
+					"unit": {
+						"@code": 2076,
+						"$": "m2/s"
+					}
+				},
+				{
+					"term": "(volume per time) per time",
+					"code": 1008,
+					"unit": {
+						"@code": 2086,
+						"$": "m3/s2"
+					}
+				},
+				{
+					"term": "(volume per time) per volume",
+					"code": 1009,
+					"unit": {
+						"@code": 2010,
+						"$": "1/s"
+					}
+				},
+				{
+					"term": "absorbed dose",
+					"code": 1010,
+					"unit": {
+						"@code": 2033,
+						"$": "Gy"
+					}
+				},
+				{
+					"term": "linear acceleration",
+					"code": 1011,
+					"unit": {
+						"@code": 2071,
+						"$": "m/s2"
+					}
+				},
+				{
+					"term": "activity [of radioactivity]",
+					"code": 1012,
+					"unit": {
+						"@code": 2022,
+						"$": "Bq"
+					}
+				},
+				{
+					"term": "amount of substance",
+					"code": 1013,
+					"unit": {
+						"@code": 2089,
+						"$": "mol"
+					}
+				},
+				{
+					"term": "angle per length",
+					"code": 1014,
+					"unit": {
+						"@code": 2111,
+						"$": "rad/m"
+					}
+				},
+				{
+					"term": "angle per volume",
+					"code": 1015,
+					"unit": {
+						"@code": 2112,
+						"$": "rad/m3"
+					}
+				},
+				{
+					"term": "angular acceleration",
+					"code": 1016,
+					"unit": {
+						"@code": 2114,
+						"$": "rad/s2"
+					}
+				},
+				{
+					"term": "angular velocity",
+					"code": 1017,
+					"unit": {
+						"@code": 2113,
+						"$": "rad/s"
+					}
+				},
+				{
+					"term": "area",
+					"code": 1018,
+					"unit": {
+						"@code": 2072,
+						"$": "m2"
+					}
+				},
+				{
+					"term": "area per area",
+					"code": 1019,
+					"unit": {
+						"@code": 2142,
+						"$": "Euc"
+					}
+				},
+				{
+					"term": "area per volume",
+					"code": 1020,
+					"unit": {
+						"@code": 2005,
+						"$": "1/m"
+					}
+				},
+				{
+					"term": "attenuation per frequency interval",
+					"code": 1021,
+					"unit": {
+						"@code": 2019,
+						"$": "B/O"
+					}
+				},
+				{
+					"term": "logarithmic power ratio per length",
+					"code": 1022,
+					"unit": {
+						"@code": 2018,
+						"$": "B/m"
+					}
+				},
+				{
+					"term": "capacitance",
+					"code": 1023,
+					"unit": {
+						"@code": 2031,
+						"$": "F"
+					}
+				},
+				{
+					"term": "amount of substance per volume",
+					"code": 1024,
+					"unit": {
+						"@code": 2092,
+						"$": "mol/m3"
+					}
+				},
+				{
+					"term": "electric conductivity",
+					"code": 1025,
+					"unit": {
+						"@code": 2118,
+						"$": "S/m"
+					}
+				},
+				{
+					"term": "area per amount of substance",
+					"code": 1026,
+					"unit": {
+						"@code": 2075,
+						"$": "m2/mol"
+					}
+				},
+				{
+					"term": "electric current density",
+					"code": 1027,
+					"unit": {
+						"@code": 2015,
+						"$": "A/m2"
+					}
+				},
+				{
+					"term": "pressure per volume",
+					"code": 1028,
+					"unit": {
+						"@code": 2107,
+						"$": "Pa/m3"
+					}
+				},
+				{
+					"term": "data transfer speed",
+					"code": 1029,
+					"unit": {
+						"@code": 2021,
+						"$": "bit/s"
+					}
+				},
+				{
+					"term": "temperature interval",
+					"code": 1030,
+					"unit": {
+						"@code": 2141,
+						"$": "deltaK"
+					}
+				},
+				{
+					"term": "diffusion coefficient",
+					"code": 1031,
+					"unit": {
+						"@code": 2076,
+						"$": "m2/s"
+					}
+				},
+				{
+					"term": "digital storage",
+					"code": 1032,
+					"unit": {
+						"@code": 2020,
+						"$": "bit"
+					}
+				},
+				{
+					"term": "dimensionless",
+					"code": 1033,
+					"unit": {
+						"@code": 2142,
+						"$": "Euc"
+					}
+				},
+				{
+					"term": "dose equivalent",
+					"code": 1034,
+					"unit": {
+						"@code": 2122,
+						"$": "Sv"
+					}
+				},
+				{
+					"term": "(energy per mass) per time",
+					"code": 1035,
+					"unit": {
+						"@code": 2123,
+						"$": "Sv/s"
+					}
+				},
+				{
+					"term": "dynamic viscosity",
+					"code": 1036,
+					"unit": {
+						"@code": 2104,
+						"$": "Pa.s"
+					}
+				},
+				{
+					"term": "electric charge",
+					"code": 1037,
+					"unit": {
+						"@code": 2024,
+						"$": "C"
+					}
+				},
+				{
+					"term": "electric charge per volume",
+					"code": 1038,
+					"unit": {
+						"@code": 2028,
+						"$": "C/m3"
+					}
+				},
+				{
+					"term": "electric charge per area",
+					"code": 1039,
+					"unit": {
+						"@code": 2027,
+						"$": "C/m2"
+					}
+				},
+				{
+					"term": "electric conductance",
+					"code": 1040,
+					"unit": {
+						"@code": 2115,
+						"$": "S"
+					}
+				},
+				{
+					"term": "electric current",
+					"code": 1041,
+					"unit": {
+						"@code": 2012,
+						"$": "A"
+					}
+				},
+				{
+					"term": "dipole moment",
+					"code": 1042,
+					"unit": {
+						"@code": 2025,
+						"$": "C.m"
+					}
+				},
+				{
+					"term": "electric field strength",
+					"code": 1043,
+					"unit": {
+						"@code": 2128,
+						"$": "V/m"
+					}
+				},
+				{
+					"term": "electric potential difference",
+					"code": 1044,
+					"unit": {
+						"@code": 2126,
+						"$": "V"
+					}
+				},
+				{
+					"term": "electric resistance",
+					"code": 1045,
+					"unit": {
+						"@code": 2100,
+						"$": "ohm"
+					}
+				},
+				{
+					"term": "electrical resistivity",
+					"code": 1046,
+					"unit": {
+						"@code": 2101,
+						"$": "ohm.m"
+					}
+				},
+				{
+					"term": "electromagnetic moment",
+					"code": 1047,
+					"unit": {
+						"@code": 2013,
+						"$": "A.m2"
+					}
+				},
+				{
+					"term": "energy",
+					"code": 1048,
+					"unit": {
+						"@code": 2037,
+						"$": "J"
+					}
+				},
+				{
+					"term": "energy length per area",
+					"code": 1049,
+					"unit": {
+						"@code": 2094,
+						"$": "N"
+					}
+				},
+				{
+					"term": "energy length per time area temperature",
+					"code": 1050,
+					"unit": {
+						"@code": 2130,
+						"$": "W/(m.deltaK)"
+					}
+				},
+				{
+					"term": "energy per area",
+					"code": 1051,
+					"unit": {
+						"@code": 2096,
+						"$": "N/m"
+					}
+				},
+				{
+					"term": "energy per length",
+					"code": 1052,
+					"unit": {
+						"@code": 2094,
+						"$": "N"
+					}
+				},
+				{
+					"term": "energy per volume",
+					"code": 1053,
+					"unit": {
+						"@code": 2042,
+						"$": "J/m3"
+					}
+				},
+				{
+					"term": "electric charge per mass",
+					"code": 1054,
+					"unit": {
+						"@code": 2026,
+						"$": "C/kg"
+					}
+				},
+				{
+					"term": "force",
+					"code": 1055,
+					"unit": {
+						"@code": 2094,
+						"$": "N"
+					}
+				},
+				{
+					"term": "force area",
+					"code": 1056,
+					"unit": {
+						"@code": 2095,
+						"$": "N.m2"
+					}
+				},
+				{
+					"term": "force length per length",
+					"code": 1057,
+					"unit": {
+						"@code": 2094,
+						"$": "N"
+					}
+				},
+				{
+					"term": "force per force",
+					"code": 1058,
+					"unit": {
+						"@code": 2142,
+						"$": "Euc"
+					}
+				},
+				{
+					"term": "force per length",
+					"code": 1059,
+					"unit": {
+						"@code": 2096,
+						"$": "N/m"
+					}
+				},
+				{
+					"term": "force per volume",
+					"code": 1060,
+					"unit": {
+						"@code": 2097,
+						"$": "N/m3"
+					}
+				},
+				{
+					"term": "frequency",
+					"code": 1061,
+					"unit": {
+						"@code": 2036,
+						"$": "Hz"
+					}
+				},
+				{
+					"term": "frequency interval",
+					"code": 1062,
+					"unit": {
+						"@code": 2099,
+						"$": "O"
+					}
+				},
+				{
+					"term": "heat capacity",
+					"code": 1063,
+					"unit": {
+						"@code": 2040,
+						"$": "J/deltaK"
+					}
+				},
+				{
+					"term": "heat flow rate",
+					"code": 1064,
+					"unit": {
+						"@code": 2129,
+						"$": "W"
+					}
+				},
+				{
+					"term": "heat transfer coefficient",
+					"code": 1065,
+					"unit": {
+						"@code": 2131,
+						"$": "W/(m2.deltaK)"
+					}
+				},
+				{
+					"term": "illuminance",
+					"code": 1066,
+					"unit": {
+						"@code": 2064,
+						"$": "lx"
+					}
+				},
+				{
+					"term": "isothermal compressibility",
+					"code": 1067,
+					"unit": {
+						"@code": 2080,
+						"$": "m3/J"
+					}
+				},
+				{
+					"term": "kinematic viscosity",
+					"code": 1068,
+					"unit": {
+						"@code": 2076,
+						"$": "m2/s"
+					}
+				},
+				{
+					"term": "length",
+					"code": 1069,
+					"unit": {
+						"@code": 2066,
+						"$": "m"
+					}
+				},
+				{
+					"term": "length per length",
+					"code": 1070,
+					"unit": {
+						"@code": 2142,
+						"$": "Euc"
+					}
+				},
+				{
+					"term": "length per mass",
+					"code": 1071,
+					"unit": {
+						"@code": 2068,
+						"$": "m/kg"
+					}
+				},
+				{
+					"term": "length per pressure",
+					"code": 1072,
+					"unit": {
+						"@code": 2069,
+						"$": "m/Pa"
+					}
+				},
+				{
+					"term": "length per temperature",
+					"code": 1073,
+					"unit": {
+						"@code": 2067,
+						"$": "m/deltaK"
+					}
+				},
+				{
+					"term": "length per volume",
+					"code": 1074,
+					"unit": {
+						"@code": 2006,
+						"$": "1/m2"
+					}
+				},
+				{
+					"term": "logarithmic power ratio",
+					"code": 1075,
+					"unit": {
+						"@code": 2016,
+						"$": "B"
+					}
+				},
+				{
+					"term": "light exposure",
+					"code": 1076,
+					"unit": {
+						"@code": 2065,
+						"$": "lx.s"
+					}
+				},
+				{
+					"term": "linear thermal expansion",
+					"code": 1077,
+					"unit": {
+						"@code": 2003,
+						"$": "1/deltaK"
+					}
+				},
+				{
+					"term": "luminance",
+					"code": 1078,
+					"unit": {
+						"@code": 2030,
+						"$": "cd/m2"
+					}
+				},
+				{
+					"term": "luminous efficacy",
+					"code": 1079,
+					"unit": {
+						"@code": 2063,
+						"$": "lm/W"
+					}
+				},
+				{
+					"term": "luminous flux",
+					"code": 1080,
+					"unit": {
+						"@code": 2061,
+						"$": "lm"
+					}
+				},
+				{
+					"term": "luminous intensity",
+					"code": 1081,
+					"unit": {
+						"@code": 2029,
+						"$": "cd"
+					}
+				},
+				{
+					"term": "magnetic dipole moment",
+					"code": 1082,
+					"unit": {
+						"@code": 2139,
+						"$": "Wb.m"
+					}
+				},
+				{
+					"term": "magnetic field strength",
+					"code": 1083,
+					"unit": {
+						"@code": 2014,
+						"$": "A/m"
+					}
+				},
+				{
+					"term": "magnetic flux",
+					"code": 1084,
+					"unit": {
+						"@code": 2138,
+						"$": "Wb"
+					}
+				},
+				{
+					"term": "magnetic flux density",
+					"code": 1085,
+					"unit": {
+						"@code": 2124,
+						"$": "T"
+					}
+				},
+				{
+					"term": "magnetic flux density per length",
+					"code": 1086,
+					"unit": {
+						"@code": 2125,
+						"$": "T/m"
+					}
+				},
+				{
+					"term": "magnetic permeability",
+					"code": 1087,
+					"unit": {
+						"@code": 2035,
+						"$": "H/m"
+					}
+				},
+				{
+					"term": "magnetic vector potential",
+					"code": 1088,
+					"unit": {
+						"@code": 2140,
+						"$": "Wb/m"
+					}
+				},
+				{
+					"term": "mass",
+					"code": 1089,
+					"unit": {
+						"@code": 2050,
+						"$": "kg"
+					}
+				},
+				{
+					"term": "area per mass",
+					"code": 1090,
+					"unit": {
+						"@code": 2074,
+						"$": "m2/kg"
+					}
+				},
+				{
+					"term": "mass length",
+					"code": 1091,
+					"unit": {
+						"@code": 2051,
+						"$": "kg.m"
+					}
+				},
+				{
+					"term": "mass per area",
+					"code": 1092,
+					"unit": {
+						"@code": 2057,
+						"$": "kg/m2"
+					}
+				},
+				{
+					"term": "mass per energy",
+					"code": 1093,
+					"unit": {
+						"@code": 2055,
+						"$": "kg/J"
+					}
+				},
+				{
+					"term": "mass per length",
+					"code": 1094,
+					"unit": {
+						"@code": 2056,
+						"$": "kg/m"
+					}
+				},
+				{
+					"term": "mass per mass",
+					"code": 1095,
+					"unit": {
+						"@code": 2142,
+						"$": "Euc"
+					}
+				},
+				{
+					"term": "mass per time",
+					"code": 1096,
+					"unit": {
+						"@code": 2060,
+						"$": "kg/s"
+					}
+				},
+				{
+					"term": "mass per volume",
+					"code": 1097,
+					"unit": {
+						"@code": 2058,
+						"$": "kg/m3"
+					}
+				},
+				{
+					"term": "mobility",
+					"code": 1098,
+					"unit": {
+						"@code": 2073,
+						"$": "m2/(Pa.s)"
+					}
+				},
+				{
+					"term": "molar energy",
+					"code": 1099,
+					"unit": {
+						"@code": 2043,
+						"$": "J/mol"
+					}
+				},
+				{
+					"term": "molar heat capacity",
+					"code": 1100,
+					"unit": {
+						"@code": 2039,
+						"$": "J/(mol.deltaK)"
+					}
+				},
+				{
+					"term": "molar volume",
+					"code": 1101,
+					"unit": {
+						"@code": 2082,
+						"$": "m3/mol"
+					}
+				},
+				{
+					"term": "amount of substance per area",
+					"code": 1102,
+					"unit": {
+						"@code": 2091,
+						"$": "mol/m2"
+					}
+				},
+				{
+					"term": "amount of substance per time",
+					"code": 1103,
+					"unit": {
+						"@code": 2093,
+						"$": "mol/s"
+					}
+				},
+				{
+					"term": "moment of force",
+					"code": 1104,
+					"unit": {
+						"@code": 2037,
+						"$": "J"
+					}
+				},
+				{
+					"term": "moment of inertia",
+					"code": 1105,
+					"unit": {
+						"@code": 2053,
+						"$": "kg.m2"
+					}
+				},
+				{
+					"term": "momentum",
+					"code": 1106,
+					"unit": {
+						"@code": 2052,
+						"$": "kg.m/s"
+					}
+				},
+				{
+					"term": "nonDarcy flow coefficient",
+					"code": 1107,
+					"deprecated": "Deprecated in V1.0. The concept of \"nonDarcy flow coefficient\" could not be validated.",
+					"unit": {
+						"@code": 2106,
+						"$": "Pa.s/m6"
+					}
+				},
+				{
+					"term": "normalized power",
+					"code": 1108,
+					"unit": {
+						"@code": 2017,
+						"$": "B.W"
+					}
+				},
+				{
+					"term": "parachor",
+					"code": 1109,
+					"deprecated": "Deprecated in V1.0. \n\t\t\t\tThe concept of \"parachor\" could not be validated because the units depend on the formula being used.\n\t\t\t",
+					"unit": {
+						"@code": 2098,
+						"$": "N4/(kg.m7)"
+					}
+				},
+				{
+					"term": "reciprocal area",
+					"code": 1110,
+					"unit": {
+						"@code": 2006,
+						"$": "1/m2"
+					}
+				},
+				{
+					"term": "reciprocal electric potential difference",
+					"code": 1111,
+					"unit": {
+						"@code": 2011,
+						"$": "1/V"
+					}
+				},
+				{
+					"term": "reciprocal force",
+					"code": 1112,
+					"unit": {
+						"@code": 2008,
+						"$": "1/N"
+					}
+				},
+				{
+					"term": "reciprocal length",
+					"code": 1113,
+					"unit": {
+						"@code": 2005,
+						"$": "1/m"
+					}
+				},
+				{
+					"term": "reciprocal mass",
+					"code": 1114,
+					"unit": {
+						"@code": 2004,
+						"$": "1/kg"
+					}
+				},
+				{
+					"term": "reciprocal pressure",
+					"code": 1115,
+					"unit": {
+						"@code": 2009,
+						"$": "1/Pa"
+					}
+				},
+				{
+					"term": "reciprocal time",
+					"code": 1116,
+					"unit": {
+						"@code": 2010,
+						"$": "1/s"
+					}
+				},
+				{
+					"term": "reciprocal volume",
+					"code": 1117,
+					"unit": {
+						"@code": 2007,
+						"$": "1/m3"
+					}
+				},
+				{
+					"term": "permeability length",
+					"code": 1118,
+					"unit": {
+						"@code": 2077,
+						"$": "m3"
+					}
+				},
+				{
+					"term": "permeability rock",
+					"code": 1119,
+					"unit": {
+						"@code": 2072,
+						"$": "m2"
+					}
+				},
+				{
+					"term": "inductance",
+					"code": 1120,
+					"unit": {
+						"@code": 2034,
+						"$": "H"
+					}
+				},
+				{
+					"term": "permittivity",
+					"code": 1121,
+					"unit": {
+						"@code": 2032,
+						"$": "F/m"
+					}
+				},
+				{
+					"term": "plane angle",
+					"code": 1122,
+					"unit": {
+						"@code": 2110,
+						"$": "rad"
+					}
+				},
+				{
+					"term": "potential difference per power drop",
+					"code": 1123,
+					"unit": {
+						"@code": 2127,
+						"$": "V/B"
+					}
+				},
+				{
+					"term": "power",
+					"code": 1124,
+					"unit": {
+						"@code": 2129,
+						"$": "W"
+					}
+				},
+				{
+					"term": "power per area",
+					"code": 1125,
+					"unit": {
+						"@code": 2135,
+						"$": "W/m2"
+					}
+				},
+				{
+					"term": "power per power",
+					"code": 1126,
+					"unit": {
+						"@code": 2142,
+						"$": "Euc"
+					}
+				},
+				{
+					"term": "power per volume",
+					"code": 1127,
+					"unit": {
+						"@code": 2136,
+						"$": "W/m3"
+					}
+				},
+				{
+					"term": "pressure",
+					"code": 1128,
+					"unit": {
+						"@code": 2103,
+						"$": "Pa"
+					}
+				},
+				{
+					"term": "pressure per time",
+					"code": 1129,
+					"unit": {
+						"@code": 2108,
+						"$": "Pa/s"
+					}
+				},
+				{
+					"term": "pressure squared",
+					"code": 1130,
+					"unit": {
+						"@code": 2109,
+						"$": "Pa2"
+					}
+				},
+				{
+					"term": "pressure squared per (force time per area)",
+					"code": 1131,
+					"unit": {
+						"@code": 2136,
+						"$": "W/m3"
+					}
+				},
+				{
+					"term": "pressure time per volume",
+					"code": 1132,
+					"unit": {
+						"@code": 2105,
+						"$": "Pa.s/m3"
+					}
+				},
+				{
+					"term": "(volume per time) per pressure",
+					"code": 1133,
+					"unit": {
+						"@code": 2078,
+						"$": "m3/(Pa.s)"
+					}
+				},
+				{
+					"term": "quantity of light",
+					"code": 1134,
+					"unit": {
+						"@code": 2062,
+						"$": "lm.s"
+					}
+				},
+				{
+					"term": "radiance",
+					"code": 1135,
+					"unit": {
+						"@code": 2132,
+						"$": "W/(m2.sr)"
+					}
+				},
+				{
+					"term": "radiant intensity",
+					"code": 1136,
+					"unit": {
+						"@code": 2137,
+						"$": "W/sr"
+					}
+				},
+				{
+					"term": "reluctance",
+					"code": 1137,
+					"unit": {
+						"@code": 2002,
+						"$": "1/H"
+					}
+				},
+				{
+					"term": "electric resistance per length",
+					"code": 1138,
+					"unit": {
+						"@code": 2102,
+						"$": "ohm/m"
+					}
+				},
+				{
+					"term": "second moment of area",
+					"code": 1139,
+					"unit": {
+						"@code": 2087,
+						"$": "m4"
+					}
+				},
+				{
+					"term": "solid angle",
+					"code": 1140,
+					"unit": {
+						"@code": 2121,
+						"$": "sr"
+					}
+				},
+				{
+					"term": "reciprocal (mass time)",
+					"code": 1141,
+					"unit": {
+						"@code": 2023,
+						"$": "Bq/kg"
+					}
+				},
+				{
+					"term": "energy per mass",
+					"code": 1142,
+					"unit": {
+						"@code": 2041,
+						"$": "J/kg"
+					}
+				},
+				{
+					"term": "specific heat capacity",
+					"code": 1143,
+					"unit": {
+						"@code": 2038,
+						"$": "J/(kg.deltaK)"
+					}
+				},
+				{
+					"term": "specific productivity index",
+					"code": 1144,
+					"deprecated": "Deprecated in V1.0. The concept of \"specific productivity index\" could not be validated.",
+					"unit": {
+						"@code": 2079,
+						"$": "m3/(Pa2.s2)"
+					}
+				},
+				{
+					"term": "volume per mass",
+					"code": 1145,
+					"unit": {
+						"@code": 2081,
+						"$": "m3/kg"
+					}
+				},
+				{
+					"term": "temperature interval per length",
+					"code": 1146,
+					"unit": {
+						"@code": 2046,
+						"$": "deltaK/m"
+					}
+				},
+				{
+					"term": "temperature interval per pressure",
+					"code": 1147,
+					"unit": {
+						"@code": 2047,
+						"$": "deltaK/Pa"
+					}
+				},
+				{
+					"term": "temperature interval per time",
+					"code": 1148,
+					"unit": {
+						"@code": 2048,
+						"$": "deltaK/s"
+					}
+				},
+				{
+					"term": "thermal conductance",
+					"code": 1149,
+					"unit": {
+						"@code": 2134,
+						"$": "W/deltaK"
+					}
+				},
+				{
+					"term": "thermal conductivity",
+					"code": 1150,
+					"unit": {
+						"@code": 2130,
+						"$": "W/(m.deltaK)"
+					}
+				},
+				{
+					"term": "thermal diffusivity",
+					"code": 1151,
+					"unit": {
+						"@code": 2076,
+						"$": "m2/s"
+					}
+				},
+				{
+					"term": "thermal insulance",
+					"code": 1152,
+					"unit": {
+						"@code": 2045,
+						"$": "deltaK.m2/W"
+					}
+				},
+				{
+					"term": "thermal resistance",
+					"code": 1153,
+					"unit": {
+						"@code": 2049,
+						"$": "deltaK/W"
+					}
+				},
+				{
+					"term": "thermodynamic temperature",
+					"code": 1154,
+					"unit": {
+						"@code": 2044,
+						"$": "K"
+					}
+				},
+				{
+					"term": "time",
+					"code": 1155,
+					"unit": {
+						"@code": 2116,
+						"$": "s"
+					}
+				},
+				{
+					"term": "time per length",
+					"code": 1156,
+					"unit": {
+						"@code": 2119,
+						"$": "s/m"
+					}
+				},
+				{
+					"term": "time per mass",
+					"code": 1157,
+					"unit": {
+						"@code": 2117,
+						"$": "s/kg"
+					}
+				},
+				{
+					"term": "time per time",
+					"code": 1158,
+					"unit": {
+						"@code": 2142,
+						"$": "Euc"
+					}
+				},
+				{
+					"term": "time per volume",
+					"code": 1159,
+					"unit": {
+						"@code": 2120,
+						"$": "s/m3"
+					}
+				},
+				{
+					"term": "(volume per time) per (pressure length)",
+					"code": 1160,
+					"unit": {
+						"@code": 2073,
+						"$": "m2/(Pa.s)"
+					}
+				},
+				{
+					"term": "length per time",
+					"code": 1161,
+					"unit": {
+						"@code": 2070,
+						"$": "m/s"
+					}
+				},
+				{
+					"term": "volume",
+					"code": 1162,
+					"unit": {
+						"@code": 2077,
+						"$": "m3"
+					}
+				},
+				{
+					"term": "volume flow rate per volume flow rate",
+					"code": 1163,
+					"unit": {
+						"@code": 2142,
+						"$": "Euc"
+					}
+				},
+				{
+					"term": "volume per area",
+					"code": 1164,
+					"unit": {
+						"@code": 2066,
+						"$": "m"
+					}
+				},
+				{
+					"term": "volume per length",
+					"code": 1165,
+					"unit": {
+						"@code": 2072,
+						"$": "m2"
+					}
+				},
+				{
+					"term": "volume per pressure",
+					"code": 1166,
+					"unit": {
+						"@code": 2083,
+						"$": "m3/Pa"
+					}
+				},
+				{
+					"term": "volume per rotation",
+					"code": 1167,
+					"unit": {
+						"@code": 2084,
+						"$": "m3/rad"
+					}
+				},
+				{
+					"term": "volume per time",
+					"code": 1168,
+					"unit": {
+						"@code": 2085,
+						"$": "m3/s"
+					}
+				},
+				{
+					"term": "volume per volume",
+					"code": 1169,
+					"unit": {
+						"@code": 2142,
+						"$": "Euc"
+					}
+				},
+				{
+					"term": "volumetric heat transfer coefficient",
+					"code": 1170,
+					"unit": {
+						"@code": 2133,
+						"$": "W/(m3.deltaK)"
+					}
+				},
+				{
+					"term": "volumetric thermal expansion",
+					"code": 1171,
+					"unit": {
+						"@code": 2003,
+						"$": "1/deltaK"
+					}
+				},
+				{
+					"term": "area per time",
+					"code": 1172,
+					"unit": {
+						"@code": 2076,
+						"$": "m2/s"
+					}
+				},
+				{
+					"term": "API gravity",
+					"code": 1173,
+					"unit": {
+						"@code": 2143,
+						"$": "dAPI"
+					}
+				},
+				{
+					"term": "API gamma ray",
+					"code": 1174,
+					"unit": {
+						"@code": 2144,
+						"$": "gAPI"
+					}
+				},
+				{
+					"term": "API neutron",
+					"code": 1175,
+					"unit": {
+						"@code": 2145,
+						"$": "nAPI"
+					}
+				},
+				{
+					"term": "amount of substance per amount of substance",
+					"code": 1176,
+					"unit": {
+						"@code": 2142,
+						"$": "Euc"
+					}
+				},
+				{
+					"term": "molecular weight",
+					"code": 1177,
+					"unit": {
+						"@code": 2146,
+						"$": "kg/mol"
+					}
+				},
+				{
+					"term": "signaling event per time",
+					"code": 1178,
+					"unit": {
+						"@code": 2010,
+						"$": "1/s"
+					}
+				}
+			]
+		},
+		"unitCodeSet": {
+			"unitCode": [
+				{
+					"term": "%",
+					"code": 2001,
+					"deprecated": "Replaced by \"Euc\" in V1.0. Percent is \"0.01 Euc\"."
+				},
+				{
+					"term": "1/H",
+					"code": 2002
+				},
+				{
+					"term": "1/deltaK",
+					"code": 2003
+				},
+				{
+					"term": "1/kg",
+					"code": 2004
+				},
+				{
+					"term": "1/m",
+					"code": 2005
+				},
+				{
+					"term": "1/m2",
+					"code": 2006
+				},
+				{
+					"term": "1/m3",
+					"code": 2007
+				},
+				{
+					"term": "1/N",
+					"code": 2008
+				},
+				{
+					"term": "1/Pa",
+					"code": 2009
+				},
+				{
+					"term": "1/s",
+					"code": 2010
+				},
+				{
+					"term": "1/V",
+					"code": 2011
+				},
+				{
+					"term": "A",
+					"code": 2012
+				},
+				{
+					"term": "A.m2",
+					"code": 2013
+				},
+				{
+					"term": "A/m",
+					"code": 2014
+				},
+				{
+					"term": "A/m2",
+					"code": 2015
+				},
+				{
+					"term": "B",
+					"code": 2016
+				},
+				{
+					"term": "B.W",
+					"code": 2017
+				},
+				{
+					"term": "B/m",
+					"code": 2018
+				},
+				{
+					"term": "B/O",
+					"code": 2019
+				},
+				{
+					"term": "bit",
+					"code": 2020
+				},
+				{
+					"term": "bit/s",
+					"code": 2021
+				},
+				{
+					"term": "Bq",
+					"code": 2022
+				},
+				{
+					"term": "Bq/kg",
+					"code": 2023
+				},
+				{
+					"term": "C",
+					"code": 2024
+				},
+				{
+					"term": "C.m",
+					"code": 2025
+				},
+				{
+					"term": "C/kg",
+					"code": 2026
+				},
+				{
+					"term": "C/m2",
+					"code": 2027
+				},
+				{
+					"term": "C/m3",
+					"code": 2028
+				},
+				{
+					"term": "cd",
+					"code": 2029
+				},
+				{
+					"term": "cd/m2",
+					"code": 2030
+				},
+				{
+					"term": "F",
+					"code": 2031
+				},
+				{
+					"term": "F/m",
+					"code": 2032
+				},
+				{
+					"term": "Gy",
+					"code": 2033
+				},
+				{
+					"term": "H",
+					"code": 2034
+				},
+				{
+					"term": "H/m",
+					"code": 2035
+				},
+				{
+					"term": "Hz",
+					"code": 2036
+				},
+				{
+					"term": "J",
+					"code": 2037
+				},
+				{
+					"term": "J/(kg.deltaK)",
+					"code": 2038
+				},
+				{
+					"term": "J/(mol.deltaK)",
+					"code": 2039
+				},
+				{
+					"term": "J/deltaK",
+					"code": 2040
+				},
+				{
+					"term": "J/kg",
+					"code": 2041
+				},
+				{
+					"term": "J/m3",
+					"code": 2042
+				},
+				{
+					"term": "J/mol",
+					"code": 2043
+				},
+				{
+					"term": "K",
+					"code": 2044
+				},
+				{
+					"term": "deltaK.m2/W",
+					"code": 2045
+				},
+				{
+					"term": "deltaK/m",
+					"code": 2046
+				},
+				{
+					"term": "deltaK/Pa",
+					"code": 2047
+				},
+				{
+					"term": "deltaK/s",
+					"code": 2048
+				},
+				{
+					"term": "deltaK/W",
+					"code": 2049
+				},
+				{
+					"term": "kg",
+					"code": 2050
+				},
+				{
+					"term": "kg.m",
+					"code": 2051
+				},
+				{
+					"term": "kg.m/s",
+					"code": 2052
+				},
+				{
+					"term": "kg.m2",
+					"code": 2053
+				},
+				{
+					"term": "kg/(m2.s)",
+					"code": 2054
+				},
+				{
+					"term": "kg/J",
+					"code": 2055
+				},
+				{
+					"term": "kg/m",
+					"code": 2056
+				},
+				{
+					"term": "kg/m2",
+					"code": 2057
+				},
+				{
+					"term": "kg/m3",
+					"code": 2058
+				},
+				{
+					"term": "kg/m4",
+					"code": 2059
+				},
+				{
+					"term": "kg/s",
+					"code": 2060
+				},
+				{
+					"term": "lm",
+					"code": 2061
+				},
+				{
+					"term": "lm.s",
+					"code": 2062
+				},
+				{
+					"term": "lm/W",
+					"code": 2063
+				},
+				{
+					"term": "lx",
+					"code": 2064
+				},
+				{
+					"term": "lx.s",
+					"code": 2065
+				},
+				{
+					"term": "m",
+					"code": 2066
+				},
+				{
+					"term": "m/deltaK",
+					"code": 2067
+				},
+				{
+					"term": "m/kg",
+					"code": 2068
+				},
+				{
+					"term": "m/Pa",
+					"code": 2069
+				},
+				{
+					"term": "m/s",
+					"code": 2070
+				},
+				{
+					"term": "m/s2",
+					"code": 2071
+				},
+				{
+					"term": "m2",
+					"code": 2072
+				},
+				{
+					"term": "m2/(Pa.s)",
+					"code": 2073
+				},
+				{
+					"term": "m2/kg",
+					"code": 2074
+				},
+				{
+					"term": "m2/mol",
+					"code": 2075
+				},
+				{
+					"term": "m2/s",
+					"code": 2076
+				},
+				{
+					"term": "m3",
+					"code": 2077
+				},
+				{
+					"term": "m3/(Pa.s)",
+					"code": 2078
+				},
+				{
+					"term": "m3/(Pa2.s2)",
+					"code": 2079,
+					"deprecated": "Deprecated in V1.0. The concept of \"specific productivity index\" could not be validated."
+				},
+				{
+					"term": "m3/J",
+					"code": 2080
+				},
+				{
+					"term": "m3/kg",
+					"code": 2081
+				},
+				{
+					"term": "m3/mol",
+					"code": 2082
+				},
+				{
+					"term": "m3/Pa",
+					"code": 2083
+				},
+				{
+					"term": "m3/rad",
+					"code": 2084
+				},
+				{
+					"term": "m3/s",
+					"code": 2085
+				},
+				{
+					"term": "m3/s2",
+					"code": 2086
+				},
+				{
+					"term": "m4",
+					"code": 2087
+				},
+				{
+					"term": "m4/s",
+					"code": 2088
+				},
+				{
+					"term": "mol",
+					"code": 2089
+				},
+				{
+					"term": "mol/(s.m2)",
+					"code": 2090
+				},
+				{
+					"term": "mol/m2",
+					"code": 2091
+				},
+				{
+					"term": "mol/m3",
+					"code": 2092
+				},
+				{
+					"term": "mol/s",
+					"code": 2093
+				},
+				{
+					"term": "N",
+					"code": 2094
+				},
+				{
+					"term": "N.m2",
+					"code": 2095
+				},
+				{
+					"term": "N/m",
+					"code": 2096
+				},
+				{
+					"term": "N/m3",
+					"code": 2097
+				},
+				{
+					"term": "N4/(kg.m7)",
+					"code": 2098,
+					"deprecated": "Deprecated in V1.0. \n\t\t\t\tThe parachor class was eliminated because the units depend on the formula being used.\n\t\t\t"
+				},
+				{
+					"term": "O",
+					"code": 2099
+				},
+				{
+					"term": "ohm",
+					"code": 2100
+				},
+				{
+					"term": "ohm.m",
+					"code": 2101
+				},
+				{
+					"term": "ohm/m",
+					"code": 2102
+				},
+				{
+					"term": "Pa",
+					"code": 2103
+				},
+				{
+					"term": "Pa.s",
+					"code": 2104
+				},
+				{
+					"term": "Pa.s/m3",
+					"code": 2105
+				},
+				{
+					"term": "Pa.s/m6",
+					"code": 2106,
+					"deprecated": "Deprecated in V1.0. The concept of \"nonDarcy flow coefficient\" could not be validated."
+				},
+				{
+					"term": "Pa/m3",
+					"code": 2107
+				},
+				{
+					"term": "Pa/s",
+					"code": 2108
+				},
+				{
+					"term": "Pa2",
+					"code": 2109
+				},
+				{
+					"term": "rad",
+					"code": 2110
+				},
+				{
+					"term": "rad/m",
+					"code": 2111
+				},
+				{
+					"term": "rad/m3",
+					"code": 2112
+				},
+				{
+					"term": "rad/s",
+					"code": 2113
+				},
+				{
+					"term": "rad/s2",
+					"code": 2114
+				},
+				{
+					"term": "S",
+					"code": 2115
+				},
+				{
+					"term": "s",
+					"code": 2116
+				},
+				{
+					"term": "s/kg",
+					"code": 2117
+				},
+				{
+					"term": "S/m",
+					"code": 2118
+				},
+				{
+					"term": "s/m",
+					"code": 2119
+				},
+				{
+					"term": "s/m3",
+					"code": 2120
+				},
+				{
+					"term": "sr",
+					"code": 2121
+				},
+				{
+					"term": "Sv",
+					"code": 2122
+				},
+				{
+					"term": "Sv/s",
+					"code": 2123
+				},
+				{
+					"term": "T",
+					"code": 2124
+				},
+				{
+					"term": "T/m",
+					"code": 2125
+				},
+				{
+					"term": "V",
+					"code": 2126
+				},
+				{
+					"term": "V/B",
+					"code": 2127
+				},
+				{
+					"term": "V/m",
+					"code": 2128
+				},
+				{
+					"term": "W",
+					"code": 2129
+				},
+				{
+					"term": "W/(m.deltaK)",
+					"code": 2130
+				},
+				{
+					"term": "W/(m2.deltaK)",
+					"code": 2131
+				},
+				{
+					"term": "W/(m2.sr)",
+					"code": 2132
+				},
+				{
+					"term": "W/(m3.deltaK)",
+					"code": 2133
+				},
+				{
+					"term": "W/deltaK",
+					"code": 2134
+				},
+				{
+					"term": "W/m2",
+					"code": 2135
+				},
+				{
+					"term": "W/m3",
+					"code": 2136
+				},
+				{
+					"term": "W/sr",
+					"code": 2137
+				},
+				{
+					"term": "Wb",
+					"code": 2138
+				},
+				{
+					"term": "Wb.m",
+					"code": 2139
+				},
+				{
+					"term": "Wb/m",
+					"code": 2140
+				},
+				{
+					"term": "deltaK",
+					"code": 2141
+				},
+				{
+					"term": "Euc",
+					"code": 2142
+				},
+				{
+					"term": "dAPI",
+					"code": 2143
+				},
+				{
+					"term": "gAPI",
+					"code": 2144
+				},
+				{
+					"term": "nAPI",
+					"code": 2145
+				},
+				{
+					"term": "kg/mol",
+					"code": 2146
+				}
+			]
+		}
+	}
+}

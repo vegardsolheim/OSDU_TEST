@@ -4,7 +4,16 @@
 
 # Milestone 16 Migration
 
+## PPDM reference-data Updates
 
+Patched schemas to adopt the PPDM description:
+
+* [MarkerType:1.0.1](MarkerType.1.0.0.md) 
+
+## Connected Data Sources/External Data Services EDS
+
+1. Augmented schema for [ConnectedSourceDataJob:1.3.0](ConnectedSourceDataJob.1.2.0.md) including AbstractProjectActivity.
+2. Augmented schema for [ConnectedSourceRegistryEntry:1.2.0](ConnectedSourceRegistryEntry.1.1.0.md) including AbstractProjectActivity.
 
 # Links
 

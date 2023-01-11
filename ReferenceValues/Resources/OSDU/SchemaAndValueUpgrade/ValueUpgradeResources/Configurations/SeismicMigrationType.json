@@ -1,0 +1,26 @@
+{
+  "{{NAMESPACE}}:reference-data--SeismicMigrationType:DepthMig-Kirch:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--SeismicMigrationType:PoststackDepthKirchhoff:"
+  },
+  "{{NAMESPACE}}:reference-data--SeismicMigrationType:DepthMig:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--SeismicMigrationType:PoststackDepth:"
+  },
+  "{{NAMESPACE}}:reference-data--SeismicMigrationType:PSDM-Kirch:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--SeismicMigrationType:PrestackDepthKirchhoff:"
+  },
+  "{{NAMESPACE}}:reference-data--SeismicMigrationType:PSDM:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--SeismicMigrationType:PrestackDepth:"
+  },
+  "{{NAMESPACE}}:reference-data--SeismicMigrationType:PSTM-Kirch:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--SeismicMigrationType:PrestackTimeKirchhoff:"
+  },
+  "{{NAMESPACE}}:reference-data--SeismicMigrationType:PSTM:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--SeismicMigrationType:PrestackTime:"
+  },
+  "{{NAMESPACE}}:reference-data--SeismicMigrationType:TimeMig-Kirch:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--SeismicMigrationType:PoststackTimeKirchhoff:"
+  },
+  "{{NAMESPACE}}:reference-data--SeismicMigrationType:TimeMig:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--SeismicMigrationType:PoststackTime:"
+  }
+}

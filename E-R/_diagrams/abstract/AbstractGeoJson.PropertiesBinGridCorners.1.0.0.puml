@@ -25,9 +25,5 @@ skinparam class {
 package "AbstractGeoJson·PropertiesBinGridCorners Outgoing Relationships View" <<rectangle>>
 {
 abstract "<size:16>AbstractGeoJson·PropertiesBinGridCorners</size>" as AbstractGeoJson·PropertiesBinGridCorners <<abstract>>
-
-class "Reference Data Relationships" <<reference-data>> {
-}
-"AbstractGeoJson·PropertiesBinGridCorners" .up.> "Reference Data Relationships"
 }
 @enduml

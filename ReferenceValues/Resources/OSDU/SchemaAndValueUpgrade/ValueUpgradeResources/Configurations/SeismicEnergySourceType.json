@@ -1,0 +1,14 @@
+{
+  "{{NAMESPACE}}:reference-data--SeismicEnergySourceType:Airgun:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--SeismicEnergySourceType:AirGun:"
+  },
+  "{{NAMESPACE}}:reference-data--SeismicEnergySourceType:Dynamite:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--SeismicEnergySourceType:Explosion.Dynamite:"
+  },
+  "{{NAMESPACE}}:reference-data--SeismicEnergySourceType:Vibroseis:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--SeismicEnergySourceType:Vibrator.Vibroseis:"
+  },
+  "{{NAMESPACE}}:reference-data--SeismicEnergySourceType:Watergun:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--SeismicEnergySourceType:Implosion.WaterGun:"
+  }
+}

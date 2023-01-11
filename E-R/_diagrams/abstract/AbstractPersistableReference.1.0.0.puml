@@ -25,9 +25,5 @@ skinparam class {
 package "AbstractPersistableReference Outgoing Relationships View" <<rectangle>>
 {
 abstract "<size:16>AbstractPersistableReference</size>" as AbstractPersistableReference <<abstract>>
-
-class "Reference Data Relationships" <<reference-data>> {
-}
-"AbstractPersistableReference" .up.> "Reference Data Relationships"
 }
 @enduml

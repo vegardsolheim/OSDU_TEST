@@ -12,7 +12,6 @@ from Scripts.Progress import Progress
 from Scripts.SchemaUpgradeConfiguration import SchemaUpgradeConfiguration, JoltConfiguration
 from Scripts.MainExampleGenerator import MainExampleGenerator
 
-
 class SchemaUpgradeConfigurationTester(object):
     __COMMAND_FMT = 'java -classpath "_jar/json-migration.jar" org.osdu.Migrate {} {}'
     __TEMP = SchemaUpgradeConfiguration.TEMP_PATH_NAME
@@ -23,16 +22,27 @@ class SchemaUpgradeConfigurationTester(object):
         if SchemaUpgradeConfigurationTester.__VALIDATOR is None:
             SchemaUpgradeConfigurationTester.__VALIDATOR = MainExampleGenerator.multi_record_validator()
         self.__errors = len(Logger.ERRORS)
+        search_for = entity_version.split(Constants.SEPARATOR_UNESCAPED)[-1]
         spec_files = Utility.find_files([SchemaUpgradeConfiguration.MIGRATION_RESOURCES], Constants.SCHEMA_ROOT,
-                                        entity_version + Constants.JSON_EXTENSION)
-        if spec_files and len(spec_files) == 1 and isinstance(spec_files[0], str):
-            if configuration := Utility.load_json(spec_files[0]):
-                jolt_configuration = JoltConfiguration.from_dict(configuration, spec_files[0])
-                source_entity_version = Constants.entity_version_from_kind(jolt_configuration.source_kind)
-                if records := Utility.find_files(Constants.EXAMPLES_FOLDER, Constants.SCHEMA_ROOT,
-                                                 source_entity_version + Constants.JSON_EXTENSION):
-                    record_path = records[0]
-                    self.__validate_one(entity_version, jolt_configuration, record_path)
+                                        search_for + Constants.JSON_EXTENSION)
+        for file in spec_files:
+            group = os.path.basename(os.path.dirname(file))
+            et = f'{group}{Constants.SEPARATOR_UNESCAPED}{os.path.basename(os.path.splitext(file)[0])}'
+            if et == entity_version:
+                self.__load_spec_and_validate(entity_version, file)
+
+    def __load_spec_and_validate(self, entity_version: str, file: str):
+        if configuration := Utility.load_json(file):
+            group = os.path.basename(os.path.dirname(file))
+            jolt_configuration = JoltConfiguration.from_dict(configuration, file)
+            source_entity_version = Constants.entity_version_from_kind(jolt_configuration.source_kind)
+            search_path = [*Constants.EXAMPLES_FOLDER, group]
+            if records := Utility.find_files(search_path, Constants.SCHEMA_ROOT,
+                                             source_entity_version + Constants.JSON_EXTENSION):
+                record_path = records[0]
+                Logger.stage_info_push(entity_version)
+                self.__validate_one(entity_version, jolt_configuration, record_path)
+                Logger.stage_info_pop()
 
     @staticmethod
     def reset():

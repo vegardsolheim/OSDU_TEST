@@ -27,9 +27,5 @@ package "AbstractLegalParentList Outgoing Relationships View" <<rectangle>>
 abstract "<size:16>AbstractLegalParentList</size>" as AbstractLegalParentList <<abstract>>
 class "AnyGroupTypeObject" <<any-group-type>>
 "AbstractLegalParentList" --> "*" "AnyGroupTypeObject" : "parents[]"
-
-class "Reference Data Relationships" <<reference-data>> {
-}
-"AbstractLegalParentList" .up.> "Reference Data Relationships"
 }
 @enduml

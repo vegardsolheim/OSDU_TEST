@@ -2,6 +2,7 @@ import json
 import os
 import html
 import copy
+import pathlib
 from typing import Union
 
 from Scripts.Utility import Utility
@@ -26,38 +27,44 @@ class ReferenceValueManifestReader(object):
         self.state = ''
         self.governance = ''
         self.manifest_records = []
+        self.file_path = ''
+        self.report_path = ''
 
-    def read_manifest(self, original_entity: str):
+    def read_manifest(self, report_path: str, original_entity: str):
+        self.report_path = report_path
         self.table.clear()
         self.headers.clear()
+        original_entity = original_entity.split(Constants.SEPARATOR_UNESCAPED)[-1]  # from now on group-type is same
         entity = original_entity if original_entity in self.scanner.manifests else \
-            self.scanner.find_latest_manifest_version(original_entity)
+                self.scanner.find_latest_manifest_version(original_entity)
         if entity:
-            self.truncated = False
-            self.entity = entity
-            self.original_entity = original_entity
-            file_path = self.scanner.manifests[entity]
-            self.state, self.governance = self.scanner.get_state__and_governance_for_entity(entity)
-            self.manifest_records = []
-            self.entity_name = Constants.entity_name_from_entity_version(entity)
-            id_name = f'`id` with prefix `namespace:reference-data--{self.entity_name}:`'
-            self.headers = [id_name, 'Code', 'Name', 'Alias', 'Description']
-            if os.path.isfile(file_path):
-                manifest = Utility.load_json(file_path)
-                self.manifest_records = manifest.get(Constants.MANIFEST_REF_DATA)
-                n = 0
-                for manifest_record in self.manifest_records:
-                    id_code = manifest_record.get(Constants.SYS_ID).split(':', 2)[-1]
-                    record = {id_name: id_code}
-                    if self.entity_name == 'UnitOfMeasureConfiguration':
-                        n = self.__uom_configuration_reference_value(manifest_record, record, n)
-                    elif self.entity_name in ['CoordinateReferenceSystem', 'CoordinateTransformation']:
-                        n = self.__geomatics_items(manifest_record, record, n)
-                    else:
-                        n = self.__default_reference_value(manifest_record, record, n)
+            self.__read_manifest_file(entity, original_entity)
 
-                    if self.truncated:
-                        break
+    def __read_manifest_file(self, entity, original_entity):
+        self.truncated = False
+        self.entity = entity
+        self.original_entity = original_entity
+        self.file_path = self.scanner.manifests[entity]
+        self.state, self.governance = self.scanner.get_state__and_governance_for_entity(entity)
+        self.manifest_records = []
+        self.entity_name = Constants.entity_name_from_entity_version(entity)
+        id_name = f'`id` with prefix `namespace:reference-data--{self.entity_name}:`'
+        self.headers = [id_name, 'Code', 'Name', 'Alias', 'Description']
+        if os.path.isfile(self.file_path):
+            manifest = Utility.load_json(self.file_path)
+            self.manifest_records = manifest.get(Constants.MANIFEST_REF_DATA)
+            n = 0
+            for manifest_record in self.manifest_records:
+                id_code = manifest_record.get(Constants.SYS_ID).split(':', 2)[-1]
+                record = {id_name: id_code}
+                if self.entity_name == 'UnitOfMeasureConfiguration':
+                    n = self.__uom_configuration_reference_value(manifest_record, record, n)
+                elif self.entity_name in ['CoordinateReferenceSystem', 'CoordinateTransformation']:
+                    n = self.__geomatics_items(manifest_record, record, n)
+                else:
+                    n = self.__default_reference_value(manifest_record, record, n)
+                if self.truncated:
+                    break
 
     def __default_reference_value(self, manifest_record, record: dict, n: int) -> int:
         for k, v in manifest_record.get(Constants.SYS_DATA, {}).items():
@@ -133,7 +140,7 @@ class ReferenceValueManifestReader(object):
     def is_ok(self) -> bool:
         return len(self.headers) > 0 and len(self.table) > 0
 
-    def __not_about_table(self) -> str:
+    def __note_about_table(self) -> str:
         n_all = len(self.manifest_records)
         if self.entity.startswith('UnitOfMeasureConfiguration'):
             return f'* The table below shows _flattened_ configuration elements of the first few configurations ' \
@@ -144,50 +151,63 @@ class ReferenceValueManifestReader(object):
         alr = 'shows all' if n_shw == n_all else f'{n_shw} of total'
         return f"* The table below {wrn}{alr} {n_all} values in the reference-values repository's manifest."
 
+    def __link_to_manifest(self) -> str:
+        if not self.manifest_records or not self.file_path:
+            return f'* No manifest found for {self.entity_name}'
+        rel_path = pathlib.Path(Utility.get_relative_path(self.file_path,
+                                                          os.path.dirname(self.report_path))).as_posix()
+        link = Constants.ARROW_LINK.format(self.entity_name, rel_path)
+        return f'* Link to the full reference value manifest for {link}.'
+
     def create_markdown(self) -> list:
         lines = []
         if self.is_ok():
-            last = '\n'
-            lines.append(f'\n# Reference Values for {self.entity}\n')
+            last = ['']
+            lines.extend(['', f'# Reference Values for {self.entity}', ''])
             if self.original_entity != self.entity:
                 lines.append(f'* **Note:** The example records refer to a newer schema version {self.entity}.')
             lines.extend((f'* Status: {self.state}', f'* Governance: {self.governance}'))
 
             if self.manifest_records:
-                lines.append(self.__not_about_table())
+                lines.append(self.__note_about_table())
+            lines.append(self.__link_to_manifest())
             lines.extend(self.__add_table_header())
             ref_records = []
             for item in self.table:
-                elements = []
-                deprecated = item.get('InactiveIndicator', 'False') == 'True'
-                for key in self.headers:
-                    value = item.get(key)
-                    if (
-                            '[]' in key
-                            and isinstance(value, list)
-                            or '[]' not in key
-                            and isinstance(value, list)
-                    ):
-                        value = ', <br>'.join(value)
-                    elif '[]' in key:
-                        value = ', <br>'.join(str(value).split(self.COL_SEP))
-                    elif value is not None:
-                        value = str(value)
-                    else:
-                        value = '-'
-                    decorator = '' if key == self.headers[0] or not deprecated else self.STRIKE
-                    elements.append(f'{decorator}{value.strip()}{decorator}')
+                elements = self.__create_table_cell_strings(item)
                 line = self.COL_SEP + self.COL_SEP.join(elements) + self.COL_SEP
                 ref_records.append(line.replace('{{NAMESPACE}}:reference-data--', ''))  # declutter
             if self.truncated:
-                last = '\n**_This reference value type contains more than 100 entries and is therefore ' \
-                           'truncated. See the reference-values repository for the complete list._**\n'
+                last.extend(['**_This reference value type contains more than 100 entries and is therefore '
+                           'truncated. See the reference-values repository for the complete list._**', ''])
             lines.extend(sorted(ref_records, key=str.casefold))
-            lines.append(last)
+            lines.extend(last)
         return lines
 
+    def __create_table_cell_strings(self, item: dict) -> list[str]:
+        elements = []
+        deprecated = item.get('InactiveIndicator', 'False') == 'True'
+        for key in self.headers:
+            value = item.get(key)
+            if (
+                    '[]' in key
+                    and isinstance(value, list)
+                    or '[]' not in key
+                    and isinstance(value, list)
+            ):
+                value = ', <br>'.join(value)
+            elif '[]' in key:
+                value = ', <br>'.join(str(value).split(self.COL_SEP))
+            elif value is not None:
+                value = str(value)
+            else:
+                value = '-'
+            decorator = '' if key == self.headers[0] or not deprecated else self.STRIKE
+            elements.append(f'{decorator}{value.strip()}{decorator}')
+        return elements
+
     def __add_table_header(self) -> list:
-        lines = ['\n', self.COL_SEP + self.COL_SEP.join(self.headers) + self.COL_SEP]
+        lines = [ '', self.COL_SEP + self.COL_SEP.join(self.headers) + self.COL_SEP]
         sep = ['-----' for _ in range(len(self.headers))]
         lines.append(self.COL_SEP + self.COL_SEP.join(sep) + self.COL_SEP)
         return lines
