@@ -58,18 +58,23 @@
     "AttributionPublication": "Example AttributionPublication",
     "AttributionRevision": "Example AttributionRevision",
     "CommitDate": "2021-02-08T21:36:40-05:00",
-    "UseCase": "Example UseCase",
-    "IsArray": true,
-    "Policy": "Example Policy",
-    "Paths": [
+    "Configurations": [
       {
-        "RelatedObjectID": "Example RelatedObjectID",
-        "RelatedObjectKind": "Example RelatedObjectKind",
-        "RelatedConditionProperty": "Example RelatedConditionProperty",
-        "RelatedConditionMatches": [
-          "Example RelatedConditionMatches"
-        ],
-        "ValuePath": "Example ValuePath"
+        "Name": "Example Name",
+        "UseCase": "Example UseCase",
+        "IsArray": true,
+        "Policy": "Example Policy",
+        "Paths": [
+          {
+            "RelatedObjectID": "Example RelatedObjectID",
+            "RelatedObjectKind": "Example RelatedObjectKind",
+            "RelatedConditionProperty": "Example RelatedConditionProperty",
+            "RelatedConditionMatches": [
+              "Example RelatedConditionMatches"
+            ],
+            "ValuePath": "Example ValuePath"
+          }
+        ]
       }
     ],
     "ExtensionProperties": {}

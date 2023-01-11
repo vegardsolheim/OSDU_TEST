@@ -1,0 +1,84 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--IndexPropertyPathConfiguration:work-product-component--WellLog:1.",
+      "kind": "osdu:wks:reference-data--IndexPropertyPathConfiguration:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "WellLog",
+        "Description": "The index property list for WellLog:1., valid for all WellLog kinds for major version 1.",
+        "Code": "work-product-component--WellLog:1.",
+        "AttributionAuthority": "OSDU",
+        "Configurations": [
+          {
+            "Name": "Wellbore.Name",
+            "Policy": "ExtractFirstMatch",
+            "Paths": [
+              {
+                "RelatedObjectKind": "opendes:wks:master-data--Wellbore:3",
+                "RelatedObjectID": "data.WellboreID",
+                "ValuePath": "data.VirtualProperties.DefaultName"
+              },
+              {
+                "RelatedObjectKind": "opendes:wks:master-data--Wellbore:3",
+                "RelatedObjectID": "data.WellboreID",
+                "ValuePath": "data.FacilityName"
+              }
+            ],
+            "UseCase": "As a user I want to discover WellLog instances by the wellbore's name value."
+          },
+          {
+            "Name": "Well.SpatialLocation",
+            "Policy": "ExtractFirstMatch",
+            "Paths": [
+              {
+                "RelatedObjectKind": "opendes:wks:master-data--Wellbore:3",
+                "RelatedObjectID": "data.WellboreID",
+                "ValuePath": "index.Well.DefaultLocation"
+              },
+              {
+                "RelatedObjectKind": "opendes:wks:master-data--Wellbore:3",
+                "RelatedObjectID": "data.WellboreID",
+                "ValuePath": "data.VirtualProperties.DefaultLocation"
+              },
+              {
+                "RelatedObjectKind": "opendes:wks:master-data--Wellbore:3",
+                "RelatedObjectID": "data.WellboreID",
+                "ValuePath": "data.ProjectedBottomHoleLocation"
+              },
+              {
+                "RelatedObjectKind": "opendes:wks:master-data--Wellbore:3",
+                "RelatedObjectID": "data.WellboreID",
+                "ValuePath": "data.GeographicBottomHoleLocation"
+              },
+              {
+                "RelatedObjectKind": "opendes:wks:master-data--Wellbore:3",
+                "RelatedObjectID": "data.WellboreID",
+                "ValuePath": "data.SpatialLocation"
+              }
+            ],
+            "UseCase": "As a user I want to discover WellLog instances by spatial location."
+          }
+        ],
+        "Source": "Workbook ReferenceValues/Authoring/IndexPropertyPathConfiguration.1.0.0.xlsx; commit SHA 9e7291cc.",
+        "CommitDate": "2023-01-11T07:41:52+00:00"
+      }
+    }
+  ]
+}

@@ -54,6 +54,9 @@
   "osdu:wks:AbstractGridRepresentation:1.0.0": {
     "IndexableElementCount[]": "object"
   },
+  "osdu:wks:AbstractIndexPropertyConfiguration:1.0.0": {
+    "x-osdu-index-property-configuration[]": "object"
+  },
   "osdu:wks:AbstractMaster:1.0.0": {
     "NameAliases[]": "nested",
     "GeoContexts[]": "nested"
@@ -846,6 +849,9 @@
     "data.GeoContexts[]": "nested",
     "data.WellboreOpeningStates[]": "nested"
   },
+  "osdu:wks:master-data--WellboreSC:1.0.0": {
+    "data.Counters[]": "nested"
+  },
   "osdu:wks:reference-data--ActivityCode:1.0.0": {
     "data.NameAlias[]": "nested"
   },
@@ -1003,6 +1009,10 @@
   "osdu:wks:reference-data--DataRulePurposeType:1.0.0": {
     "data.NameAlias[]": "nested"
   },
+  "osdu:wks:reference-data--DenormalizationAndCounterConfiguration:1.0.0": {
+    "data.NameAlias[]": "nested",
+    "data.Configurations[]": "nested"
+  },
   "osdu:wks:reference-data--DepositionGeometryType:1.0.0": {
     "data.NameAlias[]": "nested"
   },
@@ -1135,6 +1145,11 @@
   },
   "osdu:wks:reference-data--InSARProcessingType:1.0.0": {
     "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--IndexPropertyPathConfiguration:1.0.0": {
+    "data.NameAlias[]": "nested",
+    "data.Configurations[]": "object",
+    "data.Configurations[].Paths[]": "object"
   },
   "osdu:wks:reference-data--IndexableElement:1.0.0": {
     "data.NameAlias[]": "nested"
