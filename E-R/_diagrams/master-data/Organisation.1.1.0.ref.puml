@@ -210,6 +210,7 @@ FacilityStateType  →  NameAlias[].DefinitionOrganisationID
 FacilityType  →  NameAlias[].DefinitionOrganisationID
 FaultThrowType  →  NameAlias[].DefinitionOrganisationID
 FeatureType  →  NameAlias[].DefinitionOrganisationID
+FluidContactType  →  NameAlias[].DefinitionOrganisationID
 FluidPhaseType  →  NameAlias[].DefinitionOrganisationID
 FluidPropertyFacetName  →  NameAlias[].DefinitionOrganisationID
 FluidPropertyName  →  NameAlias[].DefinitionOrganisationID
@@ -559,9 +560,9 @@ CompanyID
 ServiceCompanyID
 }
 }
-"Abstract" -->  "Organisation" 
-"MasterData" -->  "Organisation" 
-"WorkProductComponent" -->  "Organisation" 
+"Abstract" -->  "Organisation"
+"MasterData" -->  "Organisation"
+"WorkProductComponent" -->  "Organisation"
 abstract "AbstractMaster" <<Abstraction>>
 "Organisation" -right-|>  "AbstractMaster"
 }

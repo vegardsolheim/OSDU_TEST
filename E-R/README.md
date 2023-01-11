@@ -1,10 +1,10 @@
 <a name="TOC"></a>
 ### Table of Contents
- 
+
 [[_TOC_]]
- 
+
 # List of Documented Entities
- 
+
 * Link to entity type documentation &mdash; _Schema description_
 
 [Back to TOC](#TOC)
@@ -238,6 +238,7 @@
 * [FacilityType.1.0.0](reference-data/FacilityType.1.0.0.md) &mdash; _Used to identify and describe the type of facility. A facility is a grouping of equipment that is located within a specific geographic boundary or site and that is used in the context of energy-related activities such as exploration, extraction, generation, storage, processing, disposal, supply, or transfer. Clarifications: (1) A facility may be surface or subsurface located. (2) Usually facility equipment is commonly owned or operated. (3) Industry definitions may vary and differ from this one._
 * [FaultThrowType.1.0.0](reference-data/FaultThrowType.1.0.0.md) &mdash; _Classification of the fault throw type, e.g. reverse, normal etc._
 * [FeatureType.1.0.0](reference-data/FeatureType.1.0.0.md) &mdash; _Used to describe the type of features._
+* [FluidContactType.1.0.0](reference-data/FluidContactType.1.0.0.md) &mdash; _Describes the kind of contact of this boundary._
 * [FluidPhaseType.1.0.0](reference-data/FluidPhaseType.1.0.0.md) &mdash; _The fluid phase present in a geological unit's pore space. Examples: aquifer, gas cap, oil column, etc._
 * [FluidPropertyFacetName.1.0.0](reference-data/FluidPropertyFacetName.1.0.0.md) &mdash; _Reference list of facet names, includes items such as such as  Minimum, Maximum  and Average_
 * [FluidPropertyName.1.0.0](reference-data/FluidPropertyName.1.0.0.md) &mdash; _Fluid properties such as Ph, Pv, Yp, Oil/Water Ratio_
