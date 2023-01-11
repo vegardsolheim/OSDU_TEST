@@ -238,27 +238,27 @@
       {
         "EffectiveDateTime": "2020-02-13T09:13:15.55Z",
         "TerminationDateTime": "2020-02-13T09:13:15.55Z",
-        "ActivityStatusID": "namespace:reference-data--ActivityStatus:SomeUniqueActivityStatusID:",
+        "ActivityStatusID": "namespace:reference-data--ActivityStatus:Planned:",
         "Remark": "Example Remark"
       }
     ],
     "LastActivityState": {
       "EffectiveDateTime": "2020-02-13T09:13:15.55Z",
       "TerminationDateTime": "2020-02-13T09:13:15.55Z",
-      "ActivityStatusID": "namespace:reference-data--ActivityStatus:SomeUniqueActivityStatusID:",
+      "ActivityStatusID": "namespace:reference-data--ActivityStatus:Planned:",
       "Remark": "Example Remark"
     },
     "Name": "Example Name",
     "WellID": "namespace:master-data--Well:SomeUniqueWellID:",
-    "WellActivityType": "namespace:reference-data--WellActivityType:SomeUniqueWellActivityTypeID:",
+    "WellActivityType": "namespace:reference-data--WellActivityType:drilling:",
     "WellActivityDescription": "Example Well Activity Description",
     "WellActivityObjective": [
       "Example WellActivityObjective"
     ],
     "EstimatedDuration": 12345.6,
-    "WellheadConnection": "namespace:reference-data--WellheadConnection:SomeUniqueWellheadConnectionID:",
+    "WellheadConnection": "namespace:reference-data--WellheadConnection:4g_acme:",
     "TechnologyApplied": [
-      "namespace:reference-data--WellTechnologyApplied:SomeUniqueWellTechnologyAppliedID:"
+      "namespace:reference-data--WellTechnologyApplied:rotary_kelly_driven:"
     ],
     "StartDateTime": "2020-02-13T09:13:15.55Z",
     "EndDateTime": "2020-02-13T09:13:15.55Z",
