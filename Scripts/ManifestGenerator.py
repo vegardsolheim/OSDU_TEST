@@ -1564,6 +1564,7 @@ class ManifestGenerator(object):
         records = []
         ids = []
         n = 2
+        kind = None
         for row in reader.table:
             identity = self.__make_id(reader, row, n)
             if identity is not None:
@@ -1580,6 +1581,7 @@ class ManifestGenerator(object):
                         Logger.log_error_or_warning(f'Error: duplicate id: {identity}')
                     else:
                         ids.append(identity)
+                    kind = new_record.get(Constants.SYS_KIND)
         records = self.__swap_placeholders(records)
         if len(records) < previous_count:
             wbn = os.path.basename(file_path).replace(RvConstants.JSON, '')
@@ -1591,7 +1593,7 @@ class ManifestGenerator(object):
                                    RvConstants.REFERENCE_DATA: records},
                                   file_path)
         if wrote or sha == GitScanner.NO_SHA:
-            self.__handle_item_required(file_path, sha)
+            self.__handle_item_required(file_path, sha, kind)
         Logger.CONTEXT = ''
 
     @staticmethod
@@ -1831,12 +1833,16 @@ class ManifestGenerator(object):
         return value
 
     @staticmethod
-    def __handle_item_required(file_path: str, sha: str):
+    def __handle_item_required(file_path: str, sha: str, kind: Union[str, None] = None):
         if sha != GitScanner.NO_SHA:
             ItemsRequiringUpdates.done_with_required_update(ItemsRequiringUpdates.REFERENCE_VALUE_WORKBOOKS, file_path)
         elif sha == ManifestGenerator.SKIPPED:
             return
         bn = os.path.basename(os.path.splitext(file_path)[0])
+        if kind is not None:
+            base_name = kind.split(Constants.SEPARATOR_UNESCAPED)[-1].replace(':', '.')
+            if base_name != bn:
+                return
         path = os.path.join(Constants.SCHEMA_ROOT, *Constants.EXAMPLES_FOLDER,
                             Constants.REFERENCE_DATA_GROUP_TYPE, f'{bn}{Constants.JSON_EXTENSION}')
         ItemsRequiringUpdates.add_required_update(ItemsRequiringUpdates.GENERATED_EXAMPLES, path)
