@@ -21,6 +21,7 @@ from Scripts.DerivedPropertiesAndRelationships import DerivedPropertiesAndRelati
 from Scripts.VirtualProperties import VirtualProperties
 from Scripts.SemanticVersionComparison import SemanticVersionComparison
 from Scripts.Progress import Progress
+from Scripts.ItemsRequiringUpdates import ItemsRequiringUpdates
 
 
 class OsduSchemaComposer(object):
@@ -53,6 +54,7 @@ class OsduSchemaComposer(object):
     def __init__(self, arguments=None):
         if arguments is None:
             arguments = self.arguments()
+        ItemsRequiringUpdates.clear_required_update_category(ItemsRequiringUpdates.SCHEMA_SPELLING)
         self.recursion_level = 0
         self.__current_ref_type = None
         # create schema properties independent of review state?
@@ -780,7 +782,11 @@ class OsduSchemaComposer(object):
         return found
 
     def __check_spelling(self):
-        self.spell.context = f'{self.entity_info.group_type}/{self.entity_info.entity_type}.{self.entity_info.major_version}.{self.entity_info.minor_version}.{self.entity_info.patch_version}'
+        self.spell.context = f'{self.entity_info.group_type}{Constants.SEPARATOR_UNESCAPED}' \
+                             f'{self.entity_info.entity_type}.' \
+                             f'{self.entity_info.major_version}.' \
+                             f'{self.entity_info.minor_version}.' \
+                             f'{self.entity_info.patch_version}'
 
         self.__traverse_schema_for_spelling(self.spell, self.schema, self.entity_info.entity_type, 'Root')
 
@@ -794,6 +800,7 @@ class OsduSchemaComposer(object):
             errors.update(spell.check_text(title))
             if len(errors) > 0:
                 Logger.log_spelling(f"Generated {spell.context} Spelling [{entity} {key}]: {', '.join(errors)}")
+                ItemsRequiringUpdates.add_required_update(ItemsRequiringUpdates.SCHEMA_SPELLING, spell.context)
 
             for key, value in schema.items():
                 OsduSchemaComposer.__traverse_schema_for_spelling(spell, value, entity, key)

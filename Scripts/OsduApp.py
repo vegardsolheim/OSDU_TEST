@@ -69,6 +69,77 @@ class PairedRepos(object):
         Utility.save_json(self.setup, self.PATH, True)
 
 
+class HintsDialog(wx.Dialog):
+    def __init__(self, parent):
+        # items_requiring_updates = ItemsRequiringUpdates
+        title = 'Schema Generation Status'
+        size = wx.Size(550, 220)
+        super().__init__(parent=parent, title=title,
+                         size=size,
+                         style=wx.DEFAULT_DIALOG_STYLE | wx.RESIZE_BORDER)
+        self.panel = wx.Panel(self)
+        self.buttonOk = wx.Button(self, wx.ID_OK)
+        self.buttonCancel = wx.Button(self, wx.ID_CANCEL)
+        #
+        self.sizerB = wx.StdDialogButtonSizer()
+        self.sizerB.AddButton(self.buttonCancel)
+        self.sizerB.AddButton(self.buttonOk)
+        self.sizerB.Realize()
+
+        self.sizer = wx.BoxSizer(wx.VERTICAL)
+        panel_sizer = wx.BoxSizer(wx.VERTICAL)
+        label_rv = wx.StaticText(self.panel, label="Reference Values:", style=wx.ALIGN_RIGHT)
+        l_size = label_rv.GetSize()
+        label_sc = wx.StaticText(self.panel, label="Schemas:", style=wx.ALIGN_RIGHT, size=l_size)
+        label_ex = wx.StaticText(self.panel, label="Examples:", style=wx.ALIGN_RIGHT, size=l_size)
+        label_dc = wx.StaticText(self.panel, label="Documentation:", style=wx.ALIGN_RIGHT, size=l_size)
+
+        # Schema status
+        txt = ItemsRequiringUpdates.get_state(ItemsRequiringUpdates.SCHEMAS)
+        bs0 = wx.BoxSizer(wx.HORIZONTAL)
+        bs0.Add(label_sc, 1, wx.EXPAND | wx.ALL, 5)
+        self.text_sc = wx.StaticText(self.panel, label=txt,
+                                     style=wx.ALIGN_LEFT | wx.SUNKEN_BORDER | wx.ST_NO_AUTORESIZE)
+        bs0.Add(self.text_sc, 2, wx.EXPAND | wx.ALL, 5)
+        panel_sizer.Add(bs0, flag=wx.EXPAND | wx.LEFT | wx.RIGHT, border=5)
+        # ReferenceValues status
+        txt = ItemsRequiringUpdates.get_state(ItemsRequiringUpdates.REFERENCE_VALUE_WORKBOOKS)
+        bs0 = wx.BoxSizer(wx.HORIZONTAL)
+        bs0.Add(label_rv, 1, wx.EXPAND | wx.ALL, 5)
+        self.text_rv = wx.StaticText(self.panel, label=txt,
+                                     style=wx.ALIGN_LEFT | wx.SUNKEN_BORDER | wx.ST_NO_AUTORESIZE)
+        bs0.Add(self.text_rv, 2, wx.EXPAND | wx.ALL, 5)
+        panel_sizer.Add(bs0, flag=wx.EXPAND | wx.LEFT | wx.RIGHT, border=5)
+        # Examples
+        txt = ItemsRequiringUpdates.get_state(ItemsRequiringUpdates.GENERATED_EXAMPLES)
+        bs0 = wx.BoxSizer(wx.HORIZONTAL)
+        bs0.Add(label_ex, 1, wx.EXPAND | wx.ALL, 5)
+        self.text_ex = wx.StaticText(self.panel, label=txt,
+                                     style=wx.ALIGN_LEFT | wx.SUNKEN_BORDER | wx.ST_NO_AUTORESIZE)
+        bs0.Add(self.text_ex, 2, wx.EXPAND | wx.ALL, 5)
+        panel_sizer.Add(bs0, flag=wx.EXPAND | wx.LEFT | wx.RIGHT, border=5)
+        # Documentation
+        txt = ItemsRequiringUpdates.get_state(ItemsRequiringUpdates.DOCUMENTATION_MDS)
+        bs0 = wx.BoxSizer(wx.HORIZONTAL)
+        bs0.Add(label_dc, 1, wx.EXPAND | wx.ALL, 5)
+        self.text_dc = wx.StaticText(self.panel, label=txt,
+                                     style=wx.ALIGN_LEFT | wx.SUNKEN_BORDER | wx.ST_NO_AUTORESIZE)
+        bs0.Add(self.text_dc, 2, wx.EXPAND | wx.ALL, 5)
+        panel_sizer.Add(bs0, flag=wx.EXPAND | wx.LEFT | wx.RIGHT, border=5)
+        # complete
+        self.sizer.Add(self.panel, border=5, flag=wx.EXPAND | wx.ALIGN_LEFT | wx.ALL)
+        self.panel.SetSizer(panel_sizer)
+        self.sizer.Add(self.sizerB, border=5, flag=wx.ALIGN_RIGHT | wx.ALL)
+        self.SetSizer(self.sizer)
+
+    @staticmethod
+    def launch(parent) -> bool:
+        with HintsDialog(parent) as dlg:
+            if dlg.ShowModal() == wx.ID_OK:
+                return True
+        return False
+
+
 class ProposalSelector(wx.Dialog):
     PATTERN = "^[\w\-\.]+.[0-9]+.[0-9]+.[0-9]+$"
     VERSION_PATTERN = "^[0-9]+.[0-9]+.[0-9]+$"
@@ -625,34 +696,42 @@ class OsduApp(wx.Frame):
             with wx.GenericMessageDialog(self, f'Fatal Error\n{str(err)}', style=wx.OK) as message:
                 message.ShowModal()
         self.__start_and_finish_logging(start=False)
+        HintsDialog.launch(self.panel)
 
     def __execute_selected_steps(self):
+        action = False
         if self.composer_to_run.GetValue():
             Logger.stage_info_push('Schema Generation')
             OsduSchemaComposer(arguments=self.__schema_generator_arguments())
             Progress.increment_schemas(finish=True)
             Logger.stage_info_pop()
+            action = True
         if self.reference_values_to_run.GetValue():
             Logger.stage_info_push('Reference Value Manifests')
             arguments = self.__manifest_generator_arguments()
             ManifestGenerator(arguments)
             Logger.stage_info_pop()
+            action = True
         if self.example_to_run.GetValue():
             Logger.stage_info_push('Examples')
             example_args = self.__example_arguments()
             MainExampleGenerator(example_args)
             Progress.increment_examples(finish=True)
             Logger.stage_info_pop()
+            action = True
         if self.documentation_to_run.GetValue():
             Logger.stage_info_push('Documentation')
             er_arguments = ErAnalyzerArguments()
             ErAnalyzer(er_arguments)
             Progress.increment_documentations(finish=True)
             Logger.stage_info_pop()
+            action = True
         if self.guides_to_run.GetValue():
             self.__update_guides_and_worked_examples()
         if self.upgrades_to_run.GetValue():
             self.__run_schema_upgrades()
+            action = True
+        ItemsRequiringUpdates.schema_generation_run(action)
         ItemsRequiringUpdates.save()
 
     @staticmethod

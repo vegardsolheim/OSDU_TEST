@@ -4,13 +4,20 @@ from Scripts.Utility import Utility
 
 
 class ItemsRequiringUpdates(object):
+    SCHEMAS = 'Schemas'
+    SCHEMA_SPELLING = 'SchemaSpellingIssues'
     REFERENCE_VALUE_WORKBOOKS = 'ReferenceValueWorkbooks'
+    REFERENCE_VALUES_SPELLING = 'ReferenceValueWorkbooksSpelling'
     GENERATED_EXAMPLES = 'GeneratedExamples'
     DOCUMENTATION_MDS = 'DocumentationMarkdowns'
+    HAS_RUN = 'HasSchemaGenerationBeenRun'
     BRANCH = 'Branch'
     __REQUIRING_UPDATES = {}
-    __KEYS = [REFERENCE_VALUE_WORKBOOKS, GENERATED_EXAMPLES, DOCUMENTATION_MDS]
+    __KEYS = [SCHEMAS, SCHEMA_SPELLING,
+              REFERENCE_VALUE_WORKBOOKS, REFERENCE_VALUES_SPELLING,
+              GENERATED_EXAMPLES, DOCUMENTATION_MDS]
     __REQUIRING_UPDATES_PATH = os.path.join(Constants.SCHEMA_ROOT, 'Scripts', '.FilesRequiringUpdates.json')
+    __SPELLING_WARNING = '; Schemas contain suspicious words, spelling?'
 
     def __init__(self, branch_name: str):
         if os.path.isfile(ItemsRequiringUpdates.__REQUIRING_UPDATES_PATH) and \
@@ -27,6 +34,12 @@ class ItemsRequiringUpdates(object):
         if the_item not in current_list:
             current_list.append(the_item)
         ItemsRequiringUpdates.__REQUIRING_UPDATES[key] = current_list
+
+    @staticmethod
+    def clear_required_update_category(key: str):
+        if key not in ItemsRequiringUpdates.__KEYS:
+            return
+        ItemsRequiringUpdates.__REQUIRING_UPDATES[key] = []
 
     @staticmethod
     def done_with_required_update(key: str, the_item: str):
@@ -47,7 +60,26 @@ class ItemsRequiringUpdates(object):
                           ItemsRequiringUpdates.__REQUIRING_UPDATES_PATH, True)
 
     @staticmethod
+    def schema_generation_run(has_run=True):
+        ItemsRequiringUpdates.__REQUIRING_UPDATES[ItemsRequiringUpdates.HAS_RUN] = has_run
+
+    @staticmethod
+    def get_state(key: str) -> str:
+        if key not in ItemsRequiringUpdates.__KEYS:
+            return f'No state for {key}'
+        message = 'Please re-run' if ItemsRequiringUpdates.__REQUIRING_UPDATES.get(key, []) \
+            else 'OK'
+        if key == ItemsRequiringUpdates.SCHEMAS:
+            if ItemsRequiringUpdates.__REQUIRING_UPDATES.get(ItemsRequiringUpdates.SCHEMA_SPELLING, []):
+                message += ItemsRequiringUpdates.__SPELLING_WARNING
+        elif key == ItemsRequiringUpdates.REFERENCE_VALUE_WORKBOOKS:
+            if ItemsRequiringUpdates.__REQUIRING_UPDATES.get(ItemsRequiringUpdates.REFERENCE_VALUES_SPELLING, []):
+                message += ItemsRequiringUpdates.__SPELLING_WARNING
+        return message
+
+    @staticmethod
     def change_branch(branch_name: str):
         if ItemsRequiringUpdates.__REQUIRING_UPDATES.get(ItemsRequiringUpdates.BRANCH, '') != branch_name:
-            ItemsRequiringUpdates.__REQUIRING_UPDATES = {ItemsRequiringUpdates.BRANCH: branch_name}
+            ItemsRequiringUpdates.__REQUIRING_UPDATES = {ItemsRequiringUpdates.BRANCH: branch_name,
+                                                         ItemsRequiringUpdates.HAS_RUN: False}
             ItemsRequiringUpdates.save()
