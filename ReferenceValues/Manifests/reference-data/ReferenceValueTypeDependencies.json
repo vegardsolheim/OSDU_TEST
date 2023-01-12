@@ -299,6 +299,7 @@
     "WellStatusSummary.1.0.0",
     "WellTechnologyApplied.1.0.0",
     "WellboreOpeningStateType.1.0.0",
+    "WellboreReason.1.0.0",
     "WellboreTrajectoryType.1.0.0",
     "WellheadConnection.1.0.0",
     "WorkflowPersonaType.1.0.0",
