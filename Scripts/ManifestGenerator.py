@@ -1450,7 +1450,10 @@ class ManifestGenerator(object):
                 source_date = self.__source_file_date(d)
                 if not self.force and source_date < manifest_date:
                     RvConstants.prn(f'Skipped {key}, - already up to date.')
-                    self.__handle_item_required(path, self.SKIPPED)
+                    m_path = self.__determine_manifest_path(key)
+                    records = ReferenceCatalogs.load_manifest_records(m_path)
+                    kind = records[0].get(Constants.SYS_KIND, '') if records else ''
+                    self.__handle_item_required(path, self.SKIPPED, kind)
                     continue
                 RvConstants.prn(f'Reading {os.path.basename(d[RvConstants.PATH])}...')
                 reader = WorkbookReader(path,
@@ -1834,15 +1837,15 @@ class ManifestGenerator(object):
 
     @staticmethod
     def __handle_item_required(file_path: str, sha: str, kind: Union[str, None] = None):
-        if sha != GitScanner.NO_SHA:
-            ItemsRequiringUpdates.done_with_required_update(ItemsRequiringUpdates.REFERENCE_VALUE_WORKBOOKS, file_path)
-        elif sha == ManifestGenerator.SKIPPED:
-            return
         bn = os.path.basename(os.path.splitext(file_path)[0])
         if kind is not None:
             base_name = kind.split(Constants.SEPARATOR_UNESCAPED)[-1].replace(':', '.')
-            if base_name != bn:
-                return
+            if base_name != bn:  # this ignores all special files (Cost units CRS catalog helpers,...)
+                return  # example base_name='UnitOfMeasure.1.0.0', bn='UnitOfMeasure.1.0.0.CostUnits' => ignore
+        if sha != GitScanner.NO_SHA:
+            ItemsRequiringUpdates.done_with_required_update(ItemsRequiringUpdates.REFERENCE_VALUE_WORKBOOKS, file_path)
+        elif sha == ManifestGenerator.SKIPPED:
+            return  # keep the status unchanged
         path = os.path.join(Constants.SCHEMA_ROOT, *Constants.EXAMPLES_FOLDER,
                             Constants.REFERENCE_DATA_GROUP_TYPE, f'{bn}{Constants.JSON_EXTENSION}')
         ItemsRequiringUpdates.add_required_update(ItemsRequiringUpdates.GENERATED_EXAMPLES, path)
