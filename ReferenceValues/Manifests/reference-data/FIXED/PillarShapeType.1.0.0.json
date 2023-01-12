@@ -1,0 +1,95 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--PillarShapeType:vertical",
+      "kind": "osdu:wks:reference-data--PillarShapeType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "vertical",
+        "Description": "The pillar is parallel to a vertical line",
+        "Code": "vertical",
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "From RESQML 2.0.1 Data Exchange format",
+        "ID": "vertical",
+        "Source": "Workbook Published/PillarShapeType.1.0.0.xlsx; commit SHA 285303df.",
+        "CommitDate": "2022-01-06T09:31:36+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PillarShapeType:straight",
+      "kind": "osdu:wks:reference-data--PillarShapeType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "straight",
+        "Description": "The pillar is straight as a segment/line and not vertical",
+        "Code": "straight",
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "From RESQML 2.0.1 Data Exchange format",
+        "ID": "straight",
+        "Source": "Workbook Published/PillarShapeType.1.0.0.xlsx; commit SHA 285303df.",
+        "CommitDate": "2022-01-06T09:31:36+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PillarShapeType:curved",
+      "kind": "osdu:wks:reference-data--PillarShapeType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "curved",
+        "Description": "The pillar is not straight",
+        "Code": "curved",
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "From RESQML 2.0.1 Data Exchange format",
+        "ID": "curved",
+        "Source": "Workbook Published/PillarShapeType.1.0.0.xlsx; commit SHA 285303df.",
+        "CommitDate": "2022-01-06T09:31:36+01:00"
+      }
+    }
+  ]
+}

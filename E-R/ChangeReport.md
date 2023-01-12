@@ -1089,3 +1089,15 @@ Changes to entity schemas:
        governance for this reference value list. The description has been improved and a revised reference value list
        has been published. Deprecation information is available
        in [this migration note](../Guides/MigrationGuides/M16/MarkerType.1.0.0.md).
+2. **Connected Source/External Data Services**
+    1. New [`osdu:wks:reference-data--ExternalReferenceValueMapping:1.0.0`](./reference-data/ExternalReferenceValueMapping.1.0.0.md)
+       enabling re-usable reference value look-ups, scoped by [ExternalCatalogNamespace](./reference-data/ExternalCatalogNamespace.1.0.0.md),
+       which can be used both in context of EDS and general ingestion use cases. This mechanism supersedes 
+       `data.ReferenceValueMappings` in [ConnectedSourceRegistryEntry](./master-data/ConnectedSourceRegistryEntry.1.1.0.md).
+    2. [`osdu:wks:master-data--ConnectedSourceDataJob:1.3.0`](./master-data/ConnectedSourceDataJob.1.3.0.md) includes
+       now [AbstractProjectActivity:1.1.0](./abstract/AbstractProjectActivity.1.1.0.md) for dynamic extensions and 
+       governance via ActivityTemplate, see [note](../Guides/MigrationGuides/M16/ConnectedSourceDataJob.1.2.0.md). 
+    3. [`osdu:wks:master-data--ConnectedSourceRegistryEntry:1.2.0`](./master-data/ConnectedSourceRegistryEntry.1.2.0.md) 
+       includes now
+       [AbstractProjectActivity:1.1.0](./abstract/AbstractProjectActivity.1.1.0.md) for dynamic extensions and 
+       governance via ActivityTemplate, see [note](../Guides/MigrationGuides/M16/ConnectedSourceRegistryEntry.1.1.0.md). 

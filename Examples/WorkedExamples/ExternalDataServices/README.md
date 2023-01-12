@@ -1,3 +1,5 @@
+<a name="TOC"></a>
+
 [[_TOC_]]
 
 # External Data Services
@@ -40,6 +42,10 @@ The following terms are used throughout the document:
 
 - **Source Registry**: a term used to describe entire collection of records of type ConnectedSourceRegistryEntry and
   ConnectedSourceDataJob persisted in the Consuming OSDU Platform.
+
+[Back to TOC](#TOC)
+
+---
 
 ## High-level Overview
 
@@ -105,5 +111,123 @@ The `dataset--ConnectedSource.Generic` refers back to the
   , and
 * the historical record, which created the `work-product-component--WellLog` and `dataset--ConnectedSource.Generic`
   , `master-data--ConnectedSourceDataJob`
-  with [`partition-id:master-data--ConnectedSourceDataJob:77f02eed-9c3a-5795-8eda-84d91cbb2614`](./master-data/ConnectedSourceDataJob-Example.json)
-  .
+  with [`partition-id:master-data--ConnectedSourceDataJob:77f02eed-9c3a-5795-8eda-84d91cbb2614`](./master-data/ConnectedSourceDataJob-Example.json).
+
+[Back to TOC](#TOC)
+
+---
+
+### ConnectedSourceDataJob as Activity
+
+The use of OSDU [the activity concepts](../../../E-R/abstract/AbstractProjectActivity.1.1.0.md) offers flexible
+adaptation and customizations of ConnectedSourceDataJob instances. Frequently used properties are conveniently modelled
+as properties while others are expressed via named parameters. 
+
+For some applications it turned out that an additional schema authority identifier for the source system/platform
+instance. for this a `data.Parameter` with the Title "ConnectedSourceSchemaAuthority" was added.
+
+<details>
+
+<summary markdown="span">ConnectedSourceDataJob - Supplementary ConnectedSourceSchemaAuthority</summary>
+
+<OsduImportJSON>[ConnectedSourceDataJob, full record](master-data/ConnectedSourceDataJob-Example.json#only.data.ActivityTemplateID|Parameters)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "ActivityTemplateID": "partition-id:master-data--ActivityTemplate:ConnectedDataSourceJob-ActivityTemplate-001:",
+    "Parameters": [
+      {
+        "Title": "ConnectedSourceSchemaAuthority",
+        "Selection": "Selected by default",
+        "StringParameter": "osdu",
+        "ParameterKindID": "partition-id:reference-data--ParameterKind:String:",
+        "ParameterRoleID": "partition-id:reference-data--ParameterRole:Input:"
+      },
+      {
+        "Title": "FetchStartDateTime",
+        "Selection": "Set by the Job",
+        "StringParameter": "2020-02-01T09:28:56.321-10:00",
+        "ParameterKindID": "partition-id:reference-data--ParameterKind:String:",
+        "ParameterRoleID": "partition-id:reference-data--ParameterRole:Output:"
+      },
+      {
+        "Title": "FetchEndDateTime",
+        "Selection": "Set by the Job",
+        "StringParameter": "2020-02-01T09:28:56.321-10:00",
+        "ParameterKindID": "partition-id:reference-data--ParameterKind:String:",
+        "ParameterRoleID": "partition-id:reference-data--ParameterRole:Output:"
+      }
+    ]
+  }
+}
+```
+
+</details>
+
+Please note the `data.ActivityTemplateID` in the example above — this reference identifies an ActivityTemplate record,
+which defines the expected parameter details — which value type, cardinality, and potential defaults. The example
+ActivityTemplate record contains only one parameter definition, the parameter with title 
+"ConnectedSourceSchemaAuthority". 
+
+<details>
+
+<summary markdown="span">ActivityTemplate - Defining the expected ConnectedSourceSchemaAuthority parameter</summary>
+
+<OsduImportJSON>[ActivityTemplate, full record](master-data/ConnectedSourceDataJob-ActivityTemplate-001.json#only.data.Parameters)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "Parameters": [
+      {
+        "Title": "ConnectedSourceSchemaAuthority",
+        "AllowedParameterKind": "partition-id:reference-data--ParameterKind:String:",
+        "IsInput": true,
+        "IsOutput": false,
+        "MaxOccurs": 1,
+        "MinOccurs": 1,
+        "DefaultValue": {
+          "Title": "ConnectedSourceSchemaAuthority",
+          "Selection": "Selected by default",
+          "StringParameter": "osdu",
+          "ParameterKindID": "partition-id:reference-data--ParameterKind:String:",
+          "ParameterRoleID": "partition-id:reference-data--ParameterRole:Input:"
+        }
+      },
+      {
+        "Title": "FetchStartDateTime",
+        "AllowedParameterKind": "partition-id:reference-data--ParameterKind:String:",
+        "IsInput": false,
+        "IsOutput": true,
+        "MaxOccurs": 1,
+        "MinOccurs": 0
+      },
+      {
+        "Title": "FetchEndDateTime",
+        "AllowedParameterKind": "partition-id:reference-data--ParameterKind:String:",
+        "IsInput": false,
+        "IsOutput": true,
+        "MaxOccurs": 1,
+        "MinOccurs": 0
+      }
+    ]
+  }
+}
+```
+
+</details>
+
+### ConnectedSourceRegistryEntry as Activity
+
+Similar to ConnectedSourceDataJob, the use of OSDU 
+[the activity concepts](../../../E-R/abstract/AbstractProjectActivity.1.1.0.md) offers flexible
+adaptation and customizations of ConnectedSourceRegistryEntry instances. Frequently used properties are conveniently 
+modelled as properties while others are expressed via named parameters. 
+
+At the moment no concrete examples are provided, they would, however, work similarly to the example in 
+[ConnectedSourceDataJob](#connectedsourcedatajob-as-activity).
+
+[Back to TOC](#TOC)
+
+---

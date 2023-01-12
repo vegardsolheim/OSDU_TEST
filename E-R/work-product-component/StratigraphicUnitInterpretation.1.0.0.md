@@ -1,4 +1,5 @@
 <a name="TOC"></a>
+
 ### Table of Contents
 
 [[_TOC_]]
@@ -9,15 +10,15 @@ One of potentially many boundary interpretations as a single consistent descript
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Supported formats: `RESQML`
-* Link to &rarr; [Proposal workbook StratigraphicUnitInterpretation.1.0.0.xlsx](../../Proposals/work-product-component/StratigraphicUnitInterpretation.1.0.0.xlsx) — (the link is only navigable in the Member GitLab)
+* Link to &rarr; Proposal workbook [StratigraphicUnitInterpretation.1.0.0.xlsx](../../Proposals/work-product-component/StratigraphicUnitInterpretation.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema StratigraphicUnitInterpretation.1.0.0.json](../../Authoring/work-product-component/StratigraphicUnitInterpretation.1.0.0.json)
 * Link to &rarr; [Generated Schema StratigraphicUnitInterpretation.1.0.0.json](../../Generated/work-product-component/StratigraphicUnitInterpretation.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource StratigraphicUnitInterpretation.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//work-product-component/StratigraphicUnitInterpretation.1.0.0.json)
 * Link to &rarr; [Example Record StratigraphicUnitInterpretation.1.0.0.json](../../Examples/work-product-component/StratigraphicUnitInterpretation.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 * Link to worked examples in context &rarr; [Topic: Usage of `work-product-component--StratigraphicColumn:1.0.0`](../../Examples/WorkedExamples/Reservoir%20Data/Stratigraphy/README.md)
- 
+
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
+
 
 # E-R Diagrams StratigraphicUnitInterpretation
 
@@ -26,30 +27,30 @@ One of potentially many boundary interpretations as a single consistent descript
 
 ![StratigraphicUnitInterpretation](../_diagrams/work-product-component/StratigraphicUnitInterpretation.1.0.0.png)
 
- 
+
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
+
 
 ## StratigraphicUnitInterpretation Referenced by other Entities
 
 ![StratigraphicUnitInterpretation](../_diagrams/work-product-component/StratigraphicUnitInterpretation.1.0.0.ref.png)
 
- 
+
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
+
 
 ## Legend
 
 ![Legend](../_diagrams/Legend.png)
 
- 
+
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
+
 
 # StratigraphicUnitInterpretation Properties
 
 ## 1. Table of StratigraphicUnitInterpretation System Properties (Version 1.0.0)
- 
+
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |id| |string|optional|Entity ID|Previously called ResourceID or SRN which identifies this OSDU resource object without version.|<code>^[\w\-\.]+:work-product-component\-\-StratigraphicUnitInterpretation:[\w\-\.\:\%]+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:work-product-component--StratigraphicUnitInterpretation:3b8c7506-1685-5878-9a69-14205901b0ae|
@@ -71,18 +72,18 @@ One of potentially many boundary interpretations as a single consistent descript
 |_ancestry_|_[AbstractLegalParentList.1.0.0](../abstract/AbstractLegalParentList.1.0.0.md)_|_object_|_optional_|_Parent List_|_The links to data, which constitute the inputs, from which this record instance is derived. Fragment Description: A list of entity id:version references to record instances recorded in the data platform, from which the current record is derived and from which the legal tags must be derived. This structure is included by the SystemProperties "ancestry", which is part of all OSDU records. Not extensible._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |ancestry.parents[]|[AbstractLegalParentList.1.0.0](../abstract/AbstractLegalParentList.1.0.0.md)|string|optional|Parents|An array of none, one or many entity references of 'direct parents' in the data platform, which mark the current record as a derivative. In contrast to other relationships, the source record version is required. During record creation or update the ancestry.parents[] relationships are used to collect the legal tags from the sources and aggregate them in the legal.legaltags[] array. As a consequence, should e.g., one or more of the legal tags of the source data expire, the access to the derivatives is also terminated. For details, see ComplianceService tutorial, 'Creating derivative Records'.|<code>^[\w\-\.]+:[\w\-\.]+:[\w\-\.\:\%]+:[0-9]+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|[]|
 |_meta[]_|_[AbstractMetaItem.1.0.0](../abstract/AbstractMetaItem.1.0.0.md) (nested structure, follow link for details)_|_object_|_optional_|_Frame of Reference Meta Data Item_|_The Frame of Reference meta data section linking the named properties to self-contained definitions. Fragment Description: A meta data item, which allows the association of named properties or property values to a Unit/Measurement/CRS/Azimuth/Time context._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
- 
+
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
+
 
 ## 2. Table of StratigraphicUnitInterpretation Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_|_[AbstractCommonResources.1.0.0](../abstract/AbstractCommonResources.1.0.0.md) (nested structure, follow link for details)_|_object_|_optional_|_OSDU Common Resources_|_Common resources to be injected at root 'data' level for every entity, which is persistable in Storage. The insertion is performed by the OsduSchemaComposer script._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
- 
+
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
+
 
 ## 3. Table of StratigraphicUnitInterpretation Data Properties, Section AbstractWPCGroupType
 
@@ -113,9 +114,9 @@ One of potentially many boundary interpretations as a single consistent descript
 |data.TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona &rarr; [WorkflowPersonaType](../reference-data/WorkflowPersonaType.1.0.0.md)|[AbstractWPCGroupType.1.0.0](../abstract/AbstractWPCGroupType.1.0.0.md) [AbstractTechnicalAssurance.1.0.0](../abstract/AbstractTechnicalAssurance.1.0.0.md)|string|optional|Workflow Persona|Name of the role or personas that the record is technical assurance value is not valid for.|<code>^[\w\-\.]+:reference-data\-\-WorkflowPersonaType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [WorkflowPersonaType](../reference-data/WorkflowPersonaType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--WorkflowPersonaType:SeismicInterpreter:|
 |data.TechnicalAssurances[].EffectiveDate|[AbstractWPCGroupType.1.0.0](../abstract/AbstractWPCGroupType.1.0.0.md) [AbstractTechnicalAssurance.1.0.0](../abstract/AbstractTechnicalAssurance.1.0.0.md)|string|optional|Effective Date|Date when the technical assurance determination for this record has taken place|(No pattern)|date|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|2020-02-13|
 |data.TechnicalAssurances[].Comment|[AbstractWPCGroupType.1.0.0](../abstract/AbstractWPCGroupType.1.0.0.md) [AbstractTechnicalAssurance.1.0.0](../abstract/AbstractTechnicalAssurance.1.0.0.md)|string|optional|Comment|Any additional context to support the determination of technical assurance|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|This is free form text from reviewer, e.g. restrictions on use|
- 
+
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
+
 
 ## 4. Table of StratigraphicUnitInterpretation Data Properties, Section AbstractWorkProductComponent
 
@@ -171,9 +172,9 @@ One of potentially many boundary interpretations as a single consistent descript
 |_data.LineageAssertions[]_|_[AbstractWorkProductComponent.1.0.0](../abstract/AbstractWorkProductComponent.1.0.0.md)_|_object_|_optional_|_LineageAssertion_|_Defines relationships with other objects (any kind of Resource) upon which this work product component depends.  The assertion is directed only from the asserting WPC to ancestor objects, not children.  It should not be used to refer to files or artefacts within the WPC -- the association within the WPC is sufficient and Artefacts are actually children of the main WPC file. They should be recorded in the data.Artefacts[] array._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_flattened_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.LineageAssertions[].ID|[AbstractWorkProductComponent.1.0.0](../abstract/AbstractWorkProductComponent.1.0.0.md)|string|optional|Id|The object reference identifying the DIRECT, INDIRECT, REFERENCE dependency.|<code>^[\w\-\.]+:[\w\-\.]+:[\w\-\.\:\%]+:[0-9]*$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.LineageAssertions[].LineageRelationshipType &rarr; [LineageRelationshipType](../reference-data/LineageRelationshipType.1.0.0.md)|[AbstractWorkProductComponent.1.0.0](../abstract/AbstractWorkProductComponent.1.0.0.md)|string|optional|Lineage Relationship Type|Used by LineageAssertion to describe the nature of the line of descent of a work product component from a prior Resource, such as DIRECT, INDIRECT, REFERENCE.  It is not for proximity (number of nodes away), it is not to cover all the relationships in a full ontology or graph, and it is not to describe the type of activity that created the asserting WPC.  LineageAssertion does not encompass a full provenance, process history, or activity model.|<code>^[\w\-\.]+:reference-data\-\-LineageRelationshipType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [LineageRelationshipType](../reference-data/LineageRelationshipType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
- 
+
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
+
 
 ## 5. Table of StratigraphicUnitInterpretation Data Properties, Section AbstractGeologicUnitInterpretation
 
@@ -183,9 +184,9 @@ One of potentially many boundary interpretations as a single consistent descript
 |data.LithologyTypeID &rarr; [LithologyType](../reference-data/LithologyType.1.0.0.md)|[AbstractGeologicUnitInterpretation.1.0.0](../abstract/AbstractGeologicUnitInterpretation.1.0.0.md)|string|optional|Lithology Type ID|The relationship to a LithologyType, corresponding to Energistics GeologicUnitComposition.|<code>^[\w\-\.]+:reference-data\-\-LithologyType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [LithologyType](../reference-data/LithologyType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--LithologyType:sand:|
 |data.IsIntrusive|[AbstractGeologicUnitInterpretation.1.0.0](../abstract/AbstractGeologicUnitInterpretation.1.0.0.md)|boolean|optional|Is Intrusive Flag|Corresponding to Energistics GeologicUnitMaterialEmplacement 'intrusive' and 'non-intrusive'.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|No|
 |data.GeologicUnitShapeTypeID &rarr; [GeologicUnitShapeType](../reference-data/GeologicUnitShapeType.1.0.0.md)|[AbstractGeologicUnitInterpretation.1.0.0](../abstract/AbstractGeologicUnitInterpretation.1.0.0.md)|string|optional|Geologic Unit Shape Type ID|The relationship to a GeologicUnitShapeType like sheet, dyke, dome, mushroom, channel and more.|<code>^[\w\-\.]+:reference-data\-\-GeologicUnitShapeType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [GeologicUnitShapeType](../reference-data/GeologicUnitShapeType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--GeologicUnitShapeType:Delta:|
- 
+
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
+
 
 ## 6. Table of StratigraphicUnitInterpretation Data Properties, Section AbstractInterpretation
 
@@ -195,36 +196,36 @@ One of potentially many boundary interpretations as a single consistent descript
 |data.OlderPossibleAge|[AbstractInterpretation.1.0.0](../abstract/AbstractInterpretation.1.0.0.md)|number|optional|OlderPossibleAge|Represents the older possible age for the interpretation. Expressed in geological time as millions of years [Ma], and the value must be positive. The age value is not subject to normalization.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|100|
 |data.YoungerPossibleAge|[AbstractInterpretation.1.0.0](../abstract/AbstractInterpretation.1.0.0.md)|number|optional|YoungerPossibleAge|Represents the younger possible age for the interpretation. Expressed in geological time as millions of years [Ma], and the value must be positive. The age value is not subject to normalization.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|80|
 |data.DomainTypeID &rarr; [DomainType](../reference-data/DomainType.1.0.0.md)|[AbstractInterpretation.1.0.0](../abstract/AbstractInterpretation.1.0.0.md)|string|optional|DomainTypeID|Describes the domain of the interpretation: Depth, Time, Mixed|<code>^[\w\-\.]+:reference-data\-\-DomainType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [DomainType](../reference-data/DomainType.1.0.0.md)|uri-reference|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--DomainType:Time:|
-|data.FeatureID &rarr; [RockVolumeFeature](../master-data/RockVolumeFeature.1.0.0.md) &rarr; [LocalRockVolumeFeature](LocalRockVolumeFeature.1.0.0.md)|[AbstractInterpretation.1.0.0](../abstract/AbstractInterpretation.1.0.0.md)|string|optional|FeatureID|Reference to the Feature the Interpretation refers to. The actual type of the target is specified in the specialisation, i.e. the type, which includes this schema fragment.|<code>^[\w\-\.]+:(master-data\-\-BoundaryFeature&#124;master-data\-\-ModelFeature&#124;master-data\-\-RockVolumeFeature&#124;work-product-component\-\-LocalBoundaryFeature&#124;work-product-component\-\-LocalModelFeature&#124;work-product-component\-\-LocalRockVolumeFeature):[\w\-\.\:\%]+:[0-9]*$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.FeatureID &rarr; [BoundaryFeature](../master-data/BoundaryFeature.1.0.0.md) &rarr; [ModelFeature](../master-data/ModelFeature.1.0.0.md) &rarr; [RockVolumeFeature](../master-data/RockVolumeFeature.1.0.0.md) &rarr; [LocalBoundaryFeature](LocalBoundaryFeature.1.0.0.md) &rarr; [LocalModelFeature](LocalModelFeature.1.0.0.md) &rarr; [LocalRockVolumeFeature](LocalRockVolumeFeature.1.0.0.md)|[AbstractInterpretation.1.0.0](../abstract/AbstractInterpretation.1.0.0.md)|string|optional|FeatureID|Reference to the Feature the Interpretation refers to. The actual type of the target is specified in the specialisation, i.e. the type, which includes this schema fragment.|<code>^[\w\-\.]+:(master-data\-\-BoundaryFeature&#124;master-data\-\-ModelFeature&#124;master-data\-\-RockVolumeFeature&#124;work-product-component\-\-LocalBoundaryFeature&#124;work-product-component\-\-LocalModelFeature&#124;work-product-component\-\-LocalRockVolumeFeature):[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [BoundaryFeature](../master-data/BoundaryFeature.1.0.0.md) &rarr; [ModelFeature](../master-data/ModelFeature.1.0.0.md) &rarr; [RockVolumeFeature](../master-data/RockVolumeFeature.1.0.0.md) &rarr; [LocalBoundaryFeature](LocalBoundaryFeature.1.0.0.md) &rarr; [LocalModelFeature](LocalModelFeature.1.0.0.md) &rarr; [LocalRockVolumeFeature](LocalRockVolumeFeature.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.FeatureName|[AbstractInterpretation.1.0.0](../abstract/AbstractInterpretation.1.0.0.md)|string|optional|FeatureName|Name of the feature the Interpretation refers to|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|{"RelationshipPropertyName": "FeatureID", "TargetPropertyName": "Name"}|(No natural key)|(No example)|
- 
+
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
+
 
 ## 7. Table of StratigraphicUnitInterpretation Data Properties, Section IndividualProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
-|data.FeatureID &rarr; [RockVolumeFeature](../master-data/RockVolumeFeature.1.0.0.md) &rarr; [LocalRockVolumeFeature](LocalRockVolumeFeature.1.0.0.md)| |string|optional|Local Rock Volume Feature ID|The reference to a local rock volume feature, to which this interpretation is associated.|<code>^[\w\-\.]+:(master-data\-\-RockVolumeFeature&#124;work-product-component\-\-LocalRockVolumeFeature):[\w\-\.\:\%]+:[0-9]*$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:work-product-component--LocalRockVolumeFeature:85348741-3433-406B-9189-22B298C2A2D2:|
+|data.FeatureID &rarr; [RockVolumeFeature](../master-data/RockVolumeFeature.1.0.0.md) &rarr; [LocalRockVolumeFeature](LocalRockVolumeFeature.1.0.0.md)| |string|optional|Local Rock Volume Feature ID|The reference to a local rock volume feature, to which this interpretation is associated.|<code>^[\w\-\.]+:(master-data\-\-RockVolumeFeature&#124;work-product-component\-\-LocalRockVolumeFeature):[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [RockVolumeFeature](../master-data/RockVolumeFeature.1.0.0.md) &rarr; [LocalRockVolumeFeature](LocalRockVolumeFeature.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:work-product-component--LocalRockVolumeFeature:85348741-3433-406B-9189-22B298C2A2D2:|
 |data.DepositionGeometryTypeID &rarr; [DepositionGeometryType](../reference-data/DepositionGeometryType.1.0.0.md)| |string|optional|Deposition Geometry Type ID|The reference to the deposition geometry type (Energistics RESQML DepositionMode) of this StratigraphicUnitInterpretation. RESQML BUSINESS RULE: The deposition mode for a geological unit MUST be consistent with the boundary relations of a genetic boundary. If it is not, then the boundary relation declaration is retained.|<code>^[\w\-\.]+:reference-data\-\-DepositionGeometryType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [DepositionGeometryType](../reference-data/DepositionGeometryType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--DepositionGeometryType:ParallelToTop:|
 |data.StratigraphicRoleTypeID &rarr; [StratigraphicRoleType](../reference-data/StratigraphicRoleType.1.0.0.md)| |string|optional|Stratigraphic Role Type ID|The reference to the stratigraphic role type (Energistics RESQML StratigraphicUnitKind) for this StratigraphicUnitInterpretation.|<code>^[\w\-\.]+:reference-data\-\-StratigraphicRoleType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [StratigraphicRoleType](../reference-data/StratigraphicRoleType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--StratigraphicRoleType:Lithostratigraphic:|
 |data.MinimumThickness| |number|optional|Minimum Thickness|The minimum thickness of the StratigraphicUnitInterpretation.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|2|
 |data.MaximumThickness| |number|optional|MaximumThickness|The maximum thickness of the StratigraphicUnitInterpretation.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|100|
 |data.ColumnStratigraphicHorizonTopID &rarr; [HorizonInterpretation](HorizonInterpretation.1.0.0.md)| |string|optional|ColumnStratigraphicHorizonTopID|Top Stratigraphic Horizon bounding the stratigraphic unit in a context of a reference stratigraphic column (Denormalized information) and not in an context of a model which can have several interpretations. Expecting one single horizon.|<code>^[\w\-\.]+:work-product-component\-\-HorizonInterpretation:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [HorizonInterpretation](HorizonInterpretation.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.ColumnStratigraphicHorizonBaseID &rarr; [HorizonInterpretation](HorizonInterpretation.1.0.0.md)| |string|optional|ColumnStratigraphicHorizonBaseID|Base Stratigraphic Horizon bounding the stratigraphic unit  in a context of a stratigraphic column (Denormalized information) and not in an context of a model which can have several interpretations. Expecting one single horizon.|<code>^[\w\-\.]+:work-product-component\-\-HorizonInterpretation:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [HorizonInterpretation](HorizonInterpretation.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
- 
+
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
+
 
 ## 8. Table of StratigraphicUnitInterpretation Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
- 
+
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
+
 
 # StratigraphicUnitInterpretation.1.0.0 Usage
 
@@ -236,8 +237,8 @@ One of potentially many boundary interpretations as a single consistent descript
 | Referred to by | [DataQuality.1.0.0](DataQuality.1.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.1.0](DataQuality.1.1.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
-| Referred to by | [GeoReferencedImage.1.0.0](GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeologicUnitOccurrenceInterpretation.1.0.0](GeologicUnitOccurrenceInterpretation.1.0.0.md) | GeologicUnitInterpretationIDs[] | many (as array) |  |
+| Referred to by | [GeoReferencedImage.1.0.0](GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GridConnectionSetRepresentation.1.0.0](GridConnectionSetRepresentation.1.0.0.md) | InterpretationIDs[] | many (as array) |  |
 | Referred to by | [PersistedCollection.1.0.0](PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [ProcessedInSAR.1.0.0](ProcessedInSAR.1.0.0.md) | RawInSARID | one | Untyped relationship |
@@ -247,9 +248,9 @@ One of potentially many boundary interpretations as a single consistent descript
 | Referred to by | [SubRepresentation.1.0.0](SubRepresentation.1.0.0.md) | SupportingRepresentationIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [WellboreIntervalSet.1.0.0](WellboreIntervalSet.1.0.0.md) | Intervals[].GeologicUnitInterpretationIDs[] | many (as array) |  |
 | Referred to by | [WorkProduct.1.0.0](../work-product/WorkProduct.1.0.0.md) | Components[] | many (as array) | Untyped relationship |
- 
+
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
+
 
 # About the Report
 
@@ -270,9 +271,9 @@ Arrays are indicated in "Cumulative Name" by `[]`.
 
 In some places the schema uses the `oneOf` JSON schema keyword. The array members represent schema options or alternatives. Only one option is realized in a specific record. For the documentation the alternatives are listed in the "Parent Type" column with the `oneOf[n]` label; "n" represents the running number of the option in the `oneOf` array.
 
- 
+
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
+
 # Copyright Notice
 _**Copyright 2022, The Open Group**_ <br/>
 _Licensed under the Apache License, Version 2.0 (the "License"); you may not use this file except in compliance with the License. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0 . Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License._

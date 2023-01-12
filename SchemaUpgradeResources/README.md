@@ -3,14 +3,16 @@
 List of [upgrade target `kind`s and their sources](SchemaUpgradeConfiguration.json).
 The table below is also organized by Target `kind`.The source `kind` is identified inside the configuration, followed by the JOLT upgrade configurations.
 
-There are 62 configurations defined.
+There are 63 configurations defined.
 
 | Target `kind` | Configuration State |
 |---|---|
 |[osdu:wks:master-data--ActivityPlan:1.1.0](master-data/ActivityPlan.1.1.0.json)|_Default_|
 |[osdu:wks:master-data--ConnectedSourceDataJob:1.1.0](master-data/ConnectedSourceDataJob.1.1.0.json)|_Default_|
 |[osdu:wks:master-data--ConnectedSourceDataJob:1.2.0](master-data/ConnectedSourceDataJob.1.2.0.json)|_Default_|
+|[osdu:wks:master-data--ConnectedSourceDataJob:1.3.0](master-data/ConnectedSourceDataJob.1.3.0.json)|_Default_|
 |[osdu:wks:master-data--ConnectedSourceRegistryEntry:1.1.0](master-data/ConnectedSourceRegistryEntry.1.1.0.json)|_Default_|
+|[osdu:wks:master-data--ConnectedSourceRegistryEntry:1.2.0](master-data/ConnectedSourceRegistryEntry.1.2.0.json)|_Default_|
 |[osdu:wks:master-data--FluidsReport:1.1.0](master-data/FluidsReport.1.1.0.json)|_Default_|
 |[osdu:wks:master-data--HoleSection:1.1.0](master-data/HoleSection.1.1.0.json)|_Default_|
 |[osdu:wks:master-data--OperationsReport:1.1.0](master-data/OperationsReport.1.1.0.json)|_Default_|
@@ -30,7 +32,6 @@ There are 62 configurations defined.
 |[osdu:wks:master-data--Wellbore:1.1.0](master-data/Wellbore.1.1.0.json)|_Default_|
 |[osdu:wks:master-data--Wellbore:1.1.1](master-data/Wellbore.1.1.1.json)|_Default_|
 |[osdu:wks:master-data--Wellbore:1.2.0](master-data/Wellbore.1.2.0.json)|_Default_|
-|[osdu:wks:master-data--Wellbore:1.3.0](master-data/Wellbore.1.3.0.json)|_Default_|
 |[osdu:wks:reference-data--AdditiveType:1.0.1](reference-data/AdditiveType.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--BitType:1.0.1](reference-data/BitType.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--CoordinateReferenceSystem:1.1.0](reference-data/CoordinateReferenceSystem.1.1.0.json)|_Default_|

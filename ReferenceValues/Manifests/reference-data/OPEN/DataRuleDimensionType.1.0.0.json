@@ -1,0 +1,266 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--DataRuleDimensionType:Accuracy",
+      "kind": "osdu:wks:reference-data--DataRuleDimensionType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Accuracy",
+        "Code": "Accuracy",
+        "Description": "is the data correctly representing the real world entity or event?",
+        "AttributionAuthority": "W3C",
+        "AttributionPublication": "https://www.w3.org/TR/2015/WD-vocab-dqv-20151217/dqvdiff-20151214.html#DimentsionsMetricsHints",
+        "Source": "Workbook Published/DataRuleDimensionType.1.0.0.xlsx; commit SHA 9a7b564b.",
+        "CommitDate": "2022-03-24T10:01:35-05:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--DataRuleDimensionType:Availability",
+      "kind": "osdu:wks:reference-data--DataRuleDimensionType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Availability",
+        "Code": "Availability",
+        "Description": "Can the data be accessed now and over time?",
+        "AttributionAuthority": "W3C",
+        "AttributionPublication": "https://www.w3.org/TR/2015/WD-vocab-dqv-20151217/dqvdiff-20151214.html#DimentsionsMetricsHints",
+        "Source": "Workbook Published/DataRuleDimensionType.1.0.0.xlsx; commit SHA 9a7b564b.",
+        "CommitDate": "2022-03-24T10:01:35-05:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--DataRuleDimensionType:Completeness",
+      "kind": "osdu:wks:reference-data--DataRuleDimensionType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Completeness",
+        "Code": "Completeness",
+        "Description": "Does the date include all the data items representing an entity or event?",
+        "AttributionAuthority": "W3C",
+        "AttributionPublication": "https://www.w3.org/TR/2015/WD-vocab-dqv-20151217/dqvdiff-20151214.html#DimentsionsMetricsHints",
+        "Source": "Workbook Published/DataRuleDimensionType.1.0.0.xlsx; commit SHA 9a7b564b.",
+        "CommitDate": "2022-03-24T10:01:35-05:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--DataRuleDimensionType:Conformance",
+      "kind": "osdu:wks:reference-data--DataRuleDimensionType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Conformance",
+        "Code": "Conformance",
+        "Description": "Is the data following accepted standards?",
+        "AttributionAuthority": "W3C",
+        "AttributionPublication": "https://www.w3.org/TR/2015/WD-vocab-dqv-20151217/dqvdiff-20151214.html#DimentsionsMetricsHints",
+        "Source": "Workbook Published/DataRuleDimensionType.1.0.0.xlsx; commit SHA 9a7b564b.",
+        "CommitDate": "2022-03-24T10:01:35-05:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--DataRuleDimensionType:Consistency",
+      "kind": "osdu:wks:reference-data--DataRuleDimensionType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Consistency",
+        "Code": "Consistency",
+        "Description": "Is the data not containing contradictions?",
+        "AttributionAuthority": "W3C",
+        "AttributionPublication": "https://www.w3.org/TR/2015/WD-vocab-dqv-20151217/dqvdiff-20151214.html#DimentsionsMetricsHints",
+        "Source": "Workbook Published/DataRuleDimensionType.1.0.0.xlsx; commit SHA 9a7b564b.",
+        "CommitDate": "2022-03-24T10:01:35-05:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--DataRuleDimensionType:Processability",
+      "kind": "osdu:wks:reference-data--DataRuleDimensionType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Processability",
+        "Code": "Processability",
+        "Description": "Is the data machine readable?",
+        "AttributionAuthority": "W3C",
+        "AttributionPublication": "https://www.w3.org/TR/2015/WD-vocab-dqv-20151217/dqvdiff-20151214.html#DimentsionsMetricsHints",
+        "Source": "Workbook Published/DataRuleDimensionType.1.0.0.xlsx; commit SHA 9a7b564b.",
+        "CommitDate": "2022-03-24T10:01:35-05:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--DataRuleDimensionType:Relevance",
+      "kind": "osdu:wks:reference-data--DataRuleDimensionType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Relevance",
+        "Code": "Relevance",
+        "Description": "Does the dataset include an appropriate amount of data?",
+        "AttributionAuthority": "W3C",
+        "AttributionPublication": "https://www.w3.org/TR/2015/WD-vocab-dqv-20151217/dqvdiff-20151214.html#DimentsionsMetricsHints",
+        "Source": "Workbook Published/DataRuleDimensionType.1.0.0.xlsx; commit SHA 9a7b564b.",
+        "CommitDate": "2022-03-24T10:01:35-05:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--DataRuleDimensionType:Statistics",
+      "kind": "osdu:wks:reference-data--DataRuleDimensionType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Statistics",
+        "Code": "Statistics",
+        "Description": "Data assessment is based on a statistical analysis (outliers are identified).",
+        "AttributionAuthority": "W3C",
+        "AttributionPublication": "https://www.w3.org/TR/2015/WD-vocab-dqv-20151217/dqvdiff-20151214.html#DimentsionsMetricsHints",
+        "Source": "Workbook Published/DataRuleDimensionType.1.0.0.xlsx; commit SHA 9a7b564b.",
+        "CommitDate": "2022-03-24T10:01:35-05:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--DataRuleDimensionType:Timeliness",
+      "kind": "osdu:wks:reference-data--DataRuleDimensionType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Timeliness",
+        "Code": "Timeliness",
+        "Description": "is the data representing the actual situation and is it published soon enough?",
+        "AttributionAuthority": "W3C",
+        "AttributionPublication": "https://www.w3.org/TR/2015/WD-vocab-dqv-20151217/dqvdiff-20151214.html#DimentsionsMetricsHints",
+        "Source": "Workbook Published/DataRuleDimensionType.1.0.0.xlsx; commit SHA 9a7b564b.",
+        "CommitDate": "2022-03-24T10:01:35-05:00"
+      }
+    }
+  ]
+}

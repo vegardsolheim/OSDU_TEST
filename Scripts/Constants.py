@@ -49,10 +49,13 @@ class Constants(object):
     PROPOSALS_FOLDER = ['Proposals']
     MANIFESTS_FOLDER = ['Manifests']
     EXAMPLES_FOLDER = ['Examples']
+    SCRIPTS = 'Scripts'
+    REFERENCE_VALUES = 'ReferenceValues'
+    REFERENCE_VALUES_REPO = os.path.join(SCHEMA_ROOT, REFERENCE_VALUES)
+    REFERENCE_VALUES_RESOURCES = 'Resources'
     WORKED_EXAMPLES_FOLDER = ['Examples', 'WorkedExamples']
     WORKED_EXAMPLES_GUIDE_FOLDER = [*WORKED_EXAMPLES_FOLDER, '_Guide']
     MIGRATION_FOLDER = ['Guides', 'MigrationGuides']
-    REFERENCE_VALUES_REPO = os.getenv('REFERENCE_VALUES_REPO')
     PROPOSAL_TEMPLATE = 'Proposals_Template.xlsx'
     ER_FOLDER = ['E-R']
     DIAGRAMS_FOLDER = '_diagrams'
@@ -68,6 +71,7 @@ class Constants(object):
     SYS_DATA = 'data'
     SYS_LEGAL = 'legal'
     SYS_ACL = 'acl'
+    SYS_META = 'meta'
     INACTIVE_INDICATOR = 'InactiveIndicator'
     GROUP_TYPES = [
         'master-data',
@@ -78,25 +82,41 @@ class Constants(object):
         'dataset',
         'type',
         'nested',
-        'nested-allOf'
+        'nested-allOf',
+        'content',
+        'index',
+
     ]
     MIXED_GROUP_TYPES = 'Entity-derived group-type'
-    SIDE_CAR = 'SideCar'
-    NO_SYSTEM_PROPERTIES_GROUP_TYPES = ['abstract', 'manifest', 'data-collection']  # they are NOT group-types!
-    GENERIC = 'Generic'
     MASTER_DATA_GROUP_TYPE = GROUP_TYPES[0]
     WP_GROUP_TYPE = GROUP_TYPES[1]
     WPC_GROUP_TYPE = GROUP_TYPES[2]
     REFERENCE_DATA_GROUP_TYPE = GROUP_TYPES[3]  # watch that reference-data stays
+    DATA_COLLECTION = GROUP_TYPES[4]
     DATASET_DATA_GROUP_TYPE = GROUP_TYPES[5]  # watch that dataset stays
     TYPE_GROUP_TYPE = GROUP_TYPES[6]
     NESTED = GROUP_TYPES[7]  # watch that nested stays
     NESTED_ALL_OF = GROUP_TYPES[8]  # watch that nested stays
+    CONTENT = GROUP_TYPES[9]
+    INDEX = GROUP_TYPES[10]
+    # special group-type
+    ABSTRACT = 'abstract'
+    MANIFEST = 'manifest'
+    EXCEPTIONAL_GROUP_TYPES = [CONTENT, INDEX]
+    NO_SYSTEM_PROPERTIES_GROUP_TYPES = [ABSTRACT, MANIFEST, DATA_COLLECTION,
+                                        CONTENT, INDEX]  # they are NOT group-types having system properties!
+    REF_DATA_SCHEMA_WORKBOOK_PREFIX = 'schema-'
+    SIDE_CAR = 'SideCar'
+    GENERIC = 'Generic'
     NESTED_OPTIONS = [NESTED, NESTED_ALL_OF]
     ANY_OBJECT = 'AnyObject'
     ANY_GROUP = 'any-group-type'
     EMPTY_OBJECT = {'type': 'object'}
     DEPENDENCIES = 'DependenciesAndRelationships.json'
+    REF_VALUE_INGESTION_SEQUENCE = 'ReferenceValueTypeDependencies.json'
+    MERGED_MANIFESTS = 'MergedManifests'
+    MERGED_MANIFEST = 'MergedManifest'
+    COMPONENTS = 'Components'
     SUPERSEDED_BY = 'superseded_by'
     SUPERSEDED_BY_LATEST = 'superseded_by_latest'
     TYPE_MANIFESTS = '{}.Manifests.json'
@@ -110,8 +130,6 @@ class Constants(object):
                       'uri', 'uri-reference', 'iri', 'iri-reference', 'uri-template', 'json-pointer',
                       'relative-json-pointer', 'regex']
     HASH_DEFINITIONS = '#/definitions/'
-    # special group-type
-    ABSTRACT = 'abstract'
     SRN_NAMESPACE_PREFIX = 'namespace'
     SRN_NAMESPACE_PREFIX_P = '^[\\w\\-\\.]+'
     SLASH_SEPARATOR = '\\-\\-'
@@ -152,7 +170,8 @@ class Constants(object):
     DEFAULT_AUTHORITY = ['OSDU']
     DEFAULT_SRN_NAMESPACE = 'namespace'
     DEFAULT_KIND_AUTHORITY = 'osdu'
-    SYSTEM_PROPERTIES_KIND = 'schema-namespace:source-context:entity-type:0.0.0'
+    SYSTEM_PROPERTIES_KIND = 'schema-namespace:source-context:entity-type:0.0.0'  # exception, acting as a pseudo kind
+    SYSTEM_PROPERTIES_KIND_SCHEMA = 'osdu:wks:AbstractSystemProperties:1.0.0'  # schema kind for the above
     DATA_COLLECTION_KIND = '{}:{}:DataCollection'.format(DEFAULT_KIND_AUTHORITY, WKS)
     MANIFEST_KIND = '{}:{}:Manifest'.format(DEFAULT_KIND_AUTHORITY, WKS)
     DATA_OWNERS_GROUP = '{{DATA_OWNERS_GROUP}}'
@@ -205,6 +224,10 @@ class Constants(object):
     # frequently used
     TOC_ANCHOR = '<a name="TOC"></a>'
     BACK_TO_TOC = '[Back to TOC](#TOC)'
+    ARROW_LINK = '&rarr; [{}]({})'
+    # OSDU Community mirror URL
+    MEMBER_PROPOSALS_URL = 'https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/' \
+                           'schema/-/tree/master/Proposals/'
 
     @staticmethod
     def create_virtual_property_structure(p_type: str, priority: list) -> dict:
@@ -220,7 +243,7 @@ class Constants(object):
 
     @staticmethod
     def skip_this(entity: str) -> bool:
-        return bool(entity.startswith('ProposalTest') or entity == 'SchemaStatus')
+        return entity.startswith('ProposalTest') or entity in {'SchemaStatus', 'Proposals_Template'}
 
     @staticmethod
     def create_pattern(group_type: str, entity_type: str) -> str:
@@ -285,11 +308,8 @@ class Constants(object):
     def __remove_standard_elements(pattern: str) -> str:
         if Constants.SURROGATE_KEY in pattern:  # SURROGATE_KEY  '(surrogate-key:.+|'
             pattern = pattern.replace(Constants.SURROGATE_KEY, '').replace(')$', '$')
-        pattern = pattern.replace(
-            f'{Constants.SRN_NAMESPACE_PREFIX_P}:', ''
-        ).replace(f':{Constants.ANY_PATTERN}:{Constants.ANY_VERSION_OR_NONE}', '')
-
-        return pattern
+        return pattern.replace(f'{Constants.SRN_NAMESPACE_PREFIX_P}:', '').replace(
+            f':{Constants.ANY_PATTERN}:{Constants.ANY_VERSION_OR_NONE}', '')
 
     @staticmethod
     def __handle_wildcards(entity_type: str, part: int) -> str:
@@ -462,3 +482,15 @@ class Constants(object):
         abstractions['AbstractMaster'] = 'MasterData'
         return abstractions
 
+    @staticmethod
+    def make_generic_group_type_entity_name(group_type: str) -> str:
+        name = ''.join(part.title() for part in group_type.split('-'))
+        return Constants.GENERIC + name
+
+    @staticmethod
+    def generic_group_type_entity_names() -> list[str]:
+        return [Constants.make_generic_group_type_entity_name(gt) for gt in [Constants.MASTER_DATA_GROUP_TYPE,
+                                                                             Constants.DATASET_DATA_GROUP_TYPE,
+                                                                             Constants.REFERENCE_DATA_GROUP_TYPE,
+                                                                             Constants.WP_GROUP_TYPE,
+                                                                             Constants.WPC_GROUP_TYPE]]

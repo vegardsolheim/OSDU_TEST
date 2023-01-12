@@ -1,3 +1,4 @@
+import copy
 import os
 from Scripts.Constants import Constants
 from Scripts.Utility import Utility
@@ -84,3 +85,15 @@ class SchemaInfo(object):
             "scope": "SHARED",
             "status": status
         }
+
+    @staticmethod
+    def remove_kinds_without_schema(baseline_schemas: dict):
+        orphans = []
+        for kind in SchemaInfo.__STATUS_DICT.keys():
+            if kind not in baseline_schemas and kind != Constants.SYSTEM_PROPERTIES_KIND_SCHEMA:
+                orphans.append(kind)
+        if orphans:
+            cleaned = copy.deepcopy(SchemaInfo.__STATUS_DICT)
+            for orphan in orphans:
+                del cleaned[orphan]
+            SchemaInfo.__STATUS_DICT = cleaned

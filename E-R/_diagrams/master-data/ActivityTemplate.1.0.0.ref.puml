@@ -30,6 +30,8 @@ class "ActivityTemplate" <<master-data>>
 package "abstract Entities" as Abstract <<frame>>
 {
 abstract "AbstractProjectActivity" <<Abstraction>> {
+ConnectedSourceDataJob  →  ActivityTemplateID
+ConnectedSourceRegistryEntry  →  ActivityTemplateID
 Coring  →  ActivityTemplateID
 Seismic2DInterpretationSet  →  ActivityTemplateID
 Seismic3DInterpretationSet  →  ActivityTemplateID

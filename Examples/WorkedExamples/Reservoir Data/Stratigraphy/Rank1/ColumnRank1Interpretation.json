@@ -45,7 +45,7 @@
     "IsDiscoverable": true,
     "GeoContexts": [
       {
-        "BasinID": "partition-id:master-data--Field:Gudrun:",
+        "FieldID": "partition-id:master-data--Field:Gudrun:",
         "GeoTypeID": "Field"
       }
     ],

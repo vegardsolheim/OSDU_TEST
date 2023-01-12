@@ -1,33 +1,32 @@
 import os
-from typing import Tuple
+from typing import Tuple, Union
 from Scripts.Constants import Constants
 from Scripts.Utility import Utility
 from Scripts.EntityDependencies import EntityDependencies
 
 
 class ReferenceDataOrphanCheck(object):
-    def __init__(self):
-        if Constants.REFERENCE_VALUES_REPO is not None:
-            manifests = Utility.find_files(['Manifests', 'reference-data', 'LOCAL'], Constants.REFERENCE_VALUES_REPO,
-                                           search_expression='*' + Constants.JSON_EXTENSION)
-            manifests.extend(
-                Utility.find_files(['Manifests', 'reference-data', 'OPEN'], Constants.REFERENCE_VALUES_REPO,
-                                   search_expression='*' + Constants.JSON_EXTENSION))
+    MISSING = 'missing'
 
-            manifests.extend(
-                Utility.find_files(['Manifests', 'reference-data', 'FIXED'], Constants.REFERENCE_VALUES_REPO,
-                                   search_expression='*' + Constants.JSON_EXTENSION))
-            manifests.extend(
-                Utility.find_files(['Manifests', 'reference-data', 'Missing'], Constants.REFERENCE_VALUES_REPO,
-                                   search_expression='*' + Constants.JSON_EXTENSION))
-            self.manifests = manifests
-            workbooks = Utility.find_files(['Authoring'], Constants.REFERENCE_VALUES_REPO,
-                                           search_expression='*' + Constants.EXCEL_EXTENSION)
-            workbooks.extend(Utility.find_files(['Published'], Constants.REFERENCE_VALUES_REPO,
-                                                search_expression='*' + Constants.EXCEL_EXTENSION))
-            self.workbooks = workbooks
-            self.reference_schemas = self.__get_reference_schemas()
-            self.merged_manifests = self.__get_merged_manifests()
+    def __init__(self):
+        if Constants.REFERENCE_VALUES_REPO is None:
+            return
+        manifests = Utility.find_files(['Manifests', 'reference-data', 'LOCAL'], Constants.REFERENCE_VALUES_REPO,
+                                       search_expression=f'*{Constants.JSON_EXTENSION}')
+        manifests.extend(Utility.find_files(['Manifests', 'reference-data', 'OPEN'], Constants.REFERENCE_VALUES_REPO,
+                                            search_expression=f'*{Constants.JSON_EXTENSION}'))
+        manifests.extend(Utility.find_files(['Manifests', 'reference-data', 'FIXED'], Constants.REFERENCE_VALUES_REPO,
+                                            search_expression=f'*{Constants.JSON_EXTENSION}'))
+        manifests.extend(Utility.find_files(['Manifests', 'reference-data', 'Missing'], Constants.REFERENCE_VALUES_REPO,
+                                            search_expression=f'*{Constants.JSON_EXTENSION}'))
+        self.manifests = manifests
+        workbooks = Utility.find_files(['Authoring'], Constants.REFERENCE_VALUES_REPO,
+                                       search_expression=f'*{Constants.EXCEL_EXTENSION}')
+        workbooks.extend(Utility.find_files(['Published'], Constants.REFERENCE_VALUES_REPO,
+                                            search_expression=f'*{Constants.EXCEL_EXTENSION}'))
+        self.workbooks = workbooks
+        self.reference_schemas = self.__get_reference_schemas()
+        self.merged_manifests = self.__get_merged_manifests()
 
     def reset(self):
         self.workbooks = None
@@ -42,7 +41,7 @@ class ReferenceDataOrphanCheck(object):
         all_entities = {}
         for entity in self.reference_schemas:
             findings = all_entities.get(entity, {})
-            findings['schema'] = 'schema'
+            findings['schema'] = 'schema defined'
             all_entities[entity] = findings
         for workbook in self.workbooks:
             et = os.path.splitext(os.path.basename(workbook))[0]
@@ -54,31 +53,51 @@ class ReferenceDataOrphanCheck(object):
             findings = all_entities.get(et, {})
             findings['manifest'] = manifest
             all_entities[et] = findings
-        for entity, findings in all_entities.items():
-            if len(findings) != 3 and entity not in self.merged_manifests:
-                lines.append(entity)
-                for key in ['schema', 'workbook', 'manifest']:
-                    lines.append('...{}: {}'.format(key, findings.get(key, '-')))
+        self.__process_anomalies(all_entities, lines)
         if len(duplicate_manifests) > 0:
-            if lines:
-                lines.append('')
-            lines.append('Duplicate Manifest Files:')
-            lines.extend(duplicate_manifests)
+            self.__duplicate_summary(lines, 'Duplicate Manifest Files:', duplicate_manifests)
         if len(duplicate_workbooks) > 0:
-            if lines:
-                lines.append('')
-            lines.append('Duplicate Reference Value Workbook Files:')
-            lines.extend(duplicate_workbooks)
+            self.__duplicate_summary(lines, 'Duplicate Reference Value Workbook Files:', duplicate_workbooks)
         return lines
+
+    def __process_anomalies(self, all_entities: dict, lines: list[str]):
+        for entity in all_entities.keys():
+            self.__process_anomaly(all_entities, entity, lines)
+
+    def __process_anomaly(self, all_entities: dict, entity: str,  lines: list[str]):
+        findings = all_entities.get(entity, {})
+        if len(findings) != 3 and entity not in self.merged_manifests:
+            schema = findings.get('schema', self.MISSING)
+            manifest = findings.get('manifest', self.MISSING)
+            if schema == self.MISSING and manifest != self.MISSING:
+                if js_manifest := Utility.load_json(manifest):
+                    records = js_manifest.get(Constants.MANIFEST_REF_DATA, [])
+                    if records and Constants.SYS_KIND in records[0]:
+                        kind = records[0][Constants.SYS_KIND]
+                        if rel_def := EntityDependencies.dependency_by_kind(kind):
+                            latest_kind = rel_def.get(Constants.SUPERSEDED_BY_LATEST)
+                            if latest_kind is None or kind == latest_kind:
+                                return  # exceptional manifest, which is an extension like CostUnits
+                            findings['schema'] = f'Schema superseded by {latest_kind}'
+            lines.append(entity)
+            lines.extend(
+                f"...{key}: {findings.get(key, self.MISSING)}" for key in ['schema', 'workbook', 'manifest'])
+
+    @staticmethod
+    def __duplicate_summary(lines: list[str], header: str, duplicates: list[str]):
+        if lines:
+            lines.append('')
+        lines.append(header)
+        lines.extend(duplicates)
 
     @staticmethod
     def __get_merged_manifests() -> list:
         path = os.path.join(Constants.REFERENCE_VALUES_REPO, *Constants.MANIFESTS_FOLDER,
-                            Constants.REFERENCE_DATA_GROUP_TYPE, 'ReferenceValueTypeDependencies.json')
+                            Constants.REFERENCE_DATA_GROUP_TYPE, Constants.REF_VALUE_INGESTION_SEQUENCE)
         dependencies = Utility.load_json(path)
         result = []
-        for entity, merge_info in dependencies.get('MergedManifests', {}).items():
-            merged = merge_info.get('MergedManifest')
+        for entity, merge_info in dependencies.get(Constants.MERGED_MANIFESTS, {}).items():
+            merged = merge_info.get(Constants.MERGED_MANIFEST)
             if merged is not None and merged not in result:
                 result.append(merged)
         return result
@@ -105,7 +124,7 @@ class ReferenceDataOrphanCheck(object):
                              ReferenceDataOrphanCheck.__is_reference_type(dep)
             is_active = dep.get(Constants.SUPERSEDED_BY) is None or dep.get(Constants.SUPERSEDED_BY) == entity
             if reference_data and is_active:
-                entities.append(entity)
+                entities.append(entity.split(Constants.SEPARATOR_UNESCAPED)[-1])
         return entities
 
     @staticmethod
@@ -117,6 +136,5 @@ class ReferenceDataOrphanCheck(object):
 
 
 if __name__ == '__main__':
-    os.environ['REFERENCE_VALUES_REPO'] = '/Users/admin/Public/PyCharm/osdu-ref-values'
-    Constants.REFERENCE_VALUES_REPO = '/Users/admin/Public/PyCharm/osdu-ref-values'
+    os.environ['REFERENCE_VALUES_REPO'] = Constants.REFERENCE_VALUES_REPO
     print('\n'.join(ReferenceDataOrphanCheck().analyse()))

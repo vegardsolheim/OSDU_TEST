@@ -27,9 +27,5 @@ package "AbstractGeoFieldContext Outgoing Relationships View" <<rectangle>>
 abstract "<size:16>AbstractGeoFieldContext</size>" as AbstractGeoFieldContext <<abstract>>
 class "Field" <<master-data>>
 "AbstractGeoFieldContext" --> "1" "Field" : "FieldID"
-
-class "Reference Data Relationships" <<reference-data>> {
-}
-"AbstractGeoFieldContext" .up.> "Reference Data Relationships"
 }
 @enduml
