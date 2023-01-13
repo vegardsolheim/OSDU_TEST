@@ -696,6 +696,7 @@ class OsduApp(wx.Frame):
             with wx.GenericMessageDialog(self, f'Fatal Error\n{str(err)}', style=wx.OK) as message:
                 message.ShowModal()
         self.__start_and_finish_logging(start=False)
+        HintsDialog.launch(self.panel)
 
     def __execute_selected_steps(self):
         action = False
@@ -732,8 +733,6 @@ class OsduApp(wx.Frame):
             action = True
         ItemsRequiringUpdates.schema_generation_run(action)
         ItemsRequiringUpdates.save()
-        # if action:
-        HintsDialog.launch(self.panel)
 
     @staticmethod
     def __update_guides_and_worked_examples():

@@ -1335,6 +1335,7 @@ class ManifestGenerator(object):
                                                RvConstants.MANIFESTS, RvConstants.REF_DATA,
                                                RvConstants.INGESTION + RvConstants.JSON)
         self.n = self.__count_workbooks()
+        ItemsRequiringUpdates.clear_required_update_category(ItemsRequiringUpdates.REFERENCE_VALUES_SPELLING)
         Progress.REF_VALUES = 0  # reset
         Progress.REF_VALUES_RANGE = 0
         self.force = arguments.force
@@ -1742,7 +1743,9 @@ class ManifestGenerator(object):
         if errors:
             record_id = data.get(RvConstants.CODE, 'No record Code found')
             record_id = urllib.parse.unquote(record_id)
-            Logger.log_spelling(f"Proposal {RvConstants.SPELL.context} Spelling [{record_id}]: {', '.join(errors)}")
+            message = f"Proposal {RvConstants.SPELL.context} Spelling [{record_id}]: {', '.join(errors)}"
+            Logger.log_spelling(message)
+            ItemsRequiringUpdates.add_required_update(ItemsRequiringUpdates.REFERENCE_VALUES_SPELLING, message)
 
     @staticmethod
     def __extract_array_elements(value: Union[str, int, float]) -> list:
@@ -1844,6 +1847,7 @@ class ManifestGenerator(object):
                 return  # example base_name='UnitOfMeasure.1.0.0', bn='UnitOfMeasure.1.0.0.CostUnits' => ignore
         if sha != GitScanner.NO_SHA:
             ItemsRequiringUpdates.done_with_required_update(ItemsRequiringUpdates.REFERENCE_VALUE_WORKBOOKS, file_path)
+            return  # assume still done
         elif sha == ManifestGenerator.SKIPPED:
             return  # keep the status unchanged
         path = os.path.join(Constants.SCHEMA_ROOT, *Constants.EXAMPLES_FOLDER,
