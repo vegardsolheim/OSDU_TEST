@@ -1859,7 +1859,7 @@ class ManifestGenerator(object):
             base_name = kind.split(Constants.SEPARATOR_UNESCAPED)[-1].replace(':', '.')
             if base_name != bn:  # this ignores all special files (Cost units CRS catalog helpers,...)
                 return  # example base_name='UnitOfMeasure.1.0.0', bn='UnitOfMeasure.1.0.0.CostUnits' => ignore
-        if file_path.replace in ItemsRequiringUpdates.get_required_updates(ItemsRequiringUpdates.REFERENCE_VALUES_SPELLING):
+        if file_path in ItemsRequiringUpdates.get_required_updates(ItemsRequiringUpdates.REFERENCE_VALUES_SPELLING):
             #  redo this workbook
             ItemsRequiringUpdates.add_required_update(ItemsRequiringUpdates.REFERENCE_VALUE_WORKBOOKS, file_path)
             return  # get the reference-value list fixed first
@@ -1868,12 +1868,9 @@ class ManifestGenerator(object):
             return  # assume still done
         elif sha == ManifestGenerator.SKIPPED:
             return  # keep the status unchanged
-        path = os.path.join(Constants.SCHEMA_ROOT, *Constants.EXAMPLES_FOLDER,
-                            Constants.REFERENCE_DATA_GROUP_TYPE, f'{bn}{Constants.JSON_EXTENSION}')
-        ItemsRequiringUpdates.add_required_update(ItemsRequiringUpdates.GENERATED_EXAMPLES, path)
-        path = os.path.join(Constants.SCHEMA_ROOT, *Constants.ER_FOLDER,
-                            Constants.REFERENCE_DATA_GROUP_TYPE, f'{bn}.md')
-        ItemsRequiringUpdates.add_required_update(ItemsRequiringUpdates.DOCUMENTATION_MDS, path)
+        path = os.path.join(Constants.SCHEMA_ROOT, *Constants.GENERATED_FOLDER, Constants.REFERENCE_DATA_GROUP_TYPE,
+                            os.path.basename(file_path))
+        ItemsRequiringUpdates.schema_changed(path)  # same as schema changed: update examples and documentation
 
     def report(self):
         Logger.stage_info_push('Creating Manifest Report')

@@ -12,6 +12,7 @@ class ItemsRequiringUpdates(object):
     DOCUMENTATION_MDS = 'DocumentationMarkdowns'
     HAS_RUN = 'HasSchemaGenerationBeenRun'
     BRANCH = 'Branch'
+    OK = 'OK'
     __REQUIRING_UPDATES = {}
     __KEYS = [SCHEMAS, SCHEMA_SPELLING,
               REFERENCE_VALUE_WORKBOOKS, REFERENCE_VALUES_SPELLING,
@@ -34,6 +35,18 @@ class ItemsRequiringUpdates(object):
         if the_item not in current_list:
             current_list.append(the_item)
         ItemsRequiringUpdates.__REQUIRING_UPDATES[key] = current_list
+
+    @staticmethod
+    def schema_changed(path: str):
+        bn = os.path.splitext(os.path.basename(path))[0]
+        gt = os.path.basename(os.path.dirname(path))
+        if gt != Constants.ABSTRACT:
+            path = os.path.join(Constants.SCHEMA_ROOT, *Constants.EXAMPLES_FOLDER,
+                                gt, f'{bn}{Constants.JSON_EXTENSION}')
+            ItemsRequiringUpdates.add_required_update(ItemsRequiringUpdates.GENERATED_EXAMPLES, path)
+        path = os.path.join(Constants.SCHEMA_ROOT, *Constants.ER_FOLDER,
+                            gt, f'{bn}.md')
+        ItemsRequiringUpdates.add_required_update(ItemsRequiringUpdates.DOCUMENTATION_MDS, path)
 
     @staticmethod
     def clear_required_update_category(key: str):
@@ -68,7 +81,7 @@ class ItemsRequiringUpdates(object):
         if key not in ItemsRequiringUpdates.__KEYS:
             return f'No state for {key}'
         message = 'Please re-run' if ItemsRequiringUpdates.__REQUIRING_UPDATES.get(key, []) \
-            else 'OK'
+            else ItemsRequiringUpdates.OK
         if key == ItemsRequiringUpdates.SCHEMAS:
             if ItemsRequiringUpdates.__REQUIRING_UPDATES.get(ItemsRequiringUpdates.SCHEMA_SPELLING, []):
                 message += ItemsRequiringUpdates.__SPELLING_WARNING
