@@ -446,12 +446,6 @@ class OsduApp(wx.Frame):
         m_widget = functions_menu.Append(wx.ID_ANY, label, c_hlp)
         self.__populate_widget_function_lookup(m_widget, ValidateInternalLinks().validate,
                                                f'Function "{label}"\n{c_hlp}')
-        label = 'Refresh Usage Guide and Glossary, validate Hyperlinks'
-        c_hlp = 'Refresh Usage Guide chapter numbering, update Glossary and index, ' \
-                'look for broken hyperlinks in the repository.'
-        m_widget = functions_menu.Append(wx.ID_ANY, label, c_hlp)
-        self.__populate_widget_function_lookup(m_widget, self.__usage_guide_glossary_validate_hyperlinks,
-                                               f'Function "{label}"\n{c_hlp}')
         functions_menu.AppendSeparator()
         label = 'Create Reference Value workbooks for new reference-data schemas'
         c_hlp = 'Create empty Reference Value workbooks for new reference-data schemas ' \
@@ -508,12 +502,6 @@ class OsduApp(wx.Frame):
         args.no_integrity_tests = not self.integrity_tests.GetValue()
         args.force = self.re_parse_ref_value_workbooks.GetValue()
         return args
-
-    @staticmethod
-    def __usage_guide_glossary_validate_hyperlinks(mid):
-        ug = UsageGuide()
-        Glossary(ug)
-        ValidateInternalLinks().validate(mid)
 
     def __populate_widget_function_lookup(self, widget, function, message: str):
         self.widget_to_function[widget.GetId()] = (function, message)
@@ -728,33 +716,28 @@ class OsduApp(wx.Frame):
 
     def __execute_selected_steps(self):
         ItemsRequiringUpdates.set_speculative_parsing_mode(self.speculative.GetValue())
-        action = False
         if self.composer_to_run.GetValue():
             Logger.stage_info_push('Schema Generation')
             OsduSchemaComposer(arguments=self.__schema_generator_arguments())
             Progress.increment_schemas(finish=True)
             Logger.stage_info_pop()
-            action = True
         if self.reference_values_to_run.GetValue():
             Logger.stage_info_push('Reference Value Manifests')
             arguments = self.__manifest_generator_arguments()
             ManifestGenerator(arguments)
             Logger.stage_info_pop()
-            action = True
         if self.example_to_run.GetValue():
             Logger.stage_info_push('Examples')
             example_args = self.__example_arguments()
             MainExampleGenerator(example_args)
             Progress.increment_examples(finish=True)
             Logger.stage_info_pop()
-            action = True
         if self.documentation_to_run.GetValue():
             Logger.stage_info_push('Documentation')
             er_arguments = ErAnalyzerArguments()
             ErAnalyzer(er_arguments)
             Progress.increment_documentations(finish=True)
             Logger.stage_info_pop()
-            action = True
         if self.guides_to_run.GetValue():
             self.__update_guides_and_worked_examples()
         if self.upgrades_to_run.GetValue():
@@ -765,11 +748,18 @@ class OsduApp(wx.Frame):
     @staticmethod
     def __update_guides_and_worked_examples():
         Logger.stage_info_push('Update record examples')
+        # start
+        ug_mds = UsageGuide.all_guide_mds()
         all_mds = MarkdownJsonFragmentMerger.all_markdowns_to_check_for_merging()
-        Progress.GUIDES_EXAMPLES_RANGE = len(all_mds)
+        Progress.GUIDES_EXAMPLES_RANGE = len(all_mds) + len(ug_mds)
         for md in all_mds:
             MarkdownJsonFragmentMerger.merge_json_fragments(md)
             Progress.increment_guides_examples()
+        #  next UsageGuide
+        ug = UsageGuide(ug_mds)
+        Glossary(ug)
+        ValidateInternalLinks().validate()
+        #  done
         Progress.increment_guides_examples(finish=True)
         Logger.stage_info_pop()
 
