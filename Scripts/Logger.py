@@ -43,7 +43,6 @@ class Logger(object):
         if immediate and Logger.WIDGET is not None:
             Logger.WIDGET.AppendText(f'\n{text}')
 
-
     @staticmethod
     def report(report_spelling=True):
         print('\n')
