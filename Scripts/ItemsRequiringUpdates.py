@@ -10,8 +10,9 @@ class ItemsRequiringUpdates(object):
     REFERENCE_VALUES_SPELLING = 'ReferenceValueWorkbooksSpelling'
     GENERATED_EXAMPLES = 'GeneratedExamples'
     DOCUMENTATION_MDS = 'DocumentationMarkdowns'
-    HAS_RUN = 'HasSchemaGenerationBeenRun'
     BRANCH = 'Branch'
+    SPECULATIVE = 'SpeculativeSchemaParsing'
+    CURRENT_BRANCH = 'None'
     OK = 'OK'
     __REQUIRING_UPDATES = {}
     __KEYS = [SCHEMAS, SCHEMA_SPELLING,
@@ -19,13 +20,6 @@ class ItemsRequiringUpdates(object):
               GENERATED_EXAMPLES, DOCUMENTATION_MDS]
     __REQUIRING_UPDATES_PATH = os.path.join(Constants.SCHEMA_ROOT, 'Scripts', '.FilesRequiringUpdates.json')
     __SPELLING_WARNING = '; Schemas contain suspicious words, spelling?'
-
-    def __init__(self, branch_name: str):
-        if os.path.isfile(ItemsRequiringUpdates.__REQUIRING_UPDATES_PATH) and \
-                not ItemsRequiringUpdates.__REQUIRING_UPDATES:
-            ItemsRequiringUpdates.__REQUIRING_UPDATES = \
-                Utility.load_json(ItemsRequiringUpdates.__REQUIRING_UPDATES_PATH)
-        ItemsRequiringUpdates.change_branch(branch_name)
 
     @staticmethod
     def add_required_update(key: str, the_item: str):
@@ -68,13 +62,24 @@ class ItemsRequiringUpdates(object):
         return ItemsRequiringUpdates.__REQUIRING_UPDATES.get(key, []) if key in ItemsRequiringUpdates.__KEYS else []
 
     @staticmethod
-    def save():
-        Utility.save_json(ItemsRequiringUpdates.__REQUIRING_UPDATES,
-                          ItemsRequiringUpdates.__REQUIRING_UPDATES_PATH, True)
+    def get_action_state(key: str) -> bool:
+        if key not in ItemsRequiringUpdates.__REQUIRING_UPDATES:
+            return True
+        return len(ItemsRequiringUpdates.__REQUIRING_UPDATES[key]) > 0
 
     @staticmethod
-    def schema_generation_run(has_run=True):
-        ItemsRequiringUpdates.__REQUIRING_UPDATES[ItemsRequiringUpdates.HAS_RUN] = has_run
+    def __branch_states() -> dict:
+        return (
+            Utility.load_json(ItemsRequiringUpdates.__REQUIRING_UPDATES_PATH)
+            if os.path.isfile(ItemsRequiringUpdates.__REQUIRING_UPDATES_PATH)
+            else {}
+        )
+
+    @staticmethod
+    def save():
+        branch_states = ItemsRequiringUpdates.__branch_states()
+        branch_states[ItemsRequiringUpdates.CURRENT_BRANCH] = ItemsRequiringUpdates.__REQUIRING_UPDATES
+        Utility.save_json(branch_states, ItemsRequiringUpdates.__REQUIRING_UPDATES_PATH, True)
 
     @staticmethod
     def get_state(key: str) -> str:
@@ -92,7 +97,15 @@ class ItemsRequiringUpdates(object):
 
     @staticmethod
     def change_branch(branch_name: str):
-        if ItemsRequiringUpdates.__REQUIRING_UPDATES.get(ItemsRequiringUpdates.BRANCH, '') != branch_name:
-            ItemsRequiringUpdates.__REQUIRING_UPDATES = {ItemsRequiringUpdates.BRANCH: branch_name,
-                                                         ItemsRequiringUpdates.HAS_RUN: False}
-            ItemsRequiringUpdates.save()
+        branch_states = ItemsRequiringUpdates.__branch_states()
+        ItemsRequiringUpdates.__REQUIRING_UPDATES = branch_states.get(branch_name, {})
+        ItemsRequiringUpdates.CURRENT_BRANCH = branch_name
+        ItemsRequiringUpdates.save()
+
+    @staticmethod
+    def set_speculative_parsing_mode(mode: bool):
+        ItemsRequiringUpdates.__REQUIRING_UPDATES[ItemsRequiringUpdates.SPECULATIVE] = mode
+
+    @staticmethod
+    def get_speculative_parsing_mode() -> bool:
+        return ItemsRequiringUpdates.__REQUIRING_UPDATES.get(ItemsRequiringUpdates.SPECULATIVE, False)

@@ -141,6 +141,11 @@ class HintsDialog(wx.Dialog):
                 return True
         return False
 
+    @staticmethod
+    def update_actions():
+        for key in HintsDialog.ACTIONS.keys():
+            HintsDialog.ACTIONS[key] = ItemsRequiringUpdates.get_action_state(key)
+
 
 class ProposalSelector(wx.Dialog):
     PATTERN = "^[\w\-\.]+.[0-9]+.[0-9]+.[0-9]+$"
@@ -293,7 +298,8 @@ class OsduApp(wx.Frame):
         self.v_sizer = wx.BoxSizer(wx.VERTICAL)
         self.panel.SetSizer(self.v_sizer)
         self.schema_repo = LocalRepo()
-        ItemsRequiringUpdates(self.schema_repo.branch_name)
+        ItemsRequiringUpdates.change_branch(self.schema_repo.branch_name)
+        HintsDialog.update_actions()
         self.__set_up_menubar()
         self.__schema_repo()
         self.__community_repo()
@@ -321,7 +327,7 @@ class OsduApp(wx.Frame):
         btn = wx.Button(self.panel, label='Run Schema Generation')
         btn.Bind(wx.EVT_BUTTON, self.__on_start)
         bs.Add(btn, 1, wx.EXPAND | wx.ALL, 10)
-        self.composer_to_run = self.__create_check_box(bs)
+        self.composer_to_run = self.__create_check_box(bs, HintsDialog.ACTIONS[ItemsRequiringUpdates.SCHEMAS])
         self.action_to_checkbox[ItemsRequiringUpdates.SCHEMAS] = self.composer_to_run
         gauge = wx.Gauge(self.panel)
         Progress.set_gauge_schemas(gauge)
@@ -333,7 +339,8 @@ class OsduApp(wx.Frame):
         bs = wx.BoxSizer(wx.HORIZONTAL)
         label = wx.StaticText(self.panel, label="Reference Values:", style=wx.ALIGN_RIGHT, size=size)
         bs.Add(label, 1, wx.EXPAND | wx.ALL, 10)
-        self.reference_values_to_run = self.__create_check_box(bs, preset=False)
+        self.reference_values_to_run = \
+            self.__create_check_box(bs, HintsDialog.ACTIONS[ItemsRequiringUpdates.REFERENCE_VALUE_WORKBOOKS])
         self.action_to_checkbox[ItemsRequiringUpdates.REFERENCE_VALUE_WORKBOOKS] = self.reference_values_to_run
         gauge = wx.Gauge(self.panel)
         Progress.set_gauge_reference_values(gauge)
@@ -344,7 +351,7 @@ class OsduApp(wx.Frame):
         bs = wx.BoxSizer(wx.HORIZONTAL)
         label = wx.StaticText(self.panel, label="Examples:", style=wx.ALIGN_RIGHT, size=size)
         bs.Add(label, 1, wx.EXPAND | wx.ALL, 10)
-        self.example_to_run = self.__create_check_box(bs)
+        self.example_to_run = self.__create_check_box(bs, HintsDialog.ACTIONS[ItemsRequiringUpdates.GENERATED_EXAMPLES])
         self.action_to_checkbox[ItemsRequiringUpdates.GENERATED_EXAMPLES] = self.example_to_run
         gauge = wx.Gauge(self.panel)
         Progress.set_gauge_examples(gauge)
@@ -355,7 +362,8 @@ class OsduApp(wx.Frame):
         bs = wx.BoxSizer(wx.HORIZONTAL)
         label = wx.StaticText(self.panel, label="Documentation:", style=wx.ALIGN_RIGHT, size=size)
         bs.Add(label, 1, wx.EXPAND | wx.ALL, 10)
-        self.documentation_to_run = self.__create_check_box(bs)
+        self.documentation_to_run = \
+            self.__create_check_box(bs, HintsDialog.ACTIONS[ItemsRequiringUpdates.DOCUMENTATION_MDS])
         self.action_to_checkbox[ItemsRequiringUpdates.DOCUMENTATION_MDS] = self.documentation_to_run
         gauge = wx.Gauge(self.panel)
         Progress.set_gauge_documentation(gauge)
@@ -518,7 +526,6 @@ class OsduApp(wx.Frame):
         self.schema_branch_combo = combo
         self._schema_repo_sid = combo.GetId()
         self.schema_repo_branch = self.schema_repo.branch_name
-        self.reference_value_repo_branch = self.paired_repos.get_reference_value_branch(self.schema_repo.branch_name)
 
     def __community_repo(self):
         bs = wx.BoxSizer(wx.HORIZONTAL)
@@ -560,6 +567,7 @@ class OsduApp(wx.Frame):
         vbs.Add(hbs, flag=wx.EXPAND | wx.LEFT | wx.RIGHT, border=0)
         hbs = wx.BoxSizer(wx.HORIZONTAL)
         self.speculative = wx.CheckBox(self.panel, label='Proposal parsing is speculative')
+        self.speculative.SetValue(ItemsRequiringUpdates.get_speculative_parsing_mode())
         hbs.Add(self.speculative, 1, wx.EXPAND | wx.ALL, 1)
         vbs.Add(hbs, flag=wx.EXPAND | wx.LEFT | wx.RIGHT, border=0)
         return vbs
@@ -606,10 +614,16 @@ class OsduApp(wx.Frame):
     def __set_branch(self, cid: int, branch: str):
         if cid != self._schema_repo_sid:
             return
+        previous_branch = self.schema_repo_branch
         if self.__try_set_branch(None, branch):
             self.schema_repo_branch = branch
-        if self.schema_branch_combo is not None and branch is not None:
-            self.schema_branch_combo.ChangeValue(branch)
+            ItemsRequiringUpdates.change_branch(branch)
+            HintsDialog.update_actions()
+            self.__update_action_checkboxes()
+        else:
+            self.schema_repo_branch = previous_branch
+        if self.schema_branch_combo is not None and self.schema_repo_branch is not None:
+            self.schema_branch_combo.ChangeValue(self.schema_repo_branch)
 
     def __try_set_branch(self, repo_path: Union[str, None], branch: str) -> bool:
         repo = LocalRepo(repo_path)
@@ -704,11 +718,16 @@ class OsduApp(wx.Frame):
                 message.ShowModal()
         self.__start_and_finish_logging(start=False)
         if HintsDialog.launch(self.panel):
-            for action, enabled in HintsDialog.ACTIONS.items():
-                if check_box := self.action_to_checkbox.get(action):
-                    check_box.SetValue(enabled)
+            self.__update_action_checkboxes()
+
+    def __update_action_checkboxes(self):
+        for action, enabled in HintsDialog.ACTIONS.items():
+            if check_box := self.action_to_checkbox.get(action):
+                check_box.SetValue(enabled)
+        self.speculative.SetValue(ItemsRequiringUpdates.get_speculative_parsing_mode())
 
     def __execute_selected_steps(self):
+        ItemsRequiringUpdates.set_speculative_parsing_mode(self.speculative.GetValue())
         action = False
         if self.composer_to_run.GetValue():
             Logger.stage_info_push('Schema Generation')
@@ -741,7 +760,6 @@ class OsduApp(wx.Frame):
         if self.upgrades_to_run.GetValue():
             self.__run_schema_upgrades()
             action = True
-        ItemsRequiringUpdates.schema_generation_run(action)
         ItemsRequiringUpdates.save()
 
     @staticmethod

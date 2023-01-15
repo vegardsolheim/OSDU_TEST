@@ -1609,6 +1609,9 @@ class ManifestGenerator(object):
                                   file_path)
         if wrote or sha == GitScanner.NO_SHA:
             self.__handle_item_required(file_path, sha, kind)
+        else:
+            ItemsRequiringUpdates.done_with_required_update(ItemsRequiringUpdates.REFERENCE_VALUE_WORKBOOKS,
+                                                            reader.path)
         Logger.CONTEXT = ''
 
     @staticmethod
