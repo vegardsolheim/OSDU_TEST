@@ -470,7 +470,7 @@ class OsduSpellChecker(object):
         if not errors:
             return errors
         for k, known_errors in self.KNOWN_MISTAKES.items():
-            if self.context.startswith(k):
+            if k in self.context:
                 for ke in known_errors:
                     if ke in errors:
                         errors.remove(ke)
@@ -1607,8 +1607,8 @@ class ManifestGenerator(object):
         wrote = Utility.save_json({RvConstants.SYS_KIND: RvConstants.MANIFEST_KIND,
                                    RvConstants.REFERENCE_DATA: records},
                                   file_path)
-        if wrote or sha == GitScanner.NO_SHA:
-            self.__handle_item_required(file_path, sha, kind)
+        if wrote or sha == GitScanner.NO_SHA or ManifestGenerator.__has_spelling_issues(reader.path):
+            self.__handle_item_required(reader.path, sha, kind)
         else:
             ItemsRequiringUpdates.done_with_required_update(ItemsRequiringUpdates.REFERENCE_VALUE_WORKBOOKS,
                                                             reader.path)
@@ -1855,6 +1855,11 @@ class ManifestGenerator(object):
         return value
 
     @staticmethod
+    def __has_spelling_issues(file_path: str) -> bool:
+        file_path = file_path.replace('/', os.sep)
+        return file_path in ItemsRequiringUpdates.get_required_updates(ItemsRequiringUpdates.REFERENCE_VALUES_SPELLING)
+
+    @staticmethod
     def __handle_item_required(file_path: str, sha: str, kind: Union[str, None] = None):
         file_path = file_path.replace('/', os.sep)
         bn = os.path.basename(os.path.splitext(file_path)[0])
@@ -1862,7 +1867,7 @@ class ManifestGenerator(object):
             base_name = kind.split(Constants.SEPARATOR_UNESCAPED)[-1].replace(':', '.')
             if base_name != bn:  # this ignores all special files (Cost units CRS catalog helpers,...)
                 return  # example base_name='UnitOfMeasure.1.0.0', bn='UnitOfMeasure.1.0.0.CostUnits' => ignore
-        if file_path in ItemsRequiringUpdates.get_required_updates(ItemsRequiringUpdates.REFERENCE_VALUES_SPELLING):
+        if ManifestGenerator.__has_spelling_issues(file_path):
             #  redo this workbook
             ItemsRequiringUpdates.add_required_update(ItemsRequiringUpdates.REFERENCE_VALUE_WORKBOOKS, file_path)
             return  # get the reference-value list fixed first
