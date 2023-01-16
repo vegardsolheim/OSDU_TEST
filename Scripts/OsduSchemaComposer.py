@@ -21,6 +21,7 @@ from Scripts.DerivedPropertiesAndRelationships import DerivedPropertiesAndRelati
 from Scripts.VirtualProperties import VirtualProperties
 from Scripts.SemanticVersionComparison import SemanticVersionComparison
 from Scripts.Progress import Progress
+from Scripts.ItemsRequiringUpdates import ItemsRequiringUpdates
 
 
 class OsduSchemaComposer(object):
@@ -53,6 +54,7 @@ class OsduSchemaComposer(object):
     def __init__(self, arguments=None):
         if arguments is None:
             arguments = self.arguments()
+        ItemsRequiringUpdates.clear_required_update_category(ItemsRequiringUpdates.SCHEMA_SPELLING)
         self.recursion_level = 0
         self.__current_ref_type = None
         # create schema properties independent of review state?
@@ -108,7 +110,7 @@ class OsduSchemaComposer(object):
                 self.__test_patterns()
                 self.__test_uom_hints()
                 self.__test_derived_properties()
-                self.__check_spelling()
+                self.__check_spelling(path)
                 self.__decorate_relationships(self.schema)
                 self.__set_virtual_properties_default(self.schema)
                 os.makedirs(os.path.dirname(target), exist_ok=True)
@@ -116,7 +118,8 @@ class OsduSchemaComposer(object):
                 inherited.extend(self.inherited_from)
                 self.schema[Constants.X_INHERITING_FROM] = inherited
                 status = 'Generated'
-                Utility.save_json(self.schema, target)
+                if Utility.save_json(self.schema, target):
+                    ItemsRequiringUpdates.schema_changed(target)
                 dep_entry = self.entity_dependencies.get(self.entity_info.entity_version(), {})
                 register = len(dep_entry) > 0
                 sc = self.schema.get(Constants.X_SIDE_CAR)
@@ -142,6 +145,10 @@ class OsduSchemaComposer(object):
             EntityDependencies.report_non_approved_schemas(Progress.increment_schemas)
         Logger.report()
         self.spell.export()
+        for file_path in ItemsRequiringUpdates.get_required_updates(ItemsRequiringUpdates.SCHEMA_SPELLING):
+            #  redo this workbook/authoring JSON
+            ItemsRequiringUpdates.add_required_update(ItemsRequiringUpdates.SCHEMAS, file_path)
+
 
     def __must_treat_as_abstract(self) -> bool:
         if self.entity_info.group_type in Constants.NO_SYSTEM_PROPERTIES_GROUP_TYPES:
@@ -779,9 +786,14 @@ class OsduSchemaComposer(object):
 
         return found
 
-    def __check_spelling(self):
-        self.spell.context = f'{self.entity_info.group_type}/{self.entity_info.entity_type}.{self.entity_info.major_version}.{self.entity_info.minor_version}.{self.entity_info.patch_version}'
-
+    def __check_spelling(self, authoring_path: str):
+        self.spell.context = authoring_path  # set the context for spelling error reports
+        group_folder = os.path.basename(os.path.dirname(authoring_path))
+        xls_name = os.path.splitext(os.path.basename(authoring_path))[0] + Constants.EXCEL_EXTENSION
+        if group_folder == Constants.REFERENCE_DATA_GROUP_TYPE:
+            xls_name = f'{Constants.REF_DATA_SCHEMA_WORKBOOK_PREFIX}{xls_name}'
+        proposal_path = os.path.join(Constants.SCHEMA_ROOT, *Constants.PROPOSALS_FOLDER, group_folder, xls_name)
+        self.spell.context = proposal_path if os.path.isfile(proposal_path) else authoring_path
         self.__traverse_schema_for_spelling(self.spell, self.schema, self.entity_info.entity_type, 'Root')
 
     @staticmethod
@@ -793,13 +805,18 @@ class OsduSchemaComposer(object):
             errors.update(spell.check_text(description))
             errors.update(spell.check_text(title))
             if len(errors) > 0:
-                Logger.log_spelling(f"Generated {spell.context} Spelling [{entity} {key}]: {', '.join(errors)}")
-
+                OsduSchemaComposer.__record_spelling_issue(entity, spell, key, errors)
             for key, value in schema.items():
                 OsduSchemaComposer.__traverse_schema_for_spelling(spell, value, entity, key)
         elif isinstance(schema, list):
             for value in schema:
                 OsduSchemaComposer.__traverse_schema_for_spelling(spell, value, entity, key)
+
+    @staticmethod
+    def __record_spelling_issue(entity: str, spell: OsduSpellChecker, key: str, errors: list[str]):
+        fn = os.path.basename(spell.context)
+        Logger.log_spelling(f"Generated {fn} Spelling [{entity} {key}]: {', '.join(errors)}")
+        ItemsRequiringUpdates.add_required_update(ItemsRequiringUpdates.SCHEMA_SPELLING, spell.context)
 
     @staticmethod
     def __find_patterns(schema, patterns):
@@ -1000,8 +1017,8 @@ class OsduSchemaComposer(object):
             self.schema[Constants.PROPERTIES][Constants.SYS_ID][Constants.PATTERN] = pattern
             target = self.__create_authoring_manifest_record_path(self.entity_info)
             os.makedirs(os.path.dirname(target), exist_ok=True)
-            Utility.save_json(self.schema, target)
-
+            if Utility.save_json(self.schema, target):
+                ItemsRequiringUpdates.schema_changed(target)
     def __add_common_resources(self):
         target = self.schema.get(Constants.PROPERTIES)
         if target is not None:
