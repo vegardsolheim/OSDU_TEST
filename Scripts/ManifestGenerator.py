@@ -470,7 +470,7 @@ class OsduSpellChecker(object):
         if not errors:
             return errors
         for k, known_errors in self.KNOWN_MISTAKES.items():
-            if self.context.startswith(k):
+            if k in self.context:
                 for ke in known_errors:
                     if ke in errors:
                         errors.remove(ke)
@@ -1335,6 +1335,7 @@ class ManifestGenerator(object):
                                                RvConstants.MANIFESTS, RvConstants.REF_DATA,
                                                RvConstants.INGESTION + RvConstants.JSON)
         self.n = self.__count_workbooks()
+        ItemsRequiringUpdates.clear_required_update_category(ItemsRequiringUpdates.REFERENCE_VALUES_SPELLING)
         Progress.REF_VALUES = 0  # reset
         Progress.REF_VALUES_RANGE = 0
         self.force = arguments.force
@@ -1446,9 +1447,7 @@ class ManifestGenerator(object):
                 continue
             if d and RvConstants.PATH in d:
                 path = os.path.join(Constants.SCHEMA_ROOT, d[RvConstants.PATH])
-                manifest_date = self.__manifest_last_modified(key)
-                source_date = self.__source_file_date(d)
-                if not self.force and source_date < manifest_date:
+                if not self.__must_parse(key, d):
                     RvConstants.prn(f'Skipped {key}, - already up to date.')
                     m_path = self.__determine_manifest_path(key)
                     records = ReferenceCatalogs.load_manifest_records(m_path)
@@ -1463,7 +1462,7 @@ class ManifestGenerator(object):
                     Logger.stage_info_push(f'Parsing {reader.entity}', True)
                     self.entity = reader.entity
                     RvConstants.CURRENT_ENTITY = reader.entity
-                    RvConstants.SPELL.context = reader.entity
+                    RvConstants.SPELL.context = path.replace('/', os.sep)
                     m_file = self.__determine_manifest_path(os.path.basename(path))
                     self.__create_manifest_records(reader, m_file, d[RvConstants.SHA])
                     print(f'Generated {os.path.basename(m_file)}.')
@@ -1482,6 +1481,15 @@ class ManifestGenerator(object):
 
         self.change_report_dict.save()
         self.__order_manifests()
+
+    def __must_parse(self, key: str, d: dict) -> bool:
+        path = os.path.join(Constants.SCHEMA_ROOT, d[RvConstants.PATH]).replace('/', os.sep)
+        manifest_date = self.__manifest_last_modified(key)
+        source_date = self.__source_file_date(d)
+        stale = source_date > manifest_date
+        issue = path in ItemsRequiringUpdates.get_required_updates(ItemsRequiringUpdates.REFERENCE_VALUE_WORKBOOKS)
+        return self.force or stale or issue
+
 
     @staticmethod
     def __source_file_date(source_info: dict) -> datetime.datetime:
@@ -1518,6 +1526,10 @@ class ManifestGenerator(object):
     def __set_up_manifest_file_path(self, d: dict):
         RvConstants.CURRENT_ENTITY = self.entity
         RvConstants.SPELL.context = self.entity
+        for folder in d.values():
+            if ctx := folder.get(RvConstants.PATH):
+                RvConstants.SPELL.context = os.path.join(Constants.SCHEMA_ROOT, ctx.replace('/', os.sep))
+                break
         fn = f'{self.entity}{RvConstants.JSON}'
         versioned_type = self.__kind_fragment_from_file_name(fn)
         full_type = (
@@ -1595,8 +1607,11 @@ class ManifestGenerator(object):
         wrote = Utility.save_json({RvConstants.SYS_KIND: RvConstants.MANIFEST_KIND,
                                    RvConstants.REFERENCE_DATA: records},
                                   file_path)
-        if wrote or sha == GitScanner.NO_SHA:
-            self.__handle_item_required(file_path, sha, kind)
+        if wrote or sha == GitScanner.NO_SHA or ManifestGenerator.__has_spelling_issues(reader.path):
+            self.__handle_item_required(reader.path, sha, kind)
+        else:
+            ItemsRequiringUpdates.done_with_required_update(ItemsRequiringUpdates.REFERENCE_VALUE_WORKBOOKS,
+                                                            reader.path)
         Logger.CONTEXT = ''
 
     @staticmethod
@@ -1742,7 +1757,11 @@ class ManifestGenerator(object):
         if errors:
             record_id = data.get(RvConstants.CODE, 'No record Code found')
             record_id = urllib.parse.unquote(record_id)
-            Logger.log_spelling(f"Proposal {RvConstants.SPELL.context} Spelling [{record_id}]: {', '.join(errors)}")
+            fn = os.path.basename(RvConstants.SPELL.context)
+            message = f"Reference Workbook {fn} Spelling [{record_id}]: {', '.join(errors)}"
+            Logger.log_spelling(message)
+            ItemsRequiringUpdates.add_required_update(ItemsRequiringUpdates.REFERENCE_VALUES_SPELLING,
+                                                      RvConstants.SPELL.context)
 
     @staticmethod
     def __extract_array_elements(value: Union[str, int, float]) -> list:
@@ -1836,22 +1855,30 @@ class ManifestGenerator(object):
         return value
 
     @staticmethod
+    def __has_spelling_issues(file_path: str) -> bool:
+        file_path = file_path.replace('/', os.sep)
+        return file_path in ItemsRequiringUpdates.get_required_updates(ItemsRequiringUpdates.REFERENCE_VALUES_SPELLING)
+
+    @staticmethod
     def __handle_item_required(file_path: str, sha: str, kind: Union[str, None] = None):
+        file_path = file_path.replace('/', os.sep)
         bn = os.path.basename(os.path.splitext(file_path)[0])
         if kind is not None:
             base_name = kind.split(Constants.SEPARATOR_UNESCAPED)[-1].replace(':', '.')
             if base_name != bn:  # this ignores all special files (Cost units CRS catalog helpers,...)
                 return  # example base_name='UnitOfMeasure.1.0.0', bn='UnitOfMeasure.1.0.0.CostUnits' => ignore
+        if ManifestGenerator.__has_spelling_issues(file_path):
+            #  redo this workbook
+            ItemsRequiringUpdates.add_required_update(ItemsRequiringUpdates.REFERENCE_VALUE_WORKBOOKS, file_path)
+            return  # get the reference-value list fixed first
         if sha != GitScanner.NO_SHA:
             ItemsRequiringUpdates.done_with_required_update(ItemsRequiringUpdates.REFERENCE_VALUE_WORKBOOKS, file_path)
+            return  # assume still done
         elif sha == ManifestGenerator.SKIPPED:
             return  # keep the status unchanged
-        path = os.path.join(Constants.SCHEMA_ROOT, *Constants.EXAMPLES_FOLDER,
-                            Constants.REFERENCE_DATA_GROUP_TYPE, f'{bn}{Constants.JSON_EXTENSION}')
-        ItemsRequiringUpdates.add_required_update(ItemsRequiringUpdates.GENERATED_EXAMPLES, path)
-        path = os.path.join(Constants.SCHEMA_ROOT, *Constants.ER_FOLDER,
-                            Constants.REFERENCE_DATA_GROUP_TYPE, f'{bn}.md')
-        ItemsRequiringUpdates.add_required_update(ItemsRequiringUpdates.DOCUMENTATION_MDS, path)
+        path = os.path.join(Constants.SCHEMA_ROOT, *Constants.GENERATED_FOLDER, Constants.REFERENCE_DATA_GROUP_TYPE,
+                            os.path.basename(file_path))
+        ItemsRequiringUpdates.schema_changed(path)  # same as schema changed: update examples and documentation
 
     def report(self):
         Logger.stage_info_push('Creating Manifest Report')
