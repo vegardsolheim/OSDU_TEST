@@ -216,7 +216,7 @@ A loadable VSP and associated data are available in the Open Test directory, NOP
 - 
     - Master data contains well and wellbore.  The Misc_master_data contains manifests for context including Basin, Field, GeopoliticalEntity, Organisation, Prospect, and Rig.   It also contains SeismicAcquisitionSurvey, which describes the VSP source and receiver configurations.
 
-   -  Reference Data  contains the reference values needed,  including BasinType, OperatingEnvironment. SeismicEnergySourceType, SpatialMeasurementType, and VerticalmeasurementPath.
+   -  Reference Data  contains the reference values needed,  including BasinType, OperatingEnvironment. SeismicEnergySourceType, SpatialMeasurementType, and VerticalmeasurementPath.  It is assumed that the standard reference values, like for CRS, CT, and UOM are already loaded.  The Reference values included in the NOPIMS directory are only values that are not in the standard set.
 
   -    The work-products /seismics directory contains the trace data manifest.
   
