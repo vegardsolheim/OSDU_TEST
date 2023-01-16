@@ -33,7 +33,7 @@ class "Wellbore" <<master-data>> {
 WellboreReasonID
 }
 }
-"MasterData" -->  "WellboreReason" 
+"MasterData" -->  "WellboreReason"
 abstract "AbstractReferenceType" <<Abstraction>>
 "WellboreReason" -right-|>  "AbstractReferenceType"
 }
