@@ -7,7 +7,7 @@
 The content of this reference list 
 [`osdu:wks:reference-data--VelocityAnalysisMethod:1.0.1`](../../../E-R/reference-data/VelocityAnalysisMethod.1.0.1.md)
 is now governed by PPDM. The reference list's description has been patched 
-to: _The process of selecting the optimal wave speed (velocity) to stack seismic traces._
+to: _The process of selecting the optimal wave speed (velocity) to stack or migrate seismic traces._
 
 ## Recommended VelocityAnalysisMethod Values
 

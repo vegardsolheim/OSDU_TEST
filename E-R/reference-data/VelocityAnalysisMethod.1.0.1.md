@@ -5,7 +5,7 @@
 [[_TOC_]]
 
 # VelocityAnalysisMethod
-The process of selecting the optimal wave speed (velocity) to stack seismic traces.
+The process of selecting the optimal wave speed (velocity) to stack or migrate seismic traces.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--VelocityAnalysisMethod:1.0.1`
 * Schema status: PUBLISHED
 * Governance Authorities: PPDM

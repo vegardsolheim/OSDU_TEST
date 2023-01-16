@@ -106,7 +106,7 @@ The reference value list was extended by one new code `Sequencestratigraphic`, s
 ## VelocityAnalysisMethod:1.0.1
 
 This reference value list is now governed by PPDM (OPEN governance). The reference list's description has been patched 
-to: _The process of selecting the optimal wave speed (velocity) to stack seismic traces._
+to: _The process of selecting the optimal wave speed (velocity) to stack or migrate seismic traces._
 
 ### Recommended VelocityAnalysisMethod Values
 
