@@ -754,6 +754,53 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:reference-data--ReferenceValueUpgradeLookUp:VelocityAnalysisMethod",
+      "kind": "osdu:wks:reference-data--ReferenceValueUpgradeLookUp:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "VelocityAnalysisMethod",
+        "Description": "Reference value upgrade look-up table and usage references for VelocityAnalysisMethod.",
+        "Code": "VelocityAnalysisMethod",
+        "IsComplexUpgrade": false,
+        "LookUp": {
+          "{{NAMESPACE}}:reference-data--VelocityAnalysisMethod:NMO:": {
+            "SupersededBy": "{{NAMESPACE}}:reference-data--VelocityAnalysisMethod:NormalMoveout:"
+          }
+        },
+        "UsingKinds": {
+          "osdu:wks:work-product-component--VelocityModeling:1.0.0": [
+            {
+              "Path": "data.VelocityAnalysisMethodID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
+          ],
+          "osdu:wks:work-product-component--VelocityModeling:1.1.0": [
+            {
+              "Path": "data.VelocityAnalysisMethodID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
+          ]
+        },
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA b4996b31.",
+        "CommitDate": "2023-01-06T16:07:11+00:00"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:reference-data--ReferenceValueUpgradeLookUp:VerticalMeasurementPath",
       "kind": "osdu:wks:reference-data--ReferenceValueUpgradeLookUp:1.0.0",
       "acl": {
