@@ -46,7 +46,7 @@ class ChangeReport(object):
 
     def __init__(self, dependencies: dict):
         Logger.stage_info_push('Change Report')
-        ItemsRequiringUpdates(LocalRepo().branch_name)
+        ItemsRequiringUpdates.change_branch(LocalRepo().branch_name)
         self.home_group_type = ''  # the 'folder' of the current schema
         self.last_upd = ''
         SchemaInfo.reset()
