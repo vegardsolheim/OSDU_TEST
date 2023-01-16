@@ -1,10 +1,10 @@
 <a name="TOC"></a>
 ### Table of Contents
- 
+
 [[_TOC_]]
- 
+
 # List of Documented Entities
- 
+
 * Link to entity type documentation &mdash; _Schema description_
 
 [Back to TOC](#TOC)
@@ -415,7 +415,7 @@
 * [UnitOfMeasureConfiguration.1.0.0](reference-data/UnitOfMeasureConfiguration.1.0.0.md) &mdash; _A UnitOfMeasure configuration allowing to associate preferred units and default units to specific UnitQuantity values. UnitQuantity provides the full list of units, UnitOfMeasureConfiguration scopes the lists to a domain's/app's/user's requirements._
 * [UnitQuantity.1.0.0](reference-data/UnitQuantity.1.0.0.md) &mdash; _A single unit quantity class representing a superclass of mutually comparable quantity kinds. The class may or may not represent a recognized quantity kind (i.e., it may logically be abstract).  Quantities of the same class will have the same quantity dimension.  However, quantities of the same dimension are not necessarily of the same class. The term "unit quantity class" is intended to have the same general  meaning as the term "kind of quantity" as defined by the  "International vocabulary of meteorology - Basic and general concepts and associated terms (VIM)" (JCGM 200:2008) https://www.bipm.org/utils/common/documents/jcgm/JCGM_200_2012.pdf._
 * [ValueChainStatusType.1.0.0](reference-data/ValueChainStatusType.1.0.0.md) &mdash; _Phase of the value chain where the custom stratigraphic column has been produced._
-* [VelocityAnalysisMethod.1.0.0](reference-data/VelocityAnalysisMethod.1.0.0.md) &mdash; _Type of algorithm used to derive velocities such as Stacking NMO, Tomography._
+* [VelocityAnalysisMethod.1.0.1](reference-data/VelocityAnalysisMethod.1.0.1.md) &mdash; _The process of selecting the optimal wave speed (velocity) to stack or migrate seismic traces._
 * [VelocityDirectionType.1.0.0](reference-data/VelocityDirectionType.1.0.0.md) &mdash; _Direction or orientation associated with the velocity model such as vertical, dip-azimuth._
 * [VelocityType.1.0.0](reference-data/VelocityType.1.0.0.md) &mdash; _Name describing the statistic represented by the velocity model such as RMS, Average, Interval, Instantaneous._
 * [VerticalMeasurementPath.1.0.1](reference-data/VerticalMeasurementPath.1.0.1.md) &mdash; _The type of distance of a point relative to a defined reference point._
@@ -583,6 +583,7 @@
 * [SeismicPickingType.1.0.0](reference-data/SeismicPickingType.1.0.0.md) &mdash; _Picking method used for horizons, faults, and other feature types, such as Primary seed pick (seed), Interpolated seed pick (int), Autotracked seed pick (aut), Mixed._
 * [SeismicProcessingStageType.1.0.0](reference-data/SeismicProcessingStageType.1.0.0.md) &mdash; _Describes what main process or workflow manipulated the data before arriving at its current state or that it is as acquired in the field, such as partial processing, migration, modeling result, synthetic model, inversion, phase rotation._
 * [SeismicWaveType.1.0.0](reference-data/SeismicWaveType.1.0.0.md) &mdash; _The observed wave mode type in this trace data set (P, Sv, etc)._
+* [VelocityAnalysisMethod.1.0.0](reference-data/VelocityAnalysisMethod.1.0.0.md) &mdash; _Type of algorithm used to derive velocities such as Stacking NMO, Tomography._
 * [VerticalMeasurementPath.1.0.0](reference-data/VerticalMeasurementPath.1.0.0.md) &mdash; _The type of vertical distance of a point in a well relative to a defined reference point._
 * [VerticalMeasurementType.1.0.0](reference-data/VerticalMeasurementType.1.0.0.md) &mdash; _The horizontal plane of reference for depth measurement in a well, where the measured value is zero._
 * [VerticalMeasurementType.1.0.1](reference-data/VerticalMeasurementType.1.0.1.md) &mdash; _The horizontal plane of reference for well depth and elevation measurements, where the measured value is zero._

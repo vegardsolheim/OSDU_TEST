@@ -291,6 +291,10 @@
     "AliasName": "PPDM List Name",
     "OSDU": "TubularMaterialType"
   },
+  "Velocity Analysis Method": {
+    "AliasName": "PPDM List Name",
+    "OSDU": "VelocityAnalysisMethod"
+  },
   "Vertical Measurement Type": {
     "AliasName": "PPDM Alias/Alternate Name",
     "OSDU": "VerticalMeasurementType"
