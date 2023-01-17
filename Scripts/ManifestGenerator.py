@@ -1446,7 +1446,7 @@ class ManifestGenerator(object):
                 d[RvConstants.MANIFEST] = m_file
                 continue
             if d and RvConstants.PATH in d:
-                path = os.path.join(Constants.SCHEMA_ROOT, d[RvConstants.PATH])
+                path = os.path.join(Constants.SCHEMA_ROOT, d[RvConstants.PATH]).replace('/', os.sep)
                 if not self.__must_parse(key, d):
                     RvConstants.prn(f'Skipped {key}, - already up to date.')
                     m_path = self.__determine_manifest_path(key)
