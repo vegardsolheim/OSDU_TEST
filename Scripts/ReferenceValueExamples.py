@@ -52,15 +52,26 @@ class ReferenceValueExamples(object):
     @staticmethod
     def __find_manifest_files(path: str) -> list:
         all_files = Utility.find_files(directory_parts=None, root=path, search_expression='*.json')
-        files = ['', '']
+        uqs = ['']
+        ums = ['']
+        others = []
         for file in all_files:
             base_name = os.path.basename(file)
-            if 'UnitQuantity' in base_name and base_name.count('.') == 4:  # e.g. UnitQuantity.1.2.3.json
-                files[0] = file
-            elif 'UnitOfMeasure' in base_name and base_name.count('.') == 4:  # e.g. UnitOfMeasure.3.4.12.json
-                files[1] = file
+            if 'UnitQuantity' in base_name:
+                if base_name.count('.') == 4:  # e.g. UnitQuantity.1.2.3.json
+                    uqs[0] = file
+                else:
+                    uqs.append(file)
+            elif 'UnitOfMeasure' in base_name:
+                if base_name.count('.') == 4:  # e.g. UnitOfMeasure.3.4.12.json
+                    ums[0] = file
+                else:
+                    ums.append(file)
             else:
-                files.append(file)
+                others.append(file)
+        files = uqs  # first UnitQuantity
+        files.extend(ums)  # second UnitOfMeasure
+        files.extend(others)  # add the rest
         return files
 
     @staticmethod
@@ -73,11 +84,7 @@ class ReferenceValueExamples(object):
         if not file:  # if the expected UnitQuantity.i.j.k.json or UnitOfMeasure.i.j.k.json are not found
             return  # give up
         et = os.path.basename(file).split('.')[0]
-        attempt = 0
-        manifest = None
-        while manifest is None and attempt < 5:
-            attempt += 1
-            manifest = Utility.load_json(file)  # this might fail because the file is written by the ManifestGenerator
+        manifest = Utility.load_json(file)  # this might fail because the file is written by the ManifestGenerator
         if manifest and Constants.MANIFEST_REF_DATA in manifest:
             items = manifest.get(Constants.MANIFEST_REF_DATA)
             for item in items:
