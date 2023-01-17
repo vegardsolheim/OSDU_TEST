@@ -113,6 +113,7 @@ class MainExampleGenerator(object):
             if arguments.auto_generate_examples:
                 self.__auto_generate_entities(arguments, entities)
         AllSchemaProperties.report()
+        Logger.report(report_spelling=False)
 
     def __auto_generate_entities(self, arguments, entities):
         Logger.stage_info_push('Auto-generated example')
