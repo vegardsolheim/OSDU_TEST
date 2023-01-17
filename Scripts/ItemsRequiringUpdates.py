@@ -26,6 +26,7 @@ class ItemsRequiringUpdates(object):
         if key not in ItemsRequiringUpdates.__KEYS:
             return
         current_list = ItemsRequiringUpdates.get_required_updates(key)
+        the_item = the_item.replace('/', os.sep)
         if the_item not in current_list:
             current_list.append(the_item)
         ItemsRequiringUpdates.__REQUIRING_UPDATES[key] = current_list
@@ -52,6 +53,7 @@ class ItemsRequiringUpdates(object):
     def done_with_required_update(key: str, the_item: str):
         if key not in ItemsRequiringUpdates.__KEYS:
             return
+        the_item = the_item.replace('/', os.sep)
         current_list = ItemsRequiringUpdates.get_required_updates(key)
         if the_item in current_list:
             current_list.remove(the_item)
@@ -99,6 +101,10 @@ class ItemsRequiringUpdates(object):
     def change_branch(branch_name: str):
         branch_states = ItemsRequiringUpdates.__branch_states()
         ItemsRequiringUpdates.__REQUIRING_UPDATES = branch_states.get(branch_name, {})
+        for files in ItemsRequiringUpdates.__REQUIRING_UPDATES.values():
+            if isinstance(files, list):
+                for i, file in enumerate(files):
+                    files[i] = file.replace('/', os.sep)
         ItemsRequiringUpdates.CURRENT_BRANCH = branch_name
         ItemsRequiringUpdates.save()
 
