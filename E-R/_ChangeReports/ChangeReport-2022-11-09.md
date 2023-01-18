@@ -474,6 +474,7 @@
 |&rarr; [`osdu:wks:reference-data--UnitQuantity:1.0.0`](../reference-data/UnitQuantity.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--ValueChainStatusType:1.0.0`](../reference-data/ValueChainStatusType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--VelocityAnalysisMethod:1.0.0`](../reference-data/VelocityAnalysisMethod.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:reference-data--VelocityAnalysisMethod:1.0.1`](../reference-data/VelocityAnalysisMethod.1.0.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--VelocityDirectionType:1.0.0`](../reference-data/VelocityDirectionType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--VelocityType:1.0.0`](../reference-data/VelocityType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--VerticalMeasurementPath:1.0.0`](../reference-data/VerticalMeasurementPath.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
@@ -607,7 +608,7 @@
 |&rarr; [`osdu:wks:master-data--OperationsReport:1.2.0`](../master-data/OperationsReport.1.2.0.md)|Changes: Differences: format added to baseline schema; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
  
 # Summary of New Schemas
-**Number of new Schemas: 5**
+**Number of new Schemas: 6**
  
 |Kind|Status|Status Local|Status Community|
 |----|----|----|----|
@@ -616,3 +617,4 @@
 |&rarr; [`osdu:wks:reference-data--ConventionalCoreType:1.0.1`](../reference-data/ConventionalCoreType.1.0.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--ExternalReferenceValueMapping:1.0.0`](../reference-data/ExternalReferenceValueMapping.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--MarkerType:1.0.1`](../reference-data/MarkerType.1.0.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
+|&rarr; [`osdu:wks:reference-data--VelocityAnalysisMethod:1.0.1`](../reference-data/VelocityAnalysisMethod.1.0.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
