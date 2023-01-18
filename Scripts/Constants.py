@@ -494,3 +494,13 @@ class Constants(object):
                                                                              Constants.REFERENCE_DATA_GROUP_TYPE,
                                                                              Constants.WP_GROUP_TYPE,
                                                                              Constants.WPC_GROUP_TYPE]]
+
+    @staticmethod
+    def get_proposal_path(path: str) -> Union[str, None]:
+        if path.endswith(Constants.EXCEL_EXTENSION):
+            return path  # we are done
+        base_name = os.path.splitext(os.path.basename(path))[0]
+        group_type = os.path.basename(os.path.dirname(path))
+        xls_path = os.path.join(Constants.SCHEMA_ROOT, *Constants.PROPOSALS_FOLDER, group_type,
+                                f'{base_name}{Constants.EXCEL_EXTENSION}')
+        return xls_path if os.path.isfile(xls_path) else None

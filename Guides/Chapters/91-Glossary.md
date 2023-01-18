@@ -342,8 +342,8 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
     &rarr; _OSDU types/schemas:_ [AbstractGeoPlayContext](../../E-R/abstract/AbstractGeoPlayContext.1.0.0.md), [master-data--Play](../../E-R/master-data/Play.1.0.0.md)
 <a name="Conventional-Core-Type"></a>
 * **Conventional Core Type**<br>
-  (OSDU entity type **ConventionalCoreType** in group-type reference-data) Description: _A reference value type for Conventional Cores._<br>
-    &rarr; _OSDU types/schemas:_ [reference-data--ConventionalCoreType](../../E-R/reference-data/ConventionalCoreType.1.0.0.md)
+  (OSDU entity type **ConventionalCoreType** in group-type reference-data) Description: _An interval of rock core extracted from the bottom of a wellbore._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--ConventionalCoreType](../../E-R/reference-data/ConventionalCoreType.1.0.1.md)
 <a name="Coordinate"></a>
 * **Coordinate**
   * **Coordinate**<br>
@@ -2308,8 +2308,8 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
     &rarr; _OSDU types/schemas:_ [reference-data--ValueChainStatusType](../../E-R/reference-data/ValueChainStatusType.1.0.0.md)
 <a name="Velocity-Analysis-Method"></a>
 * **Velocity Analysis Method**<br>
-  (OSDU entity type **VelocityAnalysisMethod** in group-type reference-data) Description: _Type of algorithm used to derive velocities such as Stacking NMO, Tomography._<br>
-    &rarr; _OSDU types/schemas:_ [reference-data--VelocityAnalysisMethod](../../E-R/reference-data/VelocityAnalysisMethod.1.0.0.md)
+  (OSDU entity type **VelocityAnalysisMethod** in group-type reference-data) Description: _The process of selecting the optimal wave speed (velocity) to stack or migrate seismic traces._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--VelocityAnalysisMethod](../../E-R/reference-data/VelocityAnalysisMethod.1.0.1.md)
 <a name="Velocity-Direction-Type"></a>
 * **Velocity Direction Type**<br>
   (OSDU entity type **VelocityDirectionType** in group-type reference-data) Description: _Direction or orientation associated with the velocity model such as vertical, dip-azimuth._<br>

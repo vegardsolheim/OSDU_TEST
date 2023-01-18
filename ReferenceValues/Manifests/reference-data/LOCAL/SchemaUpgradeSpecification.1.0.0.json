@@ -1332,6 +1332,53 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:reference-data--ConventionalCoreType:1.0.1",
+      "kind": "osdu:wks:reference-data--SchemaUpgradeSpecification:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "osdu:wks:reference-data--ConventionalCoreType:1.0.1",
+        "Description": "Schema upgrade instructions for Storage records from kind osdu:wks:reference-data--ConventionalCoreType:1.0.0 to osdu:wks:reference-data--ConventionalCoreType:1.0.1",
+        "Code": "osdu:wks:reference-data--ConventionalCoreType:1.0.1",
+        "ExpectedResults": {
+          "kind": "osdu:wks:reference-data--ConventionalCoreType:1.0.1"
+        },
+        "JoltConfigurations": [
+          {
+            "operation": "remove",
+            "spec": {
+              "kind": ""
+            }
+          },
+          {
+            "operation": "shift",
+            "spec": {
+              "*": "&",
+              "#osdu:wks:reference-data--ConventionalCoreType:1\\.0\\.1": "kind"
+            }
+          }
+        ],
+        "SourceKind": "osdu:wks:reference-data--ConventionalCoreType:1.0.0",
+        "TargetKind": "osdu:wks:reference-data--ConventionalCoreType:1.0.1",
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeSpecification.1.0.0.xlsx; commit SHA 3380d284.",
+        "CommitDate": "2023-01-08T11:57:31+00:00"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:reference-data--CoordinateReferenceSystem:1.1.0",
       "kind": "osdu:wks:reference-data--SchemaUpgradeSpecification:1.0.0",
       "acl": {
@@ -1893,6 +1940,53 @@
         "TargetKind": "osdu:wks:reference-data--SeismicWaveType:1.0.1",
         "Source": "Workbook Authoring/SchemaUpgradeSpecification.1.0.0.xlsx; commit SHA c7b28504.",
         "CommitDate": "2022-09-10T13:56:50+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:reference-data--VelocityAnalysisMethod:1.0.1",
+      "kind": "osdu:wks:reference-data--SchemaUpgradeSpecification:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "osdu:wks:reference-data--VelocityAnalysisMethod:1.0.1",
+        "Description": "Schema upgrade instructions for Storage records from kind osdu:wks:reference-data--VelocityAnalysisMethod:1.0.0 to osdu:wks:reference-data--VelocityAnalysisMethod:1.0.1",
+        "Code": "osdu:wks:reference-data--VelocityAnalysisMethod:1.0.1",
+        "ExpectedResults": {
+          "kind": "osdu:wks:reference-data--VelocityAnalysisMethod:1.0.1"
+        },
+        "JoltConfigurations": [
+          {
+            "operation": "remove",
+            "spec": {
+              "kind": ""
+            }
+          },
+          {
+            "operation": "shift",
+            "spec": {
+              "*": "&",
+              "#osdu:wks:reference-data--VelocityAnalysisMethod:1\\.0\\.1": "kind"
+            }
+          }
+        ],
+        "SourceKind": "osdu:wks:reference-data--VelocityAnalysisMethod:1.0.0",
+        "TargetKind": "osdu:wks:reference-data--VelocityAnalysisMethod:1.0.1",
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeSpecification.1.0.0.xlsx; commit SHA b4996b31.",
+        "CommitDate": "2023-01-06T16:07:11+00:00"
       }
     },
     {

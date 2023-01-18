@@ -7,6 +7,7 @@ from git import Repo
 from Scripts.Constants import Constants
 from Scripts.Utility import Utility
 from Scripts.Logger import Logger
+from Scripts.ItemsRequiringUpdates import ItemsRequiringUpdates
 
 
 class CsvReader(object):
@@ -145,11 +146,16 @@ class LocalRepo(object):
 
         for item in self.repo.index.diff(None):  # inplace changes, normal edits
             if item.b_path.startswith(top_folder) and item.b_path.endswith(extension):
-                result.append(item.b_path)
+                result.append(os.path.join(Constants.SCHEMA_ROOT, item.b_path.replace('/', os.sep)))
         if len(self.repo.heads) > 0:  # started from a new, empty repo?
             for item in self.repo.index.diff('HEAD'):  # renames
                 if item.b_path.startswith(top_folder) and item.b_path.endswith(extension):
-                    result.append(item.b_path)
+                    result.append(os.path.join(Constants.SCHEMA_ROOT, item.b_path.replace('/', os.sep)))
+        #  add the items required to update for other reasons
+        for path in ItemsRequiringUpdates.get_required_updates(ItemsRequiringUpdates.SCHEMAS):
+            path = Constants.get_proposal_path(path) if extension == Constants.EXCEL_EXTENSION else path
+            if path and path not in result:
+                result.append(path)
         return result
 
     @staticmethod

@@ -279,6 +279,50 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:reference-data--ReferenceValueUpgradeLookUp:ConventionalCoreType",
+      "kind": "osdu:wks:reference-data--ReferenceValueUpgradeLookUp:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "ConventionalCoreType",
+        "Description": "Reference value upgrade look-up table and usage references for ConventionalCoreType.",
+        "Code": "ConventionalCoreType",
+        "IsComplexUpgrade": false,
+        "LookUp": {
+          "{{NAMESPACE}}:reference-data--ConventionalCoreType:ConventionalCore:": {
+            "SupersededBy": "{{NAMESPACE}}:reference-data--ConventionalCoreType:Conventional:"
+          },
+          "{{NAMESPACE}}:reference-data--ConventionalCoreType:DropCore:": {
+            "SupersededBy": "{{NAMESPACE}}:reference-data--ConventionalCoreType:Piston:"
+          }
+        },
+        "UsingKinds": {
+          "osdu:wks:master-data--Coring:1.0.0": [
+            {
+              "Path": "data.CoreTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
+          ]
+        },
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA 3380d284.",
+        "CommitDate": "2023-01-08T11:57:31+00:00"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:reference-data--ReferenceValueUpgradeLookUp:DrillingReasonType",
       "kind": "osdu:wks:reference-data--ReferenceValueUpgradeLookUp:1.0.0",
       "acl": {
@@ -745,6 +789,53 @@
         },
         "Source": "Workbook Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA 90219082.",
         "CommitDate": "2022-11-15T15:44:00+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ReferenceValueUpgradeLookUp:VelocityAnalysisMethod",
+      "kind": "osdu:wks:reference-data--ReferenceValueUpgradeLookUp:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "VelocityAnalysisMethod",
+        "Description": "Reference value upgrade look-up table and usage references for VelocityAnalysisMethod.",
+        "Code": "VelocityAnalysisMethod",
+        "IsComplexUpgrade": false,
+        "LookUp": {
+          "{{NAMESPACE}}:reference-data--VelocityAnalysisMethod:NMO:": {
+            "SupersededBy": "{{NAMESPACE}}:reference-data--VelocityAnalysisMethod:NormalMoveout:"
+          }
+        },
+        "UsingKinds": {
+          "osdu:wks:work-product-component--VelocityModeling:1.0.0": [
+            {
+              "Path": "data.VelocityAnalysisMethodID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
+          ],
+          "osdu:wks:work-product-component--VelocityModeling:1.1.0": [
+            {
+              "Path": "data.VelocityAnalysisMethodID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
+          ]
+        },
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA b4996b31.",
+        "CommitDate": "2023-01-06T16:07:11+00:00"
       }
     },
     {
