@@ -153,7 +153,8 @@ class LocalRepo(object):
                     result.append(os.path.join(Constants.SCHEMA_ROOT, item.b_path.replace('/', os.sep)))
         #  add the items required to update for other reasons
         for path in ItemsRequiringUpdates.get_required_updates(ItemsRequiringUpdates.SCHEMAS):
-            if path not in result:
+            path = Constants.get_proposal_path(path) if extension == Constants.EXCEL_EXTENSION else path
+            if path and path not in result:
                 result.append(path)
         return result
 
