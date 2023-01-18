@@ -115,6 +115,8 @@ FaultInterpretation  →  SpatialArea.QualitativeSpatialAccuracyTypeID
 FaultInterpretation  →  SpatialPoint.QualitativeSpatialAccuracyTypeID
 FaultSystem  →  SpatialArea.QualitativeSpatialAccuracyTypeID
 FaultSystem  →  SpatialPoint.QualitativeSpatialAccuracyTypeID
+FluidBoundaryInterpretation  →  SpatialArea.QualitativeSpatialAccuracyTypeID
+FluidBoundaryInterpretation  →  SpatialPoint.QualitativeSpatialAccuracyTypeID
 GenericImage  →  SpatialArea.QualitativeSpatialAccuracyTypeID
 GenericImage  →  SpatialPoint.QualitativeSpatialAccuracyTypeID
 GenericProperty  →  SpatialArea.QualitativeSpatialAccuracyTypeID
@@ -167,6 +169,8 @@ RockSampleAnalysis  →  SpatialArea.QualitativeSpatialAccuracyTypeID
 RockSampleAnalysis  →  SpatialPoint.QualitativeSpatialAccuracyTypeID
 SealedSurfaceFramework  →  SpatialArea.QualitativeSpatialAccuracyTypeID
 SealedSurfaceFramework  →  SpatialPoint.QualitativeSpatialAccuracyTypeID
+SealedVolumeFramework  →  SpatialArea.QualitativeSpatialAccuracyTypeID
+SealedVolumeFramework  →  SpatialPoint.QualitativeSpatialAccuracyTypeID
 SeismicBinGrid  →  SpatialArea.QualitativeSpatialAccuracyTypeID
 SeismicBinGrid  →  SpatialPoint.QualitativeSpatialAccuracyTypeID
 SeismicFault  →  SpatialArea.QualitativeSpatialAccuracyTypeID
@@ -215,7 +219,7 @@ WellboreTrajectory  →  SpatialArea.QualitativeSpatialAccuracyTypeID
 WellboreTrajectory  →  SpatialPoint.QualitativeSpatialAccuracyTypeID
 }
 }
-"Abstract" -->  "QualitativeSpatialAccuracyType" 
+"Abstract" -->  "QualitativeSpatialAccuracyType"
 abstract "AbstractReferenceType" <<Abstraction>>
 "QualitativeSpatialAccuracyType" -right-|>  "AbstractReferenceType"
 }

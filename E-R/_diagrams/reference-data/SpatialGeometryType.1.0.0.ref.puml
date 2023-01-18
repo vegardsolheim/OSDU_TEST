@@ -115,6 +115,8 @@ FaultInterpretation  →  SpatialArea.SpatialGeometryTypeID
 FaultInterpretation  →  SpatialPoint.SpatialGeometryTypeID
 FaultSystem  →  SpatialArea.SpatialGeometryTypeID
 FaultSystem  →  SpatialPoint.SpatialGeometryTypeID
+FluidBoundaryInterpretation  →  SpatialArea.SpatialGeometryTypeID
+FluidBoundaryInterpretation  →  SpatialPoint.SpatialGeometryTypeID
 GenericImage  →  SpatialArea.SpatialGeometryTypeID
 GenericImage  →  SpatialPoint.SpatialGeometryTypeID
 GenericProperty  →  SpatialArea.SpatialGeometryTypeID
@@ -167,6 +169,8 @@ RockSampleAnalysis  →  SpatialArea.SpatialGeometryTypeID
 RockSampleAnalysis  →  SpatialPoint.SpatialGeometryTypeID
 SealedSurfaceFramework  →  SpatialArea.SpatialGeometryTypeID
 SealedSurfaceFramework  →  SpatialPoint.SpatialGeometryTypeID
+SealedVolumeFramework  →  SpatialArea.SpatialGeometryTypeID
+SealedVolumeFramework  →  SpatialPoint.SpatialGeometryTypeID
 SeismicBinGrid  →  SpatialArea.SpatialGeometryTypeID
 SeismicBinGrid  →  SpatialPoint.SpatialGeometryTypeID
 SeismicFault  →  SpatialArea.SpatialGeometryTypeID
@@ -215,7 +219,7 @@ WellboreTrajectory  →  SpatialArea.SpatialGeometryTypeID
 WellboreTrajectory  →  SpatialPoint.SpatialGeometryTypeID
 }
 }
-"Abstract" -->  "SpatialGeometryType" 
+"Abstract" -->  "SpatialGeometryType"
 abstract "AbstractReferenceType" <<Abstraction>>
 "SpatialGeometryType" -right-|>  "AbstractReferenceType"
 }

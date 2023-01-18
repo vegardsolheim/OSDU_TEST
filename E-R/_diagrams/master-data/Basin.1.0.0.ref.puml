@@ -88,6 +88,7 @@ Document  →  GeoContexts[].BasinID
 EarthModelInterpretation  →  GeoContexts[].BasinID
 FaultInterpretation  →  GeoContexts[].BasinID
 FaultSystem  →  GeoContexts[].BasinID
+FluidBoundaryInterpretation  →  GeoContexts[].BasinID
 GenericImage  →  GeoContexts[].BasinID
 GenericProperty  →  GeoContexts[].BasinID
 GenericRepresentation  →  GeoContexts[].BasinID
@@ -114,6 +115,7 @@ RockFluidOrganizationInterpretation  →  GeoContexts[].BasinID
 RockFluidUnitInterpretation  →  GeoContexts[].BasinID
 RockSampleAnalysis  →  GeoContexts[].BasinID
 SealedSurfaceFramework  →  GeoContexts[].BasinID
+SealedVolumeFramework  →  GeoContexts[].BasinID
 SeismicBinGrid  →  GeoContexts[].BasinID
 SeismicFault  →  GeoContexts[].BasinID
 SeismicHorizon  →  GeoContexts[].BasinID
@@ -145,8 +147,8 @@ class "Basin" <<master-data>> {
 ParentBasinID
 }
 }
-"Abstract" -->  "Basin" 
-"MasterData" -->  "Basin" 
+"Abstract" -->  "Basin"
+"MasterData" -->  "Basin"
 abstract "AbstractMaster" <<Abstraction>>
 "Basin" -right-|>  "AbstractMaster"
 }

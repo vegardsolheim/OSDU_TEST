@@ -27,6 +27,13 @@ package "SealedSurfaceFramework Referenced-by View" <<rectangle>>
 class "<size:16>SealedSurfaceFramework</size>" as SealedSurfaceFramework <<work-product-component>>
 left to right direction
 class "SealedSurfaceFramework" <<work-product-component>>
+package "work-product-component Entities" as WorkProductComponent <<frame>>
+{
+class "SealedVolumeFramework" <<work-product-component>> {
+SealedSurfaceFrameworkID
+}
+}
+"WorkProductComponent" -->  "SealedSurfaceFramework"
 abstract "AbstractWPCGroupType" <<Abstraction>>
 "SealedSurfaceFramework" -right-|>  "AbstractWPCGroupType"
 }

@@ -236,6 +236,10 @@ FaultSystem  →  SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID
 FaultSystem  →  SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 FaultSystem  →  SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID
 FaultSystem  →  SpatialPoint.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+FluidBoundaryInterpretation  →  SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID
+FluidBoundaryInterpretation  →  SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+FluidBoundaryInterpretation  →  SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID
+FluidBoundaryInterpretation  →  SpatialPoint.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 GenericImage  →  SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID
 GenericImage  →  SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 GenericImage  →  SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID
@@ -340,6 +344,10 @@ SealedSurfaceFramework  →  SpatialArea.AsIngestedCoordinates.CoordinateReferen
 SealedSurfaceFramework  →  SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 SealedSurfaceFramework  →  SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID
 SealedSurfaceFramework  →  SpatialPoint.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+SealedVolumeFramework  →  SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID
+SealedVolumeFramework  →  SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+SealedVolumeFramework  →  SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID
+SealedVolumeFramework  →  SpatialPoint.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 SeismicBinGrid  →  SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID
 SeismicBinGrid  →  SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 SeismicBinGrid  →  SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID
@@ -480,11 +488,11 @@ GeographicCRSID
 ProjectedCRSID
 }
 }
-"Abstract" -->  "CoordinateReferenceSystem" 
-"Dataset" -->  "CoordinateReferenceSystem" 
-"MasterData" -->  "CoordinateReferenceSystem" 
-"ReferenceData" -->  "CoordinateReferenceSystem" 
-"WorkProductComponent" -->  "CoordinateReferenceSystem" 
+"Abstract" -->  "CoordinateReferenceSystem"
+"Dataset" -->  "CoordinateReferenceSystem"
+"MasterData" -->  "CoordinateReferenceSystem"
+"ReferenceData" -->  "CoordinateReferenceSystem"
+"WorkProductComponent" -->  "CoordinateReferenceSystem"
 abstract "AbstractReferenceType" <<Abstraction>>
 "CoordinateReferenceSystem" -right-|>  "AbstractReferenceType"
 }

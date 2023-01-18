@@ -88,6 +88,7 @@ Document  →  GeoContexts[].GeoPoliticalEntityID
 EarthModelInterpretation  →  GeoContexts[].GeoPoliticalEntityID
 FaultInterpretation  →  GeoContexts[].GeoPoliticalEntityID
 FaultSystem  →  GeoContexts[].GeoPoliticalEntityID
+FluidBoundaryInterpretation  →  GeoContexts[].GeoPoliticalEntityID
 GenericImage  →  GeoContexts[].GeoPoliticalEntityID
 GenericProperty  →  GeoContexts[].GeoPoliticalEntityID
 GenericRepresentation  →  GeoContexts[].GeoPoliticalEntityID
@@ -114,6 +115,7 @@ RockFluidOrganizationInterpretation  →  GeoContexts[].GeoPoliticalEntityID
 RockFluidUnitInterpretation  →  GeoContexts[].GeoPoliticalEntityID
 RockSampleAnalysis  →  GeoContexts[].GeoPoliticalEntityID
 SealedSurfaceFramework  →  GeoContexts[].GeoPoliticalEntityID
+SealedVolumeFramework  →  GeoContexts[].GeoPoliticalEntityID
 SeismicBinGrid  →  GeoContexts[].GeoPoliticalEntityID
 SeismicFault  →  GeoContexts[].GeoPoliticalEntityID
 SeismicHorizon  →  GeoContexts[].GeoPoliticalEntityID
@@ -148,8 +150,8 @@ class "WellPlanningWell" <<master-data>> {
 BlockID
 }
 }
-"Abstract" -->  "GeoPoliticalEntity" 
-"MasterData" -->  "GeoPoliticalEntity" 
+"Abstract" -->  "GeoPoliticalEntity"
+"MasterData" -->  "GeoPoliticalEntity"
 abstract "AbstractMaster" <<Abstraction>>
 "GeoPoliticalEntity" -right-|>  "AbstractMaster"
 }

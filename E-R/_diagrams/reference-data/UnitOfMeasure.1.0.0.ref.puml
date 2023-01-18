@@ -143,12 +143,16 @@ DataQuality  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
 DataQuality  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
 FaultSystem  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
 FaultSystem  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
+FluidBoundaryInterpretation  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
+FluidBoundaryInterpretation  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
 GeoReferencedImage  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
 GeoReferencedImage  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
 ProcessedInSAR  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
 ProcessedInSAR  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
 RockSampleAnalysis  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
 RockSampleAnalysis  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
+SealedVolumeFramework  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
+SealedVolumeFramework  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
 SeismicBinGrid  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
 SeismicBinGrid  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
 SeismicTraceData  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
@@ -260,10 +264,10 @@ class "WellboreTrajectory" <<work-product-component>> {
 AvailableTrajectoryStationProperties[].StationPropertyUnitID
 }
 }
-"Abstract" -->  "UnitOfMeasure" 
-"MasterData" -->  "UnitOfMeasure" 
-"ReferenceData" -->  "UnitOfMeasure" 
-"WorkProductComponent" -->  "UnitOfMeasure" 
+"Abstract" -->  "UnitOfMeasure"
+"MasterData" -->  "UnitOfMeasure"
+"ReferenceData" -->  "UnitOfMeasure"
+"WorkProductComponent" -->  "UnitOfMeasure"
 abstract "AbstractReferenceType" <<Abstraction>>
 "UnitOfMeasure" -right-|>  "AbstractReferenceType"
 }

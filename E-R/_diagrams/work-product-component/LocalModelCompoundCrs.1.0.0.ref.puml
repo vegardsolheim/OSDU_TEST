@@ -40,13 +40,14 @@ GenericRepresentation  →  LocalModelCompoundCrsID
 GridConnectionSetRepresentation  →  LocalModelCompoundCrsID
 IjkGridNumericalAquiferRepresentation  →  LocalModelCompoundCrsID
 SealedSurfaceFramework  →  LocalModelCompoundCrsID
+SealedVolumeFramework  →  LocalModelCompoundCrsID
 SeismicFault  →  LocalModelCompoundCrsID
 SeismicHorizon  →  LocalModelCompoundCrsID
 SubRepresentation  →  LocalModelCompoundCrsID
 UnsealedSurfaceFramework  →  LocalModelCompoundCrsID
 }
 }
-"Abstract" -->  "LocalModelCompoundCrs" 
+"Abstract" -->  "LocalModelCompoundCrs"
 abstract "AbstractWPCGroupType" <<Abstraction>>
 "LocalModelCompoundCrs" -right-|>  "AbstractWPCGroupType"
 }

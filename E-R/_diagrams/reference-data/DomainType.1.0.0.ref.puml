@@ -33,6 +33,7 @@ abstract "AbstractInterpretation" <<abstract>> {
 AquiferInterpretation  →  DomainTypeID
 EarthModelInterpretation  →  DomainTypeID
 FaultInterpretation  →  DomainTypeID
+FluidBoundaryInterpretation  →  DomainTypeID
 GeobodyBoundaryInterpretation  →  DomainTypeID
 GeobodyInterpretation  →  DomainTypeID
 GeologicUnitOccurrenceInterpretation  →  DomainTypeID
@@ -46,7 +47,7 @@ StructuralOrganizationInterpretation  →  DomainTypeID
 VoidageGroupInterpretation  →  DomainTypeID
 }
 }
-"Abstract" -->  "DomainType" 
+"Abstract" -->  "DomainType"
 abstract "AbstractReferenceType" <<Abstraction>>
 "DomainType" -right-|>  "AbstractReferenceType"
 }

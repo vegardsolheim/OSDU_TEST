@@ -431,6 +431,7 @@ Document  →  TechnicalAssurances[].Reviewers[].OrganisationID
 EarthModelInterpretation  →  TechnicalAssurances[].Reviewers[].OrganisationID
 FaultInterpretation  →  TechnicalAssurances[].Reviewers[].OrganisationID
 FaultSystem  →  TechnicalAssurances[].Reviewers[].OrganisationID
+FluidBoundaryInterpretation  →  TechnicalAssurances[].Reviewers[].OrganisationID
 GenericImage  →  TechnicalAssurances[].Reviewers[].OrganisationID
 GenericProperty  →  TechnicalAssurances[].Reviewers[].OrganisationID
 GenericRepresentation  →  TechnicalAssurances[].Reviewers[].OrganisationID
@@ -457,6 +458,7 @@ RockFluidOrganizationInterpretation  →  TechnicalAssurances[].Reviewers[].Orga
 RockFluidUnitInterpretation  →  TechnicalAssurances[].Reviewers[].OrganisationID
 RockSampleAnalysis  →  TechnicalAssurances[].Reviewers[].OrganisationID
 SealedSurfaceFramework  →  TechnicalAssurances[].Reviewers[].OrganisationID
+SealedVolumeFramework  →  TechnicalAssurances[].Reviewers[].OrganisationID
 SeismicBinGrid  →  TechnicalAssurances[].Reviewers[].OrganisationID
 SeismicFault  →  TechnicalAssurances[].Reviewers[].OrganisationID
 SeismicHorizon  →  TechnicalAssurances[].Reviewers[].OrganisationID
