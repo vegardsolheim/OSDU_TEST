@@ -8,6 +8,7 @@
 
 Patched schemas to adopt the PPDM description:
 
+* [ConventionalCoreType:1.0.1](ConventionalCoreType.1.0.0.md) 
 * [MarkerType:1.0.1](MarkerType.1.0.0.md) 
 
 ## Connected Data Sources/External Data Services EDS
