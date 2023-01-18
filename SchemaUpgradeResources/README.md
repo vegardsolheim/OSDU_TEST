@@ -47,6 +47,7 @@ There are 64 configurations defined.
 |[osdu:wks:reference-data--SeismicPickingType:1.0.1](reference-data/SeismicPickingType.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--SeismicProcessingStageType:1.0.1](reference-data/SeismicProcessingStageType.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--SeismicWaveType:1.0.1](reference-data/SeismicWaveType.1.0.1.json)|_Default_|
+|[osdu:wks:reference-data--VelocityAnalysisMethod:1.0.1](reference-data/VelocityAnalysisMethod.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--VerticalMeasurementPath:1.0.1](reference-data/VerticalMeasurementPath.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--VerticalMeasurementType:1.0.1](reference-data/VerticalMeasurementType.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--VerticalMeasurementType:1.0.2](reference-data/VerticalMeasurementType.1.0.2.json)|_Default_|

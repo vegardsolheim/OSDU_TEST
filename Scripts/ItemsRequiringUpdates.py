@@ -19,13 +19,14 @@ class ItemsRequiringUpdates(object):
               REFERENCE_VALUE_WORKBOOKS, REFERENCE_VALUES_SPELLING,
               GENERATED_EXAMPLES, DOCUMENTATION_MDS]
     __REQUIRING_UPDATES_PATH = os.path.join(Constants.SCHEMA_ROOT, 'Scripts', '.FilesRequiringUpdates.json')
-    __SPELLING_WARNING = '; Schemas contain suspicious words, spelling?'
+    __SPELLING_WARNING = '; {} contain suspicious words, spelling?'
 
     @staticmethod
     def add_required_update(key: str, the_item: str):
         if key not in ItemsRequiringUpdates.__KEYS:
             return
         current_list = ItemsRequiringUpdates.get_required_updates(key)
+        the_item = the_item.replace('/', os.sep)
         if the_item not in current_list:
             current_list.append(the_item)
         ItemsRequiringUpdates.__REQUIRING_UPDATES[key] = current_list
@@ -52,6 +53,7 @@ class ItemsRequiringUpdates(object):
     def done_with_required_update(key: str, the_item: str):
         if key not in ItemsRequiringUpdates.__KEYS:
             return
+        the_item = the_item.replace('/', os.sep)
         current_list = ItemsRequiringUpdates.get_required_updates(key)
         if the_item in current_list:
             current_list.remove(the_item)
@@ -59,7 +61,7 @@ class ItemsRequiringUpdates(object):
 
     @staticmethod
     def get_required_updates(key: str) -> list[str]:
-        return ItemsRequiringUpdates.__REQUIRING_UPDATES.get(key, []) if key in ItemsRequiringUpdates.__KEYS else []
+        return ItemsRequiringUpdates.__REQUIRING_UPDATES.get(key, [])
 
     @staticmethod
     def get_action_state(key: str) -> bool:
@@ -89,18 +91,23 @@ class ItemsRequiringUpdates(object):
             else ItemsRequiringUpdates.OK
         if key == ItemsRequiringUpdates.SCHEMAS:
             if ItemsRequiringUpdates.__REQUIRING_UPDATES.get(ItemsRequiringUpdates.SCHEMA_SPELLING, []):
-                message += ItemsRequiringUpdates.__SPELLING_WARNING
+                message += ItemsRequiringUpdates.__SPELLING_WARNING.format('Schemas')
         elif key == ItemsRequiringUpdates.REFERENCE_VALUE_WORKBOOKS:
             if ItemsRequiringUpdates.__REQUIRING_UPDATES.get(ItemsRequiringUpdates.REFERENCE_VALUES_SPELLING, []):
-                message += ItemsRequiringUpdates.__SPELLING_WARNING
+                message += ItemsRequiringUpdates.__SPELLING_WARNING.format('Reference Values')
         return message
 
     @staticmethod
     def change_branch(branch_name: str):
-        branch_states = ItemsRequiringUpdates.__branch_states()
-        ItemsRequiringUpdates.__REQUIRING_UPDATES = branch_states.get(branch_name, {})
-        ItemsRequiringUpdates.CURRENT_BRANCH = branch_name
-        ItemsRequiringUpdates.save()
+        if branch_name != ItemsRequiringUpdates.CURRENT_BRANCH:
+            branch_states = ItemsRequiringUpdates.__branch_states()
+            ItemsRequiringUpdates.__REQUIRING_UPDATES = branch_states.get(branch_name, {})
+            for files in ItemsRequiringUpdates.__REQUIRING_UPDATES.values():
+                if isinstance(files, list):
+                    for i, file in enumerate(files):
+                        files[i] = file.replace('/', os.sep)
+            ItemsRequiringUpdates.CURRENT_BRANCH = branch_name
+            ItemsRequiringUpdates.save()
 
     @staticmethod
     def set_speculative_parsing_mode(mode: bool):
@@ -108,4 +115,7 @@ class ItemsRequiringUpdates(object):
 
     @staticmethod
     def get_speculative_parsing_mode() -> bool:
-        return ItemsRequiringUpdates.__REQUIRING_UPDATES.get(ItemsRequiringUpdates.SPECULATIVE, False)
+        spec_default = False if ItemsRequiringUpdates.BRANCH == 'master' else True
+        if ItemsRequiringUpdates.SPECULATIVE not in ItemsRequiringUpdates.__REQUIRING_UPDATES:
+            ItemsRequiringUpdates.__REQUIRING_UPDATES[ItemsRequiringUpdates.SPECULATIVE] = spec_default
+        return ItemsRequiringUpdates.__REQUIRING_UPDATES[ItemsRequiringUpdates.SPECULATIVE]
