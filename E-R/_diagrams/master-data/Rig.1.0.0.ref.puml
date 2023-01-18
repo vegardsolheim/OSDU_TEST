@@ -31,6 +31,7 @@ package "abstract Entities" as Abstract <<frame>>
 {
 abstract "AbstractFacilityVerticalMeasurement" <<abstract>> {
 Coring  →  VerticalMeasurement.VerticalReferenceEntityID
+FormationIntegrityTest  →  VerticalMeasurement.VerticalReferenceEntityID
 HoleSection  →  VerticalMeasurement.VerticalReferenceEntityID
 IsolatedInterval  →  VerticalMeasurement.VerticalReferenceEntityID
 PPFGDataset  →  VerticalMeasurement.VerticalReferenceEntityID
@@ -65,8 +66,8 @@ class "Wellbore" <<master-data>> {
 RigID
 }
 }
-"Abstract" -->  "Rig" 
-"MasterData" -->  "Rig" 
+"Abstract" -->  "Rig"
+"MasterData" -->  "Rig"
 abstract "AbstractMaster" <<Abstraction>>
 "Rig" -right-|>  "AbstractMaster"
 }

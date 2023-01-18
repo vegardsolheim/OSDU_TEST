@@ -62,6 +62,7 @@ cmpx
 cmpy
 codifies
 collocated
+compressibility
 conc
 concatenated
 concatenating
@@ -99,6 +100,8 @@ denormalized
 depositional
 deprecated
 descriptors
+dh
+dhemw
 diffractions
 disambiguates
 discoverability
@@ -137,6 +140,7 @@ envisat
 epsg
 erathem
 erosional
+esd
 esri
 etp
 extensible
@@ -269,12 +273,14 @@ modeling
 monikers
 monotonic
 monotonically
+mpd
 mph
 mpp
 msl
 mudline
 multilook
 mutualizing
+mw
 mwd
 mx
 n
@@ -349,6 +355,7 @@ prototyped
 pswc
 pv
 pvt
+pwd
 pwls
 qc
 radarsat

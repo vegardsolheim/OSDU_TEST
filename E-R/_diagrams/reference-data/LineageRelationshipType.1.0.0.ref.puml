@@ -38,6 +38,7 @@ Document  →  LineageAssertions[].LineageRelationshipType
 EarthModelInterpretation  →  LineageAssertions[].LineageRelationshipType
 FaultInterpretation  →  LineageAssertions[].LineageRelationshipType
 FaultSystem  →  LineageAssertions[].LineageRelationshipType
+FormationIntegrityTest  →  LineageAssertions[].LineageRelationshipType
 GenericImage  →  LineageAssertions[].LineageRelationshipType
 GenericProperty  →  LineageAssertions[].LineageRelationshipType
 GenericRepresentation  →  LineageAssertions[].LineageRelationshipType
@@ -104,9 +105,9 @@ class "WorkProduct" <<work-product>> {
 LineageAssertions[].LineageRelationshipType
 }
 }
-"Abstract" -->  "LineageRelationshipType" 
-"Manifest" -->  "LineageRelationshipType" 
-"WorkProduct" -->  "LineageRelationshipType" 
+"Abstract" -->  "LineageRelationshipType"
+"Manifest" -->  "LineageRelationshipType"
+"WorkProduct" -->  "LineageRelationshipType"
 abstract "AbstractReferenceType" <<Abstraction>>
 "LineageRelationshipType" -right-|>  "AbstractReferenceType"
 }

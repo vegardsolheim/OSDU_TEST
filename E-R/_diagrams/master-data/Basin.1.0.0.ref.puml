@@ -88,6 +88,7 @@ Document  →  GeoContexts[].BasinID
 EarthModelInterpretation  →  GeoContexts[].BasinID
 FaultInterpretation  →  GeoContexts[].BasinID
 FaultSystem  →  GeoContexts[].BasinID
+FormationIntegrityTest  →  GeoContexts[].BasinID
 GenericImage  →  GeoContexts[].BasinID
 GenericProperty  →  GeoContexts[].BasinID
 GenericRepresentation  →  GeoContexts[].BasinID
@@ -145,8 +146,8 @@ class "Basin" <<master-data>> {
 ParentBasinID
 }
 }
-"Abstract" -->  "Basin" 
-"MasterData" -->  "Basin" 
+"Abstract" -->  "Basin"
+"MasterData" -->  "Basin"
 abstract "AbstractMaster" <<Abstraction>>
 "Basin" -right-|>  "AbstractMaster"
 }

@@ -38,6 +38,7 @@ Document  →  Artefacts[].RoleID
 EarthModelInterpretation  →  Artefacts[].RoleID
 FaultInterpretation  →  Artefacts[].RoleID
 FaultSystem  →  Artefacts[].RoleID
+FormationIntegrityTest  →  Artefacts[].RoleID
 GenericImage  →  Artefacts[].RoleID
 GenericProperty  →  Artefacts[].RoleID
 GenericRepresentation  →  Artefacts[].RoleID
@@ -101,9 +102,9 @@ class "GenericWorkProductComponent" <<work-product-component>> {
 Artefacts[].RoleID
 }
 }
-"Abstract" -->  "ArtefactRole" 
-"Manifest" -->  "ArtefactRole" 
-"WorkProductComponent" -->  "ArtefactRole" 
+"Abstract" -->  "ArtefactRole"
+"Manifest" -->  "ArtefactRole"
+"WorkProductComponent" -->  "ArtefactRole"
 abstract "AbstractReferenceType" <<Abstraction>>
 "ArtefactRole" -right-|>  "AbstractReferenceType"
 }

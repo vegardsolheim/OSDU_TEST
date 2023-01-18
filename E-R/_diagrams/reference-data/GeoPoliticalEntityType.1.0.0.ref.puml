@@ -88,6 +88,7 @@ Document  →  GeoContexts[].GeoTypeID
 EarthModelInterpretation  →  GeoContexts[].GeoTypeID
 FaultInterpretation  →  GeoContexts[].GeoTypeID
 FaultSystem  →  GeoContexts[].GeoTypeID
+FormationIntegrityTest  →  GeoContexts[].GeoTypeID
 GenericImage  →  GeoContexts[].GeoTypeID
 GenericProperty  →  GeoContexts[].GeoTypeID
 GenericRepresentation  →  GeoContexts[].GeoTypeID
@@ -145,8 +146,8 @@ class "GeoPoliticalEntity" <<master-data>> {
 GeoPoliticalEntityTypeID
 }
 }
-"Abstract" -->  "GeoPoliticalEntityType" 
-"MasterData" -->  "GeoPoliticalEntityType" 
+"Abstract" -->  "GeoPoliticalEntityType"
+"MasterData" -->  "GeoPoliticalEntityType"
 abstract "AbstractReferenceType" <<Abstraction>>
 "GeoPoliticalEntityType" -right-|>  "AbstractReferenceType"
 }

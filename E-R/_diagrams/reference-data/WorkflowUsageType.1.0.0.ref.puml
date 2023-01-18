@@ -52,6 +52,8 @@ FaultInterpretation  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
 FaultInterpretation  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
 FaultSystem  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
 FaultSystem  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
+FormationIntegrityTest  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
+FormationIntegrityTest  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
 GenericImage  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
 GenericImage  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
 GenericProperty  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
@@ -152,7 +154,7 @@ WellboreTrajectory  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
 WellboreTrajectory  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
 }
 }
-"Abstract" -->  "WorkflowUsageType" 
+"Abstract" -->  "WorkflowUsageType"
 abstract "AbstractReferenceType" <<Abstraction>>
 "WorkflowUsageType" -right-|>  "AbstractReferenceType"
 }

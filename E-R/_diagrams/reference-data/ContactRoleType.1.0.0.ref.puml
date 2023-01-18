@@ -48,6 +48,7 @@ Document  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 EarthModelInterpretation  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 FaultInterpretation  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 FaultSystem  →  TechnicalAssurances[].Reviewers[].RoleTypeID
+FormationIntegrityTest  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 GenericImage  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 GenericProperty  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 GenericRepresentation  →  TechnicalAssurances[].Reviewers[].RoleTypeID
@@ -99,7 +100,7 @@ WellboreMarkerSet  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 WellboreTrajectory  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 }
 }
-"Abstract" -->  "ContactRoleType" 
+"Abstract" -->  "ContactRoleType"
 abstract "AbstractReferenceType" <<Abstraction>>
 "ContactRoleType" -right-|>  "AbstractReferenceType"
 }

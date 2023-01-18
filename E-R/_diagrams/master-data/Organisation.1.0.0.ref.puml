@@ -216,6 +216,9 @@ FluidPropertyName  →  NameAlias[].DefinitionOrganisationID
 FluidRheologicalModelType  →  NameAlias[].DefinitionOrganisationID
 FluidRole  →  NameAlias[].DefinitionOrganisationID
 FluidType  →  NameAlias[].DefinitionOrganisationID
+FormationIntegrityPressureDataSource  →  NameAlias[].DefinitionOrganisationID
+FormationIntegrityTestResult  →  NameAlias[].DefinitionOrganisationID
+FormationIntegrityTestType  →  NameAlias[].DefinitionOrganisationID
 FormationPressureTestType  →  NameAlias[].DefinitionOrganisationID
 GasReadingType  →  NameAlias[].DefinitionOrganisationID
 GeoPoliticalEntityType  →  NameAlias[].DefinitionOrganisationID
@@ -251,6 +254,7 @@ LogCurveType  →  NameAlias[].DefinitionOrganisationID
 LogType  →  NameAlias[].DefinitionOrganisationID
 MarkerPropertyType  →  NameAlias[].DefinitionOrganisationID
 MarkerType  →  NameAlias[].DefinitionOrganisationID
+MudBaseType  →  NameAlias[].DefinitionOrganisationID
 MudClass  →  NameAlias[].DefinitionOrganisationID
 OAuth2FlowType  →  NameAlias[].DefinitionOrganisationID
 OSDUJsonExtensions  →  NameAlias[].DefinitionOrganisationID
@@ -430,6 +434,7 @@ Document  →  TechnicalAssurances[].Reviewers[].OrganisationID
 EarthModelInterpretation  →  TechnicalAssurances[].Reviewers[].OrganisationID
 FaultInterpretation  →  TechnicalAssurances[].Reviewers[].OrganisationID
 FaultSystem  →  TechnicalAssurances[].Reviewers[].OrganisationID
+FormationIntegrityTest  →  TechnicalAssurances[].Reviewers[].OrganisationID
 GenericImage  →  TechnicalAssurances[].Reviewers[].OrganisationID
 GenericProperty  →  TechnicalAssurances[].Reviewers[].OrganisationID
 GenericRepresentation  →  TechnicalAssurances[].Reviewers[].OrganisationID
@@ -559,9 +564,9 @@ CompanyID
 ServiceCompanyID
 }
 }
-"Abstract" -->  "Organisation" 
-"MasterData" -->  "Organisation" 
-"WorkProductComponent" -->  "Organisation" 
+"Abstract" -->  "Organisation"
+"MasterData" -->  "Organisation"
+"WorkProductComponent" -->  "Organisation"
 abstract "AbstractMaster" <<Abstraction>>
 "Organisation" -right-|>  "AbstractMaster"
 }

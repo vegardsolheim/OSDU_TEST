@@ -88,6 +88,7 @@ Document  →  GeoContexts[].PlayID
 EarthModelInterpretation  →  GeoContexts[].PlayID
 FaultInterpretation  →  GeoContexts[].PlayID
 FaultSystem  →  GeoContexts[].PlayID
+FormationIntegrityTest  →  GeoContexts[].PlayID
 GenericImage  →  GeoContexts[].PlayID
 GenericProperty  →  GeoContexts[].PlayID
 GenericRepresentation  →  GeoContexts[].PlayID
@@ -139,7 +140,7 @@ WellboreMarkerSet  →  GeoContexts[].PlayID
 WellboreTrajectory  →  GeoContexts[].PlayID
 }
 }
-"Abstract" -->  "Play" 
+"Abstract" -->  "Play"
 abstract "AbstractMaster" <<Abstraction>>
 "Play" -right-|>  "AbstractMaster"
 }

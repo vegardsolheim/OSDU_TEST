@@ -45,6 +45,7 @@ Wellbore  →  FacilitySpecifications[].UnitOfMeasureID
 }
 abstract "AbstractFacilityVerticalMeasurement" <<abstract>> {
 Coring  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
+FormationIntegrityTest  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
 HoleSection  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
 IsolatedInterval  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
 PPFGDataset  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
@@ -143,6 +144,8 @@ DataQuality  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
 DataQuality  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
 FaultSystem  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
 FaultSystem  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
+FormationIntegrityTest  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
+FormationIntegrityTest  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
 GeoReferencedImage  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
 GeoReferencedImage  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
 ProcessedInSAR  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
@@ -260,10 +263,10 @@ class "WellboreTrajectory" <<work-product-component>> {
 AvailableTrajectoryStationProperties[].StationPropertyUnitID
 }
 }
-"Abstract" -->  "UnitOfMeasure" 
-"MasterData" -->  "UnitOfMeasure" 
-"ReferenceData" -->  "UnitOfMeasure" 
-"WorkProductComponent" -->  "UnitOfMeasure" 
+"Abstract" -->  "UnitOfMeasure"
+"MasterData" -->  "UnitOfMeasure"
+"ReferenceData" -->  "UnitOfMeasure"
+"WorkProductComponent" -->  "UnitOfMeasure"
 abstract "AbstractReferenceType" <<Abstraction>>
 "UnitOfMeasure" -right-|>  "AbstractReferenceType"
 }

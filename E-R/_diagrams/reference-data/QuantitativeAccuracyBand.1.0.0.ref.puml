@@ -115,6 +115,8 @@ FaultInterpretation  →  SpatialArea.QuantitativeAccuracyBandID
 FaultInterpretation  →  SpatialPoint.QuantitativeAccuracyBandID
 FaultSystem  →  SpatialArea.QuantitativeAccuracyBandID
 FaultSystem  →  SpatialPoint.QuantitativeAccuracyBandID
+FormationIntegrityTest  →  SpatialArea.QuantitativeAccuracyBandID
+FormationIntegrityTest  →  SpatialPoint.QuantitativeAccuracyBandID
 GenericImage  →  SpatialArea.QuantitativeAccuracyBandID
 GenericImage  →  SpatialPoint.QuantitativeAccuracyBandID
 GenericProperty  →  SpatialArea.QuantitativeAccuracyBandID
@@ -215,7 +217,7 @@ WellboreTrajectory  →  SpatialArea.QuantitativeAccuracyBandID
 WellboreTrajectory  →  SpatialPoint.QuantitativeAccuracyBandID
 }
 }
-"Abstract" -->  "QuantitativeAccuracyBand" 
+"Abstract" -->  "QuantitativeAccuracyBand"
 abstract "AbstractReferenceType" <<Abstraction>>
 "QuantitativeAccuracyBand" -right-|>  "AbstractReferenceType"
 }

@@ -88,6 +88,7 @@ Document  →  GeoContexts[].ProspectID
 EarthModelInterpretation  →  GeoContexts[].ProspectID
 FaultInterpretation  →  GeoContexts[].ProspectID
 FaultSystem  →  GeoContexts[].ProspectID
+FormationIntegrityTest  →  GeoContexts[].ProspectID
 GenericImage  →  GeoContexts[].ProspectID
 GenericProperty  →  GeoContexts[].ProspectID
 GenericRepresentation  →  GeoContexts[].ProspectID
@@ -139,7 +140,7 @@ WellboreMarkerSet  →  GeoContexts[].ProspectID
 WellboreTrajectory  →  GeoContexts[].ProspectID
 }
 }
-"Abstract" -->  "Prospect" 
+"Abstract" -->  "Prospect"
 abstract "AbstractMaster" <<Abstraction>>
 "Prospect" -right-|>  "AbstractMaster"
 }

@@ -169,6 +169,9 @@ FluidPropertyName  →  NameAlias[].AliasNameTypeID
 FluidRheologicalModelType  →  NameAlias[].AliasNameTypeID
 FluidRole  →  NameAlias[].AliasNameTypeID
 FluidType  →  NameAlias[].AliasNameTypeID
+FormationIntegrityPressureDataSource  →  NameAlias[].AliasNameTypeID
+FormationIntegrityTestResult  →  NameAlias[].AliasNameTypeID
+FormationIntegrityTestType  →  NameAlias[].AliasNameTypeID
 FormationPressureTestType  →  NameAlias[].AliasNameTypeID
 GasReadingType  →  NameAlias[].AliasNameTypeID
 GeoPoliticalEntityType  →  NameAlias[].AliasNameTypeID
@@ -204,6 +207,7 @@ LogCurveType  →  NameAlias[].AliasNameTypeID
 LogType  →  NameAlias[].AliasNameTypeID
 MarkerPropertyType  →  NameAlias[].AliasNameTypeID
 MarkerType  →  NameAlias[].AliasNameTypeID
+MudBaseType  →  NameAlias[].AliasNameTypeID
 MudClass  →  NameAlias[].AliasNameTypeID
 OAuth2FlowType  →  NameAlias[].AliasNameTypeID
 OSDUJsonExtensions  →  NameAlias[].AliasNameTypeID
@@ -368,7 +372,7 @@ WorkflowPersonaType  →  NameAlias[].AliasNameTypeID
 WorkflowUsageType  →  NameAlias[].AliasNameTypeID
 }
 }
-"Abstract" -->  "AliasNameType" 
+"Abstract" -->  "AliasNameType"
 abstract "AbstractReferenceType" <<Abstraction>>
 "AliasNameType" -right-|>  "AbstractReferenceType"
 }

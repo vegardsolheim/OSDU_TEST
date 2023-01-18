@@ -1085,6 +1085,15 @@
   "osdu:wks:reference-data--FluidType:1.0.0": {
     "data.NameAlias[]": "nested"
   },
+  "osdu:wks:reference-data--FormationIntegrityPressureDataSource:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--FormationIntegrityTestResult:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--FormationIntegrityTestType:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
   "osdu:wks:reference-data--FormationPressureTestType:1.0.0": {
     "data.NameAlias[]": "nested"
   },
@@ -1200,6 +1209,9 @@
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--MaterialType:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--MudBaseType:1.0.0": {
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--MudClass:1.0.0": {
@@ -1856,6 +1868,16 @@
     "data.GeoContexts[]": "nested",
     "data.LineageAssertions[]": "flattened",
     "data.Faults[]": "nested"
+  },
+  "osdu:wks:work-product-component--FormationIntegrityTest:1.0.0": {
+    "data.Artefacts[]": "flattened",
+    "data.TechnicalAssurances[]": "nested",
+    "data.TechnicalAssurances[].Reviewers[]": "object",
+    "data.TechnicalAssurances[].AcceptableUsage[]": "flattened",
+    "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened",
+    "data.GeoContexts[]": "nested",
+    "data.LineageAssertions[]": "flattened",
+    "data.VolumePressureResponses[]": "object"
   },
   "osdu:wks:work-product-component--GenericImage:1.0.0": {
     "data.Artefacts[]": "flattened",

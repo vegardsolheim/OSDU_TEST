@@ -1,0 +1,110 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--FormationIntegrityTestResult:Fracture",
+      "kind": "osdu:wks:reference-data--FormationIntegrityTestResult:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Fracture",
+        "NameAlias": [
+          {
+            "AliasName": "F",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Abbreviation:"
+          }
+        ],
+        "Description": "Fracture initiated during test",
+        "Code": "Fracture",
+        "AttributionAuthority": "Shell",
+        "(COMPANY: insert comment)": "Shell",
+        "Source": "Workbook ReferenceValues/Authoring/FormationIntegrityTestResult.1.0.0.xlsx; commit SHA d3d765f8.",
+        "CommitDate": "2023-01-18T12:24:59+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--FormationIntegrityTestResult:Injection",
+      "kind": "osdu:wks:reference-data--FormationIntegrityTestResult:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Injection",
+        "NameAlias": [
+          {
+            "AliasName": "I",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Abbreviation:"
+          }
+        ],
+        "Description": "Injection occurred during test (lost volume)",
+        "Code": "Injection",
+        "AttributionAuthority": "Shell",
+        "(COMPANY: insert comment)": "Shell",
+        "Source": "Workbook ReferenceValues/Authoring/FormationIntegrityTestResult.1.0.0.xlsx; commit SHA d3d765f8.",
+        "CommitDate": "2023-01-18T12:24:59+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--FormationIntegrityTestResult:NoInjection",
+      "kind": "osdu:wks:reference-data--FormationIntegrityTestResult:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "No Injection",
+        "NameAlias": [
+          {
+            "AliasName": "N",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Abbreviation:"
+          }
+        ],
+        "Description": "No injection during test",
+        "Code": "NoInjection",
+        "AttributionAuthority": "Shell",
+        "(COMPANY: insert comment)": "Shell",
+        "Source": "Workbook ReferenceValues/Authoring/FormationIntegrityTestResult.1.0.0.xlsx; commit SHA d3d765f8.",
+        "CommitDate": "2023-01-18T12:24:59+00:00"
+      }
+    }
+  ]
+}

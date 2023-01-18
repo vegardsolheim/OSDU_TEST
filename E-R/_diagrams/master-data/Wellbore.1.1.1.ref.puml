@@ -31,6 +31,7 @@ package "abstract Entities" as Abstract <<frame>>
 {
 abstract "AbstractFacilityVerticalMeasurement" <<abstract>> {
 Coring  →  VerticalMeasurement.VerticalReferenceEntityID
+FormationIntegrityTest  →  VerticalMeasurement.VerticalReferenceEntityID
 HoleSection  →  VerticalMeasurement.VerticalReferenceEntityID
 IsolatedInterval  →  VerticalMeasurement.VerticalReferenceEntityID
 PPFGDataset  →  VerticalMeasurement.VerticalReferenceEntityID
@@ -124,6 +125,9 @@ WellboreID
 }
 package "work-product-component Entities" as WorkProductComponent <<frame>>
 {
+class "FormationIntegrityTest" <<work-product-component>> {
+WellboreID
+}
 class "PPFGDataset" <<work-product-component>> {
 OffsetWellboreIDs[]
 WellboreID
@@ -153,9 +157,9 @@ class "WellboreTrajectory" <<work-product-component>> {
 WellboreID
 }
 }
-"Abstract" -->  "Wellbore" 
-"MasterData" -->  "Wellbore" 
-"WorkProductComponent" -->  "Wellbore" 
+"Abstract" -->  "Wellbore"
+"MasterData" -->  "Wellbore"
+"WorkProductComponent" -->  "Wellbore"
 abstract "AbstractMaster" <<Abstraction>>
 "Wellbore" -right-|>  "AbstractMaster"
 }

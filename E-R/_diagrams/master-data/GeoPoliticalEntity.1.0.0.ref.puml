@@ -88,6 +88,7 @@ Document  →  GeoContexts[].GeoPoliticalEntityID
 EarthModelInterpretation  →  GeoContexts[].GeoPoliticalEntityID
 FaultInterpretation  →  GeoContexts[].GeoPoliticalEntityID
 FaultSystem  →  GeoContexts[].GeoPoliticalEntityID
+FormationIntegrityTest  →  GeoContexts[].GeoPoliticalEntityID
 GenericImage  →  GeoContexts[].GeoPoliticalEntityID
 GenericProperty  →  GeoContexts[].GeoPoliticalEntityID
 GenericRepresentation  →  GeoContexts[].GeoPoliticalEntityID
@@ -148,8 +149,8 @@ class "WellPlanningWell" <<master-data>> {
 BlockID
 }
 }
-"Abstract" -->  "GeoPoliticalEntity" 
-"MasterData" -->  "GeoPoliticalEntity" 
+"Abstract" -->  "GeoPoliticalEntity"
+"MasterData" -->  "GeoPoliticalEntity"
 abstract "AbstractMaster" <<Abstraction>>
 "GeoPoliticalEntity" -right-|>  "AbstractMaster"
 }
