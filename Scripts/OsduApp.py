@@ -747,7 +747,7 @@ class OsduApp(wx.Frame):
 
     @staticmethod
     def __update_guides_and_worked_examples():
-        Logger.stage_info_push('Update record examples')
+        Logger.stage_info_push('Update/inject record examples')
         # start
         ug_mds = UsageGuide.all_guide_mds()
         all_mds = MarkdownJsonFragmentMerger.all_markdowns_to_check_for_merging()
@@ -755,9 +755,15 @@ class OsduApp(wx.Frame):
         for md in all_mds:
             MarkdownJsonFragmentMerger.merge_json_fragments(md)
             Progress.increment_guides_examples()
+        Logger.stage_info_pop()
+        Logger.stage_info_push('Update Schema Usage Guide')
         #  next UsageGuide
         ug = UsageGuide(ug_mds)
+        Logger.stage_info_pop()
+        Logger.stage_info_push('Update Schema Usage Glossary')
         Glossary(ug)
+        Logger.stage_info_pop()
+        Logger.stage_info_push('Validate Internal Hyperlinks')
         ValidateInternalLinks().validate()
         #  done
         Progress.increment_guides_examples(finish=True)
