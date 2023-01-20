@@ -200,7 +200,7 @@ class SchemaUpgradeConfiguration(object):
         return self.__dependencies.get(entity_version, {}).get(EntityDependencies.ENTITY_GROUP)
 
     def save(self):
-        Utility.save_json(self.__version_configuration, self.CONFIGURATION_FILE)
+        Utility.save_json(self.__version_configuration, self.CONFIGURATION_FILE, sort_keys=True)
         self.__save_report()
 
     def __set_default_configuration(self, target_version: str, source_version: str):

@@ -246,10 +246,10 @@
     "LastCommitDate": "2021-02-25T09:18:48-05:00"
   },
   {
-    "kind": "reference-data--ConventionalCoreType:1.0.0",
-    "Key": "ConventionalCoreType.1.0.0",
-    "FileName": "ReferenceValues/Manifests/reference-data/FIXED/ConventionalCoreType.1.0.0.json",
-    "LastCommitDate": "2022-05-19T15:16:22+02:00"
+    "kind": "reference-data--ConventionalCoreType:1.0.1",
+    "Key": "ConventionalCoreType.1.0.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/FIXED/ConventionalCoreType.1.0.1.json",
+    "LastCommitDate": "2023-01-07T16:11:21+00:00"
   },
   {
     "kind": "reference-data--UnitOfMeasure:1.0.0",
@@ -1125,13 +1125,13 @@
     "kind": "reference-data--SchemaUpgradeSpecification:1.0.0",
     "Key": "SchemaUpgradeSpecification.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/SchemaUpgradeSpecification.1.0.0.json",
-    "LastCommitDate": "2023-01-17T09:55:34+00:00"
+    "LastCommitDate": "2023-01-20T08:15:45+00:00"
   },
   {
     "kind": "reference-data--SchemaUpgradeChain:1.0.0",
     "Key": "SchemaUpgradeChain.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/SchemaUpgradeChain.1.0.0.json",
-    "LastCommitDate": "2023-01-17T07:33:56+00:00"
+    "LastCommitDate": "2023-01-20T07:53:42+00:00"
   },
   {
     "kind": "reference-data--SectionType:1.0.0",
