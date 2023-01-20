@@ -57,6 +57,8 @@ class OsduSchemaComposer(object):
         ItemsRequiringUpdates.clear_required_update_category(ItemsRequiringUpdates.SCHEMA_SPELLING)
         self.recursion_level = 0
         self.__current_ref_type = None
+        self.current_authoring_path = ''
+        self.current_schema_source = ''
         # create schema properties independent of review state?
         Constants.PROPOSAL_SPECULATIVE_PROPERTY_CREATION = arguments.speculative
         self.spell = OsduSpellChecker()
@@ -90,6 +92,7 @@ class OsduSchemaComposer(object):
         self.__add_super_classes()
         Logger.stage_info_push('Generated JSON')
         for path in all_files:
+            self.__set_current_paths(path)
             self.inherited_from = []
             self.raw_schema = Utility.load_json(path)
             self.__augment_raw_schema(path)
@@ -110,7 +113,7 @@ class OsduSchemaComposer(object):
                 self.__test_patterns()
                 self.__test_uom_hints()
                 self.__test_derived_properties()
-                self.__check_spelling(path)
+                self.__check_spelling()
                 self.__decorate_relationships(self.schema)
                 self.__set_virtual_properties_default(self.schema)
                 os.makedirs(os.path.dirname(target), exist_ok=True)
@@ -149,6 +152,13 @@ class OsduSchemaComposer(object):
             #  redo this workbook/authoring JSON
             ItemsRequiringUpdates.add_required_update(ItemsRequiringUpdates.SCHEMAS, file_path)
 
+    def __set_current_paths(self, path: str):
+        self.current_authoring_path = path
+        base_name = os.path.splitext(os.path.basename(path))[0]
+        group_type = os.path.basename(os.path.dirname(path))
+        xls_path = os.path.join(Constants.SCHEMA_ROOT, *Constants.PROPOSALS_FOLDER, group_type,
+                                f'{base_name}{Constants.EXCEL_EXTENSION}')
+        self.current_schema_source = xls_path if os.path.isfile(xls_path) else self.current_authoring_path
 
     def __must_treat_as_abstract(self) -> bool:
         if self.entity_info.group_type in Constants.NO_SYSTEM_PROPERTIES_GROUP_TYPES:
@@ -507,8 +517,10 @@ class OsduSchemaComposer(object):
             if path_check is None and (entity != Constants.ANY_OBJECT and Constants.ANY_PATTERN not in entity and
                                        Constants.ANY_ENTITY_PATTERN not in entity):
                 Logger.log_error_or_warning(
-                    f'Error on entity {self.entity_info.entity_type}, property {root}: target entity {entity} is not defined as schema.')
-
+                    f'Error on entity {self.entity_info.entity_type}, '
+                    f'property {root}: target entity {entity} is not defined as schema.')
+                #  register as spelling, then the schema gets marked for re-do (otherwise it is set to done)
+                ItemsRequiringUpdates.add_required_update(ItemsRequiringUpdates.SCHEMAS, self.current_schema_source)
             r = {'name': root, EntityDependencies.TARGET_GROUP: group, EntityDependencies.TARGET_ENTITY: entity,
                  Constants.TYPE: EntityDependencies.RELATION,
                  'cardinality': cardinality}
@@ -673,6 +685,7 @@ class OsduSchemaComposer(object):
                     n_mismatches += 1
             if n_mismatches == 0 or n_matches == 0:
                 Logger.log_error_or_warning(f'Warning: no examples matching this pattern: {pattern}')
+                ItemsRequiringUpdates.add_required_update(ItemsRequiringUpdates.SCHEMAS, self.current_schema_source)
 
     def __test_derived_properties(self):
         derived_properties = DerivedPropertiesAndRelationships()
@@ -786,14 +799,14 @@ class OsduSchemaComposer(object):
 
         return found
 
-    def __check_spelling(self, authoring_path: str):
-        self.spell.context = authoring_path  # set the context for spelling error reports
-        group_folder = os.path.basename(os.path.dirname(authoring_path))
-        xls_name = os.path.splitext(os.path.basename(authoring_path))[0] + Constants.EXCEL_EXTENSION
+    def __check_spelling(self):
+        self.spell.context = self.current_authoring_path  # set the context for spelling error reports
+        group_folder = os.path.basename(os.path.dirname(self.current_authoring_path))
+        xls_name = os.path.splitext(os.path.basename(self.current_authoring_path))[0] + Constants.EXCEL_EXTENSION
         if group_folder == Constants.REFERENCE_DATA_GROUP_TYPE:
             xls_name = f'{Constants.REF_DATA_SCHEMA_WORKBOOK_PREFIX}{xls_name}'
         proposal_path = os.path.join(Constants.SCHEMA_ROOT, *Constants.PROPOSALS_FOLDER, group_folder, xls_name)
-        self.spell.context = proposal_path if os.path.isfile(proposal_path) else authoring_path
+        self.spell.context = proposal_path if os.path.isfile(proposal_path) else self.current_authoring_path
         self.__traverse_schema_for_spelling(self.spell, self.schema, self.entity_info.entity_type, 'Root')
 
     @staticmethod
@@ -1019,6 +1032,7 @@ class OsduSchemaComposer(object):
             os.makedirs(os.path.dirname(target), exist_ok=True)
             if Utility.save_json(self.schema, target):
                 ItemsRequiringUpdates.schema_changed(target)
+
     def __add_common_resources(self):
         target = self.schema.get(Constants.PROPERTIES)
         if target is not None:
