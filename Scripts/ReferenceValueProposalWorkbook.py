@@ -2,7 +2,7 @@ import json
 import os
 import openpyxl
 from openpyxl.styles import NamedStyle, Font, Border, Side
-
+import warnings
 from Scripts.Constants import Constants
 from Scripts.Logger import Logger
 from Scripts.ExtractPropertyList import ExtractPropertyList
@@ -32,11 +32,7 @@ class ReferenceValueProposalWorkbook(object):
         if Constants.REFERENCE_VALUES_REPO is not None and pl.path is not None and len(data_prp) > 0:
             file_root = os.path.splitext(os.path.basename(pl.path))[0]
             entity_name = file_root.split('.')[0]
-            self.xls_path = os.path.join(Constants.REFERENCE_VALUES_REPO, 'Authoring', file_root + self.XLS)
-            if overwrite:
-                try_path = os.path.join(Constants.REFERENCE_VALUES_REPO, 'Published', file_root + self.XLS)
-                if os.path.isfile(try_path):
-                    self.xls_path = try_path
+            self.xls_path = self.__get_file_path(file_root, overwrite)
             if os.path.isfile(self.xls_path) and not overwrite:
                 print(f'Existing   {self.xls_path}')
                 return
@@ -64,6 +60,16 @@ class ReferenceValueProposalWorkbook(object):
                 last_col += 1
                 self.ws.cell(1, last_col + 1, hdr).style = header
             self.__adjust_column_width()
+
+    @staticmethod
+    def __get_file_path(file_root: str, overwrite: bool) -> str:
+        wb_name = file_root + Constants.EXCEL_EXTENSION
+        xls_path = os.path.join(Constants.REFERENCE_VALUES_REPO, 'Authoring', wb_name)
+        if overwrite:
+            try_path = os.path.join(Constants.REFERENCE_VALUES_REPO, 'Published', wb_name)
+            if os.path.isfile(try_path):
+                xls_path = try_path
+        return xls_path
 
     def __adjust_column_width(self):
         dims = {}
@@ -120,3 +126,26 @@ class ReferenceValueProposalWorkbook(object):
                 else:
                     cell_value = value
                 self.ws.cell(self.last_row, col, cell_value)
+
+    @staticmethod
+    def get_record_codes(entity_version: str) -> list[str]:
+        path = ReferenceValueProposalWorkbook.__get_file_path(entity_version, overwrite=True)
+        if not os.path.isfile(path):
+            return []
+        warnings.filterwarnings('ignore', category=UserWarning, module='openpyxl')
+        wb = openpyxl.load_workbook(filename=path, data_only=True)
+        code_col = None
+        codes = []
+        for sheet in wb.sheetnames:
+            for i, row in enumerate(wb[sheet]):
+                if code_col is None:
+                    for cell in row:
+                        if cell.value is not None and cell.value == 'Code':
+                            code_col = cell.column
+                else:
+                    cell = wb[sheet].cell(row=i+1, column=code_col)
+                    if cell.value is not None:
+                        codes.append(cell.value)
+            if code_col is not None:
+                break
+        return codes
