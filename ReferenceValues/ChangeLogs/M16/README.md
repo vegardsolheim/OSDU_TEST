@@ -8,6 +8,45 @@ Changes since: 2022-11-09
 
 # Reference Value Changes
 
+## CoordinateTransformation:1.1.0 (CRS_CT)
+
+The catalog has been updated to:
+
+```text
+IOGP Revision status as per last VersionHistory record:
+  IOGP VersionHistory Code: 315
+  IOGP VersionHistory Name: 10.081
+  IOGP VersionHistory Date: 2023-01-17T00:00:00
+  IOGP VersionHistory URL : https://apps.epsg.org/api/v1/VersionHistory/315
+```
+
+A detailed list of changes can be [found here](ChangesAfter-2022-11-09.md#osduwksreference-data-coordinatetransformation110). 
+
+## CoordinateReferenceSystem:1.1.0 (CRS_CT)
+
+Two BoundProjected coordinate reference systems have been found inadequate due to misaligned extents and removed:
+
+1. Code: `BoundProjected:EPSG::2596_EPSG::1807`, Name: "Pulkovo 1942 * BP-Aze Aioc95 / 3-degree Gauss-Kruger CM
+   63E [2596,1807]"
+2. Code: `BoundProjected:EPSG::2596_EPSG::1808`, Name: "Pulkovo 1942 * BP-Aze Aioc97 / 3-degree Gauss-Kruger CM
+   63E [2596,1808]"
+
+The two CRSs have not been deprecated. If deployed earlier and used, usage is not impacted. New deployments will not
+contain the two CRSs. If operators want to stay à jour with OSDU deployments, the two records need to be removed
+manually.
+
+Since the catalog manifests are updated, the opportunity is used to refresh the definitions with the [January 17, 2023,
+version](https://apps.epsg.org/api/v1/VersionHistory/315) of the EPSG registry. The version is:
+
+```text
+IOGP Revision status as per last VersionHistory record:
+  IOGP VersionHistory Code: 315
+  IOGP VersionHistory Name: 10.081
+  IOGP VersionHistory Date: 2023-01-17T00:00:00
+  IOGP VersionHistory URL : https://apps.epsg.org/api/v1/VersionHistory/315
+```
+A detailed list of changes can be [found here](ChangesAfter-2022-11-09.md#osduwksreference-data-coordinatereferencesystem110). 
+
 ## ConventionalCoreType:1.0.1
 
 ConventionalCoreType is now under PPDM governance (FIXED OSDU governance mode). The schema is patched to carry PPDM's
