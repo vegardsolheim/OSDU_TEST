@@ -161,6 +161,7 @@
   "osdu:wks:master-data--Well:1.1.0": "PUBLISHED",
   "osdu:wks:master-data--Well:1.2.0": "PUBLISHED",
   "osdu:wks:master-data--WellActivity:1.0.0": "PUBLISHED",
+  "osdu:wks:master-data--WellActivity:1.1.0": "DEVELOPMENT",
   "osdu:wks:master-data--WellActivityProgram:1.0.0": "PUBLISHED",
   "osdu:wks:master-data--WellBarrierElementTest:1.0.0": "PUBLISHED",
   "osdu:wks:master-data--WellPlanningWell:1.0.0": "PUBLISHED",

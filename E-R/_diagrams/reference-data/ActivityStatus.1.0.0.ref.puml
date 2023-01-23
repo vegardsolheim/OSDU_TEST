@@ -42,7 +42,14 @@ Activity  →  ActivityStates[].ActivityStatusID
 Activity  →  LastActivityState.ActivityStatusID
 }
 }
-"Abstract" -->  "ActivityStatus" 
+package "master-data Entities" as MasterData <<frame>>
+{
+class "WellActivity" <<master-data>> {
+ActivityStatus[].ActivityStatus
+}
+}
+"Abstract" -->  "ActivityStatus"
+"MasterData" -->  "ActivityStatus"
 abstract "AbstractReferenceType" <<Abstraction>>
 "ActivityStatus" -right-|>  "AbstractReferenceType"
 }
