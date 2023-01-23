@@ -342,16 +342,18 @@ class SchemaUpgradeReferenceCatalog(object):
         self.__write_the_wb = False
         self.__scanner = ReferenceValueRepoScanner(['Published', 'Authoring'])
         self.__reference_records = {}
+        previous_codes = ReferenceValueProposalWorkbook.get_record_codes(self.__UPGRADE_SPEC)
         self.__wb = ReferenceValueProposalWorkbook(self.__UPGRADE_SPEC, overwrite=True)
-        self.__process_upgrade_resources()
+        self.__process_upgrade_resources(previous_codes)
         self.__save_wb()
         self.__write_the_wb = False
+        previous_codes = ReferenceValueProposalWorkbook.get_record_codes(self.__UPGRADE_SPEC_CHAIN)
         self.__wb = ReferenceValueProposalWorkbook(self.__UPGRADE_SPEC_CHAIN, overwrite=True)
-        self.__process_upgrade_chain_resources()
+        self.__process_upgrade_chain_resources(previous_codes)
         self.__save_wb()
         CreateReferenceValueUpgradeResources()
 
-    def __process_upgrade_resources(self):
+    def __process_upgrade_resources(self, previous_codes: list[str]):
         self.__reference_records = self.__get_manifest_file(self.__UPGRADE_SPEC)
         resource_files = Utility.find_files([], SchemaUpgradeConfiguration.RESOURCE_PATH)
         for file in sorted(resource_files):
@@ -360,9 +362,9 @@ class SchemaUpgradeReferenceCatalog(object):
                 continue
             resource = JoltConfiguration.from_dict(Utility.load_json(file), file)
             if isinstance(resource, JoltConfiguration):
-                self.__add_one_upgrade_resource(resource)
+                self.__add_one_upgrade_resource(resource, previous_codes)
 
-    def __add_one_upgrade_resource(self, resource: JoltConfiguration):
+    def __add_one_upgrade_resource(self, resource: JoltConfiguration, previous_codes: list[str]):
         code = resource.target_kind
         name = resource.target_kind
         description = f'Schema upgrade instructions for Storage records from kind ' \
@@ -370,8 +372,9 @@ class SchemaUpgradeReferenceCatalog(object):
         resource_as_dict = resource.to_json()
         self.__compare_to_manifest(self.__UPGRADE_SPEC, resource.target_kind, resource_as_dict)
         self.__wb.add_record(code, name, description, resource_as_dict)
+        self.__write_the_wb = self.__write_the_wb or code not in previous_codes
 
-    def __process_upgrade_chain_resources(self):
+    def __process_upgrade_chain_resources(self, previous_codes: list[str]):
         self.__reference_records = self.__get_manifest_file(self.__UPGRADE_SPEC_CHAIN)
         resource = Utility.load_json(SchemaUpgradeConfiguration.CONFIGURATION_FILE)
         result = {target_kind: {self.__SOURCE_KINDS: old_kinds, self.__UPGRADE_SPEC_IDS: []}
@@ -386,14 +389,14 @@ class SchemaUpgradeReferenceCatalog(object):
                 item[self.__UPGRADE_SPEC_IDS] = spec_ids
                 result[kind] = item
         for target_kind, spec in result.items():
-            self.__add_one_upgrade_chain_resource(target_kind, spec)
+            self.__add_one_upgrade_chain_resource(target_kind, spec, previous_codes)
 
     @staticmethod
     def __relationship_to(kind) -> str:
         return f'{Constants.MANIFEST_SRN_NAMESPACE}:' \
                f'{SchemaUpgradeReferenceCatalog.__UPGRADE_SPEC_KIND}:{kind}:'
 
-    def __add_one_upgrade_chain_resource(self, target_kind: str, resource: dict):
+    def __add_one_upgrade_chain_resource(self, target_kind: str, resource: dict, previous_codes: list[str]):
         description = f'Schema upgrade chain(s) for Storage records from and to kind {target_kind}. ' \
                       f'{self.__SOURCE_KINDS} specify the sourced, from which upgrades are possible ' \
                       f'(empty for initial versions). {self.__UPGRADE_SPEC_IDS} specify the upgrade ' \
@@ -401,6 +404,7 @@ class SchemaUpgradeReferenceCatalog(object):
                       f'schema versions).'
         self.__compare_to_manifest(self.__UPGRADE_SPEC_CHAIN, target_kind, resource)
         self.__wb.add_record(target_kind, target_kind, description, resource)
+        self.__write_the_wb = self.__write_the_wb or target_kind not in previous_codes
 
     def __get_manifest_file(self, entity_version) -> list:
         if path := self.__scanner.manifests.get(entity_version):
@@ -595,6 +599,6 @@ class CreateReferenceValueUpgradeResources(object):
 
 
 if __name__ == '__main__':
-    ReferenceValueUsage(SchemaUpgradeConfiguration.REF_USAGE_FILE)
+    #  SchemaUpgradeConfiguration().save()
+    #  ReferenceValueUsage(SchemaUpgradeConfiguration.REF_USAGE_FILE)
     SchemaUpgradeReferenceCatalog()
-    SchemaUpgradeConfiguration().save()
