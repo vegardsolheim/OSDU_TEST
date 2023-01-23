@@ -2,19 +2,16 @@
 
 [[_TOC_]]
 
-# 13 Earth Modelling 
+# 13 Earth Modelling (Static Subsurface Model Data, Geomodelling)  
 
-Predictive subsurface modelling workflows require handling of a variety of datatypes such as seismic interpretations,
-well markers, structural models, 2D and 3D grids with associated properties. A common characteristic of these data is
-that they are related and organized in hierarchies such as stratigraphic columns. Maintaining these relationships is
-crucial when persisting and exchanging such data.
-The RESQML standard developed originally by Energistics provides the data model and API to represent data relevant for
-the reservoir domain. A mapping between Energistics types and OSDU types has been established.
+Predictive subsurface modelling workflows require handling of a variety of datatypes such as seismic interpretations, well markers, structural models, 2D and 3D grids with associated properties. A common characteristic of these data is that they are related and organized in hierarchies such as stratigraphic columns. Maintaining these relationships is crucial when persisting and exchanging such data.
+
+The *RESQML* standard developed originally by the Energistics consortium provides the data model and API to represent data relevant for the reservoir domain. A mapping of meta-data between RESQML objects  and OSDU types has been established, and is used to generate the manifest for general search indexing. 
 
 For optimized handling of RESQML-formatted subsurface data, the Reservoir
-DDMS (https://community.opengroup.org/osdu/platform/domain-data-mgmt-services/reservoir) supports ingestion, storage and
-consumption via ETP and REST APIS, and RESQML files. While ETP is a fast web-socket-based protocol enabling deep query,
-a REST wrapper API can act as an interface for general platform search.
+DDMS (https://community.opengroup.org/osdu/platform/domain-data-mgmt-services/reservoir) supports ingestion, storage and consumption via ETP and REST APIS, and RESQML files. While ETP is a fast web-socket-based protocol enabling deep query, a REST wrapper API is provided for convenience.
+
+# 13.1. The RESQML conceptual data model 
 
 
 | **Supported RESQML types and their WPC equivalents**                                                                  |                                                                                                                          |
