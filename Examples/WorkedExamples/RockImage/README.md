@@ -107,7 +107,7 @@ generic `work-product-component--Document` referring to a `dataset--File.Generic
         "GeoTypeID": "partition-id:reference-data--BasinType:PassiveMargin:"
       },
       {
-        "BasinID": "partition-id:master-data--Field:Gorgon:",
+        "FieldID": "partition-id:master-data--Field:Gorgon:",
         "GeoTypeID": "Field"
       }
     ],

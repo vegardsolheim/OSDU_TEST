@@ -135,7 +135,8 @@
     * [12.1.2 RockSampleAnalysis](Chapters/12-RockAndFluidSampleAnalysis.md#1212-rocksampleanalysis)
     * [12.1.3 RockImage](Chapters/12-RockAndFluidSampleAnalysis.md#1213-rockimage)
     * [12.1.4 Worked Examples](Chapters/12-RockAndFluidSampleAnalysis.md#1214-worked-examples)
-* [13 Earth Modelling](Chapters/13-EarthModelling.md#13-earth-modelling)
+* [13 Earth Modelling (Static Subsurface Model Data, Geomodelling)](Chapters/13-EarthModelling.md#13-earth-modelling-static-subsurface-model-data-geomodelling)
+* [13 The RESQML conceptual data model](Chapters/13-EarthModelling.md#13-the-resqml-conceptual-data-model)
 * [Appendix A References](Chapters/90-References.md#appendix-a-references)
   * [Appendix A.1 External Document References](Chapters/90-References.md#appendix-a1-external-document-references)
   * [Appendix A.2 OSDU System Services](Chapters/90-References.md#appendix-a2-osdu-system-services)
@@ -216,5 +217,5 @@
 # Appendix
 
 * [Migration Guides](./MigrationGuides/README.md) <br>
-  The migration guides describe the recommended procedures to upgrade existing records to newer 
+  The migration guides describe the recommended procedures to upgrade existing records to newer
   schema versions. They are ordered by milestone.
