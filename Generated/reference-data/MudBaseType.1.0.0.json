@@ -4,7 +4,7 @@
   "$schema": "http://json-schema.org/draft-07/schema#",
   "x-osdu-schema-source": "osdu:wks:reference-data--MudBaseType:1.0.0",
   "title": "MudBaseType",
-  "description": "Enter a meaningful description for MudBaseType.",
+  "description": "The base fluid type of the Mud/Drilling Fluid in well at time of the Formation Integrity test.",
   "type": "object",
   "properties": {
     "id": {
@@ -122,7 +122,7 @@
   "x-osdu-review-status": "Pending",
   "x-osdu-governance-model": "OPEN",
   "x-osdu-governance-authorities": [
-    "SomeAuthority"
+    "OSDU"
   ],
   "x-osdu-virtual-properties": {
     "data.VirtualProperties.DefaultName": {

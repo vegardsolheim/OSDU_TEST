@@ -2,12 +2,12 @@
   "x-osdu-review-status": "Pending",
   "x-osdu-governance-model": "OPEN",
   "x-osdu-governance-authorities": [
-    "SomeAuthority"
+    "OSDU"
   ],
   "$id": "https://schema.osdu.opengroup.org/json/reference-data/MudBaseType.1.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "MudBaseType",
-  "description": "Enter a meaningful description for MudBaseType.",
+  "description": "The base fluid type of the Mud/Drilling Fluid in well at time of the Formation Integrity test.",
   "type": "object",
   "x-osdu-virtual-properties": {
     "data.VirtualProperties.DefaultName": {

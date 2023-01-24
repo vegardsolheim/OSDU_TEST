@@ -5,7 +5,7 @@
 [[_TOC_]]
 
 # FormationIntegritySurfacePressureDataSource [Status: Pending]
-The measurement source for Formation Integrity Surface Pressure readings
+The measurement source for Formation Integrity Surface Pressure readings.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--FormationIntegritySurfacePressureDataSource:1.0.0`
 * Schema status: DEVELOPMENT
 * Governance Authorities: OSDU

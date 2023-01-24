@@ -5052,14 +5052,14 @@
       },
       "data": {
         "Name": "FormationIntegrityPressureDataSource",
-        "Description": "Enter a meaningful description for FormationIntegrityPressureDataSource.",
+        "Description": "The data source location of the measured values acquired during a Formation Integrity Test.",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/FormationIntegrityPressureDataSource.1.0.0.json",
         "SchemaKind": "osdu:wks:reference-data--FormationIntegrityPressureDataSource:1.0.0",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
-          "SomeAuthority"
+          "OSDU"
         ],
         "NaturalKeys": [
           "data.Code",
@@ -5089,7 +5089,7 @@
       },
       "data": {
         "Name": "FormationIntegritySurfacePressureDataSource",
-        "Description": "The measurement source for Formation Integrity Surface Pressure readings",
+        "Description": "The measurement source for Formation Integrity Surface Pressure readings.",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/FormationIntegritySurfacePressureDataSource.1.0.0.json",
         "SchemaKind": "osdu:wks:reference-data--FormationIntegritySurfacePressureDataSource:1.0.0",
@@ -5126,14 +5126,14 @@
       },
       "data": {
         "Name": "FormationIntegrityTestResult",
-        "Description": "Enter a meaningful description for FormationIntegrityTestResult.",
+        "Description": "The set of outcome types from a completed Formation Integrity Test.",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/FormationIntegrityTestResult.1.0.0.json",
         "SchemaKind": "osdu:wks:reference-data--FormationIntegrityTestResult:1.0.0",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
-          "SomeAuthority"
+          "OSDU"
         ],
         "NaturalKeys": [
           "data.Code",
@@ -5163,14 +5163,14 @@
       },
       "data": {
         "Name": "FormationIntegrityTestType",
-        "Description": "Enter a meaningful description for FormationIntegrityTestType.",
+        "Description": "The list of different types of Formation Integrity Tests that can be performed.",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/FormationIntegrityTestType.1.0.0.json",
         "SchemaKind": "osdu:wks:reference-data--FormationIntegrityTestType:1.0.0",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
-          "SomeAuthority"
+          "OSDU"
         ],
         "NaturalKeys": [
           "data.Code",
@@ -6534,14 +6534,14 @@
       },
       "data": {
         "Name": "MudBaseType",
-        "Description": "Enter a meaningful description for MudBaseType.",
+        "Description": "The base fluid type of the Mud/Drilling Fluid in well at time of the Formation Integrity test.",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/MudBaseType.1.0.0.json",
         "SchemaKind": "osdu:wks:reference-data--MudBaseType:1.0.0",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
-          "SomeAuthority"
+          "OSDU"
         ],
         "NaturalKeys": [
           "data.Code",

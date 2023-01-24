@@ -5,10 +5,10 @@
 [[_TOC_]]
 
 # FormationIntegrityPressureDataSource [Status: Pending]
-Enter a meaningful description for FormationIntegrityPressureDataSource.
+The data source location of the measured values acquired during a Formation Integrity Test.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--FormationIntegrityPressureDataSource:1.0.0`
 * Schema status: DEVELOPMENT
-* Governance Authorities: SomeAuthority
+* Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Link to &rarr; Proposal workbook [schema-FormationIntegrityPressureDataSource.1.0.0.xlsx](../../Proposals/reference-data/schema-FormationIntegrityPressureDataSource.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema FormationIntegrityPressureDataSource.1.0.0.json](../../Authoring/reference-data/FormationIntegrityPressureDataSource.1.0.0.json)

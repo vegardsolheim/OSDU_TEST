@@ -4,7 +4,7 @@
   "$schema": "http://json-schema.org/draft-07/schema#",
   "x-osdu-schema-source": "osdu:wks:reference-data--FormationIntegritySurfacePressureDataSource:1.0.0",
   "title": "FormationIntegritySurfacePressureDataSource",
-  "description": "The measurement source for Formation Integrity Surface Pressure readings",
+  "description": "The measurement source for Formation Integrity Surface Pressure readings.",
   "type": "object",
   "properties": {
     "id": {
