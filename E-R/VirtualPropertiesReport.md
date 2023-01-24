@@ -193,6 +193,7 @@ The tables below list entity types with spatial location information and/or name
 |&rarr; [osdu:wks:reference-data--FluidRole:1.0.0](reference-data/FluidRole.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--FluidType:1.0.0](reference-data/FluidType.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--FormationIntegrityPressureDataSource:1.0.0](reference-data/FormationIntegrityPressureDataSource.1.0.0.md) |  - | data.Name | No location defined in schema|
+|&rarr; [osdu:wks:reference-data--FormationIntegritySurfacePressureDataSource:1.0.0](reference-data/FormationIntegritySurfacePressureDataSource.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--FormationIntegrityTestResult:1.0.0](reference-data/FormationIntegrityTestResult.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--FormationIntegrityTestType:1.0.0](reference-data/FormationIntegrityTestType.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--FormationPressureTestType:1.0.0](reference-data/FormationPressureTestType.1.0.0.md) |  - | data.Name | No location defined in schema|

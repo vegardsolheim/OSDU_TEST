@@ -170,6 +170,7 @@ FluidRheologicalModelType  →  NameAlias[].AliasNameTypeID
 FluidRole  →  NameAlias[].AliasNameTypeID
 FluidType  →  NameAlias[].AliasNameTypeID
 FormationIntegrityPressureDataSource  →  NameAlias[].AliasNameTypeID
+FormationIntegritySurfacePressureDataSource  →  NameAlias[].AliasNameTypeID
 FormationIntegrityTestResult  →  NameAlias[].AliasNameTypeID
 FormationIntegrityTestType  →  NameAlias[].AliasNameTypeID
 FormationPressureTestType  →  NameAlias[].AliasNameTypeID

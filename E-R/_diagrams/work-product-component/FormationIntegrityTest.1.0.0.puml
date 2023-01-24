@@ -122,6 +122,7 @@ class "Reference Data Relationships" <<reference-data>> {
 "data.VerticalMeasurement.VerticalMeasurementUnitOfMeasureID" → UnitOfMeasure
 ==
 "data.VolumePressureResponses[].PressureDataSource" → FormationIntegrityPressureDataSource
+"data.VolumePressureResponses[].SurfacePressureSource" → FormationIntegritySurfacePressureDataSource
 }
 "FormationIntegrityTest" .up.> "Reference Data Relationships"
 abstract "AbstractWPCGroupType" <<Abstraction>>

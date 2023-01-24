@@ -248,6 +248,7 @@
   "osdu:wks:reference-data--FluidRole:1.0.0": "PUBLISHED",
   "osdu:wks:reference-data--FluidType:1.0.0": "PUBLISHED",
   "osdu:wks:reference-data--FormationIntegrityPressureDataSource:1.0.0": "DEVELOPMENT",
+  "osdu:wks:reference-data--FormationIntegritySurfacePressureDataSource:1.0.0": "DEVELOPMENT",
   "osdu:wks:reference-data--FormationIntegrityTestResult:1.0.0": "DEVELOPMENT",
   "osdu:wks:reference-data--FormationIntegrityTestType:1.0.0": "DEVELOPMENT",
   "osdu:wks:reference-data--FormationPressureTestType:1.0.0": "PUBLISHED",

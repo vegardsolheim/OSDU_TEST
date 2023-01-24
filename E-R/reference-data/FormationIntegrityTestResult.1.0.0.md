@@ -130,14 +130,16 @@ Enter a meaningful description for FormationIntegrityTestResult.
 
 * Status: Authoring
 * Governance: OPEN
-* The table below shows all 3 values in the reference-values repository's manifest.
+* The table below shows all 5 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [FormationIntegrityTestResult](../../ReferenceValues/Manifests/reference-data/OPEN/FormationIntegrityTestResult.1.0.0.json).
 
-|`id` with prefix `namespace:reference-data--FormationIntegrityTestResult:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|(COMPANY: insert comment)|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|Fracture|Fracture|Fracture|-|Fracture initiated during test|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"F",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:Abbreviation:"<br>&nbsp;&nbsp;}<br>]|Shell|Shell|Workbook ReferenceValues/Authoring/FormationIntegrityTestResult.1.0.0.xlsx; commit SHA d3d765f8.|2023-01-18T12:24:59+00:00|
-|Injection|Injection|Injection|-|Injection occurred during test (lost volume)|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"I",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:Abbreviation:"<br>&nbsp;&nbsp;}<br>]|Shell|Shell|Workbook ReferenceValues/Authoring/FormationIntegrityTestResult.1.0.0.xlsx; commit SHA d3d765f8.|2023-01-18T12:24:59+00:00|
-|NoInjection|NoInjection|No Injection|-|No injection during test|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"N",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:Abbreviation:"<br>&nbsp;&nbsp;}<br>]|Shell|Shell|Workbook ReferenceValues/Authoring/FormationIntegrityTestResult.1.0.0.xlsx; commit SHA d3d765f8.|2023-01-18T12:24:59+00:00|
+|`id` with prefix `namespace:reference-data--FormationIntegrityTestResult:`|Code|Name|Alias|Description|AttributionAuthority|(COMPANY: insert comment)|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|BrokenDown|BrokenDown|Broken Down|-|Formation broken down during test|XOM|XOM|Workbook ReferenceValues/Authoring/FormationIntegrityTestResult.1.0.0.xlsx; commit SHA 812b74b4.|2023-01-23T18:11:43+00:00|
+|Injection|Injection|Injection|-|Injection occurred during test (lost volume) in matrix mode|XOM|XOM|Workbook ReferenceValues/Authoring/FormationIntegrityTestResult.1.0.0.xlsx; commit SHA 812b74b4.|2023-01-23T18:11:43+00:00|
+|LeakedOff|LeakedOff|Leaked off|-|Fracture initiated during test|XOM|XOM|Workbook ReferenceValues/Authoring/FormationIntegrityTestResult.1.0.0.xlsx; commit SHA 812b74b4.|2023-01-23T18:11:43+00:00|
+|NoInjection|NoInjection|No Injection|-|No injection occurred.|XOM|XOM|Workbook ReferenceValues/Authoring/FormationIntegrityTestResult.1.0.0.xlsx; commit SHA 812b74b4.|2023-01-23T18:11:43+00:00|
+|Propagated|Propagated|Propagated|-|Fracture propagated beyond breakdown|XOM|XOM|Workbook ReferenceValues/Authoring/FormationIntegrityTestResult.1.0.0.xlsx; commit SHA 812b74b4.|2023-01-23T18:11:43+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

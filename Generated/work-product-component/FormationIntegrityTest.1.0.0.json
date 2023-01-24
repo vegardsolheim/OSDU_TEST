@@ -1218,12 +1218,28 @@
                     "x-osdu-attribution-publication": "The OSDU Data Platform",
                     "x-osdu-attribution-revision": "Evergreen"
                   },
+                  "SurfacePressureSource": {
+                    "type": "string",
+                    "title": "Surface Pressure",
+                    "description": "Source for surface pressure measurement",
+                    "example": "namespace:reference-data--FormationIntegritySurfacePressureDataSource:UnitSupervisorReading:",
+                    "x-osdu-attribution-authority": "OSDU",
+                    "x-osdu-attribution-publication": "The OSDU Data Platform",
+                    "x-osdu-attribution-revision": "Evergreen",
+                    "x-osdu-existing-standard": "N",
+                    "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-FormationIntegritySurfacePressureDataSource:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                    "x-osdu-relationship": [
+                      {
+                        "GroupType": "reference-data",
+                        "EntityType": "FormationIntegritySurfacePressureDataSource"
+                      }
+                    ]
+                  },
                   "PWDElapsedTime": {
                     "type": "number",
-                    "title": "Surface Pressure",
-                    "description": "PWD Elapsed Time",
+                    "title": "PWD Elapsed Time",
+                    "description": "Source for surface pressure measurement",
                     "example": "0 sec",
-                    "x-osdu-frame-of-reference": "UOM:time",
                     "x-osdu-attribution-authority": "OSDU",
                     "x-osdu-attribution-publication": "The OSDU Data Platform",
                     "x-osdu-attribution-revision": "Evergreen"
@@ -1243,7 +1259,7 @@
                     "title": "Flow In Rate",
                     "description": "PWD Pressure",
                     "example": "0 bbl/min",
-                    "x-osdu-frame-of-reference": "UOM:pressure",
+                    "x-osdu-frame-of-reference": "UOM:volume per time",
                     "x-osdu-attribution-authority": "OSDU",
                     "x-osdu-attribution-publication": "The OSDU Data Platform",
                     "x-osdu-attribution-revision": "Evergreen"
@@ -1270,17 +1286,8 @@
                   "ChokeBOpenPercent": {
                     "type": "number",
                     "title": "Choke B Open Percent",
-                    "description": "Choke A Open Percent",
+                    "description": "Choke B Open Percent",
                     "x-osdu-frame-of-reference": "UOM:dimensionless",
-                    "x-osdu-attribution-authority": "OSDU",
-                    "x-osdu-attribution-publication": "The OSDU Data Platform",
-                    "x-osdu-attribution-revision": "Evergreen"
-                  },
-                  "Remark": {
-                    "type": "string",
-                    "title": "Remarks",
-                    "description": "Remarks",
-                    "example": "Start of test",
                     "x-osdu-attribution-authority": "OSDU",
                     "x-osdu-attribution-publication": "The OSDU Data Platform",
                     "x-osdu-attribution-revision": "Evergreen"
@@ -1289,7 +1296,8 @@
                 "required": [
                   "SequenceNumber",
                   "PumpedVolume",
-                  "SurfacePressure"
+                  "SurfacePressure",
+                  "SurfacePressureSource"
                 ]
               }
             }

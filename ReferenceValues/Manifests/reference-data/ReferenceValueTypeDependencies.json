@@ -114,6 +114,7 @@
     "FluidRole.1.0.0",
     "FluidType.1.0.0",
     "FormationIntegrityPressureDataSource.1.0.0",
+    "FormationIntegritySurfacePressureDataSource.1.0.0",
     "FormationIntegrityTestResult.1.0.0",
     "FormationIntegrityTestType.1.0.0",
     "FormationPressureTestType.1.0.0",

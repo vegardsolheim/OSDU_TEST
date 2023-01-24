@@ -1088,6 +1088,9 @@
   "osdu:wks:reference-data--FormationIntegrityPressureDataSource:1.0.0": {
     "data.NameAlias[]": "nested"
   },
+  "osdu:wks:reference-data--FormationIntegritySurfacePressureDataSource:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
   "osdu:wks:reference-data--FormationIntegrityTestResult:1.0.0": {
     "data.NameAlias[]": "nested"
   },

@@ -245,6 +245,7 @@
 * [FluidRole.1.0.0](reference-data/FluidRole.1.0.0.md) &mdash; _Purpose the fluid will play in the wellbore, such as Cement Displacement, Hole Cleaning, Sweep, Completion Fluid_
 * [FluidType.1.0.0](reference-data/FluidType.1.0.0.md) &mdash; _Type of drilling or completions fluid_
 * [FormationIntegrityPressureDataSource.1.0.0](reference-data/FormationIntegrityPressureDataSource.1.0.0.md) &mdash; _Enter a meaningful description for FormationIntegrityPressureDataSource._
+* [FormationIntegritySurfacePressureDataSource.1.0.0](reference-data/FormationIntegritySurfacePressureDataSource.1.0.0.md) &mdash; _The measurement source for Formation Integrity Surface Pressure readings_
 * [FormationIntegrityTestResult.1.0.0](reference-data/FormationIntegrityTestResult.1.0.0.md) &mdash; _Enter a meaningful description for FormationIntegrityTestResult._
 * [FormationIntegrityTestType.1.0.0](reference-data/FormationIntegrityTestType.1.0.0.md) &mdash; _Enter a meaningful description for FormationIntegrityTestType._
 * [FormationPressureTestType.1.0.0](reference-data/FormationPressureTestType.1.0.0.md) &mdash; _FIT, LOT, XLOT etc. Proposed reference values: Formation Integrity Test, Leak Off Test, Extended Leak Off Test_

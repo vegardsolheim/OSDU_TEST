@@ -142,6 +142,41 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:reference-data--FormationIntegrityTestType:BreakdownLeakOffTest",
+      "kind": "osdu:wks:reference-data--FormationIntegrityTestType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Breakdown Leak Off Test",
+        "NameAlias": [
+          {
+            "AliasName": "BLOT",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Abbreviation:"
+          }
+        ],
+        "Description": "Breakdown Leak Off Test  is a  more comprehensive and longer leak-off tests in which pumping is stopped after formation breakdown is observed, and is primarily conducted to obtain a fracture closure pressure.",
+        "Code": "BreakdownLeakOffTest",
+        "AttributionAuthority": "XOM",
+        "(COMPANY: insert comment)": "XOM",
+        "Source": "Workbook ReferenceValues/Authoring/FormationIntegrityTestType.1.0.0.xlsx; commit SHA 812b74b4.",
+        "CommitDate": "2023-01-23T18:11:43+00:00"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:reference-data--FormationIntegrityTestType:ExtendedLeakOffTest",
       "kind": "osdu:wks:reference-data--FormationIntegrityTestType:1.0.0",
       "acl": {
@@ -168,12 +203,12 @@
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Abbreviation:"
           }
         ],
-        "Description": "Extended Leak Off Test  is a  more comprehensive and longer leak-off tests in which pumping is not stopped immediately after the leak-off pressure is observed, and are primarily conducted to obtain a fracture closure pressure.",
+        "Description": "Extended Leak Off Test  is a  more comprehensive and longer leak-off tests in which pumping is not stopped immediately after the leak-off pressure is observed, and is primarily conducted to obtain a fracture closure pressure. (A twice-repeated Breakdown Leak Off Test.)",
         "Code": "ExtendedLeakOffTest",
         "AttributionAuthority": "Shell",
         "(COMPANY: insert comment)": "Shell",
-        "Source": "Workbook ReferenceValues/Authoring/FormationIntegrityTestType.1.0.0.xlsx; commit SHA 72fcda74.",
-        "CommitDate": "2023-01-18T11:46:29+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/FormationIntegrityTestType.1.0.0.xlsx; commit SHA 812b74b4.",
+        "CommitDate": "2023-01-23T18:11:43+00:00"
       }
     },
     {

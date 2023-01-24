@@ -2,7 +2,7 @@
   "kind": "osdu:wks:Manifest:1.0.0",
   "ReferenceData": [
     {
-      "id": "{{NAMESPACE}}:reference-data--FormationIntegrityTestResult:Fracture",
+      "id": "{{NAMESPACE}}:reference-data--FormationIntegrityTestResult:NoInjection",
       "kind": "osdu:wks:reference-data--FormationIntegrityTestResult:1.0.0",
       "acl": {
         "owners": [
@@ -21,19 +21,13 @@
         ]
       },
       "data": {
-        "Name": "Fracture",
-        "NameAlias": [
-          {
-            "AliasName": "F",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Abbreviation:"
-          }
-        ],
-        "Description": "Fracture initiated during test",
-        "Code": "Fracture",
-        "AttributionAuthority": "Shell",
-        "(COMPANY: insert comment)": "Shell",
-        "Source": "Workbook ReferenceValues/Authoring/FormationIntegrityTestResult.1.0.0.xlsx; commit SHA d3d765f8.",
-        "CommitDate": "2023-01-18T12:24:59+00:00"
+        "Name": "No Injection",
+        "Description": "No injection occurred.",
+        "Code": "NoInjection",
+        "AttributionAuthority": "XOM",
+        "(COMPANY: insert comment)": "XOM",
+        "Source": "Workbook ReferenceValues/Authoring/FormationIntegrityTestResult.1.0.0.xlsx; commit SHA 812b74b4.",
+        "CommitDate": "2023-01-23T18:11:43+00:00"
       }
     },
     {
@@ -57,22 +51,16 @@
       },
       "data": {
         "Name": "Injection",
-        "NameAlias": [
-          {
-            "AliasName": "I",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Abbreviation:"
-          }
-        ],
-        "Description": "Injection occurred during test (lost volume)",
+        "Description": "Injection occurred during test (lost volume) in matrix mode",
         "Code": "Injection",
-        "AttributionAuthority": "Shell",
-        "(COMPANY: insert comment)": "Shell",
-        "Source": "Workbook ReferenceValues/Authoring/FormationIntegrityTestResult.1.0.0.xlsx; commit SHA d3d765f8.",
-        "CommitDate": "2023-01-18T12:24:59+00:00"
+        "AttributionAuthority": "XOM",
+        "(COMPANY: insert comment)": "XOM",
+        "Source": "Workbook ReferenceValues/Authoring/FormationIntegrityTestResult.1.0.0.xlsx; commit SHA 812b74b4.",
+        "CommitDate": "2023-01-23T18:11:43+00:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--FormationIntegrityTestResult:NoInjection",
+      "id": "{{NAMESPACE}}:reference-data--FormationIntegrityTestResult:LeakedOff",
       "kind": "osdu:wks:reference-data--FormationIntegrityTestResult:1.0.0",
       "acl": {
         "owners": [
@@ -91,19 +79,71 @@
         ]
       },
       "data": {
-        "Name": "No Injection",
-        "NameAlias": [
-          {
-            "AliasName": "N",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Abbreviation:"
-          }
+        "Name": "Leaked off",
+        "Description": "Fracture initiated during test",
+        "Code": "LeakedOff",
+        "AttributionAuthority": "XOM",
+        "(COMPANY: insert comment)": "XOM",
+        "Source": "Workbook ReferenceValues/Authoring/FormationIntegrityTestResult.1.0.0.xlsx; commit SHA 812b74b4.",
+        "CommitDate": "2023-01-23T18:11:43+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--FormationIntegrityTestResult:BrokenDown",
+      "kind": "osdu:wks:reference-data--FormationIntegrityTestResult:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
         ],
-        "Description": "No injection during test",
-        "Code": "NoInjection",
-        "AttributionAuthority": "Shell",
-        "(COMPANY: insert comment)": "Shell",
-        "Source": "Workbook ReferenceValues/Authoring/FormationIntegrityTestResult.1.0.0.xlsx; commit SHA d3d765f8.",
-        "CommitDate": "2023-01-18T12:24:59+00:00"
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Broken Down",
+        "Description": "Formation broken down during test",
+        "Code": "BrokenDown",
+        "AttributionAuthority": "XOM",
+        "(COMPANY: insert comment)": "XOM",
+        "Source": "Workbook ReferenceValues/Authoring/FormationIntegrityTestResult.1.0.0.xlsx; commit SHA 812b74b4.",
+        "CommitDate": "2023-01-23T18:11:43+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--FormationIntegrityTestResult:Propagated",
+      "kind": "osdu:wks:reference-data--FormationIntegrityTestResult:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Propagated",
+        "Description": "Fracture propagated beyond breakdown",
+        "Code": "Propagated",
+        "AttributionAuthority": "XOM",
+        "(COMPANY: insert comment)": "XOM",
+        "Source": "Workbook ReferenceValues/Authoring/FormationIntegrityTestResult.1.0.0.xlsx; commit SHA 812b74b4.",
+        "CommitDate": "2023-01-23T18:11:43+00:00"
       }
     }
   ]

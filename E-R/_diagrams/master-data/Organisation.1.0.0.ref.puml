@@ -217,6 +217,7 @@ FluidRheologicalModelType  →  NameAlias[].DefinitionOrganisationID
 FluidRole  →  NameAlias[].DefinitionOrganisationID
 FluidType  →  NameAlias[].DefinitionOrganisationID
 FormationIntegrityPressureDataSource  →  NameAlias[].DefinitionOrganisationID
+FormationIntegritySurfacePressureDataSource  →  NameAlias[].DefinitionOrganisationID
 FormationIntegrityTestResult  →  NameAlias[].DefinitionOrganisationID
 FormationIntegrityTestType  →  NameAlias[].DefinitionOrganisationID
 FormationPressureTestType  →  NameAlias[].DefinitionOrganisationID
