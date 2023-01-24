@@ -59,6 +59,10 @@
     "AliasName": "PPDM List Name",
     "OSDU": "AgreementType"
   },
+  "Conventional Core Type": {
+    "AliasName": "PPDM List Name",
+    "OSDU": "ConventionalCoreType"
+  },
   "Data quality dimensions": {
     "AliasName": "PPDM Alias/Alternate Name",
     "OSDU": "DataRuleDimensionType"
@@ -170,6 +174,10 @@
   "R_COORD_QUALITY": {
     "AliasName": "PPDM Table Name",
     "OSDU": "QualitativeSpatialAccuracyType"
+  },
+  "R_CORE_TYPE": {
+    "AliasName": "PPDM Table Name",
+    "OSDU": "ConventionalCoreType"
   },
   "R_DIR_SRVY_COMPUTE": {
     "AliasName": "PPDM Table Name",
@@ -290,6 +298,10 @@
   "Tubular Material Type": {
     "AliasName": "PPDM List Name",
     "OSDU": "TubularMaterialType"
+  },
+  "Velocity Analysis Method": {
+    "AliasName": "PPDM List Name",
+    "OSDU": "VelocityAnalysisMethod"
   },
   "Vertical Measurement Type": {
     "AliasName": "PPDM Alias/Alternate Name",

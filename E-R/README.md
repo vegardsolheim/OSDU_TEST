@@ -1,10 +1,10 @@
 <a name="TOC"></a>
 ### Table of Contents
- 
+
 [[_TOC_]]
- 
+
 # List of Documented Entities
- 
+
 * Link to entity type documentation &mdash; _Schema description_
 
 [Back to TOC](#TOC)
@@ -208,7 +208,7 @@
 * [CompressionMethodType.1.0.0](reference-data/CompressionMethodType.1.0.0.md) &mdash; _A scheme for packing data into a smaller digital space._
 * [ContactRoleType.1.0.0](reference-data/ContactRoleType.1.0.0.md) &mdash; _Role of the contact within the associated organisation, such as Account owner, Sales Representative, Technical Support, Project Manager, Party Chief, Client Representative, Senior Observer._
 * [ContractorType.1.0.0](reference-data/ContractorType.1.0.0.md) &mdash; _The role of a contractor providing services, such as Recording, Line Clearing, Positioning, Data Processing._
-* [ConventionalCoreType.1.0.0](reference-data/ConventionalCoreType.1.0.0.md) &mdash; _A reference value type for Conventional Cores._
+* [ConventionalCoreType.1.0.1](reference-data/ConventionalCoreType.1.0.1.md) &mdash; _An interval of rock core extracted from the bottom of a wellbore._
 * [CoordinateReferenceSystem.1.1.0](reference-data/CoordinateReferenceSystem.1.1.0.md) &mdash; _Used to describe any kind of coordinate reference system. The type is identified by CoordinateReferenceSystemType (used by the system) and Kind facing the end-user. The Code is according to OSDU standard a string, the EPSG standard number is available via the CodeAsNumber property. Description carries EPSG's Remark. AttributionAuthority carries EPSG's DataSource. AliasNames carry the EPSG Alias contents._
 * [CoordinateTransformation.1.1.0](reference-data/CoordinateTransformation.1.1.0.md) &mdash; _Used to describe a coordinate operation between two geodetic CRSs. The type is identified by CoordinateTransformationType (used by the system) and Kind facing the end-user. The Code is according to OSDU standard a string, the EPSG standard number is available via the CodeAsNumber property. Description carries EPSG's Remark. AttributionAuthority carries EPSG's DataSource. AliasNames carry the EPSG Alias contents._
 * [CorePreservationType.1.0.0](reference-data/CorePreservationType.1.0.0.md) &mdash; _The core preservation classification type, such as Wax-sealed, Resin-coated, Cling-wrap, etc._
@@ -417,7 +417,7 @@
 * [UnitOfMeasureConfiguration.1.0.0](reference-data/UnitOfMeasureConfiguration.1.0.0.md) &mdash; _A UnitOfMeasure configuration allowing to associate preferred units and default units to specific UnitQuantity values. UnitQuantity provides the full list of units, UnitOfMeasureConfiguration scopes the lists to a domain's/app's/user's requirements._
 * [UnitQuantity.1.0.0](reference-data/UnitQuantity.1.0.0.md) &mdash; _A single unit quantity class representing a superclass of mutually comparable quantity kinds. The class may or may not represent a recognized quantity kind (i.e., it may logically be abstract).  Quantities of the same class will have the same quantity dimension.  However, quantities of the same dimension are not necessarily of the same class. The term "unit quantity class" is intended to have the same general  meaning as the term "kind of quantity" as defined by the  "International vocabulary of meteorology - Basic and general concepts and associated terms (VIM)" (JCGM 200:2008) https://www.bipm.org/utils/common/documents/jcgm/JCGM_200_2012.pdf._
 * [ValueChainStatusType.1.0.0](reference-data/ValueChainStatusType.1.0.0.md) &mdash; _Phase of the value chain where the custom stratigraphic column has been produced._
-* [VelocityAnalysisMethod.1.0.0](reference-data/VelocityAnalysisMethod.1.0.0.md) &mdash; _Type of algorithm used to derive velocities such as Stacking NMO, Tomography._
+* [VelocityAnalysisMethod.1.0.1](reference-data/VelocityAnalysisMethod.1.0.1.md) &mdash; _The process of selecting the optimal wave speed (velocity) to stack or migrate seismic traces._
 * [VelocityDirectionType.1.0.0](reference-data/VelocityDirectionType.1.0.0.md) &mdash; _Direction or orientation associated with the velocity model such as vertical, dip-azimuth._
 * [VelocityType.1.0.0](reference-data/VelocityType.1.0.0.md) &mdash; _Name describing the statistic represented by the velocity model such as RMS, Average, Interval, Instantaneous._
 * [VerticalMeasurementPath.1.0.1](reference-data/VerticalMeasurementPath.1.0.1.md) &mdash; _The type of distance of a point relative to a defined reference point._
@@ -574,6 +574,7 @@
 * [Wellbore.1.1.1](master-data/Wellbore.1.1.1.md) &mdash; _A hole in the ground extending from a point at the earth's surface to the maximum point of penetration._
 * [AdditiveType.1.0.0](reference-data/AdditiveType.1.0.0.md) &mdash; _Items added to cement slurry or cement spacers, washes and fluids_
 * [BitType.1.0.0](reference-data/BitType.1.0.0.md) &mdash; _The IADC list of Bit Types_
+* [ConventionalCoreType.1.0.0](reference-data/ConventionalCoreType.1.0.0.md) &mdash; _A reference value type for Conventional Cores._
 * [CoordinateReferenceSystem.1.0.0](reference-data/CoordinateReferenceSystem.1.0.0.md) &mdash; _Used to describe any kind of coordinate reference system. The type is identified by CoordinateReferenceSystemType (used by the system) and Kind facing the end-user. The Code is according to OSDU standard a string, the EPSG standard number is available via the CodeAsNumber property. Description carries EPSG's Remark. AttributionAuthority carries EPSG's DataSource. AliasNames carry the EPSG Alias contents._
 * [CoordinateTransformation.1.0.0](reference-data/CoordinateTransformation.1.0.0.md) &mdash; _Used to describe a coordinate operation between two geodetic CRSs. The type is identified by CoordinateTransformationType (used by the system) and Kind facing the end-user. The Code is according to OSDU standard a string, the EPSG standard number is available via the CodeAsNumber property. Description carries EPSG's Remark. AttributionAuthority carries EPSG's DataSource. AliasNames carry the EPSG Alias contents._
 * [LogCurveFamily.1.0.0](reference-data/LogCurveFamily.1.0.0.md) &mdash; _LogCurveFamily is the detailed Geological Physical Quantity Measured - such as neutron porosity_
@@ -586,6 +587,7 @@
 * [SeismicPickingType.1.0.0](reference-data/SeismicPickingType.1.0.0.md) &mdash; _Picking method used for horizons, faults, and other feature types, such as Primary seed pick (seed), Interpolated seed pick (int), Autotracked seed pick (aut), Mixed._
 * [SeismicProcessingStageType.1.0.0](reference-data/SeismicProcessingStageType.1.0.0.md) &mdash; _Describes what main process or workflow manipulated the data before arriving at its current state or that it is as acquired in the field, such as partial processing, migration, modeling result, synthetic model, inversion, phase rotation._
 * [SeismicWaveType.1.0.0](reference-data/SeismicWaveType.1.0.0.md) &mdash; _The observed wave mode type in this trace data set (P, Sv, etc)._
+* [VelocityAnalysisMethod.1.0.0](reference-data/VelocityAnalysisMethod.1.0.0.md) &mdash; _Type of algorithm used to derive velocities such as Stacking NMO, Tomography._
 * [VerticalMeasurementPath.1.0.0](reference-data/VerticalMeasurementPath.1.0.0.md) &mdash; _The type of vertical distance of a point in a well relative to a defined reference point._
 * [VerticalMeasurementType.1.0.0](reference-data/VerticalMeasurementType.1.0.0.md) &mdash; _The horizontal plane of reference for depth measurement in a well, where the measured value is zero._
 * [VerticalMeasurementType.1.0.1](reference-data/VerticalMeasurementType.1.0.1.md) &mdash; _The horizontal plane of reference for well depth and elevation measurements, where the measured value is zero._

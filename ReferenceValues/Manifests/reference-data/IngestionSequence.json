@@ -246,10 +246,10 @@
     "LastCommitDate": "2021-02-25T09:18:48-05:00"
   },
   {
-    "kind": "reference-data--ConventionalCoreType:1.0.0",
-    "Key": "ConventionalCoreType.1.0.0",
-    "FileName": "ReferenceValues/Manifests/reference-data/FIXED/ConventionalCoreType.1.0.0.json",
-    "LastCommitDate": "2022-05-19T15:16:22+02:00"
+    "kind": "reference-data--ConventionalCoreType:1.0.1",
+    "Key": "ConventionalCoreType.1.0.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/FIXED/ConventionalCoreType.1.0.1.json",
+    "LastCommitDate": "2023-01-07T16:11:21+00:00"
   },
   {
     "kind": "reference-data--UnitOfMeasure:1.0.0",
@@ -267,7 +267,7 @@
     "kind": "CRS_CT",
     "Key": "CRS_CT",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/CRS_CT.json",
-    "LastCommitDate": "2022-11-09T12:31:47+01:00"
+    "LastCommitDate": "2022-12-21T08:41:03+01:00"
   },
   {
     "kind": "reference-data--CorePreservationType:1.0.0",
@@ -1137,13 +1137,13 @@
     "kind": "reference-data--SchemaUpgradeSpecification:1.0.0",
     "Key": "SchemaUpgradeSpecification.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/SchemaUpgradeSpecification.1.0.0.json",
-    "LastCommitDate": "2022-11-24T10:13:51+01:00"
+    "LastCommitDate": "2023-01-08T11:57:31+00:00"
   },
   {
     "kind": "reference-data--SchemaUpgradeChain:1.0.0",
     "Key": "SchemaUpgradeChain.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/SchemaUpgradeChain.1.0.0.json",
-    "LastCommitDate": "2022-11-24T10:13:51+01:00"
+    "LastCommitDate": "2023-01-18T10:02:48+00:00"
   },
   {
     "kind": "reference-data--SectionType:1.0.0",
@@ -1434,10 +1434,10 @@
     "LastCommitDate": "2022-01-06T09:31:36+01:00"
   },
   {
-    "kind": "reference-data--VelocityAnalysisMethod:1.0.0",
-    "Key": "VelocityAnalysisMethod.1.0.0",
-    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/VelocityAnalysisMethod.1.0.0.json",
-    "LastCommitDate": "2021-02-25T09:18:48-05:00"
+    "kind": "reference-data--VelocityAnalysisMethod:1.0.1",
+    "Key": "VelocityAnalysisMethod.1.0.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/VelocityAnalysisMethod.1.0.1.json",
+    "LastCommitDate": "2023-01-06T11:58:03+00:00"
   },
   {
     "kind": "reference-data--VelocityDirectionType:1.0.0",
@@ -1599,6 +1599,6 @@
     "kind": "reference-data--ReferenceValueUpgradeLookUp:1.0.0",
     "Key": "ReferenceValueUpgradeLookUp.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/ReferenceValueUpgradeLookUp.1.0.0.json",
-    "LastCommitDate": "2022-11-15T15:44:00+01:00"
+    "LastCommitDate": "2023-01-08T11:57:31+00:00"
   }
 ]

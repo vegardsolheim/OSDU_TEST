@@ -8,6 +8,70 @@ Changes since: 2022-11-09
 
 # Reference Value Changes
 
+## CoordinateTransformation:1.1.0 (CRS_CT)
+
+The catalog has been updated to:
+
+```text
+IOGP Revision status as per last VersionHistory record:
+  IOGP VersionHistory Code: 315
+  IOGP VersionHistory Name: 10.081
+  IOGP VersionHistory Date: 2023-01-17T00:00:00
+  IOGP VersionHistory URL : https://apps.epsg.org/api/v1/VersionHistory/315
+```
+
+A detailed list of changes can be [found here](ChangesAfter-2022-11-09.md#osduwksreference-data-coordinatetransformation110). 
+
+## CoordinateReferenceSystem:1.1.0 (CRS_CT)
+
+Two BoundProjected coordinate reference systems have been found inadequate due to misaligned extents and removed:
+
+1. Code: `BoundProjected:EPSG::2596_EPSG::1807`, Name: "Pulkovo 1942 * BP-Aze Aioc95 / 3-degree Gauss-Kruger CM
+   63E [2596,1807]"
+2. Code: `BoundProjected:EPSG::2596_EPSG::1808`, Name: "Pulkovo 1942 * BP-Aze Aioc97 / 3-degree Gauss-Kruger CM
+   63E [2596,1808]"
+
+The two CRSs have not been deprecated. If deployed earlier and used, usage is not impacted. New deployments will not
+contain the two CRSs. If operators want to stay à jour with OSDU deployments, the two records need to be removed
+manually.
+
+Since the catalog manifests are updated, the opportunity is used to refresh the definitions with the [January 17, 2023,
+version](https://apps.epsg.org/api/v1/VersionHistory/315) of the EPSG registry. The version is:
+
+```text
+IOGP Revision status as per last VersionHistory record:
+  IOGP VersionHistory Code: 315
+  IOGP VersionHistory Name: 10.081
+  IOGP VersionHistory Date: 2023-01-17T00:00:00
+  IOGP VersionHistory URL : https://apps.epsg.org/api/v1/VersionHistory/315
+```
+A detailed list of changes can be [found here](ChangesAfter-2022-11-09.md#osduwksreference-data-coordinatereferencesystem110). 
+
+## ConventionalCoreType:1.0.1
+
+ConventionalCoreType is now under PPDM governance (FIXED OSDU governance mode). The schema is patched to carry PPDM's
+description text: _An interval of rock core extracted from the bottom of a wellbore._
+
+### Recommended ConventionalCoreType Values
+
+| `id`                                                           | Name               | Description                                                                                                                                                     | 
+|----------------------------------------------------------------|--------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| partition-id:reference-data--ConventionalCoreType:Conventional | Conventional core  | Standard or routine cylindrical continuous core.                                                                                                                |-|
+| partition-id:reference-data--ConventionalCoreType:FullClosure  | Full closure core  | This coring system for unconsolidated sediments has a special device to close the barrel before the assembly is lifted off the bottom of the hole.              |-|
+| partition-id:reference-data--ConventionalCoreType:Piston       | Piston core        | A heavily weighted core tube is dropped into the seabed; a piston inside the tube creates a vacuum that draws the unconsolidated sediment upward into the tube. |-|
+| partition-id:reference-data--ConventionalCoreType:Pressure     | Pressure core      | The coring system holds the core at the reservoir pressure, thus retaining all fluids in the core.                                                              |-|
+| partition-id:reference-data--ConventionalCoreType:RubberSleeve | Rubber sleeve core | The core barrel has an inner rubber sleeve to aid in recovering unconsolidated or highly fractured rock.                                                        |-|
+| partition-id:reference-data--ConventionalCoreType:Sponge       | Sponge core        | The core barrel has a sponge liner that traps the reservoir oil while allowing gas and water to escape.                                                         |-|
+| partition-id:reference-data--ConventionalCoreType:Unspecified  | Unspecified        | -                                                                                                                                                               |-|
+
+### Deprecated ConventionalCoreType Values
+
+| Deprecated `id`                                                    | Superseded by ìd`                                              | Superseded Name | Description                                                                                                                                                                                                       |
+|--------------------------------------------------------------------|----------------------------------------------------------------|-----------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| partition-id:reference-data--ConventionalCoreType:ConventionalCore | partition-id:reference-data--ConventionalCoreType:Conventional | Conventional    | DEPRECATED: Please use Code="Conventional" with Name="Conventional" instead. Standard or routine cylindrical continuous core, typically cut in 2.375-5.5 inch diameters, and in 6 or 9 metre core barrel lengths. |
+| partition-id:reference-data--ConventionalCoreType:DropCore         | partition-id:reference-data--ConventionalCoreType:Piston       | Piston          | DEPRECATED: Please use Code="Piston" with Name="Piston" instead. Shallow sediment cores typically collected for geo-technical reasons, for example, rig stability or rig leg penetration.                         |
+
+
 ## ExternalReferenceValueMapping:1.0.0 (New)
 
 This reference value list only contains examples - not to be taken seriously even as a starting point. The example
@@ -98,6 +162,35 @@ The reference value list was extended by one new code `Sequencestratigraphic`, s
 | partition-id:reference-data--StratigraphicRoleType:Magnetostratigraphic  | Magnetostratigraphic  | Organizations unified by similar magnetic characteristics which allow it to be differentiated from adjacent rock bodies                                                                                                                                                         | Unchanged |
 | partition-id:reference-data--StratigraphicRoleType:Seismicstratigraphic  | Seismicstratigraphic  | Organizations unified by similar seismic characteristics which allow it to be differentiated from adjacent rock bodies                                                                                                                                                          | Unchanged |
 | partition-id:reference-data--StratigraphicRoleType:Sequencestratigraphic | Sequencestratigraphic | Organizations that contain repetitive, genetically related strata that are bounded by key stratigraphic surfaces. These key surfaces can be surfaces of erosion or non-deposition (or their correlative conformities), Maximum Flooding Surfaces or Maximum Regressive Surfaces | **New**   |
+
+[Back to TOC](#TOC)
+
+---
+
+## VelocityAnalysisMethod:1.0.1
+
+This reference value list is now governed by PPDM (OPEN governance). The reference list's description has been patched 
+to: _The process of selecting the optimal wave speed (velocity) to stack or migrate seismic traces._
+
+### Recommended VelocityAnalysisMethod Values
+
+| `id`                                                                       | Name                    | Description                                                                                                                                                                                                                                                                                                                                            | 
+|----------------------------------------------------------------------------|-------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| partition-id:reference-data--VelocityAnalysisMethod:DiffractionTomography  | Diffraction tomography  | Velocity obtained by calculations assuming least-time travel paths according to Fermat’s principle rather than Snell’s law bending at cell boundaries.                                                                                                                                                                                                 | -           |
+| partition-id:reference-data--VelocityAnalysisMethod:FullWaveformInversion  | Full waveform inversion | Method involves iteratively minimising the difference between data that was acquired in a seismic survey and synthetic data that is generated from a wave simulator with an estimated (velocity) model of the subsurface.                                                                                                                              | -           |
+| partition-id:reference-data--VelocityAnalysisMethod:LayerBasedTomography   | Layer-based tomography  | Method divides the earth into layers, allowing for lateral variation of velocity within the layers, instead of subdivision into cells. Tomographic methods include the algebraic reconstruction technique (ART), the simultaneous reconstruction technique (SIRT), and Gauss Seidel methods (q.v.). See Ivansson (1986) and Lo and Inderwiesen (1994). | -           |
+| partition-id:reference-data--VelocityAnalysisMethod:NormalMoveout          | Normal moveout          | A method to adjust reflection arrival times to correct for the geophone-source distance (offset) using a NMO (Normal Moveout) constant velocity.                                                                                                                                                                                                       | -           |
+| partition-id:reference-data--VelocityAnalysisMethod:ReflectionTomography   | Reflection tomography   | A method for finding the velocity and/or reflectivity distribution from observations of reflection events at various locations and source-receiver offsets.                                                                                                                                                                                            | -           |
+| partition-id:reference-data--VelocityAnalysisMethod:Refraction             | Refraction              | Method using seismic refraction in order to obtain velocities of layers                                                                                                                                                                                                                                                                                | -           |
+| partition-id:reference-data--VelocityAnalysisMethod:Tomography             | Tomography              | The velocity distribution model divides the space into cells and then computes line integrals along ray paths through the cells.                                                                                                                                                                                                                       | -           |
+| partition-id:reference-data--VelocityAnalysisMethod:TransmissionTomography | Transmission tomography | Velocity obtained via borehole-to-borehole, surface-to-borehole, or surface-to-surface observations                                                                                                                                                                                                                                                    | -           |
+
+
+### Deprecated VelocityAnalysisMethod Value
+
+| Deprecated `id`                                         | Superseded by ìd`                                                 | Superseded Name | Description                                                                                                                                          |
+|---------------------------------------------------------|-------------------------------------------------------------------|-----------------|------------------------------------------------------------------------------------------------------------------------------------------------------|
+| partition-id:reference-data--VelocityAnalysisMethod:NMO | partition-id:reference-data--VelocityAnalysisMethod:NormalMoveout | NormalMoveout   | DEPRECATED: Please use Code="NormalMoveout" with Name="NormalMoveout" instead. Indicates that the velocity analysis method uses NMO (Normal Moveout) |
 
 [Back to TOC](#TOC)
 
