@@ -16,6 +16,10 @@ Patched schemas to adopt the PPDM description:
 1. Augmented schema for [ConnectedSourceDataJob:1.3.0](ConnectedSourceDataJob.1.2.0.md) including AbstractProjectActivity.
 2. Augmented schema for [ConnectedSourceRegistryEntry:1.2.0](ConnectedSourceRegistryEntry.1.1.0.md) including AbstractProjectActivity.
 
+## Well Delivery
+
+1. Augmented [WellActivity:1.1.0](WellActivity.1.0.0.md) with support for rig assignments.
+
 # Links
 
 * [Back to Migration Guides](../README.md)

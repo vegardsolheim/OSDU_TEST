@@ -269,9 +269,9 @@
                 "x-osdu-attribution-publication": "The OSDU Data Platform",
                 "x-osdu-attribution-revision": "evergreen"
               },
-              "Remarks": {
+              "Remark": {
                 "type": "string",
-                "title": "Remarks",
+                "title": "Remark",
                 "description": "Remarks related to this rig assignment",
                 "x-osdu-attribution-authority": "The Open Group",
                 "x-osdu-attribution-publication": "The OSDU Data Platform",

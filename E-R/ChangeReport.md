@@ -1124,3 +1124,6 @@ Changes to entity schemas:
        type of lighting conditions captured in the image.
     3. [`osdu:wks:reference-data--RockImageType:1.0.0`](./reference-data/RockImageType.1.0.0.md) The type of image taken
        of a rock sample. For example a photograph or CT image.
+4. **Well Activity (Well Execution)**
+    1. [osdu:wks-master-data--WellActivity:1.1.0](master-data/WellActivity.1.1.0.md) is extended by an array of 
+       RigAssignments. See also [migration notes](../Guides/MigrationGuides/M16/WellActivity.1.0.0.md).

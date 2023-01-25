@@ -9,11 +9,13 @@ A Well Activity is a operation performed on a well to accomplish a predetermined
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--WellActivity:1.1.0`
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
+* **Migration Guide (M16)** [`osdu:wks:master-data--WellActivity:1.0.0` &rarr; `osdu:wks:master-data--WellActivity:1.1.0`](../../Guides/MigrationGuides/M16/WellActivity.1.0.0.md)
 * Link to &rarr; Proposal workbook [WellActivity.1.1.0.xlsx](../../Proposals/master-data/WellActivity.1.1.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema WellActivity.1.1.0.json](../../Authoring/master-data/WellActivity.1.1.0.json)
 * Link to &rarr; [Generated Schema WellActivity.1.1.0.json](../../Generated/master-data/WellActivity.1.1.0.json)
 * Link to &rarr; [Community Schema Registration Resource WellActivity.1.1.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//master-data/WellActivity.1.1.0.json)
 * Link to &rarr; [Example Record WellActivity.1.1.0.json](../../Examples/master-data/WellActivity.1.1.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to worked examples in context &rarr; [Topic: Well Execution](../../Examples/WorkedExamples/WellExecution/README.md)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
@@ -244,7 +246,7 @@ A Well Activity is a operation performed on a well to accomplish a predetermined
 |data.RigAssignments[].RigID &rarr; [Rig](Rig.1.1.0.md)| |string|optional|Rig ID|A link to the Rig|<code>^[\w\-\.]+:master-data\-\-Rig:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Rig](Rig.1.1.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.RigAssignments[].StartDateTime| |string|optional|Start Date Time|The start time for this rig assignment to the well activity|(No pattern)|date-time|DateTime|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.RigAssignments[].EndDateTime| |string|optional|End Date Time|The end time for this rig assignment to the well activity|(No pattern)|date-time|DateTime|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.RigAssignments[].Remarks| |string|optional|Remarks|Remarks related to this rig assignment|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.RigAssignments[].Remark| |string|optional|Remark|Remarks related to this rig assignment|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
