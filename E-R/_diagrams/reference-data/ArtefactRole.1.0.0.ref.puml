@@ -63,6 +63,7 @@ ProcessedInSAR  →  Artefacts[].RoleID
 ReservoirCompartmentInterpretation  →  Artefacts[].RoleID
 RockFluidOrganizationInterpretation  →  Artefacts[].RoleID
 RockFluidUnitInterpretation  →  Artefacts[].RoleID
+RockImage  →  Artefacts[].RoleID
 RockSampleAnalysis  →  Artefacts[].RoleID
 SealedSurfaceFramework  →  Artefacts[].RoleID
 SeismicBinGrid  →  Artefacts[].RoleID

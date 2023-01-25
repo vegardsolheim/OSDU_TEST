@@ -59,6 +59,9 @@ RigID
 class "Well" <<master-data>> {
 RigID
 }
+class "WellActivity" <<master-data>> {
+RigAssignments[].RigID
+}
 class "WellActivityProgram" <<master-data>> {
 RigID
 }

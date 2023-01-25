@@ -232,6 +232,7 @@ GrainSizeClassification  →  NameAlias[].DefinitionOrganisationID
 GrainSizeClassificationScheme  →  NameAlias[].DefinitionOrganisationID
 HeaderKeyName  →  NameAlias[].DefinitionOrganisationID
 IjkCellFace  →  NameAlias[].DefinitionOrganisationID
+ImageLightingCondition  →  NameAlias[].DefinitionOrganisationID
 InSARApplication  →  NameAlias[].DefinitionOrganisationID
 InSARFrequencyBand  →  NameAlias[].DefinitionOrganisationID
 InSARImageMode  →  NameAlias[].DefinitionOrganisationID
@@ -328,6 +329,7 @@ RiskHierarchyLevel  →  NameAlias[].DefinitionOrganisationID
 RiskResponseStatus  →  NameAlias[].DefinitionOrganisationID
 RiskSubCategory  →  NameAlias[].DefinitionOrganisationID
 RiskType  →  NameAlias[].DefinitionOrganisationID
+RockImageType  →  NameAlias[].DefinitionOrganisationID
 RockSampleAnalysisType  →  NameAlias[].DefinitionOrganisationID
 RockSampleType  →  NameAlias[].DefinitionOrganisationID
 SEGY-HeaderMappingTemplate  →  NameAlias[].DefinitionOrganisationID
@@ -460,6 +462,7 @@ ProcessedInSAR  →  TechnicalAssurances[].Reviewers[].OrganisationID
 ReservoirCompartmentInterpretation  →  TechnicalAssurances[].Reviewers[].OrganisationID
 RockFluidOrganizationInterpretation  →  TechnicalAssurances[].Reviewers[].OrganisationID
 RockFluidUnitInterpretation  →  TechnicalAssurances[].Reviewers[].OrganisationID
+RockImage  →  TechnicalAssurances[].Reviewers[].OrganisationID
 RockSampleAnalysis  →  TechnicalAssurances[].Reviewers[].OrganisationID
 SealedSurfaceFramework  →  TechnicalAssurances[].Reviewers[].OrganisationID
 SeismicBinGrid  →  TechnicalAssurances[].Reviewers[].OrganisationID
@@ -547,6 +550,9 @@ class "PPFGDataset" <<work-product-component>> {
 ServiceCompanyID
 }
 class "ProcessedInSAR" <<work-product-component>> {
+ServiceCompanyID
+}
+class "RockImage" <<work-product-component>> {
 ServiceCompanyID
 }
 class "RockSampleAnalysis" <<work-product-component>> {

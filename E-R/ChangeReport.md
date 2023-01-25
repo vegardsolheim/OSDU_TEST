@@ -1086,14 +1086,22 @@ Detailed report of changes _after_ [2022-11-09](./_ChangeReports/ChangeReport-20
 Changes to entity schemas:
 
 1. **Reference Value Changes/Updates**
-    1. [`osdu:wks:reference-data--MarkerType:1.0.1`](./reference-data/Markertype.1.0.1.md): PPDM has taken over
+    1. [`osdu:wks:reference-data--ConventionalCoreType:1.0.1`](./reference-data/ConventionalCoreType.1.0.1.md): PPDM has taken over
+       governance for this reference value list. The description has been improved and a revised reference value list
+       has been published. Deprecation information is available
+       in [this migration note](../Guides/MigrationGuides/M16/ConventionalCoreType.1.0.0.md).
+    2. [`osdu:wks:reference-data--MarkerType:1.0.1`](./reference-data/Markertype.1.0.1.md): PPDM has taken over
        governance for this reference value list. The description has been improved and a revised reference value list
        has been published. Deprecation information is available
        in [this migration note](../Guides/MigrationGuides/M16/MarkerType.1.0.0.md).
-    2. [`osdu:wks:reference-data--VelocityAnalysisMethod:1.0.1`](./reference-data/VelocityAnalysisMethod.1.0.1.md): PPDM
+    3. [`osdu:wks:reference-data--VelocityAnalysisMethod:1.0.1`](./reference-data/VelocityAnalysisMethod.1.0.1.md): PPDM
        has taken over governance for this value list. The description has been improved and the reference value
        list revised. One value has been
        deprecated. [Details in the migration guide](../Guides/MigrationGuides/M16/VelocityAnalysisMethod.1.0.0.md).
+    4. CRS_CT, consisting of CoordinateTransformation and CoordinateReferenceSystem sub-catalogs have been updated to
+       IOGP version 10.081 dated
+       2023-01-17. [Details are listed here](../ReferenceValues/ChangeLogs/M16/ChangesAfter-2022-11-09.md). No schema 
+       changes, content changes only.
 2. **Connected Source/External Data Services**
     1. New [`osdu:wks:reference-data--ExternalReferenceValueMapping:1.0.0`](./reference-data/ExternalReferenceValueMapping.1.0.0.md)
        enabling re-usable reference value look-ups, scoped by [ExternalCatalogNamespace](./reference-data/ExternalCatalogNamespace.1.0.0.md),
@@ -1106,3 +1114,16 @@ Changes to entity schemas:
        includes now
        [AbstractProjectActivity:1.1.0](./abstract/AbstractProjectActivity.1.1.0.md) for dynamic extensions and 
        governance via ActivityTemplate, see [note](../Guides/MigrationGuides/M16/ConnectedSourceRegistryEntry.1.1.0.md). 
+3. **Rock Image**
+    1. New [`osdu:wks:work-product-component--RockImage:1.0.0`](./work-product-component/RockImage.1.0.0.md): An image
+       taken of a rock sample such as a core, sidewall core or thin section slide. An image could be a photograph, scan,
+       etc., representing a visual representation of the rock sample. <br>Worked examples
+       are [provided](../Examples/WorkedExamples/RockImage/README.md).<br>RockImage refers to the following new
+       reference-data types:
+    2. [`osdu:wks:reference-data--ImageLightingCondition:1.0.0`](./reference-data/ImageLightingCondition.1.0.0.md) The
+       type of lighting conditions captured in the image.
+    3. [`osdu:wks:reference-data--RockImageType:1.0.0`](./reference-data/RockImageType.1.0.0.md) The type of image taken
+       of a rock sample. For example a photograph or CT image.
+4. **Well Activity (Well Execution)**
+    1. [osdu:wks-master-data--WellActivity:1.1.0](master-data/WellActivity.1.1.0.md) is extended by an array of 
+       RigAssignments. See also [migration notes](../Guides/MigrationGuides/M16/WellActivity.1.0.0.md).

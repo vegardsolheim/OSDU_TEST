@@ -584,7 +584,7 @@ class ValidateInternalLinks(object):
     def __extract_outgoing_links(self, md_path: str, content: str):
         links = list(UsageGuide.INLINE_LINK_RE.findall(content))
         for key, value in links:
-            if not value.startswith('http'):  # internal link
+            if not value.startswith('http') and not value.startswith('s3://'):  # internal link
                 link_specs = self.outgoings.get(md_path, [])
                 link_specs.append((key, value))
                 self.outgoings[md_path] = link_specs

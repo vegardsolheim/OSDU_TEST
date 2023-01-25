@@ -8,6 +8,70 @@ Changes since: 2022-11-09
 
 # Reference Value Changes
 
+## CoordinateTransformation:1.1.0 (CRS_CT)
+
+The catalog has been updated to:
+
+```text
+IOGP Revision status as per last VersionHistory record:
+  IOGP VersionHistory Code: 315
+  IOGP VersionHistory Name: 10.081
+  IOGP VersionHistory Date: 2023-01-17T00:00:00
+  IOGP VersionHistory URL : https://apps.epsg.org/api/v1/VersionHistory/315
+```
+
+A detailed list of changes can be [found here](ChangesAfter-2022-11-09.md#osduwksreference-data-coordinatetransformation110). 
+
+## CoordinateReferenceSystem:1.1.0 (CRS_CT)
+
+Two BoundProjected coordinate reference systems have been found inadequate due to misaligned extents and removed:
+
+1. Code: `BoundProjected:EPSG::2596_EPSG::1807`, Name: "Pulkovo 1942 * BP-Aze Aioc95 / 3-degree Gauss-Kruger CM
+   63E [2596,1807]"
+2. Code: `BoundProjected:EPSG::2596_EPSG::1808`, Name: "Pulkovo 1942 * BP-Aze Aioc97 / 3-degree Gauss-Kruger CM
+   63E [2596,1808]"
+
+The two CRSs have not been deprecated. If deployed earlier and used, usage is not impacted. New deployments will not
+contain the two CRSs. If operators want to stay à jour with OSDU deployments, the two records need to be removed
+manually.
+
+Since the catalog manifests are updated, the opportunity is used to refresh the definitions with the [January 17, 2023,
+version](https://apps.epsg.org/api/v1/VersionHistory/315) of the EPSG registry. The version is:
+
+```text
+IOGP Revision status as per last VersionHistory record:
+  IOGP VersionHistory Code: 315
+  IOGP VersionHistory Name: 10.081
+  IOGP VersionHistory Date: 2023-01-17T00:00:00
+  IOGP VersionHistory URL : https://apps.epsg.org/api/v1/VersionHistory/315
+```
+A detailed list of changes can be [found here](ChangesAfter-2022-11-09.md#osduwksreference-data-coordinatereferencesystem110). 
+
+## ConventionalCoreType:1.0.1
+
+ConventionalCoreType is now under PPDM governance (FIXED OSDU governance mode). The schema is patched to carry PPDM's
+description text: _An interval of rock core extracted from the bottom of a wellbore._
+
+### Recommended ConventionalCoreType Values
+
+| `id`                                                           | Name               | Description                                                                                                                                                     | 
+|----------------------------------------------------------------|--------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| partition-id:reference-data--ConventionalCoreType:Conventional | Conventional core  | Standard or routine cylindrical continuous core.                                                                                                                |-|
+| partition-id:reference-data--ConventionalCoreType:FullClosure  | Full closure core  | This coring system for unconsolidated sediments has a special device to close the barrel before the assembly is lifted off the bottom of the hole.              |-|
+| partition-id:reference-data--ConventionalCoreType:Piston       | Piston core        | A heavily weighted core tube is dropped into the seabed; a piston inside the tube creates a vacuum that draws the unconsolidated sediment upward into the tube. |-|
+| partition-id:reference-data--ConventionalCoreType:Pressure     | Pressure core      | The coring system holds the core at the reservoir pressure, thus retaining all fluids in the core.                                                              |-|
+| partition-id:reference-data--ConventionalCoreType:RubberSleeve | Rubber sleeve core | The core barrel has an inner rubber sleeve to aid in recovering unconsolidated or highly fractured rock.                                                        |-|
+| partition-id:reference-data--ConventionalCoreType:Sponge       | Sponge core        | The core barrel has a sponge liner that traps the reservoir oil while allowing gas and water to escape.                                                         |-|
+| partition-id:reference-data--ConventionalCoreType:Unspecified  | Unspecified        | -                                                                                                                                                               |-|
+
+### Deprecated ConventionalCoreType Values
+
+| Deprecated `id`                                                    | Superseded by ìd`                                              | Superseded Name | Description                                                                                                                                                                                                       |
+|--------------------------------------------------------------------|----------------------------------------------------------------|-----------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| partition-id:reference-data--ConventionalCoreType:ConventionalCore | partition-id:reference-data--ConventionalCoreType:Conventional | Conventional    | DEPRECATED: Please use Code="Conventional" with Name="Conventional" instead. Standard or routine cylindrical continuous core, typically cut in 2.375-5.5 inch diameters, and in 6 or 9 metre core barrel lengths. |
+| partition-id:reference-data--ConventionalCoreType:DropCore         | partition-id:reference-data--ConventionalCoreType:Piston       | Piston          | DEPRECATED: Please use Code="Piston" with Name="Piston" instead. Shallow sediment cores typically collected for geo-technical reasons, for example, rig stability or rig leg penetration.                         |
+
+
 ## ExternalReferenceValueMapping:1.0.0 (New)
 
 This reference value list only contains examples - not to be taken seriously even as a starting point. The example
@@ -37,6 +101,18 @@ records only explain three ways of usage.
 | partition-id:reference-data--ExternalReferenceValueMapping:EDS.Global.Well                    | EDS.Global.Well                    | Mapping example for an entity type to FacilityType.                                                           |-|
 | partition-id:reference-data--ExternalReferenceValueMapping:EDS.Wellbore.Status.GAS-IDLE       | EDS.Wellbore.Status.GAS-IDLE       | Example for a complex mapping record from one source value to multiple property/value pairs.                  |-|
 
+
+[Back to TOC](#TOC)
+
+---
+
+## ImageLightingCondition:1.0.0
+
+A new LOCAL [reference list](../../../E-R/reference-data/ImageLightingCondition.1.0.0.md) in conjunction with 
+[RockImage](../../../E-R/work-product-component/RockImage.1.0.0.md).
+"The type of lighting conditions captured in the image."
+
+The Manifest is located [here](../../Manifests/reference-data/LOCAL/ImageLightingCondition.1.0.0.json).
 
 [Back to TOC](#TOC)
 
@@ -79,6 +155,18 @@ The description for code Regular2DGrid is corrected:
 | `id`                                                          | Name            | Description                                                                                                                                                                                                                                 |
 |---------------------------------------------------------------|-----------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | partition-id:reference-data--RepresentationType:Regular2DGrid | Regular 2D Grid | A 2D representation based on a regular lattice defined in the (typically projected) coordinate reference system associated to the entity. The lattice may be matching a SeismicBinGrid when used in the context of seismic interpretations. |
+
+[Back to TOC](#TOC)
+
+---
+
+## RockImageType:1.0.0
+
+A new OPEN [reference list](../../../E-R/reference-data/RockImageType.1.0.0.md) in conjunction with
+[RockImage](../../../E-R/work-product-component/RockImage.1.0.0.md). "The type of image taken
+of a rock sample. For example a photograph or CT image."
+
+The Manifest is located [here](../../Manifests/reference-data/OPEN/RockImageType.1.0.0.json).
 
 [Back to TOC](#TOC)
 

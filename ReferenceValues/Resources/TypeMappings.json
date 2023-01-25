@@ -59,6 +59,10 @@
     "AliasName": "PPDM List Name",
     "OSDU": "AgreementType"
   },
+  "Conventional Core Type": {
+    "AliasName": "PPDM List Name",
+    "OSDU": "ConventionalCoreType"
+  },
   "Data quality dimensions": {
     "AliasName": "PPDM Alias/Alternate Name",
     "OSDU": "DataRuleDimensionType"
@@ -171,6 +175,10 @@
     "AliasName": "PPDM Table Name",
     "OSDU": "QualitativeSpatialAccuracyType"
   },
+  "R_CORE_TYPE": {
+    "AliasName": "PPDM Table Name",
+    "OSDU": "ConventionalCoreType"
+  },
   "R_DIR_SRVY_COMPUTE": {
     "AliasName": "PPDM Table Name",
     "OSDU": "CalculationMethodType"
@@ -225,7 +233,7 @@
   },
   "R_WELL_STATUS": {
     "AliasName": "PPDM Table Name",
-    "OSDU": "WellboreTrajectoryType"
+    "OSDU": "PlayType"
   },
   "Reference North": {
     "AliasName": "PPDM List Name",

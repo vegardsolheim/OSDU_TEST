@@ -129,6 +129,7 @@ ProcessedInSAR  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 ReservoirCompartmentInterpretation  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 RockFluidOrganizationInterpretation  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 RockFluidUnitInterpretation  →  TechnicalAssurances[].TechnicalAssuranceTypeID
+RockImage  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 RockSampleAnalysis  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 SealedSurfaceFramework  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 SeismicBinGrid  →  TechnicalAssurances[].TechnicalAssuranceTypeID

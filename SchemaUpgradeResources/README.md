@@ -3,7 +3,7 @@
 List of [upgrade target `kind`s and their sources](SchemaUpgradeConfiguration.json).
 The table below is also organized by Target `kind`.The source `kind` is identified inside the configuration, followed by the JOLT upgrade configurations.
 
-There are 64 configurations defined.
+There are 66 configurations defined.
 
 | Target `kind` | Configuration State |
 |---|---|
@@ -29,11 +29,13 @@ There are 64 configurations defined.
 |[osdu:wks:master-data--StorageFacility:1.1.0](master-data/StorageFacility.1.1.0.json)|_Default_|
 |[osdu:wks:master-data--Well:1.1.0](master-data/Well.1.1.0.json)|_Default_|
 |[osdu:wks:master-data--Well:1.2.0](master-data/Well.1.2.0.json)|_Default_|
+|[osdu:wks:master-data--WellActivity:1.1.0](master-data/WellActivity.1.1.0.json)|_Default_|
 |[osdu:wks:master-data--Wellbore:1.1.0](master-data/Wellbore.1.1.0.json)|_Default_|
 |[osdu:wks:master-data--Wellbore:1.1.1](master-data/Wellbore.1.1.1.json)|_Default_|
 |[osdu:wks:master-data--Wellbore:1.2.0](master-data/Wellbore.1.2.0.json)|_Default_|
 |[osdu:wks:reference-data--AdditiveType:1.0.1](reference-data/AdditiveType.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--BitType:1.0.1](reference-data/BitType.1.0.1.json)|_Default_|
+|[osdu:wks:reference-data--ConventionalCoreType:1.0.1](reference-data/ConventionalCoreType.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--CoordinateReferenceSystem:1.1.0](reference-data/CoordinateReferenceSystem.1.1.0.json)|_Default_|
 |[osdu:wks:reference-data--CoordinateTransformation:1.1.0](reference-data/CoordinateTransformation.1.1.0.json)|_Default_|
 |[osdu:wks:reference-data--LogCurveFamily:1.1.0](reference-data/LogCurveFamily.1.1.0.json)|_Default_|

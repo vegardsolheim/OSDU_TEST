@@ -73,6 +73,7 @@ ProcessedInSAR  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 ReservoirCompartmentInterpretation  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 RockFluidOrganizationInterpretation  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 RockFluidUnitInterpretation  →  TechnicalAssurances[].Reviewers[].RoleTypeID
+RockImage  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 RockSampleAnalysis  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 SealedSurfaceFramework  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 SeismicBinGrid  →  TechnicalAssurances[].Reviewers[].RoleTypeID

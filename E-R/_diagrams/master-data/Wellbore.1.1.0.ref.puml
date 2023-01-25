@@ -132,6 +132,9 @@ class "PPFGDataset" <<work-product-component>> {
 OffsetWellboreIDs[]
 WellboreID
 }
+class "RockImage" <<work-product-component>> {
+WellboreID
+}
 class "RockSampleAnalysis" <<work-product-component>> {
 WellboreID
 }
