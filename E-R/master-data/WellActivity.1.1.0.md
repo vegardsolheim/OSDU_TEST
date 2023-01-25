@@ -4,10 +4,10 @@
 
 [[_TOC_]]
 
-# WellActivity [Status: Pending]
+# WellActivity [Status: Accepted]
 A Well Activity is a operation performed on a well to accomplish a predetermined objective. This may be as short as a few hours in duration, or may last several days, weeks or even months. It will have one or more associated daily Operations Reports, and may have other associated data as well.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--WellActivity:1.1.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Link to &rarr; Proposal workbook [WellActivity.1.1.0.xlsx](../../Proposals/master-data/WellActivity.1.1.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema WellActivity.1.1.0.json](../../Authoring/master-data/WellActivity.1.1.0.json)
@@ -240,13 +240,7 @@ A Well Activity is a operation performed on a well to accomplish a predetermined
 |data.StewardingCompany| |string|optional|Stewarding Company|Company or corporate division that is responsible for executing the work.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.StewardingCompanyTeam| |string|optional|Stewarding Company Team|Team within a company, or corporate division that is responsible for executing the work.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Customer| |string|optional|Customer|Individual, company, or corporate division that work is being executed on behalf of.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|_data.ActivityStatus[]_| |_object_|_optional_|_ActivityStatus_|_Workflow status for the state of the Well Activity_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_object (default)_|_(Not derived)_|_(No natural key)_|_(No example)_|
-|data.ActivityStatus[].ActivityStatus &rarr; [ActivityStatus](../reference-data/ActivityStatus.1.0.0.md)| |string|optional|Activity Status|Workflow status for the state of the Well Activity|<code>^[\w\-\.]+:reference-data\-\-ActivityStatus:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [ActivityStatus](../reference-data/ActivityStatus.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.ActivityStatus[].StatusReason| |string|optional|Status Reason|The reason that the status has changed|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.ActivityStatus[].StartDateTime| |string|optional|Start Date Time|Date and time that the reporting period started. A report period is commonly 24 hours.|(No pattern)|date-time|DateTime|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.ActivityStatus[].EndDateTime| |string|optional|End Date Time|Date and time that the reporting period ended. A report period is commonly 24 hours.|(No pattern)|date-time|DateTime|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.ActivityStatus[].Remarks| |string|optional|Remarks|Any additional comments regarding the status of the activity|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|_data.RigAssignments[]_| |_object_|_optional_|_RigAssignment_|_List of Rigs or Work Units performing the Well Activity Fragment Description: Association of a rig to a particular well and well activity._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_object (default)_|_(Not derived)_|_(No natural key)_|_(No example)_|
+|_data.RigAssignments[]_| |_object_|_optional_|_RigAssignment_|_List of Rigs or Work Units performing the Well Activity Fragment Description: Association of a rig to a particular well and well activity._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_flattened_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.RigAssignments[].RigID &rarr; [Rig](Rig.1.1.0.md)| |string|optional|Rig ID|A link to the Rig|<code>^[\w\-\.]+:master-data\-\-Rig:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Rig](Rig.1.1.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.RigAssignments[].StartDateTime| |string|optional|Start Date Time|The start time for this rig assignment to the well activity|(No pattern)|date-time|DateTime|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.RigAssignments[].EndDateTime| |string|optional|End Date Time|The end time for this rig assignment to the well activity|(No pattern)|date-time|DateTime|(No indexing hint)|(Not derived)|(No natural key)|(No example)|

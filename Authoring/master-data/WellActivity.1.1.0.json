@@ -1,5 +1,5 @@
 {
-  "x-osdu-review-status": "Pending",
+  "x-osdu-review-status": "Accepted",
   "$id": "https://schema.osdu.opengroup.org/json/master-data/WellActivity.1.1.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "WellActivity",
@@ -225,70 +225,13 @@
           "x-osdu-attribution-publication": "The OSDU Data Platform",
           "x-osdu-attribution-revision": "evergreen"
         },
-        "ActivityStatus": {
-          "type": "array",
-          "title": "Activity Status",
-          "description": "Workflow status for the state of the Well Activity",
-          "x-osdu-attribution-authority": "The Open Group",
-          "x-osdu-attribution-publication": "The OSDU Data Platform",
-          "x-osdu-attribution-revision": "evergreen",
-          "items": {
-            "type": "object",
-            "title": "ActivityStatus",
-            "description": "Workflow status for the state of the Well Activity",
-            "properties": {
-              "ActivityStatus": {
-                "type": "string",
-                "title": "Activity Status",
-                "description": "Workflow status for the state of the Well Activity",
-                "x-osdu-attribution-authority": "The Open Group",
-                "x-osdu-attribution-publication": "The OSDU Data Platform",
-                "x-osdu-attribution-revision": "evergreen",
-                "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-ActivityStatus:[\\w\\-\\.\\:\\%]+:[0-9]*$"
-              },
-              "StatusReason": {
-                "type": "string",
-                "title": "Status Reason",
-                "description": "The reason that the status has changed",
-                "x-osdu-attribution-authority": "The Open Group",
-                "x-osdu-attribution-publication": "The OSDU Data Platform",
-                "x-osdu-attribution-revision": "evergreen"
-              },
-              "StartDateTime": {
-                "type": "string",
-                "title": "Start Date Time",
-                "description": "Date and time that the reporting period started. A report period is commonly 24 hours.",
-                "format": "date-time",
-                "x-osdu-frame-of-reference": "DateTime",
-                "x-osdu-attribution-authority": "The Open Group",
-                "x-osdu-attribution-publication": "The OSDU Data Platform",
-                "x-osdu-attribution-revision": "evergreen"
-              },
-              "EndDateTime": {
-                "type": "string",
-                "title": "End Date Time",
-                "description": "Date and time that the reporting period ended. A report period is commonly 24 hours.",
-                "format": "date-time",
-                "x-osdu-frame-of-reference": "DateTime",
-                "x-osdu-attribution-authority": "The Open Group",
-                "x-osdu-attribution-publication": "The OSDU Data Platform",
-                "x-osdu-attribution-revision": "evergreen"
-              },
-              "Remarks": {
-                "type": "string",
-                "title": "Remarks",
-                "description": "Any additional comments regarding the status of the activity",
-                "x-osdu-attribution-authority": "The Open Group",
-                "x-osdu-attribution-publication": "The OSDU Data Platform",
-                "x-osdu-attribution-revision": "evergreen"
-              }
-            }
-          }
-        },
         "RigAssignments": {
           "type": "array",
           "title": "Rig Assignments",
           "description": "List of Rigs or Work Units performing the Well Activity",
+          "x-osdu-indexing": {
+            "type": "flattened"
+          },
           "x-osdu-attribution-authority": "The Open Group",
           "x-osdu-attribution-publication": "The OSDU Data Platform",
           "x-osdu-attribution-revision": "evergreen",

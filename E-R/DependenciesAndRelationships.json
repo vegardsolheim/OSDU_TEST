@@ -8058,13 +8058,6 @@
       },
       {
         "cardinality": "*",
-        "name": "ActivityStatus[].ActivityStatus",
-        "targetEntity": "ActivityStatus",
-        "targetGroup": "reference-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "*",
         "name": "RigAssignments[].RigID",
         "targetEntity": "Rig",
         "targetGroup": "master-data",

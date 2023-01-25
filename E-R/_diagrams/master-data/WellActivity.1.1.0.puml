@@ -72,8 +72,6 @@ class "Reference Data Relationships" <<reference-data>> {
 ==
 "data.ActivityStates[].ActivityStatusID" → ActivityStatus
 ==
-"data.ActivityStatus[].ActivityStatus" → ActivityStatus
-==
 "data.Contractors[].ContractorTypeID" → ContractorType
 ==
 "data.FundsAuthorizations[].CurrencyID" → Currency

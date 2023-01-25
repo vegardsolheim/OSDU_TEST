@@ -273,15 +273,6 @@
     "StewardingCompany": "Example Stewarding Company",
     "StewardingCompanyTeam": "Example Stewarding Company Team",
     "Customer": "Example Customer",
-    "ActivityStatus": [
-      {
-        "ActivityStatus": "namespace:reference-data--ActivityStatus:Planned:",
-        "StatusReason": "Example Status Reason",
-        "StartDateTime": "2020-02-13T09:13:15.55Z",
-        "EndDateTime": "2020-02-13T09:13:15.55Z",
-        "Remarks": "Example Remarks"
-      }
-    ],
     "RigAssignments": [
       {
         "RigID": "namespace:master-data--Rig:SomeUniqueRigID:",

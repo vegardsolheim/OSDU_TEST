@@ -773,8 +773,7 @@
     "data.Parameters[]": "nested",
     "data.Parameters[].Keys[]": "object",
     "data.ActivityStates[]": "flattened",
-    "data.ActivityStatus[]": "object",
-    "data.RigAssignments[]": "object"
+    "data.RigAssignments[]": "flattened"
   },
   "osdu:wks:master-data--WellActivityProgram:1.0.0": {
     "data.NameAliases[]": "nested",
