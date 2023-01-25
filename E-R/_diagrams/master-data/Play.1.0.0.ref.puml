@@ -112,6 +112,7 @@ ProcessedInSAR  →  GeoContexts[].PlayID
 ReservoirCompartmentInterpretation  →  GeoContexts[].PlayID
 RockFluidOrganizationInterpretation  →  GeoContexts[].PlayID
 RockFluidUnitInterpretation  →  GeoContexts[].PlayID
+RockImage  →  GeoContexts[].PlayID
 RockSampleAnalysis  →  GeoContexts[].PlayID
 SealedSurfaceFramework  →  GeoContexts[].PlayID
 SeismicBinGrid  →  GeoContexts[].PlayID

@@ -1124,6 +1124,9 @@
   "osdu:wks:reference-data--IjkCellFace:1.0.0": {
     "data.NameAlias[]": "nested"
   },
+  "osdu:wks:reference-data--ImageLightingCondition:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
   "osdu:wks:reference-data--InSARApplication:1.0.0": {
     "data.NameAlias[]": "nested"
   },
@@ -1426,6 +1429,9 @@
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--RiskType:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--RockImageType:1.0.0": {
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--RockSampleAnalysisType:1.0.0": {
@@ -2094,6 +2100,15 @@
     "data.LineageAssertions[]": "flattened"
   },
   "osdu:wks:work-product-component--RockFluidUnitInterpretation:1.0.0": {
+    "data.Artefacts[]": "flattened",
+    "data.TechnicalAssurances[]": "nested",
+    "data.TechnicalAssurances[].Reviewers[]": "object",
+    "data.TechnicalAssurances[].AcceptableUsage[]": "flattened",
+    "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened",
+    "data.GeoContexts[]": "nested",
+    "data.LineageAssertions[]": "flattened"
+  },
+  "osdu:wks:work-product-component--RockImage:1.0.0": {
     "data.Artefacts[]": "flattened",
     "data.TechnicalAssurances[]": "nested",
     "data.TechnicalAssurances[].Reviewers[]": "object",
