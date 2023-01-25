@@ -14,7 +14,7 @@ performed to:
 
 * Confirm strength of formation below the shoe to meet upcoming hole section well design
   requirements (assumption is that shoe will be the weakest point in new hole section)
-* Confirm the strength of the Cement Bond on the previous shoe i.e. no flow path or leak
+* Confirm the strength of the Cement Bond on the previous shoe, i.e., no flow path or leak
   outside the casing
 * Collect data on formation strength and in-situ stress for wellbore stability and lost
   circulation prediction purposes
