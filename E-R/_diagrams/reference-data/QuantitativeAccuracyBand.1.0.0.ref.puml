@@ -163,6 +163,8 @@ RockFluidOrganizationInterpretation  →  SpatialArea.QuantitativeAccuracyBandID
 RockFluidOrganizationInterpretation  →  SpatialPoint.QuantitativeAccuracyBandID
 RockFluidUnitInterpretation  →  SpatialArea.QuantitativeAccuracyBandID
 RockFluidUnitInterpretation  →  SpatialPoint.QuantitativeAccuracyBandID
+RockImage  →  SpatialArea.QuantitativeAccuracyBandID
+RockImage  →  SpatialPoint.QuantitativeAccuracyBandID
 RockSampleAnalysis  →  SpatialArea.QuantitativeAccuracyBandID
 RockSampleAnalysis  →  SpatialPoint.QuantitativeAccuracyBandID
 SealedSurfaceFramework  →  SpatialArea.QuantitativeAccuracyBandID
