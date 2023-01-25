@@ -106,6 +106,42 @@ records only explain three ways of usage.
 
 ---
 
+## FormationIntegrityTest
+
+The new work-product-component--FormationIntegrityTest comes with 5 new reference-data types and associated
+catalog/manifests:
+
+###  FormationIntegritySurfacePressureDataSource:1.0.0
+
+* [FormationIntegritySurfacePressureDataSource](../../../E-R/reference-data/FormationIntegritySurfacePressureDataSource.1.0.0.md) &mdash; _The measurement source for Formation Integrity Surface Pressure readings._
+* [Manifest](../../Manifests/reference-data/OPEN/FormationIntegrityPressureDataSource.1.0.0.json)
+
+### FormationIntegrityTestResult:1.0.0 
+
+* [FormationIntegrityTestResult:1.0.0](../../../E-R/reference-data/FormationIntegrityTestResult.1.0.0.md) &mdash; _The set of outcome types from a completed Formation Integrity Test._
+* [Manifest](../../Manifests/reference-data/OPEN/FormationIntegrityTestResult.1.0.0.json)
+
+### FormationIntegrityTestType:1.0.0
+
+* [FormationIntegrityTestType:1.0.0](../../../E-R/reference-data/FormationIntegrityTestType.1.0.0.md) &mdash; _The list of different types of Formation Integrity Tests that can be performed._
+* [Manifest](../../Manifests/reference-data/OPEN/FormationIntegrityTestType.1.0.0.json)
+
+### FormationPressureTestType:1.0.0
+
+* [FormationPressureTestType:1.0.0](../../../E-R/reference-data/FormationPressureTestType.1.0.0.md) &mdash; _FIT, LOT, XLOT etc. Proposed reference values: Formation Integrity Test, Leak Off Test, Extended Leak Off Test
+* [Manifest](../../Manifests/reference-data/OPEN/FormationPressureTestType.1.0.0.json)
+
+
+### MudBaseType:1.0.0
+
+* [MudBaseType:1.0.0](../../../E-R/reference-data/MudBaseType.1.0.0.md) &mdash; _The base fluid type of the Mud/Drilling Fluid in well at time of the Formation Integrity test._
+* [Manifest](../../Manifests/reference-data/OPEN/MudBaseType.1.0.0.json)
+
+
+[Back to TOC](#TOC)
+
+---
+
 ## ImageLightingCondition:1.0.0
 
 A new LOCAL [reference list](../../../E-R/reference-data/ImageLightingCondition.1.0.0.md) in conjunction with 
