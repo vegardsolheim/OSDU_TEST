@@ -195,16 +195,6 @@
         "HoleInclination",
         "HoleAzimuth"
       ]
-    },
-    {
-      "kind": "Unit",
-      "name": "euclid",
-      "unitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:Euc:",
-      "persistableReference": "",
-      "propertyNames": [
-        "VolumePressureResponses[].ChokeAOpenPercent",
-        "VolumePressureResponses[].ChokeBOpenPercent"
-      ]
     }
   ],
   "data": {
