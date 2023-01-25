@@ -48,6 +48,8 @@ measured when PWD is available, else downhole pressure is calculated using Surfa
 Mud Weight and TVD (interpolated using directional survey data from MD of the last casing
 shoe).
 
+The captured FIT/LOT data and interpreted results are used in offset well planning for planning 
+future wells and basin geomechanics analysis.
 
 [Back to TOC](#TOC)
 
