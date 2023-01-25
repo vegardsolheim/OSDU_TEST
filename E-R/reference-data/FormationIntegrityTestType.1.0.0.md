@@ -4,10 +4,10 @@
 
 [[_TOC_]]
 
-# FormationIntegrityTestType [Status: Pending]
+# FormationIntegrityTestType [Status: Accepted]
 The list of different types of Formation Integrity Tests that can be performed.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--FormationIntegrityTestType:1.0.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Link to &rarr; Proposal workbook [schema-FormationIntegrityTestType.1.0.0.xlsx](../../Proposals/reference-data/schema-FormationIntegrityTestType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)

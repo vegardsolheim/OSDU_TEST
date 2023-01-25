@@ -291,10 +291,10 @@
 |&rarr; [`osdu:wks:reference-data--FluidRheologicalModelType:1.0.0`](../reference-data/FluidRheologicalModelType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--FluidRole:1.0.0`](../reference-data/FluidRole.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--FluidType:1.0.0`](../reference-data/FluidType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
-|&rarr; [`osdu:wks:reference-data--FormationIntegrityPressureDataSource:1.0.0`](../reference-data/FormationIntegrityPressureDataSource.1.0.0.md)|**New schema**|DEVELOPMENT|-|
-|&rarr; [`osdu:wks:reference-data--FormationIntegritySurfacePressureDataSource:1.0.0`](../reference-data/FormationIntegritySurfacePressureDataSource.1.0.0.md)|**New schema**|DEVELOPMENT|-|
-|&rarr; [`osdu:wks:reference-data--FormationIntegrityTestResult:1.0.0`](../reference-data/FormationIntegrityTestResult.1.0.0.md)|**New schema**|DEVELOPMENT|-|
-|&rarr; [`osdu:wks:reference-data--FormationIntegrityTestType:1.0.0`](../reference-data/FormationIntegrityTestType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--FormationIntegrityPressureDataSource:1.0.0`](../reference-data/FormationIntegrityPressureDataSource.1.0.0.md)|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:reference-data--FormationIntegritySurfacePressureDataSource:1.0.0`](../reference-data/FormationIntegritySurfacePressureDataSource.1.0.0.md)|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:reference-data--FormationIntegrityTestResult:1.0.0`](../reference-data/FormationIntegrityTestResult.1.0.0.md)|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:reference-data--FormationIntegrityTestType:1.0.0`](../reference-data/FormationIntegrityTestType.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--FormationPressureTestType:1.0.0`](../reference-data/FormationPressureTestType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--GasReadingType:1.0.0`](../reference-data/GasReadingType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--GeoPoliticalEntityType:1.0.0`](../reference-data/GeoPoliticalEntityType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
@@ -334,7 +334,7 @@
 |&rarr; [`osdu:wks:reference-data--MarkerType:1.0.0`](../reference-data/MarkerType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--MarkerType:1.0.1`](../reference-data/MarkerType.1.0.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--MaterialType:1.0.0`](../reference-data/MaterialType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
-|&rarr; [`osdu:wks:reference-data--MudBaseType:1.0.0`](../reference-data/MudBaseType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--MudBaseType:1.0.0`](../reference-data/MudBaseType.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--MudClass:1.0.0`](../reference-data/MudClass.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--OAuth2FlowType:1.0.0`](../reference-data/OAuth2FlowType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--OSDUJsonExtensions:1.0.0`](../reference-data/OSDUJsonExtensions.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
@@ -531,7 +531,7 @@
 |&rarr; [`osdu:wks:work-product-component--FaultSystem:1.0.0`](../work-product-component/FaultSystem.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--FaultSystem:1.1.0`](../work-product-component/FaultSystem.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--FaultSystem:1.2.0`](../work-product-component/FaultSystem.1.2.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
-|&rarr; [`osdu:wks:work-product-component--FormationIntegrityTest:1.0.0`](../work-product-component/FormationIntegrityTest.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:work-product-component--FormationIntegrityTest:1.0.0`](../work-product-component/FormationIntegrityTest.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:work-product-component--GenericImage:1.0.0`](../work-product-component/GenericImage.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--GenericProperty:1.0.0`](../work-product-component/GenericProperty.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--GenericRepresentation:1.0.0`](../work-product-component/GenericRepresentation.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
@@ -620,11 +620,11 @@
 |&rarr; [`osdu:wks:master-data--ConnectedSourceDataJob:1.3.0`](../master-data/ConnectedSourceDataJob.1.3.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:master-data--ConnectedSourceRegistryEntry:1.2.0`](../master-data/ConnectedSourceRegistryEntry.1.2.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--ExternalReferenceValueMapping:1.0.0`](../reference-data/ExternalReferenceValueMapping.1.0.0.md)|**New schema**|PUBLISHED|-|
-|&rarr; [`osdu:wks:reference-data--FormationIntegrityPressureDataSource:1.0.0`](../reference-data/FormationIntegrityPressureDataSource.1.0.0.md)|**New schema**|DEVELOPMENT|-|
-|&rarr; [`osdu:wks:reference-data--FormationIntegritySurfacePressureDataSource:1.0.0`](../reference-data/FormationIntegritySurfacePressureDataSource.1.0.0.md)|**New schema**|DEVELOPMENT|-|
-|&rarr; [`osdu:wks:reference-data--FormationIntegrityTestResult:1.0.0`](../reference-data/FormationIntegrityTestResult.1.0.0.md)|**New schema**|DEVELOPMENT|-|
-|&rarr; [`osdu:wks:reference-data--FormationIntegrityTestType:1.0.0`](../reference-data/FormationIntegrityTestType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--FormationIntegrityPressureDataSource:1.0.0`](../reference-data/FormationIntegrityPressureDataSource.1.0.0.md)|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:reference-data--FormationIntegritySurfacePressureDataSource:1.0.0`](../reference-data/FormationIntegritySurfacePressureDataSource.1.0.0.md)|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:reference-data--FormationIntegrityTestResult:1.0.0`](../reference-data/FormationIntegrityTestResult.1.0.0.md)|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:reference-data--FormationIntegrityTestType:1.0.0`](../reference-data/FormationIntegrityTestType.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--MarkerType:1.0.1`](../reference-data/MarkerType.1.0.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
-|&rarr; [`osdu:wks:reference-data--MudBaseType:1.0.0`](../reference-data/MudBaseType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--MudBaseType:1.0.0`](../reference-data/MudBaseType.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--VelocityAnalysisMethod:1.0.1`](../reference-data/VelocityAnalysisMethod.1.0.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
-|&rarr; [`osdu:wks:work-product-component--FormationIntegrityTest:1.0.0`](../work-product-component/FormationIntegrityTest.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:work-product-component--FormationIntegrityTest:1.0.0`](../work-product-component/FormationIntegrityTest.1.0.0.md)|**New schema**|PUBLISHED|-|

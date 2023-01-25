@@ -4,10 +4,10 @@
 
 [[_TOC_]]
 
-# FormationIntegrityTestResult [Status: Pending]
+# FormationIntegrityTestResult [Status: Accepted]
 The set of outcome types from a completed Formation Integrity Test.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--FormationIntegrityTestResult:1.0.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Link to &rarr; Proposal workbook [schema-FormationIntegrityTestResult.1.0.0.xlsx](../../Proposals/reference-data/schema-FormationIntegrityTestResult.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
