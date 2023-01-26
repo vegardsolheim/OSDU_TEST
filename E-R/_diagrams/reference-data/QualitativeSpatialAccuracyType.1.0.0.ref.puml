@@ -117,6 +117,8 @@ FaultSystem  →  SpatialArea.QualitativeSpatialAccuracyTypeID
 FaultSystem  →  SpatialPoint.QualitativeSpatialAccuracyTypeID
 FluidBoundaryInterpretation  →  SpatialArea.QualitativeSpatialAccuracyTypeID
 FluidBoundaryInterpretation  →  SpatialPoint.QualitativeSpatialAccuracyTypeID
+FormationIntegrityTest  →  SpatialArea.QualitativeSpatialAccuracyTypeID
+FormationIntegrityTest  →  SpatialPoint.QualitativeSpatialAccuracyTypeID
 GenericImage  →  SpatialArea.QualitativeSpatialAccuracyTypeID
 GenericImage  →  SpatialPoint.QualitativeSpatialAccuracyTypeID
 GenericProperty  →  SpatialArea.QualitativeSpatialAccuracyTypeID

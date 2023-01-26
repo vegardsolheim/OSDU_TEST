@@ -117,6 +117,8 @@ FaultSystem  →  SpatialArea.SpatialGeometryTypeID
 FaultSystem  →  SpatialPoint.SpatialGeometryTypeID
 FluidBoundaryInterpretation  →  SpatialArea.SpatialGeometryTypeID
 FluidBoundaryInterpretation  →  SpatialPoint.SpatialGeometryTypeID
+FormationIntegrityTest  →  SpatialArea.SpatialGeometryTypeID
+FormationIntegrityTest  →  SpatialPoint.SpatialGeometryTypeID
 GenericImage  →  SpatialArea.SpatialGeometryTypeID
 GenericImage  →  SpatialPoint.SpatialGeometryTypeID
 GenericProperty  →  SpatialArea.SpatialGeometryTypeID

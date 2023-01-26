@@ -54,6 +54,8 @@ FaultSystem  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
 FaultSystem  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
 FluidBoundaryInterpretation  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
 FluidBoundaryInterpretation  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
+FormationIntegrityTest  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
+FormationIntegrityTest  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
 GenericImage  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
 GenericImage  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
 GenericProperty  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
