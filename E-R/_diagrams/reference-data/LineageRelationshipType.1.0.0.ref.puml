@@ -39,6 +39,7 @@ EarthModelInterpretation  →  LineageAssertions[].LineageRelationshipType
 FaultInterpretation  →  LineageAssertions[].LineageRelationshipType
 FaultSystem  →  LineageAssertions[].LineageRelationshipType
 FluidBoundaryInterpretation  →  LineageAssertions[].LineageRelationshipType
+FormationIntegrityTest  →  LineageAssertions[].LineageRelationshipType
 GenericImage  →  LineageAssertions[].LineageRelationshipType
 GenericProperty  →  LineageAssertions[].LineageRelationshipType
 GenericRepresentation  →  LineageAssertions[].LineageRelationshipType

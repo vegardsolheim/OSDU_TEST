@@ -89,6 +89,7 @@ EarthModelInterpretation  →  GeoContexts[].BasinID
 FaultInterpretation  →  GeoContexts[].BasinID
 FaultSystem  →  GeoContexts[].BasinID
 FluidBoundaryInterpretation  →  GeoContexts[].BasinID
+FormationIntegrityTest  →  GeoContexts[].BasinID
 GenericImage  →  GeoContexts[].BasinID
 GenericProperty  →  GeoContexts[].BasinID
 GenericRepresentation  →  GeoContexts[].BasinID

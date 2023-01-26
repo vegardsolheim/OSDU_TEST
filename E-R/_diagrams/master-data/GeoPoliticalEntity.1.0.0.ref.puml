@@ -89,6 +89,7 @@ EarthModelInterpretation  →  GeoContexts[].GeoPoliticalEntityID
 FaultInterpretation  →  GeoContexts[].GeoPoliticalEntityID
 FaultSystem  →  GeoContexts[].GeoPoliticalEntityID
 FluidBoundaryInterpretation  →  GeoContexts[].GeoPoliticalEntityID
+FormationIntegrityTest  →  GeoContexts[].GeoPoliticalEntityID
 GenericImage  →  GeoContexts[].GeoPoliticalEntityID
 GenericProperty  →  GeoContexts[].GeoPoliticalEntityID
 GenericRepresentation  →  GeoContexts[].GeoPoliticalEntityID

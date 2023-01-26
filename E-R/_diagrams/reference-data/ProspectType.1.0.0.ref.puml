@@ -89,6 +89,7 @@ EarthModelInterpretation  →  GeoContexts[].GeoTypeID
 FaultInterpretation  →  GeoContexts[].GeoTypeID
 FaultSystem  →  GeoContexts[].GeoTypeID
 FluidBoundaryInterpretation  →  GeoContexts[].GeoTypeID
+FormationIntegrityTest  →  GeoContexts[].GeoTypeID
 GenericImage  →  GeoContexts[].GeoTypeID
 GenericProperty  →  GeoContexts[].GeoTypeID
 GenericRepresentation  →  GeoContexts[].GeoTypeID

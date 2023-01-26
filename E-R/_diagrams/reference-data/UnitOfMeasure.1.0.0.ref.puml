@@ -45,6 +45,7 @@ Wellbore  →  FacilitySpecifications[].UnitOfMeasureID
 }
 abstract "AbstractFacilityVerticalMeasurement" <<abstract>> {
 Coring  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
+FormationIntegrityTest  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
 HoleSection  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
 IsolatedInterval  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
 PPFGDataset  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
@@ -145,6 +146,8 @@ FaultSystem  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
 FaultSystem  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
 FluidBoundaryInterpretation  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
 FluidBoundaryInterpretation  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
+FormationIntegrityTest  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
+FormationIntegrityTest  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
 GeoReferencedImage  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
 GeoReferencedImage  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
 ProcessedInSAR  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID

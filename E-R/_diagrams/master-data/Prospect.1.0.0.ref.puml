@@ -89,6 +89,7 @@ EarthModelInterpretation  →  GeoContexts[].ProspectID
 FaultInterpretation  →  GeoContexts[].ProspectID
 FaultSystem  →  GeoContexts[].ProspectID
 FluidBoundaryInterpretation  →  GeoContexts[].ProspectID
+FormationIntegrityTest  →  GeoContexts[].ProspectID
 GenericImage  →  GeoContexts[].ProspectID
 GenericProperty  →  GeoContexts[].ProspectID
 GenericRepresentation  →  GeoContexts[].ProspectID
