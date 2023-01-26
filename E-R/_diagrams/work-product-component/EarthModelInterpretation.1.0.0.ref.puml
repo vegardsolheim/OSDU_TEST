@@ -40,6 +40,7 @@ GenericRepresentation  →  InterpretationID
 GridConnectionSetRepresentation  →  InterpretationID
 IjkGridNumericalAquiferRepresentation  →  InterpretationID
 SealedSurfaceFramework  →  InterpretationID
+SealedVolumeFramework  →  InterpretationID
 SeismicFault  →  InterpretationID
 SeismicHorizon  →  InterpretationID
 SubRepresentation  →  InterpretationID
@@ -52,8 +53,8 @@ class "GridConnectionSetRepresentation" <<work-product-component>> {
 InterpretationIDs[]
 }
 }
-"Abstract" -->  "EarthModelInterpretation" 
-"WorkProductComponent" -->  "EarthModelInterpretation" 
+"Abstract" -->  "EarthModelInterpretation"
+"WorkProductComponent" -->  "EarthModelInterpretation"
 abstract "AbstractWPCGroupType" <<Abstraction>>
 "EarthModelInterpretation" -right-|>  "AbstractWPCGroupType"
 }

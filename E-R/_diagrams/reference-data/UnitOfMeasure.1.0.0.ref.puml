@@ -45,7 +45,6 @@ Wellbore  →  FacilitySpecifications[].UnitOfMeasureID
 }
 abstract "AbstractFacilityVerticalMeasurement" <<abstract>> {
 Coring  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
-FormationIntegrityTest  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
 HoleSection  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
 IsolatedInterval  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
 PPFGDataset  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
@@ -144,8 +143,8 @@ DataQuality  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
 DataQuality  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
 FaultSystem  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
 FaultSystem  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
-FormationIntegrityTest  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
-FormationIntegrityTest  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
+FluidBoundaryInterpretation  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
+FluidBoundaryInterpretation  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
 GeoReferencedImage  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
 GeoReferencedImage  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
 ProcessedInSAR  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
@@ -154,6 +153,8 @@ RockImage  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
 RockImage  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
 RockSampleAnalysis  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
 RockSampleAnalysis  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
+SealedVolumeFramework  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
+SealedVolumeFramework  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
 SeismicBinGrid  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
 SeismicBinGrid  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
 SeismicTraceData  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID

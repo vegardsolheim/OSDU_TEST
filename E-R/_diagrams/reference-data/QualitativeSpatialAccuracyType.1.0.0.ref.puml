@@ -115,8 +115,8 @@ FaultInterpretation  →  SpatialArea.QualitativeSpatialAccuracyTypeID
 FaultInterpretation  →  SpatialPoint.QualitativeSpatialAccuracyTypeID
 FaultSystem  →  SpatialArea.QualitativeSpatialAccuracyTypeID
 FaultSystem  →  SpatialPoint.QualitativeSpatialAccuracyTypeID
-FormationIntegrityTest  →  SpatialArea.QualitativeSpatialAccuracyTypeID
-FormationIntegrityTest  →  SpatialPoint.QualitativeSpatialAccuracyTypeID
+FluidBoundaryInterpretation  →  SpatialArea.QualitativeSpatialAccuracyTypeID
+FluidBoundaryInterpretation  →  SpatialPoint.QualitativeSpatialAccuracyTypeID
 GenericImage  →  SpatialArea.QualitativeSpatialAccuracyTypeID
 GenericImage  →  SpatialPoint.QualitativeSpatialAccuracyTypeID
 GenericProperty  →  SpatialArea.QualitativeSpatialAccuracyTypeID
@@ -171,6 +171,8 @@ RockSampleAnalysis  →  SpatialArea.QualitativeSpatialAccuracyTypeID
 RockSampleAnalysis  →  SpatialPoint.QualitativeSpatialAccuracyTypeID
 SealedSurfaceFramework  →  SpatialArea.QualitativeSpatialAccuracyTypeID
 SealedSurfaceFramework  →  SpatialPoint.QualitativeSpatialAccuracyTypeID
+SealedVolumeFramework  →  SpatialArea.QualitativeSpatialAccuracyTypeID
+SealedVolumeFramework  →  SpatialPoint.QualitativeSpatialAccuracyTypeID
 SeismicBinGrid  →  SpatialArea.QualitativeSpatialAccuracyTypeID
 SeismicBinGrid  →  SpatialPoint.QualitativeSpatialAccuracyTypeID
 SeismicFault  →  SpatialArea.QualitativeSpatialAccuracyTypeID

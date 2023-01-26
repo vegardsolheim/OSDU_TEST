@@ -104,7 +104,7 @@ Document  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 EarthModelInterpretation  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 FaultInterpretation  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 FaultSystem  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-FormationIntegrityTest  →  TechnicalAssurances[].TechnicalAssuranceTypeID
+FluidBoundaryInterpretation  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 GenericImage  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 GenericProperty  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 GenericRepresentation  →  TechnicalAssurances[].TechnicalAssuranceTypeID
@@ -132,6 +132,7 @@ RockFluidUnitInterpretation  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 RockImage  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 RockSampleAnalysis  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 SealedSurfaceFramework  →  TechnicalAssurances[].TechnicalAssuranceTypeID
+SealedVolumeFramework  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 SeismicBinGrid  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 SeismicFault  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 SeismicHorizon  →  TechnicalAssurances[].TechnicalAssuranceTypeID

@@ -44,6 +44,7 @@ GenericRepresentation  →  InterpretationID
 GridConnectionSetRepresentation  →  InterpretationID
 IjkGridNumericalAquiferRepresentation  →  InterpretationID
 SealedSurfaceFramework  →  InterpretationID
+SealedVolumeFramework  →  InterpretationID
 SeismicFault  →  InterpretationID
 SeismicHorizon  →  InterpretationID
 SubRepresentation  →  InterpretationID
@@ -62,8 +63,8 @@ class "VoidageGroupInterpretation" <<work-product-component>> {
 RockFluidOrganizationInterpretationIDs[]
 }
 }
-"Abstract" -->  "RockFluidOrganizationInterpretation" 
-"WorkProductComponent" -->  "RockFluidOrganizationInterpretation" 
+"Abstract" -->  "RockFluidOrganizationInterpretation"
+"WorkProductComponent" -->  "RockFluidOrganizationInterpretation"
 abstract "AbstractWPCGroupType" <<Abstraction>>
 "RockFluidOrganizationInterpretation" -right-|>  "AbstractWPCGroupType"
 }

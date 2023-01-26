@@ -52,8 +52,8 @@ FaultInterpretation  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPerson
 FaultInterpretation  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona
 FaultSystem  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
 FaultSystem  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona
-FormationIntegrityTest  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
-FormationIntegrityTest  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona
+FluidBoundaryInterpretation  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
+FluidBoundaryInterpretation  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona
 GenericImage  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
 GenericImage  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona
 GenericProperty  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
@@ -108,6 +108,8 @@ RockSampleAnalysis  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
 RockSampleAnalysis  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona
 SealedSurfaceFramework  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
 SealedSurfaceFramework  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona
+SealedVolumeFramework  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
+SealedVolumeFramework  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona
 SeismicBinGrid  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
 SeismicBinGrid  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona
 SeismicFault  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona

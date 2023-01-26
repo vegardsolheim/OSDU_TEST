@@ -38,7 +38,7 @@ Document  →  LineageAssertions[].LineageRelationshipType
 EarthModelInterpretation  →  LineageAssertions[].LineageRelationshipType
 FaultInterpretation  →  LineageAssertions[].LineageRelationshipType
 FaultSystem  →  LineageAssertions[].LineageRelationshipType
-FormationIntegrityTest  →  LineageAssertions[].LineageRelationshipType
+FluidBoundaryInterpretation  →  LineageAssertions[].LineageRelationshipType
 GenericImage  →  LineageAssertions[].LineageRelationshipType
 GenericProperty  →  LineageAssertions[].LineageRelationshipType
 GenericRepresentation  →  LineageAssertions[].LineageRelationshipType
@@ -66,6 +66,7 @@ RockFluidUnitInterpretation  →  LineageAssertions[].LineageRelationshipType
 RockImage  →  LineageAssertions[].LineageRelationshipType
 RockSampleAnalysis  →  LineageAssertions[].LineageRelationshipType
 SealedSurfaceFramework  →  LineageAssertions[].LineageRelationshipType
+SealedVolumeFramework  →  LineageAssertions[].LineageRelationshipType
 SeismicBinGrid  →  LineageAssertions[].LineageRelationshipType
 SeismicFault  →  LineageAssertions[].LineageRelationshipType
 SeismicHorizon  →  LineageAssertions[].LineageRelationshipType

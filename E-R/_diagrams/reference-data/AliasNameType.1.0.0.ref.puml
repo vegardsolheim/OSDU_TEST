@@ -163,6 +163,7 @@ FacilityStateType  →  NameAlias[].AliasNameTypeID
 FacilityType  →  NameAlias[].AliasNameTypeID
 FaultThrowType  →  NameAlias[].AliasNameTypeID
 FeatureType  →  NameAlias[].AliasNameTypeID
+FluidContactType  →  NameAlias[].AliasNameTypeID
 FluidPhaseType  →  NameAlias[].AliasNameTypeID
 FluidPropertyFacetName  →  NameAlias[].AliasNameTypeID
 FluidPropertyName  →  NameAlias[].AliasNameTypeID

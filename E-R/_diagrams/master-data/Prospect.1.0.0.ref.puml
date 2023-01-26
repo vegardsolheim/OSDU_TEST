@@ -88,7 +88,7 @@ Document  →  GeoContexts[].ProspectID
 EarthModelInterpretation  →  GeoContexts[].ProspectID
 FaultInterpretation  →  GeoContexts[].ProspectID
 FaultSystem  →  GeoContexts[].ProspectID
-FormationIntegrityTest  →  GeoContexts[].ProspectID
+FluidBoundaryInterpretation  →  GeoContexts[].ProspectID
 GenericImage  →  GeoContexts[].ProspectID
 GenericProperty  →  GeoContexts[].ProspectID
 GenericRepresentation  →  GeoContexts[].ProspectID
@@ -116,6 +116,7 @@ RockFluidUnitInterpretation  →  GeoContexts[].ProspectID
 RockImage  →  GeoContexts[].ProspectID
 RockSampleAnalysis  →  GeoContexts[].ProspectID
 SealedSurfaceFramework  →  GeoContexts[].ProspectID
+SealedVolumeFramework  →  GeoContexts[].ProspectID
 SeismicBinGrid  →  GeoContexts[].ProspectID
 SeismicFault  →  GeoContexts[].ProspectID
 SeismicHorizon  →  GeoContexts[].ProspectID

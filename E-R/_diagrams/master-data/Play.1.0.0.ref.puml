@@ -88,7 +88,7 @@ Document  →  GeoContexts[].PlayID
 EarthModelInterpretation  →  GeoContexts[].PlayID
 FaultInterpretation  →  GeoContexts[].PlayID
 FaultSystem  →  GeoContexts[].PlayID
-FormationIntegrityTest  →  GeoContexts[].PlayID
+FluidBoundaryInterpretation  →  GeoContexts[].PlayID
 GenericImage  →  GeoContexts[].PlayID
 GenericProperty  →  GeoContexts[].PlayID
 GenericRepresentation  →  GeoContexts[].PlayID
@@ -116,6 +116,7 @@ RockFluidUnitInterpretation  →  GeoContexts[].PlayID
 RockImage  →  GeoContexts[].PlayID
 RockSampleAnalysis  →  GeoContexts[].PlayID
 SealedSurfaceFramework  →  GeoContexts[].PlayID
+SealedVolumeFramework  →  GeoContexts[].PlayID
 SeismicBinGrid  →  GeoContexts[].PlayID
 SeismicFault  →  GeoContexts[].PlayID
 SeismicHorizon  →  GeoContexts[].PlayID

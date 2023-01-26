@@ -40,6 +40,7 @@ GenericRepresentation  →  InterpretationID
 GridConnectionSetRepresentation  →  InterpretationID
 IjkGridNumericalAquiferRepresentation  →  InterpretationID
 SealedSurfaceFramework  →  InterpretationID
+SealedVolumeFramework  →  InterpretationID
 SeismicFault  →  InterpretationID
 SeismicHorizon  →  InterpretationID
 SubRepresentation  →  InterpretationID
@@ -64,8 +65,8 @@ class "WellboreIntervalSet" <<work-product-component>> {
 Intervals[].GeologicUnitInterpretationIDs[]
 }
 }
-"Abstract" -->  "RockFluidUnitInterpretation" 
-"WorkProductComponent" -->  "RockFluidUnitInterpretation" 
+"Abstract" -->  "RockFluidUnitInterpretation"
+"WorkProductComponent" -->  "RockFluidUnitInterpretation"
 abstract "AbstractWPCGroupType" <<Abstraction>>
 "RockFluidUnitInterpretation" -right-|>  "AbstractWPCGroupType"
 }

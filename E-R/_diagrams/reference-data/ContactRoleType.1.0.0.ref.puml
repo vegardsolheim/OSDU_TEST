@@ -48,7 +48,7 @@ Document  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 EarthModelInterpretation  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 FaultInterpretation  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 FaultSystem  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-FormationIntegrityTest  →  TechnicalAssurances[].Reviewers[].RoleTypeID
+FluidBoundaryInterpretation  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 GenericImage  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 GenericProperty  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 GenericRepresentation  →  TechnicalAssurances[].Reviewers[].RoleTypeID
@@ -76,6 +76,7 @@ RockFluidUnitInterpretation  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 RockImage  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 RockSampleAnalysis  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 SealedSurfaceFramework  →  TechnicalAssurances[].Reviewers[].RoleTypeID
+SealedVolumeFramework  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 SeismicBinGrid  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 SeismicFault  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 SeismicHorizon  →  TechnicalAssurances[].Reviewers[].RoleTypeID

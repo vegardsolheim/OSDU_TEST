@@ -106,6 +106,22 @@ records only explain three ways of usage.
 
 ---
 
+## FluidContactType:1.0.0
+
+A new FIXED (RESQML informed) reference value list used by [work-product-component--FluidBoundaryInterpretation:1.0.0](../../../E-R/work-product-component/FluidBoundaryInterpretation.1.0.0.md).
+
+| `id`                                                           | Name               | Description                                 |
+|----------------------------------------------------------------|--------------------|---------------------------------------------|
+| partition-id:reference-data--FluidContactType:FreeWaterContact | Free Water Contact | Water, lower level.                         |-|
+| partition-id:reference-data--FluidContactType:GasOilContact    | Gas Oil Contact    | The separation level between gas and oil.   |-|
+| partition-id:reference-data--FluidContactType:GasWaterContact  | Gas Water Contact  | The separation level between water and gas. |-|
+| partition-id:reference-data--FluidContactType:Seal             | Seal               | The sealing level.                          |-|
+| partition-id:reference-data--FluidContactType:WaterOilContact  | Water Oil Contact  | The separation level between water and oil. |-|
+
+[Back to TOC](#TOC)
+
+---
+
 ## FormationIntegrityTest
 
 The new work-product-component--FormationIntegrityTest comes with 5 new reference-data types and associated

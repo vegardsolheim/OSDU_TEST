@@ -40,6 +40,7 @@ GenericRepresentation  →  InterpretationID
 GridConnectionSetRepresentation  →  InterpretationID
 IjkGridNumericalAquiferRepresentation  →  InterpretationID
 SealedSurfaceFramework  →  InterpretationID
+SealedVolumeFramework  →  InterpretationID
 SeismicFault  →  InterpretationID
 SeismicHorizon  →  InterpretationID
 SubRepresentation  →  InterpretationID
@@ -52,8 +53,8 @@ class "IjkGridNumericalAquiferRepresentation" <<work-product-component>> {
 InterpretationID
 }
 }
-"Abstract" -->  "AquiferInterpretation" 
-"WorkProductComponent" -->  "AquiferInterpretation" 
+"Abstract" -->  "AquiferInterpretation"
+"WorkProductComponent" -->  "AquiferInterpretation"
 abstract "AbstractWPCGroupType" <<Abstraction>>
 "AquiferInterpretation" -right-|>  "AbstractWPCGroupType"
 }
