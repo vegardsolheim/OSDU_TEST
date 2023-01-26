@@ -1,6 +1,6 @@
 {
   "id": "partition-id:master-data--WellActivity:00532723-0d16-55cb-964e-cb9b6254e840",
-  "kind": "osdu:wks:master-data--WellActivity:1.0.0",
+  "kind": "osdu:wks:master-data--WellActivity:1.1.0",
   "version": 1562066009929332,
   "acl": {
     "owners": [
@@ -231,6 +231,28 @@
     "StewardingCompany": "DC",
     "StewardingCompanyTeam": "KMM",
     "Customer": "DC",
+    "ActivityStates": [
+      {
+        "EffectiveDateTime": "2022-01-22T06:00:00.00Z",
+        "TerminationDateTime": "2020-02-13T09:13:30.00Z",
+        "ActivityStatusID": "namespace:reference-data--ActivityStatus:InProgress:",
+        "Remark": "Tubing repair work ongoing"
+      },
+      {
+        "EffectiveDateTime": "2020-02-13T09:13:30.00Z",
+        "TerminationDateTime": "2020-02-13T09:13:30.00Z",
+        "ActivityStatusID": "namespace:reference-data--ActivityStatus:Completed:",
+        "Remark": "Tubing repair completed"
+      }
+    ],
+    "RigAssignments": [
+      {
+        "RigID": "partition-id:master-data--Rig:R-5394485a-a20b-49ae-bfe1-4220c5b694aa:",
+        "StartDateTime": "2022-01-19T06:00:00.00Z",
+        "EndDateTime": "2020-02-15T15:00:00.00Z",
+        "Remark": "Tubing repair rig deployment"
+      }
+    ],
     "ExtensionProperties": {}
   }
 }

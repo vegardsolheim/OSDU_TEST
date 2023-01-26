@@ -119,6 +119,7 @@ Properties shared with all master-data schema instances.
 | Included by | [Well.1.1.0](../master-data/Well.1.1.0.md) | allOf | one |  |
 | Included by | [Well.1.2.0](../master-data/Well.1.2.0.md) | allOf | one |  |
 | Included by | [WellActivity.1.0.0](../master-data/WellActivity.1.0.0.md) | allOf | one |  |
+| Included by | [WellActivity.1.1.0](../master-data/WellActivity.1.1.0.md) | allOf | one |  |
 | Included by | [Wellbore.1.1.0](../master-data/Wellbore.1.1.0.md) | allOf | one |  |
 | Included by | [Wellbore.1.1.1](../master-data/Wellbore.1.1.1.md) | allOf | one |  |
 | Included by | [Wellbore.1.2.0](../master-data/Wellbore.1.2.0.md) | allOf | one |  |

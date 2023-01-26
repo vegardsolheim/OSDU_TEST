@@ -58,6 +58,9 @@ RigID
 class "Well" <<master-data>> {
 RigID
 }
+class "WellActivity" <<master-data>> {
+RigAssignments[].RigID
+}
 class "WellActivityProgram" <<master-data>> {
 RigID
 }
@@ -65,8 +68,8 @@ class "Wellbore" <<master-data>> {
 RigID
 }
 }
-"Abstract" -->  "Rig" 
-"MasterData" -->  "Rig" 
+"Abstract" -->  "Rig"
+"MasterData" -->  "Rig"
 abstract "AbstractMaster" <<Abstraction>>
 "Rig" -right-|>  "AbstractMaster"
 }

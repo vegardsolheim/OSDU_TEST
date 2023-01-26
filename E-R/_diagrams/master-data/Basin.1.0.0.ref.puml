@@ -112,6 +112,7 @@ ProcessedInSAR  →  GeoContexts[].BasinID
 ReservoirCompartmentInterpretation  →  GeoContexts[].BasinID
 RockFluidOrganizationInterpretation  →  GeoContexts[].BasinID
 RockFluidUnitInterpretation  →  GeoContexts[].BasinID
+RockImage  →  GeoContexts[].BasinID
 RockSampleAnalysis  →  GeoContexts[].BasinID
 SealedSurfaceFramework  →  GeoContexts[].BasinID
 SeismicBinGrid  →  GeoContexts[].BasinID

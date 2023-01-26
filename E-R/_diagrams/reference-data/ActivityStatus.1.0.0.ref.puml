@@ -42,7 +42,7 @@ Activity  →  ActivityStates[].ActivityStatusID
 Activity  →  LastActivityState.ActivityStatusID
 }
 }
-"Abstract" -->  "ActivityStatus" 
+"Abstract" -->  "ActivityStatus"
 abstract "AbstractReferenceType" <<Abstraction>>
 "ActivityStatus" -right-|>  "AbstractReferenceType"
 }
