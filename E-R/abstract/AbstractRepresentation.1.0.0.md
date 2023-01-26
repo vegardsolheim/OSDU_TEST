@@ -72,6 +72,7 @@ The group of properties shared by all different kinds of representations.
 | Included by | [GridConnectionSetRepresentation.1.0.0](../work-product-component/GridConnectionSetRepresentation.1.0.0.md) | allOf | one |  |
 | Included by | [IjkGridNumericalAquiferRepresentation.1.0.0](../work-product-component/IjkGridNumericalAquiferRepresentation.1.0.0.md) | allOf | one |  |
 | Included by | [SealedSurfaceFramework.1.0.0](../work-product-component/SealedSurfaceFramework.1.0.0.md) | allOf | one |  |
+| Included by | [SealedVolumeFramework.1.0.0](../work-product-component/SealedVolumeFramework.1.0.0.md) | allOf | one |  |
 | Included by | [SeismicFault.1.0.0](../work-product-component/SeismicFault.1.0.0.md) | allOf | one |  |
 | Included by | [SeismicHorizon.1.1.0](../work-product-component/SeismicHorizon.1.1.0.md) | allOf | one |  |
 | Included by | [SubRepresentation.1.0.0](../work-product-component/SubRepresentation.1.0.0.md) | allOf | one |  |

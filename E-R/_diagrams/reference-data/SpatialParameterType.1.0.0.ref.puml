@@ -115,6 +115,10 @@ FaultInterpretation  →  SpatialArea.SpatialParameterTypeID
 FaultInterpretation  →  SpatialPoint.SpatialParameterTypeID
 FaultSystem  →  SpatialArea.SpatialParameterTypeID
 FaultSystem  →  SpatialPoint.SpatialParameterTypeID
+FluidBoundaryInterpretation  →  SpatialArea.SpatialParameterTypeID
+FluidBoundaryInterpretation  →  SpatialPoint.SpatialParameterTypeID
+FormationIntegrityTest  →  SpatialArea.SpatialParameterTypeID
+FormationIntegrityTest  →  SpatialPoint.SpatialParameterTypeID
 GenericImage  →  SpatialArea.SpatialParameterTypeID
 GenericImage  →  SpatialPoint.SpatialParameterTypeID
 GenericProperty  →  SpatialArea.SpatialParameterTypeID
@@ -169,6 +173,8 @@ RockSampleAnalysis  →  SpatialArea.SpatialParameterTypeID
 RockSampleAnalysis  →  SpatialPoint.SpatialParameterTypeID
 SealedSurfaceFramework  →  SpatialArea.SpatialParameterTypeID
 SealedSurfaceFramework  →  SpatialPoint.SpatialParameterTypeID
+SealedVolumeFramework  →  SpatialArea.SpatialParameterTypeID
+SealedVolumeFramework  →  SpatialPoint.SpatialParameterTypeID
 SeismicBinGrid  →  SpatialArea.SpatialParameterTypeID
 SeismicBinGrid  →  SpatialPoint.SpatialParameterTypeID
 SeismicFault  →  SpatialArea.SpatialParameterTypeID
@@ -217,7 +223,7 @@ WellboreTrajectory  →  SpatialArea.SpatialParameterTypeID
 WellboreTrajectory  →  SpatialPoint.SpatialParameterTypeID
 }
 }
-"Abstract" -->  "SpatialParameterType" 
+"Abstract" -->  "SpatialParameterType"
 abstract "AbstractReferenceType" <<Abstraction>>
 "SpatialParameterType" -right-|>  "AbstractReferenceType"
 }

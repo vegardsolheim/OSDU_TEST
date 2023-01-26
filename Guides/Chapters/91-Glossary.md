@@ -613,7 +613,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Facility"></a>
 * **Facility**<br>
   (OSDU) In current OSDU definitions Well, Wellbore and Rig are "facilities". Surface facilities like, e.g., compressors, pumps, pipelines, are currently not modelled.<br>
-    &rarr; _OSDU types/schemas:_ [AbstractFacility](../../E-R/abstract/AbstractFacility.1.1.0.md), [master-data--Rig](../../E-R/master-data/Rig.1.1.0.md), [master-data--Well](../../E-R/master-data/Well.1.2.0.md), [master-data--Wellbore](../../E-R/master-data/Wellbore.1.2.0.md)
+    &rarr; _OSDU types/schemas:_ [AbstractFacility](../../E-R/abstract/AbstractFacility.1.1.0.md), [master-data--Rig](../../E-R/master-data/Rig.1.1.0.md), [master-data--Well](../../E-R/master-data/Well.1.2.0.md), [master-data--Wellbore](../../E-R/master-data/Wellbore.1.3.0.md)
 <a name="Facility-Event-Type"></a>
 * **Facility Event Type**<br>
   (OSDU entity type **FacilityEventType** in group-type reference-data) Description: _Used to describe the type of facility events._<br>
@@ -721,6 +721,18 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **File WITSML**<br>
   (OSDU entity type **File.WITSML** in group-type dataset) Description: _Schema describing a WITSML file resource._<br>
     &rarr; _OSDU types/schemas:_ [dataset--File.WITSML](../../E-R/dataset/File.WITSML.1.0.0.md)
+<a name="FIT"></a>
+* **FIT**<br>
+  (OSDU FormationIntegrityTest) Abbreviation for Formation Integrity Test<br>
+    &rarr; _OSDU types/schemas:_ [work-product-component--FormationIntegrityTest](../../E-R/work-product-component/FormationIntegrityTest.1.0.0.md)
+<a name="Fluid-Boundary-Interpretation"></a>
+* **Fluid Boundary Interpretation**<br>
+  (OSDU entity type **FluidBoundaryInterpretation** in group-type work-product-component) Description: _FluidBoundary information  associated to Fluid boundary-related objects  (planes, triangulated surfaces)_<br>
+    &rarr; _OSDU types/schemas:_ [work-product-component--FluidBoundaryInterpretation](../../E-R/work-product-component/FluidBoundaryInterpretation.1.0.0.md)
+<a name="Fluid-Contact-Type"></a>
+* **Fluid Contact Type**<br>
+  (OSDU entity type **FluidContactType** in group-type reference-data) Description: _Describes the kind of contact of this boundary._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--FluidContactType](../../E-R/reference-data/FluidContactType.1.0.0.md)
 <a name="Fluid-Phase-Type"></a>
 * **Fluid Phase Type**<br>
   (OSDU entity type **FluidPhaseType** in group-type reference-data) Description: _The fluid phase present in a geological unit's pore space. Examples: aquifer, gas cap, oil column, etc._<br>
@@ -776,6 +788,26 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Format"></a>
 * **Format**<br>
   (PPDM) Format is used to describe how data is organized in digital form. Many formats are defined by standards organizations. Understanding the format helps the user manage and deploy data appropriately.
+<a name="Formation-Integrity-Pressure-Data-Source"></a>
+* **Formation Integrity Pressure Data Source**<br>
+  (OSDU entity type **FormationIntegrityPressureDataSource** in group-type reference-data) Description: _The data source location of the measured values acquired during a Formation Integrity Test._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--FormationIntegrityPressureDataSource](../../E-R/reference-data/FormationIntegrityPressureDataSource.1.0.0.md)
+<a name="Formation-Integrity-Surface-Pressure-Data-Source"></a>
+* **Formation Integrity Surface Pressure Data Source**<br>
+  (OSDU entity type **FormationIntegritySurfacePressureDataSource** in group-type reference-data) Description: _The measurement source for Formation Integrity Surface Pressure readings._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--FormationIntegritySurfacePressureDataSource](../../E-R/reference-data/FormationIntegritySurfacePressureDataSource.1.0.0.md)
+<a name="Formation-Integrity-Test"></a>
+* **Formation Integrity Test**<br>
+  (OSDU entity type **FormationIntegrityTest** in group-type work-product-component) Description: _A downhole pressure test performed in open hole to measure formation strength._<br>
+    &rarr; _OSDU types/schemas:_ [work-product-component--FormationIntegrityTest](../../E-R/work-product-component/FormationIntegrityTest.1.0.0.md)
+<a name="Formation-Integrity-Test-Result"></a>
+* **Formation Integrity Test Result**<br>
+  (OSDU entity type **FormationIntegrityTestResult** in group-type reference-data) Description: _The set of outcome types from a completed Formation Integrity Test._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--FormationIntegrityTestResult](../../E-R/reference-data/FormationIntegrityTestResult.1.0.0.md)
+<a name="Formation-Integrity-Test-Type"></a>
+* **Formation Integrity Test Type**<br>
+  (OSDU entity type **FormationIntegrityTestType** in group-type reference-data) Description: _The list of different types of Formation Integrity Tests that can be performed._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--FormationIntegrityTestType](../../E-R/reference-data/FormationIntegrityTestType.1.0.0.md)
 <a name="Formation-Pressure-Test-Type"></a>
 * **Formation Pressure Test Type**<br>
   (OSDU entity type **FormationPressureTestType** in group-type reference-data) Description: _FIT, LOT, XLOT etc. Proposed reference values: Formation Integrity Test, Leak Off Test, Extended Leak Off Test_<br>
@@ -1121,6 +1153,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Log Type**<br>
   (OSDU entity type **LogType** in group-type reference-data) Description: _Used to describe the type of logs._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--LogType](../../E-R/reference-data/LogType.1.0.0.md)
+<a name="LOT"></a>
+* **LOT**<br>
+  (OSDU FormationIntegrityTest) Abbreviation for Leak Off Test, which is represented by the Formation Integrity Test<br>
+    &rarr; _OSDU types/schemas:_ [work-product-component--FormationIntegrityTest](../../E-R/work-product-component/FormationIntegrityTest.1.0.0.md)
 
 Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#h) [I](#i) [K](#k) [L](#l) [M](#m) [N](#n) [O](#o) [P](#p) [Q](#q) [R](#r) [S](#s) [T](#t) [U](#u) [V](#v) [W](#w) [X](#x) [Z](#z) - [Top of Page](#TOC)
 
@@ -1179,6 +1215,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Model Feature**<br>
   (OSDU entity type **ModelFeature** in group-type master-data) Description: _A ModelFeature is an explicit description of the relationships between geologic features such as rock volume features (e.g. stratigraphic units, geobodies, phase unit) and boundary features (e.g., genetic, tectonic, and fluid boundaries)._<br>
     &rarr; _OSDU types/schemas:_ [master-data--ModelFeature](../../E-R/master-data/ModelFeature.1.0.0.md)
+<a name="Mud-Base-Type"></a>
+* **Mud Base Type**<br>
+  (OSDU entity type **MudBaseType** in group-type reference-data) Description: _The base fluid type of the Mud/Drilling Fluid in well at time of the Formation Integrity test._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--MudBaseType](../../E-R/reference-data/MudBaseType.1.0.0.md)
 <a name="Mud-Class"></a>
 * **Mud Class**<br>
   (OSDU entity type **MudClass** in group-type reference-data) Description: _The status of the fluid liquid. Proposed reference values: water based, oil based, other, pneumatic, unknown_<br>
@@ -1855,6 +1895,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Sealed Surface Framework**<br>
   (OSDU entity type **SealedSurfaceFramework** in group-type work-product-component) Description: _Sealed structural model representations associated to geometric elements such as faults, horizons, and intrusions on a scale of meters to kilometers._<br>
     &rarr; _OSDU types/schemas:_ [work-product-component--SealedSurfaceFramework](../../E-R/work-product-component/SealedSurfaceFramework.1.0.0.md)
+<a name="Sealed-Volume-Framework"></a>
+* **Sealed Volume Framework**<br>
+  (OSDU entity type **SealedVolumeFramework** in group-type work-product-component) Description: _Sealed volume model representations associated to geometric elements such as faults, horizons, and intrusions on a scale of meters to kilometers._<br>
+    &rarr; _OSDU types/schemas:_ [work-product-component--SealedVolumeFramework](../../E-R/work-product-component/SealedVolumeFramework.1.0.0.md)
 <a name="Section-Type"></a>
 * **Section Type**<br>
   (OSDU entity type **SectionType** in group-type reference-data) Description: _Used to describe the type of sections._<br>
@@ -2009,7 +2053,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Side-car"></a>
 * **Side-car**<br>
   (OSDU) A OSDU design pattern to define domain specific extensions to frequently used, cross-domain relevant schemas. An example is WellPlanningWellbore extending (=being the side-car) Wellbore ('motorbike').<br>
-    &rarr; _Schema Usage Guide:_ [Appendix D.3.4 `x-osdu-side-car-type-to` Side-Car Relationship](93-OSDU-Schemas.md#appendix-d34-x-osdu-side-car-type-to-side-car-relationship)   <br>&rarr; _OSDU types/schemas:_ [master-data--WellPlanningWellbore](../../E-R/master-data/WellPlanningWellbore.1.0.0.md), [master-data--Wellbore](../../E-R/master-data/Wellbore.1.2.0.md)
+    &rarr; _Schema Usage Guide:_ [Appendix D.3.4 `x-osdu-side-car-type-to` Side-Car Relationship](93-OSDU-Schemas.md#appendix-d34-x-osdu-side-car-type-to-side-car-relationship)   <br>&rarr; _OSDU types/schemas:_ [master-data--WellPlanningWellbore](../../E-R/master-data/WellPlanningWellbore.1.0.0.md), [master-data--Wellbore](../../E-R/master-data/Wellbore.1.3.0.md)
 <a name="Sidewall-Core-Type"></a>
 * **Sidewall Core Type**<br>
   (OSDU entity type **SidewallCoreType** in group-type reference-data) Description: _A reference value type for Sidewall Cores._<br>
@@ -2464,7 +2508,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Wellbore"></a>
 * **Wellbore**<br>
   (OSDU entity type **Wellbore** in group-type master-data) Description: _A hole in the ground extending from a point at the earth's surface to the maximum point of penetration._<br>
-    &rarr; _OSDU types/schemas:_ [master-data--Wellbore](../../E-R/master-data/Wellbore.1.2.0.md)
+    &rarr; _OSDU types/schemas:_ [master-data--Wellbore](../../E-R/master-data/Wellbore.1.3.0.md)
 <a name="Wellbore-Architecture"></a>
 * **Wellbore Architecture**<br>
   (OSDU entity type **WellboreArchitecture** in group-type master-data) Description: _Describes the physical structures for a borehole_<br>
@@ -2485,6 +2529,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Wellbore Opening State Type**<br>
   (OSDU entity type **WellboreOpeningStateType** in group-type reference-data) Description: _Wellbore Opening State Type describes the physical state history of the Wellbore Opening that is significant for monitoring the completion and inform regulators and/or business stakeholders. Values are Open, Closed and Squeezed._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--WellboreOpeningStateType](../../E-R/reference-data/WellboreOpeningStateType.1.0.0.md)
+<a name="Wellbore-Reason"></a>
+* **Wellbore Reason**<br>
+  (OSDU entity type **WellboreReason** in group-type reference-data) Description: _The reason why a Wellbore has been drilled._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--WellboreReason](../../E-R/reference-data/WellboreReason.1.0.0.md)
 <a name="Wellbore-Trajectory"></a>
 * **Wellbore Trajectory**<br>
   (OSDU entity type **WellboreTrajectory** in group-type work-product-component) Description: _Work Product Component describing an individual instance of a wellbore trajectory data object. Also called a deviation survey, wellbore trajectory is data that is used to calculate the position and spatial uncertainty of a planned or actual wellbore in 2-dimensional and 3-dimensional space._<br>

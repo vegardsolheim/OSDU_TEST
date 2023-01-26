@@ -35,13 +35,16 @@ WellboreMarkerSetID
 }
 package "work-product-component Entities" as WorkProductComponent <<frame>>
 {
+class "FormationIntegrityTest" <<work-product-component>> {
+WellboreMarkerID
+}
 class "WellboreIntervalSet" <<work-product-component>> {
 Intervals[].StartMarkerSetID
 Intervals[].StopMarkerSetID
 }
 }
-"MasterData" -->  "WellboreMarkerSet" 
-"WorkProductComponent" -->  "WellboreMarkerSet" 
+"MasterData" -->  "WellboreMarkerSet"
+"WorkProductComponent" -->  "WellboreMarkerSet"
 abstract "AbstractWPCGroupType" <<Abstraction>>
 "WellboreMarkerSet" -right-|>  "AbstractWPCGroupType"
 }

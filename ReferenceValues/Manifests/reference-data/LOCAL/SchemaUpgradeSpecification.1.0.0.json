@@ -1285,6 +1285,53 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:master-data--Wellbore:1.3.0",
+      "kind": "osdu:wks:reference-data--SchemaUpgradeSpecification:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "osdu:wks:master-data--Wellbore:1.3.0",
+        "Description": "Schema upgrade instructions for Storage records from kind osdu:wks:master-data--Wellbore:1.2.0 to osdu:wks:master-data--Wellbore:1.3.0",
+        "Code": "osdu:wks:master-data--Wellbore:1.3.0",
+        "ExpectedResults": {
+          "kind": "osdu:wks:master-data--Wellbore:1.3.0"
+        },
+        "JoltConfigurations": [
+          {
+            "operation": "remove",
+            "spec": {
+              "kind": ""
+            }
+          },
+          {
+            "operation": "shift",
+            "spec": {
+              "*": "&",
+              "#osdu:wks:master-data--Wellbore:1\\.3\\.0": "kind"
+            }
+          }
+        ],
+        "SourceKind": "osdu:wks:master-data--Wellbore:1.2.0",
+        "TargetKind": "osdu:wks:master-data--Wellbore:1.3.0",
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeSpecification.1.0.0.xlsx; commit SHA d11bf29d.",
+        "CommitDate": "2023-01-17T09:55:34+00:00"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:reference-data--AdditiveType:1.0.1",
       "kind": "osdu:wks:reference-data--SchemaUpgradeSpecification:1.0.0",
       "acl": {
@@ -1421,8 +1468,8 @@
         ],
         "SourceKind": "osdu:wks:reference-data--ConventionalCoreType:1.0.0",
         "TargetKind": "osdu:wks:reference-data--ConventionalCoreType:1.0.1",
-        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeSpecification.1.0.0.xlsx; commit SHA 3380d284.",
-        "CommitDate": "2023-01-08T11:57:31+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeSpecification.1.0.0.xlsx; commit SHA 160a9d3d.",
+        "CommitDate": "2023-01-20T08:15:45+00:00"
       }
     },
     {
@@ -2032,8 +2079,8 @@
         ],
         "SourceKind": "osdu:wks:reference-data--VelocityAnalysisMethod:1.0.0",
         "TargetKind": "osdu:wks:reference-data--VelocityAnalysisMethod:1.0.1",
-        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeSpecification.1.0.0.xlsx; commit SHA b4996b31.",
-        "CommitDate": "2023-01-06T16:07:11+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeSpecification.1.0.0.xlsx; commit SHA 113ded01.",
+        "CommitDate": "2023-01-26T13:37:43+00:00"
       }
     },
     {

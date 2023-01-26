@@ -33,6 +33,7 @@ abstract "AbstractInterpretation" <<abstract>> {
 AquiferInterpretation  →  FeatureID
 EarthModelInterpretation  →  FeatureID
 FaultInterpretation  →  FeatureID
+FluidBoundaryInterpretation  →  FeatureID
 GeobodyBoundaryInterpretation  →  FeatureID
 GeobodyInterpretation  →  FeatureID
 GeologicUnitOccurrenceInterpretation  →  FeatureID
@@ -67,8 +68,8 @@ class "StratigraphicUnitInterpretation" <<work-product-component>> {
 FeatureID
 }
 }
-"Abstract" -->  "RockVolumeFeature" 
-"WorkProductComponent" -->  "RockVolumeFeature" 
+"Abstract" -->  "RockVolumeFeature"
+"WorkProductComponent" -->  "RockVolumeFeature"
 abstract "AbstractMaster" <<Abstraction>>
 "RockVolumeFeature" -right-|>  "AbstractMaster"
 }
