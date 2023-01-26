@@ -128,6 +128,9 @@ class "PPFGDataset" <<work-product-component>> {
 OffsetWellboreIDs[]
 WellboreID
 }
+class "RockImage" <<work-product-component>> {
+WellboreID
+}
 class "RockSampleAnalysis" <<work-product-component>> {
 WellboreID
 }
@@ -153,9 +156,9 @@ class "WellboreTrajectory" <<work-product-component>> {
 WellboreID
 }
 }
-"Abstract" -->  "Wellbore" 
-"MasterData" -->  "Wellbore" 
-"WorkProductComponent" -->  "Wellbore" 
+"Abstract" -->  "Wellbore"
+"MasterData" -->  "Wellbore"
+"WorkProductComponent" -->  "Wellbore"
 abstract "AbstractMaster" <<Abstraction>>
 "Wellbore" -right-|>  "AbstractMaster"
 }
