@@ -33,6 +33,7 @@ abstract "AbstractInterpretation" <<abstract>> {
 AquiferInterpretation  →  FeatureID
 EarthModelInterpretation  →  FeatureID
 FaultInterpretation  →  FeatureID
+FluidBoundaryInterpretation  →  FeatureID
 GeobodyBoundaryInterpretation  →  FeatureID
 GeobodyInterpretation  →  FeatureID
 GeologicUnitOccurrenceInterpretation  →  FeatureID
@@ -48,12 +49,15 @@ VoidageGroupInterpretation  →  FeatureID
 }
 package "work-product-component Entities" as WorkProductComponent <<frame>>
 {
+class "FluidBoundaryInterpretation" <<work-product-component>> {
+FeatureID
+}
 class "LocalBoundaryFeature" <<work-product-component>> {
 BoundaryFeatureID
 }
 }
-"Abstract" -->  "BoundaryFeature" 
-"WorkProductComponent" -->  "BoundaryFeature" 
+"Abstract" -->  "BoundaryFeature"
+"WorkProductComponent" -->  "BoundaryFeature"
 abstract "AbstractMaster" <<Abstraction>>
 "BoundaryFeature" -right-|>  "AbstractMaster"
 }

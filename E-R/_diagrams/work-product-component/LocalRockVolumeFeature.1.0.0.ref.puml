@@ -33,6 +33,7 @@ abstract "AbstractInterpretation" <<abstract>> {
 AquiferInterpretation  →  FeatureID
 EarthModelInterpretation  →  FeatureID
 FaultInterpretation  →  FeatureID
+FluidBoundaryInterpretation  →  FeatureID
 GeobodyBoundaryInterpretation  →  FeatureID
 GeobodyInterpretation  →  FeatureID
 GeologicUnitOccurrenceInterpretation  →  FeatureID
@@ -64,8 +65,8 @@ class "StratigraphicUnitInterpretation" <<work-product-component>> {
 FeatureID
 }
 }
-"Abstract" -->  "LocalRockVolumeFeature" 
-"WorkProductComponent" -->  "LocalRockVolumeFeature" 
+"Abstract" -->  "LocalRockVolumeFeature"
+"WorkProductComponent" -->  "LocalRockVolumeFeature"
 abstract "AbstractWPCGroupType" <<Abstraction>>
 "LocalRockVolumeFeature" -right-|>  "AbstractWPCGroupType"
 }

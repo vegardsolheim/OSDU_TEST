@@ -40,6 +40,7 @@ GenericRepresentation  →  InterpretationID
 GridConnectionSetRepresentation  →  InterpretationID
 IjkGridNumericalAquiferRepresentation  →  InterpretationID
 SealedSurfaceFramework  →  InterpretationID
+SealedVolumeFramework  →  InterpretationID
 SeismicFault  →  InterpretationID
 SeismicHorizon  →  InterpretationID
 SubRepresentation  →  InterpretationID
@@ -68,8 +69,8 @@ class "WellboreMarkerSet" <<work-product-component>> {
 Markers[].InterpretationID
 }
 }
-"Abstract" -->  "FaultInterpretation" 
-"WorkProductComponent" -->  "FaultInterpretation" 
+"Abstract" -->  "FaultInterpretation"
+"WorkProductComponent" -->  "FaultInterpretation"
 abstract "AbstractWPCGroupType" <<Abstraction>>
 "FaultInterpretation" -right-|>  "AbstractWPCGroupType"
 }

@@ -88,6 +88,7 @@ Document  →  GeoContexts[].FieldID
 EarthModelInterpretation  →  GeoContexts[].FieldID
 FaultInterpretation  →  GeoContexts[].FieldID
 FaultSystem  →  GeoContexts[].FieldID
+FluidBoundaryInterpretation  →  GeoContexts[].FieldID
 GenericImage  →  GeoContexts[].FieldID
 GenericProperty  →  GeoContexts[].FieldID
 GenericRepresentation  →  GeoContexts[].FieldID
@@ -115,6 +116,7 @@ RockFluidUnitInterpretation  →  GeoContexts[].FieldID
 RockImage  →  GeoContexts[].FieldID
 RockSampleAnalysis  →  GeoContexts[].FieldID
 SealedSurfaceFramework  →  GeoContexts[].FieldID
+SealedVolumeFramework  →  GeoContexts[].FieldID
 SeismicBinGrid  →  GeoContexts[].FieldID
 SeismicFault  →  GeoContexts[].FieldID
 SeismicHorizon  →  GeoContexts[].FieldID
@@ -140,7 +142,7 @@ WellboreMarkerSet  →  GeoContexts[].FieldID
 WellboreTrajectory  →  GeoContexts[].FieldID
 }
 }
-"Abstract" -->  "Field" 
+"Abstract" -->  "Field"
 abstract "AbstractMaster" <<Abstraction>>
 "Field" -right-|>  "AbstractMaster"
 }

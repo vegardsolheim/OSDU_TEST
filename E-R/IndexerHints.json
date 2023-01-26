@@ -1084,6 +1084,9 @@
   "osdu:wks:reference-data--FeatureType:1.0.0": {
     "data.NameAlias[]": "nested"
   },
+  "osdu:wks:reference-data--FluidContactType:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
   "osdu:wks:reference-data--FluidPhaseType:1.0.0": {
     "data.NameAlias[]": "nested"
   },
@@ -1880,6 +1883,15 @@
     "data.LineageAssertions[]": "flattened",
     "data.Faults[]": "nested"
   },
+  "osdu:wks:work-product-component--FluidBoundaryInterpretation:1.0.0": {
+    "data.Artefacts[]": "flattened",
+    "data.TechnicalAssurances[]": "nested",
+    "data.TechnicalAssurances[].Reviewers[]": "object",
+    "data.TechnicalAssurances[].AcceptableUsage[]": "flattened",
+    "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened",
+    "data.GeoContexts[]": "nested",
+    "data.LineageAssertions[]": "flattened"
+  },
   "osdu:wks:work-product-component--GenericImage:1.0.0": {
     "data.Artefacts[]": "flattened",
     "data.TechnicalAssurances[]": "nested",
@@ -2164,6 +2176,16 @@
     "data.Remarks[]": "flattened"
   },
   "osdu:wks:work-product-component--SealedSurfaceFramework:1.0.0": {
+    "data.Artefacts[]": "flattened",
+    "data.TechnicalAssurances[]": "nested",
+    "data.TechnicalAssurances[].Reviewers[]": "object",
+    "data.TechnicalAssurances[].AcceptableUsage[]": "flattened",
+    "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened",
+    "data.GeoContexts[]": "nested",
+    "data.LineageAssertions[]": "flattened",
+    "data.IndexableElementCount[]": "object"
+  },
+  "osdu:wks:work-product-component--SealedVolumeFramework:1.0.0": {
     "data.Artefacts[]": "flattened",
     "data.TechnicalAssurances[]": "nested",
     "data.TechnicalAssurances[].Reviewers[]": "object",

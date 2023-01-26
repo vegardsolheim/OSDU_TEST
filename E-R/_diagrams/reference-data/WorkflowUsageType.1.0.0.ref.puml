@@ -52,6 +52,8 @@ FaultInterpretation  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
 FaultInterpretation  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
 FaultSystem  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
 FaultSystem  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
+FluidBoundaryInterpretation  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
+FluidBoundaryInterpretation  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
 GenericImage  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
 GenericImage  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
 GenericProperty  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
@@ -106,6 +108,8 @@ RockSampleAnalysis  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
 RockSampleAnalysis  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
 SealedSurfaceFramework  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
 SealedSurfaceFramework  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
+SealedVolumeFramework  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
+SealedVolumeFramework  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
 SeismicBinGrid  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
 SeismicBinGrid  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
 SeismicFault  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
@@ -154,7 +158,7 @@ WellboreTrajectory  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
 WellboreTrajectory  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
 }
 }
-"Abstract" -->  "WorkflowUsageType" 
+"Abstract" -->  "WorkflowUsageType"
 abstract "AbstractReferenceType" <<Abstraction>>
 "WorkflowUsageType" -right-|>  "AbstractReferenceType"
 }

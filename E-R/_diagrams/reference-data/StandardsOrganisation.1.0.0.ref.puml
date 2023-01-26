@@ -163,6 +163,7 @@ FacilityStateType  →  NameAlias[].DefinitionOrganisationID
 FacilityType  →  NameAlias[].DefinitionOrganisationID
 FaultThrowType  →  NameAlias[].DefinitionOrganisationID
 FeatureType  →  NameAlias[].DefinitionOrganisationID
+FluidContactType  →  NameAlias[].DefinitionOrganisationID
 FluidPhaseType  →  NameAlias[].DefinitionOrganisationID
 FluidPropertyFacetName  →  NameAlias[].DefinitionOrganisationID
 FluidPropertyName  →  NameAlias[].DefinitionOrganisationID
@@ -376,8 +377,8 @@ class "LogCurveType" <<reference-data>> {
 AcquisitionCompanyID
 }
 }
-"Abstract" -->  "StandardsOrganisation" 
-"ReferenceData" -->  "StandardsOrganisation" 
+"Abstract" -->  "StandardsOrganisation"
+"ReferenceData" -->  "StandardsOrganisation"
 abstract "AbstractReferenceType" <<Abstraction>>
 "StandardsOrganisation" -right-|>  "AbstractReferenceType"
 }
