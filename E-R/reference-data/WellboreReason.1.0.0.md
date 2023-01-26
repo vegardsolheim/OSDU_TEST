@@ -4,10 +4,10 @@
 
 [[_TOC_]]
 
-# WellboreReason [Status: Pending]
+# WellboreReason [Status: Accepted]
 The reason why a Wellbore has been drilled.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--WellboreReason:1.0.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Link to &rarr; Proposal workbook [schema-WellboreReason.1.0.0.xlsx](../../Proposals/reference-data/schema-WellboreReason.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)

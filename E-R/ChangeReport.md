@@ -1127,3 +1127,10 @@ Changes to entity schemas:
 4. **Well Activity (Well Execution)**
     1. [osdu:wks-master-data--WellActivity:1.1.0](master-data/WellActivity.1.1.0.md) is extended by an array of 
        RigAssignments. See also [migration notes](../Guides/MigrationGuides/M16/WellActivity.1.0.0.md).
+5. **Wellbore**
+    1. [`osdu:wks:master-data--Wellbore:1.3.0`](master-data/Wellbore.1.3.0.md) is extended by a `WellboreReasonID`, an
+       informal `FormationNameAtTotalDepth` and an array of `WellboreCosts[]`. Details are listed in
+       the [migration notes](../Guides/MigrationGuides/M16/Wellbore.1.2.0.md). The WellboreReasonID refers to a new
+       reference value list:
+    2. [`osdu:wks:reference-data--WellboreReason:1.0.0`](reference-data/WellboreReason.1.0.0.md)
+       with [change notes](../ReferenceValues/ChangeLogs/M16/README.md#wellborereason100)

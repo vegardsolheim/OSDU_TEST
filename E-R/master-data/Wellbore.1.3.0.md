@@ -4,16 +4,22 @@
 
 [[_TOC_]]
 
-# Wellbore [Status: Pending]
+# Wellbore [Status: Accepted]
 A hole in the ground extending from a point at the earth's surface to the maximum point of penetration.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--Wellbore:1.3.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
+* **Migration Guide (M16)** [`osdu:wks:master-data--Wellbore:1.2.0` &rarr; `osdu:wks:master-data--Wellbore:1.3.0`](../../Guides/MigrationGuides/M16/Wellbore.1.2.0.md)
 * Link to &rarr; Proposal workbook [Wellbore.1.3.0.xlsx](../../Proposals/master-data/Wellbore.1.3.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema Wellbore.1.3.0.json](../../Authoring/master-data/Wellbore.1.3.0.json)
 * Link to &rarr; [Generated Schema Wellbore.1.3.0.json](../../Generated/master-data/Wellbore.1.3.0.json)
 * Link to &rarr; [Community Schema Registration Resource Wellbore.1.3.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//master-data/Wellbore.1.3.0.json)
 * Link to &rarr; [Example Record Wellbore.1.3.0.json](../../Examples/master-data/Wellbore.1.3.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to worked examples in context &rarr; [Topic: Usage of `work-product-component--DataQuality`](../../Examples/WorkedExamples/DataQuality/README.md)
+* Link to worked examples in context &rarr; [Topic: Rock Sample Analysis, Kentish Knock South 1](../../Examples/WorkedExamples/RockSampleAnalysis/README.md)
+* Link to worked examples in context &rarr; [Topic: Vertical References Usage](../../Examples/WorkedExamples/VerticalReferenceUsage/README.md)
+* Link to worked examples in context &rarr; [Topic: Well Planning Worked Examples](../../Examples/WorkedExamples/WellPlanning/README.md)
+* Link to worked examples in context &rarr; [Topic: Trajectory Usage](../../Examples/WorkedExamples/WellboreTrajectory/README.md)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
