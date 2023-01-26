@@ -1157,4 +1157,5 @@ Changes to entity schemas:
        the [migration notes](../Guides/MigrationGuides/M16/Wellbore.1.2.0.md). The WellboreReasonID refers to a new
        reference value list:
     2. [`osdu:wks:reference-data--WellboreReason:1.0.0`](reference-data/WellboreReason.1.0.0.md)
-       with [change notes](../ReferenceValues/ChangeLogs/M16/README.md#wellborereason100)
+       with [change notes](../ReferenceValues/ChangeLogs/M16/README.md#wellborereason100). The catalog content is
+       subject to change and reviewed by PPDM.
