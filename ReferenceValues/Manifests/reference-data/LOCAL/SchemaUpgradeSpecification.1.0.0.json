@@ -2079,8 +2079,8 @@
         ],
         "SourceKind": "osdu:wks:reference-data--VelocityAnalysisMethod:1.0.0",
         "TargetKind": "osdu:wks:reference-data--VelocityAnalysisMethod:1.0.1",
-        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeSpecification.1.0.0.xlsx; commit SHA b4996b31.",
-        "CommitDate": "2023-01-06T16:07:11+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeSpecification.1.0.0.xlsx; commit SHA 113ded01.",
+        "CommitDate": "2023-01-26T13:37:43+00:00"
       }
     },
     {

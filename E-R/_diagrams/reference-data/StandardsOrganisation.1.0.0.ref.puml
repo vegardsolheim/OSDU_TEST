@@ -163,12 +163,17 @@ FacilityStateType  →  NameAlias[].DefinitionOrganisationID
 FacilityType  →  NameAlias[].DefinitionOrganisationID
 FaultThrowType  →  NameAlias[].DefinitionOrganisationID
 FeatureType  →  NameAlias[].DefinitionOrganisationID
+FluidContactType  →  NameAlias[].DefinitionOrganisationID
 FluidPhaseType  →  NameAlias[].DefinitionOrganisationID
 FluidPropertyFacetName  →  NameAlias[].DefinitionOrganisationID
 FluidPropertyName  →  NameAlias[].DefinitionOrganisationID
 FluidRheologicalModelType  →  NameAlias[].DefinitionOrganisationID
 FluidRole  →  NameAlias[].DefinitionOrganisationID
 FluidType  →  NameAlias[].DefinitionOrganisationID
+FormationIntegrityPressureDataSource  →  NameAlias[].DefinitionOrganisationID
+FormationIntegritySurfacePressureDataSource  →  NameAlias[].DefinitionOrganisationID
+FormationIntegrityTestResult  →  NameAlias[].DefinitionOrganisationID
+FormationIntegrityTestType  →  NameAlias[].DefinitionOrganisationID
 FormationPressureTestType  →  NameAlias[].DefinitionOrganisationID
 GasReadingType  →  NameAlias[].DefinitionOrganisationID
 GeoPoliticalEntityType  →  NameAlias[].DefinitionOrganisationID
@@ -205,6 +210,7 @@ LogCurveType  →  NameAlias[].DefinitionOrganisationID
 LogType  →  NameAlias[].DefinitionOrganisationID
 MarkerPropertyType  →  NameAlias[].DefinitionOrganisationID
 MarkerType  →  NameAlias[].DefinitionOrganisationID
+MudBaseType  →  NameAlias[].DefinitionOrganisationID
 MudClass  →  NameAlias[].DefinitionOrganisationID
 OAuth2FlowType  →  NameAlias[].DefinitionOrganisationID
 OSDUJsonExtensions  →  NameAlias[].DefinitionOrganisationID
@@ -377,8 +383,8 @@ class "LogCurveType" <<reference-data>> {
 AcquisitionCompanyID
 }
 }
-"Abstract" -->  "StandardsOrganisation" 
-"ReferenceData" -->  "StandardsOrganisation" 
+"Abstract" -->  "StandardsOrganisation"
+"ReferenceData" -->  "StandardsOrganisation"
 abstract "AbstractReferenceType" <<Abstraction>>
 "StandardsOrganisation" -right-|>  "AbstractReferenceType"
 }

@@ -1114,7 +1114,17 @@ Changes to entity schemas:
        includes now
        [AbstractProjectActivity:1.1.0](./abstract/AbstractProjectActivity.1.1.0.md) for dynamic extensions and 
        governance via ActivityTemplate, see [note](../Guides/MigrationGuides/M16/ConnectedSourceRegistryEntry.1.1.0.md). 
-3. **Rock Image**
+3. **Earth Modelling/Reservoir**
+    1. New work-product-component types:
+        1. [`osdu:wks:work-product-component--FluidBoundaryInterpretation:1.0.0`](work-product-component/FluidBoundaryInterpretation.1.0.0.md)
+           _FluidBoundary information associated to Fluid boundary-related objects  (planes, triangulated surfaces)._
+        2. [`osdu:wks:work-product-component--SealedVolumeFramework:1.0.0`](work-product-component/SealedVolumeFramework.1.0.0.md)
+           _Sealed volume model representations associated to geometric elements such as faults, horizons, and
+           intrusions on a scale of meters to kilometers._
+    2. Reference values for:
+        1. [`osdu:wks:reference-data--FluidContactType:1.0.0`](reference-data/FluidContactType.1.0.0.md) _Describes the
+           kind of contact of this boundary._
+4. **Rock Image**
     1. New [`osdu:wks:work-product-component--RockImage:1.0.0`](./work-product-component/RockImage.1.0.0.md): An image
        taken of a rock sample such as a core, sidewall core or thin section slide. An image could be a photograph, scan,
        etc., representing a visual representation of the rock sample. <br>Worked examples
@@ -1124,7 +1134,17 @@ Changes to entity schemas:
        type of lighting conditions captured in the image.
     3. [`osdu:wks:reference-data--RockImageType:1.0.0`](./reference-data/RockImageType.1.0.0.md) The type of image taken
        of a rock sample. For example a photograph or CT image.
-4. **Well Activity (Well Execution)**
+4. **Formation Integrity Test (FIT/LOT)**
+    1. A
+       new [`osdu:wks:work-product-component--FormationIntegrityTest:1.0.0`](./work-product-component/FormationIntegrityTest.1.0.0.md)
+       has been added: _A downhole pressure test performed in open hole to measure formation strength._<br>
+       The new type uses new reference value catalogs:
+    2. [FormationIntegritySurfacePressureDataSource.1.0.0](reference-data/FormationIntegritySurfacePressureDataSource.1.0.0.md) &mdash; _The measurement source for Formation Integrity Surface Pressure readings._
+    3. [FormationIntegrityTestResult.1.0.0](reference-data/FormationIntegrityTestResult.1.0.0.md) &mdash; _The set of outcome types from a completed Formation Integrity Test._
+    4. [FormationIntegrityTestType.1.0.0](reference-data/FormationIntegrityTestType.1.0.0.md) &mdash; _The list of different types of Formation Integrity Tests that can be performed._
+    5. [FormationPressureTestType.1.0.0](reference-data/FormationPressureTestType.1.0.0.md) &mdash; _FIT, LOT, XLOT etc. Proposed reference values: Formation Integrity Test, Leak Off Test, Extended Leak Off Test_
+    6. [MudBaseType.1.0.0](reference-data/MudBaseType.1.0.0.md) &mdash; _The base fluid type of the Mud/Drilling Fluid in well at time of the Formation Integrity test._
+5. **Well Activity (Well Execution)**
     1. [osdu:wks-master-data--WellActivity:1.1.0](master-data/WellActivity.1.1.0.md) is extended by an array of 
        RigAssignments. See also [migration notes](../Guides/MigrationGuides/M16/WellActivity.1.0.0.md).
 5. **Wellbore**

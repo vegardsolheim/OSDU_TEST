@@ -145,12 +145,17 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [FacilityType.1.0.0](../reference-data/FacilityType.1.0.0.md) | allOf | one |  |
 | Included by | [FaultThrowType.1.0.0](../reference-data/FaultThrowType.1.0.0.md) | allOf | one |  |
 | Included by | [FeatureType.1.0.0](../reference-data/FeatureType.1.0.0.md) | allOf | one |  |
+| Included by | [FluidContactType.1.0.0](../reference-data/FluidContactType.1.0.0.md) | allOf | one |  |
 | Included by | [FluidPhaseType.1.0.0](../reference-data/FluidPhaseType.1.0.0.md) | allOf | one |  |
 | Included by | [FluidPropertyFacetName.1.0.0](../reference-data/FluidPropertyFacetName.1.0.0.md) | allOf | one |  |
 | Included by | [FluidPropertyName.1.0.0](../reference-data/FluidPropertyName.1.0.0.md) | allOf | one |  |
 | Included by | [FluidRheologicalModelType.1.0.0](../reference-data/FluidRheologicalModelType.1.0.0.md) | allOf | one |  |
 | Included by | [FluidRole.1.0.0](../reference-data/FluidRole.1.0.0.md) | allOf | one |  |
 | Included by | [FluidType.1.0.0](../reference-data/FluidType.1.0.0.md) | allOf | one |  |
+| Included by | [FormationIntegrityPressureDataSource.1.0.0](../reference-data/FormationIntegrityPressureDataSource.1.0.0.md) | allOf | one |  |
+| Included by | [FormationIntegritySurfacePressureDataSource.1.0.0](../reference-data/FormationIntegritySurfacePressureDataSource.1.0.0.md) | allOf | one |  |
+| Included by | [FormationIntegrityTestResult.1.0.0](../reference-data/FormationIntegrityTestResult.1.0.0.md) | allOf | one |  |
+| Included by | [FormationIntegrityTestType.1.0.0](../reference-data/FormationIntegrityTestType.1.0.0.md) | allOf | one |  |
 | Included by | [FormationPressureTestType.1.0.0](../reference-data/FormationPressureTestType.1.0.0.md) | allOf | one |  |
 | Included by | [GasReadingType.1.0.0](../reference-data/GasReadingType.1.0.0.md) | allOf | one |  |
 | Included by | [GeologicalFormation.1.0.0](../reference-data/GeologicalFormation.1.0.0.md) | allOf | one |  |
@@ -191,6 +196,7 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [MarkerType.1.0.0](../reference-data/MarkerType.1.0.0.md) | allOf | one |  |
 | Included by | [MarkerType.1.0.1](../reference-data/MarkerType.1.0.1.md) | allOf | one |  |
 | Included by | [MaterialType.1.0.0](../reference-data/MaterialType.1.0.0.md) | allOf | one | Deprecated |
+| Included by | [MudBaseType.1.0.0](../reference-data/MudBaseType.1.0.0.md) | allOf | one |  |
 | Included by | [MudClass.1.0.0](../reference-data/MudClass.1.0.0.md) | allOf | one |  |
 | Included by | [OAuth2FlowType.1.0.0](../reference-data/OAuth2FlowType.1.0.0.md) | allOf | one |  |
 | Included by | [ObjectiveType.1.0.0](../reference-data/ObjectiveType.1.0.0.md) | allOf | one |  |

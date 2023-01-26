@@ -38,6 +38,8 @@ Document  →  Artefacts[].RoleID
 EarthModelInterpretation  →  Artefacts[].RoleID
 FaultInterpretation  →  Artefacts[].RoleID
 FaultSystem  →  Artefacts[].RoleID
+FluidBoundaryInterpretation  →  Artefacts[].RoleID
+FormationIntegrityTest  →  Artefacts[].RoleID
 GenericImage  →  Artefacts[].RoleID
 GenericProperty  →  Artefacts[].RoleID
 GenericRepresentation  →  Artefacts[].RoleID
@@ -65,6 +67,7 @@ RockFluidUnitInterpretation  →  Artefacts[].RoleID
 RockImage  →  Artefacts[].RoleID
 RockSampleAnalysis  →  Artefacts[].RoleID
 SealedSurfaceFramework  →  Artefacts[].RoleID
+SealedVolumeFramework  →  Artefacts[].RoleID
 SeismicBinGrid  →  Artefacts[].RoleID
 SeismicFault  →  Artefacts[].RoleID
 SeismicHorizon  →  Artefacts[].RoleID
@@ -102,9 +105,9 @@ class "GenericWorkProductComponent" <<work-product-component>> {
 Artefacts[].RoleID
 }
 }
-"Abstract" -->  "ArtefactRole" 
-"Manifest" -->  "ArtefactRole" 
-"WorkProductComponent" -->  "ArtefactRole" 
+"Abstract" -->  "ArtefactRole"
+"Manifest" -->  "ArtefactRole"
+"WorkProductComponent" -->  "ArtefactRole"
 abstract "AbstractReferenceType" <<Abstraction>>
 "ArtefactRole" -right-|>  "AbstractReferenceType"
 }

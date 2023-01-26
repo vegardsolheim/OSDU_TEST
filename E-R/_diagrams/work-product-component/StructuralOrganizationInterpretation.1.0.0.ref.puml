@@ -40,6 +40,7 @@ GenericRepresentation  →  InterpretationID
 GridConnectionSetRepresentation  →  InterpretationID
 IjkGridNumericalAquiferRepresentation  →  InterpretationID
 SealedSurfaceFramework  →  InterpretationID
+SealedVolumeFramework  →  InterpretationID
 SeismicFault  →  InterpretationID
 SeismicHorizon  →  InterpretationID
 SubRepresentation  →  InterpretationID
@@ -57,12 +58,15 @@ InterpretationIDs[]
 class "SealedSurfaceFramework" <<work-product-component>> {
 InterpretationID
 }
+class "SealedVolumeFramework" <<work-product-component>> {
+InterpretationID
+}
 class "UnsealedSurfaceFramework" <<work-product-component>> {
 InterpretationID
 }
 }
-"Abstract" -->  "StructuralOrganizationInterpretation" 
-"WorkProductComponent" -->  "StructuralOrganizationInterpretation" 
+"Abstract" -->  "StructuralOrganizationInterpretation"
+"WorkProductComponent" -->  "StructuralOrganizationInterpretation"
 abstract "AbstractWPCGroupType" <<Abstraction>>
 "StructuralOrganizationInterpretation" -right-|>  "AbstractWPCGroupType"
 }

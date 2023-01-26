@@ -33,6 +33,7 @@ abstract "AbstractInterpretation" <<abstract>> {
 AquiferInterpretation  →  FeatureID
 EarthModelInterpretation  →  FeatureID
 FaultInterpretation  →  FeatureID
+FluidBoundaryInterpretation  →  FeatureID
 GeobodyBoundaryInterpretation  →  FeatureID
 GeobodyInterpretation  →  FeatureID
 GeologicUnitOccurrenceInterpretation  →  FeatureID
@@ -64,8 +65,8 @@ class "VoidageGroupInterpretation" <<work-product-component>> {
 FeatureID
 }
 }
-"Abstract" -->  "LocalModelFeature" 
-"WorkProductComponent" -->  "LocalModelFeature" 
+"Abstract" -->  "LocalModelFeature"
+"WorkProductComponent" -->  "LocalModelFeature"
 abstract "AbstractWPCGroupType" <<Abstraction>>
 "LocalModelFeature" -right-|>  "AbstractWPCGroupType"
 }

@@ -40,6 +40,7 @@ GenericRepresentation  →  IndexableElementCount[].IndexableElementID
 GridConnectionSetRepresentation  →  IndexableElementCount[].IndexableElementID
 IjkGridNumericalAquiferRepresentation  →  IndexableElementCount[].IndexableElementID
 SealedSurfaceFramework  →  IndexableElementCount[].IndexableElementID
+SealedVolumeFramework  →  IndexableElementCount[].IndexableElementID
 SeismicFault  →  IndexableElementCount[].IndexableElementID
 SeismicHorizon  →  IndexableElementCount[].IndexableElementID
 SubRepresentation  →  IndexableElementCount[].IndexableElementID
@@ -56,8 +57,8 @@ IndexableElementID
 NestedIndexableElementID
 }
 }
-"Abstract" -->  "IndexableElement" 
-"WorkProductComponent" -->  "IndexableElement" 
+"Abstract" -->  "IndexableElement"
+"WorkProductComponent" -->  "IndexableElement"
 abstract "AbstractReferenceType" <<Abstraction>>
 "IndexableElement" -right-|>  "AbstractReferenceType"
 }
