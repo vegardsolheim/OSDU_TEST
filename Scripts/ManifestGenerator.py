@@ -1255,8 +1255,8 @@ class ReferenceCatalogs(object):
                         one_catalog[new_one] = added
                 if catalog and one_catalog:
                     changes[catalog] = one_catalog
+                Logger.stage_info_pop()
         Utility.save_json(changes, ManifestGenerator.CHANGE_DETAILS_PATH, sort_keys=True)
-        Logger.stage_info_pop()
 
     @staticmethod
     def look_up(catalog: str, value: str) -> str:
