@@ -7,6 +7,15 @@
 Once more, new properties are added to the Wellbore. This means that generally no action is required, except updating
 the version in the record `kind` to enable indexing of the new properties.
 
+* data.WellboreReasonID - reason why the Wellbore was drilled (not same as previous Drilling Reason now Lahee Class
+  type) e.g. Main Wellbore (Original Hole), Sidetrack due to New Geologic Target, Sidetrack/Bypass due to Fish, New
+  Lateral Leg (multi-lateral well).
+* data.FormationNameAtTotalDepth - Formation/Geologic Interval Name (text string), no association to WellboreMarker,
+  Reservoir, etc.
+* data.WellboreCosts[] array – simple ActivityTypeID & summed Cost to enable Drilling cost, Completion cost, Abandonment
+  cost, etc., to be stored against a Wellbore. There is no association/integration to a Well Cost Transparency or
+  Financial schema for these cost amounts. ActivityTypeID is supported by the WellActivityPhaseType Reference list.
+
 
 | Cumulative Name                                                                                                                | Value Type | Title                         | Description                                                                                                                                      | Migration/Recommendation |
 |--------------------------------------------------------------------------------------------------------------------------------|------------|-------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------|

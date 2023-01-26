@@ -979,7 +979,7 @@
           "osdu:wks:master-data--Wellbore:1.3.0": [
             {
               "Path": "data.VerticalMeasurements[].VerticalMeasurementPathID",
-              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
             }
           ],
           "osdu:wks:master-data--WellboreOpening:1.0.0": [
@@ -1093,8 +1093,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA 4c8fd8fc.",
-        "CommitDate": "2023-01-26T13:58:43+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA bf27497b.",
+        "CommitDate": "2023-01-26T16:58:29+00:00"
       }
     },
     {
@@ -1298,7 +1298,7 @@
           "osdu:wks:master-data--Wellbore:1.3.0": [
             {
               "Path": "data.VerticalMeasurements[].VerticalMeasurementTypeID",
-              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
             }
           ],
           "osdu:wks:master-data--WellboreOpening:1.0.0": [
@@ -1484,8 +1484,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA 4c8fd8fc.",
-        "CommitDate": "2023-01-26T13:58:43+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA bf27497b.",
+        "CommitDate": "2023-01-26T16:58:29+00:00"
       }
     },
     {
