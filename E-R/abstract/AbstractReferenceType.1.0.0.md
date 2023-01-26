@@ -354,6 +354,7 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [WellActivityProgramType.1.0.0](../reference-data/WellActivityProgramType.1.0.0.md) | allOf | one |  |
 | Included by | [WellActivityType.1.0.0](../reference-data/WellActivityType.1.0.0.md) | allOf | one |  |
 | Included by | [WellboreOpeningStateType.1.0.0](../reference-data/WellboreOpeningStateType.1.0.0.md) | allOf | one |  |
+| Included by | [WellboreReason.1.0.0](../reference-data/WellboreReason.1.0.0.md) | allOf | one |  |
 | Included by | [WellboreTrajectoryType.1.0.0](../reference-data/WellboreTrajectoryType.1.0.0.md) | allOf | one |  |
 | Included by | [WellBusinessIntention.1.0.0](../reference-data/WellBusinessIntention.1.0.0.md) | allOf | one |  |
 | Included by | [WellBusinessIntentionOutcome.1.0.0](../reference-data/WellBusinessIntentionOutcome.1.0.0.md) | allOf | one |  |

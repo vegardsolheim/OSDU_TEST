@@ -468,3 +468,7 @@ The revision of technical assurance in M12 provides richer context for acceptabl
    _Describes the workflows that the technical assurance value is valid or not valid for._<br>(Currently LOCAL, in M13 or later OPEN)
 
 [Back to TOC](#TOC)
+
+---
+
+[Back to Milestone Overview](../README.md)

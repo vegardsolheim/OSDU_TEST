@@ -1,0 +1,439 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellboreReason:AccidentalSidetrack",
+      "kind": "osdu:wks:reference-data--WellboreReason:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Accidental Sidetrack",
+        "Description": "Wellbore was accidentally drilled from parent wellbore - unintentional sidetrack",
+        "Code": "AccidentalSidetrack",
+        "AttributionAuthority": "Shell",
+        "AttributionPublication": "Donation",
+        "AttributionRevision": "M16",
+        "IsTechnicalSideTrack": false,
+        "Source": "Workbook ReferenceValues/Authoring/WellboreReason.1.0.0.xlsx; commit SHA c1ec0f8f.",
+        "CommitDate": "2023-01-12T16:10:13+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellboreReason:CollisionRisk",
+      "kind": "osdu:wks:reference-data--WellboreReason:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Collision Risk",
+        "Description": "Wellbore drilled to address anti-collision risk of previous wellbore",
+        "Code": "CollisionRisk",
+        "AttributionAuthority": "Shell",
+        "AttributionPublication": "Donation",
+        "AttributionRevision": "M16",
+        "IsTechnicalSideTrack": false,
+        "Source": "Workbook ReferenceValues/Authoring/WellboreReason.1.0.0.xlsx; commit SHA c1ec0f8f.",
+        "CommitDate": "2023-01-12T16:10:13+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellboreReason:DeviationControl",
+      "kind": "osdu:wks:reference-data--WellboreReason:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Deviation Control",
+        "Description": "Wellbore constructed to resolve wellbore trajectory problem e.g. off plan",
+        "Code": "DeviationControl",
+        "AttributionAuthority": "Shell",
+        "AttributionPublication": "Donation",
+        "AttributionRevision": "M16",
+        "IsTechnicalSideTrack": false,
+        "Source": "Workbook ReferenceValues/Authoring/WellboreReason.1.0.0.xlsx; commit SHA c1ec0f8f.",
+        "CommitDate": "2023-01-12T16:10:13+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellboreReason:HoleCondition",
+      "kind": "osdu:wks:reference-data--WellboreReason:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Hole Condition",
+        "Description": "Wellbore constructed due to hole condition issues in previous wellbore",
+        "Code": "HoleCondition",
+        "AttributionAuthority": "Shell",
+        "AttributionPublication": "Donation",
+        "AttributionRevision": "M16",
+        "IsTechnicalSideTrack": false,
+        "Source": "Workbook ReferenceValues/Authoring/WellboreReason.1.0.0.xlsx; commit SHA c1ec0f8f.",
+        "CommitDate": "2023-01-12T16:10:13+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellboreReason:LocatorHole",
+      "kind": "osdu:wks:reference-data--WellboreReason:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Locator Hole",
+        "Description": "Wellbore drilled as subsurface locator",
+        "Code": "LocatorHole",
+        "AttributionAuthority": "Shell",
+        "AttributionPublication": "Donation",
+        "AttributionRevision": "M16",
+        "IsTechnicalSideTrack": false,
+        "Source": "Workbook ReferenceValues/Authoring/WellboreReason.1.0.0.xlsx; commit SHA c1ec0f8f.",
+        "CommitDate": "2023-01-12T16:10:13+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellboreReason:LostHole",
+      "kind": "osdu:wks:reference-data--WellboreReason:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Lost Hole",
+        "Description": "Wellbore was abandoned e.g. bypassed",
+        "Code": "LostHole",
+        "AttributionAuthority": "Shell",
+        "AttributionPublication": "Donation",
+        "AttributionRevision": "M16",
+        "IsTechnicalSideTrack": false,
+        "Source": "Workbook ReferenceValues/Authoring/WellboreReason.1.0.0.xlsx; commit SHA c1ec0f8f.",
+        "CommitDate": "2023-01-12T16:10:13+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellboreReason:MainWellbore",
+      "kind": "osdu:wks:reference-data--WellboreReason:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Main Wellbore",
+        "Description": "Initial Wellbore planned for the Well",
+        "Code": "MainWellbore",
+        "AttributionAuthority": "Shell",
+        "AttributionPublication": "Donation",
+        "AttributionRevision": "M16",
+        "IsTechnicalSideTrack": false,
+        "Source": "Workbook ReferenceValues/Authoring/WellboreReason.1.0.0.xlsx; commit SHA c1ec0f8f.",
+        "CommitDate": "2023-01-12T16:10:13+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellboreReason:NewGeologicalTarget",
+      "kind": "osdu:wks:reference-data--WellboreReason:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "New Geological Target",
+        "Description": "Wellbore constructed to drill to changed/new subsurface target location",
+        "Code": "NewGeologicalTarget",
+        "AttributionAuthority": "Shell",
+        "AttributionPublication": "Donation",
+        "AttributionRevision": "M16",
+        "IsTechnicalSideTrack": true,
+        "Source": "Workbook ReferenceValues/Authoring/WellboreReason.1.0.0.xlsx; commit SHA c1ec0f8f.",
+        "CommitDate": "2023-01-12T16:10:13+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellboreReason:NewLateralLeg",
+      "kind": "osdu:wks:reference-data--WellboreReason:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "New Lateral Leg",
+        "Description": "Wellbore constructed as a leg in a multi-lateral well",
+        "Code": "NewLateralLeg",
+        "AttributionAuthority": "Shell",
+        "AttributionPublication": "Donation",
+        "AttributionRevision": "M16",
+        "IsTechnicalSideTrack": true,
+        "Source": "Workbook ReferenceValues/Authoring/WellboreReason.1.0.0.xlsx; commit SHA c1ec0f8f.",
+        "CommitDate": "2023-01-12T16:10:13+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellboreReason:PilotHole",
+      "kind": "osdu:wks:reference-data--WellboreReason:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Pilot Hole",
+        "Description": "Wellbore drilled as a small diameter pilot hole",
+        "Code": "PilotHole",
+        "AttributionAuthority": "Shell",
+        "AttributionPublication": "Donation",
+        "AttributionRevision": "M16",
+        "IsTechnicalSideTrack": false,
+        "Source": "Workbook ReferenceValues/Authoring/WellboreReason.1.0.0.xlsx; commit SHA c1ec0f8f.",
+        "CommitDate": "2023-01-12T16:10:13+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellboreReason:ProgrammeChange",
+      "kind": "osdu:wks:reference-data--WellboreReason:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Programme Change",
+        "Description": "Wellbore constructed due to change in well programme",
+        "Code": "ProgrammeChange",
+        "AttributionAuthority": "Shell",
+        "AttributionPublication": "Donation",
+        "AttributionRevision": "M16",
+        "IsTechnicalSideTrack": true,
+        "Source": "Workbook ReferenceValues/Authoring/WellboreReason.1.0.0.xlsx; commit SHA c1ec0f8f.",
+        "CommitDate": "2023-01-12T16:10:13+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellboreReason:ReSpudded",
+      "kind": "osdu:wks:reference-data--WellboreReason:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Re-spudded",
+        "Description": "Initial wellbore for re-spudded well e.g. previous well lost due to surface hole problem",
+        "Code": "ReSpudded",
+        "AttributionAuthority": "Shell",
+        "AttributionPublication": "Donation",
+        "AttributionRevision": "M16",
+        "IsTechnicalSideTrack": false,
+        "Source": "Workbook ReferenceValues/Authoring/WellboreReason.1.0.0.xlsx; commit SHA c1ec0f8f.",
+        "CommitDate": "2023-01-12T16:10:13+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellboreReason:SidetrackDueToFish",
+      "kind": "osdu:wks:reference-data--WellboreReason:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Sidetrack due to Fish",
+        "Description": "Wellbore drilled due to previous wellbore being lost due to equipment left in hole.",
+        "Code": "SidetrackDueToFish",
+        "AttributionAuthority": "Shell",
+        "AttributionPublication": "Donation",
+        "AttributionRevision": "M16",
+        "IsTechnicalSideTrack": false,
+        "Source": "Workbook ReferenceValues/Authoring/WellboreReason.1.0.0.xlsx; commit SHA c1ec0f8f.",
+        "CommitDate": "2023-01-12T16:10:13+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellboreReason:Unspecified",
+      "kind": "osdu:wks:reference-data--WellboreReason:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Unspecified",
+        "Description": "Reason for Wellbore not known",
+        "Code": "Unspecified",
+        "AttributionAuthority": "Shell",
+        "AttributionPublication": "Donation",
+        "AttributionRevision": "M16",
+        "IsTechnicalSideTrack": false,
+        "Source": "Workbook ReferenceValues/Authoring/WellboreReason.1.0.0.xlsx; commit SHA c1ec0f8f.",
+        "CommitDate": "2023-01-12T16:10:13+00:00"
+      }
+    }
+  ]
+}

@@ -123,6 +123,7 @@ Properties shared with all master-data schema instances.
 | Included by | [Wellbore.1.1.0](../master-data/Wellbore.1.1.0.md) | allOf | one |  |
 | Included by | [Wellbore.1.1.1](../master-data/Wellbore.1.1.1.md) | allOf | one |  |
 | Included by | [Wellbore.1.2.0](../master-data/Wellbore.1.2.0.md) | allOf | one |  |
+| Included by | [Wellbore.1.3.0](../master-data/Wellbore.1.3.0.md) | allOf | one |  |
 | Included by | [WellboreOpening.1.0.0](../master-data/WellboreOpening.1.0.0.md) | allOf | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

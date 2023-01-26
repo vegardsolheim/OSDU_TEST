@@ -1134,16 +1134,28 @@ Changes to entity schemas:
        type of lighting conditions captured in the image.
     3. [`osdu:wks:reference-data--RockImageType:1.0.0`](./reference-data/RockImageType.1.0.0.md) The type of image taken
        of a rock sample. For example a photograph or CT image.
-4. **Formation Integrity Test (FIT/LOT)**
-    1. A
-       new [`osdu:wks:work-product-component--FormationIntegrityTest:1.0.0`](./work-product-component/FormationIntegrityTest.1.0.0.md)
+5. **Formation Integrity Test (FIT/LOT)**
+    1. A new [`osdu:wks:work-product-component--FormationIntegrityTest:1.0.0`](./work-product-component/FormationIntegrityTest.1.0.0.md)
        has been added: _A downhole pressure test performed in open hole to measure formation strength._<br>
        The new type uses new reference value catalogs:
-    2. [FormationIntegritySurfacePressureDataSource.1.0.0](reference-data/FormationIntegritySurfacePressureDataSource.1.0.0.md) &mdash; _The measurement source for Formation Integrity Surface Pressure readings._
-    3. [FormationIntegrityTestResult.1.0.0](reference-data/FormationIntegrityTestResult.1.0.0.md) &mdash; _The set of outcome types from a completed Formation Integrity Test._
-    4. [FormationIntegrityTestType.1.0.0](reference-data/FormationIntegrityTestType.1.0.0.md) &mdash; _The list of different types of Formation Integrity Tests that can be performed._
-    5. [FormationPressureTestType.1.0.0](reference-data/FormationPressureTestType.1.0.0.md) &mdash; _FIT, LOT, XLOT etc. Proposed reference values: Formation Integrity Test, Leak Off Test, Extended Leak Off Test_
-    6. [MudBaseType.1.0.0](reference-data/MudBaseType.1.0.0.md) &mdash; _The base fluid type of the Mud/Drilling Fluid in well at time of the Formation Integrity test._
-5. **Well Activity (Well Execution)**
+        1. [FormationIntegritySurfacePressureDataSource.1.0.0](reference-data/FormationIntegritySurfacePressureDataSource.1.0.0.md)
+           &mdash;_The measurement source for Formation Integrity Surface Pressure readings._
+        2. [FormationIntegrityTestResult.1.0.0](reference-data/FormationIntegrityTestResult.1.0.0.md)&mdash;_The set of
+           outcome types from a completed Formation Integrity Test._
+        3. [FormationIntegrityTestType.1.0.0](reference-data/FormationIntegrityTestType.1.0.0.md)&mdash;_The list of
+           different types of Formation Integrity Tests that can be performed._
+        4. [FormationPressureTestType.1.0.0](reference-data/FormationPressureTestType.1.0.0.md)&mdash;_FIT, LOT, XLOT
+           etc. Proposed reference values: Formation Integrity Test, Leak Off Test, Extended Leak Off Test_
+        5. [MudBaseType.1.0.0](reference-data/MudBaseType.1.0.0.md)&mdash;_The base fluid type of the Mud/Drilling Fluid
+           in well at time of the Formation Integrity test._
+6. **Well Activity (Well Execution)**
     1. [osdu:wks-master-data--WellActivity:1.1.0](master-data/WellActivity.1.1.0.md) is extended by an array of 
        RigAssignments. See also [migration notes](../Guides/MigrationGuides/M16/WellActivity.1.0.0.md).
+7. **Wellbore**
+    1. [`osdu:wks:master-data--Wellbore:1.3.0`](master-data/Wellbore.1.3.0.md) is extended by a `WellboreReasonID`, an
+       informal `FormationNameAtTotalDepth` and an array of `WellboreCosts[]`. Details are listed in
+       the [migration notes](../Guides/MigrationGuides/M16/Wellbore.1.2.0.md). The WellboreReasonID refers to a new
+       reference value list:
+    2. [`osdu:wks:reference-data--WellboreReason:1.0.0`](reference-data/WellboreReason.1.0.0.md)
+       with [change notes](../ReferenceValues/ChangeLogs/M16/README.md#wellborereason100). The catalog content is
+       subject to change and reviewed by PPDM.

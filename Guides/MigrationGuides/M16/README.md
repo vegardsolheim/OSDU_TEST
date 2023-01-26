@@ -10,6 +10,7 @@ Patched schemas to adopt the PPDM description:
 
 * [ConventionalCoreType:1.0.1](ConventionalCoreType.1.0.0.md) 
 * [MarkerType:1.0.1](MarkerType.1.0.0.md) 
+* [VelocityAnalysisMethod:1.0.1](VelocityAnalysisMethod.1.0.0.md)
 
 ## Connected Data Sources/External Data Services EDS
 
@@ -19,6 +20,7 @@ Patched schemas to adopt the PPDM description:
 ## Well Delivery
 
 1. Augmented [WellActivity:1.1.0](WellActivity.1.0.0.md) with support for rig assignments.
+2. Augmented [Wellbore:1.3.0](Wellbore.1.2.0.md)
 
 # Links
 

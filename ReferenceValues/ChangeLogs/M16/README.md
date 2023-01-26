@@ -481,6 +481,37 @@ sorted alphabetically.
 | partition-id:reference-data--UnitOfMeasure:USD                                    | USD                                                               | US Dollar                                                               |-|
 
 
+
 [Back to TOC](#TOC)
 
 ---
+
+## WellboreReason:1.0.0
+
+A new reference value list is added for [master-data--Wellbore:1.3.0](../../../E-R/master-data/Wellbore.1.3.0.md). The
+list is submitted to PPDM for adoption and later governance. The values may therefore be subject to change and later
+deprecation/supersession.
+
+| `id`                                                            | Name                  | Description                                                                              |
+|-----------------------------------------------------------------|-----------------------|------------------------------------------------------------------------------------------|
+| partition-id:reference-data--WellboreReason:AccidentalSidetrack | Accidental Sidetrack  | Wellbore was accidentally drilled from parent wellbore - unintentional sidetrack         |-|
+| partition-id:reference-data--WellboreReason:CollisionRisk       | Collision Risk        | Wellbore drilled to address anti-collision risk of previous wellbore                     |-|
+| partition-id:reference-data--WellboreReason:DeviationControl    | Deviation Control     | Wellbore constructed to resolve wellbore trajectory problem e.g. off plan                |-|
+| partition-id:reference-data--WellboreReason:HoleCondition       | Hole Condition        | Wellbore constructed due to hole condition issues in previous wellbore                   |-|
+| partition-id:reference-data--WellboreReason:LocatorHole         | Locator Hole          | Wellbore drilled as subsurface locator                                                   |-|
+| partition-id:reference-data--WellboreReason:LostHole            | Lost Hole             | Wellbore was abandoned e.g. bypassed                                                     |-|
+| partition-id:reference-data--WellboreReason:MainWellbore        | Main Wellbore         | Initial Wellbore planned for the Well                                                    |-|
+| partition-id:reference-data--WellboreReason:NewGeologicalTarget | New Geological Target | Wellbore constructed to drill to changed/new subsurface target location                  |-|
+| partition-id:reference-data--WellboreReason:NewLateralLeg       | New Lateral Leg       | Wellbore constructed as a leg in a multi-lateral well                                    |-|
+| partition-id:reference-data--WellboreReason:PilotHole           | Pilot Hole            | Wellbore drilled as a small diameter pilot hole                                          |-|
+| partition-id:reference-data--WellboreReason:ProgrammeChange     | Programme Change      | Wellbore constructed due to change in well programme                                     |-|
+| partition-id:reference-data--WellboreReason:ReSpudded           | Re-spudded            | Initial wellbore for re-spudded well e.g. previous well lost due to surface hole problem |-|
+| partition-id:reference-data--WellboreReason:SidetrackDueToFish  | Sidetrack due to Fish | Wellbore drilled due to previous wellbore being lost due to equipment left in hole.      |-|
+| partition-id:reference-data--WellboreReason:Unspecified         | Unspecified           | Reason for Wellbore not known                                                            |-|
+
+
+[Back to TOC](#TOC)
+
+---
+
+[Back to Milestone Overview](../README.md)
