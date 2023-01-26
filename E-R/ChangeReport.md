@@ -1114,7 +1114,17 @@ Changes to entity schemas:
        includes now
        [AbstractProjectActivity:1.1.0](./abstract/AbstractProjectActivity.1.1.0.md) for dynamic extensions and 
        governance via ActivityTemplate, see [note](../Guides/MigrationGuides/M16/ConnectedSourceRegistryEntry.1.1.0.md). 
-3. **Rock Image**
+3. **Earth Modelling/Reservoir**
+    1. New work-product-component types:
+        1. [`osdu:wks:work-product-component--FluidBoundaryInterpretation:1.0.0`](work-product-component/FluidBoundaryInterpretation.1.0.0.md)
+           _FluidBoundary information associated to Fluid boundary-related objects  (planes, triangulated surfaces)._
+        2. [`osdu:wks:work-product-component--SealedVolumeFramework:1.0.0`](work-product-component/SealedVolumeFramework.1.0.0.md)
+           _Sealed volume model representations associated to geometric elements such as faults, horizons, and
+           intrusions on a scale of meters to kilometers._
+    2. Reference values for:
+        1. [`osdu:wks:reference-data--FluidContactType:1.0.0`](reference-data/FluidContactType.1.0.0.md) _Describes the
+           kind of contact of this boundary._
+4. **Rock Image**
     1. New [`osdu:wks:work-product-component--RockImage:1.0.0`](./work-product-component/RockImage.1.0.0.md): An image
        taken of a rock sample such as a core, sidewall core or thin section slide. An image could be a photograph, scan,
        etc., representing a visual representation of the rock sample. <br>Worked examples
@@ -1124,6 +1134,6 @@ Changes to entity schemas:
        type of lighting conditions captured in the image.
     3. [`osdu:wks:reference-data--RockImageType:1.0.0`](./reference-data/RockImageType.1.0.0.md) The type of image taken
        of a rock sample. For example a photograph or CT image.
-4. **Well Activity (Well Execution)**
+5. **Well Activity (Well Execution)**
     1. [osdu:wks-master-data--WellActivity:1.1.0](master-data/WellActivity.1.1.0.md) is extended by an array of 
        RigAssignments. See also [migration notes](../Guides/MigrationGuides/M16/WellActivity.1.0.0.md).
