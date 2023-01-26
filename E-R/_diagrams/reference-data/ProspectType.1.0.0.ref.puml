@@ -113,6 +113,7 @@ ProcessedInSAR  →  GeoContexts[].GeoTypeID
 ReservoirCompartmentInterpretation  →  GeoContexts[].GeoTypeID
 RockFluidOrganizationInterpretation  →  GeoContexts[].GeoTypeID
 RockFluidUnitInterpretation  →  GeoContexts[].GeoTypeID
+RockImage  →  GeoContexts[].GeoTypeID
 RockSampleAnalysis  →  GeoContexts[].GeoTypeID
 SealedSurfaceFramework  →  GeoContexts[].GeoTypeID
 SealedVolumeFramework  →  GeoContexts[].GeoTypeID

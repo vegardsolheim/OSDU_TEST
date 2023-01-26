@@ -336,6 +336,10 @@ RockFluidUnitInterpretation  →  SpatialArea.AsIngestedCoordinates.CoordinateRe
 RockFluidUnitInterpretation  →  SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 RockFluidUnitInterpretation  →  SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID
 RockFluidUnitInterpretation  →  SpatialPoint.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+RockImage  →  SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID
+RockImage  →  SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+RockImage  →  SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID
+RockImage  →  SpatialPoint.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 RockSampleAnalysis  →  SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID
 RockSampleAnalysis  →  SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 RockSampleAnalysis  →  SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID

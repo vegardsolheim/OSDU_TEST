@@ -165,6 +165,8 @@ RockFluidOrganizationInterpretation  →  SpatialArea.QualitativeSpatialAccuracy
 RockFluidOrganizationInterpretation  →  SpatialPoint.QualitativeSpatialAccuracyTypeID
 RockFluidUnitInterpretation  →  SpatialArea.QualitativeSpatialAccuracyTypeID
 RockFluidUnitInterpretation  →  SpatialPoint.QualitativeSpatialAccuracyTypeID
+RockImage  →  SpatialArea.QualitativeSpatialAccuracyTypeID
+RockImage  →  SpatialPoint.QualitativeSpatialAccuracyTypeID
 RockSampleAnalysis  →  SpatialArea.QualitativeSpatialAccuracyTypeID
 RockSampleAnalysis  →  SpatialPoint.QualitativeSpatialAccuracyTypeID
 SealedSurfaceFramework  →  SpatialArea.QualitativeSpatialAccuracyTypeID

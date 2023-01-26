@@ -225,6 +225,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Carbon Capture Storage**<br>
   (PlayType) An intention or development to sequester and/or store CO2 in the subsurface. Carbon Capture Storage is represented as PlayType in OSDU.<br>
     &rarr; _OSDU types/schemas:_ [AbstractGeoPlayContext](../../E-R/abstract/AbstractGeoPlayContext.1.0.0.md), [master-data--Play](../../E-R/master-data/Play.1.0.0.md)
+<a name="Case-Sensitivity"></a>
+* **Case Sensitivity**<br>
+  (OSDU Platform) Some implementations impose restrictions regarding case sensitivity in names.<br>
+    &rarr; _Schema Usage Guide:_ [Appendix D.1.3 Schema Identifier `kind` Limitations](93-OSDU-Schemas.md#appendix-d13-schema-identifier-kind-limitations)
 <a name="Casing-Design"></a>
 * **Casing Design**<br>
   (OSDU entity type **CasingDesign** in group-type master-data) Description: _The design of the Casing in a wellbore_<br>
@@ -357,11 +361,8 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
     &rarr; _OSDU types/schemas:_ [reference-data--CoordinateReferenceSystem](../../E-R/reference-data/CoordinateReferenceSystem.1.1.0.md)
 <a name="Coordinate-Reference-System-CRS"></a>
 * **Coordinate Reference System (CRS)**
-* **Coordinate Reference System (CRS)**<br>
-    (IOGP/EPSG) Coordinate system that is related to an object by a datum.
-          1. Note: for 'geodetic datum' and 'vertical datum', the object will be the Earth.
-          2. Note: 'coordinate reference system' is normally abbreviated to CRS.
-          3. Note: types of CRS distinguished in ISO 19111 are: 'geodetic CRS', 'projected CRS', 'vertical CRS', and 'engineering CRS'. In the EPSG Dataset 'geodetic CRS' is sub-divided into 'geocentric CRS', 'geographic 3D CRS', and 'geographic 2D CRS'.
+  * **Coordinate Reference System (CRS)**<br>
+    (IOGP/EPSG) Coordinate system that is related to an object by a datum.      1. Note: for 'geodetic datum' and 'vertical datum', the object will be the Earth.      2. Note: 'coordinate reference system' is normally abbreviated to CRS.      3. Note: types of CRS distinguished in ISO 19111 are: 'geodetic CRS', 'projected CRS', 'vertical CRS', and 'engineering CRS'. In the EPSG Dataset 'geodetic CRS' is sub-divided into 'geocentric CRS', 'geographic 3D CRS', and 'geographic 2D CRS'.
   * **Coordinate Reference System (CRS)**<br>
     (OSDU) Along the IOGP/EPSG definition of Coordinate Reference System, in OSDU represented as a reference-data schema and their values or records.<br>
       &rarr; _Schema Usage Guide:_ [4.2.3 Conventions for CoordinateReferenceSystem and CoordinateTransformation](04-FrameOfReference.md#423-conventions-for-coordinatereferencesystem-and-coordinatetransformation)   <br>&rarr; _OSDU types/schemas:_ [reference-data--CoordinateReferenceSystem](../../E-R/reference-data/CoordinateReferenceSystem.1.1.0.md)
@@ -720,14 +721,6 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **File WITSML**<br>
   (OSDU entity type **File.WITSML** in group-type dataset) Description: _Schema describing a WITSML file resource._<br>
     &rarr; _OSDU types/schemas:_ [dataset--File.WITSML](../../E-R/dataset/File.WITSML.1.0.0.md)
-<a name="Fluid-Boundary-Interpretation"></a>
-* **Fluid Boundary Interpretation**<br>
-  (OSDU entity type **FluidBoundaryInterpretation** in group-type work-product-component) Description: _FluidBoundary information  associated to Fluid boundary-related objects  (planes, triangulated surfaces)_<br>
-    &rarr; _OSDU types/schemas:_ [work-product-component--FluidBoundaryInterpretation](../../E-R/work-product-component/FluidBoundaryInterpretation.1.0.0.md)
-<a name="Fluid-Contact-Type"></a>
-* **Fluid Contact Type**<br>
-  (OSDU entity type **FluidContactType** in group-type reference-data) Description: _Describes the kind of contact of this boundary._<br>
-    &rarr; _OSDU types/schemas:_ [reference-data--FluidContactType](../../E-R/reference-data/FluidContactType.1.0.0.md)
 <a name="Fluid-Phase-Type"></a>
 * **Fluid Phase Type**<br>
   (OSDU entity type **FluidPhaseType** in group-type reference-data) Description: _The fluid phase present in a geological unit's pore space. Examples: aquifer, gas cap, oil column, etc._<br>
@@ -947,6 +940,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Ijk Grid Representation**<br>
   (OSDU entity type **IjkGridRepresentation** in group-type work-product-component) Description: _Definition of a collection of hexahedra which are organized and indexable by means of 3 (almost orthogonal) directions and called I, J and K._<br>
     &rarr; _OSDU types/schemas:_ [work-product-component--IjkGridRepresentation](../../E-R/work-product-component/IjkGridRepresentation.1.0.0.md)
+<a name="Image-Lighting-Condition"></a>
+* **Image Lighting Condition**<br>
+  (OSDU entity type **ImageLightingCondition** in group-type reference-data) Description: _The type of lighting conditions captured in the image._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--ImageLightingCondition](../../E-R/reference-data/ImageLightingCondition.1.0.0.md)
 <a name="In-SAR-Application"></a>
 * **In SAR Application**<br>
   (OSDU entity type **InSARApplication** in group-type reference-data) Description: _The primary business application of the InSAR data set_<br>
@@ -1027,6 +1024,8 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
   2. source or context identifier, which will not be included in the record `id`, e.g., `wks` for OSDU well-known schemas.
   3. group-type--IndividualType - the type name.
   4. the schema's semantic version number in the form major.minor.patch, where major, minor and patch are the numeric version numbers. The version numbers are separated by dots `.`.
+
+  Although OSDU kinds are consistently mixed case, some sub-systems operate case-insensitive. Two kinds considered as different entities may not only differ by casing.
 <a name="Kingdom"></a>
 * **Kingdom**<br>
   (GeoPoliticalEntityType) Area governed by a Kingdom-like related system. Kingdom is represented as GeoPoliticalEntityType in OSDU.<br>
@@ -1762,6 +1761,14 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Rock Fluid Unit Interpretation**<br>
   (OSDU entity type **RockFluidUnitInterpretation** in group-type work-product-component) Description: _A type of rock fluid feature-interpretation , this class identifies a rock fluid feature by its phase._<br>
     &rarr; _OSDU types/schemas:_ [work-product-component--RockFluidUnitInterpretation](../../E-R/work-product-component/RockFluidUnitInterpretation.1.0.0.md)
+<a name="Rock-Image"></a>
+* **Rock Image**<br>
+  (OSDU entity type **RockImage** in group-type work-product-component) Description: _An image taken of a rock sample such as a core, sidewall core or thin section slide. An image could be a photograph, scan, etc representing a visual representation of the rock sample._<br>
+    &rarr; _OSDU types/schemas:_ [work-product-component--RockImage](../../E-R/work-product-component/RockImage.1.0.0.md)
+<a name="Rock-Image-Type"></a>
+* **Rock Image Type**<br>
+  (OSDU entity type **RockImageType** in group-type reference-data) Description: _The type of image taken of a rock sample. For example a photograph or CT image_<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--RockImageType](../../E-R/reference-data/RockImageType.1.0.0.md)
 <a name="Rock-Sample"></a>
 * **Rock Sample**<br>
   (OSDU entity type **RockSample** in group-type master-data) Description: _A rock sample retrieved from an outcrop or Well.  It can be core, sample cut from core, cutting, outcrop, slide etc._<br>
@@ -1848,10 +1855,6 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Sealed Surface Framework**<br>
   (OSDU entity type **SealedSurfaceFramework** in group-type work-product-component) Description: _Sealed structural model representations associated to geometric elements such as faults, horizons, and intrusions on a scale of meters to kilometers._<br>
     &rarr; _OSDU types/schemas:_ [work-product-component--SealedSurfaceFramework](../../E-R/work-product-component/SealedSurfaceFramework.1.0.0.md)
-<a name="Sealed-Volume-Framework"></a>
-* **Sealed Volume Framework**<br>
-  (OSDU entity type **SealedVolumeFramework** in group-type work-product-component) Description: _Sealed volume model representations associated to geometric elements such as faults, horizons, and intrusions on a scale of meters to kilometers._<br>
-    &rarr; _OSDU types/schemas:_ [work-product-component--SealedVolumeFramework](../../E-R/work-product-component/SealedVolumeFramework.1.0.0.md)
 <a name="Section-Type"></a>
 * **Section Type**<br>
   (OSDU entity type **SectionType** in group-type reference-data) Description: _Used to describe the type of sections._<br>
@@ -2378,7 +2381,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Well-Activity"></a>
 * **Well Activity**<br>
   (OSDU entity type **WellActivity** in group-type master-data) Description: _A Well Activity is a operation performed on a well to accomplish a predetermined objective. This may be as short as a few hours in duration, or may last several days, weeks or even months. It will have one or more associated daily Operations Reports, and may have other associated data as well._<br>
-    &rarr; _OSDU types/schemas:_ [master-data--WellActivity](../../E-R/master-data/WellActivity.1.0.0.md)
+    &rarr; _OSDU types/schemas:_ [master-data--WellActivity](../../E-R/master-data/WellActivity.1.1.0.md)
 <a name="Well-Activity-Phase-Type"></a>
 * **Well Activity Phase Type**<br>
   (OSDU entity type **WellActivityPhaseType** in group-type reference-data) Description: _Key milestones in a well activity program, usually based on the major sections of the well or non well-related work_<br>

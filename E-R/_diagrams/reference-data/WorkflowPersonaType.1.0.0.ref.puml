@@ -102,6 +102,8 @@ RockFluidOrganizationInterpretation  →  TechnicalAssurances[].AcceptableUsage[
 RockFluidOrganizationInterpretation  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona
 RockFluidUnitInterpretation  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
 RockFluidUnitInterpretation  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona
+RockImage  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
+RockImage  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona
 RockSampleAnalysis  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
 RockSampleAnalysis  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona
 SealedSurfaceFramework  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona

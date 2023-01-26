@@ -652,7 +652,7 @@
             "BoundingBoxEastBoundLongitude": 51.47,
             "BoundingBoxNorthBoundLatitude": 12.03,
             "BoundingBoxSouthBoundLatitude": -1.71,
-            "BoundingBoxWestBoundLongitude": 40.99,
+            "BoundingBoxWestBoundLongitude": 40.98,
             "Description": "Somalia - onshore.",
             "Name": "Somalia - onshore"
           },
@@ -696,7 +696,7 @@
               "BoundingBoxEastBoundLongitude": 51.47,
               "BoundingBoxNorthBoundLatitude": 12.03,
               "BoundingBoxSouthBoundLatitude": -1.71,
-              "BoundingBoxWestBoundLongitude": 40.99,
+              "BoundingBoxWestBoundLongitude": 40.98,
               "Description": "Somalia - onshore.",
               "Name": "Somalia - onshore"
             },
@@ -722,7 +722,7 @@
                 "coordinates": [
                   [
                     [
-                      40.99,
+                      40.98,
                       -1.71
                     ],
                     [
@@ -734,11 +734,11 @@
                       12.03
                     ],
                     [
-                      40.99,
+                      40.98,
                       12.03
                     ],
                     [
-                      40.99,
+                      40.98,
                       -1.71
                     ]
                   ]
@@ -747,8 +747,8 @@
             }
           ]
         },
-        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.1.0.json; commit SHA 79303072.",
-        "CommitDate": "2022-09-30T15:43:57+02:00"
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.1.0.json; commit SHA ad1bf0bf.",
+        "CommitDate": "2022-12-21T08:41:03+01:00"
       }
     },
     {
@@ -3626,7 +3626,7 @@
         "CodeAsNumber": 1672,
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
-        "CoordTfmVersion": "EPSG-Nld",
+        "CoordTfmVersion": "EPSG-Nld 2000",
         "Description": "Parameter values from Amersfoort to ETRS89 (1) (code 1751) assuming that ETRS89 is equivalent to WGS 84 within the accuracy of the transformation. Replaces Amersfoort to WGS 84 (1) (code 1112). Replaced by Amersfoort to WGS 84 (3) (code 15934).",
         "ID": "EPSG::1672",
         "Kind": "Transformation",
@@ -3665,7 +3665,7 @@
             "Name": "(null/copy) Approximation for medium and low accuracy applications assuming equality between plate-fixed static and earth-fixed dynamic CRSs, ignoring static/dynamic CRS differences."
           }
         },
-        "RevisionDate": "2020-03-14T00:00:00+00:00",
+        "RevisionDate": "2023-01-17T00:00:00+00:00",
         "SourceCRS": {
           "AuthorityCode": {
             "Authority": "EPSG",
@@ -3747,8 +3747,8 @@
             }
           ]
         },
-        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.1.0.json; commit SHA 79303072.",
-        "CommitDate": "2022-09-30T15:43:57+02:00"
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.1.0.json; commit SHA ad1bf0bf.",
+        "CommitDate": "2022-12-21T08:41:03+01:00"
       }
     },
     {
@@ -4237,7 +4237,7 @@
         "CodeAsNumber": 4833,
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
-        "CoordTfmVersion": "OGP-Nld",
+        "CoordTfmVersion": "OGP-Nld 2008",
         "Description": "Parameter values from Amersfoort to ETRS89 (5) (tfm code 4830) assuming that ETRS89 is equivalent to WGS 84 within the accuracy of the transformation. Replaces Amersfoort to WGS 84 (3) (code 15934).",
         "ID": "EPSG::4833",
         "Kind": "Transformation",
@@ -4276,7 +4276,7 @@
             "Name": "(null/copy) Approximation for medium and low accuracy applications assuming equality between plate-fixed static and earth-fixed dynamic CRSs, ignoring static/dynamic CRS differences."
           }
         },
-        "RevisionDate": "2020-03-14T00:00:00+00:00",
+        "RevisionDate": "2023-01-17T00:00:00+00:00",
         "SourceCRS": {
           "AuthorityCode": {
             "Authority": "EPSG",
@@ -4358,8 +4358,8 @@
             }
           ]
         },
-        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.1.0.json; commit SHA 79303072.",
-        "CommitDate": "2022-09-30T15:43:57+02:00"
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.1.0.json; commit SHA ad1bf0bf.",
+        "CommitDate": "2022-12-21T08:41:03+01:00"
       }
     },
     {
@@ -6809,7 +6809,7 @@
               "Authority": "EPSG",
               "Code": 3466
             },
-            "BoundingBoxEastBoundLongitude": 110.007,
+            "BoundingBoxEastBoundLongitude": 110.01,
             "BoundingBoxNorthBoundLatitude": 39.0,
             "BoundingBoxSouthBoundLatitude": 35.0,
             "BoundingBoxWestBoundLongitude": 107.0,
@@ -6853,7 +6853,7 @@
                 "Authority": "EPSG",
                 "Code": 3466
               },
-              "BoundingBoxEastBoundLongitude": 110.007,
+              "BoundingBoxEastBoundLongitude": 110.01,
               "BoundingBoxNorthBoundLatitude": 39.0,
               "BoundingBoxSouthBoundLatitude": 35.0,
               "BoundingBoxWestBoundLongitude": 107.0,
@@ -6886,11 +6886,11 @@
                       35.0
                     ],
                     [
-                      110.007,
+                      110.01,
                       35.0
                     ],
                     [
-                      110.007,
+                      110.01,
                       39.0
                     ],
                     [
@@ -6907,8 +6907,8 @@
             }
           ]
         },
-        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.1.0.json; commit SHA 79303072.",
-        "CommitDate": "2022-09-30T15:43:57+02:00"
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.1.0.json; commit SHA ad1bf0bf.",
+        "CommitDate": "2022-12-21T08:41:03+01:00"
       }
     },
     {
@@ -11469,7 +11469,7 @@
             "BoundingBoxEastBoundLongitude": 13.84,
             "BoundingBoxNorthBoundLatitude": 55.09,
             "BoundingBoxSouthBoundLatitude": 47.27,
-            "BoundingBoxWestBoundLongitude": 5.87,
+            "BoundingBoxWestBoundLongitude": 5.86,
             "Description": "Germany - states of former West Germany onshore - Baden-Wurtemberg, Bayern, Bremen, Hamburg, Hessen, Niedersachsen, Nordrhein-Westfalen, Rheinland-Pfalz, Saarland, Schleswig-Holstein.",
             "Name": "Germany - West Germany all states"
           },
@@ -11513,7 +11513,7 @@
               "BoundingBoxEastBoundLongitude": 13.84,
               "BoundingBoxNorthBoundLatitude": 55.09,
               "BoundingBoxSouthBoundLatitude": 47.27,
-              "BoundingBoxWestBoundLongitude": 5.87,
+              "BoundingBoxWestBoundLongitude": 5.86,
               "Description": "Germany - states of former West Germany onshore - Baden-Wurtemberg, Bayern, Bremen, Hamburg, Hessen, Niedersachsen, Nordrhein-Westfalen, Rheinland-Pfalz, Saarland, Schleswig-Holstein.",
               "Name": "Germany - West Germany all states"
             },
@@ -11539,7 +11539,7 @@
                 "coordinates": [
                   [
                     [
-                      5.87,
+                      5.86,
                       47.27
                     ],
                     [
@@ -11551,11 +11551,11 @@
                       55.09
                     ],
                     [
-                      5.87,
+                      5.86,
                       55.09
                     ],
                     [
-                      5.87,
+                      5.86,
                       47.27
                     ]
                   ]
@@ -11564,8 +11564,8 @@
             }
           ]
         },
-        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.1.0.json; commit SHA 79303072.",
-        "CommitDate": "2022-09-30T15:43:57+02:00"
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.1.0.json; commit SHA ad1bf0bf.",
+        "CommitDate": "2022-12-21T08:41:03+01:00"
       }
     },
     {
@@ -12067,7 +12067,7 @@
               "Code": 2420
             },
             "BoundingBoxEastBoundLongitude": 31.59,
-            "BoundingBoxNorthBoundLatitude": 71.21,
+            "BoundingBoxNorthBoundLatitude": 71.24,
             "BoundingBoxSouthBoundLatitude": 34.88,
             "BoundingBoxWestBoundLongitude": -9.56,
             "Description": "Austria; Belgium; Denmark; Finland; Faroe islands; France; Germany (west); Gibraltar; Greece; Italy; Luxembourg; Netherlands; Norway; Portugal; Spain; Sweden; Switzerland.",
@@ -12111,7 +12111,7 @@
                 "Code": 2420
               },
               "BoundingBoxEastBoundLongitude": 31.59,
-              "BoundingBoxNorthBoundLatitude": 71.21,
+              "BoundingBoxNorthBoundLatitude": 71.24,
               "BoundingBoxSouthBoundLatitude": 34.88,
               "BoundingBoxWestBoundLongitude": -9.56,
               "Description": "Austria; Belgium; Denmark; Finland; Faroe islands; France; Germany (west); Gibraltar; Greece; Italy; Luxembourg; Netherlands; Norway; Portugal; Spain; Sweden; Switzerland.",
@@ -12148,11 +12148,11 @@
                     ],
                     [
                       31.59,
-                      71.21
+                      71.24
                     ],
                     [
                       -9.56,
-                      71.21
+                      71.24
                     ],
                     [
                       -9.56,
@@ -12164,8 +12164,8 @@
             }
           ]
         },
-        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.1.0.json; commit SHA 79303072.",
-        "CommitDate": "2022-09-30T15:43:57+02:00"
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.1.0.json; commit SHA ad1bf0bf.",
+        "CommitDate": "2022-12-21T08:41:03+01:00"
       }
     },
     {
@@ -12666,7 +12666,7 @@
               "Authority": "EPSG",
               "Code": 2330
             },
-            "BoundingBoxEastBoundLongitude": 11.14,
+            "BoundingBoxEastBoundLongitude": 10.86,
             "BoundingBoxNorthBoundLatitude": 62.01,
             "BoundingBoxSouthBoundLatitude": 51.03,
             "BoundingBoxWestBoundLongitude": -5.05,
@@ -12710,7 +12710,7 @@
                 "Authority": "EPSG",
                 "Code": 2330
               },
-              "BoundingBoxEastBoundLongitude": 11.14,
+              "BoundingBoxEastBoundLongitude": 10.86,
               "BoundingBoxNorthBoundLatitude": 62.01,
               "BoundingBoxSouthBoundLatitude": 51.03,
               "BoundingBoxWestBoundLongitude": -5.05,
@@ -12743,11 +12743,11 @@
                       51.03
                     ],
                     [
-                      11.14,
+                      10.86,
                       51.03
                     ],
                     [
-                      11.14,
+                      10.86,
                       62.01
                     ],
                     [
@@ -12764,8 +12764,8 @@
             }
           ]
         },
-        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.1.0.json; commit SHA 79303072.",
-        "CommitDate": "2022-09-30T15:43:57+02:00"
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.1.0.json; commit SHA ad1bf0bf.",
+        "CommitDate": "2022-12-21T08:41:03+01:00"
       }
     },
     {
@@ -12815,7 +12815,7 @@
               "Authority": "EPSG",
               "Code": 2330
             },
-            "BoundingBoxEastBoundLongitude": 11.14,
+            "BoundingBoxEastBoundLongitude": 10.86,
             "BoundingBoxNorthBoundLatitude": 62.01,
             "BoundingBoxSouthBoundLatitude": 51.03,
             "BoundingBoxWestBoundLongitude": -5.05,
@@ -12859,7 +12859,7 @@
                 "Authority": "EPSG",
                 "Code": 2330
               },
-              "BoundingBoxEastBoundLongitude": 11.14,
+              "BoundingBoxEastBoundLongitude": 10.86,
               "BoundingBoxNorthBoundLatitude": 62.01,
               "BoundingBoxSouthBoundLatitude": 51.03,
               "BoundingBoxWestBoundLongitude": -5.05,
@@ -12892,11 +12892,11 @@
                       51.03
                     ],
                     [
-                      11.14,
+                      10.86,
                       51.03
                     ],
                     [
-                      11.14,
+                      10.86,
                       62.01
                     ],
                     [
@@ -12913,8 +12913,8 @@
             }
           ]
         },
-        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.1.0.json; commit SHA 5443886a.",
-        "CommitDate": "2022-04-13T18:16:39+02:00"
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.1.0.json; commit SHA ad1bf0bf.",
+        "CommitDate": "2022-12-21T08:41:03+01:00"
       }
     },
     {
@@ -12976,7 +12976,7 @@
               "Authority": "EPSG",
               "Code": 2330
             },
-            "BoundingBoxEastBoundLongitude": 11.14,
+            "BoundingBoxEastBoundLongitude": 10.86,
             "BoundingBoxNorthBoundLatitude": 62.01,
             "BoundingBoxSouthBoundLatitude": 51.03,
             "BoundingBoxWestBoundLongitude": -5.05,
@@ -13020,7 +13020,7 @@
                 "Authority": "EPSG",
                 "Code": 2330
               },
-              "BoundingBoxEastBoundLongitude": 11.14,
+              "BoundingBoxEastBoundLongitude": 10.86,
               "BoundingBoxNorthBoundLatitude": 62.01,
               "BoundingBoxSouthBoundLatitude": 51.03,
               "BoundingBoxWestBoundLongitude": -5.05,
@@ -13053,11 +13053,11 @@
                       51.03
                     ],
                     [
-                      11.14,
+                      10.86,
                       51.03
                     ],
                     [
-                      11.14,
+                      10.86,
                       62.01
                     ],
                     [
@@ -13074,8 +13074,8 @@
             }
           ]
         },
-        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.1.0.json; commit SHA 79303072.",
-        "CommitDate": "2022-09-30T15:43:57+02:00"
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.1.0.json; commit SHA ad1bf0bf.",
+        "CommitDate": "2022-12-21T08:41:03+01:00"
       }
     },
     {
@@ -13125,7 +13125,7 @@
               "Authority": "EPSG",
               "Code": 2332
             },
-            "BoundingBoxEastBoundLongitude": 38.0,
+            "BoundingBoxEastBoundLongitude": 38.01,
             "BoundingBoxNorthBoundLatitude": 84.73,
             "BoundingBoxSouthBoundLatitude": 65.0,
             "BoundingBoxWestBoundLongitude": -3.35,
@@ -13169,7 +13169,7 @@
                 "Authority": "EPSG",
                 "Code": 2332
               },
-              "BoundingBoxEastBoundLongitude": 38.0,
+              "BoundingBoxEastBoundLongitude": 38.01,
               "BoundingBoxNorthBoundLatitude": 84.73,
               "BoundingBoxSouthBoundLatitude": 65.0,
               "BoundingBoxWestBoundLongitude": -3.35,
@@ -13202,11 +13202,11 @@
                       65.0
                     ],
                     [
-                      38.0,
+                      38.01,
                       65.0
                     ],
                     [
-                      38.0,
+                      38.01,
                       84.73
                     ],
                     [
@@ -13223,8 +13223,8 @@
             }
           ]
         },
-        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.1.0.json; commit SHA 5443886a.",
-        "CommitDate": "2022-04-13T18:16:39+02:00"
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.1.0.json; commit SHA ad1bf0bf.",
+        "CommitDate": "2022-12-21T08:41:03+01:00"
       }
     },
     {
@@ -13286,7 +13286,7 @@
               "Authority": "EPSG",
               "Code": 2332
             },
-            "BoundingBoxEastBoundLongitude": 38.0,
+            "BoundingBoxEastBoundLongitude": 38.01,
             "BoundingBoxNorthBoundLatitude": 84.73,
             "BoundingBoxSouthBoundLatitude": 65.0,
             "BoundingBoxWestBoundLongitude": -3.35,
@@ -13330,7 +13330,7 @@
                 "Authority": "EPSG",
                 "Code": 2332
               },
-              "BoundingBoxEastBoundLongitude": 38.0,
+              "BoundingBoxEastBoundLongitude": 38.01,
               "BoundingBoxNorthBoundLatitude": 84.73,
               "BoundingBoxSouthBoundLatitude": 65.0,
               "BoundingBoxWestBoundLongitude": -3.35,
@@ -13363,11 +13363,11 @@
                       65.0
                     ],
                     [
-                      38.0,
+                      38.01,
                       65.0
                     ],
                     [
-                      38.0,
+                      38.01,
                       84.73
                     ],
                     [
@@ -13384,8 +13384,8 @@
             }
           ]
         },
-        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.1.0.json; commit SHA 79303072.",
-        "CommitDate": "2022-09-30T15:43:57+02:00"
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.1.0.json; commit SHA ad1bf0bf.",
+        "CommitDate": "2022-12-21T08:41:03+01:00"
       }
     },
     {
@@ -13440,7 +13440,7 @@
             "BoundingBoxNorthBoundLatitude": 51.56,
             "BoundingBoxSouthBoundLatitude": 41.15,
             "BoundingBoxWestBoundLongitude": -9.86,
-            "Description": "France - onshore and offshore, mainland and Corsica.",
+            "Description": "France - onshore and offshore, mainland and Corsica (France m\u00e9tropolitaine including Corsica).",
             "Name": "France"
           },
           "Name": "France",
@@ -13484,7 +13484,7 @@
               "BoundingBoxNorthBoundLatitude": 51.56,
               "BoundingBoxSouthBoundLatitude": 41.15,
               "BoundingBoxWestBoundLongitude": -9.86,
-              "Description": "France - onshore and offshore, mainland and Corsica.",
+              "Description": "France - onshore and offshore, mainland and Corsica (France m\u00e9tropolitaine including Corsica).",
               "Name": "France"
             },
             "Name": "France",
@@ -13534,8 +13534,8 @@
             }
           ]
         },
-        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.1.0.json; commit SHA 79303072.",
-        "CommitDate": "2022-09-30T15:43:57+02:00"
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.1.0.json; commit SHA ad1bf0bf.",
+        "CommitDate": "2022-12-21T08:41:03+01:00"
       }
     },
     {
@@ -13885,7 +13885,7 @@
               "Authority": "EPSG",
               "Code": 2601
             },
-            "BoundingBoxEastBoundLongitude": 38.0,
+            "BoundingBoxEastBoundLongitude": 38.01,
             "BoundingBoxNorthBoundLatitude": 84.73,
             "BoundingBoxSouthBoundLatitude": 62.0,
             "BoundingBoxWestBoundLongitude": -3.35,
@@ -13929,7 +13929,7 @@
                 "Authority": "EPSG",
                 "Code": 2601
               },
-              "BoundingBoxEastBoundLongitude": 38.0,
+              "BoundingBoxEastBoundLongitude": 38.01,
               "BoundingBoxNorthBoundLatitude": 84.73,
               "BoundingBoxSouthBoundLatitude": 62.0,
               "BoundingBoxWestBoundLongitude": -3.35,
@@ -13962,11 +13962,11 @@
                       62.0
                     ],
                     [
-                      38.0,
+                      38.01,
                       62.0
                     ],
                     [
-                      38.0,
+                      38.01,
                       84.73
                     ],
                     [
@@ -13983,8 +13983,8 @@
             }
           ]
         },
-        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.1.0.json; commit SHA 79303072.",
-        "CommitDate": "2022-09-30T15:43:57+02:00"
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.1.0.json; commit SHA ad1bf0bf.",
+        "CommitDate": "2022-12-21T08:41:03+01:00"
       }
     },
     {
@@ -14035,8 +14035,8 @@
               "Authority": "EPSG",
               "Code": 2334
             },
-            "BoundingBoxEastBoundLongitude": 11.14,
-            "BoundingBoxNorthBoundLatitude": 62.0,
+            "BoundingBoxEastBoundLongitude": 10.81,
+            "BoundingBoxNorthBoundLatitude": 62.01,
             "BoundingBoxSouthBoundLatitude": 56.08,
             "BoundingBoxWestBoundLongitude": 1.37,
             "Description": "Norway - offshore south of 62\u00b0N - North Sea.",
@@ -14079,8 +14079,8 @@
                 "Authority": "EPSG",
                 "Code": 2334
               },
-              "BoundingBoxEastBoundLongitude": 11.14,
-              "BoundingBoxNorthBoundLatitude": 62.0,
+              "BoundingBoxEastBoundLongitude": 10.81,
+              "BoundingBoxNorthBoundLatitude": 62.01,
               "BoundingBoxSouthBoundLatitude": 56.08,
               "BoundingBoxWestBoundLongitude": 1.37,
               "Description": "Norway - offshore south of 62\u00b0N - North Sea.",
@@ -14112,16 +14112,16 @@
                       56.08
                     ],
                     [
-                      11.14,
+                      10.81,
                       56.08
                     ],
                     [
-                      11.14,
-                      62.0
+                      10.81,
+                      62.01
                     ],
                     [
                       1.37,
-                      62.0
+                      62.01
                     ],
                     [
                       1.37,
@@ -14133,8 +14133,8 @@
             }
           ]
         },
-        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.1.0.json; commit SHA 79303072.",
-        "CommitDate": "2022-09-30T15:43:57+02:00"
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.1.0.json; commit SHA ad1bf0bf.",
+        "CommitDate": "2022-12-21T08:41:03+01:00"
       }
     },
     {
@@ -14185,7 +14185,7 @@
               "Authority": "EPSG",
               "Code": 3237
             },
-            "BoundingBoxEastBoundLongitude": 15.24,
+            "BoundingBoxEastBoundLongitude": 15.25,
             "BoundingBoxNorthBoundLatitude": 57.8,
             "BoundingBoxSouthBoundLatitude": 54.51,
             "BoundingBoxWestBoundLongitude": 8.0,
@@ -14229,7 +14229,7 @@
                 "Authority": "EPSG",
                 "Code": 3237
               },
-              "BoundingBoxEastBoundLongitude": 15.24,
+              "BoundingBoxEastBoundLongitude": 15.25,
               "BoundingBoxNorthBoundLatitude": 57.8,
               "BoundingBoxSouthBoundLatitude": 54.51,
               "BoundingBoxWestBoundLongitude": 8.0,
@@ -14262,11 +14262,11 @@
                       54.51
                     ],
                     [
-                      15.24,
+                      15.25,
                       54.51
                     ],
                     [
-                      15.24,
+                      15.25,
                       57.8
                     ],
                     [
@@ -14283,8 +14283,8 @@
             }
           ]
         },
-        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.1.0.json; commit SHA 79303072.",
-        "CommitDate": "2022-09-30T15:43:57+02:00"
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.1.0.json; commit SHA ad1bf0bf.",
+        "CommitDate": "2022-12-21T08:41:03+01:00"
       }
     },
     {
@@ -15089,7 +15089,7 @@
             "BoundingBoxNorthBoundLatitude": 43.45,
             "BoundingBoxSouthBoundLatitude": 34.42,
             "BoundingBoxWestBoundLongitude": 25.62,
-            "Description": "Turkey - onshore and offshore.",
+            "Description": "T\u00fcrkiye (Turkey) - onshore and offshore.",
             "Name": "Turkey"
           },
           "Name": "Turkey",
@@ -15133,7 +15133,7 @@
               "BoundingBoxNorthBoundLatitude": 43.45,
               "BoundingBoxSouthBoundLatitude": 34.42,
               "BoundingBoxWestBoundLongitude": 25.62,
-              "Description": "Turkey - onshore and offshore.",
+              "Description": "T\u00fcrkiye (Turkey) - onshore and offshore.",
               "Name": "Turkey"
             },
             "Name": "Turkey",
@@ -15183,8 +15183,8 @@
             }
           ]
         },
-        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.1.0.json; commit SHA 79303072.",
-        "CommitDate": "2022-09-30T15:43:57+02:00"
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.1.0.json; commit SHA ad1bf0bf.",
+        "CommitDate": "2022-12-21T08:41:03+01:00"
       }
     },
     {
@@ -15538,7 +15538,7 @@
             "BoundingBoxNorthBoundLatitude": 43.45,
             "BoundingBoxSouthBoundLatitude": 31.35,
             "BoundingBoxWestBoundLongitude": 28.03,
-            "Description": "Israel and Palestine Territory - offshore Mediterranean Sea; Turkey - offshore Black Sea.",
+            "Description": "Israel and Palestine Territory - offshore Mediterranean Sea; T\u00fcrkiye (Turkey) - offshore Black Sea.",
             "Name": "Asia - Middle East - Israel, Palestine Territory, Turkey - offshore"
           },
           "Name": "Asia - Middle East - Israel, Palestine Territory, Turkey - offshore",
@@ -15582,7 +15582,7 @@
               "BoundingBoxNorthBoundLatitude": 43.45,
               "BoundingBoxSouthBoundLatitude": 31.35,
               "BoundingBoxWestBoundLongitude": 28.03,
-              "Description": "Israel and Palestine Territory - offshore Mediterranean Sea; Turkey - offshore Black Sea.",
+              "Description": "Israel and Palestine Territory - offshore Mediterranean Sea; T\u00fcrkiye (Turkey) - offshore Black Sea.",
               "Name": "Asia - Middle East - Israel, Palestine Territory, Turkey - offshore"
             },
             "Name": "Asia - Middle East - Israel, Palestine Territory, Turkey - offshore",
@@ -15632,8 +15632,8 @@
             }
           ]
         },
-        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.1.0.json; commit SHA 79303072.",
-        "CommitDate": "2022-09-30T15:43:57+02:00"
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.1.0.json; commit SHA ad1bf0bf.",
+        "CommitDate": "2022-12-21T08:41:03+01:00"
       }
     },
     {
@@ -16285,9 +16285,9 @@
               "Code": 2344
             },
             "BoundingBoxEastBoundLongitude": 31.59,
-            "BoundingBoxNorthBoundLatitude": 71.21,
-            "BoundingBoxSouthBoundLatitude": 57.93,
-            "BoundingBoxWestBoundLongitude": 4.68,
+            "BoundingBoxNorthBoundLatitude": 71.24,
+            "BoundingBoxSouthBoundLatitude": 57.9,
+            "BoundingBoxWestBoundLongitude": 4.39,
             "Description": "Finland and Norway - onshore.",
             "Name": "Europe - Finland and Norway - onshore"
           },
@@ -16329,9 +16329,9 @@
                 "Code": 2344
               },
               "BoundingBoxEastBoundLongitude": 31.59,
-              "BoundingBoxNorthBoundLatitude": 71.21,
-              "BoundingBoxSouthBoundLatitude": 57.93,
-              "BoundingBoxWestBoundLongitude": 4.68,
+              "BoundingBoxNorthBoundLatitude": 71.24,
+              "BoundingBoxSouthBoundLatitude": 57.9,
+              "BoundingBoxWestBoundLongitude": 4.39,
               "Description": "Finland and Norway - onshore.",
               "Name": "Europe - Finland and Norway - onshore"
             },
@@ -16357,24 +16357,24 @@
                 "coordinates": [
                   [
                     [
-                      4.68,
-                      57.93
+                      4.39,
+                      57.9
                     ],
                     [
                       31.59,
-                      57.93
+                      57.9
                     ],
                     [
                       31.59,
-                      71.21
+                      71.24
                     ],
                     [
-                      4.68,
-                      71.21
+                      4.39,
+                      71.24
                     ],
                     [
-                      4.68,
-                      57.93
+                      4.39,
+                      57.9
                     ]
                   ]
                 ]
@@ -16382,8 +16382,8 @@
             }
           ]
         },
-        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.1.0.json; commit SHA 79303072.",
-        "CommitDate": "2022-09-30T15:43:57+02:00"
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.1.0.json; commit SHA ad1bf0bf.",
+        "CommitDate": "2022-12-21T08:41:03+01:00"
       }
     },
     {
@@ -16584,7 +16584,7 @@
               "Authority": "EPSG",
               "Code": 1297
             },
-            "BoundingBoxEastBoundLongitude": 38.0,
+            "BoundingBoxEastBoundLongitude": 38.01,
             "BoundingBoxNorthBoundLatitude": 84.73,
             "BoundingBoxSouthBoundLatitude": 34.88,
             "BoundingBoxWestBoundLongitude": -10.56,
@@ -16628,7 +16628,7 @@
                 "Authority": "EPSG",
                 "Code": 1297
               },
-              "BoundingBoxEastBoundLongitude": 38.0,
+              "BoundingBoxEastBoundLongitude": 38.01,
               "BoundingBoxNorthBoundLatitude": 84.73,
               "BoundingBoxSouthBoundLatitude": 34.88,
               "BoundingBoxWestBoundLongitude": -10.56,
@@ -16661,11 +16661,11 @@
                       34.88
                     ],
                     [
-                      38.0,
+                      38.01,
                       34.88
                     ],
                     [
-                      38.0,
+                      38.01,
                       84.73
                     ],
                     [
@@ -16682,8 +16682,8 @@
             }
           ]
         },
-        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.1.0.json; commit SHA 79303072.",
-        "CommitDate": "2022-09-30T15:43:57+02:00"
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.1.0.json; commit SHA ad1bf0bf.",
+        "CommitDate": "2022-12-21T08:41:03+01:00"
       }
     },
     {
@@ -20018,8 +20018,8 @@
         "CodeAsNumber": 15779,
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
-        "CoordTfmVersion": "SB-Bgd",
-        "Description": "Derived at origin station in Dhaka. Source information given to 3 decimal places but rounded by OGP to be commensurate with stated accuracy.",
+        "CoordTfmVersion": "OGP-Bgd rounded",
+        "Description": "Derived at origin station in Dhaka. Source information given to 3 decimal places but rounded by OGP to be commensurate with stated accuracy. For consistency with Survey of Bangladesh, Gulshan 303 to WGS 84 (2) [code 9679] should be preferred.",
         "ID": "EPSG::15779",
         "Kind": "Transformation",
         "Method": {
@@ -20057,7 +20057,7 @@
             "Name": "Oil and gas exploration and production."
           }
         },
-        "RevisionDate": "2020-03-14T00:00:00+00:00",
+        "RevisionDate": "2023-01-17T00:00:00+00:00",
         "SourceCRS": {
           "AuthorityCode": {
             "Authority": "EPSG",
@@ -20139,8 +20139,8 @@
             }
           ]
         },
-        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.1.0.json; commit SHA 79303072.",
-        "CommitDate": "2022-09-30T15:43:57+02:00"
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.1.0.json; commit SHA ad1bf0bf.",
+        "CommitDate": "2022-12-21T08:41:03+01:00"
       }
     },
     {
@@ -33251,7 +33251,7 @@
             "BoundingBoxEastBoundLongitude": -65.69,
             "BoundingBoxNorthBoundLatitude": 49.38,
             "BoundingBoxSouthBoundLatitude": 23.81,
-            "BoundingBoxWestBoundLongitude": -129.16,
+            "BoundingBoxWestBoundLongitude": -129.17,
             "Description": "United States (USA) - CONUS including EEZ - onshore and offshore - Alabama; Arizona; Arkansas; California; Colorado; Connecticut; Delaware; Florida; Georgia; Idaho; Illinois; Indiana; Iowa; Kansas; Kentucky; Louisiana; Maine; Maryland; Massachusetts; Michigan; Minnesota; Mississippi; Missouri; Montana; Nebraska; Nevada; New Hampshire; New Jersey; New Mexico; New York; North Carolina; North Dakota; Ohio; Oklahoma; Oregon; Pennsylvania; Rhode Island; South Carolina; South Dakota; Tennessee; Texas; Utah; Vermont; Virginia; Washington; West Virginia; Wisconsin; Wyoming. US Gulf of Mexico (GoM) OCS.",
             "Name": "USA - CONUS including EEZ"
           },
@@ -33295,7 +33295,7 @@
               "BoundingBoxEastBoundLongitude": -65.69,
               "BoundingBoxNorthBoundLatitude": 49.38,
               "BoundingBoxSouthBoundLatitude": 23.81,
-              "BoundingBoxWestBoundLongitude": -129.16,
+              "BoundingBoxWestBoundLongitude": -129.17,
               "Description": "United States (USA) - CONUS including EEZ - onshore and offshore - Alabama; Arizona; Arkansas; California; Colorado; Connecticut; Delaware; Florida; Georgia; Idaho; Illinois; Indiana; Iowa; Kansas; Kentucky; Louisiana; Maine; Maryland; Massachusetts; Michigan; Minnesota; Mississippi; Missouri; Montana; Nebraska; Nevada; New Hampshire; New Jersey; New Mexico; New York; North Carolina; North Dakota; Ohio; Oklahoma; Oregon; Pennsylvania; Rhode Island; South Carolina; South Dakota; Tennessee; Texas; Utah; Vermont; Virginia; Washington; West Virginia; Wisconsin; Wyoming. US Gulf of Mexico (GoM) OCS.",
               "Name": "USA - CONUS including EEZ"
             },
@@ -33321,7 +33321,7 @@
                 "coordinates": [
                   [
                     [
-                      -129.16,
+                      -129.17,
                       23.81
                     ],
                     [
@@ -33333,11 +33333,11 @@
                       49.38
                     ],
                     [
-                      -129.16,
+                      -129.17,
                       49.38
                     ],
                     [
-                      -129.16,
+                      -129.17,
                       23.81
                     ]
                   ]
@@ -33346,8 +33346,8 @@
             }
           ]
         },
-        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.1.0.json; commit SHA 79303072.",
-        "CommitDate": "2022-09-30T15:43:57+02:00"
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.1.0.json; commit SHA ad1bf0bf.",
+        "CommitDate": "2022-12-21T08:41:03+01:00"
       }
     },
     {
@@ -35524,7 +35524,7 @@
             "BoundingBoxEastBoundLongitude": -65.69,
             "BoundingBoxNorthBoundLatitude": 49.38,
             "BoundingBoxSouthBoundLatitude": 23.81,
-            "BoundingBoxWestBoundLongitude": -129.16,
+            "BoundingBoxWestBoundLongitude": -129.17,
             "Description": "United States (USA) - CONUS including EEZ - onshore and offshore - Alabama; Arizona; Arkansas; California; Colorado; Connecticut; Delaware; Florida; Georgia; Idaho; Illinois; Indiana; Iowa; Kansas; Kentucky; Louisiana; Maine; Maryland; Massachusetts; Michigan; Minnesota; Mississippi; Missouri; Montana; Nebraska; Nevada; New Hampshire; New Jersey; New Mexico; New York; North Carolina; North Dakota; Ohio; Oklahoma; Oregon; Pennsylvania; Rhode Island; South Carolina; South Dakota; Tennessee; Texas; Utah; Vermont; Virginia; Washington; West Virginia; Wisconsin; Wyoming. US Gulf of Mexico (GoM) OCS.",
             "Name": "USA - CONUS including EEZ"
           },
@@ -35568,7 +35568,7 @@
               "BoundingBoxEastBoundLongitude": -65.69,
               "BoundingBoxNorthBoundLatitude": 49.38,
               "BoundingBoxSouthBoundLatitude": 23.81,
-              "BoundingBoxWestBoundLongitude": -129.16,
+              "BoundingBoxWestBoundLongitude": -129.17,
               "Description": "United States (USA) - CONUS including EEZ - onshore and offshore - Alabama; Arizona; Arkansas; California; Colorado; Connecticut; Delaware; Florida; Georgia; Idaho; Illinois; Indiana; Iowa; Kansas; Kentucky; Louisiana; Maine; Maryland; Massachusetts; Michigan; Minnesota; Mississippi; Missouri; Montana; Nebraska; Nevada; New Hampshire; New Jersey; New Mexico; New York; North Carolina; North Dakota; Ohio; Oklahoma; Oregon; Pennsylvania; Rhode Island; South Carolina; South Dakota; Tennessee; Texas; Utah; Vermont; Virginia; Washington; West Virginia; Wisconsin; Wyoming. US Gulf of Mexico (GoM) OCS.",
               "Name": "USA - CONUS including EEZ"
             },
@@ -35594,7 +35594,7 @@
                 "coordinates": [
                   [
                     [
-                      -129.16,
+                      -129.17,
                       23.81
                     ],
                     [
@@ -35606,11 +35606,11 @@
                       49.38
                     ],
                     [
-                      -129.16,
+                      -129.17,
                       49.38
                     ],
                     [
-                      -129.16,
+                      -129.17,
                       23.81
                     ]
                   ]
@@ -35619,8 +35619,8 @@
             }
           ]
         },
-        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.1.0.json; commit SHA 79303072.",
-        "CommitDate": "2022-09-30T15:43:57+02:00"
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.1.0.json; commit SHA ad1bf0bf.",
+        "CommitDate": "2022-12-21T08:41:03+01:00"
       }
     },
     {
@@ -39608,7 +39608,7 @@
             "BoundingBoxEastBoundLongitude": 2.92,
             "BoundingBoxNorthBoundLatitude": 27.51,
             "BoundingBoxSouthBoundLatitude": 26.06,
-            "BoundingBoxWestBoundLongitude": 1.26,
+            "BoundingBoxWestBoundLongitude": 1.24,
             "Description": "Algeria - Ahnet licence area.",
             "Name": "Algeria - Ahnet licence area"
           },
@@ -39652,7 +39652,7 @@
               "BoundingBoxEastBoundLongitude": 2.92,
               "BoundingBoxNorthBoundLatitude": 27.51,
               "BoundingBoxSouthBoundLatitude": 26.06,
-              "BoundingBoxWestBoundLongitude": 1.26,
+              "BoundingBoxWestBoundLongitude": 1.24,
               "Description": "Algeria - Ahnet licence area.",
               "Name": "Algeria - Ahnet licence area"
             },
@@ -39678,7 +39678,7 @@
                 "coordinates": [
                   [
                     [
-                      1.26,
+                      1.24,
                       26.06
                     ],
                     [
@@ -39690,11 +39690,11 @@
                       27.51
                     ],
                     [
-                      1.26,
+                      1.24,
                       27.51
                     ],
                     [
-                      1.26,
+                      1.24,
                       26.06
                     ]
                   ]
@@ -39703,8 +39703,8 @@
             }
           ]
         },
-        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.1.0.json; commit SHA 79303072.",
-        "CommitDate": "2022-09-30T15:43:57+02:00"
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.1.0.json; commit SHA ad1bf0bf.",
+        "CommitDate": "2022-12-21T08:41:03+01:00"
       }
     },
     {
@@ -41138,9 +41138,9 @@
               "Code": 1264
             },
             "BoundingBoxEastBoundLongitude": 1.92,
-            "BoundingBoxNorthBoundLatitude": 60.935,
-            "BoundingBoxSouthBoundLatitude": 49.797,
-            "BoundingBoxWestBoundLongitude": -8.818,
+            "BoundingBoxNorthBoundLatitude": 60.94,
+            "BoundingBoxSouthBoundLatitude": 49.79,
+            "BoundingBoxWestBoundLongitude": -8.82,
             "Description": "United Kingdom (UK) - Great Britain - England and Wales onshore, Scotland onshore and Western Isles nearshore including Sea of the Hebrides and The Minch; Isle of Man onshore.",
             "Name": "UK - Great Britain onshore and nearshore; Isle of Man"
           },
@@ -41182,9 +41182,9 @@
                 "Code": 1264
               },
               "BoundingBoxEastBoundLongitude": 1.92,
-              "BoundingBoxNorthBoundLatitude": 60.935,
-              "BoundingBoxSouthBoundLatitude": 49.797,
-              "BoundingBoxWestBoundLongitude": -8.818,
+              "BoundingBoxNorthBoundLatitude": 60.94,
+              "BoundingBoxSouthBoundLatitude": 49.79,
+              "BoundingBoxWestBoundLongitude": -8.82,
               "Description": "United Kingdom (UK) - Great Britain - England and Wales onshore, Scotland onshore and Western Isles nearshore including Sea of the Hebrides and The Minch; Isle of Man onshore.",
               "Name": "UK - Great Britain onshore and nearshore; Isle of Man"
             },
@@ -41210,24 +41210,24 @@
                 "coordinates": [
                   [
                     [
-                      -8.818,
-                      49.797
+                      -8.82,
+                      49.79
                     ],
                     [
                       1.92,
-                      49.797
+                      49.79
                     ],
                     [
                       1.92,
-                      60.935
+                      60.94
                     ],
                     [
-                      -8.818,
-                      60.935
+                      -8.82,
+                      60.94
                     ],
                     [
-                      -8.818,
-                      49.797
+                      -8.82,
+                      49.79
                     ]
                   ]
                 ]
@@ -41235,8 +41235,8 @@
             }
           ]
         },
-        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.1.0.json; commit SHA 79303072.",
-        "CommitDate": "2022-09-30T15:43:57+02:00"
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.1.0.json; commit SHA ad1bf0bf.",
+        "CommitDate": "2022-12-21T08:41:03+01:00"
       }
     },
     {
@@ -41288,9 +41288,9 @@
               "Code": 1264
             },
             "BoundingBoxEastBoundLongitude": 1.92,
-            "BoundingBoxNorthBoundLatitude": 60.935,
-            "BoundingBoxSouthBoundLatitude": 49.797,
-            "BoundingBoxWestBoundLongitude": -8.818,
+            "BoundingBoxNorthBoundLatitude": 60.94,
+            "BoundingBoxSouthBoundLatitude": 49.79,
+            "BoundingBoxWestBoundLongitude": -8.82,
             "Description": "United Kingdom (UK) - Great Britain - England and Wales onshore, Scotland onshore and Western Isles nearshore including Sea of the Hebrides and The Minch; Isle of Man onshore.",
             "Name": "UK - Great Britain onshore and nearshore; Isle of Man"
           },
@@ -41332,9 +41332,9 @@
                 "Code": 1264
               },
               "BoundingBoxEastBoundLongitude": 1.92,
-              "BoundingBoxNorthBoundLatitude": 60.935,
-              "BoundingBoxSouthBoundLatitude": 49.797,
-              "BoundingBoxWestBoundLongitude": -8.818,
+              "BoundingBoxNorthBoundLatitude": 60.94,
+              "BoundingBoxSouthBoundLatitude": 49.79,
+              "BoundingBoxWestBoundLongitude": -8.82,
               "Description": "United Kingdom (UK) - Great Britain - England and Wales onshore, Scotland onshore and Western Isles nearshore including Sea of the Hebrides and The Minch; Isle of Man onshore.",
               "Name": "UK - Great Britain onshore and nearshore; Isle of Man"
             },
@@ -41360,24 +41360,24 @@
                 "coordinates": [
                   [
                     [
-                      -8.818,
-                      49.797
+                      -8.82,
+                      49.79
                     ],
                     [
                       1.92,
-                      49.797
+                      49.79
                     ],
                     [
                       1.92,
-                      60.935
+                      60.94
                     ],
                     [
-                      -8.818,
-                      60.935
+                      -8.82,
+                      60.94
                     ],
                     [
-                      -8.818,
-                      49.797
+                      -8.82,
+                      49.79
                     ]
                   ]
                 ]
@@ -41385,8 +41385,8 @@
             }
           ]
         },
-        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.1.0.json; commit SHA 79303072.",
-        "CommitDate": "2022-09-30T15:43:57+02:00"
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.1.0.json; commit SHA ad1bf0bf.",
+        "CommitDate": "2022-12-21T08:41:03+01:00"
       }
     },
     {
@@ -41437,7 +41437,7 @@
               "Authority": "EPSG",
               "Code": 4616
             },
-            "BoundingBoxEastBoundLongitude": 1.9,
+            "BoundingBoxEastBoundLongitude": 1.91,
             "BoundingBoxNorthBoundLatitude": 60.93,
             "BoundingBoxSouthBoundLatitude": 49.81,
             "BoundingBoxWestBoundLongitude": -8.69,
@@ -41481,7 +41481,7 @@
                 "Authority": "EPSG",
                 "Code": 4616
               },
-              "BoundingBoxEastBoundLongitude": 1.9,
+              "BoundingBoxEastBoundLongitude": 1.91,
               "BoundingBoxNorthBoundLatitude": 60.93,
               "BoundingBoxSouthBoundLatitude": 49.81,
               "BoundingBoxWestBoundLongitude": -8.69,
@@ -41514,11 +41514,11 @@
                       49.81
                     ],
                     [
-                      1.9,
+                      1.91,
                       49.81
                     ],
                     [
-                      1.9,
+                      1.91,
                       60.93
                     ],
                     [
@@ -41535,8 +41535,8 @@
             }
           ]
         },
-        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.1.0.json; commit SHA 79303072.",
-        "CommitDate": "2022-09-30T15:43:57+02:00"
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.1.0.json; commit SHA ad1bf0bf.",
+        "CommitDate": "2022-12-21T08:41:03+01:00"
       }
     },
     {
@@ -46335,7 +46335,7 @@
             "Name": "Military survey."
           }
         },
-        "RevisionDate": "2020-03-14T00:00:00+00:00",
+        "RevisionDate": "2022-11-29T00:00:00+00:00",
         "SourceCRS": {
           "AuthorityCode": {
             "Authority": "EPSG",
@@ -46417,8 +46417,8 @@
             }
           ]
         },
-        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.1.0.json; commit SHA 79303072.",
-        "CommitDate": "2022-09-30T15:43:57+02:00"
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.1.0.json; commit SHA ad1bf0bf.",
+        "CommitDate": "2022-12-21T08:41:03+01:00"
       }
     },
     {
@@ -47073,7 +47073,7 @@
             "BoundingBoxNorthBoundLatitude": 51.56,
             "BoundingBoxSouthBoundLatitude": 41.15,
             "BoundingBoxWestBoundLongitude": -9.86,
-            "Description": "France - onshore and offshore, mainland and Corsica.",
+            "Description": "France - onshore and offshore, mainland and Corsica (France m\u00e9tropolitaine including Corsica).",
             "Name": "France"
           },
           "Name": "France",
@@ -47117,7 +47117,7 @@
               "BoundingBoxNorthBoundLatitude": 51.56,
               "BoundingBoxSouthBoundLatitude": 41.15,
               "BoundingBoxWestBoundLongitude": -9.86,
-              "Description": "France - onshore and offshore, mainland and Corsica.",
+              "Description": "France - onshore and offshore, mainland and Corsica (France m\u00e9tropolitaine including Corsica).",
               "Name": "France"
             },
             "Name": "France",
@@ -47167,8 +47167,8 @@
             }
           ]
         },
-        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.1.0.json; commit SHA 79303072.",
-        "CommitDate": "2022-09-30T15:43:57+02:00"
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.1.0.json; commit SHA ad1bf0bf.",
+        "CommitDate": "2022-12-21T08:41:03+01:00"
       }
     },
     {
@@ -47646,7 +47646,7 @@
         "CodeAsNumber": 1877,
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
-        "CoordTfmVersion": "IGBE-Bra",
+        "CoordTfmVersion": "IBGE-Bra 5m 1989",
         "Description": "Derived by Brazilian Institute of Geography and Statistics (IBGE) in 1989 at Chua origin point. In use by Shell throughout Brazil. For use by Petrobras and ANP, replaced by tfm code 5882 from 1994.",
         "ID": "EPSG::1877",
         "Kind": "Transformation",
@@ -47685,7 +47685,7 @@
             "Name": "Topographic mapping (medium and small scale)."
           }
         },
-        "RevisionDate": "2020-03-14T00:00:00+00:00",
+        "RevisionDate": "2023-01-17T00:00:00+00:00",
         "SourceCRS": {
           "AuthorityCode": {
             "Authority": "EPSG",
@@ -47767,8 +47767,8 @@
             }
           ]
         },
-        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.1.0.json; commit SHA 79303072.",
-        "CommitDate": "2022-09-30T15:43:57+02:00"
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.1.0.json; commit SHA ad1bf0bf.",
+        "CommitDate": "2022-12-21T08:41:03+01:00"
       }
     },
     {
@@ -47796,7 +47796,7 @@
         "CodeAsNumber": 5882,
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
-        "CoordTfmVersion": "OGP-Bra",
+        "CoordTfmVersion": "OGP-Bra 5m 1994",
         "Description": "Parameter values taken from SAD69 to SIRGAS 2000 (1) (tfm code 15485) assuming that SIRGAS 2000 and WGS 84 are equal within the accuracy of the transformation. Used by ANP and Petrobras throughout Brazil from 1994, replacing use of tfm code 1877.",
         "ID": "EPSG::5882",
         "Kind": "Transformation",
@@ -47835,7 +47835,7 @@
             "Name": "(null/copy) Approximation for medium and low accuracy applications assuming equality between plate-fixed static and earth-fixed dynamic CRSs, ignoring static/dynamic CRS differences."
           }
         },
-        "RevisionDate": "2021-09-23T00:00:00+00:00",
+        "RevisionDate": "2023-01-17T00:00:00+00:00",
         "SourceCRS": {
           "AuthorityCode": {
             "Authority": "EPSG",
@@ -47917,8 +47917,8 @@
             }
           ]
         },
-        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.1.0.json; commit SHA 79303072.",
-        "CommitDate": "2022-09-30T15:43:57+02:00"
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.1.0.json; commit SHA ad1bf0bf.",
+        "CommitDate": "2022-12-21T08:41:03+01:00"
       }
     },
     {
@@ -48247,7 +48247,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "DMA-Nam",
-        "Description": "Derived at 3 stations. Accuracy 20m in each axis.\r\nBeware!  Source CRS uses German legal metres, transformation parameter values are in (International) metres. See tfm code 1271 for example.",
+        "Description": "Derived at 3 stations. Accuracy 20m in each axis.\r\nBeware! Source CRS uses German legal metres, transformation parameter values are in (International) metres. See tfm code 1271 for example.",
         "ID": "EPSG::1226",
         "Kind": "Transformation",
         "Method": {
@@ -48285,7 +48285,7 @@
             "Name": "Military survey."
           }
         },
-        "RevisionDate": "2020-03-14T00:00:00+00:00",
+        "RevisionDate": "2023-01-17T00:00:00+00:00",
         "SourceCRS": {
           "AuthorityCode": {
             "Authority": "EPSG",
@@ -48367,8 +48367,8 @@
             }
           ]
         },
-        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.1.0.json; commit SHA 79303072.",
-        "CommitDate": "2022-09-30T15:43:57+02:00"
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.1.0.json; commit SHA ad1bf0bf.",
+        "CommitDate": "2022-12-21T08:41:03+01:00"
       }
     },
     {
@@ -48719,7 +48719,7 @@
             },
             "BoundingBoxEastBoundLongitude": 119.06,
             "BoundingBoxNorthBoundLatitude": 4.29,
-            "BoundingBoxSouthBoundLatitude": -0.07,
+            "BoundingBoxSouthBoundLatitude": -0.06,
             "BoundingBoxWestBoundLongitude": 116.96,
             "Description": "Indonesia - northeast Kalimantan.",
             "Name": "Indonesia - northeast Kalimantan"
@@ -48763,7 +48763,7 @@
               },
               "BoundingBoxEastBoundLongitude": 119.06,
               "BoundingBoxNorthBoundLatitude": 4.29,
-              "BoundingBoxSouthBoundLatitude": -0.07,
+              "BoundingBoxSouthBoundLatitude": -0.06,
               "BoundingBoxWestBoundLongitude": 116.96,
               "Description": "Indonesia - northeast Kalimantan.",
               "Name": "Indonesia - northeast Kalimantan"
@@ -48791,11 +48791,11 @@
                   [
                     [
                       116.96,
-                      -0.07
+                      -0.06
                     ],
                     [
                       119.06,
-                      -0.07
+                      -0.06
                     ],
                     [
                       119.06,
@@ -48807,7 +48807,7 @@
                     ],
                     [
                       116.96,
-                      -0.07
+                      -0.06
                     ]
                   ]
                 ]
@@ -48815,8 +48815,8 @@
             }
           ]
         },
-        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.1.0.json; commit SHA 5443886a.",
-        "CommitDate": "2022-04-13T18:16:39+02:00"
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.1.0.json; commit SHA ad1bf0bf.",
+        "CommitDate": "2022-12-21T08:41:03+01:00"
       }
     },
     {
@@ -51845,7 +51845,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "OGP-Ukr SSGC",
-        "Description": "Rounded parameter values taken from UCS-2000 to ITRF2000 (1) (code 7817) assuming that WGS 84 is equivalent to ITRS2000 within the accuracy of the transformation. Replaces UCS-2000 to WGS 84 (1) (tfm code 5590).",
+        "Description": "Rounded parameter values taken from UCS-2000 to ITRF2000 (1) (code 7817) assuming that WGS 84 is equivalent to ITRF2000 within the accuracy of the transformation. Replaces UCS-2000 to WGS 84 (1) (tfm code 5590).",
         "ID": "EPSG::5840",
         "Kind": "Transformation",
         "Method": {
@@ -51883,7 +51883,7 @@
             "Name": "(null/copy) Approximation for medium and low accuracy applications assuming equality between plate-fixed static and earth-fixed dynamic CRSs, ignoring static/dynamic CRS differences."
           }
         },
-        "RevisionDate": "2020-03-14T00:00:00+00:00",
+        "RevisionDate": "2022-12-12T00:00:00+00:00",
         "SourceCRS": {
           "AuthorityCode": {
             "Authority": "EPSG",
@@ -51965,8 +51965,8 @@
             }
           ]
         },
-        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.1.0.json; commit SHA 79303072.",
-        "CommitDate": "2022-09-30T15:43:57+02:00"
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.1.0.json; commit SHA ad1bf0bf.",
+        "CommitDate": "2022-12-21T08:41:03+01:00"
       }
     },
     {

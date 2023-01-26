@@ -277,7 +277,6 @@ class OsduApp(wx.Frame):
 
     def __init__(self):
         self.__start_date = datetime.datetime.now(datetime.timezone.utc)
-        self.__manifest_generator_options = None
         self.action_to_checkbox = {}
         self.widget_to_function = {}
         self.schema_repo_branch = None
@@ -490,11 +489,9 @@ class OsduApp(wx.Frame):
                 'compute changed, added and dropped records (the latter are clearly undesirable).'
         m_widget = options.Append(wx.ID_ANY, label, c_hlp)
         result = {'CommunityCompare': m_widget.Id}
-        self.__populate_widget_function_lookup(m_widget, self.__manifest_generator_options,
+        self.__populate_widget_function_lookup(m_widget, self.__manifest_generator_community_compare,
                                                f'Manifest Generation function "{label}"\n{c_hlp}')
         menu_bar.Append(options, "&Manifest Generation")
-
-        self.__manifest_generator_options = options
         return result
 
     def __manifest_generator_arguments(self) -> argparse.Namespace:
@@ -747,7 +744,7 @@ class OsduApp(wx.Frame):
 
     @staticmethod
     def __update_guides_and_worked_examples():
-        Logger.stage_info_push('Update record examples')
+        Logger.stage_info_push('Update/inject record examples')
         # start
         ug_mds = UsageGuide.all_guide_mds()
         all_mds = MarkdownJsonFragmentMerger.all_markdowns_to_check_for_merging()
@@ -755,9 +752,15 @@ class OsduApp(wx.Frame):
         for md in all_mds:
             MarkdownJsonFragmentMerger.merge_json_fragments(md)
             Progress.increment_guides_examples()
+        Logger.stage_info_pop()
+        Logger.stage_info_push('Update Schema Usage Guide')
         #  next UsageGuide
         ug = UsageGuide(ug_mds)
+        Logger.stage_info_pop()
+        Logger.stage_info_push('Update Schema Usage Glossary')
         Glossary(ug)
+        Logger.stage_info_pop()
+        Logger.stage_info_push('Validate Internal Hyperlinks')
         ValidateInternalLinks().validate()
         #  done
         Progress.increment_guides_examples(finish=True)
@@ -829,7 +832,7 @@ class OsduApp(wx.Frame):
         arguments = SchemaServiceBootstrapper.external_arguments()
         SchemaServiceBootstrapper(arguments)
 
-    def __manifest_generator_options(self, mid):
+    def __manifest_generator_community_compare(self, mid):
         message = ''
         if self.__manifest_generator_option_widgets['CommunityCompare'] == mid:
             Logger.stage_info_push('Comparing reference values with Community repo')

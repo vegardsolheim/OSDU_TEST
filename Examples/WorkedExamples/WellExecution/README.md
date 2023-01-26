@@ -193,6 +193,27 @@ The illustration below shows a typical Operations Report that could be generated
 ```
 </details>
 
+<details>
+
+<summary markdown="span"><code>RigAssignments</code> Example</summary>
+
+<OsduImportJSON>[WellActivity JSON, Full](master-data/WellActivity.1.0.0.json#only.data.RigAssignments)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "RigAssignments": [
+      {
+        "RigID": "partition-id:master-data--Rig:R-5394485a-a20b-49ae-bfe1-4220c5b694aa:",
+        "StartDateTime": "2022-01-19T06:00:00.00Z",
+        "EndDateTime": "2020-02-15T15:00:00.00Z",
+        "Remark": "Tubing repair rig deployment"
+      }
+    ]
+  }
+}
+```
+</details>
 
 <p>
 <hr>

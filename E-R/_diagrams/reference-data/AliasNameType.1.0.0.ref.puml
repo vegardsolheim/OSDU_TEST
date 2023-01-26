@@ -182,6 +182,7 @@ GrainSizeClassification  →  NameAlias[].AliasNameTypeID
 GrainSizeClassificationScheme  →  NameAlias[].AliasNameTypeID
 HeaderKeyName  →  NameAlias[].AliasNameTypeID
 IjkCellFace  →  NameAlias[].AliasNameTypeID
+ImageLightingCondition  →  NameAlias[].AliasNameTypeID
 InSARApplication  →  NameAlias[].AliasNameTypeID
 InSARFrequencyBand  →  NameAlias[].AliasNameTypeID
 InSARImageMode  →  NameAlias[].AliasNameTypeID
@@ -277,6 +278,7 @@ RiskHierarchyLevel  →  NameAlias[].AliasNameTypeID
 RiskResponseStatus  →  NameAlias[].AliasNameTypeID
 RiskSubCategory  →  NameAlias[].AliasNameTypeID
 RiskType  →  NameAlias[].AliasNameTypeID
+RockImageType  →  NameAlias[].AliasNameTypeID
 RockSampleAnalysisType  →  NameAlias[].AliasNameTypeID
 RockSampleType  →  NameAlias[].AliasNameTypeID
 SEGY-HeaderMappingTemplate  →  NameAlias[].AliasNameTypeID

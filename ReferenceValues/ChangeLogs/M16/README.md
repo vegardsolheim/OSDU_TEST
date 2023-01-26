@@ -8,6 +8,45 @@ Changes since: 2022-11-09
 
 # Reference Value Changes
 
+## CoordinateTransformation:1.1.0 (CRS_CT)
+
+The catalog has been updated to:
+
+```text
+IOGP Revision status as per last VersionHistory record:
+  IOGP VersionHistory Code: 315
+  IOGP VersionHistory Name: 10.081
+  IOGP VersionHistory Date: 2023-01-17T00:00:00
+  IOGP VersionHistory URL : https://apps.epsg.org/api/v1/VersionHistory/315
+```
+
+A detailed list of changes can be [found here](ChangesAfter-2022-11-09.md#osduwksreference-data-coordinatetransformation110). 
+
+## CoordinateReferenceSystem:1.1.0 (CRS_CT)
+
+Two BoundProjected coordinate reference systems have been found inadequate due to misaligned extents and removed:
+
+1. Code: `BoundProjected:EPSG::2596_EPSG::1807`, Name: "Pulkovo 1942 * BP-Aze Aioc95 / 3-degree Gauss-Kruger CM
+   63E [2596,1807]"
+2. Code: `BoundProjected:EPSG::2596_EPSG::1808`, Name: "Pulkovo 1942 * BP-Aze Aioc97 / 3-degree Gauss-Kruger CM
+   63E [2596,1808]"
+
+The two CRSs have not been deprecated. If deployed earlier and used, usage is not impacted. New deployments will not
+contain the two CRSs. If operators want to stay à jour with OSDU deployments, the two records need to be removed
+manually.
+
+Since the catalog manifests are updated, the opportunity is used to refresh the definitions with the [January 17, 2023,
+version](https://apps.epsg.org/api/v1/VersionHistory/315) of the EPSG registry. The version is:
+
+```text
+IOGP Revision status as per last VersionHistory record:
+  IOGP VersionHistory Code: 315
+  IOGP VersionHistory Name: 10.081
+  IOGP VersionHistory Date: 2023-01-17T00:00:00
+  IOGP VersionHistory URL : https://apps.epsg.org/api/v1/VersionHistory/315
+```
+A detailed list of changes can be [found here](ChangesAfter-2022-11-09.md#osduwksreference-data-coordinatereferencesystem110). 
+
 ## ConventionalCoreType:1.0.1
 
 ConventionalCoreType is now under PPDM governance (FIXED OSDU governance mode). The schema is patched to carry PPDM's
@@ -67,6 +106,18 @@ records only explain three ways of usage.
 
 ---
 
+## ImageLightingCondition:1.0.0
+
+A new LOCAL [reference list](../../../E-R/reference-data/ImageLightingCondition.1.0.0.md) in conjunction with 
+[RockImage](../../../E-R/work-product-component/RockImage.1.0.0.md).
+"The type of lighting conditions captured in the image."
+
+The Manifest is located [here](../../Manifests/reference-data/LOCAL/ImageLightingCondition.1.0.0.json).
+
+[Back to TOC](#TOC)
+
+---
+
 ## MarkerType:1.0.1
 
 MarkerType is now under PPDM governance (OPEN OSDU governance mode). The schema is patched to carry PPDM's description text. 
@@ -104,6 +155,18 @@ The description for code Regular2DGrid is corrected:
 | `id`                                                          | Name            | Description                                                                                                                                                                                                                                 |
 |---------------------------------------------------------------|-----------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | partition-id:reference-data--RepresentationType:Regular2DGrid | Regular 2D Grid | A 2D representation based on a regular lattice defined in the (typically projected) coordinate reference system associated to the entity. The lattice may be matching a SeismicBinGrid when used in the context of seismic interpretations. |
+
+[Back to TOC](#TOC)
+
+---
+
+## RockImageType:1.0.0
+
+A new OPEN [reference list](../../../E-R/reference-data/RockImageType.1.0.0.md) in conjunction with
+[RockImage](../../../E-R/work-product-component/RockImage.1.0.0.md). "The type of image taken
+of a rock sample. For example a photograph or CT image."
+
+The Manifest is located [here](../../Manifests/reference-data/OPEN/RockImageType.1.0.0.json).
 
 [Back to TOC](#TOC)
 

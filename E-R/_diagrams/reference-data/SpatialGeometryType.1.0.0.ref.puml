@@ -165,6 +165,8 @@ RockFluidOrganizationInterpretation  →  SpatialArea.SpatialGeometryTypeID
 RockFluidOrganizationInterpretation  →  SpatialPoint.SpatialGeometryTypeID
 RockFluidUnitInterpretation  →  SpatialArea.SpatialGeometryTypeID
 RockFluidUnitInterpretation  →  SpatialPoint.SpatialGeometryTypeID
+RockImage  →  SpatialArea.SpatialGeometryTypeID
+RockImage  →  SpatialPoint.SpatialGeometryTypeID
 RockSampleAnalysis  →  SpatialArea.SpatialGeometryTypeID
 RockSampleAnalysis  →  SpatialPoint.SpatialGeometryTypeID
 SealedSurfaceFramework  →  SpatialArea.SpatialGeometryTypeID
