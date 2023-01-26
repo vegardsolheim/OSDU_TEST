@@ -1,4 +1,4 @@
-<a name="TOC"></a> Previous Chapter: [13 Earth Modelling](13-EarthModelling.md)
+<a name="TOC"></a> Previous Chapter: [13 Earth Modelling (Static Subsurface Model Data, Geomodelling)](13-EarthModelling.md)
 
 # Appendix A References
 
@@ -28,7 +28,7 @@ The following documents are referenced in this Guide.
     https://community.opengroup.org/osdu/platform/system/schema-service/-/blob/master/docs/api/schema_openapi.yaml
   - Tutorial:<br>
     https://community.opengroup.org/osdu/platform/system/schema-service/-/blob/master/docs/SchemaService-OSDU.md
-- Search Service 
+- Search Service
   - Tutorial <br> https://community.opengroup.org/osdu/platform/system/search-service/-/blob/master/docs/tutorial/SearchService.md
   - About Searching in Arrays <br> https://community.opengroup.org/osdu/platform/system/search-service/-/blob/master/docs/tutorial/ArrayOfObjects.md
 - Storage

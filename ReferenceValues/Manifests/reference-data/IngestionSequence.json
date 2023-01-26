@@ -516,6 +516,12 @@
     "LastCommitDate": "2022-01-25T11:50:16+01:00"
   },
   {
+    "kind": "reference-data--ImageLightingCondition:1.0.0",
+    "Key": "ImageLightingCondition.1.0.0",
+    "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/ImageLightingCondition.1.0.0.json",
+    "LastCommitDate": "2023-01-09T08:32:50+00:00"
+  },
+  {
     "kind": "reference-data--InSARApplication:1.0.0",
     "Key": "InSARApplication.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/InSARApplication.1.0.0.json",
@@ -1068,6 +1074,12 @@
     "LastCommitDate": "2022-01-03T15:16:25+01:00"
   },
   {
+    "kind": "reference-data--RockImageType:1.0.0",
+    "Key": "RockImageType.1.0.0",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/RockImageType.1.0.0.json",
+    "LastCommitDate": "2023-01-09T08:32:50+00:00"
+  },
+  {
     "kind": "reference-data--RockSampleAnalysisType:1.0.0",
     "Key": "RockSampleAnalysisType.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/FIXED/RockSampleAnalysisType.1.0.0.json",
@@ -1125,13 +1137,13 @@
     "kind": "reference-data--SchemaUpgradeSpecification:1.0.0",
     "Key": "SchemaUpgradeSpecification.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/SchemaUpgradeSpecification.1.0.0.json",
-    "LastCommitDate": "2023-01-08T11:57:31+00:00"
+    "LastCommitDate": "2023-01-25T09:36:39+00:00"
   },
   {
     "kind": "reference-data--SchemaUpgradeChain:1.0.0",
     "Key": "SchemaUpgradeChain.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/SchemaUpgradeChain.1.0.0.json",
-    "LastCommitDate": "2023-01-18T10:02:48+00:00"
+    "LastCommitDate": "2023-01-25T09:36:39+00:00"
   },
   {
     "kind": "reference-data--SectionType:1.0.0",

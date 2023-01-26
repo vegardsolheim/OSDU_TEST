@@ -230,6 +230,7 @@ A legal or administrative body, institution, or company, or any of its divisions
 | Referred to by | [Rig.1.0.0](Rig.1.0.0.md) | OwnerID | one |  |
 | Referred to by | [Rig.1.1.0](Rig.1.1.0.md) | OwnerID | one |  |
 | Referred to by | [Risk.1.0.0](Risk.1.0.0.md) | AffectedPersonnel | one |  |
+| Referred to by | [RockImage.1.0.0](../work-product-component/RockImage.1.0.0.md) | ServiceCompanyID | one |  |
 | Referred to by | [RockSample.1.0.0](RockSample.1.0.0.md) | SampleOwnerID | one |  |
 | Referred to by | [RockSampleAnalysis.1.0.0](../work-product-component/RockSampleAnalysis.1.0.0.md) | AnalysisOrganisationID | one |  |
 | Referred to by | [RockSampleAnalysis.1.1.0](../work-product-component/RockSampleAnalysis.1.1.0.md) | AnalysisOrganisationID | one |  |
