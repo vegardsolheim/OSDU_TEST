@@ -31,8 +31,8 @@
         "Code": "Surface",
         "AttributionAuthority": "Shell",
         "(COMPANY: insert comment)": "Shell",
-        "Source": "Workbook ReferenceValues/Authoring/FormationIntegrityPressureDataSource.1.0.0.xlsx; commit SHA 72fcda74.",
-        "CommitDate": "2023-01-18T11:46:29+00:00"
+        "Source": "Workbook Published/FormationIntegrityPressureDataSource.1.0.0.xlsx; commit SHA 192570de.",
+        "CommitDate": "2023-01-27T11:34:12+00:00"
       }
     },
     {
@@ -66,8 +66,8 @@
         "Code": "PWD",
         "AttributionAuthority": "Shell",
         "(COMPANY: insert comment)": "Shell",
-        "Source": "Workbook ReferenceValues/Authoring/FormationIntegrityPressureDataSource.1.0.0.xlsx; commit SHA 72fcda74.",
-        "CommitDate": "2023-01-18T11:46:29+00:00"
+        "Source": "Workbook Published/FormationIntegrityPressureDataSource.1.0.0.xlsx; commit SHA 192570de.",
+        "CommitDate": "2023-01-27T11:34:12+00:00"
       }
     },
     {
@@ -101,8 +101,8 @@
         "Code": "MPD",
         "AttributionAuthority": "Shell",
         "(COMPANY: insert comment)": "Shell",
-        "Source": "Workbook ReferenceValues/Authoring/FormationIntegrityPressureDataSource.1.0.0.xlsx; commit SHA 72fcda74.",
-        "CommitDate": "2023-01-18T11:46:29+00:00"
+        "Source": "Workbook Published/FormationIntegrityPressureDataSource.1.0.0.xlsx; commit SHA 192570de.",
+        "CommitDate": "2023-01-27T11:34:12+00:00"
       }
     },
     {
@@ -135,8 +135,8 @@
         "Code": "PWDMPD",
         "AttributionAuthority": "Shell",
         "(COMPANY: insert comment)": "Shell",
-        "Source": "Workbook ReferenceValues/Authoring/FormationIntegrityPressureDataSource.1.0.0.xlsx; commit SHA 72fcda74.",
-        "CommitDate": "2023-01-18T11:46:29+00:00"
+        "Source": "Workbook Published/FormationIntegrityPressureDataSource.1.0.0.xlsx; commit SHA 192570de.",
+        "CommitDate": "2023-01-27T11:34:12+00:00"
       }
     }
   ]

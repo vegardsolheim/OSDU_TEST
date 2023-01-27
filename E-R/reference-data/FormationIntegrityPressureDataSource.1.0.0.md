@@ -128,17 +128,17 @@ The data source location of the measured values acquired during a Formation Inte
 
 # Reference Values for FormationIntegrityPressureDataSource.1.0.0
 
-* Status: Authoring
+* Status: Published
 * Governance: OPEN
 * The table below shows all 4 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [FormationIntegrityPressureDataSource](../../ReferenceValues/Manifests/reference-data/OPEN/FormationIntegrityPressureDataSource.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--FormationIntegrityPressureDataSource:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|(COMPANY: insert comment)|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|MPD|MPD|Managed Pressure Drilling|-|Managed Pressure While Drilling sensor|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"MPD",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:Abbreviation:"<br>&nbsp;&nbsp;}<br>]|Shell|Shell|Workbook ReferenceValues/Authoring/FormationIntegrityPressureDataSource.1.0.0.xlsx; commit SHA 72fcda74.|2023-01-18T11:46:29+00:00|
-|PWDMPD|PWDMPD|PWD/MPD|-|Combined PWD/MPD pressure source|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"PWD/MPD"<br>&nbsp;&nbsp;}<br>]|Shell|Shell|Workbook ReferenceValues/Authoring/FormationIntegrityPressureDataSource.1.0.0.xlsx; commit SHA 72fcda74.|2023-01-18T11:46:29+00:00|
-|PWD|PWD|Pressure While Drilling|-|Downhole Pressure While Drilling sensor|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"PWD",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:Abbreviation:"<br>&nbsp;&nbsp;}<br>]|Shell|Shell|Workbook ReferenceValues/Authoring/FormationIntegrityPressureDataSource.1.0.0.xlsx; commit SHA 72fcda74.|2023-01-18T11:46:29+00:00|
-|Surface|Surface|Surface|-|Surface e.g. Cement pump|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Surface"<br>&nbsp;&nbsp;}<br>]|Shell|Shell|Workbook ReferenceValues/Authoring/FormationIntegrityPressureDataSource.1.0.0.xlsx; commit SHA 72fcda74.|2023-01-18T11:46:29+00:00|
+|MPD|MPD|Managed Pressure Drilling|-|Managed Pressure While Drilling sensor|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"MPD",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:Abbreviation:"<br>&nbsp;&nbsp;}<br>]|Shell|Shell|Workbook Published/FormationIntegrityPressureDataSource.1.0.0.xlsx; commit SHA 192570de.|2023-01-27T11:34:12+00:00|
+|PWDMPD|PWDMPD|PWD/MPD|-|Combined PWD/MPD pressure source|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"PWD/MPD"<br>&nbsp;&nbsp;}<br>]|Shell|Shell|Workbook Published/FormationIntegrityPressureDataSource.1.0.0.xlsx; commit SHA 192570de.|2023-01-27T11:34:12+00:00|
+|PWD|PWD|Pressure While Drilling|-|Downhole Pressure While Drilling sensor|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"PWD",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:Abbreviation:"<br>&nbsp;&nbsp;}<br>]|Shell|Shell|Workbook Published/FormationIntegrityPressureDataSource.1.0.0.xlsx; commit SHA 192570de.|2023-01-27T11:34:12+00:00|
+|Surface|Surface|Surface|-|Surface e.g. Cement pump|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Surface"<br>&nbsp;&nbsp;}<br>]|Shell|Shell|Workbook Published/FormationIntegrityPressureDataSource.1.0.0.xlsx; commit SHA 192570de.|2023-01-27T11:34:12+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

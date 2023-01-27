@@ -32,8 +32,8 @@
         "Code": "CementingUnitGauge",
         "AttributionAuthority": "XOM",
         "(COMPANY: insert comment)": "XOM",
-        "Source": "Workbook ReferenceValues/Authoring/FormationIntegritySurfacePressureDataSource.1.0.0.xlsx; commit SHA 812b74b4.",
-        "CommitDate": "2023-01-23T18:11:43+00:00"
+        "Source": "Workbook Published/FormationIntegritySurfacePressureDataSource.1.0.0.xlsx; commit SHA 192570de.",
+        "CommitDate": "2023-01-27T11:34:12+00:00"
       }
     },
     {
@@ -67,8 +67,8 @@
         "Code": "UnitSupervisorReading",
         "AttributionAuthority": "XOM",
         "(COMPANY: insert comment)": "XOM",
-        "Source": "Workbook ReferenceValues/Authoring/FormationIntegritySurfacePressureDataSource.1.0.0.xlsx; commit SHA 812b74b4.",
-        "CommitDate": "2023-01-23T18:11:43+00:00"
+        "Source": "Workbook Published/FormationIntegritySurfacePressureDataSource.1.0.0.xlsx; commit SHA 192570de.",
+        "CommitDate": "2023-01-27T11:34:12+00:00"
       }
     }
   ]
