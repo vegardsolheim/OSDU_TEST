@@ -798,7 +798,7 @@
     "osdu:wks:master-data--Wellbore:1.3.0": [
       {
         "Path": "data.NameAliases[].AliasNameTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
       },
       {
         "Path": "data.FacilityNameAliases[].AliasNameTypeID",
@@ -2566,7 +2566,7 @@
     "osdu:wks:reference-data--WellboreReason:1.0.0": [
       {
         "Path": "data.NameAlias[].AliasNameTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
       }
     ],
     "osdu:wks:reference-data--WellboreTrajectoryType:1.0.0": [
@@ -3598,7 +3598,7 @@
     "osdu:wks:master-data--Wellbore:1.3.0": [
       {
         "Path": "data.GeoContexts[].GeoTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
       }
     ],
     "osdu:wks:master-data--WellboreArchitecture:1.0.0": [
@@ -5960,7 +5960,7 @@
       },
       {
         "Path": "data.VerticalMeasurements[].VerticalCRSID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
       },
       {
         "Path": "data.ProjectedBottomHoleLocation.AsIngestedCoordinates.CoordinateReferenceSystemID",
@@ -8588,7 +8588,7 @@
     "osdu:wks:master-data--Wellbore:1.3.0": [
       {
         "Path": "data.FacilityEvents[].FacilityEventTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
       }
     ]
   },
@@ -8668,7 +8668,7 @@
     "osdu:wks:master-data--Wellbore:1.3.0": [
       {
         "Path": "data.FacilityStates[].FacilityStateTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
       }
     ],
     "osdu:wks:reference-data--WellStatusSummary:1.0.0": [
@@ -9372,7 +9372,7 @@
     "osdu:wks:master-data--Wellbore:1.3.0": [
       {
         "Path": "data.GeoContexts[].GeoTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
       }
     ],
     "osdu:wks:master-data--WellboreArchitecture:1.0.0": [
@@ -11701,7 +11701,7 @@
     "osdu:wks:master-data--Wellbore:1.3.0": [
       {
         "Path": "data.FacilitySpecifications[].ParameterTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
     "osdu:wks:work-product-component--RockSampleAnalysis:1.0.0": [
@@ -12375,7 +12375,7 @@
     "osdu:wks:master-data--Wellbore:1.3.0": [
       {
         "Path": "data.GeoContexts[].GeoTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
       }
     ],
     "osdu:wks:master-data--WellboreArchitecture:1.0.0": [
@@ -13749,7 +13749,7 @@
     "osdu:wks:master-data--Wellbore:1.3.0": [
       {
         "Path": "data.GeoContexts[].GeoTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
       }
     ],
     "osdu:wks:master-data--WellboreArchitecture:1.0.0": [
@@ -21466,7 +21466,7 @@
     "osdu:wks:master-data--Wellbore:1.3.0": [
       {
         "Path": "data.NameAliases[].DefinitionOrganisationID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
       },
       {
         "Path": "data.FacilityNameAliases[].DefinitionOrganisationID",
@@ -23238,7 +23238,7 @@
     "osdu:wks:reference-data--WellboreReason:1.0.0": [
       {
         "Path": "data.NameAlias[].DefinitionOrganisationID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
       }
     ],
     "osdu:wks:reference-data--WellboreTrajectoryType:1.0.0": [
@@ -25154,11 +25154,11 @@
       },
       {
         "Path": "data.FacilitySpecifications[].UnitOfMeasureID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       },
       {
         "Path": "data.VerticalMeasurements[].VerticalMeasurementUnitOfMeasureID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
       },
       {
         "Path": "data.ProjectedBottomHoleLocation.AsIngestedCoordinates.VerticalUnitID",
@@ -25988,7 +25988,7 @@
     "osdu:wks:master-data--Wellbore:1.3.0": [
       {
         "Path": "data.VerticalMeasurements[].VerticalMeasurementPathID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
       }
     ],
     "osdu:wks:master-data--WellboreOpening:1.0.0": [
@@ -26202,7 +26202,7 @@
     "osdu:wks:master-data--Wellbore:1.3.0": [
       {
         "Path": "data.VerticalMeasurements[].VerticalMeasurementSourceID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
       }
     ],
     "osdu:wks:master-data--WellboreOpening:1.0.0": [
@@ -26416,7 +26416,7 @@
     "osdu:wks:master-data--Wellbore:1.3.0": [
       {
         "Path": "data.VerticalMeasurements[].VerticalMeasurementTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
       }
     ],
     "osdu:wks:master-data--WellboreOpening:1.0.0": [
@@ -26650,7 +26650,7 @@
     "osdu:wks:master-data--Wellbore:1.3.0": [
       {
         "Path": "data.WellboreCosts[].ActivityTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
       }
     ]
   },

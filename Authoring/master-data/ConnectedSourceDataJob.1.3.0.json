@@ -110,41 +110,7 @@
         "Workflows": {
           "type": "array",
           "title": "List of workflows",
-          "description": "List of workflows and their configuration used in this scheduled job",
-          "example": [
-            {
-              "Tag": "FETCH",
-              "Handler": "EDS_DAG_fetch_comprehensive",
-              "Parameters": [
-                {
-                  "Name": "someparametername",
-                  "Value": "valueofparameter"
-                },
-                {
-                  "Name": "someparametername2",
-                  "Value": "valueofparameter2"
-                }
-              ],
-              "Url": "https://www.tgs.com/osdu/indexSearch",
-              "SecuritySchemeName": "TGS account"
-            },
-            {
-              "Tag": "INGEST",
-              "Handler": "EDS_DAG_ingest_preprocessing",
-              "Parameters": [
-                {
-                  "Name": "someparametername",
-                  "Value": "valueofparameter"
-                },
-                {
-                  "Name": "someparametername2",
-                  "Value": "valueofparameter2"
-                }
-              ],
-              "Url": "null",
-              "SecuritySchemeName": "TGS account"
-            }
-          ],
+          "description": "DEPRECATED: Superseded by the contents of appropriate parameters in an ActivityTemplate instance identified by data.ActivityTemplateID. In earlier versions: List of workflows and their configuration used in this scheduled job",
           "x-osdu-attribution-authority": "The Open Group",
           "x-osdu-attribution-publication": "The OSDU Data Platform",
           "x-osdu-attribution-revision": "Evergreen",
