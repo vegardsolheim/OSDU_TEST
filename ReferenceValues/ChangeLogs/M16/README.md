@@ -47,6 +47,10 @@ IOGP Revision status as per last VersionHistory record:
 ```
 A detailed list of changes can be [found here](ChangesAfter-2022-11-09.md#osduwksreference-data-coordinatereferencesystem110). 
 
+[Back to TOC](#TOC)
+
+---
+
 ## ConventionalCoreType:1.0.1
 
 ConventionalCoreType is now under PPDM governance (FIXED OSDU governance mode). The schema is patched to carry PPDM's
@@ -71,6 +75,9 @@ description text: _An interval of rock core extracted from the bottom of a wellb
 | partition-id:reference-data--ConventionalCoreType:ConventionalCore | partition-id:reference-data--ConventionalCoreType:Conventional | Conventional    | DEPRECATED: Please use Code="Conventional" with Name="Conventional" instead. Standard or routine cylindrical continuous core, typically cut in 2.375-5.5 inch diameters, and in 6 or 9 metre core barrel lengths. |
 | partition-id:reference-data--ConventionalCoreType:DropCore         | partition-id:reference-data--ConventionalCoreType:Piston       | Piston          | DEPRECATED: Please use Code="Piston" with Name="Piston" instead. Shallow sediment cores typically collected for geo-technical reasons, for example, rig stability or rig leg penetration.                         |
 
+[Back to TOC](#TOC)
+
+---
 
 ## ExternalReferenceValueMapping:1.0.0 (New)
 
@@ -504,7 +511,7 @@ deprecation/supersession.
 | partition-id:reference-data--WellboreReason:NewGeologicalTarget | New Geological Target | Wellbore constructed to drill to changed/new subsurface target location                  |-|
 | partition-id:reference-data--WellboreReason:NewLateralLeg       | New Lateral Leg       | Wellbore constructed as a leg in a multi-lateral well                                    |-|
 | partition-id:reference-data--WellboreReason:PilotHole           | Pilot Hole            | Wellbore drilled as a small diameter pilot hole                                          |-|
-| partition-id:reference-data--WellboreReason:ProgrammeChange     | Programme Change      | Wellbore constructed due to change in well programme                                     |-|
+| partition-id:reference-data--WellboreReason:ProgrammeChange     | Program Changes      | Wellbore constructed due to change in well programme                                     |-|
 | partition-id:reference-data--WellboreReason:ReSpudded           | Re-spudded            | Initial wellbore for re-spudded well e.g. previous well lost due to surface hole problem |-|
 | partition-id:reference-data--WellboreReason:SidetrackDueToFish  | Sidetrack due to Fish | Wellbore drilled due to previous wellbore being lost due to equipment left in hole.      |-|
 | partition-id:reference-data--WellboreReason:Unspecified         | Unspecified           | Reason for Wellbore not known                                                            |-|
