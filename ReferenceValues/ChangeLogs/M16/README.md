@@ -511,7 +511,7 @@ deprecation/supersession.
 | partition-id:reference-data--WellboreReason:NewGeologicalTarget | New Geological Target | Wellbore constructed to drill to changed/new subsurface target location                  |-|
 | partition-id:reference-data--WellboreReason:NewLateralLeg       | New Lateral Leg       | Wellbore constructed as a leg in a multi-lateral well                                    |-|
 | partition-id:reference-data--WellboreReason:PilotHole           | Pilot Hole            | Wellbore drilled as a small diameter pilot hole                                          |-|
-| partition-id:reference-data--WellboreReason:ProgrammeChange     | Program Changes      | Wellbore constructed due to change in well programme                                     |-|
+| partition-id:reference-data--WellboreReason:ProgramChange       | Program Changes       | Wellbore constructed due to change in well programme                                     |-|
 | partition-id:reference-data--WellboreReason:ReSpudded           | Re-spudded            | Initial wellbore for re-spudded well e.g. previous well lost due to surface hole problem |-|
 | partition-id:reference-data--WellboreReason:SidetrackDueToFish  | Sidetrack due to Fish | Wellbore drilled due to previous wellbore being lost due to equipment left in hole.      |-|
 | partition-id:reference-data--WellboreReason:Unspecified         | Unspecified           | Reason for Wellbore not known                                                            |-|
