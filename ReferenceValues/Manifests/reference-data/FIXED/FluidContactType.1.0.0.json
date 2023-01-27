@@ -24,8 +24,8 @@
         "Name": "Free Water Contact",
         "Description": "Water, lower level.",
         "Code": "FreeWaterContact",
-        "Source": "Workbook ReferenceValues/Authoring/FluidContactType.1.0.0.xlsx; commit SHA 70ad976d.",
-        "CommitDate": "2023-01-11T12:04:40+00:00"
+        "Source": "Workbook Published/FluidContactType.1.0.0.xlsx; commit SHA 192570de.",
+        "CommitDate": "2023-01-27T11:34:12+00:00"
       }
     },
     {
@@ -51,8 +51,8 @@
         "Name": "Gas Oil Contact",
         "Description": "The separation level between gas and oil.",
         "Code": "GasOilContact",
-        "Source": "Workbook ReferenceValues/Authoring/FluidContactType.1.0.0.xlsx; commit SHA 70ad976d.",
-        "CommitDate": "2023-01-11T12:04:40+00:00"
+        "Source": "Workbook Published/FluidContactType.1.0.0.xlsx; commit SHA 192570de.",
+        "CommitDate": "2023-01-27T11:34:12+00:00"
       }
     },
     {
@@ -78,8 +78,8 @@
         "Name": "Gas Water Contact",
         "Description": "The separation level between water and gas.",
         "Code": "GasWaterContact",
-        "Source": "Workbook ReferenceValues/Authoring/FluidContactType.1.0.0.xlsx; commit SHA 70ad976d.",
-        "CommitDate": "2023-01-11T12:04:40+00:00"
+        "Source": "Workbook Published/FluidContactType.1.0.0.xlsx; commit SHA 192570de.",
+        "CommitDate": "2023-01-27T11:34:12+00:00"
       }
     },
     {
@@ -105,8 +105,8 @@
         "Name": "Seal",
         "Description": "The sealing level.",
         "Code": "Seal",
-        "Source": "Workbook ReferenceValues/Authoring/FluidContactType.1.0.0.xlsx; commit SHA 70ad976d.",
-        "CommitDate": "2023-01-11T12:04:40+00:00"
+        "Source": "Workbook Published/FluidContactType.1.0.0.xlsx; commit SHA 192570de.",
+        "CommitDate": "2023-01-27T11:34:12+00:00"
       }
     },
     {
@@ -132,8 +132,8 @@
         "Name": "Water Oil Contact",
         "Description": "The separation level between water and oil.",
         "Code": "WaterOilContact",
-        "Source": "Workbook ReferenceValues/Authoring/FluidContactType.1.0.0.xlsx; commit SHA 70ad976d.",
-        "CommitDate": "2023-01-11T12:04:40+00:00"
+        "Source": "Workbook Published/FluidContactType.1.0.0.xlsx; commit SHA 192570de.",
+        "CommitDate": "2023-01-27T11:34:12+00:00"
       }
     }
   ]

@@ -128,16 +128,16 @@ The type of lighting conditions captured in the image.
 
 # Reference Values for ImageLightingCondition.1.0.0
 
-* Status: Authoring
+* Status: Published
 * Governance: LOCAL
 * The table below shows all 3 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [ImageLightingCondition](../../ReferenceValues/Manifests/reference-data/LOCAL/ImageLightingCondition.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--ImageLightingCondition:`|Code|Name|Alias|Description|NameAlias|ID|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|Natural|Natural|Natural|-|Image collected in natural light.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Natural"<br>&nbsp;&nbsp;}<br>]|Natural|OSDU|Workbook ReferenceValues/Authoring/ImageLightingCondition.1.0.0.xlsx; commit SHA 64a7bcd7.|2023-01-09T08:32:50+00:00|
-|Ultraviolet|Ultraviolet|Ultraviolet|-|Image collected in Ultraviolet light, of wavelengths between 10 -400 nm.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"UV"<br>&nbsp;&nbsp;}<br>]|Ultraviolet|OSDU|Workbook ReferenceValues/Authoring/ImageLightingCondition.1.0.0.xlsx; commit SHA 64a7bcd7.|2023-01-09T08:32:50+00:00|
-|White|White|White|-|Image collected in artificial white light.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"White"<br>&nbsp;&nbsp;}<br>]|White|OSDU|Workbook ReferenceValues/Authoring/ImageLightingCondition.1.0.0.xlsx; commit SHA 64a7bcd7.|2023-01-09T08:32:50+00:00|
+|Natural|Natural|Natural|-|Image collected in natural light.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Natural"<br>&nbsp;&nbsp;}<br>]|Natural|OSDU|Workbook Published/ImageLightingCondition.1.0.0.xlsx; commit SHA 192570de.|2023-01-27T11:34:12+00:00|
+|Ultraviolet|Ultraviolet|Ultraviolet|-|Image collected in Ultraviolet light, of wavelengths between 10 -400 nm.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"UV"<br>&nbsp;&nbsp;}<br>]|Ultraviolet|OSDU|Workbook Published/ImageLightingCondition.1.0.0.xlsx; commit SHA 192570de.|2023-01-27T11:34:12+00:00|
+|White|White|White|-|Image collected in artificial white light.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"White"<br>&nbsp;&nbsp;}<br>]|White|OSDU|Workbook Published/ImageLightingCondition.1.0.0.xlsx; commit SHA 192570de.|2023-01-27T11:34:12+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

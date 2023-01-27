@@ -128,21 +128,21 @@ The type of image taken of a rock sample. For example a photograph or CT image
 
 # Reference Values for RockImageType.1.0.0
 
-* Status: Authoring
+* Status: Published
 * Governance: OPEN
 * The table below shows all 8 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [RockImageType](../../ReferenceValues/Manifests/reference-data/OPEN/RockImageType.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--RockImageType:`|Code|Name|Alias|Description|NameAlias|ID|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|CT|CT|Computed Tomography|-|An image created using an x-ray source|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"CT"<br>&nbsp;&nbsp;}<br>]|CT|OSDU|Workbook ReferenceValues/Authoring/RockImageType.1.0.0.xlsx; commit SHA 64a7bcd7.|2023-01-09T08:32:50+00:00|
-|Hyperspectral|Hyperspectral|Hyperspectral|-|An image created using a Hyperspectral source|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Hyperspectral"<br>&nbsp;&nbsp;}<br>]|Hyperspectral|OSDU|Workbook ReferenceValues/Authoring/RockImageType.1.0.0.xlsx; commit SHA 64a7bcd7.|2023-01-09T08:32:50+00:00|
-|Image|Image|General|-|A general image. Use only when a more descriptive image type does not yet exist|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Image"<br>&nbsp;&nbsp;}<br>]|Image|Image|Workbook ReferenceValues/Authoring/RockImageType.1.0.0.xlsx; commit SHA 64a7bcd7.|2023-01-09T08:32:50+00:00|
-|Micro.CrossedPolar|Micro.CrossedPolar|Photomicrograph.CrossedPolar|-|An image created through a microscope and a microscopy camera using a Nicol Prism polariser|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Crosspolar"<br>&nbsp;&nbsp;}<br>]|Micro.CrossedPolar|OSDU|Workbook ReferenceValues/Authoring/RockImageType.1.0.0.xlsx; commit SHA 64a7bcd7.|2023-01-09T08:32:50+00:00|
-|Micro.Standard|Micro.Standard|Photomicrograph.Standard|-|An image created through a microscope and a microscopy camera|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Micrograph"<br>&nbsp;&nbsp;}<br>]|Micro.Standard|OSDU|Workbook ReferenceValues/Authoring/RockImageType.1.0.0.xlsx; commit SHA 64a7bcd7.|2023-01-09T08:32:50+00:00|
-|Photo|Photo|Photograph|-|An image created using a camera|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Photo"<br>&nbsp;&nbsp;}<br>]|Photo|OSDU|Workbook ReferenceValues/Authoring/RockImageType.1.0.0.xlsx; commit SHA 64a7bcd7.|2023-01-09T08:32:50+00:00|
-|SEM.BackScattered|SEM.BackScattered|ScanningElectronMicroscope.BackScattered|-|An image created using a Back-scattered Light Scanning electron Microscope|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"BSEM"<br>&nbsp;&nbsp;}<br>]|SEM.BackScattered|OSDU|Workbook ReferenceValues/Authoring/RockImageType.1.0.0.xlsx; commit SHA 64a7bcd7.|2023-01-09T08:32:50+00:00|
-|SEM.FocussedIonBeam|SEM.FocussedIonBeam|ScanningElectronMicroscope.FocussedIonBeam|-|An image created using a Focussed Ion Beam Scanning Electron Microscope|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"FIBSEM"<br>&nbsp;&nbsp;}<br>]|SEM.FocussedIonBeam|OSDU|Workbook ReferenceValues/Authoring/RockImageType.1.0.0.xlsx; commit SHA 64a7bcd7.|2023-01-09T08:32:50+00:00|
+|CT|CT|Computed Tomography|-|An image created using an x-ray source|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"CT"<br>&nbsp;&nbsp;}<br>]|CT|OSDU|Workbook Published/RockImageType.1.0.0.xlsx; commit SHA 192570de.|2023-01-27T11:34:12+00:00|
+|Hyperspectral|Hyperspectral|Hyperspectral|-|An image created using a Hyperspectral source|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Hyperspectral"<br>&nbsp;&nbsp;}<br>]|Hyperspectral|OSDU|Workbook Published/RockImageType.1.0.0.xlsx; commit SHA 192570de.|2023-01-27T11:34:12+00:00|
+|Image|Image|General|-|A general image. Use only when a more descriptive image type does not yet exist|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Image"<br>&nbsp;&nbsp;}<br>]|Image|Image|Workbook Published/RockImageType.1.0.0.xlsx; commit SHA 192570de.|2023-01-27T11:34:12+00:00|
+|Micro.CrossedPolar|Micro.CrossedPolar|Photomicrograph.CrossedPolar|-|An image created through a microscope and a microscopy camera using a Nicol Prism polariser|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Crosspolar"<br>&nbsp;&nbsp;}<br>]|Micro.CrossedPolar|OSDU|Workbook Published/RockImageType.1.0.0.xlsx; commit SHA 192570de.|2023-01-27T11:34:12+00:00|
+|Micro.Standard|Micro.Standard|Photomicrograph.Standard|-|An image created through a microscope and a microscopy camera|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Micrograph"<br>&nbsp;&nbsp;}<br>]|Micro.Standard|OSDU|Workbook Published/RockImageType.1.0.0.xlsx; commit SHA 192570de.|2023-01-27T11:34:12+00:00|
+|Photo|Photo|Photograph|-|An image created using a camera|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Photo"<br>&nbsp;&nbsp;}<br>]|Photo|OSDU|Workbook Published/RockImageType.1.0.0.xlsx; commit SHA 192570de.|2023-01-27T11:34:12+00:00|
+|SEM.BackScattered|SEM.BackScattered|ScanningElectronMicroscope.BackScattered|-|An image created using a Back-scattered Light Scanning electron Microscope|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"BSEM"<br>&nbsp;&nbsp;}<br>]|SEM.BackScattered|OSDU|Workbook Published/RockImageType.1.0.0.xlsx; commit SHA 192570de.|2023-01-27T11:34:12+00:00|
+|SEM.FocussedIonBeam|SEM.FocussedIonBeam|ScanningElectronMicroscope.FocussedIonBeam|-|An image created using a Focussed Ion Beam Scanning Electron Microscope|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"FIBSEM"<br>&nbsp;&nbsp;}<br>]|SEM.FocussedIonBeam|OSDU|Workbook Published/RockImageType.1.0.0.xlsx; commit SHA 192570de.|2023-01-27T11:34:12+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

@@ -128,18 +128,18 @@ The set of outcome types from a completed Formation Integrity Test.
 
 # Reference Values for FormationIntegrityTestResult.1.0.0
 
-* Status: Authoring
+* Status: Published
 * Governance: OPEN
 * The table below shows all 5 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [FormationIntegrityTestResult](../../ReferenceValues/Manifests/reference-data/OPEN/FormationIntegrityTestResult.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--FormationIntegrityTestResult:`|Code|Name|Alias|Description|AttributionAuthority|(COMPANY: insert comment)|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|BrokenDown|BrokenDown|Broken Down|-|Formation broken down during test|XOM|XOM|Workbook ReferenceValues/Authoring/FormationIntegrityTestResult.1.0.0.xlsx; commit SHA 812b74b4.|2023-01-23T18:11:43+00:00|
-|Injection|Injection|Injection|-|Injection occurred during test (lost volume) in matrix mode|XOM|XOM|Workbook ReferenceValues/Authoring/FormationIntegrityTestResult.1.0.0.xlsx; commit SHA 812b74b4.|2023-01-23T18:11:43+00:00|
-|LeakedOff|LeakedOff|Leaked off|-|Fracture initiated during test|XOM|XOM|Workbook ReferenceValues/Authoring/FormationIntegrityTestResult.1.0.0.xlsx; commit SHA 812b74b4.|2023-01-23T18:11:43+00:00|
-|NoInjection|NoInjection|No Injection|-|No injection occurred.|XOM|XOM|Workbook ReferenceValues/Authoring/FormationIntegrityTestResult.1.0.0.xlsx; commit SHA 812b74b4.|2023-01-23T18:11:43+00:00|
-|Propagated|Propagated|Propagated|-|Fracture propagated beyond breakdown|XOM|XOM|Workbook ReferenceValues/Authoring/FormationIntegrityTestResult.1.0.0.xlsx; commit SHA 812b74b4.|2023-01-23T18:11:43+00:00|
+|BrokenDown|BrokenDown|Broken Down|-|Formation broken down during test|XOM|XOM|Workbook Published/FormationIntegrityTestResult.1.0.0.xlsx; commit SHA 192570de.|2023-01-27T11:34:12+00:00|
+|Injection|Injection|Injection|-|Injection occurred during test (lost volume) in matrix mode|XOM|XOM|Workbook Published/FormationIntegrityTestResult.1.0.0.xlsx; commit SHA 192570de.|2023-01-27T11:34:12+00:00|
+|LeakedOff|LeakedOff|Leaked off|-|Fracture initiated during test|XOM|XOM|Workbook Published/FormationIntegrityTestResult.1.0.0.xlsx; commit SHA 192570de.|2023-01-27T11:34:12+00:00|
+|NoInjection|NoInjection|No Injection|-|No injection occurred.|XOM|XOM|Workbook Published/FormationIntegrityTestResult.1.0.0.xlsx; commit SHA 192570de.|2023-01-27T11:34:12+00:00|
+|Propagated|Propagated|Propagated|-|Fracture propagated beyond breakdown|XOM|XOM|Workbook Published/FormationIntegrityTestResult.1.0.0.xlsx; commit SHA 192570de.|2023-01-27T11:34:12+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

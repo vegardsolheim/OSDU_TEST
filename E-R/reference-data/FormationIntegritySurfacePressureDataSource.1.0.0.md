@@ -128,15 +128,15 @@ The measurement source for Formation Integrity Surface Pressure readings.
 
 # Reference Values for FormationIntegritySurfacePressureDataSource.1.0.0
 
-* Status: Authoring
+* Status: Published
 * Governance: OPEN
 * The table below shows all 2 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [FormationIntegritySurfacePressureDataSource](../../ReferenceValues/Manifests/reference-data/OPEN/FormationIntegritySurfacePressureDataSource.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--FormationIntegritySurfacePressureDataSource:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|(COMPANY: insert comment)|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|CementingUnitGauge|CementingUnitGauge|Cementing Unit Gauge|-|Gauge located on cementing unit|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"CUGauge",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:Abbreviation:"<br>&nbsp;&nbsp;}<br>]|XOM|XOM|Workbook ReferenceValues/Authoring/FormationIntegritySurfacePressureDataSource.1.0.0.xlsx; commit SHA 812b74b4.|2023-01-23T18:11:43+00:00|
-|UnitSupervisorReading|UnitSupervisorReading|Unit Supervisor Reading|-|Visual reading made by unit supervisor|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"UnitSupv",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:Abbreviation:"<br>&nbsp;&nbsp;}<br>]|XOM|XOM|Workbook ReferenceValues/Authoring/FormationIntegritySurfacePressureDataSource.1.0.0.xlsx; commit SHA 812b74b4.|2023-01-23T18:11:43+00:00|
+|CementingUnitGauge|CementingUnitGauge|Cementing Unit Gauge|-|Gauge located on cementing unit|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"CUGauge",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:Abbreviation:"<br>&nbsp;&nbsp;}<br>]|XOM|XOM|Workbook Published/FormationIntegritySurfacePressureDataSource.1.0.0.xlsx; commit SHA 192570de.|2023-01-27T11:34:12+00:00|
+|UnitSupervisorReading|UnitSupervisorReading|Unit Supervisor Reading|-|Visual reading made by unit supervisor|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"UnitSupv",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:Abbreviation:"<br>&nbsp;&nbsp;}<br>]|XOM|XOM|Workbook Published/FormationIntegritySurfacePressureDataSource.1.0.0.xlsx; commit SHA 192570de.|2023-01-27T11:34:12+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
