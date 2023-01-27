@@ -312,7 +312,7 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--WellboreReason:ProgrammeChange",
+      "id": "{{NAMESPACE}}:reference-data--WellboreReason:ProgramChange",
       "kind": "osdu:wks:reference-data--WellboreReason:1.0.0",
       "acl": {
         "owners": [
@@ -331,15 +331,15 @@
         ]
       },
       "data": {
-        "Name": "Programme Change",
-        "Description": "Wellbore constructed due to change in well programme",
-        "Code": "ProgrammeChange",
+        "Name": "Program Change",
+        "Description": "Wellbore constructed due to change in well program",
+        "Code": "ProgramChange",
         "AttributionAuthority": "Shell",
         "AttributionPublication": "Donation",
         "AttributionRevision": "M16",
         "IsTechnicalSideTrack": true,
-        "Source": "Workbook ReferenceValues/Authoring/WellboreReason.1.0.0.xlsx; commit SHA c1ec0f8f.",
-        "CommitDate": "2023-01-12T16:10:13+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/WellboreReason.1.0.0.xlsx; commit SHA e9d9cb25.",
+        "CommitDate": "2023-01-27T15:03:19+00:00"
       }
     },
     {
