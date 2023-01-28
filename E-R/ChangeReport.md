@@ -1159,3 +1159,8 @@ Changes to entity schemas:
     2. [`osdu:wks:reference-data--WellboreReason:1.0.0`](reference-data/WellboreReason.1.0.0.md)
        with [change notes](../ReferenceValues/ChangeLogs/M16/README.md#wellborereason100). The catalog content is
        subject to change and reviewed by PPDM.
+
+
+# Snapshot 2023-01-27 (towards M17)
+
+Detailed report of changes _after_ [2023-01-27](./_ChangeReports/ChangeReport-2023-01-27.md).

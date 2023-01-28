@@ -312,6 +312,8 @@ class ChangeReport(object):
         last_upd = community_repo.last_update_date()
         path = ChangeReport.__get_change_report_path_with_date(last_upd)
         path_dir = os.path.dirname(path)
+        if not os.path.isfile(path_dir):
+            return   # too early yet, file does not exist yet, nothing to update.
         lines = Utility.load_md(path)
         e_to_md = EntityTypeToMarkdown()
         for i, line in enumerate(lines):
