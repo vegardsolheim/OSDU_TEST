@@ -1,0 +1,17 @@
+{
+  "$id": "https://schema.osdu.opengroup.org/json/reference-data/VelocityDirectionType.1.0.1.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "VelocityDirectionType",
+  "description": "The assumed direction of the stacking geometry in a velocity model.",
+  "x-osdu-governance-authorities": [
+    "OSDU",
+    "PPDM"
+  ],
+  "x-osdu-governance-model": "OPEN",
+  "type": "object",
+  "allOf": [
+    {
+      "$ref": "../abstract/AbstractReferenceType.1.0.0.json"
+    }
+  ]
+}
