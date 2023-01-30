@@ -387,6 +387,7 @@ The tables below list entity types with spatial location information and/or name
 |&rarr; [osdu:wks:reference-data--VelocityAnalysisMethod:1.0.0](reference-data/VelocityAnalysisMethod.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--VelocityAnalysisMethod:1.0.1](reference-data/VelocityAnalysisMethod.1.0.1.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--VelocityDirectionType:1.0.0](reference-data/VelocityDirectionType.1.0.0.md) |  - | data.Name | No location defined in schema|
+|&rarr; [osdu:wks:reference-data--VelocityDirectionType:1.0.1](reference-data/VelocityDirectionType.1.0.1.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--VelocityType:1.0.0](reference-data/VelocityType.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--VerticalMeasurementPath:1.0.0](reference-data/VerticalMeasurementPath.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--VerticalMeasurementPath:1.0.1](reference-data/VerticalMeasurementPath.1.0.1.md) |  - | data.Name | No location defined in schema|

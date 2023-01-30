@@ -2371,8 +2371,8 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
     &rarr; _OSDU types/schemas:_ [reference-data--VelocityAnalysisMethod](../../E-R/reference-data/VelocityAnalysisMethod.1.0.1.md)
 <a name="Velocity-Direction-Type"></a>
 * **Velocity Direction Type**<br>
-  (OSDU entity type **VelocityDirectionType** in group-type reference-data) Description: _Direction or orientation associated with the velocity model such as vertical, dip-azimuth._<br>
-    &rarr; _OSDU types/schemas:_ [reference-data--VelocityDirectionType](../../E-R/reference-data/VelocityDirectionType.1.0.0.md)
+  (OSDU entity type **VelocityDirectionType** in group-type reference-data) Description: _The assumed direction of the stacking geometry in a velocity model._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--VelocityDirectionType](../../E-R/reference-data/VelocityDirectionType.1.0.1.md)
 <a name="Velocity-Modeling"></a>
 * **Velocity Modeling**<br>
   (OSDU entity type **VelocityModeling** in group-type work-product-component) Description: _An earth model describing seismic velocities._<br>

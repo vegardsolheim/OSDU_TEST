@@ -11714,14 +11714,15 @@
       },
       "data": {
         "Name": "VelocityDirectionType",
-        "Description": "Direction or orientation associated with the velocity model such as vertical, dip-azimuth.",
+        "Description": "The assumed direction of the stacking geometry in a velocity model.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/VelocityDirectionType.1.0.0.json",
-        "SchemaKind": "osdu:wks:reference-data--VelocityDirectionType:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/VelocityDirectionType.1.0.1.json",
+        "SchemaKind": "osdu:wks:reference-data--VelocityDirectionType:1.0.1",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
-          "OSDU"
+          "OSDU",
+          "PPDM"
         ],
         "NaturalKeys": [
           "data.Code",

@@ -223,6 +223,10 @@
     "AliasName": "PPDM Table Name",
     "OSDU": "MarkerType"
   },
+  "R_VELOCITY_TYPE": {
+    "AliasName": "PPDM Table Name",
+    "OSDU": "VelocityDirectionType"
+  },
   "R_VERTICAL_DATUM_TYPE": {
     "AliasName": "PPDM Table Name",
     "OSDU": "VerticalMeasurementType"
@@ -282,6 +286,10 @@
   "Seismic Processing Stage Method": {
     "AliasName": "PPDM List Name",
     "OSDU": "SeismicProcessingStageType"
+  },
+  "Seismic Velocity Direction Type": {
+    "AliasName": "PPDM List Name",
+    "OSDU": "VelocityDirectionType"
   },
   "Seismic Wave Type": {
     "AliasName": "PPDM List Name",

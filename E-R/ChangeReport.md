@@ -1164,3 +1164,12 @@ Changes to entity schemas:
 # Snapshot 2023-01-27 (towards M17)
 
 Detailed report of changes _after_ [2023-01-27](./_ChangeReports/ChangeReport-2023-01-27.md).
+
+Changes to entity schemas:
+
+1. **Reference Value Changes/Updates**
+    1. [`osdu:wks:reference-data--VelocityDirectionType:1.0.1`](./reference-data/VelocityDirectionType.1.0.1.md): PPDM
+       has taken over governance for this reference value list. The description has been improved to _The assumed
+       direction of the stacking geometry in a velocity model._ A revised reference value list has been published. None
+       of the values is deprecated, only one more has been added, see
+       [this migration note](../Guides/MigrationGuides/M17/VelocityDirectionType.1.0.0.md).
