@@ -942,6 +942,7 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:reference-data--SequenceStratigraphicSchemaType:1.0.0](reference-data/SequenceStratigraphicSchemaType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--SequenceStratigraphySurfaceType:1.0.0](reference-data/SequenceStratigraphySurfaceType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--SidewallCoreType:1.0.0](reference-data/SidewallCoreType.1.0.0.md)|data.NameAlias[]|nested|-|
+|&rarr; [osdu:wks:reference-data--SidewallCoreType:1.0.1](reference-data/SidewallCoreType.1.0.1.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--SpatialGeometryType:1.0.0](reference-data/SpatialGeometryType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--SpatialParameterType:1.0.0](reference-data/SpatialParameterType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--StandardsOrganisation:1.0.0](reference-data/StandardsOrganisation.1.0.0.md)|data.NameAlias[]|nested|-|

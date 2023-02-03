@@ -453,8 +453,8 @@ The Petrophysics work-stream contributed a number of new reference value lists:
    direction._<br>(FIXED governance)
 9. [`osdu:wks:reference-data--SaturationMethodType:1.0.0`](../../Manifests/reference-data/OPEN/SaturationMethodType.1.0.0.json) _The
    method used to obtain the saturation measurement values, e.g., Dean Stark, Retort, Karl Fischer._<br>(OPEN governance)
-10. [`osdu:wks:reference-data--SidewallCoreType:1.0.0`](../../Manifests/reference-data/FIXED/SidewallCoreType.1.0.0.json) _A reference
-    value type for Sidewall Cores._ <br>(FIXED governance)
+10. [`osdu:wks:reference-data--SidewallCoreType:1.0.0`](../../Manifests/reference-data/FIXED/SidewallCoreType.1.0.1.json) _A reference
+    value type for Sidewall Cores._ <br>(FIXED governance). The description is changed after PPDM took over the governance of this list in M17.
 
 [Back to TOC](#TOC)
 

@@ -798,6 +798,50 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:reference-data--ReferenceValueUpgradeLookUp:SidewallCoreType",
+      "kind": "osdu:wks:reference-data--ReferenceValueUpgradeLookUp:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "SidewallCoreType",
+        "Description": "Reference value upgrade look-up table and usage references for SidewallCoreType.",
+        "Code": "SidewallCoreType",
+        "IsComplexUpgrade": false,
+        "LookUp": {
+          "{{NAMESPACE}}:reference-data--SidewallCoreType:PercussionSidewallCore:": {
+            "SupersededBy": "{{NAMESPACE}}:reference-data--SidewallCoreType:Percussion:"
+          },
+          "{{NAMESPACE}}:reference-data--SidewallCoreType:RotarySidewallCore:": {
+            "SupersededBy": "{{NAMESPACE}}:reference-data--SidewallCoreType:Rotary:"
+          }
+        },
+        "UsingKinds": {
+          "osdu:wks:master-data--Coring:1.0.0": [
+            {
+              "Path": "data.CoreTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
+          ]
+        },
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA 0f29e223.",
+        "CommitDate": "2023-02-03T13:18:21+00:00"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:reference-data--ReferenceValueUpgradeLookUp:VelocityAnalysisMethod",
       "kind": "osdu:wks:reference-data--ReferenceValueUpgradeLookUp:1.0.0",
       "acl": {

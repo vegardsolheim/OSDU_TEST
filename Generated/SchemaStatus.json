@@ -412,6 +412,7 @@
   "osdu:wks:reference-data--SequenceStratigraphicSchemaType:1.0.0": "PUBLISHED",
   "osdu:wks:reference-data--SequenceStratigraphySurfaceType:1.0.0": "PUBLISHED",
   "osdu:wks:reference-data--SidewallCoreType:1.0.0": "PUBLISHED",
+  "osdu:wks:reference-data--SidewallCoreType:1.0.1": "PUBLISHED",
   "osdu:wks:reference-data--SpatialGeometryType:1.0.0": "PUBLISHED",
   "osdu:wks:reference-data--SpatialParameterType:1.0.0": "PUBLISHED",
   "osdu:wks:reference-data--StandardsOrganisation:1.0.0": "PUBLISHED",
