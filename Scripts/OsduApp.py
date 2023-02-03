@@ -765,6 +765,7 @@ class OsduApp(wx.Frame):
         #  done
         Progress.increment_guides_examples(finish=True)
         Logger.stage_info_pop()
+        Logger.report(report_spelling=False)
 
     @staticmethod
     def __run_schema_upgrades():
