@@ -5,6 +5,7 @@ import urllib
 import requests
 import argparse
 import copy
+import warnings
 from typing import Union, Tuple, List
 import re
 import openpyxl
@@ -229,6 +230,7 @@ class WorkbookReaderWriter(object):
 
     def read_by_file_path(self):
         if os.path.isfile(self.xls_path):
+            warnings.filterwarnings('ignore', category=UserWarning, module='openpyxl')
             self.wb = openpyxl.load_workbook(filename=self.xls_path, data_only=True)
             self.headers = []
             self.header_set = set()
@@ -285,6 +287,7 @@ class DesiredCatalog(object):
         self.wkt_look_up = wkt_look_up
         if self.ok:
             print(f'...Reading desired catalog {path}')
+            warnings.filterwarnings('ignore', category=UserWarning, module='openpyxl')
             self.wb = openpyxl.load_workbook(filename=path, data_only=True)
             DesiredCatalog.LAST_MODIFIED = self.wb.properties.modified.astimezone(pytz.UTC)
             self.__parse()
@@ -514,7 +517,7 @@ class GeoRepository(object):
     def __execute_query(inventory: str, path: str, url: str):
         print(f'Info: caching {inventory}')
         if not GeoRepository.TOKEN is None:
-            GeoRepository.HEADERS['Authorization'] = 'Bearer ' + GeoRepository.TOKEN
+            GeoRepository.HEADERS['Authorization'] = 'Bearer ' + GeoRepository.TOKEN 
         response = requests.request("GET", url, headers=GeoRepository.HEADERS, timeout=30)
         if response.status_code in range(200, 300):
             GeoRepository.__extract_all_items(inventory, path, response)
@@ -976,6 +979,8 @@ class EpsgManifestGenerator(object):
             self.desired_catalog = DesiredCatalog(self.__set_desired_catalog_path(arguments.source), self.esri)
         self.units = UnitOfMeasures()
         self.__set_url_and_keyword_query(arguments)
+        if not GeoRepository.TOKEN is None:
+            GeoRepository.HEADERS['Authorization'] = 'Bearer ' + GeoRepository.TOKEN 
         EpsgManifestGenerator.OVERRIDE_CODE_SPACE = arguments.code_space
         self.crs_catalog = self.__load_crs_manifest()
         self.trf_catalog = self.__load_trf_manifest()
@@ -1099,6 +1104,7 @@ class EpsgManifestGenerator(object):
     def __parse_epsg_wkt_workbook():
         path = os.path.join(*EpsgManifestGenerator.WKT_LOOKUP, 'CRS_CT_list.xlsx')
         items = []
+        warnings.filterwarnings('ignore', category=UserWarning, module='openpyxl')
         wb = openpyxl.load_workbook(filename=path, data_only=True)
         for sheet_name in wb.sheetnames:
             sheet = wb[sheet_name]
@@ -1952,8 +1958,8 @@ class EpsgManifestGenerator(object):
                                                        auth_code, self.PR_VERSION)
                 pr = json.dumps(lb.to_dict(), sort_keys=True, separators=(',', ':'))
         else:
-            if kind == 'projected':
-                wkt = EsriWktDynamicGenerator.get_esri_for_crs(EpsgManifestGenerator.CRS,GeoRepository.GEO_REPOSITORY_URL_ROOT,code)
+            if kind == 'projected': 
+                wkt = EsriWktDynamicGenerator.get_esri_for_crs(GeoRepository.HEADERS, EpsgManifestGenerator.CRS,GeoRepository.GEO_REPOSITORY_URL_ROOT,code)
                 if wkt is not None:
                     name = wkt.split(',')[0].split('"')[1].strip('\\')
                     auth_code = PersistableReference.AuthorityCode(authority, code)
@@ -1983,7 +1989,7 @@ class EpsgManifestGenerator(object):
             pr.auth_code = ac
             pr.ver = self.PR_VERSION
         else:
-            info = self.esri.LOOKUP_TRF.get(code)
+            info = self.esri.LOOKUP_TRF.get(code) 
             if info is not None:
                 wkt = info.get('wkt')
                 name = info.get('name')
@@ -1992,13 +1998,13 @@ class EpsgManifestGenerator(object):
                     pr = PersistableReference.SingleCT(name, PersistableReference.SingleCTType.ST, wkt,
                                                        auth_code, self.PR_VERSION)
             else:
-                wkt = EsriWktDynamicGenerator.get_esri_for_ct(EpsgManifestGenerator.CT,
+                wkt = EsriWktDynamicGenerator.get_esri_for_ct(GeoRepository.HEADERS, EpsgManifestGenerator.CT,
                                                      GeoRepository.GEO_REPOSITORY_URL_ROOT, code)
                 if wkt is not None:
                     name = wkt.split(',')[0].split('"')[1].strip('\\')
                     auth_code = PersistableReference.AuthorityCode(authority, code)
                     pr = PersistableReference.SingleCT(name, PersistableReference.SingleCTType.ST, wkt,
-                                                       auth_code, self.PR_VERSION)
+                                                           auth_code, self.PR_VERSION)
         if pr:
             return json.dumps(pr.to_dict(), sort_keys=True, separators=(',', ':'))
         return None
