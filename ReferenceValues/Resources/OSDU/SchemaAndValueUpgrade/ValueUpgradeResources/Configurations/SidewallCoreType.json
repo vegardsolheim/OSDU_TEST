@@ -1,0 +1,8 @@
+{
+  "{{NAMESPACE}}:reference-data--SidewallCoreType:PercussionSidewallCore:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--SidewallCoreType:Percussion:"
+  },
+  "{{NAMESPACE}}:reference-data--SidewallCoreType:RotarySidewallCore:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--SidewallCoreType:Rotary:"
+  }
+}

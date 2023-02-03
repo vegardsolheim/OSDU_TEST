@@ -295,6 +295,10 @@
     "AliasName": "PPDM List Name",
     "OSDU": "SeismicWaveType"
   },
+  "Sidewall Core Type": {
+    "AliasName": "PPDM List Name",
+    "OSDU": "SidewallCoreType"
+  },
   "Spatial error": {
     "AliasName": "PPDM Alias/Alternate Name",
     "OSDU": "QualitativeSpatialAccuracyType"

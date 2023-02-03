@@ -311,6 +311,7 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [SequenceStratigraphicSchemaType.1.0.0](../reference-data/SequenceStratigraphicSchemaType.1.0.0.md) | allOf | one |  |
 | Included by | [SequenceStratigraphySurfaceType.1.0.0](../reference-data/SequenceStratigraphySurfaceType.1.0.0.md) | allOf | one |  |
 | Included by | [SidewallCoreType.1.0.0](../reference-data/SidewallCoreType.1.0.0.md) | allOf | one |  |
+| Included by | [SidewallCoreType.1.0.1](../reference-data/SidewallCoreType.1.0.1.md) | allOf | one |  |
 | Included by | [SpatialGeometryType.1.0.0](../reference-data/SpatialGeometryType.1.0.0.md) | allOf | one |  |
 | Included by | [SpatialParameterType.1.0.0](../reference-data/SpatialParameterType.1.0.0.md) | allOf | one |  |
 | Included by | [StandardsOrganisation.1.0.0](../reference-data/StandardsOrganisation.1.0.0.md) | allOf | one |  |

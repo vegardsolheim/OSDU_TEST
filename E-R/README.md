@@ -394,7 +394,7 @@
 * [SeismicWaveType.1.0.1](reference-data/SeismicWaveType.1.0.1.md) &mdash; _The kind of elastic wave resulting from a seismic energy impulse._
 * [SequenceStratigraphicSchemaType.1.0.0](reference-data/SequenceStratigraphicSchemaType.1.0.0.md) &mdash; _Sequence Stratigraphic Schema type, valid if Stratigraphic Column role type is set to Chronostratigraphic_
 * [SequenceStratigraphySurfaceType.1.0.0](reference-data/SequenceStratigraphySurfaceType.1.0.0.md) &mdash; _Describes the horizon sequence stratigraphic information (flooding, ravinement, maximum flooding, transgressive)._
-* [SidewallCoreType.1.0.0](reference-data/SidewallCoreType.1.0.0.md) &mdash; _A reference value type for Sidewall Cores._
+* [SidewallCoreType.1.0.1](reference-data/SidewallCoreType.1.0.1.md) &mdash; _A type of sidewall core based on the method of collection._
 * [SpatialGeometryType.1.0.0](reference-data/SpatialGeometryType.1.0.0.md) &mdash; _Used to describe the type of spatial geometries._
 * [SpatialParameterType.1.0.0](reference-data/SpatialParameterType.1.0.0.md) &mdash; _Used to describe the type of spatial parameters._
 * [StandardsOrganisation.1.0.0](reference-data/StandardsOrganisation.1.0.0.md) &mdash; _The reference-data type holding a StandardsOrganisation, e.g. ISO, IOGP, Energistics, etc. The main purpose is to define organisations, which provide alias names to reference-data._
@@ -599,6 +599,7 @@
 * [SeismicPickingType.1.0.0](reference-data/SeismicPickingType.1.0.0.md) &mdash; _Picking method used for horizons, faults, and other feature types, such as Primary seed pick (seed), Interpolated seed pick (int), Autotracked seed pick (aut), Mixed._
 * [SeismicProcessingStageType.1.0.0](reference-data/SeismicProcessingStageType.1.0.0.md) &mdash; _Describes what main process or workflow manipulated the data before arriving at its current state or that it is as acquired in the field, such as partial processing, migration, modeling result, synthetic model, inversion, phase rotation._
 * [SeismicWaveType.1.0.0](reference-data/SeismicWaveType.1.0.0.md) &mdash; _The observed wave mode type in this trace data set (P, Sv, etc)._
+* [SidewallCoreType.1.0.0](reference-data/SidewallCoreType.1.0.0.md) &mdash; _A reference value type for Sidewall Cores._
 * [VelocityAnalysisMethod.1.0.0](reference-data/VelocityAnalysisMethod.1.0.0.md) &mdash; _Type of algorithm used to derive velocities such as Stacking NMO, Tomography._
 * [VelocityDirectionType.1.0.0](reference-data/VelocityDirectionType.1.0.0.md) &mdash; _Direction or orientation associated with the velocity model such as vertical, dip-azimuth._
 * [VerticalMeasurementPath.1.0.0](reference-data/VerticalMeasurementPath.1.0.0.md) &mdash; _The type of vertical distance of a point in a well relative to a defined reference point._

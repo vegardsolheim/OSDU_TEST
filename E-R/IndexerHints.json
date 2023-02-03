@@ -1602,6 +1602,9 @@
   "osdu:wks:reference-data--SidewallCoreType:1.0.0": {
     "data.NameAlias[]": "nested"
   },
+  "osdu:wks:reference-data--SidewallCoreType:1.0.1": {
+    "data.NameAlias[]": "nested"
+  },
   "osdu:wks:reference-data--SpatialGeometryType:1.0.0": {
     "data.NameAlias[]": "nested"
   },

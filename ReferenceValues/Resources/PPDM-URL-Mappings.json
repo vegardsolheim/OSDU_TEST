@@ -93,6 +93,9 @@
   "SeismicWaveType.1.0.1": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Seismic_Wave_Type"
   ],
+  "SidewallCoreType.1.0.1": [
+    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Sidewall_Core_Type"
+  ],
   "TubularMaterialType.1.0.0": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname="
   ],
