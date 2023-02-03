@@ -56,7 +56,7 @@ class EsriWktDynamicGenerator(object):
 
     # The method is used to get the ogc wkt output for the crs or ct code from the passed base url.
     @staticmethod
-    def get_wkt_from_url(key: str, url: str, code_value: str):
+    def get_wkt_from_url(token: str, key: str, url: str, code_value: str):
         crs_url = url + "CoordRefSystem/{}/export/?format=wkt&formatVersion=1".format(
             code_value)
         ct_url = url + "Transformation/{}/export/?format=wkt&formatVersion=1".format(
@@ -64,12 +64,20 @@ class EsriWktDynamicGenerator(object):
         request_url = ''
         try:
             if key == EsriWktDynamicGenerator.CRS:
-                response = requests.request("GET", crs_url, verify=False, headers={'Accept': 'application/json'},
-                                            timeout=None)
+                if not token is None:
+                    response = requests.request("GET", crs_url, headers=token, verify=True,
+                                                timeout=30)
+                else:
+                    response = requests.request("GET", crs_url, verify=False, headers={'Accept': 'application/json'}, 
+                                                timeout=None)
                 request_url = crs_url
             else:
-                response = requests.request("GET", ct_url, verify=False, headers={'Accept': 'application/json'},
-                                            timeout=None)
+                if not token is None:
+                    response = requests.request("GET", ct_url,headers=token, verify=True,
+                            timeout=30)
+                else:
+                    response = requests.request("GET", ct_url, verify=False, headers={'Accept': 'application/json'},
+                                                timeout=None)
                 request_url = ct_url
             if response.status_code in range(200, 300):
                 return response.text
@@ -97,7 +105,7 @@ class EsriWktDynamicGenerator(object):
                      (EsriWktDynamicGenerator.LAMBERT_CONIC_CONFORMAL_2SP in ogc_wkt_output) or
                      (EsriWktDynamicGenerator.HOTINE_OBLIQUE_MERCATOR_VARIANT_B in ogc_wkt_output) or
                      (EsriWktDynamicGenerator.ALBERS_EQUAL_AREA in ogc_wkt_output) or
-                     (EsriWktDynamicGenerator.LAMBERT_CYLINDRICAL_EQUAL_AREA in ogc_wkt_output)) and
+                     (EsriWktDynamicGenerator.LAMBERT_CYLINDRICAL_EQUAL_AREA in ogc_wkt_output)) and                          
                     root_name == EsriWktDynamicGenerator.ROOT_PROJ_CRS):
                 Logger.log_error_or_warning(
                     'No WKT generated: Projection method not supported: ' + method_name)
@@ -172,7 +180,7 @@ class EsriWktDynamicGenerator(object):
 
         else:
             print('No WKT generated: Not a projected CRS:'+code_value)
-            return
+            return                                                   
 
     # The method is used for doing the wkt string conversion from ogc to esri format for ct code.
     @staticmethod
@@ -193,8 +201,8 @@ class EsriWktDynamicGenerator(object):
         return esri_wkt_output
 
     @staticmethod
-    def get_esri_for_crs(key: str, url: str, code_value: str):
-        ogc_wkt_crs_output = EsriWktDynamicGenerator.get_wkt_from_url(key, url, code_value)
+    def get_esri_for_crs(token:str, key: str, url: str, code_value: str):                          
+        ogc_wkt_crs_output = EsriWktDynamicGenerator.get_wkt_from_url(token, key, url, code_value) 
         if ogc_wkt_crs_output is not None:
             return EsriWktDynamicGenerator.generate_esri_wkt_formatted_output_crs(ogc_wkt_crs_output,code_value)
         else:
@@ -202,8 +210,8 @@ class EsriWktDynamicGenerator(object):
             return None
 
     @staticmethod
-    def get_esri_for_ct(key: str, url: str, code_value: str):
-        ogc_wkt_ct_output = EsriWktDynamicGenerator.get_wkt_from_url(key, url, code_value)
+    def get_esri_for_ct(token:str, key: str, url: str, code_value: str):
+        ogc_wkt_ct_output = EsriWktDynamicGenerator.get_wkt_from_url(token, key, url, code_value)
         if ogc_wkt_ct_output is not None:
             return EsriWktDynamicGenerator.generate_esri_wkt_formatted_output_ct(ogc_wkt_ct_output,code_value)
         else:
