@@ -156,19 +156,21 @@ class UsageGuide(object):
             previous_title, previous_md = self.__get_title_and_full_path(headers, look_for)
             look_for = os.path.basename(self.base_names[idx + 1])
             next_title, next_md = self.__get_title_and_full_path(headers, look_for)
-            rel_path = Utility.get_relative_path(previous_md, os.path.dirname(md_path))
+            rel_path = Utility.get_relative_path(previous_md, os.path.dirname(md_path)) if previous_md else ''
             link_to_previous = f'Previous Chapter: {self.MD_LINK.format(previous_title, pathlib.Path(rel_path).as_posix())}'
-
-            rel_path = Utility.get_relative_path(next_md, os.path.dirname(md_path))
+            if not previous_md:
+                Logger.log_error_or_warning(previous_title)
+            rel_path = Utility.get_relative_path(next_md, os.path.dirname(md_path)) if next_md else ''
             link_to_next = f'Next Chapter: {self.MD_LINK.format(next_title, pathlib.Path(rel_path).as_posix())}'
-
+            if not next_md:
+                Logger.log_error_or_warning(next_title)
         return link_to_guide_toc, link_to_next, link_to_previous
 
     @staticmethod
     def __get_title_and_full_path(headers: list, md_file) -> Tuple[str, str]:
         return next(
             ((header.heading, header.full_path) for header in headers if header.file == md_file and header.level == 1),
-            ('Error, no level 1 title found in chapter', '')
+            (f'Error, no level 1 title found in chapter {md_file}', '')
         )
 
     def __create_table_of_contents(self, headers: list):
