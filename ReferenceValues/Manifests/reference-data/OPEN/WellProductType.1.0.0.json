@@ -129,7 +129,7 @@
         ]
       },
       "data": {
-        "Name": "Gas.Ethane Plus",
+        "Name": "Gas.Ethane plus",
         "NameAlias": [
           {
             "AliasName": "C2+",
@@ -141,8 +141,8 @@
         "Description": "Ethane Plus is a mixture of ethane and higher molecular weight hydrocarbon gases, also known as C2+.",
         "AttributionAuthority": "PPDM WSC v3",
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
-        "Source": "Workbook Published/WellProductType.1.0.0.xlsx; commit SHA f15fa6a4.",
-        "CommitDate": "2022-04-27T12:05:47+02:00"
+        "Source": "Workbook ReferenceValues/Published/WellProductType.1.0.0.xlsx; commit SHA ad1bf0bf.",
+        "CommitDate": "2022-12-21T08:41:03+01:00"
       }
     },
     {
@@ -273,7 +273,7 @@
         ]
       },
       "data": {
-        "Name": "Gas.Pentanes Plus",
+        "Name": "Gas.Pentanes plus",
         "NameAlias": [
           {
             "AliasName": "C5+",
@@ -285,8 +285,8 @@
         "Description": "Pentanes Plus is a mixture of pentanes and higher molecular weight hydrocarbon gases, also known as C5+.",
         "AttributionAuthority": "PPDM WSC v3",
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
-        "Source": "Workbook Published/WellProductType.1.0.0.xlsx; commit SHA f15fa6a4.",
-        "CommitDate": "2022-04-27T12:05:47+02:00"
+        "Source": "Workbook ReferenceValues/Published/WellProductType.1.0.0.xlsx; commit SHA ad1bf0bf.",
+        "CommitDate": "2022-12-21T08:41:03+01:00"
       }
     },
     {
@@ -309,10 +309,10 @@
         ]
       },
       "data": {
-        "Name": "Gas.Gas Condensate",
+        "Name": "Gas.Gas condensate",
         "NameAlias": [
           {
-            "AliasName": "Gas Condensate",
+            "AliasName": "Gas condensate",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
           }
@@ -321,8 +321,8 @@
         "Description": "Condensate is a natural gas mixture that exists in a liquid state with a low vapor pressure compared with liquid petroleum gas (LPG). Condensate is mainly composed of propane, butane, pentane and heavier hydrocarbon fractions.",
         "AttributionAuthority": "PPDM WSC v3",
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
-        "Source": "Workbook Published/WellProductType.1.0.0.xlsx; commit SHA f15fa6a4.",
-        "CommitDate": "2022-04-27T12:05:47+02:00"
+        "Source": "Workbook ReferenceValues/Published/WellProductType.1.0.0.xlsx; commit SHA ad1bf0bf.",
+        "CommitDate": "2022-12-21T08:41:03+01:00"
       }
     },
     {
@@ -345,7 +345,7 @@
         ]
       },
       "data": {
-        "Name": "Gas.Liquid Petroleum Gas",
+        "Name": "Gas.Liquid petroleum gas",
         "NameAlias": [
           {
             "AliasName": "LPG",
@@ -357,8 +357,8 @@
         "Description": "Liquid Petroleum gas (LPG) is a natural gas mixture composed of mainly ethane, propane, and butanes, with small amounts of pentanes plus (C5+) in any combination. The fluid is usually gaseous under atmospheric conditions but becomes a liquid under pressure.",
         "AttributionAuthority": "PPDM WSC v3",
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
-        "Source": "Workbook Published/WellProductType.1.0.0.xlsx; commit SHA f15fa6a4.",
-        "CommitDate": "2022-04-27T12:05:47+02:00"
+        "Source": "Workbook ReferenceValues/Published/WellProductType.1.0.0.xlsx; commit SHA ad1bf0bf.",
+        "CommitDate": "2022-12-21T08:41:03+01:00"
       }
     },
     {
@@ -381,13 +381,13 @@
         ]
       },
       "data": {
-        "Name": "Gas.Acid Gas",
+        "Name": "Gas.Acid gas",
         "Code": "Gas.AcidGas",
         "Description": "Acid Gas is a poisonous and corrosive gas mixture consisting of hydrogen sulfide and carbon dioxide in varying concentrations.",
         "AttributionAuthority": "PPDM WSC v3",
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
-        "Source": "Workbook Published/WellProductType.1.0.0.xlsx; commit SHA f15fa6a4.",
-        "CommitDate": "2022-04-27T12:05:47+02:00"
+        "Source": "Workbook ReferenceValues/Published/WellProductType.1.0.0.xlsx; commit SHA ad1bf0bf.",
+        "CommitDate": "2022-12-21T08:41:03+01:00"
       }
     },
     {
@@ -410,13 +410,13 @@
         ]
       },
       "data": {
-        "Name": "Non-hydrocarbon Gas",
+        "Name": "Non-hydrocarbon gas",
         "Code": "NonHydrocarbonGas",
         "Description": "The Non-hydrocarbon Gas Product Type is gas that does not contain hydrocarbons. It is generally not flammable.",
         "AttributionAuthority": "PPDM WSC v3",
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
-        "Source": "Workbook Published/WellProductType.1.0.0.xlsx; commit SHA f15fa6a4.",
-        "CommitDate": "2022-04-27T12:05:47+02:00"
+        "Source": "Workbook ReferenceValues/Published/WellProductType.1.0.0.xlsx; commit SHA ad1bf0bf.",
+        "CommitDate": "2022-12-21T08:41:03+01:00"
       }
     },
     {
@@ -468,7 +468,7 @@
         ]
       },
       "data": {
-        "Name": "Non-hydrocarbon gas.Carbon Dioxide",
+        "Name": "Non-hydrocarbon gas.Carbon dioxide",
         "NameAlias": [
           {
             "AliasName": "CO2",
@@ -480,8 +480,8 @@
         "Description": "Carbon Dioxide (C02) is a pure gaseous or liquid compound chemically composed of 1 carbon atom and 2 oxygen atoms.",
         "AttributionAuthority": "PPDM WSC v3",
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
-        "Source": "Workbook Published/WellProductType.1.0.0.xlsx; commit SHA f15fa6a4.",
-        "CommitDate": "2022-04-27T12:05:47+02:00"
+        "Source": "Workbook ReferenceValues/Published/WellProductType.1.0.0.xlsx; commit SHA ad1bf0bf.",
+        "CommitDate": "2022-12-21T08:41:03+01:00"
       }
     },
     {
@@ -562,7 +562,7 @@
         ]
       },
       "data": {
-        "Name": "Non-hydrocarbon gas.Hydrogen Sulfide",
+        "Name": "Non-hydrocarbon gas.Hydrogen sulfide",
         "NameAlias": [
           {
             "AliasName": "H2S",
@@ -579,8 +579,8 @@
         "Description": "Hydrogen Sulfide (H2S) is a colorless, transparent gas with a characteristic rotten-egg odor at low concentrations and not detectable by odor at higher concentrations. H2S is a toxic at very low concentration.",
         "AttributionAuthority": "PPDM WSC v3",
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
-        "Source": "Workbook Published/WellProductType.1.0.0.xlsx; commit SHA f15fa6a4.",
-        "CommitDate": "2022-04-27T12:05:47+02:00"
+        "Source": "Workbook ReferenceValues/Published/WellProductType.1.0.0.xlsx; commit SHA ad1bf0bf.",
+        "CommitDate": "2022-12-21T08:41:03+01:00"
       }
     },
     {
@@ -697,10 +697,10 @@
         ]
       },
       "data": {
-        "Name": "Oil.Fine Light",
+        "Name": "Oil.Fine light",
         "NameAlias": [
           {
-            "AliasName": "Fine Light",
+            "AliasName": "Fine light",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
           }
@@ -709,8 +709,8 @@
         "Description": "Fine Light oil is crude oil with an API gravity > 45.0.",
         "AttributionAuthority": "PPDM WSC v3",
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
-        "Source": "Workbook Published/WellProductType.1.0.0.xlsx; commit SHA f15fa6a4.",
-        "CommitDate": "2022-04-27T12:05:47+02:00"
+        "Source": "Workbook ReferenceValues/Published/WellProductType.1.0.0.xlsx; commit SHA ad1bf0bf.",
+        "CommitDate": "2022-12-21T08:41:03+01:00"
       }
     },
     {
@@ -733,10 +733,10 @@
         ]
       },
       "data": {
-        "Name": "Oil.Premium Light",
+        "Name": "Oil.Premium light",
         "NameAlias": [
           {
-            "AliasName": "Premium Light",
+            "AliasName": "Premium light",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
           }
@@ -745,8 +745,8 @@
         "Description": "Premium Light oil is crude oil with an API gravity > 39.9 and < 45.1.",
         "AttributionAuthority": "PPDM WSC v3",
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
-        "Source": "Workbook Published/WellProductType.1.0.0.xlsx; commit SHA f15fa6a4.",
-        "CommitDate": "2022-04-27T12:05:47+02:00"
+        "Source": "Workbook ReferenceValues/Published/WellProductType.1.0.0.xlsx; commit SHA ad1bf0bf.",
+        "CommitDate": "2022-12-21T08:41:03+01:00"
       }
     },
     {
@@ -1065,13 +1065,13 @@
         ]
       },
       "data": {
-        "Name": "Mineral.Mineral Salts",
+        "Name": "Mineral.Mineral salts",
         "Code": "Mineral.MineralSalts",
         "Description": "Mineral Salts include a broad range of iconic compounds that are made up of two groups of oppositely charged ions. Salts may be soluble in oil well fluids and are extracted during processing.",
         "AttributionAuthority": "PPDM WSC v3",
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
-        "Source": "Workbook Published/WellProductType.1.0.0.xlsx; commit SHA f15fa6a4.",
-        "CommitDate": "2022-04-27T12:05:47+02:00"
+        "Source": "Workbook ReferenceValues/Published/WellProductType.1.0.0.xlsx; commit SHA ad1bf0bf.",
+        "CommitDate": "2022-12-21T08:41:03+01:00"
       }
     },
     {

@@ -9,7 +9,7 @@
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Additive_Type"
   ],
   "AgreementType.1.0.0": [
-    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Contract Type"
+    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Contract_Type"
   ],
   "ArtefactRole.1.0.0": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Artefact Role"
@@ -41,6 +41,9 @@
   "DataRuleDimensionType.1.0.0": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Quality Data Rule Set"
   ],
+  "DocumentType.1.0.0": [
+    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Document_Type"
+  ],
   "DrillingReasonType.1.0.0": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname="
   ],
@@ -48,14 +51,13 @@
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Life Cycle"
   ],
   "LaheeClass.1.0.0": [
-    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Lahee_Class",
-    "https://www.searchanddiscovery.com/documents/murray/index.htm"
+    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Lahee_Class"
   ],
   "MarkerType.1.0.1": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Wellbore_Marker_Type"
   ],
   "ObligationType.1.0.0": [
-    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Contract Provision Condition"
+    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname="
   ],
   "OperatingEnvironment.1.0.0": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Operating Environment"
@@ -73,7 +75,7 @@
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Prospect_Type"
   ],
   "QualitativeSpatialAccuracyType.1.0.0": [
-    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Qualitative Spatial Accuracy Type"
+    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Qualitative_Spatial_Accuracy_Type"
   ],
   "QuantitativeAccuracyBand.1.0.0": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Quantitative Accuracy Band"
@@ -115,28 +117,35 @@
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Well_Datum_Type"
   ],
   "WellBusinessIntention.1.0.0": [
-    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname="
+    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Well_Business_Intention",
+    "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/PPDM/Well_Status_Classification.aspx"
   ],
   "WellBusinessIntentionOutcome.1.0.0": [
-    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Outcome"
+    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Well_Outcome",
+    "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/PPDM/Well_Status_Classification.aspx"
   ],
   "WellCondition.1.0.0": [
-    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Condition"
+    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Well_Condition",
+    "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/PPDM/Well_Status_Classification.aspx"
   ],
   "WellFluidDirection.1.0.0": [
-    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Fluid Direction"
+    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Well_Fluid_Direction",
+    "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/PPDM/Well_Status_Classification.aspx"
   ],
   "WellInterestType.1.0.0": [
-    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Business Interest"
+    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Well_Business_Interest",
+    "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/PPDM/Well_Status_Classification.aspx"
   ],
   "WellProductType.1.0.0": [
-    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Product Type"
+    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Well_Product_Type",
+    "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/PPDM/Well_Status_Classification.aspx"
   ],
   "WellRole.1.0.0": [
-    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Role"
+    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Well_Role",
+    "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/PPDM/Well_Status_Classification.aspx"
   ],
   "WellboreTrajectoryType.1.0.0": [
-    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname= Well_Profile_Type",
+    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Well_Profile_Type",
     "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/PPDM/Well_Status_Classification.aspx"
   ]
 }

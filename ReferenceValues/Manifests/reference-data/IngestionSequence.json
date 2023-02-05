@@ -45,7 +45,7 @@
     "kind": "reference-data--AdditiveRole:1.0.0",
     "Key": "AdditiveRole.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/AdditiveRole.1.0.0.json",
-    "LastCommitDate": "2022-10-26T10:10:20+02:00"
+    "LastCommitDate": "2022-12-21T08:41:03+01:00"
   },
   {
     "kind": "reference-data--AdditiveType:1.0.1",
@@ -57,7 +57,7 @@
     "kind": "reference-data--AgreementType:1.0.0",
     "Key": "AgreementType.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/AgreementType.1.0.0.json",
-    "LastCommitDate": "2022-04-30T16:26:14+02:00"
+    "LastCommitDate": "2022-12-21T08:41:03+01:00"
   },
   {
     "kind": "reference-data--AnisotropyType:1.0.0",
@@ -231,7 +231,7 @@
     "kind": "reference-data--CompressionMethodType:1.0.0",
     "Key": "CompressionMethodType.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/CompressionMethodType.1.0.0.json",
-    "LastCommitDate": "2022-05-05T08:06:06+02:00"
+    "LastCommitDate": "2022-12-21T08:41:03+01:00"
   },
   {
     "kind": "reference-data--ContactRoleType:1.0.0",
@@ -327,7 +327,7 @@
     "kind": "reference-data--DocumentType:1.0.0",
     "Key": "DocumentType.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/DocumentType.1.0.0.json",
-    "LastCommitDate": "2021-03-16T11:23:02+01:00"
+    "LastCommitDate": "2022-12-21T08:41:03+01:00"
   },
   {
     "kind": "reference-data--DomainType:1.0.0",
@@ -963,7 +963,7 @@
     "kind": "reference-data--ProcessingParameterType:1.0.0",
     "Key": "ProcessingParameterType.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/ProcessingParameterType.1.0.0.json",
-    "LastCommitDate": "2022-05-09T11:56:52+02:00"
+    "LastCommitDate": "2022-12-21T08:41:03+01:00"
   },
   {
     "kind": "reference-data--ProjectRole:1.0.0",
@@ -1569,7 +1569,7 @@
     "kind": "reference-data--WellProductType:1.0.0",
     "Key": "WellProductType.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/WellProductType.1.0.0.json",
-    "LastCommitDate": "2022-04-27T12:05:47+02:00"
+    "LastCommitDate": "2022-12-21T08:41:03+01:00"
   },
   {
     "kind": "reference-data--WellRole:1.0.0",
@@ -1611,7 +1611,7 @@
     "kind": "reference-data--WellboreTrajectoryType:1.0.0",
     "Key": "WellboreTrajectoryType.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/WellboreTrajectoryType.1.0.0.json",
-    "LastCommitDate": "2022-04-27T12:05:47+02:00"
+    "LastCommitDate": "2022-12-21T08:41:03+01:00"
   },
   {
     "kind": "reference-data--WellheadConnection:1.0.0",

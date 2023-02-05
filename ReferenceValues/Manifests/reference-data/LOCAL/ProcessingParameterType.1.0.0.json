@@ -60,7 +60,7 @@
         "Name": "Fold",
         "NameAlias": [
           {
-            "AliasName": "Processing Fold",
+            "AliasName": "Processing fold",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
           }
@@ -69,8 +69,8 @@
         "Description": "The multiplicity of common-midpoint data or the number of midpoints per bin.",
         "AttributionAuthority": "SEG",
         "AttributionPublication": "https://wiki.seg.org/wiki/",
-        "Source": "Workbook Published/ProcessingParameterType.1.0.0.xlsx; commit SHA 3526a220.",
-        "CommitDate": "2022-05-09T11:56:52+02:00"
+        "Source": "Workbook ReferenceValues/Published/ProcessingParameterType.1.0.0.xlsx; commit SHA ad1bf0bf.",
+        "CommitDate": "2022-12-21T08:41:03+01:00"
       }
     },
     {
@@ -93,20 +93,13 @@
         ]
       },
       "data": {
-        "Name": "Sampling Interval",
-        "NameAlias": [
-          {
-            "AliasName": "Sampling Interval",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
-            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
-          }
-        ],
+        "Name": "Sampling interval",
         "Code": "SamplingInterval",
         "Description": "In digital recording, the continuous (analog) seismic signal is sampled at a fixed rate in time, called the sampling interval (or sampling rate).",
         "AttributionAuthority": "SEG",
         "AttributionPublication": "https://wiki.seg.org/wiki/",
-        "Source": "Workbook Published/ProcessingParameterType.1.0.0.xlsx; commit SHA 3526a220.",
-        "CommitDate": "2022-05-09T11:56:52+02:00"
+        "Source": "Workbook ReferenceValues/Published/ProcessingParameterType.1.0.0.xlsx; commit SHA ad1bf0bf.",
+        "CommitDate": "2022-12-21T08:41:03+01:00"
       }
     },
     {
@@ -132,7 +125,7 @@
         "Name": "Normal Moveout Velocity",
         "NameAlias": [
           {
-            "AliasName": "NMO Velocity",
+            "AliasName": "NMO velocity",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
           }
@@ -141,8 +134,8 @@
         "Description": "Velocity calculated from normal-moveout measurements and a constant-velocity model. Also called stacking velocity.",
         "AttributionAuthority": "SEG",
         "AttributionPublication": "https://wiki.seg.org/wiki/",
-        "Source": "Workbook Published/ProcessingParameterType.1.0.0.xlsx; commit SHA 3526a220.",
-        "CommitDate": "2022-05-09T11:56:52+02:00"
+        "Source": "Workbook ReferenceValues/Published/ProcessingParameterType.1.0.0.xlsx; commit SHA ad1bf0bf.",
+        "CommitDate": "2022-12-21T08:41:03+01:00"
       }
     },
     {
@@ -168,7 +161,7 @@
         "Name": "Minimum Offset",
         "NameAlias": [
           {
-            "AliasName": "Min Offset",
+            "AliasName": "Min offset",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
           }
@@ -176,8 +169,8 @@
         "Code": "MinOffset",
         "Description": "The minimum source-receiver offset distance.",
         "AttributionAuthority": "PPDM Members",
-        "Source": "Workbook Published/ProcessingParameterType.1.0.0.xlsx; commit SHA 3526a220.",
-        "CommitDate": "2022-05-09T11:56:52+02:00"
+        "Source": "Workbook ReferenceValues/Published/ProcessingParameterType.1.0.0.xlsx; commit SHA ad1bf0bf.",
+        "CommitDate": "2022-12-21T08:41:03+01:00"
       }
     },
     {
@@ -203,7 +196,7 @@
         "Name": "Maximum Offset",
         "NameAlias": [
           {
-            "AliasName": "Max Offset",
+            "AliasName": "Max offset",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
           }
@@ -211,8 +204,8 @@
         "Code": "MaxOffset",
         "Description": "The maximum source-receiver offset distance.",
         "AttributionAuthority": "PPDM Members",
-        "Source": "Workbook Published/ProcessingParameterType.1.0.0.xlsx; commit SHA 3526a220.",
-        "CommitDate": "2022-05-09T11:56:52+02:00"
+        "Source": "Workbook ReferenceValues/Published/ProcessingParameterType.1.0.0.xlsx; commit SHA ad1bf0bf.",
+        "CommitDate": "2022-12-21T08:41:03+01:00"
       }
     },
     {
@@ -274,7 +267,7 @@
         "Name": "Maximum Time",
         "NameAlias": [
           {
-            "AliasName": "Max Time",
+            "AliasName": "Max time",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
           }
@@ -282,8 +275,8 @@
         "Code": "MaxTime",
         "Description": "The maximum recording time (milliseconds)",
         "AttributionAuthority": "PPDM Members",
-        "Source": "Workbook Published/ProcessingParameterType.1.0.0.xlsx; commit SHA 3526a220.",
-        "CommitDate": "2022-05-09T11:56:52+02:00"
+        "Source": "Workbook ReferenceValues/Published/ProcessingParameterType.1.0.0.xlsx; commit SHA ad1bf0bf.",
+        "CommitDate": "2022-12-21T08:41:03+01:00"
       }
     },
     {
@@ -306,19 +299,12 @@
         ]
       },
       "data": {
-        "Name": "Bin Size",
-        "NameAlias": [
-          {
-            "AliasName": "Bin Size",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
-            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
-          }
-        ],
+        "Name": "Bin size",
         "Code": "BinSize",
         "Description": "The dimensions (length x width) of a subdivision of a 3-D seismic dataset.",
         "AttributionAuthority": "PPDM Members",
-        "Source": "Workbook Published/ProcessingParameterType.1.0.0.xlsx; commit SHA 3526a220.",
-        "CommitDate": "2022-05-09T11:56:52+02:00"
+        "Source": "Workbook ReferenceValues/Published/ProcessingParameterType.1.0.0.xlsx; commit SHA ad1bf0bf.",
+        "CommitDate": "2022-12-21T08:41:03+01:00"
       }
     },
     {
@@ -341,20 +327,13 @@
         ]
       },
       "data": {
-        "Name": "Group Interval",
-        "NameAlias": [
-          {
-            "AliasName": "Group Interval",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
-            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
-          }
-        ],
+        "Name": "Group interval",
         "Code": "GroupInterval",
         "Description": "The horizontal distance between the centers of adjacent geophone groups.",
         "AttributionAuthority": "SEG",
         "AttributionPublication": "https://wiki.seg.org/wiki/",
-        "Source": "Workbook Published/ProcessingParameterType.1.0.0.xlsx; commit SHA 3526a220.",
-        "CommitDate": "2022-05-09T11:56:52+02:00"
+        "Source": "Workbook ReferenceValues/Published/ProcessingParameterType.1.0.0.xlsx; commit SHA ad1bf0bf.",
+        "CommitDate": "2022-12-21T08:41:03+01:00"
       }
     },
     {
@@ -461,12 +440,12 @@
         ]
       },
       "data": {
-        "Name": "Static Method",
-        "Description": "The method used to determine static corrections (residual, subsurface)",
+        "Name": "Static method",
         "Code": "StaticMethod",
+        "Description": "The method used to determine static corrections (residual, subsurface)",
         "AttributionAuthority": "PPDM Members",
-        "Source": "Workbook Published/ProcessingParameterType.1.0.0.xlsx; commit SHA 38615b34.",
-        "CommitDate": "2021-02-25T09:18:48-05:00"
+        "Source": "Workbook ReferenceValues/Published/ProcessingParameterType.1.0.0.xlsx; commit SHA ad1bf0bf.",
+        "CommitDate": "2022-12-21T08:41:03+01:00"
       }
     },
     {
@@ -517,12 +496,12 @@
         ]
       },
       "data": {
-        "Name": "Static Time Variant trace correction",
-        "Description": "The correction value applied to each time interval on each trace",
+        "Name": "Static time variant trace correction",
         "Code": "StaticTimeVariantTraceCorrection",
+        "Description": "The correction value applied to each time interval on each trace",
         "AttributionAuthority": "PPDM Members",
-        "Source": "Workbook Published/ProcessingParameterType.1.0.0.xlsx; commit SHA 38615b34.",
-        "CommitDate": "2021-02-25T09:18:48-05:00"
+        "Source": "Workbook ReferenceValues/Published/ProcessingParameterType.1.0.0.xlsx; commit SHA ad1bf0bf.",
+        "CommitDate": "2022-12-21T08:41:03+01:00"
       }
     },
     {
@@ -545,12 +524,12 @@
         ]
       },
       "data": {
-        "Name": "Datum Time",
-        "Description": "A calculation of the time required for a seismic pulse to travel from the source to the datum plane and from the datum plane to the geophone. This value is subtracted from observed reflection times to give the arrival time as if sources and geophones had been located on the datum surface without any low or irregular velocities below the datum. (derived from SEG.org)",
+        "Name": "Datum time",
         "Code": "DatumTime",
+        "Description": "A calculation of the time required for a seismic pulse to travel from the source to the datum plane and from the datum plane to the geophone. This value is subtracted from observed reflection times to give the arrival time as if sources and geophones had been located on the datum surface without any low or irregular velocities below the datum. (derived from SEG.org)",
         "AttributionAuthority": "PPDM Members",
-        "Source": "Workbook Published/ProcessingParameterType.1.0.0.xlsx; commit SHA 38615b34.",
-        "CommitDate": "2021-02-25T09:18:48-05:00"
+        "Source": "Workbook ReferenceValues/Published/ProcessingParameterType.1.0.0.xlsx; commit SHA ad1bf0bf.",
+        "CommitDate": "2022-12-21T08:41:03+01:00"
       }
     },
     {
