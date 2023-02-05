@@ -214,6 +214,65 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:reference-data--ReferenceValueUpgradeLookUp:AgreementType",
+      "kind": "osdu:wks:reference-data--ReferenceValueUpgradeLookUp:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "AgreementType",
+        "Description": "Reference value upgrade look-up table and usage references for AgreementType.",
+        "Code": "AgreementType",
+        "IsComplexUpgrade": false,
+        "LookUp": {
+          "{{NAMESPACE}}:reference-data--AgreementType:AssetSalePurchase:": {
+            "SupersededBy": "{{NAMESPACE}}:reference-data--AgreementType:AssetSaleAndPurchase:"
+          },
+          "{{NAMESPACE}}:reference-data--AgreementType:CrossconveyedPooling:": {
+            "SupersededBy": "{{NAMESPACE}}:reference-data--AgreementType:CrossConveyedPooling:"
+          },
+          "{{NAMESPACE}}:reference-data--AgreementType:DataLicence:": {
+            "SupersededBy": "{{NAMESPACE}}:reference-data--AgreementType:MasterDataLicense:"
+          },
+          "{{NAMESPACE}}:reference-data--AgreementType:InternationalUnitizationUnitOperating:": {
+            "SupersededBy": "{{NAMESPACE}}:reference-data--AgreementType:InternationalUnitizationAndUnitOperating:"
+          },
+          "{{NAMESPACE}}:reference-data--AgreementType:NonCrossconveyedPoolingAgreement:": {
+            "SupersededBy": "{{NAMESPACE}}:reference-data--AgreementType:NonCrossConveyedPooling:"
+          },
+          "{{NAMESPACE}}:reference-data--AgreementType:StudyBidGroup:": {
+            "SupersededBy": "{{NAMESPACE}}:reference-data--AgreementType:StudyAndBidGroup:"
+          },
+          "{{NAMESPACE}}:reference-data--AgreementType:UnitizationUnitOperating:": {
+            "SupersededBy": "{{NAMESPACE}}:reference-data--AgreementType:UnitizationAndOperating:"
+          }
+        },
+        "UsingKinds": {
+          "osdu:wks:master-data--Agreement:1.0.0": [
+            {
+              "Path": "data.AgreementTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
+          ]
+        },
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA 421f4f92.",
+        "CommitDate": "2023-02-05T18:00:40+00:00"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:reference-data--ReferenceValueUpgradeLookUp:BitType",
       "kind": "osdu:wks:reference-data--ReferenceValueUpgradeLookUp:1.0.0",
       "acl": {
