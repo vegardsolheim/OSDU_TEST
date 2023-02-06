@@ -68,8 +68,10 @@ RockImage  →  Artefacts[].RoleID
 RockSampleAnalysis  →  Artefacts[].RoleID
 SealedSurfaceFramework  →  Artefacts[].RoleID
 SealedVolumeFramework  →  Artefacts[].RoleID
+SeismicAcquisitionDocuments  →  Artefacts[].RoleID
 SeismicBinGrid  →  Artefacts[].RoleID
 SeismicFault  →  Artefacts[].RoleID
+SeismicFieldTraceData  →  Artefacts[].RoleID
 SeismicHorizon  →  Artefacts[].RoleID
 SeismicLineGeometry  →  Artefacts[].RoleID
 SeismicTraceData  →  Artefacts[].RoleID

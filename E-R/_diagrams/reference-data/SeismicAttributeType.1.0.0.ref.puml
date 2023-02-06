@@ -29,6 +29,9 @@ left to right direction
 class "SeismicAttributeType" <<reference-data>>
 package "work-product-component Entities" as WorkProductComponent <<frame>>
 {
+class "SeismicFieldTraceData" <<work-product-component>> {
+SeismicAttributeTypeID
+}
 class "SeismicHorizon" <<work-product-component>> {
 SeismicAttributes[].SeismicAttributeTypeID
 }
@@ -36,7 +39,7 @@ class "SeismicTraceData" <<work-product-component>> {
 SeismicAttributeTypeID
 }
 }
-"WorkProductComponent" -->  "SeismicAttributeType" 
+"WorkProductComponent" -->  "SeismicAttributeType"
 abstract "AbstractReferenceType" <<Abstraction>>
 "SeismicAttributeType" -right-|>  "AbstractReferenceType"
 }

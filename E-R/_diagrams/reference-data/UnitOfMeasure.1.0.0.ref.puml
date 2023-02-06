@@ -124,12 +124,14 @@ SeismicProcessingProject  →  Parameters[].DataQuantityParameterUOMID
 WellActivity  →  Parameters[].DataQuantityParameterUOMID
 }
 abstract "AbstractSpatialLocation" <<abstract>> {
+SeismicFieldTraceData  →  LiveTraceOutline.AsIngestedCoordinates.VerticalUnitID
 SeismicTraceData  →  LiveTraceOutline.AsIngestedCoordinates.VerticalUnitID
 Wellbore  →  GeographicBottomHoleLocation.AsIngestedCoordinates.VerticalUnitID
 Wellbore  →  ProjectedBottomHoleLocation.AsIngestedCoordinates.VerticalUnitID
 }
 abstract "AbstractVectorHeaderMapping" <<abstract>> {
 File.CompressedVectorHeaders  →  VectorHeaderMapping[].UoM
+FileCollection.SEGD  →  VectorHeaderMapping[].UoM
 FileCollection.SEGY  →  VectorHeaderMapping[].UoM
 SEGY-HeaderMappingTemplate  →  VectorHeaderMapping[].UoM
 }
@@ -158,8 +160,12 @@ RockSampleAnalysis  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
 RockSampleAnalysis  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
 SealedVolumeFramework  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
 SealedVolumeFramework  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
+SeismicAcquisitionDocuments  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
+SeismicAcquisitionDocuments  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
 SeismicBinGrid  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
 SeismicBinGrid  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
+SeismicFieldTraceData  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
+SeismicFieldTraceData  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
 SeismicTraceData  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
 SeismicTraceData  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
 VelocityModeling  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
@@ -246,6 +252,9 @@ Curves[].CurveUOM
 }
 class "RockSampleAnalysis" <<work-product-component>> {
 RCAMeasurements[].OtherMeasurements[].UnitOfMeasureID
+}
+class "SeismicFieldTraceData" <<work-product-component>> {
+TraceDomainUOM
 }
 class "SeismicHorizon" <<work-product-component>> {
 SeismicAttributes[].SeismicAttributeUOM

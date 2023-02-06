@@ -768,6 +768,12 @@
           }
         },
         "UsingKinds": {
+          "osdu:wks:work-product-component--SeismicFieldTraceData:1.0.0": [
+            {
+              "Path": "data.SeismicWaveTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
+          ],
           "osdu:wks:work-product-component--SeismicTraceData:1.0.0": [
             {
               "Path": "data.SeismicWaveTypeID",
@@ -793,8 +799,8 @@
             }
           ]
         },
-        "Source": "Workbook Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA 90219082.",
-        "CommitDate": "2022-11-15T15:44:00+01:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA b8670e6a.",
+        "CommitDate": "2023-02-06T12:03:55+00:00"
       }
     },
     {
@@ -1411,6 +1417,12 @@
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
             }
           ],
+          "osdu:wks:work-product-component--SeismicFieldTraceData:1.0.0": [
+            {
+              "Path": "data.VerticalMeasurementTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
+          ],
           "osdu:wks:work-product-component--SeismicHorizon:1.0.0": [
             {
               "Path": "data.VerticalMeasurementTypeID",
@@ -1528,8 +1540,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA bf27497b.",
-        "CommitDate": "2023-01-26T16:58:29+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA b8670e6a.",
+        "CommitDate": "2023-02-06T12:03:55+00:00"
       }
     },
     {
