@@ -369,6 +369,7 @@ WellSiteProductType  →  NameAlias[].DefinitionOrganisationID
 WellStatusSummary  →  NameAlias[].DefinitionOrganisationID
 WellTechnologyApplied  →  NameAlias[].DefinitionOrganisationID
 WellboreOpeningStateType  →  NameAlias[].DefinitionOrganisationID
+WellboreOpeningType  →  NameAlias[].DefinitionOrganisationID
 WellboreReason  →  NameAlias[].DefinitionOrganisationID
 WellboreTrajectoryType  →  NameAlias[].DefinitionOrganisationID
 WellheadConnection  →  NameAlias[].DefinitionOrganisationID

@@ -201,7 +201,7 @@ A hydraulic/pressure isolated interval in one or more Wellbores that functions t
 |data.IsolatedIntervalBases[].WellboreID &rarr; [Wellbore](Wellbore.1.3.0.md)| |string|optional|WellboreID|The record id  of the wellbore object, to which this IsolatedIntervalBase element belongs|<code>^[\w\-\.]+:master-data\-\-Wellbore:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Wellbore](Wellbore.1.3.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.IsolatedIntervalBases[].MeasuredDepthBase| |number|optional|Measured Depth Base|Bottom Measured depth of the interval|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.IsolatedIntervalBases[].TrueVerticalDepthBase| |number|optional|True Vertical Depth Base|Bottom true vertical depth of the interval|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.WellboreOpeningIDs[] &rarr; [WellboreOpening](WellboreOpening.1.0.0.md)| |string|optional|WellboreOpeningIDs|A list of associated Wellbore Opening IDs.|<code>^[\w\-\.]+:master-data\-\-WellboreOpening:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [WellboreOpening](WellboreOpening.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.WellboreOpeningIDs[] &rarr; [WellboreOpening](WellboreOpening.1.1.0.md)| |string|optional|WellboreOpeningIDs|A list of associated Wellbore Opening IDs.|<code>^[\w\-\.]+:master-data\-\-WellboreOpening:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [WellboreOpening](WellboreOpening.1.1.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
@@ -227,6 +227,7 @@ A hydraulic/pressure isolated interval in one or more Wellbores that functions t
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [WellboreOpening.1.0.0](WellboreOpening.1.0.0.md) | IsolatedIntervalIDs[] | many (as array) |  |
+| Referred to by | [WellboreOpening.1.1.0](WellboreOpening.1.1.0.md) | IsolatedIntervalIDs[] | many (as array) |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
