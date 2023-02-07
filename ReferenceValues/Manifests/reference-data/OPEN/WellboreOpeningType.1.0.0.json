@@ -26,8 +26,8 @@
         "Description": "Opening created from explosive perforating through pipe. Perforating is the process of piercing the casing wall and the cement behind it to provide openings through which formation fluids may enter the borehole.",
         "Code": "Perforated",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/WellboreOpeningType.1.0.0.xlsx; commit SHA 850a10b0.",
-        "CommitDate": "2023-02-06T16:34:15+00:00"
+        "Source": "Workbook Published/WellboreOpeningType.1.0.0.xlsx; commit SHA 435431d9.",
+        "CommitDate": "2023-02-07T08:24:48+00:00"
       }
     },
     {
@@ -55,8 +55,8 @@
         "Description": "Production casing set above the reservoir with no cemented casing set through the reservoir interval. Open Hole completion achieves direct communication with the wellbore wall/reservoir to the production tubing (lower completion)",
         "Code": "OpenHole",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/WellboreOpeningType.1.0.0.xlsx; commit SHA 850a10b0.",
-        "CommitDate": "2023-02-06T16:34:15+00:00"
+        "Source": "Workbook Published/WellboreOpeningType.1.0.0.xlsx; commit SHA 435431d9.",
+        "CommitDate": "2023-02-07T08:24:48+00:00"
       }
     },
     {
@@ -92,8 +92,8 @@
         "Description": "Mechanical Opening created from installation of slotted liner along the reservoir interval. The slots allow hydraulic communication between the reservoir and the production annulus. This type includes holed or preperforated liner.",
         "Code": "Slotted",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/WellboreOpeningType.1.0.0.xlsx; commit SHA 850a10b0.",
-        "CommitDate": "2023-02-06T16:34:15+00:00"
+        "Source": "Workbook Published/WellboreOpeningType.1.0.0.xlsx; commit SHA 435431d9.",
+        "CommitDate": "2023-02-07T08:24:48+00:00"
       }
     },
     {
@@ -129,8 +129,8 @@
         "Description": "Mechanical Opening created from installation of a sliding sleeve in the production tubing which can be opened (or closed) by wireline thus creating a flowpath  to surface. ",
         "Code": "SlidingSleeve",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/WellboreOpeningType.1.0.0.xlsx; commit SHA 850a10b0.",
-        "CommitDate": "2023-02-06T16:34:15+00:00"
+        "Source": "Workbook Published/WellboreOpeningType.1.0.0.xlsx; commit SHA 435431d9.",
+        "CommitDate": "2023-02-07T08:24:48+00:00"
       }
     },
     {
@@ -158,8 +158,8 @@
         "Description": "Tubing punches enable circulation to be achieved between tubing and annulus without damaging external casing",
         "Code": "TubingPunch",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/WellboreOpeningType.1.0.0.xlsx; commit SHA 850a10b0.",
-        "CommitDate": "2023-02-06T16:34:15+00:00"
+        "Source": "Workbook Published/WellboreOpeningType.1.0.0.xlsx; commit SHA 435431d9.",
+        "CommitDate": "2023-02-07T08:24:48+00:00"
       }
     },
     {
@@ -185,15 +185,18 @@
         "Name": "Screen",
         "NameAlias": [
           {
-            "AliasName": "Wire Wrap Screen, WWS"
+            "AliasName": "Wire Wrap Screen"
+          },
+          {
+            "AliasName": "WWS"
           }
         ],
         "ID": "Screen",
         "Description": "Mechanical Opening created from installation of a wire wrap screen along the reservoir interval.",
         "Code": "Screen",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/WellboreOpeningType.1.0.0.xlsx; commit SHA 850a10b0.",
-        "CommitDate": "2023-02-06T16:34:15+00:00"
+        "Source": "Workbook ReferenceValues/Published/WellboreOpeningType.1.0.0.xlsx; commit SHA 435431d9.",
+        "CommitDate": "2023-02-07T08:24:48+00:00"
       }
     }
   ]

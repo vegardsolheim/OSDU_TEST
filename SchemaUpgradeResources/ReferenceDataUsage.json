@@ -27282,7 +27282,14 @@
       }
     ]
   },
-  "WellboreOpeningType": {},
+  "WellboreOpeningType": {
+    "osdu:wks:master-data--WellboreOpening:1.1.0": [
+      {
+        "Path": "data.WellboreOpeningType",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      }
+    ]
+  },
   "WellboreReason": {
     "osdu:wks:master-data--Wellbore:1.3.0": [
       {
