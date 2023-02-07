@@ -14,6 +14,7 @@ A measured depth range within a Wellbore that is constructed to put the Wellbore
 * Link to &rarr; [Generated Schema WellboreOpening.1.1.0.json](../../Generated/master-data/WellboreOpening.1.1.0.json)
 * Link to &rarr; [Community Schema Registration Resource WellboreOpening.1.1.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//master-data/WellboreOpening.1.1.0.json)
 * Link to &rarr; [Example Record WellboreOpening.1.1.0.json](../../Examples/master-data/WellboreOpening.1.1.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to worked examples in context &rarr; [Topic: Well Completion Life Cycle](../../Examples/WorkedExamples/WellCompletions/README.md)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
