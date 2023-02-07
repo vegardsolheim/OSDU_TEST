@@ -1177,3 +1177,10 @@ Changes to entity schemas:
        direction of the stacking geometry in a velocity model._ A revised reference value list has been published. None
        of the values is deprecated, only one more has been added, see
        [this migration note](../Guides/MigrationGuides/M17/VelocityDirectionType.1.0.0.md).
+    3. New [`osdu:wks:reference-data--WellboreOpeningType:1.0.0`](./reference-data/WellboreOpeningType.1.0.0.md) with
+       the [following values](../ReferenceValues/ChangeLogs/M17/README.md#wellboreopeningtype100) used by the latest
+       version of [WellboreOpening:1.1.0](./master-data/WellboreOpening.1.1.0.md)
+2. **New Schema Versions**
+    1. [osdu:wks:master-data--WellboreOpening:1.1.0](./master-data/WellboreOpening.1.1.0.md) now offers a
+       property `WellboreOpeningType` to classify the opening using the
+       [`osdu:wks:reference-data--WellboreOpeningType:1.0.0`](./reference-data/WellboreOpeningType.1.0.0.md).
