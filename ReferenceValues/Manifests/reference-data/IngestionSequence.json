@@ -1503,7 +1503,7 @@
     "kind": "reference-data--VerticalMeasurementType:1.0.2",
     "Key": "VerticalMeasurementType.1.0.2",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/VerticalMeasurementType.1.0.2.json",
-    "LastCommitDate": "2022-09-30T13:55:50+02:00"
+    "LastCommitDate": "2023-02-05T15:41:59+00:00"
   },
   {
     "kind": "reference-data--WeatherType:1.0.0",
