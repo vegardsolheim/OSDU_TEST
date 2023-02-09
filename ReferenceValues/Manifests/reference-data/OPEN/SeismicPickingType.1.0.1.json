@@ -2,35 +2,6 @@
   "kind": "osdu:wks:Manifest:1.0.0",
   "ReferenceData": [
     {
-      "id": "{{NAMESPACE}}:reference-data--SeismicPickingType:Mixed",
-      "kind": "osdu:wks:reference-data--SeismicPickingType:1.0.1",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "Mixed",
-        "Code": "Mixed",
-        "Description": "Seismic picking method used mixed methods",
-        "AttributionAuthority": "OSDU",
-        "AttributionPublication": "https://wiki.seg.org",
-        "Source": "Workbook Published/SeismicPickingType.1.0.1.xlsx; commit SHA 4bab5ae7.",
-        "CommitDate": "2022-06-25T15:58:03+02:00"
-      }
-    },
-    {
       "id": "{{NAMESPACE}}:reference-data--SeismicPickingType:Automatic",
       "kind": "osdu:wks:reference-data--SeismicPickingType:1.0.1",
       "acl": {
@@ -83,6 +54,35 @@
         "Code": "Manual",
         "Description": "An event selected on a seismic record by a user",
         "AttributionAuthority": "PPDM Members",
+        "AttributionPublication": "https://wiki.seg.org",
+        "Source": "Workbook Published/SeismicPickingType.1.0.1.xlsx; commit SHA 4bab5ae7.",
+        "CommitDate": "2022-06-25T15:58:03+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SeismicPickingType:Mixed",
+      "kind": "osdu:wks:reference-data--SeismicPickingType:1.0.1",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Mixed",
+        "Code": "Mixed",
+        "Description": "Seismic picking method used mixed methods",
+        "AttributionAuthority": "OSDU",
         "AttributionPublication": "https://wiki.seg.org",
         "Source": "Workbook Published/SeismicPickingType.1.0.1.xlsx; commit SHA 4bab5ae7.",
         "CommitDate": "2022-06-25T15:58:03+02:00"

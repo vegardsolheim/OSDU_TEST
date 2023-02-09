@@ -1,6 +1,6 @@
 # Reference Value Migration Resources
 
-In total 14 reference-value lists provide migration configurations:
+In total 18 reference-value lists provide migration configurations:
 
 | `kind` with Migration Configurations | Number of Configurations |
 |---|---:|
@@ -8,9 +8,13 @@ In total 14 reference-value lists provide migration configurations:
 | [osdu:wks:reference-data--AgreementType](Configurations/AgreementType.json) | 7 |
 | [osdu:wks:reference-data--BitType](Configurations/BitType.json) | 5 |
 | [osdu:wks:reference-data--ConventionalCoreType](Configurations/ConventionalCoreType.json) | 2 |
+| [osdu:wks:reference-data--CorePreservationType](Configurations/CorePreservationType.json) | 7 |
 | [osdu:wks:reference-data--DrillingReasonType](Configurations/DrillingReasonType.json) | 8 |
 | [osdu:wks:reference-data--MarkerType](Configurations/MarkerType.json) | 5 |
+| [osdu:wks:reference-data--ProspectType](Configurations/ProspectType.json) | 2 |
 | [osdu:wks:reference-data--SeismicEnergySourceType](Configurations/SeismicEnergySourceType.json) | 4 |
+| [osdu:wks:reference-data--SeismicFaultType](Configurations/SeismicFaultType.json) | 1 |
+| [osdu:wks:reference-data--SeismicHorizonType](Configurations/SeismicHorizonType.json) | 1 |
 | [osdu:wks:reference-data--SeismicMigrationType](Configurations/SeismicMigrationType.json) | 8 |
 | [osdu:wks:reference-data--SeismicPickingType](Configurations/SeismicPickingType.json) | 3 |
 | [osdu:wks:reference-data--SeismicWaveType](Configurations/SeismicWaveType.json) | 5 |

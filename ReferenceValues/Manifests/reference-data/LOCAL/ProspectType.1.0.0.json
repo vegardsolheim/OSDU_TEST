@@ -283,78 +283,6 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--ProspectType:StructuralStratigraphic.Hybrid",
-      "kind": "osdu:wks:reference-data--ProspectType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "Structural/Stratigraphic.Hybrid Trap",
-        "NameAlias": [
-          {
-            "AliasName": "Hybrid Trap",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
-            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
-          }
-        ],
-        "Code": "StructuralStratigraphic.Hybrid",
-        "InactiveIndicator": true,
-        "Description": "Prospect involves more than one trapping constraint.",
-        "AttributionAuthority": "PPDM Members",
-        "Source": "Workbook Published/ProspectType.1.0.0.xlsx; commit SHA c380ec49.",
-        "CommitDate": "2022-04-30T16:26:14+02:00"
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--ProspectType:Unconventional.Hydrodynamic",
-      "kind": "osdu:wks:reference-data--ProspectType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "Unconventional.Hydrodynamic Trap",
-        "NameAlias": [
-          {
-            "AliasName": "Hydrodynamic Trap",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
-            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
-          }
-        ],
-        "Code": "Unconventional.Hydrodynamic",
-        "InactiveIndicator": true,
-        "Description": "Hydrocarbons trapped by a flowing aquifer in reservoir.",
-        "AttributionAuthority": "PPDM Members",
-        "Source": "Workbook Published/ProspectType.1.0.0.xlsx; commit SHA c380ec49.",
-        "CommitDate": "2022-04-30T16:26:14+02:00"
-      }
-    },
-    {
       "id": "{{NAMESPACE}}:reference-data--ProspectType:Unconventional.HydrodynamicTrap",
       "kind": "osdu:wks:reference-data--ProspectType:1.0.0",
       "acl": {
@@ -809,6 +737,78 @@
         "AttributionPublication": "https://en.wikipedia.org/wiki/Petroleum_trap#Salt_dome_trap",
         "Source": "Workbook Published/ProspectType.1.0.0.xlsx; commit SHA c380ec49.",
         "CommitDate": "2022-04-30T16:26:14+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ProspectType:StructuralStratigraphic.Hybrid",
+      "kind": "osdu:wks:reference-data--ProspectType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Structural/Stratigraphic.Hybrid Trap",
+        "NameAlias": [
+          {
+            "AliasName": "Hybrid Trap",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
+          }
+        ],
+        "Code": "StructuralStratigraphic.Hybrid",
+        "InactiveIndicator": true,
+        "Description": "DEPRECATED: Please use Code=\"StructuralStratigraphic.Hybrid\" with Name=\"StructuralStratigraphic.Hybrid\" instead. Prospect involves more than one trapping constraint.",
+        "AttributionAuthority": "PPDM Members",
+        "Source": "Workbook ReferenceValues/Published/ProspectType.1.0.0.xlsx; commit SHA ad1bf0bf.",
+        "CommitDate": "2022-12-21T08:41:03+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ProspectType:Unconventional.Hydrodynamic",
+      "kind": "osdu:wks:reference-data--ProspectType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Unconventional.Hydrodynamic Trap",
+        "NameAlias": [
+          {
+            "AliasName": "Hydrodynamic Trap",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
+          }
+        ],
+        "Code": "Unconventional.Hydrodynamic",
+        "InactiveIndicator": true,
+        "Description": "DEPRECATED: Please use Code=\"Unconventional.Hydrodynamic\" with Name=\"Unconventional.Hydrodynamic\" instead. Hydrocarbons trapped by a flowing aquifer in reservoir.",
+        "AttributionAuthority": "PPDM Members",
+        "Source": "Workbook ReferenceValues/Published/ProspectType.1.0.0.xlsx; commit SHA ad1bf0bf.",
+        "CommitDate": "2022-12-21T08:41:03+01:00"
       }
     }
   ]

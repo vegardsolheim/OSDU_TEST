@@ -71,6 +71,10 @@
     "AliasName": "PPDM List Name",
     "OSDU": "ConventionalCoreType"
   },
+  "Core Preservation Method": {
+    "AliasName": "PPDM List Name",
+    "OSDU": "CorePreservationType"
+  },
   "Data Compression": {
     "AliasName": "PPDM Alias/Alternate Name",
     "OSDU": "CompressionMethodType"
@@ -195,6 +199,10 @@
     "AliasName": "PPDM Table Name",
     "OSDU": "QualitativeSpatialAccuracyType"
   },
+  "R_CORE_HANDLING": {
+    "AliasName": "PPDM Table Name",
+    "OSDU": "CorePreservationType"
+  },
   "R_CORE_TYPE": {
     "AliasName": "PPDM Table Name",
     "OSDU": "ConventionalCoreType"
@@ -214,6 +222,10 @@
   "R_ENVIRONMENT": {
     "AliasName": "PPDM Table Name",
     "OSDU": "OperatingEnvironment"
+  },
+  "R_FAULT_TYPE": {
+    "AliasName": "PPDM Table Name",
+    "OSDU": "SeismicFaultType"
   },
   "R_ITEM_CATEGORY": {
     "AliasName": "PPDM Table Name",
@@ -290,6 +302,14 @@
   "Seismic Energy Source Type": {
     "AliasName": "PPDM List Name",
     "OSDU": "SeismicEnergySourceType"
+  },
+  "Seismic Fault Type": {
+    "AliasName": "PPDM List Name",
+    "OSDU": "SeismicFaultType"
+  },
+  "Seismic Horizon Type": {
+    "AliasName": "PPDM List Name",
+    "OSDU": "SeismicHorizonType"
   },
   "Seismic Migration Method": {
     "AliasName": "PPDM List Name",

@@ -1,0 +1,5 @@
+{
+  "{{NAMESPACE}}:reference-data--SeismicFaultType:Strikeslip:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--SeismicFaultType:StrikeSlip:"
+  }
+}

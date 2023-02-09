@@ -10,6 +10,7 @@ Geological type of fault geometry, such as Thrust (thr), Reverse (rev), Normal(n
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
+* **Superseded by** &rarr; [`osdu:wks:reference-data--SeismicFaultType:1.0.1`](SeismicFaultType.1.0.1.md)
 * Link to &rarr; [Authoring Schema SeismicFaultType.1.0.0.json](../../Authoring/reference-data/SeismicFaultType.1.0.0.json)
 * Link to &rarr; [Generated Schema SeismicFaultType.1.0.0.json](../../Generated/reference-data/SeismicFaultType.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource SeismicFaultType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//reference-data/SeismicFaultType.1.0.0.json)
@@ -116,19 +117,22 @@ Geological type of fault geometry, such as Thrust (thr), Reverse (rev), Normal(n
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for SeismicFaultType.1.0.0
+# Reference Values for SeismicFaultType.1.0.1
 
+* **Note:** The example records refer to a newer schema version SeismicFaultType.1.0.1.
 * Status: Published
 * Governance: OPEN
-* The table below shows all 4 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [SeismicFaultType](../../ReferenceValues/Manifests/reference-data/OPEN/SeismicFaultType.1.0.0.json).
+* The table below shows all 6 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [SeismicFaultType](../../ReferenceValues/Manifests/reference-data/OPEN/SeismicFaultType.1.0.1.json).
 
-|`id` with prefix `namespace:reference-data--SeismicFaultType:`|Code|Name|Alias|Description|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|
-|Normal|Normal|Normal|-|Dip-slip fault with hanging wall moving down relative to foot wall.|Workbook Published/SeismicFaultType.1.0.0.xlsx; commit SHA 8a70fc32.|2021-02-08T21:10:16-05:00|
-|Reverse|Reverse|Reverse|-|High angle dip-slip fault with hanging wall moving up relative to footwall.|Workbook Published/SeismicFaultType.1.0.0.xlsx; commit SHA 8a70fc32.|2021-02-08T21:10:16-05:00|
-|Strikeslip|Strikeslip|Strike-slip|-|Fault with lateral slip.|Workbook Published/SeismicFaultType.1.0.0.xlsx; commit SHA 8a70fc32.|2021-02-08T21:10:16-05:00|
-|Thrust|Thrust|Thrust|-|Low angle dip-slip fault with hanging wall moving up relative to footwall.|Workbook Published/SeismicFaultType.1.0.0.xlsx; commit SHA 8a70fc32.|2021-02-08T21:10:16-05:00|
+|`id` with prefix `namespace:reference-data--SeismicFaultType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|InactiveIndicator|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|Normal|Normal|Normal|-|Dip-slip fault with hanging wall moving down relative to foot wall.|OSDU|Workbook ReferenceValues/Published/SeismicFaultType.1.0.1.xlsx; commit SHA 2ead62c2.|2023-02-09T08:31:51+00:00|-|
+|Oblique|Oblique|Oblique|-|A fault with significant motion in strike and dip directions.|PPDM members|Workbook ReferenceValues/Published/SeismicFaultType.1.0.1.xlsx; commit SHA 2ead62c2.|2023-02-09T08:31:51+00:00|-|
+|Reverse|Reverse|Reverse|-|High angle dip-slip fault with hanging wall moving up relative to footwall.|OSDU|Workbook ReferenceValues/Published/SeismicFaultType.1.0.1.xlsx; commit SHA 2ead62c2.|2023-02-09T08:31:51+00:00|-|
+|StrikeSlip|StrikeSlip|Strike-slip|-|Fault with lateral slip.|OSDU|Workbook ReferenceValues/Published/SeismicFaultType.1.0.1.xlsx; commit SHA 2ead62c2.|2023-02-09T08:31:51+00:00|-|
+|Strikeslip|~~Strikeslip~~|~~Strike-slip~~|~~-~~|~~DEPRECATED: Please use Code=&quot;StrikeSlip&quot; with Name=&quot;StrikeSlip&quot; instead. Fault with lateral slip.~~|~~OSDU~~|~~Workbook ReferenceValues/Published/SeismicFaultType.1.0.1.xlsx; commit SHA 2ead62c2.~~|~~2023-02-09T08:31:51+00:00~~|~~True~~|
+|Thrust|Thrust|Thrust|-|Low angle dip-slip fault with hanging wall moving up relative to footwall.|OSDU|Workbook ReferenceValues/Published/SeismicFaultType.1.0.1.xlsx; commit SHA 2ead62c2.|2023-02-09T08:31:51+00:00|-|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

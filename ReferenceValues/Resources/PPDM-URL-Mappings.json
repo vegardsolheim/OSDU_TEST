@@ -15,7 +15,7 @@
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Artefact Role"
   ],
   "AzimuthReferenceType.1.0.0": [
-    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Reference North"
+    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Reference_North"
   ],
   "BasinType.1.0.0": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Basin_Type"
@@ -38,6 +38,12 @@
   "ConventionalCoreType.1.0.1": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Conventional_Core_Type"
   ],
+  "CorePreservationType.1.0.0": [
+    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Core_Preservation_Method"
+  ],
+  "CorePreservationType.1.0.1": [
+    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Core_Preservation_Method"
+  ],
   "DataRuleDimensionType.1.0.0": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Quality Data Rule Set"
   ],
@@ -48,7 +54,7 @@
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname="
   ],
   "FacilityStateType.1.0.0": [
-    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Life Cycle"
+    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Life_Cycle"
   ],
   "LaheeClass.1.0.0": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Lahee_Class"
@@ -60,7 +66,7 @@
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname="
   ],
   "OperatingEnvironment.1.0.0": [
-    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Operating Environment"
+    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Operating_Environment"
   ],
   "OrganisationType.1.0.0": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Organization_Type"
@@ -82,6 +88,18 @@
   ],
   "SeismicEnergySourceType.1.0.1": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Seismic_Energy_Source_Type"
+  ],
+  "SeismicFaultType.1.0.0": [
+    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Seismic_Fault_Type"
+  ],
+  "SeismicFaultType.1.0.1": [
+    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Seismic_Fault_Type"
+  ],
+  "SeismicHorizonType.1.0.0": [
+    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Seismic_Horizon_Type"
+  ],
+  "SeismicHorizonType.1.0.1": [
+    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Seismic_Horizon_Type"
   ],
   "SeismicMigrationType.1.0.1": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Seismic_Migration_Method"
