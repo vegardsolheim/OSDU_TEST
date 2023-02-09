@@ -31,6 +31,10 @@
     "AliasName": "PPDM Alias/Alternate Name",
     "OSDU": "BitType"
   },
+  "Bit-rate Reduction": {
+    "AliasName": "PPDM Alias/Alternate Name",
+    "OSDU": "CompressionMethodType"
+  },
   "Business Intention": {
     "AliasName": "PPDM Alias/Alternate Name",
     "OSDU": "WellBusinessIntention"
@@ -42,6 +46,10 @@
   "Calculation Method Type": {
     "AliasName": "PPDM Alias/Alternate Name",
     "OSDU": "CalculationMethodType"
+  },
+  "Compression Method": {
+    "AliasName": "PPDM List Name",
+    "OSDU": "CompressionMethodType"
   },
   "Condition": {
     "AliasName": "PPDM Alias/Alternate Name",
@@ -63,6 +71,14 @@
     "AliasName": "PPDM List Name",
     "OSDU": "ConventionalCoreType"
   },
+  "Core Preservation Method": {
+    "AliasName": "PPDM List Name",
+    "OSDU": "CorePreservationType"
+  },
+  "Data Compression": {
+    "AliasName": "PPDM Alias/Alternate Name",
+    "OSDU": "CompressionMethodType"
+  },
   "Data quality dimensions": {
     "AliasName": "PPDM Alias/Alternate Name",
     "OSDU": "DataRuleDimensionType"
@@ -71,6 +87,10 @@
     "AliasName": "PPDM List Name",
     "OSDU": "CalculationMethodType"
   },
+  "Document Type": {
+    "AliasName": "PPDM List Name",
+    "OSDU": "DocumentType"
+  },
   "Drill Bit Type": {
     "AliasName": "PPDM List Name",
     "OSDU": "BitType"
@@ -78,6 +98,10 @@
   "Drilling Reason Type": {
     "AliasName": "PPDM List Name",
     "OSDU": "DrillingReasonType"
+  },
+  "Encoding Type": {
+    "AliasName": "PPDM Alias/Alternate Name",
+    "OSDU": "CompressionMethodType"
   },
   "Environment": {
     "AliasName": "PPDM Alias/Alternate Name",
@@ -175,6 +199,10 @@
     "AliasName": "PPDM Table Name",
     "OSDU": "QualitativeSpatialAccuracyType"
   },
+  "R_CORE_HANDLING": {
+    "AliasName": "PPDM Table Name",
+    "OSDU": "CorePreservationType"
+  },
   "R_CORE_TYPE": {
     "AliasName": "PPDM Table Name",
     "OSDU": "ConventionalCoreType"
@@ -187,9 +215,21 @@
     "AliasName": "PPDM Table Name",
     "OSDU": "BitType"
   },
+  "R_ENCODING_TYPE": {
+    "AliasName": "PPDM Table Name",
+    "OSDU": "CompressionMethodType"
+  },
   "R_ENVIRONMENT": {
     "AliasName": "PPDM Table Name",
     "OSDU": "OperatingEnvironment"
+  },
+  "R_FAULT_TYPE": {
+    "AliasName": "PPDM Table Name",
+    "OSDU": "SeismicFaultType"
+  },
+  "R_ITEM_CATEGORY": {
+    "AliasName": "PPDM Table Name",
+    "OSDU": "DocumentType"
   },
   "R_NORTH": {
     "AliasName": "PPDM Table Name",
@@ -206,6 +246,10 @@
   "R_SEIS_PICK_METHOD": {
     "AliasName": "PPDM Table Name",
     "OSDU": "SeismicPickingType"
+  },
+  "R_SEIS_PROC_PARM": {
+    "AliasName": "PPDM Table Name",
+    "OSDU": "ProcessingParameterType"
   },
   "R_SEIS_PROC_PARM_TYPE": {
     "AliasName": "PPDM Table Name",
@@ -237,7 +281,7 @@
   },
   "R_WELL_STATUS": {
     "AliasName": "PPDM Table Name",
-    "OSDU": "PlayType"
+    "OSDU": "WellboreTrajectoryType"
   },
   "Reference North": {
     "AliasName": "PPDM List Name",
@@ -258,6 +302,14 @@
   "Seismic Energy Source Type": {
     "AliasName": "PPDM List Name",
     "OSDU": "SeismicEnergySourceType"
+  },
+  "Seismic Fault Type": {
+    "AliasName": "PPDM List Name",
+    "OSDU": "SeismicFaultType"
+  },
+  "Seismic Horizon Type": {
+    "AliasName": "PPDM List Name",
+    "OSDU": "SeismicHorizonType"
   },
   "Seismic Migration Method": {
     "AliasName": "PPDM List Name",

@@ -436,7 +436,7 @@ The Petrophysics work-stream contributed a number of new reference value lists:
 
 1. [`osdu:wks:reference-data--ConventionalCoreType:1.0.0`](../../Manifests/reference-data/FIXED/ConventionalCoreType.1.0.1.json) _A
    reference value type for Conventional Cores._<br>(FIXED governance)
-2. [`osdu:wks:reference-data--CorePreservationType:1.0.0`](../../Manifests/reference-data/OPEN/CorePreservationType.1.0.0.json) _The
+2. `osdu:wks:reference-data--CorePreservationType:1.0.0` _The
    core preservation classification type, such as Wax-sealed, Resin-coated, Cling-wrap, etc._<br>(OPEN governance)
 3. [`osdu:wks:reference-data--GrainDensityMeasurementType:1.0.0`](../../Manifests/reference-data/OPEN/GrainDensityMeasurementType.1.0.0.json) 
    _The kind of grain density measurement, which is applied in, e.g. routine core analysis._<br>(OPEN governance)
