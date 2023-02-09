@@ -11,6 +11,7 @@ Position on waveform where horizon is picked such as Peak (pk), Trough (tr), Plu
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * **Superseded by** &rarr; [`osdu:wks:reference-data--SeismicHorizonType:1.0.1`](SeismicHorizonType.1.0.1.md)
+* **Migration Guide (M17)** [`osdu:wks:reference-data--SeismicHorizonType:1.0.0` &rarr; `osdu:wks:reference-data--SeismicHorizonType:1.0.1`](../../Guides/MigrationGuides/M17/SeismicHorizonType.1.0.0.md)
 * Link to &rarr; [Authoring Schema SeismicHorizonType.1.0.0.json](../../Authoring/reference-data/SeismicHorizonType.1.0.0.json)
 * Link to &rarr; [Generated Schema SeismicHorizonType.1.0.0.json](../../Generated/reference-data/SeismicHorizonType.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource SeismicHorizonType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//reference-data/SeismicHorizonType.1.0.0.json)

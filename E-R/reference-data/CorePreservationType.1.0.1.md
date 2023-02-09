@@ -10,6 +10,7 @@ The technique to preserve or stabilize the core sample on removal from the core 
 * Schema status: DEVELOPMENT
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
+* **Migration Guide (M17)** [`osdu:wks:reference-data--CorePreservationType:1.0.0` &rarr; `osdu:wks:reference-data--CorePreservationType:1.0.1`](../../Guides/MigrationGuides/M17/CorePreservationType.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-CorePreservationType.1.0.1.xlsx](../../Proposals/reference-data/schema-CorePreservationType.1.0.1.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema CorePreservationType.1.0.1.json](../../Authoring/reference-data/CorePreservationType.1.0.1.json)
 * Link to &rarr; [Generated Schema CorePreservationType.1.0.1.json](../../Generated/reference-data/CorePreservationType.1.0.1.json)

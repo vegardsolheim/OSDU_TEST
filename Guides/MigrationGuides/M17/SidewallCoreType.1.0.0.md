@@ -21,6 +21,11 @@ collection._ Both previous value codes have been shortened and deprecated, one m
 
 [Back to TOC](#TOC)
 
+# References
+
+* [Manifest](../../../ReferenceValues/Manifests/reference-data/FIXED/SidewallCoreType.1.0.1.json)
+* [PPDM Value List](../../../ReferenceValues/Published/SidewallCoreType.1.0.1.xlsx)
+
 ---
 
 # Links

@@ -19,6 +19,11 @@ velocity model._ One more value has been added by PPDM.
 
 [Back to TOC](#TOC)
 
+# References
+
+* [Manifest](../../../ReferenceValues/Manifests/reference-data/OPEN/VelocityDirectionType.1.0.1.json)
+* [PPDM Value List](../../../ReferenceValues/Published/VelocityDirectionType.1.0.1.xlsx)
+
 ---
 
 # Links
