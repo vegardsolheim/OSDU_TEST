@@ -75,7 +75,8 @@
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Organization_Type"
   ],
   "PlayType.1.0.0": [
-    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Play_Type"
+    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Well_Play_Type",
+    "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/PPDM/Well_Status_Classification.aspx"
   ],
   "ProcessingParameterType.1.0.0": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Processing_Parameter_Type"

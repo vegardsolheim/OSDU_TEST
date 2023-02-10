@@ -164,7 +164,7 @@
     "OSDU": "WellBusinessIntentionOutcome"
   },
   "Play Type": {
-    "AliasName": "PPDM List Name",
+    "AliasName": "PPDM Alias/Alternate Name",
     "OSDU": "PlayType"
   },
   "Processing Parameter Type": {
@@ -428,7 +428,7 @@
     "OSDU": "WellBusinessIntentionOutcome"
   },
   "Well Play Type": {
-    "AliasName": "PPDM Alias/Alternate Name",
+    "AliasName": "PPDM List Name",
     "OSDU": "PlayType"
   },
   "Well Product Type": {
