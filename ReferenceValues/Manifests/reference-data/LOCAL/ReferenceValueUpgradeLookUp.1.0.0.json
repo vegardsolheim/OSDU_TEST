@@ -338,6 +338,56 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:reference-data--ReferenceValueUpgradeLookUp:CalculationMethodType",
+      "kind": "osdu:wks:reference-data--ReferenceValueUpgradeLookUp:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "CalculationMethodType",
+        "Description": "Reference value upgrade look-up table and usage references for CalculationMethodType.",
+        "Code": "CalculationMethodType",
+        "IsComplexUpgrade": false,
+        "LookUp": {
+          "{{NAMESPACE}}:reference-data--CalculationMethodType:CurvatureRadius:": {
+            "SupersededBy": "{{NAMESPACE}}:reference-data--CalculationMethodType:RadiusOfCurvature:"
+          },
+          "{{NAMESPACE}}:reference-data--CalculationMethodType:Radiusofcurvature:": {
+            "SupersededBy": "{{NAMESPACE}}:reference-data--CalculationMethodType:RadiusOfCurvature:"
+          }
+        },
+        "UsingKinds": {
+          "osdu:wks:work-product-component--WellboreTrajectory:1.0.0": [
+            {
+              "Path": "data.CalculationMethodType",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
+          ],
+          "osdu:wks:work-product-component--WellboreTrajectory:1.1.0": [
+            {
+              "Path": "data.CalculationMethodType",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
+          ]
+        },
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA 788bdcfd.",
+        "CommitDate": "2023-02-09T15:51:32+00:00"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:reference-data--ReferenceValueUpgradeLookUp:ConventionalCoreType",
       "kind": "osdu:wks:reference-data--ReferenceValueUpgradeLookUp:1.0.0",
       "acl": {

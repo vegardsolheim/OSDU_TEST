@@ -2,122 +2,6 @@
   "kind": "osdu:wks:Manifest:1.0.0",
   "ReferenceData": [
     {
-      "id": "{{NAMESPACE}}:reference-data--PlayType:OilSands.InSitu",
-      "kind": "osdu:wks:reference-data--PlayType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "Oil sands.In Situ",
-        "Code": "OilSands.InSitu",
-        "Description": "Oil sands in situ describes using special technology to mobilize the oil with heat or solvent.",
-        "AttributionAuthority": "PPDM WSC v3",
-        "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
-        "Source": "Workbook Published/PlayType.1.0.0.xlsx; commit SHA f15fa6a4.",
-        "CommitDate": "2022-04-27T12:05:47+02:00"
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--PlayType:OilSands.Mineable",
-      "kind": "osdu:wks:reference-data--PlayType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "Oil sands.Mineable",
-        "Code": "OilSands.Mineable",
-        "Description": "Oil sands mineable describes using surface mining techniques.",
-        "AttributionAuthority": "PPDM WSC v3",
-        "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
-        "Source": "Workbook Published/PlayType.1.0.0.xlsx; commit SHA f15fa6a4.",
-        "CommitDate": "2022-04-27T12:05:47+02:00"
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--PlayType:Shale.ShaleGas",
-      "kind": "osdu:wks:reference-data--PlayType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "Shale.Shale gas",
-        "Code": "Shale.ShaleGas",
-        "Description": "Shale gas plays primarily produce gas from shale formations.",
-        "AttributionAuthority": "PPDM WSC v3",
-        "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
-        "Source": "Workbook Published/PlayType.1.0.0.xlsx; commit SHA f15fa6a4.",
-        "CommitDate": "2022-04-27T12:05:47+02:00"
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--PlayType:Shale.ShaleOil",
-      "kind": "osdu:wks:reference-data--PlayType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "Shale.Shale oil",
-        "Code": "Shale.ShaleOil",
-        "Description": "Shale oil plays primarily produce oil from shale formations.",
-        "AttributionAuthority": "PPDM WSC v3",
-        "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
-        "Source": "Workbook Published/PlayType.1.0.0.xlsx; commit SHA f15fa6a4.",
-        "CommitDate": "2022-04-27T12:05:47+02:00"
-      }
-    },
-    {
       "id": "{{NAMESPACE}}:reference-data--PlayType:CarbonCaptureAndStorage",
       "kind": "osdu:wks:reference-data--PlayType:1.0.0",
       "acl": {
@@ -147,43 +31,6 @@
         ],
         "Code": "CarbonCaptureAndStorage",
         "Description": "A Carbon Capture and Storage (CCS) Play Type describes an intention or development to sequester and/or store CO2 in the subsurface.",
-        "AttributionAuthority": "PPDM WSC v3",
-        "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
-        "Source": "Workbook Published/PlayType.1.0.0.xlsx; commit SHA f15fa6a4.",
-        "CommitDate": "2022-04-27T12:05:47+02:00"
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--PlayType:CarbonCaptureStorage",
-      "kind": "osdu:wks:reference-data--PlayType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "Carbon Capture and Storage",
-        "NameAlias": [
-          {
-            "AliasName": "CCS",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Abbreviation:",
-            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
-          }
-        ],
-        "Code": "CarbonCaptureStorage",
-        "InactiveIndicator": true,
-        "Description": "DEPRECATED: please use CarbonCaptureAndStorage instead. A Carbon Capture and Storage (CCS) Play Type describes an intention or development to sequester and/or store CO2 in the subsurface.",
         "AttributionAuthority": "PPDM WSC v3",
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
         "Source": "Workbook Published/PlayType.1.0.0.xlsx; commit SHA f15fa6a4.",
@@ -285,6 +132,64 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:reference-data--PlayType:OilSands.InSitu",
+      "kind": "osdu:wks:reference-data--PlayType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Oil sands.In Situ",
+        "Code": "OilSands.InSitu",
+        "Description": "Oil sands in situ describes using special technology to mobilize the oil with heat or solvent.",
+        "AttributionAuthority": "PPDM WSC v3",
+        "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
+        "Source": "Workbook Published/PlayType.1.0.0.xlsx; commit SHA f15fa6a4.",
+        "CommitDate": "2022-04-27T12:05:47+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PlayType:OilSands.Mineable",
+      "kind": "osdu:wks:reference-data--PlayType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Oil sands.Mineable",
+        "Code": "OilSands.Mineable",
+        "Description": "Oil sands mineable describes using surface mining techniques.",
+        "AttributionAuthority": "PPDM WSC v3",
+        "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
+        "Source": "Workbook Published/PlayType.1.0.0.xlsx; commit SHA f15fa6a4.",
+        "CommitDate": "2022-04-27T12:05:47+02:00"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:reference-data--PlayType:NonHydrocarbon",
       "kind": "osdu:wks:reference-data--PlayType:1.0.0",
       "acl": {
@@ -372,6 +277,64 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:reference-data--PlayType:Shale.ShaleGas",
+      "kind": "osdu:wks:reference-data--PlayType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Shale.Shale gas",
+        "Code": "Shale.ShaleGas",
+        "Description": "Shale gas plays primarily produce gas from shale formations.",
+        "AttributionAuthority": "PPDM WSC v3",
+        "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
+        "Source": "Workbook Published/PlayType.1.0.0.xlsx; commit SHA f15fa6a4.",
+        "CommitDate": "2022-04-27T12:05:47+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PlayType:Shale.ShaleOil",
+      "kind": "osdu:wks:reference-data--PlayType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Shale.Shale oil",
+        "Code": "Shale.ShaleOil",
+        "Description": "Shale oil plays primarily produce oil from shale formations.",
+        "AttributionAuthority": "PPDM WSC v3",
+        "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
+        "Source": "Workbook Published/PlayType.1.0.0.xlsx; commit SHA f15fa6a4.",
+        "CommitDate": "2022-04-27T12:05:47+02:00"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:reference-data--PlayType:SubSalt",
       "kind": "osdu:wks:reference-data--PlayType:1.0.0",
       "acl": {
@@ -430,6 +393,43 @@
         "Name": "Tight Sand",
         "Code": "TightSand",
         "Description": "A Tight Sand Play Type describes an intention or development to produce hydrocarbons from a low-permeability reservoir using special completion techniques.",
+        "AttributionAuthority": "PPDM WSC v3",
+        "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
+        "Source": "Workbook Published/PlayType.1.0.0.xlsx; commit SHA f15fa6a4.",
+        "CommitDate": "2022-04-27T12:05:47+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PlayType:CarbonCaptureStorage",
+      "kind": "osdu:wks:reference-data--PlayType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Carbon Capture and Storage",
+        "NameAlias": [
+          {
+            "AliasName": "CCS",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Abbreviation:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
+          }
+        ],
+        "Code": "CarbonCaptureStorage",
+        "InactiveIndicator": true,
+        "Description": "DEPRECATED: please use CarbonCaptureAndStorage instead. A Carbon Capture and Storage (CCS) Play Type describes an intention or development to sequester and/or store CO2 in the subsurface.",
         "AttributionAuthority": "PPDM WSC v3",
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
         "Source": "Workbook Published/PlayType.1.0.0.xlsx; commit SHA f15fa6a4.",

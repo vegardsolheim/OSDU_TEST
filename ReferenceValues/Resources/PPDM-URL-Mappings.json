@@ -12,7 +12,7 @@
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Contract_Type"
   ],
   "ArtefactRole.1.0.0": [
-    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Artefact Role"
+    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Artefact_Role"
   ],
   "AzimuthReferenceType.1.0.0": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Reference_North"
@@ -27,7 +27,7 @@
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Drill_Bit_Type"
   ],
   "CalculationMethodType.1.0.0": [
-    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Directional Survey Compute Method"
+    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Directional_Survey_Compute_Method"
   ],
   "CompressionMethod.1.0.0": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Compression_Method"
@@ -45,7 +45,7 @@
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Core_Preservation_Method"
   ],
   "DataRuleDimensionType.1.0.0": [
-    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Quality Data Rule Set"
+    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Quality_Data_Rule_Set"
   ],
   "DocumentType.1.0.0": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Document_Type"
@@ -55,6 +55,9 @@
   ],
   "FacilityStateType.1.0.0": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Life_Cycle"
+  ],
+  "GeoPoliticalEntityType.1.0.1": [
+    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Area"
   ],
   "LaheeClass.1.0.0": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Lahee_Class"
@@ -72,7 +75,8 @@
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Organization_Type"
   ],
   "PlayType.1.0.0": [
-    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Play_Type"
+    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Well_Play_Type",
+    "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/PPDM/Well_Status_Classification.aspx"
   ],
   "ProcessingParameterType.1.0.0": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Processing_Parameter_Type"

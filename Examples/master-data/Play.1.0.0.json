@@ -151,7 +151,7 @@
     "PlayDescription": "Example PlayDescription",
     "EffectiveDate": "2020-02-13T09:13:15.55Z",
     "TerminationDate": "2020-02-13T09:13:15.55Z",
-    "PlayTypeID": "namespace:reference-data--PlayType:OilSands.InSitu:",
+    "PlayTypeID": "namespace:reference-data--PlayType:CarbonCaptureAndStorage:",
     "ExtensionProperties": {}
   }
 }
