@@ -364,36 +364,6 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--CalculationMethodType:Radiusofcurvature",
-      "kind": "osdu:wks:reference-data--CalculationMethodType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "Radius of curvature",
-        "Code": "Radiusofcurvature",
-        "InactiveIndicator": true,
-        "Description": "Uses the inclination and azimuth measured at the upper and lower ends of the course length to generate a circular arc when viewed in both the vertical and horizontal planes. This method assumes that the well path lies on a cylinder whose axis is vertical, and has a radius equal to the radius of curvature in the horizontal plane. It determines the length of the arc between the upper and lower ends of the course length in the horizontal plane. The cylinder can then be \u201cunwrapped\u201d to calculate the length of the circular arc along the cylinder surface. Consequently the incremental TVD is unaffected by changes in azimuth.",
-        "AttributionAuthority": "PPDM Members",
-        "AttributionPublication": "https://orkustofnun.is/gogn/unu-gtp-report/UNU-GTP-2013-27.pdf [PDF page 13]",
-        "Source": "Workbook Published/CalculationMethodType.1.0.0.xlsx; commit SHA c380ec49.",
-        "CommitDate": "2022-04-30T16:26:14+02:00"
-      }
-    },
-    {
       "id": "{{NAMESPACE}}:reference-data--CalculationMethodType:RadiusOfCurvature",
       "kind": "osdu:wks:reference-data--CalculationMethodType:1.0.0",
       "acl": {
@@ -415,36 +385,6 @@
       "data": {
         "Name": "Radius of curvature",
         "Code": "RadiusOfCurvature",
-        "Description": "Uses the inclination and azimuth measured at the upper and lower ends of the course length to generate a circular arc when viewed in both the vertical and horizontal planes. This method assumes that the well path lies on a cylinder whose axis is vertical, and has a radius equal to the radius of curvature in the horizontal plane. It determines the length of the arc between the upper and lower ends of the course length in the horizontal plane. The cylinder can then be \u201cunwrapped\u201d to calculate the length of the circular arc along the cylinder surface. Consequently the incremental TVD is unaffected by changes in azimuth.",
-        "AttributionAuthority": "PPDM Members",
-        "AttributionPublication": "https://orkustofnun.is/gogn/unu-gtp-report/UNU-GTP-2013-27.pdf [PDF page 13]",
-        "Source": "Workbook Published/CalculationMethodType.1.0.0.xlsx; commit SHA c380ec49.",
-        "CommitDate": "2022-04-30T16:26:14+02:00"
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--CalculationMethodType:CurvatureRadius",
-      "kind": "osdu:wks:reference-data--CalculationMethodType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "Curvature Radius",
-        "Code": "CurvatureRadius",
-        "InactiveIndicator": true,
         "Description": "Uses the inclination and azimuth measured at the upper and lower ends of the course length to generate a circular arc when viewed in both the vertical and horizontal planes. This method assumes that the well path lies on a cylinder whose axis is vertical, and has a radius equal to the radius of curvature in the horizontal plane. It determines the length of the arc between the upper and lower ends of the course length in the horizontal plane. The cylinder can then be \u201cunwrapped\u201d to calculate the length of the circular arc along the cylinder surface. Consequently the incremental TVD is unaffected by changes in azimuth.",
         "AttributionAuthority": "PPDM Members",
         "AttributionPublication": "https://orkustofnun.is/gogn/unu-gtp-report/UNU-GTP-2013-27.pdf [PDF page 13]",
@@ -681,6 +621,66 @@
         "AttributionPublication": "API_Bulletin_D20_DSRV_Calc_Methods_Terms.pdf [PDF page 9]",
         "Source": "Workbook Published/CalculationMethodType.1.0.0.xlsx; commit SHA c380ec49.",
         "CommitDate": "2022-04-30T16:26:14+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--CalculationMethodType:CurvatureRadius",
+      "kind": "osdu:wks:reference-data--CalculationMethodType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Curvature Radius",
+        "Code": "CurvatureRadius",
+        "InactiveIndicator": true,
+        "Description": "DEPRECATED: Please use Code=\"RadiusOfCurvature\" with Name=\"RadiusOfCurvature\" instead. Uses the inclination and azimuth measured at the upper and lower ends of the course length to generate a circular arc when viewed in both the vertical and horizontal planes. This method assumes that the well path lies on a cylinder whose axis is vertical, and has a radius equal to the radius of curvature in the horizontal plane. It determines the length of the arc between the upper and lower ends of the course length in the horizontal plane. The cylinder can then be \u201cunwrapped\u201d to calculate the length of the circular arc along the cylinder surface. Consequently the incremental TVD is unaffected by changes in azimuth.",
+        "AttributionAuthority": "PPDM Members",
+        "AttributionPublication": "https://orkustofnun.is/gogn/unu-gtp-report/UNU-GTP-2013-27.pdf [PDF page 13]",
+        "Source": "Workbook ReferenceValues/Published/CalculationMethodType.1.0.0.xlsx; commit SHA 788bdcfd.",
+        "CommitDate": "2023-02-09T15:51:32+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--CalculationMethodType:Radiusofcurvature",
+      "kind": "osdu:wks:reference-data--CalculationMethodType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Radius of curvature",
+        "Code": "Radiusofcurvature",
+        "InactiveIndicator": true,
+        "Description": "DEPRECATED: Please use Code=\"RadiusOfCurvature\" with Name=\"RadiusOfCurvature\" instead. Uses the inclination and azimuth measured at the upper and lower ends of the course length to generate a circular arc when viewed in both the vertical and horizontal planes. This method assumes that the well path lies on a cylinder whose axis is vertical, and has a radius equal to the radius of curvature in the horizontal plane. It determines the length of the arc between the upper and lower ends of the course length in the horizontal plane. The cylinder can then be \u201cunwrapped\u201d to calculate the length of the circular arc along the cylinder surface. Consequently the incremental TVD is unaffected by changes in azimuth.",
+        "AttributionAuthority": "PPDM Members",
+        "AttributionPublication": "https://orkustofnun.is/gogn/unu-gtp-report/UNU-GTP-2013-27.pdf [PDF page 13]",
+        "Source": "Workbook ReferenceValues/Published/CalculationMethodType.1.0.0.xlsx; commit SHA 788bdcfd.",
+        "CommitDate": "2023-02-09T15:51:32+00:00"
       }
     }
   ]

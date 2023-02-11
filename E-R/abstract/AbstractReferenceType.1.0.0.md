@@ -119,6 +119,7 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [CoordinateTransformation.1.0.0](../reference-data/CoordinateTransformation.1.0.0.md) | allOf | one |  |
 | Included by | [CoordinateTransformation.1.1.0](../reference-data/CoordinateTransformation.1.1.0.md) | allOf | one |  |
 | Included by | [CorePreservationType.1.0.0](../reference-data/CorePreservationType.1.0.0.md) | allOf | one |  |
+| Included by | [CorePreservationType.1.0.1](../reference-data/CorePreservationType.1.0.1.md) | allOf | one |  |
 | Included by | [Currency.1.0.0](../reference-data/Currency.1.0.0.md) | allOf | one |  |
 | Included by | [CurveIndexDimensionType.1.0.0](../reference-data/CurveIndexDimensionType.1.0.0.md) | allOf | one | Deprecated |
 | Included by | [CurveSampleType.1.0.0](../reference-data/CurveSampleType.1.0.0.md) | allOf | one |  |
@@ -290,10 +291,12 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [SeismicEnergySourceType.1.0.0](../reference-data/SeismicEnergySourceType.1.0.0.md) | allOf | one |  |
 | Included by | [SeismicEnergySourceType.1.0.1](../reference-data/SeismicEnergySourceType.1.0.1.md) | allOf | one |  |
 | Included by | [SeismicFaultType.1.0.0](../reference-data/SeismicFaultType.1.0.0.md) | allOf | one |  |
+| Included by | [SeismicFaultType.1.0.1](../reference-data/SeismicFaultType.1.0.1.md) | allOf | one |  |
 | Included by | [SeismicFilteringType.1.0.0](../reference-data/SeismicFilteringType.1.0.0.md) | allOf | one |  |
 | Included by | [SeismicGatherType.1.0.0](../reference-data/SeismicGatherType.1.0.0.md) | allOf | one |  |
 | Included by | [SeismicGeometryType.1.0.0](../reference-data/SeismicGeometryType.1.0.0.md) | allOf | one |  |
 | Included by | [SeismicHorizonType.1.0.0](../reference-data/SeismicHorizonType.1.0.0.md) | allOf | one |  |
+| Included by | [SeismicHorizonType.1.0.1](../reference-data/SeismicHorizonType.1.0.1.md) | allOf | one |  |
 | Included by | [SeismicMigrationType.1.0.0](../reference-data/SeismicMigrationType.1.0.0.md) | allOf | one |  |
 | Included by | [SeismicMigrationType.1.0.1](../reference-data/SeismicMigrationType.1.0.1.md) | allOf | one |  |
 | Included by | [SeismicPhase.1.0.0](../reference-data/SeismicPhase.1.0.0.md) | allOf | one |  |

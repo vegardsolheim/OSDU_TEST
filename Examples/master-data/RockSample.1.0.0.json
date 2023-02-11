@@ -221,7 +221,7 @@
     "IsCoreSlabbed": true,
     "IsPlugCleaned": true,
     "AreCuttingsWashedAndDried": true,
-    "PreservationTypeID": "namespace:reference-data--CorePreservationType:Standard:",
+    "PreservationTypeID": "namespace:reference-data--CorePreservationType:ClingWrap:",
     "SampleOrientationID": "namespace:reference-data--SampleOrientationType:Horizontal:",
     "ExtensionProperties": {}
   }

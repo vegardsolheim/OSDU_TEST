@@ -79,13 +79,13 @@
         ]
       },
       "data": {
-        "Name": "Inclined.Deep Inclined",
+        "Name": "Inclined.Deep inclined",
         "Code": "Inclined.DeepInclined",
         "Description": "The wellbore is vertical for a significant distance near the surface and deviates from vertical before the terminus.",
         "AttributionAuthority": "PPDM WSC v3",
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
-        "Source": "Workbook Published/WellboreTrajectoryType.1.0.0.xlsx; commit SHA f15fa6a4.",
-        "CommitDate": "2022-04-27T12:05:47+02:00"
+        "Source": "Workbook ReferenceValues/Published/WellboreTrajectoryType.1.0.0.xlsx; commit SHA ad1bf0bf.",
+        "CommitDate": "2022-12-21T08:41:03+01:00"
       }
     },
     {
@@ -108,13 +108,13 @@
         ]
       },
       "data": {
-        "Name": "Inclined.Slant Hole",
+        "Name": "Inclined.Slant hole",
         "Code": "Inclined.SlantHole",
         "Description": "The wellbore deviates from vertical for a significant distance near the surface. The path near the terminus may be deviated or vertical.",
         "AttributionAuthority": "PPDM WSC v3",
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
-        "Source": "Workbook Published/WellboreTrajectoryType.1.0.0.xlsx; commit SHA f15fa6a4.",
-        "CommitDate": "2022-04-27T12:05:47+02:00"
+        "Source": "Workbook ReferenceValues/Published/WellboreTrajectoryType.1.0.0.xlsx; commit SHA ad1bf0bf.",
+        "CommitDate": "2022-12-21T08:41:03+01:00"
       }
     },
     {

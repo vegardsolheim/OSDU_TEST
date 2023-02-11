@@ -225,7 +225,7 @@
     "HasTrippingSchedule": true,
     "CoringOperationDate": "2020-02-13",
     "CoreRecoveredDate": "2020-02-13",
-    "PreservationTypeID": "namespace:reference-data--CorePreservationType:Standard:",
+    "PreservationTypeID": "namespace:reference-data--CorePreservationType:ClingWrap:",
     "SidewallCoring": {
       "CoreTypeID": "namespace:reference-data--SidewallCoreType:RSWC:",
       "SidewallCores": [
