@@ -293,7 +293,7 @@
   },
   "R_WELL_PROFILE_TYPE": {
     "AliasName": "PPDM Table Name",
-    "OSDU": "WellboreTrajectoryType"
+    "OSDU": "WellboreTrajectoryType|WellRole"
   },
   "R_WELL_STATUS": {
     "AliasName": "PPDM Table Name",
