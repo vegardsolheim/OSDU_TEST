@@ -273,7 +273,7 @@
   },
   "R_SEIS_PROC_STEP_TYPE": {
     "AliasName": "PPDM Table Name",
-    "OSDU": "SeismicProcessingStageType"
+    "OSDU": "SeismicMigrationType|SeismicProcessingStageType"
   },
   "R_STRAT_NAME_SET_TYPE": {
     "AliasName": "PPDM Table Name",
@@ -297,7 +297,7 @@
   },
   "R_WELL_STATUS": {
     "AliasName": "PPDM Table Name",
-    "OSDU": "WellboreTrajectoryType"
+    "OSDU": "FacilityStateType|LaheeClass|PlayType|WellboreTrajectoryType|WellBusinessIntention|WellBusinessIntentionOutcome|WellCondition|WellFluidDirection|WellInterestType|WellProductType|WellRole"
   },
   "Reference North": {
     "AliasName": "PPDM List Name",

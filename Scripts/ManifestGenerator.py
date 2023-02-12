@@ -225,8 +225,6 @@ class RvConstants(object):
                             parts = ev.split('|')
                             if v not in parts:
                                 parts.append(v)
-                            else:
-                                parts = [v]
                         else:
                             parts = [v]
                         existing[k] = '|'.join(sorted(parts, key=str.casefold))
@@ -1369,6 +1367,7 @@ class ManifestGenerator(object):
         self.change_report_dict = ChangesSince()
         if not arguments.no_manifests or arguments.r is not None:
             self.process()
+        _, self.__last_modified_sha_dict = GitScanner.make_sha_look_up()
         self.sequence_look_up = self.__create_ingestion_sequence()
         if not arguments.no_integrity_tests:
             IntegrityTest(self.ingestion_seq_path)
@@ -1923,7 +1922,13 @@ class ManifestGenerator(object):
                 else:
                     mf_link = 'Empty workbook, no manifest file.'
                 n_records = d.get(RvConstants.NO_OF_RECORDS, 'None')
-                last_committed = d.get(RvConstants.DATE, '-').replace('+00:00', '').replace('-', '&#8209;')
+                file_name = d.get('manifest', '-')
+                if file_name in self.__last_modified_sha_dict:
+                    lup, _ = self.__last_modified_sha_dict[file_name]
+                    lup = lup.astimezone(pytz.utc).isoformat()
+                else:
+                    lup = d.get(RvConstants.DATE, '-')
+                last_committed = lup.replace('+00:00', '').replace('-', '&#8209;')
                 versioned_type = f'{strike}{versioned_type}{strike}' if deprecated else versioned_type
                 gov_model = f'{strike}{gov_model} (DEPRECATED){strike}' if deprecated else gov_model
                 folder = f'{strike}{folder}{strike}' if deprecated else folder
@@ -2163,7 +2168,11 @@ class ManifestGenerator(object):
             kind = self.scanner.json_manifests.file_name_to_kind(key)
             for fn in self.scanner.json_manifests.manifests_per_kind(kind):
                 # if fn := self.scanner.json_manifests.all.get(key):
-                last_commit_date = self.__get_last_commit_from_manifest(fn)
+                full_path = os.path.join(Constants.SCHEMA_ROOT, fn)
+                if full_path in self.__last_modified_sha_dict:
+                    last_commit_date, _ = self.__last_modified_sha_dict[full_path]
+                else:
+                    last_commit_date = self.__get_last_commit_from_manifest(fn)
                 lcd = last_commit_date if last_commit_date > lcd else lcd
                 result.append({RvConstants.SYS_KIND: kind, 'Key': key, 'FileName': fn,
                                'LastCommitDate': last_commit_date.isoformat()})
@@ -2273,7 +2282,7 @@ class GitScanner(object):
         self.to_be_committed = []
         self.data = {}
         self.repo = Repo(Constants.SCHEMA_ROOT)
-        self.commit_lut = self.__make_sha_look_up()
+        self.commit_lut, self.last_modified = self.make_sha_look_up()
         Logger.stage_info_push('Scanning commit state')
         self.last_commit_sha = self.repo.git.rev_parse(self.repo.head.object.hexsha, short=8)
         self.untracked_or_uncommitted = False
@@ -2340,9 +2349,10 @@ class GitScanner(object):
         Logger.stage_info_pop()
 
     @staticmethod
-    def __make_sha_look_up() -> dict:
+    def make_sha_look_up() -> Tuple[dict, dict]:
         Logger.stage_info_push('Scanning manifests for SHA')
         commit_dict = {}
+        last_modified = {}
         for file in ReferenceCatalogs.find_files([Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES,
                                                   RvConstants.MANIFESTS, RvConstants.REF_DATA]):
             if records := ReferenceCatalogs.load_manifest_records(file):
@@ -2358,8 +2368,11 @@ class GitScanner(object):
                             commit_dict[sha] = dt
                         elif str(dt) != str(commit_dict[sha]):
                             commit_dict[sha] = dt if dt < commit_dict[sha] else commit_dict[sha]
+                        last_update, dummy = last_modified.get(file, (RvConstants.OSDU_R3_DATE, GitScanner.NO_SHA))
+                        if dt > last_update:
+                            last_modified[file] = (dt, sha)
         Logger.stage_info_pop()
-        return commit_dict
+        return commit_dict, last_modified
 
     @staticmethod
     def __convert_dates(in_dict: dict, to_file=True) -> dict:
