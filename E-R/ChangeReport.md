@@ -1167,13 +1167,10 @@ Detailed report of changes _after_ [2023-01-27](./_ChangeReports/ChangeReport-20
 
 Changes to entity schemas:
 
-1. **Reference Value Changes/Updates**
-    1. [`osdu:wks:reference-data--SidewallCoreType:1.0.1`](./reference-data/SidewallCoreType.1.0.1.md) is now governed
-       by PPDM. The description has been changed to _A type of sidewall core based on the method of
-       collection._ Both previous value codes have been shortened and deprecated, one more value has been added by PPDM.
-       See also [change notes](../Guides/MigrationGuides/M17/SidewallCoreType.1.0.0.md).
-    2. [`osdu:wks:reference-data--VelocityDirectionType:1.0.1`](./reference-data/VelocityDirectionType.1.0.1.md): PPDM
-       has taken over governance for this reference value list. The description has been improved to _The assumed
-       direction of the stacking geometry in a velocity model._ A revised reference value list has been published. None
-       of the values is deprecated, only one more has been added, see
-       [this migration note](../Guides/MigrationGuides/M17/VelocityDirectionType.1.0.0.md).
+1. **Reference Value Changes/Updates**<br>
+   The following lists have been places under PPDM governance with changes to the description, new reference values and deprecations of values previously introduced by OSDU. 
+   1. [Migration guide for `osdu:wks:reference-data--CorePreservationType:1.0.1`](../Guides/MigrationGuides/M17/CorePreservationType.1.0.0.md)
+   2. [Migration guide for `osdu:wks:reference-data--SeismicFaultType:1.0.1`](../Guides/MigrationGuides/M17/SeismicFaultType.1.0.0.md)
+   3. [Migration guide for `osdu:wks:reference-data--SeismicHorizonType:1.0.1`](../Guides/MigrationGuides/M17/SeismicHorizonType.1.0.0.md)
+   4. [Migration guide for `osdu:wks:reference-data--SidewallCoreType:1.0.1`](../Guides/MigrationGuides/M17/SidewallCoreType.1.0.0.md)
+   5. [Migration guide for `osdu:wks:reference-data--VelocityDirectionType:1.0.1`](../Guides/MigrationGuides/M17/VelocityDirectionType.1.0.0.md)

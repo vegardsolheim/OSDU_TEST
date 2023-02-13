@@ -1022,6 +1022,9 @@
   "osdu:wks:reference-data--CorePreservationType:1.0.0": {
     "data.NameAlias[]": "nested"
   },
+  "osdu:wks:reference-data--CorePreservationType:1.0.1": {
+    "data.NameAlias[]": "nested"
+  },
   "osdu:wks:reference-data--Currency:1.0.0": {
     "data.NameAlias[]": "nested"
   },
@@ -1543,6 +1546,9 @@
   "osdu:wks:reference-data--SeismicFaultType:1.0.0": {
     "data.NameAlias[]": "nested"
   },
+  "osdu:wks:reference-data--SeismicFaultType:1.0.1": {
+    "data.NameAlias[]": "nested"
+  },
   "osdu:wks:reference-data--SeismicFilteringType:1.0.0": {
     "data.NameAlias[]": "nested"
   },
@@ -1553,6 +1559,9 @@
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--SeismicHorizonType:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--SeismicHorizonType:1.0.1": {
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--SeismicMigrationType:1.0.0": {

@@ -2,35 +2,6 @@
   "kind": "osdu:wks:Manifest:1.0.0",
   "ReferenceData": [
     {
-      "id": "{{NAMESPACE}}:reference-data--OrganisationType:AcademicInstitution",
-      "kind": "osdu:wks:reference-data--OrganisationType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "Academic Institution",
-        "Code": "AcademicInstitution",
-        "InactiveIndicator": true,
-        "Description": "Institution of higher learning.",
-        "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/OrganisationType.1.0.0.xlsx; commit SHA 4ea3d9e3.",
-        "CommitDate": "2022-05-04T16:39:22+02:00"
-      }
-    },
-    {
       "id": "{{NAMESPACE}}:reference-data--OrganisationType:Academy",
       "kind": "osdu:wks:reference-data--OrganisationType:1.0.0",
       "acl": {
@@ -209,64 +180,6 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--OrganisationType:GovernmentAgency",
-      "kind": "osdu:wks:reference-data--OrganisationType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "Government Agency",
-        "Code": "GovernmentAgency",
-        "InactiveIndicator": true,
-        "Description": "An organization performing an official governmental function.",
-        "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/OrganisationType.1.0.0.xlsx; commit SHA 4ea3d9e3.",
-        "CommitDate": "2022-05-04T16:39:22+02:00"
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--OrganisationType:IndustryOrganization",
-      "kind": "osdu:wks:reference-data--OrganisationType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "Industry Organization",
-        "Code": "IndustryOrganization",
-        "InactiveIndicator": true,
-        "Description": "Association or industry companies",
-        "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/OrganisationType.1.0.0.xlsx; commit SHA 4ea3d9e3.",
-        "CommitDate": "2022-05-04T16:39:22+02:00"
-      }
-    },
-    {
       "id": "{{NAMESPACE}}:reference-data--OrganisationType:NationalEnterprise",
       "kind": "osdu:wks:reference-data--OrganisationType:1.0.0",
       "acl": {
@@ -370,6 +283,128 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:reference-data--OrganisationType:Proprietorship",
+      "kind": "osdu:wks:reference-data--OrganisationType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Sole Proprietorship",
+        "NameAlias": [
+          {
+            "AliasName": "Proprietorship",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
+          }
+        ],
+        "Code": "Proprietorship",
+        "Description": "A business enterprise with no legal distinction between the owner and the enterprise.",
+        "AttributionAuthority": "PPDM Members",
+        "Source": "Workbook Published/OrganisationType.1.0.0.xlsx; commit SHA 4ea3d9e3.",
+        "CommitDate": "2022-05-04T16:39:22+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--OrganisationType:AcademicInstitution",
+      "kind": "osdu:wks:reference-data--OrganisationType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Academic Institution",
+        "Code": "AcademicInstitution",
+        "InactiveIndicator": true,
+        "Description": "Institution of higher learning.",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook Published/OrganisationType.1.0.0.xlsx; commit SHA 4ea3d9e3.",
+        "CommitDate": "2022-05-04T16:39:22+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--OrganisationType:GovernmentAgency",
+      "kind": "osdu:wks:reference-data--OrganisationType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Government Agency",
+        "Code": "GovernmentAgency",
+        "InactiveIndicator": true,
+        "Description": "An organization performing an official governmental function.",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook Published/OrganisationType.1.0.0.xlsx; commit SHA 4ea3d9e3.",
+        "CommitDate": "2022-05-04T16:39:22+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--OrganisationType:IndustryOrganization",
+      "kind": "osdu:wks:reference-data--OrganisationType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Industry Organization",
+        "Code": "IndustryOrganization",
+        "InactiveIndicator": true,
+        "Description": "Association or industry companies",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook Published/OrganisationType.1.0.0.xlsx; commit SHA 4ea3d9e3.",
+        "CommitDate": "2022-05-04T16:39:22+02:00"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:reference-data--OrganisationType:OrganisationUnit",
       "kind": "osdu:wks:reference-data--OrganisationType:1.0.0",
       "acl": {
@@ -401,41 +436,6 @@
         "InactiveIndicator": true,
         "Description": "Organisational Units may represent departments, divisions, or other groupings of people to perform work (i.e. teams). An Organisational Unit must always belong to another Organisational Unit (with the exception of the Chief Executive org unit).",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/OrganisationType.1.0.0.xlsx; commit SHA 4ea3d9e3.",
-        "CommitDate": "2022-05-04T16:39:22+02:00"
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--OrganisationType:Proprietorship",
-      "kind": "osdu:wks:reference-data--OrganisationType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "Sole Proprietorship",
-        "NameAlias": [
-          {
-            "AliasName": "Proprietorship",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
-            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
-          }
-        ],
-        "Code": "Proprietorship",
-        "Description": "A business enterprise with no legal distinction between the owner and the enterprise.",
-        "AttributionAuthority": "PPDM Members",
         "Source": "Workbook Published/OrganisationType.1.0.0.xlsx; commit SHA 4ea3d9e3.",
         "CommitDate": "2022-05-04T16:39:22+02:00"
       }
