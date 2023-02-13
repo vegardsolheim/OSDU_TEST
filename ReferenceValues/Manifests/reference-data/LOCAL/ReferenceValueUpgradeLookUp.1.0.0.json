@@ -1250,6 +1250,12 @@
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
             }
           ],
+          "osdu:wks:work-product-component--GenericRepresentation:1.1.0": [
+            {
+              "Path": "data.GeoContexts[].GeoTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+            }
+          ],
           "osdu:wks:work-product-component--GeoReferencedImage:1.0.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
@@ -1641,8 +1647,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA 2ead62c2.",
-        "CommitDate": "2023-02-09T08:31:51+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA 0ec2d11d.",
+        "CommitDate": "2023-02-13T17:31:38+00:00"
       }
     },
     {

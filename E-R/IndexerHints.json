@@ -119,6 +119,13 @@
     "TechnicalAssurances[].AcceptableUsage[]": "flattened",
     "TechnicalAssurances[].UnacceptableUsage[]": "flattened"
   },
+  "osdu:wks:AbstractWPCGroupType:1.1.0": {
+    "Artefacts[]": "flattened",
+    "TechnicalAssurances[]": "nested",
+    "TechnicalAssurances[].Reviewers[]": "object",
+    "TechnicalAssurances[].AcceptableUsage[]": "flattened",
+    "TechnicalAssurances[].UnacceptableUsage[]": "flattened"
+  },
   "osdu:wks:AbstractWorkProductComponent:1.0.0": {
     "GeoContexts[]": "nested",
     "LineageAssertions[]": "flattened"
@@ -1968,6 +1975,16 @@
     "data.FacetIDs[]": "object"
   },
   "osdu:wks:work-product-component--GenericRepresentation:1.0.0": {
+    "data.Artefacts[]": "flattened",
+    "data.TechnicalAssurances[]": "nested",
+    "data.TechnicalAssurances[].Reviewers[]": "object",
+    "data.TechnicalAssurances[].AcceptableUsage[]": "flattened",
+    "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened",
+    "data.GeoContexts[]": "nested",
+    "data.LineageAssertions[]": "flattened",
+    "data.IndexableElementCount[]": "object"
+  },
+  "osdu:wks:work-product-component--GenericRepresentation:1.1.0": {
     "data.Artefacts[]": "flattened",
     "data.TechnicalAssurances[]": "nested",
     "data.TechnicalAssurances[].Reviewers[]": "object",

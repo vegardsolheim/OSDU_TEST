@@ -69,6 +69,7 @@ The group of properties shared by all different kinds of representations.
 |-----|-----|-----|-----|-----|
 | Included by | [AbstractGridRepresentation.1.0.0](AbstractGridRepresentation.1.0.0.md) | allOf | one |  |
 | Included by | [GenericRepresentation.1.0.0](../work-product-component/GenericRepresentation.1.0.0.md) | allOf | one |  |
+| Included by | [GenericRepresentation.1.1.0](../work-product-component/GenericRepresentation.1.1.0.md) | allOf | one |  |
 | Included by | [GridConnectionSetRepresentation.1.0.0](../work-product-component/GridConnectionSetRepresentation.1.0.0.md) | allOf | one |  |
 | Included by | [IjkGridNumericalAquiferRepresentation.1.0.0](../work-product-component/IjkGridNumericalAquiferRepresentation.1.0.0.md) | allOf | one |  |
 | Included by | [SealedSurfaceFramework.1.0.0](../work-product-component/SealedSurfaceFramework.1.0.0.md) | allOf | one |  |

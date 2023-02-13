@@ -163,6 +163,7 @@ A specification of the role, which the representation in context plays. For exam
 | Referred to by | [FaultSystem.1.2.0](../work-product-component/FaultSystem.1.2.0.md) | Faults[].Role | many (as array) |  |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericRepresentation.1.0.0](../work-product-component/GenericRepresentation.1.0.0.md) | Role | one |  |
+| Referred to by | [GenericRepresentation.1.1.0](../work-product-component/GenericRepresentation.1.1.0.md) | Role | one |  |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [SeismicFault.1.0.0](../work-product-component/SeismicFault.1.0.0.md) | Role | one |  |

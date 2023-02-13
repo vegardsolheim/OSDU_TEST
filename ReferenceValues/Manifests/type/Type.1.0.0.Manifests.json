@@ -13135,8 +13135,8 @@
         "Name": "GenericRepresentation",
         "Description": "1D or 2D representations of Geologic Objects such as fault sticks, horizon surfaces, etc.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/GenericRepresentation.1.0.0.json",
-        "SchemaKind": "osdu:wks:work-product-component--GenericRepresentation:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/GenericRepresentation.1.1.0.json",
+        "SchemaKind": "osdu:wks:work-product-component--GenericRepresentation:1.1.0",
         "GroupType": "work-product-component",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
