@@ -5,7 +5,7 @@ Please use the arrow keys on your keyboard or the scrollbar below the table to s
 
 There are some interdependencies between different reference value types, which require a specific manifest processing/loading sequence. This sequence is published in &rarr; [IngestionSequence](reference-data/IngestionSequence.json).
 
-**Youngest commit date for all manifests: 2023-02-11T10:06:05+00:00 UTC**
+**Youngest commit date for all manifests: 2023-02-13T15:50:51+00:00 UTC**
 
 |Reference Value Type (Schema Version)|Governance Model|Source Folder|Value Count|Commit SHA|Status|Workbook|Manifest<br>[Sequence No.]|Last Commit Date (UTC)|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -283,7 +283,7 @@ There are some interdependencies between different reference value types, which 
 |WellStatusSummary:1.0.0|LOCAL|Published|12|`ad1bf0bf`|Committed|&rarr; [WellStatusSummary.1.0.0.xlsx](../Published/WellStatusSummary.1.0.0.xlsx)|&rarr; [WellStatusSummary.1.0.0.json](reference-data/LOCAL/WellStatusSummary.1.0.0.json) [264]|<tt>2022&#8209;04&#8209;27T10:05:47</tt>|
 |WellTechnologyApplied:1.0.0|OPEN|Published|6|`ad1bf0bf`|Committed|&rarr; [WellTechnologyApplied.1.0.0.xlsx](../Published/WellTechnologyApplied.1.0.0.xlsx)|&rarr; [WellTechnologyApplied.1.0.0.json](reference-data/OPEN/WellTechnologyApplied.1.0.0.json) [265]|<tt>2022&#8209;09&#8209;22T07:02:27</tt>|
 |WellboreOpeningStateType:1.0.0|OPEN|Published|3|`ad1bf0bf`|Committed|&rarr; [WellboreOpeningStateType.1.0.0.xlsx](../Published/WellboreOpeningStateType.1.0.0.xlsx)|&rarr; [WellboreOpeningStateType.1.0.0.json](reference-data/OPEN/WellboreOpeningStateType.1.0.0.json) [266]|<tt>2022&#8209;09&#8209;14T09:28:34</tt>|
-|WellboreOpeningType:1.0.0|OPEN|Published|6|`435431d9`|Committed|&rarr; [WellboreOpeningType.1.0.0.xlsx](../Published/WellboreOpeningType.1.0.0.xlsx)|&rarr; [WellboreOpeningType.1.0.0.json](reference-data/OPEN/WellboreOpeningType.1.0.0.json) [267]|<tt>2023&#8209;02&#8209;07T08:24:48</tt>|
+|WellboreOpeningType:1.0.0|OPEN|Published|6|`07fec0ef`|Committed|&rarr; [WellboreOpeningType.1.0.0.xlsx](../Published/WellboreOpeningType.1.0.0.xlsx)|&rarr; [WellboreOpeningType.1.0.0.json](reference-data/OPEN/WellboreOpeningType.1.0.0.json) [267]|<tt>2023&#8209;02&#8209;13T15:50:51</tt>|
 |WellboreReason:1.0.0|OPEN|Authoring|14|`e9d9cb25`|Committed|&rarr; [WellboreReason.1.0.0.xlsx](../Authoring/WellboreReason.1.0.0.xlsx)|&rarr; [WellboreReason.1.0.0.json](reference-data/OPEN/WellboreReason.1.0.0.json) [268]|<tt>2023&#8209;01&#8209;27T15:03:19</tt>|
 |WellboreTrajectoryType:1.0.0|OPEN|Published|11|`f79b8194`|Committed|&rarr; [WellboreTrajectoryType.1.0.0.xlsx](../Published/WellboreTrajectoryType.1.0.0.xlsx)<br>&nbsp;&nbsp;&nbsp;&nbsp;&rarr; [PPDM Association URL<br>_(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Well_Profile_Type)<br>&nbsp;&nbsp;&nbsp;&nbsp;&rarr; [PPDM Association URL<br>_(Requires a PPDM member or guest account)_](https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/PPDM/Well_Status_Classification.aspx)|&rarr; [WellboreTrajectoryType.1.0.0.json](reference-data/OPEN/WellboreTrajectoryType.1.0.0.json) [269]|<tt>2022&#8209;12&#8209;21T07:41:03</tt>|
 |WellheadConnection:1.0.0|OPEN|Published|5|`ad1bf0bf`|Committed|&rarr; [WellheadConnection.1.0.0.xlsx](../Published/WellheadConnection.1.0.0.xlsx)|&rarr; [WellheadConnection.1.0.0.json](reference-data/OPEN/WellheadConnection.1.0.0.json) [270]|<tt>2022&#8209;09&#8209;22T07:02:27</tt>|

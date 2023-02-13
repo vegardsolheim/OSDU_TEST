@@ -30,7 +30,7 @@ class "WellboreOpeningType" <<reference-data>>
 package "master-data Entities" as MasterData <<frame>>
 {
 class "WellboreOpening" <<master-data>> {
-WellboreOpeningType
+WellboreOpeningTypeID
 }
 }
 "MasterData" -->  "WellboreOpeningType"

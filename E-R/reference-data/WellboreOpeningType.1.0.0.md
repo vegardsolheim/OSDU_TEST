@@ -5,7 +5,7 @@
 [[_TOC_]]
 
 # WellboreOpeningType [Status: Accepted]
-The type of Opening constructed along a Wellbore depth interval.
+The type of Opening constructed along a Wellbore depth interval to enable flow between the reservoir and production tubing.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--WellboreOpeningType:1.0.0`
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
@@ -135,12 +135,12 @@ The type of Opening constructed along a Wellbore depth interval.
 
 |`id` with prefix `namespace:reference-data--WellboreOpeningType:`|Code|Name|Alias|Description|ID|AttributionAuthority|Source|CommitDate|NameAlias|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|OpenHole|OpenHole|Open Hole|-|Production casing set above the reservoir with no cemented casing set through the reservoir interval. Open Hole completion achieves direct communication with the wellbore wall/reservoir to the production tubing (lower completion)|OpenHole|OSDU|Workbook Published/WellboreOpeningType.1.0.0.xlsx; commit SHA 435431d9.|2023-02-07T08:24:48+00:00|-|
+|OpenHole|OpenHole|Open Hole|-|Where the production casing is set above the reservoir with no cemented casing set through the reservoir interval. Open Hole completion achieves direct communication with the wellbore wall/reservoir to the production tubing (lower completion).|OpenHole|OSDU|Workbook ReferenceValues/Published/WellboreOpeningType.1.0.0.xlsx; commit SHA 07fec0ef.|2023-02-13T15:50:51+00:00|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Barefoot"<br>&nbsp;&nbsp;}<br>]|
 |Perforated|Perforated|Perforated|-|Opening created from explosive perforating through pipe. Perforating is the process of piercing the casing wall and the cement behind it to provide openings through which formation fluids may enter the borehole.|Perforated|OSDU|Workbook Published/WellboreOpeningType.1.0.0.xlsx; commit SHA 435431d9.|2023-02-07T08:24:48+00:00|-|
-|Screen|Screen|Screen|-|Mechanical Opening created from installation of a wire wrap screen along the reservoir interval.|Screen|OSDU|Workbook ReferenceValues/Published/WellboreOpeningType.1.0.0.xlsx; commit SHA 435431d9.|2023-02-07T08:24:48+00:00|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Wire&nbsp;Wrap&nbsp;Screen"<br>&nbsp;&nbsp;},<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"WWS"<br>&nbsp;&nbsp;}<br>]|
-|SlidingSleeve|SlidingSleeve|Sliding Sleeve|-|Mechanical Opening created from installation of a sliding sleeve in the production tubing which can be opened (or closed) by wireline thus creating a flowpath  to surface.|SlidingSleeve|OSDU|Workbook Published/WellboreOpeningType.1.0.0.xlsx; commit SHA 435431d9.|2023-02-07T08:24:48+00:00|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Sliding&nbsp;Side&nbsp;Door"<br>&nbsp;&nbsp;},<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"SSD"<br>&nbsp;&nbsp;}<br>]|
-|Slotted|Slotted|Slotted Liner|-|Mechanical Opening created from installation of slotted liner along the reservoir interval. The slots allow hydraulic communication between the reservoir and the production annulus. This type includes holed or preperforated liner.|Slotted|OSDU|Workbook Published/WellboreOpeningType.1.0.0.xlsx; commit SHA 435431d9.|2023-02-07T08:24:48+00:00|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Preperforated"<br>&nbsp;&nbsp;},<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Holed"<br>&nbsp;&nbsp;}<br>]|
-|TubingPunch|TubingPunch|Tubing Punch|-|Tubing punches enable circulation to be achieved between tubing and annulus without damaging external casing|TubingPunch|OSDU|Workbook Published/WellboreOpeningType.1.0.0.xlsx; commit SHA 435431d9.|2023-02-07T08:24:48+00:00|-|
+|Screen|Screen|Screen|-|Mechanical Opening created from installation of a screen along the reservoir interval.|Screen|OSDU|Workbook ReferenceValues/Published/WellboreOpeningType.1.0.0.xlsx; commit SHA 07fec0ef.|2023-02-13T15:50:51+00:00|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Wire&nbsp;Wrap&nbsp;Screen"<br>&nbsp;&nbsp;},<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"WWS"<br>&nbsp;&nbsp;}<br>]|
+|SlidingSleeve|SlidingSleeve|Sliding Sleeve|-|Mechanical Opening created from installation of a sliding sleeve in the production tubing which can be opened (or closed) thus creating a flowpath  to the surface.|SlidingSleeve|OSDU|Workbook ReferenceValues/Published/WellboreOpeningType.1.0.0.xlsx; commit SHA 07fec0ef.|2023-02-13T15:50:51+00:00|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Sliding&nbsp;Side&nbsp;Door"<br>&nbsp;&nbsp;},<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"SSD"<br>&nbsp;&nbsp;}<br>]|
+|Slotted|Slotted|Slotted Liner|-|Mechanical Opening created from installation of slotted liner along the reservoir interval. The slots allow hydraulic communication between the reservoir and the production tubing. This type includes holed or preperforated liner.|Slotted|OSDU|Workbook ReferenceValues/Published/WellboreOpeningType.1.0.0.xlsx; commit SHA 07fec0ef.|2023-02-13T15:50:51+00:00|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Preperforated"<br>&nbsp;&nbsp;},<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Holed"<br>&nbsp;&nbsp;}<br>]|
+|TubingPunch|TubingPunch|Tubing Punch|-|Tubing punches enable circulation to be achieved between tubing and an annulus open to the reservoir.|TubingPunch|OSDU|Workbook ReferenceValues/Published/WellboreOpeningType.1.0.0.xlsx; commit SHA 07fec0ef.|2023-02-13T15:50:51+00:00|-|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -156,7 +156,7 @@ The type of Opening constructed along a Wellbore depth interval.
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
-| Referred to by | [WellboreOpening.1.1.0](../master-data/WellboreOpening.1.1.0.md) | WellboreOpeningType | one |  |
+| Referred to by | [WellboreOpening.1.1.0](../master-data/WellboreOpening.1.1.0.md) | WellboreOpeningTypeID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

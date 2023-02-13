@@ -2531,7 +2531,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
     &rarr; _OSDU types/schemas:_ [reference-data--WellboreOpeningStateType](../../E-R/reference-data/WellboreOpeningStateType.1.0.0.md)
 <a name="Wellbore-Opening-Type"></a>
 * **Wellbore Opening Type**<br>
-  (OSDU entity type **WellboreOpeningType** in group-type reference-data) Description: _The type of Opening constructed along a Wellbore depth interval._<br>
+  (OSDU entity type **WellboreOpeningType** in group-type reference-data) Description: _The type of Opening constructed along a Wellbore depth interval to enable flow between the reservoir and production tubing._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--WellboreOpeningType](../../E-R/reference-data/WellboreOpeningType.1.0.0.md)
 <a name="Wellbore-Reason"></a>
 * **Wellbore Reason**<br>

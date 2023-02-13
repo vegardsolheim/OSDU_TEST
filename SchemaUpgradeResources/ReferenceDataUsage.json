@@ -27321,7 +27321,7 @@
   "WellboreOpeningType": {
     "osdu:wks:master-data--WellboreOpening:1.1.0": [
       {
-        "Path": "data.WellboreOpeningType",
+        "Path": "data.WellboreOpeningTypeID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
       }
     ]

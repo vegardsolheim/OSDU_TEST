@@ -178,9 +178,9 @@
               "x-osdu-attribution-authority": "OSDU",
               "x-osdu-attribution-revision": "evergreen"
             },
-            "WellboreOpeningType": {
+            "WellboreOpeningTypeID": {
               "type": "string",
-              "title": "Wellbore Opening Type",
+              "title": "Wellbore Opening Type ID",
               "description": "The type of Wellbore Opening created along the wellbore reservoir interval. Note: does not include GravelPack which is placed behind the opening, see IsGravelPack.",
               "x-osdu-existing-standard": "No",
               "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-WellboreOpeningType:[\\w\\-\\.\\:\\%]+:[0-9]*$",

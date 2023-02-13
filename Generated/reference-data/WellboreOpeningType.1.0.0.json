@@ -4,7 +4,7 @@
   "$schema": "http://json-schema.org/draft-07/schema#",
   "x-osdu-schema-source": "osdu:wks:reference-data--WellboreOpeningType:1.0.0",
   "title": "WellboreOpeningType",
-  "description": "The type of Opening constructed along a Wellbore depth interval.",
+  "description": "The type of Opening constructed along a Wellbore depth interval to enable flow between the reservoir and production tubing.",
   "type": "object",
   "properties": {
     "id": {

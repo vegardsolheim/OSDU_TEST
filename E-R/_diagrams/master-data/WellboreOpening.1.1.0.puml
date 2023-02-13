@@ -90,7 +90,7 @@ class "Reference Data Relationships" <<reference-data>> {
 ==
 "data.WellboreOpeningStates[].WellboreOpeningStateTypeID" → WellboreOpeningStateType
 ==
-"data.WellboreOpeningType" → WellboreOpeningType
+"data.WellboreOpeningTypeID" → WellboreOpeningType
 }
 "WellboreOpening" .up.> "Reference Data Relationships"
 abstract "AbstractMaster" <<Abstraction>>

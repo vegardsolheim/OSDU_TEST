@@ -9447,7 +9447,7 @@
       },
       {
         "cardinality": "1",
-        "name": "WellboreOpeningType",
+        "name": "WellboreOpeningTypeID",
         "targetEntity": "WellboreOpeningType",
         "targetGroup": "reference-data",
         "type": "relation"

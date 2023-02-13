@@ -51,12 +51,17 @@
       },
       "data": {
         "Name": "Open Hole",
+        "NameAlias": [
+          {
+            "AliasName": "Barefoot"
+          }
+        ],
         "ID": "OpenHole",
-        "Description": "Production casing set above the reservoir with no cemented casing set through the reservoir interval. Open Hole completion achieves direct communication with the wellbore wall/reservoir to the production tubing (lower completion)",
+        "Description": "Where the production casing is set above the reservoir with no cemented casing set through the reservoir interval. Open Hole completion achieves direct communication with the wellbore wall/reservoir to the production tubing (lower completion).",
         "Code": "OpenHole",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/WellboreOpeningType.1.0.0.xlsx; commit SHA 435431d9.",
-        "CommitDate": "2023-02-07T08:24:48+00:00"
+        "Source": "Workbook ReferenceValues/Published/WellboreOpeningType.1.0.0.xlsx; commit SHA 07fec0ef.",
+        "CommitDate": "2023-02-13T15:50:51+00:00"
       }
     },
     {
@@ -89,11 +94,11 @@
           }
         ],
         "ID": "Slotted",
-        "Description": "Mechanical Opening created from installation of slotted liner along the reservoir interval. The slots allow hydraulic communication between the reservoir and the production annulus. This type includes holed or preperforated liner.",
+        "Description": "Mechanical Opening created from installation of slotted liner along the reservoir interval. The slots allow hydraulic communication between the reservoir and the production tubing. This type includes holed or preperforated liner.",
         "Code": "Slotted",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/WellboreOpeningType.1.0.0.xlsx; commit SHA 435431d9.",
-        "CommitDate": "2023-02-07T08:24:48+00:00"
+        "Source": "Workbook ReferenceValues/Published/WellboreOpeningType.1.0.0.xlsx; commit SHA 07fec0ef.",
+        "CommitDate": "2023-02-13T15:50:51+00:00"
       }
     },
     {
@@ -126,11 +131,11 @@
           }
         ],
         "ID": "SlidingSleeve",
-        "Description": "Mechanical Opening created from installation of a sliding sleeve in the production tubing which can be opened (or closed) by wireline thus creating a flowpath  to surface. ",
+        "Description": "Mechanical Opening created from installation of a sliding sleeve in the production tubing which can be opened (or closed) thus creating a flowpath  to the surface. ",
         "Code": "SlidingSleeve",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/WellboreOpeningType.1.0.0.xlsx; commit SHA 435431d9.",
-        "CommitDate": "2023-02-07T08:24:48+00:00"
+        "Source": "Workbook ReferenceValues/Published/WellboreOpeningType.1.0.0.xlsx; commit SHA 07fec0ef.",
+        "CommitDate": "2023-02-13T15:50:51+00:00"
       }
     },
     {
@@ -155,11 +160,11 @@
       "data": {
         "Name": "Tubing Punch",
         "ID": "TubingPunch",
-        "Description": "Tubing punches enable circulation to be achieved between tubing and annulus without damaging external casing",
+        "Description": "Tubing punches enable circulation to be achieved between tubing and an annulus open to the reservoir.",
         "Code": "TubingPunch",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/WellboreOpeningType.1.0.0.xlsx; commit SHA 435431d9.",
-        "CommitDate": "2023-02-07T08:24:48+00:00"
+        "Source": "Workbook ReferenceValues/Published/WellboreOpeningType.1.0.0.xlsx; commit SHA 07fec0ef.",
+        "CommitDate": "2023-02-13T15:50:51+00:00"
       }
     },
     {
@@ -192,11 +197,11 @@
           }
         ],
         "ID": "Screen",
-        "Description": "Mechanical Opening created from installation of a wire wrap screen along the reservoir interval.",
+        "Description": "Mechanical Opening created from installation of a screen along the reservoir interval.",
         "Code": "Screen",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/WellboreOpeningType.1.0.0.xlsx; commit SHA 435431d9.",
-        "CommitDate": "2023-02-07T08:24:48+00:00"
+        "Source": "Workbook ReferenceValues/Published/WellboreOpeningType.1.0.0.xlsx; commit SHA 07fec0ef.",
+        "CommitDate": "2023-02-13T15:50:51+00:00"
       }
     }
   ]
