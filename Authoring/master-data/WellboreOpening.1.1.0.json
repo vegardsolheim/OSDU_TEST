@@ -1,0 +1,169 @@
+{
+  "x-osdu-review-status": "Accepted",
+  "$id": "https://schema.osdu.opengroup.org/json/master-data/WellboreOpening.1.1.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "WellboreOpening",
+  "description": "A measured depth range within a Wellbore that is constructed to put the Wellbore annulus in contact with one or more stratigraphic zones for the purpose of injection, production or service. WellboreOpening interval ranges are always stratigraphically aligned, regardless of type.",
+  "type": "object",
+  "x-osdu-virtual-properties": {
+    "data.VirtualProperties.DefaultName": {
+      "type": "string",
+      "priority": [
+        {
+          "path": "data.Name"
+        }
+      ]
+    },
+    "data.VirtualProperties.DefaultLocation": {
+      "type": "object",
+      "priority": [
+        {
+          "path": "data.SpatialLocation"
+        }
+      ]
+    }
+  },
+  "allOf": [
+    {
+      "$ref": "../abstract/AbstractMaster.1.1.0.json"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "WellboreID": {
+          "type": "string",
+          "title": "Wellbore",
+          "description": "Business natural key or code of the Wellbore to which this record belongs",
+          "x-osdu-attribution-authority": "OSDU",
+          "x-osdu-attribution-revision": "evergreen",
+          "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Wellbore:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "Name": {
+          "type": "string",
+          "title": "Name",
+          "description": "Name/Label for WellboreOpening i.e. for display on log",
+          "x-osdu-attribution-authority": "OSDU"
+        },
+        "Description": {
+          "type": "string",
+          "title": "Description",
+          "description": "A remark, comment or generic description.",
+          "x-osdu-attribution-authority": "OSDU"
+        },
+        "WellboreOpeningStates": {
+          "type": "array",
+          "title": "Wellbore Opening States",
+          "description": "The history of life cycle states this WellboreOpening has been through.",
+          "x-osdu-indexing": {
+            "type": "nested"
+          },
+          "items": {
+            "type": "object",
+            "title": "WellboreOpeningState",
+            "description": "The life cycle status of a WellboreOpening at some point in time.",
+            "properties": {
+              "EffectiveDateTime": {
+                "type": "string",
+                "title": "Effective Date Time",
+                "description": "The date and time at which the WellboreOpening state becomes effective.",
+                "format": "date-time",
+                "x-osdu-frame-of-reference": "DateTime"
+              },
+              "TerminationDateTime": {
+                "type": "string",
+                "title": "Termination Date Time",
+                "description": "The date and time at which the WellboreOpening state is no longer in effect.",
+                "format": "date-time",
+                "x-osdu-frame-of-reference": "DateTime"
+              },
+              "WellboreOpeningStateTypeID": {
+                "type": "string",
+                "title": "WellboreOpening State Type ID",
+                "description": "WellboreOpening State Type is a set of major phases that are significant to regulators and/or business stakeholders.",
+                "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-WellboreOpeningStateType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+              },
+              "Remark": {
+                "type": "string",
+                "title": "Remark",
+                "description": "A comment or remark attributed to the state."
+              }
+            }
+          }
+        },
+        "VerticalMeasurement": {
+          "$ref": "../abstract/AbstractFacilityVerticalMeasurement.1.0.0.json",
+          "title": "VerticalMeasurement",
+          "description": "The vertical measurement reference for the interval top and base. Either VerticalMeasurement with supplementing type properties or VerticalMeasurementID (an external vertical reference defined in the object VerticalReferenceEntityID) are populated.",
+          "x-osdu-attribution-authority": "OSDU",
+          "x-osdu-attribution-revision": "evergreen"
+        },
+        "WellboreOpeningTypeID": {
+          "type": "string",
+          "title": "Wellbore Opening Type ID",
+          "description": "The type of Wellbore Opening created along the wellbore reservoir interval. Note: does not include GravelPack which is placed behind the opening, see IsGravelPack.",
+          "x-osdu-existing-standard": "No",
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-WellboreOpeningType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "IsGravelPack": {
+          "type": "boolean",
+          "title": "Is Gravel-Pack",
+          "description": "Has the wellbore opening interval been gravel-packed."
+        },
+        "MeasuredDepthTop": {
+          "type": "number",
+          "title": "MeasuredDepthTop",
+          "description": "This is the top MD of the interval (copied from Perf Interval). For the instance of a Packer being set mid-Interval, you'd split into 2 Wellbore Openings w/ the top of the bottom interval being the bottom of the packer. Note that the original Perf Interval would not be changed for this occurrence; instead the Wellbore Opening would be split to reflect this.",
+          "x-osdu-frame-of-reference": "UOM:length",
+          "x-osdu-attribution-authority": "The Open Group",
+          "x-osdu-attribution-publication": "The OSDU Data Platform",
+          "x-osdu-attribution-revision": "Evergreen"
+        },
+        "MeasuredDepthBase": {
+          "type": "number",
+          "title": "MeasuredDepthBase",
+          "description": "This is the bottom MD of the interval (copied from Perf Interval)",
+          "x-osdu-frame-of-reference": "UOM:length",
+          "x-osdu-attribution-authority": "The Open Group",
+          "x-osdu-attribution-publication": "The OSDU Data Platform",
+          "x-osdu-attribution-revision": "Evergreen"
+        },
+        "PerforationIntervalID": {
+          "type": "string",
+          "title": "Associated Perforation Interval ID",
+          "description": "Perf Interval which created the Wellbore Opening \u2014 this would be absent for open hole or slotted liner.",
+          "pattern": "^[\\w\\-\\.]+:master-data\\-\\-PerforationInterval:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "IsolatedIntervalIDs": {
+          "type": "array",
+          "title": "Associated Isolated Interval IDs",
+          "description": "A list of Associated Isolated Interval IDs",
+          "items": {
+            "type": "string",
+            "pattern": "^[\\w\\-\\.]+:master-data\\-\\-IsolatedInterval:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+          }
+        },
+        "ReservoirIDs": {
+          "type": "array",
+          "title": "Reservoir IDs",
+          "description": "The relationships to reservoirs, to which this WellboreOpening connects. In the most common cases this will be a single reservoir. This array can be left empty when the ReservoirSegmentIDs property is populated since each ReservoirSegment will identify a unique Reservoir.",
+          "items": {
+            "type": "string",
+            "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Reservoir:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+          }
+        },
+        "ReservoirSegmentIDs": {
+          "type": "array",
+          "title": "Reservoir Segment IDs",
+          "description": "The relationship to the ReservoirSegments, to which this WellboreOpening connects. ReservoirSegments offer a finer granularity of connection. ReservoirSegmentIDs may stay empty in case of reservoirs not sub-divided into ReservoirSegments.",
+          "items": {
+            "type": "string",
+            "pattern": "^[\\w\\-\\.]+:master-data\\-\\-ReservoirSegment:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+          }
+        }
+      },
+      "required": [
+        "WellboreID"
+      ]
+    }
+  ]
+}

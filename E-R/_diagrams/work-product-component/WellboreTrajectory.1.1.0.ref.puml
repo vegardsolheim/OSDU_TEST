@@ -31,6 +31,7 @@ package "abstract Entities" as Abstract <<frame>>
 {
 abstract "AbstractFacilityVerticalMeasurement" <<abstract>> {
 Coring  →  VerticalMeasurement.WellboreTVDTrajectoryID
+FormationIntegrityTest  →  VerticalMeasurement.WellboreTVDTrajectoryID
 HoleSection  →  VerticalMeasurement.WellboreTVDTrajectoryID
 IsolatedInterval  →  VerticalMeasurement.WellboreTVDTrajectoryID
 PPFGDataset  →  VerticalMeasurement.WellboreTVDTrajectoryID
@@ -72,9 +73,9 @@ class "PlannedLithology" <<work-product-component>> {
 GeologyIntervals[].ReferenceWellboreTrajectoryID
 }
 }
-"Abstract" -->  "WellboreTrajectory" 
-"MasterData" -->  "WellboreTrajectory" 
-"WorkProductComponent" -->  "WellboreTrajectory" 
+"Abstract" -->  "WellboreTrajectory"
+"MasterData" -->  "WellboreTrajectory"
+"WorkProductComponent" -->  "WellboreTrajectory"
 abstract "AbstractWPCGroupType" <<Abstraction>>
 "WellboreTrajectory" -right-|>  "AbstractWPCGroupType"
 }

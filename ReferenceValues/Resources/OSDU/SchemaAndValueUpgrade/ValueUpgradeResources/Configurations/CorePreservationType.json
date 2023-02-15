@@ -1,0 +1,23 @@
+{
+  "{{NAMESPACE}}:reference-data--CorePreservationType:ClingWrapWaxSealed:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--CorePreservationType:ClingWrapAndWaxSeal:"
+  },
+  "{{NAMESPACE}}:reference-data--CorePreservationType:FoamInjected:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--CorePreservationType:FoamInjection:"
+  },
+  "{{NAMESPACE}}:reference-data--CorePreservationType:FoilWrapWaxSealed:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--CorePreservationType:FoilWrapAndWaxSeal:"
+  },
+  "{{NAMESPACE}}:reference-data--CorePreservationType:MineralOil:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--CorePreservationType:MineralOilCoat:"
+  },
+  "{{NAMESPACE}}:reference-data--CorePreservationType:ResinCoated:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--CorePreservationType:ResinCoat:"
+  },
+  "{{NAMESPACE}}:reference-data--CorePreservationType:Standard:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--CorePreservationType:NoPreservation:"
+  },
+  "{{NAMESPACE}}:reference-data--CorePreservationType:WaxSealed:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--CorePreservationType:WaxSeal:"
+  }
+}

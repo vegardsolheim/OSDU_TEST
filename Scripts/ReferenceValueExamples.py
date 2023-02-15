@@ -52,15 +52,26 @@ class ReferenceValueExamples(object):
     @staticmethod
     def __find_manifest_files(path: str) -> list:
         all_files = Utility.find_files(directory_parts=None, root=path, search_expression='*.json')
-        files = ['', '']
+        uqs = ['']
+        ums = ['']
+        others = []
         for file in all_files:
             base_name = os.path.basename(file)
-            if 'UnitQuantity' in base_name and base_name.count('.') == 4:  # e.g. UnitQuantity.1.2.3.json
-                files[0] = file
-            elif 'UnitOfMeasure' in base_name and base_name.count('.') == 4:  # e.g. UnitOfMeasure.3.4.12.json
-                files[1] = file
+            if 'UnitQuantity' in base_name:
+                if base_name.count('.') == 4:  # e.g. UnitQuantity.1.2.3.json
+                    uqs[0] = file
+                else:
+                    uqs.append(file)
+            elif 'UnitOfMeasure' in base_name:
+                if base_name.count('.') == 4:  # e.g. UnitOfMeasure.3.4.12.json
+                    ums[0] = file
+                else:
+                    ums.append(file)
             else:
-                files.append(file)
+                others.append(file)
+        files = uqs  # first UnitQuantity
+        files.extend(ums)  # second UnitOfMeasure
+        files.extend(others)  # add the rest
         return files
 
     @staticmethod
@@ -73,11 +84,7 @@ class ReferenceValueExamples(object):
         if not file:  # if the expected UnitQuantity.i.j.k.json or UnitOfMeasure.i.j.k.json are not found
             return  # give up
         et = os.path.basename(file).split('.')[0]
-        attempt = 0
-        manifest = None
-        while manifest is None and attempt < 5:
-            attempt += 1
-            manifest = Utility.load_json(file)  # this might fail because the file is written by the ManifestGenerator
+        manifest = Utility.load_json(file)  # this might fail because the file is written by the ManifestGenerator
         if manifest and Constants.MANIFEST_REF_DATA in manifest:
             items = manifest.get(Constants.MANIFEST_REF_DATA)
             for item in items:
@@ -103,8 +110,16 @@ class ReferenceValueExamples(object):
             dim = item.get(Constants.SYS_DATA, {}).get('UnitDimension')
             uqs = ReferenceValueExamples.UQ.get(dim, {})
             name = item.get(Constants.SYS_DATA, {}).get('Name', 'Error')
-            if name not in uqs:
-                uqs[name] = item.get(Constants.SYS_DATA, {}).get('BaseForConversion', 'Error')
+            unit_name = item.get(Constants.SYS_DATA, {}).get('BaseForConversion')
+            if name not in uqs and unit_name is not None:
+                uqs[name] = unit_name
+                uqs[code] = unit_name
+                if 'USD' in code:
+                    base_code = code.replace('USD', 'CURRENCY')  # pseudo base UnitQuantity
+                    uqs[base_code] = unit_name  # default to USD currency
+                    base_code = name.replace('USD', 'CURRENCY')  # pseudo base UnitQuantity
+                    uqs[base_code] = unit_name  # default to USD currency
+                    uqs[dim] = unit_name  # default to USD currency
             ReferenceValueExamples.UQ[dim] = uqs
 
     @staticmethod

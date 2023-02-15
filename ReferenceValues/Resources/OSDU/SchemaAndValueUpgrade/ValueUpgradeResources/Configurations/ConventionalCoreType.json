@@ -1,0 +1,8 @@
+{
+  "{{NAMESPACE}}:reference-data--ConventionalCoreType:ConventionalCore:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--ConventionalCoreType:Conventional:"
+  },
+  "{{NAMESPACE}}:reference-data--ConventionalCoreType:DropCore:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--ConventionalCoreType:Piston:"
+  }
+}

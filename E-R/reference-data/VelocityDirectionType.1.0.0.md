@@ -10,6 +10,8 @@ Direction or orientation associated with the velocity model such as vertical, di
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
+* **Superseded by** &rarr; [`osdu:wks:reference-data--VelocityDirectionType:1.0.1`](VelocityDirectionType.1.0.1.md)
+* **Migration Guide (M17)** [`osdu:wks:reference-data--VelocityDirectionType:1.0.0` &rarr; `osdu:wks:reference-data--VelocityDirectionType:1.0.1`](../../Guides/MigrationGuides/M17/VelocityDirectionType.1.0.0.md)
 * Link to &rarr; [Authoring Schema VelocityDirectionType.1.0.0.json](../../Authoring/reference-data/VelocityDirectionType.1.0.0.json)
 * Link to &rarr; [Generated Schema VelocityDirectionType.1.0.0.json](../../Generated/reference-data/VelocityDirectionType.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource VelocityDirectionType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//reference-data/VelocityDirectionType.1.0.0.json)
@@ -116,17 +118,19 @@ Direction or orientation associated with the velocity model such as vertical, di
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for VelocityDirectionType.1.0.0
+# Reference Values for VelocityDirectionType.1.0.1
 
+* **Note:** The example records refer to a newer schema version VelocityDirectionType.1.0.1.
 * Status: Published
 * Governance: OPEN
-* The table below shows all 2 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [VelocityDirectionType](../../ReferenceValues/Manifests/reference-data/OPEN/VelocityDirectionType.1.0.0.json).
+* The table below shows all 3 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [VelocityDirectionType](../../ReferenceValues/Manifests/reference-data/OPEN/VelocityDirectionType.1.0.1.json).
 
-|`id` with prefix `namespace:reference-data--VelocityDirectionType:`|Code|Name|Alias|Description|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|
-|DipAzimuth|DipAzimuth|Dip-Azimuth|-|The velocity follows the Dip-Azimuth direction|Workbook Published/VelocityDirectionType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|Vertical|Vertical|Vertical|-|The velocity follows the vertical direction|Workbook Published/VelocityDirectionType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|`id` with prefix `namespace:reference-data--VelocityDirectionType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|DipAzimuth|DipAzimuth|Dip-Azimuth|-|The velocity follows the Dip-Azimuth direction|OSDU|Workbook ReferenceValues/Published/VelocityDirectionType.1.0.1.xlsx; commit SHA 870a2795.|2023-01-28T09:42:58+00:00|
+|Horizontal|Horizontal|Horizontal|-|The velocity follows the horizontal direction|PPDM Members|Workbook ReferenceValues/Published/VelocityDirectionType.1.0.1.xlsx; commit SHA 870a2795.|2023-01-28T09:42:58+00:00|
+|Vertical|Vertical|Vertical|-|The velocity follows the vertical direction|OSDU|Workbook ReferenceValues/Published/VelocityDirectionType.1.0.1.xlsx; commit SHA 870a2795.|2023-01-28T09:42:58+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

@@ -8,6 +8,77 @@ Changes since: 2022-11-09
 
 # Reference Value Changes
 
+## CoordinateTransformation:1.1.0 (CRS_CT)
+
+The catalog has been updated to:
+
+```text
+IOGP Revision status as per last VersionHistory record:
+  IOGP VersionHistory Code: 315
+  IOGP VersionHistory Name: 10.081
+  IOGP VersionHistory Date: 2023-01-17T00:00:00
+  IOGP VersionHistory URL : https://apps.epsg.org/api/v1/VersionHistory/315
+```
+
+A detailed list of changes can be [found here](ChangesAfter-2022-11-09.md#osduwksreference-data-coordinatetransformation110). 
+
+## CoordinateReferenceSystem:1.1.0 (CRS_CT)
+
+Two BoundProjected coordinate reference systems have been found inadequate due to misaligned extents and removed:
+
+1. Code: `BoundProjected:EPSG::2596_EPSG::1807`, Name: "Pulkovo 1942 * BP-Aze Aioc95 / 3-degree Gauss-Kruger CM
+   63E [2596,1807]"
+2. Code: `BoundProjected:EPSG::2596_EPSG::1808`, Name: "Pulkovo 1942 * BP-Aze Aioc97 / 3-degree Gauss-Kruger CM
+   63E [2596,1808]"
+
+The two CRSs have not been deprecated. If deployed earlier and used, usage is not impacted. New deployments will not
+contain the two CRSs. If operators want to stay à jour with OSDU deployments, the two records need to be removed
+manually.
+
+Since the catalog manifests are updated, the opportunity is used to refresh the definitions with the [January 17, 2023,
+version](https://apps.epsg.org/api/v1/VersionHistory/315) of the EPSG registry. The version is:
+
+```text
+IOGP Revision status as per last VersionHistory record:
+  IOGP VersionHistory Code: 315
+  IOGP VersionHistory Name: 10.081
+  IOGP VersionHistory Date: 2023-01-17T00:00:00
+  IOGP VersionHistory URL : https://apps.epsg.org/api/v1/VersionHistory/315
+```
+A detailed list of changes can be [found here](ChangesAfter-2022-11-09.md#osduwksreference-data-coordinatereferencesystem110). 
+
+[Back to TOC](#TOC)
+
+---
+
+## ConventionalCoreType:1.0.1
+
+ConventionalCoreType is now under PPDM governance (FIXED OSDU governance mode). The schema is patched to carry PPDM's
+description text: _An interval of rock core extracted from the bottom of a wellbore._
+
+### Recommended ConventionalCoreType Values
+
+| `id`                                                           | Name               | Description                                                                                                                                                     | 
+|----------------------------------------------------------------|--------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| partition-id:reference-data--ConventionalCoreType:Conventional | Conventional core  | Standard or routine cylindrical continuous core.                                                                                                                |-|
+| partition-id:reference-data--ConventionalCoreType:FullClosure  | Full closure core  | This coring system for unconsolidated sediments has a special device to close the barrel before the assembly is lifted off the bottom of the hole.              |-|
+| partition-id:reference-data--ConventionalCoreType:Piston       | Piston core        | A heavily weighted core tube is dropped into the seabed; a piston inside the tube creates a vacuum that draws the unconsolidated sediment upward into the tube. |-|
+| partition-id:reference-data--ConventionalCoreType:Pressure     | Pressure core      | The coring system holds the core at the reservoir pressure, thus retaining all fluids in the core.                                                              |-|
+| partition-id:reference-data--ConventionalCoreType:RubberSleeve | Rubber sleeve core | The core barrel has an inner rubber sleeve to aid in recovering unconsolidated or highly fractured rock.                                                        |-|
+| partition-id:reference-data--ConventionalCoreType:Sponge       | Sponge core        | The core barrel has a sponge liner that traps the reservoir oil while allowing gas and water to escape.                                                         |-|
+| partition-id:reference-data--ConventionalCoreType:Unspecified  | Unspecified        | -                                                                                                                                                               |-|
+
+### Deprecated ConventionalCoreType Values
+
+| Deprecated `id`                                                    | Superseded by ìd`                                              | Superseded Name | Description                                                                                                                                                                                                       |
+|--------------------------------------------------------------------|----------------------------------------------------------------|-----------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| partition-id:reference-data--ConventionalCoreType:ConventionalCore | partition-id:reference-data--ConventionalCoreType:Conventional | Conventional    | DEPRECATED: Please use Code="Conventional" with Name="Conventional" instead. Standard or routine cylindrical continuous core, typically cut in 2.375-5.5 inch diameters, and in 6 or 9 metre core barrel lengths. |
+| partition-id:reference-data--ConventionalCoreType:DropCore         | partition-id:reference-data--ConventionalCoreType:Piston       | Piston          | DEPRECATED: Please use Code="Piston" with Name="Piston" instead. Shallow sediment cores typically collected for geo-technical reasons, for example, rig stability or rig leg penetration.                         |
+
+[Back to TOC](#TOC)
+
+---
+
 ## ExternalReferenceValueMapping:1.0.0 (New)
 
 This reference value list only contains examples - not to be taken seriously even as a starting point. The example
@@ -37,6 +108,70 @@ records only explain three ways of usage.
 | partition-id:reference-data--ExternalReferenceValueMapping:EDS.Global.Well                    | EDS.Global.Well                    | Mapping example for an entity type to FacilityType.                                                           |-|
 | partition-id:reference-data--ExternalReferenceValueMapping:EDS.Wellbore.Status.GAS-IDLE       | EDS.Wellbore.Status.GAS-IDLE       | Example for a complex mapping record from one source value to multiple property/value pairs.                  |-|
 
+
+[Back to TOC](#TOC)
+
+---
+
+## FluidContactType:1.0.0
+
+A new FIXED (RESQML informed) reference value list used by [work-product-component--FluidBoundaryInterpretation:1.0.0](../../../E-R/work-product-component/FluidBoundaryInterpretation.1.0.0.md).
+
+| `id`                                                           | Name               | Description                                 |
+|----------------------------------------------------------------|--------------------|---------------------------------------------|
+| partition-id:reference-data--FluidContactType:FreeWaterContact | Free Water Contact | Water, lower level.                         |-|
+| partition-id:reference-data--FluidContactType:GasOilContact    | Gas Oil Contact    | The separation level between gas and oil.   |-|
+| partition-id:reference-data--FluidContactType:GasWaterContact  | Gas Water Contact  | The separation level between water and gas. |-|
+| partition-id:reference-data--FluidContactType:Seal             | Seal               | The sealing level.                          |-|
+| partition-id:reference-data--FluidContactType:WaterOilContact  | Water Oil Contact  | The separation level between water and oil. |-|
+
+[Back to TOC](#TOC)
+
+---
+
+## FormationIntegrityTest
+
+The new work-product-component--FormationIntegrityTest comes with 5 new reference-data types and associated
+catalog/manifests:
+
+###  FormationIntegritySurfacePressureDataSource:1.0.0
+
+* [FormationIntegritySurfacePressureDataSource](../../../E-R/reference-data/FormationIntegritySurfacePressureDataSource.1.0.0.md) &mdash; _The measurement source for Formation Integrity Surface Pressure readings._
+* [Manifest](../../Manifests/reference-data/OPEN/FormationIntegrityPressureDataSource.1.0.0.json)
+
+### FormationIntegrityTestResult:1.0.0 
+
+* [FormationIntegrityTestResult:1.0.0](../../../E-R/reference-data/FormationIntegrityTestResult.1.0.0.md) &mdash; _The set of outcome types from a completed Formation Integrity Test._
+* [Manifest](../../Manifests/reference-data/OPEN/FormationIntegrityTestResult.1.0.0.json)
+
+### FormationIntegrityTestType:1.0.0
+
+* [FormationIntegrityTestType:1.0.0](../../../E-R/reference-data/FormationIntegrityTestType.1.0.0.md) &mdash; _The list of different types of Formation Integrity Tests that can be performed._
+* [Manifest](../../Manifests/reference-data/OPEN/FormationIntegrityTestType.1.0.0.json)
+
+### FormationPressureTestType:1.0.0
+
+* [FormationPressureTestType:1.0.0](../../../E-R/reference-data/FormationPressureTestType.1.0.0.md) &mdash; _FIT, LOT, XLOT etc. Proposed reference values: Formation Integrity Test, Leak Off Test, Extended Leak Off Test
+* [Manifest](../../Manifests/reference-data/OPEN/FormationPressureTestType.1.0.0.json)
+
+
+### MudBaseType:1.0.0
+
+* [MudBaseType:1.0.0](../../../E-R/reference-data/MudBaseType.1.0.0.md) &mdash; _The base fluid type of the Mud/Drilling Fluid in well at time of the Formation Integrity test._
+* [Manifest](../../Manifests/reference-data/OPEN/MudBaseType.1.0.0.json)
+
+
+[Back to TOC](#TOC)
+
+---
+
+## ImageLightingCondition:1.0.0
+
+A new LOCAL [reference list](../../../E-R/reference-data/ImageLightingCondition.1.0.0.md) in conjunction with 
+[RockImage](../../../E-R/work-product-component/RockImage.1.0.0.md).
+"The type of lighting conditions captured in the image."
+
+The Manifest is located [here](../../Manifests/reference-data/LOCAL/ImageLightingCondition.1.0.0.json).
 
 [Back to TOC](#TOC)
 
@@ -84,6 +219,18 @@ The description for code Regular2DGrid is corrected:
 
 ---
 
+## RockImageType:1.0.0
+
+A new OPEN [reference list](../../../E-R/reference-data/RockImageType.1.0.0.md) in conjunction with
+[RockImage](../../../E-R/work-product-component/RockImage.1.0.0.md). "The type of image taken
+of a rock sample. For example a photograph or CT image."
+
+The Manifest is located [here](../../Manifests/reference-data/OPEN/RockImageType.1.0.0.json).
+
+[Back to TOC](#TOC)
+
+---
+
 ## StratigraphicRoleType
 
 The reference value list was extended by one new code `Sequencestratigraphic`, see 
@@ -98,6 +245,35 @@ The reference value list was extended by one new code `Sequencestratigraphic`, s
 | partition-id:reference-data--StratigraphicRoleType:Magnetostratigraphic  | Magnetostratigraphic  | Organizations unified by similar magnetic characteristics which allow it to be differentiated from adjacent rock bodies                                                                                                                                                         | Unchanged |
 | partition-id:reference-data--StratigraphicRoleType:Seismicstratigraphic  | Seismicstratigraphic  | Organizations unified by similar seismic characteristics which allow it to be differentiated from adjacent rock bodies                                                                                                                                                          | Unchanged |
 | partition-id:reference-data--StratigraphicRoleType:Sequencestratigraphic | Sequencestratigraphic | Organizations that contain repetitive, genetically related strata that are bounded by key stratigraphic surfaces. These key surfaces can be surfaces of erosion or non-deposition (or their correlative conformities), Maximum Flooding Surfaces or Maximum Regressive Surfaces | **New**   |
+
+[Back to TOC](#TOC)
+
+---
+
+## VelocityAnalysisMethod:1.0.1
+
+This reference value list is now governed by PPDM (OPEN governance). The reference list's description has been patched 
+to: _The process of selecting the optimal wave speed (velocity) to stack or migrate seismic traces._
+
+### Recommended VelocityAnalysisMethod Values
+
+| `id`                                                                       | Name                    | Description                                                                                                                                                                                                                                                                                                                                            | 
+|----------------------------------------------------------------------------|-------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| partition-id:reference-data--VelocityAnalysisMethod:DiffractionTomography  | Diffraction tomography  | Velocity obtained by calculations assuming least-time travel paths according to Fermat’s principle rather than Snell’s law bending at cell boundaries.                                                                                                                                                                                                 | -           |
+| partition-id:reference-data--VelocityAnalysisMethod:FullWaveformInversion  | Full waveform inversion | Method involves iteratively minimising the difference between data that was acquired in a seismic survey and synthetic data that is generated from a wave simulator with an estimated (velocity) model of the subsurface.                                                                                                                              | -           |
+| partition-id:reference-data--VelocityAnalysisMethod:LayerBasedTomography   | Layer-based tomography  | Method divides the earth into layers, allowing for lateral variation of velocity within the layers, instead of subdivision into cells. Tomographic methods include the algebraic reconstruction technique (ART), the simultaneous reconstruction technique (SIRT), and Gauss Seidel methods (q.v.). See Ivansson (1986) and Lo and Inderwiesen (1994). | -           |
+| partition-id:reference-data--VelocityAnalysisMethod:NormalMoveout          | Normal moveout          | A method to adjust reflection arrival times to correct for the geophone-source distance (offset) using a NMO (Normal Moveout) constant velocity.                                                                                                                                                                                                       | -           |
+| partition-id:reference-data--VelocityAnalysisMethod:ReflectionTomography   | Reflection tomography   | A method for finding the velocity and/or reflectivity distribution from observations of reflection events at various locations and source-receiver offsets.                                                                                                                                                                                            | -           |
+| partition-id:reference-data--VelocityAnalysisMethod:Refraction             | Refraction              | Method using seismic refraction in order to obtain velocities of layers                                                                                                                                                                                                                                                                                | -           |
+| partition-id:reference-data--VelocityAnalysisMethod:Tomography             | Tomography              | The velocity distribution model divides the space into cells and then computes line integrals along ray paths through the cells.                                                                                                                                                                                                                       | -           |
+| partition-id:reference-data--VelocityAnalysisMethod:TransmissionTomography | Transmission tomography | Velocity obtained via borehole-to-borehole, surface-to-borehole, or surface-to-surface observations                                                                                                                                                                                                                                                    | -           |
+
+
+### Deprecated VelocityAnalysisMethod Value
+
+| Deprecated `id`                                         | Superseded by ìd`                                                 | Superseded Name | Description                                                                                                                                          |
+|---------------------------------------------------------|-------------------------------------------------------------------|-----------------|------------------------------------------------------------------------------------------------------------------------------------------------------|
+| partition-id:reference-data--VelocityAnalysisMethod:NMO | partition-id:reference-data--VelocityAnalysisMethod:NormalMoveout | NormalMoveout   | DEPRECATED: Please use Code="NormalMoveout" with Name="NormalMoveout" instead. Indicates that the velocity analysis method uses NMO (Normal Moveout) |
 
 [Back to TOC](#TOC)
 
@@ -312,6 +488,37 @@ sorted alphabetically.
 | partition-id:reference-data--UnitOfMeasure:USD                                    | USD                                                               | US Dollar                                                               |-|
 
 
+
 [Back to TOC](#TOC)
 
 ---
+
+## WellboreReason:1.0.0
+
+A new reference value list is added for [master-data--Wellbore:1.3.0](../../../E-R/master-data/Wellbore.1.3.0.md). The
+list is submitted to PPDM for adoption and later governance. The values may therefore be subject to change and later
+deprecation/supersession.
+
+| `id`                                                            | Name                  | Description                                                                              |
+|-----------------------------------------------------------------|-----------------------|------------------------------------------------------------------------------------------|
+| partition-id:reference-data--WellboreReason:AccidentalSidetrack | Accidental Sidetrack  | Wellbore was accidentally drilled from parent wellbore - unintentional sidetrack         |-|
+| partition-id:reference-data--WellboreReason:CollisionRisk       | Collision Risk        | Wellbore drilled to address anti-collision risk of previous wellbore                     |-|
+| partition-id:reference-data--WellboreReason:DeviationControl    | Deviation Control     | Wellbore constructed to resolve wellbore trajectory problem e.g. off plan                |-|
+| partition-id:reference-data--WellboreReason:HoleCondition       | Hole Condition        | Wellbore constructed due to hole condition issues in previous wellbore                   |-|
+| partition-id:reference-data--WellboreReason:LocatorHole         | Locator Hole          | Wellbore drilled as subsurface locator                                                   |-|
+| partition-id:reference-data--WellboreReason:LostHole            | Lost Hole             | Wellbore was abandoned e.g. bypassed                                                     |-|
+| partition-id:reference-data--WellboreReason:MainWellbore        | Main Wellbore         | Initial Wellbore planned for the Well                                                    |-|
+| partition-id:reference-data--WellboreReason:NewGeologicalTarget | New Geological Target | Wellbore constructed to drill to changed/new subsurface target location                  |-|
+| partition-id:reference-data--WellboreReason:NewLateralLeg       | New Lateral Leg       | Wellbore constructed as a leg in a multi-lateral well                                    |-|
+| partition-id:reference-data--WellboreReason:PilotHole           | Pilot Hole            | Wellbore drilled as a small diameter pilot hole                                          |-|
+| partition-id:reference-data--WellboreReason:ProgramChange       | Program Changes       | Wellbore constructed due to change in well programme                                     |-|
+| partition-id:reference-data--WellboreReason:ReSpudded           | Re-spudded            | Initial wellbore for re-spudded well e.g. previous well lost due to surface hole problem |-|
+| partition-id:reference-data--WellboreReason:SidetrackDueToFish  | Sidetrack due to Fish | Wellbore drilled due to previous wellbore being lost due to equipment left in hole.      |-|
+| partition-id:reference-data--WellboreReason:Unspecified         | Unspecified           | Reason for Wellbore not known                                                            |-|
+
+
+[Back to TOC](#TOC)
+
+---
+
+[Back to Milestone Overview](../README.md)

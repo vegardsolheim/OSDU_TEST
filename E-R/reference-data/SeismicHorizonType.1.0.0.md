@@ -10,6 +10,8 @@ Position on waveform where horizon is picked such as Peak (pk), Trough (tr), Plu
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
+* **Superseded by** &rarr; [`osdu:wks:reference-data--SeismicHorizonType:1.0.1`](SeismicHorizonType.1.0.1.md)
+* **Migration Guide (M17)** [`osdu:wks:reference-data--SeismicHorizonType:1.0.0` &rarr; `osdu:wks:reference-data--SeismicHorizonType:1.0.1`](../../Guides/MigrationGuides/M17/SeismicHorizonType.1.0.0.md)
 * Link to &rarr; [Authoring Schema SeismicHorizonType.1.0.0.json](../../Authoring/reference-data/SeismicHorizonType.1.0.0.json)
 * Link to &rarr; [Generated Schema SeismicHorizonType.1.0.0.json](../../Generated/reference-data/SeismicHorizonType.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource SeismicHorizonType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//reference-data/SeismicHorizonType.1.0.0.json)
@@ -116,20 +118,22 @@ Position on waveform where horizon is picked such as Peak (pk), Trough (tr), Plu
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for SeismicHorizonType.1.0.0
+# Reference Values for SeismicHorizonType.1.0.1
 
+* **Note:** The example records refer to a newer schema version SeismicHorizonType.1.0.1.
 * Status: Published
 * Governance: OPEN
-* The table below shows all 5 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [SeismicHorizonType](../../ReferenceValues/Manifests/reference-data/OPEN/SeismicHorizonType.1.0.0.json).
+* The table below shows all 6 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [SeismicHorizonType](../../ReferenceValues/Manifests/reference-data/OPEN/SeismicHorizonType.1.0.1.json).
 
-|`id` with prefix `namespace:reference-data--SeismicHorizonType:`|Code|Name|Alias|Description|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|
-|Env|Env|Envelope|-|Picked on peak of energy envelope.|Workbook Published/SeismicHorizonType.1.0.0.xlsx; commit SHA d1d02436.|2021-02-10T09:05:03+01:00|
-|Peak|Peak|Peak|-|Picked on local maximum.|Workbook Published/SeismicHorizonType.1.0.0.xlsx; commit SHA d1d02436.|2021-02-10T09:05:03+01:00|
-|Trough|Trough|Trough|-|Picked on local minimum.|Workbook Published/SeismicHorizonType.1.0.0.xlsx; commit SHA d1d02436.|2021-02-10T09:05:03+01:00|
-|ZeroDown|ZeroDown|Plus to Minus Zero Crossing|-|Picked on zero crossing, high to low.|Workbook Published/SeismicHorizonType.1.0.0.xlsx; commit SHA d1d02436.|2021-02-10T09:05:03+01:00|
-|ZeroUp|ZeroUp|Minus to Plus Zero Crossing|-|Picked on zero crossing, low to high.|Workbook Published/SeismicHorizonType.1.0.0.xlsx; commit SHA d1d02436.|2021-02-10T09:05:03+01:00|
+|`id` with prefix `namespace:reference-data--SeismicHorizonType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|NameAlias|InactiveIndicator|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|Envelope|Envelope|Envelope|-|Picked on peak of energy envelope.|OSDU|Workbook ReferenceValues/Published/SeismicHorizonType.1.0.1.xlsx; commit SHA 2ead62c2.|2023-02-09T08:31:51+00:00|-|-|
+|Env|~~Env~~|~~Envelope~~|~~-~~|~~DEPRECATED: Please use Code=&quot;Envelope&quot; with Name=&quot;Envelope&quot; instead. Picked on peak of energy envelope.~~|~~OSDU~~|~~Workbook ReferenceValues/Published/SeismicHorizonType.1.0.1.xlsx; commit SHA 2ead62c2.~~|~~2023-02-09T08:31:51+00:00~~|~~-~~|~~True~~|
+|Peak|Peak|Peak|-|Picked on local maximum.|OSDU|Workbook ReferenceValues/Published/SeismicHorizonType.1.0.1.xlsx; commit SHA 2ead62c2.|2023-02-09T08:31:51+00:00|-|-|
+|Trough|Trough|Trough|-|Picked on local minimum.|OSDU|Workbook ReferenceValues/Published/SeismicHorizonType.1.0.1.xlsx; commit SHA 2ead62c2.|2023-02-09T08:31:51+00:00|-|-|
+|ZeroDown|ZeroDown|Minus to Plus Zero Crossing|-|Picked on zero crossing, low to high.|PPDM Members|Workbook ReferenceValues/Published/SeismicHorizonType.1.0.1.xlsx; commit SHA 2ead62c2.|2023-02-09T08:31:51+00:00|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Zero&nbsp;down",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:ShortName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|-|
+|ZeroUp|ZeroUp|Plus to Minus Zero Crossing|-|Picked on zero crossing, high to low.|PPDM Members|Workbook ReferenceValues/Published/SeismicHorizonType.1.0.1.xlsx; commit SHA 2ead62c2.|2023-02-09T08:31:51+00:00|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Zero&nbsp;up",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:ShortName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|-|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

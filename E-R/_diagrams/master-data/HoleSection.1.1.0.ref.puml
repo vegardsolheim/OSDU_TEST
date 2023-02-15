@@ -51,7 +51,14 @@ class "WellboreArchitecture" <<master-data>> {
 HoleSectionIDs[]
 }
 }
-"MasterData" -->  "HoleSection" 
+package "work-product-component Entities" as WorkProductComponent <<frame>>
+{
+class "FormationIntegrityTest" <<work-product-component>> {
+HoleSectionID
+}
+}
+"MasterData" -->  "HoleSection"
+"WorkProductComponent" -->  "HoleSection"
 abstract "AbstractMaster" <<Abstraction>>
 "HoleSection" -right-|>  "AbstractMaster"
 }

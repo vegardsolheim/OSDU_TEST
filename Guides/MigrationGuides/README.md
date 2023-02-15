@@ -11,6 +11,7 @@ This section presents schema migration guides per OSDU milestone release.
 * [Milestone 14](M14/README.md)
 * [Milestone 15](M15/README.md)
 * [Milestone 16](M16/README.md)
+* [Milestone 17](M17/README.md)
 
 # Links
 

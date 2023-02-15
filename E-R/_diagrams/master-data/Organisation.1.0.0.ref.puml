@@ -211,12 +211,17 @@ FacilityStateType  →  NameAlias[].DefinitionOrganisationID
 FacilityType  →  NameAlias[].DefinitionOrganisationID
 FaultThrowType  →  NameAlias[].DefinitionOrganisationID
 FeatureType  →  NameAlias[].DefinitionOrganisationID
+FluidContactType  →  NameAlias[].DefinitionOrganisationID
 FluidPhaseType  →  NameAlias[].DefinitionOrganisationID
 FluidPropertyFacetName  →  NameAlias[].DefinitionOrganisationID
 FluidPropertyName  →  NameAlias[].DefinitionOrganisationID
 FluidRheologicalModelType  →  NameAlias[].DefinitionOrganisationID
 FluidRole  →  NameAlias[].DefinitionOrganisationID
 FluidType  →  NameAlias[].DefinitionOrganisationID
+FormationIntegrityPressureDataSource  →  NameAlias[].DefinitionOrganisationID
+FormationIntegritySurfacePressureDataSource  →  NameAlias[].DefinitionOrganisationID
+FormationIntegrityTestResult  →  NameAlias[].DefinitionOrganisationID
+FormationIntegrityTestType  →  NameAlias[].DefinitionOrganisationID
 FormationPressureTestType  →  NameAlias[].DefinitionOrganisationID
 GasReadingType  →  NameAlias[].DefinitionOrganisationID
 GeoPoliticalEntityType  →  NameAlias[].DefinitionOrganisationID
@@ -229,6 +234,7 @@ GrainSizeClassification  →  NameAlias[].DefinitionOrganisationID
 GrainSizeClassificationScheme  →  NameAlias[].DefinitionOrganisationID
 HeaderKeyName  →  NameAlias[].DefinitionOrganisationID
 IjkCellFace  →  NameAlias[].DefinitionOrganisationID
+ImageLightingCondition  →  NameAlias[].DefinitionOrganisationID
 InSARApplication  →  NameAlias[].DefinitionOrganisationID
 InSARFrequencyBand  →  NameAlias[].DefinitionOrganisationID
 InSARImageMode  →  NameAlias[].DefinitionOrganisationID
@@ -253,6 +259,7 @@ LogCurveType  →  NameAlias[].DefinitionOrganisationID
 LogType  →  NameAlias[].DefinitionOrganisationID
 MarkerPropertyType  →  NameAlias[].DefinitionOrganisationID
 MarkerType  →  NameAlias[].DefinitionOrganisationID
+MudBaseType  →  NameAlias[].DefinitionOrganisationID
 MudClass  →  NameAlias[].DefinitionOrganisationID
 OAuth2FlowType  →  NameAlias[].DefinitionOrganisationID
 OSDUJsonExtensions  →  NameAlias[].DefinitionOrganisationID
@@ -325,6 +332,7 @@ RiskHierarchyLevel  →  NameAlias[].DefinitionOrganisationID
 RiskResponseStatus  →  NameAlias[].DefinitionOrganisationID
 RiskSubCategory  →  NameAlias[].DefinitionOrganisationID
 RiskType  →  NameAlias[].DefinitionOrganisationID
+RockImageType  →  NameAlias[].DefinitionOrganisationID
 RockSampleAnalysisType  →  NameAlias[].DefinitionOrganisationID
 RockSampleType  →  NameAlias[].DefinitionOrganisationID
 SEGY-HeaderMappingTemplate  →  NameAlias[].DefinitionOrganisationID
@@ -410,6 +418,8 @@ WellSiteProductType  →  NameAlias[].DefinitionOrganisationID
 WellStatusSummary  →  NameAlias[].DefinitionOrganisationID
 WellTechnologyApplied  →  NameAlias[].DefinitionOrganisationID
 WellboreOpeningStateType  →  NameAlias[].DefinitionOrganisationID
+WellboreOpeningType  →  NameAlias[].DefinitionOrganisationID
+WellboreReason  →  NameAlias[].DefinitionOrganisationID
 WellboreTrajectoryType  →  NameAlias[].DefinitionOrganisationID
 WellheadConnection  →  NameAlias[].DefinitionOrganisationID
 WordFormatType  →  NameAlias[].DefinitionOrganisationID
@@ -432,6 +442,8 @@ Document  →  TechnicalAssurances[].Reviewers[].OrganisationID
 EarthModelInterpretation  →  TechnicalAssurances[].Reviewers[].OrganisationID
 FaultInterpretation  →  TechnicalAssurances[].Reviewers[].OrganisationID
 FaultSystem  →  TechnicalAssurances[].Reviewers[].OrganisationID
+FluidBoundaryInterpretation  →  TechnicalAssurances[].Reviewers[].OrganisationID
+FormationIntegrityTest  →  TechnicalAssurances[].Reviewers[].OrganisationID
 GenericImage  →  TechnicalAssurances[].Reviewers[].OrganisationID
 GenericProperty  →  TechnicalAssurances[].Reviewers[].OrganisationID
 GenericRepresentation  →  TechnicalAssurances[].Reviewers[].OrganisationID
@@ -456,8 +468,10 @@ ProcessedInSAR  →  TechnicalAssurances[].Reviewers[].OrganisationID
 ReservoirCompartmentInterpretation  →  TechnicalAssurances[].Reviewers[].OrganisationID
 RockFluidOrganizationInterpretation  →  TechnicalAssurances[].Reviewers[].OrganisationID
 RockFluidUnitInterpretation  →  TechnicalAssurances[].Reviewers[].OrganisationID
+RockImage  →  TechnicalAssurances[].Reviewers[].OrganisationID
 RockSampleAnalysis  →  TechnicalAssurances[].Reviewers[].OrganisationID
 SealedSurfaceFramework  →  TechnicalAssurances[].Reviewers[].OrganisationID
+SealedVolumeFramework  →  TechnicalAssurances[].Reviewers[].OrganisationID
 SeismicBinGrid  →  TechnicalAssurances[].Reviewers[].OrganisationID
 SeismicFault  →  TechnicalAssurances[].Reviewers[].OrganisationID
 SeismicHorizon  →  TechnicalAssurances[].Reviewers[].OrganisationID
@@ -545,6 +559,9 @@ ServiceCompanyID
 class "ProcessedInSAR" <<work-product-component>> {
 ServiceCompanyID
 }
+class "RockImage" <<work-product-component>> {
+ServiceCompanyID
+}
 class "RockSampleAnalysis" <<work-product-component>> {
 AnalysisOrganisationID
 }
@@ -561,9 +578,9 @@ CompanyID
 ServiceCompanyID
 }
 }
-"Abstract" -->  "Organisation" 
-"MasterData" -->  "Organisation" 
-"WorkProductComponent" -->  "Organisation" 
+"Abstract" -->  "Organisation"
+"MasterData" -->  "Organisation"
+"WorkProductComponent" -->  "Organisation"
 abstract "AbstractMaster" <<Abstraction>>
 "Organisation" -right-|>  "AbstractMaster"
 }

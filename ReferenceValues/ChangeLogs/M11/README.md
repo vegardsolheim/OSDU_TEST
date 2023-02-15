@@ -102,3 +102,7 @@ The removed manifests did not appear in the overview report [README.md](../../Ma
 In addition, an unused workbook `Validation.1.0.0.xlsx` located in `/Published/Validation.1.0.0.xlsx` was deleted.
 
 [Back to TOC](#TOC)
+
+---
+
+[Back to Milestone Overview](../README.md)

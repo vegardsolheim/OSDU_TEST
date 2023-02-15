@@ -2121,8 +2121,8 @@
         "Name": "WellActivity",
         "Description": "A Well Activity is a operation performed on a well to accomplish a predetermined objective. This may be as short as a few hours in duration, or may last several days, weeks or even months. It will have one or more associated daily Operations Reports, and may have other associated data as well.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/WellActivity.1.0.0.json",
-        "SchemaKind": "osdu:wks:master-data--WellActivity:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/WellActivity.1.1.0.json",
+        "SchemaKind": "osdu:wks:master-data--WellActivity:1.1.0",
         "GroupType": "master-data",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -2290,8 +2290,8 @@
         "Name": "Wellbore",
         "Description": "A hole in the ground extending from a point at the earth's surface to the maximum point of penetration.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/Wellbore.1.2.0.json",
-        "SchemaKind": "osdu:wks:master-data--Wellbore:1.2.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/Wellbore.1.3.0.json",
+        "SchemaKind": "osdu:wks:master-data--Wellbore:1.3.0",
         "GroupType": "master-data",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -2354,8 +2354,8 @@
         "Name": "WellboreOpening",
         "Description": "A measured depth range within a Wellbore that is constructed to put the Wellbore annulus in contact with one or more stratigraphic zones for the purpose of injection, production or service. WellboreOpening interval ranges are always stratigraphically aligned, regardless of type.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/WellboreOpening.1.0.0.json",
-        "SchemaKind": "osdu:wks:master-data--WellboreOpening:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/WellboreOpening.1.1.0.json",
+        "SchemaKind": "osdu:wks:master-data--WellboreOpening:1.1.0",
         "GroupType": "master-data",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -3748,10 +3748,10 @@
       },
       "data": {
         "Name": "ConventionalCoreType",
-        "Description": "A reference value type for Conventional Cores.",
+        "Description": "An interval of rock core extracted from the bottom of a wellbore.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/ConventionalCoreType.1.0.0.json",
-        "SchemaKind": "osdu:wks:reference-data--ConventionalCoreType:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/ConventionalCoreType.1.0.1.json",
+        "SchemaKind": "osdu:wks:reference-data--ConventionalCoreType:1.0.1",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
@@ -3859,14 +3859,14 @@
       },
       "data": {
         "Name": "CorePreservationType",
-        "Description": "The core preservation classification type, such as Wax-sealed, Resin-coated, Cling-wrap, etc.",
+        "Description": "The technique to preserve or stabilize the core sample on removal from the core barrel or at the time of sample extraction.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/CorePreservationType.1.0.0.json",
-        "SchemaKind": "osdu:wks:reference-data--CorePreservationType:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/CorePreservationType.1.0.1.json",
+        "SchemaKind": "osdu:wks:reference-data--CorePreservationType:1.0.1",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
-          "OSDU"
+          "PPDM"
         ],
         "NaturalKeys": [
           "data.Code",
@@ -4878,6 +4878,43 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:type--Type:FluidContactType",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "FluidContactType",
+        "Description": "Describes the kind of contact of this boundary.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/FluidContactType.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--FluidContactType:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "FIXED"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:type--Type:FluidPhaseType",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {
@@ -5098,6 +5135,154 @@
           "data.Name"
         ],
         "GovernanceModel": "FIXED"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:FormationIntegrityPressureDataSource",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "FormationIntegrityPressureDataSource",
+        "Description": "The data source location of the measured values acquired during a Formation Integrity Test.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/FormationIntegrityPressureDataSource.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--FormationIntegrityPressureDataSource:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:FormationIntegritySurfacePressureDataSource",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "FormationIntegritySurfacePressureDataSource",
+        "Description": "The measurement source for Formation Integrity Surface Pressure readings.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/FormationIntegritySurfacePressureDataSource.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--FormationIntegritySurfacePressureDataSource:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:FormationIntegrityTestResult",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "FormationIntegrityTestResult",
+        "Description": "The set of outcome types from a completed Formation Integrity Test.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/FormationIntegrityTestResult.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--FormationIntegrityTestResult:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:FormationIntegrityTestType",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "FormationIntegrityTestType",
+        "Description": "The list of different types of Formation Integrity Tests that can be performed.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/FormationIntegrityTestType.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--FormationIntegrityTestType:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
       }
     },
     {
@@ -5543,6 +5728,43 @@
           "data.Name"
         ],
         "GovernanceModel": "FIXED"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:ImageLightingCondition",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "ImageLightingCondition",
+        "Description": "The type of lighting conditions captured in the image.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/ImageLightingCondition.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--ImageLightingCondition:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "LOCAL"
       }
     },
     {
@@ -6460,6 +6682,43 @@
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/MaterialType.1.0.0.json",
         "SchemaKind": "osdu:wks:reference-data--MaterialType:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:MudBaseType",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "MudBaseType",
+        "Description": "The base fluid type of the Mud/Drilling Fluid in well at time of the Formation Integrity test.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/MudBaseType.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--MudBaseType:1.0.0",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
@@ -9137,6 +9396,43 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:type--Type:RockImageType",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "RockImageType",
+        "Description": "The type of image taken of a rock sample. For example a photograph or CT image",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/RockImageType.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--RockImageType:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:type--Type:RockSampleAnalysisType",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {
@@ -9786,14 +10082,14 @@
       },
       "data": {
         "Name": "SeismicFaultType",
-        "Description": "Geological type of fault geometry, such as Thrust (thr), Reverse (rev), Normal(norm), Strike-slip.",
+        "Description": "The geological type of fault that creates a seismic reflection.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/SeismicFaultType.1.0.0.json",
-        "SchemaKind": "osdu:wks:reference-data--SeismicFaultType:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/SeismicFaultType.1.0.1.json",
+        "SchemaKind": "osdu:wks:reference-data--SeismicFaultType:1.0.1",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
-          "OSDU"
+          "PPDM"
         ],
         "NaturalKeys": [
           "data.Code",
@@ -9934,10 +10230,10 @@
       },
       "data": {
         "Name": "SeismicHorizonType",
-        "Description": "Position on waveform where horizon is picked such as Peak (pk), Trough (tr), Plus to Minus Zero Crossing, Minus to Plus Zero Crossing, Envelope (env).",
+        "Description": "The position on a seismic waveform where a reflection horizon is picked.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/SeismicHorizonType.1.0.0.json",
-        "SchemaKind": "osdu:wks:reference-data--SeismicHorizonType:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/SeismicHorizonType.1.0.1.json",
+        "SchemaKind": "osdu:wks:reference-data--SeismicHorizonType:1.0.1",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
@@ -10415,14 +10711,14 @@
       },
       "data": {
         "Name": "SidewallCoreType",
-        "Description": "A reference value type for Sidewall Cores.",
+        "Description": "A type of sidewall core based on the method of collection.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/SidewallCoreType.1.0.0.json",
-        "SchemaKind": "osdu:wks:reference-data--SidewallCoreType:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/SidewallCoreType.1.0.1.json",
+        "SchemaKind": "osdu:wks:reference-data--SidewallCoreType:1.0.1",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
-          "OSDU"
+          "PPDM"
         ],
         "NaturalKeys": [
           "data.Code",
@@ -11488,14 +11784,14 @@
       },
       "data": {
         "Name": "VelocityAnalysisMethod",
-        "Description": "Type of algorithm used to derive velocities such as Stacking NMO, Tomography.",
+        "Description": "The process of selecting the optimal wave speed (velocity) to stack or migrate seismic traces.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/VelocityAnalysisMethod.1.0.0.json",
-        "SchemaKind": "osdu:wks:reference-data--VelocityAnalysisMethod:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/VelocityAnalysisMethod.1.0.1.json",
+        "SchemaKind": "osdu:wks:reference-data--VelocityAnalysisMethod:1.0.1",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
-          "OSDU"
+          "PPDM"
         ],
         "NaturalKeys": [
           "data.Code",
@@ -11525,14 +11821,15 @@
       },
       "data": {
         "Name": "VelocityDirectionType",
-        "Description": "Direction or orientation associated with the velocity model such as vertical, dip-azimuth.",
+        "Description": "The assumed direction of the stacking geometry in a velocity model.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/VelocityDirectionType.1.0.0.json",
-        "SchemaKind": "osdu:wks:reference-data--VelocityDirectionType:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/VelocityDirectionType.1.0.1.json",
+        "SchemaKind": "osdu:wks:reference-data--VelocityDirectionType:1.0.1",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
-          "OSDU"
+          "OSDU",
+          "PPDM"
         ],
         "NaturalKeys": [
           "data.Code",
@@ -12282,6 +12579,80 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:type--Type:WellboreOpeningType",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "WellboreOpeningType",
+        "Description": "The type of Opening constructed along a Wellbore depth interval to enable flow between the reservoir and production tubing.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/WellboreOpeningType.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--WellboreOpeningType:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:WellboreReason",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "WellboreReason",
+        "Description": "The reason why a Wellbore has been drilled.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/WellboreReason.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--WellboreReason:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:type--Type:WellboreTrajectoryType",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {
@@ -12750,6 +13121,70 @@
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/FaultSystem.1.2.0.json",
         "SchemaKind": "osdu:wks:work-product-component--FaultSystem:1.2.0",
+        "GroupType": "work-product-component",
+        "IsReferenceValueType": false,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ]
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:FluidBoundaryInterpretation",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "FluidBoundaryInterpretation",
+        "Description": "FluidBoundary information  associated to Fluid boundary-related objects  (planes, triangulated surfaces)",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/FluidBoundaryInterpretation.1.0.0.json",
+        "SchemaKind": "osdu:wks:work-product-component--FluidBoundaryInterpretation:1.0.0",
+        "GroupType": "work-product-component",
+        "IsReferenceValueType": false,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ]
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:FormationIntegrityTest",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "FormationIntegrityTest",
+        "Description": "A downhole pressure test performed in open hole to measure formation strength.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/FormationIntegrityTest.1.0.0.json",
+        "SchemaKind": "osdu:wks:work-product-component--FormationIntegrityTest:1.0.0",
         "GroupType": "work-product-component",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -13527,6 +13962,38 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:type--Type:RockImage",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "RockImage",
+        "Description": "An image taken of a rock sample such as a core, sidewall core or thin section slide. An image could be a photograph, scan, etc representing a visual representation of the rock sample.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/RockImage.1.0.0.json",
+        "SchemaKind": "osdu:wks:work-product-component--RockImage:1.0.0",
+        "GroupType": "work-product-component",
+        "IsReferenceValueType": false,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ]
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:type--Type:RockSampleAnalysis",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {
@@ -13583,6 +14050,38 @@
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/SealedSurfaceFramework.1.0.0.json",
         "SchemaKind": "osdu:wks:work-product-component--SealedSurfaceFramework:1.0.0",
+        "GroupType": "work-product-component",
+        "IsReferenceValueType": false,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ]
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:SealedVolumeFramework",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "SealedVolumeFramework",
+        "Description": "Sealed volume model representations associated to geometric elements such as faults, horizons, and intrusions on a scale of meters to kilometers.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/SealedVolumeFramework.1.0.0.json",
+        "SchemaKind": "osdu:wks:work-product-component--SealedVolumeFramework:1.0.0",
         "GroupType": "work-product-component",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [

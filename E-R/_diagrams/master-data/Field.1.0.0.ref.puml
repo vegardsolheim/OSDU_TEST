@@ -88,6 +88,8 @@ Document  →  GeoContexts[].FieldID
 EarthModelInterpretation  →  GeoContexts[].FieldID
 FaultInterpretation  →  GeoContexts[].FieldID
 FaultSystem  →  GeoContexts[].FieldID
+FluidBoundaryInterpretation  →  GeoContexts[].FieldID
+FormationIntegrityTest  →  GeoContexts[].FieldID
 GenericImage  →  GeoContexts[].FieldID
 GenericProperty  →  GeoContexts[].FieldID
 GenericRepresentation  →  GeoContexts[].FieldID
@@ -112,8 +114,10 @@ ProcessedInSAR  →  GeoContexts[].FieldID
 ReservoirCompartmentInterpretation  →  GeoContexts[].FieldID
 RockFluidOrganizationInterpretation  →  GeoContexts[].FieldID
 RockFluidUnitInterpretation  →  GeoContexts[].FieldID
+RockImage  →  GeoContexts[].FieldID
 RockSampleAnalysis  →  GeoContexts[].FieldID
 SealedSurfaceFramework  →  GeoContexts[].FieldID
+SealedVolumeFramework  →  GeoContexts[].FieldID
 SeismicBinGrid  →  GeoContexts[].FieldID
 SeismicFault  →  GeoContexts[].FieldID
 SeismicHorizon  →  GeoContexts[].FieldID
@@ -139,14 +143,7 @@ WellboreMarkerSet  →  GeoContexts[].FieldID
 WellboreTrajectory  →  GeoContexts[].FieldID
 }
 }
-package "master-data Entities" as MasterData <<frame>>
-{
-class "WellboreSC" <<master-data>> {
-FieldID
-}
-}
-"Abstract" -->  "Field" 
-"MasterData" -->  "Field" 
+"Abstract" -->  "Field"
 abstract "AbstractMaster" <<Abstraction>>
 "Field" -right-|>  "AbstractMaster"
 }

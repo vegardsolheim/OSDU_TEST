@@ -25,9 +25,9 @@
         "Code": "Accuracy",
         "Description": "is the data correctly representing the real world entity or event?",
         "AttributionAuthority": "W3C",
-        "AttributionPublication": "https://www.w3.org/TR/2015/WD-vocab-dqv-20151217/dqvdiff-20151214.html#DimentsionsMetricsHints",
-        "Source": "Workbook Published/DataRuleDimensionType.1.0.0.xlsx; commit SHA 9a7b564b.",
-        "CommitDate": "2022-03-24T10:01:35-05:00"
+        "AttributionPublication": "https://www.w3.org/TR/vocab-dqv/#DimentsionsMetricsHints",
+        "Source": "Workbook ReferenceValues/Published/DataRuleDimensionType.1.0.0.xlsx; commit SHA 788bdcfd.",
+        "CommitDate": "2023-02-09T15:51:32+00:00"
       }
     },
     {
@@ -54,9 +54,9 @@
         "Code": "Availability",
         "Description": "Can the data be accessed now and over time?",
         "AttributionAuthority": "W3C",
-        "AttributionPublication": "https://www.w3.org/TR/2015/WD-vocab-dqv-20151217/dqvdiff-20151214.html#DimentsionsMetricsHints",
-        "Source": "Workbook Published/DataRuleDimensionType.1.0.0.xlsx; commit SHA 9a7b564b.",
-        "CommitDate": "2022-03-24T10:01:35-05:00"
+        "AttributionPublication": "https://www.w3.org/TR/vocab-dqv/#DimentsionsMetricsHints",
+        "Source": "Workbook ReferenceValues/Published/DataRuleDimensionType.1.0.0.xlsx; commit SHA 788bdcfd.",
+        "CommitDate": "2023-02-09T15:51:32+00:00"
       }
     },
     {
@@ -83,9 +83,9 @@
         "Code": "Completeness",
         "Description": "Does the date include all the data items representing an entity or event?",
         "AttributionAuthority": "W3C",
-        "AttributionPublication": "https://www.w3.org/TR/2015/WD-vocab-dqv-20151217/dqvdiff-20151214.html#DimentsionsMetricsHints",
-        "Source": "Workbook Published/DataRuleDimensionType.1.0.0.xlsx; commit SHA 9a7b564b.",
-        "CommitDate": "2022-03-24T10:01:35-05:00"
+        "AttributionPublication": "https://www.w3.org/TR/vocab-dqv/#DimentsionsMetricsHints",
+        "Source": "Workbook ReferenceValues/Published/DataRuleDimensionType.1.0.0.xlsx; commit SHA 788bdcfd.",
+        "CommitDate": "2023-02-09T15:51:32+00:00"
       }
     },
     {
@@ -112,9 +112,9 @@
         "Code": "Conformance",
         "Description": "Is the data following accepted standards?",
         "AttributionAuthority": "W3C",
-        "AttributionPublication": "https://www.w3.org/TR/2015/WD-vocab-dqv-20151217/dqvdiff-20151214.html#DimentsionsMetricsHints",
-        "Source": "Workbook Published/DataRuleDimensionType.1.0.0.xlsx; commit SHA 9a7b564b.",
-        "CommitDate": "2022-03-24T10:01:35-05:00"
+        "AttributionPublication": "https://www.w3.org/TR/vocab-dqv/#DimentsionsMetricsHints",
+        "Source": "Workbook ReferenceValues/Published/DataRuleDimensionType.1.0.0.xlsx; commit SHA 788bdcfd.",
+        "CommitDate": "2023-02-09T15:51:32+00:00"
       }
     },
     {
@@ -141,9 +141,9 @@
         "Code": "Consistency",
         "Description": "Is the data not containing contradictions?",
         "AttributionAuthority": "W3C",
-        "AttributionPublication": "https://www.w3.org/TR/2015/WD-vocab-dqv-20151217/dqvdiff-20151214.html#DimentsionsMetricsHints",
-        "Source": "Workbook Published/DataRuleDimensionType.1.0.0.xlsx; commit SHA 9a7b564b.",
-        "CommitDate": "2022-03-24T10:01:35-05:00"
+        "AttributionPublication": "https://www.w3.org/TR/vocab-dqv/#DimentsionsMetricsHints",
+        "Source": "Workbook ReferenceValues/Published/DataRuleDimensionType.1.0.0.xlsx; commit SHA 788bdcfd.",
+        "CommitDate": "2023-02-09T15:51:32+00:00"
       }
     },
     {
@@ -170,9 +170,9 @@
         "Code": "Processability",
         "Description": "Is the data machine readable?",
         "AttributionAuthority": "W3C",
-        "AttributionPublication": "https://www.w3.org/TR/2015/WD-vocab-dqv-20151217/dqvdiff-20151214.html#DimentsionsMetricsHints",
-        "Source": "Workbook Published/DataRuleDimensionType.1.0.0.xlsx; commit SHA 9a7b564b.",
-        "CommitDate": "2022-03-24T10:01:35-05:00"
+        "AttributionPublication": "https://www.w3.org/TR/vocab-dqv/#DimentsionsMetricsHints",
+        "Source": "Workbook ReferenceValues/Published/DataRuleDimensionType.1.0.0.xlsx; commit SHA 788bdcfd.",
+        "CommitDate": "2023-02-09T15:51:32+00:00"
       }
     },
     {
@@ -199,9 +199,9 @@
         "Code": "Relevance",
         "Description": "Does the dataset include an appropriate amount of data?",
         "AttributionAuthority": "W3C",
-        "AttributionPublication": "https://www.w3.org/TR/2015/WD-vocab-dqv-20151217/dqvdiff-20151214.html#DimentsionsMetricsHints",
-        "Source": "Workbook Published/DataRuleDimensionType.1.0.0.xlsx; commit SHA 9a7b564b.",
-        "CommitDate": "2022-03-24T10:01:35-05:00"
+        "AttributionPublication": "https://www.w3.org/TR/vocab-dqv/#DimentsionsMetricsHints",
+        "Source": "Workbook ReferenceValues/Published/DataRuleDimensionType.1.0.0.xlsx; commit SHA 788bdcfd.",
+        "CommitDate": "2023-02-09T15:51:32+00:00"
       }
     },
     {
@@ -228,9 +228,9 @@
         "Code": "Statistics",
         "Description": "Data assessment is based on a statistical analysis (outliers are identified).",
         "AttributionAuthority": "W3C",
-        "AttributionPublication": "https://www.w3.org/TR/2015/WD-vocab-dqv-20151217/dqvdiff-20151214.html#DimentsionsMetricsHints",
-        "Source": "Workbook Published/DataRuleDimensionType.1.0.0.xlsx; commit SHA 9a7b564b.",
-        "CommitDate": "2022-03-24T10:01:35-05:00"
+        "AttributionPublication": "https://www.w3.org/TR/vocab-dqv/#DimentsionsMetricsHints",
+        "Source": "Workbook ReferenceValues/Published/DataRuleDimensionType.1.0.0.xlsx; commit SHA 788bdcfd.",
+        "CommitDate": "2023-02-09T15:51:32+00:00"
       }
     },
     {
@@ -257,9 +257,9 @@
         "Code": "Timeliness",
         "Description": "is the data representing the actual situation and is it published soon enough?",
         "AttributionAuthority": "W3C",
-        "AttributionPublication": "https://www.w3.org/TR/2015/WD-vocab-dqv-20151217/dqvdiff-20151214.html#DimentsionsMetricsHints",
-        "Source": "Workbook Published/DataRuleDimensionType.1.0.0.xlsx; commit SHA 9a7b564b.",
-        "CommitDate": "2022-03-24T10:01:35-05:00"
+        "AttributionPublication": "https://www.w3.org/TR/vocab-dqv/#DimentsionsMetricsHints",
+        "Source": "Workbook ReferenceValues/Published/DataRuleDimensionType.1.0.0.xlsx; commit SHA 788bdcfd.",
+        "CommitDate": "2023-02-09T15:51:32+00:00"
       }
     }
   ]

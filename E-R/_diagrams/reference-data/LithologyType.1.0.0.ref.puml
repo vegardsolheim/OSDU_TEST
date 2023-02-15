@@ -37,13 +37,16 @@ StratigraphicUnitInterpretation  →  LithologyTypeID
 }
 package "work-product-component Entities" as WorkProductComponent <<frame>>
 {
+class "FormationIntegrityTest" <<work-product-component>> {
+LithologyTypeID
+}
 class "PlannedLithology" <<work-product-component>> {
 GeologyIntervals[].LithologyTypeID
 GeologyIntervals[].LithologyTypeIDs[]
 }
 }
-"Abstract" -->  "LithologyType" 
-"WorkProductComponent" -->  "LithologyType" 
+"Abstract" -->  "LithologyType"
+"WorkProductComponent" -->  "LithologyType"
 abstract "AbstractReferenceType" <<Abstraction>>
 "LithologyType" -right-|>  "AbstractReferenceType"
 }

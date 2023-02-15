@@ -158,6 +158,7 @@ Well technology benchmarking categories, e.g. Coil tubing, Hammer drilling, etc.
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [WellActivity.1.0.0](../master-data/WellActivity.1.0.0.md) | TechnologyApplied[] | many (as array) |  |
+| Referred to by | [WellActivity.1.1.0](../master-data/WellActivity.1.1.0.md) | TechnologyApplied[] | many (as array) |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

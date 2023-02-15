@@ -29,6 +29,7 @@ from Scripts.ManifestGenerator import ManifestGenerator
 from Scripts.SchemaServiceBootstrapper import SchemaServiceBootstrapper
 from Scripts.ItemsRequiringUpdates import ItemsRequiringUpdates
 
+
 class PairedRepos(object):
     PR_SETUP = '.PairedRepositories.json'
     PATH = None
@@ -67,6 +68,83 @@ class PairedRepos(object):
 
     def save(self):
         Utility.save_json(self.setup, self.PATH, True)
+
+
+class HintsDialog(wx.Dialog):
+    ACTIONS = {ItemsRequiringUpdates.SCHEMAS: True,
+               ItemsRequiringUpdates.REFERENCE_VALUE_WORKBOOKS: True,
+               ItemsRequiringUpdates.GENERATED_EXAMPLES: True,
+               ItemsRequiringUpdates.DOCUMENTATION_MDS: True}
+
+    def __init__(self, parent):
+        # items_requiring_updates = ItemsRequiringUpdates
+        title = 'Schema Generation Status'
+        size = wx.Size(550, 180)
+        super().__init__(parent=parent, title=title,
+                         size=size,
+                         style=wx.DEFAULT_DIALOG_STYLE | wx.RESIZE_BORDER)
+        self.panel = wx.Panel(self)
+        self.buttonOk = wx.Button(self, wx.ID_OK)
+        self.buttonCancel = wx.Button(self, wx.ID_CANCEL)
+        #
+        self.sizerB = wx.StdDialogButtonSizer()
+        self.sizerB.AddButton(self.buttonCancel)
+        self.sizerB.AddButton(self.buttonOk)
+        self.sizerB.Realize()
+
+        self.sizer = wx.BoxSizer(wx.VERTICAL)
+        panel_sizer = wx.BoxSizer(wx.VERTICAL)
+        label_rv = wx.StaticText(self.panel, label="Reference Values:", style=wx.ALIGN_RIGHT)
+        l_size = label_rv.GetSize()
+        label_sc = wx.StaticText(self.panel, label="Schemas:", style=wx.ALIGN_RIGHT, size=l_size)
+        label_ex = wx.StaticText(self.panel, label="Examples:", style=wx.ALIGN_RIGHT, size=l_size)
+        label_dc = wx.StaticText(self.panel, label="Documentation:", style=wx.ALIGN_RIGHT, size=l_size)
+        # Schema status
+        txt = ItemsRequiringUpdates.get_state(ItemsRequiringUpdates.SCHEMAS)
+        self.text_sc = wx.StaticText(self.panel, label=txt,
+                                     style=wx.ALIGN_LEFT | wx.SUNKEN_BORDER | wx.ST_NO_AUTORESIZE)
+        HintsDialog.ACTIONS[ItemsRequiringUpdates.SCHEMAS] = txt != ItemsRequiringUpdates.OK
+        # ReferenceValues status
+        txt = ItemsRequiringUpdates.get_state(ItemsRequiringUpdates.REFERENCE_VALUE_WORKBOOKS)
+        self.text_rv = wx.StaticText(self.panel, label=txt,
+                                     style=wx.ALIGN_LEFT | wx.SUNKEN_BORDER | wx.ST_NO_AUTORESIZE)
+        HintsDialog.ACTIONS[ItemsRequiringUpdates.REFERENCE_VALUE_WORKBOOKS] = txt != ItemsRequiringUpdates.OK
+        # Examples
+        txt = ItemsRequiringUpdates.get_state(ItemsRequiringUpdates.GENERATED_EXAMPLES)
+        self.text_ex = wx.StaticText(self.panel, label=txt,
+                                     style=wx.ALIGN_LEFT | wx.SUNKEN_BORDER | wx.ST_NO_AUTORESIZE)
+        HintsDialog.ACTIONS[ItemsRequiringUpdates.GENERATED_EXAMPLES] = txt != ItemsRequiringUpdates.OK
+        # Documentation
+        txt = ItemsRequiringUpdates.get_state(ItemsRequiringUpdates.DOCUMENTATION_MDS)
+        self.text_dc = wx.StaticText(self.panel, label=txt,
+                                     style=wx.ALIGN_LEFT | wx.SUNKEN_BORDER | wx.ST_NO_AUTORESIZE)
+        HintsDialog.ACTIONS[ItemsRequiringUpdates.DOCUMENTATION_MDS] = txt != ItemsRequiringUpdates.OK
+
+        fgs = wx.FlexGridSizer(4, 2, 5, 7)
+        fgs.AddMany([(label_sc, 1, wx.RIGHT), (self.text_sc, 1, wx.EXPAND),
+                     (label_rv, 1, wx.RIGHT), (self.text_rv, 1, wx.EXPAND),
+                     (label_ex, 1, wx.RIGHT), (self.text_ex, 1, wx.EXPAND),
+                     (label_dc, 1, wx.RIGHT), (self.text_dc, 1, wx.EXPAND)])
+        # fgs.AddGrowableRow(2, 1)
+        fgs.AddGrowableCol(1, 1)
+        panel_sizer.Add(fgs, border=5, flag = wx.ALL|wx.EXPAND)
+        # complete
+        self.sizer.Add(self.panel, border=5, flag=wx.EXPAND | wx.ALIGN_LEFT | wx.ALL)
+        self.panel.SetSizer(panel_sizer)
+        self.sizer.Add(self.sizerB, border=5, flag=wx.ALIGN_RIGHT | wx.ALL)
+        self.SetSizer(self.sizer)
+
+    @staticmethod
+    def launch(parent) -> bool:
+        with HintsDialog(parent) as dlg:
+            if dlg.ShowModal() == wx.ID_OK:
+                return True
+        return False
+
+    @staticmethod
+    def update_actions():
+        for key in HintsDialog.ACTIONS.keys():
+            HintsDialog.ACTIONS[key] = ItemsRequiringUpdates.get_action_state(key)
 
 
 class ProposalSelector(wx.Dialog):
@@ -199,7 +277,7 @@ class OsduApp(wx.Frame):
 
     def __init__(self):
         self.__start_date = datetime.datetime.now(datetime.timezone.utc)
-        self.__manifest_generator_options = None
+        self.action_to_checkbox = {}
         self.widget_to_function = {}
         self.schema_repo_branch = None
         self.schema_branch_combo = None
@@ -219,7 +297,8 @@ class OsduApp(wx.Frame):
         self.v_sizer = wx.BoxSizer(wx.VERTICAL)
         self.panel.SetSizer(self.v_sizer)
         self.schema_repo = LocalRepo()
-        ItemsRequiringUpdates(self.schema_repo.branch_name)
+        ItemsRequiringUpdates.change_branch(self.schema_repo.branch_name)
+        HintsDialog.update_actions()
         self.__set_up_menubar()
         self.__schema_repo()
         self.__community_repo()
@@ -247,7 +326,8 @@ class OsduApp(wx.Frame):
         btn = wx.Button(self.panel, label='Run Schema Generation')
         btn.Bind(wx.EVT_BUTTON, self.__on_start)
         bs.Add(btn, 1, wx.EXPAND | wx.ALL, 10)
-        self.composer_to_run = self.__create_check_box(bs)
+        self.composer_to_run = self.__create_check_box(bs, HintsDialog.ACTIONS[ItemsRequiringUpdates.SCHEMAS])
+        self.action_to_checkbox[ItemsRequiringUpdates.SCHEMAS] = self.composer_to_run
         gauge = wx.Gauge(self.panel)
         Progress.set_gauge_schemas(gauge)
         bs.Add(gauge, 3, wx.EXPAND | wx.ALL, 5)
@@ -258,7 +338,9 @@ class OsduApp(wx.Frame):
         bs = wx.BoxSizer(wx.HORIZONTAL)
         label = wx.StaticText(self.panel, label="Reference Values:", style=wx.ALIGN_RIGHT, size=size)
         bs.Add(label, 1, wx.EXPAND | wx.ALL, 10)
-        self.reference_values_to_run = self.__create_check_box(bs, preset=False)
+        self.reference_values_to_run = \
+            self.__create_check_box(bs, HintsDialog.ACTIONS[ItemsRequiringUpdates.REFERENCE_VALUE_WORKBOOKS])
+        self.action_to_checkbox[ItemsRequiringUpdates.REFERENCE_VALUE_WORKBOOKS] = self.reference_values_to_run
         gauge = wx.Gauge(self.panel)
         Progress.set_gauge_reference_values(gauge)
         bs.Add(gauge, 3, wx.EXPAND | wx.ALL, 5)
@@ -268,7 +350,8 @@ class OsduApp(wx.Frame):
         bs = wx.BoxSizer(wx.HORIZONTAL)
         label = wx.StaticText(self.panel, label="Examples:", style=wx.ALIGN_RIGHT, size=size)
         bs.Add(label, 1, wx.EXPAND | wx.ALL, 10)
-        self.example_to_run = self.__create_check_box(bs)
+        self.example_to_run = self.__create_check_box(bs, HintsDialog.ACTIONS[ItemsRequiringUpdates.GENERATED_EXAMPLES])
+        self.action_to_checkbox[ItemsRequiringUpdates.GENERATED_EXAMPLES] = self.example_to_run
         gauge = wx.Gauge(self.panel)
         Progress.set_gauge_examples(gauge)
         bs.Add(gauge, 3, wx.EXPAND | wx.ALL, 5)
@@ -278,7 +361,9 @@ class OsduApp(wx.Frame):
         bs = wx.BoxSizer(wx.HORIZONTAL)
         label = wx.StaticText(self.panel, label="Documentation:", style=wx.ALIGN_RIGHT, size=size)
         bs.Add(label, 1, wx.EXPAND | wx.ALL, 10)
-        self.documentation_to_run = self.__create_check_box(bs)
+        self.documentation_to_run = \
+            self.__create_check_box(bs, HintsDialog.ACTIONS[ItemsRequiringUpdates.DOCUMENTATION_MDS])
+        self.action_to_checkbox[ItemsRequiringUpdates.DOCUMENTATION_MDS] = self.documentation_to_run
         gauge = wx.Gauge(self.panel)
         Progress.set_gauge_documentation(gauge)
         bs.Add(gauge, 3, wx.EXPAND | wx.ALL, 5)
@@ -317,7 +402,7 @@ class OsduApp(wx.Frame):
         hbs.Add(btn, 1, wx.EXPAND | wx.ALL, 10)
         vbs = wx.BoxSizer(wx.VERTICAL)
         self.stage_info = wx.StaticText(self.panel, label='',
-                                      style=wx.ALIGN_LEFT | wx.SUNKEN_BORDER |  wx.ST_NO_AUTORESIZE)
+                                        style=wx.ALIGN_LEFT | wx.SUNKEN_BORDER | wx.ST_NO_AUTORESIZE)
         Logger.stage_info_widget_set(self.stage_info)
         vbs.Add(self.stage_info, 1, wx.EXPAND | wx.ALL, 5)
         label = wx.StaticText(self.panel, label="Error and Warning Messages:", style=wx.ALIGN_LEFT)
@@ -345,13 +430,13 @@ class OsduApp(wx.Frame):
         functions_menu = wx.Menu()
         label = 'Report Orphan Types'
         c_hlp = 'Report types, which are not referred to by any other type. ' \
-               'Unused reference-data types are considered real orphans.'
+                'Unused reference-data types are considered real orphans.'
         m_widget = functions_menu.Append(wx.ID_ANY, label, c_hlp)
         self.__populate_widget_function_lookup(m_widget, self.__on_report_orphans,
                                                f'Function "{label}"\n{c_hlp}')
         label = 'Analyse and report reference values schemas/workbooks/manifests'
         c_hlp = 'Report types, which do not have schema and/or  reference-value workbook and/or manifest. ' \
-               'Also report duplicate workbook and manifest files (Authoring/Published or FIXED/OPEN/LOCAL/Missing).'
+                'Also report duplicate workbook and manifest files (Authoring/Published or FIXED/OPEN/LOCAL/Missing).'
         m_widget = functions_menu.Append(wx.ID_ANY, label, c_hlp)
         self.__populate_widget_function_lookup(m_widget, self.__report_reference_value_problems,
                                                f'Function "{label}"\n{c_hlp}')
@@ -360,16 +445,10 @@ class OsduApp(wx.Frame):
         m_widget = functions_menu.Append(wx.ID_ANY, label, c_hlp)
         self.__populate_widget_function_lookup(m_widget, ValidateInternalLinks().validate,
                                                f'Function "{label}"\n{c_hlp}')
-        label = 'Refresh Usage Guide and Glossary, validate Hyperlinks'
-        c_hlp = 'Refresh Usage Guide chapter numbering, update Glossary and index, ' \
-               'look for broken hyperlinks in the repository.'
-        m_widget = functions_menu.Append(wx.ID_ANY, label, c_hlp)
-        self.__populate_widget_function_lookup(m_widget, self.__usage_guide_glossary_validate_hyperlinks,
-                                               f'Function "{label}"\n{c_hlp}')
         functions_menu.AppendSeparator()
         label = 'Create Reference Value workbooks for new reference-data schemas'
         c_hlp = 'Create empty Reference Value workbooks for new reference-data schemas ' \
-               'with schema properties as sheet columns.'
+                'with schema properties as sheet columns.'
         m_widget = functions_menu.Append(wx.ID_ANY, label, c_hlp)
         self.__populate_widget_function_lookup(m_widget, self.__create_missing_reference_value_workbooks,
                                                f'Function "{label}"\n{c_hlp}')
@@ -391,7 +470,7 @@ class OsduApp(wx.Frame):
         options = wx.Menu()
         label = 'Create new proposal'
         c_hlp = 'Create a new proposal workbook by specifying group-type and EntityType version ' \
-               '(file name format EntityType.1.0.0).'
+                '(file name format EntityType.1.0.0).'
         m_widget = options.Append(wx.ID_ANY, label, c_hlp)
         self.__populate_widget_function_lookup(m_widget, self.__new_proposal,
                                                f'Proposals menu "{label}"\n{c_hlp}')
@@ -410,11 +489,9 @@ class OsduApp(wx.Frame):
                 'compute changed, added and dropped records (the latter are clearly undesirable).'
         m_widget = options.Append(wx.ID_ANY, label, c_hlp)
         result = {'CommunityCompare': m_widget.Id}
-        self.__populate_widget_function_lookup(m_widget, self.__manifest_generator_options,
+        self.__populate_widget_function_lookup(m_widget, self.__manifest_generator_community_compare,
                                                f'Manifest Generation function "{label}"\n{c_hlp}')
         menu_bar.Append(options, "&Manifest Generation")
-
-        self.__manifest_generator_options = options
         return result
 
     def __manifest_generator_arguments(self) -> argparse.Namespace:
@@ -422,12 +499,6 @@ class OsduApp(wx.Frame):
         args.no_integrity_tests = not self.integrity_tests.GetValue()
         args.force = self.re_parse_ref_value_workbooks.GetValue()
         return args
-
-    @staticmethod
-    def __usage_guide_glossary_validate_hyperlinks(mid):
-        ug = UsageGuide()
-        Glossary(ug)
-        ValidateInternalLinks().validate(mid)
 
     def __populate_widget_function_lookup(self, widget, function, message: str):
         self.widget_to_function[widget.GetId()] = (function, message)
@@ -440,7 +511,6 @@ class OsduApp(wx.Frame):
         self.schema_branch_combo = combo
         self._schema_repo_sid = combo.GetId()
         self.schema_repo_branch = self.schema_repo.branch_name
-        self.reference_value_repo_branch = self.paired_repos.get_reference_value_branch(self.schema_repo.branch_name)
 
     def __community_repo(self):
         bs = wx.BoxSizer(wx.HORIZONTAL)
@@ -482,6 +552,7 @@ class OsduApp(wx.Frame):
         vbs.Add(hbs, flag=wx.EXPAND | wx.LEFT | wx.RIGHT, border=0)
         hbs = wx.BoxSizer(wx.HORIZONTAL)
         self.speculative = wx.CheckBox(self.panel, label='Proposal parsing is speculative')
+        self.speculative.SetValue(ItemsRequiringUpdates.get_speculative_parsing_mode())
         hbs.Add(self.speculative, 1, wx.EXPAND | wx.ALL, 1)
         vbs.Add(hbs, flag=wx.EXPAND | wx.LEFT | wx.RIGHT, border=0)
         return vbs
@@ -490,7 +561,7 @@ class OsduApp(wx.Frame):
         vbs = wx.BoxSizer(wx.VERTICAL)
         hbs = wx.BoxSizer(wx.HORIZONTAL)
         self.validate_worked_examples = wx.CheckBox(self.panel, label='Validate WorkedExamples')
-        hbs.Add(self.validate_worked_examples,  1, wx.EXPAND | wx.ALL, 1)
+        hbs.Add(self.validate_worked_examples, 1, wx.EXPAND | wx.ALL, 1)
         vbs.Add(hbs, flag=wx.EXPAND | wx.LEFT | wx.RIGHT, border=0)
         hbs = wx.BoxSizer(wx.HORIZONTAL)
         self.auto_generated_examples = wx.CheckBox(self.panel, label='Create auto-generated examples')
@@ -528,10 +599,16 @@ class OsduApp(wx.Frame):
     def __set_branch(self, cid: int, branch: str):
         if cid != self._schema_repo_sid:
             return
+        previous_branch = self.schema_repo_branch
         if self.__try_set_branch(None, branch):
             self.schema_repo_branch = branch
-        if self.schema_branch_combo is not None and branch is not None:
-            self.schema_branch_combo.ChangeValue(branch)
+            ItemsRequiringUpdates.change_branch(branch)
+            HintsDialog.update_actions()
+            self.__update_action_checkboxes()
+        else:
+            self.schema_repo_branch = previous_branch
+        if self.schema_branch_combo is not None and self.schema_repo_branch is not None:
+            self.schema_branch_combo.ChangeValue(self.schema_repo_branch)
 
     def __try_set_branch(self, repo_path: Union[str, None], branch: str) -> bool:
         repo = LocalRepo(repo_path)
@@ -625,8 +702,17 @@ class OsduApp(wx.Frame):
             with wx.GenericMessageDialog(self, f'Fatal Error\n{str(err)}', style=wx.OK) as message:
                 message.ShowModal()
         self.__start_and_finish_logging(start=False)
+        if HintsDialog.launch(self.panel):
+            self.__update_action_checkboxes()
+
+    def __update_action_checkboxes(self):
+        for action, enabled in HintsDialog.ACTIONS.items():
+            if check_box := self.action_to_checkbox.get(action):
+                check_box.SetValue(enabled)
+        self.speculative.SetValue(ItemsRequiringUpdates.get_speculative_parsing_mode())
 
     def __execute_selected_steps(self):
+        ItemsRequiringUpdates.set_speculative_parsing_mode(self.speculative.GetValue())
         if self.composer_to_run.GetValue():
             Logger.stage_info_push('Schema Generation')
             OsduSchemaComposer(arguments=self.__schema_generator_arguments())
@@ -653,18 +739,33 @@ class OsduApp(wx.Frame):
             self.__update_guides_and_worked_examples()
         if self.upgrades_to_run.GetValue():
             self.__run_schema_upgrades()
+            action = True
         ItemsRequiringUpdates.save()
 
     @staticmethod
     def __update_guides_and_worked_examples():
-        Logger.stage_info_push('Update record examples')
+        Logger.stage_info_push('Update/inject record examples')
+        # start
+        ug_mds = UsageGuide.all_guide_mds()
         all_mds = MarkdownJsonFragmentMerger.all_markdowns_to_check_for_merging()
-        Progress.GUIDES_EXAMPLES_RANGE = len(all_mds)
+        Progress.GUIDES_EXAMPLES_RANGE = len(all_mds) + len(ug_mds)
         for md in all_mds:
             MarkdownJsonFragmentMerger.merge_json_fragments(md)
             Progress.increment_guides_examples()
+        Logger.stage_info_pop()
+        Logger.stage_info_push('Update Schema Usage Guide')
+        #  next UsageGuide
+        ug = UsageGuide(ug_mds)
+        Logger.stage_info_pop()
+        Logger.stage_info_push('Update Schema Usage Glossary')
+        Glossary(ug)
+        Logger.stage_info_pop()
+        Logger.stage_info_push('Validate Internal Hyperlinks')
+        ValidateInternalLinks().validate()
+        #  done
         Progress.increment_guides_examples(finish=True)
         Logger.stage_info_pop()
+        Logger.report(report_spelling=False)
 
     @staticmethod
     def __run_schema_upgrades():
@@ -732,7 +833,7 @@ class OsduApp(wx.Frame):
         arguments = SchemaServiceBootstrapper.external_arguments()
         SchemaServiceBootstrapper(arguments)
 
-    def __manifest_generator_options(self, mid):
+    def __manifest_generator_community_compare(self, mid):
         message = ''
         if self.__manifest_generator_option_widgets['CommunityCompare'] == mid:
             Logger.stage_info_push('Comparing reference values with Community repo')

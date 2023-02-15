@@ -1,7 +1,7 @@
 # Supported Bulk Standards
- 
+
 [Back to Overview README](../README.md)
- 
+
 | Schema ID (kind) | Description | Supported File Formats / Standards|
 |----|----|----|
 |&rarr; [osdu:wks:work-product-component--Activity:1.0.0](Activity.1.0.0.md)|Instance of a given activity||
@@ -16,6 +16,8 @@
 |&rarr; [osdu:wks:work-product-component--FaultSystem:1.0.0](FaultSystem.1.0.0.md)|A set of picked faults.||
 |&rarr; [osdu:wks:work-product-component--FaultSystem:1.1.0](FaultSystem.1.1.0.md)|A set of picked faults. In the earth modeling domain this entity corresponds to a PersistedCollection containing GenericRepresentation or SeismicFault items.||
 |&rarr; [osdu:wks:work-product-component--FaultSystem:1.2.0](FaultSystem.1.2.0.md)|A set of picked faults. In the earth modeling domain this entity corresponds to a PersistedCollection containing GenericRepresentation or SeismicFault items.||
+|&rarr; [osdu:wks:work-product-component--FluidBoundaryInterpretation:1.0.0](FluidBoundaryInterpretation.1.0.0.md)|FluidBoundary information  associated to Fluid boundary-related objects  (planes, triangulated surfaces)||
+|&rarr; [osdu:wks:work-product-component--FormationIntegrityTest:1.0.0](FormationIntegrityTest.1.0.0.md)|A downhole pressure test performed in open hole to measure formation strength.||
 |&rarr; [osdu:wks:work-product-component--GenericImage:1.0.0](GenericImage.1.0.0.md)|A generic image work-product-component, which associates an image dataset, typically a JPEG, PNG or TIFF file to a master-data or work-product-component item. GenericImage should not be used for geo-referenced images or core images, which have their own dedicated types.||
 |&rarr; [osdu:wks:work-product-component--GenericProperty:1.0.0](GenericProperty.1.0.0.md)|The reservoir property representation record, derived from the RESQML AbstractProperty. In RESQML, all subsurface or surface values tied to specific topological locations (or IndexableElements) in a model are carried by any concrete data object that derives from abstract property (contained in the properties package) attached to one or more representations. A representation can have several properties and provides the indexable elements for these lists of values (for more information see IndexableElement).||
 |&rarr; [osdu:wks:work-product-component--GenericRepresentation:1.0.0](GenericRepresentation.1.0.0.md)|1D or 2D representations of Geologic Objects such as fault sticks, horizon surfaces, etc.||
@@ -41,9 +43,11 @@
 |&rarr; [osdu:wks:work-product-component--ReservoirCompartmentInterpretation:1.0.0](ReservoirCompartmentInterpretation.1.0.0.md)|A portion of a reservoir rock which is differentiated laterally from other portions of the same reservoir stratum. This differentiation could be due to being in a different fault block or a different channel or other stratigraphic or structural aspect. A reservoir compartment may or may not be in contact with other reservoir compartments.|`ENERGISTICS RESQML2.2`|
 |&rarr; [osdu:wks:work-product-component--RockFluidOrganizationInterpretation:1.0.0](RockFluidOrganizationInterpretation.1.0.0.md)|A collection of RockFluid unit interpretations which are part of a same organization i.e. which are inter related.||
 |&rarr; [osdu:wks:work-product-component--RockFluidUnitInterpretation:1.0.0](RockFluidUnitInterpretation.1.0.0.md)|A type of rock fluid feature-interpretation , this class identifies a rock fluid feature by its phase.|`RESQML`|
+|&rarr; [osdu:wks:work-product-component--RockImage:1.0.0](RockImage.1.0.0.md)|An image taken of a rock sample such as a core, sidewall core or thin section slide. An image could be a photograph, scan, etc representing a visual representation of the rock sample.|`JPEG`, `PNG`, `TIFF`, `DICOM`|
 |&rarr; [osdu:wks:work-product-component--RockSampleAnalysis:1.0.0](RockSampleAnalysis.1.0.0.md)|The meta-data about a rock sample analysis related to core or outcrop rock samples.||
 |&rarr; [osdu:wks:work-product-component--RockSampleAnalysis:1.1.0](RockSampleAnalysis.1.1.0.md)|The meta-data about a rock sample analysis related to core or outcrop rock samples.||
 |&rarr; [osdu:wks:work-product-component--SealedSurfaceFramework:1.0.0](SealedSurfaceFramework.1.0.0.md)|Sealed structural model representations associated to geometric elements such as faults, horizons, and intrusions on a scale of meters to kilometers.||
+|&rarr; [osdu:wks:work-product-component--SealedVolumeFramework:1.0.0](SealedVolumeFramework.1.0.0.md)|Sealed volume model representations associated to geometric elements such as faults, horizons, and intrusions on a scale of meters to kilometers.||
 |&rarr; [osdu:wks:work-product-component--SeismicBinGrid:1.0.0](SeismicBinGrid.1.0.0.md)|A representation of the surface positions for each subsurface node in a set of processed trace data work product components with common positions.  Different sampling (spacing) and extents (ranges) in the trace data may be handled by the same bin grid.|`P6/11`, `csv`|
 |&rarr; [osdu:wks:work-product-component--SeismicBinGrid:1.1.0](SeismicBinGrid.1.1.0.md)|A representation of the surface positions for each subsurface node in a set of processed trace data work product components with common positions.  Different sampling (spacing) and extents (ranges) in the trace data may be handled by the same bin grid.|`P6/11`, `csv`|
 |&rarr; [osdu:wks:work-product-component--SeismicFault:1.0.0](SeismicFault.1.0.0.md)|A representation of a single fault picked on the basis of seismic data. The record carries information about the seismic geometry context. It can be part of an UnsealedSurfaceFramework.|`RESQML`, `csv`|
@@ -82,6 +86,5 @@
 |&rarr; [osdu:wks:work-product-component--WellboreMarkerSet:1.2.1](WellboreMarkerSet.1.2.1.md)|Wellbore Markers identify the depth in a wellbore, measured below a reference elevation, at which a person or an automated process identifies a noteworthy observation, which is usually a change in the rock that intersects that wellbore. Formation Marker data includes attributes/properties that put these depths in context. Formation Markers are sometimes known as picks or formation tops.|`WITSML`, `RESQML`, `csv`|
 |&rarr; [osdu:wks:work-product-component--WellboreTrajectory:1.0.0](WellboreTrajectory.1.0.0.md)|Work Product Component describing an individual instance of a wellbore trajectory data object. Also called a deviation survey, wellbore trajectory is data that is used to calculate the position and spatial uncertainty of a planned or actual wellbore in 2-dimensional and 3-dimensional space.|`WITSML`, `P7/17`, `P7/2000`, `LAS2`, `LAS3`, `csv`|
 |&rarr; [osdu:wks:work-product-component--WellboreTrajectory:1.1.0](WellboreTrajectory.1.1.0.md)|Work Product Component describing an individual instance of a wellbore trajectory data object. Also called a deviation survey, wellbore trajectory is data that is used to calculate the position and spatial uncertainty of a planned or actual wellbore in 2-dimensional and 3-dimensional space.|`WITSML`, `P7/17`, `P7/2000`, `LAS2`, `LAS3`, `csv`|
- 
+
 [Back to Overview README](../README.md)
- 

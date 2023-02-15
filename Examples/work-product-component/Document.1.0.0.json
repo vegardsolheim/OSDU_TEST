@@ -281,7 +281,7 @@
         "LineageRelationshipType": "namespace:reference-data--LineageRelationshipType:Direct:"
       }
     ],
-    "DocumentTypeID": "namespace:reference-data--DocumentType:ObserverLog:",
+    "DocumentTypeID": "namespace:reference-data--DocumentType:Affidavit:",
     "NumberOfPages": 2,
     "SubTitle": "Example SubTitle",
     "DocumentSubject": "Example DocumentSubject",

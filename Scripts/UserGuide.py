@@ -10,6 +10,7 @@ from Scripts.Utility import Utility
 from Scripts.Constants import Constants
 from Scripts.Logger import Logger
 from Scripts.EntityTypeToMarkdown import EntityTypeToMarkdown
+from Scripts.Progress import Progress
 
 
 class Header(object):
@@ -57,9 +58,10 @@ class UsageGuide(object):
     MD_LINK = '[{}]({})'
     LINKS = '## Links'
 
-    def __init__(self):
+    def __init__(self, files: Union[list[str], None] = None):
         self.__toc_link_to_chapter_name = {}
-        files = Utility.find_files([], self.USAGE_GUIDE, '*.md')
+        if not files:
+            files = UsageGuide.all_guide_mds()
         sorted_files = sorted(files)
         self.base_names = [os.path.basename(f) for f in sorted_files]
         headers = self.__extract_all_headers(sorted_files)
@@ -67,6 +69,11 @@ class UsageGuide(object):
         for md_path in sorted_files:
             if os.path.isfile(md_path):
                 self.__update_chapter_content(md_path, headers)
+            Progress.increment_guides_examples()
+
+    @staticmethod
+    def all_guide_mds() -> list[str]:
+        return Utility.find_files([], UsageGuide.USAGE_GUIDE, '*.md')
 
     def __update_chapter_content(self, md_path, headers):
         base_fn = os.path.basename(md_path)
@@ -149,19 +156,21 @@ class UsageGuide(object):
             previous_title, previous_md = self.__get_title_and_full_path(headers, look_for)
             look_for = os.path.basename(self.base_names[idx + 1])
             next_title, next_md = self.__get_title_and_full_path(headers, look_for)
-            rel_path = Utility.get_relative_path(previous_md, os.path.dirname(md_path))
+            rel_path = Utility.get_relative_path(previous_md, os.path.dirname(md_path)) if previous_md else ''
             link_to_previous = f'Previous Chapter: {self.MD_LINK.format(previous_title, pathlib.Path(rel_path).as_posix())}'
-
-            rel_path = Utility.get_relative_path(next_md, os.path.dirname(md_path))
+            if not previous_md:
+                Logger.log_error_or_warning(previous_title)
+            rel_path = Utility.get_relative_path(next_md, os.path.dirname(md_path)) if next_md else ''
             link_to_next = f'Next Chapter: {self.MD_LINK.format(next_title, pathlib.Path(rel_path).as_posix())}'
-
+            if not next_md:
+                Logger.log_error_or_warning(next_title)
         return link_to_guide_toc, link_to_next, link_to_previous
 
     @staticmethod
     def __get_title_and_full_path(headers: list, md_file) -> Tuple[str, str]:
         return next(
             ((header.heading, header.full_path) for header in headers if header.file == md_file and header.level == 1),
-            ('Error, no level 1 title found in chapter', '')
+            (f'Error, no level 1 title found in chapter {md_file}', '')
         )
 
     def __create_table_of_contents(self, headers: list):
@@ -577,7 +586,7 @@ class ValidateInternalLinks(object):
     def __extract_outgoing_links(self, md_path: str, content: str):
         links = list(UsageGuide.INLINE_LINK_RE.findall(content))
         for key, value in links:
-            if not value.startswith('http'):  # internal link
+            if not value.startswith('http') and not value.startswith('s3://'):  # internal link
                 link_specs = self.outgoings.get(md_path, [])
                 link_specs.append((key, value))
                 self.outgoings[md_path] = link_specs
@@ -597,7 +606,7 @@ class ValidateInternalLinks(object):
                 anchors.append(anchor_str)
                 self.anchors[md_path] = anchors
 
-    def validate(self, mid):
+    def validate(self, menu_id=None):
         self.__reload()
         for md_path, out_specs in self.outgoings.items():
             for text, link in out_specs:

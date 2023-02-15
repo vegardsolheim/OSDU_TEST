@@ -88,6 +88,8 @@ Document  →  GeoContexts[].GeoPoliticalEntityID
 EarthModelInterpretation  →  GeoContexts[].GeoPoliticalEntityID
 FaultInterpretation  →  GeoContexts[].GeoPoliticalEntityID
 FaultSystem  →  GeoContexts[].GeoPoliticalEntityID
+FluidBoundaryInterpretation  →  GeoContexts[].GeoPoliticalEntityID
+FormationIntegrityTest  →  GeoContexts[].GeoPoliticalEntityID
 GenericImage  →  GeoContexts[].GeoPoliticalEntityID
 GenericProperty  →  GeoContexts[].GeoPoliticalEntityID
 GenericRepresentation  →  GeoContexts[].GeoPoliticalEntityID
@@ -112,8 +114,10 @@ ProcessedInSAR  →  GeoContexts[].GeoPoliticalEntityID
 ReservoirCompartmentInterpretation  →  GeoContexts[].GeoPoliticalEntityID
 RockFluidOrganizationInterpretation  →  GeoContexts[].GeoPoliticalEntityID
 RockFluidUnitInterpretation  →  GeoContexts[].GeoPoliticalEntityID
+RockImage  →  GeoContexts[].GeoPoliticalEntityID
 RockSampleAnalysis  →  GeoContexts[].GeoPoliticalEntityID
 SealedSurfaceFramework  →  GeoContexts[].GeoPoliticalEntityID
+SealedVolumeFramework  →  GeoContexts[].GeoPoliticalEntityID
 SeismicBinGrid  →  GeoContexts[].GeoPoliticalEntityID
 SeismicFault  →  GeoContexts[].GeoPoliticalEntityID
 SeismicHorizon  →  GeoContexts[].GeoPoliticalEntityID
@@ -151,8 +155,8 @@ class "WellboreSC" <<master-data>> {
 CountryID
 }
 }
-"Abstract" -->  "GeoPoliticalEntity" 
-"MasterData" -->  "GeoPoliticalEntity" 
+"Abstract" -->  "GeoPoliticalEntity"
+"MasterData" -->  "GeoPoliticalEntity"
 abstract "AbstractMaster" <<Abstraction>>
 "GeoPoliticalEntity" -right-|>  "AbstractMaster"
 }
