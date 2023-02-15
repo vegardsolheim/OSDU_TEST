@@ -449,6 +449,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Delta**<br>
   (ProspectType) Reservoir is river deposits at the marine margin. Delta is represented as ProspectType in OSDU.<br>
     &rarr; _OSDU types/schemas:_ [AbstractGeoProspectContext](../../E-R/abstract/AbstractGeoProspectContext.1.0.0.md), [master-data--Prospect](../../E-R/master-data/Prospect.1.0.0.md)
+<a name="Denormalization-And-Counter-Configuration"></a>
+* **Denormalization And Counter Configuration**<br>
+  (OSDU entity type **DenormalizationAndCounterConfiguration** in group-type reference-data) Description: _A configuration to support platform-specific de-normalization and related object counting. The reference-value code (becoming part of the id) identifies the target entity type for the configuration._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--DenormalizationAndCounterConfiguration](../../E-R/reference-data/DenormalizationAndCounterConfiguration.1.0.0.md)
 <a name="Department"></a>
 * **Department**<br>
   (GeoPoliticalEntityType) Area governed by a Department-like related system. Department is represented as GeoPoliticalEntityType in OSDU.<br>
@@ -996,6 +1000,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **In SAR Processing Type**<br>
   (OSDU entity type **InSARProcessingType** in group-type reference-data) Description: _Describes what main process or workflow manipulated the data before arriving at its current state or that it is as acquired_<br>
     &rarr; _OSDU types/schemas:_ [reference-data--InSARProcessingType](../../E-R/reference-data/InSARProcessingType.1.0.0.md)
+<a name="Index-Property-Path-Configuration"></a>
+* **Index Property Path Configuration**<br>
+  (OSDU entity type **IndexPropertyPathConfiguration** in group-type reference-data) Description: _IndexPropertyPathConfiguration contains the de-normalization configuration settings for index schemas. The record id contains the kind so that there is a unique relationship between the kind and the kind's index extensions._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--IndexPropertyPathConfiguration](../../E-R/reference-data/IndexPropertyPathConfiguration.1.0.0.md)
 <a name="Indexable-Element"></a>
 * **Indexable Element**<br>
   (OSDU entity type **IndexableElement** in group-type reference-data) Description: _IndexableElement follows the RESQML pattern. IndexableElement is used to 1) contain geometry within a representation, 2) attach properties to a representation, 3) identify portions of a representation when expressing a representation identity, and 4) construct a sub-representation from an existing representation. Several specialized indexable elements, e.g., hinge node faces, have been included to add higher order geometry to a grid representation, and are not available for other purposes._<br>
@@ -2537,6 +2545,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Wellbore Reason**<br>
   (OSDU entity type **WellboreReason** in group-type reference-data) Description: _The reason why a Wellbore has been drilled._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--WellboreReason](../../E-R/reference-data/WellboreReason.1.0.0.md)
+<a name="Wellbore-SC"></a>
+* **Wellbore SC**<br>
+  (OSDU entity type **WellboreSC** in group-type master-data) Description: _The side-car record containing de-normalized contents as well as counters of selected types of children. The id if the record is deterministic: if the WellboreID is "partition-id:master-data--Wellbore:fefe8b8f-95f0-454b-83b6-b4c0635fd6b0:1655558605929332" then the WellboreSC record id is  "partition-id:master-data--WellboreSC:fefe8b8f-95f0-454b-83b6-b4c0635fd6b0"._<br>
+    &rarr; _OSDU types/schemas:_ [master-data--WellboreSC](../../E-R/master-data/WellboreSC.1.0.0.md)
 <a name="Wellbore-Trajectory"></a>
 * **Wellbore Trajectory**<br>
   (OSDU entity type **WellboreTrajectory** in group-type work-product-component) Description: _Work Product Component describing an individual instance of a wellbore trajectory data object. Also called a deviation survey, wellbore trajectory is data that is used to calculate the position and spatial uncertainty of a planned or actual wellbore in 2-dimensional and 3-dimensional space._<br>

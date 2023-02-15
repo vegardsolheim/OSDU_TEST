@@ -57,35 +57,60 @@
                 "items": {
                   "type": "object",
                   "title": "Path",
-                  "description": "The list of path definitions to derive the property value from.",
+                  "description": "A single path definition to derive a property value from.",
                   "properties": {
-                    "RelatedObjectID": {
-                      "type": "string",
-                      "description": "The path to the property containing the ID of the target record to chase. This property is only populated if the property is extracted from a related object, which must be chased. If the property is derived from 'within' the same record, which triggered the indexing, the RelatedObjectID is left absent or null."
-                    },
-                    "RelatedObjectKind": {
-                      "type": "string",
-                      "description": "The kind or schema id expected as the target object type. This property is only populated if the property is extracted from a related object, which must be chased. If the property is derived from 'within' the same record, which triggered the indexing, the RelatedObjectKind is left absent or null."
-                    },
-                    "RelatedConditionProperty": {
-                      "type": "string",
-                      "description": "The property of the target record, which needs subjected to the conditional matching."
-                    },
-                    "RelatedConditionMatches": {
-                      "type": "array",
-                      "description": "The RelatedConditionProperty values, which need to match in order to be accepted as de-normalized value(s). If the Policy is ExtractFirstMatch, the list is prioritized and the first match is accepted as final value. Policy ExtractAllMatches collects all matching values as array.",
-                      "items": {
-                        "type": "string"
+                    "RelatedObjectsSpec": {
+                      "type": "object",
+                      "description": "The specification to extract related objects, from which to derived the ValueExtraction. If this property is empty or absent, the ValueExtraction is done on the current object to be indexed.",
+                      "title": "RelatedObjectsSpec",
+                      "properties": {
+                        "RelatedObjectID": {
+                          "type": "string",
+                          "description": "The path to the property containing the ID of the target record to chase. This property is only populated if the property is extracted from a related object, which must be chased. If the property is derived from 'within' the same record, which triggered the indexing, the RelatedObjectID is left absent or null."
+                        },
+                        "RelatedObjectKind": {
+                          "type": "string",
+                          "description": "The kind or schema id expected as the target object type. This property is only populated if the property is extracted from a related object, which must be chased. If the property is derived from 'within' the same record, which triggered the indexing, the RelatedObjectKind is left absent or null."
+                        },
+                        "RelatedConditionProperty": {
+                          "type": "string",
+                          "description": "The property of the target record, which needs subjected to the conditional matching."
+                        },
+                        "RelatedConditionMatches": {
+                          "type": "array",
+                          "description": "The RelatedConditionProperty values, which need to match in order to be accepted as de-normalized value(s). If the Policy is ExtractFirstMatch, the list is prioritized and the first match is accepted as final value. Policy ExtractAllMatches collects all matching values as array.",
+                          "items": {
+                            "type": "string"
+                          }
+                        }
                       }
                     },
-                    "ValuePath": {
-                      "type": "string",
-                      "description": "The path to the property from where to extract the de-normalized value."
+                    "ValueExtraction": {
+                      "type": "object",
+                      "description": "The instructions from where to derive the value.",
+                      "title": "ValueExtraction",
+                      "properties": {
+                        "RelatedConditionProperty": {
+                          "type": "string",
+                          "description": "The property of the target record, which needs subjected to the conditional matching."
+                        },
+                        "RelatedConditionMatches": {
+                          "type": "array",
+                          "description": "The RelatedConditionProperty values, which need to match in order to be accepted as de-normalized value(s). If the Policy is ExtractFirstMatch, the list is prioritized and the first match is accepted as final value. Policy ExtractAllMatches collects all matching values as array.",
+                          "items": {
+                            "type": "string"
+                          }
+                        },
+                        "ValuePath": {
+                          "type": "string",
+                          "description": "The path to the property from where to extract the de-normalized value."
+                        }
+                      },
+                      "required": [
+                        "ValuePath"
+                      ]
                     }
-                  },
-                  "required": [
-                    "ValuePath"
-                  ]
+                  }
                 }
               }
             }

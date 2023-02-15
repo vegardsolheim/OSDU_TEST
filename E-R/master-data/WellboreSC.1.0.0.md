@@ -7,7 +7,7 @@
 # WellboreSC [Status: Pending]
 The side-car record containing de-normalized contents as well as counters of selected types of children. The id if the record is deterministic: if the WellboreID is "partition-id:master-data--Wellbore:fefe8b8f-95f0-454b-83b6-b4c0635fd6b0:1655558605929332" then the WellboreSC record id is  "partition-id:master-data--WellboreSC:fefe8b8f-95f0-454b-83b6-b4c0635fd6b0".
 * **This is a side-car object**, which delivers bounded context for the domain, extending:
-   * `osdu:wks:master-data--Wellbore:*.*.*` &rarr; [Wellbore](Wellbore.1.2.0.md) via relationship property `WellboreID`
+   * `osdu:wks:master-data--Wellbore:*.*.*` &rarr; [Wellbore](Wellbore.1.3.0.md) via relationship property `WellboreID`
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--WellboreSC:1.0.0`
 * Schema status: DEVELOPMENT
 * Governance Authorities: OSDU
@@ -90,7 +90,7 @@ The side-car record containing de-normalized contents as well as counters of sel
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
-|data.WellboreID &rarr; [Wellbore](Wellbore.1.2.0.md)| |string|required|Wellbore ID|Mandatory identifier of the parent wellbore.|<code>^[\w\-\.]+:master-data\-\-Wellbore:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Wellbore](Wellbore.1.2.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:master-data--Wellbore:8816:1652000049283371|
+|data.WellboreID &rarr; [Wellbore](Wellbore.1.3.0.md)| |string|required|Wellbore ID|Mandatory identifier of the parent wellbore.|<code>^[\w\-\.]+:master-data\-\-Wellbore:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Wellbore](Wellbore.1.3.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:master-data--Wellbore:8816:1652000049283371|
 |data.Name| |string|optional|Name|The name of the Wellbore, derived from related Wellbore record, data.FacilityName.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|L15-FA-103|
 |data.ConfigurationID &rarr; [DenormalizationAndCounterConfiguration](../reference-data/DenormalizationAndCounterConfiguration.1.0.0.md)| |string|optional|ConfigurationID|The reference to the configuration to populate this side-car record.|<code>^[\w\-\.]+:reference-data\-\-DenormalizationAndCounterConfiguration:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [DenormalizationAndCounterConfiguration](../reference-data/DenormalizationAndCounterConfiguration.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--DenormalizationAndCounterConfiguration:Wellbore:1655558605929332|
 |_data.Denormalized_| |_object_|_optional_|_Denormalized Properties_|_A dedicated structure for derived/denormalized property values. This group of properties is derived from other locations in the schema for easier discovery, simple matching or simple data organization. Some properties may have a more fuzzy meaning than the original sources. For precise definitions, please consult the array values._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|

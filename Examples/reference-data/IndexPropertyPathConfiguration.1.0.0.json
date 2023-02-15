@@ -66,13 +66,21 @@
         "Policy": "Example Policy",
         "Paths": [
           {
-            "RelatedObjectID": "Example RelatedObjectID",
-            "RelatedObjectKind": "Example RelatedObjectKind",
-            "RelatedConditionProperty": "Example RelatedConditionProperty",
-            "RelatedConditionMatches": [
-              "Example RelatedConditionMatches"
-            ],
-            "ValuePath": "Example ValuePath"
+            "RelatedObjectsSpec": {
+              "RelatedObjectID": "Example RelatedObjectID",
+              "RelatedObjectKind": "Example RelatedObjectKind",
+              "RelatedConditionProperty": "Example RelatedConditionProperty",
+              "RelatedConditionMatches": [
+                "Example RelatedConditionMatches"
+              ]
+            },
+            "ValueExtraction": {
+              "RelatedConditionProperty": "Example RelatedConditionProperty",
+              "RelatedConditionMatches": [
+                "Example RelatedConditionMatches"
+              ],
+              "ValuePath": "Example ValuePath"
+            }
           }
         ]
       }
