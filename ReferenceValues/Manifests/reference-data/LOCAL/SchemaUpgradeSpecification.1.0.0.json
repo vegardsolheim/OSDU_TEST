@@ -1374,8 +1374,8 @@
         ],
         "SourceKind": "osdu:wks:master-data--WellboreOpening:1.0.0",
         "TargetKind": "osdu:wks:master-data--WellboreOpening:1.1.0",
-        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeSpecification.1.0.0.xlsx; commit SHA 2690d404.",
-        "CommitDate": "2023-02-11T07:44:04+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeSpecification.1.0.0.xlsx; commit SHA 19a1c16c.",
+        "CommitDate": "2023-02-16T12:06:22+00:00"
       }
     },
     {
