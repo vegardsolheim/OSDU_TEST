@@ -32,9 +32,6 @@ abstract "NameAlias[]" <<nested array>>
 
 class "Reference Data Relationships" <<reference-data>> {
 ==
-"data.FacetIDs[].FacetRoleID" → FacetRole
-"data.FacetIDs[].FacetTypeID" → FacetType
-==
 "data.NameAlias[].AliasNameTypeID" → AliasNameType
 "data.NameAlias[].DefinitionOrganisationID" → StandardsOrganisation
 ==

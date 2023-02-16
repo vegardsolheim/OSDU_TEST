@@ -12,7 +12,7 @@ schema standard but widely accepted in, e.g., Open API Specification 3 standards
 
 ### Appendix D.1.1 Known Deviations
 
-JSON schemas declare a global identity  via the `$id` keyword. OSDU schemas come with populated `$id` values, however,
+JSON schemas declare a global identity via the `$id` keyword. OSDU schemas come with populated `$id` values, however,
 the urls are not resolvable. Example:
 
 ```json
@@ -21,18 +21,18 @@ the urls are not resolvable. Example:
 }
 ```
 
-There is no server at `schema.osdu.opengroup.org` serving the schemas. Instead, OSDU schemas are resolved by the Schema 
-service, see [Appendix A.2 OSDU System Services](90-References.md#appendix-a2-osdu-system-services). 
+There is no server at `schema.osdu.opengroup.org` serving the schemas. Instead, OSDU schemas are resolved by the Schema
+service, see [Appendix A.2 OSDU System Services](90-References.md#appendix-a2-osdu-system-services).
 
 ### Appendix D.1.2 Schema Resolution Recommendations
 
 Given the above deviation, here the OSDU platform recommendation:
 
 > 1. **Do not use or rely on `$id`!**
-> 2. **Use** the OSDU's system **Schema Service** to resolve schemas instead (see 
-     [OSDU Schema Service API](https://community.opengroup.org/osdu/platform/system/schema-service/-/blob/master/docs/api/schema_openapi.yaml), 
-      more links in [Appendix A.2 OSDU System Services](90-References.md#appendix-a2-osdu-system-services))
-> 3. The Schema service identifies schemas by `kind`, see below and 
+> 2. **Use** the OSDU's system **Schema Service** to resolve schemas instead (see
+     [OSDU Schema Service API](https://community.opengroup.org/osdu/platform/system/schema-service/-/blob/master/docs/api/schema_openapi.yaml),
+     more links in [Appendix A.2 OSDU System Services](90-References.md#appendix-a2-osdu-system-services))
+> 3. The Schema service identifies schemas by `kind`, see below and
      [6.1.2 Record `kind`](06-LifecycleProperties.md#612-record-kind).
 
 ### Appendix D.1.3 Schema Identifier `kind` Limitations
@@ -49,7 +49,7 @@ osdu:wks:master-data--BhaRun:1.0.0
 ```
 
 In relationship validation the casing **_is_** significant, e.g., in the `"pattern"` values defining the expected target
-types[^2]. 
+types[^2].
 
 It is safe to follow the OSDU naming convention which uses for
 
@@ -67,7 +67,7 @@ It is safe to follow the OSDU naming convention which uses for
 
 ## Appendix D.2 OSDU Schema Design Patterns
 
-The following sections explain aspects of OSDU schema design. 
+The following sections explain aspects of OSDU schema design.
 
 ### Appendix D.2.1 Schema Fragments
 
@@ -75,18 +75,18 @@ Frequently used schema fragments can be defined as separate schema definitions a
 advantageous to standardization and keeps schemas smaller. Such schema fragments are organized under the abstract
 folder; there is no formal group-type. Schema fragments receive their own kind as `osdu:wks:AbstractSomething:1.0.0`,
 which is the schema identifier. References will be resolved during the registration of the _consuming_ schema via
-the `"$ref": "osdu:wks:AbstractSomething:1.0.0"`. During the schema creation phase the references are expressed via 
+the `"$ref": "osdu:wks:AbstractSomething:1.0.0"`. During the schema creation phase the references are expressed via
 relative file paths, both in [Authoring](../../Authoring) and [Generated](../../Generated) folders,
-e.g., `"$ref": "../abstract/AbstractLegalTags.1.0.0.json"`. When the 
+e.g., `"$ref": "../abstract/AbstractLegalTags.1.0.0.json"`. When the
 [SchemaRegistrationResources](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu)
 are published on the OSDU Schema Mirror Site, the relative file references are replaced by the formal schema
-fragment `kind`s or identifiers, e.g., `"$ref": "osdu:wks:AbstractLegalTags:1.0.0"`. The _SchemaRegistrationResources_ 
+fragment `kind`s or identifiers, e.g., `"$ref": "osdu:wks:AbstractLegalTags:1.0.0"`. The _SchemaRegistrationResources_
 are JSON payloads ready to be registered with the Schema Service (after replacing the `{{schema-authority}}` variables).
 
-Schema fragments can also be used to create boilerplate class definitions for elements useful outside the host 
-objects. One gode generator is, e.g., [quicktype](https://quicktype.io). An example of such application is the 
+Schema fragments can also be used to create boilerplate class definitions for elements useful outside the host
+objects. One gode generator is, e.g., [quicktype](https://quicktype.io). An example of such application is the
 [AbstractPersistableReference](../../E-R/abstract/AbstractPersistableReference.1.0.0.md), which is a schema fragment
-not referenced by any OSDU schemas, however, the string serialized version is used in a number of places as 
+not referenced by any OSDU schemas, however, the string serialized version is used in a number of places as
 "persistableReference". This schema fragment allows the generation of code to produce such string serializations.
 
 ### Appendix D.2.2 Nested Objects
@@ -97,13 +97,13 @@ fragments which only occur once.
 
 Code generators will not create independent class definitions.
 
-Practicalities in context of schema proposal workbooks are described in 
+Practicalities in context of schema proposal workbooks are described in
 [Appendix C.9.2 Composition by Nesting](92-Proposals.md#appendix-c92-composition-by-nesting).
 
 ### Appendix D.2.3 Side-Car Extensions
 
 OSDU aims to be a cross-domain platform. Some core entities like Well and Wellbore are relevant tom many domains, which
-may want to associate domain specific properties with the entities. 
+may want to associate domain specific properties with the entities.
 
 **Goal 1: "Slim Entities"**
 
@@ -122,7 +122,7 @@ all other domains. As a consequence schema must be split into,
 
 **Side-Car Pattern for Schemas**
 
-The shared context is captured by the 'main', domain-independent entities as schema definition - in the analogy the 
+The shared context is captured by the 'main', domain-independent entities as schema definition - in the analogy the
 'motorbike'. Bounded context by a domain is added by a side-car schema. The side-car entity extension refers to the
 shared context by `id`. This is illustrated in the following diagram:
 
@@ -131,12 +131,12 @@ shared context by `id`. This is illustrated in the following diagram:
 The center column shows the shared context. Generic discoverability is provided via
 platform services like Search and GIS.
 
-Domain specific extensions are defined by the domains independently. Such extensions can 
+Domain specific extensions are defined by the domains independently. Such extensions can
 use domain driven language, which may be ambiguous outside the bounded domain context.
 
 Often domains create their own Domain Data Management Services (DDMS). Such services
-understand the composition of shared and bounded contexts and can shield applications 
-and users from the complexity of the side-car record implementations. This means that 
+understand the composition of shared and bounded contexts and can shield applications
+and users from the complexity of the side-car record implementations. This means that
 the DDMSs can return the combination of the bounded and shared contexts on queries.
 
 **Example WellPlanningWellbore**
@@ -144,19 +144,20 @@ the DDMSs can return the combination of the bounded and shared contexts on queri
 An example side-car type documentation is given in
 [`osdu:wks:master-data--WellPlanningWellbore:1.0.0`](../../E-R/master-data/WellPlanningWellbore.1.0.0.md).
 
-The practicalities of defining side-car schemas are discussed in 
-[Appendix C.3 SideCar](92-Proposals.md#appendix-c3-sidecar), the actual schema decoration is discussed below in 
+The practicalities of defining side-car schemas are discussed in
+[Appendix C.3 SideCar](92-Proposals.md#appendix-c3-sidecar), the actual schema decoration is discussed below in
 [Appendix D.3.4 `x-osdu-side-car-type-to` Side-Car Relationship](93-OSDU-Schemas.md#appendix-d34-x-osdu-side-car-type-to-side-car-relationship)
 
 ## Appendix D.3 OSDU Extension Tags
 
 JSON standard keywords are extended by OSDU-specific extension decorations following the recommended naming convention
-using an `x-osdu-` prefix. All OSDU decorator keywords are declared as OSDU reference values (FIXED governance) in the 
+using an `x-osdu-` prefix. All OSDU decorator keywords are declared as OSDU reference values (FIXED governance) in the
 [reference-data--OSDUJsonExtensions](../../E-R/reference-data/OSDUJsonExtensions.1.0.0.md).
 
 ### Appendix D.3.1 `x-osdu-virtual-properties` VirtualProperties
 
-OSDU schemas are not always yielding 
+OSDU schemas are not always yielding
+
 1. standard properties like `data.Name`
 2. a single location or area.
 
@@ -277,7 +278,7 @@ The scope of `x-osdu-relationship` is the tagged string property.
 </details>
 
 There are cases where a large number of entity types are permitted — the unconstrained part is omitted from the
-structure. An example can be found in [AbstractWPCGroupType](../../E-R/abstract/AbstractWPCGroupType.1.0.0.md), where 
+structure. An example can be found in [AbstractWPCGroupType](../../E-R/abstract/AbstractWPCGroupType.1.0.0.md), where
 the `EntityType` property is omitted and any dataset group-type kinds are permitted:
 
 <details>
@@ -333,11 +334,11 @@ is an empty array, meaning there are no constraints. One example is given in the
 
 ### Appendix D.3.3 `x-osdu-indexing` - Indexing Hints
 
-OSDU schemas often include arrays of objects. Such structures challenge the indexer. Not all arrays of objects 
-**_must_** be open to queries via the Search service. In such cases the arrays may only be returned as part of the 
-payload. In cases where it is required to query object properties in arrays, extra effort is demanded by the indexer. 
-The schema can provide guidance, what type of indexing is appropriate to balance indexing cost and size versus query 
-sophistication. This is controlled by the `x-osdu-indexing` tag. 
+OSDU schemas often include arrays of objects. Such structures challenge the indexer. Not all arrays of objects
+**_must_** be open to queries via the Search service. In such cases the arrays may only be returned as part of the
+payload. In cases where it is required to query object properties in arrays, extra effort is demanded by the indexer.
+The schema can provide guidance, what type of indexing is appropriate to balance indexing cost and size versus query
+sophistication. This is controlled by the `x-osdu-indexing` tag.
 
 The `x-osdu-indexing` tag value is a JSON object; the only property currently in use is `"type"`. The scope of the tag
 is limited to the array the tag decorates. The query syntax depends on the indexing type. It can have the following
@@ -345,7 +346,7 @@ values (ordered from simple/cheap to sophisticated/costly:
 
 | `x-osdu-indexing` Value | Description                                                                                                                                                                         |
 |-------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| `{"type":"object"}`     | No visibility of array object member properties to queries but the array objects are returned in the Search response payload.                                                       | 
+| `{"type":"object"}`     | No visibility of array object member properties to queries but the array objects are returned in the Search response payload.                                                       |
 | `{"type":"flattened"}`  | No conditional expressions involving array properties. See [Elastic Search documentation](https://www.elastic.co/guide/en/elasticsearch/reference/master/flattened.html#flattened). |
 | `{"type":"nested"}`     | Conditional expressions enabled, see [Elastic Search documentation](https://www.elastic.co/guide/en/elasticsearch/reference/master/nested.html#nested).                             |
 
@@ -420,12 +421,11 @@ values (ordered from simple/cheap to sophisticated/costly:
 
 </details>
 
-
 ### Appendix D.3.4 `x-osdu-side-car-type-to` Side-Car Relationship
 
 This extension tag declares a schema as a 'side-car' extension to a main schema ('motorbike'). The value of the tag is a
 JSON object similar to `x-osdu-relationship`, i.e., consisting of a relationship target definition and a root 'data'
-property name holding the relationship value. 
+property name holding the relationship value.
 
 <details>
 
@@ -447,11 +447,10 @@ property name holding the relationship value.
 
 </details>
 
-For reference, here the documentation for [WellPlanningWellbore](../../E-R/master-data/WellPlanningWellbore.1.0.0.md), 
+For reference, here the documentation for [WellPlanningWellbore](../../E-R/master-data/WellPlanningWellbore.1.0.0.md),
 which indicates the side-car status in the overview:
 
 ![SidecarDocumentationExample.png](Illustrations/90-Appendix/SidecarDocumentationExample.png)
-
 
 ### Appendix D.3.5 `x-osdu-schema-source` Source
 
@@ -459,24 +458,56 @@ The `x-osdu-schema-source` decorator simply carries the `kind`, for example:
 
 ```json
 {
-   "x-osdu-schema-source": "osdu:wks:master-data--Wellbore:1.1.0"
+  "x-osdu-schema-source": "osdu:wks:master-data--Wellbore:1.1.0"
 }
 ```
 
 This makes it easy to evaluate the entity type at hand when parsing the JSON schema definition. The tag is located at
 root level. The scope of this value is the schema itself.
 
-### Appendix D.3.6 Other Decorators
+### Appendix D.3.6 Reference Value Governance Definition
 
-A few more decorators are declared and in use. The full list is documented using the 
-[reference-data--OSUJsonExtensions](../../E-R/reference-data/OSDUJsonExtensions.1.0.0.md) catalog. Each of the tags is 
+This custom JSON tag indicates the schema governance model for reference value schemas. Values are
+
+* **FIXED** like an enumeration with OSDU standard contents,
+* **OPEN** OSDU standard contents, which however be extended by customers,
+* **LOCAL** OSDU examples; contents expected to be defined by the customer.
+
+There is another optional extension tag `x-osdu-governance-authorities`, which is informal only. It lists the
+authorities or organisations, which are producing the reference value list content.
+
+**Scope:** Reference value type schema.
+
+<details>
+
+<summary markdown="span">Example <code>x-osdu-governance-model</code> setting for AdditiveRole</summary>
+
+<OsduImportJSON>[Full schema for AdditiveRole](../../Generated/reference-data/AdditiveRole.1.0.0.json#only.x-osdu-schema-source|x-osdu-governance-model|x-osdu-governance-authorities)</OsduImportJSON>
+
+```json
+{
+  "x-osdu-schema-source": "osdu:wks:reference-data--AdditiveRole:1.0.0",
+  "x-osdu-governance-model": "OPEN",
+  "x-osdu-governance-authorities": [
+    "PPDM"
+  ]
+}
+```
+
+</details>
+
+
+### Appendix D.3.7 Other Decorators
+
+A few more decorators are declared and in use. The full list is documented using the
+[reference-data--OSUJsonExtensions](../../E-R/reference-data/OSDUJsonExtensions.1.0.0.md) catalog. Each of the tags is
 explained by `data.Description`. The scope of the value is given.
 
 ---
 
 ## Appendix D.4 Schema Upgrade
 
-OSDU schemas undergo evolutionary growth following the principles of semantic versioning, 
+OSDU schemas undergo evolutionary growth following the principles of semantic versioning,
 [https://semver.org](https://semver.org). To enable (automated) upgrades, OSDU data Definitions provides resources to
 enable upgrade. Very often, better upgrades can be performed with contextual knowledge, i.e., knowledge about usage
 patterns, custom reference-data values present in the platform.
@@ -485,15 +516,15 @@ The resources support two kinds of upgrades, structural upgrades and reference-d
 
 ### Appendix D.4.1 Schema Upgrade
 
-OSDU data Definitions provides default schema upgrade configurations in the 
+OSDU data Definitions provides default schema upgrade configurations in the
 [SchemaUpgradeResources folder](../../SchemaUpgradeResources). Instructions are expressed as
 [JOLT operations](https://github.com/bazaarvoice/jolt#readme). The default transformation changes the record kind from
 the previous version to the next version. An expected value is added so that the data Definitions script can test that
 the values was actually transformed.
 
-OSDU data Definitions and Operators can augment the operations list - the JOLT operations are kept in 
-[reference-data--SchemaUpgradeSpecification](../../E-R/reference-data/SchemaUpgradeSpecification.1.0.0.md), which is 
-under LOCAL governance. For detailed examples, please see the 
+OSDU data Definitions and Operators can augment the operations list - the JOLT operations are kept in
+[reference-data--SchemaUpgradeSpecification](../../E-R/reference-data/SchemaUpgradeSpecification.1.0.0.md), which is
+under LOCAL governance. For detailed examples, please see the
 [WorkedExamples/Upgrades](../../Examples/WorkedExamples/Upgrades/README.md).
 
 ### Appendix D.4.2 Reference Value Upgrade
@@ -503,9 +534,12 @@ values have been deprecated and superseded by better codes.
 
 OSDU Data Definitions transforms the deprecation information into upgrade look-up tables. At the same time, the usage of
 the reference-data types is known via the schema definitions. This usage information is packaged together with the value
-look-up into [reference-data--ReferenceValueUpgradeLookUp](../../E-R/reference-data/ReferenceValueUpgradeLookUp.1.0.0.md)) to feed the Schema Upgrade Service. 
+look-up
+into [reference-data--ReferenceValueUpgradeLookUp](../../E-R/reference-data/ReferenceValueUpgradeLookUp.1.0.0.md)) to
+feed the Schema Upgrade Service.
 
-A number of examples have been worked out in the [WorkedExamples/Upgrades](../../Examples/WorkedExamples/Upgrades/README.md).
+A number of examples have been worked out in
+the [WorkedExamples/Upgrades](../../Examples/WorkedExamples/Upgrades/README.md).
 
 ---
 
@@ -518,6 +552,9 @@ A number of examples have been worked out in the [WorkedExamples/Upgrades](../..
 ---
 
 Footnotes:
-[^1]: Search issue recorded in the community with [#94](https://community.opengroup.org/osdu/platform/system/search-service/-/issues/94).
-[^2]: Schema [issue #108](https://community.opengroup.org/osdu/platform/system/schema-service/-/issues/108) to enforce checks to avoid casing aliasing.
-[^3]: Projected coordinate reference systems allow the correction of azimuth angles from projected Grid North and True North, which is not possible for geographic CRSs.
+[^1]: Search issue recorded in the community
+with [#94](https://community.opengroup.org/osdu/platform/system/search-service/-/issues/94).
+[^2]: Schema [issue #108](https://community.opengroup.org/osdu/platform/system/schema-service/-/issues/108) to enforce
+checks to avoid casing aliasing.
+[^3]: Projected coordinate reference systems allow the correction of azimuth angles from projected Grid North and True
+North, which is not possible for geographic CRSs.
