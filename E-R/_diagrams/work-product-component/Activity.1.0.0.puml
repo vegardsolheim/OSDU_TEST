@@ -42,8 +42,6 @@ abstract "Artefacts[]" <<nested array>>
 "Activity" --> "*" "AnyDataset" : "Datasets[]"
 class "ActivityTemplate" <<master-data>>
 "Activity" --> "1" "ActivityTemplate" : "ActivityTemplateID"
-class "AnyMasterData" <<master-data>>
-"Activity" --> "1" "AnyMasterData" : "ParentProjectID"
 class "Basin" <<master-data>>
 abstract "GeoContexts[]" <<nested array>>
 "Activity" *-- "*" "GeoContexts[]"
@@ -62,13 +60,8 @@ class "Play" <<master-data>>
 "GeoContexts[]" --> "1" "Play" : "PlayID"
 class "Prospect" <<master-data>>
 "GeoContexts[]" --> "1" "Prospect" : "ProspectID"
-class "AnyWorkProductComponent" <<work-product-component>>
-"Activity" --> "1" "AnyWorkProductComponent" : "ParentActivityID"
-"Activity" --> "*" "AnyWorkProductComponent" : "PriorActivityIDs[]"
 
 class "Reference Data Relationships" <<reference-data>> {
-==
-"data.ActivityStates[].ActivityStatusID" → ActivityStatus
 ==
 "data.Artefacts[].RoleID" → ArtefactRole
 ==
@@ -76,8 +69,6 @@ class "Reference Data Relationships" <<reference-data>> {
 "data.GeoContexts[].GeoTypeID" → GeoPoliticalEntityType
 "data.GeoContexts[].GeoTypeID" → PlayType
 "data.GeoContexts[].GeoTypeID" → ProspectType
-==
-"data.LastActivityState.ActivityStatusID" → ActivityStatus
 ==
 "data.LineageAssertions[].LineageRelationshipType" → LineageRelationshipType
 ==
@@ -87,7 +78,6 @@ class "Reference Data Relationships" <<reference-data>> {
 ==
 "data.SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID" → CoordinateReferenceSystem
 "data.SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID" → CoordinateReferenceSystem
-"data.SpatialArea.AsIngestedCoordinates.VerticalUnitID" → UnitOfMeasure
 ==
 "data.SpatialArea.QualitativeSpatialAccuracyTypeID" → QualitativeSpatialAccuracyType
 "data.SpatialArea.QuantitativeAccuracyBandID" → QuantitativeAccuracyBand
@@ -96,7 +86,6 @@ class "Reference Data Relationships" <<reference-data>> {
 ==
 "data.SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID" → CoordinateReferenceSystem
 "data.SpatialPoint.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID" → CoordinateReferenceSystem
-"data.SpatialPoint.AsIngestedCoordinates.VerticalUnitID" → UnitOfMeasure
 ==
 "data.SpatialPoint.QualitativeSpatialAccuracyTypeID" → QualitativeSpatialAccuracyType
 "data.SpatialPoint.QuantitativeAccuracyBandID" → QuantitativeAccuracyBand

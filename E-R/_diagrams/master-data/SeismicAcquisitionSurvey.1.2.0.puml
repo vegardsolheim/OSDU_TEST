@@ -24,7 +24,7 @@ skinparam class {
 }
 package "SeismicAcquisitionSurvey Outgoing Relationships View" <<rectangle>>
 {
-class "<size:48>SeismicAcquisitionSurvey</size>" as SeismicAcquisitionSurvey <<master-data>>
+class "<size:36>SeismicAcquisitionSurvey</size>" as SeismicAcquisitionSurvey <<master-data>>
 class "AnyGroupTypeObject" <<any-group-type>>
 abstract "Parameters[]" <<nested array>>
 "SeismicAcquisitionSurvey" *-- "*" "Parameters[]"
@@ -36,8 +36,6 @@ class "ActivityTemplate" <<master-data>>
 "SeismicAcquisitionSurvey" --> "1" "ActivityTemplate" : "ActivityTemplateID"
 class "Agreement" <<master-data>>
 "SeismicAcquisitionSurvey" --> "*" "Agreement" : "ContractIDs[]"
-class "AnyMasterData" <<master-data>>
-"SeismicAcquisitionSurvey" --> "1" "AnyMasterData" : "ParentProjectID"
 class "Basin" <<master-data>>
 abstract "GeoContexts[]" <<nested array>>
 "SeismicAcquisitionSurvey" *-- "*" "GeoContexts[]"
@@ -82,8 +80,6 @@ class "Reference Data Relationships" <<reference-data>> {
 ==
 "data.AcquisitionTypeID" → SeismicAcquisitionType
 ==
-"data.ActivityStates[].ActivityStatusID" → ActivityStatus
-==
 "data.Contractors[].ContractorTypeID" → ContractorType
 ==
 "data.EnergySourceTypeID" → SeismicEnergySourceType
@@ -94,8 +90,6 @@ class "Reference Data Relationships" <<reference-data>> {
 "data.GeoContexts[].GeoTypeID" → GeoPoliticalEntityType
 "data.GeoContexts[].GeoTypeID" → PlayType
 "data.GeoContexts[].GeoTypeID" → ProspectType
-==
-"data.LastActivityState.ActivityStatusID" → ActivityStatus
 ==
 "data.NameAliases[].AliasNameTypeID" → AliasNameType
 "data.NameAliases[].DefinitionOrganisationID" → StandardsOrganisation
