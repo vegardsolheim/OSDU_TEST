@@ -444,6 +444,7 @@ FluidBoundaryInterpretation  →  TechnicalAssurances[].Reviewers[].Organisation
 FormationIntegrityTest  →  TechnicalAssurances[].Reviewers[].OrganisationID
 GenericImage  →  TechnicalAssurances[].Reviewers[].OrganisationID
 GenericProperty  →  TechnicalAssurances[].Reviewers[].OrganisationID
+GenericRepresentation  →  NameAliases[].DefinitionOrganisationID
 GenericRepresentation  →  TechnicalAssurances[].Reviewers[].OrganisationID
 GeoReferencedImage  →  TechnicalAssurances[].Reviewers[].OrganisationID
 GeobodyBoundaryInterpretation  →  TechnicalAssurances[].Reviewers[].OrganisationID

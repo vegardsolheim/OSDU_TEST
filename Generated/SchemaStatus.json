@@ -72,7 +72,7 @@
   "osdu:wks:AbstractWPCActivity:1.0.0": "PUBLISHED",
   "osdu:wks:AbstractWPCActivity:1.1.0": "PUBLISHED",
   "osdu:wks:AbstractWPCGroupType:1.0.0": "PUBLISHED",
-  "osdu:wks:AbstractWPCGroupType:1.1.0": "DEVELOPMENT",
+  "osdu:wks:AbstractWPCGroupType:1.1.0": "PUBLISHED",
   "osdu:wks:AbstractWellboreDrillingReason:1.0.0": "PUBLISHED",
   "osdu:wks:AbstractWellboreDrillingReason:1.1.0": "PUBLISHED",
   "osdu:wks:AbstractWorkProductComponent:1.0.0": "PUBLISHED",

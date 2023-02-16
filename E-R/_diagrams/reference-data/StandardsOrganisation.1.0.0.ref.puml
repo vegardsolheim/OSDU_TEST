@@ -24,7 +24,7 @@ skinparam class {
 }
 package "StandardsOrganisation Referenced-by View" <<rectangle>>
 {
-class "<size:16>StandardsOrganisation</size>" as StandardsOrganisation <<reference-data>>
+class "<size:24>StandardsOrganisation</size>" as StandardsOrganisation <<reference-data>>
 left to right direction
 class "StandardsOrganisation" <<reference-data>>
 package "abstract Entities" as Abstract <<frame>>
@@ -376,6 +376,9 @@ WellheadConnection  →  NameAlias[].DefinitionOrganisationID
 WordFormatType  →  NameAlias[].DefinitionOrganisationID
 WorkflowPersonaType  →  NameAlias[].DefinitionOrganisationID
 WorkflowUsageType  →  NameAlias[].DefinitionOrganisationID
+}
+abstract "AbstractWPCGroupType" <<Abstraction>> {
+GenericRepresentation  →  NameAliases[].DefinitionOrganisationID
 }
 }
 package "reference-data Entities" as ReferenceData <<frame>>

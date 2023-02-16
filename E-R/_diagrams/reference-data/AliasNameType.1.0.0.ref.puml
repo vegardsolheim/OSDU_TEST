@@ -377,6 +377,9 @@ WordFormatType  →  NameAlias[].AliasNameTypeID
 WorkflowPersonaType  →  NameAlias[].AliasNameTypeID
 WorkflowUsageType  →  NameAlias[].AliasNameTypeID
 }
+abstract "AbstractWPCGroupType" <<Abstraction>> {
+GenericRepresentation  →  NameAliases[].AliasNameTypeID
+}
 }
 "Abstract" -->  "AliasNameType"
 abstract "AbstractReferenceType" <<Abstraction>>

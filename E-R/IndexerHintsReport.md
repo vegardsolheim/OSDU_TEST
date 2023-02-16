@@ -94,6 +94,7 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:AbstractWPCGroupType:1.1.0](abstract/AbstractWPCGroupType.1.1.0.md)|TechnicalAssurances[].Reviewers[]|object (default)|-|
 |&rarr; [osdu:wks:AbstractWPCGroupType:1.1.0](abstract/AbstractWPCGroupType.1.1.0.md)|TechnicalAssurances[].AcceptableUsage[]|flattened|-|
 |&rarr; [osdu:wks:AbstractWPCGroupType:1.1.0](abstract/AbstractWPCGroupType.1.1.0.md)|TechnicalAssurances[].UnacceptableUsage[]|flattened|-|
+|&rarr; [osdu:wks:AbstractWPCGroupType:1.1.0](abstract/AbstractWPCGroupType.1.1.0.md)|NameAliases[]|nested|-|
 
 [Back to TOC](#TOC)
 
@@ -1180,6 +1181,7 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:work-product-component--GenericRepresentation:1.1.0](work-product-component/GenericRepresentation.1.1.0.md)|data.TechnicalAssurances[].Reviewers[]|object (default)|-|
 |&rarr; [osdu:wks:work-product-component--GenericRepresentation:1.1.0](work-product-component/GenericRepresentation.1.1.0.md)|data.TechnicalAssurances[].AcceptableUsage[]|flattened|-|
 |&rarr; [osdu:wks:work-product-component--GenericRepresentation:1.1.0](work-product-component/GenericRepresentation.1.1.0.md)|data.TechnicalAssurances[].UnacceptableUsage[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--GenericRepresentation:1.1.0](work-product-component/GenericRepresentation.1.1.0.md)|data.NameAliases[]|nested|-|
 |&rarr; [osdu:wks:work-product-component--GenericRepresentation:1.1.0](work-product-component/GenericRepresentation.1.1.0.md)|data.GeoContexts[]|nested|-|
 |&rarr; [osdu:wks:work-product-component--GenericRepresentation:1.1.0](work-product-component/GenericRepresentation.1.1.0.md)|data.LineageAssertions[]|flattened|-|
 |&rarr; [osdu:wks:work-product-component--GenericRepresentation:1.1.0](work-product-component/GenericRepresentation.1.1.0.md)|data.IndexableElementCount[]|object (default)|-|

@@ -2387,7 +2387,8 @@
   },
   "abstract--AbstractWPCGroupType.1.1.0": {
     "dependencies": [
-      "AbstractTechnicalAssurance.1.0.0"
+      "AbstractTechnicalAssurance.1.0.0",
+      "AbstractAliasNames.1.0.0"
     ],
     "entity_name": "AbstractWPCGroupType",
     "group": "abstract",
@@ -2419,6 +2420,13 @@
         "cardinality": "*",
         "name": "TechnicalAssurances[]",
         "targetEntity": "AbstractTechnicalAssurance.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "NameAliases[]",
+        "targetEntity": "AbstractAliasNames.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
       }

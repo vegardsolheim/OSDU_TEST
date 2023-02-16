@@ -124,7 +124,8 @@
     "TechnicalAssurances[]": "nested",
     "TechnicalAssurances[].Reviewers[]": "object",
     "TechnicalAssurances[].AcceptableUsage[]": "flattened",
-    "TechnicalAssurances[].UnacceptableUsage[]": "flattened"
+    "TechnicalAssurances[].UnacceptableUsage[]": "flattened",
+    "NameAliases[]": "nested"
   },
   "osdu:wks:AbstractWorkProductComponent:1.0.0": {
     "GeoContexts[]": "nested",
@@ -1998,6 +1999,7 @@
     "data.TechnicalAssurances[].Reviewers[]": "object",
     "data.TechnicalAssurances[].AcceptableUsage[]": "flattened",
     "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened",
+    "data.NameAliases[]": "nested",
     "data.GeoContexts[]": "nested",
     "data.LineageAssertions[]": "flattened",
     "data.IndexableElementCount[]": "object"

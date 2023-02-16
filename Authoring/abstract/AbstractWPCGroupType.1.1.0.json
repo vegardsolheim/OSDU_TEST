@@ -1,5 +1,5 @@
 {
-  "x-osdu-review-status": "Pending",
+  "x-osdu-review-status": "Accepted",
   "$id": "https://schema.osdu.opengroup.org/json/abstract/AbstractWPCGroupType.1.1.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "AbstractWPCGroupType",
@@ -16,10 +16,11 @@
     },
     "DDMSDatasets": {
       "type": "array",
-      "description": "An array of references to content in Domain Data Management Systems. The references are formed as URI following https://www.rfc-editor.org/rfc/rfc3986#page-16. DDMSs are obliged to find the relevant references by inspecting the URI values, if the work-product-component is represented in more than one DDMS.",
+      "title": "DDMS Datasets",
+      "description": "An array of references to content in Domain Data Management Services represented by this work-product-component. The references are formed as URI following https://www.rfc-editor.org/rfc/rfc3986#page-16. DDMSs are obliged to find the relevant references by inspecting the URI values, if the work-product-component is represented in more than one DDMS.",
       "example": [
-        "urn:wdms-1:uuid:20840361-adc0-4842-999b-5639bd07bb38",
-        "eml:///dataspace('Volve_Demo_Horizons_Depth/Volve_Demo_Horizons_Depth')"
+        "urn://wdms-1/uuid:20840361-adc0-4842-999b-5639bd07bb38",
+        "eml://rdms-1/dataspace('Volve_Demo_Horizons_Depth/Volve_Demo_Horizons_Depth')/resqml20.obj_ContinuousProperty(1615d8d2-2a2d-482c-885e-14225b89e90c)"
       ],
       "items": {
         "type": "string"
@@ -71,6 +72,16 @@
       },
       "items": {
         "$ref": "../abstract/AbstractTechnicalAssurance.1.0.0.json"
+      }
+    },
+    "NameAliases": {
+      "type": "array",
+      "description": "Alternative names, including historical, by which this work-product-component is/has been known (it should include all the identifiers).",
+      "x-osdu-indexing": {
+        "type": "nested"
+      },
+      "items": {
+        "$ref": "../abstract/AbstractAliasNames.1.0.0.json"
       }
     }
   }

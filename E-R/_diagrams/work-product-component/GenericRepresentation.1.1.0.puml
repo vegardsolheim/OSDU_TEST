@@ -43,6 +43,9 @@ class "Field" <<master-data>>
 class "GeoPoliticalEntity" <<master-data>>
 "GeoContexts[]" --> "1" "GeoPoliticalEntity" : "GeoPoliticalEntityID"
 class "Organisation" <<master-data>>
+abstract "NameAliases[]" <<nested array>>
+"GenericRepresentation" *-- "*" "NameAliases[]"
+"NameAliases[]" --> "1" "Organisation" : "DefinitionOrganisationID"
 abstract "TechnicalAssurances[]" <<nested array>>
 "GenericRepresentation" *-- "*" "TechnicalAssurances[]"
 abstract "Reviewers[]" <<nested array>>
@@ -89,6 +92,9 @@ class "Reference Data Relationships" <<reference-data>> {
 "data.IndexableElementCount[].IndexableElementID" → IndexableElement
 ==
 "data.LineageAssertions[].LineageRelationshipType" → LineageRelationshipType
+==
+"data.NameAliases[].AliasNameTypeID" → AliasNameType
+"data.NameAliases[].DefinitionOrganisationID" → StandardsOrganisation
 ==
 "data.Role" → RepresentationRole
 ==
