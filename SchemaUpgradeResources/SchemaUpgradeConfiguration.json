@@ -94,6 +94,9 @@
     "osdu:wks:master-data--Wellbore:1.1.1",
     "osdu:wks:master-data--Wellbore:1.2.0"
   ],
+  "osdu:wks:master-data--WellboreOpening:1.1.0": [
+    "osdu:wks:master-data--WellboreOpening:1.0.0"
+  ],
   "osdu:wks:reference-data--AdditiveType:1.0.1": [
     "osdu:wks:reference-data--AdditiveType:1.0.0"
   ],

@@ -97,6 +97,7 @@ A location along a wellbore, _usually_ associated with some aspect of the drilli
 | Included by | [WellboreMarkerSet.1.2.0](../work-product-component/WellboreMarkerSet.1.2.0.md) | VerticalMeasurement | one |  |
 | Included by | [WellboreMarkerSet.1.2.1](../work-product-component/WellboreMarkerSet.1.2.1.md) | VerticalMeasurement | one |  |
 | Included by | [WellboreOpening.1.0.0](../master-data/WellboreOpening.1.0.0.md) | VerticalMeasurement | one |  |
+| Included by | [WellboreOpening.1.1.0](../master-data/WellboreOpening.1.1.0.md) | VerticalMeasurement | one |  |
 | Included by | [WellboreTrajectory.1.0.0](../work-product-component/WellboreTrajectory.1.0.0.md) | VerticalMeasurement | one |  |
 | Included by | [WellboreTrajectory.1.1.0](../work-product-component/WellboreTrajectory.1.1.0.md) | VerticalMeasurement | one |  |
 | Included by | [WellLog.1.0.0](../work-product-component/WellLog.1.0.0.md) | VerticalMeasurement | one |  |

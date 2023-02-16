@@ -90,7 +90,6 @@ class "Reference Data Relationships" <<reference-data>> {
 ==
 "data.SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID" → CoordinateReferenceSystem
 "data.SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID" → CoordinateReferenceSystem
-"data.SpatialArea.AsIngestedCoordinates.VerticalUnitID" → UnitOfMeasure
 ==
 "data.SpatialArea.QualitativeSpatialAccuracyTypeID" → QualitativeSpatialAccuracyType
 "data.SpatialArea.QuantitativeAccuracyBandID" → QuantitativeAccuracyBand
@@ -99,7 +98,6 @@ class "Reference Data Relationships" <<reference-data>> {
 ==
 "data.SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID" → CoordinateReferenceSystem
 "data.SpatialPoint.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID" → CoordinateReferenceSystem
-"data.SpatialPoint.AsIngestedCoordinates.VerticalUnitID" → UnitOfMeasure
 ==
 "data.SpatialPoint.QualitativeSpatialAccuracyTypeID" → QualitativeSpatialAccuracyType
 "data.SpatialPoint.QuantitativeAccuracyBandID" → QuantitativeAccuracyBand

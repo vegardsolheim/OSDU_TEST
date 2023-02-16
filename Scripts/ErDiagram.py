@@ -508,7 +508,8 @@ class ErDefinition(object):
     def __build_entity_name_to_version() -> dict:
         result = {}
         for key, rel_def in EntityDependencies().ENTITY_DEPENDENCIES.items():
-            superseded = rel_def.get(Constants.SUPERSEDED_BY_LATEST)
+            superseded = None if key.split(Constants.SEPARATOR_UNESCAPED)[0] == Constants.ABSTRACT else rel_def.get(
+                Constants.SUPERSEDED_BY_LATEST)  # superseded types only for relationships, not composition
             result[key] = superseded if superseded is not None else key
             name = f'{rel_def[EntityDependencies.ENTITY_GROUP]}{Constants.SEPARATOR_UNESCAPED}' \
                    f'{rel_def.get(EntityDependencies.ENTITY_NAME)}'

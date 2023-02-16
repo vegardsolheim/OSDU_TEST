@@ -56,7 +56,6 @@ class "Reference Data Relationships" <<reference-data>> {
 ==
 "data.SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID" → CoordinateReferenceSystem
 "data.SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID" → CoordinateReferenceSystem
-"data.SpatialLocation.AsIngestedCoordinates.VerticalUnitID" → UnitOfMeasure
 ==
 "data.SpatialLocation.QualitativeSpatialAccuracyTypeID" → QualitativeSpatialAccuracyType
 "data.SpatialLocation.QuantitativeAccuracyBandID" → QuantitativeAccuracyBand
@@ -65,7 +64,6 @@ class "Reference Data Relationships" <<reference-data>> {
 ==
 "data.Targets[].Geometry.GeometrySections[].Location.AsIngestedCoordinates.CoordinateReferenceSystemID" → CoordinateReferenceSystem
 "data.Targets[].Geometry.GeometrySections[].Location.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID" → CoordinateReferenceSystem
-"data.Targets[].Geometry.GeometrySections[].Location.AsIngestedCoordinates.VerticalUnitID" → UnitOfMeasure
 ==
 "data.Targets[].Geometry.GeometrySections[].Location.QualitativeSpatialAccuracyTypeID" → QualitativeSpatialAccuracyType
 "data.Targets[].Geometry.GeometrySections[].Location.QuantitativeAccuracyBandID" → QuantitativeAccuracyBand
@@ -76,7 +74,6 @@ class "Reference Data Relationships" <<reference-data>> {
 ==
 "data.Targets[].Location.AsIngestedCoordinates.CoordinateReferenceSystemID" → CoordinateReferenceSystem
 "data.Targets[].Location.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID" → CoordinateReferenceSystem
-"data.Targets[].Location.AsIngestedCoordinates.VerticalUnitID" → UnitOfMeasure
 ==
 "data.Targets[].Location.QualitativeSpatialAccuracyTypeID" → QualitativeSpatialAccuracyType
 "data.Targets[].Location.QuantitativeAccuracyBandID" → QuantitativeAccuracyBand

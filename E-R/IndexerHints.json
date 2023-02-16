@@ -880,6 +880,11 @@
     "data.GeoContexts[]": "nested",
     "data.WellboreOpeningStates[]": "nested"
   },
+  "osdu:wks:master-data--WellboreOpening:1.1.0": {
+    "data.NameAliases[]": "nested",
+    "data.GeoContexts[]": "nested",
+    "data.WellboreOpeningStates[]": "nested"
+  },
   "osdu:wks:reference-data--ActivityCode:1.0.0": {
     "data.NameAlias[]": "nested"
   },
@@ -1785,6 +1790,9 @@
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--WellboreOpeningStateType:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--WellboreOpeningType:1.0.0": {
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--WellboreReason:1.0.0": {

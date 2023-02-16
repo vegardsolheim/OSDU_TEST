@@ -79,20 +79,20 @@ guided by configuration contexts and/or local override dialect/language indicato
 Some Reference Data Object Type definitions and sets of object instances are supplied with the OSDU Data Platform
 [^1]. These are controlled for each Reference Data Object Type by the level of governance established by the OSDU
 Forum. The governance level for a particular Reference Data Object Type is defined in the schema definition for that
-entity using the JSON schema extension property `x-osdu-governance-model`. The levels are defined as follows:
+entity using the JSON schema extension property `x-osdu-governance-model`, see [Appendix D.3.6 Reference Value Governance Definition](93-OSDU-Schemas.md#appendix-d36-reference-value-governance-definition). The levels are defined as follows:
 
-- Fixed: the values are pre-determined by agreement in the OSDU Forum
+- **FIXED**: the values are pre-determined by agreement in the OSDU Forum
 
   This level of governance is usually used for reference data types that have short well-known lists and are highly
   benefited by interoperability between companies, or are required for the proper operation of the Data Platform. [^2]
 
-- Open: a set of values agreed by the OSDU Forum, but companies may extend the list with custom values
+- **OPEN**: a set of values agreed by the OSDU Forum, but companies may extend the list with custom values
 
   Custom values should not conflict with Forum values. This level of governance is used for Reference Data Object Types that
   will benefit from some amount of interoperability but also are uncontrolled enough that companies can add their own
   values. [^3]
 
-- Local: the OSDU Forum makes no declaration about the values, though it may provide a seed list to help explain the
+- **LOCAL**: the OSDU Forum makes no declaration about the values, though it may provide a seed list to help explain the
   entity by way of example [^4]
 
   Companies need to create their own value list. These reference data types have little benefit apart from

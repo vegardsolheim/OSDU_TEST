@@ -4,10 +4,10 @@
 
 [[_TOC_]]
 
-# CorePreservationType [Status: Pending]
+# CorePreservationType [Status: Accepted]
 The technique to preserve or stabilize the core sample on removal from the core barrel or at the time of sample extraction.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--CorePreservationType:1.0.1`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
 * **Migration Guide (M17)** [`osdu:wks:reference-data--CorePreservationType:1.0.0` &rarr; `osdu:wks:reference-data--CorePreservationType:1.0.1`](../../Guides/MigrationGuides/M17/CorePreservationType.1.0.0.md)
