@@ -3,7 +3,7 @@
   "$id": "https://schema.osdu.opengroup.org/json/master-data/WellboreSC.1.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "WellboreSC",
-  "description": "The side-car record containing de-normalized contents as well as counters of selected types of children. The id if the record is deterministic: if the WellboreID is \"partition-id:master-data--Wellbore:fefe8b8f-95f0-454b-83b6-b4c0635fd6b0:1655558605929332\" then the WellboreSC record id is  \"partition-id:master-data--WellboreSC:fefe8b8f-95f0-454b-83b6-b4c0635fd6b0\".",
+  "description": "The side-car record containing de-normalized contents as well as counters of selected types of children. The id if the record is deterministic: if the WellboreID is \"partition-id:master-data--Wellbore:UUID:1655558605929332\" then the WellboreSC record id is  \"partition-id:master-data--WellboreSC:UUID\".",
   "type": "object",
   "x-osdu-virtual-properties": {
     "data.VirtualProperties.DefaultName": {

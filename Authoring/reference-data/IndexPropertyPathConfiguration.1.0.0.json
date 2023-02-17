@@ -43,13 +43,11 @@
                 "type": "string",
                 "description": "The use case description this configuration satisfies."
               },
-              "IsArray": {
-                "type": "boolean",
-                "description": "Only populated of the property is expected to deliver multiple values, i.e. having a Policy=ExtractAllMatches in any of the Path configurations."
-              },
               "Policy": {
                 "type": "string",
-                "description": "May be redundant and covered by IsArray. The de-normalization strategy, either ExtractAllMatches resulting in an array (requires IsArray true) or ExtractFirstMatch (requires IsArray false)."
+                "description": "Current supported policies are 'ExtractAllMatches' resulting in an array of values or 'ExtractFirstMatch' single value. The policy applies only to the Paths[].ValueExtraction.",
+                "example": "ExtractFirstMatch",
+                "pattern": "^(ExtractFirstMatch|ExtractAllMatches)$"
               },
               "Paths": {
                 "type": "array",

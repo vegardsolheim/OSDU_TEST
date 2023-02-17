@@ -62,8 +62,7 @@
       {
         "Name": "Example Name",
         "UseCase": "Example UseCase",
-        "IsArray": true,
-        "Policy": "Example Policy",
+        "Policy": "ExtractFirstMatch",
         "Paths": [
           {
             "RelatedObjectsSpec": {

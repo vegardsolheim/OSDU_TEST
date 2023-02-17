@@ -2559,7 +2559,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
     &rarr; _OSDU types/schemas:_ [reference-data--WellboreReason](../../E-R/reference-data/WellboreReason.1.0.0.md)
 <a name="Wellbore-SC"></a>
 * **Wellbore SC**<br>
-  (OSDU entity type **WellboreSC** in group-type master-data) Description: _The side-car record containing de-normalized contents as well as counters of selected types of children. The id if the record is deterministic: if the WellboreID is "partition-id:master-data--Wellbore:fefe8b8f-95f0-454b-83b6-b4c0635fd6b0:1655558605929332" then the WellboreSC record id is  "partition-id:master-data--WellboreSC:fefe8b8f-95f0-454b-83b6-b4c0635fd6b0"._<br>
+  (OSDU entity type **WellboreSC** in group-type master-data) Description: _The side-car record containing de-normalized contents as well as counters of selected types of children. The id if the record is deterministic: if the WellboreID is "partition-id:master-data--Wellbore:UUID:1655558605929332" then the WellboreSC record id is  "partition-id:master-data--WellboreSC:UUID"._<br>
     &rarr; _OSDU types/schemas:_ [master-data--WellboreSC](../../E-R/master-data/WellboreSC.1.0.0.md)
 <a name="Wellbore-Trajectory"></a>
 * **Wellbore Trajectory**<br>

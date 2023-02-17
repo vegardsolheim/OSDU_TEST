@@ -91,6 +91,34 @@
             }
           ],
           "UseCase": "As a user I want to discover WellLog instances by spatial location."
+        },
+        {
+          "Name": "TechnicalAssuranceReviewerNames",
+          "Policy": "ExtractAllMatches",
+          "Paths": [
+            {
+              "ValueExtraction": {
+                "ValuePath": "data.TechnicalAssurances[].Reviewers[].Name"
+              }
+            }
+          ],
+          "UseCase": "As a user I want to discover WellLog instances by the Technical Assurance reviewer name."
+        },
+        {
+          "Name": "TechnicalAssuranceReviewerOrganisationNames",
+          "Policy": "ExtractAllMatches",
+          "Paths": [
+            {
+              "RelatedObjectsSpec": {
+                "RelatedObjectKind": "osdu:wks:master-data--Organisation:1.",
+                "RelatedObjectID": "data.TechnicalAssurances[].Reviewers[].OrganisationID"
+              },
+              "ValueExtraction": {
+                "ValuePath": "data.OrganisationName"
+              }
+            }
+          ],
+          "UseCase": "As a user I want to discover WellLog instances by the Technical Assurance Organisation name."
         }
       ]
     }
@@ -322,15 +350,7 @@
                 "RelatedConditionProperty": "data.GeoContexts[].GeoTypeID"
               },
               "ValueExtraction": {
-                "ValuePath": "data.GeoPoliticalEntityName",
-                "RelatedConditionMatches": [
-                  "{{data-partition-id}}:reference-data--AliasNameType:UniqueIdentifier:",
-                  "{{data-partition-id}}:reference-data--AliasNameType:RegulatoryName:",
-                  "{{data-partition-id}}:reference-data--AliasNameType:PreferredName:",
-                  "{{data-partition-id}}:reference-data--AliasNameType:CommonName:",
-                  "{{data-partition-id}}:reference-data--AliasNameType:ShortName:"
-                ],
-                "RelatedConditionProperty": "data.NameAliases[].AliasNameTypeID"
+                "ValuePath": "data.GeoPoliticalEntityName"
               }
             }
           ],
