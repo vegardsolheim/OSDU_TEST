@@ -1018,7 +1018,7 @@ class ChangesSince(object):
             info = f'* [Detailed Change Log]({os.path.basename(self.details_md_path)}) for reference values.'
             content.insert(idx + 1, '')
             content.insert(idx + 1, info)
-            RvConstants.save_md(content, self.md_path)
+            Utility.save_md(content, self.md_path)
 
     def save(self):
         if self.since_date == datetime.date.min:

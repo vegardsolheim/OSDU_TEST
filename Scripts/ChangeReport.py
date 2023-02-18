@@ -1,9 +1,10 @@
 import os
 import json
 import pathlib
+import contextlib
 from typing import Union
 
-import Scripts.EntityDependencies
+from Scripts.EntityDependencies import EntityDependencies
 from Scripts.Constants import Constants
 from Scripts.LocalRepo import LocalRepo
 from Scripts.CommunityRepo import CommunityRepo
@@ -17,6 +18,169 @@ from Scripts.SchemaInfo import SchemaInfo
 from Scripts.ProposalSheet import ProposalSheet
 from Scripts.EntityInfo import EntityInfo
 from Scripts.ItemsRequiringUpdates import ItemsRequiringUpdates
+
+
+class MigrationGuide(object):
+    HEADER_NMS = ['Cumulative Name', 'Value Type', 'Title', 'Description', 'Migration/Recommendation']
+    HEADER_IDS = [Constants.REPORT_COLUMNS.index(HEADER_NMS[0]),
+                  Constants.REPORT_COLUMNS.index(HEADER_NMS[1]),
+                  Constants.REPORT_COLUMNS.index(HEADER_NMS[2]),
+                  Constants.REPORT_COLUMNS.index(HEADER_NMS[3])]
+    SCHEMA_CHANGES = '# Schema Changes'
+
+    def __init__(self, old_path_or_kind: str, new_path_or_kind: str):
+        self.__old_kind = self.__path_to_kind(old_path_or_kind)
+        self.__new_kind = self.__path_to_kind(new_path_or_kind)
+        en = self.__old_kind.split(':')[2]
+        self.__group_type = en.split(Constants.SEPARATOR_UNESCAPED)[0] if Constants.SEPARATOR_UNESCAPED in en \
+            else Constants.ABSTRACT
+        en = en.split(Constants.SEPARATOR_UNESCAPED)[-1]
+        vn = self.__old_kind.split(':')[-1]
+        fn = f'{en}.{vn}.md'
+        fns = Utility.find_files(Constants.MIGRATION_FOLDER, Constants.SCHEMA_ROOT, fn)
+        self.milestone_folder = self.get_milestone_folder()
+        if not fns or not os.path.isfile(fns[0]):
+            self.migration_guide = self.__create_template(fn)
+        else:
+            self.migration_guide = fns[0]
+
+    def __create_template(self, entity_version) -> str:
+        path = os.path.join(self.milestone_folder, entity_version)
+        lines = ['<a name="TOC"></a>', '', '[[_TOC_]]', '',
+                 f'# Migration to `{self.__new_kind}`', '',
+                 f'Changes between {self.__old_kind} and {self.__new_kind} are listed below.', '',
+                 MigrationGuide.SCHEMA_CHANGES, '',
+                 '[Back to TOC](#TOC)', '',
+                 '---', '']
+        if self.__group_type == Constants.REFERENCE_DATA_GROUP_TYPE:
+            lines.extend(['# Reference Data Changes', '',
+                          '[Back to TOC](#TOC)', '',
+                          '---', ''])
+        lines.extend(['# Links', '',
+                      '* [Back to Milestone](README.md)',
+                      '* [Back to Migration Guides](../README.md)',
+                      '* [Back to Guides](../../README.md)'])
+        Utility.save_md(lines, path)
+        return path
+
+    @staticmethod
+    def get_milestone_folder() -> str:
+        m_dict = {}
+        read_mes = Utility.find_files(Constants.MIGRATION_FOLDER, Constants.SCHEMA_ROOT, 'README.md')
+        for read_me in read_mes:
+            folder = os.path.basename(os.path.dirname(read_me))
+            with contextlib.suppress(ValueError):
+                milestone = int(folder[1:])
+                m_dict[milestone] = os.path.dirname(read_me)
+        if m_dict:
+            milestones = sorted(m_dict.keys())
+            return m_dict[milestones[-1]]
+        return ''
+
+    @staticmethod
+    def __path_to_kind(path_or_kind: str) -> str:
+        if os.path.isfile(path_or_kind):
+            gt = os.path.basename(os.path.dirname(path_or_kind))
+            ev = os.path.basename(os.path.splitext(path_or_kind)[0])
+            en = '.'.join(ev.split('.')[:-3])
+            vn = '.'.join(ev.split('.')[-3:])
+            en = en if gt == Constants.ABSTRACT else Constants.SEPARATOR_UNESCAPED.join([gt, en])
+            parts = [Constants.DEFAULT_KIND_AUTHORITY, Constants.WKS, en, vn]
+            return ':'.join(parts)
+        return path_or_kind
+
+    @staticmethod
+    def update_guide(entity: str, md_path: str):
+        if not EntityDependencies.ENTITY_DEPENDENCIES:
+            EntityDependencies()
+        superseded = EntityDependencies.ENTITY_DEPENDENCIES.get(entity, {}).get(Constants.SUPERSEDED_BY)
+        if superseded and superseded != entity:
+            folder = os.path.dirname(md_path)
+            version = '.'.join(superseded.split(Constants.SEPARATOR_UNESCAPED)[-1].split('.')[-3:])
+            entity = EntityDependencies.ENTITY_DEPENDENCIES[superseded].get(EntityDependencies.ENTITY_NAME)
+            superseded_md_path = os.path.join(folder, f'{entity}.{version}.md')
+            if os.path.isfile(superseded_md_path):
+                old_property_doc = MigrationGuide.__read_property_doc(md_path, Constants.REPORT_COLUMNS)
+                new_property_doc = MigrationGuide.__read_property_doc(superseded_md_path, Constants.REPORT_COLUMNS)
+                changed_properties = MigrationGuide.__changed_properties(old_property_doc, new_property_doc)
+                fns = Utility.find_files(Constants.MIGRATION_FOLDER, Constants.SCHEMA_ROOT,
+                                         os.path.basename(md_path))
+                migration_guide = fns[0] if fns else ''
+                if migration_guide:
+                    MigrationGuide.__merge_changed_properties(migration_guide, changed_properties)
+
+    @staticmethod
+    def __changed_properties(old_property_doc: dict[str], new_property_doc: dict[str]) -> list[str]:
+        lines = []
+        for key, new_doc in new_property_doc.items():
+            old_doc = old_property_doc.get(key, '')
+            if old_doc and old_doc != new_doc:
+                status = 'Changed'
+            elif old_doc:
+                continue
+            else:
+                status = 'Added property'
+            parts = new_doc.split('|')
+            change_doc = [parts[i+1] for i in MigrationGuide.HEADER_IDS]
+            change_doc.append(status)
+            lines.append('|' + '|'.join(change_doc) + '|')
+        if lines:
+            change_doc = [Constants.REPORT_COLUMNS[i] for i in MigrationGuide.HEADER_IDS]
+            change_doc.append('Migration/Recommendation')
+            lines = ['|' + '|'.join(change_doc) + '|', ('|' + '|'.join(['-----'] * len(change_doc)) + '|'), *lines]
+        return lines
+
+    @staticmethod
+    def __read_property_doc(path_or_list: Union[str, list[str]], headers: list[str]) -> dict[str, str]:
+        result = {}
+        if isinstance(path_or_list, list):
+            lines = path_or_list
+        else:
+            lines = Utility.load_md(path_or_list)
+        for line in lines:
+            if line.startswith('|Usage Kind') or line.startswith('|`id` with prefix'):
+                break  # we are done
+            if line.startswith('|'):
+                parts = line.split('|')
+                if (
+                    len(parts) == len(headers) + 2
+                    and not parts[1].startswith('---')
+                    and parts[1].strip() != MigrationGuide.HEADER_NMS[0]
+                ):
+                    result[parts[1]] = line
+        return result
+
+    @staticmethod
+    def __merge_changed_properties(md_path: str, changed_properties: list[str]):
+        if mig_lines := Utility.load_md(md_path):
+            new_changes = {}
+            table = []
+            for _, new_line in enumerate(changed_properties, start=2):
+                parts = new_line.split('|')
+                new_changes[parts[1]] = new_line
+            old_changes = MigrationGuide.__read_property_doc(mig_lines, MigrationGuide.HEADER_NMS)
+            for key, new_line in new_changes.items():
+                if key in old_changes:
+                    table.append(old_changes[key])
+                else:
+                    table.append(new_line)
+            # now merge
+            new_mig_lines = []
+            started = False
+            for i, line in enumerate(mig_lines):
+                if line.startswith('# Schema Changes') or \
+                        (line.startswith('|') and
+                         line.split('|')[0].strip() == MigrationGuide.HEADER_NMS[0] and
+                         mig_lines[i+1] == '|----'):
+                    new_mig_lines = mig_lines[:i]
+                    new_mig_lines.extend([MigrationGuide.SCHEMA_CHANGES, '', *table, ''])
+                    started = True
+                elif line.startswith('|')  or (started and not line):  # continue skip the previous table
+                    continue
+                elif started:
+                    new_mig_lines.extend(mig_lines[i:])
+                    break
+            Utility.save_md(new_mig_lines, md_path)
 
 
 class ChangeReport(object):
@@ -180,6 +344,7 @@ class ChangeReport(object):
                 result = '; {}<br />{}'.format(result.replace('->', '&rarr;'), all_errors.replace('\n', '<br />'))
             else:
                 result = '; Conformal with semantic versioning'
+            MigrationGuide(older, younger)
             Logger.stage_info_pop()
         return result
 
@@ -331,7 +496,8 @@ class ChangeReport(object):
 
 
 if __name__ == '__main__':
-    ChangeReport(Scripts.EntityDependencies.EntityDependencies().ENTITY_DEPENDENCIES)
+    MigrationGuide.update_guide('abstract--AbstractFacilityEvent.1.0.0', '/Users/admin/Public/PyCharm/osdu-schema/E-R/abstract/AbstractFacilityEvent.1.0.0.md')
+    # ChangeReport(EntityDependencies().ENTITY_DEPENDENCIES)
     # ChangeReport.update_change_report_links()
 
 

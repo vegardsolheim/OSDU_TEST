@@ -228,6 +228,9 @@ class Constants(object):
     # OSDU Community mirror URL
     MEMBER_PROPOSALS_URL = 'https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/' \
                            'schema/-/tree/master/Proposals/'
+    REPORT_COLUMNS = ['Cumulative Name', 'Parent Type', 'Value Type', 'Required?', 'Title', 'Description', 'Pattern',
+                      'Format', 'Frame of Reference', 'Indexing hint', 'Derived', 'Natural key', 'Example']
+
 
     @staticmethod
     def create_virtual_property_structure(p_type: str, priority: list) -> dict:
