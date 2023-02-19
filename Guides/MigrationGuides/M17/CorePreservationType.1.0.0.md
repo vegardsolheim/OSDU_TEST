@@ -4,11 +4,17 @@
 
 # Migration to `osdu:wks:reference-data--CorePreservationType:1.0.1`
 
+Changes between [osdu:wks:reference-data--CorePreservationType:1.0.0](../../../E-R/reference-data/CorePreservationType.1.0.0.md) and [osdu:wks:reference-data--CorePreservationType:1.1.0](../../../E-R/reference-data/CorePreservationType.1.0.1.md) are listed below.
+
+The content of this reference list is now governed by PPDM. The description has been changed to _The technique to
+preserve or stabilize the core sample on removal from the core barrel or at the time of sample extraction._ A number of
+codes have been deprecated, see table below.
+
+# Schema Changes
+
 **_No schema change_**
 
-The content of this reference list 
-[`osdu:wks:reference-data--CorePreservationType:1.0.1`](../../../E-R/reference-data/CorePreservationType.1.0.1.md)
-is now governed by PPDM. The description has been changed to _The technique to preserve or stabilize the core sample on removal from the core barrel or at the time of sample extraction._ A number of codes have been deprecated, see table below.
+# Reference Value Changes
 
 | `id` | Name | Description | Deprecated? |
 |---|---|---|---|
