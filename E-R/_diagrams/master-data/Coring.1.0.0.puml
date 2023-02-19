@@ -24,7 +24,7 @@ skinparam class {
 }
 package "Coring Outgoing Relationships View" <<rectangle>>
 {
-class "<size:48>Coring</size>" as Coring <<master-data>>
+class "<size:36>Coring</size>" as Coring <<master-data>>
 class "AnyGroupTypeObject" <<any-group-type>>
 abstract "Parameters[]" <<nested array>>
 "Coring" *-- "*" "Parameters[]"
@@ -34,8 +34,6 @@ abstract "Keys[]" <<nested array>>
 "Keys[]" --> "1" "AnyGroupTypeObject" : "ObjectParameterKey"
 class "ActivityTemplate" <<master-data>>
 "Coring" --> "1" "ActivityTemplate" : "ActivityTemplateID"
-class "AnyMasterData" <<master-data>>
-"Coring" --> "1" "AnyMasterData" : "ParentProjectID"
 class "Basin" <<master-data>>
 abstract "GeoContexts[]" <<nested array>>
 "Coring" *-- "*" "GeoContexts[]"
@@ -69,8 +67,6 @@ class "WellboreTrajectory" <<work-product-component>>
 
 class "Reference Data Relationships" <<reference-data>> {
 ==
-"data.ActivityStates[].ActivityStatusID" → ActivityStatus
-==
 "data.CoreTypeID" → ConventionalCoreType
 "data.CoreTypeID" → SidewallCoreType
 ==
@@ -78,8 +74,6 @@ class "Reference Data Relationships" <<reference-data>> {
 "data.GeoContexts[].GeoTypeID" → GeoPoliticalEntityType
 "data.GeoContexts[].GeoTypeID" → PlayType
 "data.GeoContexts[].GeoTypeID" → ProspectType
-==
-"data.LastActivityState.ActivityStatusID" → ActivityStatus
 ==
 "data.NameAliases[].AliasNameTypeID" → AliasNameType
 "data.NameAliases[].DefinitionOrganisationID" → StandardsOrganisation

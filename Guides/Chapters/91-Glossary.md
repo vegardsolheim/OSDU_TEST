@@ -729,6 +729,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **FIT**<br>
   (OSDU FormationIntegrityTest) Abbreviation for Formation Integrity Test<br>
     &rarr; _OSDU types/schemas:_ [work-product-component--FormationIntegrityTest](../../E-R/work-product-component/FormationIntegrityTest.1.0.0.md)
+<a name="FIXED"></a>
+* **FIXED**<br>
+  (OSDU Reference Value Governance) A reference value governance mode for enumeration-like reference value lists, which are not intended to be extended.<br>
+    &rarr; _Schema Usage Guide:_ [2.2 Reference Data](02-GroupType.md#22-reference-data), [Appendix D.3.6 Reference Value Governance Definition](93-OSDU-Schemas.md#appendix-d36-reference-value-governance-definition)
 <a name="Fluid-Boundary-Interpretation"></a>
 * **Fluid Boundary Interpretation**<br>
   (OSDU entity type **FluidBoundaryInterpretation** in group-type work-product-component) Description: _FluidBoundary information  associated to Fluid boundary-related objects  (planes, triangulated surfaces)_<br>
@@ -1110,6 +1114,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Lithology Type**<br>
   (OSDU entity type **LithologyType** in group-type reference-data) Description: _Geological description for the type of lithology_<br>
     &rarr; _OSDU types/schemas:_ [reference-data--LithologyType](../../E-R/reference-data/LithologyType.1.0.0.md)
+<a name="LOCAL"></a>
+* **LOCAL**<br>
+  (OSDU Reference Value Governance) A reference value governance mode for customer authored content; OSDU provided content can be considered as examples.<br>
+    &rarr; _Schema Usage Guide:_ [2.2 Reference Data](02-GroupType.md#22-reference-data), [Appendix D.3.6 Reference Value Governance Definition](93-OSDU-Schemas.md#appendix-d36-reference-value-governance-definition)
 <a name="Local-Boundary-Feature"></a>
 * **Local Boundary Feature**<br>
   (OSDU entity type **LocalBoundaryFeature** in group-type work-product-component) Description: _An interface between two geological objects, such as horizons and faults in the scope of a model. It is a surface object. The scope can be widened by establishing a relationship to a master-data--BoundaryFeature instance._<br>
@@ -1280,6 +1288,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Oil Sands**<br>
   (PlayType) An intention or development to produce bitumen or very heavy oil from a sand reservoir. Oil Sands is represented as PlayType in OSDU.<br>
     &rarr; _OSDU types/schemas:_ [AbstractGeoPlayContext](../../E-R/abstract/AbstractGeoPlayContext.1.0.0.md), [master-data--Play](../../E-R/master-data/Play.1.0.0.md)
+<a name="OPEN"></a>
+* **OPEN**<br>
+  (OSDU Reference Value Governance) A reference value governance mode for extensible reference value lists; existing value codes should be kept for interoperability.<br>
+    &rarr; _Schema Usage Guide:_ [2.2 Reference Data](02-GroupType.md#22-reference-data), [Appendix D.3.6 Reference Value Governance Definition](93-OSDU-Schemas.md#appendix-d36-reference-value-governance-definition)
 <a name="Operating-Environment"></a>
 * **Operating Environment**<br>
   (OSDU entity type **OperatingEnvironment** in group-type reference-data) Description: _The geographic environment in which operations occur or data is collected._<br>
@@ -2536,11 +2548,15 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Wellbore-Opening"></a>
 * **Wellbore Opening**<br>
   (OSDU entity type **WellboreOpening** in group-type master-data) Description: _A measured depth range within a Wellbore that is constructed to put the Wellbore annulus in contact with one or more stratigraphic zones for the purpose of injection, production or service. WellboreOpening interval ranges are always stratigraphically aligned, regardless of type._<br>
-    &rarr; _OSDU types/schemas:_ [master-data--WellboreOpening](../../E-R/master-data/WellboreOpening.1.0.0.md)
+    &rarr; _OSDU types/schemas:_ [master-data--WellboreOpening](../../E-R/master-data/WellboreOpening.1.1.0.md)
 <a name="Wellbore-Opening-State-Type"></a>
 * **Wellbore Opening State Type**<br>
   (OSDU entity type **WellboreOpeningStateType** in group-type reference-data) Description: _Wellbore Opening State Type describes the physical state history of the Wellbore Opening that is significant for monitoring the completion and inform regulators and/or business stakeholders. Values are Open, Closed and Squeezed._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--WellboreOpeningStateType](../../E-R/reference-data/WellboreOpeningStateType.1.0.0.md)
+<a name="Wellbore-Opening-Type"></a>
+* **Wellbore Opening Type**<br>
+  (OSDU entity type **WellboreOpeningType** in group-type reference-data) Description: _The type of Opening constructed along a Wellbore depth interval to enable flow between the reservoir and production tubing._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--WellboreOpeningType](../../E-R/reference-data/WellboreOpeningType.1.0.0.md)
 <a name="Wellbore-Reason"></a>
 * **Wellbore Reason**<br>
   (OSDU entity type **WellboreReason** in group-type reference-data) Description: _The reason why a Wellbore has been drilled._<br>

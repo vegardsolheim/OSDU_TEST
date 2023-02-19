@@ -160,6 +160,7 @@ Preliminary placeholder for the Reservoir schema.
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [ReservoirSegment.0.0.0](ReservoirSegment.0.0.0.md) | ReservoirID | one |  |
 | Referred to by | [WellboreOpening.1.0.0](WellboreOpening.1.0.0.md) | ReservoirIDs[] | many (as array) |  |
+| Referred to by | [WellboreOpening.1.1.0](WellboreOpening.1.1.0.md) | ReservoirIDs[] | many (as array) |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

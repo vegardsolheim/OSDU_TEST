@@ -36,8 +36,6 @@ class "ActivityTemplate" <<master-data>>
 "SeismicProcessingProject" --> "1" "ActivityTemplate" : "ActivityTemplateID"
 class "Agreement" <<master-data>>
 "SeismicProcessingProject" --> "*" "Agreement" : "ContractIDs[]"
-class "AnyMasterData" <<master-data>>
-"SeismicProcessingProject" --> "1" "AnyMasterData" : "ParentProjectID"
 class "Basin" <<master-data>>
 abstract "GeoContexts[]" <<nested array>>
 "SeismicProcessingProject" *-- "*" "GeoContexts[]"
@@ -68,8 +66,6 @@ class "SeismicBinGrid" <<work-product-component>>
 
 class "Reference Data Relationships" <<reference-data>> {
 ==
-"data.ActivityStates[].ActivityStatusID" → ActivityStatus
-==
 "data.Contractors[].ContractorTypeID" → ContractorType
 ==
 "data.FundsAuthorizations[].CurrencyID" → Currency
@@ -78,8 +74,6 @@ class "Reference Data Relationships" <<reference-data>> {
 "data.GeoContexts[].GeoTypeID" → GeoPoliticalEntityType
 "data.GeoContexts[].GeoTypeID" → PlayType
 "data.GeoContexts[].GeoTypeID" → ProspectType
-==
-"data.LastActivityState.ActivityStatusID" → ActivityStatus
 ==
 "data.NameAliases[].AliasNameTypeID" → AliasNameType
 "data.NameAliases[].DefinitionOrganisationID" → StandardsOrganisation
