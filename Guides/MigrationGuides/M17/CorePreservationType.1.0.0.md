@@ -12,37 +12,36 @@ codes have been deprecated, see table below.
 
 # Schema Changes
 
-**_No schema change_**
+**_No Schema Changes._**
 
-# Reference Value Changes
+# Reference Data Changes
 
-| `id` | Name | Description | Deprecated? |
-|---|---|---|---|
-|partition-id:reference-data--CorePreservationType:ClingWrapAndWaxSeal|Cling wrap and wax seal|Combination of cling-wrap and wax-sealed. Will be cling-wrapped first such as plastic cling-wrap.|-|
-|partition-id:reference-data--CorePreservationType:ClingWrapWaxSealed|Cling-wrap and Wax-sealed|DEPRECATED: Please use Code="ClingWrapAndWaxSeal" with Name="ClingWrapAndWaxSeal" instead. Combination of cling-wrap and wax-sealed. Will be cling-wrapped first such as plastic cling-wrap.|DEPRECATED|
-|partition-id:reference-data--CorePreservationType:ClingWrap|Cling-wrap|Core wrapped in plastic or cling wrap|-|
-|partition-id:reference-data--CorePreservationType:Cryogenic|Cryogenic|Core is maintained at a freezing condition typically for saturated fluids.|DEPRECATED|
-|partition-id:reference-data--CorePreservationType:FiberglassSleeve|Fiberglass sleeve|The core is wrapped in glass-reinforced plastic.|-|
-|partition-id:reference-data--CorePreservationType:FoamInjected|Foam-injected|DEPRECATED: Please use Code="FoamInjection" with Name="FoamInjection" instead. Core injected with foam|DEPRECATED|
-|partition-id:reference-data--CorePreservationType:FoamInjection|Foam injection|Core injected with foam|-|
-|partition-id:reference-data--CorePreservationType:FoilWrapAndWaxSeal|Foil wrap and wax seal|Combination of foil-wrap and wax-sealed. Will be foil-wrapped first such as aluminum foil.|-|
-|partition-id:reference-data--CorePreservationType:FoilWrapWaxSealed|Foil-wrap and Wax-sealed|DEPRECATED: Please use Code="FoilWrapAndWaxSeal" with Name="FoilWrapAndWaxSeal" instead. Combination of foil-wrap and wax-sealed. Will be foil-wrapped first such as aluminum foil.|DEPRECATED|
-|partition-id:reference-data--CorePreservationType:Gypsum|Gypsum|Core injected with Gypsum.|-|
-|partition-id:reference-data--CorePreservationType:MineralOilCoat|Mineral oil coat|Preserved in mineral oil typically for shale samples reserved for rock mechanics|-|
-|partition-id:reference-data--CorePreservationType:MineralOil|Mineral Oil|DEPRECATED: Please use Code="MineralOilCoat" with Name="MineralOilCoat" instead. Preserved in mineral oil typically for shale samples reserved for rock mechanics|DEPRECATED|
-|partition-id:reference-data--CorePreservationType:NoPreservation|No preservation|Non-preserved, standard core.|-|
-|partition-id:reference-data--CorePreservationType:ResinCoated|Resin-coated|DEPRECATED: Please use Code="ResinCoat" with Name="ResinCoat" instead. Core coated in resin|DEPRECATED|
-|partition-id:reference-data--CorePreservationType:ResinCoat|Resin coat|Core coated in resin|-|
-|partition-id:reference-data--CorePreservationType:Standard|Standard|DEPRECATED: Please use Code="NoPreservation" with Name="NoPreservation" instead. Non-preserved, standard core.|DEPRECATED|
-|partition-id:reference-data--CorePreservationType:TeflonEncapsulation|Teflon encapsulation|Sample is wrapped in a teflon sleeve with a screen on one or both ends.|-|
-|partition-id:reference-data--CorePreservationType:WaxSealed|Wax-sealed|DEPRECATED: Please use Code="WaxSeal" with Name="WaxSeal" instead. Core sealed in wax, either with or without inner barrel.|DEPRECATED|
-|partition-id:reference-data--CorePreservationType:WaxSeal|Wax seal|Core sealed in wax, either with or without inner barrel.|-|
+| `id` | Name | Description | Change Notes |
+| ----- | ----- | ----- | ----- |
+| partition-id:reference-data--CorePreservationType:ClingWrap | Cling-wrap | Core wrapped in plastic or cling wrap | Changes in AttributionAuthority. |
+| partition-id:reference-data--CorePreservationType:ClingWrapAndWaxSeal | Cling wrap and wax seal | Combination of cling-wrap and wax-sealed. Will be cling-wrapped first such as plastic cling-wrap. | Value added. |
+| partition-id:reference-data--CorePreservationType:ClingWrapWaxSealed | Cling-wrap and Wax-sealed | DEPRECATED: Please use Code="ClingWrapAndWaxSeal" with Name="ClingWrapAndWaxSeal" instead. Combination of cling-wrap and wax-sealed. Will be cling-wrapped first such as plastic cling-wrap. | Changes in Description, AttributionAuthority. |
+| partition-id:reference-data--CorePreservationType:Cryogenic | Cryogenic | Core is maintained at a freezing condition typically for saturated fluids. | Changes in AttributionAuthority. |
+| partition-id:reference-data--CorePreservationType:FiberglassSleeve | Fiberglass sleeve | The core is wrapped in glass-reinforced plastic. | Value added. |
+| partition-id:reference-data--CorePreservationType:FoamInjected | Foam-injected | DEPRECATED: Please use Code="FoamInjection" with Name="FoamInjection" instead. Core injected with foam | Changes in Description, AttributionAuthority. |
+| partition-id:reference-data--CorePreservationType:FoamInjection | Foam injection | Core injected with foam | Value added. |
+| partition-id:reference-data--CorePreservationType:FoilWrapAndWaxSeal | Foil wrap and wax seal | Combination of foil-wrap and wax-sealed. Will be foil-wrapped first such as aluminum foil. | Value added. |
+| partition-id:reference-data--CorePreservationType:FoilWrapWaxSealed | Foil-wrap and Wax-sealed | DEPRECATED: Please use Code="FoilWrapAndWaxSeal" with Name="FoilWrapAndWaxSeal" instead. Combination of foil-wrap and wax-sealed. Will be foil-wrapped first such as aluminum foil. | Changes in Description, AttributionAuthority. |
+| partition-id:reference-data--CorePreservationType:Gypsum | Gypsum | Core injected with Gypsum. | Changes in AttributionAuthority. |
+| partition-id:reference-data--CorePreservationType:MineralOil | Mineral Oil | DEPRECATED: Please use Code="MineralOilCoat" with Name="MineralOilCoat" instead. Preserved in mineral oil typically for shale samples reserved for rock mechanics | Changes in Description, AttributionAuthority. |
+| partition-id:reference-data--CorePreservationType:MineralOilCoat | Mineral oil coat | Preserved in mineral oil typically for shale samples reserved for rock mechanics | Value added. |
+| partition-id:reference-data--CorePreservationType:NoPreservation | No preservation | Non-preserved, standard core. | Value added. |
+| partition-id:reference-data--CorePreservationType:ResinCoat | Resin coat | Core coated in resin | Value added. |
+| partition-id:reference-data--CorePreservationType:ResinCoated | Resin-coated | DEPRECATED: Please use Code="ResinCoat" with Name="ResinCoat" instead. Core coated in resin | Changes in Description, AttributionAuthority. |
+| partition-id:reference-data--CorePreservationType:Standard | Standard | DEPRECATED: Please use Code="NoPreservation" with Name="NoPreservation" instead. Non-preserved, standard core. | Changes in Name, Description, AttributionAuthority. |
+| partition-id:reference-data--CorePreservationType:TeflonEncapsulation | Teflon encapsulation | Sample is wrapped in a teflon sleeve with a screen on one or both ends. | Changes in Name, Description, AttributionAuthority. |
+| partition-id:reference-data--CorePreservationType:WaxSeal | Wax seal | Core sealed in wax, either with or without inner barrel. | Value added. |
+| partition-id:reference-data--CorePreservationType:WaxSealed | Wax-sealed | DEPRECATED: Please use Code="WaxSeal" with Name="WaxSeal" instead. Core sealed in wax, either with or without inner barrel. | Changes in Description, AttributionAuthority. |
 
-# References
+# Value Spreadsheet and Manifest
 
-* [Manifest](../../../ReferenceValues/Manifests/reference-data/OPEN/CorePreservationType.1.0.1.json)
-* [PPDM Value List](../../../ReferenceValues/Published/CorePreservationType.1.0.1.xlsx)
-
+* [Reference value workbook CorePreservationType.1.0.1.xlsx](../../../ReferenceValues/Published/CorePreservationType.1.0.1.xlsx)
+* [Manifest record CorePreservationType.1.0.1.json](../../../ReferenceValues/Manifests/reference-data/OPEN/CorePreservationType.1.0.1.json)
 
 [Back to TOC](#TOC)
 
