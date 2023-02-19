@@ -10,6 +10,7 @@ A measured depth range within a Wellbore that is constructed to put the Wellbore
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * **Superseded by** &rarr; [`osdu:wks:master-data--WellboreOpening:1.1.0`](WellboreOpening.1.1.0.md)
+* **Migration Guide (M17)** [`osdu:wks:master-data--WellboreOpening:1.0.0` &rarr; `osdu:wks:master-data--WellboreOpening:1.1.0`](../../Guides/MigrationGuides/M17/WellboreOpening.1.0.0.md)
 * Link to &rarr; Proposal workbook [WellboreOpening.1.0.0.xlsx](../../Proposals/master-data/WellboreOpening.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema WellboreOpening.1.0.0.json](../../Authoring/master-data/WellboreOpening.1.0.0.json)
 * Link to &rarr; [Generated Schema WellboreOpening.1.0.0.json](../../Generated/master-data/WellboreOpening.1.0.0.json)

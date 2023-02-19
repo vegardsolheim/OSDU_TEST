@@ -21,17 +21,19 @@ class BreakingChangeDetection(object):
         for file in self.files:
             comparer = SemanticVersionComparison(older, file)
             if older != '' and comparer.is_versioned():
-                print('Checking {}'.format(comparer.report_context()))
+                print(f'Checking {comparer.report_context()}')
                 errors = self.execute_comparison(older, file)
                 if len(errors) > 0:
-                    Logger.log_error_or_warning('Error: breaking change: {}'.format(comparer.report_context()))
+                    Logger.log_error_or_warning(
+                        f'Error: breaking change: {comparer.report_context()}'
+                    )
                     Logger.log_error_or_warning('\n'.join(errors))
             older = file
 
     @staticmethod
     def execute_comparison(older: str, young: str) -> list:
         j_path = os.path.join(Constants.SCHEMA_ROOT, '_jar', 'schema-validator.jar')
-        command = 'java -jar "{}" -p "{}" -c "{}"'.format(j_path, older, young)
+        command = f'java -jar "{j_path}" -p "{older}" -c "{young}"'
         # print('Checking breaking changes {}'.format(command))
         result = []
         process = subprocess.Popen(command,
@@ -40,7 +42,9 @@ class BreakingChangeDetection(object):
                                    stderr=subprocess.PIPE)
         for line in process.stderr:
             sys.stdout.write(line.decode('utf-8'))
-            raise FatalOsduComposerException('Something went seriously wrong.\n{}'.format(line.decode('utf-8')))
+            raise FatalOsduComposerException(
+                f"Something went seriously wrong.\n{line.decode('utf-8')}"
+            )
         sys.stdout.flush()
         for line in process.stdout:
             response = line.decode('utf-8')

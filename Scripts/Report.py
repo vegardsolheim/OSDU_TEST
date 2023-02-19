@@ -10,7 +10,7 @@ from Scripts.Logger import Logger
 from Scripts.Utility import Utility
 from Scripts.EntityTypeToMarkdown import EntityTypeToMarkdown
 from Scripts.WorkedExamples import WorkedExamples
-from Scripts.ChangeReport import ChangeReport
+from Scripts.ChangeReport import ChangeReport, MigrationGuide
 from Scripts.EntityDependencies import EntityDependencies
 from Scripts.ReferenceValueManifestReader import ReferenceValueManifestReader
 from Scripts.IndexerHintsReport import IndexerHintsReport
@@ -43,9 +43,6 @@ class Report(object):
                Constants.PATTERN, 'format',
                Constants.OSDU_FOR_TAG, Constants.OSDU_INDEXING_TAG, Constants.OSDU_DERIVED_TAG,
                Constants.X_NATURAL_KEY, Constants.EXAMPLE]
-    COLUMN_HS = ['Cumulative Name', 'Parent Type', 'Value Type', 'Required?', 'Title', 'Description',
-                 'Pattern',
-                 'Format', 'Frame of Reference', 'Indexing hint', 'Derived', 'Natural key', 'Example']
     RIGHT_ARROW_SEPARATOR = ' &rarr; '
     RELATIONSHIP = '{}' + RIGHT_ARROW_SEPARATOR + '[{}]({})'
     RV_COLUMNS = ['Name', 'Code', 'Description', 'Authority', 'Publication']
@@ -118,13 +115,13 @@ class Report(object):
              ' ', ]
         )
 
-        self.__add_table_header(lines, Report.COLUMN_HS)
+        self.__add_table_header(lines, Constants.REPORT_COLUMNS)
         for item in all_properties:
             if isinstance(item, str):  # new table
                 self.__back_to_overview(lines)
                 n += 1
                 lines.extend(['', f'## {n}. Table of {title} Data Properties, Section {item}', ''])
-                self.__add_table_header(lines, Report.COLUMN_HS)
+                self.__add_table_header(lines, Constants.REPORT_COLUMNS)
             else:
                 parts = [item[p] for p in Report.COLUMNS]
                 lines.append(self.COL_SEP + self.COL_SEP.join(parts) + self.COL_SEP)
@@ -139,6 +136,7 @@ class Report(object):
         lines.append(f'_**{license_text[0].strip()}**_ <br/>')
         lines.append(f'_{license_text[-1].strip()}_')
         Utility.save_md(lines, md_path)
+        MigrationGuide.update_guide(entity, md_path)
         ItemsRequiringUpdates.done_with_required_update(ItemsRequiringUpdates.DOCUMENTATION_MDS, md_path)
 
     def __add_diagrams(self, title: str, generated_json_path: str, md_path: str, lines: list):
@@ -581,7 +579,7 @@ class Report(object):
             t = 't'
         elif pp == Constants.TYPE:
             return Constants.OBJECT  # this kicks in for suppressed items having oneOf, ...
-        return f'(No{t} {Report.COLUMN_HS[i].lower()})'
+        return f'(No{t} {Constants.REPORT_COLUMNS[i].lower()})'
 
     def __post_process_info_column(self, i, info, pp):
         if info[pp] == '':
@@ -749,18 +747,20 @@ class Report(object):
         latest_superseded = EntityDependencies.ENTITY_DEPENDENCIES[entity].get(Constants.SUPERSEDED_BY_LATEST)
         if superseded and superseded != entity and superseded in EntityDependencies.ENTITY_DEPENDENCIES:
             f_entity = entity.split(Constants.SEPARATOR_UNESCAPED)[-1]
-            f_superseded = superseded.split(Constants.SEPARATOR_UNESCAPED)[-1]
-            s_md = md_path.replace(f_entity, f_superseded)
-            rel_s_md = pathlib.Path(os.path.relpath(s_md, os.path.dirname(md_path))).as_posix()
-            s_kd = EntityDependencies.ENTITY_DEPENDENCIES[superseded].get(Constants.SYS_KIND, 'Error')
+            rel_s_md, s_kd = Report.__get_superseded_md_and_kind(f_entity, superseded, md_path)
             line = f'* **Superseded by** &rarr; [`{s_kd}`]({rel_s_md})'
             if latest_superseded and latest_superseded != superseded:
-                f_latest_superseded = latest_superseded.split(Constants.SEPARATOR_UNESCAPED)[-1]
-                s_md = md_path.replace(f_entity, f_latest_superseded)
-                rel_s_md = pathlib.Path(os.path.relpath(s_md, os.path.dirname(md_path))).as_posix()
-                s_kd = EntityDependencies.ENTITY_DEPENDENCIES[latest_superseded].get(Constants.SYS_KIND, 'Error')
+                rel_s_md, s_kd = Report.__get_superseded_md_and_kind(f_entity, latest_superseded, md_path)
                 line = f'{line}; **latest version**  &rarr; [`{s_kd}`]({rel_s_md})'
             lines.append(line)
+
+    @staticmethod
+    def __get_superseded_md_and_kind(f_entity, superseded, md_path):
+        f_superseded = superseded.split(Constants.SEPARATOR_UNESCAPED)[-1]
+        s_md = md_path.replace(f_entity, f_superseded)
+        rel_s_md = pathlib.Path(os.path.relpath(s_md, os.path.dirname(md_path))).as_posix()
+        s_kd = EntityDependencies.ENTITY_DEPENDENCIES[superseded].get(Constants.SYS_KIND, 'Error')
+        return rel_s_md, s_kd
 
     def __find_relations_by_cumulative(self, cumulative):
         dependencies = []
