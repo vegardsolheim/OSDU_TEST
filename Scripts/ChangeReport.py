@@ -34,21 +34,31 @@ class MigrationGuide(object):
         en = self.__old_kind.split(':')[2]
         self.__group_type = en.split(Constants.SEPARATOR_UNESCAPED)[0] if Constants.SEPARATOR_UNESCAPED in en \
             else Constants.ABSTRACT
-        en = en.split(Constants.SEPARATOR_UNESCAPED)[-1]
-        vn = self.__old_kind.split(':')[-1]
-        fn = f'{en}.{vn}.md'
+        fn = self.__kind_to_md_path(self.__old_kind)
         fns = Utility.find_files(Constants.MIGRATION_FOLDER, Constants.SCHEMA_ROOT, fn)
         self.milestone_folder = self.get_milestone_folder()
         if not fns or not os.path.isfile(fns[0]):
-            self.migration_guide = self.__create_template(fn)
+            self.migration_guide = self.__create_template(fn, MigrationGuide.__kind_to_md_path(self.__new_kind))
         else:
             self.migration_guide = fns[0]
 
-    def __create_template(self, entity_version) -> str:
-        path = os.path.join(self.milestone_folder, entity_version)
+    @staticmethod
+    def __kind_to_md_path(kind: str) -> str:
+        en = kind.split(':')[2].split(Constants.SEPARATOR_UNESCAPED)[-1]
+        vn = kind.split(':')[-1]
+        return f'{en}.{vn}.md'
+
+    def __create_template(self, old_md: str, new_md: str) -> str:
+        path = os.path.join(self.milestone_folder, old_md)
+        old_er_md = os.path.join(Constants.SCHEMA_ROOT, *Constants.ER_FOLDER, self.__group_type, old_md)
+        new_er_md = os.path.join(Constants.SCHEMA_ROOT, *Constants.ER_FOLDER, self.__group_type, new_md)
+        old_er_md = pathlib.Path(os.path.relpath(old_er_md, self.milestone_folder)).as_posix()
+        new_er_md = pathlib.Path(os.path.relpath(new_er_md, self.milestone_folder)).as_posix()
+        old_link = f'[{self.__old_kind}]({old_er_md})'
+        new_link = f'[{self.__new_kind}]({new_er_md})'
         lines = ['<a name="TOC"></a>', '', '[[_TOC_]]', '',
                  f'# Migration to `{self.__new_kind}`', '',
-                 f'Changes between {self.__old_kind} and {self.__new_kind} are listed below.', '',
+                 f'Changes between {old_link} and {new_link} are listed below.', '',
                  MigrationGuide.SCHEMA_CHANGES, '',
                  '[Back to TOC](#TOC)', '',
                  '---', '']
@@ -96,18 +106,29 @@ class MigrationGuide(object):
         superseded = EntityDependencies.ENTITY_DEPENDENCIES.get(entity, {}).get(Constants.SUPERSEDED_BY)
         if superseded and superseded != entity:
             folder = os.path.dirname(md_path)
+            migration_guide = MigrationGuide.__find_migration_guide(os.path.basename(md_path))
+            if not MigrationGuide.__is_in_current_milestone(migration_guide):
+                return  # we keep old migration guides untouched
             version = '.'.join(superseded.split(Constants.SEPARATOR_UNESCAPED)[-1].split('.')[-3:])
             entity = EntityDependencies.ENTITY_DEPENDENCIES[superseded].get(EntityDependencies.ENTITY_NAME)
             superseded_md_path = os.path.join(folder, f'{entity}.{version}.md')
             if os.path.isfile(superseded_md_path):
                 old_property_doc = MigrationGuide.__read_property_doc(md_path, Constants.REPORT_COLUMNS, md_path)
-                new_property_doc = MigrationGuide.__read_property_doc(superseded_md_path, Constants.REPORT_COLUMNS, md_path)
+                new_property_doc = MigrationGuide.__read_property_doc(superseded_md_path, Constants.REPORT_COLUMNS,
+                                                                      md_path)
                 changed_properties = MigrationGuide.__changed_properties(old_property_doc, new_property_doc)
-                fns = Utility.find_files(Constants.MIGRATION_FOLDER, Constants.SCHEMA_ROOT,
-                                         os.path.basename(md_path))
-                migration_guide = fns[0] if fns else ''
-                if migration_guide:
-                    MigrationGuide.__merge_changed_properties(migration_guide, changed_properties)
+                MigrationGuide.__merge_changed_properties(migration_guide, changed_properties)
+
+    @staticmethod
+    def __find_migration_guide(base_name: str) -> str:
+        fns = Utility.find_files(Constants.MIGRATION_FOLDER, Constants.SCHEMA_ROOT, base_name)
+        return fns[0] if fns else ''
+
+    @staticmethod
+    def __is_in_current_milestone(migration_path: str) -> bool:
+        if migration_path and os.path.isfile(migration_path):
+            return os.path.dirname(migration_path) == MigrationGuide.get_milestone_folder()
+        return False
 
     @staticmethod
     def __changed_properties(old_property_doc: dict[str], new_property_doc: dict[str]) -> list[str]:
@@ -171,34 +192,47 @@ class MigrationGuide(object):
     @staticmethod
     def __merge_changed_properties(md_path: str, changed_properties: list[str]):
         if mig_lines := Utility.load_md(md_path):
-            new_changes = {}
-            table = []
-            for _, new_line in enumerate(changed_properties, start=2):
-                parts = new_line.split('|')
-                new_changes[parts[1]] = new_line
-            old_changes = MigrationGuide.__read_property_doc(mig_lines, MigrationGuide.HEADER_NMS)
-            for key, new_line in new_changes.items():
-                if key in old_changes:
-                    table.append(old_changes[key])
-                else:
-                    table.append(new_line)
+            schema_changes = MigrationGuide.__schema_changes_section(changed_properties, mig_lines)
             # now merge
-            new_mig_lines = []
-            started = False
-            for i, line in enumerate(mig_lines):
-                if line.startswith('# Schema Changes') or \
-                        (line.startswith('|') and
-                         line.split('|')[0].strip() == MigrationGuide.HEADER_NMS[0] and
-                         mig_lines[i + 1] == '|----'):
-                    new_mig_lines = mig_lines[:i]
-                    new_mig_lines.extend([MigrationGuide.SCHEMA_CHANGES, '', *table, ''])
-                    started = True
-                elif line.startswith('|') or (started and not line):  # continue skip the previous table
-                    continue
-                elif started:
-                    new_mig_lines.extend(mig_lines[i:])
-                    break
+            new_mig_lines = MigrationGuide.__merge_schema_changes(mig_lines, schema_changes)
+            new_mig_lines = new_mig_lines or mig_lines  # if merge did not succeed, keep old report
             Utility.save_md(new_mig_lines, md_path)
+
+    @staticmethod
+    def __merge_schema_changes(mig_lines: list[str], schema_changes: list[str]) -> list[str]:
+        new_mig_lines = []
+        started = False
+        for i, line in enumerate(mig_lines):
+            if line.startswith('# Schema Changes') or \
+                    (line.startswith('|') and
+                     line.split('|')[0].strip() == MigrationGuide.HEADER_NMS[0] and
+                     mig_lines[i + 1] == '|----'):
+                new_mig_lines = mig_lines[:i]
+                new_mig_lines.extend([MigrationGuide.SCHEMA_CHANGES, '', *schema_changes, ''])
+                started = True
+            elif line.startswith('|') or (started and not line):  # continue skip the previous table
+                continue
+            elif started:
+                new_mig_lines.extend(mig_lines[i:])
+                break
+        return new_mig_lines
+
+    @staticmethod
+    def __schema_changes_section(changed_properties: list[str], mig_lines: list[str]) -> list[str]:
+        new_changes = {}
+        table = []
+        for _, new_line in enumerate(changed_properties, start=2):
+            parts = new_line.split('|')
+            new_changes[parts[1]] = new_line
+        old_changes = MigrationGuide.__read_property_doc(mig_lines, MigrationGuide.HEADER_NMS)
+        for key, new_line in new_changes.items():
+            if key in old_changes:
+                table.append(old_changes[key])
+            else:
+                table.append(new_line)
+        if not table:
+            table.append('**_No schema change_**')
+        return table
 
 
 class ChangeReport(object):
@@ -514,7 +548,7 @@ class ChangeReport(object):
 
 
 if __name__ == '__main__':
-    MigrationGuide.update_guide('master-data--WellActivity.1.0.0',
-                                '/Users/admin/Public/PyCharm/osdu-schema/E-R/master-data/WellActivity.1.0.0.md')
+    MigrationGuide.update_guide('reference-data--CorePreservationType.1.0.0',
+                                '/Users/admin/Public/PyCharm/osdu-schema/E-R/reference-data/CorePreservationType.1.0.0.md')
     # ChangeReport(EntityDependencies().ENTITY_DEPENDENCIES)
     # ChangeReport.update_change_report_links()

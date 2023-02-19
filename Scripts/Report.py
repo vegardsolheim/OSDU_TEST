@@ -750,7 +750,7 @@ class Report(object):
             rel_s_md, s_kd = Report.__get_superseded_md_and_kind(f_entity, superseded, md_path)
             line = f'* **Superseded by** &rarr; [`{s_kd}`]({rel_s_md})'
             if latest_superseded and latest_superseded != superseded:
-                rel_s_md, s_kd = Report.__get_superseded_md_and_kind(f_entity, superseded, md_path)
+                rel_s_md, s_kd = Report.__get_superseded_md_and_kind(f_entity, latest_superseded, md_path)
                 line = f'{line}; **latest version**  &rarr; [`{s_kd}`]({rel_s_md})'
             lines.append(line)
 
