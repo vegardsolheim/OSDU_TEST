@@ -9,6 +9,7 @@ Generic reference object containing the universal group-type properties of a Wor
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractWPCGroupType:1.0.0`
 * Schema status: PUBLISHED
 * **Superseded by** &rarr; [`osdu:wks:AbstractWPCGroupType:1.1.0`](AbstractWPCGroupType.1.1.0.md)
+* **Migration Guide (M17)** [`osdu:wks:AbstractWPCGroupType:1.0.0` &rarr; `osdu:wks:AbstractWPCGroupType:1.1.0`](../../Guides/MigrationGuides/M17/AbstractWPCGroupType.1.0.0.md)
 * **Migration Guide (M12)** [`osdu:wks:AbstractWPCGroupType:1.0.0`](../../Guides/MigrationGuides/M12/AbstractWPCGroupType.1.0.0.md)
 * Link to &rarr; Proposal workbook [AbstractWPCGroupType.1.0.0.xlsx](../../Proposals/abstract/AbstractWPCGroupType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractWPCGroupType.1.0.0.json](../../Authoring/abstract/AbstractWPCGroupType.1.0.0.json)
