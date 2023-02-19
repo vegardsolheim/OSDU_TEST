@@ -100,8 +100,8 @@ class MigrationGuide(object):
             entity = EntityDependencies.ENTITY_DEPENDENCIES[superseded].get(EntityDependencies.ENTITY_NAME)
             superseded_md_path = os.path.join(folder, f'{entity}.{version}.md')
             if os.path.isfile(superseded_md_path):
-                old_property_doc = MigrationGuide.__read_property_doc(md_path, Constants.REPORT_COLUMNS)
-                new_property_doc = MigrationGuide.__read_property_doc(superseded_md_path, Constants.REPORT_COLUMNS)
+                old_property_doc = MigrationGuide.__read_property_doc(md_path, Constants.REPORT_COLUMNS, md_path)
+                new_property_doc = MigrationGuide.__read_property_doc(superseded_md_path, Constants.REPORT_COLUMNS, md_path)
                 changed_properties = MigrationGuide.__changed_properties(old_property_doc, new_property_doc)
                 fns = Utility.find_files(Constants.MIGRATION_FOLDER, Constants.SCHEMA_ROOT,
                                          os.path.basename(md_path))
@@ -121,7 +121,7 @@ class MigrationGuide(object):
             else:
                 status = 'Added property'
             parts = new_doc.split('|')
-            change_doc = [parts[i+1] for i in MigrationGuide.HEADER_IDS]
+            change_doc = [parts[i + 1] for i in MigrationGuide.HEADER_IDS]
             change_doc.append(status)
             lines.append('|' + '|'.join(change_doc) + '|')
         if lines:
@@ -131,7 +131,7 @@ class MigrationGuide(object):
         return lines
 
     @staticmethod
-    def __read_property_doc(path_or_list: Union[str, list[str]], headers: list[str]) -> dict[str, str]:
+    def __read_property_doc(path_or_list: Union[str, list[str]], headers: list[str], er_path=None) -> dict[str, str]:
         result = {}
         if isinstance(path_or_list, list):
             lines = path_or_list
@@ -143,12 +143,30 @@ class MigrationGuide(object):
             if line.startswith('|'):
                 parts = line.split('|')
                 if (
-                    len(parts) == len(headers) + 2
-                    and not parts[1].startswith('---')
-                    and parts[1].strip() != MigrationGuide.HEADER_NMS[0]
+                        len(parts) == len(headers) + 2
+                        and not parts[1].startswith('---')
+                        and parts[1] != Constants.SYS_KIND
+                        and parts[1].strip() != MigrationGuide.HEADER_NMS[0]
                 ):
+                    line = MigrationGuide.__adjust_relative_path(line, er_path) if er_path else line
                     result[parts[1]] = line
         return result
+
+    @staticmethod
+    def __adjust_relative_path(line: str, er_path: str) -> str:
+        if '](' not in line:
+            return line
+        parts = line.split('](')
+        result = [parts[0]]
+        er_folder = os.path.dirname(er_path)
+        target_folder = MigrationGuide.get_milestone_folder()
+        for part in parts[1:]:
+            rel_path_er = part.split(')')[0]
+            rel_path_er = os.path.join(er_folder, rel_path_er)
+            relative_md = pathlib.Path(os.path.relpath(rel_path_er, target_folder)).as_posix()
+            n_part = f'{relative_md})' + part.split(')', maxsplit=1)[-1]
+            result.append(n_part)
+        return ']('.join(result)
 
     @staticmethod
     def __merge_changed_properties(md_path: str, changed_properties: list[str]):
@@ -171,11 +189,11 @@ class MigrationGuide(object):
                 if line.startswith('# Schema Changes') or \
                         (line.startswith('|') and
                          line.split('|')[0].strip() == MigrationGuide.HEADER_NMS[0] and
-                         mig_lines[i+1] == '|----'):
+                         mig_lines[i + 1] == '|----'):
                     new_mig_lines = mig_lines[:i]
                     new_mig_lines.extend([MigrationGuide.SCHEMA_CHANGES, '', *table, ''])
                     started = True
-                elif line.startswith('|')  or (started and not line):  # continue skip the previous table
+                elif line.startswith('|') or (started and not line):  # continue skip the previous table
                     continue
                 elif started:
                     new_mig_lines.extend(mig_lines[i:])
@@ -478,7 +496,7 @@ class ChangeReport(object):
         path = ChangeReport.__get_change_report_path_with_date(last_upd)
         path_dir = os.path.dirname(path)
         if not os.path.isfile(path_dir):
-            return   # too early yet, file does not exist yet, nothing to update.
+            return  # too early yet, file does not exist yet, nothing to update.
         lines = Utility.load_md(path)
         e_to_md = EntityTypeToMarkdown()
         for i, line in enumerate(lines):
@@ -496,9 +514,7 @@ class ChangeReport(object):
 
 
 if __name__ == '__main__':
-    MigrationGuide.update_guide('abstract--AbstractFacilityEvent.1.0.0', '/Users/admin/Public/PyCharm/osdu-schema/E-R/abstract/AbstractFacilityEvent.1.0.0.md')
+    MigrationGuide.update_guide('master-data--WellActivity.1.0.0',
+                                '/Users/admin/Public/PyCharm/osdu-schema/E-R/master-data/WellActivity.1.0.0.md')
     # ChangeReport(EntityDependencies().ENTITY_DEPENDENCIES)
     # ChangeReport.update_change_report_links()
-
-
-
