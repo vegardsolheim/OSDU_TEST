@@ -6,23 +6,29 @@
 
 **_No schema change, except entity description, no deprecations._**
 
-The content of this reference list 
+The content of this reference list
 [`osdu:wks:reference-data--VelocityDirectionType:1.0.1`](../../../E-R/reference-data/VelocityDirectionType.1.0.1.md)
 is now governed by PPDM. The description has been changed to _The assumed direction of the stacking geometry in a
 velocity model._ One more value has been added by PPDM.
 
-| `id`                                                          | Name        | Description                                    | Comment             |
-|---------------------------------------------------------------|-------------|------------------------------------------------|---------------------|
-| partition-id:reference-data--VelocityDirectionType:DipAzimuth | Dip-Azimuth | The velocity follows the Dip-Azimuth direction | Description changed |
-| partition-id:reference-data--VelocityDirectionType:Horizontal | Horizontal  | The velocity follows the horizontal direction  | New value           |
-| partition-id:reference-data--VelocityDirectionType:Vertical   | Vertical    | The velocity follows the vertical direction    | Description changed |
+# Schema Changes
+
+**_No Schema Changes._**
+
+# Reference Data Changes
+
+| `id` | Name | Description | Change Notes |
+| ----- | ----- | ----- | ----- |
+| partition-id:reference-data--VelocityDirectionType:DipAzimuth | Dip-Azimuth | The velocity follows the Dip-Azimuth direction | Changes in . |
+| partition-id:reference-data--VelocityDirectionType:Horizontal | Horizontal | The velocity follows the horizontal direction | Value added. |
+| partition-id:reference-data--VelocityDirectionType:Vertical | Vertical | The velocity follows the vertical direction | Changes in . |
+
+# Value Spreadsheet and Manifest
+
+* [Reference value workbook VelocityDirectionType.1.0.1.xlsx](../../../ReferenceValues/Published/VelocityDirectionType.1.0.1.xlsx)
+* [Manifest record VelocityDirectionType.1.0.1.json](../../../ReferenceValues/Manifests/reference-data/OPEN/VelocityDirectionType.1.0.1.json)
 
 [Back to TOC](#TOC)
-
-# References
-
-* [Manifest](../../../ReferenceValues/Manifests/reference-data/OPEN/VelocityDirectionType.1.0.1.json)
-* [PPDM Value List](../../../ReferenceValues/Published/VelocityDirectionType.1.0.1.xlsx)
 
 ---
 

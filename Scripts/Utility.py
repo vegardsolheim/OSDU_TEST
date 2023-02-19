@@ -203,3 +203,7 @@ class Utility(object):
     def almost_equal(x: float, y: float, epsilon: float = EPSILON) -> bool:
         rel_diff = abs(x - y) / (1.0 + 0.5 * (abs(x) + abs(y)))
         return rel_diff == 0 if epsilon == 0 else rel_diff < epsilon
+
+    @staticmethod
+    def format_table_row(elements: list) -> str:
+        return f"| {' | '.join(elements)} |"
