@@ -4,10 +4,10 @@
 
 [[_TOC_]]
 
-# SeismicFieldTraceData [Status: Pending]
+# SeismicFieldTraceData [Status: Accepted]
 Enter a meaningful description for SeismicFieldTraceData.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--SeismicFieldTraceData:1.0.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Link to &rarr; Proposal workbook [SeismicFieldTraceData.1.0.0.xlsx](../../Proposals/work-product-component/SeismicFieldTraceData.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema SeismicFieldTraceData.1.0.0.json](../../Authoring/work-product-component/SeismicFieldTraceData.1.0.0.json)

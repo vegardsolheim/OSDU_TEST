@@ -20699,13 +20699,6 @@
       },
       {
         "cardinality": "*",
-        "name": "ReceiverResponseIDs[]",
-        "targetEntity": "AnyObject",
-        "targetGroup": "dataset",
-        "type": "relation"
-      },
-      {
-        "cardinality": "*",
         "name": "ReceiverInformationTableIDs[]",
         "targetEntity": "AnyObject",
         "targetGroup": "dataset",
@@ -20742,6 +20735,13 @@
       {
         "cardinality": "*",
         "name": "RecorderResponseIDs[]",
+        "targetEntity": "AnyObject",
+        "targetGroup": "dataset",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "SeismicAcquisitionReport",
         "targetEntity": "AnyObject",
         "targetGroup": "dataset",
         "type": "relation"

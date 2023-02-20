@@ -1,5 +1,5 @@
 {
-  "x-osdu-review-status": "Pending",
+  "x-osdu-review-status": "Accepted",
   "$id": "https://schema.osdu.opengroup.org/json/work-product-component/SeismicAcquisitionDocuments.1.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "Seismic Acquisition Documents",
@@ -84,16 +84,6 @@
             "pattern": "^[\\w\\-\\.]+:dataset\\-\\-[\\w\\-\\.]+:[\\w\\-\\.\\:\\%]+:[0-9]*$"
           }
         },
-        "ReceiverResponseIDs": {
-          "type": "array",
-          "title": "Receiver Response IDs",
-          "description": "Receiver response collected during acquisition. The array consists of record IDs, which identify a OSDU file or dataset resource.",
-          "x-osdu-existing-standard": "2023-02-20 Duplicate of B13 (item #9)?",
-          "items": {
-            "type": "string",
-            "pattern": "^[\\w\\-\\.]+:dataset\\-\\-[\\w\\-\\.]+:[\\w\\-\\.\\:\\%]+:[0-9]*$"
-          }
-        },
         "ReceiverInformationTableIDs": {
           "type": "array",
           "title": "Receiver Information Table IDs",
@@ -107,7 +97,6 @@
           "type": "array",
           "title": "Receiver Signature IDs",
           "description": "Receiver response collected during acquisition.  May include response to differing receiver group orientations. The array consists of record IDs, which identify a OSDU file or dataset resource.",
-          "x-osdu-existing-standard": "2023-02-20 Duplicate of B11 (item #7)?",
           "items": {
             "type": "string",
             "pattern": "^[\\w\\-\\.]+:dataset\\-\\-[\\w\\-\\.]+:[\\w\\-\\.\\:\\%]+:[0-9]*$"
@@ -148,6 +137,12 @@
             "type": "string",
             "pattern": "^[\\w\\-\\.]+:dataset\\-\\-[\\w\\-\\.]+:[\\w\\-\\.\\:\\%]+:[0-9]*$"
           }
+        },
+        "SeismicAcquisitionReport": {
+          "type": "string",
+          "title": "Seismic Acquisition Report",
+          "description": "Reference to a dataset containing the seismic acquisition report.",
+          "pattern": "^[\\w\\-\\.]+:dataset\\-\\-[\\w\\-\\.]+:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         }
       }
     }

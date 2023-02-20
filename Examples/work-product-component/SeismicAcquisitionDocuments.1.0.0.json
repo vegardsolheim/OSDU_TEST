@@ -297,9 +297,6 @@
     "ReceiverLogIDs": [
       "namespace:dataset--AnyDataset:SomeUniqueAnyDatasetID:"
     ],
-    "ReceiverResponseIDs": [
-      "namespace:dataset--AnyDataset:SomeUniqueAnyDatasetID:"
-    ],
     "ReceiverInformationTableIDs": [
       "namespace:dataset--AnyDataset:SomeUniqueAnyDatasetID:"
     ],
@@ -318,6 +315,7 @@
     "RecorderResponseIDs": [
       "namespace:dataset--AnyDataset:SomeUniqueAnyDatasetID:"
     ],
+    "SeismicAcquisitionReport": "namespace:dataset--AnyDataset:SomeUniqueAnyDatasetID:",
     "ExtensionProperties": {}
   }
 }

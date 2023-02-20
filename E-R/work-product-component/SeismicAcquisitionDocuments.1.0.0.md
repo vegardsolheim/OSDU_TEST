@@ -4,10 +4,10 @@
 
 [[_TOC_]]
 
-# SeismicAcquisitionDocuments [Status: Pending]
+# SeismicAcquisitionDocuments [Status: Accepted]
 Files produced during the course of Seismic Acquisition, including observer logs, source and receiver information tables, and unprocessed navigation.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--SeismicAcquisitionDocuments:1.0.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Link to &rarr; Proposal workbook [SeismicAcquisitionDocuments.1.0.0.xlsx](../../Proposals/work-product-component/SeismicAcquisitionDocuments.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema SeismicAcquisitionDocuments.1.0.0.json](../../Authoring/work-product-component/SeismicAcquisitionDocuments.1.0.0.json)
@@ -185,13 +185,13 @@ Files produced during the course of Seismic Acquisition, including observer logs
 |data.ObserverLogIDs[]| |string|optional|ObserverLogIDs|Documents produced during acquisition, containing reports on acquisition activities and progress. The array consists of record IDs, which identify a OSDU file or dataset resource.|<code>^[\w\-\.]+:dataset\-\-[\w\-\.]+:[\w\-\.\:\%]+:[0-9]*$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.LineLogIDs[]| |string|optional|Line Log IDs|Documents produced at end of each line, including information on shotpoint ranges, tapes, and files. The array consists of record IDs, which identify a OSDU file or dataset resource.|<code>^[\w\-\.]+:dataset\-\-[\w\-\.]+:[\w\-\.\:\%]+:[0-9]*$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.ReceiverLogIDs[]| |string|optional|Receiver Log IDs|Documents produced during acquisition, including parameters , along with recording QC for each shot. The array consists of record IDs, which identify a OSDU file or dataset resource.|<code>^[\w\-\.]+:dataset\-\-[\w\-\.]+:[\w\-\.\:\%]+:[0-9]*$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.ReceiverResponseIDs[]| |string|optional|Receiver Response IDs|Receiver response collected during acquisition. The array consists of record IDs, which identify a OSDU file or dataset resource.|<code>^[\w\-\.]+:dataset\-\-[\w\-\.]+:[\w\-\.\:\%]+:[0-9]*$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.ReceiverInformationTableIDs[]| |string|optional|Receiver Information Table IDs|Document collected during acquisition which includes a format description and attribute properties.  Typically rows are collected for each line and shotpoint, with information on receivers. The array consists of record IDs, which identify a OSDU file or dataset resource.|<code>^[\w\-\.]+:dataset\-\-[\w\-\.]+:[\w\-\.\:\%]+:[0-9]*$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.ReceiverSignatureIDs[]| |string|optional|Receiver Signature IDs|Receiver response collected during acquisition.  May include response to differing receiver group orientations. The array consists of record IDs, which identify a OSDU file or dataset resource.|<code>^[\w\-\.]+:dataset\-\-[\w\-\.]+:[\w\-\.\:\%]+:[0-9]*$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.SeismicNavigationIDs[]| |string|optional|Seismic Navigation IDs|Unprocessed navigation collected during seismic acquisition in formats including P1/11 or P1/90. The array consists of record IDs, which identify a OSDU file or dataset resource.|<code>^[\w\-\.]+:dataset\-\-[\w\-\.]+:[\w\-\.\:\%]+:[0-9]*$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.SourceSignatureIDs[]| |string|optional|Source Signature IDs|Seismic source recording acquired near the source. The array consists of record IDs, which identify a OSDU file or dataset resource.|<code>^[\w\-\.]+:dataset\-\-[\w\-\.]+:[\w\-\.\:\%]+:[0-9]*$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.SourceInformationTableIDs[]| |string|optional|Source Information Table IDs|Document collected during acquisition which includes a format description and attribute properties.  Typically rows are collected for each line and shotpoint, with information on sources, like volume, depth, and timing errors. The array consists of record IDs, which identify a OSDU file or dataset resource.|<code>^[\w\-\.]+:dataset\-\-[\w\-\.]+:[\w\-\.\:\%]+:[0-9]*$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.RecorderResponseIDs[]| |string|optional|Recorder Response IDs|Recording system  parameters and signature. The array consists of record IDs, which identify a OSDU file or dataset resource.|<code>^[\w\-\.]+:dataset\-\-[\w\-\.]+:[\w\-\.\:\%]+:[0-9]*$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.SeismicAcquisitionReport| |string|optional|Seismic Acquisition Report|Reference to a dataset containing the seismic acquisition report.|<code>^[\w\-\.]+:dataset\-\-[\w\-\.]+:[\w\-\.\:\%]+:[0-9]*$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

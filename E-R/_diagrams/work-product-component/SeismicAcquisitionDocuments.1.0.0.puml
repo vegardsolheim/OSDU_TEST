@@ -33,7 +33,8 @@ class "AnyDataset" <<dataset>>
 abstract "Artefacts[]" <<nested array>>
 "SeismicAcquisitionDocuments" *-- "*" "Artefacts[]"
 "Artefacts[]" --> "1" "AnyDataset" : "ResourceID"
-"SeismicAcquisitionDocuments" --> "*" "AnyDataset" : "Datasets[]\nHeaderDescriptionIDs[]\nLineLogIDs[]\nObserverLogIDs[]\nReceiverInformationTableIDs[]\nReceiverLogIDs[]\nReceiverResponseIDs[]\nReceiverSignatureIDs[]\nRecorderResponseIDs[]\nSeismicNavigationIDs[]\nSourceInformationTableIDs[]\nSourceSignatureIDs[]"
+"SeismicAcquisitionDocuments" --> "*" "AnyDataset" : "Datasets[]\nHeaderDescriptionIDs[]\nLineLogIDs[]\nObserverLogIDs[]\nReceiverInformationTableIDs[]\nReceiverLogIDs[]\nReceiverSignatureIDs[]\nRecorderResponseIDs[]\nSeismicNavigationIDs[]\nSourceInformationTableIDs[]\nSourceSignatureIDs[]"
+"SeismicAcquisitionDocuments" --> "1" "AnyDataset" : "SeismicAcquisitionReport"
 class "Basin" <<master-data>>
 abstract "GeoContexts[]" <<nested array>>
 "SeismicAcquisitionDocuments" *-- "*" "GeoContexts[]"
