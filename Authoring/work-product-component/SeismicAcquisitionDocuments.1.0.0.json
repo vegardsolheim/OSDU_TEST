@@ -88,6 +88,7 @@
           "type": "array",
           "title": "Receiver Response IDs",
           "description": "Receiver response collected during acquisition. The array consists of record IDs, which identify a OSDU file or dataset resource.",
+          "x-osdu-existing-standard": "2023-02-20 Duplicate of B13 (item #9)?",
           "items": {
             "type": "string",
             "pattern": "^[\\w\\-\\.]+:dataset\\-\\-[\\w\\-\\.]+:[\\w\\-\\.\\:\\%]+:[0-9]*$"
@@ -106,6 +107,7 @@
           "type": "array",
           "title": "Receiver Signature IDs",
           "description": "Receiver response collected during acquisition.  May include response to differing receiver group orientations. The array consists of record IDs, which identify a OSDU file or dataset resource.",
+          "x-osdu-existing-standard": "2023-02-20 Duplicate of B11 (item #7)?",
           "items": {
             "type": "string",
             "pattern": "^[\\w\\-\\.]+:dataset\\-\\-[\\w\\-\\.]+:[\\w\\-\\.\\:\\%]+:[0-9]*$"

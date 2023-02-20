@@ -2946,7 +2946,7 @@
     "osdu:wks:work-product-component--SeismicAcquisitionDocuments:1.0.0": [
       {
         "Path": "data.Artefacts[].RoleID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
     "osdu:wks:work-product-component--SeismicBinGrid:1.0.0": [
@@ -2970,7 +2970,7 @@
     "osdu:wks:work-product-component--SeismicFieldTraceData:1.0.0": [
       {
         "Path": "data.Artefacts[].RoleID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
     "osdu:wks:work-product-component--SeismicHorizon:1.0.0": [
@@ -3940,7 +3940,7 @@
     "osdu:wks:work-product-component--SeismicAcquisitionDocuments:1.0.0": [
       {
         "Path": "data.GeoContexts[].GeoTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
       }
     ],
     "osdu:wks:work-product-component--SeismicBinGrid:1.0.0": [
@@ -3964,7 +3964,7 @@
     "osdu:wks:work-product-component--SeismicFieldTraceData:1.0.0": [
       {
         "Path": "data.GeoContexts[].GeoTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
       }
     ],
     "osdu:wks:work-product-component--SeismicHorizon:1.0.0": [
@@ -9816,7 +9816,7 @@
     "osdu:wks:work-product-component--SeismicAcquisitionDocuments:1.0.0": [
       {
         "Path": "data.GeoContexts[].GeoTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
       }
     ],
     "osdu:wks:work-product-component--SeismicBinGrid:1.0.0": [
@@ -9840,7 +9840,7 @@
     "osdu:wks:work-product-component--SeismicFieldTraceData:1.0.0": [
       {
         "Path": "data.GeoContexts[].GeoTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
       }
     ],
     "osdu:wks:work-product-component--SeismicHorizon:1.0.0": [
@@ -10688,7 +10688,7 @@
     "osdu:wks:work-product-component--SeismicAcquisitionDocuments:1.0.0": [
       {
         "Path": "data.LineageAssertions[].LineageRelationshipType",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
     "osdu:wks:work-product-component--SeismicBinGrid:1.0.0": [
@@ -10712,7 +10712,7 @@
     "osdu:wks:work-product-component--SeismicFieldTraceData:1.0.0": [
       {
         "Path": "data.LineageAssertions[].LineageRelationshipType",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
     "osdu:wks:work-product-component--SeismicHorizon:1.0.0": [
@@ -12861,7 +12861,7 @@
     "osdu:wks:work-product-component--SeismicAcquisitionDocuments:1.0.0": [
       {
         "Path": "data.GeoContexts[].GeoTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
       }
     ],
     "osdu:wks:work-product-component--SeismicBinGrid:1.0.0": [
@@ -12885,7 +12885,7 @@
     "osdu:wks:work-product-component--SeismicFieldTraceData:1.0.0": [
       {
         "Path": "data.GeoContexts[].GeoTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
       }
     ],
     "osdu:wks:work-product-component--SeismicHorizon:1.0.0": [
@@ -14253,7 +14253,7 @@
     "osdu:wks:work-product-component--SeismicAcquisitionDocuments:1.0.0": [
       {
         "Path": "data.GeoContexts[].GeoTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
       }
     ],
     "osdu:wks:work-product-component--SeismicBinGrid:1.0.0": [
@@ -14277,7 +14277,7 @@
     "osdu:wks:work-product-component--SeismicFieldTraceData:1.0.0": [
       {
         "Path": "data.GeoContexts[].GeoTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
       }
     ],
     "osdu:wks:work-product-component--SeismicHorizon:1.0.0": [
@@ -24584,7 +24584,7 @@
     "osdu:wks:work-product-component--SeismicAcquisitionDocuments:1.0.0": [
       {
         "Path": "data.TechnicalAssurances[].TechnicalAssuranceTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
       }
     ],
     "osdu:wks:work-product-component--SeismicBinGrid:1.0.0": [
@@ -24608,7 +24608,7 @@
     "osdu:wks:work-product-component--SeismicFieldTraceData:1.0.0": [
       {
         "Path": "data.TechnicalAssurances[].TechnicalAssuranceTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
       }
     ],
     "osdu:wks:work-product-component--SeismicHorizon:1.0.0": [
@@ -28268,11 +28268,11 @@
     "osdu:wks:work-product-component--SeismicAcquisitionDocuments:1.0.0": [
       {
         "Path": "data.TechnicalAssurances[].AcceptableUsage[].WorkflowPersona",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       },
       {
         "Path": "data.TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
     "osdu:wks:work-product-component--SeismicBinGrid:1.0.0": [
@@ -28308,11 +28308,11 @@
     "osdu:wks:work-product-component--SeismicFieldTraceData:1.0.0": [
       {
         "Path": "data.TechnicalAssurances[].AcceptableUsage[].WorkflowPersona",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       },
       {
         "Path": "data.TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
     "osdu:wks:work-product-component--SeismicHorizon:1.0.0": [
@@ -29120,11 +29120,11 @@
     "osdu:wks:work-product-component--SeismicAcquisitionDocuments:1.0.0": [
       {
         "Path": "data.TechnicalAssurances[].AcceptableUsage[].WorkflowUsage",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       },
       {
         "Path": "data.TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
     "osdu:wks:work-product-component--SeismicBinGrid:1.0.0": [
@@ -29160,11 +29160,11 @@
     "osdu:wks:work-product-component--SeismicFieldTraceData:1.0.0": [
       {
         "Path": "data.TechnicalAssurances[].AcceptableUsage[].WorkflowUsage",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       },
       {
         "Path": "data.TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
     "osdu:wks:work-product-component--SeismicHorizon:1.0.0": [

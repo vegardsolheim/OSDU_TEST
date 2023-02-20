@@ -94,6 +94,9 @@
     "TapeLabels": [
       "Example TapeLabels"
     ],
+    "BoxLabels": [
+      "Example BoxLabels"
+    ],
     "ExtensionProperties": {}
   }
 }

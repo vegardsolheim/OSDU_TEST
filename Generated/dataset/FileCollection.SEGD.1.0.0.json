@@ -113,8 +113,8 @@
             },
             "IsOnline": {
               "type": "boolean",
-              "title": "Storage Type",
-              "description": "Online or offline."
+              "title": "Is Online?",
+              "description": "The dataset is accessible online if true, else offline."
             },
             "StorageFacilityID": {
               "type": "string",
@@ -130,8 +130,16 @@
             },
             "TapeLabels": {
               "type": "array",
-              "title": "List of Tape IDs",
-              "description": "Tape numbers, or other identifiers.",
+              "title": "Tape Labels",
+              "description": "Tape numbers, or other tape identifiers.",
+              "items": {
+                "type": "string"
+              }
+            },
+            "BoxLabels": {
+              "type": "array",
+              "title": "Box Labels",
+              "description": "Box numbers containing tapes if the tapes are in containers, else the list is empty or absent.",
               "items": {
                 "type": "string"
               }
