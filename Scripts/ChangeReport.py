@@ -324,9 +324,13 @@ class ReferenceValueChanges(object):
             else:
                 status = 'Value added.'
             if status != 'No change.':
+                description = new_value.get('Description', 'No Description').\
+                    replace('\n', ' ').replace('\t', ' ').replace('|', '&#124;')
+                if Constants.DEPRECATED in description:
+                    status = f'**{Constants.DEPRECATED}** {status}'
                 result[key] = [key.replace(Constants.MANIFEST_SRN_NAMESPACE, 'partition-id'),
                                new_value.get('Name', 'No Name'),
-                               new_value.get('Description', 'No Description'),
+                               description,
                                status]
         return result
 
