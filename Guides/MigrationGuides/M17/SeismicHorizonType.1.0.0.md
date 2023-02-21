@@ -18,7 +18,7 @@ is now governed by PPDM. The description has been changed to _The position on a 
 
 | `id` | Name | Description | Change Notes |
 | ----- | ----- | ----- | ----- |
-| partition-id:reference-data--SeismicHorizonType:Env | Envelope | DEPRECATED: Please use Code="Envelope" with Name="Envelope" instead. Picked on peak of energy envelope. | Changes in Description. |
+| partition-id:reference-data--SeismicHorizonType:Env | Envelope | DEPRECATED: Please use Code="Envelope" with Name="Envelope" instead. Picked on peak of energy envelope. | **DEPRECATED** Changes in Description. |
 | partition-id:reference-data--SeismicHorizonType:Envelope | Envelope | Picked on peak of energy envelope. | Value added. |
 | partition-id:reference-data--SeismicHorizonType:Peak | Peak | Picked on local maximum. | Changes in . |
 | partition-id:reference-data--SeismicHorizonType:Trough | Trough | Picked on local minimum. | Changes in . |

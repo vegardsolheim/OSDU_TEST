@@ -22,7 +22,7 @@ is now governed by PPDM. The description has been changed to _The geological typ
 | partition-id:reference-data--SeismicFaultType:Oblique | Oblique | A fault with significant motion in strike and dip directions. | Value added. |
 | partition-id:reference-data--SeismicFaultType:Reverse | Reverse | High angle dip-slip fault with hanging wall moving up relative to footwall. | Changes in . |
 | partition-id:reference-data--SeismicFaultType:StrikeSlip | Strike-slip | Fault with lateral slip. | Value added. |
-| partition-id:reference-data--SeismicFaultType:Strikeslip | Strike-slip | DEPRECATED: Please use Code="StrikeSlip" with Name="StrikeSlip" instead. Fault with lateral slip. | Changes in Description. |
+| partition-id:reference-data--SeismicFaultType:Strikeslip | Strike-slip | DEPRECATED: Please use Code="StrikeSlip" with Name="StrikeSlip" instead. Fault with lateral slip. | **DEPRECATED** Changes in Description. |
 | partition-id:reference-data--SeismicFaultType:Thrust | Thrust | Low angle dip-slip fault with hanging wall moving up relative to footwall. | Changes in . |
 
 # Value Spreadsheet and Manifest

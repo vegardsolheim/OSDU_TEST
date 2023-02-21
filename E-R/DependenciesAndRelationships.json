@@ -7263,7 +7263,7 @@
       }
     ],
     "superseded_by": "master-data--SeismicAcquisitionSurvey.1.1.0",
-    "superseded_by_latest": "master-data--SeismicAcquisitionSurvey.1.2.0"
+    "superseded_by_latest": "master-data--SeismicAcquisitionSurvey.1.3.0"
   },
   "master-data--SeismicAcquisitionSurvey.1.1.0": {
     "dependencies": [
@@ -7350,7 +7350,7 @@
       }
     ],
     "superseded_by": "master-data--SeismicAcquisitionSurvey.1.2.0",
-    "superseded_by_latest": "master-data--SeismicAcquisitionSurvey.1.2.0"
+    "superseded_by_latest": "master-data--SeismicAcquisitionSurvey.1.3.0"
   },
   "master-data--SeismicAcquisitionSurvey.1.2.0": {
     "dependencies": [
@@ -7458,7 +7458,123 @@
         "type": "composition"
       }
     ],
-    "superseded_by_latest": "master-data--SeismicAcquisitionSurvey.1.2.0"
+    "superseded_by": "master-data--SeismicAcquisitionSurvey.1.3.0",
+    "superseded_by_latest": "master-data--SeismicAcquisitionSurvey.1.3.0"
+  },
+  "master-data--SeismicAcquisitionSurvey.1.3.0": {
+    "dependencies": [
+      "AbstractMaster.1.1.0",
+      "AbstractProject.1.0.0",
+      "AbstractProjectActivity.1.1.0",
+      "AbstractFacilityVerticalMeasurement.1.0.0"
+    ],
+    "entity_name": "SeismicAcquisitionSurvey",
+    "group": "master-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractProject:1.0.0",
+        "name": "Project"
+      },
+      {
+        "kind": "osdu:wks:AbstractProjectActivity:1.1.0",
+        "name": "Activity"
+      }
+    ],
+    "kind": "osdu:wks:master-data--SeismicAcquisitionSurvey:1.3.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractMaster.1.1.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractProject.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractProjectActivity.1.1.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "SeismicGeometryTypeID",
+        "targetEntity": "SeismicGeometryType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "AcquisitionTypeID",
+        "targetEntity": "SeismicAcquisitionType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "OperatingEnvironmentID",
+        "targetEntity": "OperatingEnvironment",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "EnergySourceTypeID",
+        "targetEntity": "SeismicEnergySourceType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "SourceConfigurations[].EnergySourceTypeID",
+        "targetEntity": "SeismicEnergySourceType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "SourceConfigurations[].SourceWellboreID",
+        "targetEntity": "Wellbore",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "ReceiverConfigurations[].ReceiverTypeID",
+        "targetEntity": "SeismicReceiverType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "ReceiverConfigurations[].WellboreID",
+        "targetEntity": "Wellbore",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "VerticalMeasurement",
+        "targetEntity": "AbstractFacilityVerticalMeasurement.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "PrecedingTimeLapseSurveyID",
+        "targetEntity": "SeismicAcquisitionSurvey",
+        "targetGroup": "master-data",
+        "type": "relation"
+      }
+    ],
+    "superseded_by_latest": "master-data--SeismicAcquisitionSurvey.1.3.0"
   },
   "master-data--SeismicProcessingProject.1.0.0": {
     "dependencies": [
@@ -15131,7 +15247,40 @@
         "targetGroup": "reference-data",
         "type": "relation"
       }
-    ]
+    ],
+    "superseded_by": "reference-data--SeismicGeometryType.1.0.1",
+    "superseded_by_latest": "reference-data--SeismicGeometryType.1.0.1"
+  },
+  "reference-data--SeismicGeometryType.1.0.1": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "SeismicGeometryType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--SeismicGeometryType:1.0.1",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "ParentID",
+        "targetEntity": "SeismicGeometryType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      }
+    ],
+    "superseded_by_latest": "reference-data--SeismicGeometryType.1.0.1"
   },
   "reference-data--SeismicHorizonType.1.0.0": {
     "dependencies": [

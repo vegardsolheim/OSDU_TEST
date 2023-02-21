@@ -24,11 +24,14 @@ skinparam class {
 }
 package "SeismicAcquisitionSurvey Referenced-by View" <<rectangle>>
 {
-class "<size:16>SeismicAcquisitionSurvey</size>" as SeismicAcquisitionSurvey <<master-data>>
+class "<size:24>SeismicAcquisitionSurvey</size>" as SeismicAcquisitionSurvey <<master-data>>
 left to right direction
 class "SeismicAcquisitionSurvey" <<master-data>>
 package "master-data Entities" as MasterData <<frame>>
 {
+class "SeismicAcquisitionSurvey" <<master-data>> {
+PrecedingTimeLapseSurveyID
+}
 class "SeismicProcessingProject" <<master-data>> {
 SeismicAcquisitionSurveys[]
 }

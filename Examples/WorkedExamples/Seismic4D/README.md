@@ -41,7 +41,7 @@ The Acquisition Report and Navigation have Lineage showing that the relation to 
 ## Monitor Acquisition
 
 ![4D_MonAcq.png](Illustrations/4D_MonAcq.png)
-The monitor acquisition survey has indicators that it is a repeat survey.  The name uses a convention indicating it's a repeat, as does the Description.   The AcquisitionType is set to 4D. 
+The monitor acquisition survey has indicators that it is a repeat survey.  The name uses a convention indicating it's a repeat, as does the Description. The AcquisitionType stays at 3D, however, the `data.PrecedingTimeLapseSurveyID` is set to the baseline survey. 
 
 Example: [Monitor_acquisition_survey.json](manifests/Monitor_acquisition_survey.json).
 
@@ -55,7 +55,7 @@ Example: [Monitor_acquisition_survey.json](manifests/Monitor_acquisition_survey.
 {
   "MasterData": {
     "data": {
-      "AcquisitionTypeID": "namespace:reference-data--SeismicAcquisitionType:4D:"
+      "AcquisitionTypeID": "namespace:reference-data--SeismicAcquisitionType:3D:"
     }
   }
 }
