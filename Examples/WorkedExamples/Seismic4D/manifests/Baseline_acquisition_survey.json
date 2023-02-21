@@ -24,7 +24,7 @@
         },
         {
           "kind": "Unit",
-          "name": "M",
+          "name": "m",
           "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m\",\"baseMeasurement\":{\"ancestry\":\"L\",\"type\":\"UM\"},\"type\":\"UAD\"}",
           "unitOfMeasureID": "osdu:reference-data--UnitOfMeasure:m:",
           "propertyNames": [
@@ -42,7 +42,8 @@
             "GeoTypeID": "osdu:reference-data--GeoPoliticalEntityType:Country:"
           }
         ],
-        "Purpose": "Acquisition for baseline 3D for Volve",
+        "ProjectName": "Volve 3D",
+        "Purpose": "Acquisition for the first 3D seismic survey for Volve",
         "ProjectEndDate": "1999-06-15T00:00:00",
         "Operator": "osdu:master-data--Organisation:Statoil:",
         "Contractors": [

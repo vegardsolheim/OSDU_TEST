@@ -24,7 +24,7 @@
         },
         {
           "kind": "Unit",
-          "name": "M",
+          "name": "m",
           "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m\",\"baseMeasurement\":{\"ancestry\":\"L\",\"type\":\"UM\"},\"type\":\"UAD\"}",
           "unitOfMeasureID": "osdu:reference-data--UnitOfMeasure:m:",
           "propertyNames": [
@@ -42,6 +42,7 @@
             "GeoTypeID": "osdu:reference-data--GeoPoliticalEntityType:Country:"
           }
         ],
+        "ProjectName": "Volve 3D Repeat 1",
         "Purpose": "Acquisition for first repeat 3D for Volve",
         "ProjectEndDate": "2008-02-01T00:00:00",
         "Operator": "osdu:master-data--Organisation:Statoil:",
