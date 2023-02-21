@@ -181,10 +181,13 @@ marked relationships (1), (2), (3).
 
 - `data.DDMSDataSets[]` Work product components can have DDMS managed content (3)
 
-  The content is present in a Domain Sata Management Service (DDMS). The values are formed as standard URIs, see
+  The content is present in a Domain Data Management Service (DDMS). The values are formed as standard URIs, see
   [RFC 3986, page 16](https://www.rfc-editor.org/rfc/rfc3986#page-16). The URIs assist DDMSs in finding the appropriate
   content. DDMSs can identify their own contributions by using the DDMS id in the
   [Register DDMS Service](https://community.opengroup.org/osdu/platform/system/register/-/blob/master/docs/api/register_openapi.yaml).
+  - **Note 1**: The content of the `data.DDMSDataSets[]` array is exclusively managed by the DDMS(s) owning the content. 
+  - **Note 2**: Consumers of the work-product-component record should **_not_** attempt to interpret or to draw any 
+    conclusions from the `data.DDMSDataSets[]` content.
 
 - No content
 
@@ -239,8 +242,10 @@ Consider a work-product-component life cycle:
    work-product-component with a different id. The content is exclusively managed by the DDMS.
    Only `data.DDMSDatasets[]` are populated; `data.Datasets` and perhaps `data.Artefacts` stay empty or absent from the
    record.
+   <br><br>
+   **Best Practice (strong Recommendation)**
 
-   The `data.LineageAssertions[].ID` refers to the preceding work-product-component record id
+   >   The `data.LineageAssertions[].ID` refers to the preceding work-product-component record id
    with `data.LineageAssertions[].LineageRelationshipType` as DIRECT (if it is a direct dependency). 
    [Activity](../../E-R/work-product-component/Activity.1.1.0.md) records
    describe further details, see [5.4 Activity](05-Provenance.md#54-activity). In any case, this way it is possible to
