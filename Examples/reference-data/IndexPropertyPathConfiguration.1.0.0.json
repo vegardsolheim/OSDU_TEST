@@ -68,6 +68,7 @@
             "RelatedObjectsSpec": {
               "RelatedObjectID": "Example RelatedObjectID",
               "RelatedObjectKind": "Example RelatedObjectKind",
+              "RelationshipDirection": "ChildToParent",
               "RelatedConditionProperty": "Example RelatedConditionProperty",
               "RelatedConditionMatches": [
                 "Example RelatedConditionMatches"

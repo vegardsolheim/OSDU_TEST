@@ -70,6 +70,12 @@
                           "type": "string",
                           "description": "The kind or schema id expected as the target object type. This property is only populated if the property is extracted from a related object, which must be chased. If the property is derived from 'within' the same record, which triggered the indexing, the RelatedObjectKind is left absent or null."
                         },
+                        "RelationshipDirection": {
+                          "type": "string",
+                          "description": "The direction of the relationship definition seen from the object being indexed.  'ChildToParent' assumes an outgoing relationship with the target record defined in the object being indexed. 'ParentToChildren' assumes that the related objects have a relationship by RelatedObjectID to the id of the record being indexed.",
+                          "example": "ChildToParent",
+                          "pattern": "^(ChildToParent|ParentToChildren)$"
+                        },
                         "RelatedConditionProperty": {
                           "type": "string",
                           "description": "The property of the target record, which needs subjected to the conditional matching."
