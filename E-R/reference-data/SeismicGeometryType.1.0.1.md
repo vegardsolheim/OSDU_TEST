@@ -5,7 +5,7 @@
 [[_TOC_]]
 
 # SeismicGeometryType
-Standard values for the general geometrical layout of the seismic acquisition survey.  This can be a hierarchical value (via data.ParentID).  The top value is like 2D, 3D, Borehole, Passive.  The second value is like 3D.NarrowAzimuth, 3D.WideAzimuth.
+Standard values for the general geometrical layout of the seismic acquisition survey.  This can be a hierarchical value (via data.ParentID).  The top value is like 2D, 3D, Borehole, Passive.  More specific values are constructed like 3D.NarrowAzimuth, 3D.WideAzimuth.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--SeismicGeometryType:1.0.1`
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
@@ -137,7 +137,7 @@ Standard values for the general geometrical layout of the seismic acquisition su
 |`id` with prefix `namespace:reference-data--SeismicGeometryType:`|Code|Name|Alias|Description|Source|CommitDate|InactiveIndicator|ParentID|AttributionAuthority|AttributionPublication|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |2D|2D|2D|-|Receivers and energy sources roughly colinear in single line near Earth&#x27;s surface.|Workbook ReferenceValues/Published/SeismicGeometryType.1.0.1.xlsx; commit SHA 567ded37.|2023-02-21T08:13:54+00:00|-|-|-|-|
-|3D.MultiAzimuth|3D.MultiAzimuth|3D Multi-Azimuth|-|3D acquisition with a design involving at least 3 narrow azimuth surveys that cover the same survey area. The data is then combined during processing.|Workbook ReferenceValues/Published/SeismicGeometryType.1.0.1.xlsx; commit SHA 567ded37.|2023-02-21T08:13:54+00:00|-|3D|SEG|https://wiki.seg.org/wiki/Acquisition|
+|3D.MultiAzimuth|3D.MultiAzimuth|3D Multi-Azimuth|-|3D acquisition with a design involving at least 3 narrow azimuth surveys that cover the same survey area. The data is then combined during processing.|Workbook ReferenceValues/Published/SeismicGeometryType.1.0.1.xlsx; commit SHA 90410774.|2023-02-21T09:54:44+00:00|-|3D|SEG|https://wiki.seg.org/wiki/Acquisition|
 |3D.NarrowAzimuth|3D.NarrowAzimuth|3D Narrow Azimuth|-|3D acquisition where one ship tows streamers and deploys airguns.|Workbook ReferenceValues/Published/SeismicGeometryType.1.0.1.xlsx; commit SHA 567ded37.|2023-02-21T08:13:54+00:00|-|3D|SEG|https://wiki.seg.org/wiki/Acquisition|
 |3D.ParallelGeometry|3D.ParallelGeometry|3D Parallel Geometry|-|3D acquisition where the ship sails a series of parallel lines.|Workbook ReferenceValues/Published/SeismicGeometryType.1.0.1.xlsx; commit SHA 567ded37.|2023-02-21T08:13:54+00:00|-|3D|SEG|https://wiki.seg.org/wiki/Acquisition|
 |3D.WideAzimuth|3D.WideAzimuth|3D Wide-Azimuth|-|3D acquisition with at least two source ships and one receiver ship are used, where one will tow streamers and one deploys the airguns. The goal is to increase the range of offsets for each source-receiver pair. This technique is commonly used for sub-salt imaging.|Workbook ReferenceValues/Published/SeismicGeometryType.1.0.1.xlsx; commit SHA 567ded37.|2023-02-21T08:13:54+00:00|-|3D|SEG|https://wiki.seg.org/wiki/Acquisition|

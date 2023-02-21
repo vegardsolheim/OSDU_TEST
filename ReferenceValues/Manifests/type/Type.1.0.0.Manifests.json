@@ -10118,7 +10118,7 @@
       },
       "data": {
         "Name": "SeismicGeometryType",
-        "Description": "Standard values for the general geometrical layout of the seismic acquisition survey.  This can be a hierarchical value (via data.ParentID).  The top value is like 2D, 3D, Borehole, Passive.  The second value is like 3D.NarrowAzimuth, 3D.WideAzimuth.",
+        "Description": "Standard values for the general geometrical layout of the seismic acquisition survey.  This can be a hierarchical value (via data.ParentID).  The top value is like 2D, 3D, Borehole, Passive.  More specific values are constructed like 3D.NarrowAzimuth, 3D.WideAzimuth.",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/SeismicGeometryType.1.0.1.json",
         "SchemaKind": "osdu:wks:reference-data--SeismicGeometryType:1.0.1",

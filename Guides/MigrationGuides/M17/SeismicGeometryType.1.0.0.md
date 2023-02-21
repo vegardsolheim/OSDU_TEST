@@ -20,7 +20,7 @@ Changes between [osdu:wks:reference-data--SeismicGeometryType:1.0.0](../../../E-
 
 | `id` | Name | Description | Change Notes |
 | ----- | ----- | ----- | ----- |
-| partition-id:reference-data--SeismicGeometryType:3D.MultiAzimuth | 3D Multi-Azimuth | 3D acquisition with a design involving at least 3 narrow azimuth surveys that cover the same survey area. The data is then combined during processing.  | Value added. |
+| partition-id:reference-data--SeismicGeometryType:3D.MultiAzimuth | 3D Multi-Azimuth | 3D acquisition with a design involving at least 3 narrow azimuth surveys that cover the same survey area. The data is then combined during processing. | Value added. |
 | partition-id:reference-data--SeismicGeometryType:3D.NarrowAzimuth | 3D Narrow Azimuth | 3D acquisition where one ship tows streamers and deploys airguns. | Value added. |
 | partition-id:reference-data--SeismicGeometryType:3D.ParallelGeometry | 3D Parallel Geometry | 3D acquisition where the ship sails a series of parallel lines. | Value added. |
 | partition-id:reference-data--SeismicGeometryType:3D.WideAzimuth | 3D Wide-Azimuth | 3D acquisition with at least two source ships and one receiver ship are used, where one will tow streamers and one deploys the airguns. The goal is to increase the range of offsets for each source-receiver pair. This technique is commonly used for sub-salt imaging. | Value added. |
