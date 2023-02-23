@@ -5,7 +5,7 @@
 [[_TOC_]]
 
 # SeismicFieldTraceData [Status: Accepted]
-Enter a meaningful description for SeismicFieldTraceData.
+A logical dataset containing seismic traces. The traces are the original recordings, prior to processing.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--SeismicFieldTraceData:1.0.0`
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU

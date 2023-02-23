@@ -1973,7 +1973,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
     &rarr; _OSDU types/schemas:_ [reference-data--SeismicFaultType](../../E-R/reference-data/SeismicFaultType.1.0.1.md)
 <a name="Seismic-Field-Trace-Data"></a>
 * **Seismic Field Trace Data**<br>
-  (OSDU entity type **SeismicFieldTraceData** in group-type work-product-component) Description: _Enter a meaningful description for SeismicFieldTraceData._<br>
+  (OSDU entity type **SeismicFieldTraceData** in group-type work-product-component) Description: _A logical dataset containing seismic traces. The traces are the original recordings, prior to processing._<br>
     &rarr; _OSDU types/schemas:_ [work-product-component--SeismicFieldTraceData](../../E-R/work-product-component/SeismicFieldTraceData.1.0.0.md)
 <a name="Seismic-Filtering-Type"></a>
 * **Seismic Filtering Type**<br>

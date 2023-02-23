@@ -4,7 +4,7 @@
   "$schema": "http://json-schema.org/draft-07/schema#",
   "x-osdu-schema-source": "osdu:wks:work-product-component--SeismicFieldTraceData:1.0.0",
   "title": "SeismicFieldTraceData",
-  "description": "Enter a meaningful description for SeismicFieldTraceData.",
+  "description": "A logical dataset containing seismic traces. The traces are the original recordings, prior to processing.",
   "type": "object",
   "properties": {
     "id": {
