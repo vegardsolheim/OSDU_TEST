@@ -890,8 +890,10 @@ class OsduSchemaComposer(object):
                     'PLANNED', 'ACTUAL', 'TOPDOWN', 'BOTTOMUP', 'OPENHOLE', 'CASEDHOLE', 'CEMENTEDHOLE', 'REGULAR',
                     'DISCRETE', 'SOURCE', 'some.body@organisation.net', 'XX', 'compliant', 'XXX',
                     '2476492310478788247734784', '24764923104787x8824773474',
-                    'osdu:wks:reference-data--SomeType:1.0.0',
-                    'osdu:wks:reference-data--SomeType:'
+                    'foo://example.com:8042/over/there?name=ferret#nose',  # URI mandating an authority
+                    # (modified from https://www.rfc-editor.org/rfc/rfc3986#page-50)
+                    'osdu:wks:reference-data--SomeType:1.0.0',  # kind
+                    'osdu:wks:reference-data--SomeType:'  # record id reference
                     ]
         Logger.stage_info_push('Regex examples')
         all_files = Utility.find_files(Constants.AUTHORING_FOLDER, Constants.SCHEMA_ROOT)
