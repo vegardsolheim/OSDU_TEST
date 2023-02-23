@@ -44,8 +44,8 @@
       "namespace:dataset--AnyDataset:SomeUniqueAnyDatasetID:"
     ],
     "DDMSDatasets": [
-      "urn://wdms-1/uuid:20840361-adc0-4842-999b-5639bd07bb38",
-      "eml://rdms-1/dataspace('Volve_Demo_Horizons_Depth/Volve_Demo_Horizons_Depth')/resqml20.obj_ContinuousProperty(1615d8d2-2a2d-482c-885e-14225b89e90c)"
+      "urn://wddms-3/uuid:20840361-adc0-4842-999b-5639bd07bb38",
+      "eml://rddms-1/dataspace('Volve_Demo_Horizons_Depth/Volve_Demo_Horizons_Depth')/resqml20.obj_ContinuousProperty(1615d8d2-2a2d-482c-885e-14225b89e90c)"
     ],
     "Artefacts": [
       {
