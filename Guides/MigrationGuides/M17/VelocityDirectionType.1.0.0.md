@@ -19,9 +19,7 @@ velocity model._ One more value has been added by PPDM.
 
 | `id` | Name | Description | Change Notes |
 | ----- | ----- | ----- | ----- |
-| partition-id:reference-data--VelocityDirectionType:DipAzimuth | Dip-Azimuth | The velocity follows the Dip-Azimuth direction | Changes in . |
 | partition-id:reference-data--VelocityDirectionType:Horizontal | Horizontal | The velocity follows the horizontal direction | Value added. |
-| partition-id:reference-data--VelocityDirectionType:Vertical | Vertical | The velocity follows the vertical direction | Changes in . |
 
 # Value Spreadsheet and Manifest
 
