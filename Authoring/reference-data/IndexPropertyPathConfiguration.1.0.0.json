@@ -29,7 +29,11 @@
       "properties": {
         "Configurations": {
           "type": "array",
+          "title": "Configurations",
           "description": "The list of index property configurations for the specific kind.",
+          "x-osdu-indexing": {
+            "type": "nested"
+          },
           "items": {
             "type": "object",
             "title": "Configuration",
@@ -37,21 +41,28 @@
             "properties": {
               "Name": {
                 "type": "string",
+                "title": "Name",
                 "description": "The name of the indexed property, i.e. this is the property name used in Search."
               },
               "UseCase": {
                 "type": "string",
+                "title": "Use Case",
                 "description": "The use case description this configuration satisfies."
               },
               "Policy": {
                 "type": "string",
+                "title": "Extraction Policy",
                 "description": "Current supported policies are 'ExtractAllMatches' resulting in an array of values or 'ExtractFirstMatch' single value. The policy applies only to the Paths[].ValueExtraction.",
                 "example": "ExtractFirstMatch",
                 "pattern": "^(ExtractFirstMatch|ExtractAllMatches)$"
               },
               "Paths": {
                 "type": "array",
+                "title": "Paths",
                 "description": "The list of path definitions to derive the property value from.",
+                "x-osdu-indexing": {
+                  "type": "nested"
+                },
                 "items": {
                   "type": "object",
                   "title": "Path",
@@ -59,29 +70,34 @@
                   "properties": {
                     "RelatedObjectsSpec": {
                       "type": "object",
+                      "title": "Related Objects Specification",
                       "description": "The specification to extract related objects, from which to derived the ValueExtraction. If this property is empty or absent, the ValueExtraction is done on the current object to be indexed.",
-                      "title": "RelatedObjectsSpec",
                       "properties": {
                         "RelatedObjectID": {
                           "type": "string",
+                          "title": "Related Object ID",
                           "description": "The path to the property containing the ID of the target record to chase. This property is only populated if the property is extracted from a related object, which must be chased. If the property is derived from 'within' the same record, which triggered the indexing, the RelatedObjectID is left absent or null."
                         },
                         "RelatedObjectKind": {
                           "type": "string",
+                          "title": "Related Object Kind",
                           "description": "The kind or schema id expected as the target object type. This property is only populated if the property is extracted from a related object, which must be chased. If the property is derived from 'within' the same record, which triggered the indexing, the RelatedObjectKind is left absent or null."
                         },
                         "RelationshipDirection": {
                           "type": "string",
+                          "title": "Relationship Direction",
                           "description": "The direction of the relationship definition seen from the object being indexed.  'ChildToParent' assumes an outgoing relationship with the target record defined in the object being indexed. 'ParentToChildren' assumes that the related objects have a relationship by RelatedObjectID to the id of the record being indexed.",
                           "example": "ChildToParent",
                           "pattern": "^(ChildToParent|ParentToChildren)$"
                         },
                         "RelatedConditionProperty": {
                           "type": "string",
+                          "title": "Related Condition Property",
                           "description": "The property of the target record, which needs subjected to the conditional matching."
                         },
                         "RelatedConditionMatches": {
                           "type": "array",
+                          "title": "Related Condition Matches",
                           "description": "The RelatedConditionProperty values, which need to match in order to be accepted as de-normalized value(s). If the Policy is ExtractFirstMatch, the list is prioritized and the first match is accepted as final value. Policy ExtractAllMatches collects all matching values as array.",
                           "items": {
                             "type": "string"
@@ -91,15 +107,17 @@
                     },
                     "ValueExtraction": {
                       "type": "object",
+                      "title": "Value Extraction",
                       "description": "The instructions from where to derive the value.",
-                      "title": "ValueExtraction",
                       "properties": {
                         "RelatedConditionProperty": {
                           "type": "string",
+                          "title": "Related Condition Property",
                           "description": "The property of the target record, which needs subjected to the conditional matching."
                         },
                         "RelatedConditionMatches": {
                           "type": "array",
+                          "title": "Related Condition Matches",
                           "description": "The RelatedConditionProperty values, which need to match in order to be accepted as de-normalized value(s). If the Policy is ExtractFirstMatch, the list is prioritized and the first match is accepted as final value. Policy ExtractAllMatches collects all matching values as array.",
                           "items": {
                             "type": "string"
@@ -107,6 +125,7 @@
                         },
                         "ValuePath": {
                           "type": "string",
+                          "title": "Value Path",
                           "description": "The path to the property from where to extract the de-normalized value."
                         }
                       },

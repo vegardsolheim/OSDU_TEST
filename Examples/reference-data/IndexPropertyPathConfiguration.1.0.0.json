@@ -61,25 +61,25 @@
     "Configurations": [
       {
         "Name": "Example Name",
-        "UseCase": "Example UseCase",
+        "UseCase": "Example Use Case",
         "Policy": "ExtractFirstMatch",
         "Paths": [
           {
             "RelatedObjectsSpec": {
-              "RelatedObjectID": "Example RelatedObjectID",
-              "RelatedObjectKind": "Example RelatedObjectKind",
+              "RelatedObjectID": "Example Related Object ID",
+              "RelatedObjectKind": "Example Related Object Kind",
               "RelationshipDirection": "ChildToParent",
-              "RelatedConditionProperty": "Example RelatedConditionProperty",
+              "RelatedConditionProperty": "Example Related Condition Property",
               "RelatedConditionMatches": [
                 "Example RelatedConditionMatches"
               ]
             },
             "ValueExtraction": {
-              "RelatedConditionProperty": "Example RelatedConditionProperty",
+              "RelatedConditionProperty": "Example Related Condition Property",
               "RelatedConditionMatches": [
                 "Example RelatedConditionMatches"
               ],
-              "ValuePath": "Example ValuePath"
+              "ValuePath": "Example Value Path"
             }
           }
         ]

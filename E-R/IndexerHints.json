@@ -1204,8 +1204,8 @@
   },
   "osdu:wks:reference-data--IndexPropertyPathConfiguration:1.0.0": {
     "data.NameAlias[]": "nested",
-    "data.Configurations[]": "object",
-    "data.Configurations[].Paths[]": "object"
+    "data.Configurations[]": "nested",
+    "data.Configurations[].Paths[]": "nested"
   },
   "osdu:wks:reference-data--IndexableElement:1.0.0": {
     "data.NameAlias[]": "nested"
