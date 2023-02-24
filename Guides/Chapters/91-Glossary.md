@@ -1726,6 +1726,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Resource Type**<br>
   (OSDU) Also called `ResourceTypeID`, a term referring to a schema kind or schema definition. The record's system property `kind` carries the resource type, see `AbstractSystemProperties`, included by every storable record.<br>
     &rarr; _Schema Usage Guide:_ [6.1.2 Record `kind`](06-LifecycleProperties.md#612-record-kind)   <br>&rarr; _OSDU types/schemas:_ [AbstractSystemProperties](../../E-R/abstract/AbstractSystemProperties.1.0.0.md)
+<a name="RESQML"></a>
+* **RESQML**<br>
+  (Energistics Standard) RESQML is an XML- and HDF5-based data-exchange standard that facilitates reliable, automated exchange of data among software packages used in subsurface workflows. RESQML consists of a set of XML schemas (XSD files) and other standards-based technology, which developers implement into software packages. Software that has implemented RESQML can read and write the standard format.<br>RESQML has been developed by a global consortium of operators, service companies, software vendors, and government agencies under the umbrella of Energistics.<br>
+    &rarr; _Schema Usage Guide:_ [13.1 The RESQML conceptual data model](13-EarthModelling.md#131-the-resqml-conceptual-data-model)
 <a name="Result"></a>
 * **Result**<br>
   (PPDM) A result is the conclusion or end to which any course or condition of things leads, or which is obtained by any process or operation; consequence or effect.All outcomes are results, but not all results are outcomes.

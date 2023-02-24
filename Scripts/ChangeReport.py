@@ -1,4 +1,5 @@
 import os
+import re
 import json
 import pathlib
 import contextlib
@@ -272,6 +273,9 @@ class ReferenceValueChanges(object):
     SKIP = ['Source', 'CommitDate']
     HEADERS = ['`id`', 'Name', 'Description', 'Change Notes']
     HEADER_SEP = ['-----'] * len(HEADERS)
+    __DELIMITERS = 'DEPRECATED: Please use Code="', '" with Name="', '" instead. '
+    SUPERSEDED_PATTERN = '|'.join(map(re.escape, __DELIMITERS))
+    NO_CHANGES = 'No change.'
 
     def __init__(self, mig_md_path: str, superseded_md_path: str):
         path = os.path.basename(os.path.splitext(superseded_md_path)[0])
@@ -320,13 +324,21 @@ class ReferenceValueChanges(object):
                 if old_str == new_str:
                     status = 'No change.'
                 else:
-                    status = f'Changes in {self.__detailed_changes(old_value, new_value)}.'
+                    status = self.__detailed_changes(old_value, new_value)
             else:
                 status = 'Value added.'
-            if status != 'No change.':
+            if status != self.NO_CHANGES:
+                description = new_value.get('Description', 'No Description').\
+                    replace('\n', ' ').replace('\t', ' ').replace('|', '&#124;')
+                if Constants.DEPRECATED in description:
+                    parts = re.split(self.SUPERSEDED_PATTERN, description)
+                    message = Constants.DEPRECATED
+                    if len(parts) >= 4:
+                        message = f'{message}, superseded by Code: {parts[1]}'
+                    status = f'**{message}**<br>{status}'
                 result[key] = [key.replace(Constants.MANIFEST_SRN_NAMESPACE, 'partition-id'),
                                new_value.get('Name', 'No Name'),
-                               new_value.get('Description', 'No Description'),
+                               description,
                                status]
         return result
 
@@ -355,7 +367,7 @@ class ReferenceValueChanges(object):
             if old_value := old_value_dict.get(key):
                 if json.dumps(old_value) != json.dumps(new_value):
                     changes.append(key)
-        return ', '.join(changes)
+        return 'Changes in ' + ', '.join(changes) if changes else ReferenceValueChanges.NO_CHANGES
 
     def __manifest_and_spreadsheet(self, mig_md_path: str, superseded_md_path: str) -> list[str]:
         fmt = '* [{}]({})'
