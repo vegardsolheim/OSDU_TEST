@@ -17,10 +17,10 @@
     "DDMSDatasets": {
       "type": "array",
       "title": "DDMS Datasets",
-      "description": "An array of references to content in Domain Data Management Services represented by this work-product-component. The references are formed as URI following https://www.rfc-editor.org/rfc/rfc3986#page-16. DDMSs are obliged to find the relevant references by inspecting the URI values, if the work-product-component is represented in more than one DDMS.",
+      "description": "An array of references to content in Domain Data Management Services represented by this work-product-component. The references are formed as URI following https://www.rfc-editor.org/rfc/rfc3986#page-16. This property is exclusively populated by DDMSs. If a work-product-component is represented in more than one DDMS, DDMSs are obliged to find the specific reference by inspecting the URI's authority values matching the DDMS id.",
       "example": [
         "urn://wddms-3/uuid:20840361-adc0-4842-999b-5639bd07bb38",
-        "eml://rddms-1/dataspace('Volve_Demo_Horizons_Depth/Volve_Demo_Horizons_Depth')/resqml20.obj_ContinuousProperty(1615d8d2-2a2d-482c-885e-14225b89e90c)"
+        "eml://rddms-1/dataspace('demo/Volve')/resqml20.obj_ContinuousProperty(1615d8d2-2a2d-482c-885e-14225b89e90c)"
       ],
       "items": {
         "pattern": "^(([^:/?#]+):)(\\/\\/([^/?#]+))(\\/[^?#]+)(\\?([^#]*))?(#(.*))?",
