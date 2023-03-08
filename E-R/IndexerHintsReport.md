@@ -100,6 +100,8 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.0.0](dataset/FileCollection.Bluware.OpenVDS.1.0.0.md)|data.DatasetProperties.FileSourceInfos[]|object (default)|-|
 |&rarr; [osdu:wks:dataset--FileCollection.Esri.Shape:1.0.0](dataset/FileCollection.Esri.Shape.1.0.0.md)|data.DatasetProperties.FileSourceInfos[]|object (default)|-|
 |&rarr; [osdu:wks:dataset--FileCollection.Generic:1.0.0](dataset/FileCollection.Generic.1.0.0.md)|data.DatasetProperties.FileSourceInfos[]|object (default)|-|
+|&rarr; [osdu:wks:dataset--FileCollection.SEGD:1.0.0](dataset/FileCollection.SEGD.1.0.0.md)|data.DatasetProperties.FileSourceInfos[]|object (default)|-|
+|&rarr; [osdu:wks:dataset--FileCollection.SEGD:1.0.0](dataset/FileCollection.SEGD.1.0.0.md)|data.VectorHeaderMapping[]|object (default)|-|
 |&rarr; [osdu:wks:dataset--FileCollection.SEGY:1.0.0](dataset/FileCollection.SEGY.1.0.0.md)|data.DatasetProperties.FileSourceInfos[]|object (default)|-|
 |&rarr; [osdu:wks:dataset--FileCollection.SEGY:1.0.0](dataset/FileCollection.SEGY.1.0.0.md)|data.VectorHeaderMapping[]|object (default)|-|
 |&rarr; [osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.0.0](dataset/FileCollection.Slb.OpenZGY.1.0.0.md)|data.DatasetProperties.FileSourceInfos[]|object (default)|-|
@@ -502,6 +504,19 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:master-data--SeismicAcquisitionSurvey:1.2.0](master-data/SeismicAcquisitionSurvey.1.2.0.md)|data.Parameters[].Keys[]|object (default)|-|
 |&rarr; [osdu:wks:master-data--SeismicAcquisitionSurvey:1.2.0](master-data/SeismicAcquisitionSurvey.1.2.0.md)|data.SourceConfigurations[]|nested|-|
 |&rarr; [osdu:wks:master-data--SeismicAcquisitionSurvey:1.2.0](master-data/SeismicAcquisitionSurvey.1.2.0.md)|data.ReceiverConfigurations[]|nested|-|
+|&rarr; [osdu:wks:master-data--SeismicAcquisitionSurvey:1.3.0](master-data/SeismicAcquisitionSurvey.1.3.0.md)|data.NameAliases[]|nested|-|
+|&rarr; [osdu:wks:master-data--SeismicAcquisitionSurvey:1.3.0](master-data/SeismicAcquisitionSurvey.1.3.0.md)|data.GeoContexts[]|nested|-|
+|&rarr; [osdu:wks:master-data--SeismicAcquisitionSurvey:1.3.0](master-data/SeismicAcquisitionSurvey.1.3.0.md)|data.ProjectNames[]|object (default)|Deprecated|
+|&rarr; [osdu:wks:master-data--SeismicAcquisitionSurvey:1.3.0](master-data/SeismicAcquisitionSurvey.1.3.0.md)|data.FundsAuthorizations[]|nested|-|
+|&rarr; [osdu:wks:master-data--SeismicAcquisitionSurvey:1.3.0](master-data/SeismicAcquisitionSurvey.1.3.0.md)|data.Contractors[]|nested|-|
+|&rarr; [osdu:wks:master-data--SeismicAcquisitionSurvey:1.3.0](master-data/SeismicAcquisitionSurvey.1.3.0.md)|data.Personnel[]|flattened|-|
+|&rarr; [osdu:wks:master-data--SeismicAcquisitionSurvey:1.3.0](master-data/SeismicAcquisitionSurvey.1.3.0.md)|data.ProjectSpecifications[]|flattened|-|
+|&rarr; [osdu:wks:master-data--SeismicAcquisitionSurvey:1.3.0](master-data/SeismicAcquisitionSurvey.1.3.0.md)|data.ProjectStates[]|flattened|-|
+|&rarr; [osdu:wks:master-data--SeismicAcquisitionSurvey:1.3.0](master-data/SeismicAcquisitionSurvey.1.3.0.md)|data.Parameters[]|nested|-|
+|&rarr; [osdu:wks:master-data--SeismicAcquisitionSurvey:1.3.0](master-data/SeismicAcquisitionSurvey.1.3.0.md)|data.Parameters[].Keys[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--SeismicAcquisitionSurvey:1.3.0](master-data/SeismicAcquisitionSurvey.1.3.0.md)|data.ActivityStates[]|flattened|-|
+|&rarr; [osdu:wks:master-data--SeismicAcquisitionSurvey:1.3.0](master-data/SeismicAcquisitionSurvey.1.3.0.md)|data.SourceConfigurations[]|nested|-|
+|&rarr; [osdu:wks:master-data--SeismicAcquisitionSurvey:1.3.0](master-data/SeismicAcquisitionSurvey.1.3.0.md)|data.ReceiverConfigurations[]|nested|-|
 |&rarr; [osdu:wks:master-data--SeismicProcessingProject:1.0.0](master-data/SeismicProcessingProject.1.0.0.md)|data.NameAliases[]|nested|-|
 |&rarr; [osdu:wks:master-data--SeismicProcessingProject:1.0.0](master-data/SeismicProcessingProject.1.0.0.md)|data.GeoContexts[]|nested|-|
 |&rarr; [osdu:wks:master-data--SeismicProcessingProject:1.0.0](master-data/SeismicProcessingProject.1.0.0.md)|data.ProjectNames[]|object (default)|Deprecated|
@@ -929,6 +944,7 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:reference-data--SeismicFilteringType:1.0.0](reference-data/SeismicFilteringType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--SeismicGatherType:1.0.0](reference-data/SeismicGatherType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--SeismicGeometryType:1.0.0](reference-data/SeismicGeometryType.1.0.0.md)|data.NameAlias[]|nested|-|
+|&rarr; [osdu:wks:reference-data--SeismicGeometryType:1.0.1](reference-data/SeismicGeometryType.1.0.1.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--SeismicHorizonType:1.0.0](reference-data/SeismicHorizonType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--SeismicHorizonType:1.0.1](reference-data/SeismicHorizonType.1.0.1.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--SeismicMigrationType:1.0.0](reference-data/SeismicMigrationType.1.0.0.md)|data.NameAlias[]|nested|-|
@@ -1395,6 +1411,13 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:work-product-component--SealedVolumeFramework:1.0.0](work-product-component/SealedVolumeFramework.1.0.0.md)|data.GeoContexts[]|nested|-|
 |&rarr; [osdu:wks:work-product-component--SealedVolumeFramework:1.0.0](work-product-component/SealedVolumeFramework.1.0.0.md)|data.LineageAssertions[]|flattened|-|
 |&rarr; [osdu:wks:work-product-component--SealedVolumeFramework:1.0.0](work-product-component/SealedVolumeFramework.1.0.0.md)|data.IndexableElementCount[]|object (default)|-|
+|&rarr; [osdu:wks:work-product-component--SeismicAcquisitionDocuments:1.0.0](work-product-component/SeismicAcquisitionDocuments.1.0.0.md)|data.Artefacts[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--SeismicAcquisitionDocuments:1.0.0](work-product-component/SeismicAcquisitionDocuments.1.0.0.md)|data.TechnicalAssurances[]|nested|-|
+|&rarr; [osdu:wks:work-product-component--SeismicAcquisitionDocuments:1.0.0](work-product-component/SeismicAcquisitionDocuments.1.0.0.md)|data.TechnicalAssurances[].Reviewers[]|object (default)|-|
+|&rarr; [osdu:wks:work-product-component--SeismicAcquisitionDocuments:1.0.0](work-product-component/SeismicAcquisitionDocuments.1.0.0.md)|data.TechnicalAssurances[].AcceptableUsage[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--SeismicAcquisitionDocuments:1.0.0](work-product-component/SeismicAcquisitionDocuments.1.0.0.md)|data.TechnicalAssurances[].UnacceptableUsage[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--SeismicAcquisitionDocuments:1.0.0](work-product-component/SeismicAcquisitionDocuments.1.0.0.md)|data.GeoContexts[]|nested|-|
+|&rarr; [osdu:wks:work-product-component--SeismicAcquisitionDocuments:1.0.0](work-product-component/SeismicAcquisitionDocuments.1.0.0.md)|data.LineageAssertions[]|flattened|-|
 |&rarr; [osdu:wks:work-product-component--SeismicBinGrid:1.0.0](work-product-component/SeismicBinGrid.1.0.0.md)|data.Artefacts[]|flattened|-|
 |&rarr; [osdu:wks:work-product-component--SeismicBinGrid:1.0.0](work-product-component/SeismicBinGrid.1.0.0.md)|data.TechnicalAssurances[]|nested|-|
 |&rarr; [osdu:wks:work-product-component--SeismicBinGrid:1.0.0](work-product-component/SeismicBinGrid.1.0.0.md)|data.TechnicalAssurances[].Reviewers[]|object (default)|-|
@@ -1419,6 +1442,14 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:work-product-component--SeismicFault:1.0.0](work-product-component/SeismicFault.1.0.0.md)|data.GeoContexts[]|nested|-|
 |&rarr; [osdu:wks:work-product-component--SeismicFault:1.0.0](work-product-component/SeismicFault.1.0.0.md)|data.LineageAssertions[]|flattened|-|
 |&rarr; [osdu:wks:work-product-component--SeismicFault:1.0.0](work-product-component/SeismicFault.1.0.0.md)|data.IndexableElementCount[]|object (default)|-|
+|&rarr; [osdu:wks:work-product-component--SeismicFieldTraceData:1.0.0](work-product-component/SeismicFieldTraceData.1.0.0.md)|data.Artefacts[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--SeismicFieldTraceData:1.0.0](work-product-component/SeismicFieldTraceData.1.0.0.md)|data.TechnicalAssurances[]|nested|-|
+|&rarr; [osdu:wks:work-product-component--SeismicFieldTraceData:1.0.0](work-product-component/SeismicFieldTraceData.1.0.0.md)|data.TechnicalAssurances[].Reviewers[]|object (default)|-|
+|&rarr; [osdu:wks:work-product-component--SeismicFieldTraceData:1.0.0](work-product-component/SeismicFieldTraceData.1.0.0.md)|data.TechnicalAssurances[].AcceptableUsage[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--SeismicFieldTraceData:1.0.0](work-product-component/SeismicFieldTraceData.1.0.0.md)|data.TechnicalAssurances[].UnacceptableUsage[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--SeismicFieldTraceData:1.0.0](work-product-component/SeismicFieldTraceData.1.0.0.md)|data.GeoContexts[]|nested|-|
+|&rarr; [osdu:wks:work-product-component--SeismicFieldTraceData:1.0.0](work-product-component/SeismicFieldTraceData.1.0.0.md)|data.LineageAssertions[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--SeismicFieldTraceData:1.0.0](work-product-component/SeismicFieldTraceData.1.0.0.md)|data.ProcessingParameters[]|object (default)|-|
 |&rarr; [osdu:wks:work-product-component--SeismicHorizon:1.0.0](work-product-component/SeismicHorizon.1.0.0.md)|data.Artefacts[]|flattened|-|
 |&rarr; [osdu:wks:work-product-component--SeismicHorizon:1.0.0](work-product-component/SeismicHorizon.1.0.0.md)|data.TechnicalAssurances[]|nested|-|
 |&rarr; [osdu:wks:work-product-component--SeismicHorizon:1.0.0](work-product-component/SeismicHorizon.1.0.0.md)|data.TechnicalAssurances[].Reviewers[]|object (default)|-|

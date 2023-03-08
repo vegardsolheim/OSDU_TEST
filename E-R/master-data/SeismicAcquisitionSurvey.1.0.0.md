@@ -9,7 +9,7 @@ A seismic acquisition project is a type of business project that deploys resourc
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--SeismicAcquisitionSurvey:1.0.0`
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
-* **Superseded by** &rarr; [`osdu:wks:master-data--SeismicAcquisitionSurvey:1.1.0`](SeismicAcquisitionSurvey.1.1.0.md); **latest version**  &rarr; [`osdu:wks:master-data--SeismicAcquisitionSurvey:1.2.0`](SeismicAcquisitionSurvey.1.2.0.md)
+* **Superseded by** &rarr; [`osdu:wks:master-data--SeismicAcquisitionSurvey:1.1.0`](SeismicAcquisitionSurvey.1.1.0.md); **latest version**  &rarr; [`osdu:wks:master-data--SeismicAcquisitionSurvey:1.3.0`](SeismicAcquisitionSurvey.1.3.0.md)
 * **Migration Guide (M10)** [`osdu:wks:master-data--SeismicAcquisitionSurvey:1.0.0` &rarr; `osdu:wks:master-data--SeismicAcquisitionSurvey:1.1.0`](../../Guides/MigrationGuides/M10/SeismicAcquisitionSurvey.1.0.0.md)
 * Link to &rarr; [Authoring Schema SeismicAcquisitionSurvey.1.0.0.json](../../Authoring/master-data/SeismicAcquisitionSurvey.1.0.0.json)
 * Link to &rarr; [Generated Schema SeismicAcquisitionSurvey.1.0.0.json](../../Generated/master-data/SeismicAcquisitionSurvey.1.0.0.json)
@@ -181,7 +181,7 @@ A seismic acquisition project is a type of business project that deploys resourc
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
-|data.SeismicGeometryTypeID &rarr; [SeismicGeometryType](../reference-data/SeismicGeometryType.1.0.0.md)| |string|optional|Seismic Geometry Type Id|Reference to the standard values for the general layout of the acquisition.  This is an hierarchical value.  The top value is like 2D, 3D, 4D, Borehole, Passive.  The second value is like NATS, WATS, Brick, Crosswell.  Nodes are separated by forward slash.|<code>^[\w\-\.]+:reference-data\-\-SeismicGeometryType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [SeismicGeometryType](../reference-data/SeismicGeometryType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.SeismicGeometryTypeID &rarr; [SeismicGeometryType](../reference-data/SeismicGeometryType.1.0.1.md)| |string|optional|Seismic Geometry Type Id|Reference to the standard values for the general layout of the acquisition.  This is an hierarchical value.  The top value is like 2D, 3D, 4D, Borehole, Passive.  The second value is like NATS, WATS, Brick, Crosswell.  Nodes are separated by forward slash.|<code>^[\w\-\.]+:reference-data\-\-SeismicGeometryType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [SeismicGeometryType](../reference-data/SeismicGeometryType.1.0.1.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.OperatingEnvironmentID &rarr; [OperatingEnvironment](../reference-data/OperatingEnvironment.1.0.0.md)| |string|optional|Operating Environment Id|Identifies the setting of acquisition (land, marine, transition zone).|<code>^[\w\-\.]+:reference-data\-\-OperatingEnvironment:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [OperatingEnvironment](../reference-data/OperatingEnvironment.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AreaCalculated| |number|optional|Area Calculated|The calculated are covered by the survey. This value is calculated during the loading of the survey.|(No pattern)|(No format)|UOM:area|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AreaNominal| |number|optional|Area Nominal|The nominal area covered by the survey. This value is usually entered by the end user.|(No pattern)|(No format)|UOM:area|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -223,6 +223,9 @@ A seismic acquisition project is a type of business project that deploys resourc
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [SeismicAcquisitionDocuments.1.0.0](../work-product-component/SeismicAcquisitionDocuments.1.0.0.md) | PrincipalAcquisitionProjectID | one |  |
+| Referred to by | [SeismicAcquisitionSurvey.1.3.0](SeismicAcquisitionSurvey.1.3.0.md) | PrecedingTimeLapseSurveyID | one |  |
+| Referred to by | [SeismicFieldTraceData.1.0.0](../work-product-component/SeismicFieldTraceData.1.0.0.md) | PrincipalAcquisitionProjectID | one |  |
 | Referred to by | [SeismicProcessingProject.1.0.0](SeismicProcessingProject.1.0.0.md) | SeismicAcquisitionSurveys[] | many (as array) |  |
 | Referred to by | [SeismicProcessingProject.1.1.0](SeismicProcessingProject.1.1.0.md) | SeismicAcquisitionSurveys[] | many (as array) |  |
 | Referred to by | [SeismicProcessingProject.1.2.0](SeismicProcessingProject.1.2.0.md) | SeismicAcquisitionSurveys[] | many (as array) |  |

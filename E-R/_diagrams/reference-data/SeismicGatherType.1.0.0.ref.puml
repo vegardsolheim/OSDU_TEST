@@ -29,11 +29,14 @@ left to right direction
 class "SeismicGatherType" <<reference-data>>
 package "work-product-component Entities" as WorkProductComponent <<frame>>
 {
+class "SeismicFieldTraceData" <<work-product-component>> {
+GatherTypeID
+}
 class "SeismicTraceData" <<work-product-component>> {
 GatherTypeID
 }
 }
-"WorkProductComponent" -->  "SeismicGatherType" 
+"WorkProductComponent" -->  "SeismicGatherType"
 abstract "AbstractReferenceType" <<Abstraction>>
 "SeismicGatherType" -right-|>  "AbstractReferenceType"
 }

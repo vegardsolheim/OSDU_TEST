@@ -183,6 +183,8 @@ Manifest  →  WorkProduct.SpatialArea.AsIngestedCoordinates.CoordinateReference
 Manifest  →  WorkProduct.SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 Manifest  →  WorkProduct.SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID
 Manifest  →  WorkProduct.SpatialPoint.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+SeismicFieldTraceData  →  LiveTraceOutline.AsIngestedCoordinates.CoordinateReferenceSystemID
+SeismicFieldTraceData  →  LiveTraceOutline.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 SeismicLineGeometry  →  FirstLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
 SeismicLineGeometry  →  FirstLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 SeismicLineGeometry  →  LastLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
@@ -357,6 +359,10 @@ SealedVolumeFramework  →  SpatialArea.AsIngestedCoordinates.CoordinateReferenc
 SealedVolumeFramework  →  SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 SealedVolumeFramework  →  SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID
 SealedVolumeFramework  →  SpatialPoint.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+SeismicAcquisitionDocuments  →  SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID
+SeismicAcquisitionDocuments  →  SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+SeismicAcquisitionDocuments  →  SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID
+SeismicAcquisitionDocuments  →  SpatialPoint.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 SeismicBinGrid  →  SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID
 SeismicBinGrid  →  SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 SeismicBinGrid  →  SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID
@@ -365,6 +371,10 @@ SeismicFault  →  SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID
 SeismicFault  →  SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 SeismicFault  →  SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID
 SeismicFault  →  SpatialPoint.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+SeismicFieldTraceData  →  SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID
+SeismicFieldTraceData  →  SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+SeismicFieldTraceData  →  SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID
+SeismicFieldTraceData  →  SpatialPoint.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 SeismicHorizon  →  SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID
 SeismicHorizon  →  SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 SeismicHorizon  →  SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID
@@ -481,6 +491,9 @@ TargetCRSID
 package "work-product-component Entities" as WorkProductComponent <<frame>>
 {
 class "FaultSystem" <<work-product-component>> {
+HorizontalCRSID
+}
+class "SeismicFieldTraceData" <<work-product-component>> {
 HorizontalCRSID
 }
 class "SeismicLineGeometry" <<work-product-component>> {

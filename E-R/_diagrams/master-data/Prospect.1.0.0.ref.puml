@@ -118,8 +118,10 @@ RockImage  →  GeoContexts[].ProspectID
 RockSampleAnalysis  →  GeoContexts[].ProspectID
 SealedSurfaceFramework  →  GeoContexts[].ProspectID
 SealedVolumeFramework  →  GeoContexts[].ProspectID
+SeismicAcquisitionDocuments  →  GeoContexts[].ProspectID
 SeismicBinGrid  →  GeoContexts[].ProspectID
 SeismicFault  →  GeoContexts[].ProspectID
+SeismicFieldTraceData  →  GeoContexts[].ProspectID
 SeismicHorizon  →  GeoContexts[].ProspectID
 SeismicLineGeometry  →  GeoContexts[].ProspectID
 SeismicTraceData  →  GeoContexts[].ProspectID

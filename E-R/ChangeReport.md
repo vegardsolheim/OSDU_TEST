@@ -1181,3 +1181,13 @@ Changes to entity schemas:
     1. [osdu:wks:master-data--WellboreOpening:1.1.0](./master-data/WellboreOpening.1.1.0.md) now offers a
        property `WellboreOpeningType` to classify the opening using the
        [`osdu:wks:reference-data--WellboreOpeningType:1.0.0`](./reference-data/WellboreOpeningType.1.0.0.md).
+3. **Seismic Domain**<br>
+   Support for field data was added:
+    1. New [osdu:wks:dataset--FileCollection.SEGD:1.0.0](./dataset/FileCollection.SEGD.1.0.0.md), a sibling to 
+       osdu:wks:dataset--FileCollection.SEGY:1.0.0 for the seismic field data content.
+    2. New [osdu:wks:work-product-component--SeismicAcquisitionDocuments:1.0.0](./work-product-component/SeismicAcquisitionDocuments.1.0.0.md) 
+       collecting all acquisition related documents and datasets with 
+    3. New [osdu:wks:work-product-component--SeismicFieldTraceData:1.0.0](./work-product-component/SeismicFieldTraceData.1.0.0.md),
+       a sibling to work-product-component--SeismicFieldTraceData representing the business object for the field data.
+       The type is modelled similar to the SeismicTraceData, however as a separate type to avoid mixing with the
+       processed data.

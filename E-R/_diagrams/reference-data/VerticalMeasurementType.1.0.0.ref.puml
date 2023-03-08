@@ -63,6 +63,9 @@ VerticalMeasurementTypeID
 class "SeismicFault" <<work-product-component>> {
 VerticalMeasurementTypeID
 }
+class "SeismicFieldTraceData" <<work-product-component>> {
+VerticalMeasurementTypeID
+}
 class "SeismicHorizon" <<work-product-component>> {
 VerticalMeasurementTypeID
 }

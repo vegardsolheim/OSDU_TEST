@@ -44,6 +44,7 @@ File.WITSML  →  EncodingFormatTypeID
 FileCollection.Bluware.OpenVDS  →  EncodingFormatTypeID
 FileCollection.Esri.Shape  →  EncodingFormatTypeID
 FileCollection.Generic  →  EncodingFormatTypeID
+FileCollection.SEGD  →  EncodingFormatTypeID
 FileCollection.SEGY  →  EncodingFormatTypeID
 FileCollection.Slb.OpenZGY  →  EncodingFormatTypeID
 }
@@ -62,6 +63,7 @@ abstract "AbstractFileCollection" <<Abstraction>> {
 FileCollection.Bluware.OpenVDS  →  FileSourceInfos[].EncodingFormatTypeID
 FileCollection.Esri.Shape  →  FileSourceInfos[].EncodingFormatTypeID
 FileCollection.Generic  →  FileSourceInfos[].EncodingFormatTypeID
+FileCollection.SEGD  →  FileSourceInfos[].EncodingFormatTypeID
 FileCollection.SEGY  →  FileSourceInfos[].EncodingFormatTypeID
 FileCollection.Slb.OpenZGY  →  FileSourceInfos[].EncodingFormatTypeID
 }
@@ -78,9 +80,9 @@ class "GenericDataset" <<dataset>> {
 EncodingFormatTypeID
 }
 }
-"Abstract" -->  "EncodingFormatType" 
-"Manifest" -->  "EncodingFormatType" 
-"Dataset" -->  "EncodingFormatType" 
+"Abstract" -->  "EncodingFormatType"
+"Manifest" -->  "EncodingFormatType"
+"Dataset" -->  "EncodingFormatType"
 abstract "AbstractReferenceType" <<Abstraction>>
 "EncodingFormatType" -right-|>  "AbstractReferenceType"
 }

@@ -470,8 +470,10 @@ RockImage  →  TechnicalAssurances[].Reviewers[].OrganisationID
 RockSampleAnalysis  →  TechnicalAssurances[].Reviewers[].OrganisationID
 SealedSurfaceFramework  →  TechnicalAssurances[].Reviewers[].OrganisationID
 SealedVolumeFramework  →  TechnicalAssurances[].Reviewers[].OrganisationID
+SeismicAcquisitionDocuments  →  TechnicalAssurances[].Reviewers[].OrganisationID
 SeismicBinGrid  →  TechnicalAssurances[].Reviewers[].OrganisationID
 SeismicFault  →  TechnicalAssurances[].Reviewers[].OrganisationID
+SeismicFieldTraceData  →  TechnicalAssurances[].Reviewers[].OrganisationID
 SeismicHorizon  →  TechnicalAssurances[].Reviewers[].OrganisationID
 SeismicLineGeometry  →  TechnicalAssurances[].Reviewers[].OrganisationID
 SeismicTraceData  →  TechnicalAssurances[].Reviewers[].OrganisationID

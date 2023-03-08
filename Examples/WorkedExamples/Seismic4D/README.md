@@ -36,12 +36,19 @@ The Acquisition Report and Navigation have Lineage showing that the relation to 
 
 ![4D_BLProc.png](Illustrations/4D_BLProc.png)
 
+A fictive baseline survey ST0202R08_Baseline is provided in the [provided example manifest](manifests/Baseline_acquisition_survey.json).
+
+ST0202R08_Baseline is then used as preceding survey in monitor surveys.
+
 [Back to TOC](#TOC)
 
 ## Monitor Acquisition
 
 ![4D_MonAcq.png](Illustrations/4D_MonAcq.png)
-The monitor acquisition survey has indicators that it is a repeat survey.  The name uses a convention indicating it's a repeat, as does the Description.   The AcquisitionType is set to 4D. 
+
+The monitor acquisition survey has indicators that it is a repeat survey. The name uses a convention indicating it's a
+repeat, as does the Description. The AcquisitionType stays at 3D, however, the `data.PrecedingTimeLapseSurveyID` is set
+to the baseline survey.
 
 Example: [Monitor_acquisition_survey.json](manifests/Monitor_acquisition_survey.json).
 
@@ -49,13 +56,15 @@ Example: [Monitor_acquisition_survey.json](manifests/Monitor_acquisition_survey.
 
 <summary markdown="span">Here is a snippet of a data block of <code>Monitor_acquisition_survey.json</code></summary>
 
-<OsduImportJSON>[`Monitor_acquisition_survey`, Full](manifests/Monitor_acquisition_survey.json#only.MasterData[0].data.AcquisitionTypeID)</OsduImportJSON>
+<OsduImportJSON>[`Monitor_acquisition_survey`, Full](manifests/Monitor_acquisition_survey.json#only.MasterData[0].data.PrecedingTimeLapseSurveyID|AcquisitionTypeID|SeismicGeometryTypeID)</OsduImportJSON>
 
 ```json
 {
   "MasterData": {
     "data": {
-      "AcquisitionTypeID": "namespace:reference-data--SeismicAcquisitionType:4D:"
+      "PrecedingTimeLapseSurveyID": "namespace:master-data--SeismicAcquisitionSurvey:ST0202R08_Baseline:",
+      "AcquisitionTypeID": "namespace:reference-data--SeismicAcquisitionType:3D:",
+      "SeismicGeometryTypeID": "osdu:reference-data--SeismicGeometryType:3D:"
     }
   }
 }

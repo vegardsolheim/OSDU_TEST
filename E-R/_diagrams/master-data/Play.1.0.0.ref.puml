@@ -118,8 +118,10 @@ RockImage  →  GeoContexts[].PlayID
 RockSampleAnalysis  →  GeoContexts[].PlayID
 SealedSurfaceFramework  →  GeoContexts[].PlayID
 SealedVolumeFramework  →  GeoContexts[].PlayID
+SeismicAcquisitionDocuments  →  GeoContexts[].PlayID
 SeismicBinGrid  →  GeoContexts[].PlayID
 SeismicFault  →  GeoContexts[].PlayID
+SeismicFieldTraceData  →  GeoContexts[].PlayID
 SeismicHorizon  →  GeoContexts[].PlayID
 SeismicLineGeometry  →  GeoContexts[].PlayID
 SeismicTraceData  →  GeoContexts[].PlayID

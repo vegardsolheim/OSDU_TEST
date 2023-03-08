@@ -664,6 +664,38 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:type--Type:FileCollection.SEGD",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "FileCollection.SEGD",
+        "Description": "A generic representation for  SEGD dataset represented as set of files, e.g. representing original tape reels.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/dataset/FileCollection.SEGD.1.0.0.json",
+        "SchemaKind": "osdu:wks:dataset--FileCollection.SEGD:1.0.0",
+        "GroupType": "dataset",
+        "IsReferenceValueType": false,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ]
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:type--Type:FileCollection.SEGY",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {
@@ -1952,8 +1984,8 @@
         "Name": "SeismicAcquisitionSurvey",
         "Description": "A seismic acquisition project is a type of business project that deploys resources to the field to record seismic data.  It may be referred to as a field survey, acquisition survey, or field program.  It is not the same as the geometry of the deployed equipment (nav), which is a work product component.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/SeismicAcquisitionSurvey.1.2.0.json",
-        "SchemaKind": "osdu:wks:master-data--SeismicAcquisitionSurvey:1.2.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/SeismicAcquisitionSurvey.1.3.0.json",
+        "SchemaKind": "osdu:wks:master-data--SeismicAcquisitionSurvey:1.3.0",
         "GroupType": "master-data",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -10086,10 +10118,10 @@
       },
       "data": {
         "Name": "SeismicGeometryType",
-        "Description": "Standard values for the general geometrical layout of the seismic acquisition survey.  This is an hierarchical value.  The top value is like 2D, 3D, 4D, Borehole, Passive.  The second value is like NATS, WATS, Brick, Crosswell.",
+        "Description": "Standard values for the general geometrical layout of the seismic acquisition survey.  This can be a hierarchical value (via data.ParentID).  The top value is like 2D, 3D, Borehole, Passive.  More specific values are constructed like 3D.NarrowAzimuth, 3D.WideAzimuth.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/SeismicGeometryType.1.0.0.json",
-        "SchemaKind": "osdu:wks:reference-data--SeismicGeometryType:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/SeismicGeometryType.1.0.1.json",
+        "SchemaKind": "osdu:wks:reference-data--SeismicGeometryType:1.0.1",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
@@ -13983,6 +14015,38 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:type--Type:SeismicAcquisitionDocuments",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "SeismicAcquisitionDocuments",
+        "Description": "Files produced during the course of Seismic Acquisition, including observer logs, source and receiver information tables, and unprocessed navigation.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/SeismicAcquisitionDocuments.1.0.0.json",
+        "SchemaKind": "osdu:wks:work-product-component--SeismicAcquisitionDocuments:1.0.0",
+        "GroupType": "work-product-component",
+        "IsReferenceValueType": false,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ]
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:type--Type:SeismicBinGrid",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {
@@ -14039,6 +14103,38 @@
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/SeismicFault.1.0.0.json",
         "SchemaKind": "osdu:wks:work-product-component--SeismicFault:1.0.0",
+        "GroupType": "work-product-component",
+        "IsReferenceValueType": false,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ]
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:SeismicFieldTraceData",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "SeismicFieldTraceData",
+        "Description": "A logical dataset containing seismic traces. The traces are the original recordings, prior to processing.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/SeismicFieldTraceData.1.0.0.json",
+        "SchemaKind": "osdu:wks:work-product-component--SeismicFieldTraceData:1.0.0",
         "GroupType": "work-product-component",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [

@@ -118,8 +118,10 @@ RockImage  →  GeoContexts[].BasinID
 RockSampleAnalysis  →  GeoContexts[].BasinID
 SealedSurfaceFramework  →  GeoContexts[].BasinID
 SealedVolumeFramework  →  GeoContexts[].BasinID
+SeismicAcquisitionDocuments  →  GeoContexts[].BasinID
 SeismicBinGrid  →  GeoContexts[].BasinID
 SeismicFault  →  GeoContexts[].BasinID
+SeismicFieldTraceData  →  GeoContexts[].BasinID
 SeismicHorizon  →  GeoContexts[].BasinID
 SeismicLineGeometry  →  GeoContexts[].BasinID
 SeismicTraceData  →  GeoContexts[].BasinID

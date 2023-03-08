@@ -31,11 +31,12 @@ package "abstract Entities" as Abstract <<frame>>
 {
 abstract "AbstractVectorHeaderMapping" <<abstract>> {
 File.CompressedVectorHeaders  →  VectorHeaderMapping[].KeyName
+FileCollection.SEGD  →  VectorHeaderMapping[].KeyName
 FileCollection.SEGY  →  VectorHeaderMapping[].KeyName
 SEGY-HeaderMappingTemplate  →  VectorHeaderMapping[].KeyName
 }
 }
-"Abstract" -->  "HeaderKeyName" 
+"Abstract" -->  "HeaderKeyName"
 abstract "AbstractReferenceType" <<Abstraction>>
 "HeaderKeyName" -right-|>  "AbstractReferenceType"
 }
