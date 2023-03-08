@@ -344,6 +344,8 @@ reduce the risk of duplicate `VerticalMeasurementID` keys.):
    via `VerticalReferenceEntityID`, here the wellbore itself.
 4. **KB-Reentry**, an elevation, 378.5 ft above the Mean Sea Level (MSL) represented as VerticalCRS::5714.
 
+As default, the KB-Original is identified. 
+
 This scenario translates into the following record fragment:
 
 <details>
@@ -352,7 +354,7 @@ This scenario translates into the following record fragment:
 More complete examples are provided in context
 of [wellbore trajectory computation](../../Examples/WorkedExamples/WellboreTrajectory/README.md).
 
-<OsduImportJSON>[Excerpt of a Wellbore record replicating the figure above](../../Examples/WorkedExamples/_Guide/WellboreVerticalMeasurementFragment.json#only.data.VerticalMeasurements[])</OsduImportJSON>
+<OsduImportJSON>[Excerpt of a Wellbore record replicating the figure above](../../Examples/WorkedExamples/_Guide/WellboreVerticalMeasurementFragment.json#only.data.VerticalMeasurements[]|DefaultVerticalMeasurementID)</OsduImportJSON>
 
 ```json
 {
@@ -393,7 +395,8 @@ of [wellbore trajectory computation](../../Examples/WorkedExamples/WellboreTraje
         "VerticalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5714:",
         "EffectiveDateTime": "2019-11-16"
       }
-    ]
+    ],
+    "DefaultVerticalMeasurementID": "KB-Original"
   }
 }
 ```
