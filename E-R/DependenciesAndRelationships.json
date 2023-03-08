@@ -5107,7 +5107,7 @@
       }
     ],
     "superseded_by": "master-data--HoleSection.1.1.0",
-    "superseded_by_latest": "master-data--HoleSection.1.1.0"
+    "superseded_by_latest": "master-data--HoleSection.1.2.0"
   },
   "master-data--HoleSection.1.1.0": {
     "dependencies": [
@@ -5141,7 +5141,49 @@
         "type": "composition"
       }
     ],
-    "superseded_by_latest": "master-data--HoleSection.1.1.0"
+    "superseded_by": "master-data--HoleSection.1.2.0",
+    "superseded_by_latest": "master-data--HoleSection.1.2.0"
+  },
+  "master-data--HoleSection.1.2.0": {
+    "dependencies": [
+      "AbstractMaster.1.1.0",
+      "AbstractFacilityVerticalMeasurement.1.0.0"
+    ],
+    "entity_name": "HoleSection",
+    "group": "master-data",
+    "inherited_from": [],
+    "kind": "osdu:wks:master-data--HoleSection:1.2.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractMaster.1.1.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "WellboreID",
+        "targetEntity": "Wellbore",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "WellActivityID",
+        "targetEntity": "WellActivity",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "VerticalMeasurement",
+        "targetEntity": "AbstractFacilityVerticalMeasurement.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ],
+    "superseded_by_latest": "master-data--HoleSection.1.2.0"
   },
   "master-data--IsolatedInterval.1.0.0": {
     "dependencies": [
