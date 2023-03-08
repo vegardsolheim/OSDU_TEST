@@ -327,7 +327,7 @@ which can be seen below.
   "data": {
     "ExistenceKind": "namespace:reference-data--ExistenceKind:planned:",
     "WellboreID": "namespace:master-data--Wellbore:bfa6c73d-4b12-4980-be91-80ce7cdb3291:1635454816654",
-    "Name": "0.445 m",
+    "Name": "0.4445 m",
     "Size": 0.4445,
     "Comment": "SURFACE",
     "MeasuredDepthTop": 9.144,
