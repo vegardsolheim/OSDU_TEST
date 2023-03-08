@@ -27,6 +27,10 @@
   "osdu:wks:master-data--HoleSection:1.1.0": [
     "osdu:wks:master-data--HoleSection:1.0.0"
   ],
+  "osdu:wks:master-data--HoleSection:1.2.0": [
+    "osdu:wks:master-data--HoleSection:1.0.0",
+    "osdu:wks:master-data--HoleSection:1.1.0"
+  ],
   "osdu:wks:master-data--OperationsReport:1.1.0": [
     "osdu:wks:master-data--OperationsReport:1.0.0"
   ],
@@ -140,6 +144,9 @@
   ],
   "osdu:wks:reference-data--SeismicFaultType:1.0.1": [
     "osdu:wks:reference-data--SeismicFaultType:1.0.0"
+  ],
+  "osdu:wks:reference-data--SeismicGeometryType:1.0.1": [
+    "osdu:wks:reference-data--SeismicGeometryType:1.0.0"
   ],
   "osdu:wks:reference-data--SeismicHorizonType:1.0.1": [
     "osdu:wks:reference-data--SeismicHorizonType:1.0.0"
