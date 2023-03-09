@@ -459,7 +459,47 @@
         "targetGroup": "master-data",
         "type": "relation"
       }
-    ]
+    ],
+    "superseded_by": "abstract--AbstractContact.1.1.0",
+    "superseded_by_latest": "abstract--AbstractContact.1.1.0"
+  },
+  "abstract--AbstractContact.1.1.0": {
+    "dependencies": [],
+    "entity_name": "AbstractContact",
+    "group": "abstract",
+    "inherited_from": [],
+    "kind": "osdu:wks:AbstractContact:1.1.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "RoleTypeID",
+        "targetEntity": "ContactRoleType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "DataGovernanceRoleTypeID",
+        "targetEntity": "DataGovernanceRoleType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "WorkflowPersonaTypeID",
+        "targetEntity": "WorkflowPersonaType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "OrganisationID",
+        "targetEntity": "Organisation",
+        "targetGroup": "master-data",
+        "type": "relation"
+      }
+    ],
+    "superseded_by_latest": "abstract--AbstractContact.1.1.0"
   },
   "abstract--AbstractCoordinates.1.0.0": {
     "dependencies": [],
@@ -2154,7 +2194,63 @@
         "targetGroup": "reference-data",
         "type": "relation"
       }
-    ]
+    ],
+    "superseded_by": "abstract--AbstractTechnicalAssurance.1.1.0",
+    "superseded_by_latest": "abstract--AbstractTechnicalAssurance.1.1.0"
+  },
+  "abstract--AbstractTechnicalAssurance.1.1.0": {
+    "dependencies": [
+      "AbstractContact.1.1.0"
+    ],
+    "entity_name": "AbstractTechnicalAssurance",
+    "group": "abstract",
+    "inherited_from": [],
+    "kind": "osdu:wks:AbstractTechnicalAssurance:1.1.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "TechnicalAssuranceTypeID",
+        "targetEntity": "TechnicalAssuranceType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "Reviewers[]",
+        "targetEntity": "AbstractContact.1.1.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "AcceptableUsage[].WorkflowUsage",
+        "targetEntity": "WorkflowUsageType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "AcceptableUsage[].WorkflowPersona",
+        "targetEntity": "WorkflowPersonaType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "UnacceptableUsage[].WorkflowUsage",
+        "targetEntity": "WorkflowUsageType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "UnacceptableUsage[].WorkflowPersona",
+        "targetEntity": "WorkflowPersonaType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      }
+    ],
+    "superseded_by_latest": "abstract--AbstractTechnicalAssurance.1.1.0"
   },
   "abstract--AbstractUnstructuredColumnLayerGridPatch.1.0.0": {
     "dependencies": [
@@ -2387,7 +2483,7 @@
   },
   "abstract--AbstractWPCGroupType.1.1.0": {
     "dependencies": [
-      "AbstractTechnicalAssurance.1.0.0",
+      "AbstractTechnicalAssurance.1.1.0",
       "AbstractAliasNames.1.0.0"
     ],
     "entity_name": "AbstractWPCGroupType",
@@ -2419,7 +2515,7 @@
       {
         "cardinality": "*",
         "name": "TechnicalAssurances[]",
-        "targetEntity": "AbstractTechnicalAssurance.1.0.0",
+        "targetEntity": "AbstractTechnicalAssurance.1.1.0",
         "targetGroup": "abstract",
         "type": "composition"
       },
@@ -11051,6 +11147,29 @@
       }
     ],
     "kind": "osdu:wks:reference-data--CurveSampleType:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "reference-data--DataGovernanceRoleType.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "DataGovernanceRoleType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--DataGovernanceRoleType:1.0.0",
     "relations": [
       {
         "cardinality": "1",

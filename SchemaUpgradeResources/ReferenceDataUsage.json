@@ -1137,6 +1137,12 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
       }
     ],
+    "osdu:wks:reference-data--DataGovernanceRoleType:1.0.0": [
+      {
+        "Path": "data.NameAlias[].AliasNameTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+      }
+    ],
     "osdu:wks:reference-data--DataRuleDimensionType:1.0.0": [
       {
         "Path": "data.NameAlias[].AliasNameTypeID",
@@ -8218,6 +8224,14 @@
       {
         "Path": "data.Curves[].CurveSampleTypeID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+      }
+    ]
+  },
+  "DataGovernanceRoleType": {
+    "osdu:wks:work-product-component--GenericRepresentation:1.1.0": [
+      {
+        "Path": "data.TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
       }
     ]
   },
@@ -22503,6 +22517,12 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
       }
     ],
+    "osdu:wks:reference-data--DataGovernanceRoleType:1.0.0": [
+      {
+        "Path": "data.NameAlias[].DefinitionOrganisationID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+      }
+    ],
     "osdu:wks:reference-data--DataRuleDimensionType:1.0.0": [
       {
         "Path": "data.NameAlias[].DefinitionOrganisationID",
@@ -28360,6 +28380,10 @@
       }
     ],
     "osdu:wks:work-product-component--GenericRepresentation:1.1.0": [
+      {
+        "Path": "data.TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+      },
       {
         "Path": "data.TechnicalAssurances[].AcceptableUsage[].WorkflowPersona",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"

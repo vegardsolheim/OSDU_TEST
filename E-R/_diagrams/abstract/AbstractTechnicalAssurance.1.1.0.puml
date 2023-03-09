@@ -1,0 +1,49 @@
+@startuml
+hide methods
+skinparam groupInheritance 2
+skinparam class {
+    ArrowColor Black
+    BorderColor Black
+    BackgroundColor<<master-data>> LightSalmon
+    BackgroundColor<<work-product-component>> Gold
+    BackgroundColor<<abstract>> LightSteelBlue
+    BackgroundColor<<dataset>> Ivory
+    BackgroundColor<<reference-data>> Turquoise
+    BackgroundColor<<Abstraction>> LightSkyBlue
+    BackgroundColor<<error>> Red
+    BackgroundColor<<Activity>> LightSkyBlue
+    BackgroundColor<<ReferenceType>> LightSkyBlue
+    BackgroundColor<<WorkProductComponent>> LightSkyBlue
+    BackgroundColor<<Project>> LightSkyBlue
+    BackgroundColor<<File>> LightSkyBlue
+    BackgroundColor<<FileCollection>> LightSkyBlue
+    BackgroundColor<<MasterData>> LightSkyBlue
+    BackgroundColor<<nested array>> WhiteSmoke
+    BackgroundColor<<nested>> WhiteSmoke
+    packageStyle rectangle
+}
+package "AbstractTechnicalAssurance Outgoing Relationships View" <<rectangle>>
+{
+abstract "<size:16>AbstractTechnicalAssurance</size>" as AbstractTechnicalAssurance <<abstract>>
+class "Organisation" <<master-data>>
+abstract "Reviewers[]" <<nested array>>
+"AbstractTechnicalAssurance" *-- "*" "Reviewers[]"
+"Reviewers[]" --> "1" "Organisation" : "OrganisationID"
+
+class "Reference Data Relationships" <<reference-data>> {
+==
+"data.AcceptableUsage[].WorkflowPersona" → WorkflowPersonaType
+"data.AcceptableUsage[].WorkflowUsage" → WorkflowUsageType
+==
+"data.Reviewers[].DataGovernanceRoleTypeID" → DataGovernanceRoleType
+"data.Reviewers[].RoleTypeID" → ContactRoleType
+"data.Reviewers[].WorkflowPersonaTypeID" → WorkflowPersonaType
+==
+"data.TechnicalAssuranceTypeID" → TechnicalAssuranceType
+==
+"data.UnacceptableUsage[].WorkflowPersona" → WorkflowPersonaType
+"data.UnacceptableUsage[].WorkflowUsage" → WorkflowUsageType
+}
+"AbstractTechnicalAssurance" .up.> "Reference Data Relationships"
+}
+@enduml

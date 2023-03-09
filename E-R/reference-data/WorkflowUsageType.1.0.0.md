@@ -150,6 +150,8 @@ Describes the workflows that the technical assurance value is valid or not valid
 | Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
 | Referred to by | [AbstractTechnicalAssurance.1.0.0](../abstract/AbstractTechnicalAssurance.1.0.0.md) | AcceptableUsage[].WorkflowUsage | many (as array) |  |
 | Referred to by | [AbstractTechnicalAssurance.1.0.0](../abstract/AbstractTechnicalAssurance.1.0.0.md) | UnacceptableUsage[].WorkflowUsage | many (as array) |  |
+| Referred to by | [AbstractTechnicalAssurance.1.1.0](../abstract/AbstractTechnicalAssurance.1.1.0.md) | AcceptableUsage[].WorkflowUsage | many (as array) |  |
+| Referred to by | [AbstractTechnicalAssurance.1.1.0](../abstract/AbstractTechnicalAssurance.1.1.0.md) | UnacceptableUsage[].WorkflowUsage | many (as array) |  |
 | Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
 | Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |

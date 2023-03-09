@@ -98,6 +98,11 @@
     "AcceptableUsage[]": "flattened",
     "UnacceptableUsage[]": "flattened"
   },
+  "osdu:wks:AbstractTechnicalAssurance:1.1.0": {
+    "Reviewers[]": "object",
+    "AcceptableUsage[]": "flattened",
+    "UnacceptableUsage[]": "flattened"
+  },
   "osdu:wks:AbstractVectorHeaderMapping:1.0.0": {
     "VectorHeaderMapping[]": "object"
   },
@@ -1060,6 +1065,9 @@
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--CurveSampleType:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--DataGovernanceRoleType:1.0.0": {
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--DataRuleDimensionType:1.0.0": {

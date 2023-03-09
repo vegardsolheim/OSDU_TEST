@@ -3987,6 +3987,43 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:type--Type:DataGovernanceRoleType",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "DataGovernanceRoleType",
+        "Description": "The data governance role a persona in data management can play as defined by the data governance processes.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/DataGovernanceRoleType.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--DataGovernanceRoleType:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU/DAMA"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "FIXED"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:type--Type:DataRuleDimensionType",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {

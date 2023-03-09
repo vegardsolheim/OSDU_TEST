@@ -61,6 +61,7 @@ GenericImage  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona
 GenericProperty  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
 GenericProperty  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona
 GenericRepresentation  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
+GenericRepresentation  →  TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID
 GenericRepresentation  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona
 GeoReferencedImage  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
 GeoReferencedImage  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona

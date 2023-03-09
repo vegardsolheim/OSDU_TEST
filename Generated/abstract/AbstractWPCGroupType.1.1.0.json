@@ -90,7 +90,7 @@
         "type": "nested"
       },
       "items": {
-        "$ref": "../abstract/AbstractTechnicalAssurance.1.0.0.json"
+        "$ref": "../abstract/AbstractTechnicalAssurance.1.1.0.json"
       }
     },
     "NameAliases": {
