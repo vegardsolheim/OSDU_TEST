@@ -112,10 +112,14 @@ SealedSurfaceFramework  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPer
 SealedSurfaceFramework  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona
 SealedVolumeFramework  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
 SealedVolumeFramework  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona
+SeismicAcquisitionDocuments  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
+SeismicAcquisitionDocuments  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona
 SeismicBinGrid  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
 SeismicBinGrid  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona
 SeismicFault  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
 SeismicFault  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona
+SeismicFieldTraceData  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
+SeismicFieldTraceData  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona
 SeismicHorizon  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
 SeismicHorizon  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona
 SeismicLineGeometry  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona

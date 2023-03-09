@@ -27,6 +27,7 @@ The tables below list entity types with spatial location information and/or name
 |&rarr; [osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.0.0](dataset/FileCollection.Bluware.OpenVDS.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:dataset--FileCollection.Esri.Shape:1.0.0](dataset/FileCollection.Esri.Shape.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:dataset--FileCollection.Generic:1.0.0](dataset/FileCollection.Generic.1.0.0.md) |  - | data.Name | No location defined in schema|
+|&rarr; [osdu:wks:dataset--FileCollection.SEGD:1.0.0](dataset/FileCollection.SEGD.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:dataset--FileCollection.SEGY:1.0.0](dataset/FileCollection.SEGY.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.0.0](dataset/FileCollection.Slb.OpenZGY.1.0.0.md) |  - | data.Name | No location defined in schema|
 
@@ -90,6 +91,7 @@ The tables below list entity types with spatial location information and/or name
 |&rarr; [osdu:wks:master-data--SeismicAcquisitionSurvey:1.0.0](master-data/SeismicAcquisitionSurvey.1.0.0.md) |  data.SpatialLocation | data.ProjectName | |
 |&rarr; [osdu:wks:master-data--SeismicAcquisitionSurvey:1.1.0](master-data/SeismicAcquisitionSurvey.1.1.0.md) |  data.SpatialLocation | data.ProjectName | |
 |&rarr; [osdu:wks:master-data--SeismicAcquisitionSurvey:1.2.0](master-data/SeismicAcquisitionSurvey.1.2.0.md) |  data.SpatialLocation | data.ProjectName | |
+|&rarr; [osdu:wks:master-data--SeismicAcquisitionSurvey:1.3.0](master-data/SeismicAcquisitionSurvey.1.3.0.md) |  data.SpatialLocation | data.ProjectName | |
 |&rarr; [osdu:wks:master-data--SeismicProcessingProject:1.0.0](master-data/SeismicProcessingProject.1.0.0.md) |  data.SpatialLocation | data.ProjectName | |
 |&rarr; [osdu:wks:master-data--SeismicProcessingProject:1.1.0](master-data/SeismicProcessingProject.1.1.0.md) |  data.SpatialLocation | data.ProjectName | |
 |&rarr; [osdu:wks:master-data--SeismicProcessingProject:1.2.0](master-data/SeismicProcessingProject.1.2.0.md) |  data.SpatialLocation | data.ProjectName | |
@@ -341,6 +343,7 @@ The tables below list entity types with spatial location information and/or name
 |&rarr; [osdu:wks:reference-data--SeismicFilteringType:1.0.0](reference-data/SeismicFilteringType.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--SeismicGatherType:1.0.0](reference-data/SeismicGatherType.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--SeismicGeometryType:1.0.0](reference-data/SeismicGeometryType.1.0.0.md) |  - | data.Name | No location defined in schema|
+|&rarr; [osdu:wks:reference-data--SeismicGeometryType:1.0.1](reference-data/SeismicGeometryType.1.0.1.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--SeismicHorizonType:1.0.0](reference-data/SeismicHorizonType.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--SeismicHorizonType:1.0.1](reference-data/SeismicHorizonType.1.0.1.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--SeismicMigrationType:1.0.0](reference-data/SeismicMigrationType.1.0.0.md) |  - | data.Name | No location defined in schema|
@@ -481,9 +484,11 @@ The tables below list entity types with spatial location information and/or name
 |&rarr; [osdu:wks:work-product-component--RockSampleAnalysis:1.1.0](work-product-component/RockSampleAnalysis.1.1.0.md) | 1: data.SpatialArea<br>2: data.SpatialPoint | data.Name | Spatial priority as per schema|
 |&rarr; [osdu:wks:work-product-component--SealedSurfaceFramework:1.0.0](work-product-component/SealedSurfaceFramework.1.0.0.md) | 1: data.SpatialArea<br>2: data.SpatialPoint | data.Name | Spatial priority as per schema|
 |&rarr; [osdu:wks:work-product-component--SealedVolumeFramework:1.0.0](work-product-component/SealedVolumeFramework.1.0.0.md) | 1: data.SpatialArea<br>2: data.SpatialPoint | data.Name | Spatial priority as per schema|
+|&rarr; [osdu:wks:work-product-component--SeismicAcquisitionDocuments:1.0.0](work-product-component/SeismicAcquisitionDocuments.1.0.0.md) | 1: data.SpatialArea<br>2: data.SpatialPoint | data.Name | Spatial priority as per schema|
 |&rarr; [osdu:wks:work-product-component--SeismicBinGrid:1.0.0](work-product-component/SeismicBinGrid.1.0.0.md) | 1: data.SpatialArea<br>2: data.ABCDBinGridSpatialLocation<br>3: data.SpatialPoint | data.Name | Spatial priority as per schema|
 |&rarr; [osdu:wks:work-product-component--SeismicBinGrid:1.1.0](work-product-component/SeismicBinGrid.1.1.0.md) | 1: data.SpatialArea<br>2: data.ABCDBinGridSpatialLocation<br>3: data.SpatialPoint | data.Name | Spatial priority as per schema|
 |&rarr; [osdu:wks:work-product-component--SeismicFault:1.0.0](work-product-component/SeismicFault.1.0.0.md) | 1: data.SpatialArea<br>2: data.SpatialPoint | data.Name | Spatial priority as per schema|
+|&rarr; [osdu:wks:work-product-component--SeismicFieldTraceData:1.0.0](work-product-component/SeismicFieldTraceData.1.0.0.md) | 1: data.SpatialArea<br>2: data.SpatialPoint<br>3: data.LiveTraceOutline | data.Name | Spatial priority as per schema<br>Spatial priority as per schema<br>Not in list|
 |&rarr; [osdu:wks:work-product-component--SeismicHorizon:1.0.0](work-product-component/SeismicHorizon.1.0.0.md) | 1: data.SpatialArea<br>2: data.SpatialPoint | data.Name | Spatial priority as per schema|
 |&rarr; [osdu:wks:work-product-component--SeismicHorizon:1.1.0](work-product-component/SeismicHorizon.1.1.0.md) | 1: data.SpatialArea<br>2: data.SpatialPoint | data.Name | Spatial priority as per schema|
 |&rarr; [osdu:wks:work-product-component--SeismicLineGeometry:1.0.0](work-product-component/SeismicLineGeometry.1.0.0.md) | 1: data.SpatialArea<br>2: data.SpatialPoint<br>3: data.FirstLocation<br>4: data.LastLocation | data.Name | Spatial priority as per schema|

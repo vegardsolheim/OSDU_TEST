@@ -90,6 +90,7 @@ GeometricTargetSet  →  Targets[].Geometry.GeometrySections[].Location.Qualitat
 GeometricTargetSet  →  Targets[].Location.QualitativeSpatialAccuracyTypeID
 Manifest  →  WorkProduct.SpatialArea.QualitativeSpatialAccuracyTypeID
 Manifest  →  WorkProduct.SpatialPoint.QualitativeSpatialAccuracyTypeID
+SeismicFieldTraceData  →  LiveTraceOutline.QualitativeSpatialAccuracyTypeID
 SeismicLineGeometry  →  FirstLocation.QualitativeSpatialAccuracyTypeID
 SeismicLineGeometry  →  LastLocation.QualitativeSpatialAccuracyTypeID
 SeismicTraceData  →  LiveTraceOutline.QualitativeSpatialAccuracyTypeID
@@ -175,10 +176,14 @@ SealedSurfaceFramework  →  SpatialArea.QualitativeSpatialAccuracyTypeID
 SealedSurfaceFramework  →  SpatialPoint.QualitativeSpatialAccuracyTypeID
 SealedVolumeFramework  →  SpatialArea.QualitativeSpatialAccuracyTypeID
 SealedVolumeFramework  →  SpatialPoint.QualitativeSpatialAccuracyTypeID
+SeismicAcquisitionDocuments  →  SpatialArea.QualitativeSpatialAccuracyTypeID
+SeismicAcquisitionDocuments  →  SpatialPoint.QualitativeSpatialAccuracyTypeID
 SeismicBinGrid  →  SpatialArea.QualitativeSpatialAccuracyTypeID
 SeismicBinGrid  →  SpatialPoint.QualitativeSpatialAccuracyTypeID
 SeismicFault  →  SpatialArea.QualitativeSpatialAccuracyTypeID
 SeismicFault  →  SpatialPoint.QualitativeSpatialAccuracyTypeID
+SeismicFieldTraceData  →  SpatialArea.QualitativeSpatialAccuracyTypeID
+SeismicFieldTraceData  →  SpatialPoint.QualitativeSpatialAccuracyTypeID
 SeismicHorizon  →  SpatialArea.QualitativeSpatialAccuracyTypeID
 SeismicHorizon  →  SpatialPoint.QualitativeSpatialAccuracyTypeID
 SeismicLineGeometry  →  SpatialArea.QualitativeSpatialAccuracyTypeID

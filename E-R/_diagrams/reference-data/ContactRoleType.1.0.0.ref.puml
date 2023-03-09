@@ -78,8 +78,10 @@ RockImage  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 RockSampleAnalysis  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 SealedSurfaceFramework  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 SealedVolumeFramework  →  TechnicalAssurances[].Reviewers[].RoleTypeID
+SeismicAcquisitionDocuments  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 SeismicBinGrid  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 SeismicFault  →  TechnicalAssurances[].Reviewers[].RoleTypeID
+SeismicFieldTraceData  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 SeismicHorizon  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 SeismicLineGeometry  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 SeismicTraceData  →  TechnicalAssurances[].Reviewers[].RoleTypeID

@@ -31,18 +31,22 @@ package "abstract Entities" as Abstract <<frame>>
 {
 abstract "AbstractVectorHeaderMapping" <<abstract>> {
 File.CompressedVectorHeaders  →  VectorHeaderMapping[].WordFormat
+FileCollection.SEGD  →  VectorHeaderMapping[].WordFormat
 FileCollection.SEGY  →  VectorHeaderMapping[].WordFormat
 SEGY-HeaderMappingTemplate  →  VectorHeaderMapping[].WordFormat
 }
 }
 package "work-product-component Entities" as WorkProductComponent <<frame>>
 {
+class "SeismicFieldTraceData" <<work-product-component>> {
+WordFormat
+}
 class "SeismicTraceData" <<work-product-component>> {
 WordFormat
 }
 }
-"Abstract" -->  "WordFormatType" 
-"WorkProductComponent" -->  "WordFormatType" 
+"Abstract" -->  "WordFormatType"
+"WorkProductComponent" -->  "WordFormatType"
 abstract "AbstractReferenceType" <<Abstraction>>
 "WordFormatType" -right-|>  "AbstractReferenceType"
 }

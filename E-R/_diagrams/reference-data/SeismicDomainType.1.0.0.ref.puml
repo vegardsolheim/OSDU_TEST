@@ -35,6 +35,9 @@ SeismicDomainTypeID
 class "SeismicFault" <<work-product-component>> {
 SeismicDomainTypeID
 }
+class "SeismicFieldTraceData" <<work-product-component>> {
+SeismicDomainTypeID
+}
 class "SeismicHorizon" <<work-product-component>> {
 SeismicDomainTypeID
 }
@@ -45,7 +48,7 @@ class "VelocityModeling" <<work-product-component>> {
 SeismicDomainTypeID
 }
 }
-"WorkProductComponent" -->  "SeismicDomainType" 
+"WorkProductComponent" -->  "SeismicDomainType"
 abstract "AbstractReferenceType" <<Abstraction>>
 "SeismicDomainType" -right-|>  "AbstractReferenceType"
 }

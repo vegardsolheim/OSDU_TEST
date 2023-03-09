@@ -90,6 +90,7 @@ GeometricTargetSet  →  Targets[].Geometry.GeometrySections[].Location.SpatialP
 GeometricTargetSet  →  Targets[].Location.SpatialParameterTypeID
 Manifest  →  WorkProduct.SpatialArea.SpatialParameterTypeID
 Manifest  →  WorkProduct.SpatialPoint.SpatialParameterTypeID
+SeismicFieldTraceData  →  LiveTraceOutline.SpatialParameterTypeID
 SeismicLineGeometry  →  FirstLocation.SpatialParameterTypeID
 SeismicLineGeometry  →  LastLocation.SpatialParameterTypeID
 SeismicTraceData  →  LiveTraceOutline.SpatialParameterTypeID
@@ -175,10 +176,14 @@ SealedSurfaceFramework  →  SpatialArea.SpatialParameterTypeID
 SealedSurfaceFramework  →  SpatialPoint.SpatialParameterTypeID
 SealedVolumeFramework  →  SpatialArea.SpatialParameterTypeID
 SealedVolumeFramework  →  SpatialPoint.SpatialParameterTypeID
+SeismicAcquisitionDocuments  →  SpatialArea.SpatialParameterTypeID
+SeismicAcquisitionDocuments  →  SpatialPoint.SpatialParameterTypeID
 SeismicBinGrid  →  SpatialArea.SpatialParameterTypeID
 SeismicBinGrid  →  SpatialPoint.SpatialParameterTypeID
 SeismicFault  →  SpatialArea.SpatialParameterTypeID
 SeismicFault  →  SpatialPoint.SpatialParameterTypeID
+SeismicFieldTraceData  →  SpatialArea.SpatialParameterTypeID
+SeismicFieldTraceData  →  SpatialPoint.SpatialParameterTypeID
 SeismicHorizon  →  SpatialArea.SpatialParameterTypeID
 SeismicHorizon  →  SpatialPoint.SpatialParameterTypeID
 SeismicLineGeometry  →  SpatialArea.SpatialParameterTypeID

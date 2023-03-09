@@ -119,7 +119,7 @@ Search and Deliver
 ![VSP Seismic Model](Illustrations/VSP-Seismic-Model.png)
 
 Adding support for VSPs to the current seismic data model required these additions to 
-[SeismicAcquisitionSurvey:1.2.0](../../../E-R/master-data/SeismicAcquisitionSurvey.1.2.0.md).
+[SeismicAcquisitionSurvey:1.2.0](../../../E-R/master-data/SeismicAcquisitionSurvey.1.3.0.md).
 
 - Source configuration array
   - SourceWellboreID
