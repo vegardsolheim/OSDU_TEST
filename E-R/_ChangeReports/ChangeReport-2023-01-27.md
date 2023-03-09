@@ -5,7 +5,7 @@
 
 |Reference Information|Community Repository|Branch|
 |----|----|----|
-|Repository|url: [https://community.opengroup.org/osdu/data/data-definitions.git](https://community.opengroup.org/osdu/data/data-definitions.git)|Data Definitions : 437-seismic-field-trace-data</br>url: [https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git)|
+|Repository|url: [https://community.opengroup.org/osdu/data/data-definitions.git](https://community.opengroup.org/osdu/data/data-definitions.git)|Data Definitions : 501-ppdm-image-lighting-condition</br>url: [https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git)|
 |Last updated|2023-01-27 15:58:37+00:00|_To be updated manually when publishing to the community repository._|
 |Last changed by|Thomas Gehrmann [slb]|_To be updated manually when publishing to the community repository._|
 |Commit SHA|7c2576f4922c42113399df6316855063285a092b|_To be updated manually when publishing to the community repository._|
@@ -316,6 +316,7 @@
 |&rarr; [`osdu:wks:reference-data--HeaderKeyName:1.0.0`](../reference-data/HeaderKeyName.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--IjkCellFace:1.0.0`](../reference-data/IjkCellFace.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--ImageLightingCondition:1.0.0`](../reference-data/ImageLightingCondition.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:reference-data--ImageLightingCondition:1.0.1`](../reference-data/ImageLightingCondition.1.0.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--InSARApplication:1.0.0`](../reference-data/InSARApplication.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--InSARFrequencyBand:1.0.0`](../reference-data/InSARFrequencyBand.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--InSARImageMode:1.0.0`](../reference-data/InSARImageMode.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
@@ -628,7 +629,7 @@
 |&rarr; [`osdu:wks:work-product--WorkProduct:1.0.0`](../work-product/WorkProduct.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
  
 # Summary of New Schemas
-**Number of new Schemas: 12**
+**Number of new Schemas: 13**
  
 |Kind|Status|Status Local|Status Community|
 |----|----|----|----|
@@ -636,6 +637,7 @@
 |&rarr; [`osdu:wks:master-data--SeismicAcquisitionSurvey:1.3.0`](../master-data/SeismicAcquisitionSurvey.1.3.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:master-data--WellboreOpening:1.1.0`](../master-data/WellboreOpening.1.1.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--CorePreservationType:1.0.1`](../reference-data/CorePreservationType.1.0.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
+|&rarr; [`osdu:wks:reference-data--ImageLightingCondition:1.0.1`](../reference-data/ImageLightingCondition.1.0.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--SeismicFaultType:1.0.1`](../reference-data/SeismicFaultType.1.0.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--SeismicGeometryType:1.0.1`](../reference-data/SeismicGeometryType.1.0.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--SeismicHorizonType:1.0.1`](../reference-data/SeismicHorizonType.1.0.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|

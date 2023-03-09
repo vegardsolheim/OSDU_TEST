@@ -59,6 +59,9 @@
   "GeoPoliticalEntityType.1.0.1": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Area"
   ],
+  "ImageLightingCondition.1.0.1": [
+    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Image_Lighting_Type"
+  ],
   "LaheeClass.1.0.0": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Lahee_Class"
   ],
