@@ -12,7 +12,13 @@ codes have been deprecated, see table below.
 
 # Schema Changes
 
+* Changed Description
+  * Old Description: _The core preservation classification type, such as Wax-sealed, Resin-coated, Cling-wrap, etc._
+  * New Description: **_The technique to preserve or stabilize the core sample on removal from the core barrel or at the time of sample extraction._**
+
 **_No Schema Changes._**
+
+[//]: # "End of section Schema Changes"
 
 # Reference Data Changes
 
@@ -46,6 +52,8 @@ codes have been deprecated, see table below.
 [Back to TOC](#TOC)
 
 ---
+
+[//]: # "End of section Reference Data Changes"
 
 # Links
 
