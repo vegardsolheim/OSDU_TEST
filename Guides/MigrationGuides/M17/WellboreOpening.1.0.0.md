@@ -19,6 +19,9 @@ Changes between [osdu:wks:master-data--WellboreOpening:1.0.0](../../../E-R/maste
 
 ---
 
+
+[//]: # "End of section Schema Changes"
+
 # Links
 
 * [Back to Milestone](README.md)
