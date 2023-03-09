@@ -52,6 +52,9 @@ Changes between [osdu:wks:master-data--SeismicAcquisitionSurvey:1.2.0](../../../
 
 ---
 
+
+[//]: # "End of section Schema Changes"
+
 # Links
 
 * [Back to Milestone](README.md)
