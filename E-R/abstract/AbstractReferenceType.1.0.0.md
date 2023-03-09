@@ -173,6 +173,7 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [HeaderKeyName.1.0.0](../reference-data/HeaderKeyName.1.0.0.md) | allOf | one |  |
 | Included by | [IjkCellFace.1.0.0](../reference-data/IjkCellFace.1.0.0.md) | allOf | one |  |
 | Included by | [ImageLightingCondition.1.0.0](../reference-data/ImageLightingCondition.1.0.0.md) | allOf | one |  |
+| Included by | [ImageLightingCondition.1.0.1](../reference-data/ImageLightingCondition.1.0.1.md) | allOf | one |  |
 | Included by | [IndexableElement.1.0.0](../reference-data/IndexableElement.1.0.0.md) | allOf | one |  |
 | Included by | [InSARApplication.1.0.0](../reference-data/InSARApplication.1.0.0.md) | allOf | one |  |
 | Included by | [InSARFrequencyBand.1.0.0](../reference-data/InSARFrequencyBand.1.0.0.md) | allOf | one |  |

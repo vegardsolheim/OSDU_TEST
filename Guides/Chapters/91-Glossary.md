@@ -982,8 +982,8 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
     &rarr; _OSDU types/schemas:_ [work-product-component--IjkGridRepresentation](../../E-R/work-product-component/IjkGridRepresentation.1.0.0.md)
 <a name="Image-Lighting-Condition"></a>
 * **Image Lighting Condition**<br>
-  (OSDU entity type **ImageLightingCondition** in group-type reference-data) Description: _The type of lighting conditions captured in the image._<br>
-    &rarr; _OSDU types/schemas:_ [reference-data--ImageLightingCondition](../../E-R/reference-data/ImageLightingCondition.1.0.0.md)
+  (OSDU entity type **ImageLightingCondition** in group-type reference-data) Description: _The light used to illuminate a rock sample._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--ImageLightingCondition](../../E-R/reference-data/ImageLightingCondition.1.0.1.md)
 <a name="In-SAR-Application"></a>
 * **In SAR Application**<br>
   (OSDU entity type **InSARApplication** in group-type reference-data) Description: _The primary business application of the InSAR data set_<br>

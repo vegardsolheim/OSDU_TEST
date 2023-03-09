@@ -171,7 +171,7 @@ A new LOCAL [reference list](../../../E-R/reference-data/ImageLightingCondition.
 [RockImage](../../../E-R/work-product-component/RockImage.1.0.0.md).
 "The type of lighting conditions captured in the image."
 
-The Manifest is located [here](../../Manifests/reference-data/LOCAL/ImageLightingCondition.1.0.0.json).
+The Manifest is located [here (updated in M17 to version 1.0.1)](../../Manifests/reference-data/OPEN/ImageLightingCondition.1.0.1.json).
 
 [Back to TOC](#TOC)
 

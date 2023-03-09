@@ -1205,6 +1205,9 @@
   "osdu:wks:reference-data--ImageLightingCondition:1.0.0": {
     "data.NameAlias[]": "nested"
   },
+  "osdu:wks:reference-data--ImageLightingCondition:1.0.1": {
+    "data.NameAlias[]": "nested"
+  },
   "osdu:wks:reference-data--InSARApplication:1.0.0": {
     "data.NameAlias[]": "nested"
   },
