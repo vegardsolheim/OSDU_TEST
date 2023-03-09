@@ -22,8 +22,8 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
     &rarr; _OSDU types/schemas:_ [work-product-component--Activity](../../E-R/work-product-component/Activity.1.1.0.md)
 <a name="Activity-Code"></a>
 * **Activity Code**<br>
-  (OSDU entity type **ActivityCode** in group-type reference-data) Description: _ActivityCode for Well Construction and Intervention (for L1), Construct well (for L2), Intervene well (for L2), …_<br>
-    &rarr; _OSDU types/schemas:_ [reference-data--ActivityCode](../../E-R/reference-data/ActivityCode.1.0.0.md)
+  (OSDU entity type **ActivityCode** in group-type reference-data) Description: _A list of hierarchical Well Operations Reporting Codes. OSDU Data Definition delivered content is considered a default, which can be extended by operators. Extensions should avoid re-defining OSDU codes by applying namespace prefixes; populating the AttributionAuthority is also recommended._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--ActivityCode](../../E-R/reference-data/ActivityCode.1.0.1.md)
 <a name="Activity-Level"></a>
 * **Activity Level**<br>
   (OSDU entity type **ActivityLevel** in group-type reference-data) Description: _Proposed reference values: L1, L2, L3, L4, L5, L6_<br>
@@ -756,7 +756,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Fluid-Rheological-Model-Type"></a>
 * **Fluid Rheological Model Type**<br>
   (OSDU entity type **FluidRheologicalModelType** in group-type reference-data) Description: _Mathematical model used in cement calculations_<br>
-    &rarr; _OSDU types/schemas:_ [reference-data--FluidRheologicalModelType](../../E-R/reference-data/FluidRheologicalModelType.1.0.0.md)
+    &rarr; _OSDU types/schemas:_ [reference-data--FluidRheologicalModelType](../../E-R/reference-data/FluidRheologicalModelType.1.0.1.md)
 <a name="Fluid-Role"></a>
 * **Fluid Role**<br>
   (OSDU entity type **FluidRole** in group-type reference-data) Description: _Purpose the fluid will play in the wellbore, such as Cement Displacement, Hole Cleaning, Sweep, Completion Fluid_<br>
@@ -764,7 +764,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Fluid-Type"></a>
 * **Fluid Type**<br>
   (OSDU entity type **FluidType** in group-type reference-data) Description: _Type of drilling or completions fluid_<br>
-    &rarr; _OSDU types/schemas:_ [reference-data--FluidType](../../E-R/reference-data/FluidType.1.0.0.md)
+    &rarr; _OSDU types/schemas:_ [reference-data--FluidType](../../E-R/reference-data/FluidType.1.0.1.md)
 <a name="Fluids-Program"></a>
 * **Fluids Program**<br>
   (OSDU entity type **FluidsProgram** in group-type master-data) Description: _Description of the fluids program design_<br>
@@ -1492,7 +1492,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Plug-Type"></a>
 * **Plug Type**<br>
   (OSDU entity type **PlugType** in group-type reference-data) Description: _Purpose of Cement Plug such as wellbore abandonment, side-tracking or kick-off._<br>
-    &rarr; _OSDU types/schemas:_ [reference-data--PlugType](../../E-R/reference-data/PlugType.1.0.0.md)
+    &rarr; _OSDU types/schemas:_ [reference-data--PlugType](../../E-R/reference-data/PlugType.1.0.1.md)
 <a name="Porosity-Measurement-Type"></a>
 * **Porosity Measurement Type**<br>
   (OSDU entity type **PorosityMeasurementType** in group-type reference-data) Description: _The kind of porosity measurement applied in, e.g., routine core analysis._<br>
@@ -1784,7 +1784,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Risk-Category"></a>
 * **Risk Category**<br>
   (OSDU entity type **RiskCategory** in group-type reference-data) Description: _Proposed reference values: hydraulics, mechanical, time related, wellbore stability, directional drilling, bit, equipment failure, completion, casing, other, HSE, unknown_<br>
-    &rarr; _OSDU types/schemas:_ [reference-data--RiskCategory](../../E-R/reference-data/RiskCategory.1.0.0.md)
+    &rarr; _OSDU types/schemas:_ [reference-data--RiskCategory](../../E-R/reference-data/RiskCategory.1.0.1.md)
 <a name="Risk-Consequence-Category"></a>
 * **Risk Consequence Category**<br>
   (OSDU entity type **RiskConsequenceCategory** in group-type reference-data) Description: _Consequence category of the risk for possible effects on Asset, Business & Reputation, Environment, Health & Safety…_<br>
@@ -1796,11 +1796,11 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Risk-Discipline"></a>
 * **Risk Discipline**<br>
   (OSDU entity type **RiskDiscipline** in group-type reference-data) Description: _Organisational unit accountable for maintaining appropriate focus on a risk and its management and for appropriate consultation with stakeholders_<br>
-    &rarr; _OSDU types/schemas:_ [reference-data--RiskDiscipline](../../E-R/reference-data/RiskDiscipline.1.0.0.md)
+    &rarr; _OSDU types/schemas:_ [reference-data--RiskDiscipline](../../E-R/reference-data/RiskDiscipline.1.0.1.md)
 <a name="Risk-Hierarchy-Level"></a>
 * **Risk Hierarchy Level**<br>
   (OSDU entity type **RiskHierarchyLevel** in group-type reference-data) Description: _Area within organisation where risks will be most applicable, includes Well-level, Field-level, Region-level, Global-level_<br>
-    &rarr; _OSDU types/schemas:_ [reference-data--RiskHierarchyLevel](../../E-R/reference-data/RiskHierarchyLevel.1.0.0.md)
+    &rarr; _OSDU types/schemas:_ [reference-data--RiskHierarchyLevel](../../E-R/reference-data/RiskHierarchyLevel.1.0.1.md)
 <a name="Risk-Response-Status"></a>
 * **Risk Response Status**<br>
   (OSDU entity type **RiskResponseStatus** in group-type reference-data) Description: _Describes the status of the action such as In progress, done, cancelled…_<br>
@@ -1808,7 +1808,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Risk-Sub-Category"></a>
 * **Risk Sub Category**<br>
   (OSDU entity type **RiskSubCategory** in group-type reference-data) Description: _The reference values for risk sub-categories following the WITSML standard._<br>
-    &rarr; _OSDU types/schemas:_ [reference-data--RiskSubCategory](../../E-R/reference-data/RiskSubCategory.1.0.0.md)
+    &rarr; _OSDU types/schemas:_ [reference-data--RiskSubCategory](../../E-R/reference-data/RiskSubCategory.1.0.1.md)
 <a name="Risk-Type"></a>
 * **Risk Type**<br>
   (OSDU entity type **RiskType** in group-type reference-data) Description: _Proposed reference values: risk, event, near miss, best practice, lessons learned, other, unknown_<br>

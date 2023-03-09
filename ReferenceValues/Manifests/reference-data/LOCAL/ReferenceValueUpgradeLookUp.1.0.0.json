@@ -1031,7 +1031,7 @@
           "osdu:wks:master-data--SeismicAcquisitionSurvey:1.3.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
-              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
             }
           ],
           "osdu:wks:master-data--SeismicProcessingProject:1.0.0": [
@@ -1427,7 +1427,7 @@
           "osdu:wks:work-product-component--SeismicAcquisitionDocuments:1.0.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
-              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
             }
           ],
           "osdu:wks:work-product-component--SeismicBinGrid:1.0.0": [
@@ -1451,7 +1451,7 @@
           "osdu:wks:work-product-component--SeismicFieldTraceData:1.0.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
-              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
             }
           ],
           "osdu:wks:work-product-component--SeismicHorizon:1.0.0": [
@@ -1665,8 +1665,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA 533be1e6.",
-        "CommitDate": "2023-02-21T06:31:54+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA 322e1b24.",
+        "CommitDate": "2023-03-08T17:02:52+00:00"
       }
     },
     {
@@ -1741,12 +1741,12 @@
             },
             {
               "Path": "data.SourceConfigurations[].EnergySourceTypeID",
-              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA 533be1e6.",
-        "CommitDate": "2023-02-21T06:31:54+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA 322e1b24.",
+        "CommitDate": "2023-03-08T17:02:52+00:00"
       }
     },
     {

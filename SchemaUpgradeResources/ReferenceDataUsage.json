@@ -57,6 +57,12 @@
         "Path": "data.ActivityLevelID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
       }
+    ],
+    "osdu:wks:reference-data--ActivityCode:1.0.1": [
+      {
+        "Path": "data.ActivityLevelID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      }
     ]
   },
   "ActivityOutcome": {
@@ -139,7 +145,7 @@
     "osdu:wks:master-data--SeismicAcquisitionSurvey:1.3.0": [
       {
         "Path": "data.ActivityStates[].ActivityStatusID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       },
       {
         "Path": "data.LastActivityState.ActivityStatusID",
@@ -638,7 +644,7 @@
     "osdu:wks:master-data--SeismicAcquisitionSurvey:1.3.0": [
       {
         "Path": "data.NameAliases[].AliasNameTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
       },
       {
         "Path": "data.ProjectNames[].AliasNameTypeID",
@@ -844,6 +850,12 @@
       }
     ],
     "osdu:wks:reference-data--ActivityCode:1.0.0": [
+      {
+        "Path": "data.NameAlias[].AliasNameTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+      }
+    ],
+    "osdu:wks:reference-data--ActivityCode:1.0.1": [
       {
         "Path": "data.NameAlias[].AliasNameTypeID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
@@ -1305,6 +1317,12 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
       }
     ],
+    "osdu:wks:reference-data--FluidRheologicalModelType:1.0.1": [
+      {
+        "Path": "data.NameAlias[].AliasNameTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+      }
+    ],
     "osdu:wks:reference-data--FluidRole:1.0.0": [
       {
         "Path": "data.NameAlias[].AliasNameTypeID",
@@ -1312,6 +1330,12 @@
       }
     ],
     "osdu:wks:reference-data--FluidType:1.0.0": [
+      {
+        "Path": "data.NameAlias[].AliasNameTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+      }
+    ],
+    "osdu:wks:reference-data--FluidType:1.0.1": [
       {
         "Path": "data.NameAlias[].AliasNameTypeID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
@@ -1839,6 +1863,12 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
       }
     ],
+    "osdu:wks:reference-data--PlugType:1.0.1": [
+      {
+        "Path": "data.NameAlias[].AliasNameTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+      }
+    ],
     "osdu:wks:reference-data--PorosityMeasurementType:1.0.0": [
       {
         "Path": "data.NameAlias[].AliasNameTypeID",
@@ -1983,6 +2013,12 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
       }
     ],
+    "osdu:wks:reference-data--RiskCategory:1.0.1": [
+      {
+        "Path": "data.NameAlias[].AliasNameTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+      }
+    ],
     "osdu:wks:reference-data--RiskConsequenceCategory:1.0.0": [
       {
         "Path": "data.NameAlias[].AliasNameTypeID",
@@ -2001,7 +2037,19 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
       }
     ],
+    "osdu:wks:reference-data--RiskDiscipline:1.0.1": [
+      {
+        "Path": "data.NameAlias[].AliasNameTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+      }
+    ],
     "osdu:wks:reference-data--RiskHierarchyLevel:1.0.0": [
+      {
+        "Path": "data.NameAlias[].AliasNameTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+      }
+    ],
+    "osdu:wks:reference-data--RiskHierarchyLevel:1.0.1": [
       {
         "Path": "data.NameAlias[].AliasNameTypeID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
@@ -2014,6 +2062,12 @@
       }
     ],
     "osdu:wks:reference-data--RiskSubCategory:1.0.0": [
+      {
+        "Path": "data.NameAlias[].AliasNameTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+      }
+    ],
+    "osdu:wks:reference-data--RiskSubCategory:1.0.1": [
       {
         "Path": "data.NameAlias[].AliasNameTypeID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
@@ -2164,6 +2218,12 @@
       }
     ],
     "osdu:wks:reference-data--SeismicGeometryType:1.0.0": [
+      {
+        "Path": "data.NameAlias[].AliasNameTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+      }
+    ],
+    "osdu:wks:reference-data--SeismicGeometryType:1.0.1": [
       {
         "Path": "data.NameAlias[].AliasNameTypeID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
@@ -2966,7 +3026,7 @@
     "osdu:wks:work-product-component--SeismicAcquisitionDocuments:1.0.0": [
       {
         "Path": "data.Artefacts[].RoleID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
     "osdu:wks:work-product-component--SeismicBinGrid:1.0.0": [
@@ -2990,7 +3050,7 @@
     "osdu:wks:work-product-component--SeismicFieldTraceData:1.0.0": [
       {
         "Path": "data.Artefacts[].RoleID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
     "osdu:wks:work-product-component--SeismicHorizon:1.0.0": [
@@ -3570,7 +3630,7 @@
     "osdu:wks:master-data--SeismicAcquisitionSurvey:1.3.0": [
       {
         "Path": "data.GeoContexts[].GeoTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
       }
     ],
     "osdu:wks:master-data--SeismicProcessingProject:1.0.0": [
@@ -3966,7 +4026,7 @@
     "osdu:wks:work-product-component--SeismicAcquisitionDocuments:1.0.0": [
       {
         "Path": "data.GeoContexts[].GeoTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
       }
     ],
     "osdu:wks:work-product-component--SeismicBinGrid:1.0.0": [
@@ -3990,7 +4050,7 @@
     "osdu:wks:work-product-component--SeismicFieldTraceData:1.0.0": [
       {
         "Path": "data.GeoContexts[].GeoTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
       }
     ],
     "osdu:wks:work-product-component--SeismicHorizon:1.0.0": [
@@ -5084,7 +5144,7 @@
     "osdu:wks:master-data--SeismicAcquisitionSurvey:1.3.0": [
       {
         "Path": "data.Contractors[].ContractorTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
       }
     ],
     "osdu:wks:master-data--SeismicProcessingProject:1.0.0": [
@@ -8112,7 +8172,7 @@
     "osdu:wks:master-data--SeismicAcquisitionSurvey:1.3.0": [
       {
         "Path": "data.FundsAuthorizations[].CurrencyID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
       }
     ],
     "osdu:wks:master-data--SeismicProcessingProject:1.0.0": [
@@ -9478,7 +9538,7 @@
     "osdu:wks:master-data--SeismicAcquisitionSurvey:1.3.0": [
       {
         "Path": "data.GeoContexts[].GeoTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
       }
     ],
     "osdu:wks:master-data--SeismicProcessingProject:1.0.0": [
@@ -9874,7 +9934,7 @@
     "osdu:wks:work-product-component--SeismicAcquisitionDocuments:1.0.0": [
       {
         "Path": "data.GeoContexts[].GeoTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
       }
     ],
     "osdu:wks:work-product-component--SeismicBinGrid:1.0.0": [
@@ -9898,7 +9958,7 @@
     "osdu:wks:work-product-component--SeismicFieldTraceData:1.0.0": [
       {
         "Path": "data.GeoContexts[].GeoTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
       }
     ],
     "osdu:wks:work-product-component--SeismicHorizon:1.0.0": [
@@ -10746,7 +10806,7 @@
     "osdu:wks:work-product-component--SeismicAcquisitionDocuments:1.0.0": [
       {
         "Path": "data.LineageAssertions[].LineageRelationshipType",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
     "osdu:wks:work-product-component--SeismicBinGrid:1.0.0": [
@@ -10770,7 +10830,7 @@
     "osdu:wks:work-product-component--SeismicFieldTraceData:1.0.0": [
       {
         "Path": "data.LineageAssertions[].LineageRelationshipType",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
     "osdu:wks:work-product-component--SeismicHorizon:1.0.0": [
@@ -11617,7 +11677,7 @@
     "osdu:wks:master-data--SeismicAcquisitionSurvey:1.3.0": [
       {
         "Path": "data.Parameters[].ParameterKindID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
       }
     ],
     "osdu:wks:master-data--SeismicProcessingProject:1.1.0": [
@@ -11721,7 +11781,7 @@
     "osdu:wks:master-data--SeismicAcquisitionSurvey:1.3.0": [
       {
         "Path": "data.Parameters[].ParameterRoleID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
       }
     ],
     "osdu:wks:master-data--SeismicProcessingProject:1.1.0": [
@@ -11867,7 +11927,7 @@
     "osdu:wks:master-data--SeismicAcquisitionSurvey:1.3.0": [
       {
         "Path": "data.ProjectSpecifications[].ParameterTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
     "osdu:wks:master-data--SeismicProcessingProject:1.0.0": [
@@ -12547,7 +12607,7 @@
     "osdu:wks:master-data--SeismicAcquisitionSurvey:1.3.0": [
       {
         "Path": "data.GeoContexts[].GeoTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
       }
     ],
     "osdu:wks:master-data--SeismicProcessingProject:1.0.0": [
@@ -12949,7 +13009,7 @@
     "osdu:wks:work-product-component--SeismicAcquisitionDocuments:1.0.0": [
       {
         "Path": "data.GeoContexts[].GeoTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
       }
     ],
     "osdu:wks:work-product-component--SeismicBinGrid:1.0.0": [
@@ -12973,7 +13033,7 @@
     "osdu:wks:work-product-component--SeismicFieldTraceData:1.0.0": [
       {
         "Path": "data.GeoContexts[].GeoTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
       }
     ],
     "osdu:wks:work-product-component--SeismicHorizon:1.0.0": [
@@ -13337,7 +13397,7 @@
     "osdu:wks:master-data--SeismicAcquisitionSurvey:1.3.0": [
       {
         "Path": "data.Personnel[].ProjectRoleID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
     "osdu:wks:master-data--SeismicProcessingProject:1.0.0": [
@@ -13465,7 +13525,7 @@
     "osdu:wks:master-data--SeismicAcquisitionSurvey:1.3.0": [
       {
         "Path": "data.ProjectStates[].ProjectStateTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
     "osdu:wks:master-data--SeismicProcessingProject:1.0.0": [
@@ -13963,7 +14023,7 @@
     "osdu:wks:master-data--SeismicAcquisitionSurvey:1.3.0": [
       {
         "Path": "data.GeoContexts[].GeoTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
       }
     ],
     "osdu:wks:master-data--SeismicProcessingProject:1.0.0": [
@@ -14359,7 +14419,7 @@
     "osdu:wks:work-product-component--SeismicAcquisitionDocuments:1.0.0": [
       {
         "Path": "data.GeoContexts[].GeoTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
       }
     ],
     "osdu:wks:work-product-component--SeismicBinGrid:1.0.0": [
@@ -14383,7 +14443,7 @@
     "osdu:wks:work-product-component--SeismicFieldTraceData:1.0.0": [
       {
         "Path": "data.GeoContexts[].GeoTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
       }
     ],
     "osdu:wks:work-product-component--SeismicHorizon:1.0.0": [
@@ -18184,7 +18244,7 @@
       },
       {
         "Path": "data.SourceConfigurations[].EnergySourceTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
       }
     ]
   },
@@ -18298,6 +18358,12 @@
       }
     ],
     "osdu:wks:reference-data--SeismicGeometryType:1.0.0": [
+      {
+        "Path": "data.ParentID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      }
+    ],
+    "osdu:wks:reference-data--SeismicGeometryType:1.0.1": [
       {
         "Path": "data.ParentID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
@@ -18464,7 +18530,7 @@
     "osdu:wks:master-data--SeismicAcquisitionSurvey:1.3.0": [
       {
         "Path": "data.ReceiverConfigurations[].ReceiverTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
       }
     ]
   },
@@ -21868,7 +21934,7 @@
     "osdu:wks:master-data--SeismicAcquisitionSurvey:1.3.0": [
       {
         "Path": "data.NameAliases[].DefinitionOrganisationID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
       },
       {
         "Path": "data.ProjectNames[].DefinitionOrganisationID",
@@ -22074,6 +22140,12 @@
       }
     ],
     "osdu:wks:reference-data--ActivityCode:1.0.0": [
+      {
+        "Path": "data.NameAlias[].DefinitionOrganisationID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+      }
+    ],
+    "osdu:wks:reference-data--ActivityCode:1.0.1": [
       {
         "Path": "data.NameAlias[].DefinitionOrganisationID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
@@ -22535,6 +22607,12 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
       }
     ],
+    "osdu:wks:reference-data--FluidRheologicalModelType:1.0.1": [
+      {
+        "Path": "data.NameAlias[].DefinitionOrganisationID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+      }
+    ],
     "osdu:wks:reference-data--FluidRole:1.0.0": [
       {
         "Path": "data.NameAlias[].DefinitionOrganisationID",
@@ -22542,6 +22620,12 @@
       }
     ],
     "osdu:wks:reference-data--FluidType:1.0.0": [
+      {
+        "Path": "data.NameAlias[].DefinitionOrganisationID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+      }
+    ],
+    "osdu:wks:reference-data--FluidType:1.0.1": [
       {
         "Path": "data.NameAlias[].DefinitionOrganisationID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
@@ -23073,6 +23157,12 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
       }
     ],
+    "osdu:wks:reference-data--PlugType:1.0.1": [
+      {
+        "Path": "data.NameAlias[].DefinitionOrganisationID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+      }
+    ],
     "osdu:wks:reference-data--PorosityMeasurementType:1.0.0": [
       {
         "Path": "data.NameAlias[].DefinitionOrganisationID",
@@ -23217,6 +23307,12 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
       }
     ],
+    "osdu:wks:reference-data--RiskCategory:1.0.1": [
+      {
+        "Path": "data.NameAlias[].DefinitionOrganisationID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+      }
+    ],
     "osdu:wks:reference-data--RiskConsequenceCategory:1.0.0": [
       {
         "Path": "data.NameAlias[].DefinitionOrganisationID",
@@ -23235,7 +23331,19 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
       }
     ],
+    "osdu:wks:reference-data--RiskDiscipline:1.0.1": [
+      {
+        "Path": "data.NameAlias[].DefinitionOrganisationID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+      }
+    ],
     "osdu:wks:reference-data--RiskHierarchyLevel:1.0.0": [
+      {
+        "Path": "data.NameAlias[].DefinitionOrganisationID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+      }
+    ],
+    "osdu:wks:reference-data--RiskHierarchyLevel:1.0.1": [
       {
         "Path": "data.NameAlias[].DefinitionOrganisationID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
@@ -23248,6 +23356,12 @@
       }
     ],
     "osdu:wks:reference-data--RiskSubCategory:1.0.0": [
+      {
+        "Path": "data.NameAlias[].DefinitionOrganisationID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+      }
+    ],
+    "osdu:wks:reference-data--RiskSubCategory:1.0.1": [
       {
         "Path": "data.NameAlias[].DefinitionOrganisationID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
@@ -23398,6 +23512,12 @@
       }
     ],
     "osdu:wks:reference-data--SeismicGeometryType:1.0.0": [
+      {
+        "Path": "data.NameAlias[].DefinitionOrganisationID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+      }
+    ],
+    "osdu:wks:reference-data--SeismicGeometryType:1.0.1": [
       {
         "Path": "data.NameAlias[].DefinitionOrganisationID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
@@ -24758,7 +24878,7 @@
     "osdu:wks:work-product-component--SeismicAcquisitionDocuments:1.0.0": [
       {
         "Path": "data.TechnicalAssurances[].TechnicalAssuranceTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
       }
     ],
     "osdu:wks:work-product-component--SeismicBinGrid:1.0.0": [
@@ -24782,7 +24902,7 @@
     "osdu:wks:work-product-component--SeismicFieldTraceData:1.0.0": [
       {
         "Path": "data.TechnicalAssurances[].TechnicalAssuranceTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
       }
     ],
     "osdu:wks:work-product-component--SeismicHorizon:1.0.0": [
@@ -25596,11 +25716,11 @@
       },
       {
         "Path": "data.ProjectSpecifications[].UnitOfMeasureID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       },
       {
         "Path": "data.Parameters[].DataQuantityParameterUOMID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
       },
       {
         "Path": "data.VerticalMeasurement.VerticalMeasurementUnitOfMeasureID",
@@ -28478,11 +28598,11 @@
     "osdu:wks:work-product-component--SeismicAcquisitionDocuments:1.0.0": [
       {
         "Path": "data.TechnicalAssurances[].AcceptableUsage[].WorkflowPersona",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       },
       {
         "Path": "data.TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
     "osdu:wks:work-product-component--SeismicBinGrid:1.0.0": [
@@ -28518,11 +28638,11 @@
     "osdu:wks:work-product-component--SeismicFieldTraceData:1.0.0": [
       {
         "Path": "data.TechnicalAssurances[].AcceptableUsage[].WorkflowPersona",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       },
       {
         "Path": "data.TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
     "osdu:wks:work-product-component--SeismicHorizon:1.0.0": [
@@ -29330,11 +29450,11 @@
     "osdu:wks:work-product-component--SeismicAcquisitionDocuments:1.0.0": [
       {
         "Path": "data.TechnicalAssurances[].AcceptableUsage[].WorkflowUsage",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       },
       {
         "Path": "data.TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
     "osdu:wks:work-product-component--SeismicBinGrid:1.0.0": [
@@ -29370,11 +29490,11 @@
     "osdu:wks:work-product-component--SeismicFieldTraceData:1.0.0": [
       {
         "Path": "data.TechnicalAssurances[].AcceptableUsage[].WorkflowUsage",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       },
       {
         "Path": "data.TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
     "osdu:wks:work-product-component--SeismicHorizon:1.0.0": [

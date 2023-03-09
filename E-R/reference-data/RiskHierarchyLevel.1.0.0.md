@@ -10,6 +10,8 @@ Area within organisation where risks will be most applicable, includes Well-leve
 * Schema status: PUBLISHED
 * Governance Authorities: osdu
 * Reference value type, governance model: FIXED
+* **Superseded by** &rarr; [`osdu:wks:reference-data--RiskHierarchyLevel:1.0.1`](RiskHierarchyLevel.1.0.1.md)
+* **Migration Guide (M17)** [`osdu:wks:reference-data--RiskHierarchyLevel:1.0.0` &rarr; `osdu:wks:reference-data--RiskHierarchyLevel:1.0.1`](../../Guides/MigrationGuides/M17/RiskHierarchyLevel.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-RiskHierarchyLevel.1.0.0.xlsx](../../Proposals/reference-data/schema-RiskHierarchyLevel.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema RiskHierarchyLevel.1.0.0.json](../../Authoring/reference-data/RiskHierarchyLevel.1.0.0.json)
 * Link to &rarr; [Generated Schema RiskHierarchyLevel.1.0.0.json](../../Generated/reference-data/RiskHierarchyLevel.1.0.0.json)
@@ -126,19 +128,20 @@ Area within organisation where risks will be most applicable, includes Well-leve
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for RiskHierarchyLevel.1.0.0
+# Reference Values for RiskHierarchyLevel.1.0.1
 
+* **Note:** The example records refer to a newer schema version RiskHierarchyLevel.1.0.1.
 * Status: Published
-* Governance: FIXED
+* Governance: OPEN
 * The table below shows all 4 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [RiskHierarchyLevel](../../ReferenceValues/Manifests/reference-data/FIXED/RiskHierarchyLevel.1.0.0.json).
+* Link to the full reference value manifest for &rarr; [RiskHierarchyLevel](../../ReferenceValues/Manifests/reference-data/OPEN/RiskHierarchyLevel.1.0.1.json).
 
 |`id` with prefix `namespace:reference-data--RiskHierarchyLevel:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
-|FLD|FLD|Field|-|Risks with applicability at a Field level|BP|Workbook Published/RiskHierarchyLevel.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|GLOB|GLOB|Group/Global|-|Group wide or Global risks|BP|Workbook Published/RiskHierarchyLevel.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|REG|REG|Region|-|Region wide risks|BP|Workbook Published/RiskHierarchyLevel.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|WELL|WELL|Well|-|Risks associated with a Well|BP|Workbook Published/RiskHierarchyLevel.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|FLD|FLD|Field|-|Risks with applicability at a Field level|BP|Workbook ReferenceValues/Published/RiskHierarchyLevel.1.0.1.xlsx; commit SHA 09ebadc9.|2023-03-08T16:54:27+00:00|
+|GLOB|GLOB|Group/Global|-|Group wide or Global risks|BP|Workbook ReferenceValues/Published/RiskHierarchyLevel.1.0.1.xlsx; commit SHA 09ebadc9.|2023-03-08T16:54:27+00:00|
+|REG|REG|Region|-|Region wide risks|BP|Workbook ReferenceValues/Published/RiskHierarchyLevel.1.0.1.xlsx; commit SHA 09ebadc9.|2023-03-08T16:54:27+00:00|
+|WELL|WELL|Well|-|Risks associated with a Well|BP|Workbook ReferenceValues/Published/RiskHierarchyLevel.1.0.1.xlsx; commit SHA 09ebadc9.|2023-03-08T16:54:27+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
