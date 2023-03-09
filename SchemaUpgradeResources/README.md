@@ -3,7 +3,7 @@
 List of [upgrade target `kind`s and their sources](SchemaUpgradeConfiguration.json).
 The table below is also organized by Target `kind`.The source `kind` is identified inside the configuration, followed by the JOLT upgrade configurations.
 
-There are 76 configurations defined.
+There are 84 configurations defined.
 
 | Target `kind` | Configuration State |
 |---|---|
@@ -36,18 +36,26 @@ There are 76 configurations defined.
 |[osdu:wks:master-data--Wellbore:1.2.0](master-data/Wellbore.1.2.0.json)|_Default_|
 |[osdu:wks:master-data--Wellbore:1.3.0](master-data/Wellbore.1.3.0.json)|_Default_|
 |[osdu:wks:master-data--WellboreOpening:1.1.0](master-data/WellboreOpening.1.1.0.json)|_Default_|
+|[osdu:wks:reference-data--ActivityCode:1.0.1](reference-data/ActivityCode.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--AdditiveType:1.0.1](reference-data/AdditiveType.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--BitType:1.0.1](reference-data/BitType.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--ConventionalCoreType:1.0.1](reference-data/ConventionalCoreType.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--CoordinateReferenceSystem:1.1.0](reference-data/CoordinateReferenceSystem.1.1.0.json)|_Default_|
 |[osdu:wks:reference-data--CoordinateTransformation:1.1.0](reference-data/CoordinateTransformation.1.1.0.json)|_Default_|
 |[osdu:wks:reference-data--CorePreservationType:1.0.1](reference-data/CorePreservationType.1.0.1.json)|_Default_|
+|[osdu:wks:reference-data--FluidRheologicalModelType:1.0.1](reference-data/FluidRheologicalModelType.1.0.1.json)|_Default_|
+|[osdu:wks:reference-data--FluidType:1.0.1](reference-data/FluidType.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--ImageLightingCondition:1.0.1](reference-data/ImageLightingCondition.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--LogCurveFamily:1.1.0](reference-data/LogCurveFamily.1.1.0.json)|_Default_|
 |[osdu:wks:reference-data--LogCurveType:1.1.0](reference-data/LogCurveType.1.1.0.json)|_Default_|
 |[osdu:wks:reference-data--MarkerType:1.0.1](reference-data/MarkerType.1.0.1.json)|_Default_|
+|[osdu:wks:reference-data--PlugType:1.0.1](reference-data/PlugType.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--QualityDataRule:1.1.0](reference-data/QualityDataRule.1.1.0.json)|_Default_|
 |[osdu:wks:reference-data--QualityDataRuleSet:2.0.0](reference-data/QualityDataRuleSet.2.0.0.json)|_Default_|
+|[osdu:wks:reference-data--RiskCategory:1.0.1](reference-data/RiskCategory.1.0.1.json)|_Default_|
+|[osdu:wks:reference-data--RiskDiscipline:1.0.1](reference-data/RiskDiscipline.1.0.1.json)|_Default_|
+|[osdu:wks:reference-data--RiskHierarchyLevel:1.0.1](reference-data/RiskHierarchyLevel.1.0.1.json)|_Default_|
+|[osdu:wks:reference-data--RiskSubCategory:1.0.1](reference-data/RiskSubCategory.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--SeismicEnergySourceType:1.0.1](reference-data/SeismicEnergySourceType.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--SeismicFaultType:1.0.1](reference-data/SeismicFaultType.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--SeismicGeometryType:1.0.1](reference-data/SeismicGeometryType.1.0.1.json)|_Default_|

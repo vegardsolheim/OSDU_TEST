@@ -2416,20 +2416,20 @@
       },
       "data": {
         "Name": "ActivityCode",
-        "Description": "ActivityCode for Well Construction and Intervention (for L1), Construct well (for L2), Intervene well (for L2), \u2026",
+        "Description": "A list of hierarchical Well Operations Reporting Codes. OSDU Data Definition delivered content is considered a default, which can be extended by operators. Extensions should avoid re-defining OSDU codes by applying namespace prefixes; populating the AttributionAuthority is also recommended.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/ActivityCode.1.0.0.json",
-        "SchemaKind": "osdu:wks:reference-data--ActivityCode:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/ActivityCode.1.0.1.json",
+        "SchemaKind": "osdu:wks:reference-data--ActivityCode:1.0.1",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
-          "osdu"
+          "OSDU"
         ],
         "NaturalKeys": [
           "data.Code",
           "data.Name"
         ],
-        "GovernanceModel": "FIXED"
+        "GovernanceModel": "OPEN"
       }
     },
     {
@@ -5012,18 +5012,18 @@
         "Name": "FluidRheologicalModelType",
         "Description": "Mathematical model used in cement calculations",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/FluidRheologicalModelType.1.0.0.json",
-        "SchemaKind": "osdu:wks:reference-data--FluidRheologicalModelType:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/FluidRheologicalModelType.1.0.1.json",
+        "SchemaKind": "osdu:wks:reference-data--FluidRheologicalModelType:1.0.1",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
-          "osdu"
+          "OSDU"
         ],
         "NaturalKeys": [
           "data.Code",
           "data.Name"
         ],
-        "GovernanceModel": "FIXED"
+        "GovernanceModel": "OPEN"
       }
     },
     {
@@ -5086,18 +5086,18 @@
         "Name": "FluidType",
         "Description": "Type of drilling or completions fluid",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/FluidType.1.0.0.json",
-        "SchemaKind": "osdu:wks:reference-data--FluidType:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/FluidType.1.0.1.json",
+        "SchemaKind": "osdu:wks:reference-data--FluidType:1.0.1",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
-          "osdu"
+          "OSDU"
         ],
         "NaturalKeys": [
           "data.Code",
           "data.Name"
         ],
-        "GovernanceModel": "FIXED"
+        "GovernanceModel": "OPEN"
       }
     },
     {
@@ -8196,18 +8196,18 @@
         "Name": "PlugType",
         "Description": "Purpose of Cement Plug such as wellbore abandonment, side-tracking or kick-off.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/PlugType.1.0.0.json",
-        "SchemaKind": "osdu:wks:reference-data--PlugType:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/PlugType.1.0.1.json",
+        "SchemaKind": "osdu:wks:reference-data--PlugType:1.0.1",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
-          "osdu"
+          "OSDU"
         ],
         "NaturalKeys": [
           "data.Code",
           "data.Name"
         ],
-        "GovernanceModel": "FIXED"
+        "GovernanceModel": "OPEN"
       }
     },
     {
@@ -9047,18 +9047,18 @@
         "Name": "RiskCategory",
         "Description": "Proposed reference values: hydraulics, mechanical, time related, wellbore stability, directional drilling, bit, equipment failure, completion, casing, other, HSE, unknown",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/RiskCategory.1.0.0.json",
-        "SchemaKind": "osdu:wks:reference-data--RiskCategory:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/RiskCategory.1.0.1.json",
+        "SchemaKind": "osdu:wks:reference-data--RiskCategory:1.0.1",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
-          "osdu"
+          "OSDU"
         ],
         "NaturalKeys": [
           "data.Code",
           "data.Name"
         ],
-        "GovernanceModel": "FIXED"
+        "GovernanceModel": "OPEN"
       }
     },
     {
@@ -9158,18 +9158,18 @@
         "Name": "RiskDiscipline",
         "Description": "Organisational unit accountable for maintaining appropriate focus on a risk and its management and for appropriate consultation with stakeholders",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/RiskDiscipline.1.0.0.json",
-        "SchemaKind": "osdu:wks:reference-data--RiskDiscipline:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/RiskDiscipline.1.0.1.json",
+        "SchemaKind": "osdu:wks:reference-data--RiskDiscipline:1.0.1",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
-          "osdu"
+          "OSDU"
         ],
         "NaturalKeys": [
           "data.Code",
           "data.Name"
         ],
-        "GovernanceModel": "FIXED"
+        "GovernanceModel": "OPEN"
       }
     },
     {
@@ -9195,18 +9195,18 @@
         "Name": "RiskHierarchyLevel",
         "Description": "Area within organisation where risks will be most applicable, includes Well-level, Field-level, Region-level, Global-level",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/RiskHierarchyLevel.1.0.0.json",
-        "SchemaKind": "osdu:wks:reference-data--RiskHierarchyLevel:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/RiskHierarchyLevel.1.0.1.json",
+        "SchemaKind": "osdu:wks:reference-data--RiskHierarchyLevel:1.0.1",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
-          "osdu"
+          "OSDU"
         ],
         "NaturalKeys": [
           "data.Code",
           "data.Name"
         ],
-        "GovernanceModel": "FIXED"
+        "GovernanceModel": "OPEN"
       }
     },
     {
@@ -9269,8 +9269,8 @@
         "Name": "RiskSubCategory",
         "Description": "The reference values for risk sub-categories following the WITSML standard.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/RiskSubCategory.1.0.0.json",
-        "SchemaKind": "osdu:wks:reference-data--RiskSubCategory:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/RiskSubCategory.1.0.1.json",
+        "SchemaKind": "osdu:wks:reference-data--RiskSubCategory:1.0.1",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
@@ -9280,7 +9280,7 @@
           "data.Code",
           "data.Name"
         ],
-        "GovernanceModel": "FIXED"
+        "GovernanceModel": "OPEN"
       }
     },
     {

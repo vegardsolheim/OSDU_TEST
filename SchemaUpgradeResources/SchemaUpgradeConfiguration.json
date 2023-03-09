@@ -102,6 +102,9 @@
   "osdu:wks:master-data--WellboreOpening:1.1.0": [
     "osdu:wks:master-data--WellboreOpening:1.0.0"
   ],
+  "osdu:wks:reference-data--ActivityCode:1.0.1": [
+    "osdu:wks:reference-data--ActivityCode:1.0.0"
+  ],
   "osdu:wks:reference-data--AdditiveType:1.0.1": [
     "osdu:wks:reference-data--AdditiveType:1.0.0"
   ],
@@ -120,6 +123,12 @@
   "osdu:wks:reference-data--CorePreservationType:1.0.1": [
     "osdu:wks:reference-data--CorePreservationType:1.0.0"
   ],
+  "osdu:wks:reference-data--FluidRheologicalModelType:1.0.1": [
+    "osdu:wks:reference-data--FluidRheologicalModelType:1.0.0"
+  ],
+  "osdu:wks:reference-data--FluidType:1.0.1": [
+    "osdu:wks:reference-data--FluidType:1.0.0"
+  ],
   "osdu:wks:reference-data--ImageLightingCondition:1.0.1": [
     "osdu:wks:reference-data--ImageLightingCondition:1.0.0"
   ],
@@ -132,11 +141,26 @@
   "osdu:wks:reference-data--MarkerType:1.0.1": [
     "osdu:wks:reference-data--MarkerType:1.0.0"
   ],
+  "osdu:wks:reference-data--PlugType:1.0.1": [
+    "osdu:wks:reference-data--PlugType:1.0.0"
+  ],
   "osdu:wks:reference-data--QualityDataRule:1.1.0": [
     "osdu:wks:reference-data--QualityDataRule:1.0.0"
   ],
   "osdu:wks:reference-data--QualityDataRuleSet:2.0.0": [
     "osdu:wks:reference-data--QualityDataRuleSet:1.0.0"
+  ],
+  "osdu:wks:reference-data--RiskCategory:1.0.1": [
+    "osdu:wks:reference-data--RiskCategory:1.0.0"
+  ],
+  "osdu:wks:reference-data--RiskDiscipline:1.0.1": [
+    "osdu:wks:reference-data--RiskDiscipline:1.0.0"
+  ],
+  "osdu:wks:reference-data--RiskHierarchyLevel:1.0.1": [
+    "osdu:wks:reference-data--RiskHierarchyLevel:1.0.0"
+  ],
+  "osdu:wks:reference-data--RiskSubCategory:1.0.1": [
+    "osdu:wks:reference-data--RiskSubCategory:1.0.0"
   ],
   "osdu:wks:reference-data--SeismicEnergySourceType:1.0.1": [
     "osdu:wks:reference-data--SeismicEnergySourceType:1.0.0"
