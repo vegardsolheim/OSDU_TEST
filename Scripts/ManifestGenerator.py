@@ -427,7 +427,9 @@ class OsduSpellChecker(object):
     GUID = '[a-fA-F0-9]{8}-[a-fA-F0-9]{4}-[a-fA-F0-9]{4}-[a-fA-F0-9]{4}-[a-fA-F0-9]{12}'
     KNOWN_MISTAKES = {'DataRuleDimensionType': ['dimentsions'],
                       'ResourceLifecycleStatus': ['recieved'],
-                      'LogCurveType': ['reciever', 'receiverd']}
+                      'LogCurveType': ['reciever', 'receiverd'],
+                      'ImageLightingCondition': ['dpolarisation']  # part of a URL
+                      }
 
     def __init__(self):
         self.is_guid_f = re.compile(self.GUID)

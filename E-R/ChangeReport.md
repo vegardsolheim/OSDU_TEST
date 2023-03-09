@@ -1170,10 +1170,11 @@ Changes to entity schemas:
 1. **Reference Value Changes/Updates**<br>
    1. The following lists have been places under PPDM governance with changes to the description, new reference values and deprecations of values previously introduced by OSDU. 
       1. [Migration guide for `osdu:wks:reference-data--CorePreservationType:1.0.1`](../Guides/MigrationGuides/M17/CorePreservationType.1.0.0.md)
-      2. [Migration guide for `osdu:wks:reference-data--SeismicFaultType:1.0.1`](../Guides/MigrationGuides/M17/SeismicFaultType.1.0.0.md)
-      3. [Migration guide for `osdu:wks:reference-data--SeismicHorizonType:1.0.1`](../Guides/MigrationGuides/M17/SeismicHorizonType.1.0.0.md)
-      4. [Migration guide for `osdu:wks:reference-data--SidewallCoreType:1.0.1`](../Guides/MigrationGuides/M17/SidewallCoreType.1.0.0.md)
-      5. [Migration guide for `osdu:wks:reference-data--VelocityDirectionType:1.0.1`](../Guides/MigrationGuides/M17/VelocityDirectionType.1.0.0.md)
+      2. [Migration guide for `osdu:wks:reference-data--ImageLightingCondition:1.0.1`](../Guides/MigrationGuides/M17/ImageLightingCondition.1.0.0.md)
+      3. [Migration guide for `osdu:wks:reference-data--SeismicFaultType:1.0.1`](../Guides/MigrationGuides/M17/SeismicFaultType.1.0.0.md)
+      4. [Migration guide for `osdu:wks:reference-data--SeismicHorizonType:1.0.1`](../Guides/MigrationGuides/M17/SeismicHorizonType.1.0.0.md)
+      5. [Migration guide for `osdu:wks:reference-data--SidewallCoreType:1.0.1`](../Guides/MigrationGuides/M17/SidewallCoreType.1.0.0.md)
+      6. [Migration guide for `osdu:wks:reference-data--VelocityDirectionType:1.0.1`](../Guides/MigrationGuides/M17/VelocityDirectionType.1.0.0.md)
    2. New [`osdu:wks:reference-data--WellboreOpeningType:1.0.0`](./reference-data/WellboreOpeningType.1.0.0.md) with
        the [following values](../ReferenceValues/ChangeLogs/M17/README.md#wellboreopeningtype100) used by the latest
        version of [WellboreOpening:1.1.0](./master-data/WellboreOpening.1.1.0.md)
