@@ -634,9 +634,9 @@
  
 |Kind|Status|Status Local|Status Community|
 |----|----|----|----|
+|&rarr; [`osdu:wks:AbstractWPCGroupType:1.1.0`](../abstract/AbstractWPCGroupType.1.1.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:dataset--FileCollection.SEGD:1.0.0`](../dataset/FileCollection.SEGD.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:master-data--SeismicAcquisitionSurvey:1.3.0`](../master-data/SeismicAcquisitionSurvey.1.3.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
-|&rarr; [`osdu:wks:AbstractWPCGroupType:1.1.0`](../abstract/AbstractWPCGroupType.1.1.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:master-data--WellboreOpening:1.1.0`](../master-data/WellboreOpening.1.1.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--CorePreservationType:1.0.1`](../reference-data/CorePreservationType.1.0.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--SeismicFaultType:1.0.1`](../reference-data/SeismicFaultType.1.0.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
@@ -645,6 +645,6 @@
 |&rarr; [`osdu:wks:reference-data--SidewallCoreType:1.0.1`](../reference-data/SidewallCoreType.1.0.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--VelocityDirectionType:1.0.1`](../reference-data/VelocityDirectionType.1.0.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--WellboreOpeningType:1.0.0`](../reference-data/WellboreOpeningType.1.0.0.md)|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:work-product-component--GenericRepresentation:1.1.0`](../work-product-component/GenericRepresentation.1.1.0.md)|**New schema**; Conformal with semantic versioning|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:work-product-component--SeismicAcquisitionDocuments:1.0.0`](../work-product-component/SeismicAcquisitionDocuments.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:work-product-component--SeismicFieldTraceData:1.0.0`](../work-product-component/SeismicFieldTraceData.1.0.0.md)|**New schema**|PUBLISHED|-|
-|&rarr; [`osdu:wks:work-product-component--GenericRepresentation:1.1.0`](../work-product-component/GenericRepresentation.1.1.0.md)|**New schema**; Conformal with semantic versioning|DEVELOPMENT|-|

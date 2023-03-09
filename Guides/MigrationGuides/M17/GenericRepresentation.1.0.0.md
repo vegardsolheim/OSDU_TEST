@@ -13,7 +13,7 @@ Changes between [osdu:wks:work-product-component--GenericRepresentation:1.0.0](.
 |Cumulative Name|Value Type|Title|Description|Migration/Recommendation|
 |-----|-----|-----|-----|-----|
 |data.Datasets[]|string|Datasets|The record id, which identifies this OSDU File or dataset resource.|Changed|
-|data.DDMSDatasets[]|string|DDMS Datasets|An array of references to content in Domain Data Management Services represented by this work-product-component. The references are formed as URI following https://www.rfc-editor.org/rfc/rfc3986#page-16. DDMSs are obliged to find the relevant references by inspecting the URI values, if the work-product-component is represented in more than one DDMS.|Added property|
+|data.DDMSDatasets[]|string|DDMS Datasets|An array of references to content in Domain Data Management Services represented by this work-product-component. The references are formed as URI following https://www.rfc-editor.org/rfc/rfc3986#page-16. This property is exclusively populated by DDMSs. If a work-product-component is represented in more than one DDMS, DDMSs are obliged to find the specific reference by inspecting the URI's authority values matching the DDMS id.|Added property|
 |_data.Artefacts[]_|_object_|_Artefacts_|_An array of Artefacts - each artefact has a Role, Resource tuple. An artefact is distinct from the file, in the sense certain valuable information is generated during loading process (Artefact generation process). Examples include retrieving location data, performing an OCR which may result in the generation of artefacts which need to be preserved distinctly_|Changed|
 |data.Artefacts[].RoleID &rarr; [ArtefactRole](../../../E-R/reference-data/ArtefactRole.1.0.0.md)|string|Role Id|The SRN of this artefact's role.|Changed|
 |data.Artefacts[].ResourceKind|string|Resource Kind|The kind or schema ID of the artefact. Resolvable with the Schema Service.|Changed|
@@ -92,6 +92,9 @@ Changes between [osdu:wks:work-product-component--GenericRepresentation:1.0.0](.
 [Back to TOC](#TOC)
 
 ---
+
+
+[//]: # "End of section Schema Changes"
 
 # Links
 
