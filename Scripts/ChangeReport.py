@@ -37,6 +37,7 @@ class MigrationGuide(object):
     END_MANUAL_EDIT = '[//]: # "Please do not add any comments below this line. The following lines are auto-generated."'
     END_SCHEMA_CHANGES = '[//]: # "End of section Schema Changes"'
     END_VALUE_CHANGES = '[//]: # "End of section Reference Data Changes"'
+    BACK_TO_TOC = ['', '[Back to TOC](#TOC)', '', '---', '']
 
     def __init__(self, old_path_or_kind: str, new_path_or_kind: str):
         self.__old_kind = self.__path_to_kind(old_path_or_kind)
@@ -70,15 +71,12 @@ class MigrationGuide(object):
                  f'# Migration to `{self.__new_kind}`', '',
                  f'Changes between {old_link} and {new_link} are listed below.', '',
                  MigrationGuide.END_MANUAL_EDIT, '',
-                 MigrationGuide.SCHEMA_CHANGES, '',
-                 '[Back to TOC](#TOC)', '',
-                 '---', '',
+                 MigrationGuide.SCHEMA_CHANGES, *MigrationGuide.BACK_TO_TOC,
                  MigrationGuide.END_SCHEMA_CHANGES, '']
         if self.__group_type == Constants.REFERENCE_DATA_GROUP_TYPE:
             lines.extend([MigrationGuide.REFERENCE_VALUE_CHANGES, '',
-                          MigrationGuide.MANIFEST_SPREADSHEET, '',
-                          '[Back to TOC](#TOC)', '',
-                          '---', '',
+                          MigrationGuide.MANIFEST_SPREADSHEET,
+                          *MigrationGuide.BACK_TO_TOC,
                           MigrationGuide.END_VALUE_CHANGES, ''])
         lines.extend(['# Links', '',
                       '* [Back to Milestone](README.md)',
@@ -268,7 +266,7 @@ class MigrationGuide(object):
                                  line.split('|')[1].strip() == ReferenceValueChanges.HEADERS[0] and
                                  mig_lines[i + 1].split('|')[1].strip().startswith('---'))):
                 new_mig_lines = mig_lines[:i]
-                new_mig_lines.extend([MigrationGuide.REFERENCE_VALUE_CHANGES, '', *ref_value_changes, '',
+                new_mig_lines.extend([MigrationGuide.REFERENCE_VALUE_CHANGES, '', *ref_value_changes,
                                       MigrationGuide.END_VALUE_CHANGES])
                 started = True
             elif started and line.startswith(MigrationGuide.END_VALUE_CHANGES):
@@ -293,6 +291,8 @@ class MigrationGuide(object):
                 table.append(new_line)
         if not table:
             table.append(MigrationGuide.NO_SCHEMA_CHANGES)
+        else:
+            table.extend(MigrationGuide.BACK_TO_TOC)
         return table
 
 
@@ -332,9 +332,9 @@ class ReferenceValueChanges(object):
             if self.__changes:
                 result.extend([Utility.format_table_row(self.HEADERS), Utility.format_table_row(self.HEADER_SEP)])
                 result.extend(Utility.format_table_row(change) for change in self.__changes)
-                result.extend(self.__manifests)
             else:
-                result.extend([MigrationGuide.NO_REFERENCE_VALUE_CHANGES, *self.__manifests])
+                result.append(MigrationGuide.NO_REFERENCE_VALUE_CHANGES)
+            result.extend([*self.__manifests, *MigrationGuide.BACK_TO_TOC])
         else:
             result.extend([MigrationGuide.REFERENCE_VALUE_CHANGES, '', '**_Error obtaining change data._**', ''])
         return result
