@@ -1177,10 +1177,20 @@ Changes to entity schemas:
    2. New [`osdu:wks:reference-data--WellboreOpeningType:1.0.0`](./reference-data/WellboreOpeningType.1.0.0.md) with
        the [following values](../ReferenceValues/ChangeLogs/M17/README.md#wellboreopeningtype100) used by the latest
        version of [WellboreOpening:1.1.0](./master-data/WellboreOpening.1.1.0.md)
+   3. Governance change to Well Planning related reference value list (from FIXED &rarr: OPEN)
+      1. [Migration guide for `osdu:wks:reference-data--ActivityCode:1.0.1`](../Guides/MigrationGuides/M17/ActivityCode.1.0.0.md)
+      2. [Migration guide for `osdu:wks:reference-data--FluidRheologicalModelType:1.0.1`](../Guides/MigrationGuides/M17/FluidRheologicalModelType.1.0.0.md)
+      3. [Migration guide for `osdu:wks:reference-data--FluidType:1.0.1`](../Guides/MigrationGuides/M17/FluidType.1.0.0.md)
+      4. [Migration guide for `osdu:wks:reference-data--PlugType:1.0.1`](../Guides/MigrationGuides/M17/PlugType.1.0.0.md)
+      5. [Migration guide for `osdu:wks:reference-data--RiskCategory:1.0.1`](../Guides/MigrationGuides/M17/RiskCategory.1.0.0.md)
+      6. [Migration guide for `osdu:wks:reference-data--RiskDiscipline:1.0.1`](../Guides/MigrationGuides/M17/RiskDiscipline.1.0.0.md)
+      7. [Migration guide for `osdu:wks:reference-data--RiskHierarchyLevel:1.0.1`](../Guides/MigrationGuides/M17/RiskHierarchyLevel.1.0.0.md)
+      8. [Migration guide for `osdu:wks:reference-data--RiskSubCategory:1.0.1`](../Guides/MigrationGuides/M17/RiskSubCategory.1.0.0.md)
 2. **New Schema Versions**
     1. [osdu:wks:master-data--WellboreOpening:1.1.0](./master-data/WellboreOpening.1.1.0.md) now offers a
        property `WellboreOpeningType` to classify the opening using the
-       [`osdu:wks:reference-data--WellboreOpeningType:1.0.0`](./reference-data/WellboreOpeningType.1.0.0.md).
+       [`osdu:wks:reference-data--WellboreOpeningType:1.0.0`](./reference-data/WellboreOpeningType.1.0.0.md). <br>
+       &rarr; [Migration guide for `osdu:wks:reference-data--WellboreOpening:1.1.0`](../Guides/MigrationGuides/M17/WellboreOpening.1.0.0.md)
 3. **Seismic Domain**<br>
    Support for field data was added:
     1. New [osdu:wks:dataset--FileCollection.SEGD:1.0.0](./dataset/FileCollection.SEGD.1.0.0.md), a sibling to 
