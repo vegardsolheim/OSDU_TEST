@@ -7,14 +7,14 @@
 A Stratigraphic Column is a collection of stratigraphic column ranks.
 
 # Stratigraphic column with 4 Ranks
-			
+
 ![Stratigraphic Column](./Illustrations/StratigraphicColumn.png)
 
 ## Stratigraphic Column
 
-A [`StratigraphicColumn`](../../../../E-R/work-product-component/StratigraphicColumn.1.0.0.md) contains an ordered list 
+A [`StratigraphicColumn`](../../../../E-R/work-product-component/StratigraphicColumn.1.0.0.md) contains an ordered list
 of [`StratigraphicColumnRankInterpretation`](../../../../E-R/work-product-component/StratigraphicColumnRankInterpretation.1.1.0.md).
-The first two ranks are chrono-stratigraphic Systems and Series, the last two are litho-stratigraphic Groups and 
+The first two ranks are chrono-stratigraphic Systems and Series, the last two are litho-stratigraphic Groups and
 Formations.
 
 <details>
@@ -44,7 +44,7 @@ Formations.
 ## Stratigraphic Column Ranks
 
 The chrono-stratigraphic System and Series are represented as reference data (see reference data manifests). References
-to [`osdu:wks:reference-data--ChronoStratigraphic:1.0.0`](../../../../E-R/reference-data/ChronoStratigraphy.1.0.0.md)  
+to [`osdu:wks:reference-data--ChronoStratigraphic:1.0.0`](../../../../E-R/reference-data/ChronoStratigraphy.1.0.0.md)
 are collected in the two `StratigraphicColumnRankInterpretation` records:
 
 ### Chrono-Stratigraphic Systems
@@ -56,8 +56,8 @@ Example for the chart above: [`StratigraphicColumnRankInterpretation` record](Ch
 Example for the chart above: [`StratigraphicColumnRankInterpretation` record](ChronoStratigraphySets/ColumnRankInterpretationSeries.json)
 
 [`StratigraphicColumnRankInterpretation`](../../../../E-R/work-product-component/StratigraphicColumnRankInterpretation.1.1.0.md)
-collects an ordered list of [`StratigraphicUnitInterpretation`](../../../../E-R/work-product-component/StratigraphicUnitInterpretation.1.0.0.md) 
-with the intention to create a columns of non-overlapping intervals. Typically, the base of one 
+collects an ordered list of [`StratigraphicUnitInterpretation`](../../../../E-R/work-product-component/StratigraphicUnitInterpretation.1.0.0.md)
+with the intention to create a columns of non-overlapping intervals. Typically, the base of one
 `StratigraphicUnitInterpretation` is the top of the next.
 
 ### Rank 1
@@ -154,10 +154,10 @@ with the intention to create a columns of non-overlapping intervals. Typically, 
 
 ### Rank 1 StratigraphicUnitInterpretation (Group)
 
-Links to example records in the stratigraphic sequence established by the 
+Links to example records in the stratigraphic sequence established by the
 [StratigraphicColumnRankInterpretation, rank 1](Rank1/ColumnRank1Interpretation.json):
 
-1. [Cromer Knoll](Rank1/0-Cromer-Knoll.json) 
+1. [Cromer Knoll](Rank1/0-Cromer-Knoll.json)
 2. [Viking](Rank1/1-Viking.json)
 3. [Vestland](Rank1/2-Vestland.json)
 4. [Hegre](Rank1/3-Hegre.json)
@@ -166,7 +166,7 @@ Links to example records in the stratigraphic sequence established by the
 
 ### Rank 2 StratigraphicUnitInterpretation (Formations)
 
-Links to example records in the stratigraphic sequence established by the 
+Links to example records in the stratigraphic sequence established by the
 [StratigraphicColumnRankInterpretation, rank 2](Rank2/ColumnRank2Interpretation.json):
 
 1. [Rødby](Rank2/0-Roedby.json)
@@ -183,23 +183,23 @@ Links to example records in the stratigraphic sequence established by the
 
 ## WellboreMarkerSet
 
-Wellbore markers typically identify interfaces between stratigraphic units, i.e., feature boundaries. Markers can be 
-associated with [HorizonInterpretation](../../../../E-R/work-product-component/HorizonInterpretation.1.0.0.md), 
-[FaultInterpretation](../../../../E-R/work-product-component/FaultInterpretation.1.0.0.md) or 
-[GeobodyBoundaryInterpretation](../../../../E-R/work-product-component/GeobodyBoundaryInterpretation.1.0.0.md). Since 
-[WellboreMarkerSet:1.2.0](../../../../E-R/work-product-component/WellboreMarkerSet.1.2.0.md) this relationship can be 
+Wellbore markers typically identify interfaces between stratigraphic units, i.e., feature boundaries. Markers can be
+associated with [HorizonInterpretation](../../../../E-R/work-product-component/HorizonInterpretation.1.0.0.md),
+[FaultInterpretation](../../../../E-R/work-product-component/FaultInterpretation.1.0.0.md) or
+[GeobodyBoundaryInterpretation](../../../../E-R/work-product-component/GeobodyBoundaryInterpretation.1.0.0.md). Since
+[WellboreMarkerSet](../../../../E-R/work-product-component/WellboreMarkerSet.1.2.1.md) this relationship can be
 established.
 
-The relationship to a [StratigraphicColumn](../../../../E-R/work-product-component/StratigraphicColumn.1.0.0.md) or 
-[StratigraphicColumnRankInterpretation](../../../../E-R/work-product-component/StratigraphicColumnRankInterpretation.1.1.0.md) 
+The relationship to a [StratigraphicColumn](../../../../E-R/work-product-component/StratigraphicColumn.1.0.0.md) or
+[StratigraphicColumnRankInterpretation](../../../../E-R/work-product-component/StratigraphicColumnRankInterpretation.1.1.0.md)
 may provide the stratigraphic order, which is of critical importance to understand absent stratigraphic units.
 
 ![](Illustrations/E-R-Stratigraphy-MarkerSet.png)
 
 [Back to TOC](#TOC)
 
-In the following examples, the wellbore markers refer to 
-[HorizonInterpretation](../../../../E-R/work-product-component/HorizonInterpretation.1.0.0.md). Example record referring 
+In the following examples, the wellbore markers refer to
+[HorizonInterpretation](../../../../E-R/work-product-component/HorizonInterpretation.1.0.0.md). Example record referring
 to the Rank 2 column tops are:
 
 1. [Top Rødby](HorizonInterpretation/0-Top-Roedby.json) - shared with rank 1 "Cromer Knoll"
@@ -309,12 +309,12 @@ shown [&rarr; here](WellboreData/MarkerSet-Rank2.json).
 
 ## WellboreIntervalSet
 
-`WellboreIntervalSet` acts as a representation in the Earth Modelling sense. The set may refer to a 
+`WellboreIntervalSet` acts as a representation in the Earth Modelling sense. The set may refer to a
 [StratigraphicColumn](../../../../E-R/work-product-component/StratigraphicColumn.1.0.0.md) or
-[StratigraphicColumnRankInterpretation](../../../../E-R/work-product-component/StratigraphicColumnRankInterpretation.1.1.0.md) 
+[StratigraphicColumnRankInterpretation](../../../../E-R/work-product-component/StratigraphicColumnRankInterpretation.1.1.0.md)
 to state the stratigraphic organisation.
 
-Each interval structure in the `data.Intervals[]` may refer to 
+Each interval structure in the `data.Intervals[]` may refer to
 1. a list of unit interpretations, which are either
    1. [StratigraphicUnitInterpretation](../../../../E-R/work-product-component/StratigraphicUnitInterpretation.1.0.0.md) or
    2. [GeobodyInterpretation](../../../../E-R/work-product-component/GeobodyInterpretation.1.0.0.md) or
@@ -335,14 +335,14 @@ The example demonstrates the handling of two interval properties:
 
 [Back to TOC](#TOC)
 
-### WellboreIntervalSet with embedded ColumnBasedTable 
+### WellboreIntervalSet with embedded ColumnBasedTable
 
 A compact property representation is achieved by embedding the structure of a
 [ColumnBasedTable](../../../../E-R/abstract/AbstractColumnBasedTable.1.0.0.md) inside the `WellboreIntervalSet`. Note
 that the `AbstractColumnBasedTable` indexing hint for the `Columns[]` array is set to "nested", which allows for query
 for particular property specifications.
 
-**Important:** 
+**Important:**
 
 1. The length of the data.Intervals[] array is expected to be identical to `data.IntervalProperties.ColumnSize`.
 2. data.Intervals[] members and data.IntervalProperties[] column members are associated by array index. The usage of
@@ -424,7 +424,7 @@ This shows the column declaration for the embedded column based table.
 <summary markdown="span"><code>WellboreIntervalSet</code> with embedded <code>AbstractColumnBasedTable</code>; property values in <code>ColumnValues</code>.</summary>
 
 This shows the column values for the embedded column based table. The `data.Intervals[]` array must be ordered the same
-way as `data.IntervalProperties.ColumnValues[].NumberColumn[]` and the length must be identical 
+way as `data.IntervalProperties.ColumnValues[].NumberColumn[]` and the length must be identical
 (matching `data.IntervalProperties.ColumnSize`).
 
 <OsduImportJSON>[Open the full example WellboreIntervalSet record.](WellboreData/WellboreIntervalSet-ColumnBasedTable.json#only.data.IntervalProperties.ColumnSize|ColumnValues)</OsduImportJSON>
