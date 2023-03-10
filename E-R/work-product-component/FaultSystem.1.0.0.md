@@ -10,7 +10,7 @@ A set of picked faults.
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Supported formats:
-* **Superseded by** &rarr; [`osdu:wks:work-product-component--FaultSystem:1.1.0`](FaultSystem.1.1.0.md); **latest version**  &rarr; [`osdu:wks:work-product-component--FaultSystem:1.2.0`](FaultSystem.1.2.0.md)
+* **Superseded by** &rarr; [`osdu:wks:work-product-component--FaultSystem:1.1.0`](FaultSystem.1.1.0.md); **latest version**  &rarr; [`osdu:wks:work-product-component--FaultSystem:1.3.0`](FaultSystem.1.3.0.md)
 * **Migration Guide (M11)** [`osdu:wks:work-product-component--FaultSystem:1.0.0` &rarr; `osdu:wks:work-product-component--FaultSystem:1.1.0`](../../Guides/MigrationGuides/M11/FaultSystem.1.0.0.md)
 * Link to &rarr; [Authoring Schema FaultSystem.1.0.0.json](../../Authoring/work-product-component/FaultSystem.1.0.0.json)
 * Link to &rarr; [Generated Schema FaultSystem.1.0.0.json](../../Generated/work-product-component/FaultSystem.1.0.0.json)
@@ -184,11 +184,11 @@ A set of picked faults.
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.SeismicPickingTypeID &rarr; [SeismicPickingType](../reference-data/SeismicPickingType.1.0.1.md)| |string|optional|Seismic Picking Type Id|Method used to pick faults. E.g.Autotracked, Grid, Manual Picked, Mixed.|<code>^[\w\-\.]+:reference-data\-\-SeismicPickingType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [SeismicPickingType](../reference-data/SeismicPickingType.1.0.1.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Remark| |string|optional|Remark|Optional comment to capture interpreter thoughts.  Distinguished from Description which is a general explanation of the object.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.SeismicTraceDataIDs[] &rarr; [SeismicTraceData](SeismicTraceData.1.3.0.md)| |string|optional|Seismic Trace Data I Ds|Seismic Volumes picked against|<code>^[\w\-\.]+:work-product-component\-\-SeismicTraceData:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [SeismicTraceData](SeismicTraceData.1.3.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.SeismicTraceDataIDs[] &rarr; [SeismicTraceData](SeismicTraceData.1.4.0.md)| |string|optional|Seismic Trace Data I Ds|Seismic Volumes picked against|<code>^[\w\-\.]+:work-product-component\-\-SeismicTraceData:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [SeismicTraceData](SeismicTraceData.1.4.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.SeismicDomainTypeID &rarr; [SeismicDomainType](../reference-data/SeismicDomainType.1.0.0.md)| |string|optional|Seismic Domain Type Id|Vertical domain of faults.  E.g. Time, Depth|<code>^[\w\-\.]+:reference-data\-\-SeismicDomainType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [SeismicDomainType](../reference-data/SeismicDomainType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.SeismicDomainUOM &rarr; [UnitOfMeasure](../reference-data/UnitOfMeasure.1.0.0.md)| |string|optional|Seismic Domain Uom|Unit of measurement for vertical domain|<code>^[\w\-\.]+:reference-data\-\-UnitOfMeasure:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [UnitOfMeasure](../reference-data/UnitOfMeasure.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.HorizontalCRSID &rarr; [CoordinateReferenceSystem](../reference-data/CoordinateReferenceSystem.1.1.0.md)| |string|optional|Horizontal Crsid|The CRS for surface coordinates used in fault locations if not specified in File.|<code>^[\w\-\.]+:reference-data\-\-CoordinateReferenceSystem:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [CoordinateReferenceSystem](../reference-data/CoordinateReferenceSystem.1.1.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.BinGridID &rarr; [SeismicBinGrid](SeismicBinGrid.1.1.0.md)| |string|optional|Bin Grid Id|the Bin Grid of the Fault System when coordinates are specified in seismic bin inline/crossline.|<code>^[\w\-\.]+:work-product-component\-\-SeismicBinGrid:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [SeismicBinGrid](SeismicBinGrid.1.1.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.BinGridID &rarr; [SeismicBinGrid](SeismicBinGrid.1.2.0.md)| |string|optional|Bin Grid Id|the Bin Grid of the Fault System when coordinates are specified in seismic bin inline/crossline.|<code>^[\w\-\.]+:work-product-component\-\-SeismicBinGrid:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [SeismicBinGrid](SeismicBinGrid.1.2.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.VerticalDatumOffset| |number|optional|Vertical Datum Offset|Datum value, the elevation of zero time/depth on the vertical axis in the domain of seismicdomaintype relative to the vertical reference datum used (usually MSL). Positive is upward from zero elevation to seismic datum).|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.VerticalMeasurementTypeID &rarr; [VerticalMeasurementType](../reference-data/VerticalMeasurementType.1.0.2.md)| |string|optional|Vertical Measurement Type Id|Identifies a vertical reference datum type. E.g. mean sea level, ground level, mudline.|<code>^[\w\-\.]+:reference-data\-\-VerticalMeasurementType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [VerticalMeasurementType](../reference-data/VerticalMeasurementType.1.0.2.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.ReplacementVelocity| |number|optional|Replacement Velocity|Value used to produce vertical static shifts in data|(No pattern)|(No format)|UOM:length per time|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -231,12 +231,18 @@ A set of picked faults.
 | Referred to by | [AbstractWPCActivity.1.1.0](../abstract/AbstractWPCActivity.1.1.0.md) | PriorActivityIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [DataQuality.1.0.0](DataQuality.1.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.1.0](DataQuality.1.1.0.md) | EvaluatedRecordID | one | Untyped relationship |
+| Referred to by | [DataQuality.1.2.0](DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
+| Referred to by | [GenericImage.1.1.0](GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [PersistedCollection.1.1.0](PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [ProcessedInSAR.1.0.0](ProcessedInSAR.1.0.0.md) | RawInSARID | one | Untyped relationship |
+| Referred to by | [ProcessedInSAR.1.1.0](ProcessedInSAR.1.1.0.md) | RawInSARID | one | Untyped relationship |
 | Referred to by | [SubRepresentation.1.0.0](SubRepresentation.1.0.0.md) | SupportingRepresentationIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [SubRepresentation.1.1.0](SubRepresentation.1.1.0.md) | SupportingRepresentationIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [UnsealedSurfaceFramework.1.1.0](UnsealedSurfaceFramework.1.1.0.md) | FaultSystemID | one |  |
+| Referred to by | [UnsealedSurfaceFramework.1.2.0](UnsealedSurfaceFramework.1.2.0.md) | FaultSystemID | one |  |
 | Referred to by | [WorkProduct.1.0.0](../work-product/WorkProduct.1.0.0.md) | Components[] | many (as array) | Untyped relationship |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

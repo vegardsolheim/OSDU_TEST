@@ -43,6 +43,9 @@ class "Field" <<master-data>>
 class "GeoPoliticalEntity" <<master-data>>
 "GeoContexts[]" --> "1" "GeoPoliticalEntity" : "GeoPoliticalEntityID"
 class "Organisation" <<master-data>>
+abstract "NameAliases[]" <<nested array>>
+"SeismicFieldTraceData" *-- "*" "NameAliases[]"
+"NameAliases[]" --> "1" "Organisation" : "DefinitionOrganisationID"
 abstract "TechnicalAssurances[]" <<nested array>>
 "SeismicFieldTraceData" *-- "*" "TechnicalAssurances[]"
 abstract "Reviewers[]" <<nested array>>
@@ -78,6 +81,9 @@ class "Reference Data Relationships" <<reference-data>> {
 "data.LiveTraceOutline.QuantitativeAccuracyBandID" → QuantitativeAccuracyBand
 "data.LiveTraceOutline.SpatialGeometryTypeID" → SpatialGeometryType
 "data.LiveTraceOutline.SpatialParameterTypeID" → SpatialParameterType
+==
+"data.NameAliases[].AliasNameTypeID" → AliasNameType
+"data.NameAliases[].DefinitionOrganisationID" → StandardsOrganisation
 ==
 "data.ProcessingParameters[].ProcessingParameterTypeID" → ProcessingParameterType
 ==
