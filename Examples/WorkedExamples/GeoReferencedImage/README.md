@@ -8,7 +8,7 @@ For background see the [Wikipedia article about Geo-referencing](https://en.wiki
 mainly with map references, i.e. images, which can be placed on a map (projection).
 
 OSDU classifies references images
-via [`osdu:wks:reference-data--GeoReferencedImageType:1.1.0`](../../../E-R/reference-data/GeoReferencedImageType.1.1.0.md)
+via [`osdu:wks:reference-data--GeoReferencedImageType:1.0.0`](../../../E-R/reference-data/GeoReferencedImageType.1.0.0.md)
 as
 
 | Code                     | Name                       | Description                                                                                                                                               |
