@@ -842,6 +842,8 @@ class OsduApp(wx.Frame):
         files = Utility.find_files(Constants.WORKED_EXAMPLES_FOLDER, Constants.SCHEMA_ROOT)
         md_refs = {}
         for path in files:
+            if 'Updates' in path:
+                continue
             text = json.dumps(Utility.load_json(path))
             for kind in kinds:
                 dep = EntityDependencies.dependency_by_kind(kind)
@@ -858,6 +860,8 @@ class OsduApp(wx.Frame):
         lns.extend(['', 'Reworking markdown files if necessary...', ''])
         files = Utility.find_files(Constants.WORKED_EXAMPLES_FOLDER, Constants.SCHEMA_ROOT, search_expression='*.md')
         for path in files:
+            if 'Updates' in path:
+                continue
             lines = Utility.load_md(path)
             text = '\n'.join(lines)
             changed = False
