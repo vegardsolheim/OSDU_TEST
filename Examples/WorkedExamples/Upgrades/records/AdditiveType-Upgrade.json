@@ -201,6 +201,12 @@
       }
     },
     "UsingKinds": {
+      "osdu:wks:master-data--PlannedCementJob:1.0.0": [
+        {
+          "Path": "data.CementStages[].CementingFluid.CementAdditives[].AdditiveTypeID",
+          "SearchModeID": "partition-id:reference-data--DiscoverabilityBySearch:None:"
+        }
+      ],
       "osdu:wks:master-data--PlannedCementJob:1.1.0": [
         {
           "Path": "data.CementStages[].CementingFluid.CementAdditives[].AdditiveTypeID",
