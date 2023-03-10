@@ -16,7 +16,6 @@ Definition of a drilling rig.
 * Link to &rarr; [Generated Schema Rig.1.0.0.json](../../Generated/master-data/Rig.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource Rig.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//master-data/Rig.1.0.0.json)
 * Link to &rarr; [Example Record Rig.1.0.0.json](../../Examples/master-data/Rig.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
-* Link to worked examples in context &rarr; [Topic: Vertical References Usage](../../Examples/WorkedExamples/VerticalReferenceUsage/README.md)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

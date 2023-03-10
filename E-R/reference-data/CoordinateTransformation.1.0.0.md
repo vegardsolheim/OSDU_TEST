@@ -16,7 +16,6 @@ Used to describe a coordinate operation between two geodetic CRSs. The type is i
 * Link to &rarr; [Generated Schema CoordinateTransformation.1.0.0.json](../../Generated/reference-data/CoordinateTransformation.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource CoordinateTransformation.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//reference-data/CoordinateTransformation.1.0.0.json)
 * Link to &rarr; [Example Record CoordinateTransformation.1.0.0.json](../../Examples/reference-data/CoordinateTransformation.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
-* Link to worked examples in context &rarr; [Topic: Summary of Geomatics in OSDU Schemas](../../Examples/WorkedExamples/Geomatics/README.md)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
