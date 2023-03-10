@@ -1,4 +1,5 @@
 import argparse
+import json
 
 import wx
 import os
@@ -453,6 +454,26 @@ class OsduApp(wx.Frame):
         self.__populate_widget_function_lookup(m_widget, self.__create_missing_reference_value_workbooks,
                                                f'Function "{label}"\n{c_hlp}')
         functions_menu.AppendSeparator()
+        label = 'Report active entities (non-deprecated)'
+        c_hlp = 'Create a sorted list of group-type|IndividualType for all ' \
+                'schemas, which have not been superseded by higher versions.'
+        m_widget = functions_menu.Append(wx.ID_ANY, label, c_hlp)
+        self.__populate_widget_function_lookup(m_widget, self.__report_active_entities,
+                                               f'Function "{label}"\n{c_hlp}')
+
+        label = 'Report all superseded entities'
+        c_hlp = 'Create a list of kinds,' \
+                'which have been superseded.'
+        m_widget = functions_menu.Append(wx.ID_ANY, label, c_hlp)
+        self.__populate_widget_function_lookup(m_widget, self.__report_superseded_types,
+                                               f'Function "{label}"\n{c_hlp}')
+        label = 'Rework WorkedExample JSON using superseded entities'
+        c_hlp = 'Check all WorkedExample JSON files for kinds,' \
+                'which have been superseded. Replace with latest kind.'
+        m_widget = functions_menu.Append(wx.ID_ANY, label, c_hlp)
+        self.__populate_widget_function_lookup(m_widget, self.__rework_worked_examples_referring_to_superseded_types,
+                                               f'Function "{label}"\n{c_hlp}')
+        functions_menu.AppendSeparator()
         label = 'Create Bootstrap Resources'
         c_hlp = 'Create the Schema Service bootstrap resources in ./SchemaRegistrationResources/shared-schemas/osdu.'
         m_widget = functions_menu.Append(wx.ID_ANY, label, c_hlp)
@@ -791,6 +812,48 @@ class OsduApp(wx.Frame):
             Logger.log_error_or_warning('Warning: No missing reference-value workbooks found.')
         else:
             Logger.WIDGET.AppendText('\nCreated:\n{}\n'.format('\n'.join(generator.generated)))
+
+    @staticmethod
+    def __report_active_entities(mid):
+        EntityDependencies.reset()
+        EntityDependencies()
+        lns = ['']
+        for g_t in EntityDependencies.list_active_entities():
+            lns.append(f'{g_t.get(EntityDependencies.ENTITY_GROUP, "")}|{g_t.get(EntityDependencies.ENTITY_NAME, "")}')
+        lns.append('')
+        Logger.WIDGET.AppendText('\n'.join(lns))
+
+    @staticmethod
+    def __report_superseded_types(mid):
+        EntityDependencies.reset()
+        EntityDependencies()
+        lns = ['']
+        for kind in EntityDependencies.list_superseded_kinds():
+            lns.append(kind)
+        lns.append('')
+        Logger.WIDGET.AppendText('\n'.join(lns))
+
+    @staticmethod
+    def __rework_worked_examples_referring_to_superseded_types(mid):
+        EntityDependencies.reset()
+        EntityDependencies()
+        lns = ['']
+        kinds = EntityDependencies.list_superseded_kinds()
+        json_files = Utility.find_files(Constants.WORKED_EXAMPLES_FOLDER, Constants.SCHEMA_ROOT)
+        for path in json_files:
+            text = json.dumps(Utility.load_json(path))
+            for kind in kinds:
+                dep = EntityDependencies.dependency_by_kind(kind)
+                if kind in text:
+                    superseded_key = dep.get(Constants.SUPERSEDED_BY_LATEST, '')
+                    if superseded := EntityDependencies.ENTITY_DEPENDENCIES.get(superseded_key, {}).get(
+                            Constants.SYS_KIND):
+                        lns.append(f'{path}: refers to {kind}, replaced by {superseded}')
+                        text = text.replace(kind, superseded)
+                        Utility.save_json(json.loads(text), path)
+        lns.append('')
+        Logger.WIDGET.AppendText('\n'.join(lns))
+
 
     @staticmethod
     def __report_reference_value_problems(mid):

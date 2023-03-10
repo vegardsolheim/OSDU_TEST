@@ -46,7 +46,7 @@ class EntityDependencies(object):
     @staticmethod
     def group_type_for_entity_name(entity_name: str) -> Union[str, None]:
         if not EntityDependencies.ENTITY_DEPENDENCIES:
-            EntityDependencies.ENTITY_DEPENDENCIES = EntityDependencies()
+            EntityDependencies()
         return next(
             (
                 value.get(EntityDependencies.ENTITY_GROUP)
@@ -268,13 +268,46 @@ class EntityDependencies(object):
         return None
 
     @staticmethod
-    def entity_keys_given_files_name(path: str) -> Union[list[str]]:
+    def entity_keys_given_file_name(path: str) -> Union[list[str]]:
         base_name = os.path.splitext(os.path.basename(path))[0]
         if base_name in EntityDependencies.ENTITY_DEPENDENCIES:
             return [base_name]
         if candidates := [key for key in EntityDependencies.ENTITY_DEPENDENCIES.keys() if key.endswith(base_name)]:
             return candidates
         return []
+
+    @staticmethod
+    def list_active_entities() -> list[dict[str, str]]:
+        if not EntityDependencies.ENTITY_DEPENDENCIES:
+            EntityDependencies()
+        result = {}
+        for key, dep in EntityDependencies.ENTITY_DEPENDENCIES.items():
+            if '*' in key or dep.get(EntityDependencies.ENTITY_GROUP, '') in [Constants.ABSTRACT, Constants.MANIFEST,
+                                                                              Constants.DATA_COLLECTION]:
+                continue
+            if (Constants.SUPERSEDED_BY_LATEST in dep and dep.get(Constants.SUPERSEDED_BY_LATEST) == key) or \
+                    Constants.SUPERSEDED_BY_LATEST not in dep:
+                result[key] = {EntityDependencies.ENTITY_NAME: dep.get(EntityDependencies.ENTITY_NAME, ''),
+                               EntityDependencies.ENTITY_GROUP: dep.get(EntityDependencies.ENTITY_GROUP, '')}
+        actives = []
+        for key in sorted(result.keys(), key=str.casefold):
+            actives.append(result[key])
+        return actives
+
+    @staticmethod
+    def list_superseded_kinds() -> list[str]:
+        if not EntityDependencies.ENTITY_DEPENDENCIES:
+            EntityDependencies()
+        result = []
+        for key, dep in EntityDependencies.ENTITY_DEPENDENCIES.items():
+            if '*' in key or dep.get(EntityDependencies.ENTITY_GROUP, '') in [Constants.ABSTRACT, Constants.MANIFEST,
+                                                                              Constants.DATA_COLLECTION]:
+                continue
+            if Constants.SUPERSEDED_BY_LATEST in dep and dep.get(Constants.SUPERSEDED_BY_LATEST) != key:
+                result.append(dep.get(Constants.SYS_KIND, ''))
+        return result
+
+
 
 
 class DomainAssociation(object):
@@ -385,6 +418,7 @@ class DomainAssociation(object):
 
 
 if __name__ == '__main__':
-    xx = DomainAssociation()
-    print('\n\n\n')
-    print('\n'.join(sorted(xx.all_items, key=str.casefold)))
+    print(str(EntityDependencies.list_active_entities()))
+    # xx = DomainAssociation()
+    # print('\n\n\n')
+    # print('\n'.join(sorted(xx.all_items, key=str.casefold)))
