@@ -234,13 +234,7 @@ indicates usage in arrays.
 {
   "data": {
     "UsingKinds": {
-      "osdu:wks:master-data--OperationsReport:1.0.0": [
-        {
-          "Path": "data.BitRecord[].TypeBit",
-          "SearchModeID": "partition-id:reference-data--DiscoverabilityBySearch:None:"
-        }
-      ],
-      "osdu:wks:master-data--OperationsReport:1.1.0": [
+      "osdu:wks:master-data--OperationsReport:1.2.0": [
         {
           "Path": "data.BitRecord[].TypeBit",
           "SearchModeID": "partition-id:reference-data--DiscoverabilityBySearch:None:"
@@ -317,12 +311,6 @@ designated for upgrade are found.
 {
   "data": {
     "UsingKinds": {
-      "osdu:wks:master-data--PlannedCementJob:1.0.0": [
-        {
-          "Path": "data.CementStages[].CementingFluid.CementAdditives[].AdditiveTypeID",
-          "SearchModeID": "partition-id:reference-data--DiscoverabilityBySearch:None:"
-        }
-      ],
       "osdu:wks:master-data--PlannedCementJob:1.1.0": [
         {
           "Path": "data.CementStages[].CementingFluid.CementAdditives[].AdditiveTypeID",

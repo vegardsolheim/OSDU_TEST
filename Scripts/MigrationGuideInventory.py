@@ -84,7 +84,7 @@ class MigrationGuideInventory(object):
     @staticmethod
     def __kind_from_md_path(path: str, to_kind: str) -> Union[str, None]:
         kind_wo_version = MigrationGuideInventory.__kind_wo_version(to_kind)
-        if candidates := EntityDependencies.entity_keys_given_files_name(path):
+        if candidates := EntityDependencies.entity_keys_given_file_name(path):
             for candidate in candidates:
                 c_kind = EntityDependencies.ENTITY_DEPENDENCIES[candidate].get(Constants.SYS_KIND)
                 c_kind_wo_version = MigrationGuideInventory.__kind_wo_version(c_kind)

@@ -11,6 +11,8 @@
 
 ## "abstract" Schemas
 
+Total number of schemas in this group-type: 63
+
 * [AbstractAccessControlList.1.0.0](abstract/AbstractAccessControlList.1.0.0.md) &mdash; _The access control tags associated with this entity. This structure is included by the SystemProperties "acl", which is part of all OSDU records. Not extensible._
 * [AbstractActivityParameter.1.0.0](abstract/AbstractActivityParameter.1.0.0.md) &mdash; _General parameter value used in one instance of activity.[Without inheritance, combined specializations.]_
 * [AbstractActivityState.1.0.0](abstract/AbstractActivityState.1.0.0.md) &mdash; _One step/interval in an Activity's or ProjectActivity's state._
@@ -79,11 +81,15 @@
 
 ## "data-collection" Schemas
 
+Total number of schemas in this group-type: 1
+
 * [DataCollection.1.0.0](data-collection/DataCollection.1.0.0.md) &mdash; _Transient collection of object references used e.g. to exchange context between running applications. DataCollection is not intended to be persisted._
 
 [Back to TOC](#TOC)
 
 ## "dataset" Schemas
+
+Total number of schemas in this group-type: 17
 
 * [ConnectedSource.Generic.1.0.0](dataset/ConnectedSource.Generic.1.0.0.md) &mdash; _The dataset linked to a connected source._
 * [ETPDataspace.1.0.0](dataset/ETPDataspace.1.0.0.md) &mdash; _Describes the location and attributes of a Dataspace accessible through ETP (Energistics Transfer Protocol) APIs, for ETP 1.2 and above_
@@ -107,6 +113,8 @@
 
 ## "manifest" Schemas
 
+Total number of schemas in this group-type: 6
+
 * [GenericDataset.1.0.0](manifest/GenericDataset.1.0.0.md) &mdash; _An auto-generated placeholder schema representing dataset group-type records in data loading/ingestion/creation manifests. Do not use this kind for actual records._
 * [GenericMasterData.1.0.0](manifest/GenericMasterData.1.0.0.md) &mdash; _An auto-generated placeholder schema representing master-data group-type records in data loading/ingestion/creation manifests. Do not use this kind for actual records._
 * [GenericReferenceData.1.0.0](manifest/GenericReferenceData.1.0.0.md) &mdash; _An auto-generated placeholder schema representing reference-data group-type records in data loading/ingestion/creation manifests. Do not use this kind for actual records._
@@ -117,6 +125,8 @@
 [Back to TOC](#TOC)
 
 ## "master-data" Schemas
+
+Total number of schemas in this group-type: 50
 
 * [ActivityPlan.1.1.0](master-data/ActivityPlan.1.1.0.md) &mdash; _Information about a series of planned activities._
 * [ActivityTemplate.1.0.0](master-data/ActivityTemplate.1.0.0.md) &mdash; _Description of one type of activity, e.g., a work-step in a workflow._
@@ -172,6 +182,8 @@
 [Back to TOC](#TOC)
 
 ## "reference-data" Schemas
+
+Total number of schemas in this group-type: 280
 
 * [ActivityCode.1.0.1](reference-data/ActivityCode.1.0.1.md) &mdash; _A list of hierarchical Well Operations Reporting Codes. OSDU Data Definition delivered content is considered a default, which can be extended by operators. Extensions should avoid re-defining OSDU codes by applying namespace prefixes; populating the AttributionAuthority is also recommended._
 * [ActivityLevel.1.0.0](reference-data/ActivityLevel.1.0.0.md) &mdash; _Proposed reference values: L1, L2, L3, L4, L5, L6_
@@ -458,11 +470,15 @@
 
 ## "type" Schemas
 
+Total number of schemas in this group-type: 1
+
 * [Type.1.0.0](type/Type.1.0.0.md) &mdash; _The generic type entity._
 
 [Back to TOC](#TOC)
 
 ## "work-product-component" Schemas
+
+Total number of schemas in this group-type: 63
 
 * [Activity.1.1.0](work-product-component/Activity.1.1.0.md) &mdash; _Instance of a given activity_
 * [AquiferInterpretation.1.0.0](work-product-component/AquiferInterpretation.1.0.0.md) &mdash; _An interpretation of a RockVolumeFeature as water-bearing rocks_
@@ -532,15 +548,27 @@
 
 ## "work-product" Schemas
 
+Total number of schemas in this group-type: 1
+
 * [WorkProduct.1.0.0](work-product/WorkProduct.1.0.0.md) &mdash; _A collection of work product components such as might be produced by a business activity and which is delivered to the data platform for loading._
+
 # Other Reports
+
 ### Supported File Formats
+
+
 * [Table of `work-product-component` types with supported bulk file formats](work-product-component/README.md)
+
 ### Indexer Hints Summary
+
 * [Table of schemas with arrays of objects and hints for the indexer.](IndexerHintsReport.md)
+
 ### Summary of Virtual Properties
+
 * [Table of schemas and their selected default map location priority and default name.](VirtualPropertiesReport.md)
+
 ### Changes compared to Community Mirror Site
+
 * [Table of changes/additions of objects](ChangeReport.md)
 
 [Back to TOC](#TOC)
