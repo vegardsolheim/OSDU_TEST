@@ -13,7 +13,7 @@ A Stratigraphic Column is a collection of stratigraphic column ranks.
 ## Stratigraphic Column
 
 A [`StratigraphicColumn`](../../../../E-R/work-product-component/StratigraphicColumn.1.0.0.md) contains an ordered list 
-of [`StratigraphicColumnRankInterpretation`](../../../../E-R/work-product-component/StratigraphicColumnRankInterpretation.1.0.0.md).
+of [`StratigraphicColumnRankInterpretation`](../../../../E-R/work-product-component/StratigraphicColumnRankInterpretation.1.1.0.md).
 The first two ranks are chrono-stratigraphic Systems and Series, the last two are litho-stratigraphic Groups and 
 Formations.
 
@@ -191,7 +191,7 @@ associated with [HorizonInterpretation](../../../../E-R/work-product-component/H
 established.
 
 The relationship to a [StratigraphicColumn](../../../../E-R/work-product-component/StratigraphicColumn.1.0.0.md) or 
-[StratigraphicColumnRankInterpretation](../../../../E-R/work-product-component/StratigraphicColumnRankInterpretation.1.0.0.md) 
+[StratigraphicColumnRankInterpretation](../../../../E-R/work-product-component/StratigraphicColumnRankInterpretation.1.1.0.md) 
 may provide the stratigraphic order, which is of critical importance to understand absent stratigraphic units.
 
 ![](Illustrations/E-R-Stratigraphy-MarkerSet.png)
@@ -311,7 +311,7 @@ shown [&rarr; here](WellboreData/MarkerSet-Rank2.json).
 
 `WellboreIntervalSet` acts as a representation in the Earth Modelling sense. The set may refer to a 
 [StratigraphicColumn](../../../../E-R/work-product-component/StratigraphicColumn.1.0.0.md) or
-[StratigraphicColumnRankInterpretation](../../../../E-R/work-product-component/StratigraphicColumnRankInterpretation.1.0.0.md) 
+[StratigraphicColumnRankInterpretation](../../../../E-R/work-product-component/StratigraphicColumnRankInterpretation.1.1.0.md) 
 to state the stratigraphic organisation.
 
 Each interval structure in the `data.Intervals[]` may refer to 
