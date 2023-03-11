@@ -818,8 +818,10 @@ class OsduApp(wx.Frame):
         EntityDependencies.reset()
         EntityDependencies()
         lns = ['']
-        for g_t in EntityDependencies.list_active_entities():
-            lns.append(f'{g_t.get(EntityDependencies.ENTITY_GROUP, "")}|{g_t.get(EntityDependencies.ENTITY_NAME, "")}')
+        lns.extend(
+            f'{g_t.get(EntityDependencies.ENTITY_GROUP, "")}|{g_t.get(EntityDependencies.ENTITY_NAME, "")}'
+            for g_t in EntityDependencies.list_active_entities()
+        )
         lns.append('')
         Logger.WIDGET.AppendText('\n'.join(lns))
 
@@ -828,8 +830,7 @@ class OsduApp(wx.Frame):
         EntityDependencies.reset()
         EntityDependencies()
         lns = ['']
-        for kind in EntityDependencies.list_superseded_kinds():
-            lns.append(kind)
+        lns.extend(iter(EntityDependencies.list_superseded_kinds()))
         lns.append('')
         Logger.WIDGET.AppendText('\n'.join(lns))
 

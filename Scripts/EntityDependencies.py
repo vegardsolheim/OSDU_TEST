@@ -286,13 +286,10 @@ class EntityDependencies(object):
                                                                               Constants.DATA_COLLECTION]:
                 continue
             if (Constants.SUPERSEDED_BY_LATEST in dep and dep.get(Constants.SUPERSEDED_BY_LATEST) == key) or \
-                    Constants.SUPERSEDED_BY_LATEST not in dep:
+                        Constants.SUPERSEDED_BY_LATEST not in dep:
                 result[key] = {EntityDependencies.ENTITY_NAME: dep.get(EntityDependencies.ENTITY_NAME, ''),
                                EntityDependencies.ENTITY_GROUP: dep.get(EntityDependencies.ENTITY_GROUP, '')}
-        actives = []
-        for key in sorted(result.keys(), key=str.casefold):
-            actives.append(result[key])
-        return actives
+        return [result[key] for key in sorted(result.keys(), key=str.casefold)]
 
     @staticmethod
     def list_superseded_kinds() -> list[str]:
@@ -415,10 +412,3 @@ class DomainAssociation(object):
     def __get_name_without_version(self, name: str) -> str:
         key = '.'.join(name.split('.')[:-3]) if name.count('.') >= 3 else name
         return self.lut.get(key)
-
-
-if __name__ == '__main__':
-    print(str(EntityDependencies.list_active_entities()))
-    # xx = DomainAssociation()
-    # print('\n\n\n')
-    # print('\n'.join(sorted(xx.all_items, key=str.casefold)))
