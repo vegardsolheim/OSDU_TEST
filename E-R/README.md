@@ -185,7 +185,7 @@ Total number of schemas in this group-type: 50
 
 Total number of schemas in this group-type: 280
 
-* [ActivityCode.1.0.0](reference-data/ActivityCode.1.0.0.md) &mdash; _ActivityCode for Well Construction and Intervention (for L1), Construct well (for L2), Intervene well (for L2), …_
+* [ActivityCode.1.0.1](reference-data/ActivityCode.1.0.1.md) &mdash; _A list of hierarchical Well Operations Reporting Codes. OSDU Data Definition delivered content is considered a default, which can be extended by operators. Extensions should avoid re-defining OSDU codes by applying namespace prefixes; populating the AttributionAuthority is also recommended._
 * [ActivityLevel.1.0.0](reference-data/ActivityLevel.1.0.0.md) &mdash; _Proposed reference values: L1, L2, L3, L4, L5, L6_
 * [ActivityOutcome.1.0.0](reference-data/ActivityOutcome.1.0.0.md) &mdash; _Possible outcomes from a drilling activity_
 * [ActivityOutcomeDetail.1.0.0](reference-data/ActivityOutcomeDetail.1.0.0.md) &mdash; _Detailed outcomes from a drilling activity_
@@ -255,9 +255,9 @@ Total number of schemas in this group-type: 280
 * [FluidPhaseType.1.0.0](reference-data/FluidPhaseType.1.0.0.md) &mdash; _The fluid phase present in a geological unit's pore space. Examples: aquifer, gas cap, oil column, etc._
 * [FluidPropertyFacetName.1.0.0](reference-data/FluidPropertyFacetName.1.0.0.md) &mdash; _Reference list of facet names, includes items such as such as  Minimum, Maximum  and Average_
 * [FluidPropertyName.1.0.0](reference-data/FluidPropertyName.1.0.0.md) &mdash; _Fluid properties such as Ph, Pv, Yp, Oil/Water Ratio_
-* [FluidRheologicalModelType.1.0.0](reference-data/FluidRheologicalModelType.1.0.0.md) &mdash; _Mathematical model used in cement calculations_
+* [FluidRheologicalModelType.1.0.1](reference-data/FluidRheologicalModelType.1.0.1.md) &mdash; _Mathematical model used in cement calculations_
 * [FluidRole.1.0.0](reference-data/FluidRole.1.0.0.md) &mdash; _Purpose the fluid will play in the wellbore, such as Cement Displacement, Hole Cleaning, Sweep, Completion Fluid_
-* [FluidType.1.0.0](reference-data/FluidType.1.0.0.md) &mdash; _Type of drilling or completions fluid_
+* [FluidType.1.0.1](reference-data/FluidType.1.0.1.md) &mdash; _Type of drilling or completions fluid_
 * [FormationIntegrityPressureDataSource.1.0.0](reference-data/FormationIntegrityPressureDataSource.1.0.0.md) &mdash; _The data source location of the measured values acquired during a Formation Integrity Test._
 * [FormationIntegritySurfacePressureDataSource.1.0.0](reference-data/FormationIntegritySurfacePressureDataSource.1.0.0.md) &mdash; _The measurement source for Formation Integrity Surface Pressure readings._
 * [FormationIntegrityTestResult.1.0.0](reference-data/FormationIntegrityTestResult.1.0.0.md) &mdash; _The set of outcome types from a completed Formation Integrity Test._
@@ -274,7 +274,7 @@ Total number of schemas in this group-type: 280
 * [GrainSizeClassificationScheme.1.0.0](reference-data/GrainSizeClassificationScheme.1.0.0.md) &mdash; _GrainSizeClassificationScheme contains a table of particle size to GrainSizeClassification associations as well as optionally ASTM sieve numbers._
 * [HeaderKeyName.1.0.0](reference-data/HeaderKeyName.1.0.0.md) &mdash; _Reference data for header names of standard fields used in storage file formats, such as CDPX, INLINE in SEGY._
 * [IjkCellFace.1.0.0](reference-data/IjkCellFace.1.0.0.md) &mdash; _An enumeration of the face of a cell in an IJK grid._
-* [ImageLightingCondition.1.0.0](reference-data/ImageLightingCondition.1.0.0.md) &mdash; _The type of lighting conditions captured in the image._
+* [ImageLightingCondition.1.0.1](reference-data/ImageLightingCondition.1.0.1.md) &mdash; _The light used to illuminate a rock sample._
 * [IndexableElement.1.0.0](reference-data/IndexableElement.1.0.0.md) &mdash; _IndexableElement follows the RESQML pattern. IndexableElement is used to 1) contain geometry within a representation, 2) attach properties to a representation, 3) identify portions of a representation when expressing a representation identity, and 4) construct a sub-representation from an existing representation. Several specialized indexable elements, e.g., hinge node faces, have been included to add higher order geometry to a grid representation, and are not available for other purposes._
 * [InSARApplication.1.0.0](reference-data/InSARApplication.1.0.0.md) &mdash; _The primary business application of the InSAR data set_
 * [InSARFrequencyBand.1.0.0](reference-data/InSARFrequencyBand.1.0.0.md) &mdash; _The reference value type defining the frequency band of the radar used for the image acquisition_
@@ -333,7 +333,7 @@ Total number of schemas in this group-type: 280
 * [PetroleumSystemElementType.1.0.0](reference-data/PetroleumSystemElementType.1.0.0.md) &mdash; _Petroleum system risk element such as Reservoir, Source, Seal, Structure (geometry)._
 * [PillarShapeType.1.0.0](reference-data/PillarShapeType.1.0.0.md) &mdash; _An enumeration of the pillar shape type based on the RESQML model, i.e., vertical, straight, curved._
 * [PlayType.1.0.0](reference-data/PlayType.1.0.0.md) &mdash; _Play Type [Well Play Type] is the focus or area conducive to hydrocarbon discovery and includes the related activities for the development and production of the reservoir._
-* [PlugType.1.0.0](reference-data/PlugType.1.0.0.md) &mdash; _Purpose of Cement Plug such as wellbore abandonment, side-tracking or kick-off._
+* [PlugType.1.0.1](reference-data/PlugType.1.0.1.md) &mdash; _Purpose of Cement Plug such as wellbore abandonment, side-tracking or kick-off._
 * [PorosityMeasurementType.1.0.0](reference-data/PorosityMeasurementType.1.0.0.md) &mdash; _The kind of porosity measurement applied in, e.g., routine core analysis._
 * [PPFGContextType.1.0.0](reference-data/PPFGContextType.1.0.0.md) &mdash; _Reflects the context of the PPFG acquired data (may be Pre-Drill/Post-Drill...)_
 * [PPFGCurveFamily.1.0.0](reference-data/PPFGCurveFamily.1.0.0.md) &mdash; _The PPFG Curve Family reflects the 'Detailed' Geological Physical Quantity Measured - such Pore Pressure in Shale_
@@ -364,13 +364,13 @@ Total number of schemas in this group-type: 280
 * [ResourceLifecycleStatus.1.0.0](reference-data/ResourceLifecycleStatus.1.0.0.md) &mdash; _Used to describe the resource lifecycle statuses, where the resource is in the process to ingest and release it._
 * [ResourceSecurityClassification.1.0.0](reference-data/ResourceSecurityClassification.1.0.0.md) &mdash; _Used to describe the resource security classifications._
 * [RigType.1.0.0](reference-data/RigType.1.0.0.md) &mdash; _Types of Drilling Rigs. Possible reference values: Barge, Coiled Tubing, Floater, Jackup, Land, Platform, Semi_Submersible, Unknown_
-* [RiskCategory.1.0.0](reference-data/RiskCategory.1.0.0.md) &mdash; _Proposed reference values: hydraulics, mechanical, time related, wellbore stability, directional drilling, bit, equipment failure, completion, casing, other, HSE, unknown_
+* [RiskCategory.1.0.1](reference-data/RiskCategory.1.0.1.md) &mdash; _Proposed reference values: hydraulics, mechanical, time related, wellbore stability, directional drilling, bit, equipment failure, completion, casing, other, HSE, unknown_
 * [RiskConsequenceCategory.1.0.0](reference-data/RiskConsequenceCategory.1.0.0.md) &mdash; _Consequence category of the risk for possible effects on Asset, Business & Reputation, Environment, Health & Safety…_
 * [RiskConsequenceSubCategory.1.0.0](reference-data/RiskConsequenceSubCategory.1.0.0.md) &mdash; _References the consequence sub-category of the risk. Possible effects arising were a risk event to occur._
-* [RiskDiscipline.1.0.0](reference-data/RiskDiscipline.1.0.0.md) &mdash; _Organisational unit accountable for maintaining appropriate focus on a risk and its management and for appropriate consultation with stakeholders_
-* [RiskHierarchyLevel.1.0.0](reference-data/RiskHierarchyLevel.1.0.0.md) &mdash; _Area within organisation where risks will be most applicable, includes Well-level, Field-level, Region-level, Global-level_
+* [RiskDiscipline.1.0.1](reference-data/RiskDiscipline.1.0.1.md) &mdash; _Organisational unit accountable for maintaining appropriate focus on a risk and its management and for appropriate consultation with stakeholders_
+* [RiskHierarchyLevel.1.0.1](reference-data/RiskHierarchyLevel.1.0.1.md) &mdash; _Area within organisation where risks will be most applicable, includes Well-level, Field-level, Region-level, Global-level_
 * [RiskResponseStatus.1.0.0](reference-data/RiskResponseStatus.1.0.0.md) &mdash; _Describes the status of the action such as In progress, done, cancelled…_
-* [RiskSubCategory.1.0.0](reference-data/RiskSubCategory.1.0.0.md) &mdash; _The reference values for risk sub-categories following the WITSML standard._
+* [RiskSubCategory.1.0.1](reference-data/RiskSubCategory.1.0.1.md) &mdash; _The reference values for risk sub-categories following the WITSML standard._
 * [RiskType.1.0.0](reference-data/RiskType.1.0.0.md) &mdash; _Proposed reference values: risk, event, near miss, best practice, lessons learned, other, unknown_
 * [RockImageType.1.0.0](reference-data/RockImageType.1.0.0.md) &mdash; _The type of image taken of a rock sample. For example a photograph or CT image_
 * [RockSampleAnalysisType.1.0.0](reference-data/RockSampleAnalysisType.1.0.0.md) &mdash; _A reference value catalog containing the names of the nested analysis objects in the work-product-component--RockSampleAnalysis. Examples are RoutineCoreAnalysis, GrainSizeAnalysis. Using these values it will be possible to query for RockSampleAnalysis records containing a specific kind of analysis. This list is fixed and governed by OSDU._
@@ -619,17 +619,26 @@ Total number of schemas in this group-type: 1
 * [Wellbore.1.1.1](master-data/Wellbore.1.1.1.md) &mdash; _A hole in the ground extending from a point at the earth's surface to the maximum point of penetration._
 * [Wellbore.1.2.0](master-data/Wellbore.1.2.0.md) &mdash; _A hole in the ground extending from a point at the earth's surface to the maximum point of penetration._
 * [WellboreOpening.1.0.0](master-data/WellboreOpening.1.0.0.md) &mdash; _A measured depth range within a Wellbore that is constructed to put the Wellbore annulus in contact with one or more stratigraphic zones for the purpose of injection, production or service. WellboreOpening interval ranges are always stratigraphically aligned, regardless of type._
+* [ActivityCode.1.0.0](reference-data/ActivityCode.1.0.0.md) &mdash; _ActivityCode for Well Construction and Intervention (for L1), Construct well (for L2), Intervene well (for L2), …_
 * [AdditiveType.1.0.0](reference-data/AdditiveType.1.0.0.md) &mdash; _Items added to cement slurry or cement spacers, washes and fluids_
 * [BitType.1.0.0](reference-data/BitType.1.0.0.md) &mdash; _The IADC list of Bit Types_
 * [ConventionalCoreType.1.0.0](reference-data/ConventionalCoreType.1.0.0.md) &mdash; _A reference value type for Conventional Cores._
 * [CoordinateReferenceSystem.1.0.0](reference-data/CoordinateReferenceSystem.1.0.0.md) &mdash; _Used to describe any kind of coordinate reference system. The type is identified by CoordinateReferenceSystemType (used by the system) and Kind facing the end-user. The Code is according to OSDU standard a string, the EPSG standard number is available via the CodeAsNumber property. Description carries EPSG's Remark. AttributionAuthority carries EPSG's DataSource. AliasNames carry the EPSG Alias contents._
 * [CoordinateTransformation.1.0.0](reference-data/CoordinateTransformation.1.0.0.md) &mdash; _Used to describe a coordinate operation between two geodetic CRSs. The type is identified by CoordinateTransformationType (used by the system) and Kind facing the end-user. The Code is according to OSDU standard a string, the EPSG standard number is available via the CodeAsNumber property. Description carries EPSG's Remark. AttributionAuthority carries EPSG's DataSource. AliasNames carry the EPSG Alias contents._
 * [CorePreservationType.1.0.0](reference-data/CorePreservationType.1.0.0.md) &mdash; _The core preservation classification type, such as Wax-sealed, Resin-coated, Cling-wrap, etc._
+* [FluidRheologicalModelType.1.0.0](reference-data/FluidRheologicalModelType.1.0.0.md) &mdash; _Mathematical model used in cement calculations_
+* [FluidType.1.0.0](reference-data/FluidType.1.0.0.md) &mdash; _Type of drilling or completions fluid_
+* [ImageLightingCondition.1.0.0](reference-data/ImageLightingCondition.1.0.0.md) &mdash; _The type of lighting conditions captured in the image._
 * [LogCurveFamily.1.0.0](reference-data/LogCurveFamily.1.0.0.md) &mdash; _LogCurveFamily is the detailed Geological Physical Quantity Measured - such as neutron porosity_
 * [LogCurveType.1.0.0](reference-data/LogCurveType.1.0.0.md) &mdash; _LogCurveType is the standard mnemonic chosen by the company - OSDU provides an initial list_
 * [MarkerType.1.0.0](reference-data/MarkerType.1.0.0.md) &mdash; _Used to describe the type of markers._
+* [PlugType.1.0.0](reference-data/PlugType.1.0.0.md) &mdash; _Purpose of Cement Plug such as wellbore abandonment, side-tracking or kick-off._
 * [QualityDataRule.1.0.0](reference-data/QualityDataRule.1.0.0.md) &mdash; _Generic reference object quality rule_
 * [QualityDataRuleSet.1.0.0](reference-data/QualityDataRuleSet.1.0.0.md) &mdash; _A set of data quality rules to assess a specific aspect in the trustworthiness of data._
+* [RiskCategory.1.0.0](reference-data/RiskCategory.1.0.0.md) &mdash; _Proposed reference values: hydraulics, mechanical, time related, wellbore stability, directional drilling, bit, equipment failure, completion, casing, other, HSE, unknown_
+* [RiskDiscipline.1.0.0](reference-data/RiskDiscipline.1.0.0.md) &mdash; _Organisational unit accountable for maintaining appropriate focus on a risk and its management and for appropriate consultation with stakeholders_
+* [RiskHierarchyLevel.1.0.0](reference-data/RiskHierarchyLevel.1.0.0.md) &mdash; _Area within organisation where risks will be most applicable, includes Well-level, Field-level, Region-level, Global-level_
+* [RiskSubCategory.1.0.0](reference-data/RiskSubCategory.1.0.0.md) &mdash; _The reference values for risk sub-categories following the WITSML standard._
 * [SeismicEnergySourceType.1.0.0](reference-data/SeismicEnergySourceType.1.0.0.md) &mdash; _Seismic energy source, such as Airgun, Vibroseis,  Dynamite, Watergun._
 * [SeismicFaultType.1.0.0](reference-data/SeismicFaultType.1.0.0.md) &mdash; _Geological type of fault geometry, such as Thrust (thr), Reverse (rev), Normal(norm), Strike-slip._
 * [SeismicGeometryType.1.0.0](reference-data/SeismicGeometryType.1.0.0.md) &mdash; _Standard values for the general geometrical layout of the seismic acquisition survey.  This is an hierarchical value.  The top value is like 2D, 3D, 4D, Borehole, Passive.  The second value is like NATS, WATS, Brick, Crosswell._
