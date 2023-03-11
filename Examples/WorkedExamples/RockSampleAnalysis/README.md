@@ -1259,7 +1259,7 @@ Note, that the Cuttings 2420-2425 interval, Set D went into storage in Carlisle,
 ## Rock Sample Analyses
 
 The schema documentation for RockSampleAnalysis can be found
-[here](../../../E-R/work-product-component/RockSampleAnalysis.1.1.0.md). A rock sample analysis record captures an
+[here](../../../E-R/work-product-component/RockSampleAnalysis.1.2.0.md). A rock sample analysis record captures an
 experiment made on a particular [RockSample](../../../E-R/master-data/RockSample.1.0.0.md). The analysis record
 **_refers_** to a sample (but it is an optional relationship).
 

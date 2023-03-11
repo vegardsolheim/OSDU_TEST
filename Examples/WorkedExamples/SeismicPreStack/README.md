@@ -163,7 +163,7 @@ arrays:
 
 ### Schema
 
-The [SeismicTraceData](../../../E-R/work-product-component/SeismicTraceData.1.3.0.md)
+The [SeismicTraceData](../../../E-R/work-product-component/SeismicTraceData.1.4.0.md)
 has added attributes for use with pre-stack. The `GatherTypeID` and `SortOrderID` are specific to pre-stack.
 
 Three arrays have been added to accommodate pre-stack interpretation. These are StackingAngleRanges,

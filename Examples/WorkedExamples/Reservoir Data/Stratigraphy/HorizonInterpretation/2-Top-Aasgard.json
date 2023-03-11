@@ -1,6 +1,6 @@
 {
   "id": "partition-id:work-product-component--HorizonInterpretation:Top-Asgard-",
-  "kind": "osdu:wks:work-product-component--HorizonInterpretation:1.0.0",
+  "kind": "osdu:wks:work-product-component--HorizonInterpretation:1.1.0",
   "version": 1608119544929332,
   "acl": {
     "owners": [
@@ -29,8 +29,8 @@
   "meta": [],
   "data": {
     "IsDiscoverable": true,
-    "Name": "Top Åsgard",
-    "Description": "Top Åsgard boundary surface interpretation.",
+    "Name": "Top \u00c5sgard",
+    "Description": "Top \u00c5sgard boundary surface interpretation.",
     "CreationDateTime": "2020-02-13T09:13:15.55Z",
     "GeoContexts": [
       {
@@ -41,7 +41,7 @@
     "OlderPossibleAge": 119.0,
     "YoungerPossibleAge": 119.0,
     "FeatureID": "partition-id:work-product-component--LocalBoundaryFeature:Tope-Aasgard-:",
-    "FeatureName": "Top Åsgard",
+    "FeatureName": "Top \u00c5sgard",
     "isConformableAbove": true,
     "isConformableBelow": true,
     "StratigraphicRoleTypeID": "partition-id:reference-data--StratigraphicRoleType:Lithostratigraphic:",

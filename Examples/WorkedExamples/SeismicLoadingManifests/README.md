@@ -1053,7 +1053,7 @@ Outcome (WorkProduct instance is omitted):
 
 Here the schemas involved in this exercise:
 * [Manifest](../../../E-R/manifest/Manifest.1.0.0.md)
-* [SeismicTraceData](../../../E-R/work-product-component/SeismicTraceData.1.3.0.md)
+* [SeismicTraceData](../../../E-R/work-product-component/SeismicTraceData.1.4.0.md)
 * [FileCollection.SEGY](../../../E-R/dataset/FileCollection.SEGY.1.0.0.md)
 * [FileCollection.Bluware.OVDS](../../../E-R/dataset/FileCollection.Bluware.OpenVDS.1.0.0.md)
 * [FileCollection.Slb.OpenZGY](../../../E-R/dataset/FileCollection.Slb.OpenZGY.1.0.0.md)

@@ -1,6 +1,6 @@
 {
   "id": "namespace:work-product-component--DataQuality:DataQuality2",
-  "kind": "osdu:wks:work-product-component--DataQuality:1.1.0",
+  "kind": "osdu:wks:work-product-component--DataQuality:1.2.0",
   "version": 1562066009929332,
   "acl": {
     "owners": [
@@ -57,28 +57,28 @@
       ],
       "DataRules": [
         {
-            "DataRuleID": "namespace:reference-data--QualityDataRule:CompletenessRule1:",
-            "DataRuleRunStatus": true
+          "DataRuleID": "namespace:reference-data--QualityDataRule:CompletenessRule1:",
+          "DataRuleRunStatus": true
         },
         {
-            "DataRuleID": "namespace:reference-data--QualityDataRule:CompletenessRule2:",
-            "DataRuleRunStatus": true
+          "DataRuleID": "namespace:reference-data--QualityDataRule:CompletenessRule2:",
+          "DataRuleRunStatus": true
         },
         {
-            "DataRuleID": "namespace:reference-data--QualityDataRule:ValidityRule1:",
-            "DataRuleRunStatus": true
+          "DataRuleID": "namespace:reference-data--QualityDataRule:ValidityRule1:",
+          "DataRuleRunStatus": true
         },
         {
-            "DataRuleID": "namespace:reference-data--QualityDataRule:ValidityRule2:",
-            "DataRuleRunStatus": false
+          "DataRuleID": "namespace:reference-data--QualityDataRule:ValidityRule2:",
+          "DataRuleRunStatus": false
         },
         {
-            "DataRuleID": "namespace:reference-data--QualityDataRule:CompletenessRule3:",
-            "DataRuleRunStatus": true
+          "DataRuleID": "namespace:reference-data--QualityDataRule:CompletenessRule3:",
+          "DataRuleRunStatus": true
         },
         {
-            "DataRuleID": "namespace:reference-data--QualityDataRule:UniquenessRule1:",
-            "DataRuleRunStatus": false
+          "DataRuleID": "namespace:reference-data--QualityDataRule:UniquenessRule1:",
+          "DataRuleRunStatus": false
         }
       ]
     },
