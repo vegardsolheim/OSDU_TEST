@@ -14883,6 +14883,13 @@
         "targetEntity": "AbstractReferenceType.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "RiskCategoryID",
+        "targetEntity": "RiskCategory",
+        "targetGroup": "reference-data",
+        "type": "relation"
       }
     ],
     "superseded_by_latest": "reference-data--RiskSubCategory.1.0.1"
