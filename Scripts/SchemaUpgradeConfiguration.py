@@ -25,12 +25,19 @@ class VersionComparator(object):
         self.__versioned_entity = versioned_entity
 
     def __lt__(self, other) -> bool:
-        return SemanticVersionComparison.compare(self.__versioned_entity, other) < 0 if isinstance(other, str) \
-            else False
+        if isinstance(other, VersionComparator):
+            return SemanticVersionComparison.compare(self.__versioned_entity, other.__versioned_entity) < 0
+        return False
+
+    def __gt__(self, other) -> bool:
+        if isinstance(other, VersionComparator):
+            return SemanticVersionComparison.compare(self.__versioned_entity, other.__versioned_entity) > 0
+        return False
 
     def __eq__(self, other):
-        return SemanticVersionComparison.compare(self.__versioned_entity, other) == 0 if isinstance(other, str) \
-            else False
+        if isinstance(other, VersionComparator):
+            return SemanticVersionComparison.compare(self.__versioned_entity, other.__versioned_entity) == 0
+        return False
 
 
 class JoltConfiguration(object):
@@ -465,7 +472,6 @@ class CreateReferenceValueUpgradeResources(object):
         self.__wb_path = self.__workbook_path()
         path = SchemaUpgradeConfiguration.REF_USAGE_FILE
         self.__usage = Utility.load_json(path)
-        Logger.log_error_or_warning(f'Evaluating regeneration of {self.__WORKBOOK}...')
         if os.path.isfile(self.__wb_path):
             self.__wb = openpyxl.load_workbook(filename=self.__wb_path, data_only=True)
             if self.__read_header():
@@ -598,7 +604,7 @@ class CreateReferenceValueUpgradeResources(object):
         return is_complex, other_kinds
 
 
-if __name__ == '__main__':
-    #  SchemaUpgradeConfiguration().save()
-    #  ReferenceValueUsage(SchemaUpgradeConfiguration.REF_USAGE_FILE)
-    SchemaUpgradeReferenceCatalog()
+# if __name__ == '__main__':
+    # SchemaUpgradeConfiguration().save()
+    # ReferenceValueUsage(SchemaUpgradeConfiguration.REF_USAGE_FILE)
+    # SchemaUpgradeReferenceCatalog()
