@@ -59,7 +59,7 @@ the [migration guide for SeismicAcquisitionSurvey](../../../Guides/MigrationGuid
 ### Manifest
 
 The Volve acquisition survey manifest shows use of the source and receiver
-arrays: 
+arrays:
 
 <details>
 
@@ -163,7 +163,7 @@ arrays:
 
 ### Schema
 
-The [`osdu:wks:work-product-component--SeismicTraceData:1.1.0`](../../../E-R/work-product-component/SeismicTraceData.1.1.0.md)
+The [SeismicTraceData](../../../E-R/work-product-component/SeismicTraceData.1.3.0.md)
 has added attributes for use with pre-stack. The `GatherTypeID` and `SortOrderID` are specific to pre-stack.
 
 Three arrays have been added to accommodate pre-stack interpretation. These are StackingAngleRanges,
@@ -212,7 +212,7 @@ manifest also includes a reference to the processing project, and includes the p
 
 The manifest for the stacked and migrated volume includes
 a [StackingType](../../../E-R/reference-data/SeismicStackingType.1.0.0.md)
-and a [MigrationType](../../../E-R/reference-data/SeismicMigrationType.1.0.0.md). The processing parameters include
+and a [MigrationType](../../../E-R/reference-data/SeismicMigrationType.1.0.1.md). The processing parameters include
 additional steps which include Tau-P filtering, pre-stack depth migration, and then conversion to time.
 [stacked_migrated.json](manifests/stacked_migrated.json)
 
@@ -1069,7 +1069,7 @@ gathers is [here](manifests/ST0202R08_PZ_PrSDM_CIP_gathers_in_PP_Time.header.txt
 
 ## Schema Usage Guide
 
-A more general explanation of the OSDU seismic entities is provided in the 
-[Schema Usage Guide Chapter _Seismic Projects and Related Data_](../../../Guides/Chapters/09-SeismicProjectsAndRelatedData.md). 
+A more general explanation of the OSDU seismic entities is provided in the
+[Schema Usage Guide Chapter _Seismic Projects and Related Data_](../../../Guides/Chapters/09-SeismicProjectsAndRelatedData.md).
 
 [Back to TOC](#TOC)

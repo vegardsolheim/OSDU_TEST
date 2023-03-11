@@ -10,6 +10,8 @@ The type of lighting conditions captured in the image.
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: LOCAL
+* **Superseded by** &rarr; [`osdu:wks:reference-data--ImageLightingCondition:1.0.1`](ImageLightingCondition.1.0.1.md)
+* **Migration Guide (M17)** [`osdu:wks:reference-data--ImageLightingCondition:1.0.0` &rarr; `osdu:wks:reference-data--ImageLightingCondition:1.0.1`](../../Guides/MigrationGuides/M17/ImageLightingCondition.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-ImageLightingCondition.1.0.0.xlsx](../../Proposals/reference-data/schema-ImageLightingCondition.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema ImageLightingCondition.1.0.0.json](../../Authoring/reference-data/ImageLightingCondition.1.0.0.json)
 * Link to &rarr; [Generated Schema ImageLightingCondition.1.0.0.json](../../Generated/reference-data/ImageLightingCondition.1.0.0.json)
@@ -126,18 +128,20 @@ The type of lighting conditions captured in the image.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for ImageLightingCondition.1.0.0
+# Reference Values for ImageLightingCondition.1.0.1
 
+* **Note:** The example records refer to a newer schema version ImageLightingCondition.1.0.1.
 * Status: Published
-* Governance: LOCAL
-* The table below shows all 3 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [ImageLightingCondition](../../ReferenceValues/Manifests/reference-data/LOCAL/ImageLightingCondition.1.0.0.json).
+* Governance: OPEN
+* The table below shows all 4 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [ImageLightingCondition](../../ReferenceValues/Manifests/reference-data/OPEN/ImageLightingCondition.1.0.1.json).
 
-|`id` with prefix `namespace:reference-data--ImageLightingCondition:`|Code|Name|Alias|Description|NameAlias|ID|AttributionAuthority|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|Natural|Natural|Natural|-|Image collected in natural light.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Natural"<br>&nbsp;&nbsp;}<br>]|Natural|OSDU|Workbook Published/ImageLightingCondition.1.0.0.xlsx; commit SHA 192570de.|2023-01-27T11:34:12+00:00|
-|Ultraviolet|Ultraviolet|Ultraviolet|-|Image collected in Ultraviolet light, of wavelengths between 10 -400 nm.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"UV"<br>&nbsp;&nbsp;}<br>]|Ultraviolet|OSDU|Workbook Published/ImageLightingCondition.1.0.0.xlsx; commit SHA 192570de.|2023-01-27T11:34:12+00:00|
-|White|White|White|-|Image collected in artificial white light.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"White"<br>&nbsp;&nbsp;}<br>]|White|OSDU|Workbook Published/ImageLightingCondition.1.0.0.xlsx; commit SHA 192570de.|2023-01-27T11:34:12+00:00|
+|`id` with prefix `namespace:reference-data--ImageLightingCondition:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|AttributionPublication|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|CrossPolar|CrossPolar|Cross-polar|-|A process wherein two polarisers with perpendicular orientation to one another are used on the incident and reflected lights.|PPDM Members|Workbook ReferenceValues/Published/ImageLightingCondition.1.0.1.xlsx; commit SHA 5934185f.|2023-03-09T09:47:25+00:00|https://pubmed.ncbi.nlm.nih.gov/29318893/#:~:text=Cross%2Dpolarisation%2C%20with%20regard%20to,are%20otherwise%20invisible%20become%20apparent.|
+|Natural|Natural|Natural|-|Image collected in natural light.|OSDU|Workbook ReferenceValues/Published/ImageLightingCondition.1.0.1.xlsx; commit SHA 5934185f.|2023-03-09T09:47:25+00:00|-|
+|UltraViolet|UltraViolet|Ultraviolet|-|Image collected in ultraviolet light, of wavelengths from 10 to 400 nm.|OSDU|Workbook ReferenceValues/Published/ImageLightingCondition.1.0.1.xlsx; commit SHA 5934185f.|2023-03-09T09:47:25+00:00|-|
+|White|White|White|-|Image collected in artificial white light.|OSDU|Workbook ReferenceValues/Published/ImageLightingCondition.1.0.1.xlsx; commit SHA 5934185f.|2023-03-09T09:47:25+00:00|-|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

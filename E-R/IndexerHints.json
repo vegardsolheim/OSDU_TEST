@@ -908,6 +908,9 @@
   "osdu:wks:reference-data--ActivityCode:1.0.0": {
     "data.NameAlias[]": "nested"
   },
+  "osdu:wks:reference-data--ActivityCode:1.0.1": {
+    "data.NameAlias[]": "nested"
+  },
   "osdu:wks:reference-data--ActivityLevel:1.0.0": {
     "data.NameAlias[]": "nested"
   },
@@ -1147,10 +1150,16 @@
   "osdu:wks:reference-data--FluidRheologicalModelType:1.0.0": {
     "data.NameAlias[]": "nested"
   },
+  "osdu:wks:reference-data--FluidRheologicalModelType:1.0.1": {
+    "data.NameAlias[]": "nested"
+  },
   "osdu:wks:reference-data--FluidRole:1.0.0": {
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--FluidType:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--FluidType:1.0.1": {
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--FormationIntegrityPressureDataSource:1.0.0": {
@@ -1202,6 +1211,9 @@
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--ImageLightingCondition:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--ImageLightingCondition:1.0.1": {
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--InSARApplication:1.0.0": {
@@ -1414,6 +1426,9 @@
   "osdu:wks:reference-data--PlugType:1.0.0": {
     "data.NameAlias[]": "nested"
   },
+  "osdu:wks:reference-data--PlugType:1.0.1": {
+    "data.NameAlias[]": "nested"
+  },
   "osdu:wks:reference-data--PorosityMeasurementType:1.0.0": {
     "data.NameAlias[]": "nested"
   },
@@ -1490,6 +1505,9 @@
   "osdu:wks:reference-data--RiskCategory:1.0.0": {
     "data.NameAlias[]": "nested"
   },
+  "osdu:wks:reference-data--RiskCategory:1.0.1": {
+    "data.NameAlias[]": "nested"
+  },
   "osdu:wks:reference-data--RiskConsequenceCategory:1.0.0": {
     "data.NameAlias[]": "nested"
   },
@@ -1499,13 +1517,22 @@
   "osdu:wks:reference-data--RiskDiscipline:1.0.0": {
     "data.NameAlias[]": "nested"
   },
+  "osdu:wks:reference-data--RiskDiscipline:1.0.1": {
+    "data.NameAlias[]": "nested"
+  },
   "osdu:wks:reference-data--RiskHierarchyLevel:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--RiskHierarchyLevel:1.0.1": {
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--RiskResponseStatus:1.0.0": {
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--RiskSubCategory:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--RiskSubCategory:1.0.1": {
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--RiskType:1.0.0": {

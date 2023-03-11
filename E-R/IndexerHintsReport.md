@@ -714,6 +714,7 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |Kind|Cumulative Name|Indexer Hint|Comment|
 |----|----|----|----|
 |&rarr; [osdu:wks:reference-data--ActivityCode:1.0.0](reference-data/ActivityCode.1.0.0.md)|data.NameAlias[]|nested|-|
+|&rarr; [osdu:wks:reference-data--ActivityCode:1.0.1](reference-data/ActivityCode.1.0.1.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--ActivityLevel:1.0.0](reference-data/ActivityLevel.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--ActivityOutcome:1.0.0](reference-data/ActivityOutcome.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--ActivityOutcomeDetail:1.0.0](reference-data/ActivityOutcomeDetail.1.0.0.md)|data.NameAlias[]|nested|-|
@@ -801,8 +802,10 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:reference-data--FluidPropertyFacetName:1.0.0](reference-data/FluidPropertyFacetName.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--FluidPropertyName:1.0.0](reference-data/FluidPropertyName.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--FluidRheologicalModelType:1.0.0](reference-data/FluidRheologicalModelType.1.0.0.md)|data.NameAlias[]|nested|-|
+|&rarr; [osdu:wks:reference-data--FluidRheologicalModelType:1.0.1](reference-data/FluidRheologicalModelType.1.0.1.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--FluidRole:1.0.0](reference-data/FluidRole.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--FluidType:1.0.0](reference-data/FluidType.1.0.0.md)|data.NameAlias[]|nested|-|
+|&rarr; [osdu:wks:reference-data--FluidType:1.0.1](reference-data/FluidType.1.0.1.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--FormationIntegrityPressureDataSource:1.0.0](reference-data/FormationIntegrityPressureDataSource.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--FormationIntegritySurfacePressureDataSource:1.0.0](reference-data/FormationIntegritySurfacePressureDataSource.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--FormationIntegrityTestResult:1.0.0](reference-data/FormationIntegrityTestResult.1.0.0.md)|data.NameAlias[]|nested|-|
@@ -820,6 +823,7 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:reference-data--HeaderKeyName:1.0.0](reference-data/HeaderKeyName.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--IjkCellFace:1.0.0](reference-data/IjkCellFace.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--ImageLightingCondition:1.0.0](reference-data/ImageLightingCondition.1.0.0.md)|data.NameAlias[]|nested|-|
+|&rarr; [osdu:wks:reference-data--ImageLightingCondition:1.0.1](reference-data/ImageLightingCondition.1.0.1.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--IndexableElement:1.0.0](reference-data/IndexableElement.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--InSARApplication:1.0.0](reference-data/InSARApplication.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--InSARFrequencyBand:1.0.0](reference-data/InSARFrequencyBand.1.0.0.md)|data.NameAlias[]|nested|-|
@@ -882,6 +886,7 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:reference-data--PillarShapeType:1.0.0](reference-data/PillarShapeType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--PlayType:1.0.0](reference-data/PlayType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--PlugType:1.0.0](reference-data/PlugType.1.0.0.md)|data.NameAlias[]|nested|-|
+|&rarr; [osdu:wks:reference-data--PlugType:1.0.1](reference-data/PlugType.1.0.1.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--PorosityMeasurementType:1.0.0](reference-data/PorosityMeasurementType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--PPFGContextType:1.0.0](reference-data/PPFGContextType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--PPFGCurveFamily:1.0.0](reference-data/PPFGCurveFamily.1.0.0.md)|data.NameAlias[]|nested|-|
@@ -916,12 +921,16 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:reference-data--ResourceSecurityClassification:1.0.0](reference-data/ResourceSecurityClassification.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--RigType:1.0.0](reference-data/RigType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--RiskCategory:1.0.0](reference-data/RiskCategory.1.0.0.md)|data.NameAlias[]|nested|-|
+|&rarr; [osdu:wks:reference-data--RiskCategory:1.0.1](reference-data/RiskCategory.1.0.1.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--RiskConsequenceCategory:1.0.0](reference-data/RiskConsequenceCategory.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--RiskConsequenceSubCategory:1.0.0](reference-data/RiskConsequenceSubCategory.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--RiskDiscipline:1.0.0](reference-data/RiskDiscipline.1.0.0.md)|data.NameAlias[]|nested|-|
+|&rarr; [osdu:wks:reference-data--RiskDiscipline:1.0.1](reference-data/RiskDiscipline.1.0.1.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--RiskHierarchyLevel:1.0.0](reference-data/RiskHierarchyLevel.1.0.0.md)|data.NameAlias[]|nested|-|
+|&rarr; [osdu:wks:reference-data--RiskHierarchyLevel:1.0.1](reference-data/RiskHierarchyLevel.1.0.1.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--RiskResponseStatus:1.0.0](reference-data/RiskResponseStatus.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--RiskSubCategory:1.0.0](reference-data/RiskSubCategory.1.0.0.md)|data.NameAlias[]|nested|-|
+|&rarr; [osdu:wks:reference-data--RiskSubCategory:1.0.1](reference-data/RiskSubCategory.1.0.1.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--RiskType:1.0.0](reference-data/RiskType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--RockImageType:1.0.0](reference-data/RockImageType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--RockSampleAnalysisType:1.0.0](reference-data/RockSampleAnalysisType.1.0.0.md)|data.NameAlias[]|nested|-|

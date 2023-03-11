@@ -1,4 +1,4 @@
-<a name="TOC"></a> 
+<a name="TOC"></a>
 
 [[_TOC_]]
 
@@ -9,13 +9,13 @@
 The use case is the following:
 
 1. A SEG-Y revision 0 bulk file is uploaded to the cloud.
-2. Optional: 
+2. Optional:
    1. The SEG-Y file is analysed against a number of predefined templates collected in
       the `osdu:wks:reference-data--SEGY-HeaderMappingTemplate:1.0.0` [catalog](../../../E-R/reference-data/SEGY-HeaderMappingTemplate.1.0.0.md).
    2. A particular instance was found to be delivering the best result, the instance is presented as [example record](Examples/Records/reference-data/SEGY-HeaderTemplate.json).
    3. The actual values can then be copied, either unchanged or adjusted, into the [dataset--FileCollection.SEGY](Examples/Records/seismic/seismic-segy-file.json).
 3. A [manifest](Examples/Manifests/seismic-manifest.json) is prepared. This manifest conforms to the manifest schema as
-   defined and documented 
+   defined and documented
    [Manifest:1.0.0](../../../E-R/manifest/Manifest.1.0.0.md).
 3. The manifest is passed as payload to the ingestion service (API to be defined), the body of the POST message is
    likely to refer to the manifest schema, which is flexible enough to carry any type of metadata record bound for
@@ -30,7 +30,7 @@ The use case is the following:
       1. Determine whether a specific workflow has been registered with the `kind`.
           * if yes, invoke the workflow with the item in context
           * else, invoke a default workflow, which simply sends the item to the Storage Service.
-   
+
 5. Assume there is a workflow registered for the combination `osdu:wks:work-product-component.SeismicTraceData:1.0.0`
    and `osdu:wks:dataset--.FileCollection.SEGY:1.0.0`. Then this workflow
     1. Creates the `FileCollection.SEGY` dataset metadata records in Storage.
@@ -56,7 +56,7 @@ Parsing SEG-Y revision 0 can be ambiguous, in particular for 3D datasets. Over t
 evolved until SEG-Y revision 1 and higher introduced a firm standard.
 
 In such cases it is efficient to create a "library" of SEG-Y header mappings. The mappings are represented by individual
-mappings persisted as `reference-data--SEGY-HeaderMappingTemplate`. 
+mappings persisted as `reference-data--SEGY-HeaderMappingTemplate`.
 
 <details>
 
@@ -876,7 +876,7 @@ Outcome (WorkProduct instance is omitted):
 }
 ```
 
-</details>   
+</details>
 
 <details>
 
@@ -987,7 +987,7 @@ Outcome (WorkProduct instance is omitted):
 }
 ```
 
-</details>   
+</details>
 
 <details>
 
@@ -1047,20 +1047,20 @@ Outcome (WorkProduct instance is omitted):
 }
 ```
 
-</details>   
+</details>
 
 ## Schemas
 
 Here the schemas involved in this exercise:
 * [Manifest](../../../E-R/manifest/Manifest.1.0.0.md)
-* [SeismicTraceData](../../../E-R/work-product-component/SeismicTraceData.1.1.0.md)
+* [SeismicTraceData](../../../E-R/work-product-component/SeismicTraceData.1.3.0.md)
 * [FileCollection.SEGY](../../../E-R/dataset/FileCollection.SEGY.1.0.0.md)
 * [FileCollection.Bluware.OVDS](../../../E-R/dataset/FileCollection.Bluware.OpenVDS.1.0.0.md)
 * [FileCollection.Slb.OpenZGY](../../../E-R/dataset/FileCollection.Slb.OpenZGY.1.0.0.md)
 
 ## Schema Usage Guide
 
-A more general explanation of the OSDU seismic entities is provided in the 
-[Schema Usage Guide Chapter _Seismic Projects and Related Data_](../../../Guides/Chapters/09-SeismicProjectsAndRelatedData.md). 
+A more general explanation of the OSDU seismic entities is provided in the
+[Schema Usage Guide Chapter _Seismic Projects and Related Data_](../../../Guides/Chapters/09-SeismicProjectsAndRelatedData.md).
 
 [Back to TOC](#TOC)

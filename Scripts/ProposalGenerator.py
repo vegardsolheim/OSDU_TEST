@@ -224,6 +224,8 @@ class ProposalGenerator(object):
         if 'enum' in prp:
             result[Pgc.REC_EXA] = f"{Constants.ENUM}:{'|'.join(prp.get(Constants.ENUM, []))}"
         result[Pgc.REC_ACT] = OsduProposalTemplate.NO_CHANGE  # this is default
+        if not self.update:
+            result[Pgc.REC_STS] = OsduProposalTemplate.ACCEPTED  # new version should use Accepted for No Change
         self.__set_flags(name, required, prp, result)
         self.__set_attribution_and_standard(prp, result)
         is_const = self.__make_constant(prp, result)

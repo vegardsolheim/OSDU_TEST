@@ -10,6 +10,8 @@ Organisational unit accountable for maintaining appropriate focus on a risk and 
 * Schema status: PUBLISHED
 * Governance Authorities: osdu
 * Reference value type, governance model: FIXED
+* **Superseded by** &rarr; [`osdu:wks:reference-data--RiskDiscipline:1.0.1`](RiskDiscipline.1.0.1.md)
+* **Migration Guide (M17)** [`osdu:wks:reference-data--RiskDiscipline:1.0.0` &rarr; `osdu:wks:reference-data--RiskDiscipline:1.0.1`](../../Guides/MigrationGuides/M17/RiskDiscipline.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-RiskDiscipline.1.0.0.xlsx](../../Proposals/reference-data/schema-RiskDiscipline.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema RiskDiscipline.1.0.0.json](../../Authoring/reference-data/RiskDiscipline.1.0.0.json)
 * Link to &rarr; [Generated Schema RiskDiscipline.1.0.0.json](../../Generated/reference-data/RiskDiscipline.1.0.0.json)
@@ -126,27 +128,28 @@ Organisational unit accountable for maintaining appropriate focus on a risk and 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for RiskDiscipline.1.0.0
+# Reference Values for RiskDiscipline.1.0.1
 
+* **Note:** The example records refer to a newer schema version RiskDiscipline.1.0.1.
 * Status: Published
-* Governance: FIXED
+* Governance: OPEN
 * The table below shows all 12 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [RiskDiscipline](../../ReferenceValues/Manifests/reference-data/FIXED/RiskDiscipline.1.0.0.json).
+* Link to the full reference value manifest for &rarr; [RiskDiscipline](../../ReferenceValues/Manifests/reference-data/OPEN/RiskDiscipline.1.0.1.json).
 
 |`id` with prefix `namespace:reference-data--RiskDiscipline:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
-|CEM|CEM|Cementing|-|discipline with specific expertise in wellbore cement and cementing operations|OSDU|Workbook Published/RiskDiscipline.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|DIRLWD|DIRLWD|Well Placement|-|discipline with specific expertise in placement of the wellbore in 3d space and formation measurement/logging while drilling|OSDU|Workbook Published/RiskDiscipline.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|EVAL|EVAL|Formation Evaluation|-|Discipline with specific expertise in downhole formation measurement, sampling and evaluation|OSDU|Workbook Published/RiskDiscipline.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|FLUID|FLUID|Drilling Fluids|-|discipline with specific expertise in the fluids used during wellbore construction and interventions|OSDU|Workbook Published/RiskDiscipline.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|GEOL|GEOL|Geology|-|discipline with specific expertise in wellbore geology|OSDU|Workbook Published/RiskDiscipline.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|GEOMAT|GEOMAT|Geomatics|-|discipline with specific expertise in geomatics|OSDU|Workbook Published/RiskDiscipline.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|GEOMECH|GEOMECH|Geomechanics|-|discipline with specific expertise in wellbore stability and geomechanics|OSDU|Workbook Published/RiskDiscipline.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|LEGAL|LEGAL|Legal|-|discipline with specific expertise in legal matters|OSDU|Workbook Published/RiskDiscipline.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|LOGIST|LOGIST|Logistics|-|discipline with specific expertise in logistics|OSDU|Workbook Published/RiskDiscipline.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|MLOG|MLOG|Mud Logging|-|discipline with specific expertise in surface data logging and rock cuttings sample analysis|OSDU|Workbook Published/RiskDiscipline.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|PP|PP|Pore Pressure|-|discipline with specific expertise in formation pressures and their management|OSDU|Workbook Published/RiskDiscipline.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|SCHAIN|SCHAIN|Supply Chain|-|discipline with specific expertise in supply chain|OSDU|Workbook Published/RiskDiscipline.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|CEM|CEM|Cementing|-|discipline with specific expertise in wellbore cement and cementing operations|OSDU|Workbook ReferenceValues/Published/RiskDiscipline.1.0.1.xlsx; commit SHA 09ebadc9.|2023-03-08T16:54:27+00:00|
+|DIRLWD|DIRLWD|Well Placement|-|discipline with specific expertise in placement of the wellbore in 3d space and formation measurement/logging while drilling|OSDU|Workbook ReferenceValues/Published/RiskDiscipline.1.0.1.xlsx; commit SHA 09ebadc9.|2023-03-08T16:54:27+00:00|
+|EVAL|EVAL|Formation Evaluation|-|Discipline with specific expertise in downhole formation measurement, sampling and evaluation|OSDU|Workbook ReferenceValues/Published/RiskDiscipline.1.0.1.xlsx; commit SHA 09ebadc9.|2023-03-08T16:54:27+00:00|
+|FLUID|FLUID|Drilling Fluids|-|discipline with specific expertise in the fluids used during wellbore construction and interventions|OSDU|Workbook ReferenceValues/Published/RiskDiscipline.1.0.1.xlsx; commit SHA 09ebadc9.|2023-03-08T16:54:27+00:00|
+|GEOL|GEOL|Geology|-|discipline with specific expertise in wellbore geology|OSDU|Workbook ReferenceValues/Published/RiskDiscipline.1.0.1.xlsx; commit SHA 09ebadc9.|2023-03-08T16:54:27+00:00|
+|GEOMAT|GEOMAT|Geomatics|-|discipline with specific expertise in geomatics|OSDU|Workbook ReferenceValues/Published/RiskDiscipline.1.0.1.xlsx; commit SHA 09ebadc9.|2023-03-08T16:54:27+00:00|
+|GEOMECH|GEOMECH|Geomechanics|-|discipline with specific expertise in wellbore stability and geomechanics|OSDU|Workbook ReferenceValues/Published/RiskDiscipline.1.0.1.xlsx; commit SHA 09ebadc9.|2023-03-08T16:54:27+00:00|
+|LEGAL|LEGAL|Legal|-|discipline with specific expertise in legal matters|OSDU|Workbook ReferenceValues/Published/RiskDiscipline.1.0.1.xlsx; commit SHA 09ebadc9.|2023-03-08T16:54:27+00:00|
+|LOGIST|LOGIST|Logistics|-|discipline with specific expertise in logistics|OSDU|Workbook ReferenceValues/Published/RiskDiscipline.1.0.1.xlsx; commit SHA 09ebadc9.|2023-03-08T16:54:27+00:00|
+|MLOG|MLOG|Mud Logging|-|discipline with specific expertise in surface data logging and rock cuttings sample analysis|OSDU|Workbook ReferenceValues/Published/RiskDiscipline.1.0.1.xlsx; commit SHA 09ebadc9.|2023-03-08T16:54:27+00:00|
+|PP|PP|Pore Pressure|-|discipline with specific expertise in formation pressures and their management|OSDU|Workbook ReferenceValues/Published/RiskDiscipline.1.0.1.xlsx; commit SHA 09ebadc9.|2023-03-08T16:54:27+00:00|
+|SCHAIN|SCHAIN|Supply Chain|-|discipline with specific expertise in supply chain|OSDU|Workbook ReferenceValues/Published/RiskDiscipline.1.0.1.xlsx; commit SHA 09ebadc9.|2023-03-08T16:54:27+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
