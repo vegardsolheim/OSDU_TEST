@@ -34,6 +34,8 @@ class "Reference Data Relationships" <<reference-data>> {
 ==
 "data.NameAlias[].AliasNameTypeID" → AliasNameType
 "data.NameAlias[].DefinitionOrganisationID" → StandardsOrganisation
+==
+"data.RiskCategoryID" → RiskCategory
 }
 "RiskSubCategory" .up.> "Reference Data Relationships"
 abstract "AbstractReferenceType" <<Abstraction>>
