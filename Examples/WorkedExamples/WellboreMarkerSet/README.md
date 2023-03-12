@@ -96,7 +96,7 @@ To make this dataset discoverable, it needs to be referred to by a
 ```json
 {
   "id": "partition-id:work-product-component--WellboreMarkerSet:d5303b79-7904-5bfe-9c44-9a3ff41b6d6c",
-  "kind": "osdu:wks:work-product-component--WellboreMarkerSet:1.2.1",
+  "kind": "osdu:wks:work-product-component--WellboreMarkerSet:1.3.0",
   "version": 1562066009929332,
   "acl": {
     "owners": [

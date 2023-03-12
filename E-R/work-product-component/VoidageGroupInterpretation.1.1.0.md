@@ -15,6 +15,7 @@ A group of several reservoir compartments which can be associated to RockFluidOr
 * Link to &rarr; [Generated Schema VoidageGroupInterpretation.1.1.0.json](../../Generated/work-product-component/VoidageGroupInterpretation.1.1.0.json)
 * Link to &rarr; [Community Schema Registration Resource VoidageGroupInterpretation.1.1.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//work-product-component/VoidageGroupInterpretation.1.1.0.json)
 * Link to &rarr; [Example Record VoidageGroupInterpretation.1.1.0.json](../../Examples/work-product-component/VoidageGroupInterpretation.1.1.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to worked examples in context &rarr; [Topic: Usage of `work-product-component--VoidageGroup:1.0.0`](../../Examples/WorkedExamples/Reservoir%20Data/ReservoirCompartments/README.md)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
