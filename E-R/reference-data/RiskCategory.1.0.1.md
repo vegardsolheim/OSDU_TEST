@@ -167,6 +167,7 @@ Proposed reference values: hydraulics, mechanical, time related, wellbore stabil
 | Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [Risk.1.0.0](../master-data/Risk.1.0.0.md) | RiskCategoryID | one |  |
 | Referred to by | [RiskSubCategory.1.0.0](RiskSubCategory.1.0.0.md) | RiskCategoryID | one |  |
+| Referred to by | [RiskSubCategory.1.0.1](RiskSubCategory.1.0.1.md) | RiskCategoryID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
