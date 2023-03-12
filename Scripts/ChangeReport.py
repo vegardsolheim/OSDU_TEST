@@ -564,12 +564,26 @@ class ChangeReport(object):
                 Logger.log_error_or_warning(result)
                 all_errors = '\n'.join(errors)
                 Logger.log_error_or_warning(all_errors)
+                file_path = ChangeReport.__trace_to_source_schema(younger)
+                ItemsRequiringUpdates.add_required_update(ItemsRequiringUpdates.SCHEMAS, file_path)
                 result = '; {}<br />{}'.format(result.replace('->', '&rarr;'), all_errors.replace('\n', '<br />'))
             else:
                 result = '; Conformal with semantic versioning'
             MigrationGuide(older, younger)
             Logger.stage_info_pop()
         return result
+
+    @staticmethod
+    def __trace_to_source_schema(generated_path: str) -> str:
+        gt = os.path.basename(os.path.dirname(generated_path))
+        xls  = os.path.splitext(os.path.basename(generated_path))[0] + Constants.EXCEL_EXTENSION
+        if gt == Constants.REFERENCE_DATA_GROUP_TYPE:
+            xls = f'{Constants.REF_DATA_SCHEMA_WORKBOOK_PREFIX}{xls}'
+        xls = os.path.join(Constants.SCHEMA_ROOT, *Constants.PROPOSALS_FOLDER, gt, xls)
+        if os.path.isfile(xls):
+            return xls
+        js = os.path.splitext(os.path.basename(generated_path))[0] + Constants.JSON_EXTENSION
+        return os.path.join(Constants.SCHEMA_ROOT, *Constants.AUTHORING_FOLDER, gt, js)
 
     def __save_report(self):
         if not self.last_upd:
