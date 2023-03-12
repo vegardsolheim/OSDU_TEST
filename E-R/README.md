@@ -183,7 +183,7 @@ Total number of schemas in this group-type: 50
 
 ## "reference-data" Schemas
 
-Total number of schemas in this group-type: 280
+Total number of schemas in this group-type: 281
 
 * [ActivityCode.1.0.1](reference-data/ActivityCode.1.0.1.md) &mdash; _A list of hierarchical Well Operations Reporting Codes. OSDU Data Definition delivered content is considered a default, which can be extended by operators. Extensions should avoid re-defining OSDU codes by applying namespace prefixes; populating the AttributionAuthority is also recommended._
 * [ActivityLevel.1.0.0](reference-data/ActivityLevel.1.0.0.md) &mdash; _Proposed reference values: L1, L2, L3, L4, L5, L6_

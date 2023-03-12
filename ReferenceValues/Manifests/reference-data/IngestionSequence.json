@@ -288,6 +288,12 @@
     "LastCommitDate": "2022-03-04T06:15:00-06:00"
   },
   {
+    "kind": "reference-data--DataGovernanceRoleType:1.0.0",
+    "Key": "DataGovernanceRoleType.1.0.0",
+    "FileName": "ReferenceValues/Manifests/reference-data/FIXED/DataGovernanceRoleType.1.0.0.json",
+    "LastCommitDate": "2023-03-09T13:06:51+00:00"
+  },
+  {
     "kind": "reference-data--DataRuleDimensionType:1.0.0",
     "Key": "DataRuleDimensionType.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/DataRuleDimensionType.1.0.0.json",

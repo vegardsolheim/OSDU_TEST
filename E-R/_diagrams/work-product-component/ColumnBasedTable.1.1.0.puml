@@ -107,7 +107,9 @@ class "Reference Data Relationships" <<reference-data>> {
 "data.TechnicalAssurances[].AcceptableUsage[].WorkflowPersona" → WorkflowPersonaType
 "data.TechnicalAssurances[].AcceptableUsage[].WorkflowUsage" → WorkflowUsageType
 ==
+"data.TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID" → DataGovernanceRoleType
 "data.TechnicalAssurances[].Reviewers[].RoleTypeID" → ContactRoleType
+"data.TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID" → WorkflowPersonaType
 ==
 "data.TechnicalAssurances[].TechnicalAssuranceTypeID" → TechnicalAssuranceType
 ==
