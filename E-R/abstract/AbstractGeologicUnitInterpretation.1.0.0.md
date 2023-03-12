@@ -61,8 +61,11 @@ Common properties for entities describing an opinion of a volume-based geologic 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Included by | [GeobodyInterpretation.1.0.0](../work-product-component/GeobodyInterpretation.1.0.0.md) | allOf | one |  |
+| Included by | [GeobodyInterpretation.1.1.0](../work-product-component/GeobodyInterpretation.1.1.0.md) | allOf | one |  |
 | Included by | [RockFluidUnitInterpretation.1.0.0](../work-product-component/RockFluidUnitInterpretation.1.0.0.md) | allOf | one |  |
+| Included by | [RockFluidUnitInterpretation.1.1.0](../work-product-component/RockFluidUnitInterpretation.1.1.0.md) | allOf | one |  |
 | Included by | [StratigraphicUnitInterpretation.1.0.0](../work-product-component/StratigraphicUnitInterpretation.1.0.0.md) | allOf | one |  |
+| Included by | [StratigraphicUnitInterpretation.1.1.0](../work-product-component/StratigraphicUnitInterpretation.1.1.0.md) | allOf | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

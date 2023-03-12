@@ -23,6 +23,7 @@ from Scripts.Logger import Logger
 from Scripts.Progress import Progress
 from Scripts.UoMConfigurations import UoMConfigurations
 from Scripts.ItemsRequiringUpdates import ItemsRequiringUpdates
+from Scripts.SchemaUpgradeConfiguration import CreateReferenceValueUpgradeResources
 
 
 class RvConstants(object):
@@ -427,7 +428,9 @@ class OsduSpellChecker(object):
     GUID = '[a-fA-F0-9]{8}-[a-fA-F0-9]{4}-[a-fA-F0-9]{4}-[a-fA-F0-9]{4}-[a-fA-F0-9]{12}'
     KNOWN_MISTAKES = {'DataRuleDimensionType': ['dimentsions'],
                       'ResourceLifecycleStatus': ['recieved'],
-                      'LogCurveType': ['reciever', 'receiverd']}
+                      'LogCurveType': ['reciever', 'receiverd'],
+                      'ImageLightingCondition': ['dpolarisation']  # part of a URL
+                      }
 
     def __init__(self):
         self.is_guid_f = re.compile(self.GUID)
@@ -552,6 +555,9 @@ class TypeCatalog(object):
 
 
 class WorkbookReader(object):
+    JSON_IS_MAIN_SOURCE = {
+        'ReferenceValueUpgradeLookUp': CreateReferenceValueUpgradeResources.REFERENCE_VALUE_UPGRADE_LOOKUP_JSON
+    }  # xlsx are just there for git commit management
     DEFAULT_HDR = ['Name', 'AliasName_1', 'AliasNameTypeID_1', 'DefinitionOrganisationID_1',
                    'EffectiveDateTime_1', 'TerminationDateTime_1', 'ID',
                    'InactiveIndicator', 'Description', 'Code', 'Authority', 'Publication', 'Revision', 'Action']
@@ -595,6 +601,9 @@ class WorkbookReader(object):
             self.__parse_osdu_workbook()
 
     def __parse_osdu_workbook(self):
+        if '.'.join(self.entity.split('.')[:-3]) in self.JSON_IS_MAIN_SOURCE.keys():
+            self.__build_table_from_json('.'.join(self.entity.split('.')[:-3]))
+            return
         header_complete = False
         look_up = {}
         for i, row in enumerate(self.wb.active):
@@ -611,6 +620,11 @@ class WorkbookReader(object):
                         record[col_name] = val
                 if record:
                     self.table.append(record)
+
+    def __build_table_from_json(self, entity: str):
+        path = self.JSON_IS_MAIN_SOURCE[entity]
+        records = list(Utility.load_json(path).values())
+        self.table = records
 
     @staticmethod
     def __avoid_non_json_types(cell):

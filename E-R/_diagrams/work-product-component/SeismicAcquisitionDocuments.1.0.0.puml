@@ -44,6 +44,9 @@ class "Field" <<master-data>>
 class "GeoPoliticalEntity" <<master-data>>
 "GeoContexts[]" --> "1" "GeoPoliticalEntity" : "GeoPoliticalEntityID"
 class "Organisation" <<master-data>>
+abstract "NameAliases[]" <<nested array>>
+"SeismicAcquisitionDocuments" *-- "*" "NameAliases[]"
+"NameAliases[]" --> "1" "Organisation" : "DefinitionOrganisationID"
 abstract "TechnicalAssurances[]" <<nested array>>
 "SeismicAcquisitionDocuments" *-- "*" "TechnicalAssurances[]"
 abstract "Reviewers[]" <<nested array>>
@@ -68,6 +71,9 @@ class "Reference Data Relationships" <<reference-data>> {
 "data.GeoContexts[].GeoTypeID" → ProspectType
 ==
 "data.LineageAssertions[].LineageRelationshipType" → LineageRelationshipType
+==
+"data.NameAliases[].AliasNameTypeID" → AliasNameType
+"data.NameAliases[].DefinitionOrganisationID" → StandardsOrganisation
 ==
 "data.SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID" → CoordinateReferenceSystem
 "data.SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID" → CoordinateReferenceSystem

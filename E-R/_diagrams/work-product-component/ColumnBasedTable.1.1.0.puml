@@ -1,0 +1,121 @@
+@startuml
+hide methods
+skinparam groupInheritance 2
+skinparam class {
+    ArrowColor Black
+    BorderColor Black
+    BackgroundColor<<master-data>> LightSalmon
+    BackgroundColor<<work-product-component>> Gold
+    BackgroundColor<<abstract>> LightSteelBlue
+    BackgroundColor<<dataset>> Ivory
+    BackgroundColor<<reference-data>> Turquoise
+    BackgroundColor<<Abstraction>> LightSkyBlue
+    BackgroundColor<<error>> Red
+    BackgroundColor<<Activity>> LightSkyBlue
+    BackgroundColor<<ReferenceType>> LightSkyBlue
+    BackgroundColor<<WorkProductComponent>> LightSkyBlue
+    BackgroundColor<<Project>> LightSkyBlue
+    BackgroundColor<<File>> LightSkyBlue
+    BackgroundColor<<FileCollection>> LightSkyBlue
+    BackgroundColor<<MasterData>> LightSkyBlue
+    BackgroundColor<<nested array>> WhiteSmoke
+    BackgroundColor<<nested>> WhiteSmoke
+    packageStyle rectangle
+}
+package "ColumnBasedTable Outgoing Relationships View" <<rectangle>>
+{
+class "<size:24>ColumnBasedTable</size>" as ColumnBasedTable <<work-product-component>>
+class "AnyGroupTypeObject" <<any-group-type>>
+abstract "LineageAssertions[]" <<nested array>>
+"ColumnBasedTable" *-- "*" "LineageAssertions[]"
+"LineageAssertions[]" --> "1" "AnyGroupTypeObject" : "ID"
+class "AnyDataset" <<dataset>>
+abstract "Artefacts[]" <<nested array>>
+"ColumnBasedTable" *-- "*" "Artefacts[]"
+"Artefacts[]" --> "1" "AnyDataset" : "ResourceID"
+"ColumnBasedTable" --> "*" "AnyDataset" : "Datasets[]"
+class "Basin" <<master-data>>
+abstract "GeoContexts[]" <<nested array>>
+"ColumnBasedTable" *-- "*" "GeoContexts[]"
+"GeoContexts[]" --> "1" "Basin" : "BasinID"
+class "Field" <<master-data>>
+"GeoContexts[]" --> "1" "Field" : "FieldID"
+class "GeoPoliticalEntity" <<master-data>>
+"GeoContexts[]" --> "1" "GeoPoliticalEntity" : "GeoPoliticalEntityID"
+class "Organisation" <<master-data>>
+abstract "NameAliases[]" <<nested array>>
+"ColumnBasedTable" *-- "*" "NameAliases[]"
+"NameAliases[]" --> "1" "Organisation" : "DefinitionOrganisationID"
+abstract "TechnicalAssurances[]" <<nested array>>
+"ColumnBasedTable" *-- "*" "TechnicalAssurances[]"
+abstract "Reviewers[]" <<nested array>>
+"TechnicalAssurances[]" *-- "*" "Reviewers[]"
+"Reviewers[]" --> "1" "Organisation" : "OrganisationID"
+class "Play" <<master-data>>
+"GeoContexts[]" --> "1" "Play" : "PlayID"
+class "Prospect" <<master-data>>
+"GeoContexts[]" --> "1" "Prospect" : "ProspectID"
+
+class "Reference Data Relationships" <<reference-data>> {
+==
+"data.Artefacts[].RoleID" → ArtefactRole
+==
+"data.ColumnBasedTableType" → ColumnBasedTableType
+==
+"data.Columns[].FacetIDs[].FacetRoleID" → FacetRole
+"data.Columns[].FacetIDs[].FacetTypeID" → FacetType
+==
+"data.Columns[].PropertyType.PropertyTypeID" → PropertyType
+==
+"data.Columns[].UnitQuantityID" → UnitQuantity
+==
+"data.GeoContexts[].GeoTypeID" → BasinType
+"data.GeoContexts[].GeoTypeID" → GeoPoliticalEntityType
+"data.GeoContexts[].GeoTypeID" → PlayType
+"data.GeoContexts[].GeoTypeID" → ProspectType
+==
+"data.KeyColumns[].FacetIDs[].FacetRoleID" → FacetRole
+"data.KeyColumns[].FacetIDs[].FacetTypeID" → FacetType
+==
+"data.KeyColumns[].PropertyType.PropertyTypeID" → PropertyType
+==
+"data.KeyColumns[].UnitQuantityID" → UnitQuantity
+==
+"data.LineageAssertions[].LineageRelationshipType" → LineageRelationshipType
+==
+"data.NameAliases[].AliasNameTypeID" → AliasNameType
+"data.NameAliases[].DefinitionOrganisationID" → StandardsOrganisation
+==
+"data.SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID" → CoordinateReferenceSystem
+"data.SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID" → CoordinateReferenceSystem
+"data.SpatialArea.AsIngestedCoordinates.VerticalUnitID" → UnitOfMeasure
+==
+"data.SpatialArea.QualitativeSpatialAccuracyTypeID" → QualitativeSpatialAccuracyType
+"data.SpatialArea.QuantitativeAccuracyBandID" → QuantitativeAccuracyBand
+"data.SpatialArea.SpatialGeometryTypeID" → SpatialGeometryType
+"data.SpatialArea.SpatialParameterTypeID" → SpatialParameterType
+==
+"data.SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID" → CoordinateReferenceSystem
+"data.SpatialPoint.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID" → CoordinateReferenceSystem
+"data.SpatialPoint.AsIngestedCoordinates.VerticalUnitID" → UnitOfMeasure
+==
+"data.SpatialPoint.QualitativeSpatialAccuracyTypeID" → QualitativeSpatialAccuracyType
+"data.SpatialPoint.QuantitativeAccuracyBandID" → QuantitativeAccuracyBand
+"data.SpatialPoint.SpatialGeometryTypeID" → SpatialGeometryType
+"data.SpatialPoint.SpatialParameterTypeID" → SpatialParameterType
+==
+"data.TechnicalAssurances[].AcceptableUsage[].WorkflowPersona" → WorkflowPersonaType
+"data.TechnicalAssurances[].AcceptableUsage[].WorkflowUsage" → WorkflowUsageType
+==
+"data.TechnicalAssurances[].Reviewers[].RoleTypeID" → ContactRoleType
+==
+"data.TechnicalAssurances[].TechnicalAssuranceTypeID" → TechnicalAssuranceType
+==
+"data.TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona" → WorkflowPersonaType
+"data.TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage" → WorkflowUsageType
+}
+"ColumnBasedTable" .up.> "Reference Data Relationships"
+abstract "AbstractWPCGroupType" <<Abstraction>>
+"ColumnBasedTable" -right-|>  "AbstractWPCGroupType"
+}
+@enduml

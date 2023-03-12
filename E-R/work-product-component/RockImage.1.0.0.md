@@ -10,12 +10,13 @@ An image taken of a rock sample such as a core, sidewall core or thin section sl
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Supported formats: `JPEG`, `PNG`, `TIFF`, `DICOM`
+* **Superseded by** &rarr; [`osdu:wks:work-product-component--RockImage:1.1.0`](RockImage.1.1.0.md)
+* **Migration Guide (M17)** [`osdu:wks:work-product-component--RockImage:1.0.0` &rarr; `osdu:wks:work-product-component--RockImage:1.1.0`](../../Guides/MigrationGuides/M17/RockImage.1.0.0.md)
 * Link to &rarr; Proposal workbook [RockImage.1.0.0.xlsx](../../Proposals/work-product-component/RockImage.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema RockImage.1.0.0.json](../../Authoring/work-product-component/RockImage.1.0.0.json)
 * Link to &rarr; [Generated Schema RockImage.1.0.0.json](../../Generated/work-product-component/RockImage.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource RockImage.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//work-product-component/RockImage.1.0.0.json)
 * Link to &rarr; [Example Record RockImage.1.0.0.json](../../Examples/work-product-component/RockImage.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
-* Link to worked examples in context &rarr; [Topic: Rock Image, Kentish Knock South 1](../../Examples/WorkedExamples/RockImage/README.md)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
@@ -187,14 +188,14 @@ An image taken of a rock sample such as a core, sidewall core or thin section sl
 |data.RockImageTypeID &rarr; [RockImageType](../reference-data/RockImageType.1.0.0.md)| |string|optional|Rock Image Type ID|The type of rock image. Examples include Photograph, Computed Tomography (CT), Thin Section, etc|<code>^[\w\-\.]+:reference-data\-\-RockImageType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [RockImageType](../reference-data/RockImageType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.TopDepthMeasuredDepth| |number|optional|Top Depth Measured Depth|The measured top depth in a wellbore relevant to the image. For a singular point depth the top and base depth should be the same|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|3000|
 |data.BaseDepthMeasuredDepth| |number|optional|Base Depth Measured Depth|The measured base depth in a wellbore relevant to the image. For a singular point depth the top and base depth should be the same|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|3000|
-|data.DepthShiftID &rarr; [WellLog](WellLog.1.2.0.md)| |string|optional|Depth Shift ID|The WellLog representation carrying the preferred sample-depth to logging-depth correction or mapping|<code>^[\w\-\.]+:work-product-component\-\-WellLog:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [WellLog](WellLog.1.2.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.DepthShiftID &rarr; [WellLog](WellLog.1.3.0.md)| |string|optional|Depth Shift ID|The WellLog representation carrying the preferred sample-depth to logging-depth correction or mapping|<code>^[\w\-\.]+:work-product-component\-\-WellLog:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [WellLog](WellLog.1.3.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AcquisitionDate| |string|optional|Acquisition Date|The date the image was originally taken or acquired|(No pattern)|date|DateTime|(No indexing hint)|(Not derived)|(No natural key)|2022-09-09|
 |data.ServiceCompanyID &rarr; [Organisation](../master-data/Organisation.1.1.0.md)| |string|optional|Service CompanyID|The organisation or contractor that originally took or acquired the image|<code>^[\w\-\.]+:master-data\-\-Organisation:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Organisation](../master-data/Organisation.1.1.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.ReferenceIdentifier| |string|optional|Image Reference Identifier|Unique or Distinctive Image Reference Number, Job Number, File Number, Identifier, Label, Name, etc. Typically given by the original image acquisition supplier and as indicated in the report or file. Use this attribute to allow correlation back to the original source document, file, etc.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|X12A|
 |data.Remark| |string|optional|Remark|Remarks regarding the image acquisition and or processing environment or parameters|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|Natural light. Taken in the field.|
 |data.FormatInterval| |number|optional|Format Interval|The interval included in the image. Typically used for conventional core. For example 1m or 4m|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|4|
 |data.TextualHeader[]| |string|optional|Textual Header|A free text array to capture the image file header or image parameters for knowledge capture, index and search purposes. Header values can be extracted from, e.g., Exchangeable Image File Format (EXIF) properties, Digital Imaging and Communications in Medicine (DICOM) header properties (such as x-ray intensity) and etc.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|["File Size: 322 kB\nFile Type: JPEG\nMIME Type: image/jpeg\nImage Width: 1231\nImage Height: 927\nEncoding Process: Baseline DCT, Huffman coding\nBits Per Sample: 8\nColor Components: 3\nX Resolution: 1\nY Resolution: 1\nSoftware: Google\nYCbCr Sub Sampling: YCbCr4:2:0 (2 2)"]|
-|data.LightingConditionID &rarr; [ImageLightingCondition](../reference-data/ImageLightingCondition.1.0.0.md)| |string|optional|Lighting Condition ID|The type of lighting conditions captured in the image. Examples include Ultraviolet, White, Natural, etc|<code>^[\w\-\.]+:reference-data\-\-ImageLightingCondition:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [ImageLightingCondition](../reference-data/ImageLightingCondition.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.LightingConditionID &rarr; [ImageLightingCondition](../reference-data/ImageLightingCondition.1.0.1.md)| |string|optional|Lighting Condition ID|The type of lighting conditions captured in the image. Examples include Ultraviolet, White, Natural, etc|<code>^[\w\-\.]+:reference-data\-\-ImageLightingCondition:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [ImageLightingCondition](../reference-data/ImageLightingCondition.1.0.1.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Magnification| |number|optional|Magnification|Magnification of the image|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|5|
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -217,11 +218,16 @@ An image taken of a rock sample such as a core, sidewall core or thin section sl
 | Referred to by | [AbstractWPCActivity.1.1.0](../abstract/AbstractWPCActivity.1.1.0.md) | PriorActivityIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [DataQuality.1.0.0](DataQuality.1.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.1.0](DataQuality.1.1.0.md) | EvaluatedRecordID | one | Untyped relationship |
+| Referred to by | [DataQuality.1.2.0](DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
+| Referred to by | [GenericImage.1.1.0](GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [PersistedCollection.1.1.0](PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [ProcessedInSAR.1.0.0](ProcessedInSAR.1.0.0.md) | RawInSARID | one | Untyped relationship |
+| Referred to by | [ProcessedInSAR.1.1.0](ProcessedInSAR.1.1.0.md) | RawInSARID | one | Untyped relationship |
 | Referred to by | [SubRepresentation.1.0.0](SubRepresentation.1.0.0.md) | SupportingRepresentationIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [SubRepresentation.1.1.0](SubRepresentation.1.1.0.md) | SupportingRepresentationIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [WorkProduct.1.0.0](../work-product/WorkProduct.1.0.0.md) | Components[] | many (as array) | Untyped relationship |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

@@ -10,12 +10,13 @@ Representation describing the vertical location of rock units in a particular ar
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Supported formats: `RESQML`
+* **Superseded by** &rarr; [`osdu:wks:work-product-component--StratigraphicColumn:1.1.0`](StratigraphicColumn.1.1.0.md)
+* **Migration Guide (M17)** [`osdu:wks:work-product-component--StratigraphicColumn:1.0.0` &rarr; `osdu:wks:work-product-component--StratigraphicColumn:1.1.0`](../../Guides/MigrationGuides/M17/StratigraphicColumn.1.0.0.md)
 * Link to &rarr; Proposal workbook [StratigraphicColumn.1.0.0.xlsx](../../Proposals/work-product-component/StratigraphicColumn.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema StratigraphicColumn.1.0.0.json](../../Authoring/work-product-component/StratigraphicColumn.1.0.0.json)
 * Link to &rarr; [Generated Schema StratigraphicColumn.1.0.0.json](../../Generated/work-product-component/StratigraphicColumn.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource StratigraphicColumn.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//work-product-component/StratigraphicColumn.1.0.0.json)
 * Link to &rarr; [Example Record StratigraphicColumn.1.0.0.json](../../Examples/work-product-component/StratigraphicColumn.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
-* Link to worked examples in context &rarr; [Topic: Usage of `work-product-component--StratigraphicColumn:1.0.0`](../../Examples/WorkedExamples/Reservoir%20Data/Stratigraphy/README.md)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
@@ -181,7 +182,7 @@ Representation describing the vertical location of rock units in a particular ar
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
-|data.StratigraphicColumnRankInterpretationSet[] &rarr; [StratigraphicColumnRankInterpretation](StratigraphicColumnRankInterpretation.1.1.0.md)| |string|optional|Stratigraphic Column Rank Interpretation Set|Array of StratigraphicColumnRankInterpretation[] the StratigraphicColumn is composed of|<code>^[\w\-\.]+:work-product-component\-\-StratigraphicColumnRankInterpretation:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [StratigraphicColumnRankInterpretation](StratigraphicColumnRankInterpretation.1.1.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.StratigraphicColumnRankInterpretationSet[] &rarr; [StratigraphicColumnRankInterpretation](StratigraphicColumnRankInterpretation.1.2.0.md)| |string|optional|Stratigraphic Column Rank Interpretation Set|Array of StratigraphicColumnRankInterpretation[] the StratigraphicColumn is composed of|<code>^[\w\-\.]+:work-product-component\-\-StratigraphicColumnRankInterpretation:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [StratigraphicColumnRankInterpretation](StratigraphicColumnRankInterpretation.1.2.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.ValidationDate| |string|optional|ValidationDate|Date of validation of a custom stratigraphic column, start of validity|(No pattern)|date-time|DateTime|(No indexing hint)|(Not derived)|(No natural key)|2011-03-01T11:46:20.163Z|
 |data.ValueChainStatusType &rarr; [ValueChainStatusType](../reference-data/ValueChainStatusType.1.0.0.md)| |string|optional|ValueChainStatus|Member where the custom stratigraphic column has been produced: Exploration, FieldDevelopment, Production, LateLife|<code>^[\w\-\.]+:reference-data\-\-ValueChainStatusType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [ValueChainStatusType](../reference-data/ValueChainStatusType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.StratigraphicColumnValidityAreaType &rarr; [StratigraphicColumnValidityAreaType](../reference-data/StratigraphicColumnValidityAreaType.1.0.0.md)| |string|optional|StratigraphicColumnValidityArea|Geographical area where a local stratigraphic column is valid: Basin, Region, Field, Segment|<code>^[\w\-\.]+:reference-data\-\-StratigraphicColumnValidityAreaType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [StratigraphicColumnValidityAreaType](../reference-data/StratigraphicColumnValidityAreaType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -206,15 +207,23 @@ Representation describing the vertical location of rock units in a particular ar
 | Referred to by | [AbstractWPCActivity.1.1.0](../abstract/AbstractWPCActivity.1.1.0.md) | PriorActivityIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [DataQuality.1.0.0](DataQuality.1.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.1.0](DataQuality.1.1.0.md) | EvaluatedRecordID | one | Untyped relationship |
+| Referred to by | [DataQuality.1.2.0](DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [EarthModelInterpretation.1.0.0](EarthModelInterpretation.1.0.0.md) | StratigraphicColumnID | one |  |
+| Referred to by | [EarthModelInterpretation.1.1.0](EarthModelInterpretation.1.1.0.md) | StratigraphicColumnID | one |  |
 | Referred to by | [GenericImage.1.0.0](GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
+| Referred to by | [GenericImage.1.1.0](GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [PersistedCollection.1.1.0](PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [ProcessedInSAR.1.0.0](ProcessedInSAR.1.0.0.md) | RawInSARID | one | Untyped relationship |
+| Referred to by | [ProcessedInSAR.1.1.0](ProcessedInSAR.1.1.0.md) | RawInSARID | one | Untyped relationship |
 | Referred to by | [SubRepresentation.1.0.0](SubRepresentation.1.0.0.md) | SupportingRepresentationIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [SubRepresentation.1.1.0](SubRepresentation.1.1.0.md) | SupportingRepresentationIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [WellboreIntervalSet.1.0.0](WellboreIntervalSet.1.0.0.md) | StratigraphicColumnID | one |  |
+| Referred to by | [WellboreIntervalSet.1.1.0](WellboreIntervalSet.1.1.0.md) | StratigraphicColumnID | one |  |
 | Referred to by | [WellboreMarkerSet.1.2.0](WellboreMarkerSet.1.2.0.md) | StratigraphicColumnID | one |  |
 | Referred to by | [WellboreMarkerSet.1.2.1](WellboreMarkerSet.1.2.1.md) | StratigraphicColumnID | one |  |
+| Referred to by | [WellboreMarkerSet.1.3.0](WellboreMarkerSet.1.3.0.md) | StratigraphicColumnID | one |  |
 | Referred to by | [WorkProduct.1.0.0](../work-product/WorkProduct.1.0.0.md) | Components[] | many (as array) | Untyped relationship |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

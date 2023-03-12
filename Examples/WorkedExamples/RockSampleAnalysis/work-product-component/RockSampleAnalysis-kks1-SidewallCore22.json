@@ -1,6 +1,6 @@
 {
   "id": "partition-id:work-product-component--RockSampleAnalysis:KKS1-SidewallCore-Sample-22",
-  "kind": "osdu:wks:work-product-component--RockSampleAnalysis:1.1.0",
+  "kind": "osdu:wks:work-product-component--RockSampleAnalysis:1.2.0",
   "meta": [
     {
       "kind": "Unit",
@@ -153,7 +153,9 @@
     "TopDepth": 2417.5,
     "BottomDepth": 2417.5,
     "DepthShiftsID": "partition-id:work-product-component--WellLog:WellLog-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
-    "AnalysisTypeIDs":["partition-id:reference-data--RockSampleAnalysisType:RoutineCoreAnalysis:"],
+    "AnalysisTypeIDs": [
+      "partition-id:reference-data--RockSampleAnalysisType:RoutineCoreAnalysis:"
+    ],
     "RoutineCoreAnalysis": {
       "GrainDensity": 2.621,
       "GrainDensityMeasurementTypeID": "partition-id:reference-data--GrainDensityMeasurementType:BoylesLaw:",

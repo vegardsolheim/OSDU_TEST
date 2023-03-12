@@ -5,7 +5,7 @@
 # 4D Seismic Definition & Examples
 
 #  Definition
-- **Timelapse Seismic:** Seismic that is acquired to assess changes in the subsurface over time and is accomplished by acquiring new seismic over an existing survey, typically using the previous survey acquisition geometry. 
+- **Timelapse Seismic:** Seismic that is acquired to assess changes in the subsurface over time and is accomplished by acquiring new seismic over an existing survey, typically using the previous survey acquisition geometry.
 - **4D Seismic:** 3D seismic data that is acquired to assess changes in the subsurface over time and is accomplished by acquiring new 3D seismic over an existing 3D survey, typically using the previous 3D survey geometry
 
 
@@ -16,7 +16,7 @@
 - As a user I want to be able to quickly & easily identify 4D data sets
 - As a user I want to be able to quickly & easily identify a 4D data set’s corresponding data set in the initial and/or previous survey
 - As a user I want to be able to quickly & easily understand the time span between surveys
-- As a user I want to be able to quickly & easily understand if there are acquisition differences between surveys and, if there are, what those differences are 
+- As a user I want to be able to quickly & easily understand if there are acquisition differences between surveys and, if there are, what those differences are
 - As a user I want to be able to understand the different processing flows between surveys (such as velocity model diff)
 
 [Back to TOC](#TOC)
@@ -80,7 +80,7 @@ Example: [Monitor_acquisition_survey.json](manifests/Monitor_acquisition_survey.
 
 [Back to TOC](#TOC)
 
-## Baseline Match Processing 
+## Baseline Match Processing
 
 ![4D_BLMonMatchProc.png](Illustrations/4D_BLMonMatchProc.png)
 The processing parameters can be saved in the SeismicTraceData schema, as a list of parameters.   The parameters, along with the names of input and output volumes can be stored with the activity model.
@@ -458,7 +458,7 @@ Example: [Activity_4D_Difference_Calculation.1.0.0.json](manifests/Activity_4D_D
 
 [Back to TOC](#TOC)
 
-# Collections 
+# Collections
 
 ![4D_Collections.png](Illustrations/4D_Collections.png)
 
@@ -474,7 +474,7 @@ This would allow for grouping of related volumes and each dataset would know its
 Explore use as-is or creation of seismic variant.
 
 A SeismicTraceData record can be declared as part of a time-lapse sequence by means of a relationship to a
-[TimeSeries](../../../E-R/work-product-component/TimeSeries.1.0.0.md) record. The latter holds all the 'dates' in an
+[TimeSeries](../../../E-R/work-product-component/TimeSeries.1.1.0.md) record. The latter holds all the 'dates' in an
 ordered list of date times, see figure below.
 
 ![SeismicTraceData-TimeLapse.png](Illustrations/SeismicTraceData-TimeLapse.png)
@@ -502,7 +502,7 @@ ordered list of date times, see figure below.
 
 </details>
 
- 
+
 <details>
 
 <summary markdown="span">The 4D SeismicTraceData record refers to a<code>TimeSeries</code> record by <code>id</code>, which contains the full time-lapse sequence.</summary>
@@ -538,8 +538,7 @@ ordered list of date times, see figure below.
 
 ## Schema Usage Guide
 
-A more general explanation of the OSDU seismic entities is provided in the 
-[Schema Usage Guide Chapter _Seismic Projects and Related Data_](../../../Guides/Chapters/09-SeismicProjectsAndRelatedData.md). 
+A more general explanation of the OSDU seismic entities is provided in the
+[Schema Usage Guide Chapter _Seismic Projects and Related Data_](../../../Guides/Chapters/09-SeismicProjectsAndRelatedData.md).
 
 [Back to TOC](#TOC)
-

@@ -913,7 +913,7 @@ For tracking purposes, the previous activity records, which were responsible for
 
 </details>
 
-### Inputs to Synthetics 
+### Inputs to Synthetics
 
 The inputs will likely come from different WellLog instances - The wavelet is generally kept separate in order to be
 reusable in multiple synthetic generation activities.
@@ -979,7 +979,7 @@ reusable in multiple synthetic generation activities.
 
 </details>
 
-With these parameters the convolution operation can succeed. 
+With these parameters the convolution operation can succeed.
 
 [Back to TOC](#TOC)
 
@@ -1201,7 +1201,7 @@ and outputs as ActivityTemplate.
 The full power of the ActivityTemplate abstraction becomes obvious when the inputs and outputs of individual activities
 are linked by means of the [ActivityTemplateArc](../../../E-R/master-data/ActivityTemplateArc.1.0.0.md).
 
-The following picture shows — similar to [Figure 1](#figure-1-synthetics-activity-instances) — now the connection of 
+The following picture shows — similar to [Figure 1](#figure-1-synthetics-activity-instances) — now the connection of
 `ActivityTemplate` with `ActivityTemplateArc`:
 
 #### Figure 4: Activity Sequence
@@ -1309,7 +1309,7 @@ These worked examples demonstrate the power of the OSDU activity model (based on
     * output relationships with type constraints
   * [master-data--ActivityTemplateArc](../../../E-R/master-data/ActivityTemplateArc.1.0.0.md) to chain ActivityTemplate
     instances and associate produced outputs to consuming ActivityTemplates.
-  * [work-product-component--Activity](../../../E-R/work-product-component/Activity.1.0.0.md) capturing the **_actual_** inputs, controls and outputs.
+  * [work-product-component--Activity](../../../E-R/work-product-component/Activity.1.1.0.md) capturing the **_actual_** inputs, controls and outputs.
 * Applications can publish ActivityTemplates for automation and seamless integration into business processes.
   * Applications disclose their inputs and controls - without disclosing intellectual property related to the internals
     of the activity implementation.

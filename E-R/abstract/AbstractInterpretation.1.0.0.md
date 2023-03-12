@@ -52,7 +52,7 @@ The group of properties shared by different kinds of interpretations
 |OlderPossibleAge| |number|optional|OlderPossibleAge|Represents the older possible age for the interpretation. Expressed in geological time as millions of years [Ma], and the value must be positive. The age value is not subject to normalization.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|100|
 |YoungerPossibleAge| |number|optional|YoungerPossibleAge|Represents the younger possible age for the interpretation. Expressed in geological time as millions of years [Ma], and the value must be positive. The age value is not subject to normalization.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|80|
 |DomainTypeID &rarr; [DomainType](../reference-data/DomainType.1.0.0.md)| |string|optional|DomainTypeID|Describes the domain of the interpretation: Depth, Time, Mixed|<code>^[\w\-\.]+:reference-data\-\-DomainType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [DomainType](../reference-data/DomainType.1.0.0.md)|uri-reference|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--DomainType:Time:|
-|FeatureID &rarr; [BoundaryFeature](../master-data/BoundaryFeature.1.0.0.md) &rarr; [ModelFeature](../master-data/ModelFeature.1.0.0.md) &rarr; [RockVolumeFeature](../master-data/RockVolumeFeature.1.0.0.md) &rarr; [LocalBoundaryFeature](../work-product-component/LocalBoundaryFeature.1.0.0.md) &rarr; [LocalModelFeature](../work-product-component/LocalModelFeature.1.0.0.md) &rarr; [LocalRockVolumeFeature](../work-product-component/LocalRockVolumeFeature.1.0.0.md)| |string|optional|FeatureID|Reference to the Feature the Interpretation refers to. The actual type of the target is specified in the specialisation, i.e. the type, which includes this schema fragment.|<code>^[\w\-\.]+:(master-data\-\-BoundaryFeature&#124;master-data\-\-ModelFeature&#124;master-data\-\-RockVolumeFeature&#124;work-product-component\-\-LocalBoundaryFeature&#124;work-product-component\-\-LocalModelFeature&#124;work-product-component\-\-LocalRockVolumeFeature):[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [BoundaryFeature](../master-data/BoundaryFeature.1.0.0.md) &rarr; [ModelFeature](../master-data/ModelFeature.1.0.0.md) &rarr; [RockVolumeFeature](../master-data/RockVolumeFeature.1.0.0.md) &rarr; [LocalBoundaryFeature](../work-product-component/LocalBoundaryFeature.1.0.0.md) &rarr; [LocalModelFeature](../work-product-component/LocalModelFeature.1.0.0.md) &rarr; [LocalRockVolumeFeature](../work-product-component/LocalRockVolumeFeature.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|FeatureID &rarr; [BoundaryFeature](../master-data/BoundaryFeature.1.0.0.md) &rarr; [ModelFeature](../master-data/ModelFeature.1.0.0.md) &rarr; [RockVolumeFeature](../master-data/RockVolumeFeature.1.0.0.md) &rarr; [LocalBoundaryFeature](../work-product-component/LocalBoundaryFeature.1.1.0.md) &rarr; [LocalModelFeature](../work-product-component/LocalModelFeature.1.1.0.md) &rarr; [LocalRockVolumeFeature](../work-product-component/LocalRockVolumeFeature.1.1.0.md)| |string|optional|FeatureID|Reference to the Feature the Interpretation refers to. The actual type of the target is specified in the specialisation, i.e. the type, which includes this schema fragment.|<code>^[\w\-\.]+:(master-data\-\-BoundaryFeature&#124;master-data\-\-ModelFeature&#124;master-data\-\-RockVolumeFeature&#124;work-product-component\-\-LocalBoundaryFeature&#124;work-product-component\-\-LocalModelFeature&#124;work-product-component\-\-LocalRockVolumeFeature):[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [BoundaryFeature](../master-data/BoundaryFeature.1.0.0.md) &rarr; [ModelFeature](../master-data/ModelFeature.1.0.0.md) &rarr; [RockVolumeFeature](../master-data/RockVolumeFeature.1.0.0.md) &rarr; [LocalBoundaryFeature](../work-product-component/LocalBoundaryFeature.1.1.0.md) &rarr; [LocalModelFeature](../work-product-component/LocalModelFeature.1.1.0.md) &rarr; [LocalRockVolumeFeature](../work-product-component/LocalRockVolumeFeature.1.1.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |FeatureName| |string|optional|FeatureName|Name of the feature the Interpretation refers to|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|{"RelationshipPropertyName": "FeatureID", "TargetPropertyName": "Name"}|(No natural key)|(No example)|
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -63,21 +63,36 @@ The group of properties shared by different kinds of interpretations
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Included by | [AquiferInterpretation.1.0.0](../work-product-component/AquiferInterpretation.1.0.0.md) | allOf | one |  |
+| Included by | [AquiferInterpretation.1.1.0](../work-product-component/AquiferInterpretation.1.1.0.md) | allOf | one |  |
 | Included by | [EarthModelInterpretation.1.0.0](../work-product-component/EarthModelInterpretation.1.0.0.md) | allOf | one |  |
+| Included by | [EarthModelInterpretation.1.1.0](../work-product-component/EarthModelInterpretation.1.1.0.md) | allOf | one |  |
 | Included by | [FaultInterpretation.1.0.0](../work-product-component/FaultInterpretation.1.0.0.md) | allOf | one |  |
+| Included by | [FaultInterpretation.1.1.0](../work-product-component/FaultInterpretation.1.1.0.md) | allOf | one |  |
 | Included by | [FluidBoundaryInterpretation.1.0.0](../work-product-component/FluidBoundaryInterpretation.1.0.0.md) | allOf | one |  |
+| Included by | [FluidBoundaryInterpretation.1.1.0](../work-product-component/FluidBoundaryInterpretation.1.1.0.md) | allOf | one |  |
 | Included by | [GeobodyBoundaryInterpretation.1.0.0](../work-product-component/GeobodyBoundaryInterpretation.1.0.0.md) | allOf | one |  |
+| Included by | [GeobodyBoundaryInterpretation.1.1.0](../work-product-component/GeobodyBoundaryInterpretation.1.1.0.md) | allOf | one |  |
 | Included by | [GeobodyInterpretation.1.0.0](../work-product-component/GeobodyInterpretation.1.0.0.md) | allOf | one |  |
+| Included by | [GeobodyInterpretation.1.1.0](../work-product-component/GeobodyInterpretation.1.1.0.md) | allOf | one |  |
 | Included by | [GeologicUnitOccurrenceInterpretation.1.0.0](../work-product-component/GeologicUnitOccurrenceInterpretation.1.0.0.md) | allOf | one |  |
+| Included by | [GeologicUnitOccurrenceInterpretation.1.1.0](../work-product-component/GeologicUnitOccurrenceInterpretation.1.1.0.md) | allOf | one |  |
 | Included by | [HorizonInterpretation.1.0.0](../work-product-component/HorizonInterpretation.1.0.0.md) | allOf | one |  |
+| Included by | [HorizonInterpretation.1.1.0](../work-product-component/HorizonInterpretation.1.1.0.md) | allOf | one |  |
 | Included by | [ReservoirCompartmentInterpretation.1.0.0](../work-product-component/ReservoirCompartmentInterpretation.1.0.0.md) | allOf | one |  |
+| Included by | [ReservoirCompartmentInterpretation.1.1.0](../work-product-component/ReservoirCompartmentInterpretation.1.1.0.md) | allOf | one |  |
 | Included by | [RockFluidOrganizationInterpretation.1.0.0](../work-product-component/RockFluidOrganizationInterpretation.1.0.0.md) | allOf | one |  |
+| Included by | [RockFluidOrganizationInterpretation.1.1.0](../work-product-component/RockFluidOrganizationInterpretation.1.1.0.md) | allOf | one |  |
 | Included by | [RockFluidUnitInterpretation.1.0.0](../work-product-component/RockFluidUnitInterpretation.1.0.0.md) | allOf | one |  |
+| Included by | [RockFluidUnitInterpretation.1.1.0](../work-product-component/RockFluidUnitInterpretation.1.1.0.md) | allOf | one |  |
 | Included by | [StratigraphicColumnRankInterpretation.1.0.0](../work-product-component/StratigraphicColumnRankInterpretation.1.0.0.md) | allOf | one |  |
 | Included by | [StratigraphicColumnRankInterpretation.1.1.0](../work-product-component/StratigraphicColumnRankInterpretation.1.1.0.md) | allOf | one |  |
+| Included by | [StratigraphicColumnRankInterpretation.1.2.0](../work-product-component/StratigraphicColumnRankInterpretation.1.2.0.md) | allOf | one |  |
 | Included by | [StratigraphicUnitInterpretation.1.0.0](../work-product-component/StratigraphicUnitInterpretation.1.0.0.md) | allOf | one |  |
+| Included by | [StratigraphicUnitInterpretation.1.1.0](../work-product-component/StratigraphicUnitInterpretation.1.1.0.md) | allOf | one |  |
 | Included by | [StructuralOrganizationInterpretation.1.0.0](../work-product-component/StructuralOrganizationInterpretation.1.0.0.md) | allOf | one |  |
+| Included by | [StructuralOrganizationInterpretation.1.1.0](../work-product-component/StructuralOrganizationInterpretation.1.1.0.md) | allOf | one |  |
 | Included by | [VoidageGroupInterpretation.1.0.0](../work-product-component/VoidageGroupInterpretation.1.0.0.md) | allOf | one |  |
+| Included by | [VoidageGroupInterpretation.1.1.0](../work-product-component/VoidageGroupInterpretation.1.1.0.md) | allOf | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
