@@ -23932,6 +23932,12 @@
         "Path": "data.RiskCategoryID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
       }
+    ],
+    "osdu:wks:reference-data--RiskSubCategory:1.0.1": [
+      {
+        "Path": "data.RiskCategoryID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      }
     ]
   },
   "RiskConsequenceCategory": {
