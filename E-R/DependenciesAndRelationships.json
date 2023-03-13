@@ -2237,6 +2237,13 @@
       },
       {
         "cardinality": "*",
+        "name": "AcceptableUsage[].QualityDataRuleSetID",
+        "targetEntity": "QualityDataRuleSet",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
         "name": "UnacceptableUsage[].WorkflowUsage",
         "targetEntity": "WorkflowUsageType",
         "targetGroup": "reference-data",
@@ -2246,6 +2253,13 @@
         "cardinality": "*",
         "name": "UnacceptableUsage[].WorkflowPersona",
         "targetEntity": "WorkflowPersonaType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "UnacceptableUsage[].QualityDataRuleSetID",
+        "targetEntity": "QualityDataRuleSet",
         "targetGroup": "reference-data",
         "type": "relation"
       }

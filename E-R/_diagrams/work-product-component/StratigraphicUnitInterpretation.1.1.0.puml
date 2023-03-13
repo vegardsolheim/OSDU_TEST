@@ -111,6 +111,7 @@ class "Reference Data Relationships" <<reference-data>> {
 ==
 "data.StratigraphicRoleTypeID" → StratigraphicRoleType
 ==
+"data.TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID" → QualityDataRuleSet
 "data.TechnicalAssurances[].AcceptableUsage[].WorkflowPersona" → WorkflowPersonaType
 "data.TechnicalAssurances[].AcceptableUsage[].WorkflowUsage" → WorkflowUsageType
 ==
@@ -120,6 +121,7 @@ class "Reference Data Relationships" <<reference-data>> {
 ==
 "data.TechnicalAssurances[].TechnicalAssuranceTypeID" → TechnicalAssuranceType
 ==
+"data.TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID" → QualityDataRuleSet
 "data.TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona" → WorkflowPersonaType
 "data.TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage" → WorkflowUsageType
 }

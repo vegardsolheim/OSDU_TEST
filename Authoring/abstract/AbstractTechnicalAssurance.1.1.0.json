@@ -34,7 +34,7 @@
       ],
       "x-osdu-attribution-authority": "The Open Group",
       "x-osdu-attribution-publication": "OSDU Data Platform",
-      "x-osdu-attribution-revision": "1.1.0",
+      "x-osdu-attribution-revision": "1.0.0",
       "items": {
         "$ref": "../abstract/AbstractContact.1.1.0.json"
       }
@@ -46,7 +46,8 @@
       "example": [
         {
           "WorkflowUsage": "namespace:reference-data--WorkflowUsageType:SeismicProcessing:",
-          "WorkflowPersona": "namespace:reference-data--WorkflowPersonaType:SeismicProcessor:"
+          "WorkflowPersona": "namespace:reference-data--WorkflowPersonaType:SeismicProcessor:",
+          "QualityDataRuleSetID": "namespace:reference-data--QualityDataRuleSet:SeismicProcessingQCRuleSet:"
         }
       ],
       "x-osdu-indexing": {
@@ -79,6 +80,12 @@
             "x-osdu-attribution-publication": "OSDU Data Platform",
             "x-osdu-attribution-revision": "1.0.0",
             "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-WorkflowPersonaType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+          },
+          "QualityDataRuleSetID": {
+            "type": "string",
+            "title": "Quality Data Rule Set ID",
+            "description": "The QualityDataRuleSet, which had to pass successfully to achieve this level of technical assurance.",
+            "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-QualityDataRuleSet:[\\w\\-\\.\\:\\%]+:[0-9]*$"
           }
         }
       }
@@ -90,7 +97,8 @@
       "example": [
         {
           "WorkflowUsage": "namespace:reference-data--WorkflowUsageType:SeismicInterpretation:",
-          "WorkflowPersona": "namespace:reference-data--WorkflowPersonaType:SeismicInterpreter:"
+          "WorkflowPersona": "namespace:reference-data--WorkflowPersonaType:SeismicInterpreter:",
+          "QualityDataRuleSetID": "namespace:reference-data--QualityDataRuleSet:SeismicInterpretationQCRuleSet:"
         }
       ],
       "x-osdu-indexing": {
@@ -123,6 +131,12 @@
             "x-osdu-attribution-publication": "OSDU Data Platform",
             "x-osdu-attribution-revision": "1.0.0",
             "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-WorkflowPersonaType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+          },
+          "QualityDataRuleSetID": {
+            "type": "string",
+            "title": "Quality Data Rule Set ID",
+            "description": "The QualityDataRuleSet, which did not pass successfully to achieve this level of technical assurance.",
+            "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-QualityDataRuleSet:[\\w\\-\\.\\:\\%]+:[0-9]*$"
           }
         }
       }

@@ -694,9 +694,8 @@
         ]
       },
       "data": {
-        "Name": "MarkerType",
-        "Description": "Reference value upgrade look-up table and usage references for MarkerType.",
         "Code": "MarkerType",
+        "Description": "Reference value upgrade look-up table and usage references for MarkerType.",
         "IsComplexUpgrade": false,
         "LookUp": {
           "{{NAMESPACE}}:reference-data--MarkerType:BioStratigraphy:": {
@@ -715,6 +714,7 @@
             "SupersededBy": "{{NAMESPACE}}:reference-data--MarkerType:SequenceStratigraphy:"
           }
         },
+        "Name": "MarkerType",
         "UsingKinds": {
           "osdu:wks:work-product-component--WellboreMarkerSet:1.0.0": [
             {
@@ -747,8 +747,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA b7a3af05.",
-        "CommitDate": "2023-03-10T12:46:55+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA 62056e4e.",
+        "CommitDate": "2023-03-13T15:11:34+00:00"
       }
     },
     {
@@ -2115,8 +2115,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA 8e3bd649.",
-        "CommitDate": "2023-03-12T13:04:26+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA 62056e4e.",
+        "CommitDate": "2023-03-13T15:11:34+00:00"
       }
     },
     {
@@ -2219,15 +2219,15 @@
         ]
       },
       "data": {
-        "Name": "SeismicFaultType",
-        "Description": "Reference value upgrade look-up table and usage references for SeismicFaultType.",
         "Code": "SeismicFaultType",
+        "Description": "Reference value upgrade look-up table and usage references for SeismicFaultType.",
         "IsComplexUpgrade": false,
         "LookUp": {
           "{{NAMESPACE}}:reference-data--SeismicFaultType:Strikeslip:": {
             "SupersededBy": "{{NAMESPACE}}:reference-data--SeismicFaultType:StrikeSlip:"
           }
         },
+        "Name": "SeismicFaultType",
         "UsingKinds": {
           "osdu:wks:work-product-component--FaultSystem:1.0.0": [
             {
@@ -2266,8 +2266,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA b7a3af05.",
-        "CommitDate": "2023-03-10T12:46:55+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA 62056e4e.",
+        "CommitDate": "2023-03-13T15:11:34+00:00"
       }
     },
     {
@@ -2429,9 +2429,8 @@
         ]
       },
       "data": {
-        "Name": "SeismicPickingType",
-        "Description": "Reference value upgrade look-up table and usage references for SeismicPickingType.",
         "Code": "SeismicPickingType",
+        "Description": "Reference value upgrade look-up table and usage references for SeismicPickingType.",
         "IsComplexUpgrade": false,
         "LookUp": {
           "{{NAMESPACE}}:reference-data--SeismicPickingType:Autotracked:": {
@@ -2444,6 +2443,7 @@
             "SupersededBy": "{{NAMESPACE}}:reference-data--SeismicPickingType:Automatic:"
           }
         },
+        "Name": "SeismicPickingType",
         "UsingKinds": {
           "osdu:wks:work-product-component--FaultSystem:1.0.0": [
             {
@@ -2516,8 +2516,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA b7a3af05.",
-        "CommitDate": "2023-03-10T12:46:55+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA 62056e4e.",
+        "CommitDate": "2023-03-13T15:11:34+00:00"
       }
     },
     {
