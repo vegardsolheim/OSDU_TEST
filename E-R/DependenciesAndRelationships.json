@@ -9719,7 +9719,40 @@
         "targetGroup": "reference-data",
         "type": "relation"
       }
-    ]
+    ],
+    "superseded_by": "reference-data--ActivityCode.1.0.1",
+    "superseded_by_latest": "reference-data--ActivityCode.1.0.1"
+  },
+  "reference-data--ActivityCode.1.0.1": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "ActivityCode",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--ActivityCode:1.0.1",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "ActivityLevelID",
+        "targetEntity": "ActivityLevel",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      }
+    ],
+    "superseded_by_latest": "reference-data--ActivityCode.1.0.1"
   },
   "reference-data--ActivityLevel.1.0.0": {
     "dependencies": [
@@ -11786,7 +11819,33 @@
         "targetGroup": "abstract",
         "type": "composition"
       }
-    ]
+    ],
+    "superseded_by": "reference-data--FluidRheologicalModelType.1.0.1",
+    "superseded_by_latest": "reference-data--FluidRheologicalModelType.1.0.1"
+  },
+  "reference-data--FluidRheologicalModelType.1.0.1": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "FluidRheologicalModelType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--FluidRheologicalModelType:1.0.1",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ],
+    "superseded_by_latest": "reference-data--FluidRheologicalModelType.1.0.1"
   },
   "reference-data--FluidRole.1.0.0": {
     "dependencies": [
@@ -11832,7 +11891,33 @@
         "targetGroup": "abstract",
         "type": "composition"
       }
-    ]
+    ],
+    "superseded_by": "reference-data--FluidType.1.0.1",
+    "superseded_by_latest": "reference-data--FluidType.1.0.1"
+  },
+  "reference-data--FluidType.1.0.1": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "FluidType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--FluidType:1.0.1",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ],
+    "superseded_by_latest": "reference-data--FluidType.1.0.1"
   },
   "reference-data--FormationIntegrityPressureDataSource.1.0.0": {
     "dependencies": [
@@ -12230,7 +12315,33 @@
         "targetGroup": "abstract",
         "type": "composition"
       }
-    ]
+    ],
+    "superseded_by": "reference-data--ImageLightingCondition.1.0.1",
+    "superseded_by_latest": "reference-data--ImageLightingCondition.1.0.1"
+  },
+  "reference-data--ImageLightingCondition.1.0.1": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "ImageLightingCondition",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--ImageLightingCondition:1.0.1",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ],
+    "superseded_by_latest": "reference-data--ImageLightingCondition.1.0.1"
   },
   "reference-data--InSARApplication.1.0.0": {
     "dependencies": [
@@ -13910,7 +14021,33 @@
         "targetGroup": "abstract",
         "type": "composition"
       }
-    ]
+    ],
+    "superseded_by": "reference-data--PlugType.1.0.1",
+    "superseded_by_latest": "reference-data--PlugType.1.0.1"
+  },
+  "reference-data--PlugType.1.0.1": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "PlugType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--PlugType:1.0.1",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ],
+    "superseded_by_latest": "reference-data--PlugType.1.0.1"
   },
   "reference-data--PorosityMeasurementType.1.0.0": {
     "dependencies": [
@@ -14534,7 +14671,33 @@
         "targetGroup": "abstract",
         "type": "composition"
       }
-    ]
+    ],
+    "superseded_by": "reference-data--RiskCategory.1.0.1",
+    "superseded_by_latest": "reference-data--RiskCategory.1.0.1"
+  },
+  "reference-data--RiskCategory.1.0.1": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "RiskCategory",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--RiskCategory:1.0.1",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ],
+    "superseded_by_latest": "reference-data--RiskCategory.1.0.1"
   },
   "reference-data--RiskConsequenceCategory.1.0.0": {
     "dependencies": [
@@ -14610,7 +14773,33 @@
         "targetGroup": "abstract",
         "type": "composition"
       }
-    ]
+    ],
+    "superseded_by": "reference-data--RiskDiscipline.1.0.1",
+    "superseded_by_latest": "reference-data--RiskDiscipline.1.0.1"
+  },
+  "reference-data--RiskDiscipline.1.0.1": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "RiskDiscipline",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--RiskDiscipline:1.0.1",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ],
+    "superseded_by_latest": "reference-data--RiskDiscipline.1.0.1"
   },
   "reference-data--RiskHierarchyLevel.1.0.0": {
     "dependencies": [
@@ -14633,7 +14822,33 @@
         "targetGroup": "abstract",
         "type": "composition"
       }
-    ]
+    ],
+    "superseded_by": "reference-data--RiskHierarchyLevel.1.0.1",
+    "superseded_by_latest": "reference-data--RiskHierarchyLevel.1.0.1"
+  },
+  "reference-data--RiskHierarchyLevel.1.0.1": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "RiskHierarchyLevel",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--RiskHierarchyLevel:1.0.1",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ],
+    "superseded_by_latest": "reference-data--RiskHierarchyLevel.1.0.1"
   },
   "reference-data--RiskResponseStatus.1.0.0": {
     "dependencies": [
@@ -14686,7 +14901,40 @@
         "targetGroup": "reference-data",
         "type": "relation"
       }
-    ]
+    ],
+    "superseded_by": "reference-data--RiskSubCategory.1.0.1",
+    "superseded_by_latest": "reference-data--RiskSubCategory.1.0.1"
+  },
+  "reference-data--RiskSubCategory.1.0.1": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "RiskSubCategory",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--RiskSubCategory:1.0.1",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "RiskCategoryID",
+        "targetEntity": "RiskCategory",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      }
+    ],
+    "superseded_by_latest": "reference-data--RiskSubCategory.1.0.1"
   },
   "reference-data--RiskType.1.0.0": {
     "dependencies": [

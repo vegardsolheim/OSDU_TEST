@@ -12,7 +12,13 @@ is now governed by PPDM. The description has been changed to _The geological typ
 
 # Schema Changes
 
+* Changed Description
+  * Old Description: _Geological type of fault geometry, such as Thrust (thr), Reverse (rev), Normal(norm), Strike-slip._
+  * New Description: **_The geological type of fault that creates a seismic reflection._**
+
 **_No Schema Changes._**
+
+[//]: # "End of section Schema Changes"
 
 # Reference Data Changes
 
@@ -30,6 +36,8 @@ is now governed by PPDM. The description has been changed to _The geological typ
 [Back to TOC](#TOC)
 
 ---
+
+[//]: # "End of section Reference Data Changes"
 
 # Links
 

@@ -67,10 +67,10 @@ class Utility(object):
                 if lic := prv_schema.get(Constants.LICENSE_KEY):
                     # temporarily set the new schema license to the old license
                     schema[Constants.LICENSE_KEY] = lic
-                if json.dumps(schema) == json.dumps(prv_schema):
+                if json.dumps(schema, sort_keys=sort_keys) == json.dumps(prv_schema, sort_keys=sort_keys):
                     return False
                 schema[Constants.LICENSE_KEY] = new_license
-            if json.dumps(schema) == json.dumps(prv_schema):  # any other json files
+            if json.dumps(schema, sort_keys=sort_keys) == json.dumps(prv_schema, sort_keys=sort_keys):  # any other json
                 return False
         with open(path, "w", encoding=Constants.UTF8) as text_file:
             json.dump(schema, text_file, sort_keys=sort_keys, indent=2)

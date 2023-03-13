@@ -12,7 +12,13 @@ is now governed by PPDM. The description has been changed to _The position on a 
 
 # Schema Changes
 
+* Changed Description
+  * Old Description: _Position on waveform where horizon is picked such as Peak (pk), Trough (tr), Plus to Minus Zero Crossing, Minus to Plus Zero Crossing, Envelope (env)._
+  * New Description: **_The position on a seismic waveform where a reflection horizon is picked._**
+
 **_No Schema Changes._**
+
+[//]: # "End of section Schema Changes"
 
 # Reference Data Changes
 
@@ -31,6 +37,8 @@ is now governed by PPDM. The description has been changed to _The position on a 
 [Back to TOC](#TOC)
 
 ---
+
+[//]: # "End of section Reference Data Changes"
 
 # Links
 

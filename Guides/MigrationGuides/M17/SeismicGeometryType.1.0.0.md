@@ -10,11 +10,13 @@ Changes between [osdu:wks:reference-data--SeismicGeometryType:1.0.0](../../../E-
 
 # Schema Changes
 
+* Changed Description
+  * Old Description: _Standard values for the general geometrical layout of the seismic acquisition survey.  This is an hierarchical value.  The top value is like 2D, 3D, 4D, Borehole, Passive.  The second value is like NATS, WATS, Brick, Crosswell._
+  * New Description: **_Standard values for the general geometrical layout of the seismic acquisition survey.  This can be a hierarchical value (via data.ParentID).  The top value is like 2D, 3D, Borehole, Passive.  More specific values are constructed like 3D.NarrowAzimuth, 3D.WideAzimuth._**
+
 **_No Schema Changes._**
 
-[Back to TOC](#TOC)
-
----
+[//]: # "End of section Schema Changes"
 
 # Reference Data Changes
 
@@ -34,6 +36,8 @@ Changes between [osdu:wks:reference-data--SeismicGeometryType:1.0.0](../../../E-
 [Back to TOC](#TOC)
 
 ---
+
+[//]: # "End of section Reference Data Changes"
 
 # Links
 

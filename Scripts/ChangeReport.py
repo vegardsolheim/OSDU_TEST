@@ -3,7 +3,7 @@ import re
 import json
 import pathlib
 import contextlib
-from typing import Union
+from typing import Union, Tuple
 
 from Scripts.EntityDependencies import EntityDependencies
 from Scripts.Constants import Constants
@@ -27,12 +27,17 @@ class MigrationGuide(object):
                   Constants.REPORT_COLUMNS.index(HEADER_NMS[1]),
                   Constants.REPORT_COLUMNS.index(HEADER_NMS[2]),
                   Constants.REPORT_COLUMNS.index(HEADER_NMS[3])]
+    CURRENT_ENTITY = ''
     SCHEMA_CHANGES = '# Schema Changes'
     NO_SCHEMA_CHANGES = '**_No Schema Changes._**'
     REFERENCE_VALUE_CHANGES = '# Reference Data Changes'
     NO_REFERENCE_VALUE_CHANGES = '**_No Reference Value Changes._**'
     MANIFEST_SPREADSHEET = '# Value Spreadsheet and Manifest'
+    GOVERNANCE_KEY = '* Reference value type, governance model: '
     END_MANUAL_EDIT = '[//]: # "Please do not add any comments below this line. The following lines are auto-generated."'
+    END_SCHEMA_CHANGES = '[//]: # "End of section Schema Changes"'
+    END_VALUE_CHANGES = '[//]: # "End of section Reference Data Changes"'
+    BACK_TO_TOC = ['', '[Back to TOC](#TOC)', '', '---', '']
 
     def __init__(self, old_path_or_kind: str, new_path_or_kind: str):
         self.__old_kind = self.__path_to_kind(old_path_or_kind)
@@ -66,14 +71,13 @@ class MigrationGuide(object):
                  f'# Migration to `{self.__new_kind}`', '',
                  f'Changes between {old_link} and {new_link} are listed below.', '',
                  MigrationGuide.END_MANUAL_EDIT, '',
-                 MigrationGuide.SCHEMA_CHANGES, '',
-                 '[Back to TOC](#TOC)', '',
-                 '---', '']
+                 MigrationGuide.SCHEMA_CHANGES, *MigrationGuide.BACK_TO_TOC,
+                 MigrationGuide.END_SCHEMA_CHANGES, '']
         if self.__group_type == Constants.REFERENCE_DATA_GROUP_TYPE:
             lines.extend([MigrationGuide.REFERENCE_VALUE_CHANGES, '',
-                          MigrationGuide.MANIFEST_SPREADSHEET, '',
-                          '[Back to TOC](#TOC)', '',
-                          '---', ''])
+                          MigrationGuide.MANIFEST_SPREADSHEET,
+                          *MigrationGuide.BACK_TO_TOC,
+                          MigrationGuide.END_VALUE_CHANGES, ''])
         lines.extend(['# Links', '',
                       '* [Back to Milestone](README.md)',
                       '* [Back to Migration Guides](../README.md)',
@@ -119,13 +123,18 @@ class MigrationGuide(object):
                 return  # we keep old migration guides untouched
             version = '.'.join(superseded.split(Constants.SEPARATOR_UNESCAPED)[-1].split('.')[-3:])
             entity = EntityDependencies.ENTITY_DEPENDENCIES[superseded].get(EntityDependencies.ENTITY_NAME)
+            MigrationGuide.CURRENT_ENTITY = entity
             superseded_md_path = os.path.join(folder, f'{entity}.{version}.md')
             if os.path.isfile(superseded_md_path):
-                old_property_doc = MigrationGuide.__read_property_doc(md_path, Constants.REPORT_COLUMNS, md_path)
-                new_property_doc = MigrationGuide.__read_property_doc(superseded_md_path, Constants.REPORT_COLUMNS,
-                                                                      md_path)
-                changed_properties = MigrationGuide.__changed_properties(old_property_doc, new_property_doc)
-                MigrationGuide.__merge_changed_properties(migration_guide, changed_properties, superseded_md_path)
+                old_property_doc, old_info = MigrationGuide.__read_property_doc(md_path,
+                                                                                Constants.REPORT_COLUMNS, md_path)
+                new_property_doc, new_info = MigrationGuide.__read_property_doc(superseded_md_path,
+                                                                                Constants.REPORT_COLUMNS, md_path)
+                changed_properties, changed_info = MigrationGuide.__changed_properties(old_property_doc, old_info,
+                                                                                       new_property_doc, new_info)
+                MigrationGuide.__merge_changed_properties(migration_guide, changed_properties,
+                                                          changed_info, superseded_md_path)
+            MigrationGuide.CURRENT_ENTITY = ''  # reset
 
     @staticmethod
     def __find_migration_guide(base_name: str) -> str:
@@ -139,8 +148,16 @@ class MigrationGuide(object):
         return False
 
     @staticmethod
-    def __changed_properties(old_property_doc: dict[str], new_property_doc: dict[str]) -> list[str]:
+    def __changed_properties(old_property_doc: dict[str, str], old_info: dict[str, str],
+                             new_property_doc: dict[str, str], new_info: dict[str, str]) -> Tuple[list[str], list[str]]:
         lines = []
+        info_lines = []
+        for key, n_info in new_info.items():
+            o_info = old_info.get(key, f'No {key}')
+            if o_info != n_info:
+                info_lines.extend([f'* Changed {key}',
+                                   f'  * Old {key}: _{o_info}_',
+                                   f'  * New {key}: **_{n_info}_**', ''])
         for key, new_doc in new_property_doc.items():
             old_doc = old_property_doc.get(key, '')
             if old_doc and old_doc != new_doc:
@@ -157,16 +174,19 @@ class MigrationGuide(object):
             change_doc = [Constants.REPORT_COLUMNS[i] for i in MigrationGuide.HEADER_IDS]
             change_doc.append('Migration/Recommendation')
             lines = ['|' + '|'.join(change_doc) + '|', ('|' + '|'.join(['-----'] * len(change_doc)) + '|'), *lines]
-        return lines
+        return lines, info_lines
 
     @staticmethod
-    def __read_property_doc(path_or_list: Union[str, list[str]], headers: list[str], er_path=None) -> dict[str, str]:
+    def __read_property_doc(path_or_list: Union[str, list[str]], headers: list[str], er_path=None) -> \
+            Tuple[dict[str, str], dict[str, str]]:
         result = {}
+        info = {}
         if isinstance(path_or_list, list):
             lines = path_or_list
         else:
             lines = Utility.load_md(path_or_list)
-        for line in lines:
+        description_found = False
+        for i, line in enumerate(lines):
             if line.startswith('|Usage Kind') or line.startswith('|`id` with prefix'):
                 break  # we are done
             if line.startswith('|'):
@@ -179,7 +199,12 @@ class MigrationGuide(object):
                 ):
                     line = MigrationGuide.__adjust_relative_path(line, er_path) if er_path else line
                     result[parts[1]] = line
-        return result
+            elif line.startswith(f'# {MigrationGuide.CURRENT_ENTITY}') and not description_found:
+                info['Description'] = lines[i+1] if not lines[i+1].startswith('* Source') else 'No description.'
+                description_found = True
+            elif line.startswith(MigrationGuide.GOVERNANCE_KEY):
+                info['Governance'] = line.replace(MigrationGuide.GOVERNANCE_KEY, '')
+        return result, info
 
     @staticmethod
     def __adjust_relative_path(line: str, er_path: str) -> str:
@@ -198,11 +223,12 @@ class MigrationGuide(object):
         return ']('.join(result)
 
     @staticmethod
-    def __merge_changed_properties(mig_md_path: str, changed_properties: list[str], superseded_md_path: str):
+    def __merge_changed_properties(mig_md_path: str, changed_properties: list[str], info_changed: list[str],
+                                   superseded_md_path: str):
         if mig_lines := Utility.load_md(mig_md_path):
             schema_changes = MigrationGuide.__schema_changes_section(changed_properties, mig_lines)
             # now merge
-            new_mig_lines = MigrationGuide.__merge_schema_changes(mig_lines, schema_changes)
+            new_mig_lines = MigrationGuide.__merge_schema_changes(mig_lines, schema_changes, info_changed)
             new_mig_lines = new_mig_lines or mig_lines  # if merge did not succeed, keep old report
             if os.path.basename(os.path.dirname(superseded_md_path)) == Constants.REFERENCE_DATA_GROUP_TYPE:
                 ref_value_changes = ReferenceValueChanges(mig_md_path, superseded_md_path).get_table()
@@ -211,22 +237,23 @@ class MigrationGuide(object):
             Utility.save_md(new_mig_lines, mig_md_path)
 
     @staticmethod
-    def __merge_schema_changes(mig_lines: list[str], schema_changes: list[str]) -> list[str]:
+    def __merge_schema_changes(mig_lines: list[str], schema_changes: list[str], info_changed: list[str]) -> list[str]:
         new_mig_lines = []
         started = False
         for i, line in enumerate(mig_lines):
-            if not started and (line.startswith(MigrationGuide.SCHEMA_CHANGES) or \
+            if not started and (line.startswith(MigrationGuide.SCHEMA_CHANGES) or
                                 (line.startswith('|') and
                                  line.split('|')[1].strip() == MigrationGuide.HEADER_NMS[0] and
                                  mig_lines[i + 1].split('|')[1].strip().startswith('---'))):
                 new_mig_lines = mig_lines[:i]
-                new_mig_lines.extend([MigrationGuide.SCHEMA_CHANGES, '', *schema_changes, ''])
+                new_mig_lines.extend([MigrationGuide.SCHEMA_CHANGES, '', *info_changed, *schema_changes, '',
+                                      MigrationGuide.END_SCHEMA_CHANGES])
                 started = True
-            elif line.startswith('|') or (started and (not line or line == MigrationGuide.NO_SCHEMA_CHANGES)):
-                continue  # continue skip the previous table
-            elif started:
-                new_mig_lines.extend(mig_lines[i:])
-                break
+            elif started and line.startswith(MigrationGuide.END_SCHEMA_CHANGES):
+                new_mig_lines.extend(mig_lines[i+1:])
+                break  # done with the merge
+            else:
+                continue
         return new_mig_lines
 
     @staticmethod
@@ -239,16 +266,14 @@ class MigrationGuide(object):
                                  line.split('|')[1].strip() == ReferenceValueChanges.HEADERS[0] and
                                  mig_lines[i + 1].split('|')[1].strip().startswith('---'))):
                 new_mig_lines = mig_lines[:i]
-                new_mig_lines.extend([MigrationGuide.REFERENCE_VALUE_CHANGES, '', *ref_value_changes, ''])
+                new_mig_lines.extend([MigrationGuide.REFERENCE_VALUE_CHANGES, '', *ref_value_changes,
+                                      MigrationGuide.END_VALUE_CHANGES])
                 started = True
-            elif line.startswith('|') or (started and (not line or
-                                                       line == MigrationGuide.NO_REFERENCE_VALUE_CHANGES or
-                                                       line.startswith(MigrationGuide.MANIFEST_SPREADSHEET) or
-                                                       line.startswith('* '))):
-                continue  # continue skip the previous table
-            elif started:
-                new_mig_lines.extend(mig_lines[i:])
-                break
+            elif started and line.startswith(MigrationGuide.END_VALUE_CHANGES):
+                new_mig_lines.extend(mig_lines[i + 1:])
+                break  # done with the merge
+            else:
+                continue
         return new_mig_lines
 
     @staticmethod
@@ -258,7 +283,7 @@ class MigrationGuide(object):
         for _, new_line in enumerate(changed_properties, start=2):
             parts = new_line.split('|')
             new_changes[parts[1]] = new_line
-        old_changes = MigrationGuide.__read_property_doc(mig_lines, MigrationGuide.HEADER_NMS)
+        old_changes, info = MigrationGuide.__read_property_doc(mig_lines, MigrationGuide.HEADER_NMS)
         for key, new_line in new_changes.items():
             if key in old_changes:
                 table.append(old_changes[key])
@@ -266,6 +291,8 @@ class MigrationGuide(object):
                 table.append(new_line)
         if not table:
             table.append(MigrationGuide.NO_SCHEMA_CHANGES)
+        else:
+            table.extend(MigrationGuide.BACK_TO_TOC)
         return table
 
 
@@ -305,10 +332,9 @@ class ReferenceValueChanges(object):
             if self.__changes:
                 result.extend([Utility.format_table_row(self.HEADERS), Utility.format_table_row(self.HEADER_SEP)])
                 result.extend(Utility.format_table_row(change) for change in self.__changes)
-                result.extend(self.__manifests)
             else:
-                result.extend([MigrationGuide.REFERENCE_VALUE_CHANGES, '',
-                               MigrationGuide.NO_REFERENCE_VALUE_CHANGES, ''])
+                result.append(MigrationGuide.NO_REFERENCE_VALUE_CHANGES)
+            result.extend([*self.__manifests, *MigrationGuide.BACK_TO_TOC])
         else:
             result.extend([MigrationGuide.REFERENCE_VALUE_CHANGES, '', '**_Error obtaining change data._**', ''])
         return result
@@ -538,12 +564,26 @@ class ChangeReport(object):
                 Logger.log_error_or_warning(result)
                 all_errors = '\n'.join(errors)
                 Logger.log_error_or_warning(all_errors)
+                file_path = ChangeReport.__trace_to_source_schema(younger)
+                ItemsRequiringUpdates.add_required_update(ItemsRequiringUpdates.SCHEMAS, file_path)
                 result = '; {}<br />{}'.format(result.replace('->', '&rarr;'), all_errors.replace('\n', '<br />'))
             else:
                 result = '; Conformal with semantic versioning'
             MigrationGuide(older, younger)
             Logger.stage_info_pop()
         return result
+
+    @staticmethod
+    def __trace_to_source_schema(generated_path: str) -> str:
+        gt = os.path.basename(os.path.dirname(generated_path))
+        xls  = os.path.splitext(os.path.basename(generated_path))[0] + Constants.EXCEL_EXTENSION
+        if gt == Constants.REFERENCE_DATA_GROUP_TYPE:
+            xls = f'{Constants.REF_DATA_SCHEMA_WORKBOOK_PREFIX}{xls}'
+        xls = os.path.join(Constants.SCHEMA_ROOT, *Constants.PROPOSALS_FOLDER, gt, xls)
+        if os.path.isfile(xls):
+            return xls
+        js = os.path.splitext(os.path.basename(generated_path))[0] + Constants.JSON_EXTENSION
+        return os.path.join(Constants.SCHEMA_ROOT, *Constants.AUTHORING_FOLDER, gt, js)
 
     def __save_report(self):
         if not self.last_upd:
@@ -692,9 +732,10 @@ class ChangeReport(object):
             Utility.save_md(lines, path)
 
 
-# if __name__ == '__main__':
-    # MigrationGuide.update_guide('reference-data--CorePreservationType.1.0.0',
-    #                             '/Users/admin/Public/PyCharm/osdu-schema/E-R/reference-data/CorePreservationType.1.0.0.md')
+if __name__ == '__main__':
+    MigrationGuide('osdu:wks:reference-data--ActivityCode:1.0.0', 'osdu:wks:reference-data--ActivityCode:1.0.1')
+    MigrationGuide.update_guide('reference-data--ActivityCode.1.0.0',
+                                'C:\\Users\\gehrmann\\git_repos\\PyCharm\\osdu-schema\\E-R\\reference-data\\ActivityCode.1.0.0.md')
     # MigrationGuide.update_guide('abstract--AbstractWPCActivity.1.0.0',
     #                            '/Users/admin/Public/PyCharm/osdu-schema/E-R/abstract/AbstractWPCActivity.1.0.0.md')
     # ChangeReport.update_change_report_links()
