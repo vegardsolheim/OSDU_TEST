@@ -1202,3 +1202,6 @@ Changes to entity schemas:
        a sibling to work-product-component--SeismicFieldTraceData representing the business object for the field data.
        The type is modelled similar to the SeismicTraceData, however as a separate type to avoid mixing with the
        processed data.
+4. **Well Domain**<br>
+   Extensions to HoleSection, see [migration guide](../Guides/MigrationGuides/M17/HoleSection.1.1.0.md) and
+   updated [documentation](./master-data/HoleSection.1.2.0.md).

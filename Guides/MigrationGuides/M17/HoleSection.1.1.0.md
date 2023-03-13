@@ -10,6 +10,10 @@ Changes between [osdu:wks:master-data--HoleSection:1.1.0](../../../E-R/master-da
 
 # Schema Changes
 
+* Changed Description
+  * Old Description: _A section of a wellbore of a constant diameter_
+  * New Description: **_A section of a wellbore drilled with a constant bit and/or under-reamer diameter_**
+
 |Cumulative Name|Value Type|Title|Description|Migration/Recommendation|
 |-----|-----|-----|-----|-----|
 |data.WellboreID &rarr; [Wellbore](../../../E-R/master-data/Wellbore.1.3.0.md)|string|Wellbore ID|Parent Wellbore Identifier|Changed|
@@ -29,6 +33,9 @@ Changes between [osdu:wks:master-data--HoleSection:1.1.0](../../../E-R/master-da
 [Back to TOC](#TOC)
 
 ---
+
+
+[//]: # "End of section Schema Changes"
 
 # Links
 
