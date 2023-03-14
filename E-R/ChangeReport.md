@@ -1202,3 +1202,7 @@ Changes to entity schemas:
        a sibling to work-product-component--SeismicFieldTraceData representing the business object for the field data.
        The type is modelled similar to the SeismicTraceData, however as a separate type to avoid mixing with the
        processed data.
+4. **Well Domain**<br>
+    1. New, incremental version of [`osdu:wks:work-product-component--TubularAssembly:1.1.0`](./work-product-component/TubularAssembly.1.1.0.md) 
+       with an explicit VerticalMeasurement structure as in other wellbore related entities. 
+       [Migration guide](../Guides/MigrationGuides/M17/TubularAssembly.1.0.0.md).
