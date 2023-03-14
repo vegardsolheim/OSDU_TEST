@@ -165,7 +165,10 @@ class MigrationGuide(object):
             elif old_doc:
                 continue
             else:
-                status = 'Added property'
+                if old_doc := old_property_doc.get(key.replace('~', '')):
+                    status = 'Deprecated'
+                else:
+                    status = 'Added property'
             parts = new_doc.split('|')
             change_doc = [parts[i + 1] for i in MigrationGuide.HEADER_IDS]
             change_doc.append(status)
@@ -733,9 +736,9 @@ class ChangeReport(object):
 
 
 if __name__ == '__main__':
-    MigrationGuide('osdu:wks:reference-data--ActivityCode:1.0.0', 'osdu:wks:reference-data--ActivityCode:1.0.1')
-    MigrationGuide.update_guide('reference-data--ActivityCode.1.0.0',
-                                'C:\\Users\\gehrmann\\git_repos\\PyCharm\\osdu-schema\\E-R\\reference-data\\ActivityCode.1.0.0.md')
+    MigrationGuide('osdu:wks:work-product-component--WellLog:1.2.0', 'osdu:wks:work-product-component--WellLog:1.3.0')
+    MigrationGuide.update_guide('work-product-component--WellLog.1.2.0',
+                                '/Users/admin/Public/PyCharm/osdu-schema/E-R/work-product-component/WellLog.1.2.0.md')
     # MigrationGuide.update_guide('abstract--AbstractWPCActivity.1.0.0',
     #                            '/Users/admin/Public/PyCharm/osdu-schema/E-R/abstract/AbstractWPCActivity.1.0.0.md')
     # ChangeReport.update_change_report_links()
