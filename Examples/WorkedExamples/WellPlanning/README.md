@@ -318,9 +318,9 @@ which can be seen below.
 
 <details>
 
-<summary markdown="span">HoleSection Example Record</summary>
+<summary markdown="span">Planned HoleSection 1 Example Record</summary>
 
-<OsduImportJSON>[HoleSection Example Record, Full](./master-data/HoleSection1.json#only.data)</OsduImportJSON>
+<OsduImportJSON>[Planned HoleSection 1 Example Record, Full](./master-data/HoleSection1.json#only.data)</OsduImportJSON>
 
 ```json
 {
@@ -332,6 +332,165 @@ which can be seen below.
     "Comment": "SURFACE",
     "MeasuredDepthTop": 9.144,
     "MeasuredDepthBase": 274.32
+  }
+}
+```
+</details>
+
+<details>
+
+<summary markdown="span">Planned HoleSection 2 Example Record</summary>
+
+<OsduImportJSON>[Planned HoleSection 2 Example Record, Full](./master-data/HoleSection2.json#only.data)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "ExistenceKind": "namespace:reference-data--ExistenceKind:planned:",
+    "WellboreID": "namespace:master-data--Wellbore:bfa6c73d-4b12-4980-be91-80ce7cdb3291:1635454816654",
+    "Name": "0.311 m",
+    "Size": 0.31115,
+    "Comment": "INTERMEDIATE",
+    "MeasuredDepthTop": 274.32,
+    "MeasuredDepthBase": 1066.8
+  }
+}
+```
+</details>
+
+<details>
+
+<summary markdown="span">Planned HoleSection 3 Example Record</summary>
+
+<OsduImportJSON>[Planned HoleSection 3 Example Record, Full](./master-data/HoleSection3.json#only.data)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "ExistenceKind": "namespace:reference-data--ExistenceKind:planned:",
+    "WellboreID": "namespace:master-data--Wellbore:bfa6c73d-4b12-4980-be91-80ce7cdb3291:1635454816654",
+    "Name": "0.216 m",
+    "Size": 0.21589999999999998,
+    "Comment": "PRODUCTION",
+    "MeasuredDepthTop": 1066.8,
+    "MeasuredDepthBase": 3304.374898
+  }
+}
+```
+</details>
+
+With the following WellActivity record:
+
+<details>
+
+<summary markdown="span">WellActivity Record</summary>
+
+<OsduImportJSON>[WellActivity 3 Example Record, Full](./master-data/WellActivity.json#only.data)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "ExistenceKind": "namespace:reference-data--ExistenceKind:Actual:",
+    "Name": "Example exploration well Drilling operation",
+    "WellID": "namespace:master-data--Well:920c7e6d-1e9f-496d-ba4f-fe5bf5503d57:",
+    "WellActivityType": "namespace:reference-data--WellActivityType:DRO:",
+    "WellActivityDescription": "Drill 'JORGE' exploration well to 8-1/2\" TD into Big Formation",
+    "WellActivityObjective": [
+      "Dryhole Activities"
+    ],
+    "EstimatedDuration": 60,
+    "StartDateTime": "2023-01-15T17:30:00+0000",
+    "EndDateTime": "2023-03-27T23:59:00+0000",
+    "DataQCName": "Joe Bloggs",
+    "DataQCDate": "2023-04-15T00:00:00+0000",
+    "IsPerformanceBenchmarkSubmitted": true,
+    "PerformanceBenchmarkSubmitter": "Joe Bloggs",
+    "Comments": "Final Well Status Diagram submitted 15-April-2023 (JB)",
+    "Customer": "Big Oil",
+    "StewardingCompanyTeam": "An Operator Drilling Team"
+  }
+}
+```
+</details>
+
+the actual HoleSections are drilled:
+
+<details>
+
+<summary markdown="span">Actual HoleSection 1 Example Record</summary>
+
+<OsduImportJSON>[Actual HoleSection 1 Example Record, Full](./master-data/HoleSectionActual1.json#only.data)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "ExistenceKind": "namespace:reference-data--ExistenceKind:Actual:",
+    "VerticalMeasurement.VerticalReferenceID": "KB",
+    "StartDateTime": "2023-01-13T00:00:00+0000",
+    "EndDateTime": "2023-03-15T02:30:00+0000",
+    "DrillingActivityCode": "SURF",
+    "IsPilotHole": false,
+    "WellboreID": "namespace:master-data--Wellbore:bfa6c73d-4b12-4980-be91-80ce7cdb3291:",
+    "Name": "17-1/2\" Surface Hole Section",
+    "Size": 17.5,
+    "MeasuredDepthTop": 10,
+    "MeasuredDepthBase": 275,
+    "PlannedMeasuredDepthBase": 274.32,
+    "Comment": "16\" shoe set at 271.5m BRKB"
+  }
+}
+```
+</details>
+
+<details>
+
+<summary markdown="span">Actual HoleSection 2 Example Record</summary>
+
+<OsduImportJSON>[Actual HoleSection 2 Example Record, Full](./master-data/HoleSectionActual2.json#only.data)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "ExistenceKind": "namespace:reference-data--ExistenceKind:Actual:",
+    "VerticalMeasurement.VerticalReferenceID": "KB",
+    "StartDateTime": "2023-01-16T06:00:00+0000",
+    "EndDateTime": "2023-03-21T09:45:00+0000",
+    "DrillingActivityCode": "INT",
+    "IsPilotHole": false,
+    "WellboreID": "namespace:master-data--Wellbore:bfa6c73d-4b12-4980-be91-80ce7cdb3291:",
+    "Name": "12-1/4\" Intermediate Hole Section",
+    "Size": 12.25,
+    "MeasuredDepthTop": 175,
+    "MeasuredDepthBase": 1075,
+    "PlannedMeasuredDepthBase": 1066.8,
+    "Comment": "FIT conducted at 278m - successful. 9-5/8\" shoe set at 1071m BRKB"
+  }
+}
+```
+</details>
+
+<details>
+
+<summary markdown="span">Actual HoleSection 3 Example Record</summary>
+
+<OsduImportJSON>[Actual HoleSection 3 Example Record, Full](./master-data/HoleSectionActual3.json#only.data)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "ExistenceKind": "namespace:reference-data--ExistenceKind:Actual:",
+    "VerticalMeasurement.VerticalReferenceID": "KB",
+    "StartDateTime": "2023-01-22T17:30:00+0000",
+    "EndDateTime": "2023-03-23T21:45:00+0000",
+    "DrillingActivityCode": "PROD",
+    "IsPilotHole": false,
+    "WellboreID": "namespace:master-data--Wellbore:bfa6c73d-4b12-4980-be91-80ce7cdb3291:",
+    "Name": "8-1/2\" Production Hole Section",
+    "Size": 8.5,
+    "MeasuredDepthTop": 1075,
+    "MeasuredDepthBase": 3315,
+    "PlannedMeasuredDepthBase": 3304.4,
+    "Comment": "FIT conducted at 1078m - successful. Drilled into Big Formation at 3310m BRKB"
   }
 }
 ```
