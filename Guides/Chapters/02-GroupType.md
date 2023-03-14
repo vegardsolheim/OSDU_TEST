@@ -124,8 +124,9 @@ two or more separate files. These are some characteristics of work product compo
 - They are typically about a business object which is master data; for example, they may be measurements or
   observations from that business object, or derivatives and interpretations of those original outputs
 
-  Note: Files (dataset group-type) are described by work product components, not master data. Any file related to a master data object is
-  just that – a relation, not the master data itself. That is why master data never has its own files.
+  Note: Files (dataset group-type) are described by work product components, not master data. Any file related to a
+  master data object is just that – a relation, not the master data itself. That is why master data never has its own
+  files.
 
 - As work product components are metadata about digital objects, copies and derivatives can be created at will, making
   identification arbitrary; that is, there is not a natural identifier that exists outside the digital world and
@@ -155,6 +156,11 @@ two or more separate files. These are some characteristics of work product compo
   authoritative record, but it designates a work product component that is preferred over similar objects. This is the
   case when the object has been through some assurance process that allows it to be labeled as superior, which is the
   purpose of the `TechnicalAssurance` property (see [Chapter 6](06-LifecycleProperties.md)).
+
+- Work product components may refer exclusively to content in Domain Data Management Services (DDMS)
+
+  Then no dataset records would be associated with the work product-component. Examples for such cases are
+  work-product-components with content managed in a time-series database acting as DDMS.
 
 ### 2.4.1 Content
 
