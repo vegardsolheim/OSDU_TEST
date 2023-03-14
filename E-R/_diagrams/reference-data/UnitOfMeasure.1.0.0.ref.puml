@@ -54,6 +54,7 @@ PerforationJob  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
 RockSample  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
 RockSampleAnalysis  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
 SeismicAcquisitionSurvey  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
+TubularAssembly  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
 Well  →  VerticalMeasurements[].VerticalMeasurementUnitOfMeasureID
 WellLog  →  SeismicReferenceElevation.VerticalMeasurementUnitOfMeasureID
 WellLog  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
@@ -168,6 +169,8 @@ SeismicFieldTraceData  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
 SeismicFieldTraceData  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
 SeismicTraceData  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
 SeismicTraceData  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
+TubularAssembly  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
+TubularAssembly  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
 VelocityModeling  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
 VelocityModeling  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
 }
