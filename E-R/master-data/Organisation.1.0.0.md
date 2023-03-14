@@ -246,6 +246,8 @@ A legal or administrative body, institution, or company, or any of its divisions
 | Referred to by | [WellLog.1.1.0](../work-product-component/WellLog.1.1.0.md) | CompanyID | one |  |
 | Referred to by | [WellLog.1.2.0](../work-product-component/WellLog.1.2.0.md) | ServiceCompanyID | one |  |
 | Referred to by | [WellLog.1.2.0](../work-product-component/WellLog.1.2.0.md) | CompanyID | one |  |
+| Referred to by | [WellLog.1.3.0](../work-product-component/WellLog.1.3.0.md) | ServiceCompanyID | one |  |
+| Referred to by | [WellLog.1.3.0](../work-product-component/WellLog.1.3.0.md) | CompanyID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
