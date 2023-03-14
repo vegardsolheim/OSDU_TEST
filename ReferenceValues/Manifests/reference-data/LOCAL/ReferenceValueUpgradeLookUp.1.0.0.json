@@ -759,9 +759,8 @@
         ]
       },
       "data": {
-        "Name": "ProspectType",
-        "Description": "Reference value upgrade look-up table and usage references for ProspectType.",
         "Code": "ProspectType",
+        "Description": "Reference value upgrade look-up table and usage references for ProspectType.",
         "IsComplexUpgrade": false,
         "LookUp": {
           "{{NAMESPACE}}:reference-data--ProspectType:StructuralStratigraphic.Hybrid:": {
@@ -771,6 +770,7 @@
             "SupersededBy": "{{NAMESPACE}}:reference-data--ProspectType:Unconventional.Hydrodynamic:"
           }
         },
+        "Name": "ProspectType",
         "UsingKinds": {
           "osdu:wks:master-data--ActivityPlan:1.0.0": [
             {
@@ -1622,6 +1622,12 @@
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
             }
           ],
+          "osdu:wks:work-product-component--TubularAssembly:1.1.0": [
+            {
+              "Path": "data.GeoContexts[].GeoTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+            }
+          ],
           "osdu:wks:work-product-component--TubularComponent:1.0.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
@@ -1743,8 +1749,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA 5934185f.",
-        "CommitDate": "2023-03-09T09:47:25+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA d4676854.",
+        "CommitDate": "2023-03-14T16:49:17+00:00"
       }
     },
     {
@@ -2290,9 +2296,8 @@
         ]
       },
       "data": {
-        "Name": "VerticalMeasurementPath",
-        "Description": "Reference value upgrade look-up table and usage references for VerticalMeasurementPath.",
         "Code": "VerticalMeasurementPath",
+        "Description": "Reference value upgrade look-up table and usage references for VerticalMeasurementPath.",
         "IsComplexUpgrade": false,
         "LookUp": {
           "{{NAMESPACE}}:reference-data--VerticalMeasurementPath:ELEV:": {
@@ -2305,6 +2310,7 @@
             "SupersededBy": "{{NAMESPACE}}:reference-data--VerticalMeasurementPath:TrueVerticalDepth:"
           }
         },
+        "Name": "VerticalMeasurementPath",
         "UsingKinds": {
           "osdu:wks:master-data--Coring:1.0.0": [
             {
@@ -2462,6 +2468,12 @@
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
             }
           ],
+          "osdu:wks:work-product-component--TubularAssembly:1.1.0": [
+            {
+              "Path": "data.VerticalMeasurement.VerticalMeasurementPathID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
+          ],
           "osdu:wks:work-product-component--WellLog:1.0.0": [
             {
               "Path": "data.VerticalMeasurement.VerticalMeasurementPathID",
@@ -2531,8 +2543,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA 533be1e6.",
-        "CommitDate": "2023-02-21T06:31:54+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA d4676854.",
+        "CommitDate": "2023-03-14T16:49:17+00:00"
       }
     },
     {
@@ -2555,9 +2567,8 @@
         ]
       },
       "data": {
-        "Name": "VerticalMeasurementType",
-        "Description": "Reference value upgrade look-up table and usage references for VerticalMeasurementType.",
         "Code": "VerticalMeasurementType",
+        "Description": "Reference value upgrade look-up table and usage references for VerticalMeasurementType.",
         "IsComplexUpgrade": false,
         "LookUp": {
           "{{NAMESPACE}}:reference-data--VerticalMeasurementType:AP:": {
@@ -2636,6 +2647,7 @@
             "SupersededBy": "{{NAMESPACE}}:reference-data--VerticalMeasurementType:TieInPoint:"
           }
         },
+        "Name": "VerticalMeasurementType",
         "UsingKinds": {
           "osdu:wks:master-data--Coring:1.0.0": [
             {
@@ -2859,6 +2871,12 @@
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
             }
           ],
+          "osdu:wks:work-product-component--TubularAssembly:1.1.0": [
+            {
+              "Path": "data.VerticalMeasurement.VerticalMeasurementTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
+          ],
           "osdu:wks:work-product-component--VelocityModeling:1.0.0": [
             {
               "Path": "data.VerticalMeasurementTypeID",
@@ -2940,8 +2958,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA 533be1e6.",
-        "CommitDate": "2023-02-21T06:31:54+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA d4676854.",
+        "CommitDate": "2023-03-14T16:49:17+00:00"
       }
     }
   ]
