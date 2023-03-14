@@ -1,6 +1,6 @@
 {
   "id": "osdu:work-product-component--TubularAssembly:b821e627-44cd-4be7-8e24-0fc21bd63f87",
-  "kind": "osdu:wks:work-product-component--TubularAssembly:1.0.0",
+  "kind": "osdu:wks:work-product-component--TubularAssembly:1.1.0",
   "version": 1635454821643,
   "legal": {
     "legaltags": [
@@ -21,6 +21,13 @@
   "data": {
     "ExistenceKind": "namespace:reference-data--ExistenceKind:planned:",
     "TubularAssemblyTypeID": "namespace:reference-data--TubularAssemblyType:drilling:",
+    "VerticalMeasurement": {
+      "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:RotaryTable:",
+      "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:TrueVerticalHeight:",
+      "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
+      "VerticalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5714:",
+      "VerticalMeasurement": 1091.14
+    },
     "ExtensionProperties": {
       "NameWell": "Jorge_Well-01",
       "NameWellbore": "Jorge_Well-01",
