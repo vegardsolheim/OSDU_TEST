@@ -135,6 +135,7 @@ CompressionMethodType  →  NameAlias[].AliasNameTypeID
 ContactRoleType  →  NameAlias[].AliasNameTypeID
 ContractorType  →  NameAlias[].AliasNameTypeID
 ConventionalCoreType  →  NameAlias[].AliasNameTypeID
+ConveyanceMethod  →  NameAlias[].AliasNameTypeID
 CoordinateReferenceSystem  →  NameAlias[].AliasNameTypeID
 CoordinateTransformation  →  NameAlias[].AliasNameTypeID
 CorePreservationType  →  NameAlias[].AliasNameTypeID
@@ -368,6 +369,7 @@ WellRole  →  NameAlias[].AliasNameTypeID
 WellSiteProductType  →  NameAlias[].AliasNameTypeID
 WellStatusSummary  →  NameAlias[].AliasNameTypeID
 WellTechnologyApplied  →  NameAlias[].AliasNameTypeID
+WellboreFluidType  →  NameAlias[].AliasNameTypeID
 WellboreOpeningStateType  →  NameAlias[].AliasNameTypeID
 WellboreOpeningType  →  NameAlias[].AliasNameTypeID
 WellboreReason  →  NameAlias[].AliasNameTypeID

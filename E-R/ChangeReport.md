@@ -1178,7 +1178,11 @@ Changes to entity schemas:
    2. New [`osdu:wks:reference-data--WellboreOpeningType:1.0.0`](./reference-data/WellboreOpeningType.1.0.0.md) with
        the [following values](../ReferenceValues/ChangeLogs/M17/README.md#wellboreopeningtype100) used by the latest
        version of [WellboreOpening:1.1.0](./master-data/WellboreOpening.1.1.0.md)
-   3. Governance change to Well Planning related reference value list (from FIXED &rarr: OPEN)
+   3. New [`osdu:wks:reference-data--ConveyanceMethod:1.0.0`](./reference-data/ConveyanceMethod.1.0.0.md) used by 
+      [osdu:wks:work-product-component--WellLog:1.3.0](./work-product-component/WellLog.1.3.0.md).
+   4. New [`osdu:wks:reference-data--WellboreFluidType:1.0.0`](./reference-data/WellboreFluidType.1.0.0.md) used by 
+      [osdu:wks:work-product-component--WellLog:1.3.0](./work-product-component/WellLog.1.3.0.md).
+   5. Governance change to Well Planning related reference value list (from FIXED &rarr: OPEN)
       1. [Migration guide for `osdu:wks:reference-data--ActivityCode:1.0.1`](../Guides/MigrationGuides/M17/ActivityCode.1.0.0.md)
       2. [Migration guide for `osdu:wks:reference-data--FluidRheologicalModelType:1.0.1`](../Guides/MigrationGuides/M17/FluidRheologicalModelType.1.0.0.md)
       3. [Migration guide for `osdu:wks:reference-data--FluidType:1.0.1`](../Guides/MigrationGuides/M17/FluidType.1.0.0.md)
@@ -1202,6 +1206,9 @@ Changes to entity schemas:
        a sibling to work-product-component--SeismicFieldTraceData representing the business object for the field data.
        The type is modelled similar to the SeismicTraceData, however as a separate type to avoid mixing with the
        processed data.
-4. **Well Domain**<br>
-   Extensions to HoleSection, see [migration guide](../Guides/MigrationGuides/M17/HoleSection.1.1.0.md) and
-   updated [documentation](./master-data/HoleSection.1.2.0.md).
+4. **Well Domain**
+    1. Revision of [osdu:wks:work-product-component--WellLog:1.3.0](./work-product-component/WellLog.1.3.0.md) to
+       disclose mud/fluid and conveyance method during
+       logging. [Migration guide for WellLog:1.3.0](../Guides/MigrationGuides/M17/WellLog.1.2.0.md).
+    3. Extensions to HoleSection, see [migration guide](../Guides/MigrationGuides/M17/HoleSection.1.1.0.md) and
+       updated [documentation](./master-data/HoleSection.1.2.0.md).
