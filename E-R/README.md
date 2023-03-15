@@ -183,7 +183,7 @@ Total number of schemas in this group-type: 50
 
 ## "reference-data" Schemas
 
-Total number of schemas in this group-type: 282
+Total number of schemas in this group-type: 283
 
 * [ActivityCode.1.0.1](reference-data/ActivityCode.1.0.1.md) &mdash; _A list of hierarchical Well Operations Reporting Codes. OSDU Data Definition delivered content is considered a default, which can be extended by operators. Extensions should avoid re-defining OSDU codes by applying namespace prefixes; populating the AttributionAuthority is also recommended._
 * [ActivityLevel.1.0.0](reference-data/ActivityLevel.1.0.0.md) &mdash; _Proposed reference values: L1, L2, L3, L4, L5, L6_
@@ -448,7 +448,7 @@ Total number of schemas in this group-type: 282
 * [WellActivityPhaseType.1.0.0](reference-data/WellActivityPhaseType.1.0.0.md) &mdash; _Key milestones in a well activity program, usually based on the major sections of the well or non well-related work_
 * [WellActivityProgramType.1.0.0](reference-data/WellActivityProgramType.1.0.0.md) &mdash; _Type of well activity program. Can be "Primary" or "Contingency"_
 * [WellActivityType.1.0.0](reference-data/WellActivityType.1.0.0.md) &mdash; _The type of well activity being conducted._
-* [WellboreFluidType.1.0.0](reference-data/WellboreFluidType.1.0.0.md) &mdash; _The type of fluid present in the wellbore at the time of the logging activity. This is not to be confused with the WellProductType describing products injected into of produced from a wellbore._
+* [WellboreFluidType.1.0.0](reference-data/WellboreFluidType.1.0.0.md) &mdash; _The type of fluid present in the wellbore at the time of the wellbore activity, not to be confused with WellProductType which is the produced fluid of the wellbore._
 * [WellboreOpeningStateType.1.0.0](reference-data/WellboreOpeningStateType.1.0.0.md) &mdash; _Wellbore Opening State Type describes the physical state history of the Wellbore Opening that is significant for monitoring the completion and inform regulators and/or business stakeholders. Values are Open, Closed and Squeezed._
 * [WellboreOpeningType.1.0.0](reference-data/WellboreOpeningType.1.0.0.md) &mdash; _The type of Opening constructed along a Wellbore depth interval to enable flow between the reservoir and production tubing._
 * [WellboreReason.1.0.0](reference-data/WellboreReason.1.0.0.md) &mdash; _The reason why a Wellbore has been drilled._

@@ -78,6 +78,8 @@ class "Reference Data Relationships" <<reference-data>> {
 ==
 "data.Artefacts[].RoleID" → ArtefactRole
 ==
+"data.ConveyanceMethodID" → ConveyanceMethod
+==
 "data.Curves[].CurveSampleTypeID" → CurveSampleType
 "data.Curves[].CurveUnit" → UnitOfMeasure
 "data.Curves[].DepthUnit" → UnitOfMeasure
@@ -143,6 +145,7 @@ class "Reference Data Relationships" <<reference-data>> {
 "data.VerticalMeasurement.VerticalMeasurementUnitOfMeasureID" → UnitOfMeasure
 ==
 "data.WellLogTypeID" → LogType
+"data.WellboreFluidTypeID" → WellboreFluidType
 }
 "WellLog" .up.> "Reference Data Relationships"
 abstract "AbstractWPCGroupType" <<Abstraction>>

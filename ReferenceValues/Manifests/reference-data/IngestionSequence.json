@@ -252,6 +252,12 @@
     "LastCommitDate": "2023-01-07T16:11:21+00:00"
   },
   {
+    "kind": "reference-data--ConveyanceMethod:1.0.0",
+    "Key": "ConveyanceMethod.1.0.0",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/ConveyanceMethod.1.0.0.json",
+    "LastCommitDate": "2023-03-14T11:05:40+00:00"
+  },
+  {
     "kind": "reference-data--UnitOfMeasure:1.0.0",
     "Key": "UnitOfMeasure.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/UnitOfMeasure.1.0.0.json",
@@ -1600,6 +1606,12 @@
     "Key": "WellTechnologyApplied.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/WellTechnologyApplied.1.0.0.json",
     "LastCommitDate": "2022-09-22T09:02:27+02:00"
+  },
+  {
+    "kind": "reference-data--WellboreFluidType:1.0.0",
+    "Key": "WellboreFluidType.1.0.0",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/WellboreFluidType.1.0.0.json",
+    "LastCommitDate": "2023-03-14T11:05:40+00:00"
   },
   {
     "kind": "reference-data--WellboreOpeningStateType:1.0.0",

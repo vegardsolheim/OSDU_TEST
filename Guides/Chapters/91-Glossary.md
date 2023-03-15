@@ -348,6 +348,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Conventional Core Type**<br>
   (OSDU entity type **ConventionalCoreType** in group-type reference-data) Description: _An interval of rock core extracted from the bottom of a wellbore._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--ConventionalCoreType](../../E-R/reference-data/ConventionalCoreType.1.0.1.md)
+<a name="Conveyance-Method"></a>
+* **Conveyance Method**<br>
+  (OSDU entity type **ConveyanceMethod** in group-type reference-data) Description: _The conveyance method captures the method used to acquire and convey the log information._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--ConveyanceMethod](../../E-R/reference-data/ConveyanceMethod.1.0.0.md)
 <a name="Coordinate"></a>
 * **Coordinate**
   * **Coordinate**<br>
@@ -2545,6 +2549,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Wellbore Architecture**<br>
   (OSDU entity type **WellboreArchitecture** in group-type master-data) Description: _Describes the physical structures for a borehole_<br>
     &rarr; _OSDU types/schemas:_ [master-data--WellboreArchitecture](../../E-R/master-data/WellboreArchitecture.1.0.0.md)
+<a name="Wellbore-Fluid-Type"></a>
+* **Wellbore Fluid Type**<br>
+  (OSDU entity type **WellboreFluidType** in group-type reference-data) Description: _The type of fluid present in the wellbore at the time of the wellbore activity, not to be confused with WellProductType which is the produced fluid of the wellbore._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--WellboreFluidType](../../E-R/reference-data/WellboreFluidType.1.0.0.md)
 <a name="Wellbore-Interval-Set"></a>
 * **Wellbore Interval Set**<br>
   (OSDU entity type **WellboreIntervalSet** in group-type work-product-component) Description: _Define the geologic unit (including stratigraphic units) or fluid intervals along the wellbore, independent or based on markers  (defined in one or several WellboreMarkerSets)._<br>

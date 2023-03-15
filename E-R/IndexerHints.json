@@ -1037,6 +1037,9 @@
   "osdu:wks:reference-data--ConventionalCoreType:1.0.1": {
     "data.NameAlias[]": "nested"
   },
+  "osdu:wks:reference-data--ConveyanceMethod:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
   "osdu:wks:reference-data--CoordinateReferenceSystem:1.0.0": {
     "data.NameAlias[]": "nested",
     "data.Usages[]": "object"
@@ -1845,6 +1848,9 @@
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--WellTechnologyApplied:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--WellboreFluidType:1.0.0": {
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--WellboreOpeningStateType:1.0.0": {
