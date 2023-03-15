@@ -15,6 +15,7 @@ There are 86 configurations defined.
 |[osdu:wks:master-data--ConnectedSourceRegistryEntry:1.2.0](master-data/ConnectedSourceRegistryEntry.1.2.0.json)|_Default_|
 |[osdu:wks:master-data--FluidsReport:1.1.0](master-data/FluidsReport.1.1.0.json)|_Default_|
 |[osdu:wks:master-data--HoleSection:1.1.0](master-data/HoleSection.1.1.0.json)|_Default_|
+|[osdu:wks:master-data--HoleSection:1.2.0](master-data/HoleSection.1.2.0.json)|_Default_|
 |[osdu:wks:master-data--OperationsReport:1.1.0](master-data/OperationsReport.1.1.0.json)|_Default_|
 |[osdu:wks:master-data--OperationsReport:1.2.0](master-data/OperationsReport.1.2.0.json)|_Default_|
 |[osdu:wks:master-data--Organisation:1.1.0](master-data/Organisation.1.1.0.json)|_Default_|
