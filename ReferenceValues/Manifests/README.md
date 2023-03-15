@@ -5,7 +5,7 @@ Please use the arrow keys on your keyboard or the scrollbar below the table to s
 
 There are some interdependencies between different reference value types, which require a specific manifest processing/loading sequence. This sequence is published in &rarr; [IngestionSequence](reference-data/IngestionSequence.json).
 
-**Youngest commit date for all manifests: 2023-03-15T18:10:36+00:00 UTC**
+**Youngest commit date for all manifests: 2023-03-15T19:01:58+00:00 UTC**
 
 |Reference Value Type (Schema Version)|Governance Model|Source Folder|Value Count|Commit SHA|Status|Workbook|Manifest<br>[Sequence No.]|Last Commit Date (UTC)|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -291,5 +291,5 @@ There are some interdependencies between different reference value types, which 
 |WellboreTrajectoryType:1.0.0|OPEN|Published|11|`f79b8194`|Committed|&rarr; [WellboreTrajectoryType.1.0.0.xlsx](../Published/WellboreTrajectoryType.1.0.0.xlsx)<br>&nbsp;&nbsp;&nbsp;&nbsp;&rarr; [PPDM Association URL<br>_(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Well_Profile_Type)<br>&nbsp;&nbsp;&nbsp;&nbsp;&rarr; [PPDM Association URL<br>_(Requires a PPDM member or guest account)_](https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/PPDM/Well_Status_Classification.aspx)|&rarr; [WellboreTrajectoryType.1.0.0.json](reference-data/OPEN/WellboreTrajectoryType.1.0.0.json) [272]|<tt>2022&#8209;12&#8209;21T07:41:03</tt>|
 |WellheadConnection:1.0.0|OPEN|Published|5|`ad1bf0bf`|Committed|&rarr; [WellheadConnection.1.0.0.xlsx](../Published/WellheadConnection.1.0.0.xlsx)|&rarr; [WellheadConnection.1.0.0.json](reference-data/OPEN/WellheadConnection.1.0.0.json) [273]|<tt>2022&#8209;09&#8209;22T07:02:27</tt>|
 |WordFormatType:1.0.0|OPEN|Published|13|`ad1bf0bf`|Committed|&rarr; [WordFormatType.1.0.0.xlsx](../Published/WordFormatType.1.0.0.xlsx)|&rarr; [WordFormatType.1.0.0.json](reference-data/OPEN/WordFormatType.1.0.0.json) [190]|<tt>2021&#8209;02&#8209;25T14:18:48</tt>|
-|WorkflowPersonaType:1.0.1|OPEN|Published|3|`5409ea1a`|Committed|&rarr; [WorkflowPersonaType.1.0.1.xlsx](../Published/WorkflowPersonaType.1.0.1.xlsx)|&rarr; [WorkflowPersonaType.1.0.1.json](reference-data/OPEN/WorkflowPersonaType.1.0.1.json) [274]|<tt>2022&#8209;05&#8209;04T07:17:30</tt>|
-|WorkflowUsageType:1.0.1|OPEN|Published|3|`5409ea1a`|Committed|&rarr; [WorkflowUsageType.1.0.1.xlsx](../Published/WorkflowUsageType.1.0.1.xlsx)|&rarr; [WorkflowUsageType.1.0.1.json](reference-data/OPEN/WorkflowUsageType.1.0.1.json) [275]|<tt>2022&#8209;05&#8209;04T07:17:30</tt>|
+|WorkflowPersonaType:1.0.1|OPEN|Published|41|`5409ea1a`|Committed|&rarr; [WorkflowPersonaType.1.0.1.xlsx](../Published/WorkflowPersonaType.1.0.1.xlsx)|&rarr; [WorkflowPersonaType.1.0.1.json](reference-data/OPEN/WorkflowPersonaType.1.0.1.json) [274]|<tt>2023&#8209;03&#8209;15T19:01:58</tt>|
+|WorkflowUsageType:1.0.1|OPEN|Published|39|`5409ea1a`|Committed|&rarr; [WorkflowUsageType.1.0.1.xlsx](../Published/WorkflowUsageType.1.0.1.xlsx)|&rarr; [WorkflowUsageType.1.0.1.json](reference-data/OPEN/WorkflowUsageType.1.0.1.json) [275]|<tt>2023&#8209;03&#8209;15T19:01:58</tt>|
