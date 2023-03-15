@@ -2725,5 +2725,15 @@
     "data.GeoContexts[]": "nested",
     "data.LineageAssertions[]": "flattened",
     "data.AvailableTrajectoryStationProperties[]": "flattened"
+  },
+  "osdu:wks:work-product-component--WellboreTrajectory:1.2.0": {
+    "data.Artefacts[]": "flattened",
+    "data.TechnicalAssurances[]": "nested",
+    "data.TechnicalAssurances[].Reviewers[]": "object",
+    "data.TechnicalAssurances[].AcceptableUsage[]": "flattened",
+    "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened",
+    "data.GeoContexts[]": "nested",
+    "data.LineageAssertions[]": "flattened",
+    "data.AvailableTrajectoryStationProperties[]": "flattened"
   }
 }
