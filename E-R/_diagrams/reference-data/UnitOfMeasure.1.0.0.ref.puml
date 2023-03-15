@@ -170,6 +170,8 @@ SeismicTraceData  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
 SeismicTraceData  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
 VelocityModeling  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
 VelocityModeling  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
+WellLog  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
+WellLog  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
 }
 }
 package "master-data Entities" as MasterData <<frame>>

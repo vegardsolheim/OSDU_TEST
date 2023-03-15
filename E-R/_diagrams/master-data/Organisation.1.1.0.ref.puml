@@ -182,6 +182,7 @@ CompressionMethodType  →  NameAlias[].DefinitionOrganisationID
 ContactRoleType  →  NameAlias[].DefinitionOrganisationID
 ContractorType  →  NameAlias[].DefinitionOrganisationID
 ConventionalCoreType  →  NameAlias[].DefinitionOrganisationID
+ConveyanceMethod  →  NameAlias[].DefinitionOrganisationID
 CoordinateReferenceSystem  →  NameAlias[].DefinitionOrganisationID
 CoordinateTransformation  →  NameAlias[].DefinitionOrganisationID
 CorePreservationType  →  NameAlias[].DefinitionOrganisationID
@@ -415,6 +416,7 @@ WellRole  →  NameAlias[].DefinitionOrganisationID
 WellSiteProductType  →  NameAlias[].DefinitionOrganisationID
 WellStatusSummary  →  NameAlias[].DefinitionOrganisationID
 WellTechnologyApplied  →  NameAlias[].DefinitionOrganisationID
+WellboreFluidType  →  NameAlias[].DefinitionOrganisationID
 WellboreOpeningStateType  →  NameAlias[].DefinitionOrganisationID
 WellboreOpeningType  →  NameAlias[].DefinitionOrganisationID
 WellboreReason  →  NameAlias[].DefinitionOrganisationID
