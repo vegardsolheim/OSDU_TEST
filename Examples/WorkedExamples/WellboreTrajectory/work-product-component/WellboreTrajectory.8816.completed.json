@@ -188,7 +188,17 @@
       "conversion from 'GCS_European_1950' to 'ED_1950_TM_5_NE'",
       "to WGS 84: conversion from ED_1950_TM_5_NE to GCS_European_1950; 117 points converted",
       "to WGS 84: transformation GCS_European_1950 to GCS_WGS_1984 using ED_1950_To_WGS_1984_1; 117 points successfully transformed"
-    ]
+    ],
+    "ExtrapolatedMeasuredDepth": 2790.0,
+    "ExtrapolatedMeasuredDepthRemark": "Example Extrapolated Measured Depth Remark",
+    "AppliedOperationsDateTime": "2023-01-15T09:22:56.00Z",
+    "AppliedOperationsUser": "John Smith",
+    "AppliedOperationsRemarks": "Used OSDU core services; ",
+    "StartDateTime": "1992-04-12T11:00:00.00Z",
+    "EndDateTime": "1992-04-12T13:00:00.00Z",
+    "SurfaceGridConvergence": 0.134677422,
+    "SurfaceScaleFactor": 0.999601429,
+    "Tortuosity": 1.026
   },
   "meta": [
     {
@@ -197,9 +207,29 @@
       "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m\",\"baseMeasurement\":{\"ancestry\":\"L\",\"type\":\"UM\"},\"type\":\"UAD\"}",
       "unitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
       "propertyNames": [
+        "ExtrapolatedMeasuredDepth",
         "TopDepthMeasuredDepth",
         "BaseDepthMeasuredDepth",
         "VerticalMeasurement.VerticalMeasurement"
+      ]
+    },
+    {
+      "kind": "Unit",
+      "name": "dega",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":3.141592653589793,\"c\":180.0,\"d\":0.0},\"symbol\":\"dega\",\"baseMeasurement\":{\"ancestry\":\"A\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:dega:",
+      "propertyNames": [
+        "SurfaceGridConvergence"
+      ]
+    },
+    {
+      "kind": "Unit",
+      "name": "Euc",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"Euc\",\"baseMeasurement\":{\"ancestry\":\"1\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:Euc:",
+      "propertyNames": [
+        "SurfaceScaleFactor",
+        "Tortuosity"
       ]
     }
   ]
