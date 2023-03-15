@@ -16,6 +16,7 @@ A Well Activity is a operation performed on a well to accomplish a predetermined
 * Link to &rarr; [Community Schema Registration Resource WellActivity.1.1.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//master-data/WellActivity.1.1.0.json)
 * Link to &rarr; [Example Record WellActivity.1.1.0.json](../../Examples/master-data/WellActivity.1.1.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 * Link to worked examples in context &rarr; [Topic: Well Execution](../../Examples/WorkedExamples/WellExecution/README.md)
+* Link to worked examples in context &rarr; [Topic: Well Planning Worked Examples](../../Examples/WorkedExamples/WellPlanning/README.md)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
@@ -270,6 +271,7 @@ A Well Activity is a operation performed on a well to accomplish a predetermined
 | Referred to by | [DataQuality.1.1.0](../work-product-component/DataQuality.1.1.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
+| Referred to by | [HoleSection.1.2.0](HoleSection.1.2.0.md) | WellActivityID | one |  |
 | Referred to by | [OperationsReport.1.1.0](OperationsReport.1.1.0.md) | WellActivityID | one |  |
 | Referred to by | [OperationsReport.1.2.0](OperationsReport.1.2.0.md) | WellActivityID | one |  |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |

@@ -296,6 +296,7 @@ A hole in the ground extending from a point at the earth's surface to the maximu
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [HoleSection.1.0.0](HoleSection.1.0.0.md) | WellboreID | one |  |
 | Referred to by | [HoleSection.1.1.0](HoleSection.1.1.0.md) | WellboreID | one |  |
+| Referred to by | [HoleSection.1.2.0](HoleSection.1.2.0.md) | WellboreID | one |  |
 | Referred to by | [IsolatedInterval.1.0.0](IsolatedInterval.1.0.0.md) | WellboreID | one |  |
 | Referred to by | [IsolatedInterval.1.0.0](IsolatedInterval.1.0.0.md) | IsolatedIntervalBases[].WellboreID | many (as array) |  |
 | Referred to by | [OperationsReport.1.0.0](OperationsReport.1.0.0.md) | WellboreID | one |  |

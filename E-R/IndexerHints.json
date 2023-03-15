@@ -392,6 +392,10 @@
     "data.NameAliases[]": "nested",
     "data.GeoContexts[]": "nested"
   },
+  "osdu:wks:master-data--HoleSection:1.2.0": {
+    "data.NameAliases[]": "nested",
+    "data.GeoContexts[]": "nested"
+  },
   "osdu:wks:master-data--IsolatedInterval:1.0.0": {
     "data.NameAliases[]": "nested",
     "data.GeoContexts[]": "nested",
