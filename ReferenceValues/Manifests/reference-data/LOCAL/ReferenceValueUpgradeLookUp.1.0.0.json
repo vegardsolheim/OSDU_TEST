@@ -393,9 +393,8 @@
         ]
       },
       "data": {
-        "Name": "CalculationMethodType",
-        "Description": "Reference value upgrade look-up table and usage references for CalculationMethodType.",
         "Code": "CalculationMethodType",
+        "Description": "Reference value upgrade look-up table and usage references for CalculationMethodType.",
         "IsComplexUpgrade": false,
         "LookUp": {
           "{{NAMESPACE}}:reference-data--CalculationMethodType:CurvatureRadius:": {
@@ -405,6 +404,7 @@
             "SupersededBy": "{{NAMESPACE}}:reference-data--CalculationMethodType:RadiusOfCurvature:"
           }
         },
+        "Name": "CalculationMethodType",
         "UsingKinds": {
           "osdu:wks:work-product-component--WellboreTrajectory:1.0.0": [
             {
@@ -417,10 +417,16 @@
               "Path": "data.CalculationMethodType",
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
             }
+          ],
+          "osdu:wks:work-product-component--WellboreTrajectory:1.2.0": [
+            {
+              "Path": "data.CalculationMethodType",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA 788bdcfd.",
-        "CommitDate": "2023-02-09T15:51:32+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA de107262.",
+        "CommitDate": "2023-03-15T13:20:08+00:00"
       }
     },
     {
@@ -1747,10 +1753,16 @@
               "Path": "data.GeoContexts[].GeoTypeID",
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
             }
+          ],
+          "osdu:wks:work-product-component--WellboreTrajectory:1.2.0": [
+            {
+              "Path": "data.GeoContexts[].GeoTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+            }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA aa14ef07.",
-        "CommitDate": "2023-03-14T11:13:19+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA de107262.",
+        "CommitDate": "2023-03-15T13:20:08+00:00"
       }
     },
     {
@@ -2545,10 +2557,16 @@
               "Path": "data.VerticalMeasurement.VerticalMeasurementPathID",
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
             }
+          ],
+          "osdu:wks:work-product-component--WellboreTrajectory:1.2.0": [
+            {
+              "Path": "data.VerticalMeasurement.VerticalMeasurementPathID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA 711e56a9.",
-        "CommitDate": "2023-03-14T11:05:40+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA de107262.",
+        "CommitDate": "2023-03-15T13:20:08+00:00"
       }
     },
     {
@@ -2964,10 +2982,16 @@
               "Path": "data.VerticalMeasurement.VerticalMeasurementTypeID",
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
             }
+          ],
+          "osdu:wks:work-product-component--WellboreTrajectory:1.2.0": [
+            {
+              "Path": "data.VerticalMeasurement.VerticalMeasurementTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA 711e56a9.",
-        "CommitDate": "2023-03-14T11:05:40+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA de107262.",
+        "CommitDate": "2023-03-15T13:20:08+00:00"
       }
     }
   ]
