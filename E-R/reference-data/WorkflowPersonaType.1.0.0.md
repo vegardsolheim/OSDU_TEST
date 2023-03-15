@@ -10,6 +10,8 @@ Name of the role or personas that the record is technical assurance value is val
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: LOCAL
+* **Superseded by** &rarr; [`osdu:wks:reference-data--WorkflowPersonaType:1.0.1`](WorkflowPersonaType.1.0.1.md)
+* **Migration Guide (M17)** [`osdu:wks:reference-data--WorkflowPersonaType:1.0.0` &rarr; `osdu:wks:reference-data--WorkflowPersonaType:1.0.1`](../../Guides/MigrationGuides/M17/WorkflowPersonaType.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-WorkflowPersonaType.1.0.0.xlsx](../../Proposals/reference-data/schema-WorkflowPersonaType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema WorkflowPersonaType.1.0.0.json](../../Authoring/reference-data/WorkflowPersonaType.1.0.0.json)
 * Link to &rarr; [Generated Schema WorkflowPersonaType.1.0.0.json](../../Generated/reference-data/WorkflowPersonaType.1.0.0.json)
@@ -126,12 +128,13 @@ Name of the role or personas that the record is technical assurance value is val
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for WorkflowPersonaType.1.0.0
+# Reference Values for WorkflowPersonaType.1.0.1
 
-* Status: Authoring
-* Governance: LOCAL
+* **Note:** The example records refer to a newer schema version WorkflowPersonaType.1.0.1.
+* Status: Published
+* Governance: OPEN
 * The table below shows all 3 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [WorkflowPersonaType](../../ReferenceValues/Manifests/reference-data/LOCAL/WorkflowPersonaType.1.0.0.json).
+* Link to the full reference value manifest for &rarr; [WorkflowPersonaType](../../ReferenceValues/Manifests/reference-data/OPEN/WorkflowPersonaType.1.0.1.json).
 
 |`id` with prefix `namespace:reference-data--WorkflowPersonaType:`|Code|Name|Alias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|

@@ -10,6 +10,8 @@ Describes the workflows that the technical assurance value is valid or not valid
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: LOCAL
+* **Superseded by** &rarr; [`osdu:wks:reference-data--WorkflowUsageType:1.0.1`](WorkflowUsageType.1.0.1.md)
+* **Migration Guide (M17)** [`osdu:wks:reference-data--WorkflowUsageType:1.0.0` &rarr; `osdu:wks:reference-data--WorkflowUsageType:1.0.1`](../../Guides/MigrationGuides/M17/WorkflowUsageType.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-WorkflowUsageType.1.0.0.xlsx](../../Proposals/reference-data/schema-WorkflowUsageType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema WorkflowUsageType.1.0.0.json](../../Authoring/reference-data/WorkflowUsageType.1.0.0.json)
 * Link to &rarr; [Generated Schema WorkflowUsageType.1.0.0.json](../../Generated/reference-data/WorkflowUsageType.1.0.0.json)
@@ -126,12 +128,13 @@ Describes the workflows that the technical assurance value is valid or not valid
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for WorkflowUsageType.1.0.0
+# Reference Values for WorkflowUsageType.1.0.1
 
-* Status: Authoring
-* Governance: LOCAL
+* **Note:** The example records refer to a newer schema version WorkflowUsageType.1.0.1.
+* Status: Published
+* Governance: OPEN
 * The table below shows all 3 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [WorkflowUsageType](../../ReferenceValues/Manifests/reference-data/LOCAL/WorkflowUsageType.1.0.0.json).
+* Link to the full reference value manifest for &rarr; [WorkflowUsageType](../../ReferenceValues/Manifests/reference-data/OPEN/WorkflowUsageType.1.0.1.json).
 
 |`id` with prefix `namespace:reference-data--WorkflowUsageType:`|Code|Name|Alias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|

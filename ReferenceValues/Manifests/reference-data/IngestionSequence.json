@@ -297,7 +297,7 @@
     "kind": "reference-data--DataGovernanceRoleType:1.0.0",
     "Key": "DataGovernanceRoleType.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/FIXED/DataGovernanceRoleType.1.0.0.json",
-    "LastCommitDate": "2023-03-15T07:28:44+00:00"
+    "LastCommitDate": "2023-03-15T18:10:36+00:00"
   },
   {
     "kind": "reference-data--DataRuleDimensionType:1.0.0",
@@ -1185,13 +1185,13 @@
     "kind": "reference-data--SchemaUpgradeSpecification:1.0.0",
     "Key": "SchemaUpgradeSpecification.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/SchemaUpgradeSpecification.1.0.0.json",
-    "LastCommitDate": "2023-03-11T11:15:16+00:00"
+    "LastCommitDate": "2023-03-15T18:10:36+00:00"
   },
   {
     "kind": "reference-data--SchemaUpgradeChain:1.0.0",
     "Key": "SchemaUpgradeChain.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/SchemaUpgradeChain.1.0.0.json",
-    "LastCommitDate": "2023-03-11T11:15:16+00:00"
+    "LastCommitDate": "2023-03-15T18:10:36+00:00"
   },
   {
     "kind": "reference-data--SectionType:1.0.0",
@@ -1644,15 +1644,15 @@
     "LastCommitDate": "2022-09-22T09:02:27+02:00"
   },
   {
-    "kind": "reference-data--WorkflowPersonaType:1.0.0",
-    "Key": "WorkflowPersonaType.1.0.0",
-    "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/WorkflowPersonaType.1.0.0.json",
+    "kind": "reference-data--WorkflowPersonaType:1.0.1",
+    "Key": "WorkflowPersonaType.1.0.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/WorkflowPersonaType.1.0.1.json",
     "LastCommitDate": "2022-05-04T09:17:30+02:00"
   },
   {
-    "kind": "reference-data--WorkflowUsageType:1.0.0",
-    "Key": "WorkflowUsageType.1.0.0",
-    "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/WorkflowUsageType.1.0.0.json",
+    "kind": "reference-data--WorkflowUsageType:1.0.1",
+    "Key": "WorkflowUsageType.1.0.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/WorkflowUsageType.1.0.1.json",
     "LastCommitDate": "2022-05-04T09:17:30+02:00"
   },
   {
@@ -1665,6 +1665,6 @@
     "kind": "reference-data--ReferenceValueUpgradeLookUp:1.0.0",
     "Key": "ReferenceValueUpgradeLookUp.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/ReferenceValueUpgradeLookUp.1.0.0.json",
-    "LastCommitDate": "2023-03-13T15:11:34+00:00"
+    "LastCommitDate": "2023-03-15T18:10:36+00:00"
   }
 ]

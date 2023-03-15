@@ -2627,11 +2627,11 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Workflow-Persona-Type"></a>
 * **Workflow Persona Type**<br>
   (OSDU entity type **WorkflowPersonaType** in group-type reference-data) Description: _Name of the role or personas that the record is technical assurance value is valid or not valid for._<br>
-    &rarr; _OSDU types/schemas:_ [reference-data--WorkflowPersonaType](../../E-R/reference-data/WorkflowPersonaType.1.0.0.md)
+    &rarr; _OSDU types/schemas:_ [reference-data--WorkflowPersonaType](../../E-R/reference-data/WorkflowPersonaType.1.0.1.md)
 <a name="Workflow-Usage-Type"></a>
 * **Workflow Usage Type**<br>
   (OSDU entity type **WorkflowUsageType** in group-type reference-data) Description: _Describes the workflows that the technical assurance value is valid or not valid for._<br>
-    &rarr; _OSDU types/schemas:_ [reference-data--WorkflowUsageType](../../E-R/reference-data/WorkflowUsageType.1.0.0.md)
+    &rarr; _OSDU types/schemas:_ [reference-data--WorkflowUsageType](../../E-R/reference-data/WorkflowUsageType.1.0.1.md)
 <a name="Wrench-Ocean-Continent"></a>
 * **Wrench Ocean-Continent**<br>
   (BasinType) Pullapart (strike-slip) basin formed at extensional (non-restraining) offset in strike slip fault system at margin between continental and oceanic crustal blocks. Wrench Ocean-Continent is represented as BasinType in OSDU.<br>

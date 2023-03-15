@@ -389,7 +389,9 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [WellTechnologyApplied.1.0.0](../reference-data/WellTechnologyApplied.1.0.0.md) | allOf | one |  |
 | Included by | [WordFormatType.1.0.0](../reference-data/WordFormatType.1.0.0.md) | allOf | one |  |
 | Included by | [WorkflowPersonaType.1.0.0](../reference-data/WorkflowPersonaType.1.0.0.md) | allOf | one |  |
+| Included by | [WorkflowPersonaType.1.0.1](../reference-data/WorkflowPersonaType.1.0.1.md) | allOf | one |  |
 | Included by | [WorkflowUsageType.1.0.0](../reference-data/WorkflowUsageType.1.0.0.md) | allOf | one |  |
+| Included by | [WorkflowUsageType.1.0.1](../reference-data/WorkflowUsageType.1.0.1.md) | allOf | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

@@ -466,8 +466,8 @@ Total number of schemas in this group-type: 283
 * [WellStatusSummary.1.0.0](reference-data/WellStatusSummary.1.0.0.md) &mdash; _Identifies the status of a well component in a way that may combine and-or summarize concepts found in other status facets. For example, a Well Status Summary of Gas Injector Shut-in, which contains commonly desired business information, combines concepts from Product Type, Fluid Direction, and Condition._
 * [WellTechnologyApplied.1.0.0](reference-data/WellTechnologyApplied.1.0.0.md) &mdash; _Well technology benchmarking categories, e.g. Coil tubing, Hammer drilling, etc._
 * [WordFormatType.1.0.0](reference-data/WordFormatType.1.0.0.md) &mdash; _Reference data for primitive data format types which describe the computer interpretation of a storage word, such as Integer, Float._
-* [WorkflowPersonaType.1.0.0](reference-data/WorkflowPersonaType.1.0.0.md) &mdash; _Name of the role or personas that the record is technical assurance value is valid or not valid for._
-* [WorkflowUsageType.1.0.0](reference-data/WorkflowUsageType.1.0.0.md) &mdash; _Describes the workflows that the technical assurance value is valid or not valid for._
+* [WorkflowPersonaType.1.0.1](reference-data/WorkflowPersonaType.1.0.1.md) &mdash; _Name of the role or personas that the record is technical assurance value is valid or not valid for._
+* [WorkflowUsageType.1.0.1](reference-data/WorkflowUsageType.1.0.1.md) &mdash; _Describes the workflows that the technical assurance value is valid or not valid for._
 
 [Back to TOC](#TOC)
 
@@ -658,6 +658,8 @@ Total number of schemas in this group-type: 1
 * [VerticalMeasurementPath.1.0.0](reference-data/VerticalMeasurementPath.1.0.0.md) &mdash; _The type of vertical distance of a point in a well relative to a defined reference point._
 * [VerticalMeasurementType.1.0.0](reference-data/VerticalMeasurementType.1.0.0.md) &mdash; _The horizontal plane of reference for depth measurement in a well, where the measured value is zero._
 * [VerticalMeasurementType.1.0.1](reference-data/VerticalMeasurementType.1.0.1.md) &mdash; _The horizontal plane of reference for well depth and elevation measurements, where the measured value is zero._
+* [WorkflowPersonaType.1.0.0](reference-data/WorkflowPersonaType.1.0.0.md) &mdash; _Name of the role or personas that the record is technical assurance value is valid or not valid for._
+* [WorkflowUsageType.1.0.0](reference-data/WorkflowUsageType.1.0.0.md) &mdash; _Describes the workflows that the technical assurance value is valid or not valid for._
 * [Activity.1.0.0](work-product-component/Activity.1.0.0.md) &mdash; _Instance of a given activity_
 * [AquiferInterpretation.1.0.0](work-product-component/AquiferInterpretation.1.0.0.md) &mdash; _An interpretation of a RockVolumeFeature as water-bearing rocks_
 * [ColumnBasedTable.1.0.0](work-product-component/ColumnBasedTable.1.0.0.md) &mdash; _A ColumnBasedTable is a set of columns, which have equal length (data.ColumnSize). Columns have a Property Kind, UnitOfMeasure and Facet. There are KeyColumns (index columns) and Columns (for look-up values). Examples are KrPc, PVT and Facies tables._

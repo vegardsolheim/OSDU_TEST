@@ -314,8 +314,8 @@
     "WellboreReason.1.0.0",
     "WellboreTrajectoryType.1.0.0",
     "WellheadConnection.1.0.0",
-    "WorkflowPersonaType.1.0.0",
-    "WorkflowUsageType.1.0.0",
+    "WorkflowPersonaType.1.0.1",
+    "WorkflowUsageType.1.0.1",
     "ExternalReferenceValueMapping.1.0.0",
     "ReferenceValueUpgradeLookUp.1.0.0"
   ],

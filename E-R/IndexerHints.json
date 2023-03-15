@@ -1874,7 +1874,13 @@
   "osdu:wks:reference-data--WorkflowPersonaType:1.0.0": {
     "data.NameAlias[]": "nested"
   },
+  "osdu:wks:reference-data--WorkflowPersonaType:1.0.1": {
+    "data.NameAlias[]": "nested"
+  },
   "osdu:wks:reference-data--WorkflowUsageType:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--WorkflowUsageType:1.0.1": {
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:work-product--WorkProduct:1.0.0": {

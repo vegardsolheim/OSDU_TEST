@@ -462,10 +462,10 @@ The Petrophysics work-stream contributed a number of new reference value lists:
 
 The revision of technical assurance in M12 provides richer context for acceptable and unacceptable usage. The following  
 
-1. [`osdu:wks:reference-data--WorkflowPersonaType:1.0.0`](../../Manifests/reference-data/LOCAL/WorkflowPersonaType.1.0.0.json) 
-   _Name of the role or personas that the record is technical assurance value is valid or not valid for._<br>(Currently LOCAL, in M13 or later OPEN)
-1. [`osdu:wks:reference-data--WorkflowUsageType:1.0.0`](../../Manifests/reference-data/LOCAL/WorkflowUsageType.1.0.0.json) 
-   _Describes the workflows that the technical assurance value is valid or not valid for._<br>(Currently LOCAL, in M13 or later OPEN)
+1. `osdu:wks:reference-data--WorkflowPersonaType:1.0.0`
+   _Name of the role or personas that the record is technical assurance value is valid or not valid for._<br>(Currently LOCAL, in M13 or later OPEN from M17)
+1. `osdu:wks:reference-data--WorkflowUsageType:1.0.0` 
+   _Describes the workflows that the technical assurance value is valid or not valid for._<br>(Currently LOCAL, in M13 or later OPEN from M17)
 
 [Back to TOC](#TOC)
 
