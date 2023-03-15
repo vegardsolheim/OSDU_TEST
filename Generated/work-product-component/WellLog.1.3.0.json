@@ -200,7 +200,31 @@
             },
             "DrillingFluidProperty": {
               "type": "string",
-              "description": "Type of mud at time of logging (oil, water based,...)"
+              "description": "DEPRECATED: Please use reference values from WellboreFluidType in WellboreFluidTypeID instead. Type of mud at time of logging (oil, water based,...)"
+            },
+            "WellboreFluidTypeID": {
+              "type": "string",
+              "title": "Wellbore Fluid Type ID",
+              "description": "Type of fluid in the wellbore at time of logging (oil, water based mud, water, ...)",
+              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-WellboreFluidType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+              "x-osdu-relationship": [
+                {
+                  "GroupType": "reference-data",
+                  "EntityType": "WellboreFluidType"
+                }
+              ]
+            },
+            "ConveyanceMethodID": {
+              "type": "string",
+              "title": "Conveyance Method ID",
+              "description": "The conveyance method used to acquire the log data - if not an acquired log leave empty/absent.",
+              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-ConveyanceMethod:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+              "x-osdu-relationship": [
+                {
+                  "GroupType": "reference-data",
+                  "EntityType": "ConveyanceMethod"
+                }
+              ]
             },
             "HoleTypeLogging": {
               "type": "string",

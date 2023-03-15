@@ -58,10 +58,6 @@
     "Datasets": [
       "namespace:dataset--AnyDataset:SomeUniqueAnyDatasetID:"
     ],
-    "DDMSDatasets": [
-      "urn://wddms-3/uuid:20840361-adc0-4842-999b-5639bd07bb38",
-      "eml://rddms-1/dataspace('demo/Volve')/resqml20.obj_ContinuousProperty(1615d8d2-2a2d-482c-885e-14225b89e90c)"
-    ],
     "Artefacts": [
       {
         "RoleID": "namespace:reference-data--ArtefactRole:AdaptedContent:",
@@ -77,37 +73,24 @@
         "Reviewers": [
           {
             "RoleTypeID": "namespace:reference-data--ContactRoleType:AccountOwner:",
-            "DataGovernanceRoleTypeID": "namespace:reference-data--DataGovernanceRoleType:SME:",
-            "WorkflowPersonaTypeID": "namespace:reference-data--WorkflowPersonaType:SeismicProcessor:",
             "OrganisationID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
-            "Name": "John Smith"
+            "Name": "Example Name"
           }
         ],
         "AcceptableUsage": [
           {
             "WorkflowUsage": "namespace:reference-data--WorkflowUsageType:SeismicProcessing:",
-            "WorkflowPersona": "namespace:reference-data--WorkflowPersonaType:SeismicProcessor:",
-            "QualityDataRuleSetID": "namespace:reference-data--QualityDataRuleSet:SeismicProcessingQCRuleSet:"
+            "WorkflowPersona": "namespace:reference-data--WorkflowPersonaType:SeismicProcessor:"
           }
         ],
         "UnacceptableUsage": [
           {
             "WorkflowUsage": "namespace:reference-data--WorkflowUsageType:SeismicInterpretation:",
-            "WorkflowPersona": "namespace:reference-data--WorkflowPersonaType:SeismicInterpreter:",
-            "QualityDataRuleSetID": "namespace:reference-data--QualityDataRuleSet:SeismicInterpretationQCRuleSet:"
+            "WorkflowPersona": "namespace:reference-data--WorkflowPersonaType:SeismicInterpreter:"
           }
         ],
         "EffectiveDate": "2020-02-13",
         "Comment": "This is free form text from reviewer, e.g. restrictions on use"
-      }
-    ],
-    "NameAliases": [
-      {
-        "AliasName": "Example AliasName",
-        "AliasNameTypeID": "namespace:reference-data--AliasNameType:RegulatoryIdentifier:",
-        "DefinitionOrganisationID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
-        "EffectiveDateTime": "2020-02-13T09:13:15.55Z",
-        "TerminationDateTime": "2020-02-13T09:13:15.55Z"
       }
     ],
     "Name": "Example Name",
@@ -333,7 +316,8 @@
     "LoggingDirection": "Example LoggingDirection",
     "PassNumber": 2,
     "ActivityType": "Example ActivityType",
-    "DrillingFluidProperty": "Example DrillingFluidProperty",
+    "WellboreFluidTypeID": "namespace:reference-data--WellboreFluidType:Oil:",
+    "ConveyanceMethodID": "namespace:reference-data--ConveyanceMethod:ElectricWirelineConveyed:",
     "HoleTypeLogging": "OPENHOLE",
     "VerticalMeasurement": {
       "EffectiveDateTime": "2020-02-13T09:13:15.55Z",
