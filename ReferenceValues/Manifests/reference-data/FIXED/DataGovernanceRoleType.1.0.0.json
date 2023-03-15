@@ -2,7 +2,7 @@
   "kind": "osdu:wks:Manifest:1.0.0",
   "ReferenceData": [
     {
-      "id": "{{NAMESPACE}}:reference-data--DataGovernanceRoleType:Executive%20Sponsor",
+      "id": "{{NAMESPACE}}:reference-data--DataGovernanceRoleType:ExecutiveSponsor",
       "kind": "osdu:wks:reference-data--DataGovernanceRoleType:1.0.0",
       "acl": {
         "owners": [
@@ -23,9 +23,9 @@
       "data": {
         "Name": "Executive Sponsor",
         "Description": "One who drives results to achieve data and digital strategies.",
-        "Code": "Executive Sponsor",
-        "Source": "Workbook ReferenceValues/Authoring/DataGovernanceRoleType.1.0.0.xlsx; commit SHA dfb81169.",
-        "CommitDate": "2023-03-09T13:06:51+00:00"
+        "Code": "ExecutiveSponsor",
+        "Source": "Workbook ReferenceValues/Authoring/DataGovernanceRoleType.1.0.0.xlsx; commit SHA d8f18fba.",
+        "CommitDate": "2023-03-15T07:28:44+00:00"
       }
     },
     {

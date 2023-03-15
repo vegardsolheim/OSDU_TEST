@@ -291,7 +291,7 @@
     "kind": "reference-data--DataGovernanceRoleType:1.0.0",
     "Key": "DataGovernanceRoleType.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/FIXED/DataGovernanceRoleType.1.0.0.json",
-    "LastCommitDate": "2023-03-09T13:06:51+00:00"
+    "LastCommitDate": "2023-03-15T07:28:44+00:00"
   },
   {
     "kind": "reference-data--DataRuleDimensionType:1.0.0",
