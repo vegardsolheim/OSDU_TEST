@@ -1,6 +1,6 @@
 {
   "x-osdu-license": "Copyright 2023, The Open Group \\nLicensed under the Apache License, Version 2.0 (the \"License\"); you may not use this file except in compliance with the License. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0 . Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License.",
-  "x-osdu-review-status": "Pending",
+  "x-osdu-review-status": "Accepted",
   "x-osdu-governance-authorities": [
     "OSDU"
   ],
@@ -18,7 +18,7 @@
       "example": "namespace:reference-data--TechnicalAssuranceType:Trusted:",
       "x-osdu-attribution-authority": "The Open Group",
       "x-osdu-attribution-publication": "OSDU Data Platform",
-      "x-osdu-attribution-revision": "1.0.0",
+      "x-osdu-attribution-revision": "1.1.0",
       "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-TechnicalAssuranceType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
       "x-osdu-relationship": [
         {
@@ -42,7 +42,7 @@
       ],
       "x-osdu-attribution-authority": "The Open Group",
       "x-osdu-attribution-publication": "OSDU Data Platform",
-      "x-osdu-attribution-revision": "1.0.0",
+      "x-osdu-attribution-revision": "1.1.0",
       "items": {
         "$ref": "../abstract/AbstractContact.1.1.0.json"
       }
@@ -63,7 +63,7 @@
       },
       "x-osdu-attribution-authority": "The Open Group",
       "x-osdu-attribution-publication": "OSDU Data Platform",
-      "x-osdu-attribution-revision": "1.0.0",
+      "x-osdu-attribution-revision": "1.1.0",
       "items": {
         "type": "object",
         "title": "AcceptableUsage",
@@ -76,7 +76,7 @@
             "example": "namespace:reference-data--WorkflowUsageType:SeismicProcessing:",
             "x-osdu-attribution-authority": "The Open Group",
             "x-osdu-attribution-publication": "OSDU Data Platform",
-            "x-osdu-attribution-revision": "1.0.0",
+            "x-osdu-attribution-revision": "1.1.0",
             "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-WorkflowUsageType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
             "x-osdu-relationship": [
               {
@@ -92,7 +92,7 @@
             "example": "namespace:reference-data--WorkflowPersonaType:SeismicProcessor:",
             "x-osdu-attribution-authority": "The Open Group",
             "x-osdu-attribution-publication": "OSDU Data Platform",
-            "x-osdu-attribution-revision": "1.0.0",
+            "x-osdu-attribution-revision": "1.1.0",
             "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-WorkflowPersonaType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
             "x-osdu-relationship": [
               {
@@ -132,7 +132,7 @@
       },
       "x-osdu-attribution-authority": "The Open Group",
       "x-osdu-attribution-publication": "OSDU Data Platform",
-      "x-osdu-attribution-revision": "1.0.0",
+      "x-osdu-attribution-revision": "1.1.0",
       "items": {
         "type": "object",
         "title": "UnacceptableUsage",
@@ -145,7 +145,7 @@
             "example": "namespace:reference-data--WorkflowUsageType:SeismicInterpretation:",
             "x-osdu-attribution-authority": "The Open Group",
             "x-osdu-attribution-publication": "OSDU Data Platform",
-            "x-osdu-attribution-revision": "1.0.0",
+            "x-osdu-attribution-revision": "1.1.0",
             "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-WorkflowUsageType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
             "x-osdu-relationship": [
               {
@@ -161,7 +161,7 @@
             "example": "namespace:reference-data--WorkflowPersonaType:SeismicInterpreter:",
             "x-osdu-attribution-authority": "The Open Group",
             "x-osdu-attribution-publication": "OSDU Data Platform",
-            "x-osdu-attribution-revision": "1.0.0",
+            "x-osdu-attribution-revision": "1.1.0",
             "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-WorkflowPersonaType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
             "x-osdu-relationship": [
               {
@@ -193,7 +193,7 @@
       "example": "2020-02-13",
       "x-osdu-attribution-authority": "The Open Group",
       "x-osdu-attribution-publication": "OSDU Data Platform",
-      "x-osdu-attribution-revision": "1.0.0"
+      "x-osdu-attribution-revision": "1.1.0"
     },
     "Comment": {
       "type": "string",
@@ -202,7 +202,7 @@
       "example": "This is free form text from reviewer, e.g. restrictions on use",
       "x-osdu-attribution-authority": "The Open Group",
       "x-osdu-attribution-publication": "OSDU Data Platform",
-      "x-osdu-attribution-revision": "1.0.0"
+      "x-osdu-attribution-revision": "1.1.0"
     }
   },
   "required": [

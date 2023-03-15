@@ -47,7 +47,7 @@
         "properties": {
           "RoleID": {
             "type": "string",
-            "description": "The SRN of this artefact's role.",
+            "description": "The record id of this artefact's role.",
             "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-ArtefactRole:[\\w\\-\\.\\:\\%]+:[0-9]*$",
             "x-osdu-relationship": [
               {

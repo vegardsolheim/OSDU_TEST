@@ -4,10 +4,10 @@
 
 [[_TOC_]]
 
-# AbstractTechnicalAssurance [Status: Pending]
+# AbstractTechnicalAssurance [Status: Accepted]
 Describes a record's overall suitability for general business consumption based on level of trust.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractTechnicalAssurance:1.1.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * **Migration Guide (M17)** [`osdu:wks:AbstractTechnicalAssurance:1.0.0` &rarr; `osdu:wks:AbstractTechnicalAssurance:1.1.0`](../../Guides/MigrationGuides/M17/AbstractTechnicalAssurance.1.0.0.md)
 * Link to &rarr; Proposal workbook [AbstractTechnicalAssurance.1.1.0.xlsx](../../Proposals/abstract/AbstractTechnicalAssurance.1.1.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractTechnicalAssurance.1.1.0.json](../../Authoring/abstract/AbstractTechnicalAssurance.1.1.0.json)
