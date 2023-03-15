@@ -125,6 +125,7 @@ Generic reference object containing the universal properties of a Work Product C
 | Included by | [SeismicTraceData.1.3.0](../work-product-component/SeismicTraceData.1.3.0.md) | allOf | one |  |
 | Included by | [TubularAssembly.1.1.0](../work-product-component/TubularAssembly.1.1.0.md) | allOf | one |  |
 | Included by | [VelocityModeling.1.1.0](../work-product-component/VelocityModeling.1.1.0.md) | allOf | one |  |
+| Included by | [WellLog.1.3.0](../work-product-component/WellLog.1.3.0.md) | allOf | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

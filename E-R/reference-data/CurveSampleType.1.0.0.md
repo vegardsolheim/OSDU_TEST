@@ -157,6 +157,7 @@ The value type of well log curve samples, e.g. Float, double, string.
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [WellLog.1.2.0](../work-product-component/WellLog.1.2.0.md) | Curves[].CurveSampleTypeID | many (as array) |  |
+| Referred to by | [WellLog.1.3.0](../work-product-component/WellLog.1.3.0.md) | Curves[].CurveSampleTypeID | many (as array) |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

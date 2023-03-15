@@ -159,6 +159,7 @@ The reference type for the well log, e.g. the domain of the reference curve. The
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [WellLog.1.1.0](../work-product-component/WellLog.1.1.0.md) | SamplingDomainTypeID | one |  |
 | Referred to by | [WellLog.1.2.0](../work-product-component/WellLog.1.2.0.md) | SamplingDomainTypeID | one |  |
+| Referred to by | [WellLog.1.3.0](../work-product-component/WellLog.1.3.0.md) | SamplingDomainTypeID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

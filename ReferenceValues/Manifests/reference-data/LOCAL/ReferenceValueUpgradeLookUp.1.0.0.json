@@ -1622,12 +1622,6 @@
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
             }
           ],
-          "osdu:wks:work-product-component--TubularAssembly:1.1.0": [
-            {
-              "Path": "data.GeoContexts[].GeoTypeID",
-              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
-            }
-          ],
           "osdu:wks:work-product-component--TubularComponent:1.0.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
@@ -1706,6 +1700,12 @@
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
             }
           ],
+          "osdu:wks:work-product-component--WellLog:1.3.0": [
+            {
+              "Path": "data.GeoContexts[].GeoTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+            }
+          ],
           "osdu:wks:work-product-component--WellboreIntervalSet:1.0.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
@@ -1749,8 +1749,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA d4676854.",
-        "CommitDate": "2023-03-14T16:49:17+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA aa14ef07.",
+        "CommitDate": "2023-03-14T11:13:19+00:00"
       }
     },
     {
@@ -2468,12 +2468,6 @@
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
             }
           ],
-          "osdu:wks:work-product-component--TubularAssembly:1.1.0": [
-            {
-              "Path": "data.VerticalMeasurement.VerticalMeasurementPathID",
-              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
-            }
-          ],
           "osdu:wks:work-product-component--WellLog:1.0.0": [
             {
               "Path": "data.VerticalMeasurement.VerticalMeasurementPathID",
@@ -2491,6 +2485,16 @@
             }
           ],
           "osdu:wks:work-product-component--WellLog:1.2.0": [
+            {
+              "Path": "data.VerticalMeasurement.VerticalMeasurementPathID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            },
+            {
+              "Path": "data.SeismicReferenceElevation.VerticalMeasurementPathID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
+          ],
+          "osdu:wks:work-product-component--WellLog:1.3.0": [
             {
               "Path": "data.VerticalMeasurement.VerticalMeasurementPathID",
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
@@ -2543,8 +2547,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA d4676854.",
-        "CommitDate": "2023-03-14T16:49:17+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA 711e56a9.",
+        "CommitDate": "2023-03-14T11:05:40+00:00"
       }
     },
     {
@@ -2871,12 +2875,6 @@
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
             }
           ],
-          "osdu:wks:work-product-component--TubularAssembly:1.1.0": [
-            {
-              "Path": "data.VerticalMeasurement.VerticalMeasurementTypeID",
-              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
-            }
-          ],
           "osdu:wks:work-product-component--VelocityModeling:1.0.0": [
             {
               "Path": "data.VerticalMeasurementTypeID",
@@ -2906,6 +2904,16 @@
             }
           ],
           "osdu:wks:work-product-component--WellLog:1.2.0": [
+            {
+              "Path": "data.VerticalMeasurement.VerticalMeasurementTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            },
+            {
+              "Path": "data.SeismicReferenceElevation.VerticalMeasurementTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
+          ],
+          "osdu:wks:work-product-component--WellLog:1.3.0": [
             {
               "Path": "data.VerticalMeasurement.VerticalMeasurementTypeID",
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
@@ -2958,8 +2966,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA d4676854.",
-        "CommitDate": "2023-03-14T16:49:17+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA 711e56a9.",
+        "CommitDate": "2023-03-14T11:05:40+00:00"
       }
     }
   ]
