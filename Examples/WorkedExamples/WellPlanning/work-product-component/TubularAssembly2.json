@@ -20,6 +20,7 @@
   },
   "data": {
     "ExistenceKind": "namespace:reference-data--ExistenceKind:planned:",
+    "ParentWellboreID": "osdu:master-data--Wellbore:bfa6c73d-4b12-4980-be91-80ce7cdb3291:",
     "TubularAssemblyTypeID": "namespace:reference-data--TubularAssemblyType:drilling:",
     "VerticalMeasurement": {
       "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:RotaryTable:",
