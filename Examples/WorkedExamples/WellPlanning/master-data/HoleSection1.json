@@ -1,6 +1,6 @@
 {
-  "id": "osdu:master-data--HoleSection:341b6f97-8dc9-42bc-b825-0049d8753b51",
-  "kind": "osdu:wks:master-data--HoleSection:1.1.0",
+  "id": "namespace:master-data--HoleSection:341b6f97-8dc9-42bc-b825-0049d8753b51",
+  "kind": "osdu:wks:master-data--HoleSection:1.2.0",
   "version": 1635454818831,
   "legal": {
     "legaltags": [
@@ -21,7 +21,7 @@
   "data": {
     "ExistenceKind": "namespace:reference-data--ExistenceKind:planned:",
     "WellboreID": "namespace:master-data--Wellbore:bfa6c73d-4b12-4980-be91-80ce7cdb3291:1635454816654",
-    "Name": "0.445 m",
+    "Name": "0.4445 m",
     "Size": 0.4445,
     "Comment": "SURFACE",
     "MeasuredDepthTop": 9.144,
@@ -33,6 +33,8 @@
       "name": "m",
       "persistableReference": "",
       "propertyNames": [
+        "MeasuredDepthBase",
+        "MeasuredDepthTop",
         "Size"
       ]
     }

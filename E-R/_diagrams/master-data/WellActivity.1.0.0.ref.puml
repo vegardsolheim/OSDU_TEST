@@ -29,11 +29,14 @@ left to right direction
 class "WellActivity" <<master-data>>
 package "master-data Entities" as MasterData <<frame>>
 {
+class "HoleSection" <<master-data>> {
+WellActivityID
+}
 class "OperationsReport" <<master-data>> {
 WellActivityID
 }
 }
-"MasterData" -->  "WellActivity" 
+"MasterData" -->  "WellActivity"
 abstract "AbstractMaster" <<Abstraction>>
 "WellActivity" -right-|>  "AbstractMaster"
 abstract "AbstractProject" <<Abstraction>>

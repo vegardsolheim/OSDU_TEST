@@ -1213,4 +1213,5 @@ Changes to entity schemas:
     2. Revision of [`osdu:wks:work-product-component--TubularAssembly:1.1.0`](./work-product-component/TubularAssembly.1.1.0.md) 
        with an explicit VerticalMeasurement structure as in other wellbore related entities. 
        [Migration guide](../Guides/MigrationGuides/M17/TubularAssembly.1.0.0.md).
-   
+    3. Extensions to HoleSection, see [migration guide](../Guides/MigrationGuides/M17/HoleSection.1.1.0.md) and
+       updated [documentation](./master-data/HoleSection.1.2.0.md).
