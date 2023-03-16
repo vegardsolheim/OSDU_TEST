@@ -4,10 +4,10 @@
 
 [[_TOC_]]
 
-# DataGovernanceRoleType [Status: Pending]
+# DataGovernanceRoleType [Status: Accepted]
 The data governance role a persona in data management can play as defined by the data governance processes.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--DataGovernanceRoleType:1.0.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU/DAMA
 * Reference value type, governance model: FIXED
 * Link to &rarr; Proposal workbook [schema-DataGovernanceRoleType.1.0.0.xlsx](../../Proposals/reference-data/schema-DataGovernanceRoleType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)

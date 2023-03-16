@@ -33,6 +33,8 @@ abstract "AbstractBusinessRule" <<abstract>> {
 DataQuality  →  BusinessRules.DataRuleSets[].DataRuleSetID
 }
 abstract "AbstractWPCGroupType" <<Abstraction>> {
+Activity  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
+Activity  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
 AquiferInterpretation  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
 AquiferInterpretation  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
 ColumnBasedTable  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID

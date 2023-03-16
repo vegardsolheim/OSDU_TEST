@@ -9,6 +9,8 @@ Instance of a given activity
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--Activity:1.1.0`
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
+* **Superseded by** &rarr; [`osdu:wks:work-product-component--Activity:1.2.0`](Activity.1.2.0.md)
+* **Migration Guide (M17)** [`osdu:wks:work-product-component--Activity:1.1.0` &rarr; `osdu:wks:work-product-component--Activity:1.2.0`](../../Guides/MigrationGuides/M17/Activity.1.1.0.md)
 * **Migration Guide (M14)** [`osdu:wks:work-product-component--Activity:1.0.0` &rarr; `osdu:wks:work-product-component--Activity:1.1.0`](../../Guides/MigrationGuides/M14/Activity.1.0.0.md)
 * Link to &rarr; Proposal workbook [Activity.1.1.0.xlsx](../../Proposals/work-product-component/Activity.1.1.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema Activity.1.1.0.json](../../Authoring/work-product-component/Activity.1.1.0.json)

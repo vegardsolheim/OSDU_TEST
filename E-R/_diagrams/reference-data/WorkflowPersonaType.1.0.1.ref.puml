@@ -37,6 +37,7 @@ Manifest  →  WorkProductComponents[].TechnicalAssurances[].UnacceptableUsage[]
 }
 abstract "AbstractWPCGroupType" <<Abstraction>> {
 Activity  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
+Activity  →  TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID
 Activity  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona
 AquiferInterpretation  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
 AquiferInterpretation  →  TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID

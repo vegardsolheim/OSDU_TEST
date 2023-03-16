@@ -30,6 +30,8 @@ class "ValueChainStatusType" <<reference-data>>
 package "abstract Entities" as Abstract <<frame>>
 {
 abstract "AbstractWPCGroupType" <<Abstraction>> {
+Activity  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID
+Activity  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
 AquiferInterpretation  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID
 AquiferInterpretation  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
 ColumnBasedTable  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID

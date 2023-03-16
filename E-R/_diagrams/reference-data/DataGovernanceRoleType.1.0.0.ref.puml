@@ -30,6 +30,7 @@ class "DataGovernanceRoleType" <<reference-data>>
 package "abstract Entities" as Abstract <<frame>>
 {
 abstract "AbstractWPCGroupType" <<Abstraction>> {
+Activity  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 AquiferInterpretation  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 ColumnBasedTable  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 DataQuality  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID

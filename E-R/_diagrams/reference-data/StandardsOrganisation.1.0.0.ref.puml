@@ -381,6 +381,7 @@ WorkflowPersonaType  →  NameAlias[].DefinitionOrganisationID
 WorkflowUsageType  →  NameAlias[].DefinitionOrganisationID
 }
 abstract "AbstractWPCGroupType" <<Abstraction>> {
+Activity  →  NameAliases[].DefinitionOrganisationID
 AquiferInterpretation  →  NameAliases[].DefinitionOrganisationID
 ColumnBasedTable  →  NameAliases[].DefinitionOrganisationID
 DataQuality  →  NameAliases[].DefinitionOrganisationID

@@ -435,6 +435,7 @@ GenericWorkProductComponent  →  TechnicalAssurances[].Reviewers[].Organisation
 Manifest  →  WorkProductComponents[].TechnicalAssurances[].Reviewers[].OrganisationID
 }
 abstract "AbstractWPCGroupType" <<Abstraction>> {
+Activity  →  NameAliases[].DefinitionOrganisationID
 Activity  →  TechnicalAssurances[].Reviewers[].OrganisationID
 AquiferInterpretation  →  NameAliases[].DefinitionOrganisationID
 AquiferInterpretation  →  TechnicalAssurances[].Reviewers[].OrganisationID
