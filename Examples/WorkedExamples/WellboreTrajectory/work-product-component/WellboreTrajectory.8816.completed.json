@@ -198,7 +198,7 @@
     "EndDateTime": "1992-04-12T13:00:00.00Z",
     "SurfaceGridConvergence": 0.134677422,
     "SurfaceScaleFactor": 0.999601429,
-    "Tortuosity": 1.026
+    "Tortuosity": 0.327
   },
   "meta": [
     {
@@ -228,7 +228,15 @@
       "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"Euc\",\"baseMeasurement\":{\"ancestry\":\"1\",\"type\":\"UM\"},\"type\":\"UAD\"}",
       "unitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:Euc:",
       "propertyNames": [
-        "SurfaceScaleFactor",
+        "SurfaceScaleFactor"
+      ]
+    },
+    {
+      "kind": "Unit",
+      "name": "dega/m",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":3.141592653589793,\"c\":180.0,\"d\":0.0},\"symbol\":\"dega/m\",\"baseMeasurement\":{\"ancestry\":\"A/L\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:dega%2Fm:",
+      "propertyNames": [
         "Tortuosity"
       ]
     }
