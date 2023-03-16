@@ -2193,7 +2193,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Survey-Program"></a>
 * **Survey Program**<br>
   (OSDU entity type **SurveyProgram** in group-type master-data) Description: _Describes the non-contextual content of an OSDU Survey Program object._<br>
-    &rarr; _OSDU types/schemas:_ [master-data--SurveyProgram](../../E-R/master-data/SurveyProgram.1.0.0.md)
+    &rarr; _OSDU types/schemas:_ [master-data--SurveyProgram](../../E-R/master-data/SurveyProgram.1.1.0.md)
 <a name="Survey-Tool-Type"></a>
 * **Survey Tool Type**<br>
   (OSDU entity type **SurveyToolType** in group-type reference-data) Description: _Standardized Type of survey tool used. The content is generally derived from the ISCWSA Set of Generic Tool Codes._<br>
@@ -2547,7 +2547,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
     &rarr; _OSDU types/schemas:_ [master-data--WellboreArchitecture](../../E-R/master-data/WellboreArchitecture.1.0.0.md)
 <a name="Wellbore-Fluid-Type"></a>
 * **Wellbore Fluid Type**<br>
-  (OSDU entity type **WellboreFluidType** in group-type reference-data) Description: _The type of fluid present in the wellbore at the time of the logging activity. This is not to be confused with the WellProductType describing products injected into of produced from a wellbore._<br>
+  (OSDU entity type **WellboreFluidType** in group-type reference-data) Description: _The type of fluid present in the wellbore at the time of the wellbore activity, not to be confused with WellProductType which is the produced fluid of the wellbore._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--WellboreFluidType](../../E-R/reference-data/WellboreFluidType.1.0.0.md)
 <a name="Wellbore-Interval-Set"></a>
 * **Wellbore Interval Set**<br>
