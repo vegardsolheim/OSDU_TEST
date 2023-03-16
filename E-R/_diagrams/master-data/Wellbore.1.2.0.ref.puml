@@ -106,6 +106,7 @@ ReceiverConfigurations[].WellboreID
 SourceConfigurations[].SourceWellboreID
 }
 class "SurveyProgram" <<master-data>> {
+SurveySections[].WellboreID
 WellboreID
 }
 class "WellActivityProgram" <<master-data>> {

@@ -83,6 +83,7 @@ RockSample  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 SeismicAcquisitionSurvey  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 SeismicProcessingProject  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 StorageFacility  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
+SurveyProgram  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 Well  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 WellActivity  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 Wellbore  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
@@ -175,6 +176,8 @@ VelocityModeling  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
 VelocityModeling  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
 WellLog  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
 WellLog  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
+WellboreTrajectory  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
+WellboreTrajectory  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
 }
 }
 package "master-data Entities" as MasterData <<frame>>

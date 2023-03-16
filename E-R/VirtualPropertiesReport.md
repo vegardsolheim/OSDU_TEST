@@ -99,6 +99,7 @@ The tables below list entity types with spatial location information and/or name
 |&rarr; [osdu:wks:master-data--StorageFacility:1.0.0](master-data/StorageFacility.1.0.0.md) |  data.SpatialLocation | data.FacilityName | |
 |&rarr; [osdu:wks:master-data--StorageFacility:1.1.0](master-data/StorageFacility.1.1.0.md) |  data.SpatialLocation | data.FacilityName | |
 |&rarr; [osdu:wks:master-data--SurveyProgram:1.0.0](master-data/SurveyProgram.1.0.0.md) |  data.SpatialLocation | data.ProjectName | |
+|&rarr; [osdu:wks:master-data--SurveyProgram:1.1.0](master-data/SurveyProgram.1.1.0.md) |  data.SpatialLocation | data.ProjectName | |
 |&rarr; [osdu:wks:master-data--Well:1.0.0](master-data/Well.1.0.0.md) |  data.SpatialLocation | data.FacilityName | |
 |&rarr; [osdu:wks:master-data--Well:1.1.0](master-data/Well.1.1.0.md) |  data.SpatialLocation | data.FacilityName | |
 |&rarr; [osdu:wks:master-data--Well:1.2.0](master-data/Well.1.2.0.md) |  data.SpatialLocation | data.FacilityName | |
@@ -537,5 +538,6 @@ The tables below list entity types with spatial location information and/or name
 |&rarr; [osdu:wks:work-product-component--WellboreMarkerSet:1.2.1](work-product-component/WellboreMarkerSet.1.2.1.md) | 1: data.SpatialArea<br>2: data.SpatialPoint | data.Name | Spatial priority as per schema|
 |&rarr; [osdu:wks:work-product-component--WellboreTrajectory:1.0.0](work-product-component/WellboreTrajectory.1.0.0.md) | 1: data.SpatialArea<br>2: data.SpatialPoint | data.Name | Spatial priority as per schema|
 |&rarr; [osdu:wks:work-product-component--WellboreTrajectory:1.1.0](work-product-component/WellboreTrajectory.1.1.0.md) | 1: data.SpatialArea<br>2: data.SpatialPoint | data.Name | Spatial priority as per schema|
+|&rarr; [osdu:wks:work-product-component--WellboreTrajectory:1.2.0](work-product-component/WellboreTrajectory.1.2.0.md) | 1: data.SpatialArea<br>2: data.SpatialPoint | data.Name | Spatial priority as per schema|
 
 [Back to TOC](#TOC)

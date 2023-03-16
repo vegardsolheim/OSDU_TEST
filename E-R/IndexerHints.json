@@ -739,6 +739,17 @@
     "data.ProjectStates[]": "flattened",
     "data.SurveySections[]": "object"
   },
+  "osdu:wks:master-data--SurveyProgram:1.1.0": {
+    "data.NameAliases[]": "nested",
+    "data.GeoContexts[]": "nested",
+    "data.ProjectNames[]": "object",
+    "data.FundsAuthorizations[]": "nested",
+    "data.Contractors[]": "nested",
+    "data.Personnel[]": "flattened",
+    "data.ProjectSpecifications[]": "flattened",
+    "data.ProjectStates[]": "flattened",
+    "data.SurveySections[]": "object"
+  },
   "osdu:wks:master-data--Well:1.0.0": {
     "data.NameAliases[]": "nested",
     "data.GeoContexts[]": "nested",
@@ -2730,6 +2741,16 @@
     "data.LineageAssertions[]": "flattened"
   },
   "osdu:wks:work-product-component--WellboreTrajectory:1.1.0": {
+    "data.Artefacts[]": "flattened",
+    "data.TechnicalAssurances[]": "nested",
+    "data.TechnicalAssurances[].Reviewers[]": "object",
+    "data.TechnicalAssurances[].AcceptableUsage[]": "flattened",
+    "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened",
+    "data.GeoContexts[]": "nested",
+    "data.LineageAssertions[]": "flattened",
+    "data.AvailableTrajectoryStationProperties[]": "flattened"
+  },
+  "osdu:wks:work-product-component--WellboreTrajectory:1.2.0": {
     "data.Artefacts[]": "flattened",
     "data.TechnicalAssurances[]": "nested",
     "data.TechnicalAssurances[].Reviewers[]": "object",

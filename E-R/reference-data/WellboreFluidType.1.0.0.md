@@ -5,7 +5,7 @@
 [[_TOC_]]
 
 # WellboreFluidType [Status: Accepted]
-The type of fluid present in the wellbore at the time of the logging activity. This is not to be confused with the WellProductType describing products injected into of produced from a wellbore.
+The type of fluid present in the wellbore at the time of the wellbore activity, not to be confused with WellProductType which is the produced fluid of the wellbore.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--WellboreFluidType:1.0.0`
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU

@@ -3,7 +3,7 @@
 List of [upgrade target `kind`s and their sources](SchemaUpgradeConfiguration.json).
 The table below is also organized by Target `kind`.The source `kind` is identified inside the configuration, followed by the JOLT upgrade configurations.
 
-There are 87 configurations defined.
+There are 89 configurations defined.
 
 | Target `kind` | Configuration State |
 |---|---|
@@ -29,6 +29,7 @@ There are 87 configurations defined.
 |[osdu:wks:master-data--SeismicProcessingProject:1.1.0](master-data/SeismicProcessingProject.1.1.0.json)|_Default_|
 |[osdu:wks:master-data--SeismicProcessingProject:1.2.0](master-data/SeismicProcessingProject.1.2.0.json)|_Default_|
 |[osdu:wks:master-data--StorageFacility:1.1.0](master-data/StorageFacility.1.1.0.json)|_Default_|
+|[osdu:wks:master-data--SurveyProgram:1.1.0](master-data/SurveyProgram.1.1.0.json)|_Default_|
 |[osdu:wks:master-data--Well:1.1.0](master-data/Well.1.1.0.json)|_Default_|
 |[osdu:wks:master-data--Well:1.2.0](master-data/Well.1.2.0.json)|_Default_|
 |[osdu:wks:master-data--WellActivity:1.1.0](master-data/WellActivity.1.1.0.json)|_Default_|
@@ -94,3 +95,4 @@ There are 87 configurations defined.
 |[osdu:wks:work-product-component--WellboreMarkerSet:1.2.0](work-product-component/WellboreMarkerSet.1.2.0.json)|_Default_|
 |[osdu:wks:work-product-component--WellboreMarkerSet:1.2.1](work-product-component/WellboreMarkerSet.1.2.1.json)|_Default_|
 |[osdu:wks:work-product-component--WellboreTrajectory:1.1.0](work-product-component/WellboreTrajectory.1.1.0.json)|_Default_|
+|[osdu:wks:work-product-component--WellboreTrajectory:1.2.0](work-product-component/WellboreTrajectory.1.2.0.json)|_Default_|
