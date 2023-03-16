@@ -739,6 +739,17 @@
     "data.ProjectStates[]": "flattened",
     "data.SurveySections[]": "object"
   },
+  "osdu:wks:master-data--SurveyProgram:1.1.0": {
+    "data.NameAliases[]": "nested",
+    "data.GeoContexts[]": "nested",
+    "data.ProjectNames[]": "object",
+    "data.FundsAuthorizations[]": "nested",
+    "data.Contractors[]": "nested",
+    "data.Personnel[]": "flattened",
+    "data.ProjectSpecifications[]": "flattened",
+    "data.ProjectStates[]": "flattened",
+    "data.SurveySections[]": "object"
+  },
   "osdu:wks:master-data--Well:1.0.0": {
     "data.NameAliases[]": "nested",
     "data.GeoContexts[]": "nested",

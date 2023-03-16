@@ -4,7 +4,7 @@
   "$schema": "http://json-schema.org/draft-07/schema#",
   "x-osdu-schema-source": "osdu:wks:reference-data--WellboreFluidType:1.0.0",
   "title": "WellboreFluidType",
-  "description": "The type of fluid present in the wellbore at the time of the logging activity. This is not to be confused with the WellProductType describing products injected into of produced from a wellbore.",
+  "description": "The type of fluid present in the wellbore at the time of the wellbore activity, not to be confused with WellProductType which is the produced fluid of the wellbore.",
   "type": "object",
   "properties": {
     "id": {

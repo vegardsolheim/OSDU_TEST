@@ -160,6 +160,7 @@
   "osdu:wks:master-data--StorageFacility:1.0.0": "PUBLISHED",
   "osdu:wks:master-data--StorageFacility:1.1.0": "PUBLISHED",
   "osdu:wks:master-data--SurveyProgram:1.0.0": "PUBLISHED",
+  "osdu:wks:master-data--SurveyProgram:1.1.0": "PUBLISHED",
   "osdu:wks:master-data--Well:1.0.0": "PUBLISHED",
   "osdu:wks:master-data--Well:1.1.0": "PUBLISHED",
   "osdu:wks:master-data--Well:1.2.0": "PUBLISHED",
@@ -584,5 +585,5 @@
   "osdu:wks:work-product-component--WellboreMarkerSet:1.2.1": "PUBLISHED",
   "osdu:wks:work-product-component--WellboreTrajectory:1.0.0": "PUBLISHED",
   "osdu:wks:work-product-component--WellboreTrajectory:1.1.0": "PUBLISHED",
-  "osdu:wks:work-product-component--WellboreTrajectory:1.2.0": "DEVELOPMENT"
+  "osdu:wks:work-product-component--WellboreTrajectory:1.2.0": "PUBLISHED"
 }
