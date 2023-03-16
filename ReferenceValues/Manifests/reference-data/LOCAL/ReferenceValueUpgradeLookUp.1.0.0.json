@@ -393,9 +393,8 @@
         ]
       },
       "data": {
-        "Name": "CalculationMethodType",
-        "Description": "Reference value upgrade look-up table and usage references for CalculationMethodType.",
         "Code": "CalculationMethodType",
+        "Description": "Reference value upgrade look-up table and usage references for CalculationMethodType.",
         "IsComplexUpgrade": false,
         "LookUp": {
           "{{NAMESPACE}}:reference-data--CalculationMethodType:CurvatureRadius:": {
@@ -405,6 +404,7 @@
             "SupersededBy": "{{NAMESPACE}}:reference-data--CalculationMethodType:RadiusOfCurvature:"
           }
         },
+        "Name": "CalculationMethodType",
         "UsingKinds": {
           "osdu:wks:work-product-component--WellboreTrajectory:1.0.0": [
             {
@@ -417,10 +417,16 @@
               "Path": "data.CalculationMethodType",
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
             }
+          ],
+          "osdu:wks:work-product-component--WellboreTrajectory:1.2.0": [
+            {
+              "Path": "data.CalculationMethodType",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA 788bdcfd.",
-        "CommitDate": "2023-02-09T15:51:32+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA e0f5c57d.",
+        "CommitDate": "2023-03-16T07:45:07+00:00"
       }
     },
     {
@@ -1154,6 +1160,12 @@
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
             }
           ],
+          "osdu:wks:master-data--SurveyProgram:1.1.0": [
+            {
+              "Path": "data.GeoContexts[].GeoTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+            }
+          ],
           "osdu:wks:master-data--Well:1.0.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
@@ -1759,10 +1771,16 @@
               "Path": "data.GeoContexts[].GeoTypeID",
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
             }
+          ],
+          "osdu:wks:work-product-component--WellboreTrajectory:1.2.0": [
+            {
+              "Path": "data.GeoContexts[].GeoTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+            }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA 61275cff.",
-        "CommitDate": "2023-03-16T06:59:05+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA 834b3260.",
+        "CommitDate": "2023-03-16T08:15:39+00:00"
       }
     },
     {
@@ -2569,10 +2587,16 @@
               "Path": "data.VerticalMeasurement.VerticalMeasurementPathID",
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
             }
+          ],
+          "osdu:wks:work-product-component--WellboreTrajectory:1.2.0": [
+            {
+              "Path": "data.VerticalMeasurement.VerticalMeasurementPathID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA ffcd0db5.",
-        "CommitDate": "2023-03-16T06:37:19+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA e0f5c57d.",
+        "CommitDate": "2023-03-16T07:45:07+00:00"
       }
     },
     {
@@ -3000,10 +3024,16 @@
               "Path": "data.VerticalMeasurement.VerticalMeasurementTypeID",
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
             }
+          ],
+          "osdu:wks:work-product-component--WellboreTrajectory:1.2.0": [
+            {
+              "Path": "data.VerticalMeasurement.VerticalMeasurementTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA ffcd0db5.",
-        "CommitDate": "2023-03-16T06:37:19+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA e0f5c57d.",
+        "CommitDate": "2023-03-16T07:45:07+00:00"
       }
     }
   ]
