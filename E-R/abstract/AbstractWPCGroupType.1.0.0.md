@@ -146,6 +146,7 @@ Generic reference object containing the universal group-type properties of a Wor
 | Included by | [SubRepresentation.1.0.0](../work-product-component/SubRepresentation.1.0.0.md) | allOf | one |  |
 | Included by | [TimeSeries.1.0.0](../work-product-component/TimeSeries.1.0.0.md) | allOf | one |  |
 | Included by | [TubularAssembly.1.0.0](../work-product-component/TubularAssembly.1.0.0.md) | allOf | one |  |
+| Included by | [TubularAssembly.1.1.0](../work-product-component/TubularAssembly.1.1.0.md) | allOf | one |  |
 | Included by | [TubularComponent.1.0.0](../work-product-component/TubularComponent.1.0.0.md) | allOf | one |  |
 | Included by | [TubularComponent.1.1.0](../work-product-component/TubularComponent.1.1.0.md) | allOf | one |  |
 | Included by | [TubularUmbilical.1.0.0](../work-product-component/TubularUmbilical.1.0.0.md) | allOf | one |  |

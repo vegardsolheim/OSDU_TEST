@@ -40,6 +40,7 @@ PerforationJob  →  VerticalMeasurement.WellboreTVDTrajectoryID
 RockSample  →  VerticalMeasurement.WellboreTVDTrajectoryID
 RockSampleAnalysis  →  VerticalMeasurement.WellboreTVDTrajectoryID
 SeismicAcquisitionSurvey  →  VerticalMeasurement.WellboreTVDTrajectoryID
+TubularAssembly  →  VerticalMeasurement.WellboreTVDTrajectoryID
 Well  →  VerticalMeasurements[].WellboreTVDTrajectoryID
 WellLog  →  SeismicReferenceElevation.WellboreTVDTrajectoryID
 WellLog  →  VerticalMeasurement.WellboreTVDTrajectoryID
