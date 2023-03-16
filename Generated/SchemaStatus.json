@@ -562,6 +562,7 @@
   "osdu:wks:work-product-component--SubRepresentation:1.0.0": "PUBLISHED",
   "osdu:wks:work-product-component--TimeSeries:1.0.0": "PUBLISHED",
   "osdu:wks:work-product-component--TubularAssembly:1.0.0": "PUBLISHED",
+  "osdu:wks:work-product-component--TubularAssembly:1.1.0": "PUBLISHED",
   "osdu:wks:work-product-component--TubularComponent:1.0.0": "PUBLISHED",
   "osdu:wks:work-product-component--TubularComponent:1.1.0": "PUBLISHED",
   "osdu:wks:work-product-component--TubularUmbilical:1.0.0": "PUBLISHED",
