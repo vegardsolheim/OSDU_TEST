@@ -33,6 +33,7 @@ abstract "Reviewers[]" <<nested array>>
 class "Reference Data Relationships" <<reference-data>> {
 ==
 "data.AcceptableUsage[].QualityDataRuleSetID" → QualityDataRuleSet
+"data.AcceptableUsage[].ValueChainStatusTypeID" → ValueChainStatusType
 "data.AcceptableUsage[].WorkflowPersona" → WorkflowPersonaType
 "data.AcceptableUsage[].WorkflowUsage" → WorkflowUsageType
 ==
@@ -43,6 +44,7 @@ class "Reference Data Relationships" <<reference-data>> {
 "data.TechnicalAssuranceTypeID" → TechnicalAssuranceType
 ==
 "data.UnacceptableUsage[].QualityDataRuleSetID" → QualityDataRuleSet
+"data.UnacceptableUsage[].ValueChainStatusTypeID" → ValueChainStatusType
 "data.UnacceptableUsage[].WorkflowPersona" → WorkflowPersonaType
 "data.UnacceptableUsage[].WorkflowUsage" → WorkflowUsageType
 }

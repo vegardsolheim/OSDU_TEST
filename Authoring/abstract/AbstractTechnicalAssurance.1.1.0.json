@@ -47,7 +47,8 @@
         {
           "WorkflowUsage": "namespace:reference-data--WorkflowUsageType:SeismicProcessing:",
           "WorkflowPersona": "namespace:reference-data--WorkflowPersonaType:SeismicProcessor:",
-          "QualityDataRuleSetID": "namespace:reference-data--QualityDataRuleSet:SeismicProcessingQCRuleSet:"
+          "QualityDataRuleSetID": "namespace:reference-data--QualityDataRuleSet:SeismicProcessingQCRuleSet:",
+          "ValueChainStatusTypeID": "namespace:reference-data--ValueChainStatusType:Exploration:"
         }
       ],
       "x-osdu-indexing": {
@@ -86,6 +87,12 @@
             "title": "Quality Data Rule Set ID",
             "description": "The QualityDataRuleSet, which had to pass successfully to achieve this level of technical assurance.",
             "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-QualityDataRuleSet:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+          },
+          "ValueChainStatusTypeID": {
+            "type": "string",
+            "title": "Value Chain Status Type ID",
+            "description": "The stage of business where the record is acceptable for workflow usage.",
+            "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-ValueChainStatusType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
           }
         }
       }
@@ -98,7 +105,8 @@
         {
           "WorkflowUsage": "namespace:reference-data--WorkflowUsageType:SeismicInterpretation:",
           "WorkflowPersona": "namespace:reference-data--WorkflowPersonaType:SeismicInterpreter:",
-          "QualityDataRuleSetID": "namespace:reference-data--QualityDataRuleSet:SeismicInterpretationQCRuleSet:"
+          "QualityDataRuleSetID": "namespace:reference-data--QualityDataRuleSet:SeismicInterpretationQCRuleSet:",
+          "ValueChainStatusTypeID": "namespace:reference-data--ValueChainStatusType:FieldDevelopment:"
         }
       ],
       "x-osdu-indexing": {
@@ -137,6 +145,12 @@
             "title": "Quality Data Rule Set ID",
             "description": "The QualityDataRuleSet, which did not pass successfully to achieve this level of technical assurance.",
             "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-QualityDataRuleSet:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+          },
+          "ValueChainStatusTypeID": {
+            "type": "string",
+            "title": "Value Chain Status Type ID",
+            "description": "The stage of business where the record is not acceptable for workflow usage.",
+            "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-ValueChainStatusType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
           }
         }
       }

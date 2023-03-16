@@ -107,14 +107,16 @@
           {
             "WorkflowUsage": "namespace:reference-data--WorkflowUsageType:SeismicProcessing:",
             "WorkflowPersona": "namespace:reference-data--WorkflowPersonaType:SeismicProcessor:",
-            "QualityDataRuleSetID": "namespace:reference-data--QualityDataRuleSet:SeismicProcessingQCRuleSet:"
+            "QualityDataRuleSetID": "namespace:reference-data--QualityDataRuleSet:SeismicProcessingQCRuleSet:",
+            "ValueChainStatusTypeID": "namespace:reference-data--ValueChainStatusType:Exploration:"
           }
         ],
         "UnacceptableUsage": [
           {
             "WorkflowUsage": "namespace:reference-data--WorkflowUsageType:SeismicInterpretation:",
             "WorkflowPersona": "namespace:reference-data--WorkflowPersonaType:SeismicInterpreter:",
-            "QualityDataRuleSetID": "namespace:reference-data--QualityDataRuleSet:SeismicInterpretationQCRuleSet:"
+            "QualityDataRuleSetID": "namespace:reference-data--QualityDataRuleSet:SeismicInterpretationQCRuleSet:",
+            "ValueChainStatusTypeID": "namespace:reference-data--ValueChainStatusType:FieldDevelopment:"
           }
         ],
         "EffectiveDate": "2020-02-13",
