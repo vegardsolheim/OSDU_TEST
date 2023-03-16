@@ -36,6 +36,7 @@
       "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m\",\"baseMeasurement\":{\"ancestry\":\"L\",\"type\":\"UM\"},\"type\":\"UAD\"}",
       "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:",
       "propertyNames": [
+        "VerticalMeasurement.VerticalMeasurement",
         "SuspensionPointMD",
         "TubularAssemblyNominalSize",
         "TubularAssemblyTotalLength",
@@ -63,10 +64,6 @@
     "Datasets": [
       "namespace:dataset--AnyDataset:SomeUniqueAnyDatasetID:"
     ],
-    "DDMSDatasets": [
-      "urn://wddms-3/uuid:20840361-adc0-4842-999b-5639bd07bb38",
-      "eml://rddms-1/dataspace('demo/Volve')/resqml20.obj_ContinuousProperty(1615d8d2-2a2d-482c-885e-14225b89e90c)"
-    ],
     "Artefacts": [
       {
         "RoleID": "namespace:reference-data--ArtefactRole:AdaptedContent:",
@@ -82,39 +79,24 @@
         "Reviewers": [
           {
             "RoleTypeID": "namespace:reference-data--ContactRoleType:AccountOwner:",
-            "DataGovernanceRoleTypeID": "namespace:reference-data--DataGovernanceRoleType:SME:",
-            "WorkflowPersonaTypeID": "namespace:reference-data--WorkflowPersonaType:SeismicProcessor:",
             "OrganisationID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
-            "Name": "John Smith"
+            "Name": "Example Name"
           }
         ],
         "AcceptableUsage": [
           {
             "WorkflowUsage": "namespace:reference-data--WorkflowUsageType:SeismicProcessing:",
-            "WorkflowPersona": "namespace:reference-data--WorkflowPersonaType:SeismicProcessor:",
-            "QualityDataRuleSetID": "namespace:reference-data--QualityDataRuleSet:SeismicProcessingQCRuleSet:",
-            "ValueChainStatusTypeID": "namespace:reference-data--ValueChainStatusType:Exploration:"
+            "WorkflowPersona": "namespace:reference-data--WorkflowPersonaType:SeismicProcessor:"
           }
         ],
         "UnacceptableUsage": [
           {
             "WorkflowUsage": "namespace:reference-data--WorkflowUsageType:SeismicInterpretation:",
-            "WorkflowPersona": "namespace:reference-data--WorkflowPersonaType:SeismicInterpreter:",
-            "QualityDataRuleSetID": "namespace:reference-data--QualityDataRuleSet:SeismicInterpretationQCRuleSet:",
-            "ValueChainStatusTypeID": "namespace:reference-data--ValueChainStatusType:FieldDevelopment:"
+            "WorkflowPersona": "namespace:reference-data--WorkflowPersonaType:SeismicInterpreter:"
           }
         ],
         "EffectiveDate": "2020-02-13",
         "Comment": "This is free form text from reviewer, e.g. restrictions on use"
-      }
-    ],
-    "NameAliases": [
-      {
-        "AliasName": "Example AliasName",
-        "AliasNameTypeID": "namespace:reference-data--AliasNameType:RegulatoryIdentifier:",
-        "DefinitionOrganisationID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
-        "EffectiveDateTime": "2020-02-13T09:13:15.55Z",
-        "TerminationDateTime": "2020-02-13T09:13:15.55Z"
       }
     ],
     "Name": "Example Name",
@@ -328,6 +310,20 @@
       "StatusTypeID": "namespace:reference-data--TubularAssemblyStatusType:Installed:",
       "Description": "Example Description",
       "Date": "2020-02-13T09:13:15.55Z"
+    },
+    "VerticalMeasurement": {
+      "EffectiveDateTime": "2020-02-13T09:13:15.55Z",
+      "VerticalMeasurement": 12345.6,
+      "TerminationDateTime": "2020-02-13T09:13:15.55Z",
+      "VerticalMeasurementTypeID": "namespace:reference-data--VerticalMeasurementType:ArbitraryPoint:",
+      "VerticalMeasurementPathID": "namespace:reference-data--VerticalMeasurementPath:MeasuredDepth:",
+      "VerticalMeasurementSourceID": "namespace:reference-data--VerticalMeasurementSource:DRL:",
+      "WellboreTVDTrajectoryID": "namespace:work-product-component--WellboreTrajectory:WellboreTrajectory-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
+      "VerticalMeasurementUnitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:",
+      "VerticalCRSID": "namespace:reference-data--CoordinateReferenceSystem:BoundProjected:EPSG::32021_EPSG::15851:",
+      "VerticalReferenceID": "Example VerticalReferenceID",
+      "VerticalReferenceEntityID": "namespace:master-data--Rig:SomeUniqueRigID:",
+      "VerticalMeasurementDescription": "Example VerticalMeasurementDescription"
     },
     "SuspensionPointMD": 12345.6,
     "TubularAssemblyNumber": 2,

@@ -42,6 +42,33 @@
         "TieMeasuredDepth",
         "VerticalMeasurement.VerticalMeasurement"
       ]
+    },
+    {
+      "kind": "Unit",
+      "name": "rad",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"rad\",\"baseMeasurement\":{\"ancestry\":\"A\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:rad:",
+      "propertyNames": [
+        "SurfaceGridConvergence"
+      ]
+    },
+    {
+      "kind": "Unit",
+      "name": "Euc",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"Euc\",\"baseMeasurement\":{\"ancestry\":\"1\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:Euc:",
+      "propertyNames": [
+        "SurfaceScaleFactor"
+      ]
+    },
+    {
+      "kind": "Unit",
+      "name": "rad/m",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"rad/m\",\"baseMeasurement\":{\"ancestry\":\"A/L\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:rad%2Fm:",
+      "propertyNames": [
+        "Tortuosity"
+      ]
     }
   ],
   "data": {
@@ -56,10 +83,6 @@
     "ExistenceKind": "namespace:reference-data--ExistenceKind:Prototype:",
     "Datasets": [
       "namespace:dataset--AnyDataset:SomeUniqueAnyDatasetID:"
-    ],
-    "DDMSDatasets": [
-      "urn://wddms-3/uuid:20840361-adc0-4842-999b-5639bd07bb38",
-      "eml://rddms-1/dataspace('demo/Volve')/resqml20.obj_ContinuousProperty(1615d8d2-2a2d-482c-885e-14225b89e90c)"
     ],
     "Artefacts": [
       {
@@ -76,39 +99,24 @@
         "Reviewers": [
           {
             "RoleTypeID": "namespace:reference-data--ContactRoleType:AccountOwner:",
-            "DataGovernanceRoleTypeID": "namespace:reference-data--DataGovernanceRoleType:SME:",
-            "WorkflowPersonaTypeID": "namespace:reference-data--WorkflowPersonaType:SeismicProcessor:",
             "OrganisationID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
-            "Name": "John Smith"
+            "Name": "Example Name"
           }
         ],
         "AcceptableUsage": [
           {
             "WorkflowUsage": "namespace:reference-data--WorkflowUsageType:SeismicProcessing:",
-            "WorkflowPersona": "namespace:reference-data--WorkflowPersonaType:SeismicProcessor:",
-            "QualityDataRuleSetID": "namespace:reference-data--QualityDataRuleSet:SeismicProcessingQCRuleSet:",
-            "ValueChainStatusTypeID": "namespace:reference-data--ValueChainStatusType:Exploration:"
+            "WorkflowPersona": "namespace:reference-data--WorkflowPersonaType:SeismicProcessor:"
           }
         ],
         "UnacceptableUsage": [
           {
             "WorkflowUsage": "namespace:reference-data--WorkflowUsageType:SeismicInterpretation:",
-            "WorkflowPersona": "namespace:reference-data--WorkflowPersonaType:SeismicInterpreter:",
-            "QualityDataRuleSetID": "namespace:reference-data--QualityDataRuleSet:SeismicInterpretationQCRuleSet:",
-            "ValueChainStatusTypeID": "namespace:reference-data--ValueChainStatusType:FieldDevelopment:"
+            "WorkflowPersona": "namespace:reference-data--WorkflowPersonaType:SeismicInterpreter:"
           }
         ],
         "EffectiveDate": "2020-02-13",
         "Comment": "This is free form text from reviewer, e.g. restrictions on use"
-      }
-    ],
-    "NameAliases": [
-      {
-        "AliasName": "Example AliasName",
-        "AliasNameTypeID": "namespace:reference-data--AliasNameType:RegulatoryIdentifier:",
-        "DefinitionOrganisationID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
-        "EffectiveDateTime": "2020-02-13T09:13:15.55Z",
-        "TerminationDateTime": "2020-02-13T09:13:15.55Z"
       }
     ],
     "Name": "Example Name",
@@ -318,21 +326,22 @@
     ],
     "ServiceCompanyID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
     "WellboreID": "namespace:master-data--Wellbore:SomeUniqueWellboreID:",
-    "TopDepthMeasuredDepth": 12345.6,
+    "TopDepthMeasuredDepth": 0.0,
     "AzimuthReferenceType": "namespace:reference-data--AzimuthReferenceType:TrueNorth:",
     "CalculationMethodType": "namespace:reference-data--CalculationMethodType:Acceleration:",
     "ProjectedCRSID": "namespace:reference-data--CoordinateReferenceSystem:Projected:EPSG::32615:",
-    "ActiveIndicator": true,
-    "SurveyType": "Example Directional Survey Type",
-    "AcquisitionDate": "2020-02-13T09:13:15.55Z",
+    "ActiveIndicator": false,
+    "SurveyType": "Directional survey",
+    "AcquisitionDate": "2023-03-05T00:00:00+0000",
     "GeographicCRSID": "namespace:reference-data--CoordinateReferenceSystem:Geographic2D:EPSG::4326:",
-    "AcquisitionRemark": "Example Survey Remark",
-    "SurveyReferenceIdentifier": "Example Survey Reference Identifier",
+    "AcquisitionRemark": "Vendor final survey",
+    "SurveyReferenceIdentifier": "1234567",
     "SurveyToolTypeID": "namespace:reference-data--SurveyToolType:MWD%2BSRGM_A001Mc:",
-    "SurveyVersion": "Example Survey Version",
-    "ExtrapolatedMeasuredDepth": 12345.6,
-    "BaseDepthMeasuredDepth": 12345.6,
-    "TieMeasuredDepth": 12345.6,
+    "SurveyVersion": "1",
+    "ExtrapolatedMeasuredDepth": 2790.0,
+    "ExtrapolatedMeasuredDepthRemark": "TD@2790m bDFE@32.5m",
+    "BaseDepthMeasuredDepth": 2790.0,
+    "TieMeasuredDepth": 0.0,
     "VerticalMeasurement": {
       "EffectiveDateTime": "2020-02-13T09:13:15.55Z",
       "VerticalMeasurement": 12345.6,
@@ -357,7 +366,15 @@
     "AppliedOperations": [
       "Example AppliedOperations"
     ],
+    "AppliedOperationsDateTime": "2023-03-15T00:00:00+0000",
+    "AppliedOperationsUser": "Joe Bloggs",
+    "AppliedOperationsRemarks": "Final survey SSP corrected. Mag corrections within tolerance. Meets QA/QC criteria.",
+    "StartDateTime": "2023-01-15T00:00:00+0000",
+    "EndDateTime": "2023-02-27T00:00:00+0000",
     "CompanyID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
+    "SurfaceGridConvergence": 0.0057596,
+    "SurfaceScaleFactor": 1.003,
+    "Tortuosity": 0.00019,
     "ExtensionProperties": {}
   }
 }

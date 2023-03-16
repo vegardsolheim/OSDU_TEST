@@ -94,7 +94,7 @@
           "$ref": "../abstract/AbstractCommonResources.1.0.0.json"
         },
         {
-          "$ref": "../abstract/AbstractWPCGroupType.1.1.0.json"
+          "$ref": "../abstract/AbstractWPCGroupType.1.0.0.json"
         },
         {
           "$ref": "../abstract/AbstractWorkProductComponent.1.1.0.json"
@@ -130,6 +130,7 @@
               "type": "number",
               "title": "Survey Top Measured Depth",
               "description": "Measured depth in wellbore where the directional survey starts. This should equal the minimum station measured depth for this directional survey, regardless of whether the surveyed station represents an actual surveyed MD or not.",
+              "example": 0,
               "x-osdu-frame-of-reference": "UOM:length"
             },
             "AzimuthReferenceType": {
@@ -172,18 +173,21 @@
             "ActiveIndicator": {
               "type": "boolean",
               "title": "Active Survey Indicator",
-              "description": "A flag indicating if the survey is currently active or valid within his lifecycle stage, not necessarily the definitive survey."
+              "description": "A flag indicating if the survey is currently active or valid within his lifecycle stage, not necessarily the definitive survey.",
+              "example": false
             },
             "SurveyType": {
               "type": "string",
               "title": "Directional Survey Type",
-              "description": "The type of this directional survey.  For example a \"Directional Survey\" where MD, Inclination and Azimuth are all measured or a \"Position Log\" where Inclination and Azimuth are both null and only MD, TVD and X/Y Offsets are available) - or \"Full Survey\" where everything is fully filled-up, depth-inclination-azimuth."
+              "description": "The type of this directional survey.  For example a \"Directional Survey\" where MD, Inclination and Azimuth are all measured or a \"Position Log\" where Inclination and Azimuth are both null and only MD, TVD and X/Y Offsets are available) - or \"Full Survey\" where everything is fully filled-up, depth-inclination-azimuth.",
+              "example": "Directional survey"
             },
             "AcquisitionDate": {
               "type": "string",
               "title": "Effective Date",
               "description": "The date that the survey data was acquired on the field.",
-              "format": "date-time"
+              "format": "date-time",
+              "example": "2023-03-05T00:00:00+0000"
             },
             "GeographicCRSID": {
               "type": "string",
@@ -201,12 +205,14 @@
             "AcquisitionRemark": {
               "type": "string",
               "title": "Survey Remark",
-              "description": "Remarks related to acquisition context which is not the same as Description which is a summary of the work-product-component."
+              "description": "Remarks related to acquisition context which is not the same as Description which is a summary of the work-product-component.",
+              "example": "Vendor final survey"
             },
             "SurveyReferenceIdentifier": {
               "type": "string",
               "title": "Survey Reference Identifier",
-              "description": "Unique or Distinctive Survey Reference Number, Job Number, File Number, Identifier, Label, Name, etc. as indicated on a directional survey report, file, etc.  Use this attribute to allow correlation of the data in this Directional Survey back to the original source document, file, etc."
+              "description": "Unique or Distinctive Survey Reference Number, Job Number, File Number, Identifier, Label, Name, etc. as indicated on a directional survey report, file, etc.  Use this attribute to allow correlation of the data in this Directional Survey back to the original source document, file, etc.",
+              "example": "1234567"
             },
             "SurveyToolTypeID": {
               "type": "string",
@@ -223,28 +229,39 @@
             "SurveyVersion": {
               "type": "string",
               "title": "Survey Version",
-              "description": "The version of the wellbore survey deliverable received from the service provider - as given by this provider"
+              "description": "The version of the wellbore survey deliverable received from the service provider - as given by this provider",
+              "example": "1"
             },
             "ExtrapolatedMeasuredDepth": {
               "type": "number",
               "title": "Extrapolated Measured Depth",
               "description": "The measured depth to which the survey segment was extrapolated.",
+              "example": 2790,
               "x-osdu-frame-of-reference": "UOM:length"
+            },
+            "ExtrapolatedMeasuredDepthRemark": {
+              "type": "string",
+              "title": "Extrapolated Measured Depth Remark",
+              "description": "Comment/Annotation made to WellboreTrajectory describing the projected MD Base or Bottomhole, e.g., listing the Depth Reference Name, Elevation and Bottomhole MD. This can be used for comparison against the survey at a later date.",
+              "example": "TD@2790m bDFE@32.5m"
             },
             "BaseDepthMeasuredDepth": {
               "type": "number",
               "title": "Survey Base Measured Depth",
               "description": "Measured depth within the wellbore of the LAST surveyed station with recorded data.  If a stored survey has been extrapolated to a deeper depth than the last surveyed station then that is the extrapolated measured depth and not the survey base depth.",
+              "example": 2790,
               "x-osdu-frame-of-reference": "UOM:length"
             },
             "TieMeasuredDepth": {
               "type": "number",
               "title": "Tie Measured Depth",
               "description": "Tie-point depth measured along the wellbore from the measurement reference datum to the survey station - where tie point is the place on the originating survey where the current survey intersect it.",
+              "example": 0,
               "x-osdu-frame-of-reference": "UOM:length"
             },
             "VerticalMeasurement": {
               "$ref": "../abstract/AbstractFacilityVerticalMeasurement.1.0.0.json",
+              "title": "Vertical Measurement",
               "description": "References an entry in the Vertical Measurement array for the Wellbore identified by WellboreID, which defines the vertical reference datum for all survey station measured depths."
             },
             "AvailableTrajectoryStationProperties": {
@@ -302,6 +319,42 @@
                 "type": "string"
               }
             },
+            "AppliedOperationsDateTime": {
+              "type": "string",
+              "title": "Applied Operations Date Time",
+              "description": "Date/time when the directional Survey QA/QC was performed.",
+              "format": "date-time",
+              "example": "2023-03-15T00:00:00+0000",
+              "x-osdu-frame-of-reference": "DateTime"
+            },
+            "AppliedOperationsUser": {
+              "type": "string",
+              "title": "Applied Operations User",
+              "description": "Name of Borehole Survey specialist who performed the QA/QC work",
+              "example": "Joe Bloggs"
+            },
+            "AppliedOperationsRemarks": {
+              "type": "string",
+              "title": "Applied Operations Remarks",
+              "description": "Any comments captured by the Borehole Survey specialist when performing the QA/QC work.",
+              "example": "Final survey SSP corrected. Mag corrections within tolerance. Meets QA/QC criteria."
+            },
+            "StartDateTime": {
+              "type": "string",
+              "title": "Start DateTime",
+              "description": "The date and time capturing when the first survey station was measured.",
+              "format": "date-time",
+              "example": "2023-01-15T00:00:00+0000",
+              "x-osdu-frame-of-reference": "DateTime"
+            },
+            "EndDateTime": {
+              "type": "string",
+              "title": "End DateTime",
+              "description": "The date and time capturing when the last survey station was measured.",
+              "format": "date-time",
+              "example": "2023-02-27T00:00:00+0000",
+              "x-osdu-frame-of-reference": "DateTime"
+            },
             "CompanyID": {
               "type": "string",
               "title": "Company ID",
@@ -313,6 +366,27 @@
                   "EntityType": "Organisation"
                 }
               ]
+            },
+            "SurfaceGridConvergence": {
+              "type": "number",
+              "title": "Grid Convergence at Surface",
+              "description": "The Grid Convergence angle computed at the surface position, which was used for the WellboreTrajectory True North to Grid North Azimuths corrections. Only populated for projected CRSs. Recommended sign convention: Gauss-Bomford.",
+              "example": 0.0057596,
+              "x-osdu-frame-of-reference": "UOM:plane angle"
+            },
+            "SurfaceScaleFactor": {
+              "type": "number",
+              "title": "Scale Factor at Surface",
+              "description": "The Scale Factor computed for the wellbore's surface position used for calculating projected Map Coordinates from survey data in WellboreTrajectory.",
+              "example": 1.003,
+              "x-osdu-frame-of-reference": "UOM:dimensionless"
+            },
+            "Tortuosity": {
+              "type": "number",
+              "title": "Tortuosity",
+              "description": "The calculated average Tortuosity for the WellboreTrajectory.",
+              "example": 0.00019,
+              "x-osdu-frame-of-reference": "UOM:angle per length"
             }
           },
           "required": [
@@ -374,7 +448,7 @@
   "x-osdu-inheriting-from-kind": [
     {
       "name": "WorkProductComponent",
-      "kind": "osdu:wks:AbstractWPCGroupType:1.1.0"
+      "kind": "osdu:wks:AbstractWPCGroupType:1.0.0"
     }
   ]
 }

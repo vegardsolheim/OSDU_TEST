@@ -20,6 +20,7 @@ astm
 auth
 autotracked
 avg
+azimuths
 azr
 b
 baid
@@ -36,6 +37,7 @@ biostratigraphic
 biostratigraphy
 bipm
 bluware
+bomford
 boolean
 bottomhole
 bsee
@@ -366,6 +368,7 @@ qc
 radarsat
 raster
 ravinement
+reamer
 regex
 reprojected
 resistivity
@@ -457,6 +460,7 @@ tls
 tol
 topdrive
 topologically
+tortuosity
 totco
 tr
 traceability

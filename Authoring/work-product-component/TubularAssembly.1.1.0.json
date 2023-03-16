@@ -31,7 +31,7 @@
   },
   "allOf": [
     {
-      "$ref": "../abstract/AbstractWPCGroupType.1.1.0.json"
+      "$ref": "../abstract/AbstractWPCGroupType.1.0.0.json"
     },
     {
       "$ref": "../abstract/AbstractWorkProductComponent.1.1.0.json"
@@ -70,6 +70,10 @@
               "x-osdu-frame-of-reference": "DateTime"
             }
           }
+        },
+        "VerticalMeasurement": {
+          "$ref": "../abstract/AbstractFacilityVerticalMeasurement.1.0.0.json",
+          "description": "Either a self-contained vertical reference for the depths in this TubularAssembly or a reference (VerticalReferenceID) to an element in data.VerticalMeasurements[] in the entity defined by VerticalReferenceEntityID."
         },
         "SuspensionPointMD": {
           "type": "number",
