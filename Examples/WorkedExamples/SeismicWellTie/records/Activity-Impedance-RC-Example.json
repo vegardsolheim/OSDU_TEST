@@ -1,6 +1,6 @@
 {
   "id": "partition-id:work-product-component--Activity:Impedance-RC-Example",
-  "kind": "osdu:wks:work-product-component--Activity:1.1.0",
+  "kind": "osdu:wks:work-product-component--Activity:1.2.0",
   "version": 1562066009929332,
   "acl": {
     "owners": [
@@ -95,7 +95,7 @@
         "DataObjectParameter": "partition-id:work-product-component--WellLog:Impedance--RC:",
         "ParameterKindID": "partition-id:reference-data--ParameterKind:DataObject:",
         "ParameterRoleID": "partition-id:reference-data--ParameterRole:Output:"
-      }, 
+      },
       {
         "Title": "Reflection Coefficients Curve Name",
         "Selection": "Selected by end-user",

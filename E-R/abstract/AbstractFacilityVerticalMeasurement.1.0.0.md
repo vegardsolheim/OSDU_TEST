@@ -74,15 +74,18 @@ A location along a wellbore, _usually_ associated with some aspect of the drilli
 |-----|-----|-----|-----|-----|
 | Included by | [Coring.1.0.0](../master-data/Coring.1.0.0.md) | VerticalMeasurement | one |  |
 | Included by | [FormationIntegrityTest.1.0.0](../work-product-component/FormationIntegrityTest.1.0.0.md) | VerticalMeasurement | one |  |
+| Included by | [FormationIntegrityTest.1.1.0](../work-product-component/FormationIntegrityTest.1.1.0.md) | VerticalMeasurement | one |  |
 | Included by | [HoleSection.1.1.0](../master-data/HoleSection.1.1.0.md) | VerticalMeasurement | one |  |
 | Included by | [HoleSection.1.2.0](../master-data/HoleSection.1.2.0.md) | VerticalMeasurement | one |  |
 | Included by | [IsolatedInterval.1.0.0](../master-data/IsolatedInterval.1.0.0.md) | VerticalMeasurement | one |  |
 | Included by | [PerforationInterval.1.0.0](../master-data/PerforationInterval.1.0.0.md) | VerticalMeasurement | one |  |
 | Included by | [PerforationJob.1.0.0](../master-data/PerforationJob.1.0.0.md) | VerticalMeasurement | one |  |
 | Included by | [PPFGDataset.1.0.0](../work-product-component/PPFGDataset.1.0.0.md) | VerticalMeasurement | one |  |
+| Included by | [PPFGDataset.1.1.0](../work-product-component/PPFGDataset.1.1.0.md) | VerticalMeasurement | one |  |
 | Included by | [RockSample.1.0.0](../master-data/RockSample.1.0.0.md) | VerticalMeasurement | one |  |
 | Included by | [RockSampleAnalysis.1.0.0](../work-product-component/RockSampleAnalysis.1.0.0.md) | VerticalMeasurement | one |  |
 | Included by | [RockSampleAnalysis.1.1.0](../work-product-component/RockSampleAnalysis.1.1.0.md) | VerticalMeasurement | one |  |
+| Included by | [RockSampleAnalysis.1.2.0](../work-product-component/RockSampleAnalysis.1.2.0.md) | VerticalMeasurement | one |  |
 | Included by | [SeismicAcquisitionSurvey.1.2.0](../master-data/SeismicAcquisitionSurvey.1.2.0.md) | VerticalMeasurement | one |  |
 | Included by | [SeismicAcquisitionSurvey.1.3.0](../master-data/SeismicAcquisitionSurvey.1.3.0.md) | VerticalMeasurement | one |  |
 | Included by | [TubularAssembly.1.1.0](../work-product-component/TubularAssembly.1.1.0.md) | VerticalMeasurement | one |  |
@@ -95,10 +98,12 @@ A location along a wellbore, _usually_ associated with some aspect of the drilli
 | Included by | [Wellbore.1.2.0](../master-data/Wellbore.1.2.0.md) | VerticalMeasurements[].allOf | one |  |
 | Included by | [Wellbore.1.3.0](../master-data/Wellbore.1.3.0.md) | VerticalMeasurements[].allOf | one |  |
 | Included by | [WellboreIntervalSet.1.0.0](../work-product-component/WellboreIntervalSet.1.0.0.md) | VerticalMeasurement | one |  |
+| Included by | [WellboreIntervalSet.1.1.0](../work-product-component/WellboreIntervalSet.1.1.0.md) | VerticalMeasurement | one |  |
 | Included by | [WellboreMarkerSet.1.0.0](../work-product-component/WellboreMarkerSet.1.0.0.md) | VerticalMeasurement | one |  |
 | Included by | [WellboreMarkerSet.1.1.0](../work-product-component/WellboreMarkerSet.1.1.0.md) | VerticalMeasurement | one |  |
 | Included by | [WellboreMarkerSet.1.2.0](../work-product-component/WellboreMarkerSet.1.2.0.md) | VerticalMeasurement | one |  |
 | Included by | [WellboreMarkerSet.1.2.1](../work-product-component/WellboreMarkerSet.1.2.1.md) | VerticalMeasurement | one |  |
+| Included by | [WellboreMarkerSet.1.3.0](../work-product-component/WellboreMarkerSet.1.3.0.md) | VerticalMeasurement | one |  |
 | Included by | [WellboreOpening.1.0.0](../master-data/WellboreOpening.1.0.0.md) | VerticalMeasurement | one |  |
 | Included by | [WellboreOpening.1.1.0](../master-data/WellboreOpening.1.1.0.md) | VerticalMeasurement | one |  |
 | Included by | [WellboreTrajectory.1.0.0](../work-product-component/WellboreTrajectory.1.0.0.md) | VerticalMeasurement | one |  |

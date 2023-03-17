@@ -42,6 +42,8 @@ WellActivity  →  LastActivityState.ActivityStatusID
 abstract "AbstractWPCActivity" <<Abstraction>> {
 Activity  →  ActivityStates[].ActivityStatusID
 Activity  →  LastActivityState.ActivityStatusID
+RockSampleAnalysis  →  ActivityStates[].ActivityStatusID
+RockSampleAnalysis  →  LastActivityState.ActivityStatusID
 }
 }
 "Abstract" -->  "ActivityStatus"

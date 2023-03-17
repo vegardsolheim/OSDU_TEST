@@ -379,7 +379,7 @@ the [work-product-component--GeoReferencedImage record](./work-product-component
 | dataset                | [`osdu:wks:dataset--File.OGC.GeoTIFF:1.*`](../../../E-R/dataset/File.OGC.GeoTIFF.1.0.0.md)                                   | [File.OGC.GeoTIFF](../../../Proposals/dataset/File.OGC.GeoTIFF.1.0.0.xlsx)                           |
 | master-data            | [`osdu:wks:master-data--ReferenceLevel:1.*`](../../../E-R/master-data/ReferenceLevel.1.0.0.md)                               | [ReferenceLevel](../../../Proposals/master-data/ReferenceLevel.1.0.0.xlsx)                           |
 | reference-data         | [`osdu:wks:reference-data--GeoReferencedImageType:1.*`](../../../E-R/reference-data/GeoReferencedImageType.1.0.0.md)         | [GeoReferencedImageType](../../../Proposals/reference-data/schema-GeoReferencedImageType.1.0.0.xlsx) |
-| work-product-component | [`osdu:wks:work-product-component--GeoReferencedImage:1.*`](../../../E-R/work-product-component/GeoReferencedImage.1.1.0.md) | [GeoReferencedImage](../../../Proposals/work-product-component/GeoReferencedImage.1.1.0.xlsx)        |
+| work-product-component | [`osdu:wks:work-product-component--GeoReferencedImage:1.*`](../../../E-R/work-product-component/GeoReferencedImage.1.2.0.md) | [GeoReferencedImage](../../../Proposals/work-product-component/GeoReferencedImage.1.1.0.xlsx)        |
 
 GeoTIFF is a Tagged Image File Format (TIFF) image file which contains the spatial referencing information embedded
 within the file With companion World Files [see Wikipedia](https://en.wikipedia.org/wiki/World_file)
@@ -391,4 +391,3 @@ within the file With companion World Files [see Wikipedia](https://en.wikipedia.
 | [JPEG 2000](https://en.wikipedia.org/wiki/JPEG_2000)           | mymap.jp2        | mymap.j2w       |
 | [PNG](https://en.wikipedia.org/wiki/Portable_Network_Graphics) | mymap.png        | mymap.pgw       |
 | [TIFF](https://en.wikipedia.org/wiki/TIFF)                     | mymap.tif        | mymap.tfw       |
-

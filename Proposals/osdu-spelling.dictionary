@@ -93,6 +93,7 @@ datums
 dayrate
 dbf
 dd
+ddm
 ddmmyyyy
 ddms
 deconvolution
@@ -376,6 +377,7 @@ resqml
 resurveying
 retarder
 rev2
+rfc
 rheological
 rheology
 rheometer

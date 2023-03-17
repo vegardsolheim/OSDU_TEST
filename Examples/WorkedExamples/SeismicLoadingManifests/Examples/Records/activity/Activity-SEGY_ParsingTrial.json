@@ -1,6 +1,6 @@
 {
   "id": "partition-id:work-product-component--Activity:SEGY-Parsing.dbd36466-dbb4-410f-b72c-6a005b0570c2",
-  "kind": "osdu:wks:work-product-component--Activity:1.1.0",
+  "kind": "osdu:wks:work-product-component--Activity:1.2.0",
   "version": 1562027389929332,
   "acl": {
     "owners": [

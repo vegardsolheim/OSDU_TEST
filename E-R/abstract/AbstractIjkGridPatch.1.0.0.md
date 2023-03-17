@@ -80,7 +80,9 @@ Definition of a collection of hexahedra which are organized and indexable by mea
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Included by | [GpGridRepresentation.1.0.0](../work-product-component/GpGridRepresentation.1.0.0.md) | IjkGridPatches[] | many (as array) |  |
+| Included by | [GpGridRepresentation.1.1.0](../work-product-component/GpGridRepresentation.1.1.0.md) | IjkGridPatches[] | many (as array) |  |
 | Included by | [IjkGridRepresentation.1.0.0](../work-product-component/IjkGridRepresentation.1.0.0.md) | allOf | one |  |
+| Included by | [IjkGridRepresentation.1.1.0](../work-product-component/IjkGridRepresentation.1.1.0.md) | allOf | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

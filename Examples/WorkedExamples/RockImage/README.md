@@ -7,7 +7,7 @@
 ## File and Document
 
 The examples are built based on the [Kentish_Knock_South_1_WCR_Basic_Data_Rev_0.pdf](https://gitlab.opengroup.org/osdu/subcommittees/data-def/projects/Petrophysics/docs/-/blob/master/Design%20Documents/Kentish%20Knock%20South%201%20-%20Example%20Well/Kentish_Knock_South_1_WCR_Basic_Data_Rev_0.pdf)
-located int the Petrophysics work-stream repository in the OSDU Member GitLab. The document itself is represented by a 
+located int the Petrophysics work-stream repository in the OSDU Member GitLab. The document itself is represented by a
 generic `work-product-component--Document` referring to a `dataset--File.Generic` as PDF.
 
 <details>
@@ -175,10 +175,10 @@ Guide.
 
 ## RockImage Schema
 The schema documentation for RockImage can be found
-[here](../../../E-R/work-product-component/RockImage.1.0.0.md). A RockImage record captures an image of a particular [RockSample](../../../E-R/master-data/RockSample.1.0.0.md). The rock image record 
+[here](../../../E-R/work-product-component/RockImage.1.1.0.md). A RockImage record captures an image of a particular [RockSample](../../../E-R/master-data/RockSample.1.0.0.md). The rock image record
 **_refers_** to a wellbore, a rock sample (preferred relationship) or coring event (optional relationship).
 
-#### Below is a schema fragment of the RockImage .data block with example values 
+#### Below is a schema fragment of the RockImage .data block with example values
 
 <details>
 
@@ -224,7 +224,7 @@ The schema documentation for RockImage can be found
 ```json
 {
   "id": "namespace:work-product-component--RockImage:b92f5747-63a5-54e7-b994-313e0b01caf1",
-  "kind": "osdu:wks:work-product-component--RockImage:1.0.0",
+  "kind": "osdu:wks:work-product-component--RockImage:1.1.0",
   "version": 1562066009929332,
   "acl": {
     "owners": [

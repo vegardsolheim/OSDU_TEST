@@ -1,6 +1,6 @@
 {
   "id": "partition-id:work-product-component--StratigraphicUnitInterpretation:Skagerrak-",
-  "kind": "osdu:wks:work-product-component--StratigraphicUnitInterpretation:1.0.0",
+  "kind": "osdu:wks:work-product-component--StratigraphicUnitInterpretation:1.1.0",
   "version": 1608119544929332,
   "acl": {
     "owners": [
@@ -52,7 +52,6 @@
     "MaximumThickness": 100.0,
     "ColumnStratigraphicHorizonTopID": "partition-id:work-product-component--HorizonInterpretation:Top-Skagerrak-:",
     "ColumnStratigraphicHorizonBaseID": "partition-id:work-product-component--HorizonInterpretation:Top-Smith-Bank-:",
-
     "ExtensionProperties": {}
   }
 }

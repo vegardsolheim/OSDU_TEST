@@ -88,6 +88,7 @@
     "CorePreservationType.1.0.1",
     "Currency.1.0.0",
     "CurveSampleType.1.0.0",
+    "DataGovernanceRoleType.1.0.0",
     "DataRuleDimensionType.1.0.0",
     "DataRulePurposeType.1.0.0",
     "DepositionGeometryType.1.0.0",
@@ -313,8 +314,8 @@
     "WellboreReason.1.0.0",
     "WellboreTrajectoryType.1.0.0",
     "WellheadConnection.1.0.0",
-    "WorkflowPersonaType.1.0.0",
-    "WorkflowUsageType.1.0.0",
+    "WorkflowPersonaType.1.0.1",
+    "WorkflowUsageType.1.0.1",
     "ExternalReferenceValueMapping.1.0.0",
     "ReferenceValueUpgradeLookUp.1.0.0"
   ],

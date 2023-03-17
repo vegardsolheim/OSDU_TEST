@@ -1,6 +1,6 @@
 {
   "id": "partition-id:work-product-component--WellboreMarkerSet:15-3-7-",
-  "kind": "osdu:wks:work-product-component--WellboreMarkerSet:1.2.1",
+  "kind": "osdu:wks:work-product-component--WellboreMarkerSet:1.3.0",
   "version": 1562066009929332,
   "acl": {
     "owners": [
@@ -83,13 +83,13 @@
         "InterpretationID": "partition-id:work-product-component--HorizonInterpretation:Top-Roedby-:"
       },
       {
-        "MarkerName": "Top Rødby",
+        "MarkerName": "Top R\u00f8dby",
         "MarkerID": "f3b7116a-09ee-4d55-b92f-09864e811cd5",
         "MarkerMeasuredDepth": 3752.0,
         "MarkerSubSeaVerticalDepth": 3733.93,
         "MarkerTypeID": "partition-id:reference-data--MarkerType:Lithostratigraphy:",
         "FeatureTypeID": "partition-id:reference-data--FeatureType:Top:",
-        "FeatureName": "Rødby",
+        "FeatureName": "R\u00f8dby",
         "InterpretationID": "partition-id:work-product-component--HorizonInterpretation:Top-Roedby-:"
       },
       {
@@ -103,20 +103,20 @@
         "InterpretationID": "partition-id:work-product-component--HorizonInterpretation:Top-Sola-:"
       },
       {
-        "MarkerName": "Top Åsgard",
+        "MarkerName": "Top \u00c5sgard",
         "MarkerID": "6ceea2d0-6238-4d65-bc87-8bc183e03180",
         "MarkerMeasuredDepth": 3895.0,
         "MarkerSubSeaVerticalDepth": 3876.91,
         "MarkerTypeID": "partition-id:reference-data--MarkerType:Lithostratigraphy:",
         "FeatureTypeID": "partition-id:reference-data--FeatureType:Top:",
-        "FeatureName": "Åsgard",
+        "FeatureName": "\u00c5sgard",
         "InterpretationID": "partition-id:work-product-component--HorizonInterpretation:Top-Aasgard-:"
       },
       {
         "MarkerName": "Top Viking",
         "MarkerID": "07bc43e7-a1cc-43b7-a0ef-bf9fb16e637b",
         "MarkerMeasuredDepth": 4049.0,
-        "MarkerSubSeaVerticalDepth": 4030.90,
+        "MarkerSubSeaVerticalDepth": 4030.9,
         "MarkerTypeID": "partition-id:reference-data--MarkerType:Lithostratigraphy:",
         "FeatureTypeID": "partition-id:reference-data--FeatureType:Top:",
         "FeatureName": "Viking",
@@ -126,7 +126,7 @@
         "MarkerName": "Top Draupne",
         "MarkerID": "a580a3bb-c2db-4845-bbc1-050b417307c0",
         "MarkerMeasuredDepth": 4049.0,
-        "MarkerSubSeaVerticalDepth": 4030.90,
+        "MarkerSubSeaVerticalDepth": 4030.9,
         "MarkerTypeID": "partition-id:reference-data--MarkerType:Lithostratigraphy:",
         "FeatureTypeID": "partition-id:reference-data--FeatureType:Top:",
         "FeatureName": "Draupne",

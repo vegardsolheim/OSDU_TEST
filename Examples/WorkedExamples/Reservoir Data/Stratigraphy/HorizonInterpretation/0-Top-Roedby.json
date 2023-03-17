@@ -1,6 +1,6 @@
 {
   "id": "partition-id:work-product-component--HorizonInterpretation:Top-Roedby-",
-  "kind": "osdu:wks:work-product-component--HorizonInterpretation:1.0.0",
+  "kind": "osdu:wks:work-product-component--HorizonInterpretation:1.1.0",
   "version": 1608119544929332,
   "acl": {
     "owners": [
@@ -29,8 +29,8 @@
   "meta": [],
   "data": {
     "IsDiscoverable": true,
-    "Name": "Top Rødby",
-    "Description": "Top Rødby boundary surface interpretation.",
+    "Name": "Top R\u00f8dby",
+    "Description": "Top R\u00f8dby boundary surface interpretation.",
     "CreationDateTime": "2020-02-13T09:13:15.55Z",
     "GeoContexts": [
       {
@@ -41,7 +41,7 @@
     "OlderPossibleAge": 66.0,
     "YoungerPossibleAge": 66.0,
     "FeatureID": "partition-id:work-product-component--LocalBoundaryFeature:Top-Roedby-:",
-    "FeatureName": "Top Rødby",
+    "FeatureName": "Top R\u00f8dby",
     "isConformableAbove": true,
     "isConformableBelow": true,
     "StratigraphicRoleTypeID": "partition-id:reference-data--StratigraphicRoleType:Lithostratigraphic:",

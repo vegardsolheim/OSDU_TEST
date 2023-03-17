@@ -59,8 +59,9 @@
     "Description": "Inspired by https://gitlab.opengroup.org/osdu/r3-data-loading/-/blob/master/4-instances/TNO/work-products/well%20logs/load_log_1013_akm11_1978_comp_las.json",
     "ServiceCompanyID": "partition-id:master-data--Organisation:SomeUniqueOrganisationID:",
     "HoleTypeLogging": "OPENHOLE",
-    "Datasets": [
-      "partition-id:dataset--File.LAS2:1013_akm11_1978_impedance_rc.las:"
+    "Datasets": [],
+    "DDMSDatasets": [
+      "urn://wddms-3/uuid:7397f9ee-3236-4cbc-b0d3-3d2176492629"
     ],
     "LineageAssertions": [
       {

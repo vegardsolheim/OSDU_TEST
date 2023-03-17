@@ -94,6 +94,8 @@ The activity abstraction included by projects (master-data) and work-product-com
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Included by | [Activity.1.1.0](../work-product-component/Activity.1.1.0.md) | allOf | one |  |
+| Included by | [Activity.1.2.0](../work-product-component/Activity.1.2.0.md) | allOf | one |  |
+| Included by | [RockSampleAnalysis.1.2.0](../work-product-component/RockSampleAnalysis.1.2.0.md) | allOf | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

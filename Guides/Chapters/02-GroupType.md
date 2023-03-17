@@ -121,11 +121,12 @@ when the individual files are not meant to stand on their own but have informati
 across more than one file. An example would be a seismic trace dataset that separates its headers from the traces into
 two or more separate files. These are some characteristics of work product components:
 
-- They are typically the output of a business object which is master data; for example, they may be measurements or
+- They are typically about a business object which is master data; for example, they may be measurements or
   observations from that business object, or derivatives and interpretations of those original outputs
 
-  Note: Files are described by work product components, not master data. Any file related to a master data object is
-  just that – a relation, not the master data itself. That is why master data never has its own files.
+  Note: Files (dataset group-type) are described by work product components, not master data. Any file related to a
+  master data object is just that – a relation, not the master data itself. That is why master data never has its own
+  files.
 
 - As work product components are metadata about digital objects, copies and derivatives can be created at will, making
   identification arbitrary; that is, there is not a natural identifier that exists outside the digital world and
@@ -156,13 +157,199 @@ two or more separate files. These are some characteristics of work product compo
   case when the object has been through some assurance process that allows it to be labeled as superior, which is the
   purpose of the `TechnicalAssurance` property (see [Chapter 6](06-LifecycleProperties.md)).
 
-- Work product components have artifacts
+- Work product components may refer exclusively to content in Domain Data Management Services (DDMS)
 
-  These are files that may be created as part of the ingestion process to expand on the original in some helpful way.
+  Then no dataset records would be associated with the work product-component. Examples for such cases are
+  work-product-components with content managed in a time-series database acting as DDMS.
+
+### 2.4.1 Content
+
+Work product components are meta-data about _content_. There are multiple ways to relate content. All options are
+provided via properties in the [AbstractWPCGroupType](../../E-R/abstract/AbstractWPCGroupType.1.1.0.md) schema fragment,
+which is included by all work-product-component entity types[^5]. The following figure illustrates the options with
+marked relationships (1), (2), (3).
+
+![Dataset and DDMS content relationships](Illustrations/02/WPC-Content.drawio.png)
+
+- Work product components can have 'files' (1)
+
+  `data.Datasets[]` Files, documents, content in general may be associated via dataset group-type relationships. Schemas
+  in the dataset group-type provide links to cloud service provider specific locations, accessible via the platform
+  File/Dataset services.
+
+<details>
+
+<summary markdown="span">Example original content reference (1) in <code>data.Datasets[]</code>.</summary>
+
+<OsduImportJSON>[Wavelet as WellLog, full record](../../Examples/WorkedExamples/SeismicWellTie/records/WellLog.Ricker40.json#only.data.Datasets)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "Datasets": [
+      "partition-id:dataset--File.LAS2:1013_akm11_1978_ricker40.las:"
+    ]
+  }
+}
+```
+
+</details>
+
+- Work product components can have artefacts (2)
+
+  `data.Artefacts[]` These are files that may be created as part of the ingestion process to expand on the original in some helpful way.
   Examples are renderings from optical character recognition or thumbnail images. Because artifacts are not new business
   content and are based on the original file, they may be added later to a work product component without forcing a new
   work product component to be created with a new identity. Of course, since all records are immutable, a new version of
   the work product component record is created with the original identity.
+
+<details>
+
+<summary markdown="span">Example artefact content reference (2) in <code>data.Artefacts[]</code>.</summary>
+
+<OsduImportJSON>[Wavelet as WellLog, full record, Artefacts](../../Examples/WorkedExamples/SeismicWellTie/records/WellLog.Ricker40.json#only.data.Artefacts)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "Artefacts": [
+      {
+        "RoleID": "namespace:reference-data--ArtefactRole:ThumbnailImage:",
+        "ResourceKind": "osdu:wks:dataset--File.Image.PNG:1.0.0",
+        "ResourceID": "namespace:dataset--File.Image.PNG:Wavelet-Thumbnail-f2721c59-7b69-4ef0-8ded-6e5fa5ee74cb:"
+      }
+    ]
+  }
+}
+```
+
+</details>
+
+
+- `data.DDMSDataSets[]` Work product components can have DDMS managed content (3)
+
+  The content is present in a Domain Data Management Service (DDMS). The values are formed as standard URIs, see
+  [RFC 3986, page 16](https://www.rfc-editor.org/rfc/rfc3986#page-16). The URIs assist DDMSs in finding the appropriate
+  content. DDMSs can identify their own contributions by using the DDMS id in the
+  [Register DDMS Service](https://community.opengroup.org/osdu/platform/system/register/-/blob/master/docs/api/register_openapi.yaml).
+  - **Note 1**: The content of the `data.DDMSDataSets[]` array is exclusively managed by the DDMS(s) owning the content. 
+  - **Note 2**: Consumers of the work-product-component record should **_not_** attempt to interpret or to draw any 
+    conclusions from the `data.DDMSDataSets[]` content.
+
+<details>
+
+<summary markdown="span">Example original content reference (3) in <code>data.DDMSDatasets[]</code>.</summary>
+
+<OsduImportJSON>[Wavelet as WellLog, full record, DDMSDatasets](../../Examples/WorkedExamples/SeismicWellTie/records/WellLog.Ricker40.json#only.data.DDMSDatasets)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "DDMSDatasets": [
+      "urn://wddms-3/uuid:cc9c7145-760f-4414-9579-7b9f25565893"
+    ]
+  }
+}
+```
+
+</details>
+
+- Combinations of content (1) and/or (2) and/or (3)
+
+  The properties `data.Datasets[]`, `data.Artefacts[]` and `data.DDMSDatasets[]` are all optional, i.e. the arrays can
+  be empty or absent altogether. One frequent case is where content only exists in `data.DDMSDatasets[]` as optimized
+  content. In the extreme case, all content types can be present is in the example below.
+
+<details>
+
+<summary markdown="span">Example original content reference (1) with artefacts (2) and optimized content (3).</summary>
+
+<OsduImportJSON>[Wavelet as WellLog, full record, DDMSDatasets](../../Examples/WorkedExamples/SeismicWellTie/records/WellLog.Ricker40.json#only.data.Datasets|Artefacts|DDMSDatasets)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "Datasets": [
+      "partition-id:dataset--File.LAS2:1013_akm11_1978_ricker40.las:"
+    ],
+    "Artefacts": [
+      {
+        "RoleID": "namespace:reference-data--ArtefactRole:ThumbnailImage:",
+        "ResourceKind": "osdu:wks:dataset--File.Image.PNG:1.0.0",
+        "ResourceID": "namespace:dataset--File.Image.PNG:Wavelet-Thumbnail-f2721c59-7b69-4ef0-8ded-6e5fa5ee74cb:"
+      }
+    ],
+    "DDMSDatasets": [
+      "urn://wddms-3/uuid:cc9c7145-760f-4414-9579-7b9f25565893"
+    ]
+  }
+}
+```
+
+</details>
+
+- No content
+
+  Since all properties `data.Datasets[]`, `data.Artefacts[]` and `data.Artefacts[]` are optional, there is a forth case,
+  no content at all. Some work-product-components are rich enough to keep all content in the work-product-component
+  Storage record and may be complete with empty `data.Datasets[]`, `data.Artefacts[]` and `data.Artefacts[]`. Typical 
+  examples for such types are 
+  [StratigraphicColumn](../../E-R/work-product-component/StratigraphicColumn.1.1.0.md),
+  [StratigraphicColumnRankInterpretation](../../E-R/work-product-component/StratigraphicColumnRankInterpretation.1.1.0.md)
+  and [StratigraphicUnitInterpretation](../../E-R/work-product-component/StratigraphicUnitInterpretation.1.1.0.md) with
+  examples in [Stratigraphic Column](../../Examples/WorkedExamples/Reservoir%20Data/Stratigraphy/README.md).
+
+### 2.4.2 Content Transformations
+
+Consider a work-product-component life cycle:
+
+1. **Raw** &rarr; `data.Datasets[]`
+
+   During raw document or file ingestion, the `data.Datasets[]` is populated with one or more references to dataset
+   group-type records, which hold the references to cloud service provider specific content storage. The
+   work-product-component may only cover part of the content in the original document or file. This will be the initial
+   version of the work-product-component.
+
+   The content is not generally available for consumption by applications, but consumable by specialized processes for
+   inspection and transformation.
+
+2. **Scanning** &rarr; `data.Artefacts[]`
+
+   A specialized inspection may scan the content in the associated datasets identified by `data.Datasets[]` and extract
+   information aiding the parsing. Examples for this are extraction of tables and keywords from text documents, image
+   thumbnails or trace header scans for seismic SEG-Y files. The results are datasets and recorded
+   in `data.Artefacts[].ResourceID` and assigned a role `data.Artefacts[].RoleID`. Assuming a single scan, the 
+   work-product-component record is updated tom its second version (if independent scans happen, more record versions
+   arise).
+
+   Artefacts do not add new value - they can be regenerated from the original content. 
+
+3. **Parsing and adding content to a DDMS** &rarr; `data.DDMSDatasets[]`
+
+   Content only becomes generally accessible to applications after parsing files/datasets and creating content in DDMSs. 
+   The core system service [Register](https://community.opengroup.org/osdu/platform/system/register/-/blob/master/docs/api/register_openapi.yaml)
+   holds DDMS and entity-type to API specifications. Typically, the DDMSs allow the creation of sessions to enable bulk
+   content transfer to the DDMS. The DDMS records the existence of content in `data.DDMSDatasets[]`. This triggers the
+   creation of a third version of the work-product-component record.
+
+   Again, in this sequence no new content is created. The DDMS content is merely a transformed version of the same
+   content.
+
+4. **Creative Transformation** &rarr; new work-product-component records
+
+   Assuming this is a transformation involving the same datatype, like well log corrections, filtering. An application
+   takes the content delivered by the DDMS (after step 3) and applies processing. This creates a new record of the
+   work-product-component with a different id. The content is exclusively managed by the DDMS.
+   Only `data.DDMSDatasets[]` are populated; `data.Datasets` and perhaps `data.Artefacts` stay empty or absent from the
+   record.
+   <br><br>
+   **Best Practice (strong Recommendation)**
+
+   >   The `data.LineageAssertions[].ID` refers to the preceding work-product-component record id
+   with `data.LineageAssertions[].LineageRelationshipType` as DIRECT (if it is a direct dependency). 
+   [Activity](../../E-R/work-product-component/Activity.1.1.0.md) records
+   describe further details, see [5.4 Activity](05-Provenance.md#54-activity). In any case, this way it is possible to
+   trace the 'creatively transformed' data back to their original content.
 
 ## 2.5 Work Product
 
@@ -366,3 +553,4 @@ achieving platform and application interoperability.
 [^4]: The set of Reference Data Object Types provided by OSDU for **Local** governance may range from a set sufficient 
 for OSDU Forum release test cases to opportunistic sets that are believed by the Forum to be enablers for use by Data 
 Platform owners/operators to support their needs and foster interoperability. 
+[^5]: The explicit support of DDMS content is only available with [AbstractWPCGroupType:1.1.0](../../E-R/abstract/AbstractWPCGroupType.1.1.0.md) and higher.

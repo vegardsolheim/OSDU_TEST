@@ -72,6 +72,7 @@ Generic quality metric schema fragment containing the universal properties for d
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Included by | [DataQuality.1.1.0](../work-product-component/DataQuality.1.1.0.md) | QualityMetric | one |  |
+| Included by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | QualityMetric | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

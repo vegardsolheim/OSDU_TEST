@@ -10,8 +10,8 @@ Some links to Wikipedia about GeoJSON:
 * [Example features in a feature collection](https://en.wikipedia.org/wiki/GeoJSON#Example)
 * Illustration of geometries - [the type of Features in a FeatureCollection](https://en.wikipedia.org/wiki/GeoJSON#Geometries)
 
-All Features carry a mandatory `properties`, either `null` or an opaque object. OSDU attempts to organize a `properties` 
-content schema. 
+All Features carry a mandatory `properties`, either `null` or an opaque object. OSDU attempts to organize a `properties`
+content schema.
 
 * The basic structure of an element is given by these properties:
   * It uses a mandatory property `Kind` to discriminate the schemas (=this is the schema id to look up with the OSDU
@@ -31,8 +31,8 @@ Current property fragments:
 
 ### Seismic Geometries, SeismicBinGrid
 
-[SeismicBinGrid:1.1.0](../../../E-R/work-product-component/SeismicBinGrid.1.1.0.md) demonstrates the usage of
-[AbstractGeoJson.PropertiesBinGridCorners](../../../E-R/abstract/AbstractGeoJson.PropertiesBinGridCorners.1.0.0.md) in 
+[SeismicBinGrid](../../../E-R/work-product-component/SeismicBinGrid.1.2.0.md) demonstrates the usage of
+[AbstractGeoJson.PropertiesBinGridCorners](../../../E-R/abstract/AbstractGeoJson.PropertiesBinGridCorners.1.0.0.md) in
 the `data.ABCDBinGridSpatialLocation.AsIngestedCoordinates` as individual features with type `AnyCrsPoint`:
 
 <details>
