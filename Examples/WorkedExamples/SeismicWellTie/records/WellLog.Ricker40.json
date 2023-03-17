@@ -54,6 +54,16 @@
     "Datasets": [
       "partition-id:dataset--File.LAS2:1013_akm11_1978_ricker40.las:"
     ],
+    "Artefacts": [
+      {
+        "RoleID": "namespace:reference-data--ArtefactRole:ThumbnailImage:",
+        "ResourceKind": "osdu:wks:dataset--File.Image.PNG:1.0.0",
+        "ResourceID": "namespace:dataset--File.Image.PNG:Wavelet-Thumbnail-f2721c59-7b69-4ef0-8ded-6e5fa5ee74cb:"
+      }
+    ],
+    "DDMSDatasets": [
+      "urn://wddms-3/uuid:cc9c7145-760f-4414-9579-7b9f25565893"
+    ],
     "LineageAssertions": [
       {
         "ID": "partition-id:work-product-component--Activity:GenerateWavelet-Ricker40:",

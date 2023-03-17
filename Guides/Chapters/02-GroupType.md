@@ -177,6 +177,24 @@ marked relationships (1), (2), (3).
   in the dataset group-type provide links to cloud service provider specific locations, accessible via the platform
   File/Dataset services.
 
+<details>
+
+<summary markdown="span">Example original content reference (1) in <code>data.Datasets[]</code>.</summary>
+
+<OsduImportJSON>[Wavelet as WellLog, full record](../../Examples/WorkedExamples/SeismicWellTie/records/WellLog.Ricker40.json#only.data.Datasets)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "Datasets": [
+      "partition-id:dataset--File.LAS2:1013_akm11_1978_ricker40.las:"
+    ]
+  }
+}
+```
+
+</details>
+
 - Work product components can have artefacts (2)
 
   `data.Artefacts[]` These are files that may be created as part of the ingestion process to expand on the original in some helpful way.
@@ -184,6 +202,29 @@ marked relationships (1), (2), (3).
   content and are based on the original file, they may be added later to a work product component without forcing a new
   work product component to be created with a new identity. Of course, since all records are immutable, a new version of
   the work product component record is created with the original identity.
+
+<details>
+
+<summary markdown="span">Example artefact content reference (2) in <code>data.Artefacts[]</code>.</summary>
+
+<OsduImportJSON>[Wavelet as WellLog, full record, Artefacts](../../Examples/WorkedExamples/SeismicWellTie/records/WellLog.Ricker40.json#only.data.Artefacts)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "Artefacts": [
+      {
+        "RoleID": "namespace:reference-data--ArtefactRole:ThumbnailImage:",
+        "ResourceKind": "osdu:wks:dataset--File.Image.PNG:1.0.0",
+        "ResourceID": "namespace:dataset--File.Image.PNG:Wavelet-Thumbnail-f2721c59-7b69-4ef0-8ded-6e5fa5ee74cb:"
+      }
+    ]
+  }
+}
+```
+
+</details>
+
 
 - `data.DDMSDataSets[]` Work product components can have DDMS managed content (3)
 
@@ -195,15 +236,68 @@ marked relationships (1), (2), (3).
   - **Note 2**: Consumers of the work-product-component record should **_not_** attempt to interpret or to draw any 
     conclusions from the `data.DDMSDataSets[]` content.
 
+<details>
+
+<summary markdown="span">Example original content reference (3) in <code>data.DDMSDatasets[]</code>.</summary>
+
+<OsduImportJSON>[Wavelet as WellLog, full record, DDMSDatasets](../../Examples/WorkedExamples/SeismicWellTie/records/WellLog.Ricker40.json#only.data.DDMSDatasets)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "DDMSDatasets": [
+      "urn://wddms-3/uuid:cc9c7145-760f-4414-9579-7b9f25565893"
+    ]
+  }
+}
+```
+
+</details>
+
+- Combinations of content (1) and/or (2) and/or (3)
+
+  The properties `data.Datasets[]`, `data.Artefacts[]` and `data.DDMSDatasets[]` are all optional, i.e. the arrays can
+  be empty or absent altogether. One frequent case is where content only exists in `data.DDMSDatasets[]` as optimized
+  content. In the extreme case, all content types can be present is in the example below.
+
+<details>
+
+<summary markdown="span">Example original content reference (1) with artefacts (2) and optimized content (3).</summary>
+
+<OsduImportJSON>[Wavelet as WellLog, full record, DDMSDatasets](../../Examples/WorkedExamples/SeismicWellTie/records/WellLog.Ricker40.json#only.data.Datasets|Artefacts|DDMSDatasets)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "Datasets": [
+      "partition-id:dataset--File.LAS2:1013_akm11_1978_ricker40.las:"
+    ],
+    "Artefacts": [
+      {
+        "RoleID": "namespace:reference-data--ArtefactRole:ThumbnailImage:",
+        "ResourceKind": "osdu:wks:dataset--File.Image.PNG:1.0.0",
+        "ResourceID": "namespace:dataset--File.Image.PNG:Wavelet-Thumbnail-f2721c59-7b69-4ef0-8ded-6e5fa5ee74cb:"
+      }
+    ],
+    "DDMSDatasets": [
+      "urn://wddms-3/uuid:cc9c7145-760f-4414-9579-7b9f25565893"
+    ]
+  }
+}
+```
+
+</details>
+
 - No content
 
   Since all properties `data.Datasets[]`, `data.Artefacts[]` and `data.Artefacts[]` are optional, there is a forth case,
   no content at all. Some work-product-components are rich enough to keep all content in the work-product-component
   Storage record and may be complete with empty `data.Datasets[]`, `data.Artefacts[]` and `data.Artefacts[]`. Typical 
   examples for such types are 
-  [StratigraphicColumn](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/blob/master/E-R/work-product-component/StratigraphicColumn.1.0.0.md),
-  [StratigraphicColumnRankInterpretation](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/blob/master/E-R/work-product-component/StratigraphicColumnRankInterpretation.1.0.0.md)
-  and [StratigraphicUnitInterpretation](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/blob/master/E-R/work-product-component/StratigraphicUnitInterpretation.1.0.0.md).
+  [StratigraphicColumn](../../E-R/work-product-component/StratigraphicColumn.1.1.0.md),
+  [StratigraphicColumnRankInterpretation](../../E-R/work-product-component/StratigraphicColumnRankInterpretation.1.1.0.md)
+  and [StratigraphicUnitInterpretation](../../E-R/work-product-component/StratigraphicUnitInterpretation.1.1.0.md) with
+  examples in [Stratigraphic Column](../../Examples/WorkedExamples/Reservoir%20Data/Stratigraphy/README.md).
 
 ### 2.4.2 Content Transformations
 
