@@ -1210,18 +1210,17 @@ Changes to entity schemas:
        &rarr; [Migration guide for `osdu:wks:reference-data--WellboreOpening:1.1.0`](../Guides/MigrationGuides/M17/WellboreOpening.1.0.0.md)
 4. **Seismic Domain**<br>
    Support for field data was added:
-    1. New [osdu:wks:dataset--FileCollection.SEGD:1.0.0](./dataset/FileCollection.SEGD.1.0.0.md), a sibling to
+    1. New [`osdu:wks:dataset--FileCollection.SEGD:1.0.0`](./dataset/FileCollection.SEGD.1.0.0.md), a sibling to
        osdu:wks:dataset--FileCollection.SEGY:1.0.0 for the seismic field data content.
-    2. New [osdu:wks:work-product-component--SeismicAcquisitionDocuments:1.0.0](./work-product-component/SeismicAcquisitionDocuments.1.0.0.md)
+    2. New [`osdu:wks:work-product-component--SeismicAcquisitionDocuments:1.0.0`](./work-product-component/SeismicAcquisitionDocuments.1.0.0.md)
     collecting all acquisition related documents and datasets with
-    3. New [osdu:wks:work-product-component--SeismicFieldTraceData:1.0.0](./work-product-component/SeismicFieldTraceData.1.0.0.md),
+    3. New [`osdu:wks:work-product-component--SeismicFieldTraceData:1.0.0`](./work-product-component/SeismicFieldTraceData.1.0.0.md),
     a sibling to work-product-component--SeismicFieldTraceData representing the business object for the field data.
     The type is modelled similar to the SeismicTraceData, however as a separate type to avoid mixing with the
     processed data.
 5. **Well Domain**
-    1. Extensions to `osdu:wks:master-data--HoleSection:1.2.0`,
-       see [migration guide](../Guides/MigrationGuides/M17/HoleSection.1.1.0.md) and
-       updated [documentation](./master-data/HoleSection.1.2.0.md).
+    1. Extensions to [`osdu:wks:master-data--HoleSection:1.2.0`](./master-data/HoleSection.1.2.0.md),
+       see [migration guide](../Guides/MigrationGuides/M17/HoleSection.1.1.0.md).
     2. Extensions to [`osdu:wls:master-data--SurveyProgram:1.1.0`](./master-data/SurveyProgram.1.1.0.md) allowing survey
        sections to refer to different Wellbores and WellboreTrajectories.
        See [migration guide](../Guides/MigrationGuides/M17/SurveyProgram.1.0.0.md) for details.
@@ -1232,7 +1231,7 @@ Changes to entity schemas:
     4. Extensions
        to [`osdu:wks:work-product-component--WellboreTrajectory:1.2.0`](./work-product-component/WellboreTrajectory.1.2.0.md)
        adding summary information. See [migration guide](../Guides/MigrationGuides/M17/WellboreTrajectory.1.1.0.md) for
-    5. Extensions to [osdu:wks:work-product-component--WellLog:1.3.0](./work-product-component/WellLog.1.3.0.md) to
+    5. Extensions to [`osdu:wks:work-product-component--WellLog:1.3.0`](./work-product-component/WellLog.1.3.0.md) to
        disclose mud/fluid and conveyance method during
        logging. [Migration guide for WellLog:1.3.0](../Guides/MigrationGuides/M17/WellLog.1.2.0.md).
        details. 
