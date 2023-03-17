@@ -1167,60 +1167,72 @@ Detailed report of changes _after_ [2023-01-27](./_ChangeReports/ChangeReport-20
 
 Changes to entity schemas:
 
-1. **Reference Value Changes/Updates**<br>
-   1. The following lists have been places under PPDM governance with changes to the description, new reference values and deprecations of values previously introduced by OSDU. 
-      1. [Migration guide for `osdu:wks:reference-data--CorePreservationType:1.0.1`](../Guides/MigrationGuides/M17/CorePreservationType.1.0.0.md)
-      2. [Migration guide for `osdu:wks:reference-data--ImageLightingCondition:1.0.1`](../Guides/MigrationGuides/M17/ImageLightingCondition.1.0.0.md)
-      3. [Migration guide for `osdu:wks:reference-data--SeismicFaultType:1.0.1`](../Guides/MigrationGuides/M17/SeismicFaultType.1.0.0.md)
-      4. [Migration guide for `osdu:wks:reference-data--SeismicHorizonType:1.0.1`](../Guides/MigrationGuides/M17/SeismicHorizonType.1.0.0.md)
-      5. [Migration guide for `osdu:wks:reference-data--SidewallCoreType:1.0.1`](../Guides/MigrationGuides/M17/SidewallCoreType.1.0.0.md)
-      6. [Migration guide for `osdu:wks:reference-data--VelocityDirectionType:1.0.1`](../Guides/MigrationGuides/M17/VelocityDirectionType.1.0.0.md)
-   2. New [`osdu:wks:reference-data--WellboreOpeningType:1.0.0`](./reference-data/WellboreOpeningType.1.0.0.md) with
+1. **Extensions to work-product-component entities**<br>
+   All work-product-component group-type
+   entities ([see the list of work-product-component entities impacted](../Guides/MigrationGuides/M17/README.md#work-product-component-changes))
+   include [AbstractWPCGroupType](./abstract/AbstractWPCGroupType.1.1.0.md), which has been subject to the following
+   extensions:
+    1. New `DDMSDatasets[]` property to record 'optimized content' in addition to existing 'original
+       content' (`Datasets[]`) and derived artefacts (Artefacts[]). Details are explained in
+       the [Schema Usage Guide](../Guides/Chapters/02-GroupType.md#241-content).
+    2. New `NameAliases[]` referring to [AbstractAliasNames](abstract/AbstractAliasNames.1.0.0.md), adding the same
+       support for alias names as for all master-data.
+    3. Including the extended version of [AbstractTechnicalAssurance](./abstract/AbstractTechnicalAssurance.1.1.0.md).
+2. **Reference Value Changes/Updates**<br>
+    1. The following lists have been places under PPDM governance with changes to the description, new reference values
+       and deprecations of values previously introduced by OSDU.
+        1. [Migration guide for `osdu:wks:reference-data--CorePreservationType:1.0.1`](../Guides/MigrationGuides/M17/CorePreservationType.1.0.0.md)
+        2. [Migration guide for `osdu:wks:reference-data--ImageLightingCondition:1.0.1`](../Guides/MigrationGuides/M17/ImageLightingCondition.1.0.0.md)
+        3. [Migration guide for `osdu:wks:reference-data--SeismicFaultType:1.0.1`](../Guides/MigrationGuides/M17/SeismicFaultType.1.0.0.md)
+        4. [Migration guide for `osdu:wks:reference-data--SeismicHorizonType:1.0.1`](../Guides/MigrationGuides/M17/SeismicHorizonType.1.0.0.md)
+        5. [Migration guide for `osdu:wks:reference-data--SidewallCoreType:1.0.1`](../Guides/MigrationGuides/M17/SidewallCoreType.1.0.0.md)
+        6. [Migration guide for `osdu:wks:reference-data--VelocityDirectionType:1.0.1`](../Guides/MigrationGuides/M17/VelocityDirectionType.1.0.0.md)
+    2. New [`osdu:wks:reference-data--WellboreOpeningType:1.0.0`](./reference-data/WellboreOpeningType.1.0.0.md) with
        the [following values](../ReferenceValues/ChangeLogs/M17/README.md#wellboreopeningtype100) used by the latest
        version of [WellboreOpening:1.1.0](./master-data/WellboreOpening.1.1.0.md)
-   3. New [`osdu:wks:reference-data--ConveyanceMethod:1.0.0`](./reference-data/ConveyanceMethod.1.0.0.md) used by 
-      [osdu:wks:work-product-component--WellLog:1.3.0](./work-product-component/WellLog.1.3.0.md).
-   4. New [`osdu:wks:reference-data--WellboreFluidType:1.0.0`](./reference-data/WellboreFluidType.1.0.0.md) used by 
-      [osdu:wks:work-product-component--WellLog:1.3.0](./work-product-component/WellLog.1.3.0.md).
-   5. Governance change to Well Planning related reference value list (from FIXED &rarr: OPEN)
-      1. [Migration guide for `osdu:wks:reference-data--ActivityCode:1.0.1`](../Guides/MigrationGuides/M17/ActivityCode.1.0.0.md)
-      2. [Migration guide for `osdu:wks:reference-data--FluidRheologicalModelType:1.0.1`](../Guides/MigrationGuides/M17/FluidRheologicalModelType.1.0.0.md)
-      3. [Migration guide for `osdu:wks:reference-data--FluidType:1.0.1`](../Guides/MigrationGuides/M17/FluidType.1.0.0.md)
-      4. [Migration guide for `osdu:wks:reference-data--PlugType:1.0.1`](../Guides/MigrationGuides/M17/PlugType.1.0.0.md)
-      5. [Migration guide for `osdu:wks:reference-data--RiskCategory:1.0.1`](../Guides/MigrationGuides/M17/RiskCategory.1.0.0.md)
-      6. [Migration guide for `osdu:wks:reference-data--RiskDiscipline:1.0.1`](../Guides/MigrationGuides/M17/RiskDiscipline.1.0.0.md)
-      7. [Migration guide for `osdu:wks:reference-data--RiskHierarchyLevel:1.0.1`](../Guides/MigrationGuides/M17/RiskHierarchyLevel.1.0.0.md)
-      8. [Migration guide for `osdu:wks:reference-data--RiskSubCategory:1.0.1`](../Guides/MigrationGuides/M17/RiskSubCategory.1.0.0.md)
-2. **New Schema Versions**
+    3. New [`osdu:wks:reference-data--ConveyanceMethod:1.0.0`](./reference-data/ConveyanceMethod.1.0.0.md) used by
+       [osdu:wks:work-product-component--WellLog:1.3.0](./work-product-component/WellLog.1.3.0.md).
+    4. New [`osdu:wks:reference-data--WellboreFluidType:1.0.0`](./reference-data/WellboreFluidType.1.0.0.md) used by
+       [osdu:wks:work-product-component--WellLog:1.3.0](./work-product-component/WellLog.1.3.0.md).
+    5. Governance change to Well Planning related reference value list (from FIXED &rarr: OPEN)
+        1. [Migration guide for `osdu:wks:reference-data--ActivityCode:1.0.1`](../Guides/MigrationGuides/M17/ActivityCode.1.0.0.md)
+        2. [Migration guide for `osdu:wks:reference-data--FluidRheologicalModelType:1.0.1`](../Guides/MigrationGuides/M17/FluidRheologicalModelType.1.0.0.md)
+        3. [Migration guide for `osdu:wks:reference-data--FluidType:1.0.1`](../Guides/MigrationGuides/M17/FluidType.1.0.0.md)
+        4. [Migration guide for `osdu:wks:reference-data--PlugType:1.0.1`](../Guides/MigrationGuides/M17/PlugType.1.0.0.md)
+        5. [Migration guide for `osdu:wks:reference-data--RiskCategory:1.0.1`](../Guides/MigrationGuides/M17/RiskCategory.1.0.0.md)
+        6. [Migration guide for `osdu:wks:reference-data--RiskDiscipline:1.0.1`](../Guides/MigrationGuides/M17/RiskDiscipline.1.0.0.md)
+        7. [Migration guide for `osdu:wks:reference-data--RiskHierarchyLevel:1.0.1`](../Guides/MigrationGuides/M17/RiskHierarchyLevel.1.0.0.md)
+        8. [Migration guide for `osdu:wks:reference-data--RiskSubCategory:1.0.1`](../Guides/MigrationGuides/M17/RiskSubCategory.1.0.0.md)
+3. **New Schema Versions**
     1. [osdu:wks:master-data--WellboreOpening:1.1.0](./master-data/WellboreOpening.1.1.0.md) now offers a
        property `WellboreOpeningType` to classify the opening using the
        [`osdu:wks:reference-data--WellboreOpeningType:1.0.0`](./reference-data/WellboreOpeningType.1.0.0.md). <br>
        &rarr; [Migration guide for `osdu:wks:reference-data--WellboreOpening:1.1.0`](../Guides/MigrationGuides/M17/WellboreOpening.1.0.0.md)
-3. **Seismic Domain**<br>
+4. **Seismic Domain**<br>
    Support for field data was added:
-    1. New [osdu:wks:dataset--FileCollection.SEGD:1.0.0](./dataset/FileCollection.SEGD.1.0.0.md), a sibling to 
+    1. New [osdu:wks:dataset--FileCollection.SEGD:1.0.0](./dataset/FileCollection.SEGD.1.0.0.md), a sibling to
        osdu:wks:dataset--FileCollection.SEGY:1.0.0 for the seismic field data content.
-    2. New [osdu:wks:work-product-component--SeismicAcquisitionDocuments:1.0.0](./work-product-component/SeismicAcquisitionDocuments.1.0.0.md) 
-       collecting all acquisition related documents and datasets with 
+    2. New [osdu:wks:work-product-component--SeismicAcquisitionDocuments:1.0.0](./work-product-component/SeismicAcquisitionDocuments.1.0.0.md)
+    collecting all acquisition related documents and datasets with
     3. New [osdu:wks:work-product-component--SeismicFieldTraceData:1.0.0](./work-product-component/SeismicFieldTraceData.1.0.0.md),
-       a sibling to work-product-component--SeismicFieldTraceData representing the business object for the field data.
-       The type is modelled similar to the SeismicTraceData, however as a separate type to avoid mixing with the
-       processed data.
-4. **Well Domain**
-    1. Extensions to [osdu:wks:work-product-component--WellLog:1.3.0](./work-product-component/WellLog.1.3.0.md) to
-       disclose mud/fluid and conveyance method during
-       logging. [Migration guide for WellLog:1.3.0](../Guides/MigrationGuides/M17/WellLog.1.2.0.md).
-    2. Extensions
+    a sibling to work-product-component--SeismicFieldTraceData representing the business object for the field data.
+    The type is modelled similar to the SeismicTraceData, however as a separate type to avoid mixing with the
+    processed data.
+5. **Well Domain**
+    1. Extensions to `osdu:wks:master-data--HoleSection:1.2.0`,
+       see [migration guide](../Guides/MigrationGuides/M17/HoleSection.1.1.0.md) and
+       updated [documentation](./master-data/HoleSection.1.2.0.md).
+    2. Extensions to [`osdu:wls:master-data--SurveyProgram:1.1.0`](./master-data/SurveyProgram.1.1.0.md) allowing survey
+       sections to refer to different Wellbores and WellboreTrajectories.
+       See [migration guide](../Guides/MigrationGuides/M17/SurveyProgram.1.0.0.md) for details.
+    3. Extensions
        to [`osdu:wks:work-product-component--TubularAssembly:1.1.0`](./work-product-component/TubularAssembly.1.1.0.md)
        with an explicit VerticalMeasurement structure as in other wellbore related entities.
        [Migration guide](../Guides/MigrationGuides/M17/TubularAssembly.1.0.0.md).
-    3. Extensions to `osdu:wks:master-data--HoleSection:1.2.0`,
-       see [migration guide](../Guides/MigrationGuides/M17/HoleSection.1.1.0.md) and
-       updated [documentation](./master-data/HoleSection.1.2.0.md).
-    4. Extensions to [`osdu:wls:master-data--SurveyProgram:1.1.0`](./master-data/SurveyProgram.1.1.0.md) allowing survey
-       sections to refer to different Wellbores and WellboreTrajectories.
-       See [migration guide](../Guides/MigrationGuides/M17/SurveyProgram.1.0.0.md) for details.
-    5. Extensions
+    4. Extensions
        to [`osdu:wks:work-product-component--WellboreTrajectory:1.2.0`](./work-product-component/WellboreTrajectory.1.2.0.md)
        adding summary information. See [migration guide](../Guides/MigrationGuides/M17/WellboreTrajectory.1.1.0.md) for
+    5. Extensions to [osdu:wks:work-product-component--WellLog:1.3.0](./work-product-component/WellLog.1.3.0.md) to
+       disclose mud/fluid and conveyance method during
+       logging. [Migration guide for WellLog:1.3.0](../Guides/MigrationGuides/M17/WellLog.1.2.0.md).
        details. 

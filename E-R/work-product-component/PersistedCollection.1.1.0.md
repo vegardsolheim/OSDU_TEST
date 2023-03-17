@@ -9,6 +9,7 @@ A persisted collection of objects ingested in the data platform. The collection 
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--PersistedCollection:1.1.0`
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
+* **Migration Guide (M17)** [`osdu:wks:work-product-component--PersistedCollection:1.0.0` &rarr; `osdu:wks:work-product-component--PersistedCollection:1.1.0`](../../Guides/MigrationGuides/M17/PersistedCollection.1.0.0.md)
 * Link to &rarr; Proposal workbook [PersistedCollection.1.1.0.xlsx](../../Proposals/work-product-component/PersistedCollection.1.1.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema PersistedCollection.1.1.0.json](../../Authoring/work-product-component/PersistedCollection.1.1.0.json)
 * Link to &rarr; [Generated Schema PersistedCollection.1.1.0.json](../../Generated/work-product-component/PersistedCollection.1.1.0.json)
