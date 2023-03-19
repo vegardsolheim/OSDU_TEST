@@ -14,7 +14,7 @@ LogCurveType is the standard mnemonic chosen by the company - OSDU provides an i
 * Link to &rarr; Proposal workbook [schema-LogCurveType.1.1.0.xlsx](../../Proposals/reference-data/schema-LogCurveType.1.1.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema LogCurveType.1.1.0.json](../../Authoring/reference-data/LogCurveType.1.1.0.json)
 * Link to &rarr; [Generated Schema LogCurveType.1.1.0.json](../../Generated/reference-data/LogCurveType.1.1.0.json)
-* Link to &rarr; [Community Schema Registration Resource LogCurveType.1.1.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//reference-data/LogCurveType.1.1.0.json)
+* Link to &rarr; [Community Schema Registration Resource LogCurveType.1.1.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/LogCurveType.1.1.0.json)
 * Link to &rarr; [Example Record LogCurveType.1.1.0.json](../../Examples/reference-data/LogCurveType.1.1.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

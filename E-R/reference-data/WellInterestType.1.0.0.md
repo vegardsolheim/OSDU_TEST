@@ -14,7 +14,7 @@ Well Business Interest [Well Interest Type] describes whether a company currentl
 * Link to &rarr; Proposal workbook [schema-WellInterestType.1.0.0.xlsx](../../Proposals/reference-data/schema-WellInterestType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema WellInterestType.1.0.0.json](../../Authoring/reference-data/WellInterestType.1.0.0.json)
 * Link to &rarr; [Generated Schema WellInterestType.1.0.0.json](../../Generated/reference-data/WellInterestType.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource WellInterestType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//reference-data/WellInterestType.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource WellInterestType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/WellInterestType.1.0.0.json)
 * Link to &rarr; [Example Record WellInterestType.1.0.0.json](../../Examples/reference-data/WellInterestType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

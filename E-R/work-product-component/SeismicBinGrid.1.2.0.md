@@ -14,7 +14,7 @@ A representation of the surface positions for each subsurface node in a set of p
 * Link to &rarr; Proposal workbook [SeismicBinGrid.1.2.0.xlsx](../../Proposals/work-product-component/SeismicBinGrid.1.2.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema SeismicBinGrid.1.2.0.json](../../Authoring/work-product-component/SeismicBinGrid.1.2.0.json)
 * Link to &rarr; [Generated Schema SeismicBinGrid.1.2.0.json](../../Generated/work-product-component/SeismicBinGrid.1.2.0.json)
-* Link to &rarr; [Community Schema Registration Resource SeismicBinGrid.1.2.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//work-product-component/SeismicBinGrid.1.2.0.json)
+* Link to &rarr; [Community Schema Registration Resource SeismicBinGrid.1.2.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/work-product-component/SeismicBinGrid.1.2.0.json)
 * Link to &rarr; [Example Record SeismicBinGrid.1.2.0.json](../../Examples/work-product-component/SeismicBinGrid.1.2.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 * Link to worked examples in context &rarr; [Topic: GeoJSON `properties` Schema Fragments](../../Examples/WorkedExamples/GeoJSON-properties/README.md)
 

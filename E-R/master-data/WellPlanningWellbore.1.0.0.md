@@ -14,7 +14,7 @@ A hole in the ground extending from a point at the earth's surface to the maximu
 * Link to &rarr; Proposal workbook [WellPlanningWellbore.1.0.0.xlsx](../../Proposals/master-data/WellPlanningWellbore.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema WellPlanningWellbore.1.0.0.json](../../Authoring/master-data/WellPlanningWellbore.1.0.0.json)
 * Link to &rarr; [Generated Schema WellPlanningWellbore.1.0.0.json](../../Generated/master-data/WellPlanningWellbore.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource WellPlanningWellbore.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//master-data/WellPlanningWellbore.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource WellPlanningWellbore.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/master-data/WellPlanningWellbore.1.0.0.json)
 * Link to &rarr; [Example Record WellPlanningWellbore.1.0.0.json](../../Examples/master-data/WellPlanningWellbore.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 * Link to worked examples in context &rarr; [Topic: Well Planning Worked Examples](../../Examples/WorkedExamples/WellPlanning/README.md)
 

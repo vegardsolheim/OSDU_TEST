@@ -12,7 +12,7 @@ The design of the Casing in a wellbore
 * Link to &rarr; Proposal workbook [CasingDesign.1.0.0.xlsx](../../Proposals/master-data/CasingDesign.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema CasingDesign.1.0.0.json](../../Authoring/master-data/CasingDesign.1.0.0.json)
 * Link to &rarr; [Generated Schema CasingDesign.1.0.0.json](../../Generated/master-data/CasingDesign.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource CasingDesign.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//master-data/CasingDesign.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource CasingDesign.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/master-data/CasingDesign.1.0.0.json)
 * Link to &rarr; [Example Record CasingDesign.1.0.0.json](../../Examples/master-data/CasingDesign.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

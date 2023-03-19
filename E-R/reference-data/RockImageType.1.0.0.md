@@ -13,7 +13,7 @@ The type of image taken of a rock sample. For example a photograph or CT image
 * Link to &rarr; Proposal workbook [schema-RockImageType.1.0.0.xlsx](../../Proposals/reference-data/schema-RockImageType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema RockImageType.1.0.0.json](../../Authoring/reference-data/RockImageType.1.0.0.json)
 * Link to &rarr; [Generated Schema RockImageType.1.0.0.json](../../Generated/reference-data/RockImageType.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource RockImageType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//reference-data/RockImageType.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource RockImageType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/RockImageType.1.0.0.json)
 * Link to &rarr; [Example Record RockImageType.1.0.0.json](../../Examples/reference-data/RockImageType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

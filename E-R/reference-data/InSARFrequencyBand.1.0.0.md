@@ -13,7 +13,7 @@ The reference value type defining the frequency band of the radar used for the i
 * Link to &rarr; Proposal workbook [schema-InSARFrequencyBand.1.0.0.xlsx](../../Proposals/reference-data/schema-InSARFrequencyBand.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema InSARFrequencyBand.1.0.0.json](../../Authoring/reference-data/InSARFrequencyBand.1.0.0.json)
 * Link to &rarr; [Generated Schema InSARFrequencyBand.1.0.0.json](../../Generated/reference-data/InSARFrequencyBand.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource InSARFrequencyBand.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//reference-data/InSARFrequencyBand.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource InSARFrequencyBand.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/InSARFrequencyBand.1.0.0.json)
 * Link to &rarr; [Example Record InSARFrequencyBand.1.0.0.json](../../Examples/reference-data/InSARFrequencyBand.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

@@ -12,7 +12,7 @@ The activity of acquiring a core from within a wellbore. The two predominant typ
 * Link to &rarr; Proposal workbook [Coring.1.0.0.xlsx](../../Proposals/master-data/Coring.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema Coring.1.0.0.json](../../Authoring/master-data/Coring.1.0.0.json)
 * Link to &rarr; [Generated Schema Coring.1.0.0.json](../../Generated/master-data/Coring.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource Coring.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//master-data/Coring.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource Coring.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/master-data/Coring.1.0.0.json)
 * Link to &rarr; [Example Record Coring.1.0.0.json](../../Examples/master-data/Coring.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 * Link to worked examples in context &rarr; [Topic: Rock Sample Analysis, Kentish Knock South 1](../../Examples/WorkedExamples/RockSampleAnalysis/README.md)
 

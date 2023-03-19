@@ -10,7 +10,7 @@ GeoJSON feature collection as originally published in https://geojson.org/schema
 * Schema status: PUBLISHED
 * Link to &rarr; [Authoring Schema AbstractFeatureCollection.1.0.0.json](../../Authoring/abstract/AbstractFeatureCollection.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractFeatureCollection.1.0.0.json](../../Generated/abstract/AbstractFeatureCollection.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource AbstractFeatureCollection.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//abstract/AbstractFeatureCollection.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource AbstractFeatureCollection.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/abstract/AbstractFeatureCollection.1.0.0.json)
 * Link to worked examples in context &rarr; [Topic: Generic Geometries](../../Examples/WorkedExamples/GenericGeometries/README.md)
 * Link to worked examples in context &rarr; [Topic: Summary of Geomatics in OSDU Schemas](../../Examples/WorkedExamples/Geomatics/README.md)
 

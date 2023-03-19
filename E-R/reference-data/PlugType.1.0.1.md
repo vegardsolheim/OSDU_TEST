@@ -14,7 +14,7 @@ Purpose of Cement Plug such as wellbore abandonment, side-tracking or kick-off.
 * Link to &rarr; Proposal workbook [schema-PlugType.1.0.1.xlsx](../../Proposals/reference-data/schema-PlugType.1.0.1.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema PlugType.1.0.1.json](../../Authoring/reference-data/PlugType.1.0.1.json)
 * Link to &rarr; [Generated Schema PlugType.1.0.1.json](../../Generated/reference-data/PlugType.1.0.1.json)
-* Link to &rarr; [Community Schema Registration Resource PlugType.1.0.1.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//reference-data/PlugType.1.0.1.json)
+* Link to &rarr; [Community Schema Registration Resource PlugType.1.0.1.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/PlugType.1.0.1.json)
 * Link to &rarr; [Example Record PlugType.1.0.1.json](../../Examples/reference-data/PlugType.1.0.1.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

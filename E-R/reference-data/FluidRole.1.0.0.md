@@ -13,7 +13,7 @@ Purpose the fluid will play in the wellbore, such as Cement Displacement, Hole C
 * Link to &rarr; Proposal workbook [schema-FluidRole.1.0.0.xlsx](../../Proposals/reference-data/schema-FluidRole.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema FluidRole.1.0.0.json](../../Authoring/reference-data/FluidRole.1.0.0.json)
 * Link to &rarr; [Generated Schema FluidRole.1.0.0.json](../../Generated/reference-data/FluidRole.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource FluidRole.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//reference-data/FluidRole.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource FluidRole.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/FluidRole.1.0.0.json)
 * Link to &rarr; [Example Record FluidRole.1.0.0.json](../../Examples/reference-data/FluidRole.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

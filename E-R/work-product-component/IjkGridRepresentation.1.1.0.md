@@ -13,7 +13,7 @@ Definition of a collection of hexahedra which are organized and indexable by mea
 * Link to &rarr; Proposal workbook [IjkGridRepresentation.1.1.0.xlsx](../../Proposals/work-product-component/IjkGridRepresentation.1.1.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema IjkGridRepresentation.1.1.0.json](../../Authoring/work-product-component/IjkGridRepresentation.1.1.0.json)
 * Link to &rarr; [Generated Schema IjkGridRepresentation.1.1.0.json](../../Generated/work-product-component/IjkGridRepresentation.1.1.0.json)
-* Link to &rarr; [Community Schema Registration Resource IjkGridRepresentation.1.1.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//work-product-component/IjkGridRepresentation.1.1.0.json)
+* Link to &rarr; [Community Schema Registration Resource IjkGridRepresentation.1.1.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/work-product-component/IjkGridRepresentation.1.1.0.json)
 * Link to &rarr; [Example Record IjkGridRepresentation.1.1.0.json](../../Examples/work-product-component/IjkGridRepresentation.1.1.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

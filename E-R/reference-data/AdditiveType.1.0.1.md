@@ -14,7 +14,7 @@ A liquid, solid or gaseous substance used to manipulate the function or properti
 * Link to &rarr; Proposal workbook [schema-AdditiveType.1.0.1.xlsx](../../Proposals/reference-data/schema-AdditiveType.1.0.1.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema AdditiveType.1.0.1.json](../../Authoring/reference-data/AdditiveType.1.0.1.json)
 * Link to &rarr; [Generated Schema AdditiveType.1.0.1.json](../../Generated/reference-data/AdditiveType.1.0.1.json)
-* Link to &rarr; [Community Schema Registration Resource AdditiveType.1.0.1.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//reference-data/AdditiveType.1.0.1.json)
+* Link to &rarr; [Community Schema Registration Resource AdditiveType.1.0.1.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/AdditiveType.1.0.1.json)
 * Link to &rarr; [Example Record AdditiveType.1.0.1.json](../../Examples/reference-data/AdditiveType.1.0.1.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
