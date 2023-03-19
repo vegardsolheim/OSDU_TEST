@@ -12,7 +12,7 @@ A planned evaluation on a drilling operation
 * Link to &rarr; Proposal workbook [EvaluationPlan.1.0.0.xlsx](../../Proposals/master-data/EvaluationPlan.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema EvaluationPlan.1.0.0.json](../../Authoring/master-data/EvaluationPlan.1.0.0.json)
 * Link to &rarr; [Generated Schema EvaluationPlan.1.0.0.json](../../Generated/master-data/EvaluationPlan.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource EvaluationPlan.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//master-data/EvaluationPlan.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource EvaluationPlan.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/master-data/EvaluationPlan.1.0.0.json)
 * Link to &rarr; [Example Record EvaluationPlan.1.0.0.json](../../Examples/master-data/EvaluationPlan.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

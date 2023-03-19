@@ -12,7 +12,7 @@ Generic quality metric schema fragment containing the universal properties for d
 * Link to &rarr; Proposal workbook [AbstractQualityMetric.1.1.0.xlsx](../../Proposals/abstract/AbstractQualityMetric.1.1.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractQualityMetric.1.1.0.json](../../Authoring/abstract/AbstractQualityMetric.1.1.0.json)
 * Link to &rarr; [Generated Schema AbstractQualityMetric.1.1.0.json](../../Generated/abstract/AbstractQualityMetric.1.1.0.json)
-* Link to &rarr; [Community Schema Registration Resource AbstractQualityMetric.1.1.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//abstract/AbstractQualityMetric.1.1.0.json)
+* Link to &rarr; [Community Schema Registration Resource AbstractQualityMetric.1.1.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/abstract/AbstractQualityMetric.1.1.0.json)
 * Link to worked examples in context &rarr; [Topic: Usage of `work-product-component--DataQuality`](../../Examples/WorkedExamples/DataQuality/README.md)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

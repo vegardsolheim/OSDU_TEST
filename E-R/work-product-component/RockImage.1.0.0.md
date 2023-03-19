@@ -15,7 +15,7 @@ An image taken of a rock sample such as a core, sidewall core or thin section sl
 * Link to &rarr; Proposal workbook [RockImage.1.0.0.xlsx](../../Proposals/work-product-component/RockImage.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema RockImage.1.0.0.json](../../Authoring/work-product-component/RockImage.1.0.0.json)
 * Link to &rarr; [Generated Schema RockImage.1.0.0.json](../../Generated/work-product-component/RockImage.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource RockImage.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//work-product-component/RockImage.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource RockImage.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/work-product-component/RockImage.1.0.0.json)
 * Link to &rarr; [Example Record RockImage.1.0.0.json](../../Examples/work-product-component/RockImage.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

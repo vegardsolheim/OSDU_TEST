@@ -12,7 +12,7 @@ Possible risk potentially encountered during the run of a drilling program or a 
 * Link to &rarr; Proposal workbook [Risk.1.0.0.xlsx](../../Proposals/master-data/Risk.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema Risk.1.0.0.json](../../Authoring/master-data/Risk.1.0.0.json)
 * Link to &rarr; [Generated Schema Risk.1.0.0.json](../../Generated/master-data/Risk.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource Risk.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//master-data/Risk.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource Risk.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/master-data/Risk.1.0.0.json)
 * Link to &rarr; [Example Record Risk.1.0.0.json](../../Examples/master-data/Risk.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 * Link to worked examples in context &rarr; [Topic: Well Planning Worked Examples](../../Examples/WorkedExamples/WellPlanning/README.md)
 

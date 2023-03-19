@@ -13,7 +13,7 @@ Workflow status for the state of the Activity, e.g., Planned, InProgress, Comple
 * Link to &rarr; Proposal workbook [schema-ActivityStatus.1.0.0.xlsx](../../Proposals/reference-data/schema-ActivityStatus.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema ActivityStatus.1.0.0.json](../../Authoring/reference-data/ActivityStatus.1.0.0.json)
 * Link to &rarr; [Generated Schema ActivityStatus.1.0.0.json](../../Generated/reference-data/ActivityStatus.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource ActivityStatus.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//reference-data/ActivityStatus.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource ActivityStatus.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/ActivityStatus.1.0.0.json)
 * Link to &rarr; [Example Record ActivityStatus.1.0.0.json](../../Examples/reference-data/ActivityStatus.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 * Link to worked examples in context &rarr; [Topic: Worked Examples, Activity](../../Examples/WorkedExamples/Activity/README.md)
 * Link to worked examples in context &rarr; [Topic: Seismic Well Tie](../../Examples/WorkedExamples/SeismicWellTie/README.md)

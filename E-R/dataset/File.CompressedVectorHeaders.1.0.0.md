@@ -12,7 +12,7 @@ A File type carrying compression and vector header mapping information.
 * Link to &rarr; Proposal workbook [File.CompressedVectorHeaders.1.0.0.xlsx](../../Proposals/dataset/File.CompressedVectorHeaders.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema File.CompressedVectorHeaders.1.0.0.json](../../Authoring/dataset/File.CompressedVectorHeaders.1.0.0.json)
 * Link to &rarr; [Generated Schema File.CompressedVectorHeaders.1.0.0.json](../../Generated/dataset/File.CompressedVectorHeaders.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource File.CompressedVectorHeaders.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//dataset/File.CompressedVectorHeaders.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource File.CompressedVectorHeaders.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/dataset/File.CompressedVectorHeaders.1.0.0.json)
 * Link to &rarr; [Example Record File.CompressedVectorHeaders.1.0.0.json](../../Examples/dataset/File.CompressedVectorHeaders.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

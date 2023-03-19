@@ -12,7 +12,7 @@ An image file in Portable Network Graphics (PNG) format, https://en.wikipedia.or
 * Link to &rarr; Proposal workbook [File.Image.PNG.1.0.0.xlsx](../../Proposals/dataset/File.Image.PNG.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema File.Image.PNG.1.0.0.json](../../Authoring/dataset/File.Image.PNG.1.0.0.json)
 * Link to &rarr; [Generated Schema File.Image.PNG.1.0.0.json](../../Generated/dataset/File.Image.PNG.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource File.Image.PNG.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//dataset/File.Image.PNG.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource File.Image.PNG.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/dataset/File.Image.PNG.1.0.0.json)
 * Link to &rarr; [Example Record File.Image.PNG.1.0.0.json](../../Examples/dataset/File.Image.PNG.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 * Link to worked examples in context &rarr; [Topic: Geo-Referenced Images](../../Examples/WorkedExamples/GeoReferencedImage/README.md)
 

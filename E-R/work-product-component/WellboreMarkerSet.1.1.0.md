@@ -16,7 +16,7 @@ Wellbore Markers identify the depth in a wellbore, measured below a reference el
 * Link to &rarr; Proposal workbook [WellboreMarkerSet.1.1.0.xlsx](../../Proposals/work-product-component/WellboreMarkerSet.1.1.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema WellboreMarkerSet.1.1.0.json](../../Authoring/work-product-component/WellboreMarkerSet.1.1.0.json)
 * Link to &rarr; [Generated Schema WellboreMarkerSet.1.1.0.json](../../Generated/work-product-component/WellboreMarkerSet.1.1.0.json)
-* Link to &rarr; [Community Schema Registration Resource WellboreMarkerSet.1.1.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//work-product-component/WellboreMarkerSet.1.1.0.json)
+* Link to &rarr; [Community Schema Registration Resource WellboreMarkerSet.1.1.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/work-product-component/WellboreMarkerSet.1.1.0.json)
 * Link to &rarr; [Example Record WellboreMarkerSet.1.1.0.json](../../Examples/work-product-component/WellboreMarkerSet.1.1.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

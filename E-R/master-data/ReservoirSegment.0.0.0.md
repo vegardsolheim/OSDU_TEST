@@ -12,7 +12,7 @@ Preliminary placeholder for the ReservoirSegment schema.
 * Link to &rarr; Proposal workbook [ReservoirSegment.0.0.0.xlsx](../../Proposals/master-data/ReservoirSegment.0.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema ReservoirSegment.0.0.0.json](../../Authoring/master-data/ReservoirSegment.0.0.0.json)
 * Link to &rarr; [Generated Schema ReservoirSegment.0.0.0.json](../../Generated/master-data/ReservoirSegment.0.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource ReservoirSegment.0.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//master-data/ReservoirSegment.0.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource ReservoirSegment.0.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/master-data/ReservoirSegment.0.0.0.json)
 * Link to &rarr; [Example Record ReservoirSegment.0.0.0.json](../../Examples/master-data/ReservoirSegment.0.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 * Link to worked examples in context &rarr; [Topic: Well Completion Life Cycle](../../Examples/WorkedExamples/WellCompletions/README.md)
 

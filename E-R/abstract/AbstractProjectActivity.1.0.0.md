@@ -13,7 +13,7 @@ The activity abstraction for projects and surveys (master-data).
 * Link to &rarr; Proposal workbook [AbstractProjectActivity.1.0.0.xlsx](../../Proposals/abstract/AbstractProjectActivity.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractProjectActivity.1.0.0.json](../../Authoring/abstract/AbstractProjectActivity.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractProjectActivity.1.0.0.json](../../Generated/abstract/AbstractProjectActivity.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource AbstractProjectActivity.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//abstract/AbstractProjectActivity.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource AbstractProjectActivity.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/abstract/AbstractProjectActivity.1.0.0.json)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

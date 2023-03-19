@@ -12,7 +12,7 @@ A kind of potential trap that must be evaluated by drilling to determine whether
 * Reference value type, governance model: LOCAL
 * Link to &rarr; [Authoring Schema ProspectType.1.0.0.json](../../Authoring/reference-data/ProspectType.1.0.0.json)
 * Link to &rarr; [Generated Schema ProspectType.1.0.0.json](../../Generated/reference-data/ProspectType.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource ProspectType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//reference-data/ProspectType.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource ProspectType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/ProspectType.1.0.0.json)
 * Link to &rarr; [Example Record ProspectType.1.0.0.json](../../Examples/reference-data/ProspectType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

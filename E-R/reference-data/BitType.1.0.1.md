@@ -15,7 +15,7 @@ The general type of drilling bit used to create a wellbore interval.
 * Link to &rarr; Proposal workbook [schema-BitType.1.0.1.xlsx](../../Proposals/reference-data/schema-BitType.1.0.1.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema BitType.1.0.1.json](../../Authoring/reference-data/BitType.1.0.1.json)
 * Link to &rarr; [Generated Schema BitType.1.0.1.json](../../Generated/reference-data/BitType.1.0.1.json)
-* Link to &rarr; [Community Schema Registration Resource BitType.1.0.1.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//reference-data/BitType.1.0.1.json)
+* Link to &rarr; [Community Schema Registration Resource BitType.1.0.1.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/BitType.1.0.1.json)
 * Link to &rarr; [Example Record BitType.1.0.1.json](../../Examples/reference-data/BitType.1.0.1.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

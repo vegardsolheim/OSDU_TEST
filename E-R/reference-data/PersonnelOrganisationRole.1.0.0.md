@@ -13,7 +13,7 @@ Type of Organisational Role that a person can perform
 * Link to &rarr; Proposal workbook [schema-PersonnelOrganisationRole.1.0.0.xlsx](../../Proposals/reference-data/schema-PersonnelOrganisationRole.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema PersonnelOrganisationRole.1.0.0.json](../../Authoring/reference-data/PersonnelOrganisationRole.1.0.0.json)
 * Link to &rarr; [Generated Schema PersonnelOrganisationRole.1.0.0.json](../../Generated/reference-data/PersonnelOrganisationRole.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource PersonnelOrganisationRole.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//reference-data/PersonnelOrganisationRole.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource PersonnelOrganisationRole.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/PersonnelOrganisationRole.1.0.0.json)
 * Link to &rarr; [Example Record PersonnelOrganisationRole.1.0.0.json](../../Examples/reference-data/PersonnelOrganisationRole.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

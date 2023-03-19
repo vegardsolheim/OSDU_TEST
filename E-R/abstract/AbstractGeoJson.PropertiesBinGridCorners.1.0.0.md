@@ -11,7 +11,7 @@ A compact BinGrid corner point annotation, which is used to validate orthogonali
 * Link to &rarr; Proposal workbook [AbstractGeoJson.PropertiesBinGridCorners.1.0.0.xlsx](../../Proposals/abstract/AbstractGeoJson.PropertiesBinGridCorners.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractGeoJson.PropertiesBinGridCorners.1.0.0.json](../../Authoring/abstract/AbstractGeoJson.PropertiesBinGridCorners.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractGeoJson.PropertiesBinGridCorners.1.0.0.json](../../Generated/abstract/AbstractGeoJson.PropertiesBinGridCorners.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource AbstractGeoJson.PropertiesBinGridCorners.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//abstract/AbstractGeoJson.PropertiesBinGridCorners.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource AbstractGeoJson.PropertiesBinGridCorners.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/abstract/AbstractGeoJson.PropertiesBinGridCorners.1.0.0.json)
 * Link to worked examples in context &rarr; [Topic: GeoJSON `properties` Schema Fragments](../../Examples/WorkedExamples/GeoJSON-properties/README.md)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
