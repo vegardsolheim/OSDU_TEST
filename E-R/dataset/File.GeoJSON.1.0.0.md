@@ -12,7 +12,7 @@ GeoJSON is an open standard format designed for representing simple geographical
 * Link to &rarr; Proposal workbook [File.GeoJSON.1.0.0.xlsx](../../Proposals/dataset/File.GeoJSON.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema File.GeoJSON.1.0.0.json](../../Authoring/dataset/File.GeoJSON.1.0.0.json)
 * Link to &rarr; [Generated Schema File.GeoJSON.1.0.0.json](../../Generated/dataset/File.GeoJSON.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource File.GeoJSON.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//dataset/File.GeoJSON.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource File.GeoJSON.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/dataset/File.GeoJSON.1.0.0.json)
 * Link to &rarr; [Example Record File.GeoJSON.1.0.0.json](../../Examples/dataset/File.GeoJSON.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 * Link to worked examples in context &rarr; [Topic: Generic Geometries](../../Examples/WorkedExamples/GenericGeometries/README.md)
 * Link to worked examples in context &rarr; [Topic: Trajectory Usage](../../Examples/WorkedExamples/WellboreTrajectory/README.md)

@@ -13,7 +13,7 @@ A namespace for a group of catalog records. This is used in conjunction with ext
 * Link to &rarr; Proposal workbook [schema-ExternalCatalogNamespace.1.0.0.xlsx](../../Proposals/reference-data/schema-ExternalCatalogNamespace.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema ExternalCatalogNamespace.1.0.0.json](../../Authoring/reference-data/ExternalCatalogNamespace.1.0.0.json)
 * Link to &rarr; [Generated Schema ExternalCatalogNamespace.1.0.0.json](../../Generated/reference-data/ExternalCatalogNamespace.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource ExternalCatalogNamespace.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//reference-data/ExternalCatalogNamespace.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource ExternalCatalogNamespace.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/ExternalCatalogNamespace.1.0.0.json)
 * Link to &rarr; [Example Record ExternalCatalogNamespace.1.0.0.json](../../Examples/reference-data/ExternalCatalogNamespace.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 * Link to worked examples in context &rarr; [Topic: UnitOfMeasure Look-Up/Association](../../Examples/WorkedExamples/UnitOfMeasureLookUp/README.md)
 

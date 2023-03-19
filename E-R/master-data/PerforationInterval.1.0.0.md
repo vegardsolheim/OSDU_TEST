@@ -12,7 +12,7 @@ A Perforation Interval is associated to a Perforation Job. An interval is the To
 * Link to &rarr; Proposal workbook [PerforationInterval.1.0.0.xlsx](../../Proposals/master-data/PerforationInterval.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema PerforationInterval.1.0.0.json](../../Authoring/master-data/PerforationInterval.1.0.0.json)
 * Link to &rarr; [Generated Schema PerforationInterval.1.0.0.json](../../Generated/master-data/PerforationInterval.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource PerforationInterval.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//master-data/PerforationInterval.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource PerforationInterval.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/master-data/PerforationInterval.1.0.0.json)
 * Link to &rarr; [Example Record PerforationInterval.1.0.0.json](../../Examples/master-data/PerforationInterval.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 * Link to worked examples in context &rarr; [Topic: Well Completion Life Cycle](../../Examples/WorkedExamples/WellCompletions/README.md)
 

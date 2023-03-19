@@ -10,7 +10,7 @@ A geographic context to an entity. It can be either a reference to a GeoPolitica
 * Schema status: PUBLISHED
 * Link to &rarr; [Authoring Schema AbstractGeoContext.1.0.0.json](../../Authoring/abstract/AbstractGeoContext.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractGeoContext.1.0.0.json](../../Generated/abstract/AbstractGeoContext.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource AbstractGeoContext.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//abstract/AbstractGeoContext.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource AbstractGeoContext.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/abstract/AbstractGeoContext.1.0.0.json)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

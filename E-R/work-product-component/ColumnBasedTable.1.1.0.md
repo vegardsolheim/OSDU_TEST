@@ -13,7 +13,7 @@ A ColumnBasedTable is a set of columns, which have equal length (data.ColumnSize
 * Link to &rarr; Proposal workbook [ColumnBasedTable.1.1.0.xlsx](../../Proposals/work-product-component/ColumnBasedTable.1.1.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema ColumnBasedTable.1.1.0.json](../../Authoring/work-product-component/ColumnBasedTable.1.1.0.json)
 * Link to &rarr; [Generated Schema ColumnBasedTable.1.1.0.json](../../Generated/work-product-component/ColumnBasedTable.1.1.0.json)
-* Link to &rarr; [Community Schema Registration Resource ColumnBasedTable.1.1.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//work-product-component/ColumnBasedTable.1.1.0.json)
+* Link to &rarr; [Community Schema Registration Resource ColumnBasedTable.1.1.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/work-product-component/ColumnBasedTable.1.1.0.json)
 * Link to &rarr; [Example Record ColumnBasedTable.1.1.0.json](../../Examples/work-product-component/ColumnBasedTable.1.1.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

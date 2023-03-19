@@ -13,7 +13,7 @@ Describes the status of the action such as In progress, done, cancelled…
 * Link to &rarr; Proposal workbook [schema-RiskResponseStatus.1.0.0.xlsx](../../Proposals/reference-data/schema-RiskResponseStatus.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema RiskResponseStatus.1.0.0.json](../../Authoring/reference-data/RiskResponseStatus.1.0.0.json)
 * Link to &rarr; [Generated Schema RiskResponseStatus.1.0.0.json](../../Generated/reference-data/RiskResponseStatus.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource RiskResponseStatus.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//reference-data/RiskResponseStatus.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource RiskResponseStatus.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/RiskResponseStatus.1.0.0.json)
 * Link to &rarr; [Example Record RiskResponseStatus.1.0.0.json](../../Examples/reference-data/RiskResponseStatus.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

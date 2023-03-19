@@ -14,7 +14,7 @@ Describes the non-contextual content of an OSDU Survey Program object.
 * Link to &rarr; Proposal workbook [SurveyProgram.1.0.0.xlsx](../../Proposals/master-data/SurveyProgram.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema SurveyProgram.1.0.0.json](../../Authoring/master-data/SurveyProgram.1.0.0.json)
 * Link to &rarr; [Generated Schema SurveyProgram.1.0.0.json](../../Generated/master-data/SurveyProgram.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource SurveyProgram.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//master-data/SurveyProgram.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource SurveyProgram.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/master-data/SurveyProgram.1.0.0.json)
 * Link to &rarr; [Example Record SurveyProgram.1.0.0.json](../../Examples/master-data/SurveyProgram.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

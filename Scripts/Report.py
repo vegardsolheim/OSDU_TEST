@@ -727,7 +727,8 @@ class Report(object):
         Report.__report_proposal(path, md_path, lines)
         lines.append(f'* Link to &rarr; [Authoring Schema {entity_file}{Constants.JSON_EXTENSION}]({authoring})')
         lines.append(f'* Link to &rarr; [Generated Schema {entity_file}{Constants.JSON_EXTENSION}]({generated})')
-        community_resource = f'{Constants.COMMUNITY_RESOURCES}{generated.replace("../../Generated", "")}'
+        community_resource = generated.replace('../../Generated/', Constants.COMMUNITY_RESOURCES_RELATIVE) \
+            if Report.COMMUNITY_LINK else f'{Constants.COMMUNITY_RESOURCES}{generated.replace("../../Generated/", "")}'
         lines.append(f'* Link to &rarr; [Community Schema Registration Resource '
                      f'{entity_file}{Constants.JSON_EXTENSION}]({community_resource})')
 

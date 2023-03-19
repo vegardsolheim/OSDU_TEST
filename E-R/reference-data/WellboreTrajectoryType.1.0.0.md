@@ -14,7 +14,7 @@ Profile Type [Well Profile Type, Wellbore Trajectory Type] is the general geomet
 * Link to &rarr; Proposal workbook [schema-WellboreTrajectoryType.1.0.0.xlsx](../../Proposals/reference-data/schema-WellboreTrajectoryType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema WellboreTrajectoryType.1.0.0.json](../../Authoring/reference-data/WellboreTrajectoryType.1.0.0.json)
 * Link to &rarr; [Generated Schema WellboreTrajectoryType.1.0.0.json](../../Generated/reference-data/WellboreTrajectoryType.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource WellboreTrajectoryType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//reference-data/WellboreTrajectoryType.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource WellboreTrajectoryType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/WellboreTrajectoryType.1.0.0.json)
 * Link to &rarr; [Example Record WellboreTrajectoryType.1.0.0.json](../../Examples/reference-data/WellboreTrajectoryType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

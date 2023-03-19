@@ -14,7 +14,7 @@ Play Type [Well Play Type] is the focus or area conducive to hydrocarbon discove
 * Link to &rarr; Proposal workbook [schema-PlayType.1.0.0.xlsx](../../Proposals/reference-data/schema-PlayType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema PlayType.1.0.0.json](../../Authoring/reference-data/PlayType.1.0.0.json)
 * Link to &rarr; [Generated Schema PlayType.1.0.0.json](../../Generated/reference-data/PlayType.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource PlayType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//reference-data/PlayType.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource PlayType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/PlayType.1.0.0.json)
 * Link to &rarr; [Example Record PlayType.1.0.0.json](../../Examples/reference-data/PlayType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

@@ -12,7 +12,7 @@ Describes a complete sequence to test for the Well Integrity
 * Link to &rarr; Proposal workbook [WellBarrierElementTest.1.0.0.xlsx](../../Proposals/master-data/WellBarrierElementTest.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema WellBarrierElementTest.1.0.0.json](../../Authoring/master-data/WellBarrierElementTest.1.0.0.json)
 * Link to &rarr; [Generated Schema WellBarrierElementTest.1.0.0.json](../../Generated/master-data/WellBarrierElementTest.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource WellBarrierElementTest.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//master-data/WellBarrierElementTest.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource WellBarrierElementTest.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/master-data/WellBarrierElementTest.1.0.0.json)
 * Link to &rarr; [Example Record WellBarrierElementTest.1.0.0.json](../../Examples/master-data/WellBarrierElementTest.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

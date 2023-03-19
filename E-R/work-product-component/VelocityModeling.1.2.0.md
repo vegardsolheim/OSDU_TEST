@@ -14,7 +14,7 @@ An earth model describing seismic velocities.
 * Link to &rarr; Proposal workbook [VelocityModeling.1.2.0.xlsx](../../Proposals/work-product-component/VelocityModeling.1.2.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema VelocityModeling.1.2.0.json](../../Authoring/work-product-component/VelocityModeling.1.2.0.json)
 * Link to &rarr; [Generated Schema VelocityModeling.1.2.0.json](../../Generated/work-product-component/VelocityModeling.1.2.0.json)
-* Link to &rarr; [Community Schema Registration Resource VelocityModeling.1.2.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//work-product-component/VelocityModeling.1.2.0.json)
+* Link to &rarr; [Community Schema Registration Resource VelocityModeling.1.2.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/work-product-component/VelocityModeling.1.2.0.json)
 * Link to &rarr; [Example Record VelocityModeling.1.2.0.json](../../Examples/work-product-component/VelocityModeling.1.2.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 * Link to worked examples in context &rarr; [Topic: Summary of Geomatics in OSDU Schemas](../../Examples/WorkedExamples/Geomatics/README.md)
 

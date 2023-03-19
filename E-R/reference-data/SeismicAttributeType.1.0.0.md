@@ -12,7 +12,7 @@ Describes the meaning of the seismic sample measurements such as amplitude, phas
 * Reference value type, governance model: LOCAL
 * Link to &rarr; [Authoring Schema SeismicAttributeType.1.0.0.json](../../Authoring/reference-data/SeismicAttributeType.1.0.0.json)
 * Link to &rarr; [Generated Schema SeismicAttributeType.1.0.0.json](../../Generated/reference-data/SeismicAttributeType.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource SeismicAttributeType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//reference-data/SeismicAttributeType.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource SeismicAttributeType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/SeismicAttributeType.1.0.0.json)
 * Link to &rarr; [Example Record SeismicAttributeType.1.0.0.json](../../Examples/reference-data/SeismicAttributeType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

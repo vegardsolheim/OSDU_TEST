@@ -12,7 +12,7 @@ Used to describe the type of parameters.
 * Reference value type, governance model: OPEN
 * Link to &rarr; [Authoring Schema ParameterType.1.0.0.json](../../Authoring/reference-data/ParameterType.1.0.0.json)
 * Link to &rarr; [Generated Schema ParameterType.1.0.0.json](../../Generated/reference-data/ParameterType.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource ParameterType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//reference-data/ParameterType.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource ParameterType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/ParameterType.1.0.0.json)
 * Link to &rarr; [Example Record ParameterType.1.0.0.json](../../Examples/reference-data/ParameterType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
