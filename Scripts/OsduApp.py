@@ -275,7 +275,7 @@ class ProposalSelector(wx.Dialog):
 
 class OsduApp(wx.Frame):
     ARGUMENTS = None
-
+    __ENABLE_BRANCH_REPORT = False
     def __init__(self):
         self.__start_date = datetime.datetime.now(datetime.timezone.utc)
         self.action_to_checkbox = {}
@@ -480,12 +480,13 @@ class OsduApp(wx.Frame):
         self.__populate_widget_function_lookup(m_widget, self.__bootstrap,
                                                f'Function "{label}"\n{c_hlp}')
         menu_bar.Append(functions_menu, "&Functions")
-        functions_menu.AppendSeparator()
-        label = 'Create Remote Branch Report'
-        c_hlp = 'Create Remote Branch Report to identify stale branches.'
-        m_widget = functions_menu.Append(wx.ID_ANY, label, c_hlp)
-        self.__populate_widget_function_lookup(m_widget, self.__branch_report,
-                                               f'Function "{label}"\n{c_hlp}')
+        if self.__ENABLE_BRANCH_REPORT:
+            functions_menu.AppendSeparator()
+            label = 'Create Remote Branch Report'
+            c_hlp = 'Create Remote Branch Report to identify stale branches.'
+            m_widget = functions_menu.Append(wx.ID_ANY, label, c_hlp)
+            self.__populate_widget_function_lookup(m_widget, self.__branch_report,
+                                                   f'Function "{label}"\n{c_hlp}')
 
     def __setup_proposal_options(self, menu_bar):
         options = wx.Menu()
