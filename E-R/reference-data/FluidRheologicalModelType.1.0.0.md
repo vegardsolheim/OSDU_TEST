@@ -10,10 +10,12 @@ Mathematical model used in cement calculations
 * Schema status: PUBLISHED
 * Governance Authorities: osdu
 * Reference value type, governance model: FIXED
+* **Superseded by** &rarr; [`osdu:wks:reference-data--FluidRheologicalModelType:1.0.1`](FluidRheologicalModelType.1.0.1.md)
+* **Migration Guide (M17)** [`osdu:wks:reference-data--FluidRheologicalModelType:1.0.0` &rarr; `osdu:wks:reference-data--FluidRheologicalModelType:1.0.1`](../../Guides/MigrationGuides/M17/FluidRheologicalModelType.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-FluidRheologicalModelType.1.0.0.xlsx](../../Proposals/reference-data/schema-FluidRheologicalModelType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema FluidRheologicalModelType.1.0.0.json](../../Authoring/reference-data/FluidRheologicalModelType.1.0.0.json)
 * Link to &rarr; [Generated Schema FluidRheologicalModelType.1.0.0.json](../../Generated/reference-data/FluidRheologicalModelType.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource FluidRheologicalModelType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//reference-data/FluidRheologicalModelType.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource FluidRheologicalModelType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/FluidRheologicalModelType.1.0.0.json)
 * Link to &rarr; [Example Record FluidRheologicalModelType.1.0.0.json](../../Examples/reference-data/FluidRheologicalModelType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -126,19 +128,20 @@ Mathematical model used in cement calculations
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for FluidRheologicalModelType.1.0.0
+# Reference Values for FluidRheologicalModelType.1.0.1
 
+* **Note:** The example records refer to a newer schema version FluidRheologicalModelType.1.0.1.
 * Status: Published
-* Governance: FIXED
+* Governance: OPEN
 * The table below shows all 4 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [FluidRheologicalModelType](../../ReferenceValues/Manifests/reference-data/FIXED/FluidRheologicalModelType.1.0.0.json).
+* Link to the full reference value manifest for &rarr; [FluidRheologicalModelType](../../ReferenceValues/Manifests/reference-data/OPEN/FluidRheologicalModelType.1.0.1.json).
 
-|`id` with prefix `namespace:reference-data--FluidRheologicalModelType:`|Code|Name|Alias|Description|AttributionAuthority|ID|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|Bingham|Bingham|Bingham|-|Bingham|OSDU|Bingham|Workbook Published/FluidRheologicalModelType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Herschel%20Buckley|Herschel Buckley|Herschel Buckley|-|Herschel Buckley|OSDU|Herschel%20Buckley|Workbook Published/FluidRheologicalModelType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Newtonian|Newtonian|Newtonian|-|Newtonian|OSDU|Newtonian|Workbook Published/FluidRheologicalModelType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Power%20Law|Power Law|Power Law|-|Power Law|OSDU|Power%20Law|Workbook Published/FluidRheologicalModelType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|`id` with prefix `namespace:reference-data--FluidRheologicalModelType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|Bingham|Bingham|Bingham|-|Bingham|OSDU|Workbook ReferenceValues/Published/FluidRheologicalModelType.1.0.1.xlsx; commit SHA 09ebadc9.|2023-03-08T16:54:27+00:00|
+|Herschel%20Buckley|Herschel Buckley|Herschel Buckley|-|Herschel Buckley|OSDU|Workbook ReferenceValues/Published/FluidRheologicalModelType.1.0.1.xlsx; commit SHA 09ebadc9.|2023-03-08T16:54:27+00:00|
+|Newtonian|Newtonian|Newtonian|-|Newtonian|OSDU|Workbook ReferenceValues/Published/FluidRheologicalModelType.1.0.1.xlsx; commit SHA 09ebadc9.|2023-03-08T16:54:27+00:00|
+|Power%20Law|Power Law|Power Law|-|Power Law|OSDU|Workbook ReferenceValues/Published/FluidRheologicalModelType.1.0.1.xlsx; commit SHA 09ebadc9.|2023-03-08T16:54:27+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -149,12 +152,14 @@ Mathematical model used in cement calculations
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
-| Referred to by | [DenormalizationAndCounterConfiguration.1.0.0](DenormalizationAndCounterConfiguration.1.0.0.md) | Configurations[].PrioritizedIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
 | Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
+| Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PlannedCementJob.1.0.0](../master-data/PlannedCementJob.1.0.0.md) | CementStages[].CementingFluid.FluidRheologicalModelID | many (as array) |  |
 | Referred to by | [PlannedCementJob.1.1.0](../master-data/PlannedCementJob.1.1.0.md) | CementStages[].CementingFluid.FluidRheologicalModelID | many (as array) |  |
 

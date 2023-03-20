@@ -10,19 +10,19 @@ quality rules for the data for performing different quality checks.
 OSDU has defined a number of schemas for the creation of Business rule(s) and rule-set(s) as required, and the generated
 work-product-component indicating the overall quality of the data for the evaluated OSDU data type record.
 
-- [`work-product-component--DataQuality:1.1.0`](../../../E-R/work-product-component/DataQuality.1.1.0.md) is used to
+- [work-product-component--DataQuality](../../../E-R/work-product-component/DataQuality.1.2.0.md) is used to
   store the results from a run of Data Quality Metric Evaluation engine. It captures summary information, such as which
   Business rule-set(s) and rule(s) have been used, when this was run and by whom. It also captures the evaluated quality
   metrics for the evaluated OSDU data type record.
-    - [`AbstractBusinessRules:1.0.0`](../../../E-R/abstract/AbstractBusinessRule.1.0.0.md) schema fragment defines the
+    - [AbstractBusinessRules](../../../E-R/abstract/AbstractBusinessRule.1.0.0.md) schema fragment defines the
       Business Rule, which is a collection of one or more data quality rule-sets with their run status, as well as a
       collection of individual data quality rules with their run status.
-    - [`AbstractQualityMetric:1.1.0`](../../../E-R/abstract/AbstractQualityMetric.1.1.0.md) schema fragment contains the
+    - [AbstractQualityMetric](../../../E-R/abstract/AbstractQualityMetric.1.1.0.md) schema fragment contains the
       properties for data profiling and data metrics of OSDU data types.
-- [`reference-data--QualityDataRule:1.1.0`](../../../E-R/reference-data/QualityDataRule.1.1.0.md) is used to create data
+- [reference-data--QualityDataRule](../../../E-R/reference-data/QualityDataRule.1.1.0.md) is used to create data
   quality rule(s), and the output of rule(s) execution is stored
-  in [work-product-component--DataQuality](../../../E-R/work-product-component/DataQuality.1.1.0.md).
-- [`reference-data--QualityDataRuleSet:2.0.0`](../../../E-R/reference-data/QualityDataRuleSet.2.0.0.md) is used as a
+  in [work-product-component--DataQuality](../../../E-R/work-product-component/DataQuality.1.2.0.md).
+- [reference-data--QualityDataRuleSet](../../../E-R/reference-data/QualityDataRuleSet.2.0.0.md) is used as a
   collection of multiple data quality rules.
 
 The entity relationships are shown in the diagram below:
@@ -30,7 +30,7 @@ The entity relationships are shown in the diagram below:
 ![Entity Relationships](EntityRelationships/OSDU_DataQuality_Entities.png)
 
 The different data elements
-of [`work-product-component--DataQuality:1.1.0`](../../../E-R/work-product-component/DataQuality.1.1.0.md) have
+of [work-product-component--DataQuality](../../../E-R/work-product-component/DataQuality.1.2.0.md) have
 undergone revision. This document outlines the specific revision in the different schemas and relationship
 to `work-product-component--DataQuality`. This document also provides example of how multiple Business rules can be
 created for a specific OSDU data type, and how the data quality metric score is stored in
@@ -40,15 +40,15 @@ created for a specific OSDU data type, and how the data quality metric score is 
 
 The purpose of the new changes were:
 
-### 1. Update in [`AbstractQualityMetric:1.1.0`](../../../E-R/abstract/AbstractQualityMetric.1.1.0.md) &rarr; `data.QualityMetric.MetadataScore`
+### 1. Update in [AbstractQualityMetric](../../../E-R/abstract/AbstractQualityMetric.1.1.0.md) &rarr; `data.QualityMetric.MetadataScore`
 
 `data.QualityMetric.MetadataScore` property is introduced
-in [`AbstractQualityMetric:1.1.0`](../../../E-R/abstract/AbstractQualityMetric.1.1.0.md) to allow storing of the score
+in [AbstractQualityMetric](../../../E-R/abstract/AbstractQualityMetric.1.1.0.md) to allow storing of the score
 in % for the evaluated record.
 
 `data.QualityMetric`
-in [`work-product-component--DataQuality:1.1.0`](../../../E-R/work-product-component/DataQuality.1.1.0.md) refers
-to [`AbstractQualityMetric.1.1.0`](../../../E-R/abstract/AbstractQualityMetric.1.1.0.md).
+in [work-product-component--DataQuality](../../../E-R/work-product-component/DataQuality.1.2.0.md) refers
+to [AbstractQualityMetric](../../../E-R/abstract/AbstractQualityMetric.1.1.0.md).
 
 ## Changes compared to `reference-data--QualityDataRule:1.0.0`
 
@@ -57,7 +57,7 @@ The purpose of the new changes were:
 ### 1. DataRuleDimensionTypes
 
 `data.DataRuleDimensionTypeID` property is introduced
-in [`reference-data--QualityDataRule:1.1.0`](../../../E-R/reference-data/QualityDataRule.1.1.0.md).
+in [reference-data--QualityDataRule](../../../E-R/reference-data/QualityDataRule.1.1.0.md).
 
 In the Data Quality Management space, there are widely known data quality dimensions, which are important to be able to
 assess the specific aspects of the data and clearly distinguish different rule purposes, such as:
@@ -69,7 +69,7 @@ assess the specific aspects of the data and clearly distinguish different rule p
 - Consistency
 
 <ins>Note</ins>:
-OSDU [`reference-data--DataRuleDimensionType:1.0.0`](../../../E-R/reference-data/DataRuleDimensionType.1.0.0.md)
+OSDU [reference-data--DataRuleDimensionType](../../../E-R/reference-data/DataRuleDimensionType.1.0.0.md)
 with its Governance Model defined as **Open** adopts the published reference values list from
 PPDM [Quality_Data_Rule_Set_PPDM_20220328](https://og.enterprise.slack.com/files/U027UFFRUUA/F038SGPGDRU/quality_data_rule_set_ppdm_20220328.xlsx), which list follows Quality dimensions defined in ISO/IEC 25012.
 
@@ -79,14 +79,14 @@ The purpose of the new changes were:
 
 ### 1. AbstractReferenceType
 
-[`AbstractReferenceType:1.0.0`](../../../E-R/abstract/AbstractReferenceType.1.0.0.md), which was missing in
+[AbstractReferenceType](../../../E-R/abstract/AbstractReferenceType.1.0.0.md), which was missing in
 previous `reference-data--QualityDataRuleSet:1.0.0`, is now included
-in [`reference-data--QualityDataRuleSet:2.0.0`](../../../E-R/reference-data/QualityDataRuleSet.2.0.0.md).
+in [reference-data--QualityDataRuleSet](../../../E-R/reference-data/QualityDataRuleSet.2.0.0.md).
 
 ### 2. EvaluatedKind
 
 `data.EvaluatedKind` property is introduced
-in [`reference-data--QualityDataRuleSet:2.0.0`](../../../E-R/reference-data/QualityDataRuleSet.2.0.0.md) to be able to
+in [reference-data--QualityDataRuleSet](../../../E-R/reference-data/QualityDataRuleSet.2.0.0.md) to be able to
 know which OSDU data type this rule-set applies to.
 
 <ins>A few important notes</ins>:
@@ -383,7 +383,7 @@ The above 4 different data quality dimension rules can then be added into a rule
 ```json
 {
   "data": {
-    "Name": "Ruleset for osdu:wks:master-data--Wellbore:1.0.0",
+    "Name": "Ruleset for osdu:wks:master-data--Wellbore:1.3.0",
     "DataRules": [
       {
         "DataRuleID": "namespace:reference-data--QualityDataRule:CompletenessRule1:",
@@ -509,7 +509,7 @@ us create **2 new** data quality dimension rules and add them in **a new** rule-
 ```json
 {
   "data": {
-    "Name": "NEW Ruleset for osdu:wks:master-data--Wellbore:1.0.0",
+    "Name": "NEW Ruleset for osdu:wks:master-data--Wellbore:1.3.0",
     "DataRules": [
       {
         "DataRuleID": "namespace:reference-data--QualityDataRule:CompletenessRule3:",
@@ -542,7 +542,7 @@ single `work-product-component--DataQuality` record is generated. It contains th
 executed from the 2 rule-sets and the overall quality score for the record as per those rules. In the example
 of `master-data--Wellbore` 8816 evaluated OSDU data type record, let us say that all three **Completeness**
 QualityDataRules and **Validity** QualityDataRule # 1 will pass. **Validity** QualityDataRule # 2 will fail as
-VerticalMeasurement in the record is greater than 2000m. Also, if the Well identifier is not unique, then the 
+VerticalMeasurement in the record is greater than 2000m. Also, if the Well identifier is not unique, then the
 **Uniqueness** QualityDataRule # 1 will fail. Since 4 rules out of 6 are passing,
 therefore `data.QualityMetric.MetadataScore` will be 66.67%.
 

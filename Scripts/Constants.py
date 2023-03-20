@@ -154,6 +154,7 @@ class Constants(object):
     DOLLAR_ID = 'https://schema.osdu.opengroup.org/json/{}/{}.{}.json'
     COMMUNITY_RESOURCES = 'https://community.opengroup.org/osdu/data/data-definitions/-/tree' \
                           '/master/SchemaRegistrationResources/shared-schemas/osdu/'
+    COMMUNITY_RESOURCES_RELATIVE = '../../SchemaRegistrationResources/shared-schemas/osdu/'
     SCHEMA_FILE_NAME = '{}.{}.json'
     JSON_SCHEMA_VERSION = "http://json-schema.org/draft-07/schema#"
     DUMMY_DATA_BLOCK = {TYPE: OBJECT,

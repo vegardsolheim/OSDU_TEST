@@ -11,7 +11,7 @@ Common properties for entities describing an opinion of a volume-based geologic 
 * Link to &rarr; Proposal workbook [AbstractGeologicUnitInterpretation.1.0.0.xlsx](../../Proposals/abstract/AbstractGeologicUnitInterpretation.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractGeologicUnitInterpretation.1.0.0.json](../../Authoring/abstract/AbstractGeologicUnitInterpretation.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractGeologicUnitInterpretation.1.0.0.json](../../Generated/abstract/AbstractGeologicUnitInterpretation.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource AbstractGeologicUnitInterpretation.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//abstract/AbstractGeologicUnitInterpretation.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource AbstractGeologicUnitInterpretation.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/abstract/AbstractGeologicUnitInterpretation.1.0.0.json)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
@@ -61,8 +61,11 @@ Common properties for entities describing an opinion of a volume-based geologic 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Included by | [GeobodyInterpretation.1.0.0](../work-product-component/GeobodyInterpretation.1.0.0.md) | allOf | one |  |
+| Included by | [GeobodyInterpretation.1.1.0](../work-product-component/GeobodyInterpretation.1.1.0.md) | allOf | one |  |
 | Included by | [RockFluidUnitInterpretation.1.0.0](../work-product-component/RockFluidUnitInterpretation.1.0.0.md) | allOf | one |  |
+| Included by | [RockFluidUnitInterpretation.1.1.0](../work-product-component/RockFluidUnitInterpretation.1.1.0.md) | allOf | one |  |
 | Included by | [StratigraphicUnitInterpretation.1.0.0](../work-product-component/StratigraphicUnitInterpretation.1.0.0.md) | allOf | one |  |
+| Included by | [StratigraphicUnitInterpretation.1.1.0](../work-product-component/StratigraphicUnitInterpretation.1.1.0.md) | allOf | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

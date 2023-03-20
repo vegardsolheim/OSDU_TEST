@@ -34,12 +34,16 @@ ConnectedSourceDataJob  →  ActivityStates[].ActivityStatusID
 ConnectedSourceDataJob  →  LastActivityState.ActivityStatusID
 ConnectedSourceRegistryEntry  →  ActivityStates[].ActivityStatusID
 ConnectedSourceRegistryEntry  →  LastActivityState.ActivityStatusID
+SeismicAcquisitionSurvey  →  ActivityStates[].ActivityStatusID
+SeismicAcquisitionSurvey  →  LastActivityState.ActivityStatusID
 WellActivity  →  ActivityStates[].ActivityStatusID
 WellActivity  →  LastActivityState.ActivityStatusID
 }
 abstract "AbstractWPCActivity" <<Abstraction>> {
 Activity  →  ActivityStates[].ActivityStatusID
 Activity  →  LastActivityState.ActivityStatusID
+RockSampleAnalysis  →  ActivityStates[].ActivityStatusID
+RockSampleAnalysis  →  LastActivityState.ActivityStatusID
 }
 }
 "Abstract" -->  "ActivityStatus"

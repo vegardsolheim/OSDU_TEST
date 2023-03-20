@@ -342,7 +342,7 @@ The `meta` array item `kind` is `Unit`.
 
 <summary markdown="span">A record fragment example addressing the length data properties:</summary>
 
-<OsduImportJSON>[SeismicAcquisitionSurvey:1.0.0, Full record](../../Examples/master-data/SeismicAcquisitionSurvey.1.1.0.json#only.meta[0])</OsduImportJSON>
+<OsduImportJSON>[SeismicAcquisitionSurvey, Full record](../../Examples/master-data/SeismicAcquisitionSurvey.1.3.0.json#only.meta[0])</OsduImportJSON>
 
 ```json
 {
@@ -360,11 +360,16 @@ The `meta` array item `kind` is `Unit`.
         "SourceConfigurations[].ShotpointSpacing",
         "SourceConfigurations[].SourceArraySpacing",
         "SourceConfigurations[].SourceArrayDepth",
+        "SourceConfigurations[].SourceArrayMinDepth",
+        "SourceConfigurations[].SourceArrayMaxDepth",
         "ReceiverConfigurations[].CableLength",
         "ReceiverConfigurations[].CableSpacing",
         "ReceiverConfigurations[].CableDepth",
         "ReceiverConfigurations[].ReceiverSpacingInterval",
-        "ReceiverConfigurations[].ReceiverGroupSpacing"
+        "ReceiverConfigurations[].ReceiverGroupSpacing",
+        "ReceiverConfigurations[].WellboreReceiverMinDepth",
+        "ReceiverConfigurations[].WellboreReceiverMaxDepth",
+        "VerticalMeasurement.VerticalMeasurement"
       ]
     }
   ]
@@ -379,9 +384,9 @@ skipping the default “data”;
 
 <details>
 
-<summary markdown="span">Nested <code>data.ReceiverConfigurations</code> in SeismicAcquisitionSurvey:1.1.0 schema fragment for example:</summary>
+<summary markdown="span">Nested <code>data.ReceiverConfigurations</code> in SeismicAcquisitionSurvey schema fragment for example:</summary>
 
-<OsduImportJSON>[SeismicAcquisitionSurvey:1.1.0, Full record](../../Examples/master-data/SeismicAcquisitionSurvey.1.1.0.json#only.data.ReceiverConfigurations[0])</OsduImportJSON>
+<OsduImportJSON>[SeismicAcquisitionSurvey, Full record](../../Examples/master-data/SeismicAcquisitionSurvey.1.3.0.json#only.data.ReceiverConfigurations[0])</OsduImportJSON>
 
 ```json
 {
@@ -397,7 +402,10 @@ skipping the default “data”;
         "ReceiverCount": 2,
         "ReceiverSpacingInterval": 12345.6,
         "ReceiverGroupSpacing": 12345.6,
-        "Remarks": "Example Remarks"
+        "Remarks": "Example Remarks",
+        "WellboreID": "namespace:master-data--Wellbore:SomeUniqueWellboreID:",
+        "WellboreReceiverMinDepth": 12345.6,
+        "WellboreReceiverMaxDepth": 12345.6
       }
     ]
   }

@@ -11,7 +11,7 @@ A schema fragment providing a spatial reference context, i.e. relationship(s) to
 * Link to &rarr; Proposal workbook [AbstractSpatialReference.1.0.0.xlsx](../../Proposals/abstract/AbstractSpatialReference.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractSpatialReference.1.0.0.json](../../Authoring/abstract/AbstractSpatialReference.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractSpatialReference.1.0.0.json](../../Generated/abstract/AbstractSpatialReference.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource AbstractSpatialReference.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//abstract/AbstractSpatialReference.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource AbstractSpatialReference.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/abstract/AbstractSpatialReference.1.0.0.json)
 * Link to worked examples in context &rarr; [Topic: Generic Geometries](../../Examples/WorkedExamples/GenericGeometries/README.md)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

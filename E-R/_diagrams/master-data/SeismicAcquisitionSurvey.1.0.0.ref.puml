@@ -24,23 +24,32 @@ skinparam class {
 }
 package "SeismicAcquisitionSurvey Referenced-by View" <<rectangle>>
 {
-class "<size:16>SeismicAcquisitionSurvey</size>" as SeismicAcquisitionSurvey <<master-data>>
+class "<size:24>SeismicAcquisitionSurvey</size>" as SeismicAcquisitionSurvey <<master-data>>
 left to right direction
 class "SeismicAcquisitionSurvey" <<master-data>>
 package "master-data Entities" as MasterData <<frame>>
 {
+class "SeismicAcquisitionSurvey" <<master-data>> {
+PrecedingTimeLapseSurveyID
+}
 class "SeismicProcessingProject" <<master-data>> {
 SeismicAcquisitionSurveys[]
 }
 }
 package "work-product-component Entities" as WorkProductComponent <<frame>>
 {
+class "SeismicAcquisitionDocuments" <<work-product-component>> {
+PrincipalAcquisitionProjectID
+}
+class "SeismicFieldTraceData" <<work-product-component>> {
+PrincipalAcquisitionProjectID
+}
 class "SeismicTraceData" <<work-product-component>> {
 PrincipalAcquisitionProjectID
 }
 }
-"MasterData" -->  "SeismicAcquisitionSurvey" 
-"WorkProductComponent" -->  "SeismicAcquisitionSurvey" 
+"MasterData" -->  "SeismicAcquisitionSurvey"
+"WorkProductComponent" -->  "SeismicAcquisitionSurvey"
 abstract "AbstractMaster" <<Abstraction>>
 "SeismicAcquisitionSurvey" -right-|>  "AbstractMaster"
 abstract "AbstractProject" <<Abstraction>>

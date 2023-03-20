@@ -90,6 +90,7 @@ GeometricTargetSet  →  Targets[].Geometry.GeometrySections[].Location.Quantita
 GeometricTargetSet  →  Targets[].Location.QuantitativeAccuracyBandID
 Manifest  →  WorkProduct.SpatialArea.QuantitativeAccuracyBandID
 Manifest  →  WorkProduct.SpatialPoint.QuantitativeAccuracyBandID
+SeismicFieldTraceData  →  LiveTraceOutline.QuantitativeAccuracyBandID
 SeismicLineGeometry  →  FirstLocation.QuantitativeAccuracyBandID
 SeismicLineGeometry  →  LastLocation.QuantitativeAccuracyBandID
 SeismicTraceData  →  LiveTraceOutline.QuantitativeAccuracyBandID
@@ -175,10 +176,14 @@ SealedSurfaceFramework  →  SpatialArea.QuantitativeAccuracyBandID
 SealedSurfaceFramework  →  SpatialPoint.QuantitativeAccuracyBandID
 SealedVolumeFramework  →  SpatialArea.QuantitativeAccuracyBandID
 SealedVolumeFramework  →  SpatialPoint.QuantitativeAccuracyBandID
+SeismicAcquisitionDocuments  →  SpatialArea.QuantitativeAccuracyBandID
+SeismicAcquisitionDocuments  →  SpatialPoint.QuantitativeAccuracyBandID
 SeismicBinGrid  →  SpatialArea.QuantitativeAccuracyBandID
 SeismicBinGrid  →  SpatialPoint.QuantitativeAccuracyBandID
 SeismicFault  →  SpatialArea.QuantitativeAccuracyBandID
 SeismicFault  →  SpatialPoint.QuantitativeAccuracyBandID
+SeismicFieldTraceData  →  SpatialArea.QuantitativeAccuracyBandID
+SeismicFieldTraceData  →  SpatialPoint.QuantitativeAccuracyBandID
 SeismicHorizon  →  SpatialArea.QuantitativeAccuracyBandID
 SeismicHorizon  →  SpatialPoint.QuantitativeAccuracyBandID
 SeismicLineGeometry  →  SpatialArea.QuantitativeAccuracyBandID

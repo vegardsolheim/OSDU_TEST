@@ -44,9 +44,9 @@ The launch command is:
 python OsduSchemaComposer.py -app
 ```
 
-When the program is launched the first time, two 'paths' are requested by opening a directory selector:
-1. the location of the local copy of the [reference-values repository](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/tree/master), which is used to fetch the OSDU defined reference values for documentation and examples.
-2. the location of the local copy of the [community mirror repository](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master), which is used to compute the changes against.
+When the program is launched the first time, one 'path' is requested by opening a directory selector:
+* Specify the location of the local copy of the [community mirror repository](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master), 
+  which is used to compute the changes against.
 
 ![OsduSchemaComposer App-Window](_illustrations/OsduSchemaComposer-AppWindow.png)
 
@@ -56,52 +56,110 @@ file `.PairedRepositories.json`). Changing the schema branch will also activate 
 This may fail due to uncommitted changes in either of the branches. This can only be repaired manually by committing sor
 shelving the uncommitted changes.
 
-The next controls are checkboxes regarding the proposal parsing:
+Back to the [TOC](#TOC)
+
+## Controls
+
+The next controls are checkboxes regarding the proposal parsing, example record and reference-value processing:
+
+### 1. Schema Parsing Controls
 
 1. **Re-parse Proposal Workbooks** -
-   1. checked means **_all_** workbooks are parsed for schema generation. This option is generally slow and not required
-      during normal operation.
-   2. unchecked means **_only uncommitted workbooks_** are parsed. If a proposal was committed before the schema
-      generation was started, the checked option will make sure that the committed workbooks is re-parsed.
+    1. checked means **_all_** workbooks are parsed for schema generation. This option is generally slow and not
+       required
+       during normal operation.
+    2. unchecked means **_only uncommitted workbooks_** are parsed. If a proposal was committed before the schema
+       generation was started, the checked option will make sure that the committed workbooks is re-parsed.
 
 2. **Proposal parsing is speculative**
-   1. checked means that proposed properties with status Pending or blank (=unreviewed) are included in the schema
-      definition.
-   2. unchecked means only **_Accepted_** properties are included in the schema definition.
+    1. checked means that proposed properties with status Pending or blank (=unreviewed) are included in the schema
+       definition.
+    2. unchecked means only **_Accepted_** properties are included in the schema definition.
+
+### 2. Example Controls
+
+3. **Validate WorkedExamples**
+    1. If checked, validate all JSON records against the schema kind.
+    2. Report any record properties, which are not declared in the schema.
+4. **Create auto-generated examples**
+    1. If checked create auto-generated example JSON records filling in values with default/dummy values unless examples
+       are specified by the schema.
+    2. Given the `x-osdu-frame-of-reference` settings, populate the `meta[]` block with example unit declarations,
+       usually using the SI base unit.
+    3. Validate the generated records against the schema indicated in the `kind`.
+    4. Report any record properties, which are not declared in the schema.
+
+### 3. Reference Values Controls
+
+5. **Re-parse Reference Value Workbooks**
+    1. If checked, all reference value workbooks are re-parsed, otherwise, only changed workbooks are parsed.
+6. **Run Integrity Tests on Reference Value Manifests**
+    1. If checked, run integrity tests on all records in all manifests. This includes checking that no list refers to
+       not-yet-existing records, duplicate record ids and checking the manifests against the schema kinds.
 
 Back to the [TOC](#TOC)
 
 ## Schema Generation Phases
 
-There are 4 phases, which can be enabled disables individually by checkboxes.
+There are 4 phases, which can be enabled or disabled individually by checkboxes.
 
-1. **Run Schema Generation** is a button, which starts the processing. If the checkbox next to the button is
+### 1. Run Schema Generation
 
-   1. enabled, the proposal workbooks are parsed and converted to JSON schemas or schema fragments. Serious errors cause
-      the generation to stop. After fixing the root cause of the error, the Run Schema Generation can be restarted.
-      Suspected spelling errors are reported, but also saved in [`osdu-spelling-error-report.txt`](../osdu-spelling-error-report.txt).
-      This file excluded from `git`.
-   2. disabled, the schema generation is skipped (to be used when Worked Examples are created/worked on).
+is a button, which starts the processing. If the checkbox next to the button is
 
-2. **Examples** - If the checkbox next to the label is
+1. enabled, the proposal workbooks are parsed and converted to JSON schemas or schema fragments. Serious errors cause
+   the generation to stop. After fixing the root cause of the error, the Run Schema Generation can be restarted.
+   Suspected spelling errors are reported, but also saved
+   in [`osdu-spelling-error-report.txt`](../osdu-spelling-error-report.txt).
+   This file excluded from `git`.
+2. disabled, the schema generation is skipped (to be used when Worked Examples are created/worked on).
 
-   1. enabled, then the worked examples are validated against the schema defined in the `kind` and the auto-generated
-      examples are produced. Detailed documentation in [Examples.md](Examples.md). 
-   2. disabled, then the example validation/creation is skipped. This is useful in the early phases of the schema
-      proposal work.
+### 2. Reference Values
 
-3. **Documentation** - If the checkbox next to the label is
+If the checkbox next to the label is
 
-   1. enabled, then the individual schema documentation pages, the links to examples, worked examples and migration
-      guides
-      are updated. More details in [ErAnalyzer.md](ErAnalyzer.md). 
-   2. disabled, then this step is skipped.
+1. enabled, then the [controls](#3-reference-values-controls) determine whether only changed or all workbooks are
+   parsed, converted into manifests, and whether an integrity test is executed.
+2. disabled, then no manifests are updated or tested.
 
-4. **Guides/JSON Injection** - If the checkbox next to the label is
+### 3. Examples
 
-   1. enabled, then the Schema Usage Guide is updated (potentially renumbering chapters), the glossary is re-built and
-      JSON schema or record fragments are inserted from example records (which have been validated(!) in step 2). 
-   2. disabled, then this step is skipped (This is appropriate if no changes occur in the examples or Usage Guide).
+If the checkbox next to the label is
+
+1. enabled, then the worked examples are validated against the schema defined in the `kind` and the auto-generated
+   examples are produced. Detailed documentation in [Examples.md](Examples.md), which can also be run from the command
+   line.
+2. disabled, then the example validation/creation is skipped. This is useful in the early phases of the schema
+   proposal work.
+
+### 4. Documentation
+
+If the checkbox next to the label is
+
+1. enabled, then the individual schema documentation pages, the links to examples, worked examples and migration
+   guides are updated. More details in [ErAnalyzer.md](ErAnalyzer.md), which can also be run via command line.
+2. disabled, then this step is skipped.
+
+### 5. Guides/JSON Injection
+
+If the checkbox next to the label is
+
+1. enabled, then the Schema Usage Guide is updated (potentially renumbering chapters), the glossary is re-built and
+   JSON schema or record fragments are inserted from example records (which have been validated(!) in step 2).
+2. disabled, then this step is skipped (This is appropriate if no changes occur in the examples or Usage Guide).
+
+### 6. Schema Upgrades
+
+If the checkbox is enabled,
+
+1. enabled, then
+    1. default schema upgrade resources are created if they do not exist (JOLT instructions to change the record kind to
+       the next version). Manually overwritten JOLT instructions are kept;
+    2. the schema update resources are tested and the resulting upgraded record is validated against the (new) schema.
+    3. Reference-value look-up tables are created for lists, which contain deprecated values and superseded values.
+2. disabled, then this step is skipped.
+
+---
 
 Errors and warnings are written to the terminal. Error and warning _summaries_ are written into the Error and Warning
 Messages area. Schema validation failures are typically generating a large output. When such errors occur, it is best to
@@ -109,7 +167,8 @@ run `python Examples.py -v <file-to-validate.json>`.
 
 Back to the [TOC](#TOC)
 
-# Additional Functions
+# Menubar 
+## Functions
 
 ![OsduSchemaComposer App Functions](_illustrations/OsduSchemaComposer-Functions.png)
 
@@ -122,15 +181,54 @@ Back to the [TOC](#TOC)
 3. **Validate Internal Links** <br>
    This function scans all markdown documents and looks for relative links (inside the repository), including internal
    header references. Broken links are reported.
-4. **Refresh Glossary and Usage Guide, validate Hyperlinks** <br>
-   Parse the Glossary resources [EntitySynonymMapping.csv](GlossaryAndIndexResources/EntitySynonymMapping.csv) and
-   [Glossary.xlsx](GlossaryAndIndexResources/Glossary.xlsx) and update the Glossary, re-number (if necessary) the
-   Schema Usage Guide chapter numbers. Validate Internal Links is automatically executed afterwards.
+---
 5. **Create Reference Values workbooks for new reference-data schemas** <br>
    This will create OSDU style reference value workbooks in the related reference-values repository (Authoring) in the
    case a new reference-data type has been added. No action if no new schemas were created.
-6. **Create Remote Branch Report** <br>
-   Creates a report with links to issues, if available. Not needed in the schema generation and documentation sequence.
+---
+6. **Report active entities (non-deprecated)** <br>
+   This is useful for creating an external inventory, e.g., the assignment of all entity types to domains. The list is
+   ordered by group-type and sorted alphabetically. Output into the Error and Warning Messages text field, which can be
+   saved to a file.
+7. **Report all superseded entities** <br>
+   This lists all deprecated kinds, alphabetically sorted. Output into the Error and Warning Messages text field, which
+   can be saved to a file.
+8. **Rework WorkedExample JSON and markdown using superseded entities** <br>
+   This function replaces references to older schema versions with the latest schema version available. This changes
+   kind values and hyperlinks to mark-down documentation in worked examples. Carefully review the changed files after
+   use to make sure that no references were incorrectly changed.
+
+Back to the [TOC](#TOC)
+
+## Manifest Generation
+
+The function scans all records in all reference value manifests against the community version. For each reference value
+list, the changed, added and dropped values are recorded in the file (not committed in GitLab)
+´./ReferenceValues/CompareToArea/ChangeDetails.json´
+
+Lists **_should_** be corrected if any values are **_dropped_**. OSDU's policy is to keep all reference value codes and
+deprecated them instead, ideally indicating, which code supersedes the deprecated code.
+
+## Proposals
+
+![](_illustrations/OsduSchemaComposer-Proposals.png)
+
+1. **Create new proposal** <br>
+   Opens a dialog, which allows specifying the group-type and the EntityName with semantic version (like
+   EntityName.1.2.3). <br>
+   ![](_illustrations/OsduSchemaComposer-CreateProposal.png)<br>
+   On OK, a new proposal is created in the group-type sub-folder. The proposal .xlsx must be saved before it can be
+   subjected to schema generation.
+2. **Create new version proposal from an existing schema** <br>
+   Opens a dialog, which allows specifying the existing base group-type and EntityType name, including semantic version,
+   as well as the incremented semantic version number. <br>
+   ![](_illustrations/OsduSchemaComposer-UpgradeProposal.png) <br>
+   On OK, a new proposal is created in the group-type sub-folder. The proposal .xlsx must be saved before it can be
+   subjected to schema generation.
+
+Back to the [TOC](#TOC)
+
+# Finishing
 
 Finally, add any new entities created in Authoring, Generated and E-R folders to
 `git`.
@@ -158,6 +256,8 @@ optional arguments:
   -orphans      Report types, which are not referenced by others (potential
                 orphans).
 ```
+
+Back to the [TOC](#TOC)
 
 # Environment Variables (only for standalone usage)
 

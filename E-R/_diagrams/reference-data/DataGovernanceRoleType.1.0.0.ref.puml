@@ -1,0 +1,102 @@
+@startuml
+hide methods
+skinparam groupInheritance 2
+skinparam class {
+    ArrowColor Black
+    BorderColor Black
+    BackgroundColor<<master-data>> LightSalmon
+    BackgroundColor<<work-product-component>> Gold
+    BackgroundColor<<abstract>> LightSteelBlue
+    BackgroundColor<<dataset>> Ivory
+    BackgroundColor<<reference-data>> Turquoise
+    BackgroundColor<<Abstraction>> LightSkyBlue
+    BackgroundColor<<error>> Red
+    BackgroundColor<<Activity>> LightSkyBlue
+    BackgroundColor<<ReferenceType>> LightSkyBlue
+    BackgroundColor<<WorkProductComponent>> LightSkyBlue
+    BackgroundColor<<Project>> LightSkyBlue
+    BackgroundColor<<File>> LightSkyBlue
+    BackgroundColor<<FileCollection>> LightSkyBlue
+    BackgroundColor<<MasterData>> LightSkyBlue
+    BackgroundColor<<nested array>> WhiteSmoke
+    BackgroundColor<<nested>> WhiteSmoke
+    packageStyle rectangle
+}
+package "DataGovernanceRoleType Referenced-by View" <<rectangle>>
+{
+class "<size:16>DataGovernanceRoleType</size>" as DataGovernanceRoleType <<reference-data>>
+left to right direction
+class "DataGovernanceRoleType" <<reference-data>>
+package "abstract Entities" as Abstract <<frame>>
+{
+abstract "AbstractWPCGroupType" <<Abstraction>> {
+Activity  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
+AquiferInterpretation  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
+ColumnBasedTable  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
+DataQuality  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
+Document  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
+EarthModelInterpretation  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
+FaultInterpretation  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
+FaultSystem  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
+FluidBoundaryInterpretation  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
+FormationIntegrityTest  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
+GenericImage  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
+GenericProperty  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
+GenericRepresentation  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
+GeoReferencedImage  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
+GeobodyBoundaryInterpretation  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
+GeobodyInterpretation  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
+GeologicUnitOccurrenceInterpretation  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
+GpGridRepresentation  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
+GridConnectionSetRepresentation  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
+HorizonInterpretation  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
+IjkGridNumericalAquiferRepresentation  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
+IjkGridRepresentation  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
+LocalBoundaryFeature  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
+LocalModelCompoundCrs  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
+LocalModelFeature  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
+LocalRockVolumeFeature  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
+NotionalSeismicLine  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
+PPFGDataset  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
+PersistedCollection  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
+PlannedLithology  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
+ProcessedInSAR  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
+ReservoirCompartmentInterpretation  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
+RockFluidOrganizationInterpretation  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
+RockFluidUnitInterpretation  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
+RockImage  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
+RockSampleAnalysis  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
+SealedSurfaceFramework  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
+SealedVolumeFramework  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
+SeismicAcquisitionDocuments  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
+SeismicBinGrid  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
+SeismicFault  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
+SeismicFieldTraceData  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
+SeismicHorizon  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
+SeismicLineGeometry  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
+SeismicTraceData  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
+StratigraphicColumn  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
+StratigraphicColumnRankInterpretation  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
+StratigraphicUnitInterpretation  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
+StructuralOrganizationInterpretation  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
+SubRepresentation  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
+TimeSeries  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
+TubularAssembly  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
+TubularComponent  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
+TubularUmbilical  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
+UnsealedSurfaceFramework  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
+UnstructuredColumnLayerGridRepresentation  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
+UnstructuredGridRepresentation  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
+VelocityModeling  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
+VoidageGroupInterpretation  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
+WellLog  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
+WellboreIntervalSet  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
+WellboreMarkerSet  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
+WellboreTrajectory  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
+}
+}
+"Abstract" -->  "DataGovernanceRoleType"
+abstract "AbstractReferenceType" <<Abstraction>>
+"DataGovernanceRoleType" -right-|>  "AbstractReferenceType"
+}
+@enduml

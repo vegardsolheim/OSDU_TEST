@@ -13,7 +13,13 @@ velocity model._ One more value has been added by PPDM.
 
 # Schema Changes
 
+* Changed Description
+  * Old Description: _Direction or orientation associated with the velocity model such as vertical, dip-azimuth._
+  * New Description: **_The assumed direction of the stacking geometry in a velocity model._**
+
 **_No Schema Changes._**
+
+[//]: # "End of section Schema Changes"
 
 # Reference Data Changes
 
@@ -29,6 +35,8 @@ velocity model._ One more value has been added by PPDM.
 [Back to TOC](#TOC)
 
 ---
+
+[//]: # "End of section Reference Data Changes"
 
 # Links
 

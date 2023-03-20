@@ -68,8 +68,10 @@ RockImage  →  LineageAssertions[].LineageRelationshipType
 RockSampleAnalysis  →  LineageAssertions[].LineageRelationshipType
 SealedSurfaceFramework  →  LineageAssertions[].LineageRelationshipType
 SealedVolumeFramework  →  LineageAssertions[].LineageRelationshipType
+SeismicAcquisitionDocuments  →  LineageAssertions[].LineageRelationshipType
 SeismicBinGrid  →  LineageAssertions[].LineageRelationshipType
 SeismicFault  →  LineageAssertions[].LineageRelationshipType
+SeismicFieldTraceData  →  LineageAssertions[].LineageRelationshipType
 SeismicHorizon  →  LineageAssertions[].LineageRelationshipType
 SeismicLineGeometry  →  LineageAssertions[].LineageRelationshipType
 SeismicTraceData  →  LineageAssertions[].LineageRelationshipType

@@ -118,8 +118,10 @@ RockImage  →  GeoContexts[].GeoPoliticalEntityID
 RockSampleAnalysis  →  GeoContexts[].GeoPoliticalEntityID
 SealedSurfaceFramework  →  GeoContexts[].GeoPoliticalEntityID
 SealedVolumeFramework  →  GeoContexts[].GeoPoliticalEntityID
+SeismicAcquisitionDocuments  →  GeoContexts[].GeoPoliticalEntityID
 SeismicBinGrid  →  GeoContexts[].GeoPoliticalEntityID
 SeismicFault  →  GeoContexts[].GeoPoliticalEntityID
+SeismicFieldTraceData  →  GeoContexts[].GeoPoliticalEntityID
 SeismicHorizon  →  GeoContexts[].GeoPoliticalEntityID
 SeismicLineGeometry  →  GeoContexts[].GeoPoliticalEntityID
 SeismicTraceData  →  GeoContexts[].GeoPoliticalEntityID

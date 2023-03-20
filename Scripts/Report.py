@@ -52,6 +52,7 @@ class Report(object):
     STRIKE = '~~'
     FMT = '* [{}]({})'
     COMMUNITY_LINK = True
+    TOTAL_COUNT = 'Total number of schemas in this group-type: {}'
 
     def __init__(self, entity: str, dependencies: dict, workbook_reader: ReferenceValueManifestReader,
                  suppressed_items: list):
@@ -726,7 +727,8 @@ class Report(object):
         Report.__report_proposal(path, md_path, lines)
         lines.append(f'* Link to &rarr; [Authoring Schema {entity_file}{Constants.JSON_EXTENSION}]({authoring})')
         lines.append(f'* Link to &rarr; [Generated Schema {entity_file}{Constants.JSON_EXTENSION}]({generated})')
-        community_resource = f'{Constants.COMMUNITY_RESOURCES}{generated.replace("../../Generated", "")}'
+        community_resource = generated.replace('../../Generated/', Constants.COMMUNITY_RESOURCES_RELATIVE) \
+            if Report.COMMUNITY_LINK else f'{Constants.COMMUNITY_RESOURCES}{generated.replace("../../Generated/", "")}'
         lines.append(f'* Link to &rarr; [Community Schema Registration Resource '
                      f'{entity_file}{Constants.JSON_EXTENSION}]({community_resource})')
 
@@ -843,6 +845,8 @@ class Report(object):
         superseded_lines = []
         group = ''
         er_dep = EntityDependencies().ENTITY_DEPENDENCIES
+        group_lines = []
+        group_count = 0
         for file in sorted(files, key=str.casefold):
             if Report.__skip_it(file, e_r):
                 continue
@@ -854,7 +858,9 @@ class Report(object):
                 description = Report.__get_description(entity_version)
                 new_group = os.path.basename(os.path.dirname(file))
                 if new_group != group:
-                    lines.extend(['', Constants.BACK_TO_TOC, '', f'## "{new_group}" Schemas', ''])
+                    group_count, group_lines = Report.__add_group_type_section(lines, group_lines, group_count)
+                    group_lines.extend(['', Constants.BACK_TO_TOC, '', f'## "{new_group}" Schemas', '',
+                                        Report.TOTAL_COUNT, ''])
                     group = new_group
                 line = Report.FMT.format(entity, ref) + description
                 superseded = er_dep.get(entity_version, {}).get(Constants.SUPERSEDED_BY)
@@ -863,44 +869,48 @@ class Report(object):
                 if superseded:
                     superseded_lines.append(line)
                 else:
-                    lines.append(line)
+                    group_count += 1
+                    group_lines.append(line)
+        Report.__add_group_type_section(lines, group_lines, group_count)
         Report.__make_other_reports_section(dir_path, lines)
         lines.extend(['', Constants.BACK_TO_TOC, '', '# Superseded Entity Schemas', '',
                       *superseded_lines, '', Constants.BACK_TO_TOC])
         Utility.save_md(lines, path)
 
     @staticmethod
+    def __add_group_type_section(lines: list[str], group_lines: list[str], group_count: int) -> Tuple[int, list[str]]:
+        if len(group_lines) > 5:
+            group_lines[5] = Report.TOTAL_COUNT.format(group_count)
+            lines.extend(group_lines)
+            group_count = 0
+            group_lines = []
+        return group_count, group_lines
+
+    @staticmethod
     def __make_other_reports_section(dir_path, lines):
-        lines.extend(('# Other Reports', '### Supported File Formats'))
+        lines.extend(['', '# Other Reports', '', '### Supported File Formats', ''])
         ref = pathlib.Path(os.path.relpath(SupportedFormatsReport.SUPPORTED_FORMATS_REPORT_PATH, dir_path)).as_posix()
         lines.extend(
-            (
-                Report.FMT.format(
-                    'Table of `work-product-component` types with supported bulk file formats',
-                    ref,
-                ),
-                '### Indexer Hints Summary',
-            )
+            ['',
+             Report.FMT.format('Table of `work-product-component` types with supported bulk file formats', ref, ),
+             '',
+             '### Indexer Hints Summary'
+             ]
         )
         ref = pathlib.Path(os.path.relpath(IndexerHintsReport.path(), dir_path)).as_posix()
         lines.extend(
-            (
-                Report.FMT.format(
-                    'Table of schemas with arrays of objects and hints for the indexer.',
-                    ref,
-                ),
-                '### Summary of Virtual Properties',
-            )
+            ['',
+             Report.FMT.format('Table of schemas with arrays of objects and hints for the indexer.', ref, ), '',
+             '### Summary of Virtual Properties',
+             ]
         )
         ref = pathlib.Path(os.path.relpath(VirtualPropertiesReport.path(), dir_path)).as_posix()
         lines.extend(
-            (
-                Report.FMT.format(
-                    'Table of schemas and their selected default map location priority and default name.',
-                    ref,
-                ),
-                '### Changes compared to Community Mirror Site',
-            )
+            ['',
+             Report.FMT.format('Table of schemas and their selected default map location priority and default name.',
+                               ref, ), '',
+             '### Changes compared to Community Mirror Site', '',
+             ]
         )
         ref = pathlib.Path(os.path.relpath(ChangeReport.get_change_report_path(), dir_path)).as_posix()
         lines.append(Report.FMT.format('Table of changes/additions of objects', ref))

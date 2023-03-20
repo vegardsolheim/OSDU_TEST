@@ -13,7 +13,7 @@ A seismic 3D interpretation survey is a collection of trace datasets with a comm
 * **Migration Guide (M10)** [`osdu:wks:master-data--Seismic3DInterpretationSet:1.0.0` &rarr; `osdu:wks:master-data--Seismic3DInterpretationSet:1.1.0`](../../Guides/MigrationGuides/M10/Seismic3DInterpretationSet.1.0.0.md)
 * Link to &rarr; [Authoring Schema Seismic3DInterpretationSet.1.0.0.json](../../Authoring/master-data/Seismic3DInterpretationSet.1.0.0.json)
 * Link to &rarr; [Generated Schema Seismic3DInterpretationSet.1.0.0.json](../../Generated/master-data/Seismic3DInterpretationSet.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource Seismic3DInterpretationSet.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//master-data/Seismic3DInterpretationSet.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource Seismic3DInterpretationSet.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/master-data/Seismic3DInterpretationSet.1.0.0.json)
 * Link to &rarr; [Example Record Seismic3DInterpretationSet.1.0.0.json](../../Examples/master-data/Seismic3DInterpretationSet.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -181,7 +181,7 @@ A seismic 3D interpretation survey is a collection of trace datasets with a comm
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
-|data.SeismicBinGridID &rarr; [SeismicBinGrid](../work-product-component/SeismicBinGrid.1.1.0.md)| |string|optional|Seismic Bin Grid Id|A reference to the Bin Grid that all the associated traces and horizons are based on.|<code>^[\w\-\.]+:work-product-component\-\-SeismicBinGrid:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [SeismicBinGrid](../work-product-component/SeismicBinGrid.1.1.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.SeismicBinGridID &rarr; [SeismicBinGrid](../work-product-component/SeismicBinGrid.1.2.0.md)| |string|optional|Seismic Bin Grid Id|A reference to the Bin Grid that all the associated traces and horizons are based on.|<code>^[\w\-\.]+:work-product-component\-\-SeismicBinGrid:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [SeismicBinGrid](../work-product-component/SeismicBinGrid.1.2.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
@@ -203,15 +203,20 @@ A seismic 3D interpretation survey is a collection of trace datasets with a comm
 | Referred to by | [AbstractWPCActivity.1.1.0](../abstract/AbstractWPCActivity.1.1.0.md) | ParentProjectID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.0.0](../work-product-component/DataQuality.1.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.1.0](../work-product-component/DataQuality.1.1.0.md) | EvaluatedRecordID | one | Untyped relationship |
+| Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
+| Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [SeismicHorizon.1.0.0](../work-product-component/SeismicHorizon.1.0.0.md) | Seismic3DInterpretationSetID | one |  |
 | Referred to by | [SeismicHorizon.1.1.0](../work-product-component/SeismicHorizon.1.1.0.md) | Seismic3DInterpretationSetID | one |  |
+| Referred to by | [SeismicHorizon.1.2.0](../work-product-component/SeismicHorizon.1.2.0.md) | Seismic3DInterpretationSetID | one |  |
 | Referred to by | [SeismicTraceData.1.0.0](../work-product-component/SeismicTraceData.1.0.0.md) | Preferred3DInterpretationSetID | one |  |
 | Referred to by | [SeismicTraceData.1.1.0](../work-product-component/SeismicTraceData.1.1.0.md) | Preferred3DInterpretationSetID | one |  |
 | Referred to by | [SeismicTraceData.1.2.0](../work-product-component/SeismicTraceData.1.2.0.md) | Preferred3DInterpretationSetID | one |  |
 | Referred to by | [SeismicTraceData.1.3.0](../work-product-component/SeismicTraceData.1.3.0.md) | Preferred3DInterpretationSetID | one |  |
+| Referred to by | [SeismicTraceData.1.4.0](../work-product-component/SeismicTraceData.1.4.0.md) | Preferred3DInterpretationSetID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

@@ -7,7 +7,7 @@
 ## File and Document
 
 The examples are built based on the [Basic_WCR_Kentish_Knock_South_1_Rev_0.pdf](https://gitlab.opengroup.org/osdu/subcommittees/data-def/projects/Petrophysics/docs/-/blob/master/Design%20Documents/Kentish%20Knock%20South%201%20-%20Example%20Well/Basic_WCR_Kentish_Knock_South_1_Rev_0.pdf)
-located int the Petrophysics work-stream repository in the OSDU Member GitLab. The document itself is represented by a 
+located int the Petrophysics work-stream repository in the OSDU Member GitLab. The document itself is represented by a
 generic `work-product-component--Document` referring to a `dataset--File.Generic` as PDF.
 
 <details>
@@ -471,7 +471,7 @@ Translated this means:
 
 Sidewall cores have a distinctly different detailed structure. Instead of `data.ConventionalCoring.CoreSections[]`,
 `data.SidewallCoring.SidewallCores[]` are used. In the following example we use the sidewall core descriptions, page
-595-597 of the report. 
+595-597 of the report.
 
 <details>
 
@@ -573,7 +573,7 @@ This example demonstrates flexible model extension to capture 'activity' paramet
 ```
 </details>
 
-#### Activity Template 
+#### Activity Template
 
 Activity templates organise the 'activity' extensions by defining well-known parameters and possibly defaults.
 <details>
@@ -621,7 +621,7 @@ In total 113 plugs were cut from the core slabs (see page 26 of the report).
 
 ### Plug 10A
 
-Please refer to the Core schema [documentation master-data--RockSample:1.0.0](../../../E-R/master-data/RockSample.1.0.0.md). 
+Please refer to the Core schema [documentation master-data--RockSample:1.0.0](../../../E-R/master-data/RockSample.1.0.0.md).
 
 Currently, there is only one RockSample created, an arbitrary "plug" taken out of the inventory of plugs, see page 467
 in the report. The report does not identify a top and a bottom depth, neither a plug size. The `TopDepth`
@@ -725,8 +725,8 @@ and `BottomDepth` are set to the same value.
 ### Sidewall Core Sample
 
 In the report on page 597 the sidewall cores are described and page 634 has the routine core analysis. the following
-example record describes one (sample 22) of the 26 samples taken. Sidewall core samples are represented using the 
-[documentation master-data--RockSample:1.0.0](../../../E-R/master-data/RockSample.1.0.0.md) schema. 
+example record describes one (sample 22) of the 26 samples taken. Sidewall core samples are represented using the
+[documentation master-data--RockSample:1.0.0](../../../E-R/master-data/RockSample.1.0.0.md) schema.
 
 <details>
 
@@ -1014,10 +1014,10 @@ schema. 4 example cuttings samples are provided, representing the interval 2415-
 
 </details>
 
-Note, that the Cuttings 2420-2425 interval, Set D went into storage in Carlisle, WA. this is declared in the 
+Note, that the Cuttings 2420-2425 interval, Set D went into storage in Carlisle, WA. this is declared in the
 `data.SampleStorageLocations[0]`, which relates to the StorageFacility as in this example:
 
-<details> 
+<details>
 
 <summary markdown="span">Storage Facility "Perth Core Library"</summary>
 
@@ -1259,8 +1259,8 @@ Note, that the Cuttings 2420-2425 interval, Set D went into storage in Carlisle,
 ## Rock Sample Analyses
 
 The schema documentation for RockSampleAnalysis can be found
-[here](../../../E-R/work-product-component/RockSampleAnalysis.1.0.0.md). A rock sample analysis record captures an
-experiment made on a particular [RockSample](../../../E-R/master-data/RockSample.1.0.0.md). The analysis record 
+[here](../../../E-R/work-product-component/RockSampleAnalysis.1.2.0.md). A rock sample analysis record captures an
+experiment made on a particular [RockSample](../../../E-R/master-data/RockSample.1.0.0.md). The analysis record
 **_refers_** to a sample (but it is an optional relationship).
 
 ### Routine Core Analysis
@@ -1270,9 +1270,9 @@ experiment made on a particular [RockSample](../../../E-R/master-data/RockSample
 RCA for core plugs are found on pages 453. The analysis results in one record with two `RCAMeasurements` because of two
 stress conditions.
 
-Cleaning and drying information (page 451) are captured in the activity parameters, which are governed by 
-an [ActivityTemplate](../../../E-R/master-data/ActivityTemplate.1.0.0.md) record 
-[tailored to RoutineCoreAnalysis](master-data/ActivityTemplate-RoutineCoreAnalysis-0001.json). 
+Cleaning and drying information (page 451) are captured in the activity parameters, which are governed by
+an [ActivityTemplate](../../../E-R/master-data/ActivityTemplate.1.0.0.md) record
+[tailored to RoutineCoreAnalysis](master-data/ActivityTemplate-RoutineCoreAnalysis-0001.json).
 
 <details>
 
@@ -1314,8 +1314,8 @@ an [ActivityTemplate](../../../E-R/master-data/ActivityTemplate.1.0.0.md) record
 </details>
 
 In the example above, the embedded activity behavior is used to capture relevant information about the cleaning and
-drying. This is useful when this information is used in context of the analysis. Alternatively, a standalone 
-[Activity](../../../E-R/work-product-component/Activity.1.1.0.md) record can record this information for the entire set 
+drying. This is useful when this information is used in context of the analysis. Alternatively, a standalone
+[Activity](../../../E-R/work-product-component/Activity.1.2.0.md) record can record this information for the entire set
 of analyses with references to the analysis records. This option is not worked out.
 
 ##### General Information Plug 10A
@@ -1451,9 +1451,9 @@ of analyses with references to the analysis records. This option is not worked o
 
 Page 634 has the results for RCA for sidewall cores. Only one experiment with 1280 psi confining stress is available.
 
-Cleaning and drying information (page 631, 632) are captured in the activity parameters, which are governed by 
-an [ActivityTemplate](../../../E-R/master-data/ActivityTemplate.1.0.0.md) record 
-[tailored to RoutineCoreAnalysis](master-data/ActivityTemplate-RoutineCoreAnalysis-0001.json). 
+Cleaning and drying information (page 631, 632) are captured in the activity parameters, which are governed by
+an [ActivityTemplate](../../../E-R/master-data/ActivityTemplate.1.0.0.md) record
+[tailored to RoutineCoreAnalysis](master-data/ActivityTemplate-RoutineCoreAnalysis-0001.json).
 
 <details>
 
@@ -1495,8 +1495,8 @@ an [ActivityTemplate](../../../E-R/master-data/ActivityTemplate.1.0.0.md) record
 </details>
 
 In the example above, the embedded activity behavior is used to capture relevant information about the cleaning and
-drying. This is useful when this information is used in context of the analysis. Alternatively, a standalone 
-[Activity](../../../E-R/work-product-component/Activity.1.1.0.md) record can record this information for the entire set 
+drying. This is useful when this information is used in context of the analysis. Alternatively, a standalone
+[Activity](../../../E-R/work-product-component/Activity.1.2.0.md) record can record this information for the entire set
 of analyses with references to the analysis records. This option is not worked out.
 
 
@@ -1556,7 +1556,7 @@ of analyses with references to the analysis records. This option is not worked o
 ### Grain Size Analysis
 
 A Grain Size Analysis result is only exposed as a summary. Details, i.e., the full content with all results, are kept in
-the dataset associated to the `work-product-component--RockSampleAnalysis`: the `data.Datasets[]` refers to the 
+the dataset associated to the `work-product-component--RockSampleAnalysis`: the `data.Datasets[]` refers to the
 document - in our example a [dry sieve results spreadsheet associated with dataset](./dataset/File.Generic-KKS1-DrySieve.json)
 and [LPSA results spreadsheet associated with dataset](./dataset/File.Generic-KKS1-LPSA.json).
 
@@ -1568,7 +1568,7 @@ There are 4 example analysis records, which demonstrate:
 2. GrainSizeAnalysis records can refer to explicit RockSample records or implicit by `LabSampleIdentifier` (no recorded
    RockSample record).
    1. Dry sieve analysis KK-36 with explicit KK-36 RockSample relationship
-   2. Dry sieve analysis KK-37 with implicit sample via LabSampleIdentifier 
+   2. Dry sieve analysis KK-37 with implicit sample via LabSampleIdentifier
    3. LPSA KK-36 with explicit KK-36 RockSample relationship
    4. LPSA KK-37 with implicit sample via LabSampleIdentifier
 

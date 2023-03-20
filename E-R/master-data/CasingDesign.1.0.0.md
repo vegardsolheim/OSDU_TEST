@@ -12,7 +12,7 @@ The design of the Casing in a wellbore
 * Link to &rarr; Proposal workbook [CasingDesign.1.0.0.xlsx](../../Proposals/master-data/CasingDesign.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema CasingDesign.1.0.0.json](../../Authoring/master-data/CasingDesign.1.0.0.json)
 * Link to &rarr; [Generated Schema CasingDesign.1.0.0.json](../../Generated/master-data/CasingDesign.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource CasingDesign.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//master-data/CasingDesign.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource CasingDesign.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/master-data/CasingDesign.1.0.0.json)
 * Link to &rarr; [Example Record CasingDesign.1.0.0.json](../../Examples/master-data/CasingDesign.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -133,10 +133,10 @@ The design of the Casing in a wellbore
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.WellboreID &rarr; [Wellbore](Wellbore.1.3.0.md)| |string|required|Wellbore ID|Identifier of the planned Wellbore|<code>^[\w\-\.]+:master-data\-\-Wellbore:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Wellbore](Wellbore.1.3.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.HoleSectionID &rarr; [HoleSection](HoleSection.1.1.0.md)| |string|required|Hole Section ID|Description of the Hole Section to which this Casing Design belongs|<code>^[\w\-\.]+:master-data\-\-HoleSection:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [HoleSection](HoleSection.1.1.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.TubularID &rarr; [TubularAssembly](../work-product-component/TubularAssembly.1.0.0.md)| |string|required|Tubular ID|A reference to the Tubular records that are associated with this Casing Design|<code>^[\w\-\.]+:work-product-component\-\-TubularAssembly:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [TubularAssembly](../work-product-component/TubularAssembly.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.PPFGDatasetID &rarr; [PPFGDataset](../work-product-component/PPFGDataset.1.0.0.md)| |string|optional|PPFG Dataset ID|A reference to the PPFG data set associated with this Casing Design|<code>^[\w\-\.]+:work-product-component\-\-PPFGDataset:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [PPFGDataset](../work-product-component/PPFGDataset.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.TrajectoryID &rarr; [WellboreTrajectory](../work-product-component/WellboreTrajectory.1.1.0.md)| |string|optional|Trajectory ID|A reference to the trajectory used to define this casing design|<code>^[\w\-\.]+:work-product-component\-\-WellboreTrajectory:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [WellboreTrajectory](../work-product-component/WellboreTrajectory.1.1.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.HoleSectionID &rarr; [HoleSection](HoleSection.1.2.0.md)| |string|required|Hole Section ID|Description of the Hole Section to which this Casing Design belongs|<code>^[\w\-\.]+:master-data\-\-HoleSection:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [HoleSection](HoleSection.1.2.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.TubularID &rarr; [TubularAssembly](../work-product-component/TubularAssembly.1.1.0.md)| |string|required|Tubular ID|A reference to the Tubular records that are associated with this Casing Design|<code>^[\w\-\.]+:work-product-component\-\-TubularAssembly:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [TubularAssembly](../work-product-component/TubularAssembly.1.1.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.PPFGDatasetID &rarr; [PPFGDataset](../work-product-component/PPFGDataset.1.1.0.md)| |string|optional|PPFG Dataset ID|A reference to the PPFG data set associated with this Casing Design|<code>^[\w\-\.]+:work-product-component\-\-PPFGDataset:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [PPFGDataset](../work-product-component/PPFGDataset.1.1.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.TrajectoryID &rarr; [WellboreTrajectory](../work-product-component/WellboreTrajectory.1.2.0.md)| |string|optional|Trajectory ID|A reference to the trajectory used to define this casing design|<code>^[\w\-\.]+:work-product-component\-\-WellboreTrajectory:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [WellboreTrajectory](../work-product-component/WellboreTrajectory.1.2.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Name| |string|optional|Name|Name of Casing Design|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -159,9 +159,12 @@ The design of the Casing in a wellbore
 | Referred to by | [AbstractWPCActivity.1.1.0](../abstract/AbstractWPCActivity.1.1.0.md) | ParentProjectID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.0.0](../work-product-component/DataQuality.1.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.1.0](../work-product-component/DataQuality.1.1.0.md) | EvaluatedRecordID | one | Untyped relationship |
+| Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
+| Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

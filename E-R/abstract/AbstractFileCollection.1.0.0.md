@@ -11,7 +11,7 @@ The schema fragment representing file collections.
 * Link to &rarr; Proposal workbook [AbstractFileCollection.1.0.0.xlsx](../../Proposals/abstract/AbstractFileCollection.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractFileCollection.1.0.0.json](../../Authoring/abstract/AbstractFileCollection.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractFileCollection.1.0.0.json](../../Generated/abstract/AbstractFileCollection.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource AbstractFileCollection.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//abstract/AbstractFileCollection.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource AbstractFileCollection.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/abstract/AbstractFileCollection.1.0.0.json)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
@@ -76,6 +76,7 @@ The schema fragment representing file collections.
 | Included by | [FileCollection.Bluware.OpenVDS.1.0.0](../dataset/FileCollection.Bluware.OpenVDS.1.0.0.md) | allOf | one |  |
 | Included by | [FileCollection.Esri.Shape.1.0.0](../dataset/FileCollection.Esri.Shape.1.0.0.md) | allOf | one |  |
 | Included by | [FileCollection.Generic.1.0.0](../dataset/FileCollection.Generic.1.0.0.md) | allOf | one |  |
+| Included by | [FileCollection.SEGD.1.0.0](../dataset/FileCollection.SEGD.1.0.0.md) | allOf | one |  |
 | Included by | [FileCollection.SEGY.1.0.0](../dataset/FileCollection.SEGY.1.0.0.md) | allOf | one |  |
 | Included by | [FileCollection.Slb.OpenZGY.1.0.0](../dataset/FileCollection.Slb.OpenZGY.1.0.0.md) | allOf | one |  |
 

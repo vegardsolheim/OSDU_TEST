@@ -1209,7 +1209,7 @@ typically followed by a colon and an instruction, which property to use instead.
 
 <summary markdown="span">Property Deprecation Example</summary>
 
-<OsduImportJSON>[master-data--SeismicAcquisitionSurvey, Full schema](../../Authoring/master-data/SeismicAcquisitionSurvey.1.1.0.json#only.allOf[3].properties.ShotpointIncrementDistance)</OsduImportJSON>
+<OsduImportJSON>[master-data--SeismicAcquisitionSurvey, Full schema](../../Authoring/master-data/SeismicAcquisitionSurvey.1.3.0.json#only.allOf[3].properties.ShotpointIncrementDistance)</OsduImportJSON>
 
 ```json
 {

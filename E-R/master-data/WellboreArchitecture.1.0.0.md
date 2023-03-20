@@ -12,7 +12,7 @@ Describes the physical structures for a borehole
 * Link to &rarr; Proposal workbook [WellboreArchitecture.1.0.0.xlsx](../../Proposals/master-data/WellboreArchitecture.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema WellboreArchitecture.1.0.0.json](../../Authoring/master-data/WellboreArchitecture.1.0.0.json)
 * Link to &rarr; [Generated Schema WellboreArchitecture.1.0.0.json](../../Generated/master-data/WellboreArchitecture.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource WellboreArchitecture.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//master-data/WellboreArchitecture.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource WellboreArchitecture.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/master-data/WellboreArchitecture.1.0.0.json)
 * Link to &rarr; [Example Record WellboreArchitecture.1.0.0.json](../../Examples/master-data/WellboreArchitecture.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 * Link to worked examples in context &rarr; [Topic: Well Planning Worked Examples](../../Examples/WorkedExamples/WellPlanning/README.md)
 
@@ -134,13 +134,13 @@ Describes the physical structures for a borehole
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.WellboreID &rarr; [Wellbore](Wellbore.1.3.0.md)| |string|required|Wellbore ID|A reference to the wellbore that is the subject of this activity plan|<code>^[\w\-\.]+:master-data\-\-Wellbore:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Wellbore](Wellbore.1.3.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.HoleSectionIDs[] &rarr; [HoleSection](HoleSection.1.1.0.md)| |string|required|Hole Section IDs|Description of the Hole Sections for this architecture|<code>^[\w\-\.]+:master-data\-\-HoleSection:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [HoleSection](HoleSection.1.1.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.HoleSectionIDs[] &rarr; [HoleSection](HoleSection.1.2.0.md)| |string|required|Hole Section IDs|Description of the Hole Sections for this architecture|<code>^[\w\-\.]+:master-data\-\-HoleSection:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [HoleSection](HoleSection.1.2.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |_data.InstalledTubulars[]_| |_object_|_required_|_Installed Tubular_|_Description of the Installed tubular associated to this architecture Fragment Description: Geometrical Description of tubular assembly as installed in the wellbore_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_object (default)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.InstalledTubulars[].MeasuredDepthTop| |number|optional|Measured Depth Tubular Top|The measured depth at the top of the tubular|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.InstalledTubulars[].MeasuredDepthBase| |number|optional|Measured Depth Tubular Base|The measured depth at the base of the tubular|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.InstalledTubulars[].MeasuredDepthErrorTop| |number|optional|Measured Depth Tubular Top Error|The error associated with the measured depth at the top of the tubular|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.InstalledTubulars[].MeasuredDepthErrorBase| |number|optional|Measured Depth Tubular Base Error|The  error associated with the measured depth at the base of the tubular|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.InstalledTubulars[].TubularAssemblyID &rarr; [TubularAssembly](../work-product-component/TubularAssembly.1.0.0.md)| |string|required|Tubular Assembly Identifier|Identifier of the tubular assembly actually installed or to be installed|<code>^[\w\-\.]+:work-product-component\-\-TubularAssembly:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [TubularAssembly](../work-product-component/TubularAssembly.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.InstalledTubulars[].TubularAssemblyID &rarr; [TubularAssembly](../work-product-component/TubularAssembly.1.1.0.md)| |string|required|Tubular Assembly Identifier|Identifier of the tubular assembly actually installed or to be installed|<code>^[\w\-\.]+:work-product-component\-\-TubularAssembly:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [TubularAssembly](../work-product-component/TubularAssembly.1.1.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Name| |string|optional|Name|Name of Wellbore Architecture|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -163,9 +163,12 @@ Describes the physical structures for a borehole
 | Referred to by | [AbstractWPCActivity.1.1.0](../abstract/AbstractWPCActivity.1.1.0.md) | ParentProjectID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.0.0](../work-product-component/DataQuality.1.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.1.0](../work-product-component/DataQuality.1.1.0.md) | EvaluatedRecordID | one | Untyped relationship |
+| Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
+| Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PlannedCementJob.1.0.0](PlannedCementJob.1.0.0.md) | WellboreArchitectureID | one |  |
 | Referred to by | [PlannedCementJob.1.1.0](PlannedCementJob.1.1.0.md) | WellboreArchitectureID | one |  |
 | Referred to by | [WellActivityProgram.1.0.0](WellActivityProgram.1.0.0.md) | Phases[].WellboreArchitectureID | many (as array) |  |

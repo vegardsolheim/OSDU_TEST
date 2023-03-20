@@ -11,7 +11,7 @@ Array of objects which define the meaning and format of a tabular structure used
 * Link to &rarr; Proposal workbook [AbstractVectorHeaderMapping.1.0.0.xlsx](../../Proposals/abstract/AbstractVectorHeaderMapping.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractVectorHeaderMapping.1.0.0.json](../../Authoring/abstract/AbstractVectorHeaderMapping.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractVectorHeaderMapping.1.0.0.json](../../Generated/abstract/AbstractVectorHeaderMapping.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource AbstractVectorHeaderMapping.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//abstract/AbstractVectorHeaderMapping.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource AbstractVectorHeaderMapping.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/abstract/AbstractVectorHeaderMapping.1.0.0.json)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
@@ -66,6 +66,7 @@ Array of objects which define the meaning and format of a tabular structure used
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Included by | [File.CompressedVectorHeaders.1.0.0](../dataset/File.CompressedVectorHeaders.1.0.0.md) | allOf | one |  |
+| Included by | [FileCollection.SEGD.1.0.0](../dataset/FileCollection.SEGD.1.0.0.md) | allOf | one |  |
 | Included by | [FileCollection.SEGY.1.0.0](../dataset/FileCollection.SEGY.1.0.0.md) | allOf | one |  |
 | Included by | [SEGY-HeaderMappingTemplate.1.0.0](../reference-data/SEGY-HeaderMappingTemplate.1.0.0.md) | allOf | one |  |
 

@@ -40,6 +40,7 @@ PerforationJob  →  VerticalMeasurement.VerticalMeasurementTypeID
 RockSample  →  VerticalMeasurement.VerticalMeasurementTypeID
 RockSampleAnalysis  →  VerticalMeasurement.VerticalMeasurementTypeID
 SeismicAcquisitionSurvey  →  VerticalMeasurement.VerticalMeasurementTypeID
+TubularAssembly  →  VerticalMeasurement.VerticalMeasurementTypeID
 Well  →  VerticalMeasurements[].VerticalMeasurementTypeID
 WellLog  →  SeismicReferenceElevation.VerticalMeasurementTypeID
 WellLog  →  VerticalMeasurement.VerticalMeasurementTypeID
@@ -61,6 +62,9 @@ class "FaultSystem" <<work-product-component>> {
 VerticalMeasurementTypeID
 }
 class "SeismicFault" <<work-product-component>> {
+VerticalMeasurementTypeID
+}
+class "SeismicFieldTraceData" <<work-product-component>> {
 VerticalMeasurementTypeID
 }
 class "SeismicHorizon" <<work-product-component>> {

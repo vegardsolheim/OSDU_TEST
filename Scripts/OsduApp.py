@@ -1,4 +1,5 @@
 import argparse
+import json
 
 import wx
 import os
@@ -274,7 +275,7 @@ class ProposalSelector(wx.Dialog):
 
 class OsduApp(wx.Frame):
     ARGUMENTS = None
-
+    __ENABLE_BRANCH_REPORT = False
     def __init__(self):
         self.__start_date = datetime.datetime.now(datetime.timezone.utc)
         self.action_to_checkbox = {}
@@ -453,18 +454,39 @@ class OsduApp(wx.Frame):
         self.__populate_widget_function_lookup(m_widget, self.__create_missing_reference_value_workbooks,
                                                f'Function "{label}"\n{c_hlp}')
         functions_menu.AppendSeparator()
+        label = 'Report active entities (non-deprecated)'
+        c_hlp = 'Create a sorted list of group-type|IndividualType for all ' \
+                'schemas, which have not been superseded by higher versions.'
+        m_widget = functions_menu.Append(wx.ID_ANY, label, c_hlp)
+        self.__populate_widget_function_lookup(m_widget, self.__report_active_entities,
+                                               f'Function "{label}"\n{c_hlp}')
+
+        label = 'Report all superseded entities'
+        c_hlp = 'Create a list of kinds,' \
+                'which have been superseded.'
+        m_widget = functions_menu.Append(wx.ID_ANY, label, c_hlp)
+        self.__populate_widget_function_lookup(m_widget, self.__report_superseded_types,
+                                               f'Function "{label}"\n{c_hlp}')
+        label = 'Rework WorkedExample JSON and markdown using superseded entities'
+        c_hlp = 'Check all WorkedExample JSON and markdown files for kinds,' \
+                'which have been superseded. Replace with latest kind.'
+        m_widget = functions_menu.Append(wx.ID_ANY, label, c_hlp)
+        self.__populate_widget_function_lookup(m_widget, self.__rework_worked_examples_referring_to_superseded_types,
+                                               f'Function "{label}"\n{c_hlp}')
+        functions_menu.AppendSeparator()
         label = 'Create Bootstrap Resources'
         c_hlp = 'Create the Schema Service bootstrap resources in ./SchemaRegistrationResources/shared-schemas/osdu.'
         m_widget = functions_menu.Append(wx.ID_ANY, label, c_hlp)
         self.__populate_widget_function_lookup(m_widget, self.__bootstrap,
                                                f'Function "{label}"\n{c_hlp}')
         menu_bar.Append(functions_menu, "&Functions")
-        functions_menu.AppendSeparator()
-        label = 'Create Remote Branch Report'
-        c_hlp = 'Create Remote Branch Report to identify stale branches.'
-        m_widget = functions_menu.Append(wx.ID_ANY, label, c_hlp)
-        self.__populate_widget_function_lookup(m_widget, self.__branch_report,
-                                               f'Function "{label}"\n{c_hlp}')
+        if self.__ENABLE_BRANCH_REPORT:
+            functions_menu.AppendSeparator()
+            label = 'Create Remote Branch Report'
+            c_hlp = 'Create Remote Branch Report to identify stale branches.'
+            m_widget = functions_menu.Append(wx.ID_ANY, label, c_hlp)
+            self.__populate_widget_function_lookup(m_widget, self.__branch_report,
+                                                   f'Function "{label}"\n{c_hlp}')
 
     def __setup_proposal_options(self, menu_bar):
         options = wx.Menu()
@@ -791,6 +813,74 @@ class OsduApp(wx.Frame):
             Logger.log_error_or_warning('Warning: No missing reference-value workbooks found.')
         else:
             Logger.WIDGET.AppendText('\nCreated:\n{}\n'.format('\n'.join(generator.generated)))
+
+    @staticmethod
+    def __report_active_entities(mid):
+        EntityDependencies.reset()
+        EntityDependencies()
+        lns = ['']
+        lns.extend(
+            f'{g_t.get(EntityDependencies.ENTITY_GROUP, "")}|{g_t.get(EntityDependencies.ENTITY_NAME, "")}'
+            for g_t in EntityDependencies.list_active_entities()
+        )
+        lns.append('')
+        Logger.WIDGET.AppendText('\n'.join(lns))
+
+    @staticmethod
+    def __report_superseded_types(mid):
+        EntityDependencies.reset()
+        EntityDependencies()
+        lns = ['']
+        lns.extend(iter(EntityDependencies.list_superseded_kinds()))
+        lns.append('')
+        Logger.WIDGET.AppendText('\n'.join(lns))
+
+    @staticmethod
+    def __rework_worked_examples_referring_to_superseded_types(mid):
+        EntityDependencies.reset()
+        EntityDependencies()
+        lns =['', 'Reworking Worked example JSON files if necessary...', '']
+        kinds = EntityDependencies.list_superseded_kinds()
+        files = Utility.find_files(Constants.WORKED_EXAMPLES_FOLDER, Constants.SCHEMA_ROOT)
+        md_refs = {}
+        for path in files:
+            if 'Updates' in path:
+                continue
+            text = json.dumps(Utility.load_json(path))
+            for kind in kinds:
+                dep = EntityDependencies.dependency_by_kind(kind)
+                superseded_key = dep.get(Constants.SUPERSEDED_BY_LATEST, '')
+                new_md = f'/{superseded_key.split(Constants.SEPARATOR_UNESCAPED)[-1]}.md'
+                old_md = f'/{kind.split(Constants.SEPARATOR_UNESCAPED)[-1].replace(":", ".")}.md'
+                md_refs[old_md] = new_md
+                if kind in text:
+                    if superseded := EntityDependencies.ENTITY_DEPENDENCIES.get(superseded_key, {}).get(
+                            Constants.SYS_KIND):
+                        lns.append(f'{path}: refers to {kind}, replaced by {superseded}')
+                        text = text.replace(kind, superseded)
+                        Utility.save_json(json.loads(text), path)
+        lns.extend(['', 'Reworking markdown files if necessary...', ''])
+        files = Utility.find_files(Constants.WORKED_EXAMPLES_FOLDER, Constants.SCHEMA_ROOT, search_expression='*.md')
+        for path in files:
+            if 'Updates' in path:
+                continue
+            lines = Utility.load_md(path)
+            text = '\n'.join(lines)
+            changed = False
+            for old_md, new_md in md_refs.items():
+                if old_md in text:
+                    lines = text.split('\n')
+                    for i, line in enumerate(lines):
+                        if old_md in line and 'MigrationGuides' not in line:
+                            lines[i] = line.replace(old_md, new_md)
+                            lns.append(f'{path}: refers to {old_md}, replaced by {new_md}')
+                            changed = True
+                    text = '\n'.join(lines)
+            if changed:
+                Utility.save_md(text.split('\n'), path)
+        lns.append('')
+        Logger.WIDGET.AppendText('\n'.join(lns))
+
 
     @staticmethod
     def __report_reference_value_problems(mid):

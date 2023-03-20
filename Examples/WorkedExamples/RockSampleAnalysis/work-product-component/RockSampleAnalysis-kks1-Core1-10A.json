@@ -1,6 +1,6 @@
 {
   "id": "partition-id:work-product-component--RockSampleAnalysis:KK1-Core1-10A",
-  "kind": "osdu:wks:work-product-component--RockSampleAnalysis:1.1.0",
+  "kind": "osdu:wks:work-product-component--RockSampleAnalysis:1.2.0",
   "meta": [
     {
       "kind": "Unit",
@@ -154,7 +154,9 @@
     "BottomDepth": 2423.26,
     "DepthShiftsID": "partition-id:work-product-component--WellLog:WellLog-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
     "SampleOrientationID": "partition-id:reference-data--SampleOrientationType:Horizontal:",
-    "AnalysisTypeIDs":["partition-id:reference-data--RockSampleAnalysisType:RoutineCoreAnalysis:"],
+    "AnalysisTypeIDs": [
+      "partition-id:reference-data--RockSampleAnalysisType:RoutineCoreAnalysis:"
+    ],
     "RoutineCoreAnalysis": {
       "GrainDensity": 2.643,
       "GrainDensityMeasurementTypeID": "partition-id:reference-data--GrainDensityMeasurementType:BoylesLaw:",
@@ -205,7 +207,7 @@
       {
         "Title": "SamplePreparationDescription",
         "Index": 0,
-        "StringParameter": "Horizontal samples (Suffix A) plugs were drilled and trimmed using chilled Nitrogen gas every 0.30m for routine core analysis (most of the samples were sleeved in nickel with steel screens). The horizontal plugs were cleaned of residual hydrocarbons and salts using warm THF, warm toluene and warm methanol respectively. Hydrocarbon removal was confirmed by gas chromatography analysis of the toluene, while salt removal was indicated by a negative reaction to silver nitrate in the methanol. After cleaning, the samples were dried in a convection oven at 105°C to a constant weight +/- 0.02 g. After drying, the samples were cooled down to room temperature in a desiccator, prior to analysis.",
+        "StringParameter": "Horizontal samples (Suffix A) plugs were drilled and trimmed using chilled Nitrogen gas every 0.30m for routine core analysis (most of the samples were sleeved in nickel with steel screens). The horizontal plugs were cleaned of residual hydrocarbons and salts using warm THF, warm toluene and warm methanol respectively. Hydrocarbon removal was confirmed by gas chromatography analysis of the toluene, while salt removal was indicated by a negative reaction to silver nitrate in the methanol. After cleaning, the samples were dried in a convection oven at 105\u00b0C to a constant weight +/- 0.02 g. After drying, the samples were cooled down to room temperature in a desiccator, prior to analysis.",
         "ParameterKindID": "partition-id:reference-data--ParameterKind:String:",
         "ParameterRoleID": "partition-id:reference-data--ParameterRole:Input:"
       }

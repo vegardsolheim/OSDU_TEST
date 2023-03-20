@@ -1,6 +1,6 @@
 {
   "id": "partition-id:work-product-component--GeoReferencedImage:5b29bf34-0d54-49fb-873e-cf42fbb91d40",
-  "kind": "osdu:wks:work-product-component--GeoReferencedImage:1.0.0",
+  "kind": "osdu:wks:work-product-component--GeoReferencedImage:1.2.0",
   "version": 1562066009929332,
   "acl": {
     "owners": [

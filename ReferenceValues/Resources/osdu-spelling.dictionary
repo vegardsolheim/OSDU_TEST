@@ -376,6 +376,7 @@ ainsidecasing
 aipn
 aiql
 airb
+airguns
 airk
 alat
 albi
@@ -1240,6 +1241,7 @@ binset
 biochronozone
 biocide
 biostrat
+biostratigrapher
 biostratigraphic
 biostratigraphy
 biot
@@ -3222,6 +3224,7 @@ dhcmcu
 dhctp
 dhctt
 dhf
+dhi
 dhln
 dhlp
 dhmtrspd
@@ -3283,6 +3286,7 @@ disaggregated
 disambiguate
 disconformity
 disconnectkillchokelines
+discoverability
 discretisation
 discretized
 discrim
@@ -4199,6 +4203,7 @@ eonbs
 eonothem
 eop
 eopf
+eor
 eosd
 epb
 epdc
@@ -5011,6 +5016,7 @@ foliated
 fomento
 footcandle
 footwall
+foraminifera
 forc
 forcheimer
 forchheimer
@@ -5420,11 +5426,14 @@ gellant
 genv
 geobiology
 geobody
+geochemical
 geochemistry
 geochronologic
 geochronological
+geodesist
 geodesy
 geodip
+geodynamic
 geogcs
 geogmich
 geogram
@@ -5435,10 +5444,13 @@ geomag
 geomat
 geomatics
 geomech
+geomechanic
 geomechanical
 geomechanics
 geomechnanics
 geomorphology
+geoscience
+geoscientist
 geoshare
 geosteering
 geostress
@@ -7982,9 +7994,11 @@ micromho
 micronesia
 micronewton
 microohm
+micropaleontologist
 micropascal
 microplug
 micropoise
+micropore
 micropound
 microradian
 microresistivity
@@ -8178,6 +8192,7 @@ mnz
 mnzd
 moca
 mocp
+modeler
 moduli
 mohm
 mohr
@@ -9259,6 +9274,7 @@ osps
 ossw
 osti
 ostm
+ostracods
 otho
 othr
 otl
@@ -9362,6 +9378,7 @@ paleogene
 paleoproterozoic
 paleozoic
 palynological
+palynologist
 pamb
 pamc
 pamh
@@ -9604,6 +9621,7 @@ petrographic
 petrography
 petrology
 petrophysical
+petrophysicist
 petrophysics
 petrophysicw
 petrowiki
@@ -9948,6 +9966,7 @@ poiry
 polarimetric
 polarimetry
 polariser
+polarisers
 polarizations
 polishdresstestlinertop
 polishdresstestlinertoprunotheractivities
@@ -12617,6 +12636,7 @@ searchanddiscovery
 securewellothersurfaceactivities
 sedb
 sedco
+sedimentologist
 sedrt
 sedt
 segam
@@ -13664,6 +13684,7 @@ stpt
 stqfct
 str
 strai
+stratigrapher
 stratigraphic
 stratigraphically
 stratigraphy
@@ -15202,6 +15223,7 @@ vncm
 vnd
 vnmo
 vnv
+voidage
 voigt
 voivodeship
 volcaniclastic

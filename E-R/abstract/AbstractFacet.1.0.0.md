@@ -15,7 +15,7 @@ FacetRole: Additional context about the nature of a property type. The purpose o
 * Link to &rarr; Proposal workbook [AbstractFacet.1.0.0.xlsx](../../Proposals/abstract/AbstractFacet.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractFacet.1.0.0.json](../../Authoring/abstract/AbstractFacet.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractFacet.1.0.0.json](../../Generated/abstract/AbstractFacet.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource AbstractFacet.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//abstract/AbstractFacet.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource AbstractFacet.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/abstract/AbstractFacet.1.0.0.json)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

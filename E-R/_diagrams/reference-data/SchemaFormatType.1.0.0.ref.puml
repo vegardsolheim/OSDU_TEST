@@ -44,6 +44,7 @@ File.WITSML  →  SchemaFormatTypeID
 FileCollection.Bluware.OpenVDS  →  SchemaFormatTypeID
 FileCollection.Esri.Shape  →  SchemaFormatTypeID
 FileCollection.Generic  →  SchemaFormatTypeID
+FileCollection.SEGD  →  SchemaFormatTypeID
 FileCollection.SEGY  →  SchemaFormatTypeID
 FileCollection.Slb.OpenZGY  →  SchemaFormatTypeID
 }
@@ -60,9 +61,9 @@ class "GenericDataset" <<dataset>> {
 SchemaFormatTypeID
 }
 }
-"Abstract" -->  "SchemaFormatType" 
-"Manifest" -->  "SchemaFormatType" 
-"Dataset" -->  "SchemaFormatType" 
+"Abstract" -->  "SchemaFormatType"
+"Manifest" -->  "SchemaFormatType"
+"Dataset" -->  "SchemaFormatType"
 abstract "AbstractReferenceType" <<Abstraction>>
 "SchemaFormatType" -right-|>  "AbstractReferenceType"
 }

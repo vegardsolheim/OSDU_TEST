@@ -40,6 +40,7 @@ PerforationJob  →  VerticalMeasurement.VerticalReferenceEntityID
 RockSample  →  VerticalMeasurement.VerticalReferenceEntityID
 RockSampleAnalysis  →  VerticalMeasurement.VerticalReferenceEntityID
 SeismicAcquisitionSurvey  →  VerticalMeasurement.VerticalReferenceEntityID
+TubularAssembly  →  VerticalMeasurement.VerticalReferenceEntityID
 Well  →  VerticalMeasurements[].VerticalReferenceEntityID
 WellLog  →  SeismicReferenceElevation.VerticalReferenceEntityID
 WellLog  →  VerticalMeasurement.VerticalReferenceEntityID
@@ -105,6 +106,7 @@ ReceiverConfigurations[].WellboreID
 SourceConfigurations[].SourceWellboreID
 }
 class "SurveyProgram" <<master-data>> {
+SurveySections[].WellboreID
 WellboreID
 }
 class "WellActivityProgram" <<master-data>> {

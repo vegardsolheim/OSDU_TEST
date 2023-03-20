@@ -12,7 +12,7 @@ The business rule is a collection of one or more data rule sets with their run s
 * Link to &rarr; Proposal workbook [AbstractBusinessRule.1.0.0.xlsx](../../Proposals/abstract/AbstractBusinessRule.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractBusinessRule.1.0.0.json](../../Authoring/abstract/AbstractBusinessRule.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractBusinessRule.1.0.0.json](../../Generated/abstract/AbstractBusinessRule.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource AbstractBusinessRule.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//abstract/AbstractBusinessRule.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource AbstractBusinessRule.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/abstract/AbstractBusinessRule.1.0.0.json)
 * Link to worked examples in context &rarr; [Topic: Usage of `work-product-component--DataQuality`](../../Examples/WorkedExamples/DataQuality/README.md)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -67,6 +67,7 @@ The business rule is a collection of one or more data rule sets with their run s
 |-----|-----|-----|-----|-----|
 | Included by | [DataQuality.1.0.0](../work-product-component/DataQuality.1.0.0.md) | BusinessRules | one |  |
 | Included by | [DataQuality.1.1.0](../work-product-component/DataQuality.1.1.0.md) | BusinessRules | one |  |
+| Included by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | BusinessRules | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

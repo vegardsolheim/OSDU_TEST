@@ -11,7 +11,7 @@ A list of alternative names for an object.  The preferred name is in a separate,
 * Link to &rarr; Proposal workbook [AbstractAliasNames.1.0.0.xlsx](../../Proposals/abstract/AbstractAliasNames.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractAliasNames.1.0.0.json](../../Authoring/abstract/AbstractAliasNames.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractAliasNames.1.0.0.json](../../Generated/abstract/AbstractAliasNames.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource AbstractAliasNames.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//abstract/AbstractAliasNames.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource AbstractAliasNames.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/abstract/AbstractAliasNames.1.0.0.json)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
@@ -68,6 +68,7 @@ A list of alternative names for an object.  The preferred name is in a separate,
 | Included by | [AbstractMaster.1.1.0](AbstractMaster.1.1.0.md) | NameAliases[] | many (as array) |  |
 | Included by | [AbstractProject.1.0.0](AbstractProject.1.0.0.md) | ProjectNames[] | many (as array) | Deprecated |
 | Included by | [AbstractReferenceType.1.0.0](AbstractReferenceType.1.0.0.md) | NameAlias[] | many (as array) |  |
+| Included by | [AbstractWPCGroupType.1.1.0](AbstractWPCGroupType.1.1.0.md) | NameAliases[] | many (as array) |  |
 | Included by | [Basin.1.0.0](../master-data/Basin.1.0.0.md) | BasinNameAliases[] | many (as array) | Deprecated |
 | Included by | [Field.1.0.0](../master-data/Field.1.0.0.md) | FieldNameAliases[] | many (as array) | Deprecated |
 | Included by | [GeoPoliticalEntity.1.0.0](../master-data/GeoPoliticalEntity.1.0.0.md) | GeoPoliticalEntityNameAliases[] | many (as array) | Deprecated |

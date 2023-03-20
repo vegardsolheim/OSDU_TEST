@@ -12,7 +12,7 @@ A planned evaluation on a drilling operation
 * Link to &rarr; Proposal workbook [EvaluationPlan.1.0.0.xlsx](../../Proposals/master-data/EvaluationPlan.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema EvaluationPlan.1.0.0.json](../../Authoring/master-data/EvaluationPlan.1.0.0.json)
 * Link to &rarr; [Generated Schema EvaluationPlan.1.0.0.json](../../Generated/master-data/EvaluationPlan.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource EvaluationPlan.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//master-data/EvaluationPlan.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource EvaluationPlan.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/master-data/EvaluationPlan.1.0.0.json)
 * Link to &rarr; [Example Record EvaluationPlan.1.0.0.json](../../Examples/master-data/EvaluationPlan.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -214,7 +214,7 @@ A planned evaluation on a drilling operation
 |data.ReservoirEvaluations[].PackerDepth| |number|optional|Packer Depth|Depth of the Packer while running the DST|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.ReservoirEvaluations[].PerforationNumber| |number|optional|Perforation Number|Sequential number of the perforation that the DST is running through|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.ReservoirEvaluations[].DepthPerforationTop| |number|optional|Depth Perforation Top|Perforation Top Depth for the DST to run through. Depth relative to Planned wellbore ZDP. Navigate via WellboreID to the side-car WellPlanningWellbore, which holds the depth reference in data.VerticalMeasurement.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.ReservoirEvaluations[].HoleSectionID &rarr; [HoleSection](HoleSection.1.1.0.md)| |string|optional|Hole Section ID|Description of the Hole Section in which the evaluation will be performed|<code>^[\w\-\.]+:master-data\-\-HoleSection:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [HoleSection](HoleSection.1.1.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.ReservoirEvaluations[].HoleSectionID &rarr; [HoleSection](HoleSection.1.2.0.md)| |string|optional|Hole Section ID|Description of the Hole Section in which the evaluation will be performed|<code>^[\w\-\.]+:master-data\-\-HoleSection:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [HoleSection](HoleSection.1.2.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.ReservoirEvaluations[].DepthPerforationBase| |number|optional|Depth Perforation Base|Perforation Base Depth for the DST to run through. Depth relative to Planned wellbore ZDP. Navigate via WellboreID to the side-car WellPlanningWellbore, which holds the depth reference in data.VerticalMeasurement.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.ReservoirEvaluations[].TestTimeDuration| |number|optional|Test Time Duration|Planned test duration|(No pattern)|(No format)|UOM:time|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.ReservoirEvaluations[].TestIntervalLength| |number|optional|Test Interval Length|Planned test length|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -240,9 +240,12 @@ A planned evaluation on a drilling operation
 | Referred to by | [AbstractWPCActivity.1.1.0](../abstract/AbstractWPCActivity.1.1.0.md) | ParentProjectID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.0.0](../work-product-component/DataQuality.1.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.1.0](../work-product-component/DataQuality.1.1.0.md) | EvaluatedRecordID | one | Untyped relationship |
+| Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
+| Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [WellActivityProgram.1.0.0](WellActivityProgram.1.0.0.md) | Phases[].EvaluationPlanID | many (as array) |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

@@ -13,7 +13,7 @@ The reference-data type holding a StandardsOrganisation, e.g. ISO, IOGP, Energis
 * Link to &rarr; Proposal workbook [schema-StandardsOrganisation.1.0.0.xlsx](../../Proposals/reference-data/schema-StandardsOrganisation.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema StandardsOrganisation.1.0.0.json](../../Authoring/reference-data/StandardsOrganisation.1.0.0.json)
 * Link to &rarr; [Generated Schema StandardsOrganisation.1.0.0.json](../../Generated/reference-data/StandardsOrganisation.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource StandardsOrganisation.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//reference-data/StandardsOrganisation.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource StandardsOrganisation.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/StandardsOrganisation.1.0.0.json)
 * Link to &rarr; [Example Record StandardsOrganisation.1.0.0.json](../../Examples/reference-data/StandardsOrganisation.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -176,13 +176,15 @@ The reference-data type holding a StandardsOrganisation, e.g. ISO, IOGP, Energis
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md) | DefinitionOrganisationID | one |  |
 | Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
-| Referred to by | [DenormalizationAndCounterConfiguration.1.0.0](DenormalizationAndCounterConfiguration.1.0.0.md) | Configurations[].PrioritizedIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
 | Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
+| Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [LogCurveType.1.1.0](LogCurveType.1.1.0.md) | AcquisitionCompanyID | one |  |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

@@ -15,9 +15,8 @@ System-level object containing business and technical metadata for an external O
 * Link to &rarr; Proposal workbook [ConnectedSourceRegistryEntry.1.1.0.xlsx](../../Proposals/master-data/ConnectedSourceRegistryEntry.1.1.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema ConnectedSourceRegistryEntry.1.1.0.json](../../Authoring/master-data/ConnectedSourceRegistryEntry.1.1.0.json)
 * Link to &rarr; [Generated Schema ConnectedSourceRegistryEntry.1.1.0.json](../../Generated/master-data/ConnectedSourceRegistryEntry.1.1.0.json)
-* Link to &rarr; [Community Schema Registration Resource ConnectedSourceRegistryEntry.1.1.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//master-data/ConnectedSourceRegistryEntry.1.1.0.json)
+* Link to &rarr; [Community Schema Registration Resource ConnectedSourceRegistryEntry.1.1.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/master-data/ConnectedSourceRegistryEntry.1.1.0.json)
 * Link to &rarr; [Example Record ConnectedSourceRegistryEntry.1.1.0.json](../../Examples/master-data/ConnectedSourceRegistryEntry.1.1.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
-* Link to worked examples in context &rarr; [Topic: Reference Value Mappings (Ingestion)](../../Examples/WorkedExamples/ReferenceValueMappings/README.md)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
@@ -203,9 +202,12 @@ System-level object containing business and technical metadata for an external O
 | Referred to by | [ConnectedSourceDataJob.1.3.0](ConnectedSourceDataJob.1.3.0.md) | ConnectedSourceRegistryEntryID | one |  |
 | Referred to by | [DataQuality.1.0.0](../work-product-component/DataQuality.1.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.1.0](../work-product-component/DataQuality.1.1.0.md) | EvaluatedRecordID | one | Untyped relationship |
+| Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
+| Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

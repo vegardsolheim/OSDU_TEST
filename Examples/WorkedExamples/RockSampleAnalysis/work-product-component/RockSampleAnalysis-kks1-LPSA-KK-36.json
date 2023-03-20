@@ -1,6 +1,6 @@
 {
   "id": "partition-id:work-product-component--RockSampleAnalysis:KKS1-LPSA-KK-36",
-  "kind": "osdu:wks:work-product-component--RockSampleAnalysis:1.1.0",
+  "kind": "osdu:wks:work-product-component--RockSampleAnalysis:1.2.0",
   "meta": [
     {
       "kind": "Unit",
@@ -15,7 +15,7 @@
     {
       "kind": "Unit",
       "name": "mm",
-        "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":0.001,\"c\":1.0,\"d\":0.0},\"symbol\":\"mm\",\"baseMeasurement\":{\"ancestry\":\"L\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":0.001,\"c\":1.0,\"d\":0.0},\"symbol\":\"mm\",\"baseMeasurement\":{\"ancestry\":\"L\",\"type\":\"UM\"},\"type\":\"UAD\"}",
       "unitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:mm:",
       "propertyNames": [
         "MedianGrainSize"
@@ -115,7 +115,9 @@
     "TopDepth": 2434.97,
     "BottomDepth": 2434.97,
     "DepthShiftsID": "partition-id:work-product-component--WellLog:WellLog-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
-    "AnalysisTypeIDs":["partition-id:reference-data--RockSampleAnalysisType:GrainSizeAnalysis:"],
+    "AnalysisTypeIDs": [
+      "partition-id:reference-data--RockSampleAnalysisType:GrainSizeAnalysis:"
+    ],
     "GrainSizeAnalysis": {
       "GrainSizeMethodTypeID": "namespace:reference-data--GrainSizeAnalysisMethod:LPSA:",
       "GrainSizeClassificationSchemeID": "namespace:reference-data--GrainSizeClassificationScheme:WesternAustraliaOffshore-6-Classes:",

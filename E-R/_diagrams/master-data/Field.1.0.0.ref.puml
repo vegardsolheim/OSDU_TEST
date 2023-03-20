@@ -118,8 +118,10 @@ RockImage  →  GeoContexts[].FieldID
 RockSampleAnalysis  →  GeoContexts[].FieldID
 SealedSurfaceFramework  →  GeoContexts[].FieldID
 SealedVolumeFramework  →  GeoContexts[].FieldID
+SeismicAcquisitionDocuments  →  GeoContexts[].FieldID
 SeismicBinGrid  →  GeoContexts[].FieldID
 SeismicFault  →  GeoContexts[].FieldID
+SeismicFieldTraceData  →  GeoContexts[].FieldID
 SeismicHorizon  →  GeoContexts[].FieldID
 SeismicLineGeometry  →  GeoContexts[].FieldID
 SeismicTraceData  →  GeoContexts[].FieldID

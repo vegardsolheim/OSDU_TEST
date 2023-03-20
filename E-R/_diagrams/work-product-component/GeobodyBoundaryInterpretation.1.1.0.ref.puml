@@ -1,0 +1,74 @@
+@startuml
+hide methods
+skinparam groupInheritance 2
+skinparam class {
+    ArrowColor Black
+    BorderColor Black
+    BackgroundColor<<master-data>> LightSalmon
+    BackgroundColor<<work-product-component>> Gold
+    BackgroundColor<<abstract>> LightSteelBlue
+    BackgroundColor<<dataset>> Ivory
+    BackgroundColor<<reference-data>> Turquoise
+    BackgroundColor<<Abstraction>> LightSkyBlue
+    BackgroundColor<<error>> Red
+    BackgroundColor<<Activity>> LightSkyBlue
+    BackgroundColor<<ReferenceType>> LightSkyBlue
+    BackgroundColor<<WorkProductComponent>> LightSkyBlue
+    BackgroundColor<<Project>> LightSkyBlue
+    BackgroundColor<<File>> LightSkyBlue
+    BackgroundColor<<FileCollection>> LightSkyBlue
+    BackgroundColor<<MasterData>> LightSkyBlue
+    BackgroundColor<<nested array>> WhiteSmoke
+    BackgroundColor<<nested>> WhiteSmoke
+    packageStyle rectangle
+}
+package "GeobodyBoundaryInterpretation Referenced-by View" <<rectangle>>
+{
+class "<size:24>GeobodyBoundaryInterpretation</size>" as GeobodyBoundaryInterpretation <<work-product-component>>
+left to right direction
+class "GeobodyBoundaryInterpretation" <<work-product-component>>
+package "abstract Entities" as Abstract <<frame>>
+{
+abstract "AbstractGridRepresentation" <<abstract>> {
+GpGridRepresentation  →  InterpretationID
+IjkGridRepresentation  →  InterpretationID
+UnstructuredColumnLayerGridRepresentation  →  InterpretationID
+UnstructuredGridRepresentation  →  InterpretationID
+}
+abstract "AbstractRepresentation" <<abstract>> {
+GenericRepresentation  →  InterpretationID
+GridConnectionSetRepresentation  →  InterpretationID
+IjkGridNumericalAquiferRepresentation  →  InterpretationID
+SealedSurfaceFramework  →  InterpretationID
+SealedVolumeFramework  →  InterpretationID
+SeismicFault  →  InterpretationID
+SeismicHorizon  →  InterpretationID
+SubRepresentation  →  InterpretationID
+UnsealedSurfaceFramework  →  InterpretationID
+}
+}
+package "work-product-component Entities" as WorkProductComponent <<frame>>
+{
+class "GridConnectionSetRepresentation" <<work-product-component>> {
+InterpretationIDs[]
+}
+class "ReservoirCompartmentInterpretation" <<work-product-component>> {
+BoundaryIDs[]
+}
+class "StructuralOrganizationInterpretation" <<work-product-component>> {
+GeobodyBoundaryInterpretationIDs[]
+}
+class "WellboreIntervalSet" <<work-product-component>> {
+Intervals[].StartBoundaryInterpretationID
+Intervals[].StopBoundaryInterpretationID
+}
+class "WellboreMarkerSet" <<work-product-component>> {
+Markers[].InterpretationID
+}
+}
+"Abstract" -->  "GeobodyBoundaryInterpretation"
+"WorkProductComponent" -->  "GeobodyBoundaryInterpretation"
+abstract "AbstractWPCGroupType" <<Abstraction>>
+"GeobodyBoundaryInterpretation" -right-|>  "AbstractWPCGroupType"
+}
+@enduml

@@ -12,7 +12,7 @@ Properties shared with all master-data schema instances.
 * Link to &rarr; Proposal workbook [AbstractMaster.1.1.0.xlsx](../../Proposals/abstract/AbstractMaster.1.1.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractMaster.1.1.0.json](../../Authoring/abstract/AbstractMaster.1.1.0.json)
 * Link to &rarr; [Generated Schema AbstractMaster.1.1.0.json](../../Generated/abstract/AbstractMaster.1.1.0.json)
-* Link to &rarr; [Community Schema Registration Resource AbstractMaster.1.1.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//abstract/AbstractMaster.1.1.0.json)
+* Link to &rarr; [Community Schema Registration Resource AbstractMaster.1.1.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/abstract/AbstractMaster.1.1.0.json)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
@@ -103,6 +103,7 @@ Properties shared with all master-data schema instances.
 | Included by | [ConnectedSourceRegistryEntry.1.2.0](../master-data/ConnectedSourceRegistryEntry.1.2.0.md) | allOf | one |  |
 | Included by | [Coring.1.0.0](../master-data/Coring.1.0.0.md) | allOf | one |  |
 | Included by | [HoleSection.1.1.0](../master-data/HoleSection.1.1.0.md) | allOf | one |  |
+| Included by | [HoleSection.1.2.0](../master-data/HoleSection.1.2.0.md) | allOf | one |  |
 | Included by | [IsolatedInterval.1.0.0](../master-data/IsolatedInterval.1.0.0.md) | allOf | one |  |
 | Included by | [OperationsReport.1.1.0](../master-data/OperationsReport.1.1.0.md) | allOf | one |  |
 | Included by | [OperationsReport.1.2.0](../master-data/OperationsReport.1.2.0.md) | allOf | one |  |
@@ -114,8 +115,10 @@ Properties shared with all master-data schema instances.
 | Included by | [Rig.1.1.0](../master-data/Rig.1.1.0.md) | allOf | one |  |
 | Included by | [RockSample.1.0.0](../master-data/RockSample.1.0.0.md) | allOf | one |  |
 | Included by | [SeismicAcquisitionSurvey.1.2.0](../master-data/SeismicAcquisitionSurvey.1.2.0.md) | allOf | one |  |
+| Included by | [SeismicAcquisitionSurvey.1.3.0](../master-data/SeismicAcquisitionSurvey.1.3.0.md) | allOf | one |  |
 | Included by | [SeismicProcessingProject.1.2.0](../master-data/SeismicProcessingProject.1.2.0.md) | allOf | one |  |
 | Included by | [StorageFacility.1.1.0](../master-data/StorageFacility.1.1.0.md) | allOf | one |  |
+| Included by | [SurveyProgram.1.1.0](../master-data/SurveyProgram.1.1.0.md) | allOf | one |  |
 | Included by | [Well.1.1.0](../master-data/Well.1.1.0.md) | allOf | one |  |
 | Included by | [Well.1.2.0](../master-data/Well.1.2.0.md) | allOf | one |  |
 | Included by | [WellActivity.1.0.0](../master-data/WellActivity.1.0.0.md) | allOf | one |  |

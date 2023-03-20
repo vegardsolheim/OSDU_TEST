@@ -15,7 +15,7 @@ Scheduling, data fetch, and ingestion configuration for automated jobs against a
 * Link to &rarr; Proposal workbook [ConnectedSourceDataJob.1.2.0.xlsx](../../Proposals/master-data/ConnectedSourceDataJob.1.2.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema ConnectedSourceDataJob.1.2.0.json](../../Authoring/master-data/ConnectedSourceDataJob.1.2.0.json)
 * Link to &rarr; [Generated Schema ConnectedSourceDataJob.1.2.0.json](../../Generated/master-data/ConnectedSourceDataJob.1.2.0.json)
-* Link to &rarr; [Community Schema Registration Resource ConnectedSourceDataJob.1.2.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//master-data/ConnectedSourceDataJob.1.2.0.json)
+* Link to &rarr; [Community Schema Registration Resource ConnectedSourceDataJob.1.2.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/master-data/ConnectedSourceDataJob.1.2.0.json)
 * Link to &rarr; [Example Record ConnectedSourceDataJob.1.2.0.json](../../Examples/master-data/ConnectedSourceDataJob.1.2.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -185,9 +185,12 @@ Scheduling, data fetch, and ingestion configuration for automated jobs against a
 | Referred to by | [ConnectedSource.Generic.1.0.0](../dataset/ConnectedSource.Generic.1.0.0.md) | ConnectedSourceDataJobID | one |  |
 | Referred to by | [DataQuality.1.0.0](../work-product-component/DataQuality.1.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.1.0](../work-product-component/DataQuality.1.1.0.md) | EvaluatedRecordID | one | Untyped relationship |
+| Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
+| Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

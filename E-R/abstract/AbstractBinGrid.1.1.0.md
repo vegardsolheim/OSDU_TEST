@@ -12,7 +12,7 @@ The shared properties for a bin grid.
 * Link to &rarr; Proposal workbook [AbstractBinGrid.1.1.0.xlsx](../../Proposals/abstract/AbstractBinGrid.1.1.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractBinGrid.1.1.0.json](../../Authoring/abstract/AbstractBinGrid.1.1.0.json)
 * Link to &rarr; [Generated Schema AbstractBinGrid.1.1.0.json](../../Generated/abstract/AbstractBinGrid.1.1.0.json)
-* Link to &rarr; [Community Schema Registration Resource AbstractBinGrid.1.1.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//abstract/AbstractBinGrid.1.1.0.json)
+* Link to &rarr; [Community Schema Registration Resource AbstractBinGrid.1.1.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/abstract/AbstractBinGrid.1.1.0.json)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
@@ -91,7 +91,9 @@ The shared properties for a bin grid.
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Included by | [GeoReferencedImage.1.1.0](../work-product-component/GeoReferencedImage.1.1.0.md) | EmbeddedBinGrid | one |  |
+| Included by | [GeoReferencedImage.1.2.0](../work-product-component/GeoReferencedImage.1.2.0.md) | EmbeddedBinGrid | one |  |
 | Included by | [SeismicBinGrid.1.1.0](../work-product-component/SeismicBinGrid.1.1.0.md) | allOf | one |  |
+| Included by | [SeismicBinGrid.1.2.0](../work-product-component/SeismicBinGrid.1.2.0.md) | allOf | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

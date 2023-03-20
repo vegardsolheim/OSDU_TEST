@@ -20,7 +20,7 @@ related to them, usually as the outcome of the activity, and typically by observ
 
 ## 9.2 Seismic Acquisition Survey
 
-The [Seismic Acquisition Survey](../../E-R/master-data/SeismicAcquisitionSurvey.1.2.0.md) is the activity of fielding
+The [Seismic Acquisition Survey](../../E-R/master-data/SeismicAcquisitionSurvey.1.3.0.md) is the activity of fielding
 personnel and material to record seismic data; that is, to observe the elastic response of the earth. The outcome is
 field seismic data plus a number of ancillary products that provide context to the seismic data, such as navigation
 files and observer logs. Navigation files, it should be noted, describe the layout of the surface equipment (energy
@@ -33,6 +33,17 @@ parameters.
 Recently, SeismicAcquisitionSurvey has been extended to support Vertical Seismic Profiles (VSP). Details are 
 demonstrated in the worked example section for 
 [Time Depth Curves and VSP](../../Examples/WorkedExamples/CheckshotVSP/README.md). 
+
+Tightly related to the acquisition are the seismic field data and documents. Reports, navigation, observer logs, etc.,
+are grouped in the [SeismicAcquisitionDocuments](../../E-R/work-product-component/SeismicAcquisitionDocuments.1.0.0.md).
+The type contains named references to the files and datasets containing the file references.
+
+The raw seismic acquisition data are managed by the [SeismicFieldTraceData](../../E-R/work-product-component/SeismicFieldTraceData.1.0.0.md).
+
+SeismicAcquisitionDocuments and SeismicFieldTraceData refer to the 
+[SeismicAcquisitionSurvey](../../E-R/master-data/SeismicAcquisitionSurvey.1.3.0.md) as their logical parent.
+
+![SeismicFieldData.png](Illustrations/09/SeismicFieldData.png)
 
 ## 9.3 Seismic Processing Project
 
@@ -72,7 +83,7 @@ Figure 1.
 - A Processing project reflects all the Acquisition surveys that contribute to it so that merged volumes can maintain
   their provenance
 - A [trace dataset](../../E-R/work-product-component/SeismicTraceData.1.3.0.md) may relate to
-  its [Acquisition survey](../../E-R/master-data/SeismicAcquisitionSurvey.1.2.0.md) if there is only one or a chief one,
+  its [Acquisition survey](../../E-R/master-data/SeismicAcquisitionSurvey.1.3.0.md) if there is only one or a chief one,
   but a merged dataset needs to rely on its relation to
   the [Processing project](../../E-R/master-data/SeismicProcessingProject.1.1.0.md)
 
@@ -217,7 +228,10 @@ For fault interpretation representations OSDU offers two ways of aggregation int
       by acquiring new 3D seismic over an existing 3D survey, typically using the previous 3D survey geometry
 
 4D is more of a process than an explicit data type. The term '4D' is sometimes used as shorthand to describe reservoir
-monitoring, simulation, & forward casting utilizing 4D seismic; this document does not expand beyond the seismic itself
+monitoring, simulation, & forward casting utilizing 4D seismic; this document does not expand beyond the seismic itself.
+
+SeismicAcquisitionSurveys can become part of a time-lapse series. From schema version 1.3.0 on, SeismicAcquisitionSurvey
+has `data.PrecedingTimeLapseSurveyID` referring to the preceding survey.
 
 Please refer to the WorkedExamples section for further details:
 * [Seismic 4D](../../Examples/WorkedExamples/Seismic4D/README.md)

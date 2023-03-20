@@ -9,12 +9,12 @@ A section of a wellbore of a constant diameter
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--HoleSection:1.0.0`
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
-* **Superseded by** &rarr; [`osdu:wks:master-data--HoleSection:1.1.0`](HoleSection.1.1.0.md)
+* **Superseded by** &rarr; [`osdu:wks:master-data--HoleSection:1.1.0`](HoleSection.1.1.0.md); **latest version**  &rarr; [`osdu:wks:master-data--HoleSection:1.2.0`](HoleSection.1.2.0.md)
 * **Migration Guide (M15)** [`osdu:wks:master-data--HoleSection:1.0.0` &rarr; `osdu:wks:master-data--HoleSection:1.1.0`](../../Guides/MigrationGuides/M15/HoleSection.1.0.0.md)
 * Link to &rarr; Proposal workbook [HoleSection.1.0.0.xlsx](../../Proposals/master-data/HoleSection.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema HoleSection.1.0.0.json](../../Authoring/master-data/HoleSection.1.0.0.json)
 * Link to &rarr; [Generated Schema HoleSection.1.0.0.json](../../Generated/master-data/HoleSection.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource HoleSection.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//master-data/HoleSection.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource HoleSection.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/master-data/HoleSection.1.0.0.json)
 * Link to &rarr; [Example Record HoleSection.1.0.0.json](../../Examples/master-data/HoleSection.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -163,12 +163,16 @@ A section of a wellbore of a constant diameter
 | Referred to by | [CasingDesign.1.0.0](CasingDesign.1.0.0.md) | HoleSectionID | one |  |
 | Referred to by | [DataQuality.1.0.0](../work-product-component/DataQuality.1.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.1.0](../work-product-component/DataQuality.1.1.0.md) | EvaluatedRecordID | one | Untyped relationship |
+| Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [EvaluationPlan.1.0.0](EvaluationPlan.1.0.0.md) | ReservoirEvaluations[].HoleSectionID | many (as array) |  |
 | Referred to by | [FluidsProgram.1.0.0](FluidsProgram.1.0.0.md) | FluidIntervals[].HoleSectionID | many (as array) |  |
 | Referred to by | [FormationIntegrityTest.1.0.0](../work-product-component/FormationIntegrityTest.1.0.0.md) | HoleSectionID | one |  |
+| Referred to by | [FormationIntegrityTest.1.1.0](../work-product-component/FormationIntegrityTest.1.1.0.md) | HoleSectionID | one |  |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
+| Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [RigUtilization.1.0.0](RigUtilization.1.0.0.md) | HoleSectionId | one |  |
 | Referred to by | [WellboreArchitecture.1.0.0](WellboreArchitecture.1.0.0.md) | HoleSectionIDs[] | many (as array) |  |
 | Referred to by | [WellPlanningWellbore.1.0.0](WellPlanningWellbore.1.0.0.md) | HoleSectionID | one |  |

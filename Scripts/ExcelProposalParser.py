@@ -817,7 +817,9 @@ class ProposalRecord(object):
                 if gt := EntityDependencies.group_type_for_entity_name(en):
                     gts.append(gt)
                 else:
-                    return ref_gty  # give up
+                    return Constants.WORKBOOK_ARRAY_SEPARATOR.join(['master-data', 'reference-data',
+                                                                    'work-product-component', 'work-product',
+                                                                    'dataset'])  # give up
             ref_gty = Constants.WORKBOOK_ARRAY_SEPARATOR.join(gts)
         return ref_gty
 

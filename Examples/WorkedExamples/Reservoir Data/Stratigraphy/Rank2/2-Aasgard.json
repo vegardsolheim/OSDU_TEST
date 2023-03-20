@@ -1,6 +1,6 @@
 {
   "id": "partition-id:work-product-component--StratigraphicUnitInterpretation:Aasgard-",
-  "kind": "osdu:wks:work-product-component--StratigraphicUnitInterpretation:1.0.0",
+  "kind": "osdu:wks:work-product-component--StratigraphicUnitInterpretation:1.1.0",
   "version": 1608119544929332,
   "acl": {
     "owners": [
@@ -32,7 +32,7 @@
   "meta": [],
   "data": {
     "IsDiscoverable": true,
-    "Name": "Åsgard",
+    "Name": "\u00c5sgard",
     "GeoContexts": [
       {
         "FieldID": "partition-id:master-data--Field:Gudrun:",
@@ -45,7 +45,7 @@
     "OlderPossibleAge": 145.0,
     "YoungerPossibleAge": 119.0,
     "FeatureID": "partition-id:work-product-component--LocalRockVolumeFeature:Aasgard-:",
-    "FeatureName": "Åsgard",
+    "FeatureName": "\u00c5sgard",
     "DepositionGeometryTypeID": "partition-id:reference-data--DepositionGeometryType:ParallelToTop:",
     "StratigraphicRoleTypeID": "partition-id:reference-data--StratigraphicRoleType:Lithostratigraphic:",
     "MinimumThickness": 2.0,

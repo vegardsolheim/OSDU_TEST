@@ -13,7 +13,13 @@ collection._ Both previous value codes have been shortened and deprecated, one m
 
 # Schema Changes
 
+* Changed Description
+  * Old Description: _A reference value type for Sidewall Cores._
+  * New Description: **_A type of sidewall core based on the method of collection._**
+
 **_No Schema Changes._**
+
+[//]: # "End of section Schema Changes"
 
 # Reference Data Changes
 
@@ -33,6 +39,8 @@ collection._ Both previous value codes have been shortened and deprecated, one m
 [Back to TOC](#TOC)
 
 ---
+
+[//]: # "End of section Reference Data Changes"
 
 # Links
 

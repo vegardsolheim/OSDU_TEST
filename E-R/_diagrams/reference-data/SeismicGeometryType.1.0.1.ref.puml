@@ -1,0 +1,47 @@
+@startuml
+hide methods
+skinparam groupInheritance 2
+skinparam class {
+    ArrowColor Black
+    BorderColor Black
+    BackgroundColor<<master-data>> LightSalmon
+    BackgroundColor<<work-product-component>> Gold
+    BackgroundColor<<abstract>> LightSteelBlue
+    BackgroundColor<<dataset>> Ivory
+    BackgroundColor<<reference-data>> Turquoise
+    BackgroundColor<<Abstraction>> LightSkyBlue
+    BackgroundColor<<error>> Red
+    BackgroundColor<<Activity>> LightSkyBlue
+    BackgroundColor<<ReferenceType>> LightSkyBlue
+    BackgroundColor<<WorkProductComponent>> LightSkyBlue
+    BackgroundColor<<Project>> LightSkyBlue
+    BackgroundColor<<File>> LightSkyBlue
+    BackgroundColor<<FileCollection>> LightSkyBlue
+    BackgroundColor<<MasterData>> LightSkyBlue
+    BackgroundColor<<nested array>> WhiteSmoke
+    BackgroundColor<<nested>> WhiteSmoke
+    packageStyle rectangle
+}
+package "SeismicGeometryType Referenced-by View" <<rectangle>>
+{
+class "<size:16>SeismicGeometryType</size>" as SeismicGeometryType <<reference-data>>
+left to right direction
+class "SeismicGeometryType" <<reference-data>>
+package "master-data Entities" as MasterData <<frame>>
+{
+class "SeismicAcquisitionSurvey" <<master-data>> {
+SeismicGeometryTypeID
+}
+}
+package "reference-data Entities" as ReferenceData <<frame>>
+{
+class "SeismicGeometryType" <<reference-data>> {
+ParentID
+}
+}
+"MasterData" -->  "SeismicGeometryType"
+"ReferenceData" -->  "SeismicGeometryType"
+abstract "AbstractReferenceType" <<Abstraction>>
+"SeismicGeometryType" -right-|>  "AbstractReferenceType"
+}
+@enduml

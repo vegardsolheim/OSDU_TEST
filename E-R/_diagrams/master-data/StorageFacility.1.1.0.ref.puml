@@ -33,7 +33,14 @@ abstract "AbstractStorageLocation" <<abstract>> {
 RockSample  →  SampleStorageLocations[].StorageFacilityID
 }
 }
-"Abstract" -->  "StorageFacility" 
+package "dataset Entities" as Dataset <<frame>>
+{
+class "FileCollection·SEGD" <<dataset>> {
+StorageFacilityID
+}
+}
+"Abstract" -->  "StorageFacility"
+"Dataset" -->  "StorageFacility"
 abstract "AbstractMaster" <<Abstraction>>
 "StorageFacility" -right-|>  "AbstractMaster"
 }

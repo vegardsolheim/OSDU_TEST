@@ -134,8 +134,10 @@ RockImage  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 RockSampleAnalysis  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 SealedSurfaceFramework  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 SealedVolumeFramework  →  TechnicalAssurances[].TechnicalAssuranceTypeID
+SeismicAcquisitionDocuments  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 SeismicBinGrid  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 SeismicFault  →  TechnicalAssurances[].TechnicalAssuranceTypeID
+SeismicFieldTraceData  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 SeismicHorizon  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 SeismicLineGeometry  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 SeismicTraceData  →  TechnicalAssurances[].TechnicalAssuranceTypeID

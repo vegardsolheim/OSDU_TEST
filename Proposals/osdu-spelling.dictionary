@@ -20,6 +20,7 @@ astm
 auth
 autotracked
 avg
+azimuths
 azr
 b
 baid
@@ -36,6 +37,7 @@ biostratigraphic
 biostratigraphy
 bipm
 bluware
+bomford
 boolean
 bottomhole
 bsee
@@ -91,6 +93,7 @@ datums
 dayrate
 dbf
 dd
+ddm
 ddmmyyyy
 ddms
 deconvolution
@@ -365,6 +368,7 @@ qc
 radarsat
 raster
 ravinement
+reamer
 regex
 reprojected
 resistivity
@@ -373,6 +377,7 @@ resqml
 resurveying
 retarder
 rev2
+rfc
 rheological
 rheology
 rheometer
@@ -392,6 +397,7 @@ sarid
 scalability
 schemas
 schlumberger
+segd
 segy
 seismic2d
 seismic3d
@@ -454,6 +460,7 @@ tls
 tol
 topdrive
 topologically
+tortuosity
 totco
 tr
 traceability

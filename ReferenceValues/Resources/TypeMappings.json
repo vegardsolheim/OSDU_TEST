@@ -131,6 +131,14 @@
     "AliasName": "PPDM Alias/Alternate Name",
     "OSDU": "BasinType"
   },
+  "Image Lighting Condition": {
+    "AliasName": "PPDM Alias/Alternate Name",
+    "OSDU": "ImageLightingCondition"
+  },
+  "Image Lighting Type": {
+    "AliasName": "PPDM List Name",
+    "OSDU": "ImageLightingCondition"
+  },
   "Lahee Class": {
     "AliasName": "PPDM List Name",
     "OSDU": "LaheeClass"
