@@ -31,6 +31,7 @@
             "RelatedObjectsSpec": {
               "RelatedObjectID": "data.GeoContexts[].GeoPoliticalEntityID",
               "RelatedObjectKind": "osdu:wks:master-data--GeoPoliticalEntity:1.",
+              "RelationshipDirection": "ChildToParent",
               "RelatedConditionMatches": [
                 "{{data-partition-id}}:reference-data--GeoPoliticalEntityType:Country:"
               ],

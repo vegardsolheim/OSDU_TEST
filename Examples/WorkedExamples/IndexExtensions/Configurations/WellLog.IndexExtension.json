@@ -30,7 +30,8 @@
           {
             "RelatedObjectsSpec": {
               "RelatedObjectKind": "osdu:wks:master-data--Wellbore:1.",
-              "RelatedObjectID": "data.WellboreID"
+              "RelatedObjectID": "data.WellboreID",
+              "RelationshipDirection": "ChildToParent"
             },
             "ValueExtraction": {
               "ValuePath": "data.VirtualProperties.DefaultName"
@@ -39,7 +40,8 @@
           {
             "RelatedObjectsSpec": {
               "RelatedObjectKind": "osdu:wks:master-data--Wellbore:1.",
-              "RelatedObjectID": "data.WellboreID"
+              "RelatedObjectID": "data.WellboreID",
+              "RelationshipDirection": "ChildToParent"
             },
             "ValueExtraction": {
               "ValuePath": "data.FacilityName"
