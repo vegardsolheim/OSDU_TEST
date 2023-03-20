@@ -56,20 +56,21 @@ class Constants(object):
     GOV_CODES = ['FIXED', 'OPEN', 'LOCAL']
     # constants to be replaced
     SRN_NAMESPACE_PREFIX = '{{NAMESPACE}}'
-    SRN_NAMESPACE_PREFIX_VALUE = SRN_NAMESPACE_PREFIX
+    SRN_NAMESPACE_PREFIX_VALUE = os.getenv('SRN_NAMESPACE') if os.getenv('SRN_NAMESPACE') else SRN_NAMESPACE_PREFIX
     SCHEMA_AUTHORITY_SOURCE = 'osdu:wks'
-    SCHEMA_AUTHORITY_SOURCE_VALUE = SCHEMA_AUTHORITY_SOURCE
+    SCHEMA_AUTHORITY_SOURCE_VALUE = os.getenv('SCHEMA_AUTHORITY_SOURCE') if os.getenv('SCHEMA_AUTHORITY_SOURCE') else SCHEMA_AUTHORITY_SOURCE
     DATA_OWNERS_GROUP = '{{DATA_OWNERS_GROUP}}'
-    DATA_OWNERS_GROUP_VALUE = DATA_OWNERS_GROUP
+    DATA_OWNERS_GROUP_VALUE = os.getenv('DATA_OWNERS_GROUP') if os.getenv('DATA_OWNERS_GROUP') else DATA_OWNERS_GROUP
     DATA_VIEWERS_GROUP = '{{DATA_VIEWERS_GROUP}}'
-    DATA_VIEWERS_GROUP_VALUE = DATA_VIEWERS_GROUP
+    DATA_VIEWERS_GROUP_VALUE = os.getenv('DATA_VIEWERS_GROUP') if os.getenv('DATA_VIEWERS_GROUP') else DATA_VIEWERS_GROUP
     ISO_3166_ALPHA_2_CODE = '{{ISO_3166_ALPHA_2_CODE}}'
-    ISO_3166_ALPHA_2_CODE_VALUE = ISO_3166_ALPHA_2_CODE
+    ISO_3166_ALPHA_2_CODE_VALUE = os.getenv('ISO_3166_ALPHA_2_CODE') if os.getenv('ISO_3166_ALPHA_2_CODE') else ISO_3166_ALPHA_2_CODE
     LEGAL_TAG = '{{LEGAL_TAG}}'
-    LEGAL_TAG_VALUE = LEGAL_TAG
-    TAGS_TO_SWAP = [SRN_NAMESPACE_PREFIX, SCHEMA_AUTHORITY_SOURCE, DATA_OWNERS_GROUP, DATA_VIEWERS_GROUP,
-                    ISO_3166_ALPHA_2_CODE, LEGAL_TAG]
-    VALUES_FOR_TAGS = []
+    LEGAL_TAG_VALUE = os.getenv('LEGAL_TAG') if os.getenv('LEGAL_TAG') else LEGAL_TAG
+    TAGS_TO_SWAP = [SRN_NAMESPACE_PREFIX, SCHEMA_AUTHORITY_SOURCE, DATA_OWNERS_GROUP,
+                    DATA_VIEWERS_GROUP, ISO_3166_ALPHA_2_CODE, LEGAL_TAG]
+    VALUES_FOR_TAGS = [SRN_NAMESPACE_PREFIX_VALUE, SCHEMA_AUTHORITY_SOURCE_VALUE, DATA_OWNERS_GROUP_VALUE,
+                       DATA_VIEWERS_GROUP_VALUE, ISO_3166_ALPHA_2_CODE_VALUE, LEGAL_TAG_VALUE]
     # composed, fixed values
     ACL = {'owners': [DATA_OWNERS_GROUP], 'viewers': [DATA_VIEWERS_GROUP]}
     LEGAL = {'legaltags': [LEGAL_TAG], 'otherRelevantDataCountries': [ISO_3166_ALPHA_2_CODE]}
@@ -979,8 +980,8 @@ class EpsgManifestGenerator(object):
             self.desired_catalog = DesiredCatalog(self.__set_desired_catalog_path(arguments.source), self.esri)
         self.units = UnitOfMeasures()
         self.__set_url_and_keyword_query(arguments)
-        if not GeoRepository.TOKEN is None:
-            GeoRepository.HEADERS['Authorization'] = 'Bearer ' + GeoRepository.TOKEN 
+        if GeoRepository.TOKEN is not None:
+            GeoRepository.HEADERS['Authorization'] = f'Bearer {GeoRepository.TOKEN}'
         EpsgManifestGenerator.OVERRIDE_CODE_SPACE = arguments.code_space
         self.crs_catalog = self.__load_crs_manifest()
         self.trf_catalog = self.__load_trf_manifest()
@@ -1260,8 +1261,8 @@ class EpsgManifestGenerator(object):
         if os.path.isfile(path):
             with open(path, "r", encoding=GeoRepository.UTF8) as text_file:
                 j_obj = json.load(text_file)
-            if 'ReferenceData' in j_obj:
-                j_obj = j_obj['ReferenceData']
+            if Constants.REFERENCE_DATA in j_obj:
+                j_obj = j_obj[Constants.REFERENCE_DATA]
             for item in j_obj:
                 record = item
                 crs = CoordinateReferenceSystem.coordinate_reference_system_from_dict(item[Constants.SYS_DATA])
@@ -1276,8 +1277,8 @@ class EpsgManifestGenerator(object):
         if os.path.isfile(path):
             with open(path, "r", encoding=GeoRepository.UTF8) as text_file:
                 j_obj = json.load(text_file)
-            if 'ReferenceData' in j_obj:
-                j_obj = j_obj['ReferenceData']
+            if Constants.REFERENCE_DATA in j_obj:
+                j_obj = j_obj[Constants.REFERENCE_DATA]
             for item in j_obj:
                 record = item
                 trf = CoordinateTransformation.coordinate_transformation_from_dict(item[Constants.SYS_DATA])
@@ -1347,12 +1348,22 @@ class EpsgManifestGenerator(object):
         return None, None
 
     @staticmethod
+    def __swap_placeholders(records: list) -> list:
+        serialized = json.dumps(records, indent=0)
+        for idx, tag in enumerate(Constants.TAGS_TO_SWAP):
+            swap = Constants.VALUES_FOR_TAGS[idx]
+            if tag != swap:
+                serialized = serialized.replace(tag, swap)
+        return json.loads(serialized)
+
+    @staticmethod
     def __clean_and_save_manifest(item_list: list, path: str):
         item_list = Cleaner.clean_nones(item_list)
         if len(item_list) > 0:
+            item_list = EpsgManifestGenerator.__swap_placeholders(item_list)
             os.makedirs(os.path.dirname(path), exist_ok=True)
             with open(path, "w", encoding=GeoRepository.UTF8) as text_file:
-                j_obj = {'kind': EpsgManifestGenerator.MANIFEST_KIND, 'ReferenceData': item_list}
+                j_obj = {'kind': EpsgManifestGenerator.MANIFEST_KIND, Constants.REFERENCE_DATA: item_list}
                 json.dump(j_obj, text_file, indent=2, sort_keys=False)
 
     @staticmethod
@@ -2183,7 +2194,7 @@ class UnitOfMeasures(object):
         try:
             with open(path, "r", encoding=GeoRepository.UTF8) as text_file:
                 j_obj = json.load(text_file)
-            items = j_obj.get('ReferenceData', list())
+            items = j_obj.get(Constants.REFERENCE_DATA, list())
             result = {}
             for item in items:
                 key = item.get(Constants.SYS_DATA, dict()).get(Constants.CODE)
