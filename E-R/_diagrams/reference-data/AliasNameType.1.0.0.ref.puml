@@ -233,6 +233,7 @@ PPFGCurveTransformModelType  →  NameAlias[].AliasNameTypeID
 ParameterKind  →  NameAlias[].AliasNameTypeID
 ParameterRole  →  NameAlias[].AliasNameTypeID
 ParameterType  →  NameAlias[].AliasNameTypeID
+ParentMatchingRuleSets  →  NameAlias[].AliasNameTypeID
 PerforationCentralizationMethodType  →  NameAlias[].AliasNameTypeID
 PerforationConveyedMethod  →  NameAlias[].AliasNameTypeID
 PerforationGunCarrierCategory  →  NameAlias[].AliasNameTypeID

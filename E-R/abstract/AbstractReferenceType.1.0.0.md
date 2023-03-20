@@ -216,6 +216,7 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [ParameterKind.1.0.0](../reference-data/ParameterKind.1.0.0.md) | allOf | one |  |
 | Included by | [ParameterRole.1.0.0](../reference-data/ParameterRole.1.0.0.md) | allOf | one |  |
 | Included by | [ParameterType.1.0.0](../reference-data/ParameterType.1.0.0.md) | allOf | one |  |
+| Included by | [ParentMatchingRuleSets.1.0.0](../reference-data/ParentMatchingRuleSets.1.0.0.md) | allOf | one |  |
 | Included by | [PerforationCentralizationMethodType.1.0.0](../reference-data/PerforationCentralizationMethodType.1.0.0.md) | allOf | one |  |
 | Included by | [PerforationConveyedMethod.1.0.0](../reference-data/PerforationConveyedMethod.1.0.0.md) | allOf | one |  |
 | Included by | [PerforationGunCarrierCategory.1.0.0](../reference-data/PerforationGunCarrierCategory.1.0.0.md) | allOf | one |  |

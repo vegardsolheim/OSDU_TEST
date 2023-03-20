@@ -1,0 +1,74 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--ParentMatchingRuleSets:EDS.WellboreParentMatch",
+      "kind": "osdu:wks:reference-data--ParentMatchingRuleSets:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Match wellbore parent",
+        "Description": "The matching rules to identify a parent Well for a Wellbore in the EDS matching namespace.",
+        "NamespaceID": "namespace:reference-data--ExternalCatalogNamespace:EDS:",
+        "Code": "EDS.WellboreParentMatch",
+        "SourceKind": "wellbore",
+        "TargetKind": "osdu:wks:master-data--Wellbore",
+        "MatchingRuleSets": [
+          {
+            "RuleName": "WellUWIWellNameRules",
+            "Description": "Match by API, well name and UWI.",
+            "Conditions": [
+              {
+                "SourceProperty": "data.API",
+                "TargetKind": "master-data--Well",
+                "TargetProperty": "index.WellAPI"
+              },
+              {
+                "SourceProperty": "data.Name",
+                "TargetKind": "master-data--Well",
+                "TargetProperty": "index.WellName"
+              },
+              {
+                "SourceProperty": "data.UWI",
+                "TargetKind": "master-data--Well",
+                "TargetProperty": "index.WellAPI"
+              }
+            ]
+          },
+          {
+            "RuleName": "WellAPIRules",
+            "Description": "Match by UWI and well name.",
+            "Conditions": [
+              {
+                "SourceProperty": "data.API",
+                "TargetKind": "master-data--Well",
+                "TargetProperty": "index.WellAPI"
+              },
+              {
+                "SourceProperty": "data.Name",
+                "TargetKind": "master-data--Well",
+                "TargetProperty": "index.WellName"
+              }
+            ]
+          }
+        ],
+        "Source": "Workbook ReferenceValues/Authoring/ParentMatchingRuleSets.1.0.0.xlsx; commit SHA 184ab4ba.",
+        "CommitDate": "2023-03-20T12:08:29+00:00"
+      }
+    }
+  ]
+}
