@@ -11,7 +11,7 @@
 
 ## "abstract" Schemas
 
-Total number of schemas in this group-type: 63
+Total number of schemas in this group-type: 64
 
 * [AbstractAccessControlList.1.0.0](abstract/AbstractAccessControlList.1.0.0.md) &mdash; _The access control tags associated with this entity. This structure is included by the SystemProperties "acl", which is part of all OSDU records. Not extensible._
 * [AbstractActivityParameter.1.0.0](abstract/AbstractActivityParameter.1.0.0.md) &mdash; _General parameter value used in one instance of activity.[Without inheritance, combined specializations.]_
@@ -127,7 +127,7 @@ Total number of schemas in this group-type: 6
 
 ## "master-data" Schemas
 
-Total number of schemas in this group-type: 50
+Total number of schemas in this group-type: 51
 
 * [ActivityPlan.1.1.0](master-data/ActivityPlan.1.1.0.md) &mdash; _Information about a series of planned activities._
 * [ActivityTemplate.1.0.0](master-data/ActivityTemplate.1.0.0.md) &mdash; _Description of one type of activity, e.g., a work-step in a workflow._
@@ -185,7 +185,7 @@ Total number of schemas in this group-type: 50
 
 ## "reference-data" Schemas
 
-Total number of schemas in this group-type: 283
+Total number of schemas in this group-type: 285
 
 * [ActivityCode.1.0.1](reference-data/ActivityCode.1.0.1.md) &mdash; _A list of hierarchical Well Operations Reporting Codes. OSDU Data Definition delivered content is considered a default, which can be extended by operators. Extensions should avoid re-defining OSDU codes by applying namespace prefixes; populating the AttributionAuthority is also recommended._
 * [ActivityLevel.1.0.0](reference-data/ActivityLevel.1.0.0.md) &mdash; _Proposed reference values: L1, L2, L3, L4, L5, L6_

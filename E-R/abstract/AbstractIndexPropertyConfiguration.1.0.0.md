@@ -11,7 +11,7 @@ Schema fragment describing the x-osdu-index-property-configuration decoration co
 * Link to &rarr; Proposal workbook [AbstractIndexPropertyConfiguration.1.0.0.xlsx](../../Proposals/abstract/AbstractIndexPropertyConfiguration.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractIndexPropertyConfiguration.1.0.0.json](../../Authoring/abstract/AbstractIndexPropertyConfiguration.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractIndexPropertyConfiguration.1.0.0.json](../../Generated/abstract/AbstractIndexPropertyConfiguration.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource AbstractIndexPropertyConfiguration.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//abstract/AbstractIndexPropertyConfiguration.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource AbstractIndexPropertyConfiguration.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/abstract/AbstractIndexPropertyConfiguration.1.0.0.json)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
