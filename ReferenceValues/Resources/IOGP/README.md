@@ -5,7 +5,7 @@
 # EpsgManifestGenerator
 
 This non-commercial Python utility allows to create `CoordinateReferenceSystem` and `CoordinateTransformation`
-reference-value manifest records. The source code is located in this sub-folder, i.e., `./Resources/IOGP`. The code is
+reference-value manifest records. The source code is located in this sub-folder, i.e., `./ReferenceValues/Resources/IOGP`. The code is
 independent of the environment of the reference-values repository and does not require GitPython.
 
 ## Installation
@@ -16,6 +16,20 @@ Installing Python package requirements (assuming you start with the repository r
 cd ./Resources/IOGP
 pip install -r requirements.txt
 ````
+## Environment settings
+
+Before the data are ready to be loaded, the manifest files need to be adapted to the target OSDU environment. The
+following table explains the values. If the environment settings are absent, the placeholder values are inserted
+instead. These can later be adapted to multiple deployments by text-replacing the placeholders globally, e.g. in a text
+editor.
+
+| Placeholder                 | Environment Variable      | Example                           | Description                                                                                                     |
+|-----------------------------|---------------------------|-----------------------------------|-----------------------------------------------------------------------------------------------------------------|
+| `{{NAMESPACE}}`             | `SRN_NAMESPACE`           | `data-partition-id`               | The first part of the record id, typically the data partition id.                                               |
+| `{{DATA_OWNERS_GROUP}}`     | `DATA_OWNERS_GROUP`       | `reference-value-owners@osdu.com` | The data owner group id in the ACL.                                                                             |
+| `{{DATA_VIEWERS_GROUP}}`    | `DATA_VIEWERS_GROUP`      | `everybody@osdu.com`              | The data viewers group id in the ACL.                                                                           |
+| `{{ISO_3166_ALPHA_2_CODE}}` | `ISO_3166_ALPHA_2_CODE`   | `US`                              | Used in the `otherRelevantDataCountries` property in the `legal` structure.                                     |
+| `{{LEGAL_TAG}}`             | `LEGAL_TAG`               | `SomeLegalTag`                    | The legal tag associates the settings for legal compliance, see Compliance system service.                      |
 
 ## EPSG Repository
 
@@ -50,7 +64,7 @@ which are sometimes contradicting EPSG definitions. Such contradictions and othe
 
 ## Running EpsgManifestGenerator
 
-It is assumed that the current working directory is `./Resources/IOGP` relative to the repository root.
+It is assumed that the current working directory is `./ReferenceValues/Resources/IOGP` relative to the repository root.
 
 The following command provides the help:
 
