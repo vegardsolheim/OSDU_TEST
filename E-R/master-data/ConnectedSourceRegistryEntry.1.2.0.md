@@ -234,6 +234,7 @@ System-level object containing business and technical metadata for an external O
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractProjectActivity.1.1.0](../abstract/AbstractProjectActivity.1.1.0.md) | ParentProjectID | one | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.1.0](../abstract/AbstractWPCActivity.1.1.0.md) | ParentProjectID | one | Untyped relationship |
+| Referred to by | [AbstractWPCActivity.1.2.0](../abstract/AbstractWPCActivity.1.2.0.md) | ParentProjectID | one | Untyped relationship |
 | Referred to by | [ConnectedSource.Generic.1.0.0](../dataset/ConnectedSource.Generic.1.0.0.md) | ConnectedSourceRegistryEntryID | one |  |
 | Referred to by | [ConnectedSourceDataJob.1.0.0](ConnectedSourceDataJob.1.0.0.md) | ConnectedSourceRegistryEntryID | one |  |
 | Referred to by | [ConnectedSourceDataJob.1.1.0](ConnectedSourceDataJob.1.1.0.md) | ConnectedSourceRegistryEntryID | one |  |

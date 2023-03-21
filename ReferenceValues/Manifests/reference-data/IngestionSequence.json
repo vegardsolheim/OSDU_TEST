@@ -813,7 +813,7 @@
     "kind": "reference-data--ParameterKind:1.0.0",
     "Key": "ParameterKind.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/ParameterKind.1.0.0.json",
-    "LastCommitDate": "2021-06-15T11:10:32+00:00"
+    "LastCommitDate": "2023-03-20T16:52:18+00:00"
   },
   {
     "kind": "reference-data--ParameterRole:1.0.0",
@@ -1185,13 +1185,13 @@
     "kind": "reference-data--SchemaUpgradeSpecification:1.0.0",
     "Key": "SchemaUpgradeSpecification.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/SchemaUpgradeSpecification.1.0.0.json",
-    "LastCommitDate": "2023-03-16T20:13:05+00:00"
+    "LastCommitDate": "2023-03-20T17:13:42+00:00"
   },
   {
     "kind": "reference-data--SchemaUpgradeChain:1.0.0",
     "Key": "SchemaUpgradeChain.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/SchemaUpgradeChain.1.0.0.json",
-    "LastCommitDate": "2023-03-16T20:13:05+00:00"
+    "LastCommitDate": "2023-03-20T17:13:42+00:00"
   },
   {
     "kind": "reference-data--SectionType:1.0.0",
@@ -1665,6 +1665,6 @@
     "kind": "reference-data--ReferenceValueUpgradeLookUp:1.0.0",
     "Key": "ReferenceValueUpgradeLookUp.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/ReferenceValueUpgradeLookUp.1.0.0.json",
-    "LastCommitDate": "2023-03-16T20:32:00+00:00"
+    "LastCommitDate": "2023-03-20T17:13:42+00:00"
   }
 ]

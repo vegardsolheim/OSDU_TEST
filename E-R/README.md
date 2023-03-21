@@ -14,7 +14,7 @@
 Total number of schemas in this group-type: 63
 
 * [AbstractAccessControlList.1.0.0](abstract/AbstractAccessControlList.1.0.0.md) &mdash; _The access control tags associated with this entity. This structure is included by the SystemProperties "acl", which is part of all OSDU records. Not extensible._
-* [AbstractActivityParameter.1.0.0](abstract/AbstractActivityParameter.1.0.0.md) &mdash; _General parameter value used in one instance of activity.[Without inheritance, combined specializations.]_
+* [AbstractActivityParameter.1.1.0](abstract/AbstractActivityParameter.1.1.0.md) &mdash; _General parameter value used in one instance of activity.[Without inheritance, combined specializations.]_
 * [AbstractActivityState.1.0.0](abstract/AbstractActivityState.1.0.0.md) &mdash; _One step/interval in an Activity's or ProjectActivity's state._
 * [AbstractAliasNames.1.0.0](abstract/AbstractAliasNames.1.0.0.md) &mdash; _A list of alternative names for an object.  The preferred name is in a separate, scalar property.  It may or may not be repeated in the alias list, though a best practice is to include it if the list is present, but to omit the list if there are no other names.  Note that the abstract entity is an array so the $ref to it is a simple property reference._
 * [AbstractAnyCrsFeatureCollection.1.1.0](abstract/AbstractAnyCrsFeatureCollection.1.1.0.md) &mdash; _A schema like GeoJSON FeatureCollection with a non-WGS 84 CRS context; based on https://geojson.org/schema/FeatureCollection.json. Attention: the coordinate order is fixed: Longitude/Easting/Westing/X first, followed by Latitude/Northing/Southing/Y, optionally height as third coordinate._
@@ -74,7 +74,7 @@ Total number of schemas in this group-type: 63
 * [AbstractVectorHeaderMapping.1.0.0](abstract/AbstractVectorHeaderMapping.1.0.0.md) &mdash; _Array of objects which define the meaning and format of a tabular structure used in a binary file as a header.  The initial use case is the trace headers of a SEG-Y file.  Note that some of this information may be repeated in the SEG-Y EBCDIC header._
 * [AbstractWellboreDrillingReason.1.1.0](abstract/AbstractWellboreDrillingReason.1.1.0.md) &mdash; _Purpose for drilling a wellbore, which often is an indication of the level of risk._
 * [AbstractWorkProductComponent.1.1.0](abstract/AbstractWorkProductComponent.1.1.0.md) &mdash; _Generic reference object containing the universal properties of a Work Product Component for inclusion in data type specific Work Product Component objects_
-* [AbstractWPCActivity.1.1.0](abstract/AbstractWPCActivity.1.1.0.md) &mdash; _The activity abstraction included by projects (master-data) and work-product-component group-type specialisations._
+* [AbstractWPCActivity.1.2.0](abstract/AbstractWPCActivity.1.2.0.md) &mdash; _The activity abstraction included by projects (master-data) and work-product-component group-type specialisations._
 * [AbstractWPCGroupType.1.1.0](abstract/AbstractWPCGroupType.1.1.0.md) &mdash; _Generic reference object containing the universal group-type properties of a Work Product Component for inclusion in data type specific Work Product Component objects_
 
 [Back to TOC](#TOC)
@@ -483,7 +483,7 @@ Total number of schemas in this group-type: 1
 
 Total number of schemas in this group-type: 63
 
-* [Activity.1.2.0](work-product-component/Activity.1.2.0.md) &mdash; _Instance of a given activity_
+* [Activity.1.3.0](work-product-component/Activity.1.3.0.md) &mdash; _Instance of a given activity_
 * [AquiferInterpretation.1.1.0](work-product-component/AquiferInterpretation.1.1.0.md) &mdash; _An interpretation of a RockVolumeFeature as water-bearing rocks_
 * [ColumnBasedTable.1.1.0](work-product-component/ColumnBasedTable.1.1.0.md) &mdash; _A ColumnBasedTable is a set of columns, which have equal length (data.ColumnSize). Columns have a Property Kind, UnitOfMeasure and Facet. There are KeyColumns (index columns) and Columns (for look-up values). Examples are KrPc, PVT and Facies tables._
 * [DataQuality.1.2.0](work-product-component/DataQuality.1.2.0.md) &mdash; _This is used to store result from a run of Data Quality Metric Evaluation engine. Captures summary information, such as which Business rule-set(s) and rule(s) have been used, when this was run and by whom. Detailed result (such as which rule failed, for which meta data item and what was offending value causing the rule to fail) is meant to be made available in a file that is linked to this work-product component. Through Lineage Assertion, this can relate to the entities which were used for the run of Evaluation engine, such as a collection of wells whose meta data were inspected by using a set of rules._
@@ -578,6 +578,7 @@ Total number of schemas in this group-type: 1
 
 # Superseded Entity Schemas
 
+* [AbstractActivityParameter.1.0.0](abstract/AbstractActivityParameter.1.0.0.md) &mdash; _General parameter value used in one instance of activity.[Without inheritance, combined specializations.]_
 * [AbstractAnyCrsFeatureCollection.1.0.0](abstract/AbstractAnyCrsFeatureCollection.1.0.0.md) &mdash; _A schema like GeoJSON FeatureCollection with a non-WGS 84 CRS context; based on https://geojson.org/schema/FeatureCollection.json. Attention: the coordinate order is fixed: Longitude/Easting/Westing/X first, followed by Latitude/Northing/Southing/Y, optionally height as third coordinate._
 * [AbstractBinGrid.1.0.0](abstract/AbstractBinGrid.1.0.0.md) &mdash; _The shared properties for a bin grid._
 * [AbstractContact.1.0.0](abstract/AbstractContact.1.0.0.md) &mdash; _An object with properties that describe a specific person or other point-of-contact (like an email distribution list) that is relevant in this context (like a given data set or business project). The contact specified may be either internal or external to the organisation (something denoted via the Organisation object that is referenced). Note that some properties contain personally identifiable information, so it might not be appropriate to populate all properties in all scenarios._
@@ -594,6 +595,7 @@ Total number of schemas in this group-type: 1
 * [AbstractWellboreDrillingReason.1.0.0](abstract/AbstractWellboreDrillingReason.1.0.0.md) &mdash; _Purpose for drilling a wellbore, which often is an indication of the level of risk._
 * [AbstractWorkProductComponent.1.0.0](abstract/AbstractWorkProductComponent.1.0.0.md) &mdash; _Generic reference object containing the universal properties of a Work Product Component for inclusion in data type specific Work Product Component objects_
 * [AbstractWPCActivity.1.0.0](abstract/AbstractWPCActivity.1.0.0.md) &mdash; _The activity abstraction included by projects (master-data) and work-product-component group-type specialisations._
+* [AbstractWPCActivity.1.1.0](abstract/AbstractWPCActivity.1.1.0.md) &mdash; _The activity abstraction included by projects (master-data) and work-product-component group-type specialisations._
 * [AbstractWPCGroupType.1.0.0](abstract/AbstractWPCGroupType.1.0.0.md) &mdash; _Generic reference object containing the universal group-type properties of a Work Product Component for inclusion in data type specific Work Product Component objects_
 * [ActivityPlan.1.0.0](master-data/ActivityPlan.1.0.0.md) &mdash; _Information about a series of planned activities._
 * [ConnectedSourceDataJob.1.0.0](master-data/ConnectedSourceDataJob.1.0.0.md) &mdash; _Scheduling, data fetch, and ingestion configuration for automated jobs against a registered connected data source._
@@ -664,6 +666,7 @@ Total number of schemas in this group-type: 1
 * [WorkflowUsageType.1.0.0](reference-data/WorkflowUsageType.1.0.0.md) &mdash; _Describes the workflows that the technical assurance value is valid or not valid for._
 * [Activity.1.0.0](work-product-component/Activity.1.0.0.md) &mdash; _Instance of a given activity_
 * [Activity.1.1.0](work-product-component/Activity.1.1.0.md) &mdash; _Instance of a given activity_
+* [Activity.1.2.0](work-product-component/Activity.1.2.0.md) &mdash; _Instance of a given activity_
 * [AquiferInterpretation.1.0.0](work-product-component/AquiferInterpretation.1.0.0.md) &mdash; _An interpretation of a RockVolumeFeature as water-bearing rocks_
 * [ColumnBasedTable.1.0.0](work-product-component/ColumnBasedTable.1.0.0.md) &mdash; _A ColumnBasedTable is a set of columns, which have equal length (data.ColumnSize). Columns have a Property Kind, UnitOfMeasure and Facet. There are KeyColumns (index columns) and Columns (for look-up values). Examples are KrPc, PVT and Facies tables._
 * [DataQuality.1.0.0](work-product-component/DataQuality.1.0.0.md) &mdash; _This is used to store result from a run of Data Quality Metric Evaluation engine. Captures summary information, such as which Business rule-set(s) and rule(s) have been used, when this was run and by whom. Detailed result (such as which rule failed, for which meta data item and what was offending value causing the rule to fail) is meant to be made available in a file that is linked to this work-product component. Through Lineage Assertion, this can relate to the entities which were used for the run of Evaluation engine, such as a collection of wells whose meta data were inspected by using a set of rules._

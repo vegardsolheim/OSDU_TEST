@@ -98,7 +98,54 @@
         "targetGroup": "reference-data",
         "type": "relation"
       }
-    ]
+    ],
+    "superseded_by": "abstract--AbstractActivityParameter.1.1.0",
+    "superseded_by_latest": "abstract--AbstractActivityParameter.1.1.0"
+  },
+  "abstract--AbstractActivityParameter.1.1.0": {
+    "dependencies": [],
+    "entity_name": "AbstractActivityParameter",
+    "group": "abstract",
+    "inherited_from": [],
+    "kind": "osdu:wks:AbstractActivityParameter:1.1.0",
+    "relations": [
+      {
+        "cardinality": "*",
+        "name": "Keys[].ObjectParameterKey",
+        "targetEntity": "AnyObject",
+        "targetGroup": "any-group-type",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "DataObjectParameter",
+        "targetEntity": "AnyObject",
+        "targetGroup": "any-group-type",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ParameterKindID",
+        "targetEntity": "ParameterKind",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ParameterRoleID",
+        "targetEntity": "ParameterRole",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "DataQuantityParameterUOMID",
+        "targetEntity": "UnitOfMeasure",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      }
+    ],
+    "superseded_by_latest": "abstract--AbstractActivityParameter.1.1.0"
   },
   "abstract--AbstractActivityState.1.0.0": {
     "dependencies": [],
@@ -2404,7 +2451,7 @@
       }
     ],
     "superseded_by": "abstract--AbstractWPCActivity.1.1.0",
-    "superseded_by_latest": "abstract--AbstractWPCActivity.1.1.0"
+    "superseded_by_latest": "abstract--AbstractWPCActivity.1.2.0"
   },
   "abstract--AbstractWPCActivity.1.1.0": {
     "dependencies": [
@@ -2466,7 +2513,70 @@
         "type": "composition"
       }
     ],
-    "superseded_by_latest": "abstract--AbstractWPCActivity.1.1.0"
+    "superseded_by": "abstract--AbstractWPCActivity.1.2.0",
+    "superseded_by_latest": "abstract--AbstractWPCActivity.1.2.0"
+  },
+  "abstract--AbstractWPCActivity.1.2.0": {
+    "dependencies": [
+      "AbstractActivityParameter.1.1.0",
+      "AbstractActivityState.1.0.0"
+    ],
+    "entity_name": "AbstractWPCActivity",
+    "group": "abstract",
+    "inherited_from": [],
+    "kind": "osdu:wks:AbstractWPCActivity:1.2.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "ActivityTemplateID",
+        "targetEntity": "ActivityTemplate",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ParentProjectID",
+        "targetEntity": "AnyObject",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ParentActivityID",
+        "targetEntity": "AnyObject",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "Parameters[]",
+        "targetEntity": "AbstractActivityParameter.1.1.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "PriorActivityIDs[]",
+        "targetEntity": "AnyObject",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "ActivityStates[]",
+        "targetEntity": "AbstractActivityState.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "LastActivityState",
+        "targetEntity": "AbstractActivityState.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ],
+    "superseded_by_latest": "abstract--AbstractWPCActivity.1.2.0"
   },
   "abstract--AbstractWPCGroupType.1.0.0": {
     "dependencies": [
@@ -18079,7 +18189,7 @@
       }
     ],
     "superseded_by": "work-product-component--Activity.1.1.0",
-    "superseded_by_latest": "work-product-component--Activity.1.2.0"
+    "superseded_by_latest": "work-product-component--Activity.1.3.0"
   },
   "work-product-component--Activity.1.1.0": {
     "dependencies": [
@@ -18124,7 +18234,7 @@
       }
     ],
     "superseded_by": "work-product-component--Activity.1.2.0",
-    "superseded_by_latest": "work-product-component--Activity.1.2.0"
+    "superseded_by_latest": "work-product-component--Activity.1.3.0"
   },
   "work-product-component--Activity.1.2.0": {
     "dependencies": [
@@ -18168,7 +18278,52 @@
         "type": "composition"
       }
     ],
-    "superseded_by_latest": "work-product-component--Activity.1.2.0"
+    "superseded_by": "work-product-component--Activity.1.3.0",
+    "superseded_by_latest": "work-product-component--Activity.1.3.0"
+  },
+  "work-product-component--Activity.1.3.0": {
+    "dependencies": [
+      "AbstractWPCGroupType.1.1.0",
+      "AbstractWorkProductComponent.1.1.0",
+      "AbstractWPCActivity.1.1.0"
+    ],
+    "entity_name": "Activity",
+    "group": "work-product-component",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractWPCGroupType:1.1.0",
+        "name": "WorkProductComponent"
+      },
+      {
+        "kind": "osdu:wks:AbstractWPCActivity:1.1.0",
+        "name": "Activity"
+      }
+    ],
+    "kind": "osdu:wks:work-product-component--Activity:1.3.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWPCGroupType.1.1.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWorkProductComponent.1.1.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWPCActivity.1.1.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ],
+    "superseded_by_latest": "work-product-component--Activity.1.3.0"
   },
   "work-product-component--AquiferInterpretation.1.0.0": {
     "dependencies": [
