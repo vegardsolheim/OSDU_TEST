@@ -26,26 +26,26 @@
         "NamespaceID": "namespace:reference-data--ExternalCatalogNamespace:EDS:",
         "Code": "EDS.WellboreParentMatch",
         "SourceKind": "wellbore",
-        "TargetKind": "osdu:wks:master-data--Wellbore",
+        "TargetKind": "osdu:wks:master-data--Wellbore:1.",
         "MatchingRuleSets": [
           {
             "RuleName": "WellUWIWellNameRules",
             "Description": "Match by API, well name and UWI.",
             "Conditions": [
               {
-                "SourceProperty": "data.API",
+                "SourceProperty": "welldb.API",
                 "TargetKind": "master-data--Well",
-                "TargetProperty": "index.WellAPI"
+                "TargetProperty": "WellAPI"
               },
               {
-                "SourceProperty": "data.Name",
+                "SourceProperty": "welldb.Name",
                 "TargetKind": "master-data--Well",
-                "TargetProperty": "index.WellName"
+                "TargetProperty": "WellName"
               },
               {
-                "SourceProperty": "data.UWI",
+                "SourceProperty": "welldb.UWI",
                 "TargetKind": "master-data--Well",
-                "TargetProperty": "index.WellUWI"
+                "TargetProperty": "WellUWI"
               }
             ]
           },
@@ -54,20 +54,20 @@
             "Description": "Match by UWI and well name.",
             "Conditions": [
               {
-                "SourceProperty": "data.API",
+                "SourceProperty": "welldb.API",
                 "TargetKind": "master-data--Well",
-                "TargetProperty": "index.WellAPI"
+                "TargetProperty": "WellAPI"
               },
               {
-                "SourceProperty": "data.Name",
+                "SourceProperty": "welldb.Name",
                 "TargetKind": "master-data--Well",
-                "TargetProperty": "index.WellName"
+                "TargetProperty": "WellName"
               }
             ]
           }
         ],
-        "Source": "Workbook ReferenceValues/Authoring/ParentMatchingRuleSets.1.0.0.xlsx; commit SHA e953e2e4.",
-        "CommitDate": "2023-03-21T10:44:43+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ParentMatchingRuleSets.1.0.0.xlsx; commit SHA 2abf0eca.",
+        "CommitDate": "2023-03-21T16:29:44+00:00"
       }
     }
   ]
