@@ -43,9 +43,9 @@
                 "TargetProperty": "index.WellName"
               },
               {
-                "SourceProperty": "data.API",
+                "SourceProperty": "data.UWI",
                 "TargetKind": "master-data--Well",
-                "TargetProperty": "index.WellAPI"
+                "TargetProperty": "index.WellUWI"
               }
             ]
           },
@@ -66,8 +66,8 @@
             ]
           }
         ],
-        "Source": "Workbook ReferenceValues/Authoring/ParentMatchingRuleSets.1.0.0.xlsx; commit SHA fb9fea6f.",
-        "CommitDate": "2023-03-21T10:36:25+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ParentMatchingRuleSets.1.0.0.xlsx; commit SHA e953e2e4.",
+        "CommitDate": "2023-03-21T10:44:43+00:00"
       }
     }
   ]
