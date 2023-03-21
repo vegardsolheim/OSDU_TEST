@@ -4,11 +4,11 @@
 
 [[_TOC_]]
 
-# AbstractActivityParameter [Status: Pending]
+# AbstractActivityParameter [Status: Accepted]
 General parameter value used in one instance of activity.
 [Without inheritance, combined specializations.]
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractActivityParameter:1.1.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * **Migration Guide (M18)** [`osdu:wks:AbstractActivityParameter:1.0.0` &rarr; `osdu:wks:AbstractActivityParameter:1.1.0`](../../Guides/MigrationGuides/M18/AbstractActivityParameter.1.0.0.md)
 * Link to &rarr; Proposal workbook [AbstractActivityParameter.1.1.0.xlsx](../../Proposals/abstract/AbstractActivityParameter.1.1.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractActivityParameter.1.1.0.json](../../Authoring/abstract/AbstractActivityParameter.1.1.0.json)

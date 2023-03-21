@@ -4,10 +4,10 @@
 
 [[_TOC_]]
 
-# Activity [Status: Pending]
+# Activity [Status: Accepted]
 Instance of a given activity
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--Activity:1.3.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * **Migration Guide (M18)** [`osdu:wks:work-product-component--Activity:1.2.0` &rarr; `osdu:wks:work-product-component--Activity:1.3.0`](../../Guides/MigrationGuides/M18/Activity.1.2.0.md)
 * Link to &rarr; Proposal workbook [Activity.1.3.0.xlsx](../../Proposals/work-product-component/Activity.1.3.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)

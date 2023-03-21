@@ -4,10 +4,10 @@
 
 [[_TOC_]]
 
-# AbstractWPCActivity [Status: Pending]
+# AbstractWPCActivity [Status: Accepted]
 The activity abstraction included by projects (master-data) and work-product-component group-type specialisations.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractWPCActivity:1.2.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * **Migration Guide (M18)** [`osdu:wks:AbstractWPCActivity:1.1.0` &rarr; `osdu:wks:AbstractWPCActivity:1.2.0`](../../Guides/MigrationGuides/M18/AbstractWPCActivity.1.1.0.md)
 * Link to &rarr; Proposal workbook [AbstractWPCActivity.1.2.0.xlsx](../../Proposals/abstract/AbstractWPCActivity.1.2.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractWPCActivity.1.2.0.json](../../Authoring/abstract/AbstractWPCActivity.1.2.0.json)
