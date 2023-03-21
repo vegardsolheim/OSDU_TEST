@@ -34,7 +34,7 @@
       "$ref": "../abstract/AbstractWorkProductComponent.1.1.0.json"
     },
     {
-      "$ref": "../abstract/AbstractWPCActivity.1.1.0.json"
+      "$ref": "../abstract/AbstractWPCActivity.1.2.0.json"
     },
     {
       "type": "object",
