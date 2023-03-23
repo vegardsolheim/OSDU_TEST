@@ -17,7 +17,7 @@ python OsduSchemaComposer.py -all
 which launches this interface:<br>
 ![](_doc/_illustrations/OsduSchemaComposer-AppWindow.png)
 
-Further details in the [OsduSchemaComposer script documentation](_doc/OsduSchemaComposer.md#launching-osduschemacomposer--app).
+Further details in the [OsduSchemaComposer script documentation](_doc/OsduSchemaComposer.md#launching-osduschemacomposer-app).
 
 
 The sequence follows the typical workflow or activity sequence.
