@@ -24,7 +24,7 @@ rudimentary support; however, only stating that the property carries a `DateTime
     "format": "date-time",
     "description": "Creation DateTime"
   }
-```  
+```
 
 </details>
 
@@ -98,13 +98,13 @@ are represented in three different units, `us`, `ms` and `s`.
 
 > **Recommendation 1**<br>
 > This demonstrates the power of the `meta[]` section. For the benefit of the consumers, it is, however, strongly
-> recommended reducing the complexity by using the _same_ units for the _same_ measurements (or UnitQuantity) in one 
+> recommended reducing the complexity by using the _same_ units for the _same_ measurements (or UnitQuantity) in one
 > and the _same_ record.
 
 > **Recommendation 2**<br>
 > If an inhomogeneous frame of reference is required, then omit the explicit `UnitOfMeasure` relationships in the
-> record - in the example the `TraceDomainUOM` (see schema for 
-> [SeismicTraceData](../../E-R/work-product-component/SeismicTraceData.1.3.0.md)) is not present. 
+> record - in the example the `TraceDomainUOM` (see schema for
+> [SeismicTraceData](../../E-R/work-product-component/SeismicTraceData.1.4.0.md)) is not present.
 > This avoids confusion.
 
 [Back to TOC](#TOC)
@@ -204,13 +204,13 @@ separate CRS contexts. The schema marks properties to be CRS context-sensitive b
 CRS axis order but follows the rule X = Easting/Westing/Longitude, Y = Northing/Southing/Latitude, Z-Depth (downwards
 increasing), and Z-Height (upwards increasing). A counter allows the grouping of multiple tuples.
 
-OSDU well-known schemas use a standardized data structure, which does not require the CRS meta declarations. Instead, a 
-modified GeoJSON structure, [AbstractAnyCrsFeatureCollection](../../E-R/abstract/AbstractAnyCrsFeatureCollection.1.1.0.md), 
-is used, which contains the CRS description and/or reference to `reference-data--CoordinateReferenceSystem` embedded. 
-This structure fits the CRS converter service API's end-point `/convertGeoJson`, see the 
+OSDU well-known schemas use a standardized data structure, which does not require the CRS meta declarations. Instead, a
+modified GeoJSON structure, [AbstractAnyCrsFeatureCollection](../../E-R/abstract/AbstractAnyCrsFeatureCollection.1.1.0.md),
+is used, which contains the CRS description and/or reference to `reference-data--CoordinateReferenceSystem` embedded.
+This structure fits the CRS converter service API's end-point `/convertGeoJson`, see the
 [respective API specification](https://community.opengroup.org/osdu/platform/system/reference/crs-conversion-service/-/blob/master/docs/v3/api_spec/crs_converter_openapi.json).
 
-[AbstractAnyCrsFeatureCollection](../../E-R/abstract/AbstractAnyCrsFeatureCollection.1.1.0.md) use the coordinate order 
+[AbstractAnyCrsFeatureCollection](../../E-R/abstract/AbstractAnyCrsFeatureCollection.1.1.0.md) use the coordinate order
 of GeoJSON, independent of the CRS's coordinate system axis order:
 
 1. Easting/Westing/Longitude
@@ -220,7 +220,7 @@ of GeoJSON, independent of the CRS's coordinate system axis order:
    At the time of writing this is limited to unit conversion and no proper vertical transformations. The data
    structures, however, are prepared to support any future capabilities of the CRS conversion service.
 
-Non-standard, custom schemas may, however, use individually named coordinate properties matching, e.g., imported data 
+Non-standard, custom schemas may, however, use individually named coordinate properties matching, e.g., imported data
 structures. Here the `meta` can still provide frame of reference context, like for units.
 
 <details>
@@ -264,16 +264,16 @@ properties Longitude, Latitude, and Height are grouped by "`x-osdu-frame-of-refe
 tuple. The sequence is controlled by the :X, :Y, and :Z-Height.
 
 A given data record will contain a CRS reference to these property names providing the detailed context; see FoR in the
-Storage Record, see 
-[4.2.2.2 Coordinate Reference System (CRS) as meta Element](#4222-coordinate-reference-system-crs-as-meta-element) 
+Storage Record, see
+[4.2.2.2 Coordinate Reference System (CRS) as meta Element](#4222-coordinate-reference-system-crs-as-meta-element)
 below.
 
-**Special Case**: The canonical OSDU schemas generally avoid individual coordinate values. The 
-`AbstractSpatialLocation`, for example, refers to GeoJSON (`AbstractFeatureCollection`) for the World Geodetic System 
-(WGS) 84[^2] object geometries and a self-contained `AbstractAnyCrsFeatureCollection`. GeoJSON does not require an 
-explicit CRS context since GeoJSON is referring to WGS 84 by definition. `AbstractAnyCrsFeatureCollection` carries the 
-CRS definition inside the structure, which is also directly consumed by the OSDU geodetic engine implementation 
-(CRS converter helper service, see 
+**Special Case**: The canonical OSDU schemas generally avoid individual coordinate values. The
+`AbstractSpatialLocation`, for example, refers to GeoJSON (`AbstractFeatureCollection`) for the World Geodetic System
+(WGS) 84[^2] object geometries and a self-contained `AbstractAnyCrsFeatureCollection`. GeoJSON does not require an
+explicit CRS context since GeoJSON is referring to WGS 84 by definition. `AbstractAnyCrsFeatureCollection` carries the
+CRS definition inside the structure, which is also directly consumed by the OSDU geodetic engine implementation
+(CRS converter helper service, see
 [Appendix A.2 OSDU System Services](90-References.md#appendix-a2-osdu-system-services)).
 
 #### 4.2.1.3 DateTime Schema
@@ -428,10 +428,10 @@ in `unitOfMeasureID` and the one named in `persistableReference`. Note that the 
 
 #### 4.2.2.2 Coordinate Reference System (CRS) as meta Element
 
-The `meta` array item `kind` is `CRS`. **Note** that such declarations are not in use for well-known OSDU schemas. These 
+The `meta` array item `kind` is `CRS`. **Note** that such declarations are not in use for well-known OSDU schemas. These
 schemas use a structure [AbstractAnyCrsFeatureCollection](../../E-R/abstract/AbstractAnyCrsFeatureCollection.1.1.0.md),
-which include references to `reference-data--CoordinateReferenceSystem` records. Similarly, vertical references are 
-defined explicitly via a schema fragment, 
+which include references to `reference-data--CoordinateReferenceSystem` records. Similarly, vertical references are
+defined explicitly via a schema fragment,
 [AbstractFacilityVerticalMeasurement](../../E-R/abstract/AbstractFacilityVerticalMeasurement.1.0.0.md). More details in
 section [3.3 Vertical Measurement Usage](03-VerticalMeasurements.md#33-vertical-measurement-usage).
 
@@ -467,7 +467,7 @@ The `coordinateReferenceSystemID` represents the relationship to the CRS catalog
 the `persistableReference` is actually used.
 
 `propertyNames` connects this definition to the property names, which are put into context by this element – in this
-case `ExtensionProperties.KickOffPosition.X` and `ExtensionProperties.KickOffPosition.Y`. 
+case `ExtensionProperties.KickOffPosition.X` and `ExtensionProperties.KickOffPosition.Y`.
 
 <details>
 
@@ -576,7 +576,7 @@ OSDU ships a comprehensive list of `CoordinateReferenceSystem` (CRS) and `Coordi
 records. Operators reserve the right to use different names and customized definitions for the "same" coordinate
 reference systems or transformations, which means replace the example catalog provided by OSDU with operator curated
 content. This is permitted because `reference-data--CoordinateReferenceSystem`
-and `reference-data--CoordinateTransformation` are under LOCAL governance. It is good practice, though, to keep the 
+and `reference-data--CoordinateTransformation` are under LOCAL governance. It is good practice, though, to keep the
 original standard names provided by EPSG[^3] for (late-bound) CRSs and CTs.
 
 It is however desirable for interoperability to recognize standard CRSs and CTs across environments governed by
@@ -584,9 +584,9 @@ different operators. A standard for the creation of record `id`s is defined to a
 
 #### 4.2.3.1 Record `id`, `data.ID` for CoordinateReferenceSystem
 
-CRSs are very 'visible' as they are referenced in the schemas, e.g., in `AbstractSpatialLocation`'s 
-[AsIngestedCoordinates `CoordinateReferenceSystemID` and `VerticalCoordinateReferenceSystemID`](../../E-R/abstract/AbstractAnyCrsFeatureCollection.1.1.0.md). 
-It becomes possible to reconnect CRS relationships when exchanging data between different platform instances by using a 
+CRSs are very 'visible' as they are referenced in the schemas, e.g., in `AbstractSpatialLocation`'s
+[AsIngestedCoordinates `CoordinateReferenceSystemID` and `VerticalCoordinateReferenceSystemID`](../../E-R/abstract/AbstractAnyCrsFeatureCollection.1.1.0.md).
+It becomes possible to reconnect CRS relationships when exchanging data between different platform instances by using a
 convention for the record `id` and `data.ID`.
 
 The elements for un-bound CRSs are:
@@ -735,11 +735,11 @@ transformation to WGS 84. Such CRSs are called BoundCRS, a geographic or project
 It can be challenging to find the correct EPSG codes for a coordinate reference system and coordinate transformation. If
 possible, delegate the task to a Geomatics subject-matter expert, or at least confirm the findings with that role.
 
-First, review some basics: 
+First, review some basics:
 
-1. Schemas for [Coordinate Reference System](../../E-R/reference-data/CoordinateReferenceSystem.1.1.0.md), 
-   [Coordinate Transformation](../../E-R/reference-data/CoordinateTransformation.1.1.0.md). 
-2. Section [4.2.3 Conventions for CoordinateReferenceSystem and CoordinateTransformation](#423-conventions-for-coordinatereferencesystem-and-coordinatetransformation) above. 
+1. Schemas for [Coordinate Reference System](../../E-R/reference-data/CoordinateReferenceSystem.1.1.0.md),
+   [Coordinate Transformation](../../E-R/reference-data/CoordinateTransformation.1.1.0.md).
+2. Section [4.2.3 Conventions for CoordinateReferenceSystem and CoordinateTransformation](#423-conventions-for-coordinatereferencesystem-and-coordinatetransformation) above.
 
 Then, collect contextual spatial information about the data instance. Typically, some hints are available, for example,
 textual information in a seismic EBCDIC header. Use these hints to narrow the search for coordinate reference systems.
@@ -753,13 +753,13 @@ use cases demonstrate strategies about how to narrow in on good candidates and e
 ### 4.4.1 Finding the unbound CRS from Textual Hints
 
 This is using Text Search in [EPSG Geodetic Parameter Dataset](https://epsg.org/home.html) [^3]. Let us assume that the
-following text fragments are considered as hints, which can be useful. Taking the example of the Volve seismic volume 
+following text fragments are considered as hints, which can be useful. Taking the example of the Volve seismic volume
 in the [OSDU Open Test Data](https://community.opengroup.org/osdu/platform/data-flow/data-loading/open-test-data/-/tree/master/),
 one finds the spatial reference in the TextualFileHeader:
 
 ```text
-C37 GEODETIC DATUM ED50(NOR) PROJECTION UTM ZONE 31N CENTRAL MERID.3 0 0.000E   
-C38 FALSE EASTING: 500000.00E  SPHEROID INT. ORIGO GRID ROTATION IN SECONDS     
+C37 GEODETIC DATUM ED50(NOR) PROJECTION UTM ZONE 31N CENTRAL MERID.3 0 0.000E
+C38 FALSE EASTING: 500000.00E  SPHEROID INT. ORIGO GRID ROTATION IN SECONDS
 ```
 
 The keywords to use in EPSG are `ED50`, `UTM`, `31N`
@@ -767,14 +767,14 @@ The keywords to use in EPSG are `ED50`, `UTM`, `31N`
 ![EpsgGeoRepositorySearch23031.png](Illustrations/04/EpsgGeoRepositorySearch23031ByNames.png)
 
 Select the CRSs tab in the results table. With these keywords the search resulted in one CRS, "ED50 / UTM zone 31N" with code 23031. The EBCDIC header contained a
-few other parameters to cross-check with the detailed report (by clicking on the link in the Name column) from the EPSG 
+few other parameters to cross-check with the detailed report (by clicking on the link in the Name column) from the EPSG
 GeoRepository:
 
 - [x] from the header: `GEODETIC DATUM ED50` &rarr; this aligns with 23031's Base CRS: "ED50"
 - [x] from the header: `(NOR)` &rarr; this does not contradict 23031's Extent, which includes Norway
 - [x] from the header: `CENTRAL MERID.3 0 0.000E` &rarr; this aligns with 23031's Conversion parameter "Longitude of natural origin": 3 degree (a positive number means E)
 - [x] from the header: `FALSE EASTING: 500000.00` &rarr; this aligns with 23031's Conversion parameter "False easting": 500000 metre
-- [x] from the header: `SPHEROID INT.` &rarr; this does not contradict with 23031's  Base CRS &rarr; Datum &rarr; Ellipsoid: "International 1924" 
+- [x] from the header: `SPHEROID INT.` &rarr; this does not contradict with 23031's  Base CRS &rarr; Datum &rarr; Ellipsoid: "International 1924"
 
 Some clues like `ORIGO GRID ROTATION IN SECONDS` remain a mystery and cannot be associated. It is likely part of the bin
 grid definition.
@@ -787,12 +787,12 @@ important to get the correct name and spelling confirmed.
 
 ### 4.4.2 Finding the unbound CRS via a Code
 
-Often an EPSG code, a 4-5 digit number, is provided. This method is more precise and easier to use. The EPSG code 
+Often an EPSG code, a 4-5 digit number, is provided. This method is more precise and easier to use. The EPSG code
 number is simply entered in the Text Search field:
 
 ![EpsgGeoRepositorySearch23031.png](Illustrations/04/EpsgGeoRepositorySearch23031ByNumber.png)
 
-Via the link in the Name column the name of the Geographic CRS can be found, which is important for the next step, the 
+Via the link in the Name column the name of the Geographic CRS can be found, which is important for the next step, the
 definition of the transformation to WGS 84.
 
 [Back to TOC](#TOC)
@@ -802,7 +802,7 @@ definition of the transformation to WGS 84.
 For the global spatial indexing it is required to select a common Geographic CRS as the basis for normalization - just
 as the SI base units are used for numeric values in unit of measure context.
 
-The hints for the selection are given by 
+The hints for the selection are given by
 
 1. An approximate, representative location (in WGS 84 latitude and longitude) and a box drawn on the EPSG
    GeoRepository's map selector.
@@ -828,7 +828,7 @@ Accuracy" property in the detailed report. It is recommended to select the Coord
 accuracy.
 
 If multiple CoordinateTransformations are offered, please also doublecheck the area of use for the selected
-Transformation. Click on the link, e.g., "ED50 to WGS 84 (24)" and expand the EXTENT tab (the given Point is guaranteed 
+Transformation. Click on the link, e.g., "ED50 to WGS 84 (24)" and expand the EXTENT tab (the given Point is guaranteed
 to be inside the drawn polygon area, rectangles and polygons may not):
 
 ![EpsgGeoRepositoryCTValidation.png](Illustrations/04/EpsgGeoRepositoryCTValidation.png)
@@ -837,7 +837,7 @@ With the code `1613` the context to identify the bound CRS for spatial normaliza
 
 ### 4.4.4 Finding the BoundCRS
 
-OSDU provides default CRS catalog content as part in the community resource 
+OSDU provides default CRS catalog content as part in the community resource
 [ReferenceValues/Manifests/reference-data/LOCAL/CRS_CT.json](https://community.opengroup.org/osdu/data/data-definitions/-/blob/master/ReferenceValues/Manifests/reference-data/LOCAL/CRS_CT.json).
 This is a large file, which — after downloading — can be subjected to a simple test search.
 
@@ -877,16 +877,16 @@ The `{{NAMESPACE}}` is to be replaced by the data-partition-id for the environme
 
 ### 4.4.5 Platform Native Search
 
-When running live on the OSDU platform, a similar procedure can be applied using the 
+When running live on the OSDU platform, a similar procedure can be applied using the
 [CRS Catalog Service (V3)](https://community.opengroup.org/osdu/platform/system/reference/crs-catalog-service/-/blob/master/docs/api_spec/crs-catalog-openapi-v3.yaml#/Coordinate%20Reference%20Systems/post_coordinate_reference_system).
-The query payload to be POSTED needs to be populated with the hints as exercised above in the GeoRepository example. 
+The query payload to be POSTED needs to be populated with the hints as exercised above in the GeoRepository example.
 
 If no CRS, no transformation or no BoundCRS could be found, this is a case for the Geomatics subject-matter expert to
-augment the CRS catalog if necessary. 
+augment the CRS catalog if necessary.
 
 ### 4.4.6 Setting the AsIngestedCoordinates CRS
 
-The purpose of section [4.4 Finding the correct CoordinateReferenceSystem](#44-finding-the-correct-coordinatereferencesystem) 
+The purpose of section [4.4 Finding the correct CoordinateReferenceSystem](#44-finding-the-correct-coordinatereferencesystem)
 is to identify the CRS, which has to be inserted in the [AbstractSpatialLocation](../../E-R/abstract/AbstractSpatialLocation.1.1.0.md)'s `AsIngestedCoordinates.CoordinateReferenceSystemID`. Please expand the section below to inspect the relevant details.
 
 <details>
@@ -943,7 +943,7 @@ is to identify the CRS, which has to be inserted in the [AbstractSpatialLocation
 ```
 </details>
 
-With this information present, the [CRS Converter](https://community.opengroup.org/osdu/platform/system/reference/crs-conversion-service/-/blob/master/docs/v3/api_spec/crs_converter_openapi.json#/CRS%20Conversion/convertGeoJson) 
+With this information present, the [CRS Converter](https://community.opengroup.org/osdu/platform/system/reference/crs-conversion-service/-/blob/master/docs/v3/api_spec/crs_converter_openapi.json#/CRS%20Conversion/convertGeoJson)
 can provide the WGS 84 normalized GeoJSON for spatial indexing. The data can also be persisted in the Storage records under Wgs84Coordinates:
 
 <details>
@@ -1027,4 +1027,4 @@ Footnotes
 however is populated such that a schema frame of reference evaluation **_can_** be performed.
 [^2]: For more information about WGS 84, please refer to: https://en.wikipedia.org/wiki/World_Geodetic_System.
 [^3]: For EPSG, see [The EPSG Geodetic Parameter Set](https://epsg.org/home.html) and [IOGP Geomatics](https://www.iogp.org/geomatics/).
-[^4]: There is an exception to this rule: CRSs based on WGS 84 do **_not_** have to be associated with a transformation to achieve the normalization to WGS 84. 
+[^4]: There is an exception to this rule: CRSs based on WGS 84 do **_not_** have to be associated with a transformation to achieve the normalization to WGS 84.
