@@ -85,7 +85,10 @@ class EntityInfo(object):
         return Constants.SEPARATOR_UNESCAPED.join([self.group_type, self.entity_type])
 
     def kind(self) -> str:
-        return f'{Constants.DEFAULT_KIND_AUTHORITY}:{Constants.WKS}:{self.kind_entity_type()}:{self.version()}'
+        strip_gt = self.group_type in Constants.NO_SYSTEM_PROPERTIES_GROUP_TYPES and \
+                   self.group_type not in Constants.EXCEPTIONAL_GROUP_TYPES
+        et = self.entity_type if strip_gt else self.kind_entity_type()
+        return f'{Constants.DEFAULT_KIND_AUTHORITY}:{Constants.WKS}:{et}:{self.version()}'
 
     def name_with_version(self) -> str:
         return f'{self.entity_type}.{self.version()}'
