@@ -30,9 +30,9 @@ been defined, the intent is that the Acquisition survey for 2D encompasses all t
 the single deployment by an operator to record one area of investigation with a consistent set of personnel and
 parameters.
 
-Recently, SeismicAcquisitionSurvey has been extended to support Vertical Seismic Profiles (VSP). Details are 
-demonstrated in the worked example section for 
-[Time Depth Curves and VSP](../../Examples/WorkedExamples/CheckshotVSP/README.md). 
+Recently, SeismicAcquisitionSurvey has been extended to support Vertical Seismic Profiles (VSP). Details are
+demonstrated in the worked example section for
+[Time Depth Curves and VSP](../../Examples/WorkedExamples/CheckshotVSP/README.md).
 
 Tightly related to the acquisition are the seismic field data and documents. Reports, navigation, observer logs, etc.,
 are grouped in the [SeismicAcquisitionDocuments](../../E-R/work-product-component/SeismicAcquisitionDocuments.1.0.0.md).
@@ -40,14 +40,14 @@ The type contains named references to the files and datasets containing the file
 
 The raw seismic acquisition data are managed by the [SeismicFieldTraceData](../../E-R/work-product-component/SeismicFieldTraceData.1.0.0.md).
 
-SeismicAcquisitionDocuments and SeismicFieldTraceData refer to the 
+SeismicAcquisitionDocuments and SeismicFieldTraceData refer to the
 [SeismicAcquisitionSurvey](../../E-R/master-data/SeismicAcquisitionSurvey.1.3.0.md) as their logical parent.
 
 ![SeismicFieldData.png](Illustrations/09/SeismicFieldData.png)
 
 ## 9.3 Seismic Processing Project
 
-The [Seismic Processing Project](../../E-R/master-data/SeismicProcessingProject.1.1.0.md) is the activity of assembling
+The [Seismic Processing Project](../../E-R/master-data/SeismicProcessingProject.1.2.0.md) is the activity of assembling
 a team of data processors to carry a discrete set of seismic data through a set of workflows with some business
 objective in mind. The chief outcome is a number of trace datasets. Ancillary products appear here, too, such as in
 velocity models. Processing assigns traces to subsurface bin nodes, during which geometrics appear. We call those bin
@@ -64,7 +64,7 @@ analyze a set of seismic trace datasets. It is a loose association because an ad
 definition to restrict the set of datasets to those that have been culled to yield a uniform set. This satisfies the
 needs of interpretation systems to be able to hang interpretations on the binning geometry rather than on the trace
 datasets. In the case of 3D, the Interpretation Set can only have one bin grid. In the case of 2D, it can only have one
-[geometry line](../../E-R/work-product-component/SeismicLineGeometry.1.0.0.md) per line. The Interpretation Set is
+[geometry line](../../E-R/work-product-component/SeismicLineGeometry.1.1.0.md) per line. The Interpretation Set is
 distinguished from a typical interpretation project because a typical interpretation project is merely a collection of
 datasets that are used together for interpretation. The term “Application project” is preferred here. The term “set” is
 being used to differentiate it from Application project and reflects standard usage in interpretation applications. It
@@ -82,31 +82,31 @@ Figure 1.
 
 - A Processing project reflects all the Acquisition surveys that contribute to it so that merged volumes can maintain
   their provenance
-- A [trace dataset](../../E-R/work-product-component/SeismicTraceData.1.3.0.md) may relate to
+- A [trace dataset](../../E-R/work-product-component/SeismicTraceData.1.4.0.md) may relate to
   its [Acquisition survey](../../E-R/master-data/SeismicAcquisitionSurvey.1.3.0.md) if there is only one or a chief one,
   but a merged dataset needs to rely on its relation to
-  the [Processing project](../../E-R/master-data/SeismicProcessingProject.1.1.0.md)
+  the [Processing project](../../E-R/master-data/SeismicProcessingProject.1.2.0.md)
 
 Typically, any trace dataset should be related to its chief Acquisition project and to its generating Processing project
 using the explicit properties. This holds for any trace data, whether field, pre-stack, or stacked.
 
-- A [trace dataset](../../E-R/work-product-component/SeismicTraceData.1.3.0.md) can belong to many Interpretation Sets,
+- A [trace dataset](../../E-R/work-product-component/SeismicTraceData.1.4.0.md) can belong to many Interpretation Sets,
   but there is one preferred that is the “go to” set in an area
 - Although one volume may be selected for a 3D interpretation, the main relationship for interpretations such as Seismic
   Horizon is through the Interpretation Set
 
-This relationship defines the [binning geometry](../../E-R/work-product-component/SeismicBinGrid.1.0.0.md) to which the
+This relationship defines the [binning geometry](../../E-R/work-product-component/SeismicBinGrid.1.2.0.md) to which the
 picks are tied. An interpretation is located with inline/crossline, or CDP/line name. The relationship to geometry
 through the Interpretation Set is how the picks can be located in the map space. This allows any trace dataset to be
 used for a pick as long as it maps to the geometry.
 
-- The [Notional Seismic Line](../../E-R/work-product-component/NotionalSeismicLine.1.0.0.md) is not an acquisition line;
+- The [Notional Seismic Line](../../E-R/work-product-component/NotionalSeismicLine.1.1.0.md) is not an acquisition line;
   it is just an optional bundling concept that allows a set of Seismic Line Geometries to be tied together because they
   relate to the same conceptual line, or transect along the earth’s surface
 
 This is more useful as a data management concept, such as for cleaning up many descriptions of the same line.
 [Figure 2](#figure-2) explains this further. Each orange and gray segment denotes a
-separate [line geometry](../../E-R/work-product-component/SeismicLineGeometry.1.0.0.md). These may have come from
+separate [line geometry](../../E-R/work-product-component/SeismicLineGeometry.1.1.0.md). These may have come from
 different suppliers or different national entities, but may refer to the same acquisition event or have some other
 commonality. It would be possible to identify them all as belonging to the same line concept. Some of the geometries may
 be deemed to be more “correct” and identified as preferred by association with a preferred Interpretation Set.
@@ -115,12 +115,12 @@ be deemed to be more “correct” and identified as preferred by association wi
   represented
 
 It will usually be related to the appropriate trace datasets through Lineage Assertions. In particular,
-a [`VelocityModeling`](../../E-R/work-product-component/VelocityModeling.1.0.0.md) object that is created by velocity
+a [`VelocityModeling`](../../E-R/work-product-component/VelocityModeling.1.2.0.md) object that is created by velocity
 analysis of a set of gathers would show a direct lineage to the Gathers object. A migrated volume would show an indirect
 lineage to the `VelocityModeling` object used for migration.
 
 Files like 2D or 3D navigation, reports, observer notes, etc. can be loaded as
-[documents](../../E-R/work-product-component/Document.1.0.0.md) and related to the Acquisition project using Lineage
+[documents](../../E-R/work-product-component/Document.1.1.0.md) and related to the Acquisition project using Lineage
 Assertion. <a name="figure-2"></a>
 
 ![Figure2NotionalLine.png](Illustrations/09/Figure2NotionalLine.png)
@@ -166,15 +166,15 @@ components can then be used for a low precision perimeter or extent for fast map
 
 ### 9.6.3 2D Differences
 
-Instead of a [3D Bin Grid](../../E-R/work-product-component/SeismicBinGrid.1.0.0.md), processed 2D data
-uses [Seismic Line Geometry](../../E-R/work-product-component/SeismicLineGeometry.1.0.0.md) to express the processing
+Instead of a [3D Bin Grid](../../E-R/work-product-component/SeismicBinGrid.1.2.0.md), processed 2D data
+uses [Seismic Line Geometry](../../E-R/work-product-component/SeismicLineGeometry.1.1.0.md) to express the processing
 location. That work product component’s generic spatial location should be the low precision line position (“ends and
 bends”), while precise bin-by-bin coordinate information should be in the work product component’s file (CDP, X, Y, SP).
 
 ## 9.7 SeismicTraceData Content
 
 It is important to understand the relationships between
-[SeismicTraceData](../../E-R/work-product-component/SeismicTraceData.1.3.0.md) and the content representations. Original
+[SeismicTraceData](../../E-R/work-product-component/SeismicTraceData.1.4.0.md) and the content representations. Original
 seismic SEG-Y files are represented by a
 dataset, [dataset--FileCollection.SEGY](../../E-R/dataset/FileCollection.SEGY.1.0.0.md). Optimized content
 representations
@@ -191,32 +191,32 @@ Please refer to the WorkedExamples section for further details:
 ## 9.8 Seismic Interpretation Representations
 
 Seismic Interpretation is tightly related to the seismic
-geometry, [3D Bin Grid](../../E-R/work-product-component/SeismicBinGrid.1.0.0.md) for 3D
-and [Seismic Line Geometry](../../E-R/work-product-component/SeismicLineGeometry.1.0.0.md) for 2D seismic. This is
+geometry, [3D Bin Grid](../../E-R/work-product-component/SeismicBinGrid.1.2.0.md) for 3D
+and [Seismic Line Geometry](../../E-R/work-product-component/SeismicLineGeometry.1.1.0.md) for 2D seismic. This is
 reflected in the interpretation
-representations [SeismicHorizon](../../E-R/work-product-component/SeismicHorizon.1.1.0.md)
-and [SeismicFault](../../E-R/work-product-component/SeismicFault.1.0.0.md).
+representations [SeismicHorizon](../../E-R/work-product-component/SeismicHorizon.1.2.0.md)
+and [SeismicFault](../../E-R/work-product-component/SeismicFault.1.1.0.md).
 
 ![SeismicHorizonInterpretations.png](Illustrations/09/SeismicHorizonInterpretations.png)
 
 The figures above and below show the seismic interpretation representations and their relationships to earth modelling
 entities. Please note that the term representation has a specific meaning in the Energistics RESQML Knowledge Hierarchy
 of _Feature_, _Interpretation_, _Representation_ and _Property_. In this
-definition [SeismicHorizon](../../E-R/work-product-component/SeismicHorizon.1.1.0.md)
-and [SeismicFault](../../E-R/work-product-component/SeismicFault.1.0.0.md) are representations. They include the
+definition [SeismicHorizon](../../E-R/work-product-component/SeismicHorizon.1.2.0.md)
+and [SeismicFault](../../E-R/work-product-component/SeismicFault.1.1.0.md) are representations. They include the
 properties of [AbstractRepresentation](../../E-R/abstract/AbstractRepresentation.1.0.0.md) The seismic interpretation
 representations can be aggregated in
-an [UnsealedSurfaceFramework](../../E-R/work-product-component/UnsealedSurfaceFramework.1.1.0.md).
+an [UnsealedSurfaceFramework](../../E-R/work-product-component/UnsealedSurfaceFramework.1.2.0.md).
 
 ![SeismicFaultRepresentations.png](Illustrations/09/SeismicFaultRepresentations.png)
 
-For fault interpretation representations OSDU offers two ways of aggregation into a [UnsealedSurfaceFramework](../../E-R/work-product-component/UnsealedSurfaceFramework.1.1.0.md). 
+For fault interpretation representations OSDU offers two ways of aggregation into a [UnsealedSurfaceFramework](../../E-R/work-product-component/UnsealedSurfaceFramework.1.2.0.md).
 1. One alternative is the usage of a collection of faults in
-   a [FaultSystem](../../E-R/work-product-component/FaultSystem.1.1.0.md), which may contain different representations
+   a [FaultSystem](../../E-R/work-product-component/FaultSystem.1.3.0.md), which may contain different representations
    of faults in one dataset. Each member of the `data.Faults[]` array is described by representation role and type.
 2. The reference of individual fault interpretation
-   representations [SeismicFault](../../E-R/work-product-component/SeismicFault.1.0.0.md) is the other alternative,
-   which is symmetric to the way [SeismicHorizon](../../E-R/work-product-component/SeismicHorizon.1.1.0.md) are
+   representations [SeismicFault](../../E-R/work-product-component/SeismicFault.1.1.0.md) is the other alternative,
+   which is symmetric to the way [SeismicHorizon](../../E-R/work-product-component/SeismicHorizon.1.2.0.md) are
    referenced from the framework.
 
 ## 9.9 4D/Timelapse
