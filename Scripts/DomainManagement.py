@@ -97,7 +97,7 @@ class DomainDescriptions(object):
             DomainDescriptions.__report_sub_domain(domain)
             dom_path = DomainDescriptions.__sub_domain_path(domain.code)
             rel_path = Utility.get_relative_path(dom_path, path)
-            cells = [f'[<h2>{domain.name}</h2>]({rel_path})', domain.description.replace('\n', '<br>')]
+            cells = [f'[{domain.name}]({rel_path})', domain.description.replace('\n', '<br>')]
             cell = DomainDescriptions.__sub_domains_to_cell(domain, path)
             cells.append(cell)
             lines.append(f'| {" | ".join(cells)} |')
