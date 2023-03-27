@@ -1,5 +1,5 @@
 {
-  "id": "opendes:reference-data--IndexPropertyPathConfiguration:work-product-component--WellLog:1.",
+  "id": "partition-id:reference-data--IndexPropertyPathConfiguration:work-product-component--WellLog:1.",
   "kind": "osdu:wks:reference-data--IndexPropertyPathConfiguration:1.0.0",
   "acl": {
     "owners": [
@@ -29,9 +29,26 @@
         "Paths": [
           {
             "RelatedObjectsSpec": {
+              "RelationshipDirection": "ChildToParent",
               "RelatedObjectKind": "osdu:wks:master-data--Wellbore:1.",
-              "RelatedObjectID": "data.WellboreID",
-              "RelationshipDirection": "ChildToParent"
+              "RelatedObjectID": "data.WellboreID"
+            },
+            "ValueExtraction": {
+              "RelatedConditionMatches": [
+                "partition-id:reference-data--AliasNameType:PreferredName:",
+                "partition-id:reference-data--AliasNameType:CommonName:",
+                "partition-id:reference-data--AliasNameType:RegulatoryName:",
+                "partition-id:reference-data--AliasNameType:ShortName:"
+              ],
+              "RelatedConditionProperty": "NameAliases[].AliasNameTypeID",
+              "ValuePath": "NameAliases[].AliasName"
+            }
+          },
+          {
+            "RelatedObjectsSpec": {
+              "RelationshipDirection": "ChildToParent",
+              "RelatedObjectKind": "osdu:wks:master-data--Wellbore:1.",
+              "RelatedObjectID": "data.WellboreID"
             },
             "ValueExtraction": {
               "ValuePath": "data.VirtualProperties.DefaultName"
@@ -39,59 +56,16 @@
           },
           {
             "RelatedObjectsSpec": {
+              "RelationshipDirection": "ChildToParent",
               "RelatedObjectKind": "osdu:wks:master-data--Wellbore:1.",
-              "RelatedObjectID": "data.WellboreID",
-              "RelationshipDirection": "ChildToParent"
+              "RelatedObjectID": "data.WellboreID"
             },
             "ValueExtraction": {
-              "ValuePath": "data.FacilityName"
+              "ValuePath": "FacilityName"
             }
           }
         ],
         "UseCase": "As a user I want to discover WellLog instances by the wellbore's name value."
-      },
-      {
-        "Name": "SpatialLocation",
-        "Policy": "ExtractFirstMatch",
-        "Paths": [
-          {
-            "RelatedObjectsSpec": {
-              "RelatedObjectKind": "osdu:wks:master-data--Wellbore:1.",
-              "RelatedObjectID": "data.WellboreID"
-            },
-            "ValueExtraction": {
-              "ValuePath": "data.VirtualProperties.DefaultLocation"
-            }
-          },
-          {
-            "RelatedObjectsSpec": {
-              "RelatedObjectKind": "osdu:wks:master-data--Wellbore:1.",
-              "RelatedObjectID": "data.WellboreID"
-            },
-            "ValueExtraction": {
-              "ValuePath": "data.ProjectedBottomHoleLocation"
-            }
-          },
-          {
-            "RelatedObjectsSpec": {
-              "RelatedObjectKind": "osdu:wks:master-data--Wellbore:1.",
-              "RelatedObjectID": "data.WellboreID"
-            },
-            "ValueExtraction": {
-              "ValuePath": "data.GeographicBottomHoleLocation"
-            }
-          },
-          {
-            "RelatedObjectsSpec": {
-              "RelatedObjectKind": "osdu:wks:master-data--Wellbore:1.",
-              "RelatedObjectID": "data.WellboreID"
-            },
-            "ValueExtraction": {
-              "ValuePath": "data.SpatialLocation"
-            }
-          }
-        ],
-        "UseCase": "As a user I want to discover WellLog instances by spatial location."
       },
       {
         "Name": "TechnicalAssuranceReviewerNames",
@@ -111,6 +85,7 @@
         "Paths": [
           {
             "RelatedObjectsSpec": {
+              "RelationshipDirection": "ChildToParent",
               "RelatedObjectKind": "osdu:wks:master-data--Organisation:1.",
               "RelatedObjectID": "data.TechnicalAssurances[].Reviewers[].OrganisationID"
             },
