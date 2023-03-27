@@ -34,17 +34,17 @@
             "Conditions": [
               {
                 "SourceProperty": "welldb.API",
-                "TargetKind": "master-data--Well",
+                "TargetKind": "master-data--Well:1.",
                 "TargetProperty": "WellAPI"
               },
               {
                 "SourceProperty": "welldb.Name",
-                "TargetKind": "master-data--Well",
+                "TargetKind": "master-data--Well:1.",
                 "TargetProperty": "WellName"
               },
               {
                 "SourceProperty": "welldb.UWI",
-                "TargetKind": "master-data--Well",
+                "TargetKind": "master-data--Well:1.",
                 "TargetProperty": "WellUWI"
               }
             ]
@@ -55,19 +55,19 @@
             "Conditions": [
               {
                 "SourceProperty": "welldb.API",
-                "TargetKind": "master-data--Well",
+                "TargetKind": "master-data--Well:1.",
                 "TargetProperty": "WellAPI"
               },
               {
                 "SourceProperty": "welldb.Name",
-                "TargetKind": "master-data--Well",
+                "TargetKind": "master-data--Well:1.",
                 "TargetProperty": "WellName"
               }
             ]
           }
         ],
-        "Source": "Workbook ReferenceValues/Authoring/ParentMatchingRuleSets.1.0.0.xlsx; commit SHA 2abf0eca.",
-        "CommitDate": "2023-03-21T16:29:44+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ParentMatchingRuleSets.1.0.0.xlsx; commit SHA 4681051d.",
+        "CommitDate": "2023-03-27T07:00:37+00:00"
       }
     }
   ]
