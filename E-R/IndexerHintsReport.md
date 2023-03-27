@@ -67,6 +67,9 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:AbstractProjectActivity:1.1.0](abstract/AbstractProjectActivity.1.1.0.md)|Parameters[]|nested|-|
 |&rarr; [osdu:wks:AbstractProjectActivity:1.1.0](abstract/AbstractProjectActivity.1.1.0.md)|Parameters[].Keys[]|object (default)|-|
 |&rarr; [osdu:wks:AbstractProjectActivity:1.1.0](abstract/AbstractProjectActivity.1.1.0.md)|ActivityStates[]|flattened|-|
+|&rarr; [osdu:wks:AbstractProjectActivity:1.2.0](abstract/AbstractProjectActivity.1.2.0.md)|Parameters[]|nested|-|
+|&rarr; [osdu:wks:AbstractProjectActivity:1.2.0](abstract/AbstractProjectActivity.1.2.0.md)|Parameters[].Keys[]|object (default)|-|
+|&rarr; [osdu:wks:AbstractProjectActivity:1.2.0](abstract/AbstractProjectActivity.1.2.0.md)|ActivityStates[]|flattened|-|
 |&rarr; [osdu:wks:AbstractReferencePropertyType:1.1.0](abstract/AbstractReferencePropertyType.1.1.0.md)|FacetIDs[]|object (default)|-|
 |&rarr; [osdu:wks:AbstractReferenceType:1.0.0](abstract/AbstractReferenceType.1.0.0.md)|NameAlias[]|nested|-|
 |&rarr; [osdu:wks:AbstractRepresentation:1.0.0](abstract/AbstractRepresentation.1.0.0.md)|IndexableElementCount[]|object (default)|-|

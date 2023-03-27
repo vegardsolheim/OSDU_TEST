@@ -77,6 +77,7 @@ General parameter value used in one instance of activity.
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
+| Included by | [AbstractProjectActivity.1.2.0](AbstractProjectActivity.1.2.0.md) | Parameters[] | many (as array) |  |
 | Included by | [AbstractWPCActivity.1.2.0](AbstractWPCActivity.1.2.0.md) | Parameters[] | many (as array) |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

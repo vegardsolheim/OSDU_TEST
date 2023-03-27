@@ -87,6 +87,11 @@
     "Parameters[].Keys[]": "object",
     "ActivityStates[]": "flattened"
   },
+  "osdu:wks:AbstractProjectActivity:1.2.0": {
+    "Parameters[]": "nested",
+    "Parameters[].Keys[]": "object",
+    "ActivityStates[]": "flattened"
+  },
   "osdu:wks:AbstractReferencePropertyType:1.1.0": {
     "FacetIDs[]": "object"
   },
