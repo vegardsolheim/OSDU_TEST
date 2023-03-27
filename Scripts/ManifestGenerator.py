@@ -606,16 +606,18 @@ class WorkbookReader(object):
             return
         header_complete = False
         look_up = {}
+        v_types = {}
+        t_types = {}
         for i, row in enumerate(self.wb.active):
             if i == 0 or not header_complete:
-                header_complete = self.__create_columns_look_up(look_up, row)
+                header_complete = self.__create_columns_look_up(look_up, v_types, t_types, row)
             else:
                 record = {}
                 for cell in row:
                     if cell.value is not None:
                         col_name = look_up[cell.column].strip()
                         self.header_set.add(col_name)
-                        val = self.__avoid_non_json_types(cell)
+                        val = self.__adjust_type_and_handle_relationships(cell, v_types, t_types)
                         val = self.__make_default_properties_schema_compliant(col_name, val)
                         record[col_name] = val
                 if record:
@@ -627,18 +629,31 @@ class WorkbookReader(object):
         self.table = records
 
     @staticmethod
-    def __avoid_non_json_types(cell):
+    def __adjust_type_and_handle_relationships(cell, v_types: dict, t_types: dict):
         val = cell.value
         if isinstance(val, datetime.datetime):
             val = str(val)
+        v_type = v_types.get(cell.column) if v_types.get(cell.column) else Constants.STRING
+        if v_type == Constants.NUMBER:
+            val = float(val)
+        elif v_type == Constants.INTEGER:
+            val = int(val)
+        elif v_type == 'None':
+            return None
+        if t_type := t_types.get(cell.column):
+            vals = val.split(RvConstants.ARRAY_LIST_SEPARATOR)  # assuming v_type is string[]
+            for i, v in enumerate(vals):
+                vals[i] = f'{RvConstants.SRN_NAMESPACE_PREFIX}:' \
+                          f'{Constants.REFERENCE_DATA_GROUP_TYPE}{Constants.SEPARATOR_UNESCAPED}{t_type}:{v}:'
+            val = RvConstants.ARRAY_LIST_SEPARATOR.join(vals)
         return val
 
     def is_ok(self) -> bool:
         return self.table is not None and len(self.table) > 0
 
-    @staticmethod
-    def __create_columns_look_up(look_up: dict, row: tuple) -> bool:
+    def __create_columns_look_up(self, look_up: dict, v_types: dict, t_types: dict, row: tuple) -> bool:
         for cell in row:
+            rn = cell.row
             if cell.value is not None:
                 value = str(cell.value).strip()
                 if value in WorkbookReader.DEFAULT_HDR:
@@ -646,6 +661,12 @@ class WorkbookReader(object):
                     value = WorkbookReader.DEFAULT_PRP[i]
                 look_up[value] = cell.column
                 look_up[cell.column] = value
+                if rn - 2 > 0:
+                    sheet = self.wb.active
+                    if cvl := sheet.cell(rn-2, cell.column).value:
+                        v_types[cell.column] = str(cvl).strip()
+                    if cvl := sheet.cell(rn-1, cell.column).value:
+                        t_types[cell.column] = str(cvl).strip()
         ok = True
         for header in WorkbookReader.DEFAULT_PRP:
             ok = ok and header in look_up
