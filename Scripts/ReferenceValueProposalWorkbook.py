@@ -16,9 +16,14 @@ class ReferenceValueProposalWorkbook(object):
     DESCRIPTION = 'Description'
     CODE = 'Code'
     REVIEW_HDR = ['Action', 'Comment', '(COMPANY: insert comment)', 'State']
+    STR_ARRAY = f'{Constants.STRING}[]'
     DEFAULT_HDR = [NAME, 'AliasName_1', 'AliasNameTypeID_1', 'DefinitionOrganisationID_1',
                    'EffectiveDateTime_1', 'TerminationDateTime_1', 'ID',
                    'InactiveIndicator', DESCRIPTION, CODE, 'Authority', 'Publication', 'Revision']
+    DEFAULT_TYP = [Constants.STRING, STR_ARRAY, STR_ARRAY, STR_ARRAY,
+                   STR_ARRAY, STR_ARRAY, Constants.STRING,
+                   Constants.BOOLEAN, Constants.STRING, Constants.STRING, Constants.STRING, Constants.STRING,
+                   Constants.STRING]
     DEFAULT_PRP = [NAME, 'AliasName', 'AliasNameTypeID', 'DefinitionOrganisationID',
                    'EffectiveDateTime', 'TerminationDateTime', 'ID',
                    'InactiveIndicator', DESCRIPTION, CODE, 'AttributionAuthority', 'AttributionPublication',
@@ -45,20 +50,27 @@ class ReferenceValueProposalWorkbook(object):
             self.lut = {}
             header = self.__header_style()
             last_col = 0
-            self.last_row = 2  # when using add_record, this is where the next row to be populated is
+            self.last_row = 4  # when using add_record, this is where the next row to be populated is
             for i, hdr in enumerate(self.DEFAULT_HDR):
-                self.ws.cell(1, i + 1, hdr).style = header
+                self.ws.cell(1, i + 1, self.DEFAULT_TYP[i])
+                self.ws.cell(3, i + 1, hdr).style = header
                 last_col = i
                 self.lut[hdr] = i + 1
             for d_prp in data_prp:
-                prp = d_prp.split('.', 1)[-1]
+                parts = d_prp.split('|')
+                prp = parts[0].split('.', 1)[-1]
+                rel = parts[2] if parts[2] else ''
+                typ = parts[1]
                 if prp not in self.DEFAULT_PRP and not prp.startswith('NameAlias[]'):
                     last_col += 1
-                    self.ws.cell(1, last_col + 1, prp).style = header
+                    self.ws.cell(1, last_col + 1, typ)
+                    self.ws.cell(2, last_col + 1, rel)
+                    self.ws.cell(3, last_col + 1, prp).style = header
                     self.lut[prp] = last_col + 1
             for hdr in self.REVIEW_HDR:
                 last_col += 1
-                self.ws.cell(1, last_col + 1, hdr).style = header
+                self.ws.cell(1, last_col + 1, 'None')
+                self.ws.cell(3, last_col + 1, hdr).style = header
             self.__adjust_column_width()
 
     @staticmethod
@@ -79,7 +91,7 @@ class ReferenceValueProposalWorkbook(object):
                     dims[cell.column_letter] = max((dims.get(cell.column_letter, 0), len(str(cell.value)) + 1))
         for col, value in dims.items():
             self.ws.column_dimensions[col].width = value + 1
-        self.ws.freeze_panes = 'B2'
+        self.ws.freeze_panes = 'B4'
 
     def __header_style(self) -> NamedStyle:
         header = NamedStyle(name="header_set")
