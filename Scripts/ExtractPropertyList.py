@@ -40,7 +40,10 @@ class ExtractPropertyList(object):
     def __process_schema_type(self, cumulative_name: str, parent_type: str, schema: dict):
         typ = schema.get(Constants.TYPE)
         if typ in Constants.BASE_TYPES or 'const' in schema:
-            self.property_set.add(cumulative_name)
+            rel = schema.get(Constants.OSDU_RELATIONSHIP)[0].get(Constants.ENTITY_TYPE_LABEL, "") if \
+                schema.get(Constants.OSDU_RELATIONSHIP) else ''
+            to_add = f'{cumulative_name}|{typ}|{rel}'
+            self.property_set.add(to_add)
         elif typ == 'array':
             items = schema['items']
             self.__process_schema(items, f'{cumulative_name}[]', parent_type)
@@ -49,7 +52,7 @@ class ExtractPropertyList(object):
         elif typ == 'object' and \
                     cumulative_name.startswith(Constants.SYS_DATA) and \
                     cumulative_name != f'{Constants.SYS_DATA}.{Constants.EXTENSION_PROPERTIES}':
-            self.property_set.add(cumulative_name)
+            self.property_set.add(f'{cumulative_name}||')
 
     def __process_schema_properties(self, cumulative_name: str, parent_type: str, schema: dict):
         for key, value in schema['properties'].items():

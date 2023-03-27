@@ -171,8 +171,7 @@ class OsduSchemaComposer(object):
         for k, v in self.raw_schema.items():  # leave it untouched
             self.schema[k] = v
             if k == Constants.D_SCHEMA:
-                kind = self.__kind_from_entity_info(self.entity_info)
-                self.schema[Constants.X_SCHEMA_SOURCE] = kind
+                self.schema[Constants.X_SCHEMA_SOURCE] = self.entity_info.kind()
 
     def __set_license_text(self):
         license_txt = Utility.get_template_path(Constants.LICENSE_TEXT, True, ignore_extension=True)
@@ -253,23 +252,6 @@ class OsduSchemaComposer(object):
                 Constants.is_schema_a_reference_data_type(schema)
                 or governance_model != 'LOCAL'):
             data_record['GovernanceModel'] = governance_model
-
-    @staticmethod
-    def __kind_from_entity_info(entity_info: EntityInfo):
-        parts = []
-        if entity_info.group_type not in Constants.NO_SYSTEM_PROPERTIES_GROUP_TYPES and \
-                entity_info.group_type not in Constants.EXCEPTIONAL_GROUP_TYPES:
-            parts.append(entity_info.group_type)
-        parts.append(entity_info.entity_type)
-        entity_type = Constants.SEPARATOR_UNESCAPED.join(parts)
-        return OsduSchemaComposer.KIND_FMT.format(
-            Constants.DEFAULT_KIND_AUTHORITY,
-            Constants.WKS,
-            entity_type,
-            entity_info.major_version,
-            entity_info.minor_version,
-            entity_info.patch_version,
-        )
 
     @staticmethod
     def __kind_from_entity_file_name(entity: str, path: str):
@@ -569,8 +551,7 @@ class OsduSchemaComposer(object):
         return False
 
     def __customize(self):
-        kind = self.__kind_from_entity_info(self.entity_info)
-        self.schema[Constants.X_SCHEMA_SOURCE] = kind
+        self.schema[Constants.X_SCHEMA_SOURCE] = self.entity_info.kind()
         schema_as_string = json.dumps(self.schema)
         schema_as_string = schema_as_string.replace('$$group-type-folder$$', self.entity_info.group_type_folder)
         schema_as_string = schema_as_string.replace('$$EntityType$$', self.entity_info.entity_type)
@@ -596,7 +577,7 @@ class OsduSchemaComposer(object):
         # adjust group type and fix it
         self.schema[Constants.PROPERTIES][Constants.SYS_ID][Constants.PATTERN] = self.__set_id_pattern()
         self.schema[Constants.PROPERTIES][Constants.SYS_ID][Constants.EXAMPLE] = self.__set_id_example()
-        self.schema[Constants.PROPERTIES][Constants.SYS_KIND][Constants.EXAMPLE] = self.__set_kind_example()
+        self.schema[Constants.PROPERTIES][Constants.SYS_KIND][Constants.EXAMPLE] = self.entity_info.kind()
         self.schema[Constants.PROPERTIES][Constants.SYS_DATA] = data
 
     def __merge_data(self):
@@ -661,10 +642,6 @@ class OsduSchemaComposer(object):
 
         return f'{Constants.SRN_NAMESPACE_PREFIX}:{self.entity_info.group_type}{Constants.SEPARATOR_UNESCAPED}' \
                f'{self.entity_info.entity_type}:{guid}'
-
-    def __set_kind_example(self):
-        return f'osdu:wks:{self.entity_info.kind_entity_type()}:{self.entity_info.major_version}.' \
-               f'{self.entity_info.minor_version}.{self.entity_info.patch_version}'
 
     def __test_patterns(self):
         patterns = {}

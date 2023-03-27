@@ -12,13 +12,13 @@ To create a new master-data--EntityType.1.0.0 Proposal workbook for example, use
 following option:
 
 ```shell
-python ProposalGenerator.py -g master-data -e EntityType.1.0.0 
+python ProposalGenerator.py -g master-data -e EntityType.1.0.0
 ```
 
 This will create new `EntityType.1.0.0.xlsx` Excel workbook in `\Proposals\master-data` directory.
 
-Another usage is the creation of a proposal based on an existing schema. This will pre-populate the proposal with the 
-properties as they are defined in the existing schema. Assuming the `osdu:wks:master-data--EntityType:1.0.0` exists in 
+Another usage is the creation of a proposal based on an existing schema. This will pre-populate the proposal with the
+properties as they are defined in the existing schema. Assuming the `osdu:wks:master-data--EntityType:1.0.0` exists in
 the schema repository, the command to create a proposal for the 1.1.0 version is:
 
 ```shell
@@ -27,8 +27,8 @@ python ProposalGenerator.py -g master-data -e EntityType.1.0.0 -v 1.1.0
 
 This document explains the use of different Group Types and what schema fragments will be included given the different
 group-type and group-type specializations settings. There is one schema fragment, which is included in **_all_** schema
-variants and that is [AbstractCommonResources](../../E-R/abstract/AbstractCommonResources.1.0.0.md). The exact version 
-of the fragment being included is explained in the later section 
+variants and that is [AbstractCommonResources](../../E-R/abstract/AbstractCommonResources.1.0.0.md). The exact version
+of the fragment being included is explained in the later section
 [Appendix C.9.3 Schema Fragment Versioning, Updates](#appendix-c93-schema-fragment-versioning-updates).
 
 ## Appendix C.1 Master Data (Facility)
@@ -338,11 +338,11 @@ at [here](../../E-R/abstract/AbstractProject.1.0.0.md#table-of-abstractproject-p
 
 ## Appendix C.3 SideCar
 
-- Reference: [Domain Specific Extensions](../../_doc/DomainSpecificExtensions.md) (This link only works on the 
+- Reference: [Domain Specific Extensions](../../_doc/DomainSpecificExtensions.md) (This link only works on the
   OSDU Forum Member GitLab).
 
-Data types such as [`osdu:wks:master-data--Well:1.0.0`](../../E-R/master-data/Well.1.0.0.md)
-and [`osdu:wks:master-data--Wellbore:1.0.0`](../../E-R/master-data/Wellbore.1.0.0.md)
+Data types such as [`master-data--Well`](../../E-R/master-data/Well.1.2.0.md)
+and [`master-data--Wellbore`](../../E-R/master-data/Wellbore.1.3.0.md)
 are of well-known master-data Group Type in OSDU. They are often used in a shared context for interoperability with
 other data types across multiple domains. Some domains may have a requirement to create domain-specific data types that
 extend the definition of an existing data type in a specific functional area without necessarily having to modify the
@@ -1000,8 +1000,8 @@ at [here](../../E-R/abstract/AbstractFileCollection.1.0.0.md#table-of-abstractfi
 
 ## Appendix C.8 Relationship Properties
 
-A relationship to another data object instance, persisted individually in the data platform with its own `kind` and 
-`id`, is defined with a 'decorated string' type in JSON. Relationships to a single target data object are represented 
+A relationship to another data object instance, persisted individually in the data platform with its own `kind` and
+`id`, is defined with a 'decorated string' type in JSON. Relationships to a single target data object are represented
 via a single `string`, relationships to multiple target data objects are represented by an `array` of type `string`.
 
 > **Note:** Relationships never require a version in the **RO Version** cell. Any values specified will be silently
@@ -1011,7 +1011,7 @@ via a single `string`, relationships to multiple target data objects are represe
 
 ![Proposal.Relationship.Single.png](Illustrations/10/Proposal.Relationship.Single.png)
 
-The **Type** is set to a JSON `string` property type. It is good practice to suffix the property name with `ID`, which 
+The **Type** is set to a JSON `string` property type. It is good practice to suffix the property name with `ID`, which
 indicates that this property is holding a reference to another data record `id`.
 
 ### Appendix C.8.2 Relationship to Multiple Targets
@@ -1025,10 +1025,10 @@ indicates that this property is holding references to another data record `id`s.
 
 ### Appendix C.8.3 Relationship Target Type
 
-Proposals can identify a required data object type as relationship target. This is done via the cells in columns 
-labelled **Referenced Object** for the target entity type name and **RO Group Type** for the target group-type. 
-Wildcards `*` are permitted. The example below shows a common example, a relationship to a reference-data type. As a 
-consequence the `pattern` associated with this property will require the id string to contain the target type name 
+Proposals can identify a required data object type as relationship target. This is done via the cells in columns
+labelled **Referenced Object** for the target entity type name and **RO Group Type** for the target group-type.
+Wildcards `*` are permitted. The example below shows a common example, a relationship to a reference-data type. As a
+consequence the `pattern` associated with this property will require the id string to contain the target type name
 `reference-data--WellProductType`.
 
 ![Proposal.Relationship.Single.Type.png](Illustrations/10/Proposal.Relationship.Single.Type.png)
@@ -1037,30 +1037,30 @@ In some cases, it is desirable to create references to a number of optional targ
 
 ![Proposal.Relationship.Multiple.Types.png](Illustrations/10/Proposal.Relationship.Multiple.Types.png)
 
-In this case the names of the target object types are listed in the **Referenced Object** column and 
-the multiple names are separated by the pipe symbol `|`. The **RO Group Type** cell is set to the option 
+In this case the names of the target object types are listed in the **Referenced Object** column and
+the multiple names are separated by the pipe symbol `|`. The **RO Group Type** cell is set to the option
 `Entity-derived group-type`.
 
 ## Appendix C.9 Composition
 
-JSON schema fragments are of **Type** `object` — or if declared as arrays — **Type** `array` with item type `object` 
+JSON schema fragments are of **Type** `object` — or if declared as arrays — **Type** `array` with item type `object`
 set in column **Format**
 
 ### Appendix C.9.1 Fragments included by `$ref`
 
-JSON schemas can be composed by reference to other schema fragments. The definition is similar to a relationship, only 
-that the **RO Group Type** is set to `abstract`. In this case it is required to specify the exact version of the schema 
+JSON schemas can be composed by reference to other schema fragments. The definition is similar to a relationship, only
+that the **RO Group Type** is set to `abstract`. In this case it is required to specify the exact version of the schema
 fragment in **RO Version**
 
 ![Proposal.Composition.Fragment.png](Illustrations/10/Proposal.Composition.Fragment.png)
 
-In the example above the version 1.1.0 of the AbstractSpatialLocation is included by `$ref` under the property in 
+In the example above the version 1.1.0 of the AbstractSpatialLocation is included by `$ref` under the property in
 **Name**.
 
 ### Appendix C.9.2 Composition by Nesting
 
 Another way of composition is by nested object definitions. This definition requires the **RO Group Type** to be set to
-`nested`. No **RO Version** is required, instead, a workbook sheet ('tab') with the name declared in **Referenced 
+`nested`. No **RO Version** is required, instead, a workbook sheet ('tab') with the name declared in **Referenced
 Object** must be specified.
 
 ![Proposal.Composition.NestedObject.png](Illustrations/10/Proposal.Composition.NestedObject.png)
@@ -1071,35 +1071,35 @@ All schema fragments in the abstract group or folder are versioned just like any
 versioned references to such schema fragments. This protects composed schemas to be changes. However, composed schemas
 must be explicitly updated to include newer schema fragment versions.
 
-The **_Included Schema Fragments_** sheet in the proposal workbooks controls the main, group-type specific versioning. 
+The **_Included Schema Fragments_** sheet in the proposal workbooks controls the main, group-type specific versioning.
 The figure below shows an example.
 
 ![Proposal.IncludedFragments.png](Illustrations/10/Proposal.IncludedFragments.png)
 
-The example above shows the result of a proposal derived from an existing schema, here 
+The example above shows the result of a proposal derived from an existing schema, here
 
 ```shell
 python ProposalGenerator.py -e Wellbore.1.0.0 -v 1.1.0
 ```
 
-It takes the Wellbore.1.0.0 and proposes and 'opportunistic' upgrade to version 1.1.0 by picking up the latest versions 
-of each used schema fragment. The schema fragments included by the Group Type setting in the header are marked as 
+It takes the Wellbore.1.0.0 and proposes and 'opportunistic' upgrade to version 1.1.0 by picking up the latest versions
+of each used schema fragment. The schema fragments included by the Group Type setting in the header are marked as
 _Used_. Updated fragments are suffixed by the transition information, here _Used, updated from 1.0.0 to 1.1.0_.
 
 The Group Type selection determines, which of the schema fragments listed are actually used, e.g.:
 
 ![MasterDataFacilityGroupType.png](Illustrations/10/MasterDataFacilityGroupType.png)
 
-Details are described above in sections [Appendix C.1 Master Data (Facility)](#appendix-c1-master-data-facility), 
-[Appendix C.2 Master Data (Project)](#appendix-c2-master-data-project), 
+Details are described above in sections [Appendix C.1 Master Data (Facility)](#appendix-c1-master-data-facility),
+[Appendix C.2 Master Data (Project)](#appendix-c2-master-data-project),
 [Appendix C.4 Master Data](#appendix-c4-master-data),
 [Appendix C.5 Work Product Component](#appendix-c5-work-product-component),
 [Appendix C.6 Reference Data](#appendix-c6-reference-data) and
 [Appendix C.7 Dataset](#appendix-c7-dataset)
 
-Ordinary schema fragments are referenced in the columns **Referenced Object**, **RO Version**, **RO Group Type**. In 
-the update example with Wellbore.1.1.0, updated versions are marked in the **Action** column as _Update_ and in the 
-**Additional Comments** with information which version transition happened, for example, _Abstract schema fragment version updated from 1.0.0 to 1.1.0_.  
+Ordinary schema fragments are referenced in the columns **Referenced Object**, **RO Version**, **RO Group Type**. In
+the update example with Wellbore.1.1.0, updated versions are marked in the **Action** column as _Update_ and in the
+**Additional Comments** with information which version transition happened, for example, _Abstract schema fragment version updated from 1.0.0 to 1.1.0_.
 
 ---
 
@@ -1114,7 +1114,7 @@ queries. Dictionaries are handled as a workaround by defining a separate `type` 
 In both cases it is expected that the object is defined as [nested object](#appendix-c92-composition-by-nesting).
 
 In order to achieve strict validation, it is necessary to add restrictions by defining `"additionalProperties": false`
-(the default is true). This setting can be added via the Example column in the representation as JSON, see the next 
+(the default is true). This setting can be added via the Example column in the representation as JSON, see the next
 chapter [Appendix C.11 Special Cases, Tricks](#appendix-c11-special-cases-tricks).
 
 ---
@@ -1127,7 +1127,7 @@ property or object.
 
 ### Appendix C.11.1 `pattern`
 
-An example for a pattern combined with an example is given in the 
+An example for a pattern combined with an example is given in the
 [AbstractFileSourceInfo](../../Generated/abstract/AbstractFileSourceInfo.1.0.0.json#L78-84):
 
 ```json
@@ -1160,9 +1160,9 @@ and a `|`-separated list:
 
 | Property Name | Example cell value     |
 |---------------|------------------------|
-| `Endian`      | `enum:BIG&#124;LITTLE` | 
+| `Endian`      | `enum:BIG&#124;LITTLE` |
 
-The resulting JSON structure is then (as in 
+The resulting JSON structure is then (as in
 [AbstractDataset](../../Generated/abstract/AbstractDataset.1.0.0.json#L57-64)):
 
 ```json
@@ -1231,7 +1231,7 @@ When working with Proposal workbooks, the Description cell content is prefixed b
 
 **_Consequences_**
 
-Deprecated properties are 
+Deprecated properties are
 * listed in the schema documentation in strike-through font, e.g.: ~~data.ShotpointIncrementDistance~~,
 * omitted in auto-generated example records.
 
@@ -1275,7 +1275,7 @@ prefixed by the string DEPRECATED.
 In the entity list the [E-R/README.md "reference-data" Schemas](../../E-R/README.md) shows the entity type description in
 strike-through font, see ActualIndicatorType.1.0.0.
 
---- 
+---
 
 ## Links
 

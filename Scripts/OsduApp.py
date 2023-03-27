@@ -859,8 +859,14 @@ class OsduApp(wx.Frame):
                         lns.append(f'{path}: refers to {kind}, replaced by {superseded}')
                         text = text.replace(kind, superseded)
                         Utility.save_json(json.loads(text), path)
-        lns.extend(['', 'Reworking markdown files if necessary...', ''])
-        files = Utility.find_files(Constants.WORKED_EXAMPLES_FOLDER, Constants.SCHEMA_ROOT, search_expression='*.md')
+        for folders in [Constants.WORKED_EXAMPLES_FOLDER, UsageGuide.GUIDE_CHAPTERS]:
+            OsduApp.__rework_md_version_references(folders, md_refs, lns)
+        Logger.WIDGET.AppendText('\n'.join(lns))
+
+    @staticmethod
+    def __rework_md_version_references(folders: list[str], md_refs: dict[str, str], lines_to_report: list[str]):
+        lines_to_report.extend(['', f'Reworking markdown files in {folders[-1]} if necessary...', ''])
+        files = Utility.find_files(folders, Constants.SCHEMA_ROOT, search_expression='*.md')
         for path in files:
             if 'Updates' in path:
                 continue
@@ -873,14 +879,12 @@ class OsduApp(wx.Frame):
                     for i, line in enumerate(lines):
                         if old_md in line and 'MigrationGuides' not in line:
                             lines[i] = line.replace(old_md, new_md)
-                            lns.append(f'{path}: refers to {old_md}, replaced by {new_md}')
+                            lines_to_report.append(f'{path}: refers to {old_md}, replaced by {new_md}')
                             changed = True
                     text = '\n'.join(lines)
             if changed:
                 Utility.save_md(text.split('\n'), path)
-        lns.append('')
-        Logger.WIDGET.AppendText('\n'.join(lns))
-
+        lines_to_report.append('')
 
     @staticmethod
     def __report_reference_value_problems(mid):

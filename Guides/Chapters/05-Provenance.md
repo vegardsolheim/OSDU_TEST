@@ -130,7 +130,7 @@ The entity relationships are depicted in the following figure, animated to follo
 
 Activities manifest themselves either as master-data 'Projects',
 e.g., [including AbstractProjectActivity](../../E-R/abstract/AbstractProjectActivity.1.1.0.md)
-or work-product-component activities, e.g. [Activity](../../E-R/work-product-component/Activity.1.1.0.md)
+or work-product-component activities, e.g. [Activity](../../E-R/work-product-component/Activity.1.2.0.md)
 including [AbstractWPCActivity](../../E-R/abstract/AbstractWPCActivity.1.1.0.md)
 . Ordinary activity records can identify a ParentProject. All projects and activity instances can be nested using the
 parent-child. The core content lies in the `data.Parameters[]` elements. They can represent different value types,
@@ -144,13 +144,13 @@ workflows. This is achieved by [ActivityTemplateArcs](../../E-R/master-data/Acti
 ActivityTemplates to inputs of succeeding ActivityTemplates.
 
 The flexibility and power of the OSDU Activity model may be hard to grasp at the beginning. The schema documentation
-delivers [WorkedExamples for Activity](../../Examples/WorkedExamples/Activity/README.md), which show simple examples. 
-More complex workflows are demonstrated in the 
-[WorkedExamples for Seismic Well-Tie](../../Examples/WorkedExamples/SeismicWellTie/README.md) 
-The [Activity](../../E-R/work-product-component/Activity.1.1.0.md)
+delivers [WorkedExamples for Activity](../../Examples/WorkedExamples/Activity/README.md), which show simple examples.
+More complex workflows are demonstrated in the
+[WorkedExamples for Seismic Well-Tie](../../Examples/WorkedExamples/SeismicWellTie/README.md)
+The [Activity](../../E-R/work-product-component/Activity.1.2.0.md)
 documentation may lead to more worked examples in different domains.
 
-From Milestone 14 on, activities can record a sequence of `data.ActivityStates[]`, each referring to a 
+From Milestone 14 on, activities can record a sequence of `data.ActivityStates[]`, each referring to a
 `ActivityStatusID`. The following diagram shows the expected state transitions:
 
 ![ActivityStatusStates](Illustrations/05/ActivityStatusStates.png)
@@ -158,7 +158,7 @@ From Milestone 14 on, activities can record a sequence of `data.ActivityStates[]
 For convenience, the `data.LastActivityState` is replicated outside the array `data.ActivityStates[]` to enable simple
 queries about the current or last recorded state. This structure can also be used to short-running activities, where
 just the final state is relevant and recorded as the only state. The `data.ActivityStates[]` can stay empty in this
-case. 
+case.
 
 A worked example for a longer running activity is demonstrated with [Activity](../../Examples/WorkedExamples/Activity/README.md#activitystatus).
 A worked example for a 'single state' Activity is given in context of the [Seismic Well-Tie example](../../Examples/WorkedExamples/SeismicWellTie/README.md#activitystate).
@@ -200,16 +200,16 @@ Lineage Assertion, described above, there are some useful properties of data gen
 Various properties are used in specific cases to convey additional provenance information. There is not a systematic
 approach, so some ambiguity and gaps may arise. Here are some examples:
 
-- `data.Interpreter` – in [SeismicHorizon](../../E-R/work-product-component/SeismicHorizon.1.0.0.md)
-  and `data.Curves[].InterpreterName` in [WellLog](../../E-R/work-product-component/WellLog.1.1.0.md), these name the
+- `data.Interpreter` – in [SeismicHorizon](../../E-R/work-product-component/SeismicHorizon.1.2.0.md)
+  and `data.Curves[].InterpreterName` in [WellLog](../../E-R/work-product-component/WellLog.1.3.0.md), these name the
   people who interpreted the object They may be redundant with `AuthorIDs`.
-- `data.ServiceCompanyID` and [PPFGDataset](../../E-R/work-product-component/PPFGDataset.1.0.0.md)
-  , [WellLog](../../E-R/work-product-component/WellLog.1.1.0.md)
-  , [WellboreTrajectory](../../E-R/work-product-component/WellboreTrajectory.1.1.0.md) in WellLog relate to the
+- `data.ServiceCompanyID` and [PPFGDataset](../../E-R/work-product-component/PPFGDataset.1.1.0.md)
+  , [WellLog](../../E-R/work-product-component/WellLog.1.3.0.md)
+  , [WellboreTrajectory](../../E-R/work-product-component/WellboreTrajectory.1.2.0.md) in WellLog relate to the
   companies that did the work.
 - `data.Contractors[]` – Seismic projects, these relate to the companies that did the work.
 - `data.ProcessingParameters`, `data.SeismicProcessingStageTypeID`, `data.SeismicMigrationTypeID`, and others –
-  in [SeismicTraceData](../../E-R/work-product-component/SeismicTraceData.1.3.0.md) has numerous ways to describe the
+  in [SeismicTraceData](../../E-R/work-product-component/SeismicTraceData.1.4.0.md) has numerous ways to describe the
   processes that have been applied to a dataset. Some of these may be superseded by `Activity`.
 
 ---

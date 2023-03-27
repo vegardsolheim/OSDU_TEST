@@ -61,7 +61,7 @@ exist outside a company’s business processes. They have the following characte
   type.
 - Their names and identities may be defined by entities outside the company, such as organizations that are responsible
   or are delegated responsibility for clarity in classifying Data Object Type concepts that they manage or own.
-- Refer to Section 4.3.2 of the *OSDU Technical Standard* 
+- Refer to Section 4.3.2 of the *OSDU Technical Standard*
   (see [1.4 Available Resources](01-Introduction.md#14-available-resources))
   for a list of current entities; for example, AgreementType, DocumentType, ExistenceKind, FeatureType, LogType,
   MarkerType, ProjectRole, VelocityAnalysisMethod, and UnitOfMeasure
@@ -73,7 +73,7 @@ behavior of the OSDU DP. In these cases, OSDU Data Platform related administrati
 serve this purpose.
 
 It is an unavoidable requirement that some Reference (and maybe also some Master) Data Object Types become
-multi-dialect/multilingual. This will address definitions as well as behavior during app/Data Platform interactions 
+multi-dialect/multilingual. This will address definitions as well as behavior during app/Data Platform interactions
 guided by configuration contexts and/or local override dialect/language indicators.
 
 Some Reference Data Object Type definitions and sets of object instances are supplied with the OSDU Data Platform
@@ -232,8 +232,8 @@ marked relationships (1), (2), (3).
   [RFC 3986, page 16](https://www.rfc-editor.org/rfc/rfc3986#page-16). The URIs assist DDMSs in finding the appropriate
   content. DDMSs can identify their own contributions by using the DDMS id in the
   [Register DDMS Service](https://community.opengroup.org/osdu/platform/system/register/-/blob/master/docs/api/register_openapi.yaml).
-  - **Note 1**: The content of the `data.DDMSDataSets[]` array is exclusively managed by the DDMS(s) owning the content. 
-  - **Note 2**: Consumers of the work-product-component record should **_not_** attempt to interpret or to draw any 
+  - **Note 1**: The content of the `data.DDMSDataSets[]` array is exclusively managed by the DDMS(s) owning the content.
+  - **Note 2**: Consumers of the work-product-component record should **_not_** attempt to interpret or to draw any
     conclusions from the `data.DDMSDataSets[]` content.
 
 <details>
@@ -292,10 +292,10 @@ marked relationships (1), (2), (3).
 
   Since all properties `data.Datasets[]`, `data.Artefacts[]` and `data.Artefacts[]` are optional, there is a forth case,
   no content at all. Some work-product-components are rich enough to keep all content in the work-product-component
-  Storage record and may be complete with empty `data.Datasets[]`, `data.Artefacts[]` and `data.Artefacts[]`. Typical 
-  examples for such types are 
+  Storage record and may be complete with empty `data.Datasets[]`, `data.Artefacts[]` and `data.Artefacts[]`. Typical
+  examples for such types are
   [StratigraphicColumn](../../E-R/work-product-component/StratigraphicColumn.1.1.0.md),
-  [StratigraphicColumnRankInterpretation](../../E-R/work-product-component/StratigraphicColumnRankInterpretation.1.1.0.md)
+  [StratigraphicColumnRankInterpretation](../../E-R/work-product-component/StratigraphicColumnRankInterpretation.1.2.0.md)
   and [StratigraphicUnitInterpretation](../../E-R/work-product-component/StratigraphicUnitInterpretation.1.1.0.md) with
   examples in [Stratigraphic Column](../../Examples/WorkedExamples/Reservoir%20Data/Stratigraphy/README.md).
 
@@ -318,15 +318,15 @@ Consider a work-product-component life cycle:
    A specialized inspection may scan the content in the associated datasets identified by `data.Datasets[]` and extract
    information aiding the parsing. Examples for this are extraction of tables and keywords from text documents, image
    thumbnails or trace header scans for seismic SEG-Y files. The results are datasets and recorded
-   in `data.Artefacts[].ResourceID` and assigned a role `data.Artefacts[].RoleID`. Assuming a single scan, the 
+   in `data.Artefacts[].ResourceID` and assigned a role `data.Artefacts[].RoleID`. Assuming a single scan, the
    work-product-component record is updated tom its second version (if independent scans happen, more record versions
    arise).
 
-   Artefacts do not add new value - they can be regenerated from the original content. 
+   Artefacts do not add new value - they can be regenerated from the original content.
 
 3. **Parsing and adding content to a DDMS** &rarr; `data.DDMSDatasets[]`
 
-   Content only becomes generally accessible to applications after parsing files/datasets and creating content in DDMSs. 
+   Content only becomes generally accessible to applications after parsing files/datasets and creating content in DDMSs.
    The core system service [Register](https://community.opengroup.org/osdu/platform/system/register/-/blob/master/docs/api/register_openapi.yaml)
    holds DDMS and entity-type to API specifications. Typically, the DDMSs allow the creation of sessions to enable bulk
    content transfer to the DDMS. The DDMS records the existence of content in `data.DDMSDatasets[]`. This triggers the
@@ -346,8 +346,8 @@ Consider a work-product-component life cycle:
    **Best Practice (strong Recommendation)**
 
    >   The `data.LineageAssertions[].ID` refers to the preceding work-product-component record id
-   with `data.LineageAssertions[].LineageRelationshipType` as DIRECT (if it is a direct dependency). 
-   [Activity](../../E-R/work-product-component/Activity.1.1.0.md) records
+   with `data.LineageAssertions[].LineageRelationshipType` as DIRECT (if it is a direct dependency).
+   [Activity](../../E-R/work-product-component/Activity.1.2.0.md) records
    describe further details, see [5.4 Activity](05-Provenance.md#54-activity). In any case, this way it is possible to
    trace the 'creatively transformed' data back to their original content.
 
@@ -548,9 +548,9 @@ necessarily drawn from the OSDU Forum-approved value lists.
 Footnotes
 [^1]: The completeness of the OSDU Forum delivered sets depends on the governance model.
 [^2]: For **Fixed** governance, OSDU is obliged to provide the complete set of Reference Data Object Types.
-[^3]: For **Open** governance the OSDU Forum a fairly complete set of Reference Data Object Types, with the purpose of 
-achieving platform and application interoperability. 
-[^4]: The set of Reference Data Object Types provided by OSDU for **Local** governance may range from a set sufficient 
-for OSDU Forum release test cases to opportunistic sets that are believed by the Forum to be enablers for use by Data 
-Platform owners/operators to support their needs and foster interoperability. 
+[^3]: For **Open** governance the OSDU Forum a fairly complete set of Reference Data Object Types, with the purpose of
+achieving platform and application interoperability.
+[^4]: The set of Reference Data Object Types provided by OSDU for **Local** governance may range from a set sufficient
+for OSDU Forum release test cases to opportunistic sets that are believed by the Forum to be enablers for use by Data
+Platform owners/operators to support their needs and foster interoperability.
 [^5]: The explicit support of DDMS content is only available with [AbstractWPCGroupType:1.1.0](../../E-R/abstract/AbstractWPCGroupType.1.1.0.md) and higher.
