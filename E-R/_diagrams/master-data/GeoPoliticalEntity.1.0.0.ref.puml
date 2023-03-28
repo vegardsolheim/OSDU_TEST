@@ -24,7 +24,7 @@ skinparam class {
 }
 package "GeoPoliticalEntity Referenced-by View" <<rectangle>>
 {
-class "<size:24>GeoPoliticalEntity</size>" as GeoPoliticalEntity <<master-data>>
+class "<size:16>GeoPoliticalEntity</size>" as GeoPoliticalEntity <<master-data>>
 left to right direction
 class "GeoPoliticalEntity" <<master-data>>
 package "abstract Entities" as Abstract <<frame>>
@@ -152,9 +152,6 @@ ParentGeoPoliticalEntityID
 }
 class "WellPlanningWell" <<master-data>> {
 BlockID
-}
-class "WellboreSC" <<master-data>> {
-CountryID
 }
 }
 "Abstract" -->  "GeoPoliticalEntity"

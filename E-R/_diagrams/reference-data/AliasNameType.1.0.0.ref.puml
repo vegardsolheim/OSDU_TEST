@@ -144,7 +144,6 @@ CurveSampleType  →  NameAlias[].AliasNameTypeID
 DataGovernanceRoleType  →  NameAlias[].AliasNameTypeID
 DataRuleDimensionType  →  NameAlias[].AliasNameTypeID
 DataRulePurposeType  →  NameAlias[].AliasNameTypeID
-DenormalizationAndCounterConfiguration  →  NameAlias[].AliasNameTypeID
 DepositionGeometryType  →  NameAlias[].AliasNameTypeID
 DimensionType  →  NameAlias[].AliasNameTypeID
 DiscoverabilityBySearch  →  NameAlias[].AliasNameTypeID

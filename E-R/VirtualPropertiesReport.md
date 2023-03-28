@@ -117,7 +117,6 @@ The tables below list entity types with spatial location information and/or name
 |&rarr; [osdu:wks:master-data--WellboreArchitecture:1.0.0](master-data/WellboreArchitecture.1.0.0.md) |  data.SpatialLocation | data.Name | |
 |&rarr; [osdu:wks:master-data--WellboreOpening:1.0.0](master-data/WellboreOpening.1.0.0.md) |  data.SpatialLocation | data.Name | |
 |&rarr; [osdu:wks:master-data--WellboreOpening:1.1.0](master-data/WellboreOpening.1.1.0.md) |  data.SpatialLocation | data.Name | |
-|&rarr; [osdu:wks:master-data--WellboreSC:1.0.0](master-data/WellboreSC.1.0.0.md) |  - | data.Name | No location defined in schema|
 
 [Back to TOC](#TOC)
 
@@ -178,7 +177,6 @@ The tables below list entity types with spatial location information and/or name
 |&rarr; [osdu:wks:reference-data--DataGovernanceRoleType:1.0.0](reference-data/DataGovernanceRoleType.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--DataRuleDimensionType:1.0.0](reference-data/DataRuleDimensionType.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--DataRulePurposeType:1.0.0](reference-data/DataRulePurposeType.1.0.0.md) |  - | data.Name | No location defined in schema|
-|&rarr; [osdu:wks:reference-data--DenormalizationAndCounterConfiguration:1.0.0](reference-data/DenormalizationAndCounterConfiguration.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--DepositionGeometryType:1.0.0](reference-data/DepositionGeometryType.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--DimensionType:1.0.0](reference-data/DimensionType.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--DiscoverabilityBySearch:1.0.0](reference-data/DiscoverabilityBySearch.1.0.0.md) |  - | data.Name | No location defined in schema|

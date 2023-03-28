@@ -1287,22 +1287,6 @@
       }
     ]
   },
-  "abstract--AbstractIndexPropertyConfiguration.1.0.0": {
-    "dependencies": [],
-    "entity_name": "AbstractIndexPropertyConfiguration",
-    "group": "abstract",
-    "inherited_from": [],
-    "kind": "osdu:wks:AbstractIndexPropertyConfiguration:1.0.0",
-    "relations": [
-      {
-        "cardinality": "*",
-        "name": "x-osdu-index-property-configuration[].Configuration",
-        "targetEntity": "IndexPropertyPathConfiguration",
-        "targetGroup": "reference-data",
-        "type": "relation"
-      }
-    ]
-  },
   "abstract--AbstractInterpretation.1.0.0": {
     "dependencies": [],
     "entity_name": "AbstractInterpretation",
@@ -9950,51 +9934,6 @@
     ],
     "superseded_by_latest": "master-data--WellboreOpening.1.1.0"
   },
-  "master-data--WellboreSC.1.0.0": {
-    "dependencies": [],
-    "entity_name": "WellboreSC",
-    "group": "master-data",
-    "inherited_from": [],
-    "kind": "osdu:wks:master-data--WellboreSC:1.0.0",
-    "relations": [
-      {
-        "cardinality": "1",
-        "name": "WellboreID",
-        "targetEntity": "Wellbore",
-        "targetGroup": "master-data",
-        "type": "relation",
-        "x-osdu-side-car-type-to": true
-      },
-      {
-        "cardinality": "1",
-        "name": "ConfigurationID",
-        "targetEntity": "DenormalizationAndCounterConfiguration",
-        "targetGroup": "reference-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "1",
-        "name": "CountryID",
-        "targetEntity": "GeoPoliticalEntity",
-        "targetGroup": "master-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "1",
-        "name": "FieldID",
-        "targetEntity": "Field",
-        "targetGroup": "master-data",
-        "type": "relation"
-      }
-    ],
-    "x-osdu-side-car-type-to": [
-      {
-        "EntityType": "Wellbore",
-        "GroupType": "master-data",
-        "SideCarToPropertyName": "WellboreID"
-      }
-    ]
-  },
   "reference-data--ActivityCode.1.0.0": {
     "dependencies": [
       "AbstractReferenceType.1.0.0"
@@ -11479,36 +11418,6 @@
         "targetEntity": "AbstractReferenceType.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
-      }
-    ]
-  },
-  "reference-data--DenormalizationAndCounterConfiguration.1.0.0": {
-    "dependencies": [
-      "AbstractReferenceType.1.0.0"
-    ],
-    "entity_name": "DenormalizationAndCounterConfiguration",
-    "group": "reference-data",
-    "inherited_from": [
-      {
-        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
-        "name": "ReferenceType"
-      }
-    ],
-    "kind": "osdu:wks:reference-data--DenormalizationAndCounterConfiguration:1.0.0",
-    "relations": [
-      {
-        "cardinality": "1",
-        "name": "allOf",
-        "targetEntity": "AbstractReferenceType.1.0.0",
-        "targetGroup": "abstract",
-        "type": "composition"
-      },
-      {
-        "cardinality": "*",
-        "name": "Configurations[].PrioritizedIDs[]",
-        "targetEntity": "AnyObject",
-        "targetGroup": "reference-data",
-        "type": "relation"
       }
     ]
   },

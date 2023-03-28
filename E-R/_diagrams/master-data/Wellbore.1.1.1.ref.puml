@@ -124,9 +124,6 @@ WellboreID
 class "WellboreOpening" <<master-data>> {
 WellboreID
 }
-class "WellboreSC" <<master-data>> {
-WellboreID
-}
 }
 package "work-product-component Entities" as WorkProductComponent <<frame>>
 {

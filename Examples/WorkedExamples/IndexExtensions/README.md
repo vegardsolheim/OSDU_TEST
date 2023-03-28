@@ -4,12 +4,14 @@
 
 # Index Extensions
 
+![](Illustrations/IndexPropertypathConfiguration.png)
+
 ## Well Example
 
 The configuration adds three new queryable properties to the index for master-data--Well.1 (limited to major version 1):
-1. WellUWI
-2. SpudDate
-3. CountryNames
+1. SpudDate - in-record `ValueExtraction` with condition 
+2. WellUWI - in-record `ValueExtraction` with condition
+3. CountryNames - `ExtractAllMatches` via `RelatedObjectsSpec`
 
 <details>
 
@@ -127,7 +129,7 @@ The configuration adds three new queryable properties to the index for master-da
 
 [Back to TOC](#TOC)
 
-# Wellbore Example
+## Wellbore Example
 
 The configuration adds three new queryable properties to the index for master-data--Wellbore.1 (limited to major version 1):
 1. WellUWI - this time taken from the index extension of the parent Well
@@ -243,7 +245,7 @@ The configuration adds three new queryable properties to the index for master-da
 
 [Back to TOC](#TOC)
 
-# WellLog Example
+## WellLog Example
 
 <details>
 

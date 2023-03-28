@@ -145,14 +145,7 @@ WellboreMarkerSet  →  GeoContexts[].FieldID
 WellboreTrajectory  →  GeoContexts[].FieldID
 }
 }
-package "master-data Entities" as MasterData <<frame>>
-{
-class "WellboreSC" <<master-data>> {
-FieldID
-}
-}
 "Abstract" -->  "Field"
-"MasterData" -->  "Field"
 abstract "AbstractMaster" <<Abstraction>>
 "Field" -right-|>  "AbstractMaster"
 }
