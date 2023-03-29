@@ -643,8 +643,9 @@ class WorkbookReader(object):
         if t_type := t_types.get(cell.column):
             vals = val.split(RvConstants.ARRAY_LIST_SEPARATOR)  # assuming v_type is string[]
             for i, v in enumerate(vals):
+                rid =  urllib.parse.quote(v)
                 vals[i] = f'{RvConstants.SRN_NAMESPACE_PREFIX}:' \
-                          f'{Constants.REFERENCE_DATA_GROUP_TYPE}{Constants.SEPARATOR_UNESCAPED}{t_type}:{v}:'
+                          f'{Constants.REFERENCE_DATA_GROUP_TYPE}{Constants.SEPARATOR_UNESCAPED}{t_type}:{rid}:'
             val = RvConstants.ARRAY_LIST_SEPARATOR.join(vals)
         return val
 
