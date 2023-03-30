@@ -1,0 +1,39 @@
+@startuml
+hide methods
+skinparam groupInheritance 2
+skinparam class {
+    ArrowColor Black
+    BorderColor Black
+    BackgroundColor<<master-data>> LightSalmon
+    BackgroundColor<<work-product-component>> Gold
+    BackgroundColor<<abstract>> LightSteelBlue
+    BackgroundColor<<dataset>> Ivory
+    BackgroundColor<<reference-data>> Turquoise
+    BackgroundColor<<Abstraction>> LightSkyBlue
+    BackgroundColor<<error>> Red
+    BackgroundColor<<Activity>> LightSkyBlue
+    BackgroundColor<<ReferenceType>> LightSkyBlue
+    BackgroundColor<<WorkProductComponent>> LightSkyBlue
+    BackgroundColor<<Project>> LightSkyBlue
+    BackgroundColor<<File>> LightSkyBlue
+    BackgroundColor<<FileCollection>> LightSkyBlue
+    BackgroundColor<<MasterData>> LightSkyBlue
+    BackgroundColor<<nested array>> WhiteSmoke
+    BackgroundColor<<nested>> WhiteSmoke
+    packageStyle rectangle
+}
+package "SeismicHistogram Outgoing Relationships View" <<rectangle>>
+{
+class "<size:16>SeismicHistogram</size>" as SeismicHistogram <<content>>
+class "SeismicFieldTraceData" <<work-product-component>>
+"SeismicHistogram" --> "1" "SeismicFieldTraceData" : "SeismicRecordID"
+class "SeismicTraceData" <<work-product-component>>
+"SeismicHistogram" --> "1" "SeismicTraceData" : "SeismicRecordID"
+
+class "Reference Data Relationships" <<reference-data>> {
+==
+"data.AmplitudeUnitOfMeasureID" → UnitOfMeasure
+}
+"SeismicHistogram" .up.> "Reference Data Relationships"
+}
+@enduml
