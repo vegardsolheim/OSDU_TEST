@@ -762,6 +762,12 @@
     "LastCommitDate": "2022-05-05T15:59:10+02:00"
   },
   {
+    "kind": "reference-data--OsduDomain:1.0.0",
+    "Key": "OsduDomain.1.0.0",
+    "FileName": "ReferenceValues/Manifests/reference-data/FIXED/OsduDomain.1.0.0.json",
+    "LastCommitDate": "2023-03-31T10:27:38+00:00"
+  },
+  {
     "kind": "reference-data--PPFGContextType:1.0.0",
     "Key": "PPFGContextType.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/PPFGContextType.1.0.0.json",
