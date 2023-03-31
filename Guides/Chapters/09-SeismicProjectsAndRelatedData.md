@@ -173,11 +173,31 @@ bends”), while precise bin-by-bin coordinate information should be in the work
 
 ## 9.7 SeismicTraceData Content
 
+### 9.7.1 Original Content
+
 It is important to understand the relationships between
 [SeismicTraceData](../../E-R/work-product-component/SeismicTraceData.1.4.0.md) and the content representations. Original
 seismic SEG-Y files are represented by a
-dataset, [dataset--FileCollection.SEGY](../../E-R/dataset/FileCollection.SEGY.1.0.0.md). Optimized content
-representations
+dataset, [dataset--FileCollection.SEGY](../../E-R/dataset/FileCollection.SEGY.1.0.0.md).
+
+Standard SEG-Y comes with a textual header, which often contains important contextual information. This text should be
+made available to Search.
+
+#### 9.7.1.1 Textual Header Recommendation
+
+> * The conventional EBCDIC header (3200 bytes) should be extracted into **_one single string_** into
+the `data.TextualFileHeader[]` string array. The EBCDIC header should be the first element in that array.
+> * Extended  textual file headers should be added as additional strings to `data.TextualFileHeader[]`. Consecutive extended header
+stanzas **shall be concatenated into a single string**. Formatting of the strings is left to the consumers.
+>
+> Younger revisions of SEG-Y [^1] may contain multiple extended textual headers. The standard says that the SEG-Y file
+> is not intended as a comprehensive ancillary data exchange format, though there are no limits set in the standard.
+> * Due to the limited size of records in Storage service, SEG-Y parsers should **truncate** the `data.TextualFileHeader[]`
+    to a maximum of 100 stanzas à 3200 bytes.
+
+### 9.7.2 Optimized Content
+
+Optimized content representations
 like [dataset--FileCollection.Bluware.OpenVDS](../../E-R/dataset/FileCollection.Bluware.OpenVDS.1.0.0.md)
 and [dataset--FileCollection.Slb.OpenZGY](../../E-R/dataset/FileCollection.Slb.OpenZGY.1.0.0.md) can become content
 providers or artefacts, depending on the workflow sequence. The management of optimized content representations is
@@ -245,3 +265,5 @@ Please refer to the WorkedExamples section for further details:
 3. Browse to the [Schema Usage Guide Table of Contents](../README.md)
 
 ---
+Footnotes
+[^1]: [SEG-Y revision 2.0 Data Exchange format](https://seg.org/Portals/0/SEG/News%20and%20Resources/Technical%20Standards/seg_y_rev2_0-mar2017.pdf) and [Appendix A.1 External Document References](90-References.md#appendix-a1-external-document-references)
