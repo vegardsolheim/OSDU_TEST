@@ -80,15 +80,13 @@ class DomainDescriptions(object):
                 else:
                     root_domains.append(domain)
         self.root_domains = root_domains
-        # dump = [dom.to_dict() for dom in root_domains]
-        # Utility.save_json(dump, './DomainManagement.json')
 
     def report(self):
         lines = ['# OSDU Domains', '',
                  '| Domain Name | Description | Sub Domains |',
                  '|-------------|-------------|-------------|']
         self.__loop_over_subdomains(self.root_domains, os.path.join(Constants.SCHEMA_ROOT, *Constants.ER_FOLDER), lines)
-        path = os.path.join(Constants.SCHEMA_ROOT, *Constants.ER_FOLDER, self.ROOT_REPORT)
+        path = os.path.join(self.ROOT_PATH)
         Utility.save_md(lines, path)
 
     @staticmethod
