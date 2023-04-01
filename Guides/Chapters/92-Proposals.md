@@ -44,7 +44,7 @@ these types are included in to the OSDU.
 
 In a Proposal Excel workbook, select `master-data/Facility` in the Group Type pull down menu:
 
-![MasterDataFacilityGroupType.png](Illustrations/10/MasterDataFacilityGroupType.png)
+![MasterDataFacilityGroupType.png](Illustrations/92/MasterDataFacilityGroupType.png)
 
 <details>
 
@@ -147,7 +147,7 @@ consumes financial and human resources and produces (digital) work products.`
 
 In a Proposal Excel workbook, select `master-data/Project` in the Group Type pull down menu:
 
-![MasterDataProjectGroupType.png](Illustrations/10/MasterDataProjectGroupType.png)
+![MasterDataProjectGroupType.png](Illustrations/92/MasterDataProjectGroupType.png)
 
 <details>
 
@@ -352,7 +352,7 @@ The shared context is captured by the 'main', domain-independent data types as s
 domain is added by a side-car schema. The side-car data type extension refers to the shared context by id. This is
 illustrated in the following diagram:
 
-![DomainSpecificExtensionsSideCar.png](Illustrations/10/DomainSpecificExtensions.png)
+![DomainSpecificExtensionsSideCar.png](Illustrations/92/DomainSpecificExtensions.png)
 
 The center column shows the shared context. Domain-specific extensions are defined by the domains independently. Such
 extensions can use domain driven language, which may be ambiguous outside the bounded domain context.
@@ -360,7 +360,7 @@ extensions can use domain driven language, which may be ambiguous outside the bo
 In a Proposal Excel workbook, select `master-data/SideCar` or `work-product-component/SideCar` in the Group Type pull
 down menu:
 
-![ProposalWorkbookSideCar.png](Illustrations/10/ProposalWorkbook.png)
+![ProposalWorkbookSideCar.png](Illustrations/92/ProposalWorkbook.png)
 
 The Well Planning donation to OSDU has a couple of side-car data types, which are provided below as examples,
 e.g., [`osdu:wks:WellPlanningWell:1.0.0`](../../E-R/master-data/WellPlanningWell.1.0.0.md)
@@ -485,7 +485,7 @@ All **master-data** Group Type include `AbstractMaster` schema fragment.
 
 In a Proposal Excel workbook, select `master-data` in the Group Type pull down menu:
 
-![MasterDataGroupType.png](Illustrations/10/MasterDataGroupType.png)
+![MasterDataGroupType.png](Illustrations/92/MasterDataGroupType.png)
 
 <details>
 
@@ -608,7 +608,7 @@ fragments.
 
 In a Proposal Excel workbook, select `work-product-component` in the Group Type pull down menu:
 
-![WorkProductComponentGroupType.png](Illustrations/10/WorkProductComponentGroupType.png)
+![WorkProductComponentGroupType.png](Illustrations/92/WorkProductComponentGroupType.png)
 
 <details>
 
@@ -704,7 +704,7 @@ at [here](../../E-R/abstract/AbstractWPCGroupType.1.0.0.md#table-of-abstractwpcg
 
 In a Proposal Excel workbook, select `work-product-component/Activity` in the Group Type pull down menu:
 
-![WorkProductComponentActivityGroupType.png](Illustrations/10/WorkProductComponentActivityGroupType.png)
+![WorkProductComponentActivityGroupType.png](Illustrations/92/WorkProductComponentActivityGroupType.png)
 
 <details>
 
@@ -774,7 +774,7 @@ All **reference-data** Group Type include `AbstractReferenceType` schema fragmen
 
 In a Proposal Excel workbook, select `reference-data` in the Group Type pull down menu:
 
-![ReferenceDataGroupType.png](Illustrations/10/ReferenceDataGroupType.png)
+![ReferenceDataGroupType.png](Illustrations/92/ReferenceDataGroupType.png)
 
 <details>
 
@@ -823,7 +823,7 @@ All **dataset** Group Type include `AbstractDataset` schema fragment.
 
 In a Proposal Excel workbook, select `dataset` in the Group Type pull down menu:
 
-![DatasetGroupType.png](Illustrations/10/DatasetGroupType.png)
+![DatasetGroupType.png](Illustrations/92/DatasetGroupType.png)
 
 <details>
 
@@ -882,7 +882,7 @@ dataset-specific schema fragment will also be included, which are provided below
 
 In a Proposal Excel workbook, select `dataset/File` in the Group Type pull down menu:
 
-![DatasetFileGroupType.png](Illustrations/10/DatasetFileGroupType.png)
+![DatasetFileGroupType.png](Illustrations/92/DatasetFileGroupType.png)
 
 <details>
 
@@ -930,7 +930,7 @@ at [here](../../E-R/abstract/AbstractFile.1.0.0.md#table-of-abstractfile-propert
 
 In a Proposal Excel workbook, select `dataset/FileCollection` in the Group Type pull down menu:
 
-![DatasetFileCollectionGroupType.png](Illustrations/10/DatasetFileCollectionGroupType.png)
+![DatasetFileCollectionGroupType.png](Illustrations/92/DatasetFileCollectionGroupType.png)
 
 <details>
 
@@ -1009,14 +1009,14 @@ via a single `string`, relationships to multiple target data objects are represe
 
 ### Appendix C.8.1 Relationship to a Single Target
 
-![Proposal.Relationship.Single.png](Illustrations/10/Proposal.Relationship.Single.png)
+![Proposal.Relationship.Single.png](Illustrations/92/Proposal.Relationship.Single.png)
 
 The **Type** is set to a JSON `string` property type. It is good practice to suffix the property name with `ID`, which
 indicates that this property is holding a reference to another data record `id`.
 
 ### Appendix C.8.2 Relationship to Multiple Targets
 
-![Proposal.Relationship.Multiple.png](Illustrations/10/Proposal.Relationship.Multiple.png)
+![Proposal.Relationship.Multiple.png](Illustrations/92/Proposal.Relationship.Multiple.png)
 
 The **Type** is set to a JSON `array` property type with the **Format** set to the JSON `string` type. This will create
 a JSON schema structure of type `array` with items of type `string`.
@@ -1031,11 +1031,11 @@ Wildcards `*` are permitted. The example below shows a common example, a relatio
 consequence the `pattern` associated with this property will require the id string to contain the target type name
 `reference-data--WellProductType`.
 
-![Proposal.Relationship.Single.Type.png](Illustrations/10/Proposal.Relationship.Single.Type.png)
+![Proposal.Relationship.Single.Type.png](Illustrations/92/Proposal.Relationship.Single.Type.png)
 
 In some cases, it is desirable to create references to a number of optional target types:
 
-![Proposal.Relationship.Multiple.Types.png](Illustrations/10/Proposal.Relationship.Multiple.Types.png)
+![Proposal.Relationship.Multiple.Types.png](Illustrations/92/Proposal.Relationship.Multiple.Types.png)
 
 In this case the names of the target object types are listed in the **Referenced Object** column and
 the multiple names are separated by the pipe symbol `|`. The **RO Group Type** cell is set to the option
@@ -1052,7 +1052,7 @@ JSON schemas can be composed by reference to other schema fragments. The definit
 that the **RO Group Type** is set to `abstract`. In this case it is required to specify the exact version of the schema
 fragment in **RO Version**
 
-![Proposal.Composition.Fragment.png](Illustrations/10/Proposal.Composition.Fragment.png)
+![Proposal.Composition.Fragment.png](Illustrations/92/Proposal.Composition.Fragment.png)
 
 In the example above the version 1.1.0 of the AbstractSpatialLocation is included by `$ref` under the property in
 **Name**.
@@ -1063,7 +1063,7 @@ Another way of composition is by nested object definitions. This definition requ
 `nested`. No **RO Version** is required, instead, a workbook sheet ('tab') with the name declared in **Referenced
 Object** must be specified.
 
-![Proposal.Composition.NestedObject.png](Illustrations/10/Proposal.Composition.NestedObject.png)
+![Proposal.Composition.NestedObject.png](Illustrations/92/Proposal.Composition.NestedObject.png)
 
 ### Appendix C.9.3 Schema Fragment Versioning, Updates
 
@@ -1074,7 +1074,7 @@ must be explicitly updated to include newer schema fragment versions.
 The **_Included Schema Fragments_** sheet in the proposal workbooks controls the main, group-type specific versioning.
 The figure below shows an example.
 
-![Proposal.IncludedFragments.png](Illustrations/10/Proposal.IncludedFragments.png)
+![Proposal.IncludedFragments.png](Illustrations/92/Proposal.IncludedFragments.png)
 
 The example above shows the result of a proposal derived from an existing schema, here
 
@@ -1088,7 +1088,7 @@ _Used_. Updated fragments are suffixed by the transition information, here _Used
 
 The Group Type selection determines, which of the schema fragments listed are actually used, e.g.:
 
-![MasterDataFacilityGroupType.png](Illustrations/10/MasterDataFacilityGroupType.png)
+![MasterDataFacilityGroupType.png](Illustrations/92/MasterDataFacilityGroupType.png)
 
 Details are described above in sections [Appendix C.1 Master Data (Facility)](#appendix-c1-master-data-facility),
 [Appendix C.2 Master Data (Project)](#appendix-c2-master-data-project),
