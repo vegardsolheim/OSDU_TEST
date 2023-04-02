@@ -70,7 +70,7 @@
 |&rarr; [`osdu:wks:AbstractProject:1.0.0`](../abstract/AbstractProject.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:AbstractProjectActivity:1.0.0`](../abstract/AbstractProjectActivity.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:AbstractProjectActivity:1.1.0`](../abstract/AbstractProjectActivity.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
-|`osdu:wks:AbstractProjectActivity:1.2.0`|**New schema**; Conformal with semantic versioning|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:AbstractProjectActivity:1.2.0`](../abstract/AbstractProjectActivity.1.2.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:AbstractPropertyType:1.0.0`](../abstract/AbstractPropertyType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:AbstractQualityMetric:1.0.0`](../abstract/AbstractQualityMetric.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:AbstractQualityMetric:1.1.0`](../abstract/AbstractQualityMetric.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
@@ -717,6 +717,6 @@
 |Kind|Status|Status Local|Status Community|
 |----|----|----|----|
 |&rarr; [`osdu:wks:AbstractActivityParameter:1.1.0`](../abstract/AbstractActivityParameter.1.1.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
-|`osdu:wks:AbstractProjectActivity:1.2.0`|**New schema**; Conformal with semantic versioning|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:AbstractProjectActivity:1.2.0`](../abstract/AbstractProjectActivity.1.2.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:AbstractWPCActivity:1.2.0`](../abstract/AbstractWPCActivity.1.2.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:work-product-component--Activity:1.3.0`](../work-product-component/Activity.1.3.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|

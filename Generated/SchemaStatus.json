@@ -53,7 +53,7 @@
   "osdu:wks:AbstractProject:1.0.0": "PUBLISHED",
   "osdu:wks:AbstractProjectActivity:1.0.0": "PUBLISHED",
   "osdu:wks:AbstractProjectActivity:1.1.0": "PUBLISHED",
-  "osdu:wks:AbstractProjectActivity:1.2.0": "DEVELOPMENT",
+  "osdu:wks:AbstractProjectActivity:1.2.0": "PUBLISHED",
   "osdu:wks:AbstractPropertyType:1.0.0": "PUBLISHED",
   "osdu:wks:AbstractQualityMetric:1.0.0": "PUBLISHED",
   "osdu:wks:AbstractQualityMetric:1.1.0": "PUBLISHED",
