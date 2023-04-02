@@ -14,6 +14,9 @@ class ExampleGenerator(object):
     ALPHA2_PATTERN = '^[A-Z]{2}$'
     CHECKSUM_PATTERN = '^[0-9a-fA-F]{32}$'
     __DATA = '.data.'
+    __GEO_CONTEXT_KIND = 'osdu:wks:AbstractGeoContext:'
+    ONE_OF_EXCEPTIONS = ['AbstractMetaItem', 'AbstractAnyCrsFeatureCollection', 'AbstractFeatureCollection',
+                         'AbstractGeoContext', 'AbstractPersistableReference']
 
     def __init__(self, schema, schema_id, all_properties=None, sub_schema_stack=None):
         self.one_ofs = []
@@ -354,15 +357,38 @@ class ExampleGenerator(object):
                 self.__generate_recursive(example, key, schema_fragment[what][idx])
 
     def __generate_one_of_varieties(self, example, key: str, schema_fragment: dict):
-        for k, f in self.__one_of_to_pick_one(schema_fragment, key).items():
-            self.__generate_recursive(example, key, f)
+        if schema_fragment.get(Constants.X_SCHEMA_SOURCE, '').startswith(self.__GEO_CONTEXT_KIND):
+            example_list = []
+            for one in schema_fragment.get(Constants.ONE_OF, []):
+                self.__generate_recursive(example, key, one)
+                self.__fish_example(example, key, example_list)
+            self.__set_obj_array_example(example, key, example_list)
+        else:
+            for k, f in self.__one_of_to_pick_one(schema_fragment, key).items():
+                self.__generate_recursive(example, key, f)
+
+    @staticmethod
+    def __fish_example(example, key: str, example_list: list):
+        keys = key.split('.')[1:]
+        for k in keys:
+            example = example[k.replace('[]', '')] if k.endswith('[]') else example[k]
+        example_list.append(copy.deepcopy(example[0]))
+        example.clear()
+        example.append({})
+
+    @staticmethod
+    def __set_obj_array_example(example, key: str, values: list):
+        keys = key.split('.')[1:]
+        for k in keys:
+            example = example[k.replace('[]', '')] if k.endswith('[]') else example[k]
+        if isinstance(example, list):
+            example.clear()
+            example.extend(values)
 
     @staticmethod
     def __exceptional_one_of(schema_fragment) -> str:
-        one_of_exceptions = ['AbstractMetaItem', 'AbstractAnyCrsFeatureCollection', 'AbstractFeatureCollection',
-                             'AbstractGeoContext', 'AbstractPersistableReference']
         fragment_kind = schema_fragment.get(Constants.X_SCHEMA_SOURCE, '')
-        return next((one for one in one_of_exceptions if one in fragment_kind), '')
+        return next((one for one in ExampleGenerator.ONE_OF_EXCEPTIONS if one in fragment_kind), '')
 
     def __one_of_to_pick_one(self, schema_fragment: dict, key: str) -> dict:
         result = {}
@@ -424,12 +450,11 @@ class ExampleGenerator(object):
                 self.__generate_recursive(example, f'{key}.{p_k}', value)
             elif v_type == Constants.OBJECT:
                 self.__generate_recursive(example, k, value)
-            elif v_type == Constants.ARRAY and value.get(Constants.ITEMS, {}).get(Constants.TYPE, '') == Constants.OBJECT:
+            elif v_type == Constants.ARRAY and value.get(Constants.ITEMS, {}).get(Constants.TYPE, '') == \
+                    Constants.OBJECT:
                 self.__generate_array(example, k, value)
             elif v_type == Constants.ARRAY and value.get(Constants.ITEMS, {}).get(Constants.D_REF, '') != '':
                 self.__generate_d_ref(example, f'{k}[]', value.get(Constants.ITEMS, {}).get(Constants.D_REF, ''))
-
-
             else:
                 val = self.__auto_generate_simple_property(schema_fragment[Constants.ITEMS][Constants.PROPERTIES][p_k],
                                                            k)
