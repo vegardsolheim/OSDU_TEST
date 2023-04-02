@@ -10,6 +10,7 @@ class ReferenceValueExamples(object):
     EXAMPLE = {}
     UOM = {}
     UQ = {}
+    UNITS = {}
 
     def __init__(self):
         pass  # static
@@ -129,12 +130,12 @@ class ReferenceValueExamples(object):
             for uq, unit_code in uqs.items():
                 for item in items:
                     code = item.get(Constants.SYS_DATA, {}).get('Code')
+                    iid = item.get(Constants.SYS_ID).replace(Constants.MANIFEST_SRN_NAMESPACE,
+                                                             Constants.SRN_NAMESPACE_PREFIX)
+                    pr = item.get(Constants.SYS_DATA, {}).get('PersistableReference')
+                    meta = {Constants.SYS_ID: iid, 'persistableReference': pr, 'name': code}
+                    ReferenceValueExamples.UNITS[code] = meta
                     if code == unit_code:
-                        iid = item.get(Constants.SYS_ID).replace(Constants.MANIFEST_SRN_NAMESPACE,
-                                                                 Constants.SRN_NAMESPACE_PREFIX)
-                        pr = item.get(Constants.SYS_DATA, {}).get('PersistableReference')
-                        ReferenceValueExamples.UOM[uq] = {Constants.SYS_ID: iid,
-                                                          'persistableReference': pr,
-                                                          'name': code}
+                        ReferenceValueExamples.UOM[uq] = meta
                         if 'default' not in ReferenceValueExamples.EXAMPLE[et] and uq == 'length':
                             ReferenceValueExamples.EXAMPLE[et]['default'] = iid

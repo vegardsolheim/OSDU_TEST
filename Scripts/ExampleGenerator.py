@@ -1,5 +1,6 @@
 import os
 import copy
+import json
 from typing import Union, Tuple
 
 from Scripts.Constants import Constants
@@ -105,8 +106,7 @@ class ExampleGenerator(object):
         parts = key.split('.')
         return parts[len(parts) - 1]
 
-    @staticmethod
-    def __get_typed_example(d_ref, p_type, p_example):
+    def __get_typed_example(self, key: str, d_ref, p_type, p_example):
         if isinstance(p_type, dict) and Constants.TYPE in p_type:
             p_type = p_type[Constants.TYPE]
         if p_type == Constants.STRING:
@@ -117,9 +117,15 @@ class ExampleGenerator(object):
         elif p_type == 'number':
             v = p_example[0] if isinstance(p_example, list) else p_example
             try:
+                unit = ''
+                if isinstance(v, str):
+                    unit = v.strip().split(' ')[-1]
+                    v = v.strip().split(' ')[0]
                 v = float(v)
+                self.__handle_meta_candidates(key, unit)
             except ValueError as err:
-                print(f'Error converting example value: {err}')
+                entity = os.path.splitext(os.path.basename(self.__schema_id))[0]
+                Logger.log_error_or_warning(f'Error in {entity}: converting example value: {err}')
                 v = -123.0
             return v
         elif p_type == 'integer':
@@ -154,7 +160,7 @@ class ExampleGenerator(object):
     def __reference_from_relationship_pattern(pattern: str, relationship_hint: Union[list, None]) -> str:
         if pattern == Constants.ANY_KIND_PATTERN:
             return f'{Constants.SRN_NAMESPACE_PREFIX}:source_name:group_type' \
-                               f'{Constants.SEPARATOR_UNESCAPED}IndividualType:0.0.0'
+                   f'{Constants.SEPARATOR_UNESCAPED}IndividualType:0.0.0'
 
         gt, ty = ExampleGenerator.__handle_pattern_wildcards(relationship_hint)
         reference = ExampleGenerator.__try_find_a_reference_value(gt, ty)
@@ -203,7 +209,7 @@ class ExampleGenerator(object):
         # is there an example in the schema?
         if Constants.EXAMPLE in s_fragment:
             drf = Constants.D_REF in s_fragment
-            simple = self.__get_typed_example(drf, typ, s_fragment[Constants.EXAMPLE])
+            simple = self.__get_typed_example(key, drf, typ, s_fragment[Constants.EXAMPLE])
         elif 'default' in s_fragment:
             simple = s_fragment['default']
         elif typ == 'number':
@@ -272,8 +278,9 @@ class ExampleGenerator(object):
             if Constants.PROPERTIES in schema_fragment[Constants.ITEMS]:
                 return isinstance(schema_fragment[Constants.ITEMS][Constants.PROPERTIES], dict)
             else:
-                print('Error: missing array item object properties {}'.format(schema_fragment.get(Constants.TITLE,
-                                                                                                  'Untitled property')))
+                Logger.log_error_or_warning(
+                    'Error: missing array item object properties {}'.format(schema_fragment.get(Constants.TITLE,
+                                                                                                'Untitled property')))
         return False
 
     @staticmethod
@@ -414,7 +421,7 @@ class ExampleGenerator(object):
             val = schema_fragment[Constants.EXAMPLE]
             is_d_ref = Constants.D_REF in schema_fragment or (Constants.ITEMS in schema_fragment
                                                               and Constants.D_REF in schema_fragment[Constants.ITEMS])
-            val = self.__get_typed_example(is_d_ref, schema_fragment, val)
+            val = self.__get_typed_example(key, is_d_ref, schema_fragment, val)
             if val is not None:
                 self.__handle_meta_candidates(key, schema_fragment.get(Constants.OSDU_FOR_TAG))
                 v_type = self.__get_value_type_format(schema_fragment)
@@ -464,7 +471,8 @@ class ExampleGenerator(object):
         v_type = ''
         if Constants.TYPE in schema_fragment[Constants.ITEMS]:
             v_type = self.__get_value_type_format(schema_fragment[Constants.ITEMS])
-            val = self.__get_typed_example(Constants.D_REF in schema_fragment[Constants.ITEMS], schema_fragment, val)
+            val = self.__get_typed_example(key, Constants.D_REF in schema_fragment[Constants.ITEMS], schema_fragment,
+                                           val)
         if val is None:
             min_items = schema_fragment.get('minItems', 1)
             val = self.__auto_generate_simple_property(schema_fragment[Constants.ITEMS], f'{key}[]')
@@ -574,6 +582,8 @@ class ExampleGenerator(object):
                 self.__meta_with_unit_quantity_hint(key, for_hint)
             elif for_hint.startswith('UOM_via_property:'):
                 self.__meta_with_unit_relationship(key, for_hint)
+            else:
+                self.__meta_with_unit_hint(key, for_hint)
 
     def __meta_with_unit_relationship(self, key: str, for_hint: str):
         key = key.replace(self.__DATA, '').replace('[]', '[0]')
@@ -588,15 +598,26 @@ class ExampleGenerator(object):
 
     def __add_property_reference_to_meta(self, key: str, uom: dict):
         found = False
+        for m_item in self.meta_items[self.__current_one_of]:  # is it already registered ?
+            if key in m_item['propertyNames']:
+                self.__validate_dimension(key, m_item['persistableReference'], uom['persistableReference'])
+                return  # we are done
         for m_item in self.meta_items[self.__current_one_of]:
-            if m_item['persistableReference'] == uom['persistableReference']:
+            if m_item['persistableReference'] == uom['persistableReference']:  # is the unit already in meta?
                 m_item['propertyNames'].append(key)
                 found = True
                 break
-        if not found:
+        if not found:  # add it to meta[]
             self.meta_items[self.__current_one_of].append(
                 {Constants.SYS_KIND: 'Unit', 'name': uom['name'], 'persistableReference': uom['persistableReference'],
                  'unitOfMeasureID': f'{uom[Constants.SYS_ID]}:', 'propertyNames': [key]})
+
+    def __validate_dimension(self, key: str, pr1: str, pr2: str):
+        dm1 = json.loads(pr1).get('baseMeasurement', {}).get('ancestry', 'a1')
+        dm2 = json.loads(pr2).get('baseMeasurement', {}).get('ancestry', 'a2')
+        if dm1 != dm2:
+            entity = os.path.splitext(os.path.basename(self.__schema_id))[0]
+            Logger.log_error_or_warning(f'Error in {entity}: property {key}: inconsistent dimensions {pr1}, {pr2}')
 
     def __meta_with_unit_quantity_hint(self, key, for_hint):
         key = key.replace(self.__DATA, '')
@@ -611,6 +632,11 @@ class ExampleGenerator(object):
             um = 'dimensionless'
             uom = ReferenceValueExamples.UOM.get(um)
         if uom:
+            self.__add_property_reference_to_meta(key, uom)
+
+    def __meta_with_unit_hint(self, key, unit_symbol: str):
+        key = key.replace(self.__DATA, '')
+        if uom := ReferenceValueExamples.UNITS.get(unit_symbol):
             self.__add_property_reference_to_meta(key, uom)
 
     @staticmethod
@@ -663,4 +689,3 @@ class ExampleGenerator(object):
             self.one_ofs = result
         else:
             self.one_ofs = ['']
-
