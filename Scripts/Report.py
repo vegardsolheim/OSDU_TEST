@@ -723,20 +723,21 @@ class Report(object):
         Report.__add_migration_note(kind, md_path, lines)
         authoring = Report.__get_authoring_schema(path, md_path)
         generated = pathlib.Path(os.path.relpath(path, os.path.dirname(md_path))).as_posix()
-        example_p = Report.__get_example_record_path(path, md_path)
+        example_ps = sorted(Report.__get_example_record_path(path, md_path), key=str)
         entity_file = EntityInfo.from_path(path).name_with_version()
         Report.__report_proposal(path, md_path, lines)
         lines.append(f'* Link to &rarr; [Authoring Schema {entity_file}{Constants.JSON_EXTENSION}]({authoring})')
         lines.append(f'* Link to &rarr; [Generated Schema {entity_file}{Constants.JSON_EXTENSION}]({generated})')
         community_resource = generated.replace('../../Generated/', Constants.COMMUNITY_RESOURCES_RELATIVE) \
-            if Report.COMMUNITY_LINK else f'{Constants.COMMUNITY_RESOURCES}{generated.replace("../../Generated/", "")}'
+                if Report.COMMUNITY_LINK else f'{Constants.COMMUNITY_RESOURCES}{generated.replace("../../Generated/", "")}'
         lines.append(f'* Link to &rarr; [Community Schema Registration Resource '
                      f'{entity_file}{Constants.JSON_EXTENSION}]({community_resource})')
 
-        if example_p is not None:
-            lines.append(f'* Link to &rarr; [Example Record {entity_file}{Constants.JSON_EXTENSION}]({example_p})'
-                         f' **Note:** this is auto-generated and not intended to be meaningful from a '
-                         f'domain perspective.')
+        lines.extend(
+            f'* Link to &rarr; [Example Record {os.path.basename(example_p)}]({example_p}) '
+            f'**Note:** this is auto-generated and not intended to be meaningful from a domain perspective.'
+            for example_p in example_ps
+        )
         wex = WorkedExamples.get_worked_examples(kind, md_path)
         lines.extend(wex)
 
@@ -829,11 +830,16 @@ class Report(object):
         return None
 
     @staticmethod
-    def __get_example_record_path(path, md_path):
-        path = Utility.get_target_path(path, Constants.EXAMPLES_FOLDER[0])
-        if os.path.isfile(path):
-            return pathlib.Path(os.path.relpath(path, os.path.dirname(md_path))).as_posix()
-        return None
+    def __get_example_record_path(in_path: str, md_path: str) -> list[str]:
+        root = Utility.get_target_path(in_path, Constants.EXAMPLES_FOLDER[0])
+        search_exp = f'{os.path.splitext(os.path.basename(root))[0]}*{Constants.JSON_EXTENSION}'
+        return [
+            pathlib.Path(os.path.relpath(path, os.path.dirname(md_path))).as_posix()
+            for path in Utility.find_files(
+                None, os.path.dirname(root), search_exp
+            )
+            if os.path.isfile(path)
+        ]
 
     @staticmethod
     def create_e_r_readme():
