@@ -1,5 +1,6 @@
 import os
 import copy
+import json
 from typing import Union, Tuple
 
 from Scripts.Constants import Constants
@@ -14,9 +15,20 @@ class ExampleGenerator(object):
     ALPHA2_PATTERN = '^[A-Z]{2}$'
     CHECKSUM_PATTERN = '^[0-9a-fA-F]{32}$'
     __DATA = '.data.'
+    __GEO_CONTEXT_KIND = 'osdu:wks:AbstractGeoContext:'
+    ONE_OF_EXCEPTIONS = ['AbstractMetaItem', 'AbstractAnyCrsFeatureCollection', 'AbstractFeatureCollection',
+                         'AbstractGeoContext', 'AbstractPersistableReference']
 
     def __init__(self, schema, schema_id, all_properties=None, sub_schema_stack=None):
-        self.meta_items = []
+        self.one_ofs = []
+        self.__get_all_one_ofs(schema, '')
+        self.__remove_unnecessary_one_of_examples()
+        self.meta_items = {}
+        self.example = {}
+        for one_of in self.one_ofs:
+            self.meta_items[one_of] = []
+            self.example[one_of] = {}
+        self.__current_one_of = ''
         ReferenceValueExamples.initialize()
         self.all_properties = all_properties or []
         self.sub_schema_stack = sub_schema_stack or []
@@ -32,19 +44,21 @@ class ExampleGenerator(object):
                 self.__definitions[key] = definition
 
     def generate(self):
-        example = {}
         schema = self.__schema.get(Constants.PROPERTIES)
-        if schema is not None:
-            self.__generate_recursive(example, '', schema)
-        self.__adjust_kind(example)
-        self.__update_meta(example)
-        if 'Manifest' in example.get(Constants.SYS_KIND, ''):
-            self.__post_process_manifest(example)
-        return example
+        for one_of in self.one_ofs:
+            self.__current_one_of = one_of
+            example = self.example[self.__current_one_of]
+            if schema is not None:
+                self.__generate_recursive(example, '', schema)
+            self.__adjust_kind(example)
+            self.__update_meta(example)
+            self.__current_one_of = ''
+            if 'Manifest' in example.get(Constants.SYS_KIND, ''):
+                self.__post_process_manifest(example)
 
     def __update_meta(self, example: dict):
         if Constants.SYS_META in example:
-            example[Constants.SYS_META] = self.meta_items
+            example[Constants.SYS_META] = self.meta_items[self.__current_one_of]
 
     def __adjust_kind(self, example: dict):
         if Constants.SYS_KIND in example:
@@ -92,8 +106,7 @@ class ExampleGenerator(object):
         parts = key.split('.')
         return parts[len(parts) - 1]
 
-    @staticmethod
-    def __get_typed_example(d_ref, p_type, p_example):
+    def __get_typed_example(self, key: str, d_ref, p_type, p_example):
         if isinstance(p_type, dict) and Constants.TYPE in p_type:
             p_type = p_type[Constants.TYPE]
         if p_type == Constants.STRING:
@@ -104,9 +117,15 @@ class ExampleGenerator(object):
         elif p_type == 'number':
             v = p_example[0] if isinstance(p_example, list) else p_example
             try:
+                unit = ''
+                if isinstance(v, str):
+                    unit = v.strip().split(' ')[-1]
+                    v = v.strip().split(' ')[0]
                 v = float(v)
+                self.__handle_meta_candidates(key, unit)
             except ValueError as err:
-                print(f'Error converting example value: {err}')
+                entity = os.path.splitext(os.path.basename(self.__schema_id))[0]
+                Logger.log_error_or_warning(f'Error in {entity}: converting example value: {err}')
                 v = -123.0
             return v
         elif p_type == 'integer':
@@ -141,7 +160,7 @@ class ExampleGenerator(object):
     def __reference_from_relationship_pattern(pattern: str, relationship_hint: Union[list, None]) -> str:
         if pattern == Constants.ANY_KIND_PATTERN:
             return f'{Constants.SRN_NAMESPACE_PREFIX}:source_name:group_type' \
-                               f'{Constants.SEPARATOR_UNESCAPED}IndividualType:0.0.0'
+                   f'{Constants.SEPARATOR_UNESCAPED}IndividualType:0.0.0'
 
         gt, ty = ExampleGenerator.__handle_pattern_wildcards(relationship_hint)
         reference = ExampleGenerator.__try_find_a_reference_value(gt, ty)
@@ -178,9 +197,9 @@ class ExampleGenerator(object):
         return ty
 
     def __auto_generate_simple_property(self, schema_fragment, key):
-        if 'oneOf' in schema_fragment:
-            idx = min(len(schema_fragment['oneOf']), 1)
-            s_fragment = schema_fragment['oneOf'][idx]
+        if Constants.ONE_OF in schema_fragment:
+            idx = min(len(schema_fragment[Constants.ONE_OF]), 1)
+            s_fragment = schema_fragment[Constants.ONE_OF][idx]
         else:
             s_fragment = schema_fragment
         if Constants.TYPE in s_fragment:
@@ -190,7 +209,7 @@ class ExampleGenerator(object):
         # is there an example in the schema?
         if Constants.EXAMPLE in s_fragment:
             drf = Constants.D_REF in s_fragment
-            simple = self.__get_typed_example(drf, typ, s_fragment[Constants.EXAMPLE])
+            simple = self.__get_typed_example(key, drf, typ, s_fragment[Constants.EXAMPLE])
         elif 'default' in s_fragment:
             simple = s_fragment['default']
         elif typ == 'number':
@@ -259,8 +278,9 @@ class ExampleGenerator(object):
             if Constants.PROPERTIES in schema_fragment[Constants.ITEMS]:
                 return isinstance(schema_fragment[Constants.ITEMS][Constants.PROPERTIES], dict)
             else:
-                print('Error: missing array item object properties {}'.format(schema_fragment.get(Constants.TITLE,
-                                                                                                  'Untitled property')))
+                Logger.log_error_or_warning(
+                    'Error: missing array item object properties {}'.format(schema_fragment.get(Constants.TITLE,
+                                                                                                'Untitled property')))
         return False
 
     @staticmethod
@@ -306,7 +326,7 @@ class ExampleGenerator(object):
     def __generate_recursive_example(self, example: dict, key: str, schema_fragment, val):
         if self.__is_deprecated(schema_fragment):
             return
-        if 'allOf' in schema_fragment or 'oneOf' in schema_fragment or 'anyOf' in schema_fragment:
+        if 'allOf' in schema_fragment or Constants.ONE_OF in schema_fragment or 'anyOf' in schema_fragment:
             self.__generate_all_any_one_of(example, key, schema_fragment)
         elif 'const' in schema_fragment:
             val = schema_fragment['const']
@@ -335,10 +355,65 @@ class ExampleGenerator(object):
         if 'allOf' in schema_fragment:
             for part in schema_fragment['allOf']:
                 self.__generate_recursive(example, key, part)
-        elif 'oneOf' in schema_fragment or 'anyOf' in schema_fragment:
-            what = 'oneOf' if 'oneOf' in schema_fragment else 'anyOf'
-            idx = min(len(schema_fragment[what]) - 1, 1)
-            self.__generate_recursive(example, key, schema_fragment[what][idx])
+        elif Constants.ONE_OF in schema_fragment or 'anyOf' in schema_fragment:
+            what = Constants.ONE_OF if Constants.ONE_OF in schema_fragment else 'anyOf'
+            if what == Constants.ONE_OF:
+                self.__generate_one_of_varieties(example, key, schema_fragment)
+            else:
+                idx = min(len(schema_fragment[what]) - 1, 1)
+                self.__generate_recursive(example, key, schema_fragment[what][idx])
+
+    def __generate_one_of_varieties(self, example, key: str, schema_fragment: dict):
+        if schema_fragment.get(Constants.X_SCHEMA_SOURCE, '').startswith(self.__GEO_CONTEXT_KIND):
+            example_list = []
+            for one in schema_fragment.get(Constants.ONE_OF, []):
+                self.__generate_recursive(example, key, one)
+                self.__fish_example(example, key, example_list)
+            self.__set_obj_array_example(example, key, example_list)
+        else:
+            for k, f in self.__one_of_to_pick_one(schema_fragment, key).items():
+                self.__generate_recursive(example, key, f)
+
+    @staticmethod
+    def __fish_example(example, key: str, example_list: list):
+        keys = key.split('.')[1:]
+        for k in keys:
+            example = example[k.replace('[]', '')] if k.endswith('[]') else example[k]
+        example_list.append(copy.deepcopy(example[0]))
+        example.clear()
+        example.append({})
+
+    @staticmethod
+    def __set_obj_array_example(example, key: str, values: list):
+        keys = key.split('.')[1:]
+        for k in keys:
+            example = example[k.replace('[]', '')] if k.endswith('[]') else example[k]
+        if isinstance(example, list):
+            example.clear()
+            example.extend(values)
+
+    @staticmethod
+    def __exceptional_one_of(schema_fragment) -> str:
+        fragment_kind = schema_fragment.get(Constants.X_SCHEMA_SOURCE, '')
+        return next((one for one in ExampleGenerator.ONE_OF_EXCEPTIONS if one in fragment_kind), '')
+
+    def __one_of_to_pick_one(self, schema_fragment: dict, key: str) -> dict:
+        result = {}
+        if self.__exceptional_one_of(schema_fragment):
+            return self.__pick_fixed_one_of(schema_fragment)
+        for one in schema_fragment.get(Constants.ONE_OF, []):
+            search_for = self.__current_one_of.split('.')
+            if fragment_title := one.get(Constants.TITLE, ''):
+                if fragment_title.startswith('GeoJSON ') or fragment_title.startswith('AnyCrsGeoJSON '):
+                    return self.__pick_fixed_one_of(schema_fragment)
+                if fragment_title in search_for:
+                    return one
+        return self.__pick_fixed_one_of(schema_fragment)
+
+    @staticmethod
+    def __pick_fixed_one_of(schema_fragment: dict) -> dict:
+        idx = min(len(schema_fragment[Constants.ONE_OF]) - 1, 1)
+        return {'': schema_fragment[Constants.ONE_OF][idx]}
 
     def __try_extract_example(self, example: dict, key: str, schema_fragment):
         done = False
@@ -346,7 +421,7 @@ class ExampleGenerator(object):
             val = schema_fragment[Constants.EXAMPLE]
             is_d_ref = Constants.D_REF in schema_fragment or (Constants.ITEMS in schema_fragment
                                                               and Constants.D_REF in schema_fragment[Constants.ITEMS])
-            val = self.__get_typed_example(is_d_ref, schema_fragment, val)
+            val = self.__get_typed_example(key, is_d_ref, schema_fragment, val)
             if val is not None:
                 self.__handle_meta_candidates(key, schema_fragment.get(Constants.OSDU_FOR_TAG))
                 v_type = self.__get_value_type_format(schema_fragment)
@@ -382,12 +457,11 @@ class ExampleGenerator(object):
                 self.__generate_recursive(example, f'{key}.{p_k}', value)
             elif v_type == Constants.OBJECT:
                 self.__generate_recursive(example, k, value)
-            elif v_type == Constants.ARRAY and value.get(Constants.ITEMS, {}).get(Constants.TYPE, '') == Constants.OBJECT:
+            elif v_type == Constants.ARRAY and value.get(Constants.ITEMS, {}).get(Constants.TYPE, '') == \
+                    Constants.OBJECT:
                 self.__generate_array(example, k, value)
             elif v_type == Constants.ARRAY and value.get(Constants.ITEMS, {}).get(Constants.D_REF, '') != '':
                 self.__generate_d_ref(example, f'{k}[]', value.get(Constants.ITEMS, {}).get(Constants.D_REF, ''))
-
-
             else:
                 val = self.__auto_generate_simple_property(schema_fragment[Constants.ITEMS][Constants.PROPERTIES][p_k],
                                                            k)
@@ -397,7 +471,8 @@ class ExampleGenerator(object):
         v_type = ''
         if Constants.TYPE in schema_fragment[Constants.ITEMS]:
             v_type = self.__get_value_type_format(schema_fragment[Constants.ITEMS])
-            val = self.__get_typed_example(Constants.D_REF in schema_fragment[Constants.ITEMS], schema_fragment, val)
+            val = self.__get_typed_example(key, Constants.D_REF in schema_fragment[Constants.ITEMS], schema_fragment,
+                                           val)
         if val is None:
             min_items = schema_fragment.get('minItems', 1)
             val = self.__auto_generate_simple_property(schema_fragment[Constants.ITEMS], f'{key}[]')
@@ -504,9 +579,11 @@ class ExampleGenerator(object):
     def __handle_meta_candidates(self, key: str, for_hint: str):
         if for_hint is not None:
             if for_hint.startswith('UOM:'):
-                self.___meta_with_unit_quantity_hint(key, for_hint)
+                self.__meta_with_unit_quantity_hint(key, for_hint)
             elif for_hint.startswith('UOM_via_property:'):
                 self.__meta_with_unit_relationship(key, for_hint)
+            else:
+                self.__meta_with_unit_hint(key, for_hint)
 
     def __meta_with_unit_relationship(self, key: str, for_hint: str):
         key = key.replace(self.__DATA, '').replace('[]', '[0]')
@@ -521,17 +598,28 @@ class ExampleGenerator(object):
 
     def __add_property_reference_to_meta(self, key: str, uom: dict):
         found = False
-        for m_item in self.meta_items:
-            if m_item['persistableReference'] == uom['persistableReference']:
+        for m_item in self.meta_items[self.__current_one_of]:  # is it already registered ?
+            if key in m_item['propertyNames']:
+                self.__validate_dimension(key, m_item['persistableReference'], uom['persistableReference'])
+                return  # we are done
+        for m_item in self.meta_items[self.__current_one_of]:
+            if m_item['persistableReference'] == uom['persistableReference']:  # is the unit already in meta?
                 m_item['propertyNames'].append(key)
                 found = True
                 break
-        if not found:
-            self.meta_items.append(
+        if not found:  # add it to meta[]
+            self.meta_items[self.__current_one_of].append(
                 {Constants.SYS_KIND: 'Unit', 'name': uom['name'], 'persistableReference': uom['persistableReference'],
                  'unitOfMeasureID': f'{uom[Constants.SYS_ID]}:', 'propertyNames': [key]})
 
-    def ___meta_with_unit_quantity_hint(self, key, for_hint):
+    def __validate_dimension(self, key: str, pr1: str, pr2: str):
+        dm1 = json.loads(pr1).get('baseMeasurement', {}).get('ancestry', 'a1')
+        dm2 = json.loads(pr2).get('baseMeasurement', {}).get('ancestry', 'a2')
+        if dm1 != dm2:
+            entity = os.path.splitext(os.path.basename(self.__schema_id))[0]
+            Logger.log_error_or_warning(f'Error in {entity}: property {key}: inconsistent dimensions {pr1}, {pr2}')
+
+    def __meta_with_unit_quantity_hint(self, key, for_hint):
         key = key.replace(self.__DATA, '')
         um = for_hint.split(':')[-1]
         uom = ReferenceValueExamples.UOM.get(um)
@@ -544,6 +632,11 @@ class ExampleGenerator(object):
             um = 'dimensionless'
             uom = ReferenceValueExamples.UOM.get(um)
         if uom:
+            self.__add_property_reference_to_meta(key, uom)
+
+    def __meta_with_unit_hint(self, key, unit_symbol: str):
+        key = key.replace(self.__DATA, '')
+        if uom := ReferenceValueExamples.UNITS.get(unit_symbol):
             self.__add_property_reference_to_meta(key, uom)
 
     @staticmethod
@@ -564,3 +657,35 @@ class ExampleGenerator(object):
     def __strip_last_property(key):
         parts = key.split('.')
         return '.'.join(parts[:-1])
+
+    def __get_all_one_ofs(self, schema_fragment, level: str):
+        if isinstance(schema_fragment, dict):
+            if ExampleGenerator.__exceptional_one_of(schema_fragment):
+                return
+            for key, value in schema_fragment.items():
+                if key == Constants.ONE_OF:
+                    for one in value:
+                        if fragment_title := one.get(Constants.TITLE, ''):
+                            if fragment_title.startswith('GeoJSON ') or fragment_title.startswith('AnyCrsGeoJSON '):
+                                return
+                            levels = level.split('.') if level else []
+                            levels.append(fragment_title)
+                            this_level = '.'.join(levels)
+                            self.one_ofs.append(this_level)
+                            self.__get_all_one_ofs(one, this_level)
+                else:
+                    self.__get_all_one_ofs(value, level)
+        elif isinstance(schema_fragment, list):
+            for one in schema_fragment:
+                self.__get_all_one_ofs(one, level)
+
+    def __remove_unnecessary_one_of_examples(self):
+        if self.one_ofs:
+            result = copy.deepcopy(self.one_ofs)
+            for one in self.one_ofs:
+                for other in self.one_ofs:
+                    if other.startswith(one) and one != other and one in result:
+                        result.remove(one)
+            self.one_ofs = result
+        else:
+            self.one_ofs = ['']
