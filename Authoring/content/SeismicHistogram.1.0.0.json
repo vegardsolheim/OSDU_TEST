@@ -1,9 +1,9 @@
 {
-  "x-osdu-review-status": "Pending",
+  "x-osdu-review-status": "Accepted",
   "$id": "https://schema.osdu.opengroup.org/json/content/SeismicHistogram.1.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "SeismicHistogram",
-  "description": "Enter a meaningful description for SeismicHistogram.",
+  "description": "A content record related to a SeismicTraceData or SeismicFieldTraceData record containing a statistical summary and one or more histograms.",
   "type": "object",
   "x-osdu-virtual-properties": {
     "null": {}
@@ -117,6 +117,7 @@
           },
           "BucketCount": {
             "type": "integer",
+            "title": "Bucket Count",
             "description": "The number of buckets/bins in this histogram.",
             "example": 32
           },

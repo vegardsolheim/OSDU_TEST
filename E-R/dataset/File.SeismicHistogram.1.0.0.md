@@ -4,10 +4,10 @@
 
 [[_TOC_]]
 
-# File.SeismicHistogram [Status: Pending]
-Typically an artefact of a SeismicTraceData or SeismicFieldTraceData record containing a statistical summary and a histogram.
+# File.SeismicHistogram [Status: Accepted]
+Typically an artefact of a SeismicTraceData or SeismicFieldTraceData record containing a statistical summary and one or more histograms.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:dataset--File.SeismicHistogram:1.0.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Link to &rarr; Proposal workbook [File.SeismicHistogram.1.0.0.xlsx](../../Proposals/dataset/File.SeismicHistogram.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema File.SeismicHistogram.1.0.0.json](../../Authoring/dataset/File.SeismicHistogram.1.0.0.json)

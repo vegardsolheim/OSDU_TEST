@@ -1,9 +1,9 @@
 {
-  "x-osdu-review-status": "Pending",
+  "x-osdu-review-status": "Accepted",
   "$id": "https://schema.osdu.opengroup.org/json/dataset/File.SeismicHistogram.1.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "File.SeismicHistogram",
-  "description": "Typically an artefact of a SeismicTraceData or SeismicFieldTraceData record containing a statistical summary and a histogram.",
+  "description": "Typically an artefact of a SeismicTraceData or SeismicFieldTraceData record containing a statistical summary and one or more histograms.",
   "type": "object",
   "x-osdu-virtual-properties": {
     "data.VirtualProperties.DefaultName": {
