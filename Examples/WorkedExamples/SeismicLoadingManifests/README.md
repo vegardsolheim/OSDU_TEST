@@ -1144,6 +1144,9 @@ Example records:
   "RangeAmplitudeMax": 32022.96,
   "RangeAmplitudeRMS": 16035.45,
   "AmplitudeUnitOfMeasureID": "namespace:reference-data--UnitOfMeasure:Euc:",
+  "TraceCountBinGrid": 232925,
+  "TraceCountFileCollection": 231839,
+  "TraceCountLive": 231762,
   "Histogram": [
     {
       "Name": "32 Bin Histogram",
