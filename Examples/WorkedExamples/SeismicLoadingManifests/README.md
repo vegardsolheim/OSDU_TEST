@@ -1064,6 +1064,8 @@ To foster interoperability, OSDU has defined a context schema for a histogram an
 1. [dataset--File.SeismicHistogram](../../../E-R/dataset/File.SeismicHistogram.1.0.0.md), the dataset schema
 2. [content-SeismicHistogram](../../../E-R/content/SeismicHistogram.1.0.0.md) for the content JSON schema.
 
+![SeismicHistogram.png](Examples/Illustrations/SeismicHistogram.png)
+
 Example records:
 
 <details>
