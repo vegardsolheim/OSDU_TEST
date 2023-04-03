@@ -1533,6 +1533,12 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
       }
     ],
+    "osdu:wks:reference-data--IndexPropertyPathConfiguration:1.0.0": [
+      {
+        "Path": "data.NameAlias[].AliasNameTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+      }
+    ],
     "osdu:wks:reference-data--IndexableElement:1.0.0": [
       {
         "Path": "data.NameAlias[].AliasNameTypeID",
@@ -14346,6 +14352,7 @@
       }
     ]
   },
+  "IndexPropertyPathConfiguration": {},
   "IndexableElement": {
     "osdu:wks:work-product-component--GenericProperty:1.0.0": [
       {
@@ -31778,6 +31785,12 @@
       }
     ],
     "osdu:wks:reference-data--InSARProcessingType:1.0.0": [
+      {
+        "Path": "data.NameAlias[].DefinitionOrganisationID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+      }
+    ],
+    "osdu:wks:reference-data--IndexPropertyPathConfiguration:1.0.0": [
       {
         "Path": "data.NameAlias[].DefinitionOrganisationID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"

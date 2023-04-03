@@ -1,6 +1,6 @@
 {
-  "x-osdu-review-status": "Pending",
-  "x-osdu-governance-model": "LOCAL",
+  "x-osdu-review-status": "Accepted",
+  "x-osdu-governance-model": "OPEN",
   "x-osdu-governance-authorities": [
     "Energistics",
     "OSDU"
@@ -8,7 +8,7 @@
   "$id": "https://schema.osdu.opengroup.org/json/reference-data/IndexPropertyPathConfiguration.1.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "IndexPropertyPathConfiguration",
-  "description": "IndexPropertyPathConfiguration contains the de-normalization configuration settings for index schemas. The record id contains the kind so that there is a unique relationship between the kind and the kind's index extensions.",
+  "description": "IndexPropertyPathConfiguration contains the de-normalization configuration settings for the Search index. The record id contains the kind so that there is a unique relationship between the kind and the kind's index extensions.",
   "type": "object",
   "x-osdu-virtual-properties": {
     "data.VirtualProperties.DefaultName": {
@@ -37,23 +37,25 @@
           "items": {
             "type": "object",
             "title": "Configuration",
-            "description": "One single configuration to derive an index property value.",
+            "description": "One single configuration to derive an Search index property value and assign it to the index 'column' with Name.",
             "properties": {
               "Name": {
                 "type": "string",
                 "title": "Name",
-                "description": "The name of the indexed property, i.e. this is the property name used in Search."
+                "description": "The name of the indexed property, i.e., this is the property name used in Search.",
+                "example": "CountryNames"
               },
               "UseCase": {
                 "type": "string",
                 "title": "Use Case",
-                "description": "The use case description this configuration satisfies."
+                "description": "The use case description this configuration satisfies.",
+                "example": "As a user I want to find objects by a country name, with the understanding that an object may extend over country boundaries."
               },
               "Policy": {
                 "type": "string",
                 "title": "Extraction Policy",
                 "description": "Current supported policies are 'ExtractAllMatches' resulting in an array of values or 'ExtractFirstMatch' single value. The policy applies only to the Paths[].ValueExtraction.",
-                "example": "ExtractFirstMatch",
+                "example": "ExtractAllMatches",
                 "pattern": "^(ExtractFirstMatch|ExtractAllMatches)$"
               },
               "Paths": {
@@ -71,17 +73,19 @@
                     "RelatedObjectsSpec": {
                       "type": "object",
                       "title": "Related Objects Specification",
-                      "description": "The specification to extract related objects, from which to derived the ValueExtraction. If this property is empty or absent, the ValueExtraction is done on the current object to be indexed.",
+                      "description": "The specification to extract related objects, from which to derive the ValueExtraction. If this property is empty or absent, the ValueExtraction is done on the current object to be indexed.",
                       "properties": {
                         "RelatedObjectID": {
                           "type": "string",
                           "title": "Related Object ID",
-                          "description": "The path to the property containing the ID of the target record to chase. This property is only populated if the property is extracted from a related object, which must be chased. If the property is derived from 'within' the same record, which triggered the indexing, the RelatedObjectID is left absent or null."
+                          "description": "The path to the property containing the ID of the target record to chase. This property is only populated if the property is extracted from a related object, which must be chased. If the property is derived from 'within' the same record, which triggered the indexing, the RelatedObjectID is left absent.",
+                          "example": "GeoContexts[].GeoPoliticalEntityID"
                         },
                         "RelatedObjectKind": {
                           "type": "string",
                           "title": "Related Object Kind",
-                          "description": "The kind or schema id expected as the target object type. This property is only populated if the property is extracted from a related object, which must be chased. If the property is derived from 'within' the same record, which triggered the indexing, the RelatedObjectKind is left absent or null."
+                          "description": "The kind or schema id expected as the target object type. This property is only populated if the property is extracted from a related object, which must be chased. If the property is derived from 'within' the same record, which triggered the indexing, the RelatedObjectKind is left absent.",
+                          "example": "osdu:wks:master-data--GeoPoliticalEntity:1."
                         },
                         "RelationshipDirection": {
                           "type": "string",
@@ -93,12 +97,16 @@
                         "RelatedConditionProperty": {
                           "type": "string",
                           "title": "Related Condition Property",
-                          "description": "The property of the target record, which needs subjected to the conditional matching."
+                          "description": "The property path of the target record data block, which needs subjected to the conditional matching. The data prefix is not required.",
+                          "example": "GeoContexts[].GeoTypeID"
                         },
                         "RelatedConditionMatches": {
                           "type": "array",
                           "title": "Related Condition Matches",
                           "description": "The RelatedConditionProperty values, which need to match in order to be accepted as de-normalized value(s). If the Policy is ExtractFirstMatch, the list is prioritized and the first match is accepted as final value. Policy ExtractAllMatches collects all matching values as array.",
+                          "example": [
+                            "namespace:reference-data--GeoPoliticalEntityType:Country:"
+                          ],
                           "items": {
                             "type": "string"
                           }
@@ -113,7 +121,7 @@
                         "RelatedConditionProperty": {
                           "type": "string",
                           "title": "Related Condition Property",
-                          "description": "The property of the target record, which needs subjected to the conditional matching."
+                          "description": "The property path of the target record data block, which needs to be subjected to the conditional matching. The data prefix is not required in the path."
                         },
                         "RelatedConditionMatches": {
                           "type": "array",
@@ -126,14 +134,18 @@
                         "ValuePath": {
                           "type": "string",
                           "title": "Value Path",
-                          "description": "The path to the property from where to extract the de-normalized value."
+                          "description": "The path to the property from where to extract the de-normalized value. The data prefix is not required in the path.",
+                          "example": "GeoPoliticalEntityName"
                         }
                       },
                       "required": [
                         "ValuePath"
                       ]
                     }
-                  }
+                  },
+                  "required": [
+                    "ValueExtraction"
+                  ]
                 }
               }
             }

@@ -6010,7 +6010,7 @@
       },
       "data": {
         "Name": "IndexPropertyPathConfiguration",
-        "Description": "IndexPropertyPathConfiguration contains the de-normalization configuration settings for index schemas. The record id contains the kind so that there is a unique relationship between the kind and the kind's index extensions.",
+        "Description": "IndexPropertyPathConfiguration contains the de-normalization configuration settings for the Search index. The record id contains the kind so that there is a unique relationship between the kind and the kind's index extensions.",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/IndexPropertyPathConfiguration.1.0.0.json",
         "SchemaKind": "osdu:wks:reference-data--IndexPropertyPathConfiguration:1.0.0",
@@ -6024,7 +6024,7 @@
           "data.Code",
           "data.Name"
         ],
-        "GovernanceModel": "LOCAL"
+        "GovernanceModel": "OPEN"
       }
     },
     {

@@ -60,18 +60,18 @@
     "CommitDate": "2021-02-08T21:36:40-05:00",
     "Configurations": [
       {
-        "Name": "Example Name",
-        "UseCase": "Example Use Case",
-        "Policy": "ExtractFirstMatch",
+        "Name": "CountryNames",
+        "UseCase": "As a user I want to find objects by a country name, with the understanding that an object may extend over country boundaries.",
+        "Policy": "ExtractAllMatches",
         "Paths": [
           {
             "RelatedObjectsSpec": {
-              "RelatedObjectID": "Example Related Object ID",
-              "RelatedObjectKind": "Example Related Object Kind",
+              "RelatedObjectID": "GeoContexts[].GeoPoliticalEntityID",
+              "RelatedObjectKind": "osdu:wks:master-data--GeoPoliticalEntity:1.",
               "RelationshipDirection": "ChildToParent",
-              "RelatedConditionProperty": "Example Related Condition Property",
+              "RelatedConditionProperty": "GeoContexts[].GeoTypeID",
               "RelatedConditionMatches": [
-                "Example RelatedConditionMatches"
+                "namespace:reference-data--GeoPoliticalEntityType:Country:"
               ]
             },
             "ValueExtraction": {
@@ -79,7 +79,7 @@
               "RelatedConditionMatches": [
                 "Example RelatedConditionMatches"
               ],
-              "ValuePath": "Example Value Path"
+              "ValuePath": "GeoPoliticalEntityName"
             }
           }
         ]
