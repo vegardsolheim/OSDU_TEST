@@ -90,7 +90,8 @@ class ProposalGenerator(object):
                 self.generated = Utility.load_json(source)
                 print(f'Generating proposal based on {arguments.e}.')
                 self.__generate(source)
-            elif arguments.g in Constants.GROUP_TYPES and arguments.g not in Constants.NESTED_OPTIONS:
+            elif arguments.g in [*Constants.GROUP_TYPES, Constants.ABSTRACT] and \
+                    arguments.g not in Constants.NESTED_OPTIONS:
                 wb = f'{arguments.e}{Constants.EXCEL_EXTENSION}'
                 wb = f'{Constants.REF_DATA_SCHEMA_WORKBOOK_PREFIX}{wb}' \
                     if arguments.g == Constants.REFERENCE_DATA_GROUP_TYPE else wb
