@@ -378,6 +378,116 @@
         "Source": "Workbook Published/EncodingFormatType.1.0.0.xlsx; commit SHA 2a4694e4.",
         "CommitDate": "2021-08-16T07:46:09+02:00"
       }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--EncodingFormatType:application%2Fjson",
+      "kind": "osdu:wks:reference-data--EncodingFormatType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "application/json",
+        "NameAlias": [
+          {
+            "AliasName": "json"
+          },
+          {
+            "AliasName": "JSON"
+          }
+        ],
+        "Description": "Media type for JSON (JavaScript Object Notation), usually text based.",
+        "Code": "application/json",
+        "AttributionAuthority": "IETF",
+        "AttributionPublication": "https://www.rfc-editor.org/rfc/rfc8259.html",
+        "AttributionRevision": "RFC 8259 December 2017",
+        "Source": "Workbook ReferenceValues/Published/EncodingFormatType.1.0.0.xlsx; commit SHA ae5c2913.",
+        "CommitDate": "2023-04-03T06:33:06+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--EncodingFormatType:hdf5",
+      "kind": "osdu:wks:reference-data--EncodingFormatType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "hdf5",
+        "NameAlias": [
+          {
+            "AliasName": "HDF5"
+          }
+        ],
+        "Description": "Hierarchical Data Format Version 5. Used to store huge data in energyml standard (e.g. RESQML).",
+        "Code": "hdf5",
+        "AttributionAuthority": "HDF Group",
+        "AttributionPublication": "https://www.hdfgroup.org/solutions/hdf5/",
+        "Source": "Workbook ReferenceValues/Published/EncodingFormatType.1.0.0.xlsx; commit SHA ae5c2913.",
+        "CommitDate": "2023-04-03T06:33:06+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--EncodingFormatType:zip%2Fepc",
+      "kind": "osdu:wks:reference-data--EncodingFormatType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "zip/epc",
+        "NameAlias": [
+          {
+            "AliasName": "epc"
+          },
+          {
+            "AliasName": "EPC"
+          }
+        ],
+        "Description": "A zip file containing energyml standard xml files (e.g. RESQML, WITSML, PRODML). See package conventions : http://docs.energistics.org/#EPC/EPC_TOPICS/EPC-000-000-titlepage.html",
+        "Code": "zip/epc",
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "http://docs.energistics.org/#EPC/EPC_TOPICS/EPC-000-000-titlepage.html",
+        "AttributionRevision": "Version 1.0, November 2016",
+        "Source": "Workbook ReferenceValues/Published/EncodingFormatType.1.0.0.xlsx; commit SHA ae5c2913.",
+        "CommitDate": "2023-04-03T06:33:06+00:00"
+      }
     }
   ]
 }

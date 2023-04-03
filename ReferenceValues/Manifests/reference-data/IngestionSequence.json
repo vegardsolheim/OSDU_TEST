@@ -363,7 +363,7 @@
     "kind": "reference-data--EncodingFormatType:1.0.0",
     "Key": "EncodingFormatType.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/EncodingFormatType.1.0.0.json",
-    "LastCommitDate": "2021-08-16T07:46:09+02:00"
+    "LastCommitDate": "2023-04-03T06:33:06+00:00"
   },
   {
     "kind": "reference-data--ExistenceKind:1.0.0",
@@ -1185,13 +1185,13 @@
     "kind": "reference-data--SchemaUpgradeSpecification:1.0.0",
     "Key": "SchemaUpgradeSpecification.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/SchemaUpgradeSpecification.1.0.0.json",
-    "LastCommitDate": "2023-03-16T20:13:05+00:00"
+    "LastCommitDate": "2023-04-03T06:36:38+00:00"
   },
   {
     "kind": "reference-data--SchemaUpgradeChain:1.0.0",
     "Key": "SchemaUpgradeChain.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/SchemaUpgradeChain.1.0.0.json",
-    "LastCommitDate": "2023-03-16T20:13:05+00:00"
+    "LastCommitDate": "2023-04-03T06:44:38+00:00"
   },
   {
     "kind": "reference-data--SectionType:1.0.0",
@@ -1665,6 +1665,6 @@
     "kind": "reference-data--ReferenceValueUpgradeLookUp:1.0.0",
     "Key": "ReferenceValueUpgradeLookUp.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/ReferenceValueUpgradeLookUp.1.0.0.json",
-    "LastCommitDate": "2023-03-16T20:32:00+00:00"
+    "LastCommitDate": "2023-04-03T06:36:38+00:00"
   }
 ]
