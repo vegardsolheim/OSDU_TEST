@@ -120,8 +120,8 @@
 |&rarr; [`osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.0.0`](../dataset/FileCollection.Bluware.OpenVDS.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:dataset--FileCollection.Esri.Shape:1.0.0`](../dataset/FileCollection.Esri.Shape.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:dataset--FileCollection.Generic:1.0.0`](../dataset/FileCollection.Generic.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
-|`osdu:wks:dataset--FileCollection.SEGA:1.0.0`|**New schema**|PUBLISHED|-|
-|`osdu:wks:dataset--FileCollection.SEGB:1.0.0`|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:dataset--FileCollection.SEGA:1.0.0`](../dataset/FileCollection.SEGA.1.0.0.md)|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:dataset--FileCollection.SEGB:1.0.0`](../dataset/FileCollection.SEGB.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:dataset--FileCollection.SEGD:1.0.0`](../dataset/FileCollection.SEGD.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:dataset--FileCollection.SEGY:1.0.0`](../dataset/FileCollection.SEGY.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.0.0`](../dataset/FileCollection.Slb.OpenZGY.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
@@ -714,5 +714,5 @@
  
 |Kind|Status|Status Local|Status Community|
 |----|----|----|----|
-|`osdu:wks:dataset--FileCollection.SEGA:1.0.0`|**New schema**|PUBLISHED|-|
-|`osdu:wks:dataset--FileCollection.SEGB:1.0.0`|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:dataset--FileCollection.SEGA:1.0.0`](../dataset/FileCollection.SEGA.1.0.0.md)|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:dataset--FileCollection.SEGB:1.0.0`](../dataset/FileCollection.SEGB.1.0.0.md)|**New schema**|PUBLISHED|-|
