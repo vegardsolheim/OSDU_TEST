@@ -274,6 +274,12 @@ WellboreTrajectory  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
 WellboreTrajectory  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
 }
 }
+package "content Entities" as Content <<frame>>
+{
+class "SeismicHistogram" <<content>> {
+AmplitudeUnitOfMeasureID
+}
+}
 package "master-data Entities" as MasterData <<frame>>
 {
 class "BHARun" <<master-data>> {
@@ -381,6 +387,7 @@ AvailableTrajectoryStationProperties[].StationPropertyUnitID
 }
 }
 "Abstract" -->  "UnitOfMeasure"
+"Content" -->  "UnitOfMeasure"
 "MasterData" -->  "UnitOfMeasure"
 "ReferenceData" -->  "UnitOfMeasure"
 "WorkProductComponent" -->  "UnitOfMeasure"

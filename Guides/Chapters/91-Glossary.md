@@ -737,6 +737,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **File OGC Geo TIFF**<br>
   (OSDU entity type **File.OGC.GeoTIFF** in group-type dataset) Description: _File.OGC.GeoTIFF represents a standard, tagged image file format defined by the Open Geospatial Consortium. The geospatial metadata are included or 'inlined' in the file. The geospatial information includes map projection, coordinate systems, ellipsoids, datums, and everything else necessary to establish the exact spatial reference for the file._<br>
     &rarr; _OSDU types/schemas:_ [dataset--File.OGC.GeoTIFF](../../E-R/dataset/File.OGC.GeoTIFF.1.0.0.md)
+<a name="File-Seismic-Histogram"></a>
+* **File Seismic Histogram**<br>
+  (OSDU entity type **File.SeismicHistogram** in group-type dataset) Description: _Typically an artefact of a SeismicTraceData or SeismicFieldTraceData record containing a statistical summary and one or more histograms._<br>
+    &rarr; _OSDU types/schemas:_ [dataset--File.SeismicHistogram](../../E-R/dataset/File.SeismicHistogram.1.0.0.md)
 <a name="File-WITSML"></a>
 * **File WITSML**<br>
   (OSDU entity type **File.WITSML** in group-type dataset) Description: _Schema describing a WITSML file resource._<br>

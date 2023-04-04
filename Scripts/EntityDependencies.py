@@ -260,6 +260,8 @@ class EntityDependencies(object):
     def determine_kind_from_json_record(record: dict) -> Union[str, None]:
         if kind := record.get(Constants.SYS_KIND):
             return kind
+        if kind := record.get('SchemaKind'):
+            return kind
         if r_type := record.get(Constants.TYPE):
             if r_type == 'FeatureCollection':
                 return EntityDependencies.__find_latest_version_for_name(Constants.GEO_JSON_OSDU_PROPERTIES)

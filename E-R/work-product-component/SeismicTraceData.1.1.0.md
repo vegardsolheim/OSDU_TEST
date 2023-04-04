@@ -300,6 +300,7 @@ A single logical dataset containing seismic samples.
 | Referred to by | [ProcessedInSAR.1.1.0](ProcessedInSAR.1.1.0.md) | RawInSARID | one | Untyped relationship |
 | Referred to by | [SeismicFault.1.0.0](SeismicFault.1.0.0.md) | SeismicTraceDataIDs[] | many (as array) |  |
 | Referred to by | [SeismicFault.1.1.0](SeismicFault.1.1.0.md) | SeismicTraceDataIDs[] | many (as array) |  |
+| Referred to by | [SeismicHistogram.1.0.0](../content/SeismicHistogram.1.0.0.md) | SeismicRecordID | one |  |
 | Referred to by | [SeismicHorizon.1.0.0](SeismicHorizon.1.0.0.md) | SeismicTraceDataID[] | many (as array) |  |
 | Referred to by | [SeismicHorizon.1.1.0](SeismicHorizon.1.1.0.md) | SeismicTraceDataID[] | many (as array) |  |
 | Referred to by | [SeismicHorizon.1.2.0](SeismicHorizon.1.2.0.md) | SeismicTraceDataID[] | many (as array) |  |

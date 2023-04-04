@@ -40,6 +40,7 @@ File.Image.PNG  →  SchemaFormatTypeID
 File.Image.TIFF  →  SchemaFormatTypeID
 File.Image.WorldFile  →  SchemaFormatTypeID
 File.OGC.GeoTIFF  →  SchemaFormatTypeID
+File.SeismicHistogram  →  SchemaFormatTypeID
 File.WITSML  →  SchemaFormatTypeID
 FileCollection.Bluware.OpenVDS  →  SchemaFormatTypeID
 FileCollection.Esri.Shape  →  SchemaFormatTypeID
