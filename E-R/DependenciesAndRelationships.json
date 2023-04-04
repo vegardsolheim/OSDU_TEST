@@ -3238,6 +3238,94 @@
       }
     ]
   },
+  "dataset--FileCollection.SEGA.1.0.0": {
+    "dependencies": [
+      "AbstractDataset.1.0.0",
+      "AbstractFileCollection.1.0.0",
+      "AbstractVectorHeaderMapping.1.0.0"
+    ],
+    "entity_name": "FileCollection.SEGA",
+    "group": "dataset",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractDataset:1.0.0",
+        "name": "Dataset"
+      },
+      {
+        "kind": "osdu:wks:AbstractFileCollection:1.0.0",
+        "name": "FileCollection"
+      }
+    ],
+    "kind": "osdu:wks:dataset--FileCollection.SEGA:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractDataset.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractFileCollection.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractVectorHeaderMapping.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "StorageFacilityID",
+        "targetEntity": "StorageFacility",
+        "targetGroup": "master-data",
+        "type": "relation"
+      }
+    ]
+  },
+  "dataset--FileCollection.SEGB.1.0.0": {
+    "dependencies": [
+      "AbstractDataset.1.0.0",
+      "AbstractVectorHeaderMapping.1.0.0"
+    ],
+    "entity_name": "FileCollection.SEGB",
+    "group": "dataset",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractDataset:1.0.0",
+        "name": "Dataset"
+      }
+    ],
+    "kind": "osdu:wks:dataset--FileCollection.SEGB:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractDataset.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractVectorHeaderMapping.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "StorageFacilityID",
+        "targetEntity": "StorageFacility",
+        "targetGroup": "master-data",
+        "type": "relation"
+      }
+    ]
+  },
   "dataset--FileCollection.SEGD.1.0.0": {
     "dependencies": [
       "AbstractDataset.1.0.0",

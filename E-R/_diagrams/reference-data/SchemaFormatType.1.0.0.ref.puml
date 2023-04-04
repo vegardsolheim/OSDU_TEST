@@ -44,6 +44,8 @@ File.WITSML  →  SchemaFormatTypeID
 FileCollection.Bluware.OpenVDS  →  SchemaFormatTypeID
 FileCollection.Esri.Shape  →  SchemaFormatTypeID
 FileCollection.Generic  →  SchemaFormatTypeID
+FileCollection.SEGA  →  SchemaFormatTypeID
+FileCollection.SEGB  →  SchemaFormatTypeID
 FileCollection.SEGD  →  SchemaFormatTypeID
 FileCollection.SEGY  →  SchemaFormatTypeID
 FileCollection.Slb.OpenZGY  →  SchemaFormatTypeID

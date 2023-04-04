@@ -135,6 +135,8 @@ Wellbore  →  ProjectedBottomHoleLocation.AsIngestedCoordinates.VerticalUnitID
 }
 abstract "AbstractVectorHeaderMapping" <<abstract>> {
 File.CompressedVectorHeaders  →  VectorHeaderMapping[].UoM
+FileCollection.SEGA  →  VectorHeaderMapping[].UoM
+FileCollection.SEGB  →  VectorHeaderMapping[].UoM
 FileCollection.SEGD  →  VectorHeaderMapping[].UoM
 FileCollection.SEGY  →  VectorHeaderMapping[].UoM
 SEGY-HeaderMappingTemplate  →  VectorHeaderMapping[].UoM

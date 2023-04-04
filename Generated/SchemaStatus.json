@@ -95,6 +95,8 @@
   "osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.0.0": "PUBLISHED",
   "osdu:wks:dataset--FileCollection.Esri.Shape:1.0.0": "PUBLISHED",
   "osdu:wks:dataset--FileCollection.Generic:1.0.0": "PUBLISHED",
+  "osdu:wks:dataset--FileCollection.SEGA:1.0.0": "PUBLISHED",
+  "osdu:wks:dataset--FileCollection.SEGB:1.0.0": "PUBLISHED",
   "osdu:wks:dataset--FileCollection.SEGD:1.0.0": "PUBLISHED",
   "osdu:wks:dataset--FileCollection.SEGY:1.0.0": "PUBLISHED",
   "osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.0.0": "PUBLISHED",
