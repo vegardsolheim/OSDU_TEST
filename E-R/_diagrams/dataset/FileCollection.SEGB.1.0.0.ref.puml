@@ -29,5 +29,7 @@ left to right direction
 class "FileCollection·SEGB" <<dataset>>
 abstract "AbstractDataset" <<Abstraction>>
 "FileCollection·SEGB" -right-|>  "AbstractDataset"
+abstract "AbstractFileCollection" <<Abstraction>>
+"FileCollection·SEGB" -right-|>  "AbstractFileCollection"
 }
 @enduml

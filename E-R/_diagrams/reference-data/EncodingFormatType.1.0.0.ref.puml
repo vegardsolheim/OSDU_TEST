@@ -66,6 +66,7 @@ FileCollection.Bluware.OpenVDS  →  FileSourceInfos[].EncodingFormatTypeID
 FileCollection.Esri.Shape  →  FileSourceInfos[].EncodingFormatTypeID
 FileCollection.Generic  →  FileSourceInfos[].EncodingFormatTypeID
 FileCollection.SEGA  →  FileSourceInfos[].EncodingFormatTypeID
+FileCollection.SEGB  →  FileSourceInfos[].EncodingFormatTypeID
 FileCollection.SEGD  →  FileSourceInfos[].EncodingFormatTypeID
 FileCollection.SEGY  →  FileSourceInfos[].EncodingFormatTypeID
 FileCollection.Slb.OpenZGY  →  FileSourceInfos[].EncodingFormatTypeID

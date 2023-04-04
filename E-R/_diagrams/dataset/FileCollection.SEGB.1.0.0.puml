@@ -31,6 +31,9 @@ class "StorageFacility" <<master-data>>
 class "Reference Data Relationships" <<reference-data>> {
 ==
 "data.EncodingFormatTypeID" → EncodingFormatType
+==
+"data.FileSourceInfos[].EncodingFormatTypeID" → EncodingFormatType
+==
 "data.SchemaFormatTypeID" → SchemaFormatType
 ==
 "data.VectorHeaderMapping[].KeyName" → HeaderKeyName
@@ -40,5 +43,7 @@ class "Reference Data Relationships" <<reference-data>> {
 "FileCollection·SEGB" .up.> "Reference Data Relationships"
 abstract "AbstractDataset" <<Abstraction>>
 "FileCollection·SEGB" -right-|>  "AbstractDataset"
+abstract "AbstractFileCollection" <<Abstraction>>
+"FileCollection·SEGB" -right-|>  "AbstractFileCollection"
 }
 @enduml

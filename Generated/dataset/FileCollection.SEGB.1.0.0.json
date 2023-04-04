@@ -97,6 +97,9 @@
           "$ref": "../abstract/AbstractDataset.1.0.0.json"
         },
         {
+          "$ref": "../abstract/AbstractFileCollection.1.0.0.json"
+        },
+        {
           "$ref": "../abstract/AbstractVectorHeaderMapping.1.0.0.json"
         },
         {
@@ -177,6 +180,10 @@
     {
       "name": "Dataset",
       "kind": "osdu:wks:AbstractDataset:1.0.0"
+    },
+    {
+      "name": "FileCollection",
+      "kind": "osdu:wks:AbstractFileCollection:1.0.0"
     }
   ]
 }
