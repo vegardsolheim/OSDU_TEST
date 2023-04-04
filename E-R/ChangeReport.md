@@ -1245,12 +1245,6 @@ Detailed report of changes _after_ [2023-03-17](./_ChangeReports/ChangeReport-20
        (`ArtefactRole:ContentMetadata`) for histograms, which received their own content schema due to the lack of an
        industry standard:
     2. [`osdu:wks:content--SeismicHistogram:1.0.0`](./content/SeismicHistogram.1.0.0.md) - the content schema.
-1. **Seismic Domain**<br>
-   New schemas for statistical artefacts associated to seismic data:
-    1. [`osdu:wks:dataset--File.SeismicHistogram:1.0.0`](./dataset/File.SeismicHistogram.1.0.0.md) as dedicated dataset
-       (`ArtefactRole:ContentMetadata`) for histograms, which received their own content schema due to the lack of an
-       industry standard:
-    2. [`osdu:wks:content--SeismicHistogram:1.0.0`](./content/SeismicHistogram.1.0.0.md) - the content schema.
     3. Separate datasets for legacy tape formats SEGA and SEGB:
         1. [`osdu:wks:dataset--FileCollection.SEGA:1.0.0`](./dataset/FileCollection.SEGA.1.0.0.md)
         2. [`osdu:wks:dataset--FileCollection.SEGB:1.0.0`](./dataset/FileCollection.SEGB.1.0.0.md)
