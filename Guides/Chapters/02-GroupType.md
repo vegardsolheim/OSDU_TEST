@@ -347,7 +347,7 @@ Consider a work-product-component life cycle:
 
    >   The `data.LineageAssertions[].ID` refers to the preceding work-product-component record id
    with `data.LineageAssertions[].LineageRelationshipType` as DIRECT (if it is a direct dependency).
-   [Activity](../../E-R/work-product-component/Activity.1.2.0.md) records
+   [Activity](../../E-R/work-product-component/Activity.1.3.0.md) records
    describe further details, see [5.4 Activity](05-Provenance.md#54-activity). In any case, this way it is possible to
    trace the 'creatively transformed' data back to their original content.
 

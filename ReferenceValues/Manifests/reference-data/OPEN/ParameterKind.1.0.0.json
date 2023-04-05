@@ -210,6 +210,39 @@
         "Source": "Workbook Published/ParameterKind.1.0.0.xlsx; commit SHA 030c2d9c.",
         "CommitDate": "2021-06-15T11:10:32+00:00"
       }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ParameterKind:Boolean",
+      "kind": "osdu:wks:reference-data--ParameterKind:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Boolean",
+        "NameAlias": [
+          {
+            "AliasName": "bool"
+          }
+        ],
+        "Description": "The activity parameter is of type Boolean; BooleanParameter is expected to carry the True or False value.",
+        "Code": "Boolean",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/ParameterKind.1.0.0.xlsx; commit SHA 23475672.",
+        "CommitDate": "2023-03-20T16:52:18+00:00"
+      }
     }
   ]
 }

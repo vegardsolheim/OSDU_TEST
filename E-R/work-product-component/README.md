@@ -7,6 +7,7 @@
 |&rarr; [osdu:wks:work-product-component--Activity:1.0.0](Activity.1.0.0.md)|Instance of a given activity||
 |&rarr; [osdu:wks:work-product-component--Activity:1.1.0](Activity.1.1.0.md)|Instance of a given activity||
 |&rarr; [osdu:wks:work-product-component--Activity:1.2.0](Activity.1.2.0.md)|Instance of a given activity||
+|&rarr; [osdu:wks:work-product-component--Activity:1.3.0](Activity.1.3.0.md)|Instance of a given activity||
 |&rarr; [osdu:wks:work-product-component--AquiferInterpretation:1.0.0](AquiferInterpretation.1.0.0.md)|An interpretation of a RockVolumeFeature as water-bearing rocks||
 |&rarr; [osdu:wks:work-product-component--AquiferInterpretation:1.1.0](AquiferInterpretation.1.1.0.md)|An interpretation of a RockVolumeFeature as water-bearing rocks||
 |&rarr; [osdu:wks:work-product-component--ColumnBasedTable:1.0.0](ColumnBasedTable.1.0.0.md)|A ColumnBasedTable is a set of columns, which have equal length (data.ColumnSize). Columns have a Property Kind, UnitOfMeasure and Facet. There are KeyColumns (index columns) and Columns (for look-up values). Examples are KrPc, PVT and Facies tables.||
