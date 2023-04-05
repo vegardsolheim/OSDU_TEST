@@ -19,7 +19,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Activity"></a>
 * **Activity**<br>
   (OSDU entity type **Activity** in group-type work-product-component) Description: _Instance of a given activity_<br>
-    &rarr; _OSDU types/schemas:_ [work-product-component--Activity](../../E-R/work-product-component/Activity.1.3.0.md)
+    &rarr; _OSDU types/schemas:_ [work-product-component--Activity](../../E-R/work-product-component/Activity.1.2.0.md)
 <a name="Activity-Code"></a>
 * **Activity Code**<br>
   (OSDU entity type **ActivityCode** in group-type reference-data) Description: _A list of hierarchical Well Operations Reporting Codes. OSDU Data Definition delivered content is considered a default, which can be extended by operators. Extensions should avoid re-defining OSDU codes by applying namespace prefixes; populating the AttributionAuthority is also recommended._<br>
