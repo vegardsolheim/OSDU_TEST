@@ -1309,7 +1309,7 @@ These worked examples demonstrate the power of the OSDU activity model (based on
     * output relationships with type constraints
   * [master-data--ActivityTemplateArc](../../../E-R/master-data/ActivityTemplateArc.1.0.0.md) to chain ActivityTemplate
     instances and associate produced outputs to consuming ActivityTemplates.
-  * [work-product-component--Activity](../../../E-R/work-product-component/Activity.1.2.0.md) capturing the **_actual_** inputs, controls and outputs.
+  * [work-product-component--Activity](../../../E-R/work-product-component/Activity.1.3.0.md) capturing the **_actual_** inputs, controls and outputs.
 * Applications can publish ActivityTemplates for automation and seamless integration into business processes.
   * Applications disclose their inputs and controls - without disclosing intellectual property related to the internals
     of the activity implementation.
