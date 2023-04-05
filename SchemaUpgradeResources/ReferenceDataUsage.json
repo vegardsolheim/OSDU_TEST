@@ -12080,6 +12080,26 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
       }
     ],
+    "osdu:wks:dataset--FileCollection.SEGA:1.0.0": [
+      {
+        "Path": "data.EncodingFormatTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      },
+      {
+        "Path": "data.FileSourceInfos[].EncodingFormatTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+      }
+    ],
+    "osdu:wks:dataset--FileCollection.SEGB:1.0.0": [
+      {
+        "Path": "data.EncodingFormatTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      },
+      {
+        "Path": "data.FileSourceInfos[].EncodingFormatTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+      }
+    ],
     "osdu:wks:dataset--FileCollection.SEGD:1.0.0": [
       {
         "Path": "data.EncodingFormatTypeID",
@@ -14298,6 +14318,18 @@
   },
   "HeaderKeyName": {
     "osdu:wks:dataset--File.CompressedVectorHeaders:1.0.0": [
+      {
+        "Path": "data.VectorHeaderMapping[].KeyName",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+      }
+    ],
+    "osdu:wks:dataset--FileCollection.SEGA:1.0.0": [
+      {
+        "Path": "data.VectorHeaderMapping[].KeyName",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+      }
+    ],
+    "osdu:wks:dataset--FileCollection.SEGB:1.0.0": [
       {
         "Path": "data.VectorHeaderMapping[].KeyName",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
@@ -25642,6 +25674,18 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
       }
     ],
+    "osdu:wks:dataset--FileCollection.SEGA:1.0.0": [
+      {
+        "Path": "data.SchemaFormatTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      }
+    ],
+    "osdu:wks:dataset--FileCollection.SEGB:1.0.0": [
+      {
+        "Path": "data.SchemaFormatTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      }
+    ],
     "osdu:wks:dataset--FileCollection.SEGD:1.0.0": [
       {
         "Path": "data.SchemaFormatTypeID",
@@ -35361,6 +35405,18 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
       }
     ],
+    "osdu:wks:dataset--FileCollection.SEGA:1.0.0": [
+      {
+        "Path": "data.VectorHeaderMapping[].UoM",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+      }
+    ],
+    "osdu:wks:dataset--FileCollection.SEGB:1.0.0": [
+      {
+        "Path": "data.VectorHeaderMapping[].UoM",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+      }
+    ],
     "osdu:wks:dataset--FileCollection.SEGD:1.0.0": [
       {
         "Path": "data.VectorHeaderMapping[].UoM",
@@ -39894,6 +39950,18 @@
   },
   "WordFormatType": {
     "osdu:wks:dataset--File.CompressedVectorHeaders:1.0.0": [
+      {
+        "Path": "data.VectorHeaderMapping[].WordFormat",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+      }
+    ],
+    "osdu:wks:dataset--FileCollection.SEGA:1.0.0": [
+      {
+        "Path": "data.VectorHeaderMapping[].WordFormat",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+      }
+    ],
+    "osdu:wks:dataset--FileCollection.SEGB:1.0.0": [
       {
         "Path": "data.VectorHeaderMapping[].WordFormat",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
