@@ -109,6 +109,14 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 
 [Back to TOC](#TOC)
 
+## Pseudo-Group-Type content
+
+|Kind|Cumulative Name|Indexer Hint|Comment|
+|----|----|----|----|
+|&rarr; [osdu:wks:content--SeismicHistogram:1.0.0](content/SeismicHistogram.1.0.0.md)|Histograms[]|object (default)|-|
+
+[Back to TOC](#TOC)
+
 ## Group-Type dataset
 
 |Kind|Cumulative Name|Indexer Hint|Comment|

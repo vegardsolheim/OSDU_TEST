@@ -12030,6 +12030,16 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
       }
     ],
+    "osdu:wks:dataset--File.SeismicHistogram:1.0.0": [
+      {
+        "Path": "data.EncodingFormatTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      },
+      {
+        "Path": "data.FileSourceInfo.EncodingFormatTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      }
+    ],
     "osdu:wks:dataset--File.WITSML:1.0.0": [
       {
         "Path": "data.EncodingFormatTypeID",
@@ -25602,6 +25612,12 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
       }
     ],
+    "osdu:wks:dataset--File.SeismicHistogram:1.0.0": [
+      {
+        "Path": "data.SchemaFormatTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      }
+    ],
     "osdu:wks:dataset--File.WITSML:1.0.0": [
       {
         "Path": "data.SchemaFormatTypeID",
@@ -35333,6 +35349,12 @@
     ]
   },
   "UnitOfMeasure": {
+    "osdu:wks:content--SeismicHistogram:1.0.0": [
+      {
+        "Path": "data.AmplitudeUnitOfMeasureID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      }
+    ],
     "osdu:wks:dataset--File.CompressedVectorHeaders:1.0.0": [
       {
         "Path": "data.VectorHeaderMapping[].UoM",

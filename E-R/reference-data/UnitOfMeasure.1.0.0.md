@@ -353,6 +353,7 @@ Used to describe the unit of measures.
 | Referred to by | [RockSampleAnalysis.1.1.0](../work-product-component/RockSampleAnalysis.1.1.0.md) | RCAMeasurements[].OtherMeasurements[].UnitOfMeasureID | many (as array) |  |
 | Referred to by | [RockSampleAnalysis.1.2.0](../work-product-component/RockSampleAnalysis.1.2.0.md) | RCAMeasurements[].OtherMeasurements[].UnitOfMeasureID | many (as array) |  |
 | Referred to by | [SeismicFieldTraceData.1.0.0](../work-product-component/SeismicFieldTraceData.1.0.0.md) | TraceDomainUOM | one |  |
+| Referred to by | [SeismicHistogram.1.0.0](../content/SeismicHistogram.1.0.0.md) | AmplitudeUnitOfMeasureID | one |  |
 | Referred to by | [SeismicHorizon.1.0.0](../work-product-component/SeismicHorizon.1.0.0.md) | SeismicDomainUOM | one |  |
 | Referred to by | [SeismicHorizon.1.0.0](../work-product-component/SeismicHorizon.1.0.0.md) | SeismicAttributes[].SeismicAttributeUOM | many (as array) |  |
 | Referred to by | [SeismicHorizon.1.1.0](../work-product-component/SeismicHorizon.1.1.0.md) | SeismicDomainUOM | one |  |
