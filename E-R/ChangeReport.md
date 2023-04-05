@@ -1245,3 +1245,13 @@ Detailed report of changes _after_ [2023-03-17](./_ChangeReports/ChangeReport-20
        (`ArtefactRole:ContentMetadata`) for histograms, which received their own content schema due to the lack of an
        industry standard:
     2. [`osdu:wks:content--SeismicHistogram:1.0.0`](./content/SeismicHistogram.1.0.0.md) - the content schema.
+2. **Activity**<br>
+   Activity parameter lacked a specification for Boolean values. This has been added
+   to [`osdu:wks:AbstractActivityParameter:1.1.0`](./abstract/AbstractActivityParameter.1.1.0.md), which is now included
+   by
+    1. [`osdu:wks:AbstractWPCActivity:1.2.0`](./abstract/AbstractWPCActivity.1.2.0.md), and
+    2. [`osdu:wks:AbstractProjectActivity:1.2.0`](./abstract/AbstractProjectActivity.1.2.0.md)
+    3. The [`osdu:wks:work-product-component--Activity:1.3.0`](./work-product-component/Activity.1.3.0.md) refers now to
+       the latest AbstractProjectActivity. ([Detailed changes for Activity](../Guides/MigrationGuides/M18/Activity.1.2.0.md))
+    4. master-data entities referring to AbstractProjectActivity are **_not_** updated in M18; these changes will be
+       combined with other updates.
