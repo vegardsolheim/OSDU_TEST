@@ -363,7 +363,7 @@
     "kind": "reference-data--EncodingFormatType:1.0.0",
     "Key": "EncodingFormatType.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/EncodingFormatType.1.0.0.json",
-    "LastCommitDate": "2023-04-03T06:33:06+00:00"
+    "LastCommitDate": "2023-04-04T16:53:19+00:00"
   },
   {
     "kind": "reference-data--ExistenceKind:1.0.0",

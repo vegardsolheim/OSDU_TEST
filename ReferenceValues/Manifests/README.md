@@ -5,7 +5,7 @@ Please use the arrow keys on your keyboard or the scrollbar below the table to s
 
 There are some interdependencies between different reference value types, which require a specific manifest processing/loading sequence. This sequence is published in &rarr; [IngestionSequence](reference-data/IngestionSequence.json).
 
-**Youngest commit date for all manifests: 2023-04-03T06:44:38+00:00 UTC**
+**Youngest commit date for all manifests: 2023-04-04T16:53:19+00:00 UTC**
 
 |Reference Value Type (Schema Version)|Governance Model|Source Folder|Value Count|Commit SHA|Status|Workbook|Manifest<br>[Sequence No.]|Last Commit Date (UTC)|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -65,7 +65,7 @@ There are some interdependencies between different reference value types, which 
 |DomainType:1.0.0|FIXED|Published|3|`ad1bf0bf`|Committed|&rarr; [DomainType.1.0.0.xlsx](../Published/DomainType.1.0.0.xlsx)|&rarr; [DomainType.1.0.0.json](reference-data/FIXED/DomainType.1.0.0.json) [57]|<tt>2022&#8209;01&#8209;06T08:31:36</tt>|
 |DrillingActivityClassType:1.0.0|OPEN|Published|4|`ad1bf0bf`|Committed|&rarr; [DrillingActivityClassType.1.0.0.xlsx](../Published/DrillingActivityClassType.1.0.0.xlsx)|&rarr; [DrillingActivityClassType.1.0.0.json](reference-data/OPEN/DrillingActivityClassType.1.0.0.json) [58]|<tt>2022&#8209;01&#8209;13T16:50:52</tt>|
 |DrillingReasonType:1.0.0|OPEN|Published|8|`387f65ed`|Committed|&rarr; [DrillingReasonType.1.0.0.xlsx](../Published/DrillingReasonType.1.0.0.xlsx)<br>&nbsp;&nbsp;&nbsp;&nbsp;&rarr; [PPDM Association URL<br>_(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=)|&rarr; [DrillingReasonType.1.0.0.json](reference-data/OPEN/DrillingReasonType.1.0.0.json) [59]|<tt>2022&#8209;10&#8209;21T10:23:39</tt>|
-|EncodingFormatType:1.0.0|OPEN|Published|13|`ae5c2913`|Committed|&rarr; [EncodingFormatType.1.0.0.xlsx](../Published/EncodingFormatType.1.0.0.xlsx)|&rarr; [EncodingFormatType.1.0.0.json](reference-data/OPEN/EncodingFormatType.1.0.0.json) [60]|<tt>2023&#8209;04&#8209;03T06:33:06</tt>|
+|EncodingFormatType:1.0.0|OPEN|Published|13|`6f550db0`|Committed|&rarr; [EncodingFormatType.1.0.0.xlsx](../Published/EncodingFormatType.1.0.0.xlsx)|&rarr; [EncodingFormatType.1.0.0.json](reference-data/OPEN/EncodingFormatType.1.0.0.json) [60]|<tt>2023&#8209;04&#8209;04T16:53:19</tt>|
 |ExistenceKind:1.0.0|OPEN|Published|8|`ad1bf0bf`|Committed|&rarr; [ExistenceKind.1.0.0.xlsx](../Published/ExistenceKind.1.0.0.xlsx)|&rarr; [ExistenceKind.1.0.0.json](reference-data/OPEN/ExistenceKind.1.0.0.json) [61]|<tt>2021&#8209;03&#8209;16T10:23:02</tt>|
 |ExternalCatalogNamespace:1.0.0|LOCAL|Published|3|`ad1bf0bf`|Committed|&rarr; [ExternalCatalogNamespace.1.0.0.xlsx](../Published/ExternalCatalogNamespace.1.0.0.xlsx)|&rarr; [ExternalCatalogNamespace.1.0.0.json](reference-data/LOCAL/ExternalCatalogNamespace.1.0.0.json) [62]|<tt>2022&#8209;11&#8209;04T16:50:56</tt>|
 |ExternalReferenceValueMapping:1.0.0|LOCAL|Published|17|`ad1bf0bf`|Committed|&rarr; [ExternalReferenceValueMapping.1.0.0.xlsx](../Published/ExternalReferenceValueMapping.1.0.0.xlsx)|&rarr; [ExternalReferenceValueMapping.1.0.0.json](reference-data/LOCAL/ExternalReferenceValueMapping.1.0.0.json) [276]|<tt>2022&#8209;11&#8209;30T13:34:44</tt>|
