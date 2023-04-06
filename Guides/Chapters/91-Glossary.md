@@ -233,6 +233,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Casing Design**<br>
   (OSDU entity type **CasingDesign** in group-type master-data) Description: _The design of the Casing in a wellbore_<br>
     &rarr; _OSDU types/schemas:_ [master-data--CasingDesign](../../E-R/master-data/CasingDesign.1.0.0.md)
+<a name="Catalog"></a>
+* **Catalog**<br>
+  (Content versus Catalog) The term Catalog is often used as the category of schema group-types, which represent records held by the platform [Storage](https://community.opengroup.org/osdu/platform/system/storage/-/blob/master/docs/api/storage_openapi.yaml) service<br>
+    &rarr; _Schema Usage Guide:_ [2.1 Master Data](02-GroupType.md#21-master-data), [2.2 Reference Data](02-GroupType.md#22-reference-data), [2.3 Dataset](02-GroupType.md#23-dataset), [2.4 Work Product Component](02-GroupType.md#24-work-product-component), [2.5 Work Product](02-GroupType.md#25-work-product)
 <a name="Catalog-Map-State-Type"></a>
 * **Catalog Map State Type**<br>
   (OSDU entity type **CatalogMapStateType** in group-type reference-data) Description: _A qualification of a mapping between catalog items. Mappings can be between 'identical' items, similar but not identical items or not supported._<br>
@@ -336,6 +340,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Contact Role Type**<br>
   (OSDU entity type **ContactRoleType** in group-type reference-data) Description: _Role of the contact within the associated organisation, such as Account owner, Sales Representative, Technical Support, Project Manager, Party Chief, Client Representative, Senior Observer._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--ContactRoleType](../../E-R/reference-data/ContactRoleType.1.0.0.md)
+<a name="Content"></a>
+* **Content**<br>
+  (Content versus Catalog) Original data files, documents, derived or interpreted data kept referenced by dataset group-type records, which are not directly searchable, except when exposed by Domain Data Management Services (DDMS)<br>
+    &rarr; _Schema Usage Guide:_ [2.6.4 Content](02-GroupType.md#264-content)
 <a name="Contractor-Type"></a>
 * **Contractor Type**<br>
   (OSDU entity type **ContractorType** in group-type reference-data) Description: _The role of a contractor providing services, such as Recording, Line Clearing, Positioning, Data Processing._<br>
