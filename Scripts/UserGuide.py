@@ -420,7 +420,7 @@ class Glossary(object):
         terms = {}
         for glossary_item in self.glossary_items:
             if glossary_item.mapping_kind() == GlossaryItem.SYNONYM_KIND and \
-                        glossary_item.explanation() is not None:
+                    glossary_item.explanation() is not None:
                 items = terms.get(glossary_item.term(), [])
                 parts = []
                 if glossary_item.osdu_entities() is not None:
@@ -651,7 +651,7 @@ class ValidateInternalLinks(object):
 
     @staticmethod
     def clean_anchor(anchor: str) -> str:
-        return re.sub('!|@|#|$|\(|\/|\)|\{|\}|\[|\]|,|\.|;|- |:|_\*\*|\*\*_|\*\*|`', '', anchor)
+        return re.sub('!|@|#|$|\(|\/|\)|\{|\}|\[|\]|,|\.|;|- |:|_\*\*|\*\*_|\*\*|`|"', '', anchor)
 
 
 if __name__ == '__main__':
