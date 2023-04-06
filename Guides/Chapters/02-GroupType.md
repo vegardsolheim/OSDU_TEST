@@ -368,7 +368,8 @@ the set of components.
 ## 2.6 Other Group Types
 
 There are a number of schemas and schema fragments, which are not supported by the Storage Service. A clear indicator is
-the absence of the system properties, which are required for Storage records.
+the absence of the [system properties](../../E-R/abstract/AbstractSystemProperties.1.0.0.md), which are required for in
+included by Storage record types.
 
 ### 2.6.1 Abstract
 
@@ -380,7 +381,7 @@ used for code generation. Schema fragments are documented in this [section](../.
 ### 2.6.2 Manifest
 
 Manifest records are not persisted by the platform but used during ingestion of one or more Storage records, which
-contain the persistable data. Nevertheless, there is a group-type folder, which contains the manifest schema and the
+contain the persistable data. Nevertheless, there is a pseudo-group-type folder, which contains the manifest schema and the
 minimum requirements for the Storage records contained in the manifest. These 'dummy' types carry the prefix "Generic"
 and the group-type name transformed from kebab-case to PascalCase. The manifest and the generic group-type schemas are
 documented in this [overview](../../E-R/README.md#manifest-schemas)
