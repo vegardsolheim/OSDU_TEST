@@ -566,6 +566,38 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:type--Type:File.PRODML",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "File.PRODML",
+        "Description": "A PRODML file is the expression of a PRODML Entity (Energistics industry-specific standard). PRODML is a set of standards for optimizing producing oil and gas wells, with a focus on data from the reservoir-wellbore boundary to the custody transfer point. PRODML files follow xml conventions.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/dataset/File.PRODML.1.0.0.json",
+        "SchemaKind": "osdu:wks:dataset--File.PRODML:1.0.0",
+        "GroupType": "dataset",
+        "IsReferenceValueType": false,
+        "GovernanceAuthorities": [
+          "Energistics"
+        ]
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:type--Type:File.SeismicHistogram",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {
@@ -658,6 +690,38 @@
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
           "Bluware"
+        ]
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:FileCollection.EPC",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "FileCollection.EPC",
+        "Description": "Energistics Packaging Conventions (EPC) is a file packaging convention based on the Open Packaging Conventions (OPC), a widely used container-file technology that allows multiple types of files to be bundled together into a single package. Built on the widely used ZIP file structure and originally created by Microsoft, OPC is now an open standard supported by two standards organizations. For more information see energistics (http://docs.energistics.org/#EPC/EPC_TOPICS/EPC-000-000-titlepage.html).",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/dataset/FileCollection.EPC.1.0.0.json",
+        "SchemaKind": "osdu:wks:dataset--FileCollection.EPC:1.0.0",
+        "GroupType": "dataset",
+        "IsReferenceValueType": false,
+        "GovernanceAuthorities": [
+          "OSDU"
         ]
       }
     },

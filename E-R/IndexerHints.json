@@ -163,6 +163,9 @@
   "osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.0.0": {
     "data.DatasetProperties.FileSourceInfos[]": "object"
   },
+  "osdu:wks:dataset--FileCollection.EPC:1.0.0": {
+    "data.DatasetProperties.HDF5Files[]": "nested"
+  },
   "osdu:wks:dataset--FileCollection.Esri.Shape:1.0.0": {
     "data.DatasetProperties.FileSourceInfos[]": "object"
   },

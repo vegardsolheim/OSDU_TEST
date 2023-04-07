@@ -1,0 +1,51 @@
+{
+  "x-osdu-review-status": "Pending",
+  "$id": "https://schema.osdu.opengroup.org/json/dataset/FileCollection.EPC.1.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "FileCollection.EPC",
+  "description": "Energistics Packaging Conventions (EPC) is a file packaging convention based on the Open Packaging Conventions (OPC), a widely used container-file technology that allows multiple types of files to be bundled together into a single package. Built on the widely used ZIP file structure and originally created by Microsoft, OPC is now an open standard supported by two standards organizations. For more information see energistics (http://docs.energistics.org/#EPC/EPC_TOPICS/EPC-000-000-titlepage.html).",
+  "type": "object",
+  "x-osdu-virtual-properties": {
+    "data.VirtualProperties.DefaultName": {
+      "type": "string",
+      "priority": [
+        {
+          "path": "data.Name"
+        }
+      ]
+    }
+  },
+  "allOf": [
+    {
+      "$ref": "../abstract/AbstractDataset.1.0.0.json"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "DatasetProperties": {
+          "type": "object",
+          "title": "Dataset Properties",
+          "description": "The standard dataset schmea for FileCollection.EPC.",
+          "properties": {
+            "EPCFile": {
+              "$ref": "../abstract/AbstractFileSourceInfo.1.0.0.json",
+              "title": "EPC File",
+              "description": "Energistics Packaging Conventions (EPC) is a file packaging convention based on the Open Packaging Conventions (OPC), a widely used container-file technology that allows multiple types of files to be bundled together into a single package. Built on the widely used ZIP file structure and originally created by Microsoft, OPC is now an open standard supported by two standards organizations. For more information see energistics (http://docs.energistics.org/#EPC/EPC_TOPICS/EPC-000-000-titlepage.html)."
+            },
+            "HDF5Files": {
+              "type": "array",
+              "title": "HDF5 Files",
+              "description": "Zero or many HDF5 file source info objects",
+              "x-osdu-indexing": {
+                "type": "nested"
+              },
+              "items": {
+                "$ref": "../abstract/AbstractFileSourceInfo.1.0.0.json"
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
+}
