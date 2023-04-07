@@ -312,6 +312,7 @@ noscale
 npt
 ogc
 opc
+opengroup
 openhole
 optionally
 orig
@@ -404,7 +405,6 @@ sarid
 scalability
 schemas
 schlumberger
-schmea
 segd
 segy
 seismic2d
