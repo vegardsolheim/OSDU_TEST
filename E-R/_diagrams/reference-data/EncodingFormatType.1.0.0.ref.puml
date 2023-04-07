@@ -73,8 +73,8 @@ FileCollection.SEGY  →  FileSourceInfos[].EncodingFormatTypeID
 FileCollection.Slb.OpenZGY  →  FileSourceInfos[].EncodingFormatTypeID
 }
 abstract "AbstractFileSourceInfo" <<abstract>> {
+FileCollection.EPC  →  EPCExternalParts[].EncodingFormatTypeID
 FileCollection.EPC  →  EPCFile.EncodingFormatTypeID
-FileCollection.EPC  →  HDF5Files[].EncodingFormatTypeID
 }
 }
 package "Manifest Entities" as Manifest <<frame>>

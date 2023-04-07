@@ -60,7 +60,7 @@
         "Checksum": "d41d8cd98f00b204e9800998ecf8427e",
         "ChecksumAlgorithm": "SHA-256"
       },
-      "HDF5Files": [
+      "EPCExternalParts": [
         {
           "FileSource": "s3://default_bucket/r1/data/provided/documents/1000.witsml",
           "PreloadFilePath": "s3://staging-area/r7/raw-data/provided/documents/1000.witsml",

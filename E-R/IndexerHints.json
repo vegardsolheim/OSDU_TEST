@@ -164,7 +164,7 @@
     "data.DatasetProperties.FileSourceInfos[]": "object"
   },
   "osdu:wks:dataset--FileCollection.EPC:1.0.0": {
-    "data.DatasetProperties.HDF5Files[]": "nested"
+    "data.DatasetProperties.EPCExternalParts[]": "nested"
   },
   "osdu:wks:dataset--FileCollection.Esri.Shape:1.0.0": {
     "data.DatasetProperties.FileSourceInfos[]": "object"

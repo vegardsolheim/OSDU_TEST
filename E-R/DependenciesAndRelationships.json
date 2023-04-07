@@ -3450,7 +3450,7 @@
       },
       {
         "cardinality": "*",
-        "name": "HDF5Files[]",
+        "name": "EPCExternalParts[]",
         "targetEntity": "AbstractFileSourceInfo.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"

@@ -687,7 +687,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
     &rarr; _OSDU types/schemas:_ [dataset--FileCollection.Bluware.OpenVDS](../../E-R/dataset/FileCollection.Bluware.OpenVDS.1.0.0.md)
 <a name="File-Collection-EPC"></a>
 * **File Collection EPC**<br>
-  (OSDU entity type **FileCollection.EPC** in group-type dataset) Description: _Energistics Packaging Conventions (EPC) is a file packaging convention based on the Open Packaging Conventions (OPC), a widely used container-file technology that allows multiple types of files to be bundled together into a single package. Built on the widely used ZIP file structure and originally created by Microsoft, OPC is now an open standard supported by two standards organizations. For more information see energistics (http://docs.energistics.org/#EPC/EPC_TOPICS/EPC-000-000-titlepage.html)._<br>
+  (OSDU entity type **FileCollection.EPC** in group-type dataset) Description: _Energistics Packaging Convention  (EPC) supports complex, multi-file datasets. This file collection allows to keep the EPC file with its external parts (in most cases a single HDF5 file) all together._<br>
     &rarr; _OSDU types/schemas:_ [dataset--FileCollection.EPC](../../E-R/dataset/FileCollection.EPC.1.0.0.md)
 <a name="File-Collection-Esri-Shape"></a>
 * **File Collection Esri Shape**<br>
