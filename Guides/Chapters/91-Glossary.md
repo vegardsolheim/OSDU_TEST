@@ -725,6 +725,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **File Geo JSON**<br>
   (OSDU entity type **File.GeoJSON** in group-type dataset) Description: _GeoJSON is an open standard format designed for representing simple geographical features, optionally along with their non-spatial attributes. It is based on the JSON format; the schema is available via https://geojson.org/schema/FeatureCollection.json. The features include points, line strings, polygons, and multi-part collections of these types. Coordinates are exclusively expressed in EPSG::4326._<br>
     &rarr; _OSDU types/schemas:_ [dataset--File.GeoJSON](../../E-R/dataset/File.GeoJSON.1.0.0.md)
+<a name="File-HDF5"></a>
+* **File HDF5**<br>
+  (OSDU entity type **File.HDF5** in group-type dataset) Description: _The Hierarchical Data Format version 5 (HDF5), is an open source file format that supports large, complex, heterogeneous data. HDF5 uses a "file directory" like structure that allows you to organize data within the file in many different structured ways, as you might do with files on your computer. The HDF5 format also allows for embedding of metadata making it self-describing. If this File.HDF5 file is part of an EPC+HDF5 combo, this dataset should **not** be used but the FileCollection.EPC must be used instead._<br>
+    &rarr; _OSDU types/schemas:_ [dataset--File.HDF5](../../E-R/dataset/File.HDF5.1.0.0.md)
 <a name="File-Image-JPEG"></a>
 * **File Image JPEG**<br>
   (OSDU entity type **File.Image.JPEG** in group-type dataset) Description: _An image file in JPEG format, https://en.wikipedia.org/wiki/JPEG._<br>
