@@ -33,8 +33,10 @@ abstract "AbstractDataset" <<Abstraction>> {
 ConnectedSource.Generic  →  EncodingFormatTypeID
 ETPDataspace  →  EncodingFormatTypeID
 File.CompressedVectorHeaders  →  EncodingFormatTypeID
+File.EML  →  EncodingFormatTypeID
 File.Generic  →  EncodingFormatTypeID
 File.GeoJSON  →  EncodingFormatTypeID
+File.HDF5  →  EncodingFormatTypeID
 File.Image.JPEG  →  EncodingFormatTypeID
 File.Image.PNG  →  EncodingFormatTypeID
 File.Image.TIFF  →  EncodingFormatTypeID
@@ -53,8 +55,10 @@ FileCollection.Slb.OpenZGY  →  EncodingFormatTypeID
 }
 abstract "AbstractFile" <<Abstraction>> {
 File.CompressedVectorHeaders  →  FileSourceInfo.EncodingFormatTypeID
+File.EML  →  FileSourceInfo.EncodingFormatTypeID
 File.Generic  →  FileSourceInfo.EncodingFormatTypeID
 File.GeoJSON  →  FileSourceInfo.EncodingFormatTypeID
+File.HDF5  →  FileSourceInfo.EncodingFormatTypeID
 File.Image.JPEG  →  FileSourceInfo.EncodingFormatTypeID
 File.Image.PNG  →  FileSourceInfo.EncodingFormatTypeID
 File.Image.TIFF  →  FileSourceInfo.EncodingFormatTypeID

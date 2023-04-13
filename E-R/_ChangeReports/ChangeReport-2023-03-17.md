@@ -118,18 +118,20 @@
 |&rarr; [`osdu:wks:dataset--ConnectedSource.Generic:1.0.0`](../dataset/ConnectedSource.Generic.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:dataset--ETPDataspace:1.0.0`](../dataset/ETPDataspace.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:dataset--File.CompressedVectorHeaders:1.0.0`](../dataset/File.CompressedVectorHeaders.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:dataset--File.EML:1.0.0`](../dataset/File.EML.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:dataset--File.Generic:1.0.0`](../dataset/File.Generic.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:dataset--File.GeoJSON:1.0.0`](../dataset/File.GeoJSON.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:dataset--File.HDF5:1.0.0`](../dataset/File.HDF5.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:dataset--File.Image.JPEG:1.0.0`](../dataset/File.Image.JPEG.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:dataset--File.Image.PNG:1.0.0`](../dataset/File.Image.PNG.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:dataset--File.Image.TIFF:1.0.0`](../dataset/File.Image.TIFF.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:dataset--File.Image.WorldFile:1.0.0`](../dataset/File.Image.WorldFile.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:dataset--File.OGC.GeoTIFF:1.0.0`](../dataset/File.OGC.GeoTIFF.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
-|&rarr; [`osdu:wks:dataset--File.PRODML:1.0.0`](../dataset/File.PRODML.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:dataset--File.PRODML:1.0.0`](../dataset/File.PRODML.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:dataset--File.SeismicHistogram:1.0.0`](../dataset/File.SeismicHistogram.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:dataset--File.WITSML:1.0.0`](../dataset/File.WITSML.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.0.0`](../dataset/FileCollection.Bluware.OpenVDS.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
-|&rarr; [`osdu:wks:dataset--FileCollection.EPC:1.0.0`](../dataset/FileCollection.EPC.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:dataset--FileCollection.EPC:1.0.0`](../dataset/FileCollection.EPC.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:dataset--FileCollection.Esri.Shape:1.0.0`](../dataset/FileCollection.Esri.Shape.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:dataset--FileCollection.Generic:1.0.0`](../dataset/FileCollection.Generic.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:dataset--FileCollection.SEGD:1.0.0`](../dataset/FileCollection.SEGD.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
@@ -721,7 +723,7 @@
 |&rarr; [`osdu:wks:work-product--WorkProduct:1.0.0`](../work-product/WorkProduct.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
  
 # Summary of New Schemas
-**Number of new Schemas: 8**
+**Number of new Schemas: 10**
  
 |Kind|Status|Status Local|Status Community|
 |----|----|----|----|
@@ -729,7 +731,9 @@
 |&rarr; [`osdu:wks:AbstractProjectActivity:1.2.0`](../abstract/AbstractProjectActivity.1.2.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:AbstractWPCActivity:1.2.0`](../abstract/AbstractWPCActivity.1.2.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:content--SeismicHistogram:1.0.0`](../content/SeismicHistogram.1.0.0.md)|**New schema**|PUBLISHED|-|
-|&rarr; [`osdu:wks:dataset--File.PRODML:1.0.0`](../dataset/File.PRODML.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:dataset--File.EML:1.0.0`](../dataset/File.EML.1.0.0.md)|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:dataset--File.HDF5:1.0.0`](../dataset/File.HDF5.1.0.0.md)|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:dataset--File.PRODML:1.0.0`](../dataset/File.PRODML.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:dataset--File.SeismicHistogram:1.0.0`](../dataset/File.SeismicHistogram.1.0.0.md)|**New schema**|PUBLISHED|-|
-|&rarr; [`osdu:wks:dataset--FileCollection.EPC:1.0.0`](../dataset/FileCollection.EPC.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:dataset--FileCollection.EPC:1.0.0`](../dataset/FileCollection.EPC.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:work-product-component--Activity:1.3.0`](../work-product-component/Activity.1.3.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|

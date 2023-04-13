@@ -1255,3 +1255,10 @@ Detailed report of changes _after_ [2023-03-17](./_ChangeReports/ChangeReport-20
        the latest AbstractProjectActivity. ([Detailed changes for Activity](../Guides/MigrationGuides/M18/Activity.1.2.0.md))
     4. master-data entities referring to AbstractProjectActivity are **_not_** updated in M18; these changes will be
        combined with other updates.
+3. **New `dataset` Entities (Energistics, HDF)**<br>
+    1. [`osdu:wks:dataset--File.EML:1.0.0`](./dataset/File.EML.1.0.0.md)
+    2. [`osdu:wks:dataset--File.HDF5:1.0.0`](./dataset/File.HDF5.1.0.0.md)
+    3. [`osdu:wks:dataset--File.PRODML:1.0.0`](./dataset/File.PRODML.1.0.0.md)
+    4. [`osdu:wks:dataset--FileCollection.EPC:1.0.0`](./dataset/FileCollection.EPC.1.0.0.md)
+    5. Additional reference values for `EncodingFormatType` to support `application/json`, `application/x-hdf5`
+       and `application/x-epc+zip`

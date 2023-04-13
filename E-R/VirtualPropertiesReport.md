@@ -16,8 +16,10 @@ The tables below list entity types with spatial location information and/or name
 |&rarr; [osdu:wks:dataset--ConnectedSource.Generic:1.0.0](dataset/ConnectedSource.Generic.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:dataset--ETPDataspace:1.0.0](dataset/ETPDataspace.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:dataset--File.CompressedVectorHeaders:1.0.0](dataset/File.CompressedVectorHeaders.1.0.0.md) |  - | data.Name | No location defined in schema|
+|&rarr; [osdu:wks:dataset--File.EML:1.0.0](dataset/File.EML.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:dataset--File.Generic:1.0.0](dataset/File.Generic.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:dataset--File.GeoJSON:1.0.0](dataset/File.GeoJSON.1.0.0.md) |  - | data.Name | No location defined in schema|
+|&rarr; [osdu:wks:dataset--File.HDF5:1.0.0](dataset/File.HDF5.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:dataset--File.Image.JPEG:1.0.0](dataset/File.Image.JPEG.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:dataset--File.Image.PNG:1.0.0](dataset/File.Image.PNG.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:dataset--File.Image.TIFF:1.0.0](dataset/File.Image.TIFF.1.0.0.md) |  - | data.Name | No location defined in schema|

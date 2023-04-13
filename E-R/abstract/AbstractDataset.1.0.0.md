@@ -68,8 +68,10 @@ Schema fragment holding properties common for all datasets.
 | Included by | [ConnectedSource.Generic.1.0.0](../dataset/ConnectedSource.Generic.1.0.0.md) | allOf | one |  |
 | Included by | [ETPDataspace.1.0.0](../dataset/ETPDataspace.1.0.0.md) | allOf | one |  |
 | Included by | [File.CompressedVectorHeaders.1.0.0](../dataset/File.CompressedVectorHeaders.1.0.0.md) | allOf | one |  |
+| Included by | [File.EML.1.0.0](../dataset/File.EML.1.0.0.md) | allOf | one |  |
 | Included by | [File.Generic.1.0.0](../dataset/File.Generic.1.0.0.md) | allOf | one |  |
 | Included by | [File.GeoJSON.1.0.0](../dataset/File.GeoJSON.1.0.0.md) | allOf | one |  |
+| Included by | [File.HDF5.1.0.0](../dataset/File.HDF5.1.0.0.md) | allOf | one |  |
 | Included by | [File.Image.JPEG.1.0.0](../dataset/File.Image.JPEG.1.0.0.md) | allOf | one |  |
 | Included by | [File.Image.PNG.1.0.0](../dataset/File.Image.PNG.1.0.0.md) | allOf | one |  |
 | Included by | [File.Image.TIFF.1.0.0](../dataset/File.Image.TIFF.1.0.0.md) | allOf | one |  |

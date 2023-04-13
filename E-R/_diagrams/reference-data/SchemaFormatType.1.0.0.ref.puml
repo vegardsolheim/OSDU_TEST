@@ -33,8 +33,10 @@ abstract "AbstractDataset" <<Abstraction>> {
 ConnectedSource.Generic  →  SchemaFormatTypeID
 ETPDataspace  →  SchemaFormatTypeID
 File.CompressedVectorHeaders  →  SchemaFormatTypeID
+File.EML  →  SchemaFormatTypeID
 File.Generic  →  SchemaFormatTypeID
 File.GeoJSON  →  SchemaFormatTypeID
+File.HDF5  →  SchemaFormatTypeID
 File.Image.JPEG  →  SchemaFormatTypeID
 File.Image.PNG  →  SchemaFormatTypeID
 File.Image.TIFF  →  SchemaFormatTypeID

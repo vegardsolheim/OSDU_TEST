@@ -4,10 +4,10 @@
 
 [[_TOC_]]
 
-# File.PRODML [Status: Pending]
+# File.PRODML [Status: Accepted]
 A PRODML file is the expression of a PRODML Entity (Energistics industry-specific standard). PRODML is a set of standards for optimizing producing oil and gas wells, with a focus on data from the reservoir-wellbore boundary to the custody transfer point. PRODML files follow xml conventions.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:dataset--File.PRODML:1.0.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * Governance Authorities: Energistics
 * Link to &rarr; Proposal workbook [File.PRODML.1.0.0.xlsx](../../Proposals/dataset/File.PRODML.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema File.PRODML.1.0.0.json](../../Authoring/dataset/File.PRODML.1.0.0.json)

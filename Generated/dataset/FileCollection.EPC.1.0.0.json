@@ -120,7 +120,10 @@
                     "$ref": "../abstract/AbstractFileSourceInfo.1.0.0.json"
                   }
                 }
-              }
+              },
+              "required": [
+                "EPCFile"
+              ]
             }
           },
           "title": "IndividualProperties"
@@ -143,7 +146,7 @@
     "legal"
   ],
   "additionalProperties": false,
-  "x-osdu-review-status": "Pending",
+  "x-osdu-review-status": "Accepted",
   "x-osdu-governance-authorities": [
     "Energistics"
   ],
