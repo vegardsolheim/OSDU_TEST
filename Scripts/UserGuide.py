@@ -513,7 +513,7 @@ class Glossary(object):
         for entity_version, js_path in Glossary.MD_KIND_LOOKUP.entity_json.items():
             key = entity_version.split(Constants.SEPARATOR_UNESCAPED)[-1]
             gt = os.path.basename(os.path.dirname(js_path))
-            if key[-1:].isalpha() and gt in self.GROUP_TYPES:
+            if not self.__ends_with_semantic_version(key) and gt in self.GROUP_TYPES:
                 schema = Utility.load_json(js_path)
                 if description := schema.get(Constants.DESCRIPTION):
                     if description.startswith(Constants.DEPRECATED):
@@ -526,6 +526,11 @@ class Glossary(object):
                             headers[5]: None}
                     items.append(GlossaryItem(item, self.__usage_guide))
         return items
+
+    @staticmethod
+    def __ends_with_semantic_version(entity_version: str) -> bool:
+        return entity_version.split('.')[-1].isnumeric()
+
 
     @staticmethod
     def __beautify_type_name(text: str) -> str:
