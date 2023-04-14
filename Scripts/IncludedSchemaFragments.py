@@ -16,14 +16,16 @@ class IncludedSchemaFragments(object):
                          'abstract--AbstractReferenceType',
                          'abstract--AbstractWorkProductComponent',
                          'abstract--AbstractWPCActivity',
-                         'abstract--AbstractWPCGroupType']
+                         'abstract--AbstractWPCGroupType',
+                         'abstract--AbstractContent']
     ACR = DEFAULT_FRAGMENTS[0]
     DEFAULT_USAGE = {Constants.ABSTRACT: [],
                      Constants.DATASET_DATA_GROUP_TYPE: [ACR, *DEFAULT_FRAGMENTS[1:4]],
                      Constants.MASTER_DATA_GROUP_TYPE: [ACR, *DEFAULT_FRAGMENTS[4:7]],
                      Constants.REFERENCE_DATA_GROUP_TYPE: [ACR, DEFAULT_FRAGMENTS[7]],
                      Constants.WPC_GROUP_TYPE: [ACR, *DEFAULT_FRAGMENTS[8:11]],
-                     Constants.WP_GROUP_TYPE: [ACR, *DEFAULT_FRAGMENTS[8:11]]}
+                     Constants.WP_GROUP_TYPE: [ACR, *DEFAULT_FRAGMENTS[8:11]],
+                     Constants.CONTENT: [DEFAULT_FRAGMENTS[11]]}
     LEGACY_VERSION = '1.0.0'
     USED = 'used'
     HEADERS = {'Schema Fragment': Constants.NAME, 'Schema Version': Constants.VERSION, 'Used': USED}

@@ -44,17 +44,20 @@ class ExampleGenerator(object):
                 self.__definitions[key] = definition
 
     def generate(self):
-        schema = self.__schema.get(Constants.PROPERTIES)
-        for one_of in self.one_ofs:
-            self.__current_one_of = one_of
-            example = self.example[self.__current_one_of]
-            if schema is not None:
-                self.__generate_recursive(example, '', schema)
-            self.__adjust_kind(example)
-            self.__update_meta(example)
-            self.__current_one_of = ''
-            if 'Manifest' in example.get(Constants.SYS_KIND, ''):
-                self.__post_process_manifest(example)
+        schemas = [self.__schema.get(Constants.PROPERTIES)] \
+            if Constants.PROPERTIES in self.__schema \
+            else self.__schema.get(Constants.ALL_OF, [])
+        for schema in schemas:
+            for one_of in self.one_ofs:
+                self.__current_one_of = one_of
+                example = self.example[self.__current_one_of]
+                if schema is not None:
+                    self.__generate_recursive(example, '', schema)
+                self.__adjust_kind(example)
+                self.__update_meta(example)
+                self.__current_one_of = ''
+                if 'Manifest' in example.get(Constants.SYS_KIND, ''):
+                    self.__post_process_manifest(example)
 
     def __update_meta(self, example: dict):
         if Constants.SYS_META in example:
@@ -516,6 +519,10 @@ class ExampleGenerator(object):
         if v_type is not None and v_type == 'string' and not isinstance(in_value, list):
             value = str(in_value)
         d = example
+        if not key_string and isinstance(in_value, dict):
+            for k, v in in_value.items():
+                d[k] = v
+            return
         keys = key_string.split('.')
         for i in range(1, len(keys)):
             key = keys[i]
