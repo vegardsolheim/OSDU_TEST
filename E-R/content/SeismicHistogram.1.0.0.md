@@ -47,12 +47,23 @@ A content record related to a SeismicTraceData or SeismicFieldTraceData record c
 
 # SeismicHistogram Properties
 
-## Table of SeismicHistogram Properties (Version 1.0.0)
+## 1. Table of SeismicHistogram Properties (Version 1.0.0)
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|SchemaKind| |string|required|Schema Kind|The schema id, aka. Kind, which this record is conforming to.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|osd:wks:content--SeismicHistogram:1.0.0|
-|Name| |string|optional|Name|The name of this record.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|ST0202R08_PS_PSDM_RAW_PP_TIME.MIG_RAW.POST_Stack.3D.JS-017534|
+|SchemaKind|AbstractContent.1.0.0|string|required|Schema Kind|The schema id, aka. Kind, which this record is conforming to.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|osd:wks:content--SomeExampleContent:1.0.0|
+|Name|AbstractContent.1.0.0|string|optional|Name|The name of this record.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|Description|AbstractContent.1.0.0|string|optional|Description|A description or remark about this content record.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|_ExtensionProperties_|_AbstractContent.1.0.0_|_object_|_optional_|_Extension Properties_|_The standard OSDU extension point for customizations. It is good practice to declare the schema fragment kind(s) for the extension(s) in the object._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
+|ExtensionProperties|AbstractContent.1.0.0|object|optional|Extension Properties|The standard OSDU extension point for customizations. It is good practice to declare the schema fragment kind(s) for the extension(s) in the object.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+## 2. Table of SeismicHistogram Data Properties, Section SeismicHistogram
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |SeismicRecordID &rarr; [SeismicTraceData](../work-product-component/SeismicTraceData.1.4.0.md) &rarr; [SeismicFieldTraceData](../work-product-component/SeismicFieldTraceData.1.0.0.md)| |string|optional|Seismic Record ID|A reference back to the SeismicTracData or SeismicFieldTraceData record, from which the summary and histogram are computed.|<code>^[\w\-\.]+:(work-product-component\-\-SeismicTraceData&#124;work-product-component\-\-SeismicFieldTraceData):[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [SeismicTraceData](../work-product-component/SeismicTraceData.1.4.0.md) &rarr; [SeismicFieldTraceData](../work-product-component/SeismicFieldTraceData.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:work-product-component--SeismicTraceData:ST0202R08-time-volume:|
 |RangeAmplitudeMin| |number|optional|Range Amplitude Minimum|The minimum value of the trace dataset's amplitude range.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|-32076.25|
 |RangeAmplitudeMean| |number|optional|Range Amplitude Mean|The mean value of the trace dataset's amplitude range.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|0.000205|

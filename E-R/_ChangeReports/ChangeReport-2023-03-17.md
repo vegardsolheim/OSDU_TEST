@@ -5,7 +5,7 @@
 
 |Reference Information|Community Repository|Branch|
 |----|----|----|
-|Repository|url: [https://community.opengroup.org/osdu/data/data-definitions.git](https://community.opengroup.org/osdu/data/data-definitions.git)|Data Definitions : 510-boolean-activity-parameter</br>url: [https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git)|
+|Repository|url: [https://community.opengroup.org/osdu/data/data-definitions.git](https://community.opengroup.org/osdu/data/data-definitions.git)|Data Definitions : 524-standard-content-schema-fragment</br>url: [https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git)|
 |Last updated|2023-03-17 14:42:00+00:00|_To be updated manually when publishing to the community repository._|
 |Last changed by|Thomas Gehrmann [slb]|_To be updated manually when publishing to the community repository._|
 |Commit SHA|080737104cbb0d74feb9cc43e64f812e28ed07cd|_To be updated manually when publishing to the community repository._|
@@ -32,6 +32,7 @@
 |&rarr; [`osdu:wks:AbstractCompressionInfo:1.0.0`](../abstract/AbstractCompressionInfo.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:AbstractContact:1.0.0`](../abstract/AbstractContact.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:AbstractContact:1.1.0`](../abstract/AbstractContact.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
+|`osdu:wks:AbstractContent:1.0.0`|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:AbstractCoordinates:1.0.0`](../abstract/AbstractCoordinates.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:AbstractDataset:1.0.0`](../abstract/AbstractDataset.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:AbstractFacet:1.0.0`](../abstract/AbstractFacet.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
@@ -719,11 +720,12 @@
 |&rarr; [`osdu:wks:work-product--WorkProduct:1.0.0`](../work-product/WorkProduct.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
  
 # Summary of New Schemas
-**Number of new Schemas: 6**
+**Number of new Schemas: 7**
  
 |Kind|Status|Status Local|Status Community|
 |----|----|----|----|
 |&rarr; [`osdu:wks:AbstractActivityParameter:1.1.0`](../abstract/AbstractActivityParameter.1.1.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
+|`osdu:wks:AbstractContent:1.0.0`|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:AbstractProjectActivity:1.2.0`](../abstract/AbstractProjectActivity.1.2.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:AbstractWPCActivity:1.2.0`](../abstract/AbstractWPCActivity.1.2.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:content--SeismicHistogram:1.0.0`](../content/SeismicHistogram.1.0.0.md)|**New schema**|PUBLISHED|-|
