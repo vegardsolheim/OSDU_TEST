@@ -85,7 +85,8 @@
                           "type": "string",
                           "title": "Related Object Kind",
                           "description": "The kind or schema id expected as the target object type. This property is only populated if the property is extracted from a related object, which must be chased. If the property is derived from 'within' the same record, which triggered the indexing, the RelatedObjectKind is left absent.",
-                          "example": "osdu:wks:master-data--GeoPoliticalEntity:1."
+                          "example": "osdu:wks:master-data--GeoPoliticalEntity:1.",
+                          "pattern": "^[\\w\\-\\.]+:[\\w\\-\\.]+:[\\w\\-\\.]+:[0-9]+.$"
                         },
                         "RelationshipDirection": {
                           "type": "string",
