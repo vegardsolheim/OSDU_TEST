@@ -618,8 +618,8 @@ class WorkbookReader(object):
                         col_name = look_up[cell.column].strip()
                         self.header_set.add(col_name)
                         val = self.__adjust_type_and_handle_relationships(cell, v_types, t_types)
-                        val = self.__make_default_properties_schema_compliant(col_name, val)
-                        record[col_name] = val
+                        if final_value := self.__make_default_properties_schema_compliant(col_name, val):
+                            record[col_name] = final_value
                 if record:
                     self.table.append(record)
 
@@ -633,7 +633,7 @@ class WorkbookReader(object):
         val = cell.value
         if isinstance(val, datetime.datetime):
             val = str(val)
-        v_type = v_types.get(cell.column) if v_types.get(cell.column) else Constants.STRING
+        v_type = v_types.get(cell.column) or Constants.STRING
         if v_type == Constants.NUMBER:
             val = float(val)
         elif v_type == Constants.INTEGER:
@@ -641,13 +641,21 @@ class WorkbookReader(object):
         elif v_type == 'None':
             return None
         if t_type := t_types.get(cell.column):
-            vals = val.split(RvConstants.ARRAY_LIST_SEPARATOR)  # assuming v_type is string[]
-            for i, v in enumerate(vals):
-                rid =  urllib.parse.quote(v)
-                vals[i] = f'{RvConstants.SRN_NAMESPACE_PREFIX}:' \
-                          f'{Constants.REFERENCE_DATA_GROUP_TYPE}{Constants.SEPARATOR_UNESCAPED}{t_type}:{rid}:'
+            vals = WorkbookReader.__handle_relation_or_relations(t_type, val)
             val = RvConstants.ARRAY_LIST_SEPARATOR.join(vals)
         return val
+
+    @staticmethod
+    def __handle_relation_or_relations(t_type: str, value) -> list[str]:
+        with contextlib.suppress(json.JSONDecodeError):
+            actual = json.loads(value.replace(RvConstants.UNPACK_JSON, ''))
+            return actual if isinstance(actual, list) else [actual]
+        vals = value.split(RvConstants.ARRAY_LIST_SEPARATOR)  # assuming v_type is string[]
+        for i, v in enumerate(vals):
+            rid = urllib.parse.quote(v, safe=':')
+            vals[i] = f'{RvConstants.SRN_NAMESPACE_PREFIX}:' \
+                          f'{Constants.REFERENCE_DATA_GROUP_TYPE}{Constants.SEPARATOR_UNESCAPED}{t_type}:{rid}:'
+        return vals
 
     def is_ok(self) -> bool:
         return self.table is not None and len(self.table) > 0

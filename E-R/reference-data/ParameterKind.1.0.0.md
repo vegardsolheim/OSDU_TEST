@@ -130,11 +130,12 @@ ParameterKind describes the value type of the parameter. Known values are intege
 
 * Status: Published
 * Governance: OPEN
-* The table below shows all 6 values in the reference-values repository's manifest.
+* The table below shows all 7 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [ParameterKind](../../ReferenceValues/Manifests/reference-data/OPEN/ParameterKind.1.0.0.json).
 
 |`id` with prefix `namespace:reference-data--ParameterKind:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|Boolean|Boolean|Boolean|-|The activity parameter is of type Boolean; BooleanParameter is expected to carry the True or False value.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"bool"<br>&nbsp;&nbsp;}<br>]|OSDU|-|-|Workbook ReferenceValues/Published/ParameterKind.1.0.0.xlsx; commit SHA 23475672.|2023-03-20T16:52:18+00:00|
 |DataObject|DataObject|Data Object|-|The activity parameter is of type object-reference; DataObjectParameter is expected to carry the reference to the involved object.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"dataObject"<br>&nbsp;&nbsp;}<br>]|Energistics|energyml|2.1|Workbook Published/ParameterKind.1.0.0.xlsx; commit SHA 030c2d9c.|2021-06-15T11:10:32+00:00|
 |Double|Double|Double|-|The activity parameter is of type floating point (double); DataQuantityParameter is expected to carry the value.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"double"<br>&nbsp;&nbsp;}<br>]|Energistics|energyml|2.1|Workbook Published/ParameterKind.1.0.0.xlsx; commit SHA 030c2d9c.|2021-06-15T11:10:32+00:00|
 |Integer|Integer|Integer|-|The activity parameter is of type integer; IntegerQuantityParameter is expected to carry the value.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"integer"<br>&nbsp;&nbsp;}<br>]|Energistics|energyml|2.1|Workbook Published/ParameterKind.1.0.0.xlsx; commit SHA 030c2d9c.|2021-06-15T11:10:32+00:00|
@@ -151,6 +152,7 @@ ParameterKind describes the value type of the parameter. Known values are intege
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractActivityParameter.1.0.0](../abstract/AbstractActivityParameter.1.0.0.md) | ParameterKindID | one |  |
+| Referred to by | [AbstractActivityParameter.1.1.0](../abstract/AbstractActivityParameter.1.1.0.md) | ParameterKindID | one |  |
 | Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
 | Referred to by | [ActivityTemplate.1.0.0](../master-data/ActivityTemplate.1.0.0.md) | Parameters[].AllowedParameterKind | many (as array) |  |
 | Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |

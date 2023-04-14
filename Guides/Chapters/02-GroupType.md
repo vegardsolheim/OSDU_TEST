@@ -347,7 +347,7 @@ Consider a work-product-component life cycle:
 
    >   The `data.LineageAssertions[].ID` refers to the preceding work-product-component record id
    with `data.LineageAssertions[].LineageRelationshipType` as DIRECT (if it is a direct dependency).
-   [Activity](../../E-R/work-product-component/Activity.1.2.0.md) records
+   [Activity](../../E-R/work-product-component/Activity.1.3.0.md) records
    describe further details, see [5.4 Activity](05-Provenance.md#54-activity). In any case, this way it is possible to
    trace the 'creatively transformed' data back to their original content.
 
@@ -365,7 +365,41 @@ from the transmittal. For example, Name can be the shipment identifier, bar code
 company name of the supplier. The transmittal or other supplied documents can be stored as “Documents” and included in
 the set of components.
 
-## 2.6 Example
+## 2.6 Other Group Types
+
+There are a number of schemas and schema fragments, which are not supported by the Storage Service. A clear indicator is
+the absence of the [system properties](../../E-R/abstract/AbstractSystemProperties.1.0.0.md), which are required for in
+included by Storage record types.
+
+### 2.6.1 Abstract
+
+This group-type just a pseudo-group-type to organize all re-usable schema fragments. These fragments are Schema included
+by the JSON schema keyword `"$ref"`. Schema fragments may be included by other schema fragments, or included by one of
+the main group-type entities. Another usage for abstract schema fragments is in API specifications; they can also be
+used for code generation. Schema fragments are documented in this [section](../../E-R/README.md#abstract-schemas).
+
+### 2.6.2 Manifest
+
+Manifest records are not persisted by the platform but used during ingestion of one or more Storage records, which
+contain the persistable data. Nevertheless, there is a pseudo-group-type folder, which contains the manifest schema and the
+minimum requirements for the Storage records contained in the manifest. These 'dummy' types carry the prefix "Generic"
+and the group-type name transformed from kebab-case to PascalCase. The manifest and the generic group-type schemas are
+documented in this [overview](../../E-R/README.md#manifest-schemas)
+
+### 2.6.3 DataCollection
+
+This pseudo-group-type only contains a single schema, DataCollection. It is intended as a transient context exchange
+structure, which is not persisted. The documentation is provided [here](../../E-R/data-collection/DataCollection.1.0.0.md).
+
+### 2.6.4 Content
+
+OSDU encourages the use of industry standard storage formats. In case no suitable industry standard is available,
+content schemas can be defined to foster platform interoperability. This is not restricted to 'file' formats but can
+also cover content provided by [Domain Data Management Systems (DDMS)](./91-Glossary.md#DDMS). These schemas do not
+include the system properties required by the Storage service. The available schemas are provided in this
+[overview](../../E-R/README.md#content-schemas).
+
+## 2.7 Example
 
 To help explain, here is an example of the group types for a cohesive set of entities. The JSON portion is removed just
 to show the meaningful parts. Note that the reference data values are just samples for illustrative purposes and are not

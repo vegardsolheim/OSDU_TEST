@@ -258,6 +258,7 @@ Used to describe the unit of measures.
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractActivityParameter.1.0.0](../abstract/AbstractActivityParameter.1.0.0.md) | DataQuantityParameterUOMID | one |  |
+| Referred to by | [AbstractActivityParameter.1.1.0](../abstract/AbstractActivityParameter.1.1.0.md) | DataQuantityParameterUOMID | one |  |
 | Referred to by | [AbstractAnyCrsFeatureCollection.1.1.0](../abstract/AbstractAnyCrsFeatureCollection.1.1.0.md) | VerticalUnitID | one |  |
 | Referred to by | [AbstractFacilitySpecification.1.0.0](../abstract/AbstractFacilitySpecification.1.0.0.md) | UnitOfMeasureID | one |  |
 | Referred to by | [AbstractFacilityVerticalMeasurement.1.0.0](../abstract/AbstractFacilityVerticalMeasurement.1.0.0.md) | VerticalMeasurementUnitOfMeasureID | one |  |
@@ -352,6 +353,7 @@ Used to describe the unit of measures.
 | Referred to by | [RockSampleAnalysis.1.1.0](../work-product-component/RockSampleAnalysis.1.1.0.md) | RCAMeasurements[].OtherMeasurements[].UnitOfMeasureID | many (as array) |  |
 | Referred to by | [RockSampleAnalysis.1.2.0](../work-product-component/RockSampleAnalysis.1.2.0.md) | RCAMeasurements[].OtherMeasurements[].UnitOfMeasureID | many (as array) |  |
 | Referred to by | [SeismicFieldTraceData.1.0.0](../work-product-component/SeismicFieldTraceData.1.0.0.md) | TraceDomainUOM | one |  |
+| Referred to by | [SeismicHistogram.1.0.0](../content/SeismicHistogram.1.0.0.md) | AmplitudeUnitOfMeasureID | one |  |
 | Referred to by | [SeismicHorizon.1.0.0](../work-product-component/SeismicHorizon.1.0.0.md) | SeismicDomainUOM | one |  |
 | Referred to by | [SeismicHorizon.1.0.0](../work-product-component/SeismicHorizon.1.0.0.md) | SeismicAttributes[].SeismicAttributeUOM | many (as array) |  |
 | Referred to by | [SeismicHorizon.1.1.0](../work-product-component/SeismicHorizon.1.1.0.md) | SeismicDomainUOM | one |  |

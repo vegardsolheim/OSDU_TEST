@@ -40,6 +40,7 @@ File.Image.PNG  →  EncodingFormatTypeID
 File.Image.TIFF  →  EncodingFormatTypeID
 File.Image.WorldFile  →  EncodingFormatTypeID
 File.OGC.GeoTIFF  →  EncodingFormatTypeID
+File.SeismicHistogram  →  EncodingFormatTypeID
 File.WITSML  →  EncodingFormatTypeID
 FileCollection.Bluware.OpenVDS  →  EncodingFormatTypeID
 FileCollection.Esri.Shape  →  EncodingFormatTypeID
@@ -57,6 +58,7 @@ File.Image.PNG  →  FileSourceInfo.EncodingFormatTypeID
 File.Image.TIFF  →  FileSourceInfo.EncodingFormatTypeID
 File.Image.WorldFile  →  FileSourceInfo.EncodingFormatTypeID
 File.OGC.GeoTIFF  →  FileSourceInfo.EncodingFormatTypeID
+File.SeismicHistogram  →  FileSourceInfo.EncodingFormatTypeID
 File.WITSML  →  FileSourceInfo.EncodingFormatTypeID
 }
 abstract "AbstractFileCollection" <<Abstraction>> {
