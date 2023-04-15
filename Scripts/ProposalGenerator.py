@@ -162,7 +162,8 @@ class ProposalGenerator(object):
     def __scan_properties(self, ws: WS, schema=None, start_idx=0):
         if schema is None:
             schema = self.generated
-            if self.entity_prp[Pgc.HDR_GTY] not in ['abstract', 'data-collection', 'manifest']:
+            if self.entity_prp[Pgc.HDR_GTY] not in [Constants.ABSTRACT, Constants.DATA_COLLECTION,
+                                                    Constants.MANIFEST, Constants.CONTENT]:
                 schema = schema.get(Constants.PROPERTIES, {}).get(Constants.SYS_DATA, {})
                 if len(schema) == 0:  # try SDU
                     schema = self.generated.get(Constants.PROPERTIES, {}).get(Constants.SYS_DATA.title(), {})
@@ -537,8 +538,8 @@ class ProposalGenerator(object):
 
     def __set_virtual_property_defaults(self, result: dict):
         vp = self.generated.get(Constants.OSDU_VIRTUAL_PROPERTIES, {})
-        if len(vp) == 0:
-            group_type = result[Pgc.HDR_GTY]
+        group_type = result[Pgc.HDR_GTY]
+        if not vp and group_type not in [Constants.ABSTRACT, Constants.CONTENT]:
             if group_type == Constants.MASTER_DATA_FACILITY:
                 priorities = [{Constants.PATH: 'data.FacilityName'}]
             elif group_type == Constants.MASTER_DATA_PROJECT:
