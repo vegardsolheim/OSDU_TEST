@@ -10,6 +10,7 @@ Given a kind (via the Code/id), list the SchemaUpgradeSpecification ids, to whic
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: LOCAL
+* Reference value workbook [SchemaUpgradeChain.1.0.0.xlsx](../../ReferenceValues/Authoring/SchemaUpgradeChain.1.0.0.xlsx)
 * Link to &rarr; Proposal workbook [schema-SchemaUpgradeChain.1.0.0.xlsx](../../Proposals/reference-data/schema-SchemaUpgradeChain.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema SchemaUpgradeChain.1.0.0.json](../../Authoring/reference-data/SchemaUpgradeChain.1.0.0.json)
 * Link to &rarr; [Generated Schema SchemaUpgradeChain.1.0.0.json](../../Generated/reference-data/SchemaUpgradeChain.1.0.0.json)
@@ -134,6 +135,7 @@ Given a kind (via the Code/id), list the SchemaUpgradeSpecification ids, to whic
 * Governance: LOCAL
 * The table below **is truncated** and shows only 100 of total 265 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [SchemaUpgradeChain](../../ReferenceValues/Manifests/reference-data/LOCAL/SchemaUpgradeChain.1.0.0.json).
+* Link to the reference value workbook for &rarr; [SchemaUpgradeChain.1.0.0.xlsx](../../ReferenceValues/Authoring/SchemaUpgradeChain.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--SchemaUpgradeChain:`|Code|Name|Alias|Description|SchemaUpgradeSpecificationIDs|SourceKinds[]|Source|CommitDate|SchemaUpgradeSpecificationIDs[]|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

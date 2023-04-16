@@ -10,6 +10,7 @@ the reference value type defining the radar polarisation utilised for the image 
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
+* Reference value workbook [InSARPolarisation.1.0.0.xlsx](../../ReferenceValues/Published/InSARPolarisation.1.0.0.xlsx)
 * Link to &rarr; Proposal workbook [schema-InSARPolarisation.1.0.0.xlsx](../../Proposals/reference-data/schema-InSARPolarisation.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema InSARPolarisation.1.0.0.json](../../Authoring/reference-data/InSARPolarisation.1.0.0.json)
 * Link to &rarr; [Generated Schema InSARPolarisation.1.0.0.json](../../Generated/reference-data/InSARPolarisation.1.0.0.json)
@@ -132,6 +133,7 @@ the reference value type defining the radar polarisation utilised for the image 
 * Governance: FIXED
 * The table below shows all 4 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [InSARPolarisation](../../ReferenceValues/Manifests/reference-data/FIXED/InSARPolarisation.1.0.0.json).
+* Link to the reference value workbook for &rarr; [InSARPolarisation.1.0.0.xlsx](../../ReferenceValues/Published/InSARPolarisation.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--InSARPolarisation:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|

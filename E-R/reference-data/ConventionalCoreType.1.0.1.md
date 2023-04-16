@@ -10,6 +10,7 @@ An interval of rock core extracted from the bottom of a wellbore.
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
+* Reference value workbook [ConventionalCoreType.1.0.1.xlsx](../../ReferenceValues/Published/ConventionalCoreType.1.0.1.xlsx)
 * **Migration Guide (M16)** [`osdu:wks:reference-data--ConventionalCoreType:1.0.0` &rarr; `osdu:wks:reference-data--ConventionalCoreType:1.0.1`](../../Guides/MigrationGuides/M16/ConventionalCoreType.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-ConventionalCoreType.1.0.1.xlsx](../../Proposals/reference-data/schema-ConventionalCoreType.1.0.1.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema ConventionalCoreType.1.0.1.json](../../Authoring/reference-data/ConventionalCoreType.1.0.1.json)
@@ -133,6 +134,7 @@ An interval of rock core extracted from the bottom of a wellbore.
 * Governance: FIXED
 * The table below shows all 9 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [ConventionalCoreType](../../ReferenceValues/Manifests/reference-data/FIXED/ConventionalCoreType.1.0.1.json).
+* Link to the reference value workbook for &rarr; [ConventionalCoreType.1.0.1.xlsx](../../ReferenceValues/Published/ConventionalCoreType.1.0.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--ConventionalCoreType:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|AttributionPublication|Source|CommitDate|InactiveIndicator|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

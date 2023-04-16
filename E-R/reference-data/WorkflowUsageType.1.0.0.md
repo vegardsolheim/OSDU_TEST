@@ -135,6 +135,7 @@ Describes the workflows that the technical assurance value is valid or not valid
 * Governance: OPEN
 * The table below shows all 39 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [WorkflowUsageType](../../ReferenceValues/Manifests/reference-data/OPEN/WorkflowUsageType.1.0.1.json).
+* Link to the reference value workbook for &rarr; [WorkflowUsageType.1.0.1.xlsx](../../ReferenceValues/Published/WorkflowUsageType.1.0.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--WorkflowUsageType:`|Code|Name|Alias|Description|Source|CommitDate|NameAlias|
 |-----|-----|-----|-----|-----|-----|-----|-----|

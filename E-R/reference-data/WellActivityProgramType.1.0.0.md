@@ -10,6 +10,7 @@ Type of well activity program. Can be "Primary" or "Contingency"
 * Schema status: PUBLISHED
 * Governance Authorities: osdu
 * Reference value type, governance model: OPEN
+* Reference value workbook [WellActivityProgramType.1.0.0.xlsx](../../ReferenceValues/Published/WellActivityProgramType.1.0.0.xlsx)
 * Link to &rarr; Proposal workbook [schema-WellActivityProgramType.1.0.0.xlsx](../../Proposals/reference-data/schema-WellActivityProgramType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema WellActivityProgramType.1.0.0.json](../../Authoring/reference-data/WellActivityProgramType.1.0.0.json)
 * Link to &rarr; [Generated Schema WellActivityProgramType.1.0.0.json](../../Generated/reference-data/WellActivityProgramType.1.0.0.json)
@@ -132,6 +133,7 @@ Type of well activity program. Can be "Primary" or "Contingency"
 * Governance: OPEN
 * The table below shows all 2 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [WellActivityProgramType](../../ReferenceValues/Manifests/reference-data/OPEN/WellActivityProgramType.1.0.0.json).
+* Link to the reference value workbook for &rarr; [WellActivityProgramType.1.0.0.xlsx](../../ReferenceValues/Published/WellActivityProgramType.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--WellActivityProgramType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|NameAlias|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|

@@ -10,6 +10,7 @@ A variable that can be changed independently and often arbitrarily between calcu
 * Schema status: PUBLISHED
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
+* Reference value workbook [ProcessingParameterType.1.0.0.xlsx](../../ReferenceValues/Published/ProcessingParameterType.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema ProcessingParameterType.1.0.0.json](../../Authoring/reference-data/ProcessingParameterType.1.0.0.json)
 * Link to &rarr; [Generated Schema ProcessingParameterType.1.0.0.json](../../Generated/reference-data/ProcessingParameterType.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource ProcessingParameterType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/ProcessingParameterType.1.0.0.json)
@@ -122,6 +123,7 @@ A variable that can be changed independently and often arbitrarily between calcu
 * Governance: LOCAL
 * The table below shows all 19 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [ProcessingParameterType](../../ReferenceValues/Manifests/reference-data/LOCAL/ProcessingParameterType.1.0.0.json).
+* Link to the reference value workbook for &rarr; [ProcessingParameterType.1.0.0.xlsx](../../ReferenceValues/Published/ProcessingParameterType.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--ProcessingParameterType:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|AttributionPublication|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

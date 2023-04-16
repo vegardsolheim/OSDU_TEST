@@ -10,6 +10,7 @@ LogCurveFamily is the detailed Geological Physical Quantity Measured - such as n
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: LOCAL
+* Reference value workbook [LogCurveFamily.1.1.0.xlsx](../../ReferenceValues/Published/LogCurveFamily.1.1.0.xlsx)
 * **Migration Guide (M10)** [`osdu:wks:reference-data--LogCurveFamily:1.0.0` &rarr; `osdu:wks:reference-data--LogCurveFamily:1.1.0`](../../Guides/MigrationGuides/M10/LogCurveFamily.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-LogCurveFamily.1.1.0.xlsx](../../Proposals/reference-data/schema-LogCurveFamily.1.1.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema LogCurveFamily.1.1.0.json](../../Authoring/reference-data/LogCurveFamily.1.1.0.json)
@@ -137,6 +138,7 @@ LogCurveFamily is the detailed Geological Physical Quantity Measured - such as n
 * Governance: LOCAL
 * The table below **is truncated** and shows only 100 of total 2198 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [LogCurveFamily](../../ReferenceValues/Manifests/reference-data/LOCAL/LogCurveFamily.1.1.0.json).
+* Link to the reference value workbook for &rarr; [LogCurveFamily.1.1.0.xlsx](../../ReferenceValues/Published/LogCurveFamily.1.1.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--LogCurveFamily:`|Code|Name|Alias|Description|AttributionAuthority|AttributionRevision|PropertyType|UnitQuantityID|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

@@ -10,6 +10,7 @@ Purpose the fluid will play in the wellbore, such as Cement Displacement, Hole C
 * Schema status: PUBLISHED
 * Governance Authorities: osdu
 * Reference value type, governance model: OPEN
+* Reference value workbook [FluidRole.1.0.0.xlsx](../../ReferenceValues/Published/FluidRole.1.0.0.xlsx)
 * Link to &rarr; Proposal workbook [schema-FluidRole.1.0.0.xlsx](../../Proposals/reference-data/schema-FluidRole.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema FluidRole.1.0.0.json](../../Authoring/reference-data/FluidRole.1.0.0.json)
 * Link to &rarr; [Generated Schema FluidRole.1.0.0.json](../../Generated/reference-data/FluidRole.1.0.0.json)
@@ -132,6 +133,7 @@ Purpose the fluid will play in the wellbore, such as Cement Displacement, Hole C
 * Governance: OPEN
 * The table below shows all 11 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [FluidRole](../../ReferenceValues/Manifests/reference-data/OPEN/FluidRole.1.0.0.json).
+* Link to the reference value workbook for &rarr; [FluidRole.1.0.0.xlsx](../../ReferenceValues/Published/FluidRole.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--FluidRole:`|Code|Name|Alias|Description|AttributionAuthority|ID|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|

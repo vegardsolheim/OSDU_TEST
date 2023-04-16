@@ -10,6 +10,7 @@ Type of drilling service that a person can perform
 * Schema status: PUBLISHED
 * Governance Authorities: osdu
 * Reference value type, governance model: FIXED
+* Reference value workbook [PersonnelServiceType.1.0.0.xlsx](../../ReferenceValues/Published/PersonnelServiceType.1.0.0.xlsx)
 * Link to &rarr; Proposal workbook [schema-PersonnelServiceType.1.0.0.xlsx](../../Proposals/reference-data/schema-PersonnelServiceType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema PersonnelServiceType.1.0.0.json](../../Authoring/reference-data/PersonnelServiceType.1.0.0.json)
 * Link to &rarr; [Generated Schema PersonnelServiceType.1.0.0.json](../../Generated/reference-data/PersonnelServiceType.1.0.0.json)
@@ -132,6 +133,7 @@ Type of drilling service that a person can perform
 * Governance: FIXED
 * The table below shows all 13 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [PersonnelServiceType](../../ReferenceValues/Manifests/reference-data/FIXED/PersonnelServiceType.1.0.0.json).
+* Link to the reference value workbook for &rarr; [PersonnelServiceType.1.0.0.xlsx](../../ReferenceValues/Published/PersonnelServiceType.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--PersonnelServiceType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|

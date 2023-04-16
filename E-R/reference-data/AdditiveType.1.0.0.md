@@ -135,6 +135,7 @@ Items added to cement slurry or cement spacers, washes and fluids
 * Governance: OPEN
 * The table below shows all 55 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [AdditiveType](../../ReferenceValues/Manifests/reference-data/OPEN/AdditiveType.1.0.1.json).
+* Link to the reference value workbook for &rarr; [AdditiveType.1.0.1.xlsx](../../ReferenceValues/Published/AdditiveType.1.0.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--AdditiveType:`|Code|Name|Alias|Description|InactiveIndicator|AttributionAuthority|Source|CommitDate|AttributionPublication|NameAlias|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

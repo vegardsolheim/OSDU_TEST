@@ -10,6 +10,7 @@ Standard values for the general geometrical layout of the seismic acquisition su
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
+* Reference value workbook [SeismicGeometryType.1.0.1.xlsx](../../ReferenceValues/Published/SeismicGeometryType.1.0.1.xlsx)
 * **Migration Guide (M17)** [`osdu:wks:reference-data--SeismicGeometryType:1.0.0` &rarr; `osdu:wks:reference-data--SeismicGeometryType:1.0.1`](../../Guides/MigrationGuides/M17/SeismicGeometryType.1.0.0.md)
 * Link to &rarr; [Authoring Schema SeismicGeometryType.1.0.1.json](../../Authoring/reference-data/SeismicGeometryType.1.0.1.json)
 * Link to &rarr; [Generated Schema SeismicGeometryType.1.0.1.json](../../Generated/reference-data/SeismicGeometryType.1.0.1.json)
@@ -133,6 +134,7 @@ Standard values for the general geometrical layout of the seismic acquisition su
 * Governance: OPEN
 * The table below shows all 8 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [SeismicGeometryType](../../ReferenceValues/Manifests/reference-data/OPEN/SeismicGeometryType.1.0.1.json).
+* Link to the reference value workbook for &rarr; [SeismicGeometryType.1.0.1.xlsx](../../ReferenceValues/Published/SeismicGeometryType.1.0.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--SeismicGeometryType:`|Code|Name|Alias|Description|Source|CommitDate|InactiveIndicator|ParentID|AttributionAuthority|AttributionPublication|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
