@@ -10,6 +10,7 @@ Enumeration used to specify the order of  GeologicalUnitOccurrenceInterpretation
 * Schema status: PUBLISHED
 * Governance Authorities: Energistics
 * Reference value type, governance model: FIXED
+* Reference value workbook [OrderingCriteriaType.1.0.0.xlsx](../../ReferenceValues/Published/OrderingCriteriaType.1.0.0.xlsx)
 * Link to &rarr; Proposal workbook [schema-OrderingCriteriaType.1.0.0.xlsx](../../Proposals/reference-data/schema-OrderingCriteriaType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema OrderingCriteriaType.1.0.0.json](../../Authoring/reference-data/OrderingCriteriaType.1.0.0.json)
 * Link to &rarr; [Generated Schema OrderingCriteriaType.1.0.0.json](../../Generated/reference-data/OrderingCriteriaType.1.0.0.json)
@@ -132,6 +133,7 @@ Enumeration used to specify the order of  GeologicalUnitOccurrenceInterpretation
 * Governance: FIXED
 * The table below shows all 3 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [OrderingCriteriaType](../../ReferenceValues/Manifests/reference-data/FIXED/OrderingCriteriaType.1.0.0.json).
+* Link to the reference value workbook for &rarr; [OrderingCriteriaType.1.0.0.xlsx](../../ReferenceValues/Published/OrderingCriteriaType.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--OrderingCriteriaType:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

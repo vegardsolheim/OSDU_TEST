@@ -10,6 +10,7 @@ Used to describe the type of geopolitical entities.
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
+* Reference value workbook [GeoPoliticalEntityType.1.0.0.xlsx](../../ReferenceValues/Published/GeoPoliticalEntityType.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema GeoPoliticalEntityType.1.0.0.json](../../Authoring/reference-data/GeoPoliticalEntityType.1.0.0.json)
 * Link to &rarr; [Generated Schema GeoPoliticalEntityType.1.0.0.json](../../Generated/reference-data/GeoPoliticalEntityType.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource GeoPoliticalEntityType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/GeoPoliticalEntityType.1.0.0.json)
@@ -122,6 +123,7 @@ Used to describe the type of geopolitical entities.
 * Governance: OPEN
 * The table below shows all 50 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [GeoPoliticalEntityType](../../ReferenceValues/Manifests/reference-data/OPEN/GeoPoliticalEntityType.1.0.0.json).
+* Link to the reference value workbook for &rarr; [GeoPoliticalEntityType.1.0.0.xlsx](../../ReferenceValues/Published/GeoPoliticalEntityType.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--GeoPoliticalEntityType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|

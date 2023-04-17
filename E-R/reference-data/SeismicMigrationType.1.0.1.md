@@ -10,6 +10,7 @@ Methods to rearrange seismic information elements so that reflections and diffra
 * Schema status: PUBLISHED
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
+* Reference value workbook [SeismicMigrationType.1.0.1.xlsx](../../ReferenceValues/Published/SeismicMigrationType.1.0.1.xlsx)
 * **Migration Guide (M13)** [`osdu:wks:reference-data--SeismicMigrationType:1.0.0` &rarr; `osdu:wks:reference-data--SeismicMigrationType:1.0.1`](../../Guides/MigrationGuides/M13/SeismicMigrationType.1.0.0.md)
 * Link to &rarr; [Authoring Schema SeismicMigrationType.1.0.1.json](../../Authoring/reference-data/SeismicMigrationType.1.0.1.json)
 * Link to &rarr; [Generated Schema SeismicMigrationType.1.0.1.json](../../Generated/reference-data/SeismicMigrationType.1.0.1.json)
@@ -124,6 +125,7 @@ Methods to rearrange seismic information elements so that reflections and diffra
 * Governance: OPEN
 * The table below shows all 16 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [SeismicMigrationType](../../ReferenceValues/Manifests/reference-data/OPEN/SeismicMigrationType.1.0.1.json).
+* Link to the reference value workbook for &rarr; [SeismicMigrationType.1.0.1.xlsx](../../ReferenceValues/Published/SeismicMigrationType.1.0.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--SeismicMigrationType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|InactiveIndicator|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|

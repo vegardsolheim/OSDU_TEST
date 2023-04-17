@@ -10,6 +10,7 @@ Workflow status for the state of the Activity, e.g., Planned, InProgress, Comple
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
+* Reference value workbook [ActivityStatus.1.0.0.xlsx](../../ReferenceValues/Published/ActivityStatus.1.0.0.xlsx)
 * Link to &rarr; Proposal workbook [schema-ActivityStatus.1.0.0.xlsx](../../Proposals/reference-data/schema-ActivityStatus.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema ActivityStatus.1.0.0.json](../../Authoring/reference-data/ActivityStatus.1.0.0.json)
 * Link to &rarr; [Generated Schema ActivityStatus.1.0.0.json](../../Generated/reference-data/ActivityStatus.1.0.0.json)
@@ -134,6 +135,7 @@ Workflow status for the state of the Activity, e.g., Planned, InProgress, Comple
 * Governance: OPEN
 * The table below shows all 5 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [ActivityStatus](../../ReferenceValues/Manifests/reference-data/OPEN/ActivityStatus.1.0.0.json).
+* Link to the reference value workbook for &rarr; [ActivityStatus.1.0.0.xlsx](../../ReferenceValues/Published/ActivityStatus.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--ActivityStatus:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|

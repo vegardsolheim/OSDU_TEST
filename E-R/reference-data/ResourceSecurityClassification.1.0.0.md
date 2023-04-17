@@ -10,6 +10,7 @@ Used to describe the resource security classifications.
 * Schema status: PUBLISHED
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
+* Reference value workbook [ResourceSecurityClassification.1.0.0.xlsx](../../ReferenceValues/Published/ResourceSecurityClassification.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema ResourceSecurityClassification.1.0.0.json](../../Authoring/reference-data/ResourceSecurityClassification.1.0.0.json)
 * Link to &rarr; [Generated Schema ResourceSecurityClassification.1.0.0.json](../../Generated/reference-data/ResourceSecurityClassification.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource ResourceSecurityClassification.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/ResourceSecurityClassification.1.0.0.json)
@@ -122,6 +123,7 @@ Used to describe the resource security classifications.
 * Governance: LOCAL
 * The table below shows all 8 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [ResourceSecurityClassification](../../ReferenceValues/Manifests/reference-data/LOCAL/ResourceSecurityClassification.1.0.0.json).
+* Link to the reference value workbook for &rarr; [ResourceSecurityClassification.1.0.0.xlsx](../../ReferenceValues/Published/ResourceSecurityClassification.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--ResourceSecurityClassification:`|Code|Name|Alias|Description|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

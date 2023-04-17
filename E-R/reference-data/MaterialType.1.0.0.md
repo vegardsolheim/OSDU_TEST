@@ -11,6 +11,7 @@ DEPRECATED: Used to describe the type of materials. This catalog contains a mixt
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
+* Reference value workbook [MaterialType.1.0.0.xlsx](../../ReferenceValues/Published/MaterialType.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema MaterialType.1.0.0.json](../../Authoring/reference-data/MaterialType.1.0.0.json)
 * Link to &rarr; [Generated Schema MaterialType.1.0.0.json](../../Generated/reference-data/MaterialType.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource MaterialType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/MaterialType.1.0.0.json)
@@ -123,6 +124,7 @@ DEPRECATED: Used to describe the type of materials. This catalog contains a mixt
 * Governance: OPEN
 * The table below shows all 48 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [MaterialType](../../ReferenceValues/Manifests/reference-data/OPEN/MaterialType.1.0.0.json).
+* Link to the reference value workbook for &rarr; [MaterialType.1.0.0.xlsx](../../ReferenceValues/Published/MaterialType.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--MaterialType:`|Code|Name|Alias|Description|InactiveIndicator|AttributionAuthority|Comment|Source|CommitDate|NameAlias|AttributionPublication|AttributionRevision|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

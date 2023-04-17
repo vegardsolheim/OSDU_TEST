@@ -10,6 +10,7 @@ The role of a contractor providing services, such as Recording, Line Clearing, P
 * Schema status: PUBLISHED
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
+* Reference value workbook [ContractorType.1.0.0.xlsx](../../ReferenceValues/Published/ContractorType.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema ContractorType.1.0.0.json](../../Authoring/reference-data/ContractorType.1.0.0.json)
 * Link to &rarr; [Generated Schema ContractorType.1.0.0.json](../../Generated/reference-data/ContractorType.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource ContractorType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/ContractorType.1.0.0.json)
@@ -122,6 +123,7 @@ The role of a contractor providing services, such as Recording, Line Clearing, P
 * Governance: LOCAL
 * The table below shows all 4 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [ContractorType](../../ReferenceValues/Manifests/reference-data/LOCAL/ContractorType.1.0.0.json).
+* Link to the reference value workbook for &rarr; [ContractorType.1.0.0.xlsx](../../ReferenceValues/Published/ContractorType.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--ContractorType:`|Code|Name|Alias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|

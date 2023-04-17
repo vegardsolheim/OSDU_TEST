@@ -10,6 +10,7 @@ Describes the horizon sequence stratigraphic information (flooding, ravinement, 
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
+* Reference value workbook [SequenceStratigraphySurfaceType.1.0.0.xlsx](../../ReferenceValues/Published/SequenceStratigraphySurfaceType.1.0.0.xlsx)
 * Link to &rarr; Proposal workbook [schema-SequenceStratigraphySurfaceType.1.0.0.xlsx](../../Proposals/reference-data/schema-SequenceStratigraphySurfaceType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema SequenceStratigraphySurfaceType.1.0.0.json](../../Authoring/reference-data/SequenceStratigraphySurfaceType.1.0.0.json)
 * Link to &rarr; [Generated Schema SequenceStratigraphySurfaceType.1.0.0.json](../../Generated/reference-data/SequenceStratigraphySurfaceType.1.0.0.json)
@@ -132,6 +133,7 @@ Describes the horizon sequence stratigraphic information (flooding, ravinement, 
 * Governance: OPEN
 * The table below shows all 9 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [SequenceStratigraphySurfaceType](../../ReferenceValues/Manifests/reference-data/OPEN/SequenceStratigraphySurfaceType.1.0.0.json).
+* Link to the reference value workbook for &rarr; [SequenceStratigraphySurfaceType.1.0.0.xlsx](../../ReferenceValues/Published/SequenceStratigraphySurfaceType.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--SequenceStratigraphySurfaceType:`|Code|Name|Alias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|

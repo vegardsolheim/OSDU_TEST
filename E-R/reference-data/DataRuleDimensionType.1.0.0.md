@@ -10,6 +10,7 @@ A set of data quality rules to assess a specific aspect in the trustworthiness o
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
+* Reference value workbook [DataRuleDimensionType.1.0.0.xlsx](../../ReferenceValues/Published/DataRuleDimensionType.1.0.0.xlsx)
 * Link to &rarr; Proposal workbook [schema-DataRuleDimensionType.1.0.0.xlsx](../../Proposals/reference-data/schema-DataRuleDimensionType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema DataRuleDimensionType.1.0.0.json](../../Authoring/reference-data/DataRuleDimensionType.1.0.0.json)
 * Link to &rarr; [Generated Schema DataRuleDimensionType.1.0.0.json](../../Generated/reference-data/DataRuleDimensionType.1.0.0.json)
@@ -133,6 +134,7 @@ A set of data quality rules to assess a specific aspect in the trustworthiness o
 * Governance: OPEN
 * The table below shows all 9 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [DataRuleDimensionType](../../ReferenceValues/Manifests/reference-data/OPEN/DataRuleDimensionType.1.0.0.json).
+* Link to the reference value workbook for &rarr; [DataRuleDimensionType.1.0.0.xlsx](../../ReferenceValues/Published/DataRuleDimensionType.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--DataRuleDimensionType:`|Code|Name|Alias|Description|AttributionAuthority|AttributionPublication|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|

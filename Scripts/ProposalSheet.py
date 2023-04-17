@@ -181,7 +181,6 @@ class ProposalSheet(object):
                     col_lut[cell.column] = cell.value
             else:
                 key = None
-
                 for cell in row:
                     if not key:
                         key = cell.value

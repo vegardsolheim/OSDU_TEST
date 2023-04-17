@@ -106,7 +106,7 @@ class Report(object):
         if Constants.DEPRECATED in schema.get(Constants.DESCRIPTION):
             lines.append('* **_Warning: Stop using this entity._**')
         lines.append(f'* Source `kind` (`{Constants.X_SCHEMA_SOURCE}`): `{kind}`')
-        lines.extend(self.__report_type_meta(schema))
+        lines.extend(self.__report_type_meta(schema, md_path))
         self.__links_to_json_schemas(kind, entity, path, md_path, lines)
         self.__back_to_overview(lines)
         self.__add_diagrams(title, path, md_path, lines)
@@ -238,7 +238,7 @@ class Report(object):
         )
 
     @staticmethod
-    def __report_type_meta(schema: dict) -> list:
+    def __report_type_meta(schema: dict, md_path: str) -> list:
         lines = []
         if kind := schema.get(Constants.X_SCHEMA_SOURCE):
             status = 'Never bootstrapped (not deployed)' \
@@ -255,11 +255,28 @@ class Report(object):
         if len(governance_authorities) > 0:
             lines.append(f"* Governance Authorities: {', '.join(governance_authorities)}")
         if ref_val:
-            lines.append(f'* Reference value type, governance model: {governance_model}')
+            Report.__reference_value_links(kind, governance_model, md_path, lines)
         if Constants.X_SUPPORTED_FORMATS in schema:
             formats = Constants.formatted_comma_separated_list(schema)
             lines.append(f'* Supported formats: {formats}')
         return lines
+
+    @staticmethod
+    def __reference_value_links(kind: str, model: str, md_path: str, lines: list[str]):
+        if model:
+            lines.append(f'* Reference value type, governance model: {model}')
+        search_for = f'{Constants.entity_version_from_kind(kind)}{Constants.EXCEL_EXTENSION}'
+        if xls := Utility.find_file(
+            search_for,
+            [Constants.REFERENCE_VALUES, 'Published'],
+            Constants.SCHEMA_ROOT,
+        ) or Utility.find_file(
+            search_for,
+            [Constants.REFERENCE_VALUES, *Constants.AUTHORING_FOLDER],
+            Constants.SCHEMA_ROOT,
+        ):
+            rel_path = pathlib.Path(Utility.get_relative_path(xls, os.path.dirname(md_path))).as_posix()
+            lines.append(f'* Reference value workbook [{search_for}]({rel_path})')
 
     @staticmethod
     def __get_title_and_status(entity: str, schema: dict):

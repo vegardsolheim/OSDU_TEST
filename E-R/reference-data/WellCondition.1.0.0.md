@@ -10,6 +10,7 @@ Condition [Well Condition] is the operational state of a well component relative
 * Schema status: PUBLISHED
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
+* Reference value workbook [WellCondition.1.0.0.xlsx](../../ReferenceValues/Published/WellCondition.1.0.0.xlsx)
 * Link to &rarr; Proposal workbook [schema-WellCondition.1.0.0.xlsx](../../Proposals/reference-data/schema-WellCondition.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema WellCondition.1.0.0.json](../../Authoring/reference-data/WellCondition.1.0.0.json)
 * Link to &rarr; [Generated Schema WellCondition.1.0.0.json](../../Generated/reference-data/WellCondition.1.0.0.json)
@@ -132,6 +133,7 @@ Condition [Well Condition] is the operational state of a well component relative
 * Governance: OPEN
 * The table below shows all 5 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [WellCondition](../../ReferenceValues/Manifests/reference-data/OPEN/WellCondition.1.0.0.json).
+* Link to the reference value workbook for &rarr; [WellCondition.1.0.0.xlsx](../../ReferenceValues/Published/WellCondition.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--WellCondition:`|Code|Name|Alias|Description|AttributionAuthority|AttributionPublication|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|

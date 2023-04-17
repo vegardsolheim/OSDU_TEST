@@ -10,6 +10,7 @@ The kind of grain density measurement, which is applied in, e.g. routine core an
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
+* Reference value workbook [GrainDensityMeasurementType.1.0.0.xlsx](../../ReferenceValues/Published/GrainDensityMeasurementType.1.0.0.xlsx)
 * Link to &rarr; Proposal workbook [schema-GrainDensityMeasurementType.1.0.0.xlsx](../../Proposals/reference-data/schema-GrainDensityMeasurementType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema GrainDensityMeasurementType.1.0.0.json](../../Authoring/reference-data/GrainDensityMeasurementType.1.0.0.json)
 * Link to &rarr; [Generated Schema GrainDensityMeasurementType.1.0.0.json](../../Generated/reference-data/GrainDensityMeasurementType.1.0.0.json)
@@ -132,6 +133,7 @@ The kind of grain density measurement, which is applied in, e.g. routine core an
 * Governance: OPEN
 * The table below shows all 2 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [GrainDensityMeasurementType](../../ReferenceValues/Manifests/reference-data/OPEN/GrainDensityMeasurementType.1.0.0.json).
+* Link to the reference value workbook for &rarr; [GrainDensityMeasurementType.1.0.0.xlsx](../../ReferenceValues/Published/GrainDensityMeasurementType.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--GrainDensityMeasurementType:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

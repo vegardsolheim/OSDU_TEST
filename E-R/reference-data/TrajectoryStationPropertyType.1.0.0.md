@@ -10,6 +10,7 @@ The trajectory station property catalog for e.g. WellboreTrajectory AvailableTra
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
+* Reference value workbook [TrajectoryStationPropertyType.1.0.0.xlsx](../../ReferenceValues/Published/TrajectoryStationPropertyType.1.0.0.xlsx)
 * Link to &rarr; Proposal workbook [schema-TrajectoryStationPropertyType.1.0.0.xlsx](../../Proposals/reference-data/schema-TrajectoryStationPropertyType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema TrajectoryStationPropertyType.1.0.0.json](../../Authoring/reference-data/TrajectoryStationPropertyType.1.0.0.json)
 * Link to &rarr; [Generated Schema TrajectoryStationPropertyType.1.0.0.json](../../Generated/reference-data/TrajectoryStationPropertyType.1.0.0.json)
@@ -148,6 +149,7 @@ The trajectory station property catalog for e.g. WellboreTrajectory AvailableTra
 * Governance: OPEN
 * The table below shows all 30 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [TrajectoryStationPropertyType](../../ReferenceValues/Manifests/reference-data/OPEN/TrajectoryStationPropertyType.1.0.0.json).
+* Link to the reference value workbook for &rarr; [TrajectoryStationPropertyType.1.0.0.xlsx](../../ReferenceValues/Published/TrajectoryStationPropertyType.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--TrajectoryStationPropertyType:`|Code|Name|Alias|Description|NameAlias|PropertyType|UnitQuantityID|ValueCount|ValueType|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

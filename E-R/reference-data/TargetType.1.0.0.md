@@ -10,6 +10,7 @@ Target Category such as geological target or driller target
 * Schema status: PUBLISHED
 * Governance Authorities: osdu
 * Reference value type, governance model: OPEN
+* Reference value workbook [TargetType.1.0.0.xlsx](../../ReferenceValues/Published/TargetType.1.0.0.xlsx)
 * Link to &rarr; Proposal workbook [schema-TargetType.1.0.0.xlsx](../../Proposals/reference-data/schema-TargetType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema TargetType.1.0.0.json](../../Authoring/reference-data/TargetType.1.0.0.json)
 * Link to &rarr; [Generated Schema TargetType.1.0.0.json](../../Generated/reference-data/TargetType.1.0.0.json)
@@ -132,6 +133,7 @@ Target Category such as geological target or driller target
 * Governance: OPEN
 * The table below shows all 5 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [TargetType](../../ReferenceValues/Manifests/reference-data/OPEN/TargetType.1.0.0.json).
+* Link to the reference value workbook for &rarr; [TargetType.1.0.0.xlsx](../../ReferenceValues/Published/TargetType.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--TargetType:`|Code|Name|Alias|Description|AttributionAuthority|ID|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|

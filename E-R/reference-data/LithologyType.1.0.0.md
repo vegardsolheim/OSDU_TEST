@@ -10,6 +10,7 @@ Geological description for the type of lithology
 * Schema status: PUBLISHED
 * Governance Authorities: osdu
 * Reference value type, governance model: OPEN
+* Reference value workbook [LithologyType.1.0.0.xlsx](../../ReferenceValues/Published/LithologyType.1.0.0.xlsx)
 * Link to &rarr; Proposal workbook [schema-LithologyType.1.0.0.xlsx](../../Proposals/reference-data/schema-LithologyType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema LithologyType.1.0.0.json](../../Authoring/reference-data/LithologyType.1.0.0.json)
 * Link to &rarr; [Generated Schema LithologyType.1.0.0.json](../../Generated/reference-data/LithologyType.1.0.0.json)
@@ -132,6 +133,7 @@ Geological description for the type of lithology
 * Governance: OPEN
 * The table below **is truncated** and shows only 100 of total 185 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [LithologyType](../../ReferenceValues/Manifests/reference-data/OPEN/LithologyType.1.0.0.json).
+* Link to the reference value workbook for &rarr; [LithologyType.1.0.0.xlsx](../../ReferenceValues/Published/LithologyType.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--LithologyType:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|Comment|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

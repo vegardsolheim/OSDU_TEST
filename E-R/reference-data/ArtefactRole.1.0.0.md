@@ -10,6 +10,7 @@ A representation of some or all of an original product adapted to a purpose.
 * Schema status: PUBLISHED
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
+* Reference value workbook [ArtefactRole.1.0.0.xlsx](../../ReferenceValues/Published/ArtefactRole.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema ArtefactRole.1.0.0.json](../../Authoring/reference-data/ArtefactRole.1.0.0.json)
 * Link to &rarr; [Generated Schema ArtefactRole.1.0.0.json](../../Generated/reference-data/ArtefactRole.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource ArtefactRole.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/ArtefactRole.1.0.0.json)
@@ -122,6 +123,7 @@ A representation of some or all of an original product adapted to a purpose.
 * Governance: LOCAL
 * The table below shows all 16 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [ArtefactRole](../../ReferenceValues/Manifests/reference-data/LOCAL/ArtefactRole.1.0.0.json).
+* Link to the reference value workbook for &rarr; [ArtefactRole.1.0.0.xlsx](../../ReferenceValues/Published/ArtefactRole.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--ArtefactRole:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|NameAlias|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|

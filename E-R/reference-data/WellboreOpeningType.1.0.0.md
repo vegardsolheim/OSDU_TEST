@@ -10,6 +10,7 @@ The type of Opening constructed along a Wellbore depth interval to enable flow b
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
+* Reference value workbook [WellboreOpeningType.1.0.0.xlsx](../../ReferenceValues/Published/WellboreOpeningType.1.0.0.xlsx)
 * Link to &rarr; Proposal workbook [schema-WellboreOpeningType.1.0.0.xlsx](../../Proposals/reference-data/schema-WellboreOpeningType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema WellboreOpeningType.1.0.0.json](../../Authoring/reference-data/WellboreOpeningType.1.0.0.json)
 * Link to &rarr; [Generated Schema WellboreOpeningType.1.0.0.json](../../Generated/reference-data/WellboreOpeningType.1.0.0.json)
@@ -132,6 +133,7 @@ The type of Opening constructed along a Wellbore depth interval to enable flow b
 * Governance: OPEN
 * The table below shows all 6 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [WellboreOpeningType](../../ReferenceValues/Manifests/reference-data/OPEN/WellboreOpeningType.1.0.0.json).
+* Link to the reference value workbook for &rarr; [WellboreOpeningType.1.0.0.xlsx](../../ReferenceValues/Published/WellboreOpeningType.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--WellboreOpeningType:`|Code|Name|Alias|Description|ID|AttributionAuthority|Source|CommitDate|NameAlias|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

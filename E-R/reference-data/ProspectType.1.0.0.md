@@ -10,6 +10,7 @@ A kind of potential trap that must be evaluated by drilling to determine whether
 * Schema status: PUBLISHED
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
+* Reference value workbook [ProspectType.1.0.0.xlsx](../../ReferenceValues/Published/ProspectType.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema ProspectType.1.0.0.json](../../Authoring/reference-data/ProspectType.1.0.0.json)
 * Link to &rarr; [Generated Schema ProspectType.1.0.0.json](../../Generated/reference-data/ProspectType.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource ProspectType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/ProspectType.1.0.0.json)
@@ -122,6 +123,7 @@ A kind of potential trap that must be evaluated by drilling to determine whether
 * Governance: LOCAL
 * The table below shows all 23 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [ProspectType](../../ReferenceValues/Manifests/reference-data/LOCAL/ProspectType.1.0.0.json).
+* Link to the reference value workbook for &rarr; [ProspectType.1.0.0.xlsx](../../ReferenceValues/Published/ProspectType.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--ProspectType:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|Source|CommitDate|AttributionPublication|InactiveIndicator|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
