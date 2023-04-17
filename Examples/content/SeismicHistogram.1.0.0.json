@@ -1,6 +1,11 @@
 {
   "SchemaKind": "osd:wks:content--SeismicHistogram:1.0.0",
   "Name": "ST0202R08_PS_PSDM_RAW_PP_TIME.MIG_RAW.POST_Stack.3D.JS-017534",
+  "Description": "Example histogram for time-migrated trace data.",
+  "ExtensionProperties": {
+    "Kind": "abc:xyz:CustomKind:0.0.0",
+    "Custom": "Value"
+  },
   "SeismicRecordID": "namespace:work-product-component--SeismicTraceData:ST0202R08-time-volume:",
   "RangeAmplitudeMin": -32076.25,
   "RangeAmplitudeMean": 0.000205,

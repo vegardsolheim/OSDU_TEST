@@ -15,6 +15,7 @@
   "osdu:wks:AbstractCompressionInfo:1.0.0": "PUBLISHED",
   "osdu:wks:AbstractContact:1.0.0": "PUBLISHED",
   "osdu:wks:AbstractContact:1.1.0": "PUBLISHED",
+  "osdu:wks:AbstractContent:1.0.0": "PUBLISHED",
   "osdu:wks:AbstractCoordinates:1.0.0": "PUBLISHED",
   "osdu:wks:AbstractDataset:1.0.0": "PUBLISHED",
   "osdu:wks:AbstractFacet:1.0.0": "PUBLISHED",
