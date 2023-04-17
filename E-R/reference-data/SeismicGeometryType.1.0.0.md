@@ -135,6 +135,7 @@ Standard values for the general geometrical layout of the seismic acquisition su
 * Governance: OPEN
 * The table below shows all 8 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [SeismicGeometryType](../../ReferenceValues/Manifests/reference-data/OPEN/SeismicGeometryType.1.0.1.json).
+* Link to the reference value workbook for &rarr; [SeismicGeometryType.1.0.1.xlsx](../../ReferenceValues/Published/SeismicGeometryType.1.0.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--SeismicGeometryType:`|Code|Name|Alias|Description|Source|CommitDate|InactiveIndicator|ParentID|AttributionAuthority|AttributionPublication|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

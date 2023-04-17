@@ -10,6 +10,7 @@ The geological type of fault that creates a seismic reflection.
 * Schema status: PUBLISHED
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
+* Reference value workbook [SeismicFaultType.1.0.1.xlsx](../../ReferenceValues/Published/SeismicFaultType.1.0.1.xlsx)
 * **Migration Guide (M17)** [`osdu:wks:reference-data--SeismicFaultType:1.0.0` &rarr; `osdu:wks:reference-data--SeismicFaultType:1.0.1`](../../Guides/MigrationGuides/M17/SeismicFaultType.1.0.0.md)
 * Link to &rarr; [Authoring Schema SeismicFaultType.1.0.1.json](../../Authoring/reference-data/SeismicFaultType.1.0.1.json)
 * Link to &rarr; [Generated Schema SeismicFaultType.1.0.1.json](../../Generated/reference-data/SeismicFaultType.1.0.1.json)
@@ -123,6 +124,7 @@ The geological type of fault that creates a seismic reflection.
 * Governance: OPEN
 * The table below shows all 6 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [SeismicFaultType](../../ReferenceValues/Manifests/reference-data/OPEN/SeismicFaultType.1.0.1.json).
+* Link to the reference value workbook for &rarr; [SeismicFaultType.1.0.1.xlsx](../../ReferenceValues/Published/SeismicFaultType.1.0.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--SeismicFaultType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|InactiveIndicator|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|

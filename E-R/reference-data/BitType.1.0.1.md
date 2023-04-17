@@ -10,6 +10,7 @@ The general type of drilling bit used to create a wellbore interval.
 * Schema status: PUBLISHED
 * Governance Authorities: PPDM
 * Reference value type, governance model: FIXED
+* Reference value workbook [BitType.1.0.1.xlsx](../../ReferenceValues/Published/BitType.1.0.1.xlsx)
 * **Migration Guide (M15)** [`osdu:wks:reference-data--BitType:1.0.1`](../../Guides/MigrationGuides/M15/BitType.1.0.1.md)
 * **Migration Guide (M13)** [`osdu:wks:reference-data--BitType:1.0.0` &rarr; `osdu:wks:reference-data--BitType:1.0.1`](../../Guides/MigrationGuides/M13/BitType.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-BitType.1.0.1.xlsx](../../Proposals/reference-data/schema-BitType.1.0.1.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
@@ -134,6 +135,7 @@ The general type of drilling bit used to create a wellbore interval.
 * Governance: FIXED
 * The table below shows all 19 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [BitType](../../ReferenceValues/Manifests/reference-data/FIXED/BitType.1.0.1.json).
+* Link to the reference value workbook for &rarr; [BitType.1.0.1.xlsx](../../ReferenceValues/Published/BitType.1.0.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--BitType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|AttributionPublication|NameAlias|InactiveIndicator|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

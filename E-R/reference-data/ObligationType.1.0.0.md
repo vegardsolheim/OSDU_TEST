@@ -10,6 +10,7 @@ An article or clause [OSDU calls this Obligation Type] that introduces a conditi
 * Schema status: PUBLISHED
 * Governance Authorities: PPDM
 * Reference value type, governance model: LOCAL
+* Reference value workbook [ObligationType.1.0.0.xlsx](../../ReferenceValues/Published/ObligationType.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema ObligationType.1.0.0.json](../../Authoring/reference-data/ObligationType.1.0.0.json)
 * Link to &rarr; [Generated Schema ObligationType.1.0.0.json](../../Generated/reference-data/ObligationType.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource ObligationType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/ObligationType.1.0.0.json)
@@ -122,6 +123,7 @@ An article or clause [OSDU calls this Obligation Type] that introduces a conditi
 * Governance: LOCAL
 * The table below shows all 20 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [ObligationType](../../ReferenceValues/Manifests/reference-data/LOCAL/ObligationType.1.0.0.json).
+* Link to the reference value workbook for &rarr; [ObligationType.1.0.0.xlsx](../../ReferenceValues/Published/ObligationType.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--ObligationType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|AttributionPublication|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|

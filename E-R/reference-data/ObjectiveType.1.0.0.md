@@ -10,6 +10,7 @@ Purpose or intended use of a work product component, such as Stacking, Depth Mig
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
+* Reference value workbook [ObjectiveType.1.0.0.xlsx](../../ReferenceValues/Published/ObjectiveType.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema ObjectiveType.1.0.0.json](../../Authoring/reference-data/ObjectiveType.1.0.0.json)
 * Link to &rarr; [Generated Schema ObjectiveType.1.0.0.json](../../Generated/reference-data/ObjectiveType.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource ObjectiveType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/ObjectiveType.1.0.0.json)
@@ -122,6 +123,7 @@ Purpose or intended use of a work product component, such as Stacking, Depth Mig
 * Governance: OPEN
 * The table below shows all 4 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [ObjectiveType](../../ReferenceValues/Manifests/reference-data/OPEN/ObjectiveType.1.0.0.json).
+* Link to the reference value workbook for &rarr; [ObjectiveType.1.0.0.xlsx](../../ReferenceValues/Published/ObjectiveType.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--ObjectiveType:`|Code|Name|Alias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|

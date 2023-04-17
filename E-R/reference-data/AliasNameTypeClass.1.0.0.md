@@ -10,6 +10,7 @@ Used to describe the type of alias name types. AliasNameTypeClass is intended to
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
+* Reference value workbook [AliasNameTypeClass.1.0.0.xlsx](../../ReferenceValues/Published/AliasNameTypeClass.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema AliasNameTypeClass.1.0.0.json](../../Authoring/reference-data/AliasNameTypeClass.1.0.0.json)
 * Link to &rarr; [Generated Schema AliasNameTypeClass.1.0.0.json](../../Generated/reference-data/AliasNameTypeClass.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource AliasNameTypeClass.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/AliasNameTypeClass.1.0.0.json)
@@ -122,6 +123,7 @@ Used to describe the type of alias name types. AliasNameTypeClass is intended to
 * Governance: OPEN
 * The table below shows all 5 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [AliasNameTypeClass](../../ReferenceValues/Manifests/reference-data/OPEN/AliasNameTypeClass.1.0.0.json).
+* Link to the reference value workbook for &rarr; [AliasNameTypeClass.1.0.0.xlsx](../../ReferenceValues/Published/AliasNameTypeClass.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--AliasNameTypeClass:`|Code|Name|Alias|Description|ID|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|

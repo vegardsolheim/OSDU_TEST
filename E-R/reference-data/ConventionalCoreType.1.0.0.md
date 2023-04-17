@@ -135,6 +135,7 @@ A reference value type for Conventional Cores.
 * Governance: FIXED
 * The table below shows all 9 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [ConventionalCoreType](../../ReferenceValues/Manifests/reference-data/FIXED/ConventionalCoreType.1.0.1.json).
+* Link to the reference value workbook for &rarr; [ConventionalCoreType.1.0.1.xlsx](../../ReferenceValues/Published/ConventionalCoreType.1.0.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--ConventionalCoreType:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|AttributionPublication|Source|CommitDate|InactiveIndicator|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

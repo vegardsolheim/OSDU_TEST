@@ -10,6 +10,7 @@ Consequence category of the risk for possible effects on Asset, Business & Reput
 * Schema status: PUBLISHED
 * Governance Authorities: osdu
 * Reference value type, governance model: OPEN
+* Reference value workbook [RiskConsequenceCategory.1.0.0.xlsx](../../ReferenceValues/Published/RiskConsequenceCategory.1.0.0.xlsx)
 * Link to &rarr; Proposal workbook [schema-RiskConsequenceCategory.1.0.0.xlsx](../../Proposals/reference-data/schema-RiskConsequenceCategory.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema RiskConsequenceCategory.1.0.0.json](../../Authoring/reference-data/RiskConsequenceCategory.1.0.0.json)
 * Link to &rarr; [Generated Schema RiskConsequenceCategory.1.0.0.json](../../Generated/reference-data/RiskConsequenceCategory.1.0.0.json)
@@ -132,6 +133,7 @@ Consequence category of the risk for possible effects on Asset, Business & Reput
 * Governance: OPEN
 * The table below shows all 5 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [RiskConsequenceCategory](../../ReferenceValues/Manifests/reference-data/OPEN/RiskConsequenceCategory.1.0.0.json).
+* Link to the reference value workbook for &rarr; [RiskConsequenceCategory.1.0.0.xlsx](../../ReferenceValues/Published/RiskConsequenceCategory.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--RiskConsequenceCategory:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|

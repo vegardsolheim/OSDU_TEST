@@ -135,6 +135,7 @@ Type of drilling or completions fluid
 * Governance: OPEN
 * The table below shows all 27 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [FluidType](../../ReferenceValues/Manifests/reference-data/OPEN/FluidType.1.0.1.json).
+* Link to the reference value workbook for &rarr; [FluidType.1.0.1.xlsx](../../ReferenceValues/Published/FluidType.1.0.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--FluidType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|

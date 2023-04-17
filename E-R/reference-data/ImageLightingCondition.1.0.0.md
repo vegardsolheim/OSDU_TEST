@@ -135,6 +135,7 @@ The type of lighting conditions captured in the image.
 * Governance: OPEN
 * The table below shows all 4 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [ImageLightingCondition](../../ReferenceValues/Manifests/reference-data/OPEN/ImageLightingCondition.1.0.1.json).
+* Link to the reference value workbook for &rarr; [ImageLightingCondition.1.0.1.xlsx](../../ReferenceValues/Published/ImageLightingCondition.1.0.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--ImageLightingCondition:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|AttributionPublication|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|

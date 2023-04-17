@@ -10,6 +10,7 @@ The Perforating Gun Category used in a perforation interval.
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
+* Reference value workbook [PerforationGunCarrierCategory.1.0.0.xlsx](../../ReferenceValues/Published/PerforationGunCarrierCategory.1.0.0.xlsx)
 * Link to &rarr; Proposal workbook [schema-PerforationGunCarrierCategory.1.0.0.xlsx](../../Proposals/reference-data/schema-PerforationGunCarrierCategory.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema PerforationGunCarrierCategory.1.0.0.json](../../Authoring/reference-data/PerforationGunCarrierCategory.1.0.0.json)
 * Link to &rarr; [Generated Schema PerforationGunCarrierCategory.1.0.0.json](../../Generated/reference-data/PerforationGunCarrierCategory.1.0.0.json)
@@ -132,6 +133,7 @@ The Perforating Gun Category used in a perforation interval.
 * Governance: FIXED
 * The table below shows all 3 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [PerforationGunCarrierCategory](../../ReferenceValues/Manifests/reference-data/FIXED/PerforationGunCarrierCategory.1.0.0.json).
+* Link to the reference value workbook for &rarr; [PerforationGunCarrierCategory.1.0.0.xlsx](../../ReferenceValues/Published/PerforationGunCarrierCategory.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--PerforationGunCarrierCategory:`|Code|Name|Alias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|

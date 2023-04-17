@@ -10,6 +10,7 @@ Liquid pill pumped to optimise perforation job, e.g., debris prevention.
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: LOCAL
+* Reference value workbook [PerforationPillType.1.0.0.xlsx](../../ReferenceValues/Published/PerforationPillType.1.0.0.xlsx)
 * Link to &rarr; Proposal workbook [schema-PerforationPillType.1.0.0.xlsx](../../Proposals/reference-data/schema-PerforationPillType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema PerforationPillType.1.0.0.json](../../Authoring/reference-data/PerforationPillType.1.0.0.json)
 * Link to &rarr; [Generated Schema PerforationPillType.1.0.0.json](../../Generated/reference-data/PerforationPillType.1.0.0.json)
@@ -132,6 +133,7 @@ Liquid pill pumped to optimise perforation job, e.g., debris prevention.
 * Governance: LOCAL
 * The table below shows all 3 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [PerforationPillType](../../ReferenceValues/Manifests/reference-data/LOCAL/PerforationPillType.1.0.0.json).
+* Link to the reference value workbook for &rarr; [PerforationPillType.1.0.0.xlsx](../../ReferenceValues/Published/PerforationPillType.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--PerforationPillType:`|Code|Name|Alias|Description|NameAlias|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|

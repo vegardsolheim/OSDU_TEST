@@ -10,6 +10,7 @@ A horizontal plane of reference for well depth and elevation measurements.
 * Schema status: PUBLISHED
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
+* Reference value workbook [VerticalMeasurementType.1.0.2.xlsx](../../ReferenceValues/Published/VerticalMeasurementType.1.0.2.xlsx)
 * **Migration Guide (M14)** [`osdu:wks:reference-data--VerticalMeasurementType:1.0.1` &rarr; `osdu:wks:reference-data--VerticalMeasurementType:1.0.2`](../../Guides/MigrationGuides/M14/VerticalMeasurementType.1.0.1.md)
 * Link to &rarr; [Authoring Schema VerticalMeasurementType.1.0.2.json](../../Authoring/reference-data/VerticalMeasurementType.1.0.2.json)
 * Link to &rarr; [Generated Schema VerticalMeasurementType.1.0.2.json](../../Generated/reference-data/VerticalMeasurementType.1.0.2.json)
@@ -124,6 +125,7 @@ A horizontal plane of reference for well depth and elevation measurements.
 * Governance: OPEN
 * The table below shows all 55 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [VerticalMeasurementType](../../ReferenceValues/Manifests/reference-data/OPEN/VerticalMeasurementType.1.0.2.json).
+* Link to the reference value workbook for &rarr; [VerticalMeasurementType.1.0.2.xlsx](../../ReferenceValues/Published/VerticalMeasurementType.1.0.2.xlsx).
 
 |`id` with prefix `namespace:reference-data--VerticalMeasurementType:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|Source|CommitDate|InactiveIndicator|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

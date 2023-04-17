@@ -10,6 +10,7 @@ An enumeration of the face of a cell in an IJK grid.
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
+* Reference value workbook [IjkCellFace.1.0.0.xlsx](../../ReferenceValues/Published/IjkCellFace.1.0.0.xlsx)
 * Link to &rarr; Proposal workbook [schema-IjkCellFace.1.0.0.xlsx](../../Proposals/reference-data/schema-IjkCellFace.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema IjkCellFace.1.0.0.json](../../Authoring/reference-data/IjkCellFace.1.0.0.json)
 * Link to &rarr; [Generated Schema IjkCellFace.1.0.0.json](../../Generated/reference-data/IjkCellFace.1.0.0.json)
@@ -132,6 +133,7 @@ An enumeration of the face of a cell in an IJK grid.
 * Governance: FIXED
 * The table below shows all 6 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [IjkCellFace](../../ReferenceValues/Manifests/reference-data/FIXED/IjkCellFace.1.0.0.json).
+* Link to the reference value workbook for &rarr; [IjkCellFace.1.0.0.xlsx](../../ReferenceValues/Published/IjkCellFace.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--IjkCellFace:`|Code|Name|Alias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|

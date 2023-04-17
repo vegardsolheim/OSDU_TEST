@@ -10,6 +10,7 @@ Used to describe the log curve business values.
 * Schema status: PUBLISHED
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
+* Reference value workbook [LogCurveBusinessValue.1.0.0.xlsx](../../ReferenceValues/Published/LogCurveBusinessValue.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema LogCurveBusinessValue.1.0.0.json](../../Authoring/reference-data/LogCurveBusinessValue.1.0.0.json)
 * Link to &rarr; [Generated Schema LogCurveBusinessValue.1.0.0.json](../../Generated/reference-data/LogCurveBusinessValue.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource LogCurveBusinessValue.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/LogCurveBusinessValue.1.0.0.json)
@@ -122,6 +123,7 @@ Used to describe the log curve business values.
 * Governance: LOCAL
 * The table below shows all 4 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [LogCurveBusinessValue](../../ReferenceValues/Manifests/reference-data/LOCAL/LogCurveBusinessValue.1.0.0.json).
+* Link to the reference value workbook for &rarr; [LogCurveBusinessValue.1.0.0.xlsx](../../ReferenceValues/Published/LogCurveBusinessValue.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--LogCurveBusinessValue:`|Code|Name|Alias|Description|AttributionAuthority|AttributionPublication|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|

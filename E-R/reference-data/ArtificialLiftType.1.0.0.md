@@ -10,6 +10,7 @@ Used to reflect the type of Artificial Lift the data went out - 'Surface Pump', 
 * Schema status: PUBLISHED
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
+* Reference value workbook [ArtificialLiftType.1.0.0.xlsx](../../ReferenceValues/Published/ArtificialLiftType.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema ArtificialLiftType.1.0.0.json](../../Authoring/reference-data/ArtificialLiftType.1.0.0.json)
 * Link to &rarr; [Generated Schema ArtificialLiftType.1.0.0.json](../../Generated/reference-data/ArtificialLiftType.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource ArtificialLiftType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/ArtificialLiftType.1.0.0.json)
@@ -122,6 +123,7 @@ Used to reflect the type of Artificial Lift the data went out - 'Surface Pump', 
 * Governance: LOCAL
 * The table below shows all 6 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [ArtificialLiftType](../../ReferenceValues/Manifests/reference-data/LOCAL/ArtificialLiftType.1.0.0.json).
+* Link to the reference value workbook for &rarr; [ArtificialLiftType.1.0.0.xlsx](../../ReferenceValues/Published/ArtificialLiftType.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--ArtificialLiftType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|NameAlias|Comment|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

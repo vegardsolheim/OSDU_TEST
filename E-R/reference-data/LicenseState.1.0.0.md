@@ -10,6 +10,7 @@ The record's license state. Typical values are: "Proprietary", "Licensed", "Unli
 * Schema status: PUBLISHED
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
+* Reference value workbook [LicenseState.1.0.0.xlsx](../../ReferenceValues/Published/LicenseState.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema LicenseState.1.0.0.json](../../Authoring/reference-data/LicenseState.1.0.0.json)
 * Link to &rarr; [Generated Schema LicenseState.1.0.0.json](../../Generated/reference-data/LicenseState.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource LicenseState.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/LicenseState.1.0.0.json)
@@ -122,6 +123,7 @@ The record's license state. Typical values are: "Proprietary", "Licensed", "Unli
 * Governance: LOCAL
 * The table below shows all 4 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [LicenseState](../../ReferenceValues/Manifests/reference-data/LOCAL/LicenseState.1.0.0.json).
+* Link to the reference value workbook for &rarr; [LicenseState.1.0.0.xlsx](../../ReferenceValues/Published/LicenseState.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--LicenseState:`|Code|Name|Alias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|

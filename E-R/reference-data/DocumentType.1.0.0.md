@@ -10,6 +10,7 @@ A piece of printed or electronic material containing communication or evidence t
 * Schema status: PUBLISHED
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
+* Reference value workbook [DocumentType.1.0.0.xlsx](../../ReferenceValues/Published/DocumentType.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema DocumentType.1.0.0.json](../../Authoring/reference-data/DocumentType.1.0.0.json)
 * Link to &rarr; [Generated Schema DocumentType.1.0.0.json](../../Generated/reference-data/DocumentType.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource DocumentType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/DocumentType.1.0.0.json)
@@ -122,6 +123,7 @@ A piece of printed or electronic material containing communication or evidence t
 * Governance: LOCAL
 * The table below shows all 27 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [DocumentType](../../ReferenceValues/Manifests/reference-data/LOCAL/DocumentType.1.0.0.json).
+* Link to the reference value workbook for &rarr; [DocumentType.1.0.0.xlsx](../../ReferenceValues/Published/DocumentType.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--DocumentType:`|Code|Name|Alias|Description|AttributionAuthority|AttributionPublication|Source|CommitDate|NameAlias|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

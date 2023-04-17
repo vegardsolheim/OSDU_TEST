@@ -10,6 +10,7 @@ The status of the Bottom Hole Assembly. Proposed reference values: final, progre
 * Schema status: PUBLISHED
 * Governance Authorities: osdu
 * Reference value type, governance model: OPEN
+* Reference value workbook [BhaStatus.1.0.0.xlsx](../../ReferenceValues/Published/BhaStatus.1.0.0.xlsx)
 * Link to &rarr; Proposal workbook [schema-BhaStatus.1.0.0.xlsx](../../Proposals/reference-data/schema-BhaStatus.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema BhaStatus.1.0.0.json](../../Authoring/reference-data/BhaStatus.1.0.0.json)
 * Link to &rarr; [Generated Schema BhaStatus.1.0.0.json](../../Generated/reference-data/BhaStatus.1.0.0.json)
@@ -132,6 +133,7 @@ The status of the Bottom Hole Assembly. Proposed reference values: final, progre
 * Governance: OPEN
 * The table below shows all 2 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [BhaStatus](../../ReferenceValues/Manifests/reference-data/OPEN/BhaStatus.1.0.0.json).
+* Link to the reference value workbook for &rarr; [BhaStatus.1.0.0.xlsx](../../ReferenceValues/Published/BhaStatus.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--BhaStatus:`|Code|Name|Alias|Description|AttributionAuthority|ID|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|

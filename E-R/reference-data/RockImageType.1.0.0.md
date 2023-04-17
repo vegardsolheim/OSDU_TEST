@@ -10,6 +10,7 @@ The type of image taken of a rock sample. For example a photograph or CT image
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
+* Reference value workbook [RockImageType.1.0.0.xlsx](../../ReferenceValues/Published/RockImageType.1.0.0.xlsx)
 * Link to &rarr; Proposal workbook [schema-RockImageType.1.0.0.xlsx](../../Proposals/reference-data/schema-RockImageType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema RockImageType.1.0.0.json](../../Authoring/reference-data/RockImageType.1.0.0.json)
 * Link to &rarr; [Generated Schema RockImageType.1.0.0.json](../../Generated/reference-data/RockImageType.1.0.0.json)
@@ -132,6 +133,7 @@ The type of image taken of a rock sample. For example a photograph or CT image
 * Governance: OPEN
 * The table below shows all 8 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [RockImageType](../../ReferenceValues/Manifests/reference-data/OPEN/RockImageType.1.0.0.json).
+* Link to the reference value workbook for &rarr; [RockImageType.1.0.0.xlsx](../../ReferenceValues/Published/RockImageType.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--RockImageType:`|Code|Name|Alias|Description|NameAlias|ID|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
