@@ -10,6 +10,7 @@ BHA trip reason such as Change Bottomhole Assembly, Downhole Motor Failure, Dril
 * Schema status: PUBLISHED
 * Governance Authorities: osdu
 * Reference value type, governance model: OPEN
+* Reference value workbook [ReasonTripType.1.0.0.xlsx](../../ReferenceValues/Published/ReasonTripType.1.0.0.xlsx)
 * Link to &rarr; Proposal workbook [schema-ReasonTripType.1.0.0.xlsx](../../Proposals/reference-data/schema-ReasonTripType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema ReasonTripType.1.0.0.json](../../Authoring/reference-data/ReasonTripType.1.0.0.json)
 * Link to &rarr; [Generated Schema ReasonTripType.1.0.0.json](../../Generated/reference-data/ReasonTripType.1.0.0.json)
@@ -132,6 +133,7 @@ BHA trip reason such as Change Bottomhole Assembly, Downhole Motor Failure, Dril
 * Governance: OPEN
 * The table below shows all 20 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [ReasonTripType](../../ReferenceValues/Manifests/reference-data/OPEN/ReasonTripType.1.0.0.json).
+* Link to the reference value workbook for &rarr; [ReasonTripType.1.0.0.xlsx](../../ReferenceValues/Published/ReasonTripType.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--ReasonTripType:`|Code|Name|Alias|Description|AttributionAuthority|ID|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|

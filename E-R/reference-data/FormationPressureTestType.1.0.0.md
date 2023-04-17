@@ -10,6 +10,7 @@ FIT, LOT, XLOT etc. Proposed reference values: Formation Integrity Test, Leak Of
 * Schema status: PUBLISHED
 * Governance Authorities: osdu
 * Reference value type, governance model: OPEN
+* Reference value workbook [FormationPressureTestType.1.0.0.xlsx](../../ReferenceValues/Published/FormationPressureTestType.1.0.0.xlsx)
 * Link to &rarr; Proposal workbook [schema-FormationPressureTestType.1.0.0.xlsx](../../Proposals/reference-data/schema-FormationPressureTestType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema FormationPressureTestType.1.0.0.json](../../Authoring/reference-data/FormationPressureTestType.1.0.0.json)
 * Link to &rarr; [Generated Schema FormationPressureTestType.1.0.0.json](../../Generated/reference-data/FormationPressureTestType.1.0.0.json)
@@ -132,6 +133,7 @@ FIT, LOT, XLOT etc. Proposed reference values: Formation Integrity Test, Leak Of
 * Governance: OPEN
 * The table below shows all 8 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [FormationPressureTestType](../../ReferenceValues/Manifests/reference-data/OPEN/FormationPressureTestType.1.0.0.json).
+* Link to the reference value workbook for &rarr; [FormationPressureTestType.1.0.0.xlsx](../../ReferenceValues/Published/FormationPressureTestType.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--FormationPressureTestType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|

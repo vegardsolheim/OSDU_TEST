@@ -237,6 +237,7 @@ Used to describe any kind of coordinate reference system. The type is identified
 * Governance: LOCAL
 * The table below **is truncated** and shows only 100 of total 2539 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [CoordinateReferenceSystem](../../ReferenceValues/Manifests/reference-data/LOCAL/CoordinateReferenceSystem.1.1.0.json).
+* Link to the reference value workbook for &rarr; [CoordinateReferenceSystem.1.1.0.xlsx](../../ReferenceValues/Published/CoordinateReferenceSystem.1.1.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--CoordinateReferenceSystem:`|Code|Name|Alias|Description|CoordinateReferenceSystemType|Kind|PreferredUsage|
 |-----|-----|-----|-----|-----|-----|-----|-----|

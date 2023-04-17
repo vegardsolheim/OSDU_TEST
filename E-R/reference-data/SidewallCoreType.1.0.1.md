@@ -10,6 +10,7 @@ A type of sidewall core based on the method of collection.
 * Schema status: PUBLISHED
 * Governance Authorities: PPDM
 * Reference value type, governance model: FIXED
+* Reference value workbook [SidewallCoreType.1.0.1.xlsx](../../ReferenceValues/Published/SidewallCoreType.1.0.1.xlsx)
 * **Migration Guide (M17)** [`osdu:wks:reference-data--SidewallCoreType:1.0.0` &rarr; `osdu:wks:reference-data--SidewallCoreType:1.0.1`](../../Guides/MigrationGuides/M17/SidewallCoreType.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-SidewallCoreType.1.0.1.xlsx](../../Proposals/reference-data/schema-SidewallCoreType.1.0.1.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema SidewallCoreType.1.0.1.json](../../Authoring/reference-data/SidewallCoreType.1.0.1.json)
@@ -133,6 +134,7 @@ A type of sidewall core based on the method of collection.
 * Governance: FIXED
 * The table below shows all 5 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [SidewallCoreType](../../ReferenceValues/Manifests/reference-data/FIXED/SidewallCoreType.1.0.1.json).
+* Link to the reference value workbook for &rarr; [SidewallCoreType.1.0.1.xlsx](../../ReferenceValues/Published/SidewallCoreType.1.0.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--SidewallCoreType:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|Source|CommitDate|InactiveIndicator|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

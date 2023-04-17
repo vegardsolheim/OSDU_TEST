@@ -10,6 +10,7 @@ The primary business application of the InSAR data set
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: LOCAL
+* Reference value workbook [InSARApplication.1.0.0.xlsx](../../ReferenceValues/Published/InSARApplication.1.0.0.xlsx)
 * Link to &rarr; Proposal workbook [schema-InSARApplication.1.0.0.xlsx](../../Proposals/reference-data/schema-InSARApplication.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema InSARApplication.1.0.0.json](../../Authoring/reference-data/InSARApplication.1.0.0.json)
 * Link to &rarr; [Generated Schema InSARApplication.1.0.0.json](../../Generated/reference-data/InSARApplication.1.0.0.json)
@@ -132,6 +133,7 @@ The primary business application of the InSAR data set
 * Governance: LOCAL
 * The table below shows all 10 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [InSARApplication](../../ReferenceValues/Manifests/reference-data/LOCAL/InSARApplication.1.0.0.json).
+* Link to the reference value workbook for &rarr; [InSARApplication.1.0.0.xlsx](../../ReferenceValues/Published/InSARApplication.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--InSARApplication:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|

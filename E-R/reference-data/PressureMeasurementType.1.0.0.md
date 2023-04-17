@@ -10,6 +10,7 @@ The enumeration for PressureMeasurement types like Ambient or Overburden.
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
+* Reference value workbook [PressureMeasurementType.1.0.0.xlsx](../../ReferenceValues/Published/PressureMeasurementType.1.0.0.xlsx)
 * Link to &rarr; Proposal workbook [schema-PressureMeasurementType.1.0.0.xlsx](../../Proposals/reference-data/schema-PressureMeasurementType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema PressureMeasurementType.1.0.0.json](../../Authoring/reference-data/PressureMeasurementType.1.0.0.json)
 * Link to &rarr; [Generated Schema PressureMeasurementType.1.0.0.json](../../Generated/reference-data/PressureMeasurementType.1.0.0.json)
@@ -132,6 +133,7 @@ The enumeration for PressureMeasurement types like Ambient or Overburden.
 * Governance: OPEN
 * The table below shows all 2 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [PressureMeasurementType](../../ReferenceValues/Manifests/reference-data/OPEN/PressureMeasurementType.1.0.0.json).
+* Link to the reference value workbook for &rarr; [PressureMeasurementType.1.0.0.xlsx](../../ReferenceValues/Published/PressureMeasurementType.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--PressureMeasurementType:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

@@ -10,6 +10,7 @@ Used to describe the type of vertical measurement sources.
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
+* Reference value workbook [VerticalMeasurementSource.1.0.0.xlsx](../../ReferenceValues/Published/VerticalMeasurementSource.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema VerticalMeasurementSource.1.0.0.json](../../Authoring/reference-data/VerticalMeasurementSource.1.0.0.json)
 * Link to &rarr; [Generated Schema VerticalMeasurementSource.1.0.0.json](../../Generated/reference-data/VerticalMeasurementSource.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource VerticalMeasurementSource.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/VerticalMeasurementSource.1.0.0.json)
@@ -123,6 +124,7 @@ Used to describe the type of vertical measurement sources.
 * Governance: OPEN
 * The table below shows all 2 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [VerticalMeasurementSource](../../ReferenceValues/Manifests/reference-data/OPEN/VerticalMeasurementSource.1.0.0.json).
+* Link to the reference value workbook for &rarr; [VerticalMeasurementSource.1.0.0.xlsx](../../ReferenceValues/Published/VerticalMeasurementSource.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--VerticalMeasurementSource:`|Code|Name|Alias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|

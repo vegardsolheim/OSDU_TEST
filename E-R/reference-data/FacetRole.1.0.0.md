@@ -10,6 +10,7 @@ The role of a facet, e.g. maximum threshold, cumulative, surface condition, rese
 * Schema status: PUBLISHED
 * Governance Authorities: Energistics, OSDU
 * Reference value type, governance model: OPEN
+* Reference value workbook [FacetRole.1.0.0.xlsx](../../ReferenceValues/Published/FacetRole.1.0.0.xlsx)
 * Link to &rarr; Proposal workbook [schema-FacetRole.1.0.0.xlsx](../../Proposals/reference-data/schema-FacetRole.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema FacetRole.1.0.0.json](../../Authoring/reference-data/FacetRole.1.0.0.json)
 * Link to &rarr; [Generated Schema FacetRole.1.0.0.json](../../Generated/reference-data/FacetRole.1.0.0.json)
@@ -132,6 +133,7 @@ The role of a facet, e.g. maximum threshold, cumulative, surface condition, rese
 * Governance: OPEN
 * The table below shows all 34 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [FacetRole](../../ReferenceValues/Manifests/reference-data/OPEN/FacetRole.1.0.0.json).
+* Link to the reference value workbook for &rarr; [FacetRole.1.0.0.xlsx](../../ReferenceValues/Published/FacetRole.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--FacetRole:`|Code|Name|Alias|Description|AttributionAuthority|AttributionPublication|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|

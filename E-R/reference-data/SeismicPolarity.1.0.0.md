@@ -10,6 +10,7 @@ Seismic polarity describes the appearance of the seismic response to an isolated
 * Schema status: PUBLISHED
 * Governance Authorities: SEG
 * Reference value type, governance model: FIXED
+* Reference value workbook [SeismicPolarity.1.0.0.xlsx](../../ReferenceValues/Published/SeismicPolarity.1.0.0.xlsx)
 * Link to &rarr; Proposal workbook [schema-SeismicPolarity.1.0.0.xlsx](../../Proposals/reference-data/schema-SeismicPolarity.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema SeismicPolarity.1.0.0.json](../../Authoring/reference-data/SeismicPolarity.1.0.0.json)
 * Link to &rarr; [Generated Schema SeismicPolarity.1.0.0.json](../../Generated/reference-data/SeismicPolarity.1.0.0.json)
@@ -132,6 +133,7 @@ Seismic polarity describes the appearance of the seismic response to an isolated
 * Governance: FIXED
 * The table below shows all 4 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [SeismicPolarity](../../ReferenceValues/Manifests/reference-data/FIXED/SeismicPolarity.1.0.0.json).
+* Link to the reference value workbook for &rarr; [SeismicPolarity.1.0.0.xlsx](../../ReferenceValues/Published/SeismicPolarity.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--SeismicPolarity:`|Code|Name|Alias|Description|AttributionAuthority|AttributionPublication|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|

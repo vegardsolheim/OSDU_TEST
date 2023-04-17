@@ -10,6 +10,7 @@ The IADC bit dull codes
 * Schema status: PUBLISHED
 * Governance Authorities: IADC
 * Reference value type, governance model: FIXED
+* Reference value workbook [BitDullCode.1.0.0.xlsx](../../ReferenceValues/Published/BitDullCode.1.0.0.xlsx)
 * Link to &rarr; Proposal workbook [schema-BitDullCode.1.0.0.xlsx](../../Proposals/reference-data/schema-BitDullCode.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema BitDullCode.1.0.0.json](../../Authoring/reference-data/BitDullCode.1.0.0.json)
 * Link to &rarr; [Generated Schema BitDullCode.1.0.0.json](../../Generated/reference-data/BitDullCode.1.0.0.json)
@@ -132,6 +133,7 @@ The IADC bit dull codes
 * Governance: FIXED
 * The table below shows all 27 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [BitDullCode](../../ReferenceValues/Manifests/reference-data/FIXED/BitDullCode.1.0.0.json).
+* Link to the reference value workbook for &rarr; [BitDullCode.1.0.0.xlsx](../../ReferenceValues/Published/BitDullCode.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--BitDullCode:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|

@@ -10,6 +10,7 @@ ReferenceValueUpgradeLookUp provides a list of reference-data usages, associated
 * Schema status: PUBLISHED
 * Governance Authorities: osdu
 * Reference value type, governance model: LOCAL
+* Reference value workbook [ReferenceValueUpgradeLookUp.1.0.0.xlsx](../../ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx)
 * Link to &rarr; Proposal workbook [schema-ReferenceValueUpgradeLookUp.1.0.0.xlsx](../../Proposals/reference-data/schema-ReferenceValueUpgradeLookUp.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema ReferenceValueUpgradeLookUp.1.0.0.json](../../Authoring/reference-data/ReferenceValueUpgradeLookUp.1.0.0.json)
 * Link to &rarr; [Generated Schema ReferenceValueUpgradeLookUp.1.0.0.json](../../Generated/reference-data/ReferenceValueUpgradeLookUp.1.0.0.json)
@@ -147,6 +148,7 @@ ReferenceValueUpgradeLookUp provides a list of reference-data usages, associated
 * Governance: LOCAL
 * The table below shows all 21 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [ReferenceValueUpgradeLookUp](../../ReferenceValues/Manifests/reference-data/LOCAL/ReferenceValueUpgradeLookUp.1.0.0.json).
+* Link to the reference value workbook for &rarr; [ReferenceValueUpgradeLookUp.1.0.0.xlsx](../../ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--ReferenceValueUpgradeLookUp:`|Code|Name|Alias|Description|IsComplexUpgrade|UsingKinds|Source|CommitDate|LookUp|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

@@ -10,6 +10,7 @@ The technique to preserve or stabilize the core sample on removal from the core 
 * Schema status: PUBLISHED
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
+* Reference value workbook [CorePreservationType.1.0.1.xlsx](../../ReferenceValues/Published/CorePreservationType.1.0.1.xlsx)
 * **Migration Guide (M17)** [`osdu:wks:reference-data--CorePreservationType:1.0.0` &rarr; `osdu:wks:reference-data--CorePreservationType:1.0.1`](../../Guides/MigrationGuides/M17/CorePreservationType.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-CorePreservationType.1.0.1.xlsx](../../Proposals/reference-data/schema-CorePreservationType.1.0.1.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema CorePreservationType.1.0.1.json](../../Authoring/reference-data/CorePreservationType.1.0.1.json)
@@ -133,6 +134,7 @@ The technique to preserve or stabilize the core sample on removal from the core 
 * Governance: OPEN
 * The table below shows all 19 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [CorePreservationType](../../ReferenceValues/Manifests/reference-data/OPEN/CorePreservationType.1.0.1.json).
+* Link to the reference value workbook for &rarr; [CorePreservationType.1.0.1.xlsx](../../ReferenceValues/Published/CorePreservationType.1.0.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--CorePreservationType:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|Source|CommitDate|InactiveIndicator|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

@@ -10,6 +10,7 @@ Type of product produced in context of the well site.
 * Schema status: PUBLISHED
 * Governance Authorities: osdu
 * Reference value type, governance model: OPEN
+* Reference value workbook [WellSiteProductType.1.0.0.xlsx](../../ReferenceValues/Published/WellSiteProductType.1.0.0.xlsx)
 * Link to &rarr; Proposal workbook [schema-WellSiteProductType.1.0.0.xlsx](../../Proposals/reference-data/schema-WellSiteProductType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema WellSiteProductType.1.0.0.json](../../Authoring/reference-data/WellSiteProductType.1.0.0.json)
 * Link to &rarr; [Generated Schema WellSiteProductType.1.0.0.json](../../Generated/reference-data/WellSiteProductType.1.0.0.json)
@@ -132,6 +133,7 @@ Type of product produced in context of the well site.
 * Governance: OPEN
 * The table below shows all 6 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [WellSiteProductType](../../ReferenceValues/Manifests/reference-data/OPEN/WellSiteProductType.1.0.0.json).
+* Link to the reference value workbook for &rarr; [WellSiteProductType.1.0.0.xlsx](../../ReferenceValues/Published/WellSiteProductType.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--WellSiteProductType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|

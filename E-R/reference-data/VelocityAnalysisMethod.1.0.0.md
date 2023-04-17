@@ -125,6 +125,7 @@ Type of algorithm used to derive velocities such as Stacking NMO, Tomography.
 * Governance: OPEN
 * The table below shows all 9 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [VelocityAnalysisMethod](../../ReferenceValues/Manifests/reference-data/OPEN/VelocityAnalysisMethod.1.0.1.json).
+* Link to the reference value workbook for &rarr; [VelocityAnalysisMethod.1.0.1.xlsx](../../ReferenceValues/Published/VelocityAnalysisMethod.1.0.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--VelocityAnalysisMethod:`|Code|Name|Alias|Description|AttributionAuthority|AttributionPublication|Source|CommitDate|NameAlias|InactiveIndicator|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

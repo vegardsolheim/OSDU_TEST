@@ -10,6 +10,7 @@ Type of stratigraphic body for which a geologist picks a wellbore intersection d
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
+* Reference value workbook [MarkerType.1.0.1.xlsx](../../ReferenceValues/Published/MarkerType.1.0.1.xlsx)
 * **Migration Guide (M16)** [`osdu:wks:reference-data--MarkerType:1.0.0` &rarr; `osdu:wks:reference-data--MarkerType:1.0.1`](../../Guides/MigrationGuides/M16/MarkerType.1.0.0.md)
 * Link to &rarr; [Authoring Schema MarkerType.1.0.1.json](../../Authoring/reference-data/MarkerType.1.0.1.json)
 * Link to &rarr; [Generated Schema MarkerType.1.0.1.json](../../Generated/reference-data/MarkerType.1.0.1.json)
@@ -123,6 +124,7 @@ Type of stratigraphic body for which a geologist picks a wellbore intersection d
 * Governance: OPEN
 * The table below shows all 12 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [MarkerType](../../ReferenceValues/Manifests/reference-data/OPEN/MarkerType.1.0.1.json).
+* Link to the reference value workbook for &rarr; [MarkerType.1.0.1.xlsx](../../ReferenceValues/Published/MarkerType.1.0.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--MarkerType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|InactiveIndicator|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|

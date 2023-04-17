@@ -10,6 +10,7 @@ Used to describe the type of facility events.
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
+* Reference value workbook [FacilityEventType.1.0.0.xlsx](../../ReferenceValues/Published/FacilityEventType.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema FacilityEventType.1.0.0.json](../../Authoring/reference-data/FacilityEventType.1.0.0.json)
 * Link to &rarr; [Generated Schema FacilityEventType.1.0.0.json](../../Generated/reference-data/FacilityEventType.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource FacilityEventType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/FacilityEventType.1.0.0.json)
@@ -122,6 +123,7 @@ Used to describe the type of facility events.
 * Governance: OPEN
 * The table below shows all 27 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [FacilityEventType](../../ReferenceValues/Manifests/reference-data/OPEN/FacilityEventType.1.0.0.json).
+* Link to the reference value workbook for &rarr; [FacilityEventType.1.0.0.xlsx](../../ReferenceValues/Published/FacilityEventType.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--FacilityEventType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|

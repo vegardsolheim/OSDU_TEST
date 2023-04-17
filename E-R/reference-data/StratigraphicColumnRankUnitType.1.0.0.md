@@ -10,6 +10,7 @@ The reference value type defining a column position in a stratigraphic chart, wh
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
+* Reference value workbook [StratigraphicColumnRankUnitType.1.0.0.xlsx](../../ReferenceValues/Published/StratigraphicColumnRankUnitType.1.0.0.xlsx)
 * Link to &rarr; Proposal workbook [schema-StratigraphicColumnRankUnitType.1.0.0.xlsx](../../Proposals/reference-data/schema-StratigraphicColumnRankUnitType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema StratigraphicColumnRankUnitType.1.0.0.json](../../Authoring/reference-data/StratigraphicColumnRankUnitType.1.0.0.json)
 * Link to &rarr; [Generated Schema StratigraphicColumnRankUnitType.1.0.0.json](../../Generated/reference-data/StratigraphicColumnRankUnitType.1.0.0.json)
@@ -135,6 +136,7 @@ The reference value type defining a column position in a stratigraphic chart, wh
 * Governance: OPEN
 * The table below shows all 15 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [StratigraphicColumnRankUnitType](../../ReferenceValues/Manifests/reference-data/OPEN/StratigraphicColumnRankUnitType.1.0.0.json).
+* Link to the reference value workbook for &rarr; [StratigraphicColumnRankUnitType.1.0.0.xlsx](../../ReferenceValues/Published/StratigraphicColumnRankUnitType.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--StratigraphicColumnRankUnitType:`|Code|Name|Alias|Description|NameAlias|AttributionPublication|Rank|StratigraphicRoleTypeID|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

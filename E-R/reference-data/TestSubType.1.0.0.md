@@ -10,6 +10,7 @@ Well Barrier Element test sub-types for the barrier component being tested such 
 * Schema status: PUBLISHED
 * Governance Authorities: osdu
 * Reference value type, governance model: FIXED
+* Reference value workbook [TestSubType.1.0.0.xlsx](../../ReferenceValues/Published/TestSubType.1.0.0.xlsx)
 * Link to &rarr; Proposal workbook [schema-TestSubType.1.0.0.xlsx](../../Proposals/reference-data/schema-TestSubType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema TestSubType.1.0.0.json](../../Authoring/reference-data/TestSubType.1.0.0.json)
 * Link to &rarr; [Generated Schema TestSubType.1.0.0.json](../../Generated/reference-data/TestSubType.1.0.0.json)
@@ -132,6 +133,7 @@ Well Barrier Element test sub-types for the barrier component being tested such 
 * Governance: FIXED
 * The table below shows all 48 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [TestSubType](../../ReferenceValues/Manifests/reference-data/FIXED/TestSubType.1.0.0.json).
+* Link to the reference value workbook for &rarr; [TestSubType.1.0.0.xlsx](../../ReferenceValues/Published/TestSubType.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--TestSubType:`|Code|Name|Alias|Description|AttributionAuthority|ID|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|

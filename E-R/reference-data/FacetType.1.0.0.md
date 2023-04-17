@@ -10,6 +10,7 @@ Enumerations of the type of qualifier that applies to a property type to provide
 * Schema status: PUBLISHED
 * Governance Authorities: Energistics
 * Reference value type, governance model: FIXED
+* Reference value workbook [FacetType.1.0.0.xlsx](../../ReferenceValues/Published/FacetType.1.0.0.xlsx)
 * Link to &rarr; Proposal workbook [schema-FacetType.1.0.0.xlsx](../../Proposals/reference-data/schema-FacetType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema FacetType.1.0.0.json](../../Authoring/reference-data/FacetType.1.0.0.json)
 * Link to &rarr; [Generated Schema FacetType.1.0.0.json](../../Generated/reference-data/FacetType.1.0.0.json)
@@ -132,6 +133,7 @@ Enumerations of the type of qualifier that applies to a property type to provide
 * Governance: FIXED
 * The table below shows all 6 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [FacetType](../../ReferenceValues/Manifests/reference-data/FIXED/FacetType.1.0.0.json).
+* Link to the reference value workbook for &rarr; [FacetType.1.0.0.xlsx](../../ReferenceValues/Published/FacetType.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--FacetType:`|Code|Name|Alias|Description|AttributionAuthority|AttributionPublication|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|

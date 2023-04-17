@@ -10,6 +10,7 @@ Describes the boundary relation of a body with surrounding stratigraphic units: 
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
+* Reference value workbook [BoundaryRelationType.1.0.0.xlsx](../../ReferenceValues/Published/BoundaryRelationType.1.0.0.xlsx)
 * Link to &rarr; Proposal workbook [schema-BoundaryRelationType.1.0.0.xlsx](../../Proposals/reference-data/schema-BoundaryRelationType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema BoundaryRelationType.1.0.0.json](../../Authoring/reference-data/BoundaryRelationType.1.0.0.json)
 * Link to &rarr; [Generated Schema BoundaryRelationType.1.0.0.json](../../Generated/reference-data/BoundaryRelationType.1.0.0.json)
@@ -132,6 +133,7 @@ Describes the boundary relation of a body with surrounding stratigraphic units: 
 * Governance: FIXED
 * The table below shows all 2 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [BoundaryRelationType](../../ReferenceValues/Manifests/reference-data/FIXED/BoundaryRelationType.1.0.0.json).
+* Link to the reference value workbook for &rarr; [BoundaryRelationType.1.0.0.xlsx](../../ReferenceValues/Published/BoundaryRelationType.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--BoundaryRelationType:`|Code|Name|Alias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|

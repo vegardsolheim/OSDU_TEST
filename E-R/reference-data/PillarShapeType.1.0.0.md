@@ -10,6 +10,7 @@ An enumeration of the pillar shape type based on the RESQML model, i.e., vertica
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
+* Reference value workbook [PillarShapeType.1.0.0.xlsx](../../ReferenceValues/Published/PillarShapeType.1.0.0.xlsx)
 * Link to &rarr; Proposal workbook [schema-PillarShapeType.1.0.0.xlsx](../../Proposals/reference-data/schema-PillarShapeType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema PillarShapeType.1.0.0.json](../../Authoring/reference-data/PillarShapeType.1.0.0.json)
 * Link to &rarr; [Generated Schema PillarShapeType.1.0.0.json](../../Generated/reference-data/PillarShapeType.1.0.0.json)
@@ -132,6 +133,7 @@ An enumeration of the pillar shape type based on the RESQML model, i.e., vertica
 * Governance: FIXED
 * The table below shows all 3 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [PillarShapeType](../../ReferenceValues/Manifests/reference-data/FIXED/PillarShapeType.1.0.0.json).
+* Link to the reference value workbook for &rarr; [PillarShapeType.1.0.0.xlsx](../../ReferenceValues/Published/PillarShapeType.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--PillarShapeType:`|Code|Name|Alias|Description|AttributionAuthority|AttributionPublication|ID|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

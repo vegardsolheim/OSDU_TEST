@@ -10,6 +10,7 @@ These records build the catalog of OSDU JSON extensions tags, which are known to
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
+* Reference value workbook [OSDUJsonExtensions.1.0.0.xlsx](../../ReferenceValues/Published/OSDUJsonExtensions.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema OSDUJsonExtensions.1.0.0.json](../../Authoring/reference-data/OSDUJsonExtensions.1.0.0.json)
 * Link to &rarr; [Generated Schema OSDUJsonExtensions.1.0.0.json](../../Generated/reference-data/OSDUJsonExtensions.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource OSDUJsonExtensions.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/OSDUJsonExtensions.1.0.0.json)
@@ -122,6 +123,7 @@ These records build the catalog of OSDU JSON extensions tags, which are known to
 * Governance: FIXED
 * The table below shows all 19 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [OSDUJsonExtensions](../../ReferenceValues/Manifests/reference-data/FIXED/OSDUJsonExtensions.1.0.0.json).
+* Link to the reference value workbook for &rarr; [OSDUJsonExtensions.1.0.0.xlsx](../../ReferenceValues/Published/OSDUJsonExtensions.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--OSDUJsonExtensions:`|Code|Name|Alias|Description|AttributionAuthority|AttributionPublication|Source|CommitDate|NameAlias|InactiveIndicator|AttributionRevision|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
