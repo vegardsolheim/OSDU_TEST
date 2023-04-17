@@ -61,9 +61,12 @@ class DomainDescriptions(object):
     def __init__(self):
         path = os.path.join(Constants.REFERENCE_VALUES_REPO, *Constants.MANIFESTS_FOLDER,
                             Constants.REFERENCE_DATA_GROUP_TYPE, 'FIXED', 'OsduDomain.1.0.0.json')
+        root_domains = []
+        self.root_domains = []
+        if not os.path.isfile(path):
+            return  # silently give up
         records = Utility.load_json(path).get(Constants.MANIFEST_REF_DATA, [])
         domains = {}
-        root_domains = []
         for record in records:
             rid = record.get(Constants.SYS_ID)
             if data := record.get(Constants.SYS_DATA):
@@ -88,6 +91,13 @@ class DomainDescriptions(object):
         self.__loop_over_subdomains(self.root_domains, os.path.join(Constants.SCHEMA_ROOT, *Constants.ER_FOLDER), lines)
         path = os.path.join(self.ROOT_PATH)
         Utility.save_md(lines, path)
+        if self.root_domains:
+            lines = ['# OSDU Domains', '',
+                     '| Domain Name | Description | Sub Domains |',
+                     '|-------------|-------------|-------------|']
+            self.__loop_over_subdomains(self.root_domains, os.path.join(Constants.SCHEMA_ROOT, *Constants.ER_FOLDER), lines)
+            path = os.path.join(self.ROOT_PATH)
+            Utility.save_md(lines, path)
 
     @staticmethod
     def __loop_over_subdomains(domains: list[Domain], path: str, lines: list[str]):

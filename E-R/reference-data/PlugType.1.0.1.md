@@ -10,6 +10,7 @@ Purpose of Cement Plug such as wellbore abandonment, side-tracking or kick-off.
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
+* Reference value workbook [PlugType.1.0.1.xlsx](../../ReferenceValues/Published/PlugType.1.0.1.xlsx)
 * **Migration Guide (M17)** [`osdu:wks:reference-data--PlugType:1.0.0` &rarr; `osdu:wks:reference-data--PlugType:1.0.1`](../../Guides/MigrationGuides/M17/PlugType.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-PlugType.1.0.1.xlsx](../../Proposals/reference-data/schema-PlugType.1.0.1.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema PlugType.1.0.1.json](../../Authoring/reference-data/PlugType.1.0.1.json)
@@ -133,6 +134,7 @@ Purpose of Cement Plug such as wellbore abandonment, side-tracking or kick-off.
 * Governance: OPEN
 * The table below shows all 4 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [PlugType](../../ReferenceValues/Manifests/reference-data/OPEN/PlugType.1.0.1.json).
+* Link to the reference value workbook for &rarr; [PlugType.1.0.1.xlsx](../../ReferenceValues/Published/PlugType.1.0.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--PlugType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|

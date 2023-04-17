@@ -135,6 +135,7 @@ The core preservation classification type, such as Wax-sealed, Resin-coated, Cli
 * Governance: OPEN
 * The table below shows all 19 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [CorePreservationType](../../ReferenceValues/Manifests/reference-data/OPEN/CorePreservationType.1.0.1.json).
+* Link to the reference value workbook for &rarr; [CorePreservationType.1.0.1.xlsx](../../ReferenceValues/Published/CorePreservationType.1.0.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--CorePreservationType:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|Source|CommitDate|InactiveIndicator|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

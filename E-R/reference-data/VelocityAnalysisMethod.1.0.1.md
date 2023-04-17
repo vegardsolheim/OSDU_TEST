@@ -10,6 +10,7 @@ The process of selecting the optimal wave speed (velocity) to stack or migrate s
 * Schema status: PUBLISHED
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
+* Reference value workbook [VelocityAnalysisMethod.1.0.1.xlsx](../../ReferenceValues/Published/VelocityAnalysisMethod.1.0.1.xlsx)
 * **Migration Guide (M16)** [`osdu:wks:reference-data--VelocityAnalysisMethod:1.0.0` &rarr; `osdu:wks:reference-data--VelocityAnalysisMethod:1.0.1`](../../Guides/MigrationGuides/M16/VelocityAnalysisMethod.1.0.0.md)
 * Link to &rarr; [Authoring Schema VelocityAnalysisMethod.1.0.1.json](../../Authoring/reference-data/VelocityAnalysisMethod.1.0.1.json)
 * Link to &rarr; [Generated Schema VelocityAnalysisMethod.1.0.1.json](../../Generated/reference-data/VelocityAnalysisMethod.1.0.1.json)
@@ -123,6 +124,7 @@ The process of selecting the optimal wave speed (velocity) to stack or migrate s
 * Governance: OPEN
 * The table below shows all 9 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [VelocityAnalysisMethod](../../ReferenceValues/Manifests/reference-data/OPEN/VelocityAnalysisMethod.1.0.1.json).
+* Link to the reference value workbook for &rarr; [VelocityAnalysisMethod.1.0.1.xlsx](../../ReferenceValues/Published/VelocityAnalysisMethod.1.0.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--VelocityAnalysisMethod:`|Code|Name|Alias|Description|AttributionAuthority|AttributionPublication|Source|CommitDate|NameAlias|InactiveIndicator|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

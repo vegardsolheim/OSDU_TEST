@@ -9,17 +9,14 @@ Instance of a given activity
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--Activity:1.2.0`
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
+* **Superseded by** &rarr; [`osdu:wks:work-product-component--Activity:1.3.0`](Activity.1.3.0.md)
+* **Migration Guide (M18)** [`osdu:wks:work-product-component--Activity:1.2.0` &rarr; `osdu:wks:work-product-component--Activity:1.3.0`](../../Guides/MigrationGuides/M18/Activity.1.2.0.md)
 * **Migration Guide (M17)** [`osdu:wks:work-product-component--Activity:1.1.0` &rarr; `osdu:wks:work-product-component--Activity:1.2.0`](../../Guides/MigrationGuides/M17/Activity.1.1.0.md)
 * Link to &rarr; Proposal workbook [Activity.1.2.0.xlsx](../../Proposals/work-product-component/Activity.1.2.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema Activity.1.2.0.json](../../Authoring/work-product-component/Activity.1.2.0.json)
 * Link to &rarr; [Generated Schema Activity.1.2.0.json](../../Generated/work-product-component/Activity.1.2.0.json)
 * Link to &rarr; [Community Schema Registration Resource Activity.1.2.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/work-product-component/Activity.1.2.0.json)
 * Link to &rarr; [Example Record Activity.1.2.0.json](../../Examples/work-product-component/Activity.1.2.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
-* Link to worked examples in context &rarr; [Topic: Worked Examples, Activity](../../Examples/WorkedExamples/Activity/README.md)
-* Link to worked examples in context &rarr; [Topic: WorkProduct versus ActivityTemplate/Activity](../../Examples/WorkedExamples/GeoReferencedImage/work-product/README.md)
-* Link to worked examples in context &rarr; [Topic: Rock Sample Analysis, Kentish Knock South 1](../../Examples/WorkedExamples/RockSampleAnalysis/README.md)
-* Link to worked examples in context &rarr; [Topic: Seismic Manifest Loading](../../Examples/WorkedExamples/SeismicLoadingManifests/README.md)
-* Link to worked examples in context &rarr; [Topic: Seismic Well Tie](../../Examples/WorkedExamples/SeismicWellTie/README.md)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
@@ -261,6 +258,8 @@ Instance of a given activity
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractWPCActivity.1.1.0](../abstract/AbstractWPCActivity.1.1.0.md) | ParentActivityID | one | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.1.0](../abstract/AbstractWPCActivity.1.1.0.md) | PriorActivityIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [AbstractWPCActivity.1.2.0](../abstract/AbstractWPCActivity.1.2.0.md) | ParentActivityID | one | Untyped relationship |
+| Referred to by | [AbstractWPCActivity.1.2.0](../abstract/AbstractWPCActivity.1.2.0.md) | PriorActivityIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [DataQuality.1.0.0](DataQuality.1.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.1.0](DataQuality.1.1.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.2.0](DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |

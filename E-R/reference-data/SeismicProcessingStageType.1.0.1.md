@@ -10,6 +10,7 @@ A set of activities in a workflow for processing seismic data in preparation for
 * Schema status: PUBLISHED
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
+* Reference value workbook [SeismicProcessingStageType.1.0.1.xlsx](../../ReferenceValues/Published/SeismicProcessingStageType.1.0.1.xlsx)
 * **Migration Guide (M14)** [`osdu:wks:reference-data--SeismicProcessingStageType:1.0.0` &rarr; `osdu:wks:reference-data--SeismicProcessingStageType:1.0.1`](../../Guides/MigrationGuides/M14/SeismicProcessingStageType.1.0.0.md)
 * Link to &rarr; [Authoring Schema SeismicProcessingStageType.1.0.1.json](../../Authoring/reference-data/SeismicProcessingStageType.1.0.1.json)
 * Link to &rarr; [Generated Schema SeismicProcessingStageType.1.0.1.json](../../Generated/reference-data/SeismicProcessingStageType.1.0.1.json)
@@ -123,6 +124,7 @@ A set of activities in a workflow for processing seismic data in preparation for
 * Governance: OPEN
 * The table below shows all 11 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [SeismicProcessingStageType](../../ReferenceValues/Manifests/reference-data/OPEN/SeismicProcessingStageType.1.0.1.json).
+* Link to the reference value workbook for &rarr; [SeismicProcessingStageType.1.0.1.xlsx](../../ReferenceValues/Published/SeismicProcessingStageType.1.0.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--SeismicProcessingStageType:`|Code|Name|Alias|Description|AttributionAuthority|AttributionPublication|Source|CommitDate|InactiveIndicator|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

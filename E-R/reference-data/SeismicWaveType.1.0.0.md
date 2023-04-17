@@ -125,6 +125,7 @@ The observed wave mode type in this trace data set (P, Sv, etc).
 * Governance: OPEN
 * The table below shows all 11 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [SeismicWaveType](../../ReferenceValues/Manifests/reference-data/OPEN/SeismicWaveType.1.0.1.json).
+* Link to the reference value workbook for &rarr; [SeismicWaveType.1.0.1.xlsx](../../ReferenceValues/Published/SeismicWaveType.1.0.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--SeismicWaveType:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|Source|CommitDate|InactiveIndicator|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

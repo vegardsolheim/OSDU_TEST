@@ -207,6 +207,7 @@ Used to describe a coordinate operation between two geodetic CRSs. The type is i
 * Governance: LOCAL
 * The table below **is truncated** and shows only 100 of total 353 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [CoordinateTransformation](../../ReferenceValues/Manifests/reference-data/LOCAL/CoordinateTransformation.1.1.0.json).
+* Link to the reference value workbook for &rarr; [CoordinateTransformation.1.1.0.xlsx](../../ReferenceValues/Published/CoordinateTransformation.1.1.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--CoordinateTransformation:`|Code|Name|Alias|Description|CoordinateTransformationType|Kind|PreferredUsage|
 |-----|-----|-----|-----|-----|-----|-----|-----|

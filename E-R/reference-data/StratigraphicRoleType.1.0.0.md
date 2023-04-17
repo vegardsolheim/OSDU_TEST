@@ -10,6 +10,7 @@ The role or type of stratigraphy, e.g., Chronostratigraphic, Lithostratigraphic,
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
+* Reference value workbook [StratigraphicRoleType.1.0.0.xlsx](../../ReferenceValues/Published/StratigraphicRoleType.1.0.0.xlsx)
 * Link to &rarr; Proposal workbook [schema-StratigraphicRoleType.1.0.0.xlsx](../../Proposals/reference-data/schema-StratigraphicRoleType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema StratigraphicRoleType.1.0.0.json](../../Authoring/reference-data/StratigraphicRoleType.1.0.0.json)
 * Link to &rarr; [Generated Schema StratigraphicRoleType.1.0.0.json](../../Generated/reference-data/StratigraphicRoleType.1.0.0.json)
@@ -133,6 +134,7 @@ The role or type of stratigraphy, e.g., Chronostratigraphic, Lithostratigraphic,
 * Governance: FIXED
 * The table below shows all 7 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [StratigraphicRoleType](../../ReferenceValues/Manifests/reference-data/FIXED/StratigraphicRoleType.1.0.0.json).
+* Link to the reference value workbook for &rarr; [StratigraphicRoleType.1.0.0.xlsx](../../ReferenceValues/Published/StratigraphicRoleType.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--StratigraphicRoleType:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

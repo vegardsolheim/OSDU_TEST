@@ -10,6 +10,7 @@ A geologic region where an accumulation of deposited sediments has depressed or 
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
+* Reference value workbook [BasinType.1.0.0.xlsx](../../ReferenceValues/Published/BasinType.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema BasinType.1.0.0.json](../../Authoring/reference-data/BasinType.1.0.0.json)
 * Link to &rarr; [Generated Schema BasinType.1.0.0.json](../../Generated/reference-data/BasinType.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource BasinType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/BasinType.1.0.0.json)
@@ -122,6 +123,7 @@ A geologic region where an accumulation of deposited sediments has depressed or 
 * Governance: OPEN
 * The table below shows all 30 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [BasinType](../../ReferenceValues/Manifests/reference-data/OPEN/BasinType.1.0.0.json).
+* Link to the reference value workbook for &rarr; [BasinType.1.0.0.xlsx](../../ReferenceValues/Published/BasinType.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--BasinType:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|AttributionPublication|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

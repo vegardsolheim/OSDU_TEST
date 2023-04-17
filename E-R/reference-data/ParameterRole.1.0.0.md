@@ -10,6 +10,7 @@ Reference value type describing how an activity  parameter was used by an activi
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
+* Reference value workbook [ParameterRole.1.0.0.xlsx](../../ReferenceValues/Published/ParameterRole.1.0.0.xlsx)
 * Link to &rarr; Proposal workbook [schema-ParameterRole.1.0.0.xlsx](../../Proposals/reference-data/schema-ParameterRole.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema ParameterRole.1.0.0.json](../../Authoring/reference-data/ParameterRole.1.0.0.json)
 * Link to &rarr; [Generated Schema ParameterRole.1.0.0.json](../../Generated/reference-data/ParameterRole.1.0.0.json)
@@ -132,6 +133,7 @@ Reference value type describing how an activity  parameter was used by an activi
 * Governance: OPEN
 * The table below shows all 10 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [ParameterRole](../../ReferenceValues/Manifests/reference-data/OPEN/ParameterRole.1.0.0.json).
+* Link to the reference value workbook for &rarr; [ParameterRole.1.0.0.xlsx](../../ReferenceValues/Published/ParameterRole.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--ParameterRole:`|Code|Name|Alias|Description|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -155,6 +157,7 @@ Reference value type describing how an activity  parameter was used by an activi
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractActivityParameter.1.0.0](../abstract/AbstractActivityParameter.1.0.0.md) | ParameterRoleID | one |  |
+| Referred to by | [AbstractActivityParameter.1.1.0](../abstract/AbstractActivityParameter.1.1.0.md) | ParameterRoleID | one |  |
 | Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
 | Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |

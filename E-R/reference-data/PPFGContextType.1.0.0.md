@@ -10,6 +10,7 @@ Reflects the context of the PPFG acquired data (may be Pre-Drill/Post-Drill...)
 * Schema status: PUBLISHED
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
+* Reference value workbook [PPFGContextType.1.0.0.xlsx](../../ReferenceValues/Published/PPFGContextType.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema PPFGContextType.1.0.0.json](../../Authoring/reference-data/PPFGContextType.1.0.0.json)
 * Link to &rarr; [Generated Schema PPFGContextType.1.0.0.json](../../Generated/reference-data/PPFGContextType.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource PPFGContextType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/PPFGContextType.1.0.0.json)
@@ -122,6 +123,7 @@ Reflects the context of the PPFG acquired data (may be Pre-Drill/Post-Drill...)
 * Governance: LOCAL
 * The table below shows all 8 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [PPFGContextType](../../ReferenceValues/Manifests/reference-data/LOCAL/PPFGContextType.1.0.0.json).
+* Link to the reference value workbook for &rarr; [PPFGContextType.1.0.0.xlsx](../../ReferenceValues/Published/PPFGContextType.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--PPFGContextType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|

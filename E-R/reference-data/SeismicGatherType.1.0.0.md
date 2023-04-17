@@ -10,6 +10,7 @@ The type of gathers represented in seismic pre-stack datasets.
 * Schema status: PUBLISHED
 * Governance Authorities: SomeAuthority
 * Reference value type, governance model: OPEN
+* Reference value workbook [SeismicGatherType.1.0.0.xlsx](../../ReferenceValues/Published/SeismicGatherType.1.0.0.xlsx)
 * Link to &rarr; Proposal workbook [schema-SeismicGatherType.1.0.0.xlsx](../../Proposals/reference-data/schema-SeismicGatherType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema SeismicGatherType.1.0.0.json](../../Authoring/reference-data/SeismicGatherType.1.0.0.json)
 * Link to &rarr; [Generated Schema SeismicGatherType.1.0.0.json](../../Generated/reference-data/SeismicGatherType.1.0.0.json)
@@ -133,6 +134,7 @@ The type of gathers represented in seismic pre-stack datasets.
 * Governance: OPEN
 * The table below shows all 10 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [SeismicGatherType](../../ReferenceValues/Manifests/reference-data/OPEN/SeismicGatherType.1.0.0.json).
+* Link to the reference value workbook for &rarr; [SeismicGatherType.1.0.0.xlsx](../../ReferenceValues/Published/SeismicGatherType.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--SeismicGatherType:`|Code|Name|Alias|Description|ID|Source|CommitDate|NameAlias|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|

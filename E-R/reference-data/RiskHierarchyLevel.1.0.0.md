@@ -135,6 +135,7 @@ Area within organisation where risks will be most applicable, includes Well-leve
 * Governance: OPEN
 * The table below shows all 4 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [RiskHierarchyLevel](../../ReferenceValues/Manifests/reference-data/OPEN/RiskHierarchyLevel.1.0.1.json).
+* Link to the reference value workbook for &rarr; [RiskHierarchyLevel.1.0.1.xlsx](../../ReferenceValues/Published/RiskHierarchyLevel.1.0.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--RiskHierarchyLevel:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|

@@ -10,6 +10,7 @@ Seismic phase describes the phase of the seismic wavelet.  The seismic wavelet c
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
+* Reference value workbook [SeismicPhase.1.0.0.xlsx](../../ReferenceValues/Published/SeismicPhase.1.0.0.xlsx)
 * Link to &rarr; Proposal workbook [schema-SeismicPhase.1.0.0.xlsx](../../Proposals/reference-data/schema-SeismicPhase.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema SeismicPhase.1.0.0.json](../../Authoring/reference-data/SeismicPhase.1.0.0.json)
 * Link to &rarr; [Generated Schema SeismicPhase.1.0.0.json](../../Generated/reference-data/SeismicPhase.1.0.0.json)
@@ -132,6 +133,7 @@ Seismic phase describes the phase of the seismic wavelet.  The seismic wavelet c
 * Governance: FIXED
 * The table below shows all 3 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [SeismicPhase](../../ReferenceValues/Manifests/reference-data/FIXED/SeismicPhase.1.0.0.json).
+* Link to the reference value workbook for &rarr; [SeismicPhase.1.0.0.xlsx](../../ReferenceValues/Published/SeismicPhase.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--SeismicPhase:`|Code|Name|Alias|Description|AttributionAuthority|AttributionPublication|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|

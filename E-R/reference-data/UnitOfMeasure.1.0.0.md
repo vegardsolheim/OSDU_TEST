@@ -10,6 +10,7 @@ Used to describe the unit of measures.
 * Schema status: PUBLISHED
 * Governance Authorities: Energistics
 * Reference value type, governance model: OPEN
+* Reference value workbook [UnitOfMeasure.1.0.0.xlsx](../../ReferenceValues/Published/UnitOfMeasure.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema UnitOfMeasure.1.0.0.json](../../Authoring/reference-data/UnitOfMeasure.1.0.0.json)
 * Link to &rarr; [Generated Schema UnitOfMeasure.1.0.0.json](../../Generated/reference-data/UnitOfMeasure.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource UnitOfMeasure.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/UnitOfMeasure.1.0.0.json)
@@ -142,6 +143,7 @@ Used to describe the unit of measures.
 * Governance: OPEN
 * The table below **is truncated** and shows only 100 of total 1442 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [UnitOfMeasure](../../ReferenceValues/Manifests/reference-data/OPEN/UnitOfMeasure.1.0.0.json).
+* Link to the reference value workbook for &rarr; [UnitOfMeasure.1.0.0.xlsx](../../ReferenceValues/Published/UnitOfMeasure.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--UnitOfMeasure:`|Code|Name|Alias|Description|NameAlias|ID|InactiveIndicator|AttributionAuthority|AttributionPublication|AttributionRevision|CoefficientA|CoefficientB|CoefficientC|CoefficientD|IsBaseUnit|PersistableReference|UnitDimensionCode|UnitDimensionName|UnitQuantityID|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -258,6 +260,7 @@ Used to describe the unit of measures.
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractActivityParameter.1.0.0](../abstract/AbstractActivityParameter.1.0.0.md) | DataQuantityParameterUOMID | one |  |
+| Referred to by | [AbstractActivityParameter.1.1.0](../abstract/AbstractActivityParameter.1.1.0.md) | DataQuantityParameterUOMID | one |  |
 | Referred to by | [AbstractAnyCrsFeatureCollection.1.1.0](../abstract/AbstractAnyCrsFeatureCollection.1.1.0.md) | VerticalUnitID | one |  |
 | Referred to by | [AbstractFacilitySpecification.1.0.0](../abstract/AbstractFacilitySpecification.1.0.0.md) | UnitOfMeasureID | one |  |
 | Referred to by | [AbstractFacilityVerticalMeasurement.1.0.0](../abstract/AbstractFacilityVerticalMeasurement.1.0.0.md) | VerticalMeasurementUnitOfMeasureID | one |  |
@@ -352,6 +355,7 @@ Used to describe the unit of measures.
 | Referred to by | [RockSampleAnalysis.1.1.0](../work-product-component/RockSampleAnalysis.1.1.0.md) | RCAMeasurements[].OtherMeasurements[].UnitOfMeasureID | many (as array) |  |
 | Referred to by | [RockSampleAnalysis.1.2.0](../work-product-component/RockSampleAnalysis.1.2.0.md) | RCAMeasurements[].OtherMeasurements[].UnitOfMeasureID | many (as array) |  |
 | Referred to by | [SeismicFieldTraceData.1.0.0](../work-product-component/SeismicFieldTraceData.1.0.0.md) | TraceDomainUOM | one |  |
+| Referred to by | [SeismicHistogram.1.0.0](../content/SeismicHistogram.1.0.0.md) | AmplitudeUnitOfMeasureID | one |  |
 | Referred to by | [SeismicHorizon.1.0.0](../work-product-component/SeismicHorizon.1.0.0.md) | SeismicDomainUOM | one |  |
 | Referred to by | [SeismicHorizon.1.0.0](../work-product-component/SeismicHorizon.1.0.0.md) | SeismicAttributes[].SeismicAttributeUOM | many (as array) |  |
 | Referred to by | [SeismicHorizon.1.1.0](../work-product-component/SeismicHorizon.1.1.0.md) | SeismicDomainUOM | one |  |

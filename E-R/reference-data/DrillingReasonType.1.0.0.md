@@ -10,6 +10,7 @@ Used to describe the type of drilling reasons.
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
+* Reference value workbook [DrillingReasonType.1.0.0.xlsx](../../ReferenceValues/Published/DrillingReasonType.1.0.0.xlsx)
 * **Migration Guide (M15)** [`osdu:wks:reference-data--DrillingReasonType:1.0.0`](../../Guides/MigrationGuides/M15/DrillingReasonType.1.0.0.md)
 * Link to &rarr; [Authoring Schema DrillingReasonType.1.0.0.json](../../Authoring/reference-data/DrillingReasonType.1.0.0.json)
 * Link to &rarr; [Generated Schema DrillingReasonType.1.0.0.json](../../Generated/reference-data/DrillingReasonType.1.0.0.json)
@@ -123,6 +124,7 @@ Used to describe the type of drilling reasons.
 * Governance: OPEN
 * The table below shows all 8 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [DrillingReasonType](../../ReferenceValues/Manifests/reference-data/OPEN/DrillingReasonType.1.0.0.json).
+* Link to the reference value workbook for &rarr; [DrillingReasonType.1.0.0.xlsx](../../ReferenceValues/Published/DrillingReasonType.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--DrillingReasonType:`|Code|Name|Alias|Description|InactiveIndicator|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|

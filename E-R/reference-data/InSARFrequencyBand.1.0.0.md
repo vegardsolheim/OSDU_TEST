@@ -10,6 +10,7 @@ The reference value type defining the frequency band of the radar used for the i
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
+* Reference value workbook [InSARFrequencyBand.1.0.0.xlsx](../../ReferenceValues/Published/InSARFrequencyBand.1.0.0.xlsx)
 * Link to &rarr; Proposal workbook [schema-InSARFrequencyBand.1.0.0.xlsx](../../Proposals/reference-data/schema-InSARFrequencyBand.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema InSARFrequencyBand.1.0.0.json](../../Authoring/reference-data/InSARFrequencyBand.1.0.0.json)
 * Link to &rarr; [Generated Schema InSARFrequencyBand.1.0.0.json](../../Generated/reference-data/InSARFrequencyBand.1.0.0.json)
@@ -132,6 +133,7 @@ The reference value type defining the frequency band of the radar used for the i
 * Governance: FIXED
 * The table below shows all 11 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [InSARFrequencyBand](../../ReferenceValues/Manifests/reference-data/FIXED/InSARFrequencyBand.1.0.0.json).
+* Link to the reference value workbook for &rarr; [InSARFrequencyBand.1.0.0.xlsx](../../ReferenceValues/Published/InSARFrequencyBand.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--InSARFrequencyBand:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|

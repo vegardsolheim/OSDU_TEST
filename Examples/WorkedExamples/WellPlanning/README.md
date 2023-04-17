@@ -1407,6 +1407,8 @@ can be found below.
 
 ## Rig
 
+![Rig Relationships](../../../Guides/Chapters/Illustrations/11/Rig-ER.png)
+
 The Rig object holds the information on the rig that performed the operation on the Well. In this example, all the work
 has been performed by one rig and the rig object can be found below.
 

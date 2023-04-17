@@ -2,6 +2,9 @@
   "osdu:wks:AbstractActivityParameter:1.0.0": {
     "Keys[]": "object"
   },
+  "osdu:wks:AbstractActivityParameter:1.1.0": {
+    "Keys[]": "object"
+  },
   "osdu:wks:AbstractAnyCrsFeatureCollection:1.0.0": {
     "features[]": "object",
     "features[].geometry.geometries[]": "object"
@@ -84,6 +87,11 @@
     "Parameters[].Keys[]": "object",
     "ActivityStates[]": "flattened"
   },
+  "osdu:wks:AbstractProjectActivity:1.2.0": {
+    "Parameters[]": "nested",
+    "Parameters[].Keys[]": "object",
+    "ActivityStates[]": "flattened"
+  },
   "osdu:wks:AbstractReferencePropertyType:1.1.0": {
     "FacetIDs[]": "object"
   },
@@ -117,6 +125,12 @@
     "SoftwareSpecifications[]": "flattened",
     "ActivityStates[]": "flattened"
   },
+  "osdu:wks:AbstractWPCActivity:1.2.0": {
+    "Parameters[]": "nested",
+    "Parameters[].Keys[]": "object",
+    "SoftwareSpecifications[]": "flattened",
+    "ActivityStates[]": "flattened"
+  },
   "osdu:wks:AbstractWPCGroupType:1.0.0": {
     "Artefacts[]": "flattened",
     "TechnicalAssurances[]": "nested",
@@ -139,6 +153,9 @@
   "osdu:wks:AbstractWorkProductComponent:1.1.0": {
     "GeoContexts[]": "nested",
     "LineageAssertions[]": "flattened"
+  },
+  "osdu:wks:content--SeismicHistogram:1.0.0": {
+    "Histograms[]": "object"
   },
   "osdu:wks:dataset--File.CompressedVectorHeaders:1.0.0": {
     "data.VectorHeaderMapping[]": "object"
@@ -1930,6 +1947,20 @@
     "data.ActivityStates[]": "flattened"
   },
   "osdu:wks:work-product-component--Activity:1.2.0": {
+    "data.Artefacts[]": "flattened",
+    "data.TechnicalAssurances[]": "nested",
+    "data.TechnicalAssurances[].Reviewers[]": "object",
+    "data.TechnicalAssurances[].AcceptableUsage[]": "flattened",
+    "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened",
+    "data.NameAliases[]": "nested",
+    "data.GeoContexts[]": "nested",
+    "data.LineageAssertions[]": "flattened",
+    "data.Parameters[]": "nested",
+    "data.Parameters[].Keys[]": "object",
+    "data.SoftwareSpecifications[]": "flattened",
+    "data.ActivityStates[]": "flattened"
+  },
+  "osdu:wks:work-product-component--Activity:1.3.0": {
     "data.Artefacts[]": "flattened",
     "data.TechnicalAssurances[]": "nested",
     "data.TechnicalAssurances[].Reviewers[]": "object",

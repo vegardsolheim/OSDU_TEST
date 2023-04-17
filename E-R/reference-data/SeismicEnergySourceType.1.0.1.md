@@ -10,6 +10,7 @@ The method of introducing seismic energy  into the earth. This list is about typ
 * Schema status: PUBLISHED
 * Governance Authorities: None
 * Reference value type, governance model: OPEN
+* Reference value workbook [SeismicEnergySourceType.1.0.1.xlsx](../../ReferenceValues/Published/SeismicEnergySourceType.1.0.1.xlsx)
 * **Migration Guide (M15)** [`osdu:wks:reference-data--SeismicEnergySourceType:1.0.0` &rarr; `osdu:wks:reference-data--SeismicEnergySourceType:1.0.1`](../../Guides/MigrationGuides/M15/SeismicEnergySourceType.1.0.0.md)
 * Link to &rarr; [Authoring Schema SeismicEnergySourceType.1.0.1.json](../../Authoring/reference-data/SeismicEnergySourceType.1.0.1.json)
 * Link to &rarr; [Generated Schema SeismicEnergySourceType.1.0.1.json](../../Generated/reference-data/SeismicEnergySourceType.1.0.1.json)
@@ -123,6 +124,7 @@ The method of introducing seismic energy  into the earth. This list is about typ
 * Governance: OPEN
 * The table below shows all 23 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [SeismicEnergySourceType](../../ReferenceValues/Manifests/reference-data/OPEN/SeismicEnergySourceType.1.0.1.json).
+* Link to the reference value workbook for &rarr; [SeismicEnergySourceType.1.0.1.xlsx](../../ReferenceValues/Published/SeismicEnergySourceType.1.0.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--SeismicEnergySourceType:`|Code|Name|Alias|Description|AttributionAuthority|AttributionPublication|Source|CommitDate|NameAlias|InactiveIndicator|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

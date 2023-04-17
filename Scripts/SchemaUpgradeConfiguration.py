@@ -118,7 +118,7 @@ class UpgradeSpecCompare(object):
                 other_value = record.get(key)
                 if other_value is not None:
                     self.__compare_spec_content(value, other_value)
-                else:
+                elif value:
                     self.__same = False
         elif isinstance(spec, list):
             for i, value in enumerate(spec):
@@ -630,7 +630,7 @@ class CreateReferenceValueUpgradeResources(object):
 
 
 if __name__ == '__main__':
-    ugr = CreateReferenceValueUpgradeResources()
+    # ugr = CreateReferenceValueUpgradeResources()
     # SchemaUpgradeConfiguration().save()
     # ReferenceValueUsage(SchemaUpgradeConfiguration.REF_USAGE_FILE)
-    # SchemaUpgradeReferenceCatalog()
+    SchemaUpgradeReferenceCatalog()

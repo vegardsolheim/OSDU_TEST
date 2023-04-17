@@ -186,7 +186,7 @@ class ExcelProposalParser(object):
         self.__create_entity_schema_header()
         sheet_group_type = self.pps.header_obj_values.get(ProposalConstants.HDR_OBJ[ProposalConstants.HDR_GROUP_TYPE],
                                                           'None')
-        if self.virtual_properties:
+        if self.virtual_properties and self.virtual_properties.get_virtual_property_as_json():
             self.schema[Constants.OSDU_VIRTUAL_PROPERTIES] = self.virtual_properties.get_virtual_property_as_json()
         if not isinstance(sheet_group_type, str):
             return False
@@ -403,7 +403,7 @@ class ExcelProposalParser(object):
                 Constants.TYPE: Constants.OBJECT,
                 Constants.PROPERTIES: {}
             }
-            if sheet_group_type == 'abstract':
+            if sheet_group_type in [Constants.ABSTRACT, Constants.CONTENT]:
                 obj[Constants.TITLE] = self.pps.entity_type  # no anonymous objects for abstracts, please
             all_of.append(obj)
             self.schema[Constants.ALL_OF] = all_of
@@ -462,7 +462,8 @@ class ExcelProposalParser(object):
                 one = {
                     Constants.D_REF: f'../abstract/{target}.{version}{Constants.JSON_EXTENSION}'
                 }
-
+                if example := value.get(ProposalConstants.HDR_PRP[ProposalConstants.HDR_PRP_EXP]):
+                    one[Constants.EXAMPLE] = json.loads(example)
                 all_of.append(one)
                 to_delete.append(value)
             elif value.get(ProposalConstants.HDR_PRP[ProposalConstants.HDR_PRP_NAM], '').startswith(Constants.ALL_OF) \

@@ -10,6 +10,7 @@ Used to describe the resource curation statuses.
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
+* Reference value workbook [ResourceCurationStatus.1.0.0.xlsx](../../ReferenceValues/Published/ResourceCurationStatus.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema ResourceCurationStatus.1.0.0.json](../../Authoring/reference-data/ResourceCurationStatus.1.0.0.json)
 * Link to &rarr; [Generated Schema ResourceCurationStatus.1.0.0.json](../../Generated/reference-data/ResourceCurationStatus.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource ResourceCurationStatus.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/ResourceCurationStatus.1.0.0.json)
@@ -122,6 +123,7 @@ Used to describe the resource curation statuses.
 * Governance: FIXED
 * The table below shows all 3 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [ResourceCurationStatus](../../ReferenceValues/Manifests/reference-data/FIXED/ResourceCurationStatus.1.0.0.json).
+* Link to the reference value workbook for &rarr; [ResourceCurationStatus.1.0.0.xlsx](../../ReferenceValues/Published/ResourceCurationStatus.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--ResourceCurationStatus:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
