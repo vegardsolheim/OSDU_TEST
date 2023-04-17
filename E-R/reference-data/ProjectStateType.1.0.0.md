@@ -10,6 +10,7 @@ The Project life cycle state from planning to completion.
 * Schema status: PUBLISHED
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
+* Reference value workbook [ProjectStateType.1.0.0.xlsx](../../ReferenceValues/Published/ProjectStateType.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema ProjectStateType.1.0.0.json](../../Authoring/reference-data/ProjectStateType.1.0.0.json)
 * Link to &rarr; [Generated Schema ProjectStateType.1.0.0.json](../../Generated/reference-data/ProjectStateType.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource ProjectStateType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/ProjectStateType.1.0.0.json)
@@ -122,6 +123,7 @@ The Project life cycle state from planning to completion.
 * Governance: LOCAL
 * The table below shows all 8 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [ProjectStateType](../../ReferenceValues/Manifests/reference-data/LOCAL/ProjectStateType.1.0.0.json).
+* Link to the reference value workbook for &rarr; [ProjectStateType.1.0.0.xlsx](../../ReferenceValues/Published/ProjectStateType.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--ProjectStateType:`|Code|Name|Alias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|

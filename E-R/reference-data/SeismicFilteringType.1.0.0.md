@@ -10,6 +10,7 @@ Class of final applied filters, for ex. high cut, low cut, spiking deconvolution
 * Schema status: PUBLISHED
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
+* Reference value workbook [SeismicFilteringType.1.0.0.xlsx](../../ReferenceValues/Published/SeismicFilteringType.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema SeismicFilteringType.1.0.0.json](../../Authoring/reference-data/SeismicFilteringType.1.0.0.json)
 * Link to &rarr; [Generated Schema SeismicFilteringType.1.0.0.json](../../Generated/reference-data/SeismicFilteringType.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource SeismicFilteringType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/SeismicFilteringType.1.0.0.json)
@@ -122,6 +123,7 @@ Class of final applied filters, for ex. high cut, low cut, spiking deconvolution
 * Governance: LOCAL
 * The table below shows all 13 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [SeismicFilteringType](../../ReferenceValues/Manifests/reference-data/LOCAL/SeismicFilteringType.1.0.0.json).
+* Link to the reference value workbook for &rarr; [SeismicFilteringType.1.0.0.xlsx](../../ReferenceValues/Published/SeismicFilteringType.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--SeismicFilteringType:`|Code|Name|Alias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|

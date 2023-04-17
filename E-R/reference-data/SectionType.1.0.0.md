@@ -10,6 +10,7 @@ Used to describe the type of sections.
 * Schema status: PUBLISHED
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
+* Reference value workbook [SectionType.1.0.0.xlsx](../../ReferenceValues/Published/SectionType.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema SectionType.1.0.0.json](../../Authoring/reference-data/SectionType.1.0.0.json)
 * Link to &rarr; [Generated Schema SectionType.1.0.0.json](../../Generated/reference-data/SectionType.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource SectionType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/SectionType.1.0.0.json)
@@ -122,6 +123,7 @@ Used to describe the type of sections.
 * Governance: LOCAL
 * The table below shows all 8 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [SectionType](../../ReferenceValues/Manifests/reference-data/LOCAL/SectionType.1.0.0.json).
+* Link to the reference value workbook for &rarr; [SectionType.1.0.0.xlsx](../../ReferenceValues/Published/SectionType.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--SectionType:`|Code|Name|Alias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|

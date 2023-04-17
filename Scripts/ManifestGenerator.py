@@ -90,7 +90,7 @@ class RvConstants(object):
     UTF8 = 'utf-8'
     # exclusions
     EXCLUDED_COLUMNS = ['Action', 'Comment (COMPANY: insert comment)', 'State', '(COMMENTS: insert comment)',
-                        META_KEY]
+                        META_KEY, 'Comment']
     OSDU_CRS_CT_CATALOG_XLS = 'CRS_CT_EBCRS_list_OSDU.xlsx'
     EXCEPTION_WORKBOOKS = ['UnitOfMeasureConfiguration.1.0.0.xlsx']
     UOM_CONFIG = EXCEPTION_WORKBOOKS[0]
@@ -639,7 +639,7 @@ class WorkbookReader(object):
         elif v_type == Constants.INTEGER:
             val = int(val)
         elif v_type == 'None':
-            return None
+            return val
         if t_type := t_types.get(cell.column):
             vals = WorkbookReader.__handle_relation_or_relations(t_type, val)
             val = RvConstants.ARRAY_LIST_SEPARATOR.join(vals)
@@ -652,7 +652,7 @@ class WorkbookReader(object):
             return actual if isinstance(actual, list) else [actual]
         vals = value.split(RvConstants.ARRAY_LIST_SEPARATOR)  # assuming v_type is string[]
         for i, v in enumerate(vals):
-            rid = urllib.parse.quote(v, safe=':')
+            rid = urllib.parse.quote(v.strip(), safe=':')
             vals[i] = f'{RvConstants.SRN_NAMESPACE_PREFIX}:' \
                           f'{Constants.REFERENCE_DATA_GROUP_TYPE}{Constants.SEPARATOR_UNESCAPED}{t_type}:{rid}:'
         return vals

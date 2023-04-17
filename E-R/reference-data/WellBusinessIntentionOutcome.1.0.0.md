@@ -10,6 +10,7 @@ Outcome [Well Business Intention Outcome] is the result of attempting to accompl
 * Schema status: PUBLISHED
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
+* Reference value workbook [WellBusinessIntentionOutcome.1.0.0.xlsx](../../ReferenceValues/Published/WellBusinessIntentionOutcome.1.0.0.xlsx)
 * Link to &rarr; Proposal workbook [schema-WellBusinessIntentionOutcome.1.0.0.xlsx](../../Proposals/reference-data/schema-WellBusinessIntentionOutcome.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema WellBusinessIntentionOutcome.1.0.0.json](../../Authoring/reference-data/WellBusinessIntentionOutcome.1.0.0.json)
 * Link to &rarr; [Generated Schema WellBusinessIntentionOutcome.1.0.0.json](../../Generated/reference-data/WellBusinessIntentionOutcome.1.0.0.json)
@@ -132,6 +133,7 @@ Outcome [Well Business Intention Outcome] is the result of attempting to accompl
 * Governance: OPEN
 * The table below shows all 2 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [WellBusinessIntentionOutcome](../../ReferenceValues/Manifests/reference-data/OPEN/WellBusinessIntentionOutcome.1.0.0.json).
+* Link to the reference value workbook for &rarr; [WellBusinessIntentionOutcome.1.0.0.xlsx](../../ReferenceValues/Published/WellBusinessIntentionOutcome.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--WellBusinessIntentionOutcome:`|Code|Name|Alias|Description|AttributionAuthority|AttributionPublication|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|

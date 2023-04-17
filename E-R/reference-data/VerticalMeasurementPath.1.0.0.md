@@ -125,6 +125,7 @@ The type of vertical distance of a point in a well relative to a defined referen
 * Governance: OPEN
 * The table below shows all 6 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [VerticalMeasurementPath](../../ReferenceValues/Manifests/reference-data/OPEN/VerticalMeasurementPath.1.0.1.json).
+* Link to the reference value workbook for &rarr; [VerticalMeasurementPath.1.0.1.xlsx](../../ReferenceValues/Published/VerticalMeasurementPath.1.0.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--VerticalMeasurementPath:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|AttributionPublication|Source|CommitDate|InactiveIndicator|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

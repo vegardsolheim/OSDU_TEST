@@ -10,6 +10,7 @@ The Perforating Gun Metallurgy Type used in a perforation interval.
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
+* Reference value workbook [PerforationGunMetallurgyType.1.0.0.xlsx](../../ReferenceValues/Published/PerforationGunMetallurgyType.1.0.0.xlsx)
 * Link to &rarr; Proposal workbook [schema-PerforationGunMetallurgyType.1.0.0.xlsx](../../Proposals/reference-data/schema-PerforationGunMetallurgyType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema PerforationGunMetallurgyType.1.0.0.json](../../Authoring/reference-data/PerforationGunMetallurgyType.1.0.0.json)
 * Link to &rarr; [Generated Schema PerforationGunMetallurgyType.1.0.0.json](../../Generated/reference-data/PerforationGunMetallurgyType.1.0.0.json)
@@ -132,6 +133,7 @@ The Perforating Gun Metallurgy Type used in a perforation interval.
 * Governance: OPEN
 * The table below shows all 4 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [PerforationGunMetallurgyType](../../ReferenceValues/Manifests/reference-data/OPEN/PerforationGunMetallurgyType.1.0.0.json).
+* Link to the reference value workbook for &rarr; [PerforationGunMetallurgyType.1.0.0.xlsx](../../ReferenceValues/Published/PerforationGunMetallurgyType.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--PerforationGunMetallurgyType:`|Code|Name|Alias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|

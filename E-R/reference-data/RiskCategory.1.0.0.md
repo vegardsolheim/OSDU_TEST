@@ -135,6 +135,7 @@ Proposed reference values: hydraulics, mechanical, time related, wellbore stabil
 * Governance: OPEN
 * The table below shows all 11 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [RiskCategory](../../ReferenceValues/Manifests/reference-data/OPEN/RiskCategory.1.0.1.json).
+* Link to the reference value workbook for &rarr; [RiskCategory.1.0.1.xlsx](../../ReferenceValues/Published/RiskCategory.1.0.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--RiskCategory:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|

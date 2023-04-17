@@ -10,6 +10,7 @@ The assumed direction of the stacking geometry in a velocity model.
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU, PPDM
 * Reference value type, governance model: OPEN
+* Reference value workbook [VelocityDirectionType.1.0.1.xlsx](../../ReferenceValues/Published/VelocityDirectionType.1.0.1.xlsx)
 * **Migration Guide (M17)** [`osdu:wks:reference-data--VelocityDirectionType:1.0.0` &rarr; `osdu:wks:reference-data--VelocityDirectionType:1.0.1`](../../Guides/MigrationGuides/M17/VelocityDirectionType.1.0.0.md)
 * Link to &rarr; [Authoring Schema VelocityDirectionType.1.0.1.json](../../Authoring/reference-data/VelocityDirectionType.1.0.1.json)
 * Link to &rarr; [Generated Schema VelocityDirectionType.1.0.1.json](../../Generated/reference-data/VelocityDirectionType.1.0.1.json)
@@ -123,6 +124,7 @@ The assumed direction of the stacking geometry in a velocity model.
 * Governance: OPEN
 * The table below shows all 3 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [VelocityDirectionType](../../ReferenceValues/Manifests/reference-data/OPEN/VelocityDirectionType.1.0.1.json).
+* Link to the reference value workbook for &rarr; [VelocityDirectionType.1.0.1.xlsx](../../ReferenceValues/Published/VelocityDirectionType.1.0.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--VelocityDirectionType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|

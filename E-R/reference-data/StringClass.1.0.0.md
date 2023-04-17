@@ -10,6 +10,7 @@ Used to describe the string classes.
 * Schema status: PUBLISHED
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
+* Reference value workbook [StringClass.1.0.0.xlsx](../../ReferenceValues/Published/StringClass.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema StringClass.1.0.0.json](../../Authoring/reference-data/StringClass.1.0.0.json)
 * Link to &rarr; [Generated Schema StringClass.1.0.0.json](../../Generated/reference-data/StringClass.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource StringClass.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/StringClass.1.0.0.json)
@@ -122,6 +123,7 @@ Used to describe the string classes.
 * Governance: LOCAL
 * The table below shows all 7 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [StringClass](../../ReferenceValues/Manifests/reference-data/LOCAL/StringClass.1.0.0.json).
+* Link to the reference value workbook for &rarr; [StringClass.1.0.0.xlsx](../../ReferenceValues/Published/StringClass.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--StringClass:`|Code|Name|Alias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|

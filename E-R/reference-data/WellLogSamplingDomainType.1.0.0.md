@@ -10,6 +10,7 @@ The reference type for the well log, e.g. the domain of the reference curve. The
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
+* Reference value workbook [WellLogSamplingDomainType.1.0.0.xlsx](../../ReferenceValues/Published/WellLogSamplingDomainType.1.0.0.xlsx)
 * Link to &rarr; Proposal workbook [schema-WellLogSamplingDomainType.1.0.0.xlsx](../../Proposals/reference-data/schema-WellLogSamplingDomainType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema WellLogSamplingDomainType.1.0.0.json](../../Authoring/reference-data/WellLogSamplingDomainType.1.0.0.json)
 * Link to &rarr; [Generated Schema WellLogSamplingDomainType.1.0.0.json](../../Generated/reference-data/WellLogSamplingDomainType.1.0.0.json)
@@ -133,6 +134,7 @@ The reference type for the well log, e.g. the domain of the reference curve. The
 * Governance: OPEN
 * The table below shows all 6 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [WellLogSamplingDomainType](../../ReferenceValues/Manifests/reference-data/OPEN/WellLogSamplingDomainType.1.0.0.json).
+* Link to the reference value workbook for &rarr; [WellLogSamplingDomainType.1.0.0.xlsx](../../ReferenceValues/Published/WellLogSamplingDomainType.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--WellLogSamplingDomainType:`|Code|Name|Alias|Description|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

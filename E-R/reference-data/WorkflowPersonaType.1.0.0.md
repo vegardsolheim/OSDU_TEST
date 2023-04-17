@@ -135,6 +135,7 @@ Name of the role or personas that the record is technical assurance value is val
 * Governance: OPEN
 * The table below shows all 41 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [WorkflowPersonaType](../../ReferenceValues/Manifests/reference-data/OPEN/WorkflowPersonaType.1.0.1.json).
+* Link to the reference value workbook for &rarr; [WorkflowPersonaType.1.0.1.xlsx](../../ReferenceValues/Published/WorkflowPersonaType.1.0.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--WorkflowPersonaType:`|Code|Name|Alias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|

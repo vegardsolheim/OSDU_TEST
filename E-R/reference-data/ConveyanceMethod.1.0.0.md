@@ -10,6 +10,7 @@ The conveyance method captures the method used to acquire and convey the log inf
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
+* Reference value workbook [ConveyanceMethod.1.0.0.xlsx](../../ReferenceValues/Published/ConveyanceMethod.1.0.0.xlsx)
 * Link to &rarr; Proposal workbook [schema-ConveyanceMethod.1.0.0.xlsx](../../Proposals/reference-data/schema-ConveyanceMethod.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema ConveyanceMethod.1.0.0.json](../../Authoring/reference-data/ConveyanceMethod.1.0.0.json)
 * Link to &rarr; [Generated Schema ConveyanceMethod.1.0.0.json](../../Generated/reference-data/ConveyanceMethod.1.0.0.json)
@@ -132,6 +133,7 @@ The conveyance method captures the method used to acquire and convey the log inf
 * Governance: OPEN
 * The table below shows all 4 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [ConveyanceMethod](../../ReferenceValues/Manifests/reference-data/OPEN/ConveyanceMethod.1.0.0.json).
+* Link to the reference value workbook for &rarr; [ConveyanceMethod.1.0.0.xlsx](../../ReferenceValues/Published/ConveyanceMethod.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--ConveyanceMethod:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
