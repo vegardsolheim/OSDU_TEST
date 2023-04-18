@@ -9,7 +9,7 @@
 | [Location](Domain-Generic.Location.md) | Describes the geodetic data (coordinates, datum, projection system) and the definition and data structures for geographically and/or political bounded areas. | No subdomains. |
 | [Organisation](Domain-Generic.Organisation.md) | It is a company, person, consortium or regulatory body such as a jurisdiction, agency or government department.  | No subdomains. |
 | [Process Safety](Domain-Generic.ProcessSafety.md) | A disciplined framework for managing the integrity of operating systems and processes handling hazardous substances by applying good design principles, engineering, and operating practices. (AiCHE) | No subdomains. |
-| [Project/Activity/Study Lifecycle](Domain-Generic.Activity.md) | Represents generic activities, projects, studies including involvements with data, physical facilities, business associates, etc.   | No subdomains. |
+| [Project/Activity/Study Lifecycle](Domain-Generic.ProjectActivityStudyLifecycle.md) | Represents generic activities, projects, studies including involvements with data, physical facilities, business associates, etc.   | No subdomains. |
 | [Catalogs](Domain-Generic.Catalogs.md) | Universal reference data that is not specific to a particular domain. | No subdomains. |
 
 Details to follow.
