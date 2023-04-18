@@ -1,4 +1,5 @@
 import os
+import csv
 from typing import Tuple
 from Scripts.Constants import Constants
 from Scripts.Utility import Utility
@@ -142,5 +143,122 @@ class DomainDescriptions(object):
         return DomainDescriptions.COLLAPSIBLE.format(f'Sub Domains for {domain.name}', ul)
 
 
+
+class EntityDomainAssignments(object):
+    __GT = 'group-type'
+    __ET = 'EntityType'
+    __ST = 'Status'
+    __CM = 'Comments'
+    __P = 'P'
+    __C = 'C'
+    __CONSUMED = 'Consumed'
+    __SEP = '; '
+    __DUPLICATION = ' duplication: '
+
+    def __init__(self, path: str):
+        self.__path = path
+        self.ok = os.path.isfile(self.__path)
+        self.__assignments = {}
+        self.__header = {}
+        self.__columns = {}
+        if self.ok:
+            with open(self.__path, newline='', encoding=Constants.UTF8) as csvfile:
+                csv_reader = csv.reader(csvfile)
+                for row in csv_reader:
+                    if not self.__header:
+                        self.__set_header(row)
+                    else:
+                        self.__set_entity_row(row)
+        p = self.__path + '.csv'
+        self.__augment_entity_list()
+        self.save(p)
+
+    def __set_header(self, row: list[str]):
+        for i, cell in enumerate(row):
+            self.__header[i] = cell.strip()
+            self.__columns[cell.strip()] = i
+
+    def __set_entity_row(self, row: list[str]):
+        gt = row[self.__columns[self.__GT]]
+        et = row[self.__columns[self.__ET]]
+        key = f'{gt}{Constants.SEPARATOR_UNESCAPED}{et}'
+        record = {}
+        for i, cell in enumerate(row):
+            c = cell.strip()
+            if c and i not in [self.__columns[self.__GT], self.__columns[self.__ET],
+                               self.__columns[self.__ST], self.__columns[self.__CM]]:
+                domain = self.__header[i]
+                level = f'L{domain.count(".") + 1}'
+                self.__set_producer_consumer(c, domain, level, record)
+        self.__assignments[key] = record
+
+    def __set_producer_consumer(self, cell: str, domain: str, level: str, record: dict[str]):
+        if cell == self.__P:
+            if level in record:
+                comments = record.get(self.__CM).split(self.__SEP) if self.__CM in record else []
+                comments.append(f'Level {level}{self.__DUPLICATION}{record[level]}, {domain}')
+                record[self.__CM] =  self.__SEP.join(comments)
+            else:
+                record[level] = domain
+        elif cell == self.__C:
+            consumed = record.get(self.__CONSUMED, [])
+            consumed.append(domain)
+            record[self.__CONSUMED] = consumed
+
+    def save(self, path):
+        with open(path, 'w', newline='') as csv_file:
+            writer = csv.writer(csv_file, delimiter=',',
+                                quotechar='"', quoting=csv.QUOTE_MINIMAL)
+            writer.writerow(self.__columns.keys())
+            keys = sorted(self.__assignments.keys()) #, key=str.casefold)
+            for key in keys:
+                record = self.__assignments[key]
+                row = self.__fill_a_row(key, record)
+                writer.writerow(row)
+
+    def __fill_a_row(self, key: str, record: dict[str, str]) -> list[str]:
+        ok = False
+        row = ['' for _ in range(len(self.__header))]
+        row[self.__columns[self.__GT]] = key.split(Constants.SEPARATOR_UNESCAPED)[0]
+        row[self.__columns[self.__ET]] = key.split(Constants.SEPARATOR_UNESCAPED)[-1]
+        for k, v in record.items():
+            if v in self.__header.values():
+                i = self.__columns[v]
+                row[i] = self.__P
+                ok = True
+            elif k == self.__CONSUMED:
+                for d in v:
+                    if d in self.__header.values():
+                        i = self.__columns[d]
+                        row[i] = self.__C
+        if self.__CM in record:
+            self.__reset_duplicates(record, row)
+        else:
+            row[self.__columns[self.__ST]] = 'Ok' if ok else '--'
+        return row
+
+    def __reset_duplicates(self, record, row: list[str]):
+        comment = record[self.__CM]
+        row[self.__columns[self.__CM]] = comment
+        row[self.__columns[self.__ST]] = 'Err'
+        for duplicate in comment.split(self.__SEP):
+            for part in duplicate.split(self.__DUPLICATION)[-1].split(','):
+                p = part.strip()
+                if p in self.__header.values():
+                    i = self.__columns[p]
+                    row[i] = self.__P
+
+    def __augment_entity_list(self):
+        path = os.path.join(os.path.dirname(self.__path), 'Entities.csv')
+        with open(path, newline='', encoding=Constants.UTF8) as csvfile:
+            csv_reader = csv.reader(csvfile)
+            for i, row in enumerate(csv_reader):
+                if i > 0:
+                    et = f'{row[0]}{Constants.SEPARATOR_UNESCAPED}{row[1]}'
+                    if et not in self.__assignments:
+                        self.__assignments[et] = {}
+
+
 if __name__ == '__main__':
+    eda = EntityDomainAssignments('C:\\Users\\gehrmann\\git_repos\\PyCharm\\ddf2f\\Design Documents\\WIP\\DomainDefinitions\\Domains-and-datatypes-Registry.csv')
     DomainDescriptions().report()
