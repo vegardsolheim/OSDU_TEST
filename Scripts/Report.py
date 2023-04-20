@@ -23,6 +23,7 @@ from Scripts.SchemaInfo import SchemaInfo
 from Scripts.EntityInfo import EntityInfo
 from Scripts.ErDiagram import SimpleErDiagram
 from Scripts.ItemsRequiringUpdates import ItemsRequiringUpdates
+from Scripts.DomainManagement import DomainDescriptions
 
 
 class Report(object):
@@ -105,7 +106,7 @@ class Report(object):
         if Constants.DEPRECATED in schema.get(Constants.DESCRIPTION):
             lines.append('* **_Warning: Stop using this entity._**')
         lines.append(f'* Source `kind` (`{Constants.X_SCHEMA_SOURCE}`): `{kind}`')
-        lines.extend(self.__report_type_meta(schema))
+        lines.extend(self.__report_type_meta(schema, md_path))
         self.__links_to_json_schemas(kind, entity, path, md_path, lines)
         self.__back_to_overview(lines)
         self.__add_diagrams(title, path, md_path, lines)
@@ -237,7 +238,7 @@ class Report(object):
         )
 
     @staticmethod
-    def __report_type_meta(schema: dict) -> list:
+    def __report_type_meta(schema: dict, md_path: str) -> list:
         lines = []
         if kind := schema.get(Constants.X_SCHEMA_SOURCE):
             status = 'Never bootstrapped (not deployed)' \
@@ -254,11 +255,28 @@ class Report(object):
         if len(governance_authorities) > 0:
             lines.append(f"* Governance Authorities: {', '.join(governance_authorities)}")
         if ref_val:
-            lines.append(f'* Reference value type, governance model: {governance_model}')
+            Report.__reference_value_links(kind, governance_model, md_path, lines)
         if Constants.X_SUPPORTED_FORMATS in schema:
             formats = Constants.formatted_comma_separated_list(schema)
             lines.append(f'* Supported formats: {formats}')
         return lines
+
+    @staticmethod
+    def __reference_value_links(kind: str, model: str, md_path: str, lines: list[str]):
+        if model:
+            lines.append(f'* Reference value type, governance model: {model}')
+        search_for = f'{Constants.entity_version_from_kind(kind)}{Constants.EXCEL_EXTENSION}'
+        if xls := Utility.find_file(
+            search_for,
+            [Constants.REFERENCE_VALUES, 'Published'],
+            Constants.SCHEMA_ROOT,
+        ) or Utility.find_file(
+            search_for,
+            [Constants.REFERENCE_VALUES, *Constants.AUTHORING_FOLDER],
+            Constants.SCHEMA_ROOT,
+        ):
+            rel_path = pathlib.Path(Utility.get_relative_path(xls, os.path.dirname(md_path))).as_posix()
+            lines.append(f'* Reference value workbook [{search_for}]({rel_path})')
 
     @staticmethod
     def __get_title_and_status(entity: str, schema: dict):
@@ -722,20 +740,21 @@ class Report(object):
         Report.__add_migration_note(kind, md_path, lines)
         authoring = Report.__get_authoring_schema(path, md_path)
         generated = pathlib.Path(os.path.relpath(path, os.path.dirname(md_path))).as_posix()
-        example_p = Report.__get_example_record_path(path, md_path)
+        example_ps = sorted(Report.__get_example_record_path(path, md_path), key=str)
         entity_file = EntityInfo.from_path(path).name_with_version()
         Report.__report_proposal(path, md_path, lines)
         lines.append(f'* Link to &rarr; [Authoring Schema {entity_file}{Constants.JSON_EXTENSION}]({authoring})')
         lines.append(f'* Link to &rarr; [Generated Schema {entity_file}{Constants.JSON_EXTENSION}]({generated})')
         community_resource = generated.replace('../../Generated/', Constants.COMMUNITY_RESOURCES_RELATIVE) \
-            if Report.COMMUNITY_LINK else f'{Constants.COMMUNITY_RESOURCES}{generated.replace("../../Generated/", "")}'
+                if Report.COMMUNITY_LINK else f'{Constants.COMMUNITY_RESOURCES}{generated.replace("../../Generated/", "")}'
         lines.append(f'* Link to &rarr; [Community Schema Registration Resource '
                      f'{entity_file}{Constants.JSON_EXTENSION}]({community_resource})')
 
-        if example_p is not None:
-            lines.append(f'* Link to &rarr; [Example Record {entity_file}{Constants.JSON_EXTENSION}]({example_p})'
-                         f' **Note:** this is auto-generated and not intended to be meaningful from a '
-                         f'domain perspective.')
+        lines.extend(
+            f'* Link to &rarr; [Example Record {os.path.basename(example_p)}]({example_p}) '
+            f'**Note:** this is auto-generated and not intended to be meaningful from a domain perspective.'
+            for example_p in example_ps
+        )
         wex = WorkedExamples.get_worked_examples(kind, md_path)
         lines.extend(wex)
 
@@ -828,11 +847,16 @@ class Report(object):
         return None
 
     @staticmethod
-    def __get_example_record_path(path, md_path):
-        path = Utility.get_target_path(path, Constants.EXAMPLES_FOLDER[0])
-        if os.path.isfile(path):
-            return pathlib.Path(os.path.relpath(path, os.path.dirname(md_path))).as_posix()
-        return None
+    def __get_example_record_path(in_path: str, md_path: str) -> list[str]:
+        root = Utility.get_target_path(in_path, Constants.EXAMPLES_FOLDER[0])
+        search_exp = f'{os.path.splitext(os.path.basename(root))[0]}*{Constants.JSON_EXTENSION}'
+        return [
+            pathlib.Path(os.path.relpath(path, os.path.dirname(md_path))).as_posix()
+            for path in Utility.find_files(
+                None, os.path.dirname(root), search_exp
+            )
+            if os.path.isfile(path)
+        ]
 
     @staticmethod
     def create_e_r_readme():
@@ -917,7 +941,9 @@ class Report(object):
 
     @staticmethod
     def __skip_it(path: str, e_r: str) -> bool:
-        skip = Constants.PROPOSAL_TEMPLATE.split('.')[0] in path or ChangeReport.CHANGE_REPORTS_FOLDER in path
+        skip = Constants.PROPOSAL_TEMPLATE.split('.')[0] in path or \
+               ChangeReport.CHANGE_REPORTS_FOLDER in path or \
+               DomainDescriptions.DOMAIN_FOLDER in path or DomainDescriptions.ROOT_PATH == path
         skip = skip or os.path.basename(os.path.dirname(path)) == e_r
         return skip or os.path.basename(path) == os.path.basename(Constants.get_overview_readme_path())
 

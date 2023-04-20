@@ -10,6 +10,7 @@ A reference value catalog containing the names of the nested analysis objects in
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
+* Reference value workbook [RockSampleAnalysisType.1.0.0.xlsx](../../ReferenceValues/Published/RockSampleAnalysisType.1.0.0.xlsx)
 * Link to &rarr; Proposal workbook [schema-RockSampleAnalysisType.1.0.0.xlsx](../../Proposals/reference-data/schema-RockSampleAnalysisType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema RockSampleAnalysisType.1.0.0.json](../../Authoring/reference-data/RockSampleAnalysisType.1.0.0.json)
 * Link to &rarr; [Generated Schema RockSampleAnalysisType.1.0.0.json](../../Generated/reference-data/RockSampleAnalysisType.1.0.0.json)
@@ -132,6 +133,7 @@ A reference value catalog containing the names of the nested analysis objects in
 * Governance: FIXED
 * The table below shows all 2 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [RockSampleAnalysisType](../../ReferenceValues/Manifests/reference-data/FIXED/RockSampleAnalysisType.1.0.0.json).
+* Link to the reference value workbook for &rarr; [RockSampleAnalysisType.1.0.0.xlsx](../../ReferenceValues/Published/RockSampleAnalysisType.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--RockSampleAnalysisType:`|Code|Name|Alias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|

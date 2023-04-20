@@ -216,6 +216,36 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:type--Type:SeismicHistogram",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "SeismicHistogram",
+        "Description": "A content record related to a SeismicTraceData or SeismicFieldTraceData record containing a statistical summary and one or more histograms.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/content/SeismicHistogram.1.0.0.json",
+        "SchemaKind": "osdu:wks:SeismicHistogram:1.0.0",
+        "GroupType": "None",
+        "IsReferenceValueType": false,
+        "GovernanceAuthorities": []
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:type--Type:ConnectedSource.Generic",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {
@@ -528,6 +558,38 @@
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/dataset/File.OGC.GeoTIFF.1.0.0.json",
         "SchemaKind": "osdu:wks:dataset--File.OGC.GeoTIFF:1.0.0",
+        "GroupType": "dataset",
+        "IsReferenceValueType": false,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ]
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:File.SeismicHistogram",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "File.SeismicHistogram",
+        "Description": "Typically an artefact of a SeismicTraceData or SeismicFieldTraceData record containing a statistical summary and one or more histograms.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/dataset/File.SeismicHistogram.1.0.0.json",
+        "SchemaKind": "osdu:wks:dataset--File.SeismicHistogram:1.0.0",
         "GroupType": "dataset",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -12968,8 +13030,8 @@
         "Name": "Activity",
         "Description": "Instance of a given activity",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/Activity.1.2.0.json",
-        "SchemaKind": "osdu:wks:work-product-component--Activity:1.2.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/Activity.1.3.0.json",
+        "SchemaKind": "osdu:wks:work-product-component--Activity:1.3.0",
         "GroupType": "work-product-component",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [

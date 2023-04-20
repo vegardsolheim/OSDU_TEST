@@ -10,6 +10,7 @@ The method to calculate a wellbore path from the discrete station measurements o
 * Schema status: PUBLISHED
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
+* Reference value workbook [CalculationMethodType.1.0.0.xlsx](../../ReferenceValues/Published/CalculationMethodType.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema CalculationMethodType.1.0.0.json](../../Authoring/reference-data/CalculationMethodType.1.0.0.json)
 * Link to &rarr; [Generated Schema CalculationMethodType.1.0.0.json](../../Generated/reference-data/CalculationMethodType.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource CalculationMethodType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/CalculationMethodType.1.0.0.json)
@@ -122,6 +123,7 @@ The method to calculate a wellbore path from the discrete station measurements o
 * Governance: OPEN
 * The table below shows all 23 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [CalculationMethodType](../../ReferenceValues/Manifests/reference-data/OPEN/CalculationMethodType.1.0.0.json).
+* Link to the reference value workbook for &rarr; [CalculationMethodType.1.0.0.xlsx](../../ReferenceValues/Published/CalculationMethodType.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--CalculationMethodType:`|Code|Name|Alias|Description|AttributionAuthority|AttributionPublication|Source|CommitDate|NameAlias|InactiveIndicator|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

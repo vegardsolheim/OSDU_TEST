@@ -10,6 +10,7 @@ A traditional, commonly accepted, scheme to categorize wells by the general degr
 * Schema status: PUBLISHED
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
+* Reference value workbook [LaheeClass.1.0.0.xlsx](../../ReferenceValues/Published/LaheeClass.1.0.0.xlsx)
 * Link to &rarr; Proposal workbook [schema-LaheeClass.1.0.0.xlsx](../../Proposals/reference-data/schema-LaheeClass.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema LaheeClass.1.0.0.json](../../Authoring/reference-data/LaheeClass.1.0.0.json)
 * Link to &rarr; [Generated Schema LaheeClass.1.0.0.json](../../Generated/reference-data/LaheeClass.1.0.0.json)
@@ -132,6 +133,7 @@ A traditional, commonly accepted, scheme to categorize wells by the general degr
 * Governance: OPEN
 * The table below shows all 10 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [LaheeClass](../../ReferenceValues/Manifests/reference-data/OPEN/LaheeClass.1.0.0.json).
+* Link to the reference value workbook for &rarr; [LaheeClass.1.0.0.xlsx](../../ReferenceValues/Published/LaheeClass.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--LaheeClass:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|AttributionPublication|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

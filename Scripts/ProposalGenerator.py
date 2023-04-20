@@ -90,7 +90,8 @@ class ProposalGenerator(object):
                 self.generated = Utility.load_json(source)
                 print(f'Generating proposal based on {arguments.e}.')
                 self.__generate(source)
-            elif arguments.g in Constants.GROUP_TYPES and arguments.g not in Constants.NESTED_OPTIONS:
+            elif arguments.g in [*Constants.GROUP_TYPES, Constants.ABSTRACT] and \
+                    arguments.g not in Constants.NESTED_OPTIONS:
                 wb = f'{arguments.e}{Constants.EXCEL_EXTENSION}'
                 wb = f'{Constants.REF_DATA_SCHEMA_WORKBOOK_PREFIX}{wb}' \
                     if arguments.g == Constants.REFERENCE_DATA_GROUP_TYPE else wb
@@ -120,7 +121,7 @@ class ProposalGenerator(object):
         self.workbook = OsduProposalTemplate(workbook)
         self.workbook_path = workbook
         self.entity_prp = self.__create_entity_properties(group_type)
-        self.generated = {Constants.PROPERTIES: {}}
+        self.__default_properties(group_type)
         self.__setup_main_sheet(self.generated)
         if group_type not in [Constants.ABSTRACT, 'data-collection', 'manifests', 'type']:
             self.__set_included_fragment_defaults(self.entity_prp)
@@ -128,6 +129,11 @@ class ProposalGenerator(object):
             self.workbook.add_virtual_properties_sheet(self.virtual_properties)
         os.makedirs(os.path.dirname(self.workbook_path), exist_ok=True)
         self.workbook.save()
+
+    def __default_properties(self, group_type: str):
+        self.generated = {Constants.PROPERTIES: {}}
+        if group_type == Constants.CONTENT:
+            self.generated = {Constants.ALL_OF: [{Constants.D_REF: '../abstract/AbstractContent.1.0.0.json'}]}
 
     def __setup_main_sheet(self, schema=None) -> Worksheet:
         ws = self.workbook.add_main_sheet(self.entity_prp)
@@ -156,7 +162,8 @@ class ProposalGenerator(object):
     def __scan_properties(self, ws: WS, schema=None, start_idx=0):
         if schema is None:
             schema = self.generated
-            if self.entity_prp[Pgc.HDR_GTY] not in ['abstract', 'data-collection', 'manifest']:
+            if self.entity_prp[Pgc.HDR_GTY] not in [Constants.ABSTRACT, Constants.DATA_COLLECTION,
+                                                    Constants.MANIFEST, Constants.CONTENT]:
                 schema = schema.get(Constants.PROPERTIES, {}).get(Constants.SYS_DATA, {})
                 if len(schema) == 0:  # try SDU
                     schema = self.generated.get(Constants.PROPERTIES, {}).get(Constants.SYS_DATA.title(), {})
@@ -209,7 +216,7 @@ class ProposalGenerator(object):
 
     def __make_property_record_start(self, name: str, prp: dict, required: list) -> dict:
         result = {Pgc.REC_NAM: name}
-        if isinstance(prp, dict)  and 'oneOf' in prp:
+        if isinstance(prp, dict) and 'oneOf' in prp:
             Logger.error_abort('Error: Proposals do not support "oneOf" JSON keywords. '
                                'Please edit JSON in Authoring manually.')
         else:
@@ -531,8 +538,8 @@ class ProposalGenerator(object):
 
     def __set_virtual_property_defaults(self, result: dict):
         vp = self.generated.get(Constants.OSDU_VIRTUAL_PROPERTIES, {})
-        if len(vp) == 0:
-            group_type = result[Pgc.HDR_GTY]
+        group_type = result[Pgc.HDR_GTY]
+        if not vp and group_type not in [Constants.ABSTRACT, Constants.CONTENT]:
             if group_type == Constants.MASTER_DATA_FACILITY:
                 priorities = [{Constants.PATH: 'data.FacilityName'}]
             elif group_type == Constants.MASTER_DATA_PROJECT:

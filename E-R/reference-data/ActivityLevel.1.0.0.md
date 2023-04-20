@@ -10,6 +10,7 @@ Proposed reference values: L1, L2, L3, L4, L5, L6
 * Schema status: PUBLISHED
 * Governance Authorities: osdu
 * Reference value type, governance model: FIXED
+* Reference value workbook [ActivityLevel.1.0.0.xlsx](../../ReferenceValues/Published/ActivityLevel.1.0.0.xlsx)
 * Link to &rarr; Proposal workbook [schema-ActivityLevel.1.0.0.xlsx](../../Proposals/reference-data/schema-ActivityLevel.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema ActivityLevel.1.0.0.json](../../Authoring/reference-data/ActivityLevel.1.0.0.json)
 * Link to &rarr; [Generated Schema ActivityLevel.1.0.0.json](../../Generated/reference-data/ActivityLevel.1.0.0.json)
@@ -132,6 +133,7 @@ Proposed reference values: L1, L2, L3, L4, L5, L6
 * Governance: FIXED
 * The table below shows all 10 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [ActivityLevel](../../ReferenceValues/Manifests/reference-data/FIXED/ActivityLevel.1.0.0.json).
+* Link to the reference value workbook for &rarr; [ActivityLevel.1.0.0.xlsx](../../ReferenceValues/Published/ActivityLevel.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--ActivityLevel:`|Code|Name|Alias|Description|AttributionAuthority|ID|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|

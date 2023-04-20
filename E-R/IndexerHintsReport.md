@@ -20,6 +20,7 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |Kind|Cumulative Name|Indexer Hint|Comment|
 |----|----|----|----|
 |&rarr; [osdu:wks:AbstractActivityParameter:1.0.0](abstract/AbstractActivityParameter.1.0.0.md)|Keys[]|object (default)|-|
+|&rarr; [osdu:wks:AbstractActivityParameter:1.1.0](abstract/AbstractActivityParameter.1.1.0.md)|Keys[]|object (default)|-|
 |&rarr; [osdu:wks:AbstractAnyCrsFeatureCollection:1.0.0](abstract/AbstractAnyCrsFeatureCollection.1.0.0.md)|features[]|object (default)|FeatureCollection-like structure indexed as GeoJSON|
 |&rarr; [osdu:wks:AbstractAnyCrsFeatureCollection:1.0.0](abstract/AbstractAnyCrsFeatureCollection.1.0.0.md)|features[].geometry.geometries[]|object (default)|FeatureCollection-like structure indexed as GeoJSON|
 |&rarr; [osdu:wks:AbstractAnyCrsFeatureCollection:1.1.0](abstract/AbstractAnyCrsFeatureCollection.1.1.0.md)|features[]|object (default)|FeatureCollection-like structure indexed as GeoJSON|
@@ -66,6 +67,9 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:AbstractProjectActivity:1.1.0](abstract/AbstractProjectActivity.1.1.0.md)|Parameters[]|nested|-|
 |&rarr; [osdu:wks:AbstractProjectActivity:1.1.0](abstract/AbstractProjectActivity.1.1.0.md)|Parameters[].Keys[]|object (default)|-|
 |&rarr; [osdu:wks:AbstractProjectActivity:1.1.0](abstract/AbstractProjectActivity.1.1.0.md)|ActivityStates[]|flattened|-|
+|&rarr; [osdu:wks:AbstractProjectActivity:1.2.0](abstract/AbstractProjectActivity.1.2.0.md)|Parameters[]|nested|-|
+|&rarr; [osdu:wks:AbstractProjectActivity:1.2.0](abstract/AbstractProjectActivity.1.2.0.md)|Parameters[].Keys[]|object (default)|-|
+|&rarr; [osdu:wks:AbstractProjectActivity:1.2.0](abstract/AbstractProjectActivity.1.2.0.md)|ActivityStates[]|flattened|-|
 |&rarr; [osdu:wks:AbstractReferencePropertyType:1.1.0](abstract/AbstractReferencePropertyType.1.1.0.md)|FacetIDs[]|object (default)|-|
 |&rarr; [osdu:wks:AbstractReferenceType:1.0.0](abstract/AbstractReferenceType.1.0.0.md)|NameAlias[]|nested|-|
 |&rarr; [osdu:wks:AbstractRepresentation:1.0.0](abstract/AbstractRepresentation.1.0.0.md)|IndexableElementCount[]|object (default)|-|
@@ -87,6 +91,10 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:AbstractWPCActivity:1.1.0](abstract/AbstractWPCActivity.1.1.0.md)|Parameters[].Keys[]|object (default)|-|
 |&rarr; [osdu:wks:AbstractWPCActivity:1.1.0](abstract/AbstractWPCActivity.1.1.0.md)|SoftwareSpecifications[]|flattened|-|
 |&rarr; [osdu:wks:AbstractWPCActivity:1.1.0](abstract/AbstractWPCActivity.1.1.0.md)|ActivityStates[]|flattened|-|
+|&rarr; [osdu:wks:AbstractWPCActivity:1.2.0](abstract/AbstractWPCActivity.1.2.0.md)|Parameters[]|nested|-|
+|&rarr; [osdu:wks:AbstractWPCActivity:1.2.0](abstract/AbstractWPCActivity.1.2.0.md)|Parameters[].Keys[]|object (default)|-|
+|&rarr; [osdu:wks:AbstractWPCActivity:1.2.0](abstract/AbstractWPCActivity.1.2.0.md)|SoftwareSpecifications[]|flattened|-|
+|&rarr; [osdu:wks:AbstractWPCActivity:1.2.0](abstract/AbstractWPCActivity.1.2.0.md)|ActivityStates[]|flattened|-|
 |&rarr; [osdu:wks:AbstractWPCGroupType:1.0.0](abstract/AbstractWPCGroupType.1.0.0.md)|Artefacts[]|flattened|-|
 |&rarr; [osdu:wks:AbstractWPCGroupType:1.0.0](abstract/AbstractWPCGroupType.1.0.0.md)|TechnicalAssurances[]|nested|-|
 |&rarr; [osdu:wks:AbstractWPCGroupType:1.0.0](abstract/AbstractWPCGroupType.1.0.0.md)|TechnicalAssurances[].Reviewers[]|object (default)|-|
@@ -98,6 +106,14 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:AbstractWPCGroupType:1.1.0](abstract/AbstractWPCGroupType.1.1.0.md)|TechnicalAssurances[].AcceptableUsage[]|flattened|-|
 |&rarr; [osdu:wks:AbstractWPCGroupType:1.1.0](abstract/AbstractWPCGroupType.1.1.0.md)|TechnicalAssurances[].UnacceptableUsage[]|flattened|-|
 |&rarr; [osdu:wks:AbstractWPCGroupType:1.1.0](abstract/AbstractWPCGroupType.1.1.0.md)|NameAliases[]|nested|-|
+
+[Back to TOC](#TOC)
+
+## Pseudo-Group-Type content
+
+|Kind|Cumulative Name|Indexer Hint|Comment|
+|----|----|----|----|
+|&rarr; [osdu:wks:content--SeismicHistogram:1.0.0](content/SeismicHistogram.1.0.0.md)|Histograms[]|object (default)|-|
 
 [Back to TOC](#TOC)
 
@@ -1114,6 +1130,18 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:work-product-component--Activity:1.2.0](work-product-component/Activity.1.2.0.md)|data.Parameters[].Keys[]|object (default)|-|
 |&rarr; [osdu:wks:work-product-component--Activity:1.2.0](work-product-component/Activity.1.2.0.md)|data.SoftwareSpecifications[]|flattened|-|
 |&rarr; [osdu:wks:work-product-component--Activity:1.2.0](work-product-component/Activity.1.2.0.md)|data.ActivityStates[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--Activity:1.3.0](work-product-component/Activity.1.3.0.md)|data.Artefacts[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--Activity:1.3.0](work-product-component/Activity.1.3.0.md)|data.TechnicalAssurances[]|nested|-|
+|&rarr; [osdu:wks:work-product-component--Activity:1.3.0](work-product-component/Activity.1.3.0.md)|data.TechnicalAssurances[].Reviewers[]|object (default)|-|
+|&rarr; [osdu:wks:work-product-component--Activity:1.3.0](work-product-component/Activity.1.3.0.md)|data.TechnicalAssurances[].AcceptableUsage[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--Activity:1.3.0](work-product-component/Activity.1.3.0.md)|data.TechnicalAssurances[].UnacceptableUsage[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--Activity:1.3.0](work-product-component/Activity.1.3.0.md)|data.NameAliases[]|nested|-|
+|&rarr; [osdu:wks:work-product-component--Activity:1.3.0](work-product-component/Activity.1.3.0.md)|data.GeoContexts[]|nested|-|
+|&rarr; [osdu:wks:work-product-component--Activity:1.3.0](work-product-component/Activity.1.3.0.md)|data.LineageAssertions[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--Activity:1.3.0](work-product-component/Activity.1.3.0.md)|data.Parameters[]|nested|-|
+|&rarr; [osdu:wks:work-product-component--Activity:1.3.0](work-product-component/Activity.1.3.0.md)|data.Parameters[].Keys[]|object (default)|-|
+|&rarr; [osdu:wks:work-product-component--Activity:1.3.0](work-product-component/Activity.1.3.0.md)|data.SoftwareSpecifications[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--Activity:1.3.0](work-product-component/Activity.1.3.0.md)|data.ActivityStates[]|flattened|-|
 |&rarr; [osdu:wks:work-product-component--AquiferInterpretation:1.0.0](work-product-component/AquiferInterpretation.1.0.0.md)|data.Artefacts[]|flattened|-|
 |&rarr; [osdu:wks:work-product-component--AquiferInterpretation:1.0.0](work-product-component/AquiferInterpretation.1.0.0.md)|data.TechnicalAssurances[]|nested|-|
 |&rarr; [osdu:wks:work-product-component--AquiferInterpretation:1.0.0](work-product-component/AquiferInterpretation.1.0.0.md)|data.TechnicalAssurances[].Reviewers[]|object (default)|-|

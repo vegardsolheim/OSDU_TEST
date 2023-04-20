@@ -10,6 +10,7 @@ The wellbore marker property catalog for e.g. WellboreMarkerSet data.AvailableMa
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
+* Reference value workbook [MarkerPropertyType.1.0.0.xlsx](../../ReferenceValues/Published/MarkerPropertyType.1.0.0.xlsx)
 * Link to &rarr; Proposal workbook [schema-MarkerPropertyType.1.0.0.xlsx](../../Proposals/reference-data/schema-MarkerPropertyType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema MarkerPropertyType.1.0.0.json](../../Authoring/reference-data/MarkerPropertyType.1.0.0.json)
 * Link to &rarr; [Generated Schema MarkerPropertyType.1.0.0.json](../../Generated/reference-data/MarkerPropertyType.1.0.0.json)
@@ -148,6 +149,7 @@ The wellbore marker property catalog for e.g. WellboreMarkerSet data.AvailableMa
 * Governance: OPEN
 * The table below shows all 63 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [MarkerPropertyType](../../ReferenceValues/Manifests/reference-data/OPEN/MarkerPropertyType.1.0.0.json).
+* Link to the reference value workbook for &rarr; [MarkerPropertyType.1.0.0.xlsx](../../ReferenceValues/Published/MarkerPropertyType.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--MarkerPropertyType:`|Code|Name|Alias|Description|RelationshipTargetKind|ValueCount|ValueType|Source|CommitDate|PropertyType|UnitQuantityID|NameAlias|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

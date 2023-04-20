@@ -10,6 +10,7 @@ The Perforating Gun Charge Size used in a perforation interval. The value is a n
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
+* Reference value workbook [PerforationGunChargeSize.1.0.0.xlsx](../../ReferenceValues/Published/PerforationGunChargeSize.1.0.0.xlsx)
 * Link to &rarr; Proposal workbook [schema-PerforationGunChargeSize.1.0.0.xlsx](../../Proposals/reference-data/schema-PerforationGunChargeSize.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema PerforationGunChargeSize.1.0.0.json](../../Authoring/reference-data/PerforationGunChargeSize.1.0.0.json)
 * Link to &rarr; [Generated Schema PerforationGunChargeSize.1.0.0.json](../../Generated/reference-data/PerforationGunChargeSize.1.0.0.json)
@@ -132,6 +133,7 @@ The Perforating Gun Charge Size used in a perforation interval. The value is a n
 * Governance: OPEN
 * The table below shows all 38 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [PerforationGunChargeSize](../../ReferenceValues/Manifests/reference-data/OPEN/PerforationGunChargeSize.1.0.0.json).
+* Link to the reference value workbook for &rarr; [PerforationGunChargeSize.1.0.0.xlsx](../../ReferenceValues/Published/PerforationGunChargeSize.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--PerforationGunChargeSize:`|Code|Name|Alias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|

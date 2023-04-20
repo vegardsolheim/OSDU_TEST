@@ -10,6 +10,7 @@ Product Type [Well Product Type] is the physical product(s) that can be attribut
 * Schema status: PUBLISHED
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
+* Reference value workbook [WellProductType.1.0.0.xlsx](../../ReferenceValues/Published/WellProductType.1.0.0.xlsx)
 * **Migration Guide (M12)** [`osdu:wks:reference-data--WellProductType:1.0.0`](../../Guides/MigrationGuides/M12/WellProductType.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-WellProductType.1.0.0.xlsx](../../Proposals/reference-data/schema-WellProductType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema WellProductType.1.0.0.json](../../Authoring/reference-data/WellProductType.1.0.0.json)
@@ -133,6 +134,7 @@ Product Type [Well Product Type] is the physical product(s) that can be attribut
 * Governance: OPEN
 * The table below shows all 43 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [WellProductType](../../ReferenceValues/Manifests/reference-data/OPEN/WellProductType.1.0.0.json).
+* Link to the reference value workbook for &rarr; [WellProductType.1.0.0.xlsx](../../ReferenceValues/Published/WellProductType.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--WellProductType:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|AttributionPublication|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

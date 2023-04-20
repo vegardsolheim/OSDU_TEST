@@ -10,6 +10,7 @@ Reason why the perforation interval was constructed.
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
+* Reference value workbook [PerforationIntervalReason.1.0.0.xlsx](../../ReferenceValues/Published/PerforationIntervalReason.1.0.0.xlsx)
 * Link to &rarr; Proposal workbook [schema-PerforationIntervalReason.1.0.0.xlsx](../../Proposals/reference-data/schema-PerforationIntervalReason.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema PerforationIntervalReason.1.0.0.json](../../Authoring/reference-data/PerforationIntervalReason.1.0.0.json)
 * Link to &rarr; [Generated Schema PerforationIntervalReason.1.0.0.json](../../Generated/reference-data/PerforationIntervalReason.1.0.0.json)
@@ -132,6 +133,7 @@ Reason why the perforation interval was constructed.
 * Governance: OPEN
 * The table below shows all 7 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [PerforationIntervalReason](../../ReferenceValues/Manifests/reference-data/OPEN/PerforationIntervalReason.1.0.0.json).
+* Link to the reference value workbook for &rarr; [PerforationIntervalReason.1.0.0.xlsx](../../ReferenceValues/Published/PerforationIntervalReason.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--PerforationIntervalReason:`|Code|Name|Alias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|

@@ -10,6 +10,7 @@ Used to describe the type of activity the data results - such as RunActivity, Pu
 * Schema status: PUBLISHED
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
+* Reference value workbook [ActivityType.1.0.0.xlsx](../../ReferenceValues/Published/ActivityType.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema ActivityType.1.0.0.json](../../Authoring/reference-data/ActivityType.1.0.0.json)
 * Link to &rarr; [Generated Schema ActivityType.1.0.0.json](../../Generated/reference-data/ActivityType.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource ActivityType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/ActivityType.1.0.0.json)
@@ -122,6 +123,7 @@ Used to describe the type of activity the data results - such as RunActivity, Pu
 * Governance: LOCAL
 * The table below shows all 2 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [ActivityType](../../ReferenceValues/Manifests/reference-data/LOCAL/ActivityType.1.0.0.json).
+* Link to the reference value workbook for &rarr; [ActivityType.1.0.0.xlsx](../../ReferenceValues/Published/ActivityType.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--ActivityType:`|Code|Name|Alias|Description|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

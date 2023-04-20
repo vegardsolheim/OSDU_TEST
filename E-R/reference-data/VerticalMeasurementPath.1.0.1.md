@@ -10,6 +10,7 @@ The type of distance of a point relative to a defined reference point.
 * Schema status: PUBLISHED
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
+* Reference value workbook [VerticalMeasurementPath.1.0.1.xlsx](../../ReferenceValues/Published/VerticalMeasurementPath.1.0.1.xlsx)
 * **Migration Guide (M15)** [`osdu:wks:reference-data--VerticalMeasurementPath:1.0.0` &rarr; `osdu:wks:reference-data--VerticalMeasurementPath:1.0.1`](../../Guides/MigrationGuides/M15/VerticalMeasurementPath.1.0.0.md)
 * Link to &rarr; [Authoring Schema VerticalMeasurementPath.1.0.1.json](../../Authoring/reference-data/VerticalMeasurementPath.1.0.1.json)
 * Link to &rarr; [Generated Schema VerticalMeasurementPath.1.0.1.json](../../Generated/reference-data/VerticalMeasurementPath.1.0.1.json)
@@ -124,6 +125,7 @@ The type of distance of a point relative to a defined reference point.
 * Governance: OPEN
 * The table below shows all 6 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [VerticalMeasurementPath](../../ReferenceValues/Manifests/reference-data/OPEN/VerticalMeasurementPath.1.0.1.json).
+* Link to the reference value workbook for &rarr; [VerticalMeasurementPath.1.0.1.xlsx](../../ReferenceValues/Published/VerticalMeasurementPath.1.0.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--VerticalMeasurementPath:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|AttributionPublication|Source|CommitDate|InactiveIndicator|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

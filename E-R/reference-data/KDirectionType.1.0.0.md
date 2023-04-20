@@ -10,6 +10,7 @@ An enumeration for the K-Direction based on the RESQML model, i.e. up, down, not
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
+* Reference value workbook [KDirectionType.1.0.0.xlsx](../../ReferenceValues/Published/KDirectionType.1.0.0.xlsx)
 * Link to &rarr; Proposal workbook [schema-KDirectionType.1.0.0.xlsx](../../Proposals/reference-data/schema-KDirectionType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema KDirectionType.1.0.0.json](../../Authoring/reference-data/KDirectionType.1.0.0.json)
 * Link to &rarr; [Generated Schema KDirectionType.1.0.0.json](../../Generated/reference-data/KDirectionType.1.0.0.json)
@@ -132,6 +133,7 @@ An enumeration for the K-Direction based on the RESQML model, i.e. up, down, not
 * Governance: FIXED
 * The table below shows all 3 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [KDirectionType](../../ReferenceValues/Manifests/reference-data/FIXED/KDirectionType.1.0.0.json).
+* Link to the reference value workbook for &rarr; [KDirectionType.1.0.0.xlsx](../../ReferenceValues/Published/KDirectionType.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--KDirectionType:`|Code|Name|Alias|Description|AttributionAuthority|AttributionPublication|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|

@@ -10,6 +10,7 @@ Profile Type [Well Profile Type, Wellbore Trajectory Type] is the general geomet
 * Schema status: PUBLISHED
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
+* Reference value workbook [WellboreTrajectoryType.1.0.0.xlsx](../../ReferenceValues/Published/WellboreTrajectoryType.1.0.0.xlsx)
 * **Migration Guide (M12)** [`osdu:wks:reference-data--WellboreTrajectoryType:1.0.0`](../../Guides/MigrationGuides/M12/WellboreTrajectoryType.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-WellboreTrajectoryType.1.0.0.xlsx](../../Proposals/reference-data/schema-WellboreTrajectoryType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema WellboreTrajectoryType.1.0.0.json](../../Authoring/reference-data/WellboreTrajectoryType.1.0.0.json)
@@ -133,6 +134,7 @@ Profile Type [Well Profile Type, Wellbore Trajectory Type] is the general geomet
 * Governance: OPEN
 * The table below shows all 11 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [WellboreTrajectoryType](../../ReferenceValues/Manifests/reference-data/OPEN/WellboreTrajectoryType.1.0.0.json).
+* Link to the reference value workbook for &rarr; [WellboreTrajectoryType.1.0.0.xlsx](../../ReferenceValues/Published/WellboreTrajectoryType.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--WellboreTrajectoryType:`|Code|Name|Alias|Description|AttributionAuthority|AttributionPublication|Source|CommitDate|NameAlias|InactiveIndicator|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

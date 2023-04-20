@@ -10,6 +10,7 @@ The reason why a Wellbore has been drilled.
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
+* Reference value workbook [WellboreReason.1.0.0.xlsx](../../ReferenceValues/Authoring/WellboreReason.1.0.0.xlsx)
 * Link to &rarr; Proposal workbook [schema-WellboreReason.1.0.0.xlsx](../../Proposals/reference-data/schema-WellboreReason.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema WellboreReason.1.0.0.json](../../Authoring/reference-data/WellboreReason.1.0.0.json)
 * Link to &rarr; [Generated Schema WellboreReason.1.0.0.json](../../Generated/reference-data/WellboreReason.1.0.0.json)
@@ -133,6 +134,7 @@ The reason why a Wellbore has been drilled.
 * Governance: OPEN
 * The table below shows all 14 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [WellboreReason](../../ReferenceValues/Manifests/reference-data/OPEN/WellboreReason.1.0.0.json).
+* Link to the reference value workbook for &rarr; [WellboreReason.1.0.0.xlsx](../../ReferenceValues/Authoring/WellboreReason.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--WellboreReason:`|Code|Name|Alias|Description|AttributionAuthority|AttributionPublication|AttributionRevision|IsTechnicalSideTrack|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
