@@ -386,7 +386,7 @@
 |&rarr; [`osdu:wks:reference-data--ParameterKind:1.0.0`](../reference-data/ParameterKind.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--ParameterRole:1.0.0`](../reference-data/ParameterRole.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--ParameterType:1.0.0`](../reference-data/ParameterType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
-|&rarr; [`osdu:wks:reference-data--ParentMatchingRuleSets:1.0.0`](../reference-data/ParentMatchingRuleSets.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--ParentMatchingRuleSets:1.0.0`](../reference-data/ParentMatchingRuleSets.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--PerforationCentralizationMethodType:1.0.0`](../reference-data/PerforationCentralizationMethodType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--PerforationConveyedMethod:1.0.0`](../reference-data/PerforationConveyedMethod.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--PerforationGunCarrierCategory:1.0.0`](../reference-data/PerforationGunCarrierCategory.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
@@ -731,5 +731,5 @@
 |&rarr; [`osdu:wks:AbstractWPCActivity:1.2.0`](../abstract/AbstractWPCActivity.1.2.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:content--SeismicHistogram:1.0.0`](../content/SeismicHistogram.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:dataset--File.SeismicHistogram:1.0.0`](../dataset/File.SeismicHistogram.1.0.0.md)|**New schema**|PUBLISHED|-|
-|&rarr; [`osdu:wks:reference-data--ParentMatchingRuleSets:1.0.0`](../reference-data/ParentMatchingRuleSets.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--ParentMatchingRuleSets:1.0.0`](../reference-data/ParentMatchingRuleSets.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:work-product-component--Activity:1.3.0`](../work-product-component/Activity.1.3.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|

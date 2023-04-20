@@ -70,7 +70,7 @@
     "CommitDate": "2021-02-08T21:36:40-05:00",
     "NamespaceID": "namespace:reference-data--ExternalCatalogNamespace:EDS:",
     "SourceKind": "wellbore",
-    "TargetKind": "osdu:wks:master-data--Wellbore:",
+    "TargetKind": "osdu:wks:master-data--Wellbore:1.",
     "MatchingRuleSets": [
       {
         "RuleName": "Match by UWI",
@@ -78,8 +78,8 @@
         "Conditions": [
           {
             "SourceProperty": "uwi",
-            "TargetKind": "osdu:wks:master-data--Well:",
-            "TargetProperty": "index.WellUWI",
+            "TargetKind": "osdu:wks:master-data--Well:1.",
+            "TargetProperty": "data.WellUWI",
             "NumericalTolerance": 12345.6
           }
         ]

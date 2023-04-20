@@ -4,7 +4,7 @@
   "$schema": "http://json-schema.org/draft-07/schema#",
   "x-osdu-schema-source": "osdu:wks:reference-data--ParentMatchingRuleSets:1.0.0",
   "title": "ParentMatchingRuleSets",
-  "description": "Given a",
+  "description": "Given a namespace, source and target schema kinds, provide matching rule sets to configure external to target object matching.",
   "type": "object",
   "properties": {
     "id": {
@@ -122,7 +122,7 @@
               "type": "string",
               "title": "Target Kind",
               "description": "An optional type identifier in the scope of the target platform.",
-              "example": "osdu:wks:master-data--Wellbore:"
+              "example": "osdu:wks:master-data--Wellbore:1."
             },
             "MatchingRuleSets": {
               "type": "array",
@@ -164,13 +164,13 @@
                           "type": "string",
                           "title": "Target Kind",
                           "description": "The target kind to query for.",
-                          "example": "osdu:wks:master-data--Well:"
+                          "example": "osdu:wks:master-data--Well:1."
                         },
                         "TargetProperty": {
                           "type": "string",
                           "title": "Target Property",
                           "description": "The target property path to search TargetKind instances with the value of the SourceProperty",
-                          "example": "index.WellUWI"
+                          "example": "data.WellUWI"
                         },
                         "NumericalTolerance": {
                           "type": "number",
@@ -205,7 +205,7 @@
     "legal"
   ],
   "additionalProperties": false,
-  "x-osdu-review-status": "Pending",
+  "x-osdu-review-status": "Accepted",
   "x-osdu-governance-model": "LOCAL",
   "x-osdu-governance-authorities": [
     "Platform Operators"

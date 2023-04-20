@@ -23,7 +23,7 @@
       "data": {
         "Name": "Match wellbore parent",
         "Description": "The matching rules to identify a parent Well for a Wellbore in the EDS matching namespace.",
-        "NamespaceID": "namespace:reference-data--ExternalCatalogNamespace:EDS:",
+        "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:EDS:",
         "Code": "EDS.WellboreParentMatch",
         "SourceKind": "wellbore",
         "TargetKind": "osdu:wks:master-data--Wellbore:1.",
@@ -66,8 +66,64 @@
             ]
           }
         ],
-        "Source": "Workbook ReferenceValues/Authoring/ParentMatchingRuleSets.1.0.0.xlsx; commit SHA 4681051d.",
-        "CommitDate": "2023-03-27T07:00:37+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ParentMatchingRuleSets.1.0.0.xlsx; commit SHA f2ee112d.",
+        "CommitDate": "2023-04-20T12:25:07+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ParentMatchingRuleSets:EDS.RelatedBasinMatch",
+      "kind": "osdu:wks:reference-data--ParentMatchingRuleSets:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Match Basin",
+        "Description": "Matching rules to identify a related Basin in the EDS matching namespace.",
+        "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:EDS:",
+        "Code": "EDS.RelatedBasinMatch",
+        "SourceKind": "basin",
+        "TargetKind": "osdu:wks:master-data--Basin:1.",
+        "MatchingRuleSets": [
+          {
+            "RuleName": "BasinMatchingrules",
+            "Description": "Match by (synthetic id)ID, Basin Name.",
+            "Conditions": [
+              {
+                "SourceProperty": "Basin.BasinName",
+                "TargetKind": "master-data--Basin:1.",
+                "TargetProperty": "BasinName",
+                "Description": "Compare BasinName with BasinName"
+              },
+              {
+                "SourceProperty": "id",
+                "TargetKind": "master-data--Basin:1.",
+                "TargetProperty": "BasinName",
+                "Description": "Compare BasinId with BasinName"
+              },
+              {
+                "SourceProperty": "BasinName",
+                "TargetKind": "master-data--Basin:1.",
+                "TargetProperty": "id",
+                "Description": "Compare BasinName with basinid"
+              }
+            ]
+          }
+        ],
+        "Source": "Workbook ReferenceValues/Authoring/ParentMatchingRuleSets.1.0.0.xlsx; commit SHA f2ee112d.",
+        "CommitDate": "2023-04-20T12:25:07+00:00"
       }
     }
   ]
