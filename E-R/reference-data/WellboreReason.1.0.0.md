@@ -10,7 +10,8 @@ The reason why a Wellbore has been drilled.
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [WellboreReason.1.0.0.xlsx](../../ReferenceValues/Authoring/WellboreReason.1.0.0.xlsx)
+* **Superseded by** &rarr; [`osdu:wks:reference-data--WellboreReason:1.0.1`](WellboreReason.1.0.1.md)
+* **Migration Guide (M18)** [`osdu:wks:reference-data--WellboreReason:1.0.0` &rarr; `osdu:wks:reference-data--WellboreReason:1.0.1`](../../Guides/MigrationGuides/M18/WellboreReason.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-WellboreReason.1.0.0.xlsx](../../Proposals/reference-data/schema-WellboreReason.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema WellboreReason.1.0.0.json](../../Authoring/reference-data/WellboreReason.1.0.0.json)
 * Link to &rarr; [Generated Schema WellboreReason.1.0.0.json](../../Generated/reference-data/WellboreReason.1.0.0.json)
@@ -128,30 +129,31 @@ The reason why a Wellbore has been drilled.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for WellboreReason.1.0.0
+# Reference Values for WellboreReason.1.0.1
 
-* Status: Authoring
+* **Note:** The example records refer to a newer schema version WellboreReason.1.0.1.
+* Status: Published
 * Governance: OPEN
 * The table below shows all 14 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [WellboreReason](../../ReferenceValues/Manifests/reference-data/OPEN/WellboreReason.1.0.0.json).
-* Link to the reference value workbook for &rarr; [WellboreReason.1.0.0.xlsx](../../ReferenceValues/Authoring/WellboreReason.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [WellboreReason](../../ReferenceValues/Manifests/reference-data/OPEN/WellboreReason.1.0.1.json).
+* Link to the reference value workbook for &rarr; [WellboreReason.1.0.1.xlsx](../../ReferenceValues/Published/WellboreReason.1.0.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--WellboreReason:`|Code|Name|Alias|Description|AttributionAuthority|AttributionPublication|AttributionRevision|IsTechnicalSideTrack|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|AccidentalSidetrack|AccidentalSidetrack|Accidental Sidetrack|-|Wellbore was accidentally drilled from parent wellbore - unintentional sidetrack|Shell|Donation|M16|False|Workbook ReferenceValues/Authoring/WellboreReason.1.0.0.xlsx; commit SHA c1ec0f8f.|2023-01-12T16:10:13+00:00|
-|CollisionRisk|CollisionRisk|Collision Risk|-|Wellbore drilled to address anti-collision risk of previous wellbore|Shell|Donation|M16|False|Workbook ReferenceValues/Authoring/WellboreReason.1.0.0.xlsx; commit SHA c1ec0f8f.|2023-01-12T16:10:13+00:00|
-|DeviationControl|DeviationControl|Deviation Control|-|Wellbore constructed to resolve wellbore trajectory problem e.g. off plan|Shell|Donation|M16|False|Workbook ReferenceValues/Authoring/WellboreReason.1.0.0.xlsx; commit SHA c1ec0f8f.|2023-01-12T16:10:13+00:00|
-|HoleCondition|HoleCondition|Hole Condition|-|Wellbore constructed due to hole condition issues in previous wellbore|Shell|Donation|M16|False|Workbook ReferenceValues/Authoring/WellboreReason.1.0.0.xlsx; commit SHA c1ec0f8f.|2023-01-12T16:10:13+00:00|
-|LocatorHole|LocatorHole|Locator Hole|-|Wellbore drilled as subsurface locator|Shell|Donation|M16|False|Workbook ReferenceValues/Authoring/WellboreReason.1.0.0.xlsx; commit SHA c1ec0f8f.|2023-01-12T16:10:13+00:00|
-|LostHole|LostHole|Lost Hole|-|Wellbore was abandoned e.g. bypassed|Shell|Donation|M16|False|Workbook ReferenceValues/Authoring/WellboreReason.1.0.0.xlsx; commit SHA c1ec0f8f.|2023-01-12T16:10:13+00:00|
-|MainWellbore|MainWellbore|Main Wellbore|-|Initial Wellbore planned for the Well|Shell|Donation|M16|False|Workbook ReferenceValues/Authoring/WellboreReason.1.0.0.xlsx; commit SHA c1ec0f8f.|2023-01-12T16:10:13+00:00|
-|NewGeologicalTarget|NewGeologicalTarget|New Geological Target|-|Wellbore constructed to drill to changed/new subsurface target location|Shell|Donation|M16|True|Workbook ReferenceValues/Authoring/WellboreReason.1.0.0.xlsx; commit SHA c1ec0f8f.|2023-01-12T16:10:13+00:00|
-|NewLateralLeg|NewLateralLeg|New Lateral Leg|-|Wellbore constructed as a leg in a multi-lateral well|Shell|Donation|M16|True|Workbook ReferenceValues/Authoring/WellboreReason.1.0.0.xlsx; commit SHA c1ec0f8f.|2023-01-12T16:10:13+00:00|
-|PilotHole|PilotHole|Pilot Hole|-|Wellbore drilled as a small diameter pilot hole|Shell|Donation|M16|False|Workbook ReferenceValues/Authoring/WellboreReason.1.0.0.xlsx; commit SHA c1ec0f8f.|2023-01-12T16:10:13+00:00|
-|ProgramChange|ProgramChange|Program Change|-|Wellbore constructed due to change in well program|Shell|Donation|M16|True|Workbook ReferenceValues/Authoring/WellboreReason.1.0.0.xlsx; commit SHA e9d9cb25.|2023-01-27T15:03:19+00:00|
-|ReSpudded|ReSpudded|Re-spudded|-|Initial wellbore for re-spudded well e.g. previous well lost due to surface hole problem|Shell|Donation|M16|False|Workbook ReferenceValues/Authoring/WellboreReason.1.0.0.xlsx; commit SHA c1ec0f8f.|2023-01-12T16:10:13+00:00|
-|SidetrackDueToFish|SidetrackDueToFish|Sidetrack due to Fish|-|Wellbore drilled due to previous wellbore being lost due to equipment left in hole.|Shell|Donation|M16|False|Workbook ReferenceValues/Authoring/WellboreReason.1.0.0.xlsx; commit SHA c1ec0f8f.|2023-01-12T16:10:13+00:00|
-|Unspecified|Unspecified|Unspecified|-|Reason for Wellbore not known|Shell|Donation|M16|False|Workbook ReferenceValues/Authoring/WellboreReason.1.0.0.xlsx; commit SHA c1ec0f8f.|2023-01-12T16:10:13+00:00|
+|`id` with prefix `namespace:reference-data--WellboreReason:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|NameAlias|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|AccidentalSidetrack|AccidentalSidetrack|Accidental sidetrack|-|Wellbore was accidentally drilled from parent wellbore - unintentional sidetrack|Shell|Workbook ReferenceValues/Published/WellboreReason.1.0.1.xlsx; commit SHA a9dc71fb.|2023-04-22T08:51:00+00:00|-|
+|Bypass|Bypass|Bypass|-|Recover the original trajectory|PPDM Members|Workbook ReferenceValues/Published/WellboreReason.1.0.1.xlsx; commit SHA a9dc71fb.|2023-04-22T08:51:00+00:00|-|
+|CollisionRisk|CollisionRisk|Collision risk|-|Wellbore drilled to address anti-collision risk of previous wellbore. Redirected to avoid collision with an existing wellbore.|Shell|Workbook ReferenceValues/Published/WellboreReason.1.0.1.xlsx; commit SHA a9dc71fb.|2023-04-22T08:51:00+00:00|-|
+|DeviationControl|DeviationControl|Deviation control|-|Wellbore constructed to resolve wellbore trajectory problem e.g. off plan|Shell|Workbook ReferenceValues/Published/WellboreReason.1.0.1.xlsx; commit SHA a9dc71fb.|2023-04-22T08:51:00+00:00|-|
+|HoleCondition|HoleCondition|Hole condition|-|Wellbore constructed due to hole condition issues in previous wellbore|Shell|Workbook ReferenceValues/Published/WellboreReason.1.0.1.xlsx; commit SHA a9dc71fb.|2023-04-22T08:51:00+00:00|-|
+|LateralLeg|LateralLeg|Lateral Leg|-|Wellbore constructed as a leg in a multi-lateral well|PPDM Members|Workbook ReferenceValues/Published/WellboreReason.1.0.1.xlsx; commit SHA a9dc71fb.|2023-04-22T08:51:00+00:00|-|
+|LocatorHole|LocatorHole|Locator hole|-|Wellbore drilled as subsurface locator|Shell|Workbook ReferenceValues/Published/WellboreReason.1.0.1.xlsx; commit SHA a9dc71fb.|2023-04-22T08:51:00+00:00|-|
+|MainWellbore|MainWellbore|Main wellbore|-|Initial Wellbore planned for the Well|Shell|Workbook ReferenceValues/Published/WellboreReason.1.0.1.xlsx; commit SHA a9dc71fb.|2023-04-22T08:51:00+00:00|-|
+|NewTarget|NewTarget|New target|-|Wellbore constructed to drill to changed/new subsurface target location|PPDM Members|Workbook ReferenceValues/Published/WellboreReason.1.0.1.xlsx; commit SHA a9dc71fb.|2023-04-22T08:51:00+00:00|-|
+|PilotHole|PilotHole|Pilot Hole|-|Wellbore drilled as a small diameter pilot hole|Shell|Workbook ReferenceValues/Published/WellboreReason.1.0.1.xlsx; commit SHA a9dc71fb.|2023-04-22T08:51:00+00:00|-|
+|ProgramChange|ProgramChange|Program change|-|Wellbore constructed due to change in well programme|PPDM Members|Workbook ReferenceValues/Published/WellboreReason.1.0.1.xlsx; commit SHA a9dc71fb.|2023-04-22T08:51:00+00:00|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Programme&nbsp;change",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:IndustryName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|
+|Respud|Respud|Respud|-|Initial wellbore for re-spudded well e.g. previous well lost due to surface hole problem|PPDM Members|Workbook ReferenceValues/Published/WellboreReason.1.0.1.xlsx; commit SHA a9dc71fb.|2023-04-22T08:51:00+00:00|-|
+|SidetrackDueToFish|SidetrackDueToFish|Sidetrack due to fish|-|Wellbore drilled due to previous wellbore being lost due to equipment left in hole.|PPDM Members|Workbook ReferenceValues/Published/WellboreReason.1.0.1.xlsx; commit SHA a9dc71fb.|2023-04-22T08:51:00+00:00|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Bypass&nbsp;due&nbsp;to&nbsp;fish",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:IndustryName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|
+|Unspecified|Unspecified|Unspecified|-|Reason for Wellbore not known|PPDM Members|Workbook ReferenceValues/Published/WellboreReason.1.0.1.xlsx; commit SHA a9dc71fb.|2023-04-22T08:51:00+00:00|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Unknown",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:IndustryName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

@@ -131,6 +131,10 @@
     "AliasName": "PPDM Alias/Alternate Name",
     "OSDU": "BasinType"
   },
+  "Grain Density Measurement Type": {
+    "AliasName": "PPDM List Name",
+    "OSDU": "GrainDensityMeasurementType"
+  },
   "Image Lighting Condition": {
     "AliasName": "PPDM Alias/Alternate Name",
     "OSDU": "ImageLightingCondition"
@@ -170,6 +174,10 @@
   "Outcome": {
     "AliasName": "PPDM Alias/Alternate Name",
     "OSDU": "WellBusinessIntentionOutcome"
+  },
+  "Perforation Phase": {
+    "AliasName": "PPDM List Name",
+    "OSDU": "PerforationGunPhasingType"
   },
   "Play Type": {
     "AliasName": "PPDM Alias/Alternate Name",
@@ -399,6 +407,14 @@
     "AliasName": "PPDM Alias/Alternate Name",
     "OSDU": "VerticalMeasurementType"
   },
+  "WELL_CORE_SAMPLE_ANAL": {
+    "AliasName": "PPDM Table Name",
+    "OSDU": "GrainDensityMeasurementType"
+  },
+  "WELL_PERFORATION": {
+    "AliasName": "PPDM Table Name",
+    "OSDU": "PerforationGunPhasingType"
+  },
   "Well Business Intention": {
     "AliasName": "PPDM List Name",
     "OSDU": "WellBusinessIntention"
@@ -454,6 +470,10 @@
   "Wellbore Marker Type": {
     "AliasName": "PPDM List Name",
     "OSDU": "MarkerType"
+  },
+  "Wellbore Reason": {
+    "AliasName": "PPDM List Name",
+    "OSDU": "WellboreReason"
   },
   "Wellbore Trajectory Type": {
     "AliasName": "PPDM Alias/Alternate Name",

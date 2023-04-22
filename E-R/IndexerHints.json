@@ -1238,6 +1238,9 @@
   "osdu:wks:reference-data--GrainDensityMeasurementType:1.0.0": {
     "data.NameAlias[]": "nested"
   },
+  "osdu:wks:reference-data--GrainDensityMeasurementType:1.0.1": {
+    "data.NameAlias[]": "nested"
+  },
   "osdu:wks:reference-data--GrainSizeAnalysisMethod:1.0.0": {
     "data.NameAlias[]": "nested"
   },
@@ -1892,6 +1895,9 @@
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--WellboreReason:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--WellboreReason:1.0.1": {
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--WellboreTrajectoryType:1.0.0": {

@@ -59,6 +59,12 @@
   "GeoPoliticalEntityType.1.0.1": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Area"
   ],
+  "GrainDensityMeasurementType.1.0.0": [
+    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Grain_Density_Measurement_Type"
+  ],
+  "GrainDensityMeasurementType.1.0.1": [
+    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Grain_Density_Measurement_Type"
+  ],
   "ImageLightingCondition.1.0.1": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Image_Lighting_Type"
   ],
@@ -76,6 +82,9 @@
   ],
   "OrganisationType.1.0.0": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Organization_Type"
+  ],
+  "PerforationGunPhasingType.1.0.0": [
+    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Perforation_Phase"
   ],
   "PlayType.1.0.0": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Well_Play_Type",
@@ -168,6 +177,12 @@
   "WellRole.1.0.0": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Well_Role",
     "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/PPDM/Well_Status_Classification.aspx"
+  ],
+  "WellboreReason.1.0.0": [
+    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Wellbore_Reason"
+  ],
+  "WellboreReason.1.0.1": [
+    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Wellbore_Reason"
   ],
   "WellboreTrajectoryType.1.0.0": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Well_Profile_Type",
