@@ -84,8 +84,7 @@ class Constants(object):
         'nested',
         'nested-allOf',
         'content',
-        'index',
-
+        'index'
     ]
     MIXED_GROUP_TYPES = 'Entity-derived group-type'
     MASTER_DATA_GROUP_TYPE = GROUP_TYPES[0]
@@ -142,6 +141,7 @@ class Constants(object):
     ANY_GROUP_ENTITY_PATTERN_PREFIX = '[\\w\\-\\.]*'
     ANY_KIND_PATTERN = '^[\\w\\-\\.]+:[\\w\\-\\.]+:[\\w\\-\\.]+:[0-9]+.[0-9]+.[0-9]+$'
     ANY_KIND_PATTERN_OPT_SEMVER = '^[\\w\\-\\.]+:[\\w\\-\\.]+:[\\w\\-\\.]+:([0-9]+)?(\\.)?([0-9]+)?(\\.)?([0-9]+)?$'
+    ANY_KIND_PATTERN_MAJ_SEMVER = '^[\\w\\-\\.]+:[\\w\\-\\.]+:[\\w\\-\\.]+:[0-9]+.$'
     ANY_REFERENCE_DATA_KIND = '^[\\w\\-\\.]+:[\\w\\-\\.]+:reference-data--[\\w\\-\\.]+:([0-9]+)?(.[0-9]+)?(.[0-9]+)?$'
     WILDCARD = '*'
     CARDINALITY_MANY = WILDCARD
@@ -274,7 +274,8 @@ class Constants(object):
         entity_types = []
         if in_pattern is None or in_pattern in [Constants.ANY_KIND_PATTERN,
                                                 Constants.ANY_REFERENCE_DATA_KIND,
-                                                Constants.ANY_KIND_PATTERN_OPT_SEMVER]:
+                                                Constants.ANY_KIND_PATTERN_OPT_SEMVER,
+                                                Constants.ANY_KIND_PATTERN_MAJ_SEMVER]:
             return group_types, entity_types
         elif in_pattern == Constants.ANY_RECORD_ID_PATTERN:
             group_types.append(Constants.ANY_GROUP)
@@ -473,6 +474,27 @@ class Constants(object):
         entity_type = kind.split(':')[2].split(Constants.SEPARATOR_UNESCAPED)[-1]
         version = kind.split(':')[3]
         return f'{entity_type}.{version}'
+
+    @staticmethod
+    def kind_from_file_path(path: str) -> str:
+        return Constants.__entity_or_kind(path, 'kind')
+
+    @staticmethod
+    def entity_from_file_path(path: str) -> str:
+        """entity means group-type--EntityType.SemVersion path must have a file extension"""
+        return Constants.__entity_or_kind(path, 'entity')
+
+    @staticmethod
+    def __entity_or_kind(path: str, what: str) -> str:
+        sep = ':' if what == 'kind' else '.'
+        pfx = f'{Constants.DEFAULT_KIND_AUTHORITY}:{Constants.WKS}:' if what == 'kind' else ''
+        base_name = os.path.splitext(os.path.basename(path))[0]
+        en = '.'.join(base_name.split('.')[:-3])
+        sv = '.'.join(base_name.split('.')[-3:])
+        gt = os.path.basename(os.path.dirname(path))
+        gt = gt if gt in Constants.GROUP_TYPES else Constants.REFERENCE_DATA_GROUP_TYPE  # for reference-value manifests
+        et = en if gt == Constants.ABSTRACT and what == 'kind' else f'{gt}{Constants.SEPARATOR_UNESCAPED}{en}'
+        return f'{pfx}{et}{sep}{sv}'
 
     @staticmethod
     def major_version_from_kind(kind: str) -> str:

@@ -10,6 +10,7 @@ A liquid, solid or gaseous substance used to manipulate the function or properti
 * Schema status: PUBLISHED
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
+* Reference value workbook [AdditiveType.1.0.1.xlsx](../../ReferenceValues/Published/AdditiveType.1.0.1.xlsx)
 * **Migration Guide (M15)** [`osdu:wks:reference-data--AdditiveType:1.0.0` &rarr; `osdu:wks:reference-data--AdditiveType:1.0.1`](../../Guides/MigrationGuides/M15/AdditiveType.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-AdditiveType.1.0.1.xlsx](../../Proposals/reference-data/schema-AdditiveType.1.0.1.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema AdditiveType.1.0.1.json](../../Authoring/reference-data/AdditiveType.1.0.1.json)
@@ -133,6 +134,7 @@ A liquid, solid or gaseous substance used to manipulate the function or properti
 * Governance: OPEN
 * The table below shows all 55 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [AdditiveType](../../ReferenceValues/Manifests/reference-data/OPEN/AdditiveType.1.0.1.json).
+* Link to the reference value workbook for &rarr; [AdditiveType.1.0.1.xlsx](../../ReferenceValues/Published/AdditiveType.1.0.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--AdditiveType:`|Code|Name|Alias|Description|InactiveIndicator|AttributionAuthority|Source|CommitDate|AttributionPublication|NameAlias|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

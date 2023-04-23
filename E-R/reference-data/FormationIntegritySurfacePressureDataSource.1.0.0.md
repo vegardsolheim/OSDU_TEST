@@ -10,6 +10,7 @@ The measurement source for Formation Integrity Surface Pressure readings.
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
+* Reference value workbook [FormationIntegritySurfacePressureDataSource.1.0.0.xlsx](../../ReferenceValues/Published/FormationIntegritySurfacePressureDataSource.1.0.0.xlsx)
 * Link to &rarr; Proposal workbook [schema-FormationIntegritySurfacePressureDataSource.1.0.0.xlsx](../../Proposals/reference-data/schema-FormationIntegritySurfacePressureDataSource.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema FormationIntegritySurfacePressureDataSource.1.0.0.json](../../Authoring/reference-data/FormationIntegritySurfacePressureDataSource.1.0.0.json)
 * Link to &rarr; [Generated Schema FormationIntegritySurfacePressureDataSource.1.0.0.json](../../Generated/reference-data/FormationIntegritySurfacePressureDataSource.1.0.0.json)
@@ -132,6 +133,7 @@ The measurement source for Formation Integrity Surface Pressure readings.
 * Governance: OPEN
 * The table below shows all 2 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [FormationIntegritySurfacePressureDataSource](../../ReferenceValues/Manifests/reference-data/OPEN/FormationIntegritySurfacePressureDataSource.1.0.0.json).
+* Link to the reference value workbook for &rarr; [FormationIntegritySurfacePressureDataSource.1.0.0.xlsx](../../ReferenceValues/Published/FormationIntegritySurfacePressureDataSource.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--FormationIntegritySurfacePressureDataSource:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|(COMPANY: insert comment)|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

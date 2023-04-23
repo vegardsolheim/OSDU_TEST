@@ -10,6 +10,7 @@ Target shape such as point, rectangular etc.
 * Schema status: PUBLISHED
 * Governance Authorities: osdu
 * Reference value type, governance model: OPEN
+* Reference value workbook [TargetShape.1.0.0.xlsx](../../ReferenceValues/Published/TargetShape.1.0.0.xlsx)
 * Link to &rarr; Proposal workbook [schema-TargetShape.1.0.0.xlsx](../../Proposals/reference-data/schema-TargetShape.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema TargetShape.1.0.0.json](../../Authoring/reference-data/TargetShape.1.0.0.json)
 * Link to &rarr; [Generated Schema TargetShape.1.0.0.json](../../Generated/reference-data/TargetShape.1.0.0.json)
@@ -132,6 +133,7 @@ Target shape such as point, rectangular etc.
 * Governance: OPEN
 * The table below shows all 5 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [TargetShape](../../ReferenceValues/Manifests/reference-data/OPEN/TargetShape.1.0.0.json).
+* Link to the reference value workbook for &rarr; [TargetShape.1.0.0.xlsx](../../ReferenceValues/Published/TargetShape.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--TargetShape:`|Code|Name|Alias|Description|AttributionAuthority|ID|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|

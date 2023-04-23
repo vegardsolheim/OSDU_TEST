@@ -10,6 +10,7 @@ Life Cycle [Facility State Type] is a set of major phases that are significant t
 * Schema status: PUBLISHED
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
+* Reference value workbook [FacilityStateType.1.0.0.xlsx](../../ReferenceValues/Published/FacilityStateType.1.0.0.xlsx)
 * Link to &rarr; Proposal workbook [schema-FacilityStateType.1.0.0.xlsx](../../Proposals/reference-data/schema-FacilityStateType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema FacilityStateType.1.0.0.json](../../Authoring/reference-data/FacilityStateType.1.0.0.json)
 * Link to &rarr; [Generated Schema FacilityStateType.1.0.0.json](../../Generated/reference-data/FacilityStateType.1.0.0.json)
@@ -132,6 +133,7 @@ Life Cycle [Facility State Type] is a set of major phases that are significant t
 * Governance: OPEN
 * The table below shows all 5 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [FacilityStateType](../../ReferenceValues/Manifests/reference-data/OPEN/FacilityStateType.1.0.0.json).
+* Link to the reference value workbook for &rarr; [FacilityStateType.1.0.0.xlsx](../../ReferenceValues/Published/FacilityStateType.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--FacilityStateType:`|Code|Name|Alias|Description|AttributionAuthority|AttributionPublication|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|

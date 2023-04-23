@@ -125,6 +125,7 @@ Direction or orientation associated with the velocity model such as vertical, di
 * Governance: OPEN
 * The table below shows all 3 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [VelocityDirectionType](../../ReferenceValues/Manifests/reference-data/OPEN/VelocityDirectionType.1.0.1.json).
+* Link to the reference value workbook for &rarr; [VelocityDirectionType.1.0.1.xlsx](../../ReferenceValues/Published/VelocityDirectionType.1.0.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--VelocityDirectionType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|

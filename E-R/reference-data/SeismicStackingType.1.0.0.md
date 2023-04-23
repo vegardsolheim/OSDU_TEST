@@ -10,6 +10,7 @@ Class of trace stacking state - the dimension stacked along, like partial (offse
 * Schema status: PUBLISHED
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
+* Reference value workbook [SeismicStackingType.1.0.0.xlsx](../../ReferenceValues/Published/SeismicStackingType.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema SeismicStackingType.1.0.0.json](../../Authoring/reference-data/SeismicStackingType.1.0.0.json)
 * Link to &rarr; [Generated Schema SeismicStackingType.1.0.0.json](../../Generated/reference-data/SeismicStackingType.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource SeismicStackingType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/SeismicStackingType.1.0.0.json)
@@ -123,6 +124,7 @@ Class of trace stacking state - the dimension stacked along, like partial (offse
 * Governance: LOCAL
 * The table below shows all 7 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [SeismicStackingType](../../ReferenceValues/Manifests/reference-data/LOCAL/SeismicStackingType.1.0.0.json).
+* Link to the reference value workbook for &rarr; [SeismicStackingType.1.0.0.xlsx](../../ReferenceValues/Published/SeismicStackingType.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--SeismicStackingType:`|Code|Name|Alias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|

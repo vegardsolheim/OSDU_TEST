@@ -10,6 +10,7 @@ Proposed reference values: risk, event, near miss, best practice, lessons learne
 * Schema status: PUBLISHED
 * Governance Authorities: osdu
 * Reference value type, governance model: FIXED
+* Reference value workbook [RiskType.1.0.0.xlsx](../../ReferenceValues/Published/RiskType.1.0.0.xlsx)
 * Link to &rarr; Proposal workbook [schema-RiskType.1.0.0.xlsx](../../Proposals/reference-data/schema-RiskType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema RiskType.1.0.0.json](../../Authoring/reference-data/RiskType.1.0.0.json)
 * Link to &rarr; [Generated Schema RiskType.1.0.0.json](../../Generated/reference-data/RiskType.1.0.0.json)
@@ -132,6 +133,7 @@ Proposed reference values: risk, event, near miss, best practice, lessons learne
 * Governance: FIXED
 * The table below shows all 5 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [RiskType](../../ReferenceValues/Manifests/reference-data/FIXED/RiskType.1.0.0.json).
+* Link to the reference value workbook for &rarr; [RiskType.1.0.0.xlsx](../../ReferenceValues/Published/RiskType.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--RiskType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|

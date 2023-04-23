@@ -488,7 +488,8 @@ class OsduSchemaComposer(object):
         if len(groups) == 0 and len(entities) == 0 and \
                 raw[Constants.PATTERN] not in [Constants.ANY_KIND_PATTERN,
                                                Constants.ANY_REFERENCE_DATA_KIND,
-                                               Constants.ANY_KIND_PATTERN_OPT_SEMVER]:
+                                               Constants.ANY_KIND_PATTERN_OPT_SEMVER,
+                                               Constants.ANY_KIND_PATTERN_MAJ_SEMVER]:
             Logger.log_error_or_warning(
                 f'Error: relationship pattern for {root} does not resolve: {raw[Constants.PATTERN]}')
 

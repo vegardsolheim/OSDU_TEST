@@ -82,6 +82,7 @@ class AllSchemaProperties(object):
                     'data.ExpectedResults' in prefix or \
                     'data.JoltConfigurations' in prefix or \
                     'data.ExtensionProperties' in prefix or \
+                    prefix.startswith('.ExtensionProperties') or \
                     'Wgs84Coordinates.features[].properties' in prefix or \
                     'AsIngestedCoordinates.features[].properties' in prefix:
                 return

@@ -10,6 +10,7 @@ Used to describe the type of parameters.
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
+* Reference value workbook [ParameterType.1.0.0.xlsx](../../ReferenceValues/Published/ParameterType.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema ParameterType.1.0.0.json](../../Authoring/reference-data/ParameterType.1.0.0.json)
 * Link to &rarr; [Generated Schema ParameterType.1.0.0.json](../../Generated/reference-data/ParameterType.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource ParameterType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/ParameterType.1.0.0.json)
@@ -144,6 +145,7 @@ Used to describe the type of parameters.
 * Governance: OPEN
 * The table below shows all 2 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [ParameterType](../../ReferenceValues/Manifests/reference-data/OPEN/ParameterType.1.0.0.json).
+* Link to the reference value workbook for &rarr; [ParameterType.1.0.0.xlsx](../../ReferenceValues/Published/ParameterType.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--ParameterType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|

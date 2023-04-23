@@ -10,6 +10,8 @@ A reference list containing schema upgrade specifications feeding the OSDU schem
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: LOCAL
+* Reference value workbook [SchemaUpgradeSpecification.1.0.0.xlsx](../../ReferenceValues/Authoring/SchemaUpgradeSpecification.1.0.0.xlsx)
+* **Migration Guide (M18)** [`osdu:wks:reference-data--SchemaUpgradeSpecification:1.0.0`](../../Guides/MigrationGuides/M18/SchemaUpgradeSpecification.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-SchemaUpgradeSpecification.1.0.0.xlsx](../../Proposals/reference-data/schema-SchemaUpgradeSpecification.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema SchemaUpgradeSpecification.1.0.0.json](../../Authoring/reference-data/SchemaUpgradeSpecification.1.0.0.json)
 * Link to &rarr; [Generated Schema SchemaUpgradeSpecification.1.0.0.json](../../Generated/reference-data/SchemaUpgradeSpecification.1.0.0.json)
@@ -138,6 +140,7 @@ A reference list containing schema upgrade specifications feeding the OSDU schem
 * Governance: LOCAL
 * The table below **is truncated** and shows only 100 of total 150 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [SchemaUpgradeSpecification](../../ReferenceValues/Manifests/reference-data/LOCAL/SchemaUpgradeSpecification.1.0.0.json).
+* Link to the reference value workbook for &rarr; [SchemaUpgradeSpecification.1.0.0.xlsx](../../ReferenceValues/Authoring/SchemaUpgradeSpecification.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--SchemaUpgradeSpecification:`|Code|Name|Alias|Description|ExpectedResults|JoltConfigurations|SourceKind|TargetKind|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

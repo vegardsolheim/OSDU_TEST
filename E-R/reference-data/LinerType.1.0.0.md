@@ -10,6 +10,7 @@ This reference table describes the type of liner used in the borehole. For examp
 * Schema status: PUBLISHED
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
+* Reference value workbook [LinerType.1.0.0.xlsx](../../ReferenceValues/Published/LinerType.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema LinerType.1.0.0.json](../../Authoring/reference-data/LinerType.1.0.0.json)
 * Link to &rarr; [Generated Schema LinerType.1.0.0.json](../../Generated/reference-data/LinerType.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource LinerType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/LinerType.1.0.0.json)
@@ -122,6 +123,7 @@ This reference table describes the type of liner used in the borehole. For examp
 * Governance: LOCAL
 * The table below shows all 3 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [LinerType](../../ReferenceValues/Manifests/reference-data/LOCAL/LinerType.1.0.0.json).
+* Link to the reference value workbook for &rarr; [LinerType.1.0.0.xlsx](../../ReferenceValues/Published/LinerType.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--LinerType:`|Code|Name|Alias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|

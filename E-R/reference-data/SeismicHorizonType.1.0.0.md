@@ -125,6 +125,7 @@ Position on waveform where horizon is picked such as Peak (pk), Trough (tr), Plu
 * Governance: OPEN
 * The table below shows all 6 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [SeismicHorizonType](../../ReferenceValues/Manifests/reference-data/OPEN/SeismicHorizonType.1.0.1.json).
+* Link to the reference value workbook for &rarr; [SeismicHorizonType.1.0.1.xlsx](../../ReferenceValues/Published/SeismicHorizonType.1.0.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--SeismicHorizonType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|NameAlias|InactiveIndicator|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

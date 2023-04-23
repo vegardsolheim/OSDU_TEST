@@ -10,6 +10,7 @@ The Perforating Gun Carrier Model used in a perforation interval.
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: LOCAL
+* Reference value workbook [PerforationGunCarrierModel.1.0.0.xlsx](../../ReferenceValues/Published/PerforationGunCarrierModel.1.0.0.xlsx)
 * Link to &rarr; Proposal workbook [schema-PerforationGunCarrierModel.1.0.0.xlsx](../../Proposals/reference-data/schema-PerforationGunCarrierModel.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema PerforationGunCarrierModel.1.0.0.json](../../Authoring/reference-data/PerforationGunCarrierModel.1.0.0.json)
 * Link to &rarr; [Generated Schema PerforationGunCarrierModel.1.0.0.json](../../Generated/reference-data/PerforationGunCarrierModel.1.0.0.json)
@@ -132,6 +133,7 @@ The Perforating Gun Carrier Model used in a perforation interval.
 * Governance: LOCAL
 * The table below shows all 76 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [PerforationGunCarrierModel](../../ReferenceValues/Manifests/reference-data/LOCAL/PerforationGunCarrierModel.1.0.0.json).
+* Link to the reference value workbook for &rarr; [PerforationGunCarrierModel.1.0.0.xlsx](../../ReferenceValues/Published/PerforationGunCarrierModel.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--PerforationGunCarrierModel:`|Code|Name|Alias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|

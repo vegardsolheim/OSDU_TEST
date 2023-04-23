@@ -10,6 +10,7 @@ The list of different types of Formation Integrity Tests that can be performed.
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
+* Reference value workbook [FormationIntegrityTestType.1.0.0.xlsx](../../ReferenceValues/Published/FormationIntegrityTestType.1.0.0.xlsx)
 * Link to &rarr; Proposal workbook [schema-FormationIntegrityTestType.1.0.0.xlsx](../../Proposals/reference-data/schema-FormationIntegrityTestType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema FormationIntegrityTestType.1.0.0.json](../../Authoring/reference-data/FormationIntegrityTestType.1.0.0.json)
 * Link to &rarr; [Generated Schema FormationIntegrityTestType.1.0.0.json](../../Generated/reference-data/FormationIntegrityTestType.1.0.0.json)
@@ -132,6 +133,7 @@ The list of different types of Formation Integrity Tests that can be performed.
 * Governance: OPEN
 * The table below shows all 8 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [FormationIntegrityTestType](../../ReferenceValues/Manifests/reference-data/OPEN/FormationIntegrityTestType.1.0.0.json).
+* Link to the reference value workbook for &rarr; [FormationIntegrityTestType.1.0.0.xlsx](../../ReferenceValues/Published/FormationIntegrityTestType.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--FormationIntegrityTestType:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|(COMPANY: insert comment)|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

@@ -10,6 +10,7 @@ The reference value type for Chronostratigraphic classification. The purpose of 
 * Schema status: PUBLISHED
 * Governance Authorities: osdu
 * Reference value type, governance model: OPEN
+* Reference value workbook [ChronoStratigraphy.1.0.0.xlsx](../../ReferenceValues/Published/ChronoStratigraphy.1.0.0.xlsx)
 * Link to &rarr; Proposal workbook [schema-ChronoStratigraphy.1.0.0.xlsx](../../Proposals/reference-data/schema-ChronoStratigraphy.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema ChronoStratigraphy.1.0.0.json](../../Authoring/reference-data/ChronoStratigraphy.1.0.0.json)
 * Link to &rarr; [Generated Schema ChronoStratigraphy.1.0.0.json](../../Generated/reference-data/ChronoStratigraphy.1.0.0.json)
@@ -140,6 +141,7 @@ The reference value type for Chronostratigraphic classification. The purpose of 
 * Governance: OPEN
 * The table below **is truncated** and shows only 100 of total 179 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [ChronoStratigraphy](../../ReferenceValues/Manifests/reference-data/OPEN/ChronoStratigraphy.1.0.0.json).
+* Link to the reference value workbook for &rarr; [ChronoStratigraphy.1.0.0.xlsx](../../ReferenceValues/Published/ChronoStratigraphy.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--ChronoStratigraphy:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|AttributionPublication|AttributionRevision|AgeBegin|AgeEnd|ChildCodes[]|Colour|StratigraphicColumnRankUnitTypeID|ParentIDs|Source|CommitDate|ParentIDs[]|ChildCodes|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

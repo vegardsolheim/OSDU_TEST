@@ -10,6 +10,7 @@ A type of security scheme, such as OAuth2, used to generate access credentials t
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
+* Reference value workbook [SecuritySchemeType.1.0.0.xlsx](../../ReferenceValues/Published/SecuritySchemeType.1.0.0.xlsx)
 * Link to &rarr; Proposal workbook [schema-SecuritySchemeType.1.0.0.xlsx](../../Proposals/reference-data/schema-SecuritySchemeType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema SecuritySchemeType.1.0.0.json](../../Authoring/reference-data/SecuritySchemeType.1.0.0.json)
 * Link to &rarr; [Generated Schema SecuritySchemeType.1.0.0.json](../../Generated/reference-data/SecuritySchemeType.1.0.0.json)
@@ -132,6 +133,7 @@ A type of security scheme, such as OAuth2, used to generate access credentials t
 * Governance: OPEN
 * The table below shows all 2 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [SecuritySchemeType](../../ReferenceValues/Manifests/reference-data/OPEN/SecuritySchemeType.1.0.0.json).
+* Link to the reference value workbook for &rarr; [SecuritySchemeType.1.0.0.xlsx](../../ReferenceValues/Published/SecuritySchemeType.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--SecuritySchemeType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|

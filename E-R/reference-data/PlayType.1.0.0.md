@@ -10,6 +10,7 @@ Play Type [Well Play Type] is the focus or area conducive to hydrocarbon discove
 * Schema status: PUBLISHED
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
+* Reference value workbook [PlayType.1.0.0.xlsx](../../ReferenceValues/Published/PlayType.1.0.0.xlsx)
 * **Migration Guide (M12)** [`osdu:wks:reference-data--PlayType:1.0.0`](../../Guides/MigrationGuides/M12/PlayType.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-PlayType.1.0.0.xlsx](../../Proposals/reference-data/schema-PlayType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema PlayType.1.0.0.json](../../Authoring/reference-data/PlayType.1.0.0.json)
@@ -133,6 +134,7 @@ Play Type [Well Play Type] is the focus or area conducive to hydrocarbon discove
 * Governance: OPEN
 * The table below shows all 14 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [PlayType](../../ReferenceValues/Manifests/reference-data/OPEN/PlayType.1.0.0.json).
+* Link to the reference value workbook for &rarr; [PlayType.1.0.0.xlsx](../../ReferenceValues/Published/PlayType.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--PlayType:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|AttributionPublication|Source|CommitDate|InactiveIndicator|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

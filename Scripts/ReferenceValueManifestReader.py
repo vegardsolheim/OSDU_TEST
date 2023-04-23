@@ -159,6 +159,23 @@ class ReferenceValueManifestReader(object):
         link = Constants.ARROW_LINK.format(self.entity_name, rel_path)
         return f'* Link to the full reference value manifest for {link}.'
 
+    def __link_to_reference_value_workbook(self) -> str:
+        search_for = f'{self.entity}{Constants.EXCEL_EXTENSION}'
+        if xls := Utility.find_file(
+            search_for,
+            [Constants.REFERENCE_VALUES, 'Published'],
+            Constants.SCHEMA_ROOT,
+        ) or Utility.find_file(
+            search_for,
+            [Constants.REFERENCE_VALUES, *Constants.AUTHORING_FOLDER],
+            Constants.SCHEMA_ROOT,
+        ):
+            rel_path = pathlib.Path(Utility.get_relative_path(xls,
+                                                              os.path.dirname(self.report_path))).as_posix()
+            link = Constants.ARROW_LINK.format(search_for, rel_path)
+            return f'* Link to the reference value workbook for {link}.'
+        return ''
+
     def create_markdown(self) -> list:
         lines = []
         if self.is_ok():
@@ -167,10 +184,11 @@ class ReferenceValueManifestReader(object):
             if self.original_entity != self.entity:
                 lines.append(f'* **Note:** The example records refer to a newer schema version {self.entity}.')
             lines.extend((f'* Status: {self.state}', f'* Governance: {self.governance}'))
-
             if self.manifest_records:
                 lines.append(self.__note_about_table())
             lines.append(self.__link_to_manifest())
+            if xls_link := self.__link_to_reference_value_workbook():
+                lines.append(xls_link)
             lines.extend(self.__add_table_header())
             ref_records = []
             for item in self.table:

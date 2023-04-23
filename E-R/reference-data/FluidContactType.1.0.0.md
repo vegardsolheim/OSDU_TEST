@@ -10,6 +10,7 @@ Describes the kind of contact of this boundary.
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
+* Reference value workbook [FluidContactType.1.0.0.xlsx](../../ReferenceValues/Published/FluidContactType.1.0.0.xlsx)
 * Link to &rarr; Proposal workbook [schema-FluidContactType.1.0.0.xlsx](../../Proposals/reference-data/schema-FluidContactType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema FluidContactType.1.0.0.json](../../Authoring/reference-data/FluidContactType.1.0.0.json)
 * Link to &rarr; [Generated Schema FluidContactType.1.0.0.json](../../Generated/reference-data/FluidContactType.1.0.0.json)
@@ -132,6 +133,7 @@ Describes the kind of contact of this boundary.
 * Governance: FIXED
 * The table below shows all 5 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [FluidContactType](../../ReferenceValues/Manifests/reference-data/FIXED/FluidContactType.1.0.0.json).
+* Link to the reference value workbook for &rarr; [FluidContactType.1.0.0.xlsx](../../ReferenceValues/Published/FluidContactType.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--FluidContactType:`|Code|Name|Alias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
