@@ -151,6 +151,9 @@
   "osdu:wks:reference-data--MarkerType:1.0.1": [
     "osdu:wks:reference-data--MarkerType:1.0.0"
   ],
+  "osdu:wks:reference-data--PerforationGunPhasingType:1.0.1": [
+    "osdu:wks:reference-data--PerforationGunPhasingType:1.0.0"
+  ],
   "osdu:wks:reference-data--PlugType:1.0.1": [
     "osdu:wks:reference-data--PlugType:1.0.0"
   ],

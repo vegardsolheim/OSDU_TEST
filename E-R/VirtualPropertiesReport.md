@@ -286,6 +286,7 @@ The tables below list entity types with spatial location information and/or name
 |&rarr; [osdu:wks:reference-data--PerforationGunFiringHeadType:1.0.0](reference-data/PerforationGunFiringHeadType.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--PerforationGunMetallurgyType:1.0.0](reference-data/PerforationGunMetallurgyType.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--PerforationGunPhasingType:1.0.0](reference-data/PerforationGunPhasingType.1.0.0.md) |  - | data.Name | No location defined in schema|
+|&rarr; [osdu:wks:reference-data--PerforationGunPhasingType:1.0.1](reference-data/PerforationGunPhasingType.1.0.1.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--PerforationIntervalReason:1.0.0](reference-data/PerforationIntervalReason.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--PerforationIntervalType:1.0.0](reference-data/PerforationIntervalType.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--PerforationIntervalWLSize:1.0.0](reference-data/PerforationIntervalWLSize.1.0.0.md) |  - | data.Name | No location defined in schema|

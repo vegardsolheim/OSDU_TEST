@@ -86,6 +86,9 @@
   "PerforationGunPhasingType.1.0.0": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Perforation_Phase"
   ],
+  "PerforationGunPhasingType.1.0.1": [
+    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Perforation_Phase"
+  ],
   "PlayType.1.0.0": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Well_Play_Type",
     "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/PPDM/Well_Status_Classification.aspx"

@@ -334,7 +334,7 @@ Total number of schemas in this group-type: 283
 * [PerforationGunChargeType.1.0.0](reference-data/PerforationGunChargeType.1.0.0.md) &mdash; _The Perforating Gun Charge Type used in a perforation interval._
 * [PerforationGunFiringHeadType.1.0.0](reference-data/PerforationGunFiringHeadType.1.0.0.md) &mdash; _The Perforating Gun Firing Head Type used in a perforation interval._
 * [PerforationGunMetallurgyType.1.0.0](reference-data/PerforationGunMetallurgyType.1.0.0.md) &mdash; _The Perforating Gun Metallurgy Type used in a perforation interval._
-* [PerforationGunPhasingType.1.0.0](reference-data/PerforationGunPhasingType.1.0.0.md) &mdash; _The Perforating Gun Phasing (the angle between perforations), always measured in degrees of arc._
+* [PerforationGunPhasingType.1.0.1](reference-data/PerforationGunPhasingType.1.0.1.md) &mdash; _The angle between shots of a well perforation tool._
 * [PerforationIntervalReason.1.0.0](reference-data/PerforationIntervalReason.1.0.0.md) &mdash; _Reason why the perforation interval was constructed._
 * [PerforationIntervalType.1.0.0](reference-data/PerforationIntervalType.1.0.0.md) &mdash; _The method type used during the perforation of an interval._
 * [PerforationIntervalWLSize.1.0.0](reference-data/PerforationIntervalWLSize.1.0.0.md) &mdash; _Wireline Diameter as string value, always measured in inches  (=0.0254 m)._
@@ -653,6 +653,7 @@ Total number of schemas in this group-type: 1
 * [LogCurveFamily.1.0.0](reference-data/LogCurveFamily.1.0.0.md) &mdash; _LogCurveFamily is the detailed Geological Physical Quantity Measured - such as neutron porosity_
 * [LogCurveType.1.0.0](reference-data/LogCurveType.1.0.0.md) &mdash; _LogCurveType is the standard mnemonic chosen by the company - OSDU provides an initial list_
 * [MarkerType.1.0.0](reference-data/MarkerType.1.0.0.md) &mdash; _Used to describe the type of markers._
+* [PerforationGunPhasingType.1.0.0](reference-data/PerforationGunPhasingType.1.0.0.md) &mdash; _The Perforating Gun Phasing (the angle between perforations), always measured in degrees of arc._
 * [PlugType.1.0.0](reference-data/PlugType.1.0.0.md) &mdash; _Purpose of Cement Plug such as wellbore abandonment, side-tracking or kick-off._
 * [QualityDataRule.1.0.0](reference-data/QualityDataRule.1.0.0.md) &mdash; _Generic reference object quality rule_
 * [QualityDataRuleSet.1.0.0](reference-data/QualityDataRuleSet.1.0.0.md) &mdash; _A set of data quality rules to assess a specific aspect in the trustworthiness of data._
