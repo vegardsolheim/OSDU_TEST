@@ -11,6 +11,7 @@ A reference list containing schema upgrade specifications feeding the OSDU schem
 * Governance Authorities: OSDU
 * Reference value type, governance model: LOCAL
 * Reference value workbook [SchemaUpgradeSpecification.1.0.0.xlsx](../../ReferenceValues/Authoring/SchemaUpgradeSpecification.1.0.0.xlsx)
+* **Migration Guide (M18)** [`osdu:wks:reference-data--SchemaUpgradeSpecification:1.0.0`](../../Guides/MigrationGuides/M18/SchemaUpgradeSpecification.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-SchemaUpgradeSpecification.1.0.0.xlsx](../../Proposals/reference-data/schema-SchemaUpgradeSpecification.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema SchemaUpgradeSpecification.1.0.0.json](../../Authoring/reference-data/SchemaUpgradeSpecification.1.0.0.json)
 * Link to &rarr; [Generated Schema SchemaUpgradeSpecification.1.0.0.json](../../Generated/reference-data/SchemaUpgradeSpecification.1.0.0.json)
