@@ -112,14 +112,16 @@ class MigrationGuide(object):
         return path_or_kind
 
     @staticmethod
-    def update_guide(entity: str, md_path: str):
+    def update_guide(entity: str, md_path: str, force=False):
         if not EntityDependencies.ENTITY_DEPENDENCIES:
             EntityDependencies()
         superseded = EntityDependencies.ENTITY_DEPENDENCIES.get(entity, {}).get(Constants.SUPERSEDED_BY)
-        if superseded and superseded != entity:
+        if not superseded and force:
+            superseded = entity
+        if superseded and (superseded != entity or force):
             folder = os.path.dirname(md_path)
-            migration_guide = MigrationGuide.__find_migration_guide(os.path.basename(md_path))
-            if not MigrationGuide.__is_in_current_milestone(migration_guide):
+            migration_guide = MigrationGuide.find_migration_guide(os.path.basename(md_path))
+            if not MigrationGuide.__is_in_current_milestone(migration_guide) and not force:
                 return  # we keep old migration guides untouched
             version = '.'.join(superseded.split(Constants.SEPARATOR_UNESCAPED)[-1].split('.')[-3:])
             entity = EntityDependencies.ENTITY_DEPENDENCIES[superseded].get(EntityDependencies.ENTITY_NAME)
@@ -137,7 +139,7 @@ class MigrationGuide(object):
             MigrationGuide.CURRENT_ENTITY = ''  # reset
 
     @staticmethod
-    def __find_migration_guide(base_name: str) -> str:
+    def find_migration_guide(base_name: str) -> str:
         fns = Utility.find_files(Constants.MIGRATION_FOLDER, Constants.SCHEMA_ROOT, base_name)
         return fns[0] if fns else ''
 
@@ -180,8 +182,7 @@ class MigrationGuide(object):
         return lines, info_lines
 
     @staticmethod
-    def __read_property_doc(path_or_list: Union[str, list[str]], headers: list[str], er_path=None) -> \
-            Tuple[dict[str, str], dict[str, str]]:
+    def __read_property_doc(path_or_list: Union[str, list[str]], headers: list[str], er_path=None) -> Tuple[dict[str, str], dict[str, str]]:
         result = {}
         info = {}
         if isinstance(path_or_list, list):
@@ -203,7 +204,11 @@ class MigrationGuide(object):
                     line = MigrationGuide.__adjust_relative_path(line, er_path) if er_path else line
                     result[parts[1]] = line
             elif line.startswith(f'# {MigrationGuide.CURRENT_ENTITY}') and not description_found:
-                info['Description'] = lines[i+1] if not lines[i+1].startswith('* Source') else 'No description.'
+                info['Description'] = (
+                    'No description.'
+                    if lines[i + 1].startswith('* Source')
+                    else lines[i + 1]
+                )
                 description_found = True
             elif line.startswith(MigrationGuide.GOVERNANCE_KEY):
                 info['Governance'] = line.replace(MigrationGuide.GOVERNANCE_KEY, '')
@@ -346,6 +351,24 @@ class ReferenceValueChanges(object):
         result = {}
         old_dict = self.__create_dictionary(self.__old_data)
         new_dict = self.__create_dictionary(self.__new_data)
+        self.__additions_and_changes(new_dict, old_dict, result)
+        self.__removed_items(new_dict, old_dict, result)
+        return result
+
+    @staticmethod
+    def __removed_items(new_dict: dict, old_dict: dict, result: dict):
+        for key, old_value in old_dict.items():
+            if key not in new_dict:
+                status = '**_Removed_**'
+                name = old_value.get('Name', 'No Name')
+                description = old_value.get('Description', 'No Description'). \
+                    replace('\n', ' ').replace('\t', ' ').replace('|', '&#124;')
+                result[key] = [key.replace(Constants.MANIFEST_SRN_NAMESPACE, 'partition-id'),
+                               f'~~{name}~~',
+                               f'~~{description}~~',
+                               status]
+
+    def __additions_and_changes(self, new_dict: dict, old_dict: dict, result: dict):
         for key, new_value in new_dict.items():
             if old_value := old_dict.get(key):
                 old_str = json.dumps(old_value)
@@ -357,7 +380,7 @@ class ReferenceValueChanges(object):
             else:
                 status = 'Value added.'
             if status != self.NO_CHANGES:
-                description = new_value.get('Description', 'No Description').\
+                description = new_value.get('Description', 'No Description'). \
                     replace('\n', ' ').replace('\t', ' ').replace('|', '&#124;')
                 if Constants.DEPRECATED in description:
                     parts = re.split(self.SUPERSEDED_PATTERN, description)
@@ -369,7 +392,6 @@ class ReferenceValueChanges(object):
                                new_value.get('Name', 'No Name'),
                                description,
                                status]
-        return result
 
     @staticmethod
     def __spreadsheet_path(base_name: str) -> str:
@@ -717,7 +739,7 @@ class ChangeReport(object):
         last_upd = community_repo.last_update_date()
         path = ChangeReport.__get_change_report_path_with_date(last_upd)
         path_dir = os.path.dirname(path)
-        if not os.path.isfile(path_dir):
+        if not os.path.isfile(path):
             return  # too early yet, file does not exist yet, nothing to update.
         lines = Utility.load_md(path)
         e_to_md = EntityTypeToMarkdown()
@@ -735,10 +757,10 @@ class ChangeReport(object):
             Utility.save_md(lines, path)
 
 
-if __name__ == '__main__':
-    MigrationGuide('osdu:wks:work-product-component--WellLog:1.2.0', 'osdu:wks:work-product-component--WellLog:1.3.0')
-    MigrationGuide.update_guide('work-product-component--WellLog.1.2.0',
-                                '/Users/admin/Public/PyCharm/osdu-schema/E-R/work-product-component/WellLog.1.2.0.md')
+# if __name__ == '__main__':
+    # MigrationGuide('osdu:wks:work-product-component--WellLog:1.2.0', 'osdu:wks:work-product-component--WellLog:1.3.0')
+    # MigrationGuide.update_guide('work-product-component--WellLog.1.2.0',
+    #                            '/Users/admin/Public/PyCharm/osdu-schema/E-R/work-product-component/WellLog.1.2.0.md')
     # MigrationGuide.update_guide('abstract--AbstractWPCActivity.1.0.0',
     #                            '/Users/admin/Public/PyCharm/osdu-schema/E-R/abstract/AbstractWPCActivity.1.0.0.md')
     # ChangeReport.update_change_report_links()
