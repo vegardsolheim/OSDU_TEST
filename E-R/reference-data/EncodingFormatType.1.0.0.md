@@ -11,6 +11,7 @@ Used to describe the type of encoding formats.
 * Governance Authorities: None
 * Reference value type, governance model: OPEN
 * Reference value workbook [EncodingFormatType.1.0.0.xlsx](../../ReferenceValues/Published/EncodingFormatType.1.0.0.xlsx)
+* **Migration Guide (M18)** [`osdu:wks:reference-data--EncodingFormatType:1.0.0`](../../Guides/MigrationGuides/M18/EncodingFormatType.1.0.0.md)
 * Link to &rarr; [Authoring Schema EncodingFormatType.1.0.0.json](../../Authoring/reference-data/EncodingFormatType.1.0.0.json)
 * Link to &rarr; [Generated Schema EncodingFormatType.1.0.0.json](../../Generated/reference-data/EncodingFormatType.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource EncodingFormatType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/EncodingFormatType.1.0.0.json)
