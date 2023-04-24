@@ -280,7 +280,7 @@ Total number of schemas in this group-type: 283
 * [GeologicUnitShapeType.1.0.0](reference-data/GeologicUnitShapeType.1.0.0.md) &mdash; _GeologicUnitShapeType holds the values for 3D shape classifications corresponding to the Energistics Shape3dExt._
 * [GeoPoliticalEntityType.1.0.0](reference-data/GeoPoliticalEntityType.1.0.0.md) &mdash; _Used to describe the type of geopolitical entities._
 * [GeoReferencedImageType.1.0.0](reference-data/GeoReferencedImageType.1.0.0.md) &mdash; _The type of a geo-referenced image, like, e.g., horizontal map, vertical curtain._
-* [GrainDensityMeasurementType.1.0.0](reference-data/GrainDensityMeasurementType.1.0.0.md) &mdash; _The kind of grain density measurement, which is applied in, e.g. routine core analysis._
+* [GrainDensityMeasurementType.1.0.1](reference-data/GrainDensityMeasurementType.1.0.1.md) &mdash; _The type of measurement used to calculate the mass of solid material within a sample relative to the volume of the sample._
 * [GrainSizeAnalysisMethod.1.0.0](reference-data/GrainSizeAnalysisMethod.1.0.0.md) &mdash; _A reference-value record describing a GrainSizeAnalysis method._
 * [GrainSizeClassification.1.0.0](reference-data/GrainSizeClassification.1.0.0.md) &mdash; _The textual label of a grain size classification interval. GrainSizeClassification codes are referred to by GrainSizeClassificationSchemes, which will associate an actual grain size range and optionally ASTM sieve number to a GrainSizeClassification._
 * [GrainSizeClassificationScheme.1.0.0](reference-data/GrainSizeClassificationScheme.1.0.0.md) &mdash; _GrainSizeClassificationScheme contains a table of particle size to GrainSizeClassification associations as well as optionally ASTM sieve numbers._
@@ -334,7 +334,7 @@ Total number of schemas in this group-type: 283
 * [PerforationGunChargeType.1.0.0](reference-data/PerforationGunChargeType.1.0.0.md) &mdash; _The Perforating Gun Charge Type used in a perforation interval._
 * [PerforationGunFiringHeadType.1.0.0](reference-data/PerforationGunFiringHeadType.1.0.0.md) &mdash; _The Perforating Gun Firing Head Type used in a perforation interval._
 * [PerforationGunMetallurgyType.1.0.0](reference-data/PerforationGunMetallurgyType.1.0.0.md) &mdash; _The Perforating Gun Metallurgy Type used in a perforation interval._
-* [PerforationGunPhasingType.1.0.0](reference-data/PerforationGunPhasingType.1.0.0.md) &mdash; _The Perforating Gun Phasing (the angle between perforations), always measured in degrees of arc._
+* [PerforationGunPhasingType.1.0.1](reference-data/PerforationGunPhasingType.1.0.1.md) &mdash; _The angle between shots of a well perforation tool._
 * [PerforationIntervalReason.1.0.0](reference-data/PerforationIntervalReason.1.0.0.md) &mdash; _Reason why the perforation interval was constructed._
 * [PerforationIntervalType.1.0.0](reference-data/PerforationIntervalType.1.0.0.md) &mdash; _The method type used during the perforation of an interval._
 * [PerforationIntervalWLSize.1.0.0](reference-data/PerforationIntervalWLSize.1.0.0.md) &mdash; _Wireline Diameter as string value, always measured in inches  (=0.0254 m)._
@@ -461,7 +461,7 @@ Total number of schemas in this group-type: 283
 * [WellboreFluidType.1.0.0](reference-data/WellboreFluidType.1.0.0.md) &mdash; _The type of fluid present in the wellbore at the time of the wellbore activity, not to be confused with WellProductType which is the produced fluid of the wellbore._
 * [WellboreOpeningStateType.1.0.0](reference-data/WellboreOpeningStateType.1.0.0.md) &mdash; _Wellbore Opening State Type describes the physical state history of the Wellbore Opening that is significant for monitoring the completion and inform regulators and/or business stakeholders. Values are Open, Closed and Squeezed._
 * [WellboreOpeningType.1.0.0](reference-data/WellboreOpeningType.1.0.0.md) &mdash; _The type of Opening constructed along a Wellbore depth interval to enable flow between the reservoir and production tubing._
-* [WellboreReason.1.0.0](reference-data/WellboreReason.1.0.0.md) &mdash; _The reason why a Wellbore has been drilled._
+* [WellboreReason.1.0.1](reference-data/WellboreReason.1.0.1.md) &mdash; _A general description of the technical or operational reason for drilling a wellbore._
 * [WellboreTrajectoryType.1.0.0](reference-data/WellboreTrajectoryType.1.0.0.md) &mdash; _Profile Type [Well Profile Type, Wellbore Trajectory Type] is the general geometry of the wellbore relative to the vertical plane. The specific criteria may vary by operator or regulator. The facet value may change if conditions encountered during drilling are not what was planned or permitted._
 * [WellBusinessIntention.1.0.0](reference-data/WellBusinessIntention.1.0.0.md) &mdash; _Business Intention [Well Business Intention] is the general purpose for which resources are approved for drilling a new well or subsequent wellbore(s)._
 * [WellBusinessIntentionOutcome.1.0.0](reference-data/WellBusinessIntentionOutcome.1.0.0.md) &mdash; _Outcome [Well Business Intention Outcome] is the result of attempting to accomplish the Business Intention [Well Business Intention]._
@@ -648,10 +648,12 @@ Total number of schemas in this group-type: 1
 * [CorePreservationType.1.0.0](reference-data/CorePreservationType.1.0.0.md) &mdash; _The core preservation classification type, such as Wax-sealed, Resin-coated, Cling-wrap, etc._
 * [FluidRheologicalModelType.1.0.0](reference-data/FluidRheologicalModelType.1.0.0.md) &mdash; _Mathematical model used in cement calculations_
 * [FluidType.1.0.0](reference-data/FluidType.1.0.0.md) &mdash; _Type of drilling or completions fluid_
+* [GrainDensityMeasurementType.1.0.0](reference-data/GrainDensityMeasurementType.1.0.0.md) &mdash; _The kind of grain density measurement, which is applied in, e.g. routine core analysis._
 * [ImageLightingCondition.1.0.0](reference-data/ImageLightingCondition.1.0.0.md) &mdash; _The type of lighting conditions captured in the image._
 * [LogCurveFamily.1.0.0](reference-data/LogCurveFamily.1.0.0.md) &mdash; _LogCurveFamily is the detailed Geological Physical Quantity Measured - such as neutron porosity_
 * [LogCurveType.1.0.0](reference-data/LogCurveType.1.0.0.md) &mdash; _LogCurveType is the standard mnemonic chosen by the company - OSDU provides an initial list_
 * [MarkerType.1.0.0](reference-data/MarkerType.1.0.0.md) &mdash; _Used to describe the type of markers._
+* [PerforationGunPhasingType.1.0.0](reference-data/PerforationGunPhasingType.1.0.0.md) &mdash; _The Perforating Gun Phasing (the angle between perforations), always measured in degrees of arc._
 * [PlugType.1.0.0](reference-data/PlugType.1.0.0.md) &mdash; _Purpose of Cement Plug such as wellbore abandonment, side-tracking or kick-off._
 * [QualityDataRule.1.0.0](reference-data/QualityDataRule.1.0.0.md) &mdash; _Generic reference object quality rule_
 * [QualityDataRuleSet.1.0.0](reference-data/QualityDataRuleSet.1.0.0.md) &mdash; _A set of data quality rules to assess a specific aspect in the trustworthiness of data._
@@ -673,6 +675,7 @@ Total number of schemas in this group-type: 1
 * [VerticalMeasurementPath.1.0.0](reference-data/VerticalMeasurementPath.1.0.0.md) &mdash; _The type of vertical distance of a point in a well relative to a defined reference point._
 * [VerticalMeasurementType.1.0.0](reference-data/VerticalMeasurementType.1.0.0.md) &mdash; _The horizontal plane of reference for depth measurement in a well, where the measured value is zero._
 * [VerticalMeasurementType.1.0.1](reference-data/VerticalMeasurementType.1.0.1.md) &mdash; _The horizontal plane of reference for well depth and elevation measurements, where the measured value is zero._
+* [WellboreReason.1.0.0](reference-data/WellboreReason.1.0.0.md) &mdash; _The reason why a Wellbore has been drilled._
 * [WorkflowPersonaType.1.0.0](reference-data/WorkflowPersonaType.1.0.0.md) &mdash; _Name of the role or personas that the record is technical assurance value is valid or not valid for._
 * [WorkflowUsageType.1.0.0](reference-data/WorkflowUsageType.1.0.0.md) &mdash; _Describes the workflows that the technical assurance value is valid or not valid for._
 * [Activity.1.0.0](work-product-component/Activity.1.0.0.md) &mdash; _Instance of a given activity_

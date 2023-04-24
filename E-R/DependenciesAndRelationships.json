@@ -12700,7 +12700,33 @@
         "targetGroup": "abstract",
         "type": "composition"
       }
-    ]
+    ],
+    "superseded_by": "reference-data--GrainDensityMeasurementType.1.0.1",
+    "superseded_by_latest": "reference-data--GrainDensityMeasurementType.1.0.1"
+  },
+  "reference-data--GrainDensityMeasurementType.1.0.1": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "GrainDensityMeasurementType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--GrainDensityMeasurementType:1.0.1",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ],
+    "superseded_by_latest": "reference-data--GrainDensityMeasurementType.1.0.1"
   },
   "reference-data--GrainSizeAnalysisMethod.1.0.0": {
     "dependencies": [
@@ -14298,7 +14324,33 @@
         "targetGroup": "abstract",
         "type": "composition"
       }
-    ]
+    ],
+    "superseded_by": "reference-data--PerforationGunPhasingType.1.0.1",
+    "superseded_by_latest": "reference-data--PerforationGunPhasingType.1.0.1"
+  },
+  "reference-data--PerforationGunPhasingType.1.0.1": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "PerforationGunPhasingType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--PerforationGunPhasingType:1.0.1",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ],
+    "superseded_by_latest": "reference-data--PerforationGunPhasingType.1.0.1"
   },
   "reference-data--PerforationIntervalReason.1.0.0": {
     "dependencies": [
@@ -18054,7 +18106,33 @@
         "targetGroup": "abstract",
         "type": "composition"
       }
-    ]
+    ],
+    "superseded_by": "reference-data--WellboreReason.1.0.1",
+    "superseded_by_latest": "reference-data--WellboreReason.1.0.1"
+  },
+  "reference-data--WellboreReason.1.0.1": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "WellboreReason",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--WellboreReason:1.0.1",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ],
+    "superseded_by_latest": "reference-data--WellboreReason.1.0.1"
   },
   "reference-data--WellboreTrajectoryType.1.0.0": {
     "dependencies": [
