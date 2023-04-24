@@ -18,6 +18,9 @@ Changes between [osdu:wks:reference-data--SchemaUpgradeSpecification:1.0.0](../.
 
 | `id` | Name | Description | Change Notes |
 | ----- | ----- | ----- | ----- |
+| partition-id:reference-data--SchemaUpgradeSpecification:osdu:wks:reference-data--GrainDensityMeasurementType:1.0.1 | osdu:wks:reference-data--GrainDensityMeasurementType:1.0.1 | Schema upgrade instructions for Storage records from kind osdu:wks:reference-data--GrainDensityMeasurementType:1.0.0 to osdu:wks:reference-data--GrainDensityMeasurementType:1.0.1 | Value added. |
+| partition-id:reference-data--SchemaUpgradeSpecification:osdu:wks:reference-data--PerforationGunPhasingType:1.0.1 | osdu:wks:reference-data--PerforationGunPhasingType:1.0.1 | Schema upgrade instructions for Storage records from kind osdu:wks:reference-data--PerforationGunPhasingType:1.0.0 to osdu:wks:reference-data--PerforationGunPhasingType:1.0.1 | Value added. |
+| partition-id:reference-data--SchemaUpgradeSpecification:osdu:wks:reference-data--WellboreReason:1.0.1 | osdu:wks:reference-data--WellboreReason:1.0.1 | Schema upgrade instructions for Storage records from kind osdu:wks:reference-data--WellboreReason:1.0.0 to osdu:wks:reference-data--WellboreReason:1.0.1 | Value added. |
 | partition-id:reference-data--SchemaUpgradeSpecification:osdu:wks:work-product-component--Activity:1.3.0 | osdu:wks:work-product-component--Activity:1.3.0 | Schema upgrade instructions for Storage records from kind osdu:wks:work-product-component--Activity:1.2.0 to osdu:wks:work-product-component--Activity:1.3.0 | Value added. |
 
 # Value Spreadsheet and Manifest
