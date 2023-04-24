@@ -529,6 +529,40 @@
       ]
     }
   },
+  "PerforationGunPhasingType": {
+    "Code": "PerforationGunPhasingType",
+    "Description": "Reference value upgrade look-up table and usage references for PerforationGunPhasingType.",
+    "IsComplexUpgrade": false,
+    "LookUp": {
+      "{{NAMESPACE}}:reference-data--PerforationGunPhasingType:20-deg:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--PerforationGunPhasingType:20Degrees:"
+      },
+      "{{NAMESPACE}}:reference-data--PerforationGunPhasingType:30-deg:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--PerforationGunPhasingType:30Degrees:"
+      },
+      "{{NAMESPACE}}:reference-data--PerforationGunPhasingType:45-deg:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--PerforationGunPhasingType:45Degrees:"
+      },
+      "{{NAMESPACE}}:reference-data--PerforationGunPhasingType:5-deg:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--PerforationGunPhasingType:5Degrees:"
+      },
+      "{{NAMESPACE}}:reference-data--PerforationGunPhasingType:72-deg:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--PerforationGunPhasingType:72Degrees:"
+      },
+      "{{NAMESPACE}}:reference-data--PerforationGunPhasingType:8-deg:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--PerforationGunPhasingType:8Degrees:"
+      }
+    },
+    "Name": "PerforationGunPhasingType",
+    "UsingKinds": {
+      "osdu:wks:master-data--PerforationInterval:1.0.0": [
+        {
+          "Path": "data.GunCarrierPhasing",
+          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        }
+      ]
+    }
+  },
   "ProspectType": {
     "Code": "ProspectType",
     "Description": "Reference value upgrade look-up table and usage references for ProspectType.",
