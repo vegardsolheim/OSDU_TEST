@@ -1258,3 +1258,18 @@ Detailed report of changes _after_ [2023-03-17](./_ChangeReports/ChangeReport-20
        the latest AbstractProjectActivity. ([Detailed changes for Activity](../Guides/MigrationGuides/M18/Activity.1.2.0.md))
     4. master-data entities referring to AbstractProjectActivity are **_not_** updated in M18; these changes will be
        combined with other updates.
+3. **Reference Data**
+    1. PPDM takes over governance for the following reference value lists by adjusting the list description and the
+       correction/augmentation of values:
+        1. [`osdu:wks:reference-data--GrainDensityMeasurementType:1.0.1`](./reference-data/GrainDensityMeasurementType.1.0.1.md),
+           detailed [list of changes here](../Guides/MigrationGuides/M18/GrainDensityMeasurementType.1.0.0.md).
+        2. [`osdu:wks:reference-data--PerforationGunPhasingType:1.0.1`](./reference-data/PerforationGunPhasingType.1.0.1.md),
+           detailed [list of changes here](../Guides/MigrationGuides/M18/PerforationGunPhasingType.1.0.0.md).
+        3. [`osdu:wks:reference-data--WellboreReason:1.0.1`](./reference-data/WellboreReason.1.0.1.md), the previous
+           version was still under 'Authoring', which allows the removal of values not endorsed by
+           PPDM. [Detailed list of changes here](../Guides/MigrationGuides/M18/WellboreReason.1.0.0.md).
+    2. OSDU reference value list augmentations:
+        1. [`osdu:wks:reference-data--EncodingFormatType:1.0.0`](../Guides/MigrationGuides/M18/EncodingFormatType.1.0.0.md) 
+           with new values for datasets previously not explicitly supported.
+        2. [`osdu:wks:reference-data--ParameterKind:1.0.0`](../Guides/MigrationGuides/M18/ParameterKind.1.0.0.md) adding 
+           support for Boolean parameter type.
