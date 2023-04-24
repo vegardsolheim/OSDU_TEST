@@ -257,7 +257,7 @@
     "GunCarrierTypeID": "namespace:reference-data--PerforationGunCarrierType:HollowCarrier:",
     "GunCarrierModelID": "namespace:reference-data--PerforationGunCarrierModel:38C-CleanPACK-HMX-HSD:",
     "GunCarrierCategoryTypeID": "namespace:reference-data--PerforationGunCarrierCategory:Retrievable:",
-    "GunCarrierPhasing": "namespace:reference-data--PerforationGunPhasingType:0-deg:",
+    "GunCarrierPhasing": "namespace:reference-data--PerforationGunPhasingType:0Degrees:",
     "GunFiringHeadTypeID": "namespace:reference-data--PerforationGunFiringHeadType:Hydraulic:",
     "GunMetallurgyTypeID": "namespace:reference-data--PerforationGunMetallurgyType:JST110Q:",
     "ChargeManufacturerID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
