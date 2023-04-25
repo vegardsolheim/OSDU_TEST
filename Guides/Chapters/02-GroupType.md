@@ -211,9 +211,10 @@ marked relationships (1), (2), (3).
 
     1. [OSDU-Forum recommended CSV Templates](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/wikis/Principles-for-Creating-OSDU-CSV-Templates#approved-templates):
        For certain data types, including WellboreMarkerSet, WellboreTrajectory, PPFG, TubularAssembly, TubularComponent,
-       and TubularUmbilical, the OSDU Forum has defined CSV column names and descriptions. Often these column
-       definitions are paired with reference-data type records,
-       for example, [MarkerPropertyType](../../E-R/reference-data/MarkerPropertyType.1.0.0.md) for the CSV columns
+       and TubularUmbilical, the OSDU Forum has defined CSV column names and descriptions. In addition, some
+       work-product-components have a searchable property that exposes which column names are populated within the CSV.
+       When present, this property uses a respective reference value list which should match the CSV column names.
+       For example, [MarkerPropertyType](../../E-R/reference-data/MarkerPropertyType.1.0.0.md) for the CSV columns
        in [WellboreMarkerSet](../../E-R/work-product-component/WellboreMarkerSet.1.3.0.md)
        in [TrajectoryStationPropertyType](../../E-R/reference-data/TrajectoryStationPropertyType.1.0.0.md)
        for [WellboreTrajectory](../../E-R/work-product-component/WellboreTrajectory.1.2.0.md). The
