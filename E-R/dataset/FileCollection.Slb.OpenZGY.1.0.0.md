@@ -10,6 +10,8 @@ The dataset representation for optimized seismic access to the OpenZGY framework
 * Schema status: PUBLISHED
 * Governance Authorities: Schlumberger
 * Supported formats: `OpenZGY`
+* **Superseded by** &rarr; [`osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.1.0`](FileCollection.Slb.OpenZGY.1.1.0.md)
+* **Migration Guide (M18)** [`osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.0.0` &rarr; `osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.1.0`](../../Guides/MigrationGuides/M18/FileCollection.Slb.OpenZGY.1.0.0.md)
 * Link to &rarr; Proposal workbook [FileCollection.Slb.OpenZGY.1.0.0.xlsx](../../Proposals/dataset/FileCollection.Slb.OpenZGY.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema FileCollection.Slb.OpenZGY.1.0.0.json](../../Authoring/dataset/FileCollection.Slb.OpenZGY.1.0.0.json)
 * Link to &rarr; [Generated Schema FileCollection.Slb.OpenZGY.1.0.0.json](../../Generated/dataset/FileCollection.Slb.OpenZGY.1.0.0.json)

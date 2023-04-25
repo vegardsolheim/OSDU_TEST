@@ -150,6 +150,7 @@ Reference data for primitive data format types which describe the computer inter
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [AbstractSeismicPrecision.1.0.0](../abstract/AbstractSeismicPrecision.1.0.0.md) | WordFormat | one |  |
 | Referred to by | [AbstractVectorHeaderMapping.1.0.0](../abstract/AbstractVectorHeaderMapping.1.0.0.md) | VectorHeaderMapping[].WordFormat | many (as array) |  |
 | Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |

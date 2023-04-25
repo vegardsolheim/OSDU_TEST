@@ -5,7 +5,7 @@
 
 |Reference Information|Community Repository|Branch|
 |----|----|----|
-|Repository|url: [https://community.opengroup.org/osdu/data/data-definitions.git](https://community.opengroup.org/osdu/data/data-definitions.git)|Data Definitions : 527-ppdm-reference-data-revision</br>url: [https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git)|
+|Repository|url: [https://community.opengroup.org/osdu/data/data-definitions.git](https://community.opengroup.org/osdu/data/data-definitions.git)|Data Definitions : 528-seismic-dataset-precision</br>url: [https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git)|
 |Last updated|2023-03-17 14:42:00+00:00|_To be updated manually when publishing to the community repository._|
 |Last changed by|Thomas Gehrmann [slb]|_To be updated manually when publishing to the community repository._|
 |Commit SHA|080737104cbb0d74feb9cc43e64f812e28ed07cd|_To be updated manually when publishing to the community repository._|
@@ -81,6 +81,7 @@
 |&rarr; [`osdu:wks:AbstractReferenceType:1.0.0`](../abstract/AbstractReferenceType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:AbstractReferenceValueUpgrade:1.0.0`](../abstract/AbstractReferenceValueUpgrade.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:AbstractRepresentation:1.0.0`](../abstract/AbstractRepresentation.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:AbstractSeismicPrecision:1.0.0`](../abstract/AbstractSeismicPrecision.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:AbstractSpatialLocation:1.0.0`](../abstract/AbstractSpatialLocation.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:AbstractSpatialLocation:1.1.0`](../abstract/AbstractSpatialLocation.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:AbstractSpatialReference:1.0.0`](../abstract/AbstractSpatialReference.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
@@ -129,11 +130,14 @@
 |&rarr; [`osdu:wks:dataset--File.SeismicHistogram:1.0.0`](../dataset/File.SeismicHistogram.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:dataset--File.WITSML:1.0.0`](../dataset/File.WITSML.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.0.0`](../dataset/FileCollection.Bluware.OpenVDS.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.1.0`](../dataset/FileCollection.Bluware.OpenVDS.1.1.0.md)|**New schema**; Conformal with semantic versioning|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:dataset--FileCollection.Esri.Shape:1.0.0`](../dataset/FileCollection.Esri.Shape.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:dataset--FileCollection.Generic:1.0.0`](../dataset/FileCollection.Generic.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:dataset--FileCollection.SEGD:1.0.0`](../dataset/FileCollection.SEGD.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:dataset--FileCollection.SEGY:1.0.0`](../dataset/FileCollection.SEGY.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:dataset--FileCollection.SEGY:1.1.0`](../dataset/FileCollection.SEGY.1.1.0.md)|**New schema**; Conformal with semantic versioning|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.0.0`](../dataset/FileCollection.Slb.OpenZGY.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.1.0`](../dataset/FileCollection.Slb.OpenZGY.1.1.0.md)|**New schema**; Conformal with semantic versioning|DEVELOPMENT|-|
 
 # `manifest` Schemas
 
@@ -721,18 +725,22 @@
 |Kind|Status|Status Local|Status Community|
 |----|----|----|----|
 |&rarr; [`osdu:wks:work-product--WorkProduct:1.0.0`](../work-product/WorkProduct.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
- 
+
 # Summary of New Schemas
-**Number of new Schemas: 10**
- 
+**Number of new Schemas: 14**
+
 |Kind|Status|Status Local|Status Community|
 |----|----|----|----|
 |&rarr; [`osdu:wks:AbstractActivityParameter:1.1.0`](../abstract/AbstractActivityParameter.1.1.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:AbstractContent:1.0.0`](../abstract/AbstractContent.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:AbstractProjectActivity:1.2.0`](../abstract/AbstractProjectActivity.1.2.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
+|&rarr; [`osdu:wks:AbstractSeismicPrecision:1.0.0`](../abstract/AbstractSeismicPrecision.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:AbstractWPCActivity:1.2.0`](../abstract/AbstractWPCActivity.1.2.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:content--SeismicHistogram:1.0.0`](../content/SeismicHistogram.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:dataset--File.SeismicHistogram:1.0.0`](../dataset/File.SeismicHistogram.1.0.0.md)|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.1.0`](../dataset/FileCollection.Bluware.OpenVDS.1.1.0.md)|**New schema**; Conformal with semantic versioning|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:dataset--FileCollection.SEGY:1.1.0`](../dataset/FileCollection.SEGY.1.1.0.md)|**New schema**; Conformal with semantic versioning|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.1.0`](../dataset/FileCollection.Slb.OpenZGY.1.1.0.md)|**New schema**; Conformal with semantic versioning|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--GrainDensityMeasurementType:1.0.1`](../reference-data/GrainDensityMeasurementType.1.0.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--PerforationGunPhasingType:1.0.1`](../reference-data/PerforationGunPhasingType.1.0.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--WellboreReason:1.0.1`](../reference-data/WellboreReason.1.0.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|

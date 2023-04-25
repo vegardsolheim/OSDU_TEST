@@ -29,6 +29,11 @@ left to right direction
 class "WordFormatType" <<reference-data>>
 package "abstract Entities" as Abstract <<frame>>
 {
+abstract "AbstractSeismicPrecision" <<abstract>> {
+FileCollection.Bluware.OpenVDS  →  Precision.WordFormat
+FileCollection.SEGY  →  Precision.WordFormat
+FileCollection.Slb.OpenZGY  →  Precision.WordFormat
+}
 abstract "AbstractVectorHeaderMapping" <<abstract>> {
 File.CompressedVectorHeaders  →  VectorHeaderMapping[].WordFormat
 FileCollection.SEGD  →  VectorHeaderMapping[].WordFormat

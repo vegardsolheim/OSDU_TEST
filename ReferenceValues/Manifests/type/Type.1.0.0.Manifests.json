@@ -652,8 +652,8 @@
         "Name": "FileCollection.Bluware.OpenVDS",
         "Description": "The dataset representation for optimized seismic access using the OpenVDS (Open Volume Data Store) framework.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/dataset/FileCollection.Bluware.OpenVDS.1.0.0.json",
-        "SchemaKind": "osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/dataset/FileCollection.Bluware.OpenVDS.1.1.0.json",
+        "SchemaKind": "osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.1.0",
         "GroupType": "dataset",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -780,8 +780,8 @@
         "Name": "FileCollection.SEGY",
         "Description": "A generic representation for  SEGY dataset represented as set of files, e.g. representing original tape reels.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/dataset/FileCollection.SEGY.1.0.0.json",
-        "SchemaKind": "osdu:wks:dataset--FileCollection.SEGY:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/dataset/FileCollection.SEGY.1.1.0.json",
+        "SchemaKind": "osdu:wks:dataset--FileCollection.SEGY:1.1.0",
         "GroupType": "dataset",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -812,8 +812,8 @@
         "Name": "FileCollection.Slb.OpenZGY",
         "Description": "The dataset representation for optimized seismic access to the OpenZGY framework developed by Schlumberger, storing seismic 3D data for seismic interpretation.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/dataset/FileCollection.Slb.OpenZGY.1.0.0.json",
-        "SchemaKind": "osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/dataset/FileCollection.Slb.OpenZGY.1.1.0.json",
+        "SchemaKind": "osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.1.0",
         "GroupType": "dataset",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [

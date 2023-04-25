@@ -163,6 +163,9 @@
   "osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.0.0": {
     "data.DatasetProperties.FileSourceInfos[]": "object"
   },
+  "osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.1.0": {
+    "data.DatasetProperties.FileSourceInfos[]": "object"
+  },
   "osdu:wks:dataset--FileCollection.Esri.Shape:1.0.0": {
     "data.DatasetProperties.FileSourceInfos[]": "object"
   },
@@ -177,7 +180,14 @@
     "data.DatasetProperties.FileSourceInfos[]": "object",
     "data.VectorHeaderMapping[]": "object"
   },
+  "osdu:wks:dataset--FileCollection.SEGY:1.1.0": {
+    "data.DatasetProperties.FileSourceInfos[]": "object",
+    "data.VectorHeaderMapping[]": "object"
+  },
   "osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.0.0": {
+    "data.DatasetProperties.FileSourceInfos[]": "object"
+  },
+  "osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.1.0": {
     "data.DatasetProperties.FileSourceInfos[]": "object"
   },
   "osdu:wks:work-product--GenericWorkProduct:1.0.0": {
