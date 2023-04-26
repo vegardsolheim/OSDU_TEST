@@ -10,9 +10,10 @@ Used to describe the type of currencies.
 * Schema status: PUBLISHED
 * Governance Authorities: ISO
 * Reference value type, governance model: OPEN
+* Reference value workbook [Currency.1.0.0.xlsx](../../ReferenceValues/Published/Currency.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema Currency.1.0.0.json](../../Authoring/reference-data/Currency.1.0.0.json)
 * Link to &rarr; [Generated Schema Currency.1.0.0.json](../../Generated/reference-data/Currency.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource Currency.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//reference-data/Currency.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource Currency.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/Currency.1.0.0.json)
 * Link to &rarr; [Example Record Currency.1.0.0.json](../../Examples/reference-data/Currency.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -133,6 +134,7 @@ Used to describe the type of currencies.
 * Governance: OPEN
 * The table below **is truncated** and shows only 100 of total 179 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [Currency](../../ReferenceValues/Manifests/reference-data/OPEN/Currency.1.0.0.json).
+* Link to the reference value workbook for &rarr; [Currency.1.0.0.xlsx](../../ReferenceValues/Published/Currency.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--Currency:`|Code|Name|Alias|Description|AttributionAuthority|AttributionPublication|AttributionRevision|CurrencyCodeNumericNumber|CurrencySymbolText|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -250,11 +252,14 @@ Used to describe the type of currencies.
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractProject.1.0.0](../abstract/AbstractProject.1.0.0.md) | FundsAuthorizations[].CurrencyID | many (as array) |  |
 | Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
 | Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
+| Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

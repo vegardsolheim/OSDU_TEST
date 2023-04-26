@@ -10,10 +10,12 @@ Purpose of Cement Plug such as wellbore abandonment, side-tracking or kick-off.
 * Schema status: PUBLISHED
 * Governance Authorities: osdu
 * Reference value type, governance model: FIXED
+* **Superseded by** &rarr; [`osdu:wks:reference-data--PlugType:1.0.1`](PlugType.1.0.1.md)
+* **Migration Guide (M17)** [`osdu:wks:reference-data--PlugType:1.0.0` &rarr; `osdu:wks:reference-data--PlugType:1.0.1`](../../Guides/MigrationGuides/M17/PlugType.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-PlugType.1.0.0.xlsx](../../Proposals/reference-data/schema-PlugType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema PlugType.1.0.0.json](../../Authoring/reference-data/PlugType.1.0.0.json)
 * Link to &rarr; [Generated Schema PlugType.1.0.0.json](../../Generated/reference-data/PlugType.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource PlugType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//reference-data/PlugType.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource PlugType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/PlugType.1.0.0.json)
 * Link to &rarr; [Example Record PlugType.1.0.0.json](../../Examples/reference-data/PlugType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -126,19 +128,21 @@ Purpose of Cement Plug such as wellbore abandonment, side-tracking or kick-off.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for PlugType.1.0.0
+# Reference Values for PlugType.1.0.1
 
+* **Note:** The example records refer to a newer schema version PlugType.1.0.1.
 * Status: Published
-* Governance: FIXED
+* Governance: OPEN
 * The table below shows all 4 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [PlugType](../../ReferenceValues/Manifests/reference-data/FIXED/PlugType.1.0.0.json).
+* Link to the full reference value manifest for &rarr; [PlugType](../../ReferenceValues/Manifests/reference-data/OPEN/PlugType.1.0.1.json).
+* Link to the reference value workbook for &rarr; [PlugType.1.0.1.xlsx](../../ReferenceValues/Published/PlugType.1.0.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--PlugType:`|Code|Name|Alias|Description|AttributionAuthority|ID|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|Abandonment|Abandonment|Abandonment|-|Well or wellbore abandonment|IADC|Abandonment|Workbook Published/PlugType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Kick-Off|Kick-Off|Kick-Off|-|Sidetracking or directional drilling|IADC|Kick-Off|Workbook Published/PlugType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Lost%20Circulation|Lost Circulation|Lost Circulation|-|Sealing off lost circulation zones|IADC|Lost%20Circulation|Workbook Published/PlugType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Well%20Control|Well Control|Well Control|-|Controlling influx|IADC|Well%20Control|Workbook Published/PlugType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|`id` with prefix `namespace:reference-data--PlugType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|Abandonment|Abandonment|Abandonment|-|Well or wellbore abandonment|IADC|Workbook ReferenceValues/Published/PlugType.1.0.1.xlsx; commit SHA 09ebadc9.|2023-03-08T16:54:27+00:00|
+|Kick-Off|Kick-Off|Kick-Off|-|Sidetracking or directional drilling|IADC|Workbook ReferenceValues/Published/PlugType.1.0.1.xlsx; commit SHA 09ebadc9.|2023-03-08T16:54:27+00:00|
+|Lost%20Circulation|Lost Circulation|Lost Circulation|-|Sealing off lost circulation zones|IADC|Workbook ReferenceValues/Published/PlugType.1.0.1.xlsx; commit SHA 09ebadc9.|2023-03-08T16:54:27+00:00|
+|Well%20Control|Well Control|Well Control|-|Controlling influx|IADC|Workbook ReferenceValues/Published/PlugType.1.0.1.xlsx; commit SHA 09ebadc9.|2023-03-08T16:54:27+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -149,11 +153,14 @@ Purpose of Cement Plug such as wellbore abandonment, side-tracking or kick-off.
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
 | Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
+| Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PlannedCementJob.1.0.0](../master-data/PlannedCementJob.1.0.0.md) | PlugTypeID | one |  |
 | Referred to by | [PlannedCementJob.1.1.0](../master-data/PlannedCementJob.1.1.0.md) | PlugTypeID | one |  |
 

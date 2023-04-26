@@ -48,6 +48,8 @@ Document  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 EarthModelInterpretation  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 FaultInterpretation  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 FaultSystem  →  TechnicalAssurances[].Reviewers[].RoleTypeID
+FluidBoundaryInterpretation  →  TechnicalAssurances[].Reviewers[].RoleTypeID
+FormationIntegrityTest  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 GenericImage  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 GenericProperty  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 GenericRepresentation  →  TechnicalAssurances[].Reviewers[].RoleTypeID
@@ -72,10 +74,14 @@ ProcessedInSAR  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 ReservoirCompartmentInterpretation  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 RockFluidOrganizationInterpretation  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 RockFluidUnitInterpretation  →  TechnicalAssurances[].Reviewers[].RoleTypeID
+RockImage  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 RockSampleAnalysis  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 SealedSurfaceFramework  →  TechnicalAssurances[].Reviewers[].RoleTypeID
+SealedVolumeFramework  →  TechnicalAssurances[].Reviewers[].RoleTypeID
+SeismicAcquisitionDocuments  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 SeismicBinGrid  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 SeismicFault  →  TechnicalAssurances[].Reviewers[].RoleTypeID
+SeismicFieldTraceData  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 SeismicHorizon  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 SeismicLineGeometry  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 SeismicTraceData  →  TechnicalAssurances[].Reviewers[].RoleTypeID
@@ -100,7 +106,7 @@ WellboreMarkerSet  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 WellboreTrajectory  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 }
 }
-"Abstract" -->  "ContactRoleType" 
+"Abstract" -->  "ContactRoleType"
 abstract "AbstractReferenceType" <<Abstraction>>
 "ContactRoleType" -right-|>  "AbstractReferenceType"
 }

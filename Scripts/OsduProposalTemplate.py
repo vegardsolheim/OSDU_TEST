@@ -24,8 +24,11 @@ class OsduProposalTemplate(object):
     SHEET = 'sheet'
     RECORDS = 'records'
     ACTIONS = ['Add', 'Update', 'Remove', 'Move', 'No Change']
+    STATES = ['Accepted', 'Rejected', 'Deferred', 'Pending']
     UPDATE = ACTIONS[1]
     NO_CHANGE = ACTIONS[4]
+    ACCEPTED = STATES[0]
+    PENDING = STATES[3]
     DERIVED_C_NO = 25  # this is column Z, where the formula should be in the cell instead of the value
     ADDITIONAL_EMPTY_ROWS = 100
 
@@ -278,7 +281,7 @@ class OsduProposalTemplate(object):
         named_ranges = {
             'Action': {'options': self.ACTIONS, 'column': 0},
             'Priority': {'options': ['High', 'Medium', 'Low'], 'column': 2},
-            'State': {'options': ['Accepted', 'Rejected', 'Deferred', 'Pending'], 'column': 4},
+            'State': {'options': self.STATES, 'column': 4},
             'GroupType': {'options': Pgc.GROUP_TYPES, 'column': 6},
             'Type': {'options': ['array', 'boolean', 'integer', 'number', 'object', 'string', 'None',
                                  'object/patternProperties', 'object/additionalProperties'], 'column': 8},
@@ -287,9 +290,8 @@ class OsduProposalTemplate(object):
                                    'date', 'time', 'email', 'idn-email', 'hostname', 'idn-hostname', 'ipv4', 'ipv6',
                                    'uri', 'uri-reference', 'iri', 'iri-reference', 'uri-template', 'json-pointer',
                                    'relative-json-pointer', 'regex'], 'column': 11},
-            'ROGroupType': {'options': ['nested', 'abstract', 'master-data', 'reference-data',
-                                        'work-product-component', Constants.MIXED_GROUP_TYPES, '*', 'nested-allOf'],
-                            'column': 13},
+            'ROGroupType': {'options': ['nested', 'abstract', 'master-data', 'reference-data', 'work-product-component',
+                                        'dataset', Constants.MIXED_GROUP_TYPES, '*', 'nested-allOf'], 'column': 13},
             'FoR': {'options': ['UOM', 'UOM:<UnitQuantity>', 'UOM_via_property:<PropertyName>', 'CRS', 'DateTime',
                                 'AzimuthReference'], 'column': 15},
             'Governance': {'options': ['Fixed', 'Open', 'Local'], 'column': 17},

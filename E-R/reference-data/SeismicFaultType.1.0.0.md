@@ -10,9 +10,11 @@ Geological type of fault geometry, such as Thrust (thr), Reverse (rev), Normal(n
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
+* **Superseded by** &rarr; [`osdu:wks:reference-data--SeismicFaultType:1.0.1`](SeismicFaultType.1.0.1.md)
+* **Migration Guide (M17)** [`osdu:wks:reference-data--SeismicFaultType:1.0.0` &rarr; `osdu:wks:reference-data--SeismicFaultType:1.0.1`](../../Guides/MigrationGuides/M17/SeismicFaultType.1.0.0.md)
 * Link to &rarr; [Authoring Schema SeismicFaultType.1.0.0.json](../../Authoring/reference-data/SeismicFaultType.1.0.0.json)
 * Link to &rarr; [Generated Schema SeismicFaultType.1.0.0.json](../../Generated/reference-data/SeismicFaultType.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource SeismicFaultType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//reference-data/SeismicFaultType.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource SeismicFaultType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/SeismicFaultType.1.0.0.json)
 * Link to &rarr; [Example Record SeismicFaultType.1.0.0.json](../../Examples/reference-data/SeismicFaultType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -116,19 +118,23 @@ Geological type of fault geometry, such as Thrust (thr), Reverse (rev), Normal(n
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for SeismicFaultType.1.0.0
+# Reference Values for SeismicFaultType.1.0.1
 
+* **Note:** The example records refer to a newer schema version SeismicFaultType.1.0.1.
 * Status: Published
 * Governance: OPEN
-* The table below shows all 4 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [SeismicFaultType](../../ReferenceValues/Manifests/reference-data/OPEN/SeismicFaultType.1.0.0.json).
+* The table below shows all 6 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [SeismicFaultType](../../ReferenceValues/Manifests/reference-data/OPEN/SeismicFaultType.1.0.1.json).
+* Link to the reference value workbook for &rarr; [SeismicFaultType.1.0.1.xlsx](../../ReferenceValues/Published/SeismicFaultType.1.0.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--SeismicFaultType:`|Code|Name|Alias|Description|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|
-|Normal|Normal|Normal|-|Dip-slip fault with hanging wall moving down relative to foot wall.|Workbook Published/SeismicFaultType.1.0.0.xlsx; commit SHA 8a70fc32.|2021-02-08T21:10:16-05:00|
-|Reverse|Reverse|Reverse|-|High angle dip-slip fault with hanging wall moving up relative to footwall.|Workbook Published/SeismicFaultType.1.0.0.xlsx; commit SHA 8a70fc32.|2021-02-08T21:10:16-05:00|
-|Strikeslip|Strikeslip|Strike-slip|-|Fault with lateral slip.|Workbook Published/SeismicFaultType.1.0.0.xlsx; commit SHA 8a70fc32.|2021-02-08T21:10:16-05:00|
-|Thrust|Thrust|Thrust|-|Low angle dip-slip fault with hanging wall moving up relative to footwall.|Workbook Published/SeismicFaultType.1.0.0.xlsx; commit SHA 8a70fc32.|2021-02-08T21:10:16-05:00|
+|`id` with prefix `namespace:reference-data--SeismicFaultType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|InactiveIndicator|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|Normal|Normal|Normal|-|Dip-slip fault with hanging wall moving down relative to foot wall.|OSDU|Workbook ReferenceValues/Published/SeismicFaultType.1.0.1.xlsx; commit SHA 2ead62c2.|2023-02-09T08:31:51+00:00|-|
+|Oblique|Oblique|Oblique|-|A fault with significant motion in strike and dip directions.|PPDM members|Workbook ReferenceValues/Published/SeismicFaultType.1.0.1.xlsx; commit SHA 2ead62c2.|2023-02-09T08:31:51+00:00|-|
+|Reverse|Reverse|Reverse|-|High angle dip-slip fault with hanging wall moving up relative to footwall.|OSDU|Workbook ReferenceValues/Published/SeismicFaultType.1.0.1.xlsx; commit SHA 2ead62c2.|2023-02-09T08:31:51+00:00|-|
+|StrikeSlip|StrikeSlip|Strike-slip|-|Fault with lateral slip.|OSDU|Workbook ReferenceValues/Published/SeismicFaultType.1.0.1.xlsx; commit SHA 2ead62c2.|2023-02-09T08:31:51+00:00|-|
+|Strikeslip|~~Strikeslip~~|~~Strike-slip~~|~~-~~|~~DEPRECATED: Please use Code=&quot;StrikeSlip&quot; with Name=&quot;StrikeSlip&quot; instead. Fault with lateral slip.~~|~~OSDU~~|~~Workbook ReferenceValues/Published/SeismicFaultType.1.0.1.xlsx; commit SHA 2ead62c2.~~|~~2023-02-09T08:31:51+00:00~~|~~True~~|
+|Thrust|Thrust|Thrust|-|Low angle dip-slip fault with hanging wall moving up relative to footwall.|OSDU|Workbook ReferenceValues/Published/SeismicFaultType.1.0.1.xlsx; commit SHA 2ead62c2.|2023-02-09T08:31:51+00:00|-|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -139,15 +145,20 @@ Geological type of fault geometry, such as Thrust (thr), Reverse (rev), Normal(n
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
 | Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [FaultSystem.1.0.0](../work-product-component/FaultSystem.1.0.0.md) | Faults[].SeismicFaultTypeID | many (as array) |  |
 | Referred to by | [FaultSystem.1.1.0](../work-product-component/FaultSystem.1.1.0.md) | Faults[].SeismicFaultTypeID | many (as array) |  |
 | Referred to by | [FaultSystem.1.2.0](../work-product-component/FaultSystem.1.2.0.md) | Faults[].SeismicFaultTypeID | many (as array) |  |
+| Referred to by | [FaultSystem.1.3.0](../work-product-component/FaultSystem.1.3.0.md) | Faults[].SeismicFaultTypeID | many (as array) |  |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
+| Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [SeismicFault.1.0.0](../work-product-component/SeismicFault.1.0.0.md) | SeismicFaultTypeID | one |  |
+| Referred to by | [SeismicFault.1.1.0](../work-product-component/SeismicFault.1.1.0.md) | SeismicFaultTypeID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

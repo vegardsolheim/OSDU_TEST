@@ -42,8 +42,6 @@ abstract "Artefacts[]" <<nested array>>
 "RockSampleAnalysis" --> "*" "AnyDataset" : "Datasets[]"
 class "ActivityTemplate" <<master-data>>
 "RockSampleAnalysis" --> "1" "ActivityTemplate" : "ActivityTemplateID"
-class "AnyMasterData" <<master-data>>
-"RockSampleAnalysis" --> "1" "AnyMasterData" : "ParentProjectID"
 class "Basin" <<master-data>>
 abstract "GeoContexts[]" <<nested array>>
 "RockSampleAnalysis" *-- "*" "GeoContexts[]"
@@ -76,17 +74,12 @@ class "Well" <<master-data>>
 class "Wellbore" <<master-data>>
 "VerticalMeasurement" --> "1" "Wellbore" : "VerticalReferenceEntityID"
 "RockSampleAnalysis" --> "1" "Wellbore" : "WellboreID"
-class "AnyWorkProductComponent" <<work-product-component>>
-"RockSampleAnalysis" --> "1" "AnyWorkProductComponent" : "ParentActivityID"
-"RockSampleAnalysis" --> "*" "AnyWorkProductComponent" : "PriorActivityIDs[]"
 class "WellLog" <<work-product-component>>
 "RockSampleAnalysis" --> "1" "WellLog" : "DepthShiftsID"
 class "WellboreTrajectory" <<work-product-component>>
 "VerticalMeasurement" --> "1" "WellboreTrajectory" : "WellboreTVDTrajectoryID"
 
 class "Reference Data Relationships" <<reference-data>> {
-==
-"data.ActivityStates[].ActivityStatusID" → ActivityStatus
 ==
 "data.Artefacts[].RoleID" → ArtefactRole
 ==
@@ -96,8 +89,6 @@ class "Reference Data Relationships" <<reference-data>> {
 "data.GeoContexts[].GeoTypeID" → ProspectType
 ==
 "data.GrainDensityMeasurementTypeID" → GrainDensityMeasurementType
-==
-"data.LastActivityState.ActivityStatusID" → ActivityStatus
 ==
 "data.LineageAssertions[].LineageRelationshipType" → LineageRelationshipType
 ==

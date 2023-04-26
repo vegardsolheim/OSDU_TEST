@@ -36,8 +36,6 @@ class "ActivityTemplate" <<master-data>>
 "SeismicAcquisitionSurvey" --> "1" "ActivityTemplate" : "ActivityTemplateID"
 class "Agreement" <<master-data>>
 "SeismicAcquisitionSurvey" --> "*" "Agreement" : "ContractIDs[]"
-class "AnyMasterData" <<master-data>>
-"SeismicAcquisitionSurvey" --> "1" "AnyMasterData" : "ParentProjectID"
 class "Basin" <<master-data>>
 abstract "GeoContexts[]" <<nested array>>
 "SeismicAcquisitionSurvey" *-- "*" "GeoContexts[]"
@@ -66,8 +64,6 @@ class "Reference Data Relationships" <<reference-data>> {
 ==
 "data.AcquisitionTypeID" → SeismicAcquisitionType
 ==
-"data.ActivityStates[].ActivityStatusID" → ActivityStatus
-==
 "data.Contractors[].ContractorTypeID" → ContractorType
 ==
 "data.EnergySourceTypeID" → SeismicEnergySourceType
@@ -78,8 +74,6 @@ class "Reference Data Relationships" <<reference-data>> {
 "data.GeoContexts[].GeoTypeID" → GeoPoliticalEntityType
 "data.GeoContexts[].GeoTypeID" → PlayType
 "data.GeoContexts[].GeoTypeID" → ProspectType
-==
-"data.LastActivityState.ActivityStatusID" → ActivityStatus
 ==
 "data.NameAliases[].AliasNameTypeID" → AliasNameType
 "data.NameAliases[].DefinitionOrganisationID" → StandardsOrganisation
@@ -105,7 +99,6 @@ class "Reference Data Relationships" <<reference-data>> {
 ==
 "data.SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID" → CoordinateReferenceSystem
 "data.SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID" → CoordinateReferenceSystem
-"data.SpatialLocation.AsIngestedCoordinates.VerticalUnitID" → UnitOfMeasure
 ==
 "data.SpatialLocation.QualitativeSpatialAccuracyTypeID" → QualitativeSpatialAccuracyType
 "data.SpatialLocation.QuantitativeAccuracyBandID" → QuantitativeAccuracyBand

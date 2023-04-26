@@ -413,7 +413,7 @@ Detailed report of changes _after_ [2021-11-09](./_ChangeReports/ChangeReport-20
 
 ---
 
-# Snapshot 2022-01-14 (towards M11
+# Snapshot 2022-01-14 (towards M11)
 
 Detailed report of changes _after_ [2022-01-14](./_ChangeReports/ChangeReport-2022-01-14.md).
 
@@ -1084,11 +1084,24 @@ Changes to entity schemas:
 Detailed report of changes _after_ [2022-11-09](./_ChangeReports/ChangeReport-2022-11-09.md).
 
 Changes to entity schemas:
+
 1. **Reference Value Changes/Updates**
-    1. [`osdu:wks:reference-data--MarkerType:1.0.1`](./reference-data/Markertype.1.0.1.md): PPDM has taken over
+    1. [`osdu:wks:reference-data--ConventionalCoreType:1.0.1`](./reference-data/ConventionalCoreType.1.0.1.md): PPDM has taken over
+       governance for this reference value list. The description has been improved and a revised reference value list
+       has been published. Deprecation information is available
+       in [this migration note](../Guides/MigrationGuides/M16/ConventionalCoreType.1.0.0.md).
+    2. [`osdu:wks:reference-data--MarkerType:1.0.1`](./reference-data/Markertype.1.0.1.md): PPDM has taken over
        governance for this reference value list. The description has been improved and a revised reference value list
        has been published. Deprecation information is available
        in [this migration note](../Guides/MigrationGuides/M16/MarkerType.1.0.0.md).
+    3. [`osdu:wks:reference-data--VelocityAnalysisMethod:1.0.1`](./reference-data/VelocityAnalysisMethod.1.0.1.md): PPDM
+       has taken over governance for this value list. The description has been improved and the reference value
+       list revised. One value has been
+       deprecated. [Details in the migration guide](../Guides/MigrationGuides/M16/VelocityAnalysisMethod.1.0.0.md).
+    4. CRS_CT, consisting of CoordinateTransformation and CoordinateReferenceSystem sub-catalogs have been updated to
+       IOGP version 10.081 dated
+       2023-01-17. [Details are listed here](../ReferenceValues/ChangeLogs/M16/ChangesAfter-2022-11-09.md). No schema 
+       changes, content changes only.
 2. **Connected Source/External Data Services**
     1. New [`osdu:wks:reference-data--ExternalReferenceValueMapping:1.0.0`](./reference-data/ExternalReferenceValueMapping.1.0.0.md)
        enabling re-usable reference value look-ups, scoped by [ExternalCatalogNamespace](./reference-data/ExternalCatalogNamespace.1.0.0.md),
@@ -1101,3 +1114,159 @@ Changes to entity schemas:
        includes now
        [AbstractProjectActivity:1.1.0](./abstract/AbstractProjectActivity.1.1.0.md) for dynamic extensions and 
        governance via ActivityTemplate, see [note](../Guides/MigrationGuides/M16/ConnectedSourceRegistryEntry.1.1.0.md). 
+3. **Earth Modelling/Reservoir**
+    1. New work-product-component types:
+        1. [`osdu:wks:work-product-component--FluidBoundaryInterpretation:1.0.0`](work-product-component/FluidBoundaryInterpretation.1.0.0.md)
+           _FluidBoundary information associated to Fluid boundary-related objects  (planes, triangulated surfaces)._
+        2. [`osdu:wks:work-product-component--SealedVolumeFramework:1.0.0`](work-product-component/SealedVolumeFramework.1.0.0.md)
+           _Sealed volume model representations associated to geometric elements such as faults, horizons, and
+           intrusions on a scale of meters to kilometers._
+    2. Reference values for:
+        1. [`osdu:wks:reference-data--FluidContactType:1.0.0`](reference-data/FluidContactType.1.0.0.md) _Describes the
+           kind of contact of this boundary._
+4. **Rock Image**
+    1. New [`osdu:wks:work-product-component--RockImage:1.0.0`](./work-product-component/RockImage.1.0.0.md): An image
+       taken of a rock sample such as a core, sidewall core or thin section slide. An image could be a photograph, scan,
+       etc., representing a visual representation of the rock sample. <br>Worked examples
+       are [provided](../Examples/WorkedExamples/RockImage/README.md).<br>RockImage refers to the following new
+       reference-data types:
+    2. [`osdu:wks:reference-data--ImageLightingCondition:1.0.0`](./reference-data/ImageLightingCondition.1.0.0.md) The
+       type of lighting conditions captured in the image.
+    3. [`osdu:wks:reference-data--RockImageType:1.0.0`](./reference-data/RockImageType.1.0.0.md) The type of image taken
+       of a rock sample. For example a photograph or CT image.
+5. **Formation Integrity Test (FIT/LOT)**
+    1. A new [`osdu:wks:work-product-component--FormationIntegrityTest:1.0.0`](./work-product-component/FormationIntegrityTest.1.0.0.md)
+       has been added: _A downhole pressure test performed in open hole to measure formation strength._<br>
+       The new type uses new reference value catalogs:
+        1. [FormationIntegritySurfacePressureDataSource.1.0.0](reference-data/FormationIntegritySurfacePressureDataSource.1.0.0.md)
+           &mdash;_The measurement source for Formation Integrity Surface Pressure readings._
+        2. [FormationIntegrityTestResult.1.0.0](reference-data/FormationIntegrityTestResult.1.0.0.md)&mdash;_The set of
+           outcome types from a completed Formation Integrity Test._
+        3. [FormationIntegrityTestType.1.0.0](reference-data/FormationIntegrityTestType.1.0.0.md)&mdash;_The list of
+           different types of Formation Integrity Tests that can be performed._
+        4. [FormationPressureTestType.1.0.0](reference-data/FormationPressureTestType.1.0.0.md)&mdash;_FIT, LOT, XLOT
+           etc. Proposed reference values: Formation Integrity Test, Leak Off Test, Extended Leak Off Test_
+        5. [MudBaseType.1.0.0](reference-data/MudBaseType.1.0.0.md)&mdash;_The base fluid type of the Mud/Drilling Fluid
+           in well at time of the Formation Integrity test._
+6. **Well Activity (Well Execution)**
+    1. [osdu:wks-master-data--WellActivity:1.1.0](master-data/WellActivity.1.1.0.md) is extended by an array of 
+       RigAssignments. See also [migration notes](../Guides/MigrationGuides/M16/WellActivity.1.0.0.md).
+7. **Wellbore**
+    1. [`osdu:wks:master-data--Wellbore:1.3.0`](master-data/Wellbore.1.3.0.md) is extended by a `WellboreReasonID`, an
+       informal `FormationNameAtTotalDepth` and an array of `WellboreCosts[]`. Details are listed in
+       the [migration notes](../Guides/MigrationGuides/M16/Wellbore.1.2.0.md). The WellboreReasonID refers to a new
+       reference value list:
+    2. [`osdu:wks:reference-data--WellboreReason:1.0.0`](reference-data/WellboreReason.1.0.0.md)
+       with [change notes](../ReferenceValues/ChangeLogs/M16/README.md#wellborereason100). The catalog content is
+       subject to change and reviewed by PPDM.
+
+
+# Snapshot 2023-01-27 (towards M17)
+
+Detailed report of changes _after_ [2023-01-27](./_ChangeReports/ChangeReport-2023-01-27.md).
+
+Changes to entity schemas:
+
+1. **Extensions to work-product-component entities**<br>
+   All work-product-component group-type
+   entities ([see the list of work-product-component entities impacted](../Guides/MigrationGuides/M17/README.md#work-product-component-changes))
+   include [AbstractWPCGroupType](./abstract/AbstractWPCGroupType.1.1.0.md), which has been subject to the following
+   extensions:
+    1. New `DDMSDatasets[]` property to record 'optimized content' in addition to existing 'original
+       content' (`Datasets[]`) and derived artefacts (Artefacts[]). Details are explained in
+       the [Schema Usage Guide](../Guides/Chapters/02-GroupType.md#241-content).
+    2. New `NameAliases[]` referring to [AbstractAliasNames](abstract/AbstractAliasNames.1.0.0.md), adding the same
+       support for alias names as for all master-data.
+    3. Including the extended version of [AbstractTechnicalAssurance](./abstract/AbstractTechnicalAssurance.1.1.0.md).
+2. **Reference Value Changes/Updates**<br>
+    1. The following lists have been places under PPDM governance with changes to the description, new reference values
+       and deprecations of values previously introduced by OSDU.
+        1. [Migration guide for `osdu:wks:reference-data--CorePreservationType:1.0.1`](../Guides/MigrationGuides/M17/CorePreservationType.1.0.0.md)
+        2. [Migration guide for `osdu:wks:reference-data--ImageLightingCondition:1.0.1`](../Guides/MigrationGuides/M17/ImageLightingCondition.1.0.0.md)
+        3. [Migration guide for `osdu:wks:reference-data--SeismicFaultType:1.0.1`](../Guides/MigrationGuides/M17/SeismicFaultType.1.0.0.md)
+        4. [Migration guide for `osdu:wks:reference-data--SeismicHorizonType:1.0.1`](../Guides/MigrationGuides/M17/SeismicHorizonType.1.0.0.md)
+        5. [Migration guide for `osdu:wks:reference-data--SidewallCoreType:1.0.1`](../Guides/MigrationGuides/M17/SidewallCoreType.1.0.0.md)
+        6. [Migration guide for `osdu:wks:reference-data--VelocityDirectionType:1.0.1`](../Guides/MigrationGuides/M17/VelocityDirectionType.1.0.0.md)
+    2. New [`osdu:wks:reference-data--WellboreOpeningType:1.0.0`](./reference-data/WellboreOpeningType.1.0.0.md) with
+       the [following values](../ReferenceValues/ChangeLogs/M17/README.md#wellboreopeningtype100) used by the latest
+       version of [WellboreOpening:1.1.0](./master-data/WellboreOpening.1.1.0.md)
+    3. New [`osdu:wks:reference-data--ConveyanceMethod:1.0.0`](./reference-data/ConveyanceMethod.1.0.0.md) used by
+       [osdu:wks:work-product-component--WellLog:1.3.0](./work-product-component/WellLog.1.3.0.md).
+    4. New [`osdu:wks:reference-data--WellboreFluidType:1.0.0`](./reference-data/WellboreFluidType.1.0.0.md) used by
+       [osdu:wks:work-product-component--WellLog:1.3.0](./work-product-component/WellLog.1.3.0.md).
+    5. Governance change to Well Planning related reference value list (from FIXED &rarr: OPEN)
+        1. [Migration guide for `osdu:wks:reference-data--ActivityCode:1.0.1`](../Guides/MigrationGuides/M17/ActivityCode.1.0.0.md)
+        2. [Migration guide for `osdu:wks:reference-data--FluidRheologicalModelType:1.0.1`](../Guides/MigrationGuides/M17/FluidRheologicalModelType.1.0.0.md)
+        3. [Migration guide for `osdu:wks:reference-data--FluidType:1.0.1`](../Guides/MigrationGuides/M17/FluidType.1.0.0.md)
+        4. [Migration guide for `osdu:wks:reference-data--PlugType:1.0.1`](../Guides/MigrationGuides/M17/PlugType.1.0.0.md)
+        5. [Migration guide for `osdu:wks:reference-data--RiskCategory:1.0.1`](../Guides/MigrationGuides/M17/RiskCategory.1.0.0.md)
+        6. [Migration guide for `osdu:wks:reference-data--RiskDiscipline:1.0.1`](../Guides/MigrationGuides/M17/RiskDiscipline.1.0.0.md)
+        7. [Migration guide for `osdu:wks:reference-data--RiskHierarchyLevel:1.0.1`](../Guides/MigrationGuides/M17/RiskHierarchyLevel.1.0.0.md)
+        8. [Migration guide for `osdu:wks:reference-data--RiskSubCategory:1.0.1`](../Guides/MigrationGuides/M17/RiskSubCategory.1.0.0.md)
+3. **New Schema Versions**
+    1. [osdu:wks:master-data--WellboreOpening:1.1.0](./master-data/WellboreOpening.1.1.0.md) now offers a
+       property `WellboreOpeningType` to classify the opening using the
+       [`osdu:wks:reference-data--WellboreOpeningType:1.0.0`](./reference-data/WellboreOpeningType.1.0.0.md). <br>
+       &rarr; [Migration guide for `osdu:wks:reference-data--WellboreOpening:1.1.0`](../Guides/MigrationGuides/M17/WellboreOpening.1.0.0.md)
+4. **Seismic Domain**<br>
+   Support for field data was added:
+    1. New [`osdu:wks:dataset--FileCollection.SEGD:1.0.0`](./dataset/FileCollection.SEGD.1.0.0.md), a sibling to
+       osdu:wks:dataset--FileCollection.SEGY:1.0.0 for the seismic field data content.
+    2. New [`osdu:wks:work-product-component--SeismicAcquisitionDocuments:1.0.0`](./work-product-component/SeismicAcquisitionDocuments.1.0.0.md)
+    collecting all acquisition related documents and datasets with the
+    3. new [`osdu:wks:work-product-component--SeismicFieldTraceData:1.0.0`](./work-product-component/SeismicFieldTraceData.1.0.0.md),
+       representing the business object for the field data.
+       The type is modelled similar to the SeismicTraceData, however as a separate type to avoid mixing with the
+       processed data.
+5. **Well Domain**
+    1. Extensions to [`osdu:wks:master-data--HoleSection:1.2.0`](./master-data/HoleSection.1.2.0.md),
+       see [migration guide](../Guides/MigrationGuides/M17/HoleSection.1.1.0.md).
+    2. Extensions to [`osdu:wks:master-data--SurveyProgram:1.1.0`](./master-data/SurveyProgram.1.1.0.md) allowing survey
+       sections to refer to different Wellbores and WellboreTrajectories.
+       See [migration guide](../Guides/MigrationGuides/M17/SurveyProgram.1.0.0.md) for details.
+    3. Extensions
+       to [`osdu:wks:work-product-component--TubularAssembly:1.1.0`](./work-product-component/TubularAssembly.1.1.0.md)
+       with an explicit VerticalMeasurement structure as in other wellbore related entities.
+       [Migration guide](../Guides/MigrationGuides/M17/TubularAssembly.1.0.0.md).
+    4. Extensions
+       to [`osdu:wks:work-product-component--WellboreTrajectory:1.2.0`](./work-product-component/WellboreTrajectory.1.2.0.md)
+       adding summary information. See [migration guide](../Guides/MigrationGuides/M17/WellboreTrajectory.1.1.0.md).
+    5. Extensions to [`osdu:wks:work-product-component--WellLog:1.3.0`](./work-product-component/WellLog.1.3.0.md) to
+       disclose mud/fluid and conveyance method during
+       logging. [Migration guide for WellLog:1.3.0](../Guides/MigrationGuides/M17/WellLog.1.2.0.md).
+
+# Snapshot 2023-03-17 towards M18)
+
+Detailed report of changes _after_ [2023-03-17](./_ChangeReports/ChangeReport-2023-03-17.md).
+
+1. **Seismic Domain**<br>
+   New schemas for statistical artefacts associated to seismic data:
+    1. [`osdu:wks:dataset--File.SeismicHistogram:1.0.0`](./dataset/File.SeismicHistogram.1.0.0.md) as dedicated dataset
+       (`ArtefactRole:ContentMetadata`) for histograms, which received their own content schema due to the lack of an
+       industry standard:
+    2. [`osdu:wks:content--SeismicHistogram:1.0.0`](./content/SeismicHistogram.1.0.0.md) - the content schema.
+2. **Activity**<br>
+   Activity parameter lacked a specification for Boolean values. This has been added
+   to [`osdu:wks:AbstractActivityParameter:1.1.0`](./abstract/AbstractActivityParameter.1.1.0.md), which is now included
+   by
+    1. [`osdu:wks:AbstractWPCActivity:1.2.0`](./abstract/AbstractWPCActivity.1.2.0.md), and
+    2. [`osdu:wks:AbstractProjectActivity:1.2.0`](./abstract/AbstractProjectActivity.1.2.0.md)
+    3. The [`osdu:wks:work-product-component--Activity:1.3.0`](./work-product-component/Activity.1.3.0.md) refers now to
+       the latest AbstractProjectActivity. ([Detailed changes for Activity](../Guides/MigrationGuides/M18/Activity.1.2.0.md))
+    4. master-data entities referring to AbstractProjectActivity are **_not_** updated in M18; these changes will be
+       combined with other updates.
+3. **Reference Data**
+    1. PPDM takes over governance for the following reference value lists by adjusting the list description and the
+       correction/augmentation of values:
+        1. [`osdu:wks:reference-data--GrainDensityMeasurementType:1.0.1`](./reference-data/GrainDensityMeasurementType.1.0.1.md),
+           detailed [list of changes here](../Guides/MigrationGuides/M18/GrainDensityMeasurementType.1.0.0.md).
+        2. [`osdu:wks:reference-data--PerforationGunPhasingType:1.0.1`](./reference-data/PerforationGunPhasingType.1.0.1.md),
+           detailed [list of changes here](../Guides/MigrationGuides/M18/PerforationGunPhasingType.1.0.0.md).
+        3. [`osdu:wks:reference-data--WellboreReason:1.0.1`](./reference-data/WellboreReason.1.0.1.md), the previous
+           version was still under 'Authoring', which allows the removal of values not endorsed by
+           PPDM. [Detailed list of changes here](../Guides/MigrationGuides/M18/WellboreReason.1.0.0.md).
+    2. OSDU reference value list augmentations:
+        1. [`osdu:wks:reference-data--EncodingFormatType:1.0.0`](../Guides/MigrationGuides/M18/EncodingFormatType.1.0.0.md) 
+           with new values for datasets previously not explicitly supported.
+        2. [`osdu:wks:reference-data--ParameterKind:1.0.0`](../Guides/MigrationGuides/M18/ParameterKind.1.0.0.md) adding 
+           support for Boolean parameter type.

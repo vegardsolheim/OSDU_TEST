@@ -10,9 +10,10 @@ The name given to a body of rock having a consistent set of physical (litho-stra
 * Schema status: PUBLISHED
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
+* Reference value workbook [GeologicalFormation.1.0.0.xlsx](../../ReferenceValues/Published/GeologicalFormation.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema GeologicalFormation.1.0.0.json](../../Authoring/reference-data/GeologicalFormation.1.0.0.json)
 * Link to &rarr; [Generated Schema GeologicalFormation.1.0.0.json](../../Generated/reference-data/GeologicalFormation.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource GeologicalFormation.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//reference-data/GeologicalFormation.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource GeologicalFormation.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/GeologicalFormation.1.0.0.json)
 * Link to &rarr; [Example Record GeologicalFormation.1.0.0.json](../../Examples/reference-data/GeologicalFormation.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -122,6 +123,7 @@ The name given to a body of rock having a consistent set of physical (litho-stra
 * Governance: LOCAL
 * The table below shows all 14 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [GeologicalFormation](../../ReferenceValues/Manifests/reference-data/LOCAL/GeologicalFormation.1.0.0.json).
+* Link to the reference value workbook for &rarr; [GeologicalFormation.1.0.0.xlsx](../../ReferenceValues/Published/GeologicalFormation.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--GeologicalFormation:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|AttributionPublication|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -149,15 +151,19 @@ The name given to a body of rock having a consistent set of physical (litho-stra
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
 | Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
+| Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [Wellbore.1.0.0](../master-data/Wellbore.1.0.0.md) | TargetFormation | one |  |
 | Referred to by | [Wellbore.1.1.0](../master-data/Wellbore.1.1.0.md) | TargetFormation | one |  |
 | Referred to by | [Wellbore.1.1.1](../master-data/Wellbore.1.1.1.md) | TargetFormation | one |  |
 | Referred to by | [Wellbore.1.2.0](../master-data/Wellbore.1.2.0.md) | TargetFormation | one |  |
+| Referred to by | [Wellbore.1.3.0](../master-data/Wellbore.1.3.0.md) | TargetFormation | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

@@ -1,0 +1,8 @@
+{
+  "{{NAMESPACE}}:reference-data--ProspectType:StructuralStratigraphic.Hybrid:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--ProspectType:StructuralStratigraphic.Hybrid:"
+  },
+  "{{NAMESPACE}}:reference-data--ProspectType:Unconventional.Hydrodynamic:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--ProspectType:Unconventional.Hydrodynamic:"
+  }
+}

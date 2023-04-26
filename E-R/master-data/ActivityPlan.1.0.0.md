@@ -14,7 +14,7 @@ Information about a series of planned activities.
 * Link to &rarr; Proposal workbook [ActivityPlan.1.0.0.xlsx](../../Proposals/master-data/ActivityPlan.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema ActivityPlan.1.0.0.json](../../Authoring/master-data/ActivityPlan.1.0.0.json)
 * Link to &rarr; [Generated Schema ActivityPlan.1.0.0.json](../../Generated/master-data/ActivityPlan.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource ActivityPlan.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//master-data/ActivityPlan.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource ActivityPlan.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/master-data/ActivityPlan.1.0.0.json)
 * Link to &rarr; [Example Record ActivityPlan.1.0.0.json](../../Examples/master-data/ActivityPlan.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -182,7 +182,7 @@ Information about a series of planned activities.
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
-|data.WellboreID &rarr; [Wellbore](Wellbore.1.2.0.md)| |string|optional|Wellbore ID|A reference to the wellbore that is the subject of this activity plan|<code>^[\w\-\.]+:master-data\-\-Wellbore:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Wellbore](Wellbore.1.2.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.WellboreID &rarr; [Wellbore](Wellbore.1.3.0.md)| |string|optional|Wellbore ID|A reference to the wellbore that is the subject of this activity plan|<code>^[\w\-\.]+:master-data\-\-Wellbore:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Wellbore](Wellbore.1.3.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |_data.WellPlanningActivities[]_| |_object_|_required_|_Well Planning Activity_|_The activities that compose this plan Fragment Description: Information regarding an individual activity that is part of the ActivityPlan_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_object (default)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.WellPlanningActivities[].Name| |string|optional|Name|A name given to this activity|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.WellPlanningActivities[].ActivityID| |string|required|Activity ID|Identifier of the activity|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -192,7 +192,7 @@ Information about a series of planned activities.
 |data.WellPlanningActivities[].DepthRange.ActivityDepthStart| |number|optional|Activity Depth Start|The start depth of the activity. Depth relative to Planned wellbore ZDP. Navigate via WellboreID to the side-car WellPlanningWellbore, which holds the depth reference in data.VerticalMeasurement.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.WellPlanningActivities[].DepthRange.ActivityDepthEnd| |number|optional|Activity Depth End|The end depth of the activity. Depth relative to Planned wellbore ZDP. Navigate via WellboreID to the side-car WellPlanningWellbore, which holds the depth reference in data.VerticalMeasurement.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.WellPlanningActivities[].ParentID| |string|optional|Parent ID|The parent activity to this activity|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.WellPlanningActivities[].ActivityCodeID &rarr; [ActivityCode](../reference-data/ActivityCode.1.0.0.md)| |string|optional|Activity Code|The activity code of the activity|<code>^[\w\-\.]+:reference-data\-\-ActivityCode:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [ActivityCode](../reference-data/ActivityCode.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.WellPlanningActivities[].ActivityCodeID &rarr; [ActivityCode](../reference-data/ActivityCode.1.0.1.md)| |string|optional|Activity Code|The activity code of the activity|<code>^[\w\-\.]+:reference-data\-\-ActivityCode:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [ActivityCode](../reference-data/ActivityCode.1.0.1.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.WellPlanningActivities[].PredecessorsID| |string|optional|Predecessors ID|The preceding activity in the plan|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.WellPlanningActivities[].ProductiveTimeDuration| |number|optional|Productive Time Duration|The expected productive time of the activity - if "clean time probability" distribution is populated then this should be the expected value of the distribution|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.WellPlanningActivities[].NonProductiveTimeDuration| |number|optional|Non Productive Time Duration|The expected duration of the non productive time of the activity|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -233,12 +233,17 @@ Information about a series of planned activities.
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractProjectActivity.1.1.0](../abstract/AbstractProjectActivity.1.1.0.md) | ParentProjectID | one | Untyped relationship |
+| Referred to by | [AbstractProjectActivity.1.2.0](../abstract/AbstractProjectActivity.1.2.0.md) | ParentProjectID | one | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.1.0](../abstract/AbstractWPCActivity.1.1.0.md) | ParentProjectID | one | Untyped relationship |
+| Referred to by | [AbstractWPCActivity.1.2.0](../abstract/AbstractWPCActivity.1.2.0.md) | ParentProjectID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.0.0](../work-product-component/DataQuality.1.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.1.0](../work-product-component/DataQuality.1.1.0.md) | EvaluatedRecordID | one | Untyped relationship |
+| Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
+| Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [WellActivityProgram.1.0.0](WellActivityProgram.1.0.0.md) | Phases[].WellActivityPlanID | many (as array) |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

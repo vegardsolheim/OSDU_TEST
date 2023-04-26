@@ -1,0 +1,8 @@
+{
+  "{{NAMESPACE}}:reference-data--CalculationMethodType:CurvatureRadius:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--CalculationMethodType:RadiusOfCurvature:"
+  },
+  "{{NAMESPACE}}:reference-data--CalculationMethodType:Radiusofcurvature:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--CalculationMethodType:RadiusOfCurvature:"
+  }
+}

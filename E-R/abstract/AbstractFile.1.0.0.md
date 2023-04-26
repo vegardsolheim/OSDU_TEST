@@ -11,7 +11,7 @@ The schema fragment representing single files
 * Link to &rarr; Proposal workbook [AbstractFile.1.0.0.xlsx](../../Proposals/abstract/AbstractFile.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractFile.1.0.0.json](../../Authoring/abstract/AbstractFile.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractFile.1.0.0.json](../../Generated/abstract/AbstractFile.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource AbstractFile.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//abstract/AbstractFile.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource AbstractFile.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/abstract/AbstractFile.1.0.0.json)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
@@ -79,6 +79,7 @@ The schema fragment representing single files
 | Included by | [File.Image.TIFF.1.0.0](../dataset/File.Image.TIFF.1.0.0.md) | allOf | one |  |
 | Included by | [File.Image.WorldFile.1.0.0](../dataset/File.Image.WorldFile.1.0.0.md) | allOf | one |  |
 | Included by | [File.OGC.GeoTIFF.1.0.0](../dataset/File.OGC.GeoTIFF.1.0.0.md) | allOf | one |  |
+| Included by | [File.SeismicHistogram.1.0.0](../dataset/File.SeismicHistogram.1.0.0.md) | allOf | one |  |
 | Included by | [File.WITSML.1.0.0](../dataset/File.WITSML.1.0.0.md) | allOf | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

@@ -11,7 +11,7 @@ Definition of a collection of polyhedra which are not organized in any dimension
 * Link to &rarr; Proposal workbook [AbstractUnstructuredGridPatch.1.0.0.xlsx](../../Proposals/abstract/AbstractUnstructuredGridPatch.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractUnstructuredGridPatch.1.0.0.json](../../Authoring/abstract/AbstractUnstructuredGridPatch.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractUnstructuredGridPatch.1.0.0.json](../../Generated/abstract/AbstractUnstructuredGridPatch.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource AbstractUnstructuredGridPatch.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//abstract/AbstractUnstructuredGridPatch.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource AbstractUnstructuredGridPatch.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/abstract/AbstractUnstructuredGridPatch.1.0.0.json)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
@@ -61,7 +61,9 @@ Definition of a collection of polyhedra which are not organized in any dimension
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Included by | [GpGridRepresentation.1.0.0](../work-product-component/GpGridRepresentation.1.0.0.md) | UnstructuredGridPatches[] | many (as array) |  |
+| Included by | [GpGridRepresentation.1.1.0](../work-product-component/GpGridRepresentation.1.1.0.md) | UnstructuredGridPatches[] | many (as array) |  |
 | Included by | [UnstructuredGridRepresentation.1.0.0](../work-product-component/UnstructuredGridRepresentation.1.0.0.md) | allOf | one |  |
+| Included by | [UnstructuredGridRepresentation.1.1.0](../work-product-component/UnstructuredGridRepresentation.1.1.0.md) | allOf | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

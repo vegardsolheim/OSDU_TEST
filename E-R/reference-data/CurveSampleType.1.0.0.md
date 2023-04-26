@@ -10,10 +10,11 @@ The value type of well log curve samples, e.g. Float, double, string.
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
+* Reference value workbook [CurveSampleType.1.0.0.xlsx](../../ReferenceValues/Published/CurveSampleType.1.0.0.xlsx)
 * Link to &rarr; Proposal workbook [schema-CurveSampleType.1.0.0.xlsx](../../Proposals/reference-data/schema-CurveSampleType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema CurveSampleType.1.0.0.json](../../Authoring/reference-data/CurveSampleType.1.0.0.json)
 * Link to &rarr; [Generated Schema CurveSampleType.1.0.0.json](../../Generated/reference-data/CurveSampleType.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource CurveSampleType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//reference-data/CurveSampleType.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource CurveSampleType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/CurveSampleType.1.0.0.json)
 * Link to &rarr; [Example Record CurveSampleType.1.0.0.json](../../Examples/reference-data/CurveSampleType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -132,6 +133,7 @@ The value type of well log curve samples, e.g. Float, double, string.
 * Governance: FIXED
 * The table below shows all 6 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [CurveSampleType](../../ReferenceValues/Manifests/reference-data/FIXED/CurveSampleType.1.0.0.json).
+* Link to the reference value workbook for &rarr; [CurveSampleType.1.0.0.xlsx](../../ReferenceValues/Published/CurveSampleType.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--CurveSampleType:`|Code|Name|Alias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
@@ -151,12 +153,16 @@ The value type of well log curve samples, e.g. Float, double, string.
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
 | Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
+| Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [WellLog.1.2.0](../work-product-component/WellLog.1.2.0.md) | Curves[].CurveSampleTypeID | many (as array) |  |
+| Referred to by | [WellLog.1.3.0](../work-product-component/WellLog.1.3.0.md) | Curves[].CurveSampleTypeID | many (as array) |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

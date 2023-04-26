@@ -30,7 +30,6 @@ class "Reference Data Relationships" <<reference-data>> {
 ==
 "data.AsIngestedCoordinates.CoordinateReferenceSystemID" → CoordinateReferenceSystem
 "data.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID" → CoordinateReferenceSystem
-"data.AsIngestedCoordinates.VerticalUnitID" → UnitOfMeasure
 ==
 "data.QualitativeSpatialAccuracyTypeID" → QualitativeSpatialAccuracyType
 "data.QuantitativeAccuracyBandID" → QuantitativeAccuracyBand

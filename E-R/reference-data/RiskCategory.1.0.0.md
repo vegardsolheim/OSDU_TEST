@@ -10,10 +10,12 @@ Proposed reference values: hydraulics, mechanical, time related, wellbore stabil
 * Schema status: PUBLISHED
 * Governance Authorities: osdu
 * Reference value type, governance model: FIXED
+* **Superseded by** &rarr; [`osdu:wks:reference-data--RiskCategory:1.0.1`](RiskCategory.1.0.1.md)
+* **Migration Guide (M17)** [`osdu:wks:reference-data--RiskCategory:1.0.0` &rarr; `osdu:wks:reference-data--RiskCategory:1.0.1`](../../Guides/MigrationGuides/M17/RiskCategory.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-RiskCategory.1.0.0.xlsx](../../Proposals/reference-data/schema-RiskCategory.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema RiskCategory.1.0.0.json](../../Authoring/reference-data/RiskCategory.1.0.0.json)
 * Link to &rarr; [Generated Schema RiskCategory.1.0.0.json](../../Generated/reference-data/RiskCategory.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource RiskCategory.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//reference-data/RiskCategory.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource RiskCategory.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/RiskCategory.1.0.0.json)
 * Link to &rarr; [Example Record RiskCategory.1.0.0.json](../../Examples/reference-data/RiskCategory.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -126,26 +128,28 @@ Proposed reference values: hydraulics, mechanical, time related, wellbore stabil
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for RiskCategory.1.0.0
+# Reference Values for RiskCategory.1.0.1
 
+* **Note:** The example records refer to a newer schema version RiskCategory.1.0.1.
 * Status: Published
-* Governance: FIXED
+* Governance: OPEN
 * The table below shows all 11 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [RiskCategory](../../ReferenceValues/Manifests/reference-data/FIXED/RiskCategory.1.0.0.json).
+* Link to the full reference value manifest for &rarr; [RiskCategory](../../ReferenceValues/Manifests/reference-data/OPEN/RiskCategory.1.0.1.json).
+* Link to the reference value workbook for &rarr; [RiskCategory.1.0.1.xlsx](../../ReferenceValues/Published/RiskCategory.1.0.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--RiskCategory:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|Bit|Bit|Bit|-|Use to categorize a risk as related to the Bit with examples being bit balling, excessive bit wear, low ROP …|-|WITSML|Workbook Published/RiskCategory.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Casing|Casing|Casing|-|Use to categorize a risk as related to Casing with examples being casing collapse, casing wear ..|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Csg",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:Abbreviation:"<br>&nbsp;&nbsp;}<br>]|WITSML|Workbook Published/RiskCategory.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Completion|Completion|Completion|-|Use to categorize a risk as related to Completion with examples being completion collapse, unable to land completion …|-|WITSML|Workbook Published/RiskCategory.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|DirectionalDrilling|DirectionalDrilling|Directional Drilling|-|Use to categorize a risk as related to Directional Drilling with examples being excessive doglegs, well collision …|-|WITSML|Workbook Published/RiskCategory.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|EquipmentFailure|EquipmentFailure|Equipment Failure|-|Use to categorize a risk as related to Equipment Failure with examples being BOP events, downhole tool failure …|-|WITSML|Workbook Published/RiskCategory.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|HealthSafetyAndEnvironment|HealthSafetyAndEnvironment|Health Safety and Environment|-|Use to categorize a risk as related to HSE with examples being personnel, information, environment …|-|WITSML|Workbook Published/RiskCategory.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Hydraulics|Hydraulics|Hydraulics|-|Use to categorize a risk as related to Hydraulics with examples being poor hole cleaning, drilling fluid stability …|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Hyd",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:Abbreviation:"<br>&nbsp;&nbsp;}<br>]|WITSML|Workbook Published/RiskCategory.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Mechanical|Mechanical|Mechanical|-|Use to categorize a risk as related to Mechanical with examples being stuck pipe, drillstring fatigue, drilling dynamics …|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Mech",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:Abbreviation:"<br>&nbsp;&nbsp;}<br>]|WITSML|Workbook Published/RiskCategory.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Other|Other|Other|-|Use to categorize a risk as related to Other with an example being delay due to political unrest|-|WITSML|Workbook Published/RiskCategory.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|TimeRelated|TimeRelated|Time Related|-|Use to categorize a risk as Time related with examples being waiting on resources, waiting on weather …|-|WITSML|Workbook Published/RiskCategory.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|WellboreStability|WellboreStability|Wellbore Stability|-|Use to categorize a risk as related to Wellbore Stability with examples being ballooning, breakouts, drilling induced fractures …|-|WITSML|Workbook Published/RiskCategory.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Bit|Bit|Bit|-|Use to categorize a risk as related to the Bit with examples being bit balling, excessive bit wear, low ROP …|-|WITSML|Workbook ReferenceValues/Published/RiskCategory.1.0.1.xlsx; commit SHA 09ebadc9.|2023-03-08T16:54:27+00:00|
+|Casing|Casing|Casing|-|Use to categorize a risk as related to Casing with examples being casing collapse, casing wear ..|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Csg",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:Abbreviation:"<br>&nbsp;&nbsp;}<br>]|WITSML|Workbook ReferenceValues/Published/RiskCategory.1.0.1.xlsx; commit SHA 09ebadc9.|2023-03-08T16:54:27+00:00|
+|Completion|Completion|Completion|-|Use to categorize a risk as related to Completion with examples being completion collapse, unable to land completion …|-|WITSML|Workbook ReferenceValues/Published/RiskCategory.1.0.1.xlsx; commit SHA 09ebadc9.|2023-03-08T16:54:27+00:00|
+|DirectionalDrilling|DirectionalDrilling|Directional Drilling|-|Use to categorize a risk as related to Directional Drilling with examples being excessive doglegs, well collision …|-|WITSML|Workbook ReferenceValues/Published/RiskCategory.1.0.1.xlsx; commit SHA 09ebadc9.|2023-03-08T16:54:27+00:00|
+|EquipmentFailure|EquipmentFailure|Equipment Failure|-|Use to categorize a risk as related to Equipment Failure with examples being BOP events, downhole tool failure …|-|WITSML|Workbook ReferenceValues/Published/RiskCategory.1.0.1.xlsx; commit SHA 09ebadc9.|2023-03-08T16:54:27+00:00|
+|HealthSafetyAndEnvironment|HealthSafetyAndEnvironment|Health Safety and Environment|-|Use to categorize a risk as related to HSE with examples being personnel, information, environment …|-|WITSML|Workbook ReferenceValues/Published/RiskCategory.1.0.1.xlsx; commit SHA 09ebadc9.|2023-03-08T16:54:27+00:00|
+|Hydraulics|Hydraulics|Hydraulics|-|Use to categorize a risk as related to Hydraulics with examples being poor hole cleaning, drilling fluid stability …|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Hyd",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:Abbreviation:"<br>&nbsp;&nbsp;}<br>]|WITSML|Workbook ReferenceValues/Published/RiskCategory.1.0.1.xlsx; commit SHA 09ebadc9.|2023-03-08T16:54:27+00:00|
+|Mechanical|Mechanical|Mechanical|-|Use to categorize a risk as related to Mechanical with examples being stuck pipe, drillstring fatigue, drilling dynamics …|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Mech",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:Abbreviation:"<br>&nbsp;&nbsp;}<br>]|WITSML|Workbook ReferenceValues/Published/RiskCategory.1.0.1.xlsx; commit SHA 09ebadc9.|2023-03-08T16:54:27+00:00|
+|Other|Other|Other|-|Use to categorize a risk as related to Other with an example being delay due to political unrest|-|WITSML|Workbook ReferenceValues/Published/RiskCategory.1.0.1.xlsx; commit SHA 09ebadc9.|2023-03-08T16:54:27+00:00|
+|TimeRelated|TimeRelated|Time Related|-|Use to categorize a risk as Time related with examples being waiting on resources, waiting on weather …|-|WITSML|Workbook ReferenceValues/Published/RiskCategory.1.0.1.xlsx; commit SHA 09ebadc9.|2023-03-08T16:54:27+00:00|
+|WellboreStability|WellboreStability|Wellbore Stability|-|Use to categorize a risk as related to Wellbore Stability with examples being ballooning, breakouts, drilling induced fractures …|-|WITSML|Workbook ReferenceValues/Published/RiskCategory.1.0.1.xlsx; commit SHA 09ebadc9.|2023-03-08T16:54:27+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -156,13 +160,17 @@ Proposed reference values: hydraulics, mechanical, time related, wellbore stabil
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
 | Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
+| Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [Risk.1.0.0](../master-data/Risk.1.0.0.md) | RiskCategoryID | one |  |
 | Referred to by | [RiskSubCategory.1.0.0](RiskSubCategory.1.0.0.md) | RiskCategoryID | one |  |
+| Referred to by | [RiskSubCategory.1.0.1](RiskSubCategory.1.0.1.md) | RiskCategoryID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

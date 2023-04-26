@@ -2,151 +2,6 @@
   "kind": "osdu:wks:Manifest:1.0.0",
   "ReferenceData": [
     {
-      "id": "{{NAMESPACE}}:reference-data--SeismicWaveType:Sh",
-      "kind": "osdu:wks:reference-data--SeismicWaveType:1.0.1",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "Sh",
-        "Code": "Sh",
-        "InactiveIndicator": true,
-        "Description": "DEPRECATED: Please use Code=\"HorizontalShearWave\" with Name=\"Horizontal shear wave\" instead. Indicates that the seismic waves correspond to Pressure or Primary waves",
-        "AttributionAuthority": "PPDM Members",
-        "Source": "Workbook Published/SeismicWaveType.1.0.1.xlsx; commit SHA 4bab5ae7.",
-        "CommitDate": "2022-06-25T15:58:03+02:00"
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--SeismicWaveType:PSh",
-      "kind": "osdu:wks:reference-data--SeismicWaveType:1.0.1",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "P-Sh",
-        "Code": "PSh",
-        "InactiveIndicator": true,
-        "Description": "DEPRECATED: Please use Code=\"PressureHorizontalShearWave\" with Name=\"Pressure/horizontal shear wave\" instead. Indicates that the seismic waves correspond to Horizontal Shear waves",
-        "AttributionAuthority": "PPDM Members",
-        "Source": "Workbook Published/SeismicWaveType.1.0.1.xlsx; commit SHA 4bab5ae7.",
-        "CommitDate": "2022-06-25T15:58:03+02:00"
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--SeismicWaveType:PSv",
-      "kind": "osdu:wks:reference-data--SeismicWaveType:1.0.1",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "P-Sv",
-        "Code": "PSv",
-        "InactiveIndicator": true,
-        "Description": "DEPRECATED: Please use Code=\"PressureVerticalShearWave\" with Name=\"Pressure/vertical shear wave\" instead. Indicates that the seismic waves correspond to Vertical Shear waves",
-        "AttributionAuthority": "PPDM Members",
-        "Source": "Workbook Published/SeismicWaveType.1.0.1.xlsx; commit SHA 007cdf68.",
-        "CommitDate": "2022-06-25T17:41:32+02:00"
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--SeismicWaveType:P",
-      "kind": "osdu:wks:reference-data--SeismicWaveType:1.0.1",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "P",
-        "Code": "P",
-        "InactiveIndicator": true,
-        "Description": "DEPRECATED: Please use Code=\"PressureWave\" with Name=\"Pressure wave\" instead. Indicates that the seismic waves correspond to a mix of Pressure and Vertical Shear waves",
-        "AttributionAuthority": "PPDM Members",
-        "Source": "Workbook Published/SeismicWaveType.1.0.1.xlsx; commit SHA 4bab5ae7.",
-        "CommitDate": "2022-06-25T15:58:03+02:00"
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--SeismicWaveType:Sv",
-      "kind": "osdu:wks:reference-data--SeismicWaveType:1.0.1",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "Sv",
-        "Code": "Sv",
-        "InactiveIndicator": true,
-        "Description": "DEPRECATED: Please use Code=\"VerticalShearWave\" with Name=\"Vertical shear wave\" instead. Indicates that the seismic waves correspond to a mix of Pressure and Horizontal Shear waves",
-        "AttributionAuthority": "PPDM Members",
-        "Source": "Workbook Published/SeismicWaveType.1.0.1.xlsx; commit SHA 4bab5ae7.",
-        "CommitDate": "2022-06-25T15:58:03+02:00"
-      }
-    },
-    {
       "id": "{{NAMESPACE}}:reference-data--SeismicWaveType:HorizontalShearWave",
       "kind": "osdu:wks:reference-data--SeismicWaveType:1.0.1",
       "acl": {
@@ -176,6 +31,46 @@
         ],
         "Code": "HorizontalShearWave",
         "Description": "An S-wave in only the horizontal plane or the horizontal component of any S-wave.",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook Published/SeismicWaveType.1.0.1.xlsx; commit SHA 4bab5ae7.",
+        "CommitDate": "2022-06-25T15:58:03+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SeismicWaveType:PressureWave",
+      "kind": "osdu:wks:reference-data--SeismicWaveType:1.0.1",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Pressure wave",
+        "NameAlias": [
+          {
+            "AliasName": "P",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Abbreviation:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
+          },
+          {
+            "AliasName": "Primary wave",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
+          }
+        ],
+        "Code": "PressureWave",
+        "Description": "The particle motion is in the direction of propagation.",
         "AttributionAuthority": "OSDU",
         "Source": "Workbook Published/SeismicWaveType.1.0.1.xlsx; commit SHA 4bab5ae7.",
         "CommitDate": "2022-06-25T15:58:03+02:00"
@@ -252,7 +147,7 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SeismicWaveType:PressureWave",
+      "id": "{{NAMESPACE}}:reference-data--SeismicWaveType:ShearWave",
       "kind": "osdu:wks:reference-data--SeismicWaveType:1.0.1",
       "acl": {
         "owners": [
@@ -271,22 +166,22 @@
         ]
       },
       "data": {
-        "Name": "Pressure wave",
+        "Name": "Shear wave",
         "NameAlias": [
           {
-            "AliasName": "P",
+            "AliasName": "S",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Abbreviation:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
           },
           {
-            "AliasName": "Primary wave",
+            "AliasName": "Secondary wave",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
           }
         ],
-        "Code": "PressureWave",
-        "Description": "The particle motion is in the direction of propagation.",
-        "AttributionAuthority": "OSDU",
+        "Code": "ShearWave",
+        "Description": "The particle motion is perpendicular to the direction of propagation.",
+        "AttributionAuthority": "PPDM Members",
         "Source": "Workbook Published/SeismicWaveType.1.0.1.xlsx; commit SHA 4bab5ae7.",
         "CommitDate": "2022-06-25T15:58:03+02:00"
       }
@@ -327,7 +222,7 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SeismicWaveType:ShearWave",
+      "id": "{{NAMESPACE}}:reference-data--SeismicWaveType:P",
       "kind": "osdu:wks:reference-data--SeismicWaveType:1.0.1",
       "acl": {
         "owners": [
@@ -346,21 +241,126 @@
         ]
       },
       "data": {
-        "Name": "Shear wave",
-        "NameAlias": [
-          {
-            "AliasName": "S",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Abbreviation:",
-            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
-          },
-          {
-            "AliasName": "Secondary wave",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryName:",
-            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
-          }
+        "Name": "P",
+        "Code": "P",
+        "InactiveIndicator": true,
+        "Description": "DEPRECATED: Please use Code=\"PressureWave\" with Name=\"Pressure wave\" instead. Indicates that the seismic waves correspond to a mix of Pressure and Vertical Shear waves",
+        "AttributionAuthority": "PPDM Members",
+        "Source": "Workbook Published/SeismicWaveType.1.0.1.xlsx; commit SHA 4bab5ae7.",
+        "CommitDate": "2022-06-25T15:58:03+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SeismicWaveType:PSh",
+      "kind": "osdu:wks:reference-data--SeismicWaveType:1.0.1",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
         ],
-        "Code": "ShearWave",
-        "Description": "The particle motion is perpendicular to the direction of propagation.",
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "P-Sh",
+        "Code": "PSh",
+        "InactiveIndicator": true,
+        "Description": "DEPRECATED: Please use Code=\"PressureHorizontalShearWave\" with Name=\"Pressure/horizontal shear wave\" instead. Indicates that the seismic waves correspond to Horizontal Shear waves",
+        "AttributionAuthority": "PPDM Members",
+        "Source": "Workbook Published/SeismicWaveType.1.0.1.xlsx; commit SHA 4bab5ae7.",
+        "CommitDate": "2022-06-25T15:58:03+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SeismicWaveType:PSv",
+      "kind": "osdu:wks:reference-data--SeismicWaveType:1.0.1",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "P-Sv",
+        "Code": "PSv",
+        "InactiveIndicator": true,
+        "Description": "DEPRECATED: Please use Code=\"PressureVerticalShearWave\" with Name=\"Pressure/vertical shear wave\" instead. Indicates that the seismic waves correspond to Vertical Shear waves",
+        "AttributionAuthority": "PPDM Members",
+        "Source": "Workbook Published/SeismicWaveType.1.0.1.xlsx; commit SHA 007cdf68.",
+        "CommitDate": "2022-06-25T17:41:32+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SeismicWaveType:Sh",
+      "kind": "osdu:wks:reference-data--SeismicWaveType:1.0.1",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Sh",
+        "Code": "Sh",
+        "InactiveIndicator": true,
+        "Description": "DEPRECATED: Please use Code=\"HorizontalShearWave\" with Name=\"Horizontal shear wave\" instead. Indicates that the seismic waves correspond to Pressure or Primary waves",
+        "AttributionAuthority": "PPDM Members",
+        "Source": "Workbook Published/SeismicWaveType.1.0.1.xlsx; commit SHA 4bab5ae7.",
+        "CommitDate": "2022-06-25T15:58:03+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SeismicWaveType:Sv",
+      "kind": "osdu:wks:reference-data--SeismicWaveType:1.0.1",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Sv",
+        "Code": "Sv",
+        "InactiveIndicator": true,
+        "Description": "DEPRECATED: Please use Code=\"VerticalShearWave\" with Name=\"Vertical shear wave\" instead. Indicates that the seismic waves correspond to a mix of Pressure and Horizontal Shear waves",
         "AttributionAuthority": "PPDM Members",
         "Source": "Workbook Published/SeismicWaveType.1.0.1.xlsx; commit SHA 4bab5ae7.",
         "CommitDate": "2022-06-25T15:58:03+02:00"

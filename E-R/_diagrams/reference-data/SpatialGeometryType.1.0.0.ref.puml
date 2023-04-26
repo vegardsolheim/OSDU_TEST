@@ -90,6 +90,7 @@ GeometricTargetSet  →  Targets[].Geometry.GeometrySections[].Location.SpatialG
 GeometricTargetSet  →  Targets[].Location.SpatialGeometryTypeID
 Manifest  →  WorkProduct.SpatialArea.SpatialGeometryTypeID
 Manifest  →  WorkProduct.SpatialPoint.SpatialGeometryTypeID
+SeismicFieldTraceData  →  LiveTraceOutline.SpatialGeometryTypeID
 SeismicLineGeometry  →  FirstLocation.SpatialGeometryTypeID
 SeismicLineGeometry  →  LastLocation.SpatialGeometryTypeID
 SeismicTraceData  →  LiveTraceOutline.SpatialGeometryTypeID
@@ -115,6 +116,10 @@ FaultInterpretation  →  SpatialArea.SpatialGeometryTypeID
 FaultInterpretation  →  SpatialPoint.SpatialGeometryTypeID
 FaultSystem  →  SpatialArea.SpatialGeometryTypeID
 FaultSystem  →  SpatialPoint.SpatialGeometryTypeID
+FluidBoundaryInterpretation  →  SpatialArea.SpatialGeometryTypeID
+FluidBoundaryInterpretation  →  SpatialPoint.SpatialGeometryTypeID
+FormationIntegrityTest  →  SpatialArea.SpatialGeometryTypeID
+FormationIntegrityTest  →  SpatialPoint.SpatialGeometryTypeID
 GenericImage  →  SpatialArea.SpatialGeometryTypeID
 GenericImage  →  SpatialPoint.SpatialGeometryTypeID
 GenericProperty  →  SpatialArea.SpatialGeometryTypeID
@@ -163,14 +168,22 @@ RockFluidOrganizationInterpretation  →  SpatialArea.SpatialGeometryTypeID
 RockFluidOrganizationInterpretation  →  SpatialPoint.SpatialGeometryTypeID
 RockFluidUnitInterpretation  →  SpatialArea.SpatialGeometryTypeID
 RockFluidUnitInterpretation  →  SpatialPoint.SpatialGeometryTypeID
+RockImage  →  SpatialArea.SpatialGeometryTypeID
+RockImage  →  SpatialPoint.SpatialGeometryTypeID
 RockSampleAnalysis  →  SpatialArea.SpatialGeometryTypeID
 RockSampleAnalysis  →  SpatialPoint.SpatialGeometryTypeID
 SealedSurfaceFramework  →  SpatialArea.SpatialGeometryTypeID
 SealedSurfaceFramework  →  SpatialPoint.SpatialGeometryTypeID
+SealedVolumeFramework  →  SpatialArea.SpatialGeometryTypeID
+SealedVolumeFramework  →  SpatialPoint.SpatialGeometryTypeID
+SeismicAcquisitionDocuments  →  SpatialArea.SpatialGeometryTypeID
+SeismicAcquisitionDocuments  →  SpatialPoint.SpatialGeometryTypeID
 SeismicBinGrid  →  SpatialArea.SpatialGeometryTypeID
 SeismicBinGrid  →  SpatialPoint.SpatialGeometryTypeID
 SeismicFault  →  SpatialArea.SpatialGeometryTypeID
 SeismicFault  →  SpatialPoint.SpatialGeometryTypeID
+SeismicFieldTraceData  →  SpatialArea.SpatialGeometryTypeID
+SeismicFieldTraceData  →  SpatialPoint.SpatialGeometryTypeID
 SeismicHorizon  →  SpatialArea.SpatialGeometryTypeID
 SeismicHorizon  →  SpatialPoint.SpatialGeometryTypeID
 SeismicLineGeometry  →  SpatialArea.SpatialGeometryTypeID
@@ -217,7 +230,7 @@ WellboreTrajectory  →  SpatialArea.SpatialGeometryTypeID
 WellboreTrajectory  →  SpatialPoint.SpatialGeometryTypeID
 }
 }
-"Abstract" -->  "SpatialGeometryType" 
+"Abstract" -->  "SpatialGeometryType"
 abstract "AbstractReferenceType" <<Abstraction>>
 "SpatialGeometryType" -right-|>  "AbstractReferenceType"
 }

@@ -1,4 +1,4 @@
-<a name="TOC"></a> Previous Chapter: [13 Earth Modelling](13-EarthModelling.md)
+<a name="TOC"></a> Previous Chapter: [13 Earth Modelling (Static Subsurface Model Data, Geomodelling)](13-EarthModelling.md)
 
 # Appendix A References
 
@@ -14,6 +14,8 @@ The following documents are referenced in this Guide.
   to: https://www.iogp.org/bookstore/product/ogp-p611-seismic-bin-grid-data-exchange-format/
 - **SEGY Rev 0 Digital Tape Format**; refer
   to: https://seg.org/Portals/0/SEG/News%20and%20Resources/Technical%20Standards/seg_y_rev0.pdf
+- **SEG-Y revision 2.0 Data Exchange format**; 
+  refer to https://seg.org/Portals/0/SEG/News%20and%20Resources/Technical%20Standards/seg_y_rev2_0-mar2017.pdf
 - Semantic Versioning, https://semver.org
 
 ## Appendix A.2 OSDU System Services
@@ -28,7 +30,7 @@ The following documents are referenced in this Guide.
     https://community.opengroup.org/osdu/platform/system/schema-service/-/blob/master/docs/api/schema_openapi.yaml
   - Tutorial:<br>
     https://community.opengroup.org/osdu/platform/system/schema-service/-/blob/master/docs/SchemaService-OSDU.md
-- Search Service 
+- Search Service
   - Tutorial <br> https://community.opengroup.org/osdu/platform/system/search-service/-/blob/master/docs/tutorial/SearchService.md
   - About Searching in Arrays <br> https://community.opengroup.org/osdu/platform/system/search-service/-/blob/master/docs/tutorial/ArrayOfObjects.md
 - Storage

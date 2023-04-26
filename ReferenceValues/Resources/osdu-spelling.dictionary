@@ -376,6 +376,7 @@ ainsidecasing
 aipn
 aiql
 airb
+airguns
 airk
 alat
 albi
@@ -1240,6 +1241,7 @@ binset
 biochronozone
 biocide
 biostrat
+biostratigrapher
 biostratigraphic
 biostratigraphy
 biot
@@ -3222,6 +3224,7 @@ dhcmcu
 dhctp
 dhctt
 dhf
+dhi
 dhln
 dhlp
 dhmtrspd
@@ -3283,6 +3286,7 @@ disaggregated
 disambiguate
 disconformity
 disconnectkillchokelines
+discoverability
 discretisation
 discretized
 discrim
@@ -4199,8 +4203,10 @@ eonbs
 eonothem
 eop
 eopf
+eor
 eosd
 epb
+epc
 epdc
 epe
 eper
@@ -4713,6 +4719,7 @@ feof
 fep
 ferc
 ferd
+fermat
 ferr
 ferranti
 ferrq
@@ -4914,6 +4921,7 @@ flowmeter
 flowmeters
 flowout
 flowoutpc
+flowpath
 flowrate
 flowrates
 flowtools
@@ -5009,6 +5017,7 @@ foliated
 fomento
 footcandle
 footwall
+foraminifera
 forc
 forcheimer
 forchheimer
@@ -5418,11 +5427,14 @@ gellant
 genv
 geobiology
 geobody
+geochemical
 geochemistry
 geochronologic
 geochronological
+geodesist
 geodesy
 geodip
+geodynamic
 geogcs
 geogmich
 geogram
@@ -5433,10 +5445,13 @@ geomag
 geomat
 geomatics
 geomech
+geomechanic
 geomechanical
 geomechanics
 geomechnanics
 geomorphology
+geoscience
+geoscientist
 geoshare
 geosteering
 geostress
@@ -5875,6 +5890,8 @@ hdc
 hdcn
 hdeb
 hdev
+hdf
+hdfgroup
 hdgm
 hdi
 hdia
@@ -6631,6 +6648,7 @@ inct
 incx
 incy
 indb
+inderwiesen
 indexable
 indexadas
 indexer
@@ -6696,6 +6714,7 @@ installtubinghangerplug
 installwaterlines
 installwellhead
 insulance
+integrals
 inteq
 interbedded
 intercrystal
@@ -6854,6 +6873,7 @@ iteinc
 iteincm
 itemp
 iter
+iteratively
 itf
 itgn
 itmp
@@ -6875,6 +6895,7 @@ iura
 iurb
 iurc
 iurd
+ivansson
 ivel
 ivoire
 iw
@@ -7348,6 +7369,7 @@ lhsp
 lhvd
 liax
 liberia
+lidunka
 liechtenstein
 lightintqlty
 lignite
@@ -7975,12 +7997,15 @@ micromho
 micronesia
 micronewton
 microohm
+micropaleontologist
 micropascal
 microplug
 micropoise
+micropore
 micropound
 microradian
 microresistivity
+microscopy
 microsiemens
 microstrain
 microvolt
@@ -8170,6 +8195,7 @@ mnz
 mnzd
 moca
 mocp
+modeler
 moduli
 mohm
 mohr
@@ -8766,6 +8792,7 @@ nhm
 niax
 nibg
 nibo
+nicol
 nicr
 nics
 nicw
@@ -9188,6 +9215,7 @@ ooilitic
 ooph
 ooz
 opb
+opc
 opendownholeisolationvalve
 opengroup
 openholesidetrackrunotheractivities
@@ -9250,6 +9278,7 @@ osps
 ossw
 osti
 ostm
+ostracods
 otho
 othr
 otl
@@ -9353,6 +9382,7 @@ paleogene
 paleoproterozoic
 paleozoic
 palynological
+palynologist
 pamb
 pamc
 pamh
@@ -9595,6 +9625,7 @@ petrographic
 petrography
 petrology
 petrophysical
+petrophysicist
 petrophysics
 petrophysicw
 petrowiki
@@ -9703,6 +9734,7 @@ phonolitoid
 phop
 phor
 photoactive
+photomicrograph
 php
 phr
 phs
@@ -9937,6 +9969,8 @@ poirx
 poiry
 polarimetric
 polarimetry
+polariser
+polarisers
 polarizations
 polishdresstestlinertop
 polishdresstestlinertoprunotheractivities
@@ -10173,6 +10207,7 @@ preflush
 preparerigtoskidorwalk
 preparerigtospud
 prepensity
+preperforated
 prer
 prerc
 preregulated
@@ -10221,6 +10256,7 @@ probetyp
 proc
 processability
 proctime
+prodml
 producibility
 producible
 prodvol
@@ -10449,6 +10485,7 @@ pwax
 pwcr
 pwct
 pwd
+pwdmpd
 pwf
 pwflow
 pwfx
@@ -11406,6 +11443,7 @@ reso
 resolutionn
 resolver
 resonace
+respud
 resqml
 resrerve
 ressle
@@ -12604,10 +12642,12 @@ searchanddiscovery
 securewellothersurfaceactivities
 sedb
 sedco
+sedimentologist
 sedrt
 sedt
 segam
 segm
+seidel
 seismicstratigraphic
 seismogram
 seismostratigraphic
@@ -12979,6 +13019,7 @@ sincl
 sinemurian
 singlestringcompletionrunotheractivities
 sinusoidal
+sirt
 sisa
 sitc
 sitecore
@@ -13109,6 +13150,7 @@ snco
 snea
 sneb
 snel
+snell
 sner
 snf
 sng
@@ -13321,6 +13363,7 @@ spt
 sptex
 spth
 sptl
+spudded
 spuddet
 spulse
 spup
@@ -13647,6 +13690,7 @@ stpt
 stqfct
 str
 strai
+stratigrapher
 stratigraphic
 stratigraphically
 stratigraphy
@@ -14147,6 +14191,7 @@ tisc
 tist
 tite
 tithonian
+titlepage
 titration
 tiv
 tj
@@ -14731,6 +14776,7 @@ ucfg
 uchd
 ucho
 ucig
+ucl
 ucmn
 ucmx
 uco
@@ -15184,6 +15230,7 @@ vncm
 vnd
 vnmo
 vnv
+voidage
 voigt
 voivodeship
 volcaniclastic
@@ -15796,6 +15843,7 @@ xnv
 xnvo
 xof
 xoil
+xom
 xon
 xort
 xp

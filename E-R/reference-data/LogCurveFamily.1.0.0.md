@@ -14,7 +14,7 @@ LogCurveFamily is the detailed Geological Physical Quantity Measured - such as n
 * **Migration Guide (M10)** [`osdu:wks:reference-data--LogCurveFamily:1.0.0` &rarr; `osdu:wks:reference-data--LogCurveFamily:1.1.0`](../../Guides/MigrationGuides/M10/LogCurveFamily.1.0.0.md)
 * Link to &rarr; [Authoring Schema LogCurveFamily.1.0.0.json](../../Authoring/reference-data/LogCurveFamily.1.0.0.json)
 * Link to &rarr; [Generated Schema LogCurveFamily.1.0.0.json](../../Generated/reference-data/LogCurveFamily.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource LogCurveFamily.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//reference-data/LogCurveFamily.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource LogCurveFamily.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/LogCurveFamily.1.0.0.json)
 * Link to &rarr; [Example Record LogCurveFamily.1.0.0.json](../../Examples/reference-data/LogCurveFamily.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -125,6 +125,7 @@ LogCurveFamily is the detailed Geological Physical Quantity Measured - such as n
 * Governance: LOCAL
 * The table below **is truncated** and shows only 100 of total 2198 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [LogCurveFamily](../../ReferenceValues/Manifests/reference-data/LOCAL/LogCurveFamily.1.1.0.json).
+* Link to the reference value workbook for &rarr; [LogCurveFamily.1.1.0.xlsx](../../ReferenceValues/Published/LogCurveFamily.1.1.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--LogCurveFamily:`|Code|Name|Alias|Description|AttributionAuthority|AttributionRevision|PropertyType|UnitQuantityID|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -241,14 +242,18 @@ LogCurveFamily is the detailed Geological Physical Quantity Measured - such as n
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
 | Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
+| Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [WellLog.1.0.0](../work-product-component/WellLog.1.0.0.md) | Curves[].LogCurveFamilyID | many (as array) |  |
 | Referred to by | [WellLog.1.1.0](../work-product-component/WellLog.1.1.0.md) | Curves[].LogCurveFamilyID | many (as array) |  |
 | Referred to by | [WellLog.1.2.0](../work-product-component/WellLog.1.2.0.md) | Curves[].LogCurveFamilyID | many (as array) |  |
+| Referred to by | [WellLog.1.3.0](../work-product-component/WellLog.1.3.0.md) | Curves[].LogCurveFamilyID | many (as array) |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

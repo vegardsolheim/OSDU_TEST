@@ -88,6 +88,8 @@ Document  →  GeoContexts[].ProspectID
 EarthModelInterpretation  →  GeoContexts[].ProspectID
 FaultInterpretation  →  GeoContexts[].ProspectID
 FaultSystem  →  GeoContexts[].ProspectID
+FluidBoundaryInterpretation  →  GeoContexts[].ProspectID
+FormationIntegrityTest  →  GeoContexts[].ProspectID
 GenericImage  →  GeoContexts[].ProspectID
 GenericProperty  →  GeoContexts[].ProspectID
 GenericRepresentation  →  GeoContexts[].ProspectID
@@ -112,10 +114,14 @@ ProcessedInSAR  →  GeoContexts[].ProspectID
 ReservoirCompartmentInterpretation  →  GeoContexts[].ProspectID
 RockFluidOrganizationInterpretation  →  GeoContexts[].ProspectID
 RockFluidUnitInterpretation  →  GeoContexts[].ProspectID
+RockImage  →  GeoContexts[].ProspectID
 RockSampleAnalysis  →  GeoContexts[].ProspectID
 SealedSurfaceFramework  →  GeoContexts[].ProspectID
+SealedVolumeFramework  →  GeoContexts[].ProspectID
+SeismicAcquisitionDocuments  →  GeoContexts[].ProspectID
 SeismicBinGrid  →  GeoContexts[].ProspectID
 SeismicFault  →  GeoContexts[].ProspectID
+SeismicFieldTraceData  →  GeoContexts[].ProspectID
 SeismicHorizon  →  GeoContexts[].ProspectID
 SeismicLineGeometry  →  GeoContexts[].ProspectID
 SeismicTraceData  →  GeoContexts[].ProspectID
@@ -140,7 +146,7 @@ WellboreMarkerSet  →  GeoContexts[].ProspectID
 WellboreTrajectory  →  GeoContexts[].ProspectID
 }
 }
-"Abstract" -->  "Prospect" 
+"Abstract" -->  "Prospect"
 abstract "AbstractMaster" <<Abstraction>>
 "Prospect" -right-|>  "AbstractMaster"
 }

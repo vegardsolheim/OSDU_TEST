@@ -1,0 +1,134 @@
+@startuml
+hide methods
+skinparam groupInheritance 2
+skinparam class {
+    ArrowColor Black
+    BorderColor Black
+    BackgroundColor<<master-data>> LightSalmon
+    BackgroundColor<<work-product-component>> Gold
+    BackgroundColor<<abstract>> LightSteelBlue
+    BackgroundColor<<dataset>> Ivory
+    BackgroundColor<<reference-data>> Turquoise
+    BackgroundColor<<Abstraction>> LightSkyBlue
+    BackgroundColor<<error>> Red
+    BackgroundColor<<Activity>> LightSkyBlue
+    BackgroundColor<<ReferenceType>> LightSkyBlue
+    BackgroundColor<<WorkProductComponent>> LightSkyBlue
+    BackgroundColor<<Project>> LightSkyBlue
+    BackgroundColor<<File>> LightSkyBlue
+    BackgroundColor<<FileCollection>> LightSkyBlue
+    BackgroundColor<<MasterData>> LightSkyBlue
+    BackgroundColor<<nested array>> WhiteSmoke
+    BackgroundColor<<nested>> WhiteSmoke
+    packageStyle rectangle
+}
+package "Activity Outgoing Relationships View" <<rectangle>>
+{
+class "<size:36>Activity</size>" as Activity <<work-product-component>>
+class "AnyGroupTypeObject" <<any-group-type>>
+abstract "LineageAssertions[]" <<nested array>>
+"Activity" *-- "*" "LineageAssertions[]"
+"LineageAssertions[]" --> "1" "AnyGroupTypeObject" : "ID"
+abstract "Parameters[]" <<nested array>>
+"Activity" *-- "*" "Parameters[]"
+"Parameters[]" --> "1" "AnyGroupTypeObject" : "DataObjectParameter"
+abstract "Keys[]" <<nested array>>
+"Parameters[]" *-- "*" "Keys[]"
+"Keys[]" --> "1" "AnyGroupTypeObject" : "ObjectParameterKey"
+class "AnyDataset" <<dataset>>
+abstract "Artefacts[]" <<nested array>>
+"Activity" *-- "*" "Artefacts[]"
+"Artefacts[]" --> "1" "AnyDataset" : "ResourceID"
+"Activity" --> "*" "AnyDataset" : "Datasets[]"
+class "ActivityTemplate" <<master-data>>
+"Activity" --> "1" "ActivityTemplate" : "ActivityTemplateID"
+class "AnyMasterData" <<master-data>>
+"Activity" --> "1" "AnyMasterData" : "ParentProjectID"
+class "Basin" <<master-data>>
+abstract "GeoContexts[]" <<nested array>>
+"Activity" *-- "*" "GeoContexts[]"
+"GeoContexts[]" --> "1" "Basin" : "BasinID"
+class "Field" <<master-data>>
+"GeoContexts[]" --> "1" "Field" : "FieldID"
+class "GeoPoliticalEntity" <<master-data>>
+"GeoContexts[]" --> "1" "GeoPoliticalEntity" : "GeoPoliticalEntityID"
+class "Organisation" <<master-data>>
+abstract "NameAliases[]" <<nested array>>
+"Activity" *-- "*" "NameAliases[]"
+"NameAliases[]" --> "1" "Organisation" : "DefinitionOrganisationID"
+abstract "TechnicalAssurances[]" <<nested array>>
+"Activity" *-- "*" "TechnicalAssurances[]"
+abstract "Reviewers[]" <<nested array>>
+"TechnicalAssurances[]" *-- "*" "Reviewers[]"
+"Reviewers[]" --> "1" "Organisation" : "OrganisationID"
+class "Play" <<master-data>>
+"GeoContexts[]" --> "1" "Play" : "PlayID"
+class "Prospect" <<master-data>>
+"GeoContexts[]" --> "1" "Prospect" : "ProspectID"
+class "AnyWorkProductComponent" <<work-product-component>>
+"Activity" --> "1" "AnyWorkProductComponent" : "ParentActivityID"
+"Activity" --> "*" "AnyWorkProductComponent" : "PriorActivityIDs[]"
+
+class "Reference Data Relationships" <<reference-data>> {
+==
+"data.ActivityStates[].ActivityStatusID" → ActivityStatus
+==
+"data.Artefacts[].RoleID" → ArtefactRole
+==
+"data.GeoContexts[].GeoTypeID" → BasinType
+"data.GeoContexts[].GeoTypeID" → GeoPoliticalEntityType
+"data.GeoContexts[].GeoTypeID" → PlayType
+"data.GeoContexts[].GeoTypeID" → ProspectType
+==
+"data.LastActivityState.ActivityStatusID" → ActivityStatus
+==
+"data.LineageAssertions[].LineageRelationshipType" → LineageRelationshipType
+==
+"data.NameAliases[].AliasNameTypeID" → AliasNameType
+"data.NameAliases[].DefinitionOrganisationID" → StandardsOrganisation
+==
+"data.Parameters[].DataQuantityParameterUOMID" → UnitOfMeasure
+"data.Parameters[].ParameterKindID" → ParameterKind
+"data.Parameters[].ParameterRoleID" → ParameterRole
+==
+"data.SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID" → CoordinateReferenceSystem
+"data.SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID" → CoordinateReferenceSystem
+"data.SpatialArea.AsIngestedCoordinates.VerticalUnitID" → UnitOfMeasure
+==
+"data.SpatialArea.QualitativeSpatialAccuracyTypeID" → QualitativeSpatialAccuracyType
+"data.SpatialArea.QuantitativeAccuracyBandID" → QuantitativeAccuracyBand
+"data.SpatialArea.SpatialGeometryTypeID" → SpatialGeometryType
+"data.SpatialArea.SpatialParameterTypeID" → SpatialParameterType
+==
+"data.SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID" → CoordinateReferenceSystem
+"data.SpatialPoint.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID" → CoordinateReferenceSystem
+"data.SpatialPoint.AsIngestedCoordinates.VerticalUnitID" → UnitOfMeasure
+==
+"data.SpatialPoint.QualitativeSpatialAccuracyTypeID" → QualitativeSpatialAccuracyType
+"data.SpatialPoint.QuantitativeAccuracyBandID" → QuantitativeAccuracyBand
+"data.SpatialPoint.SpatialGeometryTypeID" → SpatialGeometryType
+"data.SpatialPoint.SpatialParameterTypeID" → SpatialParameterType
+==
+"data.TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID" → QualityDataRuleSet
+"data.TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID" → ValueChainStatusType
+"data.TechnicalAssurances[].AcceptableUsage[].WorkflowPersona" → WorkflowPersonaType
+"data.TechnicalAssurances[].AcceptableUsage[].WorkflowUsage" → WorkflowUsageType
+==
+"data.TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID" → DataGovernanceRoleType
+"data.TechnicalAssurances[].Reviewers[].RoleTypeID" → ContactRoleType
+"data.TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID" → WorkflowPersonaType
+==
+"data.TechnicalAssurances[].TechnicalAssuranceTypeID" → TechnicalAssuranceType
+==
+"data.TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID" → QualityDataRuleSet
+"data.TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID" → ValueChainStatusType
+"data.TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona" → WorkflowPersonaType
+"data.TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage" → WorkflowUsageType
+}
+"Activity" .up.> "Reference Data Relationships"
+abstract "AbstractWPCActivity" <<Abstraction>>
+"Activity" -right-|>  "AbstractWPCActivity"
+abstract "AbstractWPCGroupType" <<Abstraction>>
+"Activity" -right-|>  "AbstractWPCGroupType"
+}
+@enduml

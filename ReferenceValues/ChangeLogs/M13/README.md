@@ -216,3 +216,7 @@ were deprecated and superseding values indicated.
 | partition-id:reference-data--VerticalMeasurementType:TIP | partition-id:reference-data--VerticalMeasurementType:TieInPoint             | Tie in point             | DEPRECATED: Please use Code="TieInPoint" with Name="Tie in point" instead. A point in an existing wellbore where another wellbore path connects.                                                                                                                                                                                                     |
 
 [Back to TOC](#TOC)
+
+---
+
+[Back to Milestone Overview](../README.md)

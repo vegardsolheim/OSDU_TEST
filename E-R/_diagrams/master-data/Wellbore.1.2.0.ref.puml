@@ -31,6 +31,7 @@ package "abstract Entities" as Abstract <<frame>>
 {
 abstract "AbstractFacilityVerticalMeasurement" <<abstract>> {
 Coring  →  VerticalMeasurement.VerticalReferenceEntityID
+FormationIntegrityTest  →  VerticalMeasurement.VerticalReferenceEntityID
 HoleSection  →  VerticalMeasurement.VerticalReferenceEntityID
 IsolatedInterval  →  VerticalMeasurement.VerticalReferenceEntityID
 PPFGDataset  →  VerticalMeasurement.VerticalReferenceEntityID
@@ -39,6 +40,7 @@ PerforationJob  →  VerticalMeasurement.VerticalReferenceEntityID
 RockSample  →  VerticalMeasurement.VerticalReferenceEntityID
 RockSampleAnalysis  →  VerticalMeasurement.VerticalReferenceEntityID
 SeismicAcquisitionSurvey  →  VerticalMeasurement.VerticalReferenceEntityID
+TubularAssembly  →  VerticalMeasurement.VerticalReferenceEntityID
 Well  →  VerticalMeasurements[].VerticalReferenceEntityID
 WellLog  →  SeismicReferenceElevation.VerticalReferenceEntityID
 WellLog  →  VerticalMeasurement.VerticalReferenceEntityID
@@ -104,6 +106,7 @@ ReceiverConfigurations[].WellboreID
 SourceConfigurations[].SourceWellboreID
 }
 class "SurveyProgram" <<master-data>> {
+SurveySections[].WellboreID
 WellboreID
 }
 class "WellActivityProgram" <<master-data>> {
@@ -124,8 +127,14 @@ WellboreID
 }
 package "work-product-component Entities" as WorkProductComponent <<frame>>
 {
+class "FormationIntegrityTest" <<work-product-component>> {
+WellboreID
+}
 class "PPFGDataset" <<work-product-component>> {
 OffsetWellboreIDs[]
+WellboreID
+}
+class "RockImage" <<work-product-component>> {
 WellboreID
 }
 class "RockSampleAnalysis" <<work-product-component>> {
@@ -156,9 +165,9 @@ class "WellboreTrajectory" <<work-product-component>> {
 WellboreID
 }
 }
-"Abstract" -->  "Wellbore" 
-"MasterData" -->  "Wellbore" 
-"WorkProductComponent" -->  "Wellbore" 
+"Abstract" -->  "Wellbore"
+"MasterData" -->  "Wellbore"
+"WorkProductComponent" -->  "Wellbore"
 abstract "AbstractMaster" <<Abstraction>>
 "Wellbore" -right-|>  "AbstractMaster"
 }

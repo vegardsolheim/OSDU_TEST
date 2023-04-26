@@ -5,6 +5,7 @@ import urllib
 import requests
 import argparse
 import copy
+import warnings
 from typing import Union, Tuple, List
 import re
 import openpyxl
@@ -55,20 +56,21 @@ class Constants(object):
     GOV_CODES = ['FIXED', 'OPEN', 'LOCAL']
     # constants to be replaced
     SRN_NAMESPACE_PREFIX = '{{NAMESPACE}}'
-    SRN_NAMESPACE_PREFIX_VALUE = SRN_NAMESPACE_PREFIX
+    SRN_NAMESPACE_PREFIX_VALUE = os.getenv('SRN_NAMESPACE') if os.getenv('SRN_NAMESPACE') else SRN_NAMESPACE_PREFIX
     SCHEMA_AUTHORITY_SOURCE = 'osdu:wks'
-    SCHEMA_AUTHORITY_SOURCE_VALUE = SCHEMA_AUTHORITY_SOURCE
+    SCHEMA_AUTHORITY_SOURCE_VALUE = os.getenv('SCHEMA_AUTHORITY_SOURCE') if os.getenv('SCHEMA_AUTHORITY_SOURCE') else SCHEMA_AUTHORITY_SOURCE
     DATA_OWNERS_GROUP = '{{DATA_OWNERS_GROUP}}'
-    DATA_OWNERS_GROUP_VALUE = DATA_OWNERS_GROUP
+    DATA_OWNERS_GROUP_VALUE = os.getenv('DATA_OWNERS_GROUP') if os.getenv('DATA_OWNERS_GROUP') else DATA_OWNERS_GROUP
     DATA_VIEWERS_GROUP = '{{DATA_VIEWERS_GROUP}}'
-    DATA_VIEWERS_GROUP_VALUE = DATA_VIEWERS_GROUP
+    DATA_VIEWERS_GROUP_VALUE = os.getenv('DATA_VIEWERS_GROUP') if os.getenv('DATA_VIEWERS_GROUP') else DATA_VIEWERS_GROUP
     ISO_3166_ALPHA_2_CODE = '{{ISO_3166_ALPHA_2_CODE}}'
-    ISO_3166_ALPHA_2_CODE_VALUE = ISO_3166_ALPHA_2_CODE
+    ISO_3166_ALPHA_2_CODE_VALUE = os.getenv('ISO_3166_ALPHA_2_CODE') if os.getenv('ISO_3166_ALPHA_2_CODE') else ISO_3166_ALPHA_2_CODE
     LEGAL_TAG = '{{LEGAL_TAG}}'
-    LEGAL_TAG_VALUE = LEGAL_TAG
-    TAGS_TO_SWAP = [SRN_NAMESPACE_PREFIX, SCHEMA_AUTHORITY_SOURCE, DATA_OWNERS_GROUP, DATA_VIEWERS_GROUP,
-                    ISO_3166_ALPHA_2_CODE, LEGAL_TAG]
-    VALUES_FOR_TAGS = []
+    LEGAL_TAG_VALUE = os.getenv('LEGAL_TAG') if os.getenv('LEGAL_TAG') else LEGAL_TAG
+    TAGS_TO_SWAP = [SRN_NAMESPACE_PREFIX, SCHEMA_AUTHORITY_SOURCE, DATA_OWNERS_GROUP,
+                    DATA_VIEWERS_GROUP, ISO_3166_ALPHA_2_CODE, LEGAL_TAG]
+    VALUES_FOR_TAGS = [SRN_NAMESPACE_PREFIX_VALUE, SCHEMA_AUTHORITY_SOURCE_VALUE, DATA_OWNERS_GROUP_VALUE,
+                       DATA_VIEWERS_GROUP_VALUE, ISO_3166_ALPHA_2_CODE_VALUE, LEGAL_TAG_VALUE]
     # composed, fixed values
     ACL = {'owners': [DATA_OWNERS_GROUP], 'viewers': [DATA_VIEWERS_GROUP]}
     LEGAL = {'legaltags': [LEGAL_TAG], 'otherRelevantDataCountries': [ISO_3166_ALPHA_2_CODE]}
@@ -229,6 +231,7 @@ class WorkbookReaderWriter(object):
 
     def read_by_file_path(self):
         if os.path.isfile(self.xls_path):
+            warnings.filterwarnings('ignore', category=UserWarning, module='openpyxl')
             self.wb = openpyxl.load_workbook(filename=self.xls_path, data_only=True)
             self.headers = []
             self.header_set = set()
@@ -285,6 +288,7 @@ class DesiredCatalog(object):
         self.wkt_look_up = wkt_look_up
         if self.ok:
             print(f'...Reading desired catalog {path}')
+            warnings.filterwarnings('ignore', category=UserWarning, module='openpyxl')
             self.wb = openpyxl.load_workbook(filename=path, data_only=True)
             DesiredCatalog.LAST_MODIFIED = self.wb.properties.modified.astimezone(pytz.UTC)
             self.__parse()
@@ -514,7 +518,7 @@ class GeoRepository(object):
     def __execute_query(inventory: str, path: str, url: str):
         print(f'Info: caching {inventory}')
         if not GeoRepository.TOKEN is None:
-            GeoRepository.HEADERS['Authorization'] = 'Bearer ' + GeoRepository.TOKEN
+            GeoRepository.HEADERS['Authorization'] = 'Bearer ' + GeoRepository.TOKEN 
         response = requests.request("GET", url, headers=GeoRepository.HEADERS, timeout=30)
         if response.status_code in range(200, 300):
             GeoRepository.__extract_all_items(inventory, path, response)
@@ -976,6 +980,8 @@ class EpsgManifestGenerator(object):
             self.desired_catalog = DesiredCatalog(self.__set_desired_catalog_path(arguments.source), self.esri)
         self.units = UnitOfMeasures()
         self.__set_url_and_keyword_query(arguments)
+        if GeoRepository.TOKEN is not None:
+            GeoRepository.HEADERS['Authorization'] = f'Bearer {GeoRepository.TOKEN}'
         EpsgManifestGenerator.OVERRIDE_CODE_SPACE = arguments.code_space
         self.crs_catalog = self.__load_crs_manifest()
         self.trf_catalog = self.__load_trf_manifest()
@@ -1099,6 +1105,7 @@ class EpsgManifestGenerator(object):
     def __parse_epsg_wkt_workbook():
         path = os.path.join(*EpsgManifestGenerator.WKT_LOOKUP, 'CRS_CT_list.xlsx')
         items = []
+        warnings.filterwarnings('ignore', category=UserWarning, module='openpyxl')
         wb = openpyxl.load_workbook(filename=path, data_only=True)
         for sheet_name in wb.sheetnames:
             sheet = wb[sheet_name]
@@ -1254,8 +1261,8 @@ class EpsgManifestGenerator(object):
         if os.path.isfile(path):
             with open(path, "r", encoding=GeoRepository.UTF8) as text_file:
                 j_obj = json.load(text_file)
-            if 'ReferenceData' in j_obj:
-                j_obj = j_obj['ReferenceData']
+            if Constants.REFERENCE_DATA in j_obj:
+                j_obj = j_obj[Constants.REFERENCE_DATA]
             for item in j_obj:
                 record = item
                 crs = CoordinateReferenceSystem.coordinate_reference_system_from_dict(item[Constants.SYS_DATA])
@@ -1270,8 +1277,8 @@ class EpsgManifestGenerator(object):
         if os.path.isfile(path):
             with open(path, "r", encoding=GeoRepository.UTF8) as text_file:
                 j_obj = json.load(text_file)
-            if 'ReferenceData' in j_obj:
-                j_obj = j_obj['ReferenceData']
+            if Constants.REFERENCE_DATA in j_obj:
+                j_obj = j_obj[Constants.REFERENCE_DATA]
             for item in j_obj:
                 record = item
                 trf = CoordinateTransformation.coordinate_transformation_from_dict(item[Constants.SYS_DATA])
@@ -1341,12 +1348,22 @@ class EpsgManifestGenerator(object):
         return None, None
 
     @staticmethod
+    def __swap_placeholders(records: list) -> list:
+        serialized = json.dumps(records, indent=0)
+        for idx, tag in enumerate(Constants.TAGS_TO_SWAP):
+            swap = Constants.VALUES_FOR_TAGS[idx]
+            if tag != swap:
+                serialized = serialized.replace(tag, swap)
+        return json.loads(serialized)
+
+    @staticmethod
     def __clean_and_save_manifest(item_list: list, path: str):
         item_list = Cleaner.clean_nones(item_list)
         if len(item_list) > 0:
+            item_list = EpsgManifestGenerator.__swap_placeholders(item_list)
             os.makedirs(os.path.dirname(path), exist_ok=True)
             with open(path, "w", encoding=GeoRepository.UTF8) as text_file:
-                j_obj = {'kind': EpsgManifestGenerator.MANIFEST_KIND, 'ReferenceData': item_list}
+                j_obj = {'kind': EpsgManifestGenerator.MANIFEST_KIND, Constants.REFERENCE_DATA: item_list}
                 json.dump(j_obj, text_file, indent=2, sort_keys=False)
 
     @staticmethod
@@ -1952,8 +1969,8 @@ class EpsgManifestGenerator(object):
                                                        auth_code, self.PR_VERSION)
                 pr = json.dumps(lb.to_dict(), sort_keys=True, separators=(',', ':'))
         else:
-            if kind == 'projected':
-                wkt = EsriWktDynamicGenerator.get_esri_for_crs(EpsgManifestGenerator.CRS,GeoRepository.GEO_REPOSITORY_URL_ROOT,code)
+            if kind == 'projected': 
+                wkt = EsriWktDynamicGenerator.get_esri_for_crs(GeoRepository.HEADERS, EpsgManifestGenerator.CRS,GeoRepository.GEO_REPOSITORY_URL_ROOT,code)
                 if wkt is not None:
                     name = wkt.split(',')[0].split('"')[1].strip('\\')
                     auth_code = PersistableReference.AuthorityCode(authority, code)
@@ -1983,7 +2000,7 @@ class EpsgManifestGenerator(object):
             pr.auth_code = ac
             pr.ver = self.PR_VERSION
         else:
-            info = self.esri.LOOKUP_TRF.get(code)
+            info = self.esri.LOOKUP_TRF.get(code) 
             if info is not None:
                 wkt = info.get('wkt')
                 name = info.get('name')
@@ -1992,13 +2009,13 @@ class EpsgManifestGenerator(object):
                     pr = PersistableReference.SingleCT(name, PersistableReference.SingleCTType.ST, wkt,
                                                        auth_code, self.PR_VERSION)
             else:
-                wkt = EsriWktDynamicGenerator.get_esri_for_ct(EpsgManifestGenerator.CT,
+                wkt = EsriWktDynamicGenerator.get_esri_for_ct(GeoRepository.HEADERS, EpsgManifestGenerator.CT,
                                                      GeoRepository.GEO_REPOSITORY_URL_ROOT, code)
                 if wkt is not None:
                     name = wkt.split(',')[0].split('"')[1].strip('\\')
                     auth_code = PersistableReference.AuthorityCode(authority, code)
                     pr = PersistableReference.SingleCT(name, PersistableReference.SingleCTType.ST, wkt,
-                                                       auth_code, self.PR_VERSION)
+                                                           auth_code, self.PR_VERSION)
         if pr:
             return json.dumps(pr.to_dict(), sort_keys=True, separators=(',', ':'))
         return None
@@ -2177,7 +2194,7 @@ class UnitOfMeasures(object):
         try:
             with open(path, "r", encoding=GeoRepository.UTF8) as text_file:
                 j_obj = json.load(text_file)
-            items = j_obj.get('ReferenceData', list())
+            items = j_obj.get(Constants.REFERENCE_DATA, list())
             result = {}
             for item in items:
                 key = item.get(Constants.SYS_DATA, dict()).get(Constants.CODE)

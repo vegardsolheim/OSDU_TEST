@@ -10,9 +10,10 @@ A geologic region where an accumulation of deposited sediments has depressed or 
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
+* Reference value workbook [BasinType.1.0.0.xlsx](../../ReferenceValues/Published/BasinType.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema BasinType.1.0.0.json](../../Authoring/reference-data/BasinType.1.0.0.json)
 * Link to &rarr; [Generated Schema BasinType.1.0.0.json](../../Generated/reference-data/BasinType.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource BasinType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//reference-data/BasinType.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource BasinType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/BasinType.1.0.0.json)
 * Link to &rarr; [Example Record BasinType.1.0.0.json](../../Examples/reference-data/BasinType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -122,6 +123,7 @@ A geologic region where an accumulation of deposited sediments has depressed or 
 * Governance: OPEN
 * The table below shows all 30 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [BasinType](../../ReferenceValues/Manifests/reference-data/OPEN/BasinType.1.0.0.json).
+* Link to the reference value workbook for &rarr; [BasinType.1.0.0.xlsx](../../ReferenceValues/Published/BasinType.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--BasinType:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|AttributionPublication|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -167,11 +169,14 @@ A geologic region where an accumulation of deposited sediments has depressed or 
 | Referred to by | [AbstractGeoBasinContext.1.0.0](../abstract/AbstractGeoBasinContext.1.0.0.md) | GeoTypeID | one |  |
 | Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
 | Referred to by | [Basin.1.0.0](../master-data/Basin.1.0.0.md) | BasinTypeID | one |  |
+| Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
 | Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
+| Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

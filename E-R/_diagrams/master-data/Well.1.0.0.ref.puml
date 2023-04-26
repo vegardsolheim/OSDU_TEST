@@ -31,6 +31,7 @@ package "abstract Entities" as Abstract <<frame>>
 {
 abstract "AbstractFacilityVerticalMeasurement" <<abstract>> {
 Coring  →  VerticalMeasurement.VerticalReferenceEntityID
+FormationIntegrityTest  →  VerticalMeasurement.VerticalReferenceEntityID
 HoleSection  →  VerticalMeasurement.VerticalReferenceEntityID
 IsolatedInterval  →  VerticalMeasurement.VerticalReferenceEntityID
 PPFGDataset  →  VerticalMeasurement.VerticalReferenceEntityID
@@ -39,6 +40,7 @@ PerforationJob  →  VerticalMeasurement.VerticalReferenceEntityID
 RockSample  →  VerticalMeasurement.VerticalReferenceEntityID
 RockSampleAnalysis  →  VerticalMeasurement.VerticalReferenceEntityID
 SeismicAcquisitionSurvey  →  VerticalMeasurement.VerticalReferenceEntityID
+TubularAssembly  →  VerticalMeasurement.VerticalReferenceEntityID
 Well  →  VerticalMeasurements[].VerticalReferenceEntityID
 WellLog  →  SeismicReferenceElevation.VerticalReferenceEntityID
 WellLog  →  VerticalMeasurement.VerticalReferenceEntityID
@@ -68,9 +70,9 @@ class "PPFGDataset" <<work-product-component>> {
 WellID
 }
 }
-"Abstract" -->  "Well" 
-"MasterData" -->  "Well" 
-"WorkProductComponent" -->  "Well" 
+"Abstract" -->  "Well"
+"MasterData" -->  "Well"
+"WorkProductComponent" -->  "Well"
 abstract "AbstractMaster" <<Abstraction>>
 "Well" -right-|>  "AbstractMaster"
 }

@@ -10,10 +10,12 @@ The Perforating Gun Phasing (the angle between perforations), always measured in
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
+* **Superseded by** &rarr; [`osdu:wks:reference-data--PerforationGunPhasingType:1.0.1`](PerforationGunPhasingType.1.0.1.md)
+* **Migration Guide (M18)** [`osdu:wks:reference-data--PerforationGunPhasingType:1.0.0` &rarr; `osdu:wks:reference-data--PerforationGunPhasingType:1.0.1`](../../Guides/MigrationGuides/M18/PerforationGunPhasingType.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-PerforationGunPhasingType.1.0.0.xlsx](../../Proposals/reference-data/schema-PerforationGunPhasingType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema PerforationGunPhasingType.1.0.0.json](../../Authoring/reference-data/PerforationGunPhasingType.1.0.0.json)
 * Link to &rarr; [Generated Schema PerforationGunPhasingType.1.0.0.json](../../Generated/reference-data/PerforationGunPhasingType.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource PerforationGunPhasingType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//reference-data/PerforationGunPhasingType.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource PerforationGunPhasingType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/PerforationGunPhasingType.1.0.0.json)
 * Link to &rarr; [Example Record PerforationGunPhasingType.1.0.0.json](../../Examples/reference-data/PerforationGunPhasingType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -126,26 +128,35 @@ The Perforating Gun Phasing (the angle between perforations), always measured in
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for PerforationGunPhasingType.1.0.0
+# Reference Values for PerforationGunPhasingType.1.0.1
 
+* **Note:** The example records refer to a newer schema version PerforationGunPhasingType.1.0.1.
 * Status: Published
 * Governance: OPEN
-* The table below shows all 11 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [PerforationGunPhasingType](../../ReferenceValues/Manifests/reference-data/OPEN/PerforationGunPhasingType.1.0.0.json).
+* The table below shows all 18 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [PerforationGunPhasingType](../../ReferenceValues/Manifests/reference-data/OPEN/PerforationGunPhasingType.1.0.1.json).
+* Link to the reference value workbook for &rarr; [PerforationGunPhasingType.1.0.1.xlsx](../../ReferenceValues/Published/PerforationGunPhasingType.1.0.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--PerforationGunPhasingType:`|Code|Name|Alias|Description|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|
-|0-deg|0-deg|0|-|0 deg|Workbook Published/PerforationGunPhasingType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|120-deg|120-deg|120|-|120 deg|Workbook Published/PerforationGunPhasingType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|180-deg|180-deg|180|-|180 deg|Workbook Published/PerforationGunPhasingType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|20-deg|20-deg|20|-|20 deg|Workbook Published/PerforationGunPhasingType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|30-deg|30-deg|30|-|30 deg|Workbook Published/PerforationGunPhasingType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|45-deg|45-deg|45|-|45 deg|Workbook Published/PerforationGunPhasingType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|5-deg|5-deg|5|-|5 deg|Workbook Published/PerforationGunPhasingType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|60-deg|60-deg|60|-|60 deg|Workbook Published/PerforationGunPhasingType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|72-deg|72-deg|72|-|72 deg|Workbook Published/PerforationGunPhasingType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|8-deg|8-deg|8|-|8 deg|Workbook Published/PerforationGunPhasingType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|90-deg|90-deg|90|-|90 deg|Workbook Published/PerforationGunPhasingType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|`id` with prefix `namespace:reference-data--PerforationGunPhasingType:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|Source|CommitDate|InactiveIndicator|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|0Degrees|0Degrees|0 degrees|-|Successive shots have zero offset, i.e. all shots are aligned on one side of the casing.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"0\u00b0",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:ShortName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|PPDM Members|Workbook ReferenceValues/Published/PerforationGunPhasingType.1.0.1.xlsx; commit SHA 7e7b41b8.|2023-04-23T15:50:09+00:00|-|
+|120Degrees|120Degrees|120 degrees|-|Successive shots are offset by 120 degrees, i.e. 4 shots in sequence before repeating.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"120\u00b0",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:ShortName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|PPDM Members|Workbook ReferenceValues/Published/PerforationGunPhasingType.1.0.1.xlsx; commit SHA 7e7b41b8.|2023-04-23T15:50:09+00:00|-|
+|180Degrees|180Degrees|180 degrees|-|Successive shots are offset by 180 degrees, i.e. 2 shots on opposite sides of the wellbore.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"180\u00b0",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:ShortName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|PPDM Members|Workbook ReferenceValues/Published/PerforationGunPhasingType.1.0.1.xlsx; commit SHA 7e7b41b8.|2023-04-23T15:50:09+00:00|-|
+|20-deg|~~20-deg~~|~~20°~~|~~-~~|~~DEPRECATED: Please use Code=&quot;20Degrees&quot; with Name=&quot;20Degrees&quot; instead. Successive shots are offset by 20 degrees, i.e. 6 shots in sequence before repeating.~~|~~-~~|~~OSDU~~|~~Workbook ReferenceValues/Published/PerforationGunPhasingType.1.0.1.xlsx; commit SHA 7e7b41b8.~~|~~2023-04-23T15:50:09+00:00~~|~~True~~|
+|20Degrees|20Degrees|20 degrees|-|Successive shots are offset by 20 degrees, i.e. 6 shots in sequence before repeating.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"20\u00b0",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:ShortName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|PPDM Members|Workbook ReferenceValues/Published/PerforationGunPhasingType.1.0.1.xlsx; commit SHA 7e7b41b8.|2023-04-23T15:50:09+00:00|-|
+|30-deg|~~30-deg~~|~~30°~~|~~-~~|~~DEPRECATED: Please use Code=&quot;30Degrees&quot; with Name=&quot;30Degrees&quot; instead. Successive shots are offset by 30 degrees, i.e. 6 shots in sequence before repeating.~~|~~-~~|~~OSDU~~|~~Workbook ReferenceValues/Published/PerforationGunPhasingType.1.0.1.xlsx; commit SHA 7e7b41b8.~~|~~2023-04-23T15:50:09+00:00~~|~~True~~|
+|30Degrees|30Degrees|30 degrees|-|Successive shots are offset by 30 degrees, i.e. 6 shots in sequence before repeating.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"30\u00b0",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:ShortName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|PPDM Members|Workbook ReferenceValues/Published/PerforationGunPhasingType.1.0.1.xlsx; commit SHA 7e7b41b8.|2023-04-23T15:50:09+00:00|-|
+|45-deg|~~45-deg~~|~~45°~~|~~-~~|~~DEPRECATED: Please use Code=&quot;45Degrees&quot; with Name=&quot;45Degrees&quot; instead. Successive shots are offset by 45 degrees, i.e. 6 shots in sequence before repeating.~~|~~-~~|~~OSDU~~|~~Workbook ReferenceValues/Published/PerforationGunPhasingType.1.0.1.xlsx; commit SHA 7e7b41b8.~~|~~2023-04-23T15:50:09+00:00~~|~~True~~|
+|45Degrees|45Degrees|45 degrees|-|Successive shots are offset by 45 degrees, i.e. 6 shots in sequence before repeating.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"45\u00b0",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:ShortName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|PPDM Members|Workbook ReferenceValues/Published/PerforationGunPhasingType.1.0.1.xlsx; commit SHA 7e7b41b8.|2023-04-23T15:50:09+00:00|-|
+|5-deg|~~5-deg~~|~~5°~~|~~-~~|~~DEPRECATED: Please use Code=&quot;5Degrees&quot; with Name=&quot;5Degrees&quot; instead. Successive shots are offset by 5 degrees, i.e. 6 shots in sequence before repeating.~~|~~-~~|~~OSDU~~|~~Workbook ReferenceValues/Published/PerforationGunPhasingType.1.0.1.xlsx; commit SHA 7e7b41b8.~~|~~2023-04-23T15:50:09+00:00~~|~~True~~|
+|50Degrees|50Degrees|50 degrees|-|Successive shots are offset by 50 degrees, i.e. 6 shots in sequence before repeating.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"50\u00b0",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:ShortName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|PPDM Members|Workbook ReferenceValues/Published/PerforationGunPhasingType.1.0.1.xlsx; commit SHA 7e7b41b8.|2023-04-23T15:50:09+00:00|-|
+|5Degrees|5Degrees|5 degrees|-|Successive shots are offset by 5 degrees, i.e. 6 shots in sequence before repeating.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"5\u00b0",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:ShortName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|PPDM Members|Workbook ReferenceValues/Published/PerforationGunPhasingType.1.0.1.xlsx; commit SHA 7e7b41b8.|2023-04-23T15:50:09+00:00|-|
+|60Degrees|60Degrees|60 degrees|-|Successive shots are offset by 60 degrees, i.e. 6 shots in sequence before repeating.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"60\u00b0",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:ShortName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|PPDM Members|Workbook ReferenceValues/Published/PerforationGunPhasingType.1.0.1.xlsx; commit SHA 7e7b41b8.|2023-04-23T15:50:09+00:00|-|
+|72-deg|~~72-deg~~|~~72°~~|~~-~~|~~DEPRECATED: Please use Code=&quot;72Degrees&quot; with Name=&quot;72Degrees&quot; instead. Successive shots are offset by 72 degrees, i.e. 6 shots in sequence before repeating.~~|~~-~~|~~OSDU~~|~~Workbook ReferenceValues/Published/PerforationGunPhasingType.1.0.1.xlsx; commit SHA 7e7b41b8.~~|~~2023-04-23T15:50:09+00:00~~|~~True~~|
+|72Degrees|72Degrees|72 degrees|-|Successive shots are offset by 72 degrees, i.e. 6 shots in sequence before repeating.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"72\u00b0",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:ShortName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|PPDM Members|Workbook ReferenceValues/Published/PerforationGunPhasingType.1.0.1.xlsx; commit SHA 7e7b41b8.|2023-04-23T15:50:09+00:00|-|
+|8-deg|~~8-deg~~|~~8°~~|~~-~~|~~DEPRECATED: Please use Code=&quot;8Degrees&quot; with Name=&quot;8Degrees&quot; instead. Successive shots are offset by 8 degrees, i.e. 6 shots in sequence before repeating.~~|~~-~~|~~OSDU~~|~~Workbook ReferenceValues/Published/PerforationGunPhasingType.1.0.1.xlsx; commit SHA 7e7b41b8.~~|~~2023-04-23T15:50:09+00:00~~|~~True~~|
+|8Degrees|8Degrees|8 degrees|-|Successive shots are offset by 8 degrees, i.e. 6 shots in sequence before repeating.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"8\u00b0",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:ShortName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|PPDM Members|Workbook ReferenceValues/Published/PerforationGunPhasingType.1.0.1.xlsx; commit SHA 7e7b41b8.|2023-04-23T15:50:09+00:00|-|
+|90Degrees|90Degrees|90 degrees|-|Successive shots are offset by 90 degrees, i.e. 3 shots in sequence before repeating.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"90\u00b0",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:ShortName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|PPDM Members|Workbook ReferenceValues/Published/PerforationGunPhasingType.1.0.1.xlsx; commit SHA 7e7b41b8.|2023-04-23T15:50:09+00:00|-|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -156,12 +167,15 @@ The Perforating Gun Phasing (the angle between perforations), always measured in
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
 | Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
+| Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PerforationInterval.1.0.0](../master-data/PerforationInterval.1.0.0.md) | GunCarrierPhasing | one |  |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

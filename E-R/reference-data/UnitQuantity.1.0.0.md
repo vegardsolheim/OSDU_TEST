@@ -10,9 +10,10 @@ A single unit quantity class representing a superclass of mutually comparable qu
 * Schema status: PUBLISHED
 * Governance Authorities: Energistics
 * Reference value type, governance model: OPEN
+* Reference value workbook [UnitQuantity.1.0.0.xlsx](../../ReferenceValues/Published/UnitQuantity.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema UnitQuantity.1.0.0.json](../../Authoring/reference-data/UnitQuantity.1.0.0.json)
 * Link to &rarr; [Generated Schema UnitQuantity.1.0.0.json](../../Generated/reference-data/UnitQuantity.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource UnitQuantity.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//reference-data/UnitQuantity.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource UnitQuantity.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/UnitQuantity.1.0.0.json)
 * Link to &rarr; [Example Record UnitQuantity.1.0.0.json](../../Examples/reference-data/UnitQuantity.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 * Link to worked examples in context &rarr; [Topic: Frame Of Reference](../../Examples/WorkedExamples/FrameOfReference/README.md)
 * Link to worked examples in context &rarr; [Topic: Consistent Application Context using UnitOfMeasureConfiguration](../../Examples/WorkedExamples/UnitOfMeasureConfiguration/README.md)
@@ -138,6 +139,7 @@ A single unit quantity class representing a superclass of mutually comparable qu
 * Governance: OPEN
 * The table below **is truncated** and shows only 100 of total 305 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [UnitQuantity](../../ReferenceValues/Manifests/reference-data/OPEN/UnitQuantity.1.0.0.json).
+* Link to the reference value workbook for &rarr; [UnitQuantity.1.0.0.xlsx](../../ReferenceValues/Published/UnitQuantity.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--UnitQuantity:`|Code|Name|Alias|Description|ID|InactiveIndicator|AttributionAuthority|AttributionPublication|AttributionRevision|BaseForConversion|ParentUnitQuantity|PersistableReference|UnitDimension|Source|CommitDate|NameAlias|MemberUnits[]|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -257,17 +259,20 @@ A single unit quantity class representing a superclass of mutually comparable qu
 | Referred to by | [AbstractReferencePropertyType.1.1.0](../abstract/AbstractReferencePropertyType.1.1.0.md) | UnitQuantityID | one |  |
 | Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
 | Referred to by | [ActivityTemplate.1.0.0](../master-data/ActivityTemplate.1.0.0.md) | Parameters[].UnitQuantityID | many (as array) |  |
+| Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
 | Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [ExternalUnitOfMeasure.1.0.0](ExternalUnitOfMeasure.1.0.0.md) | UnitQuantityID | one |  |
 | Referred to by | [ExternalUnitQuantity.1.0.0](ExternalUnitQuantity.1.0.0.md) | UnitQuantityID | one |  |
 | Referred to by | [FluidsProgram.1.0.0](../master-data/FluidsProgram.1.0.0.md) | FluidIntervals[].FluidsSystem.FluidProperties[].FluidFacets[].MeasuredPropertyID | many (as array) |  |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
+| Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [LogCurveFamily.1.1.0](LogCurveFamily.1.1.0.md) | UnitQuantityID | one |  |
 | Referred to by | [LogCurveType.1.1.0](LogCurveType.1.1.0.md) | UnitQuantityID | one |  |
 | Referred to by | [ParameterType.1.0.0](ParameterType.1.0.0.md) | QuantityTypeID | one |  |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PropertyType.1.0.0](PropertyType.1.0.0.md) | UnitQuantityID | one |  |
 | Referred to by | [UnitOfMeasure.1.0.0](UnitOfMeasure.1.0.0.md) | UnitQuantityID | one |  |
 | Referred to by | [UnitOfMeasureConfiguration.1.0.0](UnitOfMeasureConfiguration.1.0.0.md) | Configurations[].UnitQuantityID | many (as array) |  |

@@ -10,10 +10,11 @@ A unit of measure description belonging to an external system, which is intended
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: LOCAL
+* Reference value workbook [ExternalUnitOfMeasure.1.0.0.xlsx](../../ReferenceValues/Published/ExternalUnitOfMeasure.1.0.0.xlsx)
 * Link to &rarr; Proposal workbook [schema-ExternalUnitOfMeasure.1.0.0.xlsx](../../Proposals/reference-data/schema-ExternalUnitOfMeasure.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema ExternalUnitOfMeasure.1.0.0.json](../../Authoring/reference-data/ExternalUnitOfMeasure.1.0.0.json)
 * Link to &rarr; [Generated Schema ExternalUnitOfMeasure.1.0.0.json](../../Generated/reference-data/ExternalUnitOfMeasure.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource ExternalUnitOfMeasure.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//reference-data/ExternalUnitOfMeasure.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource ExternalUnitOfMeasure.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/ExternalUnitOfMeasure.1.0.0.json)
 * Link to &rarr; [Example Record ExternalUnitOfMeasure.1.0.0.json](../../Examples/reference-data/ExternalUnitOfMeasure.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 * Link to worked examples in context &rarr; [Topic: UnitOfMeasure Look-Up/Association](../../Examples/WorkedExamples/UnitOfMeasureLookUp/README.md)
 
@@ -147,6 +148,7 @@ A unit of measure description belonging to an external system, which is intended
 * Governance: LOCAL
 * The table below **is truncated** and shows only 100 of total 589 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [ExternalUnitOfMeasure](../../ReferenceValues/Manifests/reference-data/LOCAL/ExternalUnitOfMeasure.1.0.0.json).
+* Link to the reference value workbook for &rarr; [ExternalUnitOfMeasure.1.0.0.xlsx](../../ReferenceValues/Published/ExternalUnitOfMeasure.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--ExternalUnitOfMeasure:`|Code|Name|Alias|Description|ID|AttributionAuthority|AttributionRevision|CoefficientA|CoefficientB|CoefficientC|CoefficientD|ExternalUnitQuantityID|MapStateID|NamespaceID|PersistableReference|UnitOfMeasureID|Source|CommitDate|CorrectToExternalUnitOfMeasureID|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -263,11 +265,14 @@ A unit of measure description belonging to an external system, which is intended
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
 | Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
+| Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

@@ -22,9 +22,9 @@ for the example records, which demonstrate the usage of the data model.
 
 ## PerforationJob (1.2)
 
-The `PerforationJob` documentation  [can be found here](../../../E-R/master-data/PerforationJob.1.0.0.md). The example 
-below reflects the job in the in step number 
-"_2. First set of perforations added during first perforation gun run_"  in "_1. Initial Completion_" 
+The `PerforationJob` documentation  [can be found here](../../../E-R/master-data/PerforationJob.1.0.0.md). The example
+below reflects the job in the in step number
+"_2. First set of perforations added during first perforation gun run_"  in "_1. Initial Completion_"
 as shown in [Figure 1](#LifeCycleFigure).
 
 <details>
@@ -107,8 +107,8 @@ as shown in [Figure 1](#LifeCycleFigure).
 
 ## PerforationInterval (1.2)
 
-The PerforationInterval documentation [can be found here](../../../E-R/master-data/PerforationInterval.1.0.0.md). The 
-four intervals also correspond to step number 
+The PerforationInterval documentation [can be found here](../../../E-R/master-data/PerforationInterval.1.0.0.md). The
+four intervals also correspond to step number
 "_2. First set of perforations added during first perforation gun run_"  in "_1. Initial Completion_"
 as shown in [Figure 1](#LifeCycleFigure). There are four separate `PerforationInterval` record instances created to
 reflect the outcome of the job. For convenience, they are combined in one manifest, a single JSON structure, containing
@@ -465,9 +465,9 @@ multiple MasterData[] record members.
 
 ## PerforationJob (1.3)
 
-The example 
-below reflects the job in the in step number 
-"_Second set of perforations added with a second perforation gun run_"  in "_1. Initial Completion_" 
+The example
+below reflects the job in the in step number
+"_Second set of perforations added with a second perforation gun run_"  in "_1. Initial Completion_"
 as shown in [Figure 1](#LifeCycleFigure).
 
 <details>
@@ -904,7 +904,7 @@ After executing the PerforationJon (1.3), four more PerforationInterval record i
 A perforation is one type of Wellbore Opening. Each Perforation Interval created from a Gun Run would result in
 equivalent Wellbore Opening records being created to enable the LifeCycleState (history) of each Opening to be captured
 and managed as part of the Isolated Interval. A Wellbore Opening carries one or more associated Isolated Interval IDs
-for each completion that the Opening belongs to through its history (only one at a time). The Lower Completion assembly 
+for each completion that the Opening belongs to through its history (only one at a time). The Lower Completion assembly
 (Tubular) used to produce/inject fluids to/from the reservoir is often installed later than construction of the
 Perforation Interval / Wellbore Opening. In this scenario, the Isolated Interval is created later at which time the
 relevant Wellbore Openings can be associated to the new Isolated Interval. Additionally, the Isolated Interval can
@@ -916,7 +916,7 @@ manage its list of Wellbore Openings IDs.
 
 ![ConceptualModelWellboreOpeningIsolatedInterval](Illustrations/ConceptualModelOpeningIsolatedInterval.png)
 
-[WellboreOpening](../../../E-R/master-data/WellboreOpening.1.0.0.md) records link perforation intervals and isolated
+[WellboreOpening](../../../E-R/master-data/WellboreOpening.1.1.0.md) records link perforation intervals and isolated
 intervals to reservoir elements, either the main [Reservoir](../../../E-R/master-data/Reservoir.0.0.0.md) or — in finer
 granularity — [ReservoirSegment](../../../E-R/master-data/ReservoirSegment.0.0.0.md). WellboreOpening records do not
 have to relate to both Reservoir and ReservoirSegment. ReservoirSegment refers to its (main) Reservoir itself, so that

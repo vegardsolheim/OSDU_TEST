@@ -23,6 +23,8 @@ from Scripts.Logger import Logger
 from Scripts.Progress import Progress
 from Scripts.UoMConfigurations import UoMConfigurations
 from Scripts.ItemsRequiringUpdates import ItemsRequiringUpdates
+from Scripts.SchemaUpgradeConfiguration import CreateReferenceValueUpgradeResources
+from Scripts.ChangeReport import MigrationGuide, ReferenceValueChanges
 
 
 class RvConstants(object):
@@ -89,7 +91,7 @@ class RvConstants(object):
     UTF8 = 'utf-8'
     # exclusions
     EXCLUDED_COLUMNS = ['Action', 'Comment (COMPANY: insert comment)', 'State', '(COMMENTS: insert comment)',
-                        META_KEY]
+                        META_KEY, 'Comment']
     OSDU_CRS_CT_CATALOG_XLS = 'CRS_CT_EBCRS_list_OSDU.xlsx'
     EXCEPTION_WORKBOOKS = ['UnitOfMeasureConfiguration.1.0.0.xlsx']
     UOM_CONFIG = EXCEPTION_WORKBOOKS[0]
@@ -117,7 +119,6 @@ class RvConstants(object):
     CURRENT_ENTITY = ''
     SPELL = None
     YOUNGEST_COMMIT = 'youngest_commit'
-    SHA_DICTIONARY = '.sha.dictionary.json'
     TYPE_MAPPINGS_PATH = 'TypeMappings.json'
     PPDM_URL_MAPPINGS_PATH = 'PPDM-URL-Mappings.json'
     CHANGE_LOG = 'ChangeLog'
@@ -225,8 +226,6 @@ class RvConstants(object):
                             parts = ev.split('|')
                             if v not in parts:
                                 parts.append(v)
-                            else:
-                                parts = [v]
                         else:
                             parts = [v]
                         existing[k] = '|'.join(sorted(parts, key=str.casefold))
@@ -429,7 +428,9 @@ class OsduSpellChecker(object):
     GUID = '[a-fA-F0-9]{8}-[a-fA-F0-9]{4}-[a-fA-F0-9]{4}-[a-fA-F0-9]{4}-[a-fA-F0-9]{12}'
     KNOWN_MISTAKES = {'DataRuleDimensionType': ['dimentsions'],
                       'ResourceLifecycleStatus': ['recieved'],
-                      'LogCurveType': ['reciever', 'receiverd']}
+                      'LogCurveType': ['reciever', 'receiverd'],
+                      'ImageLightingCondition': ['dpolarisation']  # part of a URL
+                      }
 
     def __init__(self):
         self.is_guid_f = re.compile(self.GUID)
@@ -470,7 +471,7 @@ class OsduSpellChecker(object):
         if not errors:
             return errors
         for k, known_errors in self.KNOWN_MISTAKES.items():
-            if self.context.startswith(k):
+            if k in self.context:
                 for ke in known_errors:
                     if ke in errors:
                         errors.remove(ke)
@@ -554,6 +555,9 @@ class TypeCatalog(object):
 
 
 class WorkbookReader(object):
+    JSON_IS_MAIN_SOURCE = {
+        'ReferenceValueUpgradeLookUp': CreateReferenceValueUpgradeResources.REFERENCE_VALUE_UPGRADE_LOOKUP_JSON
+    }  # xlsx are just there for git commit management
     DEFAULT_HDR = ['Name', 'AliasName_1', 'AliasNameTypeID_1', 'DefinitionOrganisationID_1',
                    'EffectiveDateTime_1', 'TerminationDateTime_1', 'ID',
                    'InactiveIndicator', 'Description', 'Code', 'Authority', 'Publication', 'Revision', 'Action']
@@ -597,35 +601,66 @@ class WorkbookReader(object):
             self.__parse_osdu_workbook()
 
     def __parse_osdu_workbook(self):
+        if '.'.join(self.entity.split('.')[:-3]) in self.JSON_IS_MAIN_SOURCE.keys():
+            self.__build_table_from_json('.'.join(self.entity.split('.')[:-3]))
+            return
         header_complete = False
         look_up = {}
+        v_types = {}
+        t_types = {}
         for i, row in enumerate(self.wb.active):
             if i == 0 or not header_complete:
-                header_complete = self.__create_columns_look_up(look_up, row)
+                header_complete = self.__create_columns_look_up(look_up, v_types, t_types, row)
             else:
                 record = {}
                 for cell in row:
                     if cell.value is not None:
                         col_name = look_up[cell.column].strip()
                         self.header_set.add(col_name)
-                        val = self.__avoid_non_json_types(cell)
-                        val = self.__make_default_properties_schema_compliant(col_name, val)
-                        record[col_name] = val
+                        val = self.__adjust_type_and_handle_relationships(cell, v_types, t_types)
+                        if final_value := self.__make_default_properties_schema_compliant(col_name, val):
+                            record[col_name] = final_value
                 if record:
                     self.table.append(record)
 
+    def __build_table_from_json(self, entity: str):
+        path = self.JSON_IS_MAIN_SOURCE[entity]
+        records = list(Utility.load_json(path).values())
+        self.table = records
+
     @staticmethod
-    def __avoid_non_json_types(cell):
+    def __adjust_type_and_handle_relationships(cell, v_types: dict, t_types: dict):
         val = cell.value
         if isinstance(val, datetime.datetime):
             val = str(val)
+        v_type = v_types.get(cell.column) or Constants.STRING
+        if v_type == Constants.NUMBER:
+            val = float(val)
+        elif v_type == Constants.INTEGER:
+            val = int(val)
+        elif v_type == 'None':
+            return val
+        if t_type := t_types.get(cell.column):
+            vals = WorkbookReader.__handle_relation_or_relations(t_type, val)
+            val = RvConstants.ARRAY_LIST_SEPARATOR.join(vals)
         return val
+
+    @staticmethod
+    def __handle_relation_or_relations(t_type: str, value) -> list[str]:
+        with contextlib.suppress(json.JSONDecodeError):
+            actual = json.loads(value.replace(RvConstants.UNPACK_JSON, ''))
+            return actual if isinstance(actual, list) else [actual]
+        vals = value.split(RvConstants.ARRAY_LIST_SEPARATOR)  # assuming v_type is string[]
+        for i, v in enumerate(vals):
+            rid = urllib.parse.quote(v.strip(), safe=':')
+            vals[i] = f'{RvConstants.SRN_NAMESPACE_PREFIX}:' \
+                          f'{Constants.REFERENCE_DATA_GROUP_TYPE}{Constants.SEPARATOR_UNESCAPED}{t_type}:{rid}:'
+        return vals
 
     def is_ok(self) -> bool:
         return self.table is not None and len(self.table) > 0
 
-    @staticmethod
-    def __create_columns_look_up(look_up: dict, row: tuple) -> bool:
+    def __create_columns_look_up(self, look_up: dict, v_types: dict, t_types: dict, row: tuple) -> bool:
         for cell in row:
             if cell.value is not None:
                 value = str(cell.value).strip()
@@ -634,6 +669,13 @@ class WorkbookReader(object):
                     value = WorkbookReader.DEFAULT_PRP[i]
                 look_up[value] = cell.column
                 look_up[cell.column] = value
+                rn = cell.row
+                if rn > 2:
+                    sheet = self.wb.active
+                    if cvl := sheet.cell(rn-2, cell.column).value:
+                        v_types[cell.column] = str(cvl).strip()
+                    if cvl := sheet.cell(rn-1, cell.column).value:
+                        t_types[cell.column] = str(cvl).strip()
         ok = True
         for header in WorkbookReader.DEFAULT_PRP:
             ok = ok and header in look_up
@@ -947,7 +989,7 @@ class ChangesSince(object):
 
     @staticmethod
     def __changes_since() -> Tuple[datetime.date, str, str]:
-        read_mes = ReferenceCatalogs.find_files([Constants.SCHEMA_ROOT, RvConstants.CHANGE_LOGS],
+        read_mes = ReferenceCatalogs.find_files([Constants.REFERENCE_VALUES_REPO, RvConstants.CHANGE_LOGS],
                                                 search_expression=RvConstants.README)
         prev_dt = datetime.date.min
         path = ''
@@ -1020,7 +1062,7 @@ class ChangesSince(object):
             info = f'* [Detailed Change Log]({os.path.basename(self.details_md_path)}) for reference values.'
             content.insert(idx + 1, '')
             content.insert(idx + 1, info)
-            RvConstants.save_md(content, self.md_path)
+            Utility.save_md(content, self.md_path)
 
     def save(self):
         if self.since_date == datetime.date.min:
@@ -1255,8 +1297,21 @@ class ReferenceCatalogs(object):
                         one_catalog[new_one] = added
                 if catalog and one_catalog:
                     changes[catalog] = one_catalog
+                    self.__update_migration_guides(l_path, c_path)
+                Logger.stage_info_pop()
         Utility.save_json(changes, ManifestGenerator.CHANGE_DETAILS_PATH, sort_keys=True)
-        Logger.stage_info_pop()
+
+    @staticmethod
+    def __update_migration_guides(local_path: str, community_path: str):
+        entity = Constants.entity_from_file_path(local_path)
+        old_kind = Constants.kind_from_file_path(community_path)
+        new_kind = Constants.kind_from_file_path(local_path)
+        MigrationGuide(old_kind, new_kind)
+        gt = old_kind.split(':')[2].split(Constants.SEPARATOR_UNESCAPED)[0]
+        en = old_kind.split(':')[2].split(Constants.SEPARATOR_UNESCAPED)[-1]
+        sv = old_kind.split(':')[3]
+        md_path = os.path.join(Constants.SCHEMA_ROOT, *Constants.ER_FOLDER, gt, f'{en}.{sv}.md')
+        MigrationGuide.update_guide(entity, md_path, force=True)
 
     @staticmethod
     def look_up(catalog: str, value: str) -> str:
@@ -1335,6 +1390,7 @@ class ManifestGenerator(object):
                                                RvConstants.MANIFESTS, RvConstants.REF_DATA,
                                                RvConstants.INGESTION + RvConstants.JSON)
         self.n = self.__count_workbooks()
+        ItemsRequiringUpdates.clear_required_update_category(ItemsRequiringUpdates.REFERENCE_VALUES_SPELLING)
         Progress.REF_VALUES = 0  # reset
         Progress.REF_VALUES_RANGE = 0
         self.force = arguments.force
@@ -1364,10 +1420,10 @@ class ManifestGenerator(object):
         self.scanner = GitScanner()
         self.data = self.scanner.data
         self.type_catalog = TypeCatalog()
-        self.change_report = {}
         self.change_report_dict = ChangesSince()
         if not arguments.no_manifests or arguments.r is not None:
             self.process()
+        _, self.__last_modified_sha_dict = GitScanner.make_sha_look_up()
         self.sequence_look_up = self.__create_ingestion_sequence()
         if not arguments.no_integrity_tests:
             IntegrityTest(self.ingestion_seq_path)
@@ -1445,12 +1501,13 @@ class ManifestGenerator(object):
                 d[RvConstants.MANIFEST] = m_file
                 continue
             if d and RvConstants.PATH in d:
-                path = os.path.join(Constants.SCHEMA_ROOT, d[RvConstants.PATH])
-                manifest_date = self.__manifest_last_modified(key)
-                source_date = self.__source_file_date(d)
-                if not self.force and source_date < manifest_date:
+                path = os.path.join(Constants.SCHEMA_ROOT, d[RvConstants.PATH]).replace('/', os.sep)
+                if not self.__must_parse(key, d):
                     RvConstants.prn(f'Skipped {key}, - already up to date.')
-                    self.__handle_item_required(path, self.SKIPPED)
+                    m_path = self.__determine_manifest_path(key)
+                    records = ReferenceCatalogs.load_manifest_records(m_path)
+                    kind = records[0].get(Constants.SYS_KIND, '') if records else ''
+                    self.__handle_item_required(path, self.SKIPPED, kind)
                     continue
                 RvConstants.prn(f'Reading {os.path.basename(d[RvConstants.PATH])}...')
                 reader = WorkbookReader(path,
@@ -1460,7 +1517,7 @@ class ManifestGenerator(object):
                     Logger.stage_info_push(f'Parsing {reader.entity}', True)
                     self.entity = reader.entity
                     RvConstants.CURRENT_ENTITY = reader.entity
-                    RvConstants.SPELL.context = reader.entity
+                    RvConstants.SPELL.context = path.replace('/', os.sep)
                     m_file = self.__determine_manifest_path(os.path.basename(path))
                     self.__create_manifest_records(reader, m_file, d[RvConstants.SHA])
                     print(f'Generated {os.path.basename(m_file)}.')
@@ -1479,6 +1536,15 @@ class ManifestGenerator(object):
 
         self.change_report_dict.save()
         self.__order_manifests()
+
+    def __must_parse(self, key: str, d: dict) -> bool:
+        path = os.path.join(Constants.SCHEMA_ROOT, d[RvConstants.PATH]).replace('/', os.sep)
+        manifest_date = self.__manifest_last_modified(key)
+        source_date = self.__source_file_date(d)
+        stale = source_date > manifest_date
+        issue = path in ItemsRequiringUpdates.get_required_updates(ItemsRequiringUpdates.REFERENCE_VALUE_WORKBOOKS)
+        return self.force or stale or issue
+
 
     @staticmethod
     def __source_file_date(source_info: dict) -> datetime.datetime:
@@ -1515,6 +1581,10 @@ class ManifestGenerator(object):
     def __set_up_manifest_file_path(self, d: dict):
         RvConstants.CURRENT_ENTITY = self.entity
         RvConstants.SPELL.context = self.entity
+        for folder in d.values():
+            if ctx := folder.get(RvConstants.PATH):
+                RvConstants.SPELL.context = os.path.join(Constants.SCHEMA_ROOT, ctx.replace('/', os.sep))
+                break
         fn = f'{self.entity}{RvConstants.JSON}'
         versioned_type = self.__kind_fragment_from_file_name(fn)
         full_type = (
@@ -1564,6 +1634,7 @@ class ManifestGenerator(object):
         records = []
         ids = []
         n = 2
+        kind = None
         for row in reader.table:
             identity = self.__make_id(reader, row, n)
             if identity is not None:
@@ -1580,6 +1651,7 @@ class ManifestGenerator(object):
                         Logger.log_error_or_warning(f'Error: duplicate id: {identity}')
                     else:
                         ids.append(identity)
+                    kind = new_record.get(Constants.SYS_KIND)
         records = self.__swap_placeholders(records)
         if len(records) < previous_count:
             wbn = os.path.basename(file_path).replace(RvConstants.JSON, '')
@@ -1590,8 +1662,11 @@ class ManifestGenerator(object):
         wrote = Utility.save_json({RvConstants.SYS_KIND: RvConstants.MANIFEST_KIND,
                                    RvConstants.REFERENCE_DATA: records},
                                   file_path)
-        if wrote or sha == GitScanner.NO_SHA:
-            self.__handle_item_required(file_path, sha)
+        if wrote or sha == GitScanner.NO_SHA or ManifestGenerator.__has_spelling_issues(reader.path):
+            self.__handle_item_required(reader.path, sha, kind)
+        else:
+            ItemsRequiringUpdates.done_with_required_update(ItemsRequiringUpdates.REFERENCE_VALUE_WORKBOOKS,
+                                                            reader.path)
         Logger.CONTEXT = ''
 
     @staticmethod
@@ -1737,7 +1812,11 @@ class ManifestGenerator(object):
         if errors:
             record_id = data.get(RvConstants.CODE, 'No record Code found')
             record_id = urllib.parse.unquote(record_id)
-            Logger.log_spelling(f"Proposal {RvConstants.SPELL.context} Spelling [{record_id}]: {', '.join(errors)}")
+            fn = os.path.basename(RvConstants.SPELL.context)
+            message = f"Reference Workbook {fn} Spelling [{record_id}]: {', '.join(errors)}"
+            Logger.log_spelling(message)
+            ItemsRequiringUpdates.add_required_update(ItemsRequiringUpdates.REFERENCE_VALUES_SPELLING,
+                                                      RvConstants.SPELL.context)
 
     @staticmethod
     def __extract_array_elements(value: Union[str, int, float]) -> list:
@@ -1831,18 +1910,28 @@ class ManifestGenerator(object):
         return value
 
     @staticmethod
-    def __handle_item_required(file_path: str, sha: str):
+    def __has_spelling_issues(file_path: str) -> bool:
+        file_path = file_path.replace('/', os.sep)
+        return file_path in ItemsRequiringUpdates.get_required_updates(ItemsRequiringUpdates.REFERENCE_VALUES_SPELLING)
+
+    @staticmethod
+    def __handle_item_required(file_path: str, sha: str, kind: Union[str, None] = None):
+        file_path = file_path.replace('/', os.sep)
+        bn = os.path.basename(os.path.splitext(file_path)[0])
+        if kind is not None:
+            base_name = kind.split(Constants.SEPARATOR_UNESCAPED)[-1].replace(':', '.')
+            if base_name != bn:  # this ignores all special files (Cost units CRS catalog helpers,...)
+                return  # example base_name='UnitOfMeasure.1.0.0', bn='UnitOfMeasure.1.0.0.CostUnits' => ignore
+        if ManifestGenerator.__has_spelling_issues(file_path):
+            #  redo this workbook
+            ItemsRequiringUpdates.add_required_update(ItemsRequiringUpdates.REFERENCE_VALUE_WORKBOOKS, file_path)
+            return  # get the reference-value list fixed first
         if sha != GitScanner.NO_SHA:
             ItemsRequiringUpdates.done_with_required_update(ItemsRequiringUpdates.REFERENCE_VALUE_WORKBOOKS, file_path)
-        elif sha == ManifestGenerator.SKIPPED:
-            return
-        bn = os.path.basename(os.path.splitext(file_path)[0])
-        path = os.path.join(Constants.SCHEMA_ROOT, *Constants.EXAMPLES_FOLDER,
-                            Constants.REFERENCE_DATA_GROUP_TYPE, f'{bn}{Constants.JSON_EXTENSION}')
-        ItemsRequiringUpdates.add_required_update(ItemsRequiringUpdates.GENERATED_EXAMPLES, path)
-        path = os.path.join(Constants.SCHEMA_ROOT, *Constants.ER_FOLDER,
-                            Constants.REFERENCE_DATA_GROUP_TYPE, f'{bn}.md')
-        ItemsRequiringUpdates.add_required_update(ItemsRequiringUpdates.DOCUMENTATION_MDS, path)
+            return  # assume still done
+        path = os.path.join(Constants.SCHEMA_ROOT, *Constants.GENERATED_FOLDER, Constants.REFERENCE_DATA_GROUP_TYPE,
+                            os.path.basename(file_path))
+        ItemsRequiringUpdates.schema_changed(path)  # same as schema changed: update examples and documentation
 
     def report(self):
         Logger.stage_info_push('Creating Manifest Report')
@@ -1887,7 +1976,13 @@ class ManifestGenerator(object):
                 else:
                     mf_link = 'Empty workbook, no manifest file.'
                 n_records = d.get(RvConstants.NO_OF_RECORDS, 'None')
-                last_committed = d.get(RvConstants.DATE, '-').replace('+00:00', '').replace('-', '&#8209;')
+                file_name = d.get('manifest', '-')
+                if file_name in self.__last_modified_sha_dict:
+                    lup, _ = self.__last_modified_sha_dict[file_name]
+                    lup = lup.astimezone(pytz.utc).isoformat()
+                else:
+                    lup = d.get(RvConstants.DATE, '-')
+                last_committed = lup.replace('+00:00', '').replace('-', '&#8209;')
                 versioned_type = f'{strike}{versioned_type}{strike}' if deprecated else versioned_type
                 gov_model = f'{strike}{gov_model} (DEPRECATED){strike}' if deprecated else gov_model
                 folder = f'{strike}{folder}{strike}' if deprecated else folder
@@ -2127,8 +2222,12 @@ class ManifestGenerator(object):
             kind = self.scanner.json_manifests.file_name_to_kind(key)
             for fn in self.scanner.json_manifests.manifests_per_kind(kind):
                 # if fn := self.scanner.json_manifests.all.get(key):
-                last_commit_date = self.__get_last_commit_from_manifest(fn)
-                lcd = last_commit_date if last_commit_date > lcd else lcd
+                full_path = os.path.join(Constants.SCHEMA_ROOT, fn)
+                if full_path in self.__last_modified_sha_dict:
+                    last_commit_date, _ = self.__last_modified_sha_dict[full_path]
+                else:
+                    last_commit_date = self.__get_last_commit_from_manifest(fn)
+                lcd = max(last_commit_date, lcd)
                 result.append({RvConstants.SYS_KIND: kind, 'Key': key, 'FileName': fn,
                                'LastCommitDate': last_commit_date.isoformat()})
                 key_fn = os.path.basename(os.path.splitext(fn)[0])
@@ -2237,7 +2336,7 @@ class GitScanner(object):
         self.to_be_committed = []
         self.data = {}
         self.repo = Repo(Constants.SCHEMA_ROOT)
-        self.commit_lut = self.__make_sha_look_up()
+        self.commit_lut, self.last_modified = self.make_sha_look_up()
         Logger.stage_info_push('Scanning commit state')
         self.last_commit_sha = self.repo.git.rev_parse(self.repo.head.object.hexsha, short=8)
         self.untracked_or_uncommitted = False
@@ -2304,9 +2403,10 @@ class GitScanner(object):
         Logger.stage_info_pop()
 
     @staticmethod
-    def __make_sha_look_up() -> dict:
+    def make_sha_look_up() -> Tuple[dict, dict]:
         Logger.stage_info_push('Scanning manifests for SHA')
         commit_dict = {}
+        last_modified = {}
         for file in ReferenceCatalogs.find_files([Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES,
                                                   RvConstants.MANIFESTS, RvConstants.REF_DATA]):
             if records := ReferenceCatalogs.load_manifest_records(file):
@@ -2321,9 +2421,12 @@ class GitScanner(object):
                         if sha not in commit_dict:
                             commit_dict[sha] = dt
                         elif str(dt) != str(commit_dict[sha]):
-                            commit_dict[sha] = dt if dt < commit_dict[sha] else commit_dict[sha]
+                            commit_dict[sha] = min(dt, commit_dict[sha])
+                        last_update, dummy = last_modified.get(file, (RvConstants.OSDU_R3_DATE, GitScanner.NO_SHA))
+                        if dt > last_update:
+                            last_modified[file] = (dt, sha)
         Logger.stage_info_pop()
-        return commit_dict
+        return commit_dict, last_modified
 
     @staticmethod
     def __convert_dates(in_dict: dict, to_file=True) -> dict:

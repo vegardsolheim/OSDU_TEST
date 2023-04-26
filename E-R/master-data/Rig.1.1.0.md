@@ -13,8 +13,9 @@ Definition of a drilling rig.
 * Link to &rarr; Proposal workbook [Rig.1.1.0.xlsx](../../Proposals/master-data/Rig.1.1.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema Rig.1.1.0.json](../../Authoring/master-data/Rig.1.1.0.json)
 * Link to &rarr; [Generated Schema Rig.1.1.0.json](../../Generated/master-data/Rig.1.1.0.json)
-* Link to &rarr; [Community Schema Registration Resource Rig.1.1.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//master-data/Rig.1.1.0.json)
+* Link to &rarr; [Community Schema Registration Resource Rig.1.1.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/master-data/Rig.1.1.0.json)
 * Link to &rarr; [Example Record Rig.1.1.0.json](../../Examples/master-data/Rig.1.1.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to worked examples in context &rarr; [Topic: Vertical References Usage](../../Examples/WorkedExamples/VerticalReferenceUsage/README.md)
 * Link to worked examples in context &rarr; [Topic: Well Planning Worked Examples](../../Examples/WorkedExamples/WellPlanning/README.md)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -204,19 +205,26 @@ Definition of a drilling rig.
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractFacilityVerticalMeasurement.1.0.0](../abstract/AbstractFacilityVerticalMeasurement.1.0.0.md) | VerticalReferenceEntityID | one |  |
 | Referred to by | [AbstractProjectActivity.1.1.0](../abstract/AbstractProjectActivity.1.1.0.md) | ParentProjectID | one | Untyped relationship |
+| Referred to by | [AbstractProjectActivity.1.2.0](../abstract/AbstractProjectActivity.1.2.0.md) | ParentProjectID | one | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.1.0](../abstract/AbstractWPCActivity.1.1.0.md) | ParentProjectID | one | Untyped relationship |
+| Referred to by | [AbstractWPCActivity.1.2.0](../abstract/AbstractWPCActivity.1.2.0.md) | ParentProjectID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.0.0](../work-product-component/DataQuality.1.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.1.0](../work-product-component/DataQuality.1.1.0.md) | EvaluatedRecordID | one | Untyped relationship |
+| Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
+| Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [RigUtilization.1.0.0](RigUtilization.1.0.0.md) | RigID | one |  |
 | Referred to by | [Well.1.1.0](Well.1.1.0.md) | RigID | one |  |
 | Referred to by | [Well.1.2.0](Well.1.2.0.md) | RigID | one |  |
+| Referred to by | [WellActivity.1.1.0](WellActivity.1.1.0.md) | RigAssignments[].RigID | many (as array) |  |
 | Referred to by | [WellActivityProgram.1.0.0](WellActivityProgram.1.0.0.md) | RigID | one |  |
 | Referred to by | [Wellbore.1.1.0](Wellbore.1.1.0.md) | RigID | one |  |
 | Referred to by | [Wellbore.1.1.1](Wellbore.1.1.1.md) | RigID | one |  |
 | Referred to by | [Wellbore.1.2.0](Wellbore.1.2.0.md) | RigID | one |  |
+| Referred to by | [Wellbore.1.3.0](Wellbore.1.3.0.md) | RigID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

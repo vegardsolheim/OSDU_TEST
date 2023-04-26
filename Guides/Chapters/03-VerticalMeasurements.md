@@ -22,7 +22,7 @@ and `DefaultVerticalMeasurementID`.
 <details>
 <summary markdown="span">master-data--Wellbore Schema Fragment with <code>VerticalMeasurements[]</code> </summary>
 
-The full documentation and access to schemas see [Wellbore](../../E-R/master-data/Wellbore.1.1.0.md).
+The full documentation and access to schemas see [Wellbore](../../E-R/master-data/Wellbore.1.3.0.md).
 
 ```json
 {
@@ -344,6 +344,8 @@ reduce the risk of duplicate `VerticalMeasurementID` keys.):
    via `VerticalReferenceEntityID`, here the wellbore itself.
 4. **KB-Reentry**, an elevation, 378.5 ft above the Mean Sea Level (MSL) represented as VerticalCRS::5714.
 
+As default, the KB-Original is identified.
+
 This scenario translates into the following record fragment:
 
 <details>
@@ -352,7 +354,7 @@ This scenario translates into the following record fragment:
 More complete examples are provided in context
 of [wellbore trajectory computation](../../Examples/WorkedExamples/WellboreTrajectory/README.md).
 
-<OsduImportJSON>[Excerpt of a Wellbore record replicating the figure above](../../Examples/WorkedExamples/_Guide/WellboreVerticalMeasurementFragment.json#only.data.VerticalMeasurements[])</OsduImportJSON>
+<OsduImportJSON>[Excerpt of a Wellbore record replicating the figure above](../../Examples/WorkedExamples/_Guide/WellboreVerticalMeasurementFragment.json#only.data.VerticalMeasurements[]|DefaultVerticalMeasurementID)</OsduImportJSON>
 
 ```json
 {
@@ -393,7 +395,8 @@ of [wellbore trajectory computation](../../Examples/WorkedExamples/WellboreTraje
         "VerticalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5714:",
         "EffectiveDateTime": "2019-11-16"
       }
-    ]
+    ],
+    "DefaultVerticalMeasurementID": "KB-Original"
   }
 }
 ```
@@ -424,7 +427,7 @@ be [found here](../../Examples/WorkedExamples/WellboreMarkerSet/README.md).
 }
 ```
 
-In this case the consumer of the WellboreMarkerSet has to look up the definition of the parent Wellbore's 
+In this case the consumer of the WellboreMarkerSet has to look up the definition of the parent Wellbore's
 `data.VerticalMeasurements[]`.
 
 </details>
@@ -473,7 +476,7 @@ Data with incomplete or absent vertical references are unreliable and cannot be 
 
 > * When using chained `VerticalMeasurements` as vertical references, make sure that they **_always_** end in an absolute
   reference, i.e., a populated  `VerticalCRSID`, acting as Vertical Reference Surface (VRS).
->   * If values are absent the following defaults are to be assumed: 
+>   * If values are absent the following defaults are to be assumed:
 >     * absent `VerticalCRSID` and `VerticalReferenceID` (unchained, unreferenced VerticalMeasurement) — assume Mean Sea
 Level `"partition-id:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5714:"`.
 >     * absent numeric value in VerticalMeasurement — assume `0.0` (no relative offset).
@@ -486,9 +489,9 @@ Level `"partition-id:reference-data--CoordinateReferenceSystem:Vertical:EPSG::57
     element must be found in the same record.
 > * **Fallback** procedures in case `VerticalMeasurements` / `VerticalMeasurement` are not populated (indicating data quality issues):
 >   * Absent or empty `data.VerticalMeasurement` in work-product-components like WellLog, WellboreTrajectory:
->     * navigate to the parent **Wellbore** via `WellboreID` and use `data.DefaultVerticalMeasurementID` to identify the `data.VerticalMeasurements[]` member where `VerticalMeasurementID` is equal to `data.DefaultVerticalMeasurementID`, 
->     * else, navigate to the parent **Well** via data.WellID and use the Well's 
->       * `data.DefaultVerticalMeasurementID` to identify the data.VerticalMeasurements[] member where `VerticalMeasurementID` is equal to `data.DefaultVerticalMeasurementID`, 
+>     * navigate to the parent **Wellbore** via `WellboreID` and use `data.DefaultVerticalMeasurementID` to identify the `data.VerticalMeasurements[]` member where `VerticalMeasurementID` is equal to `data.DefaultVerticalMeasurementID`,
+>     * else, navigate to the parent **Well** via data.WellID and use the Well's
+>       * `data.DefaultVerticalMeasurementID` to identify the data.VerticalMeasurements[] member where `VerticalMeasurementID` is equal to `data.DefaultVerticalMeasurementID`,
 >       * else, assume offset `0.0` from `MSL`, which is unlikely to be correct.
 > * It is good practice indicating the WellboreTrajectory, which is used for MD &rarr; TVD conversions in
   the `data.VerticalMeasurements[].WellboreTVDTrajectoryID` or `data.VerticalMeasurement.WellboreTVDTrajectoryID` for

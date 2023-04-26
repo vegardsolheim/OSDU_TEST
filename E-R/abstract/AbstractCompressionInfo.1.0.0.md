@@ -11,7 +11,7 @@ A schema fragment containing information about the compression applied. This is 
 * Link to &rarr; Proposal workbook [AbstractCompressionInfo.1.0.0.xlsx](../../Proposals/abstract/AbstractCompressionInfo.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractCompressionInfo.1.0.0.json](../../Authoring/abstract/AbstractCompressionInfo.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractCompressionInfo.1.0.0.json](../../Generated/abstract/AbstractCompressionInfo.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource AbstractCompressionInfo.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//abstract/AbstractCompressionInfo.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource AbstractCompressionInfo.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/abstract/AbstractCompressionInfo.1.0.0.json)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

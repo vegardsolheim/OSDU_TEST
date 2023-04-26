@@ -10,9 +10,10 @@ A representation of some or all of an original product adapted to a purpose.
 * Schema status: PUBLISHED
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
+* Reference value workbook [ArtefactRole.1.0.0.xlsx](../../ReferenceValues/Published/ArtefactRole.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema ArtefactRole.1.0.0.json](../../Authoring/reference-data/ArtefactRole.1.0.0.json)
 * Link to &rarr; [Generated Schema ArtefactRole.1.0.0.json](../../Generated/reference-data/ArtefactRole.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource ArtefactRole.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//reference-data/ArtefactRole.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource ArtefactRole.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/ArtefactRole.1.0.0.json)
 * Link to &rarr; [Example Record ArtefactRole.1.0.0.json](../../Examples/reference-data/ArtefactRole.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -122,25 +123,26 @@ A representation of some or all of an original product adapted to a purpose.
 * Governance: LOCAL
 * The table below shows all 16 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [ArtefactRole](../../ReferenceValues/Manifests/reference-data/LOCAL/ArtefactRole.1.0.0.json).
+* Link to the reference value workbook for &rarr; [ArtefactRole.1.0.0.xlsx](../../ReferenceValues/Published/ArtefactRole.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--ArtefactRole:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|NameAlias|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |AdaptedContent|AdaptedContent|Adapted Content|-|Original content modified for a new purpose.|PPDM Members|Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|-|
-|AlternateFormat|AlternateFormat|Alternate Format|-|A full representation of the original content|OSDU Data Definitions subcommittee|Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA b5174bd3.|2022-03-11T16:54:04+01:00|-|
+|AlternateFormat|AlternateFormat|Alternate Format|-|A full representation of the original content|OSDU|Workbook ReferenceValues/Published/ArtefactRole.1.0.0.xlsx; commit SHA 788bdcfd.|2023-02-09T15:51:32+00:00|-|
 |ContentMetadata|ContentMetadata|Content Metadata|-|Information about the content, e.g. format, date, storage location.|PPDM Members|Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|-|
-|ContentOverview|ContentOverview|Content Overview|-|Used for preview of a map, core photograph, satellite image, etc.|OSDU Data Definitions subcommittee|Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA b5174bd3.|2022-03-11T16:54:04+01:00|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Thumbnail",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:IndustryName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|
+|ContentOverview|ContentOverview|Content Overview|-|Used for preview of a map, core photograph, satellite image, etc.|OSDU|Workbook ReferenceValues/Published/ArtefactRole.1.0.0.xlsx; commit SHA 788bdcfd.|2023-02-09T15:51:32+00:00|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Thumbnail",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:IndustryName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|
 |ContentSummary|ContentSummary|Content Summary|-|Original content reduced to its essentials.|PPDM Members|Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|-|
-|ConvertedContent|ConvertedContent|Converted Content|-|A different presentation of the original content, e.g. OVDS or OpenZGY for SEG Y data|OSDU Data Definitions subcommittee|Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|-|
-|DigitizedContent|DigitizedContent|Digitized Content|-|Original analog record converted to a digital record, e.g. well log|OSDU Data Definitions subcommittee|Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|-|
-|EmbeddedCaption|EmbeddedCaption|Embedded Caption|-|A description added to a document to explain some content, e.g. chart or photograph.|OSDU Data Definitions subcommittee|Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|-|
-|EmbeddedImage|EmbeddedImage|Embedded Image|-|Image from another source placed in a document|OSDU Data Definitions subcommittee|Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|-|
-|EmbeddedText|EmbeddedText|Embedded Text|-|Text content from another source placed in a document|OSDU Data Definitions subcommittee|Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|-|
+|ConvertedContent|ConvertedContent|Converted Content|-|A different presentation of the original content, e.g. OVDS or OpenZGY for SEG Y data|OSDU|Workbook ReferenceValues/Published/ArtefactRole.1.0.0.xlsx; commit SHA 788bdcfd.|2023-02-09T15:51:32+00:00|-|
+|DigitizedContent|DigitizedContent|Digitized Content|-|Original analog record converted to a digital record, e.g. well log|OSDU|Workbook ReferenceValues/Published/ArtefactRole.1.0.0.xlsx; commit SHA 788bdcfd.|2023-02-09T15:51:32+00:00|-|
+|EmbeddedCaption|EmbeddedCaption|Embedded Caption|-|A description added to a document to explain some content, e.g. chart or photograph.|OSDU|Workbook ReferenceValues/Published/ArtefactRole.1.0.0.xlsx; commit SHA 788bdcfd.|2023-02-09T15:51:32+00:00|-|
+|EmbeddedImage|EmbeddedImage|Embedded Image|-|Image from another source placed in a document|OSDU|Workbook ReferenceValues/Published/ArtefactRole.1.0.0.xlsx; commit SHA 788bdcfd.|2023-02-09T15:51:32+00:00|-|
+|EmbeddedText|EmbeddedText|Embedded Text|-|Text content from another source placed in a document|OSDU|Workbook ReferenceValues/Published/ArtefactRole.1.0.0.xlsx; commit SHA 788bdcfd.|2023-02-09T15:51:32+00:00|-|
 |ExtractedContent|ExtractedContent|Extracted Content|-|A portion of the original content, e.g. trace header from a large SEG Y file|PPDM Members|Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|-|
-|FullIndex|FullIndex|Full Index|-|Index created for or extracted from a document|OSDU Data Definitions subcommittee|Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|-|
-|ProjectedImage|ProjectedImage|Projected Image|-|Original image displayed in a different projection.|OSDU Data Definitions subcommittee|Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|-|
-|ProjectedMap|ProjectedMap|Projected Map|-|Original map content displayed in a different projection.|OSDU Data Definitions subcommittee|Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|-|
-|ScaledImage|ScaledImage|Scaled Image|-|Original image displayed at a different scale.|OSDU Data Definitions subcommittee|Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|-|
-|ScaledMap|ScaledMap|Scaled Map|-|Original map content displayed at a different scale.|OSDU Data Definitions subcommittee|Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|-|
+|FullIndex|FullIndex|Full Index|-|Index created for or extracted from a document|OSDU|Workbook ReferenceValues/Published/ArtefactRole.1.0.0.xlsx; commit SHA 788bdcfd.|2023-02-09T15:51:32+00:00|-|
+|ProjectedImage|ProjectedImage|Projected Image|-|Original image displayed in a different projection.|OSDU|Workbook ReferenceValues/Published/ArtefactRole.1.0.0.xlsx; commit SHA 788bdcfd.|2023-02-09T15:51:32+00:00|-|
+|ProjectedMap|ProjectedMap|Projected Map|-|Original map content displayed in a different projection.|OSDU|Workbook ReferenceValues/Published/ArtefactRole.1.0.0.xlsx; commit SHA 788bdcfd.|2023-02-09T15:51:32+00:00|-|
+|ScaledImage|ScaledImage|Scaled Image|-|Original image displayed at a different scale.|OSDU|Workbook ReferenceValues/Published/ArtefactRole.1.0.0.xlsx; commit SHA 788bdcfd.|2023-02-09T15:51:32+00:00|-|
+|ScaledMap|ScaledMap|Scaled Map|-|Original map content displayed at a different scale.|OSDU|Workbook ReferenceValues/Published/ArtefactRole.1.0.0.xlsx; commit SHA 788bdcfd.|2023-02-09T15:51:32+00:00|-|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -152,12 +154,16 @@ A representation of some or all of an original product adapted to a purpose.
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
 | Referred to by | [AbstractWPCGroupType.1.0.0](../abstract/AbstractWPCGroupType.1.0.0.md) | Artefacts[].RoleID | many (as array) |  |
+| Referred to by | [AbstractWPCGroupType.1.1.0](../abstract/AbstractWPCGroupType.1.1.0.md) | Artefacts[].RoleID | many (as array) |  |
+| Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
 | Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
+| Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericWorkProductComponent.1.0.0](../manifest/GenericWorkProductComponent.1.0.0.md) | Artefacts[].RoleID | many (as array) |  |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

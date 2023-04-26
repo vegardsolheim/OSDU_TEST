@@ -8,10 +8,11 @@
 The purpose of this schema is best understood in the context of a columnar dataset: the AbstractReferencePropertyType describes a column in a columnar dataset by declaring its value type (number, string), a UnitQuantity if the value type is a number, a kind if the string value is actually a relationship to a e.g. reference-data type.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractReferencePropertyType:1.1.0`
 * Schema status: PUBLISHED
+* **Migration Guide (M7)** [`osdu:wks:AbstractReferencePropertyType:1.0.0` &rarr; `osdu:wks:AbstractReferencePropertyType:1.1.0`](../../Guides/MigrationGuides/M07/AbstractReferencePropertyType.1.0.0.md)
 * Link to &rarr; Proposal workbook [AbstractReferencePropertyType.1.1.0.xlsx](../../Proposals/abstract/AbstractReferencePropertyType.1.1.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractReferencePropertyType.1.1.0.json](../../Authoring/abstract/AbstractReferencePropertyType.1.1.0.json)
 * Link to &rarr; [Generated Schema AbstractReferencePropertyType.1.1.0.json](../../Generated/abstract/AbstractReferencePropertyType.1.1.0.json)
-* Link to &rarr; [Community Schema Registration Resource AbstractReferencePropertyType.1.1.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//abstract/AbstractReferencePropertyType.1.1.0.json)
+* Link to &rarr; [Community Schema Registration Resource AbstractReferencePropertyType.1.1.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/abstract/AbstractReferencePropertyType.1.1.0.json)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
@@ -71,9 +72,12 @@ The purpose of this schema is best understood in the context of a columnar datas
 | Included by | [AbstractColumnBasedTable.1.0.0](AbstractColumnBasedTable.1.0.0.md) | Columns[] | many (as array) |  |
 | Included by | [ColumnBasedTable.1.0.0](../work-product-component/ColumnBasedTable.1.0.0.md) | KeyColumns[] | many (as array) |  |
 | Included by | [ColumnBasedTable.1.0.0](../work-product-component/ColumnBasedTable.1.0.0.md) | Columns[] | many (as array) |  |
+| Included by | [ColumnBasedTable.1.1.0](../work-product-component/ColumnBasedTable.1.1.0.md) | KeyColumns[] | many (as array) |  |
+| Included by | [ColumnBasedTable.1.1.0](../work-product-component/ColumnBasedTable.1.1.0.md) | Columns[] | many (as array) |  |
 | Included by | [ColumnBasedTableType.1.0.0](../reference-data/ColumnBasedTableType.1.0.0.md) | KeyColumns[] | many (as array) |  |
 | Included by | [ColumnBasedTableType.1.0.0](../reference-data/ColumnBasedTableType.1.0.0.md) | Columns[] | many (as array) |  |
 | Included by | [GenericProperty.1.0.0](../work-product-component/GenericProperty.1.0.0.md) | allOf | one |  |
+| Included by | [GenericProperty.1.1.0](../work-product-component/GenericProperty.1.1.0.md) | allOf | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

@@ -27,8 +27,15 @@
   * [2.2 Reference Data](Chapters/02-GroupType.md#22-reference-data)
   * [2.3 Dataset](Chapters/02-GroupType.md#23-dataset)
   * [2.4 Work Product Component](Chapters/02-GroupType.md#24-work-product-component)
+    * [2.4.1 Content](Chapters/02-GroupType.md#241-content)
+    * [2.4.2 Content Transformations](Chapters/02-GroupType.md#242-content-transformations)
   * [2.5 Work Product](Chapters/02-GroupType.md#25-work-product)
-  * [2.6 Example](Chapters/02-GroupType.md#26-example)
+  * [2.6 Other Group Types](Chapters/02-GroupType.md#26-other-group-types)
+    * [2.6.1 Abstract](Chapters/02-GroupType.md#261-abstract)
+    * [2.6.2 Manifest](Chapters/02-GroupType.md#262-manifest)
+    * [2.6.3 DataCollection](Chapters/02-GroupType.md#263-datacollection)
+    * [2.6.4 Content](Chapters/02-GroupType.md#264-content)
+  * [2.7 Example](Chapters/02-GroupType.md#27-example)
 * [3 Vertical Measurements](Chapters/03-VerticalMeasurements.md#3-vertical-measurements)
   * [3.1 Vertical Measurement Schema](Chapters/03-VerticalMeasurements.md#31-vertical-measurement-schema)
   * [3.2 Vertical Measurement Design](Chapters/03-VerticalMeasurements.md#32-vertical-measurement-design)
@@ -125,6 +132,9 @@
     * [9.6.2 Processing Footprint](Chapters/09-SeismicProjectsAndRelatedData.md#962-processing-footprint)
     * [9.6.3 2D Differences](Chapters/09-SeismicProjectsAndRelatedData.md#963-2d-differences)
   * [9.7 SeismicTraceData Content](Chapters/09-SeismicProjectsAndRelatedData.md#97-seismictracedata-content)
+    * [9.7.1 Original Content](Chapters/09-SeismicProjectsAndRelatedData.md#971-original-content)
+      * [9.7.1.1 Textual Header Recommendation](Chapters/09-SeismicProjectsAndRelatedData.md#9711-textual-header-recommendation)
+    * [9.7.2 Optimized Content](Chapters/09-SeismicProjectsAndRelatedData.md#972-optimized-content)
   * [9.8 Seismic Interpretation Representations](Chapters/09-SeismicProjectsAndRelatedData.md#98-seismic-interpretation-representations)
   * [9.9 4D/Timelapse](Chapters/09-SeismicProjectsAndRelatedData.md#99-4dtimelapse)
 * [10 Well Domain](Chapters/10-WellBasics.md#10-well-domain)
@@ -133,8 +143,11 @@
   * [12.1 Rock Samples](Chapters/12-RockAndFluidSampleAnalysis.md#121-rock-samples)
     * [12.1.1 Coring, Rock Samples and Analyses](Chapters/12-RockAndFluidSampleAnalysis.md#1211-coring-rock-samples-and-analyses)
     * [12.1.2 RockSampleAnalysis](Chapters/12-RockAndFluidSampleAnalysis.md#1212-rocksampleanalysis)
-    * [12.1.3 Worked Examples](Chapters/12-RockAndFluidSampleAnalysis.md#1213-worked-examples)
-* [13 Earth Modelling](Chapters/13-EarthModelling.md#13-earth-modelling)
+    * [12.1.3 RockImage](Chapters/12-RockAndFluidSampleAnalysis.md#1213-rockimage)
+    * [12.1.4 Worked Examples](Chapters/12-RockAndFluidSampleAnalysis.md#1214-worked-examples)
+* [13 Earth Modelling (Static Subsurface Model Data, Geomodelling)](Chapters/13-EarthModelling.md#13-earth-modelling-static-subsurface-model-data-geomodelling)
+  * [13.1 The RESQML conceptual data model](Chapters/13-EarthModelling.md#131-the-resqml-conceptual-data-model)
+  * [13.2 OSDU type mapping](Chapters/13-EarthModelling.md#132-osdu-type-mapping)
 * [Appendix A References](Chapters/90-References.md#appendix-a-references)
   * [Appendix A.1 External Document References](Chapters/90-References.md#appendix-a1-external-document-references)
   * [Appendix A.2 OSDU System Services](Chapters/90-References.md#appendix-a2-osdu-system-services)
@@ -207,7 +220,8 @@
     * [Appendix D.3.3 `x-osdu-indexing` - Indexing Hints](Chapters/93-OSDU-Schemas.md#appendix-d33-x-osdu-indexing-indexing-hints)
     * [Appendix D.3.4 `x-osdu-side-car-type-to` Side-Car Relationship](Chapters/93-OSDU-Schemas.md#appendix-d34-x-osdu-side-car-type-to-side-car-relationship)
     * [Appendix D.3.5 `x-osdu-schema-source` Source](Chapters/93-OSDU-Schemas.md#appendix-d35-x-osdu-schema-source-source)
-    * [Appendix D.3.6 Other Decorators](Chapters/93-OSDU-Schemas.md#appendix-d36-other-decorators)
+    * [Appendix D.3.6 Reference Value Governance Definition](Chapters/93-OSDU-Schemas.md#appendix-d36-reference-value-governance-definition)
+    * [Appendix D.3.7 Other Decorators](Chapters/93-OSDU-Schemas.md#appendix-d37-other-decorators)
   * [Appendix D.4 Schema Upgrade](Chapters/93-OSDU-Schemas.md#appendix-d4-schema-upgrade)
     * [Appendix D.4.1 Schema Upgrade](Chapters/93-OSDU-Schemas.md#appendix-d41-schema-upgrade)
     * [Appendix D.4.2 Reference Value Upgrade](Chapters/93-OSDU-Schemas.md#appendix-d42-reference-value-upgrade)
@@ -215,5 +229,5 @@
 # Appendix
 
 * [Migration Guides](./MigrationGuides/README.md) <br>
-  The migration guides describe the recommended procedures to upgrade existing records to newer 
+  The migration guides describe the recommended procedures to upgrade existing records to newer
   schema versions. They are ordered by milestone.

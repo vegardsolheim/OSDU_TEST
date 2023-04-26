@@ -10,10 +10,12 @@ A reference value type for Sidewall Cores.
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
+* **Superseded by** &rarr; [`osdu:wks:reference-data--SidewallCoreType:1.0.1`](SidewallCoreType.1.0.1.md)
+* **Migration Guide (M17)** [`osdu:wks:reference-data--SidewallCoreType:1.0.0` &rarr; `osdu:wks:reference-data--SidewallCoreType:1.0.1`](../../Guides/MigrationGuides/M17/SidewallCoreType.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-SidewallCoreType.1.0.0.xlsx](../../Proposals/reference-data/schema-SidewallCoreType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema SidewallCoreType.1.0.0.json](../../Authoring/reference-data/SidewallCoreType.1.0.0.json)
 * Link to &rarr; [Generated Schema SidewallCoreType.1.0.0.json](../../Generated/reference-data/SidewallCoreType.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource SidewallCoreType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//reference-data/SidewallCoreType.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource SidewallCoreType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/SidewallCoreType.1.0.0.json)
 * Link to &rarr; [Example Record SidewallCoreType.1.0.0.json](../../Examples/reference-data/SidewallCoreType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -126,17 +128,22 @@ A reference value type for Sidewall Cores.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for SidewallCoreType.1.0.0
+# Reference Values for SidewallCoreType.1.0.1
 
+* **Note:** The example records refer to a newer schema version SidewallCoreType.1.0.1.
 * Status: Published
 * Governance: FIXED
-* The table below shows all 2 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [SidewallCoreType](../../ReferenceValues/Manifests/reference-data/FIXED/SidewallCoreType.1.0.0.json).
+* The table below shows all 5 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [SidewallCoreType](../../ReferenceValues/Manifests/reference-data/FIXED/SidewallCoreType.1.0.1.json).
+* Link to the reference value workbook for &rarr; [SidewallCoreType.1.0.1.xlsx](../../ReferenceValues/Published/SidewallCoreType.1.0.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--SidewallCoreType:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|PercussionSidewallCore|PercussionSidewallCore|Percussion Sidewall Core|-|Cylindrical sidewall core acquired using a wireline logging tool.  Cores are explosively cut and thus generally more damaged.  Cores are typically up to 4.5cm long and 2.5cm wide.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"PSWC"<br>&nbsp;&nbsp;}<br>]|OSDU Petrophysics|OSDU reference-values repository|OSDU M12 0.15|Workbook Published/SidewallCoreType.1.0.0.xlsx; commit SHA c5c4b73e.|2022-05-19T15:16:22+02:00|
-|RotarySidewallCore|RotarySidewallCore|Rotary Sidewall Core|-|Cylindrical sidewall core acquired using a wireline logging tool.  Cores are mechanically extracted and thus generally less damaged.  Cores are typically up to 5cm long and 2.5cm wide.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Mechanical&nbsp;Sidewall&nbsp;Core"<br>&nbsp;&nbsp;},<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"RSWC"<br>&nbsp;&nbsp;},<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"MSCT"<br>&nbsp;&nbsp;}<br>]|OSDU Petrophysics|OSDU reference-values repository|OSDU M12 0.15|Workbook Published/SidewallCoreType.1.0.0.xlsx; commit SHA c5c4b73e.|2022-05-19T15:16:22+02:00|
+|`id` with prefix `namespace:reference-data--SidewallCoreType:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|Source|CommitDate|InactiveIndicator|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|PercussionSidewallCore|~~PercussionSidewallCore~~|~~Percussion sidewall core~~|~~-~~|~~DEPRECATED: Please use Code=&quot;Percussion&quot; with Name=&quot;Percussion&quot; instead. Cylindrical sidewall core acquired using a wireline logging tool.  Cores are explosively cut and thus generally more damaged.  Cores are typically up to 4.5cm long and 2.5cm wide.~~|~~[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"PSWC",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:Abbreviation:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]~~|~~OSDU~~|~~Workbook ReferenceValues/Published/SidewallCoreType.1.0.1.xlsx; commit SHA 0f29e223.~~|~~2023-02-03T13:18:21+00:00~~|~~True~~|
+|Percussion|Percussion|Percussion|-|A hollow, retrievable, cylindrical bullet is shot into the borehole wall and retrieved with the rock sample inside.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"PSWC",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:Abbreviation:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook ReferenceValues/Published/SidewallCoreType.1.0.1.xlsx; commit SHA e848ddbb.|2023-02-01T18:02:27+00:00|-|
+|Pressurized|Pressurized|Pressurized|-|A rotary sidewall core brought to surface at reservoir pressure.|-|PPDM Members|Workbook ReferenceValues/Published/SidewallCoreType.1.0.1.xlsx; commit SHA e848ddbb.|2023-02-01T18:02:27+00:00|-|
+|RotarySidewallCore|~~RotarySidewallCore~~|~~Rotary sidewall core~~|~~-~~|~~DEPRECATED: Please use Code=&quot;Rotary&quot; with Name=&quot;Rotary&quot; instead. Cylindrical sidewall core acquired using a wireline logging tool.  Cores are mechanically extracted and thus generally less damaged.  Cores are typically up to 5cm long and 2.5cm wide.~~|~~-~~|~~OSDU~~|~~Workbook ReferenceValues/Published/SidewallCoreType.1.0.1.xlsx; commit SHA 0f29e223.~~|~~2023-02-03T13:18:21+00:00~~|~~True~~|
+|Rotary|Rotary|Rotary|-|A diamond-tipped drill cuts a plug from the borehole wall. The drill and sample are retracted into the body of the tool.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"RSWC",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:Abbreviation:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook ReferenceValues/Published/SidewallCoreType.1.0.1.xlsx; commit SHA e848ddbb.|2023-02-01T18:02:27+00:00|-|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -148,11 +155,14 @@ A reference value type for Sidewall Cores.
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
 | Referred to by | [Coring.1.0.0](../master-data/Coring.1.0.0.md) | CoreTypeID | one |  |
+| Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
 | Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
+| Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

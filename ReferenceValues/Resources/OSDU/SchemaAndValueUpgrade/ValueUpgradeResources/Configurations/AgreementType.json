@@ -1,0 +1,23 @@
+{
+  "{{NAMESPACE}}:reference-data--AgreementType:AssetSalePurchase:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--AgreementType:AssetSaleAndPurchase:"
+  },
+  "{{NAMESPACE}}:reference-data--AgreementType:CrossconveyedPooling:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--AgreementType:CrossConveyedPooling:"
+  },
+  "{{NAMESPACE}}:reference-data--AgreementType:DataLicence:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--AgreementType:MasterDataLicense:"
+  },
+  "{{NAMESPACE}}:reference-data--AgreementType:InternationalUnitizationUnitOperating:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--AgreementType:InternationalUnitizationAndUnitOperating:"
+  },
+  "{{NAMESPACE}}:reference-data--AgreementType:NonCrossconveyedPoolingAgreement:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--AgreementType:NonCrossConveyedPooling:"
+  },
+  "{{NAMESPACE}}:reference-data--AgreementType:StudyBidGroup:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--AgreementType:StudyAndBidGroup:"
+  },
+  "{{NAMESPACE}}:reference-data--AgreementType:UnitizationUnitOperating:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--AgreementType:UnitizationAndOperating:"
+  }
+}

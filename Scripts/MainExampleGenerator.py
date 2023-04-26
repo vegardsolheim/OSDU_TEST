@@ -113,6 +113,7 @@ class MainExampleGenerator(object):
             if arguments.auto_generate_examples:
                 self.__auto_generate_entities(arguments, entities)
         AllSchemaProperties.report()
+        Logger.report(report_spelling=False)
 
     def __auto_generate_entities(self, arguments, entities):
         Logger.stage_info_push('Auto-generated example')
@@ -126,16 +127,21 @@ class MainExampleGenerator(object):
                 Utility.save_json(schema, p)
             app = AllSchemaProperties(schema)
             generator = ExampleGenerator(schema, entity)
-            example = self.__replace_curly_variables(generator.generate())
+            generator.generate()
             p = entity.replace('Generated', 'Examples')
-            Utility.save_json(example, p)
-            app.scan_record(example, p)
-            validator = ExampleValidator(schema, example)
-            if validator.validate():
-                ItemsRequiringUpdates.done_with_required_update(ItemsRequiringUpdates.GENERATED_EXAMPLES, p)
-            else:
-                msg = MainExampleGenerator.VAL_ERROR.format(entity)
-                Logger.log_error_or_warning(msg)
+            p = os.path.splitext(p)[0]
+            for key, example in generator.example.items():
+                path = f'{p}.{key}{Constants.JSON_EXTENSION}' if key else f'{p}{Constants.JSON_EXTENSION}'
+                example = self.__replace_curly_variables(example)
+                Utility.save_json(example, path)
+                app.scan_record(example, path)
+                validator = ExampleValidator(schema, example)
+                if validator.validate():
+                    ItemsRequiringUpdates.done_with_required_update(ItemsRequiringUpdates.GENERATED_EXAMPLES,
+                                                                    p + Constants.JSON_EXTENSION)
+                else:
+                    msg = MainExampleGenerator.VAL_ERROR.format(entity)
+                    Logger.log_error_or_warning(msg)
             self.__validate_reference_manifests(entity, schema, arguments)
             self.__validate_spatial_catalogs(entity, schema, arguments)
             Progress.increment_examples()

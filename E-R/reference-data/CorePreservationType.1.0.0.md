@@ -10,10 +10,12 @@ The core preservation classification type, such as Wax-sealed, Resin-coated, Cli
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
+* **Superseded by** &rarr; [`osdu:wks:reference-data--CorePreservationType:1.0.1`](CorePreservationType.1.0.1.md)
+* **Migration Guide (M17)** [`osdu:wks:reference-data--CorePreservationType:1.0.0` &rarr; `osdu:wks:reference-data--CorePreservationType:1.0.1`](../../Guides/MigrationGuides/M17/CorePreservationType.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-CorePreservationType.1.0.0.xlsx](../../Proposals/reference-data/schema-CorePreservationType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema CorePreservationType.1.0.0.json](../../Authoring/reference-data/CorePreservationType.1.0.0.json)
 * Link to &rarr; [Generated Schema CorePreservationType.1.0.0.json](../../Generated/reference-data/CorePreservationType.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource CorePreservationType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//reference-data/CorePreservationType.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource CorePreservationType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/CorePreservationType.1.0.0.json)
 * Link to &rarr; [Example Record CorePreservationType.1.0.0.json](../../Examples/reference-data/CorePreservationType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -126,26 +128,36 @@ The core preservation classification type, such as Wax-sealed, Resin-coated, Cli
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for CorePreservationType.1.0.0
+# Reference Values for CorePreservationType.1.0.1
 
+* **Note:** The example records refer to a newer schema version CorePreservationType.1.0.1.
 * Status: Published
 * Governance: OPEN
-* The table below shows all 11 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [CorePreservationType](../../ReferenceValues/Manifests/reference-data/OPEN/CorePreservationType.1.0.0.json).
+* The table below shows all 19 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [CorePreservationType](../../ReferenceValues/Manifests/reference-data/OPEN/CorePreservationType.1.0.1.json).
+* Link to the reference value workbook for &rarr; [CorePreservationType.1.0.1.xlsx](../../ReferenceValues/Published/CorePreservationType.1.0.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--CorePreservationType:`|Code|Name|Alias|Description|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--CorePreservationType:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|Source|CommitDate|InactiveIndicator|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|ClingWrapWaxSealed|ClingWrapWaxSealed|Cling-wrap and Wax-sealed|-|Combination of cling-wrap and wax-sealed. Will be cling-wrapped first such as plastic cling-wrap.|OSDU Petrophysics|OSDU reference-values repository|OSDU M12 0.15|Workbook Published/CorePreservationType.1.0.0.xlsx; commit SHA c5c4b73e.|2022-05-19T15:16:22+02:00|
-|ClingWrap|ClingWrap|Cling-wrap|-|Core wrapped in plastic or cling wrap|OSDU Petrophysics|OSDU reference-values repository|OSDU M12 0.15|Workbook Published/CorePreservationType.1.0.0.xlsx; commit SHA c5c4b73e.|2022-05-19T15:16:22+02:00|
-|Cryogenic|Cryogenic|Cryogenic|-|Core is maintained at a freezing condition typically for saturated fluids.|OSDU Petrophysics|OSDU reference-values repository|OSDU M12 0.15|Workbook Published/CorePreservationType.1.0.0.xlsx; commit SHA c5c4b73e.|2022-05-19T15:16:22+02:00|
-|FoamInjected|FoamInjected|Foam-injected|-|Core injected with foam|OSDU Petrophysics|OSDU reference-values repository|OSDU M12 0.15|Workbook Published/CorePreservationType.1.0.0.xlsx; commit SHA c5c4b73e.|2022-05-19T15:16:22+02:00|
-|FoilWrapWaxSealed|FoilWrapWaxSealed|Foil-wrap and Wax-sealed|-|Combination of foil-wrap and wax-sealed. Will be foil-wrapped first such as aluminum foil.|OSDU Petrophysics|OSDU reference-values repository|OSDU M12 0.15|Workbook Published/CorePreservationType.1.0.0.xlsx; commit SHA c5c4b73e.|2022-05-19T15:16:22+02:00|
-|Gypsum|Gypsum|Gypsum|-|Core injected with Gypsum.|OSDU Petrophysics|OSDU reference-values repository|OSDU M12 0.15|Workbook Published/CorePreservationType.1.0.0.xlsx; commit SHA c5c4b73e.|2022-05-19T15:16:22+02:00|
-|MineralOil|MineralOil|Mineral Oil|-|Preserved in mineral oil typically for shale samples reserved for rock mechanics|OSDU Petrophysics|OSDU reference-values repository|OSDU M12 0.15|Workbook Published/CorePreservationType.1.0.0.xlsx; commit SHA c5c4b73e.|2022-05-19T15:16:22+02:00|
-|ResinCoated|ResinCoated|Resin-coated|-|Core coated in resin|OSDU Petrophysics|OSDU reference-values repository|OSDU M12 0.15|Workbook Published/CorePreservationType.1.0.0.xlsx; commit SHA c5c4b73e.|2022-05-19T15:16:22+02:00|
-|Standard|Standard|Standard|-|Non-preserved, standard core.|OSDU Petrophysics|OSDU reference-values repository|OSDU M12 0.15|Workbook Published/CorePreservationType.1.0.0.xlsx; commit SHA c5c4b73e.|2022-05-19T15:16:22+02:00|
-|TeflonEncapsulation|TeflonEncapsulation|Teflon Encapsulation|-|Sample is wrapped in a teflon sleeve with a screen on one or both ends.|OSDU Petrophysics|OSDU reference-values repository|OSDU M12 0.15|Workbook Published/CorePreservationType.1.0.0.xlsx; commit SHA c5c4b73e.|2022-05-19T15:16:22+02:00|
-|WaxSealed|WaxSealed|Wax-sealed|-|Core sealed in wax, either with or without inner barrel.|OSDU Petrophysics|OSDU reference-values repository|OSDU M12 0.15|Workbook Published/CorePreservationType.1.0.0.xlsx; commit SHA c5c4b73e.|2022-05-19T15:16:22+02:00|
+|ClingWrapAndWaxSeal|ClingWrapAndWaxSeal|Cling wrap and wax seal|-|Combination of cling-wrap and wax-sealed. Will be cling-wrapped first such as plastic cling-wrap.|-|OSDU|Workbook ReferenceValues/Published/CorePreservationType.1.0.1.xlsx; commit SHA 2ead62c2.|2023-02-09T08:31:51+00:00|-|
+|ClingWrapWaxSealed|~~ClingWrapWaxSealed~~|~~Cling-wrap and Wax-sealed~~|~~-~~|~~DEPRECATED: Please use Code=&quot;ClingWrapAndWaxSeal&quot; with Name=&quot;ClingWrapAndWaxSeal&quot; instead. Combination of cling-wrap and wax-sealed. Will be cling-wrapped first such as plastic cling-wrap.~~|~~-~~|~~OSDU~~|~~Workbook ReferenceValues/Published/CorePreservationType.1.0.1.xlsx; commit SHA 2ead62c2.~~|~~2023-02-09T08:31:51+00:00~~|~~True~~|
+|ClingWrap|ClingWrap|Cling-wrap|-|Core wrapped in plastic or cling wrap|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Cling&nbsp;wrap",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:ShortName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook ReferenceValues/Published/CorePreservationType.1.0.1.xlsx; commit SHA 2ead62c2.|2023-02-09T08:31:51+00:00|-|
+|Cryogenic|~~Cryogenic~~|~~Cryogenic~~|~~-~~|~~Core is maintained at a freezing condition typically for saturated fluids.~~|~~-~~|~~OSDU~~|~~Workbook ReferenceValues/Published/CorePreservationType.1.0.1.xlsx; commit SHA 2ead62c2.~~|~~2023-02-09T08:31:51+00:00~~|~~True~~|
+|FiberglassSleeve|FiberglassSleeve|Fiberglass sleeve|-|The core is wrapped in glass-reinforced plastic.|-|PPDM Members|Workbook ReferenceValues/Published/CorePreservationType.1.0.1.xlsx; commit SHA 2ead62c2.|2023-02-09T08:31:51+00:00|-|
+|FoamInjected|~~FoamInjected~~|~~Foam-injected~~|~~-~~|~~DEPRECATED: Please use Code=&quot;FoamInjection&quot; with Name=&quot;FoamInjection&quot; instead. Core injected with foam~~|~~-~~|~~OSDU~~|~~Workbook ReferenceValues/Published/CorePreservationType.1.0.1.xlsx; commit SHA 2ead62c2.~~|~~2023-02-09T08:31:51+00:00~~|~~True~~|
+|FoamInjection|FoamInjection|Foam injection|-|Core injected with foam|-|OSDU|Workbook ReferenceValues/Published/CorePreservationType.1.0.1.xlsx; commit SHA 2ead62c2.|2023-02-09T08:31:51+00:00|-|
+|FoilWrapAndWaxSeal|FoilWrapAndWaxSeal|Foil wrap and wax seal|-|Combination of foil-wrap and wax-sealed. Will be foil-wrapped first such as aluminum foil.|-|OSDU|Workbook ReferenceValues/Published/CorePreservationType.1.0.1.xlsx; commit SHA 2ead62c2.|2023-02-09T08:31:51+00:00|-|
+|FoilWrapWaxSealed|~~FoilWrapWaxSealed~~|~~Foil-wrap and Wax-sealed~~|~~-~~|~~DEPRECATED: Please use Code=&quot;FoilWrapAndWaxSeal&quot; with Name=&quot;FoilWrapAndWaxSeal&quot; instead. Combination of foil-wrap and wax-sealed. Will be foil-wrapped first such as aluminum foil.~~|~~-~~|~~OSDU~~|~~Workbook ReferenceValues/Published/CorePreservationType.1.0.1.xlsx; commit SHA 2ead62c2.~~|~~2023-02-09T08:31:51+00:00~~|~~True~~|
+|Gypsum|Gypsum|Gypsum|-|Core injected with Gypsum.|-|OSDU|Workbook ReferenceValues/Published/CorePreservationType.1.0.1.xlsx; commit SHA 2ead62c2.|2023-02-09T08:31:51+00:00|-|
+|MineralOilCoat|MineralOilCoat|Mineral oil coat|-|Preserved in mineral oil typically for shale samples reserved for rock mechanics|-|OSDU|Workbook ReferenceValues/Published/CorePreservationType.1.0.1.xlsx; commit SHA 2ead62c2.|2023-02-09T08:31:51+00:00|-|
+|MineralOil|~~MineralOil~~|~~Mineral Oil~~|~~-~~|~~DEPRECATED: Please use Code=&quot;MineralOilCoat&quot; with Name=&quot;MineralOilCoat&quot; instead. Preserved in mineral oil typically for shale samples reserved for rock mechanics~~|~~-~~|~~OSDU~~|~~Workbook ReferenceValues/Published/CorePreservationType.1.0.1.xlsx; commit SHA 2ead62c2.~~|~~2023-02-09T08:31:51+00:00~~|~~True~~|
+|NoPreservation|NoPreservation|No preservation|-|Non-preserved, standard core.|-|OSDU|Workbook ReferenceValues/Published/CorePreservationType.1.0.1.xlsx; commit SHA 2ead62c2.|2023-02-09T08:31:51+00:00|-|
+|ResinCoated|~~ResinCoated~~|~~Resin-coated~~|~~-~~|~~DEPRECATED: Please use Code=&quot;ResinCoat&quot; with Name=&quot;ResinCoat&quot; instead. Core coated in resin~~|~~-~~|~~OSDU~~|~~Workbook ReferenceValues/Published/CorePreservationType.1.0.1.xlsx; commit SHA 2ead62c2.~~|~~2023-02-09T08:31:51+00:00~~|~~True~~|
+|ResinCoat|ResinCoat|Resin coat|-|Core coated in resin|-|OSDU|Workbook ReferenceValues/Published/CorePreservationType.1.0.1.xlsx; commit SHA 2ead62c2.|2023-02-09T08:31:51+00:00|-|
+|Standard|~~Standard~~|~~Standard~~|~~-~~|~~DEPRECATED: Please use Code=&quot;NoPreservation&quot; with Name=&quot;NoPreservation&quot; instead. Non-preserved, standard core.~~|~~-~~|~~OSDU~~|~~Workbook ReferenceValues/Published/CorePreservationType.1.0.1.xlsx; commit SHA 2ead62c2.~~|~~2023-02-09T08:31:51+00:00~~|~~True~~|
+|TeflonEncapsulation|TeflonEncapsulation|Teflon encapsulation|-|Sample is wrapped in a teflon sleeve with a screen on one or both ends.|-|OSDU|Workbook ReferenceValues/Published/CorePreservationType.1.0.1.xlsx; commit SHA 2ead62c2.|2023-02-09T08:31:51+00:00|-|
+|WaxSealed|~~WaxSealed~~|~~Wax-sealed~~|~~-~~|~~DEPRECATED: Please use Code=&quot;WaxSeal&quot; with Name=&quot;WaxSeal&quot; instead. Core sealed in wax, either with or without inner barrel.~~|~~-~~|~~OSDU~~|~~Workbook ReferenceValues/Published/CorePreservationType.1.0.1.xlsx; commit SHA 2ead62c2.~~|~~2023-02-09T08:31:51+00:00~~|~~True~~|
+|WaxSeal|WaxSeal|Wax seal|-|Core sealed in wax, either with or without inner barrel.|-|OSDU|Workbook ReferenceValues/Published/CorePreservationType.1.0.1.xlsx; commit SHA 2ead62c2.|2023-02-09T08:31:51+00:00|-|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -157,11 +169,14 @@ The core preservation classification type, such as Wax-sealed, Resin-coated, Cli
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
 | Referred to by | [Coring.1.0.0](../master-data/Coring.1.0.0.md) | PreservationTypeID | one |  |
+| Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
 | Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
+| Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [RockSample.1.0.0](../master-data/RockSample.1.0.0.md) | PreservationTypeID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

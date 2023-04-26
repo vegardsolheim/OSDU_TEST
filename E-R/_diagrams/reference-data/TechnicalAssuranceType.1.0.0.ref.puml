@@ -104,6 +104,8 @@ Document  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 EarthModelInterpretation  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 FaultInterpretation  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 FaultSystem  →  TechnicalAssurances[].TechnicalAssuranceTypeID
+FluidBoundaryInterpretation  →  TechnicalAssurances[].TechnicalAssuranceTypeID
+FormationIntegrityTest  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 GenericImage  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 GenericProperty  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 GenericRepresentation  →  TechnicalAssurances[].TechnicalAssuranceTypeID
@@ -128,10 +130,14 @@ ProcessedInSAR  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 ReservoirCompartmentInterpretation  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 RockFluidOrganizationInterpretation  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 RockFluidUnitInterpretation  →  TechnicalAssurances[].TechnicalAssuranceTypeID
+RockImage  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 RockSampleAnalysis  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 SealedSurfaceFramework  →  TechnicalAssurances[].TechnicalAssuranceTypeID
+SealedVolumeFramework  →  TechnicalAssurances[].TechnicalAssuranceTypeID
+SeismicAcquisitionDocuments  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 SeismicBinGrid  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 SeismicFault  →  TechnicalAssurances[].TechnicalAssuranceTypeID
+SeismicFieldTraceData  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 SeismicHorizon  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 SeismicLineGeometry  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 SeismicTraceData  →  TechnicalAssurances[].TechnicalAssuranceTypeID
@@ -156,7 +162,7 @@ WellboreMarkerSet  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 WellboreTrajectory  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 }
 }
-"Abstract" -->  "TechnicalAssuranceType" 
+"Abstract" -->  "TechnicalAssuranceType"
 abstract "AbstractReferenceType" <<Abstraction>>
 "TechnicalAssuranceType" -right-|>  "AbstractReferenceType"
 }

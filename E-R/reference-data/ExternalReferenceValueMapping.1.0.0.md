@@ -10,10 +10,11 @@ This entity is used to provide a mapping of external reference values to the cur
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: LOCAL
+* Reference value workbook [ExternalReferenceValueMapping.1.0.0.xlsx](../../ReferenceValues/Published/ExternalReferenceValueMapping.1.0.0.xlsx)
 * Link to &rarr; Proposal workbook [schema-ExternalReferenceValueMapping.1.0.0.xlsx](../../Proposals/reference-data/schema-ExternalReferenceValueMapping.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema ExternalReferenceValueMapping.1.0.0.json](../../Authoring/reference-data/ExternalReferenceValueMapping.1.0.0.json)
 * Link to &rarr; [Generated Schema ExternalReferenceValueMapping.1.0.0.json](../../Generated/reference-data/ExternalReferenceValueMapping.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource ExternalReferenceValueMapping.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//reference-data/ExternalReferenceValueMapping.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource ExternalReferenceValueMapping.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/ExternalReferenceValueMapping.1.0.0.json)
 * Link to &rarr; [Example Record ExternalReferenceValueMapping.1.0.0.json](../../Examples/reference-data/ExternalReferenceValueMapping.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 * Link to worked examples in context &rarr; [Topic: Reference Value Mappings (Ingestion)](../../Examples/WorkedExamples/ReferenceValueMappings/README.md)
 
@@ -145,6 +146,7 @@ This entity is used to provide a mapping of external reference values to the cur
 * Governance: LOCAL
 * The table below shows all 17 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [ExternalReferenceValueMapping](../../ReferenceValues/Manifests/reference-data/LOCAL/ExternalReferenceValueMapping.1.0.0.json).
+* Link to the reference value workbook for &rarr; [ExternalReferenceValueMapping.1.0.0.xlsx](../../ReferenceValues/Published/ExternalReferenceValueMapping.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--ExternalReferenceValueMapping:`|Code|Name|Alias|Description|NameAlias|NamespaceID|HasGlobalScope|Scope|MapStateID|SimpleMap|Source|CommitDate|ComplexMappings|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -175,9 +177,12 @@ This entity is used to provide a mapping of external reference values to the cur
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
+| Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

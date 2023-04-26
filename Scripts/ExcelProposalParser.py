@@ -17,6 +17,7 @@ from Scripts.DerivedPropertiesAndRelationships import DerivedPropertiesAndRelati
 from Scripts.EntityDependencies import EntityDependencies
 from Scripts.IncludedSchemaFragments import IncludedSchemaFragments
 from Scripts.Progress import Progress
+from Scripts.ItemsRequiringUpdates import ItemsRequiringUpdates
 
 
 class ExcelProposalParser(object):
@@ -44,9 +45,10 @@ class ExcelProposalParser(object):
             all_files = repo.find_files_to_update(Constants.PROPOSALS_FOLDER[0], Constants.EXCEL_EXTENSION)
         Progress.SCHEMAS_RANGE += len(all_files)
         for file in all_files:
+            self.current_xlsx = file
             if self.__parse_this_workbook(file):
                 Logger.stage_info_push(os.path.basename(file))
-                self.__parse_one_proposal_file(file)
+                self.__parse_one_proposal_file()
                 Logger.stage_info_pop()
             Progress.increment_schemas()
         self.__fix_un_versioned_references()
@@ -60,16 +62,15 @@ class ExcelProposalParser(object):
                 and ProposalConstants.PROPOSAL_TEMPLATE not in file
         )
 
-    def __parse_one_proposal_file(self, file: str):
-        if not os.path.isfile(file):  # moved file
+    def __parse_one_proposal_file(self):
+        if not os.path.isfile(self.current_xlsx):  # moved file
             return
-        self.current_workbook = os.path.basename(file)
-        self.current_xlsx = file
+        self.current_workbook = os.path.basename(self.current_xlsx)
         self.is_side_car = False  # reset
         print(f'Working with {self.current_workbook}')
-        self.group_type = os.path.basename(os.path.dirname(file))
+        self.group_type = os.path.basename(os.path.dirname(self.current_xlsx))
         warnings.filterwarnings('ignore', category=UserWarning, module='openpyxl')
-        wb = openpyxl.load_workbook(filename=file, data_only=True)
+        wb = openpyxl.load_workbook(filename=self.current_xlsx, data_only=True)
         main_entities = []
         self.named_objects = {}
         sheets = self.__get_sheets_to_process(wb)
@@ -83,8 +84,9 @@ class ExcelProposalParser(object):
             if pps.approval_state == ProposalSheet.REJECTED:
                 continue
             self.pps = pps
-            self.spell.context = self.current_workbook
+            self.spell.context = self.current_xlsx
             self.__create_main_entity()
+            ItemsRequiringUpdates.done_with_required_update(ItemsRequiringUpdates.SCHEMAS, self.current_xlsx)
         wb.close()
 
     def __get_sheets_to_process(self, wb):
@@ -119,24 +121,30 @@ class ExcelProposalParser(object):
         self.context = (f'workbook {self.current_workbook}; sheet {self.pps.sheet.title}')
         if self.__create_schema():
             self.__validate_name_consistency(self.pps.authoring)
-            Utility.save_json(self.schema, self.pps.authoring)
+            if Utility.save_json(self.schema, self.pps.authoring):
+                ItemsRequiringUpdates.schema_changed(self.pps.authoring)
         else:
             Logger.log_error_or_warning(
                 f'Error: workbook {self.current_workbook} has not been saved with computed cells.'
             )
+            ItemsRequiringUpdates.add_required_update(ItemsRequiringUpdates.SCHEMAS, self.current_xlsx)
 
     def __validate_name_consistency(self, authoring_path: str):
         e_xls = os.path.basename(self.current_xlsx)[:-5].replace(Constants.REF_DATA_SCHEMA_WORKBOOK_PREFIX, '')
         e_jsn = os.path.basename(authoring_path)[:-5]
         g_xls = os.path.basename(os.path.dirname(self.current_xlsx))
         g_jsn = os.path.basename(os.path.dirname(authoring_path))
+        redo = False
         if e_xls != e_jsn:
             Logger.log_error_or_warning(f'Warning: Mismatch in name {e_xls}.xlsx versus {e_jsn}.json .')
-
+            redo = True
         if g_xls != g_jsn:
             Logger.log_error_or_warning(
                 f'Warning: Mismatch in group-type/folder {g_xls} ({e_xls}.xlsx) versus {g_jsn} ({e_jsn}.json) .'
             )
+            redo = True
+        if redo:
+            ItemsRequiringUpdates.add_required_update(ItemsRequiringUpdates.SCHEMAS, self.current_xlsx)
 
     def __fix_un_versioned_references(self):
         latest_version = {}
@@ -178,7 +186,7 @@ class ExcelProposalParser(object):
         self.__create_entity_schema_header()
         sheet_group_type = self.pps.header_obj_values.get(ProposalConstants.HDR_OBJ[ProposalConstants.HDR_GROUP_TYPE],
                                                           'None')
-        if self.virtual_properties:
+        if self.virtual_properties and self.virtual_properties.get_virtual_property_as_json():
             self.schema[Constants.OSDU_VIRTUAL_PROPERTIES] = self.virtual_properties.get_virtual_property_as_json()
         if not isinstance(sheet_group_type, str):
             return False
@@ -395,7 +403,7 @@ class ExcelProposalParser(object):
                 Constants.TYPE: Constants.OBJECT,
                 Constants.PROPERTIES: {}
             }
-            if sheet_group_type == 'abstract':
+            if sheet_group_type in [Constants.ABSTRACT, Constants.CONTENT]:
                 obj[Constants.TITLE] = self.pps.entity_type  # no anonymous objects for abstracts, please
             all_of.append(obj)
             self.schema[Constants.ALL_OF] = all_of
@@ -454,7 +462,8 @@ class ExcelProposalParser(object):
                 one = {
                     Constants.D_REF: f'../abstract/{target}.{version}{Constants.JSON_EXTENSION}'
                 }
-
+                if example := value.get(ProposalConstants.HDR_PRP[ProposalConstants.HDR_PRP_EXP]):
+                    one[Constants.EXAMPLE] = json.loads(example)
                 all_of.append(one)
                 to_delete.append(value)
             elif value.get(ProposalConstants.HDR_PRP[ProposalConstants.HDR_PRP_NAM], '').startswith(Constants.ALL_OF) \
@@ -809,7 +818,9 @@ class ProposalRecord(object):
                 if gt := EntityDependencies.group_type_for_entity_name(en):
                     gts.append(gt)
                 else:
-                    return ref_gty  # give up
+                    return Constants.WORKBOOK_ARRAY_SEPARATOR.join(['master-data', 'reference-data',
+                                                                    'work-product-component', 'work-product',
+                                                                    'dataset'])  # give up
             ref_gty = Constants.WORKBOOK_ARRAY_SEPARATOR.join(gts)
         return ref_gty
 

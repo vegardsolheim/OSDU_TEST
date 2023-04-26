@@ -62,7 +62,6 @@ class "WellboreTrajectory" <<work-product-component>>
 class "Reference Data Relationships" <<reference-data>> {
 ==
 "data.DrillingReasons[].DrillingReasonTypeID" → DrillingReasonType
-"data.DrillingReasons[].LaheeClassID" → LaheeClass
 ==
 "data.FacilityEvents[].FacilityEventTypeID" → FacilityEventType
 ==
@@ -80,7 +79,6 @@ class "Reference Data Relationships" <<reference-data>> {
 ==
 "data.GeographicBottomHoleLocation.AsIngestedCoordinates.CoordinateReferenceSystemID" → CoordinateReferenceSystem
 "data.GeographicBottomHoleLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID" → CoordinateReferenceSystem
-"data.GeographicBottomHoleLocation.AsIngestedCoordinates.VerticalUnitID" → UnitOfMeasure
 ==
 "data.GeographicBottomHoleLocation.QualitativeSpatialAccuracyTypeID" → QualitativeSpatialAccuracyType
 "data.GeographicBottomHoleLocation.QuantitativeAccuracyBandID" → QuantitativeAccuracyBand
@@ -95,7 +93,6 @@ class "Reference Data Relationships" <<reference-data>> {
 ==
 "data.ProjectedBottomHoleLocation.AsIngestedCoordinates.CoordinateReferenceSystemID" → CoordinateReferenceSystem
 "data.ProjectedBottomHoleLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID" → CoordinateReferenceSystem
-"data.ProjectedBottomHoleLocation.AsIngestedCoordinates.VerticalUnitID" → UnitOfMeasure
 ==
 "data.ProjectedBottomHoleLocation.QualitativeSpatialAccuracyTypeID" → QualitativeSpatialAccuracyType
 "data.ProjectedBottomHoleLocation.QuantitativeAccuracyBandID" → QuantitativeAccuracyBand
@@ -104,7 +101,6 @@ class "Reference Data Relationships" <<reference-data>> {
 ==
 "data.SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID" → CoordinateReferenceSystem
 "data.SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID" → CoordinateReferenceSystem
-"data.SpatialLocation.AsIngestedCoordinates.VerticalUnitID" → UnitOfMeasure
 ==
 "data.SpatialLocation.QualitativeSpatialAccuracyTypeID" → QualitativeSpatialAccuracyType
 "data.SpatialLocation.QuantitativeAccuracyBandID" → QuantitativeAccuracyBand

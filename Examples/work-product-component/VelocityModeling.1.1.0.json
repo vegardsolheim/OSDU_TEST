@@ -286,8 +286,24 @@
     },
     "GeoContexts": [
       {
+        "GeoPoliticalEntityID": "namespace:master-data--GeoPoliticalEntity:SomeUniqueGeoPoliticalEntityID:",
+        "GeoTypeID": "namespace:reference-data--GeoPoliticalEntityType:Area:"
+      },
+      {
         "BasinID": "namespace:master-data--Basin:SomeUniqueBasinID:",
         "GeoTypeID": "namespace:reference-data--BasinType:ArcWrenchOceanContinent:"
+      },
+      {
+        "FieldID": "namespace:master-data--Field:SomeUniqueFieldID:",
+        "GeoTypeID": "Field"
+      },
+      {
+        "PlayID": "namespace:master-data--Play:SomeUniquePlayID:",
+        "GeoTypeID": "namespace:reference-data--PlayType:CarbonCaptureAndStorage:"
+      },
+      {
+        "ProspectID": "namespace:master-data--Prospect:SomeUniqueProspectID:",
+        "GeoTypeID": "namespace:reference-data--ProspectType:Structural.Anticline:"
       }
     ],
     "SubmitterName": "Example SubmitterName",
@@ -306,7 +322,7 @@
     "Remark": "Example Remark",
     "ObjectiveType": "namespace:reference-data--ObjectiveType:Stacking:",
     "VelocityType": "namespace:reference-data--VelocityType:RMS:",
-    "VelocityDirectionType": "namespace:reference-data--VelocityDirectionType:Vertical:",
+    "VelocityDirectionType": "namespace:reference-data--VelocityDirectionType:DipAzimuth:",
     "AnisotropyType": "namespace:reference-data--AnisotropyType:Isotropic:",
     "DimensionType": "namespace:reference-data--DimensionType:1D:",
     "PropertyFieldRepresentationType": "namespace:reference-data--PropertyFieldRepresentationType:Grid:",
@@ -337,7 +353,7 @@
     "SeismicDomainUOM": "namespace:reference-data--UnitOfMeasure:m:",
     "RecordLength": 12345.6,
     "HorizontalCRSID": "namespace:reference-data--CoordinateReferenceSystem:BoundProjected:EPSG::32021_EPSG::15851:",
-    "VelocityAnalysisMethodID": "namespace:reference-data--VelocityAnalysisMethod:NMO:",
+    "VelocityAnalysisMethodID": "namespace:reference-data--VelocityAnalysisMethod:DiffractionTomography:",
     "FloatingDatumIndicator": true,
     "VerticalDatumOffset": 12345.6,
     "VerticalMeasurementTypeID": "namespace:reference-data--VerticalMeasurementType:ArbitraryPoint:",

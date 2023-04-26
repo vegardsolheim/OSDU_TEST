@@ -61,7 +61,7 @@ exist outside a company’s business processes. They have the following characte
   type.
 - Their names and identities may be defined by entities outside the company, such as organizations that are responsible
   or are delegated responsibility for clarity in classifying Data Object Type concepts that they manage or own.
-- Refer to Section 4.3.2 of the *OSDU Technical Standard* 
+- Refer to Section 4.3.2 of the *OSDU Technical Standard*
   (see [1.4 Available Resources](01-Introduction.md#14-available-resources))
   for a list of current entities; for example, AgreementType, DocumentType, ExistenceKind, FeatureType, LogType,
   MarkerType, ProjectRole, VelocityAnalysisMethod, and UnitOfMeasure
@@ -73,26 +73,26 @@ behavior of the OSDU DP. In these cases, OSDU Data Platform related administrati
 serve this purpose.
 
 It is an unavoidable requirement that some Reference (and maybe also some Master) Data Object Types become
-multi-dialect/multilingual. This will address definitions as well as behavior during app/Data Platform interactions 
+multi-dialect/multilingual. This will address definitions as well as behavior during app/Data Platform interactions
 guided by configuration contexts and/or local override dialect/language indicators.
 
 Some Reference Data Object Type definitions and sets of object instances are supplied with the OSDU Data Platform
 [^1]. These are controlled for each Reference Data Object Type by the level of governance established by the OSDU
 Forum. The governance level for a particular Reference Data Object Type is defined in the schema definition for that
-entity using the JSON schema extension property `x-osdu-governance-model`. The levels are defined as follows:
+entity using the JSON schema extension property `x-osdu-governance-model`, see [Appendix D.3.6 Reference Value Governance Definition](93-OSDU-Schemas.md#appendix-d36-reference-value-governance-definition). The levels are defined as follows:
 
-- Fixed: the values are pre-determined by agreement in the OSDU Forum
+- **FIXED**: the values are pre-determined by agreement in the OSDU Forum
 
   This level of governance is usually used for reference data types that have short well-known lists and are highly
   benefited by interoperability between companies, or are required for the proper operation of the Data Platform. [^2]
 
-- Open: a set of values agreed by the OSDU Forum, but companies may extend the list with custom values
+- **OPEN**: a set of values agreed by the OSDU Forum, but companies may extend the list with custom values
 
   Custom values should not conflict with Forum values. This level of governance is used for Reference Data Object Types that
   will benefit from some amount of interoperability but also are uncontrolled enough that companies can add their own
   values. [^3]
 
-- Local: the OSDU Forum makes no declaration about the values, though it may provide a seed list to help explain the
+- **LOCAL**: the OSDU Forum makes no declaration about the values, though it may provide a seed list to help explain the
   entity by way of example [^4]
 
   Companies need to create their own value list. These reference data types have little benefit apart from
@@ -121,11 +121,12 @@ when the individual files are not meant to stand on their own but have informati
 across more than one file. An example would be a seismic trace dataset that separates its headers from the traces into
 two or more separate files. These are some characteristics of work product components:
 
-- They are typically the output of a business object which is master data; for example, they may be measurements or
+- They are typically about a business object which is master data; for example, they may be measurements or
   observations from that business object, or derivatives and interpretations of those original outputs
 
-  Note: Files are described by work product components, not master data. Any file related to a master data object is
-  just that – a relation, not the master data itself. That is why master data never has its own files.
+  Note: Files (dataset group-type) are described by work product components, not master data. Any file related to a
+  master data object is just that – a relation, not the master data itself. That is why master data never has its own
+  files.
 
 - As work product components are metadata about digital objects, copies and derivatives can be created at will, making
   identification arbitrary; that is, there is not a natural identifier that exists outside the digital world and
@@ -156,13 +157,199 @@ two or more separate files. These are some characteristics of work product compo
   case when the object has been through some assurance process that allows it to be labeled as superior, which is the
   purpose of the `TechnicalAssurance` property (see [Chapter 6](06-LifecycleProperties.md)).
 
-- Work product components have artifacts
+- Work product components may refer exclusively to content in Domain Data Management Services (DDMS)
 
-  These are files that may be created as part of the ingestion process to expand on the original in some helpful way.
+  Then no dataset records would be associated with the work product-component. Examples for such cases are
+  work-product-components with content managed in a time-series database acting as DDMS.
+
+### 2.4.1 Content
+
+Work product components are meta-data about _content_. There are multiple ways to relate content. All options are
+provided via properties in the [AbstractWPCGroupType](../../E-R/abstract/AbstractWPCGroupType.1.1.0.md) schema fragment,
+which is included by all work-product-component entity types[^5]. The following figure illustrates the options with
+marked relationships (1), (2), (3).
+
+![Dataset and DDMS content relationships](Illustrations/02/WPC-Content.drawio.png)
+
+- Work product components can have 'files' (1)
+
+  `data.Datasets[]` Files, documents, content in general may be associated via dataset group-type relationships. Schemas
+  in the dataset group-type provide links to cloud service provider specific locations, accessible via the platform
+  File/Dataset services.
+
+<details>
+
+<summary markdown="span">Example original content reference (1) in <code>data.Datasets[]</code>.</summary>
+
+<OsduImportJSON>[Wavelet as WellLog, full record](../../Examples/WorkedExamples/SeismicWellTie/records/WellLog.Ricker40.json#only.data.Datasets)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "Datasets": [
+      "partition-id:dataset--File.LAS2:1013_akm11_1978_ricker40.las:"
+    ]
+  }
+}
+```
+
+</details>
+
+- Work product components can have artefacts (2)
+
+  `data.Artefacts[]` These are files that may be created as part of the ingestion process to expand on the original in some helpful way.
   Examples are renderings from optical character recognition or thumbnail images. Because artifacts are not new business
   content and are based on the original file, they may be added later to a work product component without forcing a new
   work product component to be created with a new identity. Of course, since all records are immutable, a new version of
   the work product component record is created with the original identity.
+
+<details>
+
+<summary markdown="span">Example artefact content reference (2) in <code>data.Artefacts[]</code>.</summary>
+
+<OsduImportJSON>[Wavelet as WellLog, full record, Artefacts](../../Examples/WorkedExamples/SeismicWellTie/records/WellLog.Ricker40.json#only.data.Artefacts)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "Artefacts": [
+      {
+        "RoleID": "partition-id:reference-data--ArtefactRole:ThumbnailImage:",
+        "ResourceKind": "osdu:wks:dataset--File.Image.PNG:1.0.0",
+        "ResourceID": "partition-id:dataset--File.Image.PNG:Wavelet-Thumbnail-f2721c59-7b69-4ef0-8ded-6e5fa5ee74cb:"
+      }
+    ]
+  }
+}
+```
+
+</details>
+
+
+- `data.DDMSDataSets[]` Work product components can have DDMS managed content (3)
+
+  The content is present in a Domain Data Management Service (DDMS). The values are formed as standard URIs, see
+  [RFC 3986, page 16](https://www.rfc-editor.org/rfc/rfc3986#page-16). The URIs assist DDMSs in finding the appropriate
+  content. DDMSs can identify their own contributions by using the DDMS id in the
+  [Register DDMS Service](https://community.opengroup.org/osdu/platform/system/register/-/blob/master/docs/api/register_openapi.yaml).
+  - **Note 1**: The content of the `data.DDMSDataSets[]` array is exclusively managed by the DDMS(s) owning the content.
+  - **Note 2**: Consumers of the work-product-component record should **_not_** attempt to interpret or to draw any
+    conclusions from the `data.DDMSDataSets[]` content.
+
+<details>
+
+<summary markdown="span">Example original content reference (3) in <code>data.DDMSDatasets[]</code>.</summary>
+
+<OsduImportJSON>[Wavelet as WellLog, full record, DDMSDatasets](../../Examples/WorkedExamples/SeismicWellTie/records/WellLog.Ricker40.json#only.data.DDMSDatasets)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "DDMSDatasets": [
+      "urn://wddms-3/uuid:cc9c7145-760f-4414-9579-7b9f25565893"
+    ]
+  }
+}
+```
+
+</details>
+
+- Combinations of content (1) and/or (2) and/or (3)
+
+  The properties `data.Datasets[]`, `data.Artefacts[]` and `data.DDMSDatasets[]` are all optional, i.e. the arrays can
+  be empty or absent altogether. One frequent case is where content only exists in `data.DDMSDatasets[]` as optimized
+  content. In the extreme case, all content types can be present is in the example below.
+
+<details>
+
+<summary markdown="span">Example original content reference (1) with artefacts (2) and optimized content (3).</summary>
+
+<OsduImportJSON>[Wavelet as WellLog, full record, DDMSDatasets](../../Examples/WorkedExamples/SeismicWellTie/records/WellLog.Ricker40.json#only.data.Datasets|Artefacts|DDMSDatasets)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "Datasets": [
+      "partition-id:dataset--File.LAS2:1013_akm11_1978_ricker40.las:"
+    ],
+    "Artefacts": [
+      {
+        "RoleID": "partition-id:reference-data--ArtefactRole:ThumbnailImage:",
+        "ResourceKind": "osdu:wks:dataset--File.Image.PNG:1.0.0",
+        "ResourceID": "partition-id:dataset--File.Image.PNG:Wavelet-Thumbnail-f2721c59-7b69-4ef0-8ded-6e5fa5ee74cb:"
+      }
+    ],
+    "DDMSDatasets": [
+      "urn://wddms-3/uuid:cc9c7145-760f-4414-9579-7b9f25565893"
+    ]
+  }
+}
+```
+
+</details>
+
+- No content
+
+  Since all properties `data.Datasets[]`, `data.Artefacts[]` and `data.Artefacts[]` are optional, there is a forth case,
+  no content at all. Some work-product-components are rich enough to keep all content in the work-product-component
+  Storage record and may be complete with empty `data.Datasets[]`, `data.Artefacts[]` and `data.Artefacts[]`. Typical
+  examples for such types are
+  [StratigraphicColumn](../../E-R/work-product-component/StratigraphicColumn.1.1.0.md),
+  [StratigraphicColumnRankInterpretation](../../E-R/work-product-component/StratigraphicColumnRankInterpretation.1.2.0.md)
+  and [StratigraphicUnitInterpretation](../../E-R/work-product-component/StratigraphicUnitInterpretation.1.1.0.md) with
+  examples in [Stratigraphic Column](../../Examples/WorkedExamples/Reservoir%20Data/Stratigraphy/README.md).
+
+### 2.4.2 Content Transformations
+
+Consider a work-product-component life cycle:
+
+1. **Raw** &rarr; `data.Datasets[]`
+
+   During raw document or file ingestion, the `data.Datasets[]` is populated with one or more references to dataset
+   group-type records, which hold the references to cloud service provider specific content storage. The
+   work-product-component may only cover part of the content in the original document or file. This will be the initial
+   version of the work-product-component.
+
+   The content is not generally available for consumption by applications, but consumable by specialized processes for
+   inspection and transformation.
+
+2. **Scanning** &rarr; `data.Artefacts[]`
+
+   A specialized inspection may scan the content in the associated datasets identified by `data.Datasets[]` and extract
+   information aiding the parsing. Examples for this are extraction of tables and keywords from text documents, image
+   thumbnails or trace header scans for seismic SEG-Y files. The results are datasets and recorded
+   in `data.Artefacts[].ResourceID` and assigned a role `data.Artefacts[].RoleID`. Assuming a single scan, the
+   work-product-component record is updated tom its second version (if independent scans happen, more record versions
+   arise).
+
+   Artefacts do not add new value - they can be regenerated from the original content.
+
+3. **Parsing and adding content to a DDMS** &rarr; `data.DDMSDatasets[]`
+
+   Content only becomes generally accessible to applications after parsing files/datasets and creating content in DDMSs.
+   The core system service [Register](https://community.opengroup.org/osdu/platform/system/register/-/blob/master/docs/api/register_openapi.yaml)
+   holds DDMS and entity-type to API specifications. Typically, the DDMSs allow the creation of sessions to enable bulk
+   content transfer to the DDMS. The DDMS records the existence of content in `data.DDMSDatasets[]`. This triggers the
+   creation of a third version of the work-product-component record.
+
+   Again, in this sequence no new content is created. The DDMS content is merely a transformed version of the same
+   content.
+
+4. **Creative Transformation** &rarr; new work-product-component records
+
+   Assuming this is a transformation involving the same datatype, like well log corrections, filtering. An application
+   takes the content delivered by the DDMS (after step 3) and applies processing. This creates a new record of the
+   work-product-component with a different id. The content is exclusively managed by the DDMS.
+   Only `data.DDMSDatasets[]` are populated; `data.Datasets` and perhaps `data.Artefacts` stay empty or absent from the
+   record.
+   <br><br>
+   **Best Practice (strong Recommendation)**
+
+   >   The `data.LineageAssertions[].ID` refers to the preceding work-product-component record id
+   with `data.LineageAssertions[].LineageRelationshipType` as DIRECT (if it is a direct dependency).
+   [Activity](../../E-R/work-product-component/Activity.1.3.0.md) records
+   describe further details, see [5.4 Activity](05-Provenance.md#54-activity). In any case, this way it is possible to
+   trace the 'creatively transformed' data back to their original content.
 
 ## 2.5 Work Product
 
@@ -178,7 +365,41 @@ from the transmittal. For example, Name can be the shipment identifier, bar code
 company name of the supplier. The transmittal or other supplied documents can be stored as “Documents” and included in
 the set of components.
 
-## 2.6 Example
+## 2.6 Other Group Types
+
+There are a number of schemas and schema fragments, which are not supported by the Storage Service. A clear indicator is
+the absence of the [system properties](../../E-R/abstract/AbstractSystemProperties.1.0.0.md), which are required for in
+included by Storage record types.
+
+### 2.6.1 Abstract
+
+This group-type just a pseudo-group-type to organize all re-usable schema fragments. These fragments are Schema included
+by the JSON schema keyword `"$ref"`. Schema fragments may be included by other schema fragments, or included by one of
+the main group-type entities. Another usage for abstract schema fragments is in API specifications; they can also be
+used for code generation. Schema fragments are documented in this [section](../../E-R/README.md#abstract-schemas).
+
+### 2.6.2 Manifest
+
+Manifest records are not persisted by the platform but used during ingestion of one or more Storage records, which
+contain the persistable data. Nevertheless, there is a pseudo-group-type folder, which contains the manifest schema and the
+minimum requirements for the Storage records contained in the manifest. These 'dummy' types carry the prefix "Generic"
+and the group-type name transformed from kebab-case to PascalCase. The manifest and the generic group-type schemas are
+documented in this [overview](../../E-R/README.md#manifest-schemas)
+
+### 2.6.3 DataCollection
+
+This pseudo-group-type only contains a single schema, DataCollection. It is intended as a transient context exchange
+structure, which is not persisted. The documentation is provided [here](../../E-R/data-collection/DataCollection.1.0.0.md).
+
+### 2.6.4 Content
+
+OSDU encourages the use of industry standard storage formats. In case no suitable industry standard is available,
+content schemas can be defined to foster platform interoperability. This is not restricted to 'file' formats but can
+also cover content provided by [Domain Data Management Systems (DDMS)](./91-Glossary.md#DDMS). These schemas do not
+include the system properties required by the Storage service. The available schemas are provided in this
+[overview](../../E-R/README.md#content-schemas).
+
+## 2.7 Example
 
 To help explain, here is an example of the group types for a cohesive set of entities. The JSON portion is removed just
 to show the meaningful parts. Note that the reference data values are just samples for illustrative purposes and are not
@@ -361,8 +582,9 @@ necessarily drawn from the OSDU Forum-approved value lists.
 Footnotes
 [^1]: The completeness of the OSDU Forum delivered sets depends on the governance model.
 [^2]: For **Fixed** governance, OSDU is obliged to provide the complete set of Reference Data Object Types.
-[^3]: For **Open** governance the OSDU Forum a fairly complete set of Reference Data Object Types, with the purpose of 
-achieving platform and application interoperability. 
-[^4]: The set of Reference Data Object Types provided by OSDU for **Local** governance may range from a set sufficient 
-for OSDU Forum release test cases to opportunistic sets that are believed by the Forum to be enablers for use by Data 
-Platform owners/operators to support their needs and foster interoperability. 
+[^3]: For **Open** governance the OSDU Forum a fairly complete set of Reference Data Object Types, with the purpose of
+achieving platform and application interoperability.
+[^4]: The set of Reference Data Object Types provided by OSDU for **Local** governance may range from a set sufficient
+for OSDU Forum release test cases to opportunistic sets that are believed by the Forum to be enablers for use by Data
+Platform owners/operators to support their needs and foster interoperability.
+[^5]: The explicit support of DDMS content is only available with [AbstractWPCGroupType:1.1.0](../../E-R/abstract/AbstractWPCGroupType.1.1.0.md) and higher.

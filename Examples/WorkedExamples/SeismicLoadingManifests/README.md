@@ -1,4 +1,4 @@
-<a name="TOC"></a> 
+<a name="TOC"></a>
 
 [[_TOC_]]
 
@@ -9,13 +9,13 @@
 The use case is the following:
 
 1. A SEG-Y revision 0 bulk file is uploaded to the cloud.
-2. Optional: 
+2. Optional:
    1. The SEG-Y file is analysed against a number of predefined templates collected in
       the `osdu:wks:reference-data--SEGY-HeaderMappingTemplate:1.0.0` [catalog](../../../E-R/reference-data/SEGY-HeaderMappingTemplate.1.0.0.md).
    2. A particular instance was found to be delivering the best result, the instance is presented as [example record](Examples/Records/reference-data/SEGY-HeaderTemplate.json).
    3. The actual values can then be copied, either unchanged or adjusted, into the [dataset--FileCollection.SEGY](Examples/Records/seismic/seismic-segy-file.json).
 3. A [manifest](Examples/Manifests/seismic-manifest.json) is prepared. This manifest conforms to the manifest schema as
-   defined and documented 
+   defined and documented
    [Manifest:1.0.0](../../../E-R/manifest/Manifest.1.0.0.md).
 3. The manifest is passed as payload to the ingestion service (API to be defined), the body of the POST message is
    likely to refer to the manifest schema, which is flexible enough to carry any type of metadata record bound for
@@ -30,7 +30,7 @@ The use case is the following:
       1. Determine whether a specific workflow has been registered with the `kind`.
           * if yes, invoke the workflow with the item in context
           * else, invoke a default workflow, which simply sends the item to the Storage Service.
-   
+
 5. Assume there is a workflow registered for the combination `osdu:wks:work-product-component.SeismicTraceData:1.0.0`
    and `osdu:wks:dataset--.FileCollection.SEGY:1.0.0`. Then this workflow
     1. Creates the `FileCollection.SEGY` dataset metadata records in Storage.
@@ -56,7 +56,7 @@ Parsing SEG-Y revision 0 can be ambiguous, in particular for 3D datasets. Over t
 evolved until SEG-Y revision 1 and higher introduced a firm standard.
 
 In such cases it is efficient to create a "library" of SEG-Y header mappings. The mappings are represented by individual
-mappings persisted as `reference-data--SEGY-HeaderMappingTemplate`. 
+mappings persisted as `reference-data--SEGY-HeaderMappingTemplate`.
 
 <details>
 
@@ -444,7 +444,7 @@ The activity instances can refer to an ActivityTemplate, which defines the expec
     "WorkProductComponents": [
       {
         "id": "surrogate-key:wpc-1",
-        "kind": "osdu:wks:work-product-component--SeismicTraceData:1.3.0",
+        "kind": "osdu:wks:work-product-component--SeismicTraceData:1.4.0",
         "acl": {
           "owners": [
             "someone@company.com"
@@ -596,7 +596,7 @@ Outcome (WorkProduct instance is omitted):
 ```json
 {
   "id": "partition-id:work-product-component--SeismicTraceData:1f855537-dea8-5b2a-a6d6-63fc9a0bbac1",
-  "kind": "osdu:wks:work-product-component--SeismicTraceData:1.3.0",
+  "kind": "osdu:wks:work-product-component--SeismicTraceData:1.4.0",
   "version": 1605873241000221,
   "acl": {
     "owners": [
@@ -656,11 +656,17 @@ Outcome (WorkProduct instance is omitted):
     "Datasets": [
       "partition-id:dataset--FileCollection.SEGY:eba9adc4-f274-4cea-9df8-abc9916bb4fd:"
     ],
+    "DDMSDatasets": ["urn://sddms-v4/openvds/c7b49f00-e6de-4992-9614-326a06876034"],
     "Artefacts": [
       {
         "RoleID": "partition-id:reference-data--ArtefactRole:OpenVDSDataSet:",
         "ResourceKind": "osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.0.0",
         "ResourceID": "partition-id:dataset--FileCollection.Bluware.OpenVDS:c7b49f00-e6de-4992-9614-326a06876034:"
+      },
+      {
+        "RoleID": "partition-id:reference-data--ArtefactRole:ContentMetadata:",
+        "ResourceKind": "osdu:wks:dataset--File.SeismicHistogram:1.0.0",
+        "ResourceID": "partition-id:dataset--File.SeismicHistogram:486b349b-0455-5a45-a3ca-17581bddaa0f:"
       }
     ],
     "IsExtendedLoad": true,
@@ -876,7 +882,7 @@ Outcome (WorkProduct instance is omitted):
 }
 ```
 
-</details>   
+</details>
 
 <details>
 
@@ -987,7 +993,7 @@ Outcome (WorkProduct instance is omitted):
 }
 ```
 
-</details>   
+</details>
 
 <details>
 
@@ -1047,20 +1053,164 @@ Outcome (WorkProduct instance is omitted):
 }
 ```
 
-</details>   
+</details>
+
+## Further Enrichment
+
+Applications may want to derive additional content in the form of artefacts. One example is the scanning of seismic
+trace data and the generation of a histogram. The histogram is recorded as an artefact in the SeismicTraceData record.
+
+To foster interoperability, OSDU has defined a context schema for a histogram and seismic summary statistics:
+1. [dataset--File.SeismicHistogram](../../../E-R/dataset/File.SeismicHistogram.1.0.0.md), the dataset schema
+2. [content-SeismicHistogram](../../../E-R/content/SeismicHistogram.1.0.0.md) for the content JSON schema.
+
+![SeismicHistogram.png](Examples/Illustrations/SeismicHistogram.png)
+
+Example records:
+
+<details>
+
+<summary markdown="span">4. SeismicTraceData wpc record, enriched with histogram artefact.</summary>
+
+<OsduImportJSON>[Full SeismicTraceData work-product-component record](Examples/Records/seismic/seismic-wpc.json#only.data.Artefacts[1])</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "Artefacts": [
+      {
+        "RoleID": "partition-id:reference-data--ArtefactRole:ContentMetadata:",
+        "ResourceKind": "osdu:wks:dataset--File.SeismicHistogram:1.0.0",
+        "ResourceID": "partition-id:dataset--File.SeismicHistogram:486b349b-0455-5a45-a3ca-17581bddaa0f:"
+      }
+    ]
+  }
+}
+```
+
+</details>
+
+<details>
+
+<summary markdown="span">5. Histogram dataset record.</summary>
+
+<OsduImportJSON>[Full dataset--File.SeismicHistogram dataset record](Examples/Records/seismic/dataset--File.SeismicHistogram.json#only.data)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "Source": "SEG-Y Scanning",
+    "ExistenceKind": "partition-id:reference-data--ExistenceKind:Active:",
+    "Name": "ST0202R08-PS_PSDM_FULL_OFFSET_DEPTH Histogram",
+    "Description": "As originally delivered by ACME.com.",
+    "TotalSize": "876",
+    "EncodingFormatTypeID": "partition-id:reference-data--EncodingFormatType:application%2Fjson:",
+    "SchemaFormatTypeID": "partition-id:reference-data--SchemaFormatType:OSDU-ContentSchema:",
+    "Endian": "BIG",
+    "DatasetProperties": {
+      "FileSourceInfo": {
+        "FileSource": "s3://default_bucket/r1/data/provided/documents/d3ab924a-ac24-4e99-a3b6-7280770362a1.json",
+        "PreloadFilePath": "s3://staging-area/r7/raw-data/provided/documents/SeismicHistogram.json",
+        "PreloadFileCreateUser": "somebody@acme.org",
+        "PreloadFileCreateDate": "2019-12-16T11:46:20.163Z",
+        "PreloadFileModifyUser": "somebody.else@acme.org",
+        "PreloadFileModifyDate": "2019-12-20T17:20:05.356Z",
+        "Name": "SeismicHistogram.json",
+        "FileSize": "876",
+        "EncodingFormatTypeID": "partition-id:reference-data--EncodingFormatType:application%2Fjson:",
+        "Checksum": "0c16a9a122a5f61236bcc88e6801e3ef0de470573aa2b3ec91d7c5782d412818",
+        "ChecksumAlgorithm": "SHA-256"
+      }
+    },
+    "ContentSchemaKind": "osdu:wks:content--SeismicHistogram:1.0.0",
+    "ExtensionProperties": {}
+  }
+}
+```
+
+</details>
+
+<details>
+
+<summary markdown="span">6. Histogram dataset <b>content</b> record.</summary>
+
+<OsduImportJSON>[SeismicHistogram content file](Examples/Records/content/SeismicHistogram.json)</OsduImportJSON>
+
+```json
+{
+  "SchemaKind": "osdu:wks:content--SeismicHistogram:1.0.0",
+  "Name": "ST0202R08-PS_PSDM_FULL_OFFSET_DEPTH",
+  "SeismicRecordID": "partition-id:work-product-component--SeismicTraceData:1f855537-dea8-5b2a-a6d6-63fc9a0bbac1:",
+  "RangeAmplitudeMin": -32076.25,
+  "RangeAmplitudeMean": 0.000205,
+  "RangeAmplitudeMax": 32022.96,
+  "RangeAmplitudeRMS": 16035.45,
+  "AmplitudeUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:Euc:",
+  "TraceCountBinGrid": 232925,
+  "TraceCountFileCollection": 231839,
+  "TraceCountLive": 231762,
+  "Histograms": [
+    {
+      "Name": "32 Bin Histogram",
+      "Description": "Coarse histogram for to create thumbnail.",
+      "BucketMin": -32076.25,
+      "BucketMax": 32022.96,
+      "BucketSize": 15.65,
+      "BucketCount": 32,
+      "Buckets": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        3,
+        3,
+        2,
+        5,
+        3,
+        8,
+        15,
+        47,
+        64,
+        76,
+        89,
+        102,
+        170,
+        130,
+        91,
+        80,
+        67,
+        45,
+        31,
+        17,
+        9,
+        4,
+        5,
+        3,
+        1,
+        0,
+        1
+      ]
+    }
+  ]
+}
+```
+
+</details>
+
 
 ## Schemas
 
 Here the schemas involved in this exercise:
 * [Manifest](../../../E-R/manifest/Manifest.1.0.0.md)
-* [SeismicTraceData](../../../E-R/work-product-component/SeismicTraceData.1.1.0.md)
+* [SeismicTraceData](../../../E-R/work-product-component/SeismicTraceData.1.4.0.md)
 * [FileCollection.SEGY](../../../E-R/dataset/FileCollection.SEGY.1.0.0.md)
 * [FileCollection.Bluware.OVDS](../../../E-R/dataset/FileCollection.Bluware.OpenVDS.1.0.0.md)
 * [FileCollection.Slb.OpenZGY](../../../E-R/dataset/FileCollection.Slb.OpenZGY.1.0.0.md)
 
 ## Schema Usage Guide
 
-A more general explanation of the OSDU seismic entities is provided in the 
-[Schema Usage Guide Chapter _Seismic Projects and Related Data_](../../../Guides/Chapters/09-SeismicProjectsAndRelatedData.md). 
+A more general explanation of the OSDU seismic entities is provided in the
+[Schema Usage Guide Chapter _Seismic Projects and Related Data_](../../../Guides/Chapters/09-SeismicProjectsAndRelatedData.md).
 
 [Back to TOC](#TOC)

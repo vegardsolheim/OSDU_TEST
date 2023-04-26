@@ -11,7 +11,7 @@ Schema fragment holding properties common for all datasets.
 * Link to &rarr; Proposal workbook [AbstractDataset.1.0.0.xlsx](../../Proposals/abstract/AbstractDataset.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractDataset.1.0.0.json](../../Authoring/abstract/AbstractDataset.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractDataset.1.0.0.json](../../Generated/abstract/AbstractDataset.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource AbstractDataset.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//abstract/AbstractDataset.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource AbstractDataset.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/abstract/AbstractDataset.1.0.0.json)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
@@ -75,10 +75,12 @@ Schema fragment holding properties common for all datasets.
 | Included by | [File.Image.TIFF.1.0.0](../dataset/File.Image.TIFF.1.0.0.md) | allOf | one |  |
 | Included by | [File.Image.WorldFile.1.0.0](../dataset/File.Image.WorldFile.1.0.0.md) | allOf | one |  |
 | Included by | [File.OGC.GeoTIFF.1.0.0](../dataset/File.OGC.GeoTIFF.1.0.0.md) | allOf | one |  |
+| Included by | [File.SeismicHistogram.1.0.0](../dataset/File.SeismicHistogram.1.0.0.md) | allOf | one |  |
 | Included by | [File.WITSML.1.0.0](../dataset/File.WITSML.1.0.0.md) | allOf | one |  |
 | Included by | [FileCollection.Bluware.OpenVDS.1.0.0](../dataset/FileCollection.Bluware.OpenVDS.1.0.0.md) | allOf | one |  |
 | Included by | [FileCollection.Esri.Shape.1.0.0](../dataset/FileCollection.Esri.Shape.1.0.0.md) | allOf | one |  |
 | Included by | [FileCollection.Generic.1.0.0](../dataset/FileCollection.Generic.1.0.0.md) | allOf | one |  |
+| Included by | [FileCollection.SEGD.1.0.0](../dataset/FileCollection.SEGD.1.0.0.md) | allOf | one |  |
 | Included by | [FileCollection.SEGY.1.0.0](../dataset/FileCollection.SEGY.1.0.0.md) | allOf | one |  |
 | Included by | [FileCollection.Slb.OpenZGY.1.0.0](../dataset/FileCollection.Slb.OpenZGY.1.0.0.md) | allOf | one |  |
 

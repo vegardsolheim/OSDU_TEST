@@ -31,6 +31,7 @@ package "abstract Entities" as Abstract <<frame>>
 {
 abstract "AbstractFacilityVerticalMeasurement" <<abstract>> {
 Coring  →  VerticalMeasurement.VerticalMeasurementPathID
+FormationIntegrityTest  →  VerticalMeasurement.VerticalMeasurementPathID
 HoleSection  →  VerticalMeasurement.VerticalMeasurementPathID
 IsolatedInterval  →  VerticalMeasurement.VerticalMeasurementPathID
 PPFGDataset  →  VerticalMeasurement.VerticalMeasurementPathID
@@ -39,6 +40,7 @@ PerforationJob  →  VerticalMeasurement.VerticalMeasurementPathID
 RockSample  →  VerticalMeasurement.VerticalMeasurementPathID
 RockSampleAnalysis  →  VerticalMeasurement.VerticalMeasurementPathID
 SeismicAcquisitionSurvey  →  VerticalMeasurement.VerticalMeasurementPathID
+TubularAssembly  →  VerticalMeasurement.VerticalMeasurementPathID
 Well  →  VerticalMeasurements[].VerticalMeasurementPathID
 WellLog  →  SeismicReferenceElevation.VerticalMeasurementPathID
 WellLog  →  VerticalMeasurement.VerticalMeasurementPathID
@@ -54,7 +56,7 @@ GeoReferencedImage  →  EmbeddedReferenceLevel.VerticalMeasurementPathID
 ReferenceLevel  →  VerticalMeasurementPathID
 }
 }
-"Abstract" -->  "VerticalMeasurementPath" 
+"Abstract" -->  "VerticalMeasurementPath"
 abstract "AbstractReferenceType" <<Abstraction>>
 "VerticalMeasurementPath" -right-|>  "AbstractReferenceType"
 }

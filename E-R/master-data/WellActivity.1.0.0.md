@@ -9,12 +9,13 @@ A Well Activity is a operation performed on a well to accomplish a predetermined
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--WellActivity:1.0.0`
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
+* **Superseded by** &rarr; [`osdu:wks:master-data--WellActivity:1.1.0`](WellActivity.1.1.0.md)
+* **Migration Guide (M16)** [`osdu:wks:master-data--WellActivity:1.0.0` &rarr; `osdu:wks:master-data--WellActivity:1.1.0`](../../Guides/MigrationGuides/M16/WellActivity.1.0.0.md)
 * Link to &rarr; Proposal workbook [WellActivity.1.0.0.xlsx](../../Proposals/master-data/WellActivity.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema WellActivity.1.0.0.json](../../Authoring/master-data/WellActivity.1.0.0.json)
 * Link to &rarr; [Generated Schema WellActivity.1.0.0.json](../../Generated/master-data/WellActivity.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource WellActivity.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//master-data/WellActivity.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource WellActivity.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/master-data/WellActivity.1.0.0.json)
 * Link to &rarr; [Example Record WellActivity.1.0.0.json](../../Examples/master-data/WellActivity.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
-* Link to worked examples in context &rarr; [Topic: Well Execution](../../Examples/WorkedExamples/WellExecution/README.md)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
@@ -259,14 +260,20 @@ A Well Activity is a operation performed on a well to accomplish a predetermined
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractProjectActivity.1.1.0](../abstract/AbstractProjectActivity.1.1.0.md) | ParentProjectID | one | Untyped relationship |
+| Referred to by | [AbstractProjectActivity.1.2.0](../abstract/AbstractProjectActivity.1.2.0.md) | ParentProjectID | one | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.1.0](../abstract/AbstractWPCActivity.1.1.0.md) | ParentProjectID | one | Untyped relationship |
+| Referred to by | [AbstractWPCActivity.1.2.0](../abstract/AbstractWPCActivity.1.2.0.md) | ParentProjectID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.0.0](../work-product-component/DataQuality.1.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.1.0](../work-product-component/DataQuality.1.1.0.md) | EvaluatedRecordID | one | Untyped relationship |
+| Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
+| Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
+| Referred to by | [HoleSection.1.2.0](HoleSection.1.2.0.md) | WellActivityID | one |  |
 | Referred to by | [OperationsReport.1.1.0](OperationsReport.1.1.0.md) | WellActivityID | one |  |
 | Referred to by | [OperationsReport.1.2.0](OperationsReport.1.2.0.md) | WellActivityID | one |  |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

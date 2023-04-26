@@ -43,5 +43,5 @@ class ProposalGeneratorConstants(object):
     GROUP_TYPES = ['master-data', 'master-data/Facility', 'master-data/Project', 'master-data/SideCar',
                    'reference-data', 'abstract', 'work-product',
                    'work-product-component', 'work-product-component/Activity', 'work-product-component/SideCar',
-                   'data-collection', 'dataset', 'dataset/File', 'dataset/FileCollection',
+                   'data-collection', 'dataset', 'dataset/File', 'dataset/FileCollection', 'content',
                    'type', 'nested', 'nested-allOf', '<Group Type>']

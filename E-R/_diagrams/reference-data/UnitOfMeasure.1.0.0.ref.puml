@@ -45,6 +45,7 @@ Wellbore  →  FacilitySpecifications[].UnitOfMeasureID
 }
 abstract "AbstractFacilityVerticalMeasurement" <<abstract>> {
 Coring  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
+FormationIntegrityTest  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
 HoleSection  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
 IsolatedInterval  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
 PPFGDataset  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
@@ -53,6 +54,7 @@ PerforationJob  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
 RockSample  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
 RockSampleAnalysis  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
 SeismicAcquisitionSurvey  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
+TubularAssembly  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
 Well  →  VerticalMeasurements[].VerticalMeasurementUnitOfMeasureID
 WellLog  →  SeismicReferenceElevation.VerticalMeasurementUnitOfMeasureID
 WellLog  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
@@ -81,6 +83,7 @@ RockSample  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 SeismicAcquisitionSurvey  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 SeismicProcessingProject  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 StorageFacility  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
+SurveyProgram  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 Well  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 WellActivity  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 Wellbore  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
@@ -123,12 +126,16 @@ SeismicProcessingProject  →  Parameters[].DataQuantityParameterUOMID
 WellActivity  →  Parameters[].DataQuantityParameterUOMID
 }
 abstract "AbstractSpatialLocation" <<abstract>> {
+SeismicFieldTraceData  →  LiveTraceOutline.AsIngestedCoordinates.VerticalUnitID
+SeismicLineGeometry  →  FirstLocation.AsIngestedCoordinates.VerticalUnitID
+SeismicLineGeometry  →  LastLocation.AsIngestedCoordinates.VerticalUnitID
 SeismicTraceData  →  LiveTraceOutline.AsIngestedCoordinates.VerticalUnitID
 Wellbore  →  GeographicBottomHoleLocation.AsIngestedCoordinates.VerticalUnitID
 Wellbore  →  ProjectedBottomHoleLocation.AsIngestedCoordinates.VerticalUnitID
 }
 abstract "AbstractVectorHeaderMapping" <<abstract>> {
 File.CompressedVectorHeaders  →  VectorHeaderMapping[].UoM
+FileCollection.SEGD  →  VectorHeaderMapping[].UoM
 FileCollection.SEGY  →  VectorHeaderMapping[].UoM
 SEGY-HeaderMappingTemplate  →  VectorHeaderMapping[].UoM
 }
@@ -139,24 +146,136 @@ RockSampleAnalysis  →  Parameters[].DataQuantityParameterUOMID
 abstract "AbstractWorkProductComponent" <<abstract>> {
 Activity  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
 Activity  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
+AquiferInterpretation  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
+AquiferInterpretation  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
+ColumnBasedTable  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
+ColumnBasedTable  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
 DataQuality  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
 DataQuality  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
+Document  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
+Document  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
+EarthModelInterpretation  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
+EarthModelInterpretation  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
+FaultInterpretation  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
+FaultInterpretation  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
 FaultSystem  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
 FaultSystem  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
+FluidBoundaryInterpretation  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
+FluidBoundaryInterpretation  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
+FormationIntegrityTest  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
+FormationIntegrityTest  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
+GenericImage  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
+GenericImage  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
+GenericProperty  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
+GenericProperty  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
+GenericRepresentation  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
+GenericRepresentation  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
 GeoReferencedImage  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
 GeoReferencedImage  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
+GeobodyBoundaryInterpretation  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
+GeobodyBoundaryInterpretation  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
+GeobodyInterpretation  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
+GeobodyInterpretation  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
+GeologicUnitOccurrenceInterpretation  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
+GeologicUnitOccurrenceInterpretation  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
+GpGridRepresentation  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
+GpGridRepresentation  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
+GridConnectionSetRepresentation  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
+GridConnectionSetRepresentation  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
+HorizonInterpretation  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
+HorizonInterpretation  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
+IjkGridNumericalAquiferRepresentation  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
+IjkGridNumericalAquiferRepresentation  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
+IjkGridRepresentation  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
+IjkGridRepresentation  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
+LocalBoundaryFeature  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
+LocalBoundaryFeature  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
+LocalModelCompoundCrs  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
+LocalModelCompoundCrs  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
+LocalModelFeature  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
+LocalModelFeature  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
+LocalRockVolumeFeature  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
+LocalRockVolumeFeature  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
+NotionalSeismicLine  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
+NotionalSeismicLine  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
+PPFGDataset  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
+PPFGDataset  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
+PersistedCollection  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
+PersistedCollection  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
+PlannedLithology  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
+PlannedLithology  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
 ProcessedInSAR  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
 ProcessedInSAR  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
+ReservoirCompartmentInterpretation  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
+ReservoirCompartmentInterpretation  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
+RockFluidOrganizationInterpretation  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
+RockFluidOrganizationInterpretation  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
+RockFluidUnitInterpretation  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
+RockFluidUnitInterpretation  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
+RockImage  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
+RockImage  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
 RockSampleAnalysis  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
 RockSampleAnalysis  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
+SealedSurfaceFramework  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
+SealedSurfaceFramework  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
+SealedVolumeFramework  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
+SealedVolumeFramework  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
+SeismicAcquisitionDocuments  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
+SeismicAcquisitionDocuments  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
 SeismicBinGrid  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
 SeismicBinGrid  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
+SeismicFault  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
+SeismicFault  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
+SeismicFieldTraceData  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
+SeismicFieldTraceData  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
+SeismicHorizon  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
+SeismicHorizon  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
+SeismicLineGeometry  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
+SeismicLineGeometry  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
 SeismicTraceData  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
 SeismicTraceData  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
-SoilGasMonitoring  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
-SoilGasMonitoring  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
+StratigraphicColumn  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
+StratigraphicColumn  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
+StratigraphicColumnRankInterpretation  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
+StratigraphicColumnRankInterpretation  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
+StratigraphicUnitInterpretation  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
+StratigraphicUnitInterpretation  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
+StructuralOrganizationInterpretation  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
+StructuralOrganizationInterpretation  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
+SubRepresentation  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
+SubRepresentation  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
+TimeSeries  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
+TimeSeries  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
+TubularAssembly  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
+TubularAssembly  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
+TubularComponent  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
+TubularComponent  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
+TubularUmbilical  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
+TubularUmbilical  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
+UnsealedSurfaceFramework  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
+UnsealedSurfaceFramework  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
+UnstructuredColumnLayerGridRepresentation  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
+UnstructuredColumnLayerGridRepresentation  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
+UnstructuredGridRepresentation  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
+UnstructuredGridRepresentation  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
 VelocityModeling  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
 VelocityModeling  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
+VoidageGroupInterpretation  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
+VoidageGroupInterpretation  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
+WellLog  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
+WellLog  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
+WellboreIntervalSet  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
+WellboreIntervalSet  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
+WellboreMarkerSet  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
+WellboreMarkerSet  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
+WellboreTrajectory  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
+WellboreTrajectory  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
+}
+}
+package "content Entities" as Content <<frame>>
+{
+class "SeismicHistogram" <<content>> {
+AmplitudeUnitOfMeasureID
 }
 }
 package "master-data Entities" as MasterData <<frame>>
@@ -240,6 +359,9 @@ Curves[].CurveUOM
 class "RockSampleAnalysis" <<work-product-component>> {
 RCAMeasurements[].OtherMeasurements[].UnitOfMeasureID
 }
+class "SeismicFieldTraceData" <<work-product-component>> {
+TraceDomainUOM
+}
 class "SeismicHorizon" <<work-product-component>> {
 SeismicAttributes[].SeismicAttributeUOM
 SeismicDomainUOM
@@ -262,10 +384,11 @@ class "WellboreTrajectory" <<work-product-component>> {
 AvailableTrajectoryStationProperties[].StationPropertyUnitID
 }
 }
-"Abstract" -->  "UnitOfMeasure" 
-"MasterData" -->  "UnitOfMeasure" 
-"ReferenceData" -->  "UnitOfMeasure" 
-"WorkProductComponent" -->  "UnitOfMeasure" 
+"Abstract" -->  "UnitOfMeasure"
+"Content" -->  "UnitOfMeasure"
+"MasterData" -->  "UnitOfMeasure"
+"ReferenceData" -->  "UnitOfMeasure"
+"WorkProductComponent" -->  "UnitOfMeasure"
 abstract "AbstractReferenceType" <<Abstraction>>
 "UnitOfMeasure" -right-|>  "AbstractReferenceType"
 }

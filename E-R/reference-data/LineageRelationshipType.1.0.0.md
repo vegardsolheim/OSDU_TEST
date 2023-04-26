@@ -10,9 +10,10 @@ Used by LineageAssertion to describe the nature of the line of descent of a work
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
+* Reference value workbook [LineageRelationshipType.1.0.0.xlsx](../../ReferenceValues/Published/LineageRelationshipType.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema LineageRelationshipType.1.0.0.json](../../Authoring/reference-data/LineageRelationshipType.1.0.0.json)
 * Link to &rarr; [Generated Schema LineageRelationshipType.1.0.0.json](../../Generated/reference-data/LineageRelationshipType.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource LineageRelationshipType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//reference-data/LineageRelationshipType.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource LineageRelationshipType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/LineageRelationshipType.1.0.0.json)
 * Link to &rarr; [Example Record LineageRelationshipType.1.0.0.json](../../Examples/reference-data/LineageRelationshipType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -122,6 +123,7 @@ Used by LineageAssertion to describe the nature of the line of descent of a work
 * Governance: FIXED
 * The table below shows all 3 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [LineageRelationshipType](../../ReferenceValues/Manifests/reference-data/FIXED/LineageRelationshipType.1.0.0.json).
+* Link to the reference value workbook for &rarr; [LineageRelationshipType.1.0.0.xlsx](../../ReferenceValues/Published/LineageRelationshipType.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--LineageRelationshipType:`|Code|Name|Alias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
@@ -140,12 +142,15 @@ Used by LineageAssertion to describe the nature of the line of descent of a work
 | Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
 | Referred to by | [AbstractWorkProductComponent.1.0.0](../abstract/AbstractWorkProductComponent.1.0.0.md) | LineageAssertions[].LineageRelationshipType | many (as array) |  |
 | Referred to by | [AbstractWorkProductComponent.1.1.0](../abstract/AbstractWorkProductComponent.1.1.0.md) | LineageAssertions[].LineageRelationshipType | many (as array) |  |
+| Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
 | Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
+| Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericWorkProduct.1.0.0](../manifest/GenericWorkProduct.1.0.0.md) | LineageAssertions[].LineageRelationshipType | many (as array) |  |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [WorkProduct.1.0.0](../work-product/WorkProduct.1.0.0.md) | LineageAssertions[].LineageRelationshipType | many (as array) |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

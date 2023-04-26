@@ -10,9 +10,10 @@ Used to describe the resource curation statuses.
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
+* Reference value workbook [ResourceCurationStatus.1.0.0.xlsx](../../ReferenceValues/Published/ResourceCurationStatus.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema ResourceCurationStatus.1.0.0.json](../../Authoring/reference-data/ResourceCurationStatus.1.0.0.json)
 * Link to &rarr; [Generated Schema ResourceCurationStatus.1.0.0.json](../../Generated/reference-data/ResourceCurationStatus.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource ResourceCurationStatus.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//reference-data/ResourceCurationStatus.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource ResourceCurationStatus.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/ResourceCurationStatus.1.0.0.json)
 * Link to &rarr; [Example Record ResourceCurationStatus.1.0.0.json](../../Examples/reference-data/ResourceCurationStatus.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -122,6 +123,7 @@ Used to describe the resource curation statuses.
 * Governance: FIXED
 * The table below shows all 3 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [ResourceCurationStatus](../../ReferenceValues/Manifests/reference-data/FIXED/ResourceCurationStatus.1.0.0.json).
+* Link to the reference value workbook for &rarr; [ResourceCurationStatus.1.0.0.xlsx](../../ReferenceValues/Published/ResourceCurationStatus.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--ResourceCurationStatus:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
@@ -139,11 +141,14 @@ Used to describe the resource curation statuses.
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractCommonResources.1.0.0](../abstract/AbstractCommonResources.1.0.0.md) | ResourceCurationStatus | one |  |
 | Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
 | Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
+| Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

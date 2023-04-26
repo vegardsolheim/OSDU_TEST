@@ -10,10 +10,11 @@ A set of data quality rules to assess a specific aspect in the trustworthiness o
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
+* Reference value workbook [DataRuleDimensionType.1.0.0.xlsx](../../ReferenceValues/Published/DataRuleDimensionType.1.0.0.xlsx)
 * Link to &rarr; Proposal workbook [schema-DataRuleDimensionType.1.0.0.xlsx](../../Proposals/reference-data/schema-DataRuleDimensionType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema DataRuleDimensionType.1.0.0.json](../../Authoring/reference-data/DataRuleDimensionType.1.0.0.json)
 * Link to &rarr; [Generated Schema DataRuleDimensionType.1.0.0.json](../../Generated/reference-data/DataRuleDimensionType.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource DataRuleDimensionType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//reference-data/DataRuleDimensionType.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource DataRuleDimensionType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/DataRuleDimensionType.1.0.0.json)
 * Link to &rarr; [Example Record DataRuleDimensionType.1.0.0.json](../../Examples/reference-data/DataRuleDimensionType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 * Link to worked examples in context &rarr; [Topic: Usage of `work-product-component--DataQuality`](../../Examples/WorkedExamples/DataQuality/README.md)
 
@@ -133,18 +134,19 @@ A set of data quality rules to assess a specific aspect in the trustworthiness o
 * Governance: OPEN
 * The table below shows all 9 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [DataRuleDimensionType](../../ReferenceValues/Manifests/reference-data/OPEN/DataRuleDimensionType.1.0.0.json).
+* Link to the reference value workbook for &rarr; [DataRuleDimensionType.1.0.0.xlsx](../../ReferenceValues/Published/DataRuleDimensionType.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--DataRuleDimensionType:`|Code|Name|Alias|Description|AttributionAuthority|AttributionPublication|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|Accuracy|Accuracy|Accuracy|-|is the data correctly representing the real world entity or event?|W3C|https://www.w3.org/TR/2015/WD-vocab-dqv-20151217/dqvdiff-20151214.html#DimentsionsMetricsHints|Workbook Published/DataRuleDimensionType.1.0.0.xlsx; commit SHA 9a7b564b.|2022-03-24T10:01:35-05:00|
-|Availability|Availability|Availability|-|Can the data be accessed now and over time?|W3C|https://www.w3.org/TR/2015/WD-vocab-dqv-20151217/dqvdiff-20151214.html#DimentsionsMetricsHints|Workbook Published/DataRuleDimensionType.1.0.0.xlsx; commit SHA 9a7b564b.|2022-03-24T10:01:35-05:00|
-|Completeness|Completeness|Completeness|-|Does the date include all the data items representing an entity or event?|W3C|https://www.w3.org/TR/2015/WD-vocab-dqv-20151217/dqvdiff-20151214.html#DimentsionsMetricsHints|Workbook Published/DataRuleDimensionType.1.0.0.xlsx; commit SHA 9a7b564b.|2022-03-24T10:01:35-05:00|
-|Conformance|Conformance|Conformance|-|Is the data following accepted standards?|W3C|https://www.w3.org/TR/2015/WD-vocab-dqv-20151217/dqvdiff-20151214.html#DimentsionsMetricsHints|Workbook Published/DataRuleDimensionType.1.0.0.xlsx; commit SHA 9a7b564b.|2022-03-24T10:01:35-05:00|
-|Consistency|Consistency|Consistency|-|Is the data not containing contradictions?|W3C|https://www.w3.org/TR/2015/WD-vocab-dqv-20151217/dqvdiff-20151214.html#DimentsionsMetricsHints|Workbook Published/DataRuleDimensionType.1.0.0.xlsx; commit SHA 9a7b564b.|2022-03-24T10:01:35-05:00|
-|Processability|Processability|Processability|-|Is the data machine readable?|W3C|https://www.w3.org/TR/2015/WD-vocab-dqv-20151217/dqvdiff-20151214.html#DimentsionsMetricsHints|Workbook Published/DataRuleDimensionType.1.0.0.xlsx; commit SHA 9a7b564b.|2022-03-24T10:01:35-05:00|
-|Relevance|Relevance|Relevance|-|Does the dataset include an appropriate amount of data?|W3C|https://www.w3.org/TR/2015/WD-vocab-dqv-20151217/dqvdiff-20151214.html#DimentsionsMetricsHints|Workbook Published/DataRuleDimensionType.1.0.0.xlsx; commit SHA 9a7b564b.|2022-03-24T10:01:35-05:00|
-|Statistics|Statistics|Statistics|-|Data assessment is based on a statistical analysis (outliers are identified).|W3C|https://www.w3.org/TR/2015/WD-vocab-dqv-20151217/dqvdiff-20151214.html#DimentsionsMetricsHints|Workbook Published/DataRuleDimensionType.1.0.0.xlsx; commit SHA 9a7b564b.|2022-03-24T10:01:35-05:00|
-|Timeliness|Timeliness|Timeliness|-|is the data representing the actual situation and is it published soon enough?|W3C|https://www.w3.org/TR/2015/WD-vocab-dqv-20151217/dqvdiff-20151214.html#DimentsionsMetricsHints|Workbook Published/DataRuleDimensionType.1.0.0.xlsx; commit SHA 9a7b564b.|2022-03-24T10:01:35-05:00|
+|Accuracy|Accuracy|Accuracy|-|is the data correctly representing the real world entity or event?|W3C|https://www.w3.org/TR/vocab-dqv/#DimentsionsMetricsHints|Workbook ReferenceValues/Published/DataRuleDimensionType.1.0.0.xlsx; commit SHA 788bdcfd.|2023-02-09T15:51:32+00:00|
+|Availability|Availability|Availability|-|Can the data be accessed now and over time?|W3C|https://www.w3.org/TR/vocab-dqv/#DimentsionsMetricsHints|Workbook ReferenceValues/Published/DataRuleDimensionType.1.0.0.xlsx; commit SHA 788bdcfd.|2023-02-09T15:51:32+00:00|
+|Completeness|Completeness|Completeness|-|Does the date include all the data items representing an entity or event?|W3C|https://www.w3.org/TR/vocab-dqv/#DimentsionsMetricsHints|Workbook ReferenceValues/Published/DataRuleDimensionType.1.0.0.xlsx; commit SHA 788bdcfd.|2023-02-09T15:51:32+00:00|
+|Conformance|Conformance|Conformance|-|Is the data following accepted standards?|W3C|https://www.w3.org/TR/vocab-dqv/#DimentsionsMetricsHints|Workbook ReferenceValues/Published/DataRuleDimensionType.1.0.0.xlsx; commit SHA 788bdcfd.|2023-02-09T15:51:32+00:00|
+|Consistency|Consistency|Consistency|-|Is the data not containing contradictions?|W3C|https://www.w3.org/TR/vocab-dqv/#DimentsionsMetricsHints|Workbook ReferenceValues/Published/DataRuleDimensionType.1.0.0.xlsx; commit SHA 788bdcfd.|2023-02-09T15:51:32+00:00|
+|Processability|Processability|Processability|-|Is the data machine readable?|W3C|https://www.w3.org/TR/vocab-dqv/#DimentsionsMetricsHints|Workbook ReferenceValues/Published/DataRuleDimensionType.1.0.0.xlsx; commit SHA 788bdcfd.|2023-02-09T15:51:32+00:00|
+|Relevance|Relevance|Relevance|-|Does the dataset include an appropriate amount of data?|W3C|https://www.w3.org/TR/vocab-dqv/#DimentsionsMetricsHints|Workbook ReferenceValues/Published/DataRuleDimensionType.1.0.0.xlsx; commit SHA 788bdcfd.|2023-02-09T15:51:32+00:00|
+|Statistics|Statistics|Statistics|-|Data assessment is based on a statistical analysis (outliers are identified).|W3C|https://www.w3.org/TR/vocab-dqv/#DimentsionsMetricsHints|Workbook ReferenceValues/Published/DataRuleDimensionType.1.0.0.xlsx; commit SHA 788bdcfd.|2023-02-09T15:51:32+00:00|
+|Timeliness|Timeliness|Timeliness|-|is the data representing the actual situation and is it published soon enough?|W3C|https://www.w3.org/TR/vocab-dqv/#DimentsionsMetricsHints|Workbook ReferenceValues/Published/DataRuleDimensionType.1.0.0.xlsx; commit SHA 788bdcfd.|2023-02-09T15:51:32+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -155,11 +157,14 @@ A set of data quality rules to assess a specific aspect in the trustworthiness o
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
 | Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
+| Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [QualityDataRule.1.1.0](QualityDataRule.1.1.0.md) | DataRuleDimensionTypeID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

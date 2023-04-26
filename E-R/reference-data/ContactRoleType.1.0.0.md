@@ -10,10 +10,11 @@ Role of the contact within the associated organisation, such as Account owner, S
 * Schema status: PUBLISHED
 * Governance Authorities: Energistics
 * Reference value type, governance model: OPEN
+* Reference value workbook [ContactRoleType.1.0.0.xlsx](../../ReferenceValues/Published/ContactRoleType.1.0.0.xlsx)
 * Link to &rarr; Proposal workbook [schema-ContactRoleType.1.0.0.xlsx](../../Proposals/reference-data/schema-ContactRoleType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema ContactRoleType.1.0.0.json](../../Authoring/reference-data/ContactRoleType.1.0.0.json)
 * Link to &rarr; [Generated Schema ContactRoleType.1.0.0.json](../../Generated/reference-data/ContactRoleType.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource ContactRoleType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//reference-data/ContactRoleType.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource ContactRoleType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/ContactRoleType.1.0.0.json)
 * Link to &rarr; [Example Record ContactRoleType.1.0.0.json](../../Examples/reference-data/ContactRoleType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -132,6 +133,7 @@ Role of the contact within the associated organisation, such as Account owner, S
 * Governance: OPEN
 * The table below shows all 7 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [ContactRoleType](../../ReferenceValues/Manifests/reference-data/OPEN/ContactRoleType.1.0.0.json).
+* Link to the reference value workbook for &rarr; [ContactRoleType.1.0.0.xlsx](../../ReferenceValues/Published/ContactRoleType.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--ContactRoleType:`|Code|Name|Alias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
@@ -152,12 +154,16 @@ Role of the contact within the associated organisation, such as Account owner, S
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractContact.1.0.0](../abstract/AbstractContact.1.0.0.md) | RoleTypeID | one |  |
+| Referred to by | [AbstractContact.1.1.0](../abstract/AbstractContact.1.1.0.md) | RoleTypeID | one |  |
 | Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
 | Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
+| Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

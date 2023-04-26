@@ -1,6 +1,6 @@
 {
   "id": "partition-id:work-product-component--WellboreIntervalSet:15-3-7-Intervals-",
-  "kind": "osdu:wks:work-product-component--WellboreIntervalSet:1.0.0",
+  "kind": "osdu:wks:work-product-component--WellboreIntervalSet:1.1.0",
   "version": 1562066009929332,
   "acl": {
     "owners": [
@@ -83,7 +83,7 @@
         ],
         "StartMeasuredDepth": 3752.0,
         "StartSubSeaVerticalDepth": 3733.93,
-        "StartIntervalName": "Top Rødby",
+        "StartIntervalName": "Top R\u00f8dby",
         "StartMarkerSetID": "partition-id:work-product-component--WellboreMarkerSet:15-3-7-SingleRank-:",
         "StartMarkerID": "f3b7116a-09ee-4d55-b92f-09864e811cd5",
         "StartBoundaryInterpretationID": "partition-id:work-product-component--HorizonInterpretation:Top-Roedby-:",
@@ -107,7 +107,7 @@
         "StartBoundaryInterpretationID": "partition-id:work-product-component--HorizonInterpretation:Top-Sola-:",
         "StopMeasuredDepth": 3895.0,
         "StopSubSeaVerticalDepth": 3876.91,
-        "StopIntervalName": "Top Åsgard",
+        "StopIntervalName": "Top \u00c5sgard",
         "StopMarkerSetID": "partition-id:work-product-component--WellboreMarkerSet:15-3-7-SingleRank-:",
         "StopMarkerID": "6ceea2d0-6238-4d65-bc87-8bc183e03180",
         "StopBoundaryInterpretationID": "partition-id:work-product-component--HorizonInterpretation:Top-Aasgard-:"
@@ -119,12 +119,12 @@
         ],
         "StartMeasuredDepth": 3895.0,
         "StartSubSeaVerticalDepth": 3876.91,
-        "StartIntervalName": "Top Åsgard",
+        "StartIntervalName": "Top \u00c5sgard",
         "StartMarkerSetID": "partition-id:work-product-component--WellboreMarkerSet:15-3-7-SingleRank-:",
         "StartMarkerID": "6ceea2d0-6238-4d65-bc87-8bc183e03180",
         "StartBoundaryInterpretationID": "partition-id:work-product-component--HorizonInterpretation:Top-Aasgard-:",
         "StopMeasuredDepth": 4049.0,
-        "StopSubSeaVerticalDepth": 4030.90,
+        "StopSubSeaVerticalDepth": 4030.9,
         "StopIntervalName": "Top Draupne",
         "StopMarkerSetID": "partition-id:work-product-component--WellboreMarkerSet:15-3-7-SingleRank-:",
         "StopMarkerID": "a580a3bb-c2db-4845-bbc1-050b417307c0",
@@ -136,7 +136,7 @@
           "partition-id:work-product-component--StratigraphicUnitInterpretation:Draupne-:"
         ],
         "StartMeasuredDepth": 4049.0,
-        "StartSubSeaVerticalDepth": 4030.90,
+        "StartSubSeaVerticalDepth": 4030.9,
         "StartIntervalName": "Top Draupne",
         "StartMarkerSetID": "partition-id:work-product-component--WellboreMarkerSet:15-3-7-SingleRank-:",
         "StartMarkerID": "a580a3bb-c2db-4845-bbc1-050b417307c0",

@@ -10,11 +10,12 @@ Profile Type [Well Profile Type, Wellbore Trajectory Type] is the general geomet
 * Schema status: PUBLISHED
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
+* Reference value workbook [WellboreTrajectoryType.1.0.0.xlsx](../../ReferenceValues/Published/WellboreTrajectoryType.1.0.0.xlsx)
 * **Migration Guide (M12)** [`osdu:wks:reference-data--WellboreTrajectoryType:1.0.0`](../../Guides/MigrationGuides/M12/WellboreTrajectoryType.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-WellboreTrajectoryType.1.0.0.xlsx](../../Proposals/reference-data/schema-WellboreTrajectoryType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema WellboreTrajectoryType.1.0.0.json](../../Authoring/reference-data/WellboreTrajectoryType.1.0.0.json)
 * Link to &rarr; [Generated Schema WellboreTrajectoryType.1.0.0.json](../../Generated/reference-data/WellboreTrajectoryType.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource WellboreTrajectoryType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//reference-data/WellboreTrajectoryType.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource WellboreTrajectoryType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/WellboreTrajectoryType.1.0.0.json)
 * Link to &rarr; [Example Record WellboreTrajectoryType.1.0.0.json](../../Examples/reference-data/WellboreTrajectoryType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -133,6 +134,7 @@ Profile Type [Well Profile Type, Wellbore Trajectory Type] is the general geomet
 * Governance: OPEN
 * The table below shows all 11 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [WellboreTrajectoryType](../../ReferenceValues/Manifests/reference-data/OPEN/WellboreTrajectoryType.1.0.0.json).
+* Link to the reference value workbook for &rarr; [WellboreTrajectoryType.1.0.0.xlsx](../../ReferenceValues/Published/WellboreTrajectoryType.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--WellboreTrajectoryType:`|Code|Name|Alias|Description|AttributionAuthority|AttributionPublication|Source|CommitDate|NameAlias|InactiveIndicator|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -142,8 +144,8 @@ Profile Type [Well Profile Type, Wellbore Trajectory Type] is the general geomet
 |Horizontal.ToeUp|Horizontal.ToeUp|Horizontal.Toe-up|-|A Toe-up Horizontal wellbore is inclined slightly upwards from the heel to the toe.|PPDM WSC v3|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|Workbook Published/WellboreTrajectoryType.1.0.0.xlsx; commit SHA f15fa6a4.|2022-04-27T12:05:47+02:00|-|-|
 |Horizontal.Undulating|Horizontal.Undulating|Horizontal.Undulating|-|An Undulating Horizontal wellbore has a wave-like shape from the heel to the toe. This value overrides Toe-up, Toe-down or Level.|PPDM WSC v3|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|Workbook Published/WellboreTrajectoryType.1.0.0.xlsx; commit SHA f15fa6a4.|2022-04-27T12:05:47+02:00|-|-|
 |Horizontal|Horizontal|Horizontal|-|A general L-shape and a significant distance near the terminus is generally perpendicular to the vertical plane.|PPDM WSC v3|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|Workbook Published/WellboreTrajectoryType.1.0.0.xlsx; commit SHA f15fa6a4.|2022-04-27T12:05:47+02:00|-|-|
-|Inclined.DeepInclined|Inclined.DeepInclined|Inclined.Deep Inclined|-|The wellbore is vertical for a significant distance near the surface and deviates from vertical before the terminus.|PPDM WSC v3|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|Workbook Published/WellboreTrajectoryType.1.0.0.xlsx; commit SHA f15fa6a4.|2022-04-27T12:05:47+02:00|-|-|
-|Inclined.SlantHole|Inclined.SlantHole|Inclined.Slant Hole|-|The wellbore deviates from vertical for a significant distance near the surface. The path near the terminus may be deviated or vertical.|PPDM WSC v3|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|Workbook Published/WellboreTrajectoryType.1.0.0.xlsx; commit SHA f15fa6a4.|2022-04-27T12:05:47+02:00|-|-|
+|Inclined.DeepInclined|Inclined.DeepInclined|Inclined.Deep inclined|-|The wellbore is vertical for a significant distance near the surface and deviates from vertical before the terminus.|PPDM WSC v3|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|Workbook ReferenceValues/Published/WellboreTrajectoryType.1.0.0.xlsx; commit SHA ad1bf0bf.|2022-12-21T08:41:03+01:00|-|-|
+|Inclined.SlantHole|Inclined.SlantHole|Inclined.Slant hole|-|The wellbore deviates from vertical for a significant distance near the surface. The path near the terminus may be deviated or vertical.|PPDM WSC v3|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|Workbook ReferenceValues/Published/WellboreTrajectoryType.1.0.0.xlsx; commit SHA ad1bf0bf.|2022-12-21T08:41:03+01:00|-|-|
 |Inclined.SType|Inclined.SType|Inclined.S-type|-|An S-type hole has an S-shaped path.|PPDM WSC v3|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|Workbook Published/WellboreTrajectoryType.1.0.0.xlsx; commit SHA f15fa6a4.|2022-04-27T12:05:47+02:00|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"S-shaped",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:IndustryName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|-|
 |Inclined|Inclined|Inclined|-|Deviates significantly from the vertical plane but is not Horizontal.|PPDM WSC v3|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|Workbook Published/WellboreTrajectoryType.1.0.0.xlsx; commit SHA f15fa6a4.|2022-04-27T12:05:47+02:00|-|-|
 |Vertical|Vertical|Vertical|-|Does not deviate significantly from the vertical plane.|PPDM WSC v3|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|Workbook Published/WellboreTrajectoryType.1.0.0.xlsx; commit SHA f15fa6a4.|2022-04-27T12:05:47+02:00|-|-|
@@ -157,11 +159,14 @@ Profile Type [Well Profile Type, Wellbore Trajectory Type] is the general geomet
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
 | Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
+| Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [Wellbore.1.0.0](../master-data/Wellbore.1.0.0.md) | TrajectoryTypeID | one |  |
 | Referred to by | [Wellbore.1.1.0](../master-data/Wellbore.1.1.0.md) | TrajectoryTypeID | one |  |
 | Referred to by | [Wellbore.1.1.0](../master-data/Wellbore.1.1.0.md) | WellboreTrajectoryTypeID | one |  |
@@ -169,6 +174,8 @@ Profile Type [Well Profile Type, Wellbore Trajectory Type] is the general geomet
 | Referred to by | [Wellbore.1.1.1](../master-data/Wellbore.1.1.1.md) | WellboreTrajectoryTypeID | one |  |
 | Referred to by | [Wellbore.1.2.0](../master-data/Wellbore.1.2.0.md) | TrajectoryTypeID | one |  |
 | Referred to by | [Wellbore.1.2.0](../master-data/Wellbore.1.2.0.md) | WellboreTrajectoryTypeID | one |  |
+| Referred to by | [Wellbore.1.3.0](../master-data/Wellbore.1.3.0.md) | TrajectoryTypeID | one |  |
+| Referred to by | [Wellbore.1.3.0](../master-data/Wellbore.1.3.0.md) | WellboreTrajectoryTypeID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

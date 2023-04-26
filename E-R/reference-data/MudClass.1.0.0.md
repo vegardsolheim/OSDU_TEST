@@ -10,10 +10,11 @@ The status of the fluid liquid. Proposed reference values: water based, oil base
 * Schema status: PUBLISHED
 * Governance Authorities: osdu
 * Reference value type, governance model: OPEN
+* Reference value workbook [MudClass.1.0.0.xlsx](../../ReferenceValues/Published/MudClass.1.0.0.xlsx)
 * Link to &rarr; Proposal workbook [schema-MudClass.1.0.0.xlsx](../../Proposals/reference-data/schema-MudClass.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema MudClass.1.0.0.json](../../Authoring/reference-data/MudClass.1.0.0.json)
 * Link to &rarr; [Generated Schema MudClass.1.0.0.json](../../Generated/reference-data/MudClass.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource MudClass.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//reference-data/MudClass.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource MudClass.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/MudClass.1.0.0.json)
 * Link to &rarr; [Example Record MudClass.1.0.0.json](../../Examples/reference-data/MudClass.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -132,6 +133,7 @@ The status of the fluid liquid. Proposed reference values: water based, oil base
 * Governance: OPEN
 * The table below shows all 5 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [MudClass](../../ReferenceValues/Manifests/reference-data/OPEN/MudClass.1.0.0.json).
+* Link to the reference value workbook for &rarr; [MudClass.1.0.0.xlsx](../../ReferenceValues/Published/MudClass.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--MudClass:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
@@ -151,13 +153,16 @@ The status of the fluid liquid. Proposed reference values: water based, oil base
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
 | Referred to by | [BHARun.1.0.0](../master-data/BHARun.1.0.0.md) | DrillingParams[].MudClass | many (as array) |  |
+| Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
 | Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [FluidsReport.1.0.0](../master-data/FluidsReport.1.0.0.md) | Fluid[].MudClass | many (as array) |  |
 | Referred to by | [FluidsReport.1.1.0](../master-data/FluidsReport.1.1.0.md) | Fluid[].MudClass | many (as array) |  |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
+| Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

@@ -10,10 +10,11 @@ The reference value type defining a column position in a stratigraphic chart, wh
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
+* Reference value workbook [StratigraphicColumnRankUnitType.1.0.0.xlsx](../../ReferenceValues/Published/StratigraphicColumnRankUnitType.1.0.0.xlsx)
 * Link to &rarr; Proposal workbook [schema-StratigraphicColumnRankUnitType.1.0.0.xlsx](../../Proposals/reference-data/schema-StratigraphicColumnRankUnitType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema StratigraphicColumnRankUnitType.1.0.0.json](../../Authoring/reference-data/StratigraphicColumnRankUnitType.1.0.0.json)
 * Link to &rarr; [Generated Schema StratigraphicColumnRankUnitType.1.0.0.json](../../Generated/reference-data/StratigraphicColumnRankUnitType.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource StratigraphicColumnRankUnitType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//reference-data/StratigraphicColumnRankUnitType.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource StratigraphicColumnRankUnitType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/StratigraphicColumnRankUnitType.1.0.0.json)
 * Link to &rarr; [Example Record StratigraphicColumnRankUnitType.1.0.0.json](../../Examples/reference-data/StratigraphicColumnRankUnitType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 * Link to worked examples in context &rarr; [Topic: ChronoStratigraphy](../../Examples/WorkedExamples/ChronoStratigraphy/README.md)
 
@@ -135,6 +136,7 @@ The reference value type defining a column position in a stratigraphic chart, wh
 * Governance: OPEN
 * The table below shows all 15 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [StratigraphicColumnRankUnitType](../../ReferenceValues/Manifests/reference-data/OPEN/StratigraphicColumnRankUnitType.1.0.0.json).
+* Link to the reference value workbook for &rarr; [StratigraphicColumnRankUnitType.1.0.0.xlsx](../../ReferenceValues/Published/StratigraphicColumnRankUnitType.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--StratigraphicColumnRankUnitType:`|Code|Name|Alias|Description|NameAlias|AttributionPublication|Rank|StratigraphicRoleTypeID|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -164,13 +166,17 @@ The reference value type defining a column position in a stratigraphic chart, wh
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
 | Referred to by | [ChronoStratigraphy.1.0.0](ChronoStratigraphy.1.0.0.md) | StratigraphicColumnRankUnitTypeID | one |  |
+| Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
 | Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
+| Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [StratigraphicColumnRankInterpretation.1.0.0](../work-product-component/StratigraphicColumnRankInterpretation.1.0.0.md) | StratigraphicColumnRankUnitType | one |  |
 | Referred to by | [StratigraphicColumnRankInterpretation.1.1.0](../work-product-component/StratigraphicColumnRankInterpretation.1.1.0.md) | StratigraphicColumnRankUnitType | one |  |
+| Referred to by | [StratigraphicColumnRankInterpretation.1.2.0](../work-product-component/StratigraphicColumnRankInterpretation.1.2.0.md) | StratigraphicColumnRankUnitType | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

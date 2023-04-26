@@ -10,7 +10,7 @@ from Scripts.Logger import Logger
 from Scripts.Utility import Utility
 from Scripts.EntityTypeToMarkdown import EntityTypeToMarkdown
 from Scripts.WorkedExamples import WorkedExamples
-from Scripts.ChangeReport import ChangeReport
+from Scripts.ChangeReport import ChangeReport, MigrationGuide
 from Scripts.EntityDependencies import EntityDependencies
 from Scripts.ReferenceValueManifestReader import ReferenceValueManifestReader
 from Scripts.IndexerHintsReport import IndexerHintsReport
@@ -23,6 +23,7 @@ from Scripts.SchemaInfo import SchemaInfo
 from Scripts.EntityInfo import EntityInfo
 from Scripts.ErDiagram import SimpleErDiagram
 from Scripts.ItemsRequiringUpdates import ItemsRequiringUpdates
+from Scripts.DomainManagement import DomainDescriptions
 
 
 class Report(object):
@@ -43,9 +44,6 @@ class Report(object):
                Constants.PATTERN, 'format',
                Constants.OSDU_FOR_TAG, Constants.OSDU_INDEXING_TAG, Constants.OSDU_DERIVED_TAG,
                Constants.X_NATURAL_KEY, Constants.EXAMPLE]
-    COLUMN_HS = ['Cumulative Name', 'Parent Type', 'Value Type', 'Required?', 'Title', 'Description',
-                 'Pattern',
-                 'Format', 'Frame of Reference', 'Indexing hint', 'Derived', 'Natural key', 'Example']
     RIGHT_ARROW_SEPARATOR = ' &rarr; '
     RELATIONSHIP = '{}' + RIGHT_ARROW_SEPARATOR + '[{}]({})'
     RV_COLUMNS = ['Name', 'Code', 'Description', 'Authority', 'Publication']
@@ -55,6 +53,7 @@ class Report(object):
     STRIKE = '~~'
     FMT = '* [{}]({})'
     COMMUNITY_LINK = True
+    TOTAL_COUNT = 'Total number of schemas in this group-type: {}'
 
     def __init__(self, entity: str, dependencies: dict, workbook_reader: ReferenceValueManifestReader,
                  suppressed_items: list):
@@ -107,7 +106,7 @@ class Report(object):
         if Constants.DEPRECATED in schema.get(Constants.DESCRIPTION):
             lines.append('* **_Warning: Stop using this entity._**')
         lines.append(f'* Source `kind` (`{Constants.X_SCHEMA_SOURCE}`): `{kind}`')
-        lines.extend(self.__report_type_meta(schema))
+        lines.extend(self.__report_type_meta(schema, md_path))
         self.__links_to_json_schemas(kind, entity, path, md_path, lines)
         self.__back_to_overview(lines)
         self.__add_diagrams(title, path, md_path, lines)
@@ -118,13 +117,13 @@ class Report(object):
              ' ', ]
         )
 
-        self.__add_table_header(lines, Report.COLUMN_HS)
+        self.__add_table_header(lines, Constants.REPORT_COLUMNS)
         for item in all_properties:
             if isinstance(item, str):  # new table
                 self.__back_to_overview(lines)
                 n += 1
                 lines.extend(['', f'## {n}. Table of {title} Data Properties, Section {item}', ''])
-                self.__add_table_header(lines, Report.COLUMN_HS)
+                self.__add_table_header(lines, Constants.REPORT_COLUMNS)
             else:
                 parts = [item[p] for p in Report.COLUMNS]
                 lines.append(self.COL_SEP + self.COL_SEP.join(parts) + self.COL_SEP)
@@ -139,6 +138,7 @@ class Report(object):
         lines.append(f'_**{license_text[0].strip()}**_ <br/>')
         lines.append(f'_{license_text[-1].strip()}_')
         Utility.save_md(lines, md_path)
+        MigrationGuide.update_guide(entity, md_path)
         ItemsRequiringUpdates.done_with_required_update(ItemsRequiringUpdates.DOCUMENTATION_MDS, md_path)
 
     def __add_diagrams(self, title: str, generated_json_path: str, md_path: str, lines: list):
@@ -238,7 +238,7 @@ class Report(object):
         )
 
     @staticmethod
-    def __report_type_meta(schema: dict) -> list:
+    def __report_type_meta(schema: dict, md_path: str) -> list:
         lines = []
         if kind := schema.get(Constants.X_SCHEMA_SOURCE):
             status = 'Never bootstrapped (not deployed)' \
@@ -255,11 +255,28 @@ class Report(object):
         if len(governance_authorities) > 0:
             lines.append(f"* Governance Authorities: {', '.join(governance_authorities)}")
         if ref_val:
-            lines.append(f'* Reference value type, governance model: {governance_model}')
+            Report.__reference_value_links(kind, governance_model, md_path, lines)
         if Constants.X_SUPPORTED_FORMATS in schema:
             formats = Constants.formatted_comma_separated_list(schema)
             lines.append(f'* Supported formats: {formats}')
         return lines
+
+    @staticmethod
+    def __reference_value_links(kind: str, model: str, md_path: str, lines: list[str]):
+        if model:
+            lines.append(f'* Reference value type, governance model: {model}')
+        search_for = f'{Constants.entity_version_from_kind(kind)}{Constants.EXCEL_EXTENSION}'
+        if xls := Utility.find_file(
+            search_for,
+            [Constants.REFERENCE_VALUES, 'Published'],
+            Constants.SCHEMA_ROOT,
+        ) or Utility.find_file(
+            search_for,
+            [Constants.REFERENCE_VALUES, *Constants.AUTHORING_FOLDER],
+            Constants.SCHEMA_ROOT,
+        ):
+            rel_path = pathlib.Path(Utility.get_relative_path(xls, os.path.dirname(md_path))).as_posix()
+            lines.append(f'* Reference value workbook [{search_for}]({rel_path})')
 
     @staticmethod
     def __get_title_and_status(entity: str, schema: dict):
@@ -581,7 +598,7 @@ class Report(object):
             t = 't'
         elif pp == Constants.TYPE:
             return Constants.OBJECT  # this kicks in for suppressed items having oneOf, ...
-        return f'(No{t} {Report.COLUMN_HS[i].lower()})'
+        return f'(No{t} {Constants.REPORT_COLUMNS[i].lower()})'
 
     def __post_process_info_column(self, i, info, pp):
         if info[pp] == '':
@@ -723,19 +740,21 @@ class Report(object):
         Report.__add_migration_note(kind, md_path, lines)
         authoring = Report.__get_authoring_schema(path, md_path)
         generated = pathlib.Path(os.path.relpath(path, os.path.dirname(md_path))).as_posix()
-        example_p = Report.__get_example_record_path(path, md_path)
+        example_ps = sorted(Report.__get_example_record_path(path, md_path), key=str)
         entity_file = EntityInfo.from_path(path).name_with_version()
         Report.__report_proposal(path, md_path, lines)
         lines.append(f'* Link to &rarr; [Authoring Schema {entity_file}{Constants.JSON_EXTENSION}]({authoring})')
         lines.append(f'* Link to &rarr; [Generated Schema {entity_file}{Constants.JSON_EXTENSION}]({generated})')
-        community_resource = f'{Constants.COMMUNITY_RESOURCES}{generated.replace("../../Generated", "")}'
+        community_resource = generated.replace('../../Generated/', Constants.COMMUNITY_RESOURCES_RELATIVE) \
+                if Report.COMMUNITY_LINK else f'{Constants.COMMUNITY_RESOURCES}{generated.replace("../../Generated/", "")}'
         lines.append(f'* Link to &rarr; [Community Schema Registration Resource '
                      f'{entity_file}{Constants.JSON_EXTENSION}]({community_resource})')
 
-        if example_p is not None:
-            lines.append(f'* Link to &rarr; [Example Record {entity_file}{Constants.JSON_EXTENSION}]({example_p})'
-                         f' **Note:** this is auto-generated and not intended to be meaningful from a '
-                         f'domain perspective.')
+        lines.extend(
+            f'* Link to &rarr; [Example Record {os.path.basename(example_p)}]({example_p}) '
+            f'**Note:** this is auto-generated and not intended to be meaningful from a domain perspective.'
+            for example_p in example_ps
+        )
         wex = WorkedExamples.get_worked_examples(kind, md_path)
         lines.extend(wex)
 
@@ -749,18 +768,20 @@ class Report(object):
         latest_superseded = EntityDependencies.ENTITY_DEPENDENCIES[entity].get(Constants.SUPERSEDED_BY_LATEST)
         if superseded and superseded != entity and superseded in EntityDependencies.ENTITY_DEPENDENCIES:
             f_entity = entity.split(Constants.SEPARATOR_UNESCAPED)[-1]
-            f_superseded = superseded.split(Constants.SEPARATOR_UNESCAPED)[-1]
-            s_md = md_path.replace(f_entity, f_superseded)
-            rel_s_md = pathlib.Path(os.path.relpath(s_md, os.path.dirname(md_path))).as_posix()
-            s_kd = EntityDependencies.ENTITY_DEPENDENCIES[superseded].get(Constants.SYS_KIND, 'Error')
+            rel_s_md, s_kd = Report.__get_superseded_md_and_kind(f_entity, superseded, md_path)
             line = f'* **Superseded by** &rarr; [`{s_kd}`]({rel_s_md})'
             if latest_superseded and latest_superseded != superseded:
-                f_latest_superseded = latest_superseded.split(Constants.SEPARATOR_UNESCAPED)[-1]
-                s_md = md_path.replace(f_entity, f_latest_superseded)
-                rel_s_md = pathlib.Path(os.path.relpath(s_md, os.path.dirname(md_path))).as_posix()
-                s_kd = EntityDependencies.ENTITY_DEPENDENCIES[latest_superseded].get(Constants.SYS_KIND, 'Error')
+                rel_s_md, s_kd = Report.__get_superseded_md_and_kind(f_entity, latest_superseded, md_path)
                 line = f'{line}; **latest version**  &rarr; [`{s_kd}`]({rel_s_md})'
             lines.append(line)
+
+    @staticmethod
+    def __get_superseded_md_and_kind(f_entity, superseded, md_path):
+        f_superseded = superseded.split(Constants.SEPARATOR_UNESCAPED)[-1]
+        s_md = md_path.replace(f_entity, f_superseded)
+        rel_s_md = pathlib.Path(os.path.relpath(s_md, os.path.dirname(md_path))).as_posix()
+        s_kd = EntityDependencies.ENTITY_DEPENDENCIES[superseded].get(Constants.SYS_KIND, 'Error')
+        return rel_s_md, s_kd
 
     def __find_relations_by_cumulative(self, cumulative):
         dependencies = []
@@ -826,11 +847,16 @@ class Report(object):
         return None
 
     @staticmethod
-    def __get_example_record_path(path, md_path):
-        path = Utility.get_target_path(path, Constants.EXAMPLES_FOLDER[0])
-        if os.path.isfile(path):
-            return pathlib.Path(os.path.relpath(path, os.path.dirname(md_path))).as_posix()
-        return None
+    def __get_example_record_path(in_path: str, md_path: str) -> list[str]:
+        root = Utility.get_target_path(in_path, Constants.EXAMPLES_FOLDER[0])
+        search_exp = f'{os.path.splitext(os.path.basename(root))[0]}*{Constants.JSON_EXTENSION}'
+        return [
+            pathlib.Path(os.path.relpath(path, os.path.dirname(md_path))).as_posix()
+            for path in Utility.find_files(
+                None, os.path.dirname(root), search_exp
+            )
+            if os.path.isfile(path)
+        ]
 
     @staticmethod
     def create_e_r_readme():
@@ -843,6 +869,8 @@ class Report(object):
         superseded_lines = []
         group = ''
         er_dep = EntityDependencies().ENTITY_DEPENDENCIES
+        group_lines = []
+        group_count = 0
         for file in sorted(files, key=str.casefold):
             if Report.__skip_it(file, e_r):
                 continue
@@ -854,7 +882,9 @@ class Report(object):
                 description = Report.__get_description(entity_version)
                 new_group = os.path.basename(os.path.dirname(file))
                 if new_group != group:
-                    lines.extend(['', Constants.BACK_TO_TOC, '', f'## "{new_group}" Schemas', ''])
+                    group_count, group_lines = Report.__add_group_type_section(lines, group_lines, group_count)
+                    group_lines.extend(['', Constants.BACK_TO_TOC, '', f'## "{new_group}" Schemas', '',
+                                        Report.TOTAL_COUNT, ''])
                     group = new_group
                 line = Report.FMT.format(entity, ref) + description
                 superseded = er_dep.get(entity_version, {}).get(Constants.SUPERSEDED_BY)
@@ -863,51 +893,57 @@ class Report(object):
                 if superseded:
                     superseded_lines.append(line)
                 else:
-                    lines.append(line)
+                    group_count += 1
+                    group_lines.append(line)
+        Report.__add_group_type_section(lines, group_lines, group_count)
         Report.__make_other_reports_section(dir_path, lines)
         lines.extend(['', Constants.BACK_TO_TOC, '', '# Superseded Entity Schemas', '',
                       *superseded_lines, '', Constants.BACK_TO_TOC])
         Utility.save_md(lines, path)
 
     @staticmethod
+    def __add_group_type_section(lines: list[str], group_lines: list[str], group_count: int) -> Tuple[int, list[str]]:
+        if len(group_lines) > 5:
+            group_lines[5] = Report.TOTAL_COUNT.format(group_count)
+            lines.extend(group_lines)
+            group_count = 0
+            group_lines = []
+        return group_count, group_lines
+
+    @staticmethod
     def __make_other_reports_section(dir_path, lines):
-        lines.extend(('# Other Reports', '### Supported File Formats'))
+        lines.extend(['', '# Other Reports', '', '### Supported File Formats', ''])
         ref = pathlib.Path(os.path.relpath(SupportedFormatsReport.SUPPORTED_FORMATS_REPORT_PATH, dir_path)).as_posix()
         lines.extend(
-            (
-                Report.FMT.format(
-                    'Table of `work-product-component` types with supported bulk file formats',
-                    ref,
-                ),
-                '### Indexer Hints Summary',
-            )
+            ['',
+             Report.FMT.format('Table of `work-product-component` types with supported bulk file formats', ref, ),
+             '',
+             '### Indexer Hints Summary'
+             ]
         )
         ref = pathlib.Path(os.path.relpath(IndexerHintsReport.path(), dir_path)).as_posix()
         lines.extend(
-            (
-                Report.FMT.format(
-                    'Table of schemas with arrays of objects and hints for the indexer.',
-                    ref,
-                ),
-                '### Summary of Virtual Properties',
-            )
+            ['',
+             Report.FMT.format('Table of schemas with arrays of objects and hints for the indexer.', ref, ), '',
+             '### Summary of Virtual Properties',
+             ]
         )
         ref = pathlib.Path(os.path.relpath(VirtualPropertiesReport.path(), dir_path)).as_posix()
         lines.extend(
-            (
-                Report.FMT.format(
-                    'Table of schemas and their selected default map location priority and default name.',
-                    ref,
-                ),
-                '### Changes compared to Community Mirror Site',
-            )
+            ['',
+             Report.FMT.format('Table of schemas and their selected default map location priority and default name.',
+                               ref, ), '',
+             '### Changes compared to Community Mirror Site', '',
+             ]
         )
         ref = pathlib.Path(os.path.relpath(ChangeReport.get_change_report_path(), dir_path)).as_posix()
         lines.append(Report.FMT.format('Table of changes/additions of objects', ref))
 
     @staticmethod
     def __skip_it(path: str, e_r: str) -> bool:
-        skip = Constants.PROPOSAL_TEMPLATE.split('.')[0] in path or ChangeReport.CHANGE_REPORTS_FOLDER in path
+        skip = Constants.PROPOSAL_TEMPLATE.split('.')[0] in path or \
+               ChangeReport.CHANGE_REPORTS_FOLDER in path or \
+               DomainDescriptions.DOMAIN_FOLDER in path or DomainDescriptions.ROOT_PATH == path
         skip = skip or os.path.basename(os.path.dirname(path)) == e_r
         return skip or os.path.basename(path) == os.path.basename(Constants.get_overview_readme_path())
 

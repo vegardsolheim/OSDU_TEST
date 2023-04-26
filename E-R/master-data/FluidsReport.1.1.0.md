@@ -13,7 +13,7 @@ Used to capture an analysis of the drilling mud.
 * Link to &rarr; Proposal workbook [FluidsReport.1.1.0.xlsx](../../Proposals/master-data/FluidsReport.1.1.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema FluidsReport.1.1.0.json](../../Authoring/master-data/FluidsReport.1.1.0.json)
 * Link to &rarr; [Generated Schema FluidsReport.1.1.0.json](../../Generated/master-data/FluidsReport.1.1.0.json)
-* Link to &rarr; [Community Schema Registration Resource FluidsReport.1.1.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//master-data/FluidsReport.1.1.0.json)
+* Link to &rarr; [Community Schema Registration Resource FluidsReport.1.1.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/master-data/FluidsReport.1.1.0.json)
 * Link to &rarr; [Example Record FluidsReport.1.1.0.json](../../Examples/master-data/FluidsReport.1.1.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 * Link to worked examples in context &rarr; [Topic: Well Execution](../../Examples/WorkedExamples/WellExecution/README.md)
 
@@ -138,7 +138,7 @@ Used to capture an analysis of the drilling mud.
 |data.EndDateTime| |string|required|Report Date Time|End DateTime of the reporting period|(No pattern)|date-time|DateTime|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.NumReport| |number|optional|Report Number|Fluids report number|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |_data.Fluid[]_| |_object_|_optional_|_Fluid_|_The drilling fluids that are represented on this report Fragment Description: Information regarding an individual fluid that is part of the Drilling Report._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_object (default)_|_(Not derived)_|_(No natural key)_|_(No example)_|
-|data.Fluid[].Type &rarr; [FluidType](../reference-data/FluidType.1.0.0.md)| |string|optional|Type|Description for the type of fluid.|<code>^[\w\-\.]+:reference-data\-\-FluidType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [FluidType](../reference-data/FluidType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.Fluid[].Type &rarr; [FluidType](../reference-data/FluidType.1.0.1.md)| |string|optional|Type|Description for the type of fluid.|<code>^[\w\-\.]+:reference-data\-\-FluidType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [FluidType](../reference-data/FluidType.1.0.1.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Fluid[].BrandName| |string|optional|Brand Name|The name of the fluid as given by the supplier|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Fluid[].SampleLocation| |string|optional|Sample Location|Sample location.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Fluid[].SampleDateTime| |string|optional|Date Time|The time when fluid readings were recorded.|(No pattern)|date-time|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -230,7 +230,7 @@ Used to capture an analysis of the drilling mud.
 |_data.Fluid[].Rheometer[].RheometerViscosities[]_| |_object_|_optional_|_Rheometer Viscosity_|_The viscosities recorder during the Rheometer test Fragment Description: Viscosity values observed_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_object (default)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.Fluid[].Rheometer[].RheometerViscosities[].Speed| |number|required|Speed|Rotational speed of the rheometer, typically in RPM.|(No pattern)|(No format)|UOM:angular velocity|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Fluid[].Rheometer[].RheometerViscosities[].Viscosity| |number|required|Viscosity|The raw reading from a rheometer. This could be, but is not necessarily, a viscosity.|(No pattern)|(No format)|UOM:dynamic viscosity|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.WellboreID &rarr; [Wellbore](Wellbore.1.2.0.md)| |string|required|Wellbore ID|Reference to the wellbore that is the subject of this fluids report|<code>^[\w\-\.]+:master-data\-\-Wellbore:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Wellbore](Wellbore.1.2.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.WellboreID &rarr; [Wellbore](Wellbore.1.3.0.md)| |string|required|Wellbore ID|Reference to the wellbore that is the subject of this fluids report|<code>^[\w\-\.]+:master-data\-\-Wellbore:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Wellbore](Wellbore.1.3.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Name| |string|optional|Name|Name of Fluids Report|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -250,15 +250,20 @@ Used to capture an analysis of the drilling mud.
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractProjectActivity.1.1.0](../abstract/AbstractProjectActivity.1.1.0.md) | ParentProjectID | one | Untyped relationship |
+| Referred to by | [AbstractProjectActivity.1.2.0](../abstract/AbstractProjectActivity.1.2.0.md) | ParentProjectID | one | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.1.0](../abstract/AbstractWPCActivity.1.1.0.md) | ParentProjectID | one | Untyped relationship |
+| Referred to by | [AbstractWPCActivity.1.2.0](../abstract/AbstractWPCActivity.1.2.0.md) | ParentProjectID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.0.0](../work-product-component/DataQuality.1.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.1.0](../work-product-component/DataQuality.1.1.0.md) | EvaluatedRecordID | one | Untyped relationship |
+| Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
+| Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [OperationsReport.1.0.0](OperationsReport.1.0.0.md) | FluidsIDs[] | many (as array) |  |
 | Referred to by | [OperationsReport.1.1.0](OperationsReport.1.1.0.md) | FluidsIDs[] | many (as array) |  |
 | Referred to by | [OperationsReport.1.2.0](OperationsReport.1.2.0.md) | FluidsIDs[] | many (as array) |  |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

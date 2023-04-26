@@ -84,8 +84,7 @@ class Constants(object):
         'nested',
         'nested-allOf',
         'content',
-        'index',
-
+        'index'
     ]
     MIXED_GROUP_TYPES = 'Entity-derived group-type'
     MASTER_DATA_GROUP_TYPE = GROUP_TYPES[0]
@@ -142,6 +141,7 @@ class Constants(object):
     ANY_GROUP_ENTITY_PATTERN_PREFIX = '[\\w\\-\\.]*'
     ANY_KIND_PATTERN = '^[\\w\\-\\.]+:[\\w\\-\\.]+:[\\w\\-\\.]+:[0-9]+.[0-9]+.[0-9]+$'
     ANY_KIND_PATTERN_OPT_SEMVER = '^[\\w\\-\\.]+:[\\w\\-\\.]+:[\\w\\-\\.]+:([0-9]+)?(\\.)?([0-9]+)?(\\.)?([0-9]+)?$'
+    ANY_KIND_PATTERN_MAJ_SEMVER = '^[\\w\\-\\.]+:[\\w\\-\\.]+:[\\w\\-\\.]+:[0-9]+.$'
     ANY_REFERENCE_DATA_KIND = '^[\\w\\-\\.]+:[\\w\\-\\.]+:reference-data--[\\w\\-\\.]+:([0-9]+)?(.[0-9]+)?(.[0-9]+)?$'
     WILDCARD = '*'
     CARDINALITY_MANY = WILDCARD
@@ -154,6 +154,7 @@ class Constants(object):
     DOLLAR_ID = 'https://schema.osdu.opengroup.org/json/{}/{}.{}.json'
     COMMUNITY_RESOURCES = 'https://community.opengroup.org/osdu/data/data-definitions/-/tree' \
                           '/master/SchemaRegistrationResources/shared-schemas/osdu/'
+    COMMUNITY_RESOURCES_RELATIVE = '../../SchemaRegistrationResources/shared-schemas/osdu/'
     SCHEMA_FILE_NAME = '{}.{}.json'
     JSON_SCHEMA_VERSION = "http://json-schema.org/draft-07/schema#"
     DUMMY_DATA_BLOCK = {TYPE: OBJECT,
@@ -228,6 +229,9 @@ class Constants(object):
     # OSDU Community mirror URL
     MEMBER_PROPOSALS_URL = 'https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/' \
                            'schema/-/tree/master/Proposals/'
+    REPORT_COLUMNS = ['Cumulative Name', 'Parent Type', 'Value Type', 'Required?', 'Title', 'Description', 'Pattern',
+                      'Format', 'Frame of Reference', 'Indexing hint', 'Derived', 'Natural key', 'Example']
+
 
     @staticmethod
     def create_virtual_property_structure(p_type: str, priority: list) -> dict:
@@ -270,7 +274,8 @@ class Constants(object):
         entity_types = []
         if in_pattern is None or in_pattern in [Constants.ANY_KIND_PATTERN,
                                                 Constants.ANY_REFERENCE_DATA_KIND,
-                                                Constants.ANY_KIND_PATTERN_OPT_SEMVER]:
+                                                Constants.ANY_KIND_PATTERN_OPT_SEMVER,
+                                                Constants.ANY_KIND_PATTERN_MAJ_SEMVER]:
             return group_types, entity_types
         elif in_pattern == Constants.ANY_RECORD_ID_PATTERN:
             group_types.append(Constants.ANY_GROUP)
@@ -471,6 +476,27 @@ class Constants(object):
         return f'{entity_type}.{version}'
 
     @staticmethod
+    def kind_from_file_path(path: str) -> str:
+        return Constants.__entity_or_kind(path, 'kind')
+
+    @staticmethod
+    def entity_from_file_path(path: str) -> str:
+        """entity means group-type--EntityType.SemVersion path must have a file extension"""
+        return Constants.__entity_or_kind(path, 'entity')
+
+    @staticmethod
+    def __entity_or_kind(path: str, what: str) -> str:
+        sep = ':' if what == 'kind' else '.'
+        pfx = f'{Constants.DEFAULT_KIND_AUTHORITY}:{Constants.WKS}:' if what == 'kind' else ''
+        base_name = os.path.splitext(os.path.basename(path))[0]
+        en = '.'.join(base_name.split('.')[:-3])
+        sv = '.'.join(base_name.split('.')[-3:])
+        gt = os.path.basename(os.path.dirname(path))
+        gt = gt if gt in Constants.GROUP_TYPES else Constants.REFERENCE_DATA_GROUP_TYPE  # for reference-value manifests
+        et = en if gt == Constants.ABSTRACT and what == 'kind' else f'{gt}{Constants.SEPARATOR_UNESCAPED}{en}'
+        return f'{pfx}{et}{sep}{sv}'
+
+    @staticmethod
     def major_version_from_kind(kind: str) -> str:
         if kind == Constants.SYSTEM_PROPERTIES_KIND:
             return '1'
@@ -494,3 +520,13 @@ class Constants(object):
                                                                              Constants.REFERENCE_DATA_GROUP_TYPE,
                                                                              Constants.WP_GROUP_TYPE,
                                                                              Constants.WPC_GROUP_TYPE]]
+
+    @staticmethod
+    def get_proposal_path(path: str) -> Union[str, None]:
+        if path.endswith(Constants.EXCEL_EXTENSION):
+            return path  # we are done
+        base_name = os.path.splitext(os.path.basename(path))[0]
+        group_type = os.path.basename(os.path.dirname(path))
+        xls_path = os.path.join(Constants.SCHEMA_ROOT, *Constants.PROPOSALS_FOLDER, group_type,
+                                f'{base_name}{Constants.EXCEL_EXTENSION}')
+        return xls_path if os.path.isfile(xls_path) else None

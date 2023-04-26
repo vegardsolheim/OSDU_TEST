@@ -10,10 +10,11 @@ The type of a geo-referenced image, like, e.g., horizontal map, vertical curtain
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
+* Reference value workbook [GeoReferencedImageType.1.0.0.xlsx](../../ReferenceValues/Published/GeoReferencedImageType.1.0.0.xlsx)
 * Link to &rarr; Proposal workbook [schema-GeoReferencedImageType.1.0.0.xlsx](../../Proposals/reference-data/schema-GeoReferencedImageType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema GeoReferencedImageType.1.0.0.json](../../Authoring/reference-data/GeoReferencedImageType.1.0.0.json)
 * Link to &rarr; [Generated Schema GeoReferencedImageType.1.0.0.json](../../Generated/reference-data/GeoReferencedImageType.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource GeoReferencedImageType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//reference-data/GeoReferencedImageType.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource GeoReferencedImageType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/GeoReferencedImageType.1.0.0.json)
 * Link to &rarr; [Example Record GeoReferencedImageType.1.0.0.json](../../Examples/reference-data/GeoReferencedImageType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 * Link to worked examples in context &rarr; [Topic: Geo-Referenced Images](../../Examples/WorkedExamples/GeoReferencedImage/README.md)
 
@@ -133,6 +134,7 @@ The type of a geo-referenced image, like, e.g., horizontal map, vertical curtain
 * Governance: FIXED
 * The table below shows all 4 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [GeoReferencedImageType](../../ReferenceValues/Manifests/reference-data/FIXED/GeoReferencedImageType.1.0.0.json).
+* Link to the reference value workbook for &rarr; [GeoReferencedImageType.1.0.0.xlsx](../../ReferenceValues/Published/GeoReferencedImageType.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--GeoReferencedImageType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
@@ -150,13 +152,17 @@ The type of a geo-referenced image, like, e.g., horizontal map, vertical curtain
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
 | Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
+| Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | ImageTypeID | one |  |
 | Referred to by | [GeoReferencedImage.1.1.0](../work-product-component/GeoReferencedImage.1.1.0.md) | ImageTypeID | one |  |
+| Referred to by | [GeoReferencedImage.1.2.0](../work-product-component/GeoReferencedImage.1.2.0.md) | ImageTypeID | one |  |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

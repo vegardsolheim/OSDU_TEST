@@ -10,10 +10,11 @@ A set of activities in a workflow for processing seismic data in preparation for
 * Schema status: PUBLISHED
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
+* Reference value workbook [SeismicProcessingStageType.1.0.1.xlsx](../../ReferenceValues/Published/SeismicProcessingStageType.1.0.1.xlsx)
 * **Migration Guide (M14)** [`osdu:wks:reference-data--SeismicProcessingStageType:1.0.0` &rarr; `osdu:wks:reference-data--SeismicProcessingStageType:1.0.1`](../../Guides/MigrationGuides/M14/SeismicProcessingStageType.1.0.0.md)
 * Link to &rarr; [Authoring Schema SeismicProcessingStageType.1.0.1.json](../../Authoring/reference-data/SeismicProcessingStageType.1.0.1.json)
 * Link to &rarr; [Generated Schema SeismicProcessingStageType.1.0.1.json](../../Generated/reference-data/SeismicProcessingStageType.1.0.1.json)
-* Link to &rarr; [Community Schema Registration Resource SeismicProcessingStageType.1.0.1.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//reference-data/SeismicProcessingStageType.1.0.1.json)
+* Link to &rarr; [Community Schema Registration Resource SeismicProcessingStageType.1.0.1.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/SeismicProcessingStageType.1.0.1.json)
 * Link to &rarr; [Example Record SeismicProcessingStageType.1.0.1.json](../../Examples/reference-data/SeismicProcessingStageType.1.0.1.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -123,6 +124,7 @@ A set of activities in a workflow for processing seismic data in preparation for
 * Governance: OPEN
 * The table below shows all 11 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [SeismicProcessingStageType](../../ReferenceValues/Manifests/reference-data/OPEN/SeismicProcessingStageType.1.0.1.json).
+* Link to the reference value workbook for &rarr; [SeismicProcessingStageType.1.0.1.xlsx](../../ReferenceValues/Published/SeismicProcessingStageType.1.0.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--SeismicProcessingStageType:`|Code|Name|Alias|Description|AttributionAuthority|AttributionPublication|Source|CommitDate|InactiveIndicator|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -147,15 +149,19 @@ A set of activities in a workflow for processing seismic data in preparation for
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
 | Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
+| Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [SeismicTraceData.1.0.0](../work-product-component/SeismicTraceData.1.0.0.md) | SeismicProcessingStageTypeID | one |  |
 | Referred to by | [SeismicTraceData.1.1.0](../work-product-component/SeismicTraceData.1.1.0.md) | SeismicProcessingStageTypeID | one |  |
 | Referred to by | [SeismicTraceData.1.2.0](../work-product-component/SeismicTraceData.1.2.0.md) | SeismicProcessingStageTypeID | one |  |
 | Referred to by | [SeismicTraceData.1.3.0](../work-product-component/SeismicTraceData.1.3.0.md) | SeismicProcessingStageTypeID | one |  |
+| Referred to by | [SeismicTraceData.1.4.0](../work-product-component/SeismicTraceData.1.4.0.md) | SeismicProcessingStageTypeID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

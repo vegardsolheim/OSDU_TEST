@@ -20,6 +20,7 @@ astm
 auth
 autotracked
 avg
+azimuths
 azr
 b
 baid
@@ -36,6 +37,7 @@ biostratigraphic
 biostratigraphy
 bipm
 bluware
+bomford
 boolean
 bottomhole
 bsee
@@ -62,6 +64,7 @@ cmpx
 cmpy
 codifies
 collocated
+compressibility
 conc
 concatenated
 concatenating
@@ -82,6 +85,7 @@ ct
 ctg
 cts
 curation
+customizations
 d
 datasets
 dataspace
@@ -90,6 +94,7 @@ datums
 dayrate
 dbf
 dd
+ddm
 ddmmyyyy
 ddms
 deconvolution
@@ -99,6 +104,9 @@ denormalized
 depositional
 deprecated
 descriptors
+dh
+dhemw
+dicom
 diffractions
 disambiguates
 discoverability
@@ -137,8 +145,11 @@ envisat
 epsg
 erathem
 erosional
+esd
 esri
 etp
+exchangeable
+exif
 extensible
 f
 facies
@@ -164,6 +175,7 @@ geojson
 geomechanical
 geomorphology
 geosteering
+goc
 gp
 gr
 grav
@@ -179,6 +191,7 @@ hexahedra
 hexahedral
 hh
 hh24
+histograms
 hookload
 horz
 hr
@@ -269,12 +282,14 @@ modeling
 monikers
 monotonic
 monotonically
+mpd
 mph
 mpp
 msl
 mudline
 multilook
 mutualizing
+mw
 mwd
 mx
 n
@@ -349,11 +364,13 @@ prototyped
 pswc
 pv
 pvt
+pwd
 pwls
 qc
 radarsat
 raster
 ravinement
+reamer
 regex
 reprojected
 resistivity
@@ -362,6 +379,7 @@ resqml
 resurveying
 retarder
 rev2
+rfc
 rheological
 rheology
 rheometer
@@ -381,6 +399,7 @@ sarid
 scalability
 schemas
 schlumberger
+segd
 segy
 seismic2d
 seismic3d
@@ -443,6 +462,7 @@ tls
 tol
 topdrive
 topologically
+tortuosity
 totco
 tr
 traceability
@@ -520,6 +540,7 @@ wkt
 wl
 wlbr
 wob
+woc
 workflows
 workover
 wp

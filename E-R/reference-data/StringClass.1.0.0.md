@@ -10,9 +10,10 @@ Used to describe the string classes.
 * Schema status: PUBLISHED
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
+* Reference value workbook [StringClass.1.0.0.xlsx](../../ReferenceValues/Published/StringClass.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema StringClass.1.0.0.json](../../Authoring/reference-data/StringClass.1.0.0.json)
 * Link to &rarr; [Generated Schema StringClass.1.0.0.json](../../Generated/reference-data/StringClass.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource StringClass.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//reference-data/StringClass.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource StringClass.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/StringClass.1.0.0.json)
 * Link to &rarr; [Example Record StringClass.1.0.0.json](../../Examples/reference-data/StringClass.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -122,6 +123,7 @@ Used to describe the string classes.
 * Governance: LOCAL
 * The table below shows all 7 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [StringClass](../../ReferenceValues/Manifests/reference-data/LOCAL/StringClass.1.0.0.json).
+* Link to the reference value workbook for &rarr; [StringClass.1.0.0.xlsx](../../ReferenceValues/Published/StringClass.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--StringClass:`|Code|Name|Alias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
@@ -142,12 +144,16 @@ Used to describe the string classes.
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
 | Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
+| Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [TubularAssembly.1.0.0](../work-product-component/TubularAssembly.1.0.0.md) | StringClassID | one |  |
+| Referred to by | [TubularAssembly.1.1.0](../work-product-component/TubularAssembly.1.1.0.md) | StringClassID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

@@ -12,7 +12,7 @@ Description of one type of activity, e.g., a work-step in a workflow.
 * Link to &rarr; Proposal workbook [ActivityTemplate.1.0.0.xlsx](../../Proposals/master-data/ActivityTemplate.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema ActivityTemplate.1.0.0.json](../../Authoring/master-data/ActivityTemplate.1.0.0.json)
 * Link to &rarr; [Generated Schema ActivityTemplate.1.0.0.json](../../Generated/master-data/ActivityTemplate.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource ActivityTemplate.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//master-data/ActivityTemplate.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource ActivityTemplate.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/master-data/ActivityTemplate.1.0.0.json)
 * Link to &rarr; [Example Record ActivityTemplate.1.0.0.json](../../Examples/master-data/ActivityTemplate.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 * Link to worked examples in context &rarr; [Topic: Worked Examples, Activity](../../Examples/WorkedExamples/Activity/README.md)
 * Link to worked examples in context &rarr; [Topic: External Data Services](../../Examples/WorkedExamples/ExternalDataServices/README.md)
@@ -193,18 +193,25 @@ Description of one type of activity, e.g., a work-step in a workflow.
 | Referred to by | [AbstractProjectActivity.1.0.0](../abstract/AbstractProjectActivity.1.0.0.md) | ActivityTemplateID | one |  |
 | Referred to by | [AbstractProjectActivity.1.1.0](../abstract/AbstractProjectActivity.1.1.0.md) | ActivityTemplateID | one |  |
 | Referred to by | [AbstractProjectActivity.1.1.0](../abstract/AbstractProjectActivity.1.1.0.md) | ParentProjectID | one | Untyped relationship |
+| Referred to by | [AbstractProjectActivity.1.2.0](../abstract/AbstractProjectActivity.1.2.0.md) | ActivityTemplateID | one |  |
+| Referred to by | [AbstractProjectActivity.1.2.0](../abstract/AbstractProjectActivity.1.2.0.md) | ParentProjectID | one | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.0.0](../abstract/AbstractWPCActivity.1.0.0.md) | ActivityTemplateID | one |  |
 | Referred to by | [AbstractWPCActivity.1.1.0](../abstract/AbstractWPCActivity.1.1.0.md) | ActivityTemplateID | one |  |
 | Referred to by | [AbstractWPCActivity.1.1.0](../abstract/AbstractWPCActivity.1.1.0.md) | ParentProjectID | one | Untyped relationship |
+| Referred to by | [AbstractWPCActivity.1.2.0](../abstract/AbstractWPCActivity.1.2.0.md) | ActivityTemplateID | one |  |
+| Referred to by | [AbstractWPCActivity.1.2.0](../abstract/AbstractWPCActivity.1.2.0.md) | ParentProjectID | one | Untyped relationship |
 | Referred to by | [ActivityTemplateArc.1.0.0](ActivityTemplateArc.1.0.0.md) | OutputInputArcs[].ProducingActivityTemplateID | many (as array) |  |
 | Referred to by | [ActivityTemplateArc.1.0.0](ActivityTemplateArc.1.0.0.md) | OutputInputArcs[].ConsumingActivityTemplateID | many (as array) |  |
 | Referred to by | [ActivityTemplateArc.1.0.0](ActivityTemplateArc.1.0.0.md) | ActivityArcs[].PrecedingActivityTemplateID | many (as array) |  |
 | Referred to by | [ActivityTemplateArc.1.0.0](ActivityTemplateArc.1.0.0.md) | ActivityArcs[].SucceedingActivityTemplateID | many (as array) |  |
 | Referred to by | [DataQuality.1.0.0](../work-product-component/DataQuality.1.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.1.0](../work-product-component/DataQuality.1.1.0.md) | EvaluatedRecordID | one | Untyped relationship |
+| Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
+| Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

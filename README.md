@@ -9,6 +9,17 @@ another handy resource.
 This site is used to maintain the OSDU resource type schemas. The sketch below describes the different stages:
 ![Schema Generation Cycle](./_doc/_illustrations/SchemaDefinitionSequence.png)
 
+The latest incarnation ot the OsduSchemaComposer.py combines all the individual components as described below. It runs via a user interface and is simply invoked by the command 
+```shell
+python OsduSchemaComposer.py -all
+```
+
+which launches this interface:<br>
+![](_doc/_illustrations/OsduSchemaComposer-AppWindow.png)
+
+Further details in the [OsduSchemaComposer script documentation](_doc/OsduSchemaComposer.md#launching-osduschemacomposer-app).
+
+
 The sequence follows the typical workflow or activity sequence.
 
 1. **Proposal Generation** - schema development and community reviews are carried out via Excel workbooks.

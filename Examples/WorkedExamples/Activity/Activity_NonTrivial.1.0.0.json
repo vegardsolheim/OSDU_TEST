@@ -1,6 +1,6 @@
 {
   "id": "namespace:work-product-component--Activity:SimpleExample-d3ff5ea3-3070-51ec-aba2-d67370b1ed2b",
-  "kind": "osdu:wks:work-product-component--Activity:1.1.0",
+  "kind": "osdu:wks:work-product-component--Activity:1.3.0",
   "version": 1562066009929332,
   "acl": {
     "owners": [

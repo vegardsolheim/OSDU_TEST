@@ -11,7 +11,7 @@ One step/interval in an Activity's or ProjectActivity's state.
 * Link to &rarr; Proposal workbook [AbstractActivityState.1.0.0.xlsx](../../Proposals/abstract/AbstractActivityState.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractActivityState.1.0.0.json](../../Authoring/abstract/AbstractActivityState.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractActivityState.1.0.0.json](../../Generated/abstract/AbstractActivityState.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource AbstractActivityState.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//abstract/AbstractActivityState.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource AbstractActivityState.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/abstract/AbstractActivityState.1.0.0.json)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
@@ -63,8 +63,12 @@ One step/interval in an Activity's or ProjectActivity's state.
 |-----|-----|-----|-----|-----|
 | Included by | [AbstractProjectActivity.1.1.0](AbstractProjectActivity.1.1.0.md) | ActivityStates[] | many (as array) |  |
 | Included by | [AbstractProjectActivity.1.1.0](AbstractProjectActivity.1.1.0.md) | LastActivityState | one |  |
+| Included by | [AbstractProjectActivity.1.2.0](AbstractProjectActivity.1.2.0.md) | ActivityStates[] | many (as array) |  |
+| Included by | [AbstractProjectActivity.1.2.0](AbstractProjectActivity.1.2.0.md) | LastActivityState | one |  |
 | Included by | [AbstractWPCActivity.1.1.0](AbstractWPCActivity.1.1.0.md) | ActivityStates[] | many (as array) |  |
 | Included by | [AbstractWPCActivity.1.1.0](AbstractWPCActivity.1.1.0.md) | LastActivityState | one |  |
+| Included by | [AbstractWPCActivity.1.2.0](AbstractWPCActivity.1.2.0.md) | ActivityStates[] | many (as array) |  |
+| Included by | [AbstractWPCActivity.1.2.0](AbstractWPCActivity.1.2.0.md) | LastActivityState | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

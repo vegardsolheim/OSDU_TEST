@@ -88,6 +88,8 @@ Document  →  GeoContexts[].BasinID
 EarthModelInterpretation  →  GeoContexts[].BasinID
 FaultInterpretation  →  GeoContexts[].BasinID
 FaultSystem  →  GeoContexts[].BasinID
+FluidBoundaryInterpretation  →  GeoContexts[].BasinID
+FormationIntegrityTest  →  GeoContexts[].BasinID
 GenericImage  →  GeoContexts[].BasinID
 GenericProperty  →  GeoContexts[].BasinID
 GenericRepresentation  →  GeoContexts[].BasinID
@@ -112,10 +114,14 @@ ProcessedInSAR  →  GeoContexts[].BasinID
 ReservoirCompartmentInterpretation  →  GeoContexts[].BasinID
 RockFluidOrganizationInterpretation  →  GeoContexts[].BasinID
 RockFluidUnitInterpretation  →  GeoContexts[].BasinID
+RockImage  →  GeoContexts[].BasinID
 RockSampleAnalysis  →  GeoContexts[].BasinID
 SealedSurfaceFramework  →  GeoContexts[].BasinID
+SealedVolumeFramework  →  GeoContexts[].BasinID
+SeismicAcquisitionDocuments  →  GeoContexts[].BasinID
 SeismicBinGrid  →  GeoContexts[].BasinID
 SeismicFault  →  GeoContexts[].BasinID
+SeismicFieldTraceData  →  GeoContexts[].BasinID
 SeismicHorizon  →  GeoContexts[].BasinID
 SeismicLineGeometry  →  GeoContexts[].BasinID
 SeismicTraceData  →  GeoContexts[].BasinID
@@ -146,8 +152,8 @@ class "Basin" <<master-data>> {
 ParentBasinID
 }
 }
-"Abstract" -->  "Basin" 
-"MasterData" -->  "Basin" 
+"Abstract" -->  "Basin"
+"MasterData" -->  "Basin"
 abstract "AbstractMaster" <<Abstraction>>
 "Basin" -right-|>  "AbstractMaster"
 }

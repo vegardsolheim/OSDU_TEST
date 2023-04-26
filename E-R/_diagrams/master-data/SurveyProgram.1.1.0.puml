@@ -1,0 +1,102 @@
+@startuml
+hide methods
+skinparam groupInheritance 2
+skinparam class {
+    ArrowColor Black
+    BorderColor Black
+    BackgroundColor<<master-data>> LightSalmon
+    BackgroundColor<<work-product-component>> Gold
+    BackgroundColor<<abstract>> LightSteelBlue
+    BackgroundColor<<dataset>> Ivory
+    BackgroundColor<<reference-data>> Turquoise
+    BackgroundColor<<Abstraction>> LightSkyBlue
+    BackgroundColor<<error>> Red
+    BackgroundColor<<Activity>> LightSkyBlue
+    BackgroundColor<<ReferenceType>> LightSkyBlue
+    BackgroundColor<<WorkProductComponent>> LightSkyBlue
+    BackgroundColor<<Project>> LightSkyBlue
+    BackgroundColor<<File>> LightSkyBlue
+    BackgroundColor<<FileCollection>> LightSkyBlue
+    BackgroundColor<<MasterData>> LightSkyBlue
+    BackgroundColor<<nested array>> WhiteSmoke
+    BackgroundColor<<nested>> WhiteSmoke
+    packageStyle rectangle
+}
+package "SurveyProgram Outgoing Relationships View" <<rectangle>>
+{
+class "<size:36>SurveyProgram</size>" as SurveyProgram <<master-data>>
+class "Agreement" <<master-data>>
+"SurveyProgram" --> "*" "Agreement" : "ContractIDs[]"
+class "Basin" <<master-data>>
+abstract "GeoContexts[]" <<nested array>>
+"SurveyProgram" *-- "*" "GeoContexts[]"
+"GeoContexts[]" --> "1" "Basin" : "BasinID"
+class "Field" <<master-data>>
+"GeoContexts[]" --> "1" "Field" : "FieldID"
+class "GeoPoliticalEntity" <<master-data>>
+"GeoContexts[]" --> "1" "GeoPoliticalEntity" : "GeoPoliticalEntityID"
+class "Organisation" <<master-data>>
+abstract "Contractors[]" <<nested array>>
+"SurveyProgram" *-- "*" "Contractors[]"
+"Contractors[]" --> "1" "Organisation" : "ContractorOrganisationID"
+abstract "NameAliases[]" <<nested array>>
+"SurveyProgram" *-- "*" "NameAliases[]"
+"NameAliases[]" --> "1" "Organisation" : "DefinitionOrganisationID"
+"SurveyProgram" --> "1" "Organisation" : "Operator"
+abstract "Personnel[]" <<nested array>>
+"SurveyProgram" *-- "*" "Personnel[]"
+"Personnel[]" --> "1" "Organisation" : "CompanyOrganisationID"
+abstract "SurveySections[]" <<nested array>>
+"SurveyProgram" *-- "*" "SurveySections[]"
+"SurveySections[]" --> "1" "Organisation" : "SurveyCompanyID"
+class "Play" <<master-data>>
+"GeoContexts[]" --> "1" "Play" : "PlayID"
+class "Prospect" <<master-data>>
+"GeoContexts[]" --> "1" "Prospect" : "ProspectID"
+class "Wellbore" <<master-data>>
+"SurveySections[]" --> "1" "Wellbore" : "WellboreID"
+"SurveyProgram" --> "1" "Wellbore" : "WellboreID"
+class "WellboreTrajectory" <<work-product-component>>
+"SurveySections[]" --> "1" "WellboreTrajectory" : "WellboreTrajectoryID"
+
+class "Reference Data Relationships" <<reference-data>> {
+==
+"data.Contractors[].ContractorTypeID" → ContractorType
+==
+"data.FundsAuthorizations[].CurrencyID" → Currency
+==
+"data.GeoContexts[].GeoTypeID" → BasinType
+"data.GeoContexts[].GeoTypeID" → GeoPoliticalEntityType
+"data.GeoContexts[].GeoTypeID" → PlayType
+"data.GeoContexts[].GeoTypeID" → ProspectType
+==
+"data.NameAliases[].AliasNameTypeID" → AliasNameType
+"data.NameAliases[].DefinitionOrganisationID" → StandardsOrganisation
+==
+"data.Personnel[].ProjectRoleID" → ProjectRole
+==
+"data.ProjectSpecifications[].ParameterTypeID" → ParameterType
+"data.ProjectSpecifications[].UnitOfMeasureID" → UnitOfMeasure
+==
+"data.ProjectStates[].ProjectStateTypeID" → ProjectStateType
+==
+"data.SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID" → CoordinateReferenceSystem
+"data.SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID" → CoordinateReferenceSystem
+"data.SpatialLocation.AsIngestedCoordinates.VerticalUnitID" → UnitOfMeasure
+==
+"data.SpatialLocation.QualitativeSpatialAccuracyTypeID" → QualitativeSpatialAccuracyType
+"data.SpatialLocation.QuantitativeAccuracyBandID" → QuantitativeAccuracyBand
+"data.SpatialLocation.SpatialGeometryTypeID" → SpatialGeometryType
+"data.SpatialLocation.SpatialParameterTypeID" → SpatialParameterType
+==
+"data.SurveySections[].SurveyToolTypeID" → SurveyToolType
+==
+"data.TechnicalAssuranceTypeID" → TechnicalAssuranceType
+}
+"SurveyProgram" .up.> "Reference Data Relationships"
+abstract "AbstractMaster" <<Abstraction>>
+"SurveyProgram" -right-|>  "AbstractMaster"
+abstract "AbstractProject" <<Abstraction>>
+"SurveyProgram" -right-|>  "AbstractProject"
+}
+@enduml

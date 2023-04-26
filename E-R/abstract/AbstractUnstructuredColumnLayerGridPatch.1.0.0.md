@@ -11,7 +11,7 @@ Definition of a collection of polyhedra which are only organized by column. Only
 * Link to &rarr; Proposal workbook [AbstractUnstructuredColumnLayerGridPatch.1.0.0.xlsx](../../Proposals/abstract/AbstractUnstructuredColumnLayerGridPatch.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractUnstructuredColumnLayerGridPatch.1.0.0.json](../../Authoring/abstract/AbstractUnstructuredColumnLayerGridPatch.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractUnstructuredColumnLayerGridPatch.1.0.0.json](../../Generated/abstract/AbstractUnstructuredColumnLayerGridPatch.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource AbstractUnstructuredColumnLayerGridPatch.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//abstract/AbstractUnstructuredColumnLayerGridPatch.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource AbstractUnstructuredColumnLayerGridPatch.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/abstract/AbstractUnstructuredColumnLayerGridPatch.1.0.0.json)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
@@ -77,7 +77,9 @@ Definition of a collection of polyhedra which are only organized by column. Only
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Included by | [GpGridRepresentation.1.0.0](../work-product-component/GpGridRepresentation.1.0.0.md) | UnstructuredColumnLayerGridPatches[] | many (as array) |  |
+| Included by | [GpGridRepresentation.1.1.0](../work-product-component/GpGridRepresentation.1.1.0.md) | UnstructuredColumnLayerGridPatches[] | many (as array) |  |
 | Included by | [UnstructuredColumnLayerGridRepresentation.1.0.0](../work-product-component/UnstructuredColumnLayerGridRepresentation.1.0.0.md) | allOf | one |  |
+| Included by | [UnstructuredColumnLayerGridRepresentation.1.1.0](../work-product-component/UnstructuredColumnLayerGridRepresentation.1.1.0.md) | allOf | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

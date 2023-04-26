@@ -232,7 +232,7 @@ class PumlHelper(object):
     @staticmethod
     def __process_one_puml(path: str):
         j_path = os.path.join('_jar', 'plantuml.jar')
-        command = f'java -jar "{j_path}" -DPLANTUML_LIMIT_SIZE=8192 "{path}"'
+        command = f'java -jar "{j_path}" -charset UTF-8 -DPLANTUML_LIMIT_SIZE=8192 "{path}"'
         print(f'Creating image file with command {command}')
         process = subprocess.Popen(command, cwd=Constants.SCHEMA_ROOT, shell=True,
                                    stdout=subprocess.PIPE, stderr=subprocess.PIPE, universal_newlines=True)
@@ -508,7 +508,8 @@ class ErDefinition(object):
     def __build_entity_name_to_version() -> dict:
         result = {}
         for key, rel_def in EntityDependencies().ENTITY_DEPENDENCIES.items():
-            superseded = rel_def.get(Constants.SUPERSEDED_BY_LATEST)
+            superseded = None if key.split(Constants.SEPARATOR_UNESCAPED)[0] == Constants.ABSTRACT else rel_def.get(
+                Constants.SUPERSEDED_BY_LATEST)  # superseded types only for relationships, not composition
             result[key] = superseded if superseded is not None else key
             name = f'{rel_def[EntityDependencies.ENTITY_GROUP]}{Constants.SEPARATOR_UNESCAPED}' \
                    f'{rel_def.get(EntityDependencies.ENTITY_NAME)}'

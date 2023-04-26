@@ -8,10 +8,10 @@ Data loaders commonly face the challenge of mapping incoming data to OSDU platfo
 require them to be expressed as relationships to reference-data records. Incoming values rarely match exactly reference
 value codes.
 
-The [`ExternalReferenceValueMapping`](../../../E-R/reference-data/ExternalReferenceValueMapping.1.0.0.md) 
-is intended to capture the mappings and offer them to intelligent ingestions or data synchronisations 
-(connected data sources, see 
-[`ConnectedSourceRegistryEntry`](../../../E-R/master-data/ConnectedSourceRegistryEntry.1.1.0.md)). 
+The [`ExternalReferenceValueMapping`](../../../E-R/reference-data/ExternalReferenceValueMapping.1.0.0.md)
+is intended to capture the mappings and offer them to intelligent ingestions or data synchronisations
+(connected data sources, see
+[`ConnectedSourceRegistryEntry`](../../../E-R/master-data/ConnectedSourceRegistryEntry.1.2.0.md)).
 
 The complexity of the problem is varying. It can reach from a global 1:1 mapping to complex mappings potentially
 affecting a number of properties in the target object to be created/modified. An automated mapping usage will aim at
@@ -23,8 +23,8 @@ exact matches without ambiguities.
 
 ### Simplest Mapping
 
-The simplest query and matching is achieved by registering each external code as an individual mapping. For the external 
-codes `"OFFSHORE"` and `"OFF"` in the same namespace, two ExternalReferenceValueMapping records need to be created, one 
+The simplest query and matching is achieved by registering each external code as an individual mapping. For the external
+codes `"OFFSHORE"` and `"OFF"` in the same namespace, two ExternalReferenceValueMapping records need to be created, one
 for each external code.
 
 <details>
@@ -71,7 +71,7 @@ for each external code.
 
 </details>
 
-Both records result in a unique records given the following query - by constructing the `Code` by convention: 
+Both records result in a unique records given the following query - by constructing the `Code` by convention:
 
 > `{ExternalCatalogNamespace}.{Scope}.EXTERNAL_CODE` &rarr; `EDS.Global.OFF`
 
@@ -81,7 +81,7 @@ Both records result in a unique records given the following query - by construct
   "query": "data.Code:\"EDS.Global.OFF\""
 }
 ```
-Two queries for `EDS.Global.OFF` and `EDS.Global.OFFSHORE` result in the same `data.SimpleMap.ReferenceValueID`: 
+Two queries for `EDS.Global.OFF` and `EDS.Global.OFFSHORE` result in the same `data.SimpleMap.ReferenceValueID`:
 `"partition-id:reference-data--OperatingEnvironment:Offshore:"`
 
 [Back to TOC](#TOC)
@@ -221,7 +221,7 @@ the following record should be found:
 </details>
 
 The `TargetKind` is always set to Wellbore - notice the lack of a complete semantic schema version number implying
-that the assignment can only succeed in version `osdu:wks:master-data--Wellbore:1.1.0` and higher. 
+that the assignment can only succeed in version `osdu:wks:master-data--Wellbore:1.1.0` and higher.
 
 For `osdu:wks:master-data--Wellbore:1.1.0` and higher the following values are populated to represent the original
 meaning of the external code `GAS-IDLE`:

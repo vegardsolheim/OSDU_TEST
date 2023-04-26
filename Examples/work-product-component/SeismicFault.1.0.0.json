@@ -313,8 +313,24 @@
     },
     "GeoContexts": [
       {
+        "GeoPoliticalEntityID": "namespace:master-data--GeoPoliticalEntity:SomeUniqueGeoPoliticalEntityID:",
+        "GeoTypeID": "namespace:reference-data--GeoPoliticalEntityType:Area:"
+      },
+      {
         "BasinID": "namespace:master-data--Basin:SomeUniqueBasinID:",
         "GeoTypeID": "namespace:reference-data--BasinType:ArcWrenchOceanContinent:"
+      },
+      {
+        "FieldID": "namespace:master-data--Field:SomeUniqueFieldID:",
+        "GeoTypeID": "Field"
+      },
+      {
+        "PlayID": "namespace:master-data--Play:SomeUniquePlayID:",
+        "GeoTypeID": "namespace:reference-data--PlayType:CarbonCaptureAndStorage:"
+      },
+      {
+        "ProspectID": "namespace:master-data--Prospect:SomeUniqueProspectID:",
+        "GeoTypeID": "namespace:reference-data--ProspectType:Structural.Anticline:"
       }
     ],
     "SubmitterName": "Example SubmitterName",
@@ -344,7 +360,7 @@
       }
     ],
     "LocalModelCompoundCrsID": "namespace:work-product-component--LocalModelCompoundCrs:LocalModelCompoundCrs-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
-    "SeismicPickingTypeID": "namespace:reference-data--SeismicPickingType:Mixed:",
+    "SeismicPickingTypeID": "namespace:reference-data--SeismicPickingType:Automatic:",
     "Remark": "Example Remark",
     "SeismicTraceDataIDs": [
       "namespace:work-product-component--SeismicTraceData:SeismicTraceData-911bb71f-06ab-4deb-8e68-b8c9229dc76b:"
@@ -357,7 +373,7 @@
     "VerticalDatumOffset": 12345.6,
     "VerticalMeasurementTypeID": "namespace:reference-data--VerticalMeasurementType:ArbitraryPoint:",
     "ReplacementVelocity": 12345.6,
-    "SeismicFaultTypeID": "namespace:reference-data--SeismicFaultType:Thrust:",
+    "SeismicFaultTypeID": "namespace:reference-data--SeismicFaultType:Normal:",
     "SeismicFaultLength": 12345.6,
     "SeismicFaultSurfaceArea": 12345.6,
     "VerticalFaultDipAngle": 12345.6,

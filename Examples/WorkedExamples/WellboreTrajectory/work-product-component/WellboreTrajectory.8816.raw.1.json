@@ -1,6 +1,6 @@
 {
   "id": "partition-id:work-product-component--WellboreTrajectory:cdbb127d-2864-4913-af98-ac2d5a06d344",
-  "kind": "osdu:wks:work-product-component--WellboreTrajectory:1.1.0",
+  "kind": "osdu:wks:work-product-component--WellboreTrajectory:1.2.0",
   "version": 1621066020029332,
   "acl": {
     "owners": [
@@ -30,8 +30,7 @@
     "BaseDepthMeasuredDepth": 2790.0,
     "AzimuthReferenceType": "partition-id:reference-data--AzimuthReferenceType:GridNorth:",
     "ProjectedCRSID": "partition-id:reference-data--CoordinateReferenceSystem:BoundProjected:EPSG::23095_EPSG::1133:",
-    "VerticalMeasurement": {
-    },
+    "VerticalMeasurement": {},
     "AvailableTrajectoryStationProperties": [
       {
         "TrajectoryStationPropertyTypeID": "partition-id:reference-data--TrajectoryStationPropertyType:MD:",

@@ -10,9 +10,10 @@ Used to describe the type of tubular component connections.
 * Schema status: PUBLISHED
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
+* Reference value workbook [TubularComponentConnectionType.1.0.0.xlsx](../../ReferenceValues/Published/TubularComponentConnectionType.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema TubularComponentConnectionType.1.0.0.json](../../Authoring/reference-data/TubularComponentConnectionType.1.0.0.json)
 * Link to &rarr; [Generated Schema TubularComponentConnectionType.1.0.0.json](../../Generated/reference-data/TubularComponentConnectionType.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource TubularComponentConnectionType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//reference-data/TubularComponentConnectionType.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource TubularComponentConnectionType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/TubularComponentConnectionType.1.0.0.json)
 * Link to &rarr; [Example Record TubularComponentConnectionType.1.0.0.json](../../Examples/reference-data/TubularComponentConnectionType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -122,6 +123,7 @@ Used to describe the type of tubular component connections.
 * Governance: LOCAL
 * The table below shows all 10 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [TubularComponentConnectionType](../../ReferenceValues/Manifests/reference-data/LOCAL/TubularComponentConnectionType.1.0.0.json).
+* Link to the reference value workbook for &rarr; [TubularComponentConnectionType.1.0.0.xlsx](../../ReferenceValues/Published/TubularComponentConnectionType.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--TubularComponentConnectionType:`|Code|Name|Alias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
@@ -145,15 +147,20 @@ Used to describe the type of tubular component connections.
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
 | Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
+| Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [TubularComponent.1.0.0](../work-product-component/TubularComponent.1.0.0.md) | TubularComponentTopConnectionTypeID | one |  |
 | Referred to by | [TubularComponent.1.0.0](../work-product-component/TubularComponent.1.0.0.md) | TubularComponentBottomConnectionTypeID | one |  |
 | Referred to by | [TubularComponent.1.1.0](../work-product-component/TubularComponent.1.1.0.md) | TubularComponentTopConnectionTypeID | one |  |
 | Referred to by | [TubularComponent.1.1.0](../work-product-component/TubularComponent.1.1.0.md) | TubularComponentBottomConnectionTypeID | one |  |
+| Referred to by | [TubularComponent.1.2.0](../work-product-component/TubularComponent.1.2.0.md) | TubularComponentTopConnectionTypeID | one |  |
+| Referred to by | [TubularComponent.1.2.0](../work-product-component/TubularComponent.1.2.0.md) | TubularComponentBottomConnectionTypeID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

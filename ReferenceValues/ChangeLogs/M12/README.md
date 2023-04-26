@@ -434,11 +434,11 @@ This work-stream introduced the following new reference value lists:
 
 The Petrophysics work-stream contributed a number of new reference value lists:
 
-1. [`osdu:wks:reference-data--ConventionalCoreType:1.0.0`](../../Manifests/reference-data/FIXED/ConventionalCoreType.1.0.0.json) _A
+1. [`osdu:wks:reference-data--ConventionalCoreType:1.0.0`](../../Manifests/reference-data/FIXED/ConventionalCoreType.1.0.1.json) _A
    reference value type for Conventional Cores._<br>(FIXED governance)
-2. [`osdu:wks:reference-data--CorePreservationType:1.0.0`](../../Manifests/reference-data/OPEN/CorePreservationType.1.0.0.json) _The
+2. `osdu:wks:reference-data--CorePreservationType:1.0.0` _The
    core preservation classification type, such as Wax-sealed, Resin-coated, Cling-wrap, etc._<br>(OPEN governance)
-3. [`osdu:wks:reference-data--GrainDensityMeasurementType:1.0.0`](../../Manifests/reference-data/OPEN/GrainDensityMeasurementType.1.0.0.json) 
+3. [`osdu:wks:reference-data--GrainDensityMeasurementType:1.0.0`](../../Manifests/reference-data/OPEN/GrainDensityMeasurementType.1.0.1.json) 
    _The kind of grain density measurement, which is applied in, e.g. routine core analysis._<br>(OPEN governance)
 4. [`osdu:wks:reference-data--PermeabilityMeasurementType:1.0.0`](../../Manifests/reference-data/OPEN/PermeabilityMeasurementType.1.0.0.json) 
    _The kind of permeability measurement applied in, e.g., routine core analysis._<br>(OPEN governance)
@@ -453,8 +453,8 @@ The Petrophysics work-stream contributed a number of new reference value lists:
    direction._<br>(FIXED governance)
 9. [`osdu:wks:reference-data--SaturationMethodType:1.0.0`](../../Manifests/reference-data/OPEN/SaturationMethodType.1.0.0.json) _The
    method used to obtain the saturation measurement values, e.g., Dean Stark, Retort, Karl Fischer._<br>(OPEN governance)
-10. [`osdu:wks:reference-data--SidewallCoreType:1.0.0`](../../Manifests/reference-data/FIXED/SidewallCoreType.1.0.0.json) _A reference
-    value type for Sidewall Cores._ <br>(FIXED governance)
+10. [`osdu:wks:reference-data--SidewallCoreType:1.0.0`](../../Manifests/reference-data/FIXED/SidewallCoreType.1.0.1.json) _A reference
+    value type for Sidewall Cores._ <br>(FIXED governance). The description is changed after PPDM took over the governance of this list in M17.
 
 [Back to TOC](#TOC)
 
@@ -462,9 +462,13 @@ The Petrophysics work-stream contributed a number of new reference value lists:
 
 The revision of technical assurance in M12 provides richer context for acceptable and unacceptable usage. The following  
 
-1. [`osdu:wks:reference-data--WorkflowPersonaType:1.0.0`](../../Manifests/reference-data/LOCAL/WorkflowPersonaType.1.0.0.json) 
-   _Name of the role or personas that the record is technical assurance value is valid or not valid for._<br>(Currently LOCAL, in M13 or later OPEN)
-1. [`osdu:wks:reference-data--WorkflowUsageType:1.0.0`](../../Manifests/reference-data/LOCAL/WorkflowUsageType.1.0.0.json) 
-   _Describes the workflows that the technical assurance value is valid or not valid for._<br>(Currently LOCAL, in M13 or later OPEN)
+1. `osdu:wks:reference-data--WorkflowPersonaType:1.0.0`
+   _Name of the role or personas that the record is technical assurance value is valid or not valid for._<br>(Currently LOCAL, in M13 or later OPEN from M17)
+1. `osdu:wks:reference-data--WorkflowUsageType:1.0.0` 
+   _Describes the workflows that the technical assurance value is valid or not valid for._<br>(Currently LOCAL, in M13 or later OPEN from M17)
 
 [Back to TOC](#TOC)
+
+---
+
+[Back to Milestone Overview](../README.md)

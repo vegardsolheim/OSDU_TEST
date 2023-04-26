@@ -40,6 +40,7 @@ GenericRepresentation  →  TimeSeriesID
 GridConnectionSetRepresentation  →  TimeSeriesID
 IjkGridNumericalAquiferRepresentation  →  TimeSeriesID
 SealedSurfaceFramework  →  TimeSeriesID
+SealedVolumeFramework  →  TimeSeriesID
 SeismicFault  →  TimeSeriesID
 SeismicHorizon  →  TimeSeriesID
 SubRepresentation  →  TimeSeriesID
@@ -55,8 +56,8 @@ class "SeismicTraceData" <<work-product-component>> {
 TimeSeriesID
 }
 }
-"Abstract" -->  "TimeSeries" 
-"WorkProductComponent" -->  "TimeSeries" 
+"Abstract" -->  "TimeSeries"
+"WorkProductComponent" -->  "TimeSeries"
 abstract "AbstractWPCGroupType" <<Abstraction>>
 "TimeSeries" -right-|>  "AbstractWPCGroupType"
 }

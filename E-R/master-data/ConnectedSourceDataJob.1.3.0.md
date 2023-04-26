@@ -13,7 +13,7 @@ Scheduling, data fetch, and ingestion configuration for automated jobs against a
 * Link to &rarr; Proposal workbook [ConnectedSourceDataJob.1.3.0.xlsx](../../Proposals/master-data/ConnectedSourceDataJob.1.3.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema ConnectedSourceDataJob.1.3.0.json](../../Authoring/master-data/ConnectedSourceDataJob.1.3.0.json)
 * Link to &rarr; [Generated Schema ConnectedSourceDataJob.1.3.0.json](../../Generated/master-data/ConnectedSourceDataJob.1.3.0.json)
-* Link to &rarr; [Community Schema Registration Resource ConnectedSourceDataJob.1.3.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//master-data/ConnectedSourceDataJob.1.3.0.json)
+* Link to &rarr; [Community Schema Registration Resource ConnectedSourceDataJob.1.3.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/master-data/ConnectedSourceDataJob.1.3.0.json)
 * Link to &rarr; [Example Record ConnectedSourceDataJob.1.3.0.json](../../Examples/master-data/ConnectedSourceDataJob.1.3.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 * Link to worked examples in context &rarr; [Topic: External Data Services](../../Examples/WorkedExamples/ExternalDataServices/README.md)
 
@@ -181,7 +181,7 @@ Scheduling, data fetch, and ingestion configuration for automated jobs against a
 |data.ConnectedSourceDataPartitionID| |string|required|Connected Source Data Partition ID|ID of the external partition containing the desired data|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|osdu|
 |data.ScheduleUTC| |string|required|Job schedule (CRON)|Schedule this job should run on, in CRON format|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|0 13 * * 1|
 |data.OnIngestionDataPartitionID| |string|required|Partition ID|Consumer partition the incoming data will be placed in.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|osdu|
-|_data.Workflows[]_| |_object_|_optional_|_Workflow_|_List of workflows and their configuration used in this scheduled job Fragment Description: A workflow configuration in the context of a scheduled job._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_object (default)_|_(Not derived)_|_(No natural key)_|_[{"Tag": "FETCH", "Handler": "EDS_DAG_fetch_comprehensive", "Parameters": [{"Name": "someparametername", "Value": "valueofparameter"}, {"Name": "someparametername2", "Value": "valueofparameter2"}], "Url": "https://www.tgs.com/osdu/indexSearch", "SecuritySchemeName": "TGS account"}, {"Tag": "INGEST", "Handler": "EDS_DAG_ingest_preprocessing", "Parameters": [{"Name": "someparametername", "Value": "valueofparameter"}, {"Name": "someparametername2", "Value": "valueofparameter2"}], "Url": "null", "SecuritySchemeName": "TGS account"}]_|
+|~~_data.Workflows[]_~~| |~~_object_~~|~~_optional_~~|~~_Workflow_~~|~~_DEPRECATED: Superseded by the contents of appropriate parameters in an ActivityTemplate instance identified by data.ActivityTemplateID. In earlier versions: List of workflows and their configuration used in this scheduled job Fragment Description: A workflow configuration in the context of a scheduled job._~~|~~_(No pattern)_~~|~~_(No format)_~~|~~_(No frame of reference)_~~|~~_object (default)_~~|~~_(Not derived)_~~|~~_(No natural key)_~~|~~_(No example)_~~|
 |data.Workflows[].Tag| |string|optional|Tag|Tag given to a workflow category, such as Fetch, Ingest, Delivery|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Workflows[].Handler| |string|optional|Handler|Allows creation of a specific handler DAG for the source type|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |_data.Workflows[].Parameters[]_| |_object_|_optional_|_Workflow Parameter_|_Name value or object Id Fragment Description: Parameter name value pair._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_object (default)_|_(Not derived)_|_(No natural key)_|_(No example)_|
@@ -219,13 +219,18 @@ Scheduling, data fetch, and ingestion configuration for automated jobs against a
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractProjectActivity.1.1.0](../abstract/AbstractProjectActivity.1.1.0.md) | ParentProjectID | one | Untyped relationship |
+| Referred to by | [AbstractProjectActivity.1.2.0](../abstract/AbstractProjectActivity.1.2.0.md) | ParentProjectID | one | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.1.0](../abstract/AbstractWPCActivity.1.1.0.md) | ParentProjectID | one | Untyped relationship |
+| Referred to by | [AbstractWPCActivity.1.2.0](../abstract/AbstractWPCActivity.1.2.0.md) | ParentProjectID | one | Untyped relationship |
 | Referred to by | [ConnectedSource.Generic.1.0.0](../dataset/ConnectedSource.Generic.1.0.0.md) | ConnectedSourceDataJobID | one |  |
 | Referred to by | [DataQuality.1.0.0](../work-product-component/DataQuality.1.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.1.0](../work-product-component/DataQuality.1.1.0.md) | EvaluatedRecordID | one | Untyped relationship |
+| Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
+| Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
@@ -253,5 +258,5 @@ In some places the schema uses the `oneOf` JSON schema keyword. The array member
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 # Copyright Notice
-_**Copyright 2022, The Open Group**_ <br/>
+_**Copyright 2023, The Open Group**_ <br/>
 _Licensed under the Apache License, Version 2.0 (the "License"); you may not use this file except in compliance with the License. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0 . Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License._

@@ -1,4 +1,8 @@
 {
+  "AREA": {
+    "AliasName": "PPDM Table Name",
+    "OSDU": "GeoPoliticalEntityType"
+  },
   "Additive Role": {
     "AliasName": "PPDM List Name",
     "OSDU": "AdditiveRole"
@@ -10,6 +14,10 @@
   "Agreement Type": {
     "AliasName": "PPDM Alias/Alternate Name",
     "OSDU": "AgreementType"
+  },
+  "Area": {
+    "AliasName": "PPDM List Name",
+    "OSDU": "GeoPoliticalEntityType"
   },
   "Artefact Role": {
     "AliasName": "PPDM List Name",
@@ -31,6 +39,10 @@
     "AliasName": "PPDM Alias/Alternate Name",
     "OSDU": "BitType"
   },
+  "Bit-rate Reduction": {
+    "AliasName": "PPDM Alias/Alternate Name",
+    "OSDU": "CompressionMethodType"
+  },
   "Business Intention": {
     "AliasName": "PPDM Alias/Alternate Name",
     "OSDU": "WellBusinessIntention"
@@ -42,6 +54,10 @@
   "Calculation Method Type": {
     "AliasName": "PPDM Alias/Alternate Name",
     "OSDU": "CalculationMethodType"
+  },
+  "Compression Method": {
+    "AliasName": "PPDM List Name",
+    "OSDU": "CompressionMethodType"
   },
   "Condition": {
     "AliasName": "PPDM Alias/Alternate Name",
@@ -59,6 +75,22 @@
     "AliasName": "PPDM List Name",
     "OSDU": "AgreementType"
   },
+  "Conventional Core Type": {
+    "AliasName": "PPDM List Name",
+    "OSDU": "ConventionalCoreType"
+  },
+  "Core Preservation Method": {
+    "AliasName": "PPDM List Name",
+    "OSDU": "CorePreservationType"
+  },
+  "Country Name": {
+    "AliasName": "PPDM Alias/Alternate Name",
+    "OSDU": "GeoPoliticalEntityType"
+  },
+  "Data Compression": {
+    "AliasName": "PPDM Alias/Alternate Name",
+    "OSDU": "CompressionMethodType"
+  },
   "Data quality dimensions": {
     "AliasName": "PPDM Alias/Alternate Name",
     "OSDU": "DataRuleDimensionType"
@@ -67,6 +99,10 @@
     "AliasName": "PPDM List Name",
     "OSDU": "CalculationMethodType"
   },
+  "Document Type": {
+    "AliasName": "PPDM List Name",
+    "OSDU": "DocumentType"
+  },
   "Drill Bit Type": {
     "AliasName": "PPDM List Name",
     "OSDU": "BitType"
@@ -74,6 +110,10 @@
   "Drilling Reason Type": {
     "AliasName": "PPDM List Name",
     "OSDU": "DrillingReasonType"
+  },
+  "Encoding Type": {
+    "AliasName": "PPDM Alias/Alternate Name",
+    "OSDU": "CompressionMethodType"
   },
   "Environment": {
     "AliasName": "PPDM Alias/Alternate Name",
@@ -90,6 +130,18 @@
   "Geological basin type": {
     "AliasName": "PPDM Alias/Alternate Name",
     "OSDU": "BasinType"
+  },
+  "Grain Density Measurement Type": {
+    "AliasName": "PPDM List Name",
+    "OSDU": "GrainDensityMeasurementType"
+  },
+  "Image Lighting Condition": {
+    "AliasName": "PPDM Alias/Alternate Name",
+    "OSDU": "ImageLightingCondition"
+  },
+  "Image Lighting Type": {
+    "AliasName": "PPDM List Name",
+    "OSDU": "ImageLightingCondition"
   },
   "Lahee Class": {
     "AliasName": "PPDM List Name",
@@ -123,8 +175,12 @@
     "AliasName": "PPDM Alias/Alternate Name",
     "OSDU": "WellBusinessIntentionOutcome"
   },
-  "Play Type": {
+  "Perforation Phase": {
     "AliasName": "PPDM List Name",
+    "OSDU": "PerforationGunPhasingType"
+  },
+  "Play Type": {
+    "AliasName": "PPDM Alias/Alternate Name",
     "OSDU": "PlayType"
   },
   "Processing Parameter Type": {
@@ -142,6 +198,10 @@
   "Prospect Type": {
     "AliasName": "PPDM List Name",
     "OSDU": "ProspectType"
+  },
+  "Province Name": {
+    "AliasName": "PPDM Alias/Alternate Name",
+    "OSDU": "GeoPoliticalEntityType"
   },
   "Qualitative Spatial Accuracy Type": {
     "AliasName": "PPDM List Name",
@@ -171,6 +231,14 @@
     "AliasName": "PPDM Table Name",
     "OSDU": "QualitativeSpatialAccuracyType"
   },
+  "R_CORE_HANDLING": {
+    "AliasName": "PPDM Table Name",
+    "OSDU": "CorePreservationType"
+  },
+  "R_CORE_TYPE": {
+    "AliasName": "PPDM Table Name",
+    "OSDU": "ConventionalCoreType"
+  },
   "R_DIR_SRVY_COMPUTE": {
     "AliasName": "PPDM Table Name",
     "OSDU": "CalculationMethodType"
@@ -179,9 +247,21 @@
     "AliasName": "PPDM Table Name",
     "OSDU": "BitType"
   },
+  "R_ENCODING_TYPE": {
+    "AliasName": "PPDM Table Name",
+    "OSDU": "CompressionMethodType"
+  },
   "R_ENVIRONMENT": {
     "AliasName": "PPDM Table Name",
     "OSDU": "OperatingEnvironment"
+  },
+  "R_FAULT_TYPE": {
+    "AliasName": "PPDM Table Name",
+    "OSDU": "SeismicFaultType"
+  },
+  "R_ITEM_CATEGORY": {
+    "AliasName": "PPDM Table Name",
+    "OSDU": "DocumentType"
   },
   "R_NORTH": {
     "AliasName": "PPDM Table Name",
@@ -199,13 +279,17 @@
     "AliasName": "PPDM Table Name",
     "OSDU": "SeismicPickingType"
   },
+  "R_SEIS_PROC_PARM": {
+    "AliasName": "PPDM Table Name",
+    "OSDU": "ProcessingParameterType"
+  },
   "R_SEIS_PROC_PARM_TYPE": {
     "AliasName": "PPDM Table Name",
     "OSDU": "ProcessingParameterType"
   },
   "R_SEIS_PROC_STEP_TYPE": {
     "AliasName": "PPDM Table Name",
-    "OSDU": "SeismicProcessingStageType"
+    "OSDU": "SeismicMigrationType|SeismicProcessingStageType"
   },
   "R_STRAT_NAME_SET_TYPE": {
     "AliasName": "PPDM Table Name",
@@ -215,17 +299,21 @@
     "AliasName": "PPDM Table Name",
     "OSDU": "MarkerType"
   },
+  "R_VELOCITY_TYPE": {
+    "AliasName": "PPDM Table Name",
+    "OSDU": "VelocityDirectionType"
+  },
   "R_VERTICAL_DATUM_TYPE": {
     "AliasName": "PPDM Table Name",
     "OSDU": "VerticalMeasurementType"
   },
   "R_WELL_PROFILE_TYPE": {
     "AliasName": "PPDM Table Name",
-    "OSDU": "WellboreTrajectoryType"
+    "OSDU": "WellboreTrajectoryType|WellRole"
   },
   "R_WELL_STATUS": {
     "AliasName": "PPDM Table Name",
-    "OSDU": "WellboreTrajectoryType"
+    "OSDU": "FacilityStateType|LaheeClass|PlayType|WellboreTrajectoryType|WellBusinessIntention|WellBusinessIntentionOutcome|WellCondition|WellFluidDirection|WellInterestType|WellProductType|WellRole"
   },
   "Reference North": {
     "AliasName": "PPDM List Name",
@@ -246,6 +334,14 @@
   "Seismic Energy Source Type": {
     "AliasName": "PPDM List Name",
     "OSDU": "SeismicEnergySourceType"
+  },
+  "Seismic Fault Type": {
+    "AliasName": "PPDM List Name",
+    "OSDU": "SeismicFaultType"
+  },
+  "Seismic Horizon Type": {
+    "AliasName": "PPDM List Name",
+    "OSDU": "SeismicHorizonType"
   },
   "Seismic Migration Method": {
     "AliasName": "PPDM List Name",
@@ -275,13 +371,25 @@
     "AliasName": "PPDM List Name",
     "OSDU": "SeismicProcessingStageType"
   },
+  "Seismic Velocity Direction Type": {
+    "AliasName": "PPDM List Name",
+    "OSDU": "VelocityDirectionType"
+  },
   "Seismic Wave Type": {
     "AliasName": "PPDM List Name",
     "OSDU": "SeismicWaveType"
   },
+  "Sidewall Core Type": {
+    "AliasName": "PPDM List Name",
+    "OSDU": "SidewallCoreType"
+  },
   "Spatial error": {
     "AliasName": "PPDM Alias/Alternate Name",
     "OSDU": "QualitativeSpatialAccuracyType"
+  },
+  "State Name": {
+    "AliasName": "PPDM Alias/Alternate Name",
+    "OSDU": "GeoPoliticalEntityType"
   },
   "Subsidence regime": {
     "AliasName": "PPDM Alias/Alternate Name",
@@ -291,9 +399,21 @@
     "AliasName": "PPDM List Name",
     "OSDU": "TubularMaterialType"
   },
+  "Velocity Analysis Method": {
+    "AliasName": "PPDM List Name",
+    "OSDU": "VelocityAnalysisMethod"
+  },
   "Vertical Measurement Type": {
     "AliasName": "PPDM Alias/Alternate Name",
     "OSDU": "VerticalMeasurementType"
+  },
+  "WELL_CORE_SAMPLE_ANAL": {
+    "AliasName": "PPDM Table Name",
+    "OSDU": "GrainDensityMeasurementType"
+  },
+  "WELL_PERFORATION": {
+    "AliasName": "PPDM Table Name",
+    "OSDU": "PerforationGunPhasingType"
   },
   "Well Business Intention": {
     "AliasName": "PPDM List Name",
@@ -332,7 +452,7 @@
     "OSDU": "WellBusinessIntentionOutcome"
   },
   "Well Play Type": {
-    "AliasName": "PPDM Alias/Alternate Name",
+    "AliasName": "PPDM List Name",
     "OSDU": "PlayType"
   },
   "Well Product Type": {
@@ -350,6 +470,10 @@
   "Wellbore Marker Type": {
     "AliasName": "PPDM List Name",
     "OSDU": "MarkerType"
+  },
+  "Wellbore Reason": {
+    "AliasName": "PPDM List Name",
+    "OSDU": "WellboreReason"
   },
   "Wellbore Trajectory Type": {
     "AliasName": "PPDM Alias/Alternate Name",

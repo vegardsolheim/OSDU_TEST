@@ -10,10 +10,11 @@ Outcome [Well Business Intention Outcome] is the result of attempting to accompl
 * Schema status: PUBLISHED
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
+* Reference value workbook [WellBusinessIntentionOutcome.1.0.0.xlsx](../../ReferenceValues/Published/WellBusinessIntentionOutcome.1.0.0.xlsx)
 * Link to &rarr; Proposal workbook [schema-WellBusinessIntentionOutcome.1.0.0.xlsx](../../Proposals/reference-data/schema-WellBusinessIntentionOutcome.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema WellBusinessIntentionOutcome.1.0.0.json](../../Authoring/reference-data/WellBusinessIntentionOutcome.1.0.0.json)
 * Link to &rarr; [Generated Schema WellBusinessIntentionOutcome.1.0.0.json](../../Generated/reference-data/WellBusinessIntentionOutcome.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource WellBusinessIntentionOutcome.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//reference-data/WellBusinessIntentionOutcome.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource WellBusinessIntentionOutcome.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/WellBusinessIntentionOutcome.1.0.0.json)
 * Link to &rarr; [Example Record WellBusinessIntentionOutcome.1.0.0.json](../../Examples/reference-data/WellBusinessIntentionOutcome.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -132,6 +133,7 @@ Outcome [Well Business Intention Outcome] is the result of attempting to accompl
 * Governance: OPEN
 * The table below shows all 2 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [WellBusinessIntentionOutcome](../../ReferenceValues/Manifests/reference-data/OPEN/WellBusinessIntentionOutcome.1.0.0.json).
+* Link to the reference value workbook for &rarr; [WellBusinessIntentionOutcome.1.0.0.xlsx](../../ReferenceValues/Published/WellBusinessIntentionOutcome.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--WellBusinessIntentionOutcome:`|Code|Name|Alias|Description|AttributionAuthority|AttributionPublication|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -147,16 +149,20 @@ Outcome [Well Business Intention Outcome] is the result of attempting to accompl
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
 | Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
+| Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [Well.1.1.0](../master-data/Well.1.1.0.md) | OutcomeID | one |  |
 | Referred to by | [Well.1.2.0](../master-data/Well.1.2.0.md) | OutcomeID | one |  |
 | Referred to by | [Wellbore.1.1.0](../master-data/Wellbore.1.1.0.md) | OutcomeID | one |  |
 | Referred to by | [Wellbore.1.1.1](../master-data/Wellbore.1.1.1.md) | OutcomeID | one |  |
 | Referred to by | [Wellbore.1.2.0](../master-data/Wellbore.1.2.0.md) | OutcomeID | one |  |
+| Referred to by | [Wellbore.1.3.0](../master-data/Wellbore.1.3.0.md) | OutcomeID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

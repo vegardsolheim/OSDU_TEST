@@ -31,6 +31,7 @@ package "abstract Entities" as Abstract <<frame>>
 {
 abstract "AbstractFacilityVerticalMeasurement" <<abstract>> {
 Coring  →  VerticalMeasurement.VerticalMeasurementTypeID
+FormationIntegrityTest  →  VerticalMeasurement.VerticalMeasurementTypeID
 HoleSection  →  VerticalMeasurement.VerticalMeasurementTypeID
 IsolatedInterval  →  VerticalMeasurement.VerticalMeasurementTypeID
 PPFGDataset  →  VerticalMeasurement.VerticalMeasurementTypeID
@@ -39,6 +40,7 @@ PerforationJob  →  VerticalMeasurement.VerticalMeasurementTypeID
 RockSample  →  VerticalMeasurement.VerticalMeasurementTypeID
 RockSampleAnalysis  →  VerticalMeasurement.VerticalMeasurementTypeID
 SeismicAcquisitionSurvey  →  VerticalMeasurement.VerticalMeasurementTypeID
+TubularAssembly  →  VerticalMeasurement.VerticalMeasurementTypeID
 Well  →  VerticalMeasurements[].VerticalMeasurementTypeID
 WellLog  →  SeismicReferenceElevation.VerticalMeasurementTypeID
 WellLog  →  VerticalMeasurement.VerticalMeasurementTypeID
@@ -62,6 +64,9 @@ VerticalMeasurementTypeID
 class "SeismicFault" <<work-product-component>> {
 VerticalMeasurementTypeID
 }
+class "SeismicFieldTraceData" <<work-product-component>> {
+VerticalMeasurementTypeID
+}
 class "SeismicHorizon" <<work-product-component>> {
 VerticalMeasurementTypeID
 }
@@ -72,8 +77,8 @@ class "VelocityModeling" <<work-product-component>> {
 VerticalMeasurementTypeID
 }
 }
-"Abstract" -->  "VerticalMeasurementType" 
-"WorkProductComponent" -->  "VerticalMeasurementType" 
+"Abstract" -->  "VerticalMeasurementType"
+"WorkProductComponent" -->  "VerticalMeasurementType"
 abstract "AbstractReferenceType" <<Abstraction>>
 "VerticalMeasurementType" -right-|>  "AbstractReferenceType"
 }

@@ -30,7 +30,6 @@ class "Reference Data Relationships" <<reference-data>> {
 ==
 "data.ABCDBinGridSpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID" → CoordinateReferenceSystem
 "data.ABCDBinGridSpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID" → CoordinateReferenceSystem
-"data.ABCDBinGridSpatialLocation.AsIngestedCoordinates.VerticalUnitID" → UnitOfMeasure
 ==
 "data.ABCDBinGridSpatialLocation.QualitativeSpatialAccuracyTypeID" → QualitativeSpatialAccuracyType
 "data.ABCDBinGridSpatialLocation.QuantitativeAccuracyBandID" → QuantitativeAccuracyBand

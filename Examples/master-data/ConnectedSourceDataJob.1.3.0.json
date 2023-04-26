@@ -61,8 +61,24 @@
     ],
     "GeoContexts": [
       {
+        "GeoPoliticalEntityID": "namespace:master-data--GeoPoliticalEntity:SomeUniqueGeoPoliticalEntityID:",
+        "GeoTypeID": "namespace:reference-data--GeoPoliticalEntityType:Area:"
+      },
+      {
         "BasinID": "namespace:master-data--Basin:SomeUniqueBasinID:",
         "GeoTypeID": "namespace:reference-data--BasinType:ArcWrenchOceanContinent:"
+      },
+      {
+        "FieldID": "namespace:master-data--Field:SomeUniqueFieldID:",
+        "GeoTypeID": "Field"
+      },
+      {
+        "PlayID": "namespace:master-data--Play:SomeUniquePlayID:",
+        "GeoTypeID": "namespace:reference-data--PlayType:CarbonCaptureAndStorage:"
+      },
+      {
+        "ProspectID": "namespace:master-data--Prospect:SomeUniqueProspectID:",
+        "GeoTypeID": "namespace:reference-data--ProspectType:Structural.Anticline:"
       }
     ],
     "SpatialLocation": {
@@ -205,40 +221,6 @@
     "ConnectedSourceDataPartitionID": "osdu",
     "ScheduleUTC": "0 13 * * 1",
     "OnIngestionDataPartitionID": "osdu",
-    "Workflows": [
-      {
-        "Tag": "FETCH",
-        "Handler": "EDS_DAG_fetch_comprehensive",
-        "Parameters": [
-          {
-            "Name": "someparametername",
-            "Value": "valueofparameter"
-          },
-          {
-            "Name": "someparametername2",
-            "Value": "valueofparameter2"
-          }
-        ],
-        "Url": "https://www.tgs.com/osdu/indexSearch",
-        "SecuritySchemeName": "TGS account"
-      },
-      {
-        "Tag": "INGEST",
-        "Handler": "EDS_DAG_ingest_preprocessing",
-        "Parameters": [
-          {
-            "Name": "someparametername",
-            "Value": "valueofparameter"
-          },
-          {
-            "Name": "someparametername2",
-            "Value": "valueofparameter2"
-          }
-        ],
-        "Url": "null",
-        "SecuritySchemeName": "TGS account"
-      }
-    ],
     "OnIngestionLegalTags": {
       "legaltags": [
         "Example legaltags"

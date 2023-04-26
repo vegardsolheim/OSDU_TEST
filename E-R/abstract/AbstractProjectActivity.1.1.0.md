@@ -8,10 +8,13 @@
 The activity abstraction for projects and surveys (master-data).
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractProjectActivity:1.1.0`
 * Schema status: PUBLISHED
+* **Superseded by** &rarr; [`osdu:wks:AbstractProjectActivity:1.2.0`](AbstractProjectActivity.1.2.0.md)
+* **Migration Guide (M18)** [`osdu:wks:AbstractProjectActivity:1.1.0` &rarr; `osdu:wks:AbstractProjectActivity:1.2.0`](../../Guides/MigrationGuides/M18/AbstractProjectActivity.1.1.0.md)
+* **Migration Guide (M14)** [`osdu:wks:AbstractProjectActivity:1.0.0` &rarr; `osdu:wks:AbstractProjectActivity:1.1.0`](../../Guides/MigrationGuides/M14/AbstractProjectActivity.1.0.0.md)
 * Link to &rarr; Proposal workbook [AbstractProjectActivity.1.1.0.xlsx](../../Proposals/abstract/AbstractProjectActivity.1.1.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractProjectActivity.1.1.0.json](../../Authoring/abstract/AbstractProjectActivity.1.1.0.json)
 * Link to &rarr; [Generated Schema AbstractProjectActivity.1.1.0.json](../../Generated/abstract/AbstractProjectActivity.1.1.0.json)
-* Link to &rarr; [Community Schema Registration Resource AbstractProjectActivity.1.1.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//abstract/AbstractProjectActivity.1.1.0.json)
+* Link to &rarr; [Community Schema Registration Resource AbstractProjectActivity.1.1.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/abstract/AbstractProjectActivity.1.1.0.json)
 * Link to worked examples in context &rarr; [Topic: External Data Services](../../Examples/WorkedExamples/ExternalDataServices/README.md)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -90,7 +93,9 @@ The activity abstraction for projects and surveys (master-data).
 |-----|-----|-----|-----|-----|
 | Included by | [ConnectedSourceDataJob.1.3.0](../master-data/ConnectedSourceDataJob.1.3.0.md) | allOf | one |  |
 | Included by | [ConnectedSourceRegistryEntry.1.2.0](../master-data/ConnectedSourceRegistryEntry.1.2.0.md) | allOf | one |  |
+| Included by | [SeismicAcquisitionSurvey.1.3.0](../master-data/SeismicAcquisitionSurvey.1.3.0.md) | allOf | one |  |
 | Included by | [WellActivity.1.0.0](../master-data/WellActivity.1.0.0.md) | allOf | one |  |
+| Included by | [WellActivity.1.1.0](../master-data/WellActivity.1.1.0.md) | allOf | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

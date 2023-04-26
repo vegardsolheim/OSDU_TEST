@@ -88,6 +88,8 @@ Document  →  GeoContexts[].PlayID
 EarthModelInterpretation  →  GeoContexts[].PlayID
 FaultInterpretation  →  GeoContexts[].PlayID
 FaultSystem  →  GeoContexts[].PlayID
+FluidBoundaryInterpretation  →  GeoContexts[].PlayID
+FormationIntegrityTest  →  GeoContexts[].PlayID
 GenericImage  →  GeoContexts[].PlayID
 GenericProperty  →  GeoContexts[].PlayID
 GenericRepresentation  →  GeoContexts[].PlayID
@@ -112,10 +114,14 @@ ProcessedInSAR  →  GeoContexts[].PlayID
 ReservoirCompartmentInterpretation  →  GeoContexts[].PlayID
 RockFluidOrganizationInterpretation  →  GeoContexts[].PlayID
 RockFluidUnitInterpretation  →  GeoContexts[].PlayID
+RockImage  →  GeoContexts[].PlayID
 RockSampleAnalysis  →  GeoContexts[].PlayID
 SealedSurfaceFramework  →  GeoContexts[].PlayID
+SealedVolumeFramework  →  GeoContexts[].PlayID
+SeismicAcquisitionDocuments  →  GeoContexts[].PlayID
 SeismicBinGrid  →  GeoContexts[].PlayID
 SeismicFault  →  GeoContexts[].PlayID
+SeismicFieldTraceData  →  GeoContexts[].PlayID
 SeismicHorizon  →  GeoContexts[].PlayID
 SeismicLineGeometry  →  GeoContexts[].PlayID
 SeismicTraceData  →  GeoContexts[].PlayID
@@ -140,7 +146,7 @@ WellboreMarkerSet  →  GeoContexts[].PlayID
 WellboreTrajectory  →  GeoContexts[].PlayID
 }
 }
-"Abstract" -->  "Play" 
+"Abstract" -->  "Play"
 abstract "AbstractMaster" <<Abstraction>>
 "Play" -right-|>  "AbstractMaster"
 }

@@ -11,7 +11,7 @@ Schema for reference-value upgrade usages and value look-up tables.
 * Link to &rarr; Proposal workbook [AbstractReferenceValueUpgrade.1.0.0.xlsx](../../Proposals/abstract/AbstractReferenceValueUpgrade.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractReferenceValueUpgrade.1.0.0.json](../../Authoring/abstract/AbstractReferenceValueUpgrade.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractReferenceValueUpgrade.1.0.0.json](../../Generated/abstract/AbstractReferenceValueUpgrade.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource AbstractReferenceValueUpgrade.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//abstract/AbstractReferenceValueUpgrade.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource AbstractReferenceValueUpgrade.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/abstract/AbstractReferenceValueUpgrade.1.0.0.json)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
