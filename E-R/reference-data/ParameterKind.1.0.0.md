@@ -11,6 +11,7 @@ ParameterKind describes the value type of the parameter. Known values are intege
 * Governance Authorities: Energistics
 * Reference value type, governance model: OPEN
 * Reference value workbook [ParameterKind.1.0.0.xlsx](../../ReferenceValues/Published/ParameterKind.1.0.0.xlsx)
+* **Migration Guide (M18)** [`osdu:wks:reference-data--ParameterKind:1.0.0`](../../Guides/MigrationGuides/M18/ParameterKind.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-ParameterKind.1.0.0.xlsx](../../Proposals/reference-data/schema-ParameterKind.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema ParameterKind.1.0.0.json](../../Authoring/reference-data/ParameterKind.1.0.0.json)
 * Link to &rarr; [Generated Schema ParameterKind.1.0.0.json](../../Generated/reference-data/ParameterKind.1.0.0.json)

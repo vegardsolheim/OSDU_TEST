@@ -169,6 +169,7 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [GeoPoliticalEntityType.1.0.0](../reference-data/GeoPoliticalEntityType.1.0.0.md) | allOf | one |  |
 | Included by | [GeoReferencedImageType.1.0.0](../reference-data/GeoReferencedImageType.1.0.0.md) | allOf | one |  |
 | Included by | [GrainDensityMeasurementType.1.0.0](../reference-data/GrainDensityMeasurementType.1.0.0.md) | allOf | one |  |
+| Included by | [GrainDensityMeasurementType.1.0.1](../reference-data/GrainDensityMeasurementType.1.0.1.md) | allOf | one |  |
 | Included by | [GrainSizeAnalysisMethod.1.0.0](../reference-data/GrainSizeAnalysisMethod.1.0.0.md) | allOf | one |  |
 | Included by | [GrainSizeClassification.1.0.0](../reference-data/GrainSizeClassification.1.0.0.md) | allOf | one |  |
 | Included by | [GrainSizeClassificationScheme.1.0.0](../reference-data/GrainSizeClassificationScheme.1.0.0.md) | allOf | one |  |
@@ -228,6 +229,7 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [PerforationGunFiringHeadType.1.0.0](../reference-data/PerforationGunFiringHeadType.1.0.0.md) | allOf | one |  |
 | Included by | [PerforationGunMetallurgyType.1.0.0](../reference-data/PerforationGunMetallurgyType.1.0.0.md) | allOf | one |  |
 | Included by | [PerforationGunPhasingType.1.0.0](../reference-data/PerforationGunPhasingType.1.0.0.md) | allOf | one |  |
+| Included by | [PerforationGunPhasingType.1.0.1](../reference-data/PerforationGunPhasingType.1.0.1.md) | allOf | one |  |
 | Included by | [PerforationIntervalReason.1.0.0](../reference-data/PerforationIntervalReason.1.0.0.md) | allOf | one |  |
 | Included by | [PerforationIntervalType.1.0.0](../reference-data/PerforationIntervalType.1.0.0.md) | allOf | one |  |
 | Included by | [PerforationIntervalWLSize.1.0.0](../reference-data/PerforationIntervalWLSize.1.0.0.md) | allOf | one |  |
@@ -375,6 +377,7 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [WellboreOpeningStateType.1.0.0](../reference-data/WellboreOpeningStateType.1.0.0.md) | allOf | one |  |
 | Included by | [WellboreOpeningType.1.0.0](../reference-data/WellboreOpeningType.1.0.0.md) | allOf | one |  |
 | Included by | [WellboreReason.1.0.0](../reference-data/WellboreReason.1.0.0.md) | allOf | one |  |
+| Included by | [WellboreReason.1.0.1](../reference-data/WellboreReason.1.0.1.md) | allOf | one |  |
 | Included by | [WellboreTrajectoryType.1.0.0](../reference-data/WellboreTrajectoryType.1.0.0.md) | allOf | one |  |
 | Included by | [WellBusinessIntention.1.0.0](../reference-data/WellBusinessIntention.1.0.0.md) | allOf | one |  |
 | Included by | [WellBusinessIntentionOutcome.1.0.0](../reference-data/WellBusinessIntentionOutcome.1.0.0.md) | allOf | one |  |
