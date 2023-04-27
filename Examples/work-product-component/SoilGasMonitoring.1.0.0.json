@@ -78,7 +78,7 @@
         "Comment": "This is free form text from reviewer, e.g. restrictions on use"
       }
     ],
-    "Name": "Soil sampling project 1A",
+    "Name": "Example Name",
     "Description": "Example Description",
     "CreationDateTime": "2020-02-13T09:13:15.55Z",
     "Tags": [
@@ -266,8 +266,24 @@
     },
     "GeoContexts": [
       {
+        "GeoPoliticalEntityID": "namespace:master-data--GeoPoliticalEntity:SomeUniqueGeoPoliticalEntityID:",
+        "GeoTypeID": "namespace:reference-data--GeoPoliticalEntityType:Area:"
+      },
+      {
         "BasinID": "namespace:master-data--Basin:SomeUniqueBasinID:",
         "GeoTypeID": "namespace:reference-data--BasinType:ArcWrenchOceanContinent:"
+      },
+      {
+        "FieldID": "namespace:master-data--Field:SomeUniqueFieldID:",
+        "GeoTypeID": "Field"
+      },
+      {
+        "PlayID": "namespace:master-data--Play:SomeUniquePlayID:",
+        "GeoTypeID": "namespace:reference-data--PlayType:CarbonCaptureAndStorage:"
+      },
+      {
+        "ProspectID": "namespace:master-data--Prospect:SomeUniqueProspectID:",
+        "GeoTypeID": "namespace:reference-data--ProspectType:Structural.Anticline:"
       }
     ],
     "SubmitterName": "Example SubmitterName",
@@ -291,15 +307,15 @@
     "WellboreIDs": [
       "namespace:master-data--Wellbore:SomeUniqueWellboreID:"
     ],
-    "AnalysisMethodID": "namespace:reference-data--SoilGasAnalysisType:SomeUniqueSoilGasAnalysisTypeID:",
-    "DepthTag": "Surface",
-    "ApplicationID": "namespace:reference-data--SoilGasApplication:SomeUniqueSoilGasApplicationID:",
-    "SamplingMethodID": "namespace:reference-data--SoilGasSamplingMethod:SomeUniqueSoilGasSamplingMethodID:",
+    "AnalysisMethodID": "namespace:reference-data--SoilGasAnalysisType:InSitu:",
+    "DepthTag": "Example Depth Tag",
+    "ApplicationID": "namespace:reference-data--SoilGasApplication:VegetationMonitoring:",
+    "SamplingMethodID": "namespace:reference-data--SoilGasSamplingMethod:ContinuousCO2:",
     "IsBaseline": true,
     "AcquisitionDateRanges": [
       {
-        "StartDate": "2022-12-12",
-        "EndDate": "2022-12-12",
+        "StartDate": 44907,
+        "EndDate": 44907,
         "Remark": "Started and finished on the same day"
       }
     ],
