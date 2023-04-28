@@ -134,6 +134,7 @@ SubRepresentation  →  GeoContexts[].FieldID
 TimeSeries  →  GeoContexts[].FieldID
 TubularAssembly  →  GeoContexts[].FieldID
 TubularComponent  →  GeoContexts[].FieldID
+TubularExternalComponent  →  GeoContexts[].FieldID
 TubularUmbilical  →  GeoContexts[].FieldID
 UnsealedSurfaceFramework  →  GeoContexts[].FieldID
 UnstructuredColumnLayerGridRepresentation  →  GeoContexts[].FieldID

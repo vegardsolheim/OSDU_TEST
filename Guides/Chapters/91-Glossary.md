@@ -2343,6 +2343,22 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Tubular Component Type**<br>
   (OSDU entity type **TubularComponentType** in group-type reference-data) Description: _Specifies the types of components that can be used in a tubular string. These are used to specify the type of component and multiple components are used to define a tubular string (Tubular)._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--TubularComponentType](../../E-R/reference-data/TubularComponentType.1.0.0.md)
+<a name="Tubular-Ext-Comp-Attach-Mechanism"></a>
+* **Tubular Ext Comp Attach Mechanism**<br>
+  (OSDU entity type **TubularExtCompAttachMechanism** in group-type reference-data) Description: _Enter a meaningful description for TubularExtCompAttachMechanism._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--TubularExtCompAttachMechanism](../../E-R/reference-data/TubularExtCompAttachMechanism.1.0.0.md)
+<a name="Tubular-Ext-Comp-Attach-Pattern"></a>
+* **Tubular Ext Comp Attach Pattern**<br>
+  (OSDU entity type **TubularExtCompAttachPattern** in group-type reference-data) Description: _Enter a meaningful description for TubularExtCompAttachPattern._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--TubularExtCompAttachPattern](../../E-R/reference-data/TubularExtCompAttachPattern.1.0.0.md)
+<a name="Tubular-Ext-Comp-Type"></a>
+* **Tubular Ext Comp Type**<br>
+  (OSDU entity type **TubularExtCompType** in group-type reference-data) Description: _Enter a meaningful description for TubularExtCompType._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--TubularExtCompType](../../E-R/reference-data/TubularExtCompType.1.0.0.md)
+<a name="Tubular-External-Component"></a>
+* **Tubular External Component**<br>
+  (OSDU entity type **TubularExternalComponent** in group-type work-product-component) Description: _An External Component aka Jewellery is any equipment attached to the outside of a tubular assembly. Examples include Casing Centralizers or Scratchers, Friction Reduction Devices for a Drillstring, Clamps for Umbilical Lines._<br>
+    &rarr; _OSDU types/schemas:_ [work-product-component--TubularExternalComponent](../../E-R/work-product-component/TubularExternalComponent.1.0.0.md)
 <a name="Tubular-Material-Type"></a>
 * **Tubular Material Type**<br>
   (OSDU entity type **TubularMaterialType** in group-type reference-data) Description: _The general or specific description of the material used to make tubular goods (casing, pipe, etc.)_<br>

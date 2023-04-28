@@ -1797,6 +1797,15 @@
   "osdu:wks:reference-data--TubularComponentType:1.0.0": {
     "data.NameAlias[]": "nested"
   },
+  "osdu:wks:reference-data--TubularExtCompAttachMechanism:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--TubularExtCompAttachPattern:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--TubularExtCompType:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
   "osdu:wks:reference-data--TubularMaterialType:1.0.0": {
     "data.NameAlias[]": "nested"
   },
@@ -3187,6 +3196,15 @@
     "data.TechnicalAssurances[].AcceptableUsage[]": "flattened",
     "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened",
     "data.NameAliases[]": "nested",
+    "data.GeoContexts[]": "nested",
+    "data.LineageAssertions[]": "flattened"
+  },
+  "osdu:wks:work-product-component--TubularExternalComponent:1.0.0": {
+    "data.Artefacts[]": "flattened",
+    "data.TechnicalAssurances[]": "nested",
+    "data.TechnicalAssurances[].Reviewers[]": "object",
+    "data.TechnicalAssurances[].AcceptableUsage[]": "flattened",
+    "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened",
     "data.GeoContexts[]": "nested",
     "data.LineageAssertions[]": "flattened"
   },

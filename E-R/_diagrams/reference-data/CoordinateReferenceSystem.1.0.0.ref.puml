@@ -424,6 +424,10 @@ TubularComponent  →  SpatialArea.AsIngestedCoordinates.CoordinateReferenceSyst
 TubularComponent  →  SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 TubularComponent  →  SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID
 TubularComponent  →  SpatialPoint.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+TubularExternalComponent  →  SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID
+TubularExternalComponent  →  SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+TubularExternalComponent  →  SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID
+TubularExternalComponent  →  SpatialPoint.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 TubularUmbilical  →  SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID
 TubularUmbilical  →  SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 TubularUmbilical  →  SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID

@@ -345,6 +345,9 @@ TubularComponentConnectionType  →  NameAlias[].DefinitionOrganisationID
 TubularComponentGrade  →  NameAlias[].DefinitionOrganisationID
 TubularComponentPinBoxType  →  NameAlias[].DefinitionOrganisationID
 TubularComponentType  →  NameAlias[].DefinitionOrganisationID
+TubularExtCompAttachMechanism  →  NameAlias[].DefinitionOrganisationID
+TubularExtCompAttachPattern  →  NameAlias[].DefinitionOrganisationID
+TubularExtCompType  →  NameAlias[].DefinitionOrganisationID
 TubularMaterialType  →  NameAlias[].DefinitionOrganisationID
 TubularUmbilicalServiceType  →  NameAlias[].DefinitionOrganisationID
 TubularUmbilicalType  →  NameAlias[].DefinitionOrganisationID

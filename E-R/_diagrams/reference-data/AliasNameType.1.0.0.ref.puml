@@ -345,6 +345,9 @@ TubularComponentConnectionType  →  NameAlias[].AliasNameTypeID
 TubularComponentGrade  →  NameAlias[].AliasNameTypeID
 TubularComponentPinBoxType  →  NameAlias[].AliasNameTypeID
 TubularComponentType  →  NameAlias[].AliasNameTypeID
+TubularExtCompAttachMechanism  →  NameAlias[].AliasNameTypeID
+TubularExtCompAttachPattern  →  NameAlias[].AliasNameTypeID
+TubularExtCompType  →  NameAlias[].AliasNameTypeID
 TubularMaterialType  →  NameAlias[].AliasNameTypeID
 TubularUmbilicalServiceType  →  NameAlias[].AliasNameTypeID
 TubularUmbilicalType  →  NameAlias[].AliasNameTypeID

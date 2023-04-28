@@ -353,6 +353,9 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [TubularComponentGrade.1.0.0](../reference-data/TubularComponentGrade.1.0.0.md) | allOf | one |  |
 | Included by | [TubularComponentPinBoxType.1.0.0](../reference-data/TubularComponentPinBoxType.1.0.0.md) | allOf | one |  |
 | Included by | [TubularComponentType.1.0.0](../reference-data/TubularComponentType.1.0.0.md) | allOf | one |  |
+| Included by | [TubularExtCompAttachMechanism.1.0.0](../reference-data/TubularExtCompAttachMechanism.1.0.0.md) | allOf | one |  |
+| Included by | [TubularExtCompAttachPattern.1.0.0](../reference-data/TubularExtCompAttachPattern.1.0.0.md) | allOf | one |  |
+| Included by | [TubularExtCompType.1.0.0](../reference-data/TubularExtCompType.1.0.0.md) | allOf | one |  |
 | Included by | [TubularMaterialType.1.0.0](../reference-data/TubularMaterialType.1.0.0.md) | allOf | one |  |
 | Included by | [TubularUmbilicalServiceType.1.0.0](../reference-data/TubularUmbilicalServiceType.1.0.0.md) | allOf | one |  |
 | Included by | [TubularUmbilicalType.1.0.0](../reference-data/TubularUmbilicalType.1.0.0.md) | allOf | one |  |
