@@ -115,7 +115,7 @@
                 "title": "Start Date",
                 "description": "Start date of the data acquisition",
                 "format": "date",
-                "example": 44907,
+                "example": "2022-12-12",
                 "x-osdu-frame-of-reference": "DateTime"
               },
               "EndDate": {
@@ -123,7 +123,7 @@
                 "title": "End Date",
                 "description": "End date of the data acquisition",
                 "format": "date",
-                "example": 44907,
+                "example": "2022-12-12",
                 "x-osdu-frame-of-reference": "DateTime"
               },
               "Remark": {
