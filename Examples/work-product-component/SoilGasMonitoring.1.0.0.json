@@ -314,8 +314,8 @@
     "IsBaseline": true,
     "AcquisitionDateRanges": [
       {
-        "StartDate": 44907,
-        "EndDate": 44907,
+        "StartDate": "2022-12-12",
+        "EndDate": "2022-12-12",
         "Remark": "Started and finished on the same day"
       }
     ],

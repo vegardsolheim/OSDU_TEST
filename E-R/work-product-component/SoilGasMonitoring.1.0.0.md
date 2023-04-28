@@ -190,8 +190,8 @@ Soil Gas Monitoring is a type of environmental monitoring. Environment monitorin
 |data.SamplingMethodID &rarr; [SoilGasSamplingMethod](../reference-data/SoilGasSamplingMethod.1.0.0.md)| |string|optional|Sampling Method ID|Methodology for how the sample was acquired|<code>^[\w\-\.]+:reference-data\-\-SoilGasSamplingMethod:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [SoilGasSamplingMethod](../reference-data/SoilGasSamplingMethod.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.IsBaseline| |boolean|optional|Is Baseline|Is this the baseline measurements|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |_data.AcquisitionDateRanges[]_| |_object_|_optional_|_Acquisition Date Ranges_|_An array which lists the start and end date of the acquisition data Fragment Description: Defines the start and end date of data acquisition with a remark_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_nested_|_(Not derived)_|_(No natural key)_|_(No example)_|
-|data.AcquisitionDateRanges[].StartDate| |string|optional|Start Date|Start date of the data acquisition|(No pattern)|date|DateTime|(No indexing hint)|(Not derived)|(No natural key)|44907|
-|data.AcquisitionDateRanges[].EndDate| |string|optional|End Date|End date of the data acquisition|(No pattern)|date|DateTime|(No indexing hint)|(Not derived)|(No natural key)|44907|
+|data.AcquisitionDateRanges[].StartDate| |string|optional|Start Date|Start date of the data acquisition|(No pattern)|date|DateTime|(No indexing hint)|(Not derived)|(No natural key)|2022-12-12|
+|data.AcquisitionDateRanges[].EndDate| |string|optional|End Date|End date of the data acquisition|(No pattern)|date|DateTime|(No indexing hint)|(Not derived)|(No natural key)|2022-12-12|
 |data.AcquisitionDateRanges[].Remark| |string|optional|Remark|Optional free text description|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|Started and finished on the same day|
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -254,5 +254,5 @@ In some places the schema uses the `oneOf` JSON schema keyword. The array member
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 # Copyright Notice
-_**Copyright 2022, The Open Group**_ <br/>
+_**Copyright 2023, The Open Group**_ <br/>
 _Licensed under the Apache License, Version 2.0 (the "License"); you may not use this file except in compliance with the License. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0 . Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License._
