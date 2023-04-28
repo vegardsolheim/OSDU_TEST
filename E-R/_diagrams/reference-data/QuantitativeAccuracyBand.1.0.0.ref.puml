@@ -190,6 +190,8 @@ SeismicLineGeometry  →  SpatialArea.QuantitativeAccuracyBandID
 SeismicLineGeometry  →  SpatialPoint.QuantitativeAccuracyBandID
 SeismicTraceData  →  SpatialArea.QuantitativeAccuracyBandID
 SeismicTraceData  →  SpatialPoint.QuantitativeAccuracyBandID
+SoilGasMonitoring  →  SpatialArea.QuantitativeAccuracyBandID
+SoilGasMonitoring  →  SpatialPoint.QuantitativeAccuracyBandID
 StratigraphicColumn  →  SpatialArea.QuantitativeAccuracyBandID
 StratigraphicColumn  →  SpatialPoint.QuantitativeAccuracyBandID
 StratigraphicColumnRankInterpretation  →  SpatialArea.QuantitativeAccuracyBandID
