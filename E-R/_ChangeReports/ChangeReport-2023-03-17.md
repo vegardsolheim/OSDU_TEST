@@ -5,7 +5,7 @@
 
 |Reference Information|Community Repository|Branch|
 |----|----|----|
-|Repository|url: [https://community.opengroup.org/osdu/data/data-definitions.git](https://community.opengroup.org/osdu/data/data-definitions.git)|Data Definitions : 527-ppdm-reference-data-revision</br>url: [https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git)|
+|Repository|url: [https://community.opengroup.org/osdu/data/data-definitions.git](https://community.opengroup.org/osdu/data/data-definitions.git)|Data Definitions : 381-environmental-monitoring</br>url: [https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git)|
 |Last updated|2023-03-17 14:42:00+00:00|_To be updated manually when publishing to the community repository._|
 |Last changed by|Thomas Gehrmann [slb]|_To be updated manually when publishing to the community repository._|
 |Commit SHA|080737104cbb0d74feb9cc43e64f812e28ed07cd|_To be updated manually when publishing to the community repository._|
@@ -492,6 +492,9 @@
 |&rarr; [`osdu:wks:reference-data--SequenceStratigraphySurfaceType:1.0.0`](../reference-data/SequenceStratigraphySurfaceType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--SidewallCoreType:1.0.0`](../reference-data/SidewallCoreType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--SidewallCoreType:1.0.1`](../reference-data/SidewallCoreType.1.0.1.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:reference-data--SoilGasAnalysisType:1.0.0`](../reference-data/SoilGasAnalysisType.1.0.0.md)|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:reference-data--SoilGasApplication:1.0.0`](../reference-data/SoilGasApplication.1.0.0.md)|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:reference-data--SoilGasSamplingMethod:1.0.0`](../reference-data/SoilGasSamplingMethod.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--SpatialGeometryType:1.0.0`](../reference-data/SpatialGeometryType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--SpatialParameterType:1.0.0`](../reference-data/SpatialParameterType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--StandardsOrganisation:1.0.0`](../reference-data/StandardsOrganisation.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
@@ -669,6 +672,7 @@
 |&rarr; [`osdu:wks:work-product-component--SeismicTraceData:1.2.0`](../work-product-component/SeismicTraceData.1.2.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--SeismicTraceData:1.3.0`](../work-product-component/SeismicTraceData.1.3.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--SeismicTraceData:1.4.0`](../work-product-component/SeismicTraceData.1.4.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:work-product-component--SoilGasMonitoring:1.0.0`](../work-product-component/SoilGasMonitoring.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:work-product-component--StratigraphicColumn:1.0.0`](../work-product-component/StratigraphicColumn.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--StratigraphicColumn:1.1.0`](../work-product-component/StratigraphicColumn.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--StratigraphicColumnRankInterpretation:1.0.0`](../work-product-component/StratigraphicColumnRankInterpretation.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
@@ -723,7 +727,7 @@
 |&rarr; [`osdu:wks:work-product--WorkProduct:1.0.0`](../work-product/WorkProduct.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
  
 # Summary of New Schemas
-**Number of new Schemas: 10**
+**Number of new Schemas: 14**
  
 |Kind|Status|Status Local|Status Community|
 |----|----|----|----|
@@ -735,5 +739,9 @@
 |&rarr; [`osdu:wks:dataset--File.SeismicHistogram:1.0.0`](../dataset/File.SeismicHistogram.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--GrainDensityMeasurementType:1.0.1`](../reference-data/GrainDensityMeasurementType.1.0.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--PerforationGunPhasingType:1.0.1`](../reference-data/PerforationGunPhasingType.1.0.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
+|&rarr; [`osdu:wks:reference-data--SoilGasAnalysisType:1.0.0`](../reference-data/SoilGasAnalysisType.1.0.0.md)|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:reference-data--SoilGasApplication:1.0.0`](../reference-data/SoilGasApplication.1.0.0.md)|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:reference-data--SoilGasSamplingMethod:1.0.0`](../reference-data/SoilGasSamplingMethod.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--WellboreReason:1.0.1`](../reference-data/WellboreReason.1.0.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:work-product-component--Activity:1.3.0`](../work-product-component/Activity.1.3.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
+|&rarr; [`osdu:wks:work-product-component--SoilGasMonitoring:1.0.0`](../work-product-component/SoilGasMonitoring.1.0.0.md)|**New schema**|PUBLISHED|-|

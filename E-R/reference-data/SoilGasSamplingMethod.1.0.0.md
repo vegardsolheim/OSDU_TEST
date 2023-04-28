@@ -7,13 +7,14 @@
 # SoilGasSamplingMethod [Status: Accepted]
 Methodology detailing how the soil gas sample was acquired
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--SoilGasSamplingMethod:1.0.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
+* Reference value workbook [SoilGasSamplingMethod.1.0.0.xlsx](../../ReferenceValues/Published/SoilGasSamplingMethod.1.0.0.xlsx)
 * Link to &rarr; Proposal workbook [schema-SoilGasSamplingMethod.1.0.0.xlsx](../../Proposals/reference-data/schema-SoilGasSamplingMethod.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema SoilGasSamplingMethod.1.0.0.json](../../Authoring/reference-data/SoilGasSamplingMethod.1.0.0.json)
 * Link to &rarr; [Generated Schema SoilGasSamplingMethod.1.0.0.json](../../Generated/reference-data/SoilGasSamplingMethod.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource SoilGasSamplingMethod.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//reference-data/SoilGasSamplingMethod.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource SoilGasSamplingMethod.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/SoilGasSamplingMethod.1.0.0.json)
 * Link to &rarr; [Example Record SoilGasSamplingMethod.1.0.0.json](../../Examples/reference-data/SoilGasSamplingMethod.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -126,16 +127,40 @@ Methodology detailing how the soil gas sample was acquired
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
+# Reference Values for SoilGasSamplingMethod.1.0.0
+
+* Status: Published
+* Governance: OPEN
+* The table below shows all 6 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [SoilGasSamplingMethod](../../ReferenceValues/Manifests/reference-data/OPEN/SoilGasSamplingMethod.1.0.0.json).
+* Link to the reference value workbook for &rarr; [SoilGasSamplingMethod.1.0.0.xlsx](../../ReferenceValues/Published/SoilGasSamplingMethod.1.0.0.xlsx).
+
+|`id` with prefix `namespace:reference-data--SoilGasSamplingMethod:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|ContinuousCO2|ContinuousCO2|In Situ - Continuous CO2 monitors|-|In Situ field measurements Continuous CO2 Monitor-data logger|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Field&nbsp;-&nbsp;Continuous&nbsp;CO2&nbsp;monitors"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook ReferenceValues/Published/SoilGasSamplingMethod.1.0.0.xlsx; commit SHA 229cca30.|2023-04-27T06:48:44+00:00|
+|GreenhouseGA|GreenhouseGA|In Situ - Greenhouse Gas Analyser|-|In Situ field measurements Greenhouse Gas Analyser|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Field&nbsp;-&nbsp;Greenhouse&nbsp;Gas&nbsp;Analyser"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook ReferenceValues/Published/SoilGasSamplingMethod.1.0.0.xlsx; commit SHA 229cca30.|2023-04-27T06:48:44+00:00|
+|GroundGA|GroundGA|In Situ - Ground Gas Analyser|-|In Situ field measurements Ground gas analyser|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Field&nbsp;-&nbsp;Ground&nbsp;Gas&nbsp;Analyser"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook ReferenceValues/Published/SoilGasSamplingMethod.1.0.0.xlsx; commit SHA 229cca30.|2023-04-27T06:48:44+00:00|
+|PhotionisationDetector|PhotionisationDetector|In Situ - Photoionisation Detector|-|In Situ field measuremnets Photoionisation detector|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Field&nbsp;-&nbsp;Photoionisation&nbsp;Detector"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook ReferenceValues/Published/SoilGasSamplingMethod.1.0.0.xlsx; commit SHA 229cca30.|2023-04-27T06:48:44+00:00|
+|SoilGasCylinders|SoilGasCylinders|Soil Gas Cylinders|-|Laboratory analysis soil gas cylinders|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Laboratory&nbsp;-&nbsp;Soil&nbsp;Gas&nbsp;cylinders"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook ReferenceValues/Published/SoilGasSamplingMethod.1.0.0.xlsx; commit SHA 229cca30.|2023-04-27T06:48:44+00:00|
+|SoilGasTubes|SoilGasTubes|Soil Gas Tubes|-|Laboratory analysis soil gas tubes|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Laboratory&nbsp;-&nbsp;Soil&nbsp;Gas&nbsp;tubes"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook ReferenceValues/Published/SoilGasSamplingMethod.1.0.0.xlsx; commit SHA 229cca30.|2023-04-27T06:48:44+00:00|
+
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
 # SoilGasSamplingMethod.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
 | Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
+| Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [SoilGasMonitoring.1.0.0](../work-product-component/SoilGasMonitoring.1.0.0.md) | SamplingMethodID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

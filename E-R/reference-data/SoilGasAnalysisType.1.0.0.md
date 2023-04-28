@@ -7,13 +7,14 @@
 # SoilGasAnalysisType [Status: Accepted]
 Analytical method used by laboratory to complete soil gas analysis testing
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--SoilGasAnalysisType:1.0.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: LOCAL
+* Reference value workbook [SoilGasAnalysisType.1.0.0.xlsx](../../ReferenceValues/Published/SoilGasAnalysisType.1.0.0.xlsx)
 * Link to &rarr; Proposal workbook [schema-SoilGasAnalysisType.1.0.0.xlsx](../../Proposals/reference-data/schema-SoilGasAnalysisType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema SoilGasAnalysisType.1.0.0.json](../../Authoring/reference-data/SoilGasAnalysisType.1.0.0.json)
 * Link to &rarr; [Generated Schema SoilGasAnalysisType.1.0.0.json](../../Generated/reference-data/SoilGasAnalysisType.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource SoilGasAnalysisType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//reference-data/SoilGasAnalysisType.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource SoilGasAnalysisType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/SoilGasAnalysisType.1.0.0.json)
 * Link to &rarr; [Example Record SoilGasAnalysisType.1.0.0.json](../../Examples/reference-data/SoilGasAnalysisType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -126,16 +127,62 @@ Analytical method used by laboratory to complete soil gas analysis testing
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
+# Reference Values for SoilGasAnalysisType.1.0.0
+
+* Status: Published
+* Governance: LOCAL
+* The table below shows all 28 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [SoilGasAnalysisType](../../ReferenceValues/Manifests/reference-data/LOCAL/SoilGasAnalysisType.1.0.0.json).
+* Link to the reference value workbook for &rarr; [SoilGasAnalysisType.1.0.0.xlsx](../../ReferenceValues/Published/SoilGasAnalysisType.1.0.0.xlsx).
+
+|`id` with prefix `namespace:reference-data--SoilGasAnalysisType:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|GasCompositional.CarbonDioxide|GasCompositional.CarbonDioxide|Gas compositional.Carbon Dioxide|-|Gas Compositional analysis of Carbon Dioxide|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Gas&nbsp;Compositional.Carbon&nbsp;Dioxide"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook ReferenceValues/Published/SoilGasAnalysisType.1.0.0.xlsx; commit SHA 229cca30.|2023-04-27T06:48:44+00:00|
+|GasCompositional.CarbonMonoxide|GasCompositional.CarbonMonoxide|Gas compositional.Carbon Monoxide|-|Gas Compositional analysis of Carbon Monoxide|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Gas&nbsp;Compositional.Carbon&nbsp;Monoxide"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook ReferenceValues/Published/SoilGasAnalysisType.1.0.0.xlsx; commit SHA 229cca30.|2023-04-27T06:48:44+00:00|
+|GasCompositional.Helium|GasCompositional.Helium|Gas compositional.Helium|-|Gas Compositional analysis of Helium|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Gas&nbsp;Compositional.Helium"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook ReferenceValues/Published/SoilGasAnalysisType.1.0.0.xlsx; commit SHA 229cca30.|2023-04-27T06:48:44+00:00|
+|GasCompositional.Hydrogen|GasCompositional.Hydrogen|Gas compositional.Hydrogen|-|Gas Compositional analysis of Hydrogen|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Gas&nbsp;Compositional.Hydrogen"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook ReferenceValues/Published/SoilGasAnalysisType.1.0.0.xlsx; commit SHA 229cca30.|2023-04-27T06:48:44+00:00|
+|GasCompositional.Nitrogen|GasCompositional.Nitrogen|Gas compositional.Nitrogen (total)|-|Gas Compositional analysis of Nitrogen(Total)|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Gas&nbsp;Compositional.Nitrogen&nbsp;(total)"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook ReferenceValues/Published/SoilGasAnalysisType.1.0.0.xlsx; commit SHA 229cca30.|2023-04-27T06:48:44+00:00|
+|GasCompositional.OxygenArgon|GasCompositional.OxygenArgon|Gas Compositional.Oxygen &amp; Argon|-|Gas Compositional analysis of Oxygen &amp; Argon|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Gas&nbsp;Compositional.Oxygen&nbsp;&&nbsp;Argon"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook ReferenceValues/Published/SoilGasAnalysisType.1.0.0.xlsx; commit SHA 229cca30.|2023-04-27T06:48:44+00:00|
+|GasCompositional|GasCompositional|Gas Compositional|-|Gas Compositional analysis|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Gas&nbsp;Compositional"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook ReferenceValues/Published/SoilGasAnalysisType.1.0.0.xlsx; commit SHA 229cca30.|2023-04-27T06:48:44+00:00|
+|InSitu.CarbonDioxide|InSitu.CarbonDioxide|In Situ.Carbon Dioxide|-|In Situ field measurements of Carbon Dioxide|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Field&nbsp;-&nbsp;Carbon&nbsp;Dioxide"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook ReferenceValues/Published/SoilGasAnalysisType.1.0.0.xlsx; commit SHA 229cca30.|2023-04-27T06:48:44+00:00|
+|InSitu.CarbonMonoxide|InSitu.CarbonMonoxide|In Situ.Carbon Monoxide|-|In Situ field measurements of Carbon Monoxide|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Field&nbsp;-&nbsp;Carbon&nbsp;Monoxide"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook ReferenceValues/Published/SoilGasAnalysisType.1.0.0.xlsx; commit SHA 229cca30.|2023-04-27T06:48:44+00:00|
+|InSitu.GasBalance|InSitu.GasBalance|In Situ.Gas Balance|-|In Situ field measurements of Gas Balance|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Field&nbsp;-&nbsp;Gas&nbsp;Balance"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook ReferenceValues/Published/SoilGasAnalysisType.1.0.0.xlsx; commit SHA 229cca30.|2023-04-27T06:48:44+00:00|
+|InSitu.HydrogenSulfide|InSitu.HydrogenSulfide|In Situ.Hydrogen Sulfide|-|In Situ field measurements of Hydrogen Sulfide|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Field&nbsp;-&nbsp;Hydrogen&nbsp;Sulfide"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook ReferenceValues/Published/SoilGasAnalysisType.1.0.0.xlsx; commit SHA 229cca30.|2023-04-27T06:48:44+00:00|
+|InSitu.IonisableGases|InSitu.IonisableGases|In Situ.Ionisable Gases|-|In Situ field measurements of Ionisable Gases|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Field&nbsp;-&nbsp;Ionisable&nbsp;Gases"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook ReferenceValues/Published/SoilGasAnalysisType.1.0.0.xlsx; commit SHA 229cca30.|2023-04-27T06:48:44+00:00|
+|InSitu.Methane|InSitu.Methane|In Situ.Methane|-|In Situ field measurements of Methane|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Field&nbsp;-&nbsp;Methane"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook ReferenceValues/Published/SoilGasAnalysisType.1.0.0.xlsx; commit SHA 229cca30.|2023-04-27T06:48:44+00:00|
+|InSitu.Oxygen|InSitu.Oxygen|In Situ.Oxygen|-|In Situ field measurements of Oxygen|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Field&nbsp;-&nbsp;Oxygen"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook ReferenceValues/Published/SoilGasAnalysisType.1.0.0.xlsx; commit SHA 229cca30.|2023-04-27T06:48:44+00:00|
+|InSitu.PeakFlowRate|InSitu.PeakFlowRate|In Situ.Peak Flow Rate|-|In Situ field measurements of Peak Flow Rate|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Field-&nbsp;Peak&nbsp;Flow&nbsp;Rate"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook ReferenceValues/Published/SoilGasAnalysisType.1.0.0.xlsx; commit SHA 229cca30.|2023-04-27T06:48:44+00:00|
+|InSitu.VolitileOrganicCompounds|InSitu.VolitileOrganicCompounds|In Situ.Volitile Organic Compounds|-|In Situ field measurements of Volitile Organic Compounds|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Field&nbsp;-&nbsp;Volitile&nbsp;Organic&nbsp;Compounds"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook ReferenceValues/Published/SoilGasAnalysisType.1.0.0.xlsx; commit SHA 229cca30.|2023-04-27T06:48:44+00:00|
+|InSitu|InSitu|In Situ|-|In Situ field analysis|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"In&nbsp;Situ"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook ReferenceValues/Published/SoilGasAnalysisType.1.0.0.xlsx; commit SHA 229cca30.|2023-04-27T06:48:44+00:00|
+|IsotopeAnalysis.C13-C1|IsotopeAnalysis.C13-C1|Isotope Analysis.C13-C1|-|Isotope Analysis.C13-C1|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Isotope&nbsp;Analysis.C13-C1"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook ReferenceValues/Published/SoilGasAnalysisType.1.0.0.xlsx; commit SHA 229cca30.|2023-04-27T06:48:44+00:00|
+|IsotopeAnalysis.C13-C2|IsotopeAnalysis.C13-C2|Isotope Analysis.C13-C2|-|Isotope Analysis.C13-C2|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Isotope&nbsp;Analysis.C13-C2"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook ReferenceValues/Published/SoilGasAnalysisType.1.0.0.xlsx; commit SHA 229cca30.|2023-04-27T06:48:44+00:00|
+|IsotopeAnalysis.C13-C3|IsotopeAnalysis.C13-C3|Isotope Analysis.C13-C3|-|Isotope Analysis.C13-C3|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Isotope&nbsp;Analysis.C13-C3"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook ReferenceValues/Published/SoilGasAnalysisType.1.0.0.xlsx; commit SHA 229cca30.|2023-04-27T06:48:44+00:00|
+|IsotopeAnalysis.C13-C6plus|IsotopeAnalysis.C13-C6plus|Isotope Analysis.C13-C6+|-|Isotope Analysis.C13-C6+|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Isotope&nbsp;Analysis.C13-C6+"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook ReferenceValues/Published/SoilGasAnalysisType.1.0.0.xlsx; commit SHA 229cca30.|2023-04-27T06:48:44+00:00|
+|IsotopeAnalysis.C13-iC4|IsotopeAnalysis.C13-iC4|Isotope Analysis.C13-iC4|-|Isotope Analysis.C13-iC4|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Isotope&nbsp;Analysis.C13-iC4"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook ReferenceValues/Published/SoilGasAnalysisType.1.0.0.xlsx; commit SHA 229cca30.|2023-04-27T06:48:44+00:00|
+|IsotopeAnalysis.C13-iC5|IsotopeAnalysis.C13-iC5|Isotope Analysis.C13-iC5|-|Isotope Analysis.C13-iC5|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Isotope&nbsp;Analysis.C13-iC5"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook ReferenceValues/Published/SoilGasAnalysisType.1.0.0.xlsx; commit SHA 229cca30.|2023-04-27T06:48:44+00:00|
+|IsotopeAnalysis.C13-nC4|IsotopeAnalysis.C13-nC4|Isotope Analysis.C13-nC4|-|Isotope Analysis.C13-nC4|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Isotope&nbsp;Analysis.C13-nC4"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook ReferenceValues/Published/SoilGasAnalysisType.1.0.0.xlsx; commit SHA 229cca30.|2023-04-27T06:48:44+00:00|
+|IsotopeAnalysis.C13-nC5|IsotopeAnalysis.C13-nC5|Isotope Analysis.C13-nC5|-|Isotope Analysis.C13-nC5|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Isotope&nbsp;Analysis.C13-nC5"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook ReferenceValues/Published/SoilGasAnalysisType.1.0.0.xlsx; commit SHA 229cca30.|2023-04-27T06:48:44+00:00|
+|IsotopeAnalysis.d13-C1|IsotopeAnalysis.d13-C1|Isotope Analysis.d13 C1|-|Isotope Analysis.d13 C1|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Isotope&nbsp;Analysis.d13&nbsp;C1"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook ReferenceValues/Published/SoilGasAnalysisType.1.0.0.xlsx; commit SHA 229cca30.|2023-04-27T06:48:44+00:00|
+|IsotopeAnalysis.d13CO2|IsotopeAnalysis.d13CO2|Isotope Analysis.d13CO2|-|Isotope Analysis.d13CO2|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Isotope&nbsp;Analysis.d13CO2"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook ReferenceValues/Published/SoilGasAnalysisType.1.0.0.xlsx; commit SHA 229cca30.|2023-04-27T06:48:44+00:00|
+|IsotopeAnalysis|IsotopeAnalysis|Isotope Analysis|-|Isotope Analysis|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Isotope&nbsp;Analysis"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook ReferenceValues/Published/SoilGasAnalysisType.1.0.0.xlsx; commit SHA 229cca30.|2023-04-27T06:48:44+00:00|
+
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
 # SoilGasAnalysisType.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
 | Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
+| Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [SoilGasMonitoring.1.0.0](../work-product-component/SoilGasMonitoring.1.0.0.md) | AnalysisMethodID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

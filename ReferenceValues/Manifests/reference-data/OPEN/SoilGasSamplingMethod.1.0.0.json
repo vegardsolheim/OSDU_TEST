@@ -101,7 +101,7 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SoilGasSamplingMethod:PhotionisationDetector",
+      "id": "{{NAMESPACE}}:reference-data--SoilGasSamplingMethod:PhotoionisationDetector",
       "kind": "osdu:wks:reference-data--SoilGasSamplingMethod:1.0.0",
       "acl": {
         "owners": [
@@ -126,11 +126,11 @@
             "AliasName": "Field - Photoionisation Detector"
           }
         ],
-        "Description": "In Situ field measuremnets Photoionisation detector",
-        "Code": "PhotionisationDetector",
+        "Description": "In Situ field measurements Photoionisation detector",
+        "Code": "PhotoionisationDetector",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/SoilGasSamplingMethod.1.0.0.xlsx; commit SHA 229cca30.",
-        "CommitDate": "2023-04-27T06:48:44+00:00"
+        "Source": "Workbook ReferenceValues/Published/SoilGasSamplingMethod.1.0.0.xlsx; commit SHA d972b6b3.",
+        "CommitDate": "2023-04-28T06:45:37+00:00"
       }
     },
     {

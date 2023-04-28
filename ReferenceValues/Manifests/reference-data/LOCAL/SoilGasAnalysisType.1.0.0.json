@@ -299,7 +299,7 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SoilGasAnalysisType:InSitu.VolitileOrganicCompounds",
+      "id": "{{NAMESPACE}}:reference-data--SoilGasAnalysisType:InSitu.VolatileOrganicCompounds",
       "kind": "osdu:wks:reference-data--SoilGasAnalysisType:1.0.0",
       "acl": {
         "owners": [
@@ -318,17 +318,17 @@
         ]
       },
       "data": {
-        "Name": "In Situ.Volitile Organic Compounds",
+        "Name": "In Situ.Volatile Organic Compounds",
         "NameAlias": [
           {
-            "AliasName": "Field - Volitile Organic Compounds"
+            "AliasName": "Field - Volatile Organic Compounds"
           }
         ],
-        "Description": "In Situ field measurements of Volitile Organic Compounds",
-        "Code": "InSitu.VolitileOrganicCompounds",
+        "Description": "In Situ field measurements of Volatile Organic Compounds",
+        "Code": "InSitu.VolatileOrganicCompounds",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/SoilGasAnalysisType.1.0.0.xlsx; commit SHA 229cca30.",
-        "CommitDate": "2023-04-27T06:48:44+00:00"
+        "Source": "Workbook ReferenceValues/Published/SoilGasAnalysisType.1.0.0.xlsx; commit SHA d972b6b3.",
+        "CommitDate": "2023-04-28T06:45:37+00:00"
       }
     },
     {
