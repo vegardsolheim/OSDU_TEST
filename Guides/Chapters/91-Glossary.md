@@ -693,6 +693,14 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **File Collection Generic**<br>
   (OSDU entity type **FileCollection.Generic** in group-type dataset) Description: _The generic file collection template._<br>
     &rarr; _OSDU types/schemas:_ [dataset--FileCollection.Generic](../../E-R/dataset/FileCollection.Generic.1.0.0.md)
+<a name="File-Collection-SEGA"></a>
+* **File Collection SEGA**<br>
+  (OSDU entity type **FileCollection.SEGA** in group-type dataset) Description: _A representation for a SEG Format A dataset represented as a set of files or tape reels containing seismic field trace recordings or processed traces. The format description is provided by the 1967 paper  https://seg.org/Portals/0/SEG/News%20and%20Resources/Technical%20Standards/seg_a_b_ex.pdf._<br>
+    &rarr; _OSDU types/schemas:_ [dataset--FileCollection.SEGA](../../E-R/dataset/FileCollection.SEGA.1.0.0.md)
+<a name="File-Collection-SEGB"></a>
+* **File Collection SEGB**<br>
+  (OSDU entity type **FileCollection.SEGB** in group-type dataset) Description: _A representation for a SEG Format B dataset represented as a set of files or tape reels containing seismic field trace recordings or processed traces. The format description is provided by the 1967 paper  https://seg.org/Portals/0/SEG/News%20and%20Resources/Technical%20Standards/seg_a_b_ex.pdf._<br>
+    &rarr; _OSDU types/schemas:_ [dataset--FileCollection.SEGB](../../E-R/dataset/FileCollection.SEGB.1.0.0.md)
 <a name="File-Collection-SEGD"></a>
 * **File Collection SEGD**<br>
   (OSDU entity type **FileCollection.SEGD** in group-type dataset) Description: _A generic representation for  SEGD dataset represented as set of files, e.g. representing original tape reels._<br>
