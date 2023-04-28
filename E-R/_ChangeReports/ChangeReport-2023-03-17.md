@@ -731,7 +731,7 @@
 |&rarr; [`osdu:wks:work-product--WorkProduct:1.0.0`](../work-product/WorkProduct.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
  
 # Summary of New Schemas
-**Number of new Schemas: 14**
+**Number of new Schemas: 18**
  
 |Kind|Status|Status Local|Status Community|
 |----|----|----|----|
