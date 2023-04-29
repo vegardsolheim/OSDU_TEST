@@ -4,7 +4,7 @@
   "$schema": "http://json-schema.org/draft-07/schema#",
   "x-osdu-schema-source": "osdu:wks:reference-data--TubularExtCompAttachPattern:1.0.0",
   "title": "TubularExtCompAttachPattern",
-  "description": "Enter a meaningful description for TubularExtCompAttachPattern.",
+  "description": "List of external component placement patterns which describe frequency of the equipment being installed onto the tubular assembly.",
   "type": "object",
   "properties": {
     "id": {

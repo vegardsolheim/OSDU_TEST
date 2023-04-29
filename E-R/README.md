@@ -444,9 +444,9 @@ Total number of schemas in this group-type: 289
 * [TubularComponentGrade.1.0.0](reference-data/TubularComponentGrade.1.0.0.md) &mdash; _Id of tubing grade - eg. the tensile strength of the tubing material. A system of classifying the material specifications for steel alloys used in the manufacture of tubing._
 * [TubularComponentPinBoxType.1.0.0](reference-data/TubularComponentPinBoxType.1.0.0.md) &mdash; _The type of collar used to couple the tubular with another tubing string._
 * [TubularComponentType.1.0.0](reference-data/TubularComponentType.1.0.0.md) &mdash; _Specifies the types of components that can be used in a tubular string. These are used to specify the type of component and multiple components are used to define a tubular string (Tubular)._
-* [TubularExtCompAttachMechanism.1.0.0](reference-data/TubularExtCompAttachMechanism.1.0.0.md) &mdash; _Enter a meaningful description for TubularExtCompAttachMechanism._
-* [TubularExtCompAttachPattern.1.0.0](reference-data/TubularExtCompAttachPattern.1.0.0.md) &mdash; _Enter a meaningful description for TubularExtCompAttachPattern._
-* [TubularExtCompType.1.0.0](reference-data/TubularExtCompType.1.0.0.md) &mdash; _Enter a meaningful description for TubularExtCompType._
+* [TubularExtCompAttachMechanism.1.0.0](reference-data/TubularExtCompAttachMechanism.1.0.0.md) &mdash; _List of methods used to attach external components to a tubular assembly._
+* [TubularExtCompAttachPattern.1.0.0](reference-data/TubularExtCompAttachPattern.1.0.0.md) &mdash; _List of external component placement patterns which describe frequency of the equipment being installed onto the tubular assembly._
+* [TubularExtCompType.1.0.0](reference-data/TubularExtCompType.1.0.0.md) &mdash; _List of tubular assembly external component (equipment) types for drilling, casing/liner and completion assemblies._
 * [TubularMaterialType.1.0.0](reference-data/TubularMaterialType.1.0.0.md) &mdash; _The general or specific description of the material used to make tubular goods (casing, pipe, etc.)_
 * [TubularUmbilicalServiceType.1.0.0](reference-data/TubularUmbilicalServiceType.1.0.0.md) &mdash; _Used to describe the service the umbilical is designed for (such as "Standard", "H2S Sour Service",...)._
 * [TubularUmbilicalType.1.0.0](reference-data/TubularUmbilicalType.1.0.0.md) &mdash; _Used to describe the type of tubular umbilical._

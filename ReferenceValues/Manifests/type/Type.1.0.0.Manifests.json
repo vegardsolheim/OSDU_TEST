@@ -11697,7 +11697,7 @@
       },
       "data": {
         "Name": "TubularExtCompAttachMechanism",
-        "Description": "Enter a meaningful description for TubularExtCompAttachMechanism.",
+        "Description": "List of methods used to attach external components to a tubular assembly.",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/TubularExtCompAttachMechanism.1.0.0.json",
         "SchemaKind": "osdu:wks:reference-data--TubularExtCompAttachMechanism:1.0.0",
@@ -11734,7 +11734,7 @@
       },
       "data": {
         "Name": "TubularExtCompAttachPattern",
-        "Description": "Enter a meaningful description for TubularExtCompAttachPattern.",
+        "Description": "List of external component placement patterns which describe frequency of the equipment being installed onto the tubular assembly.",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/TubularExtCompAttachPattern.1.0.0.json",
         "SchemaKind": "osdu:wks:reference-data--TubularExtCompAttachPattern:1.0.0",
@@ -11771,7 +11771,7 @@
       },
       "data": {
         "Name": "TubularExtCompType",
-        "Description": "Enter a meaningful description for TubularExtCompType.",
+        "Description": "List of tubular assembly external component (equipment) types for drilling, casing/liner and completion assemblies.",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/TubularExtCompType.1.0.0.json",
         "SchemaKind": "osdu:wks:reference-data--TubularExtCompType:1.0.0",

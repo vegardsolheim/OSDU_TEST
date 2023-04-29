@@ -4,7 +4,7 @@
   "$schema": "http://json-schema.org/draft-07/schema#",
   "x-osdu-schema-source": "osdu:wks:reference-data--TubularExtCompType:1.0.0",
   "title": "TubularExtCompType",
-  "description": "Enter a meaningful description for TubularExtCompType.",
+  "description": "List of tubular assembly external component (equipment) types for drilling, casing/liner and completion assemblies.",
   "type": "object",
   "properties": {
     "id": {

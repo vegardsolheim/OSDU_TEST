@@ -5,7 +5,7 @@
 [[_TOC_]]
 
 # TubularExtCompAttachMechanism [Status: Pending]
-Enter a meaningful description for TubularExtCompAttachMechanism.
+List of methods used to attach external components to a tubular assembly.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--TubularExtCompAttachMechanism:1.0.0`
 * Schema status: DEVELOPMENT
 * Governance Authorities: OSDU

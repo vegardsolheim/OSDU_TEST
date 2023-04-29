@@ -2345,15 +2345,15 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
     &rarr; _OSDU types/schemas:_ [reference-data--TubularComponentType](../../E-R/reference-data/TubularComponentType.1.0.0.md)
 <a name="Tubular-Ext-Comp-Attach-Mechanism"></a>
 * **Tubular Ext Comp Attach Mechanism**<br>
-  (OSDU entity type **TubularExtCompAttachMechanism** in group-type reference-data) Description: _Enter a meaningful description for TubularExtCompAttachMechanism._<br>
+  (OSDU entity type **TubularExtCompAttachMechanism** in group-type reference-data) Description: _List of methods used to attach external components to a tubular assembly._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--TubularExtCompAttachMechanism](../../E-R/reference-data/TubularExtCompAttachMechanism.1.0.0.md)
 <a name="Tubular-Ext-Comp-Attach-Pattern"></a>
 * **Tubular Ext Comp Attach Pattern**<br>
-  (OSDU entity type **TubularExtCompAttachPattern** in group-type reference-data) Description: _Enter a meaningful description for TubularExtCompAttachPattern._<br>
+  (OSDU entity type **TubularExtCompAttachPattern** in group-type reference-data) Description: _List of external component placement patterns which describe frequency of the equipment being installed onto the tubular assembly._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--TubularExtCompAttachPattern](../../E-R/reference-data/TubularExtCompAttachPattern.1.0.0.md)
 <a name="Tubular-Ext-Comp-Type"></a>
 * **Tubular Ext Comp Type**<br>
-  (OSDU entity type **TubularExtCompType** in group-type reference-data) Description: _Enter a meaningful description for TubularExtCompType._<br>
+  (OSDU entity type **TubularExtCompType** in group-type reference-data) Description: _List of tubular assembly external component (equipment) types for drilling, casing/liner and completion assemblies._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--TubularExtCompType](../../E-R/reference-data/TubularExtCompType.1.0.0.md)
 <a name="Tubular-External-Component"></a>
 * **Tubular External Component**<br>

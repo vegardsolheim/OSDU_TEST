@@ -5,7 +5,7 @@
 [[_TOC_]]
 
 # TubularExtCompAttachPattern [Status: Pending]
-Enter a meaningful description for TubularExtCompAttachPattern.
+List of external component placement patterns which describe frequency of the equipment being installed onto the tubular assembly.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--TubularExtCompAttachPattern:1.0.0`
 * Schema status: DEVELOPMENT
 * Governance Authorities: OSDU

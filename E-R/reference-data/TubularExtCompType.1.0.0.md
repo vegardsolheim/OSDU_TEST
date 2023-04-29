@@ -5,7 +5,7 @@
 [[_TOC_]]
 
 # TubularExtCompType [Status: Pending]
-Enter a meaningful description for TubularExtCompType.
+List of tubular assembly external component (equipment) types for drilling, casing/liner and completion assemblies.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--TubularExtCompType:1.0.0`
 * Schema status: DEVELOPMENT
 * Governance Authorities: OSDU
