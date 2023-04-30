@@ -64,7 +64,7 @@ class VirtualProperties(object):
     def default_virtual_properties(schema: dict) -> Union[dict, None]:
         kind = Constants.get_kind(schema)
         group_type = Constants.get_group_type(schema)
-        if group_type == '':
+        if group_type in ['', Constants.CONTENT]:
             return None
         entity = Constants.get_entity_type(schema)
         vp_dict = {}
@@ -115,6 +115,8 @@ class VirtualProperties(object):
     def set_headers_and_value_dict(self, headers: list, value_dict: dict):
         self.virtual_properties = {}
         for vpn, values in value_dict.items():
+            if vpn is None:
+                continue
             vps = {}
             for k_dot, value in values.items():
                 if VirtualProperties.ARRAY in k_dot:

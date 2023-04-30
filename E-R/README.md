@@ -11,7 +11,7 @@
 
 ## "abstract" Schemas
 
-Total number of schemas in this group-type: 63
+Total number of schemas in this group-type: 64
 
 * [AbstractAccessControlList.1.0.0](abstract/AbstractAccessControlList.1.0.0.md) &mdash; _The access control tags associated with this entity. This structure is included by the SystemProperties "acl", which is part of all OSDU records. Not extensible._
 * [AbstractActivityParameter.1.1.0](abstract/AbstractActivityParameter.1.1.0.md) &mdash; _General parameter value used in one instance of activity.[Without inheritance, combined specializations.]_
@@ -25,6 +25,7 @@ Total number of schemas in this group-type: 63
 * [AbstractCommonResources.1.0.0](abstract/AbstractCommonResources.1.0.0.md) &mdash; _Common resources to be injected at root 'data' level for every entity, which is persistable in Storage. The insertion is performed by the OsduSchemaComposer script._
 * [AbstractCompressionInfo.1.0.0](abstract/AbstractCompressionInfo.1.0.0.md) &mdash; _A schema fragment containing information about the compression applied. This is typically included for types supporting compression in the dataset group-type._
 * [AbstractContact.1.1.0](abstract/AbstractContact.1.1.0.md) &mdash; _An object with properties that describe a specific person or other point-of-contact (like an email distribution list) that is relevant in this context (like a given data set or business project). The contact specified may be either internal or external to the organisation (something denoted via the Organisation object that is referenced). Note that some properties contain personally identifiable information, so it might not be appropriate to populate all properties in all scenarios._
+* [AbstractContent.1.0.0](abstract/AbstractContent.1.0.0.md) &mdash; _The common properties used in content schemas._
 * [AbstractCoordinates.1.0.0](abstract/AbstractCoordinates.1.0.0.md) &mdash; _A geographic position on the surface of the earth._
 * [AbstractDataset.1.0.0](abstract/AbstractDataset.1.0.0.md) &mdash; _Schema fragment holding properties common for all datasets._
 * [AbstractFacet.1.0.0](abstract/AbstractFacet.1.0.0.md) &mdash; _A tuple FacetType, FacetRole, both calling specific referencesFacetType: Enumeration of the type of additional context about the nature of a property type (it may include conditions, direction, qualifiers, or statistics). FacetRole: Additional context about the nature of a property type. The purpose of such attribute is to minimize the need to create specialized property types by mutualizing some well known qualifiers such as "maximum", "minimum" which apply to a lot of different property types._
@@ -192,7 +193,7 @@ Total number of schemas in this group-type: 50
 
 ## "reference-data" Schemas
 
-Total number of schemas in this group-type: 284
+Total number of schemas in this group-type: 286
 
 * [ActivityCode.1.0.1](reference-data/ActivityCode.1.0.1.md) &mdash; _A list of hierarchical Well Operations Reporting Codes. OSDU Data Definition delivered content is considered a default, which can be extended by operators. Extensions should avoid re-defining OSDU codes by applying namespace prefixes; populating the AttributionAuthority is also recommended._
 * [ActivityLevel.1.0.0](reference-data/ActivityLevel.1.0.0.md) &mdash; _Proposed reference values: L1, L2, L3, L4, L5, L6_
@@ -279,7 +280,7 @@ Total number of schemas in this group-type: 284
 * [GeologicUnitShapeType.1.0.0](reference-data/GeologicUnitShapeType.1.0.0.md) &mdash; _GeologicUnitShapeType holds the values for 3D shape classifications corresponding to the Energistics Shape3dExt._
 * [GeoPoliticalEntityType.1.0.0](reference-data/GeoPoliticalEntityType.1.0.0.md) &mdash; _Used to describe the type of geopolitical entities._
 * [GeoReferencedImageType.1.0.0](reference-data/GeoReferencedImageType.1.0.0.md) &mdash; _The type of a geo-referenced image, like, e.g., horizontal map, vertical curtain._
-* [GrainDensityMeasurementType.1.0.0](reference-data/GrainDensityMeasurementType.1.0.0.md) &mdash; _The kind of grain density measurement, which is applied in, e.g. routine core analysis._
+* [GrainDensityMeasurementType.1.0.1](reference-data/GrainDensityMeasurementType.1.0.1.md) &mdash; _The type of measurement used to calculate the mass of solid material within a sample relative to the volume of the sample._
 * [GrainSizeAnalysisMethod.1.0.0](reference-data/GrainSizeAnalysisMethod.1.0.0.md) &mdash; _A reference-value record describing a GrainSizeAnalysis method._
 * [GrainSizeClassification.1.0.0](reference-data/GrainSizeClassification.1.0.0.md) &mdash; _The textual label of a grain size classification interval. GrainSizeClassification codes are referred to by GrainSizeClassificationSchemes, which will associate an actual grain size range and optionally ASTM sieve number to a GrainSizeClassification._
 * [GrainSizeClassificationScheme.1.0.0](reference-data/GrainSizeClassificationScheme.1.0.0.md) &mdash; _GrainSizeClassificationScheme contains a table of particle size to GrainSizeClassification associations as well as optionally ASTM sieve numbers._
@@ -287,7 +288,6 @@ Total number of schemas in this group-type: 284
 * [IjkCellFace.1.0.0](reference-data/IjkCellFace.1.0.0.md) &mdash; _An enumeration of the face of a cell in an IJK grid._
 * [ImageLightingCondition.1.0.1](reference-data/ImageLightingCondition.1.0.1.md) &mdash; _The light used to illuminate a rock sample._
 * [IndexableElement.1.0.0](reference-data/IndexableElement.1.0.0.md) &mdash; _IndexableElement follows the RESQML pattern. IndexableElement is used to 1) contain geometry within a representation, 2) attach properties to a representation, 3) identify portions of a representation when expressing a representation identity, and 4) construct a sub-representation from an existing representation. Several specialized indexable elements, e.g., hinge node faces, have been included to add higher order geometry to a grid representation, and are not available for other purposes._
-* [IndexPropertyPathConfiguration.1.0.0](reference-data/IndexPropertyPathConfiguration.1.0.0.md) &mdash; _IndexPropertyPathConfiguration contains the de-normalization configuration settings for the Search index. The record id contains the kind so that there is a unique relationship between the kind and the kind's index extensions._
 * [InSARApplication.1.0.0](reference-data/InSARApplication.1.0.0.md) &mdash; _The primary business application of the InSAR data set_
 * [InSARFrequencyBand.1.0.0](reference-data/InSARFrequencyBand.1.0.0.md) &mdash; _The reference value type defining the frequency band of the radar used for the image acquisition_
 * [InSARImageMode.1.0.0](reference-data/InSARImageMode.1.0.0.md) &mdash; _The reference value type defining the radar imaging mode utilised for image acquisition_
@@ -334,7 +334,7 @@ Total number of schemas in this group-type: 284
 * [PerforationGunChargeType.1.0.0](reference-data/PerforationGunChargeType.1.0.0.md) &mdash; _The Perforating Gun Charge Type used in a perforation interval._
 * [PerforationGunFiringHeadType.1.0.0](reference-data/PerforationGunFiringHeadType.1.0.0.md) &mdash; _The Perforating Gun Firing Head Type used in a perforation interval._
 * [PerforationGunMetallurgyType.1.0.0](reference-data/PerforationGunMetallurgyType.1.0.0.md) &mdash; _The Perforating Gun Metallurgy Type used in a perforation interval._
-* [PerforationGunPhasingType.1.0.0](reference-data/PerforationGunPhasingType.1.0.0.md) &mdash; _The Perforating Gun Phasing (the angle between perforations), always measured in degrees of arc._
+* [PerforationGunPhasingType.1.0.1](reference-data/PerforationGunPhasingType.1.0.1.md) &mdash; _The angle between shots of a well perforation tool._
 * [PerforationIntervalReason.1.0.0](reference-data/PerforationIntervalReason.1.0.0.md) &mdash; _Reason why the perforation interval was constructed._
 * [PerforationIntervalType.1.0.0](reference-data/PerforationIntervalType.1.0.0.md) &mdash; _The method type used during the perforation of an interval._
 * [PerforationIntervalWLSize.1.0.0](reference-data/PerforationIntervalWLSize.1.0.0.md) &mdash; _Wireline Diameter as string value, always measured in inches  (=0.0254 m)._
@@ -420,6 +420,9 @@ Total number of schemas in this group-type: 284
 * [SequenceStratigraphicSchemaType.1.0.0](reference-data/SequenceStratigraphicSchemaType.1.0.0.md) &mdash; _Sequence Stratigraphic Schema type, valid if Stratigraphic Column role type is set to Chronostratigraphic_
 * [SequenceStratigraphySurfaceType.1.0.0](reference-data/SequenceStratigraphySurfaceType.1.0.0.md) &mdash; _Describes the horizon sequence stratigraphic information (flooding, ravinement, maximum flooding, transgressive)._
 * [SidewallCoreType.1.0.1](reference-data/SidewallCoreType.1.0.1.md) &mdash; _A type of sidewall core based on the method of collection._
+* [SoilGasAnalysisType.1.0.0](reference-data/SoilGasAnalysisType.1.0.0.md) &mdash; _Analytical method used by laboratory to complete soil gas analysis testing_
+* [SoilGasApplication.1.0.0](reference-data/SoilGasApplication.1.0.0.md) &mdash; _The soil gas application or situational setting that the data is being used for or acquired within. Examples include carbon capture & storage, depleted oil or gas field, water reservoir, producing oil or gas, fracking, etc_
+* [SoilGasSamplingMethod.1.0.0](reference-data/SoilGasSamplingMethod.1.0.0.md) &mdash; _Methodology detailing how the soil gas sample was acquired_
 * [SpatialGeometryType.1.0.0](reference-data/SpatialGeometryType.1.0.0.md) &mdash; _Used to describe the type of spatial geometries._
 * [SpatialParameterType.1.0.0](reference-data/SpatialParameterType.1.0.0.md) &mdash; _Used to describe the type of spatial parameters._
 * [StandardsOrganisation.1.0.0](reference-data/StandardsOrganisation.1.0.0.md) &mdash; _The reference-data type holding a StandardsOrganisation, e.g. ISO, IOGP, Energistics, etc. The main purpose is to define organisations, which provide alias names to reference-data._
@@ -461,7 +464,7 @@ Total number of schemas in this group-type: 284
 * [WellboreFluidType.1.0.0](reference-data/WellboreFluidType.1.0.0.md) &mdash; _The type of fluid present in the wellbore at the time of the wellbore activity, not to be confused with WellProductType which is the produced fluid of the wellbore._
 * [WellboreOpeningStateType.1.0.0](reference-data/WellboreOpeningStateType.1.0.0.md) &mdash; _Wellbore Opening State Type describes the physical state history of the Wellbore Opening that is significant for monitoring the completion and inform regulators and/or business stakeholders. Values are Open, Closed and Squeezed._
 * [WellboreOpeningType.1.0.0](reference-data/WellboreOpeningType.1.0.0.md) &mdash; _The type of Opening constructed along a Wellbore depth interval to enable flow between the reservoir and production tubing._
-* [WellboreReason.1.0.0](reference-data/WellboreReason.1.0.0.md) &mdash; _The reason why a Wellbore has been drilled._
+* [WellboreReason.1.0.1](reference-data/WellboreReason.1.0.1.md) &mdash; _A general description of the technical or operational reason for drilling a wellbore._
 * [WellboreTrajectoryType.1.0.0](reference-data/WellboreTrajectoryType.1.0.0.md) &mdash; _Profile Type [Well Profile Type, Wellbore Trajectory Type] is the general geometry of the wellbore relative to the vertical plane. The specific criteria may vary by operator or regulator. The facet value may change if conditions encountered during drilling are not what was planned or permitted._
 * [WellBusinessIntention.1.0.0](reference-data/WellBusinessIntention.1.0.0.md) &mdash; _Business Intention [Well Business Intention] is the general purpose for which resources are approved for drilling a new well or subsequent wellbore(s)._
 * [WellBusinessIntentionOutcome.1.0.0](reference-data/WellBusinessIntentionOutcome.1.0.0.md) &mdash; _Outcome [Well Business Intention Outcome] is the result of attempting to accomplish the Business Intention [Well Business Intention]._
@@ -491,7 +494,7 @@ Total number of schemas in this group-type: 1
 
 ## "work-product-component" Schemas
 
-Total number of schemas in this group-type: 63
+Total number of schemas in this group-type: 64
 
 * [Activity.1.3.0](work-product-component/Activity.1.3.0.md) &mdash; _Instance of a given activity_
 * [AquiferInterpretation.1.1.0](work-product-component/AquiferInterpretation.1.1.0.md) &mdash; _An interpretation of a RockVolumeFeature as water-bearing rocks_
@@ -538,6 +541,7 @@ Total number of schemas in this group-type: 63
 * [SeismicHorizon.1.2.0](work-product-component/SeismicHorizon.1.2.0.md) &mdash; _A set of picks related to seismic processing geometry which define a surface.  The geometry used is referenced by the Interpretation Project._
 * [SeismicLineGeometry.1.1.0](work-product-component/SeismicLineGeometry.1.1.0.md) &mdash; _The 2D processing geometry of a 2D seismic line.  This is not the navigation (acquisition surface geometry). The fully sampled geometry is contained in the work product component's file.  This shows the relationship between CMP, X, Y, and station label. The ends and bends version for mapping purposes is in the work product component's spatial area.  The Name universal property is essential for describing the Line Name._
 * [SeismicTraceData.1.4.0](work-product-component/SeismicTraceData.1.4.0.md) &mdash; _A single logical dataset containing seismic samples._
+* [SoilGasMonitoring.1.0.0](work-product-component/SoilGasMonitoring.1.0.0.md) &mdash; _Soil Gas Monitoring is a type of environmental monitoring. Environment monitoring consists of tools, techniques and processes designed to observe an environment and characterise its quality for the purpose of accurately quantifying the impact an activity has on an environment. Other environmental monitoring types or techniques include air, water, contamination and erosion monitoring. And data is typically comprised of baseline and subsequent temporal data sets._
 * [StratigraphicColumn.1.1.0](work-product-component/StratigraphicColumn.1.1.0.md) &mdash; _Representation describing the vertical location of rock units in a particular area_
 * [StratigraphicColumnRankInterpretation.1.2.0](work-product-component/StratigraphicColumnRankInterpretation.1.2.0.md) &mdash; _A global hierarchy containing an ordered list of stratigraphic unit interpretations_
 * [StratigraphicUnitInterpretation.1.1.0](work-product-component/StratigraphicUnitInterpretation.1.1.0.md) &mdash; _One of potentially many boundary interpretations as a single consistent description of a local boundary feature. An interpretation is subjective and very strongly tied to the intellectual activity of the project team members._
@@ -648,10 +652,12 @@ Total number of schemas in this group-type: 1
 * [CorePreservationType.1.0.0](reference-data/CorePreservationType.1.0.0.md) &mdash; _The core preservation classification type, such as Wax-sealed, Resin-coated, Cling-wrap, etc._
 * [FluidRheologicalModelType.1.0.0](reference-data/FluidRheologicalModelType.1.0.0.md) &mdash; _Mathematical model used in cement calculations_
 * [FluidType.1.0.0](reference-data/FluidType.1.0.0.md) &mdash; _Type of drilling or completions fluid_
+* [GrainDensityMeasurementType.1.0.0](reference-data/GrainDensityMeasurementType.1.0.0.md) &mdash; _The kind of grain density measurement, which is applied in, e.g. routine core analysis._
 * [ImageLightingCondition.1.0.0](reference-data/ImageLightingCondition.1.0.0.md) &mdash; _The type of lighting conditions captured in the image._
 * [LogCurveFamily.1.0.0](reference-data/LogCurveFamily.1.0.0.md) &mdash; _LogCurveFamily is the detailed Geological Physical Quantity Measured - such as neutron porosity_
 * [LogCurveType.1.0.0](reference-data/LogCurveType.1.0.0.md) &mdash; _LogCurveType is the standard mnemonic chosen by the company - OSDU provides an initial list_
 * [MarkerType.1.0.0](reference-data/MarkerType.1.0.0.md) &mdash; _Used to describe the type of markers._
+* [PerforationGunPhasingType.1.0.0](reference-data/PerforationGunPhasingType.1.0.0.md) &mdash; _The Perforating Gun Phasing (the angle between perforations), always measured in degrees of arc._
 * [PlugType.1.0.0](reference-data/PlugType.1.0.0.md) &mdash; _Purpose of Cement Plug such as wellbore abandonment, side-tracking or kick-off._
 * [QualityDataRule.1.0.0](reference-data/QualityDataRule.1.0.0.md) &mdash; _Generic reference object quality rule_
 * [QualityDataRuleSet.1.0.0](reference-data/QualityDataRuleSet.1.0.0.md) &mdash; _A set of data quality rules to assess a specific aspect in the trustworthiness of data._
@@ -673,6 +679,7 @@ Total number of schemas in this group-type: 1
 * [VerticalMeasurementPath.1.0.0](reference-data/VerticalMeasurementPath.1.0.0.md) &mdash; _The type of vertical distance of a point in a well relative to a defined reference point._
 * [VerticalMeasurementType.1.0.0](reference-data/VerticalMeasurementType.1.0.0.md) &mdash; _The horizontal plane of reference for depth measurement in a well, where the measured value is zero._
 * [VerticalMeasurementType.1.0.1](reference-data/VerticalMeasurementType.1.0.1.md) &mdash; _The horizontal plane of reference for well depth and elevation measurements, where the measured value is zero._
+* [WellboreReason.1.0.0](reference-data/WellboreReason.1.0.0.md) &mdash; _The reason why a Wellbore has been drilled._
 * [WorkflowPersonaType.1.0.0](reference-data/WorkflowPersonaType.1.0.0.md) &mdash; _Name of the role or personas that the record is technical assurance value is valid or not valid for._
 * [WorkflowUsageType.1.0.0](reference-data/WorkflowUsageType.1.0.0.md) &mdash; _Describes the workflows that the technical assurance value is valid or not valid for._
 * [Activity.1.0.0](work-product-component/Activity.1.0.0.md) &mdash; _Instance of a given activity_

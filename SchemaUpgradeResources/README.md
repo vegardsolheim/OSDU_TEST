@@ -3,7 +3,7 @@
 List of [upgrade target `kind`s and their sources](SchemaUpgradeConfiguration.json).
 The table below is also organized by Target `kind`.The source `kind` is identified inside the configuration, followed by the JOLT upgrade configurations.
 
-There are 150 configurations defined.
+There are 153 configurations defined.
 
 | Target `kind` | Configuration State |
 |---|---|
@@ -47,10 +47,12 @@ There are 150 configurations defined.
 |[osdu:wks:reference-data--CorePreservationType:1.0.1](reference-data/CorePreservationType.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--FluidRheologicalModelType:1.0.1](reference-data/FluidRheologicalModelType.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--FluidType:1.0.1](reference-data/FluidType.1.0.1.json)|_Default_|
+|[osdu:wks:reference-data--GrainDensityMeasurementType:1.0.1](reference-data/GrainDensityMeasurementType.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--ImageLightingCondition:1.0.1](reference-data/ImageLightingCondition.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--LogCurveFamily:1.1.0](reference-data/LogCurveFamily.1.1.0.json)|_Default_|
 |[osdu:wks:reference-data--LogCurveType:1.1.0](reference-data/LogCurveType.1.1.0.json)|_Default_|
 |[osdu:wks:reference-data--MarkerType:1.0.1](reference-data/MarkerType.1.0.1.json)|_Default_|
+|[osdu:wks:reference-data--PerforationGunPhasingType:1.0.1](reference-data/PerforationGunPhasingType.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--PlugType:1.0.1](reference-data/PlugType.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--QualityDataRule:1.1.0](reference-data/QualityDataRule.1.1.0.json)|_Default_|
 |[osdu:wks:reference-data--QualityDataRuleSet:2.0.0](reference-data/QualityDataRuleSet.2.0.0.json)|_Default_|
@@ -72,6 +74,7 @@ There are 150 configurations defined.
 |[osdu:wks:reference-data--VerticalMeasurementPath:1.0.1](reference-data/VerticalMeasurementPath.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--VerticalMeasurementType:1.0.1](reference-data/VerticalMeasurementType.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--VerticalMeasurementType:1.0.2](reference-data/VerticalMeasurementType.1.0.2.json)|_Default_|
+|[osdu:wks:reference-data--WellboreReason:1.0.1](reference-data/WellboreReason.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--WorkflowPersonaType:1.0.1](reference-data/WorkflowPersonaType.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--WorkflowUsageType:1.0.1](reference-data/WorkflowUsageType.1.0.1.json)|_Default_|
 |[osdu:wks:work-product-component--Activity:1.1.0](work-product-component/Activity.1.1.0.json)|_Default_|

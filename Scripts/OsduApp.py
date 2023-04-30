@@ -255,11 +255,15 @@ class ProposalSelector(wx.Dialog):
         new_v = self.version.split('.')
         if len(old_v) != 3 or len(new_v) != 3:
             return False
-        if (int(old_v[0]) < int(new_v[0])) or \
-                (int(old_v[0]) == int(new_v[0]) and int(old_v[1]) < int(new_v[1])) or \
-                (int(old_v[0]) == int(new_v[0]) and int(old_v[1]) == int(new_v[1]) and int(old_v[2]) < int(new_v[2])):
-            return True
-        return False
+        return (
+            int(old_v[0]) < int(new_v[0])
+            or (int(old_v[0]) == int(new_v[0]) and int(old_v[1]) < int(new_v[1]))
+            or (
+                int(old_v[0]) == int(new_v[0])
+                and int(old_v[1]) == int(new_v[1])
+                and int(old_v[2]) < int(new_v[2])
+            )
+        )
 
     def __on_version_edit(self, event):
         txt = event.EventObject.GetValue()
@@ -744,6 +748,7 @@ class OsduApp(wx.Frame):
             Logger.stage_info_push('Reference Value Manifests')
             arguments = self.__manifest_generator_arguments()
             ManifestGenerator(arguments)
+            self.__manifest_generator_community_compare(self.__manifest_generator_option_widgets['CommunityCompare'])
             Logger.stage_info_pop()
         if self.example_to_run.GetValue():
             Logger.stage_info_push('Examples')
@@ -930,15 +935,19 @@ class OsduApp(wx.Frame):
     def __manifest_generator_community_compare(self, mid):
         message = ''
         if self.__manifest_generator_option_widgets['CommunityCompare'] == mid:
-            Logger.stage_info_push('Comparing reference values with Community repo')
-            path = os.path.join(self.paired_repos.get_community_mirror(), Constants.REFERENCE_VALUES)
-            args = ManifestGenerator.external_arguments()
-            args.report_community = path
-            ManifestGenerator(args)
-            message = f'Output to the following JSON file:\n{ManifestGenerator.CHANGE_DETAILS_PATH}.'
-            Logger.stage_info_pop()
+            message = self.__run_manifest_generator_community_compare()
         if message:
             self.__log_a_message(f'\n{message}')
+
+    def __run_manifest_generator_community_compare(self):
+        Logger.stage_info_push('Comparing reference values with Community repo')
+        path = os.path.join(self.paired_repos.get_community_mirror(), Constants.REFERENCE_VALUES)
+        args = ManifestGenerator.external_arguments()
+        args.report_community = path
+        ManifestGenerator(args)
+        result = f'Output to the following JSON file:\n{ManifestGenerator.CHANGE_DETAILS_PATH}.'
+        Logger.stage_info_pop()
+        return result
 
     def __schema_generator_arguments(self) -> argparse.Namespace:
         args = OsduSchemaComposer.arguments() if self.ARGUMENTS is None else self.ARGUMENTS

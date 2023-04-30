@@ -10,6 +10,7 @@ A number to express the proximity of a measurement to the true value.
 * Schema status: PUBLISHED
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
+* Reference value workbook [QuantitativeAccuracyBand.1.0.0.xlsx](../../ReferenceValues/Published/QuantitativeAccuracyBand.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema QuantitativeAccuracyBand.1.0.0.json](../../Authoring/reference-data/QuantitativeAccuracyBand.1.0.0.json)
 * Link to &rarr; [Generated Schema QuantitativeAccuracyBand.1.0.0.json](../../Generated/reference-data/QuantitativeAccuracyBand.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource QuantitativeAccuracyBand.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/QuantitativeAccuracyBand.1.0.0.json)
@@ -122,6 +123,7 @@ A number to express the proximity of a measurement to the true value.
 * Governance: OPEN
 * The table below shows all 22 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [QuantitativeAccuracyBand](../../ReferenceValues/Manifests/reference-data/OPEN/QuantitativeAccuracyBand.1.0.0.json).
+* Link to the reference value workbook for &rarr; [QuantitativeAccuracyBand.1.0.0.xlsx](../../ReferenceValues/Published/QuantitativeAccuracyBand.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--QuantitativeAccuracyBand:`|Code|Name|Alias|Description|NameAlias|Source|CommitDate|AttributionAuthority|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|

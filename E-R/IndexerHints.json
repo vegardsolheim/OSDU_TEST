@@ -1238,6 +1238,9 @@
   "osdu:wks:reference-data--GrainDensityMeasurementType:1.0.0": {
     "data.NameAlias[]": "nested"
   },
+  "osdu:wks:reference-data--GrainDensityMeasurementType:1.0.1": {
+    "data.NameAlias[]": "nested"
+  },
   "osdu:wks:reference-data--GrainSizeAnalysisMethod:1.0.0": {
     "data.NameAlias[]": "nested"
   },
@@ -1439,6 +1442,9 @@
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--PerforationGunPhasingType:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--PerforationGunPhasingType:1.0.1": {
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--PerforationIntervalReason:1.0.0": {
@@ -1724,6 +1730,15 @@
   "osdu:wks:reference-data--SidewallCoreType:1.0.1": {
     "data.NameAlias[]": "nested"
   },
+  "osdu:wks:reference-data--SoilGasAnalysisType:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--SoilGasApplication:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--SoilGasSamplingMethod:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
   "osdu:wks:reference-data--SpatialGeometryType:1.0.0": {
     "data.NameAlias[]": "nested"
   },
@@ -1897,6 +1912,9 @@
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--WellboreReason:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--WellboreReason:1.0.1": {
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--WellboreTrajectoryType:1.0.0": {
@@ -2994,6 +3012,16 @@
     "data.StackAngleRanges[]": "object",
     "data.StackAzimuthRanges[]": "object",
     "data.StackOffsetRanges[]": "object"
+  },
+  "osdu:wks:work-product-component--SoilGasMonitoring:1.0.0": {
+    "data.Artefacts[]": "flattened",
+    "data.TechnicalAssurances[]": "nested",
+    "data.TechnicalAssurances[].Reviewers[]": "object",
+    "data.TechnicalAssurances[].AcceptableUsage[]": "flattened",
+    "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened",
+    "data.GeoContexts[]": "nested",
+    "data.LineageAssertions[]": "flattened",
+    "data.AcquisitionDateRanges[]": "nested"
   },
   "osdu:wks:work-product-component--StratigraphicColumn:1.0.0": {
     "data.Artefacts[]": "flattened",

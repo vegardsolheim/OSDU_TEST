@@ -24,6 +24,7 @@ from Scripts.Progress import Progress
 from Scripts.UoMConfigurations import UoMConfigurations
 from Scripts.ItemsRequiringUpdates import ItemsRequiringUpdates
 from Scripts.SchemaUpgradeConfiguration import CreateReferenceValueUpgradeResources
+from Scripts.ChangeReport import MigrationGuide, ReferenceValueChanges
 
 
 class RvConstants(object):
@@ -90,7 +91,7 @@ class RvConstants(object):
     UTF8 = 'utf-8'
     # exclusions
     EXCLUDED_COLUMNS = ['Action', 'Comment (COMPANY: insert comment)', 'State', '(COMMENTS: insert comment)',
-                        META_KEY]
+                        META_KEY, 'Comment']
     OSDU_CRS_CT_CATALOG_XLS = 'CRS_CT_EBCRS_list_OSDU.xlsx'
     EXCEPTION_WORKBOOKS = ['UnitOfMeasureConfiguration.1.0.0.xlsx']
     UOM_CONFIG = EXCEPTION_WORKBOOKS[0]
@@ -118,7 +119,6 @@ class RvConstants(object):
     CURRENT_ENTITY = ''
     SPELL = None
     YOUNGEST_COMMIT = 'youngest_commit'
-    SHA_DICTIONARY = '.sha.dictionary.json'
     TYPE_MAPPINGS_PATH = 'TypeMappings.json'
     PPDM_URL_MAPPINGS_PATH = 'PPDM-URL-Mappings.json'
     CHANGE_LOG = 'ChangeLog'
@@ -639,7 +639,7 @@ class WorkbookReader(object):
         elif v_type == Constants.INTEGER:
             val = int(val)
         elif v_type == 'None':
-            return None
+            return val
         if t_type := t_types.get(cell.column):
             vals = WorkbookReader.__handle_relation_or_relations(t_type, val)
             val = RvConstants.ARRAY_LIST_SEPARATOR.join(vals)
@@ -652,7 +652,7 @@ class WorkbookReader(object):
             return actual if isinstance(actual, list) else [actual]
         vals = value.split(RvConstants.ARRAY_LIST_SEPARATOR)  # assuming v_type is string[]
         for i, v in enumerate(vals):
-            rid = urllib.parse.quote(v, safe=':')
+            rid = urllib.parse.quote(v.strip(), safe=':')
             vals[i] = f'{RvConstants.SRN_NAMESPACE_PREFIX}:' \
                           f'{Constants.REFERENCE_DATA_GROUP_TYPE}{Constants.SEPARATOR_UNESCAPED}{t_type}:{rid}:'
         return vals
@@ -662,7 +662,6 @@ class WorkbookReader(object):
 
     def __create_columns_look_up(self, look_up: dict, v_types: dict, t_types: dict, row: tuple) -> bool:
         for cell in row:
-            rn = cell.row
             if cell.value is not None:
                 value = str(cell.value).strip()
                 if value in WorkbookReader.DEFAULT_HDR:
@@ -670,7 +669,8 @@ class WorkbookReader(object):
                     value = WorkbookReader.DEFAULT_PRP[i]
                 look_up[value] = cell.column
                 look_up[cell.column] = value
-                if rn - 2 > 0:
+                rn = cell.row
+                if rn > 2:
                     sheet = self.wb.active
                     if cvl := sheet.cell(rn-2, cell.column).value:
                         v_types[cell.column] = str(cvl).strip()
@@ -989,7 +989,7 @@ class ChangesSince(object):
 
     @staticmethod
     def __changes_since() -> Tuple[datetime.date, str, str]:
-        read_mes = ReferenceCatalogs.find_files([Constants.SCHEMA_ROOT, RvConstants.CHANGE_LOGS],
+        read_mes = ReferenceCatalogs.find_files([Constants.REFERENCE_VALUES_REPO, RvConstants.CHANGE_LOGS],
                                                 search_expression=RvConstants.README)
         prev_dt = datetime.date.min
         path = ''
@@ -1297,8 +1297,21 @@ class ReferenceCatalogs(object):
                         one_catalog[new_one] = added
                 if catalog and one_catalog:
                     changes[catalog] = one_catalog
+                    self.__update_migration_guides(l_path, c_path)
                 Logger.stage_info_pop()
         Utility.save_json(changes, ManifestGenerator.CHANGE_DETAILS_PATH, sort_keys=True)
+
+    @staticmethod
+    def __update_migration_guides(local_path: str, community_path: str):
+        entity = Constants.entity_from_file_path(local_path)
+        old_kind = Constants.kind_from_file_path(community_path)
+        new_kind = Constants.kind_from_file_path(local_path)
+        MigrationGuide(old_kind, new_kind)
+        gt = old_kind.split(':')[2].split(Constants.SEPARATOR_UNESCAPED)[0]
+        en = old_kind.split(':')[2].split(Constants.SEPARATOR_UNESCAPED)[-1]
+        sv = old_kind.split(':')[3]
+        md_path = os.path.join(Constants.SCHEMA_ROOT, *Constants.ER_FOLDER, gt, f'{en}.{sv}.md')
+        MigrationGuide.update_guide(entity, md_path, force=True)
 
     @staticmethod
     def look_up(catalog: str, value: str) -> str:
@@ -1407,7 +1420,6 @@ class ManifestGenerator(object):
         self.scanner = GitScanner()
         self.data = self.scanner.data
         self.type_catalog = TypeCatalog()
-        self.change_report = {}
         self.change_report_dict = ChangesSince()
         if not arguments.no_manifests or arguments.r is not None:
             self.process()
@@ -1917,8 +1929,6 @@ class ManifestGenerator(object):
         if sha != GitScanner.NO_SHA:
             ItemsRequiringUpdates.done_with_required_update(ItemsRequiringUpdates.REFERENCE_VALUE_WORKBOOKS, file_path)
             return  # assume still done
-        elif sha == ManifestGenerator.SKIPPED:
-            return  # keep the status unchanged
         path = os.path.join(Constants.SCHEMA_ROOT, *Constants.GENERATED_FOLDER, Constants.REFERENCE_DATA_GROUP_TYPE,
                             os.path.basename(file_path))
         ItemsRequiringUpdates.schema_changed(path)  # same as schema changed: update examples and documentation
@@ -2217,7 +2227,7 @@ class ManifestGenerator(object):
                     last_commit_date, _ = self.__last_modified_sha_dict[full_path]
                 else:
                     last_commit_date = self.__get_last_commit_from_manifest(fn)
-                lcd = last_commit_date if last_commit_date > lcd else lcd
+                lcd = max(last_commit_date, lcd)
                 result.append({RvConstants.SYS_KIND: kind, 'Key': key, 'FileName': fn,
                                'LastCommitDate': last_commit_date.isoformat()})
                 key_fn = os.path.basename(os.path.splitext(fn)[0])
@@ -2411,7 +2421,7 @@ class GitScanner(object):
                         if sha not in commit_dict:
                             commit_dict[sha] = dt
                         elif str(dt) != str(commit_dict[sha]):
-                            commit_dict[sha] = dt if dt < commit_dict[sha] else commit_dict[sha]
+                            commit_dict[sha] = min(dt, commit_dict[sha])
                         last_update, dummy = last_modified.get(file, (RvConstants.OSDU_R3_DATE, GitScanner.NO_SHA))
                         if dt > last_update:
                             last_modified[file] = (dt, sha)

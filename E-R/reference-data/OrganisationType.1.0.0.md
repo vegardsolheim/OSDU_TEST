@@ -10,6 +10,7 @@ A general category of an enterprise,  government or other industrial group.
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
+* Reference value workbook [OrganisationType.1.0.0.xlsx](../../ReferenceValues/Published/OrganisationType.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema OrganisationType.1.0.0.json](../../Authoring/reference-data/OrganisationType.1.0.0.json)
 * Link to &rarr; [Generated Schema OrganisationType.1.0.0.json](../../Generated/reference-data/OrganisationType.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource OrganisationType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/OrganisationType.1.0.0.json)
@@ -122,6 +123,7 @@ A general category of an enterprise,  government or other industrial group.
 * Governance: OPEN
 * The table below shows all 13 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [OrganisationType](../../ReferenceValues/Manifests/reference-data/OPEN/OrganisationType.1.0.0.json).
+* Link to the reference value workbook for &rarr; [OrganisationType.1.0.0.xlsx](../../ReferenceValues/Published/OrganisationType.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--OrganisationType:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|Source|CommitDate|InactiveIndicator|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

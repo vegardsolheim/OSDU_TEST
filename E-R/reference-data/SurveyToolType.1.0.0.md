@@ -10,6 +10,7 @@ Standardized Type of survey tool used. The content is generally derived from the
 * Schema status: PUBLISHED
 * Governance Authorities: ISCWSA
 * Reference value type, governance model: OPEN
+* Reference value workbook [SurveyToolType.1.0.0.xlsx](../../ReferenceValues/Published/SurveyToolType.1.0.0.xlsx)
 * Link to &rarr; Proposal workbook [schema-SurveyToolType.1.0.0.xlsx](../../Proposals/reference-data/schema-SurveyToolType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema SurveyToolType.1.0.0.json](../../Authoring/reference-data/SurveyToolType.1.0.0.json)
 * Link to &rarr; [Generated Schema SurveyToolType.1.0.0.json](../../Generated/reference-data/SurveyToolType.1.0.0.json)
@@ -132,6 +133,7 @@ Standardized Type of survey tool used. The content is generally derived from the
 * Governance: OPEN
 * The table below **is truncated** and shows only 100 of total 101 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [SurveyToolType](../../ReferenceValues/Manifests/reference-data/OPEN/SurveyToolType.1.0.0.json).
+* Link to the reference value workbook for &rarr; [SurveyToolType.1.0.0.xlsx](../../ReferenceValues/Published/SurveyToolType.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--SurveyToolType:`|Code|Name|Alias|Description|NameAlias|ID|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

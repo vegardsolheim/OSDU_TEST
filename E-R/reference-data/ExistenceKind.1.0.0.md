@@ -10,6 +10,7 @@ ExistenceKind describes at which stage the instance is in the cradle-to-grave sp
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU, Energistics
 * Reference value type, governance model: OPEN
+* Reference value workbook [ExistenceKind.1.0.0.xlsx](../../ReferenceValues/Published/ExistenceKind.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema ExistenceKind.1.0.0.json](../../Authoring/reference-data/ExistenceKind.1.0.0.json)
 * Link to &rarr; [Generated Schema ExistenceKind.1.0.0.json](../../Generated/reference-data/ExistenceKind.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource ExistenceKind.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/ExistenceKind.1.0.0.json)
@@ -122,6 +123,7 @@ ExistenceKind describes at which stage the instance is in the cradle-to-grave sp
 * Governance: OPEN
 * The table below shows all 8 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [ExistenceKind](../../ReferenceValues/Manifests/reference-data/OPEN/ExistenceKind.1.0.0.json).
+* Link to the reference value workbook for &rarr; [ExistenceKind.1.0.0.xlsx](../../ReferenceValues/Published/ExistenceKind.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--ExistenceKind:`|Code|Name|Alias|Description|AttributionAuthority|Comment|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|

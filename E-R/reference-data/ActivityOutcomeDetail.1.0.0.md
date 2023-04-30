@@ -10,6 +10,7 @@ Detailed outcomes from a drilling activity
 * Schema status: PUBLISHED
 * Governance Authorities: osdu
 * Reference value type, governance model: FIXED
+* Reference value workbook [ActivityOutcomeDetail.1.0.0.xlsx](../../ReferenceValues/Published/ActivityOutcomeDetail.1.0.0.xlsx)
 * Link to &rarr; Proposal workbook [schema-ActivityOutcomeDetail.1.0.0.xlsx](../../Proposals/reference-data/schema-ActivityOutcomeDetail.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema ActivityOutcomeDetail.1.0.0.json](../../Authoring/reference-data/ActivityOutcomeDetail.1.0.0.json)
 * Link to &rarr; [Generated Schema ActivityOutcomeDetail.1.0.0.json](../../Generated/reference-data/ActivityOutcomeDetail.1.0.0.json)
@@ -132,6 +133,7 @@ Detailed outcomes from a drilling activity
 * Governance: FIXED
 * The table below shows all 9 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [ActivityOutcomeDetail](../../ReferenceValues/Manifests/reference-data/FIXED/ActivityOutcomeDetail.1.0.0.json).
+* Link to the reference value workbook for &rarr; [ActivityOutcomeDetail.1.0.0.xlsx](../../ReferenceValues/Published/ActivityOutcomeDetail.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--ActivityOutcomeDetail:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|

@@ -10,6 +10,7 @@ Generic reference object quality rule
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: LOCAL
+* Reference value workbook [QualityDataRule.1.1.0.xlsx](../../ReferenceValues/Published/QualityDataRule.1.1.0.xlsx)
 * **Migration Guide (M12)** [`osdu:wks:reference-data--QualityDataRule:1.0.0` &rarr; `osdu:wks:reference-data--QualityDataRule:1.1.0`](../../Guides/MigrationGuides/M12/QualityDataRule.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-QualityDataRule.1.1.0.xlsx](../../Proposals/reference-data/schema-QualityDataRule.1.1.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema QualityDataRule.1.1.0.json](../../Authoring/reference-data/QualityDataRule.1.1.0.json)
@@ -143,6 +144,7 @@ Generic reference object quality rule
 * Governance: LOCAL
 * The table below shows all 24 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [QualityDataRule](../../ReferenceValues/Manifests/reference-data/LOCAL/QualityDataRule.1.1.0.json).
+* Link to the reference value workbook for &rarr; [QualityDataRule.1.1.0.xlsx](../../ReferenceValues/Published/QualityDataRule.1.1.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--QualityDataRule:`|Code|Name|Alias|Description|AttributionAuthority|AttributionPublication|DataRuleCreatedBy|DataRuleStatement|DataRuleStatus|ExternalRuleID|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

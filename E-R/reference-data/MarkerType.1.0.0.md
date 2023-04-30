@@ -125,6 +125,7 @@ Used to describe the type of markers.
 * Governance: OPEN
 * The table below shows all 12 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [MarkerType](../../ReferenceValues/Manifests/reference-data/OPEN/MarkerType.1.0.1.json).
+* Link to the reference value workbook for &rarr; [MarkerType.1.0.1.xlsx](../../ReferenceValues/Published/MarkerType.1.0.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--MarkerType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|InactiveIndicator|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|

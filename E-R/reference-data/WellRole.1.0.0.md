@@ -10,6 +10,7 @@ Role [Well Role] is the current purpose, whether planned or actual. If there are
 * Schema status: PUBLISHED
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
+* Reference value workbook [WellRole.1.0.0.xlsx](../../ReferenceValues/Published/WellRole.1.0.0.xlsx)
 * Link to &rarr; Proposal workbook [schema-WellRole.1.0.0.xlsx](../../Proposals/reference-data/schema-WellRole.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema WellRole.1.0.0.json](../../Authoring/reference-data/WellRole.1.0.0.json)
 * Link to &rarr; [Generated Schema WellRole.1.0.0.json](../../Generated/reference-data/WellRole.1.0.0.json)
@@ -132,6 +133,7 @@ Role [Well Role] is the current purpose, whether planned or actual. If there are
 * Governance: OPEN
 * The table below shows all 15 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [WellRole](../../ReferenceValues/Manifests/reference-data/OPEN/WellRole.1.0.0.json).
+* Link to the reference value workbook for &rarr; [WellRole.1.0.0.xlsx](../../ReferenceValues/Published/WellRole.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--WellRole:`|Code|Name|Alias|Description|AttributionAuthority|AttributionPublication|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|

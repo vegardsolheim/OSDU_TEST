@@ -10,6 +10,7 @@ Describes the level of processing each PPFG curve went through
 * Schema status: PUBLISHED
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
+* Reference value workbook [PPFGCurveProcessingType.1.0.0.xlsx](../../ReferenceValues/Published/PPFGCurveProcessingType.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema PPFGCurveProcessingType.1.0.0.json](../../Authoring/reference-data/PPFGCurveProcessingType.1.0.0.json)
 * Link to &rarr; [Generated Schema PPFGCurveProcessingType.1.0.0.json](../../Generated/reference-data/PPFGCurveProcessingType.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource PPFGCurveProcessingType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/PPFGCurveProcessingType.1.0.0.json)
@@ -122,6 +123,7 @@ Describes the level of processing each PPFG curve went through
 * Governance: LOCAL
 * The table below shows all 8 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [PPFGCurveProcessingType](../../ReferenceValues/Manifests/reference-data/LOCAL/PPFGCurveProcessingType.1.0.0.json).
+* Link to the reference value workbook for &rarr; [PPFGCurveProcessingType.1.0.0.xlsx](../../ReferenceValues/Published/PPFGCurveProcessingType.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--PPFGCurveProcessingType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|

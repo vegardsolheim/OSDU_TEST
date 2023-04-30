@@ -10,6 +10,7 @@ The method that is used to make the seismic picks.
 * Schema status: PUBLISHED
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
+* Reference value workbook [SeismicPickingType.1.0.1.xlsx](../../ReferenceValues/Published/SeismicPickingType.1.0.1.xlsx)
 * **Migration Guide (M13)** [`osdu:wks:reference-data--SeismicPickingType:1.0.0` &rarr; `osdu:wks:reference-data--SeismicPickingType:1.0.1`](../../Guides/MigrationGuides/M13/SeismicPickingType.1.0.0.md)
 * Link to &rarr; [Authoring Schema SeismicPickingType.1.0.1.json](../../Authoring/reference-data/SeismicPickingType.1.0.1.json)
 * Link to &rarr; [Generated Schema SeismicPickingType.1.0.1.json](../../Generated/reference-data/SeismicPickingType.1.0.1.json)
@@ -123,6 +124,7 @@ The method that is used to make the seismic picks.
 * Governance: OPEN
 * The table below shows all 6 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [SeismicPickingType](../../ReferenceValues/Manifests/reference-data/OPEN/SeismicPickingType.1.0.1.json).
+* Link to the reference value workbook for &rarr; [SeismicPickingType.1.0.1.xlsx](../../ReferenceValues/Published/SeismicPickingType.1.0.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--SeismicPickingType:`|Code|Name|Alias|Description|AttributionAuthority|AttributionPublication|Source|CommitDate|InactiveIndicator|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

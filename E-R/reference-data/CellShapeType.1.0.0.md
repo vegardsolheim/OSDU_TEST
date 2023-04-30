@@ -10,6 +10,7 @@ An enumeration of cell shape types based on the RESQML model, i.e. tetrahedral, 
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
+* Reference value workbook [CellShapeType.1.0.0.xlsx](../../ReferenceValues/Published/CellShapeType.1.0.0.xlsx)
 * Link to &rarr; Proposal workbook [schema-CellShapeType.1.0.0.xlsx](../../Proposals/reference-data/schema-CellShapeType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema CellShapeType.1.0.0.json](../../Authoring/reference-data/CellShapeType.1.0.0.json)
 * Link to &rarr; [Generated Schema CellShapeType.1.0.0.json](../../Generated/reference-data/CellShapeType.1.0.0.json)
@@ -132,6 +133,7 @@ An enumeration of cell shape types based on the RESQML model, i.e. tetrahedral, 
 * Governance: FIXED
 * The table below shows all 5 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [CellShapeType](../../ReferenceValues/Manifests/reference-data/FIXED/CellShapeType.1.0.0.json).
+* Link to the reference value workbook for &rarr; [CellShapeType.1.0.0.xlsx](../../ReferenceValues/Published/CellShapeType.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--CellShapeType:`|Code|Name|Alias|Description|AttributionAuthority|AttributionPublication|ID|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

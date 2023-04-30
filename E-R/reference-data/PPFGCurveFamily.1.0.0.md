@@ -10,6 +10,7 @@ The PPFG Curve Family reflects the 'Detailed' Geological Physical Quantity Measu
 * Schema status: PUBLISHED
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
+* Reference value workbook [PPFGCurveFamily.1.0.0.xlsx](../../ReferenceValues/Published/PPFGCurveFamily.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema PPFGCurveFamily.1.0.0.json](../../Authoring/reference-data/PPFGCurveFamily.1.0.0.json)
 * Link to &rarr; [Generated Schema PPFGCurveFamily.1.0.0.json](../../Generated/reference-data/PPFGCurveFamily.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource PPFGCurveFamily.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/PPFGCurveFamily.1.0.0.json)
@@ -122,6 +123,7 @@ The PPFG Curve Family reflects the 'Detailed' Geological Physical Quantity Measu
 * Governance: LOCAL
 * The table below shows all 97 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [PPFGCurveFamily](../../ReferenceValues/Manifests/reference-data/LOCAL/PPFGCurveFamily.1.0.0.json).
+* Link to the reference value workbook for &rarr; [PPFGCurveFamily.1.0.0.xlsx](../../ReferenceValues/Published/PPFGCurveFamily.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--PPFGCurveFamily:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|

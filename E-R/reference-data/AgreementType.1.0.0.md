@@ -10,6 +10,7 @@ A kind of document, record or other publication containing the terms of an agree
 * Schema status: PUBLISHED
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
+* Reference value workbook [AgreementType.1.0.0.xlsx](../../ReferenceValues/Published/AgreementType.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema AgreementType.1.0.0.json](../../Authoring/reference-data/AgreementType.1.0.0.json)
 * Link to &rarr; [Generated Schema AgreementType.1.0.0.json](../../Generated/reference-data/AgreementType.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource AgreementType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/AgreementType.1.0.0.json)
@@ -122,6 +123,7 @@ A kind of document, record or other publication containing the terms of an agree
 * Governance: LOCAL
 * The table below shows all 80 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [AgreementType](../../ReferenceValues/Manifests/reference-data/LOCAL/AgreementType.1.0.0.json).
+* Link to the reference value workbook for &rarr; [AgreementType.1.0.0.xlsx](../../ReferenceValues/Published/AgreementType.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--AgreementType:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|Source|CommitDate|AttributionPublication|InactiveIndicator|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

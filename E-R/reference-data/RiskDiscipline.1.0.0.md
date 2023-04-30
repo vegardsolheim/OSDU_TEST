@@ -135,6 +135,7 @@ Organisational unit accountable for maintaining appropriate focus on a risk and 
 * Governance: OPEN
 * The table below shows all 12 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [RiskDiscipline](../../ReferenceValues/Manifests/reference-data/OPEN/RiskDiscipline.1.0.1.json).
+* Link to the reference value workbook for &rarr; [RiskDiscipline.1.0.1.xlsx](../../ReferenceValues/Published/RiskDiscipline.1.0.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--RiskDiscipline:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|

@@ -10,6 +10,7 @@ Wellbore Opening State Type describes the physical state history of the Wellbore
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
+* Reference value workbook [WellboreOpeningStateType.1.0.0.xlsx](../../ReferenceValues/Published/WellboreOpeningStateType.1.0.0.xlsx)
 * Link to &rarr; Proposal workbook [schema-WellboreOpeningStateType.1.0.0.xlsx](../../Proposals/reference-data/schema-WellboreOpeningStateType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema WellboreOpeningStateType.1.0.0.json](../../Authoring/reference-data/WellboreOpeningStateType.1.0.0.json)
 * Link to &rarr; [Generated Schema WellboreOpeningStateType.1.0.0.json](../../Generated/reference-data/WellboreOpeningStateType.1.0.0.json)
@@ -132,6 +133,7 @@ Wellbore Opening State Type describes the physical state history of the Wellbore
 * Governance: OPEN
 * The table below shows all 3 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [WellboreOpeningStateType](../../ReferenceValues/Manifests/reference-data/OPEN/WellboreOpeningStateType.1.0.0.json).
+* Link to the reference value workbook for &rarr; [WellboreOpeningStateType.1.0.0.xlsx](../../ReferenceValues/Published/WellboreOpeningStateType.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--WellboreOpeningStateType:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|

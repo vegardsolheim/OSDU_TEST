@@ -10,6 +10,7 @@ The method used to obtain the saturation measurement values, e.g., Dean Stark, R
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
+* Reference value workbook [SaturationMethodType.1.0.0.xlsx](../../ReferenceValues/Published/SaturationMethodType.1.0.0.xlsx)
 * Link to &rarr; Proposal workbook [schema-SaturationMethodType.1.0.0.xlsx](../../Proposals/reference-data/schema-SaturationMethodType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema SaturationMethodType.1.0.0.json](../../Authoring/reference-data/SaturationMethodType.1.0.0.json)
 * Link to &rarr; [Generated Schema SaturationMethodType.1.0.0.json](../../Generated/reference-data/SaturationMethodType.1.0.0.json)
@@ -132,6 +133,7 @@ The method used to obtain the saturation measurement values, e.g., Dean Stark, R
 * Governance: OPEN
 * The table below shows all 3 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [SaturationMethodType](../../ReferenceValues/Manifests/reference-data/OPEN/SaturationMethodType.1.0.0.json).
+* Link to the reference value workbook for &rarr; [SaturationMethodType.1.0.0.xlsx](../../ReferenceValues/Published/SaturationMethodType.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--SaturationMethodType:`|Code|Name|Alias|Description|AttributionPublication|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
