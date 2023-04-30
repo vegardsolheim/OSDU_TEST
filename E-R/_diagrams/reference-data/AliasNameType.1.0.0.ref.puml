@@ -194,6 +194,7 @@ InSARFrequencyBand  →  NameAlias[].AliasNameTypeID
 InSARImageMode  →  NameAlias[].AliasNameTypeID
 InSARPolarisation  →  NameAlias[].AliasNameTypeID
 InSARProcessingType  →  NameAlias[].AliasNameTypeID
+IndexPropertyPathConfiguration  →  NameAlias[].AliasNameTypeID
 IndexableElement  →  NameAlias[].AliasNameTypeID
 InterpolationMethod  →  NameAlias[].AliasNameTypeID
 IsolatedIntervalType  →  NameAlias[].AliasNameTypeID
