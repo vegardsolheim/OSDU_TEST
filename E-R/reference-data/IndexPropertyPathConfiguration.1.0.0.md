@@ -10,6 +10,7 @@ IndexPropertyPathConfiguration contains the de-normalization configuration setti
 * Schema status: PUBLISHED
 * Governance Authorities: Energistics, OSDU
 * Reference value type, governance model: OPEN
+* Reference value workbook [IndexPropertyPathConfiguration.1.0.0.xlsx](../../ReferenceValues/Authoring/IndexPropertyPathConfiguration.1.0.0.xlsx)
 * Link to &rarr; Proposal workbook [schema-IndexPropertyPathConfiguration.1.0.0.xlsx](../../Proposals/reference-data/schema-IndexPropertyPathConfiguration.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema IndexPropertyPathConfiguration.1.0.0.json](../../Authoring/reference-data/IndexPropertyPathConfiguration.1.0.0.json)
 * Link to &rarr; [Generated Schema IndexPropertyPathConfiguration.1.0.0.json](../../Generated/reference-data/IndexPropertyPathConfiguration.1.0.0.json)
@@ -145,9 +146,10 @@ IndexPropertyPathConfiguration contains the de-normalization configuration setti
 # Reference Values for IndexPropertyPathConfiguration.1.0.0
 
 * Status: Authoring
-* Governance: LOCAL
+* Governance: OPEN
 * The table below shows all 1 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [IndexPropertyPathConfiguration](../../ReferenceValues/Manifests/reference-data/LOCAL/IndexPropertyPathConfiguration.1.0.0.json).
+* Link to the full reference value manifest for &rarr; [IndexPropertyPathConfiguration](../../ReferenceValues/Manifests/reference-data/OPEN/IndexPropertyPathConfiguration.1.0.0.json).
+* Link to the reference value workbook for &rarr; [IndexPropertyPathConfiguration.1.0.0.xlsx](../../ReferenceValues/Authoring/IndexPropertyPathConfiguration.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--IndexPropertyPathConfiguration:`|Code|Name|Alias|Description|AttributionAuthority|Configurations|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
