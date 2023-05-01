@@ -194,6 +194,7 @@ InSARFrequencyBand  →  NameAlias[].DefinitionOrganisationID
 InSARImageMode  →  NameAlias[].DefinitionOrganisationID
 InSARPolarisation  →  NameAlias[].DefinitionOrganisationID
 InSARProcessingType  →  NameAlias[].DefinitionOrganisationID
+IndexPropertyPathConfiguration  →  NameAlias[].DefinitionOrganisationID
 IndexableElement  →  NameAlias[].DefinitionOrganisationID
 InterpolationMethod  →  NameAlias[].DefinitionOrganisationID
 IsolatedIntervalType  →  NameAlias[].DefinitionOrganisationID
@@ -322,6 +323,9 @@ SeismicWaveType  →  NameAlias[].DefinitionOrganisationID
 SequenceStratigraphicSchemaType  →  NameAlias[].DefinitionOrganisationID
 SequenceStratigraphySurfaceType  →  NameAlias[].DefinitionOrganisationID
 SidewallCoreType  →  NameAlias[].DefinitionOrganisationID
+SoilGasAnalysisType  →  NameAlias[].DefinitionOrganisationID
+SoilGasApplication  →  NameAlias[].DefinitionOrganisationID
+SoilGasSamplingMethod  →  NameAlias[].DefinitionOrganisationID
 SpatialGeometryType  →  NameAlias[].DefinitionOrganisationID
 SpatialParameterType  →  NameAlias[].DefinitionOrganisationID
 StandardsOrganisation  →  NameAlias[].DefinitionOrganisationID

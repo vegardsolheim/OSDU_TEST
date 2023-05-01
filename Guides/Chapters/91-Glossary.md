@@ -1027,6 +1027,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **In SAR Processing Type**<br>
   (OSDU entity type **InSARProcessingType** in group-type reference-data) Description: _Describes what main process or workflow manipulated the data before arriving at its current state or that it is as acquired_<br>
     &rarr; _OSDU types/schemas:_ [reference-data--InSARProcessingType](../../E-R/reference-data/InSARProcessingType.1.0.0.md)
+<a name="Index-Property-Path-Configuration"></a>
+* **Index Property Path Configuration**<br>
+  (OSDU entity type **IndexPropertyPathConfiguration** in group-type reference-data) Description: _IndexPropertyPathConfiguration contains the de-normalization configuration settings for the Search index. The record id contains the kind so that there is a unique relationship between the kind and the kind's index extensions._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--IndexPropertyPathConfiguration](../../E-R/reference-data/IndexPropertyPathConfiguration.1.0.0.md)
 <a name="Indexable-Element"></a>
 * **Indexable Element**<br>
   (OSDU entity type **IndexableElement** in group-type reference-data) Description: _IndexableElement follows the RESQML pattern. IndexableElement is used to 1) contain geometry within a representation, 2) attach properties to a representation, 3) identify portions of a representation when expressing a representation identity, and 4) construct a sub-representation from an existing representation. Several specialized indexable elements, e.g., hinge node faces, have been included to add higher order geometry to a grid representation, and are not available for other purposes._<br>
@@ -2116,6 +2120,22 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="SMDS"></a>
 * **SMDS**<br>
   A term no longer in use. Subsurface Master Data Store (or Services). A historical name for the OSDU data platform capabilities related to master data and reference data resource types.
+<a name="Soil-Gas-Analysis-Type"></a>
+* **Soil Gas Analysis Type**<br>
+  (OSDU entity type **SoilGasAnalysisType** in group-type reference-data) Description: _Analytical method used by laboratory to complete soil gas analysis testing_<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--SoilGasAnalysisType](../../E-R/reference-data/SoilGasAnalysisType.1.0.0.md)
+<a name="Soil-Gas-Application"></a>
+* **Soil Gas Application**<br>
+  (OSDU entity type **SoilGasApplication** in group-type reference-data) Description: _The soil gas application or situational setting that the data is being used for or acquired within. Examples include carbon capture & storage, depleted oil or gas field, water reservoir, producing oil or gas, fracking, etc_<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--SoilGasApplication](../../E-R/reference-data/SoilGasApplication.1.0.0.md)
+<a name="Soil-Gas-Monitoring"></a>
+* **Soil Gas Monitoring**<br>
+  (OSDU entity type **SoilGasMonitoring** in group-type work-product-component) Description: _Soil Gas Monitoring is a type of environmental monitoring. Environment monitoring consists of tools, techniques and processes designed to observe an environment and characterise its quality for the purpose of accurately quantifying the impact an activity has on an environment. Other environmental monitoring types or techniques include air, water, contamination and erosion monitoring. And data is typically comprised of baseline and subsequent temporal data sets._<br>
+    &rarr; _OSDU types/schemas:_ [work-product-component--SoilGasMonitoring](../../E-R/work-product-component/SoilGasMonitoring.1.0.0.md)
+<a name="Soil-Gas-Sampling-Method"></a>
+* **Soil Gas Sampling Method**<br>
+  (OSDU entity type **SoilGasSamplingMethod** in group-type reference-data) Description: _Methodology detailing how the soil gas sample was acquired_<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--SoilGasSamplingMethod](../../E-R/reference-data/SoilGasSamplingMethod.1.0.0.md)
 <a name="Source"></a>
 * **Source**<br>
   (PPDM) Source: something that refers a reader or consulter to the origin or provider of information. A source may be another organization, a procedure or software system, data store etc.Example: Where I got this from

@@ -1421,30 +1421,35 @@ has been performed by one rig and the rig object can be found below.
 ```json
 {
   "data": {
-    "ExistenceKind": "namespace:reference-data--ExistenceKind:planned:",
-    "TypeRig": "namespace:reference-data--RigType:land:",
-    "ExtensionProperties": {
-      "YearEntService": 0.0,
-      "Name": "DEF-Lower-Capacity",
-      "IsOffshore": false,
-      "NumDerricks": 0.0,
-      "TypeDerrick": "namespace:reference-data--TypeDerrick:triple:",
-      "HTDerrick": 7.62,
-      "RatingHkld": 1556877.5653411748,
-      "WTBlock": 244652.1888393275,
-      "NumBlockLines": 0.0,
-      "TypeDrawWorks": "namespace:reference-data--TypeDrawWorks:mechanical:",
-      "RotSystem": "namespace:reference-data--RotSystem:coiledtubing:",
-      "RatingTqRotSys": 61011.807674913,
-      "NumBunks": 0.0,
-      "BunksPerRoom": 0.0,
-      "NumCranes": 0.0,
-      "NumAnch": 0.0,
-      "NumGuideTens": 0.0,
-      "NumRiserTens": 0.0,
-      "NumThrusters": 0.0,
-      "Azimuthing": false
-    }
+    "FacilityTypeID": "osdu:reference-data--FacilityType:Rig:",
+    "FacilityName": "DEF-Lower-Capacity",
+    "ExistenceKind": "osdu:reference-data--ExistenceKind:planned:",
+    "TypeRig": "osdu:reference-data--RigType:land:",
+    "ClassRig": "mobile",
+    "ExtensionProperties": {}
+  }
+}
+```
+</details>
+
+<details>
+
+<summary markdown="span">RigUtilization Example Record</summary>
+
+<OsduImportJSON>[RigUtilization Example Record, Full](./master-data/RigUtilization.json#only.data)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "ExistenceKind": "osdu:reference-data--ExistenceKind:planned:",
+    "HoleSectionId": "osdu:master-data--HoleSection:da97410e-b8fb-447e-848b-dbe88ca442b3:1641329043509",
+    "RigID": "osdu:master-data--Rig:3eb7eadb-439e-f0ed-918f-b8fbf091c75e:1641329035021",
+    "StartHoleDepth": 1066.8,
+    "StartDateActivity": "2021-02-15T09:13:15.55Z",
+    "EndDateActivity": "2021-02-19T10:15:15.55Z",
+    "EndHoleDepth": 3304.374898,
+    "TopDriveTorqueRating": 61011.807674913,
+    "RequiredHoistingCapacity": 1556877.5653411748
   }
 }
 ```

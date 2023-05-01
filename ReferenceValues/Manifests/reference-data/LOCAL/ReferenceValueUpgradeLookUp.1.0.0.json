@@ -1918,6 +1918,12 @@
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
             }
           ],
+          "osdu:wks:work-product-component--SoilGasMonitoring:1.0.0": [
+            {
+              "Path": "data.GeoContexts[].GeoTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+            }
+          ],
           "osdu:wks:work-product-component--StratigraphicColumn:1.0.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
@@ -2195,8 +2201,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA 1541d81b.",
-        "CommitDate": "2023-04-03T06:36:38+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA d972b6b3.",
+        "CommitDate": "2023-04-28T06:45:37+00:00"
       }
     },
     {
