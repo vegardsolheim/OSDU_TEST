@@ -125,6 +125,7 @@ SeismicFieldTraceData  →  GeoContexts[].GeoPoliticalEntityID
 SeismicHorizon  →  GeoContexts[].GeoPoliticalEntityID
 SeismicLineGeometry  →  GeoContexts[].GeoPoliticalEntityID
 SeismicTraceData  →  GeoContexts[].GeoPoliticalEntityID
+SoilGasMonitoring  →  GeoContexts[].GeoPoliticalEntityID
 StratigraphicColumn  →  GeoContexts[].GeoPoliticalEntityID
 StratigraphicColumnRankInterpretation  →  GeoContexts[].GeoPoliticalEntityID
 StratigraphicUnitInterpretation  →  GeoContexts[].GeoPoliticalEntityID

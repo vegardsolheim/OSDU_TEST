@@ -522,10 +522,10 @@
     "LastCommitDate": "2021-03-16T11:23:02+01:00"
   },
   {
-    "kind": "reference-data--GrainDensityMeasurementType:1.0.0",
-    "Key": "GrainDensityMeasurementType.1.0.0",
-    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/GrainDensityMeasurementType.1.0.0.json",
-    "LastCommitDate": "2022-05-19T15:16:22+02:00"
+    "kind": "reference-data--GrainDensityMeasurementType:1.0.1",
+    "Key": "GrainDensityMeasurementType.1.0.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/GrainDensityMeasurementType.1.0.1.json",
+    "LastCommitDate": "2023-04-22T08:51:00+00:00"
   },
   {
     "kind": "reference-data--GrainSizeAnalysisMethod:1.0.0",
@@ -894,10 +894,10 @@
     "LastCommitDate": "2022-08-04T09:24:50+02:00"
   },
   {
-    "kind": "reference-data--PerforationGunPhasingType:1.0.0",
-    "Key": "PerforationGunPhasingType.1.0.0",
-    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/PerforationGunPhasingType.1.0.0.json",
-    "LastCommitDate": "2022-08-04T09:24:50+02:00"
+    "kind": "reference-data--PerforationGunPhasingType:1.0.1",
+    "Key": "PerforationGunPhasingType.1.0.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/PerforationGunPhasingType.1.0.1.json",
+    "LastCommitDate": "2023-04-23T15:50:09+00:00"
   },
   {
     "kind": "reference-data--PerforationIntervalReason:1.0.0",
@@ -1191,13 +1191,13 @@
     "kind": "reference-data--SchemaUpgradeSpecification:1.0.0",
     "Key": "SchemaUpgradeSpecification.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/SchemaUpgradeSpecification.1.0.0.json",
-    "LastCommitDate": "2023-04-03T06:36:38+00:00"
+    "LastCommitDate": "2023-04-23T15:50:09+00:00"
   },
   {
     "kind": "reference-data--SchemaUpgradeChain:1.0.0",
     "Key": "SchemaUpgradeChain.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/SchemaUpgradeChain.1.0.0.json",
-    "LastCommitDate": "2023-04-05T09:27:06+00:00"
+    "LastCommitDate": "2023-04-23T15:50:09+00:00"
   },
   {
     "kind": "reference-data--SectionType:1.0.0",
@@ -1348,6 +1348,24 @@
     "Key": "SidewallCoreType.1.0.1",
     "FileName": "ReferenceValues/Manifests/reference-data/FIXED/SidewallCoreType.1.0.1.json",
     "LastCommitDate": "2023-02-03T13:18:21+00:00"
+  },
+  {
+    "kind": "reference-data--SoilGasAnalysisType:1.0.0",
+    "Key": "SoilGasAnalysisType.1.0.0",
+    "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/SoilGasAnalysisType.1.0.0.json",
+    "LastCommitDate": "2023-04-28T06:45:37+00:00"
+  },
+  {
+    "kind": "reference-data--SoilGasApplication:1.0.0",
+    "Key": "SoilGasApplication.1.0.0",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/SoilGasApplication.1.0.0.json",
+    "LastCommitDate": "2023-04-27T06:48:44+00:00"
+  },
+  {
+    "kind": "reference-data--SoilGasSamplingMethod:1.0.0",
+    "Key": "SoilGasSamplingMethod.1.0.0",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/SoilGasSamplingMethod.1.0.0.json",
+    "LastCommitDate": "2023-04-28T06:45:37+00:00"
   },
   {
     "kind": "reference-data--SpatialGeometryType:1.0.0",
@@ -1632,10 +1650,10 @@
     "LastCommitDate": "2023-02-13T15:50:51+00:00"
   },
   {
-    "kind": "reference-data--WellboreReason:1.0.0",
-    "Key": "WellboreReason.1.0.0",
-    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/WellboreReason.1.0.0.json",
-    "LastCommitDate": "2023-01-27T15:03:19+00:00"
+    "kind": "reference-data--WellboreReason:1.0.1",
+    "Key": "WellboreReason.1.0.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/WellboreReason.1.0.1.json",
+    "LastCommitDate": "2023-04-22T08:51:00+00:00"
   },
   {
     "kind": "reference-data--WellboreTrajectoryType:1.0.0",
@@ -1671,6 +1689,6 @@
     "kind": "reference-data--ReferenceValueUpgradeLookUp:1.0.0",
     "Key": "ReferenceValueUpgradeLookUp.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/ReferenceValueUpgradeLookUp.1.0.0.json",
-    "LastCommitDate": "2023-04-03T06:36:38+00:00"
+    "LastCommitDate": "2023-04-28T06:45:37+00:00"
   }
 ]

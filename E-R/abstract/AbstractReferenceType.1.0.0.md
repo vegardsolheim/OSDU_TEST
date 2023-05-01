@@ -169,6 +169,7 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [GeoPoliticalEntityType.1.0.0](../reference-data/GeoPoliticalEntityType.1.0.0.md) | allOf | one |  |
 | Included by | [GeoReferencedImageType.1.0.0](../reference-data/GeoReferencedImageType.1.0.0.md) | allOf | one |  |
 | Included by | [GrainDensityMeasurementType.1.0.0](../reference-data/GrainDensityMeasurementType.1.0.0.md) | allOf | one |  |
+| Included by | [GrainDensityMeasurementType.1.0.1](../reference-data/GrainDensityMeasurementType.1.0.1.md) | allOf | one |  |
 | Included by | [GrainSizeAnalysisMethod.1.0.0](../reference-data/GrainSizeAnalysisMethod.1.0.0.md) | allOf | one |  |
 | Included by | [GrainSizeClassification.1.0.0](../reference-data/GrainSizeClassification.1.0.0.md) | allOf | one |  |
 | Included by | [GrainSizeClassificationScheme.1.0.0](../reference-data/GrainSizeClassificationScheme.1.0.0.md) | allOf | one |  |
@@ -177,6 +178,7 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [ImageLightingCondition.1.0.0](../reference-data/ImageLightingCondition.1.0.0.md) | allOf | one |  |
 | Included by | [ImageLightingCondition.1.0.1](../reference-data/ImageLightingCondition.1.0.1.md) | allOf | one |  |
 | Included by | [IndexableElement.1.0.0](../reference-data/IndexableElement.1.0.0.md) | allOf | one |  |
+| Included by | [IndexPropertyPathConfiguration.1.0.0](../reference-data/IndexPropertyPathConfiguration.1.0.0.md) | allOf | one |  |
 | Included by | [InSARApplication.1.0.0](../reference-data/InSARApplication.1.0.0.md) | allOf | one |  |
 | Included by | [InSARFrequencyBand.1.0.0](../reference-data/InSARFrequencyBand.1.0.0.md) | allOf | one |  |
 | Included by | [InSARImageMode.1.0.0](../reference-data/InSARImageMode.1.0.0.md) | allOf | one |  |
@@ -228,6 +230,7 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [PerforationGunFiringHeadType.1.0.0](../reference-data/PerforationGunFiringHeadType.1.0.0.md) | allOf | one |  |
 | Included by | [PerforationGunMetallurgyType.1.0.0](../reference-data/PerforationGunMetallurgyType.1.0.0.md) | allOf | one |  |
 | Included by | [PerforationGunPhasingType.1.0.0](../reference-data/PerforationGunPhasingType.1.0.0.md) | allOf | one |  |
+| Included by | [PerforationGunPhasingType.1.0.1](../reference-data/PerforationGunPhasingType.1.0.1.md) | allOf | one |  |
 | Included by | [PerforationIntervalReason.1.0.0](../reference-data/PerforationIntervalReason.1.0.0.md) | allOf | one |  |
 | Included by | [PerforationIntervalType.1.0.0](../reference-data/PerforationIntervalType.1.0.0.md) | allOf | one |  |
 | Included by | [PerforationIntervalWLSize.1.0.0](../reference-data/PerforationIntervalWLSize.1.0.0.md) | allOf | one |  |
@@ -328,6 +331,9 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [SequenceStratigraphySurfaceType.1.0.0](../reference-data/SequenceStratigraphySurfaceType.1.0.0.md) | allOf | one |  |
 | Included by | [SidewallCoreType.1.0.0](../reference-data/SidewallCoreType.1.0.0.md) | allOf | one |  |
 | Included by | [SidewallCoreType.1.0.1](../reference-data/SidewallCoreType.1.0.1.md) | allOf | one |  |
+| Included by | [SoilGasAnalysisType.1.0.0](../reference-data/SoilGasAnalysisType.1.0.0.md) | allOf | one |  |
+| Included by | [SoilGasApplication.1.0.0](../reference-data/SoilGasApplication.1.0.0.md) | allOf | one |  |
+| Included by | [SoilGasSamplingMethod.1.0.0](../reference-data/SoilGasSamplingMethod.1.0.0.md) | allOf | one |  |
 | Included by | [SpatialGeometryType.1.0.0](../reference-data/SpatialGeometryType.1.0.0.md) | allOf | one |  |
 | Included by | [SpatialParameterType.1.0.0](../reference-data/SpatialParameterType.1.0.0.md) | allOf | one |  |
 | Included by | [StandardsOrganisation.1.0.0](../reference-data/StandardsOrganisation.1.0.0.md) | allOf | one |  |
@@ -375,6 +381,7 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [WellboreOpeningStateType.1.0.0](../reference-data/WellboreOpeningStateType.1.0.0.md) | allOf | one |  |
 | Included by | [WellboreOpeningType.1.0.0](../reference-data/WellboreOpeningType.1.0.0.md) | allOf | one |  |
 | Included by | [WellboreReason.1.0.0](../reference-data/WellboreReason.1.0.0.md) | allOf | one |  |
+| Included by | [WellboreReason.1.0.1](../reference-data/WellboreReason.1.0.1.md) | allOf | one |  |
 | Included by | [WellboreTrajectoryType.1.0.0](../reference-data/WellboreTrajectoryType.1.0.0.md) | allOf | one |  |
 | Included by | [WellBusinessIntention.1.0.0](../reference-data/WellBusinessIntention.1.0.0.md) | allOf | one |  |
 | Included by | [WellBusinessIntentionOutcome.1.0.0](../reference-data/WellBusinessIntentionOutcome.1.0.0.md) | allOf | one |  |

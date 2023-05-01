@@ -923,8 +923,8 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
     &rarr; _OSDU types/schemas:_ [work-product-component--GpGridRepresentation](../../E-R/work-product-component/GpGridRepresentation.1.1.0.md)
 <a name="Grain-Density-Measurement-Type"></a>
 * **Grain Density Measurement Type**<br>
-  (OSDU entity type **GrainDensityMeasurementType** in group-type reference-data) Description: _The kind of grain density measurement, which is applied in, e.g. routine core analysis._<br>
-    &rarr; _OSDU types/schemas:_ [reference-data--GrainDensityMeasurementType](../../E-R/reference-data/GrainDensityMeasurementType.1.0.0.md)
+  (OSDU entity type **GrainDensityMeasurementType** in group-type reference-data) Description: _The type of measurement used to calculate the mass of solid material within a sample relative to the volume of the sample._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--GrainDensityMeasurementType](../../E-R/reference-data/GrainDensityMeasurementType.1.0.1.md)
 <a name="Grain-Size-Analysis-Method"></a>
 * **Grain Size Analysis Method**<br>
   (OSDU entity type **GrainSizeAnalysisMethod** in group-type reference-data) Description: _A reference-value record describing a GrainSizeAnalysis method._<br>
@@ -1024,6 +1024,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **In SAR Processing Type**<br>
   (OSDU entity type **InSARProcessingType** in group-type reference-data) Description: _Describes what main process or workflow manipulated the data before arriving at its current state or that it is as acquired_<br>
     &rarr; _OSDU types/schemas:_ [reference-data--InSARProcessingType](../../E-R/reference-data/InSARProcessingType.1.0.0.md)
+<a name="Index-Property-Path-Configuration"></a>
+* **Index Property Path Configuration**<br>
+  (OSDU entity type **IndexPropertyPathConfiguration** in group-type reference-data) Description: _IndexPropertyPathConfiguration contains the de-normalization configuration settings for the Search index. The record id contains the kind so that there is a unique relationship between the kind and the kind's index extensions._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--IndexPropertyPathConfiguration](../../E-R/reference-data/IndexPropertyPathConfiguration.1.0.0.md)
 <a name="Indexable-Element"></a>
 * **Indexable Element**<br>
   (OSDU entity type **IndexableElement** in group-type reference-data) Description: _IndexableElement follows the RESQML pattern. IndexableElement is used to 1) contain geometry within a representation, 2) attach properties to a representation, 3) identify portions of a representation when expressing a representation identity, and 4) construct a sub-representation from an existing representation. Several specialized indexable elements, e.g., hinge node faces, have been included to add higher order geometry to a grid representation, and are not available for other purposes._<br>
@@ -1418,8 +1422,8 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
     &rarr; _OSDU types/schemas:_ [reference-data--PerforationGunMetallurgyType](../../E-R/reference-data/PerforationGunMetallurgyType.1.0.0.md)
 <a name="Perforation-Gun-Phasing-Type"></a>
 * **Perforation Gun Phasing Type**<br>
-  (OSDU entity type **PerforationGunPhasingType** in group-type reference-data) Description: _The Perforating Gun Phasing (the angle between perforations), always measured in degrees of arc._<br>
-    &rarr; _OSDU types/schemas:_ [reference-data--PerforationGunPhasingType](../../E-R/reference-data/PerforationGunPhasingType.1.0.0.md)
+  (OSDU entity type **PerforationGunPhasingType** in group-type reference-data) Description: _The angle between shots of a well perforation tool._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--PerforationGunPhasingType](../../E-R/reference-data/PerforationGunPhasingType.1.0.1.md)
 <a name="Perforation-Interval"></a>
 * **Perforation Interval**<br>
   (OSDU entity type **PerforationInterval** in group-type master-data) Description: _A Perforation Interval is associated to a Perforation Job. An interval is the Top & Base depth range that a specific Perforating Gun suite was fired in unison to produce Openings. An interval should be created for each Gun suite fired. A interval should also be created for a specific Tubing Punch firing also._<br>
@@ -2109,6 +2113,22 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="SMDS"></a>
 * **SMDS**<br>
   A term no longer in use. Subsurface Master Data Store (or Services). A historical name for the OSDU data platform capabilities related to master data and reference data resource types.
+<a name="Soil-Gas-Analysis-Type"></a>
+* **Soil Gas Analysis Type**<br>
+  (OSDU entity type **SoilGasAnalysisType** in group-type reference-data) Description: _Analytical method used by laboratory to complete soil gas analysis testing_<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--SoilGasAnalysisType](../../E-R/reference-data/SoilGasAnalysisType.1.0.0.md)
+<a name="Soil-Gas-Application"></a>
+* **Soil Gas Application**<br>
+  (OSDU entity type **SoilGasApplication** in group-type reference-data) Description: _The soil gas application or situational setting that the data is being used for or acquired within. Examples include carbon capture & storage, depleted oil or gas field, water reservoir, producing oil or gas, fracking, etc_<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--SoilGasApplication](../../E-R/reference-data/SoilGasApplication.1.0.0.md)
+<a name="Soil-Gas-Monitoring"></a>
+* **Soil Gas Monitoring**<br>
+  (OSDU entity type **SoilGasMonitoring** in group-type work-product-component) Description: _Soil Gas Monitoring is a type of environmental monitoring. Environment monitoring consists of tools, techniques and processes designed to observe an environment and characterise its quality for the purpose of accurately quantifying the impact an activity has on an environment. Other environmental monitoring types or techniques include air, water, contamination and erosion monitoring. And data is typically comprised of baseline and subsequent temporal data sets._<br>
+    &rarr; _OSDU types/schemas:_ [work-product-component--SoilGasMonitoring](../../E-R/work-product-component/SoilGasMonitoring.1.0.0.md)
+<a name="Soil-Gas-Sampling-Method"></a>
+* **Soil Gas Sampling Method**<br>
+  (OSDU entity type **SoilGasSamplingMethod** in group-type reference-data) Description: _Methodology detailing how the soil gas sample was acquired_<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--SoilGasSamplingMethod](../../E-R/reference-data/SoilGasSamplingMethod.1.0.0.md)
 <a name="Source"></a>
 * **Source**<br>
   (PPDM) Source: something that refers a reader or consulter to the origin or provider of information. A source may be another organization, a procedure or software system, data store etc.Example: Where I got this from
@@ -2587,8 +2607,8 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
     &rarr; _OSDU types/schemas:_ [reference-data--WellboreOpeningType](../../E-R/reference-data/WellboreOpeningType.1.0.0.md)
 <a name="Wellbore-Reason"></a>
 * **Wellbore Reason**<br>
-  (OSDU entity type **WellboreReason** in group-type reference-data) Description: _The reason why a Wellbore has been drilled._<br>
-    &rarr; _OSDU types/schemas:_ [reference-data--WellboreReason](../../E-R/reference-data/WellboreReason.1.0.0.md)
+  (OSDU entity type **WellboreReason** in group-type reference-data) Description: _A general description of the technical or operational reason for drilling a wellbore._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--WellboreReason](../../E-R/reference-data/WellboreReason.1.0.1.md)
 <a name="Wellbore-Trajectory"></a>
 * **Wellbore Trajectory**<br>
   (OSDU entity type **WellboreTrajectory** in group-type work-product-component) Description: _Work Product Component describing an individual instance of a wellbore trajectory data object. Also called a deviation survey, wellbore trajectory is data that is used to calculate the position and spatial uncertainty of a planned or actual wellbore in 2-dimensional and 3-dimensional space._<br>

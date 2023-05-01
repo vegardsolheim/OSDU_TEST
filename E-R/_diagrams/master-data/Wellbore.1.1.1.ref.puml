@@ -140,6 +140,9 @@ WellboreID
 class "RockSampleAnalysis" <<work-product-component>> {
 WellboreID
 }
+class "SoilGasMonitoring" <<work-product-component>> {
+WellboreIDs[]
+}
 class "TubularAssembly" <<work-product-component>> {
 ParentWellboreID
 }
