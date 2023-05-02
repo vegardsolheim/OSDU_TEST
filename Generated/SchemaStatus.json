@@ -49,6 +49,7 @@
   "osdu:wks:AbstractLegalTags:1.0.0": "PUBLISHED",
   "osdu:wks:AbstractMaster:1.0.0": "PUBLISHED",
   "osdu:wks:AbstractMaster:1.1.0": "PUBLISHED",
+  "osdu:wks:AbstractMaster:1.2.0": "DEVELOPMENT",
   "osdu:wks:AbstractMetaItem:1.0.0": "PUBLISHED",
   "osdu:wks:AbstractPersistableReference:1.0.0": "PUBLISHED",
   "osdu:wks:AbstractProject:1.0.0": "PUBLISHED",

@@ -71,6 +71,7 @@ A geographic object which can be described by a set of points.
 |-----|-----|-----|-----|-----|
 | Included by | [AbstractBinGrid.1.1.0](AbstractBinGrid.1.1.0.md) | ABCDBinGridSpatialLocation | one |  |
 | Included by | [AbstractMaster.1.1.0](AbstractMaster.1.1.0.md) | SpatialLocation | one |  |
+| Included by | [AbstractMaster.1.2.0](AbstractMaster.1.2.0.md) | SpatialLocation | one |  |
 | Included by | [AbstractWorkProductComponent.1.1.0](AbstractWorkProductComponent.1.1.0.md) | SpatialPoint | one |  |
 | Included by | [AbstractWorkProductComponent.1.1.0](AbstractWorkProductComponent.1.1.0.md) | SpatialArea | one |  |
 | Included by | [SeismicFieldTraceData.1.0.0](../work-product-component/SeismicFieldTraceData.1.0.0.md) | LiveTraceOutline | one |  |

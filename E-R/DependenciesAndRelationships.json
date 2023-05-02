@@ -1465,7 +1465,7 @@
       }
     ],
     "superseded_by": "abstract--AbstractMaster.1.1.0",
-    "superseded_by_latest": "abstract--AbstractMaster.1.1.0"
+    "superseded_by_latest": "abstract--AbstractMaster.1.2.0"
   },
   "abstract--AbstractMaster.1.1.0": {
     "dependencies": [
@@ -1507,7 +1507,58 @@
         "type": "relation"
       }
     ],
-    "superseded_by_latest": "abstract--AbstractMaster.1.1.0"
+    "superseded_by": "abstract--AbstractMaster.1.2.0",
+    "superseded_by_latest": "abstract--AbstractMaster.1.2.0"
+  },
+  "abstract--AbstractMaster.1.2.0": {
+    "dependencies": [
+      "AbstractAliasNames.1.0.0",
+      "AbstractGeoContext.1.0.0",
+      "AbstractSpatialLocation.1.1.0",
+      "AbstractTechnicalAssurance.1.1.0"
+    ],
+    "entity_name": "AbstractMaster",
+    "group": "abstract",
+    "inherited_from": [],
+    "kind": "osdu:wks:AbstractMaster:1.2.0",
+    "relations": [
+      {
+        "cardinality": "*",
+        "name": "NameAliases[]",
+        "targetEntity": "AbstractAliasNames.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "GeoContexts[]",
+        "targetEntity": "AbstractGeoContext.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "SpatialLocation",
+        "targetEntity": "AbstractSpatialLocation.1.1.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "TechnicalAssuranceTypeID",
+        "targetEntity": "TechnicalAssuranceType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "TechnicalAssurances[]",
+        "targetEntity": "AbstractTechnicalAssurance.1.1.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ],
+    "superseded_by_latest": "abstract--AbstractMaster.1.2.0"
   },
   "abstract--AbstractMetaItem.1.0.0": {
     "dependencies": [],

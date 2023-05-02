@@ -80,6 +80,7 @@ Describes a record's overall suitability for general business consumption based 
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
+| Included by | [AbstractMaster.1.2.0](AbstractMaster.1.2.0.md) | TechnicalAssurances[] | many (as array) |  |
 | Included by | [AbstractWPCGroupType.1.1.0](AbstractWPCGroupType.1.1.0.md) | TechnicalAssurances[] | many (as array) |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

@@ -65,6 +65,14 @@
     "NameAliases[]": "nested",
     "GeoContexts[]": "nested"
   },
+  "osdu:wks:AbstractMaster:1.2.0": {
+    "NameAliases[]": "nested",
+    "GeoContexts[]": "nested",
+    "TechnicalAssurances[]": "nested",
+    "TechnicalAssurances[].Reviewers[]": "object",
+    "TechnicalAssurances[].AcceptableUsage[]": "flattened",
+    "TechnicalAssurances[].UnacceptableUsage[]": "flattened"
+  },
   "osdu:wks:AbstractPersistableReference:1.0.0": {
     "compoundCT.cts[]": "object",
     "horzEarlyBoundCRS.compoundCT.cts[]": "object",

@@ -53,6 +53,12 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:AbstractMaster:1.0.0](abstract/AbstractMaster.1.0.0.md)|GeoContexts[]|nested|-|
 |&rarr; [osdu:wks:AbstractMaster:1.1.0](abstract/AbstractMaster.1.1.0.md)|NameAliases[]|nested|-|
 |&rarr; [osdu:wks:AbstractMaster:1.1.0](abstract/AbstractMaster.1.1.0.md)|GeoContexts[]|nested|-|
+|&rarr; [osdu:wks:AbstractMaster:1.2.0](abstract/AbstractMaster.1.2.0.md)|NameAliases[]|nested|-|
+|&rarr; [osdu:wks:AbstractMaster:1.2.0](abstract/AbstractMaster.1.2.0.md)|GeoContexts[]|nested|-|
+|&rarr; [osdu:wks:AbstractMaster:1.2.0](abstract/AbstractMaster.1.2.0.md)|TechnicalAssurances[]|nested|-|
+|&rarr; [osdu:wks:AbstractMaster:1.2.0](abstract/AbstractMaster.1.2.0.md)|TechnicalAssurances[].Reviewers[]|object (default)|-|
+|&rarr; [osdu:wks:AbstractMaster:1.2.0](abstract/AbstractMaster.1.2.0.md)|TechnicalAssurances[].AcceptableUsage[]|flattened|-|
+|&rarr; [osdu:wks:AbstractMaster:1.2.0](abstract/AbstractMaster.1.2.0.md)|TechnicalAssurances[].UnacceptableUsage[]|flattened|-|
 |&rarr; [osdu:wks:AbstractPersistableReference:1.0.0](abstract/AbstractPersistableReference.1.0.0.md)|compoundCT.cts[]|object (default)|-|
 |&rarr; [osdu:wks:AbstractPersistableReference:1.0.0](abstract/AbstractPersistableReference.1.0.0.md)|horzEarlyBoundCRS.compoundCT.cts[]|object (default)|-|
 |&rarr; [osdu:wks:AbstractPersistableReference:1.0.0](abstract/AbstractPersistableReference.1.0.0.md)|vertEarlyBoundCRS.compoundCT.cts[]|object (default)|-|
