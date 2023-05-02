@@ -1391,6 +1391,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Parameter Type**<br>
   (OSDU entity type **ParameterType** in group-type reference-data) Description: _Used to describe the type of parameters._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--ParameterType](../../E-R/reference-data/ParameterType.1.0.0.md)
+<a name="Parent-Matching-Rule-Sets"></a>
+* **Parent Matching Rule Sets**<br>
+  (OSDU entity type **ParentMatchingRuleSets** in group-type reference-data) Description: _Given a namespace, source and target schema kinds, provide matching rule sets to configure external to target object matching._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--ParentMatchingRuleSets](../../E-R/reference-data/ParentMatchingRuleSets.1.0.0.md)
 <a name="Parish"></a>
 * **Parish**<br>
   (GeoPoliticalEntityType) Area governed by a Parish-like related system. Parish is represented as GeoPoliticalEntityType in OSDU.<br>

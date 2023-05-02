@@ -1275,6 +1275,10 @@ Detailed report of changes _after_ [2023-03-17](./_ChangeReports/ChangeReport-20
         1. [`osdu:wks:reference-data--IndexPropertyPathConfiguration.1.0.0`](./reference-data/IndexPropertyPathConfiguration.1.0.0.md)
            and [worked examples](../Examples/WorkedExamples/IndexExtensions/README.md). No content is currently shipped.
            Content, i.e. de-normalizations, will be defined by the consumer community.
+    4. **External Data Sources**<br>
+       Support for master data instance mapping by defining matching rules. This is facilitated by the new, LOCAL
+       reference value
+       list [`osdu:wks:reference-data--ParentMatchingRuleSets:1.0.0`](./reference-data/ParentMatchingRuleSets.1.0.0.md). 
 4. **New `dataset` Entities (Energistics, HDF)**<br>
     1. [`osdu:wks:dataset--File.EML:1.0.0`](./dataset/File.EML.1.0.0.md)
     2. [`osdu:wks:dataset--File.HDF5:1.0.0`](./dataset/File.HDF5.1.0.0.md)
