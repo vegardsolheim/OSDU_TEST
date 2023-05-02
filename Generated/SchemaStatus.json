@@ -296,6 +296,7 @@
   "osdu:wks:reference-data--InSARImageMode:1.0.0": "PUBLISHED",
   "osdu:wks:reference-data--InSARPolarisation:1.0.0": "PUBLISHED",
   "osdu:wks:reference-data--InSARProcessingType:1.0.0": "PUBLISHED",
+  "osdu:wks:reference-data--IndexPropertyPathConfiguration:1.0.0": "PUBLISHED",
   "osdu:wks:reference-data--IndexableElement:1.0.0": "PUBLISHED",
   "osdu:wks:reference-data--InterpolationMethod:1.0.0": "PUBLISHED",
   "osdu:wks:reference-data--IsolatedIntervalType:1.0.0": "PUBLISHED",

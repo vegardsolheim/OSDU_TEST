@@ -1266,7 +1266,12 @@ Detailed report of changes _after_ [2023-03-17](./_ChangeReports/ChangeReport-20
            version was still under 'Authoring', which allows the removal of values not endorsed by
            PPDM. [Detailed list of changes here](../Guides/MigrationGuides/M18/WellboreReason.1.0.0.md).
     2. OSDU reference value list augmentations:
-        1. [`osdu:wks:reference-data--EncodingFormatType:1.0.0`](../Guides/MigrationGuides/M18/EncodingFormatType.1.0.0.md) 
+        1. [`osdu:wks:reference-data--EncodingFormatType:1.0.0`](../Guides/MigrationGuides/M18/EncodingFormatType.1.0.0.md)
            with new values for datasets previously not explicitly supported.
-        2. [`osdu:wks:reference-data--ParameterKind:1.0.0`](../Guides/MigrationGuides/M18/ParameterKind.1.0.0.md) adding 
+        2. [`osdu:wks:reference-data--ParameterKind:1.0.0`](../Guides/MigrationGuides/M18/ParameterKind.1.0.0.md) adding
            support for Boolean parameter type.
+    3. Supporting index extension configurations
+       ([ADR #81](https://community.opengroup.org/osdu/platform/system/indexer-service/-/issues/81)):
+        1. [`osdu:wks:reference-data--IndexPropertyPathConfiguration.1.0.0`](./reference-data/IndexPropertyPathConfiguration.1.0.0.md)
+           and [worked examples](../Examples/WorkedExamples/IndexExtensions/README.md). No content is currently shipped.
+           Content, i.e. de-normalizations, will be defined by the consumer community.
