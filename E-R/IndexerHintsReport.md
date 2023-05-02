@@ -123,6 +123,7 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |----|----|----|----|
 |&rarr; [osdu:wks:dataset--File.CompressedVectorHeaders:1.0.0](dataset/File.CompressedVectorHeaders.1.0.0.md)|data.VectorHeaderMapping[]|object (default)|-|
 |&rarr; [osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.0.0](dataset/FileCollection.Bluware.OpenVDS.1.0.0.md)|data.DatasetProperties.FileSourceInfos[]|object (default)|-|
+|&rarr; [osdu:wks:dataset--FileCollection.EPC:1.0.0](dataset/FileCollection.EPC.1.0.0.md)|data.DatasetProperties.EPCExternalParts[]|nested|-|
 |&rarr; [osdu:wks:dataset--FileCollection.Esri.Shape:1.0.0](dataset/FileCollection.Esri.Shape.1.0.0.md)|data.DatasetProperties.FileSourceInfos[]|object (default)|-|
 |&rarr; [osdu:wks:dataset--FileCollection.Generic:1.0.0](dataset/FileCollection.Generic.1.0.0.md)|data.DatasetProperties.FileSourceInfos[]|object (default)|-|
 |&rarr; [osdu:wks:dataset--FileCollection.SEGD:1.0.0](dataset/FileCollection.SEGD.1.0.0.md)|data.DatasetProperties.FileSourceInfos[]|object (default)|-|

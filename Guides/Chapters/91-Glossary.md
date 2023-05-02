@@ -688,6 +688,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **File Collection Bluware Open VDS**<br>
   (OSDU entity type **FileCollection.Bluware.OpenVDS** in group-type dataset) Description: _The dataset representation for optimized seismic access using the OpenVDS (Open Volume Data Store) framework._<br>
     &rarr; _OSDU types/schemas:_ [dataset--FileCollection.Bluware.OpenVDS](../../E-R/dataset/FileCollection.Bluware.OpenVDS.1.0.0.md)
+<a name="File-Collection-EPC"></a>
+* **File Collection EPC**<br>
+  (OSDU entity type **FileCollection.EPC** in group-type dataset) Description: _Energistics Packaging Convention  (EPC) supports complex, multi-file datasets. This file collection allows to keep the EPC file with its external parts (in most cases a single HDF5 file) all together._<br>
+    &rarr; _OSDU types/schemas:_ [dataset--FileCollection.EPC](../../E-R/dataset/FileCollection.EPC.1.0.0.md)
 <a name="File-Collection-Esri-Shape"></a>
 * **File Collection Esri Shape**<br>
   (OSDU entity type **FileCollection.Esri.Shape** in group-type dataset) Description: _A dataset representing a shapefile format, i.e. a collection of files with specific extensions. A shapefile is a geospatial vector data format for geographic information system (GIS) software. It is developed and regulated by Esri as a mostly open specification for data interoperability among Esri and other GIS software products. The shapefile format can spatially describe vector features: points, lines, and polygons, representing, for example, water wells, rivers, and lakes. Each item usually has attributes that describe it, such as name or properties. The role of the files in the collection is identified by the standard file extension, e.g. '.dbf', '.shp', '.shx', etc._<br>
@@ -712,6 +716,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **File Compressed Vector Headers**<br>
   (OSDU entity type **File.CompressedVectorHeaders** in group-type dataset) Description: _A File type carrying compression and vector header mapping information._<br>
     &rarr; _OSDU types/schemas:_ [dataset--File.CompressedVectorHeaders](../../E-R/dataset/File.CompressedVectorHeaders.1.0.0.md)
+<a name="File-EML"></a>
+* **File EML**<br>
+  (OSDU entity type **File.EML** in group-type dataset) Description: _An EML file is the XML expression of an EML Entity : EnergyML Common Technical Architecture (CTA) Entity like Activity Template, Activity, Graphical Attributes (Energistics industry-specific standard)._<br>
+    &rarr; _OSDU types/schemas:_ [dataset--File.EML](../../E-R/dataset/File.EML.1.0.0.md)
 <a name="File-Generic"></a>
 * **File Generic**<br>
   (OSDU entity type **File.Generic** in group-type dataset) Description: _The Generic File template._<br>
@@ -720,6 +728,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **File Geo JSON**<br>
   (OSDU entity type **File.GeoJSON** in group-type dataset) Description: _GeoJSON is an open standard format designed for representing simple geographical features, optionally along with their non-spatial attributes. It is based on the JSON format; the schema is available via https://geojson.org/schema/FeatureCollection.json. The features include points, line strings, polygons, and multi-part collections of these types. Coordinates are exclusively expressed in EPSG::4326._<br>
     &rarr; _OSDU types/schemas:_ [dataset--File.GeoJSON](../../E-R/dataset/File.GeoJSON.1.0.0.md)
+<a name="File-HDF5"></a>
+* **File HDF5**<br>
+  (OSDU entity type **File.HDF5** in group-type dataset) Description: _The Hierarchical Data Format version 5 (HDF5), is an open source file format that supports large, complex, heterogeneous data. HDF5 uses a "file directory" like structure that allows you to organize data within the file in many different structured ways, as you might do with files on your computer. The HDF5 format also allows for embedding of metadata making it self-describing. If this File.HDF5 file is part of an EPC+HDF5 combo, this dataset should **not** be used but the FileCollection.EPC must be used instead._<br>
+    &rarr; _OSDU types/schemas:_ [dataset--File.HDF5](../../E-R/dataset/File.HDF5.1.0.0.md)
 <a name="File-Image-JPEG"></a>
 * **File Image JPEG**<br>
   (OSDU entity type **File.Image.JPEG** in group-type dataset) Description: _An image file in JPEG format, https://en.wikipedia.org/wiki/JPEG._<br>
@@ -740,6 +752,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **File OGC Geo TIFF**<br>
   (OSDU entity type **File.OGC.GeoTIFF** in group-type dataset) Description: _File.OGC.GeoTIFF represents a standard, tagged image file format defined by the Open Geospatial Consortium. The geospatial metadata are included or 'inlined' in the file. The geospatial information includes map projection, coordinate systems, ellipsoids, datums, and everything else necessary to establish the exact spatial reference for the file._<br>
     &rarr; _OSDU types/schemas:_ [dataset--File.OGC.GeoTIFF](../../E-R/dataset/File.OGC.GeoTIFF.1.0.0.md)
+<a name="File-PRODML"></a>
+* **File PRODML**<br>
+  (OSDU entity type **File.PRODML** in group-type dataset) Description: _A PRODML file is the expression of a PRODML Entity (Energistics industry-specific standard). PRODML is a set of standards for optimizing producing oil and gas wells, with a focus on data from the reservoir-wellbore boundary to the custody transfer point. PRODML files follow xml conventions._<br>
+    &rarr; _OSDU types/schemas:_ [dataset--File.PRODML](../../E-R/dataset/File.PRODML.1.0.0.md)
 <a name="File-Seismic-Histogram"></a>
 * **File Seismic Histogram**<br>
   (OSDU entity type **File.SeismicHistogram** in group-type dataset) Description: _Typically an artefact of a SeismicTraceData or SeismicFieldTraceData record containing a statistical summary and one or more histograms._<br>
