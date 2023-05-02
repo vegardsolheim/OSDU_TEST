@@ -374,7 +374,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Coordinate-Reference-System-CRS"></a>
 * **Coordinate Reference System (CRS)**
   * **Coordinate Reference System (CRS)**<br>
-    (IOGP/EPSG) Coordinate system that is related to an object by a datum.      1. Note: for 'geodetic datum' and 'vertical datum', the object will be the Earth.      2. Note: 'coordinate reference system' is normally abbreviated to CRS.      3. Note: types of CRS distinguished in ISO 19111 are: 'geodetic CRS', 'projected CRS', 'vertical CRS', and 'engineering CRS'. In the EPSG Dataset 'geodetic CRS' is sub-divided into 'geocentric CRS', 'geographic 3D CRS', and 'geographic 2D CRS'.
+    (IOGP/EPSG) Coordinate system that is related to an object by a datum.
+      1. Note: for 'geodetic datum' and 'vertical datum', the object will be the Earth.
+      2. Note: 'coordinate reference system' is normally abbreviated to CRS.
+      3. Note: types of CRS distinguished in ISO 19111 are: 'geodetic CRS', 'projected CRS', 'vertical CRS', and 'engineering CRS'. In the EPSG Dataset 'geodetic CRS' is sub-divided into 'geocentric CRS', 'geographic 3D CRS', and 'geographic 2D CRS'.
   * **Coordinate Reference System (CRS)**<br>
     (OSDU) Along the IOGP/EPSG definition of Coordinate Reference System, in OSDU represented as a reference-data schema and their values or records.<br>
       &rarr; _Schema Usage Guide:_ [4.2.3 Conventions for CoordinateReferenceSystem and CoordinateTransformation](04-FrameOfReference.md#423-conventions-for-coordinatereferencesystem-and-coordinatetransformation)   <br>&rarr; _OSDU types/schemas:_ [reference-data--CoordinateReferenceSystem](../../E-R/reference-data/CoordinateReferenceSystem.1.1.0.md)
@@ -685,6 +688,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **File Collection Bluware Open VDS**<br>
   (OSDU entity type **FileCollection.Bluware.OpenVDS** in group-type dataset) Description: _The dataset representation for optimized seismic access using the OpenVDS (Open Volume Data Store) framework._<br>
     &rarr; _OSDU types/schemas:_ [dataset--FileCollection.Bluware.OpenVDS](../../E-R/dataset/FileCollection.Bluware.OpenVDS.1.0.0.md)
+<a name="File-Collection-EPC"></a>
+* **File Collection EPC**<br>
+  (OSDU entity type **FileCollection.EPC** in group-type dataset) Description: _Energistics Packaging Convention  (EPC) supports complex, multi-file datasets. This file collection allows to keep the EPC file with its external parts (in most cases a single HDF5 file) all together._<br>
+    &rarr; _OSDU types/schemas:_ [dataset--FileCollection.EPC](../../E-R/dataset/FileCollection.EPC.1.0.0.md)
 <a name="File-Collection-Esri-Shape"></a>
 * **File Collection Esri Shape**<br>
   (OSDU entity type **FileCollection.Esri.Shape** in group-type dataset) Description: _A dataset representing a shapefile format, i.e. a collection of files with specific extensions. A shapefile is a geospatial vector data format for geographic information system (GIS) software. It is developed and regulated by Esri as a mostly open specification for data interoperability among Esri and other GIS software products. The shapefile format can spatially describe vector features: points, lines, and polygons, representing, for example, water wells, rivers, and lakes. Each item usually has attributes that describe it, such as name or properties. The role of the files in the collection is identified by the standard file extension, e.g. '.dbf', '.shp', '.shx', etc._<br>
@@ -709,6 +716,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **File Compressed Vector Headers**<br>
   (OSDU entity type **File.CompressedVectorHeaders** in group-type dataset) Description: _A File type carrying compression and vector header mapping information._<br>
     &rarr; _OSDU types/schemas:_ [dataset--File.CompressedVectorHeaders](../../E-R/dataset/File.CompressedVectorHeaders.1.0.0.md)
+<a name="File-EML"></a>
+* **File EML**<br>
+  (OSDU entity type **File.EML** in group-type dataset) Description: _An EML file is the XML expression of an EML Entity : EnergyML Common Technical Architecture (CTA) Entity like Activity Template, Activity, Graphical Attributes (Energistics industry-specific standard)._<br>
+    &rarr; _OSDU types/schemas:_ [dataset--File.EML](../../E-R/dataset/File.EML.1.0.0.md)
 <a name="File-Generic"></a>
 * **File Generic**<br>
   (OSDU entity type **File.Generic** in group-type dataset) Description: _The Generic File template._<br>
@@ -717,6 +728,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **File Geo JSON**<br>
   (OSDU entity type **File.GeoJSON** in group-type dataset) Description: _GeoJSON is an open standard format designed for representing simple geographical features, optionally along with their non-spatial attributes. It is based on the JSON format; the schema is available via https://geojson.org/schema/FeatureCollection.json. The features include points, line strings, polygons, and multi-part collections of these types. Coordinates are exclusively expressed in EPSG::4326._<br>
     &rarr; _OSDU types/schemas:_ [dataset--File.GeoJSON](../../E-R/dataset/File.GeoJSON.1.0.0.md)
+<a name="File-HDF5"></a>
+* **File HDF5**<br>
+  (OSDU entity type **File.HDF5** in group-type dataset) Description: _The Hierarchical Data Format version 5 (HDF5), is an open source file format that supports large, complex, heterogeneous data. HDF5 uses a "file directory" like structure that allows you to organize data within the file in many different structured ways, as you might do with files on your computer. The HDF5 format also allows for embedding of metadata making it self-describing. If this File.HDF5 file is part of an EPC+HDF5 combo, this dataset should **not** be used but the FileCollection.EPC must be used instead._<br>
+    &rarr; _OSDU types/schemas:_ [dataset--File.HDF5](../../E-R/dataset/File.HDF5.1.0.0.md)
 <a name="File-Image-JPEG"></a>
 * **File Image JPEG**<br>
   (OSDU entity type **File.Image.JPEG** in group-type dataset) Description: _An image file in JPEG format, https://en.wikipedia.org/wiki/JPEG._<br>
@@ -737,6 +752,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **File OGC Geo TIFF**<br>
   (OSDU entity type **File.OGC.GeoTIFF** in group-type dataset) Description: _File.OGC.GeoTIFF represents a standard, tagged image file format defined by the Open Geospatial Consortium. The geospatial metadata are included or 'inlined' in the file. The geospatial information includes map projection, coordinate systems, ellipsoids, datums, and everything else necessary to establish the exact spatial reference for the file._<br>
     &rarr; _OSDU types/schemas:_ [dataset--File.OGC.GeoTIFF](../../E-R/dataset/File.OGC.GeoTIFF.1.0.0.md)
+<a name="File-PRODML"></a>
+* **File PRODML**<br>
+  (OSDU entity type **File.PRODML** in group-type dataset) Description: _A PRODML file is the expression of a PRODML Entity (Energistics industry-specific standard). PRODML is a set of standards for optimizing producing oil and gas wells, with a focus on data from the reservoir-wellbore boundary to the custody transfer point. PRODML files follow xml conventions._<br>
+    &rarr; _OSDU types/schemas:_ [dataset--File.PRODML](../../E-R/dataset/File.PRODML.1.0.0.md)
 <a name="File-Seismic-Histogram"></a>
 * **File Seismic Histogram**<br>
   (OSDU entity type **File.SeismicHistogram** in group-type dataset) Description: _Typically an artefact of a SeismicTraceData or SeismicFieldTraceData record containing a statistical summary and one or more histograms._<br>
@@ -1372,6 +1391,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Parameter Type**<br>
   (OSDU entity type **ParameterType** in group-type reference-data) Description: _Used to describe the type of parameters._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--ParameterType](../../E-R/reference-data/ParameterType.1.0.0.md)
+<a name="Parent-Matching-Rule-Sets"></a>
+* **Parent Matching Rule Sets**<br>
+  (OSDU entity type **ParentMatchingRuleSets** in group-type reference-data) Description: _Given a namespace, source and target schema kinds, provide matching rule sets to configure external to target object matching._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--ParentMatchingRuleSets](../../E-R/reference-data/ParentMatchingRuleSets.1.0.0.md)
 <a name="Parish"></a>
 * **Parish**<br>
   (GeoPoliticalEntityType) Area governed by a Parish-like related system. Parish is represented as GeoPoliticalEntityType in OSDU.<br>
@@ -2318,7 +2341,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Tubular-Assembly"></a>
 * **Tubular Assembly**<br>
   (OSDU entity type **TubularAssembly** in group-type work-product-component) Description: _Well Tubular data contains information on the tubular assemblies and their components for the well, wellbore, or wellbore completion (as appropriate). The tubulars can be tubing, casing or liners or other related equipment which is installed into the well. Tubulars can also be equipment which is lowered into the well in the context of drilling, which is then pulled back out._<br>
-    &rarr; _OSDU types/schemas:_ [work-product-component--TubularAssembly](../../E-R/work-product-component/TubularAssembly.1.2.0.md)
+    &rarr; _OSDU types/schemas:_ [work-product-component--TubularAssembly](../../E-R/work-product-component/TubularAssembly.1.1.0.md)
 <a name="Tubular-Assembly-Status-Type"></a>
 * **Tubular Assembly Status Type**<br>
   (OSDU entity type **TubularAssemblyStatusType** in group-type reference-data) Description: _Used to describe the status of the Tubular Assembly, such as Pulled, Installed,....._<br>
@@ -2347,22 +2370,6 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Tubular Component Type**<br>
   (OSDU entity type **TubularComponentType** in group-type reference-data) Description: _Specifies the types of components that can be used in a tubular string. These are used to specify the type of component and multiple components are used to define a tubular string (Tubular)._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--TubularComponentType](../../E-R/reference-data/TubularComponentType.1.0.0.md)
-<a name="Tubular-Ext-Comp-Attach-Mechanism"></a>
-* **Tubular Ext Comp Attach Mechanism**<br>
-  (OSDU entity type **TubularExtCompAttachMechanism** in group-type reference-data) Description: _List of methods used to attach external components to a tubular assembly._<br>
-    &rarr; _OSDU types/schemas:_ [reference-data--TubularExtCompAttachMechanism](../../E-R/reference-data/TubularExtCompAttachMechanism.1.0.0.md)
-<a name="Tubular-Ext-Comp-Attach-Pattern"></a>
-* **Tubular Ext Comp Attach Pattern**<br>
-  (OSDU entity type **TubularExtCompAttachPattern** in group-type reference-data) Description: _List of external component placement patterns which describe frequency of the equipment being installed onto the tubular assembly._<br>
-    &rarr; _OSDU types/schemas:_ [reference-data--TubularExtCompAttachPattern](../../E-R/reference-data/TubularExtCompAttachPattern.1.0.0.md)
-<a name="Tubular-Ext-Comp-Type"></a>
-* **Tubular Ext Comp Type**<br>
-  (OSDU entity type **TubularExtCompType** in group-type reference-data) Description: _List of tubular assembly external component (equipment) types for drilling, casing/liner and completion assemblies._<br>
-    &rarr; _OSDU types/schemas:_ [reference-data--TubularExtCompType](../../E-R/reference-data/TubularExtCompType.1.0.0.md)
-<a name="Tubular-External-Component"></a>
-* **Tubular External Component**<br>
-  (OSDU entity type **TubularExternalComponent** in group-type work-product-component) Description: _An External Component aka Jewellery is any equipment attached to the outside of a tubular assembly. Examples include Casing Centralizers or Scratchers, Friction Reduction Devices for a Drillstring, Clamps for Umbilical Lines._<br>
-    &rarr; _OSDU types/schemas:_ [work-product-component--TubularExternalComponent](../../E-R/work-product-component/TubularExternalComponent.1.0.0.md)
 <a name="Tubular-Material-Type"></a>
 * **Tubular Material Type**<br>
   (OSDU entity type **TubularMaterialType** in group-type reference-data) Description: _The general or specific description of the material used to make tubular goods (casing, pipe, etc.)_<br>
