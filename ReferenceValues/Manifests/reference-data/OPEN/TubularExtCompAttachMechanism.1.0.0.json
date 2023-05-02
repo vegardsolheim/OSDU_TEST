@@ -27,11 +27,11 @@
             "AliasName": "BOLTED"
           }
         ],
-        "Description": "Jewellery attached by bolts.",
+        "Description": "External component attached by bolts.",
         "Code": "Bolted",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/TubularExtCompAttachMechanism.1.0.0.xlsx; commit SHA 91c01f4a.",
-        "CommitDate": "2023-04-28T09:12:41+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularExtCompAttachMechanism.1.0.0.xlsx; commit SHA ac1fae7d.",
+        "CommitDate": "2023-05-02T16:40:52+00:00"
       }
     },
     {
@@ -60,11 +60,11 @@
             "AliasName": "CLAMPED"
           }
         ],
-        "Description": "Jewellery attached by clamps.",
+        "Description": "External component attached by clamps.",
         "Code": "Clamped",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/TubularExtCompAttachMechanism.1.0.0.xlsx; commit SHA 91c01f4a.",
-        "CommitDate": "2023-04-28T09:12:41+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularExtCompAttachMechanism.1.0.0.xlsx; commit SHA ac1fae7d.",
+        "CommitDate": "2023-05-02T16:40:52+00:00"
       }
     },
     {
@@ -96,8 +96,8 @@
         "Description": "Other attach mechanism.",
         "Code": "Other",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/TubularExtCompAttachMechanism.1.0.0.xlsx; commit SHA 91c01f4a.",
-        "CommitDate": "2023-04-28T09:12:41+00:00"
+        "Source": "Workbook Published/TubularExtCompAttachMechanism.1.0.0.xlsx; commit SHA ac1fae7d.",
+        "CommitDate": "2023-05-02T16:40:52+00:00"
       }
     },
     {
@@ -126,11 +126,11 @@
             "AliasName": "SETSCREW"
           }
         ],
-        "Description": "Jewellery set by Set Screw.",
+        "Description": "External component set by Set Screw.",
         "Code": "SetScrew",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/TubularExtCompAttachMechanism.1.0.0.xlsx; commit SHA 91c01f4a.",
-        "CommitDate": "2023-04-28T09:12:41+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularExtCompAttachMechanism.1.0.0.xlsx; commit SHA ac1fae7d.",
+        "CommitDate": "2023-05-02T16:40:52+00:00"
       }
     },
     {
@@ -159,11 +159,11 @@
             "AliasName": "SLIPON"
           }
         ],
-        "Description": "Jewellery is slip-on.",
+        "Description": "External component is slip-on.",
         "Code": "Slip-on",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/TubularExtCompAttachMechanism.1.0.0.xlsx; commit SHA 91c01f4a.",
-        "CommitDate": "2023-04-28T09:12:41+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularExtCompAttachMechanism.1.0.0.xlsx; commit SHA ac1fae7d.",
+        "CommitDate": "2023-05-02T16:40:52+00:00"
       }
     },
     {
@@ -192,11 +192,11 @@
             "AliasName": "THREADED"
           }
         ],
-        "Description": "Jewellery is threaded on.",
+        "Description": "External component is threaded on.",
         "Code": "Threaded",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/TubularExtCompAttachMechanism.1.0.0.xlsx; commit SHA 91c01f4a.",
-        "CommitDate": "2023-04-28T09:12:41+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularExtCompAttachMechanism.1.0.0.xlsx; commit SHA ac1fae7d.",
+        "CommitDate": "2023-05-02T16:40:52+00:00"
       }
     },
     {
@@ -225,11 +225,11 @@
             "AliasName": "WELDED"
           }
         ],
-        "Description": "Jewellery is welded on.",
+        "Description": "External component is welded on.",
         "Code": "Welded",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/TubularExtCompAttachMechanism.1.0.0.xlsx; commit SHA 91c01f4a.",
-        "CommitDate": "2023-04-28T09:12:41+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularExtCompAttachMechanism.1.0.0.xlsx; commit SHA ac1fae7d.",
+        "CommitDate": "2023-05-02T16:40:52+00:00"
       }
     }
   ]

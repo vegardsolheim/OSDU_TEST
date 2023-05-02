@@ -1473,19 +1473,19 @@
     "kind": "reference-data--TubularExtCompAttachMechanism:1.0.0",
     "Key": "TubularExtCompAttachMechanism.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/TubularExtCompAttachMechanism.1.0.0.json",
-    "LastCommitDate": "2023-04-28T09:12:41+00:00"
+    "LastCommitDate": "2023-05-02T16:40:52+00:00"
   },
   {
     "kind": "reference-data--TubularExtCompAttachPattern:1.0.0",
     "Key": "TubularExtCompAttachPattern.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/TubularExtCompAttachPattern.1.0.0.json",
-    "LastCommitDate": "2023-04-28T09:12:41+00:00"
+    "LastCommitDate": "2023-05-02T16:40:52+00:00"
   },
   {
     "kind": "reference-data--TubularExtCompType:1.0.0",
     "Key": "TubularExtCompType.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/TubularExtCompType.1.0.0.json",
-    "LastCommitDate": "2023-04-28T09:46:07+00:00"
+    "LastCommitDate": "2023-05-02T16:40:52+00:00"
   },
   {
     "kind": "reference-data--TubularMaterialType:1.0.0",
