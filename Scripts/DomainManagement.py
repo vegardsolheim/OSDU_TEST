@@ -151,11 +151,14 @@ class EntityDomainAssignments(object):
     __CM = 'Comments'
     __P = 'P'
     __C = 'C'
+    __CU = 'Cu'
     __CONSUMED = 'Consumed'
+    __CONSUMED_UNI = 'ConsumedUniversally'
     __SEP = '; '
     __DUPLICATION = ' duplication: '
 
-    def __init__(self, path: str):
+    def __init__(self):
+        path = os.path.join(Constants.SCHEMA_ROOT, '_doc', '_Domain', 'Domains-and-datatypes-Registry.csv')
         self.__path = path
         self.ok = os.path.isfile(self.__path)
         self.__assignments = {}
@@ -169,7 +172,7 @@ class EntityDomainAssignments(object):
                         self.__set_header(row)
                     else:
                         self.__set_entity_row(row)
-        p = self.__path + '.csv'
+        p = f'{self.__path}.csv'
         self.__augment_entity_list()
         self.save(p)
 
@@ -204,6 +207,10 @@ class EntityDomainAssignments(object):
             consumed = record.get(self.__CONSUMED, [])
             consumed.append(domain)
             record[self.__CONSUMED] = consumed
+        elif cell == self.__CU:
+            consumed = record.get(self.__CONSUMED_UNI, [])
+            consumed.append(domain)
+            record[self.__CONSUMED_UNI] = consumed
 
     def save(self, path):
         with open(path, 'w', newline='') as csv_file:
@@ -231,6 +238,11 @@ class EntityDomainAssignments(object):
                     if d in self.__header.values():
                         i = self.__columns[d]
                         row[i] = self.__C
+            elif k == self.__CONSUMED_UNI:
+                for d in v:
+                    if d in self.__header.values():
+                        i = self.__columns[d]
+                        row[i] = self.__CU
         if self.__CM in record:
             self.__reset_duplicates(record, row)
         else:
@@ -260,5 +272,5 @@ class EntityDomainAssignments(object):
 
 
 if __name__ == '__main__':
-    eda = EntityDomainAssignments('C:\\Users\\gehrmann\\git_repos\\PyCharm\\ddf2f\\Design Documents\\WIP\\DomainDefinitions\\Domains-and-datatypes-Registry.csv')
+    eda = EntityDomainAssignments()
     DomainDescriptions().report()
