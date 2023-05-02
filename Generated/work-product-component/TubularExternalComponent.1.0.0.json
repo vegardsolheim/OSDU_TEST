@@ -263,6 +263,16 @@
               "x-osdu-attribution-authority": "OSDU",
               "x-osdu-attribution-publication": "The OSDU Data Platform",
               "x-osdu-attribution-revision": "Evergreen"
+            },
+            "OuterDiameter": {
+              "type": "number",
+              "title": "Outer Diameter",
+              "description": "The outer diameter of the external component.",
+              "example": "9.625 in",
+              "x-osdu-frame-of-reference": "UOM:length",
+              "x-osdu-attribution-authority": "OSDU",
+              "x-osdu-attribution-publication": "The OSDU Data Platform",
+              "x-osdu-attribution-revision": "Evergreen"
             }
           },
           "required": [

@@ -192,6 +192,7 @@ An External Component aka Jewellery is any equipment attached to the outside of 
 |data.Weight| |number|optional|External Component weight per item|External Component weight per item|(No pattern)|(No format)|UOM:mass|(No indexing hint)|(Not derived)|(No natural key)|5 lbm|
 |data.Length| |number|optional|External component length|External component length of each item|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|2 ft|
 |data.Remark| |string|optional|Remarks|Any additional comments/remarks|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|Attached at connection|
+|data.OuterDiameter| |number|optional|Outer Diameter|The outer diameter of the external component.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|9.625 in|
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

@@ -517,9 +517,9 @@
 |&rarr; [`osdu:wks:reference-data--TubularComponentGrade:1.0.0`](../reference-data/TubularComponentGrade.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--TubularComponentPinBoxType:1.0.0`](../reference-data/TubularComponentPinBoxType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--TubularComponentType:1.0.0`](../reference-data/TubularComponentType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
-|&rarr; [`osdu:wks:reference-data--TubularExtCompAttachMechanism:1.0.0`](../reference-data/TubularExtCompAttachMechanism.1.0.0.md)|**New schema**|DEVELOPMENT|-|
-|&rarr; [`osdu:wks:reference-data--TubularExtCompAttachPattern:1.0.0`](../reference-data/TubularExtCompAttachPattern.1.0.0.md)|**New schema**|DEVELOPMENT|-|
-|&rarr; [`osdu:wks:reference-data--TubularExtCompType:1.0.0`](../reference-data/TubularExtCompType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--TubularExtCompAttachMechanism:1.0.0`](../reference-data/TubularExtCompAttachMechanism.1.0.0.md)|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:reference-data--TubularExtCompAttachPattern:1.0.0`](../reference-data/TubularExtCompAttachPattern.1.0.0.md)|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:reference-data--TubularExtCompType:1.0.0`](../reference-data/TubularExtCompType.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--TubularMaterialType:1.0.0`](../reference-data/TubularMaterialType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--TubularUmbilicalServiceType:1.0.0`](../reference-data/TubularUmbilicalServiceType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--TubularUmbilicalType:1.0.0`](../reference-data/TubularUmbilicalType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
@@ -749,9 +749,9 @@
 |&rarr; [`osdu:wks:reference-data--SoilGasAnalysisType:1.0.0`](../reference-data/SoilGasAnalysisType.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--SoilGasApplication:1.0.0`](../reference-data/SoilGasApplication.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--SoilGasSamplingMethod:1.0.0`](../reference-data/SoilGasSamplingMethod.1.0.0.md)|**New schema**|PUBLISHED|-|
-|&rarr; [`osdu:wks:reference-data--TubularExtCompAttachMechanism:1.0.0`](../reference-data/TubularExtCompAttachMechanism.1.0.0.md)|**New schema**|DEVELOPMENT|-|
-|&rarr; [`osdu:wks:reference-data--TubularExtCompAttachPattern:1.0.0`](../reference-data/TubularExtCompAttachPattern.1.0.0.md)|**New schema**|DEVELOPMENT|-|
-|&rarr; [`osdu:wks:reference-data--TubularExtCompType:1.0.0`](../reference-data/TubularExtCompType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--TubularExtCompAttachMechanism:1.0.0`](../reference-data/TubularExtCompAttachMechanism.1.0.0.md)|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:reference-data--TubularExtCompAttachPattern:1.0.0`](../reference-data/TubularExtCompAttachPattern.1.0.0.md)|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:reference-data--TubularExtCompType:1.0.0`](../reference-data/TubularExtCompType.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--WellboreReason:1.0.1`](../reference-data/WellboreReason.1.0.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:work-product-component--Activity:1.3.0`](../work-product-component/Activity.1.3.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:work-product-component--SoilGasMonitoring:1.0.0`](../work-product-component/SoilGasMonitoring.1.0.0.md)|**New schema**|PUBLISHED|-|

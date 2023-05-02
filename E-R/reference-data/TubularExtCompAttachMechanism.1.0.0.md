@@ -4,13 +4,13 @@
 
 [[_TOC_]]
 
-# TubularExtCompAttachMechanism [Status: Pending]
+# TubularExtCompAttachMechanism [Status: Accepted]
 List of methods used to attach external components to a tubular assembly.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--TubularExtCompAttachMechanism:1.0.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [TubularExtCompAttachMechanism.1.0.0.xlsx](../../ReferenceValues/Authoring/TubularExtCompAttachMechanism.1.0.0.xlsx)
+* Reference value workbook [TubularExtCompAttachMechanism.1.0.0.xlsx](../../ReferenceValues/Published/TubularExtCompAttachMechanism.1.0.0.xlsx)
 * Link to &rarr; Proposal workbook [schema-TubularExtCompAttachMechanism.1.0.0.xlsx](../../Proposals/reference-data/schema-TubularExtCompAttachMechanism.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema TubularExtCompAttachMechanism.1.0.0.json](../../Authoring/reference-data/TubularExtCompAttachMechanism.1.0.0.json)
 * Link to &rarr; [Generated Schema TubularExtCompAttachMechanism.1.0.0.json](../../Generated/reference-data/TubularExtCompAttachMechanism.1.0.0.json)
@@ -129,21 +129,21 @@ List of methods used to attach external components to a tubular assembly.
 
 # Reference Values for TubularExtCompAttachMechanism.1.0.0
 
-* Status: Authoring
+* Status: Published
 * Governance: OPEN
 * The table below shows all 7 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [TubularExtCompAttachMechanism](../../ReferenceValues/Manifests/reference-data/OPEN/TubularExtCompAttachMechanism.1.0.0.json).
-* Link to the reference value workbook for &rarr; [TubularExtCompAttachMechanism.1.0.0.xlsx](../../ReferenceValues/Authoring/TubularExtCompAttachMechanism.1.0.0.xlsx).
+* Link to the reference value workbook for &rarr; [TubularExtCompAttachMechanism.1.0.0.xlsx](../../ReferenceValues/Published/TubularExtCompAttachMechanism.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--TubularExtCompAttachMechanism:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|Bolted|Bolted|Bolted|-|Jewellery attached by bolts.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"BOLTED"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook ReferenceValues/Authoring/TubularExtCompAttachMechanism.1.0.0.xlsx; commit SHA 91c01f4a.|2023-04-28T09:12:41+00:00|
-|Clamped|Clamped|Clamped|-|Jewellery attached by clamps.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"CLAMPED"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook ReferenceValues/Authoring/TubularExtCompAttachMechanism.1.0.0.xlsx; commit SHA 91c01f4a.|2023-04-28T09:12:41+00:00|
-|Other|Other|Other|-|Other attach mechanism.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"OTHER"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook ReferenceValues/Authoring/TubularExtCompAttachMechanism.1.0.0.xlsx; commit SHA 91c01f4a.|2023-04-28T09:12:41+00:00|
-|SetScrew|SetScrew|Set Screw|-|Jewellery set by Set Screw.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"SETSCREW"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook ReferenceValues/Authoring/TubularExtCompAttachMechanism.1.0.0.xlsx; commit SHA 91c01f4a.|2023-04-28T09:12:41+00:00|
-|Slip-on|Slip-on|Slip-on|-|Jewellery is slip-on.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"SLIPON"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook ReferenceValues/Authoring/TubularExtCompAttachMechanism.1.0.0.xlsx; commit SHA 91c01f4a.|2023-04-28T09:12:41+00:00|
-|Threaded|Threaded|Threaded|-|Jewellery is threaded on.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"THREADED"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook ReferenceValues/Authoring/TubularExtCompAttachMechanism.1.0.0.xlsx; commit SHA 91c01f4a.|2023-04-28T09:12:41+00:00|
-|Welded|Welded|Welded|-|Jewellery is welded on.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"WELDED"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook ReferenceValues/Authoring/TubularExtCompAttachMechanism.1.0.0.xlsx; commit SHA 91c01f4a.|2023-04-28T09:12:41+00:00|
+|Bolted|Bolted|Bolted|-|External component attached by bolts.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"BOLTED"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook ReferenceValues/Published/TubularExtCompAttachMechanism.1.0.0.xlsx; commit SHA ac1fae7d.|2023-05-02T16:40:52+00:00|
+|Clamped|Clamped|Clamped|-|External component attached by clamps.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"CLAMPED"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook ReferenceValues/Published/TubularExtCompAttachMechanism.1.0.0.xlsx; commit SHA ac1fae7d.|2023-05-02T16:40:52+00:00|
+|Other|Other|Other|-|Other attach mechanism.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"OTHER"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook Published/TubularExtCompAttachMechanism.1.0.0.xlsx; commit SHA ac1fae7d.|2023-05-02T16:40:52+00:00|
+|SetScrew|SetScrew|Set Screw|-|External component set by Set Screw.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"SETSCREW"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook ReferenceValues/Published/TubularExtCompAttachMechanism.1.0.0.xlsx; commit SHA ac1fae7d.|2023-05-02T16:40:52+00:00|
+|Slip-on|Slip-on|Slip-on|-|External component is slip-on.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"SLIPON"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook ReferenceValues/Published/TubularExtCompAttachMechanism.1.0.0.xlsx; commit SHA ac1fae7d.|2023-05-02T16:40:52+00:00|
+|Threaded|Threaded|Threaded|-|External component is threaded on.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"THREADED"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook ReferenceValues/Published/TubularExtCompAttachMechanism.1.0.0.xlsx; commit SHA ac1fae7d.|2023-05-02T16:40:52+00:00|
+|Welded|Welded|Welded|-|External component is welded on.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"WELDED"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook ReferenceValues/Published/TubularExtCompAttachMechanism.1.0.0.xlsx; commit SHA ac1fae7d.|2023-05-02T16:40:52+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

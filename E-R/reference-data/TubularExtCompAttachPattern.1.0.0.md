@@ -4,13 +4,13 @@
 
 [[_TOC_]]
 
-# TubularExtCompAttachPattern [Status: Pending]
+# TubularExtCompAttachPattern [Status: Accepted]
 List of external component placement patterns which describe frequency of the equipment being installed onto the tubular assembly.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--TubularExtCompAttachPattern:1.0.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [TubularExtCompAttachPattern.1.0.0.xlsx](../../ReferenceValues/Authoring/TubularExtCompAttachPattern.1.0.0.xlsx)
+* Reference value workbook [TubularExtCompAttachPattern.1.0.0.xlsx](../../ReferenceValues/Published/TubularExtCompAttachPattern.1.0.0.xlsx)
 * Link to &rarr; Proposal workbook [schema-TubularExtCompAttachPattern.1.0.0.xlsx](../../Proposals/reference-data/schema-TubularExtCompAttachPattern.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema TubularExtCompAttachPattern.1.0.0.json](../../Authoring/reference-data/TubularExtCompAttachPattern.1.0.0.json)
 * Link to &rarr; [Generated Schema TubularExtCompAttachPattern.1.0.0.json](../../Generated/reference-data/TubularExtCompAttachPattern.1.0.0.json)
@@ -129,27 +129,27 @@ List of external component placement patterns which describe frequency of the eq
 
 # Reference Values for TubularExtCompAttachPattern.1.0.0
 
-* Status: Authoring
+* Status: Published
 * Governance: OPEN
 * The table below shows all 13 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [TubularExtCompAttachPattern](../../ReferenceValues/Manifests/reference-data/OPEN/TubularExtCompAttachPattern.1.0.0.json).
-* Link to the reference value workbook for &rarr; [TubularExtCompAttachPattern.1.0.0.xlsx](../../ReferenceValues/Authoring/TubularExtCompAttachPattern.1.0.0.xlsx).
+* Link to the reference value workbook for &rarr; [TubularExtCompAttachPattern.1.0.0.xlsx](../../ReferenceValues/Published/TubularExtCompAttachPattern.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--TubularExtCompAttachPattern:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
-|11|11|1 per joint|-|1 attachment per joint.|OSDU|Workbook ReferenceValues/Authoring/TubularExtCompAttachPattern.1.0.0.xlsx; commit SHA 91c01f4a.|2023-04-28T09:12:41+00:00|
-|12|12|1 per 2 joints|-|1 attachment per 2 joints.|OSDU|Workbook ReferenceValues/Authoring/TubularExtCompAttachPattern.1.0.0.xlsx; commit SHA 91c01f4a.|2023-04-28T09:12:41+00:00|
-|13|13|1 per 3 joints|-|1 attachment per 3 joints.|OSDU|Workbook ReferenceValues/Authoring/TubularExtCompAttachPattern.1.0.0.xlsx; commit SHA 91c01f4a.|2023-04-28T09:12:41+00:00|
-|14|14|1 per 4 joints|-|1 attachment per 4 joints.|OSDU|Workbook ReferenceValues/Authoring/TubularExtCompAttachPattern.1.0.0.xlsx; commit SHA 91c01f4a.|2023-04-28T09:12:41+00:00|
-|15|15|1 per 5 joints|-|1 attachment per 5 joints.|OSDU|Workbook ReferenceValues/Authoring/TubularExtCompAttachPattern.1.0.0.xlsx; commit SHA 91c01f4a.|2023-04-28T09:12:41+00:00|
-|16|16|1 per 6 joints|-|1 attachment per 6 joints.|OSDU|Workbook ReferenceValues/Authoring/TubularExtCompAttachPattern.1.0.0.xlsx; commit SHA 91c01f4a.|2023-04-28T09:12:41+00:00|
-|17|17|1 per 7 joints|-|1 attachment per 7 joints.|OSDU|Workbook ReferenceValues/Authoring/TubularExtCompAttachPattern.1.0.0.xlsx; commit SHA 91c01f4a.|2023-04-28T09:12:41+00:00|
-|18|18|1 per 8 joints|-|1 attachment per 8 joints.|OSDU|Workbook ReferenceValues/Authoring/TubularExtCompAttachPattern.1.0.0.xlsx; commit SHA 91c01f4a.|2023-04-28T09:12:41+00:00|
-|21|21|2 per joint|-|2 attachments per joint.|OSDU|Workbook ReferenceValues/Authoring/TubularExtCompAttachPattern.1.0.0.xlsx; commit SHA 91c01f4a.|2023-04-28T09:12:41+00:00|
-|22|22|2 every 2nd joint|-|2 attachments every 2nd joint.|OSDU|Workbook ReferenceValues/Authoring/TubularExtCompAttachPattern.1.0.0.xlsx; commit SHA 91c01f4a.|2023-04-28T09:12:41+00:00|
-|31|31|3 per joint|-|3 attachments per joint.|OSDU|Workbook ReferenceValues/Authoring/TubularExtCompAttachPattern.1.0.0.xlsx; commit SHA 91c01f4a.|2023-04-28T09:12:41+00:00|
-|32|32|3 per 2 joints|-|3 attachments per 2 joints.|OSDU|Workbook ReferenceValues/Authoring/TubularExtCompAttachPattern.1.0.0.xlsx; commit SHA 91c01f4a.|2023-04-28T09:12:41+00:00|
-|NO|NO|No Pattern|-|No Attachment Pattern.|OSDU|Workbook ReferenceValues/Authoring/TubularExtCompAttachPattern.1.0.0.xlsx; commit SHA 91c01f4a.|2023-04-28T09:12:41+00:00|
+|11|11|1 per joint|-|1 attachment per joint.|OSDU|Workbook Published/TubularExtCompAttachPattern.1.0.0.xlsx; commit SHA ac1fae7d.|2023-05-02T16:40:52+00:00|
+|12|12|1 per 2 joints|-|1 attachment per 2 joints.|OSDU|Workbook Published/TubularExtCompAttachPattern.1.0.0.xlsx; commit SHA ac1fae7d.|2023-05-02T16:40:52+00:00|
+|13|13|1 per 3 joints|-|1 attachment per 3 joints.|OSDU|Workbook Published/TubularExtCompAttachPattern.1.0.0.xlsx; commit SHA ac1fae7d.|2023-05-02T16:40:52+00:00|
+|14|14|1 per 4 joints|-|1 attachment per 4 joints.|OSDU|Workbook Published/TubularExtCompAttachPattern.1.0.0.xlsx; commit SHA ac1fae7d.|2023-05-02T16:40:52+00:00|
+|15|15|1 per 5 joints|-|1 attachment per 5 joints.|OSDU|Workbook Published/TubularExtCompAttachPattern.1.0.0.xlsx; commit SHA ac1fae7d.|2023-05-02T16:40:52+00:00|
+|16|16|1 per 6 joints|-|1 attachment per 6 joints.|OSDU|Workbook Published/TubularExtCompAttachPattern.1.0.0.xlsx; commit SHA ac1fae7d.|2023-05-02T16:40:52+00:00|
+|17|17|1 per 7 joints|-|1 attachment per 7 joints.|OSDU|Workbook Published/TubularExtCompAttachPattern.1.0.0.xlsx; commit SHA ac1fae7d.|2023-05-02T16:40:52+00:00|
+|18|18|1 per 8 joints|-|1 attachment per 8 joints.|OSDU|Workbook Published/TubularExtCompAttachPattern.1.0.0.xlsx; commit SHA ac1fae7d.|2023-05-02T16:40:52+00:00|
+|21|21|2 per joint|-|2 attachments per joint.|OSDU|Workbook Published/TubularExtCompAttachPattern.1.0.0.xlsx; commit SHA ac1fae7d.|2023-05-02T16:40:52+00:00|
+|22|22|2 every 2nd joint|-|2 attachments every 2nd joint.|OSDU|Workbook Published/TubularExtCompAttachPattern.1.0.0.xlsx; commit SHA ac1fae7d.|2023-05-02T16:40:52+00:00|
+|31|31|3 per joint|-|3 attachments per joint.|OSDU|Workbook Published/TubularExtCompAttachPattern.1.0.0.xlsx; commit SHA ac1fae7d.|2023-05-02T16:40:52+00:00|
+|32|32|3 per 2 joints|-|3 attachments per 2 joints.|OSDU|Workbook Published/TubularExtCompAttachPattern.1.0.0.xlsx; commit SHA ac1fae7d.|2023-05-02T16:40:52+00:00|
+|NO|NO|No Pattern|-|No Attachment Pattern.|OSDU|Workbook Published/TubularExtCompAttachPattern.1.0.0.xlsx; commit SHA ac1fae7d.|2023-05-02T16:40:52+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

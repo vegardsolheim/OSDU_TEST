@@ -50,6 +50,15 @@
       "propertyNames": [
         "Weight"
       ]
+    },
+    {
+      "kind": "Unit",
+      "name": "in",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":0.0254,\"c\":1.0,\"d\":0.0},\"symbol\":\"in\",\"baseMeasurement\":{\"ancestry\":\"L\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:in:",
+      "propertyNames": [
+        "OuterDiameter"
+      ]
     }
   ],
   "data": {
@@ -333,6 +342,7 @@
     "Weight": 5.0,
     "Length": 2.0,
     "Remark": "Attached at connection",
+    "OuterDiameter": 9.625,
     "ExtensionProperties": {}
   }
 }

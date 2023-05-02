@@ -4,13 +4,13 @@
 
 [[_TOC_]]
 
-# TubularExtCompType [Status: Pending]
+# TubularExtCompType [Status: Accepted]
 List of tubular assembly external component (equipment) types for drilling, casing/liner and completion assemblies.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--TubularExtCompType:1.0.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [TubularExtCompType.1.0.0.xlsx](../../ReferenceValues/Authoring/TubularExtCompType.1.0.0.xlsx)
+* Reference value workbook [TubularExtCompType.1.0.0.xlsx](../../ReferenceValues/Published/TubularExtCompType.1.0.0.xlsx)
 * Link to &rarr; Proposal workbook [schema-TubularExtCompType.1.0.0.xlsx](../../Proposals/reference-data/schema-TubularExtCompType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema TubularExtCompType.1.0.0.json](../../Authoring/reference-data/TubularExtCompType.1.0.0.json)
 * Link to &rarr; [Generated Schema TubularExtCompType.1.0.0.json](../../Generated/reference-data/TubularExtCompType.1.0.0.json)
@@ -129,32 +129,32 @@ List of tubular assembly external component (equipment) types for drilling, casi
 
 # Reference Values for TubularExtCompType.1.0.0
 
-* Status: Authoring
+* Status: Published
 * Governance: OPEN
 * The table below shows all 18 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [TubularExtCompType](../../ReferenceValues/Manifests/reference-data/OPEN/TubularExtCompType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [TubularExtCompType.1.0.0.xlsx](../../ReferenceValues/Authoring/TubularExtCompType.1.0.0.xlsx).
+* Link to the reference value workbook for &rarr; [TubularExtCompType.1.0.0.xlsx](../../ReferenceValues/Published/TubularExtCompType.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--TubularExtCompType:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|AlignmentClamp|AlignmentClamp|Alignment Clamp|-|Alignment Clamp|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"ALICLMP"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook ReferenceValues/Authoring/TubularExtCompType.1.0.0.xlsx; commit SHA bc294454.|2023-04-28T09:46:07+00:00|
-|BowCentralizer|BowCentralizer|Bow Centralizer|-|Bow Centralizer|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"BOWCENT"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook ReferenceValues/Authoring/TubularExtCompType.1.0.0.xlsx; commit SHA bc294454.|2023-04-28T09:46:07+00:00|
-|CementBasket|CementBasket|Cement Basket|-|Cement Basket|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"CMTB"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook ReferenceValues/Authoring/TubularExtCompType.1.0.0.xlsx; commit SHA bc294454.|2023-04-28T09:46:07+00:00|
-|CentralizerClamp|CentralizerClamp|Centralizer Clamp|-|Centralizer Clamp|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"CCLMP"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook ReferenceValues/Authoring/TubularExtCompType.1.0.0.xlsx; commit SHA bc294454.|2023-04-28T09:46:07+00:00|
-|CrossCouplingClamp|CrossCouplingClamp|Cross Coupling Clamp|-|Cross Coupling Clamp|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"CCCLMP"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook ReferenceValues/Authoring/TubularExtCompType.1.0.0.xlsx; commit SHA bc294454.|2023-04-28T09:46:07+00:00|
-|ExternalPressureGuage|ExternalPressureGuage|External Pressure Guage|-|External Pressure Guage|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"EXPG"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook ReferenceValues/Authoring/TubularExtCompType.1.0.0.xlsx; commit SHA bc294454.|2023-04-28T09:46:07+00:00|
-|FrictionReductionDevice|FrictionReductionDevice|Friction Reduction Device|-|Friction Reduction Device|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"FRD"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook ReferenceValues/Authoring/TubularExtCompType.1.0.0.xlsx; commit SHA bc294454.|2023-04-28T09:46:07+00:00|
-|GemocoSealRing|GemocoSealRing|Gemoco Seal Ring|-|Gemoco Seal Ring|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"GSR"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook ReferenceValues/Authoring/TubularExtCompType.1.0.0.xlsx; commit SHA bc294454.|2023-04-28T09:46:07+00:00|
-|Geophone|Geophone|Geophone|-|Geophone|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"GEOPH"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook ReferenceValues/Authoring/TubularExtCompType.1.0.0.xlsx; commit SHA bc294454.|2023-04-28T09:46:07+00:00|
-|InterCasingCentralizer|InterCasingCentralizer|Inter Casing Centralizer|-|Inter Casing Centralizer|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"ICCENT"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook ReferenceValues/Authoring/TubularExtCompType.1.0.0.xlsx; commit SHA bc294454.|2023-04-28T09:46:07+00:00|
-|Micro-AnnulusSeal|Micro-AnnulusSeal|Micro-Annulus Seal|-|Micro-Annulus Seal|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"MAS"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook ReferenceValues/Authoring/TubularExtCompType.1.0.0.xlsx; commit SHA bc294454.|2023-04-28T09:46:07+00:00|
-|MidJointClamp|MidJointClamp|Mid Joint Clamp|-|Mid Joint Clamp|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"MJCLMP"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook ReferenceValues/Authoring/TubularExtCompType.1.0.0.xlsx; commit SHA bc294454.|2023-04-28T09:46:07+00:00|
-|PipTag|PipTag|Pip Tag|-|Pip Tag|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"PIP"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook ReferenceValues/Authoring/TubularExtCompType.1.0.0.xlsx; commit SHA bc294454.|2023-04-28T09:46:07+00:00|
-|Scratcher|Scratcher|Scratcher|-|Scratcher|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"SCRTR"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook ReferenceValues/Authoring/TubularExtCompType.1.0.0.xlsx; commit SHA bc294454.|2023-04-28T09:46:07+00:00|
-|SemiRigidCentralizer|SemiRigidCentralizer|Semi Rigid Centralizer|-|Semi Rigid Centralizer|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"SRCENT"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook ReferenceValues/Authoring/TubularExtCompType.1.0.0.xlsx; commit SHA bc294454.|2023-04-28T09:46:07+00:00|
-|SphericalCentralizer|SphericalCentralizer|Spherical Centralizer|-|Spherical Centralizer|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"SPCENT"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook ReferenceValues/Authoring/TubularExtCompType.1.0.0.xlsx; commit SHA bc294454.|2023-04-28T09:46:07+00:00|
-|StopCollar|StopCollar|Stop Collar|-|Stop Collar|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"STC"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook ReferenceValues/Authoring/TubularExtCompType.1.0.0.xlsx; commit SHA bc294454.|2023-04-28T09:46:07+00:00|
-|Thermocouple|Thermocouple|Thermocouple|-|Thermocouple|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"TMCP"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook ReferenceValues/Authoring/TubularExtCompType.1.0.0.xlsx; commit SHA bc294454.|2023-04-28T09:46:07+00:00|
+|AlignmentClamp|AlignmentClamp|Alignment Clamp|-|Alignment Clamp|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"ALICLMP"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook Published/TubularExtCompType.1.0.0.xlsx; commit SHA ac1fae7d.|2023-05-02T16:40:52+00:00|
+|BowCentralizer|BowCentralizer|Bow Centralizer|-|Bow Centralizer|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"BOWCENT"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook Published/TubularExtCompType.1.0.0.xlsx; commit SHA ac1fae7d.|2023-05-02T16:40:52+00:00|
+|CementBasket|CementBasket|Cement Basket|-|Cement Basket|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"CMTB"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook Published/TubularExtCompType.1.0.0.xlsx; commit SHA ac1fae7d.|2023-05-02T16:40:52+00:00|
+|CentralizerClamp|CentralizerClamp|Centralizer Clamp|-|Centralizer Clamp|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"CCLMP"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook Published/TubularExtCompType.1.0.0.xlsx; commit SHA ac1fae7d.|2023-05-02T16:40:52+00:00|
+|CrossCouplingClamp|CrossCouplingClamp|Cross Coupling Clamp|-|Cross Coupling Clamp|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"CCCLMP"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook Published/TubularExtCompType.1.0.0.xlsx; commit SHA ac1fae7d.|2023-05-02T16:40:52+00:00|
+|ExternalPressureGuage|ExternalPressureGuage|External Pressure Guage|-|External Pressure Guage|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"EXPG"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook Published/TubularExtCompType.1.0.0.xlsx; commit SHA ac1fae7d.|2023-05-02T16:40:52+00:00|
+|FrictionReductionDevice|FrictionReductionDevice|Friction Reduction Device|-|Friction Reduction Device|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"FRD"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook Published/TubularExtCompType.1.0.0.xlsx; commit SHA ac1fae7d.|2023-05-02T16:40:52+00:00|
+|GemocoSealRing|GemocoSealRing|Gemoco Seal Ring|-|Gemoco Seal Ring|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"GSR"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook Published/TubularExtCompType.1.0.0.xlsx; commit SHA ac1fae7d.|2023-05-02T16:40:52+00:00|
+|Geophone|Geophone|Geophone|-|Geophone|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"GEOPH"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook Published/TubularExtCompType.1.0.0.xlsx; commit SHA ac1fae7d.|2023-05-02T16:40:52+00:00|
+|InterCasingCentralizer|InterCasingCentralizer|Inter Casing Centralizer|-|Inter Casing Centralizer|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"ICCENT"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook Published/TubularExtCompType.1.0.0.xlsx; commit SHA ac1fae7d.|2023-05-02T16:40:52+00:00|
+|Micro-AnnulusSeal|Micro-AnnulusSeal|Micro-Annulus Seal|-|Micro-Annulus Seal|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"MAS"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook Published/TubularExtCompType.1.0.0.xlsx; commit SHA ac1fae7d.|2023-05-02T16:40:52+00:00|
+|MidJointClamp|MidJointClamp|Mid Joint Clamp|-|Mid Joint Clamp|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"MJCLMP"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook Published/TubularExtCompType.1.0.0.xlsx; commit SHA ac1fae7d.|2023-05-02T16:40:52+00:00|
+|PipTag|PipTag|Pip Tag|-|Pip Tag|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"PIP"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook Published/TubularExtCompType.1.0.0.xlsx; commit SHA ac1fae7d.|2023-05-02T16:40:52+00:00|
+|Scratcher|Scratcher|Scratcher|-|Scratcher|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"SCRTR"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook Published/TubularExtCompType.1.0.0.xlsx; commit SHA ac1fae7d.|2023-05-02T16:40:52+00:00|
+|SemiRigidCentralizer|SemiRigidCentralizer|Semi Rigid Centralizer|-|Semi Rigid Centralizer|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"SRCENT"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook Published/TubularExtCompType.1.0.0.xlsx; commit SHA ac1fae7d.|2023-05-02T16:40:52+00:00|
+|SphericalCentralizer|SphericalCentralizer|Spherical Centralizer|-|Spherical Centralizer|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"SPCENT"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook Published/TubularExtCompType.1.0.0.xlsx; commit SHA ac1fae7d.|2023-05-02T16:40:52+00:00|
+|StopCollar|StopCollar|Stop Collar|-|Stop Collar|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"STC"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook Published/TubularExtCompType.1.0.0.xlsx; commit SHA ac1fae7d.|2023-05-02T16:40:52+00:00|
+|Thermocouple|Thermocouple|Thermocouple|-|Thermocouple|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"TMCP"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook Published/TubularExtCompType.1.0.0.xlsx; commit SHA ac1fae7d.|2023-05-02T16:40:52+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
