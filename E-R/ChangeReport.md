@@ -1255,7 +1255,10 @@ Detailed report of changes _after_ [2023-03-17](./_ChangeReports/ChangeReport-20
        the latest AbstractProjectActivity. ([Detailed changes for Activity](../Guides/MigrationGuides/M18/Activity.1.2.0.md))
     4. master-data entities referring to AbstractProjectActivity are **_not_** updated in M18; these changes will be
        combined with other updates.
-3. **Reference Data**
+3. **Well Delivery**
+    3. Correction of [`osdu:wks:master-data--OperationsReport:1.3.0`](./master-data/OperationsReport.1.3.0.md), 
+       see [migration information](../Guides/MigrationGuides/M18/OperationsReport.1.2.0.md) for details.
+4. **Reference Data**
     1. PPDM takes over governance for the following reference value lists by adjusting the list description and the
        correction/augmentation of values:
         1. [`osdu:wks:reference-data--GrainDensityMeasurementType:1.0.1`](./reference-data/GrainDensityMeasurementType.1.0.1.md),

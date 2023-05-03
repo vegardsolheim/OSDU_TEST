@@ -1,5 +1,5 @@
 {
-  "x-osdu-review-status": "Pending",
+  "x-osdu-review-status": "Accepted",
   "$id": "https://schema.osdu.opengroup.org/json/master-data/OperationsReport.1.3.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "OperationsReport",
@@ -1994,7 +1994,7 @@
               "HeadCount": {
                 "type": "number",
                 "title": "Head Count",
-                "description": "Number of people on board for that company.",
+                "description": "Number of persons on board or on location for the selected company/organization. HeadCount should be reported as a non-negative integer.",
                 "example": 3,
                 "x-osdu-attribution-authority": "Energistics",
                 "x-osdu-attribution-publication": "WITSML",

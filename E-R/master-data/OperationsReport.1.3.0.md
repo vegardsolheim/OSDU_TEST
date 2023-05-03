@@ -4,10 +4,10 @@
 
 [[_TOC_]]
 
-# OperationsReport [Status: Pending]
+# OperationsReport [Status: Accepted]
 A standard report of all drilling, completion or well work events conducted on a well during a given period, usually a 24-hour day.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--OperationsReport:1.3.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * **Migration Guide (M18)** [`osdu:wks:master-data--OperationsReport:1.2.0` &rarr; `osdu:wks:master-data--OperationsReport:1.3.0`](../../Guides/MigrationGuides/M18/OperationsReport.1.2.0.md)
 * Link to &rarr; Proposal workbook [OperationsReport.1.3.0.xlsx](../../Proposals/master-data/OperationsReport.1.3.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
@@ -349,7 +349,7 @@ A standard report of all drilling, completion or well work events conducted on a
 |data.Weather[].Visibility| |number|optional|Horizontal Visibility|Horizontal visibility.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |_data.Personnel[]_| |_object_|_optional_|_Personnel_|_Snapshot of operations personnel broken down by each company on the rig at the time of the report._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_object (default)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.Personnel[].OrganizationID &rarr; [Organisation](Organisation.1.1.0.md)| |string|required|Organization ID|A Reference to the organization for which have their headcount measured during this report|<code>^[\w\-\.]+:master-data\-\-Organisation:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Organisation](Organisation.1.1.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.Personnel[].HeadCount| |number|required|Head Count|Number of people on board for that company.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|3|
+|data.Personnel[].HeadCount| |number|required|Head Count|Number of persons on board or on location for the selected company/organization. HeadCount should be reported as a non-negative integer.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|3|
 |data.Personnel[].TotalTime| |number|optional|Total Time|Total time worked by the company (commonly in hours).|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Personnel[].OrganizationRole &rarr; [PersonnelOrganisationRole](../reference-data/PersonnelOrganisationRole.1.0.0.md)| |string|optional|Organization Role|Role the organization is playing for the service being provided|<code>^[\w\-\.]+:reference-data\-\-PersonnelOrganisationRole:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [PersonnelOrganisationRole](../reference-data/PersonnelOrganisationRole.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--PersonnelOrganisationRole:rig_contractor:|
 |data.Personnel[].ServiceType &rarr; [PersonnelServiceType](../reference-data/PersonnelServiceType.1.0.0.md)| |string|optional|Service Type|Service provided by the company.|<code>^[\w\-\.]+:reference-data\-\-PersonnelServiceType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [PersonnelServiceType](../reference-data/PersonnelServiceType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--PersonnelServiceType:cementing:|
