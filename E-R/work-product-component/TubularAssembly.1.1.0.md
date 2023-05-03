@@ -18,7 +18,6 @@ Well Tubular data contains information on the tubular assemblies and their compo
 * Link to &rarr; [Generated Schema TubularAssembly.1.1.0.json](../../Generated/work-product-component/TubularAssembly.1.1.0.json)
 * Link to &rarr; [Community Schema Registration Resource TubularAssembly.1.1.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/work-product-component/TubularAssembly.1.1.0.json)
 * Link to &rarr; [Example Record TubularAssembly.1.1.0.json](../../Examples/work-product-component/TubularAssembly.1.1.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
-* Link to worked examples in context &rarr; [Topic: Well Planning Worked Examples](../../Examples/WorkedExamples/WellPlanning/README.md)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
