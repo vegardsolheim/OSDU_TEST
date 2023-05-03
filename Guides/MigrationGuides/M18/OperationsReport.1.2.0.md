@@ -12,7 +12,7 @@ Changes between [osdu:wks:master-data--OperationsReport:1.2.0](../../../E-R/mast
 
 |Cumulative Name|Value Type|Title|Description|Migration/Recommendation|
 |-----|-----|-----|-----|-----|
-|data.Personnel[].HeadCount|number|Head Count|Number of people on board for that company.|Changed|
+|data.Personnel[].HeadCount|number|Head Count|Number of persons on board or on location for the selected company/organization. HeadCount should be reported as a non-negative integer.|Changed|
 |data.Inventory[].Name|string|Name|Name or type of inventory item.|Added property|
 |~~data.Inventory[].ItemName~~|~~number~~|~~Item Name~~|~~DEPRECATED: This property is incorrectly defined as a number, please use the Name property instead. Name or type of inventory item.~~|Deprecated|
 |_data.JobContact[]_|_object_|_Abstract Contact_|_Operator personnel contact information on an operations report Fragment Description: An object with properties that describe a specific person or other point-of-contact (like an email distribution list) that is relevant in this context (like a given data set or business project). The contact specified may be either internal or external to the organisation (something denoted via the Organisation object that is referenced). Note that some properties contain personally identifiable information, so it might not be appropriate to populate all properties in all scenarios._|Changed|
