@@ -388,6 +388,10 @@ SeismicTraceData  →  SpatialArea.AsIngestedCoordinates.CoordinateReferenceSyst
 SeismicTraceData  →  SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 SeismicTraceData  →  SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID
 SeismicTraceData  →  SpatialPoint.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+SoilGasMonitoring  →  SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID
+SoilGasMonitoring  →  SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+SoilGasMonitoring  →  SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID
+SoilGasMonitoring  →  SpatialPoint.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 StratigraphicColumn  →  SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID
 StratigraphicColumn  →  SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 StratigraphicColumn  →  SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID

@@ -115,7 +115,10 @@ a hash of the file using the MD5 digest expressed in 32 hexadecimal characters. 
 
 ## 2.4 Work Product Component
 
-Work product components are metadata about the logical concept. Unlike the `dataset` group type, work product components
+![Master WPC Dataset](Illustrations/02/MasterWpcDataset.png)
+
+Work product components are metadata about the digital objects, typically associated with business objects in the
+master-data group type category. Unlike the `dataset` group type, work product components
 describe the business content of a File or FileCollection entity. A work product component may describe a set of files
 when the individual files are not meant to stand on their own but have information about a single logical concept spread
 across more than one file. An example would be a seismic trace dataset that separates its headers from the traces into
@@ -326,7 +329,7 @@ marked relationships (1), (2), (3).
   and [StratigraphicUnitInterpretation](../../E-R/work-product-component/StratigraphicUnitInterpretation.1.1.0.md) with
   examples in [Stratigraphic Column](../../Examples/WorkedExamples/Reservoir%20Data/Stratigraphy/README.md).
 
-### 2.4.2 Content Transformations
+### 2.4.2 Content and Content Transformations
 
 Consider a work-product-component life cycle:
 
@@ -356,11 +359,8 @@ Consider a work-product-component life cycle:
    Content only becomes generally accessible to applications after parsing files/datasets and creating content in DDMSs.
    The core system service [Register](https://community.opengroup.org/osdu/platform/system/register/-/blob/master/docs/api/register_openapi.yaml)
    holds DDMS and entity-type to API specifications. Typically, the DDMSs allow the creation of sessions to enable bulk
-   content transfer to the DDMS. The DDMS records the existence of content in `data.DDMSDatasets[]`. This triggers the
-   creation of a third version of the work-product-component record.
-
-   Again, in this sequence no new content is created. The DDMS content is merely a transformed version of the same
-   content.
+   content transfer to the DDMS. The storage technology is optimized for the purpose, e.g., Apache Parquet for WellLog
+   curves, OpenVDS/OpenZGY for seismic trace data. The DDMS records the existence of content in `data.DDMSDatasets[]`.
 
 4. **Creative Transformation** &rarr; new work-product-component records
 
@@ -377,6 +377,13 @@ Consider a work-product-component life cycle:
    [Activity](../../E-R/work-product-component/Activity.1.3.0.md) records
    describe further details, see [5.4 Activity](05-Provenance.md#54-activity). In any case, this way it is possible to
    trace the 'creatively transformed' data back to their original content.
+
+More examples of work-product-component usages can be found in
+* [9.2 Seismic Acquisition Survey](./09-SeismicProjectsAndRelatedData.md#92-seismic-acquisition-survey)
+* [9.5 Seismic Project Relationships](./09-SeismicProjectsAndRelatedData.md#95-seismic-project-relationships)
+* in the [WorkedExamples](../../Examples/WorkedExamples) area, specifically:
+  * [Wellbore and WellboreTrajectory](../../Examples/WorkedExamples/WellboreTrajectory/README.md#main-entities)
+  * [WellboreMarkerSet](../../Examples/WorkedExamples/WellboreMarkerSet/README.md#overview-simplified-model)
 
 ## 2.5 Work Product
 

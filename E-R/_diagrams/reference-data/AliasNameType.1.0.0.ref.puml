@@ -194,6 +194,7 @@ InSARFrequencyBand  →  NameAlias[].AliasNameTypeID
 InSARImageMode  →  NameAlias[].AliasNameTypeID
 InSARPolarisation  →  NameAlias[].AliasNameTypeID
 InSARProcessingType  →  NameAlias[].AliasNameTypeID
+IndexPropertyPathConfiguration  →  NameAlias[].AliasNameTypeID
 IndexableElement  →  NameAlias[].AliasNameTypeID
 InterpolationMethod  →  NameAlias[].AliasNameTypeID
 IsolatedIntervalType  →  NameAlias[].AliasNameTypeID
@@ -233,6 +234,7 @@ PPFGCurveTransformModelType  →  NameAlias[].AliasNameTypeID
 ParameterKind  →  NameAlias[].AliasNameTypeID
 ParameterRole  →  NameAlias[].AliasNameTypeID
 ParameterType  →  NameAlias[].AliasNameTypeID
+ParentMatchingRuleSets  →  NameAlias[].AliasNameTypeID
 PerforationCentralizationMethodType  →  NameAlias[].AliasNameTypeID
 PerforationConveyedMethod  →  NameAlias[].AliasNameTypeID
 PerforationGunCarrierCategory  →  NameAlias[].AliasNameTypeID
@@ -321,6 +323,9 @@ SeismicWaveType  →  NameAlias[].AliasNameTypeID
 SequenceStratigraphicSchemaType  →  NameAlias[].AliasNameTypeID
 SequenceStratigraphySurfaceType  →  NameAlias[].AliasNameTypeID
 SidewallCoreType  →  NameAlias[].AliasNameTypeID
+SoilGasAnalysisType  →  NameAlias[].AliasNameTypeID
+SoilGasApplication  →  NameAlias[].AliasNameTypeID
+SoilGasSamplingMethod  →  NameAlias[].AliasNameTypeID
 SpatialGeometryType  →  NameAlias[].AliasNameTypeID
 SpatialParameterType  →  NameAlias[].AliasNameTypeID
 StandardsOrganisation  →  NameAlias[].AliasNameTypeID

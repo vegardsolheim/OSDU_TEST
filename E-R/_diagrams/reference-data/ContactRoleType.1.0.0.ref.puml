@@ -85,6 +85,7 @@ SeismicFieldTraceData  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 SeismicHorizon  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 SeismicLineGeometry  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 SeismicTraceData  →  TechnicalAssurances[].Reviewers[].RoleTypeID
+SoilGasMonitoring  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 StratigraphicColumn  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 StratigraphicColumnRankInterpretation  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 StratigraphicUnitInterpretation  →  TechnicalAssurances[].Reviewers[].RoleTypeID

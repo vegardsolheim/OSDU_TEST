@@ -828,6 +828,12 @@
     "LastCommitDate": "2021-02-25T09:18:48-05:00"
   },
   {
+    "kind": "reference-data--ParentMatchingRuleSets:1.0.0",
+    "Key": "ParentMatchingRuleSets.1.0.0",
+    "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/ParentMatchingRuleSets.1.0.0.json",
+    "LastCommitDate": "2023-04-20T12:25:07+00:00"
+  },
+  {
     "kind": "reference-data--PerforationCentralizationMethodType:1.0.0",
     "Key": "PerforationCentralizationMethodType.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/PerforationCentralizationMethodType.1.0.0.json",
@@ -1344,6 +1350,24 @@
     "LastCommitDate": "2023-02-03T13:18:21+00:00"
   },
   {
+    "kind": "reference-data--SoilGasAnalysisType:1.0.0",
+    "Key": "SoilGasAnalysisType.1.0.0",
+    "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/SoilGasAnalysisType.1.0.0.json",
+    "LastCommitDate": "2023-04-28T06:45:37+00:00"
+  },
+  {
+    "kind": "reference-data--SoilGasApplication:1.0.0",
+    "Key": "SoilGasApplication.1.0.0",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/SoilGasApplication.1.0.0.json",
+    "LastCommitDate": "2023-04-27T06:48:44+00:00"
+  },
+  {
+    "kind": "reference-data--SoilGasSamplingMethod:1.0.0",
+    "Key": "SoilGasSamplingMethod.1.0.0",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/SoilGasSamplingMethod.1.0.0.json",
+    "LastCommitDate": "2023-04-28T06:45:37+00:00"
+  },
+  {
     "kind": "reference-data--SpatialGeometryType:1.0.0",
     "Key": "SpatialGeometryType.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/SpatialGeometryType.1.0.0.json",
@@ -1665,6 +1689,6 @@
     "kind": "reference-data--ReferenceValueUpgradeLookUp:1.0.0",
     "Key": "ReferenceValueUpgradeLookUp.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/ReferenceValueUpgradeLookUp.1.0.0.json",
-    "LastCommitDate": "2023-04-22T08:57:33+00:00"
+    "LastCommitDate": "2023-04-28T06:45:37+00:00"
   }
 ]
