@@ -1279,6 +1279,8 @@ Detailed report of changes _after_ [2023-03-17](./_ChangeReports/ChangeReport-20
        Support for master data instance mapping by defining matching rules. This is facilitated by the new, LOCAL
        reference value
        list [`osdu:wks:reference-data--ParentMatchingRuleSets:1.0.0`](./reference-data/ParentMatchingRuleSets.1.0.0.md). 
+    5. Description changes to [`osdu:wks:reference-data--ValueChainStatusType:1.0.1`](./reference-data/ValueChainStatusType.1.0.1.md) 
+       schema and [values](../Guides/MigrationGuides/M18/ValueChainStatusType.1.0.0.md).
 4. **New `dataset` Entities (Energistics, HDF)**<br>
     1. [`osdu:wks:dataset--File.EML:1.0.0`](./dataset/File.EML.1.0.0.md)
     2. [`osdu:wks:dataset--File.HDF5:1.0.0`](./dataset/File.HDF5.1.0.0.md)
