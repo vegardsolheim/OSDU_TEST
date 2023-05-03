@@ -4,10 +4,10 @@
 
 [[_TOC_]]
 
-# TubularAssembly [Status: Pending]
+# TubularAssembly [Status: Accepted]
 Well Tubular data contains information on the tubular assemblies and their components for the well, wellbore, or wellbore completion (as appropriate). The tubulars can be tubing, casing or liners or other related equipment which is installed into the well. Tubulars can also be equipment which is lowered into the well in the context of drilling, which is then pulled back out.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--TubularAssembly:1.2.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Supported formats: `WITSML`
 * **Migration Guide (M18)** [`osdu:wks:work-product-component--TubularAssembly:1.1.0` &rarr; `osdu:wks:work-product-component--TubularAssembly:1.2.0`](../../Guides/MigrationGuides/M18/TubularAssembly.1.1.0.md)
