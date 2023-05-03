@@ -701,7 +701,7 @@ personnel info.
     "Personnel": [
       {
         "OrganizationID": "partition-id:master-data--Organisation:SomeUniqueOrganisationID:",
-        "HeadCount": 12345.6,
+        "HeadCount": 4,
         "TotalTime": 12345.6,
         "OrganizationRole": "partition-id:reference-data--PersonnelOrganisationRole:rig_contractor:",
         "ServiceType": "partition-id:reference-data--PersonnelServiceType:cementing:",
