@@ -47,6 +47,11 @@
     "osdu:wks:master-data--OperationsReport:1.0.0",
     "osdu:wks:master-data--OperationsReport:1.1.0"
   ],
+  "osdu:wks:master-data--OperationsReport:1.3.0": [
+    "osdu:wks:master-data--OperationsReport:1.0.0",
+    "osdu:wks:master-data--OperationsReport:1.1.0",
+    "osdu:wks:master-data--OperationsReport:1.2.0"
+  ],
   "osdu:wks:master-data--Organisation:1.1.0": [
     "osdu:wks:master-data--Organisation:1.0.0"
   ],

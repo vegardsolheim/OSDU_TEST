@@ -324,6 +324,8 @@ A hole in the ground extending from a point at the earth's surface to the maximu
 | Referred to by | [OperationsReport.1.1.0](OperationsReport.1.1.0.md) | WellboreID | one |  |
 | Referred to by | [OperationsReport.1.2.0](OperationsReport.1.2.0.md) | OperationsActivity[].WellboreID | many (as array) |  |
 | Referred to by | [OperationsReport.1.2.0](OperationsReport.1.2.0.md) | WellboreID | one |  |
+| Referred to by | [OperationsReport.1.3.0](OperationsReport.1.3.0.md) | OperationsActivity[].WellboreID | many (as array) |  |
+| Referred to by | [OperationsReport.1.3.0](OperationsReport.1.3.0.md) | WellboreID | one |  |
 | Referred to by | [PerforationInterval.1.0.0](PerforationInterval.1.0.0.md) | WellboreID | one |  |
 | Referred to by | [PerforationJob.1.0.0](PerforationJob.1.0.0.md) | WellboreID | one |  |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
@@ -343,6 +345,7 @@ A hole in the ground extending from a point at the earth's surface to the maximu
 | Referred to by | [SeismicAcquisitionSurvey.1.2.0](SeismicAcquisitionSurvey.1.2.0.md) | ReceiverConfigurations[].WellboreID | many (as array) |  |
 | Referred to by | [SeismicAcquisitionSurvey.1.3.0](SeismicAcquisitionSurvey.1.3.0.md) | SourceConfigurations[].SourceWellboreID | many (as array) |  |
 | Referred to by | [SeismicAcquisitionSurvey.1.3.0](SeismicAcquisitionSurvey.1.3.0.md) | ReceiverConfigurations[].WellboreID | many (as array) |  |
+| Referred to by | [SoilGasMonitoring.1.0.0](../work-product-component/SoilGasMonitoring.1.0.0.md) | WellboreIDs[] | many (as array) |  |
 | Referred to by | [SurveyProgram.1.0.0](SurveyProgram.1.0.0.md) | WellboreID | one |  |
 | Referred to by | [SurveyProgram.1.1.0](SurveyProgram.1.1.0.md) | WellboreID | one |  |
 | Referred to by | [SurveyProgram.1.1.0](SurveyProgram.1.1.0.md) | SurveySections[].WellboreID | many (as array) |  |

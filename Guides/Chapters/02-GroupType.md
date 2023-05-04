@@ -115,7 +115,10 @@ a hash of the file using the MD5 digest expressed in 32 hexadecimal characters. 
 
 ## 2.4 Work Product Component
 
-Work product components are metadata about the logical concept. Unlike the `dataset` group type, work product components
+![Master WPC Dataset](Illustrations/02/MasterWpcDataset.png)
+
+Work product components are metadata about the digital objects, typically associated with business objects in the
+master-data group type category. Unlike the `dataset` group type, work product components
 describe the business content of a File or FileCollection entity. A work product component may describe a set of files
 when the individual files are not meant to stand on their own but have information about a single logical concept spread
 across more than one file. An example would be a seismic trace dataset that separates its headers from the traces into
@@ -171,7 +174,7 @@ marked relationships (1), (2), (3).
 
 ![Dataset and DDMS content relationships](Illustrations/02/WPC-Content.drawio.png)
 
-- Work product components can have 'files' (1)
+- **Work product components can have 'files' (1)**
 
   `data.Datasets[]` Files, documents, content in general may be associated via dataset group-type relationships. Schemas
   in the dataset group-type provide links to cloud service provider specific locations, accessible via the platform
@@ -195,7 +198,34 @@ marked relationships (1), (2), (3).
 
 </details>
 
-- Work product components can have artefacts (2)
+* _Dataset/File Formats_
+
+  When work-product-components have 'files' (1) as their content, this raises the question of what the structure and
+  format of those files should be. In most cases, any structure and format of file is theoretically supported. However,
+  the OSDU Forum encourages the use of industry standard storage formats to foster platform interoperability, and a part
+  of the
+  formal ["Definition of Done"](https://gitlab.opengroup.org/osdu/json-schemas/-/wikis/Definition%20of%20Done%20criteria)
+  for the Data Definitions & Modeling subcommittee includes defined file templates with each attribute defined. Each
+  dataset type may have one or more pre-existing industry standard formats (e.g. LAS, DLIS, P7, WITSML, SEG-Y), and each
+  may have its pros and cons.
+
+  In case no suitable industry standard is available, or in case a more basic format is preferred, there are other
+  approaches that can reduce the variation of the structure and format of data content:
+
+    1. [OSDU-Forum recommended CSV Templates](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/wikis/Principles-for-Creating-OSDU-CSV-Templates#approved-templates):
+       For certain data types, including WellboreMarkerSet, WellboreTrajectory, PPFG, TubularAssembly, TubularComponent,
+       and TubularUmbilical, the OSDU Forum has defined CSV column names and descriptions. In addition, some
+       work-product-components have a searchable property that exposes which column names are populated within the CSV.
+       When present, this property uses a respective reference value list which should match the CSV column names.
+       For example, [MarkerPropertyType](../../E-R/reference-data/MarkerPropertyType.1.0.0.md) for the CSV columns
+       in [WellboreMarkerSet](../../E-R/work-product-component/WellboreMarkerSet.1.3.0.md)
+       in [TrajectoryStationPropertyType](../../E-R/reference-data/TrajectoryStationPropertyType.1.0.0.md)
+       for [WellboreTrajectory](../../E-R/work-product-component/WellboreTrajectory.1.2.0.md). The
+       work-product-component records hold then a searchable inventory of the available CSV columns.
+    2. Forum-and-system-registered JSON schemas as "content" Group Type: See section [2.6.4 Content](#264-content)
+       for more on this.
+
+- **Work product components can have artefacts (2)**
 
   `data.Artefacts[]` These are files that may be created as part of the ingestion process to expand on the original in some helpful way.
   Examples are renderings from optical character recognition or thumbnail images. Because artifacts are not new business
@@ -226,7 +256,7 @@ marked relationships (1), (2), (3).
 </details>
 
 
-- `data.DDMSDataSets[]` Work product components can have DDMS managed content (3)
+- `data.DDMSDataSets[]` **Work product components can have DDMS managed content (3)**
 
   The content is present in a Domain Data Management Service (DDMS). The values are formed as standard URIs, see
   [RFC 3986, page 16](https://www.rfc-editor.org/rfc/rfc3986#page-16). The URIs assist DDMSs in finding the appropriate
@@ -254,7 +284,7 @@ marked relationships (1), (2), (3).
 
 </details>
 
-- Combinations of content (1) and/or (2) and/or (3)
+- **Combinations of content (1) and/or (2) and/or (3)**
 
   The properties `data.Datasets[]`, `data.Artefacts[]` and `data.DDMSDatasets[]` are all optional, i.e. the arrays can
   be empty or absent altogether. One frequent case is where content only exists in `data.DDMSDatasets[]` as optimized
@@ -288,7 +318,7 @@ marked relationships (1), (2), (3).
 
 </details>
 
-- No content
+- **No content**
 
   Since all properties `data.Datasets[]`, `data.Artefacts[]` and `data.Artefacts[]` are optional, there is a forth case,
   no content at all. Some work-product-components are rich enough to keep all content in the work-product-component
@@ -299,7 +329,7 @@ marked relationships (1), (2), (3).
   and [StratigraphicUnitInterpretation](../../E-R/work-product-component/StratigraphicUnitInterpretation.1.1.0.md) with
   examples in [Stratigraphic Column](../../Examples/WorkedExamples/Reservoir%20Data/Stratigraphy/README.md).
 
-### 2.4.2 Content Transformations
+### 2.4.2 Content and Content Transformations
 
 Consider a work-product-component life cycle:
 
@@ -329,11 +359,8 @@ Consider a work-product-component life cycle:
    Content only becomes generally accessible to applications after parsing files/datasets and creating content in DDMSs.
    The core system service [Register](https://community.opengroup.org/osdu/platform/system/register/-/blob/master/docs/api/register_openapi.yaml)
    holds DDMS and entity-type to API specifications. Typically, the DDMSs allow the creation of sessions to enable bulk
-   content transfer to the DDMS. The DDMS records the existence of content in `data.DDMSDatasets[]`. This triggers the
-   creation of a third version of the work-product-component record.
-
-   Again, in this sequence no new content is created. The DDMS content is merely a transformed version of the same
-   content.
+   content transfer to the DDMS. The storage technology is optimized for the purpose, e.g., Apache Parquet for WellLog
+   curves, OpenVDS/OpenZGY for seismic trace data. The DDMS records the existence of content in `data.DDMSDatasets[]`.
 
 4. **Creative Transformation** &rarr; new work-product-component records
 
@@ -350,6 +377,13 @@ Consider a work-product-component life cycle:
    [Activity](../../E-R/work-product-component/Activity.1.3.0.md) records
    describe further details, see [5.4 Activity](05-Provenance.md#54-activity). In any case, this way it is possible to
    trace the 'creatively transformed' data back to their original content.
+
+More examples of work-product-component usages can be found in
+* [9.2 Seismic Acquisition Survey](./09-SeismicProjectsAndRelatedData.md#92-seismic-acquisition-survey)
+* [9.5 Seismic Project Relationships](./09-SeismicProjectsAndRelatedData.md#95-seismic-project-relationships)
+* in the [WorkedExamples](../../Examples/WorkedExamples) area, specifically:
+  * [Wellbore and WellboreTrajectory](../../Examples/WorkedExamples/WellboreTrajectory/README.md#main-entities)
+  * [WellboreMarkerSet](../../Examples/WorkedExamples/WellboreMarkerSet/README.md#overview-simplified-model)
 
 ## 2.5 Work Product
 

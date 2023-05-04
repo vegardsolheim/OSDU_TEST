@@ -141,6 +141,7 @@ SeismicFieldTraceData  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 SeismicHorizon  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 SeismicLineGeometry  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 SeismicTraceData  →  TechnicalAssurances[].TechnicalAssuranceTypeID
+SoilGasMonitoring  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 StratigraphicColumn  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 StratigraphicColumnRankInterpretation  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 StratigraphicUnitInterpretation  →  TechnicalAssurances[].TechnicalAssuranceTypeID

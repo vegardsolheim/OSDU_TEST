@@ -29,6 +29,9 @@ left to right direction
 class "WorkflowPersonaType" <<reference-data>>
 package "abstract Entities" as Abstract <<frame>>
 {
+abstract "AbstractContact" <<abstract>> {
+OperationsReport  →  JobContact[].WorkflowPersonaTypeID
+}
 abstract "AbstractTechnicalAssurance" <<abstract>> {
 GenericWorkProductComponent  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
 GenericWorkProductComponent  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona
@@ -171,6 +174,8 @@ SeismicLineGeometry  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPers
 SeismicTraceData  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
 SeismicTraceData  →  TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID
 SeismicTraceData  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona
+SoilGasMonitoring  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
+SoilGasMonitoring  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona
 StratigraphicColumn  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
 StratigraphicColumn  →  TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID
 StratigraphicColumn  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona
