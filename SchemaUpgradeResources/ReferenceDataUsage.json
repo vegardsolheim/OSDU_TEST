@@ -2692,7 +2692,7 @@
     "osdu:wks:reference-data--ValueChainStatusType:1.0.1": [
       {
         "Path": "data.NameAlias[].AliasNameTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
       }
     ],
     "osdu:wks:reference-data--VelocityAnalysisMethod:1.0.0": [
@@ -33742,7 +33742,7 @@
     "osdu:wks:reference-data--ValueChainStatusType:1.0.1": [
       {
         "Path": "data.NameAlias[].DefinitionOrganisationID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
       }
     ],
     "osdu:wks:reference-data--VelocityAnalysisMethod:1.0.0": [
