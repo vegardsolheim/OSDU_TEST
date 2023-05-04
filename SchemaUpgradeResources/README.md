@@ -70,6 +70,7 @@ There are 155 configurations defined.
 |[osdu:wks:reference-data--SeismicProcessingStageType:1.0.1](reference-data/SeismicProcessingStageType.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--SeismicWaveType:1.0.1](reference-data/SeismicWaveType.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--SidewallCoreType:1.0.1](reference-data/SidewallCoreType.1.0.1.json)|_Default_|
+|[osdu:wks:reference-data--ValueChainStatusType:1.0.1](reference-data/ValueChainStatusType.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--VelocityAnalysisMethod:1.0.1](reference-data/VelocityAnalysisMethod.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--VelocityDirectionType:1.0.1](reference-data/VelocityDirectionType.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--VerticalMeasurementPath:1.0.1](reference-data/VerticalMeasurementPath.1.0.1.json)|_Default_|

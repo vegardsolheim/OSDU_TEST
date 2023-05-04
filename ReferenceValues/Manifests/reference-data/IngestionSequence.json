@@ -1191,13 +1191,13 @@
     "kind": "reference-data--SchemaUpgradeSpecification:1.0.0",
     "Key": "SchemaUpgradeSpecification.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/SchemaUpgradeSpecification.1.0.0.json",
-    "LastCommitDate": "2023-05-02T07:18:28+00:00"
+    "LastCommitDate": "2023-05-03T10:06:53+00:00"
   },
   {
     "kind": "reference-data--SchemaUpgradeChain:1.0.0",
     "Key": "SchemaUpgradeChain.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/SchemaUpgradeChain.1.0.0.json",
-    "LastCommitDate": "2023-05-02T07:18:28+00:00"
+    "LastCommitDate": "2023-05-03T10:06:53+00:00"
   },
   {
     "kind": "reference-data--SectionType:1.0.0",
@@ -1518,10 +1518,10 @@
     "LastCommitDate": "2022-12-21T08:41:03+01:00"
   },
   {
-    "kind": "reference-data--ValueChainStatusType:1.0.0",
-    "Key": "ValueChainStatusType.1.0.0",
-    "FileName": "ReferenceValues/Manifests/reference-data/FIXED/ValueChainStatusType.1.0.0.json",
-    "LastCommitDate": "2022-01-06T09:31:36+01:00"
+    "kind": "reference-data--ValueChainStatusType:1.0.1",
+    "Key": "ValueChainStatusType.1.0.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/FIXED/ValueChainStatusType.1.0.1.json",
+    "LastCommitDate": "2023-05-03T10:06:53+00:00"
   },
   {
     "kind": "reference-data--VelocityAnalysisMethod:1.0.1",
