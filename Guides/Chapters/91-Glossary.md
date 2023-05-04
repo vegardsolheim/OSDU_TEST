@@ -2462,8 +2462,8 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 
 <a name="Value-Chain-Status-Type"></a>
 * **Value Chain Status Type**<br>
-  (OSDU entity type **ValueChainStatusType** in group-type reference-data) Description: _Phase of the value chain where the custom stratigraphic column has been produced._<br>
-    &rarr; _OSDU types/schemas:_ [reference-data--ValueChainStatusType](../../E-R/reference-data/ValueChainStatusType.1.0.0.md)
+  (OSDU entity type **ValueChainStatusType** in group-type reference-data) Description: _Phase of the value chain to which the referring item has been associated with, e.g., Exploration, Field Development, Production or Late Life._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--ValueChainStatusType](../../E-R/reference-data/ValueChainStatusType.1.0.1.md)
 <a name="Velocity-Analysis-Method"></a>
 * **Velocity Analysis Method**<br>
   (OSDU entity type **VelocityAnalysisMethod** in group-type reference-data) Description: _The process of selecting the optimal wave speed (velocity) to stack or migrate seismic traces._<br>

@@ -3,7 +3,7 @@
   "ReferenceData": [
     {
       "id": "{{NAMESPACE}}:reference-data--ValueChainStatusType:Exploration",
-      "kind": "osdu:wks:reference-data--ValueChainStatusType:1.0.0",
+      "kind": "osdu:wks:reference-data--ValueChainStatusType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -22,22 +22,17 @@
       },
       "data": {
         "Name": "Exploration",
-        "NameAlias": [
-          {
-            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:EQN:"
-          }
-        ],
-        "Description": "Stratigraphic Column used in exploration phase",
+        "Description": "The item referring to this ValueChainStatusType is used in the exploration phase.",
         "Code": "Exploration",
         "AttributionRevision": "1",
         "(COMPANY: insert comment)": "EQN",
-        "Source": "Workbook Published/ValueChainStatusType.1.0.0.xlsx; commit SHA 285303df.",
-        "CommitDate": "2022-01-06T09:31:36+01:00"
+        "Source": "Workbook ReferenceValues/Published/ValueChainStatusType.1.0.1.xlsx; commit SHA 68d8651c.",
+        "CommitDate": "2023-05-03T10:06:53+00:00"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data--ValueChainStatusType:FieldDevelopment",
-      "kind": "osdu:wks:reference-data--ValueChainStatusType:1.0.0",
+      "kind": "osdu:wks:reference-data--ValueChainStatusType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -55,23 +50,18 @@
         ]
       },
       "data": {
-        "Name": "FieldDevelopment",
-        "NameAlias": [
-          {
-            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:EQN:"
-          }
-        ],
-        "Description": "Stratigraphic Column used in field development phase",
+        "Name": "Field Development",
+        "Description": "The item referring to this ValueChainStatusType is used in the development phase.",
         "Code": "FieldDevelopment",
         "AttributionRevision": "1",
         "(COMPANY: insert comment)": "EQN",
-        "Source": "Workbook Published/ValueChainStatusType.1.0.0.xlsx; commit SHA 285303df.",
-        "CommitDate": "2022-01-06T09:31:36+01:00"
+        "Source": "Workbook ReferenceValues/Published/ValueChainStatusType.1.0.1.xlsx; commit SHA 68d8651c.",
+        "CommitDate": "2023-05-03T10:06:53+00:00"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data--ValueChainStatusType:Production",
-      "kind": "osdu:wks:reference-data--ValueChainStatusType:1.0.0",
+      "kind": "osdu:wks:reference-data--ValueChainStatusType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -90,22 +80,17 @@
       },
       "data": {
         "Name": "Production",
-        "NameAlias": [
-          {
-            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:EQN:"
-          }
-        ],
-        "Description": "Stratigraphic Column used in field production phase",
+        "Description": "The item referring to this ValueChainStatusType is used in the production phase.",
         "Code": "Production",
         "AttributionRevision": "1",
         "(COMPANY: insert comment)": "EQN",
-        "Source": "Workbook Published/ValueChainStatusType.1.0.0.xlsx; commit SHA 285303df.",
-        "CommitDate": "2022-01-06T09:31:36+01:00"
+        "Source": "Workbook ReferenceValues/Published/ValueChainStatusType.1.0.1.xlsx; commit SHA 68d8651c.",
+        "CommitDate": "2023-05-03T10:06:53+00:00"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data--ValueChainStatusType:LateLife",
-      "kind": "osdu:wks:reference-data--ValueChainStatusType:1.0.0",
+      "kind": "osdu:wks:reference-data--ValueChainStatusType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -123,18 +108,13 @@
         ]
       },
       "data": {
-        "Name": "LateLife",
-        "NameAlias": [
-          {
-            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:EQN:"
-          }
-        ],
-        "Description": "Stratigraphic Column used in field late life phase",
+        "Name": "Late Life",
+        "Description": "The item referring to this ValueChainStatusType is used in the late life phase.",
         "Code": "LateLife",
         "AttributionRevision": "1",
         "(COMPANY: insert comment)": "EQN",
-        "Source": "Workbook Published/ValueChainStatusType.1.0.0.xlsx; commit SHA 285303df.",
-        "CommitDate": "2022-01-06T09:31:36+01:00"
+        "Source": "Workbook ReferenceValues/Published/ValueChainStatusType.1.0.1.xlsx; commit SHA 68d8651c.",
+        "CommitDate": "2023-05-03T10:06:53+00:00"
       }
     }
   ]

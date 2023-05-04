@@ -222,7 +222,7 @@ marked relationships (1), (2), (3).
        in [TrajectoryStationPropertyType](../../E-R/reference-data/TrajectoryStationPropertyType.1.0.0.md)
        for [WellboreTrajectory](../../E-R/work-product-component/WellboreTrajectory.1.2.0.md). The
        work-product-component records hold then a searchable inventory of the available CSV columns.
-    2. Forum-and-system-registered JSON schemas as "content" Group Type: See section [2.6.4 Content](#264-content)
+    2. Forum-and-system-registered JSON schemas as "content" Group Type: See section [2.4.1 Content](#241-content)
        for more on this.
 
 - **Work product components can have artefacts (2)**

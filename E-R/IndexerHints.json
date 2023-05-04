@@ -1863,6 +1863,9 @@
   "osdu:wks:reference-data--ValueChainStatusType:1.0.0": {
     "data.NameAlias[]": "nested"
   },
+  "osdu:wks:reference-data--ValueChainStatusType:1.0.1": {
+    "data.NameAlias[]": "nested"
+  },
   "osdu:wks:reference-data--VelocityAnalysisMethod:1.0.0": {
     "data.NameAlias[]": "nested"
   },
