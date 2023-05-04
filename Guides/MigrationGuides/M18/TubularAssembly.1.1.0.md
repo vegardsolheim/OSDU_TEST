@@ -12,7 +12,7 @@ Changes between [osdu:wks:work-product-component--TubularAssembly:1.1.0](../../.
 
 |Cumulative Name|Value Type|Title|Description|Migration/Recommendation|
 |-----|-----|-----|-----|-----|
-|_data.TubularAssemblyStatus_|_object_|_TubularAssemblyStatus_|_Reflects the current status of the Assembly - as 'installed', 'pulled', 'planned',... - Applicable to tubing/completions as opposed to drillstrings. Historical states are recorded in TublarAssemblyStates._|Changed|
+|_data.TubularAssemblyStatus_|_object_|_TubularAssemblyStatus_|_Reflects the current status of the Assembly - as 'installed', 'pulled', 'planned',... - Applicable to tubing/completions as opposed to drillstrings. Historical states are recorded in TubularAssemblyStates._|Changed|
 |_data.TubularAssemblyStates[]_|_object_|_TubularAssemblyStatus_|_The full record of historical and current states of the Assembly. The current active state is recorded in TubularAssemblyStatus. Fragment Description: Record that reflects the status of the Assembly - as 'installed', 'pulled', 'planned',... - Applicable to tubing/completions as opposed to drillstrings_|Added property|
 |data.TubularAssemblyStates[].StatusTypeID &rarr; [TubularAssemblyStatusType](../../../E-R/reference-data/TubularAssemblyStatusType.1.0.0.md)|string|Status Type Id|SRN of a reference value status type|Added property|
 |data.TubularAssemblyStates[].Description|string|Description|Used to describe the reason of Activity - such as cut/pull, pulling,|Added property|
