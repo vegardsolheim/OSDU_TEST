@@ -274,6 +274,8 @@ Well Tubular data contains information on the tubular assemblies and their compo
 | Referred to by | [OperationsReport.1.1.0](../master-data/OperationsReport.1.1.0.md) | OperationsActivity[].TubularID | many (as array) |  |
 | Referred to by | [OperationsReport.1.2.0](../master-data/OperationsReport.1.2.0.md) | DrillActivity[].TubularID | many (as array) |  |
 | Referred to by | [OperationsReport.1.2.0](../master-data/OperationsReport.1.2.0.md) | OperationsActivity[].TubularID | many (as array) |  |
+| Referred to by | [OperationsReport.1.3.0](../master-data/OperationsReport.1.3.0.md) | DrillActivity[].TubularID | many (as array) |  |
+| Referred to by | [OperationsReport.1.3.0](../master-data/OperationsReport.1.3.0.md) | OperationsActivity[].TubularID | many (as array) |  |
 | Referred to by | [PerforationJob.1.0.0](../master-data/PerforationJob.1.0.0.md) | WellboreTubularID | one |  |
 | Referred to by | [PersistedCollection.1.0.0](PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.1.0](PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |

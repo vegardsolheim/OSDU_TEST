@@ -1766,7 +1766,7 @@
       "osdu:wks:work-product-component--TubularAssembly:1.2.0": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
-          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
         }
       ],
       "osdu:wks:work-product-component--TubularComponent:1.0.0": [
@@ -1790,7 +1790,7 @@
       "osdu:wks:work-product-component--TubularExternalComponent:1.0.0": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
-          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
         }
       ],
       "osdu:wks:work-product-component--TubularUmbilical:1.0.0": [

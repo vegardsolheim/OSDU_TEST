@@ -12,6 +12,8 @@ Changes between [osdu:wks:master-data--OperationsReport:1.2.0](../../../E-R/mast
 
 |Cumulative Name|Value Type|Title|Description|Migration/Recommendation|
 |-----|-----|-----|-----|-----|
+|~~data.DrillActivity[].TubularID &rarr; [TubularAssembly](../../../E-R/work-product-component/TubularAssembly.1.1.0.md)~~|~~string~~|~~Tubular ID~~|~~DEPRECATED: Use data.OperationsActivity.TubularID instead. A pointer to the tubular object related to this activity. Not the Hole Section that you are operating within.~~|Added property|
+|data.OperationsActivity[].TubularID &rarr; [TubularAssembly](../../../E-R/work-product-component/TubularAssembly.1.1.0.md)|string|Tubular ID|A pointer to the tubular object related to this activity. Not the Hole Section that you are operating within.|Added property|
 |data.Personnel[].HeadCount|number|Head Count|Number of persons on board or on location for the selected company/organization. HeadCount should be reported as a non-negative integer.|Changed|
 |data.Inventory[].Name|string|Name|Name or type of inventory item.|Added property|
 |~~data.Inventory[].ItemName~~|~~number~~|~~Item Name~~|~~DEPRECATED: This property is incorrectly defined as a number, please use the Name property instead. Name or type of inventory item.~~|Deprecated|
