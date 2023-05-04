@@ -362,6 +362,7 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [UnitOfMeasureConfiguration.1.0.0](../reference-data/UnitOfMeasureConfiguration.1.0.0.md) | allOf | one |  |
 | Included by | [UnitQuantity.1.0.0](../reference-data/UnitQuantity.1.0.0.md) | allOf | one |  |
 | Included by | [ValueChainStatusType.1.0.0](../reference-data/ValueChainStatusType.1.0.0.md) | allOf | one |  |
+| Included by | [ValueChainStatusType.1.0.1](../reference-data/ValueChainStatusType.1.0.1.md) | allOf | one |  |
 | Included by | [VelocityAnalysisMethod.1.0.0](../reference-data/VelocityAnalysisMethod.1.0.0.md) | allOf | one |  |
 | Included by | [VelocityAnalysisMethod.1.0.1](../reference-data/VelocityAnalysisMethod.1.0.1.md) | allOf | one |  |
 | Included by | [VelocityDirectionType.1.0.0](../reference-data/VelocityDirectionType.1.0.0.md) | allOf | one |  |

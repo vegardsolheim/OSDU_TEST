@@ -12121,10 +12121,10 @@
       },
       "data": {
         "Name": "ValueChainStatusType",
-        "Description": "Phase of the value chain where the custom stratigraphic column has been produced.",
+        "Description": "Phase of the value chain to which the referring item has been associated with, e.g., Exploration, Field Development, Production or Late Life.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/ValueChainStatusType.1.0.0.json",
-        "SchemaKind": "osdu:wks:reference-data--ValueChainStatusType:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/ValueChainStatusType.1.0.1.json",
+        "SchemaKind": "osdu:wks:reference-data--ValueChainStatusType:1.0.1",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [

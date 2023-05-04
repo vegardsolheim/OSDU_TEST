@@ -1235,7 +1235,7 @@ Changes to entity schemas:
        disclose mud/fluid and conveyance method during
        logging. [Migration guide for WellLog:1.3.0](../Guides/MigrationGuides/M17/WellLog.1.2.0.md).
 
-# Snapshot 2023-03-17 towards M18)
+# Snapshot 2023-03-17 (towards M18)
 
 Detailed report of changes _after_ [2023-03-17](./_ChangeReports/ChangeReport-2023-03-17.md).
 
@@ -1285,11 +1285,13 @@ Detailed report of changes _after_ [2023-03-17](./_ChangeReports/ChangeReport-20
         1. [`osdu:wks:reference-data--IndexPropertyPathConfiguration.1.0.0`](./reference-data/IndexPropertyPathConfiguration.1.0.0.md)
            and [worked examples](../Examples/WorkedExamples/IndexExtensions/README.md). No content is currently shipped.
            Content, i.e. de-normalizations, will be defined by the consumer community.
-   4. **External Data Sources**<br>
-      Support for master data instance mapping by defining matching rules. This is facilitated by the new, LOCAL
-      reference value
-      list [`osdu:wks:reference-data--ParentMatchingRuleSets:1.0.0`](./reference-data/ParentMatchingRuleSets.1.0.0.md).
-   5. **Environmental Monitoring**<br> introduces the following new reference value lists to support SoilGasMonitoring:
+    4. **External Data Sources**<br>
+       Support for master data instance mapping by defining matching rules. This is facilitated by the new, LOCAL
+       reference value
+       list [`osdu:wks:reference-data--ParentMatchingRuleSets:1.0.0`](./reference-data/ParentMatchingRuleSets.1.0.0.md). 
+    5. Description changes to [`osdu:wks:reference-data--ValueChainStatusType:1.0.1`](./reference-data/ValueChainStatusType.1.0.1.md) 
+       schema and [values](../Guides/MigrationGuides/M18/ValueChainStatusType.1.0.0.md).
+    6. **Environmental Monitoring**<br> introduces the following new reference value lists to support SoilGasMonitoring:
        1. [`osdu:wks:reference-data--SoilGasAnalysisType:1.0.0`](./reference-data/SoilGasAnalysisType.1.0.0.md)
           _Analytical method used by laboratory to complete soil gas analysis testing._
        2. [`osdu:wks:reference-data--SoilGasApplication:1.0.0`](./reference-data/SoilGasApplication.1.0.0.md) _The soil
