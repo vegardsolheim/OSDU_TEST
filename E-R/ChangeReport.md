@@ -1235,7 +1235,7 @@ Changes to entity schemas:
        disclose mud/fluid and conveyance method during
        logging. [Migration guide for WellLog:1.3.0](../Guides/MigrationGuides/M17/WellLog.1.2.0.md).
 
-# Snapshot 2023-03-17 towards M18)
+# Snapshot 2023-03-17 (towards M18)
 
 Detailed report of changes _after_ [2023-03-17](./_ChangeReports/ChangeReport-2023-03-17.md).
 
