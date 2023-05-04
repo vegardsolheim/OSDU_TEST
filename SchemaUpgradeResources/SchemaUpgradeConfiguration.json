@@ -2,6 +2,9 @@
   "osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.1.0": [
     "osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.0.0"
   ],
+  "osdu:wks:dataset--FileCollection.SEGD:1.1.0": [
+    "osdu:wks:dataset--FileCollection.SEGD:1.0.0"
+  ],
   "osdu:wks:dataset--FileCollection.SEGY:1.1.0": [
     "osdu:wks:dataset--FileCollection.SEGY:1.0.0"
   ],
