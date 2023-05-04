@@ -178,6 +178,8 @@ The IADC list of reasons why a bit might have been pulled
 | Referred to by | [OperationsReport.1.1.0](../master-data/OperationsReport.1.1.0.md) | BitRecord[].FinalConditionReason | many (as array) |  |
 | Referred to by | [OperationsReport.1.2.0](../master-data/OperationsReport.1.2.0.md) | BitRecord[].InitialConditionReason | many (as array) |  |
 | Referred to by | [OperationsReport.1.2.0](../master-data/OperationsReport.1.2.0.md) | BitRecord[].FinalConditionReason | many (as array) |  |
+| Referred to by | [OperationsReport.1.3.0](../master-data/OperationsReport.1.3.0.md) | BitRecord[].InitialConditionReason | many (as array) |  |
+| Referred to by | [OperationsReport.1.3.0](../master-data/OperationsReport.1.3.0.md) | BitRecord[].FinalConditionReason | many (as array) |  |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 

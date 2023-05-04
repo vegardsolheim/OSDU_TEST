@@ -29,6 +29,9 @@ left to right direction
 class "WorkflowPersonaType" <<reference-data>>
 package "abstract Entities" as Abstract <<frame>>
 {
+abstract "AbstractContact" <<abstract>> {
+OperationsReport  →  JobContact[].WorkflowPersonaTypeID
+}
 abstract "AbstractTechnicalAssurance" <<abstract>> {
 GenericWorkProductComponent  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
 GenericWorkProductComponent  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona
