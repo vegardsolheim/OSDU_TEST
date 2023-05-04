@@ -1191,13 +1191,13 @@
     "kind": "reference-data--SchemaUpgradeSpecification:1.0.0",
     "Key": "SchemaUpgradeSpecification.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/SchemaUpgradeSpecification.1.0.0.json",
-    "LastCommitDate": "2023-05-02T06:14:17+00:00"
+    "LastCommitDate": "2023-05-02T07:18:28+00:00"
   },
   {
     "kind": "reference-data--SchemaUpgradeChain:1.0.0",
     "Key": "SchemaUpgradeChain.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/SchemaUpgradeChain.1.0.0.json",
-    "LastCommitDate": "2023-05-02T06:14:17+00:00"
+    "LastCommitDate": "2023-05-02T07:18:28+00:00"
   },
   {
     "kind": "reference-data--SectionType:1.0.0",
@@ -1476,24 +1476,6 @@
     "LastCommitDate": "2021-04-12T20:33:02+02:00"
   },
   {
-    "kind": "reference-data--TubularExtCompAttachMechanism:1.0.0",
-    "Key": "TubularExtCompAttachMechanism.1.0.0",
-    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/TubularExtCompAttachMechanism.1.0.0.json",
-    "LastCommitDate": "2023-05-02T16:40:52+00:00"
-  },
-  {
-    "kind": "reference-data--TubularExtCompAttachPattern:1.0.0",
-    "Key": "TubularExtCompAttachPattern.1.0.0",
-    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/TubularExtCompAttachPattern.1.0.0.json",
-    "LastCommitDate": "2023-05-02T16:40:52+00:00"
-  },
-  {
-    "kind": "reference-data--TubularExtCompType:1.0.0",
-    "Key": "TubularExtCompType.1.0.0",
-    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/TubularExtCompType.1.0.0.json",
-    "LastCommitDate": "2023-05-02T16:40:52+00:00"
-  },
-  {
     "kind": "reference-data--TubularMaterialType:1.0.0",
     "Key": "TubularMaterialType.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/TubularMaterialType.1.0.0.json",
@@ -1707,6 +1689,6 @@
     "kind": "reference-data--ReferenceValueUpgradeLookUp:1.0.0",
     "Key": "ReferenceValueUpgradeLookUp.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/ReferenceValueUpgradeLookUp.1.0.0.json",
-    "LastCommitDate": "2023-05-02T06:14:17+00:00"
+    "LastCommitDate": "2023-05-02T07:18:28+00:00"
   }
 ]
