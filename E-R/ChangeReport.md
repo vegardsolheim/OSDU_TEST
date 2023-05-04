@@ -1260,9 +1260,16 @@ Detailed report of changes _after_ [2023-03-17](./_ChangeReports/ChangeReport-20
        supporting external components, also known as jewellery. The new type refers to three new reference value lists, see below.
     2. Updated [`osdu:wks:work-product-component--TubularAssembly:1.2.0`]()
        with an array of historical TubularAssemblyStates in addition to the current TubularAssemblyStatus.
-    3. Correction of [`osdu:wks:master-data--OperationsReport:1.3.0`](./master-data/OperationsReport.1.3.0.md), 
+    3. Correction of [`osdu:wks:master-data--OperationsReport:1.3.0`](./master-data/OperationsReport.1.3.0.md),
        see [migration information](../Guides/MigrationGuides/M18/OperationsReport.1.2.0.md) for details.
-4. **Reference Data**
+4. **Environmental Monitoring**<br>
+   New work-product-component [`osdu:wks:work-product-component--SoilGasMonitoring:1.0.0`](./work-product-component/SoilGasMonitoring.1.0.0.md)
+   _a type of environmental monitoring. Environment monitoring consists of tools, techniques and processes designed to
+   observe an environment and characterise its quality for the purpose of accurately quantifying the impact an activity
+   has on an environment. Other environmental monitoring types or techniques include air, water, contamination and
+   erosion monitoring. And data is typically comprised of baseline and subsequent temporal data sets._ The new type
+   refers to three new reference value lists, see below.
+5. **Reference Data**
     1. PPDM takes over governance for the following reference value lists by adjusting the list description and the
        correction/augmentation of values:
         1. [`osdu:wks:reference-data--GrainDensityMeasurementType:1.0.1`](./reference-data/GrainDensityMeasurementType.1.0.1.md),
@@ -1285,12 +1292,20 @@ Detailed report of changes _after_ [2023-03-17](./_ChangeReports/ChangeReport-20
     4. **External Data Sources**<br>
        Support for master data instance mapping by defining matching rules. This is facilitated by the new, LOCAL
        reference value
-       list [`osdu:wks:reference-data--ParentMatchingRuleSets:1.0.0`](./reference-data/ParentMatchingRuleSets.1.0.0.md). 
-    5. Reference lists for **TubularExternalComponent**
+       list [`osdu:wks:reference-data--ParentMatchingRuleSets:1.0.0`](./reference-data/ParentMatchingRuleSets.1.0.0.md).
+    5. **Environmental Monitoring**<br> introduces the following new reference value lists to support SoilGasMonitoring:
+       1. [`osdu:wks:reference-data--SoilGasAnalysisType:1.0.0`](./reference-data/SoilGasAnalysisType.1.0.0.md)
+          _Analytical method used by laboratory to complete soil gas analysis testing._
+       2. [`osdu:wks:reference-data--SoilGasApplication:1.0.0`](./reference-data/SoilGasApplication.1.0.0.md) _The soil
+          gas application or situational setting that the data is being used for or acquired within. Examples include
+          carbon capture & storage, depleted oil or gas field, water reservoir, producing oil or gas, fracking, etc._
+       3. [`osdu:wks:reference-data--SoilGasSamplingMethod:1.0.0`](./reference-data/SoilGasSamplingMethod.1.0.0.md)
+          _Methodology detailing how the soil gas sample was acquired._
+    6. Reference lists for **TubularExternalComponent**
        1. [`osdu:wks:reference-data--TubularExtCompAttachMechanism:1.0.0`](./reference-data/TubularExtCompAttachMechanism.1.0.0.md) _List of methods used to attach external components to a tubular assembly._
        2. [`osdu:wks:reference-data--TubularExtCompAttachPattern:1.0.0`](./reference-data/TubularExtCompAttachPattern.1.0.0.md) _List of external component placement patterns which describe frequency of the equipment being installed onto the tubular assembly._
        3. [`osdu:wks:reference-data--TubularExtCompType:1.0.0`](./reference-data/TubularExtCompType.1.0.0.md) _List of tubular assembly external component (equipment) types for drilling, casing/liner and completion assemblies._
-4. **New `dataset` Entities (Energistics, HDF)**<br>
+7. **New `dataset` Entities (Energistics, HDF)**<br>
     1. [`osdu:wks:dataset--File.EML:1.0.0`](./dataset/File.EML.1.0.0.md)
     2. [`osdu:wks:dataset--File.HDF5:1.0.0`](./dataset/File.HDF5.1.0.0.md)
     3. [`osdu:wks:dataset--File.PRODML:1.0.0`](./dataset/File.PRODML.1.0.0.md)
