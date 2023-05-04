@@ -171,6 +171,9 @@
   "osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.0.0": {
     "data.DatasetProperties.FileSourceInfos[]": "object"
   },
+  "osdu:wks:dataset--FileCollection.EPC:1.0.0": {
+    "data.DatasetProperties.EPCExternalParts[]": "nested"
+  },
   "osdu:wks:dataset--FileCollection.Esri.Shape:1.0.0": {
     "data.DatasetProperties.FileSourceInfos[]": "object"
   },
@@ -493,6 +496,29 @@
     "data.GasReading[]": "object"
   },
   "osdu:wks:master-data--OperationsReport:1.2.0": {
+    "data.NameAliases[]": "nested",
+    "data.GeoContexts[]": "nested",
+    "data.BitRecord[]": "object",
+    "data.DrillActivity[]": "object",
+    "data.DrillActivity[].ProprietaryActivityCode[]": "object",
+    "data.OperationsActivity[]": "object",
+    "data.OperationsActivity[].ProprietaryActivityCode[]": "object",
+    "data.WellboreAlias[]": "object",
+    "data.StatusInfo[]": "object",
+    "data.TimedComments[]": "object",
+    "data.Weather[]": "object",
+    "data.Personnel[]": "object",
+    "data.PumpOp[]": "object",
+    "data.MudVolume[]": "object",
+    "data.Inventory[]": "object",
+    "data.Cost[]": "object",
+    "data.HSE[]": "object",
+    "data.Incident[]": "object",
+    "data.MudLosses[]": "object",
+    "data.JobContact[]": "object",
+    "data.GasReading[]": "object"
+  },
+  "osdu:wks:master-data--OperationsReport:1.3.0": {
     "data.NameAliases[]": "nested",
     "data.GeoContexts[]": "nested",
     "data.BitRecord[]": "object",
@@ -1418,6 +1444,11 @@
   },
   "osdu:wks:reference-data--ParameterType:1.0.0": {
     "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--ParentMatchingRuleSets:1.0.0": {
+    "data.NameAlias[]": "nested",
+    "data.MatchingRuleSets[]": "object",
+    "data.MatchingRuleSets[].Conditions[]": "object"
   },
   "osdu:wks:reference-data--PerforationCentralizationMethodType:1.0.0": {
     "data.NameAlias[]": "nested"

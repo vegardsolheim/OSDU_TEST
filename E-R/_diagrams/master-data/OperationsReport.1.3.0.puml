@@ -1,0 +1,133 @@
+@startuml
+hide methods
+skinparam groupInheritance 2
+skinparam class {
+    ArrowColor Black
+    BorderColor Black
+    BackgroundColor<<master-data>> LightSalmon
+    BackgroundColor<<work-product-component>> Gold
+    BackgroundColor<<abstract>> LightSteelBlue
+    BackgroundColor<<dataset>> Ivory
+    BackgroundColor<<reference-data>> Turquoise
+    BackgroundColor<<Abstraction>> LightSkyBlue
+    BackgroundColor<<error>> Red
+    BackgroundColor<<Activity>> LightSkyBlue
+    BackgroundColor<<ReferenceType>> LightSkyBlue
+    BackgroundColor<<WorkProductComponent>> LightSkyBlue
+    BackgroundColor<<Project>> LightSkyBlue
+    BackgroundColor<<File>> LightSkyBlue
+    BackgroundColor<<FileCollection>> LightSkyBlue
+    BackgroundColor<<MasterData>> LightSkyBlue
+    BackgroundColor<<nested array>> WhiteSmoke
+    BackgroundColor<<nested>> WhiteSmoke
+    packageStyle rectangle
+}
+package "OperationsReport Outgoing Relationships View" <<rectangle>>
+{
+class "<size:36>OperationsReport</size>" as OperationsReport <<master-data>>
+class "Basin" <<master-data>>
+abstract "GeoContexts[]" <<nested array>>
+"OperationsReport" *-- "*" "GeoContexts[]"
+"GeoContexts[]" --> "1" "Basin" : "BasinID"
+class "Field" <<master-data>>
+"GeoContexts[]" --> "1" "Field" : "FieldID"
+class "FluidsReport" <<master-data>>
+"OperationsReport" --> "*" "FluidsReport" : "FluidsIDs[]"
+class "GeoPoliticalEntity" <<master-data>>
+"GeoContexts[]" --> "1" "GeoPoliticalEntity" : "GeoPoliticalEntityID"
+class "Organisation" <<master-data>>
+"OperationsReport" --> "1" "Organisation" : "CustomerId\nStewardingCompanyID\nStewardingCompanyTeamID"
+abstract "DrillActivity[]" <<nested array>>
+"OperationsReport" *-- "*" "DrillActivity[]"
+"DrillActivity[]" --> "1" "Organisation" : "OperatorID\nServiceProviderID"
+abstract "Incident[]" <<nested array>>
+"OperationsReport" *-- "*" "Incident[]"
+"Incident[]" --> "1" "Organisation" : "OrganisationID"
+abstract "JobContact[]" <<nested array>>
+"OperationsReport" *-- "*" "JobContact[]"
+"JobContact[]" --> "1" "Organisation" : "OrganisationID"
+abstract "NameAliases[]" <<nested array>>
+"OperationsReport" *-- "*" "NameAliases[]"
+"NameAliases[]" --> "1" "Organisation" : "DefinitionOrganisationID"
+abstract "OperationsActivity[]" <<nested array>>
+"OperationsReport" *-- "*" "OperationsActivity[]"
+"OperationsActivity[]" --> "1" "Organisation" : "OperatorID\nServiceProviderID"
+abstract "Personnel[]" <<nested array>>
+"OperationsReport" *-- "*" "Personnel[]"
+"Personnel[]" --> "1" "Organisation" : "OrganizationID"
+class "Play" <<master-data>>
+"GeoContexts[]" --> "1" "Play" : "PlayID"
+class "Prospect" <<master-data>>
+"GeoContexts[]" --> "1" "Prospect" : "ProspectID"
+class "WellActivity" <<master-data>>
+"OperationsReport" --> "1" "WellActivity" : "WellActivityID"
+class "Wellbore" <<master-data>>
+"OperationsActivity[]" --> "1" "Wellbore" : "WellboreID"
+"OperationsReport" --> "1" "Wellbore" : "WellboreID"
+class "Document" <<work-product-component>>
+"DrillActivity[]" --> "*" "Document" : "AttachmentIDs[]"
+"OperationsActivity[]" --> "*" "Document" : "AttachmentIDs[]"
+class "PPFGDataset" <<work-product-component>>
+"OperationsReport" --> "*" "PPFGDataset" : "PorePressure[]"
+class "TubularAssembly" <<work-product-component>>
+"DrillActivity[]" --> "1" "TubularAssembly" : "TubularID"
+"OperationsActivity[]" --> "1" "TubularAssembly" : "TubularID"
+
+class "Reference Data Relationships" <<reference-data>> {
+==
+"data.BitRecord[].FinalConditionDull" → BitDullCode
+"data.BitRecord[].FinalConditionReason" → BitReasonPulled
+"data.BitRecord[].InitialConditionDull" → BitDullCode
+"data.BitRecord[].InitialConditionReason" → BitReasonPulled
+"data.BitRecord[].TypeBit" → BitType
+==
+"data.Cost[].ActivityPhaseID" → WellActivityPhaseType
+"data.Cost[].ProductType" → WellSiteProductType
+==
+"data.DrillActivity[].ActivityCodeID" → ActivityCode
+"data.DrillActivity[].ActivityOutcomeDetailID" → ActivityOutcomeDetail
+"data.DrillActivity[].ActivityOutcomeID" → ActivityOutcome
+"data.DrillActivity[].TypeActivityClassID" → DrillingActivityClassType
+==
+"data.GasReading[].ReadingType" → GasReadingType
+==
+"data.GeoContexts[].GeoTypeID" → BasinType
+"data.GeoContexts[].GeoTypeID" → GeoPoliticalEntityType
+"data.GeoContexts[].GeoTypeID" → PlayType
+"data.GeoContexts[].GeoTypeID" → ProspectType
+==
+"data.JobContact[].DataGovernanceRoleTypeID" → DataGovernanceRoleType
+"data.JobContact[].RoleTypeID" → ContactRoleType
+"data.JobContact[].WorkflowPersonaTypeID" → WorkflowPersonaType
+==
+"data.NameAliases[].AliasNameTypeID" → AliasNameType
+"data.NameAliases[].DefinitionOrganisationID" → StandardsOrganisation
+==
+"data.OperationsActivity[].ActivityCodeID" → ActivityCode
+"data.OperationsActivity[].ActivityOutcomeDetailID" → ActivityOutcomeDetail
+"data.OperationsActivity[].ActivityOutcomeID" → ActivityOutcome
+"data.OperationsActivity[].TypeActivityClassID" → DrillingActivityClassType
+==
+"data.Personnel[].OrganizationRole" → PersonnelOrganisationRole
+"data.Personnel[].ServiceType" → PersonnelServiceType
+==
+"data.PumpOp[].OperationType" → PumpOpType
+==
+"data.SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID" → CoordinateReferenceSystem
+"data.SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID" → CoordinateReferenceSystem
+"data.SpatialLocation.AsIngestedCoordinates.VerticalUnitID" → UnitOfMeasure
+==
+"data.SpatialLocation.QualitativeSpatialAccuracyTypeID" → QualitativeSpatialAccuracyType
+"data.SpatialLocation.QuantitativeAccuracyBandID" → QuantitativeAccuracyBand
+"data.SpatialLocation.SpatialGeometryTypeID" → SpatialGeometryType
+"data.SpatialLocation.SpatialParameterTypeID" → SpatialParameterType
+==
+"data.TechnicalAssuranceTypeID" → TechnicalAssuranceType
+==
+"data.Weather[].WeatherType" → WeatherType
+}
+"OperationsReport" .up.> "Reference Data Relationships"
+abstract "AbstractMaster" <<Abstraction>>
+"OperationsReport" -right-|>  "AbstractMaster"
+}
+@enduml

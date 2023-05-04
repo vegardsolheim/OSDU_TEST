@@ -1,6 +1,6 @@
 {
   "id": "partition-id:master-data--OperationsReport:292b3eb6-4e71-5b07-939a-fc50bfdabe3a",
-  "kind": "osdu:wks:master-data--OperationsReport:1.2.0",
+  "kind": "osdu:wks:master-data--OperationsReport:1.3.0",
   "version": 1562066009929332,
   "acl": {
     "owners": [
@@ -633,7 +633,7 @@
     "Personnel": [
       {
         "OrganizationID": "partition-id:master-data--Organisation:SomeUniqueOrganisationID:",
-        "HeadCount": 12345.6,
+        "HeadCount": 4,
         "TotalTime": 12345.6,
         "OrganizationRole": "partition-id:reference-data--PersonnelOrganisationRole:rig_contractor:",
         "ServiceType": "partition-id:reference-data--PersonnelServiceType:cementing:",
@@ -686,7 +686,7 @@
         "CostOfItem": 12345.6,
         "VolumeItem": 12345.6,
         "WeightItem": 12345.6,
-        "ItemName": 12345.6,
+        "Name": "Example Inventory Name",
         "PricePerUnit": 12345.6,
         "TotalQuantityAdjustment": 12345.6,
         "TotalQuantityOnLocation": 12345.6,

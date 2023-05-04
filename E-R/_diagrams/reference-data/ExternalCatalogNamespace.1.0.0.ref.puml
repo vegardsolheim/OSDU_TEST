@@ -38,8 +38,11 @@ NamespaceID
 class "ExternalUnitQuantity" <<reference-data>> {
 NamespaceID
 }
+class "ParentMatchingRuleSets" <<reference-data>> {
+NamespaceID
 }
-"ReferenceData" -->  "ExternalCatalogNamespace" 
+}
+"ReferenceData" -->  "ExternalCatalogNamespace"
 abstract "AbstractReferenceType" <<Abstraction>>
 "ExternalCatalogNamespace" -right-|>  "AbstractReferenceType"
 }
