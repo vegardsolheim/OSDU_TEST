@@ -1273,7 +1273,7 @@ Detailed report of changes _after_ [2023-03-17](./_ChangeReports/ChangeReport-20
    erosion monitoring. And data is typically comprised of baseline and subsequent temporal data sets._ The new type
    refers to three new reference value lists, see below.
 5. **Reference Data**
-    1. PPDM takes over governance for the following reference value lists by adjusting the list description and the
+    1. **PPDM** takes over governance for the following reference value lists by adjusting the list description and the
        correction/augmentation of values:
         1. [`osdu:wks:reference-data--GrainDensityMeasurementType:1.0.1`](./reference-data/GrainDensityMeasurementType.1.0.1.md),
            detailed [list of changes here](../Guides/MigrationGuides/M18/GrainDensityMeasurementType.1.0.0.md).
@@ -1282,6 +1282,8 @@ Detailed report of changes _after_ [2023-03-17](./_ChangeReports/ChangeReport-20
         3. [`osdu:wks:reference-data--WellboreReason:1.0.1`](./reference-data/WellboreReason.1.0.1.md), the previous
            version was still under 'Authoring', which allows the removal of values not endorsed by
            PPDM. [Detailed list of changes here](../Guides/MigrationGuides/M18/WellboreReason.1.0.0.md).
+        4. **Update:** [`osdu:wks:reference-data--QuantitativeAccuracyBand:1.0.0`](./reference-data/QuantitativeAccuracyBand.1.0.0.md) 
+           with changes to codes documented in [migration instructions](../Guides/MigrationGuides/M18/QuantitativeAccuracyBand.1.0.0.md).
     2. OSDU reference value list augmentations:
         1. [`osdu:wks:reference-data--EncodingFormatType:1.0.0`](../Guides/MigrationGuides/M18/EncodingFormatType.1.0.0.md)
            with new values for datasets previously not explicitly supported.
