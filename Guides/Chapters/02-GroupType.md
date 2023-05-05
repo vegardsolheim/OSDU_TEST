@@ -165,7 +165,7 @@ two or more separate files. These are some characteristics of work product compo
   Then no dataset records would be associated with the work product-component. Examples for such cases are
   work-product-components with content managed in a time-series database acting as DDMS.
 
-### 2.4.1 Content
+### 2.4.1 Content References
 
 Work product components are meta-data about _content_. There are multiple ways to relate content. All options are
 provided via properties in the [AbstractWPCGroupType](../../E-R/abstract/AbstractWPCGroupType.1.1.0.md) schema fragment,

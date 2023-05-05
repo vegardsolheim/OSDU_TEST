@@ -1174,7 +1174,7 @@ Changes to entity schemas:
    extensions:
     1. New `DDMSDatasets[]` property to record 'optimized content' in addition to existing 'original
        content' (`Datasets[]`) and derived artefacts (Artefacts[]). Details are explained in
-       the [Schema Usage Guide](../Guides/Chapters/02-GroupType.md#241-content).
+       the [Schema Usage Guide](../Guides/Chapters/02-GroupType.md#241-content-references).
     2. New `NameAliases[]` referring to [AbstractAliasNames](abstract/AbstractAliasNames.1.0.0.md), adding the same
        support for alias names as for all master-data.
     3. Including the extended version of [AbstractTechnicalAssurance](./abstract/AbstractTechnicalAssurance.1.1.0.md).
@@ -1245,6 +1245,9 @@ Detailed report of changes _after_ [2023-03-17](./_ChangeReports/ChangeReport-20
        (`ArtefactRole:ContentMetadata`) for histograms, which received their own content schema due to the lack of an
        industry standard:
     2. [`osdu:wks:content--SeismicHistogram:1.0.0`](./content/SeismicHistogram.1.0.0.md) - the content schema.
+    3. Separate datasets for legacy tape formats SEGA and SEGB:
+        1. [`osdu:wks:dataset--FileCollection.SEGA:1.0.0`](./dataset/FileCollection.SEGA.1.0.0.md)
+        2. [`osdu:wks:dataset--FileCollection.SEGB:1.0.0`](./dataset/FileCollection.SEGB.1.0.0.md)
 2. **Activity**<br>
    Activity parameter lacked a specification for Boolean values. This has been added
    to [`osdu:wks:AbstractActivityParameter:1.1.0`](./abstract/AbstractActivityParameter.1.1.0.md), which is now included
