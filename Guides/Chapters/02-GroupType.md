@@ -320,9 +320,9 @@ marked relationships (1), (2), (3).
 
 - **No content**
 
-  Since all properties `data.Datasets[]`, `data.Artefacts[]` and `data.Artefacts[]` are optional, there is a forth case,
+  Since all properties `data.Datasets[]`, `data.Artefacts[]` and `data.DDMSDatasets[]` are optional, there is a forth case,
   no content at all. Some work-product-components are rich enough to keep all content in the work-product-component
-  Storage record and may be complete with empty `data.Datasets[]`, `data.Artefacts[]` and `data.Artefacts[]`. Typical
+  Storage record and may be complete with empty `data.Datasets[]`, `data.Artefacts[]` and `data.DDMSDatasets[]`. Typical
   examples for such types are
   [StratigraphicColumn](../../E-R/work-product-component/StratigraphicColumn.1.1.0.md),
   [StratigraphicColumnRankInterpretation](../../E-R/work-product-component/StratigraphicColumnRankInterpretation.1.2.0.md)

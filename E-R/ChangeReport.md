@@ -1319,3 +1319,8 @@ Detailed report of changes _after_ [2023-03-17](./_ChangeReports/ChangeReport-20
     4. [`osdu:wks:dataset--FileCollection.EPC:1.0.0`](./dataset/FileCollection.EPC.1.0.0.md)
     5. Additional reference values for `EncodingFormatType` to support `application/json`, `application/x-hdf5`
        and `application/x-epc+zip`
+
+
+# Snapshot 2023-05-05 (towards M19)
+
+Detailed report of changes _after_ [2023-05-05](./_ChangeReports/ChangeReport-2023-05-05.md).
