@@ -211,6 +211,10 @@
     "AliasName": "PPDM List Name",
     "OSDU": "DataRuleDimensionType"
   },
+  "Quantitative Accuracy Band": {
+    "AliasName": "PPDM List Name",
+    "OSDU": "QuantitativeAccuracyBand"
+  },
   "R_ADDITIVE_TYPE": {
     "AliasName": "PPDM Table Name",
     "OSDU": "AdditiveType"
@@ -266,6 +270,10 @@
   "R_NORTH": {
     "AliasName": "PPDM Table Name",
     "OSDU": "AzimuthReferenceType"
+  },
+  "R_PPDM_QC_QUALITY": {
+    "AliasName": "PPDM Table Name",
+    "OSDU": "QuantitativeAccuracyBand"
   },
   "R_PPDM_RULE_CLASS": {
     "AliasName": "PPDM Table Name",

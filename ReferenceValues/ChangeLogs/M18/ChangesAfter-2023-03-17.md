@@ -39,3 +39,22 @@
 |Unspecified|2023-04-21|Alias added|
 
 [Back to TOC](#TOC)
+
+## `osdu:wks:reference-data--QuantitativeAccuracyBand:1.0.0`
+
+|Record `id` | Date | Change Note | Superseded by Name |
+|---|---|---|---|
+|Mass.1gram|2023-05-03|Value is superseded to corrected NAME4|Mass.1g|
+|Mass.1kilogram|2023-05-03|Value is superseded to corrected NAME4|Mass.1kg|
+|Mass.10grams|2023-05-03|Value is superseded to corrected NAME4|Mass.10g|
+|Time.LessThan1Minute|2023-05-03|Do not use symbol and has been superseded by a text value. Added an acronym|Time.LessThan1min|
+|Time.1minute|2023-05-03|Value is superseded to corrected NAME4|Time.1min|
+|Time.LessThan1Second|2023-05-03|Do not use symbol and has been superseded by a text value. Added an acronym|Time.LessThan1s|
+|Time.1second|2023-05-03|Value is superseded to corrected NAME4|Time.1s|
+|Time.1millisecond|2023-05-03|Value is superseded to corrected NAME4|Time.1ms|
+|Time.2millisecond|2023-05-03|Value is superseded to corrected NAME4|Time.2ms|
+|Time.2second|2023-05-03|Value is superseded to corrected NAME4|Time.2s|
+|Time.10millisecond|2023-05-03|Value is superseded to corrected NAME4|Time.10ms|
+|Time.10second|2023-05-03|Value is superseded to corrected NAME4|Time.10s|
+
+[Back to TOC](#TOC)

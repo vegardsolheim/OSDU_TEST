@@ -21,341 +21,33 @@
         ]
       },
       "data": {
-        "Name": "Less than 1 m",
+        "Name": "length.Less than 1 m",
         "NameAlias": [
           {
-            "AliasName": "<1 m"
+            "AliasName": "Less than 1 m",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
+          },
+          {
+            "AliasName": "<1 m",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Abbreviation:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
+          },
+          {
+            "AliasName": "Less than 1 metre",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
           }
         ],
-        "Description": "Modern onshore wells, positioned with GPS; homogeneous geodetic control network.",
         "Code": "Length.LessThan1m",
-        "Source": "Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA ff55882e.",
-        "CommitDate": "2022-03-13T18:10:57+01:00"
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--QuantitativeAccuracyBand:Length.LessThan2m",
-      "kind": "osdu:wks:reference-data--QuantitativeAccuracyBand:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "Less than 2 m",
-        "NameAlias": [
-          {
-            "AliasName": "<2 m"
-          }
-        ],
-        "Description": "Accurate offshore wells.",
-        "Code": "Length.LessThan2m",
-        "Source": "Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA ff55882e.",
-        "CommitDate": "2022-03-13T18:10:57+01:00"
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--QuantitativeAccuracyBand:Length.LessThan5m",
-      "kind": "osdu:wks:reference-data--QuantitativeAccuracyBand:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "Less than 5 m",
-        "NameAlias": [
-          {
-            "AliasName": "<5 m"
-          }
-        ],
-        "Description": "Modern onshore wells, positioned with GPS; traditional, inhomogeneous geodetic control network. Deepwater wells.",
-        "Code": "Length.LessThan5m",
-        "Source": "Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA ff55882e.",
-        "CommitDate": "2022-03-13T18:10:57+01:00"
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--QuantitativeAccuracyBand:Length.LessThan10m",
-      "kind": "osdu:wks:reference-data--QuantitativeAccuracyBand:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "Less than 10 m",
-        "NameAlias": [
-          {
-            "AliasName": "<10 m"
-          }
-        ],
-        "Description": "Unambiguous CRS, with inhomogeneous geodetic control network, but uncertainty of applied transformation. Or for example a GPS surface tie of the rig, but wellhead coordinates on seabed have a lower accuracy. Or for example USBL (ultra-short baseline) at 2000 m water depth (~ 0.5% of depth).",
-        "Code": "Length.LessThan10m",
-        "Source": "Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA ff55882e.",
-        "CommitDate": "2022-03-13T18:10:57+01:00"
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--QuantitativeAccuracyBand:Length.LessThan25m",
-      "kind": "osdu:wks:reference-data--QuantitativeAccuracyBand:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "Less than 25 m",
-        "NameAlias": [
-          {
-            "AliasName": "<25 m"
-          }
-        ],
-        "Description": "Unambiguous CRS, but uncertainty of applied transformation. Well locations digitized from a map scale 1:50,000.",
-        "Code": "Length.LessThan25m",
-        "Source": "Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA ff55882e.",
-        "CommitDate": "2022-03-13T18:10:57+01:00"
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--QuantitativeAccuracyBand:Length.LessThan50m",
-      "kind": "osdu:wks:reference-data--QuantitativeAccuracyBand:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "Less than 50 m",
-        "NameAlias": [
-          {
-            "AliasName": "<50 m"
-          }
-        ],
-        "Description": "Well survey e.g. in past with less accurate methods, e.g., offshore radio positioning for an exploration well in 1970.Well locations digitized from a map scale 1:100,000.",
-        "Code": "Length.LessThan50m",
-        "Source": "Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA ff55882e.",
-        "CommitDate": "2022-03-13T18:10:57+01:00"
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--QuantitativeAccuracyBand:Length.LessThan100m",
-      "kind": "osdu:wks:reference-data--QuantitativeAccuracyBand:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "Less than 100 m",
-        "NameAlias": [
-          {
-            "AliasName": "<100 m"
-          }
-        ],
-        "Description": "Legacy well surveyed with e.g. offshore radio positioning for an exploration well in 1970. Well locations digitized from a map scale 1:200,000.",
-        "Code": "Length.LessThan100m",
-        "Source": "Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA ff55882e.",
-        "CommitDate": "2022-03-13T18:10:57+01:00"
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--QuantitativeAccuracyBand:Length.LessThan250m",
-      "kind": "osdu:wks:reference-data--QuantitativeAccuracyBand:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "Less than 250 m",
-        "NameAlias": [
-          {
-            "AliasName": "<250 m"
-          }
-        ],
-        "Description": "Well survey with less accurate methods, e.g., offshore radio positioning for an exploration well early 1970s (e.g. Decca Main Chain). Ambiguity in CRS.",
-        "Code": "Length.LessThan250m",
-        "Source": "Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA ff55882e.",
-        "CommitDate": "2022-03-13T18:10:57+01:00"
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--QuantitativeAccuracyBand:Length.LessThan500m",
-      "kind": "osdu:wks:reference-data--QuantitativeAccuracyBand:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "Less than 500 m",
-        "NameAlias": [
-          {
-            "AliasName": "<500 m"
-          }
-        ],
-        "Description": "Ambiguity in CRSs, e.g. typical assigned to IHS data if not further confirmed.",
-        "Code": "Length.LessThan500m",
-        "Source": "Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA ff55882e.",
-        "CommitDate": "2022-03-13T18:10:57+01:00"
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--QuantitativeAccuracyBand:Length.GreaterThan500m",
-      "kind": "osdu:wks:reference-data--QuantitativeAccuracyBand:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "Greater than 500 m",
-        "NameAlias": [
-          {
-            "AliasName": ">500 m"
-          }
-        ],
-        "Description": "Applicable to coordinates of which accuracy and quality cannot be verified.",
-        "Code": "Length.GreaterThan500m",
-        "Source": "Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA ff55882e.",
-        "CommitDate": "2022-03-13T18:10:57+01:00"
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--QuantitativeAccuracyBand:Time.1ms",
-      "kind": "osdu:wks:reference-data--QuantitativeAccuracyBand:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "1 Millisecond",
-        "NameAlias": [
-          {
-            "AliasName": "1 ms"
-          }
-        ],
-        "Description": "Quantitative accuracy for time",
-        "Code": "Time.1ms",
+        "Description": "The true length is not known exactly but is believed to be (statistically) within less than 1 meter of the reported value.",
         "AttributionAuthority": "PPDM Members",
-        "Source": "Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA ff55882e.",
-        "CommitDate": "2022-03-13T18:10:57+01:00"
+        "Source": "Workbook ReferenceValues/Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA ad1bf0bf.",
+        "CommitDate": "2022-12-21T08:41:03+01:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--QuantitativeAccuracyBand:Time.2ms",
+      "id": "{{NAMESPACE}}:reference-data--QuantitativeAccuracyBand:Length.1m",
       "kind": "osdu:wks:reference-data--QuantitativeAccuracyBand:1.0.0",
       "acl": {
         "owners": [
@@ -374,21 +66,28 @@
         ]
       },
       "data": {
-        "Name": "2 Milliseconds",
+        "Name": "length.1 m",
         "NameAlias": [
           {
-            "AliasName": "2 ms"
+            "AliasName": "1 m",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
+          },
+          {
+            "AliasName": "1 metre",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
           }
         ],
-        "Description": "Quantitative accuracy for time",
-        "Code": "Time.2ms",
+        "Code": "Length.1m",
+        "Description": "The true length is not known exactly but is believed to be (statistically) within 1 meter of the reported value.",
         "AttributionAuthority": "PPDM Members",
-        "Source": "Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA ff55882e.",
-        "CommitDate": "2022-03-13T18:10:57+01:00"
+        "Source": "Workbook ReferenceValues/Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA ad1bf0bf.",
+        "CommitDate": "2022-12-21T08:41:03+01:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--QuantitativeAccuracyBand:Time.10ms",
+      "id": "{{NAMESPACE}}:reference-data--QuantitativeAccuracyBand:Length.2m",
       "kind": "osdu:wks:reference-data--QuantitativeAccuracyBand:1.0.0",
       "acl": {
         "owners": [
@@ -407,21 +106,27 @@
         ]
       },
       "data": {
-        "Name": "10 Milliseconds",
+        "Name": "length.2 m",
         "NameAlias": [
           {
-            "AliasName": "10 ms"
+            "AliasName": "2 m",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
+          },
+          {
+            "AliasName": "2 metres",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
           }
         ],
-        "Description": "Quantitative accuracy for time",
-        "Code": "Time.10ms",
+        "Code": "Length.2m",
         "AttributionAuthority": "PPDM Members",
-        "Source": "Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA ff55882e.",
-        "CommitDate": "2022-03-13T18:10:57+01:00"
+        "Source": "Workbook ReferenceValues/Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA ad1bf0bf.",
+        "CommitDate": "2022-12-21T08:41:03+01:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--QuantitativeAccuracyBand:Time.LessThan1s",
+      "id": "{{NAMESPACE}}:reference-data--QuantitativeAccuracyBand:Length.3m",
       "kind": "osdu:wks:reference-data--QuantitativeAccuracyBand:1.0.0",
       "acl": {
         "owners": [
@@ -440,21 +145,27 @@
         ]
       },
       "data": {
-        "Name": "Less than 1 Second",
+        "Name": "length.3 m",
         "NameAlias": [
           {
-            "AliasName": "< 1 s"
+            "AliasName": "3 m",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
+          },
+          {
+            "AliasName": "3 metres",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
           }
         ],
-        "Description": "Quantitative accuracy for time",
-        "Code": "Time.LessThan1s",
+        "Code": "Length.3m",
         "AttributionAuthority": "PPDM Members",
-        "Source": "Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA ff55882e.",
-        "CommitDate": "2022-03-13T18:10:57+01:00"
+        "Source": "Workbook ReferenceValues/Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA ad1bf0bf.",
+        "CommitDate": "2022-12-21T08:41:03+01:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--QuantitativeAccuracyBand:Time.1s",
+      "id": "{{NAMESPACE}}:reference-data--QuantitativeAccuracyBand:Length.4m",
       "kind": "osdu:wks:reference-data--QuantitativeAccuracyBand:1.0.0",
       "acl": {
         "owners": [
@@ -473,21 +184,27 @@
         ]
       },
       "data": {
-        "Name": "1 Second",
+        "Name": "length.4 m",
         "NameAlias": [
           {
-            "AliasName": "1 s"
+            "AliasName": "4 m",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
+          },
+          {
+            "AliasName": "4 metres",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
           }
         ],
-        "Description": "Quantitative accuracy for time",
-        "Code": "Time.1s",
+        "Code": "Length.4m",
         "AttributionAuthority": "PPDM Members",
-        "Source": "Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA ff55882e.",
-        "CommitDate": "2022-03-13T18:10:57+01:00"
+        "Source": "Workbook ReferenceValues/Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA ad1bf0bf.",
+        "CommitDate": "2022-12-21T08:41:03+01:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--QuantitativeAccuracyBand:Time.2s",
+      "id": "{{NAMESPACE}}:reference-data--QuantitativeAccuracyBand:Length.5m",
       "kind": "osdu:wks:reference-data--QuantitativeAccuracyBand:1.0.0",
       "acl": {
         "owners": [
@@ -506,21 +223,27 @@
         ]
       },
       "data": {
-        "Name": "2 Seconds",
+        "Name": "length.5 m",
         "NameAlias": [
           {
-            "AliasName": "2 s"
+            "AliasName": "5 m",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
+          },
+          {
+            "AliasName": "5 metres",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
           }
         ],
-        "Description": "Quantitative accuracy for time",
-        "Code": "Time.2s",
+        "Code": "Length.5m",
         "AttributionAuthority": "PPDM Members",
-        "Source": "Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA ff55882e.",
-        "CommitDate": "2022-03-13T18:10:57+01:00"
+        "Source": "Workbook ReferenceValues/Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA ad1bf0bf.",
+        "CommitDate": "2022-12-21T08:41:03+01:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--QuantitativeAccuracyBand:Time.10s",
+      "id": "{{NAMESPACE}}:reference-data--QuantitativeAccuracyBand:Length.10m",
       "kind": "osdu:wks:reference-data--QuantitativeAccuracyBand:1.0.0",
       "acl": {
         "owners": [
@@ -539,21 +262,27 @@
         ]
       },
       "data": {
-        "Name": "10 Seconds",
+        "Name": "length.10 m",
         "NameAlias": [
           {
-            "AliasName": "10 s"
+            "AliasName": "10 m",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
+          },
+          {
+            "AliasName": "10 metres",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
           }
         ],
-        "Description": "Quantitative accuracy for time",
-        "Code": "Time.10s",
+        "Code": "Length.10m",
         "AttributionAuthority": "PPDM Members",
-        "Source": "Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA ff55882e.",
-        "CommitDate": "2022-03-13T18:10:57+01:00"
+        "Source": "Workbook ReferenceValues/Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA ad1bf0bf.",
+        "CommitDate": "2022-12-21T08:41:03+01:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--QuantitativeAccuracyBand:Time.LessThan1min",
+      "id": "{{NAMESPACE}}:reference-data--QuantitativeAccuracyBand:Length.20m",
       "kind": "osdu:wks:reference-data--QuantitativeAccuracyBand:1.0.0",
       "acl": {
         "owners": [
@@ -572,21 +301,27 @@
         ]
       },
       "data": {
-        "Name": "Less than 1 Minute",
+        "Name": "length.20 m",
         "NameAlias": [
           {
-            "AliasName": "< 1 min"
+            "AliasName": "20 m",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
+          },
+          {
+            "AliasName": "20 metres",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
           }
         ],
-        "Description": "Quantitative accuracy for time",
-        "Code": "Time.LessThan1min",
+        "Code": "Length.20m",
         "AttributionAuthority": "PPDM Members",
-        "Source": "Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA ff55882e.",
-        "CommitDate": "2022-03-13T18:10:57+01:00"
+        "Source": "Workbook ReferenceValues/Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA ad1bf0bf.",
+        "CommitDate": "2022-12-21T08:41:03+01:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--QuantitativeAccuracyBand:Time.1min",
+      "id": "{{NAMESPACE}}:reference-data--QuantitativeAccuracyBand:Length.50m",
       "kind": "osdu:wks:reference-data--QuantitativeAccuracyBand:1.0.0",
       "acl": {
         "owners": [
@@ -605,17 +340,184 @@
         ]
       },
       "data": {
-        "Name": "1 Minute",
+        "Name": "length.50 m",
         "NameAlias": [
           {
-            "AliasName": "1 min"
+            "AliasName": "50 m",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
+          },
+          {
+            "AliasName": "50 metres",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
           }
         ],
-        "Description": "Quantitative accuracy for time",
-        "Code": "Time.1min",
+        "Code": "Length.50m",
         "AttributionAuthority": "PPDM Members",
-        "Source": "Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA ff55882e.",
-        "CommitDate": "2022-03-13T18:10:57+01:00"
+        "Source": "Workbook ReferenceValues/Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA ad1bf0bf.",
+        "CommitDate": "2022-12-21T08:41:03+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--QuantitativeAccuracyBand:Length.100m",
+      "kind": "osdu:wks:reference-data--QuantitativeAccuracyBand:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "length.100 m",
+        "NameAlias": [
+          {
+            "AliasName": "100 m",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
+          },
+          {
+            "AliasName": "100 metres",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
+          }
+        ],
+        "Code": "Length.100m",
+        "AttributionAuthority": "PPDM Members",
+        "Source": "Workbook ReferenceValues/Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA ad1bf0bf.",
+        "CommitDate": "2022-12-21T08:41:03+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--QuantitativeAccuracyBand:Length.150m",
+      "kind": "osdu:wks:reference-data--QuantitativeAccuracyBand:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "length.150 m",
+        "NameAlias": [
+          {
+            "AliasName": "150 m",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
+          },
+          {
+            "AliasName": "150 metres",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
+          }
+        ],
+        "Code": "Length.150m",
+        "AttributionAuthority": "PPDM Members",
+        "Source": "Workbook ReferenceValues/Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA ad1bf0bf.",
+        "CommitDate": "2022-12-21T08:41:03+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--QuantitativeAccuracyBand:Length.200m",
+      "kind": "osdu:wks:reference-data--QuantitativeAccuracyBand:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "length.200 m",
+        "NameAlias": [
+          {
+            "AliasName": "200 m",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
+          },
+          {
+            "AliasName": "200 metres",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
+          }
+        ],
+        "Code": "Length.200m",
+        "AttributionAuthority": "PPDM Members",
+        "Source": "Workbook ReferenceValues/Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA ad1bf0bf.",
+        "CommitDate": "2022-12-21T08:41:03+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--QuantitativeAccuracyBand:Length.GreaterThan200m",
+      "kind": "osdu:wks:reference-data--QuantitativeAccuracyBand:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "length.Greater than 200 m",
+        "NameAlias": [
+          {
+            "AliasName": "Greater than 200 m",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
+          },
+          {
+            "AliasName": ">200 m",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Abbreviation:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
+          },
+          {
+            "AliasName": "Greater than 200 metres",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
+          }
+        ],
+        "Code": "Length.GreaterThan200m",
+        "AttributionAuthority": "PPDM Members",
+        "Source": "Workbook ReferenceValues/Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA ad1bf0bf.",
+        "CommitDate": "2022-12-21T08:41:03+01:00"
       }
     },
     {
@@ -638,50 +540,18 @@
         ]
       },
       "data": {
-        "Name": "1 Gram",
+        "Name": "mass.1 g",
         "NameAlias": [
           {
-            "AliasName": "1 g"
+            "AliasName": "1 g",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
           }
         ],
-        "Description": "Quantitative accuracy for mass",
         "Code": "Mass.1g",
         "AttributionAuthority": "PPDM Members",
-        "Source": "Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA ff55882e.",
-        "CommitDate": "2022-03-13T18:10:57+01:00"
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--QuantitativeAccuracyBand:Mass.10gr",
-      "kind": "osdu:wks:reference-data--QuantitativeAccuracyBand:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "10 Grams",
-        "NameAlias": [
-          {
-            "AliasName": "10 g"
-          }
-        ],
-        "Description": "Quantitative accuracy for mass",
-        "Code": "Mass.10gr",
-        "AttributionAuthority": "PPDM Members",
-        "Source": "Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA ff55882e.",
-        "CommitDate": "2022-03-13T18:10:57+01:00"
+        "Source": "Workbook ReferenceValues/Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA ad1bf0bf.",
+        "CommitDate": "2022-12-21T08:41:03+01:00"
       }
     },
     {
@@ -704,17 +574,801 @@
         ]
       },
       "data": {
-        "Name": "1 Kilogram",
+        "Name": "mass.1 kg",
         "NameAlias": [
           {
-            "AliasName": "1 kg"
+            "AliasName": "1 kg",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
           }
         ],
-        "Description": "Quantitative accuracy for mass",
         "Code": "Mass.1kg",
         "AttributionAuthority": "PPDM Members",
-        "Source": "Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA ff55882e.",
-        "CommitDate": "2022-03-13T18:10:57+01:00"
+        "Source": "Workbook ReferenceValues/Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA ad1bf0bf.",
+        "CommitDate": "2022-12-21T08:41:03+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--QuantitativeAccuracyBand:Mass.10g",
+      "kind": "osdu:wks:reference-data--QuantitativeAccuracyBand:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "mass.10 g",
+        "NameAlias": [
+          {
+            "AliasName": "10 g",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
+          }
+        ],
+        "Code": "Mass.10g",
+        "AttributionAuthority": "PPDM Members",
+        "Source": "Workbook ReferenceValues/Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA ad1bf0bf.",
+        "CommitDate": "2022-12-21T08:41:03+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--QuantitativeAccuracyBand:Time.LessThan1min",
+      "kind": "osdu:wks:reference-data--QuantitativeAccuracyBand:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "time.Less than 1 min",
+        "NameAlias": [
+          {
+            "AliasName": "Less than 1 min",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
+          },
+          {
+            "AliasName": "<1 min",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Abbreviation:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
+          }
+        ],
+        "Code": "Time.LessThan1min",
+        "AttributionAuthority": "PPDM Members",
+        "Source": "Workbook ReferenceValues/Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA ad1bf0bf.",
+        "CommitDate": "2022-12-21T08:41:03+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--QuantitativeAccuracyBand:Time.1min",
+      "kind": "osdu:wks:reference-data--QuantitativeAccuracyBand:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "time.1 min",
+        "NameAlias": [
+          {
+            "AliasName": "1 min",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
+          }
+        ],
+        "Code": "Time.1min",
+        "Description": "The true time duration is not known exactly but is believed to be (statistically) within 1 minute of the reported value.",
+        "AttributionAuthority": "PPDM Members",
+        "Source": "Workbook ReferenceValues/Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA ad1bf0bf.",
+        "CommitDate": "2022-12-21T08:41:03+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--QuantitativeAccuracyBand:Time.LessThan1s",
+      "kind": "osdu:wks:reference-data--QuantitativeAccuracyBand:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "time.Less than 1 s",
+        "NameAlias": [
+          {
+            "AliasName": "Less than 1 s",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
+          },
+          {
+            "AliasName": "<1 s",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Abbreviation:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
+          }
+        ],
+        "Code": "Time.LessThan1s",
+        "AttributionAuthority": "PPDM Members",
+        "Source": "Workbook ReferenceValues/Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA ad1bf0bf.",
+        "CommitDate": "2022-12-21T08:41:03+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--QuantitativeAccuracyBand:Time.1s",
+      "kind": "osdu:wks:reference-data--QuantitativeAccuracyBand:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "time.1 s",
+        "NameAlias": [
+          {
+            "AliasName": "1 s",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
+          }
+        ],
+        "Code": "Time.1s",
+        "AttributionAuthority": "PPDM Members",
+        "Source": "Workbook ReferenceValues/Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA ad1bf0bf.",
+        "CommitDate": "2022-12-21T08:41:03+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--QuantitativeAccuracyBand:Time.1ms",
+      "kind": "osdu:wks:reference-data--QuantitativeAccuracyBand:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "time.1 ms",
+        "NameAlias": [
+          {
+            "AliasName": "1 ms",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
+          }
+        ],
+        "Code": "Time.1ms",
+        "AttributionAuthority": "PPDM Members",
+        "Source": "Workbook ReferenceValues/Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA ad1bf0bf.",
+        "CommitDate": "2022-12-21T08:41:03+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--QuantitativeAccuracyBand:Time.2ms",
+      "kind": "osdu:wks:reference-data--QuantitativeAccuracyBand:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "time.2 ms",
+        "NameAlias": [
+          {
+            "AliasName": "2 ms",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
+          }
+        ],
+        "Code": "Time.2ms",
+        "AttributionAuthority": "PPDM Members",
+        "Source": "Workbook ReferenceValues/Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA ad1bf0bf.",
+        "CommitDate": "2022-12-21T08:41:03+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--QuantitativeAccuracyBand:Time.2s",
+      "kind": "osdu:wks:reference-data--QuantitativeAccuracyBand:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "time.2 s",
+        "NameAlias": [
+          {
+            "AliasName": "2 s",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
+          }
+        ],
+        "Code": "Time.2s",
+        "AttributionAuthority": "PPDM Members",
+        "Source": "Workbook ReferenceValues/Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA ad1bf0bf.",
+        "CommitDate": "2022-12-21T08:41:03+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--QuantitativeAccuracyBand:Time.10ms",
+      "kind": "osdu:wks:reference-data--QuantitativeAccuracyBand:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "time.10 ms",
+        "NameAlias": [
+          {
+            "AliasName": "10 ms",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
+          }
+        ],
+        "Code": "Time.10ms",
+        "AttributionAuthority": "PPDM Members",
+        "Source": "Workbook ReferenceValues/Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA ad1bf0bf.",
+        "CommitDate": "2022-12-21T08:41:03+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--QuantitativeAccuracyBand:Time.10s",
+      "kind": "osdu:wks:reference-data--QuantitativeAccuracyBand:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "time.10 s",
+        "NameAlias": [
+          {
+            "AliasName": "10 s",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
+          }
+        ],
+        "Code": "Time.10s",
+        "AttributionAuthority": "PPDM Members",
+        "Source": "Workbook ReferenceValues/Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA ad1bf0bf.",
+        "CommitDate": "2022-12-21T08:41:03+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--QuantitativeAccuracyBand:Mass.1gram",
+      "kind": "osdu:wks:reference-data--QuantitativeAccuracyBand:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Mass.1 g",
+        "NameAlias": [
+          {
+            "AliasName": "1 g",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
+          }
+        ],
+        "Code": "Mass.1gram",
+        "InactiveIndicator": true,
+        "AttributionAuthority": "PPDM Members",
+        "Description": "DEPRECATED: Please use Code=\"Mass.1g\" with Name=\"Mass.1g\" instead. ",
+        "Source": "Workbook ReferenceValues/Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA ad1bf0bf.",
+        "CommitDate": "2022-12-21T08:41:03+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--QuantitativeAccuracyBand:Mass.1kilogram",
+      "kind": "osdu:wks:reference-data--QuantitativeAccuracyBand:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Mass.1 kg",
+        "NameAlias": [
+          {
+            "AliasName": "1 kg",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
+          }
+        ],
+        "Code": "Mass.1kilogram",
+        "InactiveIndicator": true,
+        "AttributionAuthority": "PPDM Members",
+        "Description": "DEPRECATED: Please use Code=\"Mass.1kg\" with Name=\"Mass.1kg\" instead. ",
+        "Source": "Workbook ReferenceValues/Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA ad1bf0bf.",
+        "CommitDate": "2022-12-21T08:41:03+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--QuantitativeAccuracyBand:Mass.10grams",
+      "kind": "osdu:wks:reference-data--QuantitativeAccuracyBand:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Mass.10 g",
+        "NameAlias": [
+          {
+            "AliasName": "10 g",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
+          }
+        ],
+        "Code": "Mass.10grams",
+        "InactiveIndicator": true,
+        "AttributionAuthority": "PPDM Members",
+        "Description": "DEPRECATED: Please use Code=\"Mass.10g\" with Name=\"Mass.10g\" instead. ",
+        "Source": "Workbook ReferenceValues/Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA ad1bf0bf.",
+        "CommitDate": "2022-12-21T08:41:03+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--QuantitativeAccuracyBand:Time.LessThan1Minute",
+      "kind": "osdu:wks:reference-data--QuantitativeAccuracyBand:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Time.< 1 min",
+        "NameAlias": [
+          {
+            "AliasName": "< 1 min",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
+          }
+        ],
+        "Code": "Time.LessThan1Minute",
+        "InactiveIndicator": true,
+        "AttributionAuthority": "PPDM Members",
+        "Description": "DEPRECATED: Please use Code=\"Time.LessThan1min\" with Name=\"Time.LessThan1min\" instead. ",
+        "Source": "Workbook ReferenceValues/Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA ad1bf0bf.",
+        "CommitDate": "2022-12-21T08:41:03+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--QuantitativeAccuracyBand:Time.1minute",
+      "kind": "osdu:wks:reference-data--QuantitativeAccuracyBand:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Time.1 min",
+        "NameAlias": [
+          {
+            "AliasName": "1 min",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
+          }
+        ],
+        "Code": "Time.1minute",
+        "InactiveIndicator": true,
+        "AttributionAuthority": "PPDM Members",
+        "Description": "DEPRECATED: Please use Code=\"Time.1min\" with Name=\"Time.1min\" instead. ",
+        "Source": "Workbook ReferenceValues/Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA ad1bf0bf.",
+        "CommitDate": "2022-12-21T08:41:03+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--QuantitativeAccuracyBand:Time.LessThan1Second",
+      "kind": "osdu:wks:reference-data--QuantitativeAccuracyBand:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Time.< 1 s",
+        "NameAlias": [
+          {
+            "AliasName": "< 1 s",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
+          }
+        ],
+        "Code": "Time.LessThan1Second",
+        "InactiveIndicator": true,
+        "AttributionAuthority": "PPDM Members",
+        "Description": "DEPRECATED: Please use Code=\"Time.LessThan1s\" with Name=\"Time.LessThan1s\" instead. ",
+        "Source": "Workbook ReferenceValues/Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA ad1bf0bf.",
+        "CommitDate": "2022-12-21T08:41:03+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--QuantitativeAccuracyBand:Time.1second",
+      "kind": "osdu:wks:reference-data--QuantitativeAccuracyBand:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Time.1 s",
+        "NameAlias": [
+          {
+            "AliasName": "1 s",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
+          }
+        ],
+        "Code": "Time.1second",
+        "InactiveIndicator": true,
+        "AttributionAuthority": "PPDM Members",
+        "Description": "DEPRECATED: Please use Code=\"Time.1s\" with Name=\"Time.1s\" instead. ",
+        "Source": "Workbook ReferenceValues/Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA ad1bf0bf.",
+        "CommitDate": "2022-12-21T08:41:03+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--QuantitativeAccuracyBand:Time.1millisecond",
+      "kind": "osdu:wks:reference-data--QuantitativeAccuracyBand:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Time.1 ms",
+        "NameAlias": [
+          {
+            "AliasName": "1 ms",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
+          }
+        ],
+        "Code": "Time.1millisecond",
+        "InactiveIndicator": true,
+        "AttributionAuthority": "PPDM Members",
+        "Description": "DEPRECATED: Please use Code=\"Time.1ms\" with Name=\"Time.1ms\" instead. ",
+        "Source": "Workbook ReferenceValues/Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA ad1bf0bf.",
+        "CommitDate": "2022-12-21T08:41:03+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--QuantitativeAccuracyBand:Time.2millisecond",
+      "kind": "osdu:wks:reference-data--QuantitativeAccuracyBand:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Time.2 ms",
+        "NameAlias": [
+          {
+            "AliasName": "2 ms",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
+          }
+        ],
+        "Code": "Time.2millisecond",
+        "InactiveIndicator": true,
+        "AttributionAuthority": "PPDM Members",
+        "Description": "DEPRECATED: Please use Code=\"Time.2ms\" with Name=\"Time.2ms\" instead. ",
+        "Source": "Workbook ReferenceValues/Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA ad1bf0bf.",
+        "CommitDate": "2022-12-21T08:41:03+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--QuantitativeAccuracyBand:Time.2second",
+      "kind": "osdu:wks:reference-data--QuantitativeAccuracyBand:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Time.2 s",
+        "NameAlias": [
+          {
+            "AliasName": "2 s",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
+          }
+        ],
+        "Code": "Time.2second",
+        "InactiveIndicator": true,
+        "AttributionAuthority": "PPDM Members",
+        "Description": "DEPRECATED: Please use Code=\"Time.2s\" with Name=\"Time.2s\" instead. ",
+        "Source": "Workbook ReferenceValues/Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA ad1bf0bf.",
+        "CommitDate": "2022-12-21T08:41:03+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--QuantitativeAccuracyBand:Time.10millisecond",
+      "kind": "osdu:wks:reference-data--QuantitativeAccuracyBand:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Time.10 ms",
+        "NameAlias": [
+          {
+            "AliasName": "10 ms",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
+          }
+        ],
+        "Code": "Time.10millisecond",
+        "InactiveIndicator": true,
+        "AttributionAuthority": "PPDM Members",
+        "Description": "DEPRECATED: Please use Code=\"Time.10ms\" with Name=\"Time.10ms\" instead. ",
+        "Source": "Workbook ReferenceValues/Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA ad1bf0bf.",
+        "CommitDate": "2022-12-21T08:41:03+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--QuantitativeAccuracyBand:Time.10second",
+      "kind": "osdu:wks:reference-data--QuantitativeAccuracyBand:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Time.10 s",
+        "NameAlias": [
+          {
+            "AliasName": "10 s",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
+          }
+        ],
+        "Code": "Time.10second",
+        "InactiveIndicator": true,
+        "AttributionAuthority": "PPDM Members",
+        "Description": "DEPRECATED: Please use Code=\"Time.10s\" with Name=\"Time.10s\" instead. ",
+        "Source": "Workbook ReferenceValues/Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA ad1bf0bf.",
+        "CommitDate": "2022-12-21T08:41:03+01:00"
       }
     }
   ]
