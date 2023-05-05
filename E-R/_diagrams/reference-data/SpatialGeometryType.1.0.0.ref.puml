@@ -208,6 +208,8 @@ TubularAssembly  →  SpatialArea.SpatialGeometryTypeID
 TubularAssembly  →  SpatialPoint.SpatialGeometryTypeID
 TubularComponent  →  SpatialArea.SpatialGeometryTypeID
 TubularComponent  →  SpatialPoint.SpatialGeometryTypeID
+TubularExternalComponent  →  SpatialArea.SpatialGeometryTypeID
+TubularExternalComponent  →  SpatialPoint.SpatialGeometryTypeID
 TubularUmbilical  →  SpatialArea.SpatialGeometryTypeID
 TubularUmbilical  →  SpatialPoint.SpatialGeometryTypeID
 UnsealedSurfaceFramework  →  SpatialArea.SpatialGeometryTypeID

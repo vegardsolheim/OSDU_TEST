@@ -252,6 +252,8 @@ TubularAssembly  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
 TubularAssembly  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
 TubularComponent  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
 TubularComponent  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
+TubularExternalComponent  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
+TubularExternalComponent  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
 TubularUmbilical  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
 TubularUmbilical  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
 UnsealedSurfaceFramework  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID

@@ -84,6 +84,7 @@ SubRepresentation  →  LineageAssertions[].LineageRelationshipType
 TimeSeries  →  LineageAssertions[].LineageRelationshipType
 TubularAssembly  →  LineageAssertions[].LineageRelationshipType
 TubularComponent  →  LineageAssertions[].LineageRelationshipType
+TubularExternalComponent  →  LineageAssertions[].LineageRelationshipType
 TubularUmbilical  →  LineageAssertions[].LineageRelationshipType
 UnsealedSurfaceFramework  →  LineageAssertions[].LineageRelationshipType
 UnstructuredColumnLayerGridRepresentation  →  LineageAssertions[].LineageRelationshipType
