@@ -1174,7 +1174,7 @@ Changes to entity schemas:
    extensions:
     1. New `DDMSDatasets[]` property to record 'optimized content' in addition to existing 'original
        content' (`Datasets[]`) and derived artefacts (Artefacts[]). Details are explained in
-       the [Schema Usage Guide](../Guides/Chapters/02-GroupType.md#241-content).
+       the [Schema Usage Guide](../Guides/Chapters/02-GroupType.md#241-content-references).
     2. New `NameAliases[]` referring to [AbstractAliasNames](abstract/AbstractAliasNames.1.0.0.md), adding the same
        support for alias names as for all master-data.
     3. Including the extended version of [AbstractTechnicalAssurance](./abstract/AbstractTechnicalAssurance.1.1.0.md).

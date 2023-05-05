@@ -2029,7 +2029,7 @@
           "osdu:wks:work-product-component--TubularAssembly:1.2.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
-              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
             }
           ],
           "osdu:wks:work-product-component--TubularComponent:1.0.0": [
@@ -2053,7 +2053,7 @@
           "osdu:wks:work-product-component--TubularExternalComponent:1.0.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
-              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
             }
           ],
           "osdu:wks:work-product-component--TubularUmbilical:1.0.0": [
@@ -2225,8 +2225,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA b108169f.",
-        "CommitDate": "2023-05-04T08:04:52+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA 2d0ce136.",
+        "CommitDate": "2023-05-05T06:04:36+00:00"
       }
     },
     {
