@@ -1259,6 +1259,10 @@ Detailed report of changes _after_ [2023-03-17](./_ChangeReports/ChangeReport-20
     4. master-data entities referring to AbstractProjectActivity are **_not_** updated in M18; these changes will be
        combined with other updates.
 3. **Well Delivery**
+    1. New [`osdu:wks:work-product-component--TubularExternalComponent:1.0.0`](./work-product-component/TubularExternalComponent.1.0.0.md)
+       supporting external components, also known as jewellery. The new type refers to three new reference value lists, see below.
+    2. Updated [`osdu:wks:work-product-component--TubularAssembly:1.2.0`]()
+       with an array of historical TubularAssemblyStates in addition to the current TubularAssemblyStatus.
     3. Correction of [`osdu:wks:master-data--OperationsReport:1.3.0`](./master-data/OperationsReport.1.3.0.md),
        see [migration information](../Guides/MigrationGuides/M18/OperationsReport.1.2.0.md) for details.
 4. **Environmental Monitoring**<br>
@@ -1302,7 +1306,11 @@ Detailed report of changes _after_ [2023-03-17](./_ChangeReports/ChangeReport-20
           carbon capture & storage, depleted oil or gas field, water reservoir, producing oil or gas, fracking, etc._
        3. [`osdu:wks:reference-data--SoilGasSamplingMethod:1.0.0`](./reference-data/SoilGasSamplingMethod.1.0.0.md)
           _Methodology detailing how the soil gas sample was acquired._
-6. **New `dataset` Entities (Energistics, HDF)**<br>
+    6. Reference lists for **TubularExternalComponent**
+       1. [`osdu:wks:reference-data--TubularExtCompAttachMechanism:1.0.0`](./reference-data/TubularExtCompAttachMechanism.1.0.0.md) _List of methods used to attach external components to a tubular assembly._
+       2. [`osdu:wks:reference-data--TubularExtCompAttachPattern:1.0.0`](./reference-data/TubularExtCompAttachPattern.1.0.0.md) _List of external component placement patterns which describe frequency of the equipment being installed onto the tubular assembly._
+       3. [`osdu:wks:reference-data--TubularExtCompType:1.0.0`](./reference-data/TubularExtCompType.1.0.0.md) _List of tubular assembly external component (equipment) types for drilling, casing/liner and completion assemblies._
+7. **New `dataset` Entities (Energistics, HDF)**<br>
     1. [`osdu:wks:dataset--File.EML:1.0.0`](./dataset/File.EML.1.0.0.md)
     2. [`osdu:wks:dataset--File.HDF5:1.0.0`](./dataset/File.HDF5.1.0.0.md)
     3. [`osdu:wks:dataset--File.PRODML:1.0.0`](./dataset/File.PRODML.1.0.0.md)

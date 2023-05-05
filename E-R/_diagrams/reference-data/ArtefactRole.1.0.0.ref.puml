@@ -84,6 +84,7 @@ SubRepresentation  →  Artefacts[].RoleID
 TimeSeries  →  Artefacts[].RoleID
 TubularAssembly  →  Artefacts[].RoleID
 TubularComponent  →  Artefacts[].RoleID
+TubularExternalComponent  →  Artefacts[].RoleID
 TubularUmbilical  →  Artefacts[].RoleID
 UnsealedSurfaceFramework  →  Artefacts[].RoleID
 UnstructuredColumnLayerGridRepresentation  →  Artefacts[].RoleID

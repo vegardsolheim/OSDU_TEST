@@ -2349,7 +2349,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Tubular-Assembly"></a>
 * **Tubular Assembly**<br>
   (OSDU entity type **TubularAssembly** in group-type work-product-component) Description: _Well Tubular data contains information on the tubular assemblies and their components for the well, wellbore, or wellbore completion (as appropriate). The tubulars can be tubing, casing or liners or other related equipment which is installed into the well. Tubulars can also be equipment which is lowered into the well in the context of drilling, which is then pulled back out._<br>
-    &rarr; _OSDU types/schemas:_ [work-product-component--TubularAssembly](../../E-R/work-product-component/TubularAssembly.1.1.0.md)
+    &rarr; _OSDU types/schemas:_ [work-product-component--TubularAssembly](../../E-R/work-product-component/TubularAssembly.1.2.0.md)
 <a name="Tubular-Assembly-Status-Type"></a>
 * **Tubular Assembly Status Type**<br>
   (OSDU entity type **TubularAssemblyStatusType** in group-type reference-data) Description: _Used to describe the status of the Tubular Assembly, such as Pulled, Installed,....._<br>
@@ -2378,6 +2378,22 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Tubular Component Type**<br>
   (OSDU entity type **TubularComponentType** in group-type reference-data) Description: _Specifies the types of components that can be used in a tubular string. These are used to specify the type of component and multiple components are used to define a tubular string (Tubular)._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--TubularComponentType](../../E-R/reference-data/TubularComponentType.1.0.0.md)
+<a name="Tubular-Ext-Comp-Attach-Mechanism"></a>
+* **Tubular Ext Comp Attach Mechanism**<br>
+  (OSDU entity type **TubularExtCompAttachMechanism** in group-type reference-data) Description: _List of methods used to attach external components to a tubular assembly._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--TubularExtCompAttachMechanism](../../E-R/reference-data/TubularExtCompAttachMechanism.1.0.0.md)
+<a name="Tubular-Ext-Comp-Attach-Pattern"></a>
+* **Tubular Ext Comp Attach Pattern**<br>
+  (OSDU entity type **TubularExtCompAttachPattern** in group-type reference-data) Description: _List of external component placement patterns which describe frequency of the equipment being installed onto the tubular assembly._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--TubularExtCompAttachPattern](../../E-R/reference-data/TubularExtCompAttachPattern.1.0.0.md)
+<a name="Tubular-Ext-Comp-Type"></a>
+* **Tubular Ext Comp Type**<br>
+  (OSDU entity type **TubularExtCompType** in group-type reference-data) Description: _List of tubular assembly external component (equipment) types for drilling, casing/liner and completion assemblies._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--TubularExtCompType](../../E-R/reference-data/TubularExtCompType.1.0.0.md)
+<a name="Tubular-External-Component"></a>
+* **Tubular External Component**<br>
+  (OSDU entity type **TubularExternalComponent** in group-type work-product-component) Description: _An External Component aka Jewellery is any equipment attached to the outside of a tubular assembly. Examples include Casing Centralizers or Scratchers, Friction Reduction Devices for a Drillstring, Clamps for Umbilical Lines._<br>
+    &rarr; _OSDU types/schemas:_ [work-product-component--TubularExternalComponent](../../E-R/work-product-component/TubularExternalComponent.1.0.0.md)
 <a name="Tubular-Material-Type"></a>
 * **Tubular Material Type**<br>
   (OSDU entity type **TubularMaterialType** in group-type reference-data) Description: _The general or specific description of the material used to make tubular goods (casing, pipe, etc.)_<br>

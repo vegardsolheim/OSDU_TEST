@@ -21,6 +21,8 @@ Changes between [osdu:wks:reference-data--ReferenceValueUpgradeLookUp:1.0.0](../
 | partition-id:reference-data--ReferenceValueUpgradeLookUp:BitType | BitType | Reference value upgrade look-up table and usage references for BitType. | Changes in UsingKinds |
 | partition-id:reference-data--ReferenceValueUpgradeLookUp:PerforationGunPhasingType | PerforationGunPhasingType | Reference value upgrade look-up table and usage references for PerforationGunPhasingType. | Value added. |
 | partition-id:reference-data--ReferenceValueUpgradeLookUp:ProspectType | ProspectType | Reference value upgrade look-up table and usage references for ProspectType. | Changes in UsingKinds |
+| partition-id:reference-data--ReferenceValueUpgradeLookUp:VerticalMeasurementPath | VerticalMeasurementPath | Reference value upgrade look-up table and usage references for VerticalMeasurementPath. | Changes in UsingKinds |
+| partition-id:reference-data--ReferenceValueUpgradeLookUp:VerticalMeasurementType | VerticalMeasurementType | Reference value upgrade look-up table and usage references for VerticalMeasurementType. | Changes in UsingKinds |
 
 # Value Spreadsheet and Manifest
 

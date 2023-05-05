@@ -149,6 +149,9 @@ ParentWellboreID
 class "TubularComponent" <<work-product-component>> {
 ParentWellboreID
 }
+class "TubularExternalComponent" <<work-product-component>> {
+ParentWellboreID
+}
 class "TubularUmbilical" <<work-product-component>> {
 ParentWellboreID
 }

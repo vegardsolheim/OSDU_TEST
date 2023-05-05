@@ -208,6 +208,8 @@ TubularAssembly  →  SpatialArea.QuantitativeAccuracyBandID
 TubularAssembly  →  SpatialPoint.QuantitativeAccuracyBandID
 TubularComponent  →  SpatialArea.QuantitativeAccuracyBandID
 TubularComponent  →  SpatialPoint.QuantitativeAccuracyBandID
+TubularExternalComponent  →  SpatialArea.QuantitativeAccuracyBandID
+TubularExternalComponent  →  SpatialPoint.QuantitativeAccuracyBandID
 TubularUmbilical  →  SpatialArea.QuantitativeAccuracyBandID
 TubularUmbilical  →  SpatialPoint.QuantitativeAccuracyBandID
 UnsealedSurfaceFramework  →  SpatialArea.QuantitativeAccuracyBandID
