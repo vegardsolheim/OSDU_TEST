@@ -335,6 +335,10 @@
     "AliasName": "PPDM Alias/Alternate Name",
     "OSDU": "WellRole"
   },
+  "Saturation Method": {
+    "AliasName": "PPDM List Name",
+    "OSDU": "SaturationMethodType"
+  },
   "Sedimentary basin type": {
     "AliasName": "PPDM Alias/Alternate Name",
     "OSDU": "BasinType"

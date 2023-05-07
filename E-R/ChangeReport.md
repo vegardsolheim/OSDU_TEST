@@ -1324,3 +1324,9 @@ Detailed report of changes _after_ [2023-03-17](./_ChangeReports/ChangeReport-20
 # Snapshot 2023-05-05 (towards M19)
 
 Detailed report of changes _after_ [2023-05-05](./_ChangeReports/ChangeReport-2023-05-05.md).
+
+1. **Reference Data**
+    1. **PPDM** takes over governance for the following reference value lists by adjusting the list description and the
+       correction/augmentation of values:
+        1. [`osdu:wks:reference-data--SaturationMethodType:1.0.1`](./reference-data/SaturationMethodType.1.0.1.md),
+           detailed [list of changes here](../Guides/MigrationGuides/M19/SaturationMethodType.1.0.0.md).
