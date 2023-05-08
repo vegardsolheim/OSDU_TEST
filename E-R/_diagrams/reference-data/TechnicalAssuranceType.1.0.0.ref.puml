@@ -150,6 +150,7 @@ SubRepresentation  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 TimeSeries  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 TubularAssembly  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 TubularComponent  →  TechnicalAssurances[].TechnicalAssuranceTypeID
+TubularExternalComponent  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 TubularUmbilical  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 UnsealedSurfaceFramework  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 UnstructuredColumnLayerGridRepresentation  →  TechnicalAssurances[].TechnicalAssuranceTypeID

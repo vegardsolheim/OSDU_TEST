@@ -135,6 +135,8 @@ Wellbore  →  ProjectedBottomHoleLocation.AsIngestedCoordinates.VerticalUnitID
 }
 abstract "AbstractVectorHeaderMapping" <<abstract>> {
 File.CompressedVectorHeaders  →  VectorHeaderMapping[].UoM
+FileCollection.SEGA  →  VectorHeaderMapping[].UoM
+FileCollection.SEGB  →  VectorHeaderMapping[].UoM
 FileCollection.SEGD  →  VectorHeaderMapping[].UoM
 FileCollection.SEGY  →  VectorHeaderMapping[].UoM
 SEGY-HeaderMappingTemplate  →  VectorHeaderMapping[].UoM
@@ -252,6 +254,8 @@ TubularAssembly  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
 TubularAssembly  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
 TubularComponent  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
 TubularComponent  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
+TubularExternalComponent  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
+TubularExternalComponent  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
 TubularUmbilical  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
 TubularUmbilical  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
 UnsealedSurfaceFramework  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID

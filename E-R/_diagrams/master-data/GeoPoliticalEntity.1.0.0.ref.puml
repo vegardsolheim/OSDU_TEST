@@ -134,6 +134,7 @@ SubRepresentation  →  GeoContexts[].GeoPoliticalEntityID
 TimeSeries  →  GeoContexts[].GeoPoliticalEntityID
 TubularAssembly  →  GeoContexts[].GeoPoliticalEntityID
 TubularComponent  →  GeoContexts[].GeoPoliticalEntityID
+TubularExternalComponent  →  GeoContexts[].GeoPoliticalEntityID
 TubularUmbilical  →  GeoContexts[].GeoPoliticalEntityID
 UnsealedSurfaceFramework  →  GeoContexts[].GeoPoliticalEntityID
 UnstructuredColumnLayerGridRepresentation  →  GeoContexts[].GeoPoliticalEntityID

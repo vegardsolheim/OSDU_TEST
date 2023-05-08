@@ -3,14 +3,10 @@
 List of [upgrade target `kind`s and their sources](SchemaUpgradeConfiguration.json).
 The table below is also organized by Target `kind`.The source `kind` is identified inside the configuration, followed by the JOLT upgrade configurations.
 
-There are 158 configurations defined.
+There are 156 configurations defined.
 
 | Target `kind` | Configuration State |
 |---|---|
-|[osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.1.0](dataset/FileCollection.Bluware.OpenVDS.1.1.0.json)|_Default_|
-|[osdu:wks:dataset--FileCollection.SEGD:1.1.0](dataset/FileCollection.SEGD.1.1.0.json)|_Default_|
-|[osdu:wks:dataset--FileCollection.SEGY:1.1.0](dataset/FileCollection.SEGY.1.1.0.json)|_Default_|
-|[osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.1.0](dataset/FileCollection.Slb.OpenZGY.1.1.0.json)|_Default_|
 |[osdu:wks:master-data--ActivityPlan:1.1.0](master-data/ActivityPlan.1.1.0.json)|_Default_|
 |[osdu:wks:master-data--ConnectedSourceDataJob:1.1.0](master-data/ConnectedSourceDataJob.1.1.0.json)|_Default_|
 |[osdu:wks:master-data--ConnectedSourceDataJob:1.2.0](master-data/ConnectedSourceDataJob.1.2.0.json)|_Default_|
@@ -74,6 +70,7 @@ There are 158 configurations defined.
 |[osdu:wks:reference-data--SeismicProcessingStageType:1.0.1](reference-data/SeismicProcessingStageType.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--SeismicWaveType:1.0.1](reference-data/SeismicWaveType.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--SidewallCoreType:1.0.1](reference-data/SidewallCoreType.1.0.1.json)|_Default_|
+|[osdu:wks:reference-data--ValueChainStatusType:1.0.1](reference-data/ValueChainStatusType.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--VelocityAnalysisMethod:1.0.1](reference-data/VelocityAnalysisMethod.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--VelocityDirectionType:1.0.1](reference-data/VelocityDirectionType.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--VerticalMeasurementPath:1.0.1](reference-data/VerticalMeasurementPath.1.0.1.json)|_Default_|
@@ -145,6 +142,7 @@ There are 158 configurations defined.
 |[osdu:wks:work-product-component--SubRepresentation:1.1.0](work-product-component/SubRepresentation.1.1.0.json)|_Default_|
 |[osdu:wks:work-product-component--TimeSeries:1.1.0](work-product-component/TimeSeries.1.1.0.json)|_Default_|
 |[osdu:wks:work-product-component--TubularAssembly:1.1.0](work-product-component/TubularAssembly.1.1.0.json)|_Default_|
+|[osdu:wks:work-product-component--TubularAssembly:1.2.0](work-product-component/TubularAssembly.1.2.0.json)|_Default_|
 |[osdu:wks:work-product-component--TubularComponent:1.1.0](work-product-component/TubularComponent.1.1.0.json)|_Default_|
 |[osdu:wks:work-product-component--TubularComponent:1.2.0](work-product-component/TubularComponent.1.2.0.json)|_Default_|
 |[osdu:wks:work-product-component--TubularUmbilical:1.1.0](work-product-component/TubularUmbilical.1.1.0.json)|_Default_|

@@ -37,6 +37,8 @@ FileCollection.Slb.OpenZGY  →  Precision.WordFormat
 }
 abstract "AbstractVectorHeaderMapping" <<abstract>> {
 File.CompressedVectorHeaders  →  VectorHeaderMapping[].WordFormat
+FileCollection.SEGA  →  VectorHeaderMapping[].WordFormat
+FileCollection.SEGB  →  VectorHeaderMapping[].WordFormat
 FileCollection.SEGD  →  VectorHeaderMapping[].WordFormat
 FileCollection.SEGY  →  VectorHeaderMapping[].WordFormat
 SEGY-HeaderMappingTemplate  →  VectorHeaderMapping[].WordFormat

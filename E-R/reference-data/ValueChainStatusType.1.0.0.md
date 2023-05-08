@@ -10,7 +10,8 @@ Phase of the value chain where the custom stratigraphic column has been produced
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
-* Reference value workbook [ValueChainStatusType.1.0.0.xlsx](../../ReferenceValues/Published/ValueChainStatusType.1.0.0.xlsx)
+* **Superseded by** &rarr; [`osdu:wks:reference-data--ValueChainStatusType:1.0.1`](ValueChainStatusType.1.0.1.md)
+* **Migration Guide (M18)** [`osdu:wks:reference-data--ValueChainStatusType:1.0.0` &rarr; `osdu:wks:reference-data--ValueChainStatusType:1.0.1`](../../Guides/MigrationGuides/M18/ValueChainStatusType.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-ValueChainStatusType.1.0.0.xlsx](../../Proposals/reference-data/schema-ValueChainStatusType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema ValueChainStatusType.1.0.0.json](../../Authoring/reference-data/ValueChainStatusType.1.0.0.json)
 * Link to &rarr; [Generated Schema ValueChainStatusType.1.0.0.json](../../Generated/reference-data/ValueChainStatusType.1.0.0.json)
@@ -127,20 +128,21 @@ Phase of the value chain where the custom stratigraphic column has been produced
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for ValueChainStatusType.1.0.0
+# Reference Values for ValueChainStatusType.1.0.1
 
+* **Note:** The example records refer to a newer schema version ValueChainStatusType.1.0.1.
 * Status: Published
 * Governance: FIXED
 * The table below shows all 4 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [ValueChainStatusType](../../ReferenceValues/Manifests/reference-data/FIXED/ValueChainStatusType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [ValueChainStatusType.1.0.0.xlsx](../../ReferenceValues/Published/ValueChainStatusType.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [ValueChainStatusType](../../ReferenceValues/Manifests/reference-data/FIXED/ValueChainStatusType.1.0.1.json).
+* Link to the reference value workbook for &rarr; [ValueChainStatusType.1.0.1.xlsx](../../ReferenceValues/Published/ValueChainStatusType.1.0.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--ValueChainStatusType:`|Code|Name|Alias|Description|NameAlias|AttributionRevision|(COMPANY: insert comment)|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|Exploration|Exploration|Exploration|-|Stratigraphic Column used in exploration phase|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:EQN:"<br>&nbsp;&nbsp;}<br>]|1|EQN|Workbook Published/ValueChainStatusType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
-|FieldDevelopment|FieldDevelopment|FieldDevelopment|-|Stratigraphic Column used in field development phase|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:EQN:"<br>&nbsp;&nbsp;}<br>]|1|EQN|Workbook Published/ValueChainStatusType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
-|LateLife|LateLife|LateLife|-|Stratigraphic Column used in field late life phase|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:EQN:"<br>&nbsp;&nbsp;}<br>]|1|EQN|Workbook Published/ValueChainStatusType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
-|Production|Production|Production|-|Stratigraphic Column used in field production phase|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:EQN:"<br>&nbsp;&nbsp;}<br>]|1|EQN|Workbook Published/ValueChainStatusType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
+|`id` with prefix `namespace:reference-data--ValueChainStatusType:`|Code|Name|Alias|Description|AttributionRevision|(COMPANY: insert comment)|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|Exploration|Exploration|Exploration|-|The item referring to this ValueChainStatusType is used in the exploration phase.|1|EQN|Workbook ReferenceValues/Published/ValueChainStatusType.1.0.1.xlsx; commit SHA 68d8651c.|2023-05-03T10:06:53+00:00|
+|FieldDevelopment|FieldDevelopment|Field Development|-|The item referring to this ValueChainStatusType is used in the development phase.|1|EQN|Workbook ReferenceValues/Published/ValueChainStatusType.1.0.1.xlsx; commit SHA 68d8651c.|2023-05-03T10:06:53+00:00|
+|LateLife|LateLife|Late Life|-|The item referring to this ValueChainStatusType is used in the late life phase.|1|EQN|Workbook ReferenceValues/Published/ValueChainStatusType.1.0.1.xlsx; commit SHA 68d8651c.|2023-05-03T10:06:53+00:00|
+|Production|Production|Production|-|The item referring to this ValueChainStatusType is used in the production phase.|1|EQN|Workbook ReferenceValues/Published/ValueChainStatusType.1.0.1.xlsx; commit SHA 68d8651c.|2023-05-03T10:06:53+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

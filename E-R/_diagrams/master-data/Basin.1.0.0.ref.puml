@@ -134,6 +134,7 @@ SubRepresentation  →  GeoContexts[].BasinID
 TimeSeries  →  GeoContexts[].BasinID
 TubularAssembly  →  GeoContexts[].BasinID
 TubularComponent  →  GeoContexts[].BasinID
+TubularExternalComponent  →  GeoContexts[].BasinID
 TubularUmbilical  →  GeoContexts[].BasinID
 UnsealedSurfaceFramework  →  GeoContexts[].BasinID
 UnstructuredColumnLayerGridRepresentation  →  GeoContexts[].BasinID

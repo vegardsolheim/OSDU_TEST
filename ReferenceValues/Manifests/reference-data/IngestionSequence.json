@@ -1035,7 +1035,7 @@
     "kind": "reference-data--QuantitativeAccuracyBand:1.0.0",
     "Key": "QuantitativeAccuracyBand.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/QuantitativeAccuracyBand.1.0.0.json",
-    "LastCommitDate": "2022-03-13T18:10:57+01:00"
+    "LastCommitDate": "2022-12-21T08:41:03+01:00"
   },
   {
     "kind": "reference-data--ReasonTripType:1.0.0",
@@ -1191,13 +1191,13 @@
     "kind": "reference-data--SchemaUpgradeSpecification:1.0.0",
     "Key": "SchemaUpgradeSpecification.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/SchemaUpgradeSpecification.1.0.0.json",
-    "LastCommitDate": "2023-05-04T06:19:21+00:00"
+    "LastCommitDate": "2023-05-03T10:06:53+00:00"
   },
   {
     "kind": "reference-data--SchemaUpgradeChain:1.0.0",
     "Key": "SchemaUpgradeChain.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/SchemaUpgradeChain.1.0.0.json",
-    "LastCommitDate": "2023-05-04T06:19:21+00:00"
+    "LastCommitDate": "2023-05-03T10:06:53+00:00"
   },
   {
     "kind": "reference-data--SectionType:1.0.0",
@@ -1476,6 +1476,24 @@
     "LastCommitDate": "2021-04-12T20:33:02+02:00"
   },
   {
+    "kind": "reference-data--TubularExtCompAttachMechanism:1.0.0",
+    "Key": "TubularExtCompAttachMechanism.1.0.0",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/TubularExtCompAttachMechanism.1.0.0.json",
+    "LastCommitDate": "2023-05-02T16:40:52+00:00"
+  },
+  {
+    "kind": "reference-data--TubularExtCompAttachPattern:1.0.0",
+    "Key": "TubularExtCompAttachPattern.1.0.0",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/TubularExtCompAttachPattern.1.0.0.json",
+    "LastCommitDate": "2023-05-02T16:40:52+00:00"
+  },
+  {
+    "kind": "reference-data--TubularExtCompType:1.0.0",
+    "Key": "TubularExtCompType.1.0.0",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/TubularExtCompType.1.0.0.json",
+    "LastCommitDate": "2023-05-02T16:40:52+00:00"
+  },
+  {
     "kind": "reference-data--TubularMaterialType:1.0.0",
     "Key": "TubularMaterialType.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/TubularMaterialType.1.0.0.json",
@@ -1500,10 +1518,10 @@
     "LastCommitDate": "2022-12-21T08:41:03+01:00"
   },
   {
-    "kind": "reference-data--ValueChainStatusType:1.0.0",
-    "Key": "ValueChainStatusType.1.0.0",
-    "FileName": "ReferenceValues/Manifests/reference-data/FIXED/ValueChainStatusType.1.0.0.json",
-    "LastCommitDate": "2022-01-06T09:31:36+01:00"
+    "kind": "reference-data--ValueChainStatusType:1.0.1",
+    "Key": "ValueChainStatusType.1.0.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/FIXED/ValueChainStatusType.1.0.1.json",
+    "LastCommitDate": "2023-05-03T10:06:53+00:00"
   },
   {
     "kind": "reference-data--VelocityAnalysisMethod:1.0.1",
@@ -1689,6 +1707,6 @@
     "kind": "reference-data--ReferenceValueUpgradeLookUp:1.0.0",
     "Key": "ReferenceValueUpgradeLookUp.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/ReferenceValueUpgradeLookUp.1.0.0.json",
-    "LastCommitDate": "2023-05-02T07:18:28+00:00"
+    "LastCommitDate": "2023-05-05T06:57:53+00:00"
   }
 ]

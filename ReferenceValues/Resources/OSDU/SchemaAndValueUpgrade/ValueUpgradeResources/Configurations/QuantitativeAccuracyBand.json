@@ -1,0 +1,38 @@
+{
+  "{{NAMESPACE}}:reference-data--QuantitativeAccuracyBand:Mass.10grams:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--QuantitativeAccuracyBand:Mass.10g:"
+  },
+  "{{NAMESPACE}}:reference-data--QuantitativeAccuracyBand:Mass.1gram:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--QuantitativeAccuracyBand:Mass.1g:"
+  },
+  "{{NAMESPACE}}:reference-data--QuantitativeAccuracyBand:Mass.1kilogram:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--QuantitativeAccuracyBand:Mass.1kg:"
+  },
+  "{{NAMESPACE}}:reference-data--QuantitativeAccuracyBand:Time.10millisecond:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--QuantitativeAccuracyBand:Time.10ms:"
+  },
+  "{{NAMESPACE}}:reference-data--QuantitativeAccuracyBand:Time.10second:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--QuantitativeAccuracyBand:Time.10s:"
+  },
+  "{{NAMESPACE}}:reference-data--QuantitativeAccuracyBand:Time.1millisecond:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--QuantitativeAccuracyBand:Time.1ms:"
+  },
+  "{{NAMESPACE}}:reference-data--QuantitativeAccuracyBand:Time.1minute:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--QuantitativeAccuracyBand:Time.1min:"
+  },
+  "{{NAMESPACE}}:reference-data--QuantitativeAccuracyBand:Time.1second:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--QuantitativeAccuracyBand:Time.1s:"
+  },
+  "{{NAMESPACE}}:reference-data--QuantitativeAccuracyBand:Time.2millisecond:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--QuantitativeAccuracyBand:Time.2ms:"
+  },
+  "{{NAMESPACE}}:reference-data--QuantitativeAccuracyBand:Time.2second:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--QuantitativeAccuracyBand:Time.2s:"
+  },
+  "{{NAMESPACE}}:reference-data--QuantitativeAccuracyBand:Time.LessThan1Minute:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--QuantitativeAccuracyBand:Time.LessThan1min:"
+  },
+  "{{NAMESPACE}}:reference-data--QuantitativeAccuracyBand:Time.LessThan1Second:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--QuantitativeAccuracyBand:Time.LessThan1s:"
+  }
+}

@@ -49,6 +49,8 @@ FileCollection.Bluware.OpenVDS  →  EncodingFormatTypeID
 FileCollection.EPC  →  EncodingFormatTypeID
 FileCollection.Esri.Shape  →  EncodingFormatTypeID
 FileCollection.Generic  →  EncodingFormatTypeID
+FileCollection.SEGA  →  EncodingFormatTypeID
+FileCollection.SEGB  →  EncodingFormatTypeID
 FileCollection.SEGD  →  EncodingFormatTypeID
 FileCollection.SEGY  →  EncodingFormatTypeID
 FileCollection.Slb.OpenZGY  →  EncodingFormatTypeID
@@ -72,6 +74,8 @@ abstract "AbstractFileCollection" <<Abstraction>> {
 FileCollection.Bluware.OpenVDS  →  FileSourceInfos[].EncodingFormatTypeID
 FileCollection.Esri.Shape  →  FileSourceInfos[].EncodingFormatTypeID
 FileCollection.Generic  →  FileSourceInfos[].EncodingFormatTypeID
+FileCollection.SEGA  →  FileSourceInfos[].EncodingFormatTypeID
+FileCollection.SEGB  →  FileSourceInfos[].EncodingFormatTypeID
 FileCollection.SEGD  →  FileSourceInfos[].EncodingFormatTypeID
 FileCollection.SEGY  →  FileSourceInfos[].EncodingFormatTypeID
 FileCollection.Slb.OpenZGY  →  FileSourceInfos[].EncodingFormatTypeID
