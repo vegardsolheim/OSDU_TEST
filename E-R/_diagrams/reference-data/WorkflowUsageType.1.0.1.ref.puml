@@ -144,6 +144,8 @@ TubularAssembly  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
 TubularAssembly  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
 TubularComponent  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
 TubularComponent  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
+TubularExternalComponent  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
+TubularExternalComponent  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
 TubularUmbilical  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
 TubularUmbilical  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
 UnsealedSurfaceFramework  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage

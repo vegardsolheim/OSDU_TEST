@@ -207,6 +207,9 @@
   "osdu:wks:reference-data--SidewallCoreType:1.0.1": [
     "osdu:wks:reference-data--SidewallCoreType:1.0.0"
   ],
+  "osdu:wks:reference-data--ValueChainStatusType:1.0.1": [
+    "osdu:wks:reference-data--ValueChainStatusType:1.0.0"
+  ],
   "osdu:wks:reference-data--VelocityAnalysisMethod:1.0.1": [
     "osdu:wks:reference-data--VelocityAnalysisMethod:1.0.0"
   ],
@@ -438,6 +441,10 @@
   ],
   "osdu:wks:work-product-component--TubularAssembly:1.1.0": [
     "osdu:wks:work-product-component--TubularAssembly:1.0.0"
+  ],
+  "osdu:wks:work-product-component--TubularAssembly:1.2.0": [
+    "osdu:wks:work-product-component--TubularAssembly:1.0.0",
+    "osdu:wks:work-product-component--TubularAssembly:1.1.0"
   ],
   "osdu:wks:work-product-component--TubularComponent:1.1.0": [
     "osdu:wks:work-product-component--TubularComponent:1.0.0"

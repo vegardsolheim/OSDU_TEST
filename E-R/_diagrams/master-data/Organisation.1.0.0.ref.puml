@@ -394,6 +394,9 @@ TubularComponentConnectionType  →  NameAlias[].DefinitionOrganisationID
 TubularComponentGrade  →  NameAlias[].DefinitionOrganisationID
 TubularComponentPinBoxType  →  NameAlias[].DefinitionOrganisationID
 TubularComponentType  →  NameAlias[].DefinitionOrganisationID
+TubularExtCompAttachMechanism  →  NameAlias[].DefinitionOrganisationID
+TubularExtCompAttachPattern  →  NameAlias[].DefinitionOrganisationID
+TubularExtCompType  →  NameAlias[].DefinitionOrganisationID
 TubularMaterialType  →  NameAlias[].DefinitionOrganisationID
 TubularUmbilicalServiceType  →  NameAlias[].DefinitionOrganisationID
 TubularUmbilicalType  →  NameAlias[].DefinitionOrganisationID
@@ -547,6 +550,7 @@ TubularAssembly  →  NameAliases[].DefinitionOrganisationID
 TubularAssembly  →  TechnicalAssurances[].Reviewers[].OrganisationID
 TubularComponent  →  NameAliases[].DefinitionOrganisationID
 TubularComponent  →  TechnicalAssurances[].Reviewers[].OrganisationID
+TubularExternalComponent  →  TechnicalAssurances[].Reviewers[].OrganisationID
 TubularUmbilical  →  NameAliases[].DefinitionOrganisationID
 TubularUmbilical  →  TechnicalAssurances[].Reviewers[].OrganisationID
 UnsealedSurfaceFramework  →  NameAliases[].DefinitionOrganisationID

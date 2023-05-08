@@ -134,6 +134,7 @@ SubRepresentation  →  GeoContexts[].ProspectID
 TimeSeries  →  GeoContexts[].ProspectID
 TubularAssembly  →  GeoContexts[].ProspectID
 TubularComponent  →  GeoContexts[].ProspectID
+TubularExternalComponent  →  GeoContexts[].ProspectID
 TubularUmbilical  →  GeoContexts[].ProspectID
 UnsealedSurfaceFramework  →  GeoContexts[].ProspectID
 UnstructuredColumnLayerGridRepresentation  →  GeoContexts[].ProspectID

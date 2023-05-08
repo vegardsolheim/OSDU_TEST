@@ -165,7 +165,7 @@ two or more separate files. These are some characteristics of work product compo
   Then no dataset records would be associated with the work product-component. Examples for such cases are
   work-product-components with content managed in a time-series database acting as DDMS.
 
-### 2.4.1 Content
+### 2.4.1 Content References
 
 Work product components are meta-data about _content_. There are multiple ways to relate content. All options are
 provided via properties in the [AbstractWPCGroupType](../../E-R/abstract/AbstractWPCGroupType.1.1.0.md) schema fragment,
@@ -320,9 +320,9 @@ marked relationships (1), (2), (3).
 
 - **No content**
 
-  Since all properties `data.Datasets[]`, `data.Artefacts[]` and `data.Artefacts[]` are optional, there is a forth case,
+  Since all properties `data.Datasets[]`, `data.Artefacts[]` and `data.DDMSDatasets[]` are optional, there is a forth case,
   no content at all. Some work-product-components are rich enough to keep all content in the work-product-component
-  Storage record and may be complete with empty `data.Datasets[]`, `data.Artefacts[]` and `data.Artefacts[]`. Typical
+  Storage record and may be complete with empty `data.Datasets[]`, `data.Artefacts[]` and `data.DDMSDatasets[]`. Typical
   examples for such types are
   [StratigraphicColumn](../../E-R/work-product-component/StratigraphicColumn.1.1.0.md),
   [StratigraphicColumnRankInterpretation](../../E-R/work-product-component/StratigraphicColumnRankInterpretation.1.2.0.md)

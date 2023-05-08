@@ -94,6 +94,7 @@ SubRepresentation  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 TimeSeries  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 TubularAssembly  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 TubularComponent  →  TechnicalAssurances[].Reviewers[].RoleTypeID
+TubularExternalComponent  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 TubularUmbilical  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 UnsealedSurfaceFramework  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 UnstructuredColumnLayerGridRepresentation  →  TechnicalAssurances[].Reviewers[].RoleTypeID
