@@ -5,7 +5,7 @@ Please use the arrow keys on your keyboard or the scrollbar below the table to s
 
 There are some interdependencies between different reference value types, which require a specific manifest processing/loading sequence. This sequence is published in &rarr; [IngestionSequence](reference-data/IngestionSequence.json).
 
-**Youngest commit date for all manifests: 2023-05-05T06:57:53+00:00 UTC**
+**Youngest commit date for all manifests: 2023-05-09T16:34:09+00:00 UTC**
 
 |Reference Value Type (Schema Version)|Governance Model|Source Folder|Value Count|Commit SHA|Status|Workbook|Manifest<br>[Sequence No.]|Last Commit Date (UTC)|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -208,8 +208,8 @@ There are some interdependencies between different reference value types, which 
 |SatelliteMission:1.0.0|LOCAL|Published|11|`ad1bf0bf`|Committed|&rarr; [SatelliteMission.1.0.0.xlsx](../Published/SatelliteMission.1.0.0.xlsx)|&rarr; [SatelliteMission.1.0.0.json](reference-data/LOCAL/SatelliteMission.1.0.0.json) [195]|<tt>2022&#8209;05&#8209;17T07:02:28</tt>|
 |SaturationMethodType:1.0.0|OPEN|Published|3|`ad1bf0bf`|Committed|&rarr; [SaturationMethodType.1.0.0.xlsx](../Published/SaturationMethodType.1.0.0.xlsx)|&rarr; [SaturationMethodType.1.0.0.json](reference-data/OPEN/SaturationMethodType.1.0.0.json) [196]|<tt>2022&#8209;05&#8209;19T13:16:22</tt>|
 |SchemaFormatType:1.0.0|OPEN|Published|19|`ad1bf0bf`|Committed|&rarr; [SchemaFormatType.1.0.0.xlsx](../Published/SchemaFormatType.1.0.0.xlsx)|&rarr; [SchemaFormatType.1.0.0.json](reference-data/OPEN/SchemaFormatType.1.0.0.json) [197]|<tt>2022&#8209;06&#8209;15T18:21:07</tt>|
-|SchemaUpgradeChain:1.0.0|LOCAL|Authoring|275|`f9e5a8b7`|Committed|&rarr; [SchemaUpgradeChain.1.0.0.xlsx](../Authoring/SchemaUpgradeChain.1.0.0.xlsx)|&rarr; [SchemaUpgradeChain.1.0.0.json](reference-data/LOCAL/SchemaUpgradeChain.1.0.0.json) [199]|<tt>2023&#8209;05&#8209;03T10:06:53</tt>|
-|SchemaUpgradeSpecification:1.0.0|LOCAL|Authoring|156|`f9e5a8b7`|Committed|&rarr; [SchemaUpgradeSpecification.1.0.0.xlsx](../Authoring/SchemaUpgradeSpecification.1.0.0.xlsx)|&rarr; [SchemaUpgradeSpecification.1.0.0.json](reference-data/LOCAL/SchemaUpgradeSpecification.1.0.0.json) [198]|<tt>2023&#8209;05&#8209;03T10:06:53</tt>|
+|SchemaUpgradeChain:1.0.0|LOCAL|Authoring|283|`24fe1708`|Committed|&rarr; [SchemaUpgradeChain.1.0.0.xlsx](../Authoring/SchemaUpgradeChain.1.0.0.xlsx)|&rarr; [SchemaUpgradeChain.1.0.0.json](reference-data/LOCAL/SchemaUpgradeChain.1.0.0.json) [199]|<tt>2023&#8209;05&#8209;09T16:34:09</tt>|
+|SchemaUpgradeSpecification:1.0.0|LOCAL|Authoring|160|`24fe1708`|Committed|&rarr; [SchemaUpgradeSpecification.1.0.0.xlsx](../Authoring/SchemaUpgradeSpecification.1.0.0.xlsx)|&rarr; [SchemaUpgradeSpecification.1.0.0.json](reference-data/LOCAL/SchemaUpgradeSpecification.1.0.0.json) [198]|<tt>2023&#8209;05&#8209;09T16:34:09</tt>|
 |SectionType:1.0.0|LOCAL|Published|8|`ad1bf0bf`|Committed|&rarr; [SectionType.1.0.0.xlsx](../Published/SectionType.1.0.0.xlsx)|&rarr; [SectionType.1.0.0.json](reference-data/LOCAL/SectionType.1.0.0.json) [200]|<tt>2021&#8209;03&#8209;16T10:23:02</tt>|
 |SecuritySchemeType:1.0.0|OPEN|Published|2|`ad1bf0bf`|Committed|&rarr; [SecuritySchemeType.1.0.0.xlsx](../Published/SecuritySchemeType.1.0.0.xlsx)|&rarr; [SecuritySchemeType.1.0.0.json](reference-data/OPEN/SecuritySchemeType.1.0.0.json) [201]|<tt>2022&#8209;07&#8209;01T16:30:40</tt>|
 |SeismicAcquisitionType:1.0.0|OPEN|Published|15|`ad1bf0bf`|Committed|&rarr; [SeismicAcquisitionType.1.0.0.xlsx](../Published/SeismicAcquisitionType.1.0.0.xlsx)|&rarr; [SeismicAcquisitionType.1.0.0.json](reference-data/OPEN/SeismicAcquisitionType.1.0.0.json) [202]|<tt>2021&#8209;12&#8209;08T18:13:29</tt>|

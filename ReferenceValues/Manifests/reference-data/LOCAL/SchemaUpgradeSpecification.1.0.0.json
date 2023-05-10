@@ -2,6 +2,194 @@
   "kind": "osdu:wks:Manifest:1.0.0",
   "ReferenceData": [
     {
+      "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.1.0",
+      "kind": "osdu:wks:reference-data--SchemaUpgradeSpecification:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.1.0",
+        "Description": "Schema upgrade instructions for Storage records from kind osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.0.0 to osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.1.0",
+        "Code": "osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.1.0",
+        "ExpectedResults": {
+          "kind": "osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.1.0"
+        },
+        "JoltConfigurations": [
+          {
+            "operation": "remove",
+            "spec": {
+              "kind": ""
+            }
+          },
+          {
+            "operation": "shift",
+            "spec": {
+              "*": "&",
+              "#osdu:wks:dataset--FileCollection\\.Bluware\\.OpenVDS:1\\.1\\.0": "kind"
+            }
+          }
+        ],
+        "SourceKind": "osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.0.0",
+        "TargetKind": "osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.1.0",
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeSpecification.1.0.0.xlsx; commit SHA 24fe1708.",
+        "CommitDate": "2023-05-09T16:34:09+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:dataset--FileCollection.SEGD:1.1.0",
+      "kind": "osdu:wks:reference-data--SchemaUpgradeSpecification:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "osdu:wks:dataset--FileCollection.SEGD:1.1.0",
+        "Description": "Schema upgrade instructions for Storage records from kind osdu:wks:dataset--FileCollection.SEGD:1.0.0 to osdu:wks:dataset--FileCollection.SEGD:1.1.0",
+        "Code": "osdu:wks:dataset--FileCollection.SEGD:1.1.0",
+        "ExpectedResults": {
+          "kind": "osdu:wks:dataset--FileCollection.SEGD:1.1.0"
+        },
+        "JoltConfigurations": [
+          {
+            "operation": "remove",
+            "spec": {
+              "kind": ""
+            }
+          },
+          {
+            "operation": "shift",
+            "spec": {
+              "*": "&",
+              "#osdu:wks:dataset--FileCollection\\.SEGD:1\\.1\\.0": "kind"
+            }
+          }
+        ],
+        "SourceKind": "osdu:wks:dataset--FileCollection.SEGD:1.0.0",
+        "TargetKind": "osdu:wks:dataset--FileCollection.SEGD:1.1.0",
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeSpecification.1.0.0.xlsx; commit SHA 24fe1708.",
+        "CommitDate": "2023-05-09T16:34:09+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:dataset--FileCollection.SEGY:1.1.0",
+      "kind": "osdu:wks:reference-data--SchemaUpgradeSpecification:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "osdu:wks:dataset--FileCollection.SEGY:1.1.0",
+        "Description": "Schema upgrade instructions for Storage records from kind osdu:wks:dataset--FileCollection.SEGY:1.0.0 to osdu:wks:dataset--FileCollection.SEGY:1.1.0",
+        "Code": "osdu:wks:dataset--FileCollection.SEGY:1.1.0",
+        "ExpectedResults": {
+          "kind": "osdu:wks:dataset--FileCollection.SEGY:1.1.0"
+        },
+        "JoltConfigurations": [
+          {
+            "operation": "remove",
+            "spec": {
+              "kind": ""
+            }
+          },
+          {
+            "operation": "shift",
+            "spec": {
+              "*": "&",
+              "#osdu:wks:dataset--FileCollection\\.SEGY:1\\.1\\.0": "kind"
+            }
+          }
+        ],
+        "SourceKind": "osdu:wks:dataset--FileCollection.SEGY:1.0.0",
+        "TargetKind": "osdu:wks:dataset--FileCollection.SEGY:1.1.0",
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeSpecification.1.0.0.xlsx; commit SHA 24fe1708.",
+        "CommitDate": "2023-05-09T16:34:09+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.1.0",
+      "kind": "osdu:wks:reference-data--SchemaUpgradeSpecification:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.1.0",
+        "Description": "Schema upgrade instructions for Storage records from kind osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.0.0 to osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.1.0",
+        "Code": "osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.1.0",
+        "ExpectedResults": {
+          "kind": "osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.1.0"
+        },
+        "JoltConfigurations": [
+          {
+            "operation": "remove",
+            "spec": {
+              "kind": ""
+            }
+          },
+          {
+            "operation": "shift",
+            "spec": {
+              "*": "&",
+              "#osdu:wks:dataset--FileCollection\\.Slb\\.OpenZGY:1\\.1\\.0": "kind"
+            }
+          }
+        ],
+        "SourceKind": "osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.0.0",
+        "TargetKind": "osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.1.0",
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeSpecification.1.0.0.xlsx; commit SHA 24fe1708.",
+        "CommitDate": "2023-05-09T16:34:09+00:00"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:master-data--ActivityPlan:1.1.0",
       "kind": "osdu:wks:reference-data--SchemaUpgradeSpecification:1.0.0",
       "acl": {
