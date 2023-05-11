@@ -3528,6 +3528,7 @@
     "dependencies": [
       "AbstractDataset.1.0.0",
       "AbstractFileCollection.1.0.0",
+      "AbstractCompressionInfo.1.0.0",
       "AbstractSeismicPrecision.1.0.0"
     ],
     "entity_name": "FileCollection.Bluware.OpenVDS",
@@ -3555,6 +3556,13 @@
         "cardinality": "1",
         "name": "allOf",
         "targetEntity": "AbstractFileCollection.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCompressionInfo.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
       },
@@ -4033,6 +4041,7 @@
     "dependencies": [
       "AbstractDataset.1.0.0",
       "AbstractFileCollection.1.0.0",
+      "AbstractCompressionInfo.1.0.0",
       "AbstractSeismicPrecision.1.0.0"
     ],
     "entity_name": "FileCollection.Slb.OpenZGY",
@@ -4060,6 +4069,13 @@
         "cardinality": "1",
         "name": "allOf",
         "targetEntity": "AbstractFileCollection.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCompressionInfo.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
       },

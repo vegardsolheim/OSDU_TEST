@@ -28,6 +28,7 @@ class "<size:16>FileCollection·Slb·OpenZGY</size>" as FileCollection·Slb·Ope
 
 class "Reference Data Relationships" <<reference-data>> {
 ==
+"data.CompressionMethodTypeID" → CompressionMethodType
 "data.EncodingFormatTypeID" → EncodingFormatType
 ==
 "data.FileSourceInfos[].EncodingFormatTypeID" → EncodingFormatType

@@ -28,6 +28,7 @@ class "<size:16>FileCollection·Bluware·OpenVDS</size>" as FileCollection·Bluw
 
 class "Reference Data Relationships" <<reference-data>> {
 ==
+"data.CompressionMethodTypeID" → CompressionMethodType
 "data.EncodingFormatTypeID" → EncodingFormatType
 ==
 "data.FileSourceInfos[].EncodingFormatTypeID" → EncodingFormatType

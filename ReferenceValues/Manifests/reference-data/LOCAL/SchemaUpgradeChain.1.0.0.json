@@ -27,8 +27,8 @@
         "SourceKinds": [
           "osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.0.0"
         ],
-        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.0.0.xlsx; commit SHA 24fe1708.",
-        "CommitDate": "2023-05-09T16:34:09+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.0.0.xlsx; commit SHA 54302824.",
+        "CommitDate": "2023-05-11T10:51:33+00:00"
       }
     },
     {
@@ -57,8 +57,8 @@
         "SourceKinds": [
           "osdu:wks:dataset--FileCollection.SEGD:1.0.0"
         ],
-        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.0.0.xlsx; commit SHA 24fe1708.",
-        "CommitDate": "2023-05-09T16:34:09+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.0.0.xlsx; commit SHA 54302824.",
+        "CommitDate": "2023-05-11T10:51:33+00:00"
       }
     },
     {
@@ -87,8 +87,8 @@
         "SourceKinds": [
           "osdu:wks:dataset--FileCollection.SEGY:1.0.0"
         ],
-        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.0.0.xlsx; commit SHA 24fe1708.",
-        "CommitDate": "2023-05-09T16:34:09+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.0.0.xlsx; commit SHA 54302824.",
+        "CommitDate": "2023-05-11T10:51:33+00:00"
       }
     },
     {
@@ -117,8 +117,8 @@
         "SourceKinds": [
           "osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.0.0"
         ],
-        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.0.0.xlsx; commit SHA 24fe1708.",
-        "CommitDate": "2023-05-09T16:34:09+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.0.0.xlsx; commit SHA 54302824.",
+        "CommitDate": "2023-05-11T10:51:33+00:00"
       }
     },
     {
@@ -5147,8 +5147,8 @@
         "SchemaUpgradeSpecificationIDs": [
           "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.1.0:"
         ],
-        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.0.0.xlsx; commit SHA 24fe1708.",
-        "CommitDate": "2023-05-09T16:34:09+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.0.0.xlsx; commit SHA 54302824.",
+        "CommitDate": "2023-05-11T10:51:33+00:00"
       }
     },
     {
@@ -5177,8 +5177,8 @@
         "SchemaUpgradeSpecificationIDs": [
           "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:dataset--FileCollection.SEGD:1.1.0:"
         ],
-        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.0.0.xlsx; commit SHA 24fe1708.",
-        "CommitDate": "2023-05-09T16:34:09+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.0.0.xlsx; commit SHA 54302824.",
+        "CommitDate": "2023-05-11T10:51:33+00:00"
       }
     },
     {
@@ -5207,8 +5207,8 @@
         "SchemaUpgradeSpecificationIDs": [
           "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:dataset--FileCollection.SEGY:1.1.0:"
         ],
-        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.0.0.xlsx; commit SHA 24fe1708.",
-        "CommitDate": "2023-05-09T16:34:09+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.0.0.xlsx; commit SHA 54302824.",
+        "CommitDate": "2023-05-11T10:51:33+00:00"
       }
     },
     {
@@ -5237,8 +5237,8 @@
         "SchemaUpgradeSpecificationIDs": [
           "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.1.0:"
         ],
-        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.0.0.xlsx; commit SHA 24fe1708.",
-        "CommitDate": "2023-05-09T16:34:09+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.0.0.xlsx; commit SHA 54302824.",
+        "CommitDate": "2023-05-11T10:51:33+00:00"
       }
     },
     {

@@ -6052,6 +6052,18 @@
         "Path": "data.CompressionMethodTypeID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
       }
+    ],
+    "osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.1.0": [
+      {
+        "Path": "data.CompressionMethodTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      }
+    ],
+    "osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.1.0": [
+      {
+        "Path": "data.CompressionMethodTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      }
     ]
   },
   "ContactRoleType": {

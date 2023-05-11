@@ -127,7 +127,19 @@ The dataset representation for optimized seismic access to the OpenZGY framework
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-## 5. Table of FileCollection.Slb.OpenZGY Data Properties, Section IndividualProperties
+## 5. Table of FileCollection.Slb.OpenZGY Data Properties, Section AbstractCompressionInfo
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|_data_|_[AbstractCompressionInfo.1.0.0](../abstract/AbstractCompressionInfo.1.0.0.md)_|_object_|_optional_|_AbstractCompressionInfo_|_A schema fragment containing information about the compression applied. This is typically included for types supporting compression in the dataset group-type._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
+|data.LossyCompressionIndicator|[AbstractCompressionInfo.1.0.0](../abstract/AbstractCompressionInfo.1.0.0.md)|boolean|optional|Lossy Compression Indicator|Boolean that warns that an imperfect compression algorithm has been applied to the bulk binary data.  Details of the compression method need to be discovered from the format properties and file access methods.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.CompressionMethodTypeID &rarr; [CompressionMethodType](../reference-data/CompressionMethodType.1.0.0.md)|[AbstractCompressionInfo.1.0.0](../abstract/AbstractCompressionInfo.1.0.0.md)|string|optional|Compression Method Type Id|Name of a compression algorithm applied to the data as stored.|<code>^[\w\-\.]+:reference-data\-\-CompressionMethodType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [CompressionMethodType](../reference-data/CompressionMethodType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.CompressionLevel|[AbstractCompressionInfo.1.0.0](../abstract/AbstractCompressionInfo.1.0.0.md)|number|optional|Compression Level|Number indicating degree of fidelity present in bulk data resulting from compression.  Meaning of number depends on algorithm.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+## 6. Table of FileCollection.Slb.OpenZGY Data Properties, Section IndividualProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -139,7 +151,7 @@ The dataset representation for optimized seismic access to the OpenZGY framework
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-## 6. Table of FileCollection.Slb.OpenZGY Data Properties, Section ExtensionProperties
+## 7. Table of FileCollection.Slb.OpenZGY Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

@@ -29,6 +29,9 @@
       "$ref": "../abstract/AbstractFileCollection.1.0.0.json"
     },
     {
+      "$ref": "../abstract/AbstractCompressionInfo.1.0.0.json"
+    },
+    {
       "type": "object",
       "properties": {
         "Precision": {
