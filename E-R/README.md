@@ -399,7 +399,7 @@ Total number of schemas in this group-type: 291
 * [SampleOrientationType.1.0.0](reference-data/SampleOrientationType.1.0.0.md) &mdash; _The sample orientation direction, which describes the core sample's relationship to the bedding or drilling direction._
 * [SatelliteGeometry.1.0.0](reference-data/SatelliteGeometry.1.0.0.md) &mdash; _the reference value type defining the orbit or flight direction of the satellite over the image area_
 * [SatelliteMission.1.0.0](reference-data/SatelliteMission.1.0.0.md) &mdash; _The reference value type defining the satellite mission and the operational period_
-* [SaturationMethodType.1.0.0](reference-data/SaturationMethodType.1.0.0.md) &mdash; _The method used to obtain the saturation measurement values, e.g., Dean Stark, Retort, Karl Fischer._
+* [SaturationMethodType.1.0.1](reference-data/SaturationMethodType.1.0.1.md) &mdash; _The method used to measure water saturation in routine core analysis._
 * [SchemaFormatType.1.0.0](reference-data/SchemaFormatType.1.0.0.md) &mdash; _Used to describe the type of schema formats._
 * [SchemaUpgradeChain.1.0.0](reference-data/SchemaUpgradeChain.1.0.0.md) &mdash; _Given a kind (via the Code/id), list the SchemaUpgradeSpecification ids, to which upgrade specifications exist and list the source kinds, which can ultimately be upgraded to the current (target) kind._
 * [SchemaUpgradeSpecification.1.0.0](reference-data/SchemaUpgradeSpecification.1.0.0.md) &mdash; _A reference list containing schema upgrade specifications feeding the OSDU schema upgrade service._
@@ -683,6 +683,7 @@ Total number of schemas in this group-type: 1
 * [RiskDiscipline.1.0.0](reference-data/RiskDiscipline.1.0.0.md) &mdash; _Organisational unit accountable for maintaining appropriate focus on a risk and its management and for appropriate consultation with stakeholders_
 * [RiskHierarchyLevel.1.0.0](reference-data/RiskHierarchyLevel.1.0.0.md) &mdash; _Area within organisation where risks will be most applicable, includes Well-level, Field-level, Region-level, Global-level_
 * [RiskSubCategory.1.0.0](reference-data/RiskSubCategory.1.0.0.md) &mdash; _The reference values for risk sub-categories following the WITSML standard._
+* [SaturationMethodType.1.0.0](reference-data/SaturationMethodType.1.0.0.md) &mdash; _The method used to obtain the saturation measurement values, e.g., Dean Stark, Retort, Karl Fischer._
 * [SeismicEnergySourceType.1.0.0](reference-data/SeismicEnergySourceType.1.0.0.md) &mdash; _Seismic energy source, such as Airgun, Vibroseis,  Dynamite, Watergun._
 * [SeismicFaultType.1.0.0](reference-data/SeismicFaultType.1.0.0.md) &mdash; _Geological type of fault geometry, such as Thrust (thr), Reverse (rev), Normal(norm), Strike-slip._
 * [SeismicGeometryType.1.0.0](reference-data/SeismicGeometryType.1.0.0.md) &mdash; _Standard values for the general geometrical layout of the seismic acquisition survey.  This is an hierarchical value.  The top value is like 2D, 3D, 4D, Borehole, Passive.  The second value is like NATS, WATS, Brick, Crosswell._

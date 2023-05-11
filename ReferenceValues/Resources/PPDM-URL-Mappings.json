@@ -105,6 +105,9 @@
   "QuantitativeAccuracyBand.1.0.0": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Quantitative_Accuracy_Band"
   ],
+  "SaturationMethodType.1.0.1": [
+    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Saturation_Method"
+  ],
   "SeismicEnergySourceType.1.0.1": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Seismic_Energy_Source_Type"
   ],

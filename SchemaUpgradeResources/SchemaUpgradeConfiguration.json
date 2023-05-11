@@ -192,6 +192,9 @@
   "osdu:wks:reference-data--RiskSubCategory:1.0.1": [
     "osdu:wks:reference-data--RiskSubCategory:1.0.0"
   ],
+  "osdu:wks:reference-data--SaturationMethodType:1.0.1": [
+    "osdu:wks:reference-data--SaturationMethodType:1.0.0"
+  ],
   "osdu:wks:reference-data--SeismicEnergySourceType:1.0.1": [
     "osdu:wks:reference-data--SeismicEnergySourceType:1.0.0"
   ],

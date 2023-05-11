@@ -1176,10 +1176,10 @@
     "LastCommitDate": "2022-05-17T09:02:28+02:00"
   },
   {
-    "kind": "reference-data--SaturationMethodType:1.0.0",
-    "Key": "SaturationMethodType.1.0.0",
-    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/SaturationMethodType.1.0.0.json",
-    "LastCommitDate": "2022-05-19T15:16:22+02:00"
+    "kind": "reference-data--SaturationMethodType:1.0.1",
+    "Key": "SaturationMethodType.1.0.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/SaturationMethodType.1.0.1.json",
+    "LastCommitDate": "2023-05-07T13:02:18+00:00"
   },
   {
     "kind": "reference-data--SchemaFormatType:1.0.0",
@@ -1191,13 +1191,13 @@
     "kind": "reference-data--SchemaUpgradeSpecification:1.0.0",
     "Key": "SchemaUpgradeSpecification.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/SchemaUpgradeSpecification.1.0.0.json",
-    "LastCommitDate": "2023-05-09T16:34:09+00:00"
+    "LastCommitDate": "2023-05-07T13:02:18+00:00"
   },
   {
     "kind": "reference-data--SchemaUpgradeChain:1.0.0",
     "Key": "SchemaUpgradeChain.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/SchemaUpgradeChain.1.0.0.json",
-    "LastCommitDate": "2023-05-09T16:34:09+00:00"
+    "LastCommitDate": "2023-05-07T13:02:18+00:00"
   },
   {
     "kind": "reference-data--SectionType:1.0.0",

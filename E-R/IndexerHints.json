@@ -1671,6 +1671,9 @@
   "osdu:wks:reference-data--SaturationMethodType:1.0.0": {
     "data.NameAlias[]": "nested"
   },
+  "osdu:wks:reference-data--SaturationMethodType:1.0.1": {
+    "data.NameAlias[]": "nested"
+  },
   "osdu:wks:reference-data--SchemaFormatType:1.0.0": {
     "data.NameAlias[]": "nested"
   },
