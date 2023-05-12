@@ -67,9 +67,9 @@
     },
     {
       "kind": "Unit",
-      "name": "kg/m3",
-      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"kg/m3\",\"baseMeasurement\":{\"ancestry\":\"M/L3\",\"type\":\"UM\"},\"type\":\"UAD\"}",
-      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:kg%2Fm3:",
+      "name": "lbm/gal[US]",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":0.45359237,\"c\":0.003785411784,\"d\":0.0},\"symbol\":\"lbm/gal[US]\",\"baseMeasurement\":{\"ancestry\":\"M/L3\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:lbm%2Fgal%5BUS%5D:",
       "propertyNames": [
         "SurfaceMudWeight",
         "StaticDownholeMudWeight",
@@ -79,11 +79,7 @@
         "PWDInflectionPointEMW",
         "PWDMaxPressureEMW",
         "PWD5MinShutInEMW",
-        "PWDAdjustedSurfaceInflectionPointEMW",
         "PWDAdjustedSurfaceMaxEMW",
-        "PWDAdjustedSurface5MinEMW",
-        "ExpectedTestGradient",
-        "MPDPriorBackPressureESD",
         "CementInflectionPointDownholeEMW",
         "CementMaxPointDownholeEMW",
         "Cement5MinShutInPointDownholeEMW"
@@ -188,6 +184,18 @@
         "ReturnedVolume",
         "InjectedVolume",
         "VolumePressureResponses[].PumpedVolume"
+      ]
+    },
+    {
+      "kind": "Unit",
+      "name": "kg/m3",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"kg/m3\",\"baseMeasurement\":{\"ancestry\":\"M/L3\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:kg%2Fm3:",
+      "propertyNames": [
+        "PWDAdjustedSurfaceInflectionPointEMW",
+        "PWDAdjustedSurface5MinEMW",
+        "ExpectedTestGradient",
+        "MPDPriorBackPressureESD"
       ]
     },
     {
