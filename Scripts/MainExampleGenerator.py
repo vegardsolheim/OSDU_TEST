@@ -126,7 +126,7 @@ class MainExampleGenerator(object):
             if arguments.s:
                 Utility.save_json(schema, p)
             app = AllSchemaProperties(schema)
-            generator = ExampleGenerator(schema, entity)
+            generator = self.__setup_generator(schema, entity)
             generator.generate()
             p = entity.replace('Generated', 'Examples')
             p = os.path.splitext(p)[0]
@@ -147,6 +147,15 @@ class MainExampleGenerator(object):
             Progress.increment_examples()
             Logger.stage_info_pop()
         Logger.stage_info_pop()
+
+    @staticmethod
+    def __setup_generator(schema, schema_id: str) -> ExampleGenerator:
+        suppress = False
+        if dependency := EntityDependencies().dependency_by_kind(Constants.get_kind(schema)):
+            suppress = Constants.SUPERSEDED_BY in dependency
+        generator = ExampleGenerator(schema, schema_id)
+        generator.suppress_warnings(suppress)
+        return  generator
 
     @classmethod
     def multi_record_validator(cls):
