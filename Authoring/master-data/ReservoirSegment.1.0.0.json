@@ -50,7 +50,7 @@
           "type": "number",
           "title": "Segment TopDepth TVD Subsea",
           "description": "For a reservoir zone, this is the average true vertical depth subsea to the top of the zone.",
-          "x-osdu-frame-of-reference": "UOM:<UnitQuantity>"
+          "x-osdu-frame-of-reference": "UOM:length"
         }
       },
       "required": [
