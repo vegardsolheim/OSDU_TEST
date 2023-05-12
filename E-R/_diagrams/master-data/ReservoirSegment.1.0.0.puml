@@ -1,0 +1,84 @@
+@startuml
+hide methods
+skinparam groupInheritance 2
+skinparam class {
+    ArrowColor Black
+    BorderColor Black
+    BackgroundColor<<master-data>> LightSalmon
+    BackgroundColor<<work-product-component>> Gold
+    BackgroundColor<<abstract>> LightSteelBlue
+    BackgroundColor<<dataset>> Ivory
+    BackgroundColor<<reference-data>> Turquoise
+    BackgroundColor<<Abstraction>> LightSkyBlue
+    BackgroundColor<<error>> Red
+    BackgroundColor<<Activity>> LightSkyBlue
+    BackgroundColor<<ReferenceType>> LightSkyBlue
+    BackgroundColor<<WorkProductComponent>> LightSkyBlue
+    BackgroundColor<<Project>> LightSkyBlue
+    BackgroundColor<<File>> LightSkyBlue
+    BackgroundColor<<FileCollection>> LightSkyBlue
+    BackgroundColor<<MasterData>> LightSkyBlue
+    BackgroundColor<<nested array>> WhiteSmoke
+    BackgroundColor<<nested>> WhiteSmoke
+    packageStyle rectangle
+}
+package "ReservoirSegment Outgoing Relationships View" <<rectangle>>
+{
+class "<size:36>ReservoirSegment</size>" as ReservoirSegment <<master-data>>
+class "Basin" <<master-data>>
+abstract "GeoContexts[]" <<nested array>>
+"ReservoirSegment" *-- "*" "GeoContexts[]"
+"GeoContexts[]" --> "1" "Basin" : "BasinID"
+class "Field" <<master-data>>
+"GeoContexts[]" --> "1" "Field" : "FieldID"
+class "GeoPoliticalEntity" <<master-data>>
+"GeoContexts[]" --> "1" "GeoPoliticalEntity" : "GeoPoliticalEntityID"
+class "Organisation" <<master-data>>
+abstract "NameAliases[]" <<nested array>>
+"ReservoirSegment" *-- "*" "NameAliases[]"
+"NameAliases[]" --> "1" "Organisation" : "DefinitionOrganisationID"
+class "Play" <<master-data>>
+"GeoContexts[]" --> "1" "Play" : "PlayID"
+class "Prospect" <<master-data>>
+"GeoContexts[]" --> "1" "Prospect" : "ProspectID"
+class "Reservoir" <<master-data>>
+abstract "GenericReservoirUnit" <<nested>>
+"ReservoirSegment" *-- "1" "GenericReservoirUnit"
+"GenericReservoirUnit" --> "1" "Reservoir" : "ParentReservoirEntityID"
+class "ReservoirSegment" <<master-data>>
+"GenericReservoirUnit" --> "1" "ReservoirSegment" : "ParentReservoirEntityID"
+class "FaultInterpretation" <<work-product-component>>
+"ReservoirSegment" --> "1" "FaultInterpretation" : "FaultSystemID"
+class "PersistedCollection" <<work-product-component>>
+"GenericReservoirUnit" --> "1" "PersistedCollection" : "SectorID"
+
+class "Reference Data Relationships" <<reference-data>> {
+==
+"data.GenericReservoirUnit.StatusTypeID" → ReservoirStatusType
+==
+"data.GenericReservoirUnit.Status[].StatusTypeID" → ReservoirStatusType
+==
+"data.GeoContexts[].GeoTypeID" → BasinType
+"data.GeoContexts[].GeoTypeID" → GeoPoliticalEntityType
+"data.GeoContexts[].GeoTypeID" → PlayType
+"data.GeoContexts[].GeoTypeID" → ProspectType
+==
+"data.NameAliases[].AliasNameTypeID" → AliasNameType
+"data.NameAliases[].DefinitionOrganisationID" → StandardsOrganisation
+==
+"data.SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID" → CoordinateReferenceSystem
+"data.SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID" → CoordinateReferenceSystem
+"data.SpatialLocation.AsIngestedCoordinates.VerticalUnitID" → UnitOfMeasure
+==
+"data.SpatialLocation.QualitativeSpatialAccuracyTypeID" → QualitativeSpatialAccuracyType
+"data.SpatialLocation.QuantitativeAccuracyBandID" → QuantitativeAccuracyBand
+"data.SpatialLocation.SpatialGeometryTypeID" → SpatialGeometryType
+"data.SpatialLocation.SpatialParameterTypeID" → SpatialParameterType
+==
+"data.TechnicalAssuranceTypeID" → TechnicalAssuranceType
+}
+"ReservoirSegment" .up.> "Reference Data Relationships"
+abstract "AbstractMaster" <<Abstraction>>
+"ReservoirSegment" -right-|>  "AbstractMaster"
+}
+@enduml
