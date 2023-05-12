@@ -163,11 +163,11 @@ class MigrationGuide(object):
         for key, new_doc in new_property_doc.items():
             old_doc = old_property_doc.get(key, '')
             if old_doc and old_doc != new_doc:
-                status = 'Changed'
+                status = MigrationGuide.__details_what_changed(old_doc, new_doc)
             elif old_doc:
                 continue
             else:
-                if old_doc := old_property_doc.get(key.replace('~', '')):
+                if old_property_doc.get(key.replace('~', '')):
                     status = 'Deprecated'
                 else:
                     status = 'Added property'
@@ -180,6 +180,16 @@ class MigrationGuide(object):
             change_doc.append('Migration/Recommendation')
             lines = ['|' + '|'.join(change_doc) + '|', ('|' + '|'.join(['-----'] * len(change_doc)) + '|'), *lines]
         return lines, info_lines
+
+    @staticmethod
+    def __details_what_changed(old_doc: str, new_doc: str) -> str:
+        old_cells = old_doc.split('|')
+        new_cells = new_doc.split('|')
+        changes = []
+        for i, label in enumerate(Constants.REPORT_COLUMNS):
+            if old_cells[i+1] != new_cells[i+1]:
+                changes.append(label)
+        return 'Changes in ' + ', '.join(changes)
 
     @staticmethod
     def __read_property_doc(path_or_list: Union[str, list[str]], headers: list[str], er_path=None) -> Tuple[dict[str, str], dict[str, str]]:
@@ -758,9 +768,9 @@ class ChangeReport(object):
 
 
 # if __name__ == '__main__':
-    # MigrationGuide('osdu:wks:work-product-component--WellLog:1.2.0', 'osdu:wks:work-product-component--WellLog:1.3.0')
-    # MigrationGuide.update_guide('work-product-component--WellLog.1.2.0',
-    #                            '/Users/admin/Public/PyCharm/osdu-schema/E-R/work-product-component/WellLog.1.2.0.md')
+    # MigrationGuide('osdu:wks:work-product-component--FormationIntegrityTest:1.1.0', 'osdu:wks:work-product-component--FormationIntegrityTest:1.2.0')
+    # MigrationGuide.update_guide('work-product-component--FormationIntegrityTest.1.1.0',
+    #                             'C:\\Users\\gehrmann\\git_repos\\PyCharm\\osdu-schema\\E-R\\work-product-component\\FormationIntegrityTest.1.1.0.md', True)
     # MigrationGuide.update_guide('abstract--AbstractWPCActivity.1.0.0',
     #                            '/Users/admin/Public/PyCharm/osdu-schema/E-R/abstract/AbstractWPCActivity.1.0.0.md')
     # ChangeReport.update_change_report_links()
