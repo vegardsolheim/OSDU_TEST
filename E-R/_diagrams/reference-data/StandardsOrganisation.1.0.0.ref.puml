@@ -268,6 +268,8 @@ PropertyType  →  NameAlias[].DefinitionOrganisationID
 ProspectType  →  NameAlias[].DefinitionOrganisationID
 PumpOpType  →  NameAlias[].DefinitionOrganisationID
 QualitativeSpatialAccuracyType  →  NameAlias[].DefinitionOrganisationID
+QualityAssessmentMethod  →  NameAlias[].DefinitionOrganisationID
+QualityAssessmentState  →  NameAlias[].DefinitionOrganisationID
 QualityDataRule  →  NameAlias[].DefinitionOrganisationID
 QualityDataRuleSet  →  NameAlias[].DefinitionOrganisationID
 QuantitativeAccuracyBand  →  NameAlias[].DefinitionOrganisationID

@@ -1,0 +1,86 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--QualityAssessmentState:Unevaluated",
+      "kind": "osdu:wks:reference-data--QualityAssessmentState:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Unevaluated",
+        "Description": "The QualityDataRule in question has not been evaluated for the record.",
+        "Code": "Unevaluated",
+        "Source": "Workbook ReferenceValues/Authoring/QualityAssessmentState.1.0.0.xlsx; commit SHA a65aca80.",
+        "CommitDate": "2023-05-11T15:08:47+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--QualityAssessmentState:Failed",
+      "kind": "osdu:wks:reference-data--QualityAssessmentState:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Failed",
+        "Description": "The record assessment for QualityDataRule failed.",
+        "Code": "Failed",
+        "Source": "Workbook ReferenceValues/Authoring/QualityAssessmentState.1.0.0.xlsx; commit SHA a65aca80.",
+        "CommitDate": "2023-05-11T15:08:47+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--QualityAssessmentState:Passed",
+      "kind": "osdu:wks:reference-data--QualityAssessmentState:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Passed",
+        "Description": "The record assessment for QualityDataRule passed.",
+        "Code": "Passed",
+        "Source": "Workbook ReferenceValues/Authoring/QualityAssessmentState.1.0.0.xlsx; commit SHA a65aca80.",
+        "CommitDate": "2023-05-11T15:08:47+00:00"
+      }
+    }
+  ]
+}

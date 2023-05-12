@@ -227,6 +227,7 @@ An ordering criteria indicates the reason for the order (age, apparent depth or 
 | Referred to by | [DataQuality.1.0.0](DataQuality.1.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.1.0](DataQuality.1.1.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.2.0](DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
+| Referred to by | [DataQuality.1.3.0](DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [EarthModelInterpretation.1.0.0](EarthModelInterpretation.1.0.0.md) | GeologicUnitOccurrenceInterpretationIDs[] | many (as array) |  |
 | Referred to by | [EarthModelInterpretation.1.1.0](EarthModelInterpretation.1.1.0.md) | GeologicUnitOccurrenceInterpretationIDs[] | many (as array) |  |
 | Referred to by | [GenericImage.1.0.0](GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |

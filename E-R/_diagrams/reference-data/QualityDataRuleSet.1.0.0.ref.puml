@@ -161,6 +161,20 @@ WellboreTrajectory  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRule
 WellboreTrajectory  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
 }
 }
+package "reference-data Entities" as ReferenceData <<frame>>
+{
+class "QualityDataRuleSet" <<reference-data>> {
+DataRuleSetIDs[]
+}
+}
+package "work-product-component Entities" as WorkProductComponent <<frame>>
+{
+class "DataQuality" <<work-product-component>> {
+DataRuleSetID
+}
+}
 "Abstract" -->  "QualityDataRuleSet"
+"ReferenceData" -->  "QualityDataRuleSet"
+"WorkProductComponent" -->  "QualityDataRuleSet"
 }
 @enduml

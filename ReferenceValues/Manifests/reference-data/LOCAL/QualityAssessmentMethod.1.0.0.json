@@ -1,0 +1,32 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--QualityAssessmentMethod:WellKnownAssessment",
+      "kind": "osdu:wks:reference-data--QualityAssessmentMethod:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Well-known Assessment Method",
+        "Description": "Example",
+        "Code": "WellKnownAssessment",
+        "Source": "Workbook ReferenceValues/Authoring/QualityAssessmentMethod.1.0.0.xlsx; commit SHA a65aca80.",
+        "CommitDate": "2023-05-11T15:08:47+00:00"
+      }
+    }
+  ]
+}

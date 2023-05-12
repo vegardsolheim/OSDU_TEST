@@ -211,8 +211,10 @@
     "ProspectType.1.0.0",
     "PumpOpType.1.0.0",
     "QualitativeSpatialAccuracyType.1.0.0",
+    "QualityAssessmentMethod.1.0.0",
+    "QualityAssessmentState.1.0.0",
     "QualityDataRule.1.1.0",
-    "QualityDataRuleSet.2.0.0",
+    "QualityDataRuleSet.2.1.0",
     "QuantitativeAccuracyBand.1.0.0",
     "ReasonTripType.1.0.0",
     "RepresentationRole.1.0.0",
@@ -333,6 +335,7 @@
     "PropertyType.1.0.0",
     "CRS_CT",
     "ExternalUnitOfMeasure.1.0.0",
+    "QualityDataRuleSet.2.1.0",
     "SeismicGeometryType.1.0.1",
     "UnitOfMeasureConfiguration.1.0.0"
   ]

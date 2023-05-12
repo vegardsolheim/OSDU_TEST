@@ -15488,6 +15488,52 @@
       }
     ]
   },
+  "reference-data--QualityAssessmentMethod.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "QualityAssessmentMethod",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--QualityAssessmentMethod:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "reference-data--QualityAssessmentState.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "QualityAssessmentState",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--QualityAssessmentState:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
   "reference-data--QualityDataRule.1.0.0": {
     "dependencies": [
       "AbstractReferenceType.1.0.0"
@@ -15567,7 +15613,7 @@
       }
     ],
     "superseded_by": "reference-data--QualityDataRuleSet.2.0.0",
-    "superseded_by_latest": "reference-data--QualityDataRuleSet.2.0.0"
+    "superseded_by_latest": "reference-data--QualityDataRuleSet.2.1.0"
   },
   "reference-data--QualityDataRuleSet.2.0.0": {
     "dependencies": [
@@ -15605,7 +15651,53 @@
         "type": "relation"
       }
     ],
-    "superseded_by_latest": "reference-data--QualityDataRuleSet.2.0.0"
+    "superseded_by": "reference-data--QualityDataRuleSet.2.1.0",
+    "superseded_by_latest": "reference-data--QualityDataRuleSet.2.1.0"
+  },
+  "reference-data--QualityDataRuleSet.2.1.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "QualityDataRuleSet",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--QualityDataRuleSet:2.1.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "DataRuleSetIDs[]",
+        "targetEntity": "QualityDataRuleSet",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "DataRules[].DataRuleID",
+        "targetEntity": "QualityDataRule",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "DataRules[].DataRulePurposeClass",
+        "targetEntity": "DataRulePurposeType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      }
+    ],
+    "superseded_by_latest": "reference-data--QualityDataRuleSet.2.1.0"
   },
   "reference-data--QuantitativeAccuracyBand.1.0.0": {
     "dependencies": [
@@ -19600,7 +19692,7 @@
       }
     ],
     "superseded_by": "work-product-component--DataQuality.1.1.0",
-    "superseded_by_latest": "work-product-component--DataQuality.1.2.0"
+    "superseded_by_latest": "work-product-component--DataQuality.1.3.0"
   },
   "work-product-component--DataQuality.1.1.0": {
     "dependencies": [
@@ -19670,7 +19762,7 @@
       }
     ],
     "superseded_by": "work-product-component--DataQuality.1.2.0",
-    "superseded_by_latest": "work-product-component--DataQuality.1.2.0"
+    "superseded_by_latest": "work-product-component--DataQuality.1.3.0"
   },
   "work-product-component--DataQuality.1.2.0": {
     "dependencies": [
@@ -19753,7 +19845,140 @@
         "type": "composition"
       }
     ],
-    "superseded_by_latest": "work-product-component--DataQuality.1.2.0"
+    "superseded_by": "work-product-component--DataQuality.1.3.0",
+    "superseded_by_latest": "work-product-component--DataQuality.1.3.0"
+  },
+  "work-product-component--DataQuality.1.3.0": {
+    "dependencies": [
+      "AbstractWPCGroupType.1.1.0",
+      "AbstractWorkProductComponent.1.1.0",
+      "AbstractBusinessRule.1.0.0",
+      "AbstractQualityMetric.1.1.0"
+    ],
+    "entity_name": "DataQuality",
+    "group": "work-product-component",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractWPCGroupType:1.1.0",
+        "name": "WorkProductComponent"
+      }
+    ],
+    "kind": "osdu:wks:work-product-component--DataQuality:1.3.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWPCGroupType.1.1.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWorkProductComponent.1.1.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "EvaluatedRecordID",
+        "targetEntity": "AnyObject",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "EvaluatedRecordID",
+        "targetEntity": "AnyObject",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "EvaluatedRecordID",
+        "targetEntity": "AnyObject",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "EvaluatedRecordID",
+        "targetEntity": "AnyObject",
+        "targetGroup": "work-product",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "EvaluatedRecordID",
+        "targetEntity": "AnyObject",
+        "targetGroup": "dataset",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "DataRuleSetID",
+        "targetEntity": "QualityDataRuleSet",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "DataRules[].DataRuleID",
+        "targetEntity": "QualityDataRule",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "DataRules[].DataRulePurposeTypeID",
+        "targetEntity": "DataRulePurposeType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "DataRules[].DataRuleDimensionTypeID",
+        "targetEntity": "DataRuleDimensionType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "AssessmentResults[].DataRuleID",
+        "targetEntity": "QualityDataRule",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "AssessmentResults[].AssessmentStateID",
+        "targetEntity": "QualityAssessmentState",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "MethodID",
+        "targetEntity": "QualityAssessmentMethod",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "BusinessRules",
+        "targetEntity": "AbstractBusinessRule.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "QualityMetric",
+        "targetEntity": "AbstractQualityMetric.1.1.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ],
+    "superseded_by_latest": "work-product-component--DataQuality.1.3.0"
   },
   "work-product-component--Document.1.0.0": {
     "dependencies": [

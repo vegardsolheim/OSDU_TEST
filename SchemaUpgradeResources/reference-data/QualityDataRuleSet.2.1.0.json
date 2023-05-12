@@ -1,0 +1,22 @@
+{
+  "SourceKind": "osdu:wks:reference-data--QualityDataRuleSet:2.0.0",
+  "TargetKind": "osdu:wks:reference-data--QualityDataRuleSet:2.1.0",
+  "JoltConfigurations": [
+    {
+      "operation": "remove",
+      "spec": {
+        "kind": ""
+      }
+    },
+    {
+      "operation": "shift",
+      "spec": {
+        "*": "&",
+        "#osdu:wks:reference-data--QualityDataRuleSet:2\\.1\\.0": "kind"
+      }
+    }
+  ],
+  "ExpectedResults": {
+    "kind": "osdu:wks:reference-data--QualityDataRuleSet:2.1.0"
+  }
+}
