@@ -501,6 +501,7 @@ The tables below list entity types with spatial location information and/or name
 |&rarr; [osdu:wks:work-product-component--FluidBoundaryInterpretation:1.1.0](work-product-component/FluidBoundaryInterpretation.1.1.0.md) | 1: data.SpatialArea<br>2: data.SpatialPoint | data.Name | Spatial priority as per schema|
 |&rarr; [osdu:wks:work-product-component--FormationIntegrityTest:1.0.0](work-product-component/FormationIntegrityTest.1.0.0.md) | 1: data.SpatialPoint<br>2: data.SpatialArea | data.Name | Not in list|
 |&rarr; [osdu:wks:work-product-component--FormationIntegrityTest:1.1.0](work-product-component/FormationIntegrityTest.1.1.0.md) | 1: data.SpatialPoint<br>2: data.SpatialArea | data.Name | Not in list|
+|&rarr; [osdu:wks:work-product-component--FormationIntegrityTest:1.2.0](work-product-component/FormationIntegrityTest.1.2.0.md) | 1: data.SpatialPoint<br>2: data.SpatialArea | data.Name | Not in list|
 |&rarr; [osdu:wks:work-product-component--GenericImage:1.0.0](work-product-component/GenericImage.1.0.0.md) | 1: data.SpatialArea<br>2: data.SpatialPoint | data.Name | Spatial priority as per schema|
 |&rarr; [osdu:wks:work-product-component--GenericImage:1.1.0](work-product-component/GenericImage.1.1.0.md) | 1: data.SpatialArea<br>2: data.SpatialPoint | data.Name | Spatial priority as per schema|
 |&rarr; [osdu:wks:work-product-component--GenericProperty:1.0.0](work-product-component/GenericProperty.1.0.0.md) | 1: data.SpatialArea<br>2: data.SpatialPoint | data.Name | Spatial priority as per schema|

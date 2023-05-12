@@ -2270,6 +2270,17 @@
     "data.LineageAssertions[]": "flattened",
     "data.VolumePressureResponses[]": "object"
   },
+  "osdu:wks:work-product-component--FormationIntegrityTest:1.2.0": {
+    "data.Artefacts[]": "flattened",
+    "data.TechnicalAssurances[]": "nested",
+    "data.TechnicalAssurances[].Reviewers[]": "object",
+    "data.TechnicalAssurances[].AcceptableUsage[]": "flattened",
+    "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened",
+    "data.NameAliases[]": "nested",
+    "data.GeoContexts[]": "nested",
+    "data.LineageAssertions[]": "flattened",
+    "data.VolumePressureResponses[]": "object"
+  },
   "osdu:wks:work-product-component--GenericImage:1.0.0": {
     "data.Artefacts[]": "flattened",
     "data.TechnicalAssurances[]": "nested",
