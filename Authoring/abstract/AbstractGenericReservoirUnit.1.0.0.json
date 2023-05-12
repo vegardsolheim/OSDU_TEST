@@ -33,18 +33,18 @@
       "type": "number",
       "title": "ReservoirUnitArea",
       "description": "The productive area is the measured or estimated total area of the reservoir unit considered, usually the area within the hydrocarbon-water contact.",
-      "x-osdu-frame-of-reference": "UOM:<UnitQuantity>"
+      "x-osdu-frame-of-reference": "UOM:area"
     },
     "ReservoirUnitPressureDatumTVDSS": {
       "type": "number",
       "title": "Reservoir Unit Pressure Datum True Vertical Depth Subsea",
       "description": "This is the true vertical depth of the permanent reservoir unit datum used for pressure. This is measured vertically downwards from mean sea level.",
-      "x-osdu-frame-of-reference": "UOM:<UnitQuantity>"
+      "x-osdu-frame-of-reference": "UOM:length"
     },
     "IsSegmented": {
       "type": "boolean",
       "title": "Is Segmented",
-      "description": "This flag indicates that this reservoir is composed of reservoir segments, and that the characteristics of the segments should be aggregated to best describe the characteristics of the reservoir. When not segmented, the single reservoir segment describes the propertiies of the entire reservoir. If more than one reservoir segment is defined for this reservoir, this flag should be set and the characteristics for the reservoir should be calculated as summary data over all its reservoir segments."
+      "description": "This flag indicates that this reservoir is composed of reservoir segments, and that the characteristics of the segments should be aggregated to best describe the characteristics of the reservoir. When not segmented, the single reservoir segment describes the properties of the entire reservoir. If more than one reservoir segment is defined for this reservoir, this flag should be set and the characteristics for the reservoir should be calculated as summary data over all its reservoir segments."
     },
     "Status": {
       "type": "array",
@@ -57,16 +57,17 @@
         "properties": {
           "StatusTypeID": {
             "type": "string",
-            "title": "Status Type ID",
+            "title": "Status Type Identifier",
             "description": "Status description",
             "example": "Exemples : IsActive / Abandonned / First Production (ProductionStarted ?) / Discovery/ FirstInjection",
             "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-ReservoirStatusType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
           },
           "StatusDate": {
-            "type": "number",
+            "type": "string",
             "title": "Status Date",
             "description": "Date of a status change",
-            "x-osdu-frame-of-reference": "UOM:<UnitQuantity>"
+            "format": "date",
+            "x-osdu-frame-of-reference": "DateTime"
           },
           "EffectiveDateTime": {
             "type": "string",
@@ -92,16 +93,17 @@
       "properties": {
         "StatusTypeID": {
           "type": "string",
-          "title": "Status Type ID",
+          "title": "Status Type Identifier",
           "description": "Status description",
           "example": "Exemples : IsActive / Abandonned / First Production (ProductionStarted ?) / Discovery/ FirstInjection",
           "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-ReservoirStatusType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
         "StatusDate": {
-          "type": "number",
+          "type": "string",
           "title": "Status Date",
           "description": "Date of a status change",
-          "x-osdu-frame-of-reference": "UOM:<UnitQuantity>"
+          "format": "date",
+          "x-osdu-frame-of-reference": "DateTime"
         },
         "EffectiveDateTime": {
           "type": "string",
@@ -122,7 +124,7 @@
     "SectorID": {
       "type": "string",
       "title": "Sector Identifier",
-      "description": "Identifier of the Persisted Collection in which are referred the whole set of child segments constituing a comprehensive sector.",
+      "description": "Identifier of the Persisted Collection in which are referred the whole set of child segments constituting a comprehensive sector.",
       "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-PersistedCollection:[\\w\\-\\.\\:\\%]+:[0-9]*$"
     },
     "ParentReservoirEntityID": {
