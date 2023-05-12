@@ -1264,7 +1264,7 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:work-product-component--DataQuality:1.3.0](work-product-component/DataQuality.1.3.0.md)|data.LineageAssertions[]|flattened|-|
 |&rarr; [osdu:wks:work-product-component--DataQuality:1.3.0](work-product-component/DataQuality.1.3.0.md)|data.DataRules[]|nested|-|
 |&rarr; [osdu:wks:work-product-component--DataQuality:1.3.0](work-product-component/DataQuality.1.3.0.md)|data.AssessmentResults[]|nested|-|
-|&rarr; [osdu:wks:work-product-component--DataQuality:1.3.0](work-product-component/DataQuality.1.3.0.md)|data.DimensionMetrics[]|object (default)|-|
+|&rarr; [osdu:wks:work-product-component--DataQuality:1.3.0](work-product-component/DataQuality.1.3.0.md)|data.DimensionMetrics[]|nested|-|
 |&rarr; [osdu:wks:work-product-component--DataQuality:1.3.0](work-product-component/DataQuality.1.3.0.md)|data.BusinessRules.DataRuleSets[]|nested|Deprecated|
 |&rarr; [osdu:wks:work-product-component--DataQuality:1.3.0](work-product-component/DataQuality.1.3.0.md)|data.BusinessRules.DataRules[]|nested|Deprecated|
 |&rarr; [osdu:wks:work-product-component--Document:1.0.0](work-product-component/Document.1.0.0.md)|data.Artefacts[]|flattened|-|

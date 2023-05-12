@@ -37,6 +37,7 @@ package "work-product-component Entities" as WorkProductComponent <<frame>>
 {
 class "DataQuality" <<work-product-component>> {
 DataRules[].DataRuleDimensionTypeID
+DimensionMetrics[].DataRuleDimensionTypeID
 }
 }
 "ReferenceData" -->  "DataRuleDimensionType"

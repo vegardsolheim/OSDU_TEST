@@ -19964,6 +19964,13 @@
         "type": "relation"
       },
       {
+        "cardinality": "*",
+        "name": "DimensionMetrics[].DataRuleDimensionTypeID",
+        "targetEntity": "DataRuleDimensionType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
         "cardinality": "1",
         "name": "BusinessRules",
         "targetEntity": "AbstractBusinessRule.1.0.0",

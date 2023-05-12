@@ -289,9 +289,39 @@
             },
             "DimensionMetrics": {
               "type": "array",
-              "description": "The individually scores per dimension.",
+              "description": "The individual scores per dimension.",
+              "x-osdu-indexing": {
+                "type": "nested"
+              },
               "items": {
-                "type": "object"
+                "type": "object",
+                "title": "DimensionMetric",
+                "description": "The assessment score per data rule dimension type and its weight.",
+                "properties": {
+                  "DataRuleDimensionTypeID": {
+                    "type": "string",
+                    "title": "Data Rule Dimension Type ID",
+                    "description": "The reference to the DataRuleDimensionType, to which score and weight are associated.",
+                    "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-DataRuleDimensionType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                    "x-osdu-relationship": [
+                      {
+                        "GroupType": "reference-data",
+                        "EntityType": "DataRuleDimensionType"
+                      }
+                    ]
+                  },
+                  "Score": {
+                    "type": "number",
+                    "description": "The assessment score in % aggregated for this dimension type."
+                  },
+                  "Weight": {
+                    "type": "number",
+                    "description": "The weight factor for this score for the overall score,"
+                  }
+                },
+                "required": [
+                  "DataRuleDimensionTypeID"
+                ]
               }
             },
             "BusinessRules": {

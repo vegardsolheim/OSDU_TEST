@@ -355,7 +355,11 @@
     "MethodID": "namespace:reference-data--QualityAssessmentMethod:WellKnownAssessment:",
     "Score": 12345.6,
     "DimensionMetrics": [
-      {}
+      {
+        "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Accuracy:",
+        "Score": 12345.6,
+        "Weight": 12345.6
+      }
     ],
     "ExtensionProperties": {}
   }

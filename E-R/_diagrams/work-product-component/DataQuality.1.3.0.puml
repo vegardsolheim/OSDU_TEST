@@ -80,6 +80,8 @@ class "Reference Data Relationships" <<reference-data>> {
 "data.DataRules[].DataRuleID" → QualityDataRule
 "data.DataRules[].DataRulePurposeTypeID" → DataRulePurposeType
 ==
+"data.DimensionMetrics[].DataRuleDimensionTypeID" → DataRuleDimensionType
+==
 "data.EvaluatedRecordID" → AnyObject
 ==
 "data.GeoContexts[].GeoTypeID" → BasinType

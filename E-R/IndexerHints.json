@@ -2151,7 +2151,7 @@
     "data.LineageAssertions[]": "flattened",
     "data.DataRules[]": "nested",
     "data.AssessmentResults[]": "nested",
-    "data.DimensionMetrics[]": "object",
+    "data.DimensionMetrics[]": "nested",
     "data.BusinessRules.DataRuleSets[]": "nested",
     "data.BusinessRules.DataRules[]": "nested"
   },
