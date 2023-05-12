@@ -18,10 +18,6 @@ Changes between [osdu:wks:reference-data--SchemaUpgradeSpecification:1.0.0](../.
 
 | `id` | Name | Description | Change Notes |
 | ----- | ----- | ----- | ----- |
-| partition-id:reference-data--SchemaUpgradeSpecification:osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.1.0 | osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.1.0 | Schema upgrade instructions for Storage records from kind osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.0.0 to osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.1.0 | Value added. |
-| partition-id:reference-data--SchemaUpgradeSpecification:osdu:wks:dataset--FileCollection.SEGD:1.1.0 | osdu:wks:dataset--FileCollection.SEGD:1.1.0 | Schema upgrade instructions for Storage records from kind osdu:wks:dataset--FileCollection.SEGD:1.0.0 to osdu:wks:dataset--FileCollection.SEGD:1.1.0 | Value added. |
-| partition-id:reference-data--SchemaUpgradeSpecification:osdu:wks:dataset--FileCollection.SEGY:1.1.0 | osdu:wks:dataset--FileCollection.SEGY:1.1.0 | Schema upgrade instructions for Storage records from kind osdu:wks:dataset--FileCollection.SEGY:1.0.0 to osdu:wks:dataset--FileCollection.SEGY:1.1.0 | Value added. |
-| partition-id:reference-data--SchemaUpgradeSpecification:osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.1.0 | osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.1.0 | Schema upgrade instructions for Storage records from kind osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.0.0 to osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.1.0 | Value added. |
 | partition-id:reference-data--SchemaUpgradeSpecification:osdu:wks:reference-data--SaturationMethodType:1.0.1 | osdu:wks:reference-data--SaturationMethodType:1.0.1 | Schema upgrade instructions for Storage records from kind osdu:wks:reference-data--SaturationMethodType:1.0.0 to osdu:wks:reference-data--SaturationMethodType:1.0.1 | Value added. |
 
 # Value Spreadsheet and Manifest
