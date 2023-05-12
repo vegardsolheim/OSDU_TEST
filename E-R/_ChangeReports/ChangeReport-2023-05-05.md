@@ -616,6 +616,7 @@
 |&rarr; [`osdu:wks:work-product-component--FluidBoundaryInterpretation:1.1.0`](../work-product-component/FluidBoundaryInterpretation.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--FormationIntegrityTest:1.0.0`](../work-product-component/FormationIntegrityTest.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--FormationIntegrityTest:1.1.0`](../work-product-component/FormationIntegrityTest.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:work-product-component--FormationIntegrityTest:1.2.0`](../work-product-component/FormationIntegrityTest.1.2.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:work-product-component--GenericImage:1.0.0`](../work-product-component/GenericImage.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--GenericImage:1.1.0`](../work-product-component/GenericImage.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--GenericProperty:1.0.0`](../work-product-component/GenericProperty.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
@@ -748,7 +749,7 @@
 |&rarr; [`osdu:wks:work-product--WorkProduct:1.0.0`](../work-product/WorkProduct.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
  
 # Summary of New Schemas
-**Number of new Schemas: 6**
+**Number of new Schemas: 7**
  
 |Kind|Status|Status Local|Status Community|
 |----|----|----|----|
@@ -758,3 +759,4 @@
 |&rarr; [`osdu:wks:dataset--FileCollection.SEGY:1.1.0`](../dataset/FileCollection.SEGY.1.1.0.md)|**New schema**; Conformal with semantic versioning|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.1.0`](../dataset/FileCollection.Slb.OpenZGY.1.1.0.md)|**New schema**; Conformal with semantic versioning|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--SaturationMethodType:1.0.1`](../reference-data/SaturationMethodType.1.0.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
+|&rarr; [`osdu:wks:work-product-component--FormationIntegrityTest:1.2.0`](../work-product-component/FormationIntegrityTest.1.2.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|

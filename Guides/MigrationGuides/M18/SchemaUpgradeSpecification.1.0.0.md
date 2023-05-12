@@ -19,6 +19,7 @@ Changes between [osdu:wks:reference-data--SchemaUpgradeSpecification:1.0.0](../.
 | `id` | Name | Description | Change Notes |
 | ----- | ----- | ----- | ----- |
 | partition-id:reference-data--SchemaUpgradeSpecification:osdu:wks:reference-data--SaturationMethodType:1.0.1 | osdu:wks:reference-data--SaturationMethodType:1.0.1 | Schema upgrade instructions for Storage records from kind osdu:wks:reference-data--SaturationMethodType:1.0.0 to osdu:wks:reference-data--SaturationMethodType:1.0.1 | Value added. |
+| partition-id:reference-data--SchemaUpgradeSpecification:osdu:wks:work-product-component--FormationIntegrityTest:1.2.0 | osdu:wks:work-product-component--FormationIntegrityTest:1.2.0 | Schema upgrade instructions for Storage records from kind osdu:wks:work-product-component--FormationIntegrityTest:1.1.0 to osdu:wks:work-product-component--FormationIntegrityTest:1.2.0 | Value added. |
 
 # Value Spreadsheet and Manifest
 
