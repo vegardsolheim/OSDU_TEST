@@ -41,7 +41,7 @@
         "ModelVersionNumber": {
           "type": "number",
           "title": "Model Version Number",
-          "description": "Version of the iterative scneario"
+          "description": "Version of the iterative scenario"
         },
         "ModelReasonDescription": {
           "type": "string",
@@ -51,7 +51,7 @@
         "ReservoirID": {
           "type": "string",
           "title": "Reservoir Identifier",
-          "description": "Identifier of the head \"Reservoir\" objgect this model is refering to",
+          "description": "Identifier of the head \"Reservoir\" object this model is referring to",
           "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Reservoir:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         }
       },
