@@ -772,7 +772,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="FIT"></a>
 * **FIT**<br>
   (OSDU FormationIntegrityTest) Abbreviation for Formation Integrity Test<br>
-    &rarr; _OSDU types/schemas:_ [work-product-component--FormationIntegrityTest](../../E-R/work-product-component/FormationIntegrityTest.1.1.0.md)
+    &rarr; _OSDU types/schemas:_ [work-product-component--FormationIntegrityTest](../../E-R/work-product-component/FormationIntegrityTest.1.2.0.md)
 <a name="FIXED"></a>
 * **FIXED**<br>
   (OSDU Reference Value Governance) A reference value governance mode for enumeration-like reference value lists, which are not intended to be extended.<br>
@@ -851,7 +851,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Formation-Integrity-Test"></a>
 * **Formation Integrity Test**<br>
   (OSDU entity type **FormationIntegrityTest** in group-type work-product-component) Description: _A downhole pressure test performed in open hole to measure formation strength._<br>
-    &rarr; _OSDU types/schemas:_ [work-product-component--FormationIntegrityTest](../../E-R/work-product-component/FormationIntegrityTest.1.1.0.md)
+    &rarr; _OSDU types/schemas:_ [work-product-component--FormationIntegrityTest](../../E-R/work-product-component/FormationIntegrityTest.1.2.0.md)
 <a name="Formation-Integrity-Test-Result"></a>
 * **Formation Integrity Test Result**<br>
   (OSDU entity type **FormationIntegrityTestResult** in group-type reference-data) Description: _The set of outcome types from a completed Formation Integrity Test._<br>
@@ -1216,7 +1216,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="LOT"></a>
 * **LOT**<br>
   (OSDU FormationIntegrityTest) Abbreviation for Leak Off Test, which is represented by the Formation Integrity Test<br>
-    &rarr; _OSDU types/schemas:_ [work-product-component--FormationIntegrityTest](../../E-R/work-product-component/FormationIntegrityTest.1.1.0.md)
+    &rarr; _OSDU types/schemas:_ [work-product-component--FormationIntegrityTest](../../E-R/work-product-component/FormationIntegrityTest.1.2.0.md)
 
 Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#h) [I](#i) [K](#k) [L](#l) [M](#m) [N](#n) [O](#o) [P](#p) [Q](#q) [R](#r) [S](#s) [T](#t) [U](#u) [V](#v) [W](#w) [X](#x) [Z](#z) - [Top of Page](#TOC)
 
@@ -1939,8 +1939,8 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
     &rarr; _OSDU types/schemas:_ [reference-data--SatelliteMission](../../E-R/reference-data/SatelliteMission.1.0.0.md)
 <a name="Saturation-Method-Type"></a>
 * **Saturation Method Type**<br>
-  (OSDU entity type **SaturationMethodType** in group-type reference-data) Description: _The method used to obtain the saturation measurement values, e.g., Dean Stark, Retort, Karl Fischer._<br>
-    &rarr; _OSDU types/schemas:_ [reference-data--SaturationMethodType](../../E-R/reference-data/SaturationMethodType.1.0.0.md)
+  (OSDU entity type **SaturationMethodType** in group-type reference-data) Description: _The method used to measure water saturation in routine core analysis._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--SaturationMethodType](../../E-R/reference-data/SaturationMethodType.1.0.1.md)
 <a name="Schema"></a>
 * **Schema**<br>
   A data/metadata model expressed as JSON schema for a type of data, i.e. a `kind`. The phrase 'standardized schema' is used to emphasize that all instances of a given type of data content associate with (conform with) the same schema. In other words, data content can be read and understood based on the associated schema, including to understand and/or process data for loading, ingestion, indexing, as well as direct search/discovery and delivery/consumption.

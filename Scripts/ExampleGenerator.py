@@ -20,6 +20,7 @@ class ExampleGenerator(object):
                          'AbstractGeoContext', 'AbstractPersistableReference']
 
     def __init__(self, schema, schema_id, all_properties=None, sub_schema_stack=None):
+        self.__report_warnings = True
         self.one_ofs = []
         self.__get_all_one_ofs(schema, '')
         self.__remove_unnecessary_one_of_examples()
@@ -58,6 +59,9 @@ class ExampleGenerator(object):
                 self.__current_one_of = ''
                 if 'Manifest' in example.get(Constants.SYS_KIND, ''):
                     self.__post_process_manifest(example)
+
+    def suppress_warnings(self, suppress: bool):
+        self.__report_warnings = not suppress
 
     def __update_meta(self, example: dict):
         if Constants.SYS_META in example:
@@ -127,8 +131,9 @@ class ExampleGenerator(object):
                 v = float(v)
                 self.__handle_meta_candidates(key, unit)
             except ValueError as err:
-                entity = os.path.splitext(os.path.basename(self.__schema_id))[0]
-                Logger.log_error_or_warning(f'Error in {entity}: converting example value: {err}')
+                if self.__report_warnings:
+                    entity = os.path.splitext(os.path.basename(self.__schema_id))[0]
+                    Logger.log_error_or_warning(f'Error in {entity}: converting example value: {err}')
                 v = -123.0
             return v
         elif p_type == 'integer':
@@ -271,8 +276,7 @@ class ExampleGenerator(object):
                 and Constants.TYPE in schema_fragment[Constants.ITEMS]
         )
 
-    @staticmethod
-    def __is_object_type_array_item(schema_fragment) -> bool:
+    def __is_object_type_array_item(self, schema_fragment) -> bool:
         if isinstance(schema_fragment, dict) and \
                 Constants.TYPE in schema_fragment and Constants.ITEMS in schema_fragment and \
                 schema_fragment[Constants.TYPE] == Constants.ARRAY and \
@@ -280,7 +284,7 @@ class ExampleGenerator(object):
                 schema_fragment[Constants.ITEMS][Constants.TYPE] == 'object':
             if Constants.PROPERTIES in schema_fragment[Constants.ITEMS]:
                 return isinstance(schema_fragment[Constants.ITEMS][Constants.PROPERTIES], dict)
-            else:
+            elif self.__report_warnings:
                 Logger.log_error_or_warning(
                     'Error: missing array item object properties {}'.format(schema_fragment.get(Constants.TITLE,
                                                                                                 'Untitled property')))
@@ -622,7 +626,7 @@ class ExampleGenerator(object):
     def __validate_dimension(self, key: str, pr1: str, pr2: str):
         dm1 = json.loads(pr1).get('baseMeasurement', {}).get('ancestry', 'a1')
         dm2 = json.loads(pr2).get('baseMeasurement', {}).get('ancestry', 'a2')
-        if dm1 != dm2:
+        if dm1 != dm2 and self.__report_warnings:
             entity = os.path.splitext(os.path.basename(self.__schema_id))[0]
             Logger.log_error_or_warning(f'Error in {entity}: property {key}: inconsistent dimensions {pr1}, {pr2}')
 
@@ -632,7 +636,7 @@ class ExampleGenerator(object):
         uom = ReferenceValueExamples.UOM.get(um)
         if uom is None:
             entity = os.path.splitext(os.path.basename(self.__schema_id))[0]
-            if len(um) > 0:
+            if len(um) > 0 and self.__report_warnings:
                 Logger.log_error_or_warning(f'Error in {entity}: {key} uses an x-osdu-frame-of-reference "UOM:{um}"'
                                             f' - no match in UnitQuantity')
 
