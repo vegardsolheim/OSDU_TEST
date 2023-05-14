@@ -131,7 +131,7 @@ class ReferenceDataOrphanCheck(object):
     def __is_reference_type(dep: dict) -> bool:
         return any(
             'AbstractReferenceType' in dependency
-            for dependency in dep.get('dependencies', [])
+            for dependency in dep.get(EntityDependencies.ED_DEPENDENCIES, [])
         )
 
 

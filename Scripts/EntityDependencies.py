@@ -8,12 +8,13 @@ from Scripts.Constants import Constants
 from Scripts.Utility import Utility
 from Scripts.Logger import FatalOsduComposerException
 from Scripts.Logger import Logger
-from Scripts.SemanticVersionComparison import SemanticVersionComparison
+from Scripts.EntityInfo import EntityInfo
 
 
 class EntityDependencies(object):
     ENTITY_DEPENDENCIES = None
     ENTITY_DEPENDENCIES_PATH = None
+    ED_DEPENDENCIES = 'dependencies'
     RELATIONS = 'relations'
     COMPOSITION = 'composition'
     RELATION = 'relation'
@@ -294,6 +295,46 @@ class EntityDependencies(object):
         return [result[key] for key in sorted(result.keys(), key=str.casefold)]
 
     @staticmethod
+    def update_proposal_commands_for_fragment(fragment_to_update: str, increment='minor', status='Pending') -> list[str]:
+        key = f'{Constants.ABSTRACT}{Constants.SEPARATOR_UNESCAPED}{fragment_to_update}'
+        if not EntityDependencies.ENTITY_DEPENDENCIES:
+            EntityDependencies()
+        if key not in EntityDependencies.ENTITY_DEPENDENCIES:
+            return []
+        cmd = 'python ProposalGenerator.py -e {} -v {}'
+        if status != 'Pending':
+            cmd += f' -status {status}'
+        result = []
+        for et, dep in EntityDependencies.ENTITY_DEPENDENCIES.items():
+            if '*' in et or dep.get(EntityDependencies.ENTITY_GROUP, '') in \
+                        [Constants.MANIFEST, Constants.DATA_COLLECTION]:
+                continue
+            if dependencies := dep.get(EntityDependencies.ED_DEPENDENCIES):
+                is_latest_version = \
+                        (Constants.SUPERSEDED_BY_LATEST in dep and dep.get(Constants.SUPERSEDED_BY_LATEST) == et) or \
+                        Constants.SUPERSEDED_BY_LATEST not in dep
+                if fragment_to_update in dependencies and is_latest_version:
+                    kind = dep[Constants.SYS_KIND]
+                    ev = EntityInfo.from_kind(kind)
+                    if increment == 'major':
+                        ev.major_version = ev.major_version + 1
+                        ev.minor_version = 0
+                        ev.patch_version = 0
+                    elif increment == 'minor':
+                        ev.minor_version = ev.minor_version + 1
+                        ev.patch_version = 0
+                    else:
+                        ev.patch_version = ev.patch_version + 1
+                    incremented_sem_version = ev.version()
+                    command = cmd.format(et, incremented_sem_version)
+                    result.append(command)
+        print('\n\n')
+        print('\n'.join(result))
+        print('\n\n')
+        return result
+
+
+    @staticmethod
     def list_superseded_kinds() -> list[str]:
         if not EntityDependencies.ENTITY_DEPENDENCIES:
             EntityDependencies()
@@ -414,3 +455,7 @@ class DomainAssociation(object):
     def __get_name_without_version(self, name: str) -> str:
         key = '.'.join(name.split('.')[:-3]) if name.count('.') >= 3 else name
         return self.lut.get(key)
+
+
+if __name__ == '__main__':
+    EntityDependencies.update_proposal_commands_for_fragment('AbstractMaster.1.0.0', status='Accepted')
