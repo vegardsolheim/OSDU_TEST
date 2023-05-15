@@ -100,6 +100,17 @@ class MigrationGuide(object):
         return ''
 
     @staticmethod
+    def get_milestones_for_entity_version(entity_version_md: str) -> list[str]:
+        m_dict = {}
+        files = Utility.find_files(Constants.MIGRATION_FOLDER, Constants.SCHEMA_ROOT, entity_version_md)
+        for file in files:
+            folder = os.path.basename(os.path.dirname(file))
+            with contextlib.suppress(ValueError):
+                milestone = int(folder[1:])
+                m_dict[milestone] = file
+        return [m_dict[key] for key in sorted(m_dict.keys())] if m_dict else []
+
+    @staticmethod
     def __path_to_kind(path_or_kind: str) -> str:
         if os.path.isfile(path_or_kind):
             gt = os.path.basename(os.path.dirname(path_or_kind))
@@ -120,9 +131,13 @@ class MigrationGuide(object):
             superseded = entity
         if superseded and (superseded != entity or force):
             folder = os.path.dirname(md_path)
-            migration_guide = MigrationGuide.find_migration_guide(os.path.basename(md_path))
+            migration_guide = MigrationGuide.find_migration_guide(os.path.basename(md_path), force)
             if not MigrationGuide.__is_in_current_milestone(migration_guide) and not force:
                 return  # we keep old migration guides untouched
+            if not os.path.isfile(migration_guide):  # changes to reference values,
+                base_name = os.path.basename(md_path)
+                mg = MigrationGuide(md_path, md_path)
+                mg.__create_template(base_name, base_name)
             version = '.'.join(superseded.split(Constants.SEPARATOR_UNESCAPED)[-1].split('.')[-3:])
             entity = EntityDependencies.ENTITY_DEPENDENCIES[superseded].get(EntityDependencies.ENTITY_NAME)
             MigrationGuide.CURRENT_ENTITY = entity
@@ -139,9 +154,12 @@ class MigrationGuide(object):
             MigrationGuide.CURRENT_ENTITY = ''  # reset
 
     @staticmethod
-    def find_migration_guide(base_name: str) -> str:
-        fns = Utility.find_files(Constants.MIGRATION_FOLDER, Constants.SCHEMA_ROOT, base_name)
-        return fns[0] if fns else ''
+    def find_migration_guide(base_name: str, force_latest_milestone=False) -> str:
+        if force_latest_milestone:
+            return os.path.join(MigrationGuide.get_milestone_folder(), base_name)
+        if fns := MigrationGuide.get_milestones_for_entity_version(base_name):
+            return fns[-1]
+        return ''
 
     @staticmethod
     def __is_in_current_milestone(migration_path: str) -> bool:
@@ -185,10 +203,11 @@ class MigrationGuide(object):
     def __details_what_changed(old_doc: str, new_doc: str) -> str:
         old_cells = old_doc.split('|')
         new_cells = new_doc.split('|')
-        changes = []
-        for i, label in enumerate(Constants.REPORT_COLUMNS):
-            if old_cells[i+1] != new_cells[i+1]:
-                changes.append(label)
+        changes = [
+            label
+            for i, label in enumerate(Constants.REPORT_COLUMNS)
+            if old_cells[i + 1] != new_cells[i + 1]
+        ]
         return 'Changes in ' + ', '.join(changes)
 
     @staticmethod
@@ -243,6 +262,8 @@ class MigrationGuide(object):
     @staticmethod
     def __merge_changed_properties(mig_md_path: str, changed_properties: list[str], info_changed: list[str],
                                    superseded_md_path: str):
+        if not os.path.isfile(mig_md_path):
+            MigrationGuide.__create_template()
         if mig_lines := Utility.load_md(mig_md_path):
             schema_changes = MigrationGuide.__schema_changes_section(changed_properties, mig_lines)
             # now merge
