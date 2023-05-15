@@ -385,7 +385,7 @@ class OsduSchemaComposer(object):
     def __add_super_classes(self):
         for value in Constants.ABSTRACTIONS.values():
             key = Constants.WILDCARD + value + Constants.WILDCARD
-            self.entity_dependencies[key] = {'dependencies': [],
+            self.entity_dependencies[key] = {EntityDependencies.ED_DEPENDENCIES: [],
                                              'inherited_from': [],
                                              EntityDependencies.RELATIONS: [],
                                              'entity_name': value,
@@ -400,7 +400,7 @@ class OsduSchemaComposer(object):
         self.__extract_side_car_info()
         self.__process(self.raw_schema, my_dependencies, my_relations, self.entity_info.entity_type)
         deprecated = self.raw_schema.get(Constants.DESCRIPTION, '').startswith(Constants.DEPRECATED)
-        self.entity_dependencies[self.entity_info.entity_version()] = {'dependencies': my_dependencies,
+        self.entity_dependencies[self.entity_info.entity_version()] = {EntityDependencies.ED_DEPENDENCIES: my_dependencies,
                                                                        'inherited_from': self.inherited_from,
                                                                        EntityDependencies.RELATIONS: my_relations,
                                                                        'entity_name': self.entity_info.entity_type,
@@ -1118,7 +1118,7 @@ class OsduSchemaComposer(object):
 
     @staticmethod
     def __is_reference_data_type(dependency: dict) -> bool:
-        dep = dependency.get('dependencies', [])
+        dep = dependency.get(EntityDependencies.ED_DEPENDENCIES, [])
         return any(d.startswith('AbstractReferenceType') for d in dep)
 
     def __check_and_record_reference_value_dependencies(self):

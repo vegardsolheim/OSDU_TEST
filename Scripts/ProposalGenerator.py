@@ -28,6 +28,7 @@ class Arguments(argparse.Namespace):
         self.overwrite = False
         self.update = False
         self.update_no_override = False
+        self.status = OsduProposalTemplate.PENDING
 
 
 class ProposalGenerator(object):
@@ -61,6 +62,9 @@ class ProposalGenerator(object):
                                 help='Do not override the final values, use formula only. Default: keep overrides, '
                                      'but mark them with red cell background for easy spotting.',
                                 default=False)
+            parser.add_argument('-status', type=str,
+                                help=f'The schema review status; default "{OsduProposalTemplate.PENDING}".',
+                                default=OsduProposalTemplate.PENDING)
             arguments = parser.parse_args()
         self.overwrite = arguments.overwrite
         self.folder = '<group-type>'
@@ -77,6 +81,7 @@ class ProposalGenerator(object):
         self.nested_sheet_template = None
         self.sem_version, self.new_version = self.__set_version_and_new_or_not(arguments)
         self.update = arguments.update or arguments.update_no_override
+        self.status = arguments.status
         self.no_override = arguments.update_no_override  # only used with __update_proposal
 
         if isinstance(arguments.e, str):
@@ -150,7 +155,7 @@ class ProposalGenerator(object):
 
     def __generate(self, source: str):
         wb_path = self.__create_workbook_path_and_check(source)
-        self.workbook = OsduProposalTemplate(wb_path)
+        self.workbook = OsduProposalTemplate(wb_path, status=self.status)
         self.entity_prp = self.__extract_entity_properties()
         self.__setup_main_sheet()
         if self.folder != Constants.ABSTRACT:
@@ -648,7 +653,7 @@ class ProposalGenerator(object):
         self.sem_version = '.'.join(fn.split('.')[-3:])
         self.workbook_path = proposal_source.replace(Constants.EXCEL_EXTENSION, f'.upd{Constants.EXCEL_EXTENSION}')
 
-        self.workbook = OsduProposalTemplate(self.workbook_path)
+        self.workbook = OsduProposalTemplate(self.workbook_path, self.status)
         self.included_fragments = IncludedSchemaFragments(self.generated, None)
         self.__read_workbook(proposal_source)
         self.workbook.add_fragment_version_sheet(self.included_fragments)
