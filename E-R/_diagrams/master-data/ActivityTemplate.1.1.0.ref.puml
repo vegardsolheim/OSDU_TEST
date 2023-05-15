@@ -1,0 +1,61 @@
+@startuml
+hide methods
+skinparam groupInheritance 2
+skinparam class {
+    ArrowColor Black
+    BorderColor Black
+    BackgroundColor<<master-data>> LightSalmon
+    BackgroundColor<<work-product-component>> Gold
+    BackgroundColor<<abstract>> LightSteelBlue
+    BackgroundColor<<dataset>> Ivory
+    BackgroundColor<<reference-data>> Turquoise
+    BackgroundColor<<Abstraction>> LightSkyBlue
+    BackgroundColor<<error>> Red
+    BackgroundColor<<Activity>> LightSkyBlue
+    BackgroundColor<<ReferenceType>> LightSkyBlue
+    BackgroundColor<<WorkProductComponent>> LightSkyBlue
+    BackgroundColor<<Project>> LightSkyBlue
+    BackgroundColor<<File>> LightSkyBlue
+    BackgroundColor<<FileCollection>> LightSkyBlue
+    BackgroundColor<<MasterData>> LightSkyBlue
+    BackgroundColor<<nested array>> WhiteSmoke
+    BackgroundColor<<nested>> WhiteSmoke
+    packageStyle rectangle
+}
+package "ActivityTemplate Referenced-by View" <<rectangle>>
+{
+class "<size:16>ActivityTemplate</size>" as ActivityTemplate <<master-data>>
+left to right direction
+class "ActivityTemplate" <<master-data>>
+package "abstract Entities" as Abstract <<frame>>
+{
+abstract "AbstractProjectActivity" <<Abstraction>> {
+ConnectedSourceDataJob  →  ActivityTemplateID
+ConnectedSourceRegistryEntry  →  ActivityTemplateID
+Coring  →  ActivityTemplateID
+Seismic2DInterpretationSet  →  ActivityTemplateID
+Seismic3DInterpretationSet  →  ActivityTemplateID
+SeismicAcquisitionSurvey  →  ActivityTemplateID
+SeismicProcessingProject  →  ActivityTemplateID
+WellActivity  →  ActivityTemplateID
+}
+abstract "AbstractWPCActivity" <<Abstraction>> {
+Activity  →  ActivityTemplateID
+RockSampleAnalysis  →  ActivityTemplateID
+}
+}
+package "master-data Entities" as MasterData <<frame>>
+{
+class "ActivityTemplateArc" <<master-data>> {
+ActivityArcs[].PrecedingActivityTemplateID
+ActivityArcs[].SucceedingActivityTemplateID
+OutputInputArcs[].ConsumingActivityTemplateID
+OutputInputArcs[].ProducingActivityTemplateID
+}
+}
+"Abstract" -->  "ActivityTemplate"
+"MasterData" -->  "ActivityTemplate"
+abstract "AbstractMaster" <<Abstraction>>
+"ActivityTemplate" -right-|>  "AbstractMaster"
+}
+@enduml

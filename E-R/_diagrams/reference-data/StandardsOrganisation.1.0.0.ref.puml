@@ -32,6 +32,8 @@ package "abstract Entities" as Abstract <<frame>>
 abstract "AbstractAliasNames" <<abstract>> {
 ActivityPlan  →  ProjectNames[].DefinitionOrganisationID
 BHARun  →  ProjectNames[].DefinitionOrganisationID
+ConnectedSourceDataJob  →  ProjectNames[].DefinitionOrganisationID
+ConnectedSourceRegistryEntry  →  ProjectNames[].DefinitionOrganisationID
 EvaluationPlan  →  ProjectNames[].DefinitionOrganisationID
 IsolatedInterval  →  FacilityNameAliases[].DefinitionOrganisationID
 Rig  →  FacilityNameAliases[].DefinitionOrganisationID

@@ -39,6 +39,8 @@ Wellbore  →  FacilitySpecifications[].ParameterTypeID
 abstract "AbstractProject" <<Abstraction>> {
 ActivityPlan  →  ProjectSpecifications[].ParameterTypeID
 BHARun  →  ProjectSpecifications[].ParameterTypeID
+ConnectedSourceDataJob  →  ProjectSpecifications[].ParameterTypeID
+ConnectedSourceRegistryEntry  →  ProjectSpecifications[].ParameterTypeID
 EvaluationPlan  →  ProjectSpecifications[].ParameterTypeID
 RigUtilization  →  ProjectSpecifications[].ParameterTypeID
 Seismic2DInterpretationSet  →  ProjectSpecifications[].ParameterTypeID
@@ -57,8 +59,8 @@ class "RockSampleAnalysis" <<work-product-component>> {
 RCAMeasurements[].OtherMeasurements[].ParameterTypeID
 }
 }
-"Abstract" -->  "ParameterType" 
-"WorkProductComponent" -->  "ParameterType" 
+"Abstract" -->  "ParameterType"
+"WorkProductComponent" -->  "ParameterType"
 abstract "AbstractReferenceType" <<Abstraction>>
 "ParameterType" -right-|>  "AbstractReferenceType"
 }
