@@ -19,7 +19,18 @@ Changes between [osdu:wks:work-product-component--FormationIntegrityTest:1.1.0](
 |data.TestDateTime|string|Test Date/time|Date/time well integrity test was performed.|Changes in Title, Description|
 |data.MudBaseType &rarr; [MudBaseType](../../../E-R/reference-data/MudBaseType.1.0.0.md)|string|Mud Base Type|Type of mud base|Changes in Description|
 |data.SurfaceMudWeight|number|Surface Mud Weight|Mud Weight at surface at time of test|Changes in Description, Example|
+|data.StaticDownholeMudWeight|number|Static Downhole Mud Weight|Static Downhole Mud Weight|Changes in Example|
 |data.StaticDownholeMudWeightSource|string|Static Downhole Mud Weight Source|Source of Static Downhole Mud Weight|Changes in Description, Example|
+|data.SurfaceCalculatedInflectionPointDHEMW|number|Surface Calculated Inflection Point Downhole Equivalent Mud Weight|Surface calculated Downhole Inflection Point Equivalent Mud Weight|Changes in Example|
+|data.SurfaceCalculatedDHEMWMax|number|Surface Calculated DH EMW Max|Surface calculated Downhole Inflection Point Equivalent Mud Weight Maximum|Changes in Example|
+|data.SurfaceCalculated5MinDHShutInEMW|number|Surface Calculated 5 Minute Downhole Shut In Equivalent Mud Weight|Surface Calculated 5 Minute Downhole Shut In Equivalent Mud Weight|Changes in Example|
+|data.PWDInflectionPointEMW|number|PWD Inflection Point EMW|Pressure While Drilling Inflection Point Equivalent Mud Weight (calculated).|Changes in Example|
+|data.PWDMaxPressureEMW|number|PWD Maximum Pressure EMW|Pressure While Drilling Maximum Pressure Equivalent Mud Weight.|Changes in Example|
+|data.PWD5MinShutInEMW|number|PWD 5 Minute Shut In EMW|PWD 5 Minute Shut In Equivalent Mud Weight (calculated)|Changes in Example|
+|data.PWDAdjustedSurfaceMaxEMW|number|PWD Adjusted Surface Maximum EMW|PWD Adjusted Surface Maximum EMW|Changes in Example|
+|data.CementInflectionPointDownholeEMW|number|Cement Inflection Point Downhole EMW|Cement Inflection Point Downhole Equivalent Mud Weight|Changes in Example|
+|data.CementMaxPointDownholeEMW|number|Cement Max Point Downhole EMW|Cement Max Point Downhole Equivalent Mud Weight|Changes in Example|
+|data.Cement5MinShutInPointDownholeEMW|number|Cement 5 Min ShutIn Point Downhole EMW|Cement 5 Min ShutIn Point Downhole Equivalent Mud Weight|Changes in Example|
 |data.VolumePressureResponses[].PressureDataSource &rarr; [FormationIntegrityPressureDataSource](../../../E-R/reference-data/FormationIntegrityPressureDataSource.1.0.0.md)|string|Pressure Data Source|Pressure Data Source|Changes in Title|
 |data.VolumePressureResponses[].SequenceNumber|integer|Sequence Number|Sequence Number|Changes in Title|
 |data.VolumePressureResponses[].ElapsedTime|number|Elapsed Time|Elapsed Time|Changes in Title|
