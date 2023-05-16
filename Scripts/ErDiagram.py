@@ -351,7 +351,7 @@ class ErDefinition(object):
         for inheritance in self.__main_entity_dep.get('inherited_from', []):
             if kind := inheritance.get(Constants.SYS_KIND):
                 self.__abstractions[kind] = inheritance.get(Constants.NAME, kind)
-        for dependency in self.__main_entity_dep.get('dependencies', []):
+        for dependency in self.__main_entity_dep.get(EntityDependencies.ED_DEPENDENCIES, []):
             et = f'{Constants.ABSTRACT}{Constants.SEPARATOR_UNESCAPED}{dependency}'
             if kind := self.__all_entity_dependencies.get(et, {}).get(Constants.SYS_KIND):
                 name = kind.split(':')[2].split(Constants.SEPARATOR_UNESCAPED)[-1]

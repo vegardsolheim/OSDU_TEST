@@ -3,7 +3,7 @@
 List of [upgrade target `kind`s and their sources](SchemaUpgradeConfiguration.json).
 The table below is also organized by Target `kind`.The source `kind` is identified inside the configuration, followed by the JOLT upgrade configurations.
 
-There are 159 configurations defined.
+There are 158 configurations defined.
 
 | Target `kind` | Configuration State |
 |---|---|
@@ -57,7 +57,6 @@ There are 159 configurations defined.
 |[osdu:wks:reference-data--PlugType:1.0.1](reference-data/PlugType.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--QualityDataRule:1.1.0](reference-data/QualityDataRule.1.1.0.json)|_Default_|
 |[osdu:wks:reference-data--QualityDataRuleSet:2.0.0](reference-data/QualityDataRuleSet.2.0.0.json)|_Default_|
-|[osdu:wks:reference-data--QualityDataRuleSet:2.1.0](reference-data/QualityDataRuleSet.2.1.0.json)|_Default_|
 |[osdu:wks:reference-data--RiskCategory:1.0.1](reference-data/RiskCategory.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--RiskDiscipline:1.0.1](reference-data/RiskDiscipline.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--RiskHierarchyLevel:1.0.1](reference-data/RiskHierarchyLevel.1.0.1.json)|_Default_|
@@ -88,7 +87,6 @@ There are 159 configurations defined.
 |[osdu:wks:work-product-component--ColumnBasedTable:1.1.0](work-product-component/ColumnBasedTable.1.1.0.json)|_Default_|
 |[osdu:wks:work-product-component--DataQuality:1.1.0](work-product-component/DataQuality.1.1.0.json)|_Default_|
 |[osdu:wks:work-product-component--DataQuality:1.2.0](work-product-component/DataQuality.1.2.0.json)|_Default_|
-|[osdu:wks:work-product-component--DataQuality:1.3.0](work-product-component/DataQuality.1.3.0.json)|_Default_|
 |[osdu:wks:work-product-component--Document:1.1.0](work-product-component/Document.1.1.0.json)|_Default_|
 |[osdu:wks:work-product-component--EarthModelInterpretation:1.1.0](work-product-component/EarthModelInterpretation.1.1.0.json)|_Default_|
 |[osdu:wks:work-product-component--FaultInterpretation:1.1.0](work-product-component/FaultInterpretation.1.1.0.json)|_Default_|
@@ -97,6 +95,7 @@ There are 159 configurations defined.
 |[osdu:wks:work-product-component--FaultSystem:1.3.0](work-product-component/FaultSystem.1.3.0.json)|_Default_|
 |[osdu:wks:work-product-component--FluidBoundaryInterpretation:1.1.0](work-product-component/FluidBoundaryInterpretation.1.1.0.json)|_Default_|
 |[osdu:wks:work-product-component--FormationIntegrityTest:1.1.0](work-product-component/FormationIntegrityTest.1.1.0.json)|_Default_|
+|[osdu:wks:work-product-component--FormationIntegrityTest:1.2.0](work-product-component/FormationIntegrityTest.1.2.0.json)|_Default_|
 |[osdu:wks:work-product-component--GenericImage:1.1.0](work-product-component/GenericImage.1.1.0.json)|_Default_|
 |[osdu:wks:work-product-component--GenericProperty:1.1.0](work-product-component/GenericProperty.1.1.0.json)|_Default_|
 |[osdu:wks:work-product-component--GenericRepresentation:1.1.0](work-product-component/GenericRepresentation.1.1.0.json)|_Default_|

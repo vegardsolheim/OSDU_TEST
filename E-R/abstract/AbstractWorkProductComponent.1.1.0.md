@@ -124,6 +124,7 @@ Generic reference object containing the universal properties of a Work Product C
 | Included by | [FluidBoundaryInterpretation.1.1.0](../work-product-component/FluidBoundaryInterpretation.1.1.0.md) | allOf | one |  |
 | Included by | [FormationIntegrityTest.1.0.0](../work-product-component/FormationIntegrityTest.1.0.0.md) | allOf | one |  |
 | Included by | [FormationIntegrityTest.1.1.0](../work-product-component/FormationIntegrityTest.1.1.0.md) | allOf | one |  |
+| Included by | [FormationIntegrityTest.1.2.0](../work-product-component/FormationIntegrityTest.1.2.0.md) | allOf | one |  |
 | Included by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | allOf | one |  |
 | Included by | [GenericProperty.1.1.0](../work-product-component/GenericProperty.1.1.0.md) | allOf | one |  |
 | Included by | [GenericRepresentation.1.1.0](../work-product-component/GenericRepresentation.1.1.0.md) | allOf | one |  |
