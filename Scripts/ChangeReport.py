@@ -263,7 +263,7 @@ class MigrationGuide(object):
     def __merge_changed_properties(mig_md_path: str, changed_properties: list[str], info_changed: list[str],
                                    superseded_md_path: str):
         if not os.path.isfile(mig_md_path):
-            MigrationGuide.__create_template()
+            return
         if mig_lines := Utility.load_md(mig_md_path):
             schema_changes = MigrationGuide.__schema_changes_section(changed_properties, mig_lines)
             # now merge
@@ -350,20 +350,22 @@ class ReferenceValueChanges(object):
         fns = Utility.find_files(manifest_folders, Constants.REFERENCE_VALUES_REPO, f'{path}.json')
         new_manifest_path = fns[0] if fns else ''
         self.__manifest_path = new_manifest_path
-        mirror = os.path.join(os.environ.get('COMMUNITY_SCHEMA_REPO'), Constants.REFERENCE_VALUES)
-        fns = Utility.find_files(manifest_folders, mirror, old_manifest_search)
-        old_manifest_path = fns[0] if fns else ''
-        self.__ok = os.path.isfile(old_manifest_path) and os.path.isfile(new_manifest_path)
-        self.__old_data = []
-        self.__new_data = []
-        self.__changes = []
-        self.__manifests = []
-        if self.__ok:
-            self.__old_data = Utility.load_json(old_manifest_path).get(Constants.MANIFEST_REF_DATA, [])
-            self.__new_data = Utility.load_json(new_manifest_path).get(Constants.MANIFEST_REF_DATA, [])
-            changes = self.__differences()
-            self.__changes.extend(changes[key] for key in sorted(changes.keys(), key=str.casefold))
-            self.__manifests = self.__manifest_and_spreadsheet(mig_md_path, superseded_md_path)
+        self.__ok = False
+        if community := os.environ.get('COMMUNITY_SCHEMA_REPO'):
+            mirror = os.path.join(community, Constants.REFERENCE_VALUES)
+            fns = Utility.find_files(manifest_folders, mirror, old_manifest_search)
+            old_manifest_path = fns[0] if fns else ''
+            self.__ok = os.path.isfile(old_manifest_path) and os.path.isfile(new_manifest_path)
+            self.__old_data = []
+            self.__new_data = []
+            self.__changes = []
+            self.__manifests = []
+            if self.__ok:
+                self.__old_data = Utility.load_json(old_manifest_path).get(Constants.MANIFEST_REF_DATA, [])
+                self.__new_data = Utility.load_json(new_manifest_path).get(Constants.MANIFEST_REF_DATA, [])
+                changes = self.__differences()
+                self.__changes.extend(changes[key] for key in sorted(changes.keys(), key=str.casefold))
+                self.__manifests = self.__manifest_and_spreadsheet(mig_md_path, superseded_md_path)
 
     def get_table(self) -> list[str]:
         result = []
