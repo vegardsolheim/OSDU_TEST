@@ -30,8 +30,10 @@ Changes between [osdu:wks:work-product-component--DataQuality:1.2.0](../../../E-
 |data.AssessmentResults[].ExtensionProperties|object|Extension Properties|An extension point to add parameters, which are not searchable.|Added property|
 |data.MethodID &rarr; [QualityAssessmentMethod](../../../E-R/reference-data/QualityAssessmentMethod.1.0.0.md)|string|Method ID|The reference to the assessment calculation method.|Added property|
 |data.Score|number|Score|The assessment score in % aggregated for this dimension type.|Added property|
-|_data.DimensionMetrics[]_|_object_|_Dimension Metrics_|_The individually scores per dimension._|Added property|
-|data.DimensionMetrics[]|object|Dimension Metrics|The individually scores per dimension.|Added property|
+|_data.DimensionMetrics[]_|_object_|_DimensionMetric_|_The individual scores per dimension. Fragment Description: The assessment score per data rule dimension type and its weight._|Added property|
+|data.DimensionMetrics[].DataRuleDimensionTypeID &rarr; [DataRuleDimensionType](../../../E-R/reference-data/DataRuleDimensionType.1.0.0.md)|string|Data Rule Dimension Type ID|The reference to the DataRuleDimensionType, to which score and weight are associated.|Added property|
+|data.DimensionMetrics[].Score|number|Score|The assessment score in % aggregated for this dimension type.|Added property|
+|data.DimensionMetrics[].Weight|number|Weight|The weight factor for this score for the overall score,|Added property|
 |~~_data.BusinessRules_~~|~~_object_~~|~~_AbstractBusinessRule_~~|~~_DEPRECATED: The BusinessRules on which this quality evaluation is based on combined with the run status results. Fragment Description: The business rule is a collection of one or more data rule sets with their run status as well as a collection of individual rules with their run status._~~|Deprecated|
 |~~_data.BusinessRules.DataRuleSets[]_~~|~~_object_~~|~~_DataRuleSets_~~|~~_The list of data rule sets that is relevant for this business process. Each data rule set reference is associated with a run-status._~~|Deprecated|
 |~~data.BusinessRules.DataRuleSets[].DataRuleSetID &rarr; [QualityDataRuleSet](../../../E-R/reference-data/QualityDataRuleSet.2.1.0.md)~~|~~string~~|~~DataRuleSet ID~~|~~The relationship to the QualityDataRuleSet.~~|Deprecated|

@@ -12024,6 +12024,10 @@
       {
         "Path": "data.DataRules[].DataRuleDimensionTypeID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+      },
+      {
+        "Path": "data.DimensionMetrics[].DataRuleDimensionTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
       }
     ]
   },
