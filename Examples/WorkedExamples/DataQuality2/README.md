@@ -204,9 +204,8 @@ In this example of TOC Pyrolysis Data, let us say all the rules of validity and 
 
 ```json
     {
-      "data": 
-        {
-        "DataRuleSetID": "namespace:reference-data--QualityDataRuleSet:QualityDataRuleSet1-SourceRockScreening:",
+  "data": {
+    "DataRuleSetID": "namespace:reference-data--QualityDataRuleSet:QualityDataRuleSet1-SourceRockScreening:",
     "StartDateTime": "2020-02-13T09:13:15.55Z",
     "DataRules": [
       {
@@ -349,8 +348,8 @@ In this example of TOC Pyrolysis Data, let us say all the rules of validity and 
         "Weight": 2
       }
     ]
-      }
-      }
+  }
+}
 ```
 
 </details>
