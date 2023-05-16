@@ -1,8 +1,11 @@
-# Supported Bulk Standards
+# Example Formats
+
+Entities belonging to the work-product-component group-type are usually associated with dataset content, often managed by the File and/or Dataset Service. OSDU promotes industry standard formats to facilitate interoperability. The example formats provide a hint of supported formats. For the very flexible comma-separated values format (csv), please refer to the OSDU governed standards, which are documented as [OSDU-Forum recommended CSV Templates](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/wikis/Principles-for-Creating-OSDU-CSV-Templates#approved-templates).
+
 
 [Back to Overview README](../README.md)
 
-| Schema ID (kind) | Description | Supported File Formats / Standards|
+| Schema ID (kind) | Description | Example File Formats / Standards|
 |----|----|----|
 |&rarr; [osdu:wks:work-product-component--Activity:1.0.0](Activity.1.0.0.md)|Instance of a given activity||
 |&rarr; [osdu:wks:work-product-component--Activity:1.1.0](Activity.1.1.0.md)|Instance of a given activity||

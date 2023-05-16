@@ -912,11 +912,11 @@ class Report(object):
 
     @staticmethod
     def __make_other_reports_section(dir_path, lines):
-        lines.extend(['', '# Other Reports', '', '### Supported File Formats', ''])
+        lines.extend(['', '# Other Reports', '', '### Example File Formats', ''])
         ref = pathlib.Path(os.path.relpath(SupportedFormatsReport.SUPPORTED_FORMATS_REPORT_PATH, dir_path)).as_posix()
         lines.extend(
             ['',
-             Report.FMT.format('Table of `work-product-component` types with supported bulk file formats', ref, ),
+             Report.FMT.format('Table of `work-product-component` types with example bulk file formats', ref, ),
              '',
              '### Indexer Hints Summary'
              ]
