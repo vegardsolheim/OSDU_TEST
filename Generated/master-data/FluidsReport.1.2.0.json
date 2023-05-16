@@ -1045,7 +1045,7 @@
     "legal"
   ],
   "additionalProperties": false,
-  "x-osdu-review-status": "Accepted",
+  "x-osdu-review-status": "Pending",
   "x-osdu-virtual-properties": {
     "data.VirtualProperties.DefaultLocation": {
       "type": "object",

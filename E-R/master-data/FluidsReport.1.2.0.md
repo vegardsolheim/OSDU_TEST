@@ -4,10 +4,10 @@
 
 [[_TOC_]]
 
-# FluidsReport [Status: Accepted]
+# FluidsReport [Status: Pending]
 Used to capture an analysis of the drilling mud.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--FluidsReport:1.2.0`
-* Schema status: PUBLISHED
+* Schema status: DEVELOPMENT
 * Governance Authorities: OSDU
 * **Migration Guide (M19)** [`osdu:wks:master-data--FluidsReport:1.1.0` &rarr; `osdu:wks:master-data--FluidsReport:1.2.0`](../../Guides/MigrationGuides/M19/FluidsReport.1.1.0.md)
 * Link to &rarr; Proposal workbook [FluidsReport.1.2.0.xlsx](../../Proposals/master-data/FluidsReport.1.2.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)

@@ -4,10 +4,10 @@
 
 [[_TOC_]]
 
-# SurveyProgram [Status: Accepted]
+# SurveyProgram [Status: Pending]
 Describes the non-contextual content of an OSDU Survey Program object.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--SurveyProgram:1.2.0`
-* Schema status: PUBLISHED
+* Schema status: DEVELOPMENT
 * Governance Authorities: OSDU
 * **Migration Guide (M19)** [`osdu:wks:master-data--SurveyProgram:1.1.0` &rarr; `osdu:wks:master-data--SurveyProgram:1.2.0`](../../Guides/MigrationGuides/M19/SurveyProgram.1.1.0.md)
 * Link to &rarr; Proposal workbook [SurveyProgram.1.2.0.xlsx](../../Proposals/master-data/SurveyProgram.1.2.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
