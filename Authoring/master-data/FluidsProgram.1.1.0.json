@@ -1,9 +1,9 @@
 {
-  "x-osdu-review-status": "Pending",
+  "x-osdu-review-status": "Accepted",
   "$id": "https://schema.osdu.opengroup.org/json/master-data/FluidsProgram.1.1.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "FluidsProgram",
-  "description": "Description of the fluids program design",
+  "description": "The planned program for drilling fluids per depth intervals.",
   "type": "object",
   "x-osdu-virtual-properties": {
     "data.VirtualProperties.DefaultLocation": {

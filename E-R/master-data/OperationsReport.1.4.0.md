@@ -5,7 +5,7 @@
 [[_TOC_]]
 
 # OperationsReport [Status: Accepted]
-A standard report of all drilling, completion or well work events conducted on a well during a given period, usually a 24-hour day.
+A standard report of all drilling, completion or well work events conducted on a well during a given period, usually a 24-hour day, not necessarily aligned with the local time zone. Printed snapshots, e.g. PDF files, are captured as work-product-component--Document, which relate via data.LineageAssertions.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--OperationsReport:1.4.0`
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU

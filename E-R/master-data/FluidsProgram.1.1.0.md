@@ -4,10 +4,10 @@
 
 [[_TOC_]]
 
-# FluidsProgram [Status: Pending]
-Description of the fluids program design
+# FluidsProgram [Status: Accepted]
+The planned program for drilling fluids per depth intervals.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--FluidsProgram:1.1.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * **Migration Guide (M19)** [`osdu:wks:master-data--FluidsProgram:1.0.0` &rarr; `osdu:wks:master-data--FluidsProgram:1.1.0`](../../Guides/MigrationGuides/M19/FluidsProgram.1.0.0.md)
 * Link to &rarr; Proposal workbook [FluidsProgram.1.1.0.xlsx](../../Proposals/master-data/FluidsProgram.1.1.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)

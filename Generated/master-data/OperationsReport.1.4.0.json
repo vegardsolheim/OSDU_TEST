@@ -4,7 +4,7 @@
   "$schema": "http://json-schema.org/draft-07/schema#",
   "x-osdu-schema-source": "osdu:wks:master-data--OperationsReport:1.4.0",
   "title": "OperationsReport",
-  "description": "A standard report of all drilling, completion or well work events conducted on a well during a given period, usually a 24-hour day.",
+  "description": "A standard report of all drilling, completion or well work events conducted on a well during a given period, usually a 24-hour day, not necessarily aligned with the local time zone. Printed snapshots, e.g. PDF files, are captured as work-product-component--Document, which relate via data.LineageAssertions.",
   "type": "object",
   "properties": {
     "id": {

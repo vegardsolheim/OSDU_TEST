@@ -811,11 +811,11 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
     &rarr; _OSDU types/schemas:_ [reference-data--FluidType](../../E-R/reference-data/FluidType.1.0.1.md)
 <a name="Fluids-Program"></a>
 * **Fluids Program**<br>
-  (OSDU entity type **FluidsProgram** in group-type master-data) Description: _Description of the fluids program design_<br>
+  (OSDU entity type **FluidsProgram** in group-type master-data) Description: _The planned program for drilling fluids per depth intervals._<br>
     &rarr; _OSDU types/schemas:_ [master-data--FluidsProgram](../../E-R/master-data/FluidsProgram.1.1.0.md)
 <a name="Fluids-Report"></a>
 * **Fluids Report**<br>
-  (OSDU entity type **FluidsReport** in group-type master-data) Description: _Used to capture an analysis of the drilling mud._<br>
+  (OSDU entity type **FluidsReport** in group-type master-data) Description: _Used to capture an analysis of the drilling mud. Printed snapshots, e.g. PDF files, are captured as work-product-component--Document, which relate via data.LineageAssertions._<br>
     &rarr; _OSDU types/schemas:_ [master-data--FluidsReport](../../E-R/master-data/FluidsReport.1.2.0.md)
 <a name="Forearc-Ocean-Continent"></a>
 * **Forearc Ocean-Continent**<br>
@@ -1349,7 +1349,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
   Operational data is data that is tied to the specific problem being addressed in the Platform or solution. It’s schema, lifecycle, format and footprint match and evolves with the needs of the platform.
 <a name="Operations-Report"></a>
 * **Operations Report**<br>
-  (OSDU entity type **OperationsReport** in group-type master-data) Description: _A standard report of all drilling, completion or well work events conducted on a well during a given period, usually a 24-hour day._<br>
+  (OSDU entity type **OperationsReport** in group-type master-data) Description: _A standard report of all drilling, completion or well work events conducted on a well during a given period, usually a 24-hour day, not necessarily aligned with the local time zone. Printed snapshots, e.g. PDF files, are captured as work-product-component--Document, which relate via data.LineageAssertions._<br>
     &rarr; _OSDU types/schemas:_ [master-data--OperationsReport](../../E-R/master-data/OperationsReport.1.4.0.md)
 <a name="Ordering-Criteria-Type"></a>
 * **Ordering Criteria Type**<br>
@@ -2256,7 +2256,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
     &rarr; _OSDU types/schemas:_ [AbstractGeoProspectContext](../../E-R/abstract/AbstractGeoProspectContext.1.0.0.md), [master-data--Prospect](../../E-R/master-data/Prospect.1.1.0.md)
 <a name="Survey-Program"></a>
 * **Survey Program**<br>
-  (OSDU entity type **SurveyProgram** in group-type master-data) Description: _Describes the non-contextual content of an OSDU Survey Program object._<br>
+  (OSDU entity type **SurveyProgram** in group-type master-data) Description: _The Directional Survey Program for a planned drilling campaign or later post-drilling directional surveys by survey sections._<br>
     &rarr; _OSDU types/schemas:_ [master-data--SurveyProgram](../../E-R/master-data/SurveyProgram.1.2.0.md)
 <a name="Survey-Tool-Type"></a>
 * **Survey Tool Type**<br>

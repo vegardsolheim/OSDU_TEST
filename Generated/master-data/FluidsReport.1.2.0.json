@@ -4,7 +4,7 @@
   "$schema": "http://json-schema.org/draft-07/schema#",
   "x-osdu-schema-source": "osdu:wks:master-data--FluidsReport:1.2.0",
   "title": "FluidsReport",
-  "description": "Used to capture an analysis of the drilling mud.",
+  "description": "Used to capture an analysis of the drilling mud. Printed snapshots, e.g. PDF files, are captured as work-product-component--Document, which relate via data.LineageAssertions.",
   "type": "object",
   "properties": {
     "id": {
@@ -1045,7 +1045,7 @@
     "legal"
   ],
   "additionalProperties": false,
-  "x-osdu-review-status": "Pending",
+  "x-osdu-review-status": "Accepted",
   "x-osdu-virtual-properties": {
     "data.VirtualProperties.DefaultLocation": {
       "type": "object",

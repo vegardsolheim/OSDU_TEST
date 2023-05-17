@@ -4,10 +4,10 @@
 
 [[_TOC_]]
 
-# SurveyProgram [Status: Pending]
-Describes the non-contextual content of an OSDU Survey Program object.
+# SurveyProgram [Status: Accepted]
+The Directional Survey Program for a planned drilling campaign or later post-drilling directional surveys by survey sections.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--SurveyProgram:1.2.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * **Migration Guide (M19)** [`osdu:wks:master-data--SurveyProgram:1.1.0` &rarr; `osdu:wks:master-data--SurveyProgram:1.2.0`](../../Guides/MigrationGuides/M19/SurveyProgram.1.1.0.md)
 * Link to &rarr; Proposal workbook [SurveyProgram.1.2.0.xlsx](../../Proposals/master-data/SurveyProgram.1.2.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
@@ -218,7 +218,7 @@ Describes the non-contextual content of an OSDU Survey Program object.
 |data.SurveySections[].SurveyToolTypeID &rarr; [SurveyToolType](../reference-data/SurveyToolType.1.0.0.md)| |string|optional|Survey Tool Type ID|Standardized Type of tool used.|<code>^[\w\-\.]+:reference-data\-\-SurveyToolType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [SurveyToolType](../reference-data/SurveyToolType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.SurveySections[].ErrorModel| |string|optional|Error Model|Error model used to calculate ellipses of uncertainty.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.SurveySections[].IsOverwrite| |boolean|optional|Is Overwrite|Normally true, higher index trajectory takes precedence over overlapping section of previous trajectory.  Values are "true" (or "1") and "false" (or "0").|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.SurveySections[].FrequencyMx| |number|optional|Frequency Maximum|Maximum allowable depth frequency for survey stations for this survey run.|(No pattern)|(No format)|UOM:frequency|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.SurveySections[].FrequencyMx| |number|optional|Frequency Maximum|Maximum allowable depth frequency for survey stations for this survey run.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.SurveySections[].SurveySectionExistenceKind| |string|required|Survey Section Existence Kind|The item state for the data object.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|Actual; Model ; Plan ; Unknown|
 |data.SurveySections[].Comments| |string|optional|Comments|Comments and remarks.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 

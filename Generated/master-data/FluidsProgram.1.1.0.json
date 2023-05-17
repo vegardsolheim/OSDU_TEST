@@ -4,7 +4,7 @@
   "$schema": "http://json-schema.org/draft-07/schema#",
   "x-osdu-schema-source": "osdu:wks:master-data--FluidsProgram:1.1.0",
   "title": "FluidsProgram",
-  "description": "Description of the fluids program design",
+  "description": "The planned program for drilling fluids per depth intervals.",
   "type": "object",
   "properties": {
     "id": {
@@ -445,7 +445,7 @@
     "legal"
   ],
   "additionalProperties": false,
-  "x-osdu-review-status": "Pending",
+  "x-osdu-review-status": "Accepted",
   "x-osdu-virtual-properties": {
     "data.VirtualProperties.DefaultLocation": {
       "type": "object",

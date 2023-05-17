@@ -10,6 +10,10 @@ Changes between [osdu:wks:master-data--SurveyProgram:1.1.0](../../../E-R/master-
 
 # Schema Changes
 
+* Changed Description
+  * Old Description: _Describes the non-contextual content of an OSDU Survey Program object._
+  * New Description: **_The Directional Survey Program for a planned drilling campaign or later post-drilling directional surveys by survey sections._**
+
 |Cumulative Name|Value Type|Title|Description|Migration/Recommendation|
 |-----|-----|-----|-----|-----|
 |_data.NameAliases[]_|_object_|_AbstractAliasNames_|_Alternative names, including historical, by which this master data is/has been known (it should include all the identifiers). Fragment Description: A list of alternative names for an object.  The preferred name is in a separate, scalar property.  It may or may not be repeated in the alias list, though a best practice is to include it if the list is present, but to omit the list if there are no other names.  Note that the abstract entity is an array so the $ref to it is a simple property reference._|Changes in Parent Type|
@@ -66,6 +70,7 @@ Changes between [osdu:wks:master-data--SurveyProgram:1.1.0](../../../E-R/master-
 |data.TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID &rarr; [ValueChainStatusType](../../../E-R/reference-data/ValueChainStatusType.1.0.1.md)|string|Value Chain Status Type ID|The stage of business where the record is not acceptable for workflow usage.|Added property|
 |data.TechnicalAssurances[].EffectiveDate|string|Effective Date|Date when the technical assurance determination for this record has taken place|Added property|
 |data.TechnicalAssurances[].Comment|string|Comment|Any additional context to support the determination of technical assurance|Added property|
+|data.SurveySections[].FrequencyMx|number|Frequency Maximum|Maximum allowable depth frequency for survey stations for this survey run.|Changes in Frame of Reference|
 
 [Back to TOC](#TOC)
 

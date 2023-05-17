@@ -10,6 +10,10 @@ Changes between [osdu:wks:master-data--OperationsReport:1.3.0](../../../E-R/mast
 
 # Schema Changes
 
+* Changed Description
+  * Old Description: _A standard report of all drilling, completion or well work events conducted on a well during a given period, usually a 24-hour day._
+  * New Description: **_A standard report of all drilling, completion or well work events conducted on a well during a given period, usually a 24-hour day, not necessarily aligned with the local time zone. Printed snapshots, e.g. PDF files, are captured as work-product-component--Document, which relate via data.LineageAssertions._**
+
 |Cumulative Name|Value Type|Title|Description|Migration/Recommendation|
 |-----|-----|-----|-----|-----|
 |_data.NameAliases[]_|_object_|_AbstractAliasNames_|_Alternative names, including historical, by which this master data is/has been known (it should include all the identifiers). Fragment Description: A list of alternative names for an object.  The preferred name is in a separate, scalar property.  It may or may not be repeated in the alias list, though a best practice is to include it if the list is present, but to omit the list if there are no other names.  Note that the abstract entity is an array so the $ref to it is a simple property reference._|Changes in Parent Type|

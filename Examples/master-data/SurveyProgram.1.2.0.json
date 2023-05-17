@@ -38,15 +38,7 @@
       "propertyNames": [
         "ProjectSpecifications[0].ProjectSpecificationQuantity",
         "SurveySections[].StartMeasuredDepth",
-        "SurveySections[].EndMeasuredDepth"
-      ]
-    },
-    {
-      "kind": "Unit",
-      "name": "Hz",
-      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"Hz\",\"baseMeasurement\":{\"ancestry\":\"1/T\",\"type\":\"UM\"},\"type\":\"UAD\"}",
-      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:Hz:",
-      "propertyNames": [
+        "SurveySections[].EndMeasuredDepth",
         "SurveySections[].FrequencyMx"
       ]
     }

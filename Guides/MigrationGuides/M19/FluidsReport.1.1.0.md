@@ -10,6 +10,10 @@ Changes between [osdu:wks:master-data--FluidsReport:1.1.0](../../../E-R/master-d
 
 # Schema Changes
 
+* Changed Description
+  * Old Description: _Used to capture an analysis of the drilling mud._
+  * New Description: **_Used to capture an analysis of the drilling mud. Printed snapshots, e.g. PDF files, are captured as work-product-component--Document, which relate via data.LineageAssertions._**
+
 |Cumulative Name|Value Type|Title|Description|Migration/Recommendation|
 |-----|-----|-----|-----|-----|
 |_data.NameAliases[]_|_object_|_AbstractAliasNames_|_Alternative names, including historical, by which this master data is/has been known (it should include all the identifiers). Fragment Description: A list of alternative names for an object.  The preferred name is in a separate, scalar property.  It may or may not be repeated in the alias list, though a best practice is to include it if the list is present, but to omit the list if there are no other names.  Note that the abstract entity is an array so the $ref to it is a simple property reference._|Changes in Parent Type|
