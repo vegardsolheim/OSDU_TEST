@@ -583,10 +583,10 @@ Total number of schemas in this group-type: 1
 
 # Other Reports
 
-### Supported File Formats
+### Example File Formats
 
 
-* [Table of `work-product-component` types with supported bulk file formats](work-product-component/README.md)
+* [Table of `work-product-component` types with example bulk file formats](work-product-component/README.md)
 
 ### Indexer Hints Summary
 
