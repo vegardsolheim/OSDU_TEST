@@ -2037,8 +2037,8 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
     &rarr; _OSDU types/schemas:_ [reference-data--SeismicGatherType](../../E-R/reference-data/SeismicGatherType.1.0.0.md)
 <a name="Seismic-Geometry-Type"></a>
 * **Seismic Geometry Type**<br>
-  (OSDU entity type **SeismicGeometryType** in group-type reference-data) Description: _Standard values for the general geometrical layout of the seismic acquisition survey.  This can be a hierarchical value (via data.ParentID).  The top value is like 2D, 3D, Borehole, Passive.  More specific values are constructed like 3D.NarrowAzimuth, 3D.WideAzimuth._<br>
-    &rarr; _OSDU types/schemas:_ [reference-data--SeismicGeometryType](../../E-R/reference-data/SeismicGeometryType.1.0.1.md)
+  (OSDU entity type **SeismicGeometryType** in group-type reference-data) Description: _The general geometrical layout of sources and receivers in a seismic acquisition survey._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--SeismicGeometryType](../../E-R/reference-data/SeismicGeometryType.1.0.2.md)
 <a name="Seismic-Horizon"></a>
 * **Seismic Horizon**<br>
   (OSDU entity type **SeismicHorizon** in group-type work-product-component) Description: _A set of picks related to seismic processing geometry which define a surface.  The geometry used is referenced by the Interpretation Project._<br>

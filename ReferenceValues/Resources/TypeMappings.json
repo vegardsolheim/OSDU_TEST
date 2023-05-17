@@ -351,6 +351,10 @@
     "AliasName": "PPDM List Name",
     "OSDU": "SeismicFaultType"
   },
+  "Seismic Geometry Type": {
+    "AliasName": "PPDM List Name",
+    "OSDU": "SeismicGeometryType"
+  },
   "Seismic Horizon Type": {
     "AliasName": "PPDM List Name",
     "OSDU": "SeismicHorizonType"

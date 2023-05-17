@@ -1336,3 +1336,5 @@ Detailed report of changes _after_ [2023-05-05](./_ChangeReports/ChangeReport-20
        correction/augmentation of values:
         1. [`osdu:wks:reference-data--SaturationMethodType:1.0.1`](./reference-data/SaturationMethodType.1.0.1.md),
            detailed [list of changes here](../Guides/MigrationGuides/M19/SaturationMethodType.1.0.0.md).
+        2. [`osdu:wks:reference-data--SeismicGeometryType:1.0.2`](./reference-data/SeismicGeometryType.1.0.2.md),
+           detailed [list of changes here](../Guides/MigrationGuides/M19/SeismicGeometryType.1.0.1.md).
