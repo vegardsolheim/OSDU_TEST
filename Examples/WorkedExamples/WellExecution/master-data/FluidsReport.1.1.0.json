@@ -174,97 +174,106 @@
     {
       "kind": "Unit",
       "name": "m",
-      "persistableReference": "",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m\",\"baseMeasurement\":{\"ancestry\":\"L\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:",
       "propertyNames": [
-        "MeasuredDepth",
-        "TVD",
-        "FilterCakeLtlp",
-        "FilterCakeHthp"
+        "Fluid[].MeasuredDepth",
+        "Fluid[].TVD",
+        "Fluid[].FilterCakeLtlp",
+        "Fluid[].FilterCakeHthp"
       ]
     },
     {
       "kind": "Unit",
       "name": "K",
-      "persistableReference": "",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"K\",\"baseMeasurement\":{\"ancestry\":\"K\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:K:",
       "propertyNames": [
-        "TemperatureFlowLine",
-        "TemperatureViscosity",
-        "FiltrateTemperatureHthp",
-        "TemperatureRheometer"
+        "Fluid[].TemperatureFlowLine",
+        "Fluid[].TemperatureViscosity",
+        "Fluid[].FiltrateTemperatureHthp",
+        "Fluid[].TemperatureRheometer"
       ]
     },
     {
       "kind": "Unit",
       "name": "kg/m3",
-      "persistableReference": "",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"kg/m3\",\"baseMeasurement\":{\"ancestry\":\"M/L3\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:kg%2Fm3:",
       "propertyNames": [
-        "Density",
-        "Chloride",
-        "Calcium",
-        "Lime",
-        "CalciumChloride",
-        "Carbonate",
-        "Salt",
-        "SodiumChloride"
+        "Fluid[].Density",
+        "Fluid[].Chloride",
+        "Fluid[].Calcium",
+        "Fluid[].Lime",
+        "Fluid[].CalciumChloride",
+        "Fluid[].Carbonate",
+        "Fluid[].Salt",
+        "Fluid[].SodiumChloride"
       ]
     },
     {
       "kind": "Unit",
       "name": "s",
-      "persistableReference": "",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"s\",\"baseMeasurement\":{\"ancestry\":\"T\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:s:",
       "propertyNames": [
-        "ViscosityFunnel"
+        "Fluid[].ViscosityFunnel"
       ]
     },
     {
       "kind": "Unit",
       "name": "m3",
-      "persistableReference": "",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m3\",\"baseMeasurement\":{\"ancestry\":\"L3\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m3:",
       "propertyNames": [
-        "FiltrateLtlp",
-        "FiltrateHthp",
-        "Pm"
+        "Fluid[].FiltrateLtlp",
+        "Fluid[].FiltrateHthp",
+        "Fluid[].Pm"
       ]
     },
     {
       "kind": "Unit",
       "name": "Pa",
-      "persistableReference": "",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"Pa\",\"baseMeasurement\":{\"ancestry\":\"M/LT2\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:Pa:",
       "propertyNames": [
-        "FiltratePressureHthp"
+        "Fluid[].FiltratePressureHthp"
       ]
     },
     {
       "kind": "Unit",
-      "name": "Euc",
-      "persistableReference": "",
+      "name": "m3/m3",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m3/m3\",\"baseMeasurement\":{\"ancestry\":\"1\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m3%2Fm3:",
       "propertyNames": [
-        "SolidsPc",
-        "WaterPc",
-        "OilPc",
-        "SandPc",
-        "SolidsLowGravPc",
-        "SolidsHiGravPc",
-        "SolidsCalcPc",
-        "Asg",
-        "SolCorPc",
-        "SodiumChloridePc"
+        "Fluid[].SolidsPc",
+        "Fluid[].WaterPc",
+        "Fluid[].OilPc",
+        "Fluid[].SandPc",
+        "Fluid[].SolidsLowGravPc",
+        "Fluid[].SolidsHiGravPc",
+        "Fluid[].SolidsCalcPc",
+        "Fluid[].Asg",
+        "Fluid[].SolCorPc",
+        "Fluid[].SodiumChloridePc"
       ]
     },
     {
       "kind": "Unit",
       "name": "V",
-      "persistableReference": "",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"V\",\"baseMeasurement\":{\"ancestry\":\"L2M/IT3\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:V:",
       "propertyNames": [
-        "ElectStab"
+        "Fluid[].ElectStab"
       ]
     },
     {
       "kind": "Unit",
       "name": "rad/s",
-      "persistableReference": "",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"rad/s\",\"baseMeasurement\":{\"ancestry\":\"A/T\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:rad%2Fs:",
       "propertyNames": [
-        "Speed"
+        "Fluid[].Rheometer[].RheometerViscosities[].Speed"
       ]
     },
     {
@@ -274,7 +283,7 @@
       "propertyNames": [
         "StartDateTime",
         "EndDateTime",
-        "SampleDateTime"
+        "Fluid[].SampleDateTime"
       ]
     }
   ]

@@ -41,7 +41,8 @@
     {
       "kind": "Unit",
       "name": "dimensionless",
-      "persistableReference": "",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:Euc:",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"Euc\",\"baseMeasurement\":{\"ancestry\":\"1\",\"type\":\"UM\"},\"type\":\"UAD\"}",
       "propertyNames": [
         "ResidualSeverity",
         "ResidualProbability"
@@ -50,7 +51,8 @@
     {
       "kind": "Unit",
       "name": "m",
-      "persistableReference": "",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m\",\"baseMeasurement\":{\"ancestry\":\"L\",\"type\":\"UM\"},\"type\":\"UAD\"}",
       "propertyNames": [
         "RiskStartDepth",
         "RiskEndDepth"
