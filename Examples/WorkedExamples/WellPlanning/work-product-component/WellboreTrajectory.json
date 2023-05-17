@@ -224,59 +224,64 @@
     {
       "kind": "Unit",
       "name": "rad",
-      "persistableReference": "",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"rad\",\"baseMeasurement\":{\"ancestry\":\"A\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:rad:",
       "propertyNames": [
-        "GridCorUsed",
-        "AziVertSect",
-        "Incl",
-        "Azi",
-        "MagDipAngleReference",
-        "Declination"
+        "ExtensionProperties.TrajectoryStation[].GridCorUsed",
+        "ExtensionProperties.TrajectoryStation[].AziVertSect",
+        "ExtensionProperties.TrajectoryStation[].Incl",
+        "ExtensionProperties.TrajectoryStation[].Azi",
+        "ExtensionProperties.TrajectoryStation[].MagDipAngleReference",
+        "ExtensionProperties.TrajectoryStation[].Declination"
       ]
     },
     {
       "kind": "Unit",
       "name": "m",
-      "persistableReference": "",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m\",\"baseMeasurement\":{\"ancestry\":\"L\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:",
       "propertyNames": [
-        "DispNsVertSectOrig",
-        "DispEwVertSectOrig",
-        "MD",
-        "TVD",
-        "DispNs",
-        "DispEw"
+        "ExtensionProperties.DispNsVertSectOrig",
+        "ExtensionProperties.DispEwVertSectOrig",
+        "ExtensionProperties.TrajectoryStation[].MD",
+        "ExtensionProperties.TrajectoryStation[].TVD",
+        "ExtensionProperties.TrajectoryStation[].DispNs",
+        "ExtensionProperties.TrajectoryStation[].DispEw"
       ]
     },
     {
       "kind": "Unit",
       "name": "m/s2",
-      "persistableReference": "",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m/s2\",\"baseMeasurement\":{\"ancestry\":\"L/T2\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m%2Fs2:",
       "propertyNames": [
-        "GravTotalFieldReference"
+        "ExtensionProperties.TrajectoryStation[].GravTotalFieldReference"
       ]
     },
     {
       "kind": "Unit",
       "name": "T",
-      "persistableReference": "",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"T\",\"baseMeasurement\":{\"ancestry\":\"M/IT2\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:T:",
       "propertyNames": [
-        "MagTotalFieldReference"
+        "ExtensionProperties.TrajectoryStation[].MagTotalFieldReference"
       ]
     },
     {
       "kind": "Unit",
       "name": "rad/m",
-      "persistableReference": "",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"rad/m\",\"baseMeasurement\":{\"ancestry\":\"A/L\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:rad%2Fm:",
       "propertyNames": [
-        "Dls"
+        "ExtensionProperties.TrajectoryStation[].Dls"
       ]
     },
     {
       "kind": "DateTime",
       "name": "UTC",
-      "persistableReference": "",
+      "persistableReference": "UTC",
       "propertyNames": [
-        "dTimeGeoMagCalc"
+        "ExtensionProperties.TrajectoryStation[].ExtensionProperties.dTimeGeoMagCalc"
       ]
     }
   ]
