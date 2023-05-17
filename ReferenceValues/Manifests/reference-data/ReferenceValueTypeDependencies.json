@@ -251,7 +251,7 @@
     "SeismicFaultType.1.0.1",
     "SeismicFilteringType.1.0.0",
     "SeismicGatherType.1.0.0",
-    "SeismicGeometryType.1.0.1",
+    "SeismicGeometryType.1.0.2",
     "SeismicHorizonType.1.0.1",
     "SeismicMigrationType.1.0.1",
     "SeismicPhase.1.0.0",
@@ -333,7 +333,7 @@
     "PropertyType.1.0.0",
     "CRS_CT",
     "ExternalUnitOfMeasure.1.0.0",
-    "SeismicGeometryType.1.0.1",
+    "SeismicGeometryType.1.0.2",
     "UnitOfMeasureConfiguration.1.0.0"
   ]
 }
