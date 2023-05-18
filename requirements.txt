@@ -1,6 +1,6 @@
 jsonschema
 openpyxl
-pyspellchecker
+pyspellchecker==0.6.3
 parse
 XlsxWriter
 GitPython
