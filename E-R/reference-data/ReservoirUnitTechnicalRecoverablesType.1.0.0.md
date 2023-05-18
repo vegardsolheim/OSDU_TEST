@@ -5,7 +5,7 @@
 [[_TOC_]]
 
 # ReservoirUnitTechnicalRecoverablesType [Status: Accepted]
-The type of recoverables the Reservoir Unit entity is expected to contains
+The type of recoverables the Reservoir Unit entity is expected to contain.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--ReservoirUnitTechnicalRecoverablesType:1.0.0`
 * Schema status: PUBLISHED
 * Governance Authorities: osdu

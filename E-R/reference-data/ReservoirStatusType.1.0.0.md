@@ -5,7 +5,7 @@
 [[_TOC_]]
 
 # ReservoirStatusType [Status: Accepted]
-List of reservoir status values, describing past and current state of the reservoir entity (Active / Abandonned / First Production (ProductionStarted ?) / Discovery/ FirstInjection/use)
+List of reservoir status values, describing past and current state of the reservoir entity (Active / Abandoned / First Production / Discovery / First Injection).
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--ReservoirStatusType:1.0.0`
 * Schema status: PUBLISHED
 * Governance Authorities: osdu

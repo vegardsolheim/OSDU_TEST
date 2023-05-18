@@ -7,7 +7,7 @@
   "$id": "https://schema.osdu.opengroup.org/json/reference-data/ReservoirStatusType.1.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "Reservoir Status Type",
-  "description": "List of reservoir status values, describing past and current state of the reservoir entity (Active / Abandonned / First Production (ProductionStarted ?) / Discovery/ FirstInjection/use)",
+  "description": "List of reservoir status values, describing past and current state of the reservoir entity (Active / Abandoned / First Production / Discovery / First Injection).",
   "type": "object",
   "allOf": [
     {
