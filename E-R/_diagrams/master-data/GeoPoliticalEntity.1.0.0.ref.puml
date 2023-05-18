@@ -102,6 +102,7 @@ GridConnectionSetRepresentation  →  GeoContexts[].GeoPoliticalEntityID
 HorizonInterpretation  →  GeoContexts[].GeoPoliticalEntityID
 IjkGridNumericalAquiferRepresentation  →  GeoContexts[].GeoPoliticalEntityID
 IjkGridRepresentation  →  GeoContexts[].GeoPoliticalEntityID
+InPlaceVolumes  →  GeoContexts[].GeoPoliticalEntityID
 LocalBoundaryFeature  →  GeoContexts[].GeoPoliticalEntityID
 LocalModelCompoundCrs  →  GeoContexts[].GeoPoliticalEntityID
 LocalModelFeature  →  GeoContexts[].GeoPoliticalEntityID
@@ -112,6 +113,7 @@ PersistedCollection  →  GeoContexts[].GeoPoliticalEntityID
 PlannedLithology  →  GeoContexts[].GeoPoliticalEntityID
 ProcessedInSAR  →  GeoContexts[].GeoPoliticalEntityID
 ReservoirCompartmentInterpretation  →  GeoContexts[].GeoPoliticalEntityID
+ReservoirModelScenario  →  GeoContexts[].GeoPoliticalEntityID
 RockFluidOrganizationInterpretation  →  GeoContexts[].GeoPoliticalEntityID
 RockFluidUnitInterpretation  →  GeoContexts[].GeoPoliticalEntityID
 RockImage  →  GeoContexts[].GeoPoliticalEntityID

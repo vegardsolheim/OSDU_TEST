@@ -7,12 +7,12 @@
 # ReservoirModelScenario [Status: Accepted]
 Represents a comprehensive set of objects – aiming to represent a specific model hypothesis from a real studied reservoir context
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--ReservoirModelScenario:1.0.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
-* Link to &rarr; Proposal workbook [ReservoirModelScenario.1.0.0.xlsx](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/tree/master/Proposals/work-product-component/ReservoirModelScenario.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
+* Link to &rarr; Proposal workbook [ReservoirModelScenario.1.0.0.xlsx](../../Proposals/work-product-component/ReservoirModelScenario.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema ReservoirModelScenario.1.0.0.json](../../Authoring/work-product-component/ReservoirModelScenario.1.0.0.json)
 * Link to &rarr; [Generated Schema ReservoirModelScenario.1.0.0.json](../../Generated/work-product-component/ReservoirModelScenario.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource ReservoirModelScenario.1.0.0.json](../../SchemaRegistrationResources/shared-schemas/osdu/work-product-component/ReservoirModelScenario.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource ReservoirModelScenario.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/work-product-component/ReservoirModelScenario.1.0.0.json)
 * Link to &rarr; [Example Record ReservoirModelScenario.1.0.0.json](../../Examples/work-product-component/ReservoirModelScenario.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

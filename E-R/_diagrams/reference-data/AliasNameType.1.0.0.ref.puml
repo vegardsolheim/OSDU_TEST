@@ -275,6 +275,10 @@ ReasonTripType  →  NameAlias[].AliasNameTypeID
 ReferenceValueUpgradeLookUp  →  NameAlias[].AliasNameTypeID
 RepresentationRole  →  NameAlias[].AliasNameTypeID
 RepresentationType  →  NameAlias[].AliasNameTypeID
+ReservoirSegmentType  →  NameAlias[].AliasNameTypeID
+ReservoirStatusType  →  NameAlias[].AliasNameTypeID
+ReservoirType  →  NameAlias[].AliasNameTypeID
+ReservoirUnitTechnicalRecoverablesType  →  NameAlias[].AliasNameTypeID
 ResourceCurationStatus  →  NameAlias[].AliasNameTypeID
 ResourceLifecycleStatus  →  NameAlias[].AliasNameTypeID
 ResourceSecurityClassification  →  NameAlias[].AliasNameTypeID

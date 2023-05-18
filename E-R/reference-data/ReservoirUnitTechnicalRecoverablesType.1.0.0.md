@@ -7,14 +7,14 @@
 # ReservoirUnitTechnicalRecoverablesType [Status: Accepted]
 The type of recoverables the Reservoir Unit entity is expected to contains
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--ReservoirUnitTechnicalRecoverablesType:1.0.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * Governance Authorities: osdu
 * Reference value type, governance model: OPEN
 * Reference value workbook [ReservoirUnitTechnicalRecoverablesType.1.0.0.xlsx](../../ReferenceValues/Published/ReservoirUnitTechnicalRecoverablesType.1.0.0.xlsx)
-* Link to &rarr; Proposal workbook [schema-ReservoirUnitTechnicalRecoverablesType.1.0.0.xlsx](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/tree/master/Proposals/reference-data/schema-ReservoirUnitTechnicalRecoverablesType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
+* Link to &rarr; Proposal workbook [schema-ReservoirUnitTechnicalRecoverablesType.1.0.0.xlsx](../../Proposals/reference-data/schema-ReservoirUnitTechnicalRecoverablesType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema ReservoirUnitTechnicalRecoverablesType.1.0.0.json](../../Authoring/reference-data/ReservoirUnitTechnicalRecoverablesType.1.0.0.json)
 * Link to &rarr; [Generated Schema ReservoirUnitTechnicalRecoverablesType.1.0.0.json](../../Generated/reference-data/ReservoirUnitTechnicalRecoverablesType.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource ReservoirUnitTechnicalRecoverablesType.1.0.0.json](../../SchemaRegistrationResources/shared-schemas/osdu/reference-data/ReservoirUnitTechnicalRecoverablesType.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource ReservoirUnitTechnicalRecoverablesType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/ReservoirUnitTechnicalRecoverablesType.1.0.0.json)
 * Link to &rarr; [Example Record ReservoirUnitTechnicalRecoverablesType.1.0.0.json](../../Examples/reference-data/ReservoirUnitTechnicalRecoverablesType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -123,6 +123,32 @@ The type of recoverables the Reservoir Unit entity is expected to contains
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# Reference Values for ReservoirUnitTechnicalRecoverablesType.1.0.0
+
+* Status: Published
+* Governance: OPEN
+* The table below shows all 11 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [ReservoirUnitTechnicalRecoverablesType](../../ReferenceValues/Manifests/reference-data/OPEN/ReservoirUnitTechnicalRecoverablesType.1.0.0.json).
+* Link to the reference value workbook for &rarr; [ReservoirUnitTechnicalRecoverablesType.1.0.0.xlsx](../../ReferenceValues/Published/ReservoirUnitTechnicalRecoverablesType.1.0.0.xlsx).
+
+|`id` with prefix `namespace:reference-data--ReservoirUnitTechnicalRecoverablesType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|Bitumen|Bitumen|Bitumen|-|-|OSDU|Workbook ReferenceValues/Published/ReservoirUnitTechnicalRecoverablesType.1.0.0.xlsx; commit SHA bc97388b.|2023-05-12T13:36:35+00:00|
+|BlackOil|BlackOil|Black Oil|-|-|OSDU|Workbook ReferenceValues/Published/ReservoirUnitTechnicalRecoverablesType.1.0.0.xlsx; commit SHA bc97388b.|2023-05-12T13:36:35+00:00|
+|DryGas|DryGas|Dry Gas|-|-|OSDU|Workbook ReferenceValues/Published/ReservoirUnitTechnicalRecoverablesType.1.0.0.xlsx; commit SHA bc97388b.|2023-05-12T13:36:35+00:00|
+|ExtraHeavyOil|ExtraHeavyOil|Extra Heavy Oil|-|-|OSDU|Workbook ReferenceValues/Published/ReservoirUnitTechnicalRecoverablesType.1.0.0.xlsx; commit SHA bc97388b.|2023-05-12T13:36:35+00:00|
+|HeavyOil|HeavyOil|Heavy Oil|-|-|OSDU|Workbook ReferenceValues/Published/ReservoirUnitTechnicalRecoverablesType.1.0.0.xlsx; commit SHA bc97388b.|2023-05-12T13:36:35+00:00|
+|Kerogen|Kerogen|Kerogen|-|-|OSDU|Workbook ReferenceValues/Published/ReservoirUnitTechnicalRecoverablesType.1.0.0.xlsx; commit SHA bc97388b.|2023-05-12T13:36:35+00:00|
+|Non|Non|Non|-|-|OSDU|Workbook ReferenceValues/Published/ReservoirUnitTechnicalRecoverablesType.1.0.0.xlsx; commit SHA bc97388b.|2023-05-12T13:36:35+00:00|
+|RetrogradeGas|RetrogradeGas|Retrograde Gas|-|-|OSDU|Workbook ReferenceValues/Published/ReservoirUnitTechnicalRecoverablesType.1.0.0.xlsx; commit SHA bc97388b.|2023-05-12T13:36:35+00:00|
+|ViscousBlackOil|ViscousBlackOil|Viscous Black Oil|-|-|OSDU|Workbook ReferenceValues/Published/ReservoirUnitTechnicalRecoverablesType.1.0.0.xlsx; commit SHA bc97388b.|2023-05-12T13:36:35+00:00|
+|VolatileOil|VolatileOil|Volatile Oil|-|-|OSDU|Workbook ReferenceValues/Published/ReservoirUnitTechnicalRecoverablesType.1.0.0.xlsx; commit SHA bc97388b.|2023-05-12T13:36:35+00:00|
+|WetGas|WetGas|Wet Gas|-|-|OSDU|Workbook ReferenceValues/Published/ReservoirUnitTechnicalRecoverablesType.1.0.0.xlsx; commit SHA bc97388b.|2023-05-12T13:36:35+00:00|
+
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

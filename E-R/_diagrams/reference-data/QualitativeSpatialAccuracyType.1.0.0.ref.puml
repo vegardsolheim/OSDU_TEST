@@ -144,6 +144,8 @@ IjkGridNumericalAquiferRepresentation  →  SpatialArea.QualitativeSpatialAccura
 IjkGridNumericalAquiferRepresentation  →  SpatialPoint.QualitativeSpatialAccuracyTypeID
 IjkGridRepresentation  →  SpatialArea.QualitativeSpatialAccuracyTypeID
 IjkGridRepresentation  →  SpatialPoint.QualitativeSpatialAccuracyTypeID
+InPlaceVolumes  →  SpatialArea.QualitativeSpatialAccuracyTypeID
+InPlaceVolumes  →  SpatialPoint.QualitativeSpatialAccuracyTypeID
 LocalBoundaryFeature  →  SpatialArea.QualitativeSpatialAccuracyTypeID
 LocalBoundaryFeature  →  SpatialPoint.QualitativeSpatialAccuracyTypeID
 LocalModelCompoundCrs  →  SpatialArea.QualitativeSpatialAccuracyTypeID
@@ -164,6 +166,8 @@ ProcessedInSAR  →  SpatialArea.QualitativeSpatialAccuracyTypeID
 ProcessedInSAR  →  SpatialPoint.QualitativeSpatialAccuracyTypeID
 ReservoirCompartmentInterpretation  →  SpatialArea.QualitativeSpatialAccuracyTypeID
 ReservoirCompartmentInterpretation  →  SpatialPoint.QualitativeSpatialAccuracyTypeID
+ReservoirModelScenario  →  SpatialArea.QualitativeSpatialAccuracyTypeID
+ReservoirModelScenario  →  SpatialPoint.QualitativeSpatialAccuracyTypeID
 RockFluidOrganizationInterpretation  →  SpatialArea.QualitativeSpatialAccuracyTypeID
 RockFluidOrganizationInterpretation  →  SpatialPoint.QualitativeSpatialAccuracyTypeID
 RockFluidUnitInterpretation  →  SpatialArea.QualitativeSpatialAccuracyTypeID

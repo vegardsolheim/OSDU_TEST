@@ -105,6 +105,8 @@ IjkGridNumericalAquiferRepresentation  →  TechnicalAssurances[].UnacceptableUs
 IjkGridRepresentation  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
 IjkGridRepresentation  →  TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID
 IjkGridRepresentation  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona
+InPlaceVolumes  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
+InPlaceVolumes  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona
 LocalBoundaryFeature  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
 LocalBoundaryFeature  →  TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID
 LocalBoundaryFeature  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona
@@ -135,6 +137,8 @@ ProcessedInSAR  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona
 ReservoirCompartmentInterpretation  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
 ReservoirCompartmentInterpretation  →  TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID
 ReservoirCompartmentInterpretation  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona
+ReservoirModelScenario  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
+ReservoirModelScenario  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona
 RockFluidOrganizationInterpretation  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
 RockFluidOrganizationInterpretation  →  TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID
 RockFluidOrganizationInterpretation  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona

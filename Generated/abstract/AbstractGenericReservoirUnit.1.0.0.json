@@ -4,8 +4,8 @@
   "$id": "https://schema.osdu.opengroup.org/json/abstract/AbstractGenericReservoirUnit.1.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "x-osdu-schema-source": "osdu:wks:AbstractGenericReservoirUnit:1.0.0",
-  "title": "Abtract Generic Reservoir Unit",
-  "description": "This abstract entity gathers all the properties unversally required to describe any kind of reservoir - at any level considered (Reservoir, Reservoir Segment,\u2026.)",
+  "title": "Abstract Generic Reservoir Unit",
+  "description": "This abstract entity gathers all the properties universally required to describe any kind of reservoir - at any level considered (Reservoir, Reservoir Segment,\u2026.)",
   "type": "object",
   "x-osdu-virtual-properties": {
     "data.VirtualProperties.DefaultName": {
@@ -60,8 +60,8 @@
           "StatusTypeID": {
             "type": "string",
             "title": "Status Type Identifier",
-            "description": "Status description",
-            "example": "Exemples : IsActive / Abandonned / First Production (ProductionStarted ?) / Discovery/ FirstInjection",
+            "description": "Status description, e.g., Discovery, FirstProduction, Active, FirstInjection, Abandonned.",
+            "example": "namespace:reference-data--ReservoirStatusType:FirstProduction:",
             "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-ReservoirStatusType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
             "x-osdu-relationship": [
               {
@@ -102,8 +102,8 @@
         "StatusTypeID": {
           "type": "string",
           "title": "Status Type Identifier",
-          "description": "Status description",
-          "example": "Exemples : IsActive / Abandonned / First Production (ProductionStarted ?) / Discovery/ FirstInjection",
+          "description": "Status description, e.g., Discovery, FirstProduction, Active, FirstInjection, Abandonned.",
+          "example": "namespace:reference-data--ReservoirStatusType:FirstProduction:",
           "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-ReservoirStatusType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
           "x-osdu-relationship": [
             {

@@ -24,9 +24,16 @@ skinparam class {
 }
 package "PersistedCollection Referenced-by View" <<rectangle>>
 {
-class "<size:16>PersistedCollection</size>" as PersistedCollection <<work-product-component>>
+class "<size:24>PersistedCollection</size>" as PersistedCollection <<work-product-component>>
 left to right direction
 class "PersistedCollection" <<work-product-component>>
+package "abstract Entities" as Abstract <<frame>>
+{
+abstract "AbstractGenericReservoirUnit" <<abstract>> {
+Reservoir  →  GenericReservoirUnit.SectorID
+ReservoirSegment  →  GenericReservoirUnit.SectorID
+}
+}
 package "master-data Entities" as MasterData <<frame>>
 {
 class "Risk" <<master-data>> {
@@ -45,8 +52,9 @@ class "UnsealedSurfaceFramework" <<work-product-component>> {
 MarkerSetCollectionID
 }
 }
-"MasterData" -->  "PersistedCollection" 
-"WorkProductComponent" -->  "PersistedCollection" 
+"Abstract" -->  "PersistedCollection"
+"MasterData" -->  "PersistedCollection"
+"WorkProductComponent" -->  "PersistedCollection"
 abstract "AbstractWPCGroupType" <<Abstraction>>
 "PersistedCollection" -right-|>  "AbstractWPCGroupType"
 }

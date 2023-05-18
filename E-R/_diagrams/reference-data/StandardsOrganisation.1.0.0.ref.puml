@@ -275,6 +275,10 @@ ReasonTripType  →  NameAlias[].DefinitionOrganisationID
 ReferenceValueUpgradeLookUp  →  NameAlias[].DefinitionOrganisationID
 RepresentationRole  →  NameAlias[].DefinitionOrganisationID
 RepresentationType  →  NameAlias[].DefinitionOrganisationID
+ReservoirSegmentType  →  NameAlias[].DefinitionOrganisationID
+ReservoirStatusType  →  NameAlias[].DefinitionOrganisationID
+ReservoirType  →  NameAlias[].DefinitionOrganisationID
+ReservoirUnitTechnicalRecoverablesType  →  NameAlias[].DefinitionOrganisationID
 ResourceCurationStatus  →  NameAlias[].DefinitionOrganisationID
 ResourceLifecycleStatus  →  NameAlias[].DefinitionOrganisationID
 ResourceSecurityClassification  →  NameAlias[].DefinitionOrganisationID

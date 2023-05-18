@@ -31,6 +31,7 @@ package "abstract Entities" as Abstract <<frame>>
 {
 abstract "AbstractContact" <<abstract>> {
 OperationsReport  →  JobContact[].RoleTypeID
+Reservoir  →  BusinessAssociate.RoleTypeID
 Risk  →  Mitigations[].Responsibles[].RoleTypeID
 Risk  →  Preventions[].Responsibles[].RoleTypeID
 Risk  →  RiskResponsibles[].RoleTypeID
@@ -62,6 +63,7 @@ GridConnectionSetRepresentation  →  TechnicalAssurances[].Reviewers[].RoleType
 HorizonInterpretation  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 IjkGridNumericalAquiferRepresentation  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 IjkGridRepresentation  →  TechnicalAssurances[].Reviewers[].RoleTypeID
+InPlaceVolumes  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 LocalBoundaryFeature  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 LocalModelCompoundCrs  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 LocalModelFeature  →  TechnicalAssurances[].Reviewers[].RoleTypeID
@@ -72,6 +74,7 @@ PersistedCollection  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 PlannedLithology  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 ProcessedInSAR  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 ReservoirCompartmentInterpretation  →  TechnicalAssurances[].Reviewers[].RoleTypeID
+ReservoirModelScenario  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 RockFluidOrganizationInterpretation  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 RockFluidUnitInterpretation  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 RockImage  →  TechnicalAssurances[].Reviewers[].RoleTypeID

@@ -7,14 +7,14 @@
 # ReservoirType [Status: Accepted]
 The type of hydrocarbon reservoir described (Could be conventional or oil sands deposit - Could also refers to the reason: administrative reasons or for geologic definitions.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--ReservoirType:1.0.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * Governance Authorities: osdu
 * Reference value type, governance model: OPEN
 * Reference value workbook [ReservoirType.1.0.0.xlsx](../../ReferenceValues/Published/ReservoirType.1.0.0.xlsx)
-* Link to &rarr; Proposal workbook [schema-ReservoirType.1.0.0.xlsx](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/tree/master/Proposals/reference-data/schema-ReservoirType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
+* Link to &rarr; Proposal workbook [schema-ReservoirType.1.0.0.xlsx](../../Proposals/reference-data/schema-ReservoirType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema ReservoirType.1.0.0.json](../../Authoring/reference-data/ReservoirType.1.0.0.json)
 * Link to &rarr; [Generated Schema ReservoirType.1.0.0.json](../../Generated/reference-data/ReservoirType.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource ReservoirType.1.0.0.json](../../SchemaRegistrationResources/shared-schemas/osdu/reference-data/ReservoirType.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource ReservoirType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/ReservoirType.1.0.0.json)
 * Link to &rarr; [Example Record ReservoirType.1.0.0.json](../../Examples/reference-data/ReservoirType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -123,6 +123,25 @@ The type of hydrocarbon reservoir described (Could be conventional or oil sands 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# Reference Values for ReservoirType.1.0.0
+
+* Status: Published
+* Governance: OPEN
+* The table below shows all 4 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [ReservoirType](../../ReferenceValues/Manifests/reference-data/OPEN/ReservoirType.1.0.0.json).
+* Link to the reference value workbook for &rarr; [ReservoirType.1.0.0.xlsx](../../ReferenceValues/Published/ReservoirType.1.0.0.xlsx).
+
+|`id` with prefix `namespace:reference-data--ReservoirType:`|Code|Name|Alias|Description|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|
+|Administrative|Administrative|Administrative|-|Reservoir defined per administrative contingencies|Workbook ReferenceValues/Published/ReservoirType.1.0.0.xlsx; commit SHA acc9f5ae.|2023-05-18T15:01:02+00:00|
+|Conventional|Conventional|Conventional|-|Conventional Reservoir|Workbook ReferenceValues/Published/ReservoirType.1.0.0.xlsx; commit SHA 4100d347.|2023-05-03T05:42:31+00:00|
+|Geologic|Geologic|Geologic|-|Reservoir defined per Geological Definition Objective|Workbook ReferenceValues/Published/ReservoirType.1.0.0.xlsx; commit SHA 4100d347.|2023-05-03T05:42:31+00:00|
+|OilSandsDeposit|OilSandsDeposit|Oil Sands Deposit|-|Reservoir characterized by Oil Sands Deposit|Workbook ReferenceValues/Published/ReservoirType.1.0.0.xlsx; commit SHA 4100d347.|2023-05-03T05:42:31+00:00|
+
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

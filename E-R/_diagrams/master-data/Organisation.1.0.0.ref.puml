@@ -31,6 +31,7 @@ package "abstract Entities" as Abstract <<frame>>
 {
 abstract "AbstractContact" <<abstract>> {
 OperationsReport  →  JobContact[].OrganisationID
+Reservoir  →  BusinessAssociate.OrganisationID
 Risk  →  Mitigations[].Responsibles[].OrganisationID
 Risk  →  Preventions[].Responsibles[].OrganisationID
 Risk  →  RiskResponsibles[].OrganisationID
@@ -322,6 +323,10 @@ ReasonTripType  →  NameAlias[].DefinitionOrganisationID
 ReferenceValueUpgradeLookUp  →  NameAlias[].DefinitionOrganisationID
 RepresentationRole  →  NameAlias[].DefinitionOrganisationID
 RepresentationType  →  NameAlias[].DefinitionOrganisationID
+ReservoirSegmentType  →  NameAlias[].DefinitionOrganisationID
+ReservoirStatusType  →  NameAlias[].DefinitionOrganisationID
+ReservoirType  →  NameAlias[].DefinitionOrganisationID
+ReservoirUnitTechnicalRecoverablesType  →  NameAlias[].DefinitionOrganisationID
 ResourceCurationStatus  →  NameAlias[].DefinitionOrganisationID
 ResourceLifecycleStatus  →  NameAlias[].DefinitionOrganisationID
 ResourceSecurityClassification  →  NameAlias[].DefinitionOrganisationID
@@ -487,6 +492,7 @@ IjkGridNumericalAquiferRepresentation  →  NameAliases[].DefinitionOrganisation
 IjkGridNumericalAquiferRepresentation  →  TechnicalAssurances[].Reviewers[].OrganisationID
 IjkGridRepresentation  →  NameAliases[].DefinitionOrganisationID
 IjkGridRepresentation  →  TechnicalAssurances[].Reviewers[].OrganisationID
+InPlaceVolumes  →  TechnicalAssurances[].Reviewers[].OrganisationID
 LocalBoundaryFeature  →  NameAliases[].DefinitionOrganisationID
 LocalBoundaryFeature  →  TechnicalAssurances[].Reviewers[].OrganisationID
 LocalModelCompoundCrs  →  NameAliases[].DefinitionOrganisationID
@@ -507,6 +513,7 @@ ProcessedInSAR  →  NameAliases[].DefinitionOrganisationID
 ProcessedInSAR  →  TechnicalAssurances[].Reviewers[].OrganisationID
 ReservoirCompartmentInterpretation  →  NameAliases[].DefinitionOrganisationID
 ReservoirCompartmentInterpretation  →  TechnicalAssurances[].Reviewers[].OrganisationID
+ReservoirModelScenario  →  TechnicalAssurances[].Reviewers[].OrganisationID
 RockFluidOrganizationInterpretation  →  NameAliases[].DefinitionOrganisationID
 RockFluidOrganizationInterpretation  →  TechnicalAssurances[].Reviewers[].OrganisationID
 RockFluidUnitInterpretation  →  NameAliases[].DefinitionOrganisationID

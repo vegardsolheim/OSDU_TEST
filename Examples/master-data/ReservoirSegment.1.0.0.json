@@ -190,14 +190,14 @@
       "IsSegmented": true,
       "Status": [
         {
-          "StatusTypeID": "Exemples : IsActive / Abandonned / First Production (ProductionStarted ?) / Discovery/ FirstInjection",
+          "StatusTypeID": "namespace:reference-data--ReservoirStatusType:FirstProduction:",
           "StatusDate": "2020-02-13",
           "EffectiveDateTime": "2020-02-13",
           "TerminationDateTime": "2020-02-13"
         }
       ],
       "CurrentStatus": {
-        "StatusTypeID": "Exemples : IsActive / Abandonned / First Production (ProductionStarted ?) / Discovery/ FirstInjection",
+        "StatusTypeID": "namespace:reference-data--ReservoirStatusType:FirstProduction:",
         "StatusDate": "2020-02-13",
         "EffectiveDateTime": "2020-02-13",
         "TerminationDateTime": "2020-02-13"

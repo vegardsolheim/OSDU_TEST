@@ -7,14 +7,14 @@
 # ReservoirStatusType [Status: Accepted]
 List of reservoir status values, describing past and current state of the reservoir entity (Active / Abandonned / First Production (ProductionStarted ?) / Discovery/ FirstInjection/use)
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--ReservoirStatusType:1.0.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * Governance Authorities: osdu
 * Reference value type, governance model: OPEN
 * Reference value workbook [ReservoirStatusType.1.0.0.xlsx](../../ReferenceValues/Published/ReservoirStatusType.1.0.0.xlsx)
-* Link to &rarr; Proposal workbook [schema-ReservoirStatusType.1.0.0.xlsx](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/tree/master/Proposals/reference-data/schema-ReservoirStatusType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
+* Link to &rarr; Proposal workbook [schema-ReservoirStatusType.1.0.0.xlsx](../../Proposals/reference-data/schema-ReservoirStatusType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema ReservoirStatusType.1.0.0.json](../../Authoring/reference-data/ReservoirStatusType.1.0.0.json)
 * Link to &rarr; [Generated Schema ReservoirStatusType.1.0.0.json](../../Generated/reference-data/ReservoirStatusType.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource ReservoirStatusType.1.0.0.json](../../SchemaRegistrationResources/shared-schemas/osdu/reference-data/ReservoirStatusType.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource ReservoirStatusType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/ReservoirStatusType.1.0.0.json)
 * Link to &rarr; [Example Record ReservoirStatusType.1.0.0.json](../../Examples/reference-data/ReservoirStatusType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -123,6 +123,26 @@ List of reservoir status values, describing past and current state of the reserv
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# Reference Values for ReservoirStatusType.1.0.0
+
+* Status: Published
+* Governance: OPEN
+* The table below shows all 5 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [ReservoirStatusType](../../ReferenceValues/Manifests/reference-data/OPEN/ReservoirStatusType.1.0.0.json).
+* Link to the reference value workbook for &rarr; [ReservoirStatusType.1.0.0.xlsx](../../ReferenceValues/Published/ReservoirStatusType.1.0.0.xlsx).
+
+|`id` with prefix `namespace:reference-data--ReservoirStatusType:`|Code|Name|Alias|Description|Source|CommitDate|NameAlias|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|Abandoned|Abandoned|Abandoned|-|The Reservoir has been abandoned|Workbook ReferenceValues/Published/ReservoirStatusType.1.0.0.xlsx; commit SHA d8e26b09.|2023-05-18T15:13:24+00:00|-|
+|Active|Active|Active|-|The Reservoir is Active|Workbook ReferenceValues/Published/ReservoirStatusType.1.0.0.xlsx; commit SHA 8e3a48bb.|2023-05-03T05:42:16+00:00|-|
+|Discovery|Discovery|Discovery|-|The Reservoir has been discovered|Workbook ReferenceValues/Published/ReservoirStatusType.1.0.0.xlsx; commit SHA 8e3a48bb.|2023-05-03T05:42:16+00:00|-|
+|FirstInjection|FirstInjection|FirstInjection|-|The First Injection has happened|Workbook ReferenceValues/Published/ReservoirStatusType.1.0.0.xlsx; commit SHA 8e3a48bb.|2023-05-03T05:42:16+00:00|-|
+|FirstProduction|FirstProduction|FirstProduction|-|The First Production has happened|Workbook ReferenceValues/Published/ReservoirStatusType.1.0.0.xlsx; commit SHA 8e3a48bb.|2023-05-03T05:42:16+00:00|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"ProductionStarted"<br>&nbsp;&nbsp;}<br>]|
+
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

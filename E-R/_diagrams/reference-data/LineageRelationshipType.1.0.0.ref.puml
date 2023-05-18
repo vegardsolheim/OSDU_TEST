@@ -52,6 +52,7 @@ GridConnectionSetRepresentation  →  LineageAssertions[].LineageRelationshipTyp
 HorizonInterpretation  →  LineageAssertions[].LineageRelationshipType
 IjkGridNumericalAquiferRepresentation  →  LineageAssertions[].LineageRelationshipType
 IjkGridRepresentation  →  LineageAssertions[].LineageRelationshipType
+InPlaceVolumes  →  LineageAssertions[].LineageRelationshipType
 LocalBoundaryFeature  →  LineageAssertions[].LineageRelationshipType
 LocalModelCompoundCrs  →  LineageAssertions[].LineageRelationshipType
 LocalModelFeature  →  LineageAssertions[].LineageRelationshipType
@@ -62,6 +63,7 @@ PersistedCollection  →  LineageAssertions[].LineageRelationshipType
 PlannedLithology  →  LineageAssertions[].LineageRelationshipType
 ProcessedInSAR  →  LineageAssertions[].LineageRelationshipType
 ReservoirCompartmentInterpretation  →  LineageAssertions[].LineageRelationshipType
+ReservoirModelScenario  →  LineageAssertions[].LineageRelationshipType
 RockFluidOrganizationInterpretation  →  LineageAssertions[].LineageRelationshipType
 RockFluidUnitInterpretation  →  LineageAssertions[].LineageRelationshipType
 RockImage  →  LineageAssertions[].LineageRelationshipType

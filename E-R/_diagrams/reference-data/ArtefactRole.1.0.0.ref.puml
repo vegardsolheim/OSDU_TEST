@@ -52,6 +52,7 @@ GridConnectionSetRepresentation  →  Artefacts[].RoleID
 HorizonInterpretation  →  Artefacts[].RoleID
 IjkGridNumericalAquiferRepresentation  →  Artefacts[].RoleID
 IjkGridRepresentation  →  Artefacts[].RoleID
+InPlaceVolumes  →  Artefacts[].RoleID
 LocalBoundaryFeature  →  Artefacts[].RoleID
 LocalModelCompoundCrs  →  Artefacts[].RoleID
 LocalModelFeature  →  Artefacts[].RoleID
@@ -62,6 +63,7 @@ PersistedCollection  →  Artefacts[].RoleID
 PlannedLithology  →  Artefacts[].RoleID
 ProcessedInSAR  →  Artefacts[].RoleID
 ReservoirCompartmentInterpretation  →  Artefacts[].RoleID
+ReservoirModelScenario  →  Artefacts[].RoleID
 RockFluidOrganizationInterpretation  →  Artefacts[].RoleID
 RockFluidUnitInterpretation  →  Artefacts[].RoleID
 RockImage  →  Artefacts[].RoleID

@@ -80,6 +80,8 @@ IjkGridNumericalAquiferRepresentation  →  TechnicalAssurances[].AcceptableUsag
 IjkGridNumericalAquiferRepresentation  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
 IjkGridRepresentation  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
 IjkGridRepresentation  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
+InPlaceVolumes  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
+InPlaceVolumes  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
 LocalBoundaryFeature  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
 LocalBoundaryFeature  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
 LocalModelCompoundCrs  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
@@ -100,6 +102,8 @@ ProcessedInSAR  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
 ProcessedInSAR  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
 ReservoirCompartmentInterpretation  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
 ReservoirCompartmentInterpretation  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
+ReservoirModelScenario  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
+ReservoirModelScenario  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
 RockFluidOrganizationInterpretation  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
 RockFluidOrganizationInterpretation  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
 RockFluidUnitInterpretation  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage

@@ -9,6 +9,7 @@ accuracies
 affine
 alkalinity
 amott
+analysed
 anhydrite
 anisotropy
 annulus
@@ -380,6 +381,7 @@ radarsat
 raster
 ravinement
 reamer
+recoverables
 regex
 reprojected
 resistivity

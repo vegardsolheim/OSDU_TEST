@@ -7,14 +7,14 @@
 # ReservoirSegmentType [Status: Accepted]
 List of brief reservoir segment description such as intent/purpose/use
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--ReservoirSegmentType:1.0.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * Governance Authorities: osdu
 * Reference value type, governance model: OPEN
 * Reference value workbook [ReservoirSegmentType.1.0.0.xlsx](../../ReferenceValues/Published/ReservoirSegmentType.1.0.0.xlsx)
-* Link to &rarr; Proposal workbook [schema-ReservoirSegmentType.1.0.0.xlsx](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/tree/master/Proposals/reference-data/schema-ReservoirSegmentType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
+* Link to &rarr; Proposal workbook [schema-ReservoirSegmentType.1.0.0.xlsx](../../Proposals/reference-data/schema-ReservoirSegmentType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema ReservoirSegmentType.1.0.0.json](../../Authoring/reference-data/ReservoirSegmentType.1.0.0.json)
 * Link to &rarr; [Generated Schema ReservoirSegmentType.1.0.0.json](../../Generated/reference-data/ReservoirSegmentType.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource ReservoirSegmentType.1.0.0.json](../../SchemaRegistrationResources/shared-schemas/osdu/reference-data/ReservoirSegmentType.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource ReservoirSegmentType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/ReservoirSegmentType.1.0.0.json)
 * Link to &rarr; [Example Record ReservoirSegmentType.1.0.0.json](../../Examples/reference-data/ReservoirSegmentType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -123,6 +123,24 @@ List of brief reservoir segment description such as intent/purpose/use
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# Reference Values for ReservoirSegmentType.1.0.0
+
+* Status: Published
+* Governance: OPEN
+* The table below shows all 3 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [ReservoirSegmentType](../../ReferenceValues/Manifests/reference-data/OPEN/ReservoirSegmentType.1.0.0.json).
+* Link to the reference value workbook for &rarr; [ReservoirSegmentType.1.0.0.xlsx](../../ReferenceValues/Published/ReservoirSegmentType.1.0.0.xlsx).
+
+|`id` with prefix `namespace:reference-data--ReservoirSegmentType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|Intent|Intent|Intent|-|Segmentation created for Intent|OSDU|Workbook ReferenceValues/Published/ReservoirSegmentType.1.0.0.xlsx; commit SHA 937b9929.|2023-05-03T05:42:04+00:00|
+|Purpose|Purpose|Purpose|-|Segmentation created for purpose|OSDU|Workbook ReferenceValues/Published/ReservoirSegmentType.1.0.0.xlsx; commit SHA 937b9929.|2023-05-03T05:42:04+00:00|
+|Use|Use|Use|-|Segmentation created for use|OSDU|Workbook ReferenceValues/Published/ReservoirSegmentType.1.0.0.xlsx; commit SHA 937b9929.|2023-05-03T05:42:04+00:00|
+
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
