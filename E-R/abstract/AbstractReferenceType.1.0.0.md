@@ -312,6 +312,7 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [SeismicGatherType.1.0.0](../reference-data/SeismicGatherType.1.0.0.md) | allOf | one |  |
 | Included by | [SeismicGeometryType.1.0.0](../reference-data/SeismicGeometryType.1.0.0.md) | allOf | one |  |
 | Included by | [SeismicGeometryType.1.0.1](../reference-data/SeismicGeometryType.1.0.1.md) | allOf | one |  |
+| Included by | [SeismicGeometryType.1.0.2](../reference-data/SeismicGeometryType.1.0.2.md) | allOf | one |  |
 | Included by | [SeismicHorizonType.1.0.0](../reference-data/SeismicHorizonType.1.0.0.md) | allOf | one |  |
 | Included by | [SeismicHorizonType.1.0.1](../reference-data/SeismicHorizonType.1.0.1.md) | allOf | one |  |
 | Included by | [SeismicMigrationType.1.0.0](../reference-data/SeismicMigrationType.1.0.0.md) | allOf | one |  |

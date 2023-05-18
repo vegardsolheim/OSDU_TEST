@@ -32,7 +32,8 @@ class OsduProposalTemplate(object):
     DERIVED_C_NO = 25  # this is column Z, where the formula should be in the cell instead of the value
     ADDITIONAL_EMPTY_ROWS = 100
 
-    def __init__(self, path: str):
+    def __init__(self, path: str, status='Pending'):
+        self.status = status
         self.start_row = 4
         self.min_col = 100
         self.max_col = 0
@@ -275,7 +276,7 @@ class OsduProposalTemplate(object):
         self.__set_property_validations(ws)
         self.__set_column_widths(ws)
         col = self.__look_up_record_column_no(Pgc.REC_STS)
-        ws.write(1, col, 'Pending', self.ty_hdr_fmt)
+        ws.write(1, col, self.status, self.ty_hdr_fmt)
 
     def __make_named_ranges(self):
         named_ranges = {
