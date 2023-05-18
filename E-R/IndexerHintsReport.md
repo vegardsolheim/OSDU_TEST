@@ -1563,6 +1563,7 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:reference-data--SeismicGatherType:1.0.0](reference-data/SeismicGatherType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--SeismicGeometryType:1.0.0](reference-data/SeismicGeometryType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--SeismicGeometryType:1.0.1](reference-data/SeismicGeometryType.1.0.1.md)|data.NameAlias[]|nested|-|
+|&rarr; [osdu:wks:reference-data--SeismicGeometryType:1.0.2](reference-data/SeismicGeometryType.1.0.2.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--SeismicHorizonType:1.0.0](reference-data/SeismicHorizonType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--SeismicHorizonType:1.0.1](reference-data/SeismicHorizonType.1.0.1.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--SeismicMigrationType:1.0.0](reference-data/SeismicMigrationType.1.0.0.md)|data.NameAlias[]|nested|-|
