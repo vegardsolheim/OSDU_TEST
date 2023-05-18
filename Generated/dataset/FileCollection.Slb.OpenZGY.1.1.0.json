@@ -100,11 +100,12 @@
           "$ref": "../abstract/AbstractFileCollection.1.0.0.json"
         },
         {
-          "$ref": "../abstract/AbstractCompressionInfo.1.0.0.json"
-        },
-        {
           "type": "object",
           "properties": {
+            "Compression": {
+              "$ref": "../abstract/AbstractCompressionInfo.1.1.0.json",
+              "description": "Optional compression information."
+            },
             "Precision": {
               "$ref": "../abstract/AbstractSeismicPrecision.1.0.0.json",
               "title": "Precision",

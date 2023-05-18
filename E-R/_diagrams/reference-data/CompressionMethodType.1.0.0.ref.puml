@@ -31,8 +31,8 @@ package "abstract Entities" as Abstract <<frame>>
 {
 abstract "AbstractCompressionInfo" <<abstract>> {
 File.CompressedVectorHeaders  →  CompressionMethodTypeID
-FileCollection.Bluware.OpenVDS  →  CompressionMethodTypeID
-FileCollection.Slb.OpenZGY  →  CompressionMethodTypeID
+FileCollection.Bluware.OpenVDS  →  Compression.CompressionMethodTypeID
+FileCollection.Slb.OpenZGY  →  Compression.CompressionMethodTypeID
 }
 }
 "Abstract" -->  "CompressionMethodType"

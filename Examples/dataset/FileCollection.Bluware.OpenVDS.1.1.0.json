@@ -77,14 +77,26 @@
       ],
       "Checksum": "d41d8cd98f00b204e9800998ecf8427e"
     },
-    "LossyCompressionIndicator": true,
-    "CompressionMethodTypeID": "namespace:reference-data--CompressionMethodType:Lossy.AdvancedVideoCoding:",
-    "CompressionLevel": 12345.6,
-    "ImportTimeStamp": "2020-12-16T11:52:24.477Z",
+    "Compression": {
+      "LossyCompressionIndicator": true,
+      "CompressionMethodTypeID": "namespace:reference-data--CompressionMethodType:Lossy.AdvancedVideoCoding:",
+      "CompressionLevel": 12345.6,
+      "CompressedByteCount": "13378823127",
+      "UncompressedByteCount": "15032385536"
+    },
     "Precision": {
       "WordFormat": "namespace:reference-data--WordFormatType:INT:",
       "WordWidth": 4
     },
+    "ImportTimeStamp": "2020-12-16T11:52:24.477Z",
+    "CreationTime": "2020-12-03T16:28:58.302114",
+    "ObjectStoreVersion": "1.0",
+    "CreatorApplication": "HueVDSUploader",
+    "CreatorApplicationVersion": "2.0.3",
+    "DataFormatVersion": "1.0",
+    "Prefix": "Example Prefix",
+    "ObjectID": "736E0CAF48FDD66",
+    "PersistentID": "ST0202R08_PZ_PSDM_FULL_OFFSET_DEPTH",
     "ExtensionProperties": {}
   }
 }

@@ -13,6 +13,7 @@
   "osdu:wks:AbstractColumnLayerGridPatch:1.0.0": "PUBLISHED",
   "osdu:wks:AbstractCommonResources:1.0.0": "PUBLISHED",
   "osdu:wks:AbstractCompressionInfo:1.0.0": "PUBLISHED",
+  "osdu:wks:AbstractCompressionInfo:1.1.0": "DEVELOPMENT",
   "osdu:wks:AbstractContact:1.0.0": "PUBLISHED",
   "osdu:wks:AbstractContact:1.1.0": "PUBLISHED",
   "osdu:wks:AbstractContent:1.0.0": "PUBLISHED",

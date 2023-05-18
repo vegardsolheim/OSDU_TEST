@@ -29,11 +29,17 @@
       "$ref": "../abstract/AbstractFileCollection.1.0.0.json"
     },
     {
-      "$ref": "../abstract/AbstractCompressionInfo.1.0.0.json"
-    },
-    {
       "type": "object",
       "properties": {
+        "Compression": {
+          "$ref": "../abstract/AbstractCompressionInfo.1.1.0.json",
+          "description": "Optional compression information."
+        },
+        "Precision": {
+          "$ref": "../abstract/AbstractSeismicPrecision.1.0.0.json",
+          "title": "Precision",
+          "description": "The numeric precision of the dataset."
+        },
         "ImportTimeStamp": {
           "type": "string",
           "title": "Import Time Stamp",
@@ -41,10 +47,42 @@
           "format": "date-time",
           "example": "2020-12-16T11:52:24.477Z"
         },
-        "Precision": {
-          "$ref": "../abstract/AbstractSeismicPrecision.1.0.0.json",
-          "title": "Precision",
-          "description": "The numeric precision of the dataset."
+        "CreationTime": {
+          "type": "string",
+          "format": "date-time",
+          "example": "2020-12-03T16:28:58.302114"
+        },
+        "ObjectStoreVersion": {
+          "type": "string",
+          "example": "1.0"
+        },
+        "CreatorApplication": {
+          "type": "string",
+          "description": "The name of the application, which created the dataset.",
+          "example": "HueVDSUploader"
+        },
+        "CreatorApplicationVersion": {
+          "type": "string",
+          "description": "The version of the application, which created the dataset.",
+          "example": "2.0.3"
+        },
+        "DataFormatVersion": {
+          "type": "string",
+          "description": "The format version used to create the dataset.",
+          "example": "1.0"
+        },
+        "Prefix": {
+          "type": "string"
+        },
+        "ObjectID": {
+          "type": "string",
+          "title": "Object ID",
+          "example": "736E0CAF48FDD66"
+        },
+        "PersistentID": {
+          "type": "string",
+          "title": "Persistent ID",
+          "example": "ST0202R08_PZ_PSDM_FULL_OFFSET_DEPTH"
         }
       }
     }

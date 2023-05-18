@@ -8,6 +8,8 @@
 A schema fragment containing information about the compression applied. This is typically included for types supporting compression in the dataset group-type.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractCompressionInfo:1.0.0`
 * Schema status: PUBLISHED
+* **Superseded by** &rarr; [`osdu:wks:AbstractCompressionInfo:1.1.0`](AbstractCompressionInfo.1.1.0.md)
+* **Migration Guide (M19)** [`osdu:wks:AbstractCompressionInfo:1.0.0` &rarr; `osdu:wks:AbstractCompressionInfo:1.1.0`](../../Guides/MigrationGuides/M19/AbstractCompressionInfo.1.0.0.md)
 * Link to &rarr; Proposal workbook [AbstractCompressionInfo.1.0.0.xlsx](../../Proposals/abstract/AbstractCompressionInfo.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractCompressionInfo.1.0.0.json](../../Authoring/abstract/AbstractCompressionInfo.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractCompressionInfo.1.0.0.json](../../Generated/abstract/AbstractCompressionInfo.1.0.0.json)
@@ -61,8 +63,6 @@ A schema fragment containing information about the compression applied. This is 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Included by | [File.CompressedVectorHeaders.1.0.0](../dataset/File.CompressedVectorHeaders.1.0.0.md) | allOf | one |  |
-| Included by | [FileCollection.Bluware.OpenVDS.1.1.0](../dataset/FileCollection.Bluware.OpenVDS.1.1.0.md) | allOf | one |  |
-| Included by | [FileCollection.Slb.OpenZGY.1.1.0](../dataset/FileCollection.Slb.OpenZGY.1.1.0.md) | allOf | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

@@ -483,7 +483,26 @@
         "targetGroup": "reference-data",
         "type": "relation"
       }
-    ]
+    ],
+    "superseded_by": "abstract--AbstractCompressionInfo.1.1.0",
+    "superseded_by_latest": "abstract--AbstractCompressionInfo.1.1.0"
+  },
+  "abstract--AbstractCompressionInfo.1.1.0": {
+    "dependencies": [],
+    "entity_name": "AbstractCompressionInfo",
+    "group": "abstract",
+    "inherited_from": [],
+    "kind": "osdu:wks:AbstractCompressionInfo:1.1.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "CompressionMethodTypeID",
+        "targetEntity": "CompressionMethodType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      }
+    ],
+    "superseded_by_latest": "abstract--AbstractCompressionInfo.1.1.0"
   },
   "abstract--AbstractContact.1.0.0": {
     "dependencies": [],
@@ -3528,7 +3547,7 @@
     "dependencies": [
       "AbstractDataset.1.0.0",
       "AbstractFileCollection.1.0.0",
-      "AbstractCompressionInfo.1.0.0",
+      "AbstractCompressionInfo.1.1.0",
       "AbstractSeismicPrecision.1.0.0"
     ],
     "entity_name": "FileCollection.Bluware.OpenVDS",
@@ -3561,8 +3580,8 @@
       },
       {
         "cardinality": "1",
-        "name": "allOf",
-        "targetEntity": "AbstractCompressionInfo.1.0.0",
+        "name": "Compression",
+        "targetEntity": "AbstractCompressionInfo.1.1.0",
         "targetGroup": "abstract",
         "type": "composition"
       },
@@ -4041,7 +4060,7 @@
     "dependencies": [
       "AbstractDataset.1.0.0",
       "AbstractFileCollection.1.0.0",
-      "AbstractCompressionInfo.1.0.0",
+      "AbstractCompressionInfo.1.1.0",
       "AbstractSeismicPrecision.1.0.0"
     ],
     "entity_name": "FileCollection.Slb.OpenZGY",
@@ -4074,8 +4093,8 @@
       },
       {
         "cardinality": "1",
-        "name": "allOf",
-        "targetEntity": "AbstractCompressionInfo.1.0.0",
+        "name": "Compression",
+        "targetEntity": "AbstractCompressionInfo.1.1.0",
         "targetGroup": "abstract",
         "type": "composition"
       },
