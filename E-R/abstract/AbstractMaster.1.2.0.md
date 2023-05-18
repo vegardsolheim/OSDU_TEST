@@ -162,6 +162,8 @@ Properties shared with all master-data schema instances.
 | Included by | [Wellbore.1.4.0](../master-data/Wellbore.1.4.0.md) | allOf | one |  |
 | Included by | [WellboreArchitecture.1.1.0](../master-data/WellboreArchitecture.1.1.0.md) | allOf | one |  |
 | Included by | [WellboreOpening.1.2.0](../master-data/WellboreOpening.1.2.0.md) | allOf | one |  |
+| Included by | [WellPlanningWell.1.1.0](../master-data/WellPlanningWell.1.1.0.md) | allOf | one |  |
+| Included by | [WellPlanningWellbore.1.1.0](../master-data/WellPlanningWellbore.1.1.0.md) | allOf | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

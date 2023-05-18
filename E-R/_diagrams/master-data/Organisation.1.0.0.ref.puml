@@ -146,6 +146,10 @@ WellActivityProgram  →  NameAliases[].DefinitionOrganisationID
 WellActivityProgram  →  TechnicalAssurances[].Reviewers[].OrganisationID
 WellBarrierElementTest  →  NameAliases[].DefinitionOrganisationID
 WellBarrierElementTest  →  TechnicalAssurances[].Reviewers[].OrganisationID
+WellPlanningWell  →  NameAliases[].DefinitionOrganisationID
+WellPlanningWell  →  TechnicalAssurances[].Reviewers[].OrganisationID
+WellPlanningWellbore  →  NameAliases[].DefinitionOrganisationID
+WellPlanningWellbore  →  TechnicalAssurances[].Reviewers[].OrganisationID
 Wellbore  →  NameAliases[].DefinitionOrganisationID
 Wellbore  →  TechnicalAssurances[].Reviewers[].OrganisationID
 WellboreArchitecture  →  NameAliases[].DefinitionOrganisationID

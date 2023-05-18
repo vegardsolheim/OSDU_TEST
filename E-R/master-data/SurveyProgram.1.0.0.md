@@ -227,6 +227,7 @@ Describes the non-contextual content of an OSDU Survey Program object.
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [WellPlanningWellbore.1.0.0](WellPlanningWellbore.1.0.0.md) | SurveyProgramIDs[] | many (as array) |  |
+| Referred to by | [WellPlanningWellbore.1.1.0](WellPlanningWellbore.1.1.0.md) | SurveyProgramIDs[] | many (as array) |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

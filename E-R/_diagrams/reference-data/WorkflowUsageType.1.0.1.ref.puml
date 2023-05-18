@@ -116,6 +116,10 @@ WellActivityProgram  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
 WellActivityProgram  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
 WellBarrierElementTest  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
 WellBarrierElementTest  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
+WellPlanningWell  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
+WellPlanningWell  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
+WellPlanningWellbore  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
+WellPlanningWellbore  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
 Wellbore  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
 Wellbore  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
 WellboreArchitecture  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage

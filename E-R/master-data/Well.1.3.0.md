@@ -286,6 +286,7 @@ The origin of a set of wellbores.
 | Referred to by | [Wellbore.1.3.0](Wellbore.1.3.0.md) | WellID | one |  |
 | Referred to by | [Wellbore.1.4.0](Wellbore.1.4.0.md) | WellID | one |  |
 | Side-Car extension | [WellPlanningWell.1.0.0](WellPlanningWell.1.0.0.md) | WellID | one |  |
+| Side-Car extension | [WellPlanningWell.1.1.0](WellPlanningWell.1.1.0.md) | WellID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

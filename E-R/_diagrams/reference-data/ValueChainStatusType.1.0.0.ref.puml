@@ -116,6 +116,10 @@ WellActivityProgram  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStat
 WellActivityProgram  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
 WellBarrierElementTest  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID
 WellBarrierElementTest  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
+WellPlanningWell  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID
+WellPlanningWell  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
+WellPlanningWellbore  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID
+WellPlanningWellbore  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
 Wellbore  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID
 Wellbore  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
 WellboreArchitecture  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID

@@ -12820,6 +12820,49 @@
         "type": "relation"
       }
     ],
+    "superseded_by": "master-data--WellPlanningWell.1.1.0",
+    "superseded_by_latest": "master-data--WellPlanningWell.1.1.0",
+    "x-osdu-side-car-type-to": [
+      {
+        "EntityType": "Well",
+        "GroupType": "master-data",
+        "SideCarToPropertyName": "WellID"
+      }
+    ]
+  },
+  "master-data--WellPlanningWell.1.1.0": {
+    "dependencies": [
+      "AbstractMaster.1.2.0"
+    ],
+    "entity_name": "WellPlanningWell",
+    "group": "master-data",
+    "inherited_from": [],
+    "kind": "osdu:wks:master-data--WellPlanningWell:1.1.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractMaster.1.2.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "WellID",
+        "targetEntity": "Well",
+        "targetGroup": "master-data",
+        "type": "relation",
+        "x-osdu-side-car-type-to": true
+      },
+      {
+        "cardinality": "1",
+        "name": "BlockID",
+        "targetEntity": "GeoPoliticalEntity",
+        "targetGroup": "master-data",
+        "type": "relation"
+      }
+    ],
+    "superseded_by_latest": "master-data--WellPlanningWell.1.1.0",
     "x-osdu-side-car-type-to": [
       {
         "EntityType": "Well",
@@ -12902,6 +12945,99 @@
         "type": "composition"
       }
     ],
+    "superseded_by": "master-data--WellPlanningWellbore.1.1.0",
+    "superseded_by_latest": "master-data--WellPlanningWellbore.1.1.0",
+    "x-osdu-side-car-type-to": [
+      {
+        "EntityType": "Wellbore",
+        "GroupType": "master-data",
+        "SideCarToPropertyName": "WellboreID"
+      }
+    ]
+  },
+  "master-data--WellPlanningWellbore.1.1.0": {
+    "dependencies": [
+      "AbstractMaster.1.2.0",
+      "AbstractFacilityVerticalMeasurement.1.0.0"
+    ],
+    "entity_name": "WellPlanningWellbore",
+    "group": "master-data",
+    "inherited_from": [],
+    "kind": "osdu:wks:master-data--WellPlanningWellbore:1.1.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractMaster.1.2.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "WellboreID",
+        "targetEntity": "Wellbore",
+        "targetGroup": "master-data",
+        "type": "relation",
+        "x-osdu-side-car-type-to": true
+      },
+      {
+        "cardinality": "1",
+        "name": "WellPlanningWellID",
+        "targetEntity": "WellPlanningWell",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "SurveyProgramIDs[]",
+        "targetEntity": "SurveyProgram",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "TargetID",
+        "targetEntity": "GeometricTargetSet",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "WellboreMarkerSetID",
+        "targetEntity": "WellboreMarkerSet",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "PlannedLithologyID",
+        "targetEntity": "PlannedLithology",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "HoleSectionID",
+        "targetEntity": "HoleSection",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "PPFGDatasetID",
+        "targetEntity": "PPFGDataset",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "VerticalMeasurement",
+        "targetEntity": "AbstractFacilityVerticalMeasurement.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ],
+    "superseded_by_latest": "master-data--WellPlanningWellbore.1.1.0",
     "x-osdu-side-car-type-to": [
       {
         "EntityType": "Wellbore",

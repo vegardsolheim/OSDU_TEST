@@ -3,7 +3,7 @@
 List of [upgrade target `kind`s and their sources](SchemaUpgradeConfiguration.json).
 The table below is also organized by Target `kind`.The source `kind` is identified inside the configuration, followed by the JOLT upgrade configurations.
 
-There are 205 configurations defined.
+There are 207 configurations defined.
 
 | Target `kind` | Configuration State |
 |---|---|
@@ -77,6 +77,8 @@ There are 205 configurations defined.
 |[osdu:wks:master-data--WellActivity:1.2.0](master-data/WellActivity.1.2.0.json)|_Default_|
 |[osdu:wks:master-data--WellActivityProgram:1.1.0](master-data/WellActivityProgram.1.1.0.json)|_Default_|
 |[osdu:wks:master-data--WellBarrierElementTest:1.1.0](master-data/WellBarrierElementTest.1.1.0.json)|_Default_|
+|[osdu:wks:master-data--WellPlanningWell:1.1.0](master-data/WellPlanningWell.1.1.0.json)|_Default_|
+|[osdu:wks:master-data--WellPlanningWellbore:1.1.0](master-data/WellPlanningWellbore.1.1.0.json)|_Default_|
 |[osdu:wks:master-data--Wellbore:1.1.0](master-data/Wellbore.1.1.0.json)|_Default_|
 |[osdu:wks:master-data--Wellbore:1.1.1](master-data/Wellbore.1.1.1.json)|_Default_|
 |[osdu:wks:master-data--Wellbore:1.2.0](master-data/Wellbore.1.2.0.json)|_Default_|

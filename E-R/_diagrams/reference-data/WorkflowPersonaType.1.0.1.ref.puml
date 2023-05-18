@@ -165,6 +165,12 @@ WellActivityProgram  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPers
 WellBarrierElementTest  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
 WellBarrierElementTest  →  TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID
 WellBarrierElementTest  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona
+WellPlanningWell  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
+WellPlanningWell  →  TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID
+WellPlanningWell  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona
+WellPlanningWellbore  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
+WellPlanningWellbore  →  TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID
+WellPlanningWellbore  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona
 Wellbore  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
 Wellbore  →  TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID
 Wellbore  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona

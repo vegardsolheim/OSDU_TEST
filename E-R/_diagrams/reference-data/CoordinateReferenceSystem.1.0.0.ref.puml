@@ -148,6 +148,10 @@ WellActivityProgram  →  SpatialLocation.AsIngestedCoordinates.CoordinateRefere
 WellActivityProgram  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 WellBarrierElementTest  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
 WellBarrierElementTest  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+WellPlanningWell  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
+WellPlanningWell  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+WellPlanningWellbore  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
+WellPlanningWellbore  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 Wellbore  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
 Wellbore  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 WellboreArchitecture  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID

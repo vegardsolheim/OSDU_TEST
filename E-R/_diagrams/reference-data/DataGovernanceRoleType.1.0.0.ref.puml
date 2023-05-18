@@ -79,6 +79,8 @@ Well  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 WellActivity  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 WellActivityProgram  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 WellBarrierElementTest  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
+WellPlanningWell  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
+WellPlanningWellbore  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 Wellbore  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 WellboreArchitecture  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 WellboreOpening  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID

@@ -249,6 +249,12 @@
   "osdu:wks:master-data--WellBarrierElementTest:1.1.0": [
     "osdu:wks:master-data--WellBarrierElementTest:1.0.0"
   ],
+  "osdu:wks:master-data--WellPlanningWell:1.1.0": [
+    "osdu:wks:master-data--WellPlanningWell:1.0.0"
+  ],
+  "osdu:wks:master-data--WellPlanningWellbore:1.1.0": [
+    "osdu:wks:master-data--WellPlanningWellbore:1.0.0"
+  ],
   "osdu:wks:master-data--Wellbore:1.1.0": [
     "osdu:wks:master-data--Wellbore:1.0.0"
   ],

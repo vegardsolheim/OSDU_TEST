@@ -111,6 +111,8 @@ Well  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 WellActivity  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 WellActivityProgram  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 WellBarrierElementTest  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
+WellPlanningWell  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
+WellPlanningWellbore  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 Wellbore  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 WellboreArchitecture  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 WellboreOpening  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID

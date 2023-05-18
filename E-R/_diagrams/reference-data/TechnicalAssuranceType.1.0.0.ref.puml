@@ -130,6 +130,10 @@ WellActivityProgram  →  TechnicalAssuranceTypeID
 WellActivityProgram  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 WellBarrierElementTest  →  TechnicalAssuranceTypeID
 WellBarrierElementTest  →  TechnicalAssurances[].TechnicalAssuranceTypeID
+WellPlanningWell  →  TechnicalAssuranceTypeID
+WellPlanningWell  →  TechnicalAssurances[].TechnicalAssuranceTypeID
+WellPlanningWellbore  →  TechnicalAssuranceTypeID
+WellPlanningWellbore  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 Wellbore  →  TechnicalAssuranceTypeID
 Wellbore  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 WellboreArchitecture  →  TechnicalAssuranceTypeID

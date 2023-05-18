@@ -2518,8 +2518,8 @@
         "Name": "WellPlanningWell",
         "Description": "Information about a single well. A well is a unique surface location from which wellbores are drilled into the Earth for the purpose of either (1) finding or producing underground resources; or (2) providing services related to the production of underground resources.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/WellPlanningWell.1.0.0.json",
-        "SchemaKind": "osdu:wks:master-data--WellPlanningWell:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/WellPlanningWell.1.1.0.json",
+        "SchemaKind": "osdu:wks:master-data--WellPlanningWell:1.1.0",
         "GroupType": "master-data",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -2550,8 +2550,8 @@
         "Name": "WellPlanningWellbore",
         "Description": "A hole in the ground extending from a point at the earth's surface to the maximum point of penetration.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/WellPlanningWellbore.1.0.0.json",
-        "SchemaKind": "osdu:wks:master-data--WellPlanningWellbore:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/WellPlanningWellbore.1.1.0.json",
+        "SchemaKind": "osdu:wks:master-data--WellPlanningWellbore:1.1.0",
         "GroupType": "master-data",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
