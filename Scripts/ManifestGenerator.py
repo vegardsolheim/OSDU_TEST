@@ -24,7 +24,8 @@ from Scripts.Progress import Progress
 from Scripts.UoMConfigurations import UoMConfigurations
 from Scripts.ItemsRequiringUpdates import ItemsRequiringUpdates
 from Scripts.SchemaUpgradeConfiguration import CreateReferenceValueUpgradeResources
-from Scripts.ChangeReport import MigrationGuide, ReferenceValueChanges
+from Scripts.ChangeReport import MigrationGuide
+from Scripts.SemanticVersionComparison import SemanticVersionComparison
 
 
 class RvConstants(object):
@@ -1251,8 +1252,7 @@ class ReferenceCatalogs(object):
         for one in reversed(all_files):
             bn = os.path.basename(os.path.splitext(one)[0])
             t = self.__extract_name(bn)
-            if t not in file_dict:
-                file_dict[t] = one
+            self.__add_highest_version(file_dict, t, one)
         if root == os.path.join(Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES):
             ReferenceCatalogs.FILES = file_dict
         else:
@@ -1263,6 +1263,15 @@ class ReferenceCatalogs(object):
     def __extract_name(name_version: str) -> str:
         result = [part for part in name_version.split('.') if not part.isnumeric()]
         return '.'.join(result)
+
+    @staticmethod
+    def __add_highest_version(file_dict: dict, reference_value_name: str, path: str):
+        if reference_value_name not in file_dict:
+            file_dict[reference_value_name] = path
+        else:
+            other_path = file_dict[reference_value_name]
+            if SemanticVersionComparison.compare(other_path, path) < 0:
+                file_dict[reference_value_name] = path
 
     def scan_and_compare(self):
         count = 'Count'

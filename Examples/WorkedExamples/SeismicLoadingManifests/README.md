@@ -466,7 +466,7 @@ The activity instances can refer to an ActivityTemplate, which defines the expec
             "kind": "Unit",
             "name": "m",
             "persistableReference": "{\"scaleOffset\":{\"scale\":1.0,\"offset\":0.0},\"symbol\":\"m\",\"baseMeasurement\":{\"ancestry\":\"L\",\"type\":\"UM\"},\"type\":\"USO\"}",
-            "coordinateReferenceSystemID": "partition-id:reference-data--UnitOfMeasure:m:",
+            "unitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
             "propertyNames": [
               "StartDepth",
               "EndDepth",
@@ -477,7 +477,7 @@ The activity instances can refer to an ActivityTemplate, which defines the expec
             "kind": "Unit",
             "name": "ms",
             "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":0.001,\"c\":1.0,\"d\":0.0},\"symbol\":\"ms\",\"baseMeasurement\":{\"ancestry\":\"T\",\"type\":\"UM\"},\"type\":\"UAD\"}",
-            "coordinateReferenceSystemID": "partition-id:reference-data--UnitOfMeasure:ms:",
+            "unitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:ms:",
             "propertyNames": [
               "StartTime",
               "EndTime"
@@ -487,7 +487,7 @@ The activity instances can refer to an ActivityTemplate, which defines the expec
             "kind": "Unit",
             "name": "m/s",
             "persistableReference": "{\"scaleOffset\":{\"scale\":1.0,\"offset\":0.0},\"symbol\":\"m/s\",\"baseMeasurement\":{\"ancestry\":\"L/T\",\"type\":\"UM\"},\"type\":\"USO\"}",
-            "coordinateReferenceSystemID": "partition-id:reference-data--UnitOfMeasure:m%2Fs:",
+            "unitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m%2Fs:",
             "propertyNames": [
               "ReplacementVelocity"
             ]
@@ -623,7 +623,7 @@ Outcome (WorkProduct instance is omitted):
       "kind": "Unit",
       "name": "m",
       "persistableReference": "{\"scaleOffset\":{\"scale\":1.0,\"offset\":0.0},\"symbol\":\"m\",\"baseMeasurement\":{\"ancestry\":\"L\",\"type\":\"UM\"},\"type\":\"USO\"}",
-      "coordinateReferenceSystemID": "partition-id:reference-data--UnitOfMeasure:m:",
+      "unitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
       "propertyNames": [
         "StartDepth",
         "EndDepth",
@@ -634,7 +634,7 @@ Outcome (WorkProduct instance is omitted):
       "kind": "Unit",
       "name": "ms",
       "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":0.001,\"c\":1.0,\"d\":0.0},\"symbol\":\"ms\",\"baseMeasurement\":{\"ancestry\":\"T\",\"type\":\"UM\"},\"type\":\"UAD\"}",
-      "coordinateReferenceSystemID": "partition-id:reference-data--UnitOfMeasure:ms:",
+      "unitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:ms:",
       "propertyNames": [
         "StartTime",
         "EndTime"
@@ -644,7 +644,7 @@ Outcome (WorkProduct instance is omitted):
       "kind": "Unit",
       "name": "m/s",
       "persistableReference": "{\"scaleOffset\":{\"scale\":1.0,\"offset\":0.0},\"symbol\":\"m/s\",\"baseMeasurement\":{\"ancestry\":\"L/T\",\"type\":\"UM\"},\"type\":\"USO\"}",
-      "coordinateReferenceSystemID": "partition-id:reference-data--UnitOfMeasure:m%2Fs:",
+      "unitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m%2Fs:",
       "propertyNames": [
         "ReplacementVelocity"
       ]

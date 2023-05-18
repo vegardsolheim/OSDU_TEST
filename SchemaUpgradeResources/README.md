@@ -3,7 +3,7 @@
 List of [upgrade target `kind`s and their sources](SchemaUpgradeConfiguration.json).
 The table below is also organized by Target `kind`.The source `kind` is identified inside the configuration, followed by the JOLT upgrade configurations.
 
-There are 153 configurations defined.
+There are 159 configurations defined.
 
 | Target `kind` | Configuration State |
 |---|---|
@@ -18,6 +18,7 @@ There are 153 configurations defined.
 |[osdu:wks:master-data--HoleSection:1.2.0](master-data/HoleSection.1.2.0.json)|_Default_|
 |[osdu:wks:master-data--OperationsReport:1.1.0](master-data/OperationsReport.1.1.0.json)|_Default_|
 |[osdu:wks:master-data--OperationsReport:1.2.0](master-data/OperationsReport.1.2.0.json)|_Default_|
+|[osdu:wks:master-data--OperationsReport:1.3.0](master-data/OperationsReport.1.3.0.json)|_Default_|
 |[osdu:wks:master-data--Organisation:1.1.0](master-data/Organisation.1.1.0.json)|_Default_|
 |[osdu:wks:master-data--PlannedCementJob:1.1.0](master-data/PlannedCementJob.1.1.0.json)|_Default_|
 |[osdu:wks:master-data--Rig:1.1.0](master-data/Rig.1.1.0.json)|_Default_|
@@ -60,15 +61,18 @@ There are 153 configurations defined.
 |[osdu:wks:reference-data--RiskDiscipline:1.0.1](reference-data/RiskDiscipline.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--RiskHierarchyLevel:1.0.1](reference-data/RiskHierarchyLevel.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--RiskSubCategory:1.0.1](reference-data/RiskSubCategory.1.0.1.json)|_Default_|
+|[osdu:wks:reference-data--SaturationMethodType:1.0.1](reference-data/SaturationMethodType.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--SeismicEnergySourceType:1.0.1](reference-data/SeismicEnergySourceType.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--SeismicFaultType:1.0.1](reference-data/SeismicFaultType.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--SeismicGeometryType:1.0.1](reference-data/SeismicGeometryType.1.0.1.json)|_Default_|
+|[osdu:wks:reference-data--SeismicGeometryType:1.0.2](reference-data/SeismicGeometryType.1.0.2.json)|_Default_|
 |[osdu:wks:reference-data--SeismicHorizonType:1.0.1](reference-data/SeismicHorizonType.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--SeismicMigrationType:1.0.1](reference-data/SeismicMigrationType.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--SeismicPickingType:1.0.1](reference-data/SeismicPickingType.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--SeismicProcessingStageType:1.0.1](reference-data/SeismicProcessingStageType.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--SeismicWaveType:1.0.1](reference-data/SeismicWaveType.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--SidewallCoreType:1.0.1](reference-data/SidewallCoreType.1.0.1.json)|_Default_|
+|[osdu:wks:reference-data--ValueChainStatusType:1.0.1](reference-data/ValueChainStatusType.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--VelocityAnalysisMethod:1.0.1](reference-data/VelocityAnalysisMethod.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--VelocityDirectionType:1.0.1](reference-data/VelocityDirectionType.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--VerticalMeasurementPath:1.0.1](reference-data/VerticalMeasurementPath.1.0.1.json)|_Default_|
@@ -92,6 +96,7 @@ There are 153 configurations defined.
 |[osdu:wks:work-product-component--FaultSystem:1.3.0](work-product-component/FaultSystem.1.3.0.json)|_Default_|
 |[osdu:wks:work-product-component--FluidBoundaryInterpretation:1.1.0](work-product-component/FluidBoundaryInterpretation.1.1.0.json)|_Default_|
 |[osdu:wks:work-product-component--FormationIntegrityTest:1.1.0](work-product-component/FormationIntegrityTest.1.1.0.json)|_Default_|
+|[osdu:wks:work-product-component--FormationIntegrityTest:1.2.0](work-product-component/FormationIntegrityTest.1.2.0.json)|_Default_|
 |[osdu:wks:work-product-component--GenericImage:1.1.0](work-product-component/GenericImage.1.1.0.json)|_Default_|
 |[osdu:wks:work-product-component--GenericProperty:1.1.0](work-product-component/GenericProperty.1.1.0.json)|_Default_|
 |[osdu:wks:work-product-component--GenericRepresentation:1.1.0](work-product-component/GenericRepresentation.1.1.0.json)|_Default_|
@@ -140,6 +145,7 @@ There are 153 configurations defined.
 |[osdu:wks:work-product-component--SubRepresentation:1.1.0](work-product-component/SubRepresentation.1.1.0.json)|_Default_|
 |[osdu:wks:work-product-component--TimeSeries:1.1.0](work-product-component/TimeSeries.1.1.0.json)|_Default_|
 |[osdu:wks:work-product-component--TubularAssembly:1.1.0](work-product-component/TubularAssembly.1.1.0.json)|_Default_|
+|[osdu:wks:work-product-component--TubularAssembly:1.2.0](work-product-component/TubularAssembly.1.2.0.json)|_Default_|
 |[osdu:wks:work-product-component--TubularComponent:1.1.0](work-product-component/TubularComponent.1.1.0.json)|_Default_|
 |[osdu:wks:work-product-component--TubularComponent:1.2.0](work-product-component/TubularComponent.1.2.0.json)|_Default_|
 |[osdu:wks:work-product-component--TubularUmbilical:1.1.0](work-product-component/TubularUmbilical.1.1.0.json)|_Default_|

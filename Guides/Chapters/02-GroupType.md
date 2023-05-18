@@ -165,7 +165,7 @@ two or more separate files. These are some characteristics of work product compo
   Then no dataset records would be associated with the work product-component. Examples for such cases are
   work-product-components with content managed in a time-series database acting as DDMS.
 
-### 2.4.1 Content
+### 2.4.1 Content References
 
 Work product components are meta-data about _content_. There are multiple ways to relate content. All options are
 provided via properties in the [AbstractWPCGroupType](../../E-R/abstract/AbstractWPCGroupType.1.1.0.md) schema fragment,
@@ -174,7 +174,7 @@ marked relationships (1), (2), (3).
 
 ![Dataset and DDMS content relationships](Illustrations/02/WPC-Content.drawio.png)
 
-- Work product components can have 'files' (1)
+- **Work product components can have 'files' (1)**
 
   `data.Datasets[]` Files, documents, content in general may be associated via dataset group-type relationships. Schemas
   in the dataset group-type provide links to cloud service provider specific locations, accessible via the platform
@@ -198,7 +198,34 @@ marked relationships (1), (2), (3).
 
 </details>
 
-- Work product components can have artefacts (2)
+* _Dataset/File Formats_
+
+  When work-product-components have 'files' (1) as their content, this raises the question of what the structure and
+  format of those files should be. In most cases, any structure and format of file is theoretically supported. However,
+  the OSDU Forum encourages the use of industry standard storage formats to foster platform interoperability, and a part
+  of the
+  formal ["Definition of Done"](https://gitlab.opengroup.org/osdu/json-schemas/-/wikis/Definition%20of%20Done%20criteria)
+  for the Data Definitions & Modeling subcommittee includes defined file templates with each attribute defined. Each
+  dataset type may have one or more pre-existing industry standard formats (e.g. LAS, DLIS, P7, WITSML, SEG-Y), and each
+  may have its pros and cons.
+
+  In case no suitable industry standard is available, or in case a more basic format is preferred, there are other
+  approaches that can reduce the variation of the structure and format of data content:
+
+    1. [OSDU-Forum recommended CSV Templates](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/wikis/Principles-for-Creating-OSDU-CSV-Templates#approved-templates):
+       For certain data types, including WellboreMarkerSet, WellboreTrajectory, PPFG, TubularAssembly, TubularComponent,
+       and TubularUmbilical, the OSDU Forum has defined CSV column names and descriptions. In addition, some
+       work-product-components have a searchable property that exposes which column names are populated within the CSV.
+       When present, this property uses a respective reference value list which should match the CSV column names.
+       For example, [MarkerPropertyType](../../E-R/reference-data/MarkerPropertyType.1.0.0.md) for the CSV columns
+       in [WellboreMarkerSet](../../E-R/work-product-component/WellboreMarkerSet.1.3.0.md)
+       in [TrajectoryStationPropertyType](../../E-R/reference-data/TrajectoryStationPropertyType.1.0.0.md)
+       for [WellboreTrajectory](../../E-R/work-product-component/WellboreTrajectory.1.2.0.md). The
+       work-product-component records hold then a searchable inventory of the available CSV columns.
+    2. Forum-and-system-registered JSON schemas as "content" Group Type: See section [2.6.4 Content](#264-content)
+       for more on this.
+
+- **Work product components can have artefacts (2)**
 
   `data.Artefacts[]` These are files that may be created as part of the ingestion process to expand on the original in some helpful way.
   Examples are renderings from optical character recognition or thumbnail images. Because artifacts are not new business
@@ -229,7 +256,7 @@ marked relationships (1), (2), (3).
 </details>
 
 
-- `data.DDMSDataSets[]` Work product components can have DDMS managed content (3)
+- `data.DDMSDataSets[]` **Work product components can have DDMS managed content (3)**
 
   The content is present in a Domain Data Management Service (DDMS). The values are formed as standard URIs, see
   [RFC 3986, page 16](https://www.rfc-editor.org/rfc/rfc3986#page-16). The URIs assist DDMSs in finding the appropriate
@@ -257,7 +284,7 @@ marked relationships (1), (2), (3).
 
 </details>
 
-- Combinations of content (1) and/or (2) and/or (3)
+- **Combinations of content (1) and/or (2) and/or (3)**
 
   The properties `data.Datasets[]`, `data.Artefacts[]` and `data.DDMSDatasets[]` are all optional, i.e. the arrays can
   be empty or absent altogether. One frequent case is where content only exists in `data.DDMSDatasets[]` as optimized
@@ -291,11 +318,11 @@ marked relationships (1), (2), (3).
 
 </details>
 
-- No content
+- **No content**
 
-  Since all properties `data.Datasets[]`, `data.Artefacts[]` and `data.Artefacts[]` are optional, there is a forth case,
+  Since all properties `data.Datasets[]`, `data.Artefacts[]` and `data.DDMSDatasets[]` are optional, there is a forth case,
   no content at all. Some work-product-components are rich enough to keep all content in the work-product-component
-  Storage record and may be complete with empty `data.Datasets[]`, `data.Artefacts[]` and `data.Artefacts[]`. Typical
+  Storage record and may be complete with empty `data.Datasets[]`, `data.Artefacts[]` and `data.DDMSDatasets[]`. Typical
   examples for such types are
   [StratigraphicColumn](../../E-R/work-product-component/StratigraphicColumn.1.1.0.md),
   [StratigraphicColumnRankInterpretation](../../E-R/work-product-component/StratigraphicColumnRankInterpretation.1.2.0.md)

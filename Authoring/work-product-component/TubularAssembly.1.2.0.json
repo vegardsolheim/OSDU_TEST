@@ -1,0 +1,210 @@
+{
+  "x-osdu-review-status": "Accepted",
+  "x-osdu-supported-file-formats": [
+    "WITSML"
+  ],
+  "$id": "https://schema.osdu.opengroup.org/json/work-product-component/TubularAssembly.1.2.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "TubularAssembly",
+  "description": "Well Tubular data contains information on the tubular assemblies and their components for the well, wellbore, or wellbore completion (as appropriate). The tubulars can be tubing, casing or liners or other related equipment which is installed into the well. Tubulars can also be equipment which is lowered into the well in the context of drilling, which is then pulled back out.",
+  "type": "object",
+  "x-osdu-virtual-properties": {
+    "data.VirtualProperties.DefaultLocation": {
+      "type": "object",
+      "priority": [
+        {
+          "path": "data.SpatialArea"
+        },
+        {
+          "path": "data.SpatialPoint"
+        }
+      ]
+    },
+    "data.VirtualProperties.DefaultName": {
+      "type": "string",
+      "priority": [
+        {
+          "path": "data.Name"
+        }
+      ]
+    }
+  },
+  "allOf": [
+    {
+      "$ref": "../abstract/AbstractWPCGroupType.1.1.0.json"
+    },
+    {
+      "$ref": "../abstract/AbstractWorkProductComponent.1.1.0.json"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "ParentWellboreID": {
+          "type": "string",
+          "description": "Identifier of the wellbore the Component is standing in.",
+          "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Wellbore:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "ParentAssemblyID": {
+          "type": "string",
+          "description": "Optional - Identifier of the parent assembly (in case of side-track, multi-nesting,\u2026) - The Concentric Tubular model is used to identify the Assembly that an Assembly sits inside e.g. Surface Casing set inside Conductor, Tubing set inside Production Casing, a Bumper Spring set inside a Production Tubing Profile Nipple, Liner set inside Casing, etc. This is needed to enable a Digital Well Sketch application to understand relationships between Assemblies and their parent Wellbores.",
+          "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-TubularAssembly:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "TubularAssemblyStatus": {
+          "type": "object",
+          "title": "TubularAssemblyStatus",
+          "description": "Reflects the current status of the Assembly - as 'installed', 'pulled', 'planned',... - Applicable to tubing/completions as opposed to drillstrings. Historical states are recorded in TubularAssemblyStates.",
+          "properties": {
+            "StatusTypeID": {
+              "type": "string",
+              "description": "SRN of a reference value status type",
+              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-TubularAssemblyStatusType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+            },
+            "Description": {
+              "type": "string",
+              "description": "Used to describe the reason of Activity - such as cut/pull, pulling,"
+            },
+            "Date": {
+              "type": "string",
+              "description": "Date the status has been established",
+              "format": "date-time",
+              "x-osdu-frame-of-reference": "DateTime"
+            }
+          }
+        },
+        "TubularAssemblyStates": {
+          "type": "array",
+          "title": "Tubular Assembly States",
+          "description": "The full record of historical and current states of the Assembly. The current active state is recorded in TubularAssemblyStatus.",
+          "items": {
+            "type": "object",
+            "title": "TubularAssemblyStatus",
+            "description": "Record that reflects the status of the Assembly - as 'installed', 'pulled', 'planned',... - Applicable to tubing/completions as opposed to drillstrings",
+            "properties": {
+              "StatusTypeID": {
+                "type": "string",
+                "description": "SRN of a reference value status type",
+                "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-TubularAssemblyStatusType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+              },
+              "Description": {
+                "type": "string",
+                "description": "Used to describe the reason of Activity - such as cut/pull, pulling,"
+              },
+              "Date": {
+                "type": "string",
+                "description": "Date the status has been established",
+                "format": "date-time",
+                "x-osdu-frame-of-reference": "DateTime"
+              }
+            }
+          }
+        },
+        "VerticalMeasurement": {
+          "$ref": "../abstract/AbstractFacilityVerticalMeasurement.1.0.0.json",
+          "description": "Either a self-contained vertical reference for the depths in this TubularAssembly or a reference (VerticalReferenceID) to an element in data.VerticalMeasurements[] in the entity defined by VerticalReferenceEntityID."
+        },
+        "SuspensionPointMD": {
+          "type": "number",
+          "description": "In case of multi-nesting of assemblies, the 'point' is the Measured Depth of the top of the assembly though with PBRs the Suspension Point may not be the top.",
+          "x-osdu-frame-of-reference": "UOM:length"
+        },
+        "TubularAssemblyNumber": {
+          "type": "integer",
+          "description": "Sequence of the TubularAssembly (Typically BHA sequence)"
+        },
+        "TubularAssemblyTypeID": {
+          "type": "string",
+          "description": "Type of tubular assembly.",
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-TubularAssemblyType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "StringClassID": {
+          "type": "string",
+          "description": "Descriptor for Assembly, e.g. Production, Surface, Conductor, Intermediate, Drilling",
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-StringClass:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "ActivityTypeID": {
+          "type": "string",
+          "description": "Used to describe if it belongs to a RunActivity or to a PullActivity",
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-ActivityType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "ActivityTypeReasonDescription": {
+          "type": "string",
+          "description": "Used to describe the reason of Activity - such as cut/pull, pulling,\u2026"
+        },
+        "ArtificialLiftTypeID": {
+          "type": "string",
+          "description": "Type of Artificial Lift used (could be \"Surface Pump\" / \"Submersible Pump\" / \"Gas Lift\"\u2026.)",
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-ArtificialLiftType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "LinerTypeID": {
+          "type": "string",
+          "description": "This reference table describes the type of liner used in the borehole. For example, slotted, gravel packed or pre-perforated etc.",
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-LinerType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "MixedStringIndicator": {
+          "type": "string",
+          "description": "A YES or NO flag indicating the assembly is a mixed string. The length of the assembly may be made up of joints with different tensile strengths, or collapse resistance and yield strengths.",
+          "pattern": "^YES|NO$"
+        },
+        "ActiveIndicator": {
+          "type": "boolean",
+          "description": "Indicates if the Assembly is activated or not"
+        },
+        "TubularDirection": {
+          "type": "string",
+          "description": "Defines whether the sequence of child tubular components runs either top to bottom, or bottom to top.",
+          "pattern": "^TOPDOWN|BOTTOMUP$"
+        },
+        "TubularAssemblyNominalSize": {
+          "type": "number",
+          "description": "Nominal size (diameter) describing the whole assembly, e.g. 9.625\", 12.25",
+          "x-osdu-frame-of-reference": "UOM:length"
+        },
+        "TubularAssemblyTotalLength": {
+          "type": "number",
+          "description": "Total Length of the whole assembly.",
+          "x-osdu-frame-of-reference": "UOM:length"
+        },
+        "DriftDiameter": {
+          "type": "number",
+          "description": "The drift diameter is the inside diameter (ID) that the pipe manufacturer guarantees per specifications. Note that the nominal inside diameter is not the same as the drift diameter but is always slightly larger. The drift diameter is used by the well planner to determine what size tools or casing strings can later be run through the casing, whereas the nominal inside diameter is used for fluid volume calculations such as mud circulating times and cement slurry placement calculations.",
+          "x-osdu-frame-of-reference": "UOM:length"
+        },
+        "MinimumInnerDiameter": {
+          "type": "number",
+          "description": "This is the minimum inner diameter of the whole assembly.",
+          "x-osdu-frame-of-reference": "UOM:length"
+        },
+        "PilotHoleSize": {
+          "type": "number",
+          "description": "Diameter of the Pilot Hole",
+          "x-osdu-frame-of-reference": "UOM:length"
+        },
+        "SeaFloorPenetrationLength": {
+          "type": "number",
+          "description": "the distance that the assembly has penetrated below the surface of the sea floor.",
+          "x-osdu-frame-of-reference": "UOM:length"
+        },
+        "AssemblyTopMD": {
+          "type": "number",
+          "description": "The measured depth of the top from the whole assembly",
+          "x-osdu-frame-of-reference": "UOM:length"
+        },
+        "AssemblyBaseMD": {
+          "type": "number",
+          "description": "The measured depth of the base from the whole assembly",
+          "x-osdu-frame-of-reference": "UOM:length"
+        },
+        "AssemblyTopReportedTVD": {
+          "type": "number",
+          "description": "Depth of the top of the Assembly measured from the Well-Head",
+          "x-osdu-frame-of-reference": "UOM:length"
+        },
+        "AssemblyBaseReportedTVD": {
+          "type": "number",
+          "description": "Depth of the base of the Assembly measured from the Well-Head",
+          "x-osdu-frame-of-reference": "UOM:length"
+        }
+      }
+    }
+  ]
+}

@@ -27,7 +27,7 @@
   * [2.2 Reference Data](Chapters/02-GroupType.md#22-reference-data)
   * [2.3 Dataset](Chapters/02-GroupType.md#23-dataset)
   * [2.4 Work Product Component](Chapters/02-GroupType.md#24-work-product-component)
-    * [2.4.1 Content](Chapters/02-GroupType.md#241-content)
+    * [2.4.1 Content References](Chapters/02-GroupType.md#241-content-references)
     * [2.4.2 Content and Content Transformations](Chapters/02-GroupType.md#242-content-and-content-transformations)
   * [2.5 Work Product](Chapters/02-GroupType.md#25-work-product)
   * [2.6 Other Group Types](Chapters/02-GroupType.md#26-other-group-types)

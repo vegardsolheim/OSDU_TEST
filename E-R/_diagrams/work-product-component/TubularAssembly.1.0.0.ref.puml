@@ -61,12 +61,15 @@ ParentAssemblyID
 class "TubularComponent" <<work-product-component>> {
 ParentAssemblyID
 }
+class "TubularExternalComponent" <<work-product-component>> {
+ParentAssemblyID
+}
 class "TubularUmbilical" <<work-product-component>> {
 ParentAssemblyID
 }
 }
-"MasterData" -->  "TubularAssembly" 
-"WorkProductComponent" -->  "TubularAssembly" 
+"MasterData" -->  "TubularAssembly"
+"WorkProductComponent" -->  "TubularAssembly"
 abstract "AbstractWPCGroupType" <<Abstraction>>
 "TubularAssembly" -right-|>  "AbstractWPCGroupType"
 }
