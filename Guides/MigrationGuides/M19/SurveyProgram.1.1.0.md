@@ -12,7 +12,7 @@ Changes between [osdu:wks:master-data--SurveyProgram:1.1.0](../../../E-R/master-
 
 * Changed Description
   * Old Description: _Describes the non-contextual content of an OSDU Survey Program object._
-  * New Description: **_The Directional Survey Program for a planned drilling campaign or later post-drilling directional surveys by survey sections._**
+  * New Description: **_The plan for obtaining directional survey data by survey sections, acquired during a drilling campaign or later post-drilling work._**
 
 |Cumulative Name|Value Type|Title|Description|Migration/Recommendation|
 |-----|-----|-----|-----|-----|

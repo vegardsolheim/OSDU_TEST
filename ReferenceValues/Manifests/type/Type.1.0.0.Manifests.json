@@ -1465,7 +1465,7 @@
       },
       "data": {
         "Name": "FluidsProgram",
-        "Description": "The planned program for drilling fluids per depth intervals.",
+        "Description": "The planned drilling fluid program per hole section or depth interval.",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/FluidsProgram.1.1.0.json",
         "SchemaKind": "osdu:wks:master-data--FluidsProgram:1.1.0",
@@ -1497,7 +1497,7 @@
       },
       "data": {
         "Name": "FluidsReport",
-        "Description": "Used to capture an analysis of the drilling mud. Printed snapshots, e.g. PDF files, are captured as work-product-component--Document, which relate via data.LineageAssertions.",
+        "Description": "Used to capture an analysis of the drilling mud, completion fluid or other fluids pumped during well construction. Printed snapshots, e.g. PDF files, are captured as work-product-component--Document, which relate via data.LineageAssertions.",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/FluidsReport.1.2.0.json",
         "SchemaKind": "osdu:wks:master-data--FluidsReport:1.2.0",
@@ -2344,7 +2344,7 @@
       },
       "data": {
         "Name": "SurveyProgram",
-        "Description": "The Directional Survey Program for a planned drilling campaign or later post-drilling directional surveys by survey sections.",
+        "Description": "The plan for obtaining directional survey data by survey sections, acquired during a drilling campaign or later post-drilling work.",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/SurveyProgram.1.2.0.json",
         "SchemaKind": "osdu:wks:master-data--SurveyProgram:1.2.0",

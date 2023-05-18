@@ -4,7 +4,7 @@
   "$schema": "http://json-schema.org/draft-07/schema#",
   "x-osdu-schema-source": "osdu:wks:master-data--FluidsProgram:1.1.0",
   "title": "FluidsProgram",
-  "description": "The planned program for drilling fluids per depth intervals.",
+  "description": "The planned drilling fluid program per hole section or depth interval.",
   "type": "object",
   "properties": {
     "id": {

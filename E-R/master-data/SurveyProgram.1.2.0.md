@@ -5,7 +5,7 @@
 [[_TOC_]]
 
 # SurveyProgram [Status: Accepted]
-The Directional Survey Program for a planned drilling campaign or later post-drilling directional surveys by survey sections.
+The plan for obtaining directional survey data by survey sections, acquired during a drilling campaign or later post-drilling work.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--SurveyProgram:1.2.0`
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU

@@ -3,7 +3,7 @@
   "$id": "https://schema.osdu.opengroup.org/json/master-data/FluidsReport.1.2.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "FluidsReport",
-  "description": "Used to capture an analysis of the drilling mud. Printed snapshots, e.g. PDF files, are captured as work-product-component--Document, which relate via data.LineageAssertions.",
+  "description": "Used to capture an analysis of the drilling mud, completion fluid or other fluids pumped during well construction. Printed snapshots, e.g. PDF files, are captured as work-product-component--Document, which relate via data.LineageAssertions.",
   "type": "object",
   "x-osdu-virtual-properties": {
     "data.VirtualProperties.DefaultLocation": {

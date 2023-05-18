@@ -12,7 +12,7 @@ Changes between [osdu:wks:master-data--FluidsProgram:1.0.0](../../../E-R/master-
 
 * Changed Description
   * Old Description: _Description of the fluids program design_
-  * New Description: **_The planned program for drilling fluids per depth intervals._**
+  * New Description: **_The planned drilling fluid program per hole section or depth interval._**
 
 |Cumulative Name|Value Type|Title|Description|Migration/Recommendation|
 |-----|-----|-----|-----|-----|

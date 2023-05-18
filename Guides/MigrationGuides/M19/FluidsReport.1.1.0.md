@@ -12,7 +12,7 @@ Changes between [osdu:wks:master-data--FluidsReport:1.1.0](../../../E-R/master-d
 
 * Changed Description
   * Old Description: _Used to capture an analysis of the drilling mud._
-  * New Description: **_Used to capture an analysis of the drilling mud. Printed snapshots, e.g. PDF files, are captured as work-product-component--Document, which relate via data.LineageAssertions._**
+  * New Description: **_Used to capture an analysis of the drilling mud, completion fluid or other fluids pumped during well construction. Printed snapshots, e.g. PDF files, are captured as work-product-component--Document, which relate via data.LineageAssertions._**
 
 |Cumulative Name|Value Type|Title|Description|Migration/Recommendation|
 |-----|-----|-----|-----|-----|

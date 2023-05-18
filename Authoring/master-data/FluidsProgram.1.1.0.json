@@ -3,7 +3,7 @@
   "$id": "https://schema.osdu.opengroup.org/json/master-data/FluidsProgram.1.1.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "FluidsProgram",
-  "description": "The planned program for drilling fluids per depth intervals.",
+  "description": "The planned drilling fluid program per hole section or depth interval.",
   "type": "object",
   "x-osdu-virtual-properties": {
     "data.VirtualProperties.DefaultLocation": {

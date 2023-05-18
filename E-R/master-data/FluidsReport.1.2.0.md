@@ -5,7 +5,7 @@
 [[_TOC_]]
 
 # FluidsReport [Status: Accepted]
-Used to capture an analysis of the drilling mud. Printed snapshots, e.g. PDF files, are captured as work-product-component--Document, which relate via data.LineageAssertions.
+Used to capture an analysis of the drilling mud, completion fluid or other fluids pumped during well construction. Printed snapshots, e.g. PDF files, are captured as work-product-component--Document, which relate via data.LineageAssertions.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--FluidsReport:1.2.0`
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
