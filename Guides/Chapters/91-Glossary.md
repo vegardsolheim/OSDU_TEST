@@ -1008,7 +1008,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
   The system property `id` uniquely defining an OSDU resource (object).
   1. data-partition-id (or namespace) identifies an OSDU implementation instance.
   2. type identifies an OSDU Type consisting of a group-type and an IndividualType, e.g. master-data--Well
-  3. UniqueObjectKey
+  3. UniqueObjectKey - in case of natural key derived ids, the natural key must be URL-encoded.
 
   The instance version is stored separately in the system property `version`.
   In references or relationships the four components above are joined by a colon `:`. The data-partition-id, Type and UniqueObjectKey identify an OSDU Resource Object. Adding the Version identifies an OSDU Resource Object Version. When leaving a version unspecified, the latest version is implied.
@@ -1296,6 +1296,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **National Recreation Area**<br>
   (GeoPoliticalEntityType) Area governed by a National Recreation Area-like related system. National Recreation Area is represented as GeoPoliticalEntityType in OSDU.<br>
     &rarr; _OSDU types/schemas:_ [AbstractGeoPoliticalContext](../../E-R/abstract/AbstractGeoPoliticalContext.1.0.0.md), [master-data--GeoPoliticalEntity](../../E-R/master-data/GeoPoliticalEntity.1.0.0.md)
+<a name="Natural-Key"></a>
+* **Natural Key**<br>
+  (Identifier) A unique key, used also outside ot the OSDU platform, to identify an object in Storage.<br>
+    &rarr; _Schema Usage Guide:_ [Appendix D.3.7 Other Decorators](93-OSDU-Schemas.md#appendix-d37-other-decorators)
 <a name="Non-hydrocarbon"></a>
 * **Non-hydrocarbon**<br>
   (PlayType) This Play Type does not have hydrocarbons as the main objective. Examples are geothermal, potash, uranium and sulphur. Non-hydrocarbon is represented as PlayType in OSDU.<br>
