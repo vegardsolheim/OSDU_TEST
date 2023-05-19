@@ -54,6 +54,7 @@ PerforationJob  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
 RockSample  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
 RockSampleAnalysis  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
 SeismicAcquisitionSurvey  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
+SurveyProgram  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
 TubularAssembly  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
 Well  →  VerticalMeasurements[].VerticalMeasurementUnitOfMeasureID
 WellLog  →  SeismicReferenceElevation.VerticalMeasurementUnitOfMeasureID

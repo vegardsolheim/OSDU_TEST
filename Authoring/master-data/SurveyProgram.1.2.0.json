@@ -44,6 +44,11 @@
           "title": "Engineer",
           "description": "Name of engineer."
         },
+        "VerticalMeasurement": {
+          "$ref": "../abstract/AbstractFacilityVerticalMeasurement.1.0.0.json",
+          "title": "Vertical Measurement",
+          "description": "References an entry in the VerticalMeasurements array of the Rig, Well or Wellbore identified by VerticalReferenceEntityID or a standalone vertical reference which defines the vertical reference datum for all measured depths of the SurveyProgram record. For planned SurveyPrograms, this property may be absent; then depths are relative to Planned wellbore ZDP. Navigate via WellboreID to the side-car WellPlanningWellbore, which holds the depth reference in data.VerticalMeasurement."
+        },
         "SurveySections": {
           "type": "array",
           "title": "Survey Section",
