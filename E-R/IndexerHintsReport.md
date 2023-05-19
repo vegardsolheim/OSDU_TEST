@@ -1254,19 +1254,17 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:work-product-component--DataQuality:1.2.0](work-product-component/DataQuality.1.2.0.md)|data.LineageAssertions[]|flattened|-|
 |&rarr; [osdu:wks:work-product-component--DataQuality:1.2.0](work-product-component/DataQuality.1.2.0.md)|data.BusinessRules.DataRuleSets[]|nested|-|
 |&rarr; [osdu:wks:work-product-component--DataQuality:1.2.0](work-product-component/DataQuality.1.2.0.md)|data.BusinessRules.DataRules[]|nested|-|
-|&rarr; [osdu:wks:work-product-component--DataQuality:1.3.0](work-product-component/DataQuality.1.3.0.md)|data.Artefacts[]|flattened|-|
-|&rarr; [osdu:wks:work-product-component--DataQuality:1.3.0](work-product-component/DataQuality.1.3.0.md)|data.TechnicalAssurances[]|nested|-|
-|&rarr; [osdu:wks:work-product-component--DataQuality:1.3.0](work-product-component/DataQuality.1.3.0.md)|data.TechnicalAssurances[].Reviewers[]|object (default)|-|
-|&rarr; [osdu:wks:work-product-component--DataQuality:1.3.0](work-product-component/DataQuality.1.3.0.md)|data.TechnicalAssurances[].AcceptableUsage[]|flattened|-|
-|&rarr; [osdu:wks:work-product-component--DataQuality:1.3.0](work-product-component/DataQuality.1.3.0.md)|data.TechnicalAssurances[].UnacceptableUsage[]|flattened|-|
-|&rarr; [osdu:wks:work-product-component--DataQuality:1.3.0](work-product-component/DataQuality.1.3.0.md)|data.NameAliases[]|nested|-|
-|&rarr; [osdu:wks:work-product-component--DataQuality:1.3.0](work-product-component/DataQuality.1.3.0.md)|data.GeoContexts[]|nested|-|
-|&rarr; [osdu:wks:work-product-component--DataQuality:1.3.0](work-product-component/DataQuality.1.3.0.md)|data.LineageAssertions[]|flattened|-|
-|&rarr; [osdu:wks:work-product-component--DataQuality:1.3.0](work-product-component/DataQuality.1.3.0.md)|data.DataRules[]|nested|-|
-|&rarr; [osdu:wks:work-product-component--DataQuality:1.3.0](work-product-component/DataQuality.1.3.0.md)|data.AssessmentResults[]|nested|-|
-|&rarr; [osdu:wks:work-product-component--DataQuality:1.3.0](work-product-component/DataQuality.1.3.0.md)|data.DimensionMetrics[]|nested|-|
-|&rarr; [osdu:wks:work-product-component--DataQuality:1.3.0](work-product-component/DataQuality.1.3.0.md)|data.BusinessRules.DataRuleSets[]|nested|Deprecated|
-|&rarr; [osdu:wks:work-product-component--DataQuality:1.3.0](work-product-component/DataQuality.1.3.0.md)|data.BusinessRules.DataRules[]|nested|Deprecated|
+|&rarr; [osdu:wks:work-product-component--DataQuality:2.0.0](work-product-component/DataQuality.2.0.0.md)|data.Artefacts[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--DataQuality:2.0.0](work-product-component/DataQuality.2.0.0.md)|data.TechnicalAssurances[]|nested|-|
+|&rarr; [osdu:wks:work-product-component--DataQuality:2.0.0](work-product-component/DataQuality.2.0.0.md)|data.TechnicalAssurances[].Reviewers[]|object (default)|-|
+|&rarr; [osdu:wks:work-product-component--DataQuality:2.0.0](work-product-component/DataQuality.2.0.0.md)|data.TechnicalAssurances[].AcceptableUsage[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--DataQuality:2.0.0](work-product-component/DataQuality.2.0.0.md)|data.TechnicalAssurances[].UnacceptableUsage[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--DataQuality:2.0.0](work-product-component/DataQuality.2.0.0.md)|data.NameAliases[]|nested|-|
+|&rarr; [osdu:wks:work-product-component--DataQuality:2.0.0](work-product-component/DataQuality.2.0.0.md)|data.GeoContexts[]|nested|-|
+|&rarr; [osdu:wks:work-product-component--DataQuality:2.0.0](work-product-component/DataQuality.2.0.0.md)|data.LineageAssertions[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--DataQuality:2.0.0](work-product-component/DataQuality.2.0.0.md)|data.DataRules[]|nested|-|
+|&rarr; [osdu:wks:work-product-component--DataQuality:2.0.0](work-product-component/DataQuality.2.0.0.md)|data.AssessmentResults[]|nested|-|
+|&rarr; [osdu:wks:work-product-component--DataQuality:2.0.0](work-product-component/DataQuality.2.0.0.md)|data.DimensionMetrics[]|nested|-|
 |&rarr; [osdu:wks:work-product-component--Document:1.0.0](work-product-component/Document.1.0.0.md)|data.Artefacts[]|flattened|-|
 |&rarr; [osdu:wks:work-product-component--Document:1.0.0](work-product-component/Document.1.0.0.md)|data.TechnicalAssurances[]|nested|-|
 |&rarr; [osdu:wks:work-product-component--Document:1.0.0](work-product-component/Document.1.0.0.md)|data.TechnicalAssurances[].Reviewers[]|object (default)|-|

@@ -5,17 +5,16 @@
 [[_TOC_]]
 
 # DataQuality [Status: Pending]
-This is used to store result from a run of Data Quality Metric Evaluation engine. Captures summary information, such as which Business rule-set(s) and rule(s) have been used, when this was run and by whom. Detailed result (such as which rule failed, for which meta data item and what was offending value causing the rule to fail) is meant to be made available in a file that is linked to this work-product component. Through Lineage Assertion, this can relate to the entities which were used for the run of Evaluation engine, such as a collection of wells whose meta data were inspected by using a set of rules.
-* Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--DataQuality:1.3.0`
+This is used to store result from a run of Data Quality Metric Evaluation engine. Captures summary information, such as which rule-set(s) and rule(s) have been used, when this was run and by whom. Detailed result (such as which rule failed, for which meta data item and what was offending value causing the rule to fail) is meant to be made available in a file that is linked to this work-product component. Through Lineage Assertion, this can relate to the entities which were used for the run of Evaluation engine, such as a collection of wells whose meta data were inspected by using a set of rules.
+* Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--DataQuality:2.0.0`
 * Schema status: DEVELOPMENT
 * Governance Authorities: OSDU
-* Supported formats: `csv`
-* **Migration Guide (M19)** [`osdu:wks:work-product-component--DataQuality:1.2.0` &rarr; `osdu:wks:work-product-component--DataQuality:1.3.0`](../../Guides/MigrationGuides/M19/DataQuality.1.2.0.md)
-* Link to &rarr; Proposal workbook [DataQuality.1.3.0.xlsx](../../Proposals/work-product-component/DataQuality.1.3.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
-* Link to &rarr; [Authoring Schema DataQuality.1.3.0.json](../../Authoring/work-product-component/DataQuality.1.3.0.json)
-* Link to &rarr; [Generated Schema DataQuality.1.3.0.json](../../Generated/work-product-component/DataQuality.1.3.0.json)
-* Link to &rarr; [Community Schema Registration Resource DataQuality.1.3.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/work-product-component/DataQuality.1.3.0.json)
-* Link to &rarr; [Example Record DataQuality.1.3.0.json](../../Examples/work-product-component/DataQuality.1.3.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to &rarr; Proposal workbook [DataQuality.2.0.0.xlsx](../../Proposals/work-product-component/DataQuality.2.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
+* Link to &rarr; [Authoring Schema DataQuality.2.0.0.json](../../Authoring/work-product-component/DataQuality.2.0.0.json)
+* Link to &rarr; [Generated Schema DataQuality.2.0.0.json](../../Generated/work-product-component/DataQuality.2.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource DataQuality.2.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/work-product-component/DataQuality.2.0.0.json)
+* Link to &rarr; [Example Record DataQuality.2.0.0.json](../../Examples/work-product-component/DataQuality.2.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to worked examples in context &rarr; [Topic: Usage of `work-product-component--DataQuality`](../../Examples/WorkedExamples/DataQuality2/README.md)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
@@ -25,7 +24,7 @@ This is used to store result from a run of Data Quality Metric Evaluation engine
 
 ## Outgoing Relationships for DataQuality
 
-![DataQuality](../_diagrams/work-product-component/DataQuality.1.3.0.png)
+![DataQuality](../_diagrams/work-product-component/DataQuality.2.0.0.png)
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -33,7 +32,7 @@ This is used to store result from a run of Data Quality Metric Evaluation engine
 
 ## DataQuality Referenced by other Entities
 
-![DataQuality](../_diagrams/work-product-component/DataQuality.1.3.0.ref.png)
+![DataQuality](../_diagrams/work-product-component/DataQuality.2.0.0.ref.png)
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -49,12 +48,12 @@ This is used to store result from a run of Data Quality Metric Evaluation engine
 
 # DataQuality Properties
 
-## 1. Table of DataQuality System Properties (Version 1.3.0)
+## 1. Table of DataQuality System Properties (Version 2.0.0)
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |id| |string|optional|Entity ID|Previously called ResourceID or SRN which identifies this OSDU resource object without version.|<code>^[\w\-\.]+:work-product-component\-\-DataQuality:[\w\-\.\:\%]+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:work-product-component--DataQuality:0f6fea0c-3acd-518a-b7bf-31672312a269|
-|kind| |string|required|Entity Kind|The schema identification for the OSDU resource object following the pattern {Namespace}:{Source}:{Type}:{VersionMajor}.{VersionMinor}.{VersionPatch}. The versioning scheme follows the semantic versioning, https://semver.org/.|<code>^[\w\-\.]+:[\w\-\.]+:[\w\-\.]+:[0-9]+.[0-9]+.[0-9]+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|osdu:wks:work-product-component--DataQuality:1.3.0|
+|kind| |string|required|Entity Kind|The schema identification for the OSDU resource object following the pattern {Namespace}:{Source}:{Type}:{VersionMajor}.{VersionMinor}.{VersionPatch}. The versioning scheme follows the semantic versioning, https://semver.org/.|<code>^[\w\-\.]+:[\w\-\.]+:[\w\-\.]+:[0-9]+.[0-9]+.[0-9]+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|osdu:wks:work-product-component--DataQuality:2.0.0|
 |version| |integer|optional|Version Number|The version number of this OSDU resource; set by the framework.|(No pattern)|int64|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|1562066009929332|
 |_acl_|_[AbstractAccessControlList.1.0.0](../abstract/AbstractAccessControlList.1.0.0.md)_|_object_|_required_|_Access Control List_|_The access control tags associated with this entity. Fragment Description: The access control tags associated with this entity. This structure is included by the SystemProperties "acl", which is part of all OSDU records. Not extensible._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |acl.owners[]|[AbstractAccessControlList.1.0.0](../abstract/AbstractAccessControlList.1.0.0.md)|string|required|List of Owners|The list of owners of this data record formatted as an email (core.common.model.storage.validation.ValidationDoc.EMAIL_REGEX).|<code>^[a-zA-Z0-9_+&amp;*-]+(?:\.[a-zA-Z0-9_+&amp;*-]+)*@(?:[a-zA-Z0-9-]+\.)+[a-zA-Z]{2,7}$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -217,26 +216,6 @@ This is used to store result from a run of Data Quality Metric Evaluation engine
 |data.DimensionMetrics[].DataRuleDimensionTypeID &rarr; [DataRuleDimensionType](../reference-data/DataRuleDimensionType.1.0.0.md)| |string|required|Data Rule Dimension Type ID|The reference to the DataRuleDimensionType, to which score and weight are associated.|<code>^[\w\-\.]+:reference-data\-\-DataRuleDimensionType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [DataRuleDimensionType](../reference-data/DataRuleDimensionType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.DimensionMetrics[].Score| |number|optional|Score|The assessment score in % aggregated for this dimension type.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.DimensionMetrics[].Weight| |number|optional|Weight|The weight factor for this score for the overall score,|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|~~_data.BusinessRules_~~|~~_[AbstractBusinessRule.1.0.0](../abstract/AbstractBusinessRule.1.0.0.md)_~~|~~_object_~~|~~_optional_~~|~~_AbstractBusinessRule_~~|~~_DEPRECATED: The BusinessRules on which this quality evaluation is based on combined with the run status results. Fragment Description: The business rule is a collection of one or more data rule sets with their run status as well as a collection of individual rules with their run status._~~|~~_(No pattern)_~~|~~_(No format)_~~|~~_(No frame of reference)_~~|~~_(No indexing hint)_~~|~~_(Not derived)_~~|~~_(No natural key)_~~|~~_(No example)_~~|
-|~~_data.BusinessRules.DataRuleSets[]_~~|~~_[AbstractBusinessRule.1.0.0](../abstract/AbstractBusinessRule.1.0.0.md)_~~|~~_object_~~|~~_optional_~~|~~_DataRuleSets_~~|~~_The list of data rule sets that is relevant for this business process. Each data rule set reference is associated with a run-status._~~|~~_(No pattern)_~~|~~_(No format)_~~|~~_(No frame of reference)_~~|~~_nested_~~|~~_(Not derived)_~~|~~_(No natural key)_~~|~~_(No example)_~~|
-|~~data.BusinessRules.DataRuleSets[].DataRuleSetID &rarr; [QualityDataRuleSet](../reference-data/QualityDataRuleSet.2.1.0.md)~~|~~[AbstractBusinessRule.1.0.0](../abstract/AbstractBusinessRule.1.0.0.md)~~|~~string~~|~~optional~~|~~DataRuleSet ID~~|~~The relationship to the QualityDataRuleSet.~~|~~<code>^[\w\-\.]+:reference-data\-\-QualityDataRuleSet:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [QualityDataRuleSet](../reference-data/QualityDataRuleSet.2.1.0.md)~~|~~(No format)~~|~~(No frame of reference)~~|~~(No indexing hint)~~|~~(Not derived)~~|~~(No natural key)~~|~~(No example)~~|
-|~~data.BusinessRules.DataRuleSets[].DataRuleSetRunStatus~~|~~[AbstractBusinessRule.1.0.0](../abstract/AbstractBusinessRule.1.0.0.md)~~|~~boolean~~|~~optional~~|~~DataRuleSet Run Status~~|~~True if data ruleset rule has passed, False if data ruleset rule dit not pass.~~|~~(No pattern)~~|~~(No format)~~|~~(No frame of reference)~~|~~(No indexing hint)~~|~~(Not derived)~~|~~(No natural key)~~|~~(No example)~~|
-|~~_data.BusinessRules.DataRules[]_~~|~~_[AbstractBusinessRule.1.0.0](../abstract/AbstractBusinessRule.1.0.0.md)_~~|~~_object_~~|~~_optional_~~|~~_DataRules_~~|~~_The list of individual data rules that is relevant for this business process. Each data rule reference is associated with a run-status._~~|~~_(No pattern)_~~|~~_(No format)_~~|~~_(No frame of reference)_~~|~~_nested_~~|~~_(Not derived)_~~|~~_(No natural key)_~~|~~_(No example)_~~|
-|~~data.BusinessRules.DataRules[].DataRuleID &rarr; [QualityDataRule](../reference-data/QualityDataRule.1.1.0.md)~~|~~[AbstractBusinessRule.1.0.0](../abstract/AbstractBusinessRule.1.0.0.md)~~|~~string~~|~~optional~~|~~DataRule ID~~|~~The relationship to the individual QualityDataRule.~~|~~<code>^[\w\-\.]+:reference-data\-\-QualityDataRule:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [QualityDataRule](../reference-data/QualityDataRule.1.1.0.md)~~|~~(No format)~~|~~(No frame of reference)~~|~~(No indexing hint)~~|~~(Not derived)~~|~~(No natural key)~~|~~(No example)~~|
-|~~data.BusinessRules.DataRules[].DataRuleRunStatus~~|~~[AbstractBusinessRule.1.0.0](../abstract/AbstractBusinessRule.1.0.0.md)~~|~~boolean~~|~~optional~~|~~DataRule Run Status~~|~~True if data rule has passed, False if data rule did not pass.~~|~~(No pattern)~~|~~(No format)~~|~~(No frame of reference)~~|~~(No indexing hint)~~|~~(Not derived)~~|~~(No natural key)~~|~~(No example)~~|
-|~~_data.QualityMetric_~~|~~_[AbstractQualityMetric.1.1.0](../abstract/AbstractQualityMetric.1.1.0.md)_~~|~~_object_~~|~~_optional_~~|~~_AbstractQualityMetric_~~|~~_DEPRECATED: The list of evaluated quality metrics for the evaluated data record including scores per quality rule dimension type. Fragment Description: Generic quality metric schema fragment containing the universal properties for data profiling and data metrics of OSDU objects._~~|~~_(No pattern)_~~|~~_(No format)_~~|~~_(No frame of reference)_~~|~~_(No indexing hint)_~~|~~_(Not derived)_~~|~~_(No natural key)_~~|~~_(No example)_~~|
-|~~data.QualityMetric.RunDateTime~~|~~[AbstractQualityMetric.1.1.0](../abstract/AbstractQualityMetric.1.1.0.md)~~|~~string~~|~~optional~~|~~Run Date Time~~|~~Run timestamp of the Business data quality ruleset.~~|~~(No pattern)~~|~~date-time~~|~~DateTime~~|~~(No indexing hint)~~|~~(Not derived)~~|~~(No natural key)~~|~~(No example)~~|
-|~~data.QualityMetric.MetadataCountTotal~~|~~[AbstractQualityMetric.1.1.0](../abstract/AbstractQualityMetric.1.1.0.md)~~|~~number~~|~~optional~~|~~Metadata Count Total~~|~~Total number of metadata attributes for object in scope.~~|~~(No pattern)~~|~~(No format)~~|~~(No frame of reference)~~|~~(No indexing hint)~~|~~(Not derived)~~|~~(No natural key)~~|~~(No example)~~|
-|~~data.QualityMetric.MetadataNull~~|~~[AbstractQualityMetric.1.1.0](../abstract/AbstractQualityMetric.1.1.0.md)~~|~~number~~|~~optional~~|~~Metadata Null~~|~~The count of total number where metadata is not populated.~~|~~(No pattern)~~|~~(No format)~~|~~(No frame of reference)~~|~~(No indexing hint)~~|~~(Not derived)~~|~~(No natural key)~~|~~(No example)~~|
-|~~data.QualityMetric.MetadataCountFormat~~|~~[AbstractQualityMetric.1.1.0](../abstract/AbstractQualityMetric.1.1.0.md)~~|~~number~~|~~optional~~|~~Metadata Count Format~~|~~Total number of attributes defined in reference value lists.~~|~~(No pattern)~~|~~(No format)~~|~~(No frame of reference)~~|~~(No indexing hint)~~|~~(Not derived)~~|~~(No natural key)~~|~~(No example)~~|
-|~~data.QualityMetric.MetadataFormat~~|~~[AbstractQualityMetric.1.1.0](../abstract/AbstractQualityMetric.1.1.0.md)~~|~~number~~|~~optional~~|~~Metadata Format~~|~~The count of total number where attribute follows the defined reference value lists.~~|~~(No pattern)~~|~~(No format)~~|~~(No frame of reference)~~|~~(No indexing hint)~~|~~(Not derived)~~|~~(No natural key)~~|~~(No example)~~|
-|~~data.QualityMetric.MetadataCountPattern~~|~~[AbstractQualityMetric.1.1.0](../abstract/AbstractQualityMetric.1.1.0.md)~~|~~number~~|~~optional~~|~~Metadata Count Pattern~~|~~Total number of attributes with a pattern.~~|~~(No pattern)~~|~~(No format)~~|~~(No frame of reference)~~|~~(No indexing hint)~~|~~(Not derived)~~|~~(No natural key)~~|~~(No example)~~|
-|~~data.QualityMetric.MetadataPattern~~|~~[AbstractQualityMetric.1.1.0](../abstract/AbstractQualityMetric.1.1.0.md)~~|~~number~~|~~optional~~|~~Metadata Pattern~~|~~The count of total number of attributes that follow pattern.~~|~~(No pattern)~~|~~(No format)~~|~~(No frame of reference)~~|~~(No indexing hint)~~|~~(Not derived)~~|~~(No natural key)~~|~~(No example)~~|
-|~~data.QualityMetric.MetadataCountRequired~~|~~[AbstractQualityMetric.1.1.0](../abstract/AbstractQualityMetric.1.1.0.md)~~|~~number~~|~~optional~~|~~Metadata Count Required~~|~~Total number required attributes.~~|~~(No pattern)~~|~~(No format)~~|~~(No frame of reference)~~|~~(No indexing hint)~~|~~(Not derived)~~|~~(No natural key)~~|~~(No example)~~|
-|~~data.QualityMetric.MetadataCountRequiredTrue~~|~~[AbstractQualityMetric.1.1.0](../abstract/AbstractQualityMetric.1.1.0.md)~~|~~number~~|~~optional~~|~~Metadata Count Required True~~|~~The count of required metadata that are not populated.~~|~~(No pattern)~~|~~(No format)~~|~~(No frame of reference)~~|~~(No indexing hint)~~|~~(Not derived)~~|~~(No natural key)~~|~~(No example)~~|
-|~~data.QualityMetric.MetadataCountAdditionalProperty~~|~~[AbstractQualityMetric.1.1.0](../abstract/AbstractQualityMetric.1.1.0.md)~~|~~number~~|~~optional~~|~~Metadata Count Additional Property~~|~~Total number of additional properties.~~|~~(No pattern)~~|~~(No format)~~|~~(No frame of reference)~~|~~(No indexing hint)~~|~~(Not derived)~~|~~(No natural key)~~|~~(No example)~~|
-|~~data.QualityMetric.MetadataAdditionalPropertiesTrue~~|~~[AbstractQualityMetric.1.1.0](../abstract/AbstractQualityMetric.1.1.0.md)~~|~~number~~|~~optional~~|~~Metadata Additional Properties True~~|~~The count of total number of additional properties that are not populated.~~|~~(No pattern)~~|~~(No format)~~|~~(No frame of reference)~~|~~(No indexing hint)~~|~~(Not derived)~~|~~(No natural key)~~|~~(No example)~~|
-|~~data.QualityMetric.MetadataScore~~|~~[AbstractQualityMetric.1.1.0](../abstract/AbstractQualityMetric.1.1.0.md)~~|~~number~~|~~optional~~|~~Metadata Score~~|~~The score in % for the evaluated record.~~|~~(No pattern)~~|~~(No format)~~|~~(No frame of reference)~~|~~(No indexing hint)~~|~~(Not derived)~~|~~(No natural key)~~|~~(No example)~~|
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
@@ -250,7 +229,7 @@ This is used to store result from a run of Data Quality Metric Evaluation engine
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# DataQuality.1.3.0 Usage
+# DataQuality.2.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|

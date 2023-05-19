@@ -2140,7 +2140,7 @@
     "data.BusinessRules.DataRuleSets[]": "nested",
     "data.BusinessRules.DataRules[]": "nested"
   },
-  "osdu:wks:work-product-component--DataQuality:1.3.0": {
+  "osdu:wks:work-product-component--DataQuality:2.0.0": {
     "data.Artefacts[]": "flattened",
     "data.TechnicalAssurances[]": "nested",
     "data.TechnicalAssurances[].Reviewers[]": "object",
@@ -2151,9 +2151,7 @@
     "data.LineageAssertions[]": "flattened",
     "data.DataRules[]": "nested",
     "data.AssessmentResults[]": "nested",
-    "data.DimensionMetrics[]": "nested",
-    "data.BusinessRules.DataRuleSets[]": "nested",
-    "data.BusinessRules.DataRules[]": "nested"
+    "data.DimensionMetrics[]": "nested"
   },
   "osdu:wks:work-product-component--Document:1.0.0": {
     "data.Artefacts[]": "flattened",

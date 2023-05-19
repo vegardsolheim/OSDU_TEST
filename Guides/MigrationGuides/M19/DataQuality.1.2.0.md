@@ -4,11 +4,15 @@
 
 # Migration to `osdu:wks:work-product-component--DataQuality:1.3.0`
 
-Changes between [osdu:wks:work-product-component--DataQuality:1.2.0](../../../E-R/work-product-component/DataQuality.1.2.0.md) and [osdu:wks:work-product-component--DataQuality:1.3.0](../../../E-R/work-product-component/DataQuality.1.3.0.md) are listed below.
+Changes between [osdu:wks:work-product-component--DataQuality:1.2.0](../../../E-R/work-product-component/DataQuality.1.2.0.md) and [osdu:wks:work-product-component--DataQuality:1.3.0](../../../E-R/work-product-component/DataQuality.2.0.0.md) are listed below.
 
 [//]: # "Please do not add any comments below this line. The following lines are auto-generated."
 
 # Schema Changes
+
+* Changed Description
+  * Old Description: _This is used to store result from a run of Data Quality Metric Evaluation engine. Captures summary information, such as which Business rule-set(s) and rule(s) have been used, when this was run and by whom. Detailed result (such as which rule failed, for which meta data item and what was offending value causing the rule to fail) is meant to be made available in a file that is linked to this work-product component. Through Lineage Assertion, this can relate to the entities which were used for the run of Evaluation engine, such as a collection of wells whose meta data were inspected by using a set of rules._
+  * New Description: **_This is used to store result from a run of Data Quality Metric Evaluation engine. Captures summary information, such as which rule-set(s) and rule(s) have been used, when this was run and by whom. Detailed result (such as which rule failed, for which meta data item and what was offending value causing the rule to fail) is meant to be made available in a file that is linked to this work-product component. Through Lineage Assertion, this can relate to the entities which were used for the run of Evaluation engine, such as a collection of wells whose meta data were inspected by using a set of rules._**
 
 |Cumulative Name|Value Type|Title|Description|Migration/Recommendation|
 |-----|-----|-----|-----|-----|
@@ -34,26 +38,6 @@ Changes between [osdu:wks:work-product-component--DataQuality:1.2.0](../../../E-
 |data.DimensionMetrics[].DataRuleDimensionTypeID &rarr; [DataRuleDimensionType](../../../E-R/reference-data/DataRuleDimensionType.1.0.0.md)|string|Data Rule Dimension Type ID|The reference to the DataRuleDimensionType, to which score and weight are associated.|Added property|
 |data.DimensionMetrics[].Score|number|Score|The assessment score in % aggregated for this dimension type.|Added property|
 |data.DimensionMetrics[].Weight|number|Weight|The weight factor for this score for the overall score,|Added property|
-|~~_data.BusinessRules_~~|~~_object_~~|~~_AbstractBusinessRule_~~|~~_DEPRECATED: The BusinessRules on which this quality evaluation is based on combined with the run status results. Fragment Description: The business rule is a collection of one or more data rule sets with their run status as well as a collection of individual rules with their run status._~~|Deprecated|
-|~~_data.BusinessRules.DataRuleSets[]_~~|~~_object_~~|~~_DataRuleSets_~~|~~_The list of data rule sets that is relevant for this business process. Each data rule set reference is associated with a run-status._~~|Deprecated|
-|~~data.BusinessRules.DataRuleSets[].DataRuleSetID &rarr; [QualityDataRuleSet](../../../E-R/reference-data/QualityDataRuleSet.2.1.0.md)~~|~~string~~|~~DataRuleSet ID~~|~~The relationship to the QualityDataRuleSet.~~|Deprecated|
-|~~data.BusinessRules.DataRuleSets[].DataRuleSetRunStatus~~|~~boolean~~|~~DataRuleSet Run Status~~|~~True if data ruleset rule has passed, False if data ruleset rule dit not pass.~~|Deprecated|
-|~~_data.BusinessRules.DataRules[]_~~|~~_object_~~|~~_DataRules_~~|~~_The list of individual data rules that is relevant for this business process. Each data rule reference is associated with a run-status._~~|Deprecated|
-|~~data.BusinessRules.DataRules[].DataRuleID &rarr; [QualityDataRule](../../../E-R/reference-data/QualityDataRule.1.1.0.md)~~|~~string~~|~~DataRule ID~~|~~The relationship to the individual QualityDataRule.~~|Deprecated|
-|~~data.BusinessRules.DataRules[].DataRuleRunStatus~~|~~boolean~~|~~DataRule Run Status~~|~~True if data rule has passed, False if data rule did not pass.~~|Deprecated|
-|~~_data.QualityMetric_~~|~~_object_~~|~~_AbstractQualityMetric_~~|~~_DEPRECATED: The list of evaluated quality metrics for the evaluated data record including scores per quality rule dimension type. Fragment Description: Generic quality metric schema fragment containing the universal properties for data profiling and data metrics of OSDU objects._~~|Deprecated|
-|~~data.QualityMetric.RunDateTime~~|~~string~~|~~Run Date Time~~|~~Run timestamp of the Business data quality ruleset.~~|Deprecated|
-|~~data.QualityMetric.MetadataCountTotal~~|~~number~~|~~Metadata Count Total~~|~~Total number of metadata attributes for object in scope.~~|Deprecated|
-|~~data.QualityMetric.MetadataNull~~|~~number~~|~~Metadata Null~~|~~The count of total number where metadata is not populated.~~|Deprecated|
-|~~data.QualityMetric.MetadataCountFormat~~|~~number~~|~~Metadata Count Format~~|~~Total number of attributes defined in reference value lists.~~|Deprecated|
-|~~data.QualityMetric.MetadataFormat~~|~~number~~|~~Metadata Format~~|~~The count of total number where attribute follows the defined reference value lists.~~|Deprecated|
-|~~data.QualityMetric.MetadataCountPattern~~|~~number~~|~~Metadata Count Pattern~~|~~Total number of attributes with a pattern.~~|Deprecated|
-|~~data.QualityMetric.MetadataPattern~~|~~number~~|~~Metadata Pattern~~|~~The count of total number of attributes that follow pattern.~~|Deprecated|
-|~~data.QualityMetric.MetadataCountRequired~~|~~number~~|~~Metadata Count Required~~|~~Total number required attributes.~~|Deprecated|
-|~~data.QualityMetric.MetadataCountRequiredTrue~~|~~number~~|~~Metadata Count Required True~~|~~The count of required metadata that are not populated.~~|Deprecated|
-|~~data.QualityMetric.MetadataCountAdditionalProperty~~|~~number~~|~~Metadata Count Additional Property~~|~~Total number of additional properties.~~|Deprecated|
-|~~data.QualityMetric.MetadataAdditionalPropertiesTrue~~|~~number~~|~~Metadata Additional Properties True~~|~~The count of total number of additional properties that are not populated.~~|Deprecated|
-|~~data.QualityMetric.MetadataScore~~|~~number~~|~~Metadata Score~~|~~The score in % for the evaluated record.~~|Deprecated|
 
 [Back to TOC](#TOC)
 

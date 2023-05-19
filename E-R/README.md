@@ -512,7 +512,7 @@ Total number of schemas in this group-type: 65
 * [Activity.1.3.0](work-product-component/Activity.1.3.0.md) &mdash; _Instance of a given activity_
 * [AquiferInterpretation.1.1.0](work-product-component/AquiferInterpretation.1.1.0.md) &mdash; _An interpretation of a RockVolumeFeature as water-bearing rocks_
 * [ColumnBasedTable.1.1.0](work-product-component/ColumnBasedTable.1.1.0.md) &mdash; _A ColumnBasedTable is a set of columns, which have equal length (data.ColumnSize). Columns have a Property Kind, UnitOfMeasure and Facet. There are KeyColumns (index columns) and Columns (for look-up values). Examples are KrPc, PVT and Facies tables._
-* [DataQuality.1.3.0](work-product-component/DataQuality.1.3.0.md) &mdash; _This is used to store result from a run of Data Quality Metric Evaluation engine. Captures summary information, such as which Business rule-set(s) and rule(s) have been used, when this was run and by whom. Detailed result (such as which rule failed, for which meta data item and what was offending value causing the rule to fail) is meant to be made available in a file that is linked to this work-product component. Through Lineage Assertion, this can relate to the entities which were used for the run of Evaluation engine, such as a collection of wells whose meta data were inspected by using a set of rules._
+* [DataQuality.2.0.0](work-product-component/DataQuality.2.0.0.md) &mdash; _This is used to store result from a run of Data Quality Metric Evaluation engine. Captures summary information, such as which rule-set(s) and rule(s) have been used, when this was run and by whom. Detailed result (such as which rule failed, for which meta data item and what was offending value causing the rule to fail) is meant to be made available in a file that is linked to this work-product component. Through Lineage Assertion, this can relate to the entities which were used for the run of Evaluation engine, such as a collection of wells whose meta data were inspected by using a set of rules._
 * [Document.1.1.0](work-product-component/Document.1.1.0.md) &mdash; _A document can be any document that is required to be stored in an electronic format. Examples of this could be daily drilling reports, drilling schematics, or material quality analysis reports._
 * [EarthModelInterpretation.1.1.0](work-product-component/EarthModelInterpretation.1.1.0.md) &mdash; _A single, consistent interpretation of an entire earth model._
 * [FaultInterpretation.1.1.0](work-product-component/FaultInterpretation.1.1.0.md) &mdash; _Geologic information associated to fault-related objects  (marker, fault sticks, modeled objects like triangulated surface)_
@@ -585,10 +585,10 @@ Total number of schemas in this group-type: 1
 
 # Other Reports
 
-### Supported File Formats
+### Example File Formats
 
 
-* [Table of `work-product-component` types with supported bulk file formats](work-product-component/README.md)
+* [Table of `work-product-component` types with example bulk file formats](work-product-component/README.md)
 
 ### Indexer Hints Summary
 

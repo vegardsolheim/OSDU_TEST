@@ -140,7 +140,10 @@ The above different data quality rules can then be aggregated into a rule-set fo
 ```json
 {
   "data": {
-    "DataRuleSetID": "namespace:reference-data--QualityDataRuleSet:QualityDataRuleSet1-SourceRockScreening",
+    "Name": "Ruleset for osdu:wks:DDMSDatasets",
+    "DataRuleSetIDs": [
+      "namespace:reference-data--QualityDataRuleSet:QualityDataRuleSet1-SourceRockScreening:"
+    ],
     "DataRules": [
       {
         "DataRuleID": "namespace:reference-data--QualityDataRule:ValidityHI:",
@@ -179,7 +182,7 @@ The above different data quality rules can then be aggregated into a rule-set fo
         "DataRulePurposeClass": "namespace:reference-data--DataRulePurposeType:Warning:"
       }
     ],
-    "EvaluatedKind": "osdu:wks:osdu:wks:DDMSDatasets",
+    "EvaluatedKind": "osdu:wks:DDMSDatasets:",
     "ExtensionProperties": {}
   }
 }
@@ -200,72 +203,88 @@ In this example of TOC Pyrolysis Data, let us say all the rules of validity and 
 
 <summary markdown="span"><code>work-product-component--DataQuality</code> record generated with <code>data.Score</code> = 100% after rule-set execution JSON Schema Fragment Example</summary>
 
-<OsduImportJSON>[`work-product-component-DataQuality` with `data.Score` from Aggregated Single QualityDataRuleSet, Full](work-product-component/DataQuality1.json#only.data.QualityMetric.MetadataScore)</OsduImportJSON>
+<OsduImportJSON>[`work-product-component-DataQuality` with `data.Score` from Aggregated Single QualityDataRuleSet, Full](work-product-component/DataQuality1.json#only.data)</OsduImportJSON>
 
 ```json
-    {
+{
   "data": {
-    "DataRuleSetID": "namespace:reference-data--QualityDataRuleSet:QualityDataRuleSet1-SourceRockScreening:",
+    "Datasets": [
+      "namespace:dataset--AnyDataset:SomeUniqueAnyDatasetID:"
+    ],
+    "Artefacts": [
+      {
+        "RoleID": "namespace:reference-data--ArtefactRole:AdaptedContent:",
+        "ResourceKind": "namespace:source_name:group_type--IndividualType:0.0.0",
+        "ResourceID": "namespace:dataset--AnyDataset:SomeUniqueAnyDatasetID:"
+      }
+    ],
+    "IsExtendedLoad": true,
+    "IsDiscoverable": true,
+    "EvaluatedRecordID": "namespace:work-product-component--SampleAnalyses:53cf0bae-355b-461b-9d60-a6800d451315:",
+    "EvaluatedDDMSDatasets": [
+      "urn://wddms-3/uuid:20840361-adc0-4842-999b-5639bd07bb38"
+    ],
+    "EvaluatedKind": "osdu:wks:group-type--EntityType:2",
     "StartDateTime": "2020-02-13T09:13:15.55Z",
     "DataRules": [
       {
-        "DataRuleID": "namespace:reference-data--QualityDataRule:ValidityHI",
+        "DataRuleID": "namespace:reference-data--QualityDataRule:ValidityHI:",
         "DataRulePurposeTypeID": "namespace:reference-data--DataRulePurposeType:Warning:",
         "DataRuleStatement": "HydrogenIndex should not be negative",
         "Weight": 1,
         "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Validity:"
       },
       {
-        "DataRuleID": "namespace:reference-data--QualityDataRule:ValidityOI",
+        "DataRuleID": "namespace:reference-data--QualityDataRule:ValidityOI:",
         "DataRulePurposeTypeID": "namespace:reference-data--DataRulePurposeType:Warning:",
         "DataRuleStatement": "OxygenIndex should not be outside allowed range",
         "Weight": 1,
         "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Validity:"
       },
       {
-        "DataRuleID": "namespace:reference-data--QualityDataRule:ValidityPI",
+        "DataRuleID": "namespace:reference-data--QualityDataRule:ValidityPI:",
         "DataRulePurposeTypeID": "namespace:reference-data--DataRulePurposeType:Warning:",
         "DataRuleStatement": "ProductionIndex should not be outside allowed range",
         "Weight": 1,
         "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Validity:"
       },
       {
-        "DataRuleID": "namespace:reference-data--QualityDataRule:ValidityS1",
+        "DataRuleID": "namespace:reference-data--QualityDataRule:ValidityS1:",
         "DataRulePurposeTypeID": "namespace:reference-data--DataRulePurposeType:Warning:",
         "DataRuleStatement": "S1 should not be outside allowed range",
         "Weight": 1,
         "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Validity:"
       },
       {
-        "DataRuleID": "namespace:reference-data--QualityDataRule:ValidityS2",
+        "DataRuleID": "namespace:reference-data--QualityDataRule:ValidityS2:",
         "DataRulePurposeTypeID": "namespace:reference-data--DataRulePurposeType:Warning:",
         "DataRuleStatement": "S2 should not be outside allowed range",
         "Weight": 1,
         "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Validity:"
       },
       {
-        "DataRuleID": "namespace:reference-data--QualityDataRule:ValidityS3",
+        "DataRuleID": "namespace:reference-data--QualityDataRule:ValidityS3:",
         "DataRulePurposeTypeID": "namespace:reference-data--DataRulePurposeType:Warning:",
         "DataRuleStatement": "S3 should not be outside allowed range",
         "Weight": 1,
         "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Validity:"
       },
       {
-        "DataRuleID": "namespace:reference-data--QualityDataRule:ValidityTMax",
+        "DataRuleID": "namespace:reference-data--QualityDataRule:ValidityTMax:",
         "DataRulePurposeTypeID": "namespace:reference-data--DataRulePurposeType:Warning:",
         "DataRuleStatement": "TMax should not be outside allowed range",
         "Weight": 1,
         "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Validity:"
       },
       {
-        "DataRuleID": "namespace:reference-data--QualityDataRule:ValidityTOC",
+        "DataRuleID": "namespace:reference-data--QualityDataRule:ValidityTOC:",
         "DataRulePurposeTypeID": "namespace:reference-data--DataRulePurposeType:Warning:",
         "DataRuleStatement": "TOC should not be negative and TOC should not be outside allowed range",
         "Weight": 1,
         "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Validity:"
       },
       {
-        "DataRuleID": "namespace:reference-data--QualityDataRule:ConsistencySourcePotential",
+        "DataRuleID": "namespace:reference-data--QualityDataRule:ConsistencySourcePotential:",
         "DataRulePurposeTypeID": "namespace:reference-data--DataRulePurposeType:Warning:",
         "DataRuleStatement": "TOC and source potential S2 values combination should be consistent",
         "Weight": 2,
@@ -274,61 +293,61 @@ In this example of TOC Pyrolysis Data, let us say all the rules of validity and 
     ],
     "AssessmentResults": [
       {
-        "DataRuleID": "namespace:reference-data--QualityDataRule:ValidityHI",
+        "DataRuleID": "namespace:reference-data--QualityDataRule:ValidityHI:",
         "ExecutionTime": 23.0,
         "AssessmentStateID": "namespace:reference-data--QualityAssessmentState:Pass:",
         "ExtensionProperties": {}
       },
       {
-        "DataRuleID": "namespace:reference-data--QualityDataRule:ValidityOI",
+        "DataRuleID": "namespace:reference-data--QualityDataRule:ValidityOI:",
         "ExecutionTime": 23.0,
         "AssessmentStateID": "namespace:reference-data--QualityAssessmentState:Pass:",
         "ExtensionProperties": {}
       },
       {
-        "DataRuleID": "namespace:reference-data--QualityDataRule:ValidityPI",
+        "DataRuleID": "namespace:reference-data--QualityDataRule:ValidityPI:",
         "ExecutionTime": 23.0,
         "AssessmentStateID": "namespace:reference-data--QualityAssessmentState:Pass:",
         "ExtensionProperties": {}
       },
       {
-        "DataRuleID": "namespace:reference-data--QualityDataRule:ValidityS1",
+        "DataRuleID": "namespace:reference-data--QualityDataRule:ValidityS1:",
         "ExecutionTime": 23.0,
         "AssessmentStateID": "namespace:reference-data--QualityAssessmentState:Pass:",
         "ExtensionProperties": {}
       },
       {
-        "DataRuleID": "namespace:reference-data--QualityDataRule:ValidityS2",
+        "DataRuleID": "namespace:reference-data--QualityDataRule:ValidityS2:",
         "ExecutionTime": 23.0,
         "AssessmentStateID": "namespace:reference-data--QualityAssessmentState:Pass:",
         "ExtensionProperties": {}
       },
       {
-        "DataRuleID": "namespace:reference-data--QualityDataRule:ValidityS2",
+        "DataRuleID": "namespace:reference-data--QualityDataRule:ValidityS2:",
         "ExecutionTime": 23.0,
         "AssessmentStateID": "namespace:reference-data--QualityAssessmentState:Pass:",
         "ExtensionProperties": {}
       },
       {
-        "DataRuleID": "namespace:reference-data--QualityDataRule:ValidityS3",
+        "DataRuleID": "namespace:reference-data--QualityDataRule:ValidityS3:",
         "ExecutionTime": 23.0,
         "AssessmentStateID": "namespace:reference-data--QualityAssessmentState:Pass:",
         "ExtensionProperties": {}
       },
       {
-        "DataRuleID": "namespace:reference-data--QualityDataRule:ValidityTMax",
+        "DataRuleID": "namespace:reference-data--QualityDataRule:ValidityTMax:",
         "ExecutionTime": 23.0,
         "AssessmentStateID": "namespace:reference-data--QualityAssessmentState:Pass:",
         "ExtensionProperties": {}
       },
       {
-        "DataRuleID": "namespace:reference-data--QualityDataRule:ValidityTOC",
+        "DataRuleID": "namespace:reference-data--QualityDataRule:ValidityTOC:",
         "ExecutionTime": 23.0,
         "AssessmentStateID": "namespace:reference-data--QualityAssessmentState:Pass:",
         "ExtensionProperties": {}
       },
       {
-        "DataRuleID": "namespace:reference-data--QualityDataRule:ConsistencySourcePotential",
+        "DataRuleID": "namespace:reference-data--QualityDataRule:ConsistencySourcePotential:",
         "ExecutionTime": 23.0,
         "AssessmentStateID": "namespace:reference-data--QualityAssessmentState:Pass:",
         "ExtensionProperties": {}

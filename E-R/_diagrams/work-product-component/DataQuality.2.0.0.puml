@@ -70,10 +70,6 @@ class "Reference Data Relationships" <<reference-data>> {
 "data.AssessmentResults[].AssessmentStateID" → QualityAssessmentState
 "data.AssessmentResults[].DataRuleID" → QualityDataRule
 ==
-"data.BusinessRules.DataRuleSets[].DataRuleSetID" → QualityDataRuleSet
-==
-"data.BusinessRules.DataRules[].DataRuleID" → QualityDataRule
-==
 "data.DataRuleSetID" → QualityDataRuleSet
 ==
 "data.DataRules[].DataRuleDimensionTypeID" → DataRuleDimensionType
