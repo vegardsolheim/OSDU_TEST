@@ -503,6 +503,12 @@ A few more decorators are declared and in use. The full list is documented using
 [reference-data--OSUJsonExtensions](../../E-R/reference-data/OSDUJsonExtensions.1.0.0.md) catalog. Each of the tags is
 explained by `data.Description`. The scope of the value is given.
 
+Rarely used and not supported in the proposal templates is the `x-osdu-natural-key` tag. It is mainly used to identify
+the properties to derive reference-data record `id` from. In this case the tag value determines the priority, i.e., 0
+for `data.Code` means first choice, 1 for `data.Name` means second choice if the sources do not contain a value
+for `data.Code`. For reference-data OSDU then URL-encodes the values to create the record `id`s,
+see [6.1.1 Record `id`](06-LifecycleProperties.md#611-record-id).
+
 ---
 
 ## Appendix D.4 Schema Upgrade
