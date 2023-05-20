@@ -5,7 +5,7 @@ Please use the arrow keys on your keyboard or the scrollbar below the table to s
 
 There are some interdependencies between different reference value types, which require a specific manifest processing/loading sequence. This sequence is published in &rarr; [IngestionSequence](reference-data/IngestionSequence.json).
 
-**Youngest commit date for all manifests: 2023-05-17T14:19:19+00:00 UTC**
+**Youngest commit date for all manifests: 2023-05-19T15:51:08+00:00 UTC**
 
 |Reference Value Type (Schema Version)|Governance Model|Source Folder|Value Count|Commit SHA|Status|Workbook|Manifest<br>[Sequence No.]|Last Commit Date (UTC)|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -129,7 +129,7 @@ There are some interdependencies between different reference value types, which 
 |MudBaseType:1.0.0|OPEN|Published|4|`192570de`|Committed|&rarr; [MudBaseType.1.0.0.xlsx](../Published/MudBaseType.1.0.0.xlsx)|&rarr; [MudBaseType.1.0.0.json](reference-data/OPEN/MudBaseType.1.0.0.json) [117]|<tt>2023&#8209;01&#8209;27T11:34:12</tt>|
 |MudClass:1.0.0|OPEN|Published|5|`ad1bf0bf`|Committed|&rarr; [MudClass.1.0.0.xlsx](../Published/MudClass.1.0.0.xlsx)|&rarr; [MudClass.1.0.0.json](reference-data/OPEN/MudClass.1.0.0.json) [118]|<tt>2022&#8209;01&#8209;13T16:47:11</tt>|
 |OAuth2FlowType:1.0.0|OPEN|Published|5|`ad1bf0bf`|Committed|&rarr; [OAuth2FlowType.1.0.0.xlsx](../Published/OAuth2FlowType.1.0.0.xlsx)|&rarr; [OAuth2FlowType.1.0.0.json](reference-data/OPEN/OAuth2FlowType.1.0.0.json) [119]|<tt>2022&#8209;07&#8209;01T16:30:40</tt>|
-|OSDUJsonExtensions:1.0.0|FIXED|Published|19|`ad1bf0bf`|Committed|&rarr; [OSDUJsonExtensions.1.0.0.xlsx](../Published/OSDUJsonExtensions.1.0.0.xlsx)|&rarr; [OSDUJsonExtensions.1.0.0.json](reference-data/FIXED/OSDUJsonExtensions.1.0.0.json) [120]|<tt>2022&#8209;06&#8209;22T19:11:26</tt>|
+|OSDUJsonExtensions:1.0.0|FIXED|Published|19|`124dc760`|Committed|&rarr; [OSDUJsonExtensions.1.0.0.xlsx](../Published/OSDUJsonExtensions.1.0.0.xlsx)|&rarr; [OSDUJsonExtensions.1.0.0.json](reference-data/FIXED/OSDUJsonExtensions.1.0.0.json) [120]|<tt>2023&#8209;05&#8209;19T15:51:08</tt>|
 |OSDURegion:1.0.0|LOCAL|Published|4|`ad1bf0bf`|Committed|&rarr; [OSDURegion.1.0.0.xlsx](../Published/OSDURegion.1.0.0.xlsx)|&rarr; [OSDURegion.1.0.0.json](reference-data/LOCAL/OSDURegion.1.0.0.json) [121]|<tt>2021&#8209;03&#8209;16T10:23:02</tt>|
 |ObjectiveType:1.0.0|OPEN|Published|4|`ad1bf0bf`|Committed|&rarr; [ObjectiveType.1.0.0.xlsx](../Published/ObjectiveType.1.0.0.xlsx)|&rarr; [ObjectiveType.1.0.0.json](reference-data/OPEN/ObjectiveType.1.0.0.json) [122]|<tt>2021&#8209;02&#8209;25T14:18:48</tt>|
 |ObligationType:1.0.0|LOCAL|Published|20|`f79b8194`|Committed|&rarr; [ObligationType.1.0.0.xlsx](../Published/ObligationType.1.0.0.xlsx)<br>&nbsp;&nbsp;&nbsp;&nbsp;&rarr; [PPDM Association URL<br>_(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=)|&rarr; [ObligationType.1.0.0.json](reference-data/LOCAL/ObligationType.1.0.0.json) [123]|<tt>2022&#8209;04&#8209;30T14:26:14</tt>|
