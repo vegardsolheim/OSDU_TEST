@@ -18,8 +18,8 @@ A set of data quality rules to assess a specific aspect in the trustworthiness o
 * Link to &rarr; [Generated Schema QualityDataRuleSet.2.0.0.json](../../Generated/reference-data/QualityDataRuleSet.2.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource QualityDataRuleSet.2.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/QualityDataRuleSet.2.0.0.json)
 * Link to &rarr; [Example Record QualityDataRuleSet.2.0.0.json](../../Examples/reference-data/QualityDataRuleSet.2.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
-* Link to worked examples in context &rarr; [Topic: Usage of `work-product-component--DataQuality`](../../Examples/WorkedExamples/DataQuality2/README.md)
 * Link to worked examples in context &rarr; [Topic: Usage of `work-product-component--DataQuality`](../../Examples/WorkedExamples/DataQuality/README.md)
+* Link to worked examples in context &rarr; [Topic: Usage of `work-product-component--DataQuality`](../../Examples/WorkedExamples/DataQuality2/README.md)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
