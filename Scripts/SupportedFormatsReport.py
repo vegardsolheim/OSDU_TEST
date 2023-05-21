@@ -15,10 +15,17 @@ class SupportedFormatsReport(object):
         self.generated = sorted(Utility.find_files(self.GENERATED_WPC, Constants.SCHEMA_ROOT))
         self.report_path = self.SUPPORTED_FORMATS_REPORT_PATH
         self.report_dir = os.path.dirname(self.report_path)
-        self.lines = ['# Supported Bulk Standards']
+        self.lines = ['# Example Formats', '',
+                      'Entities belonging to the work-product-component group-type are usually associated with dataset '
+                      'content, often managed by the File and/or Dataset Service. OSDU promotes industry standard '
+                      'formats to facilitate interoperability. The example formats provide a hint of supported formats. '
+                      'For the very flexible comma-separated values format (csv), please refer to the '
+                      '[OSDU-recommended CSV column definitions]'
+                      '(https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/wikis/'
+                      'Principles-for-Creating-OSDU-CSV-Templates#approved-templates).', '']
         self.__link_to_overview_md()
         self.lines.extend([
-            '| Schema ID (kind) | Description | Supported File Formats / Standards|',
+            '| Schema ID (kind) | Description | Example File Formats / Standards|',
             '|----|----|----|'])
 
 

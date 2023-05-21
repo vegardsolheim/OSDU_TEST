@@ -16829,7 +16829,7 @@
       }
     ],
     "superseded_by": "reference-data--SeismicGeometryType.1.0.1",
-    "superseded_by_latest": "reference-data--SeismicGeometryType.1.0.1"
+    "superseded_by_latest": "reference-data--SeismicGeometryType.1.0.2"
   },
   "reference-data--SeismicGeometryType.1.0.1": {
     "dependencies": [
@@ -16860,7 +16860,39 @@
         "type": "relation"
       }
     ],
-    "superseded_by_latest": "reference-data--SeismicGeometryType.1.0.1"
+    "superseded_by": "reference-data--SeismicGeometryType.1.0.2",
+    "superseded_by_latest": "reference-data--SeismicGeometryType.1.0.2"
+  },
+  "reference-data--SeismicGeometryType.1.0.2": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "SeismicGeometryType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--SeismicGeometryType:1.0.2",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "ParentID",
+        "targetEntity": "SeismicGeometryType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      }
+    ],
+    "superseded_by_latest": "reference-data--SeismicGeometryType.1.0.2"
   },
   "reference-data--SeismicHorizonType.1.0.0": {
     "dependencies": [

@@ -10,7 +10,7 @@ Standard values for the general geometrical layout of the seismic acquisition su
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* **Superseded by** &rarr; [`osdu:wks:reference-data--SeismicGeometryType:1.0.1`](SeismicGeometryType.1.0.1.md)
+* **Superseded by** &rarr; [`osdu:wks:reference-data--SeismicGeometryType:1.0.1`](SeismicGeometryType.1.0.1.md); **latest version**  &rarr; [`osdu:wks:reference-data--SeismicGeometryType:1.0.2`](SeismicGeometryType.1.0.2.md)
 * **Migration Guide (M17)** [`osdu:wks:reference-data--SeismicGeometryType:1.0.0` &rarr; `osdu:wks:reference-data--SeismicGeometryType:1.0.1`](../../Guides/MigrationGuides/M17/SeismicGeometryType.1.0.0.md)
 * Link to &rarr; [Authoring Schema SeismicGeometryType.1.0.0.json](../../Authoring/reference-data/SeismicGeometryType.1.0.0.json)
 * Link to &rarr; [Generated Schema SeismicGeometryType.1.0.0.json](../../Generated/reference-data/SeismicGeometryType.1.0.0.json)
@@ -114,7 +114,7 @@ Standard values for the general geometrical layout of the seismic acquisition su
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
-|data.ParentID &rarr; [SeismicGeometryType](SeismicGeometryType.1.0.1.md)| |string|optional|Parent Id|Resource ID of the parent geometry type in a two-level hierarchy (only one deep permitted).|<code>^[\w\-\.]+:reference-data\-\-SeismicGeometryType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [SeismicGeometryType](SeismicGeometryType.1.0.1.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.ParentID &rarr; [SeismicGeometryType](SeismicGeometryType.1.0.2.md)| |string|optional|Parent Id|Resource ID of the parent geometry type in a two-level hierarchy (only one deep permitted).|<code>^[\w\-\.]+:reference-data\-\-SeismicGeometryType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [SeismicGeometryType](SeismicGeometryType.1.0.2.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
@@ -128,25 +128,25 @@ Standard values for the general geometrical layout of the seismic acquisition su
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for SeismicGeometryType.1.0.1
+# Reference Values for SeismicGeometryType.1.0.2
 
-* **Note:** The example records refer to a newer schema version SeismicGeometryType.1.0.1.
+* **Note:** The example records refer to a newer schema version SeismicGeometryType.1.0.2.
 * Status: Published
 * Governance: OPEN
 * The table below shows all 8 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [SeismicGeometryType](../../ReferenceValues/Manifests/reference-data/OPEN/SeismicGeometryType.1.0.1.json).
-* Link to the reference value workbook for &rarr; [SeismicGeometryType.1.0.1.xlsx](../../ReferenceValues/Published/SeismicGeometryType.1.0.1.xlsx).
+* Link to the full reference value manifest for &rarr; [SeismicGeometryType](../../ReferenceValues/Manifests/reference-data/OPEN/SeismicGeometryType.1.0.2.json).
+* Link to the reference value workbook for &rarr; [SeismicGeometryType.1.0.2.xlsx](../../ReferenceValues/Published/SeismicGeometryType.1.0.2.xlsx).
 
-|`id` with prefix `namespace:reference-data--SeismicGeometryType:`|Code|Name|Alias|Description|Source|CommitDate|InactiveIndicator|ParentID|AttributionAuthority|AttributionPublication|
-|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|2D|2D|2D|-|Receivers and energy sources roughly colinear in single line near Earth&#x27;s surface.|Workbook ReferenceValues/Published/SeismicGeometryType.1.0.1.xlsx; commit SHA 567ded37.|2023-02-21T08:13:54+00:00|-|-|-|-|
-|3D.MultiAzimuth|3D.MultiAzimuth|3D Multi-Azimuth|-|3D acquisition with a design involving at least 3 narrow azimuth surveys that cover the same survey area. The data is then combined during processing.|Workbook ReferenceValues/Published/SeismicGeometryType.1.0.1.xlsx; commit SHA 90410774.|2023-02-21T09:54:44+00:00|-|3D|SEG|https://wiki.seg.org/wiki/Acquisition|
-|3D.NarrowAzimuth|3D.NarrowAzimuth|3D Narrow Azimuth|-|3D acquisition where one ship tows streamers and deploys airguns.|Workbook ReferenceValues/Published/SeismicGeometryType.1.0.1.xlsx; commit SHA 567ded37.|2023-02-21T08:13:54+00:00|-|3D|SEG|https://wiki.seg.org/wiki/Acquisition|
-|3D.ParallelGeometry|3D.ParallelGeometry|3D Parallel Geometry|-|3D acquisition where the ship sails a series of parallel lines.|Workbook ReferenceValues/Published/SeismicGeometryType.1.0.1.xlsx; commit SHA 567ded37.|2023-02-21T08:13:54+00:00|-|3D|SEG|https://wiki.seg.org/wiki/Acquisition|
-|3D.WideAzimuth|3D.WideAzimuth|3D Wide-Azimuth|-|3D acquisition with at least two source ships and one receiver ship are used, where one will tow streamers and one deploys the airguns. The goal is to increase the range of offsets for each source-receiver pair. This technique is commonly used for sub-salt imaging.|Workbook ReferenceValues/Published/SeismicGeometryType.1.0.1.xlsx; commit SHA 567ded37.|2023-02-21T08:13:54+00:00|-|3D|SEG|https://wiki.seg.org/wiki/Acquisition|
-|3D|3D|3D|-|Receivers and energy source distributed spatially near Earth&#x27;s surface.|Workbook ReferenceValues/Published/SeismicGeometryType.1.0.1.xlsx; commit SHA 567ded37.|2023-02-21T08:13:54+00:00|-|-|-|-|
-|4D|~~4D~~|~~4D~~|~~-~~|~~DEPRECATED: Do not use this value, instead please use the specific geometry types for the survey. Express the time-lapse context via the SeismicAcquisitionSurvey&#x27;s data.PrecedingTimeLapseSurveyID relationship. Previously: &#x27;Recorded intentionally with time lapse.&#x27;~~|~~Workbook ReferenceValues/Published/SeismicGeometryType.1.0.1.xlsx; commit SHA 567ded37.~~|~~2023-02-21T08:13:54+00:00~~|~~True~~|~~-~~|~~-~~|~~-~~|
-|Borehole|Borehole|Borehole|-|Receivers and/or energy sources in wellbore(s).|Workbook ReferenceValues/Published/SeismicGeometryType.1.0.1.xlsx; commit SHA 567ded37.|2023-02-21T08:13:54+00:00|-|-|-|-|
+|`id` with prefix `namespace:reference-data--SeismicGeometryType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|AttributionPublication|InactiveIndicator|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|2D|2D|2D|-|Receivers and energy sources roughly colinear in single line near Earth&#x27;s surface.|OSDU|Workbook ReferenceValues/Published/SeismicGeometryType.1.0.2.xlsx; commit SHA aa694957.|2023-05-17T14:19:19+00:00|-|-|
+|3D.MultiAzimuth|3D.MultiAzimuth|3D.Multi azimuth|-|3D acquisition with a design involving at least 3 narrow azimuth surveys that cover the same survey area. The data is then combined during processing.|SEG|Workbook ReferenceValues/Published/SeismicGeometryType.1.0.2.xlsx; commit SHA aa694957.|2023-05-17T14:19:19+00:00|https://wiki.seg.org/wiki/Acquisition|-|
+|3D.NarrowAzimuth|3D.NarrowAzimuth|3D.Narrow azimuth|-|3D acquisition where one ship tows streamers and deploys airguns.|SEG|Workbook ReferenceValues/Published/SeismicGeometryType.1.0.2.xlsx; commit SHA aa694957.|2023-05-17T14:19:19+00:00|https://wiki.seg.org/wiki/Acquisition|-|
+|3D.ParallelGeometry|3D.ParallelGeometry|3D.Parallel geometry|-|3D acquisition where the ship sails a series of parallel lines.|SEG|Workbook ReferenceValues/Published/SeismicGeometryType.1.0.2.xlsx; commit SHA aa694957.|2023-05-17T14:19:19+00:00|https://wiki.seg.org/wiki/Acquisition|-|
+|3D.WideAzimuth|3D.WideAzimuth|3D.Wide azimuth|-|3D acquisition with at least two source ships and one receiver ship are used, where one will tow streamers and one deploys the airguns. The goal is to increase the range of offsets for each source-receiver pair. This technique is commonly used for sub-salt imaging.|SEG|Workbook ReferenceValues/Published/SeismicGeometryType.1.0.2.xlsx; commit SHA aa694957.|2023-05-17T14:19:19+00:00|https://wiki.seg.org/wiki/Acquisition|-|
+|3D|3D|3D|-|In three-dimensional (3D) reflection seismic surveying the sound detectors (numbering up to a thousand or more) are spread out over an area and the sound source is moved from location to location through the area. 3D seismic programs are generally a uniform and evenly spaced grid of lines.|OSDU|Workbook ReferenceValues/Published/SeismicGeometryType.1.0.2.xlsx; commit SHA aa694957.|2023-05-17T14:19:19+00:00|-|-|
+|4D|~~4D~~|~~4D~~|~~-~~|~~Recorded intentionally with time lapse.~~|~~OSDU~~|~~Workbook ReferenceValues/Published/SeismicGeometryType.1.0.2.xlsx; commit SHA aa694957.~~|~~2023-05-17T14:19:19+00:00~~|~~-~~|~~True~~|
+|Borehole|Borehole|Borehole|-|Receivers and/or energy sources in wellbore(s).|OSDU|Workbook ReferenceValues/Published/SeismicGeometryType.1.0.2.xlsx; commit SHA aa694957.|2023-05-17T14:19:19+00:00|-|-|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -171,6 +171,7 @@ Standard values for the general geometrical layout of the seismic acquisition su
 | Referred to by | [SeismicAcquisitionSurvey.1.2.0](../master-data/SeismicAcquisitionSurvey.1.2.0.md) | SeismicGeometryTypeID | one |  |
 | Referred to by | [SeismicAcquisitionSurvey.1.3.0](../master-data/SeismicAcquisitionSurvey.1.3.0.md) | SeismicGeometryTypeID | one |  |
 | Referred to by | [SeismicGeometryType.1.0.1](SeismicGeometryType.1.0.1.md) | ParentID | one |  |
+| Referred to by | [SeismicGeometryType.1.0.2](SeismicGeometryType.1.0.2.md) | ParentID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

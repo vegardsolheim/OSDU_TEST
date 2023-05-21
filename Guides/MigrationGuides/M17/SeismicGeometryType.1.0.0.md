@@ -30,8 +30,10 @@ Changes between [osdu:wks:reference-data--SeismicGeometryType:1.0.0](../../../E-
 
 # Value Spreadsheet and Manifest
 
-* [Reference value workbook SeismicGeometryType.1.0.1.xlsx](../../../ReferenceValues/Published/SeismicGeometryType.1.0.1.xlsx)
-* [Manifest record SeismicGeometryType.1.0.1.json](../../../ReferenceValues/Manifests/reference-data/OPEN/SeismicGeometryType.1.0.1.json)
+Superseded yet again by M19 changes
+
+* [Reference value workbook SeismicGeometryType.1.0.2.xlsx](../../../ReferenceValues/Published/SeismicGeometryType.1.0.2.xlsx)
+* [Manifest record SeismicGeometryType.1.0.2.json](../../../ReferenceValues/Manifests/reference-data/OPEN/SeismicGeometryType.1.0.2.json)
 
 [Back to TOC](#TOC)
 
