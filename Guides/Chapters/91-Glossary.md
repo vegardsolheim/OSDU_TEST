@@ -38,7 +38,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
     &rarr; _OSDU types/schemas:_ [reference-data--ActivityOutcomeDetail](../../E-R/reference-data/ActivityOutcomeDetail.1.0.0.md)
 <a name="Activity-Plan"></a>
 * **Activity Plan**<br>
-  (OSDU entity type **ActivityPlan** in group-type master-data) Description: _Information about a series of planned activities._<br>
+  (OSDU entity type **ActivityPlan** in group-type master-data) Description: _Information about a series of well-planning activities._<br>
     &rarr; _OSDU types/schemas:_ [master-data--ActivityPlan](../../E-R/master-data/ActivityPlan.1.2.0.md)
 <a name="Activity-Status"></a>
 * **Activity Status**<br>

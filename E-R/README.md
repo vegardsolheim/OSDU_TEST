@@ -144,7 +144,7 @@ Total number of schemas in this group-type: 6
 
 Total number of schemas in this group-type: 50
 
-* [ActivityPlan.1.2.0](master-data/ActivityPlan.1.2.0.md) &mdash; _Information about a series of planned activities._
+* [ActivityPlan.1.2.0](master-data/ActivityPlan.1.2.0.md) &mdash; _Information about a series of well-planning activities._
 * [ActivityTemplate.1.1.0](master-data/ActivityTemplate.1.1.0.md) &mdash; _Description of one type of activity, e.g., a work-step in a workflow._
 * [ActivityTemplateArc.1.1.0](master-data/ActivityTemplateArc.1.1.0.md) &mdash; _An 'arc' establishing a link between ActivityTemplate output and input parameters._
 * [Agreement.1.1.0](master-data/Agreement.1.1.0.md) &mdash; _A contract or other covenant between Company and counterparties which is relevant to the data universe because it includes terms governing use of data._
