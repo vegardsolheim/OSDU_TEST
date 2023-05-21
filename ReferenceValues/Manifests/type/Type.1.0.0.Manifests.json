@@ -1034,7 +1034,7 @@
       },
       "data": {
         "Name": "ActivityPlan",
-        "Description": "Information about a series of planned activities.",
+        "Description": "Information about a series of well-planning activities.",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/ActivityPlan.1.2.0.json",
         "SchemaKind": "osdu:wks:master-data--ActivityPlan:1.2.0",
