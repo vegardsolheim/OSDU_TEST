@@ -220,10 +220,18 @@
               "x-osdu-attribution-publication": "The OSDU Data Platform",
               "x-osdu-attribution-revision": "evergreen"
             },
+            "DataQCReviewerName": {
+              "type": "string",
+              "title": "Data QC Reviewer Name",
+              "description": "Name of the individual that approved the quality check for the data",
+              "x-osdu-attribution-authority": "The Open Group",
+              "x-osdu-attribution-publication": "The OSDU Data Platform",
+              "x-osdu-attribution-revision": "evergreen"
+            },
             "DataQCName": {
               "type": "string",
               "title": "Data QC Name",
-              "description": "Name of the individual that approved the quality check for the data",
+              "description": "DEPRECATED: Superseded by DataQCReviewerName (format and x-osdu-frame-of-reference changed). Name of the individual that approved the quality check for the data",
               "format": "date-time",
               "x-osdu-frame-of-reference": "DateTime",
               "x-osdu-attribution-authority": "The Open Group",

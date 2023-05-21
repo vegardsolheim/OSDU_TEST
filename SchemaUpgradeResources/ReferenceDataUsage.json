@@ -9613,6 +9613,10 @@
       {
         "Path": "data.SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      },
+      {
+        "Path": "data.VerticalMeasurement.VerticalCRSID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
       }
     ],
     "osdu:wks:master-data--Well:1.0.0": [
@@ -44089,6 +44093,10 @@
       {
         "Path": "data.ProjectSpecifications[].UnitOfMeasureID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+      },
+      {
+        "Path": "data.VerticalMeasurement.VerticalMeasurementUnitOfMeasureID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
       }
     ],
     "osdu:wks:master-data--Well:1.0.0": [
@@ -47253,6 +47261,12 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
       }
     ],
+    "osdu:wks:master-data--SurveyProgram:1.2.0": [
+      {
+        "Path": "data.VerticalMeasurement.VerticalMeasurementPathID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      }
+    ],
     "osdu:wks:master-data--Well:1.0.0": [
       {
         "Path": "data.VerticalMeasurements[].VerticalMeasurementPathID",
@@ -47627,6 +47641,12 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
       }
     ],
+    "osdu:wks:master-data--SurveyProgram:1.2.0": [
+      {
+        "Path": "data.VerticalMeasurement.VerticalMeasurementSourceID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      }
+    ],
     "osdu:wks:master-data--Well:1.0.0": [
       {
         "Path": "data.VerticalMeasurements[].VerticalMeasurementSourceID",
@@ -47996,6 +48016,12 @@
       }
     ],
     "osdu:wks:master-data--SeismicAcquisitionSurvey:1.4.0": [
+      {
+        "Path": "data.VerticalMeasurement.VerticalMeasurementTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      }
+    ],
+    "osdu:wks:master-data--SurveyProgram:1.2.0": [
       {
         "Path": "data.VerticalMeasurement.VerticalMeasurementTypeID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"

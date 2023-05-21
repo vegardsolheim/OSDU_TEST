@@ -5812,6 +5812,12 @@
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
             }
           ],
+          "osdu:wks:master-data--SurveyProgram:1.2.0": [
+            {
+              "Path": "data.VerticalMeasurement.VerticalMeasurementPathID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
+          ],
           "osdu:wks:master-data--Well:1.0.0": [
             {
               "Path": "data.VerticalMeasurements[].VerticalMeasurementPathID",
@@ -6077,8 +6083,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA 271ff436.",
-        "CommitDate": "2023-05-18T11:05:11+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA 7addae3e.",
+        "CommitDate": "2023-05-19T08:03:21+00:00"
       }
     },
     {
@@ -6286,6 +6292,12 @@
             }
           ],
           "osdu:wks:master-data--SeismicAcquisitionSurvey:1.4.0": [
+            {
+              "Path": "data.VerticalMeasurement.VerticalMeasurementTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
+          ],
+          "osdu:wks:master-data--SurveyProgram:1.2.0": [
             {
               "Path": "data.VerticalMeasurement.VerticalMeasurementTypeID",
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
@@ -6664,8 +6676,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA 271ff436.",
-        "CommitDate": "2023-05-18T11:05:11+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA 7addae3e.",
+        "CommitDate": "2023-05-19T08:03:21+00:00"
       }
     }
   ]

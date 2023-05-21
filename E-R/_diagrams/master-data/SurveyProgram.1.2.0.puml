@@ -58,11 +58,19 @@ class "Play" <<master-data>>
 "GeoContexts[]" --> "1" "Play" : "PlayID"
 class "Prospect" <<master-data>>
 "GeoContexts[]" --> "1" "Prospect" : "ProspectID"
+class "Rig" <<master-data>>
+abstract "VerticalMeasurement" <<nested>>
+"SurveyProgram" *-- "1" "VerticalMeasurement"
+"VerticalMeasurement" --> "1" "Rig" : "VerticalReferenceEntityID"
+class "Well" <<master-data>>
+"VerticalMeasurement" --> "1" "Well" : "VerticalReferenceEntityID"
 class "Wellbore" <<master-data>>
 "SurveySections[]" --> "1" "Wellbore" : "WellboreID"
+"VerticalMeasurement" --> "1" "Wellbore" : "VerticalReferenceEntityID"
 "SurveyProgram" --> "1" "Wellbore" : "WellboreID"
 class "WellboreTrajectory" <<work-product-component>>
 "SurveySections[]" --> "1" "WellboreTrajectory" : "WellboreTrajectoryID"
+"VerticalMeasurement" --> "1" "WellboreTrajectory" : "WellboreTVDTrajectoryID"
 
 class "Reference Data Relationships" <<reference-data>> {
 ==
@@ -113,6 +121,12 @@ class "Reference Data Relationships" <<reference-data>> {
 "data.TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID" → ValueChainStatusType
 "data.TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona" → WorkflowPersonaType
 "data.TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage" → WorkflowUsageType
+==
+"data.VerticalMeasurement.VerticalCRSID" → CoordinateReferenceSystem
+"data.VerticalMeasurement.VerticalMeasurementPathID" → VerticalMeasurementPath
+"data.VerticalMeasurement.VerticalMeasurementSourceID" → VerticalMeasurementSource
+"data.VerticalMeasurement.VerticalMeasurementTypeID" → VerticalMeasurementType
+"data.VerticalMeasurement.VerticalMeasurementUnitOfMeasureID" → UnitOfMeasure
 }
 "SurveyProgram" .up.> "Reference Data Relationships"
 abstract "AbstractMaster" <<Abstraction>>

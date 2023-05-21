@@ -32,7 +32,24 @@ Example: `"partition-id:work-product-component--WellLog:16461acd-687c-421f-ae08-
 the Storage API does not require the `id` to be populated in the `PUT /records` request. In such a case the system
 assigns a unique `id`. This feature is exploited in the case of surrogate keys in manifest records.
 
-For references to the Storage Service, please refer to [Appendix A.2 OSDU System Services](90-References.md#appendix-a2-osdu-system-services).
+If natural keys are used as unique object identifier, please keep in mind that the `id` value must not contain
+characters ather than alphanumeric and underscore (`[a-zA-Z0-9_]`), dot (`.`), colon (`:`) and the URL-encoding
+character, the percent symbol (`%`).
+
+All reference-data types, with few exceptions like
+[PropertyType](../../ReferenceValues/Manifests/reference-data/OPEN/PropertyType.1.0.0.json), use natural keys as
+unique object identifier. The id values are derived from either `data.Code` or `data.Name`. If the `id` is derived this
+way, the `data.Code` or `data.Name` **_must_** be [URL-encoded](https://en.wikipedia.org/wiki/URL_encoding). Contrary
+to the [RFC 3986](https://datatracker.ietf.org/doc/html/rfc3986#section-2.2) reserved character list, the colon is
+permitted in `id`s unencoded. In Python, for example, this code is used:
+
+> `urllib.parse.quote(in_code, safe=':', encoding='utf-8')`
+
+As an example, please note that, as a consequence, the Energistics unit `%` has the
+record `"id": "patition-id:reference-data--UnitOfMeasure:%25"`.
+
+For references to the Storage Service, please refer
+to [Appendix A.2 OSDU System Services](90-References.md#appendix-a2-osdu-system-services).
 
 ### 6.1.2 Record `kind`
 
@@ -51,18 +68,19 @@ The `kind`, or schema id, consists of four parts separated by a colon `:`
    entity type names, separated by a double-dash `--` separator. This part of the kind appears in the `id` as second
    part, see above. The entity type identifier is used to constrain the target object types in relationships (via a
    regular expression value associated with the `pattern` JSON schema keyword in the schema definition).
-4. The semantic version number of the schema. This is a three-part number separated by dots `.`. See also the 
+4. The semantic version number of the schema. This is a three-part number separated by dots `.`. See also the
    [semantic version website](https://semver.org). <br>**Note:** The version number is composed of
    `{major}.{minor}.{patch}`numbers. In OSDU the `{major}` version `"0"` is understood as an **_experimental_** schema,
    which is by definition treated as in status `DEVELOPMENT`. It is not recommended to use such schemas in production as
    the schema content may change in place and require re-indexing.
 
-For references to the Schema Service, please refer to [Appendix A.2 OSDU System Services](90-References.md#appendix-a2-osdu-system-services).
+For references to the Schema Service, please refer
+to [Appendix A.2 OSDU System Services](90-References.md#appendix-a2-osdu-system-services).
 
 ### 6.1.3 Record `version`
 
 The record `version` is a long integer, which is set by the system on record creation or update. The version changes if
-any changes to the `data` block are made using Storage `PUT /records`. The version number passed to the PUT request is 
+any changes to the `data` block are made using Storage `PUT /records`. The version number passed to the PUT request is
 ignored. Using the Storage PATCH API may keep the version `unchanged`.
 
 ### 6.1.4 Record `data` Block
@@ -110,7 +128,7 @@ The following properties are set by the system and describe the record version's
 
 This optional system property is relevant for derivatives, i.e. records, which are not directly ingested. The list of
 exact `object_id:version_number` determine the sources, from which the current record is derived and therefore is
-required to inherit the legal tags. The description for `ancestry.parents[]` reads as follows: 
+required to inherit the legal tags. The description for `ancestry.parents[]` reads as follows:
 > _An array of none, one or many entity references
 of 'direct parents' in the data platform, which mark the current record as a derivative. In contrast to other
 relationships, the source record version is required. During record creation or update the ancestry.parents[]
@@ -218,11 +236,11 @@ values.
 | Suitable    | A record has been deemed acceptable for general business use due to its adequate level of known quality even though it may contain minor quality issues. Use does not pose a significant business risk.                                           |
 | Unsuitable  | A record has been deemed unacceptable for general business use due to known or assumed quality issues. Use can pose a business risk.                                                                                                              |
 | Unevaluated | A record's quality and suitability for business use has not been assessed by a data quality process or otherwise assumed. "Unevaluated" is used as the "absent value" for Technical Assurance.                                                    |
- 
+
 **Table 1**. Technical Assurance reference values as of M12 in order of highest to lowest in data quality.
 
 The above values are used in `data.TechnicalAssuranceTypeID` (master-data)
-and `data.TechnicalAssurances[].TechnicalAssuranceTypeID` (work-product-component). The values represent relationships 
+and `data.TechnicalAssurances[].TechnicalAssuranceTypeID` (work-product-component). The values represent relationships
 to [`osdu:wks:reference-data--TechnicalAssuranceType:1.0.0`](../../E-R/reference-data/TechnicalAssuranceType.1.0.0.md)
 records.
 
@@ -233,9 +251,9 @@ assigned to Work Product Components (interpreted data products), while maintaini
 which are less volatile in their life cycle.  
 The following changes were made in M12 to achieve this:
 
-1. Deprecated `TechnicalAssuranceID` in [`AbstractCommonResources`](../../E-R/abstract/AbstractCommonResources.1.0.0.md) 
+1. Deprecated `TechnicalAssuranceID` in [`AbstractCommonResources`](../../E-R/abstract/AbstractCommonResources.1.0.0.md)
    (schema) (added with M10).
-2. Added `TechnicalAssuranceTypeID` to `AbstractMaster` (versions [1.0.0](../../E-R/abstract/AbstractMaster.1.0.0.md) 
+2. Added `TechnicalAssuranceTypeID` to `AbstractMaster` (versions [1.0.0](../../E-R/abstract/AbstractMaster.1.0.0.md)
    and [1.1.0](../../E-R/abstract/AbstractMaster.1.1.0.md), same change to both). This reflects
    the different style of ‘mastering’ for master-data. We do not need the full context here as we would want to have
    with work-product-components.
@@ -258,15 +276,16 @@ Additional context that can be captured with Technical Assurance on WPCs:
 
 * **'Reviewers'** - One or more reviewers (roles and/or individuals) that contributed to the Technical Assurance
   determination
-* **'AcceptableUse'** & **'UnacceptableUse'** - suggested workflows that the Technical Assurance value supports or should not be
+* **'AcceptableUse'** & **'UnacceptableUse'** - suggested workflows that the Technical Assurance value supports or
+  should not be
   assumed to be acceptable for (e.g., Trace data is “Trusted” for seismic processing and use with seismic processors,
   but the Technical Assurance value of Trusted does not imply the data is trusted for general seismic interpretation).
 * **'EffectiveDate'** - Date for when the Technical Assurance value was determined
 * **'Comment'** - Any additional context for the determination of Technical Assurance
 
-The array usage of the [AbstractTechnicalAssurance](../../E-R/abstract/AbstractTechnicalAssurance.1.0.0.md) in 
-[AbstractWPCGroupType](../../E-R/abstract/AbstractWPCGroupType.1.0.0.md) implies the possibility of contradicting 
-`data.TechnicalAssurances[]` members. 
+The array usage of the [AbstractTechnicalAssurance](../../E-R/abstract/AbstractTechnicalAssurance.1.0.0.md) in
+[AbstractWPCGroupType](../../E-R/abstract/AbstractWPCGroupType.1.0.0.md) implies the possibility of contradicting
+`data.TechnicalAssurances[]` members.
 
 **Recommendation:**
 
@@ -282,7 +301,7 @@ not intended to represent every use case.
 
 #### 6.3.3.1 Example: Well and wellbore data
 
-In large organizations, the well and wellbore metadata may vary in quality from business unit to business unit.  
+In large organizations, the well and wellbore metadata may vary in quality from business unit to business unit.
 
 Let’s consider a simple example with two business units:
 
@@ -296,7 +315,7 @@ both Business Units A and B would be acceptable.
 **Use Case 2**: The company is generating a map of all the wells it operates and the surface locations of each. In this
 case, Business Unit A’s data would be acceptable, but Business Unit B’s data would not.
 
-In the above scenarios, the data would be captured in Persisted Collections by business unit. 
+In the above scenarios, the data would be captured in Persisted Collections by business unit.
 
 The technical assurance would be associated with each set of data as shown below:
 
@@ -320,7 +339,8 @@ The technical assurance would be associated with each set of data as shown below
 | `AcceptableUsage`          | `WorkflowUsage`: Global Well Count reporting <br>`WorkflowPersona`: Any                                          |
 | `UnacceptableUsage`        | `WorkflowUsage`: Well location mapping, Well trajectory planning, collision avoidance <br>`WorkflowPersona`: Any |
 
-If a subsequent collection is created that includes data from both business units, the Technical Assurance for the entire dataset would be the same as the least trusted – in this case, Business Unit B.
+If a subsequent collection is created that includes data from both business units, the Technical Assurance for the
+entire dataset would be the same as the least trusted – in this case, Business Unit B.
 
 #### 6.3.3.2 Example: Seismic Processing to Seismic Interpretation
 
@@ -332,9 +352,11 @@ another persona. Let’s consider a simple example of the following two personas
 * **Persona B**: A seismic interpreter is ready to receive and interpret on trusted seismic volumes, but the volumes
   that should be used are dependent upon the activity or workflow.
 
-**Use Case 1**: The seismic interpreter wants to use the latest seismic volume that has been generated, QC’d, and finalized for general seismic interpretation (full stack volume).
+**Use Case 1**: The seismic interpreter wants to use the latest seismic volume that has been generated, QC’d, and
+finalized for general seismic interpretation (full stack volume).
 
-Only 1 of the 45 volumes were identified or recommended for this use.  Since there is only one volume, or record, we could achieve this by updating the Work Product Component record with: 
+Only 1 of the 45 volumes were identified or recommended for this use. Since there is only one volume, or record, we
+could achieve this by updating the Work Product Component record with:
 
 *Technical Assurance*:
 
@@ -344,10 +366,13 @@ Only 1 of the 45 volumes were identified or recommended for this use.  Since the
 | `AcceptableUsage`          | `WorkflowUsage`: Seismic Interpretation<br> `WorkflowPersona`: Seismic Interpreter |
 | `UnacceptableUsage`        | `WorkflowUsage`: None                                                              |
 
-Using the PersistentCollection method could also be used, but in this example likely would have required unnecessary overhead. 
+Using the PersistentCollection method could also be used, but in this example likely would have required unnecessary
+overhead.
 
-**Use Case 2**: The seismic interpreter wants to use the latest trusted seismic volumes that have been generated and finalized for direct hydrocarbon indicator (DHI) analysis. 
-Only 6 of the 45 seismic volumes are recommended for this use and were indicated by the following Technical Assurance update on a PersistentCollection record.
+**Use Case 2**: The seismic interpreter wants to use the latest trusted seismic volumes that have been generated and
+finalized for direct hydrocarbon indicator (DHI) analysis.
+Only 6 of the 45 seismic volumes are recommended for this use and were indicated by the following Technical Assurance
+update on a PersistentCollection record.
 
 *Technical Assurance*:
 
@@ -425,7 +450,7 @@ recommended to be used by the Stratigrapher for wellbore stratigraphy.
 ### 6.4.1 Relationship Property Definition in the Schema
 
 Relationships in OSDU are defined as string properties. Generally, OSDU expects relationships to specific target types.
-Example: WellLog refers to the 'parent' Wellbore via the `data.WellboreID` string property. Expand the example section 
+Example: WellLog refers to the 'parent' Wellbore via the `data.WellboreID` string property. Expand the example section
 below and notice:
 
 1. Property name definition `WellboreID` — OSDU convention is to suffix relationships with `ID` or to-many relationships
@@ -433,7 +458,8 @@ below and notice:
 2. Property `type` is defined as `string`.
 3. A `pattern` definition with a regex expression to validate the correctness of the target object during schema
    validation.
-4. A proprietary OSDU JSON schema extension tag `x-osdu-relationship`, (more details in [Appendix D.3.2 `x-osdu-relationship` - Relationship Decorators](93-OSDU-Schemas.md#appendix-d32-x-osdu-relationship-relationship-decorators))
+4. A proprietary OSDU JSON schema extension tag `x-osdu-relationship`, (more details
+   in [Appendix D.3.2 `x-osdu-relationship` - Relationship Decorators](93-OSDU-Schemas.md#appendix-d32-x-osdu-relationship-relationship-decorators))
 
 <details>
 
@@ -467,7 +493,7 @@ below and notice:
 
 </details>
 
-Further example sections below: 
+Further example sections below:
 <details>
 
 <summary markdown="span">A to-many relationship from SeismicHorizon to many SeismicLineGeometry instances.</summary>
@@ -598,9 +624,11 @@ OSDU uses the following convention to encode relationships in Storage data recor
                                     Mind the training colon :
 ```
 
-where 
+where
+
 * `{{record-id}}` is the target record's `id` (system property); see [6.1.1 Record `id`](#611-record-id), and
-* `{{record-version}}` is the target record's `version` (system property); see [6.1.3 Record `version`](#613-record-version).
+* `{{record-version}}` is the target record's `version` (system property);
+  see [6.1.3 Record `version`](#613-record-version).
 
 Following the different relationship definitions in the schema above, below the corresponding record examples:
 
@@ -690,7 +718,7 @@ Following the different relationship definitions in the schema above, below the 
 
 The examples above all use references to the latest version. Explicit version specification is optional for all OSDU
 relationships, except for the legal relationship in `ancestry.parents[]`, here the parent records'
-`id` and `version` are required : `{{record-id}}:{{record-version}}`. See also 
+`id` and `version` are required : `{{record-id}}:{{record-version}}`. See also
 [6.1.8 Record `ancestry`](#618-record-ancestry).
 
 > **_Mind the trailing colon for relationships to the latest record version!_**

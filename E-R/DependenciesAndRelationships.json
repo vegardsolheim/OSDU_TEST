@@ -11731,7 +11731,8 @@
   "master-data--SurveyProgram.1.2.0": {
     "dependencies": [
       "AbstractMaster.1.2.0",
-      "AbstractProject.1.0.0"
+      "AbstractProject.1.0.0",
+      "AbstractFacilityVerticalMeasurement.1.0.0"
     ],
     "entity_name": "SurveyProgram",
     "group": "master-data",
@@ -11763,6 +11764,13 @@
         "targetEntity": "Wellbore",
         "targetGroup": "master-data",
         "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "VerticalMeasurement",
+        "targetEntity": "AbstractFacilityVerticalMeasurement.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
       },
       {
         "cardinality": "*",
