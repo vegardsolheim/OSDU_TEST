@@ -1008,7 +1008,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
   The system property `id` uniquely defining an OSDU resource (object).
   1. data-partition-id (or namespace) identifies an OSDU implementation instance.
   2. type identifies an OSDU Type consisting of a group-type and an IndividualType, e.g. master-data--Well
-  3. UniqueObjectKey
+  3. UniqueObjectKey - in case of natural key derived ids, the natural key must be URL-encoded.
 
   The instance version is stored separately in the system property `version`.
   In references or relationships the four components above are joined by a colon `:`. The data-partition-id, Type and UniqueObjectKey identify an OSDU Resource Object. Adding the Version identifies an OSDU Resource Object Version. When leaving a version unspecified, the latest version is implied.
@@ -1296,6 +1296,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **National Recreation Area**<br>
   (GeoPoliticalEntityType) Area governed by a National Recreation Area-like related system. National Recreation Area is represented as GeoPoliticalEntityType in OSDU.<br>
     &rarr; _OSDU types/schemas:_ [AbstractGeoPoliticalContext](../../E-R/abstract/AbstractGeoPoliticalContext.1.0.0.md), [master-data--GeoPoliticalEntity](../../E-R/master-data/GeoPoliticalEntity.1.0.0.md)
+<a name="Natural-Key"></a>
+* **Natural Key**<br>
+  (Identifier) A unique key, used also outside ot the OSDU platform, to identify an object in Storage.<br>
+    &rarr; _Schema Usage Guide:_ [Appendix D.3.7 Other Decorators](93-OSDU-Schemas.md#appendix-d37-other-decorators)
 <a name="Non-hydrocarbon"></a>
 * **Non-hydrocarbon**<br>
   (PlayType) This Play Type does not have hydrocarbons as the main objective. Examples are geothermal, potash, uranium and sulphur. Non-hydrocarbon is represented as PlayType in OSDU.<br>
@@ -2045,8 +2049,8 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
     &rarr; _OSDU types/schemas:_ [reference-data--SeismicGatherType](../../E-R/reference-data/SeismicGatherType.1.0.0.md)
 <a name="Seismic-Geometry-Type"></a>
 * **Seismic Geometry Type**<br>
-  (OSDU entity type **SeismicGeometryType** in group-type reference-data) Description: _Standard values for the general geometrical layout of the seismic acquisition survey.  This can be a hierarchical value (via data.ParentID).  The top value is like 2D, 3D, Borehole, Passive.  More specific values are constructed like 3D.NarrowAzimuth, 3D.WideAzimuth._<br>
-    &rarr; _OSDU types/schemas:_ [reference-data--SeismicGeometryType](../../E-R/reference-data/SeismicGeometryType.1.0.1.md)
+  (OSDU entity type **SeismicGeometryType** in group-type reference-data) Description: _The general geometrical layout of sources and receivers in a seismic acquisition survey._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--SeismicGeometryType](../../E-R/reference-data/SeismicGeometryType.1.0.2.md)
 <a name="Seismic-Horizon"></a>
 * **Seismic Horizon**<br>
   (OSDU entity type **SeismicHorizon** in group-type work-product-component) Description: _A set of picks related to seismic processing geometry which define a surface.  The geometry used is referenced by the Interpretation Project._<br>
