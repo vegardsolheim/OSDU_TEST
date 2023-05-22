@@ -2,9 +2,9 @@
 
 [[_TOC_]]
 
-# Migration to `osdu:wks:work-product-component--DataQuality:1.3.0`
+# Migration to `osdu:wks:work-product-component--DataQuality:2.0.0`
 
-Changes between [osdu:wks:work-product-component--DataQuality:1.2.0](../../../E-R/work-product-component/DataQuality.1.2.0.md) and [osdu:wks:work-product-component--DataQuality:1.3.0](../../../E-R/work-product-component/DataQuality.2.0.0.md) are listed below.
+Changes between [osdu:wks:work-product-component--DataQuality:1.2.0](../../../E-R/work-product-component/DataQuality.1.2.0.md) and [osdu:wks:work-product-component--DataQuality:2.0.0](../../../E-R/work-product-component/DataQuality.2.0.0.md) are listed below.
 
 [//]: # "Please do not add any comments below this line. The following lines are auto-generated."
 

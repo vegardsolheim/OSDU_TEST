@@ -9,6 +9,7 @@ This is used to store result from a run of Data Quality Metric Evaluation engine
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--DataQuality:2.0.0`
 * Schema status: DEVELOPMENT
 * Governance Authorities: OSDU
+* **Migration Guide (M19)** [`osdu:wks:work-product-component--DataQuality:1.2.0` &rarr; `osdu:wks:work-product-component--DataQuality:2.0.0`](../../Guides/MigrationGuides/M19/DataQuality.1.2.0.md)
 * Link to &rarr; Proposal workbook [DataQuality.2.0.0.xlsx](../../Proposals/work-product-component/DataQuality.2.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema DataQuality.2.0.0.json](../../Authoring/work-product-component/DataQuality.2.0.0.json)
 * Link to &rarr; [Generated Schema DataQuality.2.0.0.json](../../Generated/work-product-component/DataQuality.2.0.0.json)
