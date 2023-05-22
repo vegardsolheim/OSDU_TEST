@@ -10,6 +10,10 @@ Changes between [osdu:wks:master-data--ActivityPlan:1.1.0](../../../E-R/master-d
 
 # Schema Changes
 
+* Changed Description
+  * Old Description: _Information about a series of planned activities._
+  * New Description: **_Information about a series of well-planning activities._**
+
 |Cumulative Name|Value Type|Title|Description|Migration/Recommendation|
 |-----|-----|-----|-----|-----|
 |_data.NameAliases[]_|_object_|_AbstractAliasNames_|_Alternative names, including historical, by which this master data is/has been known (it should include all the identifiers). Fragment Description: A list of alternative names for an object.  The preferred name is in a separate, scalar property.  It may or may not be repeated in the alias list, though a best practice is to include it if the list is present, but to omit the list if there are no other names.  Note that the abstract entity is an array so the $ref to it is a simple property reference._|Changes in Parent Type|
@@ -66,6 +70,8 @@ Changes between [osdu:wks:master-data--ActivityPlan:1.1.0](../../../E-R/master-d
 |data.TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID &rarr; [ValueChainStatusType](../../../E-R/reference-data/ValueChainStatusType.1.0.1.md)|string|Value Chain Status Type ID|The stage of business where the record is not acceptable for workflow usage.|Added property|
 |data.TechnicalAssurances[].EffectiveDate|string|Effective Date|Date when the technical assurance determination for this record has taken place|Added property|
 |data.TechnicalAssurances[].Comment|string|Comment|Any additional context to support the determination of technical assurance|Added property|
+|data.WellPlanningActivities[].ObjectReferenceIDs[]|string|Object Reference IDs|Reference to objects that is defined within the context of a wellbore. The WITSML 1.4.1 standard has only one object reference, but a risk may related with multiple objects.|Changes in Format|
+|data.WellPlanningActivities[].RiskIDs[] &rarr; [Risk](../../../E-R/master-data/Risk.1.1.0.md)|string|Risk IDs|A reference to the object that holds the information about the risks that apply to the activity|Changes in Format|
 
 [Back to TOC](#TOC)
 
