@@ -5,7 +5,7 @@
 [[_TOC_]]
 
 # FluidsProgram [Status: Accepted]
-The planned drilling fluid program per hole section or depth interval.
+The planned or actual drilling fluid program per hole section or depth interval.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--FluidsProgram:1.1.0`
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU

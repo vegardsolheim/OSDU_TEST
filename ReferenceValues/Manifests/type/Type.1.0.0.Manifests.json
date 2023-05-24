@@ -1465,7 +1465,7 @@
       },
       "data": {
         "Name": "FluidsProgram",
-        "Description": "The planned drilling fluid program per hole section or depth interval.",
+        "Description": "The planned or actual drilling fluid program per hole section or depth interval.",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/FluidsProgram.1.1.0.json",
         "SchemaKind": "osdu:wks:master-data--FluidsProgram:1.1.0",
