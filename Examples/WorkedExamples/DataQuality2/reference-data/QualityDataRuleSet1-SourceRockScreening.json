@@ -1,5 +1,5 @@
 {
-  "id": "namespace:reference-data--QualityDataRuleSet:QualityDataRuleSet1-SourceRockScreening",
+  "id": "namespace:reference-data--QualityDataRuleSet:CGG.SourceRockScreening",
   "kind": "osdu:wks:reference-data--QualityDataRuleSet:2.1.0",
   "version": 1562066009929332,
   "acl": {
@@ -32,42 +32,42 @@
   "meta": [],
   "data": {
     "Name": "Ruleset for osdu:wks:DDMSDatasets",
-    "DataRuleSetIDs": ["namespace:reference-data--QualityDataRuleSet:QualityDataRuleSet1-SourceRockScreening:"],
+    "DataRuleSetIDs": [],
     "DataRules": [
       {
-        "DataRuleID": "namespace:reference-data--QualityDataRule:ValidityHI:",
+        "DataRuleID": "namespace:reference-data--QualityDataRule:CGG.ValidityHI:",
         "DataRulePurposeClass": "namespace:reference-data--DataRulePurposeType:Warning:"
       },
       {
-        "DataRuleID": "namespace:reference-data--QualityDataRule:ValidityOI:",
+        "DataRuleID": "namespace:reference-data--QualityDataRule:CGG.ValidityOI:",
         "DataRulePurposeClass": "namespace:reference-data--DataRulePurposeType:Warning:"
       },
       {
-        "DataRuleID": "namespace:reference-data--QualityDataRule:ValidityPI:",
+        "DataRuleID": "namespace:reference-data--QualityDataRule:CGG.ValidityPI:",
         "DataRulePurposeClass": "namespace:reference-data--DataRulePurposeType:Warning:"
       },
       {
-        "DataRuleID": "namespace:reference-data--QualityDataRule:ValidityS1:",
+        "DataRuleID": "namespace:reference-data--QualityDataRule:CGG.ValidityS1:",
         "DataRulePurposeClass": "namespace:reference-data--DataRulePurposeType:Warning:"
       },
       {
-        "DataRuleID": "namespace:reference-data--QualityDataRule:ValidityS2:",
+        "DataRuleID": "namespace:reference-data--QualityDataRule:CGG.ValidityS2:",
         "DataRulePurposeClass": "namespace:reference-data--DataRulePurposeType:Warning:"
       },
       {
-        "DataRuleID": "namespace:reference-data--QualityDataRule:ValidityS3:",
+        "DataRuleID": "namespace:reference-data--QualityDataRule:CGG.ValidityS3:",
         "DataRulePurposeClass": "namespace:reference-data--DataRulePurposeType:Warning:"
       },
       {
-        "DataRuleID": "namespace:reference-data--QualityDataRule:ValidityTMax:",
+        "DataRuleID": "namespace:reference-data--QualityDataRule:CGG.ValidityTMax:",
         "DataRulePurposeClass": "namespace:reference-data--DataRulePurposeType:Warning:"
       },
       {
-        "DataRuleID": "namespace:reference-data--QualityDataRule:ValidityTOC:",
+        "DataRuleID": "namespace:reference-data--QualityDataRule:CGG.ValidityTOC:",
         "DataRulePurposeClass": "namespace:reference-data--DataRulePurposeType:Warning:"
       },
       {
-        "DataRuleID": "namespace:reference-data--QualityDataRule:ConsistencySourcePotential:",
+        "DataRuleID": "namespace:reference-data--QualityDataRule:CGG.ConsistencySourcePotential:",
         "DataRulePurposeClass": "namespace:reference-data--DataRulePurposeType:Warning:"
       }
     ],

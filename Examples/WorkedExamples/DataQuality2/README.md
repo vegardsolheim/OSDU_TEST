@@ -141,44 +141,42 @@ The above different data quality rules can then be aggregated into a rule-set fo
 {
   "data": {
     "Name": "Ruleset for osdu:wks:DDMSDatasets",
-    "DataRuleSetIDs": [
-      "namespace:reference-data--QualityDataRuleSet:QualityDataRuleSet1-SourceRockScreening:"
-    ],
+    "DataRuleSetIDs": [],
     "DataRules": [
       {
-        "DataRuleID": "namespace:reference-data--QualityDataRule:ValidityHI:",
+        "DataRuleID": "namespace:reference-data--QualityDataRule:CGG.ValidityHI:",
         "DataRulePurposeClass": "namespace:reference-data--DataRulePurposeType:Warning:"
       },
       {
-        "DataRuleID": "namespace:reference-data--QualityDataRule:ValidityOI:",
+        "DataRuleID": "namespace:reference-data--QualityDataRule:CGG.ValidityOI:",
         "DataRulePurposeClass": "namespace:reference-data--DataRulePurposeType:Warning:"
       },
       {
-        "DataRuleID": "namespace:reference-data--QualityDataRule:ValidityPI:",
+        "DataRuleID": "namespace:reference-data--QualityDataRule:CGG.ValidityPI:",
         "DataRulePurposeClass": "namespace:reference-data--DataRulePurposeType:Warning:"
       },
       {
-        "DataRuleID": "namespace:reference-data--QualityDataRule:ValidityS1:",
+        "DataRuleID": "namespace:reference-data--QualityDataRule:CGG.ValidityS1:",
         "DataRulePurposeClass": "namespace:reference-data--DataRulePurposeType:Warning:"
       },
       {
-        "DataRuleID": "namespace:reference-data--QualityDataRule:ValidityS2:",
+        "DataRuleID": "namespace:reference-data--QualityDataRule:CGG.ValidityS2:",
         "DataRulePurposeClass": "namespace:reference-data--DataRulePurposeType:Warning:"
       },
       {
-        "DataRuleID": "namespace:reference-data--QualityDataRule:ValidityS3:",
+        "DataRuleID": "namespace:reference-data--QualityDataRule:CGG.ValidityS3:",
         "DataRulePurposeClass": "namespace:reference-data--DataRulePurposeType:Warning:"
       },
       {
-        "DataRuleID": "namespace:reference-data--QualityDataRule:ValidityTMax:",
+        "DataRuleID": "namespace:reference-data--QualityDataRule:CGG.ValidityTMax:",
         "DataRulePurposeClass": "namespace:reference-data--DataRulePurposeType:Warning:"
       },
       {
-        "DataRuleID": "namespace:reference-data--QualityDataRule:ValidityTOC:",
+        "DataRuleID": "namespace:reference-data--QualityDataRule:CGG.ValidityTOC:",
         "DataRulePurposeClass": "namespace:reference-data--DataRulePurposeType:Warning:"
       },
       {
-        "DataRuleID": "namespace:reference-data--QualityDataRule:ConsistencySourcePotential:",
+        "DataRuleID": "namespace:reference-data--QualityDataRule:CGG.ConsistencySourcePotential:",
         "DataRulePurposeClass": "namespace:reference-data--DataRulePurposeType:Warning:"
       }
     ],
@@ -197,7 +195,8 @@ A record generated with `data.DataRules`, `data.AssessmentResults` and `data.Dim
 When the above rules are executed for the DDMSDatasets with TOC Pyrolysis Analysis data,
 a `work-product-component--DataQuality` record is generated, which contains the details about the rules executed, the score of each rule, the aggregation rule-set and the
 overall quality score for the record as per the aggregation of those rules. 
-In this example of TOC Pyrolysis Data, let us say all the rules of validity and consistency has passed, hence the source rock screening data rule-set will pass as well therefore `data.Score` will be 100% and the `data.DimensionMetrics.Score` for each passing data rule will be 100%.
+In this example of TOC Pyrolysis Data, let us say the following rules of validity have passed ("ValidityHI", "ValidityOI", "ValidityPI", "ValidityS1", "ValidityS2", "ValidityS3"), while the remaining rules have failed ("ValidityTMax", "ValidityTOC"). Let us also say that the consistency rule has failed ("ConsistencySourcePotential"). The weight attribute for each data rule is here important to the overall score calculations as data would have a lower quality score if S2 and TMax values are misleading, hence they were assigned higher weights. 
+Since 6 rules out of 9 are passing, but "ValidyTMax" and "ConsistencySourcePotential" that failed have a higher weight, the source rock screening `data.Score` can be then calculated with `WeightedAverageAssessment` as the `data.MethodID` to be 57.5%. The `data.DimensionMetrics.Score` for each `DataRuleDimensionTypeID` can be calculated the same way to be 0% with a weight of 0.15 for Consistency and 67.65% with a weight of 0.85 for Validity.
 
 <details>
 
@@ -225,146 +224,147 @@ In this example of TOC Pyrolysis Data, let us say all the rules of validity and 
       "urn://wddms-3/uuid:20840361-adc0-4842-999b-5639bd07bb38"
     ],
     "EvaluatedKind": "osdu:wks:group-type--EntityType:2",
+    "DataRuleSetID": "namespace:reference-data--QualityDataRuleSet:CGG.SourceRockScreening:",
     "StartDateTime": "2020-02-13T09:13:15.55Z",
     "DataRules": [
       {
-        "DataRuleID": "namespace:reference-data--QualityDataRule:ValidityHI:",
+        "DataRuleID": "namespace:reference-data--QualityDataRule:CGG.ValidityHI:",
         "DataRulePurposeTypeID": "namespace:reference-data--DataRulePurposeType:Warning:",
         "DataRuleStatement": "HydrogenIndex should not be negative",
-        "Weight": 1,
+        "Weight": 0.075,
         "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Validity:"
       },
       {
-        "DataRuleID": "namespace:reference-data--QualityDataRule:ValidityOI:",
+        "DataRuleID": "namespace:reference-data--QualityDataRule:CGG.ValidityOI:",
         "DataRulePurposeTypeID": "namespace:reference-data--DataRulePurposeType:Warning:",
         "DataRuleStatement": "OxygenIndex should not be outside allowed range",
-        "Weight": 1,
+        "Weight": 0.075,
         "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Validity:"
       },
       {
-        "DataRuleID": "namespace:reference-data--QualityDataRule:ValidityPI:",
+        "DataRuleID": "namespace:reference-data--QualityDataRule:CGG.ValidityPI:",
         "DataRulePurposeTypeID": "namespace:reference-data--DataRulePurposeType:Warning:",
         "DataRuleStatement": "ProductionIndex should not be outside allowed range",
-        "Weight": 1,
+        "Weight": 0.075,
         "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Validity:"
       },
       {
-        "DataRuleID": "namespace:reference-data--QualityDataRule:ValidityS1:",
+        "DataRuleID": "namespace:reference-data--QualityDataRule:CGG.ValidityS1:",
         "DataRulePurposeTypeID": "namespace:reference-data--DataRulePurposeType:Warning:",
         "DataRuleStatement": "S1 should not be outside allowed range",
-        "Weight": 1,
+        "Weight": 0.075,
         "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Validity:"
       },
       {
-        "DataRuleID": "namespace:reference-data--QualityDataRule:ValidityS2:",
+        "DataRuleID": "namespace:reference-data--QualityDataRule:CGG.ValidityS2:",
         "DataRulePurposeTypeID": "namespace:reference-data--DataRulePurposeType:Warning:",
         "DataRuleStatement": "S2 should not be outside allowed range",
-        "Weight": 1,
+        "Weight": 0.2,
         "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Validity:"
       },
       {
-        "DataRuleID": "namespace:reference-data--QualityDataRule:ValidityS3:",
+        "DataRuleID": "namespace:reference-data--QualityDataRule:CGG.ValidityS3:",
         "DataRulePurposeTypeID": "namespace:reference-data--DataRulePurposeType:Warning:",
         "DataRuleStatement": "S3 should not be outside allowed range",
-        "Weight": 1,
+        "Weight": 0.075,
         "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Validity:"
       },
       {
-        "DataRuleID": "namespace:reference-data--QualityDataRule:ValidityTMax:",
+        "DataRuleID": "namespace:reference-data--QualityDataRule:CGG.ValidityTMax:",
         "DataRulePurposeTypeID": "namespace:reference-data--DataRulePurposeType:Warning:",
         "DataRuleStatement": "TMax should not be outside allowed range",
-        "Weight": 1,
+        "Weight": 0.2,
         "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Validity:"
       },
       {
-        "DataRuleID": "namespace:reference-data--QualityDataRule:ValidityTOC:",
+        "DataRuleID": "namespace:reference-data--QualityDataRule:CGG.ValidityTOC:",
         "DataRulePurposeTypeID": "namespace:reference-data--DataRulePurposeType:Warning:",
         "DataRuleStatement": "TOC should not be negative and TOC should not be outside allowed range",
-        "Weight": 1,
+        "Weight": 0.075,
         "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Validity:"
       },
       {
-        "DataRuleID": "namespace:reference-data--QualityDataRule:ConsistencySourcePotential:",
+        "DataRuleID": "namespace:reference-data--QualityDataRule:CGG.ConsistencySourcePotential:",
         "DataRulePurposeTypeID": "namespace:reference-data--DataRulePurposeType:Warning:",
         "DataRuleStatement": "TOC and source potential S2 values combination should be consistent",
-        "Weight": 2,
+        "Weight": 0.15,
         "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Consistency:"
       }
     ],
     "AssessmentResults": [
       {
-        "DataRuleID": "namespace:reference-data--QualityDataRule:ValidityHI:",
+        "DataRuleID": "namespace:reference-data--QualityDataRule:CGG.ValidityHI:",
         "ExecutionTime": 23.0,
         "AssessmentStateID": "namespace:reference-data--QualityAssessmentState:Pass:",
         "ExtensionProperties": {}
       },
       {
-        "DataRuleID": "namespace:reference-data--QualityDataRule:ValidityOI:",
+        "DataRuleID": "namespace:reference-data--QualityDataRule:CGG.ValidityOI:",
         "ExecutionTime": 23.0,
         "AssessmentStateID": "namespace:reference-data--QualityAssessmentState:Pass:",
         "ExtensionProperties": {}
       },
       {
-        "DataRuleID": "namespace:reference-data--QualityDataRule:ValidityPI:",
+        "DataRuleID": "namespace:reference-data--QualityDataRule:CGG.ValidityPI:",
         "ExecutionTime": 23.0,
         "AssessmentStateID": "namespace:reference-data--QualityAssessmentState:Pass:",
         "ExtensionProperties": {}
       },
       {
-        "DataRuleID": "namespace:reference-data--QualityDataRule:ValidityS1:",
+        "DataRuleID": "namespace:reference-data--QualityDataRule:CGG.ValidityS1:",
         "ExecutionTime": 23.0,
         "AssessmentStateID": "namespace:reference-data--QualityAssessmentState:Pass:",
         "ExtensionProperties": {}
       },
       {
-        "DataRuleID": "namespace:reference-data--QualityDataRule:ValidityS2:",
+        "DataRuleID": "namespace:reference-data--QualityDataRule:CGG.ValidityS2:",
         "ExecutionTime": 23.0,
         "AssessmentStateID": "namespace:reference-data--QualityAssessmentState:Pass:",
         "ExtensionProperties": {}
       },
       {
-        "DataRuleID": "namespace:reference-data--QualityDataRule:ValidityS2:",
+        "DataRuleID": "namespace:reference-data--QualityDataRule:CGG.ValidityS2:",
         "ExecutionTime": 23.0,
         "AssessmentStateID": "namespace:reference-data--QualityAssessmentState:Pass:",
         "ExtensionProperties": {}
       },
       {
-        "DataRuleID": "namespace:reference-data--QualityDataRule:ValidityS3:",
+        "DataRuleID": "namespace:reference-data--QualityDataRule:CGG.ValidityS3:",
         "ExecutionTime": 23.0,
         "AssessmentStateID": "namespace:reference-data--QualityAssessmentState:Pass:",
         "ExtensionProperties": {}
       },
       {
-        "DataRuleID": "namespace:reference-data--QualityDataRule:ValidityTMax:",
+        "DataRuleID": "namespace:reference-data--QualityDataRule:CGG.ValidityTMax:",
+        "ExecutionTime": 23.0,
+        "AssessmentStateID": "namespace:reference-data--QualityAssessmentState:Fail:",
+        "ExtensionProperties": {}
+      },
+      {
+        "DataRuleID": "namespace:reference-data--QualityDataRule:CGG.ValidityTOC:",
         "ExecutionTime": 23.0,
         "AssessmentStateID": "namespace:reference-data--QualityAssessmentState:Pass:",
         "ExtensionProperties": {}
       },
       {
-        "DataRuleID": "namespace:reference-data--QualityDataRule:ValidityTOC:",
+        "DataRuleID": "namespace:reference-data--QualityDataRule:CGG.ConsistencySourcePotential:",
         "ExecutionTime": 23.0,
-        "AssessmentStateID": "namespace:reference-data--QualityAssessmentState:Pass:",
-        "ExtensionProperties": {}
-      },
-      {
-        "DataRuleID": "namespace:reference-data--QualityDataRule:ConsistencySourcePotential:",
-        "ExecutionTime": 23.0,
-        "AssessmentStateID": "namespace:reference-data--QualityAssessmentState:Pass:",
+        "AssessmentStateID": "namespace:reference-data--QualityAssessmentState:Fail:",
         "ExtensionProperties": {}
       }
     ],
-    "MethodID": "namespace:reference-data--QualityAssessmentMethod:WellKnownAssessment:",
-    "Score": 100,
+    "MethodID": "namespace:reference-data--QualityAssessmentMethod:WeightedAverageAssessment:",
+    "Score": 57.5,
     "DimensionMetrics": [
       {
         "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Validity:",
-        "Score": 100,
-        "Weight": 1
+        "Score": 67.65,
+        "Weight": 0.85
       },
       {
         "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Consistency:",
-        "Score": 100,
-        "Weight": 2
+        "Score": 0,
+        "Weight": 0.15
       }
     ]
   }
@@ -373,7 +373,7 @@ In this example of TOC Pyrolysis Data, let us say all the rules of validity and 
 
 </details>
 
-Since the source rock screening data rule-set passes, the TOC Pyrolysis data is considered suitable for the workflow-usage "Source Rock Screening".
+Since the source rock screening data rule-set did not pass for all the data rules, the TOC Pyrolysis data is considered suitable for general geochemistry usages, for example, calculating other data derivatives, but deemed unacceptable for **Source Rock Screening** and **Source Rock Characterization** `WorkflowUsage`.
 
 example Technical Assurance results using the Source Rock Screening data rule-set.
 
@@ -385,7 +385,7 @@ example Technical Assurance results using the Source Rock Screening data rule-se
 {
   "TechnicalAssurances": [
     {
-      "TechnicalAssuranceTypeID": "namespace:reference-data--TechnicalAssuranceType:Trusted:",
+      "TechnicalAssuranceTypeID": "namespace:reference-data--TechnicalAssuranceType:Suitable:",
       "Reviewers": [
         {
           "RoleTypeID": "namespace:reference-data--ContactRoleType:Geochemist:",
@@ -395,15 +395,21 @@ example Technical Assurance results using the Source Rock Screening data rule-se
       ],
       "AcceptableUsage": [
         {
-          "WorkflowUsage": "namespace:reference-data--WorkflowUsageType:SourceRockScreening:",
+          "WorkflowUsage": "namespace:reference-data--WorkflowUsageType:GeneralGeochemistryAnalysis:",
           "WorkflowPersona": "namespace:reference-data--WorkflowPersonaType:Geochemist:",
-          "QualityDataRuleSetID": "namespace:reference-data--QualityDataRuleSet:QualityDataRuleSet1-SourceRockScreening:"
+          "QualityDataRuleSetID": "namespace:reference-data--QualityDataRuleSet:CGG.SourceRockScreening:"
         }
       ],
       "UnacceptableUsage": [
         {
+          "WorkflowUsage": "namespace:reference-data--WorkflowUsageType:SourceRockScreening:",
+          "WorkflowPersona": "namespace:reference-data--WorkflowPersonaType:Geochemist:",
+          "QualityDataRuleSetID": "namespace:reference-data--QualityDataRuleSet:CGG.SourceRockScreening:"
+        },
+        {
           "WorkflowUsage": "namespace:reference-data--WorkflowUsageType:SourceRockCharacterisation:",
-          "WorkflowPersona": "namespace:reference-data--WorkflowPersonaType:PetroleumSystemAnalyst:"
+          "WorkflowPersona": "namespace:reference-data--WorkflowPersonaType:PetroleumSystemAnalyst:",
+          "QualityDataRuleSetID": "namespace:reference-data--QualityDataRuleSet:CGG.SourceRockScreening:"
         }
       ],
       "EffectiveDate": "2020-02-13",
