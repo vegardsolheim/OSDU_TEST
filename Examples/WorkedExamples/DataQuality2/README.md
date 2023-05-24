@@ -4,6 +4,10 @@
 
 # Usage of `work-product-component--DataQuality`
 
+Here the entity relationship diagram for the items involved in the use case below:
+
+![OSDU DataQuality Entities](EntityRelationships/OSDU_DataQuality_Entities.png)
+
 ## Use Case Example
 
 In the following example use case, multiple data rules can be aggregated into one data rule set for `abstract--WPCGroupType.DDMSDatasets` of TOC Pyrolysis Analysis data, and how the data quality assessment results and metric scores are stored for each data rule and the integrated data rule set in `work-product-component--DataQuality` record. The data rule set results are then used in `abstract--TechnicalAssurance` to describe the Pyrolysis Analysis data suitability for Source Rock Screening.
