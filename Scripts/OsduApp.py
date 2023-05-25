@@ -255,6 +255,9 @@ class ProposalSelector(wx.Dialog):
         new_v = self.version.split('.')
         if len(old_v) != 3 or len(new_v) != 3:
             return False
+        for i, v in enumerate(old_v):
+            if not v.isdigit() or not new_v[i].isdigit():
+                return False
         return (
             int(old_v[0]) < int(new_v[0])
             or (int(old_v[0]) == int(new_v[0]) and int(old_v[1]) < int(new_v[1]))
