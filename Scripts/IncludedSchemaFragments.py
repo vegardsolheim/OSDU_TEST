@@ -114,8 +114,8 @@ class IncludedSchemaFragments(object):
             for key, dep in self.er.items():
                 if key.startswith(f'{fragment}.'):
                     er_dep = dep
-                    if Constants.SUPERSEDED_BY in dep:
-                        er_dep = self.er.get(dep[Constants.SUPERSEDED_BY])
+                    if Constants.SUPERSEDED_BY_LATEST in dep:
+                        er_dep = self.er.get(dep[Constants.SUPERSEDED_BY_LATEST])
                     self.__set_one_fragment_version(er_dep, fragment, fragments)
                     break
         assert(len(fragments) == len(legacy))
@@ -139,7 +139,7 @@ class IncludedSchemaFragments(object):
                 name = dep.get(EntityDependencies.ENTITY_NAME)
                 if group == Constants.ABSTRACT and name not in fragments:
                     er_dep = dep
-                    if Constants.SUPERSEDED_BY in dep:
+                    if Constants.SUPERSEDED_BY_LATEST in dep:
                         er_dep = self.er.get(dep[Constants.SUPERSEDED_BY_LATEST])
                     kind = er_dep.get(Constants.SYS_KIND)
                     version = kind.split(':')[-1] if kind else self.LEGACY_VERSION
