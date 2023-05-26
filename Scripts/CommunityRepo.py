@@ -1,12 +1,37 @@
+import json
 import os
+import re
 from git import Repo, IndexFile, Remote, GitCommandError
 from typing import Tuple
 
 from Scripts.Logger import Logger
 from Scripts.LocalRepo import LocalRepo
+from Scripts.Constants import Constants
+from Scripts.Utility import Utility
+
+
+class TagInfo(object):
+    TAG_PATTERN_RE = re.compile('^v([0-9]+)\\.([0-9]+)\\.([0-9]+)$')
+
+    def __init__(self, tag_name: str, commit_sha: str):
+        sem_vers = self.TAG_PATTERN_RE.findall(tag_name)
+        if sem_vers and len(sem_vers[0]) == 3:
+            major, minor, patch = sem_vers[0]
+            self.key = f'{major}.{minor}.{patch}'
+            self.short_key = f'{major}.{minor}'
+            self.tag_name = tag_name
+            self.commit_sha = commit_sha
+            self.major = int(major)
+            self.minor = int(minor)
+            self.patch = int(patch)
+            self.milestone = f'M{self.minor - 3}'
+            self.ok = True
+        else:
+            self.ok = False
 
 
 class CommunityRepo(object):
+
     def __init__(self, path=None):
         self.ok = False
         if path is None:
@@ -67,8 +92,8 @@ class CommunityRepo(object):
         repo = LocalRepo()
         if repo.branch_name == 'master':
             return str(repo.repo.active_branch.commit.committed_datetime), \
-                    repo.repo.active_branch.commit.committer.name, \
-                    repo.repo.active_branch.commit.hexsha
+                repo.repo.active_branch.commit.committer.name, \
+                repo.repo.active_branch.commit.hexsha
         upd = '_To be updated manually when publishing to the community repository._'
         return upd, upd, upd
 
@@ -77,3 +102,76 @@ class CommunityRepo(object):
             return ''
         last_upd = self.commit.committed_datetime
         return last_upd.date().isoformat()
+
+    def milestone_tags(self) -> dict[str, TagInfo]:
+        prepare = {}
+        for tag in self.community_repo.tags:
+            ti = TagInfo(tag.name, tag.commit.hexsha)
+            if ti.ok:
+                prepare[ti.key] = ti
+        keys = sorted(prepare.keys(), key=TagComparator)
+        result = {}
+        for key in keys:
+            tag_info = prepare[key]
+            result[tag_info.short_key] = tag_info
+        return result
+
+    def copy_load_sequences(self):
+        ls_path = 'SchemaRegistrationResources/shared-schemas/osdu/load_sequence.1.0.0.json'
+        for key, tag_info in self.milestone_tags().items():
+            try:
+                file_contents = self.community_repo.git.show('{}:{}'.format(tag_info.commit_sha, ls_path))
+                sequence = json.loads(file_contents)
+                pass
+            except GitCommandError as err:
+                pass
+
+
+class TagComparator(object):
+    def __init__(self, tag_key: str):
+        self.__versioned_entity = tag_key
+
+    def __lt__(self, other) -> bool:
+        if isinstance(other, TagComparator):
+            return self.__compare(self.__versioned_entity, other.__versioned_entity) < 0
+        return False
+
+    def __gt__(self, other) -> bool:
+        if isinstance(other, TagComparator):
+            return self.__compare(self.__versioned_entity, other.__versioned_entity) > 0
+        return False
+
+    def __eq__(self, other):
+        if isinstance(other, TagComparator):
+            return self.__compare(self.__versioned_entity, other.__versioned_entity) == 0
+        return False
+
+    @staticmethod
+    def __compare(version1, version2) -> int:
+        sv1 = version1.split('.')
+        sv2 = version2.split('.')
+        for i, sv in enumerate(sv1):
+            sv1[i] = int(sv)
+        for i, sv in enumerate(sv2):
+            sv2[i] = int(sv)
+        if sv1[0] < sv2[0]:
+            return -1
+        elif sv1[0] > sv2[0]:
+            return 1
+        else:
+            if sv1[1] < sv2[1]:
+                return -1
+            elif sv1[1] > sv2[1]:
+                return 1
+            else:
+                if sv1[2] < sv2[2]:
+                    return -1
+                elif sv1[2] > sv2[2]:
+                    return 1
+                else:
+                    return 0
+
+
+if __name__ == '__main__':
+    cr = CommunityRepo()
+    cr.copy_load_sequences()
