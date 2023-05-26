@@ -75,6 +75,8 @@ Well  →  GeoContexts[].BasinID
 WellActivity  →  GeoContexts[].BasinID
 WellActivityProgram  →  GeoContexts[].BasinID
 WellBarrierElementTest  →  GeoContexts[].BasinID
+WellPlanningWell  →  GeoContexts[].BasinID
+WellPlanningWellbore  →  GeoContexts[].BasinID
 Wellbore  →  GeoContexts[].BasinID
 WellboreArchitecture  →  GeoContexts[].BasinID
 WellboreOpening  →  GeoContexts[].BasinID

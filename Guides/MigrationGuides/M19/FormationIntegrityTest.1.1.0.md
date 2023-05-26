@@ -12,9 +12,9 @@ Changes between [osdu:wks:work-product-component--FormationIntegrityTest:1.1.0](
 
 |Cumulative Name|Value Type|Title|Description|Migration/Recommendation|
 |-----|-----|-----|-----|-----|
-|data.WellboreID &rarr; [Wellbore](../../../E-R/master-data/Wellbore.1.3.0.md)|string|WellboreID|Business natural key or code of the Wellbore to which this record belongs|Changes in Title, Example|
-|data.HoleSectionID &rarr; [HoleSection](../../../E-R/master-data/HoleSection.1.2.0.md)|string|Hole Section Identifier|Association to Hole Section in which FIT/LOT is performed|Changes in Title, Description|
-|data.OperationsReportID &rarr; [OperationsReport](../../../E-R/master-data/OperationsReport.1.3.0.md)|string|OperationsReportID|Operations report where the FIT/LOT test operation is described. Populated from Operations Report - used to pull Rig Name via Rig associated to  Report.|Changes in Title, Description|
+|data.WellboreID &rarr; [Wellbore](../../../E-R/master-data/Wellbore.1.4.0.md)|string|WellboreID|Business natural key or code of the Wellbore to which this record belongs|Changes in Title, Example|
+|data.HoleSectionID &rarr; [HoleSection](../../../E-R/master-data/HoleSection.1.3.0.md)|string|Hole Section Identifier|Association to Hole Section in which FIT/LOT is performed|Changes in Title, Description|
+|data.OperationsReportID &rarr; [OperationsReport](../../../E-R/master-data/OperationsReport.1.4.0.md)|string|OperationsReportID|Operations report where the FIT/LOT test operation is described. Populated from Operations Report - used to pull Rig Name via Rig associated to  Report.|Changes in Title, Description|
 |_data.VerticalMeasurement_|_object_|_AbstractFacilityVerticalMeasurement_|_The well vertical measurement elevation reference for  test MD and TVD. Fragment Description: A location along a wellbore, _usually_ associated with some aspect of the drilling of the wellbore, but not with any intersecting _subsurface_ natural surfaces._|Changes in Description|
 |data.TestDateTime|string|Test Date/time|Date/time well integrity test was performed.|Changes in Title, Description|
 |data.MudBaseType &rarr; [MudBaseType](../../../E-R/reference-data/MudBaseType.1.0.0.md)|string|Mud Base Type|Type of mud base|Changes in Description|

@@ -32,6 +32,8 @@ package "abstract Entities" as Abstract <<frame>>
 abstract "AbstractProject" <<Abstraction>> {
 ActivityPlan  →  ProjectStates[].ProjectStateTypeID
 BHARun  →  ProjectStates[].ProjectStateTypeID
+ConnectedSourceDataJob  →  ProjectStates[].ProjectStateTypeID
+ConnectedSourceRegistryEntry  →  ProjectStates[].ProjectStateTypeID
 EvaluationPlan  →  ProjectStates[].ProjectStateTypeID
 RigUtilization  →  ProjectStates[].ProjectStateTypeID
 Seismic2DInterpretationSet  →  ProjectStates[].ProjectStateTypeID
@@ -44,7 +46,7 @@ WellActivityProgram  →  ProjectStates[].ProjectStateTypeID
 WellBarrierElementTest  →  ProjectStates[].ProjectStateTypeID
 }
 }
-"Abstract" -->  "ProjectStateType" 
+"Abstract" -->  "ProjectStateType"
 abstract "AbstractReferenceType" <<Abstraction>>
 "ProjectStateType" -right-|>  "AbstractReferenceType"
 }
