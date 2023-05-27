@@ -1,3 +1,4 @@
+import contextlib
 import json
 import os
 import re
@@ -12,8 +13,19 @@ from Scripts.Utility import Utility
 
 class TagInfo(object):
     TAG_PATTERN_RE = re.compile('^v([0-9]+)\\.([0-9]+)\\.([0-9]+)$')
+    __TAG_NAME = 'TagName'
+    __KEY = 'Key'
+    __SHORT_KEY = 'ShortKey'
+    __DATE = 'Date'
+    __COMMIT_SHA = 'CommitSHA'
+    __MAJOR = 'Major'
+    __MINOR = 'Minor'
+    __PATCH = 'Patch'
+    __MILESTONE = 'Milestone'
+    __SEQUENCE_FILE_NAME = 'SequenceFileName'
+    __FILE_SUFFIX = '_load_sequence.json'
 
-    def __init__(self, tag_name: str, commit_sha: str):
+    def __init__(self, tag_name: str, commit_sha: str, date: str):
         sem_vers = self.TAG_PATTERN_RE.findall(tag_name)
         if sem_vers and len(sem_vers[0]) == 3:
             major, minor, patch = sem_vers[0]
@@ -25,12 +37,46 @@ class TagInfo(object):
             self.minor = int(minor)
             self.patch = int(patch)
             self.milestone = f'M{self.minor - 3}'
+            self.date = date
+            self.sequence_file_name = f'{tag_name}{TagInfo.__FILE_SUFFIX}'
             self.ok = True
         else:
             self.ok = False
 
+    def __str__(self):
+        return f'{self.tag_name}, {self.date}, {self.commit_sha}' if self.ok else 'Invalid TagInfo'
+
+    def __repr__(self):
+        return f'TagInfo: {str(self)}'
+
+    def next_version_tag_name(self) -> str:
+        return f'v{self.major}.{self.minor+1}.0{TagInfo.__FILE_SUFFIX}'
+
+    @classmethod
+    def from_dict(cls, in_dict: dict):
+        tag_name = in_dict.get(TagInfo.__TAG_NAME)
+        commit_sha = in_dict.get(TagInfo.__COMMIT_SHA)
+        date = in_dict.get(TagInfo.__DATE)
+        return cls(tag_name, commit_sha, date)
+
+    def to_dict(self) -> dict:
+        result = {}
+        if self.ok:
+            result[TagInfo.__TAG_NAME] = self.tag_name
+            result[TagInfo.__KEY] = self.key
+            result[TagInfo.__SHORT_KEY] = self.short_key
+            result[TagInfo.__COMMIT_SHA] = self.commit_sha
+            result[TagInfo.__MILESTONE] = self.milestone
+            result[TagInfo.__DATE] = self.date
+            result[TagInfo.__MAJOR] = self.major
+            result[TagInfo.__MINOR] = self.minor
+            result[TagInfo.__PATCH] = self.patch
+            result[TagInfo.__SEQUENCE_FILE_NAME] = self.sequence_file_name
+        return result
+
 
 class CommunityRepo(object):
+    __COMMUNITY_LOAD_SEQUENCE_PATH = 'SchemaRegistrationResources/shared-schemas/osdu/load_sequence.1.0.0.json'
 
     def __init__(self, path=None):
         self.ok = False
@@ -103,10 +149,11 @@ class CommunityRepo(object):
         last_upd = self.commit.committed_datetime
         return last_upd.date().isoformat()
 
-    def milestone_tags(self) -> dict[str, TagInfo]:
+    def __milestone_tags(self) -> dict[str, TagInfo]:
         prepare = {}
         for tag in self.community_repo.tags:
-            ti = TagInfo(tag.name, tag.commit.hexsha)
+            dt = str(tag.commit.committed_datetime.date())
+            ti = TagInfo(tag.name, tag.commit.hexsha, dt)
             if ti.ok:
                 prepare[ti.key] = ti
         keys = sorted(prepare.keys(), key=TagComparator)
@@ -116,15 +163,19 @@ class CommunityRepo(object):
             result[tag_info.short_key] = tag_info
         return result
 
-    def copy_load_sequences(self):
-        ls_path = 'SchemaRegistrationResources/shared-schemas/osdu/load_sequence.1.0.0.json'
-        for key, tag_info in self.milestone_tags().items():
-            try:
-                file_contents = self.community_repo.git.show('{}:{}'.format(tag_info.commit_sha, ls_path))
+    def copy_load_sequences(self, dir_path: str) -> list[TagInfo]:
+        result = []
+        for key, tag_info in self.__milestone_tags().items():
+            with contextlib.suppress(GitCommandError):
+                file_contents = self.community_repo.git.show(
+                    f'{tag_info.commit_sha}:{self.__COMMUNITY_LOAD_SEQUENCE_PATH}'
+                )
                 sequence = json.loads(file_contents)
-                pass
-            except GitCommandError as err:
-                pass
+                os.makedirs(os.path.dirname(dir_path), exist_ok=True)
+                path = os.path.join(dir_path, tag_info.sequence_file_name)
+                Utility.save_json(sequence, path)
+                result.append(tag_info)
+        return result
 
 
 class TagComparator(object):
@@ -170,8 +221,3 @@ class TagComparator(object):
                     return 1
                 else:
                     return 0
-
-
-if __name__ == '__main__':
-    cr = CommunityRepo()
-    cr.copy_load_sequences()
