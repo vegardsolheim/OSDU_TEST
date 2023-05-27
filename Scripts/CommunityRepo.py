@@ -12,7 +12,7 @@ from Scripts.Utility import Utility
 
 
 class TagInfo(object):
-    TAG_PATTERN_RE = re.compile('^v([0-9]+)\\.([0-9]+)\\.([0-9]+)$')
+    __TAG_PATTERN_RE = re.compile('^v([0-9]+)\\.([0-9]+)\\.([0-9]+)$')
     __TAG_NAME = 'TagName'
     __KEY = 'Key'
     __SHORT_KEY = 'ShortKey'
@@ -26,7 +26,7 @@ class TagInfo(object):
     __FILE_SUFFIX = '_load_sequence.json'
 
     def __init__(self, tag_name: str, commit_sha: str, date: str):
-        sem_vers = self.TAG_PATTERN_RE.findall(tag_name)
+        sem_vers = self.__TAG_PATTERN_RE.findall(tag_name)
         if sem_vers and len(sem_vers[0]) == 3:
             major, minor, patch = sem_vers[0]
             self.key = f'{major}.{minor}.{patch}'
@@ -205,19 +205,4 @@ class TagComparator(object):
             sv1[i] = int(sv)
         for i, sv in enumerate(sv2):
             sv2[i] = int(sv)
-        if sv1[0] < sv2[0]:
-            return -1
-        elif sv1[0] > sv2[0]:
-            return 1
-        else:
-            if sv1[1] < sv2[1]:
-                return -1
-            elif sv1[1] > sv2[1]:
-                return 1
-            else:
-                if sv1[2] < sv2[2]:
-                    return -1
-                elif sv1[2] > sv2[2]:
-                    return 1
-                else:
-                    return 0
+        return Utility.compare_sem_ver_arrays(sv1, sv2)
