@@ -5,13 +5,15 @@ import functools
 
 from Scripts.Constants import Constants
 from Scripts.Utility import Utility
+from Scripts.CommunityRepo import CommunityRepo, TagInfo
 from Scripts.SchemaInfo import SchemaInfo
 from Scripts.SemanticVersionComparison import SemanticVersionComparison
 from Scripts.Logger import Logger
 
 
 class SchemaServiceBootstrapper(object):
-    TARGET_FOLDERS = ['SchemaRegistrationResources', 'shared-schemas', 'osdu']
+    PUBLISHED_SEQUENCES = [*Constants.LOAD_PATH[:2], '_PublishedLoadSequences']
+    INCREMENTAL_SEQUENCES = [*Constants.LOAD_PATH, '_IncrementalLoadSequences']
     OSDU_WKS = 'osdu:wks:'
     SKIP = ['abstract--AbstractSystemProperties.1.0.0.json', 'AbstractSystemProperties.1.0.0.json',
             'SchemaStatus.json', 'Proposal_Template.1.0.0.json']
@@ -32,7 +34,7 @@ class SchemaServiceBootstrapper(object):
         SchemaInfo.reset()
         SchemaInfo.set_schema_authority(arguments.a)
         self.custom_wks = f'{arguments.a}:wks:'
-        self.load_seq_path = os.path.join(Constants.SCHEMA_ROOT, *self.TARGET_FOLDERS,
+        self.load_seq_path = os.path.join(Constants.SCHEMA_ROOT, *Constants.LOAD_PATH,
                                           f'load_sequence.{arguments.l}.json')
 
         dp = os.path.join(Constants.SCHEMA_ROOT, *Constants.ER_FOLDER, Constants.DEPENDENCIES)
@@ -47,7 +49,12 @@ class SchemaServiceBootstrapper(object):
                 schema_info = self.__make_schema_info(schema)
                 self.__save_bootstrap_file(schema_info, schema, path)
         Logger.stage_info_pop()
+        Logger.stage_info_push('Creating Schema Bootstrap dependency list')
         self.__build_dependency_list()
+        Logger.stage_info_pop()
+        Logger.stage_info_push('Creating incremental Schema Bootstrap Registration Resources')
+        self.__build_incremental_bootstrap_sequences()
+        Logger.stage_info_pop()
         Logger.report(False)
 
     @staticmethod
@@ -76,6 +83,50 @@ class SchemaServiceBootstrapper(object):
         load_sequence = self.__make_load_sequence(done)
         Utility.save_json(load_sequence, self.load_seq_path)
         Logger.stage_info_pop()
+
+    def __build_incremental_bootstrap_sequences(self):
+        published_dir = os.path.join(Constants.SCHEMA_ROOT, *SchemaServiceBootstrapper.PUBLISHED_SEQUENCES)
+        community_repo = CommunityRepo()
+        if community_repo.ok:
+            tag_infos = community_repo.copy_load_sequences(published_dir)
+            previous = None
+            for tag_info in tag_infos:
+                if previous:
+                    self.__save_incremental_sequence(previous.sequence_file_name, tag_info.sequence_file_name)
+                previous = tag_info
+            if previous:
+                current_path = os.path.join(Constants.SCHEMA_ROOT, *Constants.LOAD_PATH, Constants.LOAD_SEQUENCE)
+                self.__save_incremental_sequence(previous.sequence_file_name, current_path,
+                                                 next_milestone=previous.next_version_tag_name())
+        else:
+            Logger.log_error_or_warning('Error: No access to local Community Mirror clone.')
+
+    def __save_incremental_sequence(self, pre_file: str, nex_file: str, next_milestone=''):
+        pre_path = os.path.join(Constants.SCHEMA_ROOT,
+                                *SchemaServiceBootstrapper.PUBLISHED_SEQUENCES, pre_file)
+        fn = next_milestone or nex_file
+        nex_path = os.path.join(Constants.SCHEMA_ROOT,
+                                *SchemaServiceBootstrapper.PUBLISHED_SEQUENCES, nex_file)
+        if os.path.isfile(pre_path) and os.path.isfile(nex_path):
+            pre_seq_list = Utility.load_json(pre_path)
+            nex_seq_list = Utility.load_json(nex_path)
+            if incremental_list := self.__remove_legacy_items(pre_seq_list, nex_seq_list):
+                inc_path = os.path.join(Constants.SCHEMA_ROOT,
+                                        *SchemaServiceBootstrapper.INCREMENTAL_SEQUENCES, fn)
+                Utility.save_json(incremental_list, inc_path)
+
+    @staticmethod
+    def __remove_legacy_items(pre_seq: list[dict], nex_seq: list[dict]) -> list[dict]:
+        result = []
+        pre_kinds = []
+        for pre in pre_seq:
+            if kind := pre.get(Constants.SYS_KIND):
+                pre_kinds.append(kind)
+        for item in nex_seq:
+            if kind := item.get(Constants.SYS_KIND):
+                if kind not in pre_kinds:
+                    result.append(item)
+        return result
 
     @staticmethod
     def __validate_incremental_sequence(sequence: list):
@@ -135,7 +186,7 @@ class SchemaServiceBootstrapper(object):
         return fn not in SchemaServiceBootstrapper.SKIP
 
     def __make_load_sequence(self, entity_type_name_versions: list) -> list:
-        top = os.path.join(Constants.SCHEMA_ROOT, SchemaServiceBootstrapper.TARGET_FOLDERS[0])
+        top = os.path.join(Constants.SCHEMA_ROOT, Constants.LOAD_PATH[0])
         ext = Constants.JSON_EXTENSION
         load_sequence = []
         ftp = self.__file_to_path()
@@ -174,7 +225,7 @@ class SchemaServiceBootstrapper(object):
     @staticmethod
     def __file_to_path() -> dict:
         file_to_path = {}
-        paths = Utility.find_files(SchemaServiceBootstrapper.TARGET_FOLDERS, Constants.SCHEMA_ROOT)  # all load files
+        paths = Utility.find_files(Constants.LOAD_PATH, Constants.SCHEMA_ROOT)  # all load files
         for path in paths:
             file_name = os.path.basename(path)
             gt = os.path.basename(os.path.dirname(path))
@@ -189,7 +240,7 @@ class SchemaServiceBootstrapper(object):
         file_name = os.path.basename(path)
         file_name = file_name.replace(Constants.JSON_EXTENSION, ext)
         dir_name = os.path.basename(os.path.dirname(path))
-        target = os.path.join(Constants.SCHEMA_ROOT, *SchemaServiceBootstrapper.TARGET_FOLDERS, dir_name, file_name)
+        target = os.path.join(Constants.SCHEMA_ROOT, *Constants.LOAD_PATH, dir_name, file_name)
         Utility.save_json(bootstrap, target)
 
     def __swap_file_reference_with_kind(self, schema: dict):
@@ -235,4 +286,3 @@ class SchemaServiceBootstrapper(object):
             etv_s = etv_dict[key]
             old_order.extend(etv_s)
         return old_order
-
