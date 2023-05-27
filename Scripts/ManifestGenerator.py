@@ -1261,6 +1261,9 @@ class ReferenceCatalogs(object):
 
     @staticmethod
     def __extract_name(name_version: str) -> str:
+        if matching := SemanticVersionComparison.PATTERN_RE.findall(name_version):
+            matches = list(matching[0])
+            return matches[0][:-1]
         result = [part for part in name_version.split('.') if not part.isnumeric()]
         return '.'.join(result)
 
