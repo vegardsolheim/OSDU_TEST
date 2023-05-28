@@ -17,7 +17,6 @@ A legal or administrative body, institution, or company, or any of its divisions
 * Link to &rarr; [Generated Schema Organisation.1.1.0.json](../../Generated/master-data/Organisation.1.1.0.json)
 * Link to &rarr; [Community Schema Registration Resource Organisation.1.1.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/master-data/Organisation.1.1.0.json)
 * Link to &rarr; [Example Record Organisation.1.1.0.json](../../Examples/master-data/Organisation.1.1.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
-* Link to worked examples in context &rarr; [Topic: Hierarchical Organisations](../../Examples/WorkedExamples/Organisation/README.md)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

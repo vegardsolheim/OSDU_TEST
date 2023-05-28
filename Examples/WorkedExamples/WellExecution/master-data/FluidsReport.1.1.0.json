@@ -1,7 +1,6 @@
 {
-
   "id": "osdu:master-data--FluidsReport:d9aea771-5221-4269-9a36-3dcba5480281",
-  "kind": "osdu:wks:master-data--FluidsReport:1.1.0",
+  "kind": "osdu:wks:master-data--FluidsReport:1.2.0",
   "version": 1643651241535,
   "legal": {
     "legaltags": [
@@ -40,7 +39,7 @@
         "FiltrateLtlp": -999.25,
         "FiltrateTemperatureHthp": 394.26111111111146,
         "FiltratePressureHthp": -999.25,
-        "FiltrateHthp": 3.7999999999999996E-6,
+        "FiltrateHthp": 3.7999999999999996e-06,
         "FilterCakeHthp": 0.0023812499999999997,
         "SolidsPc": 0.34750000000000003,
         "WaterPc": 0.13,
@@ -49,7 +48,7 @@
         "SolidsLowGravPc": 0.09731423993875947,
         "SolidsHiGravPc": 0.23723281321231648,
         "SolidsCalcPc": 0.33454705315107597,
-        "Pm": 8.499999999999999E-7,
+        "Pm": 8.499999999999999e-07,
         "Chloride": 32.0,
         "Calcium": -999.25,
         "Lime": 3.1404507700658866,
@@ -111,7 +110,7 @@
         "FiltrateLtlp": -999.25,
         "FiltrateTemperatureHthp": 394.26111111111146,
         "FiltratePressureHthp": -999.25,
-        "FiltrateHthp": 3.7999999999999996E-6,
+        "FiltrateHthp": 3.7999999999999996e-06,
         "FilterCakeHthp": 0.0023812499999999997,
         "SolidsPc": 0.33,
         "WaterPc": 0.14,
@@ -120,7 +119,7 @@
         "SolidsLowGravPc": 0.08874265973004757,
         "SolidsHiGravPc": 0.22848155134347206,
         "SolidsCalcPc": 0.3172242110735196,
-        "Pm": 9.0E-7,
+        "Pm": 9e-07,
         "Chloride": 32.0,
         "Calcium": -999.25,
         "Lime": 3.3251831683050566,

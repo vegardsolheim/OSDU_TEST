@@ -1065,7 +1065,7 @@ is used by (3).
 ```json
 {
   "id": "namespace:master-data--ActivityTemplateArc:908c2239-bea8-59ec-a918-24b5994f6fa8",
-  "kind": "osdu:wks:master-data--ActivityTemplateArc:1.0.0",
+  "kind": "osdu:wks:master-data--ActivityTemplateArc:1.1.0",
   "version": 1562066009929332,
   "acl": {
     "owners": [

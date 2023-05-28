@@ -384,7 +384,7 @@ record [ActivityStatus](../../../E-R/reference-data/ActivityStatus.1.0.0.md). An
 ### Activity Template for Impedance and Reflection Coefficients
 
 The next level of abstraction is achieved by the introduction of
-[ActivityTemplates](../../../E-R/master-data/ActivityTemplate.1.0.0.md), which allow to describe the activity
+[ActivityTemplates](../../../E-R/master-data/ActivityTemplate.1.1.0.md), which allow to describe the activity
 parameters, their roles, cardinality, and expected value types. The ActivityTemplate parameters are linked to the
 Activity record parameters by the `Title` property.
 
@@ -1199,7 +1199,7 @@ and outputs as ActivityTemplate.
 # Activity Sequence Synthetics
 
 The full power of the ActivityTemplate abstraction becomes obvious when the inputs and outputs of individual activities
-are linked by means of the [ActivityTemplateArc](../../../E-R/master-data/ActivityTemplateArc.1.0.0.md).
+are linked by means of the [ActivityTemplateArc](../../../E-R/master-data/ActivityTemplateArc.1.1.0.md).
 
 The following picture shows — similar to [Figure 1](#figure-1-synthetics-activity-instances) — now the connection of
 `ActivityTemplate` with `ActivityTemplateArc`:
@@ -1303,11 +1303,11 @@ Here some record fragments showing the output-input associations:
 These worked examples demonstrate the power of the OSDU activity model (based on Energistics).
 
 * Business processes can be set up using
-  * [master-data--ActivityTemplate](../../../E-R/master-data/ActivityTemplate.1.0.0.md), which specify the **_expected_**
+  * [master-data--ActivityTemplate](../../../E-R/master-data/ActivityTemplate.1.1.0.md), which specify the **_expected_**
     * control parameters, often defaulted
     * input relationships with type constraints
     * output relationships with type constraints
-  * [master-data--ActivityTemplateArc](../../../E-R/master-data/ActivityTemplateArc.1.0.0.md) to chain ActivityTemplate
+  * [master-data--ActivityTemplateArc](../../../E-R/master-data/ActivityTemplateArc.1.1.0.md) to chain ActivityTemplate
     instances and associate produced outputs to consuming ActivityTemplates.
   * [work-product-component--Activity](../../../E-R/work-product-component/Activity.1.3.0.md) capturing the **_actual_** inputs, controls and outputs.
 * Applications can publish ActivityTemplates for automation and seamless integration into business processes.

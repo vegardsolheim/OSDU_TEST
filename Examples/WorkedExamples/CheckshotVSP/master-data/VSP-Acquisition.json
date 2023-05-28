@@ -1,6 +1,6 @@
 {
   "id": "partition-id:master-data--SeismicAcquisitionSurvey:35218168-41d4-5e7a-a6d0-958ae8069385",
-  "kind": "osdu:wks:master-data--SeismicAcquisitionSurvey:1.3.0",
+  "kind": "osdu:wks:master-data--SeismicAcquisitionSurvey:1.4.0",
   "data": {
     "VersionCreationReason": "Initial version",
     "ProjectName": "ACVME 1 VSP",

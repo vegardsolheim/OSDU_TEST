@@ -1,6 +1,6 @@
 {
   "id": "namespace:master-data--ActivityTemplate:4D-Baseline-to-Monitor-Match-Processing-example1",
-  "kind": "osdu:wks:master-data--ActivityTemplate:1.0.0",
+  "kind": "osdu:wks:master-data--ActivityTemplate:1.1.0",
   "version": 1562066009929332,
   "acl": {
     "owners": [
@@ -57,7 +57,7 @@
         "MaxOccurs": 1,
         "MinOccurs": 0
       },
-     {
+      {
         "Title": "Input Baseline Acquisition Report",
         "AllowedParameterKind": "namespace:reference-data--ParameterKind:DataObject:",
         "DataObjectContentType": [
@@ -67,8 +67,8 @@
         "IsOutput": false,
         "MaxOccurs": 1,
         "MinOccurs": 0
-     },
-     {
+      },
+      {
         "Title": "Input Monitor Processing Report",
         "AllowedParameterKind": "namespace:reference-data--ParameterKind:DataObject:",
         "DataObjectContentType": [

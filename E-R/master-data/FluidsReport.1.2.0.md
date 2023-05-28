@@ -15,6 +15,7 @@ Used to capture an analysis of the drilling mud, completion fluid or other fluid
 * Link to &rarr; [Generated Schema FluidsReport.1.2.0.json](../../Generated/master-data/FluidsReport.1.2.0.json)
 * Link to &rarr; [Community Schema Registration Resource FluidsReport.1.2.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/master-data/FluidsReport.1.2.0.json)
 * Link to &rarr; [Example Record FluidsReport.1.2.0.json](../../Examples/master-data/FluidsReport.1.2.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to worked examples in context &rarr; [Topic: Well Execution](../../Examples/WorkedExamples/WellExecution/README.md)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

@@ -16,7 +16,6 @@ Description of the fluids program design
 * Link to &rarr; [Generated Schema FluidsProgram.1.0.0.json](../../Generated/master-data/FluidsProgram.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource FluidsProgram.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/master-data/FluidsProgram.1.0.0.json)
 * Link to &rarr; [Example Record FluidsProgram.1.0.0.json](../../Examples/master-data/FluidsProgram.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
-* Link to worked examples in context &rarr; [Topic: Well Planning Worked Examples](../../Examples/WorkedExamples/WellPlanning/README.md)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

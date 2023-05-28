@@ -15,6 +15,7 @@ A hydraulic/pressure isolated interval in one or more Wellbores that functions t
 * Link to &rarr; [Generated Schema IsolatedInterval.1.1.0.json](../../Generated/master-data/IsolatedInterval.1.1.0.json)
 * Link to &rarr; [Community Schema Registration Resource IsolatedInterval.1.1.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/master-data/IsolatedInterval.1.1.0.json)
 * Link to &rarr; [Example Record IsolatedInterval.1.1.0.json](../../Examples/master-data/IsolatedInterval.1.1.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to worked examples in context &rarr; [Topic: Well Completion Life Cycle](../../Examples/WorkedExamples/WellCompletions/README.md)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

@@ -3,7 +3,7 @@
   "MasterData": [
     {
       "id": "partition-id:master-data--WellboreOpening:11000091175501.B.1",
-      "kind": "osdu:wks:master-data--WellboreOpening:1.1.0",
+      "kind": "osdu:wks:master-data--WellboreOpening:1.2.0",
       "version": 1562066009929332,
       "acl": {
         "owners": [
@@ -75,7 +75,7 @@
         ],
         "VerticalMeasurement": {
           "EffectiveDateTime": "2022-06-08T10:00:00.00Z",
-          "VerticalMeasurement": 954.10,
+          "VerticalMeasurement": 954.1,
           "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:DrillFloor:",
           "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:TrueVerticalHeight:",
           "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
@@ -99,7 +99,7 @@
     },
     {
       "id": "partition-id:master-data--WellboreOpening:11000091175501.B.2",
-      "kind": "osdu:wks:master-data--WellboreOpening:1.1.0",
+      "kind": "osdu:wks:master-data--WellboreOpening:1.2.0",
       "version": 1562066009929332,
       "acl": {
         "owners": [
@@ -171,7 +171,7 @@
         ],
         "VerticalMeasurement": {
           "EffectiveDateTime": "2022-06-08T10:00:00.00Z",
-          "VerticalMeasurement": 954.10,
+          "VerticalMeasurement": 954.1,
           "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:DrillFloor:",
           "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:TrueVerticalHeight:",
           "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
@@ -195,7 +195,7 @@
     },
     {
       "id": "partition-id:master-data--WellboreOpening:11000091175501.B.3",
-      "kind": "osdu:wks:master-data--WellboreOpening:1.1.0",
+      "kind": "osdu:wks:master-data--WellboreOpening:1.2.0",
       "version": 1562066009929332,
       "acl": {
         "owners": [
@@ -267,7 +267,7 @@
         ],
         "VerticalMeasurement": {
           "EffectiveDateTime": "2022-06-08T10:00:00.00Z",
-          "VerticalMeasurement": 954.10,
+          "VerticalMeasurement": 954.1,
           "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:DrillFloor:",
           "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:TrueVerticalHeight:",
           "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
@@ -291,7 +291,7 @@
     },
     {
       "id": "partition-id:master-data--WellboreOpening:11000091175501.B.4",
-      "kind": "osdu:wks:master-data--WellboreOpening:1.1.0",
+      "kind": "osdu:wks:master-data--WellboreOpening:1.2.0",
       "version": 1562066009929332,
       "acl": {
         "owners": [
@@ -363,7 +363,7 @@
         ],
         "VerticalMeasurement": {
           "EffectiveDateTime": "2022-06-08T10:00:00.00Z",
-          "VerticalMeasurement": 954.10,
+          "VerticalMeasurement": 954.1,
           "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:DrillFloor:",
           "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:TrueVerticalHeight:",
           "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
@@ -387,7 +387,7 @@
     },
     {
       "id": "partition-id:master-data--WellboreOpening:11000091175501.A.1",
-      "kind": "osdu:wks:master-data--WellboreOpening:1.1.0",
+      "kind": "osdu:wks:master-data--WellboreOpening:1.2.0",
       "version": 1562066009929332,
       "acl": {
         "owners": [
@@ -459,7 +459,7 @@
         ],
         "VerticalMeasurement": {
           "EffectiveDateTime": "2022-06-08T10:00:00.00Z",
-          "VerticalMeasurement": 954.10,
+          "VerticalMeasurement": 954.1,
           "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:DrillFloor:",
           "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:TrueVerticalHeight:",
           "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
@@ -483,7 +483,7 @@
     },
     {
       "id": "partition-id:master-data--WellboreOpening:11000091175501.A.2",
-      "kind": "osdu:wks:master-data--WellboreOpening:1.1.0",
+      "kind": "osdu:wks:master-data--WellboreOpening:1.2.0",
       "version": 1562066009929332,
       "acl": {
         "owners": [
@@ -555,7 +555,7 @@
         ],
         "VerticalMeasurement": {
           "EffectiveDateTime": "2022-06-08T10:00:00.00Z",
-          "VerticalMeasurement": 954.10,
+          "VerticalMeasurement": 954.1,
           "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:DrillFloor:",
           "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:TrueVerticalHeight:",
           "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
@@ -579,7 +579,7 @@
     },
     {
       "id": "partition-id:master-data--WellboreOpening:11000091175501.A.3",
-      "kind": "osdu:wks:master-data--WellboreOpening:1.1.0",
+      "kind": "osdu:wks:master-data--WellboreOpening:1.2.0",
       "version": 1562066009929332,
       "acl": {
         "owners": [
@@ -651,7 +651,7 @@
         ],
         "VerticalMeasurement": {
           "EffectiveDateTime": "2022-06-08T10:00:00.00Z",
-          "VerticalMeasurement": 954.10,
+          "VerticalMeasurement": 954.1,
           "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:DrillFloor:",
           "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:TrueVerticalHeight:",
           "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
@@ -675,7 +675,7 @@
     },
     {
       "id": "partition-id:master-data--WellboreOpening:11000091175501.A.4",
-      "kind": "osdu:wks:master-data--WellboreOpening:1.1.0",
+      "kind": "osdu:wks:master-data--WellboreOpening:1.2.0",
       "version": 1562066009929332,
       "acl": {
         "owners": [
@@ -747,7 +747,7 @@
         ],
         "VerticalMeasurement": {
           "EffectiveDateTime": "2022-06-08T10:00:00.00Z",
-          "VerticalMeasurement": 954.10,
+          "VerticalMeasurement": 954.1,
           "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:DrillFloor:",
           "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:TrueVerticalHeight:",
           "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
