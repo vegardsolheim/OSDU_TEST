@@ -15,6 +15,7 @@ Possible risk potentially encountered during the run of a drilling program or a 
 * Link to &rarr; [Generated Schema Risk.1.1.0.json](../../Generated/master-data/Risk.1.1.0.json)
 * Link to &rarr; [Community Schema Registration Resource Risk.1.1.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/master-data/Risk.1.1.0.json)
 * Link to &rarr; [Example Record Risk.1.1.0.json](../../Examples/master-data/Risk.1.1.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to worked examples in context &rarr; [Topic: Well Planning Worked Examples](../../Examples/WorkedExamples/WellPlanning/README.md)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

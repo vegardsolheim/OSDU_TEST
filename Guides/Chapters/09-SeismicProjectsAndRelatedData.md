@@ -20,7 +20,7 @@ related to them, usually as the outcome of the activity, and typically by observ
 
 ## 9.2 Seismic Acquisition Survey
 
-The [Seismic Acquisition Survey](../../E-R/master-data/SeismicAcquisitionSurvey.1.3.0.md) is the activity of fielding
+The [Seismic Acquisition Survey](../../E-R/master-data/SeismicAcquisitionSurvey.1.4.0.md) is the activity of fielding
 personnel and material to record seismic data; that is, to observe the elastic response of the earth. The outcome is
 field seismic data plus a number of ancillary products that provide context to the seismic data, such as navigation
 files and observer logs. Navigation files, it should be noted, describe the layout of the surface equipment (energy
@@ -41,13 +41,13 @@ The type contains named references to the files and datasets containing the file
 The raw seismic acquisition data are managed by the [SeismicFieldTraceData](../../E-R/work-product-component/SeismicFieldTraceData.1.0.0.md).
 
 SeismicAcquisitionDocuments and SeismicFieldTraceData refer to the
-[SeismicAcquisitionSurvey](../../E-R/master-data/SeismicAcquisitionSurvey.1.3.0.md) as their logical parent.
+[SeismicAcquisitionSurvey](../../E-R/master-data/SeismicAcquisitionSurvey.1.4.0.md) as their logical parent.
 
 ![SeismicFieldData.png](Illustrations/09/SeismicFieldData.png)
 
 ## 9.3 Seismic Processing Project
 
-The [Seismic Processing Project](../../E-R/master-data/SeismicProcessingProject.1.2.0.md) is the activity of assembling
+The [Seismic Processing Project](../../E-R/master-data/SeismicProcessingProject.1.3.0.md) is the activity of assembling
 a team of data processors to carry a discrete set of seismic data through a set of workflows with some business
 objective in mind. The chief outcome is a number of trace datasets. Ancillary products appear here, too, such as in
 velocity models. Processing assigns traces to subsurface bin nodes, during which geometrics appear. We call those bin
@@ -57,8 +57,8 @@ Processing project.
 
 ## 9.4 Seismic Interpretation Sets
 
-The [Seismic 2D Interpretation Set](../../E-R/master-data/Seismic2DInterpretationSet.1.1.0.md)
-and [Seismic 3D Interpretation Set](../../E-R/master-data/Seismic3DInterpretationSet.1.1.0.md) stretch the business
+The [Seismic 2D Interpretation Set](../../E-R/master-data/Seismic2DInterpretationSet.1.2.0.md)
+and [Seismic 3D Interpretation Set](../../E-R/master-data/Seismic3DInterpretationSet.1.2.0.md) stretch the business
 activity meaning of a project. They are loosely associated with the activity of assembling a team of interpreters to
 analyze a set of seismic trace datasets. It is a loose association because an additional constraint is placed on this
 definition to restrict the set of datasets to those that have been culled to yield a uniform set. This satisfies the
@@ -83,9 +83,9 @@ Figure 1.
 - A Processing project reflects all the Acquisition surveys that contribute to it so that merged volumes can maintain
   their provenance
 - A [trace dataset](../../E-R/work-product-component/SeismicTraceData.1.4.0.md) may relate to
-  its [Acquisition survey](../../E-R/master-data/SeismicAcquisitionSurvey.1.3.0.md) if there is only one or a chief one,
+  its [Acquisition survey](../../E-R/master-data/SeismicAcquisitionSurvey.1.4.0.md) if there is only one or a chief one,
   but a merged dataset needs to rely on its relation to
-  the [Processing project](../../E-R/master-data/SeismicProcessingProject.1.2.0.md)
+  the [Processing project](../../E-R/master-data/SeismicProcessingProject.1.3.0.md)
 
 Typically, any trace dataset should be related to its chief Acquisition project and to its generating Processing project
 using the explicit properties. This holds for any trace data, whether field, pre-stack, or stacked.

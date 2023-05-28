@@ -1,6 +1,6 @@
 {
   "id": "namespace:master-data--ActivityTemplate:4D-Monitor-to-Baseline-Difference-Calculation-example1",
-  "kind": "osdu:wks:master-data--ActivityTemplate:1.0.0",
+  "kind": "osdu:wks:master-data--ActivityTemplate:1.1.0",
   "version": 1562066009929332,
   "acl": {
     "owners": [
@@ -56,7 +56,7 @@
         "MaxOccurs": 1,
         "MinOccurs": 0
       },
-     {
+      {
         "Title": "Input Monitor KPSTM Mid Trace Data",
         "AllowedParameterKind": "namespace:reference-data--ParameterKind:DataObject:",
         "DataObjectContentType": [
@@ -67,7 +67,7 @@
         "MaxOccurs": 1,
         "MinOccurs": 0
       },
-     {
+      {
         "Title": "Input Monitor KPSTM Far Trace Data",
         "AllowedParameterKind": "namespace:reference-data--ParameterKind:DataObject:",
         "DataObjectContentType": [
@@ -165,7 +165,7 @@
         "IsOutput": true,
         "MaxOccurs": 1,
         "MinOccurs": 0
-      },    
+      },
       {
         "Title": "Monitor minus Output Matched Processing Baseline KPSTM Mid Trace Data",
         "AllowedParameterKind": "namespace:reference-data--ParameterKind:DataObject:",
@@ -176,7 +176,7 @@
         "IsOutput": true,
         "MaxOccurs": 1,
         "MinOccurs": 0
-      },    
+      },
       {
         "Title": "Monitor minus Output Matched Processing Baseline KPSTM Far Trace Data",
         "AllowedParameterKind": "namespace:reference-data--ParameterKind:DataObject:",
@@ -187,7 +187,7 @@
         "IsOutput": true,
         "MaxOccurs": 1,
         "MinOccurs": 0
-      },    
+      },
       {
         "Title": "Monitor minus Output Matched Processing Baseline KPSTM Ultrafar Trace Data",
         "AllowedParameterKind": "namespace:reference-data--ParameterKind:DataObject:",
@@ -198,7 +198,7 @@
         "IsOutput": true,
         "MaxOccurs": 1,
         "MinOccurs": 0
-      },    
+      },
       {
         "Title": "Monitor to Baseline Time Difference Trace Data",
         "AllowedParameterKind": "namespace:reference-data--ParameterKind:DataObject:",
@@ -209,7 +209,7 @@
         "IsOutput": true,
         "MaxOccurs": 1,
         "MinOccurs": 0
-      },    
+      },
       {
         "Title": "Monitor to Baseline Velocity Model Difference Trace Data",
         "AllowedParameterKind": "namespace:reference-data--ParameterKind:DataObject:",

@@ -1,6 +1,6 @@
 {
   "id": "namespace:master-data--BHARun:4ca984f6-dd40-473d-bd78-42494c8f948e",
-  "kind": "osdu:wks:master-data--BHARun:1.0.0",
+  "kind": "osdu:wks:master-data--BHARun:1.1.0",
   "version": 1635454824301,
   "legal": {
     "legaltags": [
@@ -233,12 +233,12 @@
               "Point": [
                 {
                   "ObservationMeasuredDepth": 1066.8,
-                  "Value": 8.466666666666668E-4,
+                  "Value": 0.0008466666666666668,
                   "ValueUnitID": "namespace:reference-data--UnitOfMeasure:m%2Fs:",
                   "PointsSources": [
                     {
                       "Name": "Manual Input",
-                      "Value": 8.466666666666668E-4,
+                      "Value": 0.0008466666666666668,
                       "ValueUnitID": "namespace:reference-data--UnitOfMeasure:m%2Fs:",
                       "Description": "Batch Input"
                     }
@@ -246,12 +246,12 @@
                 },
                 {
                   "ObservationMeasuredDepth": 2316.48,
-                  "Value": 8.466666666666668E-4,
+                  "Value": 0.0008466666666666668,
                   "ValueUnitID": "namespace:reference-data--UnitOfMeasure:m%2Fs:",
                   "PointsSources": [
                     {
                       "Name": "Manual Input",
-                      "Value": 8.466666666666668E-4,
+                      "Value": 0.0008466666666666668,
                       "ValueUnitID": "namespace:reference-data--UnitOfMeasure:m%2Fs:",
                       "Description": "Batch Input"
                     }

@@ -1,6 +1,6 @@
 {
   "id": "namespace:master-data--StorageFacility:DepartmentOfMinesAndPetroleum-CoreLibrary-CarlisleWA",
-  "kind": "osdu:wks:master-data--StorageFacility:1.1.0",
+  "kind": "osdu:wks:master-data--StorageFacility:1.2.0",
   "data": {
     "TechnicalAssuranceID": "namespace:reference-data--TechnicalAssuranceType:Certified:",
     "NameAliases": [],

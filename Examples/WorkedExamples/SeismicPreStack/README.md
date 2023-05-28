@@ -73,7 +73,7 @@ arrays:
   "MasterData": [
     {
       "id": "osdu:master-data--SeismicAcquisitionSurvey:ST0202R08",
-      "kind": "osdu:wks:master-data--SeismicAcquisitionSurvey:1.3.0",
+      "kind": "osdu:wks:master-data--SeismicAcquisitionSurvey:1.4.0",
       "acl": {
         "owners": [],
         "viewers": []

@@ -13,11 +13,11 @@ to name the areas, a `GeoContext` array to hold the references to them, and refe
 The geographic objects of principal interest are
 
 * Geo-political
-  entities [`osdu:wks:master-data--GeoPoliticalEntity:1.0.0`](../../E-R/master-data/GeoPoliticalEntity.1.0.0.md)
-* Basin [`osdu:wks:master-data--Basin:1.0.0`](../../E-R/master-data/Basin.1.0.0.md)
-* Field [`osdu:wks:master-data--Field:1.0.0`](../../E-R/master-data/Field.1.0.0.md)
-* Play [`osdu:wks:master-data--Play:1.0.0`](../../E-R/master-data/Play.1.0.0.md)
-* Prospect [`osdu:wks:master-data--Prospect:1.0.0`](../../E-R/master-data/Prospect.1.0.0.md)
+  entities [`master-data--GeoPoliticalEntity`](../../E-R/master-data/GeoPoliticalEntity.1.1.0.md)
+* Basin [`master-data--Basin`](../../E-R/master-data/Basin.1.1.0.md)
+* Field [`master-data--Field`](../../E-R/master-data/Field.1.1.0.md)
+* Play [`master-data--Play`](../../E-R/master-data/Play.1.1.0.md)
+* Prospect [`master-data--Prospect`](../../E-R/master-data/Prospect.1.1.0.md)
 
 Basin, field, play, and prospect are used in the traditional way and are not discussed here in detail. The reader is
 referred to the current version of the OSDU schema for definitions and properties;
@@ -37,7 +37,7 @@ these objects to have a geographic polygon for mapping.
 ## 8.2 Geographic Reference Data
 
 Many of the geographic entities have a property type to categorize them.
-The [`osdu:wks:reference-data--GeoPoliticalEntityType:1.0.0`](../../E-R/reference-data/GeoPoliticalEntityType.1.0.0.md#reference-values-for-geopoliticalentitytype100)
+The [`reference-data--GeoPoliticalEntityType`](../../E-R/reference-data/GeoPoliticalEntityType.1.0.0.md#reference-values-for-geopoliticalentitytype100)
 offers a number of codes. The governance is OPEN, meaning that operators can extend the list.
 
 ## 8.3 GeoContexts

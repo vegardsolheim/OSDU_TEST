@@ -16,7 +16,6 @@ A reference level or horizontal reference surface, which can be re-used by many 
 * Link to &rarr; [Generated Schema ReferenceLevel.1.0.0.json](../../Generated/master-data/ReferenceLevel.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource ReferenceLevel.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/master-data/ReferenceLevel.1.0.0.json)
 * Link to &rarr; [Example Record ReferenceLevel.1.0.0.json](../../Examples/master-data/ReferenceLevel.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
-* Link to worked examples in context &rarr; [Topic: Geo-Referenced Images](../../Examples/WorkedExamples/GeoReferencedImage/README.md)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
