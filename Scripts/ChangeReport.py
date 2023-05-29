@@ -448,7 +448,7 @@ class ReferenceValueChanges(object):
     def __detailed_changes(old_value_dict: dict, new_value_dict: dict):
         changes = []
         for key, new_value in new_value_dict.items():
-            if old_value := old_value_dict.get(key):
+            if old_value := old_value_dict.get(key, 'No Value'):
                 if json.dumps(old_value) != json.dumps(new_value):
                     changes.append(key)
         return 'Changes in ' + ', '.join(changes) if changes else ReferenceValueChanges.NO_CHANGES
