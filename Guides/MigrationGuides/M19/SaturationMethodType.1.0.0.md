@@ -22,9 +22,9 @@ Changes between [osdu:wks:reference-data--SaturationMethodType:1.0.0](../../../E
 
 | `id` | Name | Description | Change Notes |
 | ----- | ----- | ----- | ----- |
-| partition-id:reference-data--SaturationMethodType:DeanStark | Dean-Stark extraction | The sample is weighed before and after distillation extraction of the water. | Changes in Name, Description |
-| partition-id:reference-data--SaturationMethodType:KarlFischer | Karl Fischer titration | Water saturation is determined by titration using solvents. | Changes in Name, Description |
-| partition-id:reference-data--SaturationMethodType:Retort | Retort distillation | The sample is heated and the volume of evaporated water is measured. | Changes in Name, Description |
+| partition-id:reference-data--SaturationMethodType:DeanStark | Dean-Stark extraction | The sample is weighed before and after distillation extraction of the water. | Changes in Name, NameAlias, Description, AttributionAuthority |
+| partition-id:reference-data--SaturationMethodType:KarlFischer | Karl Fischer titration | Water saturation is determined by titration using solvents. | Changes in Name, NameAlias, Description, AttributionAuthority |
+| partition-id:reference-data--SaturationMethodType:Retort | Retort distillation | The sample is heated and the volume of evaporated water is measured. | Changes in Name, NameAlias, Description, AttributionAuthority |
 
 # Value Spreadsheet and Manifest
 
