@@ -79,6 +79,8 @@ Well  →  SpatialLocation.QuantitativeAccuracyBandID
 WellActivity  →  SpatialLocation.QuantitativeAccuracyBandID
 WellActivityProgram  →  SpatialLocation.QuantitativeAccuracyBandID
 WellBarrierElementTest  →  SpatialLocation.QuantitativeAccuracyBandID
+WellPlanningWell  →  SpatialLocation.QuantitativeAccuracyBandID
+WellPlanningWellbore  →  SpatialLocation.QuantitativeAccuracyBandID
 Wellbore  →  SpatialLocation.QuantitativeAccuracyBandID
 WellboreArchitecture  →  SpatialLocation.QuantitativeAccuracyBandID
 WellboreOpening  →  SpatialLocation.QuantitativeAccuracyBandID

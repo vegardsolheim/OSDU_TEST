@@ -1,0 +1,124 @@
+{
+  "x-osdu-review-status": "Accepted",
+  "$id": "https://schema.osdu.opengroup.org/json/master-data/Agreement.1.1.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Agreement",
+  "description": "A contract or other covenant between Company and counterparties which is relevant to the data universe because it includes terms governing use of data.",
+  "type": "object",
+  "x-osdu-virtual-properties": {
+    "data.VirtualProperties.DefaultLocation": {
+      "type": "object",
+      "priority": [
+        {
+          "path": "data.SpatialLocation"
+        }
+      ]
+    },
+    "data.VirtualProperties.DefaultName": {
+      "type": "string",
+      "priority": [
+        {
+          "path": "data.AgreementName"
+        }
+      ]
+    }
+  },
+  "allOf": [
+    {
+      "$ref": "../abstract/AbstractMaster.1.2.0.json"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "AgreementIdentifier": {
+          "type": "string",
+          "description": "Natural unique identifier of an agreement."
+        },
+        "AgreementName": {
+          "type": "string",
+          "description": "Familiar name of agreement.  May be a code name for highly restricted agreements."
+        },
+        "AgreementExternalID": {
+          "type": "string",
+          "description": "Unique identifier of agreement in Company contracts system of record."
+        },
+        "AgreementExternalSystem": {
+          "type": "string",
+          "description": "Name of Company contracts system of record containing authorized version of agreement."
+        },
+        "AgreementParentID": {
+          "type": "string",
+          "description": "Reference to master agreement or other parental agreement in a hierarchy of related agreements.",
+          "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Agreement:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "AgreementTypeID": {
+          "type": "string",
+          "description": "General purpose of agreement, such as license, purchase, trade, NDA.",
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-AgreementType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "EffectiveDate": {
+          "type": "string",
+          "description": "The Date when the agreement was put in force.",
+          "format": "date-time"
+        },
+        "Counterparties": {
+          "type": "array",
+          "description": "A list of references to legal entities which are party to the agreement in addition to Company.",
+          "items": {
+            "type": "string",
+            "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Organisation:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+          }
+        },
+        "Terms": {
+          "type": "array",
+          "description": "A list of obligations or allowed activities specified by the agreement that apply to stored resources.  These are translated into rules, which the Entitlement Rulebase enforces.  Each rule should reference the agreement it codifies.",
+          "items": {
+            "type": "object",
+            "x-osdu-indexing": {
+              "type": "flattened"
+            },
+            "title": "Terms",
+            "description": "A list of obligations or allowed activities specified by the agreement that apply to stored resources.  These are translated into rules, which the Entitlement Rulebase enforces.  Each rule should reference the agreement it codifies.",
+            "properties": {
+              "ObligationTypeID": {
+                "type": "string",
+                "description": "Reference to the general class of obligation, such as nondisclosure, termination of use, non-assignment, export restriction, limitation on derivatives.",
+                "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-ObligationType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+              },
+              "ObligationDescription": {
+                "type": "string",
+                "description": "Lengthy description of a legal restriction imposed on data governed by the agreement."
+              },
+              "StartDate": {
+                "type": "string",
+                "description": "The Date when the obligation becomes enforceable.",
+                "format": "date-time"
+              },
+              "EndDate": {
+                "type": "string",
+                "description": "The Date when the obligation no longer needs to be fulfilled.",
+                "format": "date-time"
+              }
+            }
+          }
+        },
+        "RestrictedResources": {
+          "type": "array",
+          "description": "A list of Resources that are governed by the agreement.  Note that different terms may apply to different resources, but that granularity is handled by the Entitlements Rulebase.",
+          "items": {
+            "type": "object",
+            "title": "RestrictedResources",
+            "description": "A list of Resources that are governed by the agreement.  Note that different terms may apply to different resources, but that granularity is handled by the Entitlements Rulebase.",
+            "properties": {
+              "ResourceID": {
+                "type": "string",
+                "description": "Reference to an information Resource which is governed by the agreement.",
+                "pattern": "^[\\w\\-\\.]+:[\\w\\-\\.]+:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
+}

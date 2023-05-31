@@ -49,86 +49,134 @@ The tables below list entity types with spatial location information and/or name
 |----|----|----|----|
 |&rarr; [osdu:wks:master-data--ActivityPlan:1.0.0](master-data/ActivityPlan.1.0.0.md) |  data.SpatialLocation | data.ProjectName<br>data.Name | |
 |&rarr; [osdu:wks:master-data--ActivityPlan:1.1.0](master-data/ActivityPlan.1.1.0.md) |  data.SpatialLocation | data.ProjectName<br>data.Name | |
+|&rarr; [osdu:wks:master-data--ActivityPlan:1.2.0](master-data/ActivityPlan.1.2.0.md) |  data.SpatialLocation | data.ProjectName<br>data.Name | |
 |&rarr; [osdu:wks:master-data--ActivityTemplate:1.0.0](master-data/ActivityTemplate.1.0.0.md) |  data.SpatialLocation | data.Name | |
+|&rarr; [osdu:wks:master-data--ActivityTemplate:1.1.0](master-data/ActivityTemplate.1.1.0.md) |  data.SpatialLocation | data.Name | |
 |&rarr; [osdu:wks:master-data--ActivityTemplateArc:1.0.0](master-data/ActivityTemplateArc.1.0.0.md) |  data.SpatialLocation | data.Name | |
+|&rarr; [osdu:wks:master-data--ActivityTemplateArc:1.1.0](master-data/ActivityTemplateArc.1.1.0.md) |  data.SpatialLocation | data.Name | |
 |&rarr; [osdu:wks:master-data--Agreement:1.0.0](master-data/Agreement.1.0.0.md) |  data.SpatialLocation | data.AgreementName | |
+|&rarr; [osdu:wks:master-data--Agreement:1.1.0](master-data/Agreement.1.1.0.md) |  data.SpatialLocation | data.AgreementName | |
 |&rarr; [osdu:wks:master-data--BHARun:1.0.0](master-data/BHARun.1.0.0.md) |  data.SpatialLocation | data.Name | |
+|&rarr; [osdu:wks:master-data--BHARun:1.1.0](master-data/BHARun.1.1.0.md) |  data.SpatialLocation | data.Name | |
 |&rarr; [osdu:wks:master-data--Basin:1.0.0](master-data/Basin.1.0.0.md) |  data.SpatialLocation | data.BasinName | |
+|&rarr; [osdu:wks:master-data--Basin:1.1.0](master-data/Basin.1.1.0.md) |  data.SpatialLocation | data.BasinName | |
 |&rarr; [osdu:wks:master-data--BoundaryFeature:1.0.0](master-data/BoundaryFeature.1.0.0.md) |  data.SpatialLocation | data.Name | |
+|&rarr; [osdu:wks:master-data--BoundaryFeature:1.1.0](master-data/BoundaryFeature.1.1.0.md) |  data.SpatialLocation | data.Name | |
 |&rarr; [osdu:wks:master-data--CasingDesign:1.0.0](master-data/CasingDesign.1.0.0.md) |  data.SpatialLocation | data.Name | |
+|&rarr; [osdu:wks:master-data--CasingDesign:1.1.0](master-data/CasingDesign.1.1.0.md) |  data.SpatialLocation | data.Name | |
 |&rarr; [osdu:wks:master-data--ConnectedSourceDataJob:1.0.0](master-data/ConnectedSourceDataJob.1.0.0.md) |  data.SpatialLocation | data.Name | |
 |&rarr; [osdu:wks:master-data--ConnectedSourceDataJob:1.1.0](master-data/ConnectedSourceDataJob.1.1.0.md) |  data.SpatialLocation | data.Name | |
 |&rarr; [osdu:wks:master-data--ConnectedSourceDataJob:1.2.0](master-data/ConnectedSourceDataJob.1.2.0.md) |  data.SpatialLocation | data.Name | |
 |&rarr; [osdu:wks:master-data--ConnectedSourceDataJob:1.3.0](master-data/ConnectedSourceDataJob.1.3.0.md) |  data.SpatialLocation | data.Name | |
+|&rarr; [osdu:wks:master-data--ConnectedSourceDataJob:1.4.0](master-data/ConnectedSourceDataJob.1.4.0.md) |  data.SpatialLocation | data.Name | |
 |&rarr; [osdu:wks:master-data--ConnectedSourceRegistryEntry:1.0.0](master-data/ConnectedSourceRegistryEntry.1.0.0.md) |  data.SpatialLocation | data.Name | |
 |&rarr; [osdu:wks:master-data--ConnectedSourceRegistryEntry:1.1.0](master-data/ConnectedSourceRegistryEntry.1.1.0.md) |  data.SpatialLocation | data.Name | |
 |&rarr; [osdu:wks:master-data--ConnectedSourceRegistryEntry:1.2.0](master-data/ConnectedSourceRegistryEntry.1.2.0.md) |  data.SpatialLocation | data.Name | |
+|&rarr; [osdu:wks:master-data--ConnectedSourceRegistryEntry:1.3.0](master-data/ConnectedSourceRegistryEntry.1.3.0.md) |  data.SpatialLocation | data.Name | |
 |&rarr; [osdu:wks:master-data--Coring:1.0.0](master-data/Coring.1.0.0.md) |  data.SpatialLocation | data.Name | |
+|&rarr; [osdu:wks:master-data--Coring:1.1.0](master-data/Coring.1.1.0.md) |  data.SpatialLocation | data.Name | |
 |&rarr; [osdu:wks:master-data--EvaluationPlan:1.0.0](master-data/EvaluationPlan.1.0.0.md) |  data.SpatialLocation | data.ProjectName | |
+|&rarr; [osdu:wks:master-data--EvaluationPlan:1.1.0](master-data/EvaluationPlan.1.1.0.md) |  data.SpatialLocation | data.ProjectName | |
 |&rarr; [osdu:wks:master-data--Field:1.0.0](master-data/Field.1.0.0.md) |  data.SpatialLocation | data.FieldName | |
+|&rarr; [osdu:wks:master-data--Field:1.1.0](master-data/Field.1.1.0.md) |  data.SpatialLocation | data.FieldName | |
 |&rarr; [osdu:wks:master-data--FluidsProgram:1.0.0](master-data/FluidsProgram.1.0.0.md) |  data.SpatialLocation | data.Name | |
+|&rarr; [osdu:wks:master-data--FluidsProgram:1.1.0](master-data/FluidsProgram.1.1.0.md) |  data.SpatialLocation | data.Name | |
 |&rarr; [osdu:wks:master-data--FluidsReport:1.0.0](master-data/FluidsReport.1.0.0.md) |  data.SpatialLocation | data.Name | |
 |&rarr; [osdu:wks:master-data--FluidsReport:1.1.0](master-data/FluidsReport.1.1.0.md) |  data.SpatialLocation | data.Name | |
+|&rarr; [osdu:wks:master-data--FluidsReport:1.2.0](master-data/FluidsReport.1.2.0.md) |  data.SpatialLocation | data.Name | |
 |&rarr; [osdu:wks:master-data--GeoPoliticalEntity:1.0.0](master-data/GeoPoliticalEntity.1.0.0.md) |  data.SpatialLocation | data.GeoPoliticalEntityName | |
+|&rarr; [osdu:wks:master-data--GeoPoliticalEntity:1.1.0](master-data/GeoPoliticalEntity.1.1.0.md) |  data.SpatialLocation | data.GeoPoliticalEntityName | |
 |&rarr; [osdu:wks:master-data--GeometricTargetSet:1.0.0](master-data/GeometricTargetSet.1.0.0.md) | 1: data.SpatialLocation<br>2: data.Targets[].Location<br>3: data.Targets[].Geometry.GeometrySections[].Location | data.Name | Spatial priority as per schema<br>Not in list<br>Not in list|
+|&rarr; [osdu:wks:master-data--GeometricTargetSet:1.1.0](master-data/GeometricTargetSet.1.1.0.md) | 1: data.SpatialLocation<br>2: data.Targets[].Location<br>3: data.Targets[].Geometry.GeometrySections[].Location | data.Name | Spatial priority as per schema<br>Not in list<br>Not in list|
 |&rarr; [osdu:wks:master-data--HoleSection:1.0.0](master-data/HoleSection.1.0.0.md) |  data.SpatialLocation | data.Name | |
 |&rarr; [osdu:wks:master-data--HoleSection:1.1.0](master-data/HoleSection.1.1.0.md) |  data.SpatialLocation | data.Name | |
 |&rarr; [osdu:wks:master-data--HoleSection:1.2.0](master-data/HoleSection.1.2.0.md) |  data.SpatialLocation | data.Name | |
+|&rarr; [osdu:wks:master-data--HoleSection:1.3.0](master-data/HoleSection.1.3.0.md) |  data.SpatialLocation | data.Name | |
 |&rarr; [osdu:wks:master-data--IsolatedInterval:1.0.0](master-data/IsolatedInterval.1.0.0.md) |  data.SpatialLocation | data.FacilityName | |
+|&rarr; [osdu:wks:master-data--IsolatedInterval:1.1.0](master-data/IsolatedInterval.1.1.0.md) |  data.SpatialLocation | data.FacilityName | |
 |&rarr; [osdu:wks:master-data--ModelFeature:1.0.0](master-data/ModelFeature.1.0.0.md) |  data.SpatialLocation | data.Name | |
+|&rarr; [osdu:wks:master-data--ModelFeature:1.1.0](master-data/ModelFeature.1.1.0.md) |  data.SpatialLocation | data.Name | |
 |&rarr; [osdu:wks:master-data--OperationsReport:1.0.0](master-data/OperationsReport.1.0.0.md) |  data.SpatialLocation | data.Name | |
 |&rarr; [osdu:wks:master-data--OperationsReport:1.1.0](master-data/OperationsReport.1.1.0.md) |  data.SpatialLocation | data.Name | |
 |&rarr; [osdu:wks:master-data--OperationsReport:1.2.0](master-data/OperationsReport.1.2.0.md) |  data.SpatialLocation | data.Name | |
 |&rarr; [osdu:wks:master-data--OperationsReport:1.3.0](master-data/OperationsReport.1.3.0.md) |  data.SpatialLocation | data.Name | |
+|&rarr; [osdu:wks:master-data--OperationsReport:1.4.0](master-data/OperationsReport.1.4.0.md) |  data.SpatialLocation | data.Name | |
 |&rarr; [osdu:wks:master-data--Organisation:1.0.0](master-data/Organisation.1.0.0.md) |  data.SpatialLocation | data.OrganisationName | |
 |&rarr; [osdu:wks:master-data--Organisation:1.1.0](master-data/Organisation.1.1.0.md) |  data.SpatialLocation | data.OrganisationName | |
+|&rarr; [osdu:wks:master-data--Organisation:1.2.0](master-data/Organisation.1.2.0.md) |  data.SpatialLocation | data.OrganisationName | |
 |&rarr; [osdu:wks:master-data--PerforationInterval:1.0.0](master-data/PerforationInterval.1.0.0.md) |  data.SpatialLocation | data.Name | |
+|&rarr; [osdu:wks:master-data--PerforationInterval:1.1.0](master-data/PerforationInterval.1.1.0.md) |  data.SpatialLocation | data.Name | |
 |&rarr; [osdu:wks:master-data--PerforationJob:1.0.0](master-data/PerforationJob.1.0.0.md) |  data.SpatialLocation | data.Name | |
+|&rarr; [osdu:wks:master-data--PerforationJob:1.1.0](master-data/PerforationJob.1.1.0.md) |  data.SpatialLocation | data.Name | |
 |&rarr; [osdu:wks:master-data--PlannedCementJob:1.0.0](master-data/PlannedCementJob.1.0.0.md) |  data.SpatialLocation | data.Name | |
 |&rarr; [osdu:wks:master-data--PlannedCementJob:1.1.0](master-data/PlannedCementJob.1.1.0.md) |  data.SpatialLocation | data.Name | |
+|&rarr; [osdu:wks:master-data--PlannedCementJob:1.2.0](master-data/PlannedCementJob.1.2.0.md) |  data.SpatialLocation | data.Name | |
 |&rarr; [osdu:wks:master-data--Play:1.0.0](master-data/Play.1.0.0.md) |  data.SpatialLocation | data.PlayName | |
+|&rarr; [osdu:wks:master-data--Play:1.1.0](master-data/Play.1.1.0.md) |  data.SpatialLocation | data.PlayName | |
 |&rarr; [osdu:wks:master-data--Prospect:1.0.0](master-data/Prospect.1.0.0.md) |  data.SpatialLocation | data.ProspectName | |
+|&rarr; [osdu:wks:master-data--Prospect:1.1.0](master-data/Prospect.1.1.0.md) |  data.SpatialLocation | data.ProspectName | |
 |&rarr; [osdu:wks:master-data--ReferenceLevel:1.0.0](master-data/ReferenceLevel.1.0.0.md) |  data.SpatialLocation | data.Name | |
+|&rarr; [osdu:wks:master-data--ReferenceLevel:1.1.0](master-data/ReferenceLevel.1.1.0.md) |  data.SpatialLocation | data.Name | |
 |&rarr; [osdu:wks:master-data--Reservoir:0.0.0](master-data/Reservoir.0.0.0.md) |  data.SpatialLocation | data.Name | |
 |&rarr; [osdu:wks:master-data--ReservoirSegment:0.0.0](master-data/ReservoirSegment.0.0.0.md) |  data.SpatialLocation | data.Name | |
 |&rarr; [osdu:wks:master-data--Rig:1.0.0](master-data/Rig.1.0.0.md) |  data.SpatialLocation | data.FacilityName | |
 |&rarr; [osdu:wks:master-data--Rig:1.1.0](master-data/Rig.1.1.0.md) |  data.SpatialLocation | data.FacilityName | |
+|&rarr; [osdu:wks:master-data--Rig:1.2.0](master-data/Rig.1.2.0.md) |  data.SpatialLocation | data.FacilityName | |
 |&rarr; [osdu:wks:master-data--RigUtilization:1.0.0](master-data/RigUtilization.1.0.0.md) |  data.SpatialLocation | data.ProjectName | |
+|&rarr; [osdu:wks:master-data--RigUtilization:1.1.0](master-data/RigUtilization.1.1.0.md) |  data.SpatialLocation | data.ProjectName | |
 |&rarr; [osdu:wks:master-data--Risk:1.0.0](master-data/Risk.1.0.0.md) |  data.SpatialLocation | data.Name | |
+|&rarr; [osdu:wks:master-data--Risk:1.1.0](master-data/Risk.1.1.0.md) |  data.SpatialLocation | data.Name | |
 |&rarr; [osdu:wks:master-data--RockSample:1.0.0](master-data/RockSample.1.0.0.md) |  data.SpatialLocation | data.Name | |
+|&rarr; [osdu:wks:master-data--RockSample:1.1.0](master-data/RockSample.1.1.0.md) |  data.SpatialLocation | data.Name | |
 |&rarr; [osdu:wks:master-data--RockVolumeFeature:1.0.0](master-data/RockVolumeFeature.1.0.0.md) |  data.SpatialLocation | data.Name | |
+|&rarr; [osdu:wks:master-data--RockVolumeFeature:1.1.0](master-data/RockVolumeFeature.1.1.0.md) |  data.SpatialLocation | data.Name | |
 |&rarr; [osdu:wks:master-data--Seismic2DInterpretationSet:1.0.0](master-data/Seismic2DInterpretationSet.1.0.0.md) |  data.SpatialLocation | data.ProjectName | |
 |&rarr; [osdu:wks:master-data--Seismic2DInterpretationSet:1.1.0](master-data/Seismic2DInterpretationSet.1.1.0.md) |  data.SpatialLocation | data.ProjectName | |
+|&rarr; [osdu:wks:master-data--Seismic2DInterpretationSet:1.2.0](master-data/Seismic2DInterpretationSet.1.2.0.md) |  data.SpatialLocation | data.ProjectName | |
 |&rarr; [osdu:wks:master-data--Seismic3DInterpretationSet:1.0.0](master-data/Seismic3DInterpretationSet.1.0.0.md) |  data.SpatialLocation | data.ProjectName | |
 |&rarr; [osdu:wks:master-data--Seismic3DInterpretationSet:1.1.0](master-data/Seismic3DInterpretationSet.1.1.0.md) |  data.SpatialLocation | data.ProjectName | |
+|&rarr; [osdu:wks:master-data--Seismic3DInterpretationSet:1.2.0](master-data/Seismic3DInterpretationSet.1.2.0.md) |  data.SpatialLocation | data.ProjectName | |
 |&rarr; [osdu:wks:master-data--SeismicAcquisitionSurvey:1.0.0](master-data/SeismicAcquisitionSurvey.1.0.0.md) |  data.SpatialLocation | data.ProjectName | |
 |&rarr; [osdu:wks:master-data--SeismicAcquisitionSurvey:1.1.0](master-data/SeismicAcquisitionSurvey.1.1.0.md) |  data.SpatialLocation | data.ProjectName | |
 |&rarr; [osdu:wks:master-data--SeismicAcquisitionSurvey:1.2.0](master-data/SeismicAcquisitionSurvey.1.2.0.md) |  data.SpatialLocation | data.ProjectName | |
 |&rarr; [osdu:wks:master-data--SeismicAcquisitionSurvey:1.3.0](master-data/SeismicAcquisitionSurvey.1.3.0.md) |  data.SpatialLocation | data.ProjectName | |
+|&rarr; [osdu:wks:master-data--SeismicAcquisitionSurvey:1.4.0](master-data/SeismicAcquisitionSurvey.1.4.0.md) |  data.SpatialLocation | data.ProjectName | |
 |&rarr; [osdu:wks:master-data--SeismicProcessingProject:1.0.0](master-data/SeismicProcessingProject.1.0.0.md) |  data.SpatialLocation | data.ProjectName | |
 |&rarr; [osdu:wks:master-data--SeismicProcessingProject:1.1.0](master-data/SeismicProcessingProject.1.1.0.md) |  data.SpatialLocation | data.ProjectName | |
 |&rarr; [osdu:wks:master-data--SeismicProcessingProject:1.2.0](master-data/SeismicProcessingProject.1.2.0.md) |  data.SpatialLocation | data.ProjectName | |
+|&rarr; [osdu:wks:master-data--SeismicProcessingProject:1.3.0](master-data/SeismicProcessingProject.1.3.0.md) |  data.SpatialLocation | data.ProjectName | |
 |&rarr; [osdu:wks:master-data--StorageFacility:1.0.0](master-data/StorageFacility.1.0.0.md) |  data.SpatialLocation | data.FacilityName | |
 |&rarr; [osdu:wks:master-data--StorageFacility:1.1.0](master-data/StorageFacility.1.1.0.md) |  data.SpatialLocation | data.FacilityName | |
+|&rarr; [osdu:wks:master-data--StorageFacility:1.2.0](master-data/StorageFacility.1.2.0.md) |  data.SpatialLocation | data.FacilityName | |
 |&rarr; [osdu:wks:master-data--SurveyProgram:1.0.0](master-data/SurveyProgram.1.0.0.md) |  data.SpatialLocation | data.ProjectName | |
 |&rarr; [osdu:wks:master-data--SurveyProgram:1.1.0](master-data/SurveyProgram.1.1.0.md) |  data.SpatialLocation | data.ProjectName | |
+|&rarr; [osdu:wks:master-data--SurveyProgram:1.2.0](master-data/SurveyProgram.1.2.0.md) |  data.SpatialLocation | data.ProjectName | |
 |&rarr; [osdu:wks:master-data--Well:1.0.0](master-data/Well.1.0.0.md) |  data.SpatialLocation | data.FacilityName | |
 |&rarr; [osdu:wks:master-data--Well:1.1.0](master-data/Well.1.1.0.md) |  data.SpatialLocation | data.FacilityName | |
 |&rarr; [osdu:wks:master-data--Well:1.2.0](master-data/Well.1.2.0.md) |  data.SpatialLocation | data.FacilityName | |
+|&rarr; [osdu:wks:master-data--Well:1.3.0](master-data/Well.1.3.0.md) |  data.SpatialLocation | data.FacilityName | |
 |&rarr; [osdu:wks:master-data--WellActivity:1.0.0](master-data/WellActivity.1.0.0.md) |  data.SpatialLocation | data.Name | |
 |&rarr; [osdu:wks:master-data--WellActivity:1.1.0](master-data/WellActivity.1.1.0.md) |  data.SpatialLocation | data.Name | |
+|&rarr; [osdu:wks:master-data--WellActivity:1.2.0](master-data/WellActivity.1.2.0.md) |  data.SpatialLocation | data.Name | |
 |&rarr; [osdu:wks:master-data--WellActivityProgram:1.0.0](master-data/WellActivityProgram.1.0.0.md) |  data.SpatialLocation | data.ProjectName | |
+|&rarr; [osdu:wks:master-data--WellActivityProgram:1.1.0](master-data/WellActivityProgram.1.1.0.md) |  data.SpatialLocation | data.ProjectName | |
 |&rarr; [osdu:wks:master-data--WellBarrierElementTest:1.0.0](master-data/WellBarrierElementTest.1.0.0.md) |  data.SpatialLocation | data.ProjectName | |
+|&rarr; [osdu:wks:master-data--WellBarrierElementTest:1.1.0](master-data/WellBarrierElementTest.1.1.0.md) |  data.SpatialLocation | data.ProjectName | |
 |&rarr; [osdu:wks:master-data--WellPlanningWell:1.0.0](master-data/WellPlanningWell.1.0.0.md) |  - | data.Name | No location defined in schema|
+|&rarr; [osdu:wks:master-data--WellPlanningWell:1.1.0](master-data/WellPlanningWell.1.1.0.md) |  data.SpatialLocation | data.Name | |
 |&rarr; [osdu:wks:master-data--WellPlanningWellbore:1.0.0](master-data/WellPlanningWellbore.1.0.0.md) |  - | data.Name | No location defined in schema|
+|&rarr; [osdu:wks:master-data--WellPlanningWellbore:1.1.0](master-data/WellPlanningWellbore.1.1.0.md) |  data.SpatialLocation | data.Name | |
 |&rarr; [osdu:wks:master-data--Wellbore:1.0.0](master-data/Wellbore.1.0.0.md) | 1: data.ProjectedBottomHoleLocation<br>2: data.GeographicBottomHoleLocation<br>3: data.SpatialLocation | data.FacilityName | Spatial priority as per schema|
 |&rarr; [osdu:wks:master-data--Wellbore:1.1.0](master-data/Wellbore.1.1.0.md) | 1: data.ProjectedBottomHoleLocation<br>2: data.GeographicBottomHoleLocation<br>3: data.SpatialLocation | data.FacilityName | Spatial priority as per schema|
 |&rarr; [osdu:wks:master-data--Wellbore:1.1.1](master-data/Wellbore.1.1.1.md) | 1: data.ProjectedBottomHoleLocation<br>2: data.GeographicBottomHoleLocation<br>3: data.SpatialLocation | data.FacilityName | Spatial priority as per schema|
 |&rarr; [osdu:wks:master-data--Wellbore:1.2.0](master-data/Wellbore.1.2.0.md) | 1: data.ProjectedBottomHoleLocation<br>2: data.GeographicBottomHoleLocation<br>3: data.SpatialLocation | data.FacilityName | Spatial priority as per schema|
 |&rarr; [osdu:wks:master-data--Wellbore:1.3.0](master-data/Wellbore.1.3.0.md) | 1: data.ProjectedBottomHoleLocation<br>2: data.GeographicBottomHoleLocation<br>3: data.SpatialLocation | data.FacilityName | Spatial priority as per schema|
+|&rarr; [osdu:wks:master-data--Wellbore:1.4.0](master-data/Wellbore.1.4.0.md) | 1: data.ProjectedBottomHoleLocation<br>2: data.GeographicBottomHoleLocation<br>3: data.SpatialLocation | data.FacilityName | Spatial priority as per schema|
 |&rarr; [osdu:wks:master-data--WellboreArchitecture:1.0.0](master-data/WellboreArchitecture.1.0.0.md) |  data.SpatialLocation | data.Name | |
+|&rarr; [osdu:wks:master-data--WellboreArchitecture:1.1.0](master-data/WellboreArchitecture.1.1.0.md) |  data.SpatialLocation | data.Name | |
 |&rarr; [osdu:wks:master-data--WellboreOpening:1.0.0](master-data/WellboreOpening.1.0.0.md) |  data.SpatialLocation | data.Name | |
 |&rarr; [osdu:wks:master-data--WellboreOpening:1.1.0](master-data/WellboreOpening.1.1.0.md) |  data.SpatialLocation | data.Name | |
+|&rarr; [osdu:wks:master-data--WellboreOpening:1.2.0](master-data/WellboreOpening.1.2.0.md) |  data.SpatialLocation | data.Name | |
 
 [Back to TOC](#TOC)
 

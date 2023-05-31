@@ -48,7 +48,7 @@ are via - for example:
 * [`AbstractSpatialLocation.CoordinateReferenceSystemID`](../../../E-R/abstract/AbstractSpatialLocation.1.0.0.md)
 * [`AbstractMetaItem.CoordinateReferenceSystemID`](../../../E-R/abstract/AbstractMetaItem.1.0.0.md)
 * [`AbstractFacilityVerticalMeasurement.VerticalCRSID`](../../../E-R/abstract/AbstractFacilityVerticalMeasurement.1.0.0.md)
-* [`Well data.DefaultVerticalCRSID`](../../../E-R/master-data/Well.1.2.0.md)
+* [`Well data.DefaultVerticalCRSID`](../../../E-R/master-data/Well.1.3.0.md)
 * [`FaultSystem data.HorizontalCRSID`](../../../E-R/work-product-component/FaultSystem.1.3.0.md)
 * [`SeismicLineGeometry data.HorizontalCRSID`](../../../E-R/work-product-component/SeismicLineGeometry.1.1.0.md)
 * [`SeismicTraceData data.HorizontalCRSID`](../../../E-R/work-product-component/SeismicTraceData.1.4.0.md)

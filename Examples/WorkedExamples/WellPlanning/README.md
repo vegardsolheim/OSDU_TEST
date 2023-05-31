@@ -1558,7 +1558,7 @@ place. An example WellboreArchitecture file can be found below.
 ## WellboreMarkerSet
 
 This object contains the markers that are of interest to the planned well path. In the worked example there are a total
-of 12 markers defined which appear in the WellboreMarkerSet. 
+of 12 markers defined which appear in the WellboreMarkerSet.
 An example WellboreMarkerSet can be found below.
 
 <details>
@@ -1632,7 +1632,7 @@ An example WellboreMarkerSet can be found below.
 A new concept that this donation has introduced is the concept of “sidecar” entities. These are entities that extend the
 definition of an existing entity in a specific functional area. In this donation 2 of these entities are introduced
 WellPlanningWell and WellPlanningWellbore. The structure of WellPlanningWellbore is seen below and is available
-from [here](../../../E-R/master-data/WellPlanningWellbore.1.0.0.md#3-table-of-wellplanningwellbore-data-properties-section-individualproperties)
+from [here](../../../E-R/master-data/WellPlanningWellbore.1.1.0.md#4-table-of-wellplanningwellbore-data-properties-section-individualproperties)
 . As you can see the properties that are added to the main object, Wellbore in this case, are WellPlanning specific. For
 the purposes of writing data to this the Wellbore and WellPlanningWellbore should be treated as a single object and as
 such the API that accompanies this donation does just that.
@@ -1748,6 +1748,5 @@ below.
 }
 ```
 </details>
-
 
 

@@ -7,16 +7,17 @@
 # WellPlanningWell [Status: Accepted]
 Information about a single well. A well is a unique surface location from which wellbores are drilled into the Earth for the purpose of either (1) finding or producing underground resources; or (2) providing services related to the production of underground resources.
 * **This is a side-car object**, which delivers bounded context for the domain, extending:
-   * `osdu:wks:master-data--Well:*.*.*` &rarr; [Well](Well.1.2.0.md) via relationship property `WellID`
+   * `osdu:wks:master-data--Well:*.*.*` &rarr; [Well](Well.1.3.0.md) via relationship property `WellID`
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--WellPlanningWell:1.0.0`
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
+* **Superseded by** &rarr; [`osdu:wks:master-data--WellPlanningWell:1.1.0`](WellPlanningWell.1.1.0.md)
+* **Migration Guide (M19)** [`osdu:wks:master-data--WellPlanningWell:1.0.0` &rarr; `osdu:wks:master-data--WellPlanningWell:1.1.0`](../../Guides/MigrationGuides/M19/WellPlanningWell.1.0.0.md)
 * Link to &rarr; Proposal workbook [WellPlanningWell.1.0.0.xlsx](../../Proposals/master-data/WellPlanningWell.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema WellPlanningWell.1.0.0.json](../../Authoring/master-data/WellPlanningWell.1.0.0.json)
 * Link to &rarr; [Generated Schema WellPlanningWell.1.0.0.json](../../Generated/master-data/WellPlanningWell.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource WellPlanningWell.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/master-data/WellPlanningWell.1.0.0.json)
 * Link to &rarr; [Example Record WellPlanningWell.1.0.0.json](../../Examples/master-data/WellPlanningWell.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
-* Link to worked examples in context &rarr; [Topic: Well Planning Worked Examples](../../Examples/WorkedExamples/WellPlanning/README.md)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
@@ -91,13 +92,13 @@ Information about a single well. A well is a unique surface location from which 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
-|data.WellID &rarr; [Well](Well.1.2.0.md)| |string|optional|Well ID|Identifier of the parent well.|<code>^[\w\-\.]+:master-data\-\-Well:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Well](Well.1.2.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.WellID &rarr; [Well](Well.1.3.0.md)| |string|optional|Well ID|Identifier of the parent well.|<code>^[\w\-\.]+:master-data\-\-Well:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Well](Well.1.3.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.TimeZone| |string|optional|Time Zone|The UTC time zone in which  well is located - expressed as ISO 8601.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.TypeWell| |string|optional|Type Well|Proposed values : Mining, Petroleum, Scientific, Geothermal, Storage, Surface Coring, Water well|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.LicenceName| |string|optional|Licence Name|Legal name of the well as described within the Licence|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.LicenceNumber| |string|optional|Licence Number|License number of the well|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.IssueDateTime| |number|optional|Issue Date-Time|Date and time license was issued|(No pattern)|(No format)|DateTime|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.BlockID &rarr; [GeoPoliticalEntity](GeoPoliticalEntity.1.0.0.md)| |string|optional|Block ID|Identifier of the Geopolitical Entity that describes the Block associated to the Licence|<code>^[\w\-\.]+:master-data\-\-GeoPoliticalEntity:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [GeoPoliticalEntity](GeoPoliticalEntity.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.BlockID &rarr; [GeoPoliticalEntity](GeoPoliticalEntity.1.1.0.md)| |string|optional|Block ID|Identifier of the Geopolitical Entity that describes the Block associated to the Licence|<code>^[\w\-\.]+:master-data\-\-GeoPoliticalEntity:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [GeoPoliticalEntity](GeoPoliticalEntity.1.1.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.OperatorPercentInterest| |number|optional|Operator Percent Interest|Interest for Operator, Commonly in percent|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Name| |string|optional|Name|Name of Well Planning well. Derived from the record identified by WellID.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|{"RelationshipPropertyName": "WellID", "TargetPropertyName": "FacilityName"}|(No natural key)|(No example)|
 
@@ -132,6 +133,7 @@ Information about a single well. A well is a unique surface location from which 
 | Referred to by | [PlannedLithology.1.0.0](../work-product-component/PlannedLithology.1.0.0.md) | WellID | one |  |
 | Referred to by | [PlannedLithology.1.1.0](../work-product-component/PlannedLithology.1.1.0.md) | WellID | one |  |
 | Referred to by | [WellPlanningWellbore.1.0.0](WellPlanningWellbore.1.0.0.md) | WellPlanningWellID | one |  |
+| Referred to by | [WellPlanningWellbore.1.1.0](WellPlanningWellbore.1.1.0.md) | WellPlanningWellID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

@@ -175,7 +175,7 @@ Guide.
 
 ## RockImage Schema
 The schema documentation for RockImage can be found
-[here](../../../E-R/work-product-component/RockImage.1.1.0.md). A RockImage record captures an image of a particular [RockSample](../../../E-R/master-data/RockSample.1.0.0.md). The rock image record
+[here](../../../E-R/work-product-component/RockImage.1.1.0.md). A RockImage record captures an image of a particular [RockSample](../../../E-R/master-data/RockSample.1.1.0.md). The rock image record
 **_refers_** to a wellbore, a rock sample (preferred relationship) or coring event (optional relationship).
 
 #### Below is a schema fragment of the RockImage .data block with example values

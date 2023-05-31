@@ -31,7 +31,7 @@
   },
   "meta": [],
   "data": {
-    "Name": "Ruleset for osdu:wks:master-data--Wellbore:1.3.0",
+    "Name": "Ruleset for osdu:wks:master-data--Wellbore:1.4.0",
     "DataRules": [
       {
         "DataRuleID": "namespace:reference-data--QualityDataRule:CompletenessRule1:",

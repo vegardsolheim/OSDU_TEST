@@ -448,7 +448,7 @@ class ReferenceValueChanges(object):
     def __detailed_changes(old_value_dict: dict, new_value_dict: dict):
         changes = []
         for key, new_value in new_value_dict.items():
-            if old_value := old_value_dict.get(key):
+            if old_value := old_value_dict.get(key, 'No Value'):
                 if json.dumps(old_value) != json.dumps(new_value):
                     changes.append(key)
         return 'Changes in ' + ', '.join(changes) if changes else ReferenceValueChanges.NO_CHANGES
@@ -466,8 +466,6 @@ class ReferenceValueChanges(object):
 
 class ChangeReport(object):
     COMMUNITY = None
-    LOAD_PATH = ['SchemaRegistrationResources', 'shared-schemas', 'osdu']
-    LOAD_SEQUENCE = 'load_sequence.1.0.0.json'
     AUTHORITY_VARIABLE = '{{schema-authority}}'
     TBL_HEADERS = ['Kind', 'Status', 'Status Local', 'Status Community']
     TBL_SEP = ['----', '----', '----', '----']
@@ -522,11 +520,11 @@ class ChangeReport(object):
         Logger.stage_info_pop()
 
     def __load_reference_schema_paths(self):
-        path = os.path.join(self.COMMUNITY, *self.LOAD_PATH, self.LOAD_SEQUENCE)
+        path = os.path.join(self.COMMUNITY, *Constants.LOAD_PATH, Constants.LOAD_SEQUENCE)
         load_seq = Utility.load_json(path)
         for item in load_seq:
             kind = item.get(Constants.SYS_KIND).replace(self.AUTHORITY_VARIABLE, Constants.DEFAULT_KIND_AUTHORITY)
-            path = os.path.join(self.COMMUNITY, self.LOAD_PATH[0], item.get('relativePath'))
+            path = os.path.join(self.COMMUNITY, Constants.LOAD_PATH[0], item.get('relativePath'))
             if os.path.isfile(path):
                 self.baseline_schemas[kind] = path
 

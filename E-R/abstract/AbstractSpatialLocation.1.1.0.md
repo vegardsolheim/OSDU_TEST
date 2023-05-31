@@ -71,8 +71,11 @@ A geographic object which can be described by a set of points.
 |-----|-----|-----|-----|-----|
 | Included by | [AbstractBinGrid.1.1.0](AbstractBinGrid.1.1.0.md) | ABCDBinGridSpatialLocation | one |  |
 | Included by | [AbstractMaster.1.1.0](AbstractMaster.1.1.0.md) | SpatialLocation | one |  |
+| Included by | [AbstractMaster.1.2.0](AbstractMaster.1.2.0.md) | SpatialLocation | one |  |
 | Included by | [AbstractWorkProductComponent.1.1.0](AbstractWorkProductComponent.1.1.0.md) | SpatialPoint | one |  |
 | Included by | [AbstractWorkProductComponent.1.1.0](AbstractWorkProductComponent.1.1.0.md) | SpatialArea | one |  |
+| Included by | [GeometricTargetSet.1.1.0](../master-data/GeometricTargetSet.1.1.0.md) | Targets[].Location | many (as array) |  |
+| Included by | [GeometricTargetSet.1.1.0](../master-data/GeometricTargetSet.1.1.0.md) | Targets[].Geometry.GeometrySections[].Location | many (as array) |  |
 | Included by | [SeismicFieldTraceData.1.0.0](../work-product-component/SeismicFieldTraceData.1.0.0.md) | LiveTraceOutline | one |  |
 | Included by | [SeismicLineGeometry.1.1.0](../work-product-component/SeismicLineGeometry.1.1.0.md) | FirstLocation | one |  |
 | Included by | [SeismicLineGeometry.1.1.0](../work-product-component/SeismicLineGeometry.1.1.0.md) | LastLocation | one |  |
@@ -87,6 +90,8 @@ A geographic object which can be described by a set of points.
 | Included by | [Wellbore.1.2.0](../master-data/Wellbore.1.2.0.md) | GeographicBottomHoleLocation | one |  |
 | Included by | [Wellbore.1.3.0](../master-data/Wellbore.1.3.0.md) | ProjectedBottomHoleLocation | one |  |
 | Included by | [Wellbore.1.3.0](../master-data/Wellbore.1.3.0.md) | GeographicBottomHoleLocation | one |  |
+| Included by | [Wellbore.1.4.0](../master-data/Wellbore.1.4.0.md) | ProjectedBottomHoleLocation | one |  |
+| Included by | [Wellbore.1.4.0](../master-data/Wellbore.1.4.0.md) | GeographicBottomHoleLocation | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
