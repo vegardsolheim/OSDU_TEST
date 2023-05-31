@@ -95,7 +95,67 @@ Generic reference object containing the universal group-type properties of a Wor
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
+| Included by | [Activity.1.4.0](../work-product-component/Activity.1.4.0.md) | allOf | one |  |
+| Included by | [AquiferInterpretation.1.2.0](../work-product-component/AquiferInterpretation.1.2.0.md) | allOf | one |  |
+| Included by | [ColumnBasedTable.1.2.0](../work-product-component/ColumnBasedTable.1.2.0.md) | allOf | one |  |
+| Included by | [Document.1.2.0](../work-product-component/Document.1.2.0.md) | allOf | one |  |
+| Included by | [EarthModelInterpretation.1.2.0](../work-product-component/EarthModelInterpretation.1.2.0.md) | allOf | one |  |
+| Included by | [FaultInterpretation.1.2.0](../work-product-component/FaultInterpretation.1.2.0.md) | allOf | one |  |
+| Included by | [FaultSystem.1.4.0](../work-product-component/FaultSystem.1.4.0.md) | allOf | one |  |
+| Included by | [FluidBoundaryInterpretation.1.2.0](../work-product-component/FluidBoundaryInterpretation.1.2.0.md) | allOf | one |  |
 | Included by | [FormationIntegrityTest.1.2.0](../work-product-component/FormationIntegrityTest.1.2.0.md) | allOf | one |  |
+| Included by | [GenericImage.1.2.0](../work-product-component/GenericImage.1.2.0.md) | allOf | one |  |
+| Included by | [GenericProperty.1.2.0](../work-product-component/GenericProperty.1.2.0.md) | allOf | one |  |
+| Included by | [GenericRepresentation.1.2.0](../work-product-component/GenericRepresentation.1.2.0.md) | allOf | one |  |
+| Included by | [GeobodyBoundaryInterpretation.1.2.0](../work-product-component/GeobodyBoundaryInterpretation.1.2.0.md) | allOf | one |  |
+| Included by | [GeobodyInterpretation.1.2.0](../work-product-component/GeobodyInterpretation.1.2.0.md) | allOf | one |  |
+| Included by | [GeologicUnitOccurrenceInterpretation.1.2.0](../work-product-component/GeologicUnitOccurrenceInterpretation.1.2.0.md) | allOf | one |  |
+| Included by | [GeoReferencedImage.1.3.0](../work-product-component/GeoReferencedImage.1.3.0.md) | allOf | one |  |
+| Included by | [GpGridRepresentation.1.2.0](../work-product-component/GpGridRepresentation.1.2.0.md) | allOf | one |  |
+| Included by | [GridConnectionSetRepresentation.1.2.0](../work-product-component/GridConnectionSetRepresentation.1.2.0.md) | allOf | one |  |
+| Included by | [HorizonInterpretation.1.2.0](../work-product-component/HorizonInterpretation.1.2.0.md) | allOf | one |  |
+| Included by | [IjkGridNumericalAquiferRepresentation.1.2.0](../work-product-component/IjkGridNumericalAquiferRepresentation.1.2.0.md) | allOf | one |  |
+| Included by | [IjkGridRepresentation.1.2.0](../work-product-component/IjkGridRepresentation.1.2.0.md) | allOf | one |  |
+| Included by | [LocalBoundaryFeature.1.2.0](../work-product-component/LocalBoundaryFeature.1.2.0.md) | allOf | one |  |
+| Included by | [LocalModelCompoundCrs.1.2.0](../work-product-component/LocalModelCompoundCrs.1.2.0.md) | allOf | one |  |
+| Included by | [LocalModelFeature.1.2.0](../work-product-component/LocalModelFeature.1.2.0.md) | allOf | one |  |
+| Included by | [LocalRockVolumeFeature.1.2.0](../work-product-component/LocalRockVolumeFeature.1.2.0.md) | allOf | one |  |
+| Included by | [NotionalSeismicLine.1.2.0](../work-product-component/NotionalSeismicLine.1.2.0.md) | allOf | one |  |
+| Included by | [PersistedCollection.1.2.0](../work-product-component/PersistedCollection.1.2.0.md) | allOf | one |  |
+| Included by | [PlannedLithology.1.2.0](../work-product-component/PlannedLithology.1.2.0.md) | allOf | one |  |
+| Included by | [PPFGDataset.1.2.0](../work-product-component/PPFGDataset.1.2.0.md) | allOf | one |  |
+| Included by | [ProcessedInSAR.1.2.0](../work-product-component/ProcessedInSAR.1.2.0.md) | allOf | one |  |
+| Included by | [ReservoirCompartmentInterpretation.1.2.0](../work-product-component/ReservoirCompartmentInterpretation.1.2.0.md) | allOf | one |  |
+| Included by | [RockFluidOrganizationInterpretation.1.2.0](../work-product-component/RockFluidOrganizationInterpretation.1.2.0.md) | allOf | one |  |
+| Included by | [RockFluidUnitInterpretation.1.2.0](../work-product-component/RockFluidUnitInterpretation.1.2.0.md) | allOf | one |  |
+| Included by | [RockImage.1.2.0](../work-product-component/RockImage.1.2.0.md) | allOf | one |  |
+| Included by | [RockSampleAnalysis.1.3.0](../work-product-component/RockSampleAnalysis.1.3.0.md) | allOf | one |  |
+| Included by | [SealedSurfaceFramework.1.2.0](../work-product-component/SealedSurfaceFramework.1.2.0.md) | allOf | one |  |
+| Included by | [SealedVolumeFramework.1.2.0](../work-product-component/SealedVolumeFramework.1.2.0.md) | allOf | one |  |
+| Included by | [SeismicAcquisitionDocuments.1.1.0](../work-product-component/SeismicAcquisitionDocuments.1.1.0.md) | allOf | one |  |
+| Included by | [SeismicBinGrid.1.3.0](../work-product-component/SeismicBinGrid.1.3.0.md) | allOf | one |  |
+| Included by | [SeismicFault.1.2.0](../work-product-component/SeismicFault.1.2.0.md) | allOf | one |  |
+| Included by | [SeismicFieldTraceData.1.1.0](../work-product-component/SeismicFieldTraceData.1.1.0.md) | allOf | one |  |
+| Included by | [SeismicHorizon.1.3.0](../work-product-component/SeismicHorizon.1.3.0.md) | allOf | one |  |
+| Included by | [SeismicLineGeometry.1.2.0](../work-product-component/SeismicLineGeometry.1.2.0.md) | allOf | one |  |
+| Included by | [SeismicTraceData.1.5.0](../work-product-component/SeismicTraceData.1.5.0.md) | allOf | one |  |
+| Included by | [SoilGasMonitoring.1.1.0](../work-product-component/SoilGasMonitoring.1.1.0.md) | allOf | one |  |
+| Included by | [StratigraphicColumn.1.2.0](../work-product-component/StratigraphicColumn.1.2.0.md) | allOf | one |  |
+| Included by | [StratigraphicColumnRankInterpretation.1.3.0](../work-product-component/StratigraphicColumnRankInterpretation.1.3.0.md) | allOf | one |  |
+| Included by | [StratigraphicUnitInterpretation.1.2.0](../work-product-component/StratigraphicUnitInterpretation.1.2.0.md) | allOf | one |  |
+| Included by | [StructuralOrganizationInterpretation.1.2.0](../work-product-component/StructuralOrganizationInterpretation.1.2.0.md) | allOf | one |  |
+| Included by | [SubRepresentation.1.2.0](../work-product-component/SubRepresentation.1.2.0.md) | allOf | one |  |
+| Included by | [TimeSeries.1.2.0](../work-product-component/TimeSeries.1.2.0.md) | allOf | one |  |
+| Included by | [TubularUmbilical.1.2.0](../work-product-component/TubularUmbilical.1.2.0.md) | allOf | one |  |
+| Included by | [UnsealedSurfaceFramework.1.3.0](../work-product-component/UnsealedSurfaceFramework.1.3.0.md) | allOf | one |  |
+| Included by | [UnstructuredColumnLayerGridRepresentation.1.2.0](../work-product-component/UnstructuredColumnLayerGridRepresentation.1.2.0.md) | allOf | one |  |
+| Included by | [UnstructuredGridRepresentation.1.2.0](../work-product-component/UnstructuredGridRepresentation.1.2.0.md) | allOf | one |  |
+| Included by | [VelocityModeling.1.3.0](../work-product-component/VelocityModeling.1.3.0.md) | allOf | one |  |
+| Included by | [VoidageGroupInterpretation.1.2.0](../work-product-component/VoidageGroupInterpretation.1.2.0.md) | allOf | one |  |
+| Included by | [WellboreIntervalSet.1.2.0](../work-product-component/WellboreIntervalSet.1.2.0.md) | allOf | one |  |
+| Included by | [WellboreMarkerSet.1.4.0](../work-product-component/WellboreMarkerSet.1.4.0.md) | allOf | one |  |
+| Included by | [WellboreTrajectory.1.3.0](../work-product-component/WellboreTrajectory.1.3.0.md) | allOf | one |  |
+| Included by | [WellLog.1.4.0](../work-product-component/WellLog.1.4.0.md) | allOf | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

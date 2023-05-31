@@ -77,11 +77,15 @@ A geographic object which can be described by a set of points.
 | Included by | [GeometricTargetSet.1.1.0](../master-data/GeometricTargetSet.1.1.0.md) | Targets[].Location | many (as array) |  |
 | Included by | [GeometricTargetSet.1.1.0](../master-data/GeometricTargetSet.1.1.0.md) | Targets[].Geometry.GeometrySections[].Location | many (as array) |  |
 | Included by | [SeismicFieldTraceData.1.0.0](../work-product-component/SeismicFieldTraceData.1.0.0.md) | LiveTraceOutline | one |  |
+| Included by | [SeismicFieldTraceData.1.1.0](../work-product-component/SeismicFieldTraceData.1.1.0.md) | LiveTraceOutline | one |  |
 | Included by | [SeismicLineGeometry.1.1.0](../work-product-component/SeismicLineGeometry.1.1.0.md) | FirstLocation | one |  |
 | Included by | [SeismicLineGeometry.1.1.0](../work-product-component/SeismicLineGeometry.1.1.0.md) | LastLocation | one |  |
+| Included by | [SeismicLineGeometry.1.2.0](../work-product-component/SeismicLineGeometry.1.2.0.md) | FirstLocation | one |  |
+| Included by | [SeismicLineGeometry.1.2.0](../work-product-component/SeismicLineGeometry.1.2.0.md) | LastLocation | one |  |
 | Included by | [SeismicTraceData.1.2.0](../work-product-component/SeismicTraceData.1.2.0.md) | LiveTraceOutline | one |  |
 | Included by | [SeismicTraceData.1.3.0](../work-product-component/SeismicTraceData.1.3.0.md) | LiveTraceOutline | one |  |
 | Included by | [SeismicTraceData.1.4.0](../work-product-component/SeismicTraceData.1.4.0.md) | LiveTraceOutline | one |  |
+| Included by | [SeismicTraceData.1.5.0](../work-product-component/SeismicTraceData.1.5.0.md) | LiveTraceOutline | one |  |
 | Included by | [Wellbore.1.1.0](../master-data/Wellbore.1.1.0.md) | ProjectedBottomHoleLocation | one |  |
 | Included by | [Wellbore.1.1.0](../master-data/Wellbore.1.1.0.md) | GeographicBottomHoleLocation | one |  |
 | Included by | [Wellbore.1.1.1](../master-data/Wellbore.1.1.1.md) | ProjectedBottomHoleLocation | one |  |

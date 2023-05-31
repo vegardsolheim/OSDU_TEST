@@ -218,6 +218,8 @@ SeismicLineGeometry  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStat
 SeismicLineGeometry  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
 SeismicTraceData  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID
 SeismicTraceData  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
+SoilGasMonitoring  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID
+SoilGasMonitoring  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
 StratigraphicColumn  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID
 StratigraphicColumn  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
 StratigraphicColumnRankInterpretation  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID

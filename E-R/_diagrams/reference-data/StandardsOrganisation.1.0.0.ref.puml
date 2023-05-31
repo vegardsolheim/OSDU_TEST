@@ -438,6 +438,7 @@ SeismicFieldTraceData  →  NameAliases[].DefinitionOrganisationID
 SeismicHorizon  →  NameAliases[].DefinitionOrganisationID
 SeismicLineGeometry  →  NameAliases[].DefinitionOrganisationID
 SeismicTraceData  →  NameAliases[].DefinitionOrganisationID
+SoilGasMonitoring  →  NameAliases[].DefinitionOrganisationID
 StratigraphicColumn  →  NameAliases[].DefinitionOrganisationID
 StratigraphicColumnRankInterpretation  →  NameAliases[].DefinitionOrganisationID
 StratigraphicUnitInterpretation  →  NameAliases[].DefinitionOrganisationID

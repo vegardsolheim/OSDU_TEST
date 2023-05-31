@@ -324,6 +324,7 @@ SeismicTraceData  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
 SeismicTraceData  →  TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID
 SeismicTraceData  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona
 SoilGasMonitoring  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
+SoilGasMonitoring  →  TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID
 SoilGasMonitoring  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona
 StratigraphicColumn  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
 StratigraphicColumn  →  TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID

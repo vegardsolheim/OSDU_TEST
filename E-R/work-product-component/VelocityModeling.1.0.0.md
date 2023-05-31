@@ -10,7 +10,7 @@ An earth model describing seismic velocities.
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Supported formats: `RESQML`, `SEGY`, `OpenVDS`, `OpenZGY`
-* **Superseded by** &rarr; [`osdu:wks:work-product-component--VelocityModeling:1.1.0`](VelocityModeling.1.1.0.md); **latest version**  &rarr; [`osdu:wks:work-product-component--VelocityModeling:1.2.0`](VelocityModeling.1.2.0.md)
+* **Superseded by** &rarr; [`osdu:wks:work-product-component--VelocityModeling:1.1.0`](VelocityModeling.1.1.0.md); **latest version**  &rarr; [`osdu:wks:work-product-component--VelocityModeling:1.3.0`](VelocityModeling.1.3.0.md)
 * **Migration Guide (M13)** [`osdu:wks:work-product-component--VelocityModeling:1.0.0` &rarr; `osdu:wks:work-product-component--VelocityModeling:1.1.0`](../../Guides/MigrationGuides/M13/VelocityModeling.1.0.0.md)
 * Link to &rarr; [Authoring Schema VelocityModeling.1.0.0.json](../../Authoring/work-product-component/VelocityModeling.1.0.0.json)
 * Link to &rarr; [Generated Schema VelocityModeling.1.0.0.json](../../Generated/work-product-component/VelocityModeling.1.0.0.json)
@@ -208,7 +208,7 @@ An earth model describing seismic velocities.
 |data.VerticalDatumOffset| |number|optional|Vertical Datum Offset|Datum value, the elevation of zero time/depth on the vertical axis in the domain of seismicdomaintype relative to the vertical reference datum used (usually MSL). Positive is upward from zero elevation to seismic datum).|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.VerticalMeasurementTypeID &rarr; [VerticalMeasurementType](../reference-data/VerticalMeasurementType.1.0.2.md)| |string|optional|Vertical Measurement Type Id|Identifies a vertical reference datum type. E.g. mean sea level, ground level, mudline.|<code>^[\w\-\.]+:reference-data\-\-VerticalMeasurementType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [VerticalMeasurementType](../reference-data/VerticalMeasurementType.1.0.2.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.ReplacementVelocity| |number|optional|Replacement Velocity|Value used to produce vertical static shifts in data|(No pattern)|(No format)|UOM:length per time|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.BinGridID &rarr; [SeismicBinGrid](SeismicBinGrid.1.2.0.md)| |string|optional|Bin Grid Id|the Bin Grid of the Fault System when coordinates are specified in seismic bin inline/crossline.|<code>^[\w\-\.]+:work-product-component\-\-SeismicBinGrid:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [SeismicBinGrid](SeismicBinGrid.1.2.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.BinGridID &rarr; [SeismicBinGrid](SeismicBinGrid.1.3.0.md)| |string|optional|Bin Grid Id|the Bin Grid of the Fault System when coordinates are specified in seismic bin inline/crossline.|<code>^[\w\-\.]+:work-product-component\-\-SeismicBinGrid:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [SeismicBinGrid](SeismicBinGrid.1.3.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
@@ -235,16 +235,21 @@ An earth model describing seismic velocities.
 | Referred to by | [DataQuality.1.2.0](DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.1.0](GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
+| Referred to by | [GenericImage.1.2.0](GenericImage.1.2.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.1.0](PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [PersistedCollection.1.2.0](PersistedCollection.1.2.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [ProcessedInSAR.1.0.0](ProcessedInSAR.1.0.0.md) | RawInSARID | one | Untyped relationship |
 | Referred to by | [ProcessedInSAR.1.1.0](ProcessedInSAR.1.1.0.md) | RawInSARID | one | Untyped relationship |
+| Referred to by | [ProcessedInSAR.1.2.0](ProcessedInSAR.1.2.0.md) | RawInSARID | one | Untyped relationship |
 | Referred to by | [SeismicHorizon.1.0.0](SeismicHorizon.1.0.0.md) | SeismicVelocityModelID | one |  |
 | Referred to by | [SeismicHorizon.1.1.0](SeismicHorizon.1.1.0.md) | SeismicVelocityModelID | one |  |
 | Referred to by | [SeismicHorizon.1.2.0](SeismicHorizon.1.2.0.md) | SeismicVelocityModelID | one |  |
+| Referred to by | [SeismicHorizon.1.3.0](SeismicHorizon.1.3.0.md) | SeismicVelocityModelID | one |  |
 | Referred to by | [SubRepresentation.1.0.0](SubRepresentation.1.0.0.md) | SupportingRepresentationIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [SubRepresentation.1.1.0](SubRepresentation.1.1.0.md) | SupportingRepresentationIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [SubRepresentation.1.2.0](SubRepresentation.1.2.0.md) | SupportingRepresentationIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [WorkProduct.1.0.0](../work-product/WorkProduct.1.0.0.md) | Components[] | many (as array) | Untyped relationship |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

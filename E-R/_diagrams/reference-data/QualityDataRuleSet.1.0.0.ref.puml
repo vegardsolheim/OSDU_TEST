@@ -221,6 +221,8 @@ SeismicLineGeometry  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRul
 SeismicLineGeometry  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
 SeismicTraceData  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
 SeismicTraceData  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
+SoilGasMonitoring  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
+SoilGasMonitoring  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
 StratigraphicColumn  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
 StratigraphicColumn  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
 StratigraphicColumnRankInterpretation  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
