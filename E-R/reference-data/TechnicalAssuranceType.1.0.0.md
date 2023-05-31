@@ -158,6 +158,7 @@ The reference value type describing a record's overall suitability for general b
 | Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
 | Referred to by | [AbstractTechnicalAssurance.1.0.0](../abstract/AbstractTechnicalAssurance.1.0.0.md) | TechnicalAssuranceTypeID | one |  |
 | Referred to by | [AbstractTechnicalAssurance.1.1.0](../abstract/AbstractTechnicalAssurance.1.1.0.md) | TechnicalAssuranceTypeID | one |  |
+| Referred to by | [AbstractTechnicalAssurance.1.2.0](../abstract/AbstractTechnicalAssurance.1.2.0.md) | TechnicalAssuranceTypeID | one |  |
 | Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
 | Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |

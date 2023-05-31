@@ -6942,121 +6942,121 @@
     "osdu:wks:master-data--ActivityPlan:1.2.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].RoleTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
     "osdu:wks:master-data--ActivityTemplate:1.1.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].RoleTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
     "osdu:wks:master-data--ActivityTemplateArc:1.1.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].RoleTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
     "osdu:wks:master-data--Agreement:1.1.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].RoleTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
     "osdu:wks:master-data--BHARun:1.1.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].RoleTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
     "osdu:wks:master-data--Basin:1.1.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].RoleTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
     "osdu:wks:master-data--BoundaryFeature:1.1.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].RoleTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
     "osdu:wks:master-data--CasingDesign:1.1.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].RoleTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
     "osdu:wks:master-data--ConnectedSourceDataJob:1.4.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].RoleTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
     "osdu:wks:master-data--ConnectedSourceRegistryEntry:1.3.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].RoleTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
     "osdu:wks:master-data--Coring:1.1.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].RoleTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
     "osdu:wks:master-data--EvaluationPlan:1.1.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].RoleTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
     "osdu:wks:master-data--Field:1.1.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].RoleTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
     "osdu:wks:master-data--FluidsProgram:1.1.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].RoleTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
     "osdu:wks:master-data--FluidsReport:1.2.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].RoleTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
     "osdu:wks:master-data--GeoPoliticalEntity:1.1.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].RoleTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
     "osdu:wks:master-data--GeometricTargetSet:1.1.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].RoleTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
     "osdu:wks:master-data--HoleSection:1.3.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].RoleTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
     "osdu:wks:master-data--IsolatedInterval:1.1.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].RoleTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
     "osdu:wks:master-data--ModelFeature:1.1.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].RoleTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
     "osdu:wks:master-data--OperationsReport:1.0.0": [
@@ -7086,7 +7086,7 @@
     "osdu:wks:master-data--OperationsReport:1.4.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].RoleTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       },
       {
         "Path": "data.JobContact[].RoleTypeID",
@@ -7096,55 +7096,55 @@
     "osdu:wks:master-data--Organisation:1.2.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].RoleTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
     "osdu:wks:master-data--PerforationInterval:1.1.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].RoleTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
     "osdu:wks:master-data--PerforationJob:1.1.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].RoleTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
     "osdu:wks:master-data--PlannedCementJob:1.2.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].RoleTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
     "osdu:wks:master-data--Play:1.1.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].RoleTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
     "osdu:wks:master-data--Prospect:1.1.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].RoleTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
     "osdu:wks:master-data--ReferenceLevel:1.1.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].RoleTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
     "osdu:wks:master-data--Rig:1.2.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].RoleTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
     "osdu:wks:master-data--RigUtilization:1.1.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].RoleTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
     "osdu:wks:master-data--Risk:1.0.0": [
@@ -7164,7 +7164,7 @@
     "osdu:wks:master-data--Risk:1.1.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].RoleTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       },
       {
         "Path": "data.Preventions[].Responsibles[].RoleTypeID",
@@ -7182,103 +7182,103 @@
     "osdu:wks:master-data--RockSample:1.1.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].RoleTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
     "osdu:wks:master-data--RockVolumeFeature:1.1.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].RoleTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
     "osdu:wks:master-data--Seismic2DInterpretationSet:1.2.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].RoleTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
     "osdu:wks:master-data--Seismic3DInterpretationSet:1.2.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].RoleTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
     "osdu:wks:master-data--SeismicAcquisitionSurvey:1.4.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].RoleTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
     "osdu:wks:master-data--SeismicProcessingProject:1.3.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].RoleTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
     "osdu:wks:master-data--StorageFacility:1.2.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].RoleTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
     "osdu:wks:master-data--SurveyProgram:1.2.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].RoleTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
     "osdu:wks:master-data--Well:1.3.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].RoleTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
     "osdu:wks:master-data--WellActivity:1.2.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].RoleTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
     "osdu:wks:master-data--WellActivityProgram:1.1.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].RoleTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
     "osdu:wks:master-data--WellBarrierElementTest:1.1.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].RoleTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
     "osdu:wks:master-data--WellPlanningWell:1.1.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].RoleTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
     "osdu:wks:master-data--WellPlanningWellbore:1.1.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].RoleTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
     "osdu:wks:master-data--Wellbore:1.4.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].RoleTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
     "osdu:wks:master-data--WellboreArchitecture:1.1.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].RoleTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
     "osdu:wks:master-data--WellboreOpening:1.2.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].RoleTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
     "osdu:wks:work-product-component--Activity:1.0.0": [
@@ -13471,121 +13471,121 @@
     "osdu:wks:master-data--ActivityPlan:1.2.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
     "osdu:wks:master-data--ActivityTemplate:1.1.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
     "osdu:wks:master-data--ActivityTemplateArc:1.1.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
     "osdu:wks:master-data--Agreement:1.1.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
     "osdu:wks:master-data--BHARun:1.1.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
     "osdu:wks:master-data--Basin:1.1.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
     "osdu:wks:master-data--BoundaryFeature:1.1.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
     "osdu:wks:master-data--CasingDesign:1.1.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
     "osdu:wks:master-data--ConnectedSourceDataJob:1.4.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
     "osdu:wks:master-data--ConnectedSourceRegistryEntry:1.3.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
     "osdu:wks:master-data--Coring:1.1.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
     "osdu:wks:master-data--EvaluationPlan:1.1.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
     "osdu:wks:master-data--Field:1.1.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
     "osdu:wks:master-data--FluidsProgram:1.1.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
     "osdu:wks:master-data--FluidsReport:1.2.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
     "osdu:wks:master-data--GeoPoliticalEntity:1.1.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
     "osdu:wks:master-data--GeometricTargetSet:1.1.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
     "osdu:wks:master-data--HoleSection:1.3.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
     "osdu:wks:master-data--IsolatedInterval:1.1.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
     "osdu:wks:master-data--ModelFeature:1.1.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
     "osdu:wks:master-data--OperationsReport:1.3.0": [
@@ -13597,7 +13597,7 @@
     "osdu:wks:master-data--OperationsReport:1.4.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       },
       {
         "Path": "data.JobContact[].DataGovernanceRoleTypeID",
@@ -13607,61 +13607,61 @@
     "osdu:wks:master-data--Organisation:1.2.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
     "osdu:wks:master-data--PerforationInterval:1.1.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
     "osdu:wks:master-data--PerforationJob:1.1.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
     "osdu:wks:master-data--PlannedCementJob:1.2.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
     "osdu:wks:master-data--Play:1.1.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
     "osdu:wks:master-data--Prospect:1.1.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
     "osdu:wks:master-data--ReferenceLevel:1.1.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
     "osdu:wks:master-data--Rig:1.2.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
     "osdu:wks:master-data--RigUtilization:1.1.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
     "osdu:wks:master-data--Risk:1.1.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       },
       {
         "Path": "data.Preventions[].Responsibles[].DataGovernanceRoleTypeID",
@@ -13679,103 +13679,103 @@
     "osdu:wks:master-data--RockSample:1.1.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
     "osdu:wks:master-data--RockVolumeFeature:1.1.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
     "osdu:wks:master-data--Seismic2DInterpretationSet:1.2.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
     "osdu:wks:master-data--Seismic3DInterpretationSet:1.2.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
     "osdu:wks:master-data--SeismicAcquisitionSurvey:1.4.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
     "osdu:wks:master-data--SeismicProcessingProject:1.3.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
     "osdu:wks:master-data--StorageFacility:1.2.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
     "osdu:wks:master-data--SurveyProgram:1.2.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
     "osdu:wks:master-data--Well:1.3.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
     "osdu:wks:master-data--WellActivity:1.2.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
     "osdu:wks:master-data--WellActivityProgram:1.1.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
     "osdu:wks:master-data--WellBarrierElementTest:1.1.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
     "osdu:wks:master-data--WellPlanningWell:1.1.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
     "osdu:wks:master-data--WellPlanningWellbore:1.1.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
     "osdu:wks:master-data--Wellbore:1.4.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
     "osdu:wks:master-data--WellboreArchitecture:1.1.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
     "osdu:wks:master-data--WellboreOpening:1.2.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
     "osdu:wks:work-product-component--Activity:1.2.0": [
@@ -49310,7 +49310,7 @@
     "osdu:wks:master-data--ActivityPlan:1.2.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       },
       {
         "Path": "data.TechnicalAssurances[].AcceptableUsage[].WorkflowPersona",
@@ -49324,7 +49324,7 @@
     "osdu:wks:master-data--ActivityTemplate:1.1.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       },
       {
         "Path": "data.TechnicalAssurances[].AcceptableUsage[].WorkflowPersona",
@@ -49338,7 +49338,7 @@
     "osdu:wks:master-data--ActivityTemplateArc:1.1.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       },
       {
         "Path": "data.TechnicalAssurances[].AcceptableUsage[].WorkflowPersona",
@@ -49352,7 +49352,7 @@
     "osdu:wks:master-data--Agreement:1.1.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       },
       {
         "Path": "data.TechnicalAssurances[].AcceptableUsage[].WorkflowPersona",
@@ -49366,7 +49366,7 @@
     "osdu:wks:master-data--BHARun:1.1.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       },
       {
         "Path": "data.TechnicalAssurances[].AcceptableUsage[].WorkflowPersona",
@@ -49380,7 +49380,7 @@
     "osdu:wks:master-data--Basin:1.1.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       },
       {
         "Path": "data.TechnicalAssurances[].AcceptableUsage[].WorkflowPersona",
@@ -49394,7 +49394,7 @@
     "osdu:wks:master-data--BoundaryFeature:1.1.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       },
       {
         "Path": "data.TechnicalAssurances[].AcceptableUsage[].WorkflowPersona",
@@ -49408,7 +49408,7 @@
     "osdu:wks:master-data--CasingDesign:1.1.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       },
       {
         "Path": "data.TechnicalAssurances[].AcceptableUsage[].WorkflowPersona",
@@ -49422,7 +49422,7 @@
     "osdu:wks:master-data--ConnectedSourceDataJob:1.4.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       },
       {
         "Path": "data.TechnicalAssurances[].AcceptableUsage[].WorkflowPersona",
@@ -49436,7 +49436,7 @@
     "osdu:wks:master-data--ConnectedSourceRegistryEntry:1.3.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       },
       {
         "Path": "data.TechnicalAssurances[].AcceptableUsage[].WorkflowPersona",
@@ -49450,7 +49450,7 @@
     "osdu:wks:master-data--Coring:1.1.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       },
       {
         "Path": "data.TechnicalAssurances[].AcceptableUsage[].WorkflowPersona",
@@ -49464,7 +49464,7 @@
     "osdu:wks:master-data--EvaluationPlan:1.1.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       },
       {
         "Path": "data.TechnicalAssurances[].AcceptableUsage[].WorkflowPersona",
@@ -49478,7 +49478,7 @@
     "osdu:wks:master-data--Field:1.1.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       },
       {
         "Path": "data.TechnicalAssurances[].AcceptableUsage[].WorkflowPersona",
@@ -49492,7 +49492,7 @@
     "osdu:wks:master-data--FluidsProgram:1.1.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       },
       {
         "Path": "data.TechnicalAssurances[].AcceptableUsage[].WorkflowPersona",
@@ -49506,7 +49506,7 @@
     "osdu:wks:master-data--FluidsReport:1.2.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       },
       {
         "Path": "data.TechnicalAssurances[].AcceptableUsage[].WorkflowPersona",
@@ -49520,7 +49520,7 @@
     "osdu:wks:master-data--GeoPoliticalEntity:1.1.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       },
       {
         "Path": "data.TechnicalAssurances[].AcceptableUsage[].WorkflowPersona",
@@ -49534,7 +49534,7 @@
     "osdu:wks:master-data--GeometricTargetSet:1.1.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       },
       {
         "Path": "data.TechnicalAssurances[].AcceptableUsage[].WorkflowPersona",
@@ -49548,7 +49548,7 @@
     "osdu:wks:master-data--HoleSection:1.3.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       },
       {
         "Path": "data.TechnicalAssurances[].AcceptableUsage[].WorkflowPersona",
@@ -49562,7 +49562,7 @@
     "osdu:wks:master-data--IsolatedInterval:1.1.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       },
       {
         "Path": "data.TechnicalAssurances[].AcceptableUsage[].WorkflowPersona",
@@ -49576,7 +49576,7 @@
     "osdu:wks:master-data--ModelFeature:1.1.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       },
       {
         "Path": "data.TechnicalAssurances[].AcceptableUsage[].WorkflowPersona",
@@ -49596,7 +49596,7 @@
     "osdu:wks:master-data--OperationsReport:1.4.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       },
       {
         "Path": "data.TechnicalAssurances[].AcceptableUsage[].WorkflowPersona",
@@ -49614,7 +49614,7 @@
     "osdu:wks:master-data--Organisation:1.2.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       },
       {
         "Path": "data.TechnicalAssurances[].AcceptableUsage[].WorkflowPersona",
@@ -49628,7 +49628,7 @@
     "osdu:wks:master-data--PerforationInterval:1.1.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       },
       {
         "Path": "data.TechnicalAssurances[].AcceptableUsage[].WorkflowPersona",
@@ -49642,7 +49642,7 @@
     "osdu:wks:master-data--PerforationJob:1.1.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       },
       {
         "Path": "data.TechnicalAssurances[].AcceptableUsage[].WorkflowPersona",
@@ -49656,7 +49656,7 @@
     "osdu:wks:master-data--PlannedCementJob:1.2.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       },
       {
         "Path": "data.TechnicalAssurances[].AcceptableUsage[].WorkflowPersona",
@@ -49670,7 +49670,7 @@
     "osdu:wks:master-data--Play:1.1.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       },
       {
         "Path": "data.TechnicalAssurances[].AcceptableUsage[].WorkflowPersona",
@@ -49684,7 +49684,7 @@
     "osdu:wks:master-data--Prospect:1.1.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       },
       {
         "Path": "data.TechnicalAssurances[].AcceptableUsage[].WorkflowPersona",
@@ -49698,7 +49698,7 @@
     "osdu:wks:master-data--ReferenceLevel:1.1.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       },
       {
         "Path": "data.TechnicalAssurances[].AcceptableUsage[].WorkflowPersona",
@@ -49712,7 +49712,7 @@
     "osdu:wks:master-data--Rig:1.2.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       },
       {
         "Path": "data.TechnicalAssurances[].AcceptableUsage[].WorkflowPersona",
@@ -49726,7 +49726,7 @@
     "osdu:wks:master-data--RigUtilization:1.1.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       },
       {
         "Path": "data.TechnicalAssurances[].AcceptableUsage[].WorkflowPersona",
@@ -49740,7 +49740,7 @@
     "osdu:wks:master-data--Risk:1.1.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       },
       {
         "Path": "data.TechnicalAssurances[].AcceptableUsage[].WorkflowPersona",
@@ -49766,7 +49766,7 @@
     "osdu:wks:master-data--RockSample:1.1.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       },
       {
         "Path": "data.TechnicalAssurances[].AcceptableUsage[].WorkflowPersona",
@@ -49780,7 +49780,7 @@
     "osdu:wks:master-data--RockVolumeFeature:1.1.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       },
       {
         "Path": "data.TechnicalAssurances[].AcceptableUsage[].WorkflowPersona",
@@ -49794,7 +49794,7 @@
     "osdu:wks:master-data--Seismic2DInterpretationSet:1.2.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       },
       {
         "Path": "data.TechnicalAssurances[].AcceptableUsage[].WorkflowPersona",
@@ -49808,7 +49808,7 @@
     "osdu:wks:master-data--Seismic3DInterpretationSet:1.2.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       },
       {
         "Path": "data.TechnicalAssurances[].AcceptableUsage[].WorkflowPersona",
@@ -49822,7 +49822,7 @@
     "osdu:wks:master-data--SeismicAcquisitionSurvey:1.4.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       },
       {
         "Path": "data.TechnicalAssurances[].AcceptableUsage[].WorkflowPersona",
@@ -49836,7 +49836,7 @@
     "osdu:wks:master-data--SeismicProcessingProject:1.3.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       },
       {
         "Path": "data.TechnicalAssurances[].AcceptableUsage[].WorkflowPersona",
@@ -49850,7 +49850,7 @@
     "osdu:wks:master-data--StorageFacility:1.2.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       },
       {
         "Path": "data.TechnicalAssurances[].AcceptableUsage[].WorkflowPersona",
@@ -49864,7 +49864,7 @@
     "osdu:wks:master-data--SurveyProgram:1.2.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       },
       {
         "Path": "data.TechnicalAssurances[].AcceptableUsage[].WorkflowPersona",
@@ -49878,7 +49878,7 @@
     "osdu:wks:master-data--Well:1.3.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       },
       {
         "Path": "data.TechnicalAssurances[].AcceptableUsage[].WorkflowPersona",
@@ -49892,7 +49892,7 @@
     "osdu:wks:master-data--WellActivity:1.2.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       },
       {
         "Path": "data.TechnicalAssurances[].AcceptableUsage[].WorkflowPersona",
@@ -49906,7 +49906,7 @@
     "osdu:wks:master-data--WellActivityProgram:1.1.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       },
       {
         "Path": "data.TechnicalAssurances[].AcceptableUsage[].WorkflowPersona",
@@ -49920,7 +49920,7 @@
     "osdu:wks:master-data--WellBarrierElementTest:1.1.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       },
       {
         "Path": "data.TechnicalAssurances[].AcceptableUsage[].WorkflowPersona",
@@ -49934,7 +49934,7 @@
     "osdu:wks:master-data--WellPlanningWell:1.1.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       },
       {
         "Path": "data.TechnicalAssurances[].AcceptableUsage[].WorkflowPersona",
@@ -49948,7 +49948,7 @@
     "osdu:wks:master-data--WellPlanningWellbore:1.1.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       },
       {
         "Path": "data.TechnicalAssurances[].AcceptableUsage[].WorkflowPersona",
@@ -49962,7 +49962,7 @@
     "osdu:wks:master-data--Wellbore:1.4.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       },
       {
         "Path": "data.TechnicalAssurances[].AcceptableUsage[].WorkflowPersona",
@@ -49976,7 +49976,7 @@
     "osdu:wks:master-data--WellboreArchitecture:1.1.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       },
       {
         "Path": "data.TechnicalAssurances[].AcceptableUsage[].WorkflowPersona",
@@ -49990,7 +49990,7 @@
     "osdu:wks:master-data--WellboreOpening:1.2.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       },
       {
         "Path": "data.TechnicalAssurances[].AcceptableUsage[].WorkflowPersona",

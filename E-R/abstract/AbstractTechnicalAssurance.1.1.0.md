@@ -8,6 +8,8 @@
 Describes a record's overall suitability for general business consumption based on level of trust.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractTechnicalAssurance:1.1.0`
 * Schema status: PUBLISHED
+* **Superseded by** &rarr; [`osdu:wks:AbstractTechnicalAssurance:1.2.0`](AbstractTechnicalAssurance.1.2.0.md)
+* **Migration Guide (M19)** [`osdu:wks:AbstractTechnicalAssurance:1.1.0` &rarr; `osdu:wks:AbstractTechnicalAssurance:1.2.0`](../../Guides/MigrationGuides/M19/AbstractTechnicalAssurance.1.1.0.md)
 * **Migration Guide (M17)** [`osdu:wks:AbstractTechnicalAssurance:1.0.0` &rarr; `osdu:wks:AbstractTechnicalAssurance:1.1.0`](../../Guides/MigrationGuides/M17/AbstractTechnicalAssurance.1.0.0.md)
 * Link to &rarr; Proposal workbook [AbstractTechnicalAssurance.1.1.0.xlsx](../../Proposals/abstract/AbstractTechnicalAssurance.1.1.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractTechnicalAssurance.1.1.0.json](../../Authoring/abstract/AbstractTechnicalAssurance.1.1.0.json)
@@ -80,7 +82,6 @@ Describes a record's overall suitability for general business consumption based 
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
-| Included by | [AbstractMaster.1.2.0](AbstractMaster.1.2.0.md) | TechnicalAssurances[] | many (as array) |  |
 | Included by | [AbstractWPCGroupType.1.1.0](AbstractWPCGroupType.1.1.0.md) | TechnicalAssurances[] | many (as array) |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

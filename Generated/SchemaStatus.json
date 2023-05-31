@@ -72,6 +72,7 @@
   "osdu:wks:AbstractSystemProperties:1.0.0": "PUBLISHED",
   "osdu:wks:AbstractTechnicalAssurance:1.0.0": "PUBLISHED",
   "osdu:wks:AbstractTechnicalAssurance:1.1.0": "PUBLISHED",
+  "osdu:wks:AbstractTechnicalAssurance:1.2.0": "PUBLISHED",
   "osdu:wks:AbstractUnstructuredColumnLayerGridPatch:1.0.0": "PUBLISHED",
   "osdu:wks:AbstractUnstructuredGridPatch:1.0.0": "PUBLISHED",
   "osdu:wks:AbstractVectorHeaderMapping:1.0.0": "PUBLISHED",

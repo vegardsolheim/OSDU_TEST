@@ -1515,7 +1515,7 @@
       "AbstractAliasNames.1.0.0",
       "AbstractGeoContext.1.0.0",
       "AbstractSpatialLocation.1.1.0",
-      "AbstractTechnicalAssurance.1.1.0"
+      "AbstractTechnicalAssurance.1.2.0"
     ],
     "entity_name": "AbstractMaster",
     "group": "abstract",
@@ -1553,7 +1553,7 @@
       {
         "cardinality": "*",
         "name": "TechnicalAssurances[]",
-        "targetEntity": "AbstractTechnicalAssurance.1.1.0",
+        "targetEntity": "AbstractTechnicalAssurance.1.2.0",
         "targetGroup": "abstract",
         "type": "composition"
       }
@@ -2351,7 +2351,7 @@
       }
     ],
     "superseded_by": "abstract--AbstractTechnicalAssurance.1.1.0",
-    "superseded_by_latest": "abstract--AbstractTechnicalAssurance.1.1.0"
+    "superseded_by_latest": "abstract--AbstractTechnicalAssurance.1.2.0"
   },
   "abstract--AbstractTechnicalAssurance.1.1.0": {
     "dependencies": [
@@ -2433,7 +2433,90 @@
         "type": "relation"
       }
     ],
-    "superseded_by_latest": "abstract--AbstractTechnicalAssurance.1.1.0"
+    "superseded_by": "abstract--AbstractTechnicalAssurance.1.2.0",
+    "superseded_by_latest": "abstract--AbstractTechnicalAssurance.1.2.0"
+  },
+  "abstract--AbstractTechnicalAssurance.1.2.0": {
+    "dependencies": [
+      "AbstractContact.1.1.0"
+    ],
+    "entity_name": "AbstractTechnicalAssurance",
+    "group": "abstract",
+    "inherited_from": [],
+    "kind": "osdu:wks:AbstractTechnicalAssurance:1.2.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "TechnicalAssuranceTypeID",
+        "targetEntity": "TechnicalAssuranceType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "Reviewers[]",
+        "targetEntity": "AbstractContact.1.1.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "AcceptableUsage[].WorkflowUsage",
+        "targetEntity": "WorkflowUsageType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "AcceptableUsage[].WorkflowPersona",
+        "targetEntity": "WorkflowPersonaType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "AcceptableUsage[].QualityDataRuleSetID",
+        "targetEntity": "QualityDataRuleSet",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "AcceptableUsage[].ValueChainStatusTypeID",
+        "targetEntity": "ValueChainStatusType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "UnacceptableUsage[].WorkflowUsage",
+        "targetEntity": "WorkflowUsageType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "UnacceptableUsage[].WorkflowPersona",
+        "targetEntity": "WorkflowPersonaType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "UnacceptableUsage[].QualityDataRuleSetID",
+        "targetEntity": "QualityDataRuleSet",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "UnacceptableUsage[].ValueChainStatusTypeID",
+        "targetEntity": "ValueChainStatusType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      }
+    ],
+    "superseded_by_latest": "abstract--AbstractTechnicalAssurance.1.2.0"
   },
   "abstract--AbstractUnstructuredColumnLayerGridPatch.1.0.0": {
     "dependencies": [

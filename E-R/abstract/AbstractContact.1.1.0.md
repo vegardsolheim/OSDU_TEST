@@ -67,6 +67,7 @@ An object with properties that describe a specific person or other point-of-cont
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Included by | [AbstractTechnicalAssurance.1.1.0](AbstractTechnicalAssurance.1.1.0.md) | Reviewers[] | many (as array) |  |
+| Included by | [AbstractTechnicalAssurance.1.2.0](AbstractTechnicalAssurance.1.2.0.md) | Reviewers[] | many (as array) |  |
 | Included by | [OperationsReport.1.3.0](../master-data/OperationsReport.1.3.0.md) | JobContact[] | many (as array) |  |
 | Included by | [OperationsReport.1.4.0](../master-data/OperationsReport.1.4.0.md) | JobContact[] | many (as array) |  |
 | Included by | [Risk.1.1.0](../master-data/Risk.1.1.0.md) | Preventions[].Responsibles[] | many (as array) |  |
