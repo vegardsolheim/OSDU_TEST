@@ -76,7 +76,7 @@ Total number of schemas in this group-type: 64
 * [AbstractWellboreDrillingReason.1.1.0](abstract/AbstractWellboreDrillingReason.1.1.0.md) &mdash; _Purpose for drilling a wellbore, which often is an indication of the level of risk._
 * [AbstractWorkProductComponent.1.1.0](abstract/AbstractWorkProductComponent.1.1.0.md) &mdash; _Generic reference object containing the universal properties of a Work Product Component for inclusion in data type specific Work Product Component objects_
 * [AbstractWPCActivity.1.2.0](abstract/AbstractWPCActivity.1.2.0.md) &mdash; _The activity abstraction included by projects (master-data) and work-product-component group-type specialisations._
-* [AbstractWPCGroupType.1.1.0](abstract/AbstractWPCGroupType.1.1.0.md) &mdash; _Generic reference object containing the universal group-type properties of a Work Product Component for inclusion in data type specific Work Product Component objects_
+* [AbstractWPCGroupType.1.2.0](abstract/AbstractWPCGroupType.1.2.0.md) &mdash; _Generic reference object containing the universal group-type properties of a Work Product Component for inclusion in data type specific Work Product Component objects_
 
 [Back to TOC](#TOC)
 
@@ -626,6 +626,7 @@ Total number of schemas in this group-type: 1
 * [AbstractWPCActivity.1.0.0](abstract/AbstractWPCActivity.1.0.0.md) &mdash; _The activity abstraction included by projects (master-data) and work-product-component group-type specialisations._
 * [AbstractWPCActivity.1.1.0](abstract/AbstractWPCActivity.1.1.0.md) &mdash; _The activity abstraction included by projects (master-data) and work-product-component group-type specialisations._
 * [AbstractWPCGroupType.1.0.0](abstract/AbstractWPCGroupType.1.0.0.md) &mdash; _Generic reference object containing the universal group-type properties of a Work Product Component for inclusion in data type specific Work Product Component objects_
+* [AbstractWPCGroupType.1.1.0](abstract/AbstractWPCGroupType.1.1.0.md) &mdash; _Generic reference object containing the universal group-type properties of a Work Product Component for inclusion in data type specific Work Product Component objects_
 * [ActivityPlan.1.0.0](master-data/ActivityPlan.1.0.0.md) &mdash; _Information about a series of planned activities._
 * [ActivityPlan.1.1.0](master-data/ActivityPlan.1.1.0.md) &mdash; _Information about a series of planned activities._
 * [ActivityTemplate.1.0.0](master-data/ActivityTemplate.1.0.0.md) &mdash; _Description of one type of activity, e.g., a work-step in a workflow._

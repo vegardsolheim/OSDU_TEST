@@ -115,6 +115,12 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:AbstractWPCGroupType:1.1.0](abstract/AbstractWPCGroupType.1.1.0.md)|TechnicalAssurances[].AcceptableUsage[]|flattened|-|
 |&rarr; [osdu:wks:AbstractWPCGroupType:1.1.0](abstract/AbstractWPCGroupType.1.1.0.md)|TechnicalAssurances[].UnacceptableUsage[]|flattened|-|
 |&rarr; [osdu:wks:AbstractWPCGroupType:1.1.0](abstract/AbstractWPCGroupType.1.1.0.md)|NameAliases[]|nested|-|
+|&rarr; [osdu:wks:AbstractWPCGroupType:1.2.0](abstract/AbstractWPCGroupType.1.2.0.md)|Artefacts[]|flattened|-|
+|&rarr; [osdu:wks:AbstractWPCGroupType:1.2.0](abstract/AbstractWPCGroupType.1.2.0.md)|TechnicalAssurances[]|nested|-|
+|&rarr; [osdu:wks:AbstractWPCGroupType:1.2.0](abstract/AbstractWPCGroupType.1.2.0.md)|TechnicalAssurances[].Reviewers[]|flattened|-|
+|&rarr; [osdu:wks:AbstractWPCGroupType:1.2.0](abstract/AbstractWPCGroupType.1.2.0.md)|TechnicalAssurances[].AcceptableUsage[]|flattened|-|
+|&rarr; [osdu:wks:AbstractWPCGroupType:1.2.0](abstract/AbstractWPCGroupType.1.2.0.md)|TechnicalAssurances[].UnacceptableUsage[]|flattened|-|
+|&rarr; [osdu:wks:AbstractWPCGroupType:1.2.0](abstract/AbstractWPCGroupType.1.2.0.md)|NameAliases[]|nested|-|
 
 [Back to TOC](#TOC)
 
@@ -1916,7 +1922,7 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:work-product-component--FormationIntegrityTest:1.1.0](work-product-component/FormationIntegrityTest.1.1.0.md)|data.VolumePressureResponses[]|object (default)|-|
 |&rarr; [osdu:wks:work-product-component--FormationIntegrityTest:1.2.0](work-product-component/FormationIntegrityTest.1.2.0.md)|data.Artefacts[]|flattened|-|
 |&rarr; [osdu:wks:work-product-component--FormationIntegrityTest:1.2.0](work-product-component/FormationIntegrityTest.1.2.0.md)|data.TechnicalAssurances[]|nested|-|
-|&rarr; [osdu:wks:work-product-component--FormationIntegrityTest:1.2.0](work-product-component/FormationIntegrityTest.1.2.0.md)|data.TechnicalAssurances[].Reviewers[]|object (default)|-|
+|&rarr; [osdu:wks:work-product-component--FormationIntegrityTest:1.2.0](work-product-component/FormationIntegrityTest.1.2.0.md)|data.TechnicalAssurances[].Reviewers[]|flattened|-|
 |&rarr; [osdu:wks:work-product-component--FormationIntegrityTest:1.2.0](work-product-component/FormationIntegrityTest.1.2.0.md)|data.TechnicalAssurances[].AcceptableUsage[]|flattened|-|
 |&rarr; [osdu:wks:work-product-component--FormationIntegrityTest:1.2.0](work-product-component/FormationIntegrityTest.1.2.0.md)|data.TechnicalAssurances[].UnacceptableUsage[]|flattened|-|
 |&rarr; [osdu:wks:work-product-component--FormationIntegrityTest:1.2.0](work-product-component/FormationIntegrityTest.1.2.0.md)|data.NameAliases[]|nested|-|

@@ -159,6 +159,14 @@
     "TechnicalAssurances[].UnacceptableUsage[]": "flattened",
     "NameAliases[]": "nested"
   },
+  "osdu:wks:AbstractWPCGroupType:1.2.0": {
+    "Artefacts[]": "flattened",
+    "TechnicalAssurances[]": "nested",
+    "TechnicalAssurances[].Reviewers[]": "flattened",
+    "TechnicalAssurances[].AcceptableUsage[]": "flattened",
+    "TechnicalAssurances[].UnacceptableUsage[]": "flattened",
+    "NameAliases[]": "nested"
+  },
   "osdu:wks:AbstractWorkProductComponent:1.0.0": {
     "GeoContexts[]": "nested",
     "LineageAssertions[]": "flattened"
@@ -2927,7 +2935,7 @@
   "osdu:wks:work-product-component--FormationIntegrityTest:1.2.0": {
     "data.Artefacts[]": "flattened",
     "data.TechnicalAssurances[]": "nested",
-    "data.TechnicalAssurances[].Reviewers[]": "object",
+    "data.TechnicalAssurances[].Reviewers[]": "flattened",
     "data.TechnicalAssurances[].AcceptableUsage[]": "flattened",
     "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened",
     "data.NameAliases[]": "nested",

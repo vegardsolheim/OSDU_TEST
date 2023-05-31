@@ -8,7 +8,7 @@
 Generic reference object containing the universal group-type properties of a Work Product Component for inclusion in data type specific Work Product Component objects
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractWPCGroupType:1.0.0`
 * Schema status: PUBLISHED
-* **Superseded by** &rarr; [`osdu:wks:AbstractWPCGroupType:1.1.0`](AbstractWPCGroupType.1.1.0.md)
+* **Superseded by** &rarr; [`osdu:wks:AbstractWPCGroupType:1.1.0`](AbstractWPCGroupType.1.1.0.md); **latest version**  &rarr; [`osdu:wks:AbstractWPCGroupType:1.2.0`](AbstractWPCGroupType.1.2.0.md)
 * **Migration Guide (M17)** [`osdu:wks:AbstractWPCGroupType:1.0.0` &rarr; `osdu:wks:AbstractWPCGroupType:1.1.0`](../../Guides/MigrationGuides/M17/AbstractWPCGroupType.1.0.0.md)
 * **Migration Guide (M12)** [`osdu:wks:AbstractWPCGroupType:1.0.0`](../../Guides/MigrationGuides/M12/AbstractWPCGroupType.1.0.0.md)
 * Link to &rarr; Proposal workbook [AbstractWPCGroupType.1.0.0.xlsx](../../Proposals/abstract/AbstractWPCGroupType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)

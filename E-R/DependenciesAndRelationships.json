@@ -2808,7 +2808,7 @@
       }
     ],
     "superseded_by": "abstract--AbstractWPCGroupType.1.1.0",
-    "superseded_by_latest": "abstract--AbstractWPCGroupType.1.1.0"
+    "superseded_by_latest": "abstract--AbstractWPCGroupType.1.2.0"
   },
   "abstract--AbstractWPCGroupType.1.1.0": {
     "dependencies": [
@@ -2856,7 +2856,56 @@
         "type": "composition"
       }
     ],
-    "superseded_by_latest": "abstract--AbstractWPCGroupType.1.1.0"
+    "superseded_by": "abstract--AbstractWPCGroupType.1.2.0",
+    "superseded_by_latest": "abstract--AbstractWPCGroupType.1.2.0"
+  },
+  "abstract--AbstractWPCGroupType.1.2.0": {
+    "dependencies": [
+      "AbstractTechnicalAssurance.1.2.0",
+      "AbstractAliasNames.1.0.0"
+    ],
+    "entity_name": "AbstractWPCGroupType",
+    "group": "abstract",
+    "inherited_from": [],
+    "kind": "osdu:wks:AbstractWPCGroupType:1.2.0",
+    "relations": [
+      {
+        "cardinality": "*",
+        "name": "Datasets[]",
+        "targetEntity": "AnyObject",
+        "targetGroup": "dataset",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "Artefacts[].RoleID",
+        "targetEntity": "ArtefactRole",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "Artefacts[].ResourceID",
+        "targetEntity": "AnyObject",
+        "targetGroup": "dataset",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "TechnicalAssurances[]",
+        "targetEntity": "AbstractTechnicalAssurance.1.2.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "NameAliases[]",
+        "targetEntity": "AbstractAliasNames.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ],
+    "superseded_by_latest": "abstract--AbstractWPCGroupType.1.2.0"
   },
   "abstract--AbstractWellboreDrillingReason.1.0.0": {
     "dependencies": [],
@@ -24981,7 +25030,7 @@
   },
   "work-product-component--FormationIntegrityTest.1.2.0": {
     "dependencies": [
-      "AbstractWPCGroupType.1.1.0",
+      "AbstractWPCGroupType.1.2.0",
       "AbstractWorkProductComponent.1.1.0",
       "AbstractFacilityVerticalMeasurement.1.0.0"
     ],
@@ -24989,7 +25038,7 @@
     "group": "work-product-component",
     "inherited_from": [
       {
-        "kind": "osdu:wks:AbstractWPCGroupType:1.1.0",
+        "kind": "osdu:wks:AbstractWPCGroupType:1.2.0",
         "name": "WorkProductComponent"
       }
     ],
@@ -24998,7 +25047,7 @@
       {
         "cardinality": "1",
         "name": "allOf",
-        "targetEntity": "AbstractWPCGroupType.1.1.0",
+        "targetEntity": "AbstractWPCGroupType.1.2.0",
         "targetGroup": "abstract",
         "type": "composition"
       },
