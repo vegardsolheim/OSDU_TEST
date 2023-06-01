@@ -77,8 +77,9 @@ class SchemaServiceBootstrapper(object):
             if '*' not in key:  # no wildcard abstract types
                 self.__insert_one_schema(dep_info, key, done)
         done = self.__restore_old_order(done)
-        done = self.__re_order_dependencies(done)
-        done = self.__reverse_order_incremental_schemas(done)
+        done = self.__re_order_dependencies(done)  # coarse order by dependencies
+        done = self.__reverse_order_incremental_schemas(done)  # have higher versions first, breaking dependency again
+        done = self.__re_order_dependencies(done)  # reorder by dependencies, this time higher versions are early.
         self.__validate_incremental_sequence(done)
         load_sequence = self.__make_load_sequence(done)
         Utility.save_json(load_sequence, self.load_seq_path)
@@ -286,3 +287,7 @@ class SchemaServiceBootstrapper(object):
             etv_s = etv_dict[key]
             old_order.extend(etv_s)
         return old_order
+
+
+if __name__ == '__main__':
+    SchemaServiceBootstrapper()
