@@ -849,6 +849,9 @@
     "osdu:wks:work-product-component--TubularComponent:1.0.0",
     "osdu:wks:work-product-component--TubularComponent:1.1.0"
   ],
+  "osdu:wks:work-product-component--TubularExternalComponent:1.1.0": [
+    "osdu:wks:work-product-component--TubularExternalComponent:1.0.0"
+  ],
   "osdu:wks:work-product-component--TubularUmbilical:1.1.0": [
     "osdu:wks:work-product-component--TubularUmbilical:1.0.0"
   ],

@@ -458,4 +458,4 @@ class DomainAssociation(object):
 
 
 if __name__ == '__main__':
-    EntityDependencies.update_proposal_commands_for_fragment('AbstractMaster.1.0.0', status='Accepted')
+    EntityDependencies.update_proposal_commands_for_fragment('AbstractWPCGroupType.1.1.0', status='Accepted')

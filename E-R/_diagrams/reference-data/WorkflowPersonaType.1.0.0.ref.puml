@@ -351,6 +351,7 @@ TubularComponent  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
 TubularComponent  →  TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID
 TubularComponent  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona
 TubularExternalComponent  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
+TubularExternalComponent  →  TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID
 TubularExternalComponent  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona
 TubularUmbilical  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
 TubularUmbilical  →  TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID

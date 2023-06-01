@@ -236,6 +236,8 @@ TubularAssembly  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTy
 TubularAssembly  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
 TubularComponent  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID
 TubularComponent  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
+TubularExternalComponent  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID
+TubularExternalComponent  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
 TubularUmbilical  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID
 TubularUmbilical  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
 UnsealedSurfaceFramework  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID
