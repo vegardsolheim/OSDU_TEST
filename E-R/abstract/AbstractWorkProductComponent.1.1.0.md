@@ -229,9 +229,7 @@ Generic reference object containing the universal properties of a Work Product C
 | Included by | [TubularAssembly.1.2.0](../work-product-component/TubularAssembly.1.2.0.md) | allOf | one |  |
 | Included by | [TubularComponent.1.2.0](../work-product-component/TubularComponent.1.2.0.md) | allOf | one |  |
 | Included by | [TubularExternalComponent.1.0.0](../work-product-component/TubularExternalComponent.1.0.0.md) | allOf | one |  |
-| Included by | [TubularExternalComponent.1.1.0](../work-product-component/TubularExternalComponent.1.1.0.md) | allOf | one |  |
 | Included by | [TubularUmbilical.1.1.0](../work-product-component/TubularUmbilical.1.1.0.md) | allOf | one |  |
-| Included by | [TubularUmbilical.1.2.0](../work-product-component/TubularUmbilical.1.2.0.md) | allOf | one |  |
 | Included by | [UnsealedSurfaceFramework.1.2.0](../work-product-component/UnsealedSurfaceFramework.1.2.0.md) | allOf | one |  |
 | Included by | [UnsealedSurfaceFramework.1.3.0](../work-product-component/UnsealedSurfaceFramework.1.3.0.md) | allOf | one |  |
 | Included by | [UnstructuredColumnLayerGridRepresentation.1.1.0](../work-product-component/UnstructuredColumnLayerGridRepresentation.1.1.0.md) | allOf | one |  |

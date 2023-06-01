@@ -2394,7 +2394,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Tubular-External-Component"></a>
 * **Tubular External Component**<br>
   (OSDU entity type **TubularExternalComponent** in group-type work-product-component) Description: _An External Component aka Jewellery is any equipment attached to the outside of a tubular assembly. Examples include Casing Centralizers or Scratchers, Friction Reduction Devices for a Drillstring, Clamps for Umbilical Lines._<br>
-    &rarr; _OSDU types/schemas:_ [work-product-component--TubularExternalComponent](../../E-R/work-product-component/TubularExternalComponent.1.1.0.md)
+    &rarr; _OSDU types/schemas:_ [work-product-component--TubularExternalComponent](../../E-R/work-product-component/TubularExternalComponent.1.0.0.md)
 <a name="Tubular-Material-Type"></a>
 * **Tubular Material Type**<br>
   (OSDU entity type **TubularMaterialType** in group-type reference-data) Description: _The general or specific description of the material used to make tubular goods (casing, pipe, etc.)_<br>
@@ -2402,7 +2402,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Tubular-Umbilical"></a>
 * **Tubular Umbilical**<br>
   (OSDU entity type **TubularUmbilical** in group-type work-product-component) Description: _An umbilical is any control, power or sensor cable or tube run through an outlet on the wellhead down to a particular receptacle on a downhole component (power or hydraulic line) or simply to a specific depth (sensors). Examples include Gas lift injection tube, Subsea valve control line, ESP power cable, iWire for external gauges, external Fiber Optic Sensor cable. Umbilicals are run outside of the casing or completion assembly and are typically attached by clamps. Umbilicals are run in hole same time as the host assembly. Casing Umbilicals may be cemented in place e.g. Fiber Optic._<br>
-    &rarr; _OSDU types/schemas:_ [work-product-component--TubularUmbilical](../../E-R/work-product-component/TubularUmbilical.1.2.0.md)
+    &rarr; _OSDU types/schemas:_ [work-product-component--TubularUmbilical](../../E-R/work-product-component/TubularUmbilical.1.1.0.md)
 <a name="Tubular-Umbilical-Service-Type"></a>
 * **Tubular Umbilical Service Type**<br>
   (OSDU entity type **TubularUmbilicalServiceType** in group-type reference-data) Description: _Used to describe the service the umbilical is designed for (such as "Standard", "H2S Sour Service",...)._<br>

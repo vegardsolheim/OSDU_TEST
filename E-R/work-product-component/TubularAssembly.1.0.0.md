@@ -274,10 +274,8 @@ Well Tubular data contains information on the tubular assemblies and their compo
 | Referred to by | [TubularComponent.1.1.0](TubularComponent.1.1.0.md) | ParentAssemblyID | one |  |
 | Referred to by | [TubularComponent.1.2.0](TubularComponent.1.2.0.md) | ParentAssemblyID | one |  |
 | Referred to by | [TubularExternalComponent.1.0.0](TubularExternalComponent.1.0.0.md) | ParentAssemblyID | one |  |
-| Referred to by | [TubularExternalComponent.1.1.0](TubularExternalComponent.1.1.0.md) | ParentAssemblyID | one |  |
 | Referred to by | [TubularUmbilical.1.0.0](TubularUmbilical.1.0.0.md) | ParentAssemblyID | one |  |
 | Referred to by | [TubularUmbilical.1.1.0](TubularUmbilical.1.1.0.md) | ParentAssemblyID | one |  |
-| Referred to by | [TubularUmbilical.1.2.0](TubularUmbilical.1.2.0.md) | ParentAssemblyID | one |  |
 | Referred to by | [WellboreArchitecture.1.0.0](../master-data/WellboreArchitecture.1.0.0.md) | InstalledTubulars[].TubularAssemblyID | many (as array) |  |
 | Referred to by | [WellboreArchitecture.1.1.0](../master-data/WellboreArchitecture.1.1.0.md) | InstalledTubulars[].TubularAssemblyID | many (as array) |  |
 | Referred to by | [WorkProduct.1.0.0](../work-product/WorkProduct.1.0.0.md) | Components[] | many (as array) | Untyped relationship |

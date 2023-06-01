@@ -140,7 +140,6 @@ SubRepresentation  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleType
 TimeSeries  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 TubularAssembly  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 TubularComponent  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
-TubularExternalComponent  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 TubularUmbilical  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 UnsealedSurfaceFramework  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 UnstructuredColumnLayerGridRepresentation  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID

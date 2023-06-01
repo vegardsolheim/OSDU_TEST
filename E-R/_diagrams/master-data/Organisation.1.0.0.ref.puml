@@ -607,7 +607,6 @@ TubularAssembly  →  NameAliases[].DefinitionOrganisationID
 TubularAssembly  →  TechnicalAssurances[].Reviewers[].OrganisationID
 TubularComponent  →  NameAliases[].DefinitionOrganisationID
 TubularComponent  →  TechnicalAssurances[].Reviewers[].OrganisationID
-TubularExternalComponent  →  NameAliases[].DefinitionOrganisationID
 TubularExternalComponent  →  TechnicalAssurances[].Reviewers[].OrganisationID
 TubularUmbilical  →  NameAliases[].DefinitionOrganisationID
 TubularUmbilical  →  TechnicalAssurances[].Reviewers[].OrganisationID
