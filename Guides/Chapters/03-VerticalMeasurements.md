@@ -495,7 +495,7 @@ Level `"partition-id:reference-data--CoordinateReferenceSystem:Vertical:EPSG::57
 >       * else, assume offset `0.0` from `MSL`, which is unlikely to be correct.
 > * It is good practice indicating the WellboreTrajectory, which is used for MD &rarr; TVD conversions in
   the `data.VerticalMeasurements[].WellboreTVDTrajectoryID` or `data.VerticalMeasurement.WellboreTVDTrajectoryID` for
-  work-product-components, if true vertical data are included in th context. If no such relationship is declared, the
+  work-product-components, if true vertical data are included in the context. If no such relationship is declared, the
   Wellbore's `data.DefinitiveTrajectoryID` is assumed.
 > * Always declare `VerticalMeasurementPathID` to indicate the direction of measurement (elevation `TrueVerticalHeight` or depth `MeasuredDepth`, `TrueVerticalDepth`).
 >   * If absent, assume `TrueVerticalHeight` as elevation for vertical references.
