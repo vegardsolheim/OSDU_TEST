@@ -9,7 +9,7 @@ A seismic acquisition project is a type of business project that deploys resourc
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--SeismicAcquisitionSurvey:1.4.0`
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
-* **Migration Guide (M19)** [`osdu:wks:master-data--SeismicAcquisitionSurvey:1.3.0` &rarr; `osdu:wks:master-data--SeismicAcquisitionSurvey:1.4.0`](../../Guides/MigrationGuides/M19/SeismicAcquisitionSurvey.1.3.0.md)
+* **Migration Guide (M19)** [`osdu:wks:master-data--SeismicAcquisitionSurvey:1.3.0` &rarr; `osdu:wks:master-data--SeismicAcquisitionSurvey:1.4.0`](../../Guides/MigrationGuides/M19/master-data--SeismicAcquisitionSurvey.1.3.0.md)
 * Link to &rarr; Proposal workbook [SeismicAcquisitionSurvey.1.4.0.xlsx](../../Proposals/master-data/SeismicAcquisitionSurvey.1.4.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema SeismicAcquisitionSurvey.1.4.0.json](../../Authoring/master-data/SeismicAcquisitionSurvey.1.4.0.json)
 * Link to &rarr; [Generated Schema SeismicAcquisitionSurvey.1.4.0.json](../../Generated/master-data/SeismicAcquisitionSurvey.1.4.0.json)

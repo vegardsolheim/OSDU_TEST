@@ -10,7 +10,7 @@ A Well Activity is a operation performed on a well to accomplish a predetermined
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * **Superseded by** &rarr; [`osdu:wks:master-data--WellActivity:1.2.0`](WellActivity.1.2.0.md)
-* **Migration Guide (M19)** [`osdu:wks:master-data--WellActivity:1.1.0` &rarr; `osdu:wks:master-data--WellActivity:1.2.0`](../../Guides/MigrationGuides/M19/WellActivity.1.1.0.md)
+* **Migration Guide (M19)** [`osdu:wks:master-data--WellActivity:1.1.0` &rarr; `osdu:wks:master-data--WellActivity:1.2.0`](../../Guides/MigrationGuides/M19/master-data--WellActivity.1.1.0.md)
 * **Migration Guide (M16)** [`osdu:wks:master-data--WellActivity:1.0.0` &rarr; `osdu:wks:master-data--WellActivity:1.1.0`](../../Guides/MigrationGuides/M16/WellActivity.1.0.0.md)
 * Link to &rarr; Proposal workbook [WellActivity.1.1.0.xlsx](../../Proposals/master-data/WellActivity.1.1.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema WellActivity.1.1.0.json](../../Authoring/master-data/WellActivity.1.1.0.json)
