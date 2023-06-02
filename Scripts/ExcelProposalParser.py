@@ -820,7 +820,7 @@ class ProposalRecord(object):
             entities = ref_obj.split(Constants.WORKBOOK_ARRAY_SEPARATOR)
             for en in entities:
                 if gt := EntityDependencies.group_type_for_entity_name(en):
-                    gts.append(gt)
+                    gts.extend(gt)
                 else:
                     return Constants.WORKBOOK_ARRAY_SEPARATOR.join(['master-data', 'reference-data',
                                                                     'work-product-component', 'work-product',

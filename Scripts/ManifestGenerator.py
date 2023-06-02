@@ -1277,6 +1277,7 @@ class ReferenceCatalogs(object):
                 file_dict[reference_value_name] = path
 
     def scan_and_compare(self):
+        MigrationGuide.reset()
         count = 'Count'
         values = 'Values'
         changed = "Changed Items"
