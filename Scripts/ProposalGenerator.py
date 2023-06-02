@@ -269,9 +269,9 @@ class ProposalGenerator(object):
     @staticmethod
     def __prepare_example(prp: dict) -> str:
         example = prp.get(Constants.EXAMPLE, '')
-        relations = prp.get(Constants.OSDU_RELATIONSHIP)
+        relations = prp.get(Constants.OSDU_RELATIONSHIP) or prp.get(Constants.ITEMS, {}).get(Constants.OSDU_RELATIONSHIP)
         if relations is None:  # this is not a relationship, pattern needs to be merged with example
-            pattern = prp.get(Constants.PATTERN)
+            pattern = prp.get(Constants.PATTERN) or prp.get(Constants.ITEMS, {}).get(Constants.PATTERN)
             default = prp.get(Constants.DEFAULT)
             additional_properties = prp.get(Constants.ADDITIONAL_PROPERTIES)
             ex = {}
