@@ -2,17 +2,13 @@
 
 [[_TOC_]]
 
-# Migration to `osdu:wks:master-data--ActivityPlan:1.2.0`
+# Migration to `osdu:wks:master-data--WellActivity:1.2.0`
 
-Changes between [osdu:wks:master-data--ActivityPlan:1.1.0](../../../E-R/master-data/ActivityPlan.1.1.0.md) and [osdu:wks:master-data--ActivityPlan:1.2.0](../../../E-R/master-data/ActivityPlan.1.2.0.md) are listed below.
+Changes between [osdu:wks:master-data--WellActivity:1.1.0](../../../E-R/master-data/WellActivity.1.1.0.md) and [osdu:wks:master-data--WellActivity:1.2.0](../../../E-R/master-data/WellActivity.1.2.0.md) are listed below.
 
 [//]: # "Please do not add any comments below this line. The following lines are auto-generated."
 
 # Schema Changes
-
-* Changed Description
-  * Old Description: _Information about a series of planned activities._
-  * New Description: **_Information about a series of well-planning activities._**
 
 |Cumulative Name|Value Type|Title|Description|Migration/Recommendation|
 |-----|-----|-----|-----|-----|
@@ -70,8 +66,39 @@ Changes between [osdu:wks:master-data--ActivityPlan:1.1.0](../../../E-R/master-d
 |data.TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID &rarr; [ValueChainStatusType](../../../E-R/reference-data/ValueChainStatusType.1.0.1.md)|string|Value Chain Status Type ID|The stage of business where the record is not acceptable for workflow usage.|Added property|
 |data.TechnicalAssurances[].EffectiveDate|string|Effective Date|Date when the technical assurance determination for this record has taken place|Added property|
 |data.TechnicalAssurances[].Comment|string|Comment|Any additional context to support the determination of technical assurance|Added property|
-|data.WellPlanningActivities[].ObjectReferenceIDs[]|string|Object Reference IDs|Reference to objects that is defined within the context of a wellbore. The WITSML 1.4.1 standard has only one object reference, but a risk may related with multiple objects.|Changes in Format|
-|data.WellPlanningActivities[].RiskIDs[] &rarr; [Risk](../../../E-R/master-data/Risk.1.1.0.md)|string|Risk IDs|A reference to the object that holds the information about the risks that apply to the activity|Changes in Format|
+|data.ActivityTemplateID &rarr; [ActivityTemplate](../../../E-R/master-data/ActivityTemplate.1.1.0.md)|string|Activity Template ID|The relation to the ActivityTemplate carrying expected parameter definitions and default values.|Changes in Parent Type|
+|data.ParentProjectID|string|Parent Project ID|The relationship to a parent project acting as a parent activity.|Changes in Parent Type|
+|_data.Parameters[]_|_object_|_AbstractActivityParameter_|_General parameter value used in one instance of activity.  Includes reference to data objects which are inputs and outputs of the activity. Fragment Description: General parameter value used in one instance of activity. [Without inheritance, combined specializations.]_|Changes in Parent Type|
+|data.Parameters[].Title|string|Title|Name of the parameter, used to identify it in the activity. It must have an equivalent in the ActivityTemplate parameters.|Changes in Parent Type|
+|data.Parameters[].Index|integer|Index|When parameter is an array, used to indicate the index in the array.|Changes in Parent Type|
+|data.Parameters[].Selection|string|Selection|Textual description about how this parameter was selected.|Changes in Parent Type|
+|_data.Parameters[].Keys[]_|_object_|_Parameter Key_|_A nested array describing keys used to identify a parameter value. When multiple values are provided for a given parameter, the key provides a way to identify the parameter through its association with an object, a time index or a parameter array member via ParameterKey value. Fragment Description: Abstract class describing a key used to identify a parameter value. When multiple values are provided for a given parameter, provides a way to identify the parameter through its association with an object, a time index, an integer...  [Without inheritance, combined specializations.] Note: floating point numbers are not supported as key values; the numbers have to be formatted as strings for robust equality operations, which are necessary for keys._|Changes in Parent Type|
+|data.Parameters[].Keys[].ObjectParameterKey|string|Object Parameter Key|Relationship to an object ID, which acts as the parameter.|Changes in Parent Type|
+|data.Parameters[].Keys[].TimeIndexParameterKey|string|Time Index Parameter Key|The time index acting as parameter key value.|Changes in Parent Type|
+|data.Parameters[].Keys[].ParameterKey|string|Internal Parameter Key|The key name, which establishes an association between parameters.|Changes in Parent Type|
+|data.Parameters[].Keys[].IntegerParameterKey|integer|Integer Parameter Key|Integer value from "ParameterKey" parameter, associated with this parameter. Example: {"ParameterKey": "index", "StringParameterKey: 2}.|Changes in Parent Type|
+|data.Parameters[].Keys[].StringParameterKey|string|String Parameter Key|String value from "ParameterKey" parameter, associated with this parameter. Can be used to associate with parameter values of type string or data quantity. In the later case, the string representation of the quantity value will be used. Example: {"ParameterKey": "facies", "StringParameterKey: "shale"}, {"ParameterKey":"depth", "StringParameterKey":"1545.43m"}.|Changes in Parent Type|
+|data.Parameters[].DataObjectParameter|string|Data Object Parameter|Parameter referencing to a top level object.|Changes in Parent Type|
+|data.Parameters[].DataQuantityParameter|number|Data Quantity Parameter|Parameter containing a double value.|Changes in Parent Type|
+|data.Parameters[].IntegerQuantityParameter|integer|Integer Quantity Parameter|Parameter containing an integer value.|Changes in Parent Type|
+|data.Parameters[].StringParameter|string|String Parameter|Parameter containing a string value.|Changes in Parent Type|
+|data.Parameters[].TimeIndexParameter|string|Time Index Parameter|Parameter containing a time index value.  It is assumed that all TimeIndexParameters within an Activity have the same date-time format, which is then described by the FrameOfReference mechanism.|Changes in Parent Type|
+|data.Parameters[].BooleanParameter|boolean|Boolean Parameter|The boolean parameter value, if ParameterKindID refers to the Boolean type.|Added property|
+|data.Parameters[].ParameterKindID &rarr; [ParameterKind](../../../E-R/reference-data/ParameterKind.1.0.0.md)|string|Parameter Kind Id|[Added to cover lack of inheritance]|Changes in Parent Type|
+|data.Parameters[].ParameterRoleID &rarr; [ParameterRole](../../../E-R/reference-data/ParameterRole.1.0.0.md)|string|Parameter Role|Reference data describing how the parameter was used by the activity, such as input, output, control, constraint, agent, predecessor activity, successor activity.|Changes in Parent Type|
+|data.Parameters[].DataQuantityParameterUOMID &rarr; [UnitOfMeasure](../../../E-R/reference-data/UnitOfMeasure.1.0.0.md)|string|Data Quantity Parameter UoM ID|Identifies unit of measure for floating point value.|Changes in Parent Type|
+|_data.ActivityStates[]_|_object_|_AbstractActivityState_|_The (non-overlapping) historical activity states and effective start and termination dates. The last state is replicated in the single LastActivityState for simpler queries. Fragment Description: One step/interval in an Activity's or ProjectActivity's state._|Changes in Parent Type|
+|data.ActivityStates[].EffectiveDateTime|string|Effective Date Time|The date and time at which the activity status becomes effective.|Changes in Parent Type|
+|data.ActivityStates[].TerminationDateTime|string|Termination Date Time|The date and time at which the activity status is no longer in effect. For still effective activity states, the TerminationDateTime is left absent. For zero-duration intervals (events), the TerminationDateTime set to the same value as EffectiveDateTime.|Changes in Parent Type|
+|data.ActivityStates[].ActivityStatusID &rarr; [ActivityStatus](../../../E-R/reference-data/ActivityStatus.1.0.0.md)|string|Activity Status ID|The ActivityStatus is a set of major activity phases that are significant to business stakeholders.|Changes in Parent Type|
+|data.ActivityStates[].Remark|string|Remark|An optional remark associated with the ActivityStatus and time interval.|Changes in Parent Type|
+|_data.LastActivityState_|_object_|_AbstractActivityState_|_The current or last state this activity transitioned to. It is a copy of the last element in ActivityStates[]. If there is only one state recorded, the ActivityStates[] can stay empty. Fragment Description: One step/interval in an Activity's or ProjectActivity's state._|Changes in Parent Type|
+|data.LastActivityState.EffectiveDateTime|string|Effective Date Time|The date and time at which the activity status becomes effective.|Changes in Parent Type|
+|data.LastActivityState.TerminationDateTime|string|Termination Date Time|The date and time at which the activity status is no longer in effect. For still effective activity states, the TerminationDateTime is left absent. For zero-duration intervals (events), the TerminationDateTime set to the same value as EffectiveDateTime.|Changes in Parent Type|
+|data.LastActivityState.ActivityStatusID &rarr; [ActivityStatus](../../../E-R/reference-data/ActivityStatus.1.0.0.md)|string|Activity Status ID|The ActivityStatus is a set of major activity phases that are significant to business stakeholders.|Changes in Parent Type|
+|data.LastActivityState.Remark|string|Remark|An optional remark associated with the ActivityStatus and time interval.|Changes in Parent Type|
+|data.DataQCReviewerName|string|Data QC Reviewer Name|Name of the individual that approved the quality check for the data|Added property|
+|~~data.DataQCName~~|~~string~~|~~Data QC Name~~|~~DEPRECATED: Superseded by DataQCReviewerName (format and x-osdu-frame-of-reference changed). Name of the individual that approved the quality check for the data~~|Deprecated|
 
 [Back to TOC](#TOC)
 

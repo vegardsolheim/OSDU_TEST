@@ -219,7 +219,6 @@
                 "type": "array",
                 "title": "Object Reference IDs",
                 "description": "Reference to objects that is defined within the context of a wellbore. The WITSML 1.4.1 standard has only one object reference, but a risk may related with multiple objects.",
-                "format": "string",
                 "items": {
                   "type": "string"
                 }
@@ -260,7 +259,6 @@
                 "type": "array",
                 "title": "Risk IDs",
                 "description": "A reference to the object that holds the information about the risks that apply to the activity",
-                "format": "string",
                 "items": {
                   "type": "string",
                   "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Risk:[\\w\\-\\.\\:\\%]+:[0-9]*$"

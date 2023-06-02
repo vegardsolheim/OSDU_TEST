@@ -10,7 +10,7 @@ A contract or other covenant between Company and counterparties which is relevan
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * **Superseded by** &rarr; [`osdu:wks:master-data--Agreement:1.1.0`](Agreement.1.1.0.md)
-* **Migration Guide (M19)** [`osdu:wks:master-data--Agreement:1.0.0` &rarr; `osdu:wks:master-data--Agreement:1.1.0`](../../Guides/MigrationGuides/M19/Agreement.1.0.0.md)
+* **Migration Guide (M19)** [`osdu:wks:master-data--Agreement:1.0.0` &rarr; `osdu:wks:master-data--Agreement:1.1.0`](../../Guides/MigrationGuides/M19/master-data--Agreement.1.0.0.md)
 * Link to &rarr; [Authoring Schema Agreement.1.0.0.json](../../Authoring/master-data/Agreement.1.0.0.json)
 * Link to &rarr; [Generated Schema Agreement.1.0.0.json](../../Generated/master-data/Agreement.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource Agreement.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/master-data/Agreement.1.0.0.json)

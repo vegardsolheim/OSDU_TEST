@@ -11,7 +11,7 @@ These records build the catalog of OSDU JSON extensions tags, which are known to
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
 * Reference value workbook [OSDUJsonExtensions.1.0.0.xlsx](../../ReferenceValues/Published/OSDUJsonExtensions.1.0.0.xlsx)
-* **Migration Guide (M19)** [`osdu:wks:reference-data--OSDUJsonExtensions:1.0.0`](../../Guides/MigrationGuides/M19/OSDUJsonExtensions.1.0.0.md)
+* **Migration Guide (M19)** [`osdu:wks:reference-data--OSDUJsonExtensions:1.0.0`](../../Guides/MigrationGuides/M19/reference-data--OSDUJsonExtensions.1.0.0.md)
 * Link to &rarr; [Authoring Schema OSDUJsonExtensions.1.0.0.json](../../Authoring/reference-data/OSDUJsonExtensions.1.0.0.json)
 * Link to &rarr; [Generated Schema OSDUJsonExtensions.1.0.0.json](../../Generated/reference-data/OSDUJsonExtensions.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource OSDUJsonExtensions.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/OSDUJsonExtensions.1.0.0.json)
