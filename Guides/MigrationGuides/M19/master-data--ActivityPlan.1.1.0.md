@@ -70,8 +70,6 @@ Changes between [osdu:wks:master-data--ActivityPlan:1.1.0](../../../E-R/master-d
 |data.TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID &rarr; [ValueChainStatusType](../../../E-R/reference-data/ValueChainStatusType.1.0.1.md)|string|Value Chain Status Type ID|The stage of business where the record is not acceptable for workflow usage.|Added property|
 |data.TechnicalAssurances[].EffectiveDate|string|Effective Date|Date when the technical assurance determination for this record has taken place|Added property|
 |data.TechnicalAssurances[].Comment|string|Comment|Any additional context to support the determination of technical assurance|Added property|
-|data.WellPlanningActivities[].ObjectReferenceIDs[]|string|Object Reference IDs|Reference to objects that is defined within the context of a wellbore. The WITSML 1.4.1 standard has only one object reference, but a risk may related with multiple objects.|Changes in Format|
-|data.WellPlanningActivities[].RiskIDs[] &rarr; [Risk](../../../E-R/master-data/Risk.1.1.0.md)|string|Risk IDs|A reference to the object that holds the information about the risks that apply to the activity|Changes in Format|
 
 [Back to TOC](#TOC)
 
