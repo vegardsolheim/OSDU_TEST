@@ -9,7 +9,7 @@ A rock sample retrieved from an outcrop or Well.  It can be core, sample cut fro
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--RockSample:1.1.0`
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
-* **Migration Guide (M19)** [`osdu:wks:master-data--RockSample:1.0.0` &rarr; `osdu:wks:master-data--RockSample:1.1.0`](../../Guides/MigrationGuides/M19/RockSample.1.0.0.md)
+* **Migration Guide (M19)** [`osdu:wks:master-data--RockSample:1.0.0` &rarr; `osdu:wks:master-data--RockSample:1.1.0`](../../Guides/MigrationGuides/M19/master-data--RockSample.1.0.0.md)
 * Link to &rarr; Proposal workbook [RockSample.1.1.0.xlsx](../../Proposals/master-data/RockSample.1.1.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema RockSample.1.1.0.json](../../Authoring/master-data/RockSample.1.1.0.json)
 * Link to &rarr; [Generated Schema RockSample.1.1.0.json](../../Generated/master-data/RockSample.1.1.0.json)

@@ -98,7 +98,7 @@ Changes between [osdu:wks:master-data--WellActivity:1.1.0](../../../E-R/master-d
 |data.LastActivityState.ActivityStatusID &rarr; [ActivityStatus](../../../E-R/reference-data/ActivityStatus.1.0.0.md)|string|Activity Status ID|The ActivityStatus is a set of major activity phases that are significant to business stakeholders.|Changes in Parent Type|
 |data.LastActivityState.Remark|string|Remark|An optional remark associated with the ActivityStatus and time interval.|Changes in Parent Type|
 |data.DataQCReviewerName|string|Data QC Reviewer Name|Name of the individual that approved the quality check for the data|Added property|
-|~~data.DataQCName~~|~~string~~|~~Data QC Name~~|~~DEPRECATED: Superseded by DataQCReviewerName (format and FoR changed). Name of the individual that approved the quality check for the data~~|Deprecated|
+|~~data.DataQCName~~|~~string~~|~~Data QC Name~~|~~DEPRECATED: Superseded by DataQCReviewerName (format and x-osdu-frame-of-reference changed). Name of the individual that approved the quality check for the data~~|Deprecated|
 
 [Back to TOC](#TOC)
 

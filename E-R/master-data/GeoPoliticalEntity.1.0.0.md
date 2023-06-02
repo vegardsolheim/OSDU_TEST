@@ -10,7 +10,7 @@ A named geographical area which is defined and administered by an official entit
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * **Superseded by** &rarr; [`osdu:wks:master-data--GeoPoliticalEntity:1.1.0`](GeoPoliticalEntity.1.1.0.md)
-* **Migration Guide (M19)** [`osdu:wks:master-data--GeoPoliticalEntity:1.0.0` &rarr; `osdu:wks:master-data--GeoPoliticalEntity:1.1.0`](../../Guides/MigrationGuides/M19/GeoPoliticalEntity.1.0.0.md)
+* **Migration Guide (M19)** [`osdu:wks:master-data--GeoPoliticalEntity:1.0.0` &rarr; `osdu:wks:master-data--GeoPoliticalEntity:1.1.0`](../../Guides/MigrationGuides/M19/master-data--GeoPoliticalEntity.1.0.0.md)
 * Link to &rarr; [Authoring Schema GeoPoliticalEntity.1.0.0.json](../../Authoring/master-data/GeoPoliticalEntity.1.0.0.json)
 * Link to &rarr; [Generated Schema GeoPoliticalEntity.1.0.0.json](../../Generated/master-data/GeoPoliticalEntity.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource GeoPoliticalEntity.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/master-data/GeoPoliticalEntity.1.0.0.json)

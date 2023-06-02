@@ -10,7 +10,7 @@ An ordered list of indexable elements and/or indexable element pairs of existing
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * **Superseded by** &rarr; [`osdu:wks:work-product-component--SubRepresentation:1.2.0`](SubRepresentation.1.2.0.md)
-* **Migration Guide (M19)** [`osdu:wks:work-product-component--SubRepresentation:1.1.0` &rarr; `osdu:wks:work-product-component--SubRepresentation:1.2.0`](../../Guides/MigrationGuides/M19/SubRepresentation.1.1.0.md)
+* **Migration Guide (M19)** [`osdu:wks:work-product-component--SubRepresentation:1.1.0` &rarr; `osdu:wks:work-product-component--SubRepresentation:1.2.0`](../../Guides/MigrationGuides/M19/work-product-component--SubRepresentation.1.1.0.md)
 * **Migration Guide (M17)** [`osdu:wks:work-product-component--SubRepresentation:1.0.0` &rarr; `osdu:wks:work-product-component--SubRepresentation:1.1.0`](../../Guides/MigrationGuides/M17/SubRepresentation.1.0.0.md)
 * Link to &rarr; Proposal workbook [SubRepresentation.1.1.0.xlsx](../../Proposals/work-product-component/SubRepresentation.1.1.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema SubRepresentation.1.1.0.json](../../Authoring/work-product-component/SubRepresentation.1.1.0.json)

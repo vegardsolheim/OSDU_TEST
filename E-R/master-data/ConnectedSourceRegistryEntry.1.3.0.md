@@ -9,7 +9,7 @@ System-level object containing business and technical metadata for an external O
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--ConnectedSourceRegistryEntry:1.3.0`
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
-* **Migration Guide (M19)** [`osdu:wks:master-data--ConnectedSourceRegistryEntry:1.2.0` &rarr; `osdu:wks:master-data--ConnectedSourceRegistryEntry:1.3.0`](../../Guides/MigrationGuides/M19/ConnectedSourceRegistryEntry.1.2.0.md)
+* **Migration Guide (M19)** [`osdu:wks:master-data--ConnectedSourceRegistryEntry:1.2.0` &rarr; `osdu:wks:master-data--ConnectedSourceRegistryEntry:1.3.0`](../../Guides/MigrationGuides/M19/master-data--ConnectedSourceRegistryEntry.1.2.0.md)
 * Link to &rarr; Proposal workbook [ConnectedSourceRegistryEntry.1.3.0.xlsx](../../Proposals/master-data/ConnectedSourceRegistryEntry.1.3.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema ConnectedSourceRegistryEntry.1.3.0.json](../../Authoring/master-data/ConnectedSourceRegistryEntry.1.3.0.json)
 * Link to &rarr; [Generated Schema ConnectedSourceRegistryEntry.1.3.0.json](../../Generated/master-data/ConnectedSourceRegistryEntry.1.3.0.json)

@@ -10,7 +10,7 @@ A complete description of an Activity Program for a unique or a set of Well(s) a
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * **Superseded by** &rarr; [`osdu:wks:master-data--WellActivityProgram:1.1.0`](WellActivityProgram.1.1.0.md)
-* **Migration Guide (M19)** [`osdu:wks:master-data--WellActivityProgram:1.0.0` &rarr; `osdu:wks:master-data--WellActivityProgram:1.1.0`](../../Guides/MigrationGuides/M19/WellActivityProgram.1.0.0.md)
+* **Migration Guide (M19)** [`osdu:wks:master-data--WellActivityProgram:1.0.0` &rarr; `osdu:wks:master-data--WellActivityProgram:1.1.0`](../../Guides/MigrationGuides/M19/master-data--WellActivityProgram.1.0.0.md)
 * Link to &rarr; Proposal workbook [WellActivityProgram.1.0.0.xlsx](../../Proposals/master-data/WellActivityProgram.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema WellActivityProgram.1.0.0.json](../../Authoring/master-data/WellActivityProgram.1.0.0.json)
 * Link to &rarr; [Generated Schema WellActivityProgram.1.0.0.json](../../Generated/master-data/WellActivityProgram.1.0.0.json)

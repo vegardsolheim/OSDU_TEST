@@ -10,7 +10,7 @@ Structural Model Interpretations related to geometric elements such as faults, h
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * **Superseded by** &rarr; [`osdu:wks:work-product-component--StructuralOrganizationInterpretation:1.2.0`](StructuralOrganizationInterpretation.1.2.0.md)
-* **Migration Guide (M19)** [`osdu:wks:work-product-component--StructuralOrganizationInterpretation:1.1.0` &rarr; `osdu:wks:work-product-component--StructuralOrganizationInterpretation:1.2.0`](../../Guides/MigrationGuides/M19/StructuralOrganizationInterpretation.1.1.0.md)
+* **Migration Guide (M19)** [`osdu:wks:work-product-component--StructuralOrganizationInterpretation:1.1.0` &rarr; `osdu:wks:work-product-component--StructuralOrganizationInterpretation:1.2.0`](../../Guides/MigrationGuides/M19/work-product-component--StructuralOrganizationInterpretation.1.1.0.md)
 * **Migration Guide (M17)** [`osdu:wks:work-product-component--StructuralOrganizationInterpretation:1.0.0` &rarr; `osdu:wks:work-product-component--StructuralOrganizationInterpretation:1.1.0`](../../Guides/MigrationGuides/M17/StructuralOrganizationInterpretation.1.0.0.md)
 * Link to &rarr; Proposal workbook [StructuralOrganizationInterpretation.1.1.0.xlsx](../../Proposals/work-product-component/StructuralOrganizationInterpretation.1.1.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema StructuralOrganizationInterpretation.1.1.0.json](../../Authoring/work-product-component/StructuralOrganizationInterpretation.1.1.0.json)

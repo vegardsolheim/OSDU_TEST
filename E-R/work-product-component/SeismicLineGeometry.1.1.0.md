@@ -11,7 +11,7 @@ The 2D processing geometry of a 2D seismic line.  This is not the navigation (ac
 * Governance Authorities: OSDU
 * Supported formats: `P1/11`, `P1/90`, `csv`
 * **Superseded by** &rarr; [`osdu:wks:work-product-component--SeismicLineGeometry:1.2.0`](SeismicLineGeometry.1.2.0.md)
-* **Migration Guide (M19)** [`osdu:wks:work-product-component--SeismicLineGeometry:1.1.0` &rarr; `osdu:wks:work-product-component--SeismicLineGeometry:1.2.0`](../../Guides/MigrationGuides/M19/SeismicLineGeometry.1.1.0.md)
+* **Migration Guide (M19)** [`osdu:wks:work-product-component--SeismicLineGeometry:1.1.0` &rarr; `osdu:wks:work-product-component--SeismicLineGeometry:1.2.0`](../../Guides/MigrationGuides/M19/work-product-component--SeismicLineGeometry.1.1.0.md)
 * **Migration Guide (M17)** [`osdu:wks:work-product-component--SeismicLineGeometry:1.0.0` &rarr; `osdu:wks:work-product-component--SeismicLineGeometry:1.1.0`](../../Guides/MigrationGuides/M17/SeismicLineGeometry.1.0.0.md)
 * Link to &rarr; Proposal workbook [SeismicLineGeometry.1.1.0.xlsx](../../Proposals/work-product-component/SeismicLineGeometry.1.1.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema SeismicLineGeometry.1.1.0.json](../../Authoring/work-product-component/SeismicLineGeometry.1.1.0.json)

@@ -11,7 +11,7 @@ Interferometric Synthetic Aperture Radar (InSAR) is a representation of surface 
 * Governance Authorities: OSDU
 * Supported formats: `shp`, `tiff`, `pdf`, `csv`
 * **Superseded by** &rarr; [`osdu:wks:work-product-component--ProcessedInSAR:1.2.0`](ProcessedInSAR.1.2.0.md)
-* **Migration Guide (M19)** [`osdu:wks:work-product-component--ProcessedInSAR:1.1.0` &rarr; `osdu:wks:work-product-component--ProcessedInSAR:1.2.0`](../../Guides/MigrationGuides/M19/ProcessedInSAR.1.1.0.md)
+* **Migration Guide (M19)** [`osdu:wks:work-product-component--ProcessedInSAR:1.1.0` &rarr; `osdu:wks:work-product-component--ProcessedInSAR:1.2.0`](../../Guides/MigrationGuides/M19/work-product-component--ProcessedInSAR.1.1.0.md)
 * **Migration Guide (M17)** [`osdu:wks:work-product-component--ProcessedInSAR:1.0.0` &rarr; `osdu:wks:work-product-component--ProcessedInSAR:1.1.0`](../../Guides/MigrationGuides/M17/ProcessedInSAR.1.0.0.md)
 * Link to &rarr; Proposal workbook [ProcessedInSAR.1.1.0.xlsx](../../Proposals/work-product-component/ProcessedInSAR.1.1.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema ProcessedInSAR.1.1.0.json](../../Authoring/work-product-component/ProcessedInSAR.1.1.0.json)

@@ -11,7 +11,7 @@ A representation of the surface positions for each subsurface node in a set of p
 * Governance Authorities: OSDU
 * Supported formats: `P6/11`, `csv`
 * **Superseded by** &rarr; [`osdu:wks:work-product-component--SeismicBinGrid:1.3.0`](SeismicBinGrid.1.3.0.md)
-* **Migration Guide (M19)** [`osdu:wks:work-product-component--SeismicBinGrid:1.2.0` &rarr; `osdu:wks:work-product-component--SeismicBinGrid:1.3.0`](../../Guides/MigrationGuides/M19/SeismicBinGrid.1.2.0.md)
+* **Migration Guide (M19)** [`osdu:wks:work-product-component--SeismicBinGrid:1.2.0` &rarr; `osdu:wks:work-product-component--SeismicBinGrid:1.3.0`](../../Guides/MigrationGuides/M19/work-product-component--SeismicBinGrid.1.2.0.md)
 * **Migration Guide (M17)** [`osdu:wks:work-product-component--SeismicBinGrid:1.1.0` &rarr; `osdu:wks:work-product-component--SeismicBinGrid:1.2.0`](../../Guides/MigrationGuides/M17/SeismicBinGrid.1.1.0.md)
 * Link to &rarr; Proposal workbook [SeismicBinGrid.1.2.0.xlsx](../../Proposals/work-product-component/SeismicBinGrid.1.2.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema SeismicBinGrid.1.2.0.json](../../Authoring/work-product-component/SeismicBinGrid.1.2.0.json)

@@ -10,7 +10,7 @@ Describes the physical structures for a borehole
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * **Superseded by** &rarr; [`osdu:wks:master-data--WellboreArchitecture:1.1.0`](WellboreArchitecture.1.1.0.md)
-* **Migration Guide (M19)** [`osdu:wks:master-data--WellboreArchitecture:1.0.0` &rarr; `osdu:wks:master-data--WellboreArchitecture:1.1.0`](../../Guides/MigrationGuides/M19/WellboreArchitecture.1.0.0.md)
+* **Migration Guide (M19)** [`osdu:wks:master-data--WellboreArchitecture:1.0.0` &rarr; `osdu:wks:master-data--WellboreArchitecture:1.1.0`](../../Guides/MigrationGuides/M19/master-data--WellboreArchitecture.1.0.0.md)
 * Link to &rarr; Proposal workbook [WellboreArchitecture.1.0.0.xlsx](../../Proposals/master-data/WellboreArchitecture.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema WellboreArchitecture.1.0.0.json](../../Authoring/master-data/WellboreArchitecture.1.0.0.json)
 * Link to &rarr; [Generated Schema WellboreArchitecture.1.0.0.json](../../Generated/master-data/WellboreArchitecture.1.0.0.json)

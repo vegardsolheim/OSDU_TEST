@@ -11,7 +11,7 @@ The method used to obtain the saturation measurement values, e.g., Dean Stark, R
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * **Superseded by** &rarr; [`osdu:wks:reference-data--SaturationMethodType:1.0.1`](SaturationMethodType.1.0.1.md)
-* **Migration Guide (M19)** [`osdu:wks:reference-data--SaturationMethodType:1.0.0` &rarr; `osdu:wks:reference-data--SaturationMethodType:1.0.1`](../../Guides/MigrationGuides/M19/SaturationMethodType.1.0.0.md)
+* **Migration Guide (M19)** [`osdu:wks:reference-data--SaturationMethodType:1.0.0` &rarr; `osdu:wks:reference-data--SaturationMethodType:1.0.1`](../../Guides/MigrationGuides/M19/reference-data--SaturationMethodType.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-SaturationMethodType.1.0.0.xlsx](../../Proposals/reference-data/schema-SaturationMethodType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema SaturationMethodType.1.0.0.json](../../Authoring/reference-data/SaturationMethodType.1.0.0.json)
 * Link to &rarr; [Generated Schema SaturationMethodType.1.0.0.json](../../Generated/reference-data/SaturationMethodType.1.0.0.json)

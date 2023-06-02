@@ -11,7 +11,7 @@ Work Product Component describing an individual instance of a wellbore trajector
 * Governance Authorities: OSDU
 * Supported formats: `WITSML`, `P7/17`, `P7/2000`, `LAS2`, `LAS3`, `csv`
 * **Superseded by** &rarr; [`osdu:wks:work-product-component--WellboreTrajectory:1.3.0`](WellboreTrajectory.1.3.0.md)
-* **Migration Guide (M19)** [`osdu:wks:work-product-component--WellboreTrajectory:1.2.0` &rarr; `osdu:wks:work-product-component--WellboreTrajectory:1.3.0`](../../Guides/MigrationGuides/M19/WellboreTrajectory.1.2.0.md)
+* **Migration Guide (M19)** [`osdu:wks:work-product-component--WellboreTrajectory:1.2.0` &rarr; `osdu:wks:work-product-component--WellboreTrajectory:1.3.0`](../../Guides/MigrationGuides/M19/work-product-component--WellboreTrajectory.1.2.0.md)
 * **Migration Guide (M17)** [`osdu:wks:work-product-component--WellboreTrajectory:1.1.0` &rarr; `osdu:wks:work-product-component--WellboreTrajectory:1.2.0`](../../Guides/MigrationGuides/M17/WellboreTrajectory.1.1.0.md)
 * Link to &rarr; Proposal workbook [WellboreTrajectory.1.2.0.xlsx](../../Proposals/work-product-component/WellboreTrajectory.1.2.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema WellboreTrajectory.1.2.0.json](../../Authoring/work-product-component/WellboreTrajectory.1.2.0.json)

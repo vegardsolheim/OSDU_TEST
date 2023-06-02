@@ -10,7 +10,7 @@ Instance of a given activity
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * **Superseded by** &rarr; [`osdu:wks:work-product-component--Activity:1.4.0`](Activity.1.4.0.md)
-* **Migration Guide (M19)** [`osdu:wks:work-product-component--Activity:1.3.0` &rarr; `osdu:wks:work-product-component--Activity:1.4.0`](../../Guides/MigrationGuides/M19/Activity.1.3.0.md)
+* **Migration Guide (M19)** [`osdu:wks:work-product-component--Activity:1.3.0` &rarr; `osdu:wks:work-product-component--Activity:1.4.0`](../../Guides/MigrationGuides/M19/work-product-component--Activity.1.3.0.md)
 * **Migration Guide (M18)** [`osdu:wks:work-product-component--Activity:1.2.0` &rarr; `osdu:wks:work-product-component--Activity:1.3.0`](../../Guides/MigrationGuides/M18/Activity.1.2.0.md)
 * Link to &rarr; Proposal workbook [Activity.1.3.0.xlsx](../../Proposals/work-product-component/Activity.1.3.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema Activity.1.3.0.json](../../Authoring/work-product-component/Activity.1.3.0.json)

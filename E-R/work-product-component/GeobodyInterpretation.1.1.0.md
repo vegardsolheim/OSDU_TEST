@@ -11,7 +11,7 @@ One of potentially many geobody interpretations as a single consistent descripti
 * Governance Authorities: OSDU
 * Supported formats: `RESQML`
 * **Superseded by** &rarr; [`osdu:wks:work-product-component--GeobodyInterpretation:1.2.0`](GeobodyInterpretation.1.2.0.md)
-* **Migration Guide (M19)** [`osdu:wks:work-product-component--GeobodyInterpretation:1.1.0` &rarr; `osdu:wks:work-product-component--GeobodyInterpretation:1.2.0`](../../Guides/MigrationGuides/M19/GeobodyInterpretation.1.1.0.md)
+* **Migration Guide (M19)** [`osdu:wks:work-product-component--GeobodyInterpretation:1.1.0` &rarr; `osdu:wks:work-product-component--GeobodyInterpretation:1.2.0`](../../Guides/MigrationGuides/M19/work-product-component--GeobodyInterpretation.1.1.0.md)
 * **Migration Guide (M17)** [`osdu:wks:work-product-component--GeobodyInterpretation:1.0.0` &rarr; `osdu:wks:work-product-component--GeobodyInterpretation:1.1.0`](../../Guides/MigrationGuides/M17/GeobodyInterpretation.1.0.0.md)
 * Link to &rarr; Proposal workbook [GeobodyInterpretation.1.1.0.xlsx](../../Proposals/work-product-component/GeobodyInterpretation.1.1.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema GeobodyInterpretation.1.1.0.json](../../Authoring/work-product-component/GeobodyInterpretation.1.1.0.json)

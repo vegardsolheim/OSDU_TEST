@@ -10,7 +10,7 @@ Targets (in the geometrical point of view) for a drilling plan
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * **Superseded by** &rarr; [`osdu:wks:master-data--GeometricTargetSet:1.1.0`](GeometricTargetSet.1.1.0.md)
-* **Migration Guide (M19)** [`osdu:wks:master-data--GeometricTargetSet:1.0.0` &rarr; `osdu:wks:master-data--GeometricTargetSet:1.1.0`](../../Guides/MigrationGuides/M19/GeometricTargetSet.1.0.0.md)
+* **Migration Guide (M19)** [`osdu:wks:master-data--GeometricTargetSet:1.0.0` &rarr; `osdu:wks:master-data--GeometricTargetSet:1.1.0`](../../Guides/MigrationGuides/M19/master-data--GeometricTargetSet.1.0.0.md)
 * Link to &rarr; Proposal workbook [GeometricTargetSet.1.0.0.xlsx](../../Proposals/master-data/GeometricTargetSet.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema GeometricTargetSet.1.0.0.json](../../Authoring/master-data/GeometricTargetSet.1.0.0.json)
 * Link to &rarr; [Generated Schema GeometricTargetSet.1.0.0.json](../../Generated/master-data/GeometricTargetSet.1.0.0.json)

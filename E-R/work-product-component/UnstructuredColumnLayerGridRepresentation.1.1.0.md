@@ -10,7 +10,7 @@ Definition of a collection of polyhedra which are only organized by column.
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * **Superseded by** &rarr; [`osdu:wks:work-product-component--UnstructuredColumnLayerGridRepresentation:1.2.0`](UnstructuredColumnLayerGridRepresentation.1.2.0.md)
-* **Migration Guide (M19)** [`osdu:wks:work-product-component--UnstructuredColumnLayerGridRepresentation:1.1.0` &rarr; `osdu:wks:work-product-component--UnstructuredColumnLayerGridRepresentation:1.2.0`](../../Guides/MigrationGuides/M19/UnstructuredColumnLayerGridRepresentation.1.1.0.md)
+* **Migration Guide (M19)** [`osdu:wks:work-product-component--UnstructuredColumnLayerGridRepresentation:1.1.0` &rarr; `osdu:wks:work-product-component--UnstructuredColumnLayerGridRepresentation:1.2.0`](../../Guides/MigrationGuides/M19/work-product-component--UnstructuredColumnLayerGridRepresentation.1.1.0.md)
 * **Migration Guide (M17)** [`osdu:wks:work-product-component--UnstructuredColumnLayerGridRepresentation:1.0.0` &rarr; `osdu:wks:work-product-component--UnstructuredColumnLayerGridRepresentation:1.1.0`](../../Guides/MigrationGuides/M17/UnstructuredColumnLayerGridRepresentation.1.0.0.md)
 * Link to &rarr; Proposal workbook [UnstructuredColumnLayerGridRepresentation.1.1.0.xlsx](../../Proposals/work-product-component/UnstructuredColumnLayerGridRepresentation.1.1.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema UnstructuredColumnLayerGridRepresentation.1.1.0.json](../../Authoring/work-product-component/UnstructuredColumnLayerGridRepresentation.1.1.0.json)

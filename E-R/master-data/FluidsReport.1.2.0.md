@@ -9,7 +9,7 @@ Used to capture an analysis of the drilling mud, completion fluid or other fluid
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--FluidsReport:1.2.0`
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
-* **Migration Guide (M19)** [`osdu:wks:master-data--FluidsReport:1.1.0` &rarr; `osdu:wks:master-data--FluidsReport:1.2.0`](../../Guides/MigrationGuides/M19/FluidsReport.1.1.0.md)
+* **Migration Guide (M19)** [`osdu:wks:master-data--FluidsReport:1.1.0` &rarr; `osdu:wks:master-data--FluidsReport:1.2.0`](../../Guides/MigrationGuides/M19/master-data--FluidsReport.1.1.0.md)
 * Link to &rarr; Proposal workbook [FluidsReport.1.2.0.xlsx](../../Proposals/master-data/FluidsReport.1.2.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema FluidsReport.1.2.0.json](../../Authoring/master-data/FluidsReport.1.2.0.json)
 * Link to &rarr; [Generated Schema FluidsReport.1.2.0.json](../../Generated/master-data/FluidsReport.1.2.0.json)

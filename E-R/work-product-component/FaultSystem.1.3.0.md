@@ -10,7 +10,7 @@ A set of picked faults. In the earth modeling domain this entity corresponds to 
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * **Superseded by** &rarr; [`osdu:wks:work-product-component--FaultSystem:1.4.0`](FaultSystem.1.4.0.md)
-* **Migration Guide (M19)** [`osdu:wks:work-product-component--FaultSystem:1.3.0` &rarr; `osdu:wks:work-product-component--FaultSystem:1.4.0`](../../Guides/MigrationGuides/M19/FaultSystem.1.3.0.md)
+* **Migration Guide (M19)** [`osdu:wks:work-product-component--FaultSystem:1.3.0` &rarr; `osdu:wks:work-product-component--FaultSystem:1.4.0`](../../Guides/MigrationGuides/M19/work-product-component--FaultSystem.1.3.0.md)
 * **Migration Guide (M17)** [`osdu:wks:work-product-component--FaultSystem:1.2.0` &rarr; `osdu:wks:work-product-component--FaultSystem:1.3.0`](../../Guides/MigrationGuides/M17/FaultSystem.1.2.0.md)
 * Link to &rarr; Proposal workbook [FaultSystem.1.3.0.xlsx](../../Proposals/work-product-component/FaultSystem.1.3.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema FaultSystem.1.3.0.json](../../Authoring/work-product-component/FaultSystem.1.3.0.json)

@@ -11,7 +11,7 @@ Soil Gas Monitoring is a type of environmental monitoring. Environment monitorin
 * Governance Authorities: OSDU
 * Supported formats: `csv`, `pdf`
 * **Superseded by** &rarr; [`osdu:wks:work-product-component--SoilGasMonitoring:1.1.0`](SoilGasMonitoring.1.1.0.md)
-* **Migration Guide (M19)** [`osdu:wks:work-product-component--SoilGasMonitoring:1.0.0` &rarr; `osdu:wks:work-product-component--SoilGasMonitoring:1.1.0`](../../Guides/MigrationGuides/M19/SoilGasMonitoring.1.0.0.md)
+* **Migration Guide (M19)** [`osdu:wks:work-product-component--SoilGasMonitoring:1.0.0` &rarr; `osdu:wks:work-product-component--SoilGasMonitoring:1.1.0`](../../Guides/MigrationGuides/M19/work-product-component--SoilGasMonitoring.1.0.0.md)
 * Link to &rarr; Proposal workbook [SoilGasMonitoring.1.0.0.xlsx](../../Proposals/work-product-component/SoilGasMonitoring.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema SoilGasMonitoring.1.0.0.json](../../Authoring/work-product-component/SoilGasMonitoring.1.0.0.json)
 * Link to &rarr; [Generated Schema SoilGasMonitoring.1.0.0.json](../../Generated/work-product-component/SoilGasMonitoring.1.0.0.json)
