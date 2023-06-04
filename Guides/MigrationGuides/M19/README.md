@@ -4,11 +4,19 @@
 
 # Milestone 19 Migration
 
----
+# abstract
+
+* Changed to include compressed/uncompressed byte count &rarr; [AbstractCompressionInfo.1.0.0.md](abstract--AbstractCompressionInfo.1.0.0.md)
+* Changed to include AbstractTechnicalAssurance:1.2.0 &rarr; [AbstractMaster.1.1.0.md](abstract--AbstractMaster.1.1.0.md)
 
 [Back to TOC](#TOC)
 
 # dataset
+
+* include AbstractCompressionInfo:1.1.0 and some new properties &rarr; [FileCollection.Bluware.OpenVDS.1.0.0.md](dataset--FileCollection.Bluware.OpenVDS.1.0.0.md)
+* include AbstractCompressionInfo:1.1.0 &rarr; [FileCollection.SEGD.1.0.0.md](dataset--FileCollection.SEGD.1.0.0.md)
+* include AbstractCompressionInfo:1.1.0 &rarr; [FileCollection.SEGY.1.0.0.md](dataset--FileCollection.SEGY.1.0.0.md)
+* include AbstractCompressionInfo:1.1.0 &rarr; [FileCollection.Slb.OpenZGY.1.0.0.md](dataset--FileCollection.Slb.OpenZGY.1.0.0.md)
 
 ---
 
