@@ -9,7 +9,7 @@ Scheduling, data fetch, and ingestion configuration for automated jobs against a
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--ConnectedSourceDataJob:1.4.0`
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
-* **Migration Guide (M19)** [`osdu:wks:master-data--ConnectedSourceDataJob:1.3.0` &rarr; `osdu:wks:master-data--ConnectedSourceDataJob:1.4.0`](../../Guides/MigrationGuides/M19/ConnectedSourceDataJob.1.3.0.md)
+* **Migration Guide (M19)** [`osdu:wks:master-data--ConnectedSourceDataJob:1.3.0` &rarr; `osdu:wks:master-data--ConnectedSourceDataJob:1.4.0`](../../Guides/MigrationGuides/M19/master-data--ConnectedSourceDataJob.1.3.0.md)
 * Link to &rarr; Proposal workbook [ConnectedSourceDataJob.1.4.0.xlsx](../../Proposals/master-data/ConnectedSourceDataJob.1.4.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema ConnectedSourceDataJob.1.4.0.json](../../Authoring/master-data/ConnectedSourceDataJob.1.4.0.json)
 * Link to &rarr; [Generated Schema ConnectedSourceDataJob.1.4.0.json](../../Generated/master-data/ConnectedSourceDataJob.1.4.0.json)

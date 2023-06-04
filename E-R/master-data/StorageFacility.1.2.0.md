@@ -9,7 +9,7 @@ A generic storage facility for e.g., core and rock or fluid samples, seismic tap
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--StorageFacility:1.2.0`
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
-* **Migration Guide (M19)** [`osdu:wks:master-data--StorageFacility:1.1.0` &rarr; `osdu:wks:master-data--StorageFacility:1.2.0`](../../Guides/MigrationGuides/M19/StorageFacility.1.1.0.md)
+* **Migration Guide (M19)** [`osdu:wks:master-data--StorageFacility:1.1.0` &rarr; `osdu:wks:master-data--StorageFacility:1.2.0`](../../Guides/MigrationGuides/M19/master-data--StorageFacility.1.1.0.md)
 * Link to &rarr; Proposal workbook [StorageFacility.1.2.0.xlsx](../../Proposals/master-data/StorageFacility.1.2.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema StorageFacility.1.2.0.json](../../Authoring/master-data/StorageFacility.1.2.0.json)
 * Link to &rarr; [Generated Schema StorageFacility.1.2.0.json](../../Generated/master-data/StorageFacility.1.2.0.json)

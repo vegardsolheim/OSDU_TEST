@@ -11,7 +11,7 @@ Given a kind (via the Code/id), list the SchemaUpgradeSpecification ids, to whic
 * Governance Authorities: OSDU
 * Reference value type, governance model: LOCAL
 * Reference value workbook [SchemaUpgradeChain.1.0.0.xlsx](../../ReferenceValues/Authoring/SchemaUpgradeChain.1.0.0.xlsx)
-* **Migration Guide (M19)** [`osdu:wks:reference-data--SchemaUpgradeChain:1.0.0`](../../Guides/MigrationGuides/M19/SchemaUpgradeChain.1.0.0.md)
+* **Migration Guide (M19)** [`osdu:wks:reference-data--SchemaUpgradeChain:1.0.0`](../../Guides/MigrationGuides/M19/reference-data--SchemaUpgradeChain.1.0.0.md)
 * **Migration Guide (M18)** [`osdu:wks:reference-data--SchemaUpgradeChain:1.0.0`](../../Guides/MigrationGuides/M18/SchemaUpgradeChain.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-SchemaUpgradeChain.1.0.0.xlsx](../../Proposals/reference-data/schema-SchemaUpgradeChain.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema SchemaUpgradeChain.1.0.0.json](../../Authoring/reference-data/SchemaUpgradeChain.1.0.0.json)

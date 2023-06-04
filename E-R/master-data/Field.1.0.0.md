@@ -10,7 +10,7 @@ A mineral deposit that has been exploited for commercial purposes.
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * **Superseded by** &rarr; [`osdu:wks:master-data--Field:1.1.0`](Field.1.1.0.md)
-* **Migration Guide (M19)** [`osdu:wks:master-data--Field:1.0.0` &rarr; `osdu:wks:master-data--Field:1.1.0`](../../Guides/MigrationGuides/M19/Field.1.0.0.md)
+* **Migration Guide (M19)** [`osdu:wks:master-data--Field:1.0.0` &rarr; `osdu:wks:master-data--Field:1.1.0`](../../Guides/MigrationGuides/M19/master-data--Field.1.0.0.md)
 * Link to &rarr; [Authoring Schema Field.1.0.0.json](../../Authoring/master-data/Field.1.0.0.json)
 * Link to &rarr; [Generated Schema Field.1.0.0.json](../../Generated/master-data/Field.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource Field.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/master-data/Field.1.0.0.json)

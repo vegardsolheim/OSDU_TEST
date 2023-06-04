@@ -11,7 +11,7 @@ The general geometrical layout of sources and receivers in a seismic acquisition
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
 * Reference value workbook [SeismicGeometryType.1.0.2.xlsx](../../ReferenceValues/Published/SeismicGeometryType.1.0.2.xlsx)
-* **Migration Guide (M19)** [`osdu:wks:reference-data--SeismicGeometryType:1.0.1` &rarr; `osdu:wks:reference-data--SeismicGeometryType:1.0.2`](../../Guides/MigrationGuides/M19/SeismicGeometryType.1.0.1.md)
+* **Migration Guide (M19)** [`osdu:wks:reference-data--SeismicGeometryType:1.0.1` &rarr; `osdu:wks:reference-data--SeismicGeometryType:1.0.2`](../../Guides/MigrationGuides/M19/reference-data--SeismicGeometryType.1.0.1.md)
 * Link to &rarr; Proposal workbook [schema-SeismicGeometryType.1.0.2.xlsx](../../Proposals/reference-data/schema-SeismicGeometryType.1.0.2.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema SeismicGeometryType.1.0.2.json](../../Authoring/reference-data/SeismicGeometryType.1.0.2.json)
 * Link to &rarr; [Generated Schema SeismicGeometryType.1.0.2.json](../../Generated/reference-data/SeismicGeometryType.1.0.2.json)

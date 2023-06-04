@@ -333,10 +333,10 @@ class Report(object):
         is_deprecated = dependency.get('isDeprecated', False)
         notes = ['Deprecated'] if is_deprecated else []
         how = None
-        if entity_version == target_entity_type:
+        if entity_version == target_entity_type:  # this includes versions, never happens with relationships.
             how = 'Included by'
-        elif entity_name.split(Constants.SEPARATOR_UNESCAPED)[-1] == target or (
-                target == Constants.ANY_OBJECT and target_group == self.group_type):
+        elif entity_name == target_entity_type or \
+                (target == Constants.ANY_OBJECT and target_group == self.group_type):
             if dependency.get(Constants.X_SIDE_CAR, False):
                 how = 'Side-Car extension'
             else:
