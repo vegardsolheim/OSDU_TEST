@@ -375,6 +375,7 @@ QualityAssessmentMethod  →  NameAlias[].DefinitionOrganisationID
 QualityAssessmentState  →  NameAlias[].DefinitionOrganisationID
 QualityDataRule  →  NameAlias[].DefinitionOrganisationID
 QualityDataRuleSet  →  NameAlias[].DefinitionOrganisationID
+QualityDataRuleStatus  →  NameAlias[].DefinitionOrganisationID
 QuantitativeAccuracyBand  →  NameAlias[].DefinitionOrganisationID
 ReasonTripType  →  NameAlias[].DefinitionOrganisationID
 ReferenceValueUpgradeLookUp  →  NameAlias[].DefinitionOrganisationID

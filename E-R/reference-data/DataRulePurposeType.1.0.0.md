@@ -11,6 +11,7 @@ Reference value used by QualityDataRule to indicate the purpose and expected rea
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
 * Reference value workbook [DataRulePurposeType.1.0.0.xlsx](../../ReferenceValues/Published/DataRulePurposeType.1.0.0.xlsx)
+* **Migration Guide (M19)** [`osdu:wks:reference-data--DataRulePurposeType:1.0.0`](../../Guides/MigrationGuides/M19/reference-data--DataRulePurposeType.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-DataRulePurposeType.1.0.0.xlsx](../../Proposals/reference-data/schema-DataRulePurposeType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema DataRulePurposeType.1.0.0.json](../../Authoring/reference-data/DataRulePurposeType.1.0.0.json)
 * Link to &rarr; [Generated Schema DataRulePurposeType.1.0.0.json](../../Generated/reference-data/DataRulePurposeType.1.0.0.json)
@@ -131,12 +132,13 @@ Reference value used by QualityDataRule to indicate the purpose and expected rea
 
 * Status: Published
 * Governance: FIXED
-* The table below shows all 3 values in the reference-values repository's manifest.
+* The table below shows all 4 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [DataRulePurposeType](../../ReferenceValues/Manifests/reference-data/FIXED/DataRulePurposeType.1.0.0.json).
 * Link to the reference value workbook for &rarr; [DataRulePurposeType.1.0.0.xlsx](../../ReferenceValues/Published/DataRulePurposeType.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--DataRulePurposeType:`|Code|Name|Alias|Description|NameAlias|ID|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|Critical|Critical|Critical|-|Failing to pass the QualityDataRule causes a critical concern on the record in question.|-|-|Workbook ReferenceValues/Published/DataRulePurposeType.1.0.0.xlsx; commit SHA 32412fc9.|2023-06-05T10:07:50+00:00|
 |Error|Error|Error|-|Failing to pass the QualityDataRule causes an error.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"ERROR"<br>&nbsp;&nbsp;}<br>]|Error|Workbook Published/DataRulePurposeType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
 |Information|Information|Information|-|Failing to pass the QualityDataRule is informational only.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"INFORMATION"<br>&nbsp;&nbsp;}<br>]|Information|Workbook Published/DataRulePurposeType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
 |Warning|Warning|Warning|-|Failing to pass the QualityDataRule causes a warning.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"WARN"<br>&nbsp;&nbsp;}<br>]|Warning|Workbook Published/DataRulePurposeType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|

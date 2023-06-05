@@ -441,6 +441,7 @@
   "osdu:wks:reference-data--QualityDataRuleSet:1.0.0": "PUBLISHED",
   "osdu:wks:reference-data--QualityDataRuleSet:2.0.0": "PUBLISHED",
   "osdu:wks:reference-data--QualityDataRuleSet:2.1.0": "DEVELOPMENT",
+  "osdu:wks:reference-data--QualityDataRuleStatus:1.0.0": "DEVELOPMENT",
   "osdu:wks:reference-data--QuantitativeAccuracyBand:1.0.0": "PUBLISHED",
   "osdu:wks:reference-data--ReasonTripType:1.0.0": "PUBLISHED",
   "osdu:wks:reference-data--ReferenceValueUpgradeLookUp:1.0.0": "PUBLISHED",

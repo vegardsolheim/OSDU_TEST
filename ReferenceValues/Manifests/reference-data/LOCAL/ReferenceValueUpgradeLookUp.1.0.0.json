@@ -1778,6 +1778,12 @@
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
             }
           ],
+          "osdu:wks:work-product-component--DataQuality:2.0.0": [
+            {
+              "Path": "data.GeoContexts[].GeoTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+            }
+          ],
           "osdu:wks:work-product-component--Document:1.0.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
@@ -2726,12 +2732,6 @@
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
             }
           ],
-          "osdu:wks:work-product-component--TubularExternalComponent:1.1.0": [
-            {
-              "Path": "data.GeoContexts[].GeoTypeID",
-              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
-            }
-          ],
           "osdu:wks:work-product-component--TubularUmbilical:1.0.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
@@ -2739,12 +2739,6 @@
             }
           ],
           "osdu:wks:work-product-component--TubularUmbilical:1.1.0": [
-            {
-              "Path": "data.GeoContexts[].GeoTypeID",
-              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
-            }
-          ],
-          "osdu:wks:work-product-component--TubularUmbilical:1.2.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
@@ -2961,8 +2955,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA d9682b91.",
-        "CommitDate": "2023-05-31T16:00:36+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA a5bafb66.",
+        "CommitDate": "2023-06-05T10:08:13+00:00"
       }
     },
     {
@@ -4020,6 +4014,16 @@
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
             }
           ],
+          "osdu:wks:work-product-component--DataQuality:2.0.0": [
+            {
+              "Path": "data.SpatialPoint.QuantitativeAccuracyBandID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            },
+            {
+              "Path": "data.SpatialArea.QuantitativeAccuracyBandID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
+          ],
           "osdu:wks:work-product-component--Document:1.0.0": [
             {
               "Path": "data.SpatialPoint.QuantitativeAccuracyBandID",
@@ -5688,16 +5692,6 @@
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
             }
           ],
-          "osdu:wks:work-product-component--TubularExternalComponent:1.1.0": [
-            {
-              "Path": "data.SpatialPoint.QuantitativeAccuracyBandID",
-              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
-            },
-            {
-              "Path": "data.SpatialArea.QuantitativeAccuracyBandID",
-              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
-            }
-          ],
           "osdu:wks:work-product-component--TubularUmbilical:1.0.0": [
             {
               "Path": "data.SpatialPoint.QuantitativeAccuracyBandID",
@@ -5709,16 +5703,6 @@
             }
           ],
           "osdu:wks:work-product-component--TubularUmbilical:1.1.0": [
-            {
-              "Path": "data.SpatialPoint.QuantitativeAccuracyBandID",
-              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
-            },
-            {
-              "Path": "data.SpatialArea.QuantitativeAccuracyBandID",
-              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
-            }
-          ],
-          "osdu:wks:work-product-component--TubularUmbilical:1.2.0": [
             {
               "Path": "data.SpatialPoint.QuantitativeAccuracyBandID",
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
@@ -6079,8 +6063,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA d9682b91.",
-        "CommitDate": "2023-05-31T16:00:36+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA a5bafb66.",
+        "CommitDate": "2023-06-05T10:08:13+00:00"
       }
     },
     {

@@ -67,14 +67,14 @@ class "Reference Data Relationships" <<reference-data>> {
 ==
 "data.Artefacts[].RoleID" → ArtefactRole
 ==
-"data.AssessmentResults[].AssessmentStateID" → QualityAssessmentState
-"data.AssessmentResults[].DataRuleID" → QualityDataRule
-==
 "data.DataRuleSetID" → QualityDataRuleSet
+==
+"data.DataRules[].AssessmentResults[].AssessmentStateID" → QualityAssessmentState
 ==
 "data.DataRules[].DataRuleDimensionTypeID" → DataRuleDimensionType
 "data.DataRules[].DataRuleID" → QualityDataRule
 "data.DataRules[].DataRulePurposeTypeID" → DataRulePurposeType
+"data.DataRules[].StatusID" → QualityDataRuleStatus
 ==
 "data.DimensionMetrics[].DataRuleDimensionTypeID" → DataRuleDimensionType
 ==

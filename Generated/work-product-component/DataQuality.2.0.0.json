@@ -94,7 +94,7 @@
           "$ref": "../abstract/AbstractCommonResources.1.0.0.json"
         },
         {
-          "$ref": "../abstract/AbstractWPCGroupType.1.1.0.json"
+          "$ref": "../abstract/AbstractWPCGroupType.1.2.0.json"
         },
         {
           "$ref": "../abstract/AbstractWorkProductComponent.1.1.0.json"
@@ -213,57 +213,54 @@
                         "EntityType": "DataRuleDimensionType"
                       }
                     ]
-                  }
-                },
-                "required": [
-                  "DataRuleID"
-                ]
-              }
-            },
-            "AssessmentResults": {
-              "type": "array",
-              "description": "The assessment results for each rule.",
-              "x-osdu-indexing": {
-                "type": "nested"
-              },
-              "items": {
-                "type": "object",
-                "title": "AssessmentResult",
-                "description": "The assessment of an executed QualityDataRule.",
-                "properties": {
-                  "DataRuleID": {
+                  },
+                  "StatusID": {
                     "type": "string",
-                    "title": "Data Rule ID",
-                    "description": "The reference to the individual QualityDataRule record ID, mandatory.",
-                    "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-QualityDataRule:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                    "title": "Status ID",
+                    "description": "The rules evaluation status, e.g., Active, Inactive, Development.",
+                    "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-QualityDataRuleStatus:[\\w\\-\\.\\:\\%]+:[0-9]*$",
                     "x-osdu-relationship": [
                       {
                         "GroupType": "reference-data",
-                        "EntityType": "QualityDataRule"
+                        "EntityType": "QualityDataRuleStatus"
                       }
                     ]
                   },
-                  "ExecutionTime": {
-                    "type": "number",
-                    "description": "The time it took to perform the assessment of this rule.",
-                    "example": "23 ms",
-                    "x-osdu-frame-of-reference": "UOM:time"
-                  },
-                  "AssessmentStateID": {
-                    "type": "string",
-                    "title": "Assessment State ID",
-                    "description": "The assessment state for this rule.",
-                    "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-QualityAssessmentState:[\\w\\-\\.\\:\\%]+:[0-9]*$",
-                    "x-osdu-relationship": [
-                      {
-                        "GroupType": "reference-data",
-                        "EntityType": "QualityAssessmentState"
+                  "AssessmentResults": {
+                    "type": "array",
+                    "description": "The assessment results for this this rule.",
+                    "x-osdu-indexing": {
+                      "type": "nested"
+                    },
+                    "items": {
+                      "type": "object",
+                      "title": "AssessmentResult",
+                      "description": "The assessment of an executed QualityDataRule.",
+                      "properties": {
+                        "ExecutionTime": {
+                          "type": "number",
+                          "description": "The time it took to perform the assessment of this rule.",
+                          "example": "23 ms",
+                          "x-osdu-frame-of-reference": "UOM:time"
+                        },
+                        "AssessmentStateID": {
+                          "type": "string",
+                          "title": "Assessment State ID",
+                          "description": "The assessment state for this rule.",
+                          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-QualityAssessmentState:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                          "x-osdu-relationship": [
+                            {
+                              "GroupType": "reference-data",
+                              "EntityType": "QualityAssessmentState"
+                            }
+                          ]
+                        },
+                        "ExtensionProperties": {
+                          "type": "object",
+                          "description": "An extension point to add parameters, which are not searchable."
+                        }
                       }
-                    ]
-                  },
-                  "ExtensionProperties": {
-                    "type": "object",
-                    "description": "An extension point to add parameters, which are not searchable."
+                    }
                   }
                 },
                 "required": [
@@ -370,7 +367,7 @@
   "x-osdu-inheriting-from-kind": [
     {
       "name": "WorkProductComponent",
-      "kind": "osdu:wks:AbstractWPCGroupType:1.1.0"
+      "kind": "osdu:wks:AbstractWPCGroupType:1.2.0"
     }
   ]
 }

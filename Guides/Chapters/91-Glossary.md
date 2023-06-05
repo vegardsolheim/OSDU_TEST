@@ -439,8 +439,8 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
     &rarr; _See also_ [OSDU Platform](#OSDU-Platform).
 <a name="Data-Quality"></a>
 * **Data Quality**<br>
-  (OSDU entity type **DataQuality** in group-type work-product-component) Description: _This is used to store result from a run of Data Quality Metric Evaluation engine. Captures summary information, such as which Business rule-set(s) and rule(s) have been used, when this was run and by whom. Detailed result (such as which rule failed, for which meta data item and what was offending value causing the rule to fail) is meant to be made available in a file that is linked to this work-product component. Through Lineage Assertion, this can relate to the entities which were used for the run of Evaluation engine, such as a collection of wells whose meta data were inspected by using a set of rules._<br>
-    &rarr; _OSDU types/schemas:_ [work-product-component--DataQuality](../../E-R/work-product-component/DataQuality.1.2.0.md)
+  (OSDU entity type **DataQuality** in group-type work-product-component) Description: _This is used to store result from a run of Data Quality Metric Evaluation engine. Captures summary information, such as which rule-set(s) and rule(s) have been used, when this was run and by whom. Detailed result (such as which rule failed, for which meta data item and what was offending value causing the rule to fail) is meant to be made available in a file that is linked to this work-product component. Through Lineage Assertion, this can relate to the entities which were used for the run of Evaluation engine, such as a collection of wells whose meta data were inspected by using a set of rules._<br>
+    &rarr; _OSDU types/schemas:_ [work-product-component--DataQuality](../../E-R/work-product-component/DataQuality.2.0.0.md)
 <a name="Data-Rule-Dimension-Type"></a>
 * **Data Rule Dimension Type**<br>
   (OSDU entity type **DataRuleDimensionType** in group-type reference-data) Description: _A set of data quality rules to assess a specific aspect in the trustworthiness of data._<br>
@@ -1672,6 +1672,14 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Qualitative Spatial Accuracy Type**<br>
   (OSDU entity type **QualitativeSpatialAccuracyType** in group-type reference-data) Description: _The level of confidence that the spatial feature is correctly located._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--QualitativeSpatialAccuracyType](../../E-R/reference-data/QualitativeSpatialAccuracyType.1.0.0.md)
+<a name="Quality-Assessment-Method"></a>
+* **Quality Assessment Method**<br>
+  (OSDU entity type **QualityAssessmentMethod** in group-type reference-data) Description: _Platform-known assessment method types with their descriptions._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--QualityAssessmentMethod](../../E-R/reference-data/QualityAssessmentMethod.1.0.0.md)
+<a name="Quality-Assessment-State"></a>
+* **Quality Assessment State**<br>
+  (OSDU entity type **QualityAssessmentState** in group-type reference-data) Description: _A tri-state reference value capturing Quality assessments: Passed, Failed or Unevaluated._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--QualityAssessmentState](../../E-R/reference-data/QualityAssessmentState.1.0.0.md)
 <a name="Quality-Data-Rule"></a>
 * **Quality Data Rule**<br>
   (OSDU entity type **QualityDataRule** in group-type reference-data) Description: _Generic reference object quality rule_<br>
@@ -1679,7 +1687,11 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Quality-Data-Rule-Set"></a>
 * **Quality Data Rule Set**<br>
   (OSDU entity type **QualityDataRuleSet** in group-type reference-data) Description: _A set of data quality rules to assess a specific aspect in the trustworthiness of data._<br>
-    &rarr; _OSDU types/schemas:_ [reference-data--QualityDataRuleSet](../../E-R/reference-data/QualityDataRuleSet.2.0.0.md)
+    &rarr; _OSDU types/schemas:_ [reference-data--QualityDataRuleSet](../../E-R/reference-data/QualityDataRuleSet.2.1.0.md)
+<a name="Quality-Data-Rule-Status"></a>
+* **Quality Data Rule Status**<br>
+  (OSDU entity type **QualityDataRuleStatus** in group-type reference-data) Description: _The status of a QualityDataRule in assessments controlling whether or not the rule is evaluated or under development._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--QualityDataRuleStatus](../../E-R/reference-data/QualityDataRuleStatus.1.0.0.md)
 <a name="Quantitative-Accuracy-Band"></a>
 * **Quantitative Accuracy Band**<br>
   (OSDU entity type **QuantitativeAccuracyBand** in group-type reference-data) Description: _A number to express the proximity of a measurement to the true value._<br>

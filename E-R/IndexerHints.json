@@ -2237,6 +2237,9 @@
     "data.NameAlias[]": "nested",
     "data.DataRules[]": "object"
   },
+  "osdu:wks:reference-data--QualityDataRuleStatus:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
   "osdu:wks:reference-data--QuantitativeAccuracyBand:1.0.0": {
     "data.NameAlias[]": "nested"
   },
@@ -2844,14 +2847,14 @@
   "osdu:wks:work-product-component--DataQuality:2.0.0": {
     "data.Artefacts[]": "flattened",
     "data.TechnicalAssurances[]": "nested",
-    "data.TechnicalAssurances[].Reviewers[]": "object",
+    "data.TechnicalAssurances[].Reviewers[]": "flattened",
     "data.TechnicalAssurances[].AcceptableUsage[]": "flattened",
     "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened",
     "data.NameAliases[]": "nested",
     "data.GeoContexts[]": "nested",
     "data.LineageAssertions[]": "flattened",
     "data.DataRules[]": "nested",
-    "data.AssessmentResults[]": "nested",
+    "data.DataRules[].AssessmentResults[]": "nested",
     "data.DimensionMetrics[]": "nested"
   },
   "osdu:wks:work-product-component--Document:1.0.0": {

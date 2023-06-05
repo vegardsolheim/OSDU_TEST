@@ -24,7 +24,7 @@ skinparam class {
 }
 package "QualityDataRuleSet Referenced-by View" <<rectangle>>
 {
-class "<size:16>QualityDataRuleSet</size>" as QualityDataRuleSet <<reference-data>>
+class "<size:24>QualityDataRuleSet</size>" as QualityDataRuleSet <<reference-data>>
 left to right direction
 class "QualityDataRuleSet" <<reference-data>>
 package "abstract Entities" as Abstract <<frame>>

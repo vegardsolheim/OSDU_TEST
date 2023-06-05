@@ -24,13 +24,111 @@ skinparam class {
 }
 package "QualityDataRuleSet Referenced-by View" <<rectangle>>
 {
-class "<size:16>QualityDataRuleSet</size>" as QualityDataRuleSet <<reference-data>>
+class "<size:24>QualityDataRuleSet</size>" as QualityDataRuleSet <<reference-data>>
 left to right direction
 class "QualityDataRuleSet" <<reference-data>>
 package "abstract Entities" as Abstract <<frame>>
 {
 abstract "AbstractBusinessRule" <<abstract>> {
 DataQuality  →  BusinessRules.DataRuleSets[].DataRuleSetID
+}
+abstract "AbstractMaster" <<Abstraction>> {
+ActivityPlan  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
+ActivityPlan  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
+ActivityTemplate  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
+ActivityTemplate  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
+ActivityTemplateArc  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
+ActivityTemplateArc  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
+Agreement  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
+Agreement  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
+BHARun  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
+BHARun  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
+Basin  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
+Basin  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
+BoundaryFeature  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
+BoundaryFeature  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
+CasingDesign  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
+CasingDesign  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
+ConnectedSourceDataJob  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
+ConnectedSourceDataJob  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
+ConnectedSourceRegistryEntry  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
+ConnectedSourceRegistryEntry  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
+Coring  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
+Coring  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
+EvaluationPlan  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
+EvaluationPlan  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
+Field  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
+Field  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
+FluidsProgram  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
+FluidsProgram  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
+FluidsReport  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
+FluidsReport  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
+GeoPoliticalEntity  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
+GeoPoliticalEntity  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
+GeometricTargetSet  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
+GeometricTargetSet  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
+HoleSection  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
+HoleSection  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
+IsolatedInterval  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
+IsolatedInterval  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
+ModelFeature  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
+ModelFeature  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
+OperationsReport  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
+OperationsReport  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
+Organisation  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
+Organisation  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
+PerforationInterval  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
+PerforationInterval  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
+PerforationJob  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
+PerforationJob  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
+PlannedCementJob  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
+PlannedCementJob  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
+Play  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
+Play  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
+Prospect  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
+Prospect  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
+ReferenceLevel  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
+ReferenceLevel  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
+Rig  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
+Rig  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
+RigUtilization  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
+RigUtilization  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
+Risk  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
+Risk  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
+RockSample  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
+RockSample  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
+RockVolumeFeature  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
+RockVolumeFeature  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
+Seismic2DInterpretationSet  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
+Seismic2DInterpretationSet  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
+Seismic3DInterpretationSet  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
+Seismic3DInterpretationSet  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
+SeismicAcquisitionSurvey  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
+SeismicAcquisitionSurvey  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
+SeismicProcessingProject  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
+SeismicProcessingProject  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
+StorageFacility  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
+StorageFacility  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
+SurveyProgram  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
+SurveyProgram  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
+Well  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
+Well  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
+WellActivity  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
+WellActivity  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
+WellActivityProgram  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
+WellActivityProgram  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
+WellBarrierElementTest  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
+WellBarrierElementTest  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
+WellPlanningWell  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
+WellPlanningWell  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
+WellPlanningWellbore  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
+WellPlanningWellbore  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
+Wellbore  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
+Wellbore  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
+WellboreArchitecture  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
+WellboreArchitecture  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
+WellboreOpening  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
+WellboreOpening  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
 }
 abstract "AbstractWPCGroupType" <<Abstraction>> {
 Activity  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
@@ -123,6 +221,8 @@ SeismicLineGeometry  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRul
 SeismicLineGeometry  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
 SeismicTraceData  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
 SeismicTraceData  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
+SoilGasMonitoring  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
+SoilGasMonitoring  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
 StratigraphicColumn  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
 StratigraphicColumn  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
 StratigraphicColumnRankInterpretation  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID

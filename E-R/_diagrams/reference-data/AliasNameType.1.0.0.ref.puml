@@ -276,6 +276,7 @@ QualityAssessmentMethod  →  NameAlias[].AliasNameTypeID
 QualityAssessmentState  →  NameAlias[].AliasNameTypeID
 QualityDataRule  →  NameAlias[].AliasNameTypeID
 QualityDataRuleSet  →  NameAlias[].AliasNameTypeID
+QualityDataRuleStatus  →  NameAlias[].AliasNameTypeID
 QuantitativeAccuracyBand  →  NameAlias[].AliasNameTypeID
 ReasonTripType  →  NameAlias[].AliasNameTypeID
 ReferenceValueUpgradeLookUp  →  NameAlias[].AliasNameTypeID

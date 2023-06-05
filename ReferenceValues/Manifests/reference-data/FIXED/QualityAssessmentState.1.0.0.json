@@ -81,6 +81,33 @@
         "Source": "Workbook ReferenceValues/Authoring/QualityAssessmentState.1.0.0.xlsx; commit SHA a65aca80.",
         "CommitDate": "2023-05-11T15:08:47+00:00"
       }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--QualityAssessmentState:Error",
+      "kind": "osdu:wks:reference-data--QualityAssessmentState:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Error",
+        "Description": "The QualityDataRule is not understandable to produce assessment results.",
+        "Code": "Error",
+        "Source": "Workbook ReferenceValues/Authoring/QualityAssessmentState.1.0.0.xlsx; commit SHA 32412fc9.",
+        "CommitDate": "2023-06-05T10:07:50+00:00"
+      }
     }
   ]
 }

@@ -99,6 +99,33 @@
         "Source": "Workbook Published/DataRulePurposeType.1.0.0.xlsx; commit SHA c1d72417.",
         "CommitDate": "2021-03-16T11:23:02+01:00"
       }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--DataRulePurposeType:Critical",
+      "kind": "osdu:wks:reference-data--DataRulePurposeType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Critical",
+        "Description": "Failing to pass the QualityDataRule causes a critical concern on the record in question.",
+        "Code": "Critical",
+        "Source": "Workbook ReferenceValues/Published/DataRulePurposeType.1.0.0.xlsx; commit SHA 32412fc9.",
+        "CommitDate": "2023-06-05T10:07:50+00:00"
+      }
     }
   ]
 }

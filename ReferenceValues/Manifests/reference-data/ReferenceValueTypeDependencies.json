@@ -215,6 +215,7 @@
     "QualityAssessmentState.1.0.0",
     "QualityDataRule.1.1.0",
     "QualityDataRuleSet.2.1.0",
+    "QualityDataRuleStatus.1.0.0",
     "QuantitativeAccuracyBand.1.0.0",
     "ReasonTripType.1.0.0",
     "RepresentationRole.1.0.0",
