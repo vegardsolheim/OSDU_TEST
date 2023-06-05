@@ -56,125 +56,131 @@
         "DataRulePurposeTypeID": "namespace:reference-data--DataRulePurposeType:Warning:",
         "DataRuleStatement": "HydrogenIndex should not be negative",
         "Weight": 0.075,
-        "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Validity:"
+        "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Validity:",
+        "AssessmentResults": [
+          {
+            "ExecutionTime": 23.0,
+            "AssessmentStateID": "namespace:reference-data--QualityAssessmentState:Pass:",
+            "ExtensionProperties": {}
+          }
+        ]
       },
       {
         "DataRuleID": "namespace:reference-data--QualityDataRule:CGG.ValidityOI:",
         "DataRulePurposeTypeID": "namespace:reference-data--DataRulePurposeType:Warning:",
         "DataRuleStatement": "OxygenIndex should not be outside allowed range",
         "Weight": 0.075,
-        "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Validity:"
+        "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Validity:",
+        "AssessmentResults": [
+          {
+            "ExecutionTime": 23.0,
+            "AssessmentStateID": "namespace:reference-data--QualityAssessmentState:Pass:",
+            "ExtensionProperties": {}
+          }
+        ]
       },
       {
         "DataRuleID": "namespace:reference-data--QualityDataRule:CGG.ValidityPI:",
         "DataRulePurposeTypeID": "namespace:reference-data--DataRulePurposeType:Warning:",
         "DataRuleStatement": "ProductionIndex should not be outside allowed range",
         "Weight": 0.075,
-        "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Validity:"
+        "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Validity:",
+        "AssessmentResults": [
+          {
+            "ExecutionTime": 23.0,
+            "AssessmentStateID": "namespace:reference-data--QualityAssessmentState:Pass:",
+            "ExtensionProperties": {}
+          }
+        ]
       },
       {
         "DataRuleID": "namespace:reference-data--QualityDataRule:CGG.ValidityS1:",
         "DataRulePurposeTypeID": "namespace:reference-data--DataRulePurposeType:Warning:",
         "DataRuleStatement": "S1 should not be outside allowed range",
         "Weight": 0.075,
-        "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Validity:"
+        "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Validity:",
+        "AssessmentResults": [
+          {
+            "ExecutionTime": 23.0,
+            "AssessmentStateID": "namespace:reference-data--QualityAssessmentState:Pass:",
+            "ExtensionProperties": {}
+          }
+        ]
       },
       {
         "DataRuleID": "namespace:reference-data--QualityDataRule:CGG.ValidityS2:",
         "DataRulePurposeTypeID": "namespace:reference-data--DataRulePurposeType:Warning:",
         "DataRuleStatement": "S2 should not be outside allowed range",
         "Weight": 0.2,
-        "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Validity:"
+        "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Validity:",
+        "AssessmentResults": [
+          {
+            "ExecutionTime": 23.0,
+            "AssessmentStateID": "namespace:reference-data--QualityAssessmentState:Pass:",
+            "ExtensionProperties": {}
+          },
+          {
+            "ExecutionTime": 22.0,
+            "AssessmentStateID": "namespace:reference-data--QualityAssessmentState:Pass:",
+            "ExtensionProperties": {}
+          }
+        ]
       },
       {
         "DataRuleID": "namespace:reference-data--QualityDataRule:CGG.ValidityS3:",
         "DataRulePurposeTypeID": "namespace:reference-data--DataRulePurposeType:Warning:",
         "DataRuleStatement": "S3 should not be outside allowed range",
         "Weight": 0.075,
-        "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Validity:"
+        "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Validity:",
+        "AssessmentResults": [
+          {
+            "ExecutionTime": 23.0,
+            "AssessmentStateID": "namespace:reference-data--QualityAssessmentState:Pass:",
+            "ExtensionProperties": {}
+          }
+        ]
       },
       {
         "DataRuleID": "namespace:reference-data--QualityDataRule:CGG.ValidityTMax:",
         "DataRulePurposeTypeID": "namespace:reference-data--DataRulePurposeType:Warning:",
         "DataRuleStatement": "TMax should not be outside allowed range",
         "Weight": 0.2,
-        "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Validity:"
+        "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Validity:",
+        "AssessmentResults": [
+          {
+            "ExecutionTime": 23.0,
+            "AssessmentStateID": "namespace:reference-data--QualityAssessmentState:Fail:",
+            "ExtensionProperties": {}
+          }
+        ]
       },
       {
         "DataRuleID": "namespace:reference-data--QualityDataRule:CGG.ValidityTOC:",
         "DataRulePurposeTypeID": "namespace:reference-data--DataRulePurposeType:Warning:",
         "DataRuleStatement": "TOC should not be negative and TOC should not be outside allowed range",
         "Weight": 0.075,
-        "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Validity:"
+        "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Validity:",
+        "AssessmentResults": [
+          {
+            "ExecutionTime": 23.0,
+            "AssessmentStateID": "namespace:reference-data--QualityAssessmentState:Pass:",
+            "ExtensionProperties": {}
+          }
+        ]
       },
       {
         "DataRuleID": "namespace:reference-data--QualityDataRule:CGG.ConsistencySourcePotential:",
         "DataRulePurposeTypeID": "namespace:reference-data--DataRulePurposeType:Warning:",
         "DataRuleStatement": "TOC and source potential S2 values combination should be consistent",
         "Weight": 0.15,
-        "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Consistency:"
-      }
-    ],
-    "AssessmentResults": [
-      {
-        "DataRuleID": "namespace:reference-data--QualityDataRule:CGG.ValidityHI:",
-        "ExecutionTime": 23.0,
-        "AssessmentStateID": "namespace:reference-data--QualityAssessmentState:Pass:",
-        "ExtensionProperties": {}
-      },
-      {
-        "DataRuleID": "namespace:reference-data--QualityDataRule:CGG.ValidityOI:",
-        "ExecutionTime": 23.0,
-        "AssessmentStateID": "namespace:reference-data--QualityAssessmentState:Pass:",
-        "ExtensionProperties": {}
-      },
-      {
-        "DataRuleID": "namespace:reference-data--QualityDataRule:CGG.ValidityPI:",
-        "ExecutionTime": 23.0,
-        "AssessmentStateID": "namespace:reference-data--QualityAssessmentState:Pass:",
-        "ExtensionProperties": {}
-      },
-      {
-        "DataRuleID": "namespace:reference-data--QualityDataRule:CGG.ValidityS1:",
-        "ExecutionTime": 23.0,
-        "AssessmentStateID": "namespace:reference-data--QualityAssessmentState:Pass:",
-        "ExtensionProperties": {}
-      },
-      {
-        "DataRuleID": "namespace:reference-data--QualityDataRule:CGG.ValidityS2:",
-        "ExecutionTime": 23.0,
-        "AssessmentStateID": "namespace:reference-data--QualityAssessmentState:Pass:",
-        "ExtensionProperties": {}
-      },
-      {
-        "DataRuleID": "namespace:reference-data--QualityDataRule:CGG.ValidityS2:",
-        "ExecutionTime": 23.0,
-        "AssessmentStateID": "namespace:reference-data--QualityAssessmentState:Pass:",
-        "ExtensionProperties": {}
-      },
-      {
-        "DataRuleID": "namespace:reference-data--QualityDataRule:CGG.ValidityS3:",
-        "ExecutionTime": 23.0,
-        "AssessmentStateID": "namespace:reference-data--QualityAssessmentState:Pass:",
-        "ExtensionProperties": {}
-      },
-      {
-        "DataRuleID": "namespace:reference-data--QualityDataRule:CGG.ValidityTMax:",
-        "ExecutionTime": 23.0,
-        "AssessmentStateID": "namespace:reference-data--QualityAssessmentState:Fail:",
-        "ExtensionProperties": {}
-      },
-      {
-        "DataRuleID": "namespace:reference-data--QualityDataRule:CGG.ValidityTOC:",
-        "ExecutionTime": 23.0,
-        "AssessmentStateID": "namespace:reference-data--QualityAssessmentState:Pass:",
-        "ExtensionProperties": {}
-      },
-      {
-        "DataRuleID": "namespace:reference-data--QualityDataRule:CGG.ConsistencySourcePotential:",
-        "ExecutionTime": 23.0,
-        "AssessmentStateID": "namespace:reference-data--QualityAssessmentState:Fail:",
-        "ExtensionProperties": {}
+        "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Consistency:",
+        "AssessmentResults": [
+          {
+            "ExecutionTime": 23.0,
+            "AssessmentStateID": "namespace:reference-data--QualityAssessmentState:Fail:",
+            "ExtensionProperties": {}
+          }
+        ]
       }
     ],
     "MethodID": "namespace:reference-data--QualityAssessmentMethod:WeightedAverageAssessment:",
