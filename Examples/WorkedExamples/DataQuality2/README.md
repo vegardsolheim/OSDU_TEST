@@ -204,7 +204,7 @@ Since 6 rules out of 9 are passing, but "ValidyTMax" and "ConsistencySourcePoten
 
 <details>
 
-<summary markdown="span"><code>work-product-component--DataQuality</code> record generated with <code>data.Score</code> = 100% after rule-set execution JSON Schema Fragment Example</summary>
+<summary markdown="span"><code>work-product-component--DataQuality</code> record generated with <code>data.Score</code> = 57.5% after rule-set execution JSON Schema Fragment Example</summary>
 
 <OsduImportJSON>[`work-product-component-DataQuality` with `data.Score` from Aggregated Single QualityDataRuleSet, Full](work-product-component/DataQuality1.json#only.data)</OsduImportJSON>
 
