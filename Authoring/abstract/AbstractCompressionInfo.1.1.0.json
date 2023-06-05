@@ -1,5 +1,5 @@
 {
-  "x-osdu-review-status": "Pending",
+  "x-osdu-review-status": "Accepted",
   "$id": "https://schema.osdu.opengroup.org/json/abstract/AbstractCompressionInfo.1.1.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "AbstractCompressionInfo",
@@ -21,7 +21,7 @@
     },
     "CompressedByteCount": {
       "type": "string",
-      "description": "The byte cont of the dataset in its compressed state. The value type is string, but it must be convertible to a long integer.",
+      "description": "The byte count of the dataset in its compressed state. The value type is string, but it must be convertible to a long integer.",
       "format": "integer",
       "pattern": "^[0-9]+$",
       "example": "13378823127"

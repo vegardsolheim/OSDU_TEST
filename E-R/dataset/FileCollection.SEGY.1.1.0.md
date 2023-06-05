@@ -4,10 +4,10 @@
 
 [[_TOC_]]
 
-# FileCollection.SEGY [Status: Pending]
+# FileCollection.SEGY [Status: Accepted]
 A generic representation for  SEGY dataset represented as set of files, e.g. representing original tape reels.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:dataset--FileCollection.SEGY:1.1.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * **Migration Guide (M19)** [`osdu:wks:dataset--FileCollection.SEGY:1.0.0` &rarr; `osdu:wks:dataset--FileCollection.SEGY:1.1.0`](../../Guides/MigrationGuides/M19/dataset--FileCollection.SEGY.1.0.0.md)
 * Link to &rarr; Proposal workbook [FileCollection.SEGY.1.1.0.xlsx](../../Proposals/dataset/FileCollection.SEGY.1.1.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)

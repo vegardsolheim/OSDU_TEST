@@ -4,10 +4,10 @@
 
 [[_TOC_]]
 
-# FileCollection.Bluware.OpenVDS [Status: Pending]
+# FileCollection.Bluware.OpenVDS [Status: Accepted]
 The dataset representation for optimized seismic access using the OpenVDS (Open Volume Data Store) framework.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.1.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * Governance Authorities: Bluware
 * Supported formats: `OVDS`
 * **Migration Guide (M19)** [`osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.0.0` &rarr; `osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.1.0`](../../Guides/MigrationGuides/M19/dataset--FileCollection.Bluware.OpenVDS.1.0.0.md)
@@ -136,20 +136,20 @@ The dataset representation for optimized seismic access using the OpenVDS (Open 
 |data.Compression.LossyCompressionIndicator|[AbstractCompressionInfo.1.1.0](../abstract/AbstractCompressionInfo.1.1.0.md)|boolean|optional|Lossy Compression Indicator|Boolean that warns that an imperfect compression algorithm has been applied to the bulk binary data.  Details of the compression method need to be discovered from the format properties and file access methods.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Compression.CompressionMethodTypeID &rarr; [CompressionMethodType](../reference-data/CompressionMethodType.1.0.0.md)|[AbstractCompressionInfo.1.1.0](../abstract/AbstractCompressionInfo.1.1.0.md)|string|optional|Compression Method Type Id|Name of a compression algorithm applied to the data as stored.|<code>^[\w\-\.]+:reference-data\-\-CompressionMethodType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [CompressionMethodType](../reference-data/CompressionMethodType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Compression.CompressionLevel|[AbstractCompressionInfo.1.1.0](../abstract/AbstractCompressionInfo.1.1.0.md)|number|optional|Compression Level|Number indicating degree of fidelity present in bulk data resulting from compression.  Meaning of number depends on algorithm.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.Compression.CompressedByteCount|[AbstractCompressionInfo.1.1.0](../abstract/AbstractCompressionInfo.1.1.0.md)|string|optional|Compressed Byte Count|The byte cont of the dataset in its compressed state. The value type is string, but it must be convertible to a long integer.|<code>^[0-9]+$</code>|integer|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|13378823127|
+|data.Compression.CompressedByteCount|[AbstractCompressionInfo.1.1.0](../abstract/AbstractCompressionInfo.1.1.0.md)|string|optional|Compressed Byte Count|The byte count of the dataset in its compressed state. The value type is string, but it must be convertible to a long integer.|<code>^[0-9]+$</code>|integer|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|13378823127|
 |data.Compression.UncompressedByteCount|[AbstractCompressionInfo.1.1.0](../abstract/AbstractCompressionInfo.1.1.0.md)|string|optional|Uncompressed Byte Count|The byte count of the dataset prior to compression. The value type is string, but it must be convertible to a long integer.|<code>^[0-9]+$</code>|integer|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|15032385536|
 |_data.Precision_|_[AbstractSeismicPrecision.1.0.0](../abstract/AbstractSeismicPrecision.1.0.0.md)_|_object_|_optional_|_AbstractSeismicPrecision_|_The numeric precision of the dataset. Fragment Description: A structure describing the numeric precision of a seismic dataset._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.Precision.WordFormat &rarr; [WordFormatType](../reference-data/WordFormatType.1.0.0.md)|[AbstractSeismicPrecision.1.0.0](../abstract/AbstractSeismicPrecision.1.0.0.md)|string|optional|Word Format|Relationship to a reference value record for binary data types, such as INT, UINT, FLOAT, IBM_FLOAT, ASCII, EBCDIC.|<code>^[\w\-\.]+:reference-data\-\-WordFormatType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [WordFormatType](../reference-data/WordFormatType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--WordFormatType:INT:|
 |data.Precision.WordWidth|[AbstractSeismicPrecision.1.0.0](../abstract/AbstractSeismicPrecision.1.0.0.md)|integer|optional|Word Width|Size of the word in bytes.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|4|
 |data.ImportTimeStamp| |string|optional|Import Time Stamp|The time in ISO-8601 format when the data was imported to VDS.|(No pattern)|date-time|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|2020-12-16T11:52:24.477Z|
-|data.CreationTime| |string|optional|Creation Time|(No description)|(No pattern)|date-time|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|2020-12-03T16:28:58.302114|
-|data.ObjectStoreVersion| |string|optional|Object Store Version|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|1.0|
+|data.CreationTime| |string|optional|Creation Time|Time of creation of the VDS in ISO8601 format.|(No pattern)|date-time|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|2020-12-03T16:28:58.302114|
+|data.ObjectStoreVersion| |string|optional|Object Store Version|Version number of the VDS object store format specification implemented by the application that created the VDS.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|1.0|
 |data.CreatorApplication| |string|optional|Creator Application|The name of the application, which created the dataset.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|HueVDSUploader|
 |data.CreatorApplicationVersion| |string|optional|Creator Application Version|The version of the application, which created the dataset.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|2.0.3|
 |data.DataFormatVersion| |string|optional|Data Format Version|The format version used to create the dataset.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|1.0|
-|data.Prefix| |string|optional|Prefix|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.ObjectID| |string|optional|Object ID|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|736E0CAF48FDD66|
-|data.PersistentID| |string|optional|Persistent ID|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|ST0202R08_PZ_PSDM_FULL_OFFSET_DEPTH|
+|data.Prefix| |string|optional|Prefix|Object store path prefix (part of URL).|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.ObjectID| |string|optional|Object ID|The ID of the HueSpace VDS object that created the data (if applicable).|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|736E0CAF48FDD66|
+|data.PersistentID| |string|optional|Persistent ID|Object store ID (part of URL).|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|ST0202R08_PZ_PSDM_FULL_OFFSET_DEPTH|
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

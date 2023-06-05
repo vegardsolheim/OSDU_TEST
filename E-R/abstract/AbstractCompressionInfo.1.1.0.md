@@ -4,10 +4,10 @@
 
 [[_TOC_]]
 
-# AbstractCompressionInfo [Status: Pending]
+# AbstractCompressionInfo [Status: Accepted]
 A schema fragment containing information about the compression applied. This is typically included for types supporting compression in the dataset group-type.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractCompressionInfo:1.1.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * **Migration Guide (M19)** [`osdu:wks:AbstractCompressionInfo:1.0.0` &rarr; `osdu:wks:AbstractCompressionInfo:1.1.0`](../../Guides/MigrationGuides/M19/abstract--AbstractCompressionInfo.1.0.0.md)
 * Link to &rarr; Proposal workbook [AbstractCompressionInfo.1.1.0.xlsx](../../Proposals/abstract/AbstractCompressionInfo.1.1.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractCompressionInfo.1.1.0.json](../../Authoring/abstract/AbstractCompressionInfo.1.1.0.json)
@@ -53,7 +53,7 @@ A schema fragment containing information about the compression applied. This is 
 |LossyCompressionIndicator| |boolean|optional|Lossy Compression Indicator|Boolean that warns that an imperfect compression algorithm has been applied to the bulk binary data.  Details of the compression method need to be discovered from the format properties and file access methods.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |CompressionMethodTypeID &rarr; [CompressionMethodType](../reference-data/CompressionMethodType.1.0.0.md)| |string|optional|Compression Method Type Id|Name of a compression algorithm applied to the data as stored.|<code>^[\w\-\.]+:reference-data\-\-CompressionMethodType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [CompressionMethodType](../reference-data/CompressionMethodType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |CompressionLevel| |number|optional|Compression Level|Number indicating degree of fidelity present in bulk data resulting from compression.  Meaning of number depends on algorithm.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|CompressedByteCount| |string|optional|Compressed Byte Count|The byte cont of the dataset in its compressed state. The value type is string, but it must be convertible to a long integer.|<code>^[0-9]+$</code>|integer|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|13378823127|
+|CompressedByteCount| |string|optional|Compressed Byte Count|The byte count of the dataset in its compressed state. The value type is string, but it must be convertible to a long integer.|<code>^[0-9]+$</code>|integer|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|13378823127|
 |UncompressedByteCount| |string|optional|Uncompressed Byte Count|The byte count of the dataset prior to compression. The value type is string, but it must be convertible to a long integer.|<code>^[0-9]+$</code>|integer|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|15032385536|
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

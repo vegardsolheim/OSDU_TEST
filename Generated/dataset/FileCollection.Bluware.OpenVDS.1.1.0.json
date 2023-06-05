@@ -120,11 +120,13 @@
             },
             "CreationTime": {
               "type": "string",
+              "description": "Time of creation of the VDS in ISO8601 format.",
               "format": "date-time",
               "example": "2020-12-03T16:28:58.302114"
             },
             "ObjectStoreVersion": {
               "type": "string",
+              "description": "Version number of the VDS object store format specification implemented by the application that created the VDS.",
               "example": "1.0"
             },
             "CreatorApplication": {
@@ -143,16 +145,19 @@
               "example": "1.0"
             },
             "Prefix": {
-              "type": "string"
+              "type": "string",
+              "description": "Object store path prefix (part of URL)."
             },
             "ObjectID": {
               "type": "string",
               "title": "Object ID",
+              "description": "The ID of the HueSpace VDS object that created the data (if applicable).",
               "example": "736E0CAF48FDD66"
             },
             "PersistentID": {
               "type": "string",
               "title": "Persistent ID",
+              "description": "Object store ID (part of URL).",
               "example": "ST0202R08_PZ_PSDM_FULL_OFFSET_DEPTH"
             }
           },
@@ -176,7 +181,7 @@
     "legal"
   ],
   "additionalProperties": false,
-  "x-osdu-review-status": "Pending",
+  "x-osdu-review-status": "Accepted",
   "x-osdu-supported-file-formats": [
     "OVDS"
   ],
