@@ -1325,16 +1325,20 @@ Detailed report of changes _after_ [2023-03-17](./_ChangeReports/ChangeReport-20
 
 Detailed report of changes _after_ [2023-05-05](./_ChangeReports/ChangeReport-2023-05-05.md).
 
-1. **Well Domain**
+1. **Extensions to master-data entities**<br>
+    All master-data group-type entity schemas are updated to make the extended to include
+    [AbstractTechnicalAssurance:1.1.0](./abstract/AbstractTechnicalAssurance.1.1.0.md) (M17). This achieves parity with 
+    work-product-component entities. For details, please review the [M19 Migration overview](../Guides/MigrationGuides/M19/README.md).
+2. **Well Domain**
     1. Numerous repairs to
        [`osdu:wks:work-product-component--FormationIntegrityTest:1.2.0`](./work-product-component/FormationIntegrityTest.1.2.0.md),
        which was originally generated with corrupt assignments for titles, descriptions, examples, etc. Fortunately the
        value types stayed unchanged. The details are summarized in
-       the [list of changes](../Guides/MigrationGuides/M19/FormationIntegrityTest.1.1.0.md).
-2. **Reference Data**
+       the [list of changes](../Guides/MigrationGuides/M19/work-product-component--FormationIntegrityTest.1.1.0.md).
+3. **Reference Data**
     1. **PPDM** takes over governance for the following reference value lists by adjusting the list description and the
        correction/augmentation of values:
         1. [`osdu:wks:reference-data--SaturationMethodType:1.0.1`](./reference-data/SaturationMethodType.1.0.1.md),
-           detailed [list of changes here](../Guides/MigrationGuides/M19/SaturationMethodType.1.0.0.md).
+           detailed [list of changes here](../Guides/MigrationGuides/M19/reference-data--SaturationMethodType.1.0.0.md).
         2. [`osdu:wks:reference-data--SeismicGeometryType:1.0.2`](./reference-data/SeismicGeometryType.1.0.2.md),
-           detailed [list of changes here](../Guides/MigrationGuides/M19/SeismicGeometryType.1.0.1.md).
+           detailed [list of changes here](../Guides/MigrationGuides/M19/reference-data--SeismicGeometryType.1.0.1.md).

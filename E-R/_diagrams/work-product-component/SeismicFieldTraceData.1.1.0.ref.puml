@@ -1,0 +1,47 @@
+@startuml
+hide methods
+skinparam groupInheritance 2
+skinparam class {
+    ArrowColor Black
+    BorderColor Black
+    BackgroundColor<<master-data>> LightSalmon
+    BackgroundColor<<work-product-component>> Gold
+    BackgroundColor<<abstract>> LightSteelBlue
+    BackgroundColor<<dataset>> Ivory
+    BackgroundColor<<reference-data>> Turquoise
+    BackgroundColor<<Abstraction>> LightSkyBlue
+    BackgroundColor<<error>> Red
+    BackgroundColor<<Activity>> LightSkyBlue
+    BackgroundColor<<ReferenceType>> LightSkyBlue
+    BackgroundColor<<WorkProductComponent>> LightSkyBlue
+    BackgroundColor<<Project>> LightSkyBlue
+    BackgroundColor<<File>> LightSkyBlue
+    BackgroundColor<<FileCollection>> LightSkyBlue
+    BackgroundColor<<MasterData>> LightSkyBlue
+    BackgroundColor<<nested array>> WhiteSmoke
+    BackgroundColor<<nested>> WhiteSmoke
+    packageStyle rectangle
+}
+package "SeismicFieldTraceData Referenced-by View" <<rectangle>>
+{
+class "<size:16>SeismicFieldTraceData</size>" as SeismicFieldTraceData <<work-product-component>>
+left to right direction
+class "SeismicFieldTraceData" <<work-product-component>>
+package "content Entities" as Content <<frame>>
+{
+class "SeismicHistogram" <<content>> {
+SeismicRecordID
+}
+}
+package "work-product-component Entities" as WorkProductComponent <<frame>>
+{
+class "SeismicAcquisitionDocuments" <<work-product-component>> {
+SeismicFieldTraceDataID
+}
+}
+"Content" -->  "SeismicFieldTraceData"
+"WorkProductComponent" -->  "SeismicFieldTraceData"
+abstract "AbstractWPCGroupType" <<Abstraction>>
+"SeismicFieldTraceData" -right-|>  "AbstractWPCGroupType"
+}
+@enduml

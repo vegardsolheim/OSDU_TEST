@@ -74,10 +74,13 @@ The purpose of this schema is best understood in the context of a columnar datas
 | Included by | [ColumnBasedTable.1.0.0](../work-product-component/ColumnBasedTable.1.0.0.md) | Columns[] | many (as array) |  |
 | Included by | [ColumnBasedTable.1.1.0](../work-product-component/ColumnBasedTable.1.1.0.md) | KeyColumns[] | many (as array) |  |
 | Included by | [ColumnBasedTable.1.1.0](../work-product-component/ColumnBasedTable.1.1.0.md) | Columns[] | many (as array) |  |
+| Included by | [ColumnBasedTable.1.2.0](../work-product-component/ColumnBasedTable.1.2.0.md) | KeyColumns[] | many (as array) |  |
+| Included by | [ColumnBasedTable.1.2.0](../work-product-component/ColumnBasedTable.1.2.0.md) | Columns[] | many (as array) |  |
 | Included by | [ColumnBasedTableType.1.0.0](../reference-data/ColumnBasedTableType.1.0.0.md) | KeyColumns[] | many (as array) |  |
 | Included by | [ColumnBasedTableType.1.0.0](../reference-data/ColumnBasedTableType.1.0.0.md) | Columns[] | many (as array) |  |
 | Included by | [GenericProperty.1.0.0](../work-product-component/GenericProperty.1.0.0.md) | allOf | one |  |
 | Included by | [GenericProperty.1.1.0](../work-product-component/GenericProperty.1.1.0.md) | allOf | one |  |
+| Included by | [GenericProperty.1.2.0](../work-product-component/GenericProperty.1.2.0.md) | allOf | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

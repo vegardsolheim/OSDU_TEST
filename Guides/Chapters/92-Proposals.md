@@ -357,8 +357,8 @@ at [here](../../E-R/abstract/AbstractProject.1.0.0.md#table-of-abstractproject-p
 - Reference: [Domain Specific Extensions](../../_doc/DomainSpecificExtensions.md) (This link only works on the
   OSDU Forum Member GitLab).
 
-Data types such as [`master-data--Well`](../../E-R/master-data/Well.1.2.0.md)
-and [`master-data--Wellbore`](../../E-R/master-data/Wellbore.1.3.0.md)
+Data types such as [`master-data--Well`](../../E-R/master-data/Well.1.3.0.md)
+and [`master-data--Wellbore`](../../E-R/master-data/Wellbore.1.4.0.md)
 are of well-known master-data Group Type in OSDU. They are often used in a shared context for interoperability with
 other data types across multiple domains. Some domains may have a requirement to create domain-specific data types that
 extend the definition of an existing data type in a specific functional area without necessarily having to modify the
@@ -379,8 +379,8 @@ down menu:
 ![ProposalWorkbookSideCar.png](Illustrations/92/ProposalWorkbook.png)
 
 The Well Planning donation to OSDU has a couple of side-car data types, which are provided below as examples,
-e.g., [`osdu:wks:WellPlanningWell:1.0.0`](../../E-R/master-data/WellPlanningWell.1.0.0.md)
-and [`osdu:wks:WellPlanningWellbore:1.0.0`](../../E-R/master-data/WellPlanningWellbore.1.0.0.md).
+e.g., [`master-data--WellPlanningWell`](../../E-R/master-data/WellPlanningWell.1.1.0.md)
+and [`master-data--WellPlanningWellbore`](../../E-R/master-data/WellPlanningWellbore.1.1.0.md).
 
 ### Appendix C.3.1 WellPlanningWell Side-Car Example
 

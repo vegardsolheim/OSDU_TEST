@@ -1,9 +1,12 @@
 import os
+import re
 from typing import Tuple
 from Scripts.Constants import Constants
+from Scripts.Utility import Utility
 
 
 class SemanticVersionComparison(object):
+    PATTERN_RE = re.compile('^([\\w\\-\\.]+\\.)([0-9]+)\\.([0-9]+)\\.([0-9]+)(\\.json)?$')
 
     def __init__(self, older_file: str, young_file: str):
         self.older_entity, self.older_versions, self.older_versions_s = self.__splitter(os.path.basename(older_file))
@@ -28,32 +31,19 @@ class SemanticVersionComparison(object):
             fn2 = item2
         _, sv1, _ = SemanticVersionComparison.__splitter(fn1)
         _, sv2, _ = SemanticVersionComparison.__splitter(fn2)
-        if sv1[0] < sv2[0]:
-            return -1
-        elif sv1[0] > sv2[0]:
-            return 1
-        else:
-            if sv1[1] < sv2[1]:
-                return -1
-            elif sv1[1] > sv2[1]:
-                return 1
-            else:
-                if sv1[2] < sv2[2]:
-                    return -1
-                elif sv1[2] > sv2[2]:
-                    return 1
-                else:
-                    return 0
+        return Utility.compare_sem_ver_arrays(sv1, sv2)
 
     @staticmethod
     def __splitter(file_name: str) -> Tuple[str, list, list]:
-        parts = file_name.split('.')
-        if len(parts) < 5:
-            return '', [0, 0, 0], ['0', '0', '0']
-        versions = []
-        versions_s = []
-        for i in range(-4, -1):
-            versions_s.append(parts[i])
-            versions.append(int(parts[i]))
-        entity_name = '.'.join(parts[:-4])
-        return entity_name, versions, versions_s
+        base_name = os.path.basename(file_name)
+        if sem_vers := SemanticVersionComparison.PATTERN_RE.findall(base_name):
+            matches = list(sem_vers[0])
+            if len(matches) >= 4:
+                entity_name = matches[0][:-1]
+                versions = []
+                versions_s = []
+                for i in range(1,4):
+                    versions_s.append(matches[i])
+                    versions.append(int(matches[i]))
+                return entity_name, versions, versions_s
+        return '', [0, 0, 0], ['0', '0', '0']

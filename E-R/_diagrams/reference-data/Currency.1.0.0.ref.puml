@@ -32,6 +32,8 @@ package "abstract Entities" as Abstract <<frame>>
 abstract "AbstractProject" <<Abstraction>> {
 ActivityPlan  →  FundsAuthorizations[].CurrencyID
 BHARun  →  FundsAuthorizations[].CurrencyID
+ConnectedSourceDataJob  →  FundsAuthorizations[].CurrencyID
+ConnectedSourceRegistryEntry  →  FundsAuthorizations[].CurrencyID
 EvaluationPlan  →  FundsAuthorizations[].CurrencyID
 RigUtilization  →  FundsAuthorizations[].CurrencyID
 Seismic2DInterpretationSet  →  FundsAuthorizations[].CurrencyID
@@ -44,7 +46,7 @@ WellActivityProgram  →  FundsAuthorizations[].CurrencyID
 WellBarrierElementTest  →  FundsAuthorizations[].CurrencyID
 }
 }
-"Abstract" -->  "Currency" 
+"Abstract" -->  "Currency"
 abstract "AbstractReferenceType" <<Abstraction>>
 "Currency" -right-|>  "AbstractReferenceType"
 }

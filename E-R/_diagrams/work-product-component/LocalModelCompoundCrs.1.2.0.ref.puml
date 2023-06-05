@@ -1,0 +1,54 @@
+@startuml
+hide methods
+skinparam groupInheritance 2
+skinparam class {
+    ArrowColor Black
+    BorderColor Black
+    BackgroundColor<<master-data>> LightSalmon
+    BackgroundColor<<work-product-component>> Gold
+    BackgroundColor<<abstract>> LightSteelBlue
+    BackgroundColor<<dataset>> Ivory
+    BackgroundColor<<reference-data>> Turquoise
+    BackgroundColor<<Abstraction>> LightSkyBlue
+    BackgroundColor<<error>> Red
+    BackgroundColor<<Activity>> LightSkyBlue
+    BackgroundColor<<ReferenceType>> LightSkyBlue
+    BackgroundColor<<WorkProductComponent>> LightSkyBlue
+    BackgroundColor<<Project>> LightSkyBlue
+    BackgroundColor<<File>> LightSkyBlue
+    BackgroundColor<<FileCollection>> LightSkyBlue
+    BackgroundColor<<MasterData>> LightSkyBlue
+    BackgroundColor<<nested array>> WhiteSmoke
+    BackgroundColor<<nested>> WhiteSmoke
+    packageStyle rectangle
+}
+package "LocalModelCompoundCrs Referenced-by View" <<rectangle>>
+{
+class "<size:16>LocalModelCompoundCrs</size>" as LocalModelCompoundCrs <<work-product-component>>
+left to right direction
+class "LocalModelCompoundCrs" <<work-product-component>>
+package "abstract Entities" as Abstract <<frame>>
+{
+abstract "AbstractGridRepresentation" <<abstract>> {
+GpGridRepresentation  →  LocalModelCompoundCrsID
+IjkGridRepresentation  →  LocalModelCompoundCrsID
+UnstructuredColumnLayerGridRepresentation  →  LocalModelCompoundCrsID
+UnstructuredGridRepresentation  →  LocalModelCompoundCrsID
+}
+abstract "AbstractRepresentation" <<abstract>> {
+GenericRepresentation  →  LocalModelCompoundCrsID
+GridConnectionSetRepresentation  →  LocalModelCompoundCrsID
+IjkGridNumericalAquiferRepresentation  →  LocalModelCompoundCrsID
+SealedSurfaceFramework  →  LocalModelCompoundCrsID
+SealedVolumeFramework  →  LocalModelCompoundCrsID
+SeismicFault  →  LocalModelCompoundCrsID
+SeismicHorizon  →  LocalModelCompoundCrsID
+SubRepresentation  →  LocalModelCompoundCrsID
+UnsealedSurfaceFramework  →  LocalModelCompoundCrsID
+}
+}
+"Abstract" -->  "LocalModelCompoundCrs"
+abstract "AbstractWPCGroupType" <<Abstraction>>
+"LocalModelCompoundCrs" -right-|>  "AbstractWPCGroupType"
+}
+@enduml

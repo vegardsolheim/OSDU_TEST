@@ -38,6 +38,7 @@ class MigrationGuide(object):
     END_SCHEMA_CHANGES = '[//]: # "End of section Schema Changes"'
     END_VALUE_CHANGES = '[//]: # "End of section Reference Data Changes"'
     BACK_TO_TOC = ['', '[Back to TOC](#TOC)', '', '---', '']
+    CURRENT_MILESTONE = ''
 
     def __init__(self, old_path_or_kind: str, new_path_or_kind: str):
         self.__old_kind = self.__path_to_kind(old_path_or_kind)
@@ -46,21 +47,38 @@ class MigrationGuide(object):
         self.__group_type = en.split(Constants.SEPARATOR_UNESCAPED)[0] if Constants.SEPARATOR_UNESCAPED in en \
             else Constants.ABSTRACT
         fn = self.__kind_to_md_path(self.__old_kind)
-        fns = Utility.find_files(Constants.MIGRATION_FOLDER, Constants.SCHEMA_ROOT, fn)
         self.milestone_folder = self.get_milestone_folder()
-        if not fns or not os.path.isfile(fns[0]):
+        previous = self.__find_existing_migration_guide(fn)
+        if not previous:
             self.migration_guide = self.__create_template(fn, MigrationGuide.__kind_to_md_path(self.__new_kind))
         else:
-            self.migration_guide = fns[0]
+            self.migration_guide = previous
+
+    @staticmethod
+    def reset():
+        MigrationGuide.CURRENT_MILESTONE = ''
+
+    @staticmethod
+    def __find_existing_migration_guide(entity_version_md: str) -> str:
+        fns = Utility.find_files(Constants.MIGRATION_FOLDER, Constants.SCHEMA_ROOT, entity_version_md)
+        if fns and os.path.isfile(fns[0]):
+            return fns[0]
+        fns = Utility.find_files(Constants.MIGRATION_FOLDER, Constants.SCHEMA_ROOT,
+                                 entity_version_md.split(Constants.SEPARATOR_UNESCAPED)[-1])
+        return fns[0] if fns else ''
 
     @staticmethod
     def __kind_to_md_path(kind: str) -> str:
-        en = kind.split(':')[2].split(Constants.SEPARATOR_UNESCAPED)[-1]
+        en = kind.split(':')[2]   # from M19 on we prefix with group-type as in the full entity-name
+        if Constants.SEPARATOR_UNESCAPED not in en:
+            en = f'{Constants.ABSTRACT}{Constants.SEPARATOR_UNESCAPED}{en}'  # add abstract pseudo-group-type
         vn = kind.split(':')[-1]
         return f'{en}.{vn}.md'
 
     def __create_template(self, old_md: str, new_md: str) -> str:
         path = os.path.join(self.milestone_folder, old_md)
+        old_md = old_md.split(Constants.SEPARATOR_UNESCAPED)[-1]  # incoming value has embedded group-type, strip
+        new_md = new_md.split(Constants.SEPARATOR_UNESCAPED)[-1]  # incoming value has embedded group-type, strip
         old_er_md = os.path.join(Constants.SCHEMA_ROOT, *Constants.ER_FOLDER, self.__group_type, old_md)
         new_er_md = os.path.join(Constants.SCHEMA_ROOT, *Constants.ER_FOLDER, self.__group_type, new_md)
         old_er_md = pathlib.Path(os.path.relpath(old_er_md, self.milestone_folder)).as_posix()
@@ -87,6 +105,8 @@ class MigrationGuide(object):
 
     @staticmethod
     def get_milestone_folder() -> str:
+        if MigrationGuide.CURRENT_MILESTONE:
+            return MigrationGuide.CURRENT_MILESTONE
         m_dict = {}
         read_mes = Utility.find_files(Constants.MIGRATION_FOLDER, Constants.SCHEMA_ROOT, 'README.md')
         for read_me in read_mes:
@@ -96,7 +116,8 @@ class MigrationGuide(object):
                 m_dict[milestone] = os.path.dirname(read_me)
         if m_dict:
             milestones = sorted(m_dict.keys())
-            return m_dict[milestones[-1]]
+            MigrationGuide.CURRENT_MILESTONE = m_dict[milestones[-1]]
+            return MigrationGuide.CURRENT_MILESTONE
         return ''
 
     @staticmethod
@@ -131,7 +152,9 @@ class MigrationGuide(object):
             superseded = entity
         if superseded and (superseded != entity or force):
             folder = os.path.dirname(md_path)
-            migration_guide = MigrationGuide.find_migration_guide(os.path.basename(md_path), force)
+            ev = os.path.basename(md_path)
+            gt = os.path.basename(os.path.dirname(md_path))
+            migration_guide = MigrationGuide.__find_migration_guide(f'{gt}{Constants.SEPARATOR_UNESCAPED}{ev}', force)
             if not MigrationGuide.__is_in_current_milestone(migration_guide) and not force:
                 return  # we keep old migration guides untouched
             if not os.path.isfile(migration_guide):  # changes to reference values,
@@ -154,7 +177,7 @@ class MigrationGuide(object):
             MigrationGuide.CURRENT_ENTITY = ''  # reset
 
     @staticmethod
-    def find_migration_guide(base_name: str, force_latest_milestone=False) -> str:
+    def __find_migration_guide(base_name: str, force_latest_milestone=False) -> str:
         if force_latest_milestone:
             return os.path.join(MigrationGuide.get_milestone_folder(), base_name)
         if fns := MigrationGuide.get_milestones_for_entity_version(base_name):
@@ -448,7 +471,7 @@ class ReferenceValueChanges(object):
     def __detailed_changes(old_value_dict: dict, new_value_dict: dict):
         changes = []
         for key, new_value in new_value_dict.items():
-            if old_value := old_value_dict.get(key):
+            if old_value := old_value_dict.get(key, 'No Value'):
                 if json.dumps(old_value) != json.dumps(new_value):
                     changes.append(key)
         return 'Changes in ' + ', '.join(changes) if changes else ReferenceValueChanges.NO_CHANGES
@@ -466,8 +489,6 @@ class ReferenceValueChanges(object):
 
 class ChangeReport(object):
     COMMUNITY = None
-    LOAD_PATH = ['SchemaRegistrationResources', 'shared-schemas', 'osdu']
-    LOAD_SEQUENCE = 'load_sequence.1.0.0.json'
     AUTHORITY_VARIABLE = '{{schema-authority}}'
     TBL_HEADERS = ['Kind', 'Status', 'Status Local', 'Status Community']
     TBL_SEP = ['----', '----', '----', '----']
@@ -509,6 +530,7 @@ class ChangeReport(object):
         self.lines = ['[[_TOC_]]', '', '# Change Report']
         if self.COMMUNITY is not None:
             print('\nPreparing Change Report...')
+            MigrationGuide.reset()
             community_repo = CommunityRepo()
             if community_repo.ok:
                 self.lines.extend(community_repo.report())
@@ -522,11 +544,11 @@ class ChangeReport(object):
         Logger.stage_info_pop()
 
     def __load_reference_schema_paths(self):
-        path = os.path.join(self.COMMUNITY, *self.LOAD_PATH, self.LOAD_SEQUENCE)
+        path = os.path.join(self.COMMUNITY, *Constants.LOAD_PATH, Constants.LOAD_SEQUENCE)
         load_seq = Utility.load_json(path)
         for item in load_seq:
             kind = item.get(Constants.SYS_KIND).replace(self.AUTHORITY_VARIABLE, Constants.DEFAULT_KIND_AUTHORITY)
-            path = os.path.join(self.COMMUNITY, self.LOAD_PATH[0], item.get('relativePath'))
+            path = os.path.join(self.COMMUNITY, Constants.LOAD_PATH[0], item.get('relativePath'))
             if os.path.isfile(path):
                 self.baseline_schemas[kind] = path
 

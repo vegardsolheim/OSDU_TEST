@@ -1,0 +1,720 @@
+@startuml
+hide methods
+skinparam groupInheritance 2
+skinparam class {
+    ArrowColor Black
+    BorderColor Black
+    BackgroundColor<<master-data>> LightSalmon
+    BackgroundColor<<work-product-component>> Gold
+    BackgroundColor<<abstract>> LightSteelBlue
+    BackgroundColor<<dataset>> Ivory
+    BackgroundColor<<reference-data>> Turquoise
+    BackgroundColor<<Abstraction>> LightSkyBlue
+    BackgroundColor<<error>> Red
+    BackgroundColor<<Activity>> LightSkyBlue
+    BackgroundColor<<ReferenceType>> LightSkyBlue
+    BackgroundColor<<WorkProductComponent>> LightSkyBlue
+    BackgroundColor<<Project>> LightSkyBlue
+    BackgroundColor<<File>> LightSkyBlue
+    BackgroundColor<<FileCollection>> LightSkyBlue
+    BackgroundColor<<MasterData>> LightSkyBlue
+    BackgroundColor<<nested array>> WhiteSmoke
+    BackgroundColor<<nested>> WhiteSmoke
+    packageStyle rectangle
+}
+package "Organisation Referenced-by View" <<rectangle>>
+{
+class "<size:48>Organisation</size>" as Organisation <<master-data>>
+left to right direction
+class "Organisation" <<master-data>>
+package "abstract Entities" as Abstract <<frame>>
+{
+abstract "AbstractContact" <<abstract>> {
+OperationsReport  →  JobContact[].OrganisationID
+Risk  →  Mitigations[].Responsibles[].OrganisationID
+Risk  →  Preventions[].Responsibles[].OrganisationID
+Risk  →  RiskResponsibles[].OrganisationID
+}
+abstract "AbstractFacility" <<abstract>> {
+IsolatedInterval  →  CurrentOperatorID
+IsolatedInterval  →  DataSourceOrganisationID
+IsolatedInterval  →  FacilityOperators[].FacilityOperatorOrganisationID
+IsolatedInterval  →  InitialOperatorID
+Rig  →  CurrentOperatorID
+Rig  →  DataSourceOrganisationID
+Rig  →  FacilityOperators[].FacilityOperatorOrganisationID
+Rig  →  InitialOperatorID
+StorageFacility  →  CurrentOperatorID
+StorageFacility  →  DataSourceOrganisationID
+StorageFacility  →  FacilityOperators[].FacilityOperatorOrganisationID
+StorageFacility  →  InitialOperatorID
+Well  →  CurrentOperatorID
+Well  →  DataSourceOrganisationID
+Well  →  FacilityOperators[].FacilityOperatorOrganisationID
+Well  →  InitialOperatorID
+Wellbore  →  CurrentOperatorID
+Wellbore  →  DataSourceOrganisationID
+Wellbore  →  FacilityOperators[].FacilityOperatorOrganisationID
+Wellbore  →  InitialOperatorID
+}
+abstract "AbstractMaster" <<Abstraction>> {
+ActivityPlan  →  NameAliases[].DefinitionOrganisationID
+ActivityPlan  →  TechnicalAssurances[].Reviewers[].OrganisationID
+ActivityTemplate  →  NameAliases[].DefinitionOrganisationID
+ActivityTemplate  →  TechnicalAssurances[].Reviewers[].OrganisationID
+ActivityTemplateArc  →  NameAliases[].DefinitionOrganisationID
+ActivityTemplateArc  →  TechnicalAssurances[].Reviewers[].OrganisationID
+Agreement  →  NameAliases[].DefinitionOrganisationID
+Agreement  →  TechnicalAssurances[].Reviewers[].OrganisationID
+BHARun  →  NameAliases[].DefinitionOrganisationID
+BHARun  →  TechnicalAssurances[].Reviewers[].OrganisationID
+Basin  →  NameAliases[].DefinitionOrganisationID
+Basin  →  TechnicalAssurances[].Reviewers[].OrganisationID
+BoundaryFeature  →  NameAliases[].DefinitionOrganisationID
+BoundaryFeature  →  TechnicalAssurances[].Reviewers[].OrganisationID
+CasingDesign  →  NameAliases[].DefinitionOrganisationID
+CasingDesign  →  TechnicalAssurances[].Reviewers[].OrganisationID
+ConnectedSourceDataJob  →  NameAliases[].DefinitionOrganisationID
+ConnectedSourceDataJob  →  TechnicalAssurances[].Reviewers[].OrganisationID
+ConnectedSourceRegistryEntry  →  NameAliases[].DefinitionOrganisationID
+ConnectedSourceRegistryEntry  →  TechnicalAssurances[].Reviewers[].OrganisationID
+Coring  →  NameAliases[].DefinitionOrganisationID
+Coring  →  TechnicalAssurances[].Reviewers[].OrganisationID
+EvaluationPlan  →  NameAliases[].DefinitionOrganisationID
+EvaluationPlan  →  TechnicalAssurances[].Reviewers[].OrganisationID
+Field  →  NameAliases[].DefinitionOrganisationID
+Field  →  TechnicalAssurances[].Reviewers[].OrganisationID
+FluidsProgram  →  NameAliases[].DefinitionOrganisationID
+FluidsProgram  →  TechnicalAssurances[].Reviewers[].OrganisationID
+FluidsReport  →  NameAliases[].DefinitionOrganisationID
+FluidsReport  →  TechnicalAssurances[].Reviewers[].OrganisationID
+GeoPoliticalEntity  →  NameAliases[].DefinitionOrganisationID
+GeoPoliticalEntity  →  TechnicalAssurances[].Reviewers[].OrganisationID
+GeometricTargetSet  →  NameAliases[].DefinitionOrganisationID
+GeometricTargetSet  →  TechnicalAssurances[].Reviewers[].OrganisationID
+HoleSection  →  NameAliases[].DefinitionOrganisationID
+HoleSection  →  TechnicalAssurances[].Reviewers[].OrganisationID
+IsolatedInterval  →  NameAliases[].DefinitionOrganisationID
+IsolatedInterval  →  TechnicalAssurances[].Reviewers[].OrganisationID
+ModelFeature  →  NameAliases[].DefinitionOrganisationID
+ModelFeature  →  TechnicalAssurances[].Reviewers[].OrganisationID
+OperationsReport  →  NameAliases[].DefinitionOrganisationID
+OperationsReport  →  TechnicalAssurances[].Reviewers[].OrganisationID
+Organisation  →  NameAliases[].DefinitionOrganisationID
+Organisation  →  TechnicalAssurances[].Reviewers[].OrganisationID
+PerforationInterval  →  NameAliases[].DefinitionOrganisationID
+PerforationInterval  →  TechnicalAssurances[].Reviewers[].OrganisationID
+PerforationJob  →  NameAliases[].DefinitionOrganisationID
+PerforationJob  →  TechnicalAssurances[].Reviewers[].OrganisationID
+PlannedCementJob  →  NameAliases[].DefinitionOrganisationID
+PlannedCementJob  →  TechnicalAssurances[].Reviewers[].OrganisationID
+Play  →  NameAliases[].DefinitionOrganisationID
+Play  →  TechnicalAssurances[].Reviewers[].OrganisationID
+Prospect  →  NameAliases[].DefinitionOrganisationID
+Prospect  →  TechnicalAssurances[].Reviewers[].OrganisationID
+ReferenceLevel  →  NameAliases[].DefinitionOrganisationID
+ReferenceLevel  →  TechnicalAssurances[].Reviewers[].OrganisationID
+Reservoir  →  NameAliases[].DefinitionOrganisationID
+ReservoirSegment  →  NameAliases[].DefinitionOrganisationID
+Rig  →  NameAliases[].DefinitionOrganisationID
+Rig  →  TechnicalAssurances[].Reviewers[].OrganisationID
+RigUtilization  →  NameAliases[].DefinitionOrganisationID
+RigUtilization  →  TechnicalAssurances[].Reviewers[].OrganisationID
+Risk  →  NameAliases[].DefinitionOrganisationID
+Risk  →  TechnicalAssurances[].Reviewers[].OrganisationID
+RockSample  →  NameAliases[].DefinitionOrganisationID
+RockSample  →  TechnicalAssurances[].Reviewers[].OrganisationID
+RockVolumeFeature  →  NameAliases[].DefinitionOrganisationID
+RockVolumeFeature  →  TechnicalAssurances[].Reviewers[].OrganisationID
+Seismic2DInterpretationSet  →  NameAliases[].DefinitionOrganisationID
+Seismic2DInterpretationSet  →  TechnicalAssurances[].Reviewers[].OrganisationID
+Seismic3DInterpretationSet  →  NameAliases[].DefinitionOrganisationID
+Seismic3DInterpretationSet  →  TechnicalAssurances[].Reviewers[].OrganisationID
+SeismicAcquisitionSurvey  →  NameAliases[].DefinitionOrganisationID
+SeismicAcquisitionSurvey  →  TechnicalAssurances[].Reviewers[].OrganisationID
+SeismicProcessingProject  →  NameAliases[].DefinitionOrganisationID
+SeismicProcessingProject  →  TechnicalAssurances[].Reviewers[].OrganisationID
+StorageFacility  →  NameAliases[].DefinitionOrganisationID
+StorageFacility  →  TechnicalAssurances[].Reviewers[].OrganisationID
+SurveyProgram  →  NameAliases[].DefinitionOrganisationID
+SurveyProgram  →  TechnicalAssurances[].Reviewers[].OrganisationID
+Well  →  NameAliases[].DefinitionOrganisationID
+Well  →  TechnicalAssurances[].Reviewers[].OrganisationID
+WellActivity  →  NameAliases[].DefinitionOrganisationID
+WellActivity  →  TechnicalAssurances[].Reviewers[].OrganisationID
+WellActivityProgram  →  NameAliases[].DefinitionOrganisationID
+WellActivityProgram  →  TechnicalAssurances[].Reviewers[].OrganisationID
+WellBarrierElementTest  →  NameAliases[].DefinitionOrganisationID
+WellBarrierElementTest  →  TechnicalAssurances[].Reviewers[].OrganisationID
+WellPlanningWell  →  NameAliases[].DefinitionOrganisationID
+WellPlanningWell  →  TechnicalAssurances[].Reviewers[].OrganisationID
+WellPlanningWellbore  →  NameAliases[].DefinitionOrganisationID
+WellPlanningWellbore  →  TechnicalAssurances[].Reviewers[].OrganisationID
+Wellbore  →  NameAliases[].DefinitionOrganisationID
+Wellbore  →  TechnicalAssurances[].Reviewers[].OrganisationID
+WellboreArchitecture  →  NameAliases[].DefinitionOrganisationID
+WellboreArchitecture  →  TechnicalAssurances[].Reviewers[].OrganisationID
+WellboreOpening  →  NameAliases[].DefinitionOrganisationID
+WellboreOpening  →  TechnicalAssurances[].Reviewers[].OrganisationID
+}
+abstract "AbstractProject" <<Abstraction>> {
+ActivityPlan  →  Contractors[].ContractorOrganisationID
+ActivityPlan  →  Operator
+ActivityPlan  →  Personnel[].CompanyOrganisationID
+BHARun  →  Contractors[].ContractorOrganisationID
+BHARun  →  Operator
+BHARun  →  Personnel[].CompanyOrganisationID
+ConnectedSourceDataJob  →  Contractors[].ContractorOrganisationID
+ConnectedSourceDataJob  →  Operator
+ConnectedSourceDataJob  →  Personnel[].CompanyOrganisationID
+ConnectedSourceRegistryEntry  →  Contractors[].ContractorOrganisationID
+ConnectedSourceRegistryEntry  →  Operator
+ConnectedSourceRegistryEntry  →  Personnel[].CompanyOrganisationID
+EvaluationPlan  →  Contractors[].ContractorOrganisationID
+EvaluationPlan  →  Operator
+EvaluationPlan  →  Personnel[].CompanyOrganisationID
+RigUtilization  →  Contractors[].ContractorOrganisationID
+RigUtilization  →  Operator
+RigUtilization  →  Personnel[].CompanyOrganisationID
+Seismic2DInterpretationSet  →  Contractors[].ContractorOrganisationID
+Seismic2DInterpretationSet  →  Operator
+Seismic2DInterpretationSet  →  Personnel[].CompanyOrganisationID
+Seismic3DInterpretationSet  →  Contractors[].ContractorOrganisationID
+Seismic3DInterpretationSet  →  Operator
+Seismic3DInterpretationSet  →  Personnel[].CompanyOrganisationID
+SeismicAcquisitionSurvey  →  Contractors[].ContractorOrganisationID
+SeismicAcquisitionSurvey  →  Operator
+SeismicAcquisitionSurvey  →  Personnel[].CompanyOrganisationID
+SeismicProcessingProject  →  Contractors[].ContractorOrganisationID
+SeismicProcessingProject  →  Operator
+SeismicProcessingProject  →  Personnel[].CompanyOrganisationID
+SurveyProgram  →  Contractors[].ContractorOrganisationID
+SurveyProgram  →  Operator
+SurveyProgram  →  Personnel[].CompanyOrganisationID
+WellActivity  →  Contractors[].ContractorOrganisationID
+WellActivity  →  Operator
+WellActivity  →  Personnel[].CompanyOrganisationID
+WellActivityProgram  →  Contractors[].ContractorOrganisationID
+WellActivityProgram  →  Operator
+WellActivityProgram  →  Personnel[].CompanyOrganisationID
+WellBarrierElementTest  →  Contractors[].ContractorOrganisationID
+WellBarrierElementTest  →  Operator
+WellBarrierElementTest  →  Personnel[].CompanyOrganisationID
+}
+abstract "AbstractReferenceType" <<Abstraction>> {
+ActivityCode  →  NameAlias[].DefinitionOrganisationID
+ActivityLevel  →  NameAlias[].DefinitionOrganisationID
+ActivityOutcome  →  NameAlias[].DefinitionOrganisationID
+ActivityOutcomeDetail  →  NameAlias[].DefinitionOrganisationID
+ActivityStatus  →  NameAlias[].DefinitionOrganisationID
+ActivityType  →  NameAlias[].DefinitionOrganisationID
+AdditiveRole  →  NameAlias[].DefinitionOrganisationID
+AdditiveType  →  NameAlias[].DefinitionOrganisationID
+AgreementType  →  NameAlias[].DefinitionOrganisationID
+AliasNameType  →  NameAlias[].DefinitionOrganisationID
+AliasNameTypeClass  →  NameAlias[].DefinitionOrganisationID
+AnisotropyType  →  NameAlias[].DefinitionOrganisationID
+AnnularFluidType  →  NameAlias[].DefinitionOrganisationID
+ArtefactRole  →  NameAlias[].DefinitionOrganisationID
+ArtificialLiftType  →  NameAlias[].DefinitionOrganisationID
+AzimuthReferenceType  →  NameAlias[].DefinitionOrganisationID
+BasinType  →  NameAlias[].DefinitionOrganisationID
+BhaStatus  →  NameAlias[].DefinitionOrganisationID
+BinGridDefinitionMethodType  →  NameAlias[].DefinitionOrganisationID
+BitDullCode  →  NameAlias[].DefinitionOrganisationID
+BitReasonPulled  →  NameAlias[].DefinitionOrganisationID
+BitType  →  NameAlias[].DefinitionOrganisationID
+BottomHolePressureType  →  NameAlias[].DefinitionOrganisationID
+BoundaryRelationType  →  NameAlias[].DefinitionOrganisationID
+CalculationMethodType  →  NameAlias[].DefinitionOrganisationID
+CatalogMapStateType  →  NameAlias[].DefinitionOrganisationID
+CellShapeType  →  NameAlias[].DefinitionOrganisationID
+CementJobType  →  NameAlias[].DefinitionOrganisationID
+ChronoStratigraphy  →  NameAlias[].DefinitionOrganisationID
+CollectionPurpose  →  NameAlias[].DefinitionOrganisationID
+ColumnBasedTableType  →  NameAlias[].DefinitionOrganisationID
+ColumnShapeType  →  NameAlias[].DefinitionOrganisationID
+CompressionMethodType  →  NameAlias[].DefinitionOrganisationID
+ContactRoleType  →  NameAlias[].DefinitionOrganisationID
+ContractorType  →  NameAlias[].DefinitionOrganisationID
+ConventionalCoreType  →  NameAlias[].DefinitionOrganisationID
+ConveyanceMethod  →  NameAlias[].DefinitionOrganisationID
+CoordinateReferenceSystem  →  NameAlias[].DefinitionOrganisationID
+CoordinateTransformation  →  NameAlias[].DefinitionOrganisationID
+CorePreservationType  →  NameAlias[].DefinitionOrganisationID
+Currency  →  NameAlias[].DefinitionOrganisationID
+CurveSampleType  →  NameAlias[].DefinitionOrganisationID
+DataGovernanceRoleType  →  NameAlias[].DefinitionOrganisationID
+DataRuleDimensionType  →  NameAlias[].DefinitionOrganisationID
+DataRulePurposeType  →  NameAlias[].DefinitionOrganisationID
+DepositionGeometryType  →  NameAlias[].DefinitionOrganisationID
+DimensionType  →  NameAlias[].DefinitionOrganisationID
+DiscoverabilityBySearch  →  NameAlias[].DefinitionOrganisationID
+DiscretisationSchemeType  →  NameAlias[].DefinitionOrganisationID
+DocumentType  →  NameAlias[].DefinitionOrganisationID
+DomainType  →  NameAlias[].DefinitionOrganisationID
+DrillingActivityClassType  →  NameAlias[].DefinitionOrganisationID
+DrillingReasonType  →  NameAlias[].DefinitionOrganisationID
+EncodingFormatType  →  NameAlias[].DefinitionOrganisationID
+ExistenceKind  →  NameAlias[].DefinitionOrganisationID
+ExternalCatalogNamespace  →  NameAlias[].DefinitionOrganisationID
+ExternalReferenceValueMapping  →  NameAlias[].DefinitionOrganisationID
+ExternalUnitOfMeasure  →  NameAlias[].DefinitionOrganisationID
+ExternalUnitQuantity  →  NameAlias[].DefinitionOrganisationID
+FacetRole  →  NameAlias[].DefinitionOrganisationID
+FacetType  →  NameAlias[].DefinitionOrganisationID
+FacilityEventType  →  NameAlias[].DefinitionOrganisationID
+FacilityStateType  →  NameAlias[].DefinitionOrganisationID
+FacilityType  →  NameAlias[].DefinitionOrganisationID
+FaultThrowType  →  NameAlias[].DefinitionOrganisationID
+FeatureType  →  NameAlias[].DefinitionOrganisationID
+FluidContactType  →  NameAlias[].DefinitionOrganisationID
+FluidPhaseType  →  NameAlias[].DefinitionOrganisationID
+FluidPropertyFacetName  →  NameAlias[].DefinitionOrganisationID
+FluidPropertyName  →  NameAlias[].DefinitionOrganisationID
+FluidRheologicalModelType  →  NameAlias[].DefinitionOrganisationID
+FluidRole  →  NameAlias[].DefinitionOrganisationID
+FluidType  →  NameAlias[].DefinitionOrganisationID
+FormationIntegrityPressureDataSource  →  NameAlias[].DefinitionOrganisationID
+FormationIntegritySurfacePressureDataSource  →  NameAlias[].DefinitionOrganisationID
+FormationIntegrityTestResult  →  NameAlias[].DefinitionOrganisationID
+FormationIntegrityTestType  →  NameAlias[].DefinitionOrganisationID
+FormationPressureTestType  →  NameAlias[].DefinitionOrganisationID
+GasReadingType  →  NameAlias[].DefinitionOrganisationID
+GeoPoliticalEntityType  →  NameAlias[].DefinitionOrganisationID
+GeoReferencedImageType  →  NameAlias[].DefinitionOrganisationID
+GeologicUnitShapeType  →  NameAlias[].DefinitionOrganisationID
+GeologicalFormation  →  NameAlias[].DefinitionOrganisationID
+GrainDensityMeasurementType  →  NameAlias[].DefinitionOrganisationID
+GrainSizeAnalysisMethod  →  NameAlias[].DefinitionOrganisationID
+GrainSizeClassification  →  NameAlias[].DefinitionOrganisationID
+GrainSizeClassificationScheme  →  NameAlias[].DefinitionOrganisationID
+HeaderKeyName  →  NameAlias[].DefinitionOrganisationID
+IjkCellFace  →  NameAlias[].DefinitionOrganisationID
+ImageLightingCondition  →  NameAlias[].DefinitionOrganisationID
+InSARApplication  →  NameAlias[].DefinitionOrganisationID
+InSARFrequencyBand  →  NameAlias[].DefinitionOrganisationID
+InSARImageMode  →  NameAlias[].DefinitionOrganisationID
+InSARPolarisation  →  NameAlias[].DefinitionOrganisationID
+InSARProcessingType  →  NameAlias[].DefinitionOrganisationID
+IndexPropertyPathConfiguration  →  NameAlias[].DefinitionOrganisationID
+IndexableElement  →  NameAlias[].DefinitionOrganisationID
+InterpolationMethod  →  NameAlias[].DefinitionOrganisationID
+IsolatedIntervalType  →  NameAlias[].DefinitionOrganisationID
+KDirectionType  →  NameAlias[].DefinitionOrganisationID
+LaheeClass  →  NameAlias[].DefinitionOrganisationID
+LegalStatus  →  NameAlias[].DefinitionOrganisationID
+LicenseState  →  NameAlias[].DefinitionOrganisationID
+LineageRelationshipType  →  NameAlias[].DefinitionOrganisationID
+LinerType  →  NameAlias[].DefinitionOrganisationID
+LithoStratigraphy  →  NameAlias[].DefinitionOrganisationID
+LithologyType  →  NameAlias[].DefinitionOrganisationID
+LogCurveBusinessValue  →  NameAlias[].DefinitionOrganisationID
+LogCurveFamily  →  NameAlias[].DefinitionOrganisationID
+LogCurveMainFamily  →  NameAlias[].DefinitionOrganisationID
+LogCurveType  →  NameAlias[].DefinitionOrganisationID
+LogType  →  NameAlias[].DefinitionOrganisationID
+MarkerPropertyType  →  NameAlias[].DefinitionOrganisationID
+MarkerType  →  NameAlias[].DefinitionOrganisationID
+MudBaseType  →  NameAlias[].DefinitionOrganisationID
+MudClass  →  NameAlias[].DefinitionOrganisationID
+OAuth2FlowType  →  NameAlias[].DefinitionOrganisationID
+OSDUJsonExtensions  →  NameAlias[].DefinitionOrganisationID
+OSDURegion  →  NameAlias[].DefinitionOrganisationID
+ObjectiveType  →  NameAlias[].DefinitionOrganisationID
+ObligationType  →  NameAlias[].DefinitionOrganisationID
+OperatingEnvironment  →  NameAlias[].DefinitionOrganisationID
+OrderingCriteriaType  →  NameAlias[].DefinitionOrganisationID
+OrganisationType  →  NameAlias[].DefinitionOrganisationID
+PPFGContextType  →  NameAlias[].DefinitionOrganisationID
+PPFGCurveFamily  →  NameAlias[].DefinitionOrganisationID
+PPFGCurveLithoType  →  NameAlias[].DefinitionOrganisationID
+PPFGCurveMainFamily  →  NameAlias[].DefinitionOrganisationID
+PPFGCurveMnemonic  →  NameAlias[].DefinitionOrganisationID
+PPFGCurveProbability  →  NameAlias[].DefinitionOrganisationID
+PPFGCurveProcessingType  →  NameAlias[].DefinitionOrganisationID
+PPFGCurveTransformModelType  →  NameAlias[].DefinitionOrganisationID
+ParameterKind  →  NameAlias[].DefinitionOrganisationID
+ParameterRole  →  NameAlias[].DefinitionOrganisationID
+ParameterType  →  NameAlias[].DefinitionOrganisationID
+ParentMatchingRuleSets  →  NameAlias[].DefinitionOrganisationID
+PerforationCentralizationMethodType  →  NameAlias[].DefinitionOrganisationID
+PerforationConveyedMethod  →  NameAlias[].DefinitionOrganisationID
+PerforationGunCarrierCategory  →  NameAlias[].DefinitionOrganisationID
+PerforationGunCarrierModel  →  NameAlias[].DefinitionOrganisationID
+PerforationGunCarrierType  →  NameAlias[].DefinitionOrganisationID
+PerforationGunChargeShape  →  NameAlias[].DefinitionOrganisationID
+PerforationGunChargeSize  →  NameAlias[].DefinitionOrganisationID
+PerforationGunChargeType  →  NameAlias[].DefinitionOrganisationID
+PerforationGunFiringHeadType  →  NameAlias[].DefinitionOrganisationID
+PerforationGunMetallurgyType  →  NameAlias[].DefinitionOrganisationID
+PerforationGunPhasingType  →  NameAlias[].DefinitionOrganisationID
+PerforationIntervalReason  →  NameAlias[].DefinitionOrganisationID
+PerforationIntervalType  →  NameAlias[].DefinitionOrganisationID
+PerforationIntervalWLSize  →  NameAlias[].DefinitionOrganisationID
+PerforationPillType  →  NameAlias[].DefinitionOrganisationID
+PermeabilityMeasurementType  →  NameAlias[].DefinitionOrganisationID
+PersonnelOrganisationRole  →  NameAlias[].DefinitionOrganisationID
+PersonnelServiceType  →  NameAlias[].DefinitionOrganisationID
+PetroleumSystemElementType  →  NameAlias[].DefinitionOrganisationID
+PillarShapeType  →  NameAlias[].DefinitionOrganisationID
+PlayType  →  NameAlias[].DefinitionOrganisationID
+PlugType  →  NameAlias[].DefinitionOrganisationID
+PorosityMeasurementType  →  NameAlias[].DefinitionOrganisationID
+PressureMeasurementType  →  NameAlias[].DefinitionOrganisationID
+ProcessingParameterType  →  NameAlias[].DefinitionOrganisationID
+ProjectRole  →  NameAlias[].DefinitionOrganisationID
+ProjectStateType  →  NameAlias[].DefinitionOrganisationID
+PropertyFieldRepresentationType  →  NameAlias[].DefinitionOrganisationID
+PropertyNameType  →  NameAlias[].DefinitionOrganisationID
+PropertyType  →  NameAlias[].DefinitionOrganisationID
+ProspectType  →  NameAlias[].DefinitionOrganisationID
+PumpOpType  →  NameAlias[].DefinitionOrganisationID
+QualitativeSpatialAccuracyType  →  NameAlias[].DefinitionOrganisationID
+QualityDataRule  →  NameAlias[].DefinitionOrganisationID
+QualityDataRuleSet  →  NameAlias[].DefinitionOrganisationID
+QuantitativeAccuracyBand  →  NameAlias[].DefinitionOrganisationID
+ReasonTripType  →  NameAlias[].DefinitionOrganisationID
+ReferenceValueUpgradeLookUp  →  NameAlias[].DefinitionOrganisationID
+RepresentationRole  →  NameAlias[].DefinitionOrganisationID
+RepresentationType  →  NameAlias[].DefinitionOrganisationID
+ResourceCurationStatus  →  NameAlias[].DefinitionOrganisationID
+ResourceLifecycleStatus  →  NameAlias[].DefinitionOrganisationID
+ResourceSecurityClassification  →  NameAlias[].DefinitionOrganisationID
+RigType  →  NameAlias[].DefinitionOrganisationID
+RiskCategory  →  NameAlias[].DefinitionOrganisationID
+RiskConsequenceCategory  →  NameAlias[].DefinitionOrganisationID
+RiskConsequenceSubCategory  →  NameAlias[].DefinitionOrganisationID
+RiskDiscipline  →  NameAlias[].DefinitionOrganisationID
+RiskHierarchyLevel  →  NameAlias[].DefinitionOrganisationID
+RiskResponseStatus  →  NameAlias[].DefinitionOrganisationID
+RiskSubCategory  →  NameAlias[].DefinitionOrganisationID
+RiskType  →  NameAlias[].DefinitionOrganisationID
+RockImageType  →  NameAlias[].DefinitionOrganisationID
+RockSampleAnalysisType  →  NameAlias[].DefinitionOrganisationID
+RockSampleType  →  NameAlias[].DefinitionOrganisationID
+SEGY-HeaderMappingTemplate  →  NameAlias[].DefinitionOrganisationID
+SampleOrientationType  →  NameAlias[].DefinitionOrganisationID
+SatelliteGeometry  →  NameAlias[].DefinitionOrganisationID
+SatelliteMission  →  NameAlias[].DefinitionOrganisationID
+SaturationMethodType  →  NameAlias[].DefinitionOrganisationID
+SchemaFormatType  →  NameAlias[].DefinitionOrganisationID
+SchemaUpgradeChain  →  NameAlias[].DefinitionOrganisationID
+SchemaUpgradeSpecification  →  NameAlias[].DefinitionOrganisationID
+SectionType  →  NameAlias[].DefinitionOrganisationID
+SecuritySchemeType  →  NameAlias[].DefinitionOrganisationID
+SeismicAcquisitionType  →  NameAlias[].DefinitionOrganisationID
+SeismicAttributeType  →  NameAlias[].DefinitionOrganisationID
+SeismicBinGridType  →  NameAlias[].DefinitionOrganisationID
+SeismicDomainType  →  NameAlias[].DefinitionOrganisationID
+SeismicEnergySourceType  →  NameAlias[].DefinitionOrganisationID
+SeismicFaultType  →  NameAlias[].DefinitionOrganisationID
+SeismicFilteringType  →  NameAlias[].DefinitionOrganisationID
+SeismicGatherType  →  NameAlias[].DefinitionOrganisationID
+SeismicGeometryType  →  NameAlias[].DefinitionOrganisationID
+SeismicHorizonType  →  NameAlias[].DefinitionOrganisationID
+SeismicMigrationType  →  NameAlias[].DefinitionOrganisationID
+SeismicPhase  →  NameAlias[].DefinitionOrganisationID
+SeismicPickingType  →  NameAlias[].DefinitionOrganisationID
+SeismicPolarity  →  NameAlias[].DefinitionOrganisationID
+SeismicProcessingStageType  →  NameAlias[].DefinitionOrganisationID
+SeismicReceiverType  →  NameAlias[].DefinitionOrganisationID
+SeismicStackingType  →  NameAlias[].DefinitionOrganisationID
+SeismicTraceDataDimensionalityType  →  NameAlias[].DefinitionOrganisationID
+SeismicTraceSortOrder  →  NameAlias[].DefinitionOrganisationID
+SeismicWaveType  →  NameAlias[].DefinitionOrganisationID
+SequenceStratigraphicSchemaType  →  NameAlias[].DefinitionOrganisationID
+SequenceStratigraphySurfaceType  →  NameAlias[].DefinitionOrganisationID
+SidewallCoreType  →  NameAlias[].DefinitionOrganisationID
+SoilGasAnalysisType  →  NameAlias[].DefinitionOrganisationID
+SoilGasApplication  →  NameAlias[].DefinitionOrganisationID
+SoilGasSamplingMethod  →  NameAlias[].DefinitionOrganisationID
+SpatialGeometryType  →  NameAlias[].DefinitionOrganisationID
+SpatialParameterType  →  NameAlias[].DefinitionOrganisationID
+StandardsOrganisation  →  NameAlias[].DefinitionOrganisationID
+StratigraphicColumnRankUnitType  →  NameAlias[].DefinitionOrganisationID
+StratigraphicColumnValidityAreaType  →  NameAlias[].DefinitionOrganisationID
+StratigraphicRoleType  →  NameAlias[].DefinitionOrganisationID
+StringClass  →  NameAlias[].DefinitionOrganisationID
+SurveyToolType  →  NameAlias[].DefinitionOrganisationID
+TargetShape  →  NameAlias[].DefinitionOrganisationID
+TargetType  →  NameAlias[].DefinitionOrganisationID
+TechnicalAssuranceType  →  NameAlias[].DefinitionOrganisationID
+TectonicSettingType  →  NameAlias[].DefinitionOrganisationID
+TestSubType  →  NameAlias[].DefinitionOrganisationID
+TestType  →  NameAlias[].DefinitionOrganisationID
+TrajectoryStationPropertyType  →  NameAlias[].DefinitionOrganisationID
+TubularAssemblyStatusType  →  NameAlias[].DefinitionOrganisationID
+TubularAssemblyType  →  NameAlias[].DefinitionOrganisationID
+TubularComponentConnectionType  →  NameAlias[].DefinitionOrganisationID
+TubularComponentGrade  →  NameAlias[].DefinitionOrganisationID
+TubularComponentPinBoxType  →  NameAlias[].DefinitionOrganisationID
+TubularComponentType  →  NameAlias[].DefinitionOrganisationID
+TubularExtCompAttachMechanism  →  NameAlias[].DefinitionOrganisationID
+TubularExtCompAttachPattern  →  NameAlias[].DefinitionOrganisationID
+TubularExtCompType  →  NameAlias[].DefinitionOrganisationID
+TubularMaterialType  →  NameAlias[].DefinitionOrganisationID
+TubularUmbilicalServiceType  →  NameAlias[].DefinitionOrganisationID
+TubularUmbilicalType  →  NameAlias[].DefinitionOrganisationID
+UnitOfMeasure  →  NameAlias[].DefinitionOrganisationID
+UnitOfMeasureConfiguration  →  NameAlias[].DefinitionOrganisationID
+UnitQuantity  →  NameAlias[].DefinitionOrganisationID
+ValueChainStatusType  →  NameAlias[].DefinitionOrganisationID
+VelocityAnalysisMethod  →  NameAlias[].DefinitionOrganisationID
+VelocityDirectionType  →  NameAlias[].DefinitionOrganisationID
+VelocityType  →  NameAlias[].DefinitionOrganisationID
+VerticalMeasurementPath  →  NameAlias[].DefinitionOrganisationID
+VerticalMeasurementSource  →  NameAlias[].DefinitionOrganisationID
+VerticalMeasurementType  →  NameAlias[].DefinitionOrganisationID
+WeatherType  →  NameAlias[].DefinitionOrganisationID
+WellActivityPhaseType  →  NameAlias[].DefinitionOrganisationID
+WellActivityProgramType  →  NameAlias[].DefinitionOrganisationID
+WellActivityType  →  NameAlias[].DefinitionOrganisationID
+WellBusinessIntention  →  NameAlias[].DefinitionOrganisationID
+WellBusinessIntentionOutcome  →  NameAlias[].DefinitionOrganisationID
+WellCondition  →  NameAlias[].DefinitionOrganisationID
+WellFluidDirection  →  NameAlias[].DefinitionOrganisationID
+WellInterestType  →  NameAlias[].DefinitionOrganisationID
+WellLogSamplingDomainType  →  NameAlias[].DefinitionOrganisationID
+WellProductType  →  NameAlias[].DefinitionOrganisationID
+WellRole  →  NameAlias[].DefinitionOrganisationID
+WellSiteProductType  →  NameAlias[].DefinitionOrganisationID
+WellStatusSummary  →  NameAlias[].DefinitionOrganisationID
+WellTechnologyApplied  →  NameAlias[].DefinitionOrganisationID
+WellboreFluidType  →  NameAlias[].DefinitionOrganisationID
+WellboreOpeningStateType  →  NameAlias[].DefinitionOrganisationID
+WellboreOpeningType  →  NameAlias[].DefinitionOrganisationID
+WellboreReason  →  NameAlias[].DefinitionOrganisationID
+WellboreTrajectoryType  →  NameAlias[].DefinitionOrganisationID
+WellheadConnection  →  NameAlias[].DefinitionOrganisationID
+WordFormatType  →  NameAlias[].DefinitionOrganisationID
+WorkflowPersonaType  →  NameAlias[].DefinitionOrganisationID
+WorkflowUsageType  →  NameAlias[].DefinitionOrganisationID
+}
+abstract "AbstractStorageLocation" <<abstract>> {
+RockSample  →  SampleStorageLocations[].StorageOrganisationID
+}
+abstract "AbstractTechnicalAssurance" <<abstract>> {
+GenericWorkProductComponent  →  TechnicalAssurances[].Reviewers[].OrganisationID
+Manifest  →  WorkProductComponents[].TechnicalAssurances[].Reviewers[].OrganisationID
+}
+abstract "AbstractWPCGroupType" <<Abstraction>> {
+Activity  →  NameAliases[].DefinitionOrganisationID
+Activity  →  TechnicalAssurances[].Reviewers[].OrganisationID
+AquiferInterpretation  →  NameAliases[].DefinitionOrganisationID
+AquiferInterpretation  →  TechnicalAssurances[].Reviewers[].OrganisationID
+ColumnBasedTable  →  NameAliases[].DefinitionOrganisationID
+ColumnBasedTable  →  TechnicalAssurances[].Reviewers[].OrganisationID
+DataQuality  →  NameAliases[].DefinitionOrganisationID
+DataQuality  →  TechnicalAssurances[].Reviewers[].OrganisationID
+Document  →  NameAliases[].DefinitionOrganisationID
+Document  →  TechnicalAssurances[].Reviewers[].OrganisationID
+EarthModelInterpretation  →  NameAliases[].DefinitionOrganisationID
+EarthModelInterpretation  →  TechnicalAssurances[].Reviewers[].OrganisationID
+FaultInterpretation  →  NameAliases[].DefinitionOrganisationID
+FaultInterpretation  →  TechnicalAssurances[].Reviewers[].OrganisationID
+FaultSystem  →  NameAliases[].DefinitionOrganisationID
+FaultSystem  →  TechnicalAssurances[].Reviewers[].OrganisationID
+FluidBoundaryInterpretation  →  NameAliases[].DefinitionOrganisationID
+FluidBoundaryInterpretation  →  TechnicalAssurances[].Reviewers[].OrganisationID
+FormationIntegrityTest  →  NameAliases[].DefinitionOrganisationID
+FormationIntegrityTest  →  TechnicalAssurances[].Reviewers[].OrganisationID
+GenericImage  →  NameAliases[].DefinitionOrganisationID
+GenericImage  →  TechnicalAssurances[].Reviewers[].OrganisationID
+GenericProperty  →  NameAliases[].DefinitionOrganisationID
+GenericProperty  →  TechnicalAssurances[].Reviewers[].OrganisationID
+GenericRepresentation  →  NameAliases[].DefinitionOrganisationID
+GenericRepresentation  →  TechnicalAssurances[].Reviewers[].OrganisationID
+GeoReferencedImage  →  NameAliases[].DefinitionOrganisationID
+GeoReferencedImage  →  TechnicalAssurances[].Reviewers[].OrganisationID
+GeobodyBoundaryInterpretation  →  NameAliases[].DefinitionOrganisationID
+GeobodyBoundaryInterpretation  →  TechnicalAssurances[].Reviewers[].OrganisationID
+GeobodyInterpretation  →  NameAliases[].DefinitionOrganisationID
+GeobodyInterpretation  →  TechnicalAssurances[].Reviewers[].OrganisationID
+GeologicUnitOccurrenceInterpretation  →  NameAliases[].DefinitionOrganisationID
+GeologicUnitOccurrenceInterpretation  →  TechnicalAssurances[].Reviewers[].OrganisationID
+GpGridRepresentation  →  NameAliases[].DefinitionOrganisationID
+GpGridRepresentation  →  TechnicalAssurances[].Reviewers[].OrganisationID
+GridConnectionSetRepresentation  →  NameAliases[].DefinitionOrganisationID
+GridConnectionSetRepresentation  →  TechnicalAssurances[].Reviewers[].OrganisationID
+HorizonInterpretation  →  NameAliases[].DefinitionOrganisationID
+HorizonInterpretation  →  TechnicalAssurances[].Reviewers[].OrganisationID
+IjkGridNumericalAquiferRepresentation  →  NameAliases[].DefinitionOrganisationID
+IjkGridNumericalAquiferRepresentation  →  TechnicalAssurances[].Reviewers[].OrganisationID
+IjkGridRepresentation  →  NameAliases[].DefinitionOrganisationID
+IjkGridRepresentation  →  TechnicalAssurances[].Reviewers[].OrganisationID
+LocalBoundaryFeature  →  NameAliases[].DefinitionOrganisationID
+LocalBoundaryFeature  →  TechnicalAssurances[].Reviewers[].OrganisationID
+LocalModelCompoundCrs  →  NameAliases[].DefinitionOrganisationID
+LocalModelCompoundCrs  →  TechnicalAssurances[].Reviewers[].OrganisationID
+LocalModelFeature  →  NameAliases[].DefinitionOrganisationID
+LocalModelFeature  →  TechnicalAssurances[].Reviewers[].OrganisationID
+LocalRockVolumeFeature  →  NameAliases[].DefinitionOrganisationID
+LocalRockVolumeFeature  →  TechnicalAssurances[].Reviewers[].OrganisationID
+NotionalSeismicLine  →  NameAliases[].DefinitionOrganisationID
+NotionalSeismicLine  →  TechnicalAssurances[].Reviewers[].OrganisationID
+PPFGDataset  →  NameAliases[].DefinitionOrganisationID
+PPFGDataset  →  TechnicalAssurances[].Reviewers[].OrganisationID
+PersistedCollection  →  NameAliases[].DefinitionOrganisationID
+PersistedCollection  →  TechnicalAssurances[].Reviewers[].OrganisationID
+PlannedLithology  →  NameAliases[].DefinitionOrganisationID
+PlannedLithology  →  TechnicalAssurances[].Reviewers[].OrganisationID
+ProcessedInSAR  →  NameAliases[].DefinitionOrganisationID
+ProcessedInSAR  →  TechnicalAssurances[].Reviewers[].OrganisationID
+ReservoirCompartmentInterpretation  →  NameAliases[].DefinitionOrganisationID
+ReservoirCompartmentInterpretation  →  TechnicalAssurances[].Reviewers[].OrganisationID
+RockFluidOrganizationInterpretation  →  NameAliases[].DefinitionOrganisationID
+RockFluidOrganizationInterpretation  →  TechnicalAssurances[].Reviewers[].OrganisationID
+RockFluidUnitInterpretation  →  NameAliases[].DefinitionOrganisationID
+RockFluidUnitInterpretation  →  TechnicalAssurances[].Reviewers[].OrganisationID
+RockImage  →  NameAliases[].DefinitionOrganisationID
+RockImage  →  TechnicalAssurances[].Reviewers[].OrganisationID
+RockSampleAnalysis  →  NameAliases[].DefinitionOrganisationID
+RockSampleAnalysis  →  TechnicalAssurances[].Reviewers[].OrganisationID
+SealedSurfaceFramework  →  NameAliases[].DefinitionOrganisationID
+SealedSurfaceFramework  →  TechnicalAssurances[].Reviewers[].OrganisationID
+SealedVolumeFramework  →  NameAliases[].DefinitionOrganisationID
+SealedVolumeFramework  →  TechnicalAssurances[].Reviewers[].OrganisationID
+SeismicAcquisitionDocuments  →  NameAliases[].DefinitionOrganisationID
+SeismicAcquisitionDocuments  →  TechnicalAssurances[].Reviewers[].OrganisationID
+SeismicBinGrid  →  NameAliases[].DefinitionOrganisationID
+SeismicBinGrid  →  TechnicalAssurances[].Reviewers[].OrganisationID
+SeismicFault  →  NameAliases[].DefinitionOrganisationID
+SeismicFault  →  TechnicalAssurances[].Reviewers[].OrganisationID
+SeismicFieldTraceData  →  NameAliases[].DefinitionOrganisationID
+SeismicFieldTraceData  →  TechnicalAssurances[].Reviewers[].OrganisationID
+SeismicHorizon  →  NameAliases[].DefinitionOrganisationID
+SeismicHorizon  →  TechnicalAssurances[].Reviewers[].OrganisationID
+SeismicLineGeometry  →  NameAliases[].DefinitionOrganisationID
+SeismicLineGeometry  →  TechnicalAssurances[].Reviewers[].OrganisationID
+SeismicTraceData  →  NameAliases[].DefinitionOrganisationID
+SeismicTraceData  →  TechnicalAssurances[].Reviewers[].OrganisationID
+SoilGasMonitoring  →  NameAliases[].DefinitionOrganisationID
+SoilGasMonitoring  →  TechnicalAssurances[].Reviewers[].OrganisationID
+StratigraphicColumn  →  NameAliases[].DefinitionOrganisationID
+StratigraphicColumn  →  TechnicalAssurances[].Reviewers[].OrganisationID
+StratigraphicColumnRankInterpretation  →  NameAliases[].DefinitionOrganisationID
+StratigraphicColumnRankInterpretation  →  TechnicalAssurances[].Reviewers[].OrganisationID
+StratigraphicUnitInterpretation  →  NameAliases[].DefinitionOrganisationID
+StratigraphicUnitInterpretation  →  TechnicalAssurances[].Reviewers[].OrganisationID
+StructuralOrganizationInterpretation  →  NameAliases[].DefinitionOrganisationID
+StructuralOrganizationInterpretation  →  TechnicalAssurances[].Reviewers[].OrganisationID
+SubRepresentation  →  NameAliases[].DefinitionOrganisationID
+SubRepresentation  →  TechnicalAssurances[].Reviewers[].OrganisationID
+TimeSeries  →  NameAliases[].DefinitionOrganisationID
+TimeSeries  →  TechnicalAssurances[].Reviewers[].OrganisationID
+TubularAssembly  →  NameAliases[].DefinitionOrganisationID
+TubularAssembly  →  TechnicalAssurances[].Reviewers[].OrganisationID
+TubularComponent  →  NameAliases[].DefinitionOrganisationID
+TubularComponent  →  TechnicalAssurances[].Reviewers[].OrganisationID
+TubularExternalComponent  →  TechnicalAssurances[].Reviewers[].OrganisationID
+TubularUmbilical  →  NameAliases[].DefinitionOrganisationID
+TubularUmbilical  →  TechnicalAssurances[].Reviewers[].OrganisationID
+UnsealedSurfaceFramework  →  NameAliases[].DefinitionOrganisationID
+UnsealedSurfaceFramework  →  TechnicalAssurances[].Reviewers[].OrganisationID
+UnstructuredColumnLayerGridRepresentation  →  NameAliases[].DefinitionOrganisationID
+UnstructuredColumnLayerGridRepresentation  →  TechnicalAssurances[].Reviewers[].OrganisationID
+UnstructuredGridRepresentation  →  NameAliases[].DefinitionOrganisationID
+UnstructuredGridRepresentation  →  TechnicalAssurances[].Reviewers[].OrganisationID
+VelocityModeling  →  NameAliases[].DefinitionOrganisationID
+VelocityModeling  →  TechnicalAssurances[].Reviewers[].OrganisationID
+VoidageGroupInterpretation  →  NameAliases[].DefinitionOrganisationID
+VoidageGroupInterpretation  →  TechnicalAssurances[].Reviewers[].OrganisationID
+WellLog  →  NameAliases[].DefinitionOrganisationID
+WellLog  →  TechnicalAssurances[].Reviewers[].OrganisationID
+WellboreIntervalSet  →  NameAliases[].DefinitionOrganisationID
+WellboreIntervalSet  →  TechnicalAssurances[].Reviewers[].OrganisationID
+WellboreMarkerSet  →  NameAliases[].DefinitionOrganisationID
+WellboreMarkerSet  →  TechnicalAssurances[].Reviewers[].OrganisationID
+WellboreTrajectory  →  NameAliases[].DefinitionOrganisationID
+WellboreTrajectory  →  TechnicalAssurances[].Reviewers[].OrganisationID
+}
+}
+package "master-data Entities" as MasterData <<frame>>
+{
+class "Agreement" <<master-data>> {
+Counterparties[]
+}
+class "ConnectedSourceRegistryEntry" <<master-data>> {
+SourceOrganisationID
+}
+class "Coring" <<master-data>> {
+ServiceCompanyID
+}
+class "FluidsProgram" <<master-data>> {
+FluidsSupplierID
+}
+class "FluidsReport" <<master-data>> {
+Fluid[].CompanyID
+}
+class "OperationsReport" <<master-data>> {
+CustomerId
+DrillActivity[].OperatorID
+DrillActivity[].ServiceProviderID
+Incident[].OrganisationID
+OperationsActivity[].OperatorID
+OperationsActivity[].ServiceProviderID
+Personnel[].OrganizationID
+StewardingCompanyID
+StewardingCompanyTeamID
+}
+class "Organisation" <<master-data>> {
+ParentOrganisationID
+}
+class "PerforationInterval" <<master-data>> {
+ChargeManufacturerID
+GunCarrierManufacturerID
+}
+class "PerforationJob" <<master-data>> {
+ContractorID
+}
+class "PlannedCementJob" <<master-data>> {
+ContractorID
+}
+class "Rig" <<master-data>> {
+OwnerID
+}
+class "Risk" <<master-data>> {
+AffectedPersonnel
+}
+class "RockSample" <<master-data>> {
+SampleOwnerID
+}
+class "SurveyProgram" <<master-data>> {
+SurveySections[].SurveyCompanyID
+}
+}
+package "work-product-component Entities" as WorkProductComponent <<frame>>
+{
+class "PPFGDataset" <<work-product-component>> {
+ServiceCompanyID
+}
+class "ProcessedInSAR" <<work-product-component>> {
+ServiceCompanyID
+}
+class "RockImage" <<work-product-component>> {
+ServiceCompanyID
+}
+class "RockSampleAnalysis" <<work-product-component>> {
+AnalysisOrganisationID
+}
+class "TubularComponent" <<work-product-component>> {
+ManufacturerID
+SupplierID
+}
+class "WellLog" <<work-product-component>> {
+CompanyID
+ServiceCompanyID
+}
+class "WellboreTrajectory" <<work-product-component>> {
+CompanyID
+ServiceCompanyID
+}
+}
+"Abstract" -->  "Organisation"
+"MasterData" -->  "Organisation"
+"WorkProductComponent" -->  "Organisation"
+abstract "AbstractMaster" <<Abstraction>>
+"Organisation" -right-|>  "AbstractMaster"
+}
+@enduml

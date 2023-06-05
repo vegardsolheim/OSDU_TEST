@@ -1,0 +1,80 @@
+@startuml
+hide methods
+skinparam groupInheritance 2
+skinparam class {
+    ArrowColor Black
+    BorderColor Black
+    BackgroundColor<<master-data>> LightSalmon
+    BackgroundColor<<work-product-component>> Gold
+    BackgroundColor<<abstract>> LightSteelBlue
+    BackgroundColor<<dataset>> Ivory
+    BackgroundColor<<reference-data>> Turquoise
+    BackgroundColor<<Abstraction>> LightSkyBlue
+    BackgroundColor<<error>> Red
+    BackgroundColor<<Activity>> LightSkyBlue
+    BackgroundColor<<ReferenceType>> LightSkyBlue
+    BackgroundColor<<WorkProductComponent>> LightSkyBlue
+    BackgroundColor<<Project>> LightSkyBlue
+    BackgroundColor<<File>> LightSkyBlue
+    BackgroundColor<<FileCollection>> LightSkyBlue
+    BackgroundColor<<MasterData>> LightSkyBlue
+    BackgroundColor<<nested array>> WhiteSmoke
+    BackgroundColor<<nested>> WhiteSmoke
+    packageStyle rectangle
+}
+package "Well Referenced-by View" <<rectangle>>
+{
+class "<size:24>Well</size>" as Well <<master-data>>
+left to right direction
+class "Well" <<master-data>>
+package "abstract Entities" as Abstract <<frame>>
+{
+abstract "AbstractFacilityVerticalMeasurement" <<abstract>> {
+Coring  →  VerticalMeasurement.VerticalReferenceEntityID
+FormationIntegrityTest  →  VerticalMeasurement.VerticalReferenceEntityID
+HoleSection  →  VerticalMeasurement.VerticalReferenceEntityID
+IsolatedInterval  →  VerticalMeasurement.VerticalReferenceEntityID
+PPFGDataset  →  VerticalMeasurement.VerticalReferenceEntityID
+PerforationInterval  →  VerticalMeasurement.VerticalReferenceEntityID
+PerforationJob  →  VerticalMeasurement.VerticalReferenceEntityID
+RockSample  →  VerticalMeasurement.VerticalReferenceEntityID
+RockSampleAnalysis  →  VerticalMeasurement.VerticalReferenceEntityID
+SeismicAcquisitionSurvey  →  VerticalMeasurement.VerticalReferenceEntityID
+SurveyProgram  →  VerticalMeasurement.VerticalReferenceEntityID
+TubularAssembly  →  VerticalMeasurement.VerticalReferenceEntityID
+Well  →  VerticalMeasurements[].VerticalReferenceEntityID
+WellLog  →  SeismicReferenceElevation.VerticalReferenceEntityID
+WellLog  →  VerticalMeasurement.VerticalReferenceEntityID
+WellPlanningWellbore  →  VerticalMeasurement.VerticalReferenceEntityID
+Wellbore  →  VerticalMeasurements[].VerticalReferenceEntityID
+WellboreIntervalSet  →  VerticalMeasurement.VerticalReferenceEntityID
+WellboreMarkerSet  →  VerticalMeasurement.VerticalReferenceEntityID
+WellboreOpening  →  VerticalMeasurement.VerticalReferenceEntityID
+WellboreTrajectory  →  VerticalMeasurement.VerticalReferenceEntityID
+}
+}
+package "master-data Entities" as MasterData <<frame>>
+{
+class "WellActivity" <<master-data>> {
+WellID
+}
+class "WellPlanningWell" <<master-data>> {
+WellID
+}
+class "Wellbore" <<master-data>> {
+WellID
+}
+}
+package "work-product-component Entities" as WorkProductComponent <<frame>>
+{
+class "PPFGDataset" <<work-product-component>> {
+WellID
+}
+}
+"Abstract" -->  "Well"
+"MasterData" -->  "Well"
+"WorkProductComponent" -->  "Well"
+abstract "AbstractMaster" <<Abstraction>>
+"Well" -right-|>  "AbstractMaster"
+}
+@enduml

@@ -92,8 +92,10 @@ The shared properties for a bin grid.
 |-----|-----|-----|-----|-----|
 | Included by | [GeoReferencedImage.1.1.0](../work-product-component/GeoReferencedImage.1.1.0.md) | EmbeddedBinGrid | one |  |
 | Included by | [GeoReferencedImage.1.2.0](../work-product-component/GeoReferencedImage.1.2.0.md) | EmbeddedBinGrid | one |  |
+| Included by | [GeoReferencedImage.1.3.0](../work-product-component/GeoReferencedImage.1.3.0.md) | EmbeddedBinGrid | one |  |
 | Included by | [SeismicBinGrid.1.1.0](../work-product-component/SeismicBinGrid.1.1.0.md) | allOf | one |  |
 | Included by | [SeismicBinGrid.1.2.0](../work-product-component/SeismicBinGrid.1.2.0.md) | allOf | one |  |
+| Included by | [SeismicBinGrid.1.3.0](../work-product-component/SeismicBinGrid.1.3.0.md) | allOf | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

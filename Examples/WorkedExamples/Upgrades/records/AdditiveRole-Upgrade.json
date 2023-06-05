@@ -23,7 +23,7 @@
     "Description": "Reference value upgrade look-up table and usage references for AdditiveRole.",
     "Code": "AdditiveRole",
     "UsingKinds": {
-      "osdu:wks:master-data--PlannedCementJob:1.1.0": [
+      "osdu:wks:master-data--PlannedCementJob:1.2.0": [
         {
           "Path": "data.CementStages[].CementingFluid.CementAdditives[].AdditiveRoleID",
           "SearchModeID": "partition-id:reference-data--DiscoverabilityBySearch:None:"

@@ -90,6 +90,7 @@ The ColumnBasedTable is a set of columns, which have equal length (data.ColumnSi
 |-----|-----|-----|-----|-----|
 | Included by | [WellboreIntervalSet.1.0.0](../work-product-component/WellboreIntervalSet.1.0.0.md) | IntervalProperties | one |  |
 | Included by | [WellboreIntervalSet.1.1.0](../work-product-component/WellboreIntervalSet.1.1.0.md) | IntervalProperties | one |  |
+| Included by | [WellboreIntervalSet.1.2.0](../work-product-component/WellboreIntervalSet.1.2.0.md) | IntervalProperties | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
