@@ -7778,13 +7778,12 @@
         "Name": "osdu:wks:work-product-component--TubularComponent:1.2.0",
         "Description": "Schema upgrade chain(s) for Storage records from and to kind osdu:wks:work-product-component--TubularComponent:1.2.0. SourceKinds specify the sourced, from which upgrades are possible (empty for initial versions). SchemaUpgradeSpecificationIDs specify the upgrade record IDs, wo which upgrade specifications are available (empty for latest schema versions).",
         "Code": "osdu:wks:work-product-component--TubularComponent:1.2.0",
-        "SchemaUpgradeSpecificationIDs": [],
         "SourceKinds": [
           "osdu:wks:work-product-component--TubularComponent:1.0.0",
           "osdu:wks:work-product-component--TubularComponent:1.1.0"
         ],
-        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.0.0.xlsx; commit SHA b7a3af05.",
-        "CommitDate": "2023-03-10T12:46:55+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.0.0.xlsx; commit SHA 8c7b6ac9.",
+        "CommitDate": "2023-06-06T09:01:17+00:00"
       }
     },
     {
@@ -7810,14 +7809,11 @@
         "Name": "osdu:wks:work-product-component--TubularUmbilical:1.1.0",
         "Description": "Schema upgrade chain(s) for Storage records from and to kind osdu:wks:work-product-component--TubularUmbilical:1.1.0. SourceKinds specify the sourced, from which upgrades are possible (empty for initial versions). SchemaUpgradeSpecificationIDs specify the upgrade record IDs, wo which upgrade specifications are available (empty for latest schema versions).",
         "Code": "osdu:wks:work-product-component--TubularUmbilical:1.1.0",
-        "SchemaUpgradeSpecificationIDs": [
-          "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:work-product-component--TubularUmbilical:1.2.0:"
-        ],
         "SourceKinds": [
           "osdu:wks:work-product-component--TubularUmbilical:1.0.0"
         ],
-        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.0.0.xlsx; commit SHA faa1058d.",
-        "CommitDate": "2023-05-31T14:58:37+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.0.0.xlsx; commit SHA 8c7b6ac9.",
+        "CommitDate": "2023-06-06T09:01:17+00:00"
       }
     },
     {

@@ -628,11 +628,11 @@ Total number of schemas in this group-type: 1
 * [AbstractWPCActivity.1.0.0](abstract/AbstractWPCActivity.1.0.0.md) &mdash; _The activity abstraction included by projects (master-data) and work-product-component group-type specialisations._
 * [AbstractWPCActivity.1.1.0](abstract/AbstractWPCActivity.1.1.0.md) &mdash; _The activity abstraction included by projects (master-data) and work-product-component group-type specialisations._
 * [AbstractWPCGroupType.1.0.0](abstract/AbstractWPCGroupType.1.0.0.md) &mdash; _Generic reference object containing the universal group-type properties of a Work Product Component for inclusion in data type specific Work Product Component objects_
+* [AbstractWPCGroupType.1.1.0](abstract/AbstractWPCGroupType.1.1.0.md) &mdash; _Generic reference object containing the universal group-type properties of a Work Product Component for inclusion in data type specific Work Product Component objects_
 * [FileCollection.Bluware.OpenVDS.1.0.0](dataset/FileCollection.Bluware.OpenVDS.1.0.0.md) &mdash; _The dataset representation for optimized seismic access using the OpenVDS (Open Volume Data Store) framework._
 * [FileCollection.SEGD.1.0.0](dataset/FileCollection.SEGD.1.0.0.md) &mdash; _A generic representation for  SEGD dataset represented as set of files, e.g. representing original tape reels._
 * [FileCollection.SEGY.1.0.0](dataset/FileCollection.SEGY.1.0.0.md) &mdash; _A generic representation for  SEGY dataset represented as set of files, e.g. representing original tape reels._
 * [FileCollection.Slb.OpenZGY.1.0.0](dataset/FileCollection.Slb.OpenZGY.1.0.0.md) &mdash; _The dataset representation for optimized seismic access to the OpenZGY framework developed by Schlumberger, storing seismic 3D data for seismic interpretation._
-* [AbstractWPCGroupType.1.1.0](abstract/AbstractWPCGroupType.1.1.0.md) &mdash; _Generic reference object containing the universal group-type properties of a Work Product Component for inclusion in data type specific Work Product Component objects_
 * [ActivityPlan.1.0.0](master-data/ActivityPlan.1.0.0.md) &mdash; _Information about a series of planned activities._
 * [ActivityPlan.1.1.0](master-data/ActivityPlan.1.1.0.md) &mdash; _Information about a series of planned activities._
 * [ActivityTemplate.1.0.0](master-data/ActivityTemplate.1.0.0.md) &mdash; _Description of one type of activity, e.g., a work-step in a workflow._
