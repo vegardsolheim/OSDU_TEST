@@ -13,10 +13,10 @@
 
 # dataset
 
-* include AbstractCompressionInfo:1.1.0 and some new properties &rarr; [FileCollection.Bluware.OpenVDS.1.0.0.md](dataset--FileCollection.Bluware.OpenVDS.1.0.0.md)
+* include AbstractCompressionInfo:1.1.0 and some new properties &rarr; [FileCollection.Bluware.OpenVDS.1.0.0.md](dataset--FileCollection.Bluware.OpenVDS.1.0.0.md) as well as the new [AbstractSeismicPrecision](../../../E-R/abstract/AbstractSeismicPrecision.1.0.0.md).
 * include AbstractCompressionInfo:1.1.0 &rarr; [FileCollection.SEGD.1.0.0.md](dataset--FileCollection.SEGD.1.0.0.md)
 * include AbstractCompressionInfo:1.1.0 &rarr; [FileCollection.SEGY.1.0.0.md](dataset--FileCollection.SEGY.1.0.0.md)
-* include AbstractCompressionInfo:1.1.0 &rarr; [FileCollection.Slb.OpenZGY.1.0.0.md](dataset--FileCollection.Slb.OpenZGY.1.0.0.md)
+* include AbstractCompressionInfo:1.1.0 &rarr; [FileCollection.Slb.OpenZGY.1.0.0.md](dataset--FileCollection.Slb.OpenZGY.1.0.0.md)  as well as the new [AbstractSeismicPrecision](../../../E-R/abstract/AbstractSeismicPrecision.1.0.0.md).
 
 ---
 

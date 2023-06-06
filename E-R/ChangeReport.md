@@ -1335,7 +1335,33 @@ Detailed report of changes _after_ [2023-05-05](./_ChangeReports/ChangeReport-20
        which was originally generated with corrupt assignments for titles, descriptions, examples, etc. Fortunately the
        value types stayed unchanged. The details are summarized in
        the [list of changes](../Guides/MigrationGuides/M19/work-product-component--FormationIntegrityTest.1.1.0.md).
-3. **Reference Data**
+3. **Seismic Domain**<br>
+   SeismicTraceData may be associated to multiple datasets, not only the main FileCollection via `data.Datasets[]`.
+   Artefact datasets (via `data.Artefacts[]`) may have a different numerical resolution (or compression) than the
+   original dataset, which is reflected in the `data.Precision.WordFormat` and `data.Precision.WordWidth`. By
+   advertising the precision and, if applicable, compression information, consumers are in a position to select the
+   dataset version most suitable for the intended usage.
+    1. The precision has now been declared as a re-usable schema
+       fragment [AbstractSeismicPrecision](abstract/AbstractSeismicPrecision.1.0.0.md).
+    2. An incremental version
+       of [AbstractCompressionInfo:1.1.0](../Guides/MigrationGuides/M19/abstract--AbstractCompressionInfo.1.0.0.md) has
+       been extended by compressed/uncompressed byte counts.
+    3. The new, incremental version
+       of [dataset--FileCollection.SEGD:1.1.0](../Guides/MigrationGuides/M19/dataset--FileCollection.SEGD.1.0.0.md)
+       includes [AbstractSeismicPrecision](abstract/AbstractSeismicPrecision.1.0.0.md).
+    4. The new, incremental version
+       of [dataset--FileCollection.SEGY:1.1.0](../Guides/MigrationGuides/M19/dataset--FileCollection.SEGY.1.0.0.md)
+       includes [AbstractSeismicPrecision](abstract/AbstractSeismicPrecision.1.0.0.md).
+    5. The new, incremental version
+       of [dataset--FileCollection.Bluware.OpenVDS:1.1.0](../Guides/MigrationGuides/M19/dataset--FileCollection.Bluware.OpenVDS.1.0.0.md)
+       includes [AbstractSeismicPrecision](abstract/AbstractSeismicPrecision.1.0.0.md),
+       [AbstractCompressionInfo](../Guides/MigrationGuides/M19/abstract--AbstractCompressionInfo.1.0.0.md)
+       and a few new properties.
+    6. The new, incremental version
+       of [dataset--FileCollection.Slb.OpenZGY:1.1.0](../Guides/MigrationGuides/M19/dataset--FileCollection.Slb.OpenZGY.1.0.0.md)
+       includes [AbstractSeismicPrecision](abstract/AbstractSeismicPrecision.1.0.0.md)
+       and [AbstractCompressionInfo](../Guides/MigrationGuides/M19/abstract--AbstractCompressionInfo.1.0.0.md)
+4. **Reference Data**
     1. **PPDM** takes over governance for the following reference value lists by adjusting the list description and the
        correction/augmentation of values:
         1. [`osdu:wks:reference-data--SaturationMethodType:1.0.1`](./reference-data/SaturationMethodType.1.0.1.md),
