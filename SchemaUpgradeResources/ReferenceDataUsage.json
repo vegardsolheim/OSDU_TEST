@@ -6936,6 +6936,18 @@
         "Path": "data.CompressionMethodTypeID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
       }
+    ],
+    "osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.1.0": [
+      {
+        "Path": "data.Compression.CompressionMethodTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      }
+    ],
+    "osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.1.0": [
+      {
+        "Path": "data.Compression.CompressionMethodTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      }
     ]
   },
   "ContactRoleType": {
@@ -14700,6 +14712,16 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
       }
     ],
+    "osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.1.0": [
+      {
+        "Path": "data.EncodingFormatTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      },
+      {
+        "Path": "data.FileSourceInfos[].EncodingFormatTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+      }
+    ],
     "osdu:wks:dataset--FileCollection.EPC:1.0.0": [
       {
         "Path": "data.EncodingFormatTypeID",
@@ -14764,6 +14786,16 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
       }
     ],
+    "osdu:wks:dataset--FileCollection.SEGD:1.1.0": [
+      {
+        "Path": "data.EncodingFormatTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      },
+      {
+        "Path": "data.FileSourceInfos[].EncodingFormatTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+      }
+    ],
     "osdu:wks:dataset--FileCollection.SEGY:1.0.0": [
       {
         "Path": "data.EncodingFormatTypeID",
@@ -14774,7 +14806,27 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
       }
     ],
+    "osdu:wks:dataset--FileCollection.SEGY:1.1.0": [
+      {
+        "Path": "data.EncodingFormatTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      },
+      {
+        "Path": "data.FileSourceInfos[].EncodingFormatTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+      }
+    ],
     "osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.0.0": [
+      {
+        "Path": "data.EncodingFormatTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      },
+      {
+        "Path": "data.FileSourceInfos[].EncodingFormatTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+      }
+    ],
+    "osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.1.0": [
       {
         "Path": "data.EncodingFormatTypeID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
@@ -17503,7 +17555,19 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
       }
     ],
+    "osdu:wks:dataset--FileCollection.SEGD:1.1.0": [
+      {
+        "Path": "data.VectorHeaderMapping[].KeyName",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+      }
+    ],
     "osdu:wks:dataset--FileCollection.SEGY:1.0.0": [
+      {
+        "Path": "data.VectorHeaderMapping[].KeyName",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+      }
+    ],
+    "osdu:wks:dataset--FileCollection.SEGY:1.1.0": [
       {
         "Path": "data.VectorHeaderMapping[].KeyName",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
@@ -31442,6 +31506,12 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
       }
     ],
+    "osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.1.0": [
+      {
+        "Path": "data.SchemaFormatTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      }
+    ],
     "osdu:wks:dataset--FileCollection.EPC:1.0.0": [
       {
         "Path": "data.SchemaFormatTypeID",
@@ -31478,13 +31548,31 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
       }
     ],
+    "osdu:wks:dataset--FileCollection.SEGD:1.1.0": [
+      {
+        "Path": "data.SchemaFormatTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      }
+    ],
     "osdu:wks:dataset--FileCollection.SEGY:1.0.0": [
       {
         "Path": "data.SchemaFormatTypeID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
       }
     ],
+    "osdu:wks:dataset--FileCollection.SEGY:1.1.0": [
+      {
+        "Path": "data.SchemaFormatTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      }
+    ],
     "osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.0.0": [
+      {
+        "Path": "data.SchemaFormatTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      }
+    ],
+    "osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.1.0": [
       {
         "Path": "data.SchemaFormatTypeID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
@@ -43055,7 +43143,19 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
       }
     ],
+    "osdu:wks:dataset--FileCollection.SEGD:1.1.0": [
+      {
+        "Path": "data.VectorHeaderMapping[].UoM",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+      }
+    ],
     "osdu:wks:dataset--FileCollection.SEGY:1.0.0": [
+      {
+        "Path": "data.VectorHeaderMapping[].UoM",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+      }
+    ],
+    "osdu:wks:dataset--FileCollection.SEGY:1.1.0": [
       {
         "Path": "data.VectorHeaderMapping[].UoM",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
@@ -49239,6 +49339,12 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
       }
     ],
+    "osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.1.0": [
+      {
+        "Path": "data.Precision.WordFormat",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      }
+    ],
     "osdu:wks:dataset--FileCollection.SEGA:1.0.0": [
       {
         "Path": "data.VectorHeaderMapping[].WordFormat",
@@ -49257,10 +49363,36 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
       }
     ],
+    "osdu:wks:dataset--FileCollection.SEGD:1.1.0": [
+      {
+        "Path": "data.VectorHeaderMapping[].WordFormat",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+      },
+      {
+        "Path": "data.Precision.WordFormat",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      }
+    ],
     "osdu:wks:dataset--FileCollection.SEGY:1.0.0": [
       {
         "Path": "data.VectorHeaderMapping[].WordFormat",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+      }
+    ],
+    "osdu:wks:dataset--FileCollection.SEGY:1.1.0": [
+      {
+        "Path": "data.VectorHeaderMapping[].WordFormat",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+      },
+      {
+        "Path": "data.Precision.WordFormat",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      }
+    ],
+    "osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.1.0": [
+      {
+        "Path": "data.Precision.WordFormat",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
       }
     ],
     "osdu:wks:reference-data--SEGY-HeaderMappingTemplate:1.0.0": [

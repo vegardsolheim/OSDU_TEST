@@ -1,0 +1,21 @@
+{
+  "x-osdu-review-status": "Accepted",
+  "$id": "https://schema.osdu.opengroup.org/json/abstract/AbstractSeismicPrecision.1.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "AbstractSeismicPrecision",
+  "description": "A structure describing the numeric precision of a seismic dataset.",
+  "type": "object",
+  "properties": {
+    "WordFormat": {
+      "type": "string",
+      "description": "Relationship to a reference value record for binary data types, such as INT, UINT, FLOAT, IBM_FLOAT, ASCII, EBCDIC.",
+      "example": "namespace:reference-data--WordFormatType:INT:",
+      "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-WordFormatType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+    },
+    "WordWidth": {
+      "type": "integer",
+      "description": "Size of the word in bytes.",
+      "example": 4
+    }
+  }
+}

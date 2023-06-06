@@ -483,7 +483,26 @@
         "targetGroup": "reference-data",
         "type": "relation"
       }
-    ]
+    ],
+    "superseded_by": "abstract--AbstractCompressionInfo.1.1.0",
+    "superseded_by_latest": "abstract--AbstractCompressionInfo.1.1.0"
+  },
+  "abstract--AbstractCompressionInfo.1.1.0": {
+    "dependencies": [],
+    "entity_name": "AbstractCompressionInfo",
+    "group": "abstract",
+    "inherited_from": [],
+    "kind": "osdu:wks:AbstractCompressionInfo:1.1.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "CompressionMethodTypeID",
+        "targetEntity": "CompressionMethodType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      }
+    ],
+    "superseded_by_latest": "abstract--AbstractCompressionInfo.1.1.0"
   },
   "abstract--AbstractContact.1.0.0": {
     "dependencies": [],
@@ -2099,6 +2118,22 @@
       }
     ]
   },
+  "abstract--AbstractSeismicPrecision.1.0.0": {
+    "dependencies": [],
+    "entity_name": "AbstractSeismicPrecision",
+    "group": "abstract",
+    "inherited_from": [],
+    "kind": "osdu:wks:AbstractSeismicPrecision:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "WordFormat",
+        "targetEntity": "WordFormatType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      }
+    ]
+  },
   "abstract--AbstractSpatialLocation.1.0.0": {
     "dependencies": [
       "AbstractAnyCrsFeatureCollection.1.0.0",
@@ -3555,7 +3590,61 @@
         "targetGroup": "abstract",
         "type": "composition"
       }
-    ]
+    ],
+    "superseded_by": "dataset--FileCollection.Bluware.OpenVDS.1.1.0",
+    "superseded_by_latest": "dataset--FileCollection.Bluware.OpenVDS.1.1.0"
+  },
+  "dataset--FileCollection.Bluware.OpenVDS.1.1.0": {
+    "dependencies": [
+      "AbstractDataset.1.0.0",
+      "AbstractFileCollection.1.0.0",
+      "AbstractCompressionInfo.1.1.0",
+      "AbstractSeismicPrecision.1.0.0"
+    ],
+    "entity_name": "FileCollection.Bluware.OpenVDS",
+    "group": "dataset",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractDataset:1.0.0",
+        "name": "Dataset"
+      },
+      {
+        "kind": "osdu:wks:AbstractFileCollection:1.0.0",
+        "name": "FileCollection"
+      }
+    ],
+    "kind": "osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.1.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractDataset.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractFileCollection.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "Compression",
+        "targetEntity": "AbstractCompressionInfo.1.1.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "Precision",
+        "targetEntity": "AbstractSeismicPrecision.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ],
+    "superseded_by_latest": "dataset--FileCollection.Bluware.OpenVDS.1.1.0"
   },
   "dataset--FileCollection.EPC.1.0.0": {
     "dependencies": [
@@ -3821,7 +3910,68 @@
         "targetGroup": "master-data",
         "type": "relation"
       }
-    ]
+    ],
+    "superseded_by": "dataset--FileCollection.SEGD.1.1.0",
+    "superseded_by_latest": "dataset--FileCollection.SEGD.1.1.0"
+  },
+  "dataset--FileCollection.SEGD.1.1.0": {
+    "dependencies": [
+      "AbstractDataset.1.0.0",
+      "AbstractFileCollection.1.0.0",
+      "AbstractVectorHeaderMapping.1.0.0",
+      "AbstractSeismicPrecision.1.0.0"
+    ],
+    "entity_name": "FileCollection.SEGD",
+    "group": "dataset",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractDataset:1.0.0",
+        "name": "Dataset"
+      },
+      {
+        "kind": "osdu:wks:AbstractFileCollection:1.0.0",
+        "name": "FileCollection"
+      }
+    ],
+    "kind": "osdu:wks:dataset--FileCollection.SEGD:1.1.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractDataset.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractFileCollection.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractVectorHeaderMapping.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "StorageFacilityID",
+        "targetEntity": "StorageFacility",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "Precision",
+        "targetEntity": "AbstractSeismicPrecision.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ],
+    "superseded_by_latest": "dataset--FileCollection.SEGD.1.1.0"
   },
   "dataset--FileCollection.SEGY.1.0.0": {
     "dependencies": [
@@ -3864,7 +4014,61 @@
         "targetGroup": "abstract",
         "type": "composition"
       }
-    ]
+    ],
+    "superseded_by": "dataset--FileCollection.SEGY.1.1.0",
+    "superseded_by_latest": "dataset--FileCollection.SEGY.1.1.0"
+  },
+  "dataset--FileCollection.SEGY.1.1.0": {
+    "dependencies": [
+      "AbstractDataset.1.0.0",
+      "AbstractFileCollection.1.0.0",
+      "AbstractVectorHeaderMapping.1.0.0",
+      "AbstractSeismicPrecision.1.0.0"
+    ],
+    "entity_name": "FileCollection.SEGY",
+    "group": "dataset",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractDataset:1.0.0",
+        "name": "Dataset"
+      },
+      {
+        "kind": "osdu:wks:AbstractFileCollection:1.0.0",
+        "name": "FileCollection"
+      }
+    ],
+    "kind": "osdu:wks:dataset--FileCollection.SEGY:1.1.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractDataset.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractFileCollection.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractVectorHeaderMapping.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "Precision",
+        "targetEntity": "AbstractSeismicPrecision.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ],
+    "superseded_by_latest": "dataset--FileCollection.SEGY.1.1.0"
   },
   "dataset--FileCollection.Slb.OpenZGY.1.0.0": {
     "dependencies": [
@@ -3899,7 +4103,61 @@
         "targetGroup": "abstract",
         "type": "composition"
       }
-    ]
+    ],
+    "superseded_by": "dataset--FileCollection.Slb.OpenZGY.1.1.0",
+    "superseded_by_latest": "dataset--FileCollection.Slb.OpenZGY.1.1.0"
+  },
+  "dataset--FileCollection.Slb.OpenZGY.1.1.0": {
+    "dependencies": [
+      "AbstractDataset.1.0.0",
+      "AbstractFileCollection.1.0.0",
+      "AbstractCompressionInfo.1.1.0",
+      "AbstractSeismicPrecision.1.0.0"
+    ],
+    "entity_name": "FileCollection.Slb.OpenZGY",
+    "group": "dataset",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractDataset:1.0.0",
+        "name": "Dataset"
+      },
+      {
+        "kind": "osdu:wks:AbstractFileCollection:1.0.0",
+        "name": "FileCollection"
+      }
+    ],
+    "kind": "osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.1.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractDataset.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractFileCollection.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "Compression",
+        "targetEntity": "AbstractCompressionInfo.1.1.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "Precision",
+        "targetEntity": "AbstractSeismicPrecision.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ],
+    "superseded_by_latest": "dataset--FileCollection.Slb.OpenZGY.1.1.0"
   },
   "manifest--GenericDataset.1.0.0": {
     "dependencies": [
