@@ -69,7 +69,9 @@ Array of objects which define the meaning and format of a tabular structure used
 | Included by | [FileCollection.SEGA.1.0.0](../dataset/FileCollection.SEGA.1.0.0.md) | allOf | one |  |
 | Included by | [FileCollection.SEGB.1.0.0](../dataset/FileCollection.SEGB.1.0.0.md) | allOf | one |  |
 | Included by | [FileCollection.SEGD.1.0.0](../dataset/FileCollection.SEGD.1.0.0.md) | allOf | one |  |
+| Included by | [FileCollection.SEGD.1.1.0](../dataset/FileCollection.SEGD.1.1.0.md) | allOf | one |  |
 | Included by | [FileCollection.SEGY.1.0.0](../dataset/FileCollection.SEGY.1.0.0.md) | allOf | one |  |
+| Included by | [FileCollection.SEGY.1.1.0](../dataset/FileCollection.SEGY.1.1.0.md) | allOf | one |  |
 | Included by | [SEGY-HeaderMappingTemplate.1.0.0](../reference-data/SEGY-HeaderMappingTemplate.1.0.0.md) | allOf | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
