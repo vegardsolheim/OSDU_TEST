@@ -3,7 +3,7 @@
 List of [upgrade target `kind`s and their sources](SchemaUpgradeConfiguration.json).
 The table below is also organized by Target `kind`.The source `kind` is identified inside the configuration, followed by the JOLT upgrade configurations.
 
-There are 270 configurations defined.
+There are 275 configurations defined.
 
 | Target `kind` | Configuration State |
 |---|---|
@@ -143,6 +143,7 @@ There are 270 configurations defined.
 |[osdu:wks:work-product-component--ColumnBasedTable:1.2.0](work-product-component/ColumnBasedTable.1.2.0.json)|_Default_|
 |[osdu:wks:work-product-component--DataQuality:1.1.0](work-product-component/DataQuality.1.1.0.json)|_Default_|
 |[osdu:wks:work-product-component--DataQuality:1.2.0](work-product-component/DataQuality.1.2.0.json)|_Default_|
+|[osdu:wks:work-product-component--DataQuality:1.3.0](work-product-component/DataQuality.1.3.0.json)|_Default_|
 |[osdu:wks:work-product-component--Document:1.1.0](work-product-component/Document.1.1.0.json)|_Default_|
 |[osdu:wks:work-product-component--Document:1.2.0](work-product-component/Document.1.2.0.json)|_Default_|
 |[osdu:wks:work-product-component--EarthModelInterpretation:1.1.0](work-product-component/EarthModelInterpretation.1.1.0.json)|_Default_|
@@ -248,9 +249,13 @@ There are 270 configurations defined.
 |[osdu:wks:work-product-component--TimeSeries:1.2.0](work-product-component/TimeSeries.1.2.0.json)|_Default_|
 |[osdu:wks:work-product-component--TubularAssembly:1.1.0](work-product-component/TubularAssembly.1.1.0.json)|_Default_|
 |[osdu:wks:work-product-component--TubularAssembly:1.2.0](work-product-component/TubularAssembly.1.2.0.json)|_Default_|
+|[osdu:wks:work-product-component--TubularAssembly:1.3.0](work-product-component/TubularAssembly.1.3.0.json)|_Default_|
 |[osdu:wks:work-product-component--TubularComponent:1.1.0](work-product-component/TubularComponent.1.1.0.json)|_Default_|
 |[osdu:wks:work-product-component--TubularComponent:1.2.0](work-product-component/TubularComponent.1.2.0.json)|_Default_|
+|[osdu:wks:work-product-component--TubularComponent:1.3.0](work-product-component/TubularComponent.1.3.0.json)|_Default_|
+|[osdu:wks:work-product-component--TubularExternalComponent:1.1.0](work-product-component/TubularExternalComponent.1.1.0.json)|_Default_|
 |[osdu:wks:work-product-component--TubularUmbilical:1.1.0](work-product-component/TubularUmbilical.1.1.0.json)|_Default_|
+|[osdu:wks:work-product-component--TubularUmbilical:1.2.0](work-product-component/TubularUmbilical.1.2.0.json)|_Default_|
 |[osdu:wks:work-product-component--UnsealedSurfaceFramework:1.1.0](work-product-component/UnsealedSurfaceFramework.1.1.0.json)|_Default_|
 |[osdu:wks:work-product-component--UnsealedSurfaceFramework:1.2.0](work-product-component/UnsealedSurfaceFramework.1.2.0.json)|_Default_|
 |[osdu:wks:work-product-component--UnsealedSurfaceFramework:1.3.0](work-product-component/UnsealedSurfaceFramework.1.3.0.json)|_Default_|

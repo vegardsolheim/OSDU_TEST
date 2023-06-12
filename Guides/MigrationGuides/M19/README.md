@@ -104,6 +104,7 @@
 
 * Changed to AbstractWPCGroupType:1.2.0 with AbstractTechnicalAssurance:1.2.0 &rarr; [Activity.1.3.0.md](work-product-component--Activity.1.3.0.md)
 * Changed to AbstractWPCGroupType:1.2.0 with AbstractTechnicalAssurance:1.2.0 &rarr; [ColumnBasedTable.1.1.0.md](work-product-component--ColumnBasedTable.1.1.0.md)
+* Changed to AbstractWPCGroupType:1.2.0 with AbstractTechnicalAssurance:1.2.0 &rarr; [DataQuality.1.3.0.md](work-product-component--DataQuality.1.2.0.md)
 * Changed to AbstractWPCGroupType:1.2.0 with AbstractTechnicalAssurance:1.2.0 &rarr; [Document.1.1.0.md](work-product-component--Document.1.1.0.md)
 * Changed to AbstractWPCGroupType:1.2.0 with AbstractTechnicalAssurance:1.2.0 &rarr; [EarthModelInterpretation.1.1.0.md](work-product-component--EarthModelInterpretation.1.1.0.md)
 * Changed to AbstractWPCGroupType:1.2.0 with AbstractTechnicalAssurance:1.2.0 &rarr; [FaultInterpretation.1.1.0.md](work-product-component--FaultInterpretation.1.1.0.md)
@@ -153,6 +154,10 @@
 * Changed to AbstractWPCGroupType:1.2.0 with AbstractTechnicalAssurance:1.2.0 &rarr; [StructuralOrganizationInterpretation.1.1.0.md](work-product-component--StructuralOrganizationInterpretation.1.1.0.md)
 * Changed to AbstractWPCGroupType:1.2.0 with AbstractTechnicalAssurance:1.2.0 &rarr; [SubRepresentation.1.1.0.md](work-product-component--SubRepresentation.1.1.0.md)
 * Changed to AbstractWPCGroupType:1.2.0 with AbstractTechnicalAssurance:1.2.0 &rarr; [TimeSeries.1.1.0.md](work-product-component--TimeSeries.1.1.0.md)
+* Changed to AbstractWPCGroupType:1.2.0 with AbstractTechnicalAssurance:1.2.0 &rarr; [TubularExternalComponent.1.1.0.md](work-product-component--TubularExternalComponent.1.0.0.md)
+* Changed to AbstractWPCGroupType:1.2.0 with AbstractTechnicalAssurance:1.2.0 &rarr; [TubularAssembly.1.3.0.md](work-product-component--TubularAssembly.1.2.0.md)
+* Changed to AbstractWPCGroupType:1.2.0 with AbstractTechnicalAssurance:1.2.0 &rarr; [TubularComponent.1.3.0.md](work-product-component--TubularComponent.1.2.0.md)
+* Changed to AbstractWPCGroupType:1.2.0 with AbstractTechnicalAssurance:1.2.0 &rarr; [TubularUmbilical.1.2.0.md](work-product-component--TubularUmbilical.1.1.0.md)
 * Changed to AbstractWPCGroupType:1.2.0 with AbstractTechnicalAssurance:1.2.0 &rarr; [UnsealedSurfaceFramework.1.2.0.md](work-product-component--UnsealedSurfaceFramework.1.2.0.md)
 * Changed to AbstractWPCGroupType:1.2.0 with AbstractTechnicalAssurance:1.2.0 &rarr; [UnstructuredColumnLayerGridRepresentation.1.1.0.md](work-product-component--UnstructuredColumnLayerGridRepresentation.1.1.0.md)
 * Changed to AbstractWPCGroupType:1.2.0 with AbstractTechnicalAssurance:1.2.0 &rarr; [UnstructuredGridRepresentation.1.1.0.md](work-product-component--UnstructuredGridRepresentation.1.1.0.md)
@@ -162,6 +167,7 @@
 * Changed to AbstractWPCGroupType:1.2.0 with AbstractTechnicalAssurance:1.2.0 &rarr; [WellboreMarkerSet.1.3.0.md](work-product-component--WellboreMarkerSet.1.3.0.md)
 * Changed to AbstractWPCGroupType:1.2.0 with AbstractTechnicalAssurance:1.2.0 &rarr; [WellboreTrajectory.1.2.0.md](work-product-component--WellboreTrajectory.1.2.0.md)
 * Changed to AbstractWPCGroupType:1.2.0 with AbstractTechnicalAssurance:1.2.0 &rarr; [WellLog.1.3.0.md](work-product-component--WellLog.1.3.0.md)
+
 # Links
 
 * [Back to TOC](#TOC)
