@@ -18,7 +18,6 @@ Representation describing the vertical location of rock units in a particular ar
 * Link to &rarr; [Generated Schema StratigraphicColumn.1.1.0.json](../../Generated/work-product-component/StratigraphicColumn.1.1.0.json)
 * Link to &rarr; [Community Schema Registration Resource StratigraphicColumn.1.1.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/work-product-component/StratigraphicColumn.1.1.0.json)
 * Link to &rarr; [Example Record StratigraphicColumn.1.1.0.json](../../Examples/work-product-component/StratigraphicColumn.1.1.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
-* Link to worked examples in context &rarr; [Topic: Usage of `work-product-component--StratigraphicColumn:1.0.0`](../../Examples/WorkedExamples/Reservoir%20Data/Stratigraphy/README.md)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

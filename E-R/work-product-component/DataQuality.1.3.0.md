@@ -16,6 +16,7 @@ This is used to store result from a run of Data Quality Metric Evaluation engine
 * Link to &rarr; [Generated Schema DataQuality.1.3.0.json](../../Generated/work-product-component/DataQuality.1.3.0.json)
 * Link to &rarr; [Community Schema Registration Resource DataQuality.1.3.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/work-product-component/DataQuality.1.3.0.json)
 * Link to &rarr; [Example Record DataQuality.1.3.0.json](../../Examples/work-product-component/DataQuality.1.3.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to worked examples in context &rarr; [Topic: Usage of `work-product-component--DataQuality`](../../Examples/WorkedExamples/DataQuality/README.md)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
