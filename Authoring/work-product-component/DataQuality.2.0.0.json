@@ -117,7 +117,7 @@
                 "type": "array",
                 "description": "The assessment results for this this rule.",
                 "x-osdu-indexing": {
-                  "type": "nested"
+                  "type": "flattened"
                 },
                 "items": {
                   "type": "object",

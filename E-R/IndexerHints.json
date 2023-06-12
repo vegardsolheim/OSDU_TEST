@@ -2854,7 +2854,7 @@
     "data.GeoContexts[]": "nested",
     "data.LineageAssertions[]": "flattened",
     "data.DataRules[]": "nested",
-    "data.DataRules[].AssessmentResults[]": "nested",
+    "data.DataRules[].AssessmentResults[]": "flattened",
     "data.DimensionMetrics[]": "nested"
   },
   "osdu:wks:work-product-component--Document:1.0.0": {
