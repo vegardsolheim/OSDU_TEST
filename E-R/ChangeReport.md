@@ -1325,10 +1325,24 @@ Detailed report of changes _after_ [2023-03-17](./_ChangeReports/ChangeReport-20
 
 Detailed report of changes _after_ [2023-05-05](./_ChangeReports/ChangeReport-2023-05-05.md).
 
-1. **Extensions to master-data entities**<br>
-    All master-data group-type entity schemas are updated to make the extended to include
-    [AbstractTechnicalAssurance:1.1.0](./abstract/AbstractTechnicalAssurance.1.1.0.md) (M17). This achieves parity with 
-    work-product-component entities. For details, please review the [M19 Migration overview](../Guides/MigrationGuides/M19/README.md).
+1. **AbstractTechnicalAssurance**<br>
+   The `Reviewers[]` array of AbstractContact was previously not searchable. With M19 this property becomes searchable (
+   flattened). <br>
+   The schema has **_not_** changed, however, to provide the indexer with the correct indexing instructions, it is
+   required to patch the record `kind`. This is only needed for records, which have populated TechnicalAssurance **_and_**
+   populated `Reviewers[]`.<br>
+   In order to make this available, the following fragments were also updated to refer to
+   AbstractTechnicalAssurance:1.2.0:
+    1. **Extensions to master-data entities** <br>
+       [AbstractMaster:1.2.0](abstract/AbstractMaster.1.2.0.md) is included by **_all_** master-data schemas, except the
+       experimental Reservoir:0.0.0 and ReservoirSegment:0.0.0. This achieves parity with work-product-component
+       entities. The links to all changes master-data are available in
+       the [migration guide](../Guides/MigrationGuides/M19/README.md#master-data).
+    2. **Consumption by work-product-component entities** <br>
+       [AbstractWPCGroupType:1.2.0](abstract/AbstractWPCGroupType.1.2.0.md) now includes
+       [AbstractTechnicalAssurance:1.2.0](abstract/AbstractTechnicalAssurance.1.2.0.md). All work-product-component
+       types are updated to offer the same Search behavior with regards to the Reviewers[]. More details in
+       the [migration guide](../Guides/MigrationGuides/M19/README.md#work-product-component).
 2. **Well Domain**
     1. Numerous repairs to
        [`osdu:wks:work-product-component--FormationIntegrityTest:1.2.0`](./work-product-component/FormationIntegrityTest.1.2.0.md),
