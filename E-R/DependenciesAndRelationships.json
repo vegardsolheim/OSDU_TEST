@@ -23946,7 +23946,7 @@
       }
     ],
     "superseded_by": "work-product-component--DataQuality.1.1.0",
-    "superseded_by_latest": "work-product-component--DataQuality.1.2.0"
+    "superseded_by_latest": "work-product-component--DataQuality.1.3.0"
   },
   "work-product-component--DataQuality.1.1.0": {
     "dependencies": [
@@ -24016,7 +24016,7 @@
       }
     ],
     "superseded_by": "work-product-component--DataQuality.1.2.0",
-    "superseded_by_latest": "work-product-component--DataQuality.1.2.0"
+    "superseded_by_latest": "work-product-component--DataQuality.1.3.0"
   },
   "work-product-component--DataQuality.1.2.0": {
     "dependencies": [
@@ -24099,7 +24099,91 @@
         "type": "composition"
       }
     ],
-    "superseded_by_latest": "work-product-component--DataQuality.1.2.0"
+    "superseded_by": "work-product-component--DataQuality.1.3.0",
+    "superseded_by_latest": "work-product-component--DataQuality.1.3.0"
+  },
+  "work-product-component--DataQuality.1.3.0": {
+    "dependencies": [
+      "AbstractWPCGroupType.1.2.0",
+      "AbstractWorkProductComponent.1.1.0",
+      "AbstractBusinessRule.1.0.0",
+      "AbstractQualityMetric.1.1.0"
+    ],
+    "entity_name": "DataQuality",
+    "group": "work-product-component",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractWPCGroupType:1.2.0",
+        "name": "WorkProductComponent"
+      }
+    ],
+    "kind": "osdu:wks:work-product-component--DataQuality:1.3.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWPCGroupType.1.2.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWorkProductComponent.1.1.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "EvaluatedRecordID",
+        "targetEntity": "AnyObject",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "EvaluatedRecordID",
+        "targetEntity": "AnyObject",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "EvaluatedRecordID",
+        "targetEntity": "AnyObject",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "EvaluatedRecordID",
+        "targetEntity": "AnyObject",
+        "targetGroup": "work-product",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "EvaluatedRecordID",
+        "targetEntity": "AnyObject",
+        "targetGroup": "dataset",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "BusinessRules",
+        "targetEntity": "AbstractBusinessRule.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "QualityMetric",
+        "targetEntity": "AbstractQualityMetric.1.1.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ],
+    "superseded_by_latest": "work-product-component--DataQuality.1.3.0"
   },
   "work-product-component--Document.1.0.0": {
     "dependencies": [
@@ -36882,7 +36966,7 @@
       }
     ],
     "superseded_by": "work-product-component--TubularAssembly.1.1.0",
-    "superseded_by_latest": "work-product-component--TubularAssembly.1.2.0"
+    "superseded_by_latest": "work-product-component--TubularAssembly.1.3.0"
   },
   "work-product-component--TubularAssembly.1.1.0": {
     "dependencies": [
@@ -36979,7 +37063,7 @@
       }
     ],
     "superseded_by": "work-product-component--TubularAssembly.1.2.0",
-    "superseded_by_latest": "work-product-component--TubularAssembly.1.2.0"
+    "superseded_by_latest": "work-product-component--TubularAssembly.1.3.0"
   },
   "work-product-component--TubularAssembly.1.2.0": {
     "dependencies": [
@@ -37082,7 +37166,111 @@
         "type": "relation"
       }
     ],
-    "superseded_by_latest": "work-product-component--TubularAssembly.1.2.0"
+    "superseded_by": "work-product-component--TubularAssembly.1.3.0",
+    "superseded_by_latest": "work-product-component--TubularAssembly.1.3.0"
+  },
+  "work-product-component--TubularAssembly.1.3.0": {
+    "dependencies": [
+      "AbstractWPCGroupType.1.2.0",
+      "AbstractWorkProductComponent.1.1.0",
+      "AbstractFacilityVerticalMeasurement.1.0.0"
+    ],
+    "entity_name": "TubularAssembly",
+    "group": "work-product-component",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractWPCGroupType:1.2.0",
+        "name": "WorkProductComponent"
+      }
+    ],
+    "kind": "osdu:wks:work-product-component--TubularAssembly:1.3.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWPCGroupType.1.2.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWorkProductComponent.1.1.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "ParentWellboreID",
+        "targetEntity": "Wellbore",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ParentAssemblyID",
+        "targetEntity": "TubularAssembly",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "StatusTypeID",
+        "targetEntity": "TubularAssemblyStatusType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "TubularAssemblyStates[].StatusTypeID",
+        "targetEntity": "TubularAssemblyStatusType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "VerticalMeasurement",
+        "targetEntity": "AbstractFacilityVerticalMeasurement.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "TubularAssemblyTypeID",
+        "targetEntity": "TubularAssemblyType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "StringClassID",
+        "targetEntity": "StringClass",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ActivityTypeID",
+        "targetEntity": "ActivityType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ArtificialLiftTypeID",
+        "targetEntity": "ArtificialLiftType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "LinerTypeID",
+        "targetEntity": "LinerType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      }
+    ],
+    "superseded_by_latest": "work-product-component--TubularAssembly.1.3.0"
   },
   "work-product-component--TubularComponent.1.0.0": {
     "dependencies": [
@@ -37192,7 +37380,7 @@
       }
     ],
     "superseded_by": "work-product-component--TubularComponent.1.1.0",
-    "superseded_by_latest": "work-product-component--TubularComponent.1.2.0"
+    "superseded_by_latest": "work-product-component--TubularComponent.1.3.0"
   },
   "work-product-component--TubularComponent.1.1.0": {
     "dependencies": [
@@ -37302,7 +37490,7 @@
       }
     ],
     "superseded_by": "work-product-component--TubularComponent.1.2.0",
-    "superseded_by_latest": "work-product-component--TubularComponent.1.2.0"
+    "superseded_by_latest": "work-product-component--TubularComponent.1.3.0"
   },
   "work-product-component--TubularComponent.1.2.0": {
     "dependencies": [
@@ -37411,7 +37599,117 @@
         "type": "relation"
       }
     ],
-    "superseded_by_latest": "work-product-component--TubularComponent.1.2.0"
+    "superseded_by": "work-product-component--TubularComponent.1.3.0",
+    "superseded_by_latest": "work-product-component--TubularComponent.1.3.0"
+  },
+  "work-product-component--TubularComponent.1.3.0": {
+    "dependencies": [
+      "AbstractWPCGroupType.1.2.0",
+      "AbstractWorkProductComponent.1.1.0"
+    ],
+    "entity_name": "TubularComponent",
+    "group": "work-product-component",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractWPCGroupType:1.2.0",
+        "name": "WorkProductComponent"
+      }
+    ],
+    "kind": "osdu:wks:work-product-component--TubularComponent:1.3.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWPCGroupType.1.2.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWorkProductComponent.1.1.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "ParentWellboreID",
+        "targetEntity": "Wellbore",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ParentAssemblyID",
+        "targetEntity": "TubularAssembly",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ManufacturerID",
+        "targetEntity": "Organisation",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "SupplierID",
+        "targetEntity": "Organisation",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "SectionTypeID",
+        "targetEntity": "SectionType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "TubularComponentTypeID",
+        "targetEntity": "TubularComponentType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "TubularComponentMaterialTypeID",
+        "targetEntity": "TubularMaterialType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "TubularComponentTubingGradeID",
+        "targetEntity": "TubularComponentGrade",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "TubularComponentBoxPinConfigID",
+        "targetEntity": "TubularComponentPinBoxType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "TubularComponentTopConnectionTypeID",
+        "targetEntity": "TubularComponentConnectionType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "TubularComponentBottomConnectionTypeID",
+        "targetEntity": "TubularComponentConnectionType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      }
+    ],
+    "superseded_by_latest": "work-product-component--TubularComponent.1.3.0"
   },
   "work-product-component--TubularExternalComponent.1.0.0": {
     "dependencies": [
@@ -37477,7 +37775,76 @@
         "targetGroup": "reference-data",
         "type": "relation"
       }
-    ]
+    ],
+    "superseded_by": "work-product-component--TubularExternalComponent.1.1.0",
+    "superseded_by_latest": "work-product-component--TubularExternalComponent.1.1.0"
+  },
+  "work-product-component--TubularExternalComponent.1.1.0": {
+    "dependencies": [
+      "AbstractWPCGroupType.1.2.0",
+      "AbstractWorkProductComponent.1.1.0"
+    ],
+    "entity_name": "TubularExternalComponent",
+    "group": "work-product-component",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractWPCGroupType:1.2.0",
+        "name": "WorkProductComponent"
+      }
+    ],
+    "kind": "osdu:wks:work-product-component--TubularExternalComponent:1.1.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWPCGroupType.1.2.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWorkProductComponent.1.1.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "ParentWellboreID",
+        "targetEntity": "Wellbore",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ParentAssemblyID",
+        "targetEntity": "TubularAssembly",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ExternalComponentTypeID",
+        "targetEntity": "TubularExtCompType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "AttachMechanismID",
+        "targetEntity": "TubularExtCompAttachMechanism",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "AttachPatternID",
+        "targetEntity": "TubularExtCompAttachPattern",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      }
+    ],
+    "superseded_by_latest": "work-product-component--TubularExternalComponent.1.1.0"
   },
   "work-product-component--TubularUmbilical.1.0.0": {
     "dependencies": [
@@ -37545,7 +37912,7 @@
       }
     ],
     "superseded_by": "work-product-component--TubularUmbilical.1.1.0",
-    "superseded_by_latest": "work-product-component--TubularUmbilical.1.1.0"
+    "superseded_by_latest": "work-product-component--TubularUmbilical.1.2.0"
   },
   "work-product-component--TubularUmbilical.1.1.0": {
     "dependencies": [
@@ -37612,7 +37979,75 @@
         "type": "relation"
       }
     ],
-    "superseded_by_latest": "work-product-component--TubularUmbilical.1.1.0"
+    "superseded_by": "work-product-component--TubularUmbilical.1.2.0",
+    "superseded_by_latest": "work-product-component--TubularUmbilical.1.2.0"
+  },
+  "work-product-component--TubularUmbilical.1.2.0": {
+    "dependencies": [
+      "AbstractWPCGroupType.1.2.0",
+      "AbstractWorkProductComponent.1.1.0"
+    ],
+    "entity_name": "TubularUmbilical",
+    "group": "work-product-component",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractWPCGroupType:1.2.0",
+        "name": "WorkProductComponent"
+      }
+    ],
+    "kind": "osdu:wks:work-product-component--TubularUmbilical:1.2.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWPCGroupType.1.2.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWorkProductComponent.1.1.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "ParentWellboreID",
+        "targetEntity": "Wellbore",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ParentAssemblyID",
+        "targetEntity": "TubularAssembly",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ConnectedTubularComponentID",
+        "targetEntity": "TubularComponent",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "UmbilicalTypeID",
+        "targetEntity": "TubularUmbilicalType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ServiceTypeID",
+        "targetEntity": "TubularUmbilicalServiceType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      }
+    ],
+    "superseded_by_latest": "work-product-component--TubularUmbilical.1.2.0"
   },
   "work-product-component--UnsealedSurfaceFramework.1.0.0": {
     "dependencies": [

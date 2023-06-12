@@ -658,6 +658,7 @@
 |&rarr; [`osdu:wks:work-product-component--DataQuality:1.0.0`](../work-product-component/DataQuality.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--DataQuality:1.1.0`](../work-product-component/DataQuality.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--DataQuality:1.2.0`](../work-product-component/DataQuality.1.2.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:work-product-component--DataQuality:1.3.0`](../work-product-component/DataQuality.1.3.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:work-product-component--Document:1.0.0`](../work-product-component/Document.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--Document:1.1.0`](../work-product-component/Document.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--Document:1.2.0`](../work-product-component/Document.1.2.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
@@ -812,12 +813,16 @@
 |&rarr; [`osdu:wks:work-product-component--TubularAssembly:1.0.0`](../work-product-component/TubularAssembly.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--TubularAssembly:1.1.0`](../work-product-component/TubularAssembly.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--TubularAssembly:1.2.0`](../work-product-component/TubularAssembly.1.2.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:work-product-component--TubularAssembly:1.3.0`](../work-product-component/TubularAssembly.1.3.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:work-product-component--TubularComponent:1.0.0`](../work-product-component/TubularComponent.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--TubularComponent:1.1.0`](../work-product-component/TubularComponent.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--TubularComponent:1.2.0`](../work-product-component/TubularComponent.1.2.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:work-product-component--TubularComponent:1.3.0`](../work-product-component/TubularComponent.1.3.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:work-product-component--TubularExternalComponent:1.0.0`](../work-product-component/TubularExternalComponent.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:work-product-component--TubularExternalComponent:1.1.0`](../work-product-component/TubularExternalComponent.1.1.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:work-product-component--TubularUmbilical:1.0.0`](../work-product-component/TubularUmbilical.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--TubularUmbilical:1.1.0`](../work-product-component/TubularUmbilical.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:work-product-component--TubularUmbilical:1.2.0`](../work-product-component/TubularUmbilical.1.2.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:work-product-component--UnsealedSurfaceFramework:1.0.0`](../work-product-component/UnsealedSurfaceFramework.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--UnsealedSurfaceFramework:1.1.0`](../work-product-component/UnsealedSurfaceFramework.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--UnsealedSurfaceFramework:1.2.0`](../work-product-component/UnsealedSurfaceFramework.1.2.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
@@ -859,10 +864,10 @@
 |Kind|Status|Status Local|Status Community|
 |----|----|----|----|
 |&rarr; [`osdu:wks:work-product--WorkProduct:1.0.0`](../work-product/WorkProduct.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
- 
+
 # Summary of New Schemas
-**Number of new Schemas: 119**
- 
+**Number of new Schemas: 124**
+
 |Kind|Status|Status Local|Status Community|
 |----|----|----|----|
 |&rarr; [`osdu:wks:AbstractCompressionInfo:1.1.0`](../abstract/AbstractCompressionInfo.1.1.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
@@ -927,6 +932,7 @@
 |&rarr; [`osdu:wks:work-product-component--Activity:1.4.0`](../work-product-component/Activity.1.4.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:work-product-component--AquiferInterpretation:1.2.0`](../work-product-component/AquiferInterpretation.1.2.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:work-product-component--ColumnBasedTable:1.2.0`](../work-product-component/ColumnBasedTable.1.2.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
+|&rarr; [`osdu:wks:work-product-component--DataQuality:1.3.0`](../work-product-component/DataQuality.1.3.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:work-product-component--Document:1.2.0`](../work-product-component/Document.1.2.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:work-product-component--EarthModelInterpretation:1.2.0`](../work-product-component/EarthModelInterpretation.1.2.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:work-product-component--FaultInterpretation:1.2.0`](../work-product-component/FaultInterpretation.1.2.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
@@ -975,6 +981,10 @@
 |&rarr; [`osdu:wks:work-product-component--StructuralOrganizationInterpretation:1.2.0`](../work-product-component/StructuralOrganizationInterpretation.1.2.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:work-product-component--SubRepresentation:1.2.0`](../work-product-component/SubRepresentation.1.2.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:work-product-component--TimeSeries:1.2.0`](../work-product-component/TimeSeries.1.2.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
+|&rarr; [`osdu:wks:work-product-component--TubularAssembly:1.3.0`](../work-product-component/TubularAssembly.1.3.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
+|&rarr; [`osdu:wks:work-product-component--TubularComponent:1.3.0`](../work-product-component/TubularComponent.1.3.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
+|&rarr; [`osdu:wks:work-product-component--TubularExternalComponent:1.1.0`](../work-product-component/TubularExternalComponent.1.1.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
+|&rarr; [`osdu:wks:work-product-component--TubularUmbilical:1.2.0`](../work-product-component/TubularUmbilical.1.2.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:work-product-component--UnsealedSurfaceFramework:1.3.0`](../work-product-component/UnsealedSurfaceFramework.1.3.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:work-product-component--UnstructuredColumnLayerGridRepresentation:1.2.0`](../work-product-component/UnstructuredColumnLayerGridRepresentation.1.2.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:work-product-component--UnstructuredGridRepresentation:1.2.0`](../work-product-component/UnstructuredGridRepresentation.1.2.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|

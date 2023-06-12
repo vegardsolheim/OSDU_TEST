@@ -207,6 +207,7 @@ A LocalModelFeature is an explicit description of the relationships between geol
 | Referred to by | [DataQuality.1.0.0](DataQuality.1.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.1.0](DataQuality.1.1.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.2.0](DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
+| Referred to by | [DataQuality.1.3.0](DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [EarthModelInterpretation.1.0.0](EarthModelInterpretation.1.0.0.md) | FeatureID | one |  |
 | Referred to by | [EarthModelInterpretation.1.1.0](EarthModelInterpretation.1.1.0.md) | FeatureID | one |  |
 | Referred to by | [EarthModelInterpretation.1.2.0](EarthModelInterpretation.1.2.0.md) | FeatureID | one |  |

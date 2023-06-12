@@ -222,6 +222,7 @@ Representation describing the vertical location of rock units in a particular ar
 | Referred to by | [DataQuality.1.0.0](DataQuality.1.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.1.0](DataQuality.1.1.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.2.0](DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
+| Referred to by | [DataQuality.1.3.0](DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [EarthModelInterpretation.1.0.0](EarthModelInterpretation.1.0.0.md) | StratigraphicColumnID | one |  |
 | Referred to by | [EarthModelInterpretation.1.1.0](EarthModelInterpretation.1.1.0.md) | StratigraphicColumnID | one |  |
 | Referred to by | [EarthModelInterpretation.1.2.0](EarthModelInterpretation.1.2.0.md) | StratigraphicColumnID | one |  |

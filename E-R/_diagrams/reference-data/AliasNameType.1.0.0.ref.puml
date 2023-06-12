@@ -447,6 +447,7 @@ SubRepresentation  →  NameAliases[].AliasNameTypeID
 TimeSeries  →  NameAliases[].AliasNameTypeID
 TubularAssembly  →  NameAliases[].AliasNameTypeID
 TubularComponent  →  NameAliases[].AliasNameTypeID
+TubularExternalComponent  →  NameAliases[].AliasNameTypeID
 TubularUmbilical  →  NameAliases[].AliasNameTypeID
 UnsealedSurfaceFramework  →  NameAliases[].AliasNameTypeID
 UnstructuredColumnLayerGridRepresentation  →  NameAliases[].AliasNameTypeID

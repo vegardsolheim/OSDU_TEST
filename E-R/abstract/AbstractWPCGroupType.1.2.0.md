@@ -98,6 +98,7 @@ Generic reference object containing the universal group-type properties of a Wor
 | Included by | [Activity.1.4.0](../work-product-component/Activity.1.4.0.md) | allOf | one |  |
 | Included by | [AquiferInterpretation.1.2.0](../work-product-component/AquiferInterpretation.1.2.0.md) | allOf | one |  |
 | Included by | [ColumnBasedTable.1.2.0](../work-product-component/ColumnBasedTable.1.2.0.md) | allOf | one |  |
+| Included by | [DataQuality.1.3.0](../work-product-component/DataQuality.1.3.0.md) | allOf | one |  |
 | Included by | [Document.1.2.0](../work-product-component/Document.1.2.0.md) | allOf | one |  |
 | Included by | [EarthModelInterpretation.1.2.0](../work-product-component/EarthModelInterpretation.1.2.0.md) | allOf | one |  |
 | Included by | [FaultInterpretation.1.2.0](../work-product-component/FaultInterpretation.1.2.0.md) | allOf | one |  |
@@ -146,6 +147,10 @@ Generic reference object containing the universal group-type properties of a Wor
 | Included by | [StructuralOrganizationInterpretation.1.2.0](../work-product-component/StructuralOrganizationInterpretation.1.2.0.md) | allOf | one |  |
 | Included by | [SubRepresentation.1.2.0](../work-product-component/SubRepresentation.1.2.0.md) | allOf | one |  |
 | Included by | [TimeSeries.1.2.0](../work-product-component/TimeSeries.1.2.0.md) | allOf | one |  |
+| Included by | [TubularAssembly.1.3.0](../work-product-component/TubularAssembly.1.3.0.md) | allOf | one |  |
+| Included by | [TubularComponent.1.3.0](../work-product-component/TubularComponent.1.3.0.md) | allOf | one |  |
+| Included by | [TubularExternalComponent.1.1.0](../work-product-component/TubularExternalComponent.1.1.0.md) | allOf | one |  |
+| Included by | [TubularUmbilical.1.2.0](../work-product-component/TubularUmbilical.1.2.0.md) | allOf | one |  |
 | Included by | [UnsealedSurfaceFramework.1.3.0](../work-product-component/UnsealedSurfaceFramework.1.3.0.md) | allOf | one |  |
 | Included by | [UnstructuredColumnLayerGridRepresentation.1.2.0](../work-product-component/UnstructuredColumnLayerGridRepresentation.1.2.0.md) | allOf | one |  |
 | Included by | [UnstructuredGridRepresentation.1.2.0](../work-product-component/UnstructuredGridRepresentation.1.2.0.md) | allOf | one |  |
