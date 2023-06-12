@@ -31,7 +31,7 @@ Current property fragments:
 
 ### Seismic Geometries, SeismicBinGrid
 
-[SeismicBinGrid](../../../E-R/work-product-component/SeismicBinGrid.1.2.0.md) demonstrates the usage of
+[SeismicBinGrid](../../../E-R/work-product-component/SeismicBinGrid.1.3.0.md) demonstrates the usage of
 [AbstractGeoJson.PropertiesBinGridCorners](../../../E-R/abstract/AbstractGeoJson.PropertiesBinGridCorners.1.0.0.md) in
 the `data.ABCDBinGridSpatialLocation.AsIngestedCoordinates` as individual features with type `AnyCrsPoint`:
 
