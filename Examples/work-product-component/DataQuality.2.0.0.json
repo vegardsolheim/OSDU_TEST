@@ -36,7 +36,7 @@
       "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":0.001,\"c\":1.0,\"d\":0.0},\"symbol\":\"ms\",\"baseMeasurement\":{\"ancestry\":\"T\",\"type\":\"UM\"},\"type\":\"UAD\"}",
       "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:ms:",
       "propertyNames": [
-        "DataRules[].AssessmentResults[].ExecutionTime"
+        "DataRules[].ExecutionTime"
       ]
     }
   ],
@@ -339,14 +339,15 @@
       {
         "DataRuleID": "namespace:reference-data--QualityDataRule:If%20the%20well%20status%20indicates%20production%2C%20the%20on-production%20date%20must%20not%20be%20null:",
         "DataRulePurposeTypeID": "namespace:reference-data--DataRulePurposeType:Error:",
-        "DataRuleStatement": "Example DataRuleStatement",
+        "DataRuleStatement": "Example Data Rule Statement",
         "Weight": 12345.6,
         "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Accuracy:",
         "StatusID": "namespace:reference-data--QualityDataRuleStatus:Active:",
+        "ExecutionTime": 23.0,
         "AssessmentResults": [
           {
-            "ExecutionTime": 23.0,
             "AssessmentStateID": "namespace:reference-data--QualityAssessmentState:Unevaluated:",
+            "AssessmentResultID": "Example Assessment Result ID",
             "ExtensionProperties": {}
           }
         ]

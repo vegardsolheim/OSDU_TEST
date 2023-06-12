@@ -237,9 +237,9 @@ Since 6 rules out of 9 are passing, but "ValidyTMax" and "ConsistencySourcePoten
         "DataRuleStatement": "HydrogenIndex should not be negative",
         "Weight": 0.075,
         "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Validity:",
+        "ExecutionTime": 23.0,
         "AssessmentResults": [
           {
-            "ExecutionTime": 23.0,
             "AssessmentStateID": "namespace:reference-data--QualityAssessmentState:Pass:",
             "ExtensionProperties": {}
           }
@@ -251,9 +251,9 @@ Since 6 rules out of 9 are passing, but "ValidyTMax" and "ConsistencySourcePoten
         "DataRuleStatement": "OxygenIndex should not be outside allowed range",
         "Weight": 0.075,
         "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Validity:",
+        "ExecutionTime": 23.0,
         "AssessmentResults": [
           {
-            "ExecutionTime": 23.0,
             "AssessmentStateID": "namespace:reference-data--QualityAssessmentState:Pass:",
             "ExtensionProperties": {}
           }
@@ -265,9 +265,9 @@ Since 6 rules out of 9 are passing, but "ValidyTMax" and "ConsistencySourcePoten
         "DataRuleStatement": "ProductionIndex should not be outside allowed range",
         "Weight": 0.075,
         "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Validity:",
+        "ExecutionTime": 23.0,
         "AssessmentResults": [
           {
-            "ExecutionTime": 23.0,
             "AssessmentStateID": "namespace:reference-data--QualityAssessmentState:Pass:",
             "ExtensionProperties": {}
           }
@@ -279,9 +279,9 @@ Since 6 rules out of 9 are passing, but "ValidyTMax" and "ConsistencySourcePoten
         "DataRuleStatement": "S1 should not be outside allowed range",
         "Weight": 0.075,
         "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Validity:",
+        "ExecutionTime": 23.0,
         "AssessmentResults": [
           {
-            "ExecutionTime": 23.0,
             "AssessmentStateID": "namespace:reference-data--QualityAssessmentState:Pass:",
             "ExtensionProperties": {}
           }
@@ -293,14 +293,15 @@ Since 6 rules out of 9 are passing, but "ValidyTMax" and "ConsistencySourcePoten
         "DataRuleStatement": "S2 should not be outside allowed range",
         "Weight": 0.2,
         "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Validity:",
+        "ExecutionTime": 22.0,
         "AssessmentResults": [
           {
-            "ExecutionTime": 23.0,
+            "AssessmentResultID": "S2-index-1",
             "AssessmentStateID": "namespace:reference-data--QualityAssessmentState:Pass:",
             "ExtensionProperties": {}
           },
           {
-            "ExecutionTime": 22.0,
+            "AssessmentResultID": "S2-index-2",
             "AssessmentStateID": "namespace:reference-data--QualityAssessmentState:Pass:",
             "ExtensionProperties": {}
           }
@@ -312,9 +313,9 @@ Since 6 rules out of 9 are passing, but "ValidyTMax" and "ConsistencySourcePoten
         "DataRuleStatement": "S3 should not be outside allowed range",
         "Weight": 0.075,
         "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Validity:",
+        "ExecutionTime": 23.0,
         "AssessmentResults": [
           {
-            "ExecutionTime": 23.0,
             "AssessmentStateID": "namespace:reference-data--QualityAssessmentState:Pass:",
             "ExtensionProperties": {}
           }
@@ -326,9 +327,9 @@ Since 6 rules out of 9 are passing, but "ValidyTMax" and "ConsistencySourcePoten
         "DataRuleStatement": "TMax should not be outside allowed range",
         "Weight": 0.2,
         "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Validity:",
+        "ExecutionTime": 23.0,
         "AssessmentResults": [
           {
-            "ExecutionTime": 23.0,
             "AssessmentStateID": "namespace:reference-data--QualityAssessmentState:Fail:",
             "ExtensionProperties": {}
           }
@@ -340,9 +341,9 @@ Since 6 rules out of 9 are passing, but "ValidyTMax" and "ConsistencySourcePoten
         "DataRuleStatement": "TOC should not be negative and TOC should not be outside allowed range",
         "Weight": 0.075,
         "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Validity:",
+        "ExecutionTime": 23.0,
         "AssessmentResults": [
           {
-            "ExecutionTime": 23.0,
             "AssessmentStateID": "namespace:reference-data--QualityAssessmentState:Pass:",
             "ExtensionProperties": {}
           }
@@ -354,9 +355,9 @@ Since 6 rules out of 9 are passing, but "ValidyTMax" and "ConsistencySourcePoten
         "DataRuleStatement": "TOC and source potential S2 values combination should be consistent",
         "Weight": 0.15,
         "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Consistency:",
+        "ExecutionTime": 23.0,
         "AssessmentResults": [
           {
-            "ExecutionTime": 23.0,
             "AssessmentStateID": "namespace:reference-data--QualityAssessmentState:Fail:",
             "ExtensionProperties": {}
           }

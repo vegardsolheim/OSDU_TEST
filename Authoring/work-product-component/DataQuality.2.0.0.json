@@ -95,10 +95,12 @@
               },
               "DataRuleStatement": {
                 "type": "string",
+                "title": "Data Rule Statement",
                 "description": "The rule's statement as captured during the assessment."
               },
               "Weight": {
                 "type": "number",
+                "title": "Weight",
                 "description": "The rule's weight in the context of the QualityDataRuleSet as captured during the assessment."
               },
               "DataRuleDimensionTypeID": {
@@ -113,8 +115,16 @@
                 "description": "The rules evaluation status, e.g., Active, Inactive, Development.",
                 "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-QualityDataRuleStatus:[\\w\\-\\.\\:\\%]+:[0-9]*$"
               },
+              "ExecutionTime": {
+                "type": "number",
+                "title": "Execution Time",
+                "description": "The time it took to perform the assessment of this rule.",
+                "example": "23 ms",
+                "x-osdu-frame-of-reference": "UOM:time"
+              },
               "AssessmentResults": {
                 "type": "array",
+                "title": "Assessment Results",
                 "description": "The assessment results for this this rule.",
                 "x-osdu-indexing": {
                   "type": "flattened"
@@ -124,17 +134,16 @@
                   "title": "AssessmentResult",
                   "description": "The assessment of an executed QualityDataRule.",
                   "properties": {
-                    "ExecutionTime": {
-                      "type": "number",
-                      "description": "The time it took to perform the assessment of this rule.",
-                      "example": "23 ms",
-                      "x-osdu-frame-of-reference": "UOM:time"
-                    },
                     "AssessmentStateID": {
                       "type": "string",
                       "title": "Assessment State ID",
                       "description": "The assessment state for this rule.",
                       "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-QualityAssessmentState:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+                    },
+                    "AssessmentResultID": {
+                      "type": "string",
+                      "title": "Assessment Result ID",
+                      "description": "The unique identifier of an assessment result in the AssessmentResults[] array. This identifier becomes relevant if the assessments run over arrays of objects. Typically the 'local object identifier' of the assessed object will be used. Example: WellLog has Curves[], then Curves[].CurveID would be used as AssessmentResultID."
                     },
                     "ExtensionProperties": {
                       "type": "object",
