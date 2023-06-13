@@ -9,7 +9,7 @@ An interface between two geological objects, such as horizons and faults in the 
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--LocalBoundaryFeature:1.0.0`
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
-* **Superseded by** &rarr; [`osdu:wks:work-product-component--LocalBoundaryFeature:1.1.0`](LocalBoundaryFeature.1.1.0.md)
+* **Superseded by** &rarr; [`osdu:wks:work-product-component--LocalBoundaryFeature:1.1.0`](LocalBoundaryFeature.1.1.0.md); **latest version**  &rarr; [`osdu:wks:work-product-component--LocalBoundaryFeature:1.2.0`](LocalBoundaryFeature.1.2.0.md)
 * **Migration Guide (M17)** [`osdu:wks:work-product-component--LocalBoundaryFeature:1.0.0` &rarr; `osdu:wks:work-product-component--LocalBoundaryFeature:1.1.0`](../../Guides/MigrationGuides/M17/LocalBoundaryFeature.1.0.0.md)
 * Link to &rarr; Proposal workbook [LocalBoundaryFeature.1.0.0.xlsx](../../Proposals/work-product-component/LocalBoundaryFeature.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema LocalBoundaryFeature.1.0.0.json](../../Authoring/work-product-component/LocalBoundaryFeature.1.0.0.json)
@@ -207,17 +207,23 @@ An interface between two geological objects, such as horizons and faults in the 
 | Referred to by | [DataQuality.1.0.0](DataQuality.1.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.1.0](DataQuality.1.1.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.2.0](DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
+| Referred to by | [DataQuality.1.3.0](DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [FluidBoundaryInterpretation.1.0.0](FluidBoundaryInterpretation.1.0.0.md) | FeatureID | one |  |
 | Referred to by | [FluidBoundaryInterpretation.1.1.0](FluidBoundaryInterpretation.1.1.0.md) | FeatureID | one |  |
+| Referred to by | [FluidBoundaryInterpretation.1.2.0](FluidBoundaryInterpretation.1.2.0.md) | FeatureID | one |  |
 | Referred to by | [GenericImage.1.0.0](GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.1.0](GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
+| Referred to by | [GenericImage.1.2.0](GenericImage.1.2.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.1.0](PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [PersistedCollection.1.2.0](PersistedCollection.1.2.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [ProcessedInSAR.1.0.0](ProcessedInSAR.1.0.0.md) | RawInSARID | one | Untyped relationship |
 | Referred to by | [ProcessedInSAR.1.1.0](ProcessedInSAR.1.1.0.md) | RawInSARID | one | Untyped relationship |
+| Referred to by | [ProcessedInSAR.1.2.0](ProcessedInSAR.1.2.0.md) | RawInSARID | one | Untyped relationship |
 | Referred to by | [SubRepresentation.1.0.0](SubRepresentation.1.0.0.md) | SupportingRepresentationIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [SubRepresentation.1.1.0](SubRepresentation.1.1.0.md) | SupportingRepresentationIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [SubRepresentation.1.2.0](SubRepresentation.1.2.0.md) | SupportingRepresentationIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [WorkProduct.1.0.0](../work-product/WorkProduct.1.0.0.md) | Components[] | many (as array) | Untyped relationship |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

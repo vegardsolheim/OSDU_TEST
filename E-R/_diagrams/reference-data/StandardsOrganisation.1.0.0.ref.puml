@@ -438,6 +438,7 @@ SeismicFieldTraceData  →  NameAliases[].DefinitionOrganisationID
 SeismicHorizon  →  NameAliases[].DefinitionOrganisationID
 SeismicLineGeometry  →  NameAliases[].DefinitionOrganisationID
 SeismicTraceData  →  NameAliases[].DefinitionOrganisationID
+SoilGasMonitoring  →  NameAliases[].DefinitionOrganisationID
 StratigraphicColumn  →  NameAliases[].DefinitionOrganisationID
 StratigraphicColumnRankInterpretation  →  NameAliases[].DefinitionOrganisationID
 StratigraphicUnitInterpretation  →  NameAliases[].DefinitionOrganisationID
@@ -446,6 +447,7 @@ SubRepresentation  →  NameAliases[].DefinitionOrganisationID
 TimeSeries  →  NameAliases[].DefinitionOrganisationID
 TubularAssembly  →  NameAliases[].DefinitionOrganisationID
 TubularComponent  →  NameAliases[].DefinitionOrganisationID
+TubularExternalComponent  →  NameAliases[].DefinitionOrganisationID
 TubularUmbilical  →  NameAliases[].DefinitionOrganisationID
 UnsealedSurfaceFramework  →  NameAliases[].DefinitionOrganisationID
 UnstructuredColumnLayerGridRepresentation  →  NameAliases[].DefinitionOrganisationID

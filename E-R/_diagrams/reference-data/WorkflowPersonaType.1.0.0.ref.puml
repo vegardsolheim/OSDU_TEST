@@ -324,6 +324,7 @@ SeismicTraceData  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
 SeismicTraceData  →  TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID
 SeismicTraceData  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona
 SoilGasMonitoring  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
+SoilGasMonitoring  →  TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID
 SoilGasMonitoring  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona
 StratigraphicColumn  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
 StratigraphicColumn  →  TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID
@@ -350,6 +351,7 @@ TubularComponent  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
 TubularComponent  →  TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID
 TubularComponent  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona
 TubularExternalComponent  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
+TubularExternalComponent  →  TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID
 TubularExternalComponent  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona
 TubularUmbilical  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
 TubularUmbilical  →  TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID

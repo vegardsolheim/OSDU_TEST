@@ -218,9 +218,9 @@ marked relationships (1), (2), (3).
        work-product-components have a searchable property that exposes which column names are populated within the CSV.
        When present, this property uses a respective reference value list which should match the CSV column names.
        For example, [MarkerPropertyType](../../E-R/reference-data/MarkerPropertyType.1.0.0.md) for the CSV columns
-       in [WellboreMarkerSet](../../E-R/work-product-component/WellboreMarkerSet.1.3.0.md)
+       in [WellboreMarkerSet](../../E-R/work-product-component/WellboreMarkerSet.1.4.0.md)
        in [TrajectoryStationPropertyType](../../E-R/reference-data/TrajectoryStationPropertyType.1.0.0.md)
-       for [WellboreTrajectory](../../E-R/work-product-component/WellboreTrajectory.1.2.0.md). The
+       for [WellboreTrajectory](../../E-R/work-product-component/WellboreTrajectory.1.3.0.md). The
        work-product-component records hold then a searchable inventory of the available CSV columns.
     2. Forum-and-system-registered JSON schemas as "content" Group Type: See section [2.6.4 Content](#264-content)
        for more on this.
@@ -324,9 +324,9 @@ marked relationships (1), (2), (3).
   no content at all. Some work-product-components are rich enough to keep all content in the work-product-component
   Storage record and may be complete with empty `data.Datasets[]`, `data.Artefacts[]` and `data.DDMSDatasets[]`. Typical
   examples for such types are
-  [StratigraphicColumn](../../E-R/work-product-component/StratigraphicColumn.1.1.0.md),
-  [StratigraphicColumnRankInterpretation](../../E-R/work-product-component/StratigraphicColumnRankInterpretation.1.2.0.md)
-  and [StratigraphicUnitInterpretation](../../E-R/work-product-component/StratigraphicUnitInterpretation.1.1.0.md) with
+  [StratigraphicColumn](../../E-R/work-product-component/StratigraphicColumn.1.2.0.md),
+  [StratigraphicColumnRankInterpretation](../../E-R/work-product-component/StratigraphicColumnRankInterpretation.1.3.0.md)
+  and [StratigraphicUnitInterpretation](../../E-R/work-product-component/StratigraphicUnitInterpretation.1.2.0.md) with
   examples in [Stratigraphic Column](../../Examples/WorkedExamples/Reservoir%20Data/Stratigraphy/README.md).
 
 ### 2.4.2 Content and Content Transformations
@@ -374,7 +374,7 @@ Consider a work-product-component life cycle:
 
    >   The `data.LineageAssertions[].ID` refers to the preceding work-product-component record id
    with `data.LineageAssertions[].LineageRelationshipType` as DIRECT (if it is a direct dependency).
-   [Activity](../../E-R/work-product-component/Activity.1.3.0.md) records
+   [Activity](../../E-R/work-product-component/Activity.1.4.0.md) records
    describe further details, see [5.4 Activity](05-Provenance.md#54-activity). In any case, this way it is possible to
    trace the 'creatively transformed' data back to their original content.
 

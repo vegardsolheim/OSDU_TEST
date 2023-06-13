@@ -1,0 +1,65 @@
+@startuml
+hide methods
+skinparam groupInheritance 2
+skinparam class {
+    ArrowColor Black
+    BorderColor Black
+    BackgroundColor<<master-data>> LightSalmon
+    BackgroundColor<<work-product-component>> Gold
+    BackgroundColor<<abstract>> LightSteelBlue
+    BackgroundColor<<dataset>> Ivory
+    BackgroundColor<<reference-data>> Turquoise
+    BackgroundColor<<Abstraction>> LightSkyBlue
+    BackgroundColor<<error>> Red
+    BackgroundColor<<Activity>> LightSkyBlue
+    BackgroundColor<<ReferenceType>> LightSkyBlue
+    BackgroundColor<<WorkProductComponent>> LightSkyBlue
+    BackgroundColor<<Project>> LightSkyBlue
+    BackgroundColor<<File>> LightSkyBlue
+    BackgroundColor<<FileCollection>> LightSkyBlue
+    BackgroundColor<<MasterData>> LightSkyBlue
+    BackgroundColor<<nested array>> WhiteSmoke
+    BackgroundColor<<nested>> WhiteSmoke
+    packageStyle rectangle
+}
+package "SeismicBinGrid Referenced-by View" <<rectangle>>
+{
+class "<size:24>SeismicBinGrid</size>" as SeismicBinGrid <<work-product-component>>
+left to right direction
+class "SeismicBinGrid" <<work-product-component>>
+package "master-data Entities" as MasterData <<frame>>
+{
+class "Seismic3DInterpretationSet" <<master-data>> {
+SeismicBinGridID
+}
+class "SeismicProcessingProject" <<master-data>> {
+BinGridID
+}
+}
+package "work-product-component Entities" as WorkProductComponent <<frame>>
+{
+class "FaultSystem" <<work-product-component>> {
+BinGridID
+}
+class "GeoReferencedImage" <<work-product-component>> {
+SharedBinGridID
+}
+class "SeismicFault" <<work-product-component>> {
+BinGridID
+}
+class "SeismicHorizon" <<work-product-component>> {
+BinGridID
+}
+class "SeismicTraceData" <<work-product-component>> {
+BinGridID
+}
+class "VelocityModeling" <<work-product-component>> {
+BinGridID
+}
+}
+"MasterData" -->  "SeismicBinGrid"
+"WorkProductComponent" -->  "SeismicBinGrid"
+abstract "AbstractWPCGroupType" <<Abstraction>>
+"SeismicBinGrid" -right-|>  "AbstractWPCGroupType"
+}
+@enduml

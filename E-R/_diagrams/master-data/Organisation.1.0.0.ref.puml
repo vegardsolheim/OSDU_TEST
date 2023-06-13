@@ -589,6 +589,7 @@ SeismicLineGeometry  →  NameAliases[].DefinitionOrganisationID
 SeismicLineGeometry  →  TechnicalAssurances[].Reviewers[].OrganisationID
 SeismicTraceData  →  NameAliases[].DefinitionOrganisationID
 SeismicTraceData  →  TechnicalAssurances[].Reviewers[].OrganisationID
+SoilGasMonitoring  →  NameAliases[].DefinitionOrganisationID
 SoilGasMonitoring  →  TechnicalAssurances[].Reviewers[].OrganisationID
 StratigraphicColumn  →  NameAliases[].DefinitionOrganisationID
 StratigraphicColumn  →  TechnicalAssurances[].Reviewers[].OrganisationID
@@ -606,6 +607,7 @@ TubularAssembly  →  NameAliases[].DefinitionOrganisationID
 TubularAssembly  →  TechnicalAssurances[].Reviewers[].OrganisationID
 TubularComponent  →  NameAliases[].DefinitionOrganisationID
 TubularComponent  →  TechnicalAssurances[].Reviewers[].OrganisationID
+TubularExternalComponent  →  NameAliases[].DefinitionOrganisationID
 TubularExternalComponent  →  TechnicalAssurances[].Reviewers[].OrganisationID
 TubularUmbilical  →  NameAliases[].DefinitionOrganisationID
 TubularUmbilical  →  TechnicalAssurances[].Reviewers[].OrganisationID

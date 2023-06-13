@@ -9,6 +9,8 @@ Files produced during the course of Seismic Acquisition, including observer logs
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--SeismicAcquisitionDocuments:1.0.0`
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
+* **Superseded by** &rarr; [`osdu:wks:work-product-component--SeismicAcquisitionDocuments:1.1.0`](SeismicAcquisitionDocuments.1.1.0.md)
+* **Migration Guide (M19)** [`osdu:wks:work-product-component--SeismicAcquisitionDocuments:1.0.0` &rarr; `osdu:wks:work-product-component--SeismicAcquisitionDocuments:1.1.0`](../../Guides/MigrationGuides/M19/work-product-component--SeismicAcquisitionDocuments.1.0.0.md)
 * Link to &rarr; Proposal workbook [SeismicAcquisitionDocuments.1.0.0.xlsx](../../Proposals/work-product-component/SeismicAcquisitionDocuments.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema SeismicAcquisitionDocuments.1.0.0.json](../../Authoring/work-product-component/SeismicAcquisitionDocuments.1.0.0.json)
 * Link to &rarr; [Generated Schema SeismicAcquisitionDocuments.1.0.0.json](../../Generated/work-product-component/SeismicAcquisitionDocuments.1.0.0.json)
@@ -193,7 +195,7 @@ Files produced during the course of Seismic Acquisition, including observer logs
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.PrincipalAcquisitionProjectID &rarr; [SeismicAcquisitionSurvey](../master-data/SeismicAcquisitionSurvey.1.4.0.md)| |string|optional|Principal Acquisition Project ID|For most datasets, the acquisition project that generated the underlying field data.  For merges, probably absent (see processing project for set of acquisition projects used in processing this dataset).|<code>^[\w\-\.]+:master-data\-\-SeismicAcquisitionSurvey:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [SeismicAcquisitionSurvey](../master-data/SeismicAcquisitionSurvey.1.4.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.SeismicFieldTraceDataID &rarr; [SeismicFieldTraceData](SeismicFieldTraceData.1.0.0.md)| |string|optional|Seismic Field Trace Data ID|Seismic dataset(s) containing unprocessed data, as acquired.|<code>^[\w\-\.]+:work-product-component\-\-SeismicFieldTraceData:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [SeismicFieldTraceData](SeismicFieldTraceData.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.SeismicFieldTraceDataID &rarr; [SeismicFieldTraceData](SeismicFieldTraceData.1.1.0.md)| |string|optional|Seismic Field Trace Data ID|Seismic dataset(s) containing unprocessed data, as acquired.|<code>^[\w\-\.]+:work-product-component\-\-SeismicFieldTraceData:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [SeismicFieldTraceData](SeismicFieldTraceData.1.1.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.HeaderDescriptionIDs[]| |string|optional|Header Description IDs|Description of the SEG-D headers.   May include a recorded example. The array consists of record IDs, which identify a OSDU file or dataset resource.|<code>^[\w\-\.]+:dataset\-\-[\w\-\.]+:[\w\-\.\:\%]+:[0-9]*$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.ObserverLogIDs[]| |string|optional|ObserverLogIDs|Documents produced during acquisition, containing reports on acquisition activities and progress. The array consists of record IDs, which identify a OSDU file or dataset resource.|<code>^[\w\-\.]+:dataset\-\-[\w\-\.]+:[\w\-\.\:\%]+:[0-9]*$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.LineLogIDs[]| |string|optional|Line Log IDs|Documents produced at end of each line, including information on shotpoint ranges, tapes, and files. The array consists of record IDs, which identify a OSDU file or dataset resource.|<code>^[\w\-\.]+:dataset\-\-[\w\-\.]+:[\w\-\.\:\%]+:[0-9]*$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -229,15 +231,20 @@ Files produced during the course of Seismic Acquisition, including observer logs
 | Referred to by | [DataQuality.1.0.0](DataQuality.1.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.1.0](DataQuality.1.1.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.2.0](DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
+| Referred to by | [DataQuality.1.3.0](DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.1.0](GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
+| Referred to by | [GenericImage.1.2.0](GenericImage.1.2.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.1.0](PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [PersistedCollection.1.2.0](PersistedCollection.1.2.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [ProcessedInSAR.1.0.0](ProcessedInSAR.1.0.0.md) | RawInSARID | one | Untyped relationship |
 | Referred to by | [ProcessedInSAR.1.1.0](ProcessedInSAR.1.1.0.md) | RawInSARID | one | Untyped relationship |
+| Referred to by | [ProcessedInSAR.1.2.0](ProcessedInSAR.1.2.0.md) | RawInSARID | one | Untyped relationship |
 | Referred to by | [SubRepresentation.1.0.0](SubRepresentation.1.0.0.md) | SupportingRepresentationIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [SubRepresentation.1.1.0](SubRepresentation.1.1.0.md) | SupportingRepresentationIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [SubRepresentation.1.2.0](SubRepresentation.1.2.0.md) | SupportingRepresentationIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [WorkProduct.1.0.0](../work-product/WorkProduct.1.0.0.md) | Components[] | many (as array) | Untyped relationship |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

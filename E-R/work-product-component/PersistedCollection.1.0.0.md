@@ -9,7 +9,7 @@ A persisted collection of objects ingested in the data platform. The collection 
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--PersistedCollection:1.0.0`
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
-* **Superseded by** &rarr; [`osdu:wks:work-product-component--PersistedCollection:1.1.0`](PersistedCollection.1.1.0.md)
+* **Superseded by** &rarr; [`osdu:wks:work-product-component--PersistedCollection:1.1.0`](PersistedCollection.1.1.0.md); **latest version**  &rarr; [`osdu:wks:work-product-component--PersistedCollection:1.2.0`](PersistedCollection.1.2.0.md)
 * **Migration Guide (M17)** [`osdu:wks:work-product-component--PersistedCollection:1.0.0` &rarr; `osdu:wks:work-product-component--PersistedCollection:1.1.0`](../../Guides/MigrationGuides/M17/PersistedCollection.1.0.0.md)
 * **Migration Guide (M9)** [`osdu:wks:work-product-component--PersistedCollection:1.0.0`](../../Guides/MigrationGuides/M09/PersistedCollection.1.0.0.md)
 * Link to &rarr; Proposal workbook [PersistedCollection.1.0.0.xlsx](../../Proposals/work-product-component/PersistedCollection.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
@@ -185,7 +185,7 @@ A persisted collection of objects ingested in the data platform. The collection 
 |data.MemberIDs[]| |string|optional|MemberIDs|List of objects part of the Collection, defined as an array of the member IDs|<code>^[\w\-\.]+:(master-data\-\-[\w\-\.]+&#124;reference-data\-\-[\w\-\.]+&#124;work-product-component\-\-[\w\-\.]+&#124;work-product\-\-[\w\-\.]+):[\w\-\.\:\%]+:[0-9]*$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|["namespace:work-product-component--SeismicHorizon:a7a81843-9bea-5ce4-913c-f67e4ea154ff:", "namespace:work-product-component--SeismicHorizon:aff9a086-3da6-53c0-baef-222c2273a040:"]|
 |data.Description| |string|optional|Description|Describes the Collection (free string)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.PurposeID &rarr; [CollectionPurpose](../reference-data/CollectionPurpose.1.0.0.md)| |string|optional|PurposeID|Purpose of the Collection|<code>^[\w\-\.]+:reference-data\-\-CollectionPurpose:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [CollectionPurpose](../reference-data/CollectionPurpose.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.ParentCollectionID &rarr; [PersistedCollection](PersistedCollection.1.1.0.md)| |string|optional|ParentCollectionID|If this PersistedCollection is nested within another PersistedCollection, this property points to the Parent Collection ID. Otherwise, leave it absent.|<code>^[\w\-\.]+:work-product-component\-\-PersistedCollection:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [PersistedCollection](PersistedCollection.1.1.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.ParentCollectionID &rarr; [PersistedCollection](PersistedCollection.1.2.0.md)| |string|optional|ParentCollectionID|If this PersistedCollection is nested within another PersistedCollection, this property points to the Parent Collection ID. Otherwise, leave it absent.|<code>^[\w\-\.]+:work-product-component\-\-PersistedCollection:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [PersistedCollection](PersistedCollection.1.2.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.HomogeneousMemberKind| |string|optional|HomogeneousMemberKind|If the Collection is homogeneous, this indicates the single data schema Kind within the collection (without the semantic version number). If the collection is heterogeneous (collecting multiple data types) leave this property empty.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|osdu:wks:work-product-component--SeismicHorizon|
 |data.Author| |string|optional|Author|The author responsible to the collection content.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 
@@ -212,22 +212,30 @@ A persisted collection of objects ingested in the data platform. The collection 
 | Referred to by | [DataQuality.1.0.0](DataQuality.1.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.1.0](DataQuality.1.1.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.2.0](DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
+| Referred to by | [DataQuality.1.3.0](DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [EarthModelInterpretation.1.0.0](EarthModelInterpretation.1.0.0.md) | WellboreCollectionIDs[] | many (as array) |  |
 | Referred to by | [EarthModelInterpretation.1.1.0](EarthModelInterpretation.1.1.0.md) | WellboreCollectionIDs[] | many (as array) |  |
+| Referred to by | [EarthModelInterpretation.1.2.0](EarthModelInterpretation.1.2.0.md) | WellboreCollectionIDs[] | many (as array) |  |
 | Referred to by | [GenericImage.1.0.0](GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.1.0](GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
+| Referred to by | [GenericImage.1.2.0](GenericImage.1.2.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.1.0](PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.1.0](PersistedCollection.1.1.0.md) | ParentCollectionID | one |  |
+| Referred to by | [PersistedCollection.1.2.0](PersistedCollection.1.2.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [PersistedCollection.1.2.0](PersistedCollection.1.2.0.md) | ParentCollectionID | one |  |
 | Referred to by | [ProcessedInSAR.1.0.0](ProcessedInSAR.1.0.0.md) | RawInSARID | one | Untyped relationship |
 | Referred to by | [ProcessedInSAR.1.1.0](ProcessedInSAR.1.1.0.md) | RawInSARID | one | Untyped relationship |
+| Referred to by | [ProcessedInSAR.1.2.0](ProcessedInSAR.1.2.0.md) | RawInSARID | one | Untyped relationship |
 | Referred to by | [Risk.1.0.0](../master-data/Risk.1.0.0.md) | RelatedRiskSetID | one |  |
 | Referred to by | [Risk.1.1.0](../master-data/Risk.1.1.0.md) | RelatedRiskSetID | one |  |
 | Referred to by | [SubRepresentation.1.0.0](SubRepresentation.1.0.0.md) | SupportingRepresentationIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [SubRepresentation.1.1.0](SubRepresentation.1.1.0.md) | SupportingRepresentationIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [SubRepresentation.1.2.0](SubRepresentation.1.2.0.md) | SupportingRepresentationIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [UnsealedSurfaceFramework.1.0.0](UnsealedSurfaceFramework.1.0.0.md) | MarkerSetCollectionID | one |  |
 | Referred to by | [UnsealedSurfaceFramework.1.1.0](UnsealedSurfaceFramework.1.1.0.md) | MarkerSetCollectionID | one |  |
 | Referred to by | [UnsealedSurfaceFramework.1.2.0](UnsealedSurfaceFramework.1.2.0.md) | MarkerSetCollectionID | one |  |
+| Referred to by | [UnsealedSurfaceFramework.1.3.0](UnsealedSurfaceFramework.1.3.0.md) | MarkerSetCollectionID | one |  |
 | Referred to by | [WorkProduct.1.0.0](../work-product/WorkProduct.1.0.0.md) | Components[] | many (as array) | Untyped relationship |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

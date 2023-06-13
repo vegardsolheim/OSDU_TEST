@@ -49,7 +49,7 @@ This structure intends to define the reservoir boundary connection in an IJK gri
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|GridID &rarr; [IjkGridRepresentation](../work-product-component/IjkGridRepresentation.1.1.0.md)| |string|optional|Grid ID|The grid which is in connection|<code>^[\w\-\.]+:work-product-component\-\-IjkGridRepresentation:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [IjkGridRepresentation](../work-product-component/IjkGridRepresentation.1.1.0.md)|uri-reference|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:work-product-component--IjkGridRepresentation:85348741-3433-406B-9189-22B298C3E2D2:|
+|GridID &rarr; [IjkGridRepresentation](../work-product-component/IjkGridRepresentation.1.2.0.md)| |string|optional|Grid ID|The grid which is in connection|<code>^[\w\-\.]+:work-product-component\-\-IjkGridRepresentation:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [IjkGridRepresentation](../work-product-component/IjkGridRepresentation.1.2.0.md)|uri-reference|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:work-product-component--IjkGridRepresentation:85348741-3433-406B-9189-22B298C3E2D2:|
 |LowerI| |integer|optional|Lower I index|The lower included I index of the box of the grid in connection|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|5|
 |UpperI| |integer|optional|Upper I index|The upper included I index of the box of the grid in connection|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|10|
 |LowerJ| |integer|optional|Lower J index|The lower included J index of the box of the grid in connection|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|1|
@@ -68,6 +68,7 @@ This structure intends to define the reservoir boundary connection in an IJK gri
 |-----|-----|-----|-----|-----|
 | Included by | [IjkGridNumericalAquiferRepresentation.1.0.0](../work-product-component/IjkGridNumericalAquiferRepresentation.1.0.0.md) | ConnectionSet[] | many (as array) |  |
 | Included by | [IjkGridNumericalAquiferRepresentation.1.1.0](../work-product-component/IjkGridNumericalAquiferRepresentation.1.1.0.md) | ConnectionSet[] | many (as array) |  |
+| Included by | [IjkGridNumericalAquiferRepresentation.1.2.0](../work-product-component/IjkGridNumericalAquiferRepresentation.1.2.0.md) | ConnectionSet[] | many (as array) |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

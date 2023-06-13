@@ -1,6 +1,6 @@
 {
   "id": "partition-id:work-product-component--StratigraphicUnitInterpretation:Vestland-b869c7ca-54e2-49ae-87d5-38272a178d3a",
-  "kind": "osdu:wks:work-product-component--StratigraphicUnitInterpretation:1.1.0",
+  "kind": "osdu:wks:work-product-component--StratigraphicUnitInterpretation:1.2.0",
   "version": 1608119544929332,
   "acl": {
     "owners": [

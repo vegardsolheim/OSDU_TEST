@@ -131,6 +131,7 @@ SeismicFieldTraceData  →  TechnicalAssurances[].Reviewers[].DataGovernanceRole
 SeismicHorizon  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 SeismicLineGeometry  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 SeismicTraceData  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
+SoilGasMonitoring  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 StratigraphicColumn  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 StratigraphicColumnRankInterpretation  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 StratigraphicUnitInterpretation  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
@@ -139,6 +140,7 @@ SubRepresentation  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleType
 TimeSeries  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 TubularAssembly  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 TubularComponent  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
+TubularExternalComponent  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 TubularUmbilical  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 UnsealedSurfaceFramework  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 UnstructuredColumnLayerGridRepresentation  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID

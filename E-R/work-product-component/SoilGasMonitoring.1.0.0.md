@@ -10,6 +10,8 @@ Soil Gas Monitoring is a type of environmental monitoring. Environment monitorin
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Supported formats: `csv`, `pdf`
+* **Superseded by** &rarr; [`osdu:wks:work-product-component--SoilGasMonitoring:1.1.0`](SoilGasMonitoring.1.1.0.md)
+* **Migration Guide (M19)** [`osdu:wks:work-product-component--SoilGasMonitoring:1.0.0` &rarr; `osdu:wks:work-product-component--SoilGasMonitoring:1.1.0`](../../Guides/MigrationGuides/M19/work-product-component--SoilGasMonitoring.1.0.0.md)
 * Link to &rarr; Proposal workbook [SoilGasMonitoring.1.0.0.xlsx](../../Proposals/work-product-component/SoilGasMonitoring.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema SoilGasMonitoring.1.0.0.json](../../Authoring/work-product-component/SoilGasMonitoring.1.0.0.json)
 * Link to &rarr; [Generated Schema SoilGasMonitoring.1.0.0.json](../../Generated/work-product-component/SoilGasMonitoring.1.0.0.json)
@@ -181,7 +183,7 @@ Soil Gas Monitoring is a type of environmental monitoring. Environment monitorin
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.ReferenceIdentifier| |string|optional|Reference Identifier|Unique or Distinctive Reference Number, Job Number, File Number, Identifier, Label, Name, etc. as indicated on a report, file, etc|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|XA1234|
-|data.GeologicUnitInterpretationIDs[] &rarr; [GeologicUnitOccurrenceInterpretation](GeologicUnitOccurrenceInterpretation.1.1.0.md)| |string|optional|GeologicUnitInterpretationIDs|An array of StratigraphicUnitInterpretationIds associated to this interval of interest. Typically populated in an enrichment step using information from FormationName|<code>^[\w\-\.]+:work-product-component\-\-GeologicUnitOccurrenceInterpretation:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [GeologicUnitOccurrenceInterpretation](GeologicUnitOccurrenceInterpretation.1.1.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.GeologicUnitInterpretationIDs[] &rarr; [GeologicUnitOccurrenceInterpretation](GeologicUnitOccurrenceInterpretation.1.2.0.md)| |string|optional|GeologicUnitInterpretationIDs|An array of StratigraphicUnitInterpretationIds associated to this interval of interest. Typically populated in an enrichment step using information from FormationName|<code>^[\w\-\.]+:work-product-component\-\-GeologicUnitOccurrenceInterpretation:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [GeologicUnitOccurrenceInterpretation](GeologicUnitOccurrenceInterpretation.1.2.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.FormationName| |string|optional|Formation Name|Free text formation name. Use GeologicUnitInterpretationIDs, StratigraphicUnitInterpretations wherever possible|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|Jurassic|
 |data.WellboreIDs[] &rarr; [Wellbore](../master-data/Wellbore.1.4.0.md)| |string|optional|Wellbore IDs|One or more wellbores associated with the sample/test location. Leave empty if the sample/test location is NOT a wellbore. General locations will inherited WPC spatial area or spatial point|<code>^[\w\-\.]+:master-data\-\-Wellbore:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Wellbore](../master-data/Wellbore.1.4.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AnalysisMethodID &rarr; [SoilGasAnalysisType](../reference-data/SoilGasAnalysisType.1.0.0.md)| |string|optional|Analysis Method ID|Analytical method used by laboratory to complete analysis testing|<code>^[\w\-\.]+:reference-data\-\-SoilGasAnalysisType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [SoilGasAnalysisType](../reference-data/SoilGasAnalysisType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -217,15 +219,20 @@ Soil Gas Monitoring is a type of environmental monitoring. Environment monitorin
 | Referred to by | [DataQuality.1.0.0](DataQuality.1.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.1.0](DataQuality.1.1.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.2.0](DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
+| Referred to by | [DataQuality.1.3.0](DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.1.0](GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
+| Referred to by | [GenericImage.1.2.0](GenericImage.1.2.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.1.0](PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [PersistedCollection.1.2.0](PersistedCollection.1.2.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [ProcessedInSAR.1.0.0](ProcessedInSAR.1.0.0.md) | RawInSARID | one | Untyped relationship |
 | Referred to by | [ProcessedInSAR.1.1.0](ProcessedInSAR.1.1.0.md) | RawInSARID | one | Untyped relationship |
+| Referred to by | [ProcessedInSAR.1.2.0](ProcessedInSAR.1.2.0.md) | RawInSARID | one | Untyped relationship |
 | Referred to by | [SubRepresentation.1.0.0](SubRepresentation.1.0.0.md) | SupportingRepresentationIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [SubRepresentation.1.1.0](SubRepresentation.1.1.0.md) | SupportingRepresentationIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [SubRepresentation.1.2.0](SubRepresentation.1.2.0.md) | SupportingRepresentationIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [WorkProduct.1.0.0](../work-product/WorkProduct.1.0.0.md) | Components[] | many (as array) | Untyped relationship |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

@@ -68,6 +68,7 @@ The business rule is a collection of one or more data rule sets with their run s
 | Included by | [DataQuality.1.0.0](../work-product-component/DataQuality.1.0.0.md) | BusinessRules | one |  |
 | Included by | [DataQuality.1.1.0](../work-product-component/DataQuality.1.1.0.md) | BusinessRules | one |  |
 | Included by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | BusinessRules | one |  |
+| Included by | [DataQuality.1.3.0](../work-product-component/DataQuality.1.3.0.md) | BusinessRules | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

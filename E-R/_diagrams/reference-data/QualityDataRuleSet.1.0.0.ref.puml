@@ -221,6 +221,8 @@ SeismicLineGeometry  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRul
 SeismicLineGeometry  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
 SeismicTraceData  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
 SeismicTraceData  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
+SoilGasMonitoring  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
+SoilGasMonitoring  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
 StratigraphicColumn  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
 StratigraphicColumn  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
 StratigraphicColumnRankInterpretation  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
@@ -237,6 +239,8 @@ TubularAssembly  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSet
 TubularAssembly  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
 TubularComponent  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
 TubularComponent  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
+TubularExternalComponent  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
+TubularExternalComponent  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
 TubularUmbilical  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
 TubularUmbilical  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
 UnsealedSurfaceFramework  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID

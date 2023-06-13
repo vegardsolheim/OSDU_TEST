@@ -8,6 +8,8 @@
 Generic reference object containing the universal group-type properties of a Work Product Component for inclusion in data type specific Work Product Component objects
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractWPCGroupType:1.1.0`
 * Schema status: PUBLISHED
+* **Superseded by** &rarr; [`osdu:wks:AbstractWPCGroupType:1.2.0`](AbstractWPCGroupType.1.2.0.md)
+* **Migration Guide (M19)** [`osdu:wks:AbstractWPCGroupType:1.1.0` &rarr; `osdu:wks:AbstractWPCGroupType:1.2.0`](../../Guides/MigrationGuides/M19/abstract--AbstractWPCGroupType.1.1.0.md)
 * **Migration Guide (M17)** [`osdu:wks:AbstractWPCGroupType:1.0.0` &rarr; `osdu:wks:AbstractWPCGroupType:1.1.0`](../../Guides/MigrationGuides/M17/AbstractWPCGroupType.1.0.0.md)
 * Link to &rarr; Proposal workbook [AbstractWPCGroupType.1.1.0.xlsx](../../Proposals/abstract/AbstractWPCGroupType.1.1.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractWPCGroupType.1.1.0.json](../../Authoring/abstract/AbstractWPCGroupType.1.1.0.json)
@@ -106,7 +108,6 @@ Generic reference object containing the universal group-type properties of a Wor
 | Included by | [FaultSystem.1.3.0](../work-product-component/FaultSystem.1.3.0.md) | allOf | one |  |
 | Included by | [FluidBoundaryInterpretation.1.1.0](../work-product-component/FluidBoundaryInterpretation.1.1.0.md) | allOf | one |  |
 | Included by | [FormationIntegrityTest.1.1.0](../work-product-component/FormationIntegrityTest.1.1.0.md) | allOf | one |  |
-| Included by | [FormationIntegrityTest.1.2.0](../work-product-component/FormationIntegrityTest.1.2.0.md) | allOf | one |  |
 | Included by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | allOf | one |  |
 | Included by | [GenericProperty.1.1.0](../work-product-component/GenericProperty.1.1.0.md) | allOf | one |  |
 | Included by | [GenericRepresentation.1.1.0](../work-product-component/GenericRepresentation.1.1.0.md) | allOf | one |  |
