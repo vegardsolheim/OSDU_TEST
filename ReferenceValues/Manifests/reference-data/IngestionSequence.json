@@ -273,7 +273,7 @@
     "kind": "CRS_CT",
     "Key": "CRS_CT",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/CRS_CT.json",
-    "LastCommitDate": "2022-12-21T08:41:03+01:00"
+    "LastCommitDate": "2023-06-07T16:44:06+00:00"
   },
   {
     "kind": "reference-data--CorePreservationType:1.0.1",

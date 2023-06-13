@@ -479,7 +479,10 @@ class ReferenceValueChanges(object):
     def __manifest_and_spreadsheet(self, mig_md_path: str, superseded_md_path: str) -> list[str]:
         fmt = '* [{}]({})'
         result = ['', MigrationGuide.MANIFEST_SPREADSHEET, '']
-        spreadsheet = self.__spreadsheet_path(os.path.basename(os.path.splitext(superseded_md_path)[0]))
+        wb_name = os.path.basename(os.path.splitext(superseded_md_path)[0])
+        if wb_name.startswith('CoordinateReferenceSystem') or wb_name.startswith('CoordinateTransformation'):
+            wb_name = os.path.splitext(Constants.OSDU_CRS_CT_CATALOG_XLS)[0]
+        spreadsheet = self.__spreadsheet_path(wb_name)
         rel_path = pathlib.Path(os.path.relpath(spreadsheet, os.path.dirname(mig_md_path))).as_posix()
         result.append(fmt.format(f'Reference value workbook {os.path.basename(spreadsheet)}', rel_path))
         rel_path = pathlib.Path(os.path.relpath(self.__manifest_path, os.path.dirname(mig_md_path))).as_posix()
