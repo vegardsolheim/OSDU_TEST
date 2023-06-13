@@ -1368,3 +1368,6 @@ Detailed report of changes _after_ [2023-05-05](./_ChangeReports/ChangeReport-20
            detailed [list of changes here](../Guides/MigrationGuides/M19/reference-data--SaturationMethodType.1.0.0.md).
         2. [`osdu:wks:reference-data--SeismicGeometryType:1.0.2`](./reference-data/SeismicGeometryType.1.0.2.md),
            detailed [list of changes here](../Guides/MigrationGuides/M19/reference-data--SeismicGeometryType.1.0.1.md).
+    2. Augmented CRS Catalog: Projected:EPSG::26799 "NAD27 / California zone VII" and 
+       BoundProjected:EPSG::26799_EPSG::15851 "NAD27 * OGP-Usa Conus / California zone VII [26799,15851]". 
+       [Details here](../Guides/MigrationGuides/M19/reference-data--CoordinateReferenceSystem.1.1.0.md).

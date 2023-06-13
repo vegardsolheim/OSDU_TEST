@@ -81,6 +81,7 @@
 
 # reference-data
 
+* Two additional coordinate reference systems for California zone VIII (NAD27), [CoordinateReferenceSystem:1.1.0](reference-data--CoordinateReferenceSystem.1.1.0.md)
 * PPDM adoption: [SaturationMethodType:1.0.1](reference-data--SaturationMethodType.1.0.0.md)
 * PPDM adoption: [SeismicGeometryType:1.0.1](reference-data--SeismicGeometryType.1.0.1.md)
 

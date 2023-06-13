@@ -1451,8 +1451,44 @@ class EpsgManifestGenerator(object):
         data.revision_date = self.LAST_MODIFIED
         if data.preferred_usage:
             data.usages = self.__preferred_usage_to_usages(data.preferred_usage)
-        self.crs_catalog[data.id] = record
+        self.__update_record(record)
+        # self.crs_catalog[data.id] = record
         return record.get('id')
+
+    def __update_record(self, cat_item: dict):
+        if item := cat_item.get('data'):
+            rid = item.id
+            cat_dict = item.to_dict()
+            upd = True
+            if cat_other := self.crs_catalog.get(rid):
+                other = cat_other['data'].to_dict()
+                same = True
+                for k, v in cat_dict.items():
+                    if k == 'RevisionDate':
+                        continue  # ignore RevisionDate changes
+                    same = same and self.__is_record_same(v, other.get(k))
+                upd = not same
+            if upd:
+                self.crs_catalog[rid] = cat_item
+
+    def __is_record_same(self, value: Union[dict, list], o_value: Union[dict, list, None]) -> bool:
+        if value and not o_value:
+            return False
+        same = True
+        if isinstance(value, list) and isinstance(o_value, list):
+            if len(value) != len(o_value):
+                return False
+            same = True
+            for i, v in enumerate(value):
+                same = same and self.__is_record_same(v, o_value[i])
+        elif isinstance(value, dict) and isinstance(o_value, dict):
+            for k, v in value.items():
+                if k == 'RevisionDate':
+                    continue  # ignore RevisionDate changes
+                same = same and self.__is_record_same(v, o_value.get(k))
+        else:
+            same = value == o_value
+        return  same
 
     def __create_eb_name(self,
                          crs: CoordinateReferenceSystem.CoordinateReferenceSystem,
