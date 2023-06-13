@@ -8656,6 +8656,43 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:type--Type:PreferredSchemaVersion",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "PreferredSchemaVersion",
+        "Description": "A configuration record to identify a minimum and a preferred schema version for a given schema kind fragment defined by major version number, e.g., 'osdu:wks:group-type--EntityType:2'. This kind fragment is the `id`  of the reference-data--PreferredSchemaVersion record. The",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/PreferredSchemaVersion.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--PreferredSchemaVersion:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "LOCAL"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:type--Type:PressureMeasurementType",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {

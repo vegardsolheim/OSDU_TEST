@@ -286,10 +286,13 @@ class EntityDependencies(object):
             if '*' in key or dep.get(EntityDependencies.ENTITY_GROUP, '') in [Constants.ABSTRACT, Constants.MANIFEST,
                                                                               Constants.DATA_COLLECTION]:
                 continue
+            if dep.get(Constants.DEPRECATED, False):
+                continue
             if (Constants.SUPERSEDED_BY_LATEST in dep and dep.get(Constants.SUPERSEDED_BY_LATEST) == key) or \
                         Constants.SUPERSEDED_BY_LATEST not in dep:
                 result[key] = {EntityDependencies.ENTITY_NAME: dep.get(EntityDependencies.ENTITY_NAME, ''),
-                               EntityDependencies.ENTITY_GROUP: dep.get(EntityDependencies.ENTITY_GROUP, '')}
+                               EntityDependencies.ENTITY_GROUP: dep.get(EntityDependencies.ENTITY_GROUP, ''),
+                               Constants.SYS_KIND: dep.get(Constants.SYS_KIND)}
         return [result[key] for key in sorted(result.keys(), key=str.casefold)]
 
     @staticmethod

@@ -361,6 +361,7 @@ PillarShapeType  →  NameAlias[].DefinitionOrganisationID
 PlayType  →  NameAlias[].DefinitionOrganisationID
 PlugType  →  NameAlias[].DefinitionOrganisationID
 PorosityMeasurementType  →  NameAlias[].DefinitionOrganisationID
+PreferredSchemaVersion  →  NameAlias[].DefinitionOrganisationID
 PressureMeasurementType  →  NameAlias[].DefinitionOrganisationID
 ProcessingParameterType  →  NameAlias[].DefinitionOrganisationID
 ProjectRole  →  NameAlias[].DefinitionOrganisationID

@@ -468,6 +468,15 @@ class OsduApp(wx.Frame):
         self.__populate_widget_function_lookup(m_widget, self.__report_active_entities,
                                                f'Function "{label}"\n{c_hlp}')
 
+        label = 'Report non-deprecated preferred (latest) and minimum schema version number'
+        c_hlp = 'Create a sorted list of group-type--IndividualType for all ' \
+                'schemas, which have not been superseded by higher versions. ' \
+                'The text output is | separated and can be used to populate the ' \
+                'PreferredSchemaVersion reference-data workbook.'
+        m_widget = functions_menu.Append(wx.ID_ANY, label, c_hlp)
+        self.__populate_widget_function_lookup(m_widget, self.__report_active_entities_preferred,
+                                               f'Function "{label}"\n{c_hlp}')
+
         label = 'Report all superseded entities'
         c_hlp = 'Create a list of kinds,' \
                 'which have been superseded.'
@@ -831,6 +840,22 @@ class OsduApp(wx.Frame):
             f'{g_t.get(EntityDependencies.ENTITY_GROUP, "")}|{g_t.get(EntityDependencies.ENTITY_NAME, "")}'
             for g_t in EntityDependencies.list_active_entities()
         )
+        lns.append('')
+        Logger.WIDGET.AppendText('\n'.join(lns))
+
+    @staticmethod
+    def __report_active_entities_preferred(mid):
+        EntityDependencies.reset()
+        EntityDependencies()
+        lns = ['']
+        for g_t in EntityDependencies.list_active_entities():
+            if kind := g_t.get(Constants.SYS_KIND):
+                name = kind.split(':')[2]
+                major_v = kind.split(':')[-1].split('.')[0]
+                major = ':'.join(kind.split(':')[:-1]) + ':' + major_v
+                description = f'Minimum and preferred version for {major}'
+                minimum = f'{major}.0.0'
+                lns.append(f'{name}|{description}|{major}|{minimum}|{kind}')
         lns.append('')
         Logger.WIDGET.AppendText('\n'.join(lns))
 
