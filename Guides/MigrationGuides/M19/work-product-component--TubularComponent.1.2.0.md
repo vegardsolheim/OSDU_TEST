@@ -49,6 +49,7 @@ Changes between [osdu:wks:work-product-component--TubularComponent:1.2.0](../../
 |data.NameAliases[].DefinitionOrganisationID &rarr; [StandardsOrganisation](../../../E-R/reference-data/StandardsOrganisation.1.0.0.md) &rarr; [Organisation](../../../E-R/master-data/Organisation.1.2.0.md)|string|Definition Organisation Id|The StandardsOrganisation (reference-data) or Organisation (master-data) that provided the name (the source).|Changes in Parent Type|
 |data.NameAliases[].EffectiveDateTime|string|Effective Date Time|The date and time when an alias name becomes effective.|Changes in Parent Type|
 |data.NameAliases[].TerminationDateTime|string|Termination Date Time|The data and time when an alias name is no longer in effect.|Changes in Parent Type|
+|data.SectionTypeID &rarr; [SectionType](../../../E-R/reference-data/SectionType.1.0.1.md) &rarr; [TubularSectionType](../../../E-R/reference-data/TubularSectionType.1.0.0.md)|string|Section Type Id|Identifier of the Section Type.|Added property|
 
 [Back to TOC](#TOC)
 

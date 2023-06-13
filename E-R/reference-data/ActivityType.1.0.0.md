@@ -10,7 +10,8 @@ Used to describe the type of activity the data results - such as RunActivity, Pu
 * Schema status: PUBLISHED
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
-* Reference value workbook [ActivityType.1.0.0.xlsx](../../ReferenceValues/Published/ActivityType.1.0.0.xlsx)
+* **Superseded by** &rarr; [`osdu:wks:reference-data--ActivityType:1.0.1`](ActivityType.1.0.1.md)
+* **Migration Guide (M19)** [`osdu:wks:reference-data--ActivityType:1.0.0` &rarr; `osdu:wks:reference-data--ActivityType:1.0.1`](../../Guides/MigrationGuides/M19/reference-data--ActivityType.1.0.0.md)
 * Link to &rarr; [Authoring Schema ActivityType.1.0.0.json](../../Authoring/reference-data/ActivityType.1.0.0.json)
 * Link to &rarr; [Generated Schema ActivityType.1.0.0.json](../../Generated/reference-data/ActivityType.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource ActivityType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/ActivityType.1.0.0.json)
@@ -117,18 +118,19 @@ Used to describe the type of activity the data results - such as RunActivity, Pu
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for ActivityType.1.0.0
+# Reference Values for ActivityType.1.0.1
 
+* **Note:** The example records refer to a newer schema version ActivityType.1.0.1.
 * Status: Published
 * Governance: LOCAL
 * The table below shows all 2 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [ActivityType](../../ReferenceValues/Manifests/reference-data/LOCAL/ActivityType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [ActivityType.1.0.0.xlsx](../../ReferenceValues/Published/ActivityType.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [ActivityType](../../ReferenceValues/Manifests/reference-data/LOCAL/ActivityType.1.0.1.json).
+* Link to the reference value workbook for &rarr; [ActivityType.1.0.1.xlsx](../../ReferenceValues/Published/ActivityType.1.0.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--ActivityType:`|Code|Name|Alias|Description|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|PullTubular|PullTubular|Pull Tubular|-|Pull tubular (casing, liner, production tubing or tie back string) out of hole and lay down joints. A tubular normally includes drillstring, but drillstring is not included in this activity, nor coiled tubing.|POSC|http://w3.energistics.org/archive/Epicentre/Epicentre_v3.0/DataModel/LogicalDictionary/StandardValues/activity_class.html|2.2.2|Workbook Published/ActivityType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|RunTubular|RunTubular|Run Tubular|-|Pick up casing/liner joints, make it up to a string and run in hole. Includes casing, liner, tie back string, centre pillar and production tubing Does not include drillstring or coiled tubing.|POSC|http://w3.energistics.org/archive/Epicentre/Epicentre_v3.0/DataModel/LogicalDictionary/StandardValues/activity_class.html|2.2.2|Workbook Published/ActivityType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|PullTubular|PullTubular|Pull Tubular|-|Pull tubular (casing, liner, production tubing or tie back string) out of hole and lay down joints. A tubular normally includes drillstring, but drillstring is not included in this activity, nor coiled tubing.|POSC|http://w3.energistics.org/archive/Epicentre/Epicentre_v3.0/DataModel/LogicalDictionary/StandardValues/activity_class.html|2.2.2|Workbook ReferenceValues/Published/ActivityType.1.0.1.xlsx; commit SHA 3153e45d.|2023-06-13T10:55:49+00:00|
+|RunTubular|RunTubular|Run Tubular|-|Pick up casing/liner joints, make it up to a string and run in hole. Includes casing, liner, tie back string, centre pillar and production tubing Does not include drillstring or coiled tubing.|POSC|http://w3.energistics.org/archive/Epicentre/Epicentre_v3.0/DataModel/LogicalDictionary/StandardValues/activity_class.html|2.2.2|Workbook ReferenceValues/Published/ActivityType.1.0.1.xlsx; commit SHA 3153e45d.|2023-06-13T10:55:49+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

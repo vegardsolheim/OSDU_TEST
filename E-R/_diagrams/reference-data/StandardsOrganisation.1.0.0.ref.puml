@@ -345,6 +345,7 @@ TectonicSettingType  →  NameAlias[].DefinitionOrganisationID
 TestSubType  →  NameAlias[].DefinitionOrganisationID
 TestType  →  NameAlias[].DefinitionOrganisationID
 TrajectoryStationPropertyType  →  NameAlias[].DefinitionOrganisationID
+TubularAssemblyActivityType  →  NameAlias[].DefinitionOrganisationID
 TubularAssemblyStatusType  →  NameAlias[].DefinitionOrganisationID
 TubularAssemblyType  →  NameAlias[].DefinitionOrganisationID
 TubularComponentConnectionType  →  NameAlias[].DefinitionOrganisationID
@@ -355,6 +356,7 @@ TubularExtCompAttachMechanism  →  NameAlias[].DefinitionOrganisationID
 TubularExtCompAttachPattern  →  NameAlias[].DefinitionOrganisationID
 TubularExtCompType  →  NameAlias[].DefinitionOrganisationID
 TubularMaterialType  →  NameAlias[].DefinitionOrganisationID
+TubularSectionType  →  NameAlias[].DefinitionOrganisationID
 TubularUmbilicalServiceType  →  NameAlias[].DefinitionOrganisationID
 TubularUmbilicalType  →  NameAlias[].DefinitionOrganisationID
 UnitOfMeasure  →  NameAlias[].DefinitionOrganisationID

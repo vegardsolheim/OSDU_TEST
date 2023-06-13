@@ -345,6 +345,7 @@ TectonicSettingType  →  NameAlias[].AliasNameTypeID
 TestSubType  →  NameAlias[].AliasNameTypeID
 TestType  →  NameAlias[].AliasNameTypeID
 TrajectoryStationPropertyType  →  NameAlias[].AliasNameTypeID
+TubularAssemblyActivityType  →  NameAlias[].AliasNameTypeID
 TubularAssemblyStatusType  →  NameAlias[].AliasNameTypeID
 TubularAssemblyType  →  NameAlias[].AliasNameTypeID
 TubularComponentConnectionType  →  NameAlias[].AliasNameTypeID
@@ -355,6 +356,7 @@ TubularExtCompAttachMechanism  →  NameAlias[].AliasNameTypeID
 TubularExtCompAttachPattern  →  NameAlias[].AliasNameTypeID
 TubularExtCompType  →  NameAlias[].AliasNameTypeID
 TubularMaterialType  →  NameAlias[].AliasNameTypeID
+TubularSectionType  →  NameAlias[].AliasNameTypeID
 TubularUmbilicalServiceType  →  NameAlias[].AliasNameTypeID
 TubularUmbilicalType  →  NameAlias[].AliasNameTypeID
 UnitOfMeasure  →  NameAlias[].AliasNameTypeID

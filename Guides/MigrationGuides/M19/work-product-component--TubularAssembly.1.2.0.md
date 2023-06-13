@@ -49,6 +49,7 @@ Changes between [osdu:wks:work-product-component--TubularAssembly:1.2.0](../../.
 |data.NameAliases[].DefinitionOrganisationID &rarr; [StandardsOrganisation](../../../E-R/reference-data/StandardsOrganisation.1.0.0.md) &rarr; [Organisation](../../../E-R/master-data/Organisation.1.2.0.md)|string|Definition Organisation Id|The StandardsOrganisation (reference-data) or Organisation (master-data) that provided the name (the source).|Changes in Parent Type|
 |data.NameAliases[].EffectiveDateTime|string|Effective Date Time|The date and time when an alias name becomes effective.|Changes in Parent Type|
 |data.NameAliases[].TerminationDateTime|string|Termination Date Time|The data and time when an alias name is no longer in effect.|Changes in Parent Type|
+|data.ActivityTypeID &rarr; [ActivityType](../../../E-R/reference-data/ActivityType.1.0.1.md) &rarr; [TubularAssemblyActivityType](../../../E-R/reference-data/TubularAssemblyActivityType.1.0.0.md)|string|Activity Type Id|Used to describe if it belongs to a RunActivity or to a PullActivity|Added property|
 
 [Back to TOC](#TOC)
 
