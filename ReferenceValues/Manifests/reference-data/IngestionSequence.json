@@ -36,12 +36,6 @@
     "LastCommitDate": "2022-09-23T08:52:02+02:00"
   },
   {
-    "kind": "reference-data--ActivityType:1.0.0",
-    "Key": "ActivityType.1.0.0",
-    "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/ActivityType.1.0.0.json",
-    "LastCommitDate": "2021-03-16T11:23:02+01:00"
-  },
-  {
     "kind": "reference-data--AdditiveRole:1.0.0",
     "Key": "AdditiveRole.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/AdditiveRole.1.0.0.json",
@@ -1191,19 +1185,13 @@
     "kind": "reference-data--SchemaUpgradeSpecification:1.0.0",
     "Key": "SchemaUpgradeSpecification.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/SchemaUpgradeSpecification.1.0.0.json",
-    "LastCommitDate": "2023-06-12T12:42:35+00:00"
+    "LastCommitDate": "2023-06-13T11:41:58+00:00"
   },
   {
     "kind": "reference-data--SchemaUpgradeChain:1.0.0",
     "Key": "SchemaUpgradeChain.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/SchemaUpgradeChain.1.0.0.json",
-    "LastCommitDate": "2023-06-12T12:42:35+00:00"
-  },
-  {
-    "kind": "reference-data--SectionType:1.0.0",
-    "Key": "SectionType.1.0.0",
-    "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/SectionType.1.0.0.json",
-    "LastCommitDate": "2021-03-16T11:23:02+01:00"
+    "LastCommitDate": "2023-06-13T11:41:58+00:00"
   },
   {
     "kind": "reference-data--SecuritySchemeType:1.0.0",
@@ -1440,6 +1428,12 @@
     "LastCommitDate": "2021-07-21T18:35:57+02:00"
   },
   {
+    "kind": "reference-data--TubularAssemblyActivityType:1.0.0",
+    "Key": "TubularAssemblyActivityType.1.0.0",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/TubularAssemblyActivityType.1.0.0.json",
+    "LastCommitDate": "2023-06-13T10:55:49+00:00"
+  },
+  {
     "kind": "reference-data--TubularAssemblyStatusType:1.0.0",
     "Key": "TubularAssemblyStatusType.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/TubularAssemblyStatusType.1.0.0.json",
@@ -1470,10 +1464,16 @@
     "LastCommitDate": "2021-03-16T11:23:02+01:00"
   },
   {
-    "kind": "reference-data--TubularComponentType:1.0.0",
-    "Key": "TubularComponentType.1.0.0",
-    "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/TubularComponentType.1.0.0.json",
-    "LastCommitDate": "2021-04-12T20:33:02+02:00"
+    "kind": "reference-data--TubularSectionType:1.0.0",
+    "Key": "TubularSectionType.1.0.0",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/TubularSectionType.1.0.0.json",
+    "LastCommitDate": "2023-06-13T10:55:49+00:00"
+  },
+  {
+    "kind": "reference-data--TubularComponentType:1.1.0",
+    "Key": "TubularComponentType.1.1.0",
+    "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/TubularComponentType.1.1.0.json",
+    "LastCommitDate": "2023-06-13T10:55:49+00:00"
   },
   {
     "kind": "reference-data--TubularExtCompAttachMechanism:1.0.0",

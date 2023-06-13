@@ -3,7 +3,7 @@
   "ReferenceData": [
     {
       "id": "{{NAMESPACE}}:reference-data--ActivityType:RunTubular",
-      "kind": "osdu:wks:reference-data--ActivityType:1.0.0",
+      "kind": "osdu:wks:reference-data--ActivityType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -27,13 +27,13 @@
         "AttributionAuthority": "POSC",
         "AttributionPublication": "http://w3.energistics.org/archive/Epicentre/Epicentre_v3.0/DataModel/LogicalDictionary/StandardValues/activity_class.html",
         "AttributionRevision": "2.2.2",
-        "Source": "Workbook Published/ActivityType.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/ActivityType.1.0.1.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data--ActivityType:PullTubular",
-      "kind": "osdu:wks:reference-data--ActivityType:1.0.0",
+      "kind": "osdu:wks:reference-data--ActivityType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -57,8 +57,8 @@
         "AttributionAuthority": "POSC",
         "AttributionPublication": "http://w3.energistics.org/archive/Epicentre/Epicentre_v3.0/DataModel/LogicalDictionary/StandardValues/activity_class.html",
         "AttributionRevision": "2.2.2",
-        "Source": "Workbook Published/ActivityType.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/ActivityType.1.0.1.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
       }
     }
   ]
