@@ -11,6 +11,7 @@ Used to describe any kind of coordinate reference system. The type is identified
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
 * Reference value workbook [CoordinateReferenceSystem.1.1.0.xlsx](../../ReferenceValues/Published/CoordinateReferenceSystem.1.1.0.xlsx)
+* **Migration Guide (M19)** [`osdu:wks:reference-data--CoordinateReferenceSystem:1.1.0`](../../Guides/MigrationGuides/M19/reference-data--CoordinateReferenceSystem.1.1.0.md)
 * **Migration Guide (M12)** [`osdu:wks:reference-data--CoordinateReferenceSystem:1.0.0` &rarr; `osdu:wks:reference-data--CoordinateReferenceSystem:1.1.0`](../../Guides/MigrationGuides/M12/CoordinateReferenceSystem.1.0.0.md)
 * Link to &rarr; [Authoring Schema CoordinateReferenceSystem.1.1.0.json](../../Authoring/reference-data/CoordinateReferenceSystem.1.1.0.json)
 * Link to &rarr; [Generated Schema CoordinateReferenceSystem.1.1.0.json](../../Generated/reference-data/CoordinateReferenceSystem.1.1.0.json)
@@ -243,7 +244,7 @@ Used to describe any kind of coordinate reference system. The type is identified
 
 * Status: Published
 * Governance: LOCAL
-* The table below **is truncated** and shows only 100 of total 2539 values in the reference-values repository's manifest.
+* The table below **is truncated** and shows only 100 of total 2541 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [CoordinateReferenceSystem](../../ReferenceValues/Manifests/reference-data/LOCAL/CoordinateReferenceSystem.1.1.0.json).
 * Link to the reference value workbook for &rarr; [CoordinateReferenceSystem.1.1.0.xlsx](../../ReferenceValues/Published/CoordinateReferenceSystem.1.1.0.xlsx).
 
