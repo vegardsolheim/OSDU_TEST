@@ -24,7 +24,7 @@ skinparam class {
 }
 package "InPlaceVolumes Outgoing Relationships View" <<rectangle>>
 {
-class "<size:24>InPlaceVolumes</size>" as InPlaceVolumes <<work-product-component>>
+class "<size:36>InPlaceVolumes</size>" as InPlaceVolumes <<work-product-component>>
 class "AnyGroupTypeObject" <<any-group-type>>
 abstract "LineageAssertions[]" <<nested array>>
 "InPlaceVolumes" *-- "*" "LineageAssertions[]"
@@ -40,6 +40,7 @@ abstract "GeoContexts[]" <<nested array>>
 "GeoContexts[]" --> "1" "Basin" : "BasinID"
 class "Field" <<master-data>>
 "GeoContexts[]" --> "1" "Field" : "FieldID"
+"InPlaceVolumes" --> "1" "Field" : "ParentObjectID"
 class "GeoPoliticalEntity" <<master-data>>
 "GeoContexts[]" --> "1" "GeoPoliticalEntity" : "GeoPoliticalEntityID"
 class "Organisation" <<master-data>>
@@ -52,6 +53,10 @@ class "Play" <<master-data>>
 "GeoContexts[]" --> "1" "Play" : "PlayID"
 class "Prospect" <<master-data>>
 "GeoContexts[]" --> "1" "Prospect" : "ProspectID"
+class "Reservoir" <<master-data>>
+"InPlaceVolumes" --> "1" "Reservoir" : "ParentObjectID"
+class "ReservoirSegment" <<master-data>>
+"InPlaceVolumes" --> "1" "ReservoirSegment" : "ParentObjectID"
 
 class "Reference Data Relationships" <<reference-data>> {
 ==
@@ -93,6 +98,8 @@ class "Reference Data Relationships" <<reference-data>> {
 ==
 "data.TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona" → WorkflowPersonaType
 "data.TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage" → WorkflowUsageType
+==
+"data.TechnicalRecoverablesTypeIDs[]" → ReservoirUnitTechnicalRecoverablesType
 }
 "InPlaceVolumes" .up.> "Reference Data Relationships"
 abstract "AbstractWPCGroupType" <<Abstraction>>

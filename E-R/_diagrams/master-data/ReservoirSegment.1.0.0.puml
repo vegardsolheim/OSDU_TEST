@@ -66,6 +66,8 @@ class "Reference Data Relationships" <<reference-data>> {
 "data.NameAliases[].AliasNameTypeID" → AliasNameType
 "data.NameAliases[].DefinitionOrganisationID" → StandardsOrganisation
 ==
+"data.ReservoirSegmentTypeID" → ReservoirSegmentType
+==
 "data.SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID" → CoordinateReferenceSystem
 "data.SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID" → CoordinateReferenceSystem
 "data.SpatialLocation.AsIngestedCoordinates.VerticalUnitID" → UnitOfMeasure

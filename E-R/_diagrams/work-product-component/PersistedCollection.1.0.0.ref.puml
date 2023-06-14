@@ -48,6 +48,9 @@ WellboreCollectionIDs[]
 class "PersistedCollection" <<work-product-component>> {
 ParentCollectionID
 }
+class "ReservoirModelScenario" <<work-product-component>> {
+ReservoirSegmentCollectionID
+}
 class "UnsealedSurfaceFramework" <<work-product-component>> {
 MarkerSetCollectionID
 }

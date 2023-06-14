@@ -35,6 +35,8 @@ Changes between [osdu:wks:master-data--ReservoirSegment:0.0.0](../../../E-R/mast
 |data.GenericReservoirUnit.ParentReservoirEntityID &rarr; [Reservoir](../../../E-R/master-data/Reservoir.1.0.0.md) &rarr; [ReservoirSegment](../../../E-R/master-data/ReservoirSegment.1.0.0.md)|string|Parent Reservoir Entity Identifier|Identifier linking to the parent reservoir entity (It could be either a segment or a reservoir)|Added property|
 |data.OriginalHydrocarbonPoreVolume|number|Original Hydrocarbon Pore Volume|This is the best estimate of the original hydrocarbon total pore volume of the reservoir segment at initial conditions.|Added property|
 |data.FaultSystemID &rarr; [FaultInterpretation](../../../E-R/work-product-component/FaultInterpretation.1.1.0.md)|string|Fault System Identifier|This is the identifying surrogate key of the Fault Block table, meaning that this is the fault block that the reservoir segment is part of|Added property|
+|data.ReservoirSegmentTypeID &rarr; [ReservoirSegmentType](../../../E-R/reference-data/ReservoirSegmentType.1.0.0.md)|string|Reservoir Segment Type Identifier|Identifier of the reference-data object describing the type of the reservoir segement (note: not a validated field). This brief description is intended to afford the consumer of this data the intent/purpose/use for which this reservoir segment exists.|Added property|
+|data.Remark|string|Remark|Any relevant remark or comment to characterize this Reservoir Segment|Added property|
 |data.SegmentTopDepthTVDSS|number|Segment TopDepth TVD Subsea|For a reservoir zone, this is the average true vertical depth subsea to the top of the zone.|Added property|
 
 [Back to TOC](#TOC)

@@ -53,6 +53,18 @@
           "title": "Reservoir Identifier",
           "description": "Identifier of the head \"Reservoir\" object this model is referring to",
           "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Reservoir:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "ReservoirSegmentCollectionID": {
+          "type": "string",
+          "title": "Reservoir Segment Collection Identifier",
+          "description": "Identifier of the set of reservoir segments this model is encapsulating.",
+          "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-PersistedCollection:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "EarthModelID": {
+          "type": "string",
+          "title": "Earth Model Identifier",
+          "description": "Identifier of the head Earth Model Entity this scenario is described by.",
+          "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-EarthModelInterpretation:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         }
       },
       "required": [

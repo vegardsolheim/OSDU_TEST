@@ -222,6 +222,7 @@ A persisted collection of objects ingested in the data platform. The collection 
 | Referred to by | [PersistedCollection.1.1.0](PersistedCollection.1.1.0.md) | ParentCollectionID | one |  |
 | Referred to by | [ProcessedInSAR.1.0.0](ProcessedInSAR.1.0.0.md) | RawInSARID | one | Untyped relationship |
 | Referred to by | [ProcessedInSAR.1.1.0](ProcessedInSAR.1.1.0.md) | RawInSARID | one | Untyped relationship |
+| Referred to by | [ReservoirModelScenario.1.0.0](ReservoirModelScenario.1.0.0.md) | ReservoirSegmentCollectionID | one |  |
 | Referred to by | [Risk.1.0.0](../master-data/Risk.1.0.0.md) | RelatedRiskSetID | one |  |
 | Referred to by | [SubRepresentation.1.0.0](SubRepresentation.1.0.0.md) | SupportingRepresentationIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [SubRepresentation.1.1.0](SubRepresentation.1.1.0.md) | SupportingRepresentationIDs[] | many (as array) | Untyped relationship |

@@ -121,6 +121,23 @@
                 }
               ]
             },
+            "ReservoirSegmentTypeID": {
+              "type": "string",
+              "title": "Reservoir Segment Type Identifier",
+              "description": "Identifier of the reference-data object describing the type of the reservoir segment (note: not a validated field). This brief description is intended to afford the consumer of this data the intent/purpose/use for which this reservoir segment exists.",
+              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-ReservoirSegmentType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+              "x-osdu-relationship": [
+                {
+                  "GroupType": "reference-data",
+                  "EntityType": "ReservoirSegmentType"
+                }
+              ]
+            },
+            "Remark": {
+              "type": "string",
+              "title": "Remark",
+              "description": "Any relevant remark or comment to characterize this Reservoir Segment"
+            },
             "SegmentTopDepthTVDSS": {
               "type": "number",
               "title": "Segment TopDepth TVD Subsea",

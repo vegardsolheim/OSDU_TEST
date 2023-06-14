@@ -132,6 +132,41 @@
               "description": "Year that the volume estimates were effective for.",
               "format": "date",
               "x-osdu-frame-of-reference": "DateTime"
+            },
+            "TechnicalRecoverablesTypeIDs": {
+              "type": "array",
+              "title": "TechnicalRecoverablesTypeIDs",
+              "description": "This is the identifying surrogate key of the FIELD TECHNICAL RECOVERABLES table.",
+              "items": {
+                "type": "string",
+                "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-ReservoirUnitTechnicalRecoverablesType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                "x-osdu-relationship": [
+                  {
+                    "GroupType": "reference-data",
+                    "EntityType": "ReservoirUnitTechnicalRecoverablesType"
+                  }
+                ]
+              }
+            },
+            "ParentObjectID": {
+              "type": "string",
+              "title": "ParentObjectID",
+              "description": "Identifier of the parent object those estimations are computed for (Field, Reservoir, Reservoir Segment)",
+              "pattern": "^[\\w\\-\\.]+:(master-data\\-\\-Field|master-data\\-\\-Reservoir|master-data\\-\\-ReservoirSegment):[\\w\\-\\.\\:\\%]+:[0-9]*$",
+              "x-osdu-relationship": [
+                {
+                  "GroupType": "master-data",
+                  "EntityType": "Field"
+                },
+                {
+                  "GroupType": "master-data",
+                  "EntityType": "Reservoir"
+                },
+                {
+                  "GroupType": "master-data",
+                  "EntityType": "ReservoirSegment"
+                }
+              ]
             }
           },
           "required": [

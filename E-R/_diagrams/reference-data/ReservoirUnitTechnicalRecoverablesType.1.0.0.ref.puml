@@ -27,6 +27,13 @@ package "ReservoirUnitTechnicalRecoverablesType Referenced-by View" <<rectangle>
 class "<size:16>ReservoirUnitTechnicalRecoverablesType</size>" as ReservoirUnitTechnicalRecoverablesType <<reference-data>>
 left to right direction
 class "ReservoirUnitTechnicalRecoverablesType" <<reference-data>>
+package "work-product-component Entities" as WorkProductComponent <<frame>>
+{
+class "InPlaceVolumes" <<work-product-component>> {
+TechnicalRecoverablesTypeIDs[]
+}
+}
+"WorkProductComponent" -->  "ReservoirUnitTechnicalRecoverablesType"
 abstract "AbstractReferenceType" <<Abstraction>>
 "ReservoirUnitTechnicalRecoverablesType" -right-|>  "AbstractReferenceType"
 }

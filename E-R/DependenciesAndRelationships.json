@@ -7790,6 +7790,13 @@
         "targetEntity": "FaultInterpretation",
         "targetGroup": "work-product-component",
         "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ReservoirSegmentTypeID",
+        "targetEntity": "ReservoirSegmentType",
+        "targetGroup": "reference-data",
+        "type": "relation"
       }
     ],
     "superseded_by_latest": "master-data--ReservoirSegment.1.0.0"
@@ -23319,6 +23326,34 @@
         "targetEntity": "WellProductType",
         "targetGroup": "reference-data",
         "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "TechnicalRecoverablesTypeIDs[]",
+        "targetEntity": "ReservoirUnitTechnicalRecoverablesType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ParentObjectID",
+        "targetEntity": "Field",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ParentObjectID",
+        "targetEntity": "Reservoir",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ParentObjectID",
+        "targetEntity": "ReservoirSegment",
+        "targetGroup": "master-data",
+        "type": "relation"
       }
     ]
   },
@@ -24745,6 +24780,20 @@
         "name": "ReservoirID",
         "targetEntity": "Reservoir",
         "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ReservoirSegmentCollectionID",
+        "targetEntity": "PersistedCollection",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "EarthModelID",
+        "targetEntity": "EarthModelInterpretation",
+        "targetGroup": "work-product-component",
         "type": "relation"
       }
     ]

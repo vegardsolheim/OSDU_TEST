@@ -303,6 +303,8 @@
     "ModelVersionNumber": 12345.6,
     "ModelReasonDescription": "Example Model Reason Description",
     "ReservoirID": "namespace:master-data--Reservoir:SomeUniqueReservoirID:",
+    "ReservoirSegmentCollectionID": "namespace:work-product-component--PersistedCollection:PersistedCollection-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
+    "EarthModelID": "namespace:work-product-component--EarthModelInterpretation:EarthModelInterpretation-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
     "ExtensionProperties": {}
   }
 }

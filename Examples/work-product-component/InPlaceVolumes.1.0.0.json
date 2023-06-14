@@ -303,6 +303,10 @@
     "EstimationDate": "2020-02-13",
     "HydrocarbonTypeID": "namespace:reference-data--WellProductType:Gas:",
     "EffectiveEstimationYear": "2020-02-13",
+    "TechnicalRecoverablesTypeIDs": [
+      "namespace:reference-data--ReservoirUnitTechnicalRecoverablesType:Bitumen:"
+    ],
+    "ParentObjectID": "namespace:master-data--ReservoirSegment:SomeUniqueReservoirSegmentID:",
     "ExtensionProperties": {}
   }
 }

@@ -54,6 +54,10 @@ class "Prospect" <<master-data>>
 "GeoContexts[]" --> "1" "Prospect" : "ProspectID"
 class "Reservoir" <<master-data>>
 "ReservoirModelScenario" --> "1" "Reservoir" : "ReservoirID"
+class "EarthModelInterpretation" <<work-product-component>>
+"ReservoirModelScenario" --> "1" "EarthModelInterpretation" : "EarthModelID"
+class "PersistedCollection" <<work-product-component>>
+"ReservoirModelScenario" --> "1" "PersistedCollection" : "ReservoirSegmentCollectionID"
 
 class "Reference Data Relationships" <<reference-data>> {
 ==

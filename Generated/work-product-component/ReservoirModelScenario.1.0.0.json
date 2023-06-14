@@ -128,6 +128,30 @@
                   "EntityType": "Reservoir"
                 }
               ]
+            },
+            "ReservoirSegmentCollectionID": {
+              "type": "string",
+              "title": "Reservoir Segment Collection Identifier",
+              "description": "Identifier of the set of reservoir segments this model is encapsulating.",
+              "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-PersistedCollection:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+              "x-osdu-relationship": [
+                {
+                  "GroupType": "work-product-component",
+                  "EntityType": "PersistedCollection"
+                }
+              ]
+            },
+            "EarthModelID": {
+              "type": "string",
+              "title": "Earth Model Identifier",
+              "description": "Identifier of the head Earth Model Entity this scenario is described by.",
+              "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-EarthModelInterpretation:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+              "x-osdu-relationship": [
+                {
+                  "GroupType": "work-product-component",
+                  "EntityType": "EarthModelInterpretation"
+                }
+              ]
             }
           },
           "required": [

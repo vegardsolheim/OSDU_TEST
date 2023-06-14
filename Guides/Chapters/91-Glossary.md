@@ -1769,7 +1769,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
     &rarr; _OSDU types/schemas:_ [reference-data--ReservoirSegmentType](../../E-R/reference-data/ReservoirSegmentType.1.0.0.md)
 <a name="Reservoir-Status-Type"></a>
 * **Reservoir Status Type**<br>
-  (OSDU entity type **ReservoirStatusType** in group-type reference-data) Description: _List of reservoir status values, describing past and current state of the reservoir entity (Active / Abandonned / First Production (ProductionStarted ?) / Discovery/ FirstInjection/use)_<br>
+  (OSDU entity type **ReservoirStatusType** in group-type reference-data) Description: _List of reservoir status values, describing past and current state of the reservoir entity (Active / Abandoned / First Production / Discovery / First Injection)._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--ReservoirStatusType](../../E-R/reference-data/ReservoirStatusType.1.0.0.md)
 <a name="Reservoir-Type"></a>
 * **Reservoir Type**<br>
@@ -1777,7 +1777,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
     &rarr; _OSDU types/schemas:_ [reference-data--ReservoirType](../../E-R/reference-data/ReservoirType.1.0.0.md)
 <a name="Reservoir-Unit-Technical-Recoverables-Type"></a>
 * **Reservoir Unit Technical Recoverables Type**<br>
-  (OSDU entity type **ReservoirUnitTechnicalRecoverablesType** in group-type reference-data) Description: _The type of recoverables the Reservoir Unit entity is expected to contains_<br>
+  (OSDU entity type **ReservoirUnitTechnicalRecoverablesType** in group-type reference-data) Description: _The type of recoverables the Reservoir Unit entity is expected to contain._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--ReservoirUnitTechnicalRecoverablesType](../../E-R/reference-data/ReservoirUnitTechnicalRecoverablesType.1.0.0.md)
 <a name="Resource-Curation-Status"></a>
 * **Resource Curation Status**<br>
