@@ -31,23 +31,23 @@
             "Weight": "0.4"
           },
           {
-            "DataRuleID": "{{NAMESPACE}}:reference-data--DataQualityRule:VendorNamespace.ValidityHI:",
+            "DataRuleID": "{{NAMESPACE}}:reference-data--DataQualityRule:VendorNamespace.ConformanceHI:",
             "DataRulePurposeTypeID": "{{NAMESPACE}}:reference-data--DataRulePurposeType:Warning:",
             "Weight": "0.2"
           },
           {
-            "DataRuleID": "{{NAMESPACE}}:reference-data--DataQualityRule:VendorNamespace.ValidityOI:",
+            "DataRuleID": "{{NAMESPACE}}:reference-data--DataQualityRule:VendorNamespace.ConformanceOI:",
             "DataRulePurposeTypeID": "{{NAMESPACE}}:reference-data--DataRulePurposeType:Warning:",
             "Weight": "0.2"
           },
           {
-            "DataRuleID": "{{NAMESPACE}}:reference-data--DataQualityRule:VendorNamespace.ValidityPI:",
+            "DataRuleID": "{{NAMESPACE}}:reference-data--DataQualityRule:VendorNamespace.ConformancePI:",
             "DataRulePurposeTypeID": "{{NAMESPACE}}:reference-data--DataRulePurposeType:Warning:",
             "Weight": "0.2"
           }
         ],
-        "Source": "Workbook ReferenceValues/Authoring/DataQualityRuleSet.1.0.0.xlsx; commit SHA d1c922d6.",
-        "CommitDate": "2023-06-14T14:40:48+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DataQualityRuleSet.1.0.0.xlsx; commit SHA e16e6583.",
+        "CommitDate": "2023-06-14T16:28:24+00:00"
       }
     }
   ]

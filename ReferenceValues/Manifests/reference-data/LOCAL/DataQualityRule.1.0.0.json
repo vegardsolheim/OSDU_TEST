@@ -35,7 +35,7 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--DataQualityRule:VendorNamespace.ValidityHI",
+      "id": "{{NAMESPACE}}:reference-data--DataQualityRule:VendorNamespace.ConformanceHI",
       "kind": "osdu:wks:reference-data--DataQualityRule:1.0.0",
       "acl": {
         "owners": [
@@ -54,20 +54,20 @@
         ]
       },
       "data": {
-        "Name": "Validity rule for HydrogenIndex",
+        "Name": "Conformance rule for HydrogenIndex",
         "Description": "HydrogenIndex should not be negative",
-        "Code": "VendorNamespace.ValidityHI",
+        "Code": "VendorNamespace.ConformanceHI",
         "DataRuleCreatedBy": "RG",
         "DataRuleDimensionTypeID": "{{NAMESPACE}}:reference-data--DataRuleDimensionType:Conformance:",
         "DataRuleRevision": "3.0",
         "DataRuleStatement": "HydrogenIndex should not be negative",
         "DataRuleStatus": "Active",
-        "Source": "Workbook ReferenceValues/Authoring/DataQualityRule.1.0.0.xlsx; commit SHA 795e20da.",
-        "CommitDate": "2023-06-14T16:02:50+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DataQualityRule.1.0.0.xlsx; commit SHA e16e6583.",
+        "CommitDate": "2023-06-14T16:28:24+00:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--DataQualityRule:VendorNamespace.ValidityOI",
+      "id": "{{NAMESPACE}}:reference-data--DataQualityRule:VendorNamespace.ConformanceOI",
       "kind": "osdu:wks:reference-data--DataQualityRule:1.0.0",
       "acl": {
         "owners": [
@@ -86,20 +86,20 @@
         ]
       },
       "data": {
-        "Name": "Validity rule for OxygenIndex",
+        "Name": "Conformance rule for OxygenIndex",
         "Description": "OxygenIndex should not be outside allowed range",
-        "Code": "VendorNamespace.ValidityOI",
+        "Code": "VendorNamespace.ConformanceOI",
         "DataRuleCreatedBy": "RG",
         "DataRuleDimensionTypeID": "{{NAMESPACE}}:reference-data--DataRuleDimensionType:Conformance:",
         "DataRuleRevision": "1.1",
         "DataRuleStatement": "OxygenIndex should not be outside allowed range",
         "DataRuleStatus": "Active",
-        "Source": "Workbook ReferenceValues/Authoring/DataQualityRule.1.0.0.xlsx; commit SHA 795e20da.",
-        "CommitDate": "2023-06-14T16:02:50+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DataQualityRule.1.0.0.xlsx; commit SHA e16e6583.",
+        "CommitDate": "2023-06-14T16:28:24+00:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--DataQualityRule:VendorNamespace.ValidityPI",
+      "id": "{{NAMESPACE}}:reference-data--DataQualityRule:VendorNamespace.ConformancePI",
       "kind": "osdu:wks:reference-data--DataQualityRule:1.0.0",
       "acl": {
         "owners": [
@@ -118,16 +118,16 @@
         ]
       },
       "data": {
-        "Name": "Validity rule for ProductionIndex",
+        "Name": "Conformance rule for ProductionIndex",
         "Description": "ProductionIndex should not be outside allowed range",
-        "Code": "VendorNamespace.ValidityPI",
+        "Code": "VendorNamespace.ConformancePI",
         "DataRuleCreatedBy": "RG",
         "DataRuleDimensionTypeID": "{{NAMESPACE}}:reference-data--DataRuleDimensionType:Conformance:",
         "DataRuleRevision": "1.0",
         "DataRuleStatement": "ProductionIndex should not be outside allowed range",
         "DataRuleStatus": "Active",
-        "Source": "Workbook ReferenceValues/Authoring/DataQualityRule.1.0.0.xlsx; commit SHA 795e20da.",
-        "CommitDate": "2023-06-14T16:02:50+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DataQualityRule.1.0.0.xlsx; commit SHA e16e6583.",
+        "CommitDate": "2023-06-14T16:28:24+00:00"
       }
     }
   ]

@@ -5,7 +5,7 @@ Please use the arrow keys on your keyboard or the scrollbar below the table to s
 
 There are some interdependencies between different reference value types, which require a specific manifest processing/loading sequence. This sequence is published in &rarr; [IngestionSequence](reference-data/IngestionSequence.json).
 
-**Youngest commit date for all manifests: 2023-06-14T16:02:50+00:00 UTC**
+**Youngest commit date for all manifests: 2023-06-14T16:28:24+00:00 UTC**
 
 |Reference Value Type (Schema Version)|Governance Model|Source Folder|Value Count|Commit SHA|Status|Workbook|Manifest<br>[Sequence No.]|Last Commit Date (UTC)|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -55,8 +55,8 @@ There are some interdependencies between different reference value types, which 
 |~~CurveIndexDimensionType:1.0.0~~|~~LOCAL (DEPRECATED)~~|~~Published~~|3|`ad1bf0bf`|Committed|&rarr; [CurveIndexDimensionType.1.0.0.xlsx](../Published/CurveIndexDimensionType.1.0.0.xlsx)|&rarr; [CurveIndexDimensionType.1.0.0.json](reference-data/LOCAL/CurveIndexDimensionType.1.0.0.json)|<tt>2021&#8209;03&#8209;16T10:23:02</tt>|
 |CurveSampleType:1.0.0|FIXED|Published|6|`ad1bf0bf`|Committed|&rarr; [CurveSampleType.1.0.0.xlsx](../Published/CurveSampleType.1.0.0.xlsx)|&rarr; [CurveSampleType.1.0.0.json](reference-data/FIXED/CurveSampleType.1.0.0.json) [48]|<tt>2022&#8209;03&#8209;04T12:15:00</tt>|
 |DataGovernanceRoleType:1.0.0|FIXED|Published|9|`b3106a87`|Committed|&rarr; [DataGovernanceRoleType.1.0.0.xlsx](../Published/DataGovernanceRoleType.1.0.0.xlsx)|&rarr; [DataGovernanceRoleType.1.0.0.json](reference-data/FIXED/DataGovernanceRoleType.1.0.0.json) [49]|<tt>2023&#8209;03&#8209;15T18:10:36</tt>|
-|DataQualityRule:1.0.0|LOCAL|Authoring|4|`795e20da`|Committed|&rarr; [DataQualityRule.1.0.0.xlsx](../Authoring/DataQualityRule.1.0.0.xlsx)|&rarr; [DataQualityRule.1.0.0.json](reference-data/LOCAL/DataQualityRule.1.0.0.json) [51]|<tt>2023&#8209;06&#8209;14T16:02:50</tt>|
-|DataQualityRuleSet:1.0.0|LOCAL|Authoring|1|`d1c922d6`|Committed|&rarr; [DataQualityRuleSet.1.0.0.xlsx](../Authoring/DataQualityRuleSet.1.0.0.xlsx)|&rarr; [DataQualityRuleSet.1.0.0.json](reference-data/LOCAL/DataQualityRuleSet.1.0.0.json) [53]|<tt>2023&#8209;06&#8209;14T14:40:48</tt>|
+|DataQualityRule:1.0.0|LOCAL|Authoring|4|`e16e6583`|Committed|&rarr; [DataQualityRule.1.0.0.xlsx](../Authoring/DataQualityRule.1.0.0.xlsx)|&rarr; [DataQualityRule.1.0.0.json](reference-data/LOCAL/DataQualityRule.1.0.0.json) [51]|<tt>2023&#8209;06&#8209;14T16:28:24</tt>|
+|DataQualityRuleSet:1.0.0|LOCAL|Authoring|1|`e16e6583`|Committed|&rarr; [DataQualityRuleSet.1.0.0.xlsx](../Authoring/DataQualityRuleSet.1.0.0.xlsx)|&rarr; [DataQualityRuleSet.1.0.0.json](reference-data/LOCAL/DataQualityRuleSet.1.0.0.json) [53]|<tt>2023&#8209;06&#8209;14T16:28:24</tt>|
 |DataRuleDimensionType:1.0.0|OPEN|Published|9|`788bdcfd`|Committed|&rarr; [DataRuleDimensionType.1.0.0.xlsx](../Published/DataRuleDimensionType.1.0.0.xlsx)<br>&nbsp;&nbsp;&nbsp;&nbsp;&rarr; [PPDM Association URL<br>_(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Quality_Data_Rule_Set)|&rarr; [DataRuleDimensionType.1.0.0.json](reference-data/OPEN/DataRuleDimensionType.1.0.0.json) [50]|<tt>2023&#8209;02&#8209;09T15:51:32</tt>|
 |DataRulePurposeType:1.0.0|FIXED|Published|3|`ad1bf0bf`|Committed|&rarr; [DataRulePurposeType.1.0.0.xlsx](../Published/DataRulePurposeType.1.0.0.xlsx)|&rarr; [DataRulePurposeType.1.0.0.json](reference-data/FIXED/DataRulePurposeType.1.0.0.json) [52]|<tt>2021&#8209;03&#8209;16T10:23:02</tt>|
 |DepositionGeometryType:1.0.0|OPEN|Published|4|`ad1bf0bf`|Committed|&rarr; [DepositionGeometryType.1.0.0.xlsx](../Published/DepositionGeometryType.1.0.0.xlsx)|&rarr; [DepositionGeometryType.1.0.0.json](reference-data/OPEN/DepositionGeometryType.1.0.0.json) [54]|<tt>2022&#8209;01&#8209;06T08:31:36</tt>|
