@@ -146,6 +146,8 @@ CorePreservationType  →  NameAlias[].AliasNameTypeID
 Currency  →  NameAlias[].AliasNameTypeID
 CurveSampleType  →  NameAlias[].AliasNameTypeID
 DataGovernanceRoleType  →  NameAlias[].AliasNameTypeID
+DataQualityRule  →  NameAlias[].AliasNameTypeID
+DataQualityRuleSet  →  NameAlias[].AliasNameTypeID
 DataRuleDimensionType  →  NameAlias[].AliasNameTypeID
 DataRulePurposeType  →  NameAlias[].AliasNameTypeID
 DepositionGeometryType  →  NameAlias[].AliasNameTypeID
