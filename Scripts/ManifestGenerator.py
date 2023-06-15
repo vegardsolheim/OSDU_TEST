@@ -1332,7 +1332,8 @@ class ReferenceCatalogs(object):
     @staticmethod
     def look_up(catalog: str, value: str) -> str:
         result = value
-        if catalog not in ReferenceCatalogs.IGNORE_PS and catalog.endswith('ID') and '|' not in value:
+        if isinstance(value, str) and \
+                catalog not in ReferenceCatalogs.IGNORE_PS and catalog.endswith('ID') and '|' not in value:
             ct = catalog.split('.')[-1][:-2]
             if ct in ReferenceCatalogs.FILES:
                 if ct not in ReferenceCatalogs.OTHER_CATALOGS:

@@ -4321,6 +4321,80 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:type--Type:DataQualityRule",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "DataQualityRule",
+        "Description": "A reference value describing a data quality rule.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/DataQualityRule.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--DataQualityRule:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "LOCAL"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:DataQualityRuleSet",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "DataQualityRuleSet",
+        "Description": "A set of data quality rules to assess a specific aspect in the trustworthiness of data. It can",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/DataQualityRuleSet.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--DataQualityRuleSet:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "SomeAuthority"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "LOCAL"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:type--Type:DataRuleDimensionType",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {
@@ -9046,10 +9120,10 @@
       },
       "data": {
         "Name": "QualityDataRule",
-        "Description": "Generic reference object quality rule",
+        "Description": "DEPRECATED: superseded by DataQualityRule. Generic reference object quality rule",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/QualityDataRule.1.1.0.json",
-        "SchemaKind": "osdu:wks:reference-data--QualityDataRule:1.1.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/QualityDataRule.1.1.1.json",
+        "SchemaKind": "osdu:wks:reference-data--QualityDataRule:1.1.1",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
@@ -9083,10 +9157,10 @@
       },
       "data": {
         "Name": "QualityDataRuleSet",
-        "Description": "A set of data quality rules to assess a specific aspect in the trustworthiness of data.",
+        "Description": "DEPRECATED: superseded by DataQualityRuleSet. A set of data quality rules to assess a specific aspect in the trustworthiness of data.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/QualityDataRuleSet.2.0.0.json",
-        "SchemaKind": "osdu:wks:reference-data--QualityDataRuleSet:2.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/QualityDataRuleSet.2.0.1.json",
+        "SchemaKind": "osdu:wks:reference-data--QualityDataRuleSet:2.0.1",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [

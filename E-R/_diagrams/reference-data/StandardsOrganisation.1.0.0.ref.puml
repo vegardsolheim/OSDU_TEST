@@ -146,6 +146,8 @@ CorePreservationType  →  NameAlias[].DefinitionOrganisationID
 Currency  →  NameAlias[].DefinitionOrganisationID
 CurveSampleType  →  NameAlias[].DefinitionOrganisationID
 DataGovernanceRoleType  →  NameAlias[].DefinitionOrganisationID
+DataQualityRule  →  NameAlias[].DefinitionOrganisationID
+DataQualityRuleSet  →  NameAlias[].DefinitionOrganisationID
 DataRuleDimensionType  →  NameAlias[].DefinitionOrganisationID
 DataRulePurposeType  →  NameAlias[].DefinitionOrganisationID
 DepositionGeometryType  →  NameAlias[].DefinitionOrganisationID
