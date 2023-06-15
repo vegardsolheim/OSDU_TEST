@@ -593,6 +593,42 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:reference-data--ReferenceValueUpgradeLookUp:DataQualityRule",
+      "kind": "osdu:wks:reference-data--ReferenceValueUpgradeLookUp:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Code": "DataQualityRule",
+        "Description": "Reference value upgrade look-up table and usage references for DataQualityRule.",
+        "IsComplexUpgrade": false,
+        "Name": "DataQualityRule",
+        "UsingKinds": {
+          "osdu:wks:reference-data--DataQualityRuleSet:1.0.0": [
+            {
+              "Path": "data.DataRules[].DataRuleID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+            }
+          ]
+        },
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA e15cca2f.",
+        "CommitDate": "2023-06-15T08:20:50+00:00"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:reference-data--ReferenceValueUpgradeLookUp:DrillingReasonType",
       "kind": "osdu:wks:reference-data--ReferenceValueUpgradeLookUp:1.0.0",
       "acl": {
@@ -2981,6 +3017,176 @@
         },
         "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA c22ce201.",
         "CommitDate": "2023-06-12T12:42:35+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ReferenceValueUpgradeLookUp:QualityDataRule",
+      "kind": "osdu:wks:reference-data--ReferenceValueUpgradeLookUp:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Code": "QualityDataRule",
+        "Description": "Reference value upgrade look-up table and usage references for QualityDataRule.",
+        "IsComplexUpgrade": true,
+        "LookUp": {
+          "{{NAMESPACE}}:reference-data--QualityDataRule:A%20seismic%20bin%20grid%20angle%20of%20rotation%20is%20less%20than%20360%20degrees.:": {
+            "MigrateToKind": "osdu:wks:reference-data--DataQualityRule:",
+            "SupersededBy": "{{NAMESPACE}}:reference-data--DataQualityRule:PPDM.BinGridRotationRange:"
+          },
+          "{{NAMESPACE}}:reference-data--QualityDataRule:For%20a%20group%20of%20seismic%20points%2C%20the%20datum%20to%20which%20the%20elevations%20or%20depths%20have%20been%20referenced%20should%20be%20recorded.:": {
+            "MigrateToKind": "osdu:wks:reference-data--DataQualityRule:",
+            "SupersededBy": "{{NAMESPACE}}:reference-data--DataQualityRule:PPDM.SeismicReferenceElevationDefined:"
+          },
+          "{{NAMESPACE}}:reference-data--QualityDataRule:Ground%20elevation%20should%20be%20less%20than%202000%20m.%20Remark:%20Make%20it%20a%20bigger%20number%2C%20to%20be%20on%20the%20safe%20side:": {
+            "MigrateToKind": "osdu:wks:reference-data--QualityDataRule:",
+            "SupersededBy": "{{NAMESPACE}}:reference-data--QualityDataRule:reference-data--DataQualityRule:PPDM.WellGroundLevelIsReasonable:"
+          },
+          "{{NAMESPACE}}:reference-data--QualityDataRule:If%20a%20well%20has%20a%20status%20of%20completed%2C%20the%20completion%20date%20must%20not%20be%20null:": {
+            "MigrateToKind": "osdu:wks:reference-data--DataQualityRule:",
+            "SupersededBy": "{{NAMESPACE}}:reference-data--DataQualityRule:PPDM.WellCompleted-CompletionDateDefined:"
+          },
+          "{{NAMESPACE}}:reference-data--QualityDataRule:If%20the%20well%20status%20indicates%20production%2C%20the%20on-production%20date%20must%20not%20be%20null:": {
+            "MigrateToKind": "osdu:wks:reference-data--DataQualityRule:",
+            "SupersededBy": "{{NAMESPACE}}:reference-data--DataQualityRule:PPDM.WellProducing-ProductionDateDefined:"
+          },
+          "{{NAMESPACE}}:reference-data--QualityDataRule:In%20defining%20a%20seismic%20bin%20grid%20each%20corner%20must%20have%20a%20latitude%20and%20a%20longitude:": {
+            "MigrateToKind": "osdu:wks:reference-data--DataQualityRule:",
+            "SupersededBy": "{{NAMESPACE}}:reference-data--DataQualityRule:PPDM.SeismicBinGridCornerPointsDefined:"
+          },
+          "{{NAMESPACE}}:reference-data--QualityDataRule:PPDM:": {
+            "MigrateToKind": "osdu:wks:reference-data--DataQualityRule:",
+            "SupersededBy": "{{NAMESPACE}}:reference-data--DataQualityRule::"
+          },
+          "{{NAMESPACE}}:reference-data--QualityDataRule:Seismic%20acquisition%20start%20date%20is%20less%20than%20completed%20date:": {
+            "MigrateToKind": "osdu:wks:reference-data--DataQualityRule:",
+            "SupersededBy": "{{NAMESPACE}}:reference-data--DataQualityRule:PPDM.SeismicAcquisitionDatesConsistent:"
+          },
+          "{{NAMESPACE}}:reference-data--QualityDataRule:Spud%20date%20must%20be%20less%20than%20current%20date:": {
+            "MigrateToKind": "osdu:wks:reference-data--DataQualityRule:",
+            "SupersededBy": "{{NAMESPACE}}:reference-data--DataQualityRule:PPDM.WellSpudDateIsReasonable:"
+          },
+          "{{NAMESPACE}}:reference-data--QualityDataRule:Spud%20date%20must%20be%20less%20than%20rig%20release%20date.:": {
+            "MigrateToKind": "osdu:wks:reference-data--DataQualityRule:",
+            "SupersededBy": "{{NAMESPACE}}:reference-data--DataQualityRule:PPDM.WellRigReleaseDateYoungerThanSpudDate:"
+          },
+          "{{NAMESPACE}}:reference-data--QualityDataRule:The%20basin%20name%20or%20code%20for%20a%20well%20should%20not%20be%20null.:": {
+            "MigrateToKind": "osdu:wks:reference-data--DataQualityRule:",
+            "SupersededBy": "{{NAMESPACE}}:reference-data--DataQualityRule:PPDM.WellBasinDefined:"
+          },
+          "{{NAMESPACE}}:reference-data--QualityDataRule:The%20drilling%20floor%20elevation%20for%20an%20offshore%20well%20should%20be%20between%201%20and%2040%20m.:": {
+            "MigrateToKind": "osdu:wks:reference-data--DataQualityRule:",
+            "SupersededBy": "{{NAMESPACE}}:reference-data--DataQualityRule:PPDM.WellOffshoreRelativeDrillFloorElevationIsReasonable:"
+          },
+          "{{NAMESPACE}}:reference-data--QualityDataRule:The%20end%20time%20of%20a%20seismic%20activity%20must%20have%20the%20time%20zone.:": {
+            "MigrateToKind": "osdu:wks:reference-data--DataQualityRule:",
+            "SupersededBy": "{{NAMESPACE}}:reference-data--DataQualityRule:PPDM.SeismicActivityEndTimeTimeZoneDefined:"
+          },
+          "{{NAMESPACE}}:reference-data--QualityDataRule:The%20geopolitical%20context%20for%20a%20facility%20must%20not%20be%20null.:": {
+            "MigrateToKind": "osdu:wks:reference-data--DataQualityRule:",
+            "SupersededBy": "{{NAMESPACE}}:reference-data--DataQualityRule:PPDM.FacilityGeoPoliticalContextDefined:"
+          },
+          "{{NAMESPACE}}:reference-data--QualityDataRule:The%20ground%20elevation%20must%20be%20less%20than%20the%20kelly%20bushing%20elevation%20%28KB%29.:": {
+            "MigrateToKind": "osdu:wks:reference-data--DataQualityRule:",
+            "SupersededBy": "{{NAMESPACE}}:reference-data--DataQualityRule:PPDM.WellGroundLevelLessThanKellyBushing:"
+          },
+          "{{NAMESPACE}}:reference-data--QualityDataRule:The%20inline%20minimum%20number%20for%20a%20seismic%20bin%20grid%20is%20less%20than%20the%20inline%20maximum%20number:": {
+            "MigrateToKind": "osdu:wks:reference-data--DataQualityRule:",
+            "SupersededBy": "{{NAMESPACE}}:reference-data--DataQualityRule:PPDM.SeismicBinGridMinInlineLessThanMaxInline:"
+          },
+          "{{NAMESPACE}}:reference-data--QualityDataRule:The%20name%20of%20the%20company%20that%20conducted%20a%20seismic%20survey%20should%20not%20be%20null:": {
+            "MigrateToKind": "osdu:wks:reference-data--DataQualityRule:",
+            "SupersededBy": "{{NAMESPACE}}:reference-data--DataQualityRule:PPDM.SeismicAcquisitionSurveyingCompanyDefined:"
+          },
+          "{{NAMESPACE}}:reference-data--QualityDataRule:The%20seismic%20survey%20client%20company%20should%20not%20be%20null:": {
+            "MigrateToKind": "osdu:wks:reference-data--DataQualityRule:",
+            "SupersededBy": "{{NAMESPACE}}:reference-data--DataQualityRule:PPDM.SeismicAcquisitionClientCompanyDefined:"
+          },
+          "{{NAMESPACE}}:reference-data--QualityDataRule:The%20well%20spud%20date%20should%20be%20later%20than%20year%201900.:": {
+            "MigrateToKind": "osdu:wks:reference-data--DataQualityRule:",
+            "SupersededBy": "{{NAMESPACE}}:reference-data--DataQualityRule:PPDM.WellSpudDateLaterThan1900:"
+          },
+          "{{NAMESPACE}}:reference-data--QualityDataRule:Total%20Depth%20must%20be%20a%20positive%20number%20greater%20than%20zero%20and%20less%20than%2050%2C000%20feet%20or%2015240%20meters.:": {
+            "MigrateToKind": "osdu:wks:reference-data--DataQualityRule:",
+            "SupersededBy": "{{NAMESPACE}}:reference-data--DataQualityRule:PPDM.WellTotalDepthIsReasonable:"
+          },
+          "{{NAMESPACE}}:reference-data--QualityDataRule:Well%20final%20drill%20date%20should%20be%20greater%20than%201900:": {
+            "MigrateToKind": "osdu:wks:reference-data--DataQualityRule:",
+            "SupersededBy": "{{NAMESPACE}}:reference-data--DataQualityRule:PPDM.WellFinalDrillDateLaterThan1900:"
+          },
+          "{{NAMESPACE}}:reference-data--QualityDataRule:Well%20location%20type%20should%20not%20be%20null.%20Remark:%20with%20enum%20%3D%20INFORMATION:": {
+            "MigrateToKind": "osdu:wks:reference-data--QualityDataRule:",
+            "SupersededBy": "{{NAMESPACE}}:reference-data--QualityDataRule:reference-data--DataQualityRule:PPDM.WellLocationTypeDefined:"
+          },
+          "{{NAMESPACE}}:reference-data--QualityDataRule:Well%20name%20should%20not%20be%20null:": {
+            "MigrateToKind": "osdu:wks:reference-data--DataQualityRule:",
+            "SupersededBy": "{{NAMESPACE}}:reference-data--DataQualityRule:PPDM.WellNameIsDefined:"
+          },
+          "{{NAMESPACE}}:reference-data--QualityDataRule:Well%20profile%20type%20should%20not%20be%20null.%20Remark:%20with%20enum%20%3D%20INFORMATION:": {
+            "MigrateToKind": "osdu:wks:reference-data--QualityDataRule:",
+            "SupersededBy": "{{NAMESPACE}}:reference-data--QualityDataRule:reference-data--DataQualityRule:PPDM.WellboreProfileTypeDefined:"
+          }
+        },
+        "Name": "QualityDataRule",
+        "UsingKinds": {
+          "osdu:wks:reference-data--QualityDataRuleSet:1.0.0": [
+            {
+              "Path": "data.DataRules[].DataRuleID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+            }
+          ],
+          "osdu:wks:reference-data--QualityDataRuleSet:2.0.0": [
+            {
+              "Path": "data.DataRules[].DataRuleID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+            }
+          ],
+          "osdu:wks:reference-data--QualityDataRuleSet:2.0.1": [
+            {
+              "Path": "data.DataRules[].DataRuleID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+            }
+          ],
+          "osdu:wks:work-product-component--DataQuality:1.0.0": [
+            {
+              "Path": "data.BusinessRules.DataRules[].DataRuleID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+            }
+          ],
+          "osdu:wks:work-product-component--DataQuality:1.1.0": [
+            {
+              "Path": "data.BusinessRules.DataRules[].DataRuleID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+            }
+          ],
+          "osdu:wks:work-product-component--DataQuality:1.2.0": [
+            {
+              "Path": "data.BusinessRules.DataRules[].DataRuleID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+            }
+          ],
+          "osdu:wks:work-product-component--DataQuality:1.3.0": [
+            {
+              "Path": "data.BusinessRules.DataRules[].DataRuleID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+            }
+          ]
+        },
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA e15cca2f.",
+        "CommitDate": "2023-06-15T08:20:50+00:00"
       }
     },
     {
