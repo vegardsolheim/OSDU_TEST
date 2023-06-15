@@ -236,8 +236,8 @@
 |&rarr; [`osdu:wks:master-data--Prospect:1.1.0`](../master-data/Prospect.1.1.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:master-data--ReferenceLevel:1.0.0`](../master-data/ReferenceLevel.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--ReferenceLevel:1.1.0`](../master-data/ReferenceLevel.1.1.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
-|&rarr; [`osdu:wks:master-data--Reservoir:0.0.0`](../master-data/Reservoir.0.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
-|&rarr; [`osdu:wks:master-data--ReservoirSegment:0.0.0`](../master-data/ReservoirSegment.0.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
+|&rarr; [`osdu:wks:master-data--Reservoir:0.0.0`](../master-data/Reservoir.0.0.0.md)|Changes: Differences: Different values for x-osdu-license; <br />Different values for allOf.$ref|DEVELOPMENT|DEVELOPMENT|
+|&rarr; [`osdu:wks:master-data--ReservoirSegment:0.0.0`](../master-data/ReservoirSegment.0.0.0.md)|Changes: Differences: Different values for x-osdu-license; <br />Different values for allOf.$ref|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:master-data--Rig:1.0.0`](../master-data/Rig.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--Rig:1.1.0`](../master-data/Rig.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--Rig:1.2.0`](../master-data/Rig.1.2.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
@@ -874,6 +874,14 @@
 |Kind|Status|Status Local|Status Community|
 |----|----|----|----|
 |&rarr; [`osdu:wks:work-product--WorkProduct:1.0.0`](../work-product/WorkProduct.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
+ 
+# Summary of Changed Schemas
+**Number of changed Schemas: 2**
+ 
+|Kind|Status|Status Local|Status Community|
+|----|----|----|----|
+|&rarr; [`osdu:wks:master-data--Reservoir:0.0.0`](../master-data/Reservoir.0.0.0.md)|Changes: Differences: Different values for x-osdu-license; <br />Different values for allOf.$ref|DEVELOPMENT|DEVELOPMENT|
+|&rarr; [`osdu:wks:master-data--ReservoirSegment:0.0.0`](../master-data/ReservoirSegment.0.0.0.md)|Changes: Differences: Different values for x-osdu-license; <br />Different values for allOf.$ref|DEVELOPMENT|DEVELOPMENT|
  
 # Summary of New Schemas
 **Number of new Schemas: 134**
