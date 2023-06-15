@@ -48,9 +48,10 @@
       "description": "List of workflows and/or personas that the technical assurance value is valid for (e.g., This data is trusted for Seismic Processing)",
       "example": [
         {
-          "WorkflowUsage": "namespace:reference-data--WorkflowUsageType:SeismicProcessing:",
-          "WorkflowPersona": "namespace:reference-data--WorkflowPersonaType:SeismicProcessor:",
-          "QualityDataRuleSetID": "namespace:reference-data--QualityDataRuleSet:SeismicProcessingQCRuleSet:",
+          "WorkflowUsageTypeID": "namespace:reference-data--WorkflowUsageType:SeismicProcessing:",
+          "WorkflowPersonaTypeID": "namespace:reference-data--WorkflowPersonaType:SeismicProcessor:",
+          "DataQualityRuleSetID": "namespace:reference-data--DataQualityRuleSet:SeismicProcessingQCRuleSet:",
+          "DataQualityID": "namespace:work-product-component--DataQuality:6a433d16-07c8-4f4d-9ddc-5608e2ec4234:1562066077849221",
           "ValueChainStatusTypeID": "namespace:reference-data--ValueChainStatusType:Exploration:"
         }
       ],
@@ -65,10 +66,48 @@
         "title": "AcceptableUsage",
         "description": "Describes the workflows and/or personas that the technical assurance value is valid for (e.g., This data has a technical assurance property of \"trusted\" and it is suitable for Seismic Interpretation).",
         "properties": {
+          "WorkflowUsageTypeID": {
+            "type": "string",
+            "title": "Workflow Usage Type ID",
+            "description": "Name of the business activities, processes, and/or workflows that the record's technical assurance value is valid for.",
+            "example": "namespace:reference-data--WorkflowUsageType:SeismicProcessing:",
+            "x-osdu-attribution-authority": "The Open Group",
+            "x-osdu-attribution-publication": "OSDU Data Platform",
+            "x-osdu-attribution-revision": "1.1.0",
+            "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-WorkflowUsageType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+          },
+          "WorkflowPersonaTypeID": {
+            "type": "string",
+            "title": "Workflow Persona Type ID",
+            "description": "Name of the role or personas that the record's technical assurance value is valid for.",
+            "example": "namespace:reference-data--WorkflowPersonaType:SeismicProcessor:",
+            "x-osdu-attribution-authority": "The Open Group",
+            "x-osdu-attribution-publication": "OSDU Data Platform",
+            "x-osdu-attribution-revision": "1.1.0",
+            "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-WorkflowPersonaType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+          },
+          "DataQualityRuleSetID": {
+            "type": "string",
+            "title": "Data Quality Rule Set ID",
+            "description": "The DataQualityRuleSet, which had to pass successfully to achieve this level of technical assurance.",
+            "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-QualityDataRuleSet:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+          },
+          "DataQualityID": {
+            "type": "string",
+            "title": "data Quality ID",
+            "description": "The relationship to a work-product-component--DataQuality assessment record, which was used as the basis for this decision.",
+            "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-DataQuality:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+          },
+          "ValueChainStatusTypeID": {
+            "type": "string",
+            "title": "Value Chain Status Type ID",
+            "description": "The stage of business where the record is acceptable for workflow usage.",
+            "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-ValueChainStatusType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+          },
           "WorkflowUsage": {
             "type": "string",
             "title": "Workflow Usage",
-            "description": "Name of the business activities, processes, and/or workflows that the record is technical assurance value is valid for.",
+            "description": "DEPRECATED: superseded by WorkflowUsageTypeID. Name of the business activities, processes, and/or workflows that the record is technical assurance value is valid for.",
             "example": "namespace:reference-data--WorkflowUsageType:SeismicProcessing:",
             "x-osdu-attribution-authority": "The Open Group",
             "x-osdu-attribution-publication": "OSDU Data Platform",
@@ -78,7 +117,7 @@
           "WorkflowPersona": {
             "type": "string",
             "title": "Workflow Persona",
-            "description": "Name of the role or personas that the record is technical assurance value is valid for.",
+            "description": "DEPRECATED: superseded by WorkflowPersonaTypeID. Name of the role or personas that the record is technical assurance value is valid for.",
             "example": "namespace:reference-data--WorkflowPersonaType:SeismicProcessor:",
             "x-osdu-attribution-authority": "The Open Group",
             "x-osdu-attribution-publication": "OSDU Data Platform",
@@ -88,14 +127,8 @@
           "QualityDataRuleSetID": {
             "type": "string",
             "title": "Quality Data Rule Set ID",
-            "description": "The QualityDataRuleSet, which had to pass successfully to achieve this level of technical assurance.",
+            "description": "DEPRECATED: superseded by DataQualityRuleSetID referring to DataQualityRuleSet. The QualityDataRuleSet, which had to pass successfully to achieve this level of technical assurance.",
             "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-QualityDataRuleSet:[\\w\\-\\.\\:\\%]+:[0-9]*$"
-          },
-          "ValueChainStatusTypeID": {
-            "type": "string",
-            "title": "Value Chain Status Type ID",
-            "description": "The stage of business where the record is acceptable for workflow usage.",
-            "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-ValueChainStatusType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
           }
         }
       }
@@ -106,9 +139,10 @@
       "description": "List of workflows and/or personas that the technical assurance value is not valid for (e.g., This data is not trusted for seismic interpretation)",
       "example": [
         {
-          "WorkflowUsage": "namespace:reference-data--WorkflowUsageType:SeismicInterpretation:",
-          "WorkflowPersona": "namespace:reference-data--WorkflowPersonaType:SeismicInterpreter:",
-          "QualityDataRuleSetID": "namespace:reference-data--QualityDataRuleSet:SeismicInterpretationQCRuleSet:",
+          "WorkflowUsageTypeID": "namespace:reference-data--WorkflowUsageType:SeismicInterpretation:",
+          "WorkflowPersonaTypeID": "namespace:reference-data--WorkflowPersonaType:SeismicInterpreter:",
+          "DataDataRuleSetID": "namespace:reference-data--DataQualityRuleSet:SeismicInterpretationQCRuleSet:",
+          "DataQualityID": "namespace:work-product-component--DataQuality:d79bf97c-ff7c-4b82-89b5-c88520c15017:1562066009929332",
           "ValueChainStatusTypeID": "namespace:reference-data--ValueChainStatusType:FieldDevelopment:"
         }
       ],
@@ -123,10 +157,48 @@
         "title": "UnacceptableUsage",
         "description": "Describes the workflows and/or personas that the technical assurance value is not valid for (e.g., This data has a technical assurance property of \"trusted\", but it is not suitable for Seismic Interpretation).",
         "properties": {
+          "WorkflowUsageTypeID": {
+            "type": "string",
+            "title": "Workflow Usage Type ID",
+            "description": "Name of the business activities, processes, and/or workflows that the record's technical assurance value is not valid for.",
+            "example": "namespace:reference-data--WorkflowUsageType:SeismicProcessing:",
+            "x-osdu-attribution-authority": "The Open Group",
+            "x-osdu-attribution-publication": "OSDU Data Platform",
+            "x-osdu-attribution-revision": "1.1.0",
+            "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-WorkflowUsageType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+          },
+          "WorkflowPersonaTypeID": {
+            "type": "string",
+            "title": "Workflow Persona Type ID",
+            "description": "Name of the role or personas that the record is technical assurance value is not valid for.",
+            "example": "namespace:reference-data--WorkflowPersonaType:SeismicProcessor:",
+            "x-osdu-attribution-authority": "The Open Group",
+            "x-osdu-attribution-publication": "OSDU Data Platform",
+            "x-osdu-attribution-revision": "1.1.0",
+            "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-WorkflowPersonaType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+          },
+          "DataQualityRuleSetID": {
+            "type": "string",
+            "title": "Data Quality Rule Set ID",
+            "description": "The DataQualityRuleSet, which did not pass successfully to achieve this level of technical assurance.",
+            "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-QualityDataRuleSet:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+          },
+          "DataQualityID": {
+            "type": "string",
+            "title": "data Quality ID",
+            "description": "The relationship to a work-product-component--DataQuality assessment record, which was used as the basis for this decision.",
+            "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-DataQuality:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+          },
+          "ValueChainStatusTypeID": {
+            "type": "string",
+            "title": "Value Chain Status Type ID",
+            "description": "The stage of business where the record is not acceptable for workflow usage.",
+            "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-ValueChainStatusType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+          },
           "WorkflowUsage": {
             "type": "string",
             "title": "Workflow Usage",
-            "description": "Name of the business activities, processes, and/or workflows that the record is technical assurance value is not valid for.",
+            "description": "DEPRECATED: superseded by WorkflowUsageTypeID. Name of the business activities, processes, and/or workflows that the record is technical assurance value is not valid for.",
             "example": "namespace:reference-data--WorkflowUsageType:SeismicInterpretation:",
             "x-osdu-attribution-authority": "The Open Group",
             "x-osdu-attribution-publication": "OSDU Data Platform",
@@ -136,7 +208,7 @@
           "WorkflowPersona": {
             "type": "string",
             "title": "Workflow Persona",
-            "description": "Name of the role or personas that the record is technical assurance value is not valid for.",
+            "description": "DEPRECATED: superseded by WorkflowPersonaTypeID. Name of the role or personas that the record is technical assurance value is not valid for.",
             "example": "namespace:reference-data--WorkflowPersonaType:SeismicInterpreter:",
             "x-osdu-attribution-authority": "The Open Group",
             "x-osdu-attribution-publication": "OSDU Data Platform",
@@ -146,14 +218,8 @@
           "QualityDataRuleSetID": {
             "type": "string",
             "title": "Quality Data Rule Set ID",
-            "description": "The QualityDataRuleSet, which did not pass successfully to achieve this level of technical assurance.",
+            "description": "DEPRECATED: superseded by DataQualityRuleSetID referring to DataQualityRuleSet. The QualityDataRuleSet, which did not pass successfully to achieve this level of technical assurance.",
             "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-QualityDataRuleSet:[\\w\\-\\.\\:\\%]+:[0-9]*$"
-          },
-          "ValueChainStatusTypeID": {
-            "type": "string",
-            "title": "Value Chain Status Type ID",
-            "description": "The stage of business where the record is not acceptable for workflow usage.",
-            "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-ValueChainStatusType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
           }
         }
       }
