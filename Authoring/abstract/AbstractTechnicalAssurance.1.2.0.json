@@ -90,7 +90,7 @@
             "type": "string",
             "title": "Data Quality Rule Set ID",
             "description": "The DataQualityRuleSet, which had to pass successfully to achieve this level of technical assurance.",
-            "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-QualityDataRuleSet:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+            "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-DataQualityRuleSet:[\\w\\-\\.\\:\\%]+:[0-9]*$"
           },
           "DataQualityID": {
             "type": "string",
@@ -141,7 +141,7 @@
         {
           "WorkflowUsageTypeID": "namespace:reference-data--WorkflowUsageType:SeismicInterpretation:",
           "WorkflowPersonaTypeID": "namespace:reference-data--WorkflowPersonaType:SeismicInterpreter:",
-          "DataDataRuleSetID": "namespace:reference-data--DataQualityRuleSet:SeismicInterpretationQCRuleSet:",
+          "DataQualityRuleSetID": "namespace:reference-data--DataQualityRuleSet:SeismicInterpretationQCRuleSet:",
           "DataQualityID": "namespace:work-product-component--DataQuality:d79bf97c-ff7c-4b82-89b5-c88520c15017:1562066009929332",
           "ValueChainStatusTypeID": "namespace:reference-data--ValueChainStatusType:FieldDevelopment:"
         }
@@ -181,7 +181,7 @@
             "type": "string",
             "title": "Data Quality Rule Set ID",
             "description": "The DataQualityRuleSet, which did not pass successfully to achieve this level of technical assurance.",
-            "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-QualityDataRuleSet:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+            "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-DataQualityRuleSet:[\\w\\-\\.\\:\\%]+:[0-9]*$"
           },
           "DataQualityID": {
             "type": "string",
