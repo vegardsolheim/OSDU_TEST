@@ -1815,6 +1815,13 @@
   "osdu:wks:reference-data--DataGovernanceRoleType:1.0.0": {
     "data.NameAlias[]": "nested"
   },
+  "osdu:wks:reference-data--DataQualityRule:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--DataQualityRuleSet:1.0.0": {
+    "data.NameAlias[]": "nested",
+    "data.DataRules[]": "nested"
+  },
   "osdu:wks:reference-data--DataRuleDimensionType:1.0.0": {
     "data.NameAlias[]": "nested"
   },
@@ -2234,10 +2241,17 @@
   "osdu:wks:reference-data--QualityDataRule:1.1.0": {
     "data.NameAlias[]": "nested"
   },
+  "osdu:wks:reference-data--QualityDataRule:1.1.1": {
+    "data.NameAlias[]": "nested"
+  },
   "osdu:wks:reference-data--QualityDataRuleSet:1.0.0": {
     "data.DataRules[]": "flattened"
   },
   "osdu:wks:reference-data--QualityDataRuleSet:2.0.0": {
+    "data.NameAlias[]": "nested",
+    "data.DataRules[]": "object"
+  },
+  "osdu:wks:reference-data--QualityDataRuleSet:2.0.1": {
     "data.NameAlias[]": "nested",
     "data.DataRules[]": "object"
   },

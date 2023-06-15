@@ -1382,6 +1382,17 @@ Detailed report of changes _after_ [2023-05-05](./_ChangeReports/ChangeReport-20
            detailed [list of changes here](../Guides/MigrationGuides/M19/reference-data--SaturationMethodType.1.0.0.md).
         2. [`osdu:wks:reference-data--SeismicGeometryType:1.0.2`](./reference-data/SeismicGeometryType.1.0.2.md),
            detailed [list of changes here](../Guides/MigrationGuides/M19/reference-data--SeismicGeometryType.1.0.1.md).
-    2. Augmented CRS Catalog: Projected:EPSG::26799 "NAD27 / California zone VII" and 
-       BoundProjected:EPSG::26799_EPSG::15851 "NAD27 * OGP-Usa Conus / California zone VII [26799,15851]". 
+    2. Augmented CRS Catalog: Projected:EPSG::26799 "NAD27 / California zone VII" and
+       BoundProjected:EPSG::26799_EPSG::15851 "NAD27 * OGP-Usa Conus / California zone VII [26799,15851]".
        [Details here](../Guides/MigrationGuides/M19/reference-data--CoordinateReferenceSystem.1.1.0.md).
+    3. **Data Quality**<br>In striving for consistency and in the context of the revision of
+       work-product-component--DataQuality, the following deprecations and creations of new reference lists have been
+       carried out:
+        1. [`osdu:wks:reference-data--QualityDataRule:1.1.1`](../Guides/MigrationGuides/M19/reference-data--QualityDataRule.1.1.0.md)
+           has been deprecated and superseded
+           by [`osdu:wks:reference-data--DataQualityRule:1.0.0`](./reference-data/DataQualityRule.1.0.0.md) with new
+           examples and 'cleaned' PPDM rules, now following OSDU-style record ids.
+        2. [`osdu:wks:reference-data--QualityDataRuleSet:2.0.1`](../Guides/MigrationGuides/M19/reference-data--QualityDataRuleSet.2.0.0.md)
+           has been deprecated and superseded
+           by [`osdu:wks:reference-data--DataQualityRuleSet:1.0.0`](./reference-data/DataQualityRuleSet.1.0.0.md) with
+           one example demonstrating the rule aggregation.
