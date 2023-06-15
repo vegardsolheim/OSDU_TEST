@@ -10,6 +10,7 @@
   "osdu:wks:AbstractBinGrid:1.1.0": "PUBLISHED",
   "osdu:wks:AbstractBusinessRule:1.0.0": "PUBLISHED",
   "osdu:wks:AbstractColumnBasedTable:1.0.0": "PUBLISHED",
+  "osdu:wks:AbstractColumnBasedTable:1.0.1": "PUBLISHED",
   "osdu:wks:AbstractColumnLayerGridPatch:1.0.0": "PUBLISHED",
   "osdu:wks:AbstractCommonResources:1.0.0": "PUBLISHED",
   "osdu:wks:AbstractCompressionInfo:1.0.0": "PUBLISHED",

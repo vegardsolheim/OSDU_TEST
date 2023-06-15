@@ -34,6 +34,11 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:AbstractColumnBasedTable:1.0.0](abstract/AbstractColumnBasedTable.1.0.0.md)|Columns[]|nested|-|
 |&rarr; [osdu:wks:AbstractColumnBasedTable:1.0.0](abstract/AbstractColumnBasedTable.1.0.0.md)|Columns[].FacetIDs[]|object (default)|-|
 |&rarr; [osdu:wks:AbstractColumnBasedTable:1.0.0](abstract/AbstractColumnBasedTable.1.0.0.md)|ColumnValues[]|object (default)|-|
+|&rarr; [osdu:wks:AbstractColumnBasedTable:1.0.1](abstract/AbstractColumnBasedTable.1.0.1.md)|KeyColumns[]|nested|-|
+|&rarr; [osdu:wks:AbstractColumnBasedTable:1.0.1](abstract/AbstractColumnBasedTable.1.0.1.md)|KeyColumns[].FacetIDs[]|object (default)|-|
+|&rarr; [osdu:wks:AbstractColumnBasedTable:1.0.1](abstract/AbstractColumnBasedTable.1.0.1.md)|Columns[]|nested|-|
+|&rarr; [osdu:wks:AbstractColumnBasedTable:1.0.1](abstract/AbstractColumnBasedTable.1.0.1.md)|Columns[].FacetIDs[]|object (default)|-|
+|&rarr; [osdu:wks:AbstractColumnBasedTable:1.0.1](abstract/AbstractColumnBasedTable.1.0.1.md)|ColumnValues[]|object (default)|-|
 |&rarr; [osdu:wks:AbstractFacility:1.0.0](abstract/AbstractFacility.1.0.0.md)|FacilityOperators[]|nested|-|
 |&rarr; [osdu:wks:AbstractFacility:1.0.0](abstract/AbstractFacility.1.0.0.md)|FacilityNameAliases[]|object (default)|Deprecated|
 |&rarr; [osdu:wks:AbstractFacility:1.0.0](abstract/AbstractFacility.1.0.0.md)|FacilityStates[]|nested|-|

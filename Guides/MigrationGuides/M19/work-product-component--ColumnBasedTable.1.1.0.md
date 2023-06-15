@@ -49,6 +49,8 @@ Changes between [osdu:wks:work-product-component--ColumnBasedTable:1.1.0](../../
 |data.NameAliases[].DefinitionOrganisationID &rarr; [StandardsOrganisation](../../../E-R/reference-data/StandardsOrganisation.1.0.0.md) &rarr; [Organisation](../../../E-R/master-data/Organisation.1.2.0.md)|string|Definition Organisation Id|The StandardsOrganisation (reference-data) or Organisation (master-data) that provided the name (the source).|Changes in Parent Type|
 |data.NameAliases[].EffectiveDateTime|string|Effective Date Time|The date and time when an alias name becomes effective.|Changes in Parent Type|
 |data.NameAliases[].TerminationDateTime|string|Termination Date Time|The data and time when an alias name is no longer in effect.|Changes in Parent Type|
+|data.ColumnSize|integer|Size of columns|The count of elements in each column, i.e. the number of rows in the ColumnBasedTable. All columns must have the same size, including placeholder values for the undefined cells identified by data.ColumnValues[].UndefinedValueRows[].|Changes in Description|
+|data.ColumnValues[].UndefinedValueRows[]|integer|Undefined value rows|The row indexes for which the values are flagged as undefined. The first element has index 0.|Changes in Description|
 
 [Back to TOC](#TOC)
 

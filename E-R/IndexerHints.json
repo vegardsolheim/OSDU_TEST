@@ -30,6 +30,13 @@
     "Columns[].FacetIDs[]": "object",
     "ColumnValues[]": "object"
   },
+  "osdu:wks:AbstractColumnBasedTable:1.0.1": {
+    "KeyColumns[]": "nested",
+    "KeyColumns[].FacetIDs[]": "object",
+    "Columns[]": "nested",
+    "Columns[].FacetIDs[]": "object",
+    "ColumnValues[]": "object"
+  },
   "osdu:wks:AbstractFacility:1.0.0": {
     "FacilityOperators[]": "nested",
     "FacilityNameAliases[]": "object",

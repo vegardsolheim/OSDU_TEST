@@ -121,7 +121,7 @@
             "ColumnSize": {
               "type": "integer",
               "title": "Size of columns",
-              "description": "The count of elements in each column",
+              "description": "The count of elements in each column, i.e. the number of rows in the ColumnBasedTable. All columns must have the same size, including placeholder values for the undefined cells identified by data.ColumnValues[].UndefinedValueRows[].",
               "example": 5
             },
             "ColumnValues": {
@@ -199,7 +199,7 @@
                   "UndefinedValueRows": {
                     "type": "array",
                     "title": "Undefined value rows",
-                    "description": "The row indexes for which the values are flagged as undefined.",
+                    "description": "The row indexes for which the values are flagged as undefined. The first element has index 0.",
                     "format": "integer",
                     "pattern": "^[0-9]+$",
                     "example": [
