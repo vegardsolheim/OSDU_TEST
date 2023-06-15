@@ -76,6 +76,7 @@ class "Reference Data Relationships" <<reference-data>> {
 "data.NameAliases[].DefinitionOrganisationID" → StandardsOrganisation
 ==
 "data.SectionTypeID" → SectionType
+"data.SectionTypeID" → TubularSectionType
 ==
 "data.SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID" → CoordinateReferenceSystem
 "data.SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID" → CoordinateReferenceSystem

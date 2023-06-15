@@ -1,0 +1,5805 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:AdjustableUnion",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Adjustable Union",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "AdjustableUnion",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:AnchorSealAssembly",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Anchor Seal Assembly",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "AnchorSealAssembly",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Anchor-Catcher",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Anchor/Catcher",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "Anchor-Catcher",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:AnnularDumpValve",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Annular Dump Valve",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "AnnularDumpValve",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:AnnularIsolationValve",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Annular Isolation Valve",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "AnnularIsolationValve",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:AnnularSafetyValvePacker",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Annular Safety Valve Packer",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:Packer:",
+        "Code": "AnnularSafetyValvePacker",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:AnnulusBarrier",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Annulus Barrier",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "AnnulusBarrier",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:BackFlowValve",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Back Flow Valve",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "BackFlowValve",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:BackPressureValve",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Back Pressure Valve",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "BackPressureValve",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:BallShearSub",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Ball Shear Sub",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "BallShearSub",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:BlankingSleeve",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Blanking Sleeve",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "BlankingSleeve",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:BlastJoints",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Blast Joint(s)",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "BlastJoints",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:BlindPipe",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Blind Pipe",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:Casing:",
+        "Code": "BlindPipe",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:BollWeevil",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Boll Weevil",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "BollWeevil",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:BottomHoleSpring",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Bottom Hole Spring",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "BottomHoleSpring",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:BridgePlug",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Bridge Plug",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "BridgePlug",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:BullNose",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Bull Nose",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "BullNose",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:BullPlug",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Bull Plug",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "BullPlug",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:BurstDisc",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Burst Disc",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "BurstDisc",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Casing",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Casing",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:Casing:",
+        "Code": "Casing",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:CasingCollar",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Casing Collar",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:Casing:",
+        "Code": "CasingCollar",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:CasingExternalPacker",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Casing External Packer",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:Packer:",
+        "Code": "CasingExternalPacker",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:CasingHeadHousing",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Casing Head Housing",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:Casing:",
+        "Code": "CasingHeadHousing",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:CasingMLSHanger",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Casing MLS Hanger",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:Hangers:",
+        "Code": "CasingMLSHanger",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:CasingMLSRunningTool",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Casing MLS Running Tool",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "CasingMLSRunningTool",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:CasingPatch",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Casing Patch",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:Casing:",
+        "Code": "CasingPatch",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:CasingScraper",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Casing Scraper",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:CasingScraper:",
+        "Code": "CasingScraper",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:CasingSealbore",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Casing Sealbore",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "CasingSealbore",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:CasingSwivel",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Casing Swivel",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:Casing:",
+        "Code": "CasingSwivel",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:CementRetainer",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Cement Retainer",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "CementRetainer",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:CementStageTool",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Cement Stage Tool",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:Casing:",
+        "Code": "CementStageTool",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:ChemicalInjectionValve",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Chemical Injection Valve",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "ChemicalInjectionValve",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:ChokeSleeve",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Choke Sleeve",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "ChokeSleeve",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:CirculatingSleeve",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Circulating Sleeve",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "CirculatingSleeve",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:CirculatingString",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Circulating String",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "CirculatingString",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:CollarLatch",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Collar Latch",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "CollarLatch",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:CommunicationCoupling",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Communication Coupling",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "CommunicationCoupling",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Conductor.StovePipe",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Conductor. Stove Pipe",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "Conductor.StovePipe",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Connector.Collar.Coupling",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Connector. Collar. Coupling",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "Connector.Collar.Coupling",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:ControlLineAnchor",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Control Line Anchor",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "ControlLineAnchor",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:CrossoverDiameterChangeDown",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Crossover (diameter change) down",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:Casing:",
+        "Code": "CrossoverDiameterChangeDown",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:CrossoverDiameterChangeUp",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Crossover (diameter change) up",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:Casing:",
+        "Code": "CrossoverDiameterChangeUp",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:CrossoverThreadChange",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Crossover (thread change)",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:Casing:",
+        "Code": "CrossoverThreadChange",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:DebraSealPacker",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Debra Seal Packer",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:Packer:",
+        "Code": "DebraSealPacker",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:DebrisSub",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Debris Sub",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "DebrisSub",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Deflector",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Deflector",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "Deflector",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:DisappointmentPlug",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Disappointment Plug",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "DisappointmentPlug",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:DragSpring",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Drag Spring",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "DragSpring",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:DrillableBridgePlug",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Drillable Bridge Plug",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "DrillableBridgePlug",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:DualPackOffTubingHanger",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Dual Pack Off Tubing Hanger",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:Hangers:",
+        "Code": "DualPackOffTubingHanger",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:DualPacker",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Dual Packer",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:Packer:",
+        "Code": "DualPacker",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:DualTubing",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Dual Tubing",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "DualTubing",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:DualTubingHanger",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Dual Tubing Hanger",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "DualTubingHanger",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:EntryGuide_HalfMuleShoe",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Entry Guide_Half Mule Shoe",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "EntryGuide_HalfMuleShoe",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:EqualisingSub",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Equalising Sub",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "EqualisingSub",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:ESPPacker",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "ESP Packer",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:Packer:",
+        "Code": "ESPPacker",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:ExitSub",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Exit Sub",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "ExitSub",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:ExpandableSolidCasing",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Expandable Solid Casing",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "ExpandableSolidCasing",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:ExpansionJoint",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Expansion Joint",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "ExpansionJoint",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:ExpansionJointWithNipple",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Expansion Joint With Nipple",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "ExpansionJointWithNipple",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Extenda",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Extenda",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "Extenda",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:ExtendedNeck",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Extended neck",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "ExtendedNeck",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:ExternalCasingPatch",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "External casing Patch",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "ExternalCasingPatch",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:ExtraLongTubingSealReceptacle",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Extra Long Tubing Seal Receptacle",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "ExtraLongTubingSealReceptacle",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:FilterUnit",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Filter Unit",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "FilterUnit",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:FlagJoint",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Flag Joint",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "FlagJoint",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:FlexLockTubingHanger",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Flex Lock Tubing Hanger",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:Hangers:",
+        "Code": "FlexLockTubingHanger",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:FloatCollar",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Float Collar",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:FloatCollar:",
+        "Code": "FloatCollar",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:FlowCoupling",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Flow Coupling",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "FlowCoupling",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:FlutedCentralizer",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Fluted Centralizer",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "FlutedCentralizer",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:FracPlug",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Frac Plug",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "FracPlug",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:GasAnchor",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Gas Anchor",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "GasAnchor",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:GasAnchorAdapterSub",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Gas Anchor Adapter Sub",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "GasAnchorAdapterSub",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:GasAnchorBullPlug",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Gas Anchor Bull Plug",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "GasAnchorBullPlug",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:GaugeCarrier",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Gauge Carrier",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "GaugeCarrier",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:GravelPackExtension",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Gravel Pack Extension",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "GravelPackExtension",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:GravelPackSealbore",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Gravel Pack Sealbore",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "GravelPackSealbore",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:GravelPacker",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Gravel Packer",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:Packer:",
+        "Code": "GravelPacker",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:GravelpackO-RingSub",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Gravelpack O-Ring Sub",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "GravelpackO-RingSub",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:GuideString",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Guide String",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "GuideString",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:GunBullNose",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Gun Bull Nose",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "GunBullNose",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:GunRelease",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Gun Release",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "GunRelease",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:HoledCasing",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Holed Casing",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:Casing:",
+        "Code": "HoledCasing",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:HotOilCirculatingString",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Hot Oil Circulating String",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "HotOilCirculatingString",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:HydraulicPacker",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Hydraulic Packer",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:Packer:",
+        "Code": "HydraulicPacker",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:IndicatingSub",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Indicating Sub",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "IndicatingSub",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:InflatablePacker",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Inflatable Packer",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:Packer:",
+        "Code": "InflatablePacker",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:InjectThroughPacker",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Inject through Packer",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:Packer:",
+        "Code": "InjectThroughPacker",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:IsolationValve",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Isolation Valve",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "IsolationValve",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:KillValve",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Kill Valve",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "KillValve",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:KnockOutIsolationValve",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Knock Out Isolation Valve",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "KnockOutIsolationValve",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:LandingCollar",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Landing Collar",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "LandingCollar",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:LateralWindow",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Lateral Window",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "LateralWindow",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Launcher",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Launcher",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "Launcher",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:LinerWWS",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Liner (WWS)",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "LinerWWS",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:LinerBallCatcherSub",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Liner Ball catcher Sub",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "LinerBallCatcherSub",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:LinerBullnose",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Liner Bullnose",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "LinerBullnose",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:LinerCollar",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Liner Collar",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "LinerCollar",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:LinerDrop-offTool",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Liner Drop-off Tool",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "LinerDrop-offTool",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:LinerFlapperValve",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Liner Flapper Valve",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "LinerFlapperValve",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:LinerFunnel",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Liner Funnel",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "LinerFunnel",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:LinerHanger",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Liner Hanger",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:Hangers:",
+        "Code": "LinerHanger",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:LinerHangerPacker",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Liner Hanger Packer",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:Packer:",
+        "Code": "LinerHangerPacker",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:LinerHanger-NippleSub-Assy",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Liner Hanger/Nipple Sub-Assy",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:Hangers:",
+        "Code": "LinerHanger-NippleSub-Assy",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:LinerNonReturnValve",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Liner Non Return Valve",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "LinerNonReturnValve",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:LinerOvershot",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Liner Overshot",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "LinerOvershot",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:LinerPacker",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Liner Packer",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:Packer:",
+        "Code": "LinerPacker",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:LinerPlugBushingHolder",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Liner Plug Bushing Holder",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "LinerPlugBushingHolder",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:LinerReversePlugCutter",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Liner Reverse Plug Cutter",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "LinerReversePlugCutter",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:LinerSettingSleeve",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Liner Setting Sleeve",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "LinerSettingSleeve",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:LinerShearSub",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Liner Shear Sub",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "LinerShearSub",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:LinerSlottedTelltale",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Liner Slotted Telltale",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "LinerSlottedTelltale",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:LinerSwivel",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Liner Swivel",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "LinerSwivel",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:LinerTieBackPacker",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Liner Tie Back Packer",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:Packer:",
+        "Code": "LinerTieBackPacker",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:LinerTieBackSeal",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Liner Tie Back Seal",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "LinerTieBackSeal",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:LinerTiebackReceptacle",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Liner Tieback Receptacle",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "LinerTiebackReceptacle",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:LinerTiebackSealAssembly",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Liner Tieback Seal Assembly",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "LinerTiebackSealAssembly",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:LinerTiebackSleeve",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Liner Tieback Sleeve",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "LinerTiebackSleeve",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:LinerWWSTelltale",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Liner WWS Telltale",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "LinerWWSTelltale",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:LinerX-OBushing",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Liner X/O Bushing",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "LinerX-OBushing",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Loc-AnchSealNippleBxP",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Loc/Anch seal nipple B x P",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "Loc-AnchSealNippleBxP",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:LocatorSealAssy-w-wo-HMS",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Locator Seal assy w/wo HMS",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "LocatorSealAssy-w-wo-HMS",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:LockSub",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Lock Sub",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "LockSub",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:LubricatingValve",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Lubricating Valve",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "LubricatingValve",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:MandrelInsert",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Mandrel Insert",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "MandrelInsert",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:MechanicalPacker",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Mechanical Packer",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:Packer:",
+        "Code": "MechanicalPacker",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:MilledWindow",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Milled Window",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:Casing:",
+        "Code": "MilledWindow",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:MilloutExtension",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Millout Extension",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "MilloutExtension",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:MiragePlug",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Mirage Plug",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "MiragePlug",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:MonoLockPlug",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Mono Lock Plug",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "MonoLockPlug",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:MudLineSuspensionCap",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Mud Line Suspension Cap",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "MudLineSuspensionCap",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Mud-LineTubingHanger",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Mud-Line Tubing Hanger",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:Hangers:",
+        "Code": "Mud-LineTubingHanger",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:MuleShoe",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Mule Shoe",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "MuleShoe",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:NoGoNipple",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "No Go Nipple",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "NoGoNipple",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:On-OffTool",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "On-Off Tool",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "On-OffTool",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:OpenHolePacker",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Open Hole Packer",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:Packer:",
+        "Code": "OpenHolePacker",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:OrientingSub",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Orienting Sub",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "OrientingSub",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:PackOffTubingHanger",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Pack Off Tubing Hanger",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:Hangers:",
+        "Code": "PackOffTubingHanger",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Packer",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Packer",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:Packer:",
+        "Code": "Packer",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:ParallelStringCatcher",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Parallel String Catcher",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "ParallelStringCatcher",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:PBRFemale",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "PBR Female",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:PolishedBoreReceptacles:",
+        "Code": "PBRFemale",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:PBRTraveller",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "PBR Traveller",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:PolishedBoreReceptacles:",
+        "Code": "PBRTraveller",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:PBRWithSealStem",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "PBR With Seal Stem",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:PolishedBoreReceptacles:",
+        "Code": "PBRWithSealStem",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:PerforatedJoints",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Perforated Joint(s)",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "PerforatedJoints",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:PerforatedNipple-w-Straddle",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Perforated Nipple (w straddle)",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "PerforatedNipple-w-Straddle",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:PerforatingGun",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Perforating Gun",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "PerforatingGun",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:PermanentDownholeSensor",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Permanent Downhole Sensor",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "PermanentDownholeSensor",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:PermanentPacker",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Permanent Packer",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:Packer:",
+        "Code": "PermanentPacker",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Plug",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Plug",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "Plug",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:PlungerLift",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Plunger Lift",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "PlungerLift",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:PolishedBoreReceptacles",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Polished Bore Receptacles",
+        "NameAlias": [
+          {
+            "AliasName": "PBR"
+          }
+        ],
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:PolishedBoreReceptacles:",
+        "Code": "PolishedBoreReceptacles",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Pop-OutPlug",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Pop-Out Plug",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "Pop-OutPlug",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:PortedSub",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Ported Sub",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "PortedSub",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:ProfileNipple",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Profile Nipple",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "ProfileNipple",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:PTSChamber",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "PTS Chamber",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "PTSChamber",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:PunchCommunicationNipple",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Punch Communication Nipple",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "PunchCommunicationNipple",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:PupJoint",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Pup Joint",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "PupJoint",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:PupJointWithCentralizer",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Pup Joint With Centralizer",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "PupJointWithCentralizer",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:RatchLatch",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Ratch Latch",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "RatchLatch",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:RatchetingMuleShoe",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Ratcheting Mule Shoe",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "RatchetingMuleShoe",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Re-entryGuide",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Re-entry Guide",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "Re-entryGuide",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:RetrievablePacker",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Retrievable Packer",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:Packer:",
+        "Code": "RetrievablePacker",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:RunningTool",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Running Tool",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "RunningTool",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:SealAssembly",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Seal Assembly",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "SealAssembly",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:SealboreExtension",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Sealbore Extension",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "SealboreExtension",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:SeatingNipple",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Seating Nipple",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "SeatingNipple",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:SelectionNipple",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Selection Nipple",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "SelectionNipple",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:ShearOutSub",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Shear Out Sub",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "ShearOutSub",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:SlidingSideDoor",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Sliding Side Door",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "SlidingSideDoor",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:SlidingSleeve",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Sliding Sleeve",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "SlidingSleeve",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:SlipAndSeal",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Slip and Seal",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "SlipAndSeal",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:SlottedCasing",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Slotted Casing",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:Casing:",
+        "Code": "SlottedCasing",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:SnapLatch",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Snap Latch",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "SnapLatch",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Spacer",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Spacer",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "Spacer",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:SpacerSub",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Spacer Sub",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "SpacerSub",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Split",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Split",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "Split",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:SqueezePacker",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Squeeze Packer",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:Packer:",
+        "Code": "SqueezePacker",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:SSSV-Nipple",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "SSSV Nipple",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "SSSV-Nipple",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:StageCollar",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Stage Collar",
+        "Code": "StageCollar",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:SteamSub",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Steam Sub",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "SteamSub",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:StimGun",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Stim Gun",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "StimGun",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:StraddlePacker",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Straddle Packer",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:Packer:",
+        "Code": "StraddlePacker",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:SubsurfaceSafetyValveDummy",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Subsurface Safety Valve Dummy",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "SubsurfaceSafetyValveDummy",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:SwellingPacker",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Swelling Packer",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:Packer:",
+        "Code": "SwellingPacker",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:TailEnd-ForPipe-w-wo-Shoe",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Tail End (For Pipe w/o shoe)",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "TailEnd-ForPipe-w-wo-Shoe",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:TailJoint",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Tail Joint",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "TailJoint",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:TCPReleaseSub-WETEA",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "TCP Release Sub / WETEA",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "TCPReleaseSub-WETEA",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Tripping-PackingNipple",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Tripping/Packing Nipple",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "Tripping-PackingNipple",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:TubingConveyedPerforatingGun",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Tubing Conveyed Perforating Gun",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "TubingConveyedPerforatingGun",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:TubingDrain",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Tubing Drain",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "TubingDrain",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:TubingHanger",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Tubing Hanger",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:Hangers:",
+        "Code": "TubingHanger",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:TubingHanger-BowlWeevil",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Tubing Hanger (bowl weevil)",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:Hangers:",
+        "Code": "TubingHanger-BowlWeevil",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:TubingHangerTension",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Tubing Hanger (tension)",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:Hangers:",
+        "Code": "TubingHangerTension",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:TubingSwivel",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Tubing Swivel",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "TubingSwivel",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:TwoWayCheckValve",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Two Way Check Valve",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "TwoWayCheckValve",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Unknown",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Unknown",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:Unknown:",
+        "Code": "Unknown",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:WearSleeve",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Wear Sleeve",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "WearSleeve",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:WellboreEquipment",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Wellbore Equipment",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "WellboreEquipment",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Whipstock",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Whipstock",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "Whipstock",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:WirelineGeneralEquipment",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Wireline General Equipment",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "WirelineGeneralEquipment",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:WirelineNipple",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Wireline Nipple",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "WirelineNipple",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:WirelinePlugs",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Wireline Plugs",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "WirelinePlugs",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:WirelineRe-entry",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Wireline Re-entry",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "WirelineRe-entry",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:WirelineRetrievableBridgePlug",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Wireline Retrievable Bridge Plug",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "WirelineRetrievableBridgePlug",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:WirelineSCSSSV-Nipple",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Wireline SCSSSV Nipple",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "WirelineSCSSSV-Nipple",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:WirelineSSSV-Nipple",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Wireline SSSV Nipple",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "WirelineSSSV-Nipple",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Y-Tool",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Y-Tool",
+        "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
+        "Code": "Y-Tool",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
+        "CommitDate": "2023-06-13T10:55:49+00:00"
+      }
+    }
+  ]
+}

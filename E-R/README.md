@@ -200,14 +200,14 @@ Total number of schemas in this group-type: 50
 
 ## "reference-data" Schemas
 
-Total number of schemas in this group-type: 293
+Total number of schemas in this group-type: 295
 
 * [ActivityCode.1.0.1](reference-data/ActivityCode.1.0.1.md) &mdash; _A list of hierarchical Well Operations Reporting Codes. OSDU Data Definition delivered content is considered a default, which can be extended by operators. Extensions should avoid re-defining OSDU codes by applying namespace prefixes; populating the AttributionAuthority is also recommended._
 * [ActivityLevel.1.0.0](reference-data/ActivityLevel.1.0.0.md) &mdash; _Proposed reference values: L1, L2, L3, L4, L5, L6_
 * [ActivityOutcome.1.0.0](reference-data/ActivityOutcome.1.0.0.md) &mdash; _Possible outcomes from a drilling activity_
 * [ActivityOutcomeDetail.1.0.0](reference-data/ActivityOutcomeDetail.1.0.0.md) &mdash; _Detailed outcomes from a drilling activity_
 * [ActivityStatus.1.0.0](reference-data/ActivityStatus.1.0.0.md) &mdash; _Workflow status for the state of the Activity, e.g., Planned, InProgress, Completed and more. This is a OPEN value list. State transitions follow the activity's life cycle._
-* [ActivityType.1.0.0](reference-data/ActivityType.1.0.0.md) &mdash; _Used to describe the type of activity the data results - such as RunActivity, PullActivity,..._
+* [ActivityType.1.0.1](reference-data/ActivityType.1.0.1.md) &mdash; _~~DEPRECATED: please use TubularAssemblyActivityType instead. Used to describe the type of activity the data results - such as RunActivity, PullActivity,...~~_
 * [ActualIndicatorType.1.0.0](reference-data/ActualIndicatorType.1.0.0.md) &mdash; _~~DEPRECATED: (not used anywhere) Object that describes the actual planning status of an object - such as Tubular Assembly - to indicate if it is planned, concrete, prototyped or any other relevant status.~~_
 * [AdditiveRole.1.0.0](reference-data/AdditiveRole.1.0.0.md) &mdash; _The chief purpose or reason for adding a substance to a fluid used in a downhole operation._
 * [AdditiveType.1.0.1](reference-data/AdditiveType.1.0.1.md) &mdash; _A liquid, solid or gaseous substance used to manipulate the function or properties of a fluid._
@@ -405,7 +405,7 @@ Total number of schemas in this group-type: 293
 * [SchemaFormatType.1.0.0](reference-data/SchemaFormatType.1.0.0.md) &mdash; _Used to describe the type of schema formats._
 * [SchemaUpgradeChain.1.0.0](reference-data/SchemaUpgradeChain.1.0.0.md) &mdash; _Given a kind (via the Code/id), list the SchemaUpgradeSpecification ids, to which upgrade specifications exist and list the source kinds, which can ultimately be upgraded to the current (target) kind._
 * [SchemaUpgradeSpecification.1.0.0](reference-data/SchemaUpgradeSpecification.1.0.0.md) &mdash; _A reference list containing schema upgrade specifications feeding the OSDU schema upgrade service._
-* [SectionType.1.0.0](reference-data/SectionType.1.0.0.md) &mdash; _Used to describe the type of sections._
+* [SectionType.1.0.1](reference-data/SectionType.1.0.1.md) &mdash; _~~DEPRECATED: Please use TubularSectionType instead. Used to describe the type of sections.~~_
 * [SecuritySchemeType.1.0.0](reference-data/SecuritySchemeType.1.0.0.md) &mdash; _A type of security scheme, such as OAuth2, used to generate access credentials to a resource._
 * [SEGY-HeaderMappingTemplate.1.0.0](reference-data/SEGY-HeaderMappingTemplate.1.0.0.md) &mdash; _The template for SEG-Y trace header mappings to facilitate SEG-Y trace header parsing and trace header value extraction, for, e.g., navigation._
 * [SeismicAcquisitionType.1.0.0](reference-data/SeismicAcquisitionType.1.0.0.md) &mdash; _The SeismicAcquisitionType, e.g. Conventional, Wide Azimuth, Multi Azimuth etc._
@@ -449,16 +449,18 @@ Total number of schemas in this group-type: 293
 * [TestSubType.1.0.0](reference-data/TestSubType.1.0.0.md) &mdash; _Well Barrier Element test sub-types for the barrier component being tested such as Subsea BOP interval test, Surface BOP test, Surface PCE test, Wireline PCE Test_
 * [TestType.1.0.0](reference-data/TestType.1.0.0.md) &mdash; _Well Barrier Element test types_
 * [TrajectoryStationPropertyType.1.0.0](reference-data/TrajectoryStationPropertyType.1.0.0.md) &mdash; _The trajectory station property catalog for e.g. WellboreTrajectory AvailableTrajectoryStationProperties. Similar to LogCurveType the TrajectoryStationPropertyType describes well-known properties (or curves or channels in an array view), which can be accessed via the Wellbore Domain Data Management Services._
+* [TubularAssemblyActivityType.1.0.0](reference-data/TubularAssemblyActivityType.1.0.0.md) &mdash; _Used to describe the type of activity on TubularAssembly, such as RunActivity, PullActivity,…_
 * [TubularAssemblyStatusType.1.0.0](reference-data/TubularAssemblyStatusType.1.0.0.md) &mdash; _Used to describe the status of the Tubular Assembly, such as Pulled, Installed,....._
 * [TubularAssemblyType.1.0.0](reference-data/TubularAssemblyType.1.0.0.md) &mdash; _Used to describe the type of tubular assemblies._
 * [TubularComponentConnectionType.1.0.0](reference-data/TubularComponentConnectionType.1.0.0.md) &mdash; _Used to describe the type of tubular component connections._
 * [TubularComponentGrade.1.0.0](reference-data/TubularComponentGrade.1.0.0.md) &mdash; _Id of tubing grade - eg. the tensile strength of the tubing material. A system of classifying the material specifications for steel alloys used in the manufacture of tubing._
 * [TubularComponentPinBoxType.1.0.0](reference-data/TubularComponentPinBoxType.1.0.0.md) &mdash; _The type of collar used to couple the tubular with another tubing string._
-* [TubularComponentType.1.0.0](reference-data/TubularComponentType.1.0.0.md) &mdash; _Specifies the types of components that can be used in a tubular string. These are used to specify the type of component and multiple components are used to define a tubular string (Tubular)._
+* [TubularComponentType.1.1.0](reference-data/TubularComponentType.1.1.0.md) &mdash; _Specifies the types of components that can be used in a tubular string. These are used to specify the type of component and multiple components are used to define a tubular string (Tubular)._
 * [TubularExtCompAttachMechanism.1.0.0](reference-data/TubularExtCompAttachMechanism.1.0.0.md) &mdash; _List of methods used to attach external components to a tubular assembly._
 * [TubularExtCompAttachPattern.1.0.0](reference-data/TubularExtCompAttachPattern.1.0.0.md) &mdash; _List of external component placement patterns which describe frequency of the equipment being installed onto the tubular assembly._
 * [TubularExtCompType.1.0.0](reference-data/TubularExtCompType.1.0.0.md) &mdash; _List of tubular assembly external component (equipment) types for drilling, casing/liner and completion assemblies._
 * [TubularMaterialType.1.0.0](reference-data/TubularMaterialType.1.0.0.md) &mdash; _The general or specific description of the material used to make tubular goods (casing, pipe, etc.)_
+* [TubularSectionType.1.0.0](reference-data/TubularSectionType.1.0.0.md) &mdash; _Used to describe the type of tubular sections._
 * [TubularUmbilicalServiceType.1.0.0](reference-data/TubularUmbilicalServiceType.1.0.0.md) &mdash; _Used to describe the service the umbilical is designed for (such as "Standard", "H2S Sour Service",...)._
 * [TubularUmbilicalType.1.0.0](reference-data/TubularUmbilicalType.1.0.0.md) &mdash; _Used to describe the type of tubular umbilical._
 * [UnitOfMeasure.1.0.0](reference-data/UnitOfMeasure.1.0.0.md) &mdash; _Used to describe the unit of measures._
@@ -716,6 +718,7 @@ Total number of schemas in this group-type: 1
 * [WellPlanningWell.1.0.0](master-data/WellPlanningWell.1.0.0.md) &mdash; _Information about a single well. A well is a unique surface location from which wellbores are drilled into the Earth for the purpose of either (1) finding or producing underground resources; or (2) providing services related to the production of underground resources._
 * [WellPlanningWellbore.1.0.0](master-data/WellPlanningWellbore.1.0.0.md) &mdash; _A hole in the ground extending from a point at the earth's surface to the maximum point of penetration._
 * [ActivityCode.1.0.0](reference-data/ActivityCode.1.0.0.md) &mdash; _ActivityCode for Well Construction and Intervention (for L1), Construct well (for L2), Intervene well (for L2), …_
+* [ActivityType.1.0.0](reference-data/ActivityType.1.0.0.md) &mdash; _Used to describe the type of activity the data results - such as RunActivity, PullActivity,..._
 * [AdditiveType.1.0.0](reference-data/AdditiveType.1.0.0.md) &mdash; _Items added to cement slurry or cement spacers, washes and fluids_
 * [BitType.1.0.0](reference-data/BitType.1.0.0.md) &mdash; _The IADC list of Bit Types_
 * [ConventionalCoreType.1.0.0](reference-data/ConventionalCoreType.1.0.0.md) &mdash; _A reference value type for Conventional Cores._
@@ -740,6 +743,7 @@ Total number of schemas in this group-type: 1
 * [RiskHierarchyLevel.1.0.0](reference-data/RiskHierarchyLevel.1.0.0.md) &mdash; _Area within organisation where risks will be most applicable, includes Well-level, Field-level, Region-level, Global-level_
 * [RiskSubCategory.1.0.0](reference-data/RiskSubCategory.1.0.0.md) &mdash; _The reference values for risk sub-categories following the WITSML standard._
 * [SaturationMethodType.1.0.0](reference-data/SaturationMethodType.1.0.0.md) &mdash; _The method used to obtain the saturation measurement values, e.g., Dean Stark, Retort, Karl Fischer._
+* [SectionType.1.0.0](reference-data/SectionType.1.0.0.md) &mdash; _Used to describe the type of sections._
 * [SeismicEnergySourceType.1.0.0](reference-data/SeismicEnergySourceType.1.0.0.md) &mdash; _Seismic energy source, such as Airgun, Vibroseis,  Dynamite, Watergun._
 * [SeismicFaultType.1.0.0](reference-data/SeismicFaultType.1.0.0.md) &mdash; _Geological type of fault geometry, such as Thrust (thr), Reverse (rev), Normal(norm), Strike-slip._
 * [SeismicGeometryType.1.0.0](reference-data/SeismicGeometryType.1.0.0.md) &mdash; _Standard values for the general geometrical layout of the seismic acquisition survey.  This is an hierarchical value.  The top value is like 2D, 3D, 4D, Borehole, Passive.  The second value is like NATS, WATS, Brick, Crosswell._
@@ -750,6 +754,7 @@ Total number of schemas in this group-type: 1
 * [SeismicProcessingStageType.1.0.0](reference-data/SeismicProcessingStageType.1.0.0.md) &mdash; _Describes what main process or workflow manipulated the data before arriving at its current state or that it is as acquired in the field, such as partial processing, migration, modeling result, synthetic model, inversion, phase rotation._
 * [SeismicWaveType.1.0.0](reference-data/SeismicWaveType.1.0.0.md) &mdash; _The observed wave mode type in this trace data set (P, Sv, etc)._
 * [SidewallCoreType.1.0.0](reference-data/SidewallCoreType.1.0.0.md) &mdash; _A reference value type for Sidewall Cores._
+* [TubularComponentType.1.0.0](reference-data/TubularComponentType.1.0.0.md) &mdash; _Specifies the types of components that can be used in a tubular string. These are used to specify the type of component and multiple components are used to define a tubular string (Tubular)._
 * [ValueChainStatusType.1.0.0](reference-data/ValueChainStatusType.1.0.0.md) &mdash; _Phase of the value chain where the custom stratigraphic column has been produced._
 * [VelocityAnalysisMethod.1.0.0](reference-data/VelocityAnalysisMethod.1.0.0.md) &mdash; _Type of algorithm used to derive velocities such as Stacking NMO, Tomography._
 * [VelocityDirectionType.1.0.0](reference-data/VelocityDirectionType.1.0.0.md) &mdash; _Direction or orientation associated with the velocity model such as vertical, dip-azimuth._

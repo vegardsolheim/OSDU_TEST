@@ -15047,7 +15047,35 @@
         "targetGroup": "abstract",
         "type": "composition"
       }
-    ]
+    ],
+    "superseded_by": "reference-data--ActivityType.1.0.1",
+    "superseded_by_latest": "reference-data--ActivityType.1.0.1"
+  },
+  "reference-data--ActivityType.1.0.1": {
+    "DEPRECATED": true,
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "ActivityType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--ActivityType:1.0.1",
+    "relations": [
+      {
+        "cardinality": "1",
+        "isDeprecated": true,
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ],
+    "superseded_by_latest": "reference-data--ActivityType.1.0.1"
   },
   "reference-data--ActualIndicatorType.1.0.0": {
     "DEPRECATED": true,
@@ -20754,7 +20782,35 @@
         "targetGroup": "abstract",
         "type": "composition"
       }
-    ]
+    ],
+    "superseded_by": "reference-data--SectionType.1.0.1",
+    "superseded_by_latest": "reference-data--SectionType.1.0.1"
+  },
+  "reference-data--SectionType.1.0.1": {
+    "DEPRECATED": true,
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "SectionType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--SectionType:1.0.1",
+    "relations": [
+      {
+        "cardinality": "1",
+        "isDeprecated": true,
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ],
+    "superseded_by_latest": "reference-data--SectionType.1.0.1"
   },
   "reference-data--SecuritySchemeType.1.0.0": {
     "dependencies": [
@@ -22017,6 +22073,29 @@
       }
     ]
   },
+  "reference-data--TubularAssemblyActivityType.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "TubularAssemblyActivityType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--TubularAssemblyActivityType:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
   "reference-data--TubularAssemblyStatusType.1.0.0": {
     "dependencies": [
       "AbstractReferenceType.1.0.0"
@@ -22153,7 +22232,40 @@
         "targetGroup": "abstract",
         "type": "composition"
       }
-    ]
+    ],
+    "superseded_by": "reference-data--TubularComponentType.1.1.0",
+    "superseded_by_latest": "reference-data--TubularComponentType.1.1.0"
+  },
+  "reference-data--TubularComponentType.1.1.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "TubularComponentType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "SectionTypeID",
+        "targetEntity": "TubularSectionType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      }
+    ],
+    "superseded_by_latest": "reference-data--TubularComponentType.1.1.0"
   },
   "reference-data--TubularExtCompAttachMechanism.1.0.0": {
     "dependencies": [
@@ -22237,6 +22349,29 @@
       }
     ],
     "kind": "osdu:wks:reference-data--TubularMaterialType:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "reference-data--TubularSectionType.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "TubularSectionType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--TubularSectionType:1.0.0",
     "relations": [
       {
         "cardinality": "1",
@@ -37406,6 +37541,13 @@
       },
       {
         "cardinality": "1",
+        "name": "ActivityTypeID",
+        "targetEntity": "TubularAssemblyActivityType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
         "name": "ArtificialLiftTypeID",
         "targetEntity": "ArtificialLiftType",
         "targetGroup": "reference-data",
@@ -37812,6 +37954,13 @@
         "cardinality": "1",
         "name": "SectionTypeID",
         "targetEntity": "SectionType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "SectionTypeID",
+        "targetEntity": "TubularSectionType",
         "targetGroup": "reference-data",
         "type": "relation"
       },

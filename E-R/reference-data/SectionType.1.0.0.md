@@ -10,7 +10,8 @@ Used to describe the type of sections.
 * Schema status: PUBLISHED
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
-* Reference value workbook [SectionType.1.0.0.xlsx](../../ReferenceValues/Published/SectionType.1.0.0.xlsx)
+* **Superseded by** &rarr; [`osdu:wks:reference-data--SectionType:1.0.1`](SectionType.1.0.1.md)
+* **Migration Guide (M19)** [`osdu:wks:reference-data--SectionType:1.0.0` &rarr; `osdu:wks:reference-data--SectionType:1.0.1`](../../Guides/MigrationGuides/M19/reference-data--SectionType.1.0.0.md)
 * Link to &rarr; [Authoring Schema SectionType.1.0.0.json](../../Authoring/reference-data/SectionType.1.0.0.json)
 * Link to &rarr; [Generated Schema SectionType.1.0.0.json](../../Generated/reference-data/SectionType.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource SectionType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/SectionType.1.0.0.json)
@@ -117,24 +118,25 @@ Used to describe the type of sections.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for SectionType.1.0.0
+# Reference Values for SectionType.1.0.1
 
+* **Note:** The example records refer to a newer schema version SectionType.1.0.1.
 * Status: Published
 * Governance: LOCAL
 * The table below shows all 8 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [SectionType](../../ReferenceValues/Manifests/reference-data/LOCAL/SectionType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [SectionType.1.0.0.xlsx](../../ReferenceValues/Published/SectionType.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [SectionType](../../ReferenceValues/Manifests/reference-data/LOCAL/SectionType.1.0.1.json).
+* Link to the reference value workbook for &rarr; [SectionType.1.0.1.xlsx](../../ReferenceValues/Published/SectionType.1.0.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--SectionType:`|Code|Name|Alias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
-|CasingScraper|CasingScraper|Casing Scraper|-|-|Workbook Published/SectionType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|Casing|Casing|Casing|-|-|Workbook Published/SectionType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|FloatCollar|FloatCollar|Float Collar|-|-|Workbook Published/SectionType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|Hangers|Hangers|Hangers|-|-|Workbook Published/SectionType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|Packer|Packer|Packer|-|-|Workbook Published/SectionType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|PolishedBoreReceptacles|PolishedBoreReceptacles|Polished Bore Receptacles|-|-|Workbook Published/SectionType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|Unknown|Unknown|Unknown|-|-|Workbook Published/SectionType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|WellboreEquipment|WellboreEquipment|Wellbore Equipment|-|-|Workbook Published/SectionType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|CasingScraper|CasingScraper|Casing Scraper|-|-|Workbook ReferenceValues/Published/SectionType.1.0.1.xlsx; commit SHA 3153e45d.|2023-06-13T10:55:49+00:00|
+|Casing|Casing|Casing|-|-|Workbook ReferenceValues/Published/SectionType.1.0.1.xlsx; commit SHA 3153e45d.|2023-06-13T10:55:49+00:00|
+|FloatCollar|FloatCollar|Float Collar|-|-|Workbook ReferenceValues/Published/SectionType.1.0.1.xlsx; commit SHA 3153e45d.|2023-06-13T10:55:49+00:00|
+|Hangers|Hangers|Hangers|-|-|Workbook ReferenceValues/Published/SectionType.1.0.1.xlsx; commit SHA 3153e45d.|2023-06-13T10:55:49+00:00|
+|Packer|Packer|Packer|-|-|Workbook ReferenceValues/Published/SectionType.1.0.1.xlsx; commit SHA 3153e45d.|2023-06-13T10:55:49+00:00|
+|PolishedBoreReceptacles|PolishedBoreReceptacles|Polished Bore Receptacles|-|-|Workbook ReferenceValues/Published/SectionType.1.0.1.xlsx; commit SHA 3153e45d.|2023-06-13T10:55:49+00:00|
+|Unknown|Unknown|Unknown|-|-|Workbook ReferenceValues/Published/SectionType.1.0.1.xlsx; commit SHA 3153e45d.|2023-06-13T10:55:49+00:00|
+|WellboreEquipment|WellboreEquipment|Wellbore Equipment|-|-|Workbook ReferenceValues/Published/SectionType.1.0.1.xlsx; commit SHA 3153e45d.|2023-06-13T10:55:49+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

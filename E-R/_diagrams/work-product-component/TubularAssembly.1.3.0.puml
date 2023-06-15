@@ -72,6 +72,7 @@ class "WellboreTrajectory" <<work-product-component>>
 class "Reference Data Relationships" <<reference-data>> {
 ==
 "data.ActivityTypeID" → ActivityType
+"data.ActivityTypeID" → TubularAssemblyActivityType
 ==
 "data.Artefacts[].RoleID" → ArtefactRole
 ==
