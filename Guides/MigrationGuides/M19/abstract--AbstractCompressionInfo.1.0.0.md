@@ -12,7 +12,7 @@ Changes between [osdu:wks:AbstractCompressionInfo:1.0.0](../../../E-R/abstract/A
 
 |Cumulative Name|Value Type|Title|Description|Migration/Recommendation|
 |-----|-----|-----|-----|-----|
-|CompressedByteCount|string|Compressed Byte Count|The byte cont of the dataset in its compressed state. The value type is string, but it must be convertible to a long integer.|Added property|
+|CompressedByteCount|string|Compressed Byte Count|The byte count of the dataset in its compressed state. The value type is string, but it must be convertible to a long integer.|Added property|
 |UncompressedByteCount|string|Uncompressed Byte Count|The byte count of the dataset prior to compression. The value type is string, but it must be convertible to a long integer.|Added property|
 
 [Back to TOC](#TOC)

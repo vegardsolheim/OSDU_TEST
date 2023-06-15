@@ -5,7 +5,7 @@
 
 |Reference Information|Community Repository|Branch|
 |----|----|----|
-|Repository|url: [https://community.opengroup.org/osdu/data/data-definitions.git](https://community.opengroup.org/osdu/data/data-definitions.git)|Data Definitions : 555-columnbasedtable-description-of-field-columnsize</br>url: [https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git)|
+|Repository|url: [https://community.opengroup.org/osdu/data/data-definitions.git](https://community.opengroup.org/osdu/data/data-definitions.git)|Data Definitions : 557-abstract-technical-assurance-consistency</br>url: [https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git)|
 |Last updated|2023-05-05 13:40:01+00:00|_To be updated manually when publishing to the community repository._|
 |Last changed by|Thomas Gehrmann [slb]|_To be updated manually when publishing to the community repository._|
 |Commit SHA|dfac6d7af6d6c086fcfb11365c0938a2c50b2393|_To be updated manually when publishing to the community repository._|

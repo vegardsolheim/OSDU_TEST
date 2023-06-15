@@ -12,8 +12,8 @@ Changes between [osdu:wks:AbstractColumnBasedTable:1.0.0](../../../E-R/abstract/
 
 |Cumulative Name|Value Type|Title|Description|Migration/Recommendation|
 |-----|-----|-----|-----|-----|
-|ColumnSize|integer|Size of columns|The count of elements in each column, i.e. the number of rows in the ColumnBasedTable. All columns must have the same size, including placeholder values for the undefined cells identified by ColumnValues[].UndefinedValueRows[].|Changes in Description|
-|ColumnValues[].UndefinedValueRows[]|integer|Undefined value rows|The row indexes for which the values are flagged as undefined. The first element has index 0.|Changes in Description|
+|ColumnSize|integer|Size of columns|The count of elements in each column, i.e. the number of rows in the ColumnBasedTable. All columns must have the same size, including placeholder values for the undefined cells identified by ColumnValues[].UndefinedValueRows[].|Changes in: Description|
+|ColumnValues[].UndefinedValueRows[]|integer|Undefined value rows|The row indexes for which the values are flagged as undefined. The first element has index 0.|Changes in: Description|
 
 [Back to TOC](#TOC)
 

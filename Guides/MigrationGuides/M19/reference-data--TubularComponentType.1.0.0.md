@@ -12,7 +12,7 @@ Changes between [osdu:wks:reference-data--TubularComponentType:1.0.0](../../../E
 
 |Cumulative Name|Value Type|Title|Description|Migration/Recommendation|
 |-----|-----|-----|-----|-----|
-|_data_|_object_|_IndividualProperties_|_(No description)_|Changes in Parent Type, Title, Description|
+|_data_|_object_|_IndividualProperties_|_(No description)_|Changes in: Included Schema Fragment Version, Title, Description|
 |data.SectionTypeID &rarr; [TubularSectionType](../../../E-R/reference-data/TubularSectionType.1.0.0.md)|string|Section Type ID|The tubular section type this tubular component belongs to.|Added property|
 
 [Back to TOC](#TOC)
