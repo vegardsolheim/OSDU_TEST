@@ -39,7 +39,7 @@ abstract "UnacceptableUsage[]" <<nested array>>
 
 class "Reference Data Relationships" <<reference-data>> {
 ==
-"data.AcceptableUsage[].DataQualityRuleSetID" → QualityDataRuleSet
+"data.AcceptableUsage[].DataQualityRuleSetID" → DataQualityRuleSet
 "data.AcceptableUsage[].QualityDataRuleSetID" → QualityDataRuleSet
 "data.AcceptableUsage[].ValueChainStatusTypeID" → ValueChainStatusType
 "data.AcceptableUsage[].WorkflowPersona" → WorkflowPersonaType
@@ -53,7 +53,7 @@ class "Reference Data Relationships" <<reference-data>> {
 ==
 "data.TechnicalAssuranceTypeID" → TechnicalAssuranceType
 ==
-"data.UnacceptableUsage[].DataQualityRuleSetID" → QualityDataRuleSet
+"data.UnacceptableUsage[].DataQualityRuleSetID" → DataQualityRuleSet
 "data.UnacceptableUsage[].QualityDataRuleSetID" → QualityDataRuleSet
 "data.UnacceptableUsage[].ValueChainStatusTypeID" → ValueChainStatusType
 "data.UnacceptableUsage[].WorkflowPersona" → WorkflowPersonaType

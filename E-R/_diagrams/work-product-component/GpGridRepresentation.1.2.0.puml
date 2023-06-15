@@ -135,7 +135,7 @@ class "Reference Data Relationships" <<reference-data>> {
 "data.SpatialPoint.SpatialGeometryTypeID" → SpatialGeometryType
 "data.SpatialPoint.SpatialParameterTypeID" → SpatialParameterType
 ==
-"data.TechnicalAssurances[].AcceptableUsage[].DataQualityRuleSetID" → QualityDataRuleSet
+"data.TechnicalAssurances[].AcceptableUsage[].DataQualityRuleSetID" → DataQualityRuleSet
 "data.TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID" → QualityDataRuleSet
 "data.TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID" → ValueChainStatusType
 "data.TechnicalAssurances[].AcceptableUsage[].WorkflowPersona" → WorkflowPersonaType
@@ -149,7 +149,7 @@ class "Reference Data Relationships" <<reference-data>> {
 ==
 "data.TechnicalAssurances[].TechnicalAssuranceTypeID" → TechnicalAssuranceType
 ==
-"data.TechnicalAssurances[].UnacceptableUsage[].DataQualityRuleSetID" → QualityDataRuleSet
+"data.TechnicalAssurances[].UnacceptableUsage[].DataQualityRuleSetID" → DataQualityRuleSet
 "data.TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID" → QualityDataRuleSet
 "data.TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID" → ValueChainStatusType
 "data.TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona" → WorkflowPersonaType

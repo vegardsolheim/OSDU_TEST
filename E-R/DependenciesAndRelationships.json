@@ -2546,7 +2546,7 @@
       {
         "cardinality": "*",
         "name": "AcceptableUsage[].DataQualityRuleSetID",
-        "targetEntity": "QualityDataRuleSet",
+        "targetEntity": "DataQualityRuleSet",
         "targetGroup": "reference-data",
         "type": "relation"
       },
@@ -2602,7 +2602,7 @@
       {
         "cardinality": "*",
         "name": "UnacceptableUsage[].DataQualityRuleSetID",
-        "targetEntity": "QualityDataRuleSet",
+        "targetEntity": "DataQualityRuleSet",
         "targetGroup": "reference-data",
         "type": "relation"
       },
@@ -10310,7 +10310,7 @@
   },
   "master-data--Reservoir.0.0.0": {
     "dependencies": [
-      "AbstractMaster.1.1.0"
+      "AbstractMaster.1.2.0"
     ],
     "entity_name": "Reservoir",
     "group": "master-data",
@@ -10320,7 +10320,7 @@
       {
         "cardinality": "1",
         "name": "allOf",
-        "targetEntity": "AbstractMaster.1.1.0",
+        "targetEntity": "AbstractMaster.1.2.0",
         "targetGroup": "abstract",
         "type": "composition"
       }
@@ -10328,7 +10328,7 @@
   },
   "master-data--ReservoirSegment.0.0.0": {
     "dependencies": [
-      "AbstractMaster.1.1.0"
+      "AbstractMaster.1.2.0"
     ],
     "entity_name": "ReservoirSegment",
     "group": "master-data",
@@ -10338,7 +10338,7 @@
       {
         "cardinality": "1",
         "name": "allOf",
-        "targetEntity": "AbstractMaster.1.1.0",
+        "targetEntity": "AbstractMaster.1.2.0",
         "targetGroup": "abstract",
         "type": "composition"
       },

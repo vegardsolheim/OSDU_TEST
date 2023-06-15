@@ -115,7 +115,9 @@ Prospect  →  TechnicalAssurances[].Reviewers[].OrganisationID
 ReferenceLevel  →  NameAliases[].DefinitionOrganisationID
 ReferenceLevel  →  TechnicalAssurances[].Reviewers[].OrganisationID
 Reservoir  →  NameAliases[].DefinitionOrganisationID
+Reservoir  →  TechnicalAssurances[].Reviewers[].OrganisationID
 ReservoirSegment  →  NameAliases[].DefinitionOrganisationID
+ReservoirSegment  →  TechnicalAssurances[].Reviewers[].OrganisationID
 Rig  →  NameAliases[].DefinitionOrganisationID
 Rig  →  TechnicalAssurances[].Reviewers[].OrganisationID
 RigUtilization  →  NameAliases[].DefinitionOrganisationID

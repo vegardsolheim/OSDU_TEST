@@ -176,6 +176,16 @@ ReferenceLevel  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersonaType
 ReferenceLevel  →  TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID
 ReferenceLevel  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona
 ReferenceLevel  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersonaTypeID
+Reservoir  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
+Reservoir  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersonaTypeID
+Reservoir  →  TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID
+Reservoir  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona
+Reservoir  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersonaTypeID
+ReservoirSegment  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
+ReservoirSegment  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersonaTypeID
+ReservoirSegment  →  TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID
+ReservoirSegment  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona
+ReservoirSegment  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersonaTypeID
 Rig  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
 Rig  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersonaTypeID
 Rig  →  TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID

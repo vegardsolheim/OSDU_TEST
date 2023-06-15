@@ -86,6 +86,10 @@ Prospect  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
 Prospect  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
 ReferenceLevel  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
 ReferenceLevel  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
+Reservoir  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
+Reservoir  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
+ReservoirSegment  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
+ReservoirSegment  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
 Rig  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
 Rig  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
 RigUtilization  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
