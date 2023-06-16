@@ -62,17 +62,24 @@ class "AnyWorkProduct" <<work-product>>
 "DataQuality" --> "1" "AnyWorkProduct" : "EvaluatedRecordID"
 class "AnyWorkProductComponent" <<work-product-component>>
 "DataQuality" --> "1" "AnyWorkProductComponent" : "EvaluatedRecordID"
+class "DataQuality" <<work-product-component>>
+abstract "AcceptableUsage[]" <<nested array>>
+"TechnicalAssurances[]" *-- "*" "AcceptableUsage[]"
+"AcceptableUsage[]" --> "1" "DataQuality" : "DataQualityID"
+abstract "UnacceptableUsage[]" <<nested array>>
+"TechnicalAssurances[]" *-- "*" "UnacceptableUsage[]"
+"UnacceptableUsage[]" --> "1" "DataQuality" : "DataQualityID"
 
 class "Reference Data Relationships" <<reference-data>> {
 ==
 "data.Artefacts[].RoleID" → ArtefactRole
 ==
-"data.DataRuleSetID" → QualityDataRuleSet
+"data.DataQualityRuleSetID" → DataQualityRuleSet
 ==
 "data.DataRules[].AssessmentResults[].AssessmentStateID" → QualityAssessmentState
 ==
+"data.DataRules[].DataQualityRuleID" → DataQualityRule
 "data.DataRules[].DataRuleDimensionTypeID" → DataRuleDimensionType
-"data.DataRules[].DataRuleID" → QualityDataRule
 "data.DataRules[].DataRulePurposeTypeID" → DataRulePurposeType
 "data.DataRules[].StatusID" → QualityDataRuleStatus
 ==
@@ -110,10 +117,13 @@ class "Reference Data Relationships" <<reference-data>> {
 "data.SpatialPoint.SpatialGeometryTypeID" → SpatialGeometryType
 "data.SpatialPoint.SpatialParameterTypeID" → SpatialParameterType
 ==
+"data.TechnicalAssurances[].AcceptableUsage[].DataQualityRuleSetID" → DataQualityRuleSet
 "data.TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID" → QualityDataRuleSet
 "data.TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID" → ValueChainStatusType
 "data.TechnicalAssurances[].AcceptableUsage[].WorkflowPersona" → WorkflowPersonaType
+"data.TechnicalAssurances[].AcceptableUsage[].WorkflowPersonaTypeID" → WorkflowPersonaType
 "data.TechnicalAssurances[].AcceptableUsage[].WorkflowUsage" → WorkflowUsageType
+"data.TechnicalAssurances[].AcceptableUsage[].WorkflowUsageTypeID" → WorkflowUsageType
 ==
 "data.TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID" → DataGovernanceRoleType
 "data.TechnicalAssurances[].Reviewers[].RoleTypeID" → ContactRoleType
@@ -121,10 +131,13 @@ class "Reference Data Relationships" <<reference-data>> {
 ==
 "data.TechnicalAssurances[].TechnicalAssuranceTypeID" → TechnicalAssuranceType
 ==
+"data.TechnicalAssurances[].UnacceptableUsage[].DataQualityRuleSetID" → DataQualityRuleSet
 "data.TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID" → QualityDataRuleSet
 "data.TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID" → ValueChainStatusType
 "data.TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona" → WorkflowPersonaType
+"data.TechnicalAssurances[].UnacceptableUsage[].WorkflowPersonaTypeID" → WorkflowPersonaType
 "data.TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage" → WorkflowUsageType
+"data.TechnicalAssurances[].UnacceptableUsage[].WorkflowUsageTypeID" → WorkflowUsageType
 }
 "DataQuality" .up.> "Reference Data Relationships"
 abstract "AbstractWPCGroupType" <<Abstraction>>

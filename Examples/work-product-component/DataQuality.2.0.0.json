@@ -80,17 +80,19 @@
         ],
         "AcceptableUsage": [
           {
-            "WorkflowUsage": "namespace:reference-data--WorkflowUsageType:SeismicProcessing:",
-            "WorkflowPersona": "namespace:reference-data--WorkflowPersonaType:SeismicProcessor:",
-            "QualityDataRuleSetID": "namespace:reference-data--QualityDataRuleSet:SeismicProcessingQCRuleSet:",
+            "WorkflowUsageTypeID": "namespace:reference-data--WorkflowUsageType:SeismicProcessing:",
+            "WorkflowPersonaTypeID": "namespace:reference-data--WorkflowPersonaType:SeismicProcessor:",
+            "DataQualityRuleSetID": "namespace:reference-data--DataQualityRuleSet:SeismicProcessingQCRuleSet:",
+            "DataQualityID": "namespace:work-product-component--DataQuality:6a433d16-07c8-4f4d-9ddc-5608e2ec4234:1562066077849221",
             "ValueChainStatusTypeID": "namespace:reference-data--ValueChainStatusType:Exploration:"
           }
         ],
         "UnacceptableUsage": [
           {
-            "WorkflowUsage": "namespace:reference-data--WorkflowUsageType:SeismicInterpretation:",
-            "WorkflowPersona": "namespace:reference-data--WorkflowPersonaType:SeismicInterpreter:",
-            "QualityDataRuleSetID": "namespace:reference-data--QualityDataRuleSet:SeismicInterpretationQCRuleSet:",
+            "WorkflowUsageTypeID": "namespace:reference-data--WorkflowUsageType:SeismicInterpretation:",
+            "WorkflowPersonaTypeID": "namespace:reference-data--WorkflowPersonaType:SeismicInterpreter:",
+            "DataQualityRuleSetID": "namespace:reference-data--DataQualityRuleSet:SeismicInterpretationQCRuleSet:",
+            "DataQualityID": "namespace:work-product-component--DataQuality:d79bf97c-ff7c-4b82-89b5-c88520c15017:1562066009929332",
             "ValueChainStatusTypeID": "namespace:reference-data--ValueChainStatusType:FieldDevelopment:"
           }
         ],
@@ -333,11 +335,11 @@
       "urn://wddms-3/uuid:20840361-adc0-4842-999b-5639bd07bb38"
     ],
     "EvaluatedKind": "osdu:wks:group-type--EntityType:2",
-    "DataRuleSetID": "namespace:reference-data--QualityDataRuleSet:SomeUniqueQualityDataRuleSetID:",
+    "DataQualityRuleSetID": "namespace:reference-data--DataQualityRuleSet:VendorNamespace.SourceRockScreening:",
     "StartDateTime": "2020-02-13T09:13:15.55Z",
     "DataRules": [
       {
-        "DataRuleID": "namespace:reference-data--QualityDataRule:If%20the%20well%20status%20indicates%20production%2C%20the%20on-production%20date%20must%20not%20be%20null:",
+        "DataQualityRuleID": "namespace:reference-data--DataQualityRule:VendorNamespace.ConsistencySourcePotential:",
         "DataRulePurposeTypeID": "namespace:reference-data--DataRulePurposeType:Error:",
         "DataRuleStatement": "Example Data Rule Statement",
         "Weight": 12345.6,

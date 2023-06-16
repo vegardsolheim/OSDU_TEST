@@ -24,7 +24,7 @@ skinparam class {
 }
 package "QualityDataRuleSet Referenced-by View" <<rectangle>>
 {
-class "<size:24>QualityDataRuleSet</size>" as QualityDataRuleSet <<reference-data>>
+class "<size:16>QualityDataRuleSet</size>" as QualityDataRuleSet <<reference-data>>
 left to right direction
 class "QualityDataRuleSet" <<reference-data>>
 package "abstract Entities" as Abstract <<frame>>
@@ -273,14 +273,7 @@ class "QualityDataRuleSet" <<reference-data>> {
 DataRuleSetIDs[]
 }
 }
-package "work-product-component Entities" as WorkProductComponent <<frame>>
-{
-class "DataQuality" <<work-product-component>> {
-DataRuleSetID
-}
-}
 "Abstract" -->  "QualityDataRuleSet"
 "ReferenceData" -->  "QualityDataRuleSet"
-"WorkProductComponent" -->  "QualityDataRuleSet"
 }
 @enduml

@@ -142,15 +142,15 @@
               "example": "osdu:wks:group-type--EntityType:2",
               "pattern": "^[\\w\\-\\.]+:[\\w\\-\\.]+:[\\w\\-\\.]+:([0-9]+)?(\\.)?([0-9]+)?(\\.)?([0-9]+)?$"
             },
-            "DataRuleSetID": {
+            "DataQualityRuleSetID": {
               "type": "string",
-              "title": "Data Rule Set ID",
-              "description": "The QualityDataRuleSet aggregating other rule sets and/or individual QualityDataRule instances, individually weighted in the context of the QualityDataRuleSet. From version 2.1.0 on this property is practically mandatory.",
-              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-QualityDataRuleSet:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+              "title": "Data Quality Rule Set ID",
+              "description": "The DataQualityRuleSet aggregating other rule sets and/or individual DataQualityRule instances, individually weighted in the context of the DataQualityRuleSet. This property is practically mandatory.",
+              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-DataQualityRuleSet:[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "x-osdu-relationship": [
                 {
                   "GroupType": "reference-data",
-                  "EntityType": "QualityDataRuleSet"
+                  "EntityType": "DataQualityRuleSet"
                 }
               ]
             },
@@ -170,15 +170,15 @@
                 "title": "DataRule",
                 "description": "The QualityDataRule and the QualityDataRule properties captured at the time of assessment.",
                 "properties": {
-                  "DataRuleID": {
+                  "DataQualityRuleID": {
                     "type": "string",
-                    "title": "Data Rule ID",
-                    "description": "The reference to the individual QualityDataRule record ID, mandatory.",
-                    "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-QualityDataRule:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                    "title": "Data Quality Rule ID",
+                    "description": "The reference to the individual DataQualityRule record ID, mandatory.",
+                    "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-DataQualityRule:[\\w\\-\\.\\:\\%]+:[0-9]*$",
                     "x-osdu-relationship": [
                       {
                         "GroupType": "reference-data",
-                        "EntityType": "QualityDataRule"
+                        "EntityType": "DataQualityRule"
                       }
                     ]
                   },
@@ -266,14 +266,14 @@
                         },
                         "ExtensionProperties": {
                           "type": "object",
-                          "description": "An extension point to add parameters, which are not searchable."
+                          "description": "An extension point to add properties, which are not searchable."
                         }
                       }
                     }
                   }
                 },
                 "required": [
-                  "DataRuleID"
+                  "DataQualityRuleID"
                 ]
               }
             },
@@ -331,6 +331,9 @@
               }
             }
           },
+          "required": [
+            "DataQualityRuleSetID"
+          ],
           "title": "IndividualProperties"
         },
         {

@@ -267,7 +267,14 @@ WellboreTrajectory  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRule
 WellboreTrajectory  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
 }
 }
+package "reference-data Entities" as ReferenceData <<frame>>
+{
+class "QualityDataRuleSet" <<reference-data>> {
+DataRuleSetIDs[]
+}
+}
 "Abstract" -->  "QualityDataRuleSet"
+"ReferenceData" -->  "QualityDataRuleSet"
 abstract "AbstractReferenceType" <<Abstraction>>
 "QualityDataRuleSet" -right-|>  "AbstractReferenceType"
 }

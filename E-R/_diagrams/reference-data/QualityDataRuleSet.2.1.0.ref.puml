@@ -24,7 +24,7 @@ skinparam class {
 }
 package "QualityDataRuleSet Referenced-by View" <<rectangle>>
 {
-class "<size:24>QualityDataRuleSet</size>" as QualityDataRuleSet <<reference-data>>
+class "<size:16>QualityDataRuleSet</size>" as QualityDataRuleSet <<reference-data>>
 left to right direction
 class "QualityDataRuleSet" <<reference-data>>
 package "abstract Entities" as Abstract <<frame>>
@@ -89,6 +89,10 @@ Prospect  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
 Prospect  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
 ReferenceLevel  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
 ReferenceLevel  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
+Reservoir  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
+Reservoir  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
+ReservoirSegment  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
+ReservoirSegment  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
 Rig  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
 Rig  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
 RigUtilization  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
@@ -239,6 +243,8 @@ TubularAssembly  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSet
 TubularAssembly  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
 TubularComponent  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
 TubularComponent  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
+TubularExternalComponent  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
+TubularExternalComponent  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
 TubularUmbilical  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
 TubularUmbilical  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
 UnsealedSurfaceFramework  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
@@ -267,15 +273,8 @@ class "QualityDataRuleSet" <<reference-data>> {
 DataRuleSetIDs[]
 }
 }
-package "work-product-component Entities" as WorkProductComponent <<frame>>
-{
-class "DataQuality" <<work-product-component>> {
-DataRuleSetID
-}
-}
 "Abstract" -->  "QualityDataRuleSet"
 "ReferenceData" -->  "QualityDataRuleSet"
-"WorkProductComponent" -->  "QualityDataRuleSet"
 abstract "AbstractReferenceType" <<Abstraction>>
 "QualityDataRuleSet" -right-|>  "AbstractReferenceType"
 }

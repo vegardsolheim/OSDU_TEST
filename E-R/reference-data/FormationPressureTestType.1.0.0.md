@@ -157,6 +157,7 @@ FIT, LOT, XLOT etc. Proposed reference values: Formation Integrity Test, Leak Of
 | Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
 | Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.3.0](../work-product-component/DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
+| Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [EvaluationPlan.1.0.0](../master-data/EvaluationPlan.1.0.0.md) | FormationIntegrityEvaluations[].PressureTestType | many (as array) |  |
 | Referred to by | [EvaluationPlan.1.1.0](../master-data/EvaluationPlan.1.1.0.md) | FormationIntegrityEvaluations[].PressureTestType | many (as array) |  |
 | Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
