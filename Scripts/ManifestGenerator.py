@@ -46,6 +46,7 @@ class RvConstants(object):
     MANIFESTS = 'Manifests'
     RESOURCES = 'Resources'
     IOGP = 'IOGP'
+    CRS_CT = 'CRS_CT'
     CHANGE_LOGS = 'ChangeLogs'
     COMPARE_TO_AREA = 'CompareToArea'
     ROOT = Constants.SCHEMA_ROOT  # os.path.abspath(os.path.dirname(__file__))
@@ -93,10 +94,9 @@ class RvConstants(object):
     # exclusions
     EXCLUDED_COLUMNS = ['Action', 'Comment (COMPANY: insert comment)', 'State', '(COMMENTS: insert comment)',
                         META_KEY, 'Comment']
-    OSDU_CRS_CT_CATALOG_XLS = 'CRS_CT_EBCRS_list_OSDU.xlsx'
     EXCEPTION_WORKBOOKS = ['UnitOfMeasureConfiguration.1.0.0.xlsx']
     UOM_CONFIG = EXCEPTION_WORKBOOKS[0]
-    EXCLUDED_WORKBOOKS = ['Validation.1.0.0.xlsx', 'Issues-' + OSDU_CRS_CT_CATALOG_XLS, *EXCEPTION_WORKBOOKS]
+    EXCLUDED_WORKBOOKS = ['Validation.1.0.0.xlsx', 'Issues-' + Constants.OSDU_CRS_CT_CATALOG_XLS, *EXCEPTION_WORKBOOKS]
     ACTION = EXCLUDED_COLUMNS[0]
     STATE = EXCLUDED_COLUMNS[2]
     DO_NOT_ADD = ['Rejected', 'Deferred', 'Skip', 'Remove']
@@ -533,7 +533,7 @@ class TypeCatalog(object):
         return [kind.split(':')[0].split(RvConstants.GROUP_TYPE_SEPARATOR)[-1] for kind in self.__types.keys()]
 
     def governance_model(self, kind: str) -> str:
-        if RvConstants.OSDU_CRS_CT_CATALOG_XLS.replace('.xlsx', '') in kind:
+        if Constants.OSDU_CRS_CT_CATALOG_XLS.replace('.xlsx', '') in kind:
             t = self.__types.get(RvConstants.REF_DATA + RvConstants.GROUP_TYPE_SEPARATOR + 'CoordinateReferenceSystem')
         else:
             t = self.__types.get(kind)
@@ -1316,20 +1316,24 @@ class ReferenceCatalogs(object):
 
     @staticmethod
     def __update_migration_guides(local_path: str, community_path: str):
+        if RvConstants.CRS_CT in local_path:
+            return   # skip the merged file.
         entity = Constants.entity_from_file_path(local_path)
         old_kind = Constants.kind_from_file_path(community_path)
         new_kind = Constants.kind_from_file_path(local_path)
         MigrationGuide(old_kind, new_kind)
         gt = old_kind.split(':')[2].split(Constants.SEPARATOR_UNESCAPED)[0]
         en = old_kind.split(':')[2].split(Constants.SEPARATOR_UNESCAPED)[-1]
-        sv = old_kind.split(':')[3]
-        md_path = os.path.join(Constants.SCHEMA_ROOT, *Constants.ER_FOLDER, gt, f'{en}.{sv}.md')
+        sv = old_kind.split(':')[3] if len(old_kind.split(':')) == 4 else ''
+        fn = f'{en}.{sv}' if sv else en
+        md_path = os.path.join(Constants.SCHEMA_ROOT, *Constants.ER_FOLDER, gt, f'{fn}.md')
         MigrationGuide.update_guide(entity, md_path, force=True)
 
     @staticmethod
     def look_up(catalog: str, value: str) -> str:
         result = value
-        if catalog not in ReferenceCatalogs.IGNORE_PS and catalog.endswith('ID') and '|' not in value:
+        if isinstance(value, str) and \
+                catalog not in ReferenceCatalogs.IGNORE_PS and catalog.endswith('ID') and '|' not in value:
             ct = catalog.split('.')[-1][:-2]
             if ct in ReferenceCatalogs.FILES:
                 if ct not in ReferenceCatalogs.OTHER_CATALOGS:
@@ -1535,7 +1539,8 @@ class ManifestGenerator(object):
                     self.__create_manifest_records(reader, m_file, d[RvConstants.SHA])
                     print(f'Generated {os.path.basename(m_file)}.')
                     Logger.stage_info_pop()
-                elif RvConstants.OSDU_CRS_CT_CATALOG_XLS.replace(Constants.EXCEL_EXTENSION, '') in path:
+                elif Constants.OSDU_CRS_CT_CATALOG_XLS.replace(Constants.EXCEL_EXTENSION, '') in path or \
+                        'Coordinate' in path:
                     Logger.stage_info_push('Copying CRS Catalog')
                     self.entity = key.replace(Constants.EXCEL_EXTENSION, '')
                     m_file = self.__set_up_manifest_file_path(data)
@@ -1570,7 +1575,7 @@ class ManifestGenerator(object):
 
     def __manifest_last_modified(self, versioned_entity: str) -> datetime.datetime:
         m_file = self.__determine_manifest_path(versioned_entity)
-        return datetime.datetime.fromtimestamp(os.path.getctime(m_file), timezone.utc) if \
+        return datetime.datetime.fromtimestamp(os.path.getmtime(m_file), timezone.utc) if \
             os.path.exists(m_file) else \
             datetime.datetime(year=datetime.MINYEAR, month=1, day=1, hour=00, minute=0, second=0, tzinfo=pytz.UTC)
 
@@ -1610,7 +1615,7 @@ class ManifestGenerator(object):
         return m_file
 
     def __copy_from_iogp_resources(self, path: str):
-        if RvConstants.OSDU_CRS_CT_CATALOG_XLS.replace(Constants.EXCEL_EXTENSION, '') in path:
+        if Constants.OSDU_CRS_CT_CATALOG_XLS.replace(Constants.EXCEL_EXTENSION, '') in path:
             return
         fn = os.path.basename(path)
         src = os.path.join(Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES,
@@ -2056,7 +2061,7 @@ class ManifestGenerator(object):
     @staticmethod
     def __find_manifest(search: str) -> list:
         found = []
-        if RvConstants.OSDU_CRS_CT_CATALOG_XLS in search:
+        if Constants.OSDU_CRS_CT_CATALOG_XLS in search:
             return ['See CoordinateReferenceSystem,<br>see CoordinateTransformation']
         path = os.path.join(Constants.REFERENCE_VALUES_REPO, RvConstants.MANIFESTS)
         search_for = os.path.basename(search)
@@ -2112,14 +2117,14 @@ class ManifestGenerator(object):
         d = None
         folder = None
         for k, v in data.items():
-            if RvConstants.OSDU_CRS_CT_CATALOG_XLS in v.get(RvConstants.PATH, ''):
+            if Constants.OSDU_CRS_CT_CATALOG_XLS in v.get(RvConstants.PATH, ''):
                 d = v
                 folder = k
                 break
         if d is not None:  # overwrite the date by the CRS_CT.json last change
             seq = Utility.load_json(self.ingestion_seq_path)
             for one_type in seq:
-                if one_type.get(RvConstants.SYS_KIND, '') == 'CRS_CT':
+                if one_type.get(RvConstants.SYS_KIND, '') == RvConstants.CRS_CT:
                     if lcd := one_type.get('LastCommitDate'):
                         d['date'] = datetime.datetime.fromisoformat(lcd).astimezone(pytz.utc).isoformat()
         return exceptional, d, folder
@@ -2127,7 +2132,7 @@ class ManifestGenerator(object):
     def __coordinate_catalog_exceptions(self, d: dict, folder: str) -> Tuple[bool, Union[dict, None], Union[str, None]]:
         path = d.get(RvConstants.PATH, '')
         exceptional = True
-        for k, v in self.data.get(RvConstants.OSDU_CRS_CT_CATALOG_XLS, {}).items():
+        for k, v in self.data.get(Constants.OSDU_CRS_CT_CATALOG_XLS, {}).items():
             d = copy.deepcopy(v)
             folder = k
             if manifests := self.__find_manifest(path):
@@ -2179,6 +2184,9 @@ class ManifestGenerator(object):
             else:
                 sha = src[:-1].split(' ')[-1]
             cdt = self.scanner.commit_lut.get(sha)
+            if not cdt:
+                if commit := self.scanner.repo.commit(sha):
+                    cdt = commit.committed_datetime.astimezone(pytz.UTC)
         if cdt is not None:
             record[RvConstants.SYS_DATA][RvConstants.COMMIT_DATE] = cdt.isoformat()
 

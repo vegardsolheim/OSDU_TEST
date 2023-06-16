@@ -194,7 +194,7 @@ A legal or administrative body, institution, or company, or any of its divisions
 | Referred to by | [DataQuality.1.0.0](../work-product-component/DataQuality.1.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.1.0](../work-product-component/DataQuality.1.1.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
-| Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
+| Referred to by | [DataQuality.1.3.0](../work-product-component/DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [FluidsProgram.1.0.0](FluidsProgram.1.0.0.md) | FluidsSupplierID | one |  |
 | Referred to by | [FluidsProgram.1.1.0](FluidsProgram.1.1.0.md) | FluidsSupplierID | one |  |
 | Referred to by | [FluidsReport.1.0.0](FluidsReport.1.0.0.md) | Fluid[].CompanyID | many (as array) |  |
@@ -290,6 +290,8 @@ A legal or administrative body, institution, or company, or any of its divisions
 | Referred to by | [TubularComponent.1.1.0](../work-product-component/TubularComponent.1.1.0.md) | SupplierID | one |  |
 | Referred to by | [TubularComponent.1.2.0](../work-product-component/TubularComponent.1.2.0.md) | ManufacturerID | one |  |
 | Referred to by | [TubularComponent.1.2.0](../work-product-component/TubularComponent.1.2.0.md) | SupplierID | one |  |
+| Referred to by | [TubularComponent.1.3.0](../work-product-component/TubularComponent.1.3.0.md) | ManufacturerID | one |  |
+| Referred to by | [TubularComponent.1.3.0](../work-product-component/TubularComponent.1.3.0.md) | SupplierID | one |  |
 | Referred to by | [WellboreTrajectory.1.0.0](../work-product-component/WellboreTrajectory.1.0.0.md) | ServiceCompanyID | one |  |
 | Referred to by | [WellboreTrajectory.1.1.0](../work-product-component/WellboreTrajectory.1.1.0.md) | ServiceCompanyID | one |  |
 | Referred to by | [WellboreTrajectory.1.1.0](../work-product-component/WellboreTrajectory.1.1.0.md) | CompanyID | one |  |

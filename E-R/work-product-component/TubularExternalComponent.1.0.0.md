@@ -9,6 +9,8 @@ An External Component aka Jewellery is any equipment attached to the outside of 
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--TubularExternalComponent:1.0.0`
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
+* **Superseded by** &rarr; [`osdu:wks:work-product-component--TubularExternalComponent:1.1.0`](TubularExternalComponent.1.1.0.md)
+* **Migration Guide (M19)** [`osdu:wks:work-product-component--TubularExternalComponent:1.0.0` &rarr; `osdu:wks:work-product-component--TubularExternalComponent:1.1.0`](../../Guides/MigrationGuides/M19/work-product-component--TubularExternalComponent.1.0.0.md)
 * Link to &rarr; Proposal workbook [TubularExternalComponent.1.0.0.xlsx](../../Proposals/work-product-component/TubularExternalComponent.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema TubularExternalComponent.1.0.0.json](../../Authoring/work-product-component/TubularExternalComponent.1.0.0.json)
 * Link to &rarr; [Generated Schema TubularExternalComponent.1.0.0.json](../../Generated/work-product-component/TubularExternalComponent.1.0.0.json)
@@ -180,7 +182,7 @@ An External Component aka Jewellery is any equipment attached to the outside of 
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.ParentWellboreID &rarr; [Wellbore](../master-data/Wellbore.1.4.0.md)| |string|required|Parent Wellbore Identifier|Identifier of the Parent Wellbore|<code>^[\w\-\.]+:master-data\-\-Wellbore:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Wellbore](../master-data/Wellbore.1.4.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:master-data--Wellbore:100000040217:|
-|data.ParentAssemblyID &rarr; [TubularAssembly](TubularAssembly.1.2.0.md)| |string|required|Parent Tubular Assembly Identifier|Identifier of the Parent Tubular Assembly|<code>^[\w\-\.]+:work-product-component\-\-TubularAssembly:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [TubularAssembly](TubularAssembly.1.2.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:work-product-component--TubularAssembly:100000040217.abcde:|
+|data.ParentAssemblyID &rarr; [TubularAssembly](TubularAssembly.1.3.0.md)| |string|required|Parent Tubular Assembly Identifier|Identifier of the Parent Tubular Assembly|<code>^[\w\-\.]+:work-product-component\-\-TubularAssembly:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [TubularAssembly](TubularAssembly.1.3.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:work-product-component--TubularAssembly:100000040217.abcde:|
 |data.ExternalComponentTypeID &rarr; [TubularExtCompType](../reference-data/TubularExtCompType.1.0.0.md)| |string|optional|External Component Type Identifier|Identifier of the External Component Type|<code>^[\w\-\.]+:reference-data\-\-TubularExtCompType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [TubularExtCompType](../reference-data/TubularExtCompType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--TubularExtCompType:BowCentralizer:|
 |data.Description| |string|optional|Description|External Component Description|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|Bow Centralizers|
 |data.NumberOfItems| |integer|optional|Number of Items|Number of Items|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|1767|
@@ -217,7 +219,7 @@ An External Component aka Jewellery is any equipment attached to the outside of 
 | Referred to by | [DataQuality.1.0.0](DataQuality.1.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.1.0](DataQuality.1.1.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.2.0](DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
-| Referred to by | [DataQuality.2.0.0](DataQuality.2.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
+| Referred to by | [DataQuality.1.3.0](DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.1.0](GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.2.0](GenericImage.1.2.0.md) | AssociatedObjectID | one | Untyped relationship |

@@ -64,6 +64,8 @@ PlannedCementJob  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeI
 Play  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 Prospect  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 ReferenceLevel  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
+Reservoir  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
+ReservoirSegment  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 Rig  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 RigUtilization  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 Risk  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
@@ -140,6 +142,7 @@ SubRepresentation  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleType
 TimeSeries  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 TubularAssembly  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 TubularComponent  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
+TubularExternalComponent  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 TubularUmbilical  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 UnsealedSurfaceFramework  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 UnstructuredColumnLayerGridRepresentation  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID

@@ -146,6 +146,8 @@ CorePreservationType  →  NameAlias[].DefinitionOrganisationID
 Currency  →  NameAlias[].DefinitionOrganisationID
 CurveSampleType  →  NameAlias[].DefinitionOrganisationID
 DataGovernanceRoleType  →  NameAlias[].DefinitionOrganisationID
+DataQualityRule  →  NameAlias[].DefinitionOrganisationID
+DataQualityRuleSet  →  NameAlias[].DefinitionOrganisationID
 DataRuleDimensionType  →  NameAlias[].DefinitionOrganisationID
 DataRulePurposeType  →  NameAlias[].DefinitionOrganisationID
 DepositionGeometryType  →  NameAlias[].DefinitionOrganisationID
@@ -348,6 +350,7 @@ TectonicSettingType  →  NameAlias[].DefinitionOrganisationID
 TestSubType  →  NameAlias[].DefinitionOrganisationID
 TestType  →  NameAlias[].DefinitionOrganisationID
 TrajectoryStationPropertyType  →  NameAlias[].DefinitionOrganisationID
+TubularAssemblyActivityType  →  NameAlias[].DefinitionOrganisationID
 TubularAssemblyStatusType  →  NameAlias[].DefinitionOrganisationID
 TubularAssemblyType  →  NameAlias[].DefinitionOrganisationID
 TubularComponentConnectionType  →  NameAlias[].DefinitionOrganisationID
@@ -358,6 +361,7 @@ TubularExtCompAttachMechanism  →  NameAlias[].DefinitionOrganisationID
 TubularExtCompAttachPattern  →  NameAlias[].DefinitionOrganisationID
 TubularExtCompType  →  NameAlias[].DefinitionOrganisationID
 TubularMaterialType  →  NameAlias[].DefinitionOrganisationID
+TubularSectionType  →  NameAlias[].DefinitionOrganisationID
 TubularUmbilicalServiceType  →  NameAlias[].DefinitionOrganisationID
 TubularUmbilicalType  →  NameAlias[].DefinitionOrganisationID
 UnitOfMeasure  →  NameAlias[].DefinitionOrganisationID
@@ -450,6 +454,7 @@ SubRepresentation  →  NameAliases[].DefinitionOrganisationID
 TimeSeries  →  NameAliases[].DefinitionOrganisationID
 TubularAssembly  →  NameAliases[].DefinitionOrganisationID
 TubularComponent  →  NameAliases[].DefinitionOrganisationID
+TubularExternalComponent  →  NameAliases[].DefinitionOrganisationID
 TubularUmbilical  →  NameAliases[].DefinitionOrganisationID
 UnsealedSurfaceFramework  →  NameAliases[].DefinitionOrganisationID
 UnstructuredColumnLayerGridRepresentation  →  NameAliases[].DefinitionOrganisationID

@@ -34,11 +34,14 @@ class MigrationGuide(object):
     NO_REFERENCE_VALUE_CHANGES = '**_No Reference Value Changes._**'
     MANIFEST_SPREADSHEET = '# Value Spreadsheet and Manifest'
     GOVERNANCE_KEY = '* Reference value type, governance model: '
+    AUTO_UPDATE_SETTING = '[//]: # The Schema property change table contains manual comments, which must be protected? (Yes/No):'
     END_MANUAL_EDIT = '[//]: # "Please do not add any comments below this line. The following lines are auto-generated."'
     END_SCHEMA_CHANGES = '[//]: # "End of section Schema Changes"'
     END_VALUE_CHANGES = '[//]: # "End of section Reference Data Changes"'
     BACK_TO_TOC = ['', '[Back to TOC](#TOC)', '', '---', '']
+    SUPERSEDED_BY = 'superseded by'
     CURRENT_MILESTONE = ''
+    OVERWRITE_MIGRATION_GUIDES = True
 
     def __init__(self, old_path_or_kind: str, new_path_or_kind: str):
         self.__old_kind = self.__path_to_kind(old_path_or_kind)
@@ -88,6 +91,7 @@ class MigrationGuide(object):
         lines = ['<a name="TOC"></a>', '', '[[_TOC_]]', '',
                  f'# Migration to `{self.__new_kind}`', '',
                  f'Changes between {old_link} and {new_link} are listed below.', '',
+                 f'{MigrationGuide.AUTO_UPDATE_SETTING} No',
                  MigrationGuide.END_MANUAL_EDIT, '',
                  MigrationGuide.SCHEMA_CHANGES, *MigrationGuide.BACK_TO_TOC,
                  MigrationGuide.END_SCHEMA_CHANGES, '']
@@ -209,18 +213,34 @@ class MigrationGuide(object):
                 continue
             else:
                 if old_property_doc.get(key.replace('~', '')):
-                    status = 'Deprecated'
+                    status = MigrationGuide.__deprecated_superseded_by(new_property_doc.get(key, ''))
                 else:
                     status = 'Added property'
-            parts = new_doc.split('|')
-            change_doc = [parts[i + 1] for i in MigrationGuide.HEADER_IDS]
-            change_doc.append(status)
-            lines.append('|' + '|'.join(change_doc) + '|')
+            if status:
+                parts = new_doc.split('|')
+                change_doc = [parts[i + 1] for i in MigrationGuide.HEADER_IDS]
+                change_doc.append(status)
+                lines.append('|' + '|'.join(change_doc) + '|')
         if lines:
             change_doc = [Constants.REPORT_COLUMNS[i] for i in MigrationGuide.HEADER_IDS]
             change_doc.append('Migration/Recommendation')
             lines = ['|' + '|'.join(change_doc) + '|', ('|' + '|'.join(['-----'] * len(change_doc)) + '|'), *lines]
         return lines, info_lines
+
+    @staticmethod
+    def __deprecated_superseded_by(new_property_doc_row: str) -> str:
+        status = 'Deprecated'
+        cells = new_property_doc_row.split('|')
+        idx_description = MigrationGuide.HEADER_IDS[3]+1
+        if len(cells) > idx_description:
+            if MigrationGuide.SUPERSEDED_BY in cells[idx_description]:
+                ssb = cells[idx_description].split('superseded by')[-1]
+                ssb = ssb.split()[0]
+                if ssb[-1] in ['.', ';', '-', ':']:
+                    ssb = ssb[:-1]
+                if ssb:
+                    status = f'**_{status}_: {MigrationGuide.SUPERSEDED_BY} property "{ssb}**"'
+        return status
 
     @staticmethod
     def __details_what_changed(old_doc: str, new_doc: str) -> str:
@@ -231,10 +251,18 @@ class MigrationGuide(object):
             for i, label in enumerate(Constants.REPORT_COLUMNS)
             if old_cells[i + 1] != new_cells[i + 1]
         ]
-        return 'Changes in ' + ', '.join(changes)
+        if Constants.REPORT_COLUMNS[1] in changes :
+            if  len(changes) == 1:
+                return ''  # the only change is in the included fragment version, skip
+            for i, change in enumerate(changes):
+                if change == Constants.REPORT_COLUMNS[1]:
+                    changes[i] = 'Included Schema Fragment Version'  # swap misleading 'Parent Type
+        return 'Changes in: ' + ', '.join(changes)
 
     @staticmethod
-    def __read_property_doc(path_or_list: Union[str, list[str]], headers: list[str], er_path=None) -> Tuple[dict[str, str], dict[str, str]]:
+    def __read_property_doc(path_or_list: Union[str, list[str]], headers: list[str], er_path=None) -> \
+            Tuple[dict[str, str], dict[str, str]]:
+        MigrationGuide.OVERWRITE_MIGRATION_GUIDES = True
         result = {}
         info = {}
         if isinstance(path_or_list, list):
@@ -243,6 +271,9 @@ class MigrationGuide(object):
             lines = Utility.load_md(path_or_list)
         description_found = False
         for i, line in enumerate(lines):
+            if line.startswith(MigrationGuide.AUTO_UPDATE_SETTING):
+                MigrationGuide.OVERWRITE_MIGRATION_GUIDES = \
+                    line.replace(MigrationGuide.AUTO_UPDATE_SETTING, '').strip().lower() == 'no'
             if line.startswith('|Usage Kind') or line.startswith('|`id` with prefix'):
                 break  # we are done
             if line.startswith('|'):
@@ -347,7 +378,7 @@ class MigrationGuide(object):
             new_changes[parts[1]] = new_line
         old_changes, info = MigrationGuide.__read_property_doc(mig_lines, MigrationGuide.HEADER_NMS)
         for key, new_line in new_changes.items():
-            if key in old_changes:
+            if key in old_changes and not MigrationGuide.OVERWRITE_MIGRATION_GUIDES:
                 table.append(old_changes[key])
             else:
                 table.append(new_line)
@@ -479,7 +510,10 @@ class ReferenceValueChanges(object):
     def __manifest_and_spreadsheet(self, mig_md_path: str, superseded_md_path: str) -> list[str]:
         fmt = '* [{}]({})'
         result = ['', MigrationGuide.MANIFEST_SPREADSHEET, '']
-        spreadsheet = self.__spreadsheet_path(os.path.basename(os.path.splitext(superseded_md_path)[0]))
+        wb_name = os.path.basename(os.path.splitext(superseded_md_path)[0])
+        if wb_name.startswith('CoordinateReferenceSystem') or wb_name.startswith('CoordinateTransformation'):
+            wb_name = os.path.splitext(Constants.OSDU_CRS_CT_CATALOG_XLS)[0]
+        spreadsheet = self.__spreadsheet_path(wb_name)
         rel_path = pathlib.Path(os.path.relpath(spreadsheet, os.path.dirname(mig_md_path))).as_posix()
         result.append(fmt.format(f'Reference value workbook {os.path.basename(spreadsheet)}', rel_path))
         rel_path = pathlib.Path(os.path.relpath(self.__manifest_path, os.path.dirname(mig_md_path))).as_posix()
@@ -816,6 +850,6 @@ class ChangeReport(object):
     # MigrationGuide('osdu:wks:work-product-component--FormationIntegrityTest:1.1.0', 'osdu:wks:work-product-component--FormationIntegrityTest:1.2.0')
     # MigrationGuide.update_guide('work-product-component--FormationIntegrityTest.1.1.0',
     #                             'C:\\Users\\gehrmann\\git_repos\\PyCharm\\osdu-schema\\E-R\\work-product-component\\FormationIntegrityTest.1.1.0.md', True)
-    # MigrationGuide.update_guide('abstract--AbstractWPCActivity.1.0.0',
-    #                            '/Users/admin/Public/PyCharm/osdu-schema/E-R/abstract/AbstractWPCActivity.1.0.0.md')
+    # MigrationGuide.update_guide('abstract--AbstractWPCGroupType.1.1.0',
+    #                             'C:\\Users\\gehrmann\\git_repos\\PyCharm\\osdu-schema\\E-R\\abstract\\AbstractWPCGroupType.1.1.0.md')
     # ChangeReport.update_change_report_links()

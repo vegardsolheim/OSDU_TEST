@@ -36,7 +36,7 @@
     "WorkProductComponents": [
       {
         "id": "surrogate-key:wpc-1",
-        "kind": "osdu:wks:work-product-component--SeismicTraceData:1.4.0",
+        "kind": "osdu:wks:work-product-component--SeismicTraceData:1.5.0",
         "acl": {
           "owners": [
             "someone@company.com"
@@ -129,7 +129,7 @@
     "Datasets": [
       {
         "id": "surrogate-key:file-1",
-        "kind": "osdu:wks:dataset--FileCollection.SEGY:1.0.0",
+        "kind": "osdu:wks:dataset--FileCollection.SEGY:1.1.0",
         "acl": {
           "owners": [
             "someone@company.com"

@@ -89,6 +89,10 @@ Prospect  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
 Prospect  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
 ReferenceLevel  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
 ReferenceLevel  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
+Reservoir  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
+Reservoir  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
+ReservoirSegment  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
+ReservoirSegment  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
 Rig  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
 Rig  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
 RigUtilization  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
@@ -239,6 +243,8 @@ TubularAssembly  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSet
 TubularAssembly  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
 TubularComponent  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
 TubularComponent  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
+TubularExternalComponent  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
+TubularExternalComponent  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
 TubularUmbilical  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
 TubularUmbilical  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
 UnsealedSurfaceFramework  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID

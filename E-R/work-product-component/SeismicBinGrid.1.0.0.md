@@ -237,7 +237,7 @@ A representation of the surface positions for each subsurface node in a set of p
 | Referred to by | [DataQuality.1.0.0](DataQuality.1.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.1.0](DataQuality.1.1.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.2.0](DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
-| Referred to by | [DataQuality.2.0.0](DataQuality.2.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
+| Referred to by | [DataQuality.1.3.0](DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [FaultSystem.1.0.0](FaultSystem.1.0.0.md) | BinGridID | one |  |
 | Referred to by | [FaultSystem.1.1.0](FaultSystem.1.1.0.md) | BinGridID | one |  |
 | Referred to by | [FaultSystem.1.2.0](FaultSystem.1.2.0.md) | BinGridID | one |  |

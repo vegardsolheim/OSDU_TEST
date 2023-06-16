@@ -235,7 +235,7 @@ Used to describe any kind of coordinate reference system. The type is identified
 * **Note:** The example records refer to a newer schema version CoordinateReferenceSystem.1.1.0.
 * Status: Published
 * Governance: LOCAL
-* The table below **is truncated** and shows only 100 of total 2539 values in the reference-values repository's manifest.
+* The table below **is truncated** and shows only 100 of total 2541 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [CoordinateReferenceSystem](../../ReferenceValues/Manifests/reference-data/LOCAL/CoordinateReferenceSystem.1.1.0.json).
 * Link to the reference value workbook for &rarr; [CoordinateReferenceSystem.1.1.0.xlsx](../../ReferenceValues/Published/CoordinateReferenceSystem.1.1.0.xlsx).
 
@@ -373,7 +373,7 @@ Used to describe any kind of coordinate reference system. The type is identified
 | Referred to by | [CoordinateTransformation.1.1.0](CoordinateTransformation.1.1.0.md) | SourceCRSID | one |  |
 | Referred to by | [CoordinateTransformation.1.1.0](CoordinateTransformation.1.1.0.md) | TargetCRSID | one |  |
 | Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
-| Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
+| Referred to by | [DataQuality.1.3.0](../work-product-component/DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
 | Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [FaultSystem.1.0.0](../work-product-component/FaultSystem.1.0.0.md) | HorizontalCRSID | one |  |

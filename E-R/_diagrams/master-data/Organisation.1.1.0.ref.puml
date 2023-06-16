@@ -115,7 +115,9 @@ Prospect  →  TechnicalAssurances[].Reviewers[].OrganisationID
 ReferenceLevel  →  NameAliases[].DefinitionOrganisationID
 ReferenceLevel  →  TechnicalAssurances[].Reviewers[].OrganisationID
 Reservoir  →  NameAliases[].DefinitionOrganisationID
+Reservoir  →  TechnicalAssurances[].Reviewers[].OrganisationID
 ReservoirSegment  →  NameAliases[].DefinitionOrganisationID
+ReservoirSegment  →  TechnicalAssurances[].Reviewers[].OrganisationID
 Rig  →  NameAliases[].DefinitionOrganisationID
 Rig  →  TechnicalAssurances[].Reviewers[].OrganisationID
 RigUtilization  →  NameAliases[].DefinitionOrganisationID
@@ -245,6 +247,8 @@ CorePreservationType  →  NameAlias[].DefinitionOrganisationID
 Currency  →  NameAlias[].DefinitionOrganisationID
 CurveSampleType  →  NameAlias[].DefinitionOrganisationID
 DataGovernanceRoleType  →  NameAlias[].DefinitionOrganisationID
+DataQualityRule  →  NameAlias[].DefinitionOrganisationID
+DataQualityRuleSet  →  NameAlias[].DefinitionOrganisationID
 DataRuleDimensionType  →  NameAlias[].DefinitionOrganisationID
 DataRulePurposeType  →  NameAlias[].DefinitionOrganisationID
 DepositionGeometryType  →  NameAlias[].DefinitionOrganisationID
@@ -447,6 +451,7 @@ TectonicSettingType  →  NameAlias[].DefinitionOrganisationID
 TestSubType  →  NameAlias[].DefinitionOrganisationID
 TestType  →  NameAlias[].DefinitionOrganisationID
 TrajectoryStationPropertyType  →  NameAlias[].DefinitionOrganisationID
+TubularAssemblyActivityType  →  NameAlias[].DefinitionOrganisationID
 TubularAssemblyStatusType  →  NameAlias[].DefinitionOrganisationID
 TubularAssemblyType  →  NameAlias[].DefinitionOrganisationID
 TubularComponentConnectionType  →  NameAlias[].DefinitionOrganisationID
@@ -457,6 +462,7 @@ TubularExtCompAttachMechanism  →  NameAlias[].DefinitionOrganisationID
 TubularExtCompAttachPattern  →  NameAlias[].DefinitionOrganisationID
 TubularExtCompType  →  NameAlias[].DefinitionOrganisationID
 TubularMaterialType  →  NameAlias[].DefinitionOrganisationID
+TubularSectionType  →  NameAlias[].DefinitionOrganisationID
 TubularUmbilicalServiceType  →  NameAlias[].DefinitionOrganisationID
 TubularUmbilicalType  →  NameAlias[].DefinitionOrganisationID
 UnitOfMeasure  →  NameAlias[].DefinitionOrganisationID
@@ -610,6 +616,7 @@ TubularAssembly  →  NameAliases[].DefinitionOrganisationID
 TubularAssembly  →  TechnicalAssurances[].Reviewers[].OrganisationID
 TubularComponent  →  NameAliases[].DefinitionOrganisationID
 TubularComponent  →  TechnicalAssurances[].Reviewers[].OrganisationID
+TubularExternalComponent  →  NameAliases[].DefinitionOrganisationID
 TubularExternalComponent  →  TechnicalAssurances[].Reviewers[].OrganisationID
 TubularUmbilical  →  NameAliases[].DefinitionOrganisationID
 TubularUmbilical  →  TechnicalAssurances[].Reviewers[].OrganisationID

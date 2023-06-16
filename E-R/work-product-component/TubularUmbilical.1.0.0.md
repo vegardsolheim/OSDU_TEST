@@ -10,7 +10,7 @@ An umbilical is any control, power or sensor cable or tube run through an outlet
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Supported formats: `WITSML`, `csv`
-* **Superseded by** &rarr; [`osdu:wks:work-product-component--TubularUmbilical:1.1.0`](TubularUmbilical.1.1.0.md)
+* **Superseded by** &rarr; [`osdu:wks:work-product-component--TubularUmbilical:1.1.0`](TubularUmbilical.1.1.0.md); **latest version**  &rarr; [`osdu:wks:work-product-component--TubularUmbilical:1.2.0`](TubularUmbilical.1.2.0.md)
 * **Migration Guide (M17)** [`osdu:wks:work-product-component--TubularUmbilical:1.0.0` &rarr; `osdu:wks:work-product-component--TubularUmbilical:1.1.0`](../../Guides/MigrationGuides/M17/TubularUmbilical.1.0.0.md)
 * Link to &rarr; Proposal workbook [TubularUmbilical.1.0.0.xlsx](../../Proposals/work-product-component/TubularUmbilical.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema TubularUmbilical.1.0.0.json](../../Authoring/work-product-component/TubularUmbilical.1.0.0.json)
@@ -183,8 +183,8 @@ An umbilical is any control, power or sensor cable or tube run through an outlet
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.ParentWellboreID &rarr; [Wellbore](../master-data/Wellbore.1.4.0.md)| |string|required|Parent Wellbore Identifier|Identifier of the Parent Wellbore|<code>^[\w\-\.]+:master-data\-\-Wellbore:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Wellbore](../master-data/Wellbore.1.4.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.ParentAssemblyID &rarr; [TubularAssembly](TubularAssembly.1.2.0.md)| |string|required|Parent Tubular Assembly Identifier|Identifier of the Parent Tubular Assembly|<code>^[\w\-\.]+:work-product-component\-\-TubularAssembly:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [TubularAssembly](TubularAssembly.1.2.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.ConnectedTubularComponentID &rarr; [TubularComponent](TubularComponent.1.2.0.md)| |string|required|Parent Tubular Component|Identifier of the Wellhead Outlet the Umbilical is connected to|<code>^[\w\-\.]+:work-product-component\-\-TubularComponent:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [TubularComponent](TubularComponent.1.2.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.ParentAssemblyID &rarr; [TubularAssembly](TubularAssembly.1.3.0.md)| |string|required|Parent Tubular Assembly Identifier|Identifier of the Parent Tubular Assembly|<code>^[\w\-\.]+:work-product-component\-\-TubularAssembly:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [TubularAssembly](TubularAssembly.1.3.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.ConnectedTubularComponentID &rarr; [TubularComponent](TubularComponent.1.3.0.md)| |string|required|Parent Tubular Component|Identifier of the Wellhead Outlet the Umbilical is connected to|<code>^[\w\-\.]+:work-product-component\-\-TubularComponent:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [TubularComponent](TubularComponent.1.3.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.WellheadOutletKeyID| |string|optional|WellHead Outlet Identifier|Identifier of the Wellhead Outlet the Umbilical is connected to|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.UmbilicalTypeID &rarr; [TubularUmbilicalType](../reference-data/TubularUmbilicalType.1.0.0.md)| |string|optional|Umbilical Type Identifier|Identifier of the Umbilical Type|<code>^[\w\-\.]+:reference-data\-\-TubularUmbilicalType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [TubularUmbilicalType](../reference-data/TubularUmbilicalType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Cut| |boolean|optional|Cut|Flag describing the existence of a cut (accidentally or intentionally) in the line|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -215,7 +215,7 @@ An umbilical is any control, power or sensor cable or tube run through an outlet
 | Referred to by | [DataQuality.1.0.0](DataQuality.1.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.1.0](DataQuality.1.1.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.2.0](DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
-| Referred to by | [DataQuality.2.0.0](DataQuality.2.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
+| Referred to by | [DataQuality.1.3.0](DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.1.0](GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.2.0](GenericImage.1.2.0.md) | AssociatedObjectID | one | Untyped relationship |

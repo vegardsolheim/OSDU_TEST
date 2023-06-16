@@ -10,7 +10,8 @@ Specifies the types of components that can be used in a tubular string. These ar
 * Schema status: PUBLISHED
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
-* Reference value workbook [TubularComponentType.1.0.0.xlsx](../../ReferenceValues/Published/TubularComponentType.1.0.0.xlsx)
+* **Superseded by** &rarr; [`osdu:wks:reference-data--TubularComponentType:1.1.0`](TubularComponentType.1.1.0.md)
+* **Migration Guide (M19)** [`osdu:wks:reference-data--TubularComponentType:1.0.0` &rarr; `osdu:wks:reference-data--TubularComponentType:1.1.0`](../../Guides/MigrationGuides/M19/reference-data--TubularComponentType.1.0.0.md)
 * Link to &rarr; [Authoring Schema TubularComponentType.1.0.0.json](../../Authoring/reference-data/TubularComponentType.1.0.0.json)
 * Link to &rarr; [Generated Schema TubularComponentType.1.0.0.json](../../Generated/reference-data/TubularComponentType.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource TubularComponentType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/TubularComponentType.1.0.0.json)
@@ -119,11 +120,10 @@ Specifies the types of components that can be used in a tubular string. These ar
 
 # Reference Values for TubularComponentType.1.0.0
 
-* Status: Published
-* Governance: LOCAL
+* Status: Unknown
+* Governance: Unknown
 * The table below **is truncated** and shows only 100 of total 207 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [TubularComponentType](../../ReferenceValues/Manifests/reference-data/LOCAL/TubularComponentType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [TubularComponentType.1.0.0.xlsx](../../ReferenceValues/Published/TubularComponentType.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--TubularComponentType:`|Code|Name|Alias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
@@ -241,7 +241,7 @@ Specifies the types of components that can be used in a tubular string. These ar
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
 | Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
-| Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
+| Referred to by | [DataQuality.1.3.0](../work-product-component/DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
 | Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
@@ -254,6 +254,7 @@ Specifies the types of components that can be used in a tubular string. These ar
 | Referred to by | [TubularComponent.1.0.0](../work-product-component/TubularComponent.1.0.0.md) | TubularComponentTypeID | one |  |
 | Referred to by | [TubularComponent.1.1.0](../work-product-component/TubularComponent.1.1.0.md) | TubularComponentTypeID | one |  |
 | Referred to by | [TubularComponent.1.2.0](../work-product-component/TubularComponent.1.2.0.md) | TubularComponentTypeID | one |  |
+| Referred to by | [TubularComponent.1.3.0](../work-product-component/TubularComponent.1.3.0.md) | TubularComponentTypeID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

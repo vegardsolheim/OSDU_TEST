@@ -4,7 +4,10 @@
 
 # Milestone 19 Migration
 
----
+# abstract
+
+* Changed to include compressed/uncompressed byte count &rarr; [AbstractCompressionInfo.1.0.0.md](abstract--AbstractCompressionInfo.1.0.0.md)
+* Changed to include AbstractTechnicalAssurance:1.2.0 &rarr; [AbstractMaster.1.1.0.md](abstract--AbstractMaster.1.1.0.md)
 
 [Back to TOC](#TOC)
 
@@ -19,6 +22,11 @@
 [Back to TOC](#TOC)
 
 # dataset
+
+* include AbstractCompressionInfo:1.1.0 and some new properties &rarr; [FileCollection.Bluware.OpenVDS.1.0.0.md](dataset--FileCollection.Bluware.OpenVDS.1.0.0.md) as well as the new [AbstractSeismicPrecision](../../../E-R/abstract/AbstractSeismicPrecision.1.0.0.md).
+* include AbstractCompressionInfo:1.1.0 &rarr; [FileCollection.SEGD.1.0.0.md](dataset--FileCollection.SEGD.1.0.0.md)
+* include AbstractCompressionInfo:1.1.0 &rarr; [FileCollection.SEGY.1.0.0.md](dataset--FileCollection.SEGY.1.0.0.md)
+* include AbstractCompressionInfo:1.1.0 &rarr; [FileCollection.Slb.OpenZGY.1.0.0.md](dataset--FileCollection.Slb.OpenZGY.1.0.0.md)  as well as the new [AbstractSeismicPrecision](../../../E-R/abstract/AbstractSeismicPrecision.1.0.0.md).
 
 ---
 
@@ -83,8 +91,16 @@
 
 # reference-data
 
+* Two additional coordinate reference systems for California zone VIII (NAD27), [CoordinateReferenceSystem:1.1.0](reference-data--CoordinateReferenceSystem.1.1.0.md)
 * PPDM adoption: [SaturationMethodType:1.0.1](reference-data--SaturationMethodType.1.0.0.md)
 * PPDM adoption: [SeismicGeometryType:1.0.1](reference-data--SeismicGeometryType.1.0.1.md)
+
+**_Deprecations_**
+
+* Deprecated [ActivityType:1.0.1](reference-data--ActivityType.1.0.0.md) superseded by [TubularAssemblyActivityType:.1.0.0](../../../E-R/reference-data/TubularAssemblyActivityType.1.0.0.md)
+* Deprecated [SectionType:1.0.1](reference-data--SectionType.1.0.0.md) superseded by [TubularSectionType:.1.0.0](../../../E-R/reference-data/TubularSectionType.1.0.0.md)
+* Deprecated [QualityDataRule:1.1.1](reference-data--QualityDataRule.1.1.0.md) superseded by [DataQualityRule:1.0.0](../../../E-R/reference-data/DataQualityRule.1.0.0.md)
+* Deprecated [QualityDataRuleSet:2.0.1](reference-data--QualityDataRuleSet.2.0.0.md) superseded by [DataQualityRuleSet:1.0.0](../../../E-R/reference-data/DataQualityRuleSet.1.0.0.md)
 
 ---
 
@@ -96,6 +112,7 @@
 
 * Changed to AbstractWPCGroupType:1.2.0 with AbstractTechnicalAssurance:1.2.0 &rarr; [Activity.1.3.0.md](work-product-component--Activity.1.3.0.md)
 * Changed to AbstractWPCGroupType:1.2.0 with AbstractTechnicalAssurance:1.2.0 &rarr; [ColumnBasedTable.1.1.0.md](work-product-component--ColumnBasedTable.1.1.0.md)
+* Changed to AbstractWPCGroupType:1.2.0 with AbstractTechnicalAssurance:1.2.0 &rarr; [DataQuality.1.3.0.md](work-product-component--DataQuality.1.2.0.md)
 * Changed to AbstractWPCGroupType:1.2.0 with AbstractTechnicalAssurance:1.2.0 &rarr; [Document.1.1.0.md](work-product-component--Document.1.1.0.md)
 * Changed to AbstractWPCGroupType:1.2.0 with AbstractTechnicalAssurance:1.2.0 &rarr; [EarthModelInterpretation.1.1.0.md](work-product-component--EarthModelInterpretation.1.1.0.md)
 * Changed to AbstractWPCGroupType:1.2.0 with AbstractTechnicalAssurance:1.2.0 &rarr; [FaultInterpretation.1.1.0.md](work-product-component--FaultInterpretation.1.1.0.md)
@@ -145,6 +162,10 @@
 * Changed to AbstractWPCGroupType:1.2.0 with AbstractTechnicalAssurance:1.2.0 &rarr; [StructuralOrganizationInterpretation.1.1.0.md](work-product-component--StructuralOrganizationInterpretation.1.1.0.md)
 * Changed to AbstractWPCGroupType:1.2.0 with AbstractTechnicalAssurance:1.2.0 &rarr; [SubRepresentation.1.1.0.md](work-product-component--SubRepresentation.1.1.0.md)
 * Changed to AbstractWPCGroupType:1.2.0 with AbstractTechnicalAssurance:1.2.0 &rarr; [TimeSeries.1.1.0.md](work-product-component--TimeSeries.1.1.0.md)
+* Changed to AbstractWPCGroupType:1.2.0 with AbstractTechnicalAssurance:1.2.0 &rarr; [TubularExternalComponent.1.1.0.md](work-product-component--TubularExternalComponent.1.0.0.md)
+* Changed to AbstractWPCGroupType:1.2.0 with AbstractTechnicalAssurance:1.2.0 &rarr; [TubularAssembly.1.3.0.md](work-product-component--TubularAssembly.1.2.0.md)
+* Changed to AbstractWPCGroupType:1.2.0 with AbstractTechnicalAssurance:1.2.0 &rarr; [TubularComponent.1.3.0.md](work-product-component--TubularComponent.1.2.0.md)
+* Changed to AbstractWPCGroupType:1.2.0 with AbstractTechnicalAssurance:1.2.0 &rarr; [TubularUmbilical.1.2.0.md](work-product-component--TubularUmbilical.1.1.0.md)
 * Changed to AbstractWPCGroupType:1.2.0 with AbstractTechnicalAssurance:1.2.0 &rarr; [UnsealedSurfaceFramework.1.2.0.md](work-product-component--UnsealedSurfaceFramework.1.2.0.md)
 * Changed to AbstractWPCGroupType:1.2.0 with AbstractTechnicalAssurance:1.2.0 &rarr; [UnstructuredColumnLayerGridRepresentation.1.1.0.md](work-product-component--UnstructuredColumnLayerGridRepresentation.1.1.0.md)
 * Changed to AbstractWPCGroupType:1.2.0 with AbstractTechnicalAssurance:1.2.0 &rarr; [UnstructuredGridRepresentation.1.1.0.md](work-product-component--UnstructuredGridRepresentation.1.1.0.md)
@@ -154,6 +175,7 @@
 * Changed to AbstractWPCGroupType:1.2.0 with AbstractTechnicalAssurance:1.2.0 &rarr; [WellboreMarkerSet.1.3.0.md](work-product-component--WellboreMarkerSet.1.3.0.md)
 * Changed to AbstractWPCGroupType:1.2.0 with AbstractTechnicalAssurance:1.2.0 &rarr; [WellboreTrajectory.1.2.0.md](work-product-component--WellboreTrajectory.1.2.0.md)
 * Changed to AbstractWPCGroupType:1.2.0 with AbstractTechnicalAssurance:1.2.0 &rarr; [WellLog.1.3.0.md](work-product-component--WellLog.1.3.0.md)
+
 # Links
 
 * [Back to TOC](#TOC)

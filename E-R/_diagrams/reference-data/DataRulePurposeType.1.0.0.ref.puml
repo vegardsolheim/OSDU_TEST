@@ -29,18 +29,14 @@ left to right direction
 class "DataRulePurposeType" <<reference-data>>
 package "reference-data Entities" as ReferenceData <<frame>>
 {
+class "DataQualityRuleSet" <<reference-data>> {
+DataRules[].DataRulePurposeTypeID
+}
 class "QualityDataRuleSet" <<reference-data>> {
 DataRules[].DataRulePurposeClass
 }
 }
-package "work-product-component Entities" as WorkProductComponent <<frame>>
-{
-class "DataQuality" <<work-product-component>> {
-DataRules[].DataRulePurposeTypeID
-}
-}
 "ReferenceData" -->  "DataRulePurposeType"
-"WorkProductComponent" -->  "DataRulePurposeType"
 abstract "AbstractReferenceType" <<Abstraction>>
 "DataRulePurposeType" -right-|>  "AbstractReferenceType"
 }

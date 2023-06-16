@@ -175,7 +175,7 @@
           }
         },
         "IntervalProperties": {
-          "$ref": "../abstract/AbstractColumnBasedTable.1.0.0.json",
+          "$ref": "../abstract/AbstractColumnBasedTable.1.0.1.json",
           "title": "Interval Property Values",
           "description": "An embedded ColumnBasedTable with the properties including their values associated to the intervals in data.Intervals[]. The association is done by array index."
         }

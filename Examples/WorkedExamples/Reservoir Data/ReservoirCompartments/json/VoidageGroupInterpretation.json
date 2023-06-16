@@ -1,6 +1,6 @@
 {
   "id": "namespace:work-product-component--VoidageGroupInterpretation:d5d8e7fd-82a2-5597-b93b-9529a75d42a4",
-  "kind": "osdu:wks:work-product-component--VoidageGroupInterpretation:1.1.0",
+  "kind": "osdu:wks:work-product-component--VoidageGroupInterpretation:1.2.0",
   "version": 1562066009929332,
   "acl": {
     "owners": [

@@ -12,8 +12,8 @@ A Stratigraphic Column is a collection of stratigraphic column ranks.
 
 ## Stratigraphic Column
 
-A [`StratigraphicColumn`](../../../../E-R/work-product-component/StratigraphicColumn.1.1.0.md) contains an ordered list
-of [`StratigraphicColumnRankInterpretation`](../../../../E-R/work-product-component/StratigraphicColumnRankInterpretation.1.2.0.md).
+A [`StratigraphicColumn`](../../../../E-R/work-product-component/StratigraphicColumn.1.2.0.md) contains an ordered list
+of [`StratigraphicColumnRankInterpretation`](../../../../E-R/work-product-component/StratigraphicColumnRankInterpretation.1.3.0.md).
 The first two ranks are chrono-stratigraphic Systems and Series, the last two are litho-stratigraphic Groups and
 Formations.
 
@@ -55,8 +55,8 @@ Example for the chart above: [`StratigraphicColumnRankInterpretation` record](Ch
 
 Example for the chart above: [`StratigraphicColumnRankInterpretation` record](ChronoStratigraphySets/ColumnRankInterpretationSeries.json)
 
-[`StratigraphicColumnRankInterpretation`](../../../../E-R/work-product-component/StratigraphicColumnRankInterpretation.1.2.0.md)
-collects an ordered list of [`StratigraphicUnitInterpretation`](../../../../E-R/work-product-component/StratigraphicUnitInterpretation.1.1.0.md)
+[`StratigraphicColumnRankInterpretation`](../../../../E-R/work-product-component/StratigraphicColumnRankInterpretation.1.3.0.md)
+collects an ordered list of [`StratigraphicUnitInterpretation`](../../../../E-R/work-product-component/StratigraphicUnitInterpretation.1.2.0.md)
 with the intention to create a columns of non-overlapping intervals. Typically, the base of one
 `StratigraphicUnitInterpretation` is the top of the next.
 
@@ -184,14 +184,14 @@ Links to example records in the stratigraphic sequence established by the
 ## WellboreMarkerSet
 
 Wellbore markers typically identify interfaces between stratigraphic units, i.e., feature boundaries. Markers can be
-associated with [HorizonInterpretation](../../../../E-R/work-product-component/HorizonInterpretation.1.1.0.md),
-[FaultInterpretation](../../../../E-R/work-product-component/FaultInterpretation.1.1.0.md) or
-[GeobodyBoundaryInterpretation](../../../../E-R/work-product-component/GeobodyBoundaryInterpretation.1.1.0.md). Since
-[WellboreMarkerSet](../../../../E-R/work-product-component/WellboreMarkerSet.1.3.0.md) this relationship can be
+associated with [HorizonInterpretation](../../../../E-R/work-product-component/HorizonInterpretation.1.2.0.md),
+[FaultInterpretation](../../../../E-R/work-product-component/FaultInterpretation.1.2.0.md) or
+[GeobodyBoundaryInterpretation](../../../../E-R/work-product-component/GeobodyBoundaryInterpretation.1.2.0.md). Since
+[WellboreMarkerSet](../../../../E-R/work-product-component/WellboreMarkerSet.1.4.0.md) this relationship can be
 established.
 
-The relationship to a [StratigraphicColumn](../../../../E-R/work-product-component/StratigraphicColumn.1.1.0.md) or
-[StratigraphicColumnRankInterpretation](../../../../E-R/work-product-component/StratigraphicColumnRankInterpretation.1.2.0.md)
+The relationship to a [StratigraphicColumn](../../../../E-R/work-product-component/StratigraphicColumn.1.2.0.md) or
+[StratigraphicColumnRankInterpretation](../../../../E-R/work-product-component/StratigraphicColumnRankInterpretation.1.3.0.md)
 may provide the stratigraphic order, which is of critical importance to understand absent stratigraphic units.
 
 ![](Illustrations/E-R-Stratigraphy-MarkerSet.png)
@@ -199,7 +199,7 @@ may provide the stratigraphic order, which is of critical importance to understa
 [Back to TOC](#TOC)
 
 In the following examples, the wellbore markers refer to
-[HorizonInterpretation](../../../../E-R/work-product-component/HorizonInterpretation.1.1.0.md). Example record referring
+[HorizonInterpretation](../../../../E-R/work-product-component/HorizonInterpretation.1.2.0.md). Example record referring
 to the Rank 2 column tops are:
 
 1. [Top Rødby](HorizonInterpretation/0-Top-Roedby.json) - shared with rank 1 "Cromer Knoll"
@@ -310,20 +310,20 @@ shown [&rarr; here](WellboreData/MarkerSet-Rank2.json).
 ## WellboreIntervalSet
 
 `WellboreIntervalSet` acts as a representation in the Earth Modelling sense. The set may refer to a
-[StratigraphicColumn](../../../../E-R/work-product-component/StratigraphicColumn.1.1.0.md) or
-[StratigraphicColumnRankInterpretation](../../../../E-R/work-product-component/StratigraphicColumnRankInterpretation.1.2.0.md)
+[StratigraphicColumn](../../../../E-R/work-product-component/StratigraphicColumn.1.2.0.md) or
+[StratigraphicColumnRankInterpretation](../../../../E-R/work-product-component/StratigraphicColumnRankInterpretation.1.3.0.md)
 to state the stratigraphic organisation.
 
 Each interval structure in the `data.Intervals[]` may refer to
 1. a list of unit interpretations, which are either
-   1. [StratigraphicUnitInterpretation](../../../../E-R/work-product-component/StratigraphicUnitInterpretation.1.1.0.md) or
-   2. [GeobodyInterpretation](../../../../E-R/work-product-component/GeobodyInterpretation.1.1.0.md) or
-   3. [RockFluidUnitInterpretation](../../../../E-R/work-product-component/RockFluidUnitInterpretation.1.1.0.md)
+   1. [StratigraphicUnitInterpretation](../../../../E-R/work-product-component/StratigraphicUnitInterpretation.1.2.0.md) or
+   2. [GeobodyInterpretation](../../../../E-R/work-product-component/GeobodyInterpretation.1.2.0.md) or
+   3. [RockFluidUnitInterpretation](../../../../E-R/work-product-component/RockFluidUnitInterpretation.1.2.0.md)
 2. a top interpretation and/or
 3. a base interpretation, each of which can be of type:
-   1. [HorizonInterpretation](../../../../E-R/work-product-component/HorizonInterpretation.1.1.0.md) or
-   2. [FaultInterpretation](../../../../E-R/work-product-component/FaultInterpretation.1.1.0.md) or
-   3. [GeobodyBoundaryInterpretation](../../../../E-R/work-product-component/GeobodyBoundaryInterpretation.1.1.0.md).
+   1. [HorizonInterpretation](../../../../E-R/work-product-component/HorizonInterpretation.1.2.0.md) or
+   2. [FaultInterpretation](../../../../E-R/work-product-component/FaultInterpretation.1.2.0.md) or
+   3. [GeobodyBoundaryInterpretation](../../../../E-R/work-product-component/GeobodyBoundaryInterpretation.1.2.0.md).
 
 ![Illustrations/E-R-Stratigraphy-IntervalSet.png](Illustrations/E-R-Stratigraphy-IntervalSet.png)
 

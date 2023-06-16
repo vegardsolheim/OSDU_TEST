@@ -1,6 +1,6 @@
 {
   "id": "partition-id:work-product-component--SeismicBinGrid:aff9a086-3da6-53c0-baef-222c2273a040",
-  "kind": "osdu:wks:work-product-component--SeismicBinGrid:1.2.0",
+  "kind": "osdu:wks:work-product-component--SeismicBinGrid:1.3.0",
   "version": 1562066009929332,
   "acl": {
     "owners": [
@@ -64,14 +64,14 @@
         ],
         "AcceptableUsage": [
           {
-            "WorkflowUsage": "partition-id:reference-data--WorkflowUsageType:SeismicProcessing:",
-            "WorkflowPersona": "partition-id:reference-data--WorkflowPersonaType:SeismicProcessor:"
+            "WorkflowUsageTypeID": "partition-id:reference-data--WorkflowUsageType:SeismicProcessing:",
+            "WorkflowPersonaTypeID": "partition-id:reference-data--WorkflowPersonaType:SeismicProcessor:"
           }
         ],
         "UnacceptableUsage": [
           {
-            "WorkflowUsage": "partition-id:reference-data--WorkflowUsageType:SeismicInterpretation:",
-            "WorkflowPersona": "partition-id:reference-data--WorkflowPersonaType:SeismicInterpreter:"
+            "WorkflowUsageTypeID": "partition-id:reference-data--WorkflowUsageType:SeismicInterpretation:",
+            "WorkflowPersonaTypeID": "partition-id:reference-data--WorkflowPersonaType:SeismicInterpreter:"
           }
         ],
         "EffectiveDate": "2020-02-13",

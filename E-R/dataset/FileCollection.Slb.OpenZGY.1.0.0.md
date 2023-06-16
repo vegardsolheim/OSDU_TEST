@@ -10,12 +10,13 @@ The dataset representation for optimized seismic access to the OpenZGY framework
 * Schema status: PUBLISHED
 * Governance Authorities: Schlumberger
 * Supported formats: `OpenZGY`
+* **Superseded by** &rarr; [`osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.1.0`](FileCollection.Slb.OpenZGY.1.1.0.md)
+* **Migration Guide (M19)** [`osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.0.0` &rarr; `osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.1.0`](../../Guides/MigrationGuides/M19/dataset--FileCollection.Slb.OpenZGY.1.0.0.md)
 * Link to &rarr; Proposal workbook [FileCollection.Slb.OpenZGY.1.0.0.xlsx](../../Proposals/dataset/FileCollection.Slb.OpenZGY.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema FileCollection.Slb.OpenZGY.1.0.0.json](../../Authoring/dataset/FileCollection.Slb.OpenZGY.1.0.0.json)
 * Link to &rarr; [Generated Schema FileCollection.Slb.OpenZGY.1.0.0.json](../../Generated/dataset/FileCollection.Slb.OpenZGY.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource FileCollection.Slb.OpenZGY.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/dataset/FileCollection.Slb.OpenZGY.1.0.0.json)
 * Link to &rarr; [Example Record FileCollection.Slb.OpenZGY.1.0.0.json](../../Examples/dataset/FileCollection.Slb.OpenZGY.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
-* Link to worked examples in context &rarr; [Topic: Seismic Manifest Loading](../../Examples/WorkedExamples/SeismicLoadingManifests/README.md)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
@@ -156,7 +157,7 @@ The dataset representation for optimized seismic access to the OpenZGY framework
 | Referred to by | [AbstractWPCGroupType.1.2.0](../abstract/AbstractWPCGroupType.1.2.0.md) | Datasets[] | many (as array) | Untyped relationship |
 | Referred to by | [AbstractWPCGroupType.1.2.0](../abstract/AbstractWPCGroupType.1.2.0.md) | Artefacts[].ResourceID | many (as array) | Untyped relationship |
 | Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
-| Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
+| Referred to by | [DataQuality.1.3.0](../work-product-component/DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.2.0](../work-product-component/GenericImage.1.2.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
