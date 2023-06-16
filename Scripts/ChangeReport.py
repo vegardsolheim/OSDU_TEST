@@ -34,7 +34,7 @@ class MigrationGuide(object):
     NO_REFERENCE_VALUE_CHANGES = '**_No Reference Value Changes._**'
     MANIFEST_SPREADSHEET = '# Value Spreadsheet and Manifest'
     GOVERNANCE_KEY = '* Reference value type, governance model: '
-    AUTO_UPDATE_SETTING = '[//]: # The Schema property change table contains manual comments, which must be protected? (Yes/No):'
+    AUTO_UPDATE_SETTING = '[//]: # "The Schema property change table contains manual comments, which must be protected? (Yes/No):'
     END_MANUAL_EDIT = '[//]: # "Please do not add any comments below this line. The following lines are auto-generated."'
     END_SCHEMA_CHANGES = '[//]: # "End of section Schema Changes"'
     END_VALUE_CHANGES = '[//]: # "End of section Reference Data Changes"'
@@ -91,7 +91,7 @@ class MigrationGuide(object):
         lines = ['<a name="TOC"></a>', '', '[[_TOC_]]', '',
                  f'# Migration to `{self.__new_kind}`', '',
                  f'Changes between {old_link} and {new_link} are listed below.', '',
-                 f'{MigrationGuide.AUTO_UPDATE_SETTING} No',
+                 f'{MigrationGuide.AUTO_UPDATE_SETTING} No"',
                  MigrationGuide.END_MANUAL_EDIT, '',
                  MigrationGuide.SCHEMA_CHANGES, *MigrationGuide.BACK_TO_TOC,
                  MigrationGuide.END_SCHEMA_CHANGES, '']
@@ -273,7 +273,7 @@ class MigrationGuide(object):
         for i, line in enumerate(lines):
             if line.startswith(MigrationGuide.AUTO_UPDATE_SETTING):
                 MigrationGuide.OVERWRITE_MIGRATION_GUIDES = \
-                    line.replace(MigrationGuide.AUTO_UPDATE_SETTING, '').strip().lower() == 'no'
+                    line.replace(MigrationGuide.AUTO_UPDATE_SETTING, '').strip().lower().startswith('no')
             if line.startswith('|Usage Kind') or line.startswith('|`id` with prefix'):
                 break  # we are done
             if line.startswith('|'):
@@ -846,10 +846,10 @@ class ChangeReport(object):
             Utility.save_md(lines, path)
 
 
-# if __name__ == '__main__':
+if __name__ == '__main__':
     # MigrationGuide('osdu:wks:work-product-component--FormationIntegrityTest:1.1.0', 'osdu:wks:work-product-component--FormationIntegrityTest:1.2.0')
     # MigrationGuide.update_guide('work-product-component--FormationIntegrityTest.1.1.0',
     #                             'C:\\Users\\gehrmann\\git_repos\\PyCharm\\osdu-schema\\E-R\\work-product-component\\FormationIntegrityTest.1.1.0.md', True)
-    # MigrationGuide.update_guide('abstract--AbstractWPCGroupType.1.1.0',
-    #                             'C:\\Users\\gehrmann\\git_repos\\PyCharm\\osdu-schema\\E-R\\abstract\\AbstractWPCGroupType.1.1.0.md')
+    MigrationGuide.update_guide('abstract--AbstractWPCGroupType.1.1.0',
+                                'C:\\Users\\gehrmann\\git_repos\\PyCharm\\osdu-schema\\E-R\\abstract\\AbstractWPCGroupType.1.1.0.md')
     # ChangeReport.update_change_report_links()
