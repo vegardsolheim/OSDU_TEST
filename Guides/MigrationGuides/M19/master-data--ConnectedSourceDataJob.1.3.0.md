@@ -6,6 +6,7 @@
 
 Changes between [osdu:wks:master-data--ConnectedSourceDataJob:1.3.0](../../../E-R/master-data/ConnectedSourceDataJob.1.3.0.md) and [osdu:wks:master-data--ConnectedSourceDataJob:1.4.0](../../../E-R/master-data/ConnectedSourceDataJob.1.4.0.md) are listed below.
 
+[//]: # The Schema property change table contains manual comments, which must be protected? (Yes/No): No
 [//]: # "Please do not add any comments below this line. The following lines are auto-generated."
 
 # Schema Changes
