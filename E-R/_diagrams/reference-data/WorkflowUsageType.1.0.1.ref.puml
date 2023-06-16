@@ -326,6 +326,10 @@ IjkGridRepresentation  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsag
 IjkGridRepresentation  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsageTypeID
 IjkGridRepresentation  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
 IjkGridRepresentation  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsageTypeID
+InPlaceVolumes  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
+InPlaceVolumes  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsageTypeID
+InPlaceVolumes  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
+InPlaceVolumes  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsageTypeID
 LocalBoundaryFeature  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
 LocalBoundaryFeature  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsageTypeID
 LocalBoundaryFeature  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
@@ -366,6 +370,10 @@ ReservoirCompartmentInterpretation  →  TechnicalAssurances[].AcceptableUsage[]
 ReservoirCompartmentInterpretation  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsageTypeID
 ReservoirCompartmentInterpretation  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
 ReservoirCompartmentInterpretation  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsageTypeID
+ReservoirModelScenario  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
+ReservoirModelScenario  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsageTypeID
+ReservoirModelScenario  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
+ReservoirModelScenario  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsageTypeID
 RockFluidOrganizationInterpretation  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
 RockFluidOrganizationInterpretation  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsageTypeID
 RockFluidOrganizationInterpretation  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage

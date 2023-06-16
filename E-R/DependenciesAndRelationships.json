@@ -10374,7 +10374,7 @@
   },
   "master-data--Reservoir.1.0.0": {
     "dependencies": [
-      "AbstractMaster.1.1.0",
+      "AbstractMaster.1.2.0",
       "AbstractGenericReservoirUnit.1.0.0",
       "AbstractContact.1.0.0"
     ],
@@ -10386,13 +10386,13 @@
       {
         "cardinality": "1",
         "name": "allOf",
-        "targetEntity": "AbstractMaster.1.1.0",
+        "targetEntity": "AbstractMaster.1.2.0",
         "targetGroup": "abstract",
         "type": "composition"
       },
       {
         "cardinality": "1",
-        "name": "GenericReservoirUnit",
+        "name": "allOf",
         "targetEntity": "AbstractGenericReservoirUnit.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
@@ -10443,7 +10443,7 @@
   },
   "master-data--ReservoirSegment.1.0.0": {
     "dependencies": [
-      "AbstractMaster.1.1.0",
+      "AbstractMaster.1.2.0",
       "AbstractGenericReservoirUnit.1.0.0"
     ],
     "entity_name": "ReservoirSegment",
@@ -10454,13 +10454,13 @@
       {
         "cardinality": "1",
         "name": "allOf",
-        "targetEntity": "AbstractMaster.1.1.0",
+        "targetEntity": "AbstractMaster.1.2.0",
         "targetGroup": "abstract",
         "type": "composition"
       },
       {
         "cardinality": "1",
-        "name": "GenericReservoirUnit",
+        "name": "allOf",
         "targetEntity": "AbstractGenericReservoirUnit.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
@@ -29355,14 +29355,14 @@
   },
   "work-product-component--InPlaceVolumes.1.0.0": {
     "dependencies": [
-      "AbstractWPCGroupType.1.0.0",
+      "AbstractWPCGroupType.1.2.0",
       "AbstractWorkProductComponent.1.1.0"
     ],
     "entity_name": "InPlaceVolumes",
     "group": "work-product-component",
     "inherited_from": [
       {
-        "kind": "osdu:wks:AbstractWPCGroupType:1.0.0",
+        "kind": "osdu:wks:AbstractWPCGroupType:1.2.0",
         "name": "WorkProductComponent"
       }
     ],
@@ -29371,7 +29371,7 @@
       {
         "cardinality": "1",
         "name": "allOf",
-        "targetEntity": "AbstractWPCGroupType.1.0.0",
+        "targetEntity": "AbstractWPCGroupType.1.2.0",
         "targetGroup": "abstract",
         "type": "composition"
       },
@@ -31513,14 +31513,14 @@
   },
   "work-product-component--ReservoirModelScenario.1.0.0": {
     "dependencies": [
-      "AbstractWPCGroupType.1.0.0",
+      "AbstractWPCGroupType.1.2.0",
       "AbstractWorkProductComponent.1.1.0"
     ],
     "entity_name": "ReservoirModelScenario",
     "group": "work-product-component",
     "inherited_from": [
       {
-        "kind": "osdu:wks:AbstractWPCGroupType:1.0.0",
+        "kind": "osdu:wks:AbstractWPCGroupType:1.2.0",
         "name": "WorkProductComponent"
       }
     ],
@@ -31529,7 +31529,7 @@
       {
         "cardinality": "1",
         "name": "allOf",
-        "targetEntity": "AbstractWPCGroupType.1.0.0",
+        "targetEntity": "AbstractWPCGroupType.1.2.0",
         "targetGroup": "abstract",
         "type": "composition"
       },

@@ -11,7 +11,7 @@
 
 ## "abstract" Schemas
 
-Total number of schemas in this group-type: 65
+Total number of schemas in this group-type: 66
 
 * [AbstractAccessControlList.1.0.0](abstract/AbstractAccessControlList.1.0.0.md) &mdash; _The access control tags associated with this entity. This structure is included by the SystemProperties "acl", which is part of all OSDU records. Not extensible._
 * [AbstractActivityParameter.1.1.0](abstract/AbstractActivityParameter.1.1.0.md) &mdash; _General parameter value used in one instance of activity.[Without inheritance, combined specializations.]_
@@ -174,8 +174,8 @@ Total number of schemas in this group-type: 50
 * [Play.1.1.0](master-data/Play.1.1.0.md) &mdash; _A named area that likely contains a combination of certain geological factors making it prospective for mineral exploration. It is often considered to be a set of prospects with a common set of characteristics._
 * [Prospect.1.1.0](master-data/Prospect.1.1.0.md) &mdash; _A named area or location, likely containing commercial deposits of a mineral, that is a candidate for extraction.  This normally means a candidate drilling location.._
 * [ReferenceLevel.1.1.0](master-data/ReferenceLevel.1.1.0.md) &mdash; _A reference level or horizontal reference surface, which can be re-used by many other entities. The area of use is indicated by data.SpatialLocation - as a polygon or as a point if used in context of a Well or Wellbore._
-* [Reservoir.0.0.0](master-data/Reservoir.0.0.0.md) &mdash; _Preliminary placeholder for the Reservoir schema._
-* [ReservoirSegment.0.0.0](master-data/ReservoirSegment.0.0.0.md) &mdash; _Preliminary placeholder for the ReservoirSegment schema._
+* [Reservoir.1.0.0](master-data/Reservoir.1.0.0.md) &mdash; _A reservoir is a subsurface rock formation which 1) is a volume of porous and permeable rock and 2) contains an individual and separate natural accumulation of moveable fluids that are confined by impermeable rock formations. Fluids may be produced from a reservoir and injected into a reservoir for increased recovery, storage or disposal._
+* [ReservoirSegment.1.0.0](master-data/ReservoirSegment.1.0.0.md) &mdash; _A reservoir segment is an earth volume within a reservoir (e.g., reservoir zone, reservoir pattern, subsidence bowl, drainage region of one or more wells, etc.). Each reservoir segment is a unique and spatially non-overlapping part of a reservoir.A comprehensive set of Segments can be build with a PersistedCollection (see example)_
 * [Rig.1.2.0](master-data/Rig.1.2.0.md) &mdash; _Definition of a drilling rig._
 * [RigUtilization.1.1.0](master-data/RigUtilization.1.1.0.md) &mdash; _The utilization of a rig during the drilling phase of a section_
 * [Risk.1.1.0](master-data/Risk.1.1.0.md) &mdash; _Possible risk potentially encountered during the run of a drilling program or a single string run._
@@ -201,7 +201,7 @@ Total number of schemas in this group-type: 50
 
 ## "reference-data" Schemas
 
-Total number of schemas in this group-type: 295
+Total number of schemas in this group-type: 299
 
 * [ActivityCode.1.0.1](reference-data/ActivityCode.1.0.1.md) &mdash; _A list of hierarchical Well Operations Reporting Codes. OSDU Data Definition delivered content is considered a default, which can be extended by operators. Extensions should avoid re-defining OSDU codes by applying namespace prefixes; populating the AttributionAuthority is also recommended._
 * [ActivityLevel.1.0.0](reference-data/ActivityLevel.1.0.0.md) &mdash; _Proposed reference values: L1, L2, L3, L4, L5, L6_
@@ -539,6 +539,7 @@ Total number of schemas in this group-type: 67
 * [HorizonInterpretation.1.2.0](work-product-component/HorizonInterpretation.1.2.0.md) &mdash; _Geologic information associated to horizon-related object types (marker, seismic picks, modeled objects etc…)_
 * [IjkGridNumericalAquiferRepresentation.1.2.0](work-product-component/IjkGridNumericalAquiferRepresentation.1.2.0.md) &mdash; _A numerical aquifer representation defines the geometry of the aquifer as IJK grid cell indices._
 * [IjkGridRepresentation.1.2.0](work-product-component/IjkGridRepresentation.1.2.0.md) &mdash; _Definition of a collection of hexahedra which are organized and indexable by means of 3 (almost orthogonal) directions and called I, J and K._
+* [InPlaceVolumes.1.0.0](work-product-component/InPlaceVolumes.1.0.0.md) &mdash; _Details on hydrocarbons in place at the reservoir entity level (Field, Reservoir, Reservoir Segment, Sector,….) scale_
 * [LocalBoundaryFeature.1.2.0](work-product-component/LocalBoundaryFeature.1.2.0.md) &mdash; _An interface between two geological objects, such as horizons and faults in the scope of a model. It is a surface object. The scope can be widened by establishing a relationship to a master-data--BoundaryFeature instance._
 * [LocalModelCompoundCrs.1.2.0](work-product-component/LocalModelCompoundCrs.1.2.0.md) &mdash; _This WPC intends to be a placeholder for storing metadata about the CRS in a Reservoir study. No attribute is present yet but could be added in next releases. The main intent is for now to be able to reference the same CRS (whatever how it is defined) from several representations._
 * [LocalModelFeature.1.2.0](work-product-component/LocalModelFeature.1.2.0.md) &mdash; _A LocalModelFeature is an explicit description of the relationships between geologic features such as rock volume features (e.g. stratigraphic units, geobodies, phase unit) and boundary features (e.g., genetic, tectonic, and fluid boundaries)._
@@ -549,6 +550,7 @@ Total number of schemas in this group-type: 67
 * [PPFGDataset.1.2.0](work-product-component/PPFGDataset.1.2.0.md) &mdash; _Pore Pressure and Fracture (Pressure) Gradient (PPFG) data describes the predicted (Pre-drill) and actual (Post-drill) depth-related variations in overburden stress, pore pressure, fracture pressure and minimum principal stress within a wellbore and conveys the range of uncertainty in these values given various plausible geological scenarios. PPFG predictions are fundamental inputs for well design and construction and estimates of pore and fracture pressure are typically provided to the well planning and execution teams._
 * [ProcessedInSAR.1.2.0](work-product-component/ProcessedInSAR.1.2.0.md) &mdash; _Interferometric Synthetic Aperture Radar (InSAR) is a representation of surface or ground deformation from satellite radar image data over time_
 * [ReservoirCompartmentInterpretation.1.2.0](work-product-component/ReservoirCompartmentInterpretation.1.2.0.md) &mdash; _A portion of a reservoir rock which is differentiated laterally from other portions of the same reservoir stratum. This differentiation could be due to being in a different fault block or a different channel or other stratigraphic or structural aspect. A reservoir compartment may or may not be in contact with other reservoir compartments._
+* [ReservoirModelScenario.1.0.0](work-product-component/ReservoirModelScenario.1.0.0.md) &mdash; _Represents a comprehensive set of objects – aiming to represent a specific model hypothesis from a real studied reservoir context_
 * [RockFluidOrganizationInterpretation.1.2.0](work-product-component/RockFluidOrganizationInterpretation.1.2.0.md) &mdash; _A collection of RockFluid unit interpretations which are part of a same organization i.e. which are inter related._
 * [RockFluidUnitInterpretation.1.2.0](work-product-component/RockFluidUnitInterpretation.1.2.0.md) &mdash; _A type of rock fluid feature-interpretation , this class identifies a rock fluid feature by its phase._
 * [RockImage.1.2.0](work-product-component/RockImage.1.2.0.md) &mdash; _An image taken of a rock sample such as a core, sidewall core or thin section slide. An image could be a photograph, scan, etc representing a visual representation of the rock sample._

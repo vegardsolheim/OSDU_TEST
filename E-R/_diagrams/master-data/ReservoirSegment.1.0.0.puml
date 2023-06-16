@@ -37,26 +37,32 @@ class "Organisation" <<master-data>>
 abstract "NameAliases[]" <<nested array>>
 "ReservoirSegment" *-- "*" "NameAliases[]"
 "NameAliases[]" --> "1" "Organisation" : "DefinitionOrganisationID"
+abstract "TechnicalAssurances[]" <<nested array>>
+"ReservoirSegment" *-- "*" "TechnicalAssurances[]"
+abstract "Reviewers[]" <<nested array>>
+"TechnicalAssurances[]" *-- "*" "Reviewers[]"
+"Reviewers[]" --> "1" "Organisation" : "OrganisationID"
 class "Play" <<master-data>>
 "GeoContexts[]" --> "1" "Play" : "PlayID"
 class "Prospect" <<master-data>>
 "GeoContexts[]" --> "1" "Prospect" : "ProspectID"
 class "Reservoir" <<master-data>>
-abstract "GenericReservoirUnit" <<nested>>
-"ReservoirSegment" *-- "1" "GenericReservoirUnit"
-"GenericReservoirUnit" --> "1" "Reservoir" : "ParentReservoirEntityID"
+"ReservoirSegment" --> "1" "Reservoir" : "ParentReservoirEntityID"
 class "ReservoirSegment" <<master-data>>
-"GenericReservoirUnit" --> "1" "ReservoirSegment" : "ParentReservoirEntityID"
+"ReservoirSegment" --> "1" "ReservoirSegment" : "ParentReservoirEntityID"
+class "DataQuality" <<work-product-component>>
+abstract "AcceptableUsage[]" <<nested array>>
+"TechnicalAssurances[]" *-- "*" "AcceptableUsage[]"
+"AcceptableUsage[]" --> "1" "DataQuality" : "DataQualityID"
+abstract "UnacceptableUsage[]" <<nested array>>
+"TechnicalAssurances[]" *-- "*" "UnacceptableUsage[]"
+"UnacceptableUsage[]" --> "1" "DataQuality" : "DataQualityID"
 class "FaultInterpretation" <<work-product-component>>
 "ReservoirSegment" --> "1" "FaultInterpretation" : "FaultSystemID"
 class "PersistedCollection" <<work-product-component>>
-"GenericReservoirUnit" --> "1" "PersistedCollection" : "SectorID"
+"ReservoirSegment" --> "1" "PersistedCollection" : "SectorID"
 
 class "Reference Data Relationships" <<reference-data>> {
-==
-"data.GenericReservoirUnit.StatusTypeID" → ReservoirStatusType
-==
-"data.GenericReservoirUnit.Status[].StatusTypeID" → ReservoirStatusType
 ==
 "data.GeoContexts[].GeoTypeID" → BasinType
 "data.GeoContexts[].GeoTypeID" → GeoPoliticalEntityType
@@ -77,7 +83,33 @@ class "Reference Data Relationships" <<reference-data>> {
 "data.SpatialLocation.SpatialGeometryTypeID" → SpatialGeometryType
 "data.SpatialLocation.SpatialParameterTypeID" → SpatialParameterType
 ==
+"data.StatusTypeID" → ReservoirStatusType
+==
+"data.Status[].StatusTypeID" → ReservoirStatusType
+==
 "data.TechnicalAssuranceTypeID" → TechnicalAssuranceType
+==
+"data.TechnicalAssurances[].AcceptableUsage[].DataQualityRuleSetID" → DataQualityRuleSet
+"data.TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID" → QualityDataRuleSet
+"data.TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID" → ValueChainStatusType
+"data.TechnicalAssurances[].AcceptableUsage[].WorkflowPersona" → WorkflowPersonaType
+"data.TechnicalAssurances[].AcceptableUsage[].WorkflowPersonaTypeID" → WorkflowPersonaType
+"data.TechnicalAssurances[].AcceptableUsage[].WorkflowUsage" → WorkflowUsageType
+"data.TechnicalAssurances[].AcceptableUsage[].WorkflowUsageTypeID" → WorkflowUsageType
+==
+"data.TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID" → DataGovernanceRoleType
+"data.TechnicalAssurances[].Reviewers[].RoleTypeID" → ContactRoleType
+"data.TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID" → WorkflowPersonaType
+==
+"data.TechnicalAssurances[].TechnicalAssuranceTypeID" → TechnicalAssuranceType
+==
+"data.TechnicalAssurances[].UnacceptableUsage[].DataQualityRuleSetID" → DataQualityRuleSet
+"data.TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID" → QualityDataRuleSet
+"data.TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID" → ValueChainStatusType
+"data.TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona" → WorkflowPersonaType
+"data.TechnicalAssurances[].UnacceptableUsage[].WorkflowPersonaTypeID" → WorkflowPersonaType
+"data.TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage" → WorkflowUsageType
+"data.TechnicalAssurances[].UnacceptableUsage[].WorkflowUsageTypeID" → WorkflowUsageType
 }
 "ReservoirSegment" .up.> "Reference Data Relationships"
 abstract "AbstractMaster" <<Abstraction>>

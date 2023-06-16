@@ -30,10 +30,10 @@ class "ReservoirStatusType" <<reference-data>>
 package "abstract Entities" as Abstract <<frame>>
 {
 abstract "AbstractGenericReservoirUnit" <<abstract>> {
-Reservoir  →  GenericReservoirUnit.StatusTypeID
-Reservoir  →  GenericReservoirUnit.Status[].StatusTypeID
-ReservoirSegment  →  GenericReservoirUnit.StatusTypeID
-ReservoirSegment  →  GenericReservoirUnit.Status[].StatusTypeID
+Reservoir  →  StatusTypeID
+Reservoir  →  Status[].StatusTypeID
+ReservoirSegment  →  StatusTypeID
+ReservoirSegment  →  Status[].StatusTypeID
 }
 }
 "Abstract" -->  "ReservoirStatusType"

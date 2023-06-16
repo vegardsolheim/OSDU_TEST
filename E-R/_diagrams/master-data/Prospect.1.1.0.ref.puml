@@ -104,6 +104,7 @@ GridConnectionSetRepresentation  →  GeoContexts[].ProspectID
 HorizonInterpretation  →  GeoContexts[].ProspectID
 IjkGridNumericalAquiferRepresentation  →  GeoContexts[].ProspectID
 IjkGridRepresentation  →  GeoContexts[].ProspectID
+InPlaceVolumes  →  GeoContexts[].ProspectID
 LocalBoundaryFeature  →  GeoContexts[].ProspectID
 LocalModelCompoundCrs  →  GeoContexts[].ProspectID
 LocalModelFeature  →  GeoContexts[].ProspectID
@@ -114,6 +115,7 @@ PersistedCollection  →  GeoContexts[].ProspectID
 PlannedLithology  →  GeoContexts[].ProspectID
 ProcessedInSAR  →  GeoContexts[].ProspectID
 ReservoirCompartmentInterpretation  →  GeoContexts[].ProspectID
+ReservoirModelScenario  →  GeoContexts[].ProspectID
 RockFluidOrganizationInterpretation  →  GeoContexts[].ProspectID
 RockFluidUnitInterpretation  →  GeoContexts[].ProspectID
 RockImage  →  GeoContexts[].ProspectID

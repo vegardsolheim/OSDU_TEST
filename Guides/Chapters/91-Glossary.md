@@ -1032,6 +1032,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Image Lighting Condition**<br>
   (OSDU entity type **ImageLightingCondition** in group-type reference-data) Description: _The light used to illuminate a rock sample._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--ImageLightingCondition](../../E-R/reference-data/ImageLightingCondition.1.0.1.md)
+<a name="In-Place-Volumes"></a>
+* **In Place Volumes**<br>
+  (OSDU entity type **InPlaceVolumes** in group-type work-product-component) Description: _Details on hydrocarbons in place at the reservoir entity level (Field, Reservoir, Reservoir Segment, Sector,….) scale_<br>
+    &rarr; _OSDU types/schemas:_ [work-product-component--InPlaceVolumes](../../E-R/work-product-component/InPlaceVolumes.1.0.0.md)
 <a name="In-SAR-Application"></a>
 * **In SAR Application**<br>
   (OSDU entity type **InSARApplication** in group-type reference-data) Description: _The primary business application of the InSAR data set_<br>
@@ -1744,16 +1748,37 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
     &rarr; _OSDU types/schemas:_ [reference-data--RepresentationType](../../E-R/reference-data/RepresentationType.1.0.0.md)
 <a name="Reservoir"></a>
 * **Reservoir**<br>
-  (OSDU entity type **Reservoir** in group-type master-data) Description: _Preliminary placeholder for the Reservoir schema._<br>
-    &rarr; _OSDU types/schemas:_ [master-data--Reservoir](../../E-R/master-data/Reservoir.0.0.0.md)
+  (OSDU entity type **Reservoir** in group-type master-data) Description: _A reservoir is a subsurface rock formation which 1) is a volume of porous and permeable rock and 2) contains an individual and separate natural accumulation of moveable fluids that are confined by impermeable rock formations. Fluids may be produced from a reservoir and injected into a reservoir for increased recovery, storage or disposal._<br>
+    &rarr; _OSDU types/schemas:_ [master-data--Reservoir](../../E-R/master-data/Reservoir.1.0.0.md)
 <a name="Reservoir-Compartment-Interpretation"></a>
 * **Reservoir Compartment Interpretation**<br>
   (OSDU entity type **ReservoirCompartmentInterpretation** in group-type work-product-component) Description: _A portion of a reservoir rock which is differentiated laterally from other portions of the same reservoir stratum. This differentiation could be due to being in a different fault block or a different channel or other stratigraphic or structural aspect. A reservoir compartment may or may not be in contact with other reservoir compartments._<br>
     &rarr; _OSDU types/schemas:_ [work-product-component--ReservoirCompartmentInterpretation](../../E-R/work-product-component/ReservoirCompartmentInterpretation.1.2.0.md)
+<a name="Reservoir-Model-Scenario"></a>
+* **Reservoir Model Scenario**<br>
+  (OSDU entity type **ReservoirModelScenario** in group-type work-product-component) Description: _Represents a comprehensive set of objects – aiming to represent a specific model hypothesis from a real studied reservoir context_<br>
+    &rarr; _OSDU types/schemas:_ [work-product-component--ReservoirModelScenario](../../E-R/work-product-component/ReservoirModelScenario.1.0.0.md)
 <a name="Reservoir-Segment"></a>
 * **Reservoir Segment**<br>
-  (OSDU entity type **ReservoirSegment** in group-type master-data) Description: _Preliminary placeholder for the ReservoirSegment schema._<br>
-    &rarr; _OSDU types/schemas:_ [master-data--ReservoirSegment](../../E-R/master-data/ReservoirSegment.0.0.0.md)
+  (OSDU entity type **ReservoirSegment** in group-type master-data) Description: _A reservoir segment is an earth volume within a reservoir (e.g., reservoir zone, reservoir pattern, subsidence bowl, drainage region of one or more wells, etc.). Each reservoir segment is a unique and spatially non-overlapping part of a reservoir.<br>
+  A comprehensive set of Segments can be build with a PersistedCollection (see example)_<br>
+    &rarr; _OSDU types/schemas:_ [master-data--ReservoirSegment](../../E-R/master-data/ReservoirSegment.1.0.0.md)
+<a name="Reservoir-Segment-Type"></a>
+* **Reservoir Segment Type**<br>
+  (OSDU entity type **ReservoirSegmentType** in group-type reference-data) Description: _List of brief reservoir segment description such as intent/purpose/use_<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--ReservoirSegmentType](../../E-R/reference-data/ReservoirSegmentType.1.0.0.md)
+<a name="Reservoir-Status-Type"></a>
+* **Reservoir Status Type**<br>
+  (OSDU entity type **ReservoirStatusType** in group-type reference-data) Description: _List of reservoir status values, describing past and current state of the reservoir entity (Active / Abandoned / First Production / Discovery / First Injection)._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--ReservoirStatusType](../../E-R/reference-data/ReservoirStatusType.1.0.0.md)
+<a name="Reservoir-Type"></a>
+* **Reservoir Type**<br>
+  (OSDU entity type **ReservoirType** in group-type reference-data) Description: _The type of hydrocarbon reservoir described (Could be conventional or oil sands deposit - Could also refers to the reason: administrative reasons or for geologic definitions._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--ReservoirType](../../E-R/reference-data/ReservoirType.1.0.0.md)
+<a name="Reservoir-Unit-Technical-Recoverables-Type"></a>
+* **Reservoir Unit Technical Recoverables Type**<br>
+  (OSDU entity type **ReservoirUnitTechnicalRecoverablesType** in group-type reference-data) Description: _The type of recoverables the Reservoir Unit entity is expected to contain._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--ReservoirUnitTechnicalRecoverablesType](../../E-R/reference-data/ReservoirUnitTechnicalRecoverablesType.1.0.0.md)
 <a name="Resource-Curation-Status"></a>
 * **Resource Curation Status**<br>
   (OSDU entity type **ResourceCurationStatus** in group-type reference-data) Description: _Used to describe the resource curation statuses._<br>

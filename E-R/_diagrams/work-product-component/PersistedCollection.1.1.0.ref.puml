@@ -30,8 +30,8 @@ class "PersistedCollection" <<work-product-component>>
 package "abstract Entities" as Abstract <<frame>>
 {
 abstract "AbstractGenericReservoirUnit" <<abstract>> {
-Reservoir  →  GenericReservoirUnit.SectorID
-ReservoirSegment  →  GenericReservoirUnit.SectorID
+Reservoir  →  SectorID
+ReservoirSegment  →  SectorID
 }
 }
 package "master-data Entities" as MasterData <<frame>>

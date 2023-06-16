@@ -104,6 +104,7 @@ GridConnectionSetRepresentation  →  GeoContexts[].PlayID
 HorizonInterpretation  →  GeoContexts[].PlayID
 IjkGridNumericalAquiferRepresentation  →  GeoContexts[].PlayID
 IjkGridRepresentation  →  GeoContexts[].PlayID
+InPlaceVolumes  →  GeoContexts[].PlayID
 LocalBoundaryFeature  →  GeoContexts[].PlayID
 LocalModelCompoundCrs  →  GeoContexts[].PlayID
 LocalModelFeature  →  GeoContexts[].PlayID
@@ -114,6 +115,7 @@ PersistedCollection  →  GeoContexts[].PlayID
 PlannedLithology  →  GeoContexts[].PlayID
 ProcessedInSAR  →  GeoContexts[].PlayID
 ReservoirCompartmentInterpretation  →  GeoContexts[].PlayID
+ReservoirModelScenario  →  GeoContexts[].PlayID
 RockFluidOrganizationInterpretation  →  GeoContexts[].PlayID
 RockFluidUnitInterpretation  →  GeoContexts[].PlayID
 RockImage  →  GeoContexts[].PlayID

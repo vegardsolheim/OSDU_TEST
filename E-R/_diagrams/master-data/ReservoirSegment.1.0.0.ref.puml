@@ -30,8 +30,8 @@ class "ReservoirSegment" <<master-data>>
 package "abstract Entities" as Abstract <<frame>>
 {
 abstract "AbstractGenericReservoirUnit" <<abstract>> {
-Reservoir  →  GenericReservoirUnit.ParentReservoirEntityID
-ReservoirSegment  →  GenericReservoirUnit.ParentReservoirEntityID
+Reservoir  →  ParentReservoirEntityID
+ReservoirSegment  →  ParentReservoirEntityID
 }
 }
 package "master-data Entities" as MasterData <<frame>>

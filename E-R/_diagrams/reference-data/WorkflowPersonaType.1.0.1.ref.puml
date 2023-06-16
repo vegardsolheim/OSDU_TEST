@@ -404,6 +404,11 @@ IjkGridRepresentation  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPers
 IjkGridRepresentation  →  TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID
 IjkGridRepresentation  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona
 IjkGridRepresentation  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersonaTypeID
+InPlaceVolumes  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
+InPlaceVolumes  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersonaTypeID
+InPlaceVolumes  →  TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID
+InPlaceVolumes  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona
+InPlaceVolumes  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersonaTypeID
 LocalBoundaryFeature  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
 LocalBoundaryFeature  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersonaTypeID
 LocalBoundaryFeature  →  TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID
@@ -454,6 +459,11 @@ ReservoirCompartmentInterpretation  →  TechnicalAssurances[].AcceptableUsage[]
 ReservoirCompartmentInterpretation  →  TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID
 ReservoirCompartmentInterpretation  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona
 ReservoirCompartmentInterpretation  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersonaTypeID
+ReservoirModelScenario  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
+ReservoirModelScenario  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersonaTypeID
+ReservoirModelScenario  →  TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID
+ReservoirModelScenario  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona
+ReservoirModelScenario  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersonaTypeID
 RockFluidOrganizationInterpretation  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
 RockFluidOrganizationInterpretation  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersonaTypeID
 RockFluidOrganizationInterpretation  →  TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID

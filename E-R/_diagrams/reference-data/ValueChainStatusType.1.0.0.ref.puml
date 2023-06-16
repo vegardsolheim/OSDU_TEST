@@ -176,6 +176,8 @@ IjkGridNumericalAquiferRepresentation  →  TechnicalAssurances[].AcceptableUsag
 IjkGridNumericalAquiferRepresentation  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
 IjkGridRepresentation  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID
 IjkGridRepresentation  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
+InPlaceVolumes  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID
+InPlaceVolumes  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
 LocalBoundaryFeature  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID
 LocalBoundaryFeature  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
 LocalModelCompoundCrs  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID
@@ -196,6 +198,8 @@ ProcessedInSAR  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTyp
 ProcessedInSAR  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
 ReservoirCompartmentInterpretation  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID
 ReservoirCompartmentInterpretation  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
+ReservoirModelScenario  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID
+ReservoirModelScenario  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
 RockFluidOrganizationInterpretation  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID
 RockFluidOrganizationInterpretation  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
 RockFluidUnitInterpretation  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID

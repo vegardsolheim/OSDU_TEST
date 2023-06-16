@@ -423,6 +423,7 @@ GridConnectionSetRepresentation  →  NameAliases[].DefinitionOrganisationID
 HorizonInterpretation  →  NameAliases[].DefinitionOrganisationID
 IjkGridNumericalAquiferRepresentation  →  NameAliases[].DefinitionOrganisationID
 IjkGridRepresentation  →  NameAliases[].DefinitionOrganisationID
+InPlaceVolumes  →  NameAliases[].DefinitionOrganisationID
 LocalBoundaryFeature  →  NameAliases[].DefinitionOrganisationID
 LocalModelCompoundCrs  →  NameAliases[].DefinitionOrganisationID
 LocalModelFeature  →  NameAliases[].DefinitionOrganisationID
@@ -433,6 +434,7 @@ PersistedCollection  →  NameAliases[].DefinitionOrganisationID
 PlannedLithology  →  NameAliases[].DefinitionOrganisationID
 ProcessedInSAR  →  NameAliases[].DefinitionOrganisationID
 ReservoirCompartmentInterpretation  →  NameAliases[].DefinitionOrganisationID
+ReservoirModelScenario  →  NameAliases[].DefinitionOrganisationID
 RockFluidOrganizationInterpretation  →  NameAliases[].DefinitionOrganisationID
 RockFluidUnitInterpretation  →  NameAliases[].DefinitionOrganisationID
 RockImage  →  NameAliases[].DefinitionOrganisationID

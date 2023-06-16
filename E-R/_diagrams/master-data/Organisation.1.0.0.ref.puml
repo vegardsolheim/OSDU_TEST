@@ -554,6 +554,7 @@ IjkGridNumericalAquiferRepresentation  →  NameAliases[].DefinitionOrganisation
 IjkGridNumericalAquiferRepresentation  →  TechnicalAssurances[].Reviewers[].OrganisationID
 IjkGridRepresentation  →  NameAliases[].DefinitionOrganisationID
 IjkGridRepresentation  →  TechnicalAssurances[].Reviewers[].OrganisationID
+InPlaceVolumes  →  NameAliases[].DefinitionOrganisationID
 InPlaceVolumes  →  TechnicalAssurances[].Reviewers[].OrganisationID
 LocalBoundaryFeature  →  NameAliases[].DefinitionOrganisationID
 LocalBoundaryFeature  →  TechnicalAssurances[].Reviewers[].OrganisationID
@@ -575,6 +576,7 @@ ProcessedInSAR  →  NameAliases[].DefinitionOrganisationID
 ProcessedInSAR  →  TechnicalAssurances[].Reviewers[].OrganisationID
 ReservoirCompartmentInterpretation  →  NameAliases[].DefinitionOrganisationID
 ReservoirCompartmentInterpretation  →  TechnicalAssurances[].Reviewers[].OrganisationID
+ReservoirModelScenario  →  NameAliases[].DefinitionOrganisationID
 ReservoirModelScenario  →  TechnicalAssurances[].Reviewers[].OrganisationID
 RockFluidOrganizationInterpretation  →  NameAliases[].DefinitionOrganisationID
 RockFluidOrganizationInterpretation  →  TechnicalAssurances[].Reviewers[].OrganisationID
