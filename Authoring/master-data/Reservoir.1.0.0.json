@@ -25,16 +25,14 @@
   },
   "allOf": [
     {
-      "$ref": "../abstract/AbstractMaster.1.1.0.json"
+      "$ref": "../abstract/AbstractMaster.1.2.0.json"
+    },
+    {
+      "$ref": "../abstract/AbstractGenericReservoirUnit.1.0.0.json"
     },
     {
       "type": "object",
       "properties": {
-        "GenericReservoirUnit": {
-          "$ref": "../abstract/AbstractGenericReservoirUnit.1.0.0.json",
-          "title": "Generic Reservoir Unit",
-          "description": "Generic Set of properties describing any kind of Reservoir Unit"
-        },
         "BusinessAssociate": {
           "$ref": "../abstract/AbstractContact.1.0.0.json",
           "title": "Business Associate",
@@ -46,10 +44,7 @@
           "description": "The type of hydrocarbon reservoir described, such as conventional or oil sands deposit. May also indicate a reservoir created for administrative reasons or for geologic (stratigraphic) definitions.",
           "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-ReservoirType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         }
-      },
-      "required": [
-        "GenericReservoirUnit"
-      ]
+      }
     }
   ]
 }

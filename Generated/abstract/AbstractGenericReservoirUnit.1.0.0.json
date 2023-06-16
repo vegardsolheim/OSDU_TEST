@@ -26,10 +26,10 @@
     }
   },
   "properties": {
-    "ReservoirUnitName": {
+    "Name": {
       "type": "string",
-      "title": "Reservoir Unit Name",
-      "description": "Name of the reservoir entity"
+      "title": "Name",
+      "description": "Name of the reservoir or reservoir segment."
     },
     "ReservoirUnitArea": {
       "type": "number",

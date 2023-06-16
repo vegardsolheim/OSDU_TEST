@@ -1,5 +1,5 @@
 {
-  "x-osdu-review-status": "Pending",
+  "x-osdu-review-status": "Accepted",
   "$id": "https://schema.osdu.opengroup.org/json/work-product-component/InPlaceVolumes.1.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "In Place Volumes",
@@ -25,7 +25,7 @@
   },
   "allOf": [
     {
-      "$ref": "../abstract/AbstractWPCGroupType.1.0.0.json"
+      "$ref": "../abstract/AbstractWPCGroupType.1.2.0.json"
     },
     {
       "$ref": "../abstract/AbstractWorkProductComponent.1.1.0.json"

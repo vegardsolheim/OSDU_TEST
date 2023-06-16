@@ -25,15 +25,18 @@
   },
   "allOf": [
     {
-      "$ref": "../abstract/AbstractMaster.1.1.0.json"
+      "$ref": "../abstract/AbstractMaster.1.2.0.json"
+    },
+    {
+      "$ref": "../abstract/AbstractGenericReservoirUnit.1.0.0.json"
     },
     {
       "type": "object",
       "properties": {
-        "GenericReservoirUnit": {
-          "$ref": "../abstract/AbstractGenericReservoirUnit.1.0.0.json",
-          "title": "Generic Reservoir Unit",
-          "description": "Generic Set of properties describing any kind of Reservoir Unit"
+        "IsIsolated": {
+          "type": "boolean",
+          "title": "Is Isolated",
+          "description": "This flag indicates that this reservoir segment (usually a fault block) is hydraulically isolated (i.e., not in pressure communication) from other segments in the reservoir."
         },
         "OriginalHydrocarbonPoreVolume": {
           "type": "number",
@@ -63,10 +66,7 @@
           "description": "For a reservoir zone, this is the average true vertical depth subsea to the top of the zone.",
           "x-osdu-frame-of-reference": "UOM:length"
         }
-      },
-      "required": [
-        "GenericReservoirUnit"
-      ]
+      }
     }
   ]
 }
