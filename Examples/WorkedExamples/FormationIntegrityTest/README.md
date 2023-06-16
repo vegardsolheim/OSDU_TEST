@@ -102,8 +102,8 @@ An example record for a [FormationIntegrityTest is provided](work-product-compon
         ],
         "AcceptableUsage": [
           {
-            "WorkflowUsage": "partition-id:reference-data--WorkflowUsageType:Geomechanics:",
-            "WorkflowPersona": "partition-id:reference-data--WorkflowPersonaType:Petrophysicist:"
+            "WorkflowUsageTypeID": "partition-id:reference-data--WorkflowUsageType:Geomechanics:",
+            "WorkflowPersonaTypeID": "partition-id:reference-data--WorkflowPersonaType:Petrophysicist:"
           }
         ],
         "EffectiveDate": "2023-01-25",

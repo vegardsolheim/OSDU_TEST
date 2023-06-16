@@ -19,10 +19,10 @@ work-product-component indicating the overall quality of the data for the evalua
       collection of individual data quality rules with their run status.
     - [AbstractQualityMetric](../../../E-R/abstract/AbstractQualityMetric.1.1.0.md) schema fragment contains the
       properties for data profiling and data metrics of OSDU data types.
-- [reference-data--QualityDataRule](../../../E-R/reference-data/QualityDataRule.1.1.0.md) is used to create data
+- [reference-data--QualityDataRule](../../../E-R/reference-data/QualityDataRule.1.1.1.md) is used to create data
   quality rule(s), and the output of rule(s) execution is stored
   in [work-product-component--DataQuality](../../../E-R/work-product-component/DataQuality.1.3.0.md).
-- [reference-data--QualityDataRuleSet](../../../E-R/reference-data/QualityDataRuleSet.2.0.0.md) is used as a
+- [reference-data--QualityDataRuleSet](../../../E-R/reference-data/QualityDataRuleSet.2.0.1.md) is used as a
   collection of multiple data quality rules.
 
 The entity relationships are shown in the diagram below:
@@ -57,7 +57,7 @@ The purpose of the new changes were:
 ### 1. DataRuleDimensionTypes
 
 `data.DataRuleDimensionTypeID` property is introduced
-in [reference-data--QualityDataRule](../../../E-R/reference-data/QualityDataRule.1.1.0.md).
+in [reference-data--QualityDataRule](../../../E-R/reference-data/QualityDataRule.1.1.1.md).
 
 In the Data Quality Management space, there are widely known data quality dimensions, which are important to be able to
 assess the specific aspects of the data and clearly distinguish different rule purposes, such as:
@@ -81,12 +81,12 @@ The purpose of the new changes were:
 
 [AbstractReferenceType](../../../E-R/abstract/AbstractReferenceType.1.0.0.md), which was missing in
 previous `reference-data--QualityDataRuleSet:1.0.0`, is now included
-in [reference-data--QualityDataRuleSet](../../../E-R/reference-data/QualityDataRuleSet.2.0.0.md).
+in [reference-data--QualityDataRuleSet](../../../E-R/reference-data/QualityDataRuleSet.2.0.1.md).
 
 ### 2. EvaluatedKind
 
 `data.EvaluatedKind` property is introduced
-in [reference-data--QualityDataRuleSet](../../../E-R/reference-data/QualityDataRuleSet.2.0.0.md) to be able to
+in [reference-data--QualityDataRuleSet](../../../E-R/reference-data/QualityDataRuleSet.2.0.1.md) to be able to
 know which OSDU data type this rule-set applies to.
 
 <ins>A few important notes</ins>:

@@ -1326,30 +1326,38 @@ Detailed report of changes _after_ [2023-03-17](./_ChangeReports/ChangeReport-20
 Detailed report of changes _after_ [2023-05-05](./_ChangeReports/ChangeReport-2023-05-05.md).
 
 1. **AbstractTechnicalAssurance**<br>
-   The `Reviewers[]` array of AbstractContact was previously not searchable. With M19 this property becomes searchable (
-   flattened). <br>
-   The schema has **_not_** changed, however, to provide the indexer with the correct indexing instructions, it is
-   required to patch the record `kind`. This is only needed for records, which have populated TechnicalAssurance **_and_**
-   populated `Reviewers[]`.<br>
-   In order to make this available, the following fragments were also updated to refer to
-   AbstractTechnicalAssurance:1.2.0:
-    1. **Extensions to master-data entities** <br>
-       [AbstractMaster:1.2.0](abstract/AbstractMaster.1.2.0.md) is included by **_all_** master-data schemas, except the
-       experimental Reservoir:0.0.0 and ReservoirSegment:0.0.0. This achieves parity with work-product-component
-       entities. The links to all changes master-data are available in
-       the [migration guide](../Guides/MigrationGuides/M19/README.md#master-data).
-    2. **Consumption by work-product-component entities** <br>
-       [AbstractWPCGroupType:1.2.0](abstract/AbstractWPCGroupType.1.2.0.md) now includes
-       [AbstractTechnicalAssurance:1.2.0](abstract/AbstractTechnicalAssurance.1.2.0.md). All work-product-component
-       types are updated to offer the same Search behavior with regards to the Reviewers[]. More details in
-       the [migration guide](../Guides/MigrationGuides/M19/README.md#work-product-component).
-2. **Well Domain**
+   Changes in the 
+   [AbstractTechnicalAssurance](../Guides/MigrationGuides/M19/abstract--AbstractTechnicalAssurance.1.1.0.md)
+   fragment:
+    * The `Reviewers[]` array of AbstractContact was previously not searchable. With M19 this property becomes
+      searchable (flattened). Existing records with populated AbstractTechnicalAssurance objects will have to be
+      patched. The new fragment version is included by the new AbstractMaster and AbstractWPCGroupType versions,
+      see below.
+    * New `AcceptableUsage[].DataQualityID` and `UnacceptableUsage[].DataQualityID` relationships to actual
+      DataQuality assessment records, the "evidence".
+    * Deprecating `WorkflowUsage` &rarr; in favor of `WorkflowUsageTypeID` (naming consistency)
+    * Deprecating `WorkflowPersona` &rarr; in favor of `WorkflowPersonaTypeID` (naming consistency)
+    * Deprecating `QualityDataRuleSetID` &rarr; in favor of `DataQualityRuleSetID` referring to
+      reference-data--DataQualityRuleSet values (new, see below).
+2. **Extensions to master-data entities** <br>
+   [AbstractMaster:1.2.0](abstract/AbstractMaster.1.2.0.md) is included by **_all_** master-data schemas. Changes are 
+   listed [here](../Guides/MigrationGuides/M19/abstract--AbstractMaster.1.1.0.md). This, in turn,
+   includes the new `AbstractTechnicalAssurance:1.2.0`, which achieves parity with work-product-component
+   entities. The links to all changes master-data are available in
+   the [migration guide](../Guides/MigrationGuides/M19/README.md#master-data).
+3. **Consumption by work-product-component entities** <br>
+   [AbstractWPCGroupType:1.2.0](abstract/AbstractWPCGroupType.1.2.0.md) now includes
+   [AbstractTechnicalAssurance:1.2.0](abstract/AbstractTechnicalAssurance.1.2.0.md). Detailed changes are listed 
+   [here](../Guides/MigrationGuides/M19/abstract--AbstractWPCGroupType.1.1.0.md).
+   All work-product-component types are updated to offer the same Search behavior in regard to the Reviewers[]. More details in
+   the [migration guide](../Guides/MigrationGuides/M19/README.md#work-product-component).
+4. **Well Domain**
     1. Numerous repairs to
        [`osdu:wks:work-product-component--FormationIntegrityTest:1.2.0`](./work-product-component/FormationIntegrityTest.1.2.0.md),
        which was originally generated with corrupt assignments for titles, descriptions, examples, etc. Fortunately the
        value types stayed unchanged. The details are summarized in
        the [list of changes](../Guides/MigrationGuides/M19/work-product-component--FormationIntegrityTest.1.1.0.md).
-3. **Seismic Domain**<br>
+5. **Seismic Domain**<br>
    SeismicTraceData may be associated to multiple datasets, not only the main FileCollection via `data.Datasets[]`.
    Artefact datasets (via `data.Artefacts[]`) may have a different numerical resolution (or compression) than the
    original dataset, which is reflected in the `data.Precision.WordFormat` and `data.Precision.WordWidth`. By
@@ -1375,7 +1383,7 @@ Detailed report of changes _after_ [2023-05-05](./_ChangeReports/ChangeReport-20
        of [dataset--FileCollection.Slb.OpenZGY:1.1.0](../Guides/MigrationGuides/M19/dataset--FileCollection.Slb.OpenZGY.1.0.0.md)
        includes [AbstractSeismicPrecision](abstract/AbstractSeismicPrecision.1.0.0.md)
        and [AbstractCompressionInfo](../Guides/MigrationGuides/M19/abstract--AbstractCompressionInfo.1.0.0.md)
-4. **Reference Data**
+6. **Reference Data**
     1. **PPDM** takes over governance for the following reference value lists by adjusting the list description and the
        correction/augmentation of values:
         1. [`osdu:wks:reference-data--SaturationMethodType:1.0.1`](./reference-data/SaturationMethodType.1.0.1.md),

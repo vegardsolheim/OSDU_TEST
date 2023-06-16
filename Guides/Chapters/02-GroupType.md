@@ -168,7 +168,7 @@ two or more separate files. These are some characteristics of work product compo
 ### 2.4.1 Content References
 
 Work product components are meta-data about _content_. There are multiple ways to relate content. All options are
-provided via properties in the [AbstractWPCGroupType](../../E-R/abstract/AbstractWPCGroupType.1.1.0.md) schema fragment,
+provided via properties in the [AbstractWPCGroupType](../../E-R/abstract/AbstractWPCGroupType.1.2.0.md) schema fragment,
 which is included by all work-product-component entity types[^5]. The following figure illustrates the options with
 marked relationships (1), (2), (3).
 

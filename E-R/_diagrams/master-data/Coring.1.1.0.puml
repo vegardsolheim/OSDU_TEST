@@ -24,7 +24,7 @@ skinparam class {
 }
 package "Coring Outgoing Relationships View" <<rectangle>>
 {
-class "<size:36>Coring</size>" as Coring <<master-data>>
+class "<size:48>Coring</size>" as Coring <<master-data>>
 class "AnyGroupTypeObject" <<any-group-type>>
 abstract "Parameters[]" <<nested array>>
 "Coring" *-- "*" "Parameters[]"
@@ -65,6 +65,13 @@ class "Well" <<master-data>>
 class "Wellbore" <<master-data>>
 "VerticalMeasurement" --> "1" "Wellbore" : "VerticalReferenceEntityID"
 "Coring" --> "1" "Wellbore" : "WellboreID"
+class "DataQuality" <<work-product-component>>
+abstract "AcceptableUsage[]" <<nested array>>
+"TechnicalAssurances[]" *-- "*" "AcceptableUsage[]"
+"AcceptableUsage[]" --> "1" "DataQuality" : "DataQualityID"
+abstract "UnacceptableUsage[]" <<nested array>>
+"TechnicalAssurances[]" *-- "*" "UnacceptableUsage[]"
+"UnacceptableUsage[]" --> "1" "DataQuality" : "DataQualityID"
 class "WellLog" <<work-product-component>>
 "Coring" --> "1" "WellLog" : "PreferredDepthShiftsID"
 class "WellboreTrajectory" <<work-product-component>>
@@ -100,10 +107,13 @@ class "Reference Data Relationships" <<reference-data>> {
 ==
 "data.TechnicalAssuranceTypeID" → TechnicalAssuranceType
 ==
+"data.TechnicalAssurances[].AcceptableUsage[].DataQualityRuleSetID" → DataQualityRuleSet
 "data.TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID" → QualityDataRuleSet
 "data.TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID" → ValueChainStatusType
 "data.TechnicalAssurances[].AcceptableUsage[].WorkflowPersona" → WorkflowPersonaType
+"data.TechnicalAssurances[].AcceptableUsage[].WorkflowPersonaTypeID" → WorkflowPersonaType
 "data.TechnicalAssurances[].AcceptableUsage[].WorkflowUsage" → WorkflowUsageType
+"data.TechnicalAssurances[].AcceptableUsage[].WorkflowUsageTypeID" → WorkflowUsageType
 ==
 "data.TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID" → DataGovernanceRoleType
 "data.TechnicalAssurances[].Reviewers[].RoleTypeID" → ContactRoleType
@@ -111,10 +121,13 @@ class "Reference Data Relationships" <<reference-data>> {
 ==
 "data.TechnicalAssurances[].TechnicalAssuranceTypeID" → TechnicalAssuranceType
 ==
+"data.TechnicalAssurances[].UnacceptableUsage[].DataQualityRuleSetID" → DataQualityRuleSet
 "data.TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID" → QualityDataRuleSet
 "data.TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID" → ValueChainStatusType
 "data.TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona" → WorkflowPersonaType
+"data.TechnicalAssurances[].UnacceptableUsage[].WorkflowPersonaTypeID" → WorkflowPersonaType
 "data.TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage" → WorkflowUsageType
+"data.TechnicalAssurances[].UnacceptableUsage[].WorkflowUsageTypeID" → WorkflowUsageType
 ==
 "data.VerticalMeasurement.VerticalCRSID" → CoordinateReferenceSystem
 "data.VerticalMeasurement.VerticalMeasurementPathID" → VerticalMeasurementPath

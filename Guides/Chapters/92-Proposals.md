@@ -713,8 +713,8 @@ at [here](../../E-R/abstract/AbstractWorkProductComponent.1.0.0.md#table-of-abst
 
 </details>
 
-A complete list of `osdu:wks:AbstractWPCGroupType:1.0.0` Properties (Version 1.0.0) can be found
-at [here](../../E-R/abstract/AbstractWPCGroupType.1.0.0.md#table-of-abstractwpcgrouptype-properties-version-100).
+A complete list of `osdu:wks:AbstractWPCGroupType:1.2.0` Properties (Version 1.0.0) can be found
+at [here](../../E-R/abstract/AbstractWPCGroupType.1.2.0.md#table-of-abstractwpcgrouptype-properties-version-120).
 
 ### Appendix C.5.1 work-product-component/Activity
 

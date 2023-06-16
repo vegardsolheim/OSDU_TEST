@@ -989,11 +989,19 @@
   },
   "osdu:wks:master-data--Reservoir:0.0.0": {
     "data.NameAliases[]": "nested",
-    "data.GeoContexts[]": "nested"
+    "data.GeoContexts[]": "nested",
+    "data.TechnicalAssurances[]": "nested",
+    "data.TechnicalAssurances[].Reviewers[]": "flattened",
+    "data.TechnicalAssurances[].AcceptableUsage[]": "flattened",
+    "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened"
   },
   "osdu:wks:master-data--ReservoirSegment:0.0.0": {
     "data.NameAliases[]": "nested",
-    "data.GeoContexts[]": "nested"
+    "data.GeoContexts[]": "nested",
+    "data.TechnicalAssurances[]": "nested",
+    "data.TechnicalAssurances[].Reviewers[]": "flattened",
+    "data.TechnicalAssurances[].AcceptableUsage[]": "flattened",
+    "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened"
   },
   "osdu:wks:master-data--Rig:1.0.0": {
     "data.NameAliases[]": "nested",

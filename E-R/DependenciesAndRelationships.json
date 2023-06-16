@@ -2531,6 +2531,41 @@
       },
       {
         "cardinality": "*",
+        "name": "AcceptableUsage[].WorkflowUsageTypeID",
+        "targetEntity": "WorkflowUsageType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "AcceptableUsage[].WorkflowPersonaTypeID",
+        "targetEntity": "WorkflowPersonaType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "AcceptableUsage[].DataQualityRuleSetID",
+        "targetEntity": "DataQualityRuleSet",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "AcceptableUsage[].DataQualityID",
+        "targetEntity": "DataQuality",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "AcceptableUsage[].ValueChainStatusTypeID",
+        "targetEntity": "ValueChainStatusType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
         "name": "AcceptableUsage[].WorkflowUsage",
         "targetEntity": "WorkflowUsageType",
         "targetGroup": "reference-data",
@@ -2552,7 +2587,35 @@
       },
       {
         "cardinality": "*",
-        "name": "AcceptableUsage[].ValueChainStatusTypeID",
+        "name": "UnacceptableUsage[].WorkflowUsageTypeID",
+        "targetEntity": "WorkflowUsageType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "UnacceptableUsage[].WorkflowPersonaTypeID",
+        "targetEntity": "WorkflowPersonaType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "UnacceptableUsage[].DataQualityRuleSetID",
+        "targetEntity": "DataQualityRuleSet",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "UnacceptableUsage[].DataQualityID",
+        "targetEntity": "DataQuality",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "UnacceptableUsage[].ValueChainStatusTypeID",
         "targetEntity": "ValueChainStatusType",
         "targetGroup": "reference-data",
         "type": "relation"
@@ -2575,13 +2638,6 @@
         "cardinality": "*",
         "name": "UnacceptableUsage[].QualityDataRuleSetID",
         "targetEntity": "QualityDataRuleSet",
-        "targetGroup": "reference-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "*",
-        "name": "UnacceptableUsage[].ValueChainStatusTypeID",
-        "targetEntity": "ValueChainStatusType",
         "targetGroup": "reference-data",
         "type": "relation"
       }
@@ -10254,7 +10310,7 @@
   },
   "master-data--Reservoir.0.0.0": {
     "dependencies": [
-      "AbstractMaster.1.1.0"
+      "AbstractMaster.1.2.0"
     ],
     "entity_name": "Reservoir",
     "group": "master-data",
@@ -10264,7 +10320,7 @@
       {
         "cardinality": "1",
         "name": "allOf",
-        "targetEntity": "AbstractMaster.1.1.0",
+        "targetEntity": "AbstractMaster.1.2.0",
         "targetGroup": "abstract",
         "type": "composition"
       }
@@ -10272,7 +10328,7 @@
   },
   "master-data--ReservoirSegment.0.0.0": {
     "dependencies": [
-      "AbstractMaster.1.1.0"
+      "AbstractMaster.1.2.0"
     ],
     "entity_name": "ReservoirSegment",
     "group": "master-data",
@@ -10282,7 +10338,7 @@
       {
         "cardinality": "1",
         "name": "allOf",
-        "targetEntity": "AbstractMaster.1.1.0",
+        "targetEntity": "AbstractMaster.1.2.0",
         "targetGroup": "abstract",
         "type": "composition"
       },
