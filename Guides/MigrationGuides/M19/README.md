@@ -95,6 +95,13 @@
 * PPDM adoption: [SaturationMethodType:1.0.1](reference-data--SaturationMethodType.1.0.0.md)
 * PPDM adoption: [SeismicGeometryType:1.0.1](reference-data--SeismicGeometryType.1.0.1.md)
 
+**_Deprecations_**
+
+* Deprecated [ActivityType:1.0.1](reference-data--ActivityType.1.0.0.md) superseded by [TubularAssemblyActivityType:.1.0.0](../../../E-R/reference-data/TubularAssemblyActivityType.1.0.0.md)
+* Deprecated [SectionType:1.0.1](reference-data--SectionType.1.0.0.md) superseded by [TubularSectionType:.1.0.0](../../../E-R/reference-data/TubularSectionType.1.0.0.md)
+* Deprecated [QualityDataRule:1.1.1](reference-data--QualityDataRule.1.1.0.md) superseded by [DataQualityRule:1.0.0](../../../E-R/reference-data/DataQualityRule.1.0.0.md)
+* Deprecated [QualityDataRuleSet:2.0.1](reference-data--QualityDataRuleSet.2.0.0.md) superseded by [DataQualityRuleSet:1.0.0](../../../E-R/reference-data/DataQualityRuleSet.1.0.0.md)
+
 ---
 
 [Back to TOC](#TOC)

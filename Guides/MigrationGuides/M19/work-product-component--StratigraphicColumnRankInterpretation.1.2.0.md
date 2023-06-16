@@ -6,6 +6,7 @@
 
 Changes between [osdu:wks:work-product-component--StratigraphicColumnRankInterpretation:1.2.0](../../../E-R/work-product-component/StratigraphicColumnRankInterpretation.1.2.0.md) and [osdu:wks:work-product-component--StratigraphicColumnRankInterpretation:1.3.0](../../../E-R/work-product-component/StratigraphicColumnRankInterpretation.1.3.0.md) are listed below.
 
+[//]: # The Schema property change table contains manual comments, which must be protected? (Yes/No): No
 [//]: # "Please do not add any comments below this line. The following lines are auto-generated."
 
 # Schema Changes

@@ -6,6 +6,7 @@
 
 Changes between [osdu:wks:reference-data--QualityDataRule:1.1.0](../../../E-R/reference-data/QualityDataRule.1.1.0.md) and [osdu:wks:reference-data--QualityDataRule:1.1.1](../../../E-R/reference-data/QualityDataRule.1.1.1.md) are listed below.
 
+[//]: # The Schema property change table contains manual comments, which must be protected? (Yes/No): No
 [//]: # "Please do not add any comments below this line. The following lines are auto-generated."
 
 # Schema Changes
