@@ -21,7 +21,7 @@ for TOC Pyrolysis Analysis measurements having expected values and overall suita
 
 <summary markdown="span">Validity QualityDataRule # 1 to check for "Hydrogen Index HI value should not be negative" JSON Schema Fragment Example</summary>
 
-<OsduImportJSON>[Validity QualityDataRule1, Full](reference-data/QualityDataRule1-Validity-HINotNegative.json#only.data)</OsduImportJSON>
+<OsduImportJSON>[Validity QualityDataRule1, Full](reference-data/DataQualityRule1-Validity-HINotNegative.json#only.data)</OsduImportJSON>
 
 ```json
 {
@@ -49,7 +49,7 @@ for TOC Pyrolysis Analysis measurements having expected values and overall suita
 
 <summary markdown="span">Validity QualityDataRule # 2 to check for "Oxygen Index OI should not be outside allowed range" JSON Schema Fragment Example</summary>
 
-<OsduImportJSON>[Validity QualityDataRule2, Full](reference-data/QualityDataRule2-Validity-OINotOutsideRange.json#only.data)</OsduImportJSON>
+<OsduImportJSON>[Validity QualityDataRule2, Full](reference-data/DataQualityRule2-Validity-OINotOutsideRange.json#only.data)</OsduImportJSON>
 
 ```json
 {
@@ -77,7 +77,7 @@ for TOC Pyrolysis Analysis measurements having expected values and overall suita
 
 <summary markdown="span">Validity QualityDataRule # 3 to check for "Organic Matter Production Index PI value should not be outside allowed range" JSON Schema Fragment Example</summary>
 
-<OsduImportJSON>[Validity QualityDataRule3, Full](reference-data/QualityDataRule3-Validity-PINotOutsideRange.json#only.data)</OsduImportJSON>
+<OsduImportJSON>[Validity QualityDataRule3, Full](reference-data/DataQualityRule3-Validity-PINotOutsideRange.json#only.data)</OsduImportJSON>
 
 ```json
 {
@@ -108,7 +108,7 @@ values.
 
 <summary markdown="span">Consistency QualityDataRule # 1 to check for "TOC and source potential S2 values combination should be consistent" JSON Schema Fragment Example</summary>
 
-<OsduImportJSON>[Consistency QualityDataRule1, Full](reference-data/QualityDataRule1-Consistency-SourcePotentialConsistent.json#only.data)</OsduImportJSON>
+<OsduImportJSON>[Consistency QualityDataRule1, Full](reference-data/DataQualityRule1-Consistency-SourcePotentialConsistent.json#only.data)</OsduImportJSON>
 
 ```json
 {
@@ -139,7 +139,7 @@ The above different data quality rules can then be aggregated into a rule-set fo
 
 <summary markdown="span">QualityDataRuleSet to check for to check for the dataset score against Source Rock Screening rules JSON Schema Fragment Example</summary>
 
-<OsduImportJSON>[QualityDataRuleSet, Full](reference-data/QualityDataRuleSet1-SourceRockScreening.json#only.data)</OsduImportJSON>
+<OsduImportJSON>[QualityDataRuleSet, Full](reference-data/DataQualityRuleSet1-SourceRockScreening.json#only.data)</OsduImportJSON>
 
 ```json
 {
@@ -148,40 +148,40 @@ The above different data quality rules can then be aggregated into a rule-set fo
     "DataRuleSetIDs": [],
     "DataRules": [
       {
-        "DataRuleID": "namespace:reference-data--QualityDataRule:CGG.ValidityHI:",
-        "DataRulePurposeClass": "namespace:reference-data--DataRulePurposeType:Warning:"
+        "DataRuleID": "namespace:reference-data--DataQualityRule:CGG.ValidityHI:",
+        "DataRulePurposeTypeID": "namespace:reference-data--DataRulePurposeType:Warning:"
       },
       {
-        "DataRuleID": "namespace:reference-data--QualityDataRule:CGG.ValidityOI:",
-        "DataRulePurposeClass": "namespace:reference-data--DataRulePurposeType:Warning:"
+        "DataRuleID": "namespace:reference-data--DataQualityRule:CGG.ValidityOI:",
+        "DataRulePurposeTypeID": "namespace:reference-data--DataRulePurposeType:Warning:"
       },
       {
-        "DataRuleID": "namespace:reference-data--QualityDataRule:CGG.ValidityPI:",
-        "DataRulePurposeClass": "namespace:reference-data--DataRulePurposeType:Warning:"
+        "DataRuleID": "namespace:reference-data--DataQualityRule:CGG.ValidityPI:",
+        "DataRulePurposeTypeID": "namespace:reference-data--DataRulePurposeType:Warning:"
       },
       {
-        "DataRuleID": "namespace:reference-data--QualityDataRule:CGG.ValidityS1:",
-        "DataRulePurposeClass": "namespace:reference-data--DataRulePurposeType:Warning:"
+        "DataRuleID": "namespace:reference-data--DataQualityRule:CGG.ValidityS1:",
+        "DataRulePurposeTypeID": "namespace:reference-data--DataRulePurposeType:Warning:"
       },
       {
-        "DataRuleID": "namespace:reference-data--QualityDataRule:CGG.ValidityS2:",
-        "DataRulePurposeClass": "namespace:reference-data--DataRulePurposeType:Warning:"
+        "DataRuleID": "namespace:reference-data--DataQualityRule:CGG.ValidityS2:",
+        "DataRulePurposeTypeID": "namespace:reference-data--DataRulePurposeType:Warning:"
       },
       {
-        "DataRuleID": "namespace:reference-data--QualityDataRule:CGG.ValidityS3:",
-        "DataRulePurposeClass": "namespace:reference-data--DataRulePurposeType:Warning:"
+        "DataRuleID": "namespace:reference-data--DataQualityRule:CGG.ValidityS3:",
+        "DataRulePurposeTypeID": "namespace:reference-data--DataRulePurposeType:Warning:"
       },
       {
-        "DataRuleID": "namespace:reference-data--QualityDataRule:CGG.ValidityTMax:",
-        "DataRulePurposeClass": "namespace:reference-data--DataRulePurposeType:Warning:"
+        "DataRuleID": "namespace:reference-data--DataQualityRule:CGG.ValidityTMax:",
+        "DataRulePurposeTypeID": "namespace:reference-data--DataRulePurposeType:Warning:"
       },
       {
-        "DataRuleID": "namespace:reference-data--QualityDataRule:CGG.ValidityTOC:",
-        "DataRulePurposeClass": "namespace:reference-data--DataRulePurposeType:Warning:"
+        "DataRuleID": "namespace:reference-data--DataQualityRule:CGG.ValidityTOC:",
+        "DataRulePurposeTypeID": "namespace:reference-data--DataRulePurposeType:Warning:"
       },
       {
-        "DataRuleID": "namespace:reference-data--QualityDataRule:CGG.ConsistencySourcePotential:",
-        "DataRulePurposeClass": "namespace:reference-data--DataRulePurposeType:Warning:"
+        "DataRuleID": "namespace:reference-data--DataQualityRule:CGG.ConsistencySourcePotential:",
+        "DataRulePurposeTypeID": "namespace:reference-data--DataRulePurposeType:Warning:"
       }
     ],
     "EvaluatedKind": "osdu:wks:DDMSDatasets:",
@@ -228,11 +228,11 @@ Since 6 rules out of 9 are passing, but "ValidyTMax" and "ConsistencySourcePoten
       "urn://wddms-3/uuid:20840361-adc0-4842-999b-5639bd07bb38"
     ],
     "EvaluatedKind": "osdu:wks:group-type--EntityType:2",
-    "DataRuleSetID": "namespace:reference-data--QualityDataRuleSet:CGG.SourceRockScreening:",
+    "DataQualityRuleSetID": "namespace:reference-data--DataQualityRuleSet:CGG.SourceRockScreening:",
     "StartDateTime": "2020-02-13T09:13:15.55Z",
     "DataRules": [
       {
-        "DataRuleID": "namespace:reference-data--QualityDataRule:CGG.ValidityHI:",
+        "DataQualityRuleID": "namespace:reference-data--DataQualityRule:CGG.ValidityHI:",
         "DataRulePurposeTypeID": "namespace:reference-data--DataRulePurposeType:Warning:",
         "DataRuleStatement": "HydrogenIndex should not be negative",
         "Weight": 0.075,
@@ -246,7 +246,7 @@ Since 6 rules out of 9 are passing, but "ValidyTMax" and "ConsistencySourcePoten
         ]
       },
       {
-        "DataRuleID": "namespace:reference-data--QualityDataRule:CGG.ValidityOI:",
+        "DataQualityRuleID": "namespace:reference-data--DataQualityRule:CGG.ValidityOI:",
         "DataRulePurposeTypeID": "namespace:reference-data--DataRulePurposeType:Warning:",
         "DataRuleStatement": "OxygenIndex should not be outside allowed range",
         "Weight": 0.075,
@@ -260,7 +260,7 @@ Since 6 rules out of 9 are passing, but "ValidyTMax" and "ConsistencySourcePoten
         ]
       },
       {
-        "DataRuleID": "namespace:reference-data--QualityDataRule:CGG.ValidityPI:",
+        "DataQualityRuleID": "namespace:reference-data--DataQualityRule:CGG.ValidityPI:",
         "DataRulePurposeTypeID": "namespace:reference-data--DataRulePurposeType:Warning:",
         "DataRuleStatement": "ProductionIndex should not be outside allowed range",
         "Weight": 0.075,
@@ -274,7 +274,7 @@ Since 6 rules out of 9 are passing, but "ValidyTMax" and "ConsistencySourcePoten
         ]
       },
       {
-        "DataRuleID": "namespace:reference-data--QualityDataRule:CGG.ValidityS1:",
+        "DataQualityRuleID": "namespace:reference-data--DataQualityRule:CGG.ValidityS1:",
         "DataRulePurposeTypeID": "namespace:reference-data--DataRulePurposeType:Warning:",
         "DataRuleStatement": "S1 should not be outside allowed range",
         "Weight": 0.075,
@@ -288,7 +288,7 @@ Since 6 rules out of 9 are passing, but "ValidyTMax" and "ConsistencySourcePoten
         ]
       },
       {
-        "DataRuleID": "namespace:reference-data--QualityDataRule:CGG.ValidityS2:",
+        "DataQualityRuleID": "namespace:reference-data--DataQualityRule:CGG.ValidityS2:",
         "DataRulePurposeTypeID": "namespace:reference-data--DataRulePurposeType:Warning:",
         "DataRuleStatement": "S2 should not be outside allowed range",
         "Weight": 0.2,
@@ -308,7 +308,7 @@ Since 6 rules out of 9 are passing, but "ValidyTMax" and "ConsistencySourcePoten
         ]
       },
       {
-        "DataRuleID": "namespace:reference-data--QualityDataRule:CGG.ValidityS3:",
+        "DataQualityRuleID": "namespace:reference-data--DataQualityRule:CGG.ValidityS3:",
         "DataRulePurposeTypeID": "namespace:reference-data--DataRulePurposeType:Warning:",
         "DataRuleStatement": "S3 should not be outside allowed range",
         "Weight": 0.075,
@@ -322,7 +322,7 @@ Since 6 rules out of 9 are passing, but "ValidyTMax" and "ConsistencySourcePoten
         ]
       },
       {
-        "DataRuleID": "namespace:reference-data--QualityDataRule:CGG.ValidityTMax:",
+        "DataQualityRuleID": "namespace:reference-data--DataQualityRule:CGG.ValidityTMax:",
         "DataRulePurposeTypeID": "namespace:reference-data--DataRulePurposeType:Warning:",
         "DataRuleStatement": "TMax should not be outside allowed range",
         "Weight": 0.2,
@@ -336,7 +336,7 @@ Since 6 rules out of 9 are passing, but "ValidyTMax" and "ConsistencySourcePoten
         ]
       },
       {
-        "DataRuleID": "namespace:reference-data--QualityDataRule:CGG.ValidityTOC:",
+        "DataQualityRuleID": "namespace:reference-data--DataQualityRule:CGG.ValidityTOC:",
         "DataRulePurposeTypeID": "namespace:reference-data--DataRulePurposeType:Warning:",
         "DataRuleStatement": "TOC should not be negative and TOC should not be outside allowed range",
         "Weight": 0.075,
@@ -350,7 +350,7 @@ Since 6 rules out of 9 are passing, but "ValidyTMax" and "ConsistencySourcePoten
         ]
       },
       {
-        "DataRuleID": "namespace:reference-data--QualityDataRule:CGG.ConsistencySourcePotential:",
+        "DataQualityRuleID": "namespace:reference-data--DataQualityRule:CGG.ConsistencySourcePotential:",
         "DataRulePurposeTypeID": "namespace:reference-data--DataRulePurposeType:Warning:",
         "DataRuleStatement": "TOC and source potential S2 values combination should be consistent",
         "Weight": 0.15,

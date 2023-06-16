@@ -48,11 +48,11 @@
       "urn://wddms-3/uuid:20840361-adc0-4842-999b-5639bd07bb38"
     ],
     "EvaluatedKind": "osdu:wks:group-type--EntityType:2",
-    "DataRuleSetID": "namespace:reference-data--QualityDataRuleSet:CGG.SourceRockScreening:",
+    "DataQualityRuleSetID": "namespace:reference-data--DataQualityRuleSet:CGG.SourceRockScreening:",
     "StartDateTime": "2020-02-13T09:13:15.55Z",
     "DataRules": [
       {
-        "DataRuleID": "namespace:reference-data--QualityDataRule:CGG.ValidityHI:",
+        "DataQualityRuleID": "namespace:reference-data--DataQualityRule:CGG.ValidityHI:",
         "DataRulePurposeTypeID": "namespace:reference-data--DataRulePurposeType:Warning:",
         "DataRuleStatement": "HydrogenIndex should not be negative",
         "Weight": 0.075,
@@ -66,7 +66,7 @@
         ]
       },
       {
-        "DataRuleID": "namespace:reference-data--QualityDataRule:CGG.ValidityOI:",
+        "DataQualityRuleID": "namespace:reference-data--DataQualityRule:CGG.ValidityOI:",
         "DataRulePurposeTypeID": "namespace:reference-data--DataRulePurposeType:Warning:",
         "DataRuleStatement": "OxygenIndex should not be outside allowed range",
         "Weight": 0.075,
@@ -80,7 +80,7 @@
         ]
       },
       {
-        "DataRuleID": "namespace:reference-data--QualityDataRule:CGG.ValidityPI:",
+        "DataQualityRuleID": "namespace:reference-data--DataQualityRule:CGG.ValidityPI:",
         "DataRulePurposeTypeID": "namespace:reference-data--DataRulePurposeType:Warning:",
         "DataRuleStatement": "ProductionIndex should not be outside allowed range",
         "Weight": 0.075,
@@ -94,7 +94,7 @@
         ]
       },
       {
-        "DataRuleID": "namespace:reference-data--QualityDataRule:CGG.ValidityS1:",
+        "DataQualityRuleID": "namespace:reference-data--DataQualityRule:CGG.ValidityS1:",
         "DataRulePurposeTypeID": "namespace:reference-data--DataRulePurposeType:Warning:",
         "DataRuleStatement": "S1 should not be outside allowed range",
         "Weight": 0.075,
@@ -108,7 +108,7 @@
         ]
       },
       {
-        "DataRuleID": "namespace:reference-data--QualityDataRule:CGG.ValidityS2:",
+        "DataQualityRuleID": "namespace:reference-data--DataQualityRule:CGG.ValidityS2:",
         "DataRulePurposeTypeID": "namespace:reference-data--DataRulePurposeType:Warning:",
         "DataRuleStatement": "S2 should not be outside allowed range",
         "Weight": 0.2,
@@ -128,7 +128,7 @@
         ]
       },
       {
-        "DataRuleID": "namespace:reference-data--QualityDataRule:CGG.ValidityS3:",
+        "DataQualityRuleID": "namespace:reference-data--DataQualityRule:CGG.ValidityS3:",
         "DataRulePurposeTypeID": "namespace:reference-data--DataRulePurposeType:Warning:",
         "DataRuleStatement": "S3 should not be outside allowed range",
         "Weight": 0.075,
@@ -142,7 +142,7 @@
         ]
       },
       {
-        "DataRuleID": "namespace:reference-data--QualityDataRule:CGG.ValidityTMax:",
+        "DataQualityRuleID": "namespace:reference-data--DataQualityRule:CGG.ValidityTMax:",
         "DataRulePurposeTypeID": "namespace:reference-data--DataRulePurposeType:Warning:",
         "DataRuleStatement": "TMax should not be outside allowed range",
         "Weight": 0.2,
@@ -156,7 +156,7 @@
         ]
       },
       {
-        "DataRuleID": "namespace:reference-data--QualityDataRule:CGG.ValidityTOC:",
+        "DataQualityRuleID": "namespace:reference-data--DataQualityRule:CGG.ValidityTOC:",
         "DataRulePurposeTypeID": "namespace:reference-data--DataRulePurposeType:Warning:",
         "DataRuleStatement": "TOC should not be negative and TOC should not be outside allowed range",
         "Weight": 0.075,
@@ -170,7 +170,7 @@
         ]
       },
       {
-        "DataRuleID": "namespace:reference-data--QualityDataRule:CGG.ConsistencySourcePotential:",
+        "DataQualityRuleID": "namespace:reference-data--DataQualityRule:CGG.ConsistencySourcePotential:",
         "DataRulePurposeTypeID": "namespace:reference-data--DataRulePurposeType:Warning:",
         "DataRuleStatement": "TOC and source potential S2 values combination should be consistent",
         "Weight": 0.15,
