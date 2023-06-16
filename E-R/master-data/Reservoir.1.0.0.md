@@ -9,7 +9,7 @@ A reservoir is a subsurface rock formation which 1) is a volume of porous and pe
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--Reservoir:1.0.0`
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
-* **Migration Guide (M19)** [`osdu:wks:master-data--Reservoir:0.0.0` &rarr; `osdu:wks:master-data--Reservoir:1.0.0`](../../Guides/MigrationGuides/M19/Reservoir.0.0.0.md)
+* **Migration Guide (M19)** [`osdu:wks:master-data--Reservoir:0.0.0` &rarr; `osdu:wks:master-data--Reservoir:1.0.0`](../../Guides/MigrationGuides/M19/master-data--Reservoir.0.0.0.md)
 * Link to &rarr; Proposal workbook [Reservoir.1.0.0.xlsx](../../Proposals/master-data/Reservoir.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema Reservoir.1.0.0.json](../../Authoring/master-data/Reservoir.1.0.0.json)
 * Link to &rarr; [Generated Schema Reservoir.1.0.0.json](../../Generated/master-data/Reservoir.1.0.0.json)

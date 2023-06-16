@@ -11,7 +11,7 @@ Standard values for the general geometrical layout of the seismic acquisition su
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * **Superseded by** &rarr; [`osdu:wks:reference-data--SeismicGeometryType:1.0.2`](SeismicGeometryType.1.0.2.md)
-* **Migration Guide (M19)** [`osdu:wks:reference-data--SeismicGeometryType:1.0.1` &rarr; `osdu:wks:reference-data--SeismicGeometryType:1.0.2`](../../Guides/MigrationGuides/M19/SeismicGeometryType.1.0.1.md)
+* **Migration Guide (M19)** [`osdu:wks:reference-data--SeismicGeometryType:1.0.1` &rarr; `osdu:wks:reference-data--SeismicGeometryType:1.0.2`](../../Guides/MigrationGuides/M19/reference-data--SeismicGeometryType.1.0.1.md)
 * **Migration Guide (M17)** [`osdu:wks:reference-data--SeismicGeometryType:1.0.0` &rarr; `osdu:wks:reference-data--SeismicGeometryType:1.0.1`](../../Guides/MigrationGuides/M17/SeismicGeometryType.1.0.0.md)
 * Link to &rarr; [Authoring Schema SeismicGeometryType.1.0.1.json](../../Authoring/reference-data/SeismicGeometryType.1.0.1.json)
 * Link to &rarr; [Generated Schema SeismicGeometryType.1.0.1.json](../../Generated/reference-data/SeismicGeometryType.1.0.1.json)

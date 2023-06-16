@@ -1330,11 +1330,11 @@ Detailed report of changes _after_ [2023-05-05](./_ChangeReports/ChangeReport-20
        [`osdu:wks:work-product-component--FormationIntegrityTest:1.2.0`](./work-product-component/FormationIntegrityTest.1.2.0.md),
        which was originally generated with corrupt assignments for titles, descriptions, examples, etc. Fortunately the
        value types stayed unchanged. The details are summarized in
-       the [list of changes](../Guides/MigrationGuides/M19/FormationIntegrityTest.1.1.0.md).
+       the [list of changes](../Guides/MigrationGuides/M19/reference-data--FormationIntegrityTest.1.1.0.md).
 2. **Reference Data**
     1. **PPDM** takes over governance for the following reference value lists by adjusting the list description and the
        correction/augmentation of values:
         1. [`osdu:wks:reference-data--SaturationMethodType:1.0.1`](./reference-data/SaturationMethodType.1.0.1.md),
-           detailed [list of changes here](../Guides/MigrationGuides/M19/SaturationMethodType.1.0.0.md).
+           detailed [list of changes here](../Guides/MigrationGuides/M19/reference-data--SaturationMethodType.1.0.0.md).
         2. [`osdu:wks:reference-data--SeismicGeometryType:1.0.2`](./reference-data/SeismicGeometryType.1.0.2.md),
-           detailed [list of changes here](../Guides/MigrationGuides/M19/SeismicGeometryType.1.0.1.md).
+           detailed [list of changes here](../Guides/MigrationGuides/M19/reference-data--SeismicGeometryType.1.0.1.md).
