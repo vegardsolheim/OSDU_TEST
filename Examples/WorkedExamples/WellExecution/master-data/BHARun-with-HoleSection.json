@@ -1,6 +1,6 @@
 {
   "id": "namespace:master-data--BHARun:4ca984f6-dd40-473d-bd78-42494c8f948e",
-  "kind": "osdu:wks:master-data--BHARun:1.0.0",
+  "kind": "osdu:wks:master-data--BHARun:1.1.0",
   "version": 1646080411604,
   "legal": {
     "legaltags": [
@@ -233,12 +233,12 @@
               "Point": [
                 {
                   "ObservationMeasuredDepth": 1066.8,
-                  "Value": 8.466666666666668E-4,
+                  "Value": 0.0008466666666666668,
                   "ValueUnitID": "namespace:reference-data--UnitOfMeasure:m%2Fs:",
                   "PointsSources": [
                     {
                       "Name": "Manual Input",
-                      "Value": 8.466666666666668E-4,
+                      "Value": 0.0008466666666666668,
                       "ValueUnitID": "namespace:reference-data--UnitOfMeasure:m%2Fs:",
                       "Description": "Batch Input"
                     }
@@ -246,12 +246,12 @@
                 },
                 {
                   "ObservationMeasuredDepth": 2316.48,
-                  "Value": 8.466666666666668E-4,
+                  "Value": 0.0008466666666666668,
                   "ValueUnitID": "namespace:reference-data--UnitOfMeasure:m%2Fs:",
                   "PointsSources": [
                     {
                       "Name": "Manual Input",
-                      "Value": 8.466666666666668E-4,
+                      "Value": 0.0008466666666666668,
                       "ValueUnitID": "namespace:reference-data--UnitOfMeasure:m%2Fs:",
                       "Description": "Batch Input"
                     }
@@ -519,7 +519,7 @@
     {
       "kind": "Unit",
       "name": "m",
-      "unitOfMeasureID": "namespace::reference-data--UnitOfMeasure:m:",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:",
       "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m\",\"baseMeasurement\":{\"ancestry\":\"L\",\"type\":\"UM\"},\"type\":\"UAD\"}",
       "propertyNames": [
         "RunParameterPlans[].RunStartHoleMeasuredDepth",
@@ -531,7 +531,7 @@
     {
       "kind": "Unit",
       "name": "J",
-      "unitOfMeasureID": "namespace::reference-data--UnitOfMeasure:J:",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:J:",
       "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"J\",\"baseMeasurement\":{\"ancestry\":\"L2M/T2\",\"type\":\"UM\"},\"type\":\"UAD\"}",
       "propertyNames": [
         "RunParameterPlans[0].OperationParameterPlan.TorqueOnBottomGroup.MaximumTorqueOnBottom.Point[].Value",
@@ -543,7 +543,7 @@
     {
       "kind": "Unit",
       "name": "rad/s",
-      "unitOfMeasureID": "namespace::reference-data--UnitOfMeasure:rad%2Fs:",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:rad%2Fs:",
       "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"rad/s\",\"baseMeasurement\":{\"ancestry\":\"A/T\",\"type\":\"UM\"},\"type\":\"UAD\"}",
       "propertyNames": [
         "RunParameterPlans[0].OperationParameterPlan.RPMGroup.MaximumRPM.Point[].Value",
@@ -557,7 +557,7 @@
     {
       "kind": "Unit",
       "name": "m/s",
-      "unitOfMeasureID": "namespace::reference-data--UnitOfMeasure:m%2Fs:",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m%2Fs:",
       "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m/s\",\"baseMeasurement\":{\"ancestry\":\"L/T\",\"type\":\"UM\"},\"type\":\"UAD\"}",
       "propertyNames": [
         "RunParameterPlans[0].OperationParameterPlan.ROPGroup.MaximumROP.Point[].Value",

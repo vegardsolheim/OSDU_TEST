@@ -94,6 +94,8 @@ class MigrationGuideInventory(object):
 
     @staticmethod
     def __extract_kind_from_md_header(line: str, name_to_search: str, md_file: str) -> Union[str, None]:
+        if name_to_search.startswith(f'{Constants.ABSTRACT}{Constants.SEPARATOR_UNESCAPED}'):
+            name_to_search = name_to_search.split(Constants.SEPARATOR_UNESCAPED)[-1]  # hack for abstract pseudo group
         if line.startswith('# '):
             words = line.split()
             for word in words:

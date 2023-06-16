@@ -22,7 +22,7 @@ for the example records, which demonstrate the usage of the data model.
 
 ## PerforationJob (1.2)
 
-The `PerforationJob` documentation  [can be found here](../../../E-R/master-data/PerforationJob.1.0.0.md). The example
+The `PerforationJob` documentation  [can be found here](../../../E-R/master-data/PerforationJob.1.1.0.md). The example
 below reflects the job in the in step number
 "_2. First set of perforations added during first perforation gun run_"  in "_1. Initial Completion_"
 as shown in [Figure 1](#LifeCycleFigure).
@@ -107,7 +107,7 @@ as shown in [Figure 1](#LifeCycleFigure).
 
 ## PerforationInterval (1.2)
 
-The PerforationInterval documentation [can be found here](../../../E-R/master-data/PerforationInterval.1.0.0.md). The
+The PerforationInterval documentation [can be found here](../../../E-R/master-data/PerforationInterval.1.1.0.md). The
 four intervals also correspond to step number
 "_2. First set of perforations added during first perforation gun run_"  in "_1. Initial Completion_"
 as shown in [Figure 1](#LifeCycleFigure). There are four separate `PerforationInterval` record instances created to
@@ -916,7 +916,7 @@ manage its list of Wellbore Openings IDs.
 
 ![ConceptualModelWellboreOpeningIsolatedInterval](Illustrations/ConceptualModelOpeningIsolatedInterval.png)
 
-[WellboreOpening](../../../E-R/master-data/WellboreOpening.1.1.0.md) records link perforation intervals and isolated
+[WellboreOpening](../../../E-R/master-data/WellboreOpening.1.2.0.md) records link perforation intervals and isolated
 intervals to reservoir elements, either the main [Reservoir](../../../E-R/master-data/Reservoir.0.0.0.md) or — in finer
 granularity — [ReservoirSegment](../../../E-R/master-data/ReservoirSegment.0.0.0.md). WellboreOpening records do not
 have to relate to both Reservoir and ReservoirSegment. ReservoirSegment refers to its (main) Reservoir itself, so that
@@ -1473,7 +1473,7 @@ Wellbore Openings in examples:
 
 ## IsolatedInterval
 
-For convenience, the conceptual model is repeated here. An [IsolatedInterval](../../../E-R/master-data/IsolatedInterval.1.0.0.md)
+For convenience, the conceptual model is repeated here. An [IsolatedInterval](../../../E-R/master-data/IsolatedInterval.1.1.0.md)
 is related to the main wellbore by `data.MeasuredDepthTop` and most commonly by a single element in
 `data.IsolatedIntervalBases[].MeasuredDepthBase` in the **_same_** wellbore. In exceptional cases, it is, however,
 possible define multiple `data.IsolatedIntervalBases[].MeasuredDepthBase` in different lateral wellbore (indicated by

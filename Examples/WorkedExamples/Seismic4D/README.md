@@ -474,7 +474,7 @@ This would allow for grouping of related volumes and each dataset would know its
 Explore use as-is or creation of seismic variant.
 
 A SeismicTraceData record can be declared as part of a time-lapse sequence by means of a relationship to a
-[TimeSeries](../../../E-R/work-product-component/TimeSeries.1.1.0.md) record. The latter holds all the 'dates' in an
+[TimeSeries](../../../E-R/work-product-component/TimeSeries.1.2.0.md) record. The latter holds all the 'dates' in an
 ordered list of date times, see figure below.
 
 ![SeismicTraceData-TimeLapse.png](Illustrations/SeismicTraceData-TimeLapse.png)

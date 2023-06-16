@@ -79,6 +79,8 @@ Well  →  SpatialLocation.SpatialParameterTypeID
 WellActivity  →  SpatialLocation.SpatialParameterTypeID
 WellActivityProgram  →  SpatialLocation.SpatialParameterTypeID
 WellBarrierElementTest  →  SpatialLocation.SpatialParameterTypeID
+WellPlanningWell  →  SpatialLocation.SpatialParameterTypeID
+WellPlanningWellbore  →  SpatialLocation.SpatialParameterTypeID
 Wellbore  →  SpatialLocation.SpatialParameterTypeID
 WellboreArchitecture  →  SpatialLocation.SpatialParameterTypeID
 WellboreOpening  →  SpatialLocation.SpatialParameterTypeID

@@ -375795,6 +375795,307 @@
         "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateReferenceSystem.1.1.0.json; commit SHA ad1bf0bf.",
         "CommitDate": "2022-12-21T08:41:03+01:00"
       }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:Projected:EPSG::26799",
+      "kind": "osdu:wks:reference-data--CoordinateReferenceSystem:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "BaseCRS": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 4267
+          },
+          "BaseCRSID": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:Geographic2D:EPSG::4267:",
+          "Name": "NAD27"
+        },
+        "Code": "26799",
+        "CodeAsNumber": 26799,
+        "CodeSpace": "EPSG",
+        "CoordinateReferenceSystemType": "ProjectedCRS",
+        "CoordinateSystem": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 4497
+          },
+          "Name": "Cartesian 2D CS. Axes: easting, northing (X,Y). Orientations: east, north. UoM: ftUS.",
+          "HorizontalAxisUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:ft%5BUS%5D:"
+        },
+        "Datum": {},
+        "ID": "Projected:EPSG::26799",
+        "Kind": "projected",
+        "Name": "NAD27 / California zone VII",
+        "PersistableReference": "{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"26799\"},\"name\":\"NAD_1927_StatePlane_California_VII_FIPS_0407\",\"type\":\"LBC\",\"ver\":\"PE_10_9_1\",\"wkt\":\"PROJCS[\\\"NAD_1927_StatePlane_California_VII_FIPS_0407\\\",GEOGCS[\\\"GCS_North_American_1927\\\",DATUM[\\\"D_North_American_1927\\\",SPHEROID[\\\"Clarke_1866\\\",6378206.4,294.9786982]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],PROJECTION[\\\"Lambert_Conformal_Conic\\\"],PARAMETER[\\\"False_Easting\\\",4186692.58],PARAMETER[\\\"False_Northing\\\",4160926.74],PARAMETER[\\\"Central_Meridian\\\",-118.3333333333333],PARAMETER[\\\"Standard_Parallel_1\\\",33.86666666666667],PARAMETER[\\\"Standard_Parallel_2\\\",34.41666666666666],PARAMETER[\\\"Latitude_Of_Origin\\\",34.13333333333333],UNIT[\\\"Foot_US\\\",0.3048006096012192],AUTHORITY[\\\"EPSG\\\",26799]]\"}",
+        "PreferredUsage": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 6631
+          },
+          "Extent": {
+            "AuthorityCode": {
+              "Authority": "EPSG",
+              "Code": 2181
+            },
+            "BoundingBoxEastBoundLongitude": -117.63,
+            "BoundingBoxNorthBoundLatitude": 34.83,
+            "BoundingBoxSouthBoundLatitude": 33.66,
+            "BoundingBoxWestBoundLongitude": -118.96,
+            "Description": "United States (USA) - California - Los Angeles county.",
+            "Name": "USA - California - SPCS27 - 7"
+          },
+          "Name": "USA - California - SPCS27 - 7",
+          "Scope": {
+            "AuthorityCode": {
+              "Authority": "EPSG",
+              "Code": 1142
+            },
+            "Name": "Engineering survey, topographic mapping."
+          }
+        },
+        "Projection": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 10408
+          },
+          "Name": "California CS27 zone VII"
+        },
+        "RevisionDate": "2005-07-05T00:00:00+00:00",
+        "Usages": [
+          {
+            "AuthorityCode": {
+              "Authority": "EPSG",
+              "Code": 6631
+            },
+            "Extent": {
+              "AuthorityCode": {
+                "Authority": "EPSG",
+                "Code": 2181
+              },
+              "BoundingBoxEastBoundLongitude": -117.63,
+              "BoundingBoxNorthBoundLatitude": 34.83,
+              "BoundingBoxSouthBoundLatitude": 33.66,
+              "BoundingBoxWestBoundLongitude": -118.96,
+              "Description": "United States (USA) - California - Los Angeles county.",
+              "Name": "USA - California - SPCS27 - 7"
+            },
+            "Name": "USA - California - SPCS27 - 7",
+            "Scope": {
+              "AuthorityCode": {
+                "Authority": "EPSG",
+                "Code": 1142
+              },
+              "Name": "Engineering survey, topographic mapping."
+            }
+          }
+        ],
+        "Wgs84Coordinates": {
+          "type": "FeatureCollection",
+          "features": [
+            {
+              "type": "Feature",
+              "properties": {},
+              "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                  [
+                    [
+                      -118.96,
+                      33.66
+                    ],
+                    [
+                      -117.63,
+                      33.66
+                    ],
+                    [
+                      -117.63,
+                      34.83
+                    ],
+                    [
+                      -118.96,
+                      34.83
+                    ],
+                    [
+                      -118.96,
+                      33.66
+                    ]
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateReferenceSystem.1.1.0.json; commit SHA c5c6d546.",
+        "CommitDate": "2023-06-07T16:44:06+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:BoundProjected:EPSG::26799_EPSG::15851",
+      "kind": "osdu:wks:reference-data--CoordinateReferenceSystem:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "BaseCRS": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 4267
+          },
+          "BaseCRSID": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:Geographic2D:EPSG::4267:",
+          "Name": "NAD27"
+        },
+        "Code": "26799079",
+        "CodeAsNumber": 26799079,
+        "CodeSpace": "OSDU",
+        "CoordinateReferenceSystemType": "BoundCRS",
+        "CoordinateSystem": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 4497
+          },
+          "Name": "Cartesian 2D CS. Axes: easting, northing (X,Y). Orientations: east, north. UoM: ftUS.",
+          "HorizontalAxisUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:ft%5BUS%5D:"
+        },
+        "ID": "BoundProjected:EPSG::26799_EPSG::15851",
+        "Kind": "BoundProjected",
+        "Name": "NAD27 * OGP-Usa Conus / California zone VII [26799,15851]",
+        "PersistableReference": "{\"authCode\":{\"auth\":\"OSDU\",\"code\":\"26799079\"},\"lateBoundCRS\":{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"26799\"},\"name\":\"NAD_1927_StatePlane_California_VII_FIPS_0407\",\"type\":\"LBC\",\"ver\":\"PE_10_9_1\",\"wkt\":\"PROJCS[\\\"NAD_1927_StatePlane_California_VII_FIPS_0407\\\",GEOGCS[\\\"GCS_North_American_1927\\\",DATUM[\\\"D_North_American_1927\\\",SPHEROID[\\\"Clarke_1866\\\",6378206.4,294.9786982]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],PROJECTION[\\\"Lambert_Conformal_Conic\\\"],PARAMETER[\\\"False_Easting\\\",4186692.58],PARAMETER[\\\"False_Northing\\\",4160926.74],PARAMETER[\\\"Central_Meridian\\\",-118.3333333333333],PARAMETER[\\\"Standard_Parallel_1\\\",33.86666666666667],PARAMETER[\\\"Standard_Parallel_2\\\",34.41666666666666],PARAMETER[\\\"Latitude_Of_Origin\\\",34.13333333333333],UNIT[\\\"Foot_US\\\",0.3048006096012192],AUTHORITY[\\\"EPSG\\\",26799]]\"},\"name\":\"NAD27 * OGP-Usa Conus / California zone VII [26799,15851]\",\"singleCT\":{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"15851\"},\"name\":\"NAD_1927_To_WGS_1984_79_CONUS\",\"type\":\"ST\",\"ver\":\"PE_10_9_1\",\"wkt\":\"GEOGTRAN[\\\"NAD_1927_To_WGS_1984_79_CONUS\\\",GEOGCS[\\\"GCS_North_American_1927\\\",DATUM[\\\"D_North_American_1927\\\",SPHEROID[\\\"Clarke_1866\\\",6378206.4,294.9786982]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],GEOGCS[\\\"GCS_WGS_1984\\\",DATUM[\\\"D_WGS_1984\\\",SPHEROID[\\\"WGS_1984\\\",6378137.0,298.257223563]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],METHOD[\\\"NADCON\\\"],PARAMETER[\\\"Dataset_conus\\\",0.0],OPERATIONACCURACY[5.0],AUTHORITY[\\\"EPSG\\\",15851]]\"},\"type\":\"EBC\",\"ver\":\"PE_10_9_1\"}",
+        "PreferredUsage": {
+          "Extent": {
+            "AuthorityCode": {
+              "Authority": "EPSG",
+              "Code": 2181
+            },
+            "BoundingBoxEastBoundLongitude": -117.63,
+            "BoundingBoxNorthBoundLatitude": 34.83,
+            "BoundingBoxSouthBoundLatitude": 33.66,
+            "BoundingBoxWestBoundLongitude": -118.96,
+            "Description": "United States (USA) - California - Los Angeles county.",
+            "Name": "USA - California - SPCS27 - 7"
+          },
+          "Name": "USA - California - SPCS27 - 7 (from coordinate reference system)",
+          "Scope": {
+            "AuthorityCode": {
+              "Authority": "EPSG",
+              "Code": 1142
+            },
+            "Name": "Engineering survey, topographic mapping."
+          }
+        },
+        "Projection": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 10408
+          },
+          "Name": "California CS27 zone VII"
+        },
+        "RevisionDate": "2023-06-06T19:54:39+00:00",
+        "SourceCRS": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 26799
+          },
+          "Name": "NAD27 / California zone VII",
+          "SourceCRSID": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:Projected:EPSG::26799:"
+        },
+        "Transformation": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 15851
+          },
+          "Name": "NAD27 to WGS 84 (79)",
+          "TransformationID": "{{NAMESPACE}}:reference-data--CoordinateTransformation:EPSG::15851:"
+        },
+        "Usages": [
+          {
+            "Extent": {
+              "AuthorityCode": {
+                "Authority": "EPSG",
+                "Code": 2181
+              },
+              "BoundingBoxEastBoundLongitude": -117.63,
+              "BoundingBoxNorthBoundLatitude": 34.83,
+              "BoundingBoxSouthBoundLatitude": 33.66,
+              "BoundingBoxWestBoundLongitude": -118.96,
+              "Description": "United States (USA) - California - Los Angeles county.",
+              "Name": "USA - California - SPCS27 - 7"
+            },
+            "Name": "USA - California - SPCS27 - 7 (from coordinate reference system)",
+            "Scope": {
+              "AuthorityCode": {
+                "Authority": "EPSG",
+                "Code": 1142
+              },
+              "Name": "Engineering survey, topographic mapping."
+            }
+          }
+        ],
+        "Wgs84Coordinates": {
+          "type": "FeatureCollection",
+          "features": [
+            {
+              "type": "Feature",
+              "properties": {},
+              "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                  [
+                    [
+                      -118.96,
+                      33.66
+                    ],
+                    [
+                      -117.63,
+                      33.66
+                    ],
+                    [
+                      -117.63,
+                      34.83
+                    ],
+                    [
+                      -118.96,
+                      34.83
+                    ],
+                    [
+                      -118.96,
+                      33.66
+                    ]
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateReferenceSystem.1.1.0.json; commit SHA c5c6d546.",
+        "CommitDate": "2023-06-07T16:44:06+00:00"
+      }
     }
   ]
 }

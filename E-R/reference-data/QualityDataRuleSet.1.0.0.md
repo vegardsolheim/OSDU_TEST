@@ -9,7 +9,7 @@ A set of data quality rules to assess a specific aspect in the trustworthiness o
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--QualityDataRuleSet:1.0.0`
 * Schema status: PUBLISHED
 * Governance Authorities: None
-* **Superseded by** &rarr; [`osdu:wks:reference-data--QualityDataRuleSet:2.0.0`](QualityDataRuleSet.2.0.0.md)
+* **Superseded by** &rarr; [`osdu:wks:reference-data--QualityDataRuleSet:2.0.0`](QualityDataRuleSet.2.0.0.md); **latest version**  &rarr; [`osdu:wks:reference-data--QualityDataRuleSet:2.0.1`](QualityDataRuleSet.2.0.1.md)
 * **Migration Guide (M12)** [`osdu:wks:reference-data--QualityDataRuleSet:1.0.0` &rarr; `osdu:wks:reference-data--QualityDataRuleSet:2.0.0`](../../Guides/MigrationGuides/M12/QualityDataRuleSet.1.0.0.md)
 * Link to &rarr; [Authoring Schema QualityDataRuleSet.1.0.0.json](../../Authoring/reference-data/QualityDataRuleSet.1.0.0.json)
 * Link to &rarr; [Generated Schema QualityDataRuleSet.1.0.0.json](../../Generated/reference-data/QualityDataRuleSet.1.0.0.json)
@@ -92,7 +92,7 @@ A set of data quality rules to assess a specific aspect in the trustworthiness o
 |data.Name| |string|optional|Name|Name of the data ruleset. For example, QualityDataRuleSet collection 1 for wellbore|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Description| |string|optional|Description|A description of the QualityDataRuleSet.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |_data.DataRules[]_| |_object_|_optional_|_Data Rules_|_The list of QualityDataRule items that this QualityDataRuleSet consists of._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_flattened_|_(Not derived)_|_(No natural key)_|_(No example)_|
-|data.DataRules[].DataRuleID &rarr; [QualityDataRule](QualityDataRule.1.1.0.md)| |string|optional|Data Rule Id|(No description)|<code>^[\w\-\.]+:reference-data\-\-QualityDataRule:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [QualityDataRule](QualityDataRule.1.1.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.DataRules[].DataRuleID &rarr; [QualityDataRule](QualityDataRule.1.1.1.md)| |string|optional|Data Rule Id|(No description)|<code>^[\w\-\.]+:reference-data\-\-QualityDataRule:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [QualityDataRule](QualityDataRule.1.1.1.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.DataRules[].DataRulePurposeClass &rarr; [DataRulePurposeType](DataRulePurposeType.1.0.0.md)| |string|optional|Data Rule Purpose Class|Indicated if the QualityDataRule is required to pass or for information.|<code>^[\w\-\.]+:reference-data\-\-DataRulePurposeType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [DataRulePurposeType](DataRulePurposeType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -115,14 +115,19 @@ A set of data quality rules to assess a specific aspect in the trustworthiness o
 | Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
 | Referred to by | [AbstractTechnicalAssurance.1.1.0](../abstract/AbstractTechnicalAssurance.1.1.0.md) | AcceptableUsage[].QualityDataRuleSetID | many (as array) |  |
 | Referred to by | [AbstractTechnicalAssurance.1.1.0](../abstract/AbstractTechnicalAssurance.1.1.0.md) | UnacceptableUsage[].QualityDataRuleSetID | many (as array) |  |
+| Referred to by | [AbstractTechnicalAssurance.1.2.0](../abstract/AbstractTechnicalAssurance.1.2.0.md) | AcceptableUsage[].QualityDataRuleSetID | many (as array) |  |
+| Referred to by | [AbstractTechnicalAssurance.1.2.0](../abstract/AbstractTechnicalAssurance.1.2.0.md) | UnacceptableUsage[].QualityDataRuleSetID | many (as array) |  |
 | Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
+| Referred to by | [DataQuality.1.3.0](../work-product-component/DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
 | Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
+| Referred to by | [GenericImage.1.2.0](../work-product-component/GenericImage.1.2.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [PersistedCollection.1.2.0](../work-product-component/PersistedCollection.1.2.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

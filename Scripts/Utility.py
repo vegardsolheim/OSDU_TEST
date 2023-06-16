@@ -207,3 +207,23 @@ class Utility(object):
     @staticmethod
     def format_table_row(elements: list) -> str:
         return f"| {' | '.join(elements)} |"
+
+    @staticmethod
+    def compare_sem_ver_arrays(sv1: list[int], sv2: list[int]) -> int:
+        if sv1[0] < sv2[0]:
+            return -1
+        elif sv1[0] > sv2[0]:
+            return 1
+        else:
+            if sv1[1] < sv2[1]:
+                return -1
+            elif sv1[1] > sv2[1]:
+                return 1
+            else:
+                if sv1[2] < sv2[2]:
+                    return -1
+                elif sv1[2] > sv2[2]:
+                    return 1
+                else:
+                    return 0
+

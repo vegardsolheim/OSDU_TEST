@@ -1325,16 +1325,101 @@ Detailed report of changes _after_ [2023-03-17](./_ChangeReports/ChangeReport-20
 
 Detailed report of changes _after_ [2023-05-05](./_ChangeReports/ChangeReport-2023-05-05.md).
 
-1. **Well Domain**
+1. **AbstractTechnicalAssurance**<br>
+   Changes in the 
+   [AbstractTechnicalAssurance](../Guides/MigrationGuides/M19/abstract--AbstractTechnicalAssurance.1.1.0.md)
+   fragment:
+    * The `Reviewers[]` array of AbstractContact was previously not searchable. With M19 this property becomes
+      searchable (flattened). Existing records with populated AbstractTechnicalAssurance objects will have to be
+      patched. The new fragment version is included by the new AbstractMaster and AbstractWPCGroupType versions,
+      see below.
+    * New `AcceptableUsage[].DataQualityID` and `UnacceptableUsage[].DataQualityID` relationships to actual
+      DataQuality assessment records, the "evidence".
+    * Deprecating `WorkflowUsage` &rarr; in favor of `WorkflowUsageTypeID` (naming consistency)
+    * Deprecating `WorkflowPersona` &rarr; in favor of `WorkflowPersonaTypeID` (naming consistency)
+    * Deprecating `QualityDataRuleSetID` &rarr; in favor of `DataQualityRuleSetID` referring to
+      reference-data--DataQualityRuleSet values (new, see below).
+2. **Extensions to master-data entities** <br>
+   [AbstractMaster:1.2.0](abstract/AbstractMaster.1.2.0.md) is included by **_all_** master-data schemas. Changes are 
+   listed [here](../Guides/MigrationGuides/M19/abstract--AbstractMaster.1.1.0.md). This, in turn,
+   includes the new `AbstractTechnicalAssurance:1.2.0`, which achieves parity with work-product-component
+   entities. The links to all changes master-data are available in
+   the [migration guide](../Guides/MigrationGuides/M19/README.md#master-data).
+3. **Consumption by work-product-component entities** <br>
+   [AbstractWPCGroupType:1.2.0](abstract/AbstractWPCGroupType.1.2.0.md) now includes
+   [AbstractTechnicalAssurance:1.2.0](abstract/AbstractTechnicalAssurance.1.2.0.md). Detailed changes are listed 
+   [here](../Guides/MigrationGuides/M19/abstract--AbstractWPCGroupType.1.1.0.md).
+   All work-product-component types are updated to offer the same Search behavior in regard to the Reviewers[]. More details in
+   the [migration guide](../Guides/MigrationGuides/M19/README.md#work-product-component).
+4. **Well Domain**
     1. Numerous repairs to
        [`osdu:wks:work-product-component--FormationIntegrityTest:1.2.0`](./work-product-component/FormationIntegrityTest.1.2.0.md),
        which was originally generated with corrupt assignments for titles, descriptions, examples, etc. Fortunately the
        value types stayed unchanged. The details are summarized in
-       the [list of changes](../Guides/MigrationGuides/M19/reference-data--FormationIntegrityTest.1.1.0.md).
-2. **Reference Data**
+       the [list of changes](../Guides/MigrationGuides/M19/work-product-component--FormationIntegrityTest.1.1.0.md).
+5. **Seismic Domain**<br>
+   SeismicTraceData may be associated to multiple datasets, not only the main FileCollection via `data.Datasets[]`.
+   Artefact datasets (via `data.Artefacts[]`) may have a different numerical resolution (or compression) than the
+   original dataset, which is reflected in the `data.Precision.WordFormat` and `data.Precision.WordWidth`. By
+   advertising the precision and, if applicable, compression information, consumers are in a position to select the
+   dataset version most suitable for the intended usage.
+    1. The precision has now been declared as a re-usable schema
+       fragment [AbstractSeismicPrecision](abstract/AbstractSeismicPrecision.1.0.0.md).
+    2. An incremental version
+       of [AbstractCompressionInfo:1.1.0](../Guides/MigrationGuides/M19/abstract--AbstractCompressionInfo.1.0.0.md) has
+       been extended by compressed/uncompressed byte counts.
+    3. The new, incremental version
+       of [dataset--FileCollection.SEGD:1.1.0](../Guides/MigrationGuides/M19/dataset--FileCollection.SEGD.1.0.0.md)
+       includes [AbstractSeismicPrecision](abstract/AbstractSeismicPrecision.1.0.0.md).
+    4. The new, incremental version
+       of [dataset--FileCollection.SEGY:1.1.0](../Guides/MigrationGuides/M19/dataset--FileCollection.SEGY.1.0.0.md)
+       includes [AbstractSeismicPrecision](abstract/AbstractSeismicPrecision.1.0.0.md).
+    5. The new, incremental version
+       of [dataset--FileCollection.Bluware.OpenVDS:1.1.0](../Guides/MigrationGuides/M19/dataset--FileCollection.Bluware.OpenVDS.1.0.0.md)
+       includes [AbstractSeismicPrecision](abstract/AbstractSeismicPrecision.1.0.0.md),
+       [AbstractCompressionInfo](../Guides/MigrationGuides/M19/abstract--AbstractCompressionInfo.1.0.0.md)
+       and a few new properties.
+    6. The new, incremental version
+       of [dataset--FileCollection.Slb.OpenZGY:1.1.0](../Guides/MigrationGuides/M19/dataset--FileCollection.Slb.OpenZGY.1.0.0.md)
+       includes [AbstractSeismicPrecision](abstract/AbstractSeismicPrecision.1.0.0.md)
+       and [AbstractCompressionInfo](../Guides/MigrationGuides/M19/abstract--AbstractCompressionInfo.1.0.0.md)
+6. **Reference Data**
     1. **PPDM** takes over governance for the following reference value lists by adjusting the list description and the
        correction/augmentation of values:
         1. [`osdu:wks:reference-data--SaturationMethodType:1.0.1`](./reference-data/SaturationMethodType.1.0.1.md),
            detailed [list of changes here](../Guides/MigrationGuides/M19/reference-data--SaturationMethodType.1.0.0.md).
         2. [`osdu:wks:reference-data--SeismicGeometryType:1.0.2`](./reference-data/SeismicGeometryType.1.0.2.md),
            detailed [list of changes here](../Guides/MigrationGuides/M19/reference-data--SeismicGeometryType.1.0.1.md).
+    2. Augmented **CRS Catalog**: Projected:EPSG::26799 "NAD27 / California zone VII" and
+       BoundProjected:EPSG::26799_EPSG::15851 "NAD27 * OGP-Usa Conus / California zone VII [26799,15851]".
+       [Details here](../Guides/MigrationGuides/M19/reference-data--CoordinateReferenceSystem.1.1.0.md).
+   3. **Data Quality**<br>Striving for consistency and in the context of the revision of
+      work-product-component--DataQuality, the following deprecations and creations of new reference lists have been
+      carried out:
+       1. [`osdu:wks:reference-data--QualityDataRule:1.1.1`](../Guides/MigrationGuides/M19/reference-data--QualityDataRule.1.1.0.md)
+          has been deprecated and superseded
+          by [`osdu:wks:reference-data--DataQualityRule:1.0.0`](./reference-data/DataQualityRule.1.0.0.md) with new
+          examples and 'cleaned' PPDM rules, now following OSDU-style record ids.
+       2. [`osdu:wks:reference-data--QualityDataRuleSet:2.0.1`](../Guides/MigrationGuides/M19/reference-data--QualityDataRuleSet.2.0.0.md)
+          has been deprecated and superseded
+          by [`osdu:wks:reference-data--DataQualityRuleSet:1.0.0`](./reference-data/DataQualityRuleSet.1.0.0.md) with
+          one example demonstrating the rule aggregation.
+   4. **Well Delivery**<br>Deprecating reference value lists, which carry too generic names and replacing them by
+      context-revealing names:
+       1. [`osdu:wks:reference-data--ActivityType.1.0.1`](../Guides/MigrationGuides/M19/reference-data--ActivityType.1.0.0.md)
+          is superseded
+          by [`osdu:wks:reference-data--TubularAssemblyActivityType:1.0.0`](./reference-data/TubularAssemblyActivityType.1.0.0.md).
+          The list values have been migrated. The latest version
+          of [`osdu:wks:work-product-component--TubularAssembly:1.3.0`](work-product-component/TubularAssembly.1.3.0.md)
+          permits relationships to the deprecated **_and_** superseded reference value
+          list `TubularAssemblyActivityType`.
+       2. [`osdu:wks:reference-data--SectionType.1.0.1`](../Guides/MigrationGuides/M19/reference-data--SectionType.1.0.0.md)
+          is superseded
+          by [`osdu:wks:reference-data--TubularSectionType.1.0.0`](./reference-data/TubularSectionType.1.0.0.md). The
+          latest version
+          of [`osdu:wks:work-product-component--TubularComponent:1.3.0`](work-product-component/TubularComponent.1.3.0.md)
+          permits relationships to the deprecated **_and_** superseded reference value list `TubularSectionType`.
+       3. **New version**
+          of [`osdu:wks:reference-data--TubularComponentType.1.1.0`](./reference-data/TubularComponentType.1.1.0.md)
+          with a new `SectionTypeID` property. The existing reference values have been augmented with TubularSectionType
+          values.

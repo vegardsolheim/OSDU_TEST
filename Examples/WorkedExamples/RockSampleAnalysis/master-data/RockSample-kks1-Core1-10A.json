@@ -1,6 +1,6 @@
 {
   "id": "partition-id:master-data--RockSample:KKS1-Core1-Sample-10A",
-  "kind": "osdu:wks:master-data--RockSample:1.0.0",
+  "kind": "osdu:wks:master-data--RockSample:1.1.0",
   "meta": [
     {
       "kind": "Unit",
@@ -114,7 +114,7 @@
     ],
     "ExtensionProperties": {}
   },
-    "version": 1562066009929332,
+  "version": 1562066009929332,
   "acl": {
     "owners": [
       "someone@company.com"

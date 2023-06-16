@@ -1,0 +1,87 @@
+@startuml
+hide methods
+skinparam groupInheritance 2
+skinparam class {
+    ArrowColor Black
+    BorderColor Black
+    BackgroundColor<<master-data>> LightSalmon
+    BackgroundColor<<work-product-component>> Gold
+    BackgroundColor<<abstract>> LightSteelBlue
+    BackgroundColor<<dataset>> Ivory
+    BackgroundColor<<reference-data>> Turquoise
+    BackgroundColor<<Abstraction>> LightSkyBlue
+    BackgroundColor<<error>> Red
+    BackgroundColor<<Activity>> LightSkyBlue
+    BackgroundColor<<ReferenceType>> LightSkyBlue
+    BackgroundColor<<WorkProductComponent>> LightSkyBlue
+    BackgroundColor<<Project>> LightSkyBlue
+    BackgroundColor<<File>> LightSkyBlue
+    BackgroundColor<<FileCollection>> LightSkyBlue
+    BackgroundColor<<MasterData>> LightSkyBlue
+    BackgroundColor<<nested array>> WhiteSmoke
+    BackgroundColor<<nested>> WhiteSmoke
+    packageStyle rectangle
+}
+package "WellboreTrajectory Referenced-by View" <<rectangle>>
+{
+class "<size:24>WellboreTrajectory</size>" as WellboreTrajectory <<work-product-component>>
+left to right direction
+class "WellboreTrajectory" <<work-product-component>>
+package "abstract Entities" as Abstract <<frame>>
+{
+abstract "AbstractFacilityVerticalMeasurement" <<abstract>> {
+Coring  →  VerticalMeasurement.WellboreTVDTrajectoryID
+FormationIntegrityTest  →  VerticalMeasurement.WellboreTVDTrajectoryID
+HoleSection  →  VerticalMeasurement.WellboreTVDTrajectoryID
+IsolatedInterval  →  VerticalMeasurement.WellboreTVDTrajectoryID
+PPFGDataset  →  VerticalMeasurement.WellboreTVDTrajectoryID
+PerforationInterval  →  VerticalMeasurement.WellboreTVDTrajectoryID
+PerforationJob  →  VerticalMeasurement.WellboreTVDTrajectoryID
+RockSample  →  VerticalMeasurement.WellboreTVDTrajectoryID
+RockSampleAnalysis  →  VerticalMeasurement.WellboreTVDTrajectoryID
+SeismicAcquisitionSurvey  →  VerticalMeasurement.WellboreTVDTrajectoryID
+SurveyProgram  →  VerticalMeasurement.WellboreTVDTrajectoryID
+TubularAssembly  →  VerticalMeasurement.WellboreTVDTrajectoryID
+Well  →  VerticalMeasurements[].WellboreTVDTrajectoryID
+WellLog  →  SeismicReferenceElevation.WellboreTVDTrajectoryID
+WellLog  →  VerticalMeasurement.WellboreTVDTrajectoryID
+WellPlanningWellbore  →  VerticalMeasurement.WellboreTVDTrajectoryID
+Wellbore  →  VerticalMeasurements[].WellboreTVDTrajectoryID
+WellboreIntervalSet  →  VerticalMeasurement.WellboreTVDTrajectoryID
+WellboreMarkerSet  →  VerticalMeasurement.WellboreTVDTrajectoryID
+WellboreOpening  →  VerticalMeasurement.WellboreTVDTrajectoryID
+WellboreTrajectory  →  VerticalMeasurement.WellboreTVDTrajectoryID
+}
+abstract "AbstractReferenceLevel" <<abstract>> {
+GeoReferencedImage  →  EmbeddedReferenceLevel.WellboreTVDTrajectoryID
+ReferenceLevel  →  WellboreTVDTrajectoryID
+}
+}
+package "master-data Entities" as MasterData <<frame>>
+{
+class "CasingDesign" <<master-data>> {
+TrajectoryID
+}
+class "SurveyProgram" <<master-data>> {
+SurveySections[].WellboreTrajectoryID
+}
+class "Wellbore" <<master-data>> {
+DefinitiveTrajectoryID
+}
+}
+package "work-product-component Entities" as WorkProductComponent <<frame>>
+{
+class "PPFGDataset" <<work-product-component>> {
+ReferenceWellTrajectoryID
+}
+class "PlannedLithology" <<work-product-component>> {
+GeologyIntervals[].ReferenceWellboreTrajectoryID
+}
+}
+"Abstract" -->  "WellboreTrajectory"
+"MasterData" -->  "WellboreTrajectory"
+"WorkProductComponent" -->  "WellboreTrajectory"
+abstract "AbstractWPCGroupType" <<Abstraction>>
+"WellboreTrajectory" -right-|>  "AbstractWPCGroupType"
+}
+@enduml

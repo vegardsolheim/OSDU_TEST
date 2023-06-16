@@ -75,6 +75,8 @@ Well  →  GeoContexts[].GeoPoliticalEntityID
 WellActivity  →  GeoContexts[].GeoPoliticalEntityID
 WellActivityProgram  →  GeoContexts[].GeoPoliticalEntityID
 WellBarrierElementTest  →  GeoContexts[].GeoPoliticalEntityID
+WellPlanningWell  →  GeoContexts[].GeoPoliticalEntityID
+WellPlanningWellbore  →  GeoContexts[].GeoPoliticalEntityID
 Wellbore  →  GeoContexts[].GeoPoliticalEntityID
 WellboreArchitecture  →  GeoContexts[].GeoPoliticalEntityID
 WellboreOpening  →  GeoContexts[].GeoPoliticalEntityID

@@ -45,17 +45,15 @@ class EntityDependencies(object):
         EntityDependencies.ENTITY_DEPENDENCIES = None
 
     @staticmethod
-    def group_type_for_entity_name(entity_name: str) -> Union[str, None]:
+    def group_type_for_entity_name(entity_name: str) -> list[str]:
         if not EntityDependencies.ENTITY_DEPENDENCIES:
             EntityDependencies()
-        return next(
-            (
-                value.get(EntityDependencies.ENTITY_GROUP)
-                for value in EntityDependencies.ENTITY_DEPENDENCIES.values()
-                if value.get(EntityDependencies.ENTITY_NAME, '') == entity_name
-            ),
-            None,
-        )
+        result = []
+        for value in EntityDependencies.ENTITY_DEPENDENCIES.values():
+            gt = value.get(EntityDependencies.ENTITY_GROUP)
+            if value.get(EntityDependencies.ENTITY_NAME, '') == entity_name and gt and gt not in result:
+                result.append(gt)
+        return result
 
     @staticmethod
     def dependency_file():
@@ -458,4 +456,4 @@ class DomainAssociation(object):
 
 
 if __name__ == '__main__':
-    EntityDependencies.update_proposal_commands_for_fragment('AbstractMaster.1.0.0', status='Accepted')
+    EntityDependencies.update_proposal_commands_for_fragment('AbstractWPCGroupType.1.1.0', status='Accepted')

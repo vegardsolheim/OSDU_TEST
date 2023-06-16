@@ -32,6 +32,8 @@ package "abstract Entities" as Abstract <<frame>>
 abstract "AbstractAliasNames" <<abstract>> {
 ActivityPlan  →  ProjectNames[].DefinitionOrganisationID
 BHARun  →  ProjectNames[].DefinitionOrganisationID
+ConnectedSourceDataJob  →  ProjectNames[].DefinitionOrganisationID
+ConnectedSourceRegistryEntry  →  ProjectNames[].DefinitionOrganisationID
 EvaluationPlan  →  ProjectNames[].DefinitionOrganisationID
 IsolatedInterval  →  FacilityNameAliases[].DefinitionOrganisationID
 Rig  →  FacilityNameAliases[].DefinitionOrganisationID
@@ -94,6 +96,8 @@ Well  →  NameAliases[].DefinitionOrganisationID
 WellActivity  →  NameAliases[].DefinitionOrganisationID
 WellActivityProgram  →  NameAliases[].DefinitionOrganisationID
 WellBarrierElementTest  →  NameAliases[].DefinitionOrganisationID
+WellPlanningWell  →  NameAliases[].DefinitionOrganisationID
+WellPlanningWellbore  →  NameAliases[].DefinitionOrganisationID
 Wellbore  →  NameAliases[].DefinitionOrganisationID
 WellboreArchitecture  →  NameAliases[].DefinitionOrganisationID
 WellboreOpening  →  NameAliases[].DefinitionOrganisationID
@@ -142,6 +146,8 @@ CorePreservationType  →  NameAlias[].DefinitionOrganisationID
 Currency  →  NameAlias[].DefinitionOrganisationID
 CurveSampleType  →  NameAlias[].DefinitionOrganisationID
 DataGovernanceRoleType  →  NameAlias[].DefinitionOrganisationID
+DataQualityRule  →  NameAlias[].DefinitionOrganisationID
+DataQualityRuleSet  →  NameAlias[].DefinitionOrganisationID
 DataRuleDimensionType  →  NameAlias[].DefinitionOrganisationID
 DataRulePurposeType  →  NameAlias[].DefinitionOrganisationID
 DepositionGeometryType  →  NameAlias[].DefinitionOrganisationID
@@ -345,6 +351,7 @@ TectonicSettingType  →  NameAlias[].DefinitionOrganisationID
 TestSubType  →  NameAlias[].DefinitionOrganisationID
 TestType  →  NameAlias[].DefinitionOrganisationID
 TrajectoryStationPropertyType  →  NameAlias[].DefinitionOrganisationID
+TubularAssemblyActivityType  →  NameAlias[].DefinitionOrganisationID
 TubularAssemblyStatusType  →  NameAlias[].DefinitionOrganisationID
 TubularAssemblyType  →  NameAlias[].DefinitionOrganisationID
 TubularComponentConnectionType  →  NameAlias[].DefinitionOrganisationID
@@ -355,6 +362,7 @@ TubularExtCompAttachMechanism  →  NameAlias[].DefinitionOrganisationID
 TubularExtCompAttachPattern  →  NameAlias[].DefinitionOrganisationID
 TubularExtCompType  →  NameAlias[].DefinitionOrganisationID
 TubularMaterialType  →  NameAlias[].DefinitionOrganisationID
+TubularSectionType  →  NameAlias[].DefinitionOrganisationID
 TubularUmbilicalServiceType  →  NameAlias[].DefinitionOrganisationID
 TubularUmbilicalType  →  NameAlias[].DefinitionOrganisationID
 UnitOfMeasure  →  NameAlias[].DefinitionOrganisationID
@@ -438,6 +446,7 @@ SeismicFieldTraceData  →  NameAliases[].DefinitionOrganisationID
 SeismicHorizon  →  NameAliases[].DefinitionOrganisationID
 SeismicLineGeometry  →  NameAliases[].DefinitionOrganisationID
 SeismicTraceData  →  NameAliases[].DefinitionOrganisationID
+SoilGasMonitoring  →  NameAliases[].DefinitionOrganisationID
 StratigraphicColumn  →  NameAliases[].DefinitionOrganisationID
 StratigraphicColumnRankInterpretation  →  NameAliases[].DefinitionOrganisationID
 StratigraphicUnitInterpretation  →  NameAliases[].DefinitionOrganisationID
@@ -446,6 +455,7 @@ SubRepresentation  →  NameAliases[].DefinitionOrganisationID
 TimeSeries  →  NameAliases[].DefinitionOrganisationID
 TubularAssembly  →  NameAliases[].DefinitionOrganisationID
 TubularComponent  →  NameAliases[].DefinitionOrganisationID
+TubularExternalComponent  →  NameAliases[].DefinitionOrganisationID
 TubularUmbilical  →  NameAliases[].DefinitionOrganisationID
 UnsealedSurfaceFramework  →  NameAliases[].DefinitionOrganisationID
 UnstructuredColumnLayerGridRepresentation  →  NameAliases[].DefinitionOrganisationID

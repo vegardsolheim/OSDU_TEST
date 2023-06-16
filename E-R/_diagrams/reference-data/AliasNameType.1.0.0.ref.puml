@@ -32,6 +32,8 @@ package "abstract Entities" as Abstract <<frame>>
 abstract "AbstractAliasNames" <<abstract>> {
 ActivityPlan  →  ProjectNames[].AliasNameTypeID
 BHARun  →  ProjectNames[].AliasNameTypeID
+ConnectedSourceDataJob  →  ProjectNames[].AliasNameTypeID
+ConnectedSourceRegistryEntry  →  ProjectNames[].AliasNameTypeID
 EvaluationPlan  →  ProjectNames[].AliasNameTypeID
 IsolatedInterval  →  FacilityNameAliases[].AliasNameTypeID
 Rig  →  FacilityNameAliases[].AliasNameTypeID
@@ -94,6 +96,8 @@ Well  →  NameAliases[].AliasNameTypeID
 WellActivity  →  NameAliases[].AliasNameTypeID
 WellActivityProgram  →  NameAliases[].AliasNameTypeID
 WellBarrierElementTest  →  NameAliases[].AliasNameTypeID
+WellPlanningWell  →  NameAliases[].AliasNameTypeID
+WellPlanningWellbore  →  NameAliases[].AliasNameTypeID
 Wellbore  →  NameAliases[].AliasNameTypeID
 WellboreArchitecture  →  NameAliases[].AliasNameTypeID
 WellboreOpening  →  NameAliases[].AliasNameTypeID
@@ -142,6 +146,8 @@ CorePreservationType  →  NameAlias[].AliasNameTypeID
 Currency  →  NameAlias[].AliasNameTypeID
 CurveSampleType  →  NameAlias[].AliasNameTypeID
 DataGovernanceRoleType  →  NameAlias[].AliasNameTypeID
+DataQualityRule  →  NameAlias[].AliasNameTypeID
+DataQualityRuleSet  →  NameAlias[].AliasNameTypeID
 DataRuleDimensionType  →  NameAlias[].AliasNameTypeID
 DataRulePurposeType  →  NameAlias[].AliasNameTypeID
 DepositionGeometryType  →  NameAlias[].AliasNameTypeID
@@ -345,6 +351,7 @@ TectonicSettingType  →  NameAlias[].AliasNameTypeID
 TestSubType  →  NameAlias[].AliasNameTypeID
 TestType  →  NameAlias[].AliasNameTypeID
 TrajectoryStationPropertyType  →  NameAlias[].AliasNameTypeID
+TubularAssemblyActivityType  →  NameAlias[].AliasNameTypeID
 TubularAssemblyStatusType  →  NameAlias[].AliasNameTypeID
 TubularAssemblyType  →  NameAlias[].AliasNameTypeID
 TubularComponentConnectionType  →  NameAlias[].AliasNameTypeID
@@ -355,6 +362,7 @@ TubularExtCompAttachMechanism  →  NameAlias[].AliasNameTypeID
 TubularExtCompAttachPattern  →  NameAlias[].AliasNameTypeID
 TubularExtCompType  →  NameAlias[].AliasNameTypeID
 TubularMaterialType  →  NameAlias[].AliasNameTypeID
+TubularSectionType  →  NameAlias[].AliasNameTypeID
 TubularUmbilicalServiceType  →  NameAlias[].AliasNameTypeID
 TubularUmbilicalType  →  NameAlias[].AliasNameTypeID
 UnitOfMeasure  →  NameAlias[].AliasNameTypeID
@@ -438,6 +446,7 @@ SeismicFieldTraceData  →  NameAliases[].AliasNameTypeID
 SeismicHorizon  →  NameAliases[].AliasNameTypeID
 SeismicLineGeometry  →  NameAliases[].AliasNameTypeID
 SeismicTraceData  →  NameAliases[].AliasNameTypeID
+SoilGasMonitoring  →  NameAliases[].AliasNameTypeID
 StratigraphicColumn  →  NameAliases[].AliasNameTypeID
 StratigraphicColumnRankInterpretation  →  NameAliases[].AliasNameTypeID
 StratigraphicUnitInterpretation  →  NameAliases[].AliasNameTypeID
@@ -446,6 +455,7 @@ SubRepresentation  →  NameAliases[].AliasNameTypeID
 TimeSeries  →  NameAliases[].AliasNameTypeID
 TubularAssembly  →  NameAliases[].AliasNameTypeID
 TubularComponent  →  NameAliases[].AliasNameTypeID
+TubularExternalComponent  →  NameAliases[].AliasNameTypeID
 TubularUmbilical  →  NameAliases[].AliasNameTypeID
 UnsealedSurfaceFramework  →  NameAliases[].AliasNameTypeID
 UnstructuredColumnLayerGridRepresentation  →  NameAliases[].AliasNameTypeID

@@ -142,7 +142,7 @@ the DDMSs can return the combination of the bounded and shared contexts on queri
 **Example WellPlanningWellbore**
 
 An example side-car type documentation is given in
-[`osdu:wks:master-data--WellPlanningWellbore:1.0.0`](../../E-R/master-data/WellPlanningWellbore.1.0.0.md).
+[`master-data--WellPlanningWellbore`](../../E-R/master-data/WellPlanningWellbore.1.1.0.md).
 
 The practicalities of defining side-car schemas are discussed in
 [Appendix C.3 SideCar](92-Proposals.md#appendix-c3-sidecar), the actual schema decoration is discussed below in
@@ -278,7 +278,7 @@ The scope of `x-osdu-relationship` is the tagged string property.
 </details>
 
 There are cases where a large number of entity types are permitted — the unconstrained part is omitted from the
-structure. An example can be found in [AbstractWPCGroupType](../../E-R/abstract/AbstractWPCGroupType.1.0.0.md), where
+structure. An example can be found in [AbstractWPCGroupType](../../E-R/abstract/AbstractWPCGroupType.1.2.0.md), where
 the `EntityType` property is omitted and any dataset group-type kinds are permitted:
 
 <details>
@@ -447,7 +447,7 @@ property name holding the relationship value.
 
 </details>
 
-For reference, here the documentation for [WellPlanningWellbore](../../E-R/master-data/WellPlanningWellbore.1.0.0.md),
+For reference, here the documentation for [WellPlanningWellbore](../../E-R/master-data/WellPlanningWellbore.1.1.0.md),
 which indicates the side-car status in the overview:
 
 ![SidecarDocumentationExample.png](Illustrations/90-Appendix/SidecarDocumentationExample.png)
@@ -502,6 +502,12 @@ authorities or organisations, which are producing the reference value list conte
 A few more decorators are declared and in use. The full list is documented using the
 [reference-data--OSUJsonExtensions](../../E-R/reference-data/OSDUJsonExtensions.1.0.0.md) catalog. Each of the tags is
 explained by `data.Description`. The scope of the value is given.
+
+Rarely used and not supported in the proposal templates is the `x-osdu-natural-key` tag. It is mainly used to identify
+the properties to derive reference-data record `id` from. In this case the tag value determines the priority, i.e., 0
+for `data.Code` means first choice, 1 for `data.Name` means second choice if the sources do not contain a value
+for `data.Code`. For reference-data OSDU then URL-encodes the values to create the record `id`s,
+see [6.1.1 Record `id`](06-LifecycleProperties.md#611-record-id).
 
 ---
 
