@@ -418,7 +418,7 @@ Manifest records are not persisted by the platform but used during ingestion of 
 contain the persistable data. Nevertheless, there is a pseudo-group-type folder, which contains the manifest schema and the
 minimum requirements for the Storage records contained in the manifest. These 'dummy' types carry the prefix "Generic"
 and the group-type name transformed from kebab-case to PascalCase. The manifest and the generic group-type schemas are
-documented in this [overview](../../E-R/README.md#manifest-schemas)
+documented in this [overview](../../E-R/README.md#manifest-schemas).
 
 ### 2.6.3 DataCollection
 
@@ -431,7 +431,7 @@ OSDU encourages the use of industry standard storage formats. In case no suitabl
 content schemas can be defined to foster platform interoperability. This is not restricted to 'file' formats but can
 also cover content provided by [Domain Data Management Systems (DDMS)](./91-Glossary.md#DDMS). These schemas do not
 include the system properties required by the Storage service. The available schemas are provided in this
-[overview](../../E-R/README.md#content-schemas).
+[overview](../../E-R/README.md#content-group-type-schemas).
 
 ## 2.7 Example
 

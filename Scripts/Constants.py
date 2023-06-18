@@ -388,6 +388,10 @@ class Constants(object):
         return os.path.join(Constants.SCHEMA_ROOT, *Constants.ER_FOLDER, 'README.md')
 
     @staticmethod
+    def get_superseded_readme_path():
+        return os.path.join(Constants.SCHEMA_ROOT, *Constants.ER_FOLDER, 'SupersededREADME.md')
+
+    @staticmethod
     def formatted_comma_separated_list(schema: dict) -> str:
         if Constants.X_SUPPORTED_FORMATS in schema:
             formats = [f'`{fmt}`' for fmt in schema[Constants.X_SUPPORTED_FORMATS]]
