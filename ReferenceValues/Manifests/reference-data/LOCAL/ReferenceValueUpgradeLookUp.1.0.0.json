@@ -6338,6 +6338,80 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:reference-data--ReferenceValueUpgradeLookUp:ResourceLifecycleStatus",
+      "kind": "osdu:wks:reference-data--ReferenceValueUpgradeLookUp:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Code": "ResourceLifecycleStatus",
+        "Description": "Reference value upgrade look-up table and usage references for ResourceLifecycleStatus.",
+        "IsComplexUpgrade": false,
+        "LookUp": {
+          "{{NAMESPACE}}:reference-data--ResourceLifecycleStatus:ACCEPTED:": {
+            "SupersededBy": "{{NAMESPACE}}:reference-data--ResourceLifecycleStatus:Accepted:"
+          },
+          "{{NAMESPACE}}:reference-data--ResourceLifecycleStatus:LOADING:": {
+            "SupersededBy": "{{NAMESPACE}}:reference-data--ResourceLifecycleStatus:Loading:"
+          },
+          "{{NAMESPACE}}:reference-data--ResourceLifecycleStatus:RECIEVED:": {
+            "SupersededBy": "{{NAMESPACE}}:reference-data--ResourceLifecycleStatus:Received:"
+          },
+          "{{NAMESPACE}}:reference-data--ResourceLifecycleStatus:RESCINDED:": {
+            "SupersededBy": "{{NAMESPACE}}:reference-data--ResourceLifecycleStatus:Rescinded:"
+          }
+        },
+        "Name": "ResourceLifecycleStatus",
+        "UsingKinds": {
+          "osdu:wks:dataset--GenericDataset:1.0.0": [
+            {
+              "Path": "data.ResourceLifecycleStatus",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
+          ],
+          "osdu:wks:master-data--GenericMasterData:1.0.0": [
+            {
+              "Path": "data.ResourceLifecycleStatus",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
+          ],
+          "osdu:wks:reference-data--GenericReferenceData:1.0.0": [
+            {
+              "Path": "data.ResourceLifecycleStatus",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
+          ],
+          "osdu:wks:work-product--GenericWorkProduct:1.0.0": [
+            {
+              "Path": "data.ResourceLifecycleStatus",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
+          ],
+          "osdu:wks:work-product-component--GenericWorkProductComponent:1.0.0": [
+            {
+              "Path": "data.ResourceLifecycleStatus",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
+          ]
+        },
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA fa3beff9.",
+        "CommitDate": "2023-06-19T06:23:49+00:00"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:reference-data--ReferenceValueUpgradeLookUp:SeismicEnergySourceType",
       "kind": "osdu:wks:reference-data--ReferenceValueUpgradeLookUp:1.0.0",
       "acl": {

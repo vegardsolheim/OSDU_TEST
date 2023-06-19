@@ -2,6 +2,118 @@
   "kind": "osdu:wks:Manifest:1.0.0",
   "ReferenceData": [
     {
+      "id": "{{NAMESPACE}}:reference-data--ResourceLifecycleStatus:Loading",
+      "kind": "osdu:wks:reference-data--ResourceLifecycleStatus:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Loading",
+        "Description": "When the ingestion process received a request to create a resource.",
+        "Code": "Loading",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/ResourceLifecycleStatus.1.0.0.xlsx; commit SHA f3843496.",
+        "CommitDate": "2023-06-19T05:55:34+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ResourceLifecycleStatus:Received",
+      "kind": "osdu:wks:reference-data--ResourceLifecycleStatus:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Received",
+        "Description": "After 'Received', the resource records are created and the content file is placed into storage. ",
+        "Code": "Received",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/ResourceLifecycleStatus.1.0.0.xlsx; commit SHA f3843496.",
+        "CommitDate": "2023-06-19T05:55:34+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ResourceLifecycleStatus:Accepted",
+      "kind": "osdu:wks:reference-data--ResourceLifecycleStatus:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Accepted",
+        "Description": "When the ingestion process has completed successfully.",
+        "Code": "Accepted",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/ResourceLifecycleStatus.1.0.0.xlsx; commit SHA f3843496.",
+        "CommitDate": "2023-06-19T05:55:34+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ResourceLifecycleStatus:Rescinded",
+      "kind": "osdu:wks:reference-data--ResourceLifecycleStatus:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Rescinded",
+        "Description": "When a resource is logically deleted from the data platform.\u00a0 This means that the data, metadata, and content (e.g. file(s) and/or DDMS content) should not be used. ",
+        "Code": "Rescinded",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/ResourceLifecycleStatus.1.0.0.xlsx; commit SHA f3843496.",
+        "CommitDate": "2023-06-19T05:55:34+00:00"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:reference-data--ResourceLifecycleStatus:LOADING",
       "kind": "osdu:wks:reference-data--ResourceLifecycleStatus:1.0.0",
       "acl": {
@@ -22,11 +134,12 @@
       },
       "data": {
         "Name": "LOADING",
-        "Description": "When the ingestion process received a request to create a resource.",
+        "InactiveIndicator": true,
+        "Description": "DEPRECATED: Please use Code=\"Loading\" with Name=\"Loading\" instead. When the ingestion process received a request to create a resource.",
         "Code": "LOADING",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/ResourceLifecycleStatus.1.0.0.xlsx; commit SHA 38615b34.",
-        "CommitDate": "2021-02-25T09:18:48-05:00"
+        "Source": "Workbook ReferenceValues/Published/ResourceLifecycleStatus.1.0.0.xlsx; commit SHA f3843496.",
+        "CommitDate": "2023-06-19T05:55:34+00:00"
       }
     },
     {
@@ -50,11 +163,12 @@
       },
       "data": {
         "Name": "RECIEVED",
-        "Description": "After RECEIVED, the resource records are created and the content file is placed into storage. ",
+        "InactiveIndicator": true,
+        "Description": "DEPRECATED: Please use Code=\"Received\" with Name=\"Received\" instead. After RECEIVED, the resource records are created and the content file is placed into storage. ",
         "Code": "RECIEVED",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/ResourceLifecycleStatus.1.0.0.xlsx; commit SHA 38615b34.",
-        "CommitDate": "2021-02-25T09:18:48-05:00"
+        "Source": "Workbook ReferenceValues/Published/ResourceLifecycleStatus.1.0.0.xlsx; commit SHA f3843496.",
+        "CommitDate": "2023-06-19T05:55:34+00:00"
       }
     },
     {
@@ -78,11 +192,12 @@
       },
       "data": {
         "Name": "ACCEPTED",
-        "Description": "When the ingestion process has completed successfully.",
+        "InactiveIndicator": true,
+        "Description": "DEPRECATED: Please use Code=\"Accepted\" with Name=\"Accepted\" instead. When the ingestion process has completed successfully.",
         "Code": "ACCEPTED",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/ResourceLifecycleStatus.1.0.0.xlsx; commit SHA 38615b34.",
-        "CommitDate": "2021-02-25T09:18:48-05:00"
+        "Source": "Workbook ReferenceValues/Published/ResourceLifecycleStatus.1.0.0.xlsx; commit SHA f3843496.",
+        "CommitDate": "2023-06-19T05:55:34+00:00"
       }
     },
     {
@@ -106,11 +221,12 @@
       },
       "data": {
         "Name": "RESCINDED",
-        "Description": "When a resource is logically deleted from the data platform.\u00a0 This means that the data, metadata, and content file(s) should not be used. ",
+        "InactiveIndicator": true,
+        "Description": "DEPRECATED: Please use Code=\"Rescinded\" with Name=\"Rescinded\" instead. When a resource is logically deleted from the data platform.\u00a0 This means that the data, metadata, and content file(s) should not be used. ",
         "Code": "RESCINDED",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/ResourceLifecycleStatus.1.0.0.xlsx; commit SHA 38615b34.",
-        "CommitDate": "2021-02-25T09:18:48-05:00"
+        "Source": "Workbook ReferenceValues/Published/ResourceLifecycleStatus.1.0.0.xlsx; commit SHA f3843496.",
+        "CommitDate": "2023-06-19T05:55:34+00:00"
       }
     }
   ]

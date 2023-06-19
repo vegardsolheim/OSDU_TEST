@@ -1393,33 +1393,37 @@ Detailed report of changes _after_ [2023-05-05](./_ChangeReports/ChangeReport-20
     2. Augmented **CRS Catalog**: Projected:EPSG::26799 "NAD27 / California zone VII" and
        BoundProjected:EPSG::26799_EPSG::15851 "NAD27 * OGP-Usa Conus / California zone VII [26799,15851]".
        [Details here](../Guides/MigrationGuides/M19/reference-data--CoordinateReferenceSystem.1.1.0.md).
-   3. **Data Quality**<br>Striving for consistency and in the context of the revision of
-      work-product-component--DataQuality, the following deprecations and creations of new reference lists have been
-      carried out:
-       1. [`osdu:wks:reference-data--QualityDataRule:1.1.1`](../Guides/MigrationGuides/M19/reference-data--QualityDataRule.1.1.0.md)
-          has been deprecated and superseded
-          by [`osdu:wks:reference-data--DataQualityRule:1.0.0`](./reference-data/DataQualityRule.1.0.0.md) with new
-          examples and 'cleaned' PPDM rules, now following OSDU-style record ids.
-       2. [`osdu:wks:reference-data--QualityDataRuleSet:2.0.1`](../Guides/MigrationGuides/M19/reference-data--QualityDataRuleSet.2.0.0.md)
-          has been deprecated and superseded
-          by [`osdu:wks:reference-data--DataQualityRuleSet:1.0.0`](./reference-data/DataQualityRuleSet.1.0.0.md) with
-          one example demonstrating the rule aggregation.
-   4. **Well Delivery**<br>Deprecating reference value lists, which carry too generic names and replacing them by
-      context-revealing names:
-       1. [`osdu:wks:reference-data--ActivityType.1.0.1`](../Guides/MigrationGuides/M19/reference-data--ActivityType.1.0.0.md)
-          is superseded
-          by [`osdu:wks:reference-data--TubularAssemblyActivityType:1.0.0`](./reference-data/TubularAssemblyActivityType.1.0.0.md).
-          The list values have been migrated. The latest version
-          of [`osdu:wks:work-product-component--TubularAssembly:1.3.0`](work-product-component/TubularAssembly.1.3.0.md)
-          permits relationships to the deprecated **_and_** superseded reference value
-          list `TubularAssemblyActivityType`.
-       2. [`osdu:wks:reference-data--SectionType.1.0.1`](../Guides/MigrationGuides/M19/reference-data--SectionType.1.0.0.md)
-          is superseded
-          by [`osdu:wks:reference-data--TubularSectionType.1.0.0`](./reference-data/TubularSectionType.1.0.0.md). The
-          latest version
-          of [`osdu:wks:work-product-component--TubularComponent:1.3.0`](work-product-component/TubularComponent.1.3.0.md)
-          permits relationships to the deprecated **_and_** superseded reference value list `TubularSectionType`.
-       3. **New version**
-          of [`osdu:wks:reference-data--TubularComponentType.1.1.0`](./reference-data/TubularComponentType.1.1.0.md)
-          with a new `SectionTypeID` property. The existing reference values have been augmented with TubularSectionType
-          values.
+    3. **Data Quality**<br>Striving for consistency and in the context of the revision of
+       work-product-component--DataQuality, the following deprecations and creations of new reference lists have been
+       carried out:
+        1. [`osdu:wks:reference-data--QualityDataRule:1.1.1`](../Guides/MigrationGuides/M19/reference-data--QualityDataRule.1.1.0.md)
+           has been deprecated and superseded
+           by [`osdu:wks:reference-data--DataQualityRule:1.0.0`](./reference-data/DataQualityRule.1.0.0.md) with new
+           examples and 'cleaned' PPDM rules, now following OSDU-style record ids.
+        2. [`osdu:wks:reference-data--QualityDataRuleSet:2.0.1`](../Guides/MigrationGuides/M19/reference-data--QualityDataRuleSet.2.0.0.md)
+           has been deprecated and superseded
+           by [`osdu:wks:reference-data--DataQualityRuleSet:1.0.0`](./reference-data/DataQualityRuleSet.1.0.0.md) with
+           one example demonstrating the rule aggregation.
+    4. **Well Delivery**<br>Deprecating reference value lists, which carry too generic names and replacing them by
+       context-revealing names:
+        1. [`osdu:wks:reference-data--ActivityType.1.0.1`](../Guides/MigrationGuides/M19/reference-data--ActivityType.1.0.0.md)
+           is superseded
+           by [`osdu:wks:reference-data--TubularAssemblyActivityType:1.0.0`](./reference-data/TubularAssemblyActivityType.1.0.0.md).
+           The list values have been migrated. The latest version
+           of [`osdu:wks:work-product-component--TubularAssembly:1.3.0`](work-product-component/TubularAssembly.1.3.0.md)
+           permits relationships to the deprecated **_and_** superseded reference value
+           list `TubularAssemblyActivityType`.
+        2. [`osdu:wks:reference-data--SectionType.1.0.1`](../Guides/MigrationGuides/M19/reference-data--SectionType.1.0.0.md)
+           is superseded
+           by [`osdu:wks:reference-data--TubularSectionType.1.0.0`](./reference-data/TubularSectionType.1.0.0.md). The
+           latest version
+           of [`osdu:wks:work-product-component--TubularComponent:1.3.0`](work-product-component/TubularComponent.1.3.0.md)
+           permits relationships to the deprecated **_and_** superseded reference value list `TubularSectionType`.
+        3. **New version**
+           of [`osdu:wks:reference-data--TubularComponentType.1.1.0`](./reference-data/TubularComponentType.1.1.0.md)
+           with a new `SectionTypeID` property. The existing reference values have been augmented with
+           TubularSectionType
+           values.
+    5. OSDU-style and typo correction for **ResourceLifecycleStatus** codes<br>
+       see [osdu:wks:reference-data--ResourceLifecycleStatus:1.0.0](../Guides/MigrationGuides/M19/reference-data--ResourceLifecycleStatus.1.0.0.md)
+       for migration hints.

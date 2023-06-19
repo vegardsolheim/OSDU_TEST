@@ -163,7 +163,7 @@ In a Proposal Excel workbook, select `master-data/Project` in the Group Type pul
       "namespace:reference-data--OSDURegion:AWSEastUSA:"
     ],
     "ResourceCurationStatus": "namespace:reference-data--ResourceCurationStatus:CREATED:",
-    "ResourceLifecycleStatus": "namespace:reference-data--ResourceLifecycleStatus:LOADING:",
+    "ResourceLifecycleStatus": "namespace:reference-data--ResourceLifecycleStatus:Loading:",
     "ResourceSecurityClassification": "namespace:reference-data--ResourceSecurityClassification:RESTRICTED:",
     "Source": "Example Data Source",
     "ExistenceKind": "namespace:reference-data--ExistenceKind:Prototype:",
@@ -855,7 +855,7 @@ In a Proposal Excel workbook, select `dataset` in the Group Type pull down menu:
       "namespace:reference-data--OSDURegion:AWSEastUSA:"
     ],
     "ResourceCurationStatus": "namespace:reference-data--ResourceCurationStatus:CREATED:",
-    "ResourceLifecycleStatus": "namespace:reference-data--ResourceLifecycleStatus:LOADING:",
+    "ResourceLifecycleStatus": "namespace:reference-data--ResourceLifecycleStatus:Loading:",
     "ResourceSecurityClassification": "namespace:reference-data--ResourceSecurityClassification:RESTRICTED:",
     "Source": "Example Data Source",
     "ExistenceKind": "namespace:reference-data--ExistenceKind:Prototype:",
@@ -962,7 +962,7 @@ In a Proposal Excel workbook, select `dataset/FileCollection` in the Group Type 
       "namespace:reference-data--OSDURegion:AWSEastUSA:"
     ],
     "ResourceCurationStatus": "namespace:reference-data--ResourceCurationStatus:CREATED:",
-    "ResourceLifecycleStatus": "namespace:reference-data--ResourceLifecycleStatus:LOADING:",
+    "ResourceLifecycleStatus": "namespace:reference-data--ResourceLifecycleStatus:Loading:",
     "ResourceSecurityClassification": "namespace:reference-data--ResourceSecurityClassification:RESTRICTED:",
     "Source": "Example Data Source",
     "ExistenceKind": "namespace:reference-data--ExistenceKind:Prototype:",

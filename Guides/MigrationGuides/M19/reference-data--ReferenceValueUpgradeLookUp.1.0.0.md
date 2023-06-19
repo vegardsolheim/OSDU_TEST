@@ -33,6 +33,7 @@ Changes between [osdu:wks:reference-data--ReferenceValueUpgradeLookUp:1.0.0](../
 | partition-id:reference-data--ReferenceValueUpgradeLookUp:ProspectType | ProspectType | Reference value upgrade look-up table and usage references for ProspectType. | Changes in UsingKinds |
 | partition-id:reference-data--ReferenceValueUpgradeLookUp:QualityDataRule | QualityDataRule | Reference value upgrade look-up table and usage references for QualityDataRule. | Value added. |
 | partition-id:reference-data--ReferenceValueUpgradeLookUp:QuantitativeAccuracyBand | QuantitativeAccuracyBand | Reference value upgrade look-up table and usage references for QuantitativeAccuracyBand. | Changes in UsingKinds |
+| partition-id:reference-data--ReferenceValueUpgradeLookUp:ResourceLifecycleStatus | ResourceLifecycleStatus | Reference value upgrade look-up table and usage references for ResourceLifecycleStatus. | Value added. |
 | partition-id:reference-data--ReferenceValueUpgradeLookUp:SeismicEnergySourceType | SeismicEnergySourceType | Reference value upgrade look-up table and usage references for SeismicEnergySourceType. | Changes in UsingKinds |
 | partition-id:reference-data--ReferenceValueUpgradeLookUp:SeismicFaultType | SeismicFaultType | Reference value upgrade look-up table and usage references for SeismicFaultType. | Changes in UsingKinds |
 | partition-id:reference-data--ReferenceValueUpgradeLookUp:SeismicHorizonType | SeismicHorizonType | Reference value upgrade look-up table and usage references for SeismicHorizonType. | Changes in UsingKinds |

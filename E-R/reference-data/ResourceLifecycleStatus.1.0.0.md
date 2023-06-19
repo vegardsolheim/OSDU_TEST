@@ -11,6 +11,7 @@ Used to describe the resource lifecycle statuses, where the resource is in the p
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
 * Reference value workbook [ResourceLifecycleStatus.1.0.0.xlsx](../../ReferenceValues/Published/ResourceLifecycleStatus.1.0.0.xlsx)
+* **Migration Guide (M19)** [`osdu:wks:reference-data--ResourceLifecycleStatus:1.0.0`](../../Guides/MigrationGuides/M19/reference-data--ResourceLifecycleStatus.1.0.0.md)
 * Link to &rarr; [Authoring Schema ResourceLifecycleStatus.1.0.0.json](../../Authoring/reference-data/ResourceLifecycleStatus.1.0.0.json)
 * Link to &rarr; [Generated Schema ResourceLifecycleStatus.1.0.0.json](../../Generated/reference-data/ResourceLifecycleStatus.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource ResourceLifecycleStatus.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/ResourceLifecycleStatus.1.0.0.json)
@@ -121,16 +122,20 @@ Used to describe the resource lifecycle statuses, where the resource is in the p
 
 * Status: Published
 * Governance: FIXED
-* The table below shows all 4 values in the reference-values repository's manifest.
+* The table below shows all 8 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [ResourceLifecycleStatus](../../ReferenceValues/Manifests/reference-data/FIXED/ResourceLifecycleStatus.1.0.0.json).
 * Link to the reference value workbook for &rarr; [ResourceLifecycleStatus.1.0.0.xlsx](../../ReferenceValues/Published/ResourceLifecycleStatus.1.0.0.xlsx).
 
-|`id` with prefix `namespace:reference-data--ResourceLifecycleStatus:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|-----|
-|ACCEPTED|ACCEPTED|ACCEPTED|-|When the ingestion process has completed successfully.|OSDU|Workbook Published/ResourceLifecycleStatus.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|LOADING|LOADING|LOADING|-|When the ingestion process received a request to create a resource.|OSDU|Workbook Published/ResourceLifecycleStatus.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|RECIEVED|RECIEVED|RECIEVED|-|After RECEIVED, the resource records are created and the content file is placed into storage.|OSDU|Workbook Published/ResourceLifecycleStatus.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|RESCINDED|RESCINDED|RESCINDED|-|When a resource is logically deleted from the data platform.  This means that the data, metadata, and content file(s) should not be used.|OSDU|Workbook Published/ResourceLifecycleStatus.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|`id` with prefix `namespace:reference-data--ResourceLifecycleStatus:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|InactiveIndicator|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|Accepted|Accepted|Accepted|-|When the ingestion process has completed successfully.|OSDU|Workbook ReferenceValues/Published/ResourceLifecycleStatus.1.0.0.xlsx; commit SHA f3843496.|2023-06-19T05:55:34+00:00|-|
+|ACCEPTED|~~ACCEPTED~~|~~ACCEPTED~~|~~-~~|~~DEPRECATED: Please use Code=&quot;Accepted&quot; with Name=&quot;Accepted&quot; instead. When the ingestion process has completed successfully.~~|~~OSDU~~|~~Workbook ReferenceValues/Published/ResourceLifecycleStatus.1.0.0.xlsx; commit SHA f3843496.~~|~~2023-06-19T05:55:34+00:00~~|~~True~~|
+|Loading|Loading|Loading|-|When the ingestion process received a request to create a resource.|OSDU|Workbook ReferenceValues/Published/ResourceLifecycleStatus.1.0.0.xlsx; commit SHA f3843496.|2023-06-19T05:55:34+00:00|-|
+|LOADING|~~LOADING~~|~~LOADING~~|~~-~~|~~DEPRECATED: Please use Code=&quot;Loading&quot; with Name=&quot;Loading&quot; instead. When the ingestion process received a request to create a resource.~~|~~OSDU~~|~~Workbook ReferenceValues/Published/ResourceLifecycleStatus.1.0.0.xlsx; commit SHA f3843496.~~|~~2023-06-19T05:55:34+00:00~~|~~True~~|
+|Received|Received|Received|-|After &#x27;Received&#x27;, the resource records are created and the content file is placed into storage.|OSDU|Workbook ReferenceValues/Published/ResourceLifecycleStatus.1.0.0.xlsx; commit SHA f3843496.|2023-06-19T05:55:34+00:00|-|
+|RECIEVED|~~RECIEVED~~|~~RECIEVED~~|~~-~~|~~DEPRECATED: Please use Code=&quot;Received&quot; with Name=&quot;Received&quot; instead. After RECEIVED, the resource records are created and the content file is placed into storage.~~|~~OSDU~~|~~Workbook ReferenceValues/Published/ResourceLifecycleStatus.1.0.0.xlsx; commit SHA f3843496.~~|~~2023-06-19T05:55:34+00:00~~|~~True~~|
+|Rescinded|Rescinded|Rescinded|-|When a resource is logically deleted from the data platform.  This means that the data, metadata, and content (e.g. file(s) and/or DDMS content) should not be used.|OSDU|Workbook ReferenceValues/Published/ResourceLifecycleStatus.1.0.0.xlsx; commit SHA f3843496.|2023-06-19T05:55:34+00:00|-|
+|RESCINDED|~~RESCINDED~~|~~RESCINDED~~|~~-~~|~~DEPRECATED: Please use Code=&quot;Rescinded&quot; with Name=&quot;Rescinded&quot; instead. When a resource is logically deleted from the data platform.  This means that the data, metadata, and content file(s) should not be used.~~|~~OSDU~~|~~Workbook ReferenceValues/Published/ResourceLifecycleStatus.1.0.0.xlsx; commit SHA f3843496.~~|~~2023-06-19T05:55:34+00:00~~|~~True~~|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

@@ -6005,6 +6005,58 @@
       ]
     }
   },
+  "ResourceLifecycleStatus": {
+    "Code": "ResourceLifecycleStatus",
+    "Description": "Reference value upgrade look-up table and usage references for ResourceLifecycleStatus.",
+    "IsComplexUpgrade": false,
+    "LookUp": {
+      "{{NAMESPACE}}:reference-data--ResourceLifecycleStatus:ACCEPTED:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--ResourceLifecycleStatus:Accepted:"
+      },
+      "{{NAMESPACE}}:reference-data--ResourceLifecycleStatus:LOADING:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--ResourceLifecycleStatus:Loading:"
+      },
+      "{{NAMESPACE}}:reference-data--ResourceLifecycleStatus:RECIEVED:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--ResourceLifecycleStatus:Received:"
+      },
+      "{{NAMESPACE}}:reference-data--ResourceLifecycleStatus:RESCINDED:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--ResourceLifecycleStatus:Rescinded:"
+      }
+    },
+    "Name": "ResourceLifecycleStatus",
+    "UsingKinds": {
+      "osdu:wks:dataset--GenericDataset:1.0.0": [
+        {
+          "Path": "data.ResourceLifecycleStatus",
+          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        }
+      ],
+      "osdu:wks:master-data--GenericMasterData:1.0.0": [
+        {
+          "Path": "data.ResourceLifecycleStatus",
+          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        }
+      ],
+      "osdu:wks:reference-data--GenericReferenceData:1.0.0": [
+        {
+          "Path": "data.ResourceLifecycleStatus",
+          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        }
+      ],
+      "osdu:wks:work-product--GenericWorkProduct:1.0.0": [
+        {
+          "Path": "data.ResourceLifecycleStatus",
+          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        }
+      ],
+      "osdu:wks:work-product-component--GenericWorkProductComponent:1.0.0": [
+        {
+          "Path": "data.ResourceLifecycleStatus",
+          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        }
+      ]
+    }
+  },
   "SeismicEnergySourceType": {
     "Code": "SeismicEnergySourceType",
     "Description": "Reference value upgrade look-up table and usage references for SeismicEnergySourceType.",

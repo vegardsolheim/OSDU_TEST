@@ -1065,7 +1065,7 @@
     "kind": "reference-data--ResourceLifecycleStatus:1.0.0",
     "Key": "ResourceLifecycleStatus.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/FIXED/ResourceLifecycleStatus.1.0.0.json",
-    "LastCommitDate": "2021-02-25T09:18:48-05:00"
+    "LastCommitDate": "2023-06-19T05:55:34+00:00"
   },
   {
     "kind": "reference-data--ResourceSecurityClassification:1.0.0",
@@ -1713,6 +1713,6 @@
     "kind": "reference-data--ReferenceValueUpgradeLookUp:1.0.0",
     "Key": "ReferenceValueUpgradeLookUp.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/ReferenceValueUpgradeLookUp.1.0.0.json",
-    "LastCommitDate": "2023-06-15T08:20:50+00:00"
+    "LastCommitDate": "2023-06-19T06:23:49+00:00"
   }
 ]
