@@ -356,6 +356,7 @@
 |&rarr; [`osdu:wks:reference-data--DataGovernanceRoleType:1.0.0`](../reference-data/DataGovernanceRoleType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--DataQualityRule:1.0.0`](../reference-data/DataQualityRule.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--DataQualityRuleSet:1.0.0`](../reference-data/DataQualityRuleSet.1.0.0.md)|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:reference-data--DataQualityRuleStatus:1.0.0`](../reference-data/DataQualityRuleStatus.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--DataRuleDimensionType:1.0.0`](../reference-data/DataRuleDimensionType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--DataRulePurposeType:1.0.0`](../reference-data/DataRulePurposeType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--DepositionGeometryType:1.0.0`](../reference-data/DepositionGeometryType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
@@ -501,7 +502,6 @@
 |&rarr; [`osdu:wks:reference-data--QualityDataRuleSet:2.0.0`](../reference-data/QualityDataRuleSet.2.0.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--QualityDataRuleSet:2.0.1`](../reference-data/QualityDataRuleSet.2.0.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--QualityDataRuleSet:2.1.0`](../reference-data/QualityDataRuleSet.2.1.0.md)|**New schema**; Conformal with semantic versioning|DEVELOPMENT|-|
-|&rarr; [`osdu:wks:reference-data--QualityDataRuleStatus:1.0.0`](../reference-data/QualityDataRuleStatus.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--QuantitativeAccuracyBand:1.0.0`](../reference-data/QuantitativeAccuracyBand.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--ReasonTripType:1.0.0`](../reference-data/ReasonTripType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--ReferenceValueUpgradeLookUp:1.0.0`](../reference-data/ReferenceValueUpgradeLookUp.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
@@ -954,12 +954,12 @@
 |&rarr; [`osdu:wks:reference-data--ActivityType:1.0.1`](../reference-data/ActivityType.1.0.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--DataQualityRule:1.0.0`](../reference-data/DataQualityRule.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--DataQualityRuleSet:1.0.0`](../reference-data/DataQualityRuleSet.1.0.0.md)|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:reference-data--DataQualityRuleStatus:1.0.0`](../reference-data/DataQualityRuleStatus.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--QualityAssessmentMethod:1.0.0`](../reference-data/QualityAssessmentMethod.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--QualityAssessmentState:1.0.0`](../reference-data/QualityAssessmentState.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--QualityDataRule:1.1.1`](../reference-data/QualityDataRule.1.1.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--QualityDataRuleSet:2.0.1`](../reference-data/QualityDataRuleSet.2.0.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--QualityDataRuleSet:2.1.0`](../reference-data/QualityDataRuleSet.2.1.0.md)|**New schema**; Conformal with semantic versioning|DEVELOPMENT|-|
-|&rarr; [`osdu:wks:reference-data--QualityDataRuleStatus:1.0.0`](../reference-data/QualityDataRuleStatus.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--SaturationMethodType:1.0.1`](../reference-data/SaturationMethodType.1.0.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--SectionType:1.0.1`](../reference-data/SectionType.1.0.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--SeismicGeometryType:1.0.2`](../reference-data/SeismicGeometryType.1.0.2.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|

@@ -279,6 +279,7 @@ Total number of schemas in this group-type: 298
 * [DataGovernanceRoleType.1.0.0](reference-data/DataGovernanceRoleType.1.0.0.md) &mdash; _The data governance role a persona in data management can play as defined by the data governance processes._
 * [DataQualityRule.1.0.0](reference-data/DataQualityRule.1.0.0.md) &mdash; _A reference value describing a data quality rule._
 * [DataQualityRuleSet.1.0.0](reference-data/DataQualityRuleSet.1.0.0.md) &mdash; _A set of data quality rules to assess a specific aspect in the trustworthiness of data. It can_
+* [DataQualityRuleStatus.1.0.0](reference-data/DataQualityRuleStatus.1.0.0.md) &mdash; _The status of a DataQualityRule in assessments controlling whether or not the rule is evaluated or under development._
 * [DataRuleDimensionType.1.0.0](reference-data/DataRuleDimensionType.1.0.0.md) &mdash; _A set of data quality rules to assess a specific aspect in the trustworthiness of data._
 * [DataRulePurposeType.1.0.0](reference-data/DataRulePurposeType.1.0.0.md) &mdash; _Reference value used by QualityDataRule to indicate the purpose and expected reaction on pass or failure._
 * [DepositionGeometryType.1.0.0](reference-data/DepositionGeometryType.1.0.0.md) &mdash; _The Deposition Geometry classification (corresponding to Energistics RESQML DepositionMode). Examples are parallel to top, parallel to bottom, etc._
@@ -410,7 +411,6 @@ Total number of schemas in this group-type: 298
 * [QualityAssessmentState.1.0.0](reference-data/QualityAssessmentState.1.0.0.md) &mdash; _A tri-state reference value capturing Quality assessments: Passed, Failed or Unevaluated._
 * [QualityDataRule.1.1.1](reference-data/QualityDataRule.1.1.1.md) &mdash; _~~DEPRECATED: superseded by DataQualityRule. Generic reference object quality rule~~_
 * [QualityDataRuleSet.2.1.0](reference-data/QualityDataRuleSet.2.1.0.md) &mdash; _A set of data quality rules to assess a specific aspect in the trustworthiness of data._
-* [QualityDataRuleStatus.1.0.0](reference-data/QualityDataRuleStatus.1.0.0.md) &mdash; _The status of a QualityDataRule in assessments controlling whether or not the rule is evaluated or under development._
 * [QuantitativeAccuracyBand.1.0.0](reference-data/QuantitativeAccuracyBand.1.0.0.md) &mdash; _A number to express the proximity of a measurement to the true value._
 * [ReasonTripType.1.0.0](reference-data/ReasonTripType.1.0.0.md) &mdash; _BHA trip reason such as Change Bottomhole Assembly, Downhole Motor Failure, Drill Stem Failure_
 * [ReferenceValueUpgradeLookUp.1.0.0](reference-data/ReferenceValueUpgradeLookUp.1.0.0.md) &mdash; _ReferenceValueUpgradeLookUp provides a list of reference-data usages, associated to a look-up table from deprecated to superseded reference values._

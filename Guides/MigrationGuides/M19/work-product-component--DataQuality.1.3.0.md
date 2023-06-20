@@ -27,7 +27,7 @@ Changes between [osdu:wks:work-product-component--DataQuality:1.3.0](../../../E-
 |data.DataRules[].DataRuleStatement|string|Data Rule Statement|The rule's statement as captured during the assessment.|Added property|
 |data.DataRules[].Weight|number|Weight|The rule's weight in the context of the QualityDataRuleSet as captured during the assessment.|Added property|
 |data.DataRules[].DataRuleDimensionTypeID &rarr; [DataRuleDimensionType](../../../E-R/reference-data/DataRuleDimensionType.1.0.0.md)|string|Data Rule Dimension Type ID|The rule's dimension type reference as captured during the assessment.|Added property|
-|data.DataRules[].StatusID &rarr; [QualityDataRuleStatus](../../../E-R/reference-data/QualityDataRuleStatus.1.0.0.md)|string|Status ID|The rules evaluation status, e.g., Active, Inactive, Development.|Added property|
+|data.DataRules[].StatusID &rarr; [QualityDataRuleStatus](../../../E-R/reference-data/DataQualityRuleStatus.1.0.0.md)|string|Status ID|The rules evaluation status, e.g., Active, Inactive, Development.|Added property|
 |data.DataRules[].ExecutionTime|number|Execution Time|The time it took to perform the assessment of this rule.|Added property|
 |_data.DataRules[].AssessmentResults[]_|_object_|_AssessmentResult_|_The assessment results for this this rule. Fragment Description: The assessment of an executed QualityDataRule._|Added property|
 |data.DataRules[].AssessmentResults[].AssessmentStateID &rarr; [QualityAssessmentState](../../../E-R/reference-data/QualityAssessmentState.1.0.0.md)|string|Assessment State ID|The assessment state for this rule.|Added property|

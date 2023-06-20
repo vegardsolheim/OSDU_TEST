@@ -79,7 +79,7 @@
           "items": {
             "type": "object",
             "title": "DataRule",
-            "description": "The QualityDataRule and the QualityDataRule properties captured at the time of assessment.",
+            "description": "The DataQualityRule and the DataQualityRule properties captured at the time of assessment.",
             "properties": {
               "DataQualityRuleID": {
                 "type": "string",
@@ -90,7 +90,7 @@
               "DataRulePurposeTypeID": {
                 "type": "string",
                 "title": "Data Rule Purpose Type ID",
-                "description": "The rule's purpose in the context of this QualityDataRuleSet as captured during the assessment.",
+                "description": "The rule's purpose in the context of this DataQualityRuleSet as captured during the assessment.",
                 "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-DataRulePurposeType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
               },
               "DataRuleStatement": {
@@ -101,7 +101,7 @@
               "Weight": {
                 "type": "number",
                 "title": "Weight",
-                "description": "The rule's weight in the context of the QualityDataRuleSet as captured during the assessment."
+                "description": "The rule's weight in the context of the DataQualityRuleSet as captured during the assessment."
               },
               "DataRuleDimensionTypeID": {
                 "type": "string",
@@ -113,7 +113,7 @@
                 "type": "string",
                 "title": "Status ID",
                 "description": "The rules evaluation status, e.g., Active, Inactive, Development.",
-                "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-QualityDataRuleStatus:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+                "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-DataQualityRuleStatus:[\\w\\-\\.\\:\\%]+:[0-9]*$"
               },
               "ExecutionTime": {
                 "type": "number",

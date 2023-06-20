@@ -445,6 +445,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Data Quality Rule Set**<br>
   (OSDU entity type **DataQualityRuleSet** in group-type reference-data) Description: _A set of data quality rules to assess a specific aspect in the trustworthiness of data. It can_<br>
     &rarr; _OSDU types/schemas:_ [reference-data--DataQualityRuleSet](../../E-R/reference-data/DataQualityRuleSet.1.0.0.md)
+<a name="Data-Quality-Rule-Status"></a>
+* **Data Quality Rule Status**<br>
+  (OSDU entity type **DataQualityRuleStatus** in group-type reference-data) Description: _The status of a DataQualityRule in assessments controlling whether or not the rule is evaluated or under development._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--DataQualityRuleStatus](../../E-R/reference-data/DataQualityRuleStatus.1.0.0.md)
 <a name="Data-Rule-Dimension-Type"></a>
 * **Data Rule Dimension Type**<br>
   (OSDU entity type **DataRuleDimensionType** in group-type reference-data) Description: _A set of data quality rules to assess a specific aspect in the trustworthiness of data._<br>
@@ -1688,10 +1692,6 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Quality Data Rule Set**<br>
   (OSDU entity type **QualityDataRuleSet** in group-type reference-data) Description: _A set of data quality rules to assess a specific aspect in the trustworthiness of data._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--QualityDataRuleSet](../../E-R/reference-data/QualityDataRuleSet.2.1.0.md)
-<a name="Quality-Data-Rule-Status"></a>
-* **Quality Data Rule Status**<br>
-  (OSDU entity type **QualityDataRuleStatus** in group-type reference-data) Description: _The status of a QualityDataRule in assessments controlling whether or not the rule is evaluated or under development._<br>
-    &rarr; _OSDU types/schemas:_ [reference-data--QualityDataRuleStatus](../../E-R/reference-data/QualityDataRuleStatus.1.0.0.md)
 <a name="Quantitative-Accuracy-Band"></a>
 * **Quantitative Accuracy Band**<br>
   (OSDU entity type **QuantitativeAccuracyBand** in group-type reference-data) Description: _A number to express the proximity of a measurement to the true value._<br>

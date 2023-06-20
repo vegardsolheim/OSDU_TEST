@@ -81,7 +81,7 @@ class "Reference Data Relationships" <<reference-data>> {
 "data.DataRules[].DataQualityRuleID" → DataQualityRule
 "data.DataRules[].DataRuleDimensionTypeID" → DataRuleDimensionType
 "data.DataRules[].DataRulePurposeTypeID" → DataRulePurposeType
-"data.DataRules[].StatusID" → QualityDataRuleStatus
+"data.DataRules[].StatusID" → DataQualityRuleStatus
 ==
 "data.DimensionMetrics[].DataRuleDimensionTypeID" → DataRuleDimensionType
 ==

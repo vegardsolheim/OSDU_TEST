@@ -16505,6 +16505,29 @@
       }
     ]
   },
+  "reference-data--DataQualityRuleStatus.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "DataQualityRuleStatus",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--DataQualityRuleStatus:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
   "reference-data--DataRuleDimensionType.1.0.0": {
     "dependencies": [
       "AbstractReferenceType.1.0.0"
@@ -20125,29 +20148,6 @@
       }
     ],
     "superseded_by_latest": "reference-data--QualityDataRuleSet.2.1.0"
-  },
-  "reference-data--QualityDataRuleStatus.1.0.0": {
-    "dependencies": [
-      "AbstractReferenceType.1.0.0"
-    ],
-    "entity_name": "QualityDataRuleStatus",
-    "group": "reference-data",
-    "inherited_from": [
-      {
-        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
-        "name": "ReferenceType"
-      }
-    ],
-    "kind": "osdu:wks:reference-data--QualityDataRuleStatus:1.0.0",
-    "relations": [
-      {
-        "cardinality": "1",
-        "name": "allOf",
-        "targetEntity": "AbstractReferenceType.1.0.0",
-        "targetGroup": "abstract",
-        "type": "composition"
-      }
-    ]
   },
   "reference-data--QuantitativeAccuracyBand.1.0.0": {
     "dependencies": [
@@ -24771,7 +24771,7 @@
       {
         "cardinality": "*",
         "name": "DataRules[].StatusID",
-        "targetEntity": "QualityDataRuleStatus",
+        "targetEntity": "DataQualityRuleStatus",
         "targetGroup": "reference-data",
         "type": "relation"
       },

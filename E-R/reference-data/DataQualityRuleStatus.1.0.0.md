@@ -4,36 +4,36 @@
 
 [[_TOC_]]
 
-# QualityDataRuleStatus [Status: Pending]
-The status of a QualityDataRule in assessments controlling whether or not the rule is evaluated or under development.
-* Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--QualityDataRuleStatus:1.0.0`
+# DataQualityRuleStatus [Status: Pending]
+The status of a DataQualityRule in assessments controlling whether or not the rule is evaluated or under development.
+* Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--DataQualityRuleStatus:1.0.0`
 * Schema status: DEVELOPMENT
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
-* Reference value workbook [QualityDataRuleStatus.1.0.0.xlsx](../../ReferenceValues/Authoring/QualityDataRuleStatus.1.0.0.xlsx)
-* Link to &rarr; Proposal workbook [schema-QualityDataRuleStatus.1.0.0.xlsx](../../Proposals/reference-data/schema-QualityDataRuleStatus.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
-* Link to &rarr; [Authoring Schema QualityDataRuleStatus.1.0.0.json](../../Authoring/reference-data/QualityDataRuleStatus.1.0.0.json)
-* Link to &rarr; [Generated Schema QualityDataRuleStatus.1.0.0.json](../../Generated/reference-data/QualityDataRuleStatus.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource QualityDataRuleStatus.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/QualityDataRuleStatus.1.0.0.json)
-* Link to &rarr; [Example Record QualityDataRuleStatus.1.0.0.json](../../Examples/reference-data/QualityDataRuleStatus.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Reference value workbook [DataQualityRuleStatus.1.0.0.xlsx](../../ReferenceValues/Authoring/DataQualityRuleStatus.1.0.0.xlsx)
+* Link to &rarr; Proposal workbook [schema-DataQualityRuleStatus.1.0.0.xlsx](../../Proposals/reference-data/schema-DataQualityRuleStatus.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
+* Link to &rarr; [Authoring Schema DataQualityRuleStatus.1.0.0.json](../../Authoring/reference-data/DataQualityRuleStatus.1.0.0.json)
+* Link to &rarr; [Generated Schema DataQualityRuleStatus.1.0.0.json](../../Generated/reference-data/DataQualityRuleStatus.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource DataQualityRuleStatus.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/DataQualityRuleStatus.1.0.0.json)
+* Link to &rarr; [Example Record DataQualityRuleStatus.1.0.0.json](../../Examples/reference-data/DataQualityRuleStatus.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# E-R Diagrams QualityDataRuleStatus
+# E-R Diagrams DataQualityRuleStatus
 
 
-## Outgoing Relationships for QualityDataRuleStatus
+## Outgoing Relationships for DataQualityRuleStatus
 
-![QualityDataRuleStatus](../_diagrams/reference-data/QualityDataRuleStatus.1.0.0.png)
+![DataQualityRuleStatus](../_diagrams/reference-data/DataQualityRuleStatus.1.0.0.png)
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-## QualityDataRuleStatus Referenced by other Entities
+## DataQualityRuleStatus Referenced by other Entities
 
-![QualityDataRuleStatus](../_diagrams/reference-data/QualityDataRuleStatus.1.0.0.ref.png)
+![DataQualityRuleStatus](../_diagrams/reference-data/DataQualityRuleStatus.1.0.0.ref.png)
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -47,14 +47,14 @@ The status of a QualityDataRule in assessments controlling whether or not the ru
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# QualityDataRuleStatus Properties
+# DataQualityRuleStatus Properties
 
-## 1. Table of QualityDataRuleStatus System Properties (Version 1.0.0)
+## 1. Table of DataQualityRuleStatus System Properties (Version 1.0.0)
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|id| |string|optional|Entity ID|Previously called ResourceID or SRN which identifies this OSDU resource object without version.|<code>^[\w\-\.]+:reference-data\-\-QualityDataRuleStatus:[\w\-\.\:\%]+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--QualityDataRuleStatus:a3df891a-11d3-5793-a903-1bd2b02ec3c7|
-|kind| |string|required|Entity Kind|The schema identification for the OSDU resource object following the pattern {Namespace}:{Source}:{Type}:{VersionMajor}.{VersionMinor}.{VersionPatch}. The versioning scheme follows the semantic versioning, https://semver.org/.|<code>^[\w\-\.]+:[\w\-\.]+:[\w\-\.]+:[0-9]+.[0-9]+.[0-9]+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|osdu:wks:reference-data--QualityDataRuleStatus:1.0.0|
+|id| |string|optional|Entity ID|Previously called ResourceID or SRN which identifies this OSDU resource object without version.|<code>^[\w\-\.]+:reference-data\-\-DataQualityRuleStatus:[\w\-\.\:\%]+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--DataQualityRuleStatus:ffbbcaae-c90b-5146-a9b3-621df45928ee|
+|kind| |string|required|Entity Kind|The schema identification for the OSDU resource object following the pattern {Namespace}:{Source}:{Type}:{VersionMajor}.{VersionMinor}.{VersionPatch}. The versioning scheme follows the semantic versioning, https://semver.org/.|<code>^[\w\-\.]+:[\w\-\.]+:[\w\-\.]+:[0-9]+.[0-9]+.[0-9]+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|osdu:wks:reference-data--DataQualityRuleStatus:1.0.0|
 |version| |integer|optional|Version Number|The version number of this OSDU resource; set by the framework.|(No pattern)|int64|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|1562066009929332|
 |_acl_|_[AbstractAccessControlList.1.0.0](../abstract/AbstractAccessControlList.1.0.0.md)_|_object_|_required_|_Access Control List_|_The access control tags associated with this entity. Fragment Description: The access control tags associated with this entity. This structure is included by the SystemProperties "acl", which is part of all OSDU records. Not extensible._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |acl.owners[]|[AbstractAccessControlList.1.0.0](../abstract/AbstractAccessControlList.1.0.0.md)|string|required|List of Owners|The list of owners of this data record formatted as an email (core.common.model.storage.validation.ValidationDoc.EMAIL_REGEX).|<code>^[a-zA-Z0-9_+&amp;*-]+(?:\.[a-zA-Z0-9_+&amp;*-]+)*@(?:[a-zA-Z0-9-]+\.)+[a-zA-Z]{2,7}$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -76,7 +76,7 @@ The status of a QualityDataRule in assessments controlling whether or not the ru
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-## 2. Table of QualityDataRuleStatus Data Properties, Section AbstractCommonResources
+## 2. Table of DataQualityRuleStatus Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -85,7 +85,7 @@ The status of a QualityDataRule in assessments controlling whether or not the ru
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-## 3. Table of QualityDataRuleStatus Data Properties, Section AbstractReferenceType
+## 3. Table of DataQualityRuleStatus Data Properties, Section AbstractReferenceType
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -109,7 +109,7 @@ The status of a QualityDataRule in assessments controlling whether or not the ru
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-## 4. Table of QualityDataRuleStatus Data Properties, Section IndividualProperties
+## 4. Table of DataQualityRuleStatus Data Properties, Section IndividualProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -118,7 +118,7 @@ The status of a QualityDataRule in assessments controlling whether or not the ru
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-## 5. Table of QualityDataRuleStatus Data Properties, Section ExtensionProperties
+## 5. Table of DataQualityRuleStatus Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -127,25 +127,25 @@ The status of a QualityDataRule in assessments controlling whether or not the ru
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for QualityDataRuleStatus.1.0.0
+# Reference Values for DataQualityRuleStatus.1.0.0
 
 * Status: Authoring
 * Governance: FIXED
 * The table below shows all 3 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [QualityDataRuleStatus](../../ReferenceValues/Manifests/reference-data/FIXED/QualityDataRuleStatus.1.0.0.json).
-* Link to the reference value workbook for &rarr; [QualityDataRuleStatus.1.0.0.xlsx](../../ReferenceValues/Authoring/QualityDataRuleStatus.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [DataQualityRuleStatus](../../ReferenceValues/Manifests/reference-data/FIXED/DataQualityRuleStatus.1.0.0.json).
+* Link to the reference value workbook for &rarr; [DataQualityRuleStatus.1.0.0.xlsx](../../ReferenceValues/Authoring/DataQualityRuleStatus.1.0.0.xlsx).
 
-|`id` with prefix `namespace:reference-data--QualityDataRuleStatus:`|Code|Name|Alias|Description|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--DataQualityRuleStatus:`|Code|Name|Alias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
-|Active|Active|Active|-|QualityDataRule is evaluated, and the assessment result contributes to the quality score calculation.|Workbook ReferenceValues/Authoring/QualityDataRuleStatus.1.0.0.xlsx; commit SHA 32412fc9.|2023-06-05T10:07:50+00:00|
-|Development|Development|Development|-|QualityDataRule is in development.|Workbook ReferenceValues/Authoring/QualityDataRuleStatus.1.0.0.xlsx; commit SHA 32412fc9.|2023-06-05T10:07:50+00:00|
-|Inactive|Inactive|Inactive|-|QualityDataRule is not evaluated.|Workbook ReferenceValues/Authoring/QualityDataRuleStatus.1.0.0.xlsx; commit SHA 32412fc9.|2023-06-05T10:07:50+00:00|
+|Active|Active|Active|-|QualityDataRule is evaluated, and the assessment result contributes to the quality score calculation.|Workbook ReferenceValues/Authoring/DataQualityRuleStatus.1.0.0.xlsx; commit SHA b9041bc0.|2023-06-20T09:59:03+00:00|
+|Development|Development|Development|-|QualityDataRule is in development.|Workbook ReferenceValues/Authoring/DataQualityRuleStatus.1.0.0.xlsx; commit SHA b9041bc0.|2023-06-20T09:59:03+00:00|
+|Inactive|Inactive|Inactive|-|QualityDataRule is not evaluated.|Workbook ReferenceValues/Authoring/DataQualityRuleStatus.1.0.0.xlsx; commit SHA b9041bc0.|2023-06-20T09:59:03+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# QualityDataRuleStatus.1.0.0 Usage
+# DataQualityRuleStatus.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|

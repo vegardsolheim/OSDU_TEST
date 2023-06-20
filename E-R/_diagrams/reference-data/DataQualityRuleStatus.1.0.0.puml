@@ -22,19 +22,21 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "QualityDataRuleStatus Referenced-by View" <<rectangle>>
+package "DataQualityRuleStatus Outgoing Relationships View" <<rectangle>>
 {
-class "<size:16>QualityDataRuleStatus</size>" as QualityDataRuleStatus <<reference-data>>
-left to right direction
-class "QualityDataRuleStatus" <<reference-data>>
-package "work-product-component Entities" as WorkProductComponent <<frame>>
-{
-class "DataQuality" <<work-product-component>> {
-DataRules[].StatusID
+class "<size:16>DataQualityRuleStatus</size>" as DataQualityRuleStatus <<reference-data>>
+class "Organisation" <<master-data>>
+abstract "NameAlias[]" <<nested array>>
+"DataQualityRuleStatus" *-- "*" "NameAlias[]"
+"NameAlias[]" --> "1" "Organisation" : "DefinitionOrganisationID"
+
+class "Reference Data Relationships" <<reference-data>> {
+==
+"data.NameAlias[].AliasNameTypeID" → AliasNameType
+"data.NameAlias[].DefinitionOrganisationID" → StandardsOrganisation
 }
-}
-"WorkProductComponent" -->  "QualityDataRuleStatus"
+"DataQualityRuleStatus" .up.> "Reference Data Relationships"
 abstract "AbstractReferenceType" <<Abstraction>>
-"QualityDataRuleStatus" -right-|>  "AbstractReferenceType"
+"DataQualityRuleStatus" -right-|>  "AbstractReferenceType"
 }
 @enduml

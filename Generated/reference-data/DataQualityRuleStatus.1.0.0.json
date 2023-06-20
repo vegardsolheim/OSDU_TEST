@@ -1,25 +1,25 @@
 {
   "x-osdu-license": "Copyright 2023, The Open Group \\nLicensed under the Apache License, Version 2.0 (the \"License\"); you may not use this file except in compliance with the License. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0 . Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License.",
-  "$id": "https://schema.osdu.opengroup.org/json/reference-data/QualityDataRuleStatus.1.0.0.json",
+  "$id": "https://schema.osdu.opengroup.org/json/reference-data/DataQualityRuleStatus.1.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
-  "x-osdu-schema-source": "osdu:wks:reference-data--QualityDataRuleStatus:1.0.0",
-  "title": "QualityDataRuleStatus",
-  "description": "The status of a QualityDataRule in assessments controlling whether or not the rule is evaluated or under development.",
+  "x-osdu-schema-source": "osdu:wks:reference-data--DataQualityRuleStatus:1.0.0",
+  "title": "DataQualityRuleStatus",
+  "description": "The status of a DataQualityRule in assessments controlling whether or not the rule is evaluated or under development.",
   "type": "object",
   "properties": {
     "id": {
       "description": "Previously called ResourceID or SRN which identifies this OSDU resource object without version.",
       "title": "Entity ID",
       "type": "string",
-      "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-QualityDataRuleStatus:[\\w\\-\\.\\:\\%]+$",
-      "example": "namespace:reference-data--QualityDataRuleStatus:a3df891a-11d3-5793-a903-1bd2b02ec3c7"
+      "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-DataQualityRuleStatus:[\\w\\-\\.\\:\\%]+$",
+      "example": "namespace:reference-data--DataQualityRuleStatus:ffbbcaae-c90b-5146-a9b3-621df45928ee"
     },
     "kind": {
       "description": "The schema identification for the OSDU resource object following the pattern {Namespace}:{Source}:{Type}:{VersionMajor}.{VersionMinor}.{VersionPatch}. The versioning scheme follows the semantic versioning, https://semver.org/.",
       "title": "Entity Kind",
       "type": "string",
       "pattern": "^[\\w\\-\\.]+:[\\w\\-\\.]+:[\\w\\-\\.]+:[0-9]+.[0-9]+.[0-9]+$",
-      "example": "osdu:wks:reference-data--QualityDataRuleStatus:1.0.0"
+      "example": "osdu:wks:reference-data--DataQualityRuleStatus:1.0.0"
     },
     "version": {
       "description": "The version number of this OSDU resource; set by the framework.",

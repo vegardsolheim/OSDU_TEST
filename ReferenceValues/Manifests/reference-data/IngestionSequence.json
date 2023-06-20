@@ -318,6 +318,12 @@
     "LastCommitDate": "2023-06-15T07:41:37+00:00"
   },
   {
+    "kind": "reference-data--DataQualityRuleStatus:1.0.0",
+    "Key": "DataQualityRuleStatus.1.0.0",
+    "FileName": "ReferenceValues/Manifests/reference-data/FIXED/DataQualityRuleStatus.1.0.0.json",
+    "LastCommitDate": "2023-06-20T09:59:03+00:00"
+  },
+  {
     "kind": "reference-data--DepositionGeometryType:1.0.0",
     "Key": "DepositionGeometryType.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/DepositionGeometryType.1.0.0.json",
@@ -1048,12 +1054,6 @@
     "Key": "QualityDataRule.1.1.1",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/QualityDataRule.1.1.1.json",
     "LastCommitDate": "2023-06-20T07:45:40+00:00"
-  },
-  {
-    "kind": "reference-data--QualityDataRuleStatus:1.0.0",
-    "Key": "QualityDataRuleStatus.1.0.0",
-    "FileName": "ReferenceValues/Manifests/reference-data/FIXED/QualityDataRuleStatus.1.0.0.json",
-    "LastCommitDate": "2023-06-05T10:07:50+00:00"
   },
   {
     "kind": "reference-data--QuantitativeAccuracyBand:1.0.0",

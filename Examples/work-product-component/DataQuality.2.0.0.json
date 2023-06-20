@@ -344,7 +344,7 @@
         "DataRuleStatement": "Example Data Rule Statement",
         "Weight": 12345.6,
         "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Accuracy:",
-        "StatusID": "namespace:reference-data--QualityDataRuleStatus:Active:",
+        "StatusID": "namespace:reference-data--DataQualityRuleStatus:Active:",
         "ExecutionTime": 23.0,
         "AssessmentResults": [
           {
