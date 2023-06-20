@@ -1111,10 +1111,12 @@ class MigrationResources(object):
                     self.__scan_for_superseded(rid, code, target_type)
 
     def __scan_for_superseded(self, rid: str, code: str, target_type: str):
-        parts = rid.split(':')
-        parts[-1] = code
+        parts = rid.split(':', maxsplit=2)
+        if len(parts) < 3:
+            return
+        parts[2] = code
         if target_type:
-            parts[-2] = target_type
+            parts[1] = target_type
         deprecated = rid
         superseded = ':'.join(parts)
         source_kind = f'{RvConstants.SCHEMA_AUTHORITY_SOURCE}:{deprecated.split(":")[1]}'

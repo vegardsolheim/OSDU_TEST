@@ -309,7 +309,7 @@
     "kind": "reference-data--DataRulePurposeType:1.0.0",
     "Key": "DataRulePurposeType.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/FIXED/DataRulePurposeType.1.0.0.json",
-    "LastCommitDate": "2023-06-05T10:07:50+00:00"
+    "LastCommitDate": "2021-03-16T11:23:02+01:00"
   },
   {
     "kind": "reference-data--DataQualityRuleSet:1.0.0",
@@ -1032,30 +1032,6 @@
     "LastCommitDate": "2021-03-16T11:23:02+01:00"
   },
   {
-    "kind": "reference-data--QualityAssessmentMethod:1.0.0",
-    "Key": "QualityAssessmentMethod.1.0.0",
-    "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/QualityAssessmentMethod.1.0.0.json",
-    "LastCommitDate": "2023-06-05T10:07:50+00:00"
-  },
-  {
-    "kind": "reference-data--QualityAssessmentState:1.0.0",
-    "Key": "QualityAssessmentState.1.0.0",
-    "FileName": "ReferenceValues/Manifests/reference-data/FIXED/QualityAssessmentState.1.0.0.json",
-    "LastCommitDate": "2023-06-05T10:07:50+00:00"
-  },
-  {
-    "kind": "reference-data--QualityDataRule:1.1.1",
-    "Key": "QualityDataRule.1.1.1",
-    "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/QualityDataRule.1.1.1.json",
-    "LastCommitDate": "2023-06-15T07:41:37+00:00"
-  },
-  {
-    "kind": "reference-data--QualityDataRuleStatus:1.0.0",
-    "Key": "QualityDataRuleStatus.1.0.0",
-    "FileName": "ReferenceValues/Manifests/reference-data/FIXED/QualityDataRuleStatus.1.0.0.json",
-    "LastCommitDate": "2023-06-05T10:07:50+00:00"
-  },
-  {
     "kind": "reference-data--QuantitativeAccuracyBand:1.0.0",
     "Key": "QuantitativeAccuracyBand.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/QuantitativeAccuracyBand.1.0.0.json",
@@ -1215,13 +1191,13 @@
     "kind": "reference-data--SchemaUpgradeSpecification:1.0.0",
     "Key": "SchemaUpgradeSpecification.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/SchemaUpgradeSpecification.1.0.0.json",
-    "LastCommitDate": "2023-06-16T11:02:16+00:00"
+    "LastCommitDate": "2023-06-14T15:07:23+00:00"
   },
   {
     "kind": "reference-data--SchemaUpgradeChain:1.0.0",
     "Key": "SchemaUpgradeChain.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/SchemaUpgradeChain.1.0.0.json",
-    "LastCommitDate": "2023-06-16T11:02:16+00:00"
+    "LastCommitDate": "2023-06-14T15:07:23+00:00"
   },
   {
     "kind": "reference-data--SecuritySchemeType:1.0.0",
@@ -1737,6 +1713,6 @@
     "kind": "reference-data--ReferenceValueUpgradeLookUp:1.0.0",
     "Key": "ReferenceValueUpgradeLookUp.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/ReferenceValueUpgradeLookUp.1.0.0.json",
-    "LastCommitDate": "2023-06-16T11:02:16+00:00"
+    "LastCommitDate": "2023-06-20T08:27:46+00:00"
   }
 ]
