@@ -805,15 +805,15 @@
       "data": {
         "Name": "PPDM",
         "InactiveIndicator": true,
-        "Description": "DEPRECATED: Please use Code=\"DataQualityRule:\" with Name=\"PPDM\" instead. ppdm but adjust height",
+        "Description": "DEPRECATED: this is an unusable rule.",
         "AttributionAuthority": "PPDM",
         "AttributionPublication": "PPDM Rules Library",
         "DataRuleCreatedBy": "OSDU",
         "DataRuleStatement": "VerticalMeasurement for a wellbore must be less than 3000 meters if OperatingEnvironment indicates onshore and VerticalMeasurementType is Derrick Floor, Kelly Bushing, or Rotary Table",
         "DataRuleStatus": "Preliminary",
         "Code": "PPDM",
-        "Source": "Workbook ReferenceValues/Published/QualityDataRule.1.1.1.xlsx; commit SHA f45abedb.",
-        "CommitDate": "2023-06-15T07:41:37+00:00"
+        "Source": "Workbook ReferenceValues/Published/QualityDataRule.1.1.1.xlsx; commit SHA 1ce85c27.",
+        "CommitDate": "2023-06-20T07:45:40+00:00"
       }
     }
   ]
