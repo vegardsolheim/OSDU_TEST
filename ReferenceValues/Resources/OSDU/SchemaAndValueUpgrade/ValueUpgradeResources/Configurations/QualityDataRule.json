@@ -23,10 +23,6 @@
     "MigrateToKind": "osdu:wks:reference-data--DataQualityRule:",
     "SupersededBy": "{{NAMESPACE}}:reference-data--DataQualityRule:PPDM.SeismicBinGridCornerPointsDefined:"
   },
-  "{{NAMESPACE}}:reference-data--QualityDataRule:PPDM:": {
-    "MigrateToKind": "osdu:wks:reference-data--DataQualityRule:",
-    "SupersededBy": "{{NAMESPACE}}:reference-data--DataQualityRule::"
-  },
   "{{NAMESPACE}}:reference-data--QualityDataRule:Seismic%20acquisition%20start%20date%20is%20less%20than%20completed%20date:": {
     "MigrateToKind": "osdu:wks:reference-data--DataQualityRule:",
     "SupersededBy": "{{NAMESPACE}}:reference-data--DataQualityRule:PPDM.SeismicAcquisitionDatesConsistent:"
