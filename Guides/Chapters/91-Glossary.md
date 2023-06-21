@@ -1688,10 +1688,6 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Quality Assessment State**<br>
   (OSDU entity type **QualityAssessmentState** in group-type reference-data) Description: _A reference value capturing Quality assessments: Passed, Failed, Error or Unevaluated._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--QualityAssessmentState](../../E-R/reference-data/QualityAssessmentState.1.0.0.md)
-<a name="Quality-Data-Rule-Set"></a>
-* **Quality Data Rule Set**<br>
-  (OSDU entity type **QualityDataRuleSet** in group-type reference-data) Description: _A set of data quality rules to assess a specific aspect in the trustworthiness of data._<br>
-    &rarr; _OSDU types/schemas:_ [reference-data--QualityDataRuleSet](../../E-R/reference-data/QualityDataRuleSet.2.1.0.md)
 <a name="Quantitative-Accuracy-Band"></a>
 * **Quantitative Accuracy Band**<br>
   (OSDU entity type **QuantitativeAccuracyBand** in group-type reference-data) Description: _A number to express the proximity of a measurement to the true value._<br>

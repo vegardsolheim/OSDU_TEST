@@ -1563,8 +1563,6 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:reference-data--QualityDataRuleSet:2.0.0](reference-data/QualityDataRuleSet.2.0.0.md)|data.DataRules[]|object (default)|-|
 |&rarr; [osdu:wks:reference-data--QualityDataRuleSet:2.0.1](reference-data/QualityDataRuleSet.2.0.1.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--QualityDataRuleSet:2.0.1](reference-data/QualityDataRuleSet.2.0.1.md)|data.DataRules[]|object (default)|-|
-|&rarr; [osdu:wks:reference-data--QualityDataRuleSet:2.1.0](reference-data/QualityDataRuleSet.2.1.0.md)|data.NameAlias[]|nested|-|
-|&rarr; [osdu:wks:reference-data--QualityDataRuleSet:2.1.0](reference-data/QualityDataRuleSet.2.1.0.md)|data.DataRules[]|object (default)|-|
 |&rarr; [osdu:wks:reference-data--QuantitativeAccuracyBand:1.0.0](reference-data/QuantitativeAccuracyBand.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--ReasonTripType:1.0.0](reference-data/ReasonTripType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--ReferenceValueUpgradeLookUp:1.0.0](reference-data/ReferenceValueUpgradeLookUp.1.0.0.md)|data.NameAlias[]|nested|-|

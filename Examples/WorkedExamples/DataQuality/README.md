@@ -22,7 +22,7 @@ work-product-component indicating the overall quality of the data for the evalua
 - [reference-data--QualityDataRule](../../../E-R/reference-data/QualityDataRule.1.1.1.md) is used to create data
   quality rule(s), and the output of rule(s) execution is stored
   in [work-product-component--DataQuality](../../../E-R/work-product-component/DataQuality.1.3.0.md).
-- [reference-data--QualityDataRuleSet](../../../E-R/reference-data/QualityDataRuleSet.2.1.0.md) is used as a
+- [reference-data--QualityDataRuleSet](../../../E-R/reference-data/QualityDataRuleSet.2.0.1.md) is used as a
   collection of multiple data quality rules.
 
 The entity relationships are shown in the diagram below:
@@ -81,12 +81,12 @@ The purpose of the new changes were:
 
 [AbstractReferenceType](../../../E-R/abstract/AbstractReferenceType.1.0.0.md), which was missing in
 previous `reference-data--QualityDataRuleSet:1.0.0`, is now included
-in [reference-data--QualityDataRuleSet](../../../E-R/reference-data/QualityDataRuleSet.2.1.0.md).
+in [reference-data--QualityDataRuleSet](../../../E-R/reference-data/QualityDataRuleSet.2.0.1.md).
 
 ### 2. EvaluatedKind
 
 `data.EvaluatedKind` property is introduced
-in [reference-data--QualityDataRuleSet](../../../E-R/reference-data/QualityDataRuleSet.2.1.0.md) to be able to
+in [reference-data--QualityDataRuleSet](../../../E-R/reference-data/QualityDataRuleSet.2.0.1.md) to be able to
 know which OSDU data type this rule-set applies to.
 
 <ins>A few important notes</ins>:

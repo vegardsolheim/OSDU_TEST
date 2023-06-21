@@ -169,7 +169,6 @@ Reference value used by QualityDataRule to indicate the purpose and expected rea
 | Referred to by | [QualityDataRuleSet.1.0.0](QualityDataRuleSet.1.0.0.md) | DataRules[].DataRulePurposeClass | many (as array) |  |
 | Referred to by | [QualityDataRuleSet.2.0.0](QualityDataRuleSet.2.0.0.md) | DataRules[].DataRulePurposeClass | many (as array) |  |
 | Referred to by | [QualityDataRuleSet.2.0.1](QualityDataRuleSet.2.0.1.md) | DataRules[].DataRulePurposeClass | many (as array) |  |
-| Referred to by | [QualityDataRuleSet.2.1.0](QualityDataRuleSet.2.1.0.md) | DataRules[].DataRulePurposeClass | many (as array) |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

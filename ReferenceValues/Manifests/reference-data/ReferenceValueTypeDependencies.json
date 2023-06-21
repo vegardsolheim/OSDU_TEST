@@ -215,8 +215,6 @@
     "QualitativeSpatialAccuracyType.1.0.0",
     "QualityAssessmentMethod.1.0.0",
     "QualityAssessmentState.1.0.0",
-    "QualityDataRule.1.1.1",
-    "QualityDataRuleSet.2.1.0",
     "QuantitativeAccuracyBand.1.0.0",
     "ReasonTripType.1.0.0",
     "RepresentationRole.1.0.0",
@@ -339,7 +337,6 @@
     "CRS_CT",
     "DataQualityRuleSet.1.0.0",
     "ExternalUnitOfMeasure.1.0.0",
-    "QualityDataRuleSet.2.1.0",
     "SeismicGeometryType.1.0.2",
     "UnitOfMeasureConfiguration.1.0.0"
   ]

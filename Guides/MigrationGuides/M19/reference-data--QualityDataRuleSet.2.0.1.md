@@ -4,7 +4,7 @@
 
 # Migration to `osdu:wks:reference-data--QualityDataRuleSet:2.1.0`
 
-Changes between [osdu:wks:reference-data--QualityDataRuleSet:2.0.1](../../../E-R/reference-data/QualityDataRuleSet.2.0.1.md) and [osdu:wks:reference-data--QualityDataRuleSet:2.1.0](../../../E-R/reference-data/QualityDataRuleSet.2.1.0.md) are listed below.
+Changes between [osdu:wks:reference-data--QualityDataRuleSet:2.0.1](../../../E-R/reference-data/QualityDataRuleSet.2.0.1.md) and [osdu:wks:reference-data--QualityDataRuleSet:2.1.0](../../../E-R/reference-data/QualityDataRuleSet.2.0.1.md) are listed below.
 
 [//]: # The Schema property change table contains manual comments, which must be protected? (Yes/No): No
 [//]: # "Please do not add any comments below this line. The following lines are auto-generated."
@@ -17,7 +17,7 @@ Changes between [osdu:wks:reference-data--QualityDataRuleSet:2.0.1](../../../E-R
 
 |Cumulative Name|Value Type|Title|Description|Migration/Recommendation|
 |-----|-----|-----|-----|-----|
-|data.DataRuleSetIDs[] &rarr; [QualityDataRuleSet](../../../E-R/reference-data/QualityDataRuleSet.2.1.0.md)|string|Data Rule Set I Ds|An aggregation of other DataRuleSet instances, which are more specialized.|Added property|
+|data.DataRuleSetIDs[] &rarr; [QualityDataRuleSet](../../../E-R/reference-data/QualityDataRuleSet.2.0.1.md)|string|Data Rule Set I Ds|An aggregation of other DataRuleSet instances, which are more specialized.|Added property|
 |data.DataRules[].DataRuleID &rarr; [QualityDataRule](../../../E-R/reference-data/QualityDataRule.1.1.1.md)|string|Data Rule Id|The reference to the individual QualityDataRule aggregated by this QualityDataRuleSet.|Changes in: Description|
 |data.DataRules[].Weight|number|Weight|The weight factor assigned to this rule in the current QualityDataRuleSet.|Added property|
 

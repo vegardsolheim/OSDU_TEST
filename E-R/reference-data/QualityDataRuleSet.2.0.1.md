@@ -11,13 +11,13 @@ DEPRECATED: superseded by DataQualityRuleSet. A set of data quality rules to ass
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: LOCAL
-* **Superseded by** &rarr; [`osdu:wks:reference-data--QualityDataRuleSet:2.1.0`](QualityDataRuleSet.2.1.0.md)
 * **Migration Guide (M19)** [`osdu:wks:reference-data--QualityDataRuleSet:2.0.1` &rarr; `osdu:wks:reference-data--QualityDataRuleSet:2.1.0`](../../Guides/MigrationGuides/M19/reference-data--QualityDataRuleSet.2.0.1.md)
 * Link to &rarr; Proposal workbook [schema-QualityDataRuleSet.2.0.1.xlsx](../../Proposals/reference-data/schema-QualityDataRuleSet.2.0.1.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema QualityDataRuleSet.2.0.1.json](../../Authoring/reference-data/QualityDataRuleSet.2.0.1.json)
 * Link to &rarr; [Generated Schema QualityDataRuleSet.2.0.1.json](../../Generated/reference-data/QualityDataRuleSet.2.0.1.json)
 * Link to &rarr; [Community Schema Registration Resource QualityDataRuleSet.2.0.1.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/QualityDataRuleSet.2.0.1.json)
 * Link to &rarr; [Example Record QualityDataRuleSet.2.0.1.json](../../Examples/reference-data/QualityDataRuleSet.2.0.1.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to worked examples in context &rarr; [Topic: Usage of `work-product-component--DataQuality`](../../Examples/WorkedExamples/DataQuality/README.md)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
@@ -157,7 +157,6 @@ DEPRECATED: superseded by DataQualityRuleSet. A set of data quality rules to ass
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.2.0](../work-product-component/PersistedCollection.1.2.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
-| Referred to by | [QualityDataRuleSet.2.1.0](QualityDataRuleSet.2.1.0.md) | DataRuleSetIDs[] | many (as array) |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

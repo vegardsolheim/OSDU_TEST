@@ -9,7 +9,7 @@ A set of data quality rules to assess a specific aspect in the trustworthiness o
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--QualityDataRuleSet:1.0.0`
 * Schema status: PUBLISHED
 * Governance Authorities: None
-* **Superseded by** &rarr; [`osdu:wks:reference-data--QualityDataRuleSet:2.0.0`](QualityDataRuleSet.2.0.0.md); **latest version**  &rarr; [`osdu:wks:reference-data--QualityDataRuleSet:2.1.0`](QualityDataRuleSet.2.1.0.md)
+* **Superseded by** &rarr; [`osdu:wks:reference-data--QualityDataRuleSet:2.0.0`](QualityDataRuleSet.2.0.0.md); **latest version**  &rarr; [`osdu:wks:reference-data--QualityDataRuleSet:2.0.1`](QualityDataRuleSet.2.0.1.md)
 * **Migration Guide (M12)** [`osdu:wks:reference-data--QualityDataRuleSet:1.0.0` &rarr; `osdu:wks:reference-data--QualityDataRuleSet:2.0.0`](../../Guides/MigrationGuides/M12/QualityDataRuleSet.1.0.0.md)
 * Link to &rarr; [Authoring Schema QualityDataRuleSet.1.0.0.json](../../Authoring/reference-data/QualityDataRuleSet.1.0.0.json)
 * Link to &rarr; [Generated Schema QualityDataRuleSet.1.0.0.json](../../Generated/reference-data/QualityDataRuleSet.1.0.0.json)
@@ -129,7 +129,6 @@ A set of data quality rules to assess a specific aspect in the trustworthiness o
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.2.0](../work-product-component/PersistedCollection.1.2.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
-| Referred to by | [QualityDataRuleSet.2.1.0](QualityDataRuleSet.2.1.0.md) | DataRuleSetIDs[] | many (as array) |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

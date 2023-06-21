@@ -17,6 +17,7 @@ Changes between [osdu:wks:work-product-component--DataQuality:1.3.0](../../../E-
 
 |Cumulative Name|Value Type|Title|Description|Migration/Recommendation|
 |-----|-----|-----|-----|-----|
+|data.EvaluatedRecordID|string|Evaluated Record ID|The reference to the evaluated data record. The record version number is required.|Changes in: Title|
 |data.EvaluatedDDMSDatasets[]|string|Evaluated DDMS Datasets|If the quality assessment dealt with dataset content, then this array of URIs will contain the references to the optimized DDMS content used in the assessment. The reference is expected to be a member of the EvaluatedRecordID's data.DDMSDatasets[] list of URIs.|Added property|
 |data.EvaluatedKind|string|Evaluated Kind|The EvaluatedRecordID's kind.|Added property|
 |data.DataQualityRuleSetID &rarr; [DataQualityRuleSet](../../../E-R/reference-data/DataQualityRuleSet.1.0.0.md)|string|Data Quality Rule Set ID|The DataQualityRuleSet aggregating other rule sets and/or individual DataQualityRule instances, individually weighted in the context of the DataQualityRuleSet.|Added property|

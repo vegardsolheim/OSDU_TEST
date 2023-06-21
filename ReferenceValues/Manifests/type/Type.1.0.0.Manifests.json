@@ -9268,10 +9268,10 @@
       },
       "data": {
         "Name": "QualityDataRuleSet",
-        "Description": "A set of data quality rules to assess a specific aspect in the trustworthiness of data.",
+        "Description": "DEPRECATED: superseded by DataQualityRuleSet. A set of data quality rules to assess a specific aspect in the trustworthiness of data.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/QualityDataRuleSet.2.1.0.json",
-        "SchemaKind": "osdu:wks:reference-data--QualityDataRuleSet:2.1.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/QualityDataRuleSet.2.0.1.json",
+        "SchemaKind": "osdu:wks:reference-data--QualityDataRuleSet:2.0.1",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
