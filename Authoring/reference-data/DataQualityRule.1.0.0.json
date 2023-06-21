@@ -26,17 +26,17 @@
         "ExternalRuleID": {
           "type": "string",
           "title": "External Rule ID",
-          "description": "Unique identifier to an external data rule, e.g. PPDM rule ID number."
+          "description": "Unique identifier to an external data rule, e.g. PPDM rule ID number as string."
         },
         "DataRuleStatement": {
           "type": "string",
           "title": "Data Rule Statement",
-          "description": "Expression of data rule."
+          "description": "The data rule's statement in natural language."
         },
         "DataRuleRevision": {
           "type": "string",
           "title": "Data Rule Revision",
-          "description": "Revision version number."
+          "description": "The data rule revision version (e.g. number) as string."
         },
         "DataRuleStatus": {
           "type": "string",
