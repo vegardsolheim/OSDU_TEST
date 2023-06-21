@@ -4,7 +4,7 @@
   "$schema": "http://json-schema.org/draft-07/schema#",
   "x-osdu-schema-source": "osdu:wks:work-product-component--DataQuality:2.0.0",
   "title": "DataQuality",
-  "description": "This is used to store result from a run of Data Quality Metric Evaluation engine. Captures summary information, such as which rule-set(s) and rule(s) have been used, when this was run and by whom. Detailed result (such as which rule failed, for which meta data item and what was offending value causing the rule to fail) is meant to be made available in a file that is linked to this work-product component. Through Lineage Assertion, this can relate to the entities which were used for the run of Evaluation engine, such as a collection of wells whose meta data were inspected by using a set of rules.",
+  "description": "This is used to store the result from a run of a Data Quality Metric Evaluation engine. Captures summary information, such as which rule-set(s) and rule(s) have been used, when this was run and by whom. Detailed results may be associated with a dataset.",
   "type": "object",
   "properties": {
     "id": {
@@ -104,6 +104,7 @@
           "properties": {
             "EvaluatedRecordID": {
               "type": "string",
+              "title": "Evaluated Record ID",
               "description": "The reference to the evaluated data record. The record version number is required.",
               "pattern": "^[\\w\\-\\.]+:(master-data\\-\\-[\\w\\-\\.]+|reference-data\\-\\-[\\w\\-\\.]+|work-product-component\\-\\-[\\w\\-\\.]+|work-product\\-\\-[\\w\\-\\.]+|dataset\\-\\-[\\w\\-\\.]+):[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "x-osdu-relationship": [
@@ -138,6 +139,7 @@
             },
             "EvaluatedKind": {
               "type": "string",
+              "title": "Evaluated Kind",
               "description": "The EvaluatedRecordID's kind.",
               "example": "osdu:wks:group-type--EntityType:2",
               "pattern": "^[\\w\\-\\.]+:[\\w\\-\\.]+:[\\w\\-\\.]+:([0-9]+)?(\\.)?([0-9]+)?(\\.)?([0-9]+)?$"
@@ -145,7 +147,7 @@
             "DataQualityRuleSetID": {
               "type": "string",
               "title": "Data Quality Rule Set ID",
-              "description": "The DataQualityRuleSet aggregating other rule sets and/or individual DataQualityRule instances, individually weighted in the context of the DataQualityRuleSet. This property is practically mandatory.",
+              "description": "The DataQualityRuleSet aggregating other rule sets and/or individual DataQualityRule instances, individually weighted in the context of the DataQualityRuleSet.",
               "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-DataQualityRuleSet:[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "x-osdu-relationship": [
                 {
@@ -156,11 +158,13 @@
             },
             "StartDateTime": {
               "type": "string",
+              "title": "Start Date Time",
               "description": "The date-time at which the quality assessment started.",
               "format": "date-time"
             },
             "DataRules": {
               "type": "array",
+              "title": "Data Rules",
               "description": "The data rules part of this assessment.",
               "x-osdu-indexing": {
                 "type": "nested"
@@ -173,7 +177,7 @@
                   "DataQualityRuleID": {
                     "type": "string",
                     "title": "Data Quality Rule ID",
-                    "description": "The reference to the individual DataQualityRule record ID, mandatory.",
+                    "description": "The reference to the individual DataQualityRule record ID. This is a mandatory property value.",
                     "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-DataQualityRule:[\\w\\-\\.\\:\\%]+:[0-9]*$",
                     "x-osdu-relationship": [
                       {
@@ -185,7 +189,7 @@
                   "DataRulePurposeTypeID": {
                     "type": "string",
                     "title": "Data Rule Purpose Type ID",
-                    "description": "The rule's purpose in the context of this DataQualityRuleSet as captured during the assessment.",
+                    "description": "The rule's purpose in the context of this DataQualityRule as captured during the assessment.",
                     "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-DataRulePurposeType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
                     "x-osdu-relationship": [
                       {
@@ -197,7 +201,7 @@
                   "DataRuleStatement": {
                     "type": "string",
                     "title": "Data Rule Statement",
-                    "description": "The rule's statement as captured during the assessment."
+                    "description": "The rule's statement in natural language as captured during the assessment."
                   },
                   "Weight": {
                     "type": "number",
@@ -216,10 +220,10 @@
                       }
                     ]
                   },
-                  "StatusID": {
+                  "DataQualityRuleStatusID": {
                     "type": "string",
-                    "title": "Status ID",
-                    "description": "The rules evaluation status, e.g., Active, Inactive, Development.",
+                    "title": "Data Quality Rule Status ID",
+                    "description": "The rule's evaluation status, e.g., Active, Inactive, Development.",
                     "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-DataQualityRuleStatus:[\\w\\-\\.\\:\\%]+:[0-9]*$",
                     "x-osdu-relationship": [
                       {
@@ -247,9 +251,9 @@
                       "title": "AssessmentResult",
                       "description": "The assessment of an executed QualityDataRule.",
                       "properties": {
-                        "AssessmentStateID": {
+                        "QualityAssessmentStateID": {
                           "type": "string",
-                          "title": "Assessment State ID",
+                          "title": "Quality Assessment State ID",
                           "description": "The assessment state for this rule.",
                           "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-QualityAssessmentState:[\\w\\-\\.\\:\\%]+:[0-9]*$",
                           "x-osdu-relationship": [
@@ -259,13 +263,14 @@
                             }
                           ]
                         },
-                        "AssessmentResultID": {
+                        "AssessedPartID": {
                           "type": "string",
-                          "title": "Assessment Result ID",
-                          "description": "The unique identifier of an assessment result in the AssessmentResults[] array. This identifier becomes relevant if the assessments run over arrays of objects. Typically the 'local object identifier' of the assessed object will be used. Example: WellLog has Curves[], then Curves[].CurveID would be used as AssessmentResultID."
+                          "title": "Assessed Part ID",
+                          "description": "The unique identifier of an assessment result in the AssessmentResults[] array. This identifier becomes relevant if the assessments run over arrays of objects. Typically the 'local object identifier' of the assessed object will be used. Example: WellLog has Curves[], then Curves[].CurveID would be used as AssessedPartID."
                         },
                         "ExtensionProperties": {
                           "type": "object",
+                          "title": "Extension Properties",
                           "description": "An extension point to add properties, which are not searchable."
                         }
                       }
@@ -289,12 +294,14 @@
                 }
               ]
             },
-            "Score": {
+            "TotalScore": {
               "type": "number",
-              "description": "The assessment score in % aggregated for this dimension type."
+              "title": "Total Score",
+              "description": "The assessment score in % aggregated for all dimension types."
             },
             "DimensionMetrics": {
               "type": "array",
+              "title": "Dimension Metrics",
               "description": "The individual scores per dimension.",
               "x-osdu-indexing": {
                 "type": "nested"
@@ -318,11 +325,13 @@
                   },
                   "Score": {
                     "type": "number",
+                    "title": "Score",
                     "description": "The assessment score in % aggregated for this dimension type."
                   },
                   "Weight": {
                     "type": "number",
-                    "description": "The weight factor for this score for the overall score,"
+                    "title": "Weight",
+                    "description": "The weight factor for this score for the overall score."
                   }
                 },
                 "required": [
@@ -332,7 +341,7 @@
             }
           },
           "required": [
-            "DataQualityRuleSetID"
+            "DataRules"
           ],
           "title": "IndividualProperties"
         },
@@ -354,7 +363,7 @@
     "legal"
   ],
   "additionalProperties": false,
-  "x-osdu-review-status": "Pending",
+  "x-osdu-review-status": "Accepted",
   "x-osdu-virtual-properties": {
     "data.VirtualProperties.DefaultLocation": {
       "type": "object",

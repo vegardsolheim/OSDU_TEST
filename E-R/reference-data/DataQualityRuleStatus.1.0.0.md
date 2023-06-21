@@ -4,13 +4,13 @@
 
 [[_TOC_]]
 
-# DataQualityRuleStatus [Status: Pending]
+# DataQualityRuleStatus [Status: Accepted]
 The status of a DataQualityRule in assessments controlling whether or not the rule is evaluated or under development.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--DataQualityRuleStatus:1.0.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
-* Reference value workbook [DataQualityRuleStatus.1.0.0.xlsx](../../ReferenceValues/Authoring/DataQualityRuleStatus.1.0.0.xlsx)
+* Reference value workbook [DataQualityRuleStatus.1.0.0.xlsx](../../ReferenceValues/Published/DataQualityRuleStatus.1.0.0.xlsx)
 * Link to &rarr; Proposal workbook [schema-DataQualityRuleStatus.1.0.0.xlsx](../../Proposals/reference-data/schema-DataQualityRuleStatus.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema DataQualityRuleStatus.1.0.0.json](../../Authoring/reference-data/DataQualityRuleStatus.1.0.0.json)
 * Link to &rarr; [Generated Schema DataQualityRuleStatus.1.0.0.json](../../Generated/reference-data/DataQualityRuleStatus.1.0.0.json)
@@ -129,17 +129,17 @@ The status of a DataQualityRule in assessments controlling whether or not the ru
 
 # Reference Values for DataQualityRuleStatus.1.0.0
 
-* Status: Authoring
+* Status: Published
 * Governance: FIXED
 * The table below shows all 3 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [DataQualityRuleStatus](../../ReferenceValues/Manifests/reference-data/FIXED/DataQualityRuleStatus.1.0.0.json).
-* Link to the reference value workbook for &rarr; [DataQualityRuleStatus.1.0.0.xlsx](../../ReferenceValues/Authoring/DataQualityRuleStatus.1.0.0.xlsx).
+* Link to the reference value workbook for &rarr; [DataQualityRuleStatus.1.0.0.xlsx](../../ReferenceValues/Published/DataQualityRuleStatus.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--DataQualityRuleStatus:`|Code|Name|Alias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
-|Active|Active|Active|-|QualityDataRule is evaluated, and the assessment result contributes to the quality score calculation.|Workbook ReferenceValues/Authoring/DataQualityRuleStatus.1.0.0.xlsx; commit SHA b9041bc0.|2023-06-20T09:59:03+00:00|
-|Development|Development|Development|-|QualityDataRule is in development.|Workbook ReferenceValues/Authoring/DataQualityRuleStatus.1.0.0.xlsx; commit SHA b9041bc0.|2023-06-20T09:59:03+00:00|
-|Inactive|Inactive|Inactive|-|QualityDataRule is not evaluated.|Workbook ReferenceValues/Authoring/DataQualityRuleStatus.1.0.0.xlsx; commit SHA b9041bc0.|2023-06-20T09:59:03+00:00|
+|Active|Active|Active|-|DataQualityRule is evaluated, and the assessment result contributes to the quality score calculation.|Workbook ReferenceValues/Published/DataQualityRuleStatus.1.0.0.xlsx; commit SHA f38f7004.|2023-06-20T16:41:18+00:00|
+|Development|Development|Development|-|DataQualityRule is in development.|Workbook ReferenceValues/Published/DataQualityRuleStatus.1.0.0.xlsx; commit SHA f38f7004.|2023-06-20T16:41:18+00:00|
+|Inactive|Inactive|Inactive|-|DataQualityRule is not evaluated.|Workbook ReferenceValues/Published/DataQualityRuleStatus.1.0.0.xlsx; commit SHA f38f7004.|2023-06-20T16:41:18+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -153,7 +153,7 @@ The status of a DataQualityRule in assessments controlling whether or not the ru
 | Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.3.0](../work-product-component/DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
-| Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | DataRules[].StatusID | many (as array) |  |
+| Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | DataRules[].DataQualityRuleStatusID | many (as array) |  |
 | Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
 | Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |

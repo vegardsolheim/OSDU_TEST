@@ -76,12 +76,12 @@ class "Reference Data Relationships" <<reference-data>> {
 ==
 "data.DataQualityRuleSetID" → DataQualityRuleSet
 ==
-"data.DataRules[].AssessmentResults[].AssessmentStateID" → QualityAssessmentState
+"data.DataRules[].AssessmentResults[].QualityAssessmentStateID" → QualityAssessmentState
 ==
 "data.DataRules[].DataQualityRuleID" → DataQualityRule
+"data.DataRules[].DataQualityRuleStatusID" → DataQualityRuleStatus
 "data.DataRules[].DataRuleDimensionTypeID" → DataRuleDimensionType
 "data.DataRules[].DataRulePurposeTypeID" → DataRulePurposeType
-"data.DataRules[].StatusID" → DataQualityRuleStatus
 ==
 "data.DimensionMetrics[].DataRuleDimensionTypeID" → DataRuleDimensionType
 ==

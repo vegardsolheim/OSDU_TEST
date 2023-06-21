@@ -4,13 +4,13 @@
 
 [[_TOC_]]
 
-# QualityAssessmentMethod [Status: Pending]
+# QualityAssessmentMethod [Status: Accepted]
 Platform-known assessment method types with their descriptions.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--QualityAssessmentMethod:1.0.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: LOCAL
-* Reference value workbook [QualityAssessmentMethod.1.0.0.xlsx](../../ReferenceValues/Authoring/QualityAssessmentMethod.1.0.0.xlsx)
+* Reference value workbook [QualityAssessmentMethod.1.0.0.xlsx](../../ReferenceValues/Published/QualityAssessmentMethod.1.0.0.xlsx)
 * Link to &rarr; Proposal workbook [schema-QualityAssessmentMethod.1.0.0.xlsx](../../Proposals/reference-data/schema-QualityAssessmentMethod.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema QualityAssessmentMethod.1.0.0.json](../../Authoring/reference-data/QualityAssessmentMethod.1.0.0.json)
 * Link to &rarr; [Generated Schema QualityAssessmentMethod.1.0.0.json](../../Generated/reference-data/QualityAssessmentMethod.1.0.0.json)
@@ -129,16 +129,16 @@ Platform-known assessment method types with their descriptions.
 
 # Reference Values for QualityAssessmentMethod.1.0.0
 
-* Status: Authoring
+* Status: Published
 * Governance: LOCAL
 * The table below shows all 2 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [QualityAssessmentMethod](../../ReferenceValues/Manifests/reference-data/LOCAL/QualityAssessmentMethod.1.0.0.json).
-* Link to the reference value workbook for &rarr; [QualityAssessmentMethod.1.0.0.xlsx](../../ReferenceValues/Authoring/QualityAssessmentMethod.1.0.0.xlsx).
+* Link to the reference value workbook for &rarr; [QualityAssessmentMethod.1.0.0.xlsx](../../ReferenceValues/Published/QualityAssessmentMethod.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--QualityAssessmentMethod:`|Code|Name|Alias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
-|DimensionWeightedAverageAssessment|DimensionWeightedAverageAssessment|Dimension Weighted Average Assessment|-|Quality score is the weighted average of passed QualityDataRule by dimension.|Workbook ReferenceValues/Authoring/QualityAssessmentMethod.1.0.0.xlsx; commit SHA 32412fc9.|2023-06-05T10:07:50+00:00|
-|WeightedAverageAssessment|WeightedAverageAssessment|Weighted Average Assessment|-|Quality score is the weighted average of passed QualityDataRule.|Workbook ReferenceValues/Authoring/QualityAssessmentMethod.1.0.0.xlsx; commit SHA 32412fc9.|2023-06-05T10:07:50+00:00|
+|DimensionWeightedAverageAssessment|DimensionWeightedAverageAssessment|Dimension Weighted Average Assessment|-|Quality score is the weighted average of passed QualityDataRule by dimension.|Workbook Published/QualityAssessmentMethod.1.0.0.xlsx; commit SHA f38f7004.|2023-06-20T16:41:18+00:00|
+|WeightedAverageAssessment|WeightedAverageAssessment|Weighted Average Assessment|-|Quality score is the weighted average of passed QualityDataRule.|Workbook Published/QualityAssessmentMethod.1.0.0.xlsx; commit SHA f38f7004.|2023-06-20T16:41:18+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

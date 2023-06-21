@@ -24770,14 +24770,14 @@
       },
       {
         "cardinality": "*",
-        "name": "DataRules[].StatusID",
+        "name": "DataRules[].DataQualityRuleStatusID",
         "targetEntity": "DataQualityRuleStatus",
         "targetGroup": "reference-data",
         "type": "relation"
       },
       {
         "cardinality": "*",
-        "name": "DataRules[].AssessmentResults[].AssessmentStateID",
+        "name": "DataRules[].AssessmentResults[].QualityAssessmentStateID",
         "targetEntity": "QualityAssessmentState",
         "targetGroup": "reference-data",
         "type": "relation"

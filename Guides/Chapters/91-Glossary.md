@@ -435,7 +435,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
     &rarr; _See also_ [OSDU Platform](#OSDU-Platform).
 <a name="Data-Quality"></a>
 * **Data Quality**<br>
-  (OSDU entity type **DataQuality** in group-type work-product-component) Description: _This is used to store result from a run of Data Quality Metric Evaluation engine. Captures summary information, such as which rule-set(s) and rule(s) have been used, when this was run and by whom. Detailed result (such as which rule failed, for which meta data item and what was offending value causing the rule to fail) is meant to be made available in a file that is linked to this work-product component. Through Lineage Assertion, this can relate to the entities which were used for the run of Evaluation engine, such as a collection of wells whose meta data were inspected by using a set of rules._<br>
+  (OSDU entity type **DataQuality** in group-type work-product-component) Description: _This is used to store the result from a run of a Data Quality Metric Evaluation engine. Captures summary information, such as which rule-set(s) and rule(s) have been used, when this was run and by whom. Detailed results may be associated with a dataset._<br>
     &rarr; _OSDU types/schemas:_ [work-product-component--DataQuality](../../E-R/work-product-component/DataQuality.2.0.0.md)
 <a name="Data-Quality-Rule"></a>
 * **Data Quality Rule**<br>
@@ -1686,7 +1686,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
     &rarr; _OSDU types/schemas:_ [reference-data--QualityAssessmentMethod](../../E-R/reference-data/QualityAssessmentMethod.1.0.0.md)
 <a name="Quality-Assessment-State"></a>
 * **Quality Assessment State**<br>
-  (OSDU entity type **QualityAssessmentState** in group-type reference-data) Description: _A tri-state reference value capturing Quality assessments: Passed, Failed or Unevaluated._<br>
+  (OSDU entity type **QualityAssessmentState** in group-type reference-data) Description: _A reference value capturing Quality assessments: Passed, Failed, Error or Unevaluated._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--QualityAssessmentState](../../E-R/reference-data/QualityAssessmentState.1.0.0.md)
 <a name="Quality-Data-Rule-Set"></a>
 * **Quality Data Rule Set**<br>

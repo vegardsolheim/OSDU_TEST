@@ -4,13 +4,13 @@
 
 [[_TOC_]]
 
-# QualityAssessmentState [Status: Pending]
-A tri-state reference value capturing Quality assessments: Passed, Failed or Unevaluated.
+# QualityAssessmentState [Status: Accepted]
+A reference value capturing Quality assessments: Passed, Failed, Error or Unevaluated.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--QualityAssessmentState:1.0.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
-* Reference value workbook [QualityAssessmentState.1.0.0.xlsx](../../ReferenceValues/Authoring/QualityAssessmentState.1.0.0.xlsx)
+* Reference value workbook [QualityAssessmentState.1.0.0.xlsx](../../ReferenceValues/Published/QualityAssessmentState.1.0.0.xlsx)
 * Link to &rarr; Proposal workbook [schema-QualityAssessmentState.1.0.0.xlsx](../../Proposals/reference-data/schema-QualityAssessmentState.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema QualityAssessmentState.1.0.0.json](../../Authoring/reference-data/QualityAssessmentState.1.0.0.json)
 * Link to &rarr; [Generated Schema QualityAssessmentState.1.0.0.json](../../Generated/reference-data/QualityAssessmentState.1.0.0.json)
@@ -129,18 +129,18 @@ A tri-state reference value capturing Quality assessments: Passed, Failed or Une
 
 # Reference Values for QualityAssessmentState.1.0.0
 
-* Status: Authoring
+* Status: Published
 * Governance: FIXED
 * The table below shows all 4 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [QualityAssessmentState](../../ReferenceValues/Manifests/reference-data/FIXED/QualityAssessmentState.1.0.0.json).
-* Link to the reference value workbook for &rarr; [QualityAssessmentState.1.0.0.xlsx](../../ReferenceValues/Authoring/QualityAssessmentState.1.0.0.xlsx).
+* Link to the reference value workbook for &rarr; [QualityAssessmentState.1.0.0.xlsx](../../ReferenceValues/Published/QualityAssessmentState.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--QualityAssessmentState:`|Code|Name|Alias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
-|Error|Error|Error|-|The QualityDataRule is not understandable to produce assessment results.|Workbook ReferenceValues/Authoring/QualityAssessmentState.1.0.0.xlsx; commit SHA 32412fc9.|2023-06-05T10:07:50+00:00|
-|Failed|Failed|Failed|-|The record assessment for QualityDataRule failed.|Workbook ReferenceValues/Authoring/QualityAssessmentState.1.0.0.xlsx; commit SHA a65aca80.|2023-05-11T15:08:47+00:00|
-|Passed|Passed|Passed|-|The record assessment for QualityDataRule passed.|Workbook ReferenceValues/Authoring/QualityAssessmentState.1.0.0.xlsx; commit SHA a65aca80.|2023-05-11T15:08:47+00:00|
-|Unevaluated|Unevaluated|Unevaluated|-|The QualityDataRule in question has not been evaluated for the record.|Workbook ReferenceValues/Authoring/QualityAssessmentState.1.0.0.xlsx; commit SHA a65aca80.|2023-05-11T15:08:47+00:00|
+|Error|Error|Error|-|The DataQualityRule is not understandable to produce assessment results.|Workbook ReferenceValues/Published/QualityAssessmentState.1.0.0.xlsx; commit SHA f38f7004.|2023-06-20T16:41:18+00:00|
+|Failed|Failed|Failed|-|The record assessment for DataQualityRule failed.|Workbook ReferenceValues/Published/QualityAssessmentState.1.0.0.xlsx; commit SHA f38f7004.|2023-06-20T16:41:18+00:00|
+|Passed|Passed|Passed|-|The record assessment for DataQualityRule passed.|Workbook ReferenceValues/Published/QualityAssessmentState.1.0.0.xlsx; commit SHA f38f7004.|2023-06-20T16:41:18+00:00|
+|Unevaluated|Unevaluated|Unevaluated|-|The DataQualityRule in question has not been evaluated for the record.|Workbook ReferenceValues/Published/QualityAssessmentState.1.0.0.xlsx; commit SHA f38f7004.|2023-06-20T16:41:18+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -154,7 +154,7 @@ A tri-state reference value capturing Quality assessments: Passed, Failed or Une
 | Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.3.0](../work-product-component/DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
-| Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | DataRules[].AssessmentResults[].AssessmentStateID | many (as array) |  |
+| Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | DataRules[].AssessmentResults[].QualityAssessmentStateID | many (as array) |  |
 | Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
 | Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |

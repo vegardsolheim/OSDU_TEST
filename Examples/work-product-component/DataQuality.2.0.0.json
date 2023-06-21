@@ -344,19 +344,19 @@
         "DataRuleStatement": "Example Data Rule Statement",
         "Weight": 12345.6,
         "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Accuracy:",
-        "StatusID": "namespace:reference-data--DataQualityRuleStatus:Active:",
+        "DataQualityRuleStatusID": "namespace:reference-data--DataQualityRuleStatus:Active:",
         "ExecutionTime": 23.0,
         "AssessmentResults": [
           {
-            "AssessmentStateID": "namespace:reference-data--QualityAssessmentState:Unevaluated:",
-            "AssessmentResultID": "Example Assessment Result ID",
+            "QualityAssessmentStateID": "namespace:reference-data--QualityAssessmentState:Unevaluated:",
+            "AssessedPartID": "Example Assessed Part ID",
             "ExtensionProperties": {}
           }
         ]
       }
     ],
     "MethodID": "namespace:reference-data--QualityAssessmentMethod:WeightedAverageAssessment:",
-    "Score": 12345.6,
+    "TotalScore": 12345.6,
     "DimensionMetrics": [
       {
         "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Accuracy:",

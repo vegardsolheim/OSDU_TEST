@@ -1817,6 +1817,12 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
       }
     ],
+    "osdu:wks:reference-data--DataQualityRuleStatus:1.0.0": [
+      {
+        "Path": "data.NameAlias[].AliasNameTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+      }
+    ],
     "osdu:wks:reference-data--DataRuleDimensionType:1.0.0": [
       {
         "Path": "data.NameAlias[].AliasNameTypeID",
@@ -2676,12 +2682,6 @@
       }
     ],
     "osdu:wks:reference-data--QualityDataRuleSet:2.1.0": [
-      {
-        "Path": "data.NameAlias[].AliasNameTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
-      }
-    ],
-    "osdu:wks:reference-data--QualityDataRuleStatus:1.0.0": [
       {
         "Path": "data.NameAlias[].AliasNameTypeID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
@@ -18847,6 +18847,14 @@
       }
     ]
   },
+  "DataQualityRuleStatus": {
+    "osdu:wks:work-product-component--DataQuality:2.0.0": [
+      {
+        "Path": "data.DataRules[].DataQualityRuleStatusID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+      }
+    ]
+  },
   "DataRuleDimensionType": {
     "osdu:wks:reference-data--DataQualityRule:1.0.0": [
       {
@@ -34916,7 +34924,7 @@
   "QualityAssessmentState": {
     "osdu:wks:work-product-component--DataQuality:2.0.0": [
       {
-        "Path": "data.DataRules[].AssessmentResults[].AssessmentStateID",
+        "Path": "data.DataRules[].AssessmentResults[].QualityAssessmentStateID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ]
@@ -36806,14 +36814,6 @@
       {
         "Path": "data.TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
-      }
-    ]
-  },
-  "QualityDataRuleStatus": {
-    "osdu:wks:work-product-component--DataQuality:2.0.0": [
-      {
-        "Path": "data.DataRules[].StatusID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
       }
     ]
   },
@@ -49393,6 +49393,12 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
       }
     ],
+    "osdu:wks:reference-data--DataQualityRuleStatus:1.0.0": [
+      {
+        "Path": "data.NameAlias[].DefinitionOrganisationID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+      }
+    ],
     "osdu:wks:reference-data--DataRuleDimensionType:1.0.0": [
       {
         "Path": "data.NameAlias[].DefinitionOrganisationID",
@@ -50256,12 +50262,6 @@
       }
     ],
     "osdu:wks:reference-data--QualityDataRuleSet:2.1.0": [
-      {
-        "Path": "data.NameAlias[].DefinitionOrganisationID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
-      }
-    ],
-    "osdu:wks:reference-data--QualityDataRuleStatus:1.0.0": [
       {
         "Path": "data.NameAlias[].DefinitionOrganisationID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"

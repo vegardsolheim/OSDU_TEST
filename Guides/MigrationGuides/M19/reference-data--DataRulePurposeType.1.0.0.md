@@ -18,7 +18,10 @@ Changes between [osdu:wks:reference-data--DataRulePurposeType:1.0.0](../../../E-
 
 | `id` | Name | Description | Change Notes |
 | ----- | ----- | ----- | ----- |
-| partition-id:reference-data--DataRulePurposeType:Critical | Critical | Failing to pass the QualityDataRule causes a critical concern on the record in question. | Value added. |
+| partition-id:reference-data--DataRulePurposeType:Critical | Critical | Failing to pass the DataQualityRule causes a critical concern on the record in question. | Value added. |
+| partition-id:reference-data--DataRulePurposeType:Error | Error | Failing to pass the DataQualityRule causes an error. | Changes in Description |
+| partition-id:reference-data--DataRulePurposeType:Information | Information | Failing to pass the DataQualityRule is informational only. | Changes in Description |
+| partition-id:reference-data--DataRulePurposeType:Warning | Warning | Failing to pass the DataQualityRule causes a warning. | Changes in Description |
 
 # Value Spreadsheet and Manifest
 
