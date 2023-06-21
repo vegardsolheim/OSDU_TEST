@@ -24,8 +24,8 @@
         "Name": "Weighted Average Assessment",
         "Description": "Quality score is the weighted average of passed QualityDataRule.",
         "Code": "WeightedAverageAssessment",
-        "Source": "Workbook ReferenceValues/Authoring/QualityAssessmentMethod.1.0.0.xlsx; commit SHA 32412fc9.",
-        "CommitDate": "2023-06-05T10:07:50+00:00"
+        "Source": "Workbook Published/QualityAssessmentMethod.1.0.0.xlsx; commit SHA f38f7004.",
+        "CommitDate": "2023-06-20T16:41:18+00:00"
       }
     },
     {
@@ -51,8 +51,8 @@
         "Name": "Dimension Weighted Average Assessment",
         "Description": "Quality score is the weighted average of passed QualityDataRule by dimension.",
         "Code": "DimensionWeightedAverageAssessment",
-        "Source": "Workbook ReferenceValues/Authoring/QualityAssessmentMethod.1.0.0.xlsx; commit SHA 32412fc9.",
-        "CommitDate": "2023-06-05T10:07:50+00:00"
+        "Source": "Workbook Published/QualityAssessmentMethod.1.0.0.xlsx; commit SHA f38f7004.",
+        "CommitDate": "2023-06-20T16:41:18+00:00"
       }
     }
   ]
