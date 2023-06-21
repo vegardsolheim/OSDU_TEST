@@ -15,13 +15,13 @@ In the following example use case, multiple data rules can be aggregated into on
 For such `abstract--WPCGroupType.DDMSDatasets`, rules of **Validity data quality dimension** and **Consistency data quality dimension** can be created to check
 for TOC Pyrolysis Analysis measurements having expected values and overall suitability for consumption in source rock screening.
 
-### 1. **Validity** QualityDataRule # 1
+### 1. **Validity** DataQualityRule # 1
 
 <details>
 
-<summary markdown="span">Validity QualityDataRule # 1 to check for "Hydrogen Index HI value should not be negative" JSON Schema Fragment Example</summary>
+<summary markdown="span">Validity DataQualityRule # 1 to check for "Hydrogen Index HI value should not be negative" JSON Schema Fragment Example</summary>
 
-<OsduImportJSON>[Validity QualityDataRule1, Full](reference-data/DataQualityRule1-Validity-HINotNegative.json#only.data)</OsduImportJSON>
+<OsduImportJSON>[Validity DataQualityRule1, Full](reference-data/DataQualityRule1-Validity-HINotNegative.json#only.data)</OsduImportJSON>
 
 ```json
 {
@@ -43,13 +43,13 @@ for TOC Pyrolysis Analysis measurements having expected values and overall suita
 
 </details>
 
-### 2. **Validity** QualityDataRule # 2
+### 2. **Validity** DataQualityRule # 2
 
 <details>
 
-<summary markdown="span">Validity QualityDataRule # 2 to check for "Oxygen Index OI should not be outside allowed range" JSON Schema Fragment Example</summary>
+<summary markdown="span">Validity DataQualityRule # 2 to check for "Oxygen Index OI should not be outside allowed range" JSON Schema Fragment Example</summary>
 
-<OsduImportJSON>[Validity QualityDataRule2, Full](reference-data/DataQualityRule2-Validity-OINotOutsideRange.json#only.data)</OsduImportJSON>
+<OsduImportJSON>[Validity DataQualityRule2, Full](reference-data/DataQualityRule2-Validity-OINotOutsideRange.json#only.data)</OsduImportJSON>
 
 ```json
 {
@@ -71,13 +71,13 @@ for TOC Pyrolysis Analysis measurements having expected values and overall suita
 
 </details>
 
-### 3. **Validity** QualityDataRule # 3
+### 3. **Validity** DataQualityRule # 3
 
 <details>
 
-<summary markdown="span">Validity QualityDataRule # 3 to check for "Organic Matter Production Index PI value should not be outside allowed range" JSON Schema Fragment Example</summary>
+<summary markdown="span">Validity DataQualityRule # 3 to check for "Organic Matter Production Index PI value should not be outside allowed range" JSON Schema Fragment Example</summary>
 
-<OsduImportJSON>[Validity QualityDataRule3, Full](reference-data/DataQualityRule3-Validity-PINotOutsideRange.json#only.data)</OsduImportJSON>
+<OsduImportJSON>[Validity DataQualityRule3, Full](reference-data/DataQualityRule3-Validity-PINotOutsideRange.json#only.data)</OsduImportJSON>
 
 ```json
 {
@@ -102,13 +102,13 @@ for TOC Pyrolysis Analysis measurements having expected values and overall suita
 Similarly, rules of **Validity data quality dimension** can be created to check for S1, S2, S3, TMax and TOC having expected
 values.
 
-### 4. **Consistency** QualityDataRule # 1
+### 4. **Consistency** DataQualityRule # 1
 
 <details>
 
-<summary markdown="span">Consistency QualityDataRule # 1 to check for "TOC and source potential S2 values combination should be consistent" JSON Schema Fragment Example</summary>
+<summary markdown="span">Consistency DataQualityRule # 1 to check for "TOC and source potential S2 values combination should be consistent" JSON Schema Fragment Example</summary>
 
-<OsduImportJSON>[Consistency QualityDataRule1, Full](reference-data/DataQualityRule1-Consistency-SourcePotentialConsistent.json#only.data)</OsduImportJSON>
+<OsduImportJSON>[Consistency DataQualityRule1, Full](reference-data/DataQualityRule1-Consistency-SourcePotentialConsistent.json#only.data)</OsduImportJSON>
 
 ```json
 {
@@ -130,16 +130,16 @@ values.
 
 </details>
 
-### 5. QualityDataRuleSet (with 9 different data quality rules)
+### 5. DataQualityRuleSet (with 9 different data quality rules)
 
 The above different data quality rules can then be aggregated into a rule-set for `data.EvaluatedKind`
 = `osdu:wks:DDMSDatasets`.
 
 <details>
 
-<summary markdown="span">QualityDataRuleSet to check for to check for the dataset score against Source Rock Screening rules JSON Schema Fragment Example</summary>
+<summary markdown="span">DataQualityRuleSet to check for to check for the dataset score against Source Rock Screening rules JSON Schema Fragment Example</summary>
 
-<OsduImportJSON>[QualityDataRuleSet, Full](reference-data/DataQualityRuleSet1-SourceRockScreening.json#only.data)</OsduImportJSON>
+<OsduImportJSON>[DataQualityRuleSet, Full](reference-data/DataQualityRuleSet1-SourceRockScreening.json#only.data)</OsduImportJSON>
 
 ```json
 {
@@ -200,13 +200,13 @@ When the above rules are executed for the DDMSDatasets with TOC Pyrolysis Analys
 a `work-product-component--DataQuality` record is generated, which contains the details about the rules executed, the score of each rule, the aggregation rule-set and the
 overall quality score for the record as per the aggregation of those rules. 
 In this example of TOC Pyrolysis Data, let us say the following rules of validity have passed ("ValidityHI", "ValidityOI", "ValidityPI", "ValidityS1", "ValidityS2", "ValidityS3"), while the remaining rules have failed ("ValidityTMax", "ValidityTOC"). Let us also say that the consistency rule has failed ("ConsistencySourcePotential"). The weight attribute for each data rule is here important to the overall score calculations as data would have a lower quality score if S2 and TMax values are misleading, hence they were assigned higher weights. 
-Since 6 rules out of 9 are passing, but "ValidyTMax" and "ConsistencySourcePotential" that failed have a higher weight, the source rock screening `data.Score` can be then calculated with `WeightedAverageAssessment` as the `data.MethodID` to be 57.5%. The `data.DimensionMetrics.Score` for each `DataRuleDimensionTypeID` can be calculated the same way to be 0% with a weight of 0.15 for Consistency and 67.65% with a weight of 0.85 for Validity.
+Since 6 rules out of 9 are passing, but "ValidityTMax" and "ConsistencySourcePotential" that failed have a higher weight, the source rock screening `data.Score` can be then calculated with `WeightedAverageAssessment` as the `data.MethodID` to be 57.5%. The `data.DimensionMetrics.Score` for each `DataRuleDimensionTypeID` can be calculated the same way to be 0% with a weight of 0.15 for Consistency and 67.65% with a weight of 0.85 for Validity.
 
 <details>
 
 <summary markdown="span"><code>work-product-component--DataQuality</code> record generated with <code>data.Score</code> = 57.5% after rule-set execution JSON Schema Fragment Example</summary>
 
-<OsduImportJSON>[`work-product-component-DataQuality` with `data.Score` from Aggregated Single QualityDataRuleSet, Full](work-product-component/DataQuality1.json#only.data)</OsduImportJSON>
+<OsduImportJSON>[`work-product-component-DataQuality` with `data.Score` from Aggregated Single DataQualityRuleSet, Full](work-product-component/DataQuality1.json#only.data)</OsduImportJSON>
 
 ```json
 {
@@ -406,21 +406,21 @@ example Technical Assurance results using the Source Rock Screening data rule-se
       ],
       "AcceptableUsage": [
         {
-          "WorkflowUsage": "namespace:reference-data--WorkflowUsageType:GeneralGeochemistryAnalysis:",
-          "WorkflowPersona": "namespace:reference-data--WorkflowPersonaType:Geochemist:",
-          "QualityDataRuleSetID": "namespace:reference-data--QualityDataRuleSet:CGG.SourceRockScreening:"
+          "WorkflowUsageTypeID": "namespace:reference-data--WorkflowUsageType:GeneralGeochemistryAnalysis:",
+          "WorkflowPersonaTypeID": "namespace:reference-data--WorkflowPersonaType:Geochemist:",
+          "DataQualityRuleSetID": "namespace:reference-data--DataQualityRuleSet:CGG.SourceRockScreening:"
         }
       ],
       "UnacceptableUsage": [
         {
-          "WorkflowUsage": "namespace:reference-data--WorkflowUsageType:SourceRockScreening:",
-          "WorkflowPersona": "namespace:reference-data--WorkflowPersonaType:Geochemist:",
-          "QualityDataRuleSetID": "namespace:reference-data--QualityDataRuleSet:CGG.SourceRockScreening:"
+          "WorkflowUsageTypeID": "namespace:reference-data--WorkflowUsageType:SourceRockScreening:",
+          "WorkflowPersonaTypeID": "namespace:reference-data--WorkflowPersonaType:Geochemist:",
+          "DataQualityRuleSetID": "namespace:reference-data--DataQualityRuleSet:CGG.SourceRockScreening:"
         },
         {
-          "WorkflowUsage": "namespace:reference-data--WorkflowUsageType:SourceRockCharacterisation:",
-          "WorkflowPersona": "namespace:reference-data--WorkflowPersonaType:PetroleumSystemAnalyst:",
-          "QualityDataRuleSetID": "namespace:reference-data--QualityDataRuleSet:CGG.SourceRockScreening:"
+          "WorkflowUsageTypeID": "namespace:reference-data--WorkflowUsageType:SourceRockCharacterisation:",
+          "WorkflowPersonaTypeID": "namespace:reference-data--WorkflowPersonaType:PetroleumSystemAnalyst:",
+          "DataQualityRuleSetID": "namespace:reference-data--DataQualityRuleSet:CGG.SourceRockScreening:"
         }
       ],
       "EffectiveDate": "2020-02-13",
