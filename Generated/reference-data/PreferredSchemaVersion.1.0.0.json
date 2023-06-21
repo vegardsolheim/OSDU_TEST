@@ -112,6 +112,13 @@
               "description": "The minimum required schema kind for the entity type. This expresses the minimum required kind by the platform owner/operator.",
               "example": "osdu:wks:master-data--Wellbore:1.1.0",
               "pattern": "^[\\w\\-\\.]+:[\\w\\-\\.]+:[\\w\\-\\.]+:[0-9]+.[0-9]+.[0-9]+$"
+            },
+            "MaximumKindVersion": {
+              "type": "string",
+              "title": "Maximum Kind Version",
+              "description": "The maximum or highest required schema kind for the entity type. Versions higher than the maximum version kind are not accepted by the platform owner/operator.",
+              "example": "osdu:wks:master-data--Wellbore:1.4.0",
+              "pattern": "^[\\w\\-\\.]+:[\\w\\-\\.]+:[\\w\\-\\.]+:[0-9]+.[0-9]+.[0-9]+$"
             }
           },
           "required": [
