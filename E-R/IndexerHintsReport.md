@@ -34,6 +34,11 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:AbstractColumnBasedTable:1.0.0](abstract/AbstractColumnBasedTable.1.0.0.md)|Columns[]|nested|-|
 |&rarr; [osdu:wks:AbstractColumnBasedTable:1.0.0](abstract/AbstractColumnBasedTable.1.0.0.md)|Columns[].FacetIDs[]|object (default)|-|
 |&rarr; [osdu:wks:AbstractColumnBasedTable:1.0.0](abstract/AbstractColumnBasedTable.1.0.0.md)|ColumnValues[]|object (default)|-|
+|&rarr; [osdu:wks:AbstractColumnBasedTable:1.0.1](abstract/AbstractColumnBasedTable.1.0.1.md)|KeyColumns[]|nested|-|
+|&rarr; [osdu:wks:AbstractColumnBasedTable:1.0.1](abstract/AbstractColumnBasedTable.1.0.1.md)|KeyColumns[].FacetIDs[]|object (default)|-|
+|&rarr; [osdu:wks:AbstractColumnBasedTable:1.0.1](abstract/AbstractColumnBasedTable.1.0.1.md)|Columns[]|nested|-|
+|&rarr; [osdu:wks:AbstractColumnBasedTable:1.0.1](abstract/AbstractColumnBasedTable.1.0.1.md)|Columns[].FacetIDs[]|object (default)|-|
+|&rarr; [osdu:wks:AbstractColumnBasedTable:1.0.1](abstract/AbstractColumnBasedTable.1.0.1.md)|ColumnValues[]|object (default)|-|
 |&rarr; [osdu:wks:AbstractFacility:1.0.0](abstract/AbstractFacility.1.0.0.md)|FacilityOperators[]|nested|-|
 |&rarr; [osdu:wks:AbstractFacility:1.0.0](abstract/AbstractFacility.1.0.0.md)|FacilityNameAliases[]|object (default)|Deprecated|
 |&rarr; [osdu:wks:AbstractFacility:1.0.0](abstract/AbstractFacility.1.0.0.md)|FacilityStates[]|nested|-|
@@ -774,8 +779,16 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:master-data--ReferenceLevel:1.1.0](master-data/ReferenceLevel.1.1.0.md)|data.TechnicalAssurances[].UnacceptableUsage[]|flattened|-|
 |&rarr; [osdu:wks:master-data--Reservoir:0.0.0](master-data/Reservoir.0.0.0.md)|data.NameAliases[]|nested|-|
 |&rarr; [osdu:wks:master-data--Reservoir:0.0.0](master-data/Reservoir.0.0.0.md)|data.GeoContexts[]|nested|-|
+|&rarr; [osdu:wks:master-data--Reservoir:0.0.0](master-data/Reservoir.0.0.0.md)|data.TechnicalAssurances[]|nested|-|
+|&rarr; [osdu:wks:master-data--Reservoir:0.0.0](master-data/Reservoir.0.0.0.md)|data.TechnicalAssurances[].Reviewers[]|flattened|-|
+|&rarr; [osdu:wks:master-data--Reservoir:0.0.0](master-data/Reservoir.0.0.0.md)|data.TechnicalAssurances[].AcceptableUsage[]|flattened|-|
+|&rarr; [osdu:wks:master-data--Reservoir:0.0.0](master-data/Reservoir.0.0.0.md)|data.TechnicalAssurances[].UnacceptableUsage[]|flattened|-|
 |&rarr; [osdu:wks:master-data--ReservoirSegment:0.0.0](master-data/ReservoirSegment.0.0.0.md)|data.NameAliases[]|nested|-|
 |&rarr; [osdu:wks:master-data--ReservoirSegment:0.0.0](master-data/ReservoirSegment.0.0.0.md)|data.GeoContexts[]|nested|-|
+|&rarr; [osdu:wks:master-data--ReservoirSegment:0.0.0](master-data/ReservoirSegment.0.0.0.md)|data.TechnicalAssurances[]|nested|-|
+|&rarr; [osdu:wks:master-data--ReservoirSegment:0.0.0](master-data/ReservoirSegment.0.0.0.md)|data.TechnicalAssurances[].Reviewers[]|flattened|-|
+|&rarr; [osdu:wks:master-data--ReservoirSegment:0.0.0](master-data/ReservoirSegment.0.0.0.md)|data.TechnicalAssurances[].AcceptableUsage[]|flattened|-|
+|&rarr; [osdu:wks:master-data--ReservoirSegment:0.0.0](master-data/ReservoirSegment.0.0.0.md)|data.TechnicalAssurances[].UnacceptableUsage[]|flattened|-|
 |&rarr; [osdu:wks:master-data--Rig:1.0.0](master-data/Rig.1.0.0.md)|data.NameAliases[]|nested|-|
 |&rarr; [osdu:wks:master-data--Rig:1.0.0](master-data/Rig.1.0.0.md)|data.GeoContexts[]|nested|-|
 |&rarr; [osdu:wks:master-data--Rig:1.0.0](master-data/Rig.1.0.0.md)|data.FacilityOperators[]|nested|-|
@@ -1339,6 +1352,7 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:reference-data--ActivityOutcomeDetail:1.0.0](reference-data/ActivityOutcomeDetail.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--ActivityStatus:1.0.0](reference-data/ActivityStatus.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--ActivityType:1.0.0](reference-data/ActivityType.1.0.0.md)|data.NameAlias[]|nested|-|
+|&rarr; [osdu:wks:reference-data--ActivityType:1.0.1](reference-data/ActivityType.1.0.1.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--ActualIndicatorType:1.0.0](reference-data/ActualIndicatorType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--AdditiveRole:1.0.0](reference-data/AdditiveRole.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--AdditiveType:1.0.0](reference-data/AdditiveType.1.0.0.md)|data.NameAlias[]|nested|-|
@@ -1394,6 +1408,9 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:reference-data--CurveIndexDimensionType:1.0.0](reference-data/CurveIndexDimensionType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--CurveSampleType:1.0.0](reference-data/CurveSampleType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--DataGovernanceRoleType:1.0.0](reference-data/DataGovernanceRoleType.1.0.0.md)|data.NameAlias[]|nested|-|
+|&rarr; [osdu:wks:reference-data--DataQualityRule:1.0.0](reference-data/DataQualityRule.1.0.0.md)|data.NameAlias[]|nested|-|
+|&rarr; [osdu:wks:reference-data--DataQualityRuleSet:1.0.0](reference-data/DataQualityRuleSet.1.0.0.md)|data.NameAlias[]|nested|-|
+|&rarr; [osdu:wks:reference-data--DataQualityRuleSet:1.0.0](reference-data/DataQualityRuleSet.1.0.0.md)|data.DataRules[]|nested|-|
 |&rarr; [osdu:wks:reference-data--DataRuleDimensionType:1.0.0](reference-data/DataRuleDimensionType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--DataRulePurposeType:1.0.0](reference-data/DataRulePurposeType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--DepositionGeometryType:1.0.0](reference-data/DepositionGeometryType.1.0.0.md)|data.NameAlias[]|nested|-|
@@ -1538,9 +1555,12 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:reference-data--QualitativeSpatialAccuracyType:1.0.0](reference-data/QualitativeSpatialAccuracyType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--QualityDataRule:1.0.0](reference-data/QualityDataRule.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--QualityDataRule:1.1.0](reference-data/QualityDataRule.1.1.0.md)|data.NameAlias[]|nested|-|
+|&rarr; [osdu:wks:reference-data--QualityDataRule:1.1.1](reference-data/QualityDataRule.1.1.1.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--QualityDataRuleSet:1.0.0](reference-data/QualityDataRuleSet.1.0.0.md)|data.DataRules[]|flattened|-|
 |&rarr; [osdu:wks:reference-data--QualityDataRuleSet:2.0.0](reference-data/QualityDataRuleSet.2.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--QualityDataRuleSet:2.0.0](reference-data/QualityDataRuleSet.2.0.0.md)|data.DataRules[]|object (default)|-|
+|&rarr; [osdu:wks:reference-data--QualityDataRuleSet:2.0.1](reference-data/QualityDataRuleSet.2.0.1.md)|data.NameAlias[]|nested|-|
+|&rarr; [osdu:wks:reference-data--QualityDataRuleSet:2.0.1](reference-data/QualityDataRuleSet.2.0.1.md)|data.DataRules[]|object (default)|-|
 |&rarr; [osdu:wks:reference-data--QuantitativeAccuracyBand:1.0.0](reference-data/QuantitativeAccuracyBand.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--ReasonTripType:1.0.0](reference-data/ReasonTripType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--ReferenceValueUpgradeLookUp:1.0.0](reference-data/ReferenceValueUpgradeLookUp.1.0.0.md)|data.NameAlias[]|nested|-|
@@ -1576,6 +1596,7 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:reference-data--SchemaUpgradeSpecification:1.0.0](reference-data/SchemaUpgradeSpecification.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--SchemaUpgradeSpecification:1.0.0](reference-data/SchemaUpgradeSpecification.1.0.0.md)|data.JoltConfigurations[]|object (default)|-|
 |&rarr; [osdu:wks:reference-data--SectionType:1.0.0](reference-data/SectionType.1.0.0.md)|data.NameAlias[]|nested|-|
+|&rarr; [osdu:wks:reference-data--SectionType:1.0.1](reference-data/SectionType.1.0.1.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--SecuritySchemeType:1.0.0](reference-data/SecuritySchemeType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--SEGY-HeaderMappingTemplate:1.0.0](reference-data/SEGY-HeaderMappingTemplate.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--SEGY-HeaderMappingTemplate:1.0.0](reference-data/SEGY-HeaderMappingTemplate.1.0.0.md)|data.VectorHeaderMapping[]|object (default)|-|
@@ -1630,16 +1651,19 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:reference-data--TestSubType:1.0.0](reference-data/TestSubType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--TestType:1.0.0](reference-data/TestType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--TrajectoryStationPropertyType:1.0.0](reference-data/TrajectoryStationPropertyType.1.0.0.md)|data.NameAlias[]|nested|-|
+|&rarr; [osdu:wks:reference-data--TubularAssemblyActivityType:1.0.0](reference-data/TubularAssemblyActivityType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--TubularAssemblyStatusType:1.0.0](reference-data/TubularAssemblyStatusType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--TubularAssemblyType:1.0.0](reference-data/TubularAssemblyType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--TubularComponentConnectionType:1.0.0](reference-data/TubularComponentConnectionType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--TubularComponentGrade:1.0.0](reference-data/TubularComponentGrade.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--TubularComponentPinBoxType:1.0.0](reference-data/TubularComponentPinBoxType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--TubularComponentType:1.0.0](reference-data/TubularComponentType.1.0.0.md)|data.NameAlias[]|nested|-|
+|&rarr; [osdu:wks:reference-data--TubularComponentType:1.1.0](reference-data/TubularComponentType.1.1.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--TubularExtCompAttachMechanism:1.0.0](reference-data/TubularExtCompAttachMechanism.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--TubularExtCompAttachPattern:1.0.0](reference-data/TubularExtCompAttachPattern.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--TubularExtCompType:1.0.0](reference-data/TubularExtCompType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--TubularMaterialType:1.0.0](reference-data/TubularMaterialType.1.0.0.md)|data.NameAlias[]|nested|-|
+|&rarr; [osdu:wks:reference-data--TubularSectionType:1.0.0](reference-data/TubularSectionType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--TubularUmbilicalServiceType:1.0.0](reference-data/TubularUmbilicalServiceType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--TubularUmbilicalType:1.0.0](reference-data/TubularUmbilicalType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--UnitOfMeasure:1.0.0](reference-data/UnitOfMeasure.1.0.0.md)|data.NameAlias[]|nested|-|

@@ -305,6 +305,9 @@
   "osdu:wks:reference-data--ActivityCode:1.0.1": [
     "osdu:wks:reference-data--ActivityCode:1.0.0"
   ],
+  "osdu:wks:reference-data--ActivityType:1.0.1": [
+    "osdu:wks:reference-data--ActivityType:1.0.0"
+  ],
   "osdu:wks:reference-data--AdditiveType:1.0.1": [
     "osdu:wks:reference-data--AdditiveType:1.0.0"
   ],
@@ -353,8 +356,16 @@
   "osdu:wks:reference-data--QualityDataRule:1.1.0": [
     "osdu:wks:reference-data--QualityDataRule:1.0.0"
   ],
+  "osdu:wks:reference-data--QualityDataRule:1.1.1": [
+    "osdu:wks:reference-data--QualityDataRule:1.0.0",
+    "osdu:wks:reference-data--QualityDataRule:1.1.0"
+  ],
   "osdu:wks:reference-data--QualityDataRuleSet:2.0.0": [
     "osdu:wks:reference-data--QualityDataRuleSet:1.0.0"
+  ],
+  "osdu:wks:reference-data--QualityDataRuleSet:2.0.1": [
+    "osdu:wks:reference-data--QualityDataRuleSet:1.0.0",
+    "osdu:wks:reference-data--QualityDataRuleSet:2.0.0"
   ],
   "osdu:wks:reference-data--RiskCategory:1.0.1": [
     "osdu:wks:reference-data--RiskCategory:1.0.0"
@@ -370,6 +381,9 @@
   ],
   "osdu:wks:reference-data--SaturationMethodType:1.0.1": [
     "osdu:wks:reference-data--SaturationMethodType:1.0.0"
+  ],
+  "osdu:wks:reference-data--SectionType:1.0.1": [
+    "osdu:wks:reference-data--SectionType:1.0.0"
   ],
   "osdu:wks:reference-data--SeismicEnergySourceType:1.0.1": [
     "osdu:wks:reference-data--SeismicEnergySourceType:1.0.0"
@@ -401,6 +415,9 @@
   ],
   "osdu:wks:reference-data--SidewallCoreType:1.0.1": [
     "osdu:wks:reference-data--SidewallCoreType:1.0.0"
+  ],
+  "osdu:wks:reference-data--TubularComponentType:1.1.0": [
+    "osdu:wks:reference-data--TubularComponentType:1.0.0"
   ],
   "osdu:wks:reference-data--ValueChainStatusType:1.0.1": [
     "osdu:wks:reference-data--ValueChainStatusType:1.0.0"

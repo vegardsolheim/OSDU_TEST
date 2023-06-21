@@ -278,7 +278,7 @@ The scope of `x-osdu-relationship` is the tagged string property.
 </details>
 
 There are cases where a large number of entity types are permitted — the unconstrained part is omitted from the
-structure. An example can be found in [AbstractWPCGroupType](../../E-R/abstract/AbstractWPCGroupType.1.0.0.md), where
+structure. An example can be found in [AbstractWPCGroupType](../../E-R/abstract/AbstractWPCGroupType.1.2.0.md), where
 the `EntityType` property is omitted and any dataset group-type kinds are permitted:
 
 <details>

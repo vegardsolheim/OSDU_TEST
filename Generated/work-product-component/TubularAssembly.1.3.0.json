@@ -223,11 +223,15 @@
             "ActivityTypeID": {
               "type": "string",
               "description": "Used to describe if it belongs to a RunActivity or to a PullActivity",
-              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-ActivityType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+              "pattern": "^[\\w\\-\\.]+:(reference-data\\-\\-ActivityType|reference-data\\-\\-TubularAssemblyActivityType):[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "x-osdu-relationship": [
                 {
                   "GroupType": "reference-data",
                   "EntityType": "ActivityType"
+                },
+                {
+                  "GroupType": "reference-data",
+                  "EntityType": "TubularAssemblyActivityType"
                 }
               ]
             },

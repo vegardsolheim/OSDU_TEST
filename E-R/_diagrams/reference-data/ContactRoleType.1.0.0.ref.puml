@@ -64,6 +64,8 @@ PlannedCementJob  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 Play  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 Prospect  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 ReferenceLevel  →  TechnicalAssurances[].Reviewers[].RoleTypeID
+Reservoir  →  TechnicalAssurances[].Reviewers[].RoleTypeID
+ReservoirSegment  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 Rig  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 RigUtilization  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 Risk  →  TechnicalAssurances[].Reviewers[].RoleTypeID

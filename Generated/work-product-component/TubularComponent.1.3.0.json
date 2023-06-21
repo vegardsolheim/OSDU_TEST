@@ -191,11 +191,15 @@
             "SectionTypeID": {
               "type": "string",
               "description": "Identifier of the Section Type.",
-              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-SectionType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+              "pattern": "^[\\w\\-\\.]+:(reference-data\\-\\-SectionType|reference-data\\-\\-TubularSectionType):[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "x-osdu-relationship": [
                 {
                   "GroupType": "reference-data",
                   "EntityType": "SectionType"
+                },
+                {
+                  "GroupType": "reference-data",
+                  "EntityType": "TubularSectionType"
                 }
               ]
             },

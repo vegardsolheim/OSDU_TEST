@@ -1,29 +1,30 @@
-import os
-import re
 import html
 import json
+import os
 import pathlib
+import re
 from typing import Tuple
 
-from Scripts.Constants import Constants
-from Scripts.Logger import Logger
-from Scripts.Utility import Utility
-from Scripts.EntityTypeToMarkdown import EntityTypeToMarkdown
-from Scripts.WorkedExamples import WorkedExamples
 from Scripts.ChangeReport import ChangeReport, MigrationGuide
+from Scripts.Constants import Constants
+from Scripts.DomainManagement import DomainDescriptions
 from Scripts.EntityDependencies import EntityDependencies
-from Scripts.ReferenceValueManifestReader import ReferenceValueManifestReader
+from Scripts.EntityInfo import EntityInfo
+from Scripts.EntityTypeToMarkdown import EntityTypeToMarkdown
+from Scripts.ErDiagram import SimpleErDiagram
 from Scripts.IndexerHintsReport import IndexerHintsReport
+from Scripts.ItemsRequiringUpdates import ItemsRequiringUpdates
+from Scripts.Logger import Logger
+from Scripts.MigrationGuideInventory import MigrationGuideInventory
+from Scripts.ProposalInventory import ProposalInventory
+from Scripts.ReferenceValueManifestReader import ReferenceValueManifestReader
+from Scripts.SchemaInfo import SchemaInfo
+from Scripts.SupportedFormatsReport import SupportedFormatsReport
+from Scripts.Utility import Utility
 from Scripts.VirtualProperties import VirtualProperties
 from Scripts.VirtualPropertiesReport import VirtualPropertiesReport
-from Scripts.SupportedFormatsReport import SupportedFormatsReport
-from Scripts.ProposalInventory import ProposalInventory
-from Scripts.MigrationGuideInventory import MigrationGuideInventory
-from Scripts.SchemaInfo import SchemaInfo
-from Scripts.EntityInfo import EntityInfo
-from Scripts.ErDiagram import SimpleErDiagram
-from Scripts.ItemsRequiringUpdates import ItemsRequiringUpdates
-from Scripts.DomainManagement import DomainDescriptions
+from Scripts.WorkedExamples import WorkedExamples
+from Scripts.UserGuide import UsageGuide
 
 
 class Report(object):
@@ -52,8 +53,12 @@ class Report(object):
     COL_SEP = '|'
     STRIKE = '~~'
     FMT = '* [{}]({})'
+    HDR_FMT = '* {}: [{}]({})'
     COMMUNITY_LINK = True
     TOTAL_COUNT = 'Total number of schemas in this group-type: {}'
+    TITLE_OVERVIEW = 'List of the Latest Entity Versions'
+    TITLE_SUPERSEDED = 'List of all Superseded Entity Versions'
+    GROUP_TYPE_GUIDE = {}  # Usage Guide documentation look-up
 
     def __init__(self, entity: str, dependencies: dict, workbook_reader: ReferenceValueManifestReader,
                  suppressed_items: list):
@@ -170,7 +175,7 @@ class Report(object):
             )
 
     @staticmethod
-    def __proposal_dir_and_file_name(xls_path:str)->Tuple[str, str]:
+    def __proposal_dir_and_file_name(xls_path: str) -> Tuple[str, str]:
         return os.path.basename(os.path.dirname(xls_path)), os.path.basename(xls_path)
 
     def __report_side_car_info(self, schema: dict, lines: list):
@@ -245,7 +250,7 @@ class Report(object):
                 if kind == Constants.SYSTEM_PROPERTIES_KIND \
                 else SchemaInfo.get_schema_status(kind)
             major = Constants.major_version_from_kind(kind)
-            is_experimental = ' - Experimental schema, which will be updated in place and require re-indexing of data.'\
+            is_experimental = ' - Experimental schema, which will be updated in place and require re-indexing of data.' \
                 if major == "0" else ''
             lines.append(f'* Schema status: {status}{is_experimental}')
 
@@ -267,9 +272,9 @@ class Report(object):
             lines.append(f'* Reference value type, governance model: {model}')
         search_for = f'{Constants.entity_version_from_kind(kind)}{Constants.EXCEL_EXTENSION}'
         if xls := Utility.find_file(
-            search_for,
-            [Constants.REFERENCE_VALUES, 'Published'],
-            Constants.SCHEMA_ROOT,
+                search_for,
+                [Constants.REFERENCE_VALUES, 'Published'],
+                Constants.SCHEMA_ROOT,
         ) or Utility.find_file(
             search_for,
             [Constants.REFERENCE_VALUES, *Constants.AUTHORING_FOLDER],
@@ -746,7 +751,7 @@ class Report(object):
         lines.append(f'* Link to &rarr; [Authoring Schema {entity_file}{Constants.JSON_EXTENSION}]({authoring})')
         lines.append(f'* Link to &rarr; [Generated Schema {entity_file}{Constants.JSON_EXTENSION}]({generated})')
         community_resource = generated.replace('../../Generated/', Constants.COMMUNITY_RESOURCES_RELATIVE) \
-                if Report.COMMUNITY_LINK else f'{Constants.COMMUNITY_RESOURCES}{generated.replace("../../Generated/", "")}'
+            if Report.COMMUNITY_LINK else f'{Constants.COMMUNITY_RESOURCES}{generated.replace("../../Generated/", "")}'
         lines.append(f'* Link to &rarr; [Community Schema Registration Resource '
                      f'{entity_file}{Constants.JSON_EXTENSION}]({community_resource})')
 
@@ -860,17 +865,21 @@ class Report(object):
 
     @staticmethod
     def create_e_r_readme():
-        files = Utility.find_files(Constants.ER_FOLDER, Constants.SCHEMA_ROOT, '*.md')
+        EntityDependencies()
         path = Constants.get_overview_readme_path()
         dir_path = os.path.dirname(path)
-        e_r = os.path.basename(dir_path)
-        lines = [Constants.TOC_ANCHOR, '### Table of Contents', ' ', '[[_TOC_]]', ' ', '# List of Documented Entities',
-                 ' ', '* Link to entity type documentation &mdash; _Schema description_']
-        superseded_lines = []
-        group = ''
+        Report.__create_usage_guide_documentation_lookup(dir_path)
+        files = Utility.find_files(Constants.ER_FOLDER, Constants.SCHEMA_ROOT, '*.md')
         er_dep = EntityDependencies().ENTITY_DEPENDENCIES
+        e_r = os.path.basename(dir_path)
+        lines = Report.__add_report_header(dir_path, Report.TITLE_OVERVIEW)
+        superseded_lines = Report.__add_report_header(dir_path, Report.TITLE_SUPERSEDED)
+        group = ''
         group_lines = []
         group_count = 0
+        deprecated_group = ''
+        deprecated_group_lines = []
+        deprecated_group_count = 0
         for file in sorted(files, key=str.casefold):
             if Report.__skip_it(file, e_r):
                 continue
@@ -882,62 +891,88 @@ class Report(object):
                 description = Report.__get_description(entity_version)
                 new_group = os.path.basename(os.path.dirname(file))
                 if new_group != group:
+                    usage = Report.GROUP_TYPE_GUIDE.get(new_group)
+                    gt_label = 'Group-Type ' if usage else ''
                     group_count, group_lines = Report.__add_group_type_section(lines, group_lines, group_count)
-                    group_lines.extend(['', Constants.BACK_TO_TOC, '', f'## "{new_group}" Schemas', '',
-                                        Report.TOTAL_COUNT, ''])
+                    group_lines.extend(['', f'## "{new_group}" {gt_label}Schemas', '',
+                                        Report.TOTAL_COUNT])
+                    if usage:
+                        group_lines.extend(['', usage, ''])
                     group = new_group
                 line = Report.FMT.format(entity, ref) + description
                 superseded = er_dep.get(entity_version, {}).get(Constants.SUPERSEDED_BY)
                 if superseded:
                     superseded = superseded != entity
                 if superseded:
-                    superseded_lines.append(line)
+                    if deprecated_group != new_group:
+                        usage = Report.GROUP_TYPE_GUIDE.get(new_group)
+                        gt_label = 'Group-Type ' if usage else ''
+                        deprecated_group_count, deprecated_group_lines = Report.__add_group_type_section(
+                            superseded_lines, deprecated_group_lines, deprecated_group_count)
+                        deprecated_group_lines.extend(['', f'## "{new_group}" {gt_label}Schemas', '',
+                                                       Report.TOTAL_COUNT])
+                        if usage:
+                            deprecated_group_lines.extend(['', usage, ''])
+                        deprecated_group = new_group
+                    deprecated_group_count += 1
+                    deprecated_group_lines.append(line)
                 else:
                     group_count += 1
                     group_lines.append(line)
         Report.__add_group_type_section(lines, group_lines, group_count)
-        Report.__make_other_reports_section(dir_path, lines)
-        lines.extend(['', Constants.BACK_TO_TOC, '', '# Superseded Entity Schemas', '',
-                      *superseded_lines, '', Constants.BACK_TO_TOC])
+        Report.__add_group_type_section(superseded_lines, deprecated_group_lines, deprecated_group_count)
+        lines.extend(['', '---', '', Constants.BACK_TO_TOC])
+        superseded_lines.extend(['', '---', '', Constants.BACK_TO_TOC])
         Utility.save_md(lines, path)
+        Utility.save_md(superseded_lines, path.replace('README.md', 'SupersededREADME.md'))
 
     @staticmethod
     def __add_group_type_section(lines: list[str], group_lines: list[str], group_count: int) -> Tuple[int, list[str]]:
-        if len(group_lines) > 5:
-            group_lines[5] = Report.TOTAL_COUNT.format(group_count)
+        if len(group_lines) > 3:
+            group_lines[3] = Report.TOTAL_COUNT.format(group_count)
+            if not lines[-2].startswith('Legend'):
+                lines.extend(['', '---', '', Constants.BACK_TO_TOC])
             lines.extend(group_lines)
             group_count = 0
             group_lines = []
         return group_count, group_lines
 
     @staticmethod
-    def __make_other_reports_section(dir_path, lines):
-        lines.extend(['', '# Other Reports', '', '### Example File Formats', ''])
+    def __add_report_header(dir_path: str, report_title: str) -> list[str]:
+        lines = [Constants.TOC_ANCHOR, '', '**Table of Contents**', '', '[[_TOC_]]', '']
+        Report.__make_other_reports_section(dir_path, report_title, lines)
+        lines.extend(['',
+                      f'# {report_title}',  # the header
+                      '', 'Legend: each bullet links to the entity type documentation &mdash; '
+                          'followed by the _Entity type description as defined in the schema._', ''])
+        return lines
+
+    @staticmethod
+    def __make_other_reports_section(dir_path: str, report_title: str, lines: list[str]):
+        if report_title == Report.TITLE_OVERVIEW:
+            md_name = Report.TITLE_SUPERSEDED
+            md_description = 'Superseded Entity Version Documentation'
+            md_path = Constants.get_superseded_readme_path()
+        else:
+            md_name = Report.TITLE_OVERVIEW
+            md_path = Constants.get_overview_readme_path()
+            md_description = 'Latest Entity Version Documentation'
+        lines.extend(['', '# Other Reports', ''])
+        ref = pathlib.Path(os.path.relpath(md_path, dir_path)).as_posix()
+        lines.append(Report.HDR_FMT.format(md_name, md_description, ref))
         ref = pathlib.Path(os.path.relpath(SupportedFormatsReport.SUPPORTED_FORMATS_REPORT_PATH, dir_path)).as_posix()
-        lines.extend(
-            ['',
-             Report.FMT.format('Table of `work-product-component` types with example bulk file formats', ref, ),
-             '',
-             '### Indexer Hints Summary'
-             ]
-        )
+        lines.append(Report.HDR_FMT.format('Example File Formats',
+                                           '`work-product-component` types with example bulk file formats', ref))
         ref = pathlib.Path(os.path.relpath(IndexerHintsReport.path(), dir_path)).as_posix()
-        lines.extend(
-            ['',
-             Report.FMT.format('Table of schemas with arrays of objects and hints for the indexer.', ref, ), '',
-             '### Summary of Virtual Properties',
-             ]
-        )
+        lines.append(Report.HDR_FMT.format('Indexer Hints Summary',
+                                           'schemas with arrays of objects and hints for the indexer', ref))
         ref = pathlib.Path(os.path.relpath(VirtualPropertiesReport.path(), dir_path)).as_posix()
-        lines.extend(
-            ['',
-             Report.FMT.format('Table of schemas and their selected default map location priority and default name.',
-                               ref, ), '',
-             '### Changes compared to Community Mirror Site', '',
-             ]
-        )
+        lines.append(Report.HDR_FMT.format('Summary of Virtual Properties',
+                                           'Schemas and their selected default map location priority and default name',
+                                           ref))
         ref = pathlib.Path(os.path.relpath(ChangeReport.get_change_report_path(), dir_path)).as_posix()
-        lines.append(Report.FMT.format('Table of changes/additions of objects', ref))
+        lines.extend([Report.HDR_FMT.format('Table of Changes/Additions of Entities', 'Changes by OSDU milestone',
+                                            ref), '', '---', ' ', Constants.BACK_TO_TOC])
 
     @staticmethod
     def __skip_it(path: str, e_r: str) -> bool:
@@ -959,3 +994,26 @@ class Report(object):
         elif description.startswith(Constants.DEPRECATED):
             description = f'{Report.STRIKE}{description}{Report.STRIKE}'
         return ' &mdash; _{}_'.format(description.replace('\n', ''))
+
+    @staticmethod
+    def __create_usage_guide_documentation_lookup(dir_path: str):
+        base_path = os.path.dirname(UsageGuide.GUIDE_TOC)
+        if usage_guide_toc := Utility.load_md(UsageGuide.GUIDE_TOC):
+            links = list(UsageGuide.INLINE_LINK_RE.findall('\n'.join(usage_guide_toc)))
+            for gt in Constants.GROUP_TYPES:
+                for name, link in links:
+                    if '#' in link:
+                        label = link.split("#")[-1]
+                        if str(label[0]).isdigit():
+                            parts = label.split('-')
+                            gtc = '-'.join(parts[1:])
+                            if gtc == gt:
+                                lbl = f'Usage Guide documentation for group type `{gt}`, Chapter {name}'
+                                ref = pathlib.Path(os.path.relpath(os.path.join(base_path, link),
+                                                                   dir_path)).as_posix()
+                                Report.GROUP_TYPE_GUIDE[gt] = Constants.ARROW_LINK.format(lbl, ref)
+                                break
+
+
+if __name__ == '__main__':
+    Report.create_e_r_readme()

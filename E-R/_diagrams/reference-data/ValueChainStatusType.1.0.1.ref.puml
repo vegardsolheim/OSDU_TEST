@@ -86,6 +86,10 @@ Prospect  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID
 Prospect  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
 ReferenceLevel  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID
 ReferenceLevel  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
+Reservoir  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID
+Reservoir  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
+ReservoirSegment  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID
+ReservoirSegment  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
 Rig  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID
 Rig  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
 RigUtilization  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID

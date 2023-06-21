@@ -269,6 +269,13 @@ class EntityDependencies(object):
         return None
 
     @staticmethod
+    def entity_key_by_kind(kind: str) -> Union[str, None]:
+        parts = kind.split(':')
+        if len(parts) != 4:
+            return None
+        return f'{parts[2]}.{parts[3]}'
+
+    @staticmethod
     def entity_keys_given_file_name(path: str) -> Union[list[str]]:
         base_name = os.path.splitext(os.path.basename(path))[0]
         if base_name in EntityDependencies.ENTITY_DEPENDENCIES:
@@ -348,7 +355,26 @@ class EntityDependencies(object):
                 result.append(dep.get(Constants.SYS_KIND, ''))
         return result
 
-
+    @staticmethod
+    def latest_superseded_minor_version_kind(kind: str) -> str:
+        result = kind
+        major = EntityInfo.from_kind(kind).major_version
+        if not EntityDependencies.ENTITY_DEPENDENCIES:
+            EntityDependencies()
+        if dep := EntityDependencies.dependency_by_kind(kind):
+            s_key = dep.get(Constants.SUPERSEDED_BY)
+            while s_key:
+                if n_dep := EntityDependencies.ENTITY_DEPENDENCIES.get(s_key):
+                    n_kind = n_dep.get(Constants.SYS_KIND)
+                    if n_kind:
+                        n_major = EntityInfo.from_kind(n_kind).major_version
+                        if n_major != major:
+                            return result
+                        result = n_kind
+                        s_key = n_dep.get(Constants.SUPERSEDED_BY)
+                    else:
+                        return result
+        return result
 
 
 class DomainAssociation(object):

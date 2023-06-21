@@ -2861,10 +2861,10 @@
       },
       "data": {
         "Name": "ActivityType",
-        "Description": "Used to describe the type of activity the data results - such as RunActivity, PullActivity,...",
+        "Description": "DEPRECATED: please use TubularAssemblyActivityType instead. Used to describe the type of activity the data results - such as RunActivity, PullActivity,...",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/ActivityType.1.0.0.json",
-        "SchemaKind": "osdu:wks:reference-data--ActivityType:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/ActivityType.1.0.1.json",
+        "SchemaKind": "osdu:wks:reference-data--ActivityType:1.0.1",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
@@ -4318,6 +4318,80 @@
           "data.Name"
         ],
         "GovernanceModel": "FIXED"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:DataQualityRule",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "DataQualityRule",
+        "Description": "A reference value describing a data quality rule.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/DataQualityRule.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--DataQualityRule:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "LOCAL"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:DataQualityRuleSet",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "DataQualityRuleSet",
+        "Description": "A set of data quality rules to assess a specific aspect in the trustworthiness of data. It can",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/DataQualityRuleSet.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--DataQualityRuleSet:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "SomeAuthority"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "LOCAL"
       }
     },
     {
@@ -9083,10 +9157,10 @@
       },
       "data": {
         "Name": "QualityDataRule",
-        "Description": "Generic reference object quality rule",
+        "Description": "DEPRECATED: superseded by DataQualityRule. Generic reference object quality rule",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/QualityDataRule.1.1.0.json",
-        "SchemaKind": "osdu:wks:reference-data--QualityDataRule:1.1.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/QualityDataRule.1.1.1.json",
+        "SchemaKind": "osdu:wks:reference-data--QualityDataRule:1.1.1",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
@@ -9120,10 +9194,10 @@
       },
       "data": {
         "Name": "QualityDataRuleSet",
-        "Description": "A set of data quality rules to assess a specific aspect in the trustworthiness of data.",
+        "Description": "DEPRECATED: superseded by DataQualityRuleSet. A set of data quality rules to assess a specific aspect in the trustworthiness of data.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/QualityDataRuleSet.2.0.0.json",
-        "SchemaKind": "osdu:wks:reference-data--QualityDataRuleSet:2.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/QualityDataRuleSet.2.0.1.json",
+        "SchemaKind": "osdu:wks:reference-data--QualityDataRuleSet:2.0.1",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
@@ -10193,10 +10267,10 @@
       },
       "data": {
         "Name": "SectionType",
-        "Description": "Used to describe the type of sections.",
+        "Description": "DEPRECATED: Please use TubularSectionType instead. Used to describe the type of sections.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/SectionType.1.0.0.json",
-        "SchemaKind": "osdu:wks:reference-data--SectionType:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/SectionType.1.0.1.json",
+        "SchemaKind": "osdu:wks:reference-data--SectionType:1.0.1",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
@@ -11764,6 +11838,43 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:type--Type:TubularAssemblyActivityType",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "TubularAssemblyActivityType",
+        "Description": "Used to describe the type of activity on TubularAssembly, such as RunActivity, PullActivity,\u2026",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/TubularAssemblyActivityType.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--TubularAssemblyActivityType:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "None"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:type--Type:TubularAssemblyStatusType",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {
@@ -11971,8 +12082,8 @@
         "Name": "TubularComponentType",
         "Description": "Specifies the types of components that can be used in a tubular string. These are used to specify the type of component and multiple components are used to define a tubular string (Tubular).",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/TubularComponentType.1.0.0.json",
-        "SchemaKind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/TubularComponentType.1.1.0.json",
+        "SchemaKind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
@@ -12125,6 +12236,43 @@
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
           "PPDM"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:TubularSectionType",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "TubularSectionType",
+        "Description": "Used to describe the type of tubular sections.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/TubularSectionType.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--TubularSectionType:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "None"
         ],
         "NaturalKeys": [
           "data.Code",

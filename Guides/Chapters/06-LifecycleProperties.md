@@ -258,7 +258,10 @@ The following changes were made in M12 to achieve this:
    the different style of ‘mastering’ for master-data. We do not need the full context here as we would want to have
    with work-product-components.
 3. Added `TechnicalAssurances[]` to `AbstractWPCGroupType`, which is included by all work-product-components. This is an
-   array of type [`AbstractTechnicalAssurance`](../../E-R/abstract/AbstractTechnicalAssurance.1.0.0.md).
+   array of type [`AbstractTechnicalAssurance`](../../E-R/abstract/AbstractTechnicalAssurance.1.2.0.md). With this, all
+   work-product-components include indirectly `TechnicalAssurances[]`.
+4. Added `TechnicalAssurances[]` to `AbstractMaster` (M19) and with that `TechnicalAssurances[]` is included in all
+   master-data entity types.
 
 ### 6.3.2 Assigning Technical Assurance on Work Product Components
 
@@ -283,8 +286,8 @@ Additional context that can be captured with Technical Assurance on WPCs:
 * **'EffectiveDate'** - Date for when the Technical Assurance value was determined
 * **'Comment'** - Any additional context for the determination of Technical Assurance
 
-The array usage of the [AbstractTechnicalAssurance](../../E-R/abstract/AbstractTechnicalAssurance.1.0.0.md) in
-[AbstractWPCGroupType](../../E-R/abstract/AbstractWPCGroupType.1.0.0.md) implies the possibility of contradicting
+The array usage of the [AbstractTechnicalAssurance](../../E-R/abstract/AbstractTechnicalAssurance.1.2.0.md) in
+[AbstractWPCGroupType](../../E-R/abstract/AbstractWPCGroupType.1.2.0.md) implies the possibility of contradicting
 `data.TechnicalAssurances[]` members.
 
 **Recommendation:**

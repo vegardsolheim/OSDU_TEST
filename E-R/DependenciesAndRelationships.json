@@ -386,7 +386,42 @@
         "targetGroup": "reference-data",
         "type": "relation"
       }
-    ]
+    ],
+    "superseded_by": "abstract--AbstractColumnBasedTable.1.0.1",
+    "superseded_by_latest": "abstract--AbstractColumnBasedTable.1.0.1"
+  },
+  "abstract--AbstractColumnBasedTable.1.0.1": {
+    "dependencies": [
+      "AbstractReferencePropertyType.1.1.0"
+    ],
+    "entity_name": "AbstractColumnBasedTable",
+    "group": "abstract",
+    "inherited_from": [],
+    "kind": "osdu:wks:AbstractColumnBasedTable:1.0.1",
+    "relations": [
+      {
+        "cardinality": "*",
+        "name": "KeyColumns[]",
+        "targetEntity": "AbstractReferencePropertyType.1.1.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "Columns[]",
+        "targetEntity": "AbstractReferencePropertyType.1.1.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "ColumnBasedTableType",
+        "targetEntity": "ColumnBasedTableType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      }
+    ],
+    "superseded_by_latest": "abstract--AbstractColumnBasedTable.1.0.1"
   },
   "abstract--AbstractColumnLayerGridPatch.1.0.0": {
     "dependencies": [],
@@ -2496,6 +2531,41 @@
       },
       {
         "cardinality": "*",
+        "name": "AcceptableUsage[].WorkflowUsageTypeID",
+        "targetEntity": "WorkflowUsageType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "AcceptableUsage[].WorkflowPersonaTypeID",
+        "targetEntity": "WorkflowPersonaType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "AcceptableUsage[].DataQualityRuleSetID",
+        "targetEntity": "DataQualityRuleSet",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "AcceptableUsage[].DataQualityID",
+        "targetEntity": "DataQuality",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "AcceptableUsage[].ValueChainStatusTypeID",
+        "targetEntity": "ValueChainStatusType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
         "name": "AcceptableUsage[].WorkflowUsage",
         "targetEntity": "WorkflowUsageType",
         "targetGroup": "reference-data",
@@ -2517,7 +2587,35 @@
       },
       {
         "cardinality": "*",
-        "name": "AcceptableUsage[].ValueChainStatusTypeID",
+        "name": "UnacceptableUsage[].WorkflowUsageTypeID",
+        "targetEntity": "WorkflowUsageType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "UnacceptableUsage[].WorkflowPersonaTypeID",
+        "targetEntity": "WorkflowPersonaType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "UnacceptableUsage[].DataQualityRuleSetID",
+        "targetEntity": "DataQualityRuleSet",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "UnacceptableUsage[].DataQualityID",
+        "targetEntity": "DataQuality",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "UnacceptableUsage[].ValueChainStatusTypeID",
         "targetEntity": "ValueChainStatusType",
         "targetGroup": "reference-data",
         "type": "relation"
@@ -2540,13 +2638,6 @@
         "cardinality": "*",
         "name": "UnacceptableUsage[].QualityDataRuleSetID",
         "targetEntity": "QualityDataRuleSet",
-        "targetGroup": "reference-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "*",
-        "name": "UnacceptableUsage[].ValueChainStatusTypeID",
-        "targetEntity": "ValueChainStatusType",
         "targetGroup": "reference-data",
         "type": "relation"
       }
@@ -10219,7 +10310,7 @@
   },
   "master-data--Reservoir.0.0.0": {
     "dependencies": [
-      "AbstractMaster.1.1.0"
+      "AbstractMaster.1.2.0"
     ],
     "entity_name": "Reservoir",
     "group": "master-data",
@@ -10229,7 +10320,7 @@
       {
         "cardinality": "1",
         "name": "allOf",
-        "targetEntity": "AbstractMaster.1.1.0",
+        "targetEntity": "AbstractMaster.1.2.0",
         "targetGroup": "abstract",
         "type": "composition"
       }
@@ -10237,7 +10328,7 @@
   },
   "master-data--ReservoirSegment.0.0.0": {
     "dependencies": [
-      "AbstractMaster.1.1.0"
+      "AbstractMaster.1.2.0"
     ],
     "entity_name": "ReservoirSegment",
     "group": "master-data",
@@ -10247,7 +10338,7 @@
       {
         "cardinality": "1",
         "name": "allOf",
-        "targetEntity": "AbstractMaster.1.1.0",
+        "targetEntity": "AbstractMaster.1.2.0",
         "targetGroup": "abstract",
         "type": "composition"
       },
@@ -15047,7 +15138,35 @@
         "targetGroup": "abstract",
         "type": "composition"
       }
-    ]
+    ],
+    "superseded_by": "reference-data--ActivityType.1.0.1",
+    "superseded_by_latest": "reference-data--ActivityType.1.0.1"
+  },
+  "reference-data--ActivityType.1.0.1": {
+    "DEPRECATED": true,
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "ActivityType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--ActivityType:1.0.1",
+    "relations": [
+      {
+        "cardinality": "1",
+        "isDeprecated": true,
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ],
+    "superseded_by_latest": "reference-data--ActivityType.1.0.1"
   },
   "reference-data--ActualIndicatorType.1.0.0": {
     "DEPRECATED": true,
@@ -16309,6 +16428,80 @@
         "targetEntity": "AbstractReferenceType.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
+      }
+    ]
+  },
+  "reference-data--DataQualityRule.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "DataQualityRule",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--DataQualityRule:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "DataRuleDimensionTypeID",
+        "targetEntity": "DataRuleDimensionType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      }
+    ]
+  },
+  "reference-data--DataQualityRuleSet.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "DataQualityRuleSet",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--DataQualityRuleSet:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "DataRuleSetIDs[]",
+        "targetEntity": "DataQualityRuleSet",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "DataRules[].DataRuleID",
+        "targetEntity": "DataQualityRule",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "DataRules[].DataRulePurposeTypeID",
+        "targetEntity": "DataRulePurposeType",
+        "targetGroup": "reference-data",
+        "type": "relation"
       }
     ]
   },
@@ -19693,7 +19886,7 @@
       }
     ],
     "superseded_by": "reference-data--QualityDataRule.1.1.0",
-    "superseded_by_latest": "reference-data--QualityDataRule.1.1.0"
+    "superseded_by_latest": "reference-data--QualityDataRule.1.1.1"
   },
   "reference-data--QualityDataRule.1.1.0": {
     "dependencies": [
@@ -19724,7 +19917,41 @@
         "type": "relation"
       }
     ],
-    "superseded_by_latest": "reference-data--QualityDataRule.1.1.0"
+    "superseded_by": "reference-data--QualityDataRule.1.1.1",
+    "superseded_by_latest": "reference-data--QualityDataRule.1.1.1"
+  },
+  "reference-data--QualityDataRule.1.1.1": {
+    "DEPRECATED": true,
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "QualityDataRule",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--QualityDataRule:1.1.1",
+    "relations": [
+      {
+        "cardinality": "1",
+        "isDeprecated": true,
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "DataRuleDimensionTypeID",
+        "targetEntity": "DataRuleDimensionType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      }
+    ],
+    "superseded_by_latest": "reference-data--QualityDataRule.1.1.1"
   },
   "reference-data--QualityDataRuleSet.1.0.0": {
     "dependencies": [],
@@ -19749,7 +19976,7 @@
       }
     ],
     "superseded_by": "reference-data--QualityDataRuleSet.2.0.0",
-    "superseded_by_latest": "reference-data--QualityDataRuleSet.2.0.0"
+    "superseded_by_latest": "reference-data--QualityDataRuleSet.2.0.1"
   },
   "reference-data--QualityDataRuleSet.2.0.0": {
     "dependencies": [
@@ -19787,7 +20014,48 @@
         "type": "relation"
       }
     ],
-    "superseded_by_latest": "reference-data--QualityDataRuleSet.2.0.0"
+    "superseded_by": "reference-data--QualityDataRuleSet.2.0.1",
+    "superseded_by_latest": "reference-data--QualityDataRuleSet.2.0.1"
+  },
+  "reference-data--QualityDataRuleSet.2.0.1": {
+    "DEPRECATED": true,
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "QualityDataRuleSet",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--QualityDataRuleSet:2.0.1",
+    "relations": [
+      {
+        "cardinality": "1",
+        "isDeprecated": true,
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "DataRules[].DataRuleID",
+        "targetEntity": "QualityDataRule",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "DataRules[].DataRulePurposeClass",
+        "targetEntity": "DataRulePurposeType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      }
+    ],
+    "superseded_by_latest": "reference-data--QualityDataRuleSet.2.0.1"
   },
   "reference-data--QuantitativeAccuracyBand.1.0.0": {
     "dependencies": [
@@ -20628,7 +20896,35 @@
         "targetGroup": "abstract",
         "type": "composition"
       }
-    ]
+    ],
+    "superseded_by": "reference-data--SectionType.1.0.1",
+    "superseded_by_latest": "reference-data--SectionType.1.0.1"
+  },
+  "reference-data--SectionType.1.0.1": {
+    "DEPRECATED": true,
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "SectionType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--SectionType:1.0.1",
+    "relations": [
+      {
+        "cardinality": "1",
+        "isDeprecated": true,
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ],
+    "superseded_by_latest": "reference-data--SectionType.1.0.1"
   },
   "reference-data--SecuritySchemeType.1.0.0": {
     "dependencies": [
@@ -21891,6 +22187,29 @@
       }
     ]
   },
+  "reference-data--TubularAssemblyActivityType.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "TubularAssemblyActivityType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--TubularAssemblyActivityType:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
   "reference-data--TubularAssemblyStatusType.1.0.0": {
     "dependencies": [
       "AbstractReferenceType.1.0.0"
@@ -22027,7 +22346,40 @@
         "targetGroup": "abstract",
         "type": "composition"
       }
-    ]
+    ],
+    "superseded_by": "reference-data--TubularComponentType.1.1.0",
+    "superseded_by_latest": "reference-data--TubularComponentType.1.1.0"
+  },
+  "reference-data--TubularComponentType.1.1.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "TubularComponentType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--TubularComponentType:1.1.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "SectionTypeID",
+        "targetEntity": "TubularSectionType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      }
+    ],
+    "superseded_by_latest": "reference-data--TubularComponentType.1.1.0"
   },
   "reference-data--TubularExtCompAttachMechanism.1.0.0": {
     "dependencies": [
@@ -22111,6 +22463,29 @@
       }
     ],
     "kind": "osdu:wks:reference-data--TubularMaterialType:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "reference-data--TubularSectionType.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "TubularSectionType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--TubularSectionType:1.0.0",
     "relations": [
       {
         "cardinality": "1",
@@ -37280,6 +37655,13 @@
       },
       {
         "cardinality": "1",
+        "name": "ActivityTypeID",
+        "targetEntity": "TubularAssemblyActivityType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
         "name": "ArtificialLiftTypeID",
         "targetEntity": "ArtificialLiftType",
         "targetGroup": "reference-data",
@@ -37686,6 +38068,13 @@
         "cardinality": "1",
         "name": "SectionTypeID",
         "targetEntity": "SectionType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "SectionTypeID",
+        "targetEntity": "TubularSectionType",
         "targetGroup": "reference-data",
         "type": "relation"
       },
@@ -40459,7 +40848,7 @@
       "AbstractWPCGroupType.1.2.0",
       "AbstractWorkProductComponent.1.1.0",
       "AbstractFacilityVerticalMeasurement.1.0.0",
-      "AbstractColumnBasedTable.1.0.0"
+      "AbstractColumnBasedTable.1.0.1"
     ],
     "entity_name": "WellboreIntervalSet",
     "group": "work-product-component",
@@ -40593,7 +40982,7 @@
       {
         "cardinality": "1",
         "name": "IntervalProperties",
-        "targetEntity": "AbstractColumnBasedTable.1.0.0",
+        "targetEntity": "AbstractColumnBasedTable.1.0.1",
         "targetGroup": "abstract",
         "type": "composition"
       }

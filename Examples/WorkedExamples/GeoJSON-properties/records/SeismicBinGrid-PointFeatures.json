@@ -64,14 +64,14 @@
         ],
         "AcceptableUsage": [
           {
-            "WorkflowUsage": "partition-id:reference-data--WorkflowUsageType:SeismicProcessing:",
-            "WorkflowPersona": "partition-id:reference-data--WorkflowPersonaType:SeismicProcessor:"
+            "WorkflowUsageTypeID": "partition-id:reference-data--WorkflowUsageType:SeismicProcessing:",
+            "WorkflowPersonaTypeID": "partition-id:reference-data--WorkflowPersonaType:SeismicProcessor:"
           }
         ],
         "UnacceptableUsage": [
           {
-            "WorkflowUsage": "partition-id:reference-data--WorkflowUsageType:SeismicInterpretation:",
-            "WorkflowPersona": "partition-id:reference-data--WorkflowPersonaType:SeismicInterpreter:"
+            "WorkflowUsageTypeID": "partition-id:reference-data--WorkflowUsageType:SeismicInterpretation:",
+            "WorkflowPersonaTypeID": "partition-id:reference-data--WorkflowPersonaType:SeismicInterpreter:"
           }
         ],
         "EffectiveDate": "2020-02-13",

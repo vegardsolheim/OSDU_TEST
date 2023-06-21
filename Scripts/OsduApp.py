@@ -882,16 +882,18 @@ class OsduApp(wx.Frame):
             text = json.dumps(Utility.load_json(path))
             for kind in kinds:
                 dep = EntityDependencies.dependency_by_kind(kind)
-                superseded_key = dep.get(Constants.SUPERSEDED_BY_LATEST, '')
-                new_md = f'/{superseded_key.split(Constants.SEPARATOR_UNESCAPED)[-1]}.md'
-                old_md = f'/{kind.split(Constants.SEPARATOR_UNESCAPED)[-1].replace(":", ".")}.md'
+                superseded = EntityDependencies.latest_superseded_minor_version_kind(kind)
+                if superseded == kind:  #no action required
+                    continue
+                superseded_key = EntityDependencies.entity_key_by_kind(superseded)
+                kind_key = EntityDependencies.entity_key_by_kind(kind)
+                new_md = f'{superseded_key.replace(Constants.SEPARATOR_UNESCAPED, "/")}.md'
+                old_md = f'{kind_key.replace(Constants.SEPARATOR_UNESCAPED, "/")}.md'
                 md_refs[old_md] = new_md
                 if kind in text:
-                    if superseded := EntityDependencies.ENTITY_DEPENDENCIES.get(superseded_key, {}).get(
-                            Constants.SYS_KIND):
-                        lns.append(f'{path}: refers to {kind}, replaced by {superseded}')
-                        text = text.replace(kind, superseded)
-                        Utility.save_json(json.loads(text), path)
+                    lns.append(f'{path}: refers to {kind}, replaced by {superseded}')
+                    text = text.replace(kind, superseded)
+                    Utility.save_json(json.loads(text), path)
         for folders in [Constants.WORKED_EXAMPLES_FOLDER, UsageGuide.GUIDE_CHAPTERS]:
             OsduApp.__rework_md_version_references(folders, md_refs, lns)
         Logger.WIDGET.AppendText('\n'.join(lns))
