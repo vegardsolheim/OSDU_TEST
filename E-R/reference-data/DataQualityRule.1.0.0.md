@@ -114,9 +114,9 @@ A reference value describing a data quality rule.
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
-|data.ExternalRuleID| |string|optional|External Rule ID|Unique identifier to an external data rule, e.g. PPDM rule ID number.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.DataRuleStatement| |string|optional|Data Rule Statement|Expression of data rule.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.DataRuleRevision| |string|optional|Data Rule Revision|Revision version number.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.ExternalRuleID| |string|optional|External Rule ID|Unique identifier to an external data rule, e.g. PPDM rule ID number as string.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.DataRuleStatement| |string|optional|Data Rule Statement|The data rule's statement in natural language.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.DataRuleRevision| |string|optional|Data Rule Revision|The data rule revision version (e.g. number) as string.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.DataRuleStatus| |string|optional|Data Rule Status|Status of the business rule such as Published.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.DataRuleCreatedOn| |string|optional|Data Rule Created On|Date of creation of data rule independent of OSDU.|(No pattern)|date-time|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.DataRuleCreatedBy| |string|optional|Data Rule Created By|User that created the rule independent of OSDU.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
