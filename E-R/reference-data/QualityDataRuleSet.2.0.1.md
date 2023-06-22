@@ -11,7 +11,7 @@ DEPRECATED: superseded by DataQualityRuleSet. A set of data quality rules to ass
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: LOCAL
-* **Migration Guide (M19)** [`osdu:wks:reference-data--QualityDataRuleSet:2.0.1` &rarr; `osdu:wks:reference-data--QualityDataRuleSet:2.1.0`](../../Guides/MigrationGuides/M19/reference-data--QualityDataRuleSet.2.0.1.md)
+* **Migration Guide (M19)** [`osdu:wks:reference-data--QualityDataRuleSet:2.0.0` &rarr; `osdu:wks:reference-data--QualityDataRuleSet:2.0.1`](../../Guides/MigrationGuides/M19/reference-data--QualityDataRuleSet.2.0.0.md)
 * Link to &rarr; Proposal workbook [schema-QualityDataRuleSet.2.0.1.xlsx](../../Proposals/reference-data/schema-QualityDataRuleSet.2.0.1.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema QualityDataRuleSet.2.0.1.json](../../Authoring/reference-data/QualityDataRuleSet.2.0.1.json)
 * Link to &rarr; [Generated Schema QualityDataRuleSet.2.0.1.json](../../Generated/reference-data/QualityDataRuleSet.2.0.1.json)
