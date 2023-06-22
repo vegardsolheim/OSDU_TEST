@@ -2681,12 +2681,6 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
       }
     ],
-    "osdu:wks:reference-data--QualityDataRuleSet:2.1.0": [
-      {
-        "Path": "data.NameAlias[].AliasNameTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
-      }
-    ],
     "osdu:wks:reference-data--QuantitativeAccuracyBand:1.0.0": [
       {
         "Path": "data.NameAlias[].AliasNameTypeID",
@@ -18910,12 +18904,6 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
       }
     ],
-    "osdu:wks:reference-data--QualityDataRuleSet:2.1.0": [
-      {
-        "Path": "data.DataRules[].DataRulePurposeClass",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
-      }
-    ],
     "osdu:wks:work-product-component--DataQuality:2.0.0": [
       {
         "Path": "data.DataRules[].DataRulePurposeTypeID",
@@ -34948,12 +34936,6 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
       }
     ],
-    "osdu:wks:reference-data--QualityDataRuleSet:2.1.0": [
-      {
-        "Path": "data.DataRules[].DataRuleID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
-      }
-    ],
     "osdu:wks:work-product-component--DataQuality:1.0.0": [
       {
         "Path": "data.BusinessRules.DataRules[].DataRuleID",
@@ -35478,12 +35460,6 @@
       {
         "Path": "data.TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
-      }
-    ],
-    "osdu:wks:reference-data--QualityDataRuleSet:2.1.0": [
-      {
-        "Path": "data.DataRuleSetIDs[]",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
       }
     ],
     "osdu:wks:work-product-component--Activity:1.2.0": [
@@ -50256,12 +50232,6 @@
       }
     ],
     "osdu:wks:reference-data--QualityDataRuleSet:2.0.1": [
-      {
-        "Path": "data.NameAlias[].DefinitionOrganisationID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
-      }
-    ],
-    "osdu:wks:reference-data--QualityDataRuleSet:2.1.0": [
       {
         "Path": "data.NameAlias[].DefinitionOrganisationID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"

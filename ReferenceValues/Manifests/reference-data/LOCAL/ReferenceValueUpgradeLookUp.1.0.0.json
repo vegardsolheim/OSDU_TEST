@@ -3168,12 +3168,6 @@
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
             }
           ],
-          "osdu:wks:reference-data--QualityDataRuleSet:2.1.0": [
-            {
-              "Path": "data.DataRules[].DataRuleID",
-              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
-            }
-          ],
           "osdu:wks:work-product-component--DataQuality:1.0.0": [
             {
               "Path": "data.BusinessRules.DataRules[].DataRuleID",

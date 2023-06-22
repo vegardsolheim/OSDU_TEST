@@ -367,11 +367,6 @@
     "osdu:wks:reference-data--QualityDataRuleSet:1.0.0",
     "osdu:wks:reference-data--QualityDataRuleSet:2.0.0"
   ],
-  "osdu:wks:reference-data--QualityDataRuleSet:2.1.0": [
-    "osdu:wks:reference-data--QualityDataRuleSet:1.0.0",
-    "osdu:wks:reference-data--QualityDataRuleSet:2.0.0",
-    "osdu:wks:reference-data--QualityDataRuleSet:2.0.1"
-  ],
   "osdu:wks:reference-data--RiskCategory:1.0.1": [
     "osdu:wks:reference-data--RiskCategory:1.0.0"
   ],
