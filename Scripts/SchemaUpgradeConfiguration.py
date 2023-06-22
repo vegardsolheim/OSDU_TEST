@@ -11,6 +11,7 @@ from Scripts.Utility import Utility
 from Scripts.Logger import Logger
 from Scripts.Constants import Constants
 from Scripts.Progress import Progress
+from Scripts.EntityInfo import EntityInfo
 from Scripts.EntityDependencies import EntityDependencies
 from Scripts.Logger import FatalOsduComposerException
 from Scripts.SemanticVersionComparison import SemanticVersionComparison
@@ -47,6 +48,8 @@ class JoltConfiguration(object):
     def __init__(self, source_kind: str, target_kind: str, jolt_operations=None, expected_results=None):
         self.__source_kind = source_kind
         self.__target_kind = target_kind
+        self.__major_upgrade = EntityInfo.from_kind(source_kind).major_version != \
+                               EntityInfo.from_kind(target_kind).major_version
         if jolt_operations:
             self.__jolt_operations = jolt_operations
         else:
@@ -82,8 +85,14 @@ class JoltConfiguration(object):
     def __set_default_jolt_operations(self):
         target = self.__target_kind.replace('.', '\\.')
         target = f"#{target}"
-        self.__jolt_operations = [{"operation": "remove", "spec": {"kind": ""}},
-                                  {"operation": "shift", "spec": {"*": "&", target: "kind"}}]
+        if self.__major_upgrade:
+            self.__jolt_operations = [{"operation": "remove", "spec": {"kind": ""}},
+                                      {"operation": "shift",
+                                       "spec": {"data": {"*": "&1.ExtensionProperties.&"},
+                                                "*": "&", target: "kind"}}]
+        else:
+            self.__jolt_operations = [{"operation": "remove", "spec": {"kind": ""}},
+                                      {"operation": "shift", "spec": {"*": "&", target: "kind"}}]
 
     def to_json(self) -> dict:
         return self.__to_json()
@@ -631,6 +640,6 @@ class CreateReferenceValueUpgradeResources(object):
 
 if __name__ == '__main__':
     # ugr = CreateReferenceValueUpgradeResources()
-    # SchemaUpgradeConfiguration().save()
+    SchemaUpgradeConfiguration().save()
     # ReferenceValueUsage(SchemaUpgradeConfiguration.REF_USAGE_FILE)
     SchemaUpgradeReferenceCatalog()
