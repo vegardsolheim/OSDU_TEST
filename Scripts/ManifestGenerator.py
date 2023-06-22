@@ -2,6 +2,7 @@ import contextlib
 import copy
 import datetime
 from datetime import timezone
+
 import pytz
 import json
 import os
@@ -13,6 +14,8 @@ import fnmatch
 import argparse
 import warnings
 from typing import Union, Tuple
+import git.exc
+import gitdb.exc
 from git import Repo
 # noinspection PyPackageRequirements
 from spellchecker import SpellChecker  # this is weird but the package is called pyspellchecker in requirements.txt
@@ -589,6 +592,8 @@ class WorkbookReader(object):
         self.read_by_file_path(file_path)
 
     def read_by_file_path(self, file_path: str):
+        if not os.path.isfile(file_path):
+            return
         self.wb = openpyxl.load_workbook(filename=file_path, data_only=True)
         self.entity = RvConstants.base_type(file_path)
         self.state = os.path.basename(os.path.dirname(file_path))
@@ -2187,8 +2192,9 @@ class ManifestGenerator(object):
                 sha = src[:-1].split(' ')[-1]
             cdt = self.scanner.commit_lut.get(sha)
             if not cdt:
-                if commit := self.scanner.repo.commit(sha):
-                    cdt = commit.committed_datetime.astimezone(pytz.UTC)
+                with contextlib.suppress(gitdb.exc.BadName):
+                    if commit := self.scanner.repo.commit(sha):
+                        cdt = commit.committed_datetime.astimezone(pytz.UTC)
         if cdt is not None:
             record[RvConstants.SYS_DATA][RvConstants.COMMIT_DATE] = cdt.isoformat()
 
@@ -2374,7 +2380,9 @@ class GitScanner(object):
                     data[folder] = {}
                     status = self.UNCOMMITTED_CHANGES if _path in self.uncommitted else 'Committed'
                     data[folder][RvConstants.COMMIT] = status
-                    log = self.repo.git.log(_path)
+                    log = []
+                    with contextlib.suppress(git.exc.GitCommandError):
+                        log = self.repo.git.log(_path)
                     if len(log) > 0:
                         commit_id = log.splitlines()[0].split(' ')[-1]
                         commit = self.repo.commit(commit_id)
