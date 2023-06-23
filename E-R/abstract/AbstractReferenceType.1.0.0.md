@@ -129,6 +129,7 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [DataGovernanceRoleType.1.0.0](../reference-data/DataGovernanceRoleType.1.0.0.md) | allOf | one |  |
 | Included by | [DataQualityRule.1.0.0](../reference-data/DataQualityRule.1.0.0.md) | allOf | one |  |
 | Included by | [DataQualityRuleSet.1.0.0](../reference-data/DataQualityRuleSet.1.0.0.md) | allOf | one |  |
+| Included by | [DataQualityRuleStatus.1.0.0](../reference-data/DataQualityRuleStatus.1.0.0.md) | allOf | one |  |
 | Included by | [DataRuleDimensionType.1.0.0](../reference-data/DataRuleDimensionType.1.0.0.md) | allOf | one |  |
 | Included by | [DataRulePurposeType.1.0.0](../reference-data/DataRulePurposeType.1.0.0.md) | allOf | one |  |
 | Included by | [DepositionGeometryType.1.0.0](../reference-data/DepositionGeometryType.1.0.0.md) | allOf | one |  |
@@ -265,6 +266,8 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [ProspectType.1.0.0](../reference-data/ProspectType.1.0.0.md) | allOf | one |  |
 | Included by | [PumpOpType.1.0.0](../reference-data/PumpOpType.1.0.0.md) | allOf | one |  |
 | Included by | [QualitativeSpatialAccuracyType.1.0.0](../reference-data/QualitativeSpatialAccuracyType.1.0.0.md) | allOf | one |  |
+| Included by | [QualityAssessmentMethod.1.0.0](../reference-data/QualityAssessmentMethod.1.0.0.md) | allOf | one |  |
+| Included by | [QualityAssessmentState.1.0.0](../reference-data/QualityAssessmentState.1.0.0.md) | allOf | one |  |
 | Included by | [QualityDataRule.1.0.0](../reference-data/QualityDataRule.1.0.0.md) | allOf | one |  |
 | Included by | [QualityDataRule.1.1.0](../reference-data/QualityDataRule.1.1.0.md) | allOf | one |  |
 | Included by | [QualityDataRule.1.1.1](../reference-data/QualityDataRule.1.1.1.md) | allOf | one | Deprecated |

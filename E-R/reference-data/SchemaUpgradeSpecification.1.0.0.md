@@ -139,7 +139,7 @@ A reference list containing schema upgrade specifications feeding the OSDU schem
 
 * Status: Authoring
 * Governance: LOCAL
-* The table below **is truncated** and shows only 100 of total 280 values in the reference-values repository's manifest.
+* The table below **is truncated** and shows only 100 of total 281 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [SchemaUpgradeSpecification](../../ReferenceValues/Manifests/reference-data/LOCAL/SchemaUpgradeSpecification.1.0.0.json).
 * Link to the reference value workbook for &rarr; [SchemaUpgradeSpecification.1.0.0.xlsx](../../ReferenceValues/Authoring/SchemaUpgradeSpecification.1.0.0.xlsx).
 
@@ -260,6 +260,7 @@ A reference list containing schema upgrade specifications feeding the OSDU schem
 | Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
 | Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.3.0](../work-product-component/DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
+| Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
 | Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
