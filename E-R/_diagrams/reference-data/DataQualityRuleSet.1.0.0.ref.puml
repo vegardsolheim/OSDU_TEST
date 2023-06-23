@@ -274,8 +274,15 @@ class "DataQualityRuleSet" <<reference-data>> {
 DataRuleSetIDs[]
 }
 }
+package "work-product-component Entities" as WorkProductComponent <<frame>>
+{
+class "DataQuality" <<work-product-component>> {
+DataQualityRuleSetID
+}
+}
 "Abstract" -->  "DataQualityRuleSet"
 "ReferenceData" -->  "DataQualityRuleSet"
+"WorkProductComponent" -->  "DataQualityRuleSet"
 abstract "AbstractReferenceType" <<Abstraction>>
 "DataQualityRuleSet" -right-|>  "AbstractReferenceType"
 }

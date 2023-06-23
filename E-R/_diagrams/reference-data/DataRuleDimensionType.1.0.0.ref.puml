@@ -36,7 +36,15 @@ class "QualityDataRule" <<reference-data>> {
 DataRuleDimensionTypeID
 }
 }
+package "work-product-component Entities" as WorkProductComponent <<frame>>
+{
+class "DataQuality" <<work-product-component>> {
+DataRules[].DataRuleDimensionTypeID
+DimensionMetrics[].DataRuleDimensionTypeID
+}
+}
 "ReferenceData" -->  "DataRuleDimensionType"
+"WorkProductComponent" -->  "DataRuleDimensionType"
 abstract "AbstractReferenceType" <<Abstraction>>
 "DataRuleDimensionType" -right-|>  "AbstractReferenceType"
 }

@@ -228,6 +228,7 @@ class Constants(object):
     TOC_ANCHOR = '<a name="TOC"></a>'
     BACK_TO_TOC = '[Back to TOC](#TOC)'
     ARROW_LINK = '&rarr; [{}]({})'
+    STRIKE = '~~'
     # OSDU Community mirror URL
     MEMBER_PROPOSALS_URL = 'https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/' \
                            'schema/-/tree/master/Proposals/'
@@ -386,6 +387,10 @@ class Constants(object):
     @staticmethod
     def get_overview_readme_path():
         return os.path.join(Constants.SCHEMA_ROOT, *Constants.ER_FOLDER, 'README.md')
+
+    @staticmethod
+    def get_superseded_readme_path():
+        return os.path.join(Constants.SCHEMA_ROOT, *Constants.ER_FOLDER, 'SupersededREADME.md')
 
     @staticmethod
     def formatted_comma_separated_list(schema: dict) -> str:

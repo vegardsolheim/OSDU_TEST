@@ -2,6 +2,7 @@ import contextlib
 import copy
 import datetime
 from datetime import timezone
+
 import pytz
 import json
 import os
@@ -13,6 +14,8 @@ import fnmatch
 import argparse
 import warnings
 from typing import Union, Tuple
+import git.exc
+import gitdb.exc
 from git import Repo
 # noinspection PyPackageRequirements
 from spellchecker import SpellChecker  # this is weird but the package is called pyspellchecker in requirements.txt
@@ -589,6 +592,8 @@ class WorkbookReader(object):
         self.read_by_file_path(file_path)
 
     def read_by_file_path(self, file_path: str):
+        if not os.path.isfile(file_path):
+            return
         self.wb = openpyxl.load_workbook(filename=file_path, data_only=True)
         self.entity = RvConstants.base_type(file_path)
         self.state = os.path.basename(os.path.dirname(file_path))
@@ -1111,10 +1116,12 @@ class MigrationResources(object):
                     self.__scan_for_superseded(rid, code, target_type)
 
     def __scan_for_superseded(self, rid: str, code: str, target_type: str):
-        parts = rid.split(':')
-        parts[-1] = code
+        parts = rid.split(':', maxsplit=2)
+        if len(parts) < 3:
+            return
+        parts[2] = code
         if target_type:
-            parts[-2] = target_type
+            parts[1] = target_type
         deprecated = rid
         superseded = ':'.join(parts)
         source_kind = f'{RvConstants.SCHEMA_AUTHORITY_SOURCE}:{deprecated.split(":")[1]}'
@@ -1971,7 +1978,6 @@ class ManifestGenerator(object):
         lines.extend((tbl.format('|'.join(header)), tbl.format('|'.join('-----' for _ in range(len(header))))))
 
         sorted_keys = sorted(self.data.keys())
-        strike = '~~'
         for key in sorted_keys:
             if key in RvConstants.EXCLUDED_WORKBOOKS:
                 continue
@@ -2001,9 +2007,9 @@ class ManifestGenerator(object):
                 else:
                     lup = d.get(RvConstants.DATE, '-')
                 last_committed = lup.replace('+00:00', '').replace('-', '&#8209;')
-                versioned_type = f'{strike}{versioned_type}{strike}' if deprecated else versioned_type
-                gov_model = f'{strike}{gov_model} (DEPRECATED){strike}' if deprecated else gov_model
-                folder = f'{strike}{folder}{strike}' if deprecated else folder
+                versioned_type = f'{Constants.STRIKE}{versioned_type}{Constants.STRIKE}' if deprecated else versioned_type
+                gov_model = f'{Constants.STRIKE}{gov_model} (DEPRECATED){Constants.STRIKE}' if deprecated else gov_model
+                folder = f'{Constants.STRIKE}{folder}{Constants.STRIKE}' if deprecated else folder
                 parts = [versioned_type, gov_model, folder, n_records, f"`{d.get(RvConstants.SHA, 'SHA not found')}`",
                          d.get(RvConstants.COMMIT, 'commit status not found'),
                          wb_link, mf_link, f'<tt>{last_committed}</tt>']
@@ -2185,8 +2191,9 @@ class ManifestGenerator(object):
                 sha = src[:-1].split(' ')[-1]
             cdt = self.scanner.commit_lut.get(sha)
             if not cdt:
-                if commit := self.scanner.repo.commit(sha):
-                    cdt = commit.committed_datetime.astimezone(pytz.UTC)
+                with contextlib.suppress(gitdb.exc.BadName):
+                    if commit := self.scanner.repo.commit(sha):
+                        cdt = commit.committed_datetime.astimezone(pytz.UTC)
         if cdt is not None:
             record[RvConstants.SYS_DATA][RvConstants.COMMIT_DATE] = cdt.isoformat()
 
@@ -2372,7 +2379,9 @@ class GitScanner(object):
                     data[folder] = {}
                     status = self.UNCOMMITTED_CHANGES if _path in self.uncommitted else 'Committed'
                     data[folder][RvConstants.COMMIT] = status
-                    log = self.repo.git.log(_path)
+                    log = []
+                    with contextlib.suppress(git.exc.GitCommandError):
+                        log = self.repo.git.log(_path)
                     if len(log) > 0:
                         commit_id = log.splitlines()[0].split(' ')[-1]
                         commit = self.repo.commit(commit_id)

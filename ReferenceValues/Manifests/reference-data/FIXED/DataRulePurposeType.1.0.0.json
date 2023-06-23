@@ -27,11 +27,10 @@
             "AliasName": "ERROR"
           }
         ],
-        "ID": "Error",
-        "Description": "Failing to pass the QualityDataRule causes an error.",
+        "Description": "Failing to pass the DataQualityRule causes an error.",
         "Code": "Error",
-        "Source": "Workbook Published/DataRulePurposeType.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/DataRulePurposeType.1.0.0.xlsx; commit SHA f38f7004.",
+        "CommitDate": "2023-06-20T16:41:18+00:00"
       }
     },
     {
@@ -60,11 +59,10 @@
             "AliasName": "WARN"
           }
         ],
-        "ID": "Warning",
-        "Description": "Failing to pass the QualityDataRule causes a warning.",
+        "Description": "Failing to pass the DataQualityRule causes a warning.",
         "Code": "Warning",
-        "Source": "Workbook Published/DataRulePurposeType.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/DataRulePurposeType.1.0.0.xlsx; commit SHA f38f7004.",
+        "CommitDate": "2023-06-20T16:41:18+00:00"
       }
     },
     {
@@ -93,11 +91,37 @@
             "AliasName": "INFORMATION"
           }
         ],
-        "ID": "Information",
-        "Description": "Failing to pass the QualityDataRule is informational only.",
+        "Description": "Failing to pass the DataQualityRule is informational only.",
         "Code": "Information",
-        "Source": "Workbook Published/DataRulePurposeType.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/DataRulePurposeType.1.0.0.xlsx; commit SHA f38f7004.",
+        "CommitDate": "2023-06-20T16:41:18+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--DataRulePurposeType:Critical",
+      "kind": "osdu:wks:reference-data--DataRulePurposeType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Critical",
+        "Description": "Failing to pass the DataQualityRule causes a critical concern on the record in question.",
+        "Code": "Critical",
+        "Source": "Workbook ReferenceValues/Published/DataRulePurposeType.1.0.0.xlsx; commit SHA f38f7004.",
+        "CommitDate": "2023-06-20T16:41:18+00:00"
       }
     }
   ]

@@ -10,7 +10,7 @@ This is used to store result from a run of Data Quality Metric Evaluation engine
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Supported formats: `csv`
-* **Superseded by** &rarr; [`osdu:wks:work-product-component--DataQuality:1.1.0`](DataQuality.1.1.0.md); **latest version**  &rarr; [`osdu:wks:work-product-component--DataQuality:1.3.0`](DataQuality.1.3.0.md)
+* **Superseded by** &rarr; [`osdu:wks:work-product-component--DataQuality:1.1.0`](DataQuality.1.1.0.md); **latest version**  &rarr; [`osdu:wks:work-product-component--DataQuality:2.0.0`](DataQuality.2.0.0.md)
 * **Migration Guide (M12)** [`osdu:wks:work-product-component--DataQuality:1.0.0` &rarr; `osdu:wks:work-product-component--DataQuality:1.1.0`](../../Guides/MigrationGuides/M12/DataQuality.1.0.0.md)
 * Link to &rarr; [Authoring Schema DataQuality.1.0.0.json](../../Authoring/work-product-component/DataQuality.1.0.0.json)
 * Link to &rarr; [Generated Schema DataQuality.1.0.0.json](../../Generated/work-product-component/DataQuality.1.0.0.json)
@@ -227,6 +227,7 @@ This is used to store result from a run of Data Quality Metric Evaluation engine
 | Referred to by | [DataQuality.1.1.0](DataQuality.1.1.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.2.0](DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.3.0](DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
+| Referred to by | [DataQuality.2.0.0](DataQuality.2.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.1.0](GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.2.0](GenericImage.1.2.0.md) | AssociatedObjectID | one | Untyped relationship |

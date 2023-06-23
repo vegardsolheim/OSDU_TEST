@@ -148,6 +148,7 @@ CurveSampleType  →  NameAlias[].DefinitionOrganisationID
 DataGovernanceRoleType  →  NameAlias[].DefinitionOrganisationID
 DataQualityRule  →  NameAlias[].DefinitionOrganisationID
 DataQualityRuleSet  →  NameAlias[].DefinitionOrganisationID
+DataQualityRuleStatus  →  NameAlias[].DefinitionOrganisationID
 DataRuleDimensionType  →  NameAlias[].DefinitionOrganisationID
 DataRulePurposeType  →  NameAlias[].DefinitionOrganisationID
 DepositionGeometryType  →  NameAlias[].DefinitionOrganisationID
@@ -274,6 +275,8 @@ PropertyType  →  NameAlias[].DefinitionOrganisationID
 ProspectType  →  NameAlias[].DefinitionOrganisationID
 PumpOpType  →  NameAlias[].DefinitionOrganisationID
 QualitativeSpatialAccuracyType  →  NameAlias[].DefinitionOrganisationID
+QualityAssessmentMethod  →  NameAlias[].DefinitionOrganisationID
+QualityAssessmentState  →  NameAlias[].DefinitionOrganisationID
 QualityDataRule  →  NameAlias[].DefinitionOrganisationID
 QualityDataRuleSet  →  NameAlias[].DefinitionOrganisationID
 QuantitativeAccuracyBand  →  NameAlias[].DefinitionOrganisationID

@@ -3,7 +3,7 @@
 List of [upgrade target `kind`s and their sources](SchemaUpgradeConfiguration.json).
 The table below is also organized by Target `kind`.The source `kind` is identified inside the configuration, followed by the JOLT upgrade configurations.
 
-There are 282 configurations defined.
+There are 281 configurations defined.
 
 | Target `kind` | Configuration State |
 |---|---|
@@ -53,8 +53,6 @@ There are 282 configurations defined.
 |[osdu:wks:master-data--Play:1.1.0](master-data/Play.1.1.0.json)|_Default_|
 |[osdu:wks:master-data--Prospect:1.1.0](master-data/Prospect.1.1.0.json)|_Default_|
 |[osdu:wks:master-data--ReferenceLevel:1.1.0](master-data/ReferenceLevel.1.1.0.json)|_Default_|
-|[osdu:wks:master-data--Reservoir:1.0.0](master-data/Reservoir.1.0.0.json)|_Default_|
-|[osdu:wks:master-data--ReservoirSegment:1.0.0](master-data/ReservoirSegment.1.0.0.json)|_Default_|
 |[osdu:wks:master-data--Rig:1.1.0](master-data/Rig.1.1.0.json)|_Default_|
 |[osdu:wks:master-data--Rig:1.2.0](master-data/Rig.1.2.0.json)|_Default_|
 |[osdu:wks:master-data--RigUtilization:1.1.0](master-data/RigUtilization.1.1.0.json)|_Default_|
@@ -112,7 +110,7 @@ There are 282 configurations defined.
 |[osdu:wks:reference-data--PlugType:1.0.1](reference-data/PlugType.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--QualityDataRule:1.1.0](reference-data/QualityDataRule.1.1.0.json)|_Default_|
 |[osdu:wks:reference-data--QualityDataRule:1.1.1](reference-data/QualityDataRule.1.1.1.json)|_Default_|
-|[osdu:wks:reference-data--QualityDataRuleSet:2.0.0](reference-data/QualityDataRuleSet.2.0.0.json)|_Default_|
+|[osdu:wks:reference-data--QualityDataRuleSet:2.0.0](reference-data/QualityDataRuleSet.2.0.0.json)|**Customized**|
 |[osdu:wks:reference-data--QualityDataRuleSet:2.0.1](reference-data/QualityDataRuleSet.2.0.1.json)|_Default_|
 |[osdu:wks:reference-data--RiskCategory:1.0.1](reference-data/RiskCategory.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--RiskDiscipline:1.0.1](reference-data/RiskDiscipline.1.0.1.json)|_Default_|
@@ -151,6 +149,7 @@ There are 282 configurations defined.
 |[osdu:wks:work-product-component--DataQuality:1.1.0](work-product-component/DataQuality.1.1.0.json)|_Default_|
 |[osdu:wks:work-product-component--DataQuality:1.2.0](work-product-component/DataQuality.1.2.0.json)|_Default_|
 |[osdu:wks:work-product-component--DataQuality:1.3.0](work-product-component/DataQuality.1.3.0.json)|_Default_|
+|[osdu:wks:work-product-component--DataQuality:2.0.0](work-product-component/DataQuality.2.0.0.json)|**Customized**|
 |[osdu:wks:work-product-component--Document:1.1.0](work-product-component/Document.1.1.0.json)|_Default_|
 |[osdu:wks:work-product-component--Document:1.2.0](work-product-component/Document.1.2.0.json)|_Default_|
 |[osdu:wks:work-product-component--EarthModelInterpretation:1.1.0](work-product-component/EarthModelInterpretation.1.1.0.json)|_Default_|

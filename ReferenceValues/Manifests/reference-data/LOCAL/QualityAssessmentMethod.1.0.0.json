@@ -1,0 +1,59 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--QualityAssessmentMethod:WeightedAverageAssessment",
+      "kind": "osdu:wks:reference-data--QualityAssessmentMethod:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Weighted Average Assessment",
+        "Description": "Quality score is the weighted average of passed QualityDataRule.",
+        "Code": "WeightedAverageAssessment",
+        "Source": "Workbook Published/QualityAssessmentMethod.1.0.0.xlsx; commit SHA f38f7004.",
+        "CommitDate": "2023-06-20T16:41:18+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--QualityAssessmentMethod:DimensionWeightedAverageAssessment",
+      "kind": "osdu:wks:reference-data--QualityAssessmentMethod:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Dimension Weighted Average Assessment",
+        "Description": "Quality score is the weighted average of passed QualityDataRule by dimension.",
+        "Code": "DimensionWeightedAverageAssessment",
+        "Source": "Workbook Published/QualityAssessmentMethod.1.0.0.xlsx; commit SHA f38f7004.",
+        "CommitDate": "2023-06-20T16:41:18+00:00"
+      }
+    }
+  ]
+}
