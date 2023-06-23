@@ -11,9 +11,8 @@ from Scripts.ReferenceValueRepoScanner import ReferenceValueRepoScanner
 
 
 class ReferenceValueManifestReader(object):
-    """given a filepath to a reference value manifest, read the workbook and prepare a in-memory table."""
+    """given a filepath to a reference value manifest, read the workbook and prepare an in-memory table."""
     COL_SEP = '|'
-    STRIKE = '~~'
 
     def __init__(self, published_proposed_priority: list):
         self.truncated = False
@@ -220,7 +219,7 @@ class ReferenceValueManifestReader(object):
                 value = str(value)
             else:
                 value = '-'
-            decorator = '' if key == self.headers[0] or not deprecated else self.STRIKE
+            decorator = '' if key == self.headers[0] or not deprecated else Constants.STRIKE
             elements.append(f'{decorator}{value.strip()}{decorator}')
         return elements
 

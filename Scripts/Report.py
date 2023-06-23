@@ -51,7 +51,6 @@ class Report(object):
     CONTEXT = ''
     NA = 'n/a'
     COL_SEP = '|'
-    STRIKE = '~~'
     FMT = '* [{}]({})'
     HDR_FMT = '* {}: [{}]({})'
     COMMUNITY_LINK = True
@@ -542,7 +541,7 @@ class Report(object):
         info = self.__compose_info(cumulative_name, parent_type, schema, parent_schema, required)
         fmt = '_{}_' if is_italic else '{}'
         if self.is_deprecated:
-            fmt = Report.STRIKE + fmt + Report.STRIKE
+            fmt = Constants.STRIKE + fmt + Constants.STRIKE
         if fmt != '{}':
             for key in info.keys():
                 if info[key] != ' ':
@@ -992,7 +991,7 @@ class Report(object):
         if description is None:
             return ''
         elif description.startswith(Constants.DEPRECATED):
-            description = f'{Report.STRIKE}{description}{Report.STRIKE}'
+            description = f'{Constants.STRIKE}{description}{Constants.STRIKE}'
         return ' &mdash; _{}_'.format(description.replace('\n', ''))
 
     @staticmethod

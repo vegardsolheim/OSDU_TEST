@@ -1978,7 +1978,6 @@ class ManifestGenerator(object):
         lines.extend((tbl.format('|'.join(header)), tbl.format('|'.join('-----' for _ in range(len(header))))))
 
         sorted_keys = sorted(self.data.keys())
-        strike = '~~'
         for key in sorted_keys:
             if key in RvConstants.EXCLUDED_WORKBOOKS:
                 continue
@@ -2008,9 +2007,9 @@ class ManifestGenerator(object):
                 else:
                     lup = d.get(RvConstants.DATE, '-')
                 last_committed = lup.replace('+00:00', '').replace('-', '&#8209;')
-                versioned_type = f'{strike}{versioned_type}{strike}' if deprecated else versioned_type
-                gov_model = f'{strike}{gov_model} (DEPRECATED){strike}' if deprecated else gov_model
-                folder = f'{strike}{folder}{strike}' if deprecated else folder
+                versioned_type = f'{Constants.STRIKE}{versioned_type}{Constants.STRIKE}' if deprecated else versioned_type
+                gov_model = f'{Constants.STRIKE}{gov_model} (DEPRECATED){Constants.STRIKE}' if deprecated else gov_model
+                folder = f'{Constants.STRIKE}{folder}{Constants.STRIKE}' if deprecated else folder
                 parts = [versioned_type, gov_model, folder, n_records, f"`{d.get(RvConstants.SHA, 'SHA not found')}`",
                          d.get(RvConstants.COMMIT, 'commit status not found'),
                          wb_link, mf_link, f'<tt>{last_committed}</tt>']
