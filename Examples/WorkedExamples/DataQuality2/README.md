@@ -240,7 +240,7 @@ Since 6 rules out of 9 are passing, but "ValidityTMax" and "ConsistencySourcePot
         "ExecutionTime": 23.0,
         "AssessmentResults": [
           {
-            "AssessmentStateID": "namespace:reference-data--QualityAssessmentState:Pass:",
+            "QualityAssessmentStateID": "namespace:reference-data--QualityAssessmentState:Pass:",
             "ExtensionProperties": {}
           }
         ]
@@ -254,7 +254,7 @@ Since 6 rules out of 9 are passing, but "ValidityTMax" and "ConsistencySourcePot
         "ExecutionTime": 23.0,
         "AssessmentResults": [
           {
-            "AssessmentStateID": "namespace:reference-data--QualityAssessmentState:Pass:",
+            "QualityAssessmentStateID": "namespace:reference-data--QualityAssessmentState:Pass:",
             "ExtensionProperties": {}
           }
         ]
@@ -268,7 +268,7 @@ Since 6 rules out of 9 are passing, but "ValidityTMax" and "ConsistencySourcePot
         "ExecutionTime": 23.0,
         "AssessmentResults": [
           {
-            "AssessmentStateID": "namespace:reference-data--QualityAssessmentState:Pass:",
+            "QualityAssessmentStateID": "namespace:reference-data--QualityAssessmentState:Pass:",
             "ExtensionProperties": {}
           }
         ]
@@ -282,7 +282,7 @@ Since 6 rules out of 9 are passing, but "ValidityTMax" and "ConsistencySourcePot
         "ExecutionTime": 23.0,
         "AssessmentResults": [
           {
-            "AssessmentStateID": "namespace:reference-data--QualityAssessmentState:Pass:",
+            "QualityAssessmentStateID": "namespace:reference-data--QualityAssessmentState:Pass:",
             "ExtensionProperties": {}
           }
         ]
@@ -296,13 +296,13 @@ Since 6 rules out of 9 are passing, but "ValidityTMax" and "ConsistencySourcePot
         "ExecutionTime": 22.0,
         "AssessmentResults": [
           {
-            "AssessmentResultID": "S2-index-1",
-            "AssessmentStateID": "namespace:reference-data--QualityAssessmentState:Pass:",
+            "AssessedPartID": "S2-index-1",
+            "QualityAssessmentStateID": "namespace:reference-data--QualityAssessmentState:Pass:",
             "ExtensionProperties": {}
           },
           {
-            "AssessmentResultID": "S2-index-2",
-            "AssessmentStateID": "namespace:reference-data--QualityAssessmentState:Pass:",
+            "AssessedPartID": "S2-index-2",
+            "QualityAssessmentStateID": "namespace:reference-data--QualityAssessmentState:Pass:",
             "ExtensionProperties": {}
           }
         ]
@@ -316,7 +316,7 @@ Since 6 rules out of 9 are passing, but "ValidityTMax" and "ConsistencySourcePot
         "ExecutionTime": 23.0,
         "AssessmentResults": [
           {
-            "AssessmentStateID": "namespace:reference-data--QualityAssessmentState:Pass:",
+            "QualityAssessmentStateID": "namespace:reference-data--QualityAssessmentState:Pass:",
             "ExtensionProperties": {}
           }
         ]
@@ -330,7 +330,7 @@ Since 6 rules out of 9 are passing, but "ValidityTMax" and "ConsistencySourcePot
         "ExecutionTime": 23.0,
         "AssessmentResults": [
           {
-            "AssessmentStateID": "namespace:reference-data--QualityAssessmentState:Fail:",
+            "QualityAssessmentStateID": "namespace:reference-data--QualityAssessmentState:Fail:",
             "ExtensionProperties": {}
           }
         ]
@@ -344,7 +344,7 @@ Since 6 rules out of 9 are passing, but "ValidityTMax" and "ConsistencySourcePot
         "ExecutionTime": 23.0,
         "AssessmentResults": [
           {
-            "AssessmentStateID": "namespace:reference-data--QualityAssessmentState:Pass:",
+            "QualityAssessmentStateID": "namespace:reference-data--QualityAssessmentState:Pass:",
             "ExtensionProperties": {}
           }
         ]
@@ -358,14 +358,14 @@ Since 6 rules out of 9 are passing, but "ValidityTMax" and "ConsistencySourcePot
         "ExecutionTime": 23.0,
         "AssessmentResults": [
           {
-            "AssessmentStateID": "namespace:reference-data--QualityAssessmentState:Fail:",
+            "QualityAssessmentStateID": "namespace:reference-data--QualityAssessmentState:Fail:",
             "ExtensionProperties": {}
           }
         ]
       }
     ],
     "MethodID": "namespace:reference-data--QualityAssessmentMethod:WeightedAverageAssessment:",
-    "Score": 57.5,
+    "TotalScore": 57.5,
     "DimensionMetrics": [
       {
         "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Validity:",
