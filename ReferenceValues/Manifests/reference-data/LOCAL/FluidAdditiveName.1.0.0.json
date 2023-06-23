@@ -1,0 +1,35 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--FluidAdditiveName:A-10",
+      "kind": "osdu:wks:reference-data--FluidAdditiveName:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "A-10",
+        "Description": "A-10 Example, just for fun using alcohol as energizer is inspiring.",
+        "Code": "A-10",
+        "AttributionAuthority": "OSDU",
+        "AdditiveRoleID": "{{NAMESPACE}}:reference-data--AdditiveRole:Alcohol:",
+        "AdditiveTypeID": "{{NAMESPACE}}:reference-data--AdditiveType:Energizer:",
+        "Source": "Workbook ReferenceValues/Authoring/FluidAdditiveName.1.0.0.xlsx; commit SHA a5f4065e.",
+        "CommitDate": "2023-06-23T11:49:57+00:00"
+      }
+    }
+  ]
+}

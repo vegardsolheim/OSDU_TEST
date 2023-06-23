@@ -5,7 +5,7 @@
 
 |Reference Information|Community Repository|Branch|
 |----|----|----|
-|Repository|url: [https://community.opengroup.org/osdu/data/data-definitions.git](https://community.opengroup.org/osdu/data/data-definitions.git)|Data Definitions : 557-abstract-technical-assurance-consistency</br>url: [https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git)|
+|Repository|url: [https://community.opengroup.org/osdu/data/data-definitions.git](https://community.opengroup.org/osdu/data/data-definitions.git)|Data Definitions : 461-cement-job</br>url: [https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git)|
 |Last updated|2023-05-05 13:40:01+00:00|_To be updated manually when publishing to the community repository._|
 |Last changed by|Thomas Gehrmann [slb]|_To be updated manually when publishing to the community repository._|
 |Commit SHA|dfac6d7af6d6c086fcfb11365c0938a2c50b2393|_To be updated manually when publishing to the community repository._|
@@ -333,7 +333,9 @@
 |&rarr; [`osdu:wks:reference-data--CalculationMethodType:1.0.0`](../reference-data/CalculationMethodType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--CatalogMapStateType:1.0.0`](../reference-data/CatalogMapStateType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--CellShapeType:1.0.0`](../reference-data/CellShapeType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
+|`osdu:wks:reference-data--CementFluidProductName:1.0.0`|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--CementJobType:1.0.0`](../reference-data/CementJobType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
+|`osdu:wks:reference-data--CementMudType:1.0.0`|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--ChronoStratigraphy:1.0.0`](../reference-data/ChronoStratigraphy.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--CollectionPurpose:1.0.0`](../reference-data/CollectionPurpose.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--ColumnBasedTableType:1.0.0`](../reference-data/ColumnBasedTableType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
@@ -379,6 +381,7 @@
 |&rarr; [`osdu:wks:reference-data--FacilityType:1.0.0`](../reference-data/FacilityType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--FaultThrowType:1.0.0`](../reference-data/FaultThrowType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--FeatureType:1.0.0`](../reference-data/FeatureType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
+|`osdu:wks:reference-data--FluidAdditiveName:1.0.0`|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--FluidContactType:1.0.0`](../reference-data/FluidContactType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--FluidPhaseType:1.0.0`](../reference-data/FluidPhaseType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--FluidPropertyFacetName:1.0.0`](../reference-data/FluidPropertyFacetName.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
@@ -884,7 +887,7 @@
 |&rarr; [`osdu:wks:master-data--ReservoirSegment:0.0.0`](../master-data/ReservoirSegment.0.0.0.md)|Changes: Differences: Different values for x-osdu-license; <br />Different values for allOf.$ref|DEVELOPMENT|DEVELOPMENT|
  
 # Summary of New Schemas
-**Number of new Schemas: 134**
+**Number of new Schemas: 137**
  
 |Kind|Status|Status Local|Status Community|
 |----|----|----|----|
@@ -947,8 +950,11 @@
 |&rarr; [`osdu:wks:master-data--WellboreArchitecture:1.1.0`](../master-data/WellboreArchitecture.1.1.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:master-data--WellboreOpening:1.2.0`](../master-data/WellboreOpening.1.2.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--ActivityType:1.0.1`](../reference-data/ActivityType.1.0.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
+|`osdu:wks:reference-data--CementFluidProductName:1.0.0`|**New schema**|DEVELOPMENT|-|
+|`osdu:wks:reference-data--CementMudType:1.0.0`|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--DataQualityRule:1.0.0`](../reference-data/DataQualityRule.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--DataQualityRuleSet:1.0.0`](../reference-data/DataQualityRuleSet.1.0.0.md)|**New schema**|PUBLISHED|-|
+|`osdu:wks:reference-data--FluidAdditiveName:1.0.0`|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--QualityDataRule:1.1.1`](../reference-data/QualityDataRule.1.1.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--QualityDataRuleSet:2.0.1`](../reference-data/QualityDataRuleSet.2.0.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--SaturationMethodType:1.0.1`](../reference-data/SaturationMethodType.1.0.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|

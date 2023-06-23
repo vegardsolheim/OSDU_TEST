@@ -1,0 +1,50 @@
+{
+  "x-osdu-review-status": "Pending",
+  "x-osdu-governance-model": "LOCAL",
+  "x-osdu-governance-authorities": [
+    "SomeAuthority"
+  ],
+  "$id": "https://schema.osdu.opengroup.org/json/reference-data/FluidAdditiveName.1.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "FluidAdditiveName",
+  "description": "Each additive associated to an AdditiveType and an AdditiveRole. Vendor association useful, but likely tricky to implement as would require association to Organisation",
+  "type": "object",
+  "x-osdu-virtual-properties": {
+    "data.VirtualProperties.DefaultName": {
+      "type": "string",
+      "priority": [
+        {
+          "path": "data.Name"
+        }
+      ]
+    }
+  },
+  "allOf": [
+    {
+      "$ref": "../abstract/AbstractReferenceType.1.0.0.json"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "AdditiveTypeID": {
+          "type": "string",
+          "title": "Additive Type ID",
+          "description": "The relationship to the AdditiveType for this fluid additive type.",
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-AdditiveType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "AdditiveRoleID": {
+          "type": "string",
+          "title": "Additive Role ID",
+          "description": "The relationship to the AdditiveRole for this fluid additive type.",
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-AdditiveRole:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "VendorOrganisationID": {
+          "type": "string",
+          "title": "Vendor Organisation ID",
+          "description": "The relationship to the vendor organisation as StandardsOrganisation",
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-StandardsOrganisation:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        }
+      }
+    }
+  ]
+}
