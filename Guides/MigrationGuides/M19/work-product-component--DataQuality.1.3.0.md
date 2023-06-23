@@ -17,6 +17,33 @@ Changes between [osdu:wks:work-product-component--DataQuality:1.3.0](../../../E-
 
 |Cumulative Name|Value Type|Title|Description|Migration/Recommendation|
 |-----|-----|-----|-----|-----|
+|_data.BusinessRules_|_object_|_AbstractBusinessRule_|_The BusinessRules on which this quality evaluation is based on combined with the run status results. Fragment Description: The business rule is a collection of one or more data rule sets with their run status as well as a collection of individual rules with their run status._|**_Breaking Change: REMOVED_**|
+|_data.BusinessRules.DataRuleSets[]_|_object_|_DataRuleSets_|_The list of data rule sets that is relevant for this business process. Each data rule set reference is associated with a run-status._|**_Breaking Change: REMOVED_**|
+|data.BusinessRules.DataRuleSets[].DataRuleSetID &rarr; [QualityDataRuleSet](../../../E-R/reference-data/QualityDataRuleSet.2.0.1.md)|string|DataRuleSet ID|The relationship to the QualityDataRuleSet.|**_Breaking Change: REMOVED_**|
+|data.BusinessRules.DataRuleSets[].DataRuleSetRunStatus|boolean|DataRuleSet Run Status|True if data ruleset rule has passed, False if data ruleset rule dit not pass.|**_Breaking Change: REMOVED_**|
+|_data.BusinessRules.DataRules[]_|_object_|_DataRules_|_The list of individual data rules that is relevant for this business process. Each data rule reference is associated with a run-status._|**_Breaking Change: REMOVED_**|
+|data.BusinessRules.DataRules[].DataRuleID &rarr; [QualityDataRule](../../../E-R/reference-data/QualityDataRule.1.1.1.md)|string|DataRule ID|The relationship to the individual QualityDataRule.|**_Breaking Change: REMOVED_**|
+|data.BusinessRules.DataRules[].DataRuleRunStatus|boolean|DataRule Run Status|True if data rule has passed, False if data rule did not pass.|**_Breaking Change: REMOVED_**|
+|_data.QualityMetric_|_object_|_AbstractQualityMetric_|_The list of evaluated quality metrics for the evaluated data record. Fragment Description: Generic quality metric schema fragment containing the universal properties for data profiling and data metrics of OSDU objects._|**_Breaking Change: REMOVED_**|
+|data.QualityMetric.RunDateTime|string|Run Date Time|Run timestamp of the Business data quality ruleset.|**_Breaking Change: REMOVED_**|
+|data.QualityMetric.MetadataCountTotal|number|Metadata Count Total|Total number of metadata attributes for object in scope.|**_Breaking Change: REMOVED_**|
+|data.QualityMetric.MetadataNull|number|Metadata Null|The count of total number where metadata is not populated.|**_Breaking Change: REMOVED_**|
+|data.QualityMetric.MetadataCountFormat|number|Metadata Count Format|Total number of attributes defined in reference value lists.|**_Breaking Change: REMOVED_**|
+|data.QualityMetric.MetadataFormat|number|Metadata Format|The count of total number where attribute follows the defined reference value lists.|**_Breaking Change: REMOVED_**|
+|data.QualityMetric.MetadataCountPattern|number|Metadata Count Pattern|Total number of attributes with a pattern.|**_Breaking Change: REMOVED_**|
+|data.QualityMetric.MetadataPattern|number|Metadata Pattern|The count of total number of attributes that follow pattern.|**_Breaking Change: REMOVED_**|
+|data.QualityMetric.MetadataCountRequired|number|Metadata Count Required|Total number required attributes.|**_Breaking Change: REMOVED_**|
+|data.QualityMetric.MetadataCountRequiredTrue|number|Metadata Count Required True|The count of required metadata that are not populated.|**_Breaking Change: REMOVED_**|
+|data.QualityMetric.MetadataCountAdditionalProperty|number|Metadata Count Additional Property|Total number of additional properties.|**_Breaking Change: REMOVED_**|
+|data.QualityMetric.MetadataAdditionalPropertiesTrue|number|Metadata Additional Properties True|The count of total number of additional properties that are not populated.|**_Breaking Change: REMOVED_**|
+|data.QualityMetric.MetadataScore|number|Metadata Score|The score in % for the evaluated record.|**_Breaking Change: REMOVED_**|
+
+[Back to TOC](#TOC)
+
+---
+
+|Cumulative Name|Value Type|Title|Description|Migration/Recommendation|
+|-----|-----|-----|-----|-----|
 |data.EvaluatedRecordID|string|Evaluated Record ID|The reference to the evaluated data record. The record version number is required.|Changes in: Title|
 |data.EvaluatedDDMSDatasets[]|string|Evaluated DDMS Datasets|If the quality assessment dealt with dataset content, then this array of URIs will contain the references to the optimized DDMS content used in the assessment. The reference is expected to be a member of the EvaluatedRecordID's data.DDMSDatasets[] list of URIs.|Added property|
 |data.EvaluatedKind|string|Evaluated Kind|The EvaluatedRecordID's kind.|Added property|
