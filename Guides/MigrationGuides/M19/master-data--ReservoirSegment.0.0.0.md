@@ -19,8 +19,6 @@ Changes between [osdu:wks:master-data--ReservoirSegment:0.0.0](../../../E-R/mast
 
 |Cumulative Name|Value Type|Title|Description|Migration/Recommendation|
 |-----|-----|-----|-----|-----|
-|data.TechnicalAssurances[].AcceptableUsage[].DataQualityID &rarr; [DataQuality](../../../E-R/work-product-component/DataQuality.2.0.0.md)|string|data Quality ID|The relationship to a work-product-component--DataQuality assessment record, which was used as the basis for this decision.|**_Breaking Change: REMOVED_**|
-|data.TechnicalAssurances[].UnacceptableUsage[].DataQualityID &rarr; [DataQuality](../../../E-R/work-product-component/DataQuality.2.0.0.md)|string|data Quality ID|The relationship to a work-product-component--DataQuality assessment record, which was used as the basis for this decision.|**_Breaking Change: REMOVED_**|
 |data.ReservoirID &rarr; [Reservoir](../../../E-R/master-data/Reservoir.1.0.0.md)|string|Reservoir ID|The relationship to the (main) reservoir.|**_Breaking Change: REMOVED_**|
 
 [Back to TOC](#TOC)
@@ -29,8 +27,6 @@ Changes between [osdu:wks:master-data--ReservoirSegment:0.0.0](../../../E-R/mast
 
 |Cumulative Name|Value Type|Title|Description|Migration/Recommendation|
 |-----|-----|-----|-----|-----|
-|data.TechnicalAssurances[].AcceptableUsage[].DataQualityID &rarr; [DataQuality](../../../E-R/work-product-component/DataQuality.1.3.0.md)|string|data Quality ID|The relationship to a work-product-component--DataQuality assessment record, which was used as the basis for this decision.|Added property|
-|data.TechnicalAssurances[].UnacceptableUsage[].DataQualityID &rarr; [DataQuality](../../../E-R/work-product-component/DataQuality.1.3.0.md)|string|data Quality ID|The relationship to a work-product-component--DataQuality assessment record, which was used as the basis for this decision.|Added property|
 |data.Name|string|Name|Name of the reservoir or reservoir segment.|Changes in: Included Schema Fragment Version, Description|
 |data.ReservoirUnitArea|number|ReservoirUnitArea|The productive area is the measured or estimated total area of the reservoir unit considered, usually the area within the hydrocarbon-water contact.|Added property|
 |data.ReservoirUnitPressureDatumTVDSS|number|Reservoir Unit Pressure Datum True Vertical Depth Subsea|This is the true vertical depth of the permanent reservoir unit datum used for pressure. This is measured vertically downwards from mean sea level.|Added property|

@@ -14,22 +14,8 @@ Changes between [osdu:wks:master-data--Reservoir:0.0.0](../../../E-R/master-data
   * Old Description: _Preliminary placeholder for the Reservoir schema._
   * New Description: **_A reservoir is a subsurface rock formation which 1) is a volume of porous and permeable rock and 2) contains an individual and separate natural accumulation of moveable fluids that are confined by impermeable rock formations. Fluids may be produced from a reservoir and injected into a reservoir for increased recovery, storage or disposal._**
 
-
-**_WARNING: This schema version migration has to deal with breaking changes! Removed properties are listed in table below._**
-
 |Cumulative Name|Value Type|Title|Description|Migration/Recommendation|
 |-----|-----|-----|-----|-----|
-|data.TechnicalAssurances[].AcceptableUsage[].DataQualityID &rarr; [DataQuality](../../../E-R/work-product-component/DataQuality.2.0.0.md)|string|data Quality ID|The relationship to a work-product-component--DataQuality assessment record, which was used as the basis for this decision.|**_Breaking Change: REMOVED_**|
-|data.TechnicalAssurances[].UnacceptableUsage[].DataQualityID &rarr; [DataQuality](../../../E-R/work-product-component/DataQuality.2.0.0.md)|string|data Quality ID|The relationship to a work-product-component--DataQuality assessment record, which was used as the basis for this decision.|**_Breaking Change: REMOVED_**|
-
-[Back to TOC](#TOC)
-
----
-
-|Cumulative Name|Value Type|Title|Description|Migration/Recommendation|
-|-----|-----|-----|-----|-----|
-|data.TechnicalAssurances[].AcceptableUsage[].DataQualityID &rarr; [DataQuality](../../../E-R/work-product-component/DataQuality.1.3.0.md)|string|data Quality ID|The relationship to a work-product-component--DataQuality assessment record, which was used as the basis for this decision.|Added property|
-|data.TechnicalAssurances[].UnacceptableUsage[].DataQualityID &rarr; [DataQuality](../../../E-R/work-product-component/DataQuality.1.3.0.md)|string|data Quality ID|The relationship to a work-product-component--DataQuality assessment record, which was used as the basis for this decision.|Added property|
 |data.Name|string|Name|Name of the reservoir or reservoir segment.|Changes in: Included Schema Fragment Version, Description|
 |data.ReservoirUnitArea|number|ReservoirUnitArea|The productive area is the measured or estimated total area of the reservoir unit considered, usually the area within the hydrocarbon-water contact.|Added property|
 |data.ReservoirUnitPressureDatumTVDSS|number|Reservoir Unit Pressure Datum True Vertical Depth Subsea|This is the true vertical depth of the permanent reservoir unit datum used for pressure. This is measured vertically downwards from mean sea level.|Added property|
