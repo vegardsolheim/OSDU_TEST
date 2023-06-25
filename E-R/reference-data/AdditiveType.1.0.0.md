@@ -133,6 +133,8 @@ Items added to cement slurry or cement spacers, washes and fluids
 * **Note:** The example records refer to a newer schema version AdditiveType.1.0.1.
 * Status: Published
 * Governance: OPEN
+* This list is curated and governed by PPDM under the name(s): PPDM List Name "**Additive Type**", PPDM Table Name "**R_ADDITIVE_TYPE**"
+  * [PPDM Association "Additive_Type" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Additive_Type)
 * The table below shows all 55 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [AdditiveType](../../ReferenceValues/Manifests/reference-data/OPEN/AdditiveType.1.0.1.json).
 * Link to the reference value workbook for &rarr; [AdditiveType.1.0.1.xlsx](../../ReferenceValues/Published/AdditiveType.1.0.1.xlsx).
@@ -206,6 +208,7 @@ Items added to cement slurry or cement spacers, washes and fluids
 | Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
 | Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.3.0](../work-product-component/DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
+| Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
 | Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |

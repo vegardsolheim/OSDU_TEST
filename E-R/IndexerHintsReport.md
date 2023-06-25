@@ -1411,6 +1411,7 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:reference-data--DataQualityRule:1.0.0](reference-data/DataQualityRule.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--DataQualityRuleSet:1.0.0](reference-data/DataQualityRuleSet.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--DataQualityRuleSet:1.0.0](reference-data/DataQualityRuleSet.1.0.0.md)|data.DataRules[]|nested|-|
+|&rarr; [osdu:wks:reference-data--DataQualityRuleStatus:1.0.0](reference-data/DataQualityRuleStatus.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--DataRuleDimensionType:1.0.0](reference-data/DataRuleDimensionType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--DataRulePurposeType:1.0.0](reference-data/DataRulePurposeType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--DepositionGeometryType:1.0.0](reference-data/DepositionGeometryType.1.0.0.md)|data.NameAlias[]|nested|-|
@@ -1553,6 +1554,8 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:reference-data--ProspectType:1.0.0](reference-data/ProspectType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--PumpOpType:1.0.0](reference-data/PumpOpType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--QualitativeSpatialAccuracyType:1.0.0](reference-data/QualitativeSpatialAccuracyType.1.0.0.md)|data.NameAlias[]|nested|-|
+|&rarr; [osdu:wks:reference-data--QualityAssessmentMethod:1.0.0](reference-data/QualityAssessmentMethod.1.0.0.md)|data.NameAlias[]|nested|-|
+|&rarr; [osdu:wks:reference-data--QualityAssessmentState:1.0.0](reference-data/QualityAssessmentState.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--QualityDataRule:1.0.0](reference-data/QualityDataRule.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--QualityDataRule:1.1.0](reference-data/QualityDataRule.1.1.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--QualityDataRule:1.1.1](reference-data/QualityDataRule.1.1.1.md)|data.NameAlias[]|nested|-|
@@ -1882,6 +1885,17 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:work-product-component--DataQuality:1.3.0](work-product-component/DataQuality.1.3.0.md)|data.LineageAssertions[]|flattened|-|
 |&rarr; [osdu:wks:work-product-component--DataQuality:1.3.0](work-product-component/DataQuality.1.3.0.md)|data.BusinessRules.DataRuleSets[]|nested|-|
 |&rarr; [osdu:wks:work-product-component--DataQuality:1.3.0](work-product-component/DataQuality.1.3.0.md)|data.BusinessRules.DataRules[]|nested|-|
+|&rarr; [osdu:wks:work-product-component--DataQuality:2.0.0](work-product-component/DataQuality.2.0.0.md)|data.Artefacts[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--DataQuality:2.0.0](work-product-component/DataQuality.2.0.0.md)|data.TechnicalAssurances[]|nested|-|
+|&rarr; [osdu:wks:work-product-component--DataQuality:2.0.0](work-product-component/DataQuality.2.0.0.md)|data.TechnicalAssurances[].Reviewers[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--DataQuality:2.0.0](work-product-component/DataQuality.2.0.0.md)|data.TechnicalAssurances[].AcceptableUsage[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--DataQuality:2.0.0](work-product-component/DataQuality.2.0.0.md)|data.TechnicalAssurances[].UnacceptableUsage[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--DataQuality:2.0.0](work-product-component/DataQuality.2.0.0.md)|data.NameAliases[]|nested|-|
+|&rarr; [osdu:wks:work-product-component--DataQuality:2.0.0](work-product-component/DataQuality.2.0.0.md)|data.GeoContexts[]|nested|-|
+|&rarr; [osdu:wks:work-product-component--DataQuality:2.0.0](work-product-component/DataQuality.2.0.0.md)|data.LineageAssertions[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--DataQuality:2.0.0](work-product-component/DataQuality.2.0.0.md)|data.DataRules[]|nested|-|
+|&rarr; [osdu:wks:work-product-component--DataQuality:2.0.0](work-product-component/DataQuality.2.0.0.md)|data.DataRules[].AssessmentResults[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--DataQuality:2.0.0](work-product-component/DataQuality.2.0.0.md)|data.DimensionMetrics[]|nested|-|
 |&rarr; [osdu:wks:work-product-component--Document:1.0.0](work-product-component/Document.1.0.0.md)|data.Artefacts[]|flattened|-|
 |&rarr; [osdu:wks:work-product-component--Document:1.0.0](work-product-component/Document.1.0.0.md)|data.TechnicalAssurances[]|nested|-|
 |&rarr; [osdu:wks:work-product-component--Document:1.0.0](work-product-component/Document.1.0.0.md)|data.TechnicalAssurances[].Reviewers[]|object (default)|-|

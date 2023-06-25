@@ -133,6 +133,8 @@ A reference value type for Sidewall Cores.
 * **Note:** The example records refer to a newer schema version SidewallCoreType.1.0.1.
 * Status: Published
 * Governance: FIXED
+* This list is curated and governed by PPDM under the name(s): PPDM List Name "**Sidewall Core Type**"
+  * [PPDM Association "Sidewall_Core_Type" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Sidewall_Core_Type)
 * The table below shows all 5 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [SidewallCoreType](../../ReferenceValues/Manifests/reference-data/FIXED/SidewallCoreType.1.0.1.json).
 * Link to the reference value workbook for &rarr; [SidewallCoreType.1.0.1.xlsx](../../ReferenceValues/Published/SidewallCoreType.1.0.1.xlsx).
@@ -158,6 +160,7 @@ A reference value type for Sidewall Cores.
 | Referred to by | [Coring.1.1.0](../master-data/Coring.1.1.0.md) | CoreTypeID | one |  |
 | Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.3.0](../work-product-component/DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
+| Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
 | Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |

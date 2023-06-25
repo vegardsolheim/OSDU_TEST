@@ -1840,6 +1840,9 @@
     "data.NameAlias[]": "nested",
     "data.DataRules[]": "nested"
   },
+  "osdu:wks:reference-data--DataQualityRuleStatus:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
   "osdu:wks:reference-data--DataRuleDimensionType:1.0.0": {
     "data.NameAlias[]": "nested"
   },
@@ -2254,6 +2257,12 @@
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--QualitativeSpatialAccuracyType:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--QualityAssessmentMethod:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--QualityAssessmentState:1.0.0": {
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--QualityDataRule:1.0.0": {
@@ -2903,6 +2912,19 @@
     "data.LineageAssertions[]": "flattened",
     "data.BusinessRules.DataRuleSets[]": "nested",
     "data.BusinessRules.DataRules[]": "nested"
+  },
+  "osdu:wks:work-product-component--DataQuality:2.0.0": {
+    "data.Artefacts[]": "flattened",
+    "data.TechnicalAssurances[]": "nested",
+    "data.TechnicalAssurances[].Reviewers[]": "flattened",
+    "data.TechnicalAssurances[].AcceptableUsage[]": "flattened",
+    "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened",
+    "data.NameAliases[]": "nested",
+    "data.GeoContexts[]": "nested",
+    "data.LineageAssertions[]": "flattened",
+    "data.DataRules[]": "nested",
+    "data.DataRules[].AssessmentResults[]": "flattened",
+    "data.DimensionMetrics[]": "nested"
   },
   "osdu:wks:work-product-component--Document:1.0.0": {
     "data.Artefacts[]": "flattened",

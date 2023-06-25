@@ -160,4 +160,4 @@ class WorkedExamples(object):
 
     def __sort_readme_references(self):
         for value in self.kinds.values():
-            value[self.READMES] = sorted(value.get(self.READMES, []))
+            value[self.READMES] = sorted(value.get(self.READMES, []), key=str.casefold)

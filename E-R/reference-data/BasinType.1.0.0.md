@@ -121,6 +121,8 @@ A geologic region where an accumulation of deposited sediments has depressed or 
 
 * Status: Published
 * Governance: OPEN
+* This list is curated and governed by PPDM under the name(s): PPDM Alias/Alternate Name "**Geological basin type**", PPDM Alias/Alternate Name "**Sedimentary basin type**", PPDM Alias/Alternate Name "**Subsidence regime**", PPDM List Name "**Basin Type**", PPDM Table Name "**R_STRAT_NAME_SET_TYPE**"
+  * [PPDM Association "Basin_Type" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Basin_Type)
 * The table below shows all 30 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [BasinType](../../ReferenceValues/Manifests/reference-data/OPEN/BasinType.1.0.0.json).
 * Link to the reference value workbook for &rarr; [BasinType.1.0.0.xlsx](../../ReferenceValues/Published/BasinType.1.0.0.xlsx).
@@ -172,6 +174,7 @@ A geologic region where an accumulation of deposited sediments has depressed or 
 | Referred to by | [Basin.1.1.0](../master-data/Basin.1.1.0.md) | BasinTypeID | one |  |
 | Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.3.0](../work-product-component/DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
+| Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
 | Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |

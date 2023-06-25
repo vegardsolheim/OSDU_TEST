@@ -98,9 +98,15 @@
 **_Deprecations_**
 
 * Deprecated [ActivityType:1.0.1](reference-data--ActivityType.1.0.0.md) superseded by [TubularAssemblyActivityType:.1.0.0](../../../E-R/reference-data/TubularAssemblyActivityType.1.0.0.md)
-* Deprecated [SectionType:1.0.1](reference-data--SectionType.1.0.0.md) superseded by [TubularSectionType:.1.0.0](../../../E-R/reference-data/TubularSectionType.1.0.0.md)
+* Two additional CRSs [CoordinateReferenceSystem:1.1.0](reference-data--CoordinateReferenceSystem.1.1.0.md)
+* One additional value and revised descriptions for [DataRulePurposeType:1.0.0](reference-data--DataRulePurposeType.1.0.0.md)
+* Revised descriptions for [OSDUJsonExtensions:1.0.0](reference-data--OSDUJsonExtensions.1.0.0.md)
 * Deprecated [QualityDataRule:1.1.1](reference-data--QualityDataRule.1.1.0.md) superseded by [DataQualityRule:1.0.0](../../../E-R/reference-data/DataQualityRule.1.0.0.md)
 * Deprecated [QualityDataRuleSet:2.0.1](reference-data--QualityDataRuleSet.2.0.0.md) superseded by [DataQualityRuleSet:1.0.0](../../../E-R/reference-data/DataQualityRuleSet.1.0.0.md)
+* PPDM patch revisions for [SaturationMethodType:1.0.0](reference-data--SaturationMethodType.1.0.0.md)
+* Deprecated [SectionType:1.0.1](reference-data--SectionType.1.0.0.md) superseded by [TubularSectionType:1.0.0](../../../E-R/reference-data/TubularSectionType.1.0.0.md)
+* PPDM patch revisions for [SaturationMethodType:1.0.2](reference-data--SeismicGeometryType.1.0.1.md)
+* Now referring to TubularSectionType [TubularComponentType:1.1.0](reference-data--TubularComponentType.1.0.0.md)
 
 ---
 
@@ -113,6 +119,7 @@
 * Changed to AbstractWPCGroupType:1.2.0 with AbstractTechnicalAssurance:1.2.0 &rarr; [Activity.1.3.0.md](work-product-component--Activity.1.3.0.md)
 * Changed to AbstractWPCGroupType:1.2.0 with AbstractTechnicalAssurance:1.2.0 &rarr; [ColumnBasedTable.1.1.0.md](work-product-component--ColumnBasedTable.1.1.0.md)
 * Changed to AbstractWPCGroupType:1.2.0 with AbstractTechnicalAssurance:1.2.0 &rarr; [DataQuality.1.3.0.md](work-product-component--DataQuality.1.2.0.md)
+* **Breaking changes from DataQuality.1.3.0.md to [DataQuality.2.0.0.md](work-product-component--DataQuality.1.3.0.md)**
 * Changed to AbstractWPCGroupType:1.2.0 with AbstractTechnicalAssurance:1.2.0 &rarr; [Document.1.1.0.md](work-product-component--Document.1.1.0.md)
 * Changed to AbstractWPCGroupType:1.2.0 with AbstractTechnicalAssurance:1.2.0 &rarr; [EarthModelInterpretation.1.1.0.md](work-product-component--EarthModelInterpretation.1.1.0.md)
 * Changed to AbstractWPCGroupType:1.2.0 with AbstractTechnicalAssurance:1.2.0 &rarr; [FaultInterpretation.1.1.0.md](work-product-component--FaultInterpretation.1.1.0.md)

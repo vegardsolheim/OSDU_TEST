@@ -40,6 +40,9 @@ class MigrationGuide(object):
     END_VALUE_CHANGES = '[//]: # "End of section Reference Data Changes"'
     BACK_TO_TOC = ['', '[Back to TOC](#TOC)', '', '---', '']
     SUPERSEDED_BY = 'superseded by'
+    BREAKING_CHANGE_WARNING = ['', '**_WARNING: This schema version migration has to deal with breaking changes! '
+                                   'Removed properties are listed in table below._**', '']
+    BREAKING_CHANGE = '**_Breaking Change: REMOVED_**'
     CURRENT_MILESTONE = ''
     OVERWRITE_MIGRATION_GUIDES = True
 
@@ -164,7 +167,8 @@ class MigrationGuide(object):
             if not os.path.isfile(migration_guide):  # changes to reference values,
                 base_name = os.path.basename(md_path)
                 mg = MigrationGuide(md_path, md_path)
-                mg.__create_template(base_name, base_name)
+                mg.__create_template(f'{Constants.REFERENCE_DATA_GROUP_TYPE}{Constants.SEPARATOR_UNESCAPED}{base_name}',
+                                     base_name)
             version = '.'.join(superseded.split(Constants.SEPARATOR_UNESCAPED)[-1].split('.')[-3:])
             entity = EntityDependencies.ENTITY_DEPENDENCIES[superseded].get(EntityDependencies.ENTITY_NAME)
             MigrationGuide.CURRENT_ENTITY = entity
@@ -174,9 +178,11 @@ class MigrationGuide(object):
                                                                                 Constants.REPORT_COLUMNS, md_path)
                 new_property_doc, new_info = MigrationGuide.__read_property_doc(superseded_md_path,
                                                                                 Constants.REPORT_COLUMNS, md_path)
-                changed_properties, changed_info = MigrationGuide.__changed_properties(old_property_doc, old_info,
-                                                                                       new_property_doc, new_info)
-                MigrationGuide.__merge_changed_properties(migration_guide, changed_properties,
+                breaking_changes, \
+                    changed_properties, \
+                    changed_info = MigrationGuide.__changed_properties(old_property_doc, old_info,
+                                                                       new_property_doc, new_info)
+                MigrationGuide.__merge_changed_properties(migration_guide, breaking_changes, changed_properties,
                                                           changed_info, superseded_md_path)
             MigrationGuide.CURRENT_ENTITY = ''  # reset
 
@@ -196,7 +202,8 @@ class MigrationGuide(object):
 
     @staticmethod
     def __changed_properties(old_property_doc: dict[str, str], old_info: dict[str, str],
-                             new_property_doc: dict[str, str], new_info: dict[str, str]) -> Tuple[list[str], list[str]]:
+                             new_property_doc: dict[str, str], new_info: dict[str, str]) -> Tuple[list[str], list[str], list[str]]:
+        breaking = []
         lines = []
         info_lines = []
         for key, n_info in new_info.items():
@@ -205,6 +212,10 @@ class MigrationGuide(object):
                 info_lines.extend([f'* Changed {key}',
                                    f'  * Old {key}: _{o_info}_',
                                    f'  * New {key}: **_{n_info}_**', ''])
+        for key, old_doc in old_property_doc.items():
+            new_doc = new_property_doc.get(key, '')
+            if not new_doc:
+                MigrationGuide.__format_changed_property_and_append(breaking, old_doc, MigrationGuide.BREAKING_CHANGE)
         for key, new_doc in new_property_doc.items():
             old_doc = old_property_doc.get(key, '')
             if old_doc and old_doc != new_doc:
@@ -217,19 +228,30 @@ class MigrationGuide(object):
                 else:
                     status = 'Added property'
             if status:
-                parts = new_doc.split('|')
-                change_doc = [parts[i + 1] for i in MigrationGuide.HEADER_IDS]
-                change_doc.append(status)
-                lines.append('|' + '|'.join(change_doc) + '|')
+                MigrationGuide.__format_changed_property_and_append(lines, new_doc, status)
+        breaking = MigrationGuide.__add_table_header_if_not_empty(breaking)
+
+        lines = MigrationGuide.__add_table_header_if_not_empty(lines)
+        return breaking, lines, info_lines
+
+    @staticmethod
+    def __add_table_header_if_not_empty(lines: list[str]) -> list[str]:
         if lines:
             change_doc = [Constants.REPORT_COLUMNS[i] for i in MigrationGuide.HEADER_IDS]
             change_doc.append('Migration/Recommendation')
             lines = ['|' + '|'.join(change_doc) + '|', ('|' + '|'.join(['-----'] * len(change_doc)) + '|'), *lines]
-        return lines, info_lines
+        return lines
+
+    @staticmethod
+    def __format_changed_property_and_append(lines: list[str], new_or_old_doc_line: str, status: str):
+        parts = new_or_old_doc_line.split('|')
+        change_doc = [parts[i + 1] for i in MigrationGuide.HEADER_IDS]
+        change_doc.append(status)
+        lines.append('|' + '|'.join(change_doc) + '|')
 
     @staticmethod
     def __deprecated_superseded_by(new_property_doc_row: str) -> str:
-        status = 'Deprecated'
+        status = ''
         cells = new_property_doc_row.split('|')
         idx_description = MigrationGuide.HEADER_IDS[3]+1
         if len(cells) > idx_description:
@@ -239,13 +261,15 @@ class MigrationGuide(object):
                 if ssb[-1] in ['.', ';', '-', ':']:
                     ssb = ssb[:-1]
                 if ssb:
-                    status = f'**_{status}_: {MigrationGuide.SUPERSEDED_BY} property "{ssb}**"'
+                    status = f'**_Deprecated_: {MigrationGuide.SUPERSEDED_BY} property "{ssb}**"'
+            elif cells[idx_description].startswith(Constants.DEPRECATED):
+                status = 'Deprecated'
         return status
 
     @staticmethod
     def __details_what_changed(old_doc: str, new_doc: str) -> str:
-        old_cells = old_doc.split('|')
-        new_cells = new_doc.split('|')
+        old_cells = old_doc.replace(Constants.STRIKE, '').split('|')
+        new_cells = new_doc.replace(Constants.STRIKE, '').split('|')
         changes = [
             label
             for i, label in enumerate(Constants.REPORT_COLUMNS)
@@ -257,6 +281,10 @@ class MigrationGuide(object):
             for i, change in enumerate(changes):
                 if change == Constants.REPORT_COLUMNS[1]:
                     changes[i] = 'Included Schema Fragment Version'  # swap misleading 'Parent Type
+        if status := MigrationGuide.__deprecated_superseded_by(new_doc.replace(Constants.STRIKE, '')):
+            return status
+        if Constants.REPORT_COLUMNS[0] in changes and Constants.REPORT_COLUMNS[6] in changes:
+            changes[0] = 'Relationship Targets'
         return 'Changes in: ' + ', '.join(changes)
 
     @staticmethod
@@ -285,7 +313,8 @@ class MigrationGuide(object):
                         and parts[1].strip() != MigrationGuide.HEADER_NMS[0]
                 ):
                     line = MigrationGuide.__adjust_relative_path(line, er_path) if er_path else line
-                    result[parts[1]] = line
+                    key = ' '.join(parts[1].replace(Constants.STRIKE, '').split(' ')[:3])
+                    result[key] = line
             elif line.startswith(f'# {MigrationGuide.CURRENT_ENTITY}') and not description_found:
                 info['Description'] = (
                     'No description.'
@@ -314,12 +343,12 @@ class MigrationGuide(object):
         return ']('.join(result)
 
     @staticmethod
-    def __merge_changed_properties(mig_md_path: str, changed_properties: list[str], info_changed: list[str],
-                                   superseded_md_path: str):
+    def __merge_changed_properties(mig_md_path: str, breaking_changes: list[str], changed_properties: list[str],
+                                   info_changed: list[str], superseded_md_path: str):
         if not os.path.isfile(mig_md_path):
             return
         if mig_lines := Utility.load_md(mig_md_path):
-            schema_changes = MigrationGuide.__schema_changes_section(changed_properties, mig_lines)
+            schema_changes = MigrationGuide.__schema_changes_section(breaking_changes, changed_properties, mig_lines)
             # now merge
             new_mig_lines = MigrationGuide.__merge_schema_changes(mig_lines, schema_changes, info_changed)
             new_mig_lines = new_mig_lines or mig_lines  # if merge did not succeed, keep old report
@@ -370,23 +399,33 @@ class MigrationGuide(object):
         return new_mig_lines
 
     @staticmethod
-    def __schema_changes_section(changed_properties: list[str], mig_lines: list[str]) -> list[str]:
+    def __schema_changes_section(breaking: list[str], changed_properties: list[str], mig_lines: list[str]) -> list[str]:
         new_changes = {}
         table = []
-        for _, new_line in enumerate(changed_properties, start=2):
-            parts = new_line.split('|')
-            new_changes[parts[1]] = new_line
-        old_changes, info = MigrationGuide.__read_property_doc(mig_lines, MigrationGuide.HEADER_NMS)
-        for key, new_line in new_changes.items():
-            if key in old_changes and not MigrationGuide.OVERWRITE_MIGRATION_GUIDES:
-                table.append(old_changes[key])
-            else:
-                table.append(new_line)
+        if breaking:
+            table.extend(MigrationGuide.BREAKING_CHANGE_WARNING)
+            MigrationGuide.__append_table(breaking, mig_lines, new_changes, table)
+            table.extend(MigrationGuide.BACK_TO_TOC)
+            new_changes = {}  # reset
+        MigrationGuide.__append_table(changed_properties, mig_lines, new_changes, table)
         if not table:
             table.append(MigrationGuide.NO_SCHEMA_CHANGES)
         else:
             table.extend(MigrationGuide.BACK_TO_TOC)
         return table
+
+    @staticmethod
+    def __append_table(changed_or_breaking_properties: list[str], previous_mig_lines: list[str], new_changes: dict,
+                       table: list[str]):
+        for _, new_line in enumerate(changed_or_breaking_properties, start=2):
+            parts = new_line.split('|')
+            new_changes[parts[1]] = new_line
+        old_changes, _ = MigrationGuide.__read_property_doc(previous_mig_lines, MigrationGuide.HEADER_NMS)
+        for key, new_line in new_changes.items():
+            if key in old_changes and not MigrationGuide.OVERWRITE_MIGRATION_GUIDES:
+                table.append(old_changes[key])
+            else:
+                table.append(new_line)
 
 
 class ReferenceValueChanges(object):
@@ -451,8 +490,8 @@ class ReferenceValueChanges(object):
                 description = old_value.get('Description', 'No Description'). \
                     replace('\n', ' ').replace('\t', ' ').replace('|', '&#124;')
                 result[key] = [key.replace(Constants.MANIFEST_SRN_NAMESPACE, 'partition-id'),
-                               f'~~{name}~~',
-                               f'~~{description}~~',
+                               f'{Constants.STRIKE}{name}{Constants.STRIKE}',
+                               f'{Constants.STRIKE}{description}{Constants.STRIKE}',
                                status]
 
     def __additions_and_changes(self, new_dict: dict, old_dict: dict, result: dict):
@@ -850,6 +889,6 @@ if __name__ == '__main__':
     # MigrationGuide('osdu:wks:work-product-component--FormationIntegrityTest:1.1.0', 'osdu:wks:work-product-component--FormationIntegrityTest:1.2.0')
     # MigrationGuide.update_guide('work-product-component--FormationIntegrityTest.1.1.0',
     #                             'C:\\Users\\gehrmann\\git_repos\\PyCharm\\osdu-schema\\E-R\\work-product-component\\FormationIntegrityTest.1.1.0.md', True)
-    MigrationGuide.update_guide('abstract--AbstractWPCGroupType.1.1.0',
-                                'C:\\Users\\gehrmann\\git_repos\\PyCharm\\osdu-schema\\E-R\\abstract\\AbstractWPCGroupType.1.1.0.md')
+    MigrationGuide.update_guide('work-product-component--DataQuality.1.3.0',
+                                'C:\\Users\\gehrmann\\git_repos\\PyCharm\\osdu-schema\\E-R\\work-product-component\\DataQuality.1.3.0.md')
     # ChangeReport.update_change_report_links()

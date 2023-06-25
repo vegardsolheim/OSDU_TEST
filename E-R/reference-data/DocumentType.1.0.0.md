@@ -121,6 +121,8 @@ A piece of printed or electronic material containing communication or evidence t
 
 * Status: Published
 * Governance: LOCAL
+* This list is curated and governed by PPDM under the name(s): PPDM List Name "**Document Type**", PPDM Table Name "**R_ITEM_CATEGORY**"
+  * [PPDM Association "Document_Type" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Document_Type)
 * The table below shows all 27 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [DocumentType](../../ReferenceValues/Manifests/reference-data/LOCAL/DocumentType.1.0.0.json).
 * Link to the reference value workbook for &rarr; [DocumentType.1.0.0.xlsx](../../ReferenceValues/Published/DocumentType.1.0.0.xlsx).
@@ -166,6 +168,7 @@ A piece of printed or electronic material containing communication or evidence t
 | Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
 | Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.3.0](../work-product-component/DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
+| Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [Document.1.0.0](../work-product-component/Document.1.0.0.md) | DocumentTypeID | one |  |
 | Referred to by | [Document.1.1.0](../work-product-component/Document.1.1.0.md) | DocumentTypeID | one |  |
 | Referred to by | [Document.1.2.0](../work-product-component/Document.1.2.0.md) | DocumentTypeID | one |  |

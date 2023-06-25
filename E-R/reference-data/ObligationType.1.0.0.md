@@ -121,6 +121,8 @@ An article or clause [OSDU calls this Obligation Type] that introduces a conditi
 
 * Status: Published
 * Governance: LOCAL
+* This list is curated and governed by PPDM under the name(s): PPDM Alias/Alternate Name "**Contract Clause Type**", PPDM List Name "**Contract Provision Condition**", PPDM Table Name "**R_CONT_PROVISION_TYPE**"
+  * [PPDM Association "" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=)
 * The table below shows all 20 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [ObligationType](../../ReferenceValues/Manifests/reference-data/LOCAL/ObligationType.1.0.0.json).
 * Link to the reference value workbook for &rarr; [ObligationType.1.0.0.xlsx](../../ReferenceValues/Published/ObligationType.1.0.0.xlsx).
@@ -161,6 +163,7 @@ An article or clause [OSDU calls this Obligation Type] that introduces a conditi
 | Referred to by | [Agreement.1.1.0](../master-data/Agreement.1.1.0.md) | Terms[].ObligationTypeID | many (as array) |  |
 | Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.3.0](../work-product-component/DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
+| Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
 | Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
