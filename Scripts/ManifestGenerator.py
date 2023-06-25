@@ -52,7 +52,7 @@ class RvConstants(object):
     CRS_CT = 'CRS_CT'
     CHANGE_LOGS = 'ChangeLogs'
     COMPARE_TO_AREA = 'CompareToArea'
-    ROOT = Constants.SCHEMA_ROOT  # os.path.abspath(os.path.dirname(__file__))
+    ROOT = Constants.SCHEMA_ROOT
     MANIFEST_KIND = 'osdu:wks:Manifest:1.0.0'  # the schema version of the Manifest
     REFERENCE_DATA = 'ReferenceData'
     REF_DATA = 'reference-data'
@@ -124,6 +124,8 @@ class RvConstants(object):
     SPELL = None
     YOUNGEST_COMMIT = 'youngest_commit'
     TYPE_MAPPINGS_PATH = 'TypeMappings.json'
+    OSDU = 'OSDU'
+    ALIAS_NAME = 'AliasName'
     PPDM_URL_MAPPINGS_PATH = 'PPDM-URL-Mappings.json'
     CHANGE_LOG = 'ChangeLog'
     SYS_LAST_UPDATED = 'LastUpdated'
@@ -133,6 +135,7 @@ class RvConstants(object):
     REGENERATE = 'Regenerate'
     CHANGES_SINCE = 'Changes since:'
     PPDM_URL_NOTE = 'PPDM Association URL<br>_(Requires a PPDM member or guest account)_'
+    PPDM_URL_NOTE_FMT = 'PPDM Association "{}" URL _(Requires a PPDM member or guest account)_'
     PPDM_URL_EXT = 'PPDM Reference'
     __LAST_UPD = datetime.datetime.now(timezone.utc)
 
@@ -216,6 +219,41 @@ class RvConstants(object):
             if key != 'No PPDM Table':
                 RvConstants.__merge_one_mapping_into_mappings(mapping, mappings)
         Utility.save_json(mappings, path, sort_keys=True)
+
+    @staticmethod
+    def is_under_ppdm_governance(list_name: str) -> list[str]:
+        response = []
+        path = os.path.join(Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES,
+                            RvConstants.RESOURCES, RvConstants.TYPE_MAPPINGS_PATH)
+        mappings = Utility.load_json(path) if os.path.exists(path) else {}
+        path = os.path.join(Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES,
+                            RvConstants.RESOURCES, RvConstants.PPDM_URL_MAPPINGS_PATH)
+        url_mappings = Utility.load_json(path) if os.path.exists(path) else {}
+        ppdm_urls = []
+        ppdm_names = []
+        for ppdm_list_name, val_dict in mappings.items():
+            names = val_dict.get(RvConstants.OSDU, '').split('|')
+            alias = val_dict.get(RvConstants.ALIAS_NAME, '')
+            if list_name in names and alias:
+                ppdm_names.append(f'{alias} "**{ppdm_list_name}**"')
+                for entity_version, urls in url_mappings.items():
+                    if Constants.entity_name_from_entity_version(entity_version) == list_name:
+                        for url in urls:
+                            if url not in ppdm_urls:
+                                if '=' in url:
+                                    name = url.split('=')[-1]
+                                else:
+                                    name = url.split('/')[-1].replace('.aspx', '')
+                                note = RvConstants.PPDM_URL_NOTE_FMT.format(name)
+                                link = f'[{note}]({url})'
+                                if link not in ppdm_urls:
+                                    ppdm_urls.append(link)
+        if ppdm_names:
+            names = ', '.join(sorted(ppdm_names, key=str.casefold))
+            response.append(f'* This list is curated and governed by PPDM under the name(s): {names}')
+            for link in ppdm_urls:
+                response.append(f'  * {link}')
+        return response
 
     @staticmethod
     def __merge_one_mapping_into_mappings(one_mapping: dict, mappings: dict):
@@ -823,7 +861,7 @@ class PPDMWorkbook(object):
                             self.parent_property = value
                             self.parent_property_set = True
                         elif key in [self.PPDM_NAME, self.PPDM_TBL_NAME, self.ALTERNATE_NAME]:
-                            mapping[value] = {'AliasName': self.PPDM_CONTEXT[key], 'OSDU': self.osdu_entity_type_name}
+                            mapping[value] = {RvConstants.ALIAS_NAME: self.PPDM_CONTEXT[key], 'OSDU': self.osdu_entity_type_name}
                         break
         self.parent_property = (
             f'{self.entity_type_name}ID'
