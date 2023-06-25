@@ -131,6 +131,8 @@ The general or specific description of the material used to make tubular goods (
 
 * Status: Published
 * Governance: OPEN
+* This list is curated and governed by PPDM under the name(s): PPDM Alias/Alternate Name "**Material Type**", PPDM List Name "**Tubular Material Type**"
+  * [PPDM Association "" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=)
 * The table below shows all 42 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [TubularMaterialType](../../ReferenceValues/Manifests/reference-data/OPEN/TubularMaterialType.1.0.0.json).
 * Link to the reference value workbook for &rarr; [TubularMaterialType.1.0.0.xlsx](../../ReferenceValues/Published/TubularMaterialType.1.0.0.xlsx).

@@ -131,6 +131,8 @@ A traditional, commonly accepted, scheme to categorize wells by the general degr
 
 * Status: Published
 * Governance: OPEN
+* This list is curated and governed by PPDM under the name(s): PPDM List Name "**Lahee Class**", PPDM Table Name "**R_WELL_STATUS**"
+  * [PPDM Association "Lahee_Class" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Lahee_Class)
 * The table below shows all 10 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [LaheeClass](../../ReferenceValues/Manifests/reference-data/OPEN/LaheeClass.1.0.0.json).
 * Link to the reference value workbook for &rarr; [LaheeClass.1.0.0.xlsx](../../ReferenceValues/Published/LaheeClass.1.0.0.xlsx).

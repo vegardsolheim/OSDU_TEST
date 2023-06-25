@@ -133,6 +133,8 @@ The general type of drilling bit used to create a wellbore interval.
 
 * Status: Published
 * Governance: FIXED
+* This list is curated and governed by PPDM under the name(s): PPDM Alias/Alternate Name "**Bit Type**", PPDM List Name "**Drill Bit Type**", PPDM Table Name "**R_DRILL_BIT_TYPE**"
+  * [PPDM Association "Drill_Bit_Type" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Drill_Bit_Type)
 * The table below shows all 19 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [BitType](../../ReferenceValues/Manifests/reference-data/FIXED/BitType.1.0.1.json).
 * Link to the reference value workbook for &rarr; [BitType.1.0.1.xlsx](../../ReferenceValues/Published/BitType.1.0.1.xlsx).

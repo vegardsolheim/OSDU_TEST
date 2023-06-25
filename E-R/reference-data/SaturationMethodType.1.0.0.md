@@ -133,6 +133,8 @@ The method used to obtain the saturation measurement values, e.g., Dean Stark, R
 * **Note:** The example records refer to a newer schema version SaturationMethodType.1.0.1.
 * Status: Published
 * Governance: OPEN
+* This list is curated and governed by PPDM under the name(s): PPDM List Name "**Saturation Method**"
+  * [PPDM Association "Saturation_Method" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Saturation_Method)
 * The table below shows all 3 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [SaturationMethodType](../../ReferenceValues/Manifests/reference-data/OPEN/SaturationMethodType.1.0.1.json).
 * Link to the reference value workbook for &rarr; [SaturationMethodType.1.0.1.xlsx](../../ReferenceValues/Published/SaturationMethodType.1.0.1.xlsx).

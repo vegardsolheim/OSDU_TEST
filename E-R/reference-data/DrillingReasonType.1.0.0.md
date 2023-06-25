@@ -122,6 +122,8 @@ Used to describe the type of drilling reasons.
 
 * Status: Published
 * Governance: OPEN
+* This list is curated and governed by PPDM under the name(s): PPDM List Name "**Drilling Reason Type**"
+  * [PPDM Association "" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=)
 * The table below shows all 8 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [DrillingReasonType](../../ReferenceValues/Manifests/reference-data/OPEN/DrillingReasonType.1.0.0.json).
 * Link to the reference value workbook for &rarr; [DrillingReasonType.1.0.0.xlsx](../../ReferenceValues/Published/DrillingReasonType.1.0.0.xlsx).

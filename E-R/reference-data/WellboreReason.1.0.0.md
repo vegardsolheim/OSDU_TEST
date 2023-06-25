@@ -134,6 +134,8 @@ The reason why a Wellbore has been drilled.
 * **Note:** The example records refer to a newer schema version WellboreReason.1.0.1.
 * Status: Published
 * Governance: OPEN
+* This list is curated and governed by PPDM under the name(s): PPDM List Name "**Wellbore Reason**"
+  * [PPDM Association "Wellbore_Reason" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Wellbore_Reason)
 * The table below shows all 14 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [WellboreReason](../../ReferenceValues/Manifests/reference-data/OPEN/WellboreReason.1.0.1.json).
 * Link to the reference value workbook for &rarr; [WellboreReason.1.0.1.xlsx](../../ReferenceValues/Published/WellboreReason.1.0.1.xlsx).

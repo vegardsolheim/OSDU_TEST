@@ -132,6 +132,8 @@ A set of data quality rules to assess a specific aspect in the trustworthiness o
 
 * Status: Published
 * Governance: OPEN
+* This list is curated and governed by PPDM under the name(s): PPDM Alias/Alternate Name "**Data quality dimensions**", PPDM List Name "**Quality Data Rule Set**", PPDM Table Name "**R_PPDM_RULE_CLASS**"
+  * [PPDM Association "Quality_Data_Rule_Set" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Quality_Data_Rule_Set)
 * The table below shows all 9 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [DataRuleDimensionType](../../ReferenceValues/Manifests/reference-data/OPEN/DataRuleDimensionType.1.0.0.json).
 * Link to the reference value workbook for &rarr; [DataRuleDimensionType.1.0.0.xlsx](../../ReferenceValues/Published/DataRuleDimensionType.1.0.0.xlsx).
