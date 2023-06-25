@@ -122,6 +122,8 @@ The position on a seismic waveform where a reflection horizon is picked.
 
 * Status: Published
 * Governance: OPEN
+* This list is curated and governed by PPDM under the name(s): PPDM List Name "**Seismic Horizon Type**"
+  * [PPDM Association "Seismic_Horizon_Type" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Seismic_Horizon_Type)
 * The table below shows all 6 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [SeismicHorizonType](../../ReferenceValues/Manifests/reference-data/OPEN/SeismicHorizonType.1.0.1.json).
 * Link to the reference value workbook for &rarr; [SeismicHorizonType.1.0.1.xlsx](../../ReferenceValues/Published/SeismicHorizonType.1.0.1.xlsx).

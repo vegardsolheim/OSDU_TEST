@@ -131,6 +131,8 @@ Life Cycle [Facility State Type] is a set of major phases that are significant t
 
 * Status: Published
 * Governance: OPEN
+* This list is curated and governed by PPDM under the name(s): PPDM Alias/Alternate Name "**Life Cycle Phases**", PPDM List Name "**Life Cycle**", PPDM Table Name "**R_WELL_STATUS**"
+  * [PPDM Association "Life_Cycle" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Life_Cycle)
 * The table below shows all 5 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [FacilityStateType](../../ReferenceValues/Manifests/reference-data/OPEN/FacilityStateType.1.0.0.json).
 * Link to the reference value workbook for &rarr; [FacilityStateType.1.0.0.xlsx](../../ReferenceValues/Published/FacilityStateType.1.0.0.xlsx).

@@ -121,6 +121,8 @@ The definition of north in a spatial reference survey. A reference table identif
 
 * Status: Published
 * Governance: OPEN
+* This list is curated and governed by PPDM under the name(s): PPDM Alias/Alternate Name "**Azimuth Reference Type**", PPDM List Name "**Reference North**", PPDM Table Name "**R_NORTH**"
+  * [PPDM Association "Reference_North" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Reference_North)
 * The table below shows all 12 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [AzimuthReferenceType](../../ReferenceValues/Manifests/reference-data/OPEN/AzimuthReferenceType.1.0.0.json).
 * Link to the reference value workbook for &rarr; [AzimuthReferenceType.1.0.0.xlsx](../../ReferenceValues/Published/AzimuthReferenceType.1.0.0.xlsx).

@@ -132,6 +132,9 @@ Profile Type [Well Profile Type, Wellbore Trajectory Type] is the general geomet
 
 * Status: Published
 * Governance: OPEN
+* This list is curated and governed by PPDM under the name(s): PPDM Alias/Alternate Name "**Profile Type**", PPDM Alias/Alternate Name "**Wellbore Trajectory Type**", PPDM List Name "**Well Profile Type**", PPDM Table Name "**R_WELL_PROFILE_TYPE**", PPDM Table Name "**R_WELL_STATUS**"
+  * [PPDM Association "Well_Profile_Type" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Well_Profile_Type)
+  * [PPDM Association "Well_Status_Classification" URL _(Requires a PPDM member or guest account)_](https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/PPDM/Well_Status_Classification.aspx)
 * The table below shows all 11 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [WellboreTrajectoryType](../../ReferenceValues/Manifests/reference-data/OPEN/WellboreTrajectoryType.1.0.0.json).
 * Link to the reference value workbook for &rarr; [WellboreTrajectoryType.1.0.0.xlsx](../../ReferenceValues/Published/WellboreTrajectoryType.1.0.0.xlsx).

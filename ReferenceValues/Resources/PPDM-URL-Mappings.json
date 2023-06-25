@@ -1,7 +1,4 @@
 {
-  "": [
-    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Seismic_Velocity_Direction_Type"
-  ],
   "AdditiveRole.1.0.0": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Additive_Role"
   ],
@@ -20,26 +17,14 @@
   "BasinType.1.0.0": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Basin_Type"
   ],
-  "BitType.1.0.0": [
-    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Drill_Bit_Type"
-  ],
   "BitType.1.0.1": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Drill_Bit_Type"
   ],
   "CalculationMethodType.1.0.0": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Directional_Survey_Compute_Method"
   ],
-  "CompressionMethod.1.0.0": [
-    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Compression_Method"
-  ],
-  "CompressionMethodType.1.0.0": [
-    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Compression_Method"
-  ],
   "ConventionalCoreType.1.0.1": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Conventional_Core_Type"
-  ],
-  "CorePreservationType.1.0.0": [
-    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Core_Preservation_Method"
   ],
   "CorePreservationType.1.0.1": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Core_Preservation_Method"
@@ -55,12 +40,6 @@
   ],
   "FacilityStateType.1.0.0": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Life_Cycle"
-  ],
-  "GeoPoliticalEntityType.1.0.1": [
-    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Area"
-  ],
-  "GrainDensityMeasurementType.1.0.0": [
-    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Grain_Density_Measurement_Type"
   ],
   "GrainDensityMeasurementType.1.0.1": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Grain_Density_Measurement_Type"
@@ -82,9 +61,6 @@
   ],
   "OrganisationType.1.0.0": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Organization_Type"
-  ],
-  "PerforationGunPhasingType.1.0.0": [
-    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Perforation_Phase"
   ],
   "PerforationGunPhasingType.1.0.1": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Perforation_Phase"
@@ -111,17 +87,11 @@
   "SeismicEnergySourceType.1.0.1": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Seismic_Energy_Source_Type"
   ],
-  "SeismicFaultType.1.0.0": [
-    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Seismic_Fault_Type"
-  ],
   "SeismicFaultType.1.0.1": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Seismic_Fault_Type"
   ],
   "SeismicGeometryType.1.0.2": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Seismic_Geometry_Type"
-  ],
-  "SeismicHorizonType.1.0.0": [
-    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Seismic_Horizon_Type"
   ],
   "SeismicHorizonType.1.0.1": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Seismic_Horizon_Type"
@@ -153,9 +123,6 @@
   "VerticalMeasurementPath.1.0.1": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Well_Depth_Measurement_Type"
   ],
-  "VerticalMeasurementType.1.0.1": [
-    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Well_Datum_Type"
-  ],
   "VerticalMeasurementType.1.0.2": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Well_Datum_Type"
   ],
@@ -186,9 +153,6 @@
   "WellRole.1.0.0": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Well_Role",
     "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/PPDM/Well_Status_Classification.aspx"
-  ],
-  "WellboreReason.1.0.0": [
-    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Wellbore_Reason"
   ],
   "WellboreReason.1.0.1": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Wellbore_Reason"

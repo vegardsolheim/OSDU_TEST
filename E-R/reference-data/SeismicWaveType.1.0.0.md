@@ -123,6 +123,8 @@ The observed wave mode type in this trace data set (P, Sv, etc).
 * **Note:** The example records refer to a newer schema version SeismicWaveType.1.0.1.
 * Status: Published
 * Governance: OPEN
+* This list is curated and governed by PPDM under the name(s): PPDM List Name "**Seismic Wave Type**"
+  * [PPDM Association "Seismic_Wave_Type" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Seismic_Wave_Type)
 * The table below shows all 11 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [SeismicWaveType](../../ReferenceValues/Manifests/reference-data/OPEN/SeismicWaveType.1.0.1.json).
 * Link to the reference value workbook for &rarr; [SeismicWaveType.1.0.1.xlsx](../../ReferenceValues/Published/SeismicWaveType.1.0.1.xlsx).

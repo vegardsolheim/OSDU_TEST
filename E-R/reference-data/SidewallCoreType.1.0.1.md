@@ -132,6 +132,8 @@ A type of sidewall core based on the method of collection.
 
 * Status: Published
 * Governance: FIXED
+* This list is curated and governed by PPDM under the name(s): PPDM List Name "**Sidewall Core Type**"
+  * [PPDM Association "Sidewall_Core_Type" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Sidewall_Core_Type)
 * The table below shows all 5 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [SidewallCoreType](../../ReferenceValues/Manifests/reference-data/FIXED/SidewallCoreType.1.0.1.json).
 * Link to the reference value workbook for &rarr; [SidewallCoreType.1.0.1.xlsx](../../ReferenceValues/Published/SidewallCoreType.1.0.1.xlsx).

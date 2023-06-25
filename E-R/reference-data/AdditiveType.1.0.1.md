@@ -132,6 +132,8 @@ A liquid, solid or gaseous substance used to manipulate the function or properti
 
 * Status: Published
 * Governance: OPEN
+* This list is curated and governed by PPDM under the name(s): PPDM List Name "**Additive Type**", PPDM Table Name "**R_ADDITIVE_TYPE**"
+  * [PPDM Association "Additive_Type" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Additive_Type)
 * The table below shows all 55 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [AdditiveType](../../ReferenceValues/Manifests/reference-data/OPEN/AdditiveType.1.0.1.json).
 * Link to the reference value workbook for &rarr; [AdditiveType.1.0.1.xlsx](../../ReferenceValues/Published/AdditiveType.1.0.1.xlsx).

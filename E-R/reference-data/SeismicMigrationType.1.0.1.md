@@ -123,6 +123,8 @@ Methods to rearrange seismic information elements so that reflections and diffra
 
 * Status: Published
 * Governance: OPEN
+* This list is curated and governed by PPDM under the name(s): PPDM Alias/Alternate Name "**Seismic Migration Type**", PPDM List Name "**Seismic Migration Method**", PPDM Table Name "**R_SEIS_PROC_STEP_TYPE**"
+  * [PPDM Association "Seismic_Migration_Method" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Seismic_Migration_Method)
 * The table below shows all 16 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [SeismicMigrationType](../../ReferenceValues/Manifests/reference-data/OPEN/SeismicMigrationType.1.0.1.json).
 * Link to the reference value workbook for &rarr; [SeismicMigrationType.1.0.1.xlsx](../../ReferenceValues/Published/SeismicMigrationType.1.0.1.xlsx).
