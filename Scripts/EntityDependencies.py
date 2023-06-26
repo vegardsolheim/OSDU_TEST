@@ -27,6 +27,10 @@ class EntityDependencies(object):
     CARDINALITY = 'cardinality'
     IS_DEPRECATED = 'isDeprecated'
     MAIN_DOMAIN = 'MainDomain'
+    # PreferredSchemaVersion keys
+    MAX_KIND_VER = 'MaximumKindVersion'
+    MIN_KIND_VER = 'MinimumKindVersion'
+    PRF_KIND_VER = 'PreferredKindVersion'
 
     def __init__(self):
         if EntityDependencies.ENTITY_DEPENDENCIES is None:
@@ -301,6 +305,53 @@ class EntityDependencies(object):
                                EntityDependencies.ENTITY_GROUP: dep.get(EntityDependencies.ENTITY_GROUP, ''),
                                Constants.SYS_KIND: dep.get(Constants.SYS_KIND)}
         return [result[key] for key in sorted(result.keys(), key=str.casefold)]
+
+    @staticmethod
+    def preferred_schema_version_defaults(default=None) -> dict[dict]:
+        if default is None:
+            default = {}
+        if not EntityDependencies.ENTITY_DEPENDENCIES:
+            EntityDependencies()
+        for key, dep in EntityDependencies.ENTITY_DEPENDENCIES.items():
+            group_type = dep.get(EntityDependencies.ENTITY_GROUP, '')
+            if group_type in Constants.NO_SYSTEM_PROPERTIES_GROUP_TYPES and group_type != Constants.CONTENT:
+                continue
+            if kind := dep.get(Constants.SYS_KIND):
+                max_kind = ''
+                name = kind.split(':')[2].split(Constants.SEPARATOR_UNESCAPED)[-1]
+                ei = EntityInfo.from_kind(kind)
+                major_v = ei.major_version
+                major = f'{":".join(kind.split(":")[:-1])}:{major_v}.'
+                preferred_schema_version = default.get(major, {})
+                minor_v = ei.minor_version * 100000 + ei.patch_version
+                if superseded_kind := EntityDependencies.ENTITY_DEPENDENCIES.get(dep.get(Constants.SUPERSEDED_BY, ''),
+                                                                                 {}).get(Constants.SYS_KIND):
+                    s_ei = EntityInfo.from_kind(superseded_kind)
+                    if s_ei.major_version != major_v:
+                        continue  # breaking changes, major version different
+                    s_minor_v = int(s_ei.minor_version) * 100000 + int(s_ei.patch_version)
+                    if s_minor_v > minor_v:
+                        max_kind = superseded_kind
+                if min_kind := preferred_schema_version.get(EntityDependencies.MIN_KIND_VER):
+                    m_ei = EntityInfo.from_kind(min_kind)
+                    if m_ei.major_version != major_v:
+                        continue  # breaking changes, major version different
+                    m_minor_v = m_ei.minor_version * 100000 + m_ei.patch_version
+                    if minor_v < m_minor_v:
+                        min_kind = kind
+                if not min_kind:
+                    min_kind = kind
+                if not max_kind:
+                    max_kind = kind
+                preferred_schema_version['Code'] = major
+                preferred_schema_version['Name'] = name
+                preferred_schema_version['Description'] = f'Minimum, maximum and preferred schema version ' \
+                                                          f'(also known as kind) for {major}.'
+                preferred_schema_version[EntityDependencies.PRF_KIND_VER] = max_kind
+                preferred_schema_version[EntityDependencies.MAX_KIND_VER] = max_kind
+                preferred_schema_version[EntityDependencies.MIN_KIND_VER] = min_kind
+                default[major] = preferred_schema_version
+        return default
 
     @staticmethod
     def update_proposal_commands_for_fragment(fragment_to_update: str, increment='minor', status='Pending') -> list[str]:

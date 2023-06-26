@@ -23,10 +23,11 @@ from Scripts.UserGuide import ValidateInternalLinks, Glossary, UsageGuide
 from Scripts.Utility import Utility
 from Scripts.MarkdownJsonFragmentMerger import MarkdownJsonFragmentMerger
 from Scripts.GenerateProposedReferenceValueWorkbooks import GenerateProposedReferenceValueWorkbooks
+from Scripts.PreferredSchemaVersion import PreferredSchemaVersion
 from Scripts.ReferenceDataOrphanCheck import ReferenceDataOrphanCheck
 from Scripts.SchemaUpgradeConfiguration import SchemaUpgradeConfiguration, SchemaUpgradeReferenceCatalog
 from Scripts.SchemaUpgradeConfigurationTester import SchemaUpgradeTester
-from Scripts.ManifestGenerator import ManifestGenerator
+from Scripts.ManifestGenerator import ManifestGenerator, WorkbookReader
 from Scripts.SchemaServiceBootstrapper import SchemaServiceBootstrapper
 from Scripts.ItemsRequiringUpdates import ItemsRequiringUpdates
 
@@ -468,11 +469,9 @@ class OsduApp(wx.Frame):
         self.__populate_widget_function_lookup(m_widget, self.__report_active_entities,
                                                f'Function "{label}"\n{c_hlp}')
 
-        label = 'Report non-deprecated preferred (latest) and minimum schema version number'
-        c_hlp = 'Create a sorted list of group-type--IndividualType for all ' \
-                'schemas, which have not been superseded by higher versions. ' \
-                'The text output is | separated and can be used to populate the ' \
-                'PreferredSchemaVersion reference-data workbook.'
+        label = 'Update PreferredSchemaVersions.1.0.0 with defaults'
+        c_hlp = 'Create default content for osdu:wks:reference-data--PreferredSchemaVersions:1.0.0 ' \
+                'with preferred (latest), maximum (latest) and minimum schema version numbers.'
         m_widget = functions_menu.Append(wx.ID_ANY, label, c_hlp)
         self.__populate_widget_function_lookup(m_widget, self.__report_active_entities_preferred,
                                                f'Function "{label}"\n{c_hlp}')
@@ -845,19 +844,7 @@ class OsduApp(wx.Frame):
 
     @staticmethod
     def __report_active_entities_preferred(mid):
-        EntityDependencies.reset()
-        EntityDependencies()
-        lns = ['']
-        for g_t in EntityDependencies.list_active_entities():
-            if kind := g_t.get(Constants.SYS_KIND):
-                name = kind.split(':')[2]
-                major_v = kind.split(':')[-1].split('.')[0]
-                major = ':'.join(kind.split(':')[:-1]) + ':' + major_v
-                description = f'Minimum and preferred version for {major}'
-                minimum = f'{major}.0.0'
-                lns.append(f'{name}|{description}|{major}|{minimum}|{kind}')
-        lns.append('')
-        Logger.WIDGET.AppendText('\n'.join(lns))
+        PreferredSchemaVersion()
 
     @staticmethod
     def __report_superseded_types(mid):
