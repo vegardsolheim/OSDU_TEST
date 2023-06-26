@@ -1397,7 +1397,7 @@
           "osdu:wks:master-data--Reservoir:1.0.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
-              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
             }
           ],
           "osdu:wks:master-data--ReservoirSegment:0.0.0": [
@@ -1409,7 +1409,7 @@
           "osdu:wks:master-data--ReservoirSegment:1.0.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
-              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
             }
           ],
           "osdu:wks:master-data--Rig:1.0.0": [
@@ -2189,7 +2189,7 @@
           "osdu:wks:work-product-component--InPlaceVolumes:1.0.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
-              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
             }
           ],
           "osdu:wks:work-product-component--LocalBoundaryFeature:1.0.0": [
@@ -2375,7 +2375,7 @@
           "osdu:wks:work-product-component--ReservoirModelScenario:1.0.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
-              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
             }
           ],
           "osdu:wks:work-product-component--RockFluidOrganizationInterpretation:1.0.0": [
@@ -3051,8 +3051,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA c6b6d22e.",
-        "CommitDate": "2023-06-23T16:18:08+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA b4124adf.",
+        "CommitDate": "2023-06-26T15:56:43+00:00"
       }
     },
     {
