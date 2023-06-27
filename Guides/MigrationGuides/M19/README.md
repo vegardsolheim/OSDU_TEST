@@ -96,6 +96,8 @@
 * Two additional coordinate reference systems for California zone VIII (NAD27), [CoordinateReferenceSystem:1.1.0](reference-data--CoordinateReferenceSystem.1.1.0.md)
 * One additional value and revised descriptions for [DataRulePurposeType:1.0.0](reference-data--DataRulePurposeType.1.0.0.md)
 * Revised descriptions for [OSDUJsonExtensions:1.0.0](reference-data--OSDUJsonExtensions.1.0.0.md)
+* OSDU style codes and spelling mistake fixes for [ResourceLifecycleStatus:1.0.0](reference-data--ResourceLifecycleStatus.1.0.0.md); capitalized codes are deprecated and superseded.
+* Deprecations of capitalized R1 codes for [ResourceCurationStatus:1.0.0](reference-data--ResourceCurationStatus.1.0.0.md)
 * PPDM adoption: [SaturationMethodType:1.0.1](reference-data--SaturationMethodType.1.0.0.md)
 * PPDM patch revisions for [SaturationMethodType:1.0.2](reference-data--SeismicGeometryType.1.0.1.md)
 * Now referring to TubularSectionType [TubularComponentType:1.1.0](reference-data--TubularComponentType.1.0.0.md)
