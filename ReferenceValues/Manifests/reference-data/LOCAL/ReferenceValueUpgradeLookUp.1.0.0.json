@@ -6356,6 +6356,77 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:reference-data--ReferenceValueUpgradeLookUp:ResourceCurationStatus",
+      "kind": "osdu:wks:reference-data--ReferenceValueUpgradeLookUp:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Code": "ResourceCurationStatus",
+        "Description": "Reference value upgrade look-up table and usage references for ResourceCurationStatus.",
+        "IsComplexUpgrade": false,
+        "LookUp": {
+          "{{NAMESPACE}}:reference-data--ResourceCurationStatus:CREATED:": {
+            "SupersededBy": "{{NAMESPACE}}:reference-data--ResourceCurationStatus:Created:"
+          },
+          "{{NAMESPACE}}:reference-data--ResourceCurationStatus:CURATED:": {
+            "SupersededBy": "{{NAMESPACE}}:reference-data--ResourceCurationStatus:Curated:"
+          },
+          "{{NAMESPACE}}:reference-data--ResourceCurationStatus:CURATING:": {
+            "SupersededBy": "{{NAMESPACE}}:reference-data--ResourceCurationStatus:Curating:"
+          }
+        },
+        "Name": "ResourceCurationStatus",
+        "UsingKinds": {
+          "osdu:wks:dataset--GenericDataset:1.0.0": [
+            {
+              "Path": "data.ResourceCurationStatus",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
+          ],
+          "osdu:wks:master-data--GenericMasterData:1.0.0": [
+            {
+              "Path": "data.ResourceCurationStatus",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
+          ],
+          "osdu:wks:reference-data--GenericReferenceData:1.0.0": [
+            {
+              "Path": "data.ResourceCurationStatus",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
+          ],
+          "osdu:wks:work-product--GenericWorkProduct:1.0.0": [
+            {
+              "Path": "data.ResourceCurationStatus",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
+          ],
+          "osdu:wks:work-product-component--GenericWorkProductComponent:1.0.0": [
+            {
+              "Path": "data.ResourceCurationStatus",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
+          ]
+        },
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA 8ed0b2bc.",
+        "CommitDate": "2023-06-27T06:18:14+00:00"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:reference-data--ReferenceValueUpgradeLookUp:ResourceLifecycleStatus",
       "kind": "osdu:wks:reference-data--ReferenceValueUpgradeLookUp:1.0.0",
       "acl": {

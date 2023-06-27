@@ -75,9 +75,9 @@
     "ResourceHostRegionIDs": [
       "namespace:reference-data--OSDURegion:AWSEastUSA:"
     ],
-    "ResourceCurationStatus": "namespace:reference-data--ResourceCurationStatus:CREATED:",
+    "ResourceCurationStatus": "namespace:reference-data--ResourceCurationStatus:Created:",
     "ResourceLifecycleStatus": "namespace:reference-data--ResourceLifecycleStatus:Loading:",
-    "ResourceSecurityClassification": "namespace:reference-data--ResourceSecurityClassification:RESTRICTED:",
+    "ResourceSecurityClassification": "namespace:reference-data--ResourceSecurityClassification:Public:",
     "Source": "Example Data Source",
     "ExistenceKind": "namespace:reference-data--ExistenceKind:Prototype:",
     "Datasets": [
@@ -351,7 +351,7 @@
     "Model": "Example Model",
     "SerialNumber": "Example SerialNumber",
     "SectionTypeID": "namespace:reference-data--SectionType:Casing:",
-    "TubularComponentTypeID": "namespace:reference-data--TubularComponentType:AdjustableUnion:",
+    "TubularComponentTypeID": "namespace:reference-data--TubularComponentType:Launcher:",
     "TubularComponentMaterialTypeID": "namespace:reference-data--MaterialType:Water:",
     "TubularComponentTubingGradeID": "namespace:reference-data--TubularComponentGrade:CRAC27612515Cr60Ni16Mo:",
     "TubularComponentTubingGradeStrength": 12345.6,

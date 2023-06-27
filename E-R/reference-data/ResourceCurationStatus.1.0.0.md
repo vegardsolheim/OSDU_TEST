@@ -11,6 +11,7 @@ Used to describe the resource curation statuses.
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
 * Reference value workbook [ResourceCurationStatus.1.0.0.xlsx](../../ReferenceValues/Published/ResourceCurationStatus.1.0.0.xlsx)
+* **Migration Guide (M19)** [`osdu:wks:reference-data--ResourceCurationStatus:1.0.0`](../../Guides/MigrationGuides/M19/reference-data--ResourceCurationStatus.1.0.0.md)
 * Link to &rarr; [Authoring Schema ResourceCurationStatus.1.0.0.json](../../Authoring/reference-data/ResourceCurationStatus.1.0.0.json)
 * Link to &rarr; [Generated Schema ResourceCurationStatus.1.0.0.json](../../Generated/reference-data/ResourceCurationStatus.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource ResourceCurationStatus.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/ResourceCurationStatus.1.0.0.json)
@@ -121,15 +122,18 @@ Used to describe the resource curation statuses.
 
 * Status: Published
 * Governance: FIXED
-* The table below shows all 3 values in the reference-values repository's manifest.
+* The table below shows all 6 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [ResourceCurationStatus](../../ReferenceValues/Manifests/reference-data/FIXED/ResourceCurationStatus.1.0.0.json).
 * Link to the reference value workbook for &rarr; [ResourceCurationStatus.1.0.0.xlsx](../../ReferenceValues/Published/ResourceCurationStatus.1.0.0.xlsx).
 
-|`id` with prefix `namespace:reference-data--ResourceCurationStatus:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|-----|
-|CREATED|CREATED|CREATED|-|The resource instance has been created, but ingestion has not yet started.|OSDU|Workbook Published/ResourceCurationStatus.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|CURATED|CURATED|CURATED|-|The curation process has completed.|OSDU|Workbook Published/ResourceCurationStatus.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|CURATING|CURATING|CURATING|-|The curation process is in progress. E.g. A Document ingestion is going through the process of extracting artefact, collecting metadata needed, etc.|OSDU|Workbook Published/ResourceCurationStatus.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|`id` with prefix `namespace:reference-data--ResourceCurationStatus:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|Source|CommitDate|InactiveIndicator|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|Created|Created|Created|-|The resource instance has been created, but ingestion has not yet started.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"CREATED"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook ReferenceValues/Published/ResourceCurationStatus.1.0.0.xlsx; commit SHA cfd034d6.|2023-06-27T06:09:39+00:00|-|
+|CREATED|~~CREATED~~|~~CREATED~~|~~-~~|~~DEPRECATED: Please use Code=&quot;Created&quot; with Name=&quot;Created&quot; instead. The resource instance has been created, but ingestion has not yet started.~~|~~-~~|~~OSDU~~|~~Workbook ReferenceValues/Published/ResourceCurationStatus.1.0.0.xlsx; commit SHA cfd034d6.~~|~~2023-06-27T06:09:39+00:00~~|~~True~~|
+|Curated|Curated|Curated|-|The curation process has completed.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"CURATED"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook ReferenceValues/Published/ResourceCurationStatus.1.0.0.xlsx; commit SHA cfd034d6.|2023-06-27T06:09:39+00:00|-|
+|CURATED|~~CURATED~~|~~CURATED~~|~~-~~|~~DEPRECATED: Please use Code=&quot;Curated&quot; with Name=&quot;Curated&quot; instead. The curation process has completed.~~|~~-~~|~~OSDU~~|~~Workbook ReferenceValues/Published/ResourceCurationStatus.1.0.0.xlsx; commit SHA cfd034d6.~~|~~2023-06-27T06:09:39+00:00~~|~~True~~|
+|Curating|Curating|Curating|-|The curation process is in progress. E.g., a Document ingestion is going through the process of extracting artefact, collecting metadata needed, etc.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"CURATING"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook ReferenceValues/Published/ResourceCurationStatus.1.0.0.xlsx; commit SHA cfd034d6.|2023-06-27T06:09:39+00:00|-|
+|CURATING|~~CURATING~~|~~CURATING~~|~~-~~|~~DEPRECATED: Please use Code=&quot;Curating&quot; with Name=&quot;Curating&quot; instead. The curation process is in progress. E.g. A Document ingestion is going through the process of extracting artefact, collecting metadata needed, etc.~~|~~-~~|~~OSDU~~|~~Workbook ReferenceValues/Published/ResourceCurationStatus.1.0.0.xlsx; commit SHA cfd034d6.~~|~~2023-06-27T06:09:39+00:00~~|~~True~~|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

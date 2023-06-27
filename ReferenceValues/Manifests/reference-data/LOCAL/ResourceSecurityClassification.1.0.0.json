@@ -2,126 +2,6 @@
   "kind": "osdu:wks:Manifest:1.0.0",
   "ReferenceData": [
     {
-      "id": "{{NAMESPACE}}:reference-data--ResourceSecurityClassification:RESTRICTED",
-      "kind": "osdu:wks:reference-data--ResourceSecurityClassification:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "RESTRICTED",
-        "Description": "Original SDU classification label 'restricted'.",
-        "Code": "RESTRICTED",
-        "AttributionAuthority": "The Open Group",
-        "AttributionPublication": "SDU",
-        "AttributionRevision": "R1",
-        "Source": "Workbook Published/ResourceSecurityClassification.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--ResourceSecurityClassification:CLASSIFIED",
-      "kind": "osdu:wks:reference-data--ResourceSecurityClassification:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "CLASSIFIED",
-        "Description": "Original SDU classification label 'classified'.",
-        "Code": "CLASSIFIED",
-        "AttributionAuthority": "The Open Group",
-        "AttributionPublication": "SDU",
-        "AttributionRevision": "R1",
-        "Source": "Workbook Published/ResourceSecurityClassification.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--ResourceSecurityClassification:CONFIDENTIAL",
-      "kind": "osdu:wks:reference-data--ResourceSecurityClassification:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "CONFIDENTIAL",
-        "Description": "Original SDU classification label 'confidential'.",
-        "Code": "CONFIDENTIAL",
-        "AttributionAuthority": "The Open Group",
-        "AttributionPublication": "SDU",
-        "AttributionRevision": "R1",
-        "Source": "Workbook Published/ResourceSecurityClassification.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--ResourceSecurityClassification:MOST-CONFIDENTIAL",
-      "kind": "osdu:wks:reference-data--ResourceSecurityClassification:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "MOST-CONFIDENTIAL",
-        "Description": "Original SDU classification label 'most-confidential'.",
-        "Code": "MOST-CONFIDENTIAL",
-        "AttributionAuthority": "The Open Group",
-        "AttributionPublication": "SDU",
-        "AttributionRevision": "R1",
-        "Source": "Workbook Published/ResourceSecurityClassification.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
-      }
-    },
-    {
       "id": "{{NAMESPACE}}:reference-data--ResourceSecurityClassification:Public",
       "kind": "osdu:wks:reference-data--ResourceSecurityClassification:1.0.0",
       "acl": {
@@ -237,6 +117,126 @@
         "AttributionAuthority": "The Open Group",
         "AttributionPublication": "OSDU",
         "AttributionRevision": "R3",
+        "Source": "Workbook Published/ResourceSecurityClassification.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ResourceSecurityClassification:RESTRICTED",
+      "kind": "osdu:wks:reference-data--ResourceSecurityClassification:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "RESTRICTED",
+        "Description": "Original SDU classification label 'restricted'.",
+        "Code": "RESTRICTED",
+        "AttributionAuthority": "The Open Group",
+        "AttributionPublication": "SDU",
+        "AttributionRevision": "R1",
+        "Source": "Workbook Published/ResourceSecurityClassification.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ResourceSecurityClassification:CLASSIFIED",
+      "kind": "osdu:wks:reference-data--ResourceSecurityClassification:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "CLASSIFIED",
+        "Description": "Original SDU classification label 'classified'.",
+        "Code": "CLASSIFIED",
+        "AttributionAuthority": "The Open Group",
+        "AttributionPublication": "SDU",
+        "AttributionRevision": "R1",
+        "Source": "Workbook Published/ResourceSecurityClassification.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ResourceSecurityClassification:CONFIDENTIAL",
+      "kind": "osdu:wks:reference-data--ResourceSecurityClassification:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "CONFIDENTIAL",
+        "Description": "Original SDU classification label 'confidential'.",
+        "Code": "CONFIDENTIAL",
+        "AttributionAuthority": "The Open Group",
+        "AttributionPublication": "SDU",
+        "AttributionRevision": "R1",
+        "Source": "Workbook Published/ResourceSecurityClassification.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ResourceSecurityClassification:MOST-CONFIDENTIAL",
+      "kind": "osdu:wks:reference-data--ResourceSecurityClassification:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "MOST-CONFIDENTIAL",
+        "Description": "Original SDU classification label 'most-confidential'.",
+        "Code": "MOST-CONFIDENTIAL",
+        "AttributionAuthority": "The Open Group",
+        "AttributionPublication": "SDU",
+        "AttributionRevision": "R1",
         "Source": "Workbook Published/ResourceSecurityClassification.1.0.0.xlsx; commit SHA c1d72417.",
         "CommitDate": "2021-03-16T11:23:02+01:00"
       }
