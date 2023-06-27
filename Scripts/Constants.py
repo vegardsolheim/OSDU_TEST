@@ -228,6 +228,7 @@ class Constants(object):
     TOC_ANCHOR = '<a name="TOC"></a>'
     BACK_TO_TOC = '[Back to TOC](#TOC)'
     ARROW_LINK = '&rarr; [{}]({})'
+    STRIKE = '~~'
     # OSDU Community mirror URL
     MEMBER_PROPOSALS_URL = 'https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/' \
                            'schema/-/tree/master/Proposals/'

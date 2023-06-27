@@ -1351,13 +1351,21 @@ Detailed report of changes _after_ [2023-05-05](./_ChangeReports/ChangeReport-20
    [here](../Guides/MigrationGuides/M19/abstract--AbstractWPCGroupType.1.1.0.md).
    All work-product-component types are updated to offer the same Search behavior in regard to the Reviewers[]. More details in
    the [migration guide](../Guides/MigrationGuides/M19/README.md#work-product-component).
-4. **Well Domain**
+4. **Data Quality**<br>
+   Feedback via practical use of DataQuality:1.*.* caused a major revision of the work-product-component--DataQuality.
+   The amount of change justified a clean start with a breaking
+   change `osdu:wks:work-product-component--DataQuality:2.0.0`. The new record captures evaluated rules and their
+   assessment states, as well as the scores by quality dimension.
+    * New schema documentation for [`osdu:wks:work-product-component--DataQuality:2.0.0`](./work-product-component/DataQuality.2.0.0.md)
+    * Breaking changes between the latest previous version of [DataQuality](../Guides/MigrationGuides/M19/work-product-component--DataQuality.1.3.0.md).
+    * New reference lists, see below.
+5. **Well Domain**
     1. Numerous repairs to
        [`osdu:wks:work-product-component--FormationIntegrityTest:1.2.0`](./work-product-component/FormationIntegrityTest.1.2.0.md),
        which was originally generated with corrupt assignments for titles, descriptions, examples, etc. Fortunately the
        value types stayed unchanged. The details are summarized in
        the [list of changes](../Guides/MigrationGuides/M19/work-product-component--FormationIntegrityTest.1.1.0.md).
-5. **Seismic Domain**<br>
+6. **Seismic Domain**<br>
    SeismicTraceData may be associated to multiple datasets, not only the main FileCollection via `data.Datasets[]`.
    Artefact datasets (via `data.Artefacts[]`) may have a different numerical resolution (or compression) than the
    original dataset, which is reflected in the `data.Precision.WordFormat` and `data.Precision.WordWidth`. By
@@ -1383,7 +1391,7 @@ Detailed report of changes _after_ [2023-05-05](./_ChangeReports/ChangeReport-20
        of [dataset--FileCollection.Slb.OpenZGY:1.1.0](../Guides/MigrationGuides/M19/dataset--FileCollection.Slb.OpenZGY.1.0.0.md)
        includes [AbstractSeismicPrecision](abstract/AbstractSeismicPrecision.1.0.0.md)
        and [AbstractCompressionInfo](../Guides/MigrationGuides/M19/abstract--AbstractCompressionInfo.1.0.0.md)
-6. **Reference Data**
+7. **Reference Data**
     1. **PPDM** takes over governance for the following reference value lists by adjusting the list description and the
        correction/augmentation of values:
         1. [`osdu:wks:reference-data--SaturationMethodType:1.0.1`](./reference-data/SaturationMethodType.1.0.1.md),
@@ -1398,12 +1406,15 @@ Detailed report of changes _after_ [2023-05-05](./_ChangeReports/ChangeReport-20
        carried out:
         1. [`osdu:wks:reference-data--QualityDataRule:1.1.1`](../Guides/MigrationGuides/M19/reference-data--QualityDataRule.1.1.0.md)
            has been deprecated and superseded
-           by [`osdu:wks:reference-data--DataQualityRule:1.0.0`](./reference-data/DataQualityRule.1.0.0.md) with new
+           by [`osdu:wks:reference-data--DataQualityRule:1.0.0`](./reference-data/DataQualityRule.1.0.0.md) (LOCAL) with new
            examples and 'cleaned' PPDM rules, now following OSDU-style record ids.
         2. [`osdu:wks:reference-data--QualityDataRuleSet:2.0.1`](../Guides/MigrationGuides/M19/reference-data--QualityDataRuleSet.2.0.0.md)
            has been deprecated and superseded
-           by [`osdu:wks:reference-data--DataQualityRuleSet:1.0.0`](./reference-data/DataQualityRuleSet.1.0.0.md) with
+           by [`osdu:wks:reference-data--DataQualityRuleSet:1.0.0`](./reference-data/DataQualityRuleSet.1.0.0.md) (LOCAL) with
            one example demonstrating the rule aggregation.
+        3. [`osdu:wks:reference-data--DataQualityRuleStatus`](./reference-data/DataQualityRuleStatus.1.0.0.md) (FIXED) like "Active", "Inactive", "Development".
+        4. [`osdu:wks:reference-data--QualityAssessmentMethod:1.0.0`](./reference-data/QualityAssessmentMethod.1.0.0.md) (LOCAL) with examples "DimensionWeightedAverageAssessment", "WeightedAverageAssessment".
+        5. [`osdu:wks:reference-data--QualityAssessmentState:1.0.0`](./reference-data/QualityAssessmentState.1.0.0.md) (FIXED) with "Passed", "Failed", "Error", "Unevaluated". 
     4. **Well Delivery**<br>Deprecating reference value lists, which carry too generic names and replacing them by
        context-revealing names:
         1. [`osdu:wks:reference-data--ActivityType.1.0.1`](../Guides/MigrationGuides/M19/reference-data--ActivityType.1.0.0.md)

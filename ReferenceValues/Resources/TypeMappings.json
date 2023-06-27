@@ -1,8 +1,4 @@
 {
-  "AREA": {
-    "AliasName": "PPDM Table Name",
-    "OSDU": "GeoPoliticalEntityType"
-  },
   "Additive Role": {
     "AliasName": "PPDM List Name",
     "OSDU": "AdditiveRole"
@@ -14,10 +10,6 @@
   "Agreement Type": {
     "AliasName": "PPDM Alias/Alternate Name",
     "OSDU": "AgreementType"
-  },
-  "Area": {
-    "AliasName": "PPDM List Name",
-    "OSDU": "GeoPoliticalEntityType"
   },
   "Artefact Role": {
     "AliasName": "PPDM List Name",
@@ -39,10 +31,6 @@
     "AliasName": "PPDM Alias/Alternate Name",
     "OSDU": "BitType"
   },
-  "Bit-rate Reduction": {
-    "AliasName": "PPDM Alias/Alternate Name",
-    "OSDU": "CompressionMethodType"
-  },
   "Business Intention": {
     "AliasName": "PPDM Alias/Alternate Name",
     "OSDU": "WellBusinessIntention"
@@ -54,10 +42,6 @@
   "Calculation Method Type": {
     "AliasName": "PPDM Alias/Alternate Name",
     "OSDU": "CalculationMethodType"
-  },
-  "Compression Method": {
-    "AliasName": "PPDM List Name",
-    "OSDU": "CompressionMethodType"
   },
   "Condition": {
     "AliasName": "PPDM Alias/Alternate Name",
@@ -83,14 +67,6 @@
     "AliasName": "PPDM List Name",
     "OSDU": "CorePreservationType"
   },
-  "Country Name": {
-    "AliasName": "PPDM Alias/Alternate Name",
-    "OSDU": "GeoPoliticalEntityType"
-  },
-  "Data Compression": {
-    "AliasName": "PPDM Alias/Alternate Name",
-    "OSDU": "CompressionMethodType"
-  },
   "Data quality dimensions": {
     "AliasName": "PPDM Alias/Alternate Name",
     "OSDU": "DataRuleDimensionType"
@@ -110,10 +86,6 @@
   "Drilling Reason Type": {
     "AliasName": "PPDM List Name",
     "OSDU": "DrillingReasonType"
-  },
-  "Encoding Type": {
-    "AliasName": "PPDM Alias/Alternate Name",
-    "OSDU": "CompressionMethodType"
   },
   "Environment": {
     "AliasName": "PPDM Alias/Alternate Name",
@@ -199,10 +171,6 @@
     "AliasName": "PPDM List Name",
     "OSDU": "ProspectType"
   },
-  "Province Name": {
-    "AliasName": "PPDM Alias/Alternate Name",
-    "OSDU": "GeoPoliticalEntityType"
-  },
   "Qualitative Spatial Accuracy Type": {
     "AliasName": "PPDM List Name",
     "OSDU": "QualitativeSpatialAccuracyType"
@@ -251,10 +219,6 @@
     "AliasName": "PPDM Table Name",
     "OSDU": "BitType"
   },
-  "R_ENCODING_TYPE": {
-    "AliasName": "PPDM Table Name",
-    "OSDU": "CompressionMethodType"
-  },
   "R_ENVIRONMENT": {
     "AliasName": "PPDM Table Name",
     "OSDU": "OperatingEnvironment"
@@ -291,10 +255,6 @@
     "AliasName": "PPDM Table Name",
     "OSDU": "ProcessingParameterType"
   },
-  "R_SEIS_PROC_PARM_TYPE": {
-    "AliasName": "PPDM Table Name",
-    "OSDU": "ProcessingParameterType"
-  },
   "R_SEIS_PROC_STEP_TYPE": {
     "AliasName": "PPDM Table Name",
     "OSDU": "SeismicMigrationType|SeismicProcessingStageType"
@@ -317,7 +277,7 @@
   },
   "R_WELL_PROFILE_TYPE": {
     "AliasName": "PPDM Table Name",
-    "OSDU": "WellboreTrajectoryType|WellRole"
+    "OSDU": "WellboreTrajectoryType"
   },
   "R_WELL_STATUS": {
     "AliasName": "PPDM Table Name",
@@ -402,10 +362,6 @@
   "Spatial error": {
     "AliasName": "PPDM Alias/Alternate Name",
     "OSDU": "QualitativeSpatialAccuracyType"
-  },
-  "State Name": {
-    "AliasName": "PPDM Alias/Alternate Name",
-    "OSDU": "GeoPoliticalEntityType"
   },
   "Subsidence regime": {
     "AliasName": "PPDM Alias/Alternate Name",

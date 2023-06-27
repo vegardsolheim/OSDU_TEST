@@ -148,6 +148,7 @@ CurveSampleType  →  NameAlias[].AliasNameTypeID
 DataGovernanceRoleType  →  NameAlias[].AliasNameTypeID
 DataQualityRule  →  NameAlias[].AliasNameTypeID
 DataQualityRuleSet  →  NameAlias[].AliasNameTypeID
+DataQualityRuleStatus  →  NameAlias[].AliasNameTypeID
 DataRuleDimensionType  →  NameAlias[].AliasNameTypeID
 DataRulePurposeType  →  NameAlias[].AliasNameTypeID
 DepositionGeometryType  →  NameAlias[].AliasNameTypeID
@@ -274,6 +275,8 @@ PropertyType  →  NameAlias[].AliasNameTypeID
 ProspectType  →  NameAlias[].AliasNameTypeID
 PumpOpType  →  NameAlias[].AliasNameTypeID
 QualitativeSpatialAccuracyType  →  NameAlias[].AliasNameTypeID
+QualityAssessmentMethod  →  NameAlias[].AliasNameTypeID
+QualityAssessmentState  →  NameAlias[].AliasNameTypeID
 QualityDataRule  →  NameAlias[].AliasNameTypeID
 QualityDataRuleSet  →  NameAlias[].AliasNameTypeID
 QuantitativeAccuracyBand  →  NameAlias[].AliasNameTypeID

@@ -622,10 +622,16 @@
               "Path": "data.DataRules[].DataRuleID",
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
             }
+          ],
+          "osdu:wks:work-product-component--DataQuality:2.0.0": [
+            {
+              "Path": "data.DataRules[].DataQualityRuleID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+            }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA e15cca2f.",
-        "CommitDate": "2023-06-15T08:20:50+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA 0241eaa2.",
+        "CommitDate": "2023-06-20T08:27:46+00:00"
       }
     },
     {
@@ -1820,6 +1826,12 @@
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
             }
           ],
+          "osdu:wks:work-product-component--DataQuality:2.0.0": [
+            {
+              "Path": "data.GeoContexts[].GeoTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+            }
+          ],
           "osdu:wks:work-product-component--Document:1.0.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
@@ -3015,8 +3027,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA c22ce201.",
-        "CommitDate": "2023-06-12T12:42:35+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA 0241eaa2.",
+        "CommitDate": "2023-06-20T08:27:46+00:00"
       }
     },
     {
@@ -3052,8 +3064,8 @@
             "SupersededBy": "{{NAMESPACE}}:reference-data--DataQualityRule:PPDM.SeismicReferenceElevationDefined:"
           },
           "{{NAMESPACE}}:reference-data--QualityDataRule:Ground%20elevation%20should%20be%20less%20than%202000%20m.%20Remark:%20Make%20it%20a%20bigger%20number%2C%20to%20be%20on%20the%20safe%20side:": {
-            "MigrateToKind": "osdu:wks:reference-data--QualityDataRule:",
-            "SupersededBy": "{{NAMESPACE}}:reference-data--QualityDataRule:reference-data--DataQualityRule:PPDM.WellGroundLevelIsReasonable:"
+            "MigrateToKind": "osdu:wks:reference-data--DataQualityRule:",
+            "SupersededBy": "{{NAMESPACE}}:reference-data--DataQualityRule:PPDM.WellGroundLevelIsReasonable:"
           },
           "{{NAMESPACE}}:reference-data--QualityDataRule:If%20a%20well%20has%20a%20status%20of%20completed%2C%20the%20completion%20date%20must%20not%20be%20null:": {
             "MigrateToKind": "osdu:wks:reference-data--DataQualityRule:",
@@ -3066,10 +3078,6 @@
           "{{NAMESPACE}}:reference-data--QualityDataRule:In%20defining%20a%20seismic%20bin%20grid%20each%20corner%20must%20have%20a%20latitude%20and%20a%20longitude:": {
             "MigrateToKind": "osdu:wks:reference-data--DataQualityRule:",
             "SupersededBy": "{{NAMESPACE}}:reference-data--DataQualityRule:PPDM.SeismicBinGridCornerPointsDefined:"
-          },
-          "{{NAMESPACE}}:reference-data--QualityDataRule:PPDM:": {
-            "MigrateToKind": "osdu:wks:reference-data--DataQualityRule:",
-            "SupersededBy": "{{NAMESPACE}}:reference-data--DataQualityRule::"
           },
           "{{NAMESPACE}}:reference-data--QualityDataRule:Seismic%20acquisition%20start%20date%20is%20less%20than%20completed%20date:": {
             "MigrateToKind": "osdu:wks:reference-data--DataQualityRule:",
@@ -3128,16 +3136,16 @@
             "SupersededBy": "{{NAMESPACE}}:reference-data--DataQualityRule:PPDM.WellFinalDrillDateLaterThan1900:"
           },
           "{{NAMESPACE}}:reference-data--QualityDataRule:Well%20location%20type%20should%20not%20be%20null.%20Remark:%20with%20enum%20%3D%20INFORMATION:": {
-            "MigrateToKind": "osdu:wks:reference-data--QualityDataRule:",
-            "SupersededBy": "{{NAMESPACE}}:reference-data--QualityDataRule:reference-data--DataQualityRule:PPDM.WellLocationTypeDefined:"
+            "MigrateToKind": "osdu:wks:reference-data--DataQualityRule:",
+            "SupersededBy": "{{NAMESPACE}}:reference-data--DataQualityRule:PPDM.WellLocationTypeDefined:"
           },
           "{{NAMESPACE}}:reference-data--QualityDataRule:Well%20name%20should%20not%20be%20null:": {
             "MigrateToKind": "osdu:wks:reference-data--DataQualityRule:",
             "SupersededBy": "{{NAMESPACE}}:reference-data--DataQualityRule:PPDM.WellNameIsDefined:"
           },
           "{{NAMESPACE}}:reference-data--QualityDataRule:Well%20profile%20type%20should%20not%20be%20null.%20Remark:%20with%20enum%20%3D%20INFORMATION:": {
-            "MigrateToKind": "osdu:wks:reference-data--QualityDataRule:",
-            "SupersededBy": "{{NAMESPACE}}:reference-data--QualityDataRule:reference-data--DataQualityRule:PPDM.WellboreProfileTypeDefined:"
+            "MigrateToKind": "osdu:wks:reference-data--DataQualityRule:",
+            "SupersededBy": "{{NAMESPACE}}:reference-data--DataQualityRule:PPDM.WellboreProfileTypeDefined:"
           }
         },
         "Name": "QualityDataRule",
@@ -3185,8 +3193,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA e15cca2f.",
-        "CommitDate": "2023-06-15T08:20:50+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA 0241eaa2.",
+        "CommitDate": "2023-06-20T08:27:46+00:00"
       }
     },
     {
@@ -4254,6 +4262,16 @@
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
             }
           ],
+          "osdu:wks:work-product-component--DataQuality:2.0.0": [
+            {
+              "Path": "data.SpatialPoint.QuantitativeAccuracyBandID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            },
+            {
+              "Path": "data.SpatialArea.QuantitativeAccuracyBandID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
+          ],
           "osdu:wks:work-product-component--Document:1.0.0": [
             {
               "Path": "data.SpatialPoint.QuantitativeAccuracyBandID",
@@ -6333,8 +6351,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA c22ce201.",
-        "CommitDate": "2023-06-12T12:42:35+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA 0241eaa2.",
+        "CommitDate": "2023-06-20T08:27:46+00:00"
       }
     },
     {

@@ -122,6 +122,8 @@ A number to express the proximity of a measurement to the true value.
 
 * Status: Published
 * Governance: OPEN
+* This list is curated and governed by PPDM under the name(s): PPDM List Name "**Quantitative Accuracy Band**", PPDM Table Name "**R_PPDM_QC_QUALITY**"
+  * [PPDM Association "Quantitative_Accuracy_Band" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Quantitative_Accuracy_Band)
 * The table below shows all 37 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [QuantitativeAccuracyBand](../../ReferenceValues/Manifests/reference-data/OPEN/QuantitativeAccuracyBand.1.0.0.json).
 * Link to the reference value workbook for &rarr; [QuantitativeAccuracyBand.1.0.0.xlsx](../../ReferenceValues/Published/QuantitativeAccuracyBand.1.0.0.xlsx).
@@ -179,6 +181,7 @@ A number to express the proximity of a measurement to the true value.
 | Referred to by | [AbstractSpatialLocation.1.1.0](../abstract/AbstractSpatialLocation.1.1.0.md) | QuantitativeAccuracyBandID | one |  |
 | Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.3.0](../work-product-component/DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
+| Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
 | Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |

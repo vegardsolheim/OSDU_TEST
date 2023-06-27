@@ -2,6 +2,7 @@ import contextlib
 import copy
 import datetime
 from datetime import timezone
+
 import pytz
 import json
 import os
@@ -13,6 +14,8 @@ import fnmatch
 import argparse
 import warnings
 from typing import Union, Tuple
+import git.exc
+import gitdb.exc
 from git import Repo
 # noinspection PyPackageRequirements
 from spellchecker import SpellChecker  # this is weird but the package is called pyspellchecker in requirements.txt
@@ -49,7 +52,7 @@ class RvConstants(object):
     CRS_CT = 'CRS_CT'
     CHANGE_LOGS = 'ChangeLogs'
     COMPARE_TO_AREA = 'CompareToArea'
-    ROOT = Constants.SCHEMA_ROOT  # os.path.abspath(os.path.dirname(__file__))
+    ROOT = Constants.SCHEMA_ROOT
     MANIFEST_KIND = 'osdu:wks:Manifest:1.0.0'  # the schema version of the Manifest
     REFERENCE_DATA = 'ReferenceData'
     REF_DATA = 'reference-data'
@@ -121,6 +124,8 @@ class RvConstants(object):
     SPELL = None
     YOUNGEST_COMMIT = 'youngest_commit'
     TYPE_MAPPINGS_PATH = 'TypeMappings.json'
+    OSDU = 'OSDU'
+    ALIAS_NAME = 'AliasName'
     PPDM_URL_MAPPINGS_PATH = 'PPDM-URL-Mappings.json'
     CHANGE_LOG = 'ChangeLog'
     SYS_LAST_UPDATED = 'LastUpdated'
@@ -130,6 +135,7 @@ class RvConstants(object):
     REGENERATE = 'Regenerate'
     CHANGES_SINCE = 'Changes since:'
     PPDM_URL_NOTE = 'PPDM Association URL<br>_(Requires a PPDM member or guest account)_'
+    PPDM_URL_NOTE_FMT = 'PPDM Association "{}" URL _(Requires a PPDM member or guest account)_'
     PPDM_URL_EXT = 'PPDM Reference'
     __LAST_UPD = datetime.datetime.now(timezone.utc)
 
@@ -213,6 +219,41 @@ class RvConstants(object):
             if key != 'No PPDM Table':
                 RvConstants.__merge_one_mapping_into_mappings(mapping, mappings)
         Utility.save_json(mappings, path, sort_keys=True)
+
+    @staticmethod
+    def is_under_ppdm_governance(list_name: str) -> list[str]:
+        response = []
+        path = os.path.join(Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES,
+                            RvConstants.RESOURCES, RvConstants.TYPE_MAPPINGS_PATH)
+        mappings = Utility.load_json(path) if os.path.exists(path) else {}
+        path = os.path.join(Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES,
+                            RvConstants.RESOURCES, RvConstants.PPDM_URL_MAPPINGS_PATH)
+        url_mappings = Utility.load_json(path) if os.path.exists(path) else {}
+        ppdm_urls = []
+        ppdm_names = []
+        for ppdm_list_name, val_dict in mappings.items():
+            names = val_dict.get(RvConstants.OSDU, '').split('|')
+            alias = val_dict.get(RvConstants.ALIAS_NAME, '')
+            if list_name in names and alias:
+                ppdm_names.append(f'{alias} "**{ppdm_list_name}**"')
+                for entity_version, urls in url_mappings.items():
+                    if Constants.entity_name_from_entity_version(entity_version) == list_name:
+                        for url in urls:
+                            if url not in ppdm_urls:
+                                if '=' in url:
+                                    name = url.split('=')[-1]
+                                else:
+                                    name = url.split('/')[-1].replace('.aspx', '')
+                                note = RvConstants.PPDM_URL_NOTE_FMT.format(name)
+                                link = f'[{note}]({url})'
+                                if link not in ppdm_urls:
+                                    ppdm_urls.append(link)
+        if ppdm_names:
+            names = ', '.join(sorted(ppdm_names, key=str.casefold))
+            response.append(f'* This list is curated and governed by PPDM under the name(s): {names}')
+            for link in ppdm_urls:
+                response.append(f'  * {link}')
+        return response
 
     @staticmethod
     def __merge_one_mapping_into_mappings(one_mapping: dict, mappings: dict):
@@ -589,6 +630,8 @@ class WorkbookReader(object):
         self.read_by_file_path(file_path)
 
     def read_by_file_path(self, file_path: str):
+        if not os.path.isfile(file_path):
+            return
         self.wb = openpyxl.load_workbook(filename=file_path, data_only=True)
         self.entity = RvConstants.base_type(file_path)
         self.state = os.path.basename(os.path.dirname(file_path))
@@ -818,7 +861,7 @@ class PPDMWorkbook(object):
                             self.parent_property = value
                             self.parent_property_set = True
                         elif key in [self.PPDM_NAME, self.PPDM_TBL_NAME, self.ALTERNATE_NAME]:
-                            mapping[value] = {'AliasName': self.PPDM_CONTEXT[key], 'OSDU': self.osdu_entity_type_name}
+                            mapping[value] = {RvConstants.ALIAS_NAME: self.PPDM_CONTEXT[key], 'OSDU': self.osdu_entity_type_name}
                         break
         self.parent_property = (
             f'{self.entity_type_name}ID'
@@ -1111,10 +1154,12 @@ class MigrationResources(object):
                     self.__scan_for_superseded(rid, code, target_type)
 
     def __scan_for_superseded(self, rid: str, code: str, target_type: str):
-        parts = rid.split(':')
-        parts[-1] = code
+        parts = rid.split(':', maxsplit=2)
+        if len(parts) < 3:
+            return
+        parts[2] = code
         if target_type:
-            parts[-2] = target_type
+            parts[1] = target_type
         deprecated = rid
         superseded = ':'.join(parts)
         source_kind = f'{RvConstants.SCHEMA_AUTHORITY_SOURCE}:{deprecated.split(":")[1]}'
@@ -1971,7 +2016,6 @@ class ManifestGenerator(object):
         lines.extend((tbl.format('|'.join(header)), tbl.format('|'.join('-----' for _ in range(len(header))))))
 
         sorted_keys = sorted(self.data.keys())
-        strike = '~~'
         for key in sorted_keys:
             if key in RvConstants.EXCLUDED_WORKBOOKS:
                 continue
@@ -2001,9 +2045,9 @@ class ManifestGenerator(object):
                 else:
                     lup = d.get(RvConstants.DATE, '-')
                 last_committed = lup.replace('+00:00', '').replace('-', '&#8209;')
-                versioned_type = f'{strike}{versioned_type}{strike}' if deprecated else versioned_type
-                gov_model = f'{strike}{gov_model} (DEPRECATED){strike}' if deprecated else gov_model
-                folder = f'{strike}{folder}{strike}' if deprecated else folder
+                versioned_type = f'{Constants.STRIKE}{versioned_type}{Constants.STRIKE}' if deprecated else versioned_type
+                gov_model = f'{Constants.STRIKE}{gov_model} (DEPRECATED){Constants.STRIKE}' if deprecated else gov_model
+                folder = f'{Constants.STRIKE}{folder}{Constants.STRIKE}' if deprecated else folder
                 parts = [versioned_type, gov_model, folder, n_records, f"`{d.get(RvConstants.SHA, 'SHA not found')}`",
                          d.get(RvConstants.COMMIT, 'commit status not found'),
                          wb_link, mf_link, f'<tt>{last_committed}</tt>']
@@ -2185,8 +2229,9 @@ class ManifestGenerator(object):
                 sha = src[:-1].split(' ')[-1]
             cdt = self.scanner.commit_lut.get(sha)
             if not cdt:
-                if commit := self.scanner.repo.commit(sha):
-                    cdt = commit.committed_datetime.astimezone(pytz.UTC)
+                with contextlib.suppress(gitdb.exc.BadName):
+                    if commit := self.scanner.repo.commit(sha):
+                        cdt = commit.committed_datetime.astimezone(pytz.UTC)
         if cdt is not None:
             record[RvConstants.SYS_DATA][RvConstants.COMMIT_DATE] = cdt.isoformat()
 
@@ -2372,7 +2417,9 @@ class GitScanner(object):
                     data[folder] = {}
                     status = self.UNCOMMITTED_CHANGES if _path in self.uncommitted else 'Committed'
                     data[folder][RvConstants.COMMIT] = status
-                    log = self.repo.git.log(_path)
+                    log = []
+                    with contextlib.suppress(git.exc.GitCommandError):
+                        log = self.repo.git.log(_path)
                     if len(log) > 0:
                         commit_id = log.splitlines()[0].split(' ')[-1]
                         commit = self.repo.commit(commit_id)
