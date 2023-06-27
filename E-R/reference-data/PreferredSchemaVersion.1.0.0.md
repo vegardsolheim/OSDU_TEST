@@ -5,7 +5,7 @@
 [[_TOC_]]
 
 # PreferredSchemaVersion [Status: Pending]
-A configuration record to identify a minimum and a preferred schema version for a given schema kind fragment defined by major version number, e.g., `osdu:wks:group-type--EntityType:2`. This kind fragment is the `data.Code` and part of the `id`  of the reference-data--PreferredSchemaVersion record.
+A configuration record to identify a minimum, maximum and a preferred schema version for a given schema kind fragment defined by major version number, e.g., `osdu:wks:group-type--EntityType:2.`. This kind fragment is the `data.Code` and part of the `id`  of the reference-data--PreferredSchemaVersion record.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--PreferredSchemaVersion:1.0.0`
 * Schema status: DEVELOPMENT
 * Governance Authorities: OSDU

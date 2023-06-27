@@ -7,7 +7,7 @@
   "$id": "https://schema.osdu.opengroup.org/json/reference-data/PreferredSchemaVersion.1.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "PreferredSchemaVersion",
-  "description": "A configuration record to identify a minimum and a preferred schema version for a given schema kind fragment defined by major version number, e.g., `osdu:wks:group-type--EntityType:2`. This kind fragment is the `data.Code` and part of the `id`  of the reference-data--PreferredSchemaVersion record.",
+  "description": "A configuration record to identify a minimum, maximum and a preferred schema version for a given schema kind fragment defined by major version number, e.g., `osdu:wks:group-type--EntityType:2.`. This kind fragment is the `data.Code` and part of the `id`  of the reference-data--PreferredSchemaVersion record.",
   "type": "object",
   "x-osdu-virtual-properties": {
     "data.VirtualProperties.DefaultName": {
