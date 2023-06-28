@@ -256,6 +256,7 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [PPFGCurveProbability.1.0.0](../reference-data/PPFGCurveProbability.1.0.0.md) | allOf | one |  |
 | Included by | [PPFGCurveProcessingType.1.0.0](../reference-data/PPFGCurveProcessingType.1.0.0.md) | allOf | one |  |
 | Included by | [PPFGCurveTransformModelType.1.0.0](../reference-data/PPFGCurveTransformModelType.1.0.0.md) | allOf | one |  |
+| Included by | [PreferredSchemaVersion.1.0.0](../reference-data/PreferredSchemaVersion.1.0.0.md) | allOf | one |  |
 | Included by | [PressureMeasurementType.1.0.0](../reference-data/PressureMeasurementType.1.0.0.md) | allOf | one |  |
 | Included by | [ProcessingParameterType.1.0.0](../reference-data/ProcessingParameterType.1.0.0.md) | allOf | one |  |
 | Included by | [ProjectRole.1.0.0](../reference-data/ProjectRole.1.0.0.md) | allOf | one |  |

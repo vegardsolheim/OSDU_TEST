@@ -228,7 +228,7 @@ Total number of schemas in this group-type: 50
 
 ## "reference-data" Group-Type Schemas
 
-Total number of schemas in this group-type: 298
+Total number of schemas in this group-type: 299
 
 &rarr; [Usage Guide documentation for group type `reference-data`, Chapter 2.2 Reference Data](../Guides/Chapters/02-GroupType.md#22-reference-data)
 
@@ -397,6 +397,7 @@ Total number of schemas in this group-type: 298
 * [PPFGCurveProbability.1.0.0](reference-data/PPFGCurveProbability.1.0.0.md) &mdash; _The PPFG Curve Family reflects the level of probability associated to the Curve - defined by any company - could be 'Most Likely', 'Min Case',..._
 * [PPFGCurveProcessingType.1.0.0](reference-data/PPFGCurveProcessingType.1.0.0.md) &mdash; _Describes the level of processing each PPFG curve went through_
 * [PPFGCurveTransformModelType.1.0.0](reference-data/PPFGCurveTransformModelType.1.0.0.md) &mdash; _Name of the empirical calibrated model used for pressure calculation from a petrophysical curve (sonic or resistivity logs) - such as "Eaton" and  "Bowers",... _
+* [PreferredSchemaVersion.1.0.0](reference-data/PreferredSchemaVersion.1.0.0.md) &mdash; _A configuration record to identify a minimum, maximum and a preferred schema version for a given schema kind fragment defined by major version number, e.g., `osdu:wks:group-type--EntityType:2.`. This kind fragment is the `data.Code` and part of the `id`  of the reference-data--PreferredSchemaVersion record._
 * [PressureMeasurementType.1.0.0](reference-data/PressureMeasurementType.1.0.0.md) &mdash; _The enumeration for PressureMeasurement types like Ambient or Overburden._
 * [ProcessingParameterType.1.0.0](reference-data/ProcessingParameterType.1.0.0.md) &mdash; _A variable that can be changed independently and often arbitrarily between calculations but which remains constant during any calculation. (SEG)_
 * [ProjectRole.1.0.0](reference-data/ProjectRole.1.0.0.md) &mdash; _The role of an individual supporting a Project, such as Project Manager, Party Chief, Client Representative, Senior Observer._

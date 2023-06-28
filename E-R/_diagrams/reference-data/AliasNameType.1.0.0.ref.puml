@@ -265,6 +265,7 @@ PillarShapeType  →  NameAlias[].AliasNameTypeID
 PlayType  →  NameAlias[].AliasNameTypeID
 PlugType  →  NameAlias[].AliasNameTypeID
 PorosityMeasurementType  →  NameAlias[].AliasNameTypeID
+PreferredSchemaVersion  →  NameAlias[].AliasNameTypeID
 PressureMeasurementType  →  NameAlias[].AliasNameTypeID
 ProcessingParameterType  →  NameAlias[].AliasNameTypeID
 ProjectRole  →  NameAlias[].AliasNameTypeID

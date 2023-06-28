@@ -118,116 +118,118 @@ Specifies the types of components that can be used in a tubular string. These ar
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for TubularComponentType.1.0.0
+# Reference Values for TubularComponentType.1.1.0
 
-* Status: Unknown
-* Governance: Unknown
+* **Note:** The example records refer to a newer schema version TubularComponentType.1.1.0.
+* Status: Published
+* Governance: LOCAL
 * The table below **is truncated** and shows only 100 of total 207 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [TubularComponentType](../../ReferenceValues/Manifests/reference-data/LOCAL/TubularComponentType.1.0.0.json).
+* Link to the full reference value manifest for &rarr; [TubularComponentType](../../ReferenceValues/Manifests/reference-data/LOCAL/TubularComponentType.1.1.0.json).
+* Link to the reference value workbook for &rarr; [TubularComponentType.1.1.0.xlsx](../../ReferenceValues/Published/TubularComponentType.1.1.0.xlsx).
 
-|`id` with prefix `namespace:reference-data--TubularComponentType:`|Code|Name|Alias|Description|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|
-|Annular%20Safety%20Valve%20Packer|Annular Safety Valve Packer|Annular Safety Valve Packer|-|-|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|2021-04-12T20:33:02+02:00|
-|Annulus%20Barrier|Annulus Barrier|Annulus Barrier|-|-|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|2021-04-12T20:33:02+02:00|
-|Blind%20Pipe|Blind Pipe|Blind Pipe|-|-|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|2021-04-12T20:33:02+02:00|
-|Boll%20Weevil|Boll Weevil|Boll Weevil|-|-|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|2021-04-12T20:33:02+02:00|
-|Casing%20Collar|Casing Collar|Casing Collar|-|-|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|2021-04-12T20:33:02+02:00|
-|Casing%20External%20Packer|Casing External Packer|Casing External Packer|-|-|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|2021-04-12T20:33:02+02:00|
-|Casing%20Head%20Housing|Casing Head Housing|Casing Head Housing|-|-|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|2021-04-12T20:33:02+02:00|
-|Casing%20MLS%20Hanger|Casing MLS Hanger|Casing MLS Hanger|-|-|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|2021-04-12T20:33:02+02:00|
-|Casing%20MLS%20Running%20Tool|Casing MLS Running Tool|Casing MLS Running Tool|-|-|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|2021-04-12T20:33:02+02:00|
-|Casing%20Patch|Casing Patch|Casing Patch|-|-|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|2021-04-12T20:33:02+02:00|
-|Casing%20Scraper|Casing Scraper|Casing Scraper|-|-|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|2021-04-12T20:33:02+02:00|
-|Casing%20Swivel|Casing Swivel|Casing Swivel|-|-|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|2021-04-12T20:33:02+02:00|
-|Casing|Casing|Casing|-|-|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|2021-04-12T20:33:02+02:00|
-|Circulating%20Sleeve|Circulating Sleeve|Circulating Sleeve|-|-|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|2021-04-12T20:33:02+02:00|
-|Circulating%20String|Circulating String|Circulating String|-|-|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|2021-04-12T20:33:02+02:00|
-|Conductor.%20Stove%20Pipe|Conductor. Stove Pipe|Conductor. Stove Pipe|-|-|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|2021-04-12T20:33:02+02:00|
-|Connector.%20Collar.%20Coupling|Connector. Collar. Coupling|Connector. Collar. Coupling|-|-|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|2021-04-12T20:33:02+02:00|
-|Crossover%20%28diameter%20change%29%20down|Crossover (diameter change) down|Crossover (diameter change) down|-|-|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|2021-04-12T20:33:02+02:00|
-|Crossover%20%28diameter%20change%29%20up|Crossover (diameter change) up|Crossover (diameter change) up|-|-|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|2021-04-12T20:33:02+02:00|
-|Crossover%20%28thread%20change%29|Crossover (thread change)|Crossover (thread change)|-|-|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|2021-04-12T20:33:02+02:00|
-|Debra%20Seal%20Packer|Debra Seal Packer|Debra Seal Packer|-|-|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|2021-04-12T20:33:02+02:00|
-|Dual%20Pack%20Off%20Tubing%20Hanger|Dual Pack Off Tubing Hanger|Dual Pack Off Tubing Hanger|-|-|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|2021-04-12T20:33:02+02:00|
-|Dual%20Packer|Dual Packer|Dual Packer|-|-|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|2021-04-12T20:33:02+02:00|
-|Dual%20Tubing|Dual Tubing|Dual Tubing|-|-|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|2021-04-12T20:33:02+02:00|
-|ESP%20Packer|ESP Packer|ESP Packer|-|-|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|2021-04-12T20:33:02+02:00|
-|Exit%20Sub|Exit Sub|Exit Sub|-|-|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|2021-04-12T20:33:02+02:00|
-|Expandable%20Solid%20Casing|Expandable Solid Casing|Expandable Solid Casing|-|-|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|2021-04-12T20:33:02+02:00|
-|Extenda|Extenda|Extenda|-|-|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|2021-04-12T20:33:02+02:00|
-|Extended%20neck|Extended neck|Extended neck|-|-|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|2021-04-12T20:33:02+02:00|
-|External%20casing%20Patch|External casing Patch|External casing Patch|-|-|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|2021-04-12T20:33:02+02:00|
-|Extra%20Long%20Tubing%20Seal%20Receptacle|Extra Long Tubing Seal Receptacle|Extra Long Tubing Seal Receptacle|-|-|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|2021-04-12T20:33:02+02:00|
-|Flag%20Joint|Flag Joint|Flag Joint|-|-|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|2021-04-12T20:33:02+02:00|
-|Flex%20Lock%20Tubing%20Hanger|Flex Lock Tubing Hanger|Flex Lock Tubing Hanger|-|-|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|2021-04-12T20:33:02+02:00|
-|Float%20Collar|Float Collar|Float Collar|-|-|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|2021-04-12T20:33:02+02:00|
-|Gravel%20Packer|Gravel Packer|Gravel Packer|-|-|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|2021-04-12T20:33:02+02:00|
-|Holed%20Casing|Holed Casing|Holed Casing|-|-|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|2021-04-12T20:33:02+02:00|
-|Hot%20Oil%20Circulating%20String|Hot Oil Circulating String|Hot Oil Circulating String|-|-|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|2021-04-12T20:33:02+02:00|
-|Hydraulic%20Packer|Hydraulic Packer|Hydraulic Packer|-|-|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|2021-04-12T20:33:02+02:00|
-|Inflatable%20Packer|Inflatable Packer|Inflatable Packer|-|-|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|2021-04-12T20:33:02+02:00|
-|Inject%20through%20Packer|Inject through Packer|Inject through Packer|-|-|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|2021-04-12T20:33:02+02:00|
-|Landing%20Collar|Landing Collar|Landing Collar|-|-|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|2021-04-12T20:33:02+02:00|
-|Lateral%20Window|Lateral Window|Lateral Window|-|-|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|2021-04-12T20:33:02+02:00|
-|Launcher|Launcher|Launcher|-|-|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|2021-04-12T20:33:02+02:00|
-|Liner%20%28WWS%29|Liner (WWS)|Liner (WWS)|-|-|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|2021-04-12T20:33:02+02:00|
-|Liner%20Ball%20catcher%20Sub|Liner Ball catcher Sub|Liner Ball catcher Sub|-|-|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|2021-04-12T20:33:02+02:00|
-|Liner%20Bullnose|Liner Bullnose|Liner Bullnose|-|-|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|2021-04-12T20:33:02+02:00|
-|Liner%20Collar|Liner Collar|Liner Collar|-|-|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|2021-04-12T20:33:02+02:00|
-|Liner%20Drop-off%20Tool|Liner Drop-off Tool|Liner Drop-off Tool|-|-|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|2021-04-12T20:33:02+02:00|
-|Liner%20Flapper%20Valve|Liner Flapper Valve|Liner Flapper Valve|-|-|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|2021-04-12T20:33:02+02:00|
-|Liner%20Funnel|Liner Funnel|Liner Funnel|-|-|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|2021-04-12T20:33:02+02:00|
-|Liner%20Hanger%20Packer|Liner Hanger Packer|Liner Hanger Packer|-|-|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|2021-04-12T20:33:02+02:00|
-|Liner%20Hanger%2FNipple%20Sub-Assy|Liner Hanger/Nipple Sub-Assy|Liner Hanger/Nipple Sub-Assy|-|-|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|2021-04-12T20:33:02+02:00|
-|Liner%20Hanger|Liner Hanger|Liner Hanger|-|-|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|2021-04-12T20:33:02+02:00|
-|Liner%20Non%20Return%20Valve|Liner Non Return Valve|Liner Non Return Valve|-|-|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|2021-04-12T20:33:02+02:00|
-|Liner%20Overshot|Liner Overshot|Liner Overshot|-|-|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|2021-04-12T20:33:02+02:00|
-|Liner%20Packer|Liner Packer|Liner Packer|-|-|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|2021-04-12T20:33:02+02:00|
-|Liner%20Plug%20Bushing%20Holder|Liner Plug Bushing Holder|Liner Plug Bushing Holder|-|-|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|2021-04-12T20:33:02+02:00|
-|Liner%20Reverse%20Plug%20Cutter|Liner Reverse Plug Cutter|Liner Reverse Plug Cutter|-|-|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|2021-04-12T20:33:02+02:00|
-|Liner%20Setting%20Sleeve|Liner Setting Sleeve|Liner Setting Sleeve|-|-|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|2021-04-12T20:33:02+02:00|
-|Liner%20Shear%20Sub|Liner Shear Sub|Liner Shear Sub|-|-|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|2021-04-12T20:33:02+02:00|
-|Liner%20Slotted%20Telltale|Liner Slotted Telltale|Liner Slotted Telltale|-|-|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|2021-04-12T20:33:02+02:00|
-|Liner%20Swivel|Liner Swivel|Liner Swivel|-|-|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|2021-04-12T20:33:02+02:00|
-|Liner%20Tie%20Back%20Packer|Liner Tie Back Packer|Liner Tie Back Packer|-|-|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|2021-04-12T20:33:02+02:00|
-|Liner%20Tie%20Back%20Seal|Liner Tie Back Seal|Liner Tie Back Seal|-|-|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|2021-04-12T20:33:02+02:00|
-|Liner%20Tieback%20Receptacle|Liner Tieback Receptacle|Liner Tieback Receptacle|-|-|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|2021-04-12T20:33:02+02:00|
-|Liner%20Tieback%20Seal%20Assembly|Liner Tieback Seal Assembly|Liner Tieback Seal Assembly|-|-|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|2021-04-12T20:33:02+02:00|
-|Liner%20Tieback%20Sleeve|Liner Tieback Sleeve|Liner Tieback Sleeve|-|-|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|2021-04-12T20:33:02+02:00|
-|Liner%20WWS%20Telltale|Liner WWS Telltale|Liner WWS Telltale|-|-|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|2021-04-12T20:33:02+02:00|
-|Liner%20X%2FO%20Bushing|Liner X/O Bushing|Liner X/O Bushing|-|-|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|2021-04-12T20:33:02+02:00|
-|Mandrel%20Insert|Mandrel Insert|Mandrel Insert|-|-|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|2021-04-12T20:33:02+02:00|
-|Mechanical%20Packer|Mechanical Packer|Mechanical Packer|-|-|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|2021-04-12T20:33:02+02:00|
-|Milled%20Window|Milled Window|Milled Window|-|-|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|2021-04-12T20:33:02+02:00|
-|Mud%20Line%20Suspension%20Cap|Mud Line Suspension Cap|Mud Line Suspension Cap|-|-|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|2021-04-12T20:33:02+02:00|
-|Mud-Line%20Tubing%20Hanger|Mud-Line Tubing Hanger|Mud-Line Tubing Hanger|-|-|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|2021-04-12T20:33:02+02:00|
-|Open%20Hole%20Packer|Open Hole Packer|Open Hole Packer|-|-|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|2021-04-12T20:33:02+02:00|
-|Pack%20Off%20Tubing%20Hanger|Pack Off Tubing Hanger|Pack Off Tubing Hanger|-|-|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|2021-04-12T20:33:02+02:00|
-|Packer|Packer|Packer|-|-|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|2021-04-12T20:33:02+02:00|
-|PBR%20Female|PBR Female|PBR Female|-|-|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|2021-04-12T20:33:02+02:00|
-|PBR%20Traveller|PBR Traveller|PBR Traveller|-|-|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|2021-04-12T20:33:02+02:00|
-|PBR%20With%20Seal%20Stem|PBR With Seal Stem|PBR With Seal Stem|-|-|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|2021-04-12T20:33:02+02:00|
-|Perforated%20Joint%28s%29|Perforated Joint(s)|Perforated Joint(s)|-|-|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|2021-04-12T20:33:02+02:00|
-|Permanent%20Packer|Permanent Packer|Permanent Packer|-|-|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|2021-04-12T20:33:02+02:00|
-|Polished%20Bore%20Receptacles|Polished Bore Receptacles|Polished Bore Receptacles|-|-|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|2021-04-12T20:33:02+02:00|
-|Pup%20Joint%20With%20Centralizer|Pup Joint With Centralizer|Pup Joint With Centralizer|-|-|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|2021-04-12T20:33:02+02:00|
-|Pup%20Joint|Pup Joint|Pup Joint|-|-|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|2021-04-12T20:33:02+02:00|
-|Retrievable%20Packer|Retrievable Packer|Retrievable Packer|-|-|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|2021-04-12T20:33:02+02:00|
-|Slip%20and%20Seal|Slip and Seal|Slip and Seal|-|-|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|2021-04-12T20:33:02+02:00|
-|Slotted%20Casing|Slotted Casing|Slotted Casing|-|-|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|2021-04-12T20:33:02+02:00|
-|Split|Split|Split|-|-|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|2021-04-12T20:33:02+02:00|
-|Squeeze%20Packer|Squeeze Packer|Squeeze Packer|-|-|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|2021-04-12T20:33:02+02:00|
-|Stage%20Collar|Stage Collar|Stage Collar|-|-|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|2021-04-12T20:33:02+02:00|
-|Straddle%20Packer|Straddle Packer|Straddle Packer|-|-|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|2021-04-12T20:33:02+02:00|
-|Swelling%20Packer|Swelling Packer|Swelling Packer|-|-|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|2021-04-12T20:33:02+02:00|
-|Tail%20End%20%28For%20Pipe%20w%2Fo%20shoe%29|Tail End (For Pipe w/o shoe)|Tail End (For Pipe w/o shoe)|-|-|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|2021-04-12T20:33:02+02:00|
-|Tail%20Joint|Tail Joint|Tail Joint|-|-|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|2021-04-12T20:33:02+02:00|
-|Tubing%20Drain|Tubing Drain|Tubing Drain|-|-|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|2021-04-12T20:33:02+02:00|
-|Tubing%20Hanger%20%28bowl%20weevil%29|Tubing Hanger (bowl weevil)|Tubing Hanger (bowl weevil)|-|-|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|2021-04-12T20:33:02+02:00|
-|Tubing%20Hanger%20%28tension%29|Tubing Hanger (tension)|Tubing Hanger (tension)|-|-|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|2021-04-12T20:33:02+02:00|
-|Tubing%20Hanger|Tubing Hanger|Tubing Hanger|-|-|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|2021-04-12T20:33:02+02:00|
-|Unknown|Unknown|Unknown|-|-|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|2021-04-12T20:33:02+02:00|
-|Wellbore%20Equipment|Wellbore Equipment|Wellbore Equipment|-|-|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|2021-04-12T20:33:02+02:00|
+|`id` with prefix `namespace:reference-data--TubularComponentType:`|Code|Name|Alias|Description|SectionTypeID|AttributionAuthority|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|AdjustableUnion|AdjustableUnion|Adjustable Union|-|-|TubularSectionType:WellboreEquipment:|OSDU|Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.|2023-06-13T10:55:49+00:00|
+|Anchor-Catcher|Anchor-Catcher|Anchor/Catcher|-|-|TubularSectionType:WellboreEquipment:|OSDU|Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.|2023-06-13T10:55:49+00:00|
+|AnchorSealAssembly|AnchorSealAssembly|Anchor Seal Assembly|-|-|TubularSectionType:WellboreEquipment:|OSDU|Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.|2023-06-13T10:55:49+00:00|
+|AnnularDumpValve|AnnularDumpValve|Annular Dump Valve|-|-|TubularSectionType:WellboreEquipment:|OSDU|Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.|2023-06-13T10:55:49+00:00|
+|AnnularIsolationValve|AnnularIsolationValve|Annular Isolation Valve|-|-|TubularSectionType:WellboreEquipment:|OSDU|Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.|2023-06-13T10:55:49+00:00|
+|AnnularSafetyValvePacker|AnnularSafetyValvePacker|Annular Safety Valve Packer|-|-|TubularSectionType:Packer:|OSDU|Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.|2023-06-13T10:55:49+00:00|
+|AnnulusBarrier|AnnulusBarrier|Annulus Barrier|-|-|TubularSectionType:WellboreEquipment:|OSDU|Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.|2023-06-13T10:55:49+00:00|
+|BackFlowValve|BackFlowValve|Back Flow Valve|-|-|TubularSectionType:WellboreEquipment:|OSDU|Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.|2023-06-13T10:55:49+00:00|
+|BackPressureValve|BackPressureValve|Back Pressure Valve|-|-|TubularSectionType:WellboreEquipment:|OSDU|Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.|2023-06-13T10:55:49+00:00|
+|BallShearSub|BallShearSub|Ball Shear Sub|-|-|TubularSectionType:WellboreEquipment:|OSDU|Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.|2023-06-13T10:55:49+00:00|
+|BlankingSleeve|BlankingSleeve|Blanking Sleeve|-|-|TubularSectionType:WellboreEquipment:|OSDU|Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.|2023-06-13T10:55:49+00:00|
+|BlastJoints|BlastJoints|Blast Joint(s)|-|-|TubularSectionType:WellboreEquipment:|OSDU|Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.|2023-06-13T10:55:49+00:00|
+|BlindPipe|BlindPipe|Blind Pipe|-|-|TubularSectionType:Casing:|OSDU|Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.|2023-06-13T10:55:49+00:00|
+|BollWeevil|BollWeevil|Boll Weevil|-|-|TubularSectionType:WellboreEquipment:|OSDU|Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.|2023-06-13T10:55:49+00:00|
+|BottomHoleSpring|BottomHoleSpring|Bottom Hole Spring|-|-|TubularSectionType:WellboreEquipment:|OSDU|Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.|2023-06-13T10:55:49+00:00|
+|BridgePlug|BridgePlug|Bridge Plug|-|-|TubularSectionType:WellboreEquipment:|OSDU|Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.|2023-06-13T10:55:49+00:00|
+|BullNose|BullNose|Bull Nose|-|-|TubularSectionType:WellboreEquipment:|OSDU|Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.|2023-06-13T10:55:49+00:00|
+|BullPlug|BullPlug|Bull Plug|-|-|TubularSectionType:WellboreEquipment:|OSDU|Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.|2023-06-13T10:55:49+00:00|
+|BurstDisc|BurstDisc|Burst Disc|-|-|TubularSectionType:WellboreEquipment:|OSDU|Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.|2023-06-13T10:55:49+00:00|
+|CasingCollar|CasingCollar|Casing Collar|-|-|TubularSectionType:Casing:|OSDU|Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.|2023-06-13T10:55:49+00:00|
+|CasingExternalPacker|CasingExternalPacker|Casing External Packer|-|-|TubularSectionType:Packer:|OSDU|Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.|2023-06-13T10:55:49+00:00|
+|CasingHeadHousing|CasingHeadHousing|Casing Head Housing|-|-|TubularSectionType:Casing:|OSDU|Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.|2023-06-13T10:55:49+00:00|
+|CasingMLSHanger|CasingMLSHanger|Casing MLS Hanger|-|-|TubularSectionType:Hangers:|OSDU|Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.|2023-06-13T10:55:49+00:00|
+|CasingMLSRunningTool|CasingMLSRunningTool|Casing MLS Running Tool|-|-|TubularSectionType:WellboreEquipment:|OSDU|Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.|2023-06-13T10:55:49+00:00|
+|CasingPatch|CasingPatch|Casing Patch|-|-|TubularSectionType:Casing:|OSDU|Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.|2023-06-13T10:55:49+00:00|
+|CasingScraper|CasingScraper|Casing Scraper|-|-|TubularSectionType:CasingScraper:|OSDU|Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.|2023-06-13T10:55:49+00:00|
+|CasingSealbore|CasingSealbore|Casing Sealbore|-|-|TubularSectionType:WellboreEquipment:|OSDU|Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.|2023-06-13T10:55:49+00:00|
+|CasingSwivel|CasingSwivel|Casing Swivel|-|-|TubularSectionType:Casing:|OSDU|Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.|2023-06-13T10:55:49+00:00|
+|Casing|Casing|Casing|-|-|TubularSectionType:Casing:|OSDU|Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.|2023-06-13T10:55:49+00:00|
+|CementRetainer|CementRetainer|Cement Retainer|-|-|TubularSectionType:WellboreEquipment:|OSDU|Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.|2023-06-13T10:55:49+00:00|
+|CementStageTool|CementStageTool|Cement Stage Tool|-|-|TubularSectionType:Casing:|OSDU|Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.|2023-06-13T10:55:49+00:00|
+|ChemicalInjectionValve|ChemicalInjectionValve|Chemical Injection Valve|-|-|TubularSectionType:WellboreEquipment:|OSDU|Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.|2023-06-13T10:55:49+00:00|
+|ChokeSleeve|ChokeSleeve|Choke Sleeve|-|-|TubularSectionType:WellboreEquipment:|OSDU|Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.|2023-06-13T10:55:49+00:00|
+|CirculatingSleeve|CirculatingSleeve|Circulating Sleeve|-|-|TubularSectionType:WellboreEquipment:|OSDU|Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.|2023-06-13T10:55:49+00:00|
+|CirculatingString|CirculatingString|Circulating String|-|-|TubularSectionType:WellboreEquipment:|OSDU|Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.|2023-06-13T10:55:49+00:00|
+|CollarLatch|CollarLatch|Collar Latch|-|-|TubularSectionType:WellboreEquipment:|OSDU|Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.|2023-06-13T10:55:49+00:00|
+|CommunicationCoupling|CommunicationCoupling|Communication Coupling|-|-|TubularSectionType:WellboreEquipment:|OSDU|Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.|2023-06-13T10:55:49+00:00|
+|Conductor.StovePipe|Conductor.StovePipe|Conductor. Stove Pipe|-|-|TubularSectionType:WellboreEquipment:|OSDU|Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.|2023-06-13T10:55:49+00:00|
+|Connector.Collar.Coupling|Connector.Collar.Coupling|Connector. Collar. Coupling|-|-|TubularSectionType:WellboreEquipment:|OSDU|Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.|2023-06-13T10:55:49+00:00|
+|ControlLineAnchor|ControlLineAnchor|Control Line Anchor|-|-|TubularSectionType:WellboreEquipment:|OSDU|Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.|2023-06-13T10:55:49+00:00|
+|CrossoverDiameterChangeDown|CrossoverDiameterChangeDown|Crossover (diameter change) down|-|-|TubularSectionType:Casing:|OSDU|Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.|2023-06-13T10:55:49+00:00|
+|CrossoverDiameterChangeUp|CrossoverDiameterChangeUp|Crossover (diameter change) up|-|-|TubularSectionType:Casing:|OSDU|Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.|2023-06-13T10:55:49+00:00|
+|CrossoverThreadChange|CrossoverThreadChange|Crossover (thread change)|-|-|TubularSectionType:Casing:|OSDU|Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.|2023-06-13T10:55:49+00:00|
+|DebraSealPacker|DebraSealPacker|Debra Seal Packer|-|-|TubularSectionType:Packer:|OSDU|Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.|2023-06-13T10:55:49+00:00|
+|DebrisSub|DebrisSub|Debris Sub|-|-|TubularSectionType:WellboreEquipment:|OSDU|Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.|2023-06-13T10:55:49+00:00|
+|Deflector|Deflector|Deflector|-|-|TubularSectionType:WellboreEquipment:|OSDU|Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.|2023-06-13T10:55:49+00:00|
+|DisappointmentPlug|DisappointmentPlug|Disappointment Plug|-|-|TubularSectionType:WellboreEquipment:|OSDU|Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.|2023-06-13T10:55:49+00:00|
+|DragSpring|DragSpring|Drag Spring|-|-|TubularSectionType:WellboreEquipment:|OSDU|Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.|2023-06-13T10:55:49+00:00|
+|DrillableBridgePlug|DrillableBridgePlug|Drillable Bridge Plug|-|-|TubularSectionType:WellboreEquipment:|OSDU|Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.|2023-06-13T10:55:49+00:00|
+|DualPacker|DualPacker|Dual Packer|-|-|TubularSectionType:Packer:|OSDU|Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.|2023-06-13T10:55:49+00:00|
+|DualPackOffTubingHanger|DualPackOffTubingHanger|Dual Pack Off Tubing Hanger|-|-|TubularSectionType:Hangers:|OSDU|Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.|2023-06-13T10:55:49+00:00|
+|DualTubingHanger|DualTubingHanger|Dual Tubing Hanger|-|-|TubularSectionType:WellboreEquipment:|OSDU|Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.|2023-06-13T10:55:49+00:00|
+|DualTubing|DualTubing|Dual Tubing|-|-|TubularSectionType:WellboreEquipment:|OSDU|Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.|2023-06-13T10:55:49+00:00|
+|EntryGuide_HalfMuleShoe|EntryGuide_HalfMuleShoe|Entry Guide_Half Mule Shoe|-|-|TubularSectionType:WellboreEquipment:|OSDU|Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.|2023-06-13T10:55:49+00:00|
+|EqualisingSub|EqualisingSub|Equalising Sub|-|-|TubularSectionType:WellboreEquipment:|OSDU|Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.|2023-06-13T10:55:49+00:00|
+|ESPPacker|ESPPacker|ESP Packer|-|-|TubularSectionType:Packer:|OSDU|Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.|2023-06-13T10:55:49+00:00|
+|ExitSub|ExitSub|Exit Sub|-|-|TubularSectionType:WellboreEquipment:|OSDU|Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.|2023-06-13T10:55:49+00:00|
+|ExpandableSolidCasing|ExpandableSolidCasing|Expandable Solid Casing|-|-|TubularSectionType:WellboreEquipment:|OSDU|Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.|2023-06-13T10:55:49+00:00|
+|ExpansionJointWithNipple|ExpansionJointWithNipple|Expansion Joint With Nipple|-|-|TubularSectionType:WellboreEquipment:|OSDU|Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.|2023-06-13T10:55:49+00:00|
+|ExpansionJoint|ExpansionJoint|Expansion Joint|-|-|TubularSectionType:WellboreEquipment:|OSDU|Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.|2023-06-13T10:55:49+00:00|
+|Extenda|Extenda|Extenda|-|-|TubularSectionType:WellboreEquipment:|OSDU|Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.|2023-06-13T10:55:49+00:00|
+|ExtendedNeck|ExtendedNeck|Extended neck|-|-|TubularSectionType:WellboreEquipment:|OSDU|Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.|2023-06-13T10:55:49+00:00|
+|ExternalCasingPatch|ExternalCasingPatch|External casing Patch|-|-|TubularSectionType:WellboreEquipment:|OSDU|Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.|2023-06-13T10:55:49+00:00|
+|ExtraLongTubingSealReceptacle|ExtraLongTubingSealReceptacle|Extra Long Tubing Seal Receptacle|-|-|TubularSectionType:WellboreEquipment:|OSDU|Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.|2023-06-13T10:55:49+00:00|
+|FilterUnit|FilterUnit|Filter Unit|-|-|TubularSectionType:WellboreEquipment:|OSDU|Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.|2023-06-13T10:55:49+00:00|
+|FlagJoint|FlagJoint|Flag Joint|-|-|TubularSectionType:WellboreEquipment:|OSDU|Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.|2023-06-13T10:55:49+00:00|
+|FlexLockTubingHanger|FlexLockTubingHanger|Flex Lock Tubing Hanger|-|-|TubularSectionType:Hangers:|OSDU|Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.|2023-06-13T10:55:49+00:00|
+|FloatCollar|FloatCollar|Float Collar|-|-|TubularSectionType:FloatCollar:|OSDU|Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.|2023-06-13T10:55:49+00:00|
+|FlowCoupling|FlowCoupling|Flow Coupling|-|-|TubularSectionType:WellboreEquipment:|OSDU|Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.|2023-06-13T10:55:49+00:00|
+|FlutedCentralizer|FlutedCentralizer|Fluted Centralizer|-|-|TubularSectionType:WellboreEquipment:|OSDU|Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.|2023-06-13T10:55:49+00:00|
+|FracPlug|FracPlug|Frac Plug|-|-|TubularSectionType:WellboreEquipment:|OSDU|Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.|2023-06-13T10:55:49+00:00|
+|GasAnchorAdapterSub|GasAnchorAdapterSub|Gas Anchor Adapter Sub|-|-|TubularSectionType:WellboreEquipment:|OSDU|Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.|2023-06-13T10:55:49+00:00|
+|GasAnchorBullPlug|GasAnchorBullPlug|Gas Anchor Bull Plug|-|-|TubularSectionType:WellboreEquipment:|OSDU|Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.|2023-06-13T10:55:49+00:00|
+|GasAnchor|GasAnchor|Gas Anchor|-|-|TubularSectionType:WellboreEquipment:|OSDU|Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.|2023-06-13T10:55:49+00:00|
+|GaugeCarrier|GaugeCarrier|Gauge Carrier|-|-|TubularSectionType:WellboreEquipment:|OSDU|Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.|2023-06-13T10:55:49+00:00|
+|GravelPacker|GravelPacker|Gravel Packer|-|-|TubularSectionType:Packer:|OSDU|Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.|2023-06-13T10:55:49+00:00|
+|GravelPackExtension|GravelPackExtension|Gravel Pack Extension|-|-|TubularSectionType:WellboreEquipment:|OSDU|Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.|2023-06-13T10:55:49+00:00|
+|GravelpackO-RingSub|GravelpackO-RingSub|Gravelpack O-Ring Sub|-|-|TubularSectionType:WellboreEquipment:|OSDU|Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.|2023-06-13T10:55:49+00:00|
+|GravelPackSealbore|GravelPackSealbore|Gravel Pack Sealbore|-|-|TubularSectionType:WellboreEquipment:|OSDU|Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.|2023-06-13T10:55:49+00:00|
+|GuideString|GuideString|Guide String|-|-|TubularSectionType:WellboreEquipment:|OSDU|Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.|2023-06-13T10:55:49+00:00|
+|GunBullNose|GunBullNose|Gun Bull Nose|-|-|TubularSectionType:WellboreEquipment:|OSDU|Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.|2023-06-13T10:55:49+00:00|
+|GunRelease|GunRelease|Gun Release|-|-|TubularSectionType:WellboreEquipment:|OSDU|Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.|2023-06-13T10:55:49+00:00|
+|HoledCasing|HoledCasing|Holed Casing|-|-|TubularSectionType:Casing:|OSDU|Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.|2023-06-13T10:55:49+00:00|
+|HotOilCirculatingString|HotOilCirculatingString|Hot Oil Circulating String|-|-|TubularSectionType:WellboreEquipment:|OSDU|Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.|2023-06-13T10:55:49+00:00|
+|HydraulicPacker|HydraulicPacker|Hydraulic Packer|-|-|TubularSectionType:Packer:|OSDU|Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.|2023-06-13T10:55:49+00:00|
+|IndicatingSub|IndicatingSub|Indicating Sub|-|-|TubularSectionType:WellboreEquipment:|OSDU|Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.|2023-06-13T10:55:49+00:00|
+|InflatablePacker|InflatablePacker|Inflatable Packer|-|-|TubularSectionType:Packer:|OSDU|Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.|2023-06-13T10:55:49+00:00|
+|InjectThroughPacker|InjectThroughPacker|Inject through Packer|-|-|TubularSectionType:Packer:|OSDU|Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.|2023-06-13T10:55:49+00:00|
+|IsolationValve|IsolationValve|Isolation Valve|-|-|TubularSectionType:WellboreEquipment:|OSDU|Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.|2023-06-13T10:55:49+00:00|
+|KillValve|KillValve|Kill Valve|-|-|TubularSectionType:WellboreEquipment:|OSDU|Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.|2023-06-13T10:55:49+00:00|
+|KnockOutIsolationValve|KnockOutIsolationValve|Knock Out Isolation Valve|-|-|TubularSectionType:WellboreEquipment:|OSDU|Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.|2023-06-13T10:55:49+00:00|
+|LandingCollar|LandingCollar|Landing Collar|-|-|TubularSectionType:WellboreEquipment:|OSDU|Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.|2023-06-13T10:55:49+00:00|
+|LateralWindow|LateralWindow|Lateral Window|-|-|TubularSectionType:WellboreEquipment:|OSDU|Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.|2023-06-13T10:55:49+00:00|
+|Launcher|Launcher|Launcher|-|-|TubularSectionType:WellboreEquipment:|OSDU|Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.|2023-06-13T10:55:49+00:00|
+|LinerBallCatcherSub|LinerBallCatcherSub|Liner Ball catcher Sub|-|-|TubularSectionType:WellboreEquipment:|OSDU|Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.|2023-06-13T10:55:49+00:00|
+|LinerBullnose|LinerBullnose|Liner Bullnose|-|-|TubularSectionType:WellboreEquipment:|OSDU|Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.|2023-06-13T10:55:49+00:00|
+|LinerCollar|LinerCollar|Liner Collar|-|-|TubularSectionType:WellboreEquipment:|OSDU|Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.|2023-06-13T10:55:49+00:00|
+|LinerDrop-offTool|LinerDrop-offTool|Liner Drop-off Tool|-|-|TubularSectionType:WellboreEquipment:|OSDU|Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.|2023-06-13T10:55:49+00:00|
+|LinerFlapperValve|LinerFlapperValve|Liner Flapper Valve|-|-|TubularSectionType:WellboreEquipment:|OSDU|Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.|2023-06-13T10:55:49+00:00|
+|LinerFunnel|LinerFunnel|Liner Funnel|-|-|TubularSectionType:WellboreEquipment:|OSDU|Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.|2023-06-13T10:55:49+00:00|
+|LinerWWS|LinerWWS|Liner (WWS)|-|-|TubularSectionType:WellboreEquipment:|OSDU|Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.|2023-06-13T10:55:49+00:00|
 
 **_This reference value type contains more than 100 entries and is therefore truncated. See the reference-values repository for the complete list._**
 

@@ -1415,7 +1415,7 @@ Detailed report of changes _after_ [2023-05-05](./_ChangeReports/ChangeReport-20
         3. [`osdu:wks:reference-data--DataQualityRuleStatus`](./reference-data/DataQualityRuleStatus.1.0.0.md) (FIXED) like "Active", "Inactive", "Development".
         4. [`osdu:wks:reference-data--QualityAssessmentMethod:1.0.0`](./reference-data/QualityAssessmentMethod.1.0.0.md) (LOCAL) with examples "DimensionWeightedAverageAssessment", "WeightedAverageAssessment".
         5. [`osdu:wks:reference-data--QualityAssessmentState:1.0.0`](./reference-data/QualityAssessmentState.1.0.0.md) (FIXED) with "Passed", "Failed", "Error", "Unevaluated". 
-    4. **Well Delivery**<br>Deprecating reference value lists, which carry too generic names and replacing them by
+    4. **Well Domain**<br>Deprecating reference value lists, which carry too generic names and replacing them by
        context-revealing names:
         1. [`osdu:wks:reference-data--ActivityType.1.0.1`](../Guides/MigrationGuides/M19/reference-data--ActivityType.1.0.0.md)
            is superseded
@@ -1435,3 +1435,14 @@ Detailed report of changes _after_ [2023-05-05](./_ChangeReports/ChangeReport-20
            with a new `SectionTypeID` property. The existing reference values have been augmented with
            TubularSectionType
            values.
+    5. **Preferred Schema Version** configurations<br>
+       A new reference value list
+       [`osdu:wks:reference-data--PreferredSchemaVersion:1.0.0`](./reference-data/PreferredSchemaVersion.1.0.0.md) is
+       made available, which allows platform owners and operators to 'control' the schema version adoption by setting
+       guidelines: minimum required schema version, maximum permitted and preferred version. At the moment, there is no
+       documented usage. The reference value list is under LOCAL governance, thus under owner/operator control. OSDU
+       will default the list with the first and latest major schema versions. The code for the records is defined via
+       the kind, stripped by the minor and patch version numbers, e.g. `osdu:wks:master-data--Wellbore:1.`. The current
+       OSDU defaults are provided
+       in [this manifest](../ReferenceValues/Manifests/reference-data/LOCAL/PreferredSchemaVersion.1.0.0.json).
+       See also the Schema Usage Guide [Appendix D.5 Schema Version Management/Configuration](../Guides/Chapters/93-OSDU-Schemas.md#appendix-d5-schema-version-managementconfiguration)
