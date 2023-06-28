@@ -4,10 +4,10 @@
 
 [[_TOC_]]
 
-# PreferredSchemaVersion [Status: Pending]
+# PreferredSchemaVersion [Status: Accepted]
 A configuration record to identify a minimum, maximum and a preferred schema version for a given schema kind fragment defined by major version number, e.g., `osdu:wks:group-type--EntityType:2.`. This kind fragment is the `data.Code` and part of the `id`  of the reference-data--PreferredSchemaVersion record.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--PreferredSchemaVersion:1.0.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: LOCAL
 * Reference value workbook [PreferredSchemaVersion.1.0.0.xlsx](../../ReferenceValues/Authoring/PreferredSchemaVersion.1.0.0.xlsx)
@@ -116,7 +116,8 @@ A configuration record to identify a minimum, maximum and a preferred schema ver
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.PreferredKindVersion| |string|required|Preferred Kind Version|The preferred schema kind for the entity type. This expresses the desired kind by the platform owner/operator. The kind may not be the latest kind registered with the Schema service.|<code>^[\w\-\.]+:[\w\-\.]+:[\w\-\.]+:[0-9]+.[0-9]+.[0-9]+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|osdu:wks:master-data--Wellbore:1.3.0|
 |data.MinimumKindVersion| |string|required|Minimum Kind Version|The minimum required schema kind for the entity type. This expresses the minimum required kind by the platform owner/operator.|<code>^[\w\-\.]+:[\w\-\.]+:[\w\-\.]+:[0-9]+.[0-9]+.[0-9]+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|osdu:wks:master-data--Wellbore:1.1.0|
-|data.MaximumKindVersion| |string|optional|Maximum Kind Version|The maximum or highest required schema kind for the entity type. Versions higher than the maximum version kind are not accepted by the platform owner/operator.|<code>^[\w\-\.]+:[\w\-\.]+:[\w\-\.]+:[0-9]+.[0-9]+.[0-9]+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|osdu:wks:master-data--Wellbore:1.4.0|
+|data.MaximumKindVersion| |string|required|Maximum Kind Version|The maximum or highest permitted schema kind for the entity type. Versions higher than the maximum version kind are not accepted by the platform owner/operator.|<code>^[\w\-\.]+:[\w\-\.]+:[\w\-\.]+:[0-9]+.[0-9]+.[0-9]+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|osdu:wks:master-data--Wellbore:1.4.0|
+|data.IsPreferredMajorVersion| |boolean|optional|Is Preferred Major Version|In case of multiple major versions active simultaneously, this flag identifies the preferred major schema version.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

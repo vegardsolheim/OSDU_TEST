@@ -483,7 +483,7 @@
 |&rarr; [`osdu:wks:reference-data--PlugType:1.0.0`](../reference-data/PlugType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--PlugType:1.0.1`](../reference-data/PlugType.1.0.1.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--PorosityMeasurementType:1.0.0`](../reference-data/PorosityMeasurementType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
-|&rarr; [`osdu:wks:reference-data--PreferredSchemaVersion:1.0.0`](../reference-data/PreferredSchemaVersion.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--PreferredSchemaVersion:1.0.0`](../reference-data/PreferredSchemaVersion.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--PressureMeasurementType:1.0.0`](../reference-data/PressureMeasurementType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--ProcessingParameterType:1.0.0`](../reference-data/ProcessingParameterType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--ProjectRole:1.0.0`](../reference-data/ProjectRole.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
@@ -955,7 +955,7 @@
 |&rarr; [`osdu:wks:reference-data--DataQualityRule:1.0.0`](../reference-data/DataQualityRule.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--DataQualityRuleSet:1.0.0`](../reference-data/DataQualityRuleSet.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--DataQualityRuleStatus:1.0.0`](../reference-data/DataQualityRuleStatus.1.0.0.md)|**New schema**|PUBLISHED|-|
-|&rarr; [`osdu:wks:reference-data--PreferredSchemaVersion:1.0.0`](../reference-data/PreferredSchemaVersion.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--PreferredSchemaVersion:1.0.0`](../reference-data/PreferredSchemaVersion.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--QualityAssessmentMethod:1.0.0`](../reference-data/QualityAssessmentMethod.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--QualityAssessmentState:1.0.0`](../reference-data/QualityAssessmentState.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--QualityDataRule:1.1.1`](../reference-data/QualityDataRule.1.1.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|

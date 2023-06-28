@@ -116,14 +116,20 @@
             "MaximumKindVersion": {
               "type": "string",
               "title": "Maximum Kind Version",
-              "description": "The maximum or highest required schema kind for the entity type. Versions higher than the maximum version kind are not accepted by the platform owner/operator.",
+              "description": "The maximum or highest permitted schema kind for the entity type. Versions higher than the maximum version kind are not accepted by the platform owner/operator.",
               "example": "osdu:wks:master-data--Wellbore:1.4.0",
               "pattern": "^[\\w\\-\\.]+:[\\w\\-\\.]+:[\\w\\-\\.]+:[0-9]+.[0-9]+.[0-9]+$"
+            },
+            "IsPreferredMajorVersion": {
+              "type": "boolean",
+              "title": "Is Preferred Major Version",
+              "description": "In case of multiple major versions active simultaneously, this flag identifies the preferred major schema version."
             }
           },
           "required": [
             "PreferredKindVersion",
-            "MinimumKindVersion"
+            "MinimumKindVersion",
+            "MaximumKindVersion"
           ],
           "title": "IndividualProperties"
         },
@@ -145,7 +151,7 @@
     "legal"
   ],
   "additionalProperties": false,
-  "x-osdu-review-status": "Pending",
+  "x-osdu-review-status": "Accepted",
   "x-osdu-governance-model": "LOCAL",
   "x-osdu-governance-authorities": [
     "OSDU"
