@@ -17,9 +17,9 @@ class PreferredSchemaVersion(object):
                                                      RvConstants.AUTHORING, f'{PREFERRED_SCHEMA_VERSION}.xlsx')
 
     COLUMNS = ['Name', 'Description', 'Code',
-               EntityDependencies.MIN_KIND_VER, EntityDependencies.MAX_KIND_VER, EntityDependencies.PRF_KIND_VER]
+               EntityDependencies.MIN_KIND_VER, EntityDependencies.MAX_KIND_VER, EntityDependencies.PRF_KIND_VER,
+               EntityDependencies.PREFERRED_MAJOR]
     def __init__(self):
-        self.__write = False
         self.__header_row = -1
         self.__header_lut = {}
         self.__sheet = None
