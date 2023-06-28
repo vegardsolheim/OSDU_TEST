@@ -2591,6 +2591,12 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
       }
     ],
+    "osdu:wks:reference-data--PreferredSchemaVersion:1.0.0": [
+      {
+        "Path": "data.NameAlias[].AliasNameTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+      }
+    ],
     "osdu:wks:reference-data--PressureMeasurementType:1.0.0": [
       {
         "Path": "data.NameAlias[].AliasNameTypeID",
@@ -29299,6 +29305,7 @@
       }
     ]
   },
+  "PreferredSchemaVersion": {},
   "PressureMeasurementType": {
     "osdu:wks:work-product-component--RockSampleAnalysis:1.0.0": [
       {
@@ -50672,6 +50679,12 @@
       }
     ],
     "osdu:wks:reference-data--PorosityMeasurementType:1.0.0": [
+      {
+        "Path": "data.NameAlias[].DefinitionOrganisationID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+      }
+    ],
+    "osdu:wks:reference-data--PreferredSchemaVersion:1.0.0": [
       {
         "Path": "data.NameAlias[].DefinitionOrganisationID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"

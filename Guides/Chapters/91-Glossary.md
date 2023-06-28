@@ -1264,6 +1264,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
   the object.
   * Business processes operate on the object over time and may change its properties. This means that the object is versioned while its identity remains the same.
   * The objects tend to be physical (e.g., wellbore, oil field) or business activities (e.g., seismic acquisition).
+<a name="Maximum-Schema-Version-Configuration"></a>
+* **Maximum Schema Version Configuration**<br>
+  (Configuration) A way a platform owner/operator can indicate the highest permitted schema version for a given, versioned entity schema.<br>
+    &rarr; _Schema Usage Guide:_ [Appendix D.5 Schema Version Management/Configuration](93-OSDU-Schemas.md#appendix-d5-schema-version-managementconfiguration)   <br>&rarr; _OSDU types/schemas:_ [reference-data--PreferredSchemaVersion](../../E-R/reference-data/PreferredSchemaVersion.1.0.0.md)
 <a name="Measurement"></a>
 * **Measurement**
   * **Measurement**<br>
@@ -1283,6 +1287,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Metropolitan Area**<br>
   (GeoPoliticalEntityType) Area governed by a Metropolitan Area-like related system. Metropolitan Area is represented as GeoPoliticalEntityType in OSDU.<br>
     &rarr; _OSDU types/schemas:_ [AbstractGeoPoliticalContext](../../E-R/abstract/AbstractGeoPoliticalContext.1.0.0.md), [master-data--GeoPoliticalEntity](../../E-R/master-data/GeoPoliticalEntity.1.1.0.md)
+<a name="Minimum-Schema-Version-Configuration"></a>
+* **Minimum Schema Version Configuration**<br>
+  (Configuration) A way a platform owner/operator can indicate a minimum schema version for a given, versioned entity schema.<br>
+    &rarr; _Schema Usage Guide:_ [Appendix D.5 Schema Version Management/Configuration](93-OSDU-Schemas.md#appendix-d5-schema-version-managementconfiguration)   <br>&rarr; _OSDU types/schemas:_ [reference-data--PreferredSchemaVersion](../../E-R/reference-data/PreferredSchemaVersion.1.0.0.md)
 <a name="Model-Feature"></a>
 * **Model Feature**<br>
   (OSDU entity type **ModelFeature** in group-type master-data) Description: _A ModelFeature is an explicit description of the relationships between geologic features such as rock volume features (e.g. stratigraphic units, geobodies, phase unit) and boundary features (e.g., genetic, tectonic, and fluid boundaries)._<br>
@@ -1616,6 +1624,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Prefecture**<br>
   (GeoPoliticalEntityType) Area governed by a Prefecture-like related system. Prefecture is represented as GeoPoliticalEntityType in OSDU.<br>
     &rarr; _OSDU types/schemas:_ [AbstractGeoPoliticalContext](../../E-R/abstract/AbstractGeoPoliticalContext.1.0.0.md), [master-data--GeoPoliticalEntity](../../E-R/master-data/GeoPoliticalEntity.1.1.0.md)
+<a name="Preferred-Schema-Version"></a>
+* **Preferred Schema Version**<br>
+  (OSDU entity type **PreferredSchemaVersion** in group-type reference-data) Description: _A configuration record to identify a minimum, maximum and a preferred schema version for a given schema kind fragment defined by major version number, e.g., `osdu:wks:group-type--EntityType:2.`. This kind fragment is the `data.Code` and part of the `id`  of the reference-data--PreferredSchemaVersion record._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--PreferredSchemaVersion](../../E-R/reference-data/PreferredSchemaVersion.1.0.0.md)
 <a name="Pressure-Measurement-Type"></a>
 * **Pressure Measurement Type**<br>
   (OSDU entity type **PressureMeasurementType** in group-type reference-data) Description: _The enumeration for PressureMeasurement types like Ambient or Overburden._<br>
@@ -1997,6 +2009,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Schema Upgrade Specification**<br>
   (OSDU entity type **SchemaUpgradeSpecification** in group-type reference-data) Description: _A reference list containing schema upgrade specifications feeding the OSDU schema upgrade service._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--SchemaUpgradeSpecification](../../E-R/reference-data/SchemaUpgradeSpecification.1.0.0.md)
+<a name="Schema-Version-Configuration"></a>
+* **Schema Version Configuration**<br>
+  (Configuration) A way to manage and steer the adoption of schema versions if multiple minor or patch versions are defined for the same entity.<br>
+    &rarr; _Schema Usage Guide:_ [Appendix D.5 Schema Version Management/Configuration](93-OSDU-Schemas.md#appendix-d5-schema-version-managementconfiguration)   <br>&rarr; _OSDU types/schemas:_ [reference-data--PreferredSchemaVersion](../../E-R/reference-data/PreferredSchemaVersion.1.0.0.md)
 <a name="Scheme"></a>
 * **Scheme**<br>
   (PPDM) A scheme is a named set of criteria that has been organized by an authoritative source, and which is used as a reference in analysis, interpretation or organization of data. A data schema is a kind of scheme.

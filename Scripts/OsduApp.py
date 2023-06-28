@@ -23,10 +23,11 @@ from Scripts.UserGuide import ValidateInternalLinks, Glossary, UsageGuide
 from Scripts.Utility import Utility
 from Scripts.MarkdownJsonFragmentMerger import MarkdownJsonFragmentMerger
 from Scripts.GenerateProposedReferenceValueWorkbooks import GenerateProposedReferenceValueWorkbooks
+from Scripts.PreferredSchemaVersion import PreferredSchemaVersion
 from Scripts.ReferenceDataOrphanCheck import ReferenceDataOrphanCheck
 from Scripts.SchemaUpgradeConfiguration import SchemaUpgradeConfiguration, SchemaUpgradeReferenceCatalog
 from Scripts.SchemaUpgradeConfigurationTester import SchemaUpgradeTester
-from Scripts.ManifestGenerator import ManifestGenerator
+from Scripts.ManifestGenerator import ManifestGenerator, WorkbookReader
 from Scripts.SchemaServiceBootstrapper import SchemaServiceBootstrapper
 from Scripts.ItemsRequiringUpdates import ItemsRequiringUpdates
 
@@ -468,6 +469,13 @@ class OsduApp(wx.Frame):
         self.__populate_widget_function_lookup(m_widget, self.__report_active_entities,
                                                f'Function "{label}"\n{c_hlp}')
 
+        label = 'Update PreferredSchemaVersions.1.0.0 with defaults'
+        c_hlp = 'Create default content for osdu:wks:reference-data--PreferredSchemaVersions:1.0.0 ' \
+                'with preferred (latest), maximum (latest) and minimum schema version numbers.'
+        m_widget = functions_menu.Append(wx.ID_ANY, label, c_hlp)
+        self.__populate_widget_function_lookup(m_widget, self.__report_active_entities_preferred,
+                                               f'Function "{label}"\n{c_hlp}')
+
         label = 'Report all superseded entities'
         c_hlp = 'Create a list of kinds,' \
                 'which have been superseded.'
@@ -833,6 +841,10 @@ class OsduApp(wx.Frame):
         )
         lns.append('')
         Logger.WIDGET.AppendText('\n'.join(lns))
+
+    @staticmethod
+    def __report_active_entities_preferred(mid):
+        PreferredSchemaVersion()
 
     @staticmethod
     def __report_superseded_types(mid):
