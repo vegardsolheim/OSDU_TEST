@@ -20380,6 +20380,52 @@
       }
     ]
   },
+  "reference-data--ReservoirEstimatedVolumePropertyType.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "ReservoirEstimatedVolumePropertyType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--ReservoirEstimatedVolumePropertyType:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "reference-data--ReservoirEstimatedVolumeType.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "ReservoirEstimatedVolumeType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--ReservoirEstimatedVolumeType:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
   "reference-data--ReservoirSegmentType.1.0.0": {
     "dependencies": [
       "AbstractReferenceType.1.0.0"
@@ -20439,29 +20485,6 @@
       }
     ],
     "kind": "osdu:wks:reference-data--ReservoirType:1.0.0",
-    "relations": [
-      {
-        "cardinality": "1",
-        "name": "allOf",
-        "targetEntity": "AbstractReferenceType.1.0.0",
-        "targetGroup": "abstract",
-        "type": "composition"
-      }
-    ]
-  },
-  "reference-data--ReservoirUnitTechnicalRecoverablesType.1.0.0": {
-    "dependencies": [
-      "AbstractReferenceType.1.0.0"
-    ],
-    "entity_name": "ReservoirUnitTechnicalRecoverablesType",
-    "group": "reference-data",
-    "inherited_from": [
-      {
-        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
-        "name": "ReferenceType"
-      }
-    ],
-    "kind": "osdu:wks:reference-data--ReservoirUnitTechnicalRecoverablesType:1.0.0",
     "relations": [
       {
         "cardinality": "1",
@@ -29569,72 +29592,6 @@
     ],
     "superseded_by_latest": "work-product-component--IjkGridRepresentation.1.2.0"
   },
-  "work-product-component--InPlaceVolumes.1.0.0": {
-    "dependencies": [
-      "AbstractWPCGroupType.1.2.0",
-      "AbstractWorkProductComponent.1.1.0"
-    ],
-    "entity_name": "InPlaceVolumes",
-    "group": "work-product-component",
-    "inherited_from": [
-      {
-        "kind": "osdu:wks:AbstractWPCGroupType:1.2.0",
-        "name": "WorkProductComponent"
-      }
-    ],
-    "kind": "osdu:wks:work-product-component--InPlaceVolumes:1.0.0",
-    "relations": [
-      {
-        "cardinality": "1",
-        "name": "allOf",
-        "targetEntity": "AbstractWPCGroupType.1.2.0",
-        "targetGroup": "abstract",
-        "type": "composition"
-      },
-      {
-        "cardinality": "1",
-        "name": "allOf",
-        "targetEntity": "AbstractWorkProductComponent.1.1.0",
-        "targetGroup": "abstract",
-        "type": "composition"
-      },
-      {
-        "cardinality": "1",
-        "name": "HydrocarbonTypeID",
-        "targetEntity": "WellProductType",
-        "targetGroup": "reference-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "*",
-        "name": "TechnicalRecoverablesTypeIDs[]",
-        "targetEntity": "ReservoirUnitTechnicalRecoverablesType",
-        "targetGroup": "reference-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "1",
-        "name": "ParentObjectID",
-        "targetEntity": "Field",
-        "targetGroup": "master-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "1",
-        "name": "ParentObjectID",
-        "targetEntity": "Reservoir",
-        "targetGroup": "master-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "1",
-        "name": "ParentObjectID",
-        "targetEntity": "ReservoirSegment",
-        "targetGroup": "master-data",
-        "type": "relation"
-      }
-    ]
-  },
   "work-product-component--LocalBoundaryFeature.1.0.0": {
     "dependencies": [
       "AbstractWPCGroupType.1.0.0",
@@ -31726,6 +31683,86 @@
       }
     ],
     "superseded_by_latest": "work-product-component--ReservoirCompartmentInterpretation.1.2.0"
+  },
+  "work-product-component--ReservoirEstimatedVolumes.1.0.0": {
+    "dependencies": [
+      "AbstractWPCGroupType.1.2.0",
+      "AbstractWorkProductComponent.1.1.0"
+    ],
+    "entity_name": "ReservoirEstimatedVolumes",
+    "group": "work-product-component",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractWPCGroupType:1.2.0",
+        "name": "WorkProductComponent"
+      }
+    ],
+    "kind": "osdu:wks:work-product-component--ReservoirEstimatedVolumes:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWPCGroupType.1.2.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWorkProductComponent.1.1.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "EstimatedVolumeTypeID",
+        "targetEntity": "ReservoirEstimatedVolumeType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ParentObjectID",
+        "targetEntity": "Field",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ParentObjectID",
+        "targetEntity": "Reservoir",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ParentObjectID",
+        "targetEntity": "ReservoirSegment",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "HydrocarbonTypeIDs[]",
+        "targetEntity": "WellProductType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "AvailableVolumeProperties[].VolumePropertyTypeID",
+        "targetEntity": "ReservoirEstimatedVolumePropertyType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "AvailableVolumeProperties[].UnitOfMeasureID",
+        "targetEntity": "UnitOfMeasure",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      }
+    ]
   },
   "work-product-component--ReservoirModelScenario.1.0.0": {
     "dependencies": [

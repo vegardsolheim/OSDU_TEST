@@ -4,34 +4,34 @@
 
 [[_TOC_]]
 
-# InPlaceVolumes [Status: Accepted]
-Details on hydrocarbons in place at the reservoir entity level (Field, Reservoir, Reservoir Segment, Sector,….) scale
-* Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--InPlaceVolumes:1.0.0`
+# ReservoirEstimatedVolumes [Status: Accepted]
+Details on hydrocarbons in place or estimated technical recoverables at the reservoir entity level (Field, Reservoir, Reservoir Segment, Sector,….) scale
+* Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--ReservoirEstimatedVolumes:1.0.0`
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
-* Link to &rarr; Proposal workbook [InPlaceVolumes.1.0.0.xlsx](../../Proposals/work-product-component/InPlaceVolumes.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
-* Link to &rarr; [Authoring Schema InPlaceVolumes.1.0.0.json](../../Authoring/work-product-component/InPlaceVolumes.1.0.0.json)
-* Link to &rarr; [Generated Schema InPlaceVolumes.1.0.0.json](../../Generated/work-product-component/InPlaceVolumes.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource InPlaceVolumes.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/work-product-component/InPlaceVolumes.1.0.0.json)
-* Link to &rarr; [Example Record InPlaceVolumes.1.0.0.json](../../Examples/work-product-component/InPlaceVolumes.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to &rarr; Proposal workbook [ReservoirEstimatedVolumes.1.0.0.xlsx](../../Proposals/work-product-component/ReservoirEstimatedVolumes.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
+* Link to &rarr; [Authoring Schema ReservoirEstimatedVolumes.1.0.0.json](../../Authoring/work-product-component/ReservoirEstimatedVolumes.1.0.0.json)
+* Link to &rarr; [Generated Schema ReservoirEstimatedVolumes.1.0.0.json](../../Generated/work-product-component/ReservoirEstimatedVolumes.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource ReservoirEstimatedVolumes.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/work-product-component/ReservoirEstimatedVolumes.1.0.0.json)
+* Link to &rarr; [Example Record ReservoirEstimatedVolumes.1.0.0.json](../../Examples/work-product-component/ReservoirEstimatedVolumes.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# E-R Diagrams InPlaceVolumes
+# E-R Diagrams ReservoirEstimatedVolumes
 
 
-## Outgoing Relationships for InPlaceVolumes
+## Outgoing Relationships for ReservoirEstimatedVolumes
 
-![InPlaceVolumes](../_diagrams/work-product-component/InPlaceVolumes.1.0.0.png)
+![ReservoirEstimatedVolumes](../_diagrams/work-product-component/ReservoirEstimatedVolumes.1.0.0.png)
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-## InPlaceVolumes Referenced by other Entities
+## ReservoirEstimatedVolumes Referenced by other Entities
 
-![InPlaceVolumes](../_diagrams/work-product-component/InPlaceVolumes.1.0.0.ref.png)
+![ReservoirEstimatedVolumes](../_diagrams/work-product-component/ReservoirEstimatedVolumes.1.0.0.ref.png)
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -45,14 +45,14 @@ Details on hydrocarbons in place at the reservoir entity level (Field, Reservoir
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# InPlaceVolumes Properties
+# ReservoirEstimatedVolumes Properties
 
-## 1. Table of InPlaceVolumes System Properties (Version 1.0.0)
+## 1. Table of ReservoirEstimatedVolumes System Properties (Version 1.0.0)
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|id| |string|optional|Entity ID|Previously called ResourceID or SRN which identifies this OSDU resource object without version.|<code>^[\w\-\.]+:work-product-component\-\-InPlaceVolumes:[\w\-\.\:\%]+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:work-product-component--InPlaceVolumes:f3cd70d6-54c4-51aa-8a59-b23d9692c68f|
-|kind| |string|required|Entity Kind|The schema identification for the OSDU resource object following the pattern {Namespace}:{Source}:{Type}:{VersionMajor}.{VersionMinor}.{VersionPatch}. The versioning scheme follows the semantic versioning, https://semver.org/.|<code>^[\w\-\.]+:[\w\-\.]+:[\w\-\.]+:[0-9]+.[0-9]+.[0-9]+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|osdu:wks:work-product-component--InPlaceVolumes:1.0.0|
+|id| |string|optional|Entity ID|Previously called ResourceID or SRN which identifies this OSDU resource object without version.|<code>^[\w\-\.]+:work-product-component\-\-ReservoirEstimatedVolumes:[\w\-\.\:\%]+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:work-product-component--ReservoirEstimatedVolumes:1bc4f584-fa89-5587-bfe0-4e986f017527|
+|kind| |string|required|Entity Kind|The schema identification for the OSDU resource object following the pattern {Namespace}:{Source}:{Type}:{VersionMajor}.{VersionMinor}.{VersionPatch}. The versioning scheme follows the semantic versioning, https://semver.org/.|<code>^[\w\-\.]+:[\w\-\.]+:[\w\-\.]+:[0-9]+.[0-9]+.[0-9]+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|osdu:wks:work-product-component--ReservoirEstimatedVolumes:1.0.0|
 |version| |integer|optional|Version Number|The version number of this OSDU resource; set by the framework.|(No pattern)|int64|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|1562066009929332|
 |_acl_|_[AbstractAccessControlList.1.0.0](../abstract/AbstractAccessControlList.1.0.0.md)_|_object_|_required_|_Access Control List_|_The access control tags associated with this entity. Fragment Description: The access control tags associated with this entity. This structure is included by the SystemProperties "acl", which is part of all OSDU records. Not extensible._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |acl.owners[]|[AbstractAccessControlList.1.0.0](../abstract/AbstractAccessControlList.1.0.0.md)|string|required|List of Owners|The list of owners of this data record formatted as an email (core.common.model.storage.validation.ValidationDoc.EMAIL_REGEX).|<code>^[a-zA-Z0-9_+&amp;*-]+(?:\.[a-zA-Z0-9_+&amp;*-]+)*@(?:[a-zA-Z0-9-]+\.)+[a-zA-Z]{2,7}$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -74,7 +74,7 @@ Details on hydrocarbons in place at the reservoir entity level (Field, Reservoir
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-## 2. Table of InPlaceVolumes Data Properties, Section AbstractCommonResources
+## 2. Table of ReservoirEstimatedVolumes Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -83,7 +83,7 @@ Details on hydrocarbons in place at the reservoir entity level (Field, Reservoir
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-## 3. Table of InPlaceVolumes Data Properties, Section AbstractWPCGroupType
+## 3. Table of ReservoirEstimatedVolumes Data Properties, Section AbstractWPCGroupType
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -137,7 +137,7 @@ Details on hydrocarbons in place at the reservoir entity level (Field, Reservoir
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-## 4. Table of InPlaceVolumes Data Properties, Section AbstractWorkProductComponent
+## 4. Table of ReservoirEstimatedVolumes Data Properties, Section AbstractWorkProductComponent
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -195,22 +195,26 @@ Details on hydrocarbons in place at the reservoir entity level (Field, Reservoir
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-## 5. Table of InPlaceVolumes Data Properties, Section IndividualProperties
+## 5. Table of ReservoirEstimatedVolumes Data Properties, Section IndividualProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
+|data.EstimatedVolumeTypeID &rarr; [ReservoirEstimatedVolumeType](../reference-data/ReservoirEstimatedVolumeType.1.0.0.md)| |string|required|Estimated Volume Type ID|The discriminator type references scoping the dataset to either Estimated In-Place Volumes or Estimated Technical Recoverable Volumes|<code>^[\w\-\.]+:reference-data\-\-ReservoirEstimatedVolumeType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [ReservoirEstimatedVolumeType](../reference-data/ReservoirEstimatedVolumeType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.ParentObjectID &rarr; [Field](../master-data/Field.1.1.0.md) &rarr; [Reservoir](../master-data/Reservoir.1.0.0.md) &rarr; [ReservoirSegment](../master-data/ReservoirSegment.1.0.0.md)| |string|optional|ParentObjectID|Identifier of the parent object those estimations are computed for (Field, Reservoir, Reservoir Segment)|<code>^[\w\-\.]+:(master-data\-\-Field&#124;master-data\-\-Reservoir&#124;master-data\-\-ReservoirSegment):[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Field](../master-data/Field.1.1.0.md) &rarr; [Reservoir](../master-data/Reservoir.1.0.0.md) &rarr; [ReservoirSegment](../master-data/ReservoirSegment.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.EstimationName| |string|required|Estimation Name|Date the estimation of fluids volumes in place were run.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.EstimationDate| |string|optional|Estimation Date|Date the estimation of fluids volumes in place were run.|(No pattern)|date|DateTime|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.HydrocarbonTypeID &rarr; [WellProductType](../reference-data/WellProductType.1.0.0.md)| |string|optional|Hydrocarbon Type Identifier|Type of Primary Hydrocarbons encountered in Reservoir (BlackOil, ….)|<code>^[\w\-\.]+:reference-data\-\-WellProductType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [WellProductType](../reference-data/WellProductType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.HydrocarbonTypeIDs[] &rarr; [WellProductType](../reference-data/WellProductType.1.0.0.md)| |string|optional|Hydrocarbon Type Identifier|Type of Primary Hydrocarbons encountered in Reservoir (BlackOil, ….)|<code>^[\w\-\.]+:reference-data\-\-WellProductType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [WellProductType](../reference-data/WellProductType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.EffectiveEstimationYear| |string|optional|EffectiveEstimationYear|Year that the volume estimates were effective for.|(No pattern)|date|DateTime|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.TechnicalRecoverablesTypeIDs[] &rarr; [ReservoirUnitTechnicalRecoverablesType](../reference-data/ReservoirUnitTechnicalRecoverablesType.1.0.0.md)| |string|optional|TechnicalRecoverablesTypeIDs|This is the identifying surrogate key of the FIELD TECHNICAL RECOVERABLES table.|<code>^[\w\-\.]+:reference-data\-\-ReservoirUnitTechnicalRecoverablesType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [ReservoirUnitTechnicalRecoverablesType](../reference-data/ReservoirUnitTechnicalRecoverablesType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.ParentObjectID &rarr; [Field](../master-data/Field.1.1.0.md) &rarr; [Reservoir](../master-data/Reservoir.1.0.0.md) &rarr; [ReservoirSegment](../master-data/ReservoirSegment.1.0.0.md)| |string|optional|ParentObjectID|Identifier of the parent object those estimations are computed for (Field, Reservoir, Reservoir Segment)|<code>^[\w\-\.]+:(master-data\-\-Field&#124;master-data\-\-Reservoir&#124;master-data\-\-ReservoirSegment):[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Field](../master-data/Field.1.1.0.md) &rarr; [Reservoir](../master-data/Reservoir.1.0.0.md) &rarr; [ReservoirSegment](../master-data/ReservoirSegment.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|_data.AvailableVolumeProperties[]_| |_object_|_optional_|_AvailableVolumeProperty_|_The list of properties available in the associated dataset. Fragment Description: An element element of_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_nested_|_(Not derived)_|_(No natural key)_|_(No example)_|
+|data.AvailableVolumeProperties[].VolumePropertyTypeID &rarr; [ReservoirEstimatedVolumePropertyType](../reference-data/ReservoirEstimatedVolumePropertyType.1.0.0.md)| |string|required|Volume Property Type ID|The relationship to the ReservoirEstimatedVolumePropertyType reference-data record providing the context for the value in the dataset column.|<code>^[\w\-\.]+:reference-data\-\-ReservoirEstimatedVolumePropertyType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [ReservoirEstimatedVolumePropertyType](../reference-data/ReservoirEstimatedVolumePropertyType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.AvailableVolumeProperties[].Name| |string|optional|Name|The name of the column in the dataset.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.AvailableVolumeProperties[].UnitOfMeasureID &rarr; [UnitOfMeasure](../reference-data/UnitOfMeasure.1.0.0.md)| |string|optional|Unit Of Measure ID|The volume unit context for the value in the dataset.|<code>^[\w\-\.]+:reference-data\-\-UnitOfMeasure:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [UnitOfMeasure](../reference-data/UnitOfMeasure.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--UnitOfMeasure:m3:|
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-## 6. Table of InPlaceVolumes Data Properties, Section ExtensionProperties
+## 6. Table of ReservoirEstimatedVolumes Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -219,7 +223,7 @@ Details on hydrocarbons in place at the reservoir entity level (Field, Reservoir
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# InPlaceVolumes.1.0.0 Usage
+# ReservoirEstimatedVolumes.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|

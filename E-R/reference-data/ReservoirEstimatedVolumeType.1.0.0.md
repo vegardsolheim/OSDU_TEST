@@ -4,36 +4,36 @@
 
 [[_TOC_]]
 
-# ReservoirUnitTechnicalRecoverablesType [Status: Accepted]
-The type of recoverables the Reservoir Unit entity is expected to contain.
-* Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--ReservoirUnitTechnicalRecoverablesType:1.0.0`
-* Schema status: PUBLISHED
-* Governance Authorities: osdu
-* Reference value type, governance model: OPEN
-* Reference value workbook [ReservoirUnitTechnicalRecoverablesType.1.0.0.xlsx](../../ReferenceValues/Published/ReservoirUnitTechnicalRecoverablesType.1.0.0.xlsx)
-* Link to &rarr; Proposal workbook [schema-ReservoirUnitTechnicalRecoverablesType.1.0.0.xlsx](../../Proposals/reference-data/schema-ReservoirUnitTechnicalRecoverablesType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
-* Link to &rarr; [Authoring Schema ReservoirUnitTechnicalRecoverablesType.1.0.0.json](../../Authoring/reference-data/ReservoirUnitTechnicalRecoverablesType.1.0.0.json)
-* Link to &rarr; [Generated Schema ReservoirUnitTechnicalRecoverablesType.1.0.0.json](../../Generated/reference-data/ReservoirUnitTechnicalRecoverablesType.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource ReservoirUnitTechnicalRecoverablesType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/ReservoirUnitTechnicalRecoverablesType.1.0.0.json)
-* Link to &rarr; [Example Record ReservoirUnitTechnicalRecoverablesType.1.0.0.json](../../Examples/reference-data/ReservoirUnitTechnicalRecoverablesType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+# ReservoirEstimatedVolumeType [Status: Pending]
+The discriminator type to scope work-product-component--ReservoirEstimatedVolumes to either in-place or technical recoverable volume.
+* Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--ReservoirEstimatedVolumeType:1.0.0`
+* Schema status: DEVELOPMENT
+* Governance Authorities: OSDU
+* Reference value type, governance model: FIXED
+* Reference value workbook [ReservoirEstimatedVolumeType.1.0.0.xlsx](../../ReferenceValues/Authoring/ReservoirEstimatedVolumeType.1.0.0.xlsx)
+* Link to &rarr; Proposal workbook [schema-ReservoirEstimatedVolumeType.1.0.0.xlsx](../../Proposals/reference-data/schema-ReservoirEstimatedVolumeType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
+* Link to &rarr; [Authoring Schema ReservoirEstimatedVolumeType.1.0.0.json](../../Authoring/reference-data/ReservoirEstimatedVolumeType.1.0.0.json)
+* Link to &rarr; [Generated Schema ReservoirEstimatedVolumeType.1.0.0.json](../../Generated/reference-data/ReservoirEstimatedVolumeType.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource ReservoirEstimatedVolumeType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/ReservoirEstimatedVolumeType.1.0.0.json)
+* Link to &rarr; [Example Record ReservoirEstimatedVolumeType.1.0.0.json](../../Examples/reference-data/ReservoirEstimatedVolumeType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# E-R Diagrams ReservoirUnitTechnicalRecoverablesType
+# E-R Diagrams ReservoirEstimatedVolumeType
 
 
-## Outgoing Relationships for ReservoirUnitTechnicalRecoverablesType
+## Outgoing Relationships for ReservoirEstimatedVolumeType
 
-![ReservoirUnitTechnicalRecoverablesType](../_diagrams/reference-data/ReservoirUnitTechnicalRecoverablesType.1.0.0.png)
+![ReservoirEstimatedVolumeType](../_diagrams/reference-data/ReservoirEstimatedVolumeType.1.0.0.png)
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-## ReservoirUnitTechnicalRecoverablesType Referenced by other Entities
+## ReservoirEstimatedVolumeType Referenced by other Entities
 
-![ReservoirUnitTechnicalRecoverablesType](../_diagrams/reference-data/ReservoirUnitTechnicalRecoverablesType.1.0.0.ref.png)
+![ReservoirEstimatedVolumeType](../_diagrams/reference-data/ReservoirEstimatedVolumeType.1.0.0.ref.png)
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -47,14 +47,14 @@ The type of recoverables the Reservoir Unit entity is expected to contain.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# ReservoirUnitTechnicalRecoverablesType Properties
+# ReservoirEstimatedVolumeType Properties
 
-## 1. Table of ReservoirUnitTechnicalRecoverablesType System Properties (Version 1.0.0)
+## 1. Table of ReservoirEstimatedVolumeType System Properties (Version 1.0.0)
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|id| |string|optional|Entity ID|Previously called ResourceID or SRN which identifies this OSDU resource object without version.|<code>^[\w\-\.]+:reference-data\-\-ReservoirUnitTechnicalRecoverablesType:[\w\-\.\:\%]+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--ReservoirUnitTechnicalRecoverablesType:e021b86b-0b1e-5922-8a12-11c9c360a949|
-|kind| |string|required|Entity Kind|The schema identification for the OSDU resource object following the pattern {Namespace}:{Source}:{Type}:{VersionMajor}.{VersionMinor}.{VersionPatch}. The versioning scheme follows the semantic versioning, https://semver.org/.|<code>^[\w\-\.]+:[\w\-\.]+:[\w\-\.]+:[0-9]+.[0-9]+.[0-9]+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|osdu:wks:reference-data--ReservoirUnitTechnicalRecoverablesType:1.0.0|
+|id| |string|optional|Entity ID|Previously called ResourceID or SRN which identifies this OSDU resource object without version.|<code>^[\w\-\.]+:reference-data\-\-ReservoirEstimatedVolumeType:[\w\-\.\:\%]+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--ReservoirEstimatedVolumeType:5c9bfaba-5225-5563-ae86-151f3d0648ea|
+|kind| |string|required|Entity Kind|The schema identification for the OSDU resource object following the pattern {Namespace}:{Source}:{Type}:{VersionMajor}.{VersionMinor}.{VersionPatch}. The versioning scheme follows the semantic versioning, https://semver.org/.|<code>^[\w\-\.]+:[\w\-\.]+:[\w\-\.]+:[0-9]+.[0-9]+.[0-9]+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|osdu:wks:reference-data--ReservoirEstimatedVolumeType:1.0.0|
 |version| |integer|optional|Version Number|The version number of this OSDU resource; set by the framework.|(No pattern)|int64|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|1562066009929332|
 |_acl_|_[AbstractAccessControlList.1.0.0](../abstract/AbstractAccessControlList.1.0.0.md)_|_object_|_required_|_Access Control List_|_The access control tags associated with this entity. Fragment Description: The access control tags associated with this entity. This structure is included by the SystemProperties "acl", which is part of all OSDU records. Not extensible._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |acl.owners[]|[AbstractAccessControlList.1.0.0](../abstract/AbstractAccessControlList.1.0.0.md)|string|required|List of Owners|The list of owners of this data record formatted as an email (core.common.model.storage.validation.ValidationDoc.EMAIL_REGEX).|<code>^[a-zA-Z0-9_+&amp;*-]+(?:\.[a-zA-Z0-9_+&amp;*-]+)*@(?:[a-zA-Z0-9-]+\.)+[a-zA-Z]{2,7}$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -76,7 +76,7 @@ The type of recoverables the Reservoir Unit entity is expected to contain.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-## 2. Table of ReservoirUnitTechnicalRecoverablesType Data Properties, Section AbstractCommonResources
+## 2. Table of ReservoirEstimatedVolumeType Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -85,7 +85,7 @@ The type of recoverables the Reservoir Unit entity is expected to contain.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-## 3. Table of ReservoirUnitTechnicalRecoverablesType Data Properties, Section AbstractReferenceType
+## 3. Table of ReservoirEstimatedVolumeType Data Properties, Section AbstractReferenceType
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -109,7 +109,7 @@ The type of recoverables the Reservoir Unit entity is expected to contain.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-## 4. Table of ReservoirUnitTechnicalRecoverablesType Data Properties, Section IndividualProperties
+## 4. Table of ReservoirEstimatedVolumeType Data Properties, Section IndividualProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -118,7 +118,7 @@ The type of recoverables the Reservoir Unit entity is expected to contain.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-## 5. Table of ReservoirUnitTechnicalRecoverablesType Data Properties, Section ExtensionProperties
+## 5. Table of ReservoirEstimatedVolumeType Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -127,33 +127,24 @@ The type of recoverables the Reservoir Unit entity is expected to contain.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for ReservoirUnitTechnicalRecoverablesType.1.0.0
+# Reference Values for ReservoirEstimatedVolumeType.1.0.0
 
-* Status: Published
-* Governance: OPEN
-* The table below shows all 11 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [ReservoirUnitTechnicalRecoverablesType](../../ReferenceValues/Manifests/reference-data/OPEN/ReservoirUnitTechnicalRecoverablesType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [ReservoirUnitTechnicalRecoverablesType.1.0.0.xlsx](../../ReferenceValues/Published/ReservoirUnitTechnicalRecoverablesType.1.0.0.xlsx).
+* Status: Authoring
+* Governance: FIXED
+* The table below shows all 2 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [ReservoirEstimatedVolumeType](../../ReferenceValues/Manifests/reference-data/FIXED/ReservoirEstimatedVolumeType.1.0.0.json).
+* Link to the reference value workbook for &rarr; [ReservoirEstimatedVolumeType.1.0.0.xlsx](../../ReferenceValues/Authoring/ReservoirEstimatedVolumeType.1.0.0.xlsx).
 
-|`id` with prefix `namespace:reference-data--ReservoirUnitTechnicalRecoverablesType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|-----|
-|Bitumen|Bitumen|Bitumen|-|-|OSDU|Workbook ReferenceValues/Published/ReservoirUnitTechnicalRecoverablesType.1.0.0.xlsx; commit SHA bc97388b.|2023-05-12T13:36:35+00:00|
-|BlackOil|BlackOil|Black Oil|-|-|OSDU|Workbook ReferenceValues/Published/ReservoirUnitTechnicalRecoverablesType.1.0.0.xlsx; commit SHA bc97388b.|2023-05-12T13:36:35+00:00|
-|DryGas|DryGas|Dry Gas|-|-|OSDU|Workbook ReferenceValues/Published/ReservoirUnitTechnicalRecoverablesType.1.0.0.xlsx; commit SHA bc97388b.|2023-05-12T13:36:35+00:00|
-|ExtraHeavyOil|ExtraHeavyOil|Extra Heavy Oil|-|-|OSDU|Workbook ReferenceValues/Published/ReservoirUnitTechnicalRecoverablesType.1.0.0.xlsx; commit SHA bc97388b.|2023-05-12T13:36:35+00:00|
-|HeavyOil|HeavyOil|Heavy Oil|-|-|OSDU|Workbook ReferenceValues/Published/ReservoirUnitTechnicalRecoverablesType.1.0.0.xlsx; commit SHA bc97388b.|2023-05-12T13:36:35+00:00|
-|Kerogen|Kerogen|Kerogen|-|-|OSDU|Workbook ReferenceValues/Published/ReservoirUnitTechnicalRecoverablesType.1.0.0.xlsx; commit SHA bc97388b.|2023-05-12T13:36:35+00:00|
-|Non|Non|Non|-|-|OSDU|Workbook ReferenceValues/Published/ReservoirUnitTechnicalRecoverablesType.1.0.0.xlsx; commit SHA bc97388b.|2023-05-12T13:36:35+00:00|
-|RetrogradeGas|RetrogradeGas|Retrograde Gas|-|-|OSDU|Workbook ReferenceValues/Published/ReservoirUnitTechnicalRecoverablesType.1.0.0.xlsx; commit SHA bc97388b.|2023-05-12T13:36:35+00:00|
-|ViscousBlackOil|ViscousBlackOil|Viscous Black Oil|-|-|OSDU|Workbook ReferenceValues/Published/ReservoirUnitTechnicalRecoverablesType.1.0.0.xlsx; commit SHA bc97388b.|2023-05-12T13:36:35+00:00|
-|VolatileOil|VolatileOil|Volatile Oil|-|-|OSDU|Workbook ReferenceValues/Published/ReservoirUnitTechnicalRecoverablesType.1.0.0.xlsx; commit SHA bc97388b.|2023-05-12T13:36:35+00:00|
-|WetGas|WetGas|Wet Gas|-|-|OSDU|Workbook ReferenceValues/Published/ReservoirUnitTechnicalRecoverablesType.1.0.0.xlsx; commit SHA bc97388b.|2023-05-12T13:36:35+00:00|
+|`id` with prefix `namespace:reference-data--ReservoirEstimatedVolumeType:`|Code|Name|Alias|Description|AttributionAuthority|Source|
+|-----|-----|-----|-----|-----|-----|-----|
+|EstimatedRecoverableVolumes|EstimatedRecoverableVolumes|Estimated Recoverable Volumes|-|Estimated recoverable volumes.|OSDU|Workbook ReferenceValues/Authoring/ReservoirEstimatedVolumeType.1.0.0.xlsx; commit SHA No SHA yet.|
+|InPlaceVolumes|InPlaceVolumes|In-Place Volumes|-|In-place estimated volumes.|OSDU|Workbook ReferenceValues/Authoring/ReservoirEstimatedVolumeType.1.0.0.xlsx; commit SHA No SHA yet.|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# ReservoirUnitTechnicalRecoverablesType.1.0.0 Usage
+# ReservoirEstimatedVolumeType.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
@@ -167,10 +158,10 @@ The type of recoverables the Reservoir Unit entity is expected to contain.
 | Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.2.0](../work-product-component/GenericImage.1.2.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
-| Referred to by | [InPlaceVolumes.1.0.0](../work-product-component/InPlaceVolumes.1.0.0.md) | TechnicalRecoverablesTypeIDs[] | many (as array) |  |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.2.0](../work-product-component/PersistedCollection.1.2.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [ReservoirEstimatedVolumes.1.0.0](../work-product-component/ReservoirEstimatedVolumes.1.0.0.md) | EstimatedVolumeTypeID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

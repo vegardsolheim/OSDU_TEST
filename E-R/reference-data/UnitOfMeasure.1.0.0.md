@@ -401,6 +401,7 @@ Used to describe the unit of measures.
 | Referred to by | [PPFGDataset.1.0.0](../work-product-component/PPFGDataset.1.0.0.md) | Curves[].CurveUOM | many (as array) |  |
 | Referred to by | [PPFGDataset.1.1.0](../work-product-component/PPFGDataset.1.1.0.md) | Curves[].CurveUOM | many (as array) |  |
 | Referred to by | [PPFGDataset.1.2.0](../work-product-component/PPFGDataset.1.2.0.md) | Curves[].CurveUOM | many (as array) |  |
+| Referred to by | [ReservoirEstimatedVolumes.1.0.0](../work-product-component/ReservoirEstimatedVolumes.1.0.0.md) | AvailableVolumeProperties[].UnitOfMeasureID | many (as array) |  |
 | Referred to by | [RockSampleAnalysis.1.0.0](../work-product-component/RockSampleAnalysis.1.0.0.md) | RCAMeasurements[].OtherMeasurements[].UnitOfMeasureID | many (as array) |  |
 | Referred to by | [RockSampleAnalysis.1.1.0](../work-product-component/RockSampleAnalysis.1.1.0.md) | RCAMeasurements[].OtherMeasurements[].UnitOfMeasureID | many (as array) |  |
 | Referred to by | [RockSampleAnalysis.1.2.0](../work-product-component/RockSampleAnalysis.1.2.0.md) | RCAMeasurements[].OtherMeasurements[].UnitOfMeasureID | many (as array) |  |

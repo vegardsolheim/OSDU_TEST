@@ -146,8 +146,6 @@ IjkGridNumericalAquiferRepresentation  →  SpatialArea.QuantitativeAccuracyBand
 IjkGridNumericalAquiferRepresentation  →  SpatialPoint.QuantitativeAccuracyBandID
 IjkGridRepresentation  →  SpatialArea.QuantitativeAccuracyBandID
 IjkGridRepresentation  →  SpatialPoint.QuantitativeAccuracyBandID
-InPlaceVolumes  →  SpatialArea.QuantitativeAccuracyBandID
-InPlaceVolumes  →  SpatialPoint.QuantitativeAccuracyBandID
 LocalBoundaryFeature  →  SpatialArea.QuantitativeAccuracyBandID
 LocalBoundaryFeature  →  SpatialPoint.QuantitativeAccuracyBandID
 LocalModelCompoundCrs  →  SpatialArea.QuantitativeAccuracyBandID
@@ -168,6 +166,8 @@ ProcessedInSAR  →  SpatialArea.QuantitativeAccuracyBandID
 ProcessedInSAR  →  SpatialPoint.QuantitativeAccuracyBandID
 ReservoirCompartmentInterpretation  →  SpatialArea.QuantitativeAccuracyBandID
 ReservoirCompartmentInterpretation  →  SpatialPoint.QuantitativeAccuracyBandID
+ReservoirEstimatedVolumes  →  SpatialArea.QuantitativeAccuracyBandID
+ReservoirEstimatedVolumes  →  SpatialPoint.QuantitativeAccuracyBandID
 ReservoirModelScenario  →  SpatialArea.QuantitativeAccuracyBandID
 ReservoirModelScenario  →  SpatialPoint.QuantitativeAccuracyBandID
 RockFluidOrganizationInterpretation  →  SpatialArea.QuantitativeAccuracyBandID

@@ -176,8 +176,6 @@ IjkGridNumericalAquiferRepresentation  →  TechnicalAssurances[].AcceptableUsag
 IjkGridNumericalAquiferRepresentation  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
 IjkGridRepresentation  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
 IjkGridRepresentation  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
-InPlaceVolumes  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
-InPlaceVolumes  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
 LocalBoundaryFeature  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
 LocalBoundaryFeature  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
 LocalModelCompoundCrs  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
@@ -198,6 +196,8 @@ ProcessedInSAR  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
 ProcessedInSAR  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
 ReservoirCompartmentInterpretation  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
 ReservoirCompartmentInterpretation  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
+ReservoirEstimatedVolumes  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
+ReservoirEstimatedVolumes  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
 ReservoirModelScenario  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
 ReservoirModelScenario  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
 RockFluidOrganizationInterpretation  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID

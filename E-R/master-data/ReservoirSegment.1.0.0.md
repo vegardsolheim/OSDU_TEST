@@ -6,7 +6,7 @@
 
 # ReservoirSegment [Status: Accepted]
 A reservoir segment is an earth volume within a reservoir (e.g., reservoir zone, reservoir pattern, subsidence bowl, drainage region of one or more wells, etc.). Each reservoir segment is a unique and spatially non-overlapping part of a reservoir.
-A comprehensive set of Segments can be build with a PersistedCollection (see example)
+A comprehensive set of Segments can be built with a PersistedCollection.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--ReservoirSegment:1.0.0`
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
@@ -227,10 +227,10 @@ A comprehensive set of Segments can be build with a PersistedCollection (see exa
 | Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.2.0](../work-product-component/GenericImage.1.2.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
-| Referred to by | [InPlaceVolumes.1.0.0](../work-product-component/InPlaceVolumes.1.0.0.md) | ParentObjectID | one |  |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.2.0](../work-product-component/PersistedCollection.1.2.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [ReservoirEstimatedVolumes.1.0.0](../work-product-component/ReservoirEstimatedVolumes.1.0.0.md) | ParentObjectID | one |  |
 | Referred to by | [WellboreOpening.1.0.0](WellboreOpening.1.0.0.md) | ReservoirSegmentIDs[] | many (as array) |  |
 | Referred to by | [WellboreOpening.1.1.0](WellboreOpening.1.1.0.md) | ReservoirSegmentIDs[] | many (as array) |  |
 | Referred to by | [WellboreOpening.1.2.0](WellboreOpening.1.2.0.md) | ReservoirSegmentIDs[] | many (as array) |  |

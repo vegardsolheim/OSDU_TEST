@@ -1,6 +1,6 @@
 {
-  "id": "namespace:work-product-component--InPlaceVolumes:f3cd70d6-54c4-51aa-8a59-b23d9692c68f",
-  "kind": "osdu:wks:work-product-component--InPlaceVolumes:1.0.0",
+  "id": "namespace:work-product-component--ReservoirEstimatedVolumes:1bc4f584-fa89-5587-bfe0-4e986f017527",
+  "kind": "osdu:wks:work-product-component--ReservoirEstimatedVolumes:1.0.0",
   "version": 1562066009929332,
   "acl": {
     "owners": [
@@ -320,14 +320,21 @@
         "LineageRelationshipType": "namespace:reference-data--LineageRelationshipType:Direct:"
       }
     ],
+    "EstimatedVolumeTypeID": "namespace:reference-data--ReservoirEstimatedVolumeType:InPlaceVolumes:",
+    "ParentObjectID": "namespace:master-data--ReservoirSegment:SomeUniqueReservoirSegmentID:",
     "EstimationName": "Example Estimation Name",
     "EstimationDate": "2020-02-13",
-    "HydrocarbonTypeID": "namespace:reference-data--WellProductType:Gas:",
-    "EffectiveEstimationYear": "2020-02-13",
-    "TechnicalRecoverablesTypeIDs": [
-      "namespace:reference-data--ReservoirUnitTechnicalRecoverablesType:Bitumen:"
+    "HydrocarbonTypeIDs": [
+      "namespace:reference-data--WellProductType:Gas:"
     ],
-    "ParentObjectID": "namespace:master-data--ReservoirSegment:SomeUniqueReservoirSegmentID:",
+    "EffectiveEstimationYear": "2020-02-13",
+    "AvailableVolumeProperties": [
+      {
+        "VolumePropertyTypeID": "namespace:reference-data--ReservoirEstimatedVolumePropertyType:Standard.TotalGas.P1:",
+        "Name": "Example Name",
+        "UnitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m3:"
+      }
+    ],
     "ExtensionProperties": {}
   }
 }

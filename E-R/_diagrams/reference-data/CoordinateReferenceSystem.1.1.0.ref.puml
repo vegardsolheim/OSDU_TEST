@@ -301,10 +301,6 @@ IjkGridRepresentation  →  SpatialArea.AsIngestedCoordinates.CoordinateReferenc
 IjkGridRepresentation  →  SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 IjkGridRepresentation  →  SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID
 IjkGridRepresentation  →  SpatialPoint.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
-InPlaceVolumes  →  SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID
-InPlaceVolumes  →  SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
-InPlaceVolumes  →  SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID
-InPlaceVolumes  →  SpatialPoint.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 LocalBoundaryFeature  →  SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID
 LocalBoundaryFeature  →  SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 LocalBoundaryFeature  →  SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID
@@ -345,6 +341,10 @@ ReservoirCompartmentInterpretation  →  SpatialArea.AsIngestedCoordinates.Coord
 ReservoirCompartmentInterpretation  →  SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 ReservoirCompartmentInterpretation  →  SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID
 ReservoirCompartmentInterpretation  →  SpatialPoint.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+ReservoirEstimatedVolumes  →  SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID
+ReservoirEstimatedVolumes  →  SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+ReservoirEstimatedVolumes  →  SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID
+ReservoirEstimatedVolumes  →  SpatialPoint.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 ReservoirModelScenario  →  SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID
 ReservoirModelScenario  →  SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 ReservoirModelScenario  →  SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID

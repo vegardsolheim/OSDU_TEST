@@ -1,6 +1,6 @@
 {
-  "id": "namespace:reference-data--ReservoirUnitTechnicalRecoverablesType:e021b86b-0b1e-5922-8a12-11c9c360a949",
-  "kind": "osdu:wks:reference-data--ReservoirUnitTechnicalRecoverablesType:1.0.0",
+  "id": "namespace:reference-data--ReservoirEstimatedVolumePropertyType:c702a45d-8252-53e9-a79d-130dc84eefbb",
+  "kind": "osdu:wks:reference-data--ReservoirEstimatedVolumePropertyType:1.0.0",
   "version": 1562066009929332,
   "acl": {
     "owners": [

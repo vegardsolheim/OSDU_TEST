@@ -223,8 +223,6 @@ IjkGridNumericalAquiferRepresentation  →  SpatialArea.AsIngestedCoordinates.Ve
 IjkGridNumericalAquiferRepresentation  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
 IjkGridRepresentation  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
 IjkGridRepresentation  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
-InPlaceVolumes  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
-InPlaceVolumes  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
 LocalBoundaryFeature  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
 LocalBoundaryFeature  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
 LocalModelCompoundCrs  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
@@ -245,6 +243,8 @@ ProcessedInSAR  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
 ProcessedInSAR  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
 ReservoirCompartmentInterpretation  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
 ReservoirCompartmentInterpretation  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
+ReservoirEstimatedVolumes  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
+ReservoirEstimatedVolumes  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
 ReservoirModelScenario  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
 ReservoirModelScenario  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
 RockFluidOrganizationInterpretation  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
@@ -398,6 +398,9 @@ PropertyUnitID
 }
 class "PPFGDataset" <<work-product-component>> {
 Curves[].CurveUOM
+}
+class "ReservoirEstimatedVolumes" <<work-product-component>> {
+AvailableVolumeProperties[].UnitOfMeasureID
 }
 class "RockSampleAnalysis" <<work-product-component>> {
 RCAMeasurements[].OtherMeasurements[].UnitOfMeasureID

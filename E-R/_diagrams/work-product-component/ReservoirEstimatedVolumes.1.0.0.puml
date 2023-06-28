@@ -22,33 +22,33 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "InPlaceVolumes Outgoing Relationships View" <<rectangle>>
+package "ReservoirEstimatedVolumes Outgoing Relationships View" <<rectangle>>
 {
-class "<size:36>InPlaceVolumes</size>" as InPlaceVolumes <<work-product-component>>
+class "<size:36>ReservoirEstimatedVolumes</size>" as ReservoirEstimatedVolumes <<work-product-component>>
 class "AnyGroupTypeObject" <<any-group-type>>
 abstract "LineageAssertions[]" <<nested array>>
-"InPlaceVolumes" *-- "*" "LineageAssertions[]"
+"ReservoirEstimatedVolumes" *-- "*" "LineageAssertions[]"
 "LineageAssertions[]" --> "1" "AnyGroupTypeObject" : "ID"
 class "AnyDataset" <<dataset>>
 abstract "Artefacts[]" <<nested array>>
-"InPlaceVolumes" *-- "*" "Artefacts[]"
+"ReservoirEstimatedVolumes" *-- "*" "Artefacts[]"
 "Artefacts[]" --> "1" "AnyDataset" : "ResourceID"
-"InPlaceVolumes" --> "*" "AnyDataset" : "Datasets[]"
+"ReservoirEstimatedVolumes" --> "*" "AnyDataset" : "Datasets[]"
 class "Basin" <<master-data>>
 abstract "GeoContexts[]" <<nested array>>
-"InPlaceVolumes" *-- "*" "GeoContexts[]"
+"ReservoirEstimatedVolumes" *-- "*" "GeoContexts[]"
 "GeoContexts[]" --> "1" "Basin" : "BasinID"
 class "Field" <<master-data>>
 "GeoContexts[]" --> "1" "Field" : "FieldID"
-"InPlaceVolumes" --> "1" "Field" : "ParentObjectID"
+"ReservoirEstimatedVolumes" --> "1" "Field" : "ParentObjectID"
 class "GeoPoliticalEntity" <<master-data>>
 "GeoContexts[]" --> "1" "GeoPoliticalEntity" : "GeoPoliticalEntityID"
 class "Organisation" <<master-data>>
 abstract "NameAliases[]" <<nested array>>
-"InPlaceVolumes" *-- "*" "NameAliases[]"
+"ReservoirEstimatedVolumes" *-- "*" "NameAliases[]"
 "NameAliases[]" --> "1" "Organisation" : "DefinitionOrganisationID"
 abstract "TechnicalAssurances[]" <<nested array>>
-"InPlaceVolumes" *-- "*" "TechnicalAssurances[]"
+"ReservoirEstimatedVolumes" *-- "*" "TechnicalAssurances[]"
 abstract "Reviewers[]" <<nested array>>
 "TechnicalAssurances[]" *-- "*" "Reviewers[]"
 "Reviewers[]" --> "1" "Organisation" : "OrganisationID"
@@ -57,9 +57,9 @@ class "Play" <<master-data>>
 class "Prospect" <<master-data>>
 "GeoContexts[]" --> "1" "Prospect" : "ProspectID"
 class "Reservoir" <<master-data>>
-"InPlaceVolumes" --> "1" "Reservoir" : "ParentObjectID"
+"ReservoirEstimatedVolumes" --> "1" "Reservoir" : "ParentObjectID"
 class "ReservoirSegment" <<master-data>>
-"InPlaceVolumes" --> "1" "ReservoirSegment" : "ParentObjectID"
+"ReservoirEstimatedVolumes" --> "1" "ReservoirSegment" : "ParentObjectID"
 class "DataQuality" <<work-product-component>>
 abstract "AcceptableUsage[]" <<nested array>>
 "TechnicalAssurances[]" *-- "*" "AcceptableUsage[]"
@@ -72,12 +72,17 @@ class "Reference Data Relationships" <<reference-data>> {
 ==
 "data.Artefacts[].RoleID" → ArtefactRole
 ==
+"data.AvailableVolumeProperties[].UnitOfMeasureID" → UnitOfMeasure
+"data.AvailableVolumeProperties[].VolumePropertyTypeID" → ReservoirEstimatedVolumePropertyType
+==
+"data.EstimatedVolumeTypeID" → ReservoirEstimatedVolumeType
+==
 "data.GeoContexts[].GeoTypeID" → BasinType
 "data.GeoContexts[].GeoTypeID" → GeoPoliticalEntityType
 "data.GeoContexts[].GeoTypeID" → PlayType
 "data.GeoContexts[].GeoTypeID" → ProspectType
 ==
-"data.HydrocarbonTypeID" → WellProductType
+"data.HydrocarbonTypeIDs[]" → WellProductType
 ==
 "data.LineageAssertions[].LineageRelationshipType" → LineageRelationshipType
 ==
@@ -123,11 +128,9 @@ class "Reference Data Relationships" <<reference-data>> {
 "data.TechnicalAssurances[].UnacceptableUsage[].WorkflowPersonaTypeID" → WorkflowPersonaType
 "data.TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage" → WorkflowUsageType
 "data.TechnicalAssurances[].UnacceptableUsage[].WorkflowUsageTypeID" → WorkflowUsageType
-==
-"data.TechnicalRecoverablesTypeIDs[]" → ReservoirUnitTechnicalRecoverablesType
 }
-"InPlaceVolumes" .up.> "Reference Data Relationships"
+"ReservoirEstimatedVolumes" .up.> "Reference Data Relationships"
 abstract "AbstractWPCGroupType" <<Abstraction>>
-"InPlaceVolumes" -right-|>  "AbstractWPCGroupType"
+"ReservoirEstimatedVolumes" -right-|>  "AbstractWPCGroupType"
 }
 @enduml

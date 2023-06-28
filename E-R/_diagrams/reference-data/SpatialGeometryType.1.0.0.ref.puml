@@ -146,8 +146,6 @@ IjkGridNumericalAquiferRepresentation  →  SpatialArea.SpatialGeometryTypeID
 IjkGridNumericalAquiferRepresentation  →  SpatialPoint.SpatialGeometryTypeID
 IjkGridRepresentation  →  SpatialArea.SpatialGeometryTypeID
 IjkGridRepresentation  →  SpatialPoint.SpatialGeometryTypeID
-InPlaceVolumes  →  SpatialArea.SpatialGeometryTypeID
-InPlaceVolumes  →  SpatialPoint.SpatialGeometryTypeID
 LocalBoundaryFeature  →  SpatialArea.SpatialGeometryTypeID
 LocalBoundaryFeature  →  SpatialPoint.SpatialGeometryTypeID
 LocalModelCompoundCrs  →  SpatialArea.SpatialGeometryTypeID
@@ -168,6 +166,8 @@ ProcessedInSAR  →  SpatialArea.SpatialGeometryTypeID
 ProcessedInSAR  →  SpatialPoint.SpatialGeometryTypeID
 ReservoirCompartmentInterpretation  →  SpatialArea.SpatialGeometryTypeID
 ReservoirCompartmentInterpretation  →  SpatialPoint.SpatialGeometryTypeID
+ReservoirEstimatedVolumes  →  SpatialArea.SpatialGeometryTypeID
+ReservoirEstimatedVolumes  →  SpatialPoint.SpatialGeometryTypeID
 ReservoirModelScenario  →  SpatialArea.SpatialGeometryTypeID
 ReservoirModelScenario  →  SpatialPoint.SpatialGeometryTypeID
 RockFluidOrganizationInterpretation  →  SpatialArea.SpatialGeometryTypeID

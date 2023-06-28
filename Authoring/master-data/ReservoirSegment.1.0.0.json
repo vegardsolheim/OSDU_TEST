@@ -3,7 +3,7 @@
   "$id": "https://schema.osdu.opengroup.org/json/master-data/ReservoirSegment.1.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "Reservoir Segment",
-  "description": "A reservoir segment is an earth volume within a reservoir (e.g., reservoir zone, reservoir pattern, subsidence bowl, drainage region of one or more wells, etc.). Each reservoir segment is a unique and spatially non-overlapping part of a reservoir.\nA comprehensive set of Segments can be build with a PersistedCollection (see example)",
+  "description": "A reservoir segment is an earth volume within a reservoir (e.g., reservoir zone, reservoir pattern, subsidence bowl, drainage region of one or more wells, etc.). Each reservoir segment is a unique and spatially non-overlapping part of a reservoir.\nA comprehensive set of Segments can be built with a PersistedCollection.",
   "type": "object",
   "x-osdu-virtual-properties": {
     "data.VirtualProperties.DefaultName": {

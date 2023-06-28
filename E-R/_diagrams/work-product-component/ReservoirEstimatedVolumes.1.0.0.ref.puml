@@ -22,12 +22,12 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "InPlaceVolumes Referenced-by View" <<rectangle>>
+package "ReservoirEstimatedVolumes Referenced-by View" <<rectangle>>
 {
-class "<size:16>InPlaceVolumes</size>" as InPlaceVolumes <<work-product-component>>
+class "<size:16>ReservoirEstimatedVolumes</size>" as ReservoirEstimatedVolumes <<work-product-component>>
 left to right direction
-class "InPlaceVolumes" <<work-product-component>>
+class "ReservoirEstimatedVolumes" <<work-product-component>>
 abstract "AbstractWPCGroupType" <<Abstraction>>
-"InPlaceVolumes" -right-|>  "AbstractWPCGroupType"
+"ReservoirEstimatedVolumes" -right-|>  "AbstractWPCGroupType"
 }
 @enduml

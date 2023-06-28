@@ -104,7 +104,6 @@ GridConnectionSetRepresentation  →  GeoContexts[].FieldID
 HorizonInterpretation  →  GeoContexts[].FieldID
 IjkGridNumericalAquiferRepresentation  →  GeoContexts[].FieldID
 IjkGridRepresentation  →  GeoContexts[].FieldID
-InPlaceVolumes  →  GeoContexts[].FieldID
 LocalBoundaryFeature  →  GeoContexts[].FieldID
 LocalModelCompoundCrs  →  GeoContexts[].FieldID
 LocalModelFeature  →  GeoContexts[].FieldID
@@ -115,6 +114,7 @@ PersistedCollection  →  GeoContexts[].FieldID
 PlannedLithology  →  GeoContexts[].FieldID
 ProcessedInSAR  →  GeoContexts[].FieldID
 ReservoirCompartmentInterpretation  →  GeoContexts[].FieldID
+ReservoirEstimatedVolumes  →  GeoContexts[].FieldID
 ReservoirModelScenario  →  GeoContexts[].FieldID
 RockFluidOrganizationInterpretation  →  GeoContexts[].FieldID
 RockFluidUnitInterpretation  →  GeoContexts[].FieldID
@@ -153,7 +153,7 @@ WellboreTrajectory  →  GeoContexts[].FieldID
 }
 package "work-product-component Entities" as WorkProductComponent <<frame>>
 {
-class "InPlaceVolumes" <<work-product-component>> {
+class "ReservoirEstimatedVolumes" <<work-product-component>> {
 ParentObjectID
 }
 }

@@ -170,7 +170,6 @@ GridConnectionSetRepresentation  →  TechnicalAssurances[].TechnicalAssuranceTy
 HorizonInterpretation  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 IjkGridNumericalAquiferRepresentation  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 IjkGridRepresentation  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-InPlaceVolumes  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 LocalBoundaryFeature  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 LocalModelCompoundCrs  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 LocalModelFeature  →  TechnicalAssurances[].TechnicalAssuranceTypeID
@@ -181,6 +180,7 @@ PersistedCollection  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 PlannedLithology  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 ProcessedInSAR  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 ReservoirCompartmentInterpretation  →  TechnicalAssurances[].TechnicalAssuranceTypeID
+ReservoirEstimatedVolumes  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 ReservoirModelScenario  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 RockFluidOrganizationInterpretation  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 RockFluidUnitInterpretation  →  TechnicalAssurances[].TechnicalAssuranceTypeID

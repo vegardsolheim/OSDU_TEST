@@ -110,7 +110,6 @@ GridConnectionSetRepresentation  →  TechnicalAssurances[].Reviewers[].DataGove
 HorizonInterpretation  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 IjkGridNumericalAquiferRepresentation  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 IjkGridRepresentation  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
-InPlaceVolumes  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 LocalBoundaryFeature  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 LocalModelCompoundCrs  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 LocalModelFeature  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
@@ -121,6 +120,7 @@ PersistedCollection  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTy
 PlannedLithology  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 ProcessedInSAR  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 ReservoirCompartmentInterpretation  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
+ReservoirEstimatedVolumes  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 ReservoirModelScenario  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 RockFluidOrganizationInterpretation  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 RockFluidUnitInterpretation  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID

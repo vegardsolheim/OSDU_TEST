@@ -404,11 +404,6 @@ IjkGridRepresentation  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPers
 IjkGridRepresentation  →  TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID
 IjkGridRepresentation  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona
 IjkGridRepresentation  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersonaTypeID
-InPlaceVolumes  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
-InPlaceVolumes  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersonaTypeID
-InPlaceVolumes  →  TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID
-InPlaceVolumes  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona
-InPlaceVolumes  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersonaTypeID
 LocalBoundaryFeature  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
 LocalBoundaryFeature  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersonaTypeID
 LocalBoundaryFeature  →  TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID
@@ -459,6 +454,11 @@ ReservoirCompartmentInterpretation  →  TechnicalAssurances[].AcceptableUsage[]
 ReservoirCompartmentInterpretation  →  TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID
 ReservoirCompartmentInterpretation  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona
 ReservoirCompartmentInterpretation  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersonaTypeID
+ReservoirEstimatedVolumes  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
+ReservoirEstimatedVolumes  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersonaTypeID
+ReservoirEstimatedVolumes  →  TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID
+ReservoirEstimatedVolumes  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona
+ReservoirEstimatedVolumes  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersonaTypeID
 ReservoirModelScenario  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
 ReservoirModelScenario  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersonaTypeID
 ReservoirModelScenario  →  TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID

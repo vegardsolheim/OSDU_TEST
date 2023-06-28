@@ -387,10 +387,11 @@ ReasonTripType  →  NameAlias[].DefinitionOrganisationID
 ReferenceValueUpgradeLookUp  →  NameAlias[].DefinitionOrganisationID
 RepresentationRole  →  NameAlias[].DefinitionOrganisationID
 RepresentationType  →  NameAlias[].DefinitionOrganisationID
+ReservoirEstimatedVolumePropertyType  →  NameAlias[].DefinitionOrganisationID
+ReservoirEstimatedVolumeType  →  NameAlias[].DefinitionOrganisationID
 ReservoirSegmentType  →  NameAlias[].DefinitionOrganisationID
 ReservoirStatusType  →  NameAlias[].DefinitionOrganisationID
 ReservoirType  →  NameAlias[].DefinitionOrganisationID
-ReservoirUnitTechnicalRecoverablesType  →  NameAlias[].DefinitionOrganisationID
 ResourceCurationStatus  →  NameAlias[].DefinitionOrganisationID
 ResourceLifecycleStatus  →  NameAlias[].DefinitionOrganisationID
 ResourceSecurityClassification  →  NameAlias[].DefinitionOrganisationID
@@ -558,8 +559,6 @@ IjkGridNumericalAquiferRepresentation  →  NameAliases[].DefinitionOrganisation
 IjkGridNumericalAquiferRepresentation  →  TechnicalAssurances[].Reviewers[].OrganisationID
 IjkGridRepresentation  →  NameAliases[].DefinitionOrganisationID
 IjkGridRepresentation  →  TechnicalAssurances[].Reviewers[].OrganisationID
-InPlaceVolumes  →  NameAliases[].DefinitionOrganisationID
-InPlaceVolumes  →  TechnicalAssurances[].Reviewers[].OrganisationID
 LocalBoundaryFeature  →  NameAliases[].DefinitionOrganisationID
 LocalBoundaryFeature  →  TechnicalAssurances[].Reviewers[].OrganisationID
 LocalModelCompoundCrs  →  NameAliases[].DefinitionOrganisationID
@@ -580,6 +579,8 @@ ProcessedInSAR  →  NameAliases[].DefinitionOrganisationID
 ProcessedInSAR  →  TechnicalAssurances[].Reviewers[].OrganisationID
 ReservoirCompartmentInterpretation  →  NameAliases[].DefinitionOrganisationID
 ReservoirCompartmentInterpretation  →  TechnicalAssurances[].Reviewers[].OrganisationID
+ReservoirEstimatedVolumes  →  NameAliases[].DefinitionOrganisationID
+ReservoirEstimatedVolumes  →  TechnicalAssurances[].Reviewers[].OrganisationID
 ReservoirModelScenario  →  NameAliases[].DefinitionOrganisationID
 ReservoirModelScenario  →  TechnicalAssurances[].Reviewers[].OrganisationID
 RockFluidOrganizationInterpretation  →  NameAliases[].DefinitionOrganisationID
