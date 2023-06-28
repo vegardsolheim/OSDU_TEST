@@ -225,6 +225,7 @@
   * [Appendix D.4 Schema Upgrade](Chapters/93-OSDU-Schemas.md#appendix-d4-schema-upgrade)
     * [Appendix D.4.1 Schema Upgrade](Chapters/93-OSDU-Schemas.md#appendix-d41-schema-upgrade)
     * [Appendix D.4.2 Reference Value Upgrade](Chapters/93-OSDU-Schemas.md#appendix-d42-reference-value-upgrade)
+  * [Appendix D.5 Schema Version Management/Configuration](Chapters/93-OSDU-Schemas.md#appendix-d5-schema-version-managementconfiguration)
 
 # Appendix
 
