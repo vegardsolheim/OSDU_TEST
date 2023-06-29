@@ -70,8 +70,7 @@
           "type": "string",
           "title": "EffectiveEstimationYear",
           "description": "Year for which the estimation of volumes is effective.",
-          "format": "date",
-          "x-osdu-frame-of-reference": "DateTime"
+          "example": "2022"
         },
         "Volumes": {
           "$ref": "../abstract/AbstractColumnBasedTable.1.0.1.json",

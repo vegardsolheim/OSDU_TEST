@@ -1,8 +1,32 @@
+<a name="TOC"></a>
+
+[[_TOC_]]
+
 # Reservoir Management
 
 ## ReservoirEstimatedVolumes
 
 This is an incomplete-worked example, just focussing on the column base table in the [ReservoirEstimatedVolumes](../../../E-R/work-product-component/ReservoirEstimatedVolumes.1.0.0.md).
+
+Here is the simple use case:
+
+![VolumeTableExample.png](Illustrations/VolumeTableExample.png)
+
+ReservoirEstimatedVolumes does not mix In-Place volumes and Estimated Ultimate Recoverable volumes - they are split into different records.
+
+<details>
+<summary markdown="span"><code>EstimatedVolumeTypeID</code> Definition in ReservoirEstimatedVolumes</summary>
+
+<OsduImportJSON>[Open the full example record.](work-product-component/ReservoirEstimatedVolumes.json#only.data.EstimatedVolumeTypeID)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "EstimatedVolumeTypeID": "namespace:reference-data--ReservoirEstimatedVolumeType:EstimatedInPlaceVolumes:"
+  }
+}
+```
+</details>
 
 ### Column Definition
 
@@ -179,3 +203,6 @@ The value table below, referring to the `KeyColumns` and `Columns` declarations:
 ```
 </details>
 
+---
+
+[Back to TOC](#TOC)

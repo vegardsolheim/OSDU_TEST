@@ -41,12 +41,9 @@
     "Source": "Example Data Source",
     "ExistenceKind": "namespace:reference-data--ExistenceKind:Prototype:",
     "Datasets": [
-      "namespace:dataset--AnyDataset:SomeUniqueAnyDatasetID:"
+      "namespace:dataset--File.Generic:2022-Champion-Sand1-54530b9b-6225-41c6-b2e0-180f75592528:"
     ],
-    "DDMSDatasets": [
-      "urn://wddms-3/uuid:20840361-adc0-4842-999b-5639bd07bb38",
-      "eml://rddms-1/dataspace('demo/Volve')/resqml20.obj_ContinuousProperty(1615d8d2-2a2d-482c-885e-14225b89e90c)"
-    ],
+    "DDMSDatasets": [],
     "Artefacts": [
       {
         "RoleID": "namespace:reference-data--ArtefactRole:AdaptedContent:",
@@ -99,11 +96,11 @@
         "TerminationDateTime": "2020-02-13T09:13:15.55Z"
       }
     ],
-    "Name": "Example Name",
-    "Description": "Example Description",
-    "CreationDateTime": "2020-02-13T09:13:15.55Z",
+    "Name": "Champion Sand1 2022 Estimates",
+    "Description": "Effective Date: 2022 Status: Prospect has been considered as commercial Final Investment Decision has been taken Development concept: 5 producer wells + 1 injection well Reserves are calculated",
+    "CreationDateTime": "2021-12-13T09:13:15.55Z",
     "Tags": [
-      "Example Tags"
+      "Age: Pliocene"
     ],
     "SpatialPoint": {},
     "SpatialArea": {},
@@ -117,7 +114,7 @@
         "GeoTypeID": "namespace:reference-data--ProspectType:Structural.Anticline:"
       }
     ],
-    "SubmitterName": "Example SubmitterName",
+    "SubmitterName": "SC",
     "BusinessActivities": [
       "Example BusinessActivities"
     ],
@@ -131,14 +128,14 @@
       }
     ],
     "EstimatedVolumeTypeID": "namespace:reference-data--ReservoirEstimatedVolumeType:EstimatedInPlaceVolumes:",
-    "ParentObjectID": "namespace:master-data--ReservoirSegment:SomeUniqueReservoirSegmentID:",
-    "EstimationName": "Example Estimation Name",
-    "EstimationDate": "2020-02-13",
+    "ParentObjectID": "namespace:master-data--ReservoirSegment:Champion-Sand1:",
+    "EstimationName": "Champion Sand1 Volumes",
+    "EstimationDate": "2021-12-13",
     "HydrocarbonTypeIDs": [
       "namespace:reference-data--WellProductType:Oil:",
       "namespace:reference-data--WellProductType:Gas:"
     ],
-    "EffectiveEstimationYear": "2020-02-13",
+    "EffectiveEstimationYear": "2022",
     "Volumes": {
       "KeyColumns": [
         {
