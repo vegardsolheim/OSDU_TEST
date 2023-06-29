@@ -10467,8 +10467,8 @@
       },
       {
         "cardinality": "1",
-        "name": "FaultSystemID",
-        "targetEntity": "FaultInterpretation",
+        "name": "StructuralOrganizationInterpretationID",
+        "targetEntity": "StructuralOrganizationInterpretation",
         "targetGroup": "work-product-component",
         "type": "relation"
       },

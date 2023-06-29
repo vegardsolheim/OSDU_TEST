@@ -43,11 +43,11 @@
           "title": "Original Hydrocarbon Pore Volume",
           "description": "This is the best estimate of the original hydrocarbon total pore volume of the reservoir segment at initial conditions."
         },
-        "FaultSystemID": {
+        "StructuralOrganizationInterpretationID": {
           "type": "string",
-          "title": "Fault System Identifier",
-          "description": "This is the identifying surrogate key of the Fault Block table, meaning that this is the fault block that the reservoir segment is part of",
-          "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-FaultInterpretation:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+          "title": "Structural Organization Interpretation ID",
+          "description": "The reference to an earth model structural organization, which contains the list of relevant fault and horizon interpretations for this ReservoirSegment.",
+          "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-StructuralOrganizationInterpretation:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
         "ReservoirSegmentTypeID": {
           "type": "string",

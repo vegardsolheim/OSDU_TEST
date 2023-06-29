@@ -57,10 +57,10 @@ abstract "AcceptableUsage[]" <<nested array>>
 abstract "UnacceptableUsage[]" <<nested array>>
 "TechnicalAssurances[]" *-- "*" "UnacceptableUsage[]"
 "UnacceptableUsage[]" --> "1" "DataQuality" : "DataQualityID"
-class "FaultInterpretation" <<work-product-component>>
-"ReservoirSegment" --> "1" "FaultInterpretation" : "FaultSystemID"
 class "PersistedCollection" <<work-product-component>>
 "ReservoirSegment" --> "1" "PersistedCollection" : "SectorID"
+class "StructuralOrganizationInterpretation" <<work-product-component>>
+"ReservoirSegment" --> "1" "StructuralOrganizationInterpretation" : "StructuralOrganizationInterpretationID"
 
 class "Reference Data Relationships" <<reference-data>> {
 ==

@@ -47,12 +47,6 @@ SubRepresentation  →  InterpretationID
 UnsealedSurfaceFramework  →  InterpretationID
 }
 }
-package "master-data Entities" as MasterData <<frame>>
-{
-class "ReservoirSegment" <<master-data>> {
-FaultSystemID
-}
-}
 package "work-product-component Entities" as WorkProductComponent <<frame>>
 {
 class "FaultSystem" <<work-product-component>> {
@@ -76,7 +70,6 @@ Markers[].InterpretationID
 }
 }
 "Abstract" -->  "FaultInterpretation"
-"MasterData" -->  "FaultInterpretation"
 "WorkProductComponent" -->  "FaultInterpretation"
 abstract "AbstractWPCGroupType" <<Abstraction>>
 "FaultInterpretation" -right-|>  "AbstractWPCGroupType"

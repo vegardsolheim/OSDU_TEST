@@ -239,7 +239,7 @@
     "ParentReservoirEntityID": "namespace:master-data--ReservoirSegment:SomeUniqueReservoirSegmentID:",
     "IsIsolated": true,
     "OriginalHydrocarbonPoreVolume": 12345.6,
-    "FaultSystemID": "namespace:work-product-component--FaultInterpretation:FaultInterpretation-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
+    "StructuralOrganizationInterpretationID": "namespace:work-product-component--StructuralOrganizationInterpretation:StructuralOrganizationInterpretation-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
     "ReservoirSegmentTypeID": "namespace:reference-data--ReservoirSegmentType:Intent:",
     "Remark": "Example Remark",
     "SegmentTopDepthTVDSS": 12345.6,
