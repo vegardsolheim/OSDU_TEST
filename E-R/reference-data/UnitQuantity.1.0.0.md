@@ -257,6 +257,7 @@ A single unit quantity class representing a superclass of mutually comparable qu
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractReferencePropertyType.1.0.0](../abstract/AbstractReferencePropertyType.1.0.0.md) | UnitQuantityID | one |  |
 | Referred to by | [AbstractReferencePropertyType.1.1.0](../abstract/AbstractReferencePropertyType.1.1.0.md) | UnitQuantityID | one |  |
+| Referred to by | [AbstractReferencePropertyType.1.2.0](../abstract/AbstractReferencePropertyType.1.2.0.md) | UnitQuantityID | one |  |
 | Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
 | Referred to by | [ActivityTemplate.1.0.0](../master-data/ActivityTemplate.1.0.0.md) | Parameters[].UnitQuantityID | many (as array) |  |
 | Referred to by | [ActivityTemplate.1.1.0](../master-data/ActivityTemplate.1.1.0.md) | Parameters[].UnitQuantityID | many (as array) |  |

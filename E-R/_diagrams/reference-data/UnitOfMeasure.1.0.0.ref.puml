@@ -36,6 +36,12 @@ abstract "AbstractBinGrid" <<abstract>> {
 GeoReferencedImage  →  EmbeddedBinGrid.ABCDBinGridSpatialLocation.AsIngestedCoordinates.VerticalUnitID
 SeismicBinGrid  →  ABCDBinGridSpatialLocation.AsIngestedCoordinates.VerticalUnitID
 }
+abstract "AbstractColumnBasedTable" <<abstract>> {
+ReservoirEstimatedVolumes  →  Volumes.Columns[].UnitOfMeasureID
+ReservoirEstimatedVolumes  →  Volumes.KeyColumns[].UnitOfMeasureID
+WellboreIntervalSet  →  IntervalProperties.Columns[].UnitOfMeasureID
+WellboreIntervalSet  →  IntervalProperties.KeyColumns[].UnitOfMeasureID
+}
 abstract "AbstractFacility" <<abstract>> {
 IsolatedInterval  →  FacilitySpecifications[].UnitOfMeasureID
 Rig  →  FacilitySpecifications[].UnitOfMeasureID
@@ -155,6 +161,10 @@ Seismic3DInterpretationSet  →  Parameters[].DataQuantityParameterUOMID
 SeismicAcquisitionSurvey  →  Parameters[].DataQuantityParameterUOMID
 SeismicProcessingProject  →  Parameters[].DataQuantityParameterUOMID
 WellActivity  →  Parameters[].DataQuantityParameterUOMID
+}
+abstract "AbstractReferencePropertyType" <<abstract>> {
+ColumnBasedTable  →  Columns[].UnitOfMeasureID
+ColumnBasedTable  →  KeyColumns[].UnitOfMeasureID
 }
 abstract "AbstractSpatialLocation" <<abstract>> {
 GeometricTargetSet  →  Targets[].Geometry.GeometrySections[].Location.AsIngestedCoordinates.VerticalUnitID

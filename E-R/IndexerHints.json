@@ -30,7 +30,7 @@
     "Columns[].FacetIDs[]": "object",
     "ColumnValues[]": "object"
   },
-  "osdu:wks:AbstractColumnBasedTable:1.0.1": {
+  "osdu:wks:AbstractColumnBasedTable:1.1.0": {
     "KeyColumns[]": "nested",
     "KeyColumns[].FacetIDs[]": "object",
     "Columns[]": "nested",
@@ -111,6 +111,9 @@
     "ActivityStates[]": "flattened"
   },
   "osdu:wks:AbstractReferencePropertyType:1.1.0": {
+    "FacetIDs[]": "object"
+  },
+  "osdu:wks:AbstractReferencePropertyType:1.2.0": {
     "FacetIDs[]": "object"
   },
   "osdu:wks:AbstractReferenceType:1.0.0": {

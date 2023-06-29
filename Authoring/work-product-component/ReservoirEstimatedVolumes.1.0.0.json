@@ -73,7 +73,7 @@
           "example": "2022"
         },
         "Volumes": {
-          "$ref": "../abstract/AbstractColumnBasedTable.1.0.1.json",
+          "$ref": "../abstract/AbstractColumnBasedTable.1.1.0.json",
           "title": "Volumes",
           "description": "The column based table with the estimated volumes."
         }

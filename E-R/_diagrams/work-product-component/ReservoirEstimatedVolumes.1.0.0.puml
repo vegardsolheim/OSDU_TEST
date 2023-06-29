@@ -133,6 +133,7 @@ class "Reference Data Relationships" <<reference-data>> {
 ==
 "data.Volumes.Columns[].PropertyType.PropertyTypeID" → PropertyType
 ==
+"data.Volumes.Columns[].UnitOfMeasureID" → UnitOfMeasure
 "data.Volumes.Columns[].UnitQuantityID" → UnitQuantity
 ==
 "data.Volumes.KeyColumns[].FacetIDs[].FacetRoleID" → FacetRole
@@ -140,6 +141,7 @@ class "Reference Data Relationships" <<reference-data>> {
 ==
 "data.Volumes.KeyColumns[].PropertyType.PropertyTypeID" → PropertyType
 ==
+"data.Volumes.KeyColumns[].UnitOfMeasureID" → UnitOfMeasure
 "data.Volumes.KeyColumns[].UnitQuantityID" → UnitQuantity
 }
 "ReservoirEstimatedVolumes" .up.> "Reference Data Relationships"

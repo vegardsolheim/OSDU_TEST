@@ -22,28 +22,10 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "AbstractColumnBasedTable Outgoing Relationships View" <<rectangle>>
+package "AbstractReferencePropertyType Referenced-by View" <<rectangle>>
 {
-abstract "<size:16>AbstractColumnBasedTable</size>" as AbstractColumnBasedTable <<abstract>>
-
-class "Reference Data Relationships" <<reference-data>> {
-==
-"data.ColumnBasedTableType" → ColumnBasedTableType
-==
-"data.Columns[].FacetIDs[].FacetRoleID" → FacetRole
-"data.Columns[].FacetIDs[].FacetTypeID" → FacetType
-==
-"data.Columns[].PropertyType.PropertyTypeID" → PropertyType
-==
-"data.Columns[].UnitQuantityID" → UnitQuantity
-==
-"data.KeyColumns[].FacetIDs[].FacetRoleID" → FacetRole
-"data.KeyColumns[].FacetIDs[].FacetTypeID" → FacetType
-==
-"data.KeyColumns[].PropertyType.PropertyTypeID" → PropertyType
-==
-"data.KeyColumns[].UnitQuantityID" → UnitQuantity
-}
-"AbstractColumnBasedTable" .up.> "Reference Data Relationships"
+abstract "<size:16>AbstractReferencePropertyType</size>" as AbstractReferencePropertyType <<abstract>>
+left to right direction
+abstract "AbstractReferencePropertyType" <<abstract>>
 }
 @enduml

@@ -387,29 +387,29 @@
         "type": "relation"
       }
     ],
-    "superseded_by": "abstract--AbstractColumnBasedTable.1.0.1",
-    "superseded_by_latest": "abstract--AbstractColumnBasedTable.1.0.1"
+    "superseded_by": "abstract--AbstractColumnBasedTable.1.1.0",
+    "superseded_by_latest": "abstract--AbstractColumnBasedTable.1.1.0"
   },
-  "abstract--AbstractColumnBasedTable.1.0.1": {
+  "abstract--AbstractColumnBasedTable.1.1.0": {
     "dependencies": [
-      "AbstractReferencePropertyType.1.1.0"
+      "AbstractReferencePropertyType.1.2.0"
     ],
     "entity_name": "AbstractColumnBasedTable",
     "group": "abstract",
     "inherited_from": [],
-    "kind": "osdu:wks:AbstractColumnBasedTable:1.0.1",
+    "kind": "osdu:wks:AbstractColumnBasedTable:1.1.0",
     "relations": [
       {
         "cardinality": "*",
         "name": "KeyColumns[]",
-        "targetEntity": "AbstractReferencePropertyType.1.1.0",
+        "targetEntity": "AbstractReferencePropertyType.1.2.0",
         "targetGroup": "abstract",
         "type": "composition"
       },
       {
         "cardinality": "*",
         "name": "Columns[]",
-        "targetEntity": "AbstractReferencePropertyType.1.1.0",
+        "targetEntity": "AbstractReferencePropertyType.1.2.0",
         "targetGroup": "abstract",
         "type": "composition"
       },
@@ -421,7 +421,7 @@
         "type": "relation"
       }
     ],
-    "superseded_by_latest": "abstract--AbstractColumnBasedTable.1.0.1"
+    "superseded_by_latest": "abstract--AbstractColumnBasedTable.1.1.0"
   },
   "abstract--AbstractColumnLayerGridPatch.1.0.0": {
     "dependencies": [],
@@ -2020,7 +2020,7 @@
       }
     ],
     "superseded_by": "abstract--AbstractReferencePropertyType.1.1.0",
-    "superseded_by_latest": "abstract--AbstractReferencePropertyType.1.1.0"
+    "superseded_by_latest": "abstract--AbstractReferencePropertyType.1.2.0"
   },
   "abstract--AbstractReferencePropertyType.1.1.0": {
     "dependencies": [
@@ -2054,7 +2054,49 @@
         "type": "composition"
       }
     ],
-    "superseded_by_latest": "abstract--AbstractReferencePropertyType.1.1.0"
+    "superseded_by": "abstract--AbstractReferencePropertyType.1.2.0",
+    "superseded_by_latest": "abstract--AbstractReferencePropertyType.1.2.0"
+  },
+  "abstract--AbstractReferencePropertyType.1.2.0": {
+    "dependencies": [
+      "AbstractPropertyType.1.0.0",
+      "AbstractFacet.1.0.0"
+    ],
+    "entity_name": "AbstractReferencePropertyType",
+    "group": "abstract",
+    "inherited_from": [],
+    "kind": "osdu:wks:AbstractReferencePropertyType:1.2.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "UnitOfMeasureID",
+        "targetEntity": "UnitOfMeasure",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "UnitQuantityID",
+        "targetEntity": "UnitQuantity",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "PropertyType",
+        "targetEntity": "AbstractPropertyType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "FacetIDs[]",
+        "targetEntity": "AbstractFacet.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ],
+    "superseded_by_latest": "abstract--AbstractReferencePropertyType.1.2.0"
   },
   "abstract--AbstractReferenceType.1.0.0": {
     "dependencies": [
@@ -24541,7 +24583,7 @@
     "dependencies": [
       "AbstractWPCGroupType.1.2.0",
       "AbstractWorkProductComponent.1.1.0",
-      "AbstractReferencePropertyType.1.1.0"
+      "AbstractReferencePropertyType.1.2.0"
     ],
     "entity_name": "ColumnBasedTable",
     "group": "work-product-component",
@@ -24570,14 +24612,14 @@
       {
         "cardinality": "*",
         "name": "KeyColumns[]",
-        "targetEntity": "AbstractReferencePropertyType.1.1.0",
+        "targetEntity": "AbstractReferencePropertyType.1.2.0",
         "targetGroup": "abstract",
         "type": "composition"
       },
       {
         "cardinality": "*",
         "name": "Columns[]",
-        "targetEntity": "AbstractReferencePropertyType.1.1.0",
+        "targetEntity": "AbstractReferencePropertyType.1.2.0",
         "targetGroup": "abstract",
         "type": "composition"
       },
@@ -31688,7 +31730,7 @@
     "dependencies": [
       "AbstractWPCGroupType.1.2.0",
       "AbstractWorkProductComponent.1.1.0",
-      "AbstractColumnBasedTable.1.0.1"
+      "AbstractColumnBasedTable.1.1.0"
     ],
     "entity_name": "ReservoirEstimatedVolumes",
     "group": "work-product-component",
@@ -31752,7 +31794,7 @@
       {
         "cardinality": "1",
         "name": "Volumes",
-        "targetEntity": "AbstractColumnBasedTable.1.0.1",
+        "targetEntity": "AbstractColumnBasedTable.1.1.0",
         "targetGroup": "abstract",
         "type": "composition"
       }
@@ -41413,7 +41455,7 @@
       "AbstractWPCGroupType.1.2.0",
       "AbstractWorkProductComponent.1.1.0",
       "AbstractFacilityVerticalMeasurement.1.0.0",
-      "AbstractColumnBasedTable.1.0.1"
+      "AbstractColumnBasedTable.1.1.0"
     ],
     "entity_name": "WellboreIntervalSet",
     "group": "work-product-component",
@@ -41547,7 +41589,7 @@
       {
         "cardinality": "1",
         "name": "IntervalProperties",
-        "targetEntity": "AbstractColumnBasedTable.1.0.1",
+        "targetEntity": "AbstractColumnBasedTable.1.1.0",
         "targetGroup": "abstract",
         "type": "composition"
       }
