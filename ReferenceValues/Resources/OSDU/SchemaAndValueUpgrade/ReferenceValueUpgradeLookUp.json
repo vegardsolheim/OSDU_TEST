@@ -1112,7 +1112,7 @@
       "osdu:wks:master-data--Reservoir:1.0.0": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
-          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
         }
       ],
       "osdu:wks:master-data--ReservoirSegment:0.0.0": [
@@ -1124,7 +1124,7 @@
       "osdu:wks:master-data--ReservoirSegment:1.0.0": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
-          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
         }
       ],
       "osdu:wks:master-data--Rig:1.0.0": [
@@ -1901,12 +1901,6 @@
           "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
         }
       ],
-      "osdu:wks:work-product-component--InPlaceVolumes:1.0.0": [
-        {
-          "Path": "data.GeoContexts[].GeoTypeID",
-          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
-        }
-      ],
       "osdu:wks:work-product-component--LocalBoundaryFeature:1.0.0": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
@@ -2087,10 +2081,16 @@
           "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
         }
       ],
+      "osdu:wks:work-product-component--ReservoirEstimatedVolumes:1.0.0": [
+        {
+          "Path": "data.GeoContexts[].GeoTypeID",
+          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+        }
+      ],
       "osdu:wks:work-product-component--ReservoirModelScenario:1.0.0": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
-          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
         }
       ],
       "osdu:wks:work-product-component--RockFluidOrganizationInterpretation:1.0.0": [
@@ -4565,16 +4565,6 @@
           "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
         }
       ],
-      "osdu:wks:work-product-component--InPlaceVolumes:1.0.0": [
-        {
-          "Path": "data.SpatialPoint.QuantitativeAccuracyBandID",
-          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
-        },
-        {
-          "Path": "data.SpatialArea.QuantitativeAccuracyBandID",
-          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
-        }
-      ],
       "osdu:wks:work-product-component--LocalBoundaryFeature:1.0.0": [
         {
           "Path": "data.SpatialPoint.QuantitativeAccuracyBandID",
@@ -4866,6 +4856,16 @@
         }
       ],
       "osdu:wks:work-product-component--ReservoirCompartmentInterpretation:1.2.0": [
+        {
+          "Path": "data.SpatialPoint.QuantitativeAccuracyBandID",
+          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        },
+        {
+          "Path": "data.SpatialArea.QuantitativeAccuracyBandID",
+          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        }
+      ],
+      "osdu:wks:work-product-component--ReservoirEstimatedVolumes:1.0.0": [
         {
           "Path": "data.SpatialPoint.QuantitativeAccuracyBandID",
           "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"

@@ -88,6 +88,7 @@ The ColumnBasedTable is a set of columns, which have equal length (data.ColumnSi
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
+| Included by | [ReservoirEstimatedVolumes.1.0.0](../work-product-component/ReservoirEstimatedVolumes.1.0.0.md) | Volumes | one |  |
 | Included by | [WellboreIntervalSet.1.2.0](../work-product-component/WellboreIntervalSet.1.2.0.md) | IntervalProperties | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

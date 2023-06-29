@@ -31687,7 +31687,8 @@
   "work-product-component--ReservoirEstimatedVolumes.1.0.0": {
     "dependencies": [
       "AbstractWPCGroupType.1.2.0",
-      "AbstractWorkProductComponent.1.1.0"
+      "AbstractWorkProductComponent.1.1.0",
+      "AbstractColumnBasedTable.1.0.1"
     ],
     "entity_name": "ReservoirEstimatedVolumes",
     "group": "work-product-component",
@@ -31749,18 +31750,11 @@
         "type": "relation"
       },
       {
-        "cardinality": "*",
-        "name": "AvailableVolumeProperties[].VolumePropertyTypeID",
-        "targetEntity": "ReservoirEstimatedVolumePropertyType",
-        "targetGroup": "reference-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "*",
-        "name": "AvailableVolumeProperties[].UnitOfMeasureID",
-        "targetEntity": "UnitOfMeasure",
-        "targetGroup": "reference-data",
-        "type": "relation"
+        "cardinality": "1",
+        "name": "Volumes",
+        "targetEntity": "AbstractColumnBasedTable.1.0.1",
+        "targetGroup": "abstract",
+        "type": "composition"
       }
     ]
   },

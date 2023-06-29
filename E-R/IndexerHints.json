@@ -3870,7 +3870,11 @@
     "data.NameAliases[]": "nested",
     "data.GeoContexts[]": "nested",
     "data.LineageAssertions[]": "flattened",
-    "data.AvailableVolumeProperties[]": "nested"
+    "data.Volumes.KeyColumns[]": "nested",
+    "data.Volumes.KeyColumns[].FacetIDs[]": "object",
+    "data.Volumes.Columns[]": "nested",
+    "data.Volumes.Columns[].FacetIDs[]": "object",
+    "data.Volumes.ColumnValues[]": "object"
   },
   "osdu:wks:work-product-component--ReservoirModelScenario:1.0.0": {
     "data.Artefacts[]": "flattened",

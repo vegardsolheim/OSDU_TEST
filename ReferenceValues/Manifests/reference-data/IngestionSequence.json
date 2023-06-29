@@ -1080,6 +1080,18 @@
     "LastCommitDate": "2022-11-25T07:57:06+01:00"
   },
   {
+    "kind": "reference-data--ReservoirEstimatedVolumePropertyType:1.0.0",
+    "Key": "ReservoirEstimatedVolumePropertyType.1.0.0",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/ReservoirEstimatedVolumePropertyType.1.0.0.json",
+    "LastCommitDate": "2023-06-29T09:16:44+00:00"
+  },
+  {
+    "kind": "reference-data--ReservoirEstimatedVolumeType:1.0.0",
+    "Key": "ReservoirEstimatedVolumeType.1.0.0",
+    "FileName": "ReferenceValues/Manifests/reference-data/FIXED/ReservoirEstimatedVolumeType.1.0.0.json",
+    "LastCommitDate": "2023-06-29T05:47:19+00:00"
+  },
+  {
     "kind": "reference-data--ReservoirSegmentType:1.0.0",
     "Key": "ReservoirSegmentType.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/ReservoirSegmentType.1.0.0.json",
@@ -1096,12 +1108,6 @@
     "Key": "ReservoirType.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/ReservoirType.1.0.0.json",
     "LastCommitDate": "2023-05-18T15:01:02+00:00"
-  },
-  {
-    "kind": "reference-data--ReservoirUnitTechnicalRecoverablesType:1.0.0",
-    "Key": "ReservoirUnitTechnicalRecoverablesType.1.0.0",
-    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/ReservoirUnitTechnicalRecoverablesType.1.0.0.json",
-    "LastCommitDate": "2023-05-12T13:36:35+00:00"
   },
   {
     "kind": "reference-data--ResourceCurationStatus:1.0.0",
@@ -1761,6 +1767,6 @@
     "kind": "reference-data--ReferenceValueUpgradeLookUp:1.0.0",
     "Key": "ReferenceValueUpgradeLookUp.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/ReferenceValueUpgradeLookUp.1.0.0.json",
-    "LastCommitDate": "2023-06-26T15:56:43+00:00"
+    "LastCommitDate": "2023-06-29T05:47:19+00:00"
   }
 ]

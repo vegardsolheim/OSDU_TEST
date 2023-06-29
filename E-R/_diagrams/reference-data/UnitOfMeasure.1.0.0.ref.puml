@@ -399,9 +399,6 @@ PropertyUnitID
 class "PPFGDataset" <<work-product-component>> {
 Curves[].CurveUOM
 }
-class "ReservoirEstimatedVolumes" <<work-product-component>> {
-AvailableVolumeProperties[].UnitOfMeasureID
-}
 class "RockSampleAnalysis" <<work-product-component>> {
 RCAMeasurements[].OtherMeasurements[].UnitOfMeasureID
 }

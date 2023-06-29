@@ -7,7 +7,7 @@
   "$id": "https://schema.osdu.opengroup.org/json/reference-data/ReservoirEstimatedVolumePropertyType.1.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "ReservoirEstimatedVolumePropertyType",
-  "description": "The list of estimated in-place or technical recoverable volume property types.",
+  "description": "The list of estimated in-place or technical recoverable volume property types. Used by ReservoirEstimatedVolume.",
   "type": "object",
   "x-osdu-virtual-properties": {
     "data.VirtualProperties.DefaultName": {

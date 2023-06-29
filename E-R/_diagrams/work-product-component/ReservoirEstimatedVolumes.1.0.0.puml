@@ -72,9 +72,6 @@ class "Reference Data Relationships" <<reference-data>> {
 ==
 "data.Artefacts[].RoleID" → ArtefactRole
 ==
-"data.AvailableVolumeProperties[].UnitOfMeasureID" → UnitOfMeasure
-"data.AvailableVolumeProperties[].VolumePropertyTypeID" → ReservoirEstimatedVolumePropertyType
-==
 "data.EstimatedVolumeTypeID" → ReservoirEstimatedVolumeType
 ==
 "data.GeoContexts[].GeoTypeID" → BasinType
@@ -128,6 +125,22 @@ class "Reference Data Relationships" <<reference-data>> {
 "data.TechnicalAssurances[].UnacceptableUsage[].WorkflowPersonaTypeID" → WorkflowPersonaType
 "data.TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage" → WorkflowUsageType
 "data.TechnicalAssurances[].UnacceptableUsage[].WorkflowUsageTypeID" → WorkflowUsageType
+==
+"data.Volumes.ColumnBasedTableType" → ColumnBasedTableType
+==
+"data.Volumes.Columns[].FacetIDs[].FacetRoleID" → FacetRole
+"data.Volumes.Columns[].FacetIDs[].FacetTypeID" → FacetType
+==
+"data.Volumes.Columns[].PropertyType.PropertyTypeID" → PropertyType
+==
+"data.Volumes.Columns[].UnitQuantityID" → UnitQuantity
+==
+"data.Volumes.KeyColumns[].FacetIDs[].FacetRoleID" → FacetRole
+"data.Volumes.KeyColumns[].FacetIDs[].FacetTypeID" → FacetType
+==
+"data.Volumes.KeyColumns[].PropertyType.PropertyTypeID" → PropertyType
+==
+"data.Volumes.KeyColumns[].UnitQuantityID" → UnitQuantity
 }
 "ReservoirEstimatedVolumes" .up.> "Reference Data Relationships"
 abstract "AbstractWPCGroupType" <<Abstraction>>

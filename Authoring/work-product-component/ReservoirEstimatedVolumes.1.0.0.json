@@ -3,7 +3,7 @@
   "$id": "https://schema.osdu.opengroup.org/json/work-product-component/ReservoirEstimatedVolumes.1.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "Reservoir Estimated Volumes",
-  "description": "Details on hydrocarbons in place or estimated technical recoverables at the reservoir entity level (Field, Reservoir, Reservoir Segment, Sector,\u2026.) scale",
+  "description": "Details on hydrocarbons estimated in place or estimated ultimate technical recoverables at some reservoir entity level. The scope is given by the related ParentObjectID, which is either a Field, Reservoir or ReservoirSegment.",
   "type": "object",
   "x-osdu-virtual-properties": {
     "data.VirtualProperties.DefaultName": {
@@ -36,7 +36,7 @@
         "EstimatedVolumeTypeID": {
           "type": "string",
           "title": "Estimated Volume Type ID",
-          "description": "The discriminator type references scoping the dataset to either Estimated In-Place Volumes or Estimated Technical Recoverable Volumes",
+          "description": "The discriminator type references scoping the dataset to either Estimated In-Place Volumes or Estimated Ultimate Recoverable Volumes.",
           "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-ReservoirEstimatedVolumeType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
         "ParentObjectID": {
@@ -48,19 +48,19 @@
         "EstimationName": {
           "type": "string",
           "title": "Estimation Name",
-          "description": "Date the estimation of fluids volumes in place were run."
+          "description": "A name to describe the set of estimated volumes."
         },
         "EstimationDate": {
           "type": "string",
           "title": "Estimation Date",
-          "description": "Date the estimation of fluids volumes in place were run.",
+          "description": "Date the estimation of volumes were run.",
           "format": "date",
           "x-osdu-frame-of-reference": "DateTime"
         },
         "HydrocarbonTypeIDs": {
           "type": "array",
           "title": "Hydrocarbon Type Identifier",
-          "description": "Type of Primary Hydrocarbons encountered in Reservoir (BlackOil, \u2026.)",
+          "description": "The types of hydrocarbons present in the reservoir. When there is only one value specified, it represents the dominant hydrocarbon present. When multiple values are specified, the first value represents the dominant hydrocarbon, the next value represents the secondary, and so on.",
           "items": {
             "type": "string",
             "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-WellProductType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
@@ -69,45 +69,14 @@
         "EffectiveEstimationYear": {
           "type": "string",
           "title": "EffectiveEstimationYear",
-          "description": "Year that the volume estimates were effective for.",
+          "description": "Year for which the estimation of volumes is effective.",
           "format": "date",
           "x-osdu-frame-of-reference": "DateTime"
         },
-        "AvailableVolumeProperties": {
-          "type": "array",
-          "title": "Available Volume Properties",
-          "description": "The list of properties available in the associated dataset.",
-          "x-osdu-indexing": {
-            "type": "nested"
-          },
-          "items": {
-            "type": "object",
-            "title": "AvailableVolumeProperty",
-            "description": "An element element of",
-            "properties": {
-              "VolumePropertyTypeID": {
-                "type": "string",
-                "title": "Volume Property Type ID",
-                "description": "The relationship to the ReservoirEstimatedVolumePropertyType reference-data record providing the context for the value in the dataset column.",
-                "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-ReservoirEstimatedVolumePropertyType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
-              },
-              "Name": {
-                "type": "string",
-                "title": "Name",
-                "description": "The name of the column in the dataset."
-              },
-              "UnitOfMeasureID": {
-                "type": "string",
-                "title": "Unit Of Measure ID",
-                "description": "The volume unit context for the value in the dataset.",
-                "example": "namespace:reference-data--UnitOfMeasure:m3:",
-                "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-UnitOfMeasure:[\\w\\-\\.\\:\\%]+:[0-9]*$"
-              }
-            },
-            "required": [
-              "VolumePropertyTypeID"
-            ]
-          }
+        "Volumes": {
+          "$ref": "../abstract/AbstractColumnBasedTable.1.0.1.json",
+          "title": "Volumes",
+          "description": "The column based table with the estimated volumes."
         }
       },
       "required": [

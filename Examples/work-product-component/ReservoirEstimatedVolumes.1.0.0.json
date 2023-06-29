@@ -320,7 +320,7 @@
         "LineageRelationshipType": "namespace:reference-data--LineageRelationshipType:Direct:"
       }
     ],
-    "EstimatedVolumeTypeID": "namespace:reference-data--ReservoirEstimatedVolumeType:InPlaceVolumes:",
+    "EstimatedVolumeTypeID": "namespace:reference-data--ReservoirEstimatedVolumeType:EstimatedInPlaceVolumes:",
     "ParentObjectID": "namespace:master-data--ReservoirSegment:SomeUniqueReservoirSegmentID:",
     "EstimationName": "Example Estimation Name",
     "EstimationDate": "2020-02-13",
@@ -328,13 +328,82 @@
       "namespace:reference-data--WellProductType:Gas:"
     ],
     "EffectiveEstimationYear": "2020-02-13",
-    "AvailableVolumeProperties": [
-      {
-        "VolumePropertyTypeID": "namespace:reference-data--ReservoirEstimatedVolumePropertyType:Standard.TotalGas.P1:",
-        "Name": "Example Name",
-        "UnitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m3:"
-      }
-    ],
+    "Volumes": {
+      "KeyColumns": [
+        {
+          "ValueType": "string",
+          "ValueCount": 1,
+          "UnitQuantityID": "namespace:reference-data--UnitQuantity:plane%20angle:",
+          "PropertyType": {
+            "PropertyTypeID": "namespace:reference-data--PropertyType:ace68d4c-7400-431d-9a33-0541b8bfc4b4:",
+            "Name": "dip azimuth"
+          },
+          "RelationshipTargetKind": "osdu:wks:reference-data--UnitOfMeasure:",
+          "FacetIDs": [
+            {
+              "FacetTypeID": "namespace:reference-data--FacetType:conditions:",
+              "FacetRoleID": "namespace:reference-data--FacetRole:I:"
+            }
+          ]
+        }
+      ],
+      "Columns": [
+        {
+          "ValueType": "string",
+          "ValueCount": 1,
+          "UnitQuantityID": "namespace:reference-data--UnitQuantity:plane%20angle:",
+          "PropertyType": {
+            "PropertyTypeID": "namespace:reference-data--PropertyType:ace68d4c-7400-431d-9a33-0541b8bfc4b4:",
+            "Name": "dip azimuth"
+          },
+          "RelationshipTargetKind": "osdu:wks:reference-data--UnitOfMeasure:",
+          "FacetIDs": [
+            {
+              "FacetTypeID": "namespace:reference-data--FacetType:conditions:",
+              "FacetRoleID": "namespace:reference-data--FacetRole:I:"
+            }
+          ]
+        }
+      ],
+      "ColumnSize": 5,
+      "ColumnValues": [
+        {
+          "BooleanColumn": [
+            true,
+            false,
+            true,
+            true,
+            false
+          ],
+          "IntegerColumn": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "NumberColumn": [
+            0.1,
+            2.3,
+            4.5,
+            6.7,
+            8.9
+          ],
+          "StringColumn": [
+            "foo",
+            "bar",
+            "foo again",
+            "bar again",
+            "foo bar"
+          ],
+          "UndefinedValueRows": [
+            3,
+            4
+          ]
+        }
+      ],
+      "ColumnBasedTableType": "namespace:reference-data--ColumnBasedTableType:Facies:"
+    },
     "ExtensionProperties": {}
   }
 }
