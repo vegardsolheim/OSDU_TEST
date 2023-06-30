@@ -5,10 +5,10 @@
 
 |Reference Information|Community Repository|Branch|
 |----|----|----|
-|Repository|url: [https://community.opengroup.org/osdu/data/data-definitions.git](https://community.opengroup.org/osdu/data/data-definitions.git)|Data Definitions : 533-ResManMVP1</br>url: [https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git)|
-|Last updated|2023-05-05 13:40:01+00:00|_To be updated manually when publishing to the community repository._|
-|Last changed by|Thomas Gehrmann [slb]|_To be updated manually when publishing to the community repository._|
-|Commit SHA|dfac6d7af6d6c086fcfb11365c0938a2c50b2393|_To be updated manually when publishing to the community repository._|
+|Repository|url: [https://community.opengroup.org/osdu/data/data-definitions.git](https://community.opengroup.org/osdu/data/data-definitions.git)|Data Definitions : master</br>url: [https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git)|
+|Last updated|2023-05-05 13:40:01+00:00|2023-06-30 13:28:32+00:00|
+|Last changed by|Thomas Gehrmann [slb]|Thomas Gehrmann [slb]|
+|Commit SHA|dfac6d7af6d6c086fcfb11365c0938a2c50b2393|e09c0b42e510f9893c386654ec9a117520501d5d|
 
 
 
