@@ -1325,20 +1325,28 @@ Detailed report of changes _after_ [2023-03-17](./_ChangeReports/ChangeReport-20
 
 Detailed report of changes _after_ [2023-05-05](./_ChangeReports/ChangeReport-2023-05-05.md).
 
-1. **AbstractTechnicalAssurance**<br>
+1. **Changes to abstract, included schema fragments**
+   1. **AbstractTechnicalAssurance**<br>
    Changes in the 
    [AbstractTechnicalAssurance](../Guides/MigrationGuides/M19/abstract--AbstractTechnicalAssurance.1.1.0.md)
    fragment:
-    * The `Reviewers[]` array of AbstractContact was previously not searchable. With M19 this property becomes
-      searchable (flattened). Existing records with populated AbstractTechnicalAssurance objects will have to be
-      patched. The new fragment version is included by the new AbstractMaster and AbstractWPCGroupType versions,
-      see below.
-    * New `AcceptableUsage[].DataQualityID` and `UnacceptableUsage[].DataQualityID` relationships to actual
-      DataQuality assessment records, the "evidence".
-    * Deprecating `WorkflowUsage` &rarr; in favor of `WorkflowUsageTypeID` (naming consistency)
-    * Deprecating `WorkflowPersona` &rarr; in favor of `WorkflowPersonaTypeID` (naming consistency)
-    * Deprecating `QualityDataRuleSetID` &rarr; in favor of `DataQualityRuleSetID` referring to
-      reference-data--DataQualityRuleSet values (new, see below).
+      * The `Reviewers[]` array of AbstractContact was previously not searchable. With M19 this property becomes
+        searchable (flattened). Existing records with populated AbstractTechnicalAssurance objects will have to be
+        patched. The new fragment version is included by the new AbstractMaster and AbstractWPCGroupType versions,
+        see below.
+      * New `AcceptableUsage[].DataQualityID` and `UnacceptableUsage[].DataQualityID` relationships to actual
+        DataQuality assessment records, the "evidence".
+      * Deprecating `WorkflowUsage` &rarr; in favor of `WorkflowUsageTypeID` (naming consistency)
+      * Deprecating `WorkflowPersona` &rarr; in favor of `WorkflowPersonaTypeID` (naming consistency)
+      * Deprecating `QualityDataRuleSetID` &rarr; in favor of `DataQualityRuleSetID` referring to
+        reference-data--DataQualityRuleSet values (new, see below).
+   2. **AbstractReferencePropertyType**<br>
+      [AbstractReferencePropertyType](../Guides/MigrationGuides/M19/abstract--AbstractReferencePropertyType.1.1.0.md)
+      gets augmented by an optional UnitOfMeasureID reference, which permits the definition of a unit context in, e.g.,
+      column base tables:
+       * [AbstractColumnBasedTable](../Guides/MigrationGuides/M19/abstract--AbstractColumnBasedTable.1.0.0.md)
+       * [ColumnBasedTable](../Guides/MigrationGuides/M19/work-product-component--ColumnBasedTable.1.1.0.md)
+       * [WellboreIntervalSet](../Guides/MigrationGuides/M19/work-product-component--WellboreIntervalSet.1.1.0.md)
 2. **Extensions to master-data entities** <br>
    [AbstractMaster:1.2.0](abstract/AbstractMaster.1.2.0.md) is included by **_all_** master-data schemas. Changes are 
    listed [here](../Guides/MigrationGuides/M19/abstract--AbstractMaster.1.1.0.md). This, in turn,
@@ -1457,7 +1465,8 @@ Detailed report of changes _after_ [2023-05-05](./_ChangeReports/ChangeReport-20
        in [this manifest](../ReferenceValues/Manifests/reference-data/LOCAL/PreferredSchemaVersion.1.0.0.json).
        See also the Schema Usage Guide [Appendix D.5 Schema Version Management/Configuration](../Guides/Chapters/93-OSDU-Schemas.md#appendix-d5-schema-version-managementconfiguration)
     6. **Reservoir Management** related reference value lists:
-       1. osdu:wks:reference-data--schema-ReservoirSegmentType:1.0.0
-       2. osdu:wks:reference-data--schema-ReservoirStatusType:1.0.0
-       3. osdu:wks:reference-data--schema-ReservoirType:1.0.0
-       4. osdu:wks:reference-data--schema-ReservoirUnitTechnicalRecoverablesType:1.0.0 
+       1. [`osdu:wks:reference-data--ReservoirEstimatedVolumePropertyType:1.0.0`](./reference-data/ReservoirEstimatedVolumePropertyType.1.0.0.md) _The list of estimated in-place or technical recoverable volume property types. Used by ReservoirEstimatedVolume._ 
+       2. [`osdu:wks:reference-data--ReservoirEstimatedVolumeType:1.0.0`](./reference-data/ReservoirEstimatedVolumeType.1.0.0.md) _The discriminator type to scope work-product-component--ReservoirEstimatedVolumes to either in-place or technical recoverable volume._
+       3. [`osdu:wks:reference-data--ReservoirSegmentType:1.0.0`](./reference-data/ReservoirSegmentType.1.0.0.md) _List of brief reservoir segment description such as intent/purpose/use_
+       4. [`osdu:wks:reference-data--ReservoirStatusType:1.0.0`](./reference-data/ReservoirStatusType.1.0.0.md) _List of reservoir status values, describing past and current state of the reservoir entity (Active / Abandoned / First Production / Discovery / First Injection)._
+       5. [`osdu:wks:reference-data--ReservoirType:1.0.0`](./reference-data/ReservoirType.1.0.0.md) _The type of hydrocarbon reservoir described (Could be conventional or oil sands deposit - Could also refers to the reason: administrative reasons or for geologic definitions._
