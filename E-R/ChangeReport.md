@@ -1489,3 +1489,8 @@ Detailed report of changes _after_ [2023-05-05](./_ChangeReports/ChangeReport-20
        3. [`osdu:wks:reference-data--ReservoirSegmentType:1.0.0`](./reference-data/ReservoirSegmentType.1.0.0.md) _List of brief reservoir segment description such as intent/purpose/use_
        4. [`osdu:wks:reference-data--ReservoirStatusType:1.0.0`](./reference-data/ReservoirStatusType.1.0.0.md) _List of reservoir status values, describing past and current state of the reservoir entity (Active / Abandoned / First Production / Discovery / First Injection)._
        5. [`osdu:wks:reference-data--ReservoirType:1.0.0`](./reference-data/ReservoirType.1.0.0.md) _The type of hydrocarbon reservoir described (Could be conventional or oil sands deposit - Could also refers to the reason: administrative reasons or for geologic definitions._
+
+
+# Snapshot 2023-06-30 (towards M20)
+
+Detailed report of changes _after_ [2023-06-30](./_ChangeReports/ChangeReport-2023-06-30.md).
