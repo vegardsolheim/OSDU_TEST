@@ -62,6 +62,8 @@ PersistedCollection  →  LineageAssertions[].LineageRelationshipType
 PlannedLithology  →  LineageAssertions[].LineageRelationshipType
 ProcessedInSAR  →  LineageAssertions[].LineageRelationshipType
 ReservoirCompartmentInterpretation  →  LineageAssertions[].LineageRelationshipType
+ReservoirEstimatedVolumes  →  LineageAssertions[].LineageRelationshipType
+ReservoirModelScenario  →  LineageAssertions[].LineageRelationshipType
 RockFluidOrganizationInterpretation  →  LineageAssertions[].LineageRelationshipType
 RockFluidUnitInterpretation  →  LineageAssertions[].LineageRelationshipType
 RockImage  →  LineageAssertions[].LineageRelationshipType

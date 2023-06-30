@@ -9,6 +9,8 @@ Preliminary placeholder for the ReservoirSegment schema.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--ReservoirSegment:0.0.0`
 * Schema status: DEVELOPMENT - Experimental schema, which will be updated in place and require re-indexing of data.
 * Governance Authorities: OSDU
+* **Superseded by** &rarr; [`osdu:wks:master-data--ReservoirSegment:1.0.0`](ReservoirSegment.1.0.0.md)
+* **Migration Guide (M19)** [`osdu:wks:master-data--ReservoirSegment:0.0.0` &rarr; `osdu:wks:master-data--ReservoirSegment:1.0.0`](../../Guides/MigrationGuides/M19/master-data--ReservoirSegment.0.0.0.md)
 * Link to &rarr; Proposal workbook [ReservoirSegment.0.0.0.xlsx](../../Proposals/master-data/ReservoirSegment.0.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema ReservoirSegment.0.0.0.json](../../Authoring/master-data/ReservoirSegment.0.0.0.json)
 * Link to &rarr; [Generated Schema ReservoirSegment.0.0.0.json](../../Generated/master-data/ReservoirSegment.0.0.0.json)
@@ -165,7 +167,7 @@ Preliminary placeholder for the ReservoirSegment schema.
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.Name| |string|optional|Name|The name of the ReservoirSegment.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.ReservoirID &rarr; [Reservoir](Reservoir.0.0.0.md)| |string|optional|Reservoir ID|The relationship to the (main) reservoir.|<code>^[\w\-\.]+:master-data\-\-Reservoir:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Reservoir](Reservoir.0.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.ReservoirID &rarr; [Reservoir](Reservoir.1.0.0.md)| |string|optional|Reservoir ID|The relationship to the (main) reservoir.|<code>^[\w\-\.]+:master-data\-\-Reservoir:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Reservoir](Reservoir.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
@@ -183,6 +185,7 @@ Preliminary placeholder for the ReservoirSegment schema.
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
+| Referred to by | [AbstractGenericReservoirUnit.1.0.0](../abstract/AbstractGenericReservoirUnit.1.0.0.md) | ParentReservoirEntityID | one |  |
 | Referred to by | [AbstractProjectActivity.1.1.0](../abstract/AbstractProjectActivity.1.1.0.md) | ParentProjectID | one | Untyped relationship |
 | Referred to by | [AbstractProjectActivity.1.2.0](../abstract/AbstractProjectActivity.1.2.0.md) | ParentProjectID | one | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.1.0](../abstract/AbstractWPCActivity.1.1.0.md) | ParentProjectID | one | Untyped relationship |
@@ -199,6 +202,7 @@ Preliminary placeholder for the ReservoirSegment schema.
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.2.0](../work-product-component/PersistedCollection.1.2.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [ReservoirEstimatedVolumes.1.0.0](../work-product-component/ReservoirEstimatedVolumes.1.0.0.md) | ParentObjectID | one |  |
 | Referred to by | [WellboreOpening.1.0.0](WellboreOpening.1.0.0.md) | ReservoirSegmentIDs[] | many (as array) |  |
 | Referred to by | [WellboreOpening.1.1.0](WellboreOpening.1.1.0.md) | ReservoirSegmentIDs[] | many (as array) |  |
 | Referred to by | [WellboreOpening.1.2.0](WellboreOpening.1.2.0.md) | ReservoirSegmentIDs[] | many (as array) |  |

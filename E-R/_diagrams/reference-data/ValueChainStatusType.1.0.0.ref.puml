@@ -196,6 +196,10 @@ ProcessedInSAR  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTyp
 ProcessedInSAR  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
 ReservoirCompartmentInterpretation  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID
 ReservoirCompartmentInterpretation  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
+ReservoirEstimatedVolumes  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID
+ReservoirEstimatedVolumes  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
+ReservoirModelScenario  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID
+ReservoirModelScenario  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
 RockFluidOrganizationInterpretation  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID
 RockFluidOrganizationInterpretation  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
 RockFluidUnitInterpretation  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID

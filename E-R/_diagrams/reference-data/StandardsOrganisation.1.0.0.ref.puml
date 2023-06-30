@@ -285,6 +285,11 @@ ReasonTripType  →  NameAlias[].DefinitionOrganisationID
 ReferenceValueUpgradeLookUp  →  NameAlias[].DefinitionOrganisationID
 RepresentationRole  →  NameAlias[].DefinitionOrganisationID
 RepresentationType  →  NameAlias[].DefinitionOrganisationID
+ReservoirEstimatedVolumePropertyType  →  NameAlias[].DefinitionOrganisationID
+ReservoirEstimatedVolumeType  →  NameAlias[].DefinitionOrganisationID
+ReservoirSegmentType  →  NameAlias[].DefinitionOrganisationID
+ReservoirStatusType  →  NameAlias[].DefinitionOrganisationID
+ReservoirType  →  NameAlias[].DefinitionOrganisationID
 ResourceCurationStatus  →  NameAlias[].DefinitionOrganisationID
 ResourceLifecycleStatus  →  NameAlias[].DefinitionOrganisationID
 ResourceSecurityClassification  →  NameAlias[].DefinitionOrganisationID
@@ -433,6 +438,8 @@ PersistedCollection  →  NameAliases[].DefinitionOrganisationID
 PlannedLithology  →  NameAliases[].DefinitionOrganisationID
 ProcessedInSAR  →  NameAliases[].DefinitionOrganisationID
 ReservoirCompartmentInterpretation  →  NameAliases[].DefinitionOrganisationID
+ReservoirEstimatedVolumes  →  NameAliases[].DefinitionOrganisationID
+ReservoirModelScenario  →  NameAliases[].DefinitionOrganisationID
 RockFluidOrganizationInterpretation  →  NameAliases[].DefinitionOrganisationID
 RockFluidUnitInterpretation  →  NameAliases[].DefinitionOrganisationID
 RockImage  →  NameAliases[].DefinitionOrganisationID

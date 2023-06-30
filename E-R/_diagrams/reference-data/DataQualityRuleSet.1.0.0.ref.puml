@@ -196,6 +196,10 @@ ProcessedInSAR  →  TechnicalAssurances[].AcceptableUsage[].DataQualityRuleSetI
 ProcessedInSAR  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityRuleSetID
 ReservoirCompartmentInterpretation  →  TechnicalAssurances[].AcceptableUsage[].DataQualityRuleSetID
 ReservoirCompartmentInterpretation  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityRuleSetID
+ReservoirEstimatedVolumes  →  TechnicalAssurances[].AcceptableUsage[].DataQualityRuleSetID
+ReservoirEstimatedVolumes  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityRuleSetID
+ReservoirModelScenario  →  TechnicalAssurances[].AcceptableUsage[].DataQualityRuleSetID
+ReservoirModelScenario  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityRuleSetID
 RockFluidOrganizationInterpretation  →  TechnicalAssurances[].AcceptableUsage[].DataQualityRuleSetID
 RockFluidOrganizationInterpretation  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityRuleSetID
 RockFluidUnitInterpretation  →  TechnicalAssurances[].AcceptableUsage[].DataQualityRuleSetID

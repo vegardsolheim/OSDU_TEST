@@ -61,6 +61,7 @@ A nested object holding the relationship to a PropertyType by id (uuid) and a de
 |-----|-----|-----|-----|-----|
 | Included by | [AbstractReferencePropertyType.1.0.0](AbstractReferencePropertyType.1.0.0.md) | PropertyType | one |  |
 | Included by | [AbstractReferencePropertyType.1.1.0](AbstractReferencePropertyType.1.1.0.md) | PropertyType | one |  |
+| Included by | [AbstractReferencePropertyType.1.2.0](AbstractReferencePropertyType.1.2.0.md) | PropertyType | one |  |
 | Included by | [ActivityTemplate.1.0.0](../master-data/ActivityTemplate.1.0.0.md) | Parameters[].PropertyType | many (as array) |  |
 | Included by | [ActivityTemplate.1.1.0](../master-data/ActivityTemplate.1.1.0.md) | Parameters[].PropertyType | many (as array) |  |
 | Included by | [LogCurveFamily.1.1.0](../reference-data/LogCurveFamily.1.1.0.md) | PropertyType | one |  |

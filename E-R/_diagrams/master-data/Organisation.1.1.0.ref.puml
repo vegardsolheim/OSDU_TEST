@@ -31,6 +31,7 @@ package "abstract Entities" as Abstract <<frame>>
 {
 abstract "AbstractContact" <<abstract>> {
 OperationsReport  →  JobContact[].OrganisationID
+Reservoir  →  BusinessAssociate.OrganisationID
 Risk  →  Mitigations[].Responsibles[].OrganisationID
 Risk  →  Preventions[].Responsibles[].OrganisationID
 Risk  →  RiskResponsibles[].OrganisationID
@@ -386,6 +387,11 @@ ReasonTripType  →  NameAlias[].DefinitionOrganisationID
 ReferenceValueUpgradeLookUp  →  NameAlias[].DefinitionOrganisationID
 RepresentationRole  →  NameAlias[].DefinitionOrganisationID
 RepresentationType  →  NameAlias[].DefinitionOrganisationID
+ReservoirEstimatedVolumePropertyType  →  NameAlias[].DefinitionOrganisationID
+ReservoirEstimatedVolumeType  →  NameAlias[].DefinitionOrganisationID
+ReservoirSegmentType  →  NameAlias[].DefinitionOrganisationID
+ReservoirStatusType  →  NameAlias[].DefinitionOrganisationID
+ReservoirType  →  NameAlias[].DefinitionOrganisationID
 ResourceCurationStatus  →  NameAlias[].DefinitionOrganisationID
 ResourceLifecycleStatus  →  NameAlias[].DefinitionOrganisationID
 ResourceSecurityClassification  →  NameAlias[].DefinitionOrganisationID
@@ -573,6 +579,10 @@ ProcessedInSAR  →  NameAliases[].DefinitionOrganisationID
 ProcessedInSAR  →  TechnicalAssurances[].Reviewers[].OrganisationID
 ReservoirCompartmentInterpretation  →  NameAliases[].DefinitionOrganisationID
 ReservoirCompartmentInterpretation  →  TechnicalAssurances[].Reviewers[].OrganisationID
+ReservoirEstimatedVolumes  →  NameAliases[].DefinitionOrganisationID
+ReservoirEstimatedVolumes  →  TechnicalAssurances[].Reviewers[].OrganisationID
+ReservoirModelScenario  →  NameAliases[].DefinitionOrganisationID
+ReservoirModelScenario  →  TechnicalAssurances[].Reviewers[].OrganisationID
 RockFluidOrganizationInterpretation  →  NameAliases[].DefinitionOrganisationID
 RockFluidOrganizationInterpretation  →  TechnicalAssurances[].Reviewers[].OrganisationID
 RockFluidUnitInterpretation  →  NameAliases[].DefinitionOrganisationID

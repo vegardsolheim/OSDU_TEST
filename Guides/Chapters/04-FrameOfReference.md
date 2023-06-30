@@ -28,14 +28,58 @@ rudimentary support; however, only stating that the property carries a `DateTime
 
 </details>
 
+> **Attention:**
+>
+> Software libraries designed to validate JSON records against JSON schemas may apply _strict_ validation of string if
+> the `format` is set to date or date-time. In the strict JSON schema interpretation, the strings must refer to the
+> standard format defined in [ISO 8601](https://en.wikipedia.org/wiki/ISO_8601).
+>
+> Strict validation is **_not recommended_** in OSDU since the dates and times are expected to be ingested as is,
+> without conversions on ingestion.
+
+## 4.1 Unit of Measure Foundation
+
+OSDU uses the Energistics Unit Of Measure Standard for dimensions, quantities and units. The main standards are
+
+1. Energistics Unit of Measure Standard V1, represented in OSDU via
+   1. [UnitQuantity](../../E-R/reference-data/UnitQuantity.1.0.0.md) covering Energistics unit dimension and unit
+      quantity. The OSDU catalog contains the Energistics definitions and OSDU specific extensions not supported by
+      Energistics.
+   2. [UnitOfMeasure](../../E-R/reference-data/UnitOfMeasure.1.0.0.md) covering Energistics units, as well as OSDU
+      extensions not supported by Energistics.
+2. Energistics PWLS 3 Properties
+   1. [PropertyType](../../E-R/reference-data/PropertyType.1.0.0.md), a hierarchical framework of property, which add
+      additional semantics to the unit quantities.<br>
+      For historical reasons and name ambiguities, PropertyType records are identified by UUIDs. For human friendliness,
+      OSDU created [AbstractPropertyType](../../E-R/abstract/AbstractPropertyType.1.0.0.md), which adds a de-normalized
+      name to the `PropertyTypeID` reference.
+
+Further context can be provided via
+[AbstractReferencePropertyType](../../E-R/abstract/AbstractReferencePropertyType.1.2.0.md).
+
+The diagram below shows the relationships between the different re-usable abstract schema fragments and the
+Energistics-sourced reference data record types:
+
+![OSDU-Energistics](./Illustrations/04/OSDU-Energistics.drawio.png)
+
+> **_Recommendation_**
+>
+> In many cases, data can be contextualized at different levels in one or more ways:
+> * Direct reference to UnitOfMeasure, implying a dimension via UnitOfMeasure &rarr; UnitQuantity.
+> * Reference to UnitQuantity, implying a subset of units.
+> * Reference to PropertyType &rarr; UnitQuantity
+>
+> If more than one relationship is populated, the 'competing' references must eventually end up in the same unit
+> dimension (=root) UnitQuantity record (lower right in the diagram).
+
 [Back to TOC](#TOC)
 
-## 4.1 Challenge
+## 4.2 Challenge
 
 One of the principles of the OSDU Data Platform is to keep data unconverted in its original FoR context. This enables
 the original data to be reprocessed in case of incorrectly specified FoR parameters, avoiding re-ingestion.
 
-### 4.1.1 Normalization
+### 4.2.1 Normalization
 
 Normalization is the process of converting data values into a standardized form (common units, single coordinate
 reference system, consistent format, and so on). Since the OSDU Data Platform holds data in its original, un-normalized
@@ -109,13 +153,13 @@ are represented in three different units, `us`, `ms` and `s`.
 
 [Back to TOC](#TOC)
 
-### 4.1.2 Data Consistency and Validation
+### 4.2.2 Data Consistency and Validation
 
 Data quality management and validation require additional indicators to constrain a specific FoR context for a property.
 Certain depth properties, for example, must be associated with a length unit; should the record instance come with a
 unit belonging to a dimension other than length, the record property can be flagged as inconsistent.
 
-## 4.2 OSDU Conventions
+## 4.3 OSDU Conventions
 
 The OSDU Data Platform introduces JSON Schema extension tags to fill in the required details. Following the JSON Schema
 recommendation the tags are prefixed by “x-”, followed by the extension authority; for example, for FoR the tag is
@@ -125,17 +169,17 @@ reference value type.
 The following section explains how the FoR is manifested in the JSON Schema data definition. The section after that
 provides examples of how the schema is used with excerpts from sample record JSON documents.
 
-### 4.2.1 FoR in the Schema
+### 4.3.1 FoR in the Schema
 
 The `x-osdu-frame-of-reference` tags are added to the property definitions. The tag values describe the meta-context;
 i.e., to which context the property is sensitive. The following contexts are described:
 
-- [4.2.1.1 Unit of Measure Schema](#4211-unit-of-measure-schema)
-- [4.2.1.2 Coordinate Reference System (CRS) Schema](#4212-coordinate-reference-system-crs-schema)
-- [4.2.1.3 DateTime Schema](#4213-datetime-schema)
-- [4.2.1.4 Azimuth Reference Schema](#4214-azimuth-reference-schema)
+- [4.3.1.1 Unit of Measure Schema](#4311-unit-of-measure-schema)
+- [4.3.1.2 Coordinate Reference System (CRS) Schema](#4312-coordinate-reference-system-crs-schema)
+- [4.3.1.3 DateTime Schema](#4313-datetime-schema)
+- [4.3.1.4 Azimuth Reference Schema](#4314-azimuth-reference-schema)
 
-#### 4.2.1.1 Unit of Measure Schema
+#### 4.3.1.1 Unit of Measure Schema
 
 Properties sensitive to a unit of measure context are marked with "`x-osdu-frame-of-reference`": "`UOM`". This indicates
 the 'frame of reference' sensitivity to the normalizer[^1]. A given data record will contain a unit of measure reference
@@ -195,7 +239,7 @@ The value "`UOM_via_property:VerticalMeasurementUnitOfMeasureID`" refers to a si
 property "`VerticalMeasurementUnitOfMeasureID`" to "`VerticalMeasurement`"
 which contains the unit of measure information.
 
-#### 4.2.1.2 Coordinate Reference System (CRS) Schema
+#### 4.3.1.2 Coordinate Reference System (CRS) Schema
 
 Coordinates typically consist of two or three numbers which need to be grouped. The Unit of Measure context is given by
 the CRS itself and is not required. A data record may contain more than a single coordinate tuple, which require
@@ -265,7 +309,7 @@ tuple. The sequence is controlled by the :X, :Y, and :Z-Height.
 
 A given data record will contain a CRS reference to these property names providing the detailed context; see FoR in the
 Storage Record, see
-[4.2.2.2 Coordinate Reference System (CRS) as meta Element](#4222-coordinate-reference-system-crs-as-meta-element)
+[4.3.2.2 Coordinate Reference System (CRS) as meta Element](#4322-coordinate-reference-system-crs-as-meta-element)
 below.
 
 **Special Case**: The canonical OSDU schemas generally avoid individual coordinate values. The
@@ -276,7 +320,7 @@ CRS definition inside the structure, which is also directly consumed by the OSDU
 (CRS converter helper service, see
 [Appendix A.2 OSDU System Services](90-References.md#appendix-a2-osdu-system-services)).
 
-#### 4.2.1.3 DateTime Schema
+#### 4.3.1.3 DateTime Schema
 
 As mentioned earlier, JSON Schema only marks properties as date-time by format. Dates and times are marked in the schema
 as "`x-osdu-frame-of-reference`": "`DateTime`";
@@ -307,14 +351,14 @@ The JSON Schema would allow further constraint of the format via the pattern key
 decision and all records would have to follow the same format. Generally, the pattern is not used so as to leave the
 actual description to the record.
 
-#### 4.2.1.4 Azimuth Reference Schema
+#### 4.3.1.4 Azimuth Reference Schema
 
 The Azimuth reference is listed here for completeness and future specification. The goal is to describe the Azimuth
 context completely for magnetic North, map, or grid North *versus* true North/geographic North.
 
 [Back to TOC](#TOC)
 
-### 4.2.2 FoR in Records
+### 4.3.2 FoR in Records
 
 The system property `meta[]` is part of every OSDU schema and contains the FoR contexts for the record. The schema is
 defined in `AbstractMetaItem`. The array members describe one of the four FoR contexts. The discriminator type is
@@ -329,12 +373,12 @@ property is acting as a human-readable, natural key, and may help in checking an
 Specialized `meta` array items contain additional references to the OSDU reference value types, such as `UnitOfMeasure`
 and `CoordinateReferenceSystem`. The following contexts are described:
 
-- [4.2.2.1 Unit of Measure as meta Element](#4221-unit-of-measure-as-meta-element)
-- [4.2.2.2 Coordinate Reference System (CRS) as meta Element](#4222-coordinate-reference-system-crs-as-meta-element)
-- [4.2.2.3 DateTime as meta Element](#4223-datetime-as-meta-element)
-- [4.2.2.4 Azimuth Reference as meta Element](#4224-azimuth-reference-as-meta-element)
+- [4.3.2.1 Unit of Measure as meta Element](#4321-unit-of-measure-as-meta-element)
+- [4.3.2.2 Coordinate Reference System (CRS) as meta Element](#4322-coordinate-reference-system-crs-as-meta-element)
+- [4.3.2.3 DateTime as meta Element](#4323-datetime-as-meta-element)
+- [4.3.2.4 Azimuth Reference as meta Element](#4324-azimuth-reference-as-meta-element)
 
-#### 4.2.2.1 Unit of Measure as meta Element
+#### 4.3.2.1 Unit of Measure as meta Element
 
 The `meta` array item `kind` is `Unit`.
 
@@ -426,7 +470,7 @@ reference data contained in `unitOfMeasureID`. Then there will not be any ambigu
 in `unitOfMeasureID` and the one named in `persistableReference`. Note that the name represented in `name` is immaterial
 – it is simply a label.
 
-#### 4.2.2.2 Coordinate Reference System (CRS) as meta Element
+#### 4.3.2.2 Coordinate Reference System (CRS) as meta Element
 
 The `meta` array item `kind` is `CRS`. **Note** that such declarations are not in use for well-known OSDU schemas. These
 schemas use a structure [AbstractAnyCrsFeatureCollection](../../E-R/abstract/AbstractAnyCrsFeatureCollection.1.1.0.md),
@@ -489,7 +533,7 @@ case `ExtensionProperties.KickOffPosition.X` and `ExtensionProperties.KickOffPos
 ```
 </details>
 
-#### 4.2.2.3 DateTime as meta Element
+#### 4.3.2.3 DateTime as meta Element
 
 The `meta` array item `kind` is `DateTime`.
 
@@ -544,7 +588,7 @@ for `DateTimes`. Time zones are encoded as follows:
 
 The date ambiguity is resolved by the `persistableReference` with embedded `format` specification.
 
-#### 4.2.2.4 Azimuth Reference as meta Element
+#### 4.3.2.4 Azimuth Reference as meta Element
 
 The `meta` array item `kind` is the `AzimuthReference`. The normalizer does not act on this reference yet. The definition
 follows the same pattern as for the other `meta` specializations.
@@ -570,7 +614,7 @@ the measurement epoch.
 
 [Back to TOC](#TOC)
 
-### 4.2.3 Conventions for CoordinateReferenceSystem and CoordinateTransformation
+### 4.3.3 Conventions for CoordinateReferenceSystem and CoordinateTransformation
 
 OSDU ships a comprehensive list of `CoordinateReferenceSystem` (CRS) and `CoordinateTransformation` (CT) reference value
 records. Operators reserve the right to use different names and customized definitions for the "same" coordinate
@@ -582,7 +626,7 @@ original standard names provided by EPSG[^3] for (late-bound) CRSs and CTs.
 It is however desirable for interoperability to recognize standard CRSs and CTs across environments governed by
 different operators. A standard for the creation of record `id`s is defined to achieve this.
 
-#### 4.2.3.1 Record `id`, `data.ID` for CoordinateReferenceSystem
+#### 4.3.3.1 Record `id`, `data.ID` for CoordinateReferenceSystem
 
 CRSs are very 'visible' as they are referenced in the schemas, e.g., in `AbstractSpatialLocation`'s
 [AsIngestedCoordinates `CoordinateReferenceSystemID` and `VerticalCoordinateReferenceSystemID`](../../E-R/abstract/AbstractAnyCrsFeatureCollection.1.1.0.md).
@@ -635,7 +679,7 @@ The record `id` then becomes:
 > * `data-partition-id:reference-data--CoordinateReferenceSystem:BoundGeographic2D:EPSG::4267_EPSG::15851`
 > * `data-partition-id:reference-data--CoordinateReferenceSystem:BoundProjected:EPSG::32039_EPSG::15851`
 
-#### 4.2.3.2 Record `id`, `data.ID` for CoordinateTransformation
+#### 4.3.3.2 Record `id`, `data.ID` for CoordinateTransformation
 
 Transformations are less visible in the data record references. The record `id` and `data.ID` are simply built from
 1. **Transformation-CodeSpace** is derived from the `data.CodeSpace`, e.g. `EPSG`
@@ -657,7 +701,7 @@ The record `id` then becomes:
 
 [Back to TOC](#TOC)
 
-## 4.3 Ingestion, Mapping to Platform Unit of Measure Standard
+## 4.4 Ingestion, Mapping to Platform Unit of Measure Standard
 
 The OSDU platform standard for _Unit of Measure_ is based on Energistics. Unit quantities and unit of measure
 definitions are unambiguous. The level of correctness is higher than previous standards. Data loading, however, is often
@@ -723,7 +767,7 @@ diagram looks like this:
 
 [Back to TOC](#TOC)
 
-## 4.4 Finding the correct CoordinateReferenceSystem
+## 4.5 Finding the correct CoordinateReferenceSystem
 
 The goal is to provide a reference to a CoordinateReferenceSystem (CRS), which supports the 'normalization'
 of `AsIngestedCoordinates` to `Wgs84Coordinates` in the
@@ -739,7 +783,7 @@ First, review some basics:
 
 1. Schemas for [Coordinate Reference System](../../E-R/reference-data/CoordinateReferenceSystem.1.1.0.md),
    [Coordinate Transformation](../../E-R/reference-data/CoordinateTransformation.1.1.0.md).
-2. Section [4.2.3 Conventions for CoordinateReferenceSystem and CoordinateTransformation](#423-conventions-for-coordinatereferencesystem-and-coordinatetransformation) above.
+2. Section [4.3.3 Conventions for CoordinateReferenceSystem and CoordinateTransformation](#433-conventions-for-coordinatereferencesystem-and-coordinatetransformation) above.
 
 Then, collect contextual spatial information about the data instance. Typically, some hints are available, for example,
 textual information in a seismic EBCDIC header. Use these hints to narrow the search for coordinate reference systems.
@@ -750,7 +794,7 @@ use cases demonstrate strategies about how to narrow in on good candidates and e
 
 [Back to TOC](#TOC)
 
-### 4.4.1 Finding the unbound CRS from Textual Hints
+### 4.5.1 Finding the unbound CRS from Textual Hints
 
 This is using Text Search in [EPSG Geodetic Parameter Dataset](https://epsg.org/home.html) [^3]. Let us assume that the
 following text fragments are considered as hints, which can be useful. Taking the example of the Volve seismic volume
@@ -785,7 +829,7 @@ important to get the correct name and spelling confirmed.
 
 [Back to TOC](#TOC)
 
-### 4.4.2 Finding the unbound CRS via a Code
+### 4.5.2 Finding the unbound CRS via a Code
 
 Often an EPSG code, a 4-5 digit number, is provided. This method is more precise and easier to use. The EPSG code
 number is simply entered in the Text Search field:
@@ -797,7 +841,7 @@ definition of the transformation to WGS 84.
 
 [Back to TOC](#TOC)
 
-### 4.4.3 Finding the CoordinateTransformation to WGS 84
+### 4.5.3 Finding the CoordinateTransformation to WGS 84
 
 For the global spatial indexing it is required to select a common Geographic CRS as the basis for normalization - just
 as the SI base units are used for numeric values in unit of measure context.
@@ -835,7 +879,7 @@ to be inside the drawn polygon area, rectangles and polygons may not):
 
 With the code `1613` the context to identify the bound CRS for spatial normalization is complete: CRS `23031`, CT: `1613`.
 
-### 4.4.4 Finding the BoundCRS
+### 4.5.4 Finding the BoundCRS
 
 OSDU provides default CRS catalog content as part in the community resource
 [ReferenceValues/Manifests/reference-data/LOCAL/CRS_CT.json](https://community.opengroup.org/osdu/data/data-definitions/-/blob/master/ReferenceValues/Manifests/reference-data/LOCAL/CRS_CT.json).
@@ -875,7 +919,7 @@ The `{{NAMESPACE}}` is to be replaced by the data-partition-id for the environme
 
 [Back to TOC](#TOC)
 
-### 4.4.5 Platform Native Search
+### 4.5.5 Platform Native Search
 
 When running live on the OSDU platform, a similar procedure can be applied using the
 [CRS Catalog Service (V3)](https://community.opengroup.org/osdu/platform/system/reference/crs-catalog-service/-/blob/master/docs/api_spec/crs-catalog-openapi-v3.yaml#/Coordinate%20Reference%20Systems/post_coordinate_reference_system).
@@ -884,9 +928,9 @@ The query payload to be POSTED needs to be populated with the hints as exercised
 If no CRS, no transformation or no BoundCRS could be found, this is a case for the Geomatics subject-matter expert to
 augment the CRS catalog if necessary.
 
-### 4.4.6 Setting the AsIngestedCoordinates CRS
+### 4.5.6 Setting the AsIngestedCoordinates CRS
 
-The purpose of section [4.4 Finding the correct CoordinateReferenceSystem](#44-finding-the-correct-coordinatereferencesystem)
+The purpose of section [4.5 Finding the correct CoordinateReferenceSystem](#45-finding-the-correct-coordinatereferencesystem)
 is to identify the CRS, which has to be inserted in the [AbstractSpatialLocation](../../E-R/abstract/AbstractSpatialLocation.1.1.0.md)'s `AsIngestedCoordinates.CoordinateReferenceSystemID`. Please expand the section below to inspect the relevant details.
 
 <details>

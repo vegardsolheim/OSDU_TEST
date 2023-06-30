@@ -1,6 +1,6 @@
 {
   "x-osdu-review-status": "Accepted",
-  "$id": "https://schema.osdu.opengroup.org/json/abstract/AbstractColumnBasedTable.1.0.1.json",
+  "$id": "https://schema.osdu.opengroup.org/json/abstract/AbstractColumnBasedTable.1.1.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "AbstractColumnBasedTable",
   "description": "The ColumnBasedTable is a set of columns, which have equal length (data.ColumnSize) included by types carrying embedded table properties. Columns have a Property Kind, UnitOfMeasure and Facet. There are KeyColumns (index columns) and Columns (for look-up values). Examples are KrPc, PVT and Facies tables.",
@@ -14,7 +14,7 @@
         "type": "nested"
       },
       "items": {
-        "$ref": "../abstract/AbstractReferencePropertyType.1.1.0.json"
+        "$ref": "../abstract/AbstractReferencePropertyType.1.2.0.json"
       }
     },
     "Columns": {
@@ -25,7 +25,7 @@
         "type": "nested"
       },
       "items": {
-        "$ref": "../abstract/AbstractReferencePropertyType.1.1.0.json"
+        "$ref": "../abstract/AbstractReferencePropertyType.1.2.0.json"
       }
     },
     "ColumnSize": {

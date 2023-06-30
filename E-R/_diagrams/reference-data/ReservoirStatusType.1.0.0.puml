@@ -22,28 +22,21 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "AbstractColumnBasedTable Outgoing Relationships View" <<rectangle>>
+package "ReservoirStatusType Outgoing Relationships View" <<rectangle>>
 {
-abstract "<size:16>AbstractColumnBasedTable</size>" as AbstractColumnBasedTable <<abstract>>
+class "<size:16>ReservoirStatusType</size>" as ReservoirStatusType <<reference-data>>
+class "Organisation" <<master-data>>
+abstract "NameAlias[]" <<nested array>>
+"ReservoirStatusType" *-- "*" "NameAlias[]"
+"NameAlias[]" --> "1" "Organisation" : "DefinitionOrganisationID"
 
 class "Reference Data Relationships" <<reference-data>> {
 ==
-"data.ColumnBasedTableType" → ColumnBasedTableType
-==
-"data.Columns[].FacetIDs[].FacetRoleID" → FacetRole
-"data.Columns[].FacetIDs[].FacetTypeID" → FacetType
-==
-"data.Columns[].PropertyType.PropertyTypeID" → PropertyType
-==
-"data.Columns[].UnitQuantityID" → UnitQuantity
-==
-"data.KeyColumns[].FacetIDs[].FacetRoleID" → FacetRole
-"data.KeyColumns[].FacetIDs[].FacetTypeID" → FacetType
-==
-"data.KeyColumns[].PropertyType.PropertyTypeID" → PropertyType
-==
-"data.KeyColumns[].UnitQuantityID" → UnitQuantity
+"data.NameAlias[].AliasNameTypeID" → AliasNameType
+"data.NameAlias[].DefinitionOrganisationID" → StandardsOrganisation
 }
-"AbstractColumnBasedTable" .up.> "Reference Data Relationships"
+"ReservoirStatusType" .up.> "Reference Data Relationships"
+abstract "AbstractReferenceType" <<Abstraction>>
+"ReservoirStatusType" -right-|>  "AbstractReferenceType"
 }
 @enduml
