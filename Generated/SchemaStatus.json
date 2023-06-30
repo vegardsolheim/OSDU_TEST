@@ -48,6 +48,7 @@
   "osdu:wks:AbstractIjkGridFlowSimulationBoundaryConnection:1.0.0": "PUBLISHED",
   "osdu:wks:AbstractIjkGridPatch:1.0.0": "PUBLISHED",
   "osdu:wks:AbstractInterpretation:1.0.0": "PUBLISHED",
+  "osdu:wks:AbstractInterpretation:1.1.0": "PUBLISHED",
   "osdu:wks:AbstractLegalParentList:1.0.0": "PUBLISHED",
   "osdu:wks:AbstractLegalTags:1.0.0": "PUBLISHED",
   "osdu:wks:AbstractMaster:1.0.0": "PUBLISHED",

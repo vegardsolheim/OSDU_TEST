@@ -1409,8 +1409,27 @@ Detailed report of changes _after_ [2023-05-05](./_ChangeReports/ChangeReport-20
     3. [`osdu:wks:osdu:wks:master-data--ReservoirSegment:1.0.0`](./master-data/ReservoirSegment.1.0.0.md) _A reservoir segment is an earth volume within a reservoir (e.g., reservoir zone, reservoir pattern, subsidence bowl, drainage region of one or more wells, etc.). Each reservoir segment is a unique and spatially non-overlapping part of a reservoir. A comprehensive set of Segments can be built with a PersistedCollection._
     4. [`osdu:wks:osdu:wks:work-product-component--InPlaceVolumes:1.0.0`](./work-product-component/ReservoirEstimatedVolumes.1.0.0.md)
     5. [`osdu:wks:osdu:wks:work-product-component--ReservoirModelScenario:1.0.0`](./work-product-component/ReservoirModelScenario.1.0.0.md)
-8. **Reference Data**
-    1. **PPDM** takes over governance for the following reference value lists by adjusting the list description and the
+8. **Earth Modeling**<br>
+   Added an optional `MeanPossibleAge` property
+   to [AbstractInterpretation](../Guides/MigrationGuides/M19/abstract--AbstractInterpretation.1.0.0.md). As a
+   consequence the following 15 revised schemas include AbstractInterpretation:1.1.0:
+    1. [`osdu:wks:work-product-component--AquiferInterpretation.1.2.0`](../Guides/MigrationGuides/M19/work-product-component--AquiferInterpretation.1.1.0.md)
+    2. [`osdu:wks:work-product-component--EarthModelInterpretation.1.2.0`](../Guides/MigrationGuides/M19/work-product-component--EarthModelInterpretation.1.1.0.md)
+    3. [`osdu:wks:work-product-component--FaultInterpretation.1.2.0`](../Guides/MigrationGuides/M19/work-product-component--FaultInterpretation.1.1.0.md)
+    4. [`osdu:wks:work-product-component--FluidBoundaryInterpretation.1.2.0`](../Guides/MigrationGuides/M19/work-product-component--FluidBoundaryInterpretation.1.1.0.md)
+    5. [`osdu:wks:work-product-component--GeobodyBoundaryInterpretation.1.2.0`](../Guides/MigrationGuides/M19/work-product-component--GeobodyBoundaryInterpretation.1.1.0.md)
+    6. [`osdu:wks:work-product-component--GeobodyInterpretation.1.2.0`](../Guides/MigrationGuides/M19/work-product-component--GeobodyInterpretation.1.1.0.md)
+    7. [`osdu:wks:work-product-component--GeologicUnitOccurrenceInterpretation.1.2.0`](../Guides/MigrationGuides/M19/work-product-component--GeologicUnitOccurrenceInterpretation.1.1.0.md)
+    8. [`osdu:wks:work-product-component--HorizonInterpretation.1.2.0`](../Guides/MigrationGuides/M19/work-product-component--HorizonInterpretation.1.1.0.md)
+    9. [`osdu:wks:work-product-component--ReservoirCompartmentInterpretation.1.2.0`](../Guides/MigrationGuides/M19/work-product-component--ReservoirCompartmentInterpretation.1.1.0.md)
+    10. [`osdu:wks:work-product-component--RockFluidOrganizationInterpretation.1.2.0`](../Guides/MigrationGuides/M19/work-product-component--RockFluidOrganizationInterpretation.1.1.0.md)
+    11. [`osdu:wks:work-product-component--RockFluidUnitInterpretation.1.2.0`](../Guides/MigrationGuides/M19/work-product-component--RockFluidUnitInterpretation.1.1.0.md)
+    12. [`osdu:wks:work-product-component--StratigraphicColumnRankInterpretation.1.3.0`](../Guides/MigrationGuides/M19/work-product-component--StratigraphicColumnRankInterpretation.1.2.0.md)
+    13. [`osdu:wks:work-product-component--StratigraphicUnitInterpretation.1.2.0`](../Guides/MigrationGuides/M19/work-product-component--StratigraphicUnitInterpretation.1.1.0.md)
+    14. [`osdu:wks:work-product-component--StructuralOrganizationInterpretation.1.2.0`](../Guides/MigrationGuides/M19/work-product-component--StructuralOrganizationInterpretation.1.1.0.md)
+    15. [`osdu:wks:work-product-component--VoidageGroupInterpretation.1.2.0`](../Guides/MigrationGuides/M19/work-product-component--VoidageGroupInterpretation.1.1.0.md)
+9. **Reference Data**
+     1. **PPDM** takes over governance for the following reference value lists by adjusting the list description and the
        correction/augmentation of values:
         1. [`osdu:wks:reference-data--SaturationMethodType:1.0.1`](./reference-data/SaturationMethodType.1.0.1.md),
            detailed [list of changes here](../Guides/MigrationGuides/M19/reference-data--SaturationMethodType.1.0.0.md).

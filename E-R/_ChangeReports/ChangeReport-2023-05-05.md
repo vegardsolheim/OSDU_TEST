@@ -65,6 +65,7 @@
 |&rarr; [`osdu:wks:AbstractIjkGridFlowSimulationBoundaryConnection:1.0.0`](../abstract/AbstractIjkGridFlowSimulationBoundaryConnection.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:AbstractIjkGridPatch:1.0.0`](../abstract/AbstractIjkGridPatch.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:AbstractInterpretation:1.0.0`](../abstract/AbstractInterpretation.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:AbstractInterpretation:1.1.0`](../abstract/AbstractInterpretation.1.1.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:AbstractLegalParentList:1.0.0`](../abstract/AbstractLegalParentList.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:AbstractLegalTags:1.0.0`](../abstract/AbstractLegalTags.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:AbstractMaster:1.0.0`](../abstract/AbstractMaster.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
@@ -900,13 +901,14 @@
 |&rarr; [`osdu:wks:master-data--ReservoirSegment:0.0.0`](../master-data/ReservoirSegment.0.0.0.md)|Changes: Differences: Different values for x-osdu-license; <br />Different values for allOf.$ref|DEVELOPMENT|DEVELOPMENT|
  
 # Summary of New Schemas
-**Number of new Schemas: 150**
+**Number of new Schemas: 151**
  
 |Kind|Status|Status Local|Status Community|
 |----|----|----|----|
 |&rarr; [`osdu:wks:AbstractColumnBasedTable:1.1.0`](../abstract/AbstractColumnBasedTable.1.1.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:AbstractCompressionInfo:1.1.0`](../abstract/AbstractCompressionInfo.1.1.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:AbstractGenericReservoirUnit:1.0.0`](../abstract/AbstractGenericReservoirUnit.1.0.0.md)|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:AbstractInterpretation:1.1.0`](../abstract/AbstractInterpretation.1.1.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:AbstractMaster:1.2.0`](../abstract/AbstractMaster.1.2.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:AbstractReferencePropertyType:1.2.0`](../abstract/AbstractReferencePropertyType.1.2.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:AbstractSeismicPrecision:1.0.0`](../abstract/AbstractSeismicPrecision.1.0.0.md)|**New schema**|PUBLISHED|-|

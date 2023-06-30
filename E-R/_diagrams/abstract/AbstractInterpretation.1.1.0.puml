@@ -1,0 +1,47 @@
+@startuml
+hide methods
+skinparam groupInheritance 2
+skinparam class {
+    ArrowColor Black
+    BorderColor Black
+    BackgroundColor<<master-data>> LightSalmon
+    BackgroundColor<<work-product-component>> Gold
+    BackgroundColor<<abstract>> LightSteelBlue
+    BackgroundColor<<dataset>> Ivory
+    BackgroundColor<<reference-data>> Turquoise
+    BackgroundColor<<Abstraction>> LightSkyBlue
+    BackgroundColor<<error>> Red
+    BackgroundColor<<Activity>> LightSkyBlue
+    BackgroundColor<<ReferenceType>> LightSkyBlue
+    BackgroundColor<<WorkProductComponent>> LightSkyBlue
+    BackgroundColor<<Project>> LightSkyBlue
+    BackgroundColor<<File>> LightSkyBlue
+    BackgroundColor<<FileCollection>> LightSkyBlue
+    BackgroundColor<<MasterData>> LightSkyBlue
+    BackgroundColor<<nested array>> WhiteSmoke
+    BackgroundColor<<nested>> WhiteSmoke
+    packageStyle rectangle
+}
+package "AbstractInterpretation Outgoing Relationships View" <<rectangle>>
+{
+abstract "<size:24>AbstractInterpretation</size>" as AbstractInterpretation <<abstract>>
+class "BoundaryFeature" <<master-data>>
+"AbstractInterpretation" --> "1" "BoundaryFeature" : "FeatureID"
+class "ModelFeature" <<master-data>>
+"AbstractInterpretation" --> "1" "ModelFeature" : "FeatureID"
+class "RockVolumeFeature" <<master-data>>
+"AbstractInterpretation" --> "1" "RockVolumeFeature" : "FeatureID"
+class "LocalBoundaryFeature" <<work-product-component>>
+"AbstractInterpretation" --> "1" "LocalBoundaryFeature" : "FeatureID"
+class "LocalModelFeature" <<work-product-component>>
+"AbstractInterpretation" --> "1" "LocalModelFeature" : "FeatureID"
+class "LocalRockVolumeFeature" <<work-product-component>>
+"AbstractInterpretation" --> "1" "LocalRockVolumeFeature" : "FeatureID"
+
+class "Reference Data Relationships" <<reference-data>> {
+==
+"data.DomainTypeID" → DomainType
+}
+"AbstractInterpretation" .up.> "Reference Data Relationships"
+}
+@enduml

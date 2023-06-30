@@ -37,7 +37,7 @@
       "$ref": "../abstract/AbstractWorkProductComponent.1.1.0.json"
     },
     {
-      "$ref": "../abstract/AbstractInterpretation.1.0.0.json"
+      "$ref": "../abstract/AbstractInterpretation.1.1.0.json"
     },
     {
       "type": "object",

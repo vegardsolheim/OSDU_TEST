@@ -1496,7 +1496,68 @@
         "targetGroup": "work-product-component",
         "type": "relation"
       }
-    ]
+    ],
+    "superseded_by": "abstract--AbstractInterpretation.1.1.0",
+    "superseded_by_latest": "abstract--AbstractInterpretation.1.1.0"
+  },
+  "abstract--AbstractInterpretation.1.1.0": {
+    "dependencies": [],
+    "entity_name": "AbstractInterpretation",
+    "group": "abstract",
+    "inherited_from": [],
+    "kind": "osdu:wks:AbstractInterpretation:1.1.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "DomainTypeID",
+        "targetEntity": "DomainType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "FeatureID",
+        "targetEntity": "BoundaryFeature",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "FeatureID",
+        "targetEntity": "ModelFeature",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "FeatureID",
+        "targetEntity": "RockVolumeFeature",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "FeatureID",
+        "targetEntity": "LocalBoundaryFeature",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "FeatureID",
+        "targetEntity": "LocalModelFeature",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "FeatureID",
+        "targetEntity": "LocalRockVolumeFeature",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      }
+    ],
+    "superseded_by_latest": "abstract--AbstractInterpretation.1.1.0"
   },
   "abstract--AbstractLegalParentList.1.0.0": {
     "dependencies": [],
@@ -24419,7 +24480,7 @@
     "dependencies": [
       "AbstractWPCGroupType.1.2.0",
       "AbstractWorkProductComponent.1.1.0",
-      "AbstractInterpretation.1.0.0"
+      "AbstractInterpretation.1.1.0"
     ],
     "entity_name": "AquiferInterpretation",
     "group": "work-product-component",
@@ -24448,7 +24509,7 @@
       {
         "cardinality": "1",
         "name": "allOf",
-        "targetEntity": "AbstractInterpretation.1.0.0",
+        "targetEntity": "AbstractInterpretation.1.1.0",
         "targetGroup": "abstract",
         "type": "composition"
       },
@@ -25367,7 +25428,7 @@
     "dependencies": [
       "AbstractWPCGroupType.1.2.0",
       "AbstractWorkProductComponent.1.1.0",
-      "AbstractInterpretation.1.0.0"
+      "AbstractInterpretation.1.1.0"
     ],
     "entity_name": "EarthModelInterpretation",
     "group": "work-product-component",
@@ -25396,7 +25457,7 @@
       {
         "cardinality": "1",
         "name": "allOf",
-        "targetEntity": "AbstractInterpretation.1.0.0",
+        "targetEntity": "AbstractInterpretation.1.1.0",
         "targetGroup": "abstract",
         "type": "composition"
       },
@@ -25566,7 +25627,7 @@
     "dependencies": [
       "AbstractWPCGroupType.1.2.0",
       "AbstractWorkProductComponent.1.1.0",
-      "AbstractInterpretation.1.0.0"
+      "AbstractInterpretation.1.1.0"
     ],
     "entity_name": "FaultInterpretation",
     "group": "work-product-component",
@@ -25595,7 +25656,7 @@
       {
         "cardinality": "1",
         "name": "allOf",
-        "targetEntity": "AbstractInterpretation.1.0.0",
+        "targetEntity": "AbstractInterpretation.1.1.0",
         "targetGroup": "abstract",
         "type": "composition"
       },
@@ -26538,7 +26599,7 @@
     "dependencies": [
       "AbstractWPCGroupType.1.2.0",
       "AbstractWorkProductComponent.1.1.0",
-      "AbstractInterpretation.1.0.0"
+      "AbstractInterpretation.1.1.0"
     ],
     "entity_name": "FluidBoundaryInterpretation",
     "group": "work-product-component",
@@ -26567,7 +26628,7 @@
       {
         "cardinality": "1",
         "name": "allOf",
-        "targetEntity": "AbstractInterpretation.1.0.0",
+        "targetEntity": "AbstractInterpretation.1.1.0",
         "targetGroup": "abstract",
         "type": "composition"
       },
@@ -28110,7 +28171,7 @@
     "dependencies": [
       "AbstractWPCGroupType.1.2.0",
       "AbstractWorkProductComponent.1.1.0",
-      "AbstractInterpretation.1.0.0"
+      "AbstractInterpretation.1.1.0"
     ],
     "entity_name": "GeobodyBoundaryInterpretation",
     "group": "work-product-component",
@@ -28139,7 +28200,7 @@
       {
         "cardinality": "1",
         "name": "allOf",
-        "targetEntity": "AbstractInterpretation.1.0.0",
+        "targetEntity": "AbstractInterpretation.1.1.0",
         "targetGroup": "abstract",
         "type": "composition"
       },
@@ -28284,7 +28345,7 @@
       "AbstractWPCGroupType.1.2.0",
       "AbstractWorkProductComponent.1.1.0",
       "AbstractGeologicUnitInterpretation.1.0.0",
-      "AbstractInterpretation.1.0.0"
+      "AbstractInterpretation.1.1.0"
     ],
     "entity_name": "GeobodyInterpretation",
     "group": "work-product-component",
@@ -28320,7 +28381,7 @@
       {
         "cardinality": "1",
         "name": "allOf",
-        "targetEntity": "AbstractInterpretation.1.0.0",
+        "targetEntity": "AbstractInterpretation.1.1.0",
         "targetGroup": "abstract",
         "type": "composition"
       },
@@ -28483,7 +28544,7 @@
     "dependencies": [
       "AbstractWPCGroupType.1.2.0",
       "AbstractWorkProductComponent.1.1.0",
-      "AbstractInterpretation.1.0.0"
+      "AbstractInterpretation.1.1.0"
     ],
     "entity_name": "GeologicUnitOccurrenceInterpretation",
     "group": "work-product-component",
@@ -28512,7 +28573,7 @@
       {
         "cardinality": "1",
         "name": "allOf",
-        "targetEntity": "AbstractInterpretation.1.0.0",
+        "targetEntity": "AbstractInterpretation.1.1.0",
         "targetGroup": "abstract",
         "type": "composition"
       },
@@ -29250,7 +29311,7 @@
     "dependencies": [
       "AbstractWPCGroupType.1.2.0",
       "AbstractWorkProductComponent.1.1.0",
-      "AbstractInterpretation.1.0.0"
+      "AbstractInterpretation.1.1.0"
     ],
     "entity_name": "HorizonInterpretation",
     "group": "work-product-component",
@@ -29279,7 +29340,7 @@
       {
         "cardinality": "1",
         "name": "allOf",
-        "targetEntity": "AbstractInterpretation.1.0.0",
+        "targetEntity": "AbstractInterpretation.1.1.0",
         "targetGroup": "abstract",
         "type": "composition"
       },
@@ -31620,7 +31681,7 @@
     "dependencies": [
       "AbstractWPCGroupType.1.2.0",
       "AbstractWorkProductComponent.1.1.0",
-      "AbstractInterpretation.1.0.0"
+      "AbstractInterpretation.1.1.0"
     ],
     "entity_name": "ReservoirCompartmentInterpretation",
     "group": "work-product-component",
@@ -31649,7 +31710,7 @@
       {
         "cardinality": "1",
         "name": "allOf",
-        "targetEntity": "AbstractInterpretation.1.0.0",
+        "targetEntity": "AbstractInterpretation.1.1.0",
         "targetGroup": "abstract",
         "type": "composition"
       },
@@ -31980,7 +32041,7 @@
     "dependencies": [
       "AbstractWPCGroupType.1.2.0",
       "AbstractWorkProductComponent.1.1.0",
-      "AbstractInterpretation.1.0.0"
+      "AbstractInterpretation.1.1.0"
     ],
     "entity_name": "RockFluidOrganizationInterpretation",
     "group": "work-product-component",
@@ -32009,7 +32070,7 @@
       {
         "cardinality": "1",
         "name": "allOf",
-        "targetEntity": "AbstractInterpretation.1.0.0",
+        "targetEntity": "AbstractInterpretation.1.1.0",
         "targetGroup": "abstract",
         "type": "composition"
       },
@@ -32182,7 +32243,7 @@
       "AbstractWPCGroupType.1.2.0",
       "AbstractWorkProductComponent.1.1.0",
       "AbstractGeologicUnitInterpretation.1.0.0",
-      "AbstractInterpretation.1.0.0"
+      "AbstractInterpretation.1.1.0"
     ],
     "entity_name": "RockFluidUnitInterpretation",
     "group": "work-product-component",
@@ -32218,7 +32279,7 @@
       {
         "cardinality": "1",
         "name": "allOf",
-        "targetEntity": "AbstractInterpretation.1.0.0",
+        "targetEntity": "AbstractInterpretation.1.1.0",
         "targetGroup": "abstract",
         "type": "composition"
       },
@@ -37010,7 +37071,7 @@
     "dependencies": [
       "AbstractWPCGroupType.1.2.0",
       "AbstractWorkProductComponent.1.1.0",
-      "AbstractInterpretation.1.0.0"
+      "AbstractInterpretation.1.1.0"
     ],
     "entity_name": "StratigraphicColumnRankInterpretation",
     "group": "work-product-component",
@@ -37039,7 +37100,7 @@
       {
         "cardinality": "1",
         "name": "allOf",
-        "targetEntity": "AbstractInterpretation.1.0.0",
+        "targetEntity": "AbstractInterpretation.1.1.0",
         "targetGroup": "abstract",
         "type": "composition"
       },
@@ -37268,7 +37329,7 @@
       "AbstractWPCGroupType.1.2.0",
       "AbstractWorkProductComponent.1.1.0",
       "AbstractGeologicUnitInterpretation.1.0.0",
-      "AbstractInterpretation.1.0.0"
+      "AbstractInterpretation.1.1.0"
     ],
     "entity_name": "StratigraphicUnitInterpretation",
     "group": "work-product-component",
@@ -37304,7 +37365,7 @@
       {
         "cardinality": "1",
         "name": "allOf",
-        "targetEntity": "AbstractInterpretation.1.0.0",
+        "targetEntity": "AbstractInterpretation.1.1.0",
         "targetGroup": "abstract",
         "type": "composition"
       },
@@ -37523,7 +37584,7 @@
     "dependencies": [
       "AbstractWPCGroupType.1.2.0",
       "AbstractWorkProductComponent.1.1.0",
-      "AbstractInterpretation.1.0.0"
+      "AbstractInterpretation.1.1.0"
     ],
     "entity_name": "StructuralOrganizationInterpretation",
     "group": "work-product-component",
@@ -37552,7 +37613,7 @@
       {
         "cardinality": "1",
         "name": "allOf",
-        "targetEntity": "AbstractInterpretation.1.0.0",
+        "targetEntity": "AbstractInterpretation.1.1.0",
         "targetGroup": "abstract",
         "type": "composition"
       },
@@ -40433,7 +40494,7 @@
     "dependencies": [
       "AbstractWPCGroupType.1.2.0",
       "AbstractWorkProductComponent.1.1.0",
-      "AbstractInterpretation.1.0.0"
+      "AbstractInterpretation.1.1.0"
     ],
     "entity_name": "VoidageGroupInterpretation",
     "group": "work-product-component",
@@ -40462,7 +40523,7 @@
       {
         "cardinality": "1",
         "name": "allOf",
-        "targetEntity": "AbstractInterpretation.1.0.0",
+        "targetEntity": "AbstractInterpretation.1.1.0",
         "targetGroup": "abstract",
         "type": "composition"
       },

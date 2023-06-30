@@ -8,12 +8,30 @@
 
 * Searchable Reviewers[], renamed (deprecated old/added new) properties `WorkflowPersonaTypeID`, `WorkflowUsageTypeID` (
   consistency) and added relationships to data quality rules and
-  records: [AbstractTechnicalAssurance.1.2.0.md](abstract--AbstractTechnicalAssurance.1.1.0.md)
-  * Include AbstractTechnicalAssurance.1.2.0 in [AbstractMaster.1.2.0.md](abstract--AbstractMaster.1.1.0.md)
-  * Include AbstractTechnicalAssurance.1.2.0 in [AbstractWPCGroupType.1.2.0.md](abstract--AbstractWPCGroupType.1.1.0.md)
-* Augmented [AbstractReferencePropertyType](abstract--AbstractReferencePropertyType.1.1.0.md) by a UnitOfMeasureID, which is consumed by
-    * [AbstractColumnBasedTable](abstract--AbstractColumnBasedTable.1.0.0.md) 
+  records: [AbstractTechnicalAssurance:1.2.0](abstract--AbstractTechnicalAssurance.1.1.0.md)
+  * Include AbstractTechnicalAssurance:1.2.0 in [AbstractMaster:1.2.0](abstract--AbstractMaster.1.1.0.md)
+  * Include AbstractTechnicalAssurance:1.2.0 in [AbstractWPCGroupType:1.2.0](abstract--AbstractWPCGroupType.1.1.0.md)
+* Augmented [AbstractReferencePropertyType:1.2.0](abstract--AbstractReferencePropertyType.1.1.0.md) by a UnitOfMeasureID, which is consumed by
+    * [AbstractColumnBasedTable:1.1.0](abstract--AbstractColumnBasedTable.1.0.0.md) 
 * Changed to include compressed/uncompressed byte count &rarr; [AbstractCompressionInfo.1.0.0.md](abstract--AbstractCompressionInfo.1.0.0.md)
+* Added an optional `MeanPossibleAge` property
+  to [AbstractInterpretation:1.1.0](abstract--AbstractInterpretation.1.0.0.md). Since all work-product-components were
+  updated, this change did not cause any extra schema version incrementation. Version 1.1.0 is included by:
+    1. [`osdu:wks:work-product-component--AquiferInterpretation.1.2.0`](work-product-component--AquiferInterpretation.1.1.0.md)
+    2. [`osdu:wks:work-product-component--EarthModelInterpretation.1.2.0`](work-product-component--EarthModelInterpretation.1.1.0.md)
+    3. [`osdu:wks:work-product-component--FaultInterpretation.1.2.0`](work-product-component--FaultInterpretation.1.1.0.md)
+    4. [`osdu:wks:work-product-component--FluidBoundaryInterpretation.1.2.0`](work-product-component--FluidBoundaryInterpretation.1.1.0.md)
+    5. [`osdu:wks:work-product-component--GeobodyBoundaryInterpretation.1.2.0`](work-product-component--GeobodyBoundaryInterpretation.1.1.0.md)
+    6. [`osdu:wks:work-product-component--GeobodyInterpretation.1.2.0`](work-product-component--GeobodyInterpretation.1.1.0.md)
+    7. [`osdu:wks:work-product-component--GeologicUnitOccurrenceInterpretation.1.2.0`](work-product-component--GeologicUnitOccurrenceInterpretation.1.1.0.md)
+    8. [`osdu:wks:work-product-component--HorizonInterpretation.1.2.0`](work-product-component--HorizonInterpretation.1.1.0.md)
+    9. [`osdu:wks:work-product-component--ReservoirCompartmentInterpretation.1.2.0`](work-product-component--ReservoirCompartmentInterpretation.1.1.0.md)
+    10. [`osdu:wks:work-product-component--RockFluidOrganizationInterpretation.1.2.0`](work-product-component--RockFluidOrganizationInterpretation.1.1.0.md)
+    11. [`osdu:wks:work-product-component--RockFluidUnitInterpretation.1.2.0`](work-product-component--RockFluidUnitInterpretation.1.1.0.md)
+    12. [`osdu:wks:work-product-component--StratigraphicColumnRankInterpretation.1.3.0`](work-product-component--StratigraphicColumnRankInterpretation.1.2.0.md)
+    13. [`osdu:wks:work-product-component--StratigraphicUnitInterpretation.1.2.0`](work-product-component--StratigraphicUnitInterpretation.1.1.0.md)
+    14. [`osdu:wks:work-product-component--StructuralOrganizationInterpretation.1.2.0`](work-product-component--StructuralOrganizationInterpretation.1.1.0.md)
+    15. [`osdu:wks:work-product-component--VoidageGroupInterpretation.1.2.0`](work-product-component--VoidageGroupInterpretation.1.1.0.md)
 
 ---
 
