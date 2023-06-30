@@ -27,7 +27,7 @@
     "UnitOfMeasureID": {
       "type": "string",
       "title": "Unit of Measure ID",
-      "description": "Only populated of the ValueType is \"number\". It holds the UnitOfMeasure associated with this reference property type. It is a relationship to a UnitOfMeasure record. If the UnitQuantityID and/or PropertyType.PropertyTypeID are populated in addition to UnitOfMeasureID, the referenced records must eventually share the same dimension code.",
+      "description": "Only populated of the ValueType is \"number\". It holds the UnitOfMeasure associated with this reference property type. It is a relationship to a UnitOfMeasure record. If the UnitQuantityID and/or PropertyType.PropertyTypeID are populated in addition to UnitOfMeasureID, the referenced records must eventually share the same dimension code. See Schema Usage Guide 'Unit of Measure Foundation'.",
       "example": "namespace:reference-data--UnitOfMeasure:dega:",
       "x-osdu-existing-standard": "Energistics Unit of Measure V1.0",
       "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-UnitOfMeasure:[\\w\\-\\.\\:\\%]+:[0-9]*$",

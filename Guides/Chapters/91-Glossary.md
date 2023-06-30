@@ -373,7 +373,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
     (IOGP/EPSG) Coordinate system that is related to an object by a datum.      1. Note: for 'geodetic datum' and 'vertical datum', the object will be the Earth.      2. Note: 'coordinate reference system' is normally abbreviated to CRS.      3. Note: types of CRS distinguished in ISO 19111 are: 'geodetic CRS', 'projected CRS', 'vertical CRS', and 'engineering CRS'. In the EPSG Dataset 'geodetic CRS' is sub-divided into 'geocentric CRS', 'geographic 3D CRS', and 'geographic 2D CRS'.
   * **Coordinate Reference System (CRS)**<br>
     (OSDU) Along the IOGP/EPSG definition of Coordinate Reference System, in OSDU represented as a reference-data schema and their values or records.<br>
-      &rarr; _Schema Usage Guide:_ [4.2.3 Conventions for CoordinateReferenceSystem and CoordinateTransformation](04-FrameOfReference.md#423-conventions-for-coordinatereferencesystem-and-coordinatetransformation)   <br>&rarr; _OSDU types/schemas:_ [reference-data--CoordinateReferenceSystem](../../E-R/reference-data/CoordinateReferenceSystem.1.1.0.md)
+      &rarr; _Schema Usage Guide:_ [4.3.3 Conventions for CoordinateReferenceSystem and CoordinateTransformation](04-FrameOfReference.md#433-conventions-for-coordinatereferencesystem-and-coordinatetransformation)   <br>&rarr; _OSDU types/schemas:_ [reference-data--CoordinateReferenceSystem](../../E-R/reference-data/CoordinateReferenceSystem.1.1.0.md)
 <a name="Coordinate-Transformation"></a>
 * **Coordinate Transformation**<br>
   (OSDU entity type **CoordinateTransformation** in group-type reference-data) Description: _Used to describe a coordinate operation between two geodetic CRSs. The type is identified by CoordinateTransformationType (used by the system) and Kind facing the end-user. The Code is according to OSDU standard a string, the EPSG standard number is available via the CodeAsNumber property. Description carries EPSG's Remark. AttributionAuthority carries EPSG's DataSource. AliasNames carry the EPSG Alias contents._<br>
@@ -1268,10 +1268,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Measurement**
   * **Measurement**<br>
     (OSDU UnitQuantity) The definition of a kind of measurement, known as UnitQuantity, part of the Energistics Unit of Measure standard.<br>
-      &rarr; _OSDU types/schemas:_ [reference-data--UnitQuantity](../../E-R/reference-data/UnitQuantity.1.0.0.md)
+      &rarr; _Schema Usage Guide:_ [4.1 Unit of Measure Foundation](04-FrameOfReference.md#41-unit-of-measure-foundation)   <br>&rarr; _OSDU types/schemas:_ [reference-data--UnitQuantity](../../E-R/reference-data/UnitQuantity.1.0.0.md)
   * **Measurement**<br>
     (OSDU PropertyType) The definition of a specialised kind of measurement, known as PropertyType, which is following the Energistics PWLS 3 standard.<br>
-      &rarr; _OSDU types/schemas:_ [reference-data--PropertyType](../../E-R/reference-data/PropertyType.1.0.0.md)
+      &rarr; _Schema Usage Guide:_ [4.1 Unit of Measure Foundation](04-FrameOfReference.md#41-unit-of-measure-foundation)   <br>&rarr; _OSDU types/schemas:_ [reference-data--PropertyType](../../E-R/reference-data/PropertyType.1.0.0.md)
 <a name="Measurement-Class"></a>
 * **Measurement Class**<br>
   (PPDM) A Measurement Class is a list of the units of measure that are appropriate to use when measuring a particular property.<br>
@@ -1507,7 +1507,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Persistable-Reference"></a>
 * **Persistable Reference**<br>
   (OSDU) A string-serialized JSON structure, which is a self-contained description of a UnitOfMeasure, CoordinateReferenceSystem, DateTime frame of reference definition. It is used in the meta[] array members. In the platform it is slowly replaced by references to UoM, CRS catalog members (reference data entity types). These in turn hold the persistable reference string once.<br>
-    &rarr; _Schema Usage Guide:_ [4.2.2 FoR in Records](04-FrameOfReference.md#422-for-in-records)   <br>&rarr; _OSDU types/schemas:_ [AbstractPersistableReference](../../E-R/abstract/AbstractPersistableReference.1.0.0.md)
+    &rarr; _Schema Usage Guide:_ [4.3.2 FoR in Records](04-FrameOfReference.md#432-for-in-records)   <br>&rarr; _OSDU types/schemas:_ [AbstractPersistableReference](../../E-R/abstract/AbstractPersistableReference.1.0.0.md)
 <a name="Persisted-Collection"></a>
 * **Persisted Collection**<br>
   (OSDU entity type **PersistedCollection** in group-type work-product-component) Description: _A persisted collection of objects ingested in the data platform. The collection can aggregate objects of different nature, including master data, work-product-components and reference data. A PersistedCollection can also contain other PersistedCollection(s)._<br>
@@ -2489,7 +2489,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Unit**
   * **Unit**<br>
     (OSDU UnitOfMeasure) The Energistics derived Unit of Measure Standard, the platform standard for units and unit quantities.<br>
-      &rarr; _Schema Usage Guide:_ [4 Frame of Reference](04-FrameOfReference.md#4-frame-of-reference)   <br>&rarr; _OSDU types/schemas:_ [reference-data--UnitOfMeasure](../../E-R/reference-data/UnitOfMeasure.1.0.0.md), [reference-data--UnitQuantity](../../E-R/reference-data/UnitQuantity.1.0.0.md)
+      &rarr; _Schema Usage Guide:_ [4.1 Unit of Measure Foundation](04-FrameOfReference.md#41-unit-of-measure-foundation)   <br>&rarr; _OSDU types/schemas:_ [reference-data--UnitOfMeasure](../../E-R/reference-data/UnitOfMeasure.1.0.0.md), [reference-data--UnitQuantity](../../E-R/reference-data/UnitQuantity.1.0.0.md)
   * **Unit**<br>
     (OSDU StratigraphicUnitInterpretation; RockFluidInterpretation; GeobodyInterpretation) Short term for geologic or structural unit, a volume.<br>
       &rarr; _OSDU types/schemas:_ [AbstractGeologicUnitInterpretation](../../E-R/abstract/AbstractGeologicUnitInterpretation.1.0.0.md), [work-product-component--StratigraphicUnitInterpretation](../../E-R/work-product-component/StratigraphicUnitInterpretation.1.2.0.md), [work-product-component--RockFluidUnitInterpretation](../../E-R/work-product-component/RockFluidUnitInterpretation.1.2.0.md), [work-product-component--GeobodyInterpretation](../../E-R/work-product-component/GeobodyInterpretation.1.2.0.md)
