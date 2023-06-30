@@ -336,7 +336,8 @@
             "FacetTypeID": "namespace:reference-data--FacetType:conditions:",
             "FacetRoleID": "namespace:reference-data--FacetRole:I:"
           }
-        ]
+        ],
+        "ColumnName": "Dip"
       }
     ],
     "Columns": [
@@ -355,7 +356,8 @@
             "FacetTypeID": "namespace:reference-data--FacetType:conditions:",
             "FacetRoleID": "namespace:reference-data--FacetRole:I:"
           }
-        ]
+        ],
+        "ColumnName": "Dip"
       }
     ],
     "ColumnSize": 5,

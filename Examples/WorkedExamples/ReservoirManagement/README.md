@@ -30,24 +30,23 @@ ReservoirEstimatedVolumes does not mix In-Place volumes and Estimated Ultimate R
 
 ### Column Definition
 
-In the example we declare a string column as key column
+In the example we declare a string column as first column
  
 <details>
-<summary markdown="span">Key Column Definition embedded in <code>ReservoirEstimatedVolumes</code></summary>
+<summary markdown="span">First Column Definition embedded in <code>ReservoirEstimatedVolumes</code></summary>
 
-<OsduImportJSON>[Open the full example record.](work-product-component/ReservoirEstimatedVolumes.json#only.data.Volumes.KeyColumns)</OsduImportJSON>
+<OsduImportJSON>[Open the full example record.](work-product-component/ReservoirEstimatedVolumes.json#only.data.Volumes.Columns[0])</OsduImportJSON>
 
 ```json
 {
   "data": {
     "Volumes": {
-      "KeyColumns": [
+      "Columns": [
         {
           "ValueType": "string",
           "ValueCount": 1,
-          "PropertyType": {
-            "Name": "ReservoirEstimatedVolumePropertyType"
-          },
+          "ColumnName": "In-Place Volumes",
+          "PropertyType": {},
           "RelationshipTargetKind": "osdu:wks:reference-data--ReservoirEstimatedVolumePropertyType:"
         }
       ]
@@ -59,15 +58,11 @@ In the example we declare a string column as key column
 
 It is referring to reference values declared in [reference-data--ReservoirEstimatedVolumePropertyType](../../../E-R/reference-data/ReservoirEstimatedVolumePropertyType.1.0.0.md)
 The 4 value columns are declared
-1. The unit of measure references for the values in the row. Note that the example units do not exist as Energistics does not publish standard or reservoir condition volumes
-2. The P10 surface condition volume.
-2. The P50 surface condition volume.
-4. The P90 surface condition volume.
 
 <details>
-<summary markdown="span">Value Column Definition embedded in <code>ReservoirEstimatedVolumes</code></summary>
+<summary markdown="span">2. Unit of Measure Column Definition</summary>
 
-<OsduImportJSON>[Open the full example record.](work-product-component/ReservoirEstimatedVolumes.json#only.data.Volumes.Columns)</OsduImportJSON>
+<OsduImportJSON>[Open the full example record.](work-product-component/ReservoirEstimatedVolumes.json#only.data.Volumes.Columns[1])</OsduImportJSON>
 
 ```json
 {
@@ -77,14 +72,33 @@ The 4 value columns are declared
         {
           "ValueType": "string",
           "ValueCount": 1,
-          "PropertyType": {
-            "Name": "UnitOfMeasure"
-          },
+          "ColumnName": "UoM",
+          "PropertyType": {},
           "RelationshipTargetKind": "osdu:wks:reference-data--UnitOfMeasure:"
-        },
+        }
+      ]
+    }
+  }
+}
+```
+</details>
+
+Note that the example units do not exist as Energistics does not publish standard or reservoir condition volumes
+
+<details>
+<summary markdown="span">3. P10 Column Definition</summary>
+
+<OsduImportJSON>[Open the full example record.](work-product-component/ReservoirEstimatedVolumes.json#only.data.Volumes.Columns[2])</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "Volumes": {
+      "Columns": [
         {
           "ValueType": "number",
           "ValueCount": 1,
+          "ColumnName": "P10",
           "UnitQuantityID": "namespace:reference-data--UnitQuantity:volume:",
           "PropertyType": {
             "PropertyTypeID": "namespace:reference-data--PropertyType:2dc6dc83-e1f9-48f6-87f2-57bcdd42738b:",
@@ -100,10 +114,28 @@ The 4 value columns are declared
               "FacetRoleID": "namespace:reference-data--FacetRole:surface:"
             }
           ]
-        },
+        }
+      ]
+    }
+  }
+}
+```
+</details>
+
+<details>
+<summary markdown="span">4. P50 Column Definition</summary>
+
+<OsduImportJSON>[Open the full example record.](work-product-component/ReservoirEstimatedVolumes.json#only.data.Volumes.Columns[3])</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "Volumes": {
+      "Columns": [
         {
           "ValueType": "number",
           "ValueCount": 1,
+          "ColumnName": "P50",
           "UnitQuantityID": "namespace:reference-data--UnitQuantity:volume:",
           "PropertyType": {
             "PropertyTypeID": "namespace:reference-data--PropertyType:2dc6dc83-e1f9-48f6-87f2-57bcdd42738b:",
@@ -119,10 +151,28 @@ The 4 value columns are declared
               "FacetRoleID": "namespace:reference-data--FacetRole:surface:"
             }
           ]
-        },
+        }
+      ]
+    }
+  }
+}
+```
+</details>
+
+<details>
+<summary markdown="span">5. P90 Column Definition</summary>
+
+<OsduImportJSON>[Open the full example record.](work-product-component/ReservoirEstimatedVolumes.json#only.data.Volumes.Columns[4])</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "Volumes": {
+      "Columns": [
         {
           "ValueType": "number",
           "ValueCount": 1,
+          "ColumnName": "P50",
           "UnitQuantityID": "namespace:reference-data--UnitQuantity:volume:",
           "PropertyType": {
             "PropertyTypeID": "namespace:reference-data--PropertyType:2dc6dc83-e1f9-48f6-87f2-57bcdd42738b:",
@@ -148,7 +198,7 @@ The 4 value columns are declared
 
 ### Value Table
 
-The value table below, referring to the `KeyColumns` and `Columns` declarations:
+The value table below, referring to the `Columns` declarations:
 
 <details>
 <summary markdown="span">Value table embedded in <code>ReservoirEstimatedVolumes</code></summary>
@@ -202,6 +252,10 @@ The value table below, referring to the `KeyColumns` and `Columns` declarations:
 }
 ```
 </details>
+
+The table of values may **_not_** be embedded the ReservoirEstimatedVolumes record but only stored in content, e.g. in a 
+CSV file or spreadsheet associated via `data.Datasets[]`. Then the `data.Volumes[].Columns[].ColumnName` allow the
+association between `data.Volumes[].Columns[]` definitions and dataset columns.
 
 ---
 

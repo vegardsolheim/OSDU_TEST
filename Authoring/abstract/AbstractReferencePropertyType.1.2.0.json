@@ -64,6 +64,12 @@
       "items": {
         "$ref": "../abstract/AbstractFacet.1.0.0.json"
       }
+    },
+    "ColumnName": {
+      "type": "string",
+      "title": "Column Name",
+      "description": "When describing a table column, e.g., in an associated dataset, this optional property allows the association of the record column definition(s) to dataset table column(s).",
+      "example": "Dip"
     }
   }
 }

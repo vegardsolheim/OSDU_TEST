@@ -137,28 +137,26 @@
     ],
     "EffectiveEstimationYear": "2022",
     "Volumes": {
-      "KeyColumns": [
-        {
-          "ValueType": "string",
-          "ValueCount": 1,
-          "PropertyType": {
-            "Name": "ReservoirEstimatedVolumePropertyType"
-          },
-          "RelationshipTargetKind": "osdu:wks:reference-data--ReservoirEstimatedVolumePropertyType:"
-        }
-      ],
+      "KeyColumns": [],
       "Columns": [
         {
           "ValueType": "string",
           "ValueCount": 1,
-          "PropertyType": {
-            "Name": "UnitOfMeasure"
-          },
+          "ColumnName": "In-Place Volumes",
+          "PropertyType": {},
+          "RelationshipTargetKind": "osdu:wks:reference-data--ReservoirEstimatedVolumePropertyType:"
+        },
+        {
+          "ValueType": "string",
+          "ValueCount": 1,
+          "ColumnName": "UoM",
+          "PropertyType": {},
           "RelationshipTargetKind": "osdu:wks:reference-data--UnitOfMeasure:"
         },
         {
           "ValueType": "number",
           "ValueCount": 1,
+          "ColumnName": "P10",
           "UnitQuantityID": "namespace:reference-data--UnitQuantity:volume:",
           "PropertyType": {
             "PropertyTypeID": "namespace:reference-data--PropertyType:2dc6dc83-e1f9-48f6-87f2-57bcdd42738b:",
@@ -178,6 +176,7 @@
         {
           "ValueType": "number",
           "ValueCount": 1,
+          "ColumnName": "P50",
           "UnitQuantityID": "namespace:reference-data--UnitQuantity:volume:",
           "PropertyType": {
             "PropertyTypeID": "namespace:reference-data--PropertyType:2dc6dc83-e1f9-48f6-87f2-57bcdd42738b:",
@@ -197,6 +196,7 @@
         {
           "ValueType": "number",
           "ValueCount": 1,
+          "ColumnName": "P50",
           "UnitQuantityID": "namespace:reference-data--UnitQuantity:volume:",
           "PropertyType": {
             "PropertyTypeID": "namespace:reference-data--PropertyType:2dc6dc83-e1f9-48f6-87f2-57bcdd42738b:",

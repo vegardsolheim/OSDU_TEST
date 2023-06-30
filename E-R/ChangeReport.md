@@ -1342,8 +1342,8 @@ Detailed report of changes _after_ [2023-05-05](./_ChangeReports/ChangeReport-20
           reference-data--DataQualityRuleSet values (new, see below).
     2. **AbstractReferencePropertyType**<br>
        [AbstractReferencePropertyType](../Guides/MigrationGuides/M19/abstract--AbstractReferencePropertyType.1.1.0.md)
-       gets augmented by an optional `UnitOfMeasureID` reference, which permits the definition of a unit context in,
-       e.g., column base tables:
+       gets augmented by optional `ColumnName` and `UnitOfMeasureID` reference, which permits the definition of a unit
+       context in, e.g., column base tables:
         * [AbstractColumnBasedTable](../Guides/MigrationGuides/M19/abstract--AbstractColumnBasedTable.1.0.0.md)
         * [ColumnBasedTable](../Guides/MigrationGuides/M19/work-product-component--ColumnBasedTable.1.1.0.md)
         * [WellboreIntervalSet](../Guides/MigrationGuides/M19/work-product-component--WellboreIntervalSet.1.1.0.md)
