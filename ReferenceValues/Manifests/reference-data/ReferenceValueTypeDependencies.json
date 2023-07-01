@@ -169,6 +169,7 @@
     "OperatingEnvironment.1.0.0",
     "OrderingCriteriaType.1.0.0",
     "OrganisationType.1.0.0",
+    "OsduDomain.1.0.0",
     "PPFGContextType.1.0.0",
     "PPFGCurveFamily.1.0.0",
     "PPFGCurveLithoType.1.0.0",
@@ -343,6 +344,7 @@
     "CRS_CT",
     "DataQualityRuleSet.1.0.0",
     "ExternalUnitOfMeasure.1.0.0",
+    "OsduDomain.1.0.0",
     "SeismicGeometryType.1.0.2",
     "UnitOfMeasureConfiguration.1.0.0"
   ]
