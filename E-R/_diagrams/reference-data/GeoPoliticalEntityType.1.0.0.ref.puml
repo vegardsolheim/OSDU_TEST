@@ -114,6 +114,8 @@ PersistedCollection  →  GeoContexts[].GeoTypeID
 PlannedLithology  →  GeoContexts[].GeoTypeID
 ProcessedInSAR  →  GeoContexts[].GeoTypeID
 ReservoirCompartmentInterpretation  →  GeoContexts[].GeoTypeID
+ReservoirEstimatedVolumes  →  GeoContexts[].GeoTypeID
+ReservoirModelScenario  →  GeoContexts[].GeoTypeID
 RockFluidOrganizationInterpretation  →  GeoContexts[].GeoTypeID
 RockFluidUnitInterpretation  →  GeoContexts[].GeoTypeID
 RockImage  →  GeoContexts[].GeoTypeID

@@ -366,6 +366,14 @@ ReservoirCompartmentInterpretation  →  TechnicalAssurances[].AcceptableUsage[]
 ReservoirCompartmentInterpretation  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsageTypeID
 ReservoirCompartmentInterpretation  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
 ReservoirCompartmentInterpretation  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsageTypeID
+ReservoirEstimatedVolumes  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
+ReservoirEstimatedVolumes  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsageTypeID
+ReservoirEstimatedVolumes  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
+ReservoirEstimatedVolumes  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsageTypeID
+ReservoirModelScenario  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
+ReservoirModelScenario  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsageTypeID
+ReservoirModelScenario  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
+ReservoirModelScenario  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsageTypeID
 RockFluidOrganizationInterpretation  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
 RockFluidOrganizationInterpretation  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsageTypeID
 RockFluidOrganizationInterpretation  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage

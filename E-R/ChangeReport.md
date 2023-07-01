@@ -1325,20 +1325,28 @@ Detailed report of changes _after_ [2023-03-17](./_ChangeReports/ChangeReport-20
 
 Detailed report of changes _after_ [2023-05-05](./_ChangeReports/ChangeReport-2023-05-05.md).
 
-1. **AbstractTechnicalAssurance**<br>
-   Changes in the 
-   [AbstractTechnicalAssurance](../Guides/MigrationGuides/M19/abstract--AbstractTechnicalAssurance.1.1.0.md)
-   fragment:
-    * The `Reviewers[]` array of AbstractContact was previously not searchable. With M19 this property becomes
-      searchable (flattened). Existing records with populated AbstractTechnicalAssurance objects will have to be
-      patched. The new fragment version is included by the new AbstractMaster and AbstractWPCGroupType versions,
-      see below.
-    * New `AcceptableUsage[].DataQualityID` and `UnacceptableUsage[].DataQualityID` relationships to actual
-      DataQuality assessment records, the "evidence".
-    * Deprecating `WorkflowUsage` &rarr; in favor of `WorkflowUsageTypeID` (naming consistency)
-    * Deprecating `WorkflowPersona` &rarr; in favor of `WorkflowPersonaTypeID` (naming consistency)
-    * Deprecating `QualityDataRuleSetID` &rarr; in favor of `DataQualityRuleSetID` referring to
-      reference-data--DataQualityRuleSet values (new, see below).
+1. **Changes to abstract, included schema fragments**
+    1. **AbstractTechnicalAssurance**<br>
+       Changes in the
+       [AbstractTechnicalAssurance](../Guides/MigrationGuides/M19/abstract--AbstractTechnicalAssurance.1.1.0.md)
+       fragment:
+        * The `Reviewers[]` array of AbstractContact was previously not searchable. With M19 this property becomes
+          searchable (flattened). Existing records with populated AbstractTechnicalAssurance objects will have to be
+          patched. The new fragment version is included by the new AbstractMaster and AbstractWPCGroupType versions,
+          see below.
+        * New `AcceptableUsage[].DataQualityID` and `UnacceptableUsage[].DataQualityID` relationships to actual
+          DataQuality assessment records, the "evidence".
+        * Deprecating `WorkflowUsage` &rarr; in favor of `WorkflowUsageTypeID` (naming consistency)
+        * Deprecating `WorkflowPersona` &rarr; in favor of `WorkflowPersonaTypeID` (naming consistency)
+        * Deprecating `QualityDataRuleSetID` &rarr; in favor of `DataQualityRuleSetID` referring to
+          reference-data--DataQualityRuleSet values (new, see below).
+    2. **AbstractReferencePropertyType**<br>
+       [AbstractReferencePropertyType](../Guides/MigrationGuides/M19/abstract--AbstractReferencePropertyType.1.1.0.md)
+       gets augmented by optional `ColumnName` and `UnitOfMeasureID` reference, which permits the definition of a unit
+       context in, e.g., column base tables:
+        * [AbstractColumnBasedTable](../Guides/MigrationGuides/M19/abstract--AbstractColumnBasedTable.1.0.0.md)
+        * [ColumnBasedTable](../Guides/MigrationGuides/M19/work-product-component--ColumnBasedTable.1.1.0.md)
+        * [WellboreIntervalSet](../Guides/MigrationGuides/M19/work-product-component--WellboreIntervalSet.1.1.0.md)
 2. **Extensions to master-data entities** <br>
    [AbstractMaster:1.2.0](abstract/AbstractMaster.1.2.0.md) is included by **_all_** master-data schemas. Changes are 
    listed [here](../Guides/MigrationGuides/M19/abstract--AbstractMaster.1.1.0.md). This, in turn,
@@ -1391,8 +1399,37 @@ Detailed report of changes _after_ [2023-05-05](./_ChangeReports/ChangeReport-20
        of [dataset--FileCollection.Slb.OpenZGY:1.1.0](../Guides/MigrationGuides/M19/dataset--FileCollection.Slb.OpenZGY.1.0.0.md)
        includes [AbstractSeismicPrecision](abstract/AbstractSeismicPrecision.1.0.0.md)
        and [AbstractCompressionInfo](../Guides/MigrationGuides/M19/abstract--AbstractCompressionInfo.1.0.0.md)
-7. **Reference Data**
-    1. **PPDM** takes over governance for the following reference value lists by adjusting the list description and the
+7. **Reservoir Management**<br>
+   The experimental Reservoir:.0.0 and ReservoirSegment:0.0.0 are finally superseded by the first version carrying
+   domain specific details:
+    1. [`osdu:wks:AbstractGenericReservoirUnit:1.0.0`](./abstract/AbstractGenericReservoirUnit.1.0.0.md) _This abstract
+       entity gathers all the properties universally required to describe any kind of reservoir - at any level
+       considered (Reservoir, Reservoir Segment,….)_ consumed by the following master-data entities:
+    2. [`osdu:wks:master-data--Reservoir:1.0.0`](./master-data/Reservoir.1.0.0.md) _A reservoir is a subsurface rock formation which 1) is a volume of porous and permeable rock and 2) contains an individual and separate natural accumulation of moveable fluids that are confined by impermeable rock formations. Fluids may be produced from a reservoir and injected into a reservoir for increased recovery, storage or disposal._
+    3. [`osdu:wks:osdu:wks:master-data--ReservoirSegment:1.0.0`](./master-data/ReservoirSegment.1.0.0.md) _A reservoir segment is an earth volume within a reservoir (e.g., reservoir zone, reservoir pattern, subsidence bowl, drainage region of one or more wells, etc.). Each reservoir segment is a unique and spatially non-overlapping part of a reservoir. A comprehensive set of Segments can be built with a PersistedCollection._
+    4. [`osdu:wks:osdu:wks:work-product-component--InPlaceVolumes:1.0.0`](./work-product-component/ReservoirEstimatedVolumes.1.0.0.md)
+    5. [`osdu:wks:osdu:wks:work-product-component--ReservoirModelScenario:1.0.0`](./work-product-component/ReservoirModelScenario.1.0.0.md)
+8. **Earth Modeling**<br>
+   Added an optional `MeanPossibleAge` property
+   to [AbstractInterpretation](../Guides/MigrationGuides/M19/abstract--AbstractInterpretation.1.0.0.md). As a
+   consequence the following 15 revised schemas include AbstractInterpretation:1.1.0:
+    1. [`osdu:wks:work-product-component--AquiferInterpretation.1.2.0`](../Guides/MigrationGuides/M19/work-product-component--AquiferInterpretation.1.1.0.md)
+    2. [`osdu:wks:work-product-component--EarthModelInterpretation.1.2.0`](../Guides/MigrationGuides/M19/work-product-component--EarthModelInterpretation.1.1.0.md)
+    3. [`osdu:wks:work-product-component--FaultInterpretation.1.2.0`](../Guides/MigrationGuides/M19/work-product-component--FaultInterpretation.1.1.0.md)
+    4. [`osdu:wks:work-product-component--FluidBoundaryInterpretation.1.2.0`](../Guides/MigrationGuides/M19/work-product-component--FluidBoundaryInterpretation.1.1.0.md)
+    5. [`osdu:wks:work-product-component--GeobodyBoundaryInterpretation.1.2.0`](../Guides/MigrationGuides/M19/work-product-component--GeobodyBoundaryInterpretation.1.1.0.md)
+    6. [`osdu:wks:work-product-component--GeobodyInterpretation.1.2.0`](../Guides/MigrationGuides/M19/work-product-component--GeobodyInterpretation.1.1.0.md)
+    7. [`osdu:wks:work-product-component--GeologicUnitOccurrenceInterpretation.1.2.0`](../Guides/MigrationGuides/M19/work-product-component--GeologicUnitOccurrenceInterpretation.1.1.0.md)
+    8. [`osdu:wks:work-product-component--HorizonInterpretation.1.2.0`](../Guides/MigrationGuides/M19/work-product-component--HorizonInterpretation.1.1.0.md)
+    9. [`osdu:wks:work-product-component--ReservoirCompartmentInterpretation.1.2.0`](../Guides/MigrationGuides/M19/work-product-component--ReservoirCompartmentInterpretation.1.1.0.md)
+    10. [`osdu:wks:work-product-component--RockFluidOrganizationInterpretation.1.2.0`](../Guides/MigrationGuides/M19/work-product-component--RockFluidOrganizationInterpretation.1.1.0.md)
+    11. [`osdu:wks:work-product-component--RockFluidUnitInterpretation.1.2.0`](../Guides/MigrationGuides/M19/work-product-component--RockFluidUnitInterpretation.1.1.0.md)
+    12. [`osdu:wks:work-product-component--StratigraphicColumnRankInterpretation.1.3.0`](../Guides/MigrationGuides/M19/work-product-component--StratigraphicColumnRankInterpretation.1.2.0.md)
+    13. [`osdu:wks:work-product-component--StratigraphicUnitInterpretation.1.2.0`](../Guides/MigrationGuides/M19/work-product-component--StratigraphicUnitInterpretation.1.1.0.md)
+    14. [`osdu:wks:work-product-component--StructuralOrganizationInterpretation.1.2.0`](../Guides/MigrationGuides/M19/work-product-component--StructuralOrganizationInterpretation.1.1.0.md)
+    15. [`osdu:wks:work-product-component--VoidageGroupInterpretation.1.2.0`](../Guides/MigrationGuides/M19/work-product-component--VoidageGroupInterpretation.1.1.0.md)
+9. **Reference Data**
+     1. **PPDM** takes over governance for the following reference value lists by adjusting the list description and the
        correction/augmentation of values:
         1. [`osdu:wks:reference-data--SaturationMethodType:1.0.1`](./reference-data/SaturationMethodType.1.0.1.md),
            detailed [list of changes here](../Guides/MigrationGuides/M19/reference-data--SaturationMethodType.1.0.0.md).
@@ -1415,7 +1452,7 @@ Detailed report of changes _after_ [2023-05-05](./_ChangeReports/ChangeReport-20
         3. [`osdu:wks:reference-data--DataQualityRuleStatus`](./reference-data/DataQualityRuleStatus.1.0.0.md) (FIXED) like "Active", "Inactive", "Development".
         4. [`osdu:wks:reference-data--QualityAssessmentMethod:1.0.0`](./reference-data/QualityAssessmentMethod.1.0.0.md) (LOCAL) with examples "DimensionWeightedAverageAssessment", "WeightedAverageAssessment".
         5. [`osdu:wks:reference-data--QualityAssessmentState:1.0.0`](./reference-data/QualityAssessmentState.1.0.0.md) (FIXED) with "Passed", "Failed", "Error", "Unevaluated". 
-    4. **Well Delivery**<br>Deprecating reference value lists, which carry too generic names and replacing them by
+    4. **Well Domain**<br>Deprecating reference value lists, which carry too generic names and replacing them by
        context-revealing names:
         1. [`osdu:wks:reference-data--ActivityType.1.0.1`](../Guides/MigrationGuides/M19/reference-data--ActivityType.1.0.0.md)
            is superseded
@@ -1435,6 +1472,25 @@ Detailed report of changes _after_ [2023-05-05](./_ChangeReports/ChangeReport-20
            with a new `SectionTypeID` property. The existing reference values have been augmented with
            TubularSectionType
            values.
-    5. OSDU-style and typo correction for **ResourceLifecycleStatus** codes<br>
-       see [osdu:wks:reference-data--ResourceLifecycleStatus:1.0.0](../Guides/MigrationGuides/M19/reference-data--ResourceLifecycleStatus.1.0.0.md)
-       for migration hints.
+    5. **Preferred Schema Version** configurations<br>
+       A new reference value list
+       [`osdu:wks:reference-data--PreferredSchemaVersion:1.0.0`](./reference-data/PreferredSchemaVersion.1.0.0.md) is
+       made available, which allows platform owners and operators to 'control' the schema version adoption by setting
+       guidelines: minimum required schema version, maximum permitted and preferred version. At the moment, there is no
+       documented usage. The reference value list is under LOCAL governance, thus under owner/operator control. OSDU
+       will default the list with the first and latest major schema versions. The code for the records is defined via
+       the kind, stripped by the minor and patch version numbers, e.g. `osdu:wks:master-data--Wellbore:1.`. The current
+       OSDU defaults are provided
+       in [this manifest](../ReferenceValues/Manifests/reference-data/LOCAL/PreferredSchemaVersion.1.0.0.json).
+       See also the Schema Usage Guide [Appendix D.5 Schema Version Management/Configuration](../Guides/Chapters/93-OSDU-Schemas.md#appendix-d5-schema-version-managementconfiguration)
+    6. **Reservoir Management** related new reference value lists:
+       1. [`osdu:wks:reference-data--ReservoirEstimatedVolumePropertyType:1.0.0`](./reference-data/ReservoirEstimatedVolumePropertyType.1.0.0.md) _The list of estimated in-place or technical recoverable volume property types. Used by ReservoirEstimatedVolume._ 
+       2. [`osdu:wks:reference-data--ReservoirEstimatedVolumeType:1.0.0`](./reference-data/ReservoirEstimatedVolumeType.1.0.0.md) _The discriminator type to scope work-product-component--ReservoirEstimatedVolumes to either in-place or technical recoverable volume._
+       3. [`osdu:wks:reference-data--ReservoirSegmentType:1.0.0`](./reference-data/ReservoirSegmentType.1.0.0.md) _List of brief reservoir segment description such as intent/purpose/use_
+       4. [`osdu:wks:reference-data--ReservoirStatusType:1.0.0`](./reference-data/ReservoirStatusType.1.0.0.md) _List of reservoir status values, describing past and current state of the reservoir entity (Active / Abandoned / First Production / Discovery / First Injection)._
+       5. [`osdu:wks:reference-data--ReservoirType:1.0.0`](./reference-data/ReservoirType.1.0.0.md) _The type of hydrocarbon reservoir described (Could be conventional or oil sands deposit - Could also refers to the reason: administrative reasons or for geologic definitions._
+
+
+# Snapshot 2023-06-30 (towards M20)
+
+Detailed report of changes _after_ [2023-06-30](./_ChangeReports/ChangeReport-2023-06-30.md).

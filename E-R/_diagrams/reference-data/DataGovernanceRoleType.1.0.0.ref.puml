@@ -120,6 +120,8 @@ PersistedCollection  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTy
 PlannedLithology  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 ProcessedInSAR  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 ReservoirCompartmentInterpretation  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
+ReservoirEstimatedVolumes  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
+ReservoirModelScenario  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 RockFluidOrganizationInterpretation  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 RockFluidUnitInterpretation  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 RockImage  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID

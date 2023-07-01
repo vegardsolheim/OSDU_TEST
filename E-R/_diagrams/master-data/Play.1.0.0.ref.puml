@@ -114,6 +114,8 @@ PersistedCollection  →  GeoContexts[].PlayID
 PlannedLithology  →  GeoContexts[].PlayID
 ProcessedInSAR  →  GeoContexts[].PlayID
 ReservoirCompartmentInterpretation  →  GeoContexts[].PlayID
+ReservoirEstimatedVolumes  →  GeoContexts[].PlayID
+ReservoirModelScenario  →  GeoContexts[].PlayID
 RockFluidOrganizationInterpretation  →  GeoContexts[].PlayID
 RockFluidUnitInterpretation  →  GeoContexts[].PlayID
 RockImage  →  GeoContexts[].PlayID

@@ -36,6 +36,12 @@ abstract "AbstractBinGrid" <<abstract>> {
 GeoReferencedImage  →  EmbeddedBinGrid.ABCDBinGridSpatialLocation.AsIngestedCoordinates.VerticalUnitID
 SeismicBinGrid  →  ABCDBinGridSpatialLocation.AsIngestedCoordinates.VerticalUnitID
 }
+abstract "AbstractColumnBasedTable" <<abstract>> {
+ReservoirEstimatedVolumes  →  Volumes.Columns[].UnitOfMeasureID
+ReservoirEstimatedVolumes  →  Volumes.KeyColumns[].UnitOfMeasureID
+WellboreIntervalSet  →  IntervalProperties.Columns[].UnitOfMeasureID
+WellboreIntervalSet  →  IntervalProperties.KeyColumns[].UnitOfMeasureID
+}
 abstract "AbstractFacility" <<abstract>> {
 IsolatedInterval  →  FacilitySpecifications[].UnitOfMeasureID
 Rig  →  FacilitySpecifications[].UnitOfMeasureID
@@ -156,6 +162,10 @@ SeismicAcquisitionSurvey  →  Parameters[].DataQuantityParameterUOMID
 SeismicProcessingProject  →  Parameters[].DataQuantityParameterUOMID
 WellActivity  →  Parameters[].DataQuantityParameterUOMID
 }
+abstract "AbstractReferencePropertyType" <<abstract>> {
+ColumnBasedTable  →  Columns[].UnitOfMeasureID
+ColumnBasedTable  →  KeyColumns[].UnitOfMeasureID
+}
 abstract "AbstractSpatialLocation" <<abstract>> {
 GeometricTargetSet  →  Targets[].Geometry.GeometrySections[].Location.AsIngestedCoordinates.VerticalUnitID
 GeometricTargetSet  →  Targets[].Location.AsIngestedCoordinates.VerticalUnitID
@@ -243,6 +253,10 @@ ProcessedInSAR  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
 ProcessedInSAR  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
 ReservoirCompartmentInterpretation  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
 ReservoirCompartmentInterpretation  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
+ReservoirEstimatedVolumes  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
+ReservoirEstimatedVolumes  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
+ReservoirModelScenario  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
+ReservoirModelScenario  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
 RockFluidOrganizationInterpretation  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
 RockFluidOrganizationInterpretation  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
 RockFluidUnitInterpretation  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID

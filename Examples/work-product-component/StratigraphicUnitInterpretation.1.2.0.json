@@ -336,6 +336,7 @@
     "GeologicUnitShapeTypeID": "namespace:reference-data--GeologicUnitShapeType:Delta:",
     "OlderPossibleAge": 100.0,
     "YoungerPossibleAge": 80.0,
+    "MeanPossibleAge": 90.0,
     "DomainTypeID": "namespace:reference-data--DomainType:Time:",
     "FeatureID": "namespace:work-product-component--LocalRockVolumeFeature:85348741-3433-406B-9189-22B298C2A2D2:",
     "FeatureName": "Example FeatureName",

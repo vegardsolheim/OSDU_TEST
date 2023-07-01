@@ -1,0 +1,145 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--ReservoirStatusType:Active",
+      "kind": "osdu:wks:reference-data--ReservoirStatusType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Active",
+        "Description": "The Reservoir is Active",
+        "Code": "Active",
+        "Source": "Workbook ReferenceValues/Published/ReservoirStatusType.1.0.0.xlsx; commit SHA 8e3a48bb.",
+        "CommitDate": "2023-05-03T05:42:16+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ReservoirStatusType:Abandoned",
+      "kind": "osdu:wks:reference-data--ReservoirStatusType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Abandoned",
+        "Description": "The Reservoir has been abandoned",
+        "Code": "Abandoned",
+        "Source": "Workbook ReferenceValues/Published/ReservoirStatusType.1.0.0.xlsx; commit SHA d8e26b09.",
+        "CommitDate": "2023-05-18T15:13:24+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ReservoirStatusType:FirstProduction",
+      "kind": "osdu:wks:reference-data--ReservoirStatusType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "FirstProduction",
+        "NameAlias": [
+          {
+            "AliasName": "ProductionStarted"
+          }
+        ],
+        "Description": "The First Production has happened",
+        "Code": "FirstProduction",
+        "Source": "Workbook ReferenceValues/Published/ReservoirStatusType.1.0.0.xlsx; commit SHA 8e3a48bb.",
+        "CommitDate": "2023-05-03T05:42:16+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ReservoirStatusType:Discovery",
+      "kind": "osdu:wks:reference-data--ReservoirStatusType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Discovery",
+        "Description": "The Reservoir has been discovered",
+        "Code": "Discovery",
+        "Source": "Workbook ReferenceValues/Published/ReservoirStatusType.1.0.0.xlsx; commit SHA 8e3a48bb.",
+        "CommitDate": "2023-05-03T05:42:16+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ReservoirStatusType:FirstInjection",
+      "kind": "osdu:wks:reference-data--ReservoirStatusType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "FirstInjection",
+        "Description": "The First Injection has happened",
+        "Code": "FirstInjection",
+        "Source": "Workbook ReferenceValues/Published/ReservoirStatusType.1.0.0.xlsx; commit SHA 8e3a48bb.",
+        "CommitDate": "2023-05-03T05:42:16+00:00"
+      }
+    }
+  ]
+}

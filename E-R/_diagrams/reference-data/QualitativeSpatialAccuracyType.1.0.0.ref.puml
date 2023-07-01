@@ -166,6 +166,10 @@ ProcessedInSAR  →  SpatialArea.QualitativeSpatialAccuracyTypeID
 ProcessedInSAR  →  SpatialPoint.QualitativeSpatialAccuracyTypeID
 ReservoirCompartmentInterpretation  →  SpatialArea.QualitativeSpatialAccuracyTypeID
 ReservoirCompartmentInterpretation  →  SpatialPoint.QualitativeSpatialAccuracyTypeID
+ReservoirEstimatedVolumes  →  SpatialArea.QualitativeSpatialAccuracyTypeID
+ReservoirEstimatedVolumes  →  SpatialPoint.QualitativeSpatialAccuracyTypeID
+ReservoirModelScenario  →  SpatialArea.QualitativeSpatialAccuracyTypeID
+ReservoirModelScenario  →  SpatialPoint.QualitativeSpatialAccuracyTypeID
 RockFluidOrganizationInterpretation  →  SpatialArea.QualitativeSpatialAccuracyTypeID
 RockFluidOrganizationInterpretation  →  SpatialPoint.QualitativeSpatialAccuracyTypeID
 RockFluidUnitInterpretation  →  SpatialArea.QualitativeSpatialAccuracyTypeID

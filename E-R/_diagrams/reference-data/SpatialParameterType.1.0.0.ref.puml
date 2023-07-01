@@ -166,6 +166,10 @@ ProcessedInSAR  →  SpatialArea.SpatialParameterTypeID
 ProcessedInSAR  →  SpatialPoint.SpatialParameterTypeID
 ReservoirCompartmentInterpretation  →  SpatialArea.SpatialParameterTypeID
 ReservoirCompartmentInterpretation  →  SpatialPoint.SpatialParameterTypeID
+ReservoirEstimatedVolumes  →  SpatialArea.SpatialParameterTypeID
+ReservoirEstimatedVolumes  →  SpatialPoint.SpatialParameterTypeID
+ReservoirModelScenario  →  SpatialArea.SpatialParameterTypeID
+ReservoirModelScenario  →  SpatialPoint.SpatialParameterTypeID
 RockFluidOrganizationInterpretation  →  SpatialArea.SpatialParameterTypeID
 RockFluidOrganizationInterpretation  →  SpatialPoint.SpatialParameterTypeID
 RockFluidUnitInterpretation  →  SpatialArea.SpatialParameterTypeID

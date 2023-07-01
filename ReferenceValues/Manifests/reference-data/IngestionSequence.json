@@ -984,6 +984,12 @@
     "LastCommitDate": "2022-05-19T15:16:22+02:00"
   },
   {
+    "kind": "reference-data--PreferredSchemaVersion:1.0.0",
+    "Key": "PreferredSchemaVersion.1.0.0",
+    "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/PreferredSchemaVersion.1.0.0.json",
+    "LastCommitDate": "2023-06-26T08:51:18+00:00"
+  },
+  {
     "kind": "reference-data--PressureMeasurementType:1.0.0",
     "Key": "PressureMeasurementType.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/PressureMeasurementType.1.0.0.json",
@@ -1074,16 +1080,46 @@
     "LastCommitDate": "2022-11-25T07:57:06+01:00"
   },
   {
+    "kind": "reference-data--ReservoirEstimatedVolumePropertyType:1.0.0",
+    "Key": "ReservoirEstimatedVolumePropertyType.1.0.0",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/ReservoirEstimatedVolumePropertyType.1.0.0.json",
+    "LastCommitDate": "2023-06-29T09:16:44+00:00"
+  },
+  {
+    "kind": "reference-data--ReservoirEstimatedVolumeType:1.0.0",
+    "Key": "ReservoirEstimatedVolumeType.1.0.0",
+    "FileName": "ReferenceValues/Manifests/reference-data/FIXED/ReservoirEstimatedVolumeType.1.0.0.json",
+    "LastCommitDate": "2023-06-29T05:47:19+00:00"
+  },
+  {
+    "kind": "reference-data--ReservoirSegmentType:1.0.0",
+    "Key": "ReservoirSegmentType.1.0.0",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/ReservoirSegmentType.1.0.0.json",
+    "LastCommitDate": "2023-05-03T05:42:04+00:00"
+  },
+  {
+    "kind": "reference-data--ReservoirStatusType:1.0.0",
+    "Key": "ReservoirStatusType.1.0.0",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/ReservoirStatusType.1.0.0.json",
+    "LastCommitDate": "2023-05-18T15:13:24+00:00"
+  },
+  {
+    "kind": "reference-data--ReservoirType:1.0.0",
+    "Key": "ReservoirType.1.0.0",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/ReservoirType.1.0.0.json",
+    "LastCommitDate": "2023-05-18T15:01:02+00:00"
+  },
+  {
     "kind": "reference-data--ResourceCurationStatus:1.0.0",
     "Key": "ResourceCurationStatus.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/FIXED/ResourceCurationStatus.1.0.0.json",
-    "LastCommitDate": "2023-06-27T06:09:39+00:00"
+    "LastCommitDate": "2021-02-25T09:18:48-05:00"
   },
   {
     "kind": "reference-data--ResourceLifecycleStatus:1.0.0",
     "Key": "ResourceLifecycleStatus.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/FIXED/ResourceLifecycleStatus.1.0.0.json",
-    "LastCommitDate": "2023-06-19T05:55:34+00:00"
+    "LastCommitDate": "2021-02-25T09:18:48-05:00"
   },
   {
     "kind": "reference-data--ResourceSecurityClassification:1.0.0",
@@ -1731,6 +1767,6 @@
     "kind": "reference-data--ReferenceValueUpgradeLookUp:1.0.0",
     "Key": "ReferenceValueUpgradeLookUp.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/ReferenceValueUpgradeLookUp.1.0.0.json",
-    "LastCommitDate": "2023-06-27T06:18:14+00:00"
+    "LastCommitDate": "2023-06-29T05:47:19+00:00"
   }
 ]

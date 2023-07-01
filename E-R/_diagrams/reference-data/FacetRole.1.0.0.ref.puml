@@ -30,6 +30,8 @@ class "FacetRole" <<reference-data>>
 package "abstract Entities" as Abstract <<frame>>
 {
 abstract "AbstractColumnBasedTable" <<abstract>> {
+ReservoirEstimatedVolumes  →  Volumes.Columns[].FacetIDs[].FacetRoleID
+ReservoirEstimatedVolumes  →  Volumes.KeyColumns[].FacetIDs[].FacetRoleID
 WellboreIntervalSet  →  IntervalProperties.Columns[].FacetIDs[].FacetRoleID
 WellboreIntervalSet  →  IntervalProperties.KeyColumns[].FacetIDs[].FacetRoleID
 }
@@ -41,7 +43,7 @@ ColumnBasedTableType  →  KeyColumns[].FacetIDs[].FacetRoleID
 GenericProperty  →  FacetIDs[].FacetRoleID
 }
 }
-"Abstract" -->  "FacetRole" 
+"Abstract" -->  "FacetRole"
 abstract "AbstractReferenceType" <<Abstraction>>
 "FacetRole" -right-|>  "AbstractReferenceType"
 }
