@@ -739,7 +739,7 @@ class Report(object):
         lines.append(' ')
 
     @staticmethod
-    def __links_to_json_schemas(kind: str, entity: str, path: str, md_path: str, lines: list):
+    def __links_to_json_schemas(kind: str, entity: str, path: str, md_path: str, lines: list[str]):
         Report.__add_superseded_note(entity, md_path, lines)
         Report.__add_migration_note(kind, md_path, lines)
         authoring = Report.__get_authoring_schema(path, md_path)
@@ -749,11 +749,7 @@ class Report(object):
         Report.__report_proposal(path, md_path, lines)
         lines.append(f'* Link to &rarr; [Authoring Schema {entity_file}{Constants.JSON_EXTENSION}]({authoring})')
         lines.append(f'* Link to &rarr; [Generated Schema {entity_file}{Constants.JSON_EXTENSION}]({generated})')
-        community_resource = generated.replace('../../Generated/', Constants.COMMUNITY_RESOURCES_RELATIVE) \
-            if Report.COMMUNITY_LINK else f'{Constants.COMMUNITY_RESOURCES}{generated.replace("../../Generated/", "")}'
-        lines.append(f'* Link to &rarr; [Community Schema Registration Resource '
-                     f'{entity_file}{Constants.JSON_EXTENSION}]({community_resource})')
-
+        Report.__set_schema_registration_resource_link(entity_file, generated, lines)
         lines.extend(
             f'* Link to &rarr; [Example Record {os.path.basename(example_p)}]({example_p}) '
             f'**Note:** this is auto-generated and not intended to be meaningful from a domain perspective.'
@@ -761,6 +757,15 @@ class Report(object):
         )
         wex = WorkedExamples.get_worked_examples(kind, md_path)
         lines.extend(wex)
+
+    @staticmethod
+    def __set_schema_registration_resource_link(entity_file: str, generated: str, lines: list[str]):
+        if entity_file.startswith(Constants.SYSTEM_PROPERTIES_KIND_SCHEMA.split(':')[2]):
+            return  # We do not publish Constants.SYSTEM_PROPERTIES_KIND_SCHEMA
+        community_resource = generated.replace('../../Generated/', Constants.COMMUNITY_RESOURCES_RELATIVE) \
+            if Report.COMMUNITY_LINK else f'{Constants.COMMUNITY_RESOURCES}{generated.replace("../../Generated/", "")}'
+        lines.append(f'* Link to &rarr; [Community Schema Registration Resource '
+                     f'{entity_file}{Constants.JSON_EXTENSION}]({community_resource})')
 
     @staticmethod
     def __add_migration_note(kind, md_path, lines):
