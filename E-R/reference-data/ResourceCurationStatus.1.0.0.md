@@ -11,6 +11,7 @@ Used to describe the resource curation statuses.
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
 * Reference value workbook [ResourceCurationStatus.1.0.0.xlsx](../../ReferenceValues/Published/ResourceCurationStatus.1.0.0.xlsx)
+* **Migration Guide (M20)** [`osdu:wks:reference-data--ResourceCurationStatus:1.0.0`](../../Guides/MigrationGuides/M20/reference-data--ResourceCurationStatus.1.0.0.md)
 * **Migration Guide (M19)** [`osdu:wks:reference-data--ResourceCurationStatus:1.0.0`](../../Guides/MigrationGuides/M19/reference-data--ResourceCurationStatus.1.0.0.md)
 * Link to &rarr; [Authoring Schema ResourceCurationStatus.1.0.0.json](../../Authoring/reference-data/ResourceCurationStatus.1.0.0.json)
 * Link to &rarr; [Generated Schema ResourceCurationStatus.1.0.0.json](../../Generated/reference-data/ResourceCurationStatus.1.0.0.json)

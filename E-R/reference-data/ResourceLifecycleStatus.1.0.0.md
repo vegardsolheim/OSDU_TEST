@@ -11,6 +11,7 @@ Used to describe the resource lifecycle statuses, where the resource is in the p
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
 * Reference value workbook [ResourceLifecycleStatus.1.0.0.xlsx](../../ReferenceValues/Published/ResourceLifecycleStatus.1.0.0.xlsx)
+* **Migration Guide (M20)** [`osdu:wks:reference-data--ResourceLifecycleStatus:1.0.0`](../../Guides/MigrationGuides/M20/reference-data--ResourceLifecycleStatus.1.0.0.md)
 * **Migration Guide (M19)** [`osdu:wks:reference-data--ResourceLifecycleStatus:1.0.0`](../../Guides/MigrationGuides/M19/reference-data--ResourceLifecycleStatus.1.0.0.md)
 * Link to &rarr; [Authoring Schema ResourceLifecycleStatus.1.0.0.json](../../Authoring/reference-data/ResourceLifecycleStatus.1.0.0.json)
 * Link to &rarr; [Generated Schema ResourceLifecycleStatus.1.0.0.json](../../Generated/reference-data/ResourceLifecycleStatus.1.0.0.json)

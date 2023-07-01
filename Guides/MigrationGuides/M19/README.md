@@ -107,23 +107,22 @@
 
 ## reference-data
 
-**_Modifications_** 
-
 * Two additional coordinate reference systems for California zone VIII (NAD27), [CoordinateReferenceSystem:1.1.0](reference-data--CoordinateReferenceSystem.1.1.0.md)
-* One additional value and revised descriptions for [DataRulePurposeType:1.0.0](reference-data--DataRulePurposeType.1.0.0.md)
-* Revised descriptions for [OSDUJsonExtensions:1.0.0](reference-data--OSDUJsonExtensions.1.0.0.md)
-* OSDU style codes and spelling mistake fixes for [ResourceLifecycleStatus:1.0.0](reference-data--ResourceLifecycleStatus.1.0.0.md); capitalized codes are deprecated and superseded.
-* Deprecations of capitalized R1 codes for [ResourceCurationStatus:1.0.0](reference-data--ResourceCurationStatus.1.0.0.md)
 * PPDM adoption: [SaturationMethodType:1.0.1](reference-data--SaturationMethodType.1.0.0.md)
-* PPDM patch revisions for [SaturationMethodType:1.0.2](reference-data--SeismicGeometryType.1.0.1.md)
-* Now referring to TubularSectionType [TubularComponentType:1.1.0](reference-data--TubularComponentType.1.0.0.md)
+* PPDM adoption: [SeismicGeometryType:1.0.1](reference-data--SeismicGeometryType.1.0.1.md)
 
 **_Deprecations_**
 
 * Deprecated [ActivityType:1.0.1](reference-data--ActivityType.1.0.0.md) superseded by [TubularAssemblyActivityType:.1.0.0](../../../E-R/reference-data/TubularAssemblyActivityType.1.0.0.md)
+* Two additional CRSs [CoordinateReferenceSystem:1.1.0](reference-data--CoordinateReferenceSystem.1.1.0.md)
+* One additional value and revised descriptions for [DataRulePurposeType:1.0.0](reference-data--DataRulePurposeType.1.0.0.md)
+* Revised descriptions for [OSDUJsonExtensions:1.0.0](reference-data--OSDUJsonExtensions.1.0.0.md)
 * Deprecated [QualityDataRule:1.1.1](reference-data--QualityDataRule.1.1.0.md) superseded by [DataQualityRule:1.0.0](../../../E-R/reference-data/DataQualityRule.1.0.0.md)
 * Deprecated [QualityDataRuleSet:2.0.1](reference-data--QualityDataRuleSet.2.0.0.md) superseded by [DataQualityRuleSet:1.0.0](../../../E-R/reference-data/DataQualityRuleSet.1.0.0.md)
+* PPDM patch revisions for [SaturationMethodType:1.0.0](reference-data--SaturationMethodType.1.0.0.md)
 * Deprecated [SectionType:1.0.1](reference-data--SectionType.1.0.0.md) superseded by [TubularSectionType:1.0.0](../../../E-R/reference-data/TubularSectionType.1.0.0.md)
+* PPDM patch revisions for [SaturationMethodType:1.0.2](reference-data--SeismicGeometryType.1.0.1.md)
+* Now referring to TubularSectionType [TubularComponentType:1.1.0](reference-data--TubularComponentType.1.0.0.md)
 
 ---
 
