@@ -73,7 +73,7 @@ arrays:
   "MasterData": [
     {
       "id": "osdu:master-data--SeismicAcquisitionSurvey:ST0202R08",
-      "kind": "osdu:wks:master-data--SeismicAcquisitionSurvey:1.3.0",
+      "kind": "osdu:wks:master-data--SeismicAcquisitionSurvey:1.4.0",
       "acl": {
         "owners": [],
         "viewers": []
@@ -163,7 +163,7 @@ arrays:
 
 ### Schema
 
-The [SeismicTraceData](../../../E-R/work-product-component/SeismicTraceData.1.4.0.md)
+The [SeismicTraceData](../../../E-R/work-product-component/SeismicTraceData.1.5.0.md)
 has added attributes for use with pre-stack. The `GatherTypeID` and `SortOrderID` are specific to pre-stack.
 
 Three arrays have been added to accommodate pre-stack interpretation. These are StackingAngleRanges,
@@ -260,7 +260,7 @@ additional steps which include Tau-P filtering, pre-stack depth migration, and t
     "WorkProductComponents": [
       {
         "id": "surrogate-key:wpc-1",
-        "kind": "osdu:wks:work-product-component--SeismicTraceData:1.4.0",
+        "kind": "osdu:wks:work-product-component--SeismicTraceData:1.5.0",
         "acl": {
           "owners": [
             "data.volve.owners@volve.volve-company.com"
@@ -383,7 +383,7 @@ additional steps which include Tau-P filtering, pre-stack depth migration, and t
               ]
             },
             "AppliedOperations": [
-              "AsIngestedCoordinates converted to Wgs84Coordinates: Input CRS EPSG 23031 (ED50 / UTM zone 31N) to Target CRS EPSG 4326 (WGS84) using CT EPSG 1613 (ED50 to WGS 84 (24) - Norway - offshore south of 62°N - North Sea.)"
+              "AsIngestedCoordinates converted to Wgs84Coordinates: Input CRS EPSG 23031 (ED50 / UTM zone 31N) to Target CRS EPSG 4326 (WGS84) using CT EPSG 1613 (ED50 to WGS 84 (24) - Norway - offshore south of 62\u00b0N - North Sea.)"
             ],
             "SpatialParameterTypeID": "osdu:reference-data--SpatialParameterType:Outline:",
             "SpatialGeometryTypeID": "osdu:reference-data--SpatialGeometryType:Polygon:"
@@ -464,7 +464,7 @@ additional steps which include Tau-P filtering, pre-stack depth migration, and t
               ]
             },
             "AppliedOperations": [
-              "AsIngestedCoordinates converted to Wgs84Coordinates: Input CRS EPSG 23031 (ED50 / UTM zone 31N) to Target CRS EPSG 4326 (WGS84) using CT EPSG 1613 (ED50 to WGS 84 (24) - Norway - offshore south of 62°N - North Sea.)"
+              "AsIngestedCoordinates converted to Wgs84Coordinates: Input CRS EPSG 23031 (ED50 / UTM zone 31N) to Target CRS EPSG 4326 (WGS84) using CT EPSG 1613 (ED50 to WGS 84 (24) - Norway - offshore south of 62\u00b0N - North Sea.)"
             ],
             "SpatialParameterTypeID": "osdu:reference-data--SpatialParameterType:Outline:",
             "SpatialGeometryTypeID": "osdu:reference-data--SpatialGeometryType:Polygon:"
@@ -574,7 +574,7 @@ additional steps which include Tau-P filtering, pre-stack depth migration, and t
     "Datasets": [
       {
         "id": "surrogate-key:file-1",
-        "kind": "osdu:wks:dataset--FileCollection.SEGY:1.0.0",
+        "kind": "osdu:wks:dataset--FileCollection.SEGY:1.1.0",
         "acl": {
           "owners": [
             "data.volve.owners@volve.volve-company.com"
@@ -704,7 +704,7 @@ Offset. The gathers are available for testing.
     "WorkProductComponents": [
       {
         "id": "surrogate-key:wpc-1",
-        "kind": "osdu:wks:work-product-component--SeismicTraceData:1.4.0",
+        "kind": "osdu:wks:work-product-component--SeismicTraceData:1.5.0",
         "acl": {
           "owners": [
             "data.volve.owners@volve.volve-company.com"
@@ -985,7 +985,7 @@ Offset. The gathers are available for testing.
     "Datasets": [
       {
         "id": "surrogate-key:file-1",
-        "kind": "osdu:wks:dataset--FileCollection.SEGY:1.0.0",
+        "kind": "osdu:wks:dataset--FileCollection.SEGY:1.1.0",
         "acl": {
           "owners": [
             "data.volve.owners@volve.volve-company.com"

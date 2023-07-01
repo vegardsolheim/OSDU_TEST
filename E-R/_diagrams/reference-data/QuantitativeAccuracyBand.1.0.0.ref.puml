@@ -79,6 +79,8 @@ Well  →  SpatialLocation.QuantitativeAccuracyBandID
 WellActivity  →  SpatialLocation.QuantitativeAccuracyBandID
 WellActivityProgram  →  SpatialLocation.QuantitativeAccuracyBandID
 WellBarrierElementTest  →  SpatialLocation.QuantitativeAccuracyBandID
+WellPlanningWell  →  SpatialLocation.QuantitativeAccuracyBandID
+WellPlanningWellbore  →  SpatialLocation.QuantitativeAccuracyBandID
 Wellbore  →  SpatialLocation.QuantitativeAccuracyBandID
 WellboreArchitecture  →  SpatialLocation.QuantitativeAccuracyBandID
 WellboreOpening  →  SpatialLocation.QuantitativeAccuracyBandID
@@ -164,6 +166,10 @@ ProcessedInSAR  →  SpatialArea.QuantitativeAccuracyBandID
 ProcessedInSAR  →  SpatialPoint.QuantitativeAccuracyBandID
 ReservoirCompartmentInterpretation  →  SpatialArea.QuantitativeAccuracyBandID
 ReservoirCompartmentInterpretation  →  SpatialPoint.QuantitativeAccuracyBandID
+ReservoirEstimatedVolumes  →  SpatialArea.QuantitativeAccuracyBandID
+ReservoirEstimatedVolumes  →  SpatialPoint.QuantitativeAccuracyBandID
+ReservoirModelScenario  →  SpatialArea.QuantitativeAccuracyBandID
+ReservoirModelScenario  →  SpatialPoint.QuantitativeAccuracyBandID
 RockFluidOrganizationInterpretation  →  SpatialArea.QuantitativeAccuracyBandID
 RockFluidOrganizationInterpretation  →  SpatialPoint.QuantitativeAccuracyBandID
 RockFluidUnitInterpretation  →  SpatialArea.QuantitativeAccuracyBandID
@@ -208,6 +214,8 @@ TubularAssembly  →  SpatialArea.QuantitativeAccuracyBandID
 TubularAssembly  →  SpatialPoint.QuantitativeAccuracyBandID
 TubularComponent  →  SpatialArea.QuantitativeAccuracyBandID
 TubularComponent  →  SpatialPoint.QuantitativeAccuracyBandID
+TubularExternalComponent  →  SpatialArea.QuantitativeAccuracyBandID
+TubularExternalComponent  →  SpatialPoint.QuantitativeAccuracyBandID
 TubularUmbilical  →  SpatialArea.QuantitativeAccuracyBandID
 TubularUmbilical  →  SpatialPoint.QuantitativeAccuracyBandID
 UnsealedSurfaceFramework  →  SpatialArea.QuantitativeAccuracyBandID

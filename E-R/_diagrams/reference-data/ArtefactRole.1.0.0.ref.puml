@@ -62,6 +62,8 @@ PersistedCollection  →  Artefacts[].RoleID
 PlannedLithology  →  Artefacts[].RoleID
 ProcessedInSAR  →  Artefacts[].RoleID
 ReservoirCompartmentInterpretation  →  Artefacts[].RoleID
+ReservoirEstimatedVolumes  →  Artefacts[].RoleID
+ReservoirModelScenario  →  Artefacts[].RoleID
 RockFluidOrganizationInterpretation  →  Artefacts[].RoleID
 RockFluidUnitInterpretation  →  Artefacts[].RoleID
 RockImage  →  Artefacts[].RoleID
@@ -84,6 +86,7 @@ SubRepresentation  →  Artefacts[].RoleID
 TimeSeries  →  Artefacts[].RoleID
 TubularAssembly  →  Artefacts[].RoleID
 TubularComponent  →  Artefacts[].RoleID
+TubularExternalComponent  →  Artefacts[].RoleID
 TubularUmbilical  →  Artefacts[].RoleID
 UnsealedSurfaceFramework  →  Artefacts[].RoleID
 UnstructuredColumnLayerGridRepresentation  →  Artefacts[].RoleID

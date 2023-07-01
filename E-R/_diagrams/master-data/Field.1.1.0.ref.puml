@@ -1,0 +1,165 @@
+@startuml
+hide methods
+skinparam groupInheritance 2
+skinparam class {
+    ArrowColor Black
+    BorderColor Black
+    BackgroundColor<<master-data>> LightSalmon
+    BackgroundColor<<work-product-component>> Gold
+    BackgroundColor<<abstract>> LightSteelBlue
+    BackgroundColor<<dataset>> Ivory
+    BackgroundColor<<reference-data>> Turquoise
+    BackgroundColor<<Abstraction>> LightSkyBlue
+    BackgroundColor<<error>> Red
+    BackgroundColor<<Activity>> LightSkyBlue
+    BackgroundColor<<ReferenceType>> LightSkyBlue
+    BackgroundColor<<WorkProductComponent>> LightSkyBlue
+    BackgroundColor<<Project>> LightSkyBlue
+    BackgroundColor<<File>> LightSkyBlue
+    BackgroundColor<<FileCollection>> LightSkyBlue
+    BackgroundColor<<MasterData>> LightSkyBlue
+    BackgroundColor<<nested array>> WhiteSmoke
+    BackgroundColor<<nested>> WhiteSmoke
+    packageStyle rectangle
+}
+package "Field Referenced-by View" <<rectangle>>
+{
+class "<size:16>Field</size>" as Field <<master-data>>
+left to right direction
+class "Field" <<master-data>>
+package "abstract Entities" as Abstract <<frame>>
+{
+abstract "AbstractMaster" <<Abstraction>> {
+ActivityPlan  →  GeoContexts[].FieldID
+ActivityTemplate  →  GeoContexts[].FieldID
+ActivityTemplateArc  →  GeoContexts[].FieldID
+Agreement  →  GeoContexts[].FieldID
+BHARun  →  GeoContexts[].FieldID
+Basin  →  GeoContexts[].FieldID
+BoundaryFeature  →  GeoContexts[].FieldID
+CasingDesign  →  GeoContexts[].FieldID
+ConnectedSourceDataJob  →  GeoContexts[].FieldID
+ConnectedSourceRegistryEntry  →  GeoContexts[].FieldID
+Coring  →  GeoContexts[].FieldID
+EvaluationPlan  →  GeoContexts[].FieldID
+Field  →  GeoContexts[].FieldID
+FluidsProgram  →  GeoContexts[].FieldID
+FluidsReport  →  GeoContexts[].FieldID
+GeoPoliticalEntity  →  GeoContexts[].FieldID
+GeometricTargetSet  →  GeoContexts[].FieldID
+HoleSection  →  GeoContexts[].FieldID
+IsolatedInterval  →  GeoContexts[].FieldID
+ModelFeature  →  GeoContexts[].FieldID
+OperationsReport  →  GeoContexts[].FieldID
+Organisation  →  GeoContexts[].FieldID
+PerforationInterval  →  GeoContexts[].FieldID
+PerforationJob  →  GeoContexts[].FieldID
+PlannedCementJob  →  GeoContexts[].FieldID
+Play  →  GeoContexts[].FieldID
+Prospect  →  GeoContexts[].FieldID
+ReferenceLevel  →  GeoContexts[].FieldID
+Reservoir  →  GeoContexts[].FieldID
+ReservoirSegment  →  GeoContexts[].FieldID
+Rig  →  GeoContexts[].FieldID
+RigUtilization  →  GeoContexts[].FieldID
+Risk  →  GeoContexts[].FieldID
+RockSample  →  GeoContexts[].FieldID
+RockVolumeFeature  →  GeoContexts[].FieldID
+Seismic2DInterpretationSet  →  GeoContexts[].FieldID
+Seismic3DInterpretationSet  →  GeoContexts[].FieldID
+SeismicAcquisitionSurvey  →  GeoContexts[].FieldID
+SeismicProcessingProject  →  GeoContexts[].FieldID
+StorageFacility  →  GeoContexts[].FieldID
+SurveyProgram  →  GeoContexts[].FieldID
+Well  →  GeoContexts[].FieldID
+WellActivity  →  GeoContexts[].FieldID
+WellActivityProgram  →  GeoContexts[].FieldID
+WellBarrierElementTest  →  GeoContexts[].FieldID
+WellPlanningWell  →  GeoContexts[].FieldID
+WellPlanningWellbore  →  GeoContexts[].FieldID
+Wellbore  →  GeoContexts[].FieldID
+WellboreArchitecture  →  GeoContexts[].FieldID
+WellboreOpening  →  GeoContexts[].FieldID
+}
+abstract "AbstractWorkProductComponent" <<abstract>> {
+Activity  →  GeoContexts[].FieldID
+AquiferInterpretation  →  GeoContexts[].FieldID
+ColumnBasedTable  →  GeoContexts[].FieldID
+DataQuality  →  GeoContexts[].FieldID
+Document  →  GeoContexts[].FieldID
+EarthModelInterpretation  →  GeoContexts[].FieldID
+FaultInterpretation  →  GeoContexts[].FieldID
+FaultSystem  →  GeoContexts[].FieldID
+FluidBoundaryInterpretation  →  GeoContexts[].FieldID
+FormationIntegrityTest  →  GeoContexts[].FieldID
+GenericImage  →  GeoContexts[].FieldID
+GenericProperty  →  GeoContexts[].FieldID
+GenericRepresentation  →  GeoContexts[].FieldID
+GeoReferencedImage  →  GeoContexts[].FieldID
+GeobodyBoundaryInterpretation  →  GeoContexts[].FieldID
+GeobodyInterpretation  →  GeoContexts[].FieldID
+GeologicUnitOccurrenceInterpretation  →  GeoContexts[].FieldID
+GpGridRepresentation  →  GeoContexts[].FieldID
+GridConnectionSetRepresentation  →  GeoContexts[].FieldID
+HorizonInterpretation  →  GeoContexts[].FieldID
+IjkGridNumericalAquiferRepresentation  →  GeoContexts[].FieldID
+IjkGridRepresentation  →  GeoContexts[].FieldID
+LocalBoundaryFeature  →  GeoContexts[].FieldID
+LocalModelCompoundCrs  →  GeoContexts[].FieldID
+LocalModelFeature  →  GeoContexts[].FieldID
+LocalRockVolumeFeature  →  GeoContexts[].FieldID
+NotionalSeismicLine  →  GeoContexts[].FieldID
+PPFGDataset  →  GeoContexts[].FieldID
+PersistedCollection  →  GeoContexts[].FieldID
+PlannedLithology  →  GeoContexts[].FieldID
+ProcessedInSAR  →  GeoContexts[].FieldID
+ReservoirCompartmentInterpretation  →  GeoContexts[].FieldID
+ReservoirEstimatedVolumes  →  GeoContexts[].FieldID
+ReservoirModelScenario  →  GeoContexts[].FieldID
+RockFluidOrganizationInterpretation  →  GeoContexts[].FieldID
+RockFluidUnitInterpretation  →  GeoContexts[].FieldID
+RockImage  →  GeoContexts[].FieldID
+RockSampleAnalysis  →  GeoContexts[].FieldID
+SealedSurfaceFramework  →  GeoContexts[].FieldID
+SealedVolumeFramework  →  GeoContexts[].FieldID
+SeismicAcquisitionDocuments  →  GeoContexts[].FieldID
+SeismicBinGrid  →  GeoContexts[].FieldID
+SeismicFault  →  GeoContexts[].FieldID
+SeismicFieldTraceData  →  GeoContexts[].FieldID
+SeismicHorizon  →  GeoContexts[].FieldID
+SeismicLineGeometry  →  GeoContexts[].FieldID
+SeismicTraceData  →  GeoContexts[].FieldID
+SoilGasMonitoring  →  GeoContexts[].FieldID
+StratigraphicColumn  →  GeoContexts[].FieldID
+StratigraphicColumnRankInterpretation  →  GeoContexts[].FieldID
+StratigraphicUnitInterpretation  →  GeoContexts[].FieldID
+StructuralOrganizationInterpretation  →  GeoContexts[].FieldID
+SubRepresentation  →  GeoContexts[].FieldID
+TimeSeries  →  GeoContexts[].FieldID
+TubularAssembly  →  GeoContexts[].FieldID
+TubularComponent  →  GeoContexts[].FieldID
+TubularExternalComponent  →  GeoContexts[].FieldID
+TubularUmbilical  →  GeoContexts[].FieldID
+UnsealedSurfaceFramework  →  GeoContexts[].FieldID
+UnstructuredColumnLayerGridRepresentation  →  GeoContexts[].FieldID
+UnstructuredGridRepresentation  →  GeoContexts[].FieldID
+VelocityModeling  →  GeoContexts[].FieldID
+VoidageGroupInterpretation  →  GeoContexts[].FieldID
+WellLog  →  GeoContexts[].FieldID
+WellboreIntervalSet  →  GeoContexts[].FieldID
+WellboreMarkerSet  →  GeoContexts[].FieldID
+WellboreTrajectory  →  GeoContexts[].FieldID
+}
+}
+package "work-product-component Entities" as WorkProductComponent <<frame>>
+{
+class "ReservoirEstimatedVolumes" <<work-product-component>> {
+ParentObjectID
+}
+}
+"Abstract" -->  "Field"
+"WorkProductComponent" -->  "Field"
+abstract "AbstractMaster" <<Abstraction>>
+"Field" -right-|>  "AbstractMaster"
+}
+@enduml

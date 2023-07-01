@@ -1,6 +1,6 @@
 {
   "id": "namespace:master-data--BHARun:4ca984f6-dd40-473d-bd78-42494c8f948e",
-  "kind": "osdu:wks:master-data--BHARun:1.0.0",
+  "kind": "osdu:wks:master-data--BHARun:1.1.0",
   "version": 1635454824301,
   "legal": {
     "legaltags": [
@@ -233,12 +233,12 @@
               "Point": [
                 {
                   "ObservationMeasuredDepth": 1066.8,
-                  "Value": 8.466666666666668E-4,
+                  "Value": 0.0008466666666666668,
                   "ValueUnitID": "namespace:reference-data--UnitOfMeasure:m%2Fs:",
                   "PointsSources": [
                     {
                       "Name": "Manual Input",
-                      "Value": 8.466666666666668E-4,
+                      "Value": 0.0008466666666666668,
                       "ValueUnitID": "namespace:reference-data--UnitOfMeasure:m%2Fs:",
                       "Description": "Batch Input"
                     }
@@ -246,12 +246,12 @@
                 },
                 {
                   "ObservationMeasuredDepth": 2316.48,
-                  "Value": 8.466666666666668E-4,
+                  "Value": 0.0008466666666666668,
                   "ValueUnitID": "namespace:reference-data--UnitOfMeasure:m%2Fs:",
                   "PointsSources": [
                     {
                       "Name": "Manual Input",
-                      "Value": 8.466666666666668E-4,
+                      "Value": 0.0008466666666666668,
                       "ValueUnitID": "namespace:reference-data--UnitOfMeasure:m%2Fs:",
                       "Description": "Batch Input"
                     }
@@ -519,51 +519,81 @@
     {
       "kind": "Unit",
       "name": "m",
-      "persistableReference": "",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m\",\"baseMeasurement\":{\"ancestry\":\"L\",\"type\":\"UM\"},\"type\":\"UAD\"}",
       "propertyNames": [
-        "RunStartHoleMeasuredDepth",
-        "RunEndHoleMeasuredDepth",
-        "ObservationMeasuredDepth"
+        "RunParameterPlans[].RunStartHoleMeasuredDepth",
+        "RunParameterPlans[].RunEndHoleMeasuredDepth",
+        "RunParameterPlans[].OperationParameterPlan.TorqueOnBottomGroup.MaximumTorqueOnBottom.Point[].ObservationMeasuredDepth",
+        "RunParameterPlans[].OperationParameterPlan.TorqueOnBottomGroup.MinimumTorqueOnBottom.Point[].ObservationMeasuredDepth"
       ]
     },
     {
       "kind": "Unit",
       "name": "J",
-      "persistableReference": "",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:J:",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"J\",\"baseMeasurement\":{\"ancestry\":\"L2M/T2\",\"type\":\"UM\"},\"type\":\"UAD\"}",
       "propertyNames": [
-        "Value"
+        "RunParameterPlans[0].OperationParameterPlan.TorqueOnBottomGroup.MaximumTorqueOnBottom.Point[].Value",
+        "RunParameterPlans[0].OperationParameterPlan.TorqueOnBottomGroup.MaximumTorqueOnBottom.Point[].PointsSources[].Value",
+        "RunParameterPlans[0].OperationParameterPlan.TorqueOnBottomGroup.MinimumTorqueOnBottom.Point[].Value",
+        "RunParameterPlans[0].OperationParameterPlan.TorqueOnBottomGroup.MinimumTorqueOnBottom.Point[].PointsSources[].Value"
       ]
     },
     {
       "kind": "Unit",
       "name": "rad/s",
-      "persistableReference": "",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:rad%2Fs:",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"rad/s\",\"baseMeasurement\":{\"ancestry\":\"A/T\",\"type\":\"UM\"},\"type\":\"UAD\"}",
       "propertyNames": [
-        "Value"
+        "RunParameterPlans[0].OperationParameterPlan.RPMGroup.MaximumRPM.Point[].Value",
+        "RunParameterPlans[0].OperationParameterPlan.RPMGroup.MaximumRPM.Point[].PointsSources[].Value",
+        "RunParameterPlans[0].OperationParameterPlan.RPMGroup.MinimumRPM.Point[].Value",
+        "RunParameterPlans[0].OperationParameterPlan.RPMGroup.MinimumRPM.Point[].PointsSources[].Value",
+        "RunParameterPlans[0].OperationParameterPlan.RPMGroup.RecommendedRPM.Point[].Value",
+        "RunParameterPlans[0].OperationParameterPlan.RPMGroup.RecommendedRPM.Point[].PointsSources[].Value"
       ]
     },
     {
       "kind": "Unit",
       "name": "m/s",
-      "persistableReference": "",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m%2Fs:",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m/s\",\"baseMeasurement\":{\"ancestry\":\"L/T\",\"type\":\"UM\"},\"type\":\"UAD\"}",
       "propertyNames": [
-        "Value"
+        "RunParameterPlans[0].OperationParameterPlan.ROPGroup.MaximumROP.Point[].Value",
+        "RunParameterPlans[0].OperationParameterPlan.ROPGroup.MaximumROP.Point[].PointsSources[].Value",
+        "RunParameterPlans[0].OperationParameterPlan.ROPGroup.MinimumROP.Point[].Value",
+        "RunParameterPlans[0].OperationParameterPlan.ROPGroup.MinimumROP.Point[].PointsSources[].Value",
+        "RunParameterPlans[0].OperationParameterPlan.ROPGroup.RecommendedROP.Point[].Value",
+        "RunParameterPlans[0].OperationParameterPlan.ROPGroup.RecommendedROP.Point[].PointsSources[].Value"
       ]
     },
     {
       "kind": "Unit",
       "name": "N",
-      "persistableReference": "",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:N:",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"N\",\"baseMeasurement\":{\"ancestry\":\"LM/T2\",\"type\":\"UM\"},\"type\":\"UAD\"}",
       "propertyNames": [
-        "Value"
+        "RunParameterPlans[0].OperationParameterPlan.WOBGroup.MaximumWOB.Point[].Value",
+        "RunParameterPlans[0].OperationParameterPlan.WOBGroup.MaximumWOB.Point[].PointsSources[].Value",
+        "RunParameterPlans[0].OperationParameterPlan.WOBGroup.MinimumWOB.Point[].Value",
+        "RunParameterPlans[0].OperationParameterPlan.WOBGroup.MinimumWOB.Point[].PointsSources[].Value",
+        "RunParameterPlans[0].OperationParameterPlan.WOBGroup.RecommendedWOB.Point[].Value",
+        "RunParameterPlans[0].OperationParameterPlan.WOBGroup.RecommendedWOB.Point[].PointsSources[].Value"
       ]
     },
     {
       "kind": "Unit",
       "name": "m3/s",
-      "persistableReference": "",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m3%2Fs:",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m3/s\",\"baseMeasurement\":{\"ancestry\":\"L3/T\",\"type\":\"UM\"},\"type\":\"UAD\"}",
       "propertyNames": [
-        "Value"
+        "RunParameterPlans[0].OperationParameterPlan.FlowratePumpGroup.MaximumFlowratePump.Point[].Value",
+        "RunParameterPlans[0].OperationParameterPlan.FlowratePumpGroup.MaximumFlowratePump.Point[].PointsSources[].Value",
+        "RunParameterPlans[0].OperationParameterPlan.FlowratePumpGroup.MinimumFlowratePump.Point[].Value",
+        "RunParameterPlans[0].OperationParameterPlan.FlowratePumpGroup.MinimumFlowratePump.Point[].PointsSources[].Value",
+        "RunParameterPlans[0].OperationParameterPlan.FlowratePumpGroup.RecommendedFlowratePump.Point[].Value",
+        "RunParameterPlans[0].OperationParameterPlan.FlowratePumpGroup.RecommendedFlowratePump.Point[].PointsSources[].Value"
       ]
     }
   ]

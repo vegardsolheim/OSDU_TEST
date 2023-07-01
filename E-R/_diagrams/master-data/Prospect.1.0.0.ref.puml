@@ -75,6 +75,8 @@ Well  →  GeoContexts[].ProspectID
 WellActivity  →  GeoContexts[].ProspectID
 WellActivityProgram  →  GeoContexts[].ProspectID
 WellBarrierElementTest  →  GeoContexts[].ProspectID
+WellPlanningWell  →  GeoContexts[].ProspectID
+WellPlanningWellbore  →  GeoContexts[].ProspectID
 Wellbore  →  GeoContexts[].ProspectID
 WellboreArchitecture  →  GeoContexts[].ProspectID
 WellboreOpening  →  GeoContexts[].ProspectID
@@ -112,6 +114,8 @@ PersistedCollection  →  GeoContexts[].ProspectID
 PlannedLithology  →  GeoContexts[].ProspectID
 ProcessedInSAR  →  GeoContexts[].ProspectID
 ReservoirCompartmentInterpretation  →  GeoContexts[].ProspectID
+ReservoirEstimatedVolumes  →  GeoContexts[].ProspectID
+ReservoirModelScenario  →  GeoContexts[].ProspectID
 RockFluidOrganizationInterpretation  →  GeoContexts[].ProspectID
 RockFluidUnitInterpretation  →  GeoContexts[].ProspectID
 RockImage  →  GeoContexts[].ProspectID
@@ -134,6 +138,7 @@ SubRepresentation  →  GeoContexts[].ProspectID
 TimeSeries  →  GeoContexts[].ProspectID
 TubularAssembly  →  GeoContexts[].ProspectID
 TubularComponent  →  GeoContexts[].ProspectID
+TubularExternalComponent  →  GeoContexts[].ProspectID
 TubularUmbilical  →  GeoContexts[].ProspectID
 UnsealedSurfaceFramework  →  GeoContexts[].ProspectID
 UnstructuredColumnLayerGridRepresentation  →  GeoContexts[].ProspectID

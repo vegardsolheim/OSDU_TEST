@@ -40,7 +40,7 @@
       }
     },
     "UsingKinds": {
-      "osdu:wks:master-data--OperationsReport:1.2.0": [
+      "osdu:wks:master-data--OperationsReport:1.4.0": [
         {
           "Path": "data.BitRecord[].TypeBit",
           "SearchModeID": "partition-id:reference-data--DiscoverabilityBySearch:None:"

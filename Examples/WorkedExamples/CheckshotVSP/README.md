@@ -16,7 +16,7 @@
 ### Travel Time representations in a TZ curve
 
 In OSDU checkshots, time-depth curves are represented as
-[WellLog](../../../E-R/work-product-component/WellLog.1.3.0.md).
+[WellLog](../../../E-R/work-product-component/WellLog.1.4.0.md).
 
 ![TZ_types.png](Illustrations/TZ_types.PNG)
 
@@ -119,7 +119,7 @@ Search and Deliver
 ![VSP Seismic Model](Illustrations/VSP-Seismic-Model.png)
 
 Adding support for VSPs to the current seismic data model required these additions to
-[SeismicAcquisitionSurvey:1.2.0](../../../E-R/master-data/SeismicAcquisitionSurvey.1.3.0.md).
+[master-data--SeismicAcquisitionSurvey](../../../E-R/master-data/SeismicAcquisitionSurvey.1.4.0.md).
 
 - Source configuration array
   - SourceWellboreID
@@ -130,7 +130,7 @@ Adding support for VSPs to the current seismic data model required these additio
   - WellboreReceiverMinDepth
   - WellboreReceiverMaxDepth
 
-There are no changes to [SeismicTraceData](../../../E-R/work-product-component/SeismicTraceData.1.4.0.md).
+There are no changes to [SeismicTraceData](../../../E-R/work-product-component/SeismicTraceData.1.5.0.md).
 
 SeismicFieldNavigation can accommodate the navigation files containing source and receiver locations in formats
 including P1/90, and P1/11.
@@ -204,7 +204,7 @@ The initial model does not explicitly support the files used for DAS or microsei
 - Receiver configurations
   - The receivers were a downhole array tool with 8 3-component geophones, spaced at 15 m apart.
   - The group spacing describes the distance between a set-up of the receiver string and the next set-up.
-  - The `WellboreID` identifies the [wellbore](../../../E-R/master-data/Wellbore.1.3.0.md).
+  - The `WellboreID` identifies the [wellbore](../../../E-R/master-data/Wellbore.1.4.0.md).
 
   ### Loadable Example – Acme-1 Well
 

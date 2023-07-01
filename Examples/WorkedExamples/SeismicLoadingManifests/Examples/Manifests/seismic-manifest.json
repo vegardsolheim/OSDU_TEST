@@ -36,7 +36,7 @@
     "WorkProductComponents": [
       {
         "id": "surrogate-key:wpc-1",
-        "kind": "osdu:wks:work-product-component--SeismicTraceData:1.4.0",
+        "kind": "osdu:wks:work-product-component--SeismicTraceData:1.5.0",
         "acl": {
           "owners": [
             "someone@company.com"
@@ -58,7 +58,7 @@
             "kind": "Unit",
             "name": "m",
             "persistableReference": "{\"scaleOffset\":{\"scale\":1.0,\"offset\":0.0},\"symbol\":\"m\",\"baseMeasurement\":{\"ancestry\":\"L\",\"type\":\"UM\"},\"type\":\"USO\"}",
-            "coordinateReferenceSystemID": "partition-id:reference-data--UnitOfMeasure:m:",
+            "unitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
             "propertyNames": [
               "StartDepth",
               "EndDepth",
@@ -69,7 +69,7 @@
             "kind": "Unit",
             "name": "ms",
             "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":0.001,\"c\":1.0,\"d\":0.0},\"symbol\":\"ms\",\"baseMeasurement\":{\"ancestry\":\"T\",\"type\":\"UM\"},\"type\":\"UAD\"}",
-            "coordinateReferenceSystemID": "partition-id:reference-data--UnitOfMeasure:ms:",
+            "unitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:ms:",
             "propertyNames": [
               "StartTime",
               "EndTime"
@@ -79,7 +79,7 @@
             "kind": "Unit",
             "name": "m/s",
             "persistableReference": "{\"scaleOffset\":{\"scale\":1.0,\"offset\":0.0},\"symbol\":\"m/s\",\"baseMeasurement\":{\"ancestry\":\"L/T\",\"type\":\"UM\"},\"type\":\"USO\"}",
-            "coordinateReferenceSystemID": "partition-id:reference-data--UnitOfMeasure:m%2Fs:",
+            "unitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m%2Fs:",
             "propertyNames": [
               "ReplacementVelocity"
             ]
@@ -129,7 +129,7 @@
     "Datasets": [
       {
         "id": "surrogate-key:file-1",
-        "kind": "osdu:wks:dataset--FileCollection.SEGY:1.0.0",
+        "kind": "osdu:wks:dataset--FileCollection.SEGY:1.1.0",
         "acl": {
           "owners": [
             "someone@company.com"

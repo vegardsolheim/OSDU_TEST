@@ -1,6 +1,6 @@
 {
   "id": "namespace:master-data--FluidsProgram:5e053ae4-f03b-438e-bcfd-2a57d7665932",
-  "kind": "osdu:wks:master-data--FluidsProgram:1.0.0",
+  "kind": "osdu:wks:master-data--FluidsProgram:1.1.0",
   "version": 1635454822815,
   "legal": {
     "legaltags": [
@@ -67,8 +67,8 @@
                 "max": 80.0
               },
               "hthpFluidLoss": {
-                "min": 2.222222222222224E-9,
-                "max": 3.8888888888888926E-9
+                "min": 2.222222222222224e-09,
+                "max": 3.8888888888888926e-09
               },
               "electricalStability": {
                 "min": 500.0,
@@ -204,28 +204,31 @@
     {
       "kind": "Unit",
       "name": "m",
-      "persistableReference": "",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m\",\"baseMeasurement\":{\"ancestry\":\"L\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:",
       "propertyNames": [
-        "IntervalTopMeasuredDepth",
-        "IntervalBaseMeasuredDepth",
-        "startMd",
-        "endMd",
-        "md"
+        "FluidIntervals[].IntervalTopMeasuredDepth",
+        "FluidIntervals[].IntervalBaseMeasuredDepth",
+        "ExtensionProperties.drillingFluids[].startMd",
+        "ExtensionProperties.drillingFluids[].endMd",
+        "ExtensionProperties.drillingFluids[].fluidProperties[].md"
       ]
     },
     {
       "kind": "Unit",
       "name": "K",
-      "persistableReference": "",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"K\",\"baseMeasurement\":{\"ancestry\":\"K\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:K:",
       "propertyNames": [
-        "suctionTemperature",
-        "weightReferenceTemperature"
+        "ExtensionProperties.drillingFluids[].fluidProperties[].suctionTemperature",
+        "ExtensionProperties.drillingFluids[].fluidProperties[].weightReferenceTemperature"
       ]
     },
     {
       "kind": "Unit",
       "name": "kg/m3",
-      "persistableReference": "",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"kg/m3\",\"baseMeasurement\":{\"ancestry\":\"M/L3\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:kg%2Fm3:",
       "propertyNames": [
         "recommendation",
         "min",
@@ -237,7 +240,8 @@
     {
       "kind": "Unit",
       "name": "%",
-      "persistableReference": "",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":0.01,\"c\":1.0,\"d\":0.0},\"symbol\":\"%\",\"baseMeasurement\":{\"ancestry\":\"1\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:%25:",
       "propertyNames": [
         "recommendation",
         "min",
@@ -252,7 +256,8 @@
     {
       "kind": "Unit",
       "name": "m3/s",
-      "persistableReference": "",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m3/m3\",\"baseMeasurement\":{\"ancestry\":\"1\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m3%2Fm3:",
       "propertyNames": [
         "min",
         "max"
@@ -261,7 +266,8 @@
     {
       "kind": "Unit",
       "name": "V",
-      "persistableReference": "",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"V\",\"baseMeasurement\":{\"ancestry\":\"L2M/IT3\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:V:",
       "propertyNames": [
         "min",
         "max"
@@ -270,7 +276,8 @@
     {
       "kind": "Unit",
       "name": "Euc",
-      "persistableReference": "",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"Euc\",\"baseMeasurement\":{\"ancestry\":\"1\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:Euc:",
       "propertyNames": [
         "cuttingsDensity"
       ]
@@ -278,7 +285,8 @@
     {
       "kind": "Unit",
       "name": "m3",
-      "persistableReference": "",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m3\",\"baseMeasurement\":{\"ancestry\":\"L3\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m3:",
       "propertyNames": [
         "surfaceActiveVolume",
         "fluidVolumeFromPlant",

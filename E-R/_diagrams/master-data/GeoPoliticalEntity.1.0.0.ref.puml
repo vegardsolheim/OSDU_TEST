@@ -75,6 +75,8 @@ Well  →  GeoContexts[].GeoPoliticalEntityID
 WellActivity  →  GeoContexts[].GeoPoliticalEntityID
 WellActivityProgram  →  GeoContexts[].GeoPoliticalEntityID
 WellBarrierElementTest  →  GeoContexts[].GeoPoliticalEntityID
+WellPlanningWell  →  GeoContexts[].GeoPoliticalEntityID
+WellPlanningWellbore  →  GeoContexts[].GeoPoliticalEntityID
 Wellbore  →  GeoContexts[].GeoPoliticalEntityID
 WellboreArchitecture  →  GeoContexts[].GeoPoliticalEntityID
 WellboreOpening  →  GeoContexts[].GeoPoliticalEntityID
@@ -112,6 +114,8 @@ PersistedCollection  →  GeoContexts[].GeoPoliticalEntityID
 PlannedLithology  →  GeoContexts[].GeoPoliticalEntityID
 ProcessedInSAR  →  GeoContexts[].GeoPoliticalEntityID
 ReservoirCompartmentInterpretation  →  GeoContexts[].GeoPoliticalEntityID
+ReservoirEstimatedVolumes  →  GeoContexts[].GeoPoliticalEntityID
+ReservoirModelScenario  →  GeoContexts[].GeoPoliticalEntityID
 RockFluidOrganizationInterpretation  →  GeoContexts[].GeoPoliticalEntityID
 RockFluidUnitInterpretation  →  GeoContexts[].GeoPoliticalEntityID
 RockImage  →  GeoContexts[].GeoPoliticalEntityID
@@ -134,6 +138,7 @@ SubRepresentation  →  GeoContexts[].GeoPoliticalEntityID
 TimeSeries  →  GeoContexts[].GeoPoliticalEntityID
 TubularAssembly  →  GeoContexts[].GeoPoliticalEntityID
 TubularComponent  →  GeoContexts[].GeoPoliticalEntityID
+TubularExternalComponent  →  GeoContexts[].GeoPoliticalEntityID
 TubularUmbilical  →  GeoContexts[].GeoPoliticalEntityID
 UnsealedSurfaceFramework  →  GeoContexts[].GeoPoliticalEntityID
 UnstructuredColumnLayerGridRepresentation  →  GeoContexts[].GeoPoliticalEntityID

@@ -9,6 +9,7 @@ accuracies
 affine
 alkalinity
 amott
+analysed
 anhydrite
 anisotropy
 annulus
@@ -54,6 +55,7 @@ ccs
 cdpx
 cec
 cementer
+centralizers
 checkshot
 checkshots
 checksum
@@ -82,6 +84,7 @@ crsid
 csg
 csv
 ct
+cta
 ctg
 cts
 curation
@@ -142,6 +145,7 @@ enum
 enumerations
 env
 envisat
+epc
 epsg
 erathem
 erosional
@@ -186,6 +190,7 @@ h
 h2s
 haziness
 hb
+hdf
 herschel
 hexahedra
 hexahedral
@@ -199,6 +204,8 @@ hrs
 hse
 hthp
 hti
+html
+http
 https
 hv
 iadc
@@ -308,6 +315,8 @@ northing
 noscale
 npt
 ogc
+opc
+opengroup
 openhole
 optionally
 orig
@@ -358,6 +367,7 @@ preload
 prestack
 preventions
 prj
+prodml
 proj
 projjson
 prototyped
@@ -371,6 +381,7 @@ radarsat
 raster
 ravinement
 reamer
+recoverables
 regex
 reprojected
 resistivity
@@ -399,6 +410,7 @@ sarid
 scalability
 schemas
 schlumberger
+segb
 segd
 segy
 seismic2d
@@ -456,6 +468,7 @@ thr
 ths
 tif
 timestamp
+titlepage
 titration
 tl
 tls
@@ -479,6 +492,7 @@ tvdss
 twt
 uad
 uint
+uncompressed
 unconformable
 unconformity
 underbalance
@@ -551,6 +565,7 @@ x
 x000d
 xline
 xlot
+xml
 yp
 yyyy
 z

@@ -175,7 +175,7 @@ Guide.
 
 ## Cores (Coring)
 
-Please refer to the Core schema [documentation master-data--Coring:1.0.0](../../../E-R/master-data/Coring.1.0.0.md).
+Please refer to the Core schema [documentation master-data--Coring](../../../E-R/master-data/Coring.1.1.0.md).
 **_Important:_** A Coring record is **_either_** a conventional core **_or_** a sidewall core. This is easily identified
 by the root property name `ConventionalCoring` versus `SidewallCoring`.
 
@@ -621,7 +621,7 @@ In total 113 plugs were cut from the core slabs (see page 26 of the report).
 
 ### Plug 10A
 
-Please refer to the Core schema [documentation master-data--RockSample:1.0.0](../../../E-R/master-data/RockSample.1.0.0.md).
+Please refer to the Core schema [documentation master-data--RockSample:1.0.0](../../../E-R/master-data/RockSample.1.1.0.md).
 
 Currently, there is only one RockSample created, an arbitrary "plug" taken out of the inventory of plugs, see page 467
 in the report. The report does not identify a top and a bottom depth, neither a plug size. The `TopDepth`
@@ -726,7 +726,7 @@ and `BottomDepth` are set to the same value.
 
 In the report on page 597 the sidewall cores are described and page 634 has the routine core analysis. the following
 example record describes one (sample 22) of the 26 samples taken. Sidewall core samples are represented using the
-[documentation master-data--RockSample:1.0.0](../../../E-R/master-data/RockSample.1.0.0.md) schema.
+[documentation master-data--RockSample:1.0.0](../../../E-R/master-data/RockSample.1.1.0.md) schema.
 
 <details>
 
@@ -830,7 +830,7 @@ Here an example record for cuttings samples. The details are found in the KKS1 r
 worked example records for the interval 2415 to 2431 m. The samples are numbered, with 65 previous samples, starting at
 66. They are then suffixed with A,B,C,D depending on the destination (see page 18).
 
-Cuttings samples are represented using the [documentation master-data--RockSample:1.0.0](../../../E-R/master-data/RockSample.1.0.0.md)
+Cuttings samples are represented using the [documentation master-data--RockSample:1.0.0](../../../E-R/master-data/RockSample.1.1.0.md)
 schema. 4 example cuttings samples are provided, representing the interval 2415-2431, first in 3 5m intervals, then one
 1m interval :
 
@@ -1259,8 +1259,8 @@ Note, that the Cuttings 2420-2425 interval, Set D went into storage in Carlisle,
 ## Rock Sample Analyses
 
 The schema documentation for RockSampleAnalysis can be found
-[here](../../../E-R/work-product-component/RockSampleAnalysis.1.2.0.md). A rock sample analysis record captures an
-experiment made on a particular [RockSample](../../../E-R/master-data/RockSample.1.0.0.md). The analysis record
+[here](../../../E-R/work-product-component/RockSampleAnalysis.1.3.0.md). A rock sample analysis record captures an
+experiment made on a particular [RockSample](../../../E-R/master-data/RockSample.1.1.0.md). The analysis record
 **_refers_** to a sample (but it is an optional relationship).
 
 ### Routine Core Analysis
@@ -1271,7 +1271,7 @@ RCA for core plugs are found on pages 453. The analysis results in one record wi
 stress conditions.
 
 Cleaning and drying information (page 451) are captured in the activity parameters, which are governed by
-an [ActivityTemplate](../../../E-R/master-data/ActivityTemplate.1.0.0.md) record
+an [ActivityTemplate](../../../E-R/master-data/ActivityTemplate.1.1.0.md) record
 [tailored to RoutineCoreAnalysis](master-data/ActivityTemplate-RoutineCoreAnalysis-0001.json).
 
 <details>
@@ -1315,7 +1315,7 @@ an [ActivityTemplate](../../../E-R/master-data/ActivityTemplate.1.0.0.md) record
 
 In the example above, the embedded activity behavior is used to capture relevant information about the cleaning and
 drying. This is useful when this information is used in context of the analysis. Alternatively, a standalone
-[Activity](../../../E-R/work-product-component/Activity.1.3.0.md) record can record this information for the entire set
+[Activity](../../../E-R/work-product-component/Activity.1.4.0.md) record can record this information for the entire set
 of analyses with references to the analysis records. This option is not worked out.
 
 ##### General Information Plug 10A
@@ -1452,7 +1452,7 @@ of analyses with references to the analysis records. This option is not worked o
 Page 634 has the results for RCA for sidewall cores. Only one experiment with 1280 psi confining stress is available.
 
 Cleaning and drying information (page 631, 632) are captured in the activity parameters, which are governed by
-an [ActivityTemplate](../../../E-R/master-data/ActivityTemplate.1.0.0.md) record
+an [ActivityTemplate](../../../E-R/master-data/ActivityTemplate.1.1.0.md) record
 [tailored to RoutineCoreAnalysis](master-data/ActivityTemplate-RoutineCoreAnalysis-0001.json).
 
 <details>
@@ -1496,7 +1496,7 @@ an [ActivityTemplate](../../../E-R/master-data/ActivityTemplate.1.0.0.md) record
 
 In the example above, the embedded activity behavior is used to capture relevant information about the cleaning and
 drying. This is useful when this information is used in context of the analysis. Alternatively, a standalone
-[Activity](../../../E-R/work-product-component/Activity.1.3.0.md) record can record this information for the entire set
+[Activity](../../../E-R/work-product-component/Activity.1.4.0.md) record can record this information for the entire set
 of analyses with references to the analysis records. This option is not worked out.
 
 

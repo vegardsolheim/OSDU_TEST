@@ -126,7 +126,7 @@ class MainExampleGenerator(object):
             if arguments.s:
                 Utility.save_json(schema, p)
             app = AllSchemaProperties(schema)
-            generator = ExampleGenerator(schema, entity)
+            generator = self.__setup_generator(schema, entity)
             generator.generate()
             p = entity.replace('Generated', 'Examples')
             p = os.path.splitext(p)[0]
@@ -135,7 +135,7 @@ class MainExampleGenerator(object):
                 example = self.__replace_curly_variables(example)
                 Utility.save_json(example, path)
                 app.scan_record(example, path)
-                validator = ExampleValidator(schema, example)
+                validator = ExampleValidator(schema, example, context=path)
                 if validator.validate():
                     ItemsRequiringUpdates.done_with_required_update(ItemsRequiringUpdates.GENERATED_EXAMPLES,
                                                                     p + Constants.JSON_EXTENSION)
@@ -147,6 +147,15 @@ class MainExampleGenerator(object):
             Progress.increment_examples()
             Logger.stage_info_pop()
         Logger.stage_info_pop()
+
+    @staticmethod
+    def __setup_generator(schema, schema_id: str) -> ExampleGenerator:
+        suppress = False
+        if dependency := EntityDependencies().dependency_by_kind(Constants.get_kind(schema)):
+            suppress = Constants.SUPERSEDED_BY in dependency
+        generator = ExampleGenerator(schema, schema_id)
+        generator.suppress_warnings(suppress)
+        return  generator
 
     @classmethod
     def multi_record_validator(cls):
@@ -214,7 +223,8 @@ class MainExampleGenerator(object):
         record = self.__replace_curly_variables(record)
         self.__handle_surrogate_keys_dict(record)
         self.__match_generic_kind(schema, record)
-        validator = ExampleValidator(schema, record, self.__suppress_known_errors)
+        validator = ExampleValidator(schema, record, suppress_known_errors=self.__suppress_known_errors,
+                                     context=MainExampleGenerator.RECORD_IN_CONTEXT)
         if validator.validate():
             kind = EntityDependencies.determine_kind_from_json_record(record)
             kind = kind or ''
@@ -329,7 +339,7 @@ class MainExampleGenerator(object):
             for record in manifest.get(Constants.MANIFEST_REF_DATA, []):
                 cleaned = self.__replace_curly_variables(record)
                 MainExampleGenerator.__handle_surrogate_keys_dict(cleaned)
-                validator = ExampleValidator(schema, cleaned)
+                validator = ExampleValidator(schema, cleaned, context=p)
                 is_ok = validator.validate()
                 if not is_ok:
                     Logger.log_error_or_warning(MainExampleGenerator.VAL_ERROR.format(entity))

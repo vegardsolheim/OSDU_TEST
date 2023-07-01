@@ -1,6 +1,6 @@
 {
   "id": "namespace:reference-data--QualityDataRuleSet:QualityDataRuleSet2-2Rules",
-  "kind": "osdu:wks:reference-data--QualityDataRuleSet:2.0.0",
+  "kind": "osdu:wks:reference-data--QualityDataRuleSet:2.0.1",
   "version": 1562066009929332,
   "acl": {
     "owners": [
@@ -31,7 +31,7 @@
   },
   "meta": [],
   "data": {
-    "Name": "NEW Ruleset for osdu:wks:master-data--Wellbore:1.3.0",
+    "Name": "NEW Ruleset for osdu:wks:master-data--Wellbore:1.4.0",
     "DataRules": [
       {
         "DataRuleID": "namespace:reference-data--QualityDataRule:CompletenessRule3:",

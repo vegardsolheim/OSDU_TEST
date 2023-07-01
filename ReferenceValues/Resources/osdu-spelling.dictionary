@@ -1289,6 +1289,7 @@ blpr
 blrt
 blsh
 blueschist
+bluware
 bm
 bmaf
 bmav
@@ -2825,6 +2826,7 @@ datapages
 dataq
 datasets
 datasource
+dataspace
 datatracker
 datetime
 datn
@@ -2989,6 +2991,7 @@ ddmobqual
 ddmobrefprsrc
 ddmobrefpru
 ddmp
+ddms
 ddmu
 ddno
 ddperm
@@ -3389,6 +3392,7 @@ dnph
 dns
 dnsb
 dnt
+dnv
 dobra
 docb
 docu
@@ -4398,6 +4402,7 @@ etnfmc
 etnfmd
 etnm
 etod
+etp
 etpk
 etrf
 etrs
@@ -5425,6 +5430,7 @@ gdv
 gelasian
 gelation
 gellant
+gemoco
 genv
 geobiology
 geobody
@@ -12649,8 +12655,12 @@ sedco
 sedimentologist
 sedrt
 sedt
+sega
 segam
+segb
+segd
 segm
+segy
 seidel
 seismicstratigraphic
 seismogram

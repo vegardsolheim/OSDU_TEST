@@ -56,7 +56,7 @@ An object with properties that describe a specific person or other point-of-cont
 |DataGovernanceRoleTypeID &rarr; [DataGovernanceRoleType](../reference-data/DataGovernanceRoleType.1.0.0.md)| |string|optional|DataGovernanceRoleTypeID|The data governance role assigned to this contact if and only if the context has a data governance role (in context of TechnicalAssurance). The value is kept absent in all other cases.|<code>^[\w\-\.]+:reference-data\-\-DataGovernanceRoleType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [DataGovernanceRoleType](../reference-data/DataGovernanceRoleType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |WorkflowPersonaTypeID &rarr; [WorkflowPersonaType](../reference-data/WorkflowPersonaType.1.0.1.md)| |string|optional|WorkflowPersonaTypeID|The persona in context of workflows associated with this contact, as used in TechnicalAssurance.|<code>^[\w\-\.]+:reference-data\-\-WorkflowPersonaType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [WorkflowPersonaType](../reference-data/WorkflowPersonaType.1.0.1.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |Comment| |string|optional|Comment|Additional information about the contact|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|OrganisationID &rarr; [Organisation](../master-data/Organisation.1.1.0.md)| |string|optional|Organisation ID|Reference to the company the contact is associated with.|<code>^[\w\-\.]+:master-data\-\-Organisation:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Organisation](../master-data/Organisation.1.1.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|OrganisationID &rarr; [Organisation](../master-data/Organisation.1.2.0.md)| |string|optional|Organisation ID|Reference to the company the contact is associated with.|<code>^[\w\-\.]+:master-data\-\-Organisation:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Organisation](../master-data/Organisation.1.2.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |Name| |string|optional|Name|Name of the individual contact. Property may be left empty where it is inappropriate to provide personally identifiable information.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -67,6 +67,12 @@ An object with properties that describe a specific person or other point-of-cont
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Included by | [AbstractTechnicalAssurance.1.1.0](AbstractTechnicalAssurance.1.1.0.md) | Reviewers[] | many (as array) |  |
+| Included by | [AbstractTechnicalAssurance.1.2.0](AbstractTechnicalAssurance.1.2.0.md) | Reviewers[] | many (as array) |  |
+| Included by | [OperationsReport.1.3.0](../master-data/OperationsReport.1.3.0.md) | JobContact[] | many (as array) |  |
+| Included by | [OperationsReport.1.4.0](../master-data/OperationsReport.1.4.0.md) | JobContact[] | many (as array) |  |
+| Included by | [Risk.1.1.0](../master-data/Risk.1.1.0.md) | Preventions[].Responsibles[] | many (as array) |  |
+| Included by | [Risk.1.1.0](../master-data/Risk.1.1.0.md) | Mitigations[].Responsibles[] | many (as array) |  |
+| Included by | [Risk.1.1.0](../master-data/Risk.1.1.0.md) | RiskResponsibles[] | many (as array) |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

@@ -79,6 +79,8 @@ Well  →  SpatialLocation.SpatialParameterTypeID
 WellActivity  →  SpatialLocation.SpatialParameterTypeID
 WellActivityProgram  →  SpatialLocation.SpatialParameterTypeID
 WellBarrierElementTest  →  SpatialLocation.SpatialParameterTypeID
+WellPlanningWell  →  SpatialLocation.SpatialParameterTypeID
+WellPlanningWellbore  →  SpatialLocation.SpatialParameterTypeID
 Wellbore  →  SpatialLocation.SpatialParameterTypeID
 WellboreArchitecture  →  SpatialLocation.SpatialParameterTypeID
 WellboreOpening  →  SpatialLocation.SpatialParameterTypeID
@@ -164,6 +166,10 @@ ProcessedInSAR  →  SpatialArea.SpatialParameterTypeID
 ProcessedInSAR  →  SpatialPoint.SpatialParameterTypeID
 ReservoirCompartmentInterpretation  →  SpatialArea.SpatialParameterTypeID
 ReservoirCompartmentInterpretation  →  SpatialPoint.SpatialParameterTypeID
+ReservoirEstimatedVolumes  →  SpatialArea.SpatialParameterTypeID
+ReservoirEstimatedVolumes  →  SpatialPoint.SpatialParameterTypeID
+ReservoirModelScenario  →  SpatialArea.SpatialParameterTypeID
+ReservoirModelScenario  →  SpatialPoint.SpatialParameterTypeID
 RockFluidOrganizationInterpretation  →  SpatialArea.SpatialParameterTypeID
 RockFluidOrganizationInterpretation  →  SpatialPoint.SpatialParameterTypeID
 RockFluidUnitInterpretation  →  SpatialArea.SpatialParameterTypeID
@@ -208,6 +214,8 @@ TubularAssembly  →  SpatialArea.SpatialParameterTypeID
 TubularAssembly  →  SpatialPoint.SpatialParameterTypeID
 TubularComponent  →  SpatialArea.SpatialParameterTypeID
 TubularComponent  →  SpatialPoint.SpatialParameterTypeID
+TubularExternalComponent  →  SpatialArea.SpatialParameterTypeID
+TubularExternalComponent  →  SpatialPoint.SpatialParameterTypeID
 TubularUmbilical  →  SpatialArea.SpatialParameterTypeID
 TubularUmbilical  →  SpatialPoint.SpatialParameterTypeID
 UnsealedSurfaceFramework  →  SpatialArea.SpatialParameterTypeID

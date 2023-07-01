@@ -34,8 +34,14 @@ ConnectedSourceDataJob  →  ActivityStates[].ActivityStatusID
 ConnectedSourceDataJob  →  LastActivityState.ActivityStatusID
 ConnectedSourceRegistryEntry  →  ActivityStates[].ActivityStatusID
 ConnectedSourceRegistryEntry  →  LastActivityState.ActivityStatusID
+Seismic2DInterpretationSet  →  ActivityStates[].ActivityStatusID
+Seismic2DInterpretationSet  →  LastActivityState.ActivityStatusID
+Seismic3DInterpretationSet  →  ActivityStates[].ActivityStatusID
+Seismic3DInterpretationSet  →  LastActivityState.ActivityStatusID
 SeismicAcquisitionSurvey  →  ActivityStates[].ActivityStatusID
 SeismicAcquisitionSurvey  →  LastActivityState.ActivityStatusID
+SeismicProcessingProject  →  ActivityStates[].ActivityStatusID
+SeismicProcessingProject  →  LastActivityState.ActivityStatusID
 WellActivity  →  ActivityStates[].ActivityStatusID
 WellActivity  →  LastActivityState.ActivityStatusID
 }

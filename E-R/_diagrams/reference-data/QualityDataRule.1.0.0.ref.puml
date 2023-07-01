@@ -39,8 +39,8 @@ class "QualityDataRuleSet" <<reference-data>> {
 DataRules[].DataRuleID
 }
 }
-"Abstract" -->  "QualityDataRule" 
-"ReferenceData" -->  "QualityDataRule" 
+"Abstract" -->  "QualityDataRule"
+"ReferenceData" -->  "QualityDataRule"
 abstract "AbstractReferenceType" <<Abstraction>>
 "QualityDataRule" -right-|>  "AbstractReferenceType"
 }

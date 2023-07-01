@@ -1,6 +1,6 @@
 {
   "id": "partition-id:master-data--WellActivity:00532723-0d16-55cb-964e-cb9b6254e840",
-  "kind": "osdu:wks:master-data--WellActivity:1.1.0",
+  "kind": "osdu:wks:master-data--WellActivity:1.2.0",
   "version": 1562066009929332,
   "acl": {
     "owners": [

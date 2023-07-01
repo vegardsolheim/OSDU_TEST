@@ -8,12 +8,13 @@ from Scripts.Constants import Constants
 from Scripts.Utility import Utility
 from Scripts.Logger import FatalOsduComposerException
 from Scripts.Logger import Logger
-from Scripts.SemanticVersionComparison import SemanticVersionComparison
+from Scripts.EntityInfo import EntityInfo
 
 
 class EntityDependencies(object):
     ENTITY_DEPENDENCIES = None
     ENTITY_DEPENDENCIES_PATH = None
+    ED_DEPENDENCIES = 'dependencies'
     RELATIONS = 'relations'
     COMPOSITION = 'composition'
     RELATION = 'relation'
@@ -26,6 +27,11 @@ class EntityDependencies(object):
     CARDINALITY = 'cardinality'
     IS_DEPRECATED = 'isDeprecated'
     MAIN_DOMAIN = 'MainDomain'
+    # PreferredSchemaVersion keys
+    MAX_KIND_VER = 'MaximumKindVersion'
+    MIN_KIND_VER = 'MinimumKindVersion'
+    PRF_KIND_VER = 'PreferredKindVersion'
+    PREFERRED_MAJOR = 'IsPreferredMajorVersion'
 
     def __init__(self):
         if EntityDependencies.ENTITY_DEPENDENCIES is None:
@@ -44,17 +50,15 @@ class EntityDependencies(object):
         EntityDependencies.ENTITY_DEPENDENCIES = None
 
     @staticmethod
-    def group_type_for_entity_name(entity_name: str) -> Union[str, None]:
+    def group_type_for_entity_name(entity_name: str) -> list[str]:
         if not EntityDependencies.ENTITY_DEPENDENCIES:
             EntityDependencies()
-        return next(
-            (
-                value.get(EntityDependencies.ENTITY_GROUP)
-                for value in EntityDependencies.ENTITY_DEPENDENCIES.values()
-                if value.get(EntityDependencies.ENTITY_NAME, '') == entity_name
-            ),
-            None,
-        )
+        result = []
+        for value in EntityDependencies.ENTITY_DEPENDENCIES.values():
+            gt = value.get(EntityDependencies.ENTITY_GROUP)
+            if value.get(EntityDependencies.ENTITY_NAME, '') == entity_name and gt and gt not in result:
+                result.append(gt)
+        return result
 
     @staticmethod
     def dependency_file():
@@ -270,6 +274,13 @@ class EntityDependencies(object):
         return None
 
     @staticmethod
+    def entity_key_by_kind(kind: str) -> Union[str, None]:
+        parts = kind.split(':')
+        if len(parts) != 4:
+            return None
+        return f'{parts[2]}.{parts[3]}'
+
+    @staticmethod
     def entity_keys_given_file_name(path: str) -> Union[list[str]]:
         base_name = os.path.splitext(os.path.basename(path))[0]
         if base_name in EntityDependencies.ENTITY_DEPENDENCIES:
@@ -287,11 +298,113 @@ class EntityDependencies(object):
             if '*' in key or dep.get(EntityDependencies.ENTITY_GROUP, '') in [Constants.ABSTRACT, Constants.MANIFEST,
                                                                               Constants.DATA_COLLECTION]:
                 continue
+            if dep.get(Constants.DEPRECATED, False):
+                continue
             if (Constants.SUPERSEDED_BY_LATEST in dep and dep.get(Constants.SUPERSEDED_BY_LATEST) == key) or \
                         Constants.SUPERSEDED_BY_LATEST not in dep:
                 result[key] = {EntityDependencies.ENTITY_NAME: dep.get(EntityDependencies.ENTITY_NAME, ''),
-                               EntityDependencies.ENTITY_GROUP: dep.get(EntityDependencies.ENTITY_GROUP, '')}
+                               EntityDependencies.ENTITY_GROUP: dep.get(EntityDependencies.ENTITY_GROUP, ''),
+                               Constants.SYS_KIND: dep.get(Constants.SYS_KIND)}
         return [result[key] for key in sorted(result.keys(), key=str.casefold)]
+
+    @staticmethod
+    def preferred_schema_version_defaults(default=None) -> dict[dict]:
+        if default is None:
+            default = {}
+        if not EntityDependencies.ENTITY_DEPENDENCIES:
+            EntityDependencies()
+        for key, dep in EntityDependencies.ENTITY_DEPENDENCIES.items():
+            group_type = dep.get(EntityDependencies.ENTITY_GROUP, '')
+            if group_type in Constants.NO_SYSTEM_PROPERTIES_GROUP_TYPES and group_type != Constants.CONTENT:
+                continue
+            if kind := dep.get(Constants.SYS_KIND):
+                latest_version = EntityDependencies.ENTITY_DEPENDENCIES.get(dep.get(Constants.SUPERSEDED_BY_LATEST,''), {}).get(Constants.SYS_KIND, kind)
+                max_kind = ''
+                ei = EntityInfo.from_kind(kind)
+                major_v = ei.major_version
+                name = f'{kind.split(":")[2]} major version {major_v}'
+                major = f'{":".join(kind.split(":")[:-1])}:{major_v}.'
+                preferred_schema_version = default.get(major, {})
+                min_kind = preferred_schema_version.get(EntityDependencies.MIN_KIND_VER, '')
+                minor_v = ei.minor_version * 100000 + ei.patch_version
+                if superseded_kind := EntityDependencies.ENTITY_DEPENDENCIES.get(dep.get(Constants.SUPERSEDED_BY, ''),
+                                                                                 {}).get(Constants.SYS_KIND):
+                    s_ei = EntityInfo.from_kind(superseded_kind)
+                    if s_ei.major_version != major_v:
+                        EntityDependencies.__set_default_record(default, latest_version, major, major_v,
+                                                                kind, max_kind, min_kind, name)
+                        continue  # breaking changes, major version different
+                    s_minor_v = int(s_ei.minor_version) * 100000 + int(s_ei.patch_version)
+                    if s_minor_v > minor_v:
+                        max_kind = superseded_kind
+                if min_kind:
+                    m_ei = EntityInfo.from_kind(min_kind)
+                    if m_ei.major_version != major_v:
+                        EntityDependencies.__set_default_record(default, latest_version, major, major_v,
+                                                                kind, max_kind, min_kind, name)
+                        continue  # breaking changes, major version different
+                    m_minor_v = m_ei.minor_version * 100000 + m_ei.patch_version
+                    if minor_v < m_minor_v:
+                        min_kind = kind
+                EntityDependencies.__set_default_record(default, latest_version, major, major_v,
+                                                        kind, max_kind, min_kind, name)
+        return default
+
+    @staticmethod
+    def __set_default_record(default, latest_version, major, major_v, kind, max_kind, min_kind, name):
+        if not min_kind:
+            min_kind = kind
+        if not max_kind:
+            max_kind = kind
+        preferred_schema_version = {'Code': major, 'Name': name,
+                                    'Description': f'Minimum, maximum and preferred schema version ' 
+                                                   f'(also known as kind) for "{major}".',
+                                    EntityDependencies.PRF_KIND_VER: max_kind,
+                                    EntityDependencies.MAX_KIND_VER: max_kind,
+                                    EntityDependencies.MIN_KIND_VER: min_kind,
+                                    EntityDependencies.PREFERRED_MAJOR: EntityInfo.from_kind(
+                                        latest_version).major_version == major_v}
+        default[major] = preferred_schema_version
+
+    @staticmethod
+    def update_proposal_commands_for_fragment(fragment_to_update: str, increment='minor', status='Pending') -> list[str]:
+        key = f'{Constants.ABSTRACT}{Constants.SEPARATOR_UNESCAPED}{fragment_to_update}'
+        if not EntityDependencies.ENTITY_DEPENDENCIES:
+            EntityDependencies()
+        if key not in EntityDependencies.ENTITY_DEPENDENCIES:
+            return []
+        cmd = 'python ProposalGenerator.py -e {} -v {}'
+        if status != 'Pending':
+            cmd += f' -status {status}'
+        result = []
+        for et, dep in EntityDependencies.ENTITY_DEPENDENCIES.items():
+            if '*' in et or dep.get(EntityDependencies.ENTITY_GROUP, '') in \
+                        [Constants.MANIFEST, Constants.DATA_COLLECTION]:
+                continue
+            if dependencies := dep.get(EntityDependencies.ED_DEPENDENCIES):
+                is_latest_version = \
+                        (Constants.SUPERSEDED_BY_LATEST in dep and dep.get(Constants.SUPERSEDED_BY_LATEST) == et) or \
+                        Constants.SUPERSEDED_BY_LATEST not in dep
+                if fragment_to_update in dependencies and is_latest_version:
+                    kind = dep[Constants.SYS_KIND]
+                    ev = EntityInfo.from_kind(kind)
+                    if increment == 'major':
+                        ev.major_version = ev.major_version + 1
+                        ev.minor_version = 0
+                        ev.patch_version = 0
+                    elif increment == 'minor':
+                        ev.minor_version = ev.minor_version + 1
+                        ev.patch_version = 0
+                    else:
+                        ev.patch_version = ev.patch_version + 1
+                    incremented_sem_version = ev.version()
+                    command = cmd.format(et, incremented_sem_version)
+                    result.append(command)
+        print('\n\n')
+        print('\n'.join(result))
+        print('\n\n')
+        return result
+
 
     @staticmethod
     def list_superseded_kinds() -> list[str]:
@@ -306,7 +419,26 @@ class EntityDependencies(object):
                 result.append(dep.get(Constants.SYS_KIND, ''))
         return result
 
-
+    @staticmethod
+    def latest_superseded_minor_version_kind(kind: str) -> str:
+        result = kind
+        major = EntityInfo.from_kind(kind).major_version
+        if not EntityDependencies.ENTITY_DEPENDENCIES:
+            EntityDependencies()
+        if dep := EntityDependencies.dependency_by_kind(kind):
+            s_key = dep.get(Constants.SUPERSEDED_BY)
+            while s_key:
+                if n_dep := EntityDependencies.ENTITY_DEPENDENCIES.get(s_key):
+                    n_kind = n_dep.get(Constants.SYS_KIND)
+                    if n_kind:
+                        n_major = EntityInfo.from_kind(n_kind).major_version
+                        if n_major != major:
+                            return result
+                        result = n_kind
+                        s_key = n_dep.get(Constants.SUPERSEDED_BY)
+                    else:
+                        return result
+        return result
 
 
 class DomainAssociation(object):
@@ -414,3 +546,7 @@ class DomainAssociation(object):
     def __get_name_without_version(self, name: str) -> str:
         key = '.'.join(name.split('.')[:-3]) if name.count('.') >= 3 else name
         return self.lut.get(key)
+
+
+if __name__ == '__main__':
+    EntityDependencies.update_proposal_commands_for_fragment('AbstractWPCGroupType.1.1.0', status='Accepted')

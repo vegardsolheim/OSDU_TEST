@@ -8,6 +8,8 @@
 The purpose of this schema is best understood in the context of a columnar dataset: the AbstractReferencePropertyType describes a column in a columnar dataset by declaring its value type (number, string), a UnitQuantity if the value type is a number, a kind if the string value is actually a relationship to a e.g. reference-data type.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractReferencePropertyType:1.1.0`
 * Schema status: PUBLISHED
+* **Superseded by** &rarr; [`osdu:wks:AbstractReferencePropertyType:1.2.0`](AbstractReferencePropertyType.1.2.0.md)
+* **Migration Guide (M19)** [`osdu:wks:AbstractReferencePropertyType:1.1.0` &rarr; `osdu:wks:AbstractReferencePropertyType:1.2.0`](../../Guides/MigrationGuides/M19/abstract--AbstractReferencePropertyType.1.1.0.md)
 * **Migration Guide (M7)** [`osdu:wks:AbstractReferencePropertyType:1.0.0` &rarr; `osdu:wks:AbstractReferencePropertyType:1.1.0`](../../Guides/MigrationGuides/M07/AbstractReferencePropertyType.1.0.0.md)
 * Link to &rarr; Proposal workbook [AbstractReferencePropertyType.1.1.0.xlsx](../../Proposals/abstract/AbstractReferencePropertyType.1.1.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractReferencePropertyType.1.1.0.json](../../Authoring/abstract/AbstractReferencePropertyType.1.1.0.json)
@@ -78,6 +80,7 @@ The purpose of this schema is best understood in the context of a columnar datas
 | Included by | [ColumnBasedTableType.1.0.0](../reference-data/ColumnBasedTableType.1.0.0.md) | Columns[] | many (as array) |  |
 | Included by | [GenericProperty.1.0.0](../work-product-component/GenericProperty.1.0.0.md) | allOf | one |  |
 | Included by | [GenericProperty.1.1.0](../work-product-component/GenericProperty.1.1.0.md) | allOf | one |  |
+| Included by | [GenericProperty.1.2.0](../work-product-component/GenericProperty.1.2.0.md) | allOf | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

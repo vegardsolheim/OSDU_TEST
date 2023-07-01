@@ -149,7 +149,7 @@ units.
 It is recommended to use a namespace prefix to separate the definitions from future Energistics standard updates, which
 may add a conflicting definition. This mitigates the risk of data corruption.
 
-See also the Schema Usage Guide section [4.3 Ingestion, Mapping to Platform Unit of Measure Standard](../../../Guides/Chapters/04-FrameOfReference.md#43-ingestion-mapping-to-platform-unit-of-measure-standard).
+See also the Schema Usage Guide section [4.3 Ingestion, Mapping to Platform Unit of Measure Standard](../../../Guides/Chapters/04-FrameOfReference.md#44-ingestion-mapping-to-platform-unit-of-measure-standard).
 
 
 [Back to TOC](#TOC)

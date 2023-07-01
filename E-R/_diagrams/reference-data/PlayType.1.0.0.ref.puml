@@ -75,6 +75,8 @@ Well  →  GeoContexts[].GeoTypeID
 WellActivity  →  GeoContexts[].GeoTypeID
 WellActivityProgram  →  GeoContexts[].GeoTypeID
 WellBarrierElementTest  →  GeoContexts[].GeoTypeID
+WellPlanningWell  →  GeoContexts[].GeoTypeID
+WellPlanningWellbore  →  GeoContexts[].GeoTypeID
 Wellbore  →  GeoContexts[].GeoTypeID
 WellboreArchitecture  →  GeoContexts[].GeoTypeID
 WellboreOpening  →  GeoContexts[].GeoTypeID
@@ -112,6 +114,8 @@ PersistedCollection  →  GeoContexts[].GeoTypeID
 PlannedLithology  →  GeoContexts[].GeoTypeID
 ProcessedInSAR  →  GeoContexts[].GeoTypeID
 ReservoirCompartmentInterpretation  →  GeoContexts[].GeoTypeID
+ReservoirEstimatedVolumes  →  GeoContexts[].GeoTypeID
+ReservoirModelScenario  →  GeoContexts[].GeoTypeID
 RockFluidOrganizationInterpretation  →  GeoContexts[].GeoTypeID
 RockFluidUnitInterpretation  →  GeoContexts[].GeoTypeID
 RockImage  →  GeoContexts[].GeoTypeID
@@ -134,6 +138,7 @@ SubRepresentation  →  GeoContexts[].GeoTypeID
 TimeSeries  →  GeoContexts[].GeoTypeID
 TubularAssembly  →  GeoContexts[].GeoTypeID
 TubularComponent  →  GeoContexts[].GeoTypeID
+TubularExternalComponent  →  GeoContexts[].GeoTypeID
 TubularUmbilical  →  GeoContexts[].GeoTypeID
 UnsealedSurfaceFramework  →  GeoContexts[].GeoTypeID
 UnstructuredColumnLayerGridRepresentation  →  GeoContexts[].GeoTypeID

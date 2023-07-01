@@ -10,7 +10,8 @@ Phase of the value chain where the custom stratigraphic column has been produced
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
-* Reference value workbook [ValueChainStatusType.1.0.0.xlsx](../../ReferenceValues/Published/ValueChainStatusType.1.0.0.xlsx)
+* **Superseded by** &rarr; [`osdu:wks:reference-data--ValueChainStatusType:1.0.1`](ValueChainStatusType.1.0.1.md)
+* **Migration Guide (M18)** [`osdu:wks:reference-data--ValueChainStatusType:1.0.0` &rarr; `osdu:wks:reference-data--ValueChainStatusType:1.0.1`](../../Guides/MigrationGuides/M18/ValueChainStatusType.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-ValueChainStatusType.1.0.0.xlsx](../../Proposals/reference-data/schema-ValueChainStatusType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema ValueChainStatusType.1.0.0.json](../../Authoring/reference-data/ValueChainStatusType.1.0.0.json)
 * Link to &rarr; [Generated Schema ValueChainStatusType.1.0.0.json](../../Generated/reference-data/ValueChainStatusType.1.0.0.json)
@@ -94,7 +95,7 @@ Phase of the value chain where the custom stratigraphic column has been produced
 |_data.NameAlias[]_|_[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)_|_object_|_optional_|_AbstractAliasNames_|_Alternative names, including historical, by which this entity instance is/has been known. Fragment Description: A list of alternative names for an object.  The preferred name is in a separate, scalar property.  It may or may not be repeated in the alias list, though a best practice is to include it if the list is present, but to omit the list if there are no other names.  Note that the abstract entity is an array so the $ref to it is a simple property reference._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_nested_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.NameAlias[].AliasName|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)|string|optional|Alias Name|Alternative Name value of defined name type for an object.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.NameAlias[].AliasNameTypeID &rarr; [AliasNameType](AliasNameType.1.0.0.md)|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)|string|optional|Alias Name Type Id|A classification of alias names such as by role played or type of source, such as regulatory name, regulatory code, company code, international standard name, etc.|<code>^[\w\-\.]+:reference-data\-\-AliasNameType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [AliasNameType](AliasNameType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.NameAlias[].DefinitionOrganisationID &rarr; [StandardsOrganisation](StandardsOrganisation.1.0.0.md) &rarr; [Organisation](../master-data/Organisation.1.1.0.md)|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)|string|optional|Definition Organisation Id|The StandardsOrganisation (reference-data) or Organisation (master-data) that provided the name (the source).|<code>^[\w\-\.]+:(reference-data\-\-StandardsOrganisation&#124;master-data\-\-Organisation):[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [StandardsOrganisation](StandardsOrganisation.1.0.0.md) &rarr; [Organisation](../master-data/Organisation.1.1.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.NameAlias[].DefinitionOrganisationID &rarr; [StandardsOrganisation](StandardsOrganisation.1.0.0.md) &rarr; [Organisation](../master-data/Organisation.1.2.0.md)|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)|string|optional|Definition Organisation Id|The StandardsOrganisation (reference-data) or Organisation (master-data) that provided the name (the source).|<code>^[\w\-\.]+:(reference-data\-\-StandardsOrganisation&#124;master-data\-\-Organisation):[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [StandardsOrganisation](StandardsOrganisation.1.0.0.md) &rarr; [Organisation](../master-data/Organisation.1.2.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.NameAlias[].EffectiveDateTime|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)|string|optional|Effective Date Time|The date and time when an alias name becomes effective.|(No pattern)|date-time|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.NameAlias[].TerminationDateTime|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)|string|optional|Termination Date Time|The data and time when an alias name is no longer in effect.|(No pattern)|date-time|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.ID|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|External Identifier|Native identifier from a Master Data Management System or other trusted source external to OSDU - stored here in order to allow for multi-system connection and synchronization. If used, the "Source" property should identify that source system.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -127,20 +128,21 @@ Phase of the value chain where the custom stratigraphic column has been produced
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for ValueChainStatusType.1.0.0
+# Reference Values for ValueChainStatusType.1.0.1
 
+* **Note:** The example records refer to a newer schema version ValueChainStatusType.1.0.1.
 * Status: Published
 * Governance: FIXED
 * The table below shows all 4 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [ValueChainStatusType](../../ReferenceValues/Manifests/reference-data/FIXED/ValueChainStatusType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [ValueChainStatusType.1.0.0.xlsx](../../ReferenceValues/Published/ValueChainStatusType.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [ValueChainStatusType](../../ReferenceValues/Manifests/reference-data/FIXED/ValueChainStatusType.1.0.1.json).
+* Link to the reference value workbook for &rarr; [ValueChainStatusType.1.0.1.xlsx](../../ReferenceValues/Published/ValueChainStatusType.1.0.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--ValueChainStatusType:`|Code|Name|Alias|Description|NameAlias|AttributionRevision|(COMPANY: insert comment)|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|Exploration|Exploration|Exploration|-|Stratigraphic Column used in exploration phase|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:EQN:"<br>&nbsp;&nbsp;}<br>]|1|EQN|Workbook Published/ValueChainStatusType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
-|FieldDevelopment|FieldDevelopment|FieldDevelopment|-|Stratigraphic Column used in field development phase|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:EQN:"<br>&nbsp;&nbsp;}<br>]|1|EQN|Workbook Published/ValueChainStatusType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
-|LateLife|LateLife|LateLife|-|Stratigraphic Column used in field late life phase|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:EQN:"<br>&nbsp;&nbsp;}<br>]|1|EQN|Workbook Published/ValueChainStatusType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
-|Production|Production|Production|-|Stratigraphic Column used in field production phase|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:EQN:"<br>&nbsp;&nbsp;}<br>]|1|EQN|Workbook Published/ValueChainStatusType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
+|`id` with prefix `namespace:reference-data--ValueChainStatusType:`|Code|Name|Alias|Description|AttributionRevision|(COMPANY: insert comment)|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|Exploration|Exploration|Exploration|-|The item referring to this ValueChainStatusType is used in the exploration phase.|1|EQN|Workbook ReferenceValues/Published/ValueChainStatusType.1.0.1.xlsx; commit SHA 68d8651c.|2023-05-03T10:06:53+00:00|
+|FieldDevelopment|FieldDevelopment|Field Development|-|The item referring to this ValueChainStatusType is used in the development phase.|1|EQN|Workbook ReferenceValues/Published/ValueChainStatusType.1.0.1.xlsx; commit SHA 68d8651c.|2023-05-03T10:06:53+00:00|
+|LateLife|LateLife|Late Life|-|The item referring to this ValueChainStatusType is used in the late life phase.|1|EQN|Workbook ReferenceValues/Published/ValueChainStatusType.1.0.1.xlsx; commit SHA 68d8651c.|2023-05-03T10:06:53+00:00|
+|Production|Production|Production|-|The item referring to this ValueChainStatusType is used in the production phase.|1|EQN|Workbook ReferenceValues/Published/ValueChainStatusType.1.0.1.xlsx; commit SHA 68d8651c.|2023-05-03T10:06:53+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -153,16 +155,23 @@ Phase of the value chain where the custom stratigraphic column has been produced
 | Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
 | Referred to by | [AbstractTechnicalAssurance.1.1.0](../abstract/AbstractTechnicalAssurance.1.1.0.md) | AcceptableUsage[].ValueChainStatusTypeID | many (as array) |  |
 | Referred to by | [AbstractTechnicalAssurance.1.1.0](../abstract/AbstractTechnicalAssurance.1.1.0.md) | UnacceptableUsage[].ValueChainStatusTypeID | many (as array) |  |
+| Referred to by | [AbstractTechnicalAssurance.1.2.0](../abstract/AbstractTechnicalAssurance.1.2.0.md) | AcceptableUsage[].ValueChainStatusTypeID | many (as array) |  |
+| Referred to by | [AbstractTechnicalAssurance.1.2.0](../abstract/AbstractTechnicalAssurance.1.2.0.md) | UnacceptableUsage[].ValueChainStatusTypeID | many (as array) |  |
 | Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
+| Referred to by | [DataQuality.1.3.0](../work-product-component/DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
+| Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
 | Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
+| Referred to by | [GenericImage.1.2.0](../work-product-component/GenericImage.1.2.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [PersistedCollection.1.2.0](../work-product-component/PersistedCollection.1.2.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [StratigraphicColumn.1.0.0](../work-product-component/StratigraphicColumn.1.0.0.md) | ValueChainStatusType | one |  |
 | Referred to by | [StratigraphicColumn.1.1.0](../work-product-component/StratigraphicColumn.1.1.0.md) | ValueChainStatusType | one |  |
+| Referred to by | [StratigraphicColumn.1.2.0](../work-product-component/StratigraphicColumn.1.2.0.md) | ValueChainStatusType | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

@@ -1,0 +1,66 @@
+@startuml
+hide methods
+skinparam groupInheritance 2
+skinparam class {
+    ArrowColor Black
+    BorderColor Black
+    BackgroundColor<<master-data>> LightSalmon
+    BackgroundColor<<work-product-component>> Gold
+    BackgroundColor<<abstract>> LightSteelBlue
+    BackgroundColor<<dataset>> Ivory
+    BackgroundColor<<reference-data>> Turquoise
+    BackgroundColor<<Abstraction>> LightSkyBlue
+    BackgroundColor<<error>> Red
+    BackgroundColor<<Activity>> LightSkyBlue
+    BackgroundColor<<ReferenceType>> LightSkyBlue
+    BackgroundColor<<WorkProductComponent>> LightSkyBlue
+    BackgroundColor<<Project>> LightSkyBlue
+    BackgroundColor<<File>> LightSkyBlue
+    BackgroundColor<<FileCollection>> LightSkyBlue
+    BackgroundColor<<MasterData>> LightSkyBlue
+    BackgroundColor<<nested array>> WhiteSmoke
+    BackgroundColor<<nested>> WhiteSmoke
+    packageStyle rectangle
+}
+package "AbstractTechnicalAssurance Outgoing Relationships View" <<rectangle>>
+{
+abstract "<size:16>AbstractTechnicalAssurance</size>" as AbstractTechnicalAssurance <<abstract>>
+class "Organisation" <<master-data>>
+abstract "Reviewers[]" <<nested array>>
+"AbstractTechnicalAssurance" *-- "*" "Reviewers[]"
+"Reviewers[]" --> "1" "Organisation" : "OrganisationID"
+class "DataQuality" <<work-product-component>>
+abstract "AcceptableUsage[]" <<nested array>>
+"AbstractTechnicalAssurance" *-- "*" "AcceptableUsage[]"
+"AcceptableUsage[]" --> "1" "DataQuality" : "DataQualityID"
+abstract "UnacceptableUsage[]" <<nested array>>
+"AbstractTechnicalAssurance" *-- "*" "UnacceptableUsage[]"
+"UnacceptableUsage[]" --> "1" "DataQuality" : "DataQualityID"
+
+class "Reference Data Relationships" <<reference-data>> {
+==
+"data.AcceptableUsage[].DataQualityRuleSetID" → DataQualityRuleSet
+"data.AcceptableUsage[].QualityDataRuleSetID" → QualityDataRuleSet
+"data.AcceptableUsage[].ValueChainStatusTypeID" → ValueChainStatusType
+"data.AcceptableUsage[].WorkflowPersona" → WorkflowPersonaType
+"data.AcceptableUsage[].WorkflowPersonaTypeID" → WorkflowPersonaType
+"data.AcceptableUsage[].WorkflowUsage" → WorkflowUsageType
+"data.AcceptableUsage[].WorkflowUsageTypeID" → WorkflowUsageType
+==
+"data.Reviewers[].DataGovernanceRoleTypeID" → DataGovernanceRoleType
+"data.Reviewers[].RoleTypeID" → ContactRoleType
+"data.Reviewers[].WorkflowPersonaTypeID" → WorkflowPersonaType
+==
+"data.TechnicalAssuranceTypeID" → TechnicalAssuranceType
+==
+"data.UnacceptableUsage[].DataQualityRuleSetID" → DataQualityRuleSet
+"data.UnacceptableUsage[].QualityDataRuleSetID" → QualityDataRuleSet
+"data.UnacceptableUsage[].ValueChainStatusTypeID" → ValueChainStatusType
+"data.UnacceptableUsage[].WorkflowPersona" → WorkflowPersonaType
+"data.UnacceptableUsage[].WorkflowPersonaTypeID" → WorkflowPersonaType
+"data.UnacceptableUsage[].WorkflowUsage" → WorkflowUsageType
+"data.UnacceptableUsage[].WorkflowUsageTypeID" → WorkflowUsageType
+}
+"AbstractTechnicalAssurance" .up.> "Reference Data Relationships"
+}
+@enduml

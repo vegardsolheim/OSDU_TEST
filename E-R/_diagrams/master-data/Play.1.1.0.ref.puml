@@ -1,0 +1,158 @@
+@startuml
+hide methods
+skinparam groupInheritance 2
+skinparam class {
+    ArrowColor Black
+    BorderColor Black
+    BackgroundColor<<master-data>> LightSalmon
+    BackgroundColor<<work-product-component>> Gold
+    BackgroundColor<<abstract>> LightSteelBlue
+    BackgroundColor<<dataset>> Ivory
+    BackgroundColor<<reference-data>> Turquoise
+    BackgroundColor<<Abstraction>> LightSkyBlue
+    BackgroundColor<<error>> Red
+    BackgroundColor<<Activity>> LightSkyBlue
+    BackgroundColor<<ReferenceType>> LightSkyBlue
+    BackgroundColor<<WorkProductComponent>> LightSkyBlue
+    BackgroundColor<<Project>> LightSkyBlue
+    BackgroundColor<<File>> LightSkyBlue
+    BackgroundColor<<FileCollection>> LightSkyBlue
+    BackgroundColor<<MasterData>> LightSkyBlue
+    BackgroundColor<<nested array>> WhiteSmoke
+    BackgroundColor<<nested>> WhiteSmoke
+    packageStyle rectangle
+}
+package "Play Referenced-by View" <<rectangle>>
+{
+class "<size:16>Play</size>" as Play <<master-data>>
+left to right direction
+class "Play" <<master-data>>
+package "abstract Entities" as Abstract <<frame>>
+{
+abstract "AbstractMaster" <<Abstraction>> {
+ActivityPlan  →  GeoContexts[].PlayID
+ActivityTemplate  →  GeoContexts[].PlayID
+ActivityTemplateArc  →  GeoContexts[].PlayID
+Agreement  →  GeoContexts[].PlayID
+BHARun  →  GeoContexts[].PlayID
+Basin  →  GeoContexts[].PlayID
+BoundaryFeature  →  GeoContexts[].PlayID
+CasingDesign  →  GeoContexts[].PlayID
+ConnectedSourceDataJob  →  GeoContexts[].PlayID
+ConnectedSourceRegistryEntry  →  GeoContexts[].PlayID
+Coring  →  GeoContexts[].PlayID
+EvaluationPlan  →  GeoContexts[].PlayID
+Field  →  GeoContexts[].PlayID
+FluidsProgram  →  GeoContexts[].PlayID
+FluidsReport  →  GeoContexts[].PlayID
+GeoPoliticalEntity  →  GeoContexts[].PlayID
+GeometricTargetSet  →  GeoContexts[].PlayID
+HoleSection  →  GeoContexts[].PlayID
+IsolatedInterval  →  GeoContexts[].PlayID
+ModelFeature  →  GeoContexts[].PlayID
+OperationsReport  →  GeoContexts[].PlayID
+Organisation  →  GeoContexts[].PlayID
+PerforationInterval  →  GeoContexts[].PlayID
+PerforationJob  →  GeoContexts[].PlayID
+PlannedCementJob  →  GeoContexts[].PlayID
+Play  →  GeoContexts[].PlayID
+Prospect  →  GeoContexts[].PlayID
+ReferenceLevel  →  GeoContexts[].PlayID
+Reservoir  →  GeoContexts[].PlayID
+ReservoirSegment  →  GeoContexts[].PlayID
+Rig  →  GeoContexts[].PlayID
+RigUtilization  →  GeoContexts[].PlayID
+Risk  →  GeoContexts[].PlayID
+RockSample  →  GeoContexts[].PlayID
+RockVolumeFeature  →  GeoContexts[].PlayID
+Seismic2DInterpretationSet  →  GeoContexts[].PlayID
+Seismic3DInterpretationSet  →  GeoContexts[].PlayID
+SeismicAcquisitionSurvey  →  GeoContexts[].PlayID
+SeismicProcessingProject  →  GeoContexts[].PlayID
+StorageFacility  →  GeoContexts[].PlayID
+SurveyProgram  →  GeoContexts[].PlayID
+Well  →  GeoContexts[].PlayID
+WellActivity  →  GeoContexts[].PlayID
+WellActivityProgram  →  GeoContexts[].PlayID
+WellBarrierElementTest  →  GeoContexts[].PlayID
+WellPlanningWell  →  GeoContexts[].PlayID
+WellPlanningWellbore  →  GeoContexts[].PlayID
+Wellbore  →  GeoContexts[].PlayID
+WellboreArchitecture  →  GeoContexts[].PlayID
+WellboreOpening  →  GeoContexts[].PlayID
+}
+abstract "AbstractWorkProductComponent" <<abstract>> {
+Activity  →  GeoContexts[].PlayID
+AquiferInterpretation  →  GeoContexts[].PlayID
+ColumnBasedTable  →  GeoContexts[].PlayID
+DataQuality  →  GeoContexts[].PlayID
+Document  →  GeoContexts[].PlayID
+EarthModelInterpretation  →  GeoContexts[].PlayID
+FaultInterpretation  →  GeoContexts[].PlayID
+FaultSystem  →  GeoContexts[].PlayID
+FluidBoundaryInterpretation  →  GeoContexts[].PlayID
+FormationIntegrityTest  →  GeoContexts[].PlayID
+GenericImage  →  GeoContexts[].PlayID
+GenericProperty  →  GeoContexts[].PlayID
+GenericRepresentation  →  GeoContexts[].PlayID
+GeoReferencedImage  →  GeoContexts[].PlayID
+GeobodyBoundaryInterpretation  →  GeoContexts[].PlayID
+GeobodyInterpretation  →  GeoContexts[].PlayID
+GeologicUnitOccurrenceInterpretation  →  GeoContexts[].PlayID
+GpGridRepresentation  →  GeoContexts[].PlayID
+GridConnectionSetRepresentation  →  GeoContexts[].PlayID
+HorizonInterpretation  →  GeoContexts[].PlayID
+IjkGridNumericalAquiferRepresentation  →  GeoContexts[].PlayID
+IjkGridRepresentation  →  GeoContexts[].PlayID
+LocalBoundaryFeature  →  GeoContexts[].PlayID
+LocalModelCompoundCrs  →  GeoContexts[].PlayID
+LocalModelFeature  →  GeoContexts[].PlayID
+LocalRockVolumeFeature  →  GeoContexts[].PlayID
+NotionalSeismicLine  →  GeoContexts[].PlayID
+PPFGDataset  →  GeoContexts[].PlayID
+PersistedCollection  →  GeoContexts[].PlayID
+PlannedLithology  →  GeoContexts[].PlayID
+ProcessedInSAR  →  GeoContexts[].PlayID
+ReservoirCompartmentInterpretation  →  GeoContexts[].PlayID
+ReservoirEstimatedVolumes  →  GeoContexts[].PlayID
+ReservoirModelScenario  →  GeoContexts[].PlayID
+RockFluidOrganizationInterpretation  →  GeoContexts[].PlayID
+RockFluidUnitInterpretation  →  GeoContexts[].PlayID
+RockImage  →  GeoContexts[].PlayID
+RockSampleAnalysis  →  GeoContexts[].PlayID
+SealedSurfaceFramework  →  GeoContexts[].PlayID
+SealedVolumeFramework  →  GeoContexts[].PlayID
+SeismicAcquisitionDocuments  →  GeoContexts[].PlayID
+SeismicBinGrid  →  GeoContexts[].PlayID
+SeismicFault  →  GeoContexts[].PlayID
+SeismicFieldTraceData  →  GeoContexts[].PlayID
+SeismicHorizon  →  GeoContexts[].PlayID
+SeismicLineGeometry  →  GeoContexts[].PlayID
+SeismicTraceData  →  GeoContexts[].PlayID
+SoilGasMonitoring  →  GeoContexts[].PlayID
+StratigraphicColumn  →  GeoContexts[].PlayID
+StratigraphicColumnRankInterpretation  →  GeoContexts[].PlayID
+StratigraphicUnitInterpretation  →  GeoContexts[].PlayID
+StructuralOrganizationInterpretation  →  GeoContexts[].PlayID
+SubRepresentation  →  GeoContexts[].PlayID
+TimeSeries  →  GeoContexts[].PlayID
+TubularAssembly  →  GeoContexts[].PlayID
+TubularComponent  →  GeoContexts[].PlayID
+TubularExternalComponent  →  GeoContexts[].PlayID
+TubularUmbilical  →  GeoContexts[].PlayID
+UnsealedSurfaceFramework  →  GeoContexts[].PlayID
+UnstructuredColumnLayerGridRepresentation  →  GeoContexts[].PlayID
+UnstructuredGridRepresentation  →  GeoContexts[].PlayID
+VelocityModeling  →  GeoContexts[].PlayID
+VoidageGroupInterpretation  →  GeoContexts[].PlayID
+WellLog  →  GeoContexts[].PlayID
+WellboreIntervalSet  →  GeoContexts[].PlayID
+WellboreMarkerSet  →  GeoContexts[].PlayID
+WellboreTrajectory  →  GeoContexts[].PlayID
+}
+}
+"Abstract" -->  "Play"
+abstract "AbstractMaster" <<Abstraction>>
+"Play" -right-|>  "AbstractMaster"
+}
+@enduml

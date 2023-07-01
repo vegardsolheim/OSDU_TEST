@@ -75,6 +75,8 @@ Well  →  GeoContexts[].BasinID
 WellActivity  →  GeoContexts[].BasinID
 WellActivityProgram  →  GeoContexts[].BasinID
 WellBarrierElementTest  →  GeoContexts[].BasinID
+WellPlanningWell  →  GeoContexts[].BasinID
+WellPlanningWellbore  →  GeoContexts[].BasinID
 Wellbore  →  GeoContexts[].BasinID
 WellboreArchitecture  →  GeoContexts[].BasinID
 WellboreOpening  →  GeoContexts[].BasinID
@@ -112,6 +114,8 @@ PersistedCollection  →  GeoContexts[].BasinID
 PlannedLithology  →  GeoContexts[].BasinID
 ProcessedInSAR  →  GeoContexts[].BasinID
 ReservoirCompartmentInterpretation  →  GeoContexts[].BasinID
+ReservoirEstimatedVolumes  →  GeoContexts[].BasinID
+ReservoirModelScenario  →  GeoContexts[].BasinID
 RockFluidOrganizationInterpretation  →  GeoContexts[].BasinID
 RockFluidUnitInterpretation  →  GeoContexts[].BasinID
 RockImage  →  GeoContexts[].BasinID
@@ -134,6 +138,7 @@ SubRepresentation  →  GeoContexts[].BasinID
 TimeSeries  →  GeoContexts[].BasinID
 TubularAssembly  →  GeoContexts[].BasinID
 TubularComponent  →  GeoContexts[].BasinID
+TubularExternalComponent  →  GeoContexts[].BasinID
 TubularUmbilical  →  GeoContexts[].BasinID
 UnsealedSurfaceFramework  →  GeoContexts[].BasinID
 UnstructuredColumnLayerGridRepresentation  →  GeoContexts[].BasinID

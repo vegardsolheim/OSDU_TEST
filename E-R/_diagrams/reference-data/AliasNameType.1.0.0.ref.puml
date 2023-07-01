@@ -32,6 +32,8 @@ package "abstract Entities" as Abstract <<frame>>
 abstract "AbstractAliasNames" <<abstract>> {
 ActivityPlan  →  ProjectNames[].AliasNameTypeID
 BHARun  →  ProjectNames[].AliasNameTypeID
+ConnectedSourceDataJob  →  ProjectNames[].AliasNameTypeID
+ConnectedSourceRegistryEntry  →  ProjectNames[].AliasNameTypeID
 EvaluationPlan  →  ProjectNames[].AliasNameTypeID
 IsolatedInterval  →  FacilityNameAliases[].AliasNameTypeID
 Rig  →  FacilityNameAliases[].AliasNameTypeID
@@ -94,6 +96,8 @@ Well  →  NameAliases[].AliasNameTypeID
 WellActivity  →  NameAliases[].AliasNameTypeID
 WellActivityProgram  →  NameAliases[].AliasNameTypeID
 WellBarrierElementTest  →  NameAliases[].AliasNameTypeID
+WellPlanningWell  →  NameAliases[].AliasNameTypeID
+WellPlanningWellbore  →  NameAliases[].AliasNameTypeID
 Wellbore  →  NameAliases[].AliasNameTypeID
 WellboreArchitecture  →  NameAliases[].AliasNameTypeID
 WellboreOpening  →  NameAliases[].AliasNameTypeID
@@ -142,6 +146,9 @@ CorePreservationType  →  NameAlias[].AliasNameTypeID
 Currency  →  NameAlias[].AliasNameTypeID
 CurveSampleType  →  NameAlias[].AliasNameTypeID
 DataGovernanceRoleType  →  NameAlias[].AliasNameTypeID
+DataQualityRule  →  NameAlias[].AliasNameTypeID
+DataQualityRuleSet  →  NameAlias[].AliasNameTypeID
+DataQualityRuleStatus  →  NameAlias[].AliasNameTypeID
 DataRuleDimensionType  →  NameAlias[].AliasNameTypeID
 DataRulePurposeType  →  NameAlias[].AliasNameTypeID
 DepositionGeometryType  →  NameAlias[].AliasNameTypeID
@@ -235,6 +242,7 @@ PPFGCurveTransformModelType  →  NameAlias[].AliasNameTypeID
 ParameterKind  →  NameAlias[].AliasNameTypeID
 ParameterRole  →  NameAlias[].AliasNameTypeID
 ParameterType  →  NameAlias[].AliasNameTypeID
+ParentMatchingRuleSets  →  NameAlias[].AliasNameTypeID
 PerforationCentralizationMethodType  →  NameAlias[].AliasNameTypeID
 PerforationConveyedMethod  →  NameAlias[].AliasNameTypeID
 PerforationGunCarrierCategory  →  NameAlias[].AliasNameTypeID
@@ -258,6 +266,7 @@ PillarShapeType  →  NameAlias[].AliasNameTypeID
 PlayType  →  NameAlias[].AliasNameTypeID
 PlugType  →  NameAlias[].AliasNameTypeID
 PorosityMeasurementType  →  NameAlias[].AliasNameTypeID
+PreferredSchemaVersion  →  NameAlias[].AliasNameTypeID
 PressureMeasurementType  →  NameAlias[].AliasNameTypeID
 ProcessingParameterType  →  NameAlias[].AliasNameTypeID
 ProjectRole  →  NameAlias[].AliasNameTypeID
@@ -268,6 +277,8 @@ PropertyType  →  NameAlias[].AliasNameTypeID
 ProspectType  →  NameAlias[].AliasNameTypeID
 PumpOpType  →  NameAlias[].AliasNameTypeID
 QualitativeSpatialAccuracyType  →  NameAlias[].AliasNameTypeID
+QualityAssessmentMethod  →  NameAlias[].AliasNameTypeID
+QualityAssessmentState  →  NameAlias[].AliasNameTypeID
 QualityDataRule  →  NameAlias[].AliasNameTypeID
 QualityDataRuleSet  →  NameAlias[].AliasNameTypeID
 QuantitativeAccuracyBand  →  NameAlias[].AliasNameTypeID
@@ -275,6 +286,11 @@ ReasonTripType  →  NameAlias[].AliasNameTypeID
 ReferenceValueUpgradeLookUp  →  NameAlias[].AliasNameTypeID
 RepresentationRole  →  NameAlias[].AliasNameTypeID
 RepresentationType  →  NameAlias[].AliasNameTypeID
+ReservoirEstimatedVolumePropertyType  →  NameAlias[].AliasNameTypeID
+ReservoirEstimatedVolumeType  →  NameAlias[].AliasNameTypeID
+ReservoirSegmentType  →  NameAlias[].AliasNameTypeID
+ReservoirStatusType  →  NameAlias[].AliasNameTypeID
+ReservoirType  →  NameAlias[].AliasNameTypeID
 ResourceCurationStatus  →  NameAlias[].AliasNameTypeID
 ResourceLifecycleStatus  →  NameAlias[].AliasNameTypeID
 ResourceSecurityClassification  →  NameAlias[].AliasNameTypeID
@@ -341,13 +357,18 @@ TectonicSettingType  →  NameAlias[].AliasNameTypeID
 TestSubType  →  NameAlias[].AliasNameTypeID
 TestType  →  NameAlias[].AliasNameTypeID
 TrajectoryStationPropertyType  →  NameAlias[].AliasNameTypeID
+TubularAssemblyActivityType  →  NameAlias[].AliasNameTypeID
 TubularAssemblyStatusType  →  NameAlias[].AliasNameTypeID
 TubularAssemblyType  →  NameAlias[].AliasNameTypeID
 TubularComponentConnectionType  →  NameAlias[].AliasNameTypeID
 TubularComponentGrade  →  NameAlias[].AliasNameTypeID
 TubularComponentPinBoxType  →  NameAlias[].AliasNameTypeID
 TubularComponentType  →  NameAlias[].AliasNameTypeID
+TubularExtCompAttachMechanism  →  NameAlias[].AliasNameTypeID
+TubularExtCompAttachPattern  →  NameAlias[].AliasNameTypeID
+TubularExtCompType  →  NameAlias[].AliasNameTypeID
 TubularMaterialType  →  NameAlias[].AliasNameTypeID
+TubularSectionType  →  NameAlias[].AliasNameTypeID
 TubularUmbilicalServiceType  →  NameAlias[].AliasNameTypeID
 TubularUmbilicalType  →  NameAlias[].AliasNameTypeID
 UnitOfMeasure  →  NameAlias[].AliasNameTypeID
@@ -418,6 +439,8 @@ PersistedCollection  →  NameAliases[].AliasNameTypeID
 PlannedLithology  →  NameAliases[].AliasNameTypeID
 ProcessedInSAR  →  NameAliases[].AliasNameTypeID
 ReservoirCompartmentInterpretation  →  NameAliases[].AliasNameTypeID
+ReservoirEstimatedVolumes  →  NameAliases[].AliasNameTypeID
+ReservoirModelScenario  →  NameAliases[].AliasNameTypeID
 RockFluidOrganizationInterpretation  →  NameAliases[].AliasNameTypeID
 RockFluidUnitInterpretation  →  NameAliases[].AliasNameTypeID
 RockImage  →  NameAliases[].AliasNameTypeID
@@ -431,6 +454,7 @@ SeismicFieldTraceData  →  NameAliases[].AliasNameTypeID
 SeismicHorizon  →  NameAliases[].AliasNameTypeID
 SeismicLineGeometry  →  NameAliases[].AliasNameTypeID
 SeismicTraceData  →  NameAliases[].AliasNameTypeID
+SoilGasMonitoring  →  NameAliases[].AliasNameTypeID
 StratigraphicColumn  →  NameAliases[].AliasNameTypeID
 StratigraphicColumnRankInterpretation  →  NameAliases[].AliasNameTypeID
 StratigraphicUnitInterpretation  →  NameAliases[].AliasNameTypeID
@@ -439,6 +463,7 @@ SubRepresentation  →  NameAliases[].AliasNameTypeID
 TimeSeries  →  NameAliases[].AliasNameTypeID
 TubularAssembly  →  NameAliases[].AliasNameTypeID
 TubularComponent  →  NameAliases[].AliasNameTypeID
+TubularExternalComponent  →  NameAliases[].AliasNameTypeID
 TubularUmbilical  →  NameAliases[].AliasNameTypeID
 UnsealedSurfaceFramework  →  NameAliases[].AliasNameTypeID
 UnstructuredColumnLayerGridRepresentation  →  NameAliases[].AliasNameTypeID

@@ -142,7 +142,7 @@ the DDMSs can return the combination of the bounded and shared contexts on queri
 **Example WellPlanningWellbore**
 
 An example side-car type documentation is given in
-[`osdu:wks:master-data--WellPlanningWellbore:1.0.0`](../../E-R/master-data/WellPlanningWellbore.1.0.0.md).
+[`master-data--WellPlanningWellbore`](../../E-R/master-data/WellPlanningWellbore.1.1.0.md).
 
 The practicalities of defining side-car schemas are discussed in
 [Appendix C.3 SideCar](92-Proposals.md#appendix-c3-sidecar), the actual schema decoration is discussed below in
@@ -278,7 +278,7 @@ The scope of `x-osdu-relationship` is the tagged string property.
 </details>
 
 There are cases where a large number of entity types are permitted — the unconstrained part is omitted from the
-structure. An example can be found in [AbstractWPCGroupType](../../E-R/abstract/AbstractWPCGroupType.1.0.0.md), where
+structure. An example can be found in [AbstractWPCGroupType](../../E-R/abstract/AbstractWPCGroupType.1.2.0.md), where
 the `EntityType` property is omitted and any dataset group-type kinds are permitted:
 
 <details>
@@ -447,7 +447,7 @@ property name holding the relationship value.
 
 </details>
 
-For reference, here the documentation for [WellPlanningWellbore](../../E-R/master-data/WellPlanningWellbore.1.0.0.md),
+For reference, here the documentation for [WellPlanningWellbore](../../E-R/master-data/WellPlanningWellbore.1.1.0.md),
 which indicates the side-car status in the overview:
 
 ![SidecarDocumentationExample.png](Illustrations/90-Appendix/SidecarDocumentationExample.png)
@@ -503,6 +503,12 @@ A few more decorators are declared and in use. The full list is documented using
 [reference-data--OSUJsonExtensions](../../E-R/reference-data/OSDUJsonExtensions.1.0.0.md) catalog. Each of the tags is
 explained by `data.Description`. The scope of the value is given.
 
+Rarely used and not supported in the proposal templates is the `x-osdu-natural-key` tag. It is mainly used to identify
+the properties to derive reference-data record `id` from. In this case the tag value determines the priority, i.e., 0
+for `data.Code` means first choice, 1 for `data.Name` means second choice if the sources do not contain a value
+for `data.Code`. For reference-data OSDU then URL-encodes the values to create the record `id`s,
+see [6.1.1 Record `id`](06-LifecycleProperties.md#611-record-id).
+
 ---
 
 ## Appendix D.4 Schema Upgrade
@@ -540,6 +546,39 @@ feed the Schema Upgrade Service.
 
 A number of examples have been worked out in
 the [WorkedExamples/Upgrades](../../Examples/WorkedExamples/Upgrades/README.md).
+
+## Appendix D.5 Schema Version Management/Configuration
+
+With milestone M19 a reference value list is introduced, which allows the definition of:
+
+* `PreferredKindVersion` : _The preferred schema kind for the entity type. This expresses the desired kind by the
+  platform owner/operator. The kind may not be the latest kind registered with the Schema service._
+* `MinimumKindVersion`: _The minimum required schema kind for the entity type. This expresses the minimum required kind
+  by the platform owner/operator._
+* `MaximumKindVersion`: _The maximum or highest permitted schema kind for the entity type. Versions higher than the
+  maximum version kind are not accepted by the platform owner/operator._
+* `IsPreferredMajorVersion`: _In case of multiple major versions active simultaneously, this flag identifies the
+  preferred major schema version._
+
+> **Recommendation/Best Practice**
+>
+> * Applications and services should avoid hard-coding schema versions to include minor and patch versions. The schema
+    service guarantees that breaking schema changes like removed properties or changes to required properties are
+    rejected.
+> * Search queries should use wildcards for minor and patch version numbers.
+> * Nevertheless, platform owners/operators may want to constrain the usage of certain schema versions to achieve 
+>   * homogenous record kind usage or  
+>   * recognizing limitations or constraints by applications or services running on a given platform instance.
+
+This control is available via
+the [reference-data--PreferredSchemaVersion](../../E-R/reference-data/PreferredSchemaVersion.1.0.0.md).
+OSDU ships default reference value records
+in [this manifest](../../ReferenceValues/Manifests/reference-data/LOCAL/PreferredSchemaVersion.1.0.0.json). The list is
+under LOCAL governance and therefore only considered as example for local modification.
+
+'Good citizen' applications and services will query PreferredSchemaVersion and create Storage records with the preferred
+schema version (kind) or pay attention to the minimum and maximum schema version restrictions set up by the platform
+owner/operator.
 
 ---
 

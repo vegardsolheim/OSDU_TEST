@@ -75,6 +75,8 @@ Well  →  GeoContexts[].FieldID
 WellActivity  →  GeoContexts[].FieldID
 WellActivityProgram  →  GeoContexts[].FieldID
 WellBarrierElementTest  →  GeoContexts[].FieldID
+WellPlanningWell  →  GeoContexts[].FieldID
+WellPlanningWellbore  →  GeoContexts[].FieldID
 Wellbore  →  GeoContexts[].FieldID
 WellboreArchitecture  →  GeoContexts[].FieldID
 WellboreOpening  →  GeoContexts[].FieldID
@@ -112,6 +114,8 @@ PersistedCollection  →  GeoContexts[].FieldID
 PlannedLithology  →  GeoContexts[].FieldID
 ProcessedInSAR  →  GeoContexts[].FieldID
 ReservoirCompartmentInterpretation  →  GeoContexts[].FieldID
+ReservoirEstimatedVolumes  →  GeoContexts[].FieldID
+ReservoirModelScenario  →  GeoContexts[].FieldID
 RockFluidOrganizationInterpretation  →  GeoContexts[].FieldID
 RockFluidUnitInterpretation  →  GeoContexts[].FieldID
 RockImage  →  GeoContexts[].FieldID
@@ -134,6 +138,7 @@ SubRepresentation  →  GeoContexts[].FieldID
 TimeSeries  →  GeoContexts[].FieldID
 TubularAssembly  →  GeoContexts[].FieldID
 TubularComponent  →  GeoContexts[].FieldID
+TubularExternalComponent  →  GeoContexts[].FieldID
 TubularUmbilical  →  GeoContexts[].FieldID
 UnsealedSurfaceFramework  →  GeoContexts[].FieldID
 UnstructuredColumnLayerGridRepresentation  →  GeoContexts[].FieldID
@@ -146,7 +151,14 @@ WellboreMarkerSet  →  GeoContexts[].FieldID
 WellboreTrajectory  →  GeoContexts[].FieldID
 }
 }
+package "work-product-component Entities" as WorkProductComponent <<frame>>
+{
+class "ReservoirEstimatedVolumes" <<work-product-component>> {
+ParentObjectID
+}
+}
 "Abstract" -->  "Field"
+"WorkProductComponent" -->  "Field"
 abstract "AbstractMaster" <<Abstraction>>
 "Field" -right-|>  "AbstractMaster"
 }

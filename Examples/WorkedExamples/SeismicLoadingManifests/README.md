@@ -333,7 +333,7 @@ The activity instances can refer to an ActivityTemplate, which defines the expec
     "Datasets": [
       {
         "id": "surrogate-key:file-1",
-        "kind": "osdu:wks:dataset--FileCollection.SEGY:1.0.0",
+        "kind": "osdu:wks:dataset--FileCollection.SEGY:1.1.0",
         "acl": {
           "owners": [
             "someone@company.com"
@@ -444,7 +444,7 @@ The activity instances can refer to an ActivityTemplate, which defines the expec
     "WorkProductComponents": [
       {
         "id": "surrogate-key:wpc-1",
-        "kind": "osdu:wks:work-product-component--SeismicTraceData:1.4.0",
+        "kind": "osdu:wks:work-product-component--SeismicTraceData:1.5.0",
         "acl": {
           "owners": [
             "someone@company.com"
@@ -466,7 +466,7 @@ The activity instances can refer to an ActivityTemplate, which defines the expec
             "kind": "Unit",
             "name": "m",
             "persistableReference": "{\"scaleOffset\":{\"scale\":1.0,\"offset\":0.0},\"symbol\":\"m\",\"baseMeasurement\":{\"ancestry\":\"L\",\"type\":\"UM\"},\"type\":\"USO\"}",
-            "coordinateReferenceSystemID": "partition-id:reference-data--UnitOfMeasure:m:",
+            "unitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
             "propertyNames": [
               "StartDepth",
               "EndDepth",
@@ -477,7 +477,7 @@ The activity instances can refer to an ActivityTemplate, which defines the expec
             "kind": "Unit",
             "name": "ms",
             "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":0.001,\"c\":1.0,\"d\":0.0},\"symbol\":\"ms\",\"baseMeasurement\":{\"ancestry\":\"T\",\"type\":\"UM\"},\"type\":\"UAD\"}",
-            "coordinateReferenceSystemID": "partition-id:reference-data--UnitOfMeasure:ms:",
+            "unitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:ms:",
             "propertyNames": [
               "StartTime",
               "EndTime"
@@ -487,7 +487,7 @@ The activity instances can refer to an ActivityTemplate, which defines the expec
             "kind": "Unit",
             "name": "m/s",
             "persistableReference": "{\"scaleOffset\":{\"scale\":1.0,\"offset\":0.0},\"symbol\":\"m/s\",\"baseMeasurement\":{\"ancestry\":\"L/T\",\"type\":\"UM\"},\"type\":\"USO\"}",
-            "coordinateReferenceSystemID": "partition-id:reference-data--UnitOfMeasure:m%2Fs:",
+            "unitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m%2Fs:",
             "propertyNames": [
               "ReplacementVelocity"
             ]
@@ -596,7 +596,7 @@ Outcome (WorkProduct instance is omitted):
 ```json
 {
   "id": "partition-id:work-product-component--SeismicTraceData:1f855537-dea8-5b2a-a6d6-63fc9a0bbac1",
-  "kind": "osdu:wks:work-product-component--SeismicTraceData:1.4.0",
+  "kind": "osdu:wks:work-product-component--SeismicTraceData:1.5.0",
   "version": 1605873241000221,
   "acl": {
     "owners": [
@@ -623,7 +623,7 @@ Outcome (WorkProduct instance is omitted):
       "kind": "Unit",
       "name": "m",
       "persistableReference": "{\"scaleOffset\":{\"scale\":1.0,\"offset\":0.0},\"symbol\":\"m\",\"baseMeasurement\":{\"ancestry\":\"L\",\"type\":\"UM\"},\"type\":\"USO\"}",
-      "coordinateReferenceSystemID": "partition-id:reference-data--UnitOfMeasure:m:",
+      "unitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
       "propertyNames": [
         "StartDepth",
         "EndDepth",
@@ -634,7 +634,7 @@ Outcome (WorkProduct instance is omitted):
       "kind": "Unit",
       "name": "ms",
       "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":0.001,\"c\":1.0,\"d\":0.0},\"symbol\":\"ms\",\"baseMeasurement\":{\"ancestry\":\"T\",\"type\":\"UM\"},\"type\":\"UAD\"}",
-      "coordinateReferenceSystemID": "partition-id:reference-data--UnitOfMeasure:ms:",
+      "unitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:ms:",
       "propertyNames": [
         "StartTime",
         "EndTime"
@@ -644,7 +644,7 @@ Outcome (WorkProduct instance is omitted):
       "kind": "Unit",
       "name": "m/s",
       "persistableReference": "{\"scaleOffset\":{\"scale\":1.0,\"offset\":0.0},\"symbol\":\"m/s\",\"baseMeasurement\":{\"ancestry\":\"L/T\",\"type\":\"UM\"},\"type\":\"USO\"}",
-      "coordinateReferenceSystemID": "partition-id:reference-data--UnitOfMeasure:m%2Fs:",
+      "unitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m%2Fs:",
       "propertyNames": [
         "ReplacementVelocity"
       ]
@@ -656,11 +656,13 @@ Outcome (WorkProduct instance is omitted):
     "Datasets": [
       "partition-id:dataset--FileCollection.SEGY:eba9adc4-f274-4cea-9df8-abc9916bb4fd:"
     ],
-    "DDMSDatasets": ["urn://sddms-v4/openvds/c7b49f00-e6de-4992-9614-326a06876034"],
+    "DDMSDatasets": [
+      "urn://sddms-v4/openvds/c7b49f00-e6de-4992-9614-326a06876034"
+    ],
     "Artefacts": [
       {
         "RoleID": "partition-id:reference-data--ArtefactRole:OpenVDSDataSet:",
-        "ResourceKind": "osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.0.0",
+        "ResourceKind": "osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.1.0",
         "ResourceID": "partition-id:dataset--FileCollection.Bluware.OpenVDS:c7b49f00-e6de-4992-9614-326a06876034:"
       },
       {
@@ -893,7 +895,7 @@ Outcome (WorkProduct instance is omitted):
 ```json
 {
   "id": "partition-id:dataset--FileCollection.SEGY:eba9adc4-f274-4cea-9df8-abc9916bb4fd",
-  "kind": "osdu:wks:dataset--FileCollection.SEGY:1.0.0",
+  "kind": "osdu:wks:dataset--FileCollection.SEGY:1.1.0",
   "version": 1605860768554777,
   "acl": {
     "owners": [
@@ -1004,7 +1006,7 @@ Outcome (WorkProduct instance is omitted):
 ```json
 {
   "id": "partition-id:dataset--FileCollection.Bluware.OpenVDS:c7b49f00-e6de-4992-9614-326a06876034",
-  "kind": "osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.0.0",
+  "kind": "osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.1.0",
   "version": 1605832053000,
   "acl": {
     "owners": [
@@ -1203,10 +1205,10 @@ Example records:
 
 Here the schemas involved in this exercise:
 * [Manifest](../../../E-R/manifest/Manifest.1.0.0.md)
-* [SeismicTraceData](../../../E-R/work-product-component/SeismicTraceData.1.4.0.md)
-* [FileCollection.SEGY](../../../E-R/dataset/FileCollection.SEGY.1.0.0.md)
-* [FileCollection.Bluware.OVDS](../../../E-R/dataset/FileCollection.Bluware.OpenVDS.1.0.0.md)
-* [FileCollection.Slb.OpenZGY](../../../E-R/dataset/FileCollection.Slb.OpenZGY.1.0.0.md)
+* [SeismicTraceData](../../../E-R/work-product-component/SeismicTraceData.1.5.0.md)
+* [FileCollection.SEGY](../../../E-R/dataset/FileCollection.SEGY.1.1.0.md)
+* [FileCollection.Bluware.OVDS](../../../E-R/dataset/FileCollection.Bluware.OpenVDS.1.1.0.md)
+* [FileCollection.Slb.OpenZGY](../../../E-R/dataset/FileCollection.Slb.OpenZGY.1.1.0.md)
 
 ## Schema Usage Guide
 

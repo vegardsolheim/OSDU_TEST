@@ -46,6 +46,7 @@ PerforationJob  →  VerticalMeasurement.VerticalCRSID
 RockSample  →  VerticalMeasurement.VerticalCRSID
 RockSampleAnalysis  →  VerticalMeasurement.VerticalCRSID
 SeismicAcquisitionSurvey  →  VerticalMeasurement.VerticalCRSID
+SurveyProgram  →  VerticalMeasurement.VerticalCRSID
 TubularAssembly  →  VerticalMeasurement.VerticalCRSID
 Well  →  VerticalMeasurements[].VerticalCRSID
 WellLog  →  SeismicReferenceElevation.VerticalCRSID
@@ -148,6 +149,10 @@ WellActivityProgram  →  SpatialLocation.AsIngestedCoordinates.CoordinateRefere
 WellActivityProgram  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 WellBarrierElementTest  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
 WellBarrierElementTest  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+WellPlanningWell  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
+WellPlanningWell  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+WellPlanningWellbore  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
+WellPlanningWellbore  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 Wellbore  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
 Wellbore  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 WellboreArchitecture  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
@@ -336,6 +341,14 @@ ReservoirCompartmentInterpretation  →  SpatialArea.AsIngestedCoordinates.Coord
 ReservoirCompartmentInterpretation  →  SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 ReservoirCompartmentInterpretation  →  SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID
 ReservoirCompartmentInterpretation  →  SpatialPoint.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+ReservoirEstimatedVolumes  →  SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID
+ReservoirEstimatedVolumes  →  SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+ReservoirEstimatedVolumes  →  SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID
+ReservoirEstimatedVolumes  →  SpatialPoint.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+ReservoirModelScenario  →  SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID
+ReservoirModelScenario  →  SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+ReservoirModelScenario  →  SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID
+ReservoirModelScenario  →  SpatialPoint.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 RockFluidOrganizationInterpretation  →  SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID
 RockFluidOrganizationInterpretation  →  SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 RockFluidOrganizationInterpretation  →  SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID
@@ -424,6 +437,10 @@ TubularComponent  →  SpatialArea.AsIngestedCoordinates.CoordinateReferenceSyst
 TubularComponent  →  SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 TubularComponent  →  SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID
 TubularComponent  →  SpatialPoint.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+TubularExternalComponent  →  SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID
+TubularExternalComponent  →  SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+TubularExternalComponent  →  SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID
+TubularExternalComponent  →  SpatialPoint.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 TubularUmbilical  →  SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID
 TubularUmbilical  →  SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 TubularUmbilical  →  SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID

@@ -70,7 +70,11 @@ class ExcelProposalParser(object):
         print(f'Working with {self.current_workbook}')
         self.group_type = os.path.basename(os.path.dirname(self.current_xlsx))
         warnings.filterwarnings('ignore', category=UserWarning, module='openpyxl')
-        wb = openpyxl.load_workbook(filename=self.current_xlsx, data_only=True)
+        try:
+            wb = openpyxl.load_workbook(filename=self.current_xlsx, data_only=True)
+        except ValueError as err:
+            Logger.log_error_or_warning(f'Error reading {self.current_xlsx};\n   Exception: {str(err)}')
+            return
         main_entities = []
         self.named_objects = {}
         sheets = self.__get_sheets_to_process(wb)
@@ -816,7 +820,7 @@ class ProposalRecord(object):
             entities = ref_obj.split(Constants.WORKBOOK_ARRAY_SEPARATOR)
             for en in entities:
                 if gt := EntityDependencies.group_type_for_entity_name(en):
-                    gts.append(gt)
+                    gts.extend(gt)
                 else:
                     return Constants.WORKBOOK_ARRAY_SEPARATOR.join(['master-data', 'reference-data',
                                                                     'work-product-component', 'work-product',

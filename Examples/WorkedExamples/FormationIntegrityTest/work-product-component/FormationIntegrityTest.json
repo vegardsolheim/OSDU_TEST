@@ -1,6 +1,6 @@
 {
   "id": "partition-id:work-product-component--FormationIntegrityTest:ae8d8b82-24e4-5a0f-9377-10b729d7a96f",
-  "kind": "osdu:wks:work-product-component--FormationIntegrityTest:1.1.0",
+  "kind": "osdu:wks:work-product-component--FormationIntegrityTest:1.2.0",
   "version": 1562066009929332,
   "acl": {
     "owners": [
@@ -231,8 +231,8 @@
         ],
         "AcceptableUsage": [
           {
-            "WorkflowUsage": "partition-id:reference-data--WorkflowUsageType:Geomechanics:",
-            "WorkflowPersona": "partition-id:reference-data--WorkflowPersonaType:Petrophysicist:"
+            "WorkflowUsageTypeID": "partition-id:reference-data--WorkflowUsageType:Geomechanics:",
+            "WorkflowPersonaTypeID": "partition-id:reference-data--WorkflowPersonaType:Petrophysicist:"
           }
         ],
         "EffectiveDate": "2023-01-25",

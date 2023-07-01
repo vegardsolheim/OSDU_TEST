@@ -1,6 +1,6 @@
 {
   "id": "osdu:work-product-component--WellboreMarkerSet:019bf7c3-feb9-49e9-afb5-aa88a7175f3f",
-  "kind": "osdu:wks:work-product-component--WellboreMarkerSet:1.3.0",
+  "kind": "osdu:wks:work-product-component--WellboreMarkerSet:1.4.0",
   "version": 1635454827754,
   "legal": {
     "legaltags": [
@@ -76,9 +76,10 @@
     {
       "kind": "Unit",
       "name": "m",
-      "persistableReference": "",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m\",\"baseMeasurement\":{\"ancestry\":\"L\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:",
       "propertyNames": [
-        "MarkerSubSeaVerticalDepth"
+        "Markers[].MarkerSubSeaVerticalDepth"
       ]
     }
   ]

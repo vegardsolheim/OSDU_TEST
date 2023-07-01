@@ -1,6 +1,6 @@
 {
   "id": "partition-id:master-data--ActivityTemplate:ConnectedDataSourceJob-ActivityTemplate-001",
-  "kind": "osdu:wks:master-data--ActivityTemplate:1.0.0",
+  "kind": "osdu:wks:master-data--ActivityTemplate:1.1.0",
   "version": 1562066009929332,
   "acl": {
     "owners": [

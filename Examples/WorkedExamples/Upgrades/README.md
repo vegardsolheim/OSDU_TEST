@@ -234,7 +234,7 @@ indicates usage in arrays.
 {
   "data": {
     "UsingKinds": {
-      "osdu:wks:master-data--OperationsReport:1.2.0": [
+      "osdu:wks:master-data--OperationsReport:1.4.0": [
         {
           "Path": "data.BitRecord[].TypeBit",
           "SearchModeID": "partition-id:reference-data--DiscoverabilityBySearch:None:"
@@ -247,9 +247,9 @@ indicates usage in arrays.
 </details>
 
 `BitType` has been selected for its conciseness — other reference types with widespread usage will show as large arrays
-of potential usages. In this case the usage is limited to one single entity, `OperationReport`, which exists in version 
-1.0.0 and 1.1.0. The property nme is the same, located in the BitRecord array, see 
-[Well Execution](../WellExecution/README.md#operations-report-overview).
+of potential usages. In this case the usage is limited to one single entity, `OperationReport`, which exists in multiple 
+minor schema version variants; the example only lists the latest version. The property name is the same, located in the 
+BitRecord array, see [Well Execution](../WellExecution/README.md#operations-report-overview).
 
 [Back to TOC](#TOC)
 
@@ -311,7 +311,7 @@ designated for upgrade are found.
 {
   "data": {
     "UsingKinds": {
-      "osdu:wks:master-data--PlannedCementJob:1.1.0": [
+      "osdu:wks:master-data--PlannedCementJob:1.2.0": [
         {
           "Path": "data.CementStages[].CementingFluid.CementAdditives[].AdditiveTypeID",
           "SearchModeID": "partition-id:reference-data--DiscoverabilityBySearch:None:"
@@ -421,7 +421,7 @@ to place the `SupersededBy` value. This is done by looking up the ReferenceValue
 {
   "data": {
     "UsingKinds": {
-      "osdu:wks:master-data--PlannedCementJob:1.1.0": [
+      "osdu:wks:master-data--PlannedCementJob:1.2.0": [
         {
           "Path": "data.CementStages[].CementingFluid.CementAdditives[].AdditiveRoleID",
           "SearchModeID": "partition-id:reference-data--DiscoverabilityBySearch:None:"

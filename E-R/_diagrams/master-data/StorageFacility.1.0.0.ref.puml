@@ -35,6 +35,12 @@ RockSample  →  SampleStorageLocations[].StorageFacilityID
 }
 package "dataset Entities" as Dataset <<frame>>
 {
+class "FileCollection·SEGA" <<dataset>> {
+StorageFacilityID
+}
+class "FileCollection·SEGB" <<dataset>> {
+StorageFacilityID
+}
 class "FileCollection·SEGD" <<dataset>> {
 StorageFacilityID
 }

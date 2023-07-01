@@ -1,6 +1,6 @@
 {
   "id": "namespace:master-data--WellActivity:da97410e-b8fb-447e-848b-dbe88ca442b8",
-  "kind": "osdu:wks:master-data--WellActivity:1.1.0",
+  "kind": "osdu:wks:master-data--WellActivity:1.2.0",
   "version": 1635454823310,
   "legal": {
     "legaltags": [
@@ -24,7 +24,9 @@
     "WellID": "namespace:master-data--Well:920c7e6d-1e9f-496d-ba4f-fe5bf5503d57:",
     "WellActivityType": "namespace:reference-data--WellActivityType:DRO:",
     "WellActivityDescription": "Drill 'JORGE' exploration well to 8-1/2\" TD into Big Formation",
-    "WellActivityObjective": ["Dryhole Activities"],
+    "WellActivityObjective": [
+      "Dryhole Activities"
+    ],
     "EstimatedDuration": 60,
     "StartDateTime": "2023-01-15T17:30:00+0000",
     "EndDateTime": "2023-03-27T23:59:00+0000",

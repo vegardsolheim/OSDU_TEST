@@ -45,8 +45,15 @@ ShowProductTypeID
 TertiaryProductTypeID
 }
 }
-"MasterData" -->  "WellProductType" 
-"ReferenceData" -->  "WellProductType" 
+package "work-product-component Entities" as WorkProductComponent <<frame>>
+{
+class "ReservoirEstimatedVolumes" <<work-product-component>> {
+HydrocarbonTypeIDs[]
+}
+}
+"MasterData" -->  "WellProductType"
+"ReferenceData" -->  "WellProductType"
+"WorkProductComponent" -->  "WellProductType"
 abstract "AbstractReferenceType" <<Abstraction>>
 "WellProductType" -right-|>  "AbstractReferenceType"
 }

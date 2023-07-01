@@ -10,7 +10,7 @@ import functools
 from typing import Union, Any
 
 from Scripts.Constants import Constants
-from Scripts.Logger import Logger, FatalOsduComposerException
+from Scripts.Logger import Logger
 from Scripts.EntityInfo import EntityInfo
 from Scripts.Utility import Utility
 from Scripts.ChangeReport import ChangeReport
@@ -66,7 +66,6 @@ class OsduSchemaComposer(object):
         self.__nof_schemas = len(all_files)
         Progress.SCHEMAS_RANGE = 3 * self.__nof_schemas if arguments.speculative else 4 * self.__nof_schemas
         ExcelProposalParser(self.spell, arguments.force)
-        self.assert_file_name_uniqueness()
         self.entity_dependencies = {}
         self.example_matches = self.__get_fixed_example_matches()
         self.license_text = 'Error: License text not loaded'
@@ -385,7 +384,7 @@ class OsduSchemaComposer(object):
     def __add_super_classes(self):
         for value in Constants.ABSTRACTIONS.values():
             key = Constants.WILDCARD + value + Constants.WILDCARD
-            self.entity_dependencies[key] = {'dependencies': [],
+            self.entity_dependencies[key] = {EntityDependencies.ED_DEPENDENCIES: [],
                                              'inherited_from': [],
                                              EntityDependencies.RELATIONS: [],
                                              'entity_name': value,
@@ -400,7 +399,7 @@ class OsduSchemaComposer(object):
         self.__extract_side_car_info()
         self.__process(self.raw_schema, my_dependencies, my_relations, self.entity_info.entity_type)
         deprecated = self.raw_schema.get(Constants.DESCRIPTION, '').startswith(Constants.DEPRECATED)
-        self.entity_dependencies[self.entity_info.entity_version()] = {'dependencies': my_dependencies,
+        self.entity_dependencies[self.entity_info.entity_version()] = {EntityDependencies.ED_DEPENDENCIES: my_dependencies,
                                                                        'inherited_from': self.inherited_from,
                                                                        EntityDependencies.RELATIONS: my_relations,
                                                                        'entity_name': self.entity_info.entity_type,
@@ -931,34 +930,6 @@ class OsduSchemaComposer(object):
             Logger.log_error_or_warning(f'Warning: inconsistent group name in $id ({group_id}) and file name'
                                         f'({group_path}). The generated schema will use the file name derived group.')
 
-    @staticmethod
-    def assert_file_name_uniqueness():
-        all_files = Utility.find_files(Constants.AUTHORING_FOLDER, Constants.SCHEMA_ROOT)
-        unique_names = {}
-        for file in all_files:
-            ei = EntityInfo.from_path(file)
-            entity = ei.name_with_version()
-            if entity not in unique_names:
-                unique_names[entity] = []
-            unique_names[entity].append(file)
-        unique = True
-        for key, value in unique_names.items():
-            if len(value) > 1:
-                unique = OsduSchemaComposer.__check_whether_files_are_in_different_group_types(key, unique, value)
-        if not unique:
-            Logger.log_error_or_warning('Warning: entities should not exist in multiple folders.')
-
-    @staticmethod
-    def __check_whether_files_are_in_different_group_types(key, unique: bool, files: list[str]) -> bool:
-        # check whether the files are in different folders (=group-types)
-        group_type = None
-        for file in files:
-            ei = EntityInfo.from_path(file)
-            gt = ei.group_type
-            unique = unique and gt == group_type
-            if gt != group_type:
-                Logger.log_error_or_warning(f"Warning: {key} in {', '.join(files)}")
-        return unique
 
     def __decorate_relationships(self, schema):
         if isinstance(schema, dict):
@@ -1118,7 +1089,7 @@ class OsduSchemaComposer(object):
 
     @staticmethod
     def __is_reference_data_type(dependency: dict) -> bool:
-        dep = dependency.get('dependencies', [])
+        dep = dependency.get(EntityDependencies.ED_DEPENDENCIES, [])
         return any(d.startswith('AbstractReferenceType') for d in dep)
 
     def __check_and_record_reference_value_dependencies(self):

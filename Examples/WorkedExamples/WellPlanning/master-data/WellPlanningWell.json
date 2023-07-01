@@ -1,6 +1,6 @@
 {
   "id": "namespace:master-data--WellPlanningWell:wp_well_920c7e6d-1e9f-496d-ba4f-fe5bf5503d57",
-  "kind": "osdu:wks:master-data--WellPlanningWell:1.0.0",
+  "kind": "osdu:wks:master-data--WellPlanningWell:1.1.0",
   "version": 1635454816060,
   "legal": {
     "legaltags": [
@@ -86,10 +86,11 @@
     {
       "kind": "Unit",
       "name": "m",
-      "persistableReference": "",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m\",\"baseMeasurement\":{\"ancestry\":\"L\",\"type\":\"UM\"},\"type\":\"UAD\"}",
       "propertyNames": [
-        "GroundElevation",
-        "VerticalMeasurement"
+        "ExtensionProperties.GroundElevation",
+        "ExtensionProperties.VerticalMeasurement"
       ]
     }
   ]

@@ -23,10 +23,11 @@ from Scripts.UserGuide import ValidateInternalLinks, Glossary, UsageGuide
 from Scripts.Utility import Utility
 from Scripts.MarkdownJsonFragmentMerger import MarkdownJsonFragmentMerger
 from Scripts.GenerateProposedReferenceValueWorkbooks import GenerateProposedReferenceValueWorkbooks
+from Scripts.PreferredSchemaVersion import PreferredSchemaVersion
 from Scripts.ReferenceDataOrphanCheck import ReferenceDataOrphanCheck
 from Scripts.SchemaUpgradeConfiguration import SchemaUpgradeConfiguration, SchemaUpgradeReferenceCatalog
 from Scripts.SchemaUpgradeConfigurationTester import SchemaUpgradeTester
-from Scripts.ManifestGenerator import ManifestGenerator
+from Scripts.ManifestGenerator import ManifestGenerator, WorkbookReader
 from Scripts.SchemaServiceBootstrapper import SchemaServiceBootstrapper
 from Scripts.ItemsRequiringUpdates import ItemsRequiringUpdates
 
@@ -255,6 +256,9 @@ class ProposalSelector(wx.Dialog):
         new_v = self.version.split('.')
         if len(old_v) != 3 or len(new_v) != 3:
             return False
+        for i, v in enumerate(old_v):
+            if not v.isdigit() or not new_v[i].isdigit():
+                return False
         return (
             int(old_v[0]) < int(new_v[0])
             or (int(old_v[0]) == int(new_v[0]) and int(old_v[1]) < int(new_v[1]))
@@ -463,6 +467,13 @@ class OsduApp(wx.Frame):
                 'schemas, which have not been superseded by higher versions.'
         m_widget = functions_menu.Append(wx.ID_ANY, label, c_hlp)
         self.__populate_widget_function_lookup(m_widget, self.__report_active_entities,
+                                               f'Function "{label}"\n{c_hlp}')
+
+        label = 'Update PreferredSchemaVersions.1.0.0 with defaults'
+        c_hlp = 'Create default content for osdu:wks:reference-data--PreferredSchemaVersions:1.0.0 ' \
+                'with preferred (latest), maximum (latest) and minimum schema version numbers.'
+        m_widget = functions_menu.Append(wx.ID_ANY, label, c_hlp)
+        self.__populate_widget_function_lookup(m_widget, self.__report_active_entities_preferred,
                                                f'Function "{label}"\n{c_hlp}')
 
         label = 'Report all superseded entities'
@@ -832,6 +843,10 @@ class OsduApp(wx.Frame):
         Logger.WIDGET.AppendText('\n'.join(lns))
 
     @staticmethod
+    def __report_active_entities_preferred(mid):
+        PreferredSchemaVersion()
+
+    @staticmethod
     def __report_superseded_types(mid):
         EntityDependencies.reset()
         EntityDependencies()
@@ -854,16 +869,18 @@ class OsduApp(wx.Frame):
             text = json.dumps(Utility.load_json(path))
             for kind in kinds:
                 dep = EntityDependencies.dependency_by_kind(kind)
-                superseded_key = dep.get(Constants.SUPERSEDED_BY_LATEST, '')
-                new_md = f'/{superseded_key.split(Constants.SEPARATOR_UNESCAPED)[-1]}.md'
-                old_md = f'/{kind.split(Constants.SEPARATOR_UNESCAPED)[-1].replace(":", ".")}.md'
+                superseded = EntityDependencies.latest_superseded_minor_version_kind(kind)
+                if superseded == kind:  #no action required
+                    continue
+                superseded_key = EntityDependencies.entity_key_by_kind(superseded)
+                kind_key = EntityDependencies.entity_key_by_kind(kind)
+                new_md = f'{superseded_key.replace(Constants.SEPARATOR_UNESCAPED, "/")}.md'
+                old_md = f'{kind_key.replace(Constants.SEPARATOR_UNESCAPED, "/")}.md'
                 md_refs[old_md] = new_md
                 if kind in text:
-                    if superseded := EntityDependencies.ENTITY_DEPENDENCIES.get(superseded_key, {}).get(
-                            Constants.SYS_KIND):
-                        lns.append(f'{path}: refers to {kind}, replaced by {superseded}')
-                        text = text.replace(kind, superseded)
-                        Utility.save_json(json.loads(text), path)
+                    lns.append(f'{path}: refers to {kind}, replaced by {superseded}')
+                    text = text.replace(kind, superseded)
+                    Utility.save_json(json.loads(text), path)
         for folders in [Constants.WORKED_EXAMPLES_FOLDER, UsageGuide.GUIDE_CHAPTERS]:
             OsduApp.__rework_md_version_references(folders, md_refs, lns)
         Logger.WIDGET.AppendText('\n'.join(lns))
@@ -940,13 +957,16 @@ class OsduApp(wx.Frame):
             self.__log_a_message(f'\n{message}')
 
     def __run_manifest_generator_community_compare(self):
-        Logger.stage_info_push('Comparing reference values with Community repo')
-        path = os.path.join(self.paired_repos.get_community_mirror(), Constants.REFERENCE_VALUES)
-        args = ManifestGenerator.external_arguments()
-        args.report_community = path
-        ManifestGenerator(args)
-        result = f'Output to the following JSON file:\n{ManifestGenerator.CHANGE_DETAILS_PATH}.'
-        Logger.stage_info_pop()
+        if mirror := self.paired_repos.get_community_mirror():
+            Logger.stage_info_push('Comparing reference values with Community repo')
+            path = os.path.join(mirror, Constants.REFERENCE_VALUES)
+            args = ManifestGenerator.external_arguments()
+            args.report_community = path
+            ManifestGenerator(args)
+            result = f'Output to the following JSON file:\n{ManifestGenerator.CHANGE_DETAILS_PATH}.'
+            Logger.stage_info_pop()
+        else:
+            result = 'No comparison possible. No path to the "Local OSDU Community Mirror Repository" selected.'
         return result
 
     def __schema_generator_arguments(self) -> argparse.Namespace:

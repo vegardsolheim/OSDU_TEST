@@ -75,6 +75,8 @@ Well  →  GeoContexts[].PlayID
 WellActivity  →  GeoContexts[].PlayID
 WellActivityProgram  →  GeoContexts[].PlayID
 WellBarrierElementTest  →  GeoContexts[].PlayID
+WellPlanningWell  →  GeoContexts[].PlayID
+WellPlanningWellbore  →  GeoContexts[].PlayID
 Wellbore  →  GeoContexts[].PlayID
 WellboreArchitecture  →  GeoContexts[].PlayID
 WellboreOpening  →  GeoContexts[].PlayID
@@ -112,6 +114,8 @@ PersistedCollection  →  GeoContexts[].PlayID
 PlannedLithology  →  GeoContexts[].PlayID
 ProcessedInSAR  →  GeoContexts[].PlayID
 ReservoirCompartmentInterpretation  →  GeoContexts[].PlayID
+ReservoirEstimatedVolumes  →  GeoContexts[].PlayID
+ReservoirModelScenario  →  GeoContexts[].PlayID
 RockFluidOrganizationInterpretation  →  GeoContexts[].PlayID
 RockFluidUnitInterpretation  →  GeoContexts[].PlayID
 RockImage  →  GeoContexts[].PlayID
@@ -134,6 +138,7 @@ SubRepresentation  →  GeoContexts[].PlayID
 TimeSeries  →  GeoContexts[].PlayID
 TubularAssembly  →  GeoContexts[].PlayID
 TubularComponent  →  GeoContexts[].PlayID
+TubularExternalComponent  →  GeoContexts[].PlayID
 TubularUmbilical  →  GeoContexts[].PlayID
 UnsealedSurfaceFramework  →  GeoContexts[].PlayID
 UnstructuredColumnLayerGridRepresentation  →  GeoContexts[].PlayID

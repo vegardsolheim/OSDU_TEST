@@ -79,6 +79,8 @@ Well  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
 WellActivity  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
 WellActivityProgram  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
 WellBarrierElementTest  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
+WellPlanningWell  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
+WellPlanningWellbore  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
 Wellbore  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
 WellboreArchitecture  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
 WellboreOpening  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
@@ -164,6 +166,10 @@ ProcessedInSAR  →  SpatialArea.QualitativeSpatialAccuracyTypeID
 ProcessedInSAR  →  SpatialPoint.QualitativeSpatialAccuracyTypeID
 ReservoirCompartmentInterpretation  →  SpatialArea.QualitativeSpatialAccuracyTypeID
 ReservoirCompartmentInterpretation  →  SpatialPoint.QualitativeSpatialAccuracyTypeID
+ReservoirEstimatedVolumes  →  SpatialArea.QualitativeSpatialAccuracyTypeID
+ReservoirEstimatedVolumes  →  SpatialPoint.QualitativeSpatialAccuracyTypeID
+ReservoirModelScenario  →  SpatialArea.QualitativeSpatialAccuracyTypeID
+ReservoirModelScenario  →  SpatialPoint.QualitativeSpatialAccuracyTypeID
 RockFluidOrganizationInterpretation  →  SpatialArea.QualitativeSpatialAccuracyTypeID
 RockFluidOrganizationInterpretation  →  SpatialPoint.QualitativeSpatialAccuracyTypeID
 RockFluidUnitInterpretation  →  SpatialArea.QualitativeSpatialAccuracyTypeID
@@ -208,6 +214,8 @@ TubularAssembly  →  SpatialArea.QualitativeSpatialAccuracyTypeID
 TubularAssembly  →  SpatialPoint.QualitativeSpatialAccuracyTypeID
 TubularComponent  →  SpatialArea.QualitativeSpatialAccuracyTypeID
 TubularComponent  →  SpatialPoint.QualitativeSpatialAccuracyTypeID
+TubularExternalComponent  →  SpatialArea.QualitativeSpatialAccuracyTypeID
+TubularExternalComponent  →  SpatialPoint.QualitativeSpatialAccuracyTypeID
 TubularUmbilical  →  SpatialArea.QualitativeSpatialAccuracyTypeID
 TubularUmbilical  →  SpatialPoint.QualitativeSpatialAccuracyTypeID
 UnsealedSurfaceFramework  →  SpatialArea.QualitativeSpatialAccuracyTypeID

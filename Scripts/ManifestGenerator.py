@@ -2,6 +2,7 @@ import contextlib
 import copy
 import datetime
 from datetime import timezone
+
 import pytz
 import json
 import os
@@ -13,6 +14,8 @@ import fnmatch
 import argparse
 import warnings
 from typing import Union, Tuple
+import git.exc
+import gitdb.exc
 from git import Repo
 # noinspection PyPackageRequirements
 from spellchecker import SpellChecker  # this is weird but the package is called pyspellchecker in requirements.txt
@@ -24,7 +27,8 @@ from Scripts.Progress import Progress
 from Scripts.UoMConfigurations import UoMConfigurations
 from Scripts.ItemsRequiringUpdates import ItemsRequiringUpdates
 from Scripts.SchemaUpgradeConfiguration import CreateReferenceValueUpgradeResources
-from Scripts.ChangeReport import MigrationGuide, ReferenceValueChanges
+from Scripts.ChangeReport import MigrationGuide
+from Scripts.SemanticVersionComparison import SemanticVersionComparison
 
 
 class RvConstants(object):
@@ -45,9 +49,10 @@ class RvConstants(object):
     MANIFESTS = 'Manifests'
     RESOURCES = 'Resources'
     IOGP = 'IOGP'
+    CRS_CT = 'CRS_CT'
     CHANGE_LOGS = 'ChangeLogs'
     COMPARE_TO_AREA = 'CompareToArea'
-    ROOT = Constants.SCHEMA_ROOT  # os.path.abspath(os.path.dirname(__file__))
+    ROOT = Constants.SCHEMA_ROOT
     MANIFEST_KIND = 'osdu:wks:Manifest:1.0.0'  # the schema version of the Manifest
     REFERENCE_DATA = 'ReferenceData'
     REF_DATA = 'reference-data'
@@ -92,10 +97,9 @@ class RvConstants(object):
     # exclusions
     EXCLUDED_COLUMNS = ['Action', 'Comment (COMPANY: insert comment)', 'State', '(COMMENTS: insert comment)',
                         META_KEY, 'Comment']
-    OSDU_CRS_CT_CATALOG_XLS = 'CRS_CT_EBCRS_list_OSDU.xlsx'
     EXCEPTION_WORKBOOKS = ['UnitOfMeasureConfiguration.1.0.0.xlsx']
     UOM_CONFIG = EXCEPTION_WORKBOOKS[0]
-    EXCLUDED_WORKBOOKS = ['Validation.1.0.0.xlsx', 'Issues-' + OSDU_CRS_CT_CATALOG_XLS, *EXCEPTION_WORKBOOKS]
+    EXCLUDED_WORKBOOKS = ['Validation.1.0.0.xlsx', 'Issues-' + Constants.OSDU_CRS_CT_CATALOG_XLS, *EXCEPTION_WORKBOOKS]
     ACTION = EXCLUDED_COLUMNS[0]
     STATE = EXCLUDED_COLUMNS[2]
     DO_NOT_ADD = ['Rejected', 'Deferred', 'Skip', 'Remove']
@@ -120,6 +124,8 @@ class RvConstants(object):
     SPELL = None
     YOUNGEST_COMMIT = 'youngest_commit'
     TYPE_MAPPINGS_PATH = 'TypeMappings.json'
+    OSDU = 'OSDU'
+    ALIAS_NAME = 'AliasName'
     PPDM_URL_MAPPINGS_PATH = 'PPDM-URL-Mappings.json'
     CHANGE_LOG = 'ChangeLog'
     SYS_LAST_UPDATED = 'LastUpdated'
@@ -129,6 +135,7 @@ class RvConstants(object):
     REGENERATE = 'Regenerate'
     CHANGES_SINCE = 'Changes since:'
     PPDM_URL_NOTE = 'PPDM Association URL<br>_(Requires a PPDM member or guest account)_'
+    PPDM_URL_NOTE_FMT = 'PPDM Association "{}" URL _(Requires a PPDM member or guest account)_'
     PPDM_URL_EXT = 'PPDM Reference'
     __LAST_UPD = datetime.datetime.now(timezone.utc)
 
@@ -212,6 +219,41 @@ class RvConstants(object):
             if key != 'No PPDM Table':
                 RvConstants.__merge_one_mapping_into_mappings(mapping, mappings)
         Utility.save_json(mappings, path, sort_keys=True)
+
+    @staticmethod
+    def is_under_ppdm_governance(list_name: str) -> list[str]:
+        response = []
+        path = os.path.join(Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES,
+                            RvConstants.RESOURCES, RvConstants.TYPE_MAPPINGS_PATH)
+        mappings = Utility.load_json(path) if os.path.exists(path) else {}
+        path = os.path.join(Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES,
+                            RvConstants.RESOURCES, RvConstants.PPDM_URL_MAPPINGS_PATH)
+        url_mappings = Utility.load_json(path) if os.path.exists(path) else {}
+        ppdm_urls = []
+        ppdm_names = []
+        for ppdm_list_name, val_dict in mappings.items():
+            names = val_dict.get(RvConstants.OSDU, '').split('|')
+            alias = val_dict.get(RvConstants.ALIAS_NAME, '')
+            if list_name in names and alias:
+                ppdm_names.append(f'{alias} "**{ppdm_list_name}**"')
+                for entity_version, urls in url_mappings.items():
+                    if Constants.entity_name_from_entity_version(entity_version) == list_name:
+                        for url in urls:
+                            if url not in ppdm_urls:
+                                if '=' in url:
+                                    name = url.split('=')[-1]
+                                else:
+                                    name = url.split('/')[-1].replace('.aspx', '')
+                                note = RvConstants.PPDM_URL_NOTE_FMT.format(name)
+                                link = f'[{note}]({url})'
+                                if link not in ppdm_urls:
+                                    ppdm_urls.append(link)
+        if ppdm_names:
+            names = ', '.join(sorted(ppdm_names, key=str.casefold))
+            response.append(f'* This list is curated and governed by PPDM under the name(s): {names}')
+            for link in ppdm_urls:
+                response.append(f'  * {link}')
+        return response
 
     @staticmethod
     def __merge_one_mapping_into_mappings(one_mapping: dict, mappings: dict):
@@ -532,7 +574,7 @@ class TypeCatalog(object):
         return [kind.split(':')[0].split(RvConstants.GROUP_TYPE_SEPARATOR)[-1] for kind in self.__types.keys()]
 
     def governance_model(self, kind: str) -> str:
-        if RvConstants.OSDU_CRS_CT_CATALOG_XLS.replace('.xlsx', '') in kind:
+        if Constants.OSDU_CRS_CT_CATALOG_XLS.replace('.xlsx', '') in kind:
             t = self.__types.get(RvConstants.REF_DATA + RvConstants.GROUP_TYPE_SEPARATOR + 'CoordinateReferenceSystem')
         else:
             t = self.__types.get(kind)
@@ -588,6 +630,8 @@ class WorkbookReader(object):
         self.read_by_file_path(file_path)
 
     def read_by_file_path(self, file_path: str):
+        if not os.path.isfile(file_path):
+            return
         self.wb = openpyxl.load_workbook(filename=file_path, data_only=True)
         self.entity = RvConstants.base_type(file_path)
         self.state = os.path.basename(os.path.dirname(file_path))
@@ -817,7 +861,7 @@ class PPDMWorkbook(object):
                             self.parent_property = value
                             self.parent_property_set = True
                         elif key in [self.PPDM_NAME, self.PPDM_TBL_NAME, self.ALTERNATE_NAME]:
-                            mapping[value] = {'AliasName': self.PPDM_CONTEXT[key], 'OSDU': self.osdu_entity_type_name}
+                            mapping[value] = {RvConstants.ALIAS_NAME: self.PPDM_CONTEXT[key], 'OSDU': self.osdu_entity_type_name}
                         break
         self.parent_property = (
             f'{self.entity_type_name}ID'
@@ -1110,10 +1154,12 @@ class MigrationResources(object):
                     self.__scan_for_superseded(rid, code, target_type)
 
     def __scan_for_superseded(self, rid: str, code: str, target_type: str):
-        parts = rid.split(':')
-        parts[-1] = code
+        parts = rid.split(':', maxsplit=2)
+        if len(parts) < 3:
+            return
+        parts[2] = code
         if target_type:
-            parts[-2] = target_type
+            parts[1] = target_type
         deprecated = rid
         superseded = ':'.join(parts)
         source_kind = f'{RvConstants.SCHEMA_AUTHORITY_SOURCE}:{deprecated.split(":")[1]}'
@@ -1251,8 +1297,7 @@ class ReferenceCatalogs(object):
         for one in reversed(all_files):
             bn = os.path.basename(os.path.splitext(one)[0])
             t = self.__extract_name(bn)
-            if t not in file_dict:
-                file_dict[t] = one
+            self.__add_highest_version(file_dict, t, one)
         if root == os.path.join(Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES):
             ReferenceCatalogs.FILES = file_dict
         else:
@@ -1261,10 +1306,23 @@ class ReferenceCatalogs(object):
 
     @staticmethod
     def __extract_name(name_version: str) -> str:
+        if matching := SemanticVersionComparison.PATTERN_RE.findall(name_version):
+            matches = list(matching[0])
+            return matches[0][:-1]
         result = [part for part in name_version.split('.') if not part.isnumeric()]
         return '.'.join(result)
 
+    @staticmethod
+    def __add_highest_version(file_dict: dict, reference_value_name: str, path: str):
+        if reference_value_name not in file_dict:
+            file_dict[reference_value_name] = path
+        else:
+            other_path = file_dict[reference_value_name]
+            if SemanticVersionComparison.compare(other_path, path) < 0:
+                file_dict[reference_value_name] = path
+
     def scan_and_compare(self):
+        MigrationGuide.reset()
         count = 'Count'
         values = 'Values'
         changed = "Changed Items"
@@ -1303,20 +1361,24 @@ class ReferenceCatalogs(object):
 
     @staticmethod
     def __update_migration_guides(local_path: str, community_path: str):
+        if RvConstants.CRS_CT in local_path:
+            return   # skip the merged file.
         entity = Constants.entity_from_file_path(local_path)
         old_kind = Constants.kind_from_file_path(community_path)
         new_kind = Constants.kind_from_file_path(local_path)
         MigrationGuide(old_kind, new_kind)
         gt = old_kind.split(':')[2].split(Constants.SEPARATOR_UNESCAPED)[0]
         en = old_kind.split(':')[2].split(Constants.SEPARATOR_UNESCAPED)[-1]
-        sv = old_kind.split(':')[3]
-        md_path = os.path.join(Constants.SCHEMA_ROOT, *Constants.ER_FOLDER, gt, f'{en}.{sv}.md')
+        sv = old_kind.split(':')[3] if len(old_kind.split(':')) == 4 else ''
+        fn = f'{en}.{sv}' if sv else en
+        md_path = os.path.join(Constants.SCHEMA_ROOT, *Constants.ER_FOLDER, gt, f'{fn}.md')
         MigrationGuide.update_guide(entity, md_path, force=True)
 
     @staticmethod
     def look_up(catalog: str, value: str) -> str:
         result = value
-        if catalog not in ReferenceCatalogs.IGNORE_PS and catalog.endswith('ID') and '|' not in value:
+        if isinstance(value, str) and \
+                catalog not in ReferenceCatalogs.IGNORE_PS and catalog.endswith('ID') and '|' not in value:
             ct = catalog.split('.')[-1][:-2]
             if ct in ReferenceCatalogs.FILES:
                 if ct not in ReferenceCatalogs.OTHER_CATALOGS:
@@ -1522,7 +1584,8 @@ class ManifestGenerator(object):
                     self.__create_manifest_records(reader, m_file, d[RvConstants.SHA])
                     print(f'Generated {os.path.basename(m_file)}.')
                     Logger.stage_info_pop()
-                elif RvConstants.OSDU_CRS_CT_CATALOG_XLS.replace(Constants.EXCEL_EXTENSION, '') in path:
+                elif Constants.OSDU_CRS_CT_CATALOG_XLS.replace(Constants.EXCEL_EXTENSION, '') in path or \
+                        'Coordinate' in path:
                     Logger.stage_info_push('Copying CRS Catalog')
                     self.entity = key.replace(Constants.EXCEL_EXTENSION, '')
                     m_file = self.__set_up_manifest_file_path(data)
@@ -1557,7 +1620,7 @@ class ManifestGenerator(object):
 
     def __manifest_last_modified(self, versioned_entity: str) -> datetime.datetime:
         m_file = self.__determine_manifest_path(versioned_entity)
-        return datetime.datetime.fromtimestamp(os.path.getctime(m_file), timezone.utc) if \
+        return datetime.datetime.fromtimestamp(os.path.getmtime(m_file), timezone.utc) if \
             os.path.exists(m_file) else \
             datetime.datetime(year=datetime.MINYEAR, month=1, day=1, hour=00, minute=0, second=0, tzinfo=pytz.UTC)
 
@@ -1597,7 +1660,7 @@ class ManifestGenerator(object):
         return m_file
 
     def __copy_from_iogp_resources(self, path: str):
-        if RvConstants.OSDU_CRS_CT_CATALOG_XLS.replace(Constants.EXCEL_EXTENSION, '') in path:
+        if Constants.OSDU_CRS_CT_CATALOG_XLS.replace(Constants.EXCEL_EXTENSION, '') in path:
             return
         fn = os.path.basename(path)
         src = os.path.join(Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES,
@@ -1953,7 +2016,6 @@ class ManifestGenerator(object):
         lines.extend((tbl.format('|'.join(header)), tbl.format('|'.join('-----' for _ in range(len(header))))))
 
         sorted_keys = sorted(self.data.keys())
-        strike = '~~'
         for key in sorted_keys:
             if key in RvConstants.EXCLUDED_WORKBOOKS:
                 continue
@@ -1983,9 +2045,9 @@ class ManifestGenerator(object):
                 else:
                     lup = d.get(RvConstants.DATE, '-')
                 last_committed = lup.replace('+00:00', '').replace('-', '&#8209;')
-                versioned_type = f'{strike}{versioned_type}{strike}' if deprecated else versioned_type
-                gov_model = f'{strike}{gov_model} (DEPRECATED){strike}' if deprecated else gov_model
-                folder = f'{strike}{folder}{strike}' if deprecated else folder
+                versioned_type = f'{Constants.STRIKE}{versioned_type}{Constants.STRIKE}' if deprecated else versioned_type
+                gov_model = f'{Constants.STRIKE}{gov_model} (DEPRECATED){Constants.STRIKE}' if deprecated else gov_model
+                folder = f'{Constants.STRIKE}{folder}{Constants.STRIKE}' if deprecated else folder
                 parts = [versioned_type, gov_model, folder, n_records, f"`{d.get(RvConstants.SHA, 'SHA not found')}`",
                          d.get(RvConstants.COMMIT, 'commit status not found'),
                          wb_link, mf_link, f'<tt>{last_committed}</tt>']
@@ -2043,7 +2105,7 @@ class ManifestGenerator(object):
     @staticmethod
     def __find_manifest(search: str) -> list:
         found = []
-        if RvConstants.OSDU_CRS_CT_CATALOG_XLS in search:
+        if Constants.OSDU_CRS_CT_CATALOG_XLS in search:
             return ['See CoordinateReferenceSystem,<br>see CoordinateTransformation']
         path = os.path.join(Constants.REFERENCE_VALUES_REPO, RvConstants.MANIFESTS)
         search_for = os.path.basename(search)
@@ -2099,14 +2161,14 @@ class ManifestGenerator(object):
         d = None
         folder = None
         for k, v in data.items():
-            if RvConstants.OSDU_CRS_CT_CATALOG_XLS in v.get(RvConstants.PATH, ''):
+            if Constants.OSDU_CRS_CT_CATALOG_XLS in v.get(RvConstants.PATH, ''):
                 d = v
                 folder = k
                 break
         if d is not None:  # overwrite the date by the CRS_CT.json last change
             seq = Utility.load_json(self.ingestion_seq_path)
             for one_type in seq:
-                if one_type.get(RvConstants.SYS_KIND, '') == 'CRS_CT':
+                if one_type.get(RvConstants.SYS_KIND, '') == RvConstants.CRS_CT:
                     if lcd := one_type.get('LastCommitDate'):
                         d['date'] = datetime.datetime.fromisoformat(lcd).astimezone(pytz.utc).isoformat()
         return exceptional, d, folder
@@ -2114,7 +2176,7 @@ class ManifestGenerator(object):
     def __coordinate_catalog_exceptions(self, d: dict, folder: str) -> Tuple[bool, Union[dict, None], Union[str, None]]:
         path = d.get(RvConstants.PATH, '')
         exceptional = True
-        for k, v in self.data.get(RvConstants.OSDU_CRS_CT_CATALOG_XLS, {}).items():
+        for k, v in self.data.get(Constants.OSDU_CRS_CT_CATALOG_XLS, {}).items():
             d = copy.deepcopy(v)
             folder = k
             if manifests := self.__find_manifest(path):
@@ -2166,6 +2228,10 @@ class ManifestGenerator(object):
             else:
                 sha = src[:-1].split(' ')[-1]
             cdt = self.scanner.commit_lut.get(sha)
+            if not cdt:
+                with contextlib.suppress(gitdb.exc.BadName):
+                    if commit := self.scanner.repo.commit(sha):
+                        cdt = commit.committed_datetime.astimezone(pytz.UTC)
         if cdt is not None:
             record[RvConstants.SYS_DATA][RvConstants.COMMIT_DATE] = cdt.isoformat()
 
@@ -2351,7 +2417,9 @@ class GitScanner(object):
                     data[folder] = {}
                     status = self.UNCOMMITTED_CHANGES if _path in self.uncommitted else 'Committed'
                     data[folder][RvConstants.COMMIT] = status
-                    log = self.repo.git.log(_path)
+                    log = []
+                    with contextlib.suppress(git.exc.GitCommandError):
+                        log = self.repo.git.log(_path)
                     if len(log) > 0:
                         commit_id = log.splitlines()[0].split(' ')[-1]
                         commit = self.repo.commit(commit_id)

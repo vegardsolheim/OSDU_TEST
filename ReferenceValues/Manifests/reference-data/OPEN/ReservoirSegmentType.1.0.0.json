@@ -1,0 +1,89 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--ReservoirSegmentType:Intent",
+      "kind": "osdu:wks:reference-data--ReservoirSegmentType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Intent",
+        "Description": "Segmentation created for Intent",
+        "Code": "Intent",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/ReservoirSegmentType.1.0.0.xlsx; commit SHA 937b9929.",
+        "CommitDate": "2023-05-03T05:42:04+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ReservoirSegmentType:Purpose",
+      "kind": "osdu:wks:reference-data--ReservoirSegmentType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Purpose",
+        "Description": "Segmentation created for purpose",
+        "Code": "Purpose",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/ReservoirSegmentType.1.0.0.xlsx; commit SHA 937b9929.",
+        "CommitDate": "2023-05-03T05:42:04+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ReservoirSegmentType:Use",
+      "kind": "osdu:wks:reference-data--ReservoirSegmentType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Use",
+        "Description": "Segmentation created for use",
+        "Code": "Use",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/ReservoirSegmentType.1.0.0.xlsx; commit SHA 937b9929.",
+        "CommitDate": "2023-05-03T05:42:04+00:00"
+      }
+    }
+  ]
+}
