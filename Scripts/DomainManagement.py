@@ -1,8 +1,9 @@
 import os
 import csv
-from typing import Tuple
+from typing import Tuple, Union
 from Scripts.Constants import Constants
 from Scripts.Utility import Utility
+from Scripts.EntityDependencies import EntityDependencies
 
 
 class Domain(object):
@@ -58,6 +59,9 @@ class DomainDescriptions(object):
     ROOT_PATH = os.path.join(Constants.SCHEMA_ROOT, *Constants.ER_FOLDER, ROOT_REPORT)
     DOMAIN_FOLDER = '_SubDomains'
     COLLAPSIBLE = '<details><summary>{}</summary>{}</details>'
+    __TABLE_HDR = ['# OSDU Domains', '',
+                   '| Domain Name | Description | Sub Domains |',
+                   '|-------------|-------------|-------------|']
 
     def __init__(self):
         path = os.path.join(Constants.REFERENCE_VALUES_REPO, *Constants.MANIFESTS_FOLDER,
@@ -86,19 +90,17 @@ class DomainDescriptions(object):
         self.root_domains = root_domains
 
     def report(self):
-        lines = ['# OSDU Domains', '',
-                 '| Domain Name | Description | Sub Domains |',
-                 '|-------------|-------------|-------------|']
+        lines = []
+        lines.extend(self.__TABLE_HDR)
         self.__loop_over_subdomains(self.root_domains, os.path.join(Constants.SCHEMA_ROOT, *Constants.ER_FOLDER), lines)
         path = os.path.join(self.ROOT_PATH)
         Utility.save_md(lines, path)
-        if self.root_domains:
-            lines = ['# OSDU Domains', '',
-                     '| Domain Name | Description | Sub Domains |',
-                     '|-------------|-------------|-------------|']
-            self.__loop_over_subdomains(self.root_domains, os.path.join(Constants.SCHEMA_ROOT, *Constants.ER_FOLDER), lines)
-            path = os.path.join(self.ROOT_PATH)
-            Utility.save_md(lines, path)
+        # if self.root_domains:
+        #     lines.extend(self.__TABLE_HDR)
+        #     self.__loop_over_subdomains(self.root_domains, os.path.join(Constants.SCHEMA_ROOT, *Constants.ER_FOLDER),
+        #                                 lines)
+        #     path = os.path.join(self.ROOT_PATH)
+        #     Utility.save_md(lines, path)
 
     @staticmethod
     def __loop_over_subdomains(domains: list[Domain], path: str, lines: list[str]):
@@ -143,25 +145,62 @@ class DomainDescriptions(object):
         return DomainDescriptions.COLLAPSIBLE.format(f'Sub Domains for {domain.name}', ul)
 
 
+class DomainAssignment(object):
+    def __init__(self, group_type__entity_type: str, from_dict: dict):
+        self.__e_t = group_type__entity_type
+        self.__d_a = from_dict
+
+    def group_type__entity_type(self) -> str:
+        return self.__e_t
+
+    def data_domain_l1(self) -> str:
+        return self.__d_a.get(EntityDomainAssignments._L1, '')
+
+    def data_domain_l2(self) -> str:
+        return self.__d_a.get(EntityDomainAssignments._L2, '')
+
+    def data_domain(self) -> str:
+        return self.data_domain_l2() or self.data_domain_l1()
+
+    def consuming_domains(self) -> list[str]:
+        return self.__d_a.get(EntityDomainAssignments._CONSUMED, [])
+
+    def __str__(self):
+        return f'{self.group_type__entity_type()}' \
+               f';DataDom={self.data_domain()}' \
+               f';ConsumedBy={",".join(self.consuming_domains())}'
+
+    def __repr__(self):
+        return 'DomainAssignment'
+
 
 class EntityDomainAssignments(object):
     __GT = 'group-type'
-    __ET = 'EntityType'
+    __NM = 'EntityType'
+    _GT_ET = 'group-type--EntityType'
     __ST = 'Status'
-    __CM = 'Comments'
+    __GC = 'Generated Comments'
+    __MC = 'Manual Comments'
+    __X1 = 'X1'
+    __X2 = 'X2'
+    __X3 = 'X3'
     __P = 'P'
     __C = 'C'
     __CU = 'Cu'
-    __CONSUMED = 'Consumed'
+    _CONSUMED = 'Consumed'
     __CONSUMED_UNI = 'ConsumedUniversally'
     __SEP = '; '
     __DUPLICATION = ' duplication: '
+    _L1 = 'L1'
+    _L2 = 'L2'
 
     def __init__(self):
         path = os.path.join(Constants.SCHEMA_ROOT, '_doc', '_Domain', 'Domains-and-datatypes-Registry.csv')
         self.__path = path
         self.ok = os.path.isfile(self.__path)
+        self.__extensions = []
         self.__assignments = {}
+        self.__domain_assignments = {}
         self.__header = {}
         self.__columns = {}
         if self.ok:
@@ -182,42 +221,70 @@ class EntityDomainAssignments(object):
             self.__columns[cell.strip()] = i
 
     def __set_entity_row(self, row: list[str]):
+        extensions = {}
         gt = row[self.__columns[self.__GT]]
-        et = row[self.__columns[self.__ET]]
+        et = row[self.__columns[self.__NM]]
         key = f'{gt}{Constants.SEPARATOR_UNESCAPED}{et}'
         record = {}
         for i, cell in enumerate(row):
-            c = cell.strip()
-            if c and i not in [self.__columns[self.__GT], self.__columns[self.__ET],
-                               self.__columns[self.__ST], self.__columns[self.__CM]]:
-                domain = self.__header[i]
-                level = f'L{domain.count(".") + 1}'
-                self.__set_producer_consumer(c, domain, level, record)
+            if c := cell.strip():
+                if i not in [self.__columns[self.__GT], self.__columns[self.__NM],
+                             self.__columns[self.__ST], self.__columns[self.__GC], self.__columns[self.__MC],
+                             self.__columns[self.__X1], self.__columns[self.__X2], self.__columns[self.__X3]]:
+                    domain = self.__header[i]
+                    level = f'L{domain.count(".") + 1}'
+                    self.__set_producer_consumer(c, domain, level, record)
+                elif i == self.__columns[self.__MC]:
+                    record[self.__MC] = c
+                elif i == self.__columns[self.__X1]:
+                    extensions[self.__X1] = c
+                elif i == self.__columns[self.__X2]:
+                    extensions[self.__X2] = c
+                elif i == self.__columns[self.__X3]:
+                    extensions[self.__X3] = c
+        if extensions:
+            self.__extensions.append(extensions)
+        self.__check_uniformly_consumed(record)
         self.__assignments[key] = record
+        self.__domain_assignments[key] = DomainAssignment(key, record)
+
+    def domain_assignment(self, group_type_entity_type: str) -> Union[DomainAssignment, None]:
+        return self.__domain_assignments.get(group_type_entity_type)
 
     def __set_producer_consumer(self, cell: str, domain: str, level: str, record: dict[str]):
         if cell == self.__P:
             if level in record:
-                comments = record.get(self.__CM).split(self.__SEP) if self.__CM in record else []
+                comments = record.get(self.__GC).split(self.__SEP) if self.__GC in record else []
                 comments.append(f'Level {level}{self.__DUPLICATION}{record[level]}, {domain}')
-                record[self.__CM] =  self.__SEP.join(comments)
+                record[self.__GC] = self.__SEP.join(comments)
             else:
                 record[level] = domain
         elif cell == self.__C:
-            consumed = record.get(self.__CONSUMED, [])
+            consumed = record.get(self._CONSUMED, [])
             consumed.append(domain)
-            record[self.__CONSUMED] = consumed
+            record[self._CONSUMED] = consumed
         elif cell == self.__CU:
             consumed = record.get(self.__CONSUMED_UNI, [])
             consumed.append(domain)
             record[self.__CONSUMED_UNI] = consumed
+
+    def __check_uniformly_consumed(self, record: dict):
+        consumed = record.get(self._CONSUMED, [])
+        for key, values in record.items():
+            if key == self.__CONSUMED_UNI:
+                for value in values:
+                    for domain in self.__header.values():
+                        if domain != value and domain.split('.')[0] == value and domain not in consumed:
+                            consumed.append(domain)
+        if consumed:
+            record[self._CONSUMED] = consumed
 
     def save(self, path):
         with open(path, 'w', newline='') as csv_file:
             writer = csv.writer(csv_file, delimiter=',',
                                 quotechar='"', quoting=csv.QUOTE_MINIMAL)
             writer.writerow(self.__columns.keys())
-            keys = sorted(self.__assignments.keys()) #, key=str.casefold)
+            keys = sorted(self.__assignments.keys())  # , key=str.casefold)
             for key in keys:
                 record = self.__assignments[key]
                 row = self.__fill_a_row(key, record)
@@ -227,13 +294,13 @@ class EntityDomainAssignments(object):
         ok = False
         row = ['' for _ in range(len(self.__header))]
         row[self.__columns[self.__GT]] = key.split(Constants.SEPARATOR_UNESCAPED)[0]
-        row[self.__columns[self.__ET]] = key.split(Constants.SEPARATOR_UNESCAPED)[-1]
+        row[self.__columns[self.__NM]] = key.split(Constants.SEPARATOR_UNESCAPED)[-1]
         for k, v in record.items():
             if v in self.__header.values():
                 i = self.__columns[v]
                 row[i] = self.__P
                 ok = True
-            elif k == self.__CONSUMED:
+            elif k == self._CONSUMED:
                 for d in v:
                     if d in self.__header.values():
                         i = self.__columns[d]
@@ -243,17 +310,19 @@ class EntityDomainAssignments(object):
                     if d in self.__header.values():
                         i = self.__columns[d]
                         row[i] = self.__CU
-        if self.__CM in record:
+        if self.__GC in record:
             self.__reset_duplicates(record, row)
         else:
             row[self.__columns[self.__ST]] = 'Ok' if ok else '--'
         return row
 
     def __reset_duplicates(self, record, row: list[str]):
-        comment = record[self.__CM]
-        row[self.__columns[self.__CM]] = comment
+        g_comment = record[self.__GC]
+        row[self.__columns[self.__GC]] = g_comment
+        if m_comment := record.get(self.__MC):
+            row[self.__columns[self.__MC]] = m_comment
         row[self.__columns[self.__ST]] = 'Err'
-        for duplicate in comment.split(self.__SEP):
+        for duplicate in g_comment.split(self.__SEP):
             for part in duplicate.split(self.__DUPLICATION)[-1].split(','):
                 p = part.strip()
                 if p in self.__header.values():
@@ -261,14 +330,20 @@ class EntityDomainAssignments(object):
                     row[i] = self.__P
 
     def __augment_entity_list(self):
-        path = os.path.join(os.path.dirname(self.__path), 'Entities.csv')
-        with open(path, newline='', encoding=Constants.UTF8) as csvfile:
-            csv_reader = csv.reader(csvfile)
-            for i, row in enumerate(csv_reader):
-                if i > 0:
-                    et = f'{row[0]}{Constants.SEPARATOR_UNESCAPED}{row[1]}'
-                    if et not in self.__assignments:
-                        self.__assignments[et] = {}
+        EntityDependencies.reset()
+        EntityDependencies()
+        entities = []
+        entities.extend(
+            f'{g_t.get(EntityDependencies.ENTITY_GROUP, "")}'
+            f'{Constants.SEPARATOR_UNESCAPED}{g_t.get(EntityDependencies.ENTITY_NAME, "")}'
+            for g_t in EntityDependencies.list_active_entities()
+        )
+        for i, et in enumerate(entities):
+            gt_to_process = et.split(Constants.SEPARATOR_UNESCAPED)[0] in [Constants.MASTER_DATA_GROUP_TYPE,
+                                                                           Constants.WPC_GROUP_TYPE]
+            if i > 0 and gt_to_process and et not in self.__assignments:
+                self.__assignments[et] = {}
+                self.__domain_assignments[et] = DomainAssignment(et, {})
 
 
 if __name__ == '__main__':
