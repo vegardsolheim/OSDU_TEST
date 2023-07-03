@@ -69,6 +69,7 @@
   "osdu:wks:AbstractReferencePropertyType:1.2.0": "PUBLISHED",
   "osdu:wks:AbstractReferenceType:1.0.0": "PUBLISHED",
   "osdu:wks:AbstractReferenceValueUpgrade:1.0.0": "PUBLISHED",
+  "osdu:wks:AbstractRemark:1.0.0": "PUBLISHED",
   "osdu:wks:AbstractRepresentation:1.0.0": "PUBLISHED",
   "osdu:wks:AbstractSeismicPrecision:1.0.0": "PUBLISHED",
   "osdu:wks:AbstractSpatialLocation:1.0.0": "PUBLISHED",
