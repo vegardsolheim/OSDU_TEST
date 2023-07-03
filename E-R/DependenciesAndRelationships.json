@@ -2200,6 +2200,14 @@
       }
     ]
   },
+  "abstract--AbstractRemark.1.0.0": {
+    "dependencies": [],
+    "entity_name": "AbstractRemark",
+    "group": "abstract",
+    "inherited_from": [],
+    "kind": "osdu:wks:AbstractRemark:1.0.0",
+    "relations": []
+  },
   "abstract--AbstractRepresentation.1.0.0": {
     "dependencies": [],
     "entity_name": "AbstractRepresentation",

@@ -1494,3 +1494,7 @@ Detailed report of changes _after_ [2023-05-05](./_ChangeReports/ChangeReport-20
 # Snapshot 2023-06-30 (towards M20)
 
 Detailed report of changes _after_ [2023-06-30](./_ChangeReports/ChangeReport-2023-06-30.md).
+
+1. **Schema Fragment** (abstract)
+    1. [`osdu:wks:AbstractRemark:1.0.0`](./abstract/AbstractRemark.1.0.0.md) is a re-usable fragment, which can be
+       included as single object or as part of an array of remarks.
