@@ -122,6 +122,7 @@
         "OverrideByConstant": 2474
       }
     ],
+    "Is3D": false,
     "SEGYRevision": "rev 0",
     "Precision": {
       "WordFormat": "namespace:reference-data--WordFormatType:INT:",

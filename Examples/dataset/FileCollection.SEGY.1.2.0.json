@@ -117,6 +117,7 @@
       "WordFormat": "namespace:reference-data--WordFormatType:INT:",
       "WordWidth": 4
     },
+    "Is3D": true,
     "ExtensionProperties": {}
   }
 }

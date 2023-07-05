@@ -18,7 +18,7 @@ Changes between [osdu:wks:dataset--FileCollection.SEGY:1.1.0](../../../E-R/datas
 |data.TraceHeaderOverrides[].KeyName &rarr; [HeaderKeyName](../../../E-R/reference-data/HeaderKeyName.1.0.0.md)|string|Key Name|Relationship to a reference value for a name of a property header such as INLINE, CDPX.|Added property|
 |data.TraceHeaderOverrides[].OverrideByConstant|number|Override by Constant|The constant value to be assigned to the position. If populated, the OverrideByExpressions must be empty.|Added property|
 |_data.TraceHeaderOverrides[].OverrideByExpressions[]_|_object_|_Expression_|_The value to be overridden is computed by evaluation the sequence of expressions. If populated, the OverrideByConstant must be empty. Fragment Description: An expression, potentially in a sequence, allowing the computation of a value or intermediate value._|Added property|
-|data.TraceHeaderOverrides[].OverrideByExpressions[].Input &rarr; [HeaderKeyName](../../../E-R/reference-data/HeaderKeyName.1.0.0.md)|string|Word Format|The input variable given by the HeaderKeyName.|Added property|
+|data.TraceHeaderOverrides[].OverrideByExpressions[].Input &rarr; [HeaderKeyName](../../../E-R/reference-data/HeaderKeyName.1.0.0.md)|string|Input|The input variable given by the HeaderKeyName.|Added property|
 |data.TraceHeaderOverrides[].OverrideByExpressions[].Operator1|enum string|Operator 1|The operator 1, an enumeration with permitted values of Plus, Minus, DivideBy, DivideByInteger, MultiplyBy,  Modulo, Equals.|Added property|
 |data.TraceHeaderOverrides[].OverrideByExpressions[].Operand1Constant|number|Operand 1 Constant|The constant operand 1 value.  If populated, Operand1Variable must be absent.|Added property|
 |data.TraceHeaderOverrides[].OverrideByExpressions[].Operand1Variable &rarr; [HeaderKeyName](../../../E-R/reference-data/HeaderKeyName.1.0.0.md)|string|Operand 1 Variable|The operand 1 variable given by the HeaderKeyName, where to obtain the value. If populated, Operand1Constant must be absent.|Added property|
@@ -29,6 +29,7 @@ Changes between [osdu:wks:dataset--FileCollection.SEGY:1.1.0](../../../E-R/datas
 |_data.BinaryHeaderOverrides[]_|_object_|_BinaryHeaderOverride_|_Binary header override definitions. Fragment Description: An object defining an override condition  for a vector header value, e.g. SEG-Y binary header value._|Added property|
 |data.BinaryHeaderOverrides[].KeyName &rarr; [HeaderKeyName](../../../E-R/reference-data/HeaderKeyName.1.0.0.md)|string|Key Name|Relationship to a reference value for a name of a property header such as LineNumber.|Added property|
 |data.BinaryHeaderOverrides[].OverrideByConstant|integer|Override by Constant|The constant value to be assigned to the position.|Added property|
+|data.Is3D|boolean|Is 3D|If TRUE, this means the dataset is a 3D dataset and the trace header values HeaderKeyName:Inline and HeaderKeyName:Crossline are expected to be populated. If FALSE the dataset is interpreted as 2D and HeaderKeyName:SP and HeaderKeyName:CMP are expected to be populated.|Added property|
 
 [Back to TOC](#TOC)
 

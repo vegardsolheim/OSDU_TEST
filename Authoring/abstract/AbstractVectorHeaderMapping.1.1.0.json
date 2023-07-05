@@ -91,7 +91,7 @@
               "properties": {
                 "Input": {
                   "type": "string",
-                  "title": "Word Format",
+                  "title": "Input",
                   "description": "The input variable given by the HeaderKeyName.",
                   "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-HeaderKeyName:[\\w\\-\\.\\:\\%]+:[0-9]*$"
                 },

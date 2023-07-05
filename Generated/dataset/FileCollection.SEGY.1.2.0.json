@@ -115,6 +115,11 @@
               "$ref": "../abstract/AbstractSeismicPrecision.1.0.0.json",
               "title": "Precision",
               "description": "The numeric precision of the dataset."
+            },
+            "Is3D": {
+              "type": "boolean",
+              "title": "Is 3D",
+              "description": "If TRUE, this means the dataset is a 3D dataset and the trace header values HeaderKeyName:Inline and HeaderKeyName:Crossline are expected to be populated. If FALSE the dataset is interpreted as 2D and HeaderKeyName:SP and HeaderKeyName:CMP are expected to be populated."
             }
           },
           "title": "IndividualProperties"
