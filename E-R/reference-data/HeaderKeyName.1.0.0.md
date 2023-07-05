@@ -162,6 +162,12 @@ Reference data for header names of standard fields used in storage file formats,
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
 | Referred to by | [AbstractVectorHeaderMapping.1.0.0](../abstract/AbstractVectorHeaderMapping.1.0.0.md) | VectorHeaderMapping[].KeyName | many (as array) |  |
+| Referred to by | [AbstractVectorHeaderMapping.1.1.0](../abstract/AbstractVectorHeaderMapping.1.1.0.md) | VectorHeaderMapping[].KeyName | many (as array) |  |
+| Referred to by | [AbstractVectorHeaderMapping.1.1.0](../abstract/AbstractVectorHeaderMapping.1.1.0.md) | TraceHeaderOverrides[].KeyName | many (as array) |  |
+| Referred to by | [AbstractVectorHeaderMapping.1.1.0](../abstract/AbstractVectorHeaderMapping.1.1.0.md) | TraceHeaderOverrides[].OverrideByExpressions[].Input | many (as array) |  |
+| Referred to by | [AbstractVectorHeaderMapping.1.1.0](../abstract/AbstractVectorHeaderMapping.1.1.0.md) | TraceHeaderOverrides[].OverrideByExpressions[].Operand1Variable | many (as array) |  |
+| Referred to by | [AbstractVectorHeaderMapping.1.1.0](../abstract/AbstractVectorHeaderMapping.1.1.0.md) | TraceHeaderOverrides[].OverrideByExpressions[].Operand2Variable | many (as array) |  |
+| Referred to by | [AbstractVectorHeaderMapping.1.1.0](../abstract/AbstractVectorHeaderMapping.1.1.0.md) | BinaryHeaderOverrides[].KeyName | many (as array) |  |
 | Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.3.0](../work-product-component/DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
