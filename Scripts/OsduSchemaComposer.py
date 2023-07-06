@@ -22,6 +22,7 @@ from Scripts.VirtualProperties import VirtualProperties
 from Scripts.SemanticVersionComparison import SemanticVersionComparison
 from Scripts.Progress import Progress
 from Scripts.ItemsRequiringUpdates import ItemsRequiringUpdates
+from Scripts.SchemaInfo import SchemaInfo
 
 
 class OsduSchemaComposer(object):
@@ -54,6 +55,7 @@ class OsduSchemaComposer(object):
     def __init__(self, arguments=None):
         if arguments is None:
             arguments = self.arguments()
+        self.__force = arguments.force
         ItemsRequiringUpdates.clear_required_update_category(ItemsRequiringUpdates.SCHEMA_SPELLING)
         self.recursion_level = 0
         self.__current_ref_type = None
@@ -99,42 +101,48 @@ class OsduSchemaComposer(object):
             self.entity_info = self.__get_entity_info(self.raw_schema, path)
             target = Utility.get_target_path(path, Constants.GENERATED_FOLDER[0])
             print(f'Processing {Utility.get_relative_path(target)}')
+            kind = Constants.kind_from_file_path(target)
+            skip = SchemaInfo.is_in_remote(kind) and not self.__force  # force means not skipping
             if not self.entity_info.is_ok():
                 Logger.error_abort(f'Essential properties are missing in the schema: {path}')
-            if self.__chase_dependencies():
-                Logger.stage_info_push(self.entity_info.entity_version())
-                if self.__must_treat_as_abstract():
-                    self.__customize_abstract()
-                else:
-                    self.__customize()
-                    self.__add_resources()
-                    self.__merge_data()
-                self.__test_patterns()
-                self.__test_uom_hints()
-                self.__test_derived_properties()
-                self.__check_spelling()
-                self.__decorate_relationships(self.schema)
-                self.__set_virtual_properties_default(self.schema)
-                os.makedirs(os.path.dirname(target), exist_ok=True)
-                inherited = self.schema.get(Constants.X_INHERITING_FROM, [])
-                inherited.extend(self.inherited_from)
-                self.schema[Constants.X_INHERITING_FROM] = inherited
-                status = 'Generated'
-                if Utility.save_json(self.schema, target):
-                    ItemsRequiringUpdates.schema_changed(target)
-                dep_entry = self.entity_dependencies.get(self.entity_info.entity_version(), {})
-                register = len(dep_entry) > 0
-                sc = self.schema.get(Constants.X_SIDE_CAR)
-                if sc is not None:
-                    dep_entry[Constants.X_SIDE_CAR] = sc
-                dep_entry[Constants.SYS_KIND] = self.schema[Constants.X_SCHEMA_SOURCE]
-                if register:
-                    self.__register_type(target)
-                Progress.increment_schemas()
-                Logger.stage_info_pop()
+            if skip:
+                status = 'Skipped   '
+                self.__register_type(target)
             else:
-                status = 'Failed:  '
-                Logger.log_error_or_warning(f'{status} {Utility.get_relative_path(target)}')
+                if self.__chase_dependencies():
+                    Logger.stage_info_push(self.entity_info.entity_version())
+                    if self.__must_treat_as_abstract():
+                        self.__customize_abstract()
+                    else:
+                        self.__customize()
+                        self.__add_resources()
+                        self.__merge_data()
+                    self.__test_patterns()
+                    self.__test_uom_hints()
+                    self.__test_derived_properties()
+                    self.__check_spelling()
+                    self.__decorate_relationships(self.schema)
+                    self.__set_virtual_properties_default(self.schema)
+                    os.makedirs(os.path.dirname(target), exist_ok=True)
+                    inherited = self.schema.get(Constants.X_INHERITING_FROM, [])
+                    inherited.extend(self.inherited_from)
+                    self.schema[Constants.X_INHERITING_FROM] = inherited
+                    status = 'Generated '
+                    if Utility.save_json(self.schema, target):
+                        ItemsRequiringUpdates.schema_changed(target)
+                    dep_entry = self.entity_dependencies.get(self.entity_info.entity_version(), {})
+                    register = len(dep_entry) > 0
+                    sc = self.schema.get(Constants.X_SIDE_CAR)
+                    if sc is not None:
+                        dep_entry[Constants.X_SIDE_CAR] = sc
+                    dep_entry[Constants.SYS_KIND] = self.schema[Constants.X_SCHEMA_SOURCE]
+                    if register:
+                        self.__register_type(target)
+                    Progress.increment_schemas()
+                    Logger.stage_info_pop()
+                else:
+                    status = 'Failed:   '
+                    Logger.log_error_or_warning(f'{status} {Utility.get_relative_path(target)}')
             print(f'{status} {Utility.get_relative_path(target)}')
         Logger.stage_info_pop()
         self.__save_dependencies()
@@ -184,7 +192,12 @@ class OsduSchemaComposer(object):
         if self.entity_info.group_type != Constants.ABSTRACT:
             entity = self.entity_info.entity_type
             ref_target = self.type_repo.get(entity, target)
-            if target >= ref_target:
+            if target != ref_target:
+                ein = EntityInfo.from_path(target)
+                eir = EntityInfo.from_path(ref_target)
+                if ein > eir:
+                    self.type_repo[entity] = target
+            elif entity not in self.type_repo:
                 self.type_repo[entity] = target
 
     def __save_type_repo(self):
@@ -340,7 +353,7 @@ class OsduSchemaComposer(object):
 
     def __save_dependencies(self):
         path = os.path.join(Constants.SCHEMA_ROOT, *Constants.ER_FOLDER, Constants.DEPENDENCIES)
-        if self.do_one and os.path.exists(path):  # file exists, merge
+        if not self.__force and os.path.exists(path):  # file exists, merge
             dependencies = self.entity_dependencies  # park
             self.entity_dependencies = Utility.load_json(path)  # load all
             for key, value in dependencies.items():
