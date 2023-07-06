@@ -57,7 +57,9 @@ class MigrationGuideInventory(object):
                     else:
                         line = f'* **Migration Guide (M{milestone})** [`{fr_kind}` &rarr; `{to_kind}`]({rel_g_md})'
                     if milestone in parts:
-                        parts[milestone] = parts[milestone]+'\n'+line
+                        elements = parts[milestone].split('\n')
+                        elements.append(line)
+                        parts[milestone] = '\n'.join(sorted(elements, reverse=True))
                     else:
                         parts[milestone] = line
             lines.extend(parts[key] for key in reversed(sorted(parts.keys())))

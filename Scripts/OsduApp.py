@@ -292,7 +292,7 @@ class OsduApp(wx.Frame):
         self.schema_repo_branch = None
         self.schema_branch_combo = None
         self.community = None
-        min_size = wx.Size(880, 650)
+        min_size = wx.Size(970, 650)
         self.paired_repos = PairedRepos()
         community_repo = self.paired_repos.get_community_mirror()
         if community_repo is not None:
