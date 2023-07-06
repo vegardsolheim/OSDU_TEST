@@ -131,6 +131,7 @@ class LocalRepo(object):
     QUICK = False
 
     def __init__(self, path=None):
+        self.remote_url = 'No remote URL'
         if path is None:
             path = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
         self.repo = Repo(path=path)

@@ -24,7 +24,7 @@ Legend: each bullet links to the entity type documentation &mdash; followed by t
 
 ## "abstract" Schemas
 
-Total number of schemas in this group-type: 66
+Total number of schemas in this group-type: 67
 * [AbstractAccessControlList.1.0.0](abstract/AbstractAccessControlList.1.0.0.md) &mdash; _The access control tags associated with this entity. This structure is included by the SystemProperties "acl", which is part of all OSDU records. Not extensible._
 * [AbstractActivityParameter.1.1.0](abstract/AbstractActivityParameter.1.1.0.md) &mdash; _General parameter value used in one instance of activity.[Without inheritance, combined specializations.]_
 * [AbstractActivityState.1.0.0](abstract/AbstractActivityState.1.0.0.md) &mdash; _One step/interval in an Activity's or ProjectActivity's state._
@@ -77,6 +77,7 @@ Total number of schemas in this group-type: 66
 * [AbstractReferencePropertyType.1.2.0](abstract/AbstractReferencePropertyType.1.2.0.md) &mdash; _The purpose of this schema is best understood in the context of a columnar dataset: the AbstractReferencePropertyType describes a column in a columnar dataset by declaring its value type (number, string), a UnitQuantity if the value type is a number, a kind if the string value is actually a relationship to a e.g. reference-data type._
 * [AbstractReferenceType.1.0.0](abstract/AbstractReferenceType.1.0.0.md) &mdash; _Generic reference object containing the universal properties of reference data, especially the ones commonly thought of as Types_
 * [AbstractReferenceValueUpgrade.1.0.0](abstract/AbstractReferenceValueUpgrade.1.0.0.md) &mdash; _Schema for reference-value upgrade usages and value look-up tables._
+* [AbstractRemark.1.0.0](abstract/AbstractRemark.1.0.0.md) &mdash; _A remark object, pairing a remark text with a source, e.g. an author, and a date, which is typically included in an array. The RemarkSequenceNumber acts as unique key in this case._
 * [AbstractRepresentation.1.0.0](abstract/AbstractRepresentation.1.0.0.md) &mdash; _The group of properties shared by all different kinds of representations._
 * [AbstractSeismicPrecision.1.0.0](abstract/AbstractSeismicPrecision.1.0.0.md) &mdash; _A structure describing the numeric precision of a seismic dataset._
 * [AbstractSpatialLocation.1.1.0](abstract/AbstractSpatialLocation.1.1.0.md) &mdash; _A geographic object which can be described by a set of points._

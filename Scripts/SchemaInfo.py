@@ -8,11 +8,12 @@ from Scripts.ProposalSheet import ProposalSheet
 class SchemaInfo(object):
     DEVELOPMENT = 'DEVELOPMENT'
     PUBLISHED = 'PUBLISHED'
-    SCHEMA_STATUS_SETTINGS = 'SchemaStatus.json'
     __SCHEMA_AUTHORITY = 'osdu'
     __INTERNAL_AUTHORITY = 'osdu'
     __STATUS_DICT = {}
     __REVIEW_LUT = {ProposalSheet.ACCEPTED: PUBLISHED, ProposalSheet.PENDING: DEVELOPMENT}
+    __COMMUNITY_SCHEMA_STATUS = {}
+    __GENERICS = Constants.generic_group_type_entity_names()
 
     def __init__(self, kind: str):
         if not SchemaInfo.__STATUS_DICT:
@@ -59,13 +60,13 @@ class SchemaInfo(object):
     @staticmethod
     def save_schema_status_dictionary():
         settings = os.path.join(Constants.SCHEMA_ROOT, *Constants.GENERATED_FOLDER,
-                                SchemaInfo.SCHEMA_STATUS_SETTINGS)
+                                Constants.SCHEMA_STATUS_SETTINGS)
         Utility.save_json(SchemaInfo.__STATUS_DICT, settings, sort_keys=True)
 
     @staticmethod
     def __load_schema_status_settings() -> dict:
         settings = os.path.join(Constants.SCHEMA_ROOT, *Constants.GENERATED_FOLDER,
-                                SchemaInfo.SCHEMA_STATUS_SETTINGS)
+                                Constants.SCHEMA_STATUS_SETTINGS)
         return Utility.load_json(settings)
 
     def get_info(self) -> dict:
@@ -97,3 +98,20 @@ class SchemaInfo(object):
             for orphan in orphans:
                 del cleaned[orphan]
             SchemaInfo.__STATUS_DICT = cleaned
+
+    @staticmethod
+    def is_in_remote(kind: str) -> bool:
+        en = kind.split(':')[2].split(Constants.SEPARATOR_UNESCAPED)[-1]
+        if en in SchemaInfo.__GENERICS:
+            return True
+        return kind == Constants.SYSTEM_PROPERTIES_KIND_SCHEMA or \
+            kind in SchemaInfo.__COMMUNITY_SCHEMA_STATUS or en in SchemaInfo.__GENERICS
+
+    @staticmethod
+    def load_remote_schema_status(remote_path: str):
+        SchemaInfo.__COMMUNITY_SCHEMA_STATUS = {}
+        path = os.path.join(remote_path, *Constants.GENERATED_FOLDER,
+                            Constants.SCHEMA_STATUS_SETTINGS)
+        if os.path.isfile(path):
+            SchemaInfo.__COMMUNITY_SCHEMA_STATUS = Utility.load_json(path)
+

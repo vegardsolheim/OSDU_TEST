@@ -14,6 +14,7 @@ from Scripts.Progress import Progress
 from Scripts.EntityInfo import EntityInfo
 from Scripts.EntityDependencies import EntityDependencies
 from Scripts.Logger import FatalOsduComposerException
+from Scripts.SchemaInfo import SchemaInfo
 from Scripts.SemanticVersionComparison import SemanticVersionComparison
 from Scripts.ReferenceValueProposalWorkbook import ReferenceValueProposalWorkbook
 from Scripts.ReferenceValueRepoScanner import ReferenceValueRepoScanner
@@ -181,6 +182,11 @@ class SchemaUpgradeConfiguration(object):
             if Constants.SUPERSEDED_BY in dep:
                 n += 1
         self.__nof_configurations = n
+
+    def new_in_milestone(self, entity_version: str) -> bool:
+        if kind := self.__dependencies.get(entity_version, {}).get(Constants.SYS_KIND):
+            return not SchemaInfo.is_in_remote(kind)
+        return False  # won't work anyway
 
     def __create_configuration(self):
         for old_version, dep in self.__dependencies.items():
