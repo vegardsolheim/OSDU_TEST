@@ -562,10 +562,10 @@ class OsduApp(wx.Frame):
         bs = wx.BoxSizer(wx.HORIZONTAL)
         btn = wx.Button(self.panel, label='Local OSDU Community Mirror Repository...')
         btn.Bind(wx.EVT_BUTTON, self.__on_community_select)
-        bs.Add(btn, 0, wx.EXPAND | wx.ALL, 10)
+        bs.Add(btn, 1, wx.EXPAND | wx.ALL, 10)
         self.community = wx.TextCtrl(self.panel, value=str(self.paired_repos.get_community_mirror()),
                                      style=wx.SUNKEN_BORDER | wx.TE_READONLY | wx.TE_NO_VSCROLL)
-        bs.Add(self.community, 1, wx.EXPAND | wx.ALL, 5)
+        bs.Add(self.community, 2, wx.EXPAND | wx.ALL, 5)
         self.v_sizer.Add(bs, flag=wx.EXPAND | wx.LEFT | wx.RIGHT | wx.TOP, border=5)
 
     def __create_combo(self, bs: wx.BoxSizer, label: wx.StaticText, repo: LocalRepo) -> wx.ComboBox:
