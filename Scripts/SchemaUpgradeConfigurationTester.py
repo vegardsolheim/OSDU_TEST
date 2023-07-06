@@ -112,9 +112,10 @@ class SchemaUpgradeConfigurationTester(object):
 
 
 class SchemaUpgradeTester(object):
-    def __init__(self, configuration: SchemaUpgradeConfiguration):
+    def __init__(self, configuration: SchemaUpgradeConfiguration, test_all=True):
         for entity_version in configuration.entity_versions_to_upgrade:
-            SchemaUpgradeConfigurationTester(entity_version)
+            if test_all or configuration.new_in_milestone(entity_version):
+                SchemaUpgradeConfigurationTester(entity_version)
             Progress.increment_schema_upgrade()
 
 

@@ -80,6 +80,7 @@ class CommunityRepo(object):
 
     def __init__(self, path=None):
         self.ok = False
+        self.url = 'No remote URL'
         if path is None:
             path = os.getenv('COMMUNITY_SCHEMA_REPO')
         if path is not None:
@@ -100,6 +101,15 @@ class CommunityRepo(object):
                 break
             self.ok = True
             Logger.stage_info_pop()
+
+    def remote_schema_status(self) -> dict[str, str]:
+        if not self.ok:
+            return {}
+        path = os.path.join(self.community_repo.working_dir, *Constants.GENERATED_FOLDER,
+                            Constants.SCHEMA_STATUS_SETTINGS)
+        if os.path.isfile(path):
+            return Utility.load_json(path)
+        return {}
 
     def report(self) -> list:
         if not self.ok:
@@ -206,3 +216,9 @@ class TagComparator(object):
         for i, sv in enumerate(sv2):
             sv2[i] = int(sv)
         return Utility.compare_sem_ver_arrays(sv1, sv2)
+
+
+if __name__ == '__main__':
+    cr = CommunityRepo('C:\\Users\\gehrmann\\git_repos\\PyCharm\\community_dd')
+    ss = cr.remote_schema_status()
+    pass
