@@ -2,12 +2,12 @@
   "x-osdu-review-status": "Pending",
   "x-osdu-governance-model": "LOCAL",
   "x-osdu-governance-authorities": [
-    "SomeAuthority"
+    "OSDU"
   ],
   "$id": "https://schema.osdu.opengroup.org/json/reference-data/CementFluidProductName.1.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "CementFluidProductName",
-  "description": "The list of cement fluid product brand names classified by cement mud type.",
+  "description": "The vendor product name of the Cementing Fluid.",
   "type": "object",
   "x-osdu-virtual-properties": {
     "data.VirtualProperties.DefaultName": {
@@ -29,7 +29,7 @@
         "CementMudTypeID": {
           "type": "string",
           "title": "Cement Mud Type ID",
-          "description": "The mud type classification for the brand.",
+          "description": "The relationship to the cementing fluid.",
           "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-CementMudType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         }
       }

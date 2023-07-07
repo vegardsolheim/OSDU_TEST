@@ -130,7 +130,36 @@ BoundaryRelationType  →  NameAlias[].DefinitionOrganisationID
 CalculationMethodType  →  NameAlias[].DefinitionOrganisationID
 CatalogMapStateType  →  NameAlias[].DefinitionOrganisationID
 CellShapeType  →  NameAlias[].DefinitionOrganisationID
+CementAdditiveConcUnitOfMeasure  →  NameAlias[].DefinitionOrganisationID
+CementAdditiveConcUnitofMeasure  →  NameAlias[].DefinitionOrganisationID
+CementAdditiveConcentrationType  →  NameAlias[].DefinitionOrganisationID
+CementAdditiveFormulationType  →  NameAlias[].DefinitionOrganisationID
+CementAdditiveUnitOfMeasure  →  NameAlias[].DefinitionOrganisationID
+CementConstantGasMethod  →  NameAlias[].DefinitionOrganisationID
+CementDryBlendName  →  NameAlias[].DefinitionOrganisationID
+CementEvalLogType  →  NameAlias[].DefinitionOrganisationID
+CementExcessVolCalcMethod  →  NameAlias[].DefinitionOrganisationID
+CementFluidProductName  →  NameAlias[].DefinitionOrganisationID
+CementGasFoamType  →  NameAlias[].DefinitionOrganisationID
 CementJobType  →  NameAlias[].DefinitionOrganisationID
+CementMassUnitType  →  NameAlias[].DefinitionOrganisationID
+CementMixFluidType  →  NameAlias[].DefinitionOrganisationID
+CementMudType  →  NameAlias[].DefinitionOrganisationID
+CementPlacementMethod  →  NameAlias[].DefinitionOrganisationID
+CementPlugBaseSupportType  →  NameAlias[].DefinitionOrganisationID
+CementPlugStatusType  →  NameAlias[].DefinitionOrganisationID
+CementPlugType  →  NameAlias[].DefinitionOrganisationID
+CementPumpEquipmentType  →  NameAlias[].DefinitionOrganisationID
+CementPumpThroughEquipmentType  →  NameAlias[].DefinitionOrganisationID
+CementShoeTestType  →  NameAlias[].DefinitionOrganisationID
+CementSlurryClass  →  NameAlias[].DefinitionOrganisationID
+CementSlurryMixMethod  →  NameAlias[].DefinitionOrganisationID
+CementSlurryType  →  NameAlias[].DefinitionOrganisationID
+CementSqueezeMethod  →  NameAlias[].DefinitionOrganisationID
+CementSqueezeType  →  NameAlias[].DefinitionOrganisationID
+CementStageType  →  NameAlias[].DefinitionOrganisationID
+CementTOCLocateMethod  →  NameAlias[].DefinitionOrganisationID
+CementToolType  →  NameAlias[].DefinitionOrganisationID
 ChronoStratigraphy  →  NameAlias[].DefinitionOrganisationID
 CollectionPurpose  →  NameAlias[].DefinitionOrganisationID
 ColumnBasedTableType  →  NameAlias[].DefinitionOrganisationID
@@ -172,11 +201,14 @@ FacilityStateType  →  NameAlias[].DefinitionOrganisationID
 FacilityType  →  NameAlias[].DefinitionOrganisationID
 FaultThrowType  →  NameAlias[].DefinitionOrganisationID
 FeatureType  →  NameAlias[].DefinitionOrganisationID
+FluidAdditiveName  →  NameAlias[].DefinitionOrganisationID
 FluidContactType  →  NameAlias[].DefinitionOrganisationID
+FluidDensityMeasurementMethod  →  NameAlias[].DefinitionOrganisationID
 FluidPhaseType  →  NameAlias[].DefinitionOrganisationID
 FluidPropertyFacetName  →  NameAlias[].DefinitionOrganisationID
 FluidPropertyName  →  NameAlias[].DefinitionOrganisationID
 FluidRheologicalModelType  →  NameAlias[].DefinitionOrganisationID
+FluidRheometerTempDirection  →  NameAlias[].DefinitionOrganisationID
 FluidRole  →  NameAlias[].DefinitionOrganisationID
 FluidType  →  NameAlias[].DefinitionOrganisationID
 FormationIntegrityPressureDataSource  →  NameAlias[].DefinitionOrganisationID
@@ -408,6 +440,7 @@ WorkflowUsageType  →  NameAlias[].DefinitionOrganisationID
 abstract "AbstractWPCGroupType" <<Abstraction>> {
 Activity  →  NameAliases[].DefinitionOrganisationID
 AquiferInterpretation  →  NameAliases[].DefinitionOrganisationID
+CementJob  →  NameAliases[].DefinitionOrganisationID
 ColumnBasedTable  →  NameAliases[].DefinitionOrganisationID
 DataQuality  →  NameAliases[].DefinitionOrganisationID
 Document  →  NameAliases[].DefinitionOrganisationID
@@ -477,6 +510,9 @@ WellboreTrajectory  →  NameAliases[].DefinitionOrganisationID
 }
 package "reference-data Entities" as ReferenceData <<frame>>
 {
+class "FluidAdditiveName" <<reference-data>> {
+VendorOrganisationID
+}
 class "LogCurveType" <<reference-data>> {
 AcquisitionCompanyID
 }

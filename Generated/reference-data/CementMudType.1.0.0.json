@@ -4,7 +4,7 @@
   "$schema": "http://json-schema.org/draft-07/schema#",
   "x-osdu-schema-source": "osdu:wks:reference-data--CementMudType:1.0.0",
   "title": "CementMudType",
-  "description": "The list of cement mud types for classification.",
+  "description": "Sub-level type definition of one (of potentially several) mud systems used during the cement job.",
   "type": "object",
   "properties": {
     "id": {
@@ -120,9 +120,9 @@
   ],
   "additionalProperties": false,
   "x-osdu-review-status": "Pending",
-  "x-osdu-governance-model": "LOCAL",
+  "x-osdu-governance-model": "OPEN",
   "x-osdu-governance-authorities": [
-    "SomeAuthority"
+    "OSDU"
   ],
   "x-osdu-virtual-properties": {
     "data.VirtualProperties.DefaultName": {

@@ -139,6 +139,8 @@ Activity  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
 Activity  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
 AquiferInterpretation  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
 AquiferInterpretation  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
+CementJob  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
+CementJob  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
 ColumnBasedTable  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
 ColumnBasedTable  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
 DataQuality  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID

@@ -1,0 +1,89 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--CementExcessVolCalcMethod:Caliper",
+      "kind": "osdu:wks:reference-data--CementExcessVolCalcMethod:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Caliper",
+        "Description": "Hole Size outside pipe measured from caliper log to calculate an average diameter",
+        "Code": "Caliper",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Authoring/CementExcessVolCalcMethod.1.0.0.xlsx; commit SHA 1e6e2a9b.",
+        "CommitDate": "2023-07-07T15:52:54+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--CementExcessVolCalcMethod:Estimate",
+      "kind": "osdu:wks:reference-data--CementExcessVolCalcMethod:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Estimate",
+        "Description": "Hole Size estimates e.g. from cuttings, mud log, drilling behaviour",
+        "Code": "Estimate",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Authoring/CementExcessVolCalcMethod.1.0.0.xlsx; commit SHA 1e6e2a9b.",
+        "CommitDate": "2023-07-07T15:52:54+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--CementExcessVolCalcMethod:Offset",
+      "kind": "osdu:wks:reference-data--CementExcessVolCalcMethod:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Offset",
+        "Description": "Hole Size estimated from nearby offset wells",
+        "Code": "Offset",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Authoring/CementExcessVolCalcMethod.1.0.0.xlsx; commit SHA 1e6e2a9b.",
+        "CommitDate": "2023-07-07T15:52:54+00:00"
+      }
+    }
+  ]
+}

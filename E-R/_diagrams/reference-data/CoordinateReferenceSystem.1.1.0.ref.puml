@@ -36,6 +36,7 @@ SeismicBinGrid  →  ABCDBinGridSpatialLocation.AsIngestedCoordinates.Coordinate
 SeismicBinGrid  →  ABCDBinGridSpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 }
 abstract "AbstractFacilityVerticalMeasurement" <<abstract>> {
+CementJob  →  VerticalMeasurement.VerticalCRSID
 Coring  →  VerticalMeasurement.VerticalCRSID
 FormationIntegrityTest  →  VerticalMeasurement.VerticalCRSID
 HoleSection  →  VerticalMeasurement.VerticalCRSID
@@ -221,6 +222,10 @@ AquiferInterpretation  →  SpatialArea.AsIngestedCoordinates.CoordinateReferenc
 AquiferInterpretation  →  SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 AquiferInterpretation  →  SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID
 AquiferInterpretation  →  SpatialPoint.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+CementJob  →  SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID
+CementJob  →  SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+CementJob  →  SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID
+CementJob  →  SpatialPoint.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 ColumnBasedTable  →  SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID
 ColumnBasedTable  →  SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 ColumnBasedTable  →  SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID

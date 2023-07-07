@@ -106,6 +106,8 @@ Activity  →  SpatialArea.SpatialParameterTypeID
 Activity  →  SpatialPoint.SpatialParameterTypeID
 AquiferInterpretation  →  SpatialArea.SpatialParameterTypeID
 AquiferInterpretation  →  SpatialPoint.SpatialParameterTypeID
+CementJob  →  SpatialArea.SpatialParameterTypeID
+CementJob  →  SpatialPoint.SpatialParameterTypeID
 ColumnBasedTable  →  SpatialArea.SpatialParameterTypeID
 ColumnBasedTable  →  SpatialPoint.SpatialParameterTypeID
 DataQuality  →  SpatialArea.SpatialParameterTypeID

@@ -11,6 +11,7 @@ Given a namespace, source and target schema kinds, provide matching rule sets to
 * Governance Authorities: Platform Operators
 * Reference value type, governance model: LOCAL
 * Reference value workbook [ParentMatchingRuleSets.1.0.0.xlsx](../../ReferenceValues/Authoring/ParentMatchingRuleSets.1.0.0.xlsx)
+* **Superseded by** &rarr; [`osdu:wks:reference-data--ParentMatchingRuleSets:1.1.0`](ParentMatchingRuleSets.1.1.0.md)
 * Link to &rarr; Proposal workbook [schema-ParentMatchingRuleSets.1.0.0.xlsx](../../Proposals/reference-data/schema-ParentMatchingRuleSets.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema ParentMatchingRuleSets.1.0.0.json](../../Authoring/reference-data/ParentMatchingRuleSets.1.0.0.json)
 * Link to &rarr; [Generated Schema ParentMatchingRuleSets.1.0.0.json](../../Generated/reference-data/ParentMatchingRuleSets.1.0.0.json)

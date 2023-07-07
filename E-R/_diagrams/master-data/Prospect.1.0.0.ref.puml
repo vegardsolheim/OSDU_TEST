@@ -84,6 +84,7 @@ WellboreOpening  →  GeoContexts[].ProspectID
 abstract "AbstractWorkProductComponent" <<abstract>> {
 Activity  →  GeoContexts[].ProspectID
 AquiferInterpretation  →  GeoContexts[].ProspectID
+CementJob  →  GeoContexts[].ProspectID
 ColumnBasedTable  →  GeoContexts[].ProspectID
 DataQuality  →  GeoContexts[].ProspectID
 Document  →  GeoContexts[].ProspectID

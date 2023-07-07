@@ -106,6 +106,8 @@ Activity  →  SpatialArea.QuantitativeAccuracyBandID
 Activity  →  SpatialPoint.QuantitativeAccuracyBandID
 AquiferInterpretation  →  SpatialArea.QuantitativeAccuracyBandID
 AquiferInterpretation  →  SpatialPoint.QuantitativeAccuracyBandID
+CementJob  →  SpatialArea.QuantitativeAccuracyBandID
+CementJob  →  SpatialPoint.QuantitativeAccuracyBandID
 ColumnBasedTable  →  SpatialArea.QuantitativeAccuracyBandID
 ColumnBasedTable  →  SpatialPoint.QuantitativeAccuracyBandID
 DataQuality  →  SpatialArea.QuantitativeAccuracyBandID

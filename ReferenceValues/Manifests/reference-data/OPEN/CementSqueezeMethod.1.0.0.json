@@ -1,0 +1,145 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--CementSqueezeMethod:BradenheadSqueeze",
+      "kind": "osdu:wks:reference-data--CementSqueezeMethod:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Bradenhead Squeeze",
+        "Description": "Bradenhead Squeeze",
+        "Code": "BradenheadSqueeze",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Authoring/CementSqueezeMethod.1.0.0.xlsx; commit SHA 1e6e2a9b.",
+        "CommitDate": "2023-07-07T15:52:54+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--CementSqueezeMethod:RetrievableSqueezePacker",
+      "kind": "osdu:wks:reference-data--CementSqueezeMethod:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Retrievable Squeeze Packer",
+        "Description": "Retrievable Squeeze Packer",
+        "Code": "RetrievableSqueezePacker",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Authoring/CementSqueezeMethod.1.0.0.xlsx; commit SHA 1e6e2a9b.",
+        "CommitDate": "2023-07-07T15:52:54+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--CementSqueezeMethod:DrillableCementRetainerSqueeze",
+      "kind": "osdu:wks:reference-data--CementSqueezeMethod:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Drillable Cement Retainer Squeeze",
+        "Description": "Drillable Cement Retainer Squeeze",
+        "Code": "DrillableCementRetainerSqueeze",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Authoring/CementSqueezeMethod.1.0.0.xlsx; commit SHA 1e6e2a9b.",
+        "CommitDate": "2023-07-07T15:52:54+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--CementSqueezeMethod:RunningSqueeze",
+      "kind": "osdu:wks:reference-data--CementSqueezeMethod:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Running Squeeze",
+        "Description": "Running Squeeze",
+        "Code": "RunningSqueeze",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Authoring/CementSqueezeMethod.1.0.0.xlsx; commit SHA 1e6e2a9b.",
+        "CommitDate": "2023-07-07T15:52:54+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--CementSqueezeMethod:HesitationSqueeze",
+      "kind": "osdu:wks:reference-data--CementSqueezeMethod:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Hesitation Squeeze",
+        "Description": "Hesitation Squeeze",
+        "Code": "HesitationSqueeze",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Authoring/CementSqueezeMethod.1.0.0.xlsx; commit SHA 1e6e2a9b.",
+        "CommitDate": "2023-07-07T15:52:54+00:00"
+      }
+    }
+  ]
+}

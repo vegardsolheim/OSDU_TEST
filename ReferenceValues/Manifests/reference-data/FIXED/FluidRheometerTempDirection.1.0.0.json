@@ -1,0 +1,61 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--FluidRheometerTempDirection:Up",
+      "kind": "osdu:wks:reference-data--FluidRheometerTempDirection:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Up",
+        "Description": "Up - temperature rising as rheometer readings taken",
+        "Code": "Up",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Authoring/FluidRheometerTempDirection.1.0.0.xlsx; commit SHA 1e6e2a9b.",
+        "CommitDate": "2023-07-07T15:52:54+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--FluidRheometerTempDirection:Down",
+      "kind": "osdu:wks:reference-data--FluidRheometerTempDirection:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Down",
+        "Description": "Down - temperature dropping as rheometer readings taken",
+        "Code": "Down",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Authoring/FluidRheometerTempDirection.1.0.0.xlsx; commit SHA 1e6e2a9b.",
+        "CommitDate": "2023-07-07T15:52:54+00:00"
+      }
+    }
+  ]
+}

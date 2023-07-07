@@ -1,0 +1,203 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--CementAdditiveUnitOfMeasure:gal",
+      "kind": "osdu:wks:reference-data--CementAdditiveUnitOfMeasure:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "gal",
+        "NameAlias": [
+          {
+            "AliasName": "gallon"
+          }
+        ],
+        "Description": "gallon",
+        "Code": "gal",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Authoring/CementAdditiveUnitOfMeasure.1.0.0.xlsx; commit SHA 1e6e2a9b.",
+        "CommitDate": "2023-07-07T15:52:54+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--CementAdditiveUnitOfMeasure:lb",
+      "kind": "osdu:wks:reference-data--CementAdditiveUnitOfMeasure:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "lb",
+        "NameAlias": [
+          {
+            "AliasName": "pound"
+          }
+        ],
+        "Description": "pound",
+        "Code": "lb",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Authoring/CementAdditiveUnitOfMeasure.1.0.0.xlsx; commit SHA 1e6e2a9b.",
+        "CommitDate": "2023-07-07T15:52:54+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--CementAdditiveUnitOfMeasure:cc",
+      "kind": "osdu:wks:reference-data--CementAdditiveUnitOfMeasure:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "cc",
+        "NameAlias": [
+          {
+            "AliasName": "cubic centimetre"
+          }
+        ],
+        "Description": "cubic centimetre",
+        "Code": "cc",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Authoring/CementAdditiveUnitOfMeasure.1.0.0.xlsx; commit SHA 1e6e2a9b.",
+        "CommitDate": "2023-07-07T15:52:54+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--CementAdditiveUnitOfMeasure:cu%20ft",
+      "kind": "osdu:wks:reference-data--CementAdditiveUnitOfMeasure:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "cu ft",
+        "NameAlias": [
+          {
+            "AliasName": "cubic foot"
+          }
+        ],
+        "Description": "cubic foot",
+        "Code": "cu ft",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Authoring/CementAdditiveUnitOfMeasure.1.0.0.xlsx; commit SHA 1e6e2a9b.",
+        "CommitDate": "2023-07-07T15:52:54+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--CementAdditiveUnitOfMeasure:scf",
+      "kind": "osdu:wks:reference-data--CementAdditiveUnitOfMeasure:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "scf",
+        "NameAlias": [
+          {
+            "AliasName": "standard cubic foot"
+          }
+        ],
+        "Description": "standard cubic foot",
+        "Code": "scf",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Authoring/CementAdditiveUnitOfMeasure.1.0.0.xlsx; commit SHA 1e6e2a9b.",
+        "CommitDate": "2023-07-07T15:52:54+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--CementAdditiveUnitOfMeasure:litre",
+      "kind": "osdu:wks:reference-data--CementAdditiveUnitOfMeasure:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "litre",
+        "NameAlias": [
+          {
+            "AliasName": "L"
+          }
+        ],
+        "Description": "L",
+        "Code": "litre",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Authoring/CementAdditiveUnitOfMeasure.1.0.0.xlsx; commit SHA 1e6e2a9b.",
+        "CommitDate": "2023-07-07T15:52:54+00:00"
+      }
+    }
+  ]
+}

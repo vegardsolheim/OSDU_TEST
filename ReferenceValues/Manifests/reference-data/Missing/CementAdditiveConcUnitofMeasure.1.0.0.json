@@ -1,0 +1,430 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--CementAdditiveConcUnitofMeasure:galpersk",
+      "kind": "osdu:wks:reference-data--CementAdditiveConcUnitofMeasure:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "gal/sk",
+        "Description": "gallons per sack",
+        "Code": "galpersk",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Authoring/CementAdditiveConcUnitofMeasure.1.0.0.xlsx; commit SHA 1e6e2a9b.",
+        "CommitDate": "2023-07-07T15:52:54+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--CementAdditiveConcUnitofMeasure:bblpersk",
+      "kind": "osdu:wks:reference-data--CementAdditiveConcUnitofMeasure:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "bbl/sk",
+        "Description": "barrels per sack",
+        "Code": "bblpersk",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Authoring/CementAdditiveConcUnitofMeasure.1.0.0.xlsx; commit SHA 1e6e2a9b.",
+        "CommitDate": "2023-07-07T15:52:54+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--CementAdditiveConcUnitofMeasure:galperbbl",
+      "kind": "osdu:wks:reference-data--CementAdditiveConcUnitofMeasure:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "gal/bbl",
+        "Description": "gallons per barrel",
+        "Code": "galperbbl",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Authoring/CementAdditiveConcUnitofMeasure.1.0.0.xlsx; commit SHA 1e6e2a9b.",
+        "CommitDate": "2023-07-07T15:52:54+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--CementAdditiveConcUnitofMeasure:Lpercubicmetrewt",
+      "kind": "osdu:wks:reference-data--CementAdditiveConcUnitofMeasure:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "L/m\u00b3wt",
+        "Description": "L/m\u00b3wt",
+        "Code": "Lpercubicmetrewt",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Authoring/CementAdditiveConcUnitofMeasure.1.0.0.xlsx; commit SHA 1e6e2a9b.",
+        "CommitDate": "2023-07-07T15:52:54+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--CementAdditiveConcUnitofMeasure:K%2Fm%C2%B3wt",
+      "kind": "osdu:wks:reference-data--CementAdditiveConcUnitofMeasure:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "K/m\u00b3wt",
+        "Description": "K/m\u00b3wt",
+        "Code": "K/m\u00b3wt",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Authoring/CementAdditiveConcUnitofMeasure.1.0.0.xlsx; commit SHA 1e6e2a9b.",
+        "CommitDate": "2023-07-07T15:52:54+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--CementAdditiveConcUnitofMeasure:ftcubedpersk",
+      "kind": "osdu:wks:reference-data--CementAdditiveConcUnitofMeasure:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "ft\u00b3/sk",
+        "Description": "Cubic feet per sack",
+        "Code": "ftcubedpersk",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Authoring/CementAdditiveConcUnitofMeasure.1.0.0.xlsx; commit SHA 1e6e2a9b.",
+        "CommitDate": "2023-07-07T15:52:54+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--CementAdditiveConcUnitofMeasure:lbpersk",
+      "kind": "osdu:wks:reference-data--CementAdditiveConcUnitofMeasure:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "lb/sk",
+        "Description": "Pound per sack",
+        "Code": "lbpersk",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Authoring/CementAdditiveConcUnitofMeasure.1.0.0.xlsx; commit SHA 1e6e2a9b.",
+        "CommitDate": "2023-07-07T15:52:54+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--CementAdditiveConcUnitofMeasure:lperHkg",
+      "kind": "osdu:wks:reference-data--CementAdditiveConcUnitofMeasure:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "l/Hkg",
+        "Description": "Litres per hundred kilograms",
+        "Code": "lperHkg",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Authoring/CementAdditiveConcUnitofMeasure.1.0.0.xlsx; commit SHA 1e6e2a9b.",
+        "CommitDate": "2023-07-07T15:52:54+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--CementAdditiveConcUnitofMeasure:ltspermr",
+      "kind": "osdu:wks:reference-data--CementAdditiveConcUnitofMeasure:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "lts/mr",
+        "Description": "lts/mr",
+        "Code": "ltspermr",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Authoring/CementAdditiveConcUnitofMeasure.1.0.0.xlsx; commit SHA 1e6e2a9b.",
+        "CommitDate": "2023-07-07T15:52:54+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--CementAdditiveConcUnitofMeasure:percentbwoc",
+      "kind": "osdu:wks:reference-data--CementAdditiveConcUnitofMeasure:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "%bwoc",
+        "Description": "percent by weight of cement",
+        "Code": "percentbwoc",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Authoring/CementAdditiveConcUnitofMeasure.1.0.0.xlsx; commit SHA 1e6e2a9b.",
+        "CommitDate": "2023-07-07T15:52:54+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--CementAdditiveConcUnitofMeasure:percentbwow",
+      "kind": "osdu:wks:reference-data--CementAdditiveConcUnitofMeasure:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "%bwow",
+        "Description": "percent by weight of water",
+        "Code": "percentbwow",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Authoring/CementAdditiveConcUnitofMeasure.1.0.0.xlsx; commit SHA 1e6e2a9b.",
+        "CommitDate": "2023-07-07T15:52:54+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--CementAdditiveConcUnitofMeasure:lbpergal",
+      "kind": "osdu:wks:reference-data--CementAdditiveConcUnitofMeasure:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "lb/gal",
+        "NameAlias": [
+          {
+            "AliasName": "ppg"
+          }
+        ],
+        "Description": "pounds per gallon (ppg)",
+        "Code": "lbpergal",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Authoring/CementAdditiveConcUnitofMeasure.1.0.0.xlsx; commit SHA 1e6e2a9b.",
+        "CommitDate": "2023-07-07T15:52:54+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--CementAdditiveConcUnitofMeasure:lbs",
+      "kind": "osdu:wks:reference-data--CementAdditiveConcUnitofMeasure:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "lbs",
+        "Description": "pounds",
+        "Code": "lbs",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Authoring/CementAdditiveConcUnitofMeasure.1.0.0.xlsx; commit SHA 1e6e2a9b.",
+        "CommitDate": "2023-07-07T15:52:54+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--CementAdditiveConcUnitofMeasure:lbperbbl",
+      "kind": "osdu:wks:reference-data--CementAdditiveConcUnitofMeasure:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "lb/bbl",
+        "Description": "pounds per barrel",
+        "Code": "lbperbbl",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Authoring/CementAdditiveConcUnitofMeasure.1.0.0.xlsx; commit SHA 1e6e2a9b.",
+        "CommitDate": "2023-07-07T15:52:54+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--CementAdditiveConcUnitofMeasure:kgperm3",
+      "kind": "osdu:wks:reference-data--CementAdditiveConcUnitofMeasure:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "kg/m3",
+        "Description": "kilogram per cubic metre",
+        "Code": "kgperm3",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Authoring/CementAdditiveConcUnitofMeasure.1.0.0.xlsx; commit SHA 1e6e2a9b.",
+        "CommitDate": "2023-07-07T15:52:54+00:00"
+      }
+    }
+  ]
+}

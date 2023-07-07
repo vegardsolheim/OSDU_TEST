@@ -4,7 +4,7 @@
   "$schema": "http://json-schema.org/draft-07/schema#",
   "x-osdu-schema-source": "osdu:wks:reference-data--FluidAdditiveName:1.0.0",
   "title": "FluidAdditiveName",
-  "description": "Each additive associated to an AdditiveType and an AdditiveRole. Vendor association useful, but likely tricky to implement as would require association to Organisation",
+  "description": "Any additive added to any fluid defined as part of the cement job.",
   "type": "object",
   "properties": {
     "id": {
@@ -159,7 +159,7 @@
   "x-osdu-review-status": "Pending",
   "x-osdu-governance-model": "LOCAL",
   "x-osdu-governance-authorities": [
-    "SomeAuthority"
+    "OSDU"
   ],
   "x-osdu-virtual-properties": {
     "data.VirtualProperties.DefaultName": {
