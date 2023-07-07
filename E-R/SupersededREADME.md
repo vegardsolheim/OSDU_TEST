@@ -24,7 +24,7 @@ Legend: each bullet links to the entity type documentation &mdash; followed by t
 
 ## "abstract" Schemas
 
-Total number of schemas in this group-type: 25
+Total number of schemas in this group-type: 27
 * [AbstractActivityParameter.1.0.0](abstract/AbstractActivityParameter.1.0.0.md) &mdash; _General parameter value used in one instance of activity.[Without inheritance, combined specializations.]_
 * [AbstractAnyCrsFeatureCollection.1.0.0](abstract/AbstractAnyCrsFeatureCollection.1.0.0.md) &mdash; _A schema like GeoJSON FeatureCollection with a non-WGS 84 CRS context; based on https://geojson.org/schema/FeatureCollection.json. Attention: the coordinate order is fixed: Longitude/Easting/Westing/X first, followed by Latitude/Northing/Southing/Y, optionally height as third coordinate._
 * [AbstractBinGrid.1.0.0](abstract/AbstractBinGrid.1.0.0.md) &mdash; _The shared properties for a bin grid._
@@ -35,12 +35,14 @@ Total number of schemas in this group-type: 25
 * [AbstractFacilityEvent.1.0.0](abstract/AbstractFacilityEvent.1.0.0.md) &mdash; _A significant occurrence in the life of a facility, which often changes its state, or the state of one of its components. It can describe a point-in-time (event) or a time interval of a specific type (FacilityEventType)._
 * [AbstractFacilityOperator.1.0.0](abstract/AbstractFacilityOperator.1.0.0.md) &mdash; _The organisation that was responsible for a facility at some point in time._
 * [AbstractFacilityState.1.0.0](abstract/AbstractFacilityState.1.0.0.md) &mdash; _The life cycle status of a facility at some point in time._
+* [AbstractInterpretation.1.0.0](abstract/AbstractInterpretation.1.0.0.md) &mdash; _The group of properties shared by different kinds of interpretations_
 * [AbstractMaster.1.0.0](abstract/AbstractMaster.1.0.0.md) &mdash; _Properties shared with all master-data schema instances._
 * [AbstractMaster.1.1.0](abstract/AbstractMaster.1.1.0.md) &mdash; _Properties shared with all master-data schema instances._
 * [AbstractProjectActivity.1.0.0](abstract/AbstractProjectActivity.1.0.0.md) &mdash; _The activity abstraction for projects and surveys (master-data)._
 * [AbstractProjectActivity.1.1.0](abstract/AbstractProjectActivity.1.1.0.md) &mdash; _The activity abstraction for projects and surveys (master-data)._
 * [AbstractQualityMetric.1.0.0](abstract/AbstractQualityMetric.1.0.0.md) &mdash; _Generic quality metric schema fragment containing the universal properties for data profiling and data metrics of OSDU objects._
 * [AbstractReferencePropertyType.1.0.0](abstract/AbstractReferencePropertyType.1.0.0.md) &mdash; _The purpose of this schema is best understood in the context of a columnar dataset: the AbstractReferencePropertyType describes a column in a columnar dataset by declaring its value type (number, string), a UnitQuantity if the value type is a number, a kind if the string value is actually a relationship to a e.g. reference-data type._
+* [AbstractReferencePropertyType.1.1.0](abstract/AbstractReferencePropertyType.1.1.0.md) &mdash; _The purpose of this schema is best understood in the context of a columnar dataset: the AbstractReferencePropertyType describes a column in a columnar dataset by declaring its value type (number, string), a UnitQuantity if the value type is a number, a kind if the string value is actually a relationship to a e.g. reference-data type._
 * [AbstractSpatialLocation.1.0.0](abstract/AbstractSpatialLocation.1.0.0.md) &mdash; _A geographic object which can be described by a set of points._
 * [AbstractTechnicalAssurance.1.0.0](abstract/AbstractTechnicalAssurance.1.0.0.md) &mdash; _Describes a record's overall suitability for general business consumption based on level of trust._
 * [AbstractTechnicalAssurance.1.1.0](abstract/AbstractTechnicalAssurance.1.1.0.md) &mdash; _Describes a record's overall suitability for general business consumption based on level of trust._
@@ -72,7 +74,7 @@ Total number of schemas in this group-type: 4
 
 ## "master-data" Group-Type Schemas
 
-Total number of schemas in this group-type: 80
+Total number of schemas in this group-type: 82
 
 &rarr; [Usage Guide documentation for group type `master-data`, Chapter 2.1 Master Data](../Guides/Chapters/02-GroupType.md#21-master-data)
 
@@ -118,6 +120,8 @@ Total number of schemas in this group-type: 80
 * [Play.1.0.0](master-data/Play.1.0.0.md) &mdash; _A named area that likely contains a combination of certain geological factors making it prospective for mineral exploration. It is often considered to be a set of prospects with a common set of characteristics._
 * [Prospect.1.0.0](master-data/Prospect.1.0.0.md) &mdash; _A named area or location, likely containing commercial deposits of a mineral, that is a candidate for extraction.  This normally means a candidate drilling location.._
 * [ReferenceLevel.1.0.0](master-data/ReferenceLevel.1.0.0.md) &mdash; _A reference level or horizontal reference surface, which can be re-used by many other entities. The area of use is indicated by data.SpatialLocation - as a polygon or as a point if used in context of a Well or Wellbore._
+* [Reservoir.0.0.0](master-data/Reservoir.0.0.0.md) &mdash; _Preliminary placeholder for the Reservoir schema._
+* [ReservoirSegment.0.0.0](master-data/ReservoirSegment.0.0.0.md) &mdash; _Preliminary placeholder for the ReservoirSegment schema._
 * [Rig.1.0.0](master-data/Rig.1.0.0.md) &mdash; _Definition of a drilling rig._
 * [Rig.1.1.0](master-data/Rig.1.1.0.md) &mdash; _Definition of a drilling rig._
 * [RigUtilization.1.0.0](master-data/RigUtilization.1.0.0.md) &mdash; _The utilization of a rig during the drilling phase of a section_
@@ -221,7 +225,7 @@ Total number of schemas in this group-type: 47
 
 ## "work-product-component" Group-Type Schemas
 
-Total number of schemas in this group-type: 149
+Total number of schemas in this group-type: 150
 
 &rarr; [Usage Guide documentation for group type `work-product-component`, Chapter 2.4 Work Product Component](../Guides/Chapters/02-GroupType.md#24-work-product-component)
 
@@ -236,6 +240,7 @@ Total number of schemas in this group-type: 149
 * [DataQuality.1.0.0](work-product-component/DataQuality.1.0.0.md) &mdash; _This is used to store result from a run of Data Quality Metric Evaluation engine. Captures summary information, such as which Business rule-set(s) and rule(s) have been used, when this was run and by whom. Detailed result (such as which rule failed, for which meta data item and what was offending value causing the rule to fail) is meant to be made available in a file that is linked to this work-product component. Through Lineage Assertion, this can relate to the entities which were used for the run of Evaluation engine, such as a collection of wells whose meta data were inspected by using a set of rules._
 * [DataQuality.1.1.0](work-product-component/DataQuality.1.1.0.md) &mdash; _This is used to store result from a run of Data Quality Metric Evaluation engine. Captures summary information, such as which Business rule-set(s) and rule(s) have been used, when this was run and by whom. Detailed result (such as which rule failed, for which meta data item and what was offending value causing the rule to fail) is meant to be made available in a file that is linked to this work-product component. Through Lineage Assertion, this can relate to the entities which were used for the run of Evaluation engine, such as a collection of wells whose meta data were inspected by using a set of rules._
 * [DataQuality.1.2.0](work-product-component/DataQuality.1.2.0.md) &mdash; _This is used to store result from a run of Data Quality Metric Evaluation engine. Captures summary information, such as which Business rule-set(s) and rule(s) have been used, when this was run and by whom. Detailed result (such as which rule failed, for which meta data item and what was offending value causing the rule to fail) is meant to be made available in a file that is linked to this work-product component. Through Lineage Assertion, this can relate to the entities which were used for the run of Evaluation engine, such as a collection of wells whose meta data were inspected by using a set of rules._
+* [DataQuality.1.3.0](work-product-component/DataQuality.1.3.0.md) &mdash; _This is used to store result from a run of Data Quality Metric Evaluation engine. Captures summary information, such as which Business rule-set(s) and rule(s) have been used, when this was run and by whom. Detailed result (such as which rule failed, for which meta data item and what was offending value causing the rule to fail) is meant to be made available in a file that is linked to this work-product component. Through Lineage Assertion, this can relate to the entities which were used for the run of Evaluation engine, such as a collection of wells whose meta data were inspected by using a set of rules._
 * [Document.1.0.0](work-product-component/Document.1.0.0.md) &mdash; _A document can be any document that is required to be stored in an electronic format. Examples of this could be daily drilling reports, drilling schematics, or material quality analysis reports._
 * [Document.1.1.0](work-product-component/Document.1.1.0.md) &mdash; _A document can be any document that is required to be stored in an electronic format. Examples of this could be daily drilling reports, drilling schematics, or material quality analysis reports._
 * [EarthModelInterpretation.1.0.0](work-product-component/EarthModelInterpretation.1.0.0.md) &mdash; _A single, consistent interpretation of an entire earth model._

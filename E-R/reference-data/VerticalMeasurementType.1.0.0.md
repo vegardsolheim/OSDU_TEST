@@ -123,6 +123,8 @@ The horizontal plane of reference for depth measurement in a well, where the mea
 * **Note:** The example records refer to a newer schema version VerticalMeasurementType.1.0.2.
 * Status: Published
 * Governance: OPEN
+* This list is curated and governed by PPDM under the name(s): PPDM Alias/Alternate Name "**Vertical Measurement Type**", PPDM Alias/Alternate Name "**Zero Depth Point**", PPDM List Name "**Well Datum Type**", PPDM Table Name "**R_VERTICAL_DATUM_TYPE**"
+  * [PPDM Association "Well_Datum_Type" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Well_Datum_Type)
 * The table below shows all 55 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [VerticalMeasurementType](../../ReferenceValues/Manifests/reference-data/OPEN/VerticalMeasurementType.1.0.2.json).
 * Link to the reference value workbook for &rarr; [VerticalMeasurementType.1.0.2.xlsx](../../ReferenceValues/Published/VerticalMeasurementType.1.0.2.xlsx).
@@ -198,6 +200,7 @@ The horizontal plane of reference for depth measurement in a well, where the mea
 | Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
 | Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.3.0](../work-product-component/DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
+| Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
 | Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [FaultSystem.1.0.0](../work-product-component/FaultSystem.1.0.0.md) | VerticalMeasurementTypeID | one |  |

@@ -4,24 +4,40 @@
 
 # Milestone 19 Migration
 
-# abstract
+## abstract
 
+* Searchable Reviewers[], renamed (deprecated old/added new) properties `WorkflowPersonaTypeID`, `WorkflowUsageTypeID` (
+  consistency) and added relationships to data quality rules and
+  records: [AbstractTechnicalAssurance:1.2.0](abstract--AbstractTechnicalAssurance.1.1.0.md)
+  * Include AbstractTechnicalAssurance:1.2.0 in [AbstractMaster:1.2.0](abstract--AbstractMaster.1.1.0.md)
+  * Include AbstractTechnicalAssurance:1.2.0 in [AbstractWPCGroupType:1.2.0](abstract--AbstractWPCGroupType.1.1.0.md)
+* Augmented [AbstractReferencePropertyType:1.2.0](abstract--AbstractReferencePropertyType.1.1.0.md) by a UnitOfMeasureID, which is consumed by
+    * [AbstractColumnBasedTable:1.1.0](abstract--AbstractColumnBasedTable.1.0.0.md) 
 * Changed to include compressed/uncompressed byte count &rarr; [AbstractCompressionInfo.1.0.0.md](abstract--AbstractCompressionInfo.1.0.0.md)
-* Changed to include AbstractTechnicalAssurance:1.2.0 &rarr; [AbstractMaster.1.1.0.md](abstract--AbstractMaster.1.1.0.md)
-
-[Back to TOC](#TOC)
-
-# abstract
-
-* Include AbstractTechnicalAssurance.1.2.0 [AbstractMaster.1.1.0.md](abstract--AbstractMaster.1.1.0.md)
-* Searchable Reviewers[] [AbstractTechnicalAssurance.1.1.0.md](abstract--AbstractTechnicalAssurance.1.1.0.md)
-* Include AbstractTechnicalAssurance.1.2.0 [AbstractWPCGroupType.1.1.0.md](abstract--AbstractWPCGroupType.1.1.0.md)
+* Added an optional `MeanPossibleAge` property
+  to [AbstractInterpretation:1.1.0](abstract--AbstractInterpretation.1.0.0.md). Since all work-product-components were
+  updated, this change did not cause any extra schema version incrementation. Version 1.1.0 is included by:
+    1. [`osdu:wks:work-product-component--AquiferInterpretation.1.2.0`](work-product-component--AquiferInterpretation.1.1.0.md)
+    2. [`osdu:wks:work-product-component--EarthModelInterpretation.1.2.0`](work-product-component--EarthModelInterpretation.1.1.0.md)
+    3. [`osdu:wks:work-product-component--FaultInterpretation.1.2.0`](work-product-component--FaultInterpretation.1.1.0.md)
+    4. [`osdu:wks:work-product-component--FluidBoundaryInterpretation.1.2.0`](work-product-component--FluidBoundaryInterpretation.1.1.0.md)
+    5. [`osdu:wks:work-product-component--GeobodyBoundaryInterpretation.1.2.0`](work-product-component--GeobodyBoundaryInterpretation.1.1.0.md)
+    6. [`osdu:wks:work-product-component--GeobodyInterpretation.1.2.0`](work-product-component--GeobodyInterpretation.1.1.0.md)
+    7. [`osdu:wks:work-product-component--GeologicUnitOccurrenceInterpretation.1.2.0`](work-product-component--GeologicUnitOccurrenceInterpretation.1.1.0.md)
+    8. [`osdu:wks:work-product-component--HorizonInterpretation.1.2.0`](work-product-component--HorizonInterpretation.1.1.0.md)
+    9. [`osdu:wks:work-product-component--ReservoirCompartmentInterpretation.1.2.0`](work-product-component--ReservoirCompartmentInterpretation.1.1.0.md)
+    10. [`osdu:wks:work-product-component--RockFluidOrganizationInterpretation.1.2.0`](work-product-component--RockFluidOrganizationInterpretation.1.1.0.md)
+    11. [`osdu:wks:work-product-component--RockFluidUnitInterpretation.1.2.0`](work-product-component--RockFluidUnitInterpretation.1.1.0.md)
+    12. [`osdu:wks:work-product-component--StratigraphicColumnRankInterpretation.1.3.0`](work-product-component--StratigraphicColumnRankInterpretation.1.2.0.md)
+    13. [`osdu:wks:work-product-component--StratigraphicUnitInterpretation.1.2.0`](work-product-component--StratigraphicUnitInterpretation.1.1.0.md)
+    14. [`osdu:wks:work-product-component--StructuralOrganizationInterpretation.1.2.0`](work-product-component--StructuralOrganizationInterpretation.1.1.0.md)
+    15. [`osdu:wks:work-product-component--VoidageGroupInterpretation.1.2.0`](work-product-component--VoidageGroupInterpretation.1.1.0.md)
 
 ---
 
 [Back to TOC](#TOC)
 
-# dataset
+## dataset
 
 * include AbstractCompressionInfo:1.1.0 and some new properties &rarr; [FileCollection.Bluware.OpenVDS.1.0.0.md](dataset--FileCollection.Bluware.OpenVDS.1.0.0.md) as well as the new [AbstractSeismicPrecision](../../../E-R/abstract/AbstractSeismicPrecision.1.0.0.md).
 * include AbstractCompressionInfo:1.1.0 &rarr; [FileCollection.SEGD.1.0.0.md](dataset--FileCollection.SEGD.1.0.0.md)
@@ -32,7 +48,7 @@
 
 [Back to TOC](#TOC)
 
-# master-data
+## master-data
 
 * Changed to AbstractMaster:1.2.0 with AbstractTechnicalAssurance:1.2.0 &rarr; [ActivityPlan.1.2.0](master-data--ActivityPlan.1.1.0.md) &mdash; _Information about a series of well-planning activities._
 * Changed to AbstractMaster:1.2.0 with AbstractTechnicalAssurance:1.2.0 &rarr; [ActivityTemplate.1.1.0](master-data--ActivityTemplate.1.0.0.md) &mdash; _Description of one type of activity, e.g., a work-step in a workflow._
@@ -62,8 +78,8 @@
 * Changed to AbstractMaster:1.2.0 with AbstractTechnicalAssurance:1.2.0 &rarr; [Play.1.1.0](master-data--Play.1.0.0.md) &mdash; _A named area that likely contains a combination of certain geological factors making it prospective for mineral exploration. It is often considered to be a set of prospects with a common set of characteristics._
 * Changed to AbstractMaster:1.2.0 with AbstractTechnicalAssurance:1.2.0 &rarr; [Prospect.1.1.0](master-data--Prospect.1.0.0.md) &mdash; _A named area or location, likely containing commercial deposits of a mineral, that is a candidate for extraction.  This normally means a candidate drilling location.._
 * Changed to AbstractMaster:1.2.0 with AbstractTechnicalAssurance:1.2.0 &rarr; [ReferenceLevel.1.1.0](master-data--ReferenceLevel.1.0.0.md) &mdash; _A reference level or horizontal reference surface, which can be re-used by many other entities. The area of use is indicated by data.SpatialLocation - as a polygon or as a point if used in context of a Well or Wellbore._
-* Coming with Reservoir Management M19: Reservoir.1.0.0 &mdash; _Preliminary placeholder for the Reservoir schema._
-* Coming with Reservoir Management M19: ReservoirSegment.1.0.0 &mdash; _Preliminary placeholder for the ReservoirSegment schema._
+* New with Reservoir Management M19, replacing an experimental schema: [Reservoir.1.0.0](master-data--Reservoir.0.0.0.md) _A reservoir is a subsurface rock formation which 1) is a volume of porous and permeable rock and 2) contains an individual and separate natural accumulation of moveable fluids that are confined by impermeable rock formations. Fluids may be produced from a reservoir and injected into a reservoir for increased recovery, storage or disposal._
+* New with Reservoir Management M19, replacing an experimental schema: [ReservoirSegment.1.0.0](master-data--ReservoirSegment.0.0.0.md) _A reservoir segment is an earth volume within a reservoir (e.g., reservoir zone, reservoir pattern, subsidence bowl, drainage region of one or more wells, etc.). Each reservoir segment is a unique and spatially non-overlapping part of a reservoir._
 * Changed to AbstractMaster:1.2.0 with AbstractTechnicalAssurance:1.2.0 &rarr; [Rig.1.2.0](master-data--Rig.1.1.0.md) &mdash; _Definition of a drilling rig._
 * Changed to AbstractMaster:1.2.0 with AbstractTechnicalAssurance:1.2.0 &rarr; [RigUtilization.1.1.0](master-data--RigUtilization.1.0.0.md) &mdash; _The utilization of a rig during the drilling phase of a section_
 * Changed to AbstractMaster:1.2.0 with AbstractTechnicalAssurance:1.2.0 &rarr; [Risk.1.1.0](master-data--Risk.1.0.0.md) &mdash; _Possible risk potentially encountered during the run of a drilling program or a single string run._
@@ -89,7 +105,7 @@
 
 [Back to TOC](#TOC)
 
-# reference-data
+## reference-data
 
 * Two additional coordinate reference systems for California zone VIII (NAD27), [CoordinateReferenceSystem:1.1.0](reference-data--CoordinateReferenceSystem.1.1.0.md)
 * PPDM adoption: [SaturationMethodType:1.0.1](reference-data--SaturationMethodType.1.0.0.md)
@@ -98,9 +114,15 @@
 **_Deprecations_**
 
 * Deprecated [ActivityType:1.0.1](reference-data--ActivityType.1.0.0.md) superseded by [TubularAssemblyActivityType:.1.0.0](../../../E-R/reference-data/TubularAssemblyActivityType.1.0.0.md)
-* Deprecated [SectionType:1.0.1](reference-data--SectionType.1.0.0.md) superseded by [TubularSectionType:.1.0.0](../../../E-R/reference-data/TubularSectionType.1.0.0.md)
+* Two additional CRSs [CoordinateReferenceSystem:1.1.0](reference-data--CoordinateReferenceSystem.1.1.0.md)
+* One additional value and revised descriptions for [DataRulePurposeType:1.0.0](reference-data--DataRulePurposeType.1.0.0.md)
+* Revised descriptions for [OSDUJsonExtensions:1.0.0](reference-data--OSDUJsonExtensions.1.0.0.md)
 * Deprecated [QualityDataRule:1.1.1](reference-data--QualityDataRule.1.1.0.md) superseded by [DataQualityRule:1.0.0](../../../E-R/reference-data/DataQualityRule.1.0.0.md)
 * Deprecated [QualityDataRuleSet:2.0.1](reference-data--QualityDataRuleSet.2.0.0.md) superseded by [DataQualityRuleSet:1.0.0](../../../E-R/reference-data/DataQualityRuleSet.1.0.0.md)
+* PPDM patch revisions for [SaturationMethodType:1.0.0](reference-data--SaturationMethodType.1.0.0.md)
+* Deprecated [SectionType:1.0.1](reference-data--SectionType.1.0.0.md) superseded by [TubularSectionType:1.0.0](../../../E-R/reference-data/TubularSectionType.1.0.0.md)
+* PPDM patch revisions for [SaturationMethodType:1.0.2](reference-data--SeismicGeometryType.1.0.1.md)
+* Now referring to TubularSectionType [TubularComponentType:1.1.0](reference-data--TubularComponentType.1.0.0.md)
 
 ---
 
@@ -108,11 +130,12 @@
 
 ---
 
-# work-product-component
+## work-product-component
 
 * Changed to AbstractWPCGroupType:1.2.0 with AbstractTechnicalAssurance:1.2.0 &rarr; [Activity.1.3.0.md](work-product-component--Activity.1.3.0.md)
-* Changed to AbstractWPCGroupType:1.2.0 with AbstractTechnicalAssurance:1.2.0 &rarr; [ColumnBasedTable.1.1.0.md](work-product-component--ColumnBasedTable.1.1.0.md)
+* Changed to include AbstractReferencePropertyType:1.2.0 and AbstractWPCGroupType:1.2.0 with AbstractTechnicalAssurance:1.2.0 &rarr; [ColumnBasedTable.1.1.0.md](work-product-component--ColumnBasedTable.1.1.0.md)
 * Changed to AbstractWPCGroupType:1.2.0 with AbstractTechnicalAssurance:1.2.0 &rarr; [DataQuality.1.3.0.md](work-product-component--DataQuality.1.2.0.md)
+* **Breaking changes from DataQuality.1.3.0.md to [DataQuality.2.0.0.md](work-product-component--DataQuality.1.3.0.md)**
 * Changed to AbstractWPCGroupType:1.2.0 with AbstractTechnicalAssurance:1.2.0 &rarr; [Document.1.1.0.md](work-product-component--Document.1.1.0.md)
 * Changed to AbstractWPCGroupType:1.2.0 with AbstractTechnicalAssurance:1.2.0 &rarr; [EarthModelInterpretation.1.1.0.md](work-product-component--EarthModelInterpretation.1.1.0.md)
 * Changed to AbstractWPCGroupType:1.2.0 with AbstractTechnicalAssurance:1.2.0 &rarr; [FaultInterpretation.1.1.0.md](work-product-component--FaultInterpretation.1.1.0.md)
@@ -171,7 +194,7 @@
 * Changed to AbstractWPCGroupType:1.2.0 with AbstractTechnicalAssurance:1.2.0 &rarr; [UnstructuredGridRepresentation.1.1.0.md](work-product-component--UnstructuredGridRepresentation.1.1.0.md)
 * Changed to AbstractWPCGroupType:1.2.0 with AbstractTechnicalAssurance:1.2.0 &rarr; [VelocityModeling.1.2.0.md](work-product-component--VelocityModeling.1.2.0.md)
 * Changed to AbstractWPCGroupType:1.2.0 with AbstractTechnicalAssurance:1.2.0 &rarr; [VoidageGroupInterpretation.1.1.0.md](work-product-component--VoidageGroupInterpretation.1.1.0.md)
-* Changed to AbstractWPCGroupType:1.2.0 with AbstractTechnicalAssurance:1.2.0 &rarr; [WellboreIntervalSet.1.1.0.md](work-product-component--WellboreIntervalSet.1.1.0.md)
+* Changed to include AbstractColumnBasedTable:1.1.0 and AbstractWPCGroupType:1.2.0 with AbstractTechnicalAssurance:1.2.0 &rarr; [WellboreIntervalSet.1.1.0.md](work-product-component--WellboreIntervalSet.1.1.0.md)
 * Changed to AbstractWPCGroupType:1.2.0 with AbstractTechnicalAssurance:1.2.0 &rarr; [WellboreMarkerSet.1.3.0.md](work-product-component--WellboreMarkerSet.1.3.0.md)
 * Changed to AbstractWPCGroupType:1.2.0 with AbstractTechnicalAssurance:1.2.0 &rarr; [WellboreTrajectory.1.2.0.md](work-product-component--WellboreTrajectory.1.2.0.md)
 * Changed to AbstractWPCGroupType:1.2.0 with AbstractTechnicalAssurance:1.2.0 &rarr; [WellLog.1.3.0.md](work-product-component--WellLog.1.3.0.md)

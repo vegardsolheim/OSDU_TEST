@@ -166,6 +166,10 @@ ProcessedInSAR  →  SpatialArea.QuantitativeAccuracyBandID
 ProcessedInSAR  →  SpatialPoint.QuantitativeAccuracyBandID
 ReservoirCompartmentInterpretation  →  SpatialArea.QuantitativeAccuracyBandID
 ReservoirCompartmentInterpretation  →  SpatialPoint.QuantitativeAccuracyBandID
+ReservoirEstimatedVolumes  →  SpatialArea.QuantitativeAccuracyBandID
+ReservoirEstimatedVolumes  →  SpatialPoint.QuantitativeAccuracyBandID
+ReservoirModelScenario  →  SpatialArea.QuantitativeAccuracyBandID
+ReservoirModelScenario  →  SpatialPoint.QuantitativeAccuracyBandID
 RockFluidOrganizationInterpretation  →  SpatialArea.QuantitativeAccuracyBandID
 RockFluidOrganizationInterpretation  →  SpatialPoint.QuantitativeAccuracyBandID
 RockFluidUnitInterpretation  →  SpatialArea.QuantitativeAccuracyBandID

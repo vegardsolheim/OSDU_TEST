@@ -31,6 +31,7 @@ package "abstract Entities" as Abstract <<frame>>
 {
 abstract "AbstractContact" <<abstract>> {
 OperationsReport  →  JobContact[].RoleTypeID
+Reservoir  →  BusinessAssociate.RoleTypeID
 Risk  →  Mitigations[].Responsibles[].RoleTypeID
 Risk  →  Preventions[].Responsibles[].RoleTypeID
 Risk  →  RiskResponsibles[].RoleTypeID
@@ -124,6 +125,8 @@ PersistedCollection  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 PlannedLithology  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 ProcessedInSAR  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 ReservoirCompartmentInterpretation  →  TechnicalAssurances[].Reviewers[].RoleTypeID
+ReservoirEstimatedVolumes  →  TechnicalAssurances[].Reviewers[].RoleTypeID
+ReservoirModelScenario  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 RockFluidOrganizationInterpretation  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 RockFluidUnitInterpretation  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 RockImage  →  TechnicalAssurances[].Reviewers[].RoleTypeID

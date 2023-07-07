@@ -196,6 +196,10 @@ ProcessedInSAR  →  TechnicalAssurances[].AcceptableUsage[].DataQualityRuleSetI
 ProcessedInSAR  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityRuleSetID
 ReservoirCompartmentInterpretation  →  TechnicalAssurances[].AcceptableUsage[].DataQualityRuleSetID
 ReservoirCompartmentInterpretation  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityRuleSetID
+ReservoirEstimatedVolumes  →  TechnicalAssurances[].AcceptableUsage[].DataQualityRuleSetID
+ReservoirEstimatedVolumes  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityRuleSetID
+ReservoirModelScenario  →  TechnicalAssurances[].AcceptableUsage[].DataQualityRuleSetID
+ReservoirModelScenario  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityRuleSetID
 RockFluidOrganizationInterpretation  →  TechnicalAssurances[].AcceptableUsage[].DataQualityRuleSetID
 RockFluidOrganizationInterpretation  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityRuleSetID
 RockFluidUnitInterpretation  →  TechnicalAssurances[].AcceptableUsage[].DataQualityRuleSetID
@@ -270,8 +274,15 @@ class "DataQualityRuleSet" <<reference-data>> {
 DataRuleSetIDs[]
 }
 }
+package "work-product-component Entities" as WorkProductComponent <<frame>>
+{
+class "DataQuality" <<work-product-component>> {
+DataQualityRuleSetID
+}
+}
 "Abstract" -->  "DataQualityRuleSet"
 "ReferenceData" -->  "DataQualityRuleSet"
+"WorkProductComponent" -->  "DataQualityRuleSet"
 abstract "AbstractReferenceType" <<Abstraction>>
 "DataQualityRuleSet" -right-|>  "AbstractReferenceType"
 }

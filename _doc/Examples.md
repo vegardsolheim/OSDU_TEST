@@ -56,7 +56,7 @@ python Examples.py -e Well.1.0.0.json -s   # creates one example and stores the 
 Example usage for record validation:
 
 ```
-python Examples.py -v SomeRecord.json                     # validate SomeRecord against teh schema defined in kind
+python Examples.py -v SomeRecord.json                     # validate SomeRecord against the schema defined in kind
 python Examples.py -v SomeRecord.json -e Well.1.0.0.json  # validate SomeRecord against a specific schema (Well.1.0.0.json) 
 ```
 

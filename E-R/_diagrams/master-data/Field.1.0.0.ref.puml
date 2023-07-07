@@ -114,6 +114,8 @@ PersistedCollection  →  GeoContexts[].FieldID
 PlannedLithology  →  GeoContexts[].FieldID
 ProcessedInSAR  →  GeoContexts[].FieldID
 ReservoirCompartmentInterpretation  →  GeoContexts[].FieldID
+ReservoirEstimatedVolumes  →  GeoContexts[].FieldID
+ReservoirModelScenario  →  GeoContexts[].FieldID
 RockFluidOrganizationInterpretation  →  GeoContexts[].FieldID
 RockFluidUnitInterpretation  →  GeoContexts[].FieldID
 RockImage  →  GeoContexts[].FieldID
@@ -149,7 +151,14 @@ WellboreMarkerSet  →  GeoContexts[].FieldID
 WellboreTrajectory  →  GeoContexts[].FieldID
 }
 }
+package "work-product-component Entities" as WorkProductComponent <<frame>>
+{
+class "ReservoirEstimatedVolumes" <<work-product-component>> {
+ParentObjectID
+}
+}
 "Abstract" -->  "Field"
+"WorkProductComponent" -->  "Field"
 abstract "AbstractMaster" <<Abstraction>>
 "Field" -right-|>  "AbstractMaster"
 }

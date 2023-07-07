@@ -7,6 +7,7 @@ from typing import Union
 
 from Scripts.Utility import Utility
 from Scripts.Constants import Constants
+from Scripts.ManifestGenerator import RvConstants
 from Scripts.ReferenceValueRepoScanner import ReferenceValueRepoScanner
 
 
@@ -183,6 +184,8 @@ class ReferenceValueManifestReader(object):
             if self.original_entity != self.entity:
                 lines.append(f'* **Note:** The example records refer to a newer schema version {self.entity}.')
             lines.extend((f'* Status: {self.state}', f'* Governance: {self.governance}'))
+            if ppdm_gov := RvConstants.is_under_ppdm_governance(self.entity_name):
+                lines.extend(ppdm_gov)
             if self.manifest_records:
                 lines.append(self.__note_about_table())
             lines.append(self.__link_to_manifest())

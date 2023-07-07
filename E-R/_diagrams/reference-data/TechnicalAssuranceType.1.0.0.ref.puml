@@ -180,6 +180,8 @@ PersistedCollection  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 PlannedLithology  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 ProcessedInSAR  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 ReservoirCompartmentInterpretation  →  TechnicalAssurances[].TechnicalAssuranceTypeID
+ReservoirEstimatedVolumes  →  TechnicalAssurances[].TechnicalAssuranceTypeID
+ReservoirModelScenario  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 RockFluidOrganizationInterpretation  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 RockFluidUnitInterpretation  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 RockImage  →  TechnicalAssurances[].TechnicalAssuranceTypeID

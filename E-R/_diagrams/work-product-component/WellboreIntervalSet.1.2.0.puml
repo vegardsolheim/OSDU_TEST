@@ -110,6 +110,7 @@ class "Reference Data Relationships" <<reference-data>> {
 ==
 "data.IntervalProperties.Columns[].PropertyType.PropertyTypeID" → PropertyType
 ==
+"data.IntervalProperties.Columns[].UnitOfMeasureID" → UnitOfMeasure
 "data.IntervalProperties.Columns[].UnitQuantityID" → UnitQuantity
 ==
 "data.IntervalProperties.KeyColumns[].FacetIDs[].FacetRoleID" → FacetRole
@@ -117,6 +118,7 @@ class "Reference Data Relationships" <<reference-data>> {
 ==
 "data.IntervalProperties.KeyColumns[].PropertyType.PropertyTypeID" → PropertyType
 ==
+"data.IntervalProperties.KeyColumns[].UnitOfMeasureID" → UnitOfMeasure
 "data.IntervalProperties.KeyColumns[].UnitQuantityID" → UnitQuantity
 ==
 "data.LineageAssertions[].LineageRelationshipType" → LineageRelationshipType

@@ -240,6 +240,7 @@ Structural Model Interpretations related to geometric elements such as faults, h
 | Referred to by | [DataQuality.1.1.0](DataQuality.1.1.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.2.0](DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.3.0](DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
+| Referred to by | [DataQuality.2.0.0](DataQuality.2.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [EarthModelInterpretation.1.0.0](EarthModelInterpretation.1.0.0.md) | StructuralOrganizationInterpretationIDs[] | many (as array) |  |
 | Referred to by | [EarthModelInterpretation.1.1.0](EarthModelInterpretation.1.1.0.md) | StructuralOrganizationInterpretationIDs[] | many (as array) |  |
 | Referred to by | [EarthModelInterpretation.1.2.0](EarthModelInterpretation.1.2.0.md) | StructuralOrganizationInterpretationIDs[] | many (as array) |  |
@@ -256,6 +257,7 @@ Structural Model Interpretations related to geometric elements such as faults, h
 | Referred to by | [ProcessedInSAR.1.0.0](ProcessedInSAR.1.0.0.md) | RawInSARID | one | Untyped relationship |
 | Referred to by | [ProcessedInSAR.1.1.0](ProcessedInSAR.1.1.0.md) | RawInSARID | one | Untyped relationship |
 | Referred to by | [ProcessedInSAR.1.2.0](ProcessedInSAR.1.2.0.md) | RawInSARID | one | Untyped relationship |
+| Referred to by | [ReservoirSegment.1.0.0](../master-data/ReservoirSegment.1.0.0.md) | StructuralOrganizationInterpretationID | one |  |
 | Referred to by | [SealedSurfaceFramework.1.0.0](SealedSurfaceFramework.1.0.0.md) | InterpretationID | one |  |
 | Referred to by | [SealedSurfaceFramework.1.1.0](SealedSurfaceFramework.1.1.0.md) | InterpretationID | one |  |
 | Referred to by | [SealedSurfaceFramework.1.2.0](SealedSurfaceFramework.1.2.0.md) | InterpretationID | one |  |

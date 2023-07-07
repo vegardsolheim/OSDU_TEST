@@ -159,6 +159,12 @@
   "osdu:wks:master-data--ReferenceLevel:1.1.0": [
     "osdu:wks:master-data--ReferenceLevel:1.0.0"
   ],
+  "osdu:wks:master-data--Reservoir:1.0.0": [
+    "osdu:wks:master-data--Reservoir:0.0.0"
+  ],
+  "osdu:wks:master-data--ReservoirSegment:1.0.0": [
+    "osdu:wks:master-data--ReservoirSegment:0.0.0"
+  ],
   "osdu:wks:master-data--Rig:1.1.0": [
     "osdu:wks:master-data--Rig:1.0.0"
   ],
@@ -490,6 +496,12 @@
     "osdu:wks:work-product-component--DataQuality:1.0.0",
     "osdu:wks:work-product-component--DataQuality:1.1.0",
     "osdu:wks:work-product-component--DataQuality:1.2.0"
+  ],
+  "osdu:wks:work-product-component--DataQuality:2.0.0": [
+    "osdu:wks:work-product-component--DataQuality:1.0.0",
+    "osdu:wks:work-product-component--DataQuality:1.1.0",
+    "osdu:wks:work-product-component--DataQuality:1.2.0",
+    "osdu:wks:work-product-component--DataQuality:1.3.0"
   ],
   "osdu:wks:work-product-component--Document:1.1.0": [
     "osdu:wks:work-product-component--Document:1.0.0"

@@ -14,6 +14,7 @@ from Scripts.ProposalGenerator import ProposalGenerator, Arguments
 from Scripts.Constants import Constants
 from Scripts.LocalRepo import LocalRepo, BranchStatusReport
 from Scripts.OsduSchemaComposer import OsduSchemaComposer
+from Scripts.SchemaInfo import SchemaInfo
 from Scripts.MainExampleGenerator import MainExampleGenerator, ExampleGeneratorArguments
 from Scripts.ErAnalyzer import ErAnalyzer, ErAnalyzerArguments
 from Scripts.Progress import Progress
@@ -23,10 +24,11 @@ from Scripts.UserGuide import ValidateInternalLinks, Glossary, UsageGuide
 from Scripts.Utility import Utility
 from Scripts.MarkdownJsonFragmentMerger import MarkdownJsonFragmentMerger
 from Scripts.GenerateProposedReferenceValueWorkbooks import GenerateProposedReferenceValueWorkbooks
+from Scripts.PreferredSchemaVersion import PreferredSchemaVersion
 from Scripts.ReferenceDataOrphanCheck import ReferenceDataOrphanCheck
 from Scripts.SchemaUpgradeConfiguration import SchemaUpgradeConfiguration, SchemaUpgradeReferenceCatalog
 from Scripts.SchemaUpgradeConfigurationTester import SchemaUpgradeTester
-from Scripts.ManifestGenerator import ManifestGenerator
+from Scripts.ManifestGenerator import ManifestGenerator, WorkbookReader
 from Scripts.SchemaServiceBootstrapper import SchemaServiceBootstrapper
 from Scripts.ItemsRequiringUpdates import ItemsRequiringUpdates
 
@@ -290,7 +292,7 @@ class OsduApp(wx.Frame):
         self.schema_repo_branch = None
         self.schema_branch_combo = None
         self.community = None
-        min_size = wx.Size(800, 650)
+        min_size = wx.Size(970, 650)
         self.paired_repos = PairedRepos()
         community_repo = self.paired_repos.get_community_mirror()
         if community_repo is not None:
@@ -316,6 +318,8 @@ class OsduApp(wx.Frame):
         self.auto_generated_examples = None
         self.re_parse_ref_value_workbooks = None
         self.integrity_tests = None
+        self.skip_er = None
+        self.skip_md = None
         self.__options()
         size = self.__compose_btn()
         self.__reference_value_gauge(size)
@@ -468,6 +472,13 @@ class OsduApp(wx.Frame):
         self.__populate_widget_function_lookup(m_widget, self.__report_active_entities,
                                                f'Function "{label}"\n{c_hlp}')
 
+        label = 'Update PreferredSchemaVersions.1.0.0 with defaults'
+        c_hlp = 'Create default content for osdu:wks:reference-data--PreferredSchemaVersions:1.0.0 ' \
+                'with preferred (latest), maximum (latest) and minimum schema version numbers.'
+        m_widget = functions_menu.Append(wx.ID_ANY, label, c_hlp)
+        self.__populate_widget_function_lookup(m_widget, self.__report_active_entities_preferred,
+                                               f'Function "{label}"\n{c_hlp}')
+
         label = 'Report all superseded entities'
         c_hlp = 'Create a list of kinds,' \
                 'which have been superseded.'
@@ -529,6 +540,12 @@ class OsduApp(wx.Frame):
         args.force = self.re_parse_ref_value_workbooks.GetValue()
         return args
 
+    def __er_analyzer_arguments(self) -> argparse.Namespace:
+        args = ErAnalyzerArguments()
+        args.drop_diagrams = self.skip_er.GetValue()
+        args.only_milestone = self.skip_md.GetValue()
+        return args
+
     def __populate_widget_function_lookup(self, widget, function, message: str):
         self.widget_to_function[widget.GetId()] = (function, message)
         self.Bind(wx.EVT_MENU, self.__on_menu_bar_callback, widget)
@@ -545,10 +562,10 @@ class OsduApp(wx.Frame):
         bs = wx.BoxSizer(wx.HORIZONTAL)
         btn = wx.Button(self.panel, label='Local OSDU Community Mirror Repository...')
         btn.Bind(wx.EVT_BUTTON, self.__on_community_select)
-        bs.Add(btn, 0, wx.EXPAND | wx.ALL, 10)
+        bs.Add(btn, 1, wx.EXPAND | wx.ALL, 10)
         self.community = wx.TextCtrl(self.panel, value=str(self.paired_repos.get_community_mirror()),
                                      style=wx.SUNKEN_BORDER | wx.TE_READONLY | wx.TE_NO_VSCROLL)
-        bs.Add(self.community, 1, wx.EXPAND | wx.ALL, 5)
+        bs.Add(self.community, 2, wx.EXPAND | wx.ALL, 5)
         self.v_sizer.Add(bs, flag=wx.EXPAND | wx.LEFT | wx.RIGHT | wx.TOP, border=5)
 
     def __create_combo(self, bs: wx.BoxSizer, label: wx.StaticText, repo: LocalRepo) -> wx.ComboBox:
@@ -571,6 +588,8 @@ class OsduApp(wx.Frame):
         hbs.Add(vbs, 2, wx.EXPAND | wx.LEFT, 0)
         vbs = self.__ref_val_manifest_options()
         hbs.Add(vbs, 3, wx.EXPAND | wx.LEFT, 0)
+        vbs = self.__documentation_options()
+        hbs.Add(vbs, 4, wx.EXPAND | wx.LEFT, 0)
         self.v_sizer.Add(hbs, flag=wx.EXPAND | wx.LEFT, border=15)
 
     def __generate_options(self) -> wx.BoxSizer:
@@ -608,6 +627,18 @@ class OsduApp(wx.Frame):
         hbs = wx.BoxSizer(wx.HORIZONTAL)
         self.integrity_tests = wx.CheckBox(self.panel, label='Run Integrity Tests on Reference Value Manifests')
         hbs.Add(self.integrity_tests, 1, wx.EXPAND | wx.ALL, 1)
+        vbs.Add(hbs, flag=wx.EXPAND | wx.LEFT | wx.RIGHT, border=0)
+        return vbs
+
+    def __documentation_options(self) -> wx.BoxSizer:
+        vbs = wx.BoxSizer(wx.VERTICAL)
+        hbs = wx.BoxSizer(wx.HORIZONTAL)
+        self.skip_er = wx.CheckBox(self.panel, label='Skip E-R diagram generation')
+        hbs.Add(self.skip_er, 1, wx.EXPAND | wx.ALL, 1)
+        vbs.Add(hbs, flag=wx.EXPAND | wx.LEFT | wx.RIGHT, border=0)
+        hbs = wx.BoxSizer(wx.HORIZONTAL)
+        self.skip_md = wx.CheckBox(self.panel, label='Only md new in milestone')
+        hbs.Add(self.skip_md, 1, wx.EXPAND | wx.ALL, 1)
         vbs.Add(hbs, flag=wx.EXPAND | wx.LEFT | wx.RIGHT, border=0)
         return vbs
 
@@ -741,6 +772,7 @@ class OsduApp(wx.Frame):
         self.speculative.SetValue(ItemsRequiringUpdates.get_speculative_parsing_mode())
 
     def __execute_selected_steps(self):
+        SchemaInfo.load_remote_schema_status(self.paired_repos.get_community_mirror())
         ItemsRequiringUpdates.set_speculative_parsing_mode(self.speculative.GetValue())
         if self.composer_to_run.GetValue():
             Logger.stage_info_push('Schema Generation')
@@ -761,7 +793,7 @@ class OsduApp(wx.Frame):
             Logger.stage_info_pop()
         if self.documentation_to_run.GetValue():
             Logger.stage_info_push('Documentation')
-            er_arguments = ErAnalyzerArguments()
+            er_arguments = self.__er_analyzer_arguments()
             ErAnalyzer(er_arguments)
             Progress.increment_documentations(finish=True)
             Logger.stage_info_pop()
@@ -769,7 +801,6 @@ class OsduApp(wx.Frame):
             self.__update_guides_and_worked_examples()
         if self.upgrades_to_run.GetValue():
             self.__run_schema_upgrades()
-            action = True
         ItemsRequiringUpdates.save()
 
     @staticmethod
@@ -797,8 +828,7 @@ class OsduApp(wx.Frame):
         Logger.stage_info_pop()
         Logger.report(report_spelling=False)
 
-    @staticmethod
-    def __run_schema_upgrades():
+    def __run_schema_upgrades(self):
         Logger.stage_info_push('Schema Upgrade Configurations')
         configuration = SchemaUpgradeConfiguration()
         configuration.save()
@@ -807,7 +837,7 @@ class OsduApp(wx.Frame):
         SchemaUpgradeReferenceCatalog()
         Logger.stage_info_pop()
         Logger.stage_info_push('Schema Upgrade Configuration Testing')
-        SchemaUpgradeTester(configuration)
+        SchemaUpgradeTester(configuration, not self.skip_md.GetValue() or self.force.GetValue())
         Logger.report(report_spelling=False)
         Progress.increment_schema_upgrade(finish=True)
         Logger.stage_info_pop()
@@ -833,6 +863,10 @@ class OsduApp(wx.Frame):
         )
         lns.append('')
         Logger.WIDGET.AppendText('\n'.join(lns))
+
+    @staticmethod
+    def __report_active_entities_preferred(mid):
+        PreferredSchemaVersion()
 
     @staticmethod
     def __report_superseded_types(mid):

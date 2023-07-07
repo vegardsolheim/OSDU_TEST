@@ -118,6 +118,7 @@ class Constants(object):
     COMPONENTS = 'Components'
     SUPERSEDED_BY = 'superseded_by'
     SUPERSEDED_BY_LATEST = 'superseded_by_latest'
+    SCHEMA_STATUS_SETTINGS = 'SchemaStatus.json'
     TYPE_MANIFESTS = '{}.Manifests.json'
     REFERENCE_VALUES_FOLDER = ['Generated', 'reference-values']
     DICTIONARY_EXT = '.dictionary'
@@ -501,7 +502,7 @@ class Constants(object):
         en = '.'.join(base_name.split('.')[:-3])
         sv = '.'.join(base_name.split('.')[-3:])
         gt = os.path.basename(os.path.dirname(path))
-        gt = gt if gt in Constants.GROUP_TYPES else Constants.REFERENCE_DATA_GROUP_TYPE  # for reference-value manifests
+        gt = gt if gt in [*Constants.GROUP_TYPES, Constants.ABSTRACT] else Constants.REFERENCE_DATA_GROUP_TYPE  # for reference-value manifests
         et = en if gt == Constants.ABSTRACT and what == 'kind' else f'{gt}{Constants.SEPARATOR_UNESCAPED}{en}'
         return f'{pfx}{et}{sep}{sv}'
 
@@ -523,7 +524,7 @@ class Constants(object):
         return Constants.GENERIC + name
 
     @staticmethod
-    def generic_group_type_entity_names() -> list[str]:
+    def     generic_group_type_entity_names() -> list[str]:
         return [Constants.make_generic_group_type_entity_name(gt) for gt in [Constants.MASTER_DATA_GROUP_TYPE,
                                                                              Constants.DATASET_DATA_GROUP_TYPE,
                                                                              Constants.REFERENCE_DATA_GROUP_TYPE,

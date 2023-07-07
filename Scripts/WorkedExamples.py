@@ -118,7 +118,7 @@ class WorkedExamples(object):
                 to_wex = pathlib.Path(os.path.relpath(r, os.path.dirname(ref_path))).as_posix().replace(' ', '%20')
                 lnk = f'* Link to worked examples in context &rarr; [Topic: {title}]({to_wex})'
                 result.append(lnk)
-        return result
+        return sorted(result, key=str.casefold)
 
     @staticmethod
     def __get_readme_title(md_path: str) -> str:
@@ -160,4 +160,4 @@ class WorkedExamples(object):
 
     def __sort_readme_references(self):
         for value in self.kinds.values():
-            value[self.READMES] = sorted(value.get(self.READMES, []))
+            value[self.READMES] = sorted(value.get(self.READMES, []), key=str.casefold)

@@ -547,6 +547,39 @@ feed the Schema Upgrade Service.
 A number of examples have been worked out in
 the [WorkedExamples/Upgrades](../../Examples/WorkedExamples/Upgrades/README.md).
 
+## Appendix D.5 Schema Version Management/Configuration
+
+With milestone M19 a reference value list is introduced, which allows the definition of:
+
+* `PreferredKindVersion` : _The preferred schema kind for the entity type. This expresses the desired kind by the
+  platform owner/operator. The kind may not be the latest kind registered with the Schema service._
+* `MinimumKindVersion`: _The minimum required schema kind for the entity type. This expresses the minimum required kind
+  by the platform owner/operator._
+* `MaximumKindVersion`: _The maximum or highest permitted schema kind for the entity type. Versions higher than the
+  maximum version kind are not accepted by the platform owner/operator._
+* `IsPreferredMajorVersion`: _In case of multiple major versions active simultaneously, this flag identifies the
+  preferred major schema version._
+
+> **Recommendation/Best Practice**
+>
+> * Applications and services should avoid hard-coding schema versions to include minor and patch versions. The schema
+    service guarantees that breaking schema changes like removed properties or changes to required properties are
+    rejected.
+> * Search queries should use wildcards for minor and patch version numbers.
+> * Nevertheless, platform owners/operators may want to constrain the usage of certain schema versions to achieve 
+>   * homogenous record kind usage or  
+>   * recognizing limitations or constraints by applications or services running on a given platform instance.
+
+This control is available via
+the [reference-data--PreferredSchemaVersion](../../E-R/reference-data/PreferredSchemaVersion.1.0.0.md).
+OSDU ships default reference value records
+in [this manifest](../../ReferenceValues/Manifests/reference-data/LOCAL/PreferredSchemaVersion.1.0.0.json). The list is
+under LOCAL governance and therefore only considered as example for local modification.
+
+'Good citizen' applications and services will query PreferredSchemaVersion and create Storage records with the preferred
+schema version (kind) or pay attention to the minimum and maximum schema version restrictions set up by the platform
+owner/operator.
+
 ---
 
 ## Links
