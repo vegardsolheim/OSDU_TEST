@@ -205,6 +205,22 @@
                 }
               ]
             },
+            "JobStartDatetime": {
+              "type": "string",
+              "title": "Job Start Date/time",
+              "description": "Job Start Date/time",
+              "format": "date-time",
+              "example": "\"2020-04-20T08:00:00+0000\"",
+              "x-osdu-existing-standard": "N"
+            },
+            "JobEndDatetime": {
+              "type": "string",
+              "title": "Job End Date/time",
+              "description": "Job End Date/time",
+              "format": "date-time",
+              "example": "\"2020-04-20T12:30:00+0000\"",
+              "x-osdu-existing-standard": "N"
+            },
             "JobConfiguration": {
               "type": "string",
               "title": "Job Configuration",
@@ -646,22 +662,6 @@
                 }
               ]
             },
-            "JobStartDatetime": {
-              "type": "string",
-              "title": "Job Start Date/time",
-              "description": "Job Start Date/time",
-              "format": "date-time",
-              "example": "\"2020-04-20T08:00:00+0000\"",
-              "x-osdu-existing-standard": "N"
-            },
-            "JobEndDatetime": {
-              "type": "string",
-              "title": "Job End Date/time",
-              "description": "Job End Date/time",
-              "format": "date-time",
-              "example": "\"2020-04-20T12:30:00+0000\"",
-              "x-osdu-existing-standard": "N"
-            },
             "IsPipePulledWet": {
               "type": "boolean",
               "title": "Pipe Pulled Wet",
@@ -952,11 +952,24 @@
                         "FluidTypeID": {
                           "type": "string",
                           "title": "Fluid Type",
-                          "description": "Fluid type: Mud, Wash, Spacer, Lead, Tail",
+                          "description": "High level fluid type",
                           "example": "namespace:reference-data--CementMudType:LeadSlurry:",
                           "x-osdu-attribution-authority": "Energistics",
                           "x-osdu-attribution-publication": "WITSML CementingFluid.TypeFluid",
                           "x-osdu-attribution-revision": "v2.0",
+                          "x-osdu-existing-standard": "N",
+                          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-CementFluidType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                          "x-osdu-relationship": [
+                            {
+                              "GroupType": "reference-data",
+                              "EntityType": "CementFluidType"
+                            }
+                          ]
+                        },
+                        "MudTypeID": {
+                          "type": "string",
+                          "title": "Mud Type",
+                          "description": "Detailed level fluid type",
                           "x-osdu-existing-standard": "N",
                           "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-CementMudType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
                           "x-osdu-relationship": [
@@ -2148,11 +2161,11 @@
                                 "x-osdu-attribution-publication": "WITSML CementAdditive.FormAdd",
                                 "x-osdu-attribution-revision": "v2.0",
                                 "x-osdu-existing-standard": "N",
-                                "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-CementAdditiveFormulationType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                                "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-FluidAdditiveFormulationType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
                                 "x-osdu-relationship": [
                                   {
                                     "GroupType": "reference-data",
-                                    "EntityType": "CementAdditiveFormulationType"
+                                    "EntityType": "FluidAdditiveFormulationType"
                                   }
                                 ]
                               },
@@ -2183,11 +2196,11 @@
                                 "example": "namespace:reference-data--CementAdditiveUnitOfMeasure:scf:",
                                 "x-osdu-frame-of-reference": "UOM:volume per mass",
                                 "x-osdu-existing-standard": "N",
-                                "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-CementAdditiveUnitOfMeasure:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                                "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-FluidAdditiveUnitOfMeasure:[\\w\\-\\.\\:\\%]+:[0-9]*$",
                                 "x-osdu-relationship": [
                                   {
                                     "GroupType": "reference-data",
-                                    "EntityType": "CementAdditiveUnitOfMeasure"
+                                    "EntityType": "FluidAdditiveUnitOfMeasure"
                                   }
                                 ]
                               },
@@ -2196,11 +2209,11 @@
                                 "title": "Type Conc",
                                 "description": "ConcentrationType: %BWOC (%By weight of Cement), %BWOB (%By weight of blend), %BWOW (%By weight of water), %BWOBF (%By weight of base fluid)",
                                 "x-osdu-existing-standard": "N",
-                                "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-CementAdditiveConcentrationType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                                "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-FluidAdditiveConcentrationType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
                                 "x-osdu-relationship": [
                                   {
                                     "GroupType": "reference-data",
-                                    "EntityType": "CementAdditiveConcentrationType"
+                                    "EntityType": "FluidAdditiveConcentrationType"
                                   }
                                 ]
                               },
@@ -2216,11 +2229,11 @@
                                 "title": "Additive Concentration Unit Of Measure ID",
                                 "description": "Additive Concentration Unit Of Measure",
                                 "x-osdu-existing-standard": "N",
-                                "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-CementAdditiveUnitOfMeasure:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                                "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-FluidAdditiveConcUnitofMeasure:[\\w\\-\\.\\:\\%]+:[0-9]*$",
                                 "x-osdu-relationship": [
                                   {
                                     "GroupType": "reference-data",
-                                    "EntityType": "CementAdditiveUnitOfMeasure"
+                                    "EntityType": "FluidAdditiveConcUnitofMeasure"
                                   }
                                 ]
                               },
@@ -3086,7 +3099,14 @@
                     "x-osdu-attribution-authority": "Energistics",
                     "x-osdu-attribution-publication": "WITSML AbstractCementStage.SqueezeObjective",
                     "x-osdu-attribution-revision": "v2.0",
-                    "x-osdu-existing-standard": "N"
+                    "x-osdu-existing-standard": "N",
+                    "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-CementSqueezeObjective:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                    "x-osdu-relationship": [
+                      {
+                        "GroupType": "reference-data",
+                        "EntityType": "CementSqueezeObjective"
+                      }
+                    ]
                   },
                   "SqueezeToolMeasuredDepth": {
                     "type": "number",
@@ -3670,7 +3690,14 @@
               "x-osdu-attribution-authority": "Energistics",
               "x-osdu-attribution-publication": "WITSML CementJob.JobRating",
               "x-osdu-attribution-revision": "v2.0",
-              "x-osdu-existing-standard": "N"
+              "x-osdu-existing-standard": "N",
+              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-CementJobQuality:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+              "x-osdu-relationship": [
+                {
+                  "GroupType": "reference-data",
+                  "EntityType": "CementJobQuality"
+                }
+              ]
             },
             "PhROVMeasured": {
               "type": "number",
