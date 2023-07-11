@@ -27,9 +27,19 @@ Changes between [osdu:wks:reference-data--ParentMatchingRuleSets:1.0.0](../../..
 
 # Reference Data Changes
 
-# Reference Data Changes
+| `id` | Name | Description | Change Notes |
+| ----- | ----- | ----- | ----- |
+| partition-id:reference-data--ParentMatchingRuleSets:EDS.RelatedBasinMatch | Match Basin | Matching rules to identify a related Basin in the EDS matching namespace. | Changes in MatchingRuleSets |
+| partition-id:reference-data--ParentMatchingRuleSets:EDS.WellboreParentMatch | Match wellbore parent | The matching rules to identify a parent Well for a Wellbore in the EDS matching namespace. | Changes in MatchingRuleSets |
 
-**_Error obtaining change data._**
+# Value Spreadsheet and Manifest
+
+* [Reference value workbook ParentMatchingRuleSets.1.1.0.xlsx](../../../ReferenceValues/Authoring/ParentMatchingRuleSets.1.1.0.xlsx)
+* [Manifest record ParentMatchingRuleSets.1.1.0.json](../../../ReferenceValues/Manifests/reference-data/LOCAL/ParentMatchingRuleSets.1.1.0.json)
+
+[Back to TOC](#TOC)
+
+---
 
 [//]: # "End of section Reference Data Changes"
 

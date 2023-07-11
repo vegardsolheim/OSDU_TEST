@@ -78,15 +78,16 @@
         "Conditions": [
           {
             "SourceProperty": "uwi",
-            "TargetKind": "osdu:wks:master-data--Well:1.",
             "TargetProperty": "data.WellUWI",
-            "NumericalTolerance": 12345.6
+            "NumericalTolerance": 12345.6,
+            "Description": "Example Description"
           }
         ],
         "ReplaceAttributes": [
           {
             "SourceSystemAttribute": "master-data--Wellbore:data.WellID",
-            "TargetSystemAttribute": "master-data--Well:data.ID"
+            "TargetSystemAttribute": "master-data--Well:data.ID",
+            "Description": "Replace the well's data ID by the wellbore's WellID."
           }
         ]
       }

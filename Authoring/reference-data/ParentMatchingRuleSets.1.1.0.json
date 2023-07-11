@@ -84,8 +84,7 @@
                     "TargetKind": {
                       "type": "string",
                       "title": "Target Kind",
-                      "description": "DEPRECATED: Not used, previously: The target kind to query for.",
-                      "example": "osdu:wks:master-data--Well:1."
+                      "description": "DEPRECATED: Not used, previously: The target kind to query for."
                     },
                     "TargetProperty": {
                       "type": "string",
@@ -98,6 +97,11 @@
                       "title": "Numerical Tolerance",
                       "description": "The optional, numerical tolerance to be used when comparing numbers.",
                       "x-osdu-frame-of-reference": "UOM:dimensionless"
+                    },
+                    "Description": {
+                      "type": "string",
+                      "title": "Description",
+                      "description": "A descriptive remark about the purpose of the condition."
                     }
                   }
                 }
@@ -122,6 +126,12 @@
                       "title": "TargetSystemAttribute",
                       "description": "The target system attribute receiving the value to replace.",
                       "example": "master-data--Well:data.ID"
+                    },
+                    "Description": {
+                      "type": "string",
+                      "title": "Description",
+                      "description": "An optional descriptive remark explaining the purpose of the replacement.",
+                      "example": "Replace the well's data ID by the wellbore's WellID."
                     }
                   }
                 }

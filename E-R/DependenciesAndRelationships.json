@@ -19278,7 +19278,40 @@
         "targetGroup": "reference-data",
         "type": "relation"
       }
-    ]
+    ],
+    "superseded_by": "reference-data--ParentMatchingRuleSets.1.1.0",
+    "superseded_by_latest": "reference-data--ParentMatchingRuleSets.1.1.0"
+  },
+  "reference-data--ParentMatchingRuleSets.1.1.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "ParentMatchingRuleSets",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--ParentMatchingRuleSets:1.1.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "NamespaceID",
+        "targetEntity": "ExternalCatalogNamespace",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      }
+    ],
+    "superseded_by_latest": "reference-data--ParentMatchingRuleSets.1.1.0"
   },
   "reference-data--PerforationCentralizationMethodType.1.0.0": {
     "dependencies": [

@@ -415,6 +415,7 @@
   "osdu:wks:reference-data--ParameterRole:1.0.0": "PUBLISHED",
   "osdu:wks:reference-data--ParameterType:1.0.0": "PUBLISHED",
   "osdu:wks:reference-data--ParentMatchingRuleSets:1.0.0": "PUBLISHED",
+  "osdu:wks:reference-data--ParentMatchingRuleSets:1.1.0": "DEVELOPMENT",
   "osdu:wks:reference-data--PerforationCentralizationMethodType:1.0.0": "PUBLISHED",
   "osdu:wks:reference-data--PerforationConveyedMethod:1.0.0": "PUBLISHED",
   "osdu:wks:reference-data--PerforationGunCarrierCategory:1.0.0": "PUBLISHED",
