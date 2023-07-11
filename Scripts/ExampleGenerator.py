@@ -114,6 +114,7 @@ class ExampleGenerator(object):
         return parts[len(parts) - 1]
 
     def __get_typed_example(self, key: str, d_ref, p_type, p_example):
+        entity = os.path.splitext(os.path.basename(self.__schema_id))[0]
         if isinstance(p_type, dict) and Constants.TYPE in p_type:
             p_type = p_type[Constants.TYPE]
         if p_type == Constants.STRING:
@@ -132,14 +133,23 @@ class ExampleGenerator(object):
                 self.__handle_meta_candidates(key, unit)
             except ValueError as err:
                 if self.__report_warnings:
-                    entity = os.path.splitext(os.path.basename(self.__schema_id))[0]
                     Logger.log_error_or_warning(f'Error in {entity}: converting example value: {err}')
                 v = -123.0
             return v
         elif p_type == 'integer':
-            return int(p_example)
+            try:
+                return int(p_example)
+            except ValueError as err:
+                if self.__report_warnings:
+                    Logger.log_error_or_warning(f'Error in {entity}: converting example value: {err}')
+                return -999
         elif p_type == 'boolean':
-            return bool(p_example)
+            try:
+                return bool(p_example)
+            except ValueError as err:
+                if self.__report_warnings:
+                    Logger.log_error_or_warning(f'Error in {entity}: converting example value: {err}')
+                return False
         return p_example
 
     def __get_definition_by_ref(self, reference):
