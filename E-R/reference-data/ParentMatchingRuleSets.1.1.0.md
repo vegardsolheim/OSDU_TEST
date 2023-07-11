@@ -4,10 +4,10 @@
 
 [[_TOC_]]
 
-# ParentMatchingRuleSets [Status: Pending]
+# ParentMatchingRuleSets [Status: Accepted]
 Given a namespace, source and target schema kinds, provide matching rule sets to configure external to target object matching.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--ParentMatchingRuleSets:1.1.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * Governance Authorities: Platform Operators
 * Reference value type, governance model: LOCAL
 * Reference value workbook [ParentMatchingRuleSets.1.1.0.xlsx](../../ReferenceValues/Authoring/ParentMatchingRuleSets.1.1.0.xlsx)
