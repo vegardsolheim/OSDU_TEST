@@ -17,6 +17,7 @@ Given a namespace, source and target schema kinds, provide matching rule sets to
 * Link to &rarr; [Generated Schema ParentMatchingRuleSets.1.1.0.json](../../Generated/reference-data/ParentMatchingRuleSets.1.1.0.json)
 * Link to &rarr; [Community Schema Registration Resource ParentMatchingRuleSets.1.1.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/ParentMatchingRuleSets.1.1.0.json)
 * Link to &rarr; [Example Record ParentMatchingRuleSets.1.1.0.json](../../Examples/reference-data/ParentMatchingRuleSets.1.1.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to worked examples in context &rarr; [Topic: External Data Services](../../Examples/WorkedExamples/ExternalDataServices/README.md)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
