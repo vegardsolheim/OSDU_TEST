@@ -1,0 +1,103 @@
+{
+  "x-osdu-review-status": "Pending",
+  "$id": "https://schema.osdu.opengroup.org/json/abstract/AbstractGeoJson.PropertiesSeismic2DLineNavigation.1.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "AbstractGeoJson.PropertiesSeismic2DLineNavigation",
+  "description": "The schema fragment for OSDU seismic 2D line navigation annotation in GeoJSON or GeoJSON like structures.",
+  "type": "object",
+  "properties": {
+    "Kind": {
+      "type": "string",
+      "title": "Kind",
+      "description": "The actual Kind of schema fragment AbstractGeoJson.PropertiesSeismic2DLineNavigation.",
+      "enum": [
+        "osdu:wks:AbstractGeoJson.PropertiesSeismic2DLineNavigation:1.0.0"
+      ]
+    },
+    "PointProperties": {
+      "type": "object",
+      "title": "Points Properties",
+      "description": "Contains trace annotation value arrays for each point each point in the Feature/AnyCrsFeature.",
+      "properties": {
+        "Kind": {
+          "type": "array",
+          "title": "Shot Point Numbers",
+          "description": "The array of shot point numbers, one number for each coordinate in the LineString or MultiLineString feature.",
+          "example": [
+            954,
+            954.5,
+            955.0,
+            955.5,
+            956.0,
+            956.5,
+            957.0,
+            957.5,
+            958.0,
+            958.5,
+            959.0
+          ],
+          "items": {
+            "type": "number"
+          }
+        },
+        "PointProperties": {
+          "type": "array",
+          "title": "Common Mid-Point Numbers",
+          "description": "The array of common mid-point numbers, one number for each coordinate in the LineString or MultiLineString feature.",
+          "example": [
+            2100,
+            2101,
+            2102,
+            2103,
+            2104,
+            2105,
+            2106,
+            2107,
+            2108,
+            2109,
+            2110
+          ],
+          "items": {
+            "type": "number"
+          }
+        },
+        "Labels": {
+          "type": "array",
+          "title": "Labels",
+          "description": "The array of trace labels one number for each coordinate in the LineString or MultiLineString feature.",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "FeatureProperties": {
+      "type": "object",
+      "title": "FeatureProperties",
+      "description": "The line annotation for the line in the Feature/AnyCrsFeature. If the feature is a MultiLineString, this applies to all parts.",
+      "properties": {
+        "Kind": {
+          "type": "string",
+          "title": "Line Name",
+          "description": "The array of shot point numbers, one number for each coordinate in the LineString or MultiLineString feature.",
+          "example": "ST0299-05005"
+        },
+        "PointProperties": {
+          "type": "array",
+          "title": "PointTypes",
+          "description": "The names of the populated PointsProperties arrays.",
+          "example": [
+            "ShotPointNumbers",
+            "CommonMidPointNumbers"
+          ],
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  },
+  "required": [
+    "Kind"
+  ]
+}

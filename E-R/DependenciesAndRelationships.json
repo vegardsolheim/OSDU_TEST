@@ -1240,6 +1240,14 @@
     "kind": "osdu:wks:AbstractGeoJson.PropertiesBinGridCorners:1.0.0",
     "relations": []
   },
+  "abstract--AbstractGeoJson.PropertiesSeismic2DLineNavigation.1.0.0": {
+    "dependencies": [],
+    "entity_name": "AbstractGeoJson.PropertiesSeismic2DLineNavigation",
+    "group": "abstract",
+    "inherited_from": [],
+    "kind": "osdu:wks:AbstractGeoJson.PropertiesSeismic2DLineNavigation:1.0.0",
+    "relations": []
+  },
   "abstract--AbstractGeoPlayContext.1.0.0": {
     "dependencies": [],
     "entity_name": "AbstractGeoPlayContext",
@@ -3363,6 +3371,24 @@
         "targetEntity": "UnitOfMeasure",
         "targetGroup": "reference-data",
         "type": "relation"
+      }
+    ]
+  },
+  "content--TraceNavigation.1.0.0": {
+    "dependencies": [
+      "AbstractContent.1.0.0"
+    ],
+    "entity_name": "TraceNavigation",
+    "group": "content",
+    "inherited_from": [],
+    "kind": "osdu:wks:content--TraceNavigation:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractContent.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
       }
     ]
   },

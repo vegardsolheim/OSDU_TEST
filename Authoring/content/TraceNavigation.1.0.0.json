@@ -1,0 +1,21 @@
+{
+  "x-osdu-review-status": "Pending",
+  "x-osdu-governance-authorities": [
+    "OSDU"
+  ],
+  "$id": "https://schema.osdu.opengroup.org/json/content/TraceNavigation.1.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "TraceNavigation",
+  "description": "The OSDU standard content schema for trace navigation, typically for seismic 2D lines.",
+  "type": "object",
+  "allOf": [
+    {
+      "$ref": "../abstract/AbstractContent.1.0.0.json"
+    },
+    {
+      "type": "object",
+      "properties": {},
+      "title": "TraceNavigation"
+    }
+  ]
+}
