@@ -584,7 +584,7 @@ class ProposalRecord(object):
 
     def is_valid(self):
         end = 'End'
-        return self.name != end and self.description != end and self.type != end
+        return self.description != end and self.type != end
 
     def __decode_example(self):
         if self.example is None or not isinstance(self.example, str):
