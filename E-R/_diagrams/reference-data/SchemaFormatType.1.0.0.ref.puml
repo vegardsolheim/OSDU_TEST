@@ -44,6 +44,7 @@ File.Image.WorldFile  →  SchemaFormatTypeID
 File.OGC.GeoTIFF  →  SchemaFormatTypeID
 File.PRODML  →  SchemaFormatTypeID
 File.SeismicHistogram  →  SchemaFormatTypeID
+File.SeismicLineGeometry  →  SchemaFormatTypeID
 File.WITSML  →  SchemaFormatTypeID
 FileCollection.Bluware.OpenVDS  →  SchemaFormatTypeID
 FileCollection.EPC  →  SchemaFormatTypeID

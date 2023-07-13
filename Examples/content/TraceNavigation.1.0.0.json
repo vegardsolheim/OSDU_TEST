@@ -1,8 +1,11 @@
 {
-  "SchemaKind": "osd:wks:content--SomeExampleContent:1.0.0",
-  "Name": "Example Name",
-  "Description": "Example Description",
-  "ExtensionProperties": {},
+  "SchemaKind": "osdu:wks:content--TraceNavigation:1.0.0",
+  "Name": "ST0299-05005+MIG_FIN",
+  "Description": "Example TraceNavigation for the seismic 2D line ST0299-05005+MIG_FIN",
+  "ExtensionProperties": {
+    "Kind": "abc:xyz:CustomKind:0.0.0",
+    "Custom": "Value"
+  },
   "OriginalSeismicLineNavigationID": "namespace:work-product-component--SeismicLineGeometry:SeismicLineGeometry-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
   "LineSegments": [
     {
@@ -25,7 +28,9 @@
       "GenericLabels": {
         "First": "First Label",
         "Last": "Last Label"
-      }
+      },
+      "IsExtrapolated": true,
+      "IsInterpolated": true
     }
   ],
   "TotalNumberOfLocations": 2,

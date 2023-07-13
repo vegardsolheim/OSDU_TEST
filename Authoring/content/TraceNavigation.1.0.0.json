@@ -10,7 +10,16 @@
   "type": "object",
   "allOf": [
     {
-      "$ref": "../abstract/AbstractContent.1.0.0.json"
+      "$ref": "../abstract/AbstractContent.1.0.0.json",
+      "example": {
+        "SchemaKind": "osdu:wks:content--TraceNavigation:1.0.0",
+        "Name": "ST0299-05005+MIG_FIN",
+        "Description": "Example TraceNavigation for the seismic 2D line ST0299-05005+MIG_FIN",
+        "ExtensionProperties": {
+          "Kind": "abc:xyz:CustomKind:0.0.0",
+          "Custom": "Value"
+        }
+      }
     },
     {
       "type": "object",
@@ -32,27 +41,30 @@
             "properties": {
               "NavigationLineName": {
                 "type": "string",
+                "title": "Navigation Line Name",
                 "description": "The original name of the line defined by the navigation.",
                 "example": "ST0299-05005"
               },
               "SeismicLineName": {
                 "type": "string",
+                "title": "Seismic Line Name",
                 "description": "The original name of the line defined by the seismic trace data.",
                 "example": "ST0299-05005+MIG_FIN"
               },
               "NumberOfLocations": {
                 "type": "integer",
+                "title": "Number of Locations",
                 "description": "The number of locations/coordinates in the line segment.",
                 "example": 984
               },
               "ShotPointRange": {
                 "type": "object",
+                "title": "Shot Point Range",
                 "description": "The shot point range.",
                 "example": {
                   "Start": 954,
                   "End": 1468.5
                 },
-                "title": "Range",
                 "properties": {
                   "Start": {
                     "type": "number",
@@ -72,12 +84,12 @@
               },
               "CommonMidPointRange": {
                 "type": "object",
+                "title": "Common Mid-Point Range",
                 "description": "The common mid-point range.",
                 "example": {
                   "Start": 2100,
                   "End": 3083
                 },
-                "title": "Range",
                 "properties": {
                   "Start": {
                     "type": "number",
@@ -97,8 +109,8 @@
               },
               "ShotPointCommonMidPointRatio": {
                 "type": "object",
+                "title": "Shot Point to Common Mid-Point Ratio",
                 "description": "The ratio definition between shot point and common mid-point numbers.",
-                "title": "SP_CMP_Ratio",
                 "properties": {
                   "ShotPoint": {
                     "type": "number",
@@ -126,8 +138,8 @@
               },
               "GenericLabels": {
                 "type": "object",
+                "title": "Generic Labels",
                 "description": "Generic text labels for the first and last coordinate.",
-                "title": "Labels",
                 "properties": {
                   "First": {
                     "type": "string",
@@ -146,6 +158,16 @@
                   "First",
                   "Last"
                 ]
+              },
+              "IsExtrapolated": {
+                "type": "boolean",
+                "title": "Is Extrapolated",
+                "description": "Has the segment been extrapolated to cover the entire trace range?"
+              },
+              "IsInterpolated": {
+                "type": "boolean",
+                "title": "Is Interpolated",
+                "description": "Has the segment been interpolated?"
               }
             }
           }
