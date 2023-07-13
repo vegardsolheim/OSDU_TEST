@@ -291,6 +291,7 @@ The 2D processing geometry of a 2D seismic line.  This is not the navigation (ac
 | Referred to by | [SubRepresentation.1.0.0](SubRepresentation.1.0.0.md) | SupportingRepresentationIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [SubRepresentation.1.1.0](SubRepresentation.1.1.0.md) | SupportingRepresentationIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [SubRepresentation.1.2.0](SubRepresentation.1.2.0.md) | SupportingRepresentationIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [TraceNavigation.1.0.0](../content/TraceNavigation.1.0.0.md) | OriginalSeismicLineNavigationID | one |  |
 | Referred to by | [VelocityModeling.1.1.0](VelocityModeling.1.1.0.md) | SeismicLineGeometries[] | many (as array) |  |
 | Referred to by | [VelocityModeling.1.2.0](VelocityModeling.1.2.0.md) | SeismicLineGeometries[] | many (as array) |  |
 | Referred to by | [VelocityModeling.1.3.0](VelocityModeling.1.3.0.md) | SeismicLineGeometries[] | many (as array) |  |

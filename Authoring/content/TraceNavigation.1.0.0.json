@@ -14,7 +14,153 @@
     },
     {
       "type": "object",
-      "properties": {},
+      "properties": {
+        "OriginalSeismicLineNavigationID": {
+          "type": "string",
+          "title": "Original Seismic Line Navigation ID",
+          "description": "The relationship to the original work-product-component--SeismicLineGeometry.",
+          "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-SeismicLineGeometry:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "LineSegments": {
+          "type": "array",
+          "title": "Line Segments",
+          "description": "The summary data for each line segment. At least one segment is expected. If only one segment is defined, the feature type is AnyCrsLineString/LineString, otherwise AnyCrsMultiLineString/MultiLineString.",
+          "items": {
+            "type": "object",
+            "title": "LineSegment",
+            "description": "Context summary data for each line segment as well as name references to link back to source navigation and seismic.",
+            "properties": {
+              "NavigationLineName": {
+                "type": "string",
+                "description": "The original name of the line defined by the navigation.",
+                "example": "ST0299-05005"
+              },
+              "SeismicLineName": {
+                "type": "string",
+                "description": "The original name of the line defined by the seismic trace data.",
+                "example": "ST0299-05005+MIG_FIN"
+              },
+              "NumberOfLocations": {
+                "type": "integer",
+                "description": "The number of locations/coordinates in the line segment.",
+                "example": 984
+              },
+              "ShotPointRange": {
+                "type": "object",
+                "description": "The shot point range.",
+                "example": {
+                  "Start": 954,
+                  "End": 1468.5
+                },
+                "title": "Range",
+                "properties": {
+                  "Start": {
+                    "type": "number",
+                    "title": "Start",
+                    "description": "The start point number of the range."
+                  },
+                  "End": {
+                    "type": "number",
+                    "title": "End",
+                    "description": "The end point number of the range."
+                  }
+                },
+                "required": [
+                  "Start",
+                  "End"
+                ]
+              },
+              "CommonMidPointRange": {
+                "type": "object",
+                "description": "The common mid-point range.",
+                "example": {
+                  "Start": 2100,
+                  "End": 3083
+                },
+                "title": "Range",
+                "properties": {
+                  "Start": {
+                    "type": "number",
+                    "title": "Start",
+                    "description": "The start point number of the range."
+                  },
+                  "End": {
+                    "type": "number",
+                    "title": "End",
+                    "description": "The end point number of the range."
+                  }
+                },
+                "required": [
+                  "Start",
+                  "End"
+                ]
+              },
+              "ShotPointCommonMidPointRatio": {
+                "type": "object",
+                "description": "The ratio definition between shot point and common mid-point numbers.",
+                "title": "SP_CMP_Ratio",
+                "properties": {
+                  "ShotPoint": {
+                    "type": "number",
+                    "title": "Shot Point",
+                    "description": "The number of shot point(s) (dividend) per common mid-point.",
+                    "example": 1
+                  },
+                  "CommonMidPoint": {
+                    "type": "number",
+                    "title": "Common Mid Point",
+                    "description": "The divisor in the short point to common mid-point ratio.",
+                    "example": 2
+                  },
+                  "RoundingError": {
+                    "type": "number",
+                    "title": "Rounding Error",
+                    "description": "The rounding error for the shot point to common mid-point ratio. If absent the value is assumed to be 0.",
+                    "example": 0
+                  }
+                },
+                "required": [
+                  "ShotPoint",
+                  "CommonMidPoint"
+                ]
+              },
+              "GenericLabels": {
+                "type": "object",
+                "description": "Generic text labels for the first and last coordinate.",
+                "title": "Labels",
+                "properties": {
+                  "First": {
+                    "type": "string",
+                    "title": "First",
+                    "description": "The first label of the line segment.",
+                    "example": "First Label"
+                  },
+                  "Last": {
+                    "type": "string",
+                    "title": "Last",
+                    "description": "The last label of the line segment.",
+                    "example": "Last Label"
+                  }
+                },
+                "required": [
+                  "First",
+                  "Last"
+                ]
+              }
+            }
+          }
+        },
+        "TotalNumberOfLocations": {
+          "type": "integer",
+          "title": "Total Number of Locations",
+          "description": "The total number of coordinates equalling the total number of traces in the seismic trace dataset."
+        },
+        "SpatialLocation": {
+          "$ref": "../abstract/AbstractSpatialLocation.1.1.0.json",
+          "title": "Spatial Location",
+          "description": "The original and WGS 84 (GeoJSON) trace locations with annotation properties (AbstractGeoJson.PropertiesSeismic2DLineNavigation)."
+        }
+      },
       "title": "TraceNavigation"
     }
   ]

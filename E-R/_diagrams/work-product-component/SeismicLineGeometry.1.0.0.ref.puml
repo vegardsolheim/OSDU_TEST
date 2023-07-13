@@ -27,6 +27,12 @@ package "SeismicLineGeometry Referenced-by View" <<rectangle>>
 class "<size:24>SeismicLineGeometry</size>" as SeismicLineGeometry <<work-product-component>>
 left to right direction
 class "SeismicLineGeometry" <<work-product-component>>
+package "content Entities" as Content <<frame>>
+{
+class "TraceNavigation" <<content>> {
+OriginalSeismicLineNavigationID
+}
+}
 package "master-data Entities" as MasterData <<frame>>
 {
 class "Seismic2DInterpretationSet" <<master-data>> {
@@ -48,8 +54,9 @@ class "VelocityModeling" <<work-product-component>> {
 SeismicLineGeometries[]
 }
 }
-"MasterData" -->  "SeismicLineGeometry" 
-"WorkProductComponent" -->  "SeismicLineGeometry" 
+"Content" -->  "SeismicLineGeometry"
+"MasterData" -->  "SeismicLineGeometry"
+"WorkProductComponent" -->  "SeismicLineGeometry"
 abstract "AbstractWPCGroupType" <<Abstraction>>
 "SeismicLineGeometry" -right-|>  "AbstractWPCGroupType"
 }

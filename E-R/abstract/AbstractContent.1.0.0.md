@@ -63,6 +63,7 @@ The common properties used in content schemas.
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Included by | [SeismicHistogram.1.0.0](../content/SeismicHistogram.1.0.0.md) | allOf | one |  |
+| Included by | [TraceNavigation.1.0.0](../content/TraceNavigation.1.0.0.md) | allOf | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

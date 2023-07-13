@@ -71,15 +71,33 @@
         }
       }
     },
+    "LineStringProperties": {
+      "type": "array",
+      "title": "Line String Properties",
+      "description": "Used if the line feature consists of multiple segments (MultiLineString). If only one segment/LineString is present this property is not populated and the content is covered by FeatureProperties.",
+      "items": {
+        "type": "object",
+        "title": "LineStringProperties",
+        "description": "The object containing the line segment label",
+        "properties": {
+          "Kind": {
+            "type": "string",
+            "title": "Line Segment Name",
+            "description": "The line segment name used as LineString label. For lines consisting of a single LineString, this property group is redundant and can stay absent. The LineName of the FeatureProperties applies instead.",
+            "example": "ST0299-05005"
+          }
+        }
+      }
+    },
     "FeatureProperties": {
       "type": "object",
-      "title": "FeatureProperties",
+      "title": "Feature Properties",
       "description": "The line annotation for the line in the Feature/AnyCrsFeature. If the feature is a MultiLineString, this applies to all parts.",
       "properties": {
         "Kind": {
           "type": "string",
           "title": "Line Name",
-          "description": "The array of shot point numbers, one number for each coordinate in the LineString or MultiLineString feature.",
+          "description": "The line name used as label for the entire feature.",
           "example": "ST0299-05005"
         },
         "PointProperties": {

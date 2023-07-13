@@ -96,6 +96,7 @@ SeismicFieldTraceData  →  LiveTraceOutline.QualitativeSpatialAccuracyTypeID
 SeismicLineGeometry  →  FirstLocation.QualitativeSpatialAccuracyTypeID
 SeismicLineGeometry  →  LastLocation.QualitativeSpatialAccuracyTypeID
 SeismicTraceData  →  LiveTraceOutline.QualitativeSpatialAccuracyTypeID
+TraceNavigation  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
 Wellbore  →  GeographicBottomHoleLocation.QualitativeSpatialAccuracyTypeID
 Wellbore  →  ProjectedBottomHoleLocation.QualitativeSpatialAccuracyTypeID
 WorkProduct  →  SpatialArea.QualitativeSpatialAccuracyTypeID

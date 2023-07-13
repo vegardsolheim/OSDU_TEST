@@ -24,7 +24,7 @@ Legend: each bullet links to the entity type documentation &mdash; followed by t
 
 ## "abstract" Schemas
 
-Total number of schemas in this group-type: 67
+Total number of schemas in this group-type: 68
 * [AbstractAccessControlList.1.0.0](abstract/AbstractAccessControlList.1.0.0.md) &mdash; _The access control tags associated with this entity. This structure is included by the SystemProperties "acl", which is part of all OSDU records. Not extensible._
 * [AbstractActivityParameter.1.1.0](abstract/AbstractActivityParameter.1.1.0.md) &mdash; _General parameter value used in one instance of activity.[Without inheritance, combined specializations.]_
 * [AbstractActivityState.1.0.0](abstract/AbstractActivityState.1.0.0.md) &mdash; _One step/interval in an Activity's or ProjectActivity's state._
@@ -56,6 +56,7 @@ Total number of schemas in this group-type: 67
 * [AbstractGeoContext.1.0.0](abstract/AbstractGeoContext.1.0.0.md) &mdash; _A geographic context to an entity. It can be either a reference to a GeoPoliticalEntity, Basin, Field, Play or Prospect._
 * [AbstractGeoFieldContext.1.0.0](abstract/AbstractGeoFieldContext.1.0.0.md) &mdash; _A single, typed field entity reference, which is 'abstracted' to AbstractGeoContext and then aggregated by GeoContexts properties._
 * [AbstractGeoJson.PropertiesBinGridCorners.1.0.0](abstract/AbstractGeoJson.PropertiesBinGridCorners.1.0.0.md) &mdash; _A compact BinGrid corner point annotation, which is used to validate orthogonality and linearity of a BinGrid. It associates the BinGrid corner coordinates to the inline and crossline number._
+* [AbstractGeoJson.PropertiesSeismic2DLineNavigation.1.0.0](abstract/AbstractGeoJson.PropertiesSeismic2DLineNavigation.1.0.0.md) &mdash; _The schema fragment for OSDU seismic 2D line navigation annotation in GeoJSON or GeoJSON like structures._
 * [AbstractGeologicUnitInterpretation.1.0.0](abstract/AbstractGeologicUnitInterpretation.1.0.0.md) &mdash; _Common properties for entities describing an opinion of a volume-based geologic feature or unit._
 * [AbstractGeoPlayContext.1.0.0](abstract/AbstractGeoPlayContext.1.0.0.md) &mdash; _A single, typed Play entity reference, which is 'abstracted' to AbstractGeoContext and then aggregated by GeoContexts properties._
 * [AbstractGeoPoliticalContext.1.0.0](abstract/AbstractGeoPoliticalContext.1.0.0.md) &mdash; _A single, typed geo-political entity reference, which is 'abstracted' to AbstractGeoContext and then aggregated by GeoContexts properties._
@@ -99,11 +100,12 @@ Total number of schemas in this group-type: 67
 
 ## "content" Group-Type Schemas
 
-Total number of schemas in this group-type: 1
+Total number of schemas in this group-type: 2
 
 &rarr; [Usage Guide documentation for group type `content`, Chapter 2.6.4 Content](../Guides/Chapters/02-GroupType.md#264-content)
 
 * [SeismicHistogram.1.0.0](content/SeismicHistogram.1.0.0.md) &mdash; _A content record related to a SeismicTraceData or SeismicFieldTraceData record containing a statistical summary and one or more histograms._
+* [TraceNavigation.1.0.0](content/TraceNavigation.1.0.0.md) &mdash; _The OSDU standard content schema for trace navigation, typically for seismic 2D lines._
 
 ---
 
