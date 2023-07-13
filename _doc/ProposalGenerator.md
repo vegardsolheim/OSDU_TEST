@@ -16,27 +16,32 @@ The purpose of this script is
 
 ```
 python ProposalGenerator.py -h
-usage: ProposalGenerator.py [-h] [-e E] [-g G] [-v V] [-overwrite] [-update]
-                            [-update_no_override]
+usage: ProposalGenerator.py [-h] [-e E] [-g G] [-v V] [-overwrite] [-update] [-update_no_override] [-status STATUS] [-description DESCRIPTION] [-governance GOVERNANCE]
 
 Create a Schema Review Proposal workbook.
 
 optional arguments:
-  -h, --help           show this help message and exit
-  -e E                 The entity name to generate the proposal for (without
-                       -g it must match an existing schema file name);
-  -g G                 The group type or folder to create the new proposal
-                       for.
-  -v V                 The semantic version number for the new proposal;
-                       default "1.0.0".
-  -overwrite           Overwrite the proposal file; default: fail on
-                       overwrite.
-  -update              Update the proposal to latest proposal version; no
-                       update.
-  -update_no_override  Do not override the final values, use formula only.
-                       Default: keep overrides, but mark them with red cell
-                       background for easy spotting.
+  -h, --help            show this help message and exit
+  -e E                  The entity name to generate the proposal for (without -g it must match an existing schema file name);
+  -g G                  The group type or folder to create the new proposal for.
+  -v V                  The semantic version number for the new proposal; default "1.0.0".
+  -overwrite            Overwrite the proposal file; default: fail on overwrite.
+  -update               Update the proposal to latest proposal version; no update.
+  -update_no_override   Do not override the final values, use formula only. Default: keep overrides, but mark them with red cell background for easy spotting.
+  -status STATUS        The schema review status; default "Pending".
+  -description DESCRIPTION
+                        The main description for the (new) entity.
+  -governance GOVERNANCE
+                        The governance mode for the new reference-data entity.
 ```
+
+Sometimes new reference value lists come in batches. For this the command line option 
+
+```-description "Some text." -governance Fixed```
+
+comes handy. If the list of new reference laue lists, descriptions and governance modes are provided in a spreadsheet,
+the command line instructions can be created in the spreadsheet before being pasted into a terminal for execution. The
+created schema workbooks must still be opened in Excel and saved to compute the cells with formula.
 
 ## Surprising Extras
 

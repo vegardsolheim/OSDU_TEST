@@ -29,6 +29,8 @@ class Arguments(argparse.Namespace):
         self.update = False
         self.update_no_override = False
         self.status = OsduProposalTemplate.PENDING
+        self.description = None
+        self.governance = None
 
 
 class ProposalGenerator(object):
@@ -65,7 +67,14 @@ class ProposalGenerator(object):
             parser.add_argument('-status', type=str,
                                 help=f'The schema review status; default "{OsduProposalTemplate.PENDING}".',
                                 default=OsduProposalTemplate.PENDING)
+            parser.add_argument('-description', type=str,
+                                help='The main description for the (new) entity.',
+                                default=None)
+            parser.add_argument('-governance', type=str,
+                                help='The governance mode for the new reference-data entity.',
+                                default=None)
             arguments = parser.parse_args()
+        self.arguments = arguments
         self.overwrite = arguments.overwrite
         self.folder = '<group-type>'
         self.entity_prp = None
@@ -497,17 +506,18 @@ class ProposalGenerator(object):
                 f" - it should be SomeEntity.2.3.4")
         version = '.'.join(parts[-3:])  # with xlsx extension
         en = fn.replace(f'.{version}', '').replace(Constants.REF_DATA_SCHEMA_WORKBOOK_PREFIX, '')
+        description = self.arguments.description or f'Enter a meaningful description for {en}.'
         result = {
             Pgc.HDR_VER: version,
             Pgc.HDR_NAM: en,
             Pgc.HDR_TIT: en,
-            Pgc.HDR_DSC: f'Enter a meaningful description for {en}.',
+            Pgc.HDR_DSC: description,
             Pgc.HDR_GTY: group_type,
         }
 
         if group_type == 'reference-data':
-            result[Pgc.HDR_GOV] = 'Local'
-            result[Pgc.HDR_AUT] = 'SomeAuthority'
+            result[Pgc.HDR_GOV] = self.arguments.governance or 'Local'
+            result[Pgc.HDR_AUT] = 'OSDU'  # let's be brave and claim that
         else:
             result[Pgc.HDR_GOV] = ''
             result[Pgc.HDR_AUT] = ''
