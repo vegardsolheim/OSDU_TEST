@@ -21,23 +21,23 @@
         ]
       },
       "data": {
-        "Name": "Match wellbore parent",
+        "Name": "Match Wellbore Parent",
         "Description": "The matching rules to identify a parent Well for a Wellbore in the EDS matching namespace.",
-        "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:EDS:CSREID",
+        "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:EDS:",
         "Code": "EDS.WellboreParentMatch",
         "SourceKind": "master-data--Wellbore",
         "TargetKind": "master-data--Well",
         "MatchingRuleSets": [
           {
-              "RuleName": "MatchByFacilityName",
-              "Description": "Match between source FacilityName and target FacilityName",
-              "Conditions": [
-                  {
-                      "SourceProperty": "data.FacilityName",
-                      "TargetKind": "master-data--Well:1.0.0",
-                      "TargetProperty": "data.FacilityName"
-                  }
-              ],
+            "RuleName": "MatchByFacilityName",
+            "Description": "Match between source FacilityName and target FacilityName",
+            "Conditions": [
+              {
+                "SourceProperty": "data.FacilityName",
+                "TargetKind": "master-data--Well:1.0.0",
+                "TargetProperty": "data.FacilityName"
+              }
+            ],
             "ReplaceAttributes": [
               {
                 "SourceSystemAttribute": "master-data--Wellbore:data.WellID",
@@ -46,66 +46,63 @@
             ]
           }
         ],
-        "Source": "Workbook ReferenceValues/Authoring/ParentMatchingRuleSets.1.1.0.xlsx; commit SHA 943c26a2.",
-        "CommitDate": "2023-07-11T08:08:42+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ParentMatchingRuleSets.1.1.0.xlsx; commit SHA 6e2ea975.",
+        "CommitDate": "2023-07-13T10:28:43+00:00"
       }
     },
     {
-        "kind": "{{data-partition-id}}:wks:Manifest:1.0.0",
-        "ReferenceData": [
-            {
-                "id": "{{data-partition-id}}:reference-data--ParentMatchingRuleSets:Welllog-rules",
-                "kind": "{{schema-authority}}:wks:reference-data--ParentMatchingRuleSets:1.0.0",
-                "acl": {
-                    "owners": [
-                        "data.default.owners@{{data-partition-id}}{{domain}}"
-                    ],
-                    "viewers": [
-                        "data.default.viewers@{{data-partition-id}}{{domain}}"
-                    ]
-                },
-                "legal": {
-                    "legaltags": [
-                        "{{data-partition-id}}-public-usa-dataset"
-                    ],
-                    "otherRelevantDataCountries": [
-                        "US"
-                    ]
-                },
-                "data": {
-                    "Description": "The matching rules to identify a parent Wellbore for a Welllog in the EDS matching namespace.",
-                    "Code": "Wellboreexternalrules",
-                    "Name": "Wellboreexternalrules",
-                    "NamespaceID": "{{data-partition-id}}:reference-data--ExternalCatalogNamespace:EDS:GC-AWS-M17Test:",
-                    "SourceKind": "work-product-component--WellLog",
-                    "TargetKind": "master-data--Wellbore",
-                    "MatchingRuleSets": [
-                        {
-                            "RuleName": "MatchByName",
-                            "Description": "Match between source Name and target Name",
-                            "Conditions": [
-                                {
-                                    "SourceProperty": "data.Name",
-                                    "TargetKind": "master-data--Wellbore:1.0.0",
-                                    "TargetProperty": "data.FacilityName"
-                                }
-                            ]
-                        },
-                        {
-                            "RuleName": "MatchByServiceCompanyID",
-                            "Description": "Match between source data.ServiceCompanyID and target InitialOperatorID",
-                            "Conditions": [
-                                {
-                                    "SourceProperty": "data.ServiceCompanyID",
-                                    "TargetKind": "master-data--Wellbore:1.0.0",
-                                    "TargetProperty": "data.InitialOperatorID:master-data--Organisation"
-                                }
-                            ]
-                        }
-                    ]
-                }
-            }
+      "id": "{{NAMESPACE}}:reference-data--ParentMatchingRuleSets:EDS.WellLogRules",
+      "kind": "osdu:wks:reference-data--ParentMatchingRuleSets:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
         ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "WellLog Rules",
+        "Description": "The matching rules to identify a parent Wellbore for a WellLog in the EDS matching namespace.",
+        "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:EDS:",
+        "Code": "EDS.WellLogRules",
+        "SourceKind": "work-product-component--WellLog",
+        "TargetKind": "master-data--Wellbore",
+        "MatchingRuleSets": [
+          {
+            "RuleName": "MatchByName",
+            "Description": "Match between source Name and target Name",
+            "Conditions": [
+              {
+                "SourceProperty": "data.Name",
+                "TargetKind": "master-data--Wellbore:1.0.0",
+                "TargetProperty": "data.FacilityName"
+              }
+            ]
+          },
+          {
+            "RuleName": "MatchByServiceCompanyID",
+            "Description": "Match between source data.ServiceCompanyID and target InitialOperatorID",
+            "Conditions": [
+              {
+                "SourceProperty": "data.ServiceCompanyID",
+                "TargetKind": "master-data--Wellbore:1.0.0",
+                "TargetProperty": "data.InitialOperatorID:master-data--Organisation"
+              }
+            ]
+          }
+        ],
+        "Source": "Workbook ReferenceValues/Authoring/ParentMatchingRuleSets.1.1.0.xlsx; commit SHA 6e2ea975.",
+        "CommitDate": "2023-07-13T10:28:43+00:00"
+      }
     }
   ]
 }

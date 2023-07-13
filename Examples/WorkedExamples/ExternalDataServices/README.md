@@ -260,12 +260,12 @@ specific to the source should be defined and selected
 {
   "ReferenceData": {
     "data": {
-      "Name": "Match wellbore parent",
+      "Name": "Match Wellbore Parent",
       "Description": "The matching rules to identify a parent Well for a Wellbore in the EDS matching namespace.",
       "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:EDS:",
       "Code": "EDS.WellboreParentMatch",
-      "SourceKind": "wellbore",
-      "TargetKind": "osdu:wks:master-data--Wellbore:1."
+      "SourceKind": "master-data--Wellbore",
+      "TargetKind": "master-data--Well"
     }
   }
 }
@@ -278,7 +278,7 @@ member listing the conditions which **all** have to be satisfied (logical AND).
 
 <details>
 
-<summary markdown="span">ParentMatchingRuleSets, MatchingRuleSets Name=WellUWIWellNameRules</summary>
+<summary markdown="span">ParentMatchingRuleSets, MatchingRuleSets Name=MatchByFacilityName and ReplaceAttributes specifications</summary>
 
 <OsduImportJSON>[ParentMatchingRuleSets manifest, full record](../../../ReferenceValues/Manifests/reference-data/LOCAL/ParentMatchingRuleSets.1.1.0.json#only.ReferenceData[0].data.MatchingRuleSets[0])</OsduImportJSON>
 
@@ -288,20 +288,13 @@ member listing the conditions which **all** have to be satisfied (logical AND).
     "data": {
       "MatchingRuleSets": [
         {
-          "RuleName": "WellUWIWellNameRules",
-          "Description": "Match by API, well name and UWI.",
+          "RuleName": "MatchByFacilityName",
+          "Description": "Match between source FacilityName and target FacilityName",
           "Conditions": [
             {
-              "SourceProperty": "welldb.API",
-              "TargetProperty": "WellAPI"
-            },
-            {
-              "SourceProperty": "welldb.Name",
-              "TargetProperty": "WellName"
-            },
-            {
-              "SourceProperty": "welldb.UWI",
-              "TargetProperty": "WellUWI"
+              "SourceProperty": "data.FacilityName",
+              "TargetKind": "master-data--Well:1.0.0",
+              "TargetProperty": "data.FacilityName"
             }
           ],
           "ReplaceAttributes": [
@@ -321,9 +314,9 @@ member listing the conditions which **all** have to be satisfied (logical AND).
 
 <details>
 
-<summary markdown="span">ParentMatchingRuleSets, MatchingRuleSets Name=WellAPIRules</summary>
+<summary markdown="span">ParentMatchingRuleSets, MatchingRuleSets Name=MatchByName and Name=MatchByServiceCompanyID</summary>
 
-<OsduImportJSON>[ParentMatchingRuleSets manifest, full record](../../../ReferenceValues/Manifests/reference-data/LOCAL/ParentMatchingRuleSets.1.1.0.json#only.ReferenceData[0].data.MatchingRuleSets[1])</OsduImportJSON>
+<OsduImportJSON>[ParentMatchingRuleSets manifest, full record](../../../ReferenceValues/Manifests/reference-data/LOCAL/ParentMatchingRuleSets.1.1.0.json#only.ReferenceData[1].data.MatchingRuleSets)</OsduImportJSON>
 
 ```json
 {
@@ -331,16 +324,24 @@ member listing the conditions which **all** have to be satisfied (logical AND).
     "data": {
       "MatchingRuleSets": [
         {
-          "RuleName": "WellAPIRules",
-          "Description": "Match by UWI and well name.",
+          "RuleName": "MatchByName",
+          "Description": "Match between source Name and target Name",
           "Conditions": [
             {
-              "SourceProperty": "welldb.API",
-              "TargetProperty": "WellAPI"
-            },
+              "SourceProperty": "data.Name",
+              "TargetKind": "master-data--Wellbore:1.0.0",
+              "TargetProperty": "data.FacilityName"
+            }
+          ]
+        },
+        {
+          "RuleName": "MatchByServiceCompanyID",
+          "Description": "Match between source data.ServiceCompanyID and target InitialOperatorID",
+          "Conditions": [
             {
-              "SourceProperty": "welldb.Name",
-              "TargetProperty": "WellName"
+              "SourceProperty": "data.ServiceCompanyID",
+              "TargetKind": "master-data--Wellbore:1.0.0",
+              "TargetProperty": "data.InitialOperatorID:master-data--Organisation"
             }
           ]
         }
