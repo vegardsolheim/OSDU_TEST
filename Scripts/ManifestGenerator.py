@@ -1267,7 +1267,7 @@ class IntegrityTest(object):
         elif isinstance(value, list):
             self.__check_referential_integrity_list(value)
         elif isinstance(value, str) and RvConstants.REF_DATA in value and RvConstants.GROUP_TYPE_SEPARATOR in value and \
-                not value.startswith(RvConstants.SCHEMA_AUTHORITY_SOURCE):
+                not value.startswith(RvConstants.SCHEMA_AUTHORITY_SOURCE) and value.endswith(':'):
             sid = value[:-1]  # strip the colon
             if sid not in self.known_ids:
                 Logger.log_error_or_warning(
