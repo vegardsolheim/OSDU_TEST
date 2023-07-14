@@ -101,16 +101,18 @@ class "Reference Data Relationships" <<reference-data>> {
 ==
 "data.Artefacts[].RoleID" → ArtefactRole
 ==
+"data.CementJobRating" → CementJobQuality
+==
 "data.CementPlugStates[].PlugStatusTypeID" → CementPlugStatusType
 ==
 "data.CementStages[].CementingFluid[].BaseFluidType" → FluidType
 ==
-"data.CementStages[].CementingFluid[].CementAdditives[].AdditiveAmountUoM" → CementAdditiveUnitOfMeasure
-"data.CementStages[].CementingFluid[].CementAdditives[].AdditiveConcentrationUnitOfMeasureID" → CementAdditiveUnitOfMeasure
-"data.CementStages[].CementingFluid[].CementAdditives[].AdditiveFormulationID" → CementAdditiveFormulationType
+"data.CementStages[].CementingFluid[].CementAdditives[].AdditiveAmountUoM" → FluidAdditiveUnitOfMeasure
+"data.CementStages[].CementingFluid[].CementAdditives[].AdditiveConcentrationUnitOfMeasureID" → FluidAdditiveConcUnitOfMeasure
+"data.CementStages[].CementingFluid[].CementAdditives[].AdditiveFormulationID" → FluidAdditiveFormulationType
 "data.CementStages[].CementingFluid[].CementAdditives[].AdditiveNameID" → FluidAdditiveName
 "data.CementStages[].CementingFluid[].CementAdditives[].AdditiveRoleID" → AdditiveRole
-"data.CementStages[].CementingFluid[].CementAdditives[].AdditiveTypeConcentrationID" → CementAdditiveConcentrationType
+"data.CementStages[].CementingFluid[].CementAdditives[].AdditiveTypeConcentrationID" → FluidAdditiveConcentrationType
 "data.CementStages[].CementingFluid[].CementAdditives[].AdditiveTypeID" → AdditiveType
 ==
 "data.CementStages[].CementingFluid[].CementMassUnitTypeID" → CementMassUnitType
@@ -125,9 +127,10 @@ class "Reference Data Relationships" <<reference-data>> {
 "data.CementStages[].CementingFluid[].ExcessSlurryVolumeMeasureTypeID" → CementExcessVolCalcMethod
 "data.CementStages[].CementingFluid[].FluidCommercialNameID" → CementFluidProductName
 "data.CementStages[].CementingFluid[].FluidRheologicalModelID" → FluidRheologicalModelType
-"data.CementStages[].CementingFluid[].FluidTypeID" → CementMudType
+"data.CementStages[].CementingFluid[].FluidTypeID" → CementFluidType
 "data.CementStages[].CementingFluid[].GasFoamTypeID" → CementGasFoamType
 "data.CementStages[].CementingFluid[].MixFluidTypeID" → CementMixFluidType
+"data.CementStages[].CementingFluid[].MudTypeID" → CementMudType
 ==
 "data.CementStages[].CementingFluid[].Rheometer[].ViscometerTemperatureDirection" → FluidRheometerTempDirection
 ==
@@ -137,6 +140,7 @@ class "Reference Data Relationships" <<reference-data>> {
 "data.CementStages[].ExcessVolumeCalcMethodID" → CementExcessVolCalcMethod
 "data.CementStages[].MixMethod" → CementSlurryMixMethod
 "data.CementStages[].OriginalMudTypeID" → MudBaseType
+"data.CementStages[].SqueezeObjective" → CementSqueezeObjective
 "data.CementStages[].StageTypeID" → CementStageType
 ==
 "data.CementToolTypeID" → CementToolType

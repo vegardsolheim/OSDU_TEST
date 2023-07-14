@@ -779,7 +779,7 @@
                       "type": "string",
                       "title": "Fluid Type",
                       "description": "High level fluid type",
-                      "example": "namespace:reference-data--CementMudType:LeadSlurry:",
+                      "example": "namespace:reference-data--CementFluidType:LeadSlurry:",
                       "x-osdu-attribution-authority": "Energistics",
                       "x-osdu-attribution-publication": "WITSML CementingFluid.TypeFluid",
                       "x-osdu-attribution-revision": "v2.0",
@@ -1893,7 +1893,7 @@
                             "type": "string",
                             "title": "Additive Amount Unit",
                             "description": "Additive Amount Unit",
-                            "example": "namespace:reference-data--CementAdditiveUnitOfMeasure:scf:",
+                            "example": "namespace:reference-data--FluidAdditiveUnitOfMeasure:scf:",
                             "x-osdu-frame-of-reference": "UOM:volume per mass",
                             "x-osdu-existing-standard": "N",
                             "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-FluidAdditiveUnitOfMeasure:[\\w\\-\\.\\:\\%]+:[0-9]*$"
@@ -1917,7 +1917,7 @@
                             "title": "Additive Concentration Unit Of Measure ID",
                             "description": "Additive Concentration Unit Of Measure",
                             "x-osdu-existing-standard": "N",
-                            "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-FluidAdditiveConcUnitofMeasure:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+                            "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-FluidAdditiveConcUnitOfMeasure:[\\w\\-\\.\\:\\%]+:[0-9]*$"
                           },
                           "AdditiveSackMass": {
                             "type": "number",
@@ -3302,7 +3302,7 @@
           "type": "string",
           "title": "Cement Job Rating",
           "description": "Cement Job Rating",
-          "example": "Good",
+          "example": "namespace:reference-data--CementJobQuality:Good:",
           "x-osdu-attribution-authority": "Energistics",
           "x-osdu-attribution-publication": "WITSML CementJob.JobRating",
           "x-osdu-attribution-revision": "v2.0",
