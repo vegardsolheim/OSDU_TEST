@@ -3692,154 +3692,6 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:type--Type:CementAdditiveConcUnitOfMeasure",
-      "kind": "osdu:wks:type.Type:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "CementAdditiveConcUnitOfMeasure",
-        "Description": "Unit of measurement for the selected Additive concentration.",
-        "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/CementAdditiveConcUnitOfMeasure.1.0.0.json",
-        "SchemaKind": "osdu:wks:reference-data--CementAdditiveConcUnitOfMeasure:1.0.0",
-        "GroupType": "reference-data",
-        "IsReferenceValueType": true,
-        "GovernanceAuthorities": [
-          "OSDU"
-        ],
-        "NaturalKeys": [
-          "data.Code",
-          "data.Name"
-        ],
-        "GovernanceModel": "OPEN"
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:type--Type:CementAdditiveConcentrationType",
-      "kind": "osdu:wks:type.Type:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "CementAdditiveConcentrationType",
-        "Description": "The kind of percentage concentration of additive in fluid and basis for that percentage representation.",
-        "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/CementAdditiveConcentrationType.1.0.0.json",
-        "SchemaKind": "osdu:wks:reference-data--CementAdditiveConcentrationType:1.0.0",
-        "GroupType": "reference-data",
-        "IsReferenceValueType": true,
-        "GovernanceAuthorities": [
-          "OSDU"
-        ],
-        "NaturalKeys": [
-          "data.Code",
-          "data.Name"
-        ],
-        "GovernanceModel": "OPEN"
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:type--Type:CementAdditiveFormulationType",
-      "kind": "osdu:wks:type.Type:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "CementAdditiveFormulationType",
-        "Description": "Cement additive formulation type, whether wet or dry.",
-        "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/CementAdditiveFormulationType.1.0.0.json",
-        "SchemaKind": "osdu:wks:reference-data--CementAdditiveFormulationType:1.0.0",
-        "GroupType": "reference-data",
-        "IsReferenceValueType": true,
-        "GovernanceAuthorities": [
-          "OSDU"
-        ],
-        "NaturalKeys": [
-          "data.Code",
-          "data.Name"
-        ],
-        "GovernanceModel": "OPEN"
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:type--Type:CementAdditiveUnitOfMeasure",
-      "kind": "osdu:wks:type.Type:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "CementAdditiveUnitOfMeasure",
-        "Description": "Definition of the additive unit of measure.",
-        "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/CementAdditiveUnitOfMeasure.1.0.0.json",
-        "SchemaKind": "osdu:wks:reference-data--CementAdditiveUnitOfMeasure:1.0.0",
-        "GroupType": "reference-data",
-        "IsReferenceValueType": true,
-        "GovernanceAuthorities": [
-          "OSDU"
-        ],
-        "NaturalKeys": [
-          "data.Code",
-          "data.Name"
-        ],
-        "GovernanceModel": "OPEN"
-      }
-    },
-    {
       "id": "{{NAMESPACE}}:type--Type:CementConstantGasMethod",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {
@@ -4025,6 +3877,43 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:type--Type:CementFluidType",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "CementFluidType",
+        "Description": "High-level type definition of the main fluid types used during a Cement job (includes circulation pre- and post-pumping of Cement slurry).",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/CementFluidType.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--CementFluidType:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:type--Type:CementGasFoamType",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {
@@ -4049,6 +3938,43 @@
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/CementGasFoamType.1.0.0.json",
         "SchemaKind": "osdu:wks:reference-data--CementGasFoamType:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:CementJobQuality",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "CementJobQuality",
+        "Description": "Cement Job Quality Assessment - A post-job assessment of the quality of the cement job (open assessment method).",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/CementJobQuality.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--CementJobQuality:1.0.0",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
@@ -4604,6 +4530,43 @@
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/CementSqueezeMethod.1.0.0.json",
         "SchemaKind": "osdu:wks:reference-data--CementSqueezeMethod:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:CementSqueezeObjective",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "CementSqueezeObjective",
+        "Description": "Cement Squeeze Objective - Defines the objective of the Cement Squeeze job.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/CementSqueezeObjective.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--CementSqueezeObjective:1.0.0",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
@@ -6322,6 +6285,117 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:type--Type:FluidAdditiveConcUnitOfMeasure",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "FluidAdditiveConcUnitOfMeasure",
+        "Description": "Fluid Additive Concentration Unit of Measure - Unit of measurement for the selected Additive concentration.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/FluidAdditiveConcUnitOfMeasure.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--FluidAdditiveConcUnitOfMeasure:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:FluidAdditiveConcentrationType",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "FluidAdditiveConcentrationType",
+        "Description": "Fluid Additive Concentration Type - Percentage concentration of additive in fluid and basis for that percentage representation.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/FluidAdditiveConcentrationType.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--FluidAdditiveConcentrationType:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:FluidAdditiveFormulationType",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "FluidAdditiveFormulationType",
+        "Description": "Fluid Additive Formulation Type - Whether wet or dry.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/FluidAdditiveFormulationType.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--FluidAdditiveFormulationType:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:type--Type:FluidAdditiveName",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {
@@ -6356,6 +6430,43 @@
           "data.Name"
         ],
         "GovernanceModel": "LOCAL"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:FluidAdditiveUnitOfMeasure",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "FluidAdditiveUnitOfMeasure",
+        "Description": "Fluid Additive Unit Of Measure - Definition of the additive unit of measure.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/FluidAdditiveUnitOfMeasure.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--FluidAdditiveUnitOfMeasure:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
       }
     },
     {

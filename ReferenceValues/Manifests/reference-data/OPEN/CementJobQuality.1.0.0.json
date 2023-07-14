@@ -2,8 +2,8 @@
   "kind": "osdu:wks:Manifest:1.0.0",
   "ReferenceData": [
     {
-      "id": "{{NAMESPACE}}:reference-data--:Excellent",
-      "kind": "osdu:wks:reference-data--:",
+      "id": "{{NAMESPACE}}:reference-data--CementJobQuality:Excellent",
+      "kind": "osdu:wks:reference-data--CementJobQuality:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -25,13 +25,13 @@
         "Description": "Excellent",
         "Code": "Excellent",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/CementJobQuality.xlsx; commit SHA 1e6e2a9b.",
-        "CommitDate": "2023-07-07T15:52:54+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/CementJobQuality.1.0.0.xlsx; commit SHA 9e835bc1.",
+        "CommitDate": "2023-07-14T09:51:41+00:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--:Good",
-      "kind": "osdu:wks:reference-data--:",
+      "id": "{{NAMESPACE}}:reference-data--CementJobQuality:Good",
+      "kind": "osdu:wks:reference-data--CementJobQuality:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -53,13 +53,13 @@
         "Description": "Good",
         "Code": "Good",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/CementJobQuality.xlsx; commit SHA 1e6e2a9b.",
-        "CommitDate": "2023-07-07T15:52:54+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/CementJobQuality.1.0.0.xlsx; commit SHA 9e835bc1.",
+        "CommitDate": "2023-07-14T09:51:41+00:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--:Satisfactory",
-      "kind": "osdu:wks:reference-data--:",
+      "id": "{{NAMESPACE}}:reference-data--CementJobQuality:Satisfactory",
+      "kind": "osdu:wks:reference-data--CementJobQuality:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -81,13 +81,13 @@
         "Description": "Satisfactory",
         "Code": "Satisfactory",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/CementJobQuality.xlsx; commit SHA 1e6e2a9b.",
-        "CommitDate": "2023-07-07T15:52:54+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/CementJobQuality.1.0.0.xlsx; commit SHA 9e835bc1.",
+        "CommitDate": "2023-07-14T09:51:41+00:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--:Poor",
-      "kind": "osdu:wks:reference-data--:",
+      "id": "{{NAMESPACE}}:reference-data--CementJobQuality:Poor",
+      "kind": "osdu:wks:reference-data--CementJobQuality:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -109,8 +109,8 @@
         "Description": "Poor",
         "Code": "Poor",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/CementJobQuality.xlsx; commit SHA 1e6e2a9b.",
-        "CommitDate": "2023-07-07T15:52:54+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/CementJobQuality.1.0.0.xlsx; commit SHA 9e835bc1.",
+        "CommitDate": "2023-07-14T09:51:41+00:00"
       }
     }
   ]

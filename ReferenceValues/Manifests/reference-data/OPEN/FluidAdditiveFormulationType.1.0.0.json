@@ -2,8 +2,8 @@
   "kind": "osdu:wks:Manifest:1.0.0",
   "ReferenceData": [
     {
-      "id": "{{NAMESPACE}}:reference-data--CementAdditiveFormulationType:Dry",
-      "kind": "osdu:wks:reference-data--CementAdditiveFormulationType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--FluidAdditiveFormulationType:Dry",
+      "kind": "osdu:wks:reference-data--FluidAdditiveFormulationType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -25,13 +25,13 @@
         "Description": "Additive is a powder or other solid form",
         "Code": "Dry",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/CementAdditiveFormulationType.1.0.0.xlsx; commit SHA 1e6e2a9b.",
-        "CommitDate": "2023-07-07T15:52:54+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/FluidAdditiveFormulationType.1.0.0.xlsx; commit SHA 9e835bc1.",
+        "CommitDate": "2023-07-14T09:51:41+00:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--CementAdditiveFormulationType:Wet",
-      "kind": "osdu:wks:reference-data--CementAdditiveFormulationType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--FluidAdditiveFormulationType:Wet",
+      "kind": "osdu:wks:reference-data--FluidAdditiveFormulationType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -53,8 +53,8 @@
         "Description": "Additive is a liquid",
         "Code": "Wet",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/CementAdditiveFormulationType.1.0.0.xlsx; commit SHA 1e6e2a9b.",
-        "CommitDate": "2023-07-07T15:52:54+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/FluidAdditiveFormulationType.1.0.0.xlsx; commit SHA 9e835bc1.",
+        "CommitDate": "2023-07-14T09:51:41+00:00"
       }
     }
   ]
