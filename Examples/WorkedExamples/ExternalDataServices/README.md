@@ -81,7 +81,7 @@ transparent to the end user.
 
 The following workflow delivers the context to the example records:
 
-![img.png](Illustrations/Workflow.png)
+![Workflow.png](Illustrations/Workflow.png)
 
 1. a `ConnectedSourceRegistryEntry` is set up to represent the external data
    source ([example record](./master-data/ConnectedSourceRegistryEntry-Example.json)).
@@ -227,6 +227,144 @@ modelled as properties while others are expressed via named parameters.
 
 At the moment no concrete examples are provided, they would, however, work similarly to the example in 
 [ConnectedSourceDataJob](#connectedsourcedatajob-as-activity).
+
+[Back to TOC](#TOC)
+
+---
+
+## Matching and Mapping
+
+Over time support for matching and value mapping has been added. One of the challenges is to match parent objects on the
+connected source system to the appropriate, existing parent in the target platform.
+
+OSDU offers ways to configure and customize the mapping via [reference-data--ParentMatchingRuleSets](../../../E-R/reference-data/ParentMatchingRuleSets.1.1.0.md).
+This reference value list is under LOCAL governance; the OSDU shipped content is only considered as an example. The 
+delivered values can, however, serve as a useful example here. 
+
+### Use Case 'Match Wellbore Parent'
+
+The example is based on the user story "The matching rules to identify a parent Well for a Wellbore in the EDS matching
+namespace". Matching rules may be defined for different sources, thus a namespace is defined to disambiguate competing 
+rules. The example uses `ExternalCatalogNamespace:EDS`, which is also repeated in the `Code`. In reality, a namespace 
+specific to the source should be defined and selected 
+([ExternalCatalogNamespace Schema](../../../E-R/reference-data/ExternalCatalogNamespace.1.0.0.md)).
+
+
+<details>
+
+<summary markdown="span">ParentMatchingRuleSets "header"</summary>
+
+<OsduImportJSON>[ParentMatchingRuleSets manifest, full record](../../../ReferenceValues/Manifests/reference-data/LOCAL/ParentMatchingRuleSets.1.1.0.json#only.ReferenceData[0].data.Name|Description|NamespaceID|Code|SourceKind|TargetKind)</OsduImportJSON>
+
+```json
+{
+  "ReferenceData": {
+    "data": {
+      "Name": "Match Wellbore Parent",
+      "Description": "The matching rules to identify a parent Well for a Wellbore in the EDS matching namespace.",
+      "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:EDS:",
+      "Code": "EDS.WellboreParentMatch",
+      "SourceKind": "master-data--Wellbore",
+      "TargetKind": "master-data--Well"
+    }
+  }
+}
+```
+
+</details>
+
+The rules are defined via the `MatchingRuleSets[]` array. It delivers a prioritized list of matching rules, with each
+member listing the conditions which **all** have to be satisfied (logical AND).
+
+<details>
+
+<summary markdown="span">ParentMatchingRuleSets, MatchingRuleSets Name=MatchByFacilityName and ReplaceAttributes specifications</summary>
+
+<OsduImportJSON>[ParentMatchingRuleSets manifest, full record](../../../ReferenceValues/Manifests/reference-data/LOCAL/ParentMatchingRuleSets.1.1.0.json#only.ReferenceData[0].data.MatchingRuleSets[0])</OsduImportJSON>
+
+```json
+{
+  "ReferenceData": {
+    "data": {
+      "MatchingRuleSets": [
+        {
+          "RuleName": "MatchByFacilityName",
+          "Description": "Match between source FacilityName and target FacilityName",
+          "Conditions": [
+            {
+              "SourceProperty": "data.FacilityName",
+              "TargetKind": "master-data--Well:1.0.0",
+              "TargetProperty": "data.FacilityName"
+            }
+          ],
+          "ReplaceAttributes": [
+            {
+              "SourceSystemAttribute": "master-data--Wellbore:data.WellID",
+              "TargetSystemAttribute": "master-data--Well:data.ID"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
+```
+
+</details>
+
+<details>
+
+<summary markdown="span">ParentMatchingRuleSets, MatchingRuleSets Name=MatchByName and Name=MatchByServiceCompanyID</summary>
+
+<OsduImportJSON>[ParentMatchingRuleSets manifest, full record](../../../ReferenceValues/Manifests/reference-data/LOCAL/ParentMatchingRuleSets.1.1.0.json#only.ReferenceData[1].data.MatchingRuleSets)</OsduImportJSON>
+
+```json
+{
+  "ReferenceData": {
+    "data": {
+      "MatchingRuleSets": [
+        {
+          "RuleName": "MatchByName",
+          "Description": "Match between source Name and target Name",
+          "Conditions": [
+            {
+              "SourceProperty": "data.Name",
+              "TargetKind": "master-data--Wellbore:1.0.0",
+              "TargetProperty": "data.FacilityName"
+            }
+          ]
+        },
+        {
+          "RuleName": "MatchByServiceCompanyID",
+          "Description": "Match between source data.ServiceCompanyID and target InitialOperatorID",
+          "Conditions": [
+            {
+              "SourceProperty": "data.ServiceCompanyID",
+              "TargetKind": "master-data--Wellbore:1.0.0",
+              "TargetProperty": "data.InitialOperatorID:master-data--Organisation"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
+```
+
+</details>
+
+
+[Back to TOC](#TOC)
+
+---
+
+## Reference Value Mapping
+
+Reference values need to be mapped between source and target platform. OSDU offers a dedicated reference value mapping
+schema employing the 
+[reference-data--ExternalReferenceValueMapping](../../../E-R/reference-data/ExternalReferenceValueMapping.1.0.0.md).
+For details, please refer to the dedicated, worked example 
+[Reference Value Mappings (Ingestion)](../ReferenceValueMappings/README.md)
 
 [Back to TOC](#TOC)
 

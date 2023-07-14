@@ -230,7 +230,7 @@ Total number of schemas in this group-type: 50
 
 ## "reference-data" Group-Type Schemas
 
-Total number of schemas in this group-type: 334
+Total number of schemas in this group-type: 304
 
 &rarr; [Usage Guide documentation for group type `reference-data`, Chapter 2.2 Reference Data](../Guides/Chapters/02-GroupType.md#22-reference-data)
 
@@ -262,35 +262,7 @@ Total number of schemas in this group-type: 334
 * [CalculationMethodType.1.0.0](reference-data/CalculationMethodType.1.0.0.md) &mdash; _The method to calculate a wellbore path from the discrete station measurements of a wellbore directional survey._
 * [CatalogMapStateType.1.0.0](reference-data/CatalogMapStateType.1.0.0.md) &mdash; _A qualification of a mapping between catalog items. Mappings can be between 'identical' items, similar but not identical items or not supported._
 * [CellShapeType.1.0.0](reference-data/CellShapeType.1.0.0.md) &mdash; _An enumeration of cell shape types based on the RESQML model, i.e. tetrahedral, pyramidal, prism, hexahedral, polyhedral._
-* [CementAdditiveConcentrationType.1.0.0](reference-data/CementAdditiveConcentrationType.1.0.0.md) &mdash; _The kind of percentage concentration of additive in fluid and basis for that percentage representation._
-* [CementAdditiveConcUnitOfMeasure.1.0.0](reference-data/CementAdditiveConcUnitOfMeasure.1.0.0.md) &mdash; _Unit of measurement for the selected Additive concentration._
-* [CementAdditiveFormulationType.1.0.0](reference-data/CementAdditiveFormulationType.1.0.0.md) &mdash; _Cement additive formulation type, whether wet or dry._
-* [CementAdditiveUnitOfMeasure.1.0.0](reference-data/CementAdditiveUnitOfMeasure.1.0.0.md) &mdash; _Definition of the additive unit of measure._
-* [CementConstantGasMethod.1.0.0](reference-data/CementConstantGasMethod.1.0.0.md) &mdash; _Constant gas ratio method for measuring average density._
-* [CementDryBlendName.1.0.0](reference-data/CementDryBlendName.1.0.0.md) &mdash; _Vendor name for Cement dry blend used in Cement slurry._
-* [CementEvalLogType.1.0.0](reference-data/CementEvalLogType.1.0.0.md) &mdash; _The type of Cement evaluation logging tool._
-* [CementExcessVolCalcMethod.1.0.0](reference-data/CementExcessVolCalcMethod.1.0.0.md) &mdash; _The method used to derive the planned excess volume of Cement slurry pumped. The method is not limited to measurements or software simulations._
-* [CementFluidProductName.1.0.0](reference-data/CementFluidProductName.1.0.0.md) &mdash; _The vendor product name of the Cementing Fluid._
-* [CementGasFoamType.1.0.0](reference-data/CementGasFoamType.1.0.0.md) &mdash; _Type of Gas foam Cement (for foam Cementing jobs)._
 * [CementJobType.1.0.0](reference-data/CementJobType.1.0.0.md) &mdash; _A single cement job. Possible Values: Primary, Plug, Squeeze, Unknown_
-* [CementMassUnitType.1.0.0](reference-data/CementMassUnitType.1.0.0.md) &mdash; _Cement Mass unit type to be defined to give necessary context to other volume and mass calculations._
-* [CementMixFluidType.1.0.0](reference-data/CementMixFluidType.1.0.0.md) &mdash; _High-level definition of the Cement slurry mixing fluid type._
-* [CementMudType.1.0.0](reference-data/CementMudType.1.0.0.md) &mdash; _Sub-level type definition of one (of potentially several) mud systems used during the cement job._
-* [CementPlacementMethod.1.0.0](reference-data/CementPlacementMethod.1.0.0.md) &mdash; _Further details on the Cement plug placement methods (pump and pull, or balanced)  or chosen circulation path (reverse or forward)._
-* [CementPlugBaseSupportType.1.0.0](reference-data/CementPlugBaseSupportType.1.0.0.md) &mdash; _The technology used to support the base of the Plug slurry._
-* [CementPlugStatusType.1.0.0](reference-data/CementPlugStatusType.1.0.0.md) &mdash; _A status attribute of the Cement plug (whether it is installed in place or has since changed status, including drill out, dressed, etc.)._
-* [CementPlugType.1.0.0](reference-data/CementPlugType.1.0.0.md) &mdash; _The type of stage Cement if of type 'plug'. Closely tied with the Cement plug objective._
-* [CementPumpEquipmentType.1.0.0](reference-data/CementPumpEquipmentType.1.0.0.md) &mdash; _Equipment pumping the fluid (whether stationary or mobile)._
-* [CementPumpThroughEquipmentType.1.0.0](reference-data/CementPumpThroughEquipmentType.1.0.0.md) &mdash; _Main surface pump-through equipment (also referred to as 'line-up')._
-* [CementShoeTestType.1.0.0](reference-data/CementShoeTestType.1.0.0.md) &mdash; _Type of (pressure) test to determine the strength of the Cement surrounding the shoe (after drill-out)._
-* [CementSlurryClass.1.0.0](reference-data/CementSlurryClass.1.0.0.md) &mdash; _Cement slurry classes from Class A-H and unique blends like Diacell, Microsphere Blend._
-* [CementSlurryMixMethod.1.0.0](reference-data/CementSlurryMixMethod.1.0.0.md) &mdash; _The method used to mix the Cement Slurry._
-* [CementSlurryType.1.0.0](reference-data/CementSlurryType.1.0.0.md) &mdash; _High-level definition of the slurry type, which often relates to the objective of the Cement slurry._
-* [CementSqueezeMethod.1.0.0](reference-data/CementSqueezeMethod.1.0.0.md) &mdash; _Method used to achieve squeeze._
-* [CementSqueezeType.1.0.0](reference-data/CementSqueezeType.1.0.0.md) &mdash; _The method used to perform the Cement squeeze._
-* [CementStageType.1.0.0](reference-data/CementStageType.1.0.0.md) &mdash; _Defines the Cement job stage(s). Allows combination of several stages for one Cement Job. Most conventional jobs constitute one stage._
-* [CementTOCLocateMethod.1.0.0](reference-data/CementTOCLocateMethod.1.0.0.md) &mdash; _Method of determining/measuring or estimating/calculating the Top Of Cement (TOC). TOC is the top of the Cement column._
-* [CementToolType.1.0.0](reference-data/CementToolType.1.0.0.md) &mdash; _Tool type used during Cementing._
 * [ChronoStratigraphy.1.0.0](reference-data/ChronoStratigraphy.1.0.0.md) &mdash; _The reference value type for Chronostratigraphic classification. The purpose of chronostratigraphic classification is to organize systematically the rocks forming the Earth's crust into named units (chronostratigraphic units) that represent intervals of geologic time (geochronologic units) to serve as references in narratives about Earth history including the evolution of life. Records of this kind represent chronostratigraphic units, i.e., bodies of rocks that include all rocks representative of a specific interval of geologic time, and only this time span. Chronostratigraphic units are bounded by isochronous horizons which mark specific moments of geological time. The rank (via data.ChronostratigraphicHierarchy) and relative magnitude of the units in the chronostratigraphic hierarchy are a function of the durations they represent._
 * [CollectionPurpose.1.0.0](reference-data/CollectionPurpose.1.0.0.md) &mdash; _A governed purpose code for collections, e.g. 'Flow simulation output properties', 'Study', or similar._
 * [ColumnBasedTableType.1.0.0](reference-data/ColumnBasedTableType.1.0.0.md) &mdash; _ColumnBasedTableType holds the values for the various possible and non exhaustive column based table types._
@@ -333,14 +305,11 @@ Total number of schemas in this group-type: 334
 * [FacilityType.1.0.0](reference-data/FacilityType.1.0.0.md) &mdash; _Used to identify and describe the type of facility. A facility is a grouping of equipment that is located within a specific geographic boundary or site and that is used in the context of energy-related activities such as exploration, extraction, generation, storage, processing, disposal, supply, or transfer. Clarifications: (1) A facility may be surface or subsurface located. (2) Usually facility equipment is commonly owned or operated. (3) Industry definitions may vary and differ from this one._
 * [FaultThrowType.1.0.0](reference-data/FaultThrowType.1.0.0.md) &mdash; _Classification of the fault throw type, e.g. reverse, normal etc._
 * [FeatureType.1.0.0](reference-data/FeatureType.1.0.0.md) &mdash; _Used to describe the type of features._
-* [FluidAdditiveName.1.0.0](reference-data/FluidAdditiveName.1.0.0.md) &mdash; _Any additive added to any fluid defined as part of the cement job._
 * [FluidContactType.1.0.0](reference-data/FluidContactType.1.0.0.md) &mdash; _Describes the kind of contact of this boundary._
-* [FluidDensityMeasurementMethod.1.0.0](reference-data/FluidDensityMeasurementMethod.1.0.0.md) &mdash; _Fluid density measurement methods whether downhole or surface, automatic or manual._
 * [FluidPhaseType.1.0.0](reference-data/FluidPhaseType.1.0.0.md) &mdash; _The fluid phase present in a geological unit's pore space. Examples: aquifer, gas cap, oil column, etc._
 * [FluidPropertyFacetName.1.0.0](reference-data/FluidPropertyFacetName.1.0.0.md) &mdash; _Reference list of facet names, includes items such as such as  Minimum, Maximum  and Average_
 * [FluidPropertyName.1.0.0](reference-data/FluidPropertyName.1.0.0.md) &mdash; _Fluid properties such as Ph, Pv, Yp, Oil/Water Ratio_
 * [FluidRheologicalModelType.1.0.1](reference-data/FluidRheologicalModelType.1.0.1.md) &mdash; _Mathematical model used in cement calculations_
-* [FluidRheometerTempDirection.1.0.0](reference-data/FluidRheometerTempDirection.1.0.0.md) &mdash; _The temperature trend when rheometer readings are taken._
 * [FluidRole.1.0.0](reference-data/FluidRole.1.0.0.md) &mdash; _Purpose the fluid will play in the wellbore, such as Cement Displacement, Hole Cleaning, Sweep, Completion Fluid_
 * [FluidType.1.0.1](reference-data/FluidType.1.0.1.md) &mdash; _Type of drilling or completions fluid_
 * [FormationIntegrityPressureDataSource.1.0.0](reference-data/FormationIntegrityPressureDataSource.1.0.0.md) &mdash; _The data source location of the measured values acquired during a Formation Integrity Test._
@@ -398,6 +367,7 @@ Total number of schemas in this group-type: 334
 * [ParameterKind.1.0.0](reference-data/ParameterKind.1.0.0.md) &mdash; _ParameterKind describes the value type of the parameter. Known values are integer, double, string, timestamp, subActivity, dataObject._
 * [ParameterRole.1.0.0](reference-data/ParameterRole.1.0.0.md) &mdash; _Reference value type describing how an activity  parameter was used by an activity, such as input, output, control, constraint, agent, predecessor activity, successor activity._
 * [ParameterType.1.0.0](reference-data/ParameterType.1.0.0.md) &mdash; _Used to describe the type of parameters._
+* [ParentMatchingRuleSets.1.1.0](reference-data/ParentMatchingRuleSets.1.1.0.md) &mdash; _Given a namespace, source and target schema kinds, provide matching rule sets to configure external to target object matching._
 * [PerforationCentralizationMethodType.1.0.0](reference-data/PerforationCentralizationMethodType.1.0.0.md) &mdash; _The Perforating Gun Centralization Method Type used in a perforation interval._
 * [PerforationConveyedMethod.1.0.0](reference-data/PerforationConveyedMethod.1.0.0.md) &mdash; _Equipment type used to run perforation equipment downhole._
 * [PerforationGunCarrierCategory.1.0.0](reference-data/PerforationGunCarrierCategory.1.0.0.md) &mdash; _The Perforating Gun Category used in a perforation interval._
@@ -584,13 +554,12 @@ Total number of schemas in this group-type: 1
 
 ## "work-product-component" Group-Type Schemas
 
-Total number of schemas in this group-type: 68
+Total number of schemas in this group-type: 67
 
 &rarr; [Usage Guide documentation for group type `work-product-component`, Chapter 2.4 Work Product Component](../Guides/Chapters/02-GroupType.md#24-work-product-component)
 
 * [Activity.1.4.0](work-product-component/Activity.1.4.0.md) &mdash; _Instance of a given activity_
 * [AquiferInterpretation.1.2.0](work-product-component/AquiferInterpretation.1.2.0.md) &mdash; _An interpretation of a RockVolumeFeature as water-bearing rocks_
-* [CementJob.1.0.0](work-product-component/CementJob.1.0.0.md) &mdash; _An actual single cement job post-job report/description/summary._
 * [ColumnBasedTable.1.2.0](work-product-component/ColumnBasedTable.1.2.0.md) &mdash; _A ColumnBasedTable is a set of columns, which have equal length (data.ColumnSize). Columns have a Property Kind, UnitOfMeasure and Facet. There are KeyColumns (index columns) and Columns (for look-up values). Examples are KrPc, PVT and Facies tables._
 * [DataQuality.2.0.0](work-product-component/DataQuality.2.0.0.md) &mdash; _This is used to store the result from a run of a Data Quality Metric Evaluation engine. Captures summary information, such as which rule-set(s) and rule(s) have been used, when this was run and by whom. Detailed results may be associated with a dataset._
 * [Document.1.2.0](work-product-component/Document.1.2.0.md) &mdash; _A document can be any document that is required to be stored in an electronic format. Examples of this could be daily drilling reports, drilling schematics, or material quality analysis reports._
