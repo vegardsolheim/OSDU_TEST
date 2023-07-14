@@ -142,13 +142,14 @@
       },
       "data": {
         "Name": "RESTRICTED",
-        "Description": "Original SDU classification label 'restricted'.",
+        "InactiveIndicator": true,
+        "Description": "DEPRECATED: Original SDU classification label 'restricted'.",
         "Code": "RESTRICTED",
         "AttributionAuthority": "The Open Group",
         "AttributionPublication": "SDU",
         "AttributionRevision": "R1",
-        "Source": "Workbook Published/ResourceSecurityClassification.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/ResourceSecurityClassification.1.0.0.xlsx; commit SHA fd12719d.",
+        "CommitDate": "2023-07-14T14:03:54+00:00"
       }
     },
     {
@@ -172,13 +173,14 @@
       },
       "data": {
         "Name": "CLASSIFIED",
-        "Description": "Original SDU classification label 'classified'.",
+        "InactiveIndicator": true,
+        "Description": "DEPRECATED: Original SDU classification label 'classified'.",
         "Code": "CLASSIFIED",
         "AttributionAuthority": "The Open Group",
         "AttributionPublication": "SDU",
         "AttributionRevision": "R1",
-        "Source": "Workbook Published/ResourceSecurityClassification.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/ResourceSecurityClassification.1.0.0.xlsx; commit SHA fd12719d.",
+        "CommitDate": "2023-07-14T14:03:54+00:00"
       }
     },
     {
@@ -202,13 +204,14 @@
       },
       "data": {
         "Name": "CONFIDENTIAL",
-        "Description": "Original SDU classification label 'confidential'.",
+        "InactiveIndicator": true,
+        "Description": "DEPRECATED: Please use Code=\"Confidential\" with Name=\"Confidential\" instead. Original SDU classification label 'confidential'.",
         "Code": "CONFIDENTIAL",
         "AttributionAuthority": "The Open Group",
         "AttributionPublication": "SDU",
         "AttributionRevision": "R1",
-        "Source": "Workbook Published/ResourceSecurityClassification.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/ResourceSecurityClassification.1.0.0.xlsx; commit SHA fd12719d.",
+        "CommitDate": "2023-07-14T14:03:54+00:00"
       }
     },
     {
@@ -232,13 +235,14 @@
       },
       "data": {
         "Name": "MOST-CONFIDENTIAL",
-        "Description": "Original SDU classification label 'most-confidential'.",
+        "InactiveIndicator": true,
+        "Description": "DEPRECATED: Please use Code=\"Secret\" with Name=\"Secret\" instead. Original SDU classification label 'most-confidential'.",
         "Code": "MOST-CONFIDENTIAL",
         "AttributionAuthority": "The Open Group",
         "AttributionPublication": "SDU",
         "AttributionRevision": "R1",
-        "Source": "Workbook Published/ResourceSecurityClassification.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/ResourceSecurityClassification.1.0.0.xlsx; commit SHA fd12719d.",
+        "CommitDate": "2023-07-14T14:03:54+00:00"
       }
     }
   ]

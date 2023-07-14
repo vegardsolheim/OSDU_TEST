@@ -5,7 +5,7 @@ Please use the arrow keys on your keyboard or the scrollbar below the table to s
 
 There are some interdependencies between different reference value types, which require a specific manifest processing/loading sequence. This sequence is published in &rarr; [IngestionSequence](reference-data/IngestionSequence.json).
 
-**Youngest commit date for all manifests: 2023-07-13T10:28:43+00:00 UTC**
+**Youngest commit date for all manifests: 2023-07-14T14:03:54+00:00 UTC**
 
 |Reference Value Type (Schema Version)|Governance Model|Source Folder|Value Count|Commit SHA|Status|Workbook|Manifest<br>[Sequence No.]|Last Commit Date (UTC)|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -200,7 +200,7 @@ There are some interdependencies between different reference value types, which 
 |ReservoirType:1.0.0|OPEN|Published|4|`d8e26b09`|Committed|&rarr; [ReservoirType.1.0.0.xlsx](../Published/ReservoirType.1.0.0.xlsx)|&rarr; [ReservoirType.1.0.0.json](reference-data/OPEN/ReservoirType.1.0.0.json) [184]|<tt>2023&#8209;05&#8209;18T15:01:02</tt>|
 |ResourceCurationStatus:1.0.0|FIXED|Published|6|`cfd034d6`|Committed|&rarr; [ResourceCurationStatus.1.0.0.xlsx](../Published/ResourceCurationStatus.1.0.0.xlsx)|&rarr; [ResourceCurationStatus.1.0.0.json](reference-data/FIXED/ResourceCurationStatus.1.0.0.json) [185]|<tt>2023&#8209;06&#8209;27T06:09:39</tt>|
 |ResourceLifecycleStatus:1.0.0|FIXED|Published|8|`f3843496`|Committed|&rarr; [ResourceLifecycleStatus.1.0.0.xlsx](../Published/ResourceLifecycleStatus.1.0.0.xlsx)|&rarr; [ResourceLifecycleStatus.1.0.0.json](reference-data/FIXED/ResourceLifecycleStatus.1.0.0.json) [186]|<tt>2023&#8209;06&#8209;19T05:55:34</tt>|
-|ResourceSecurityClassification:1.0.0|LOCAL|Published|8|`3b9d878d`|Committed|&rarr; [ResourceSecurityClassification.1.0.0.xlsx](../Published/ResourceSecurityClassification.1.0.0.xlsx)|&rarr; [ResourceSecurityClassification.1.0.0.json](reference-data/LOCAL/ResourceSecurityClassification.1.0.0.json) [187]|<tt>2021&#8209;03&#8209;16T10:23:02</tt>|
+|ResourceSecurityClassification:1.0.0|LOCAL|Published|8|`fd12719d`|Committed|&rarr; [ResourceSecurityClassification.1.0.0.xlsx](../Published/ResourceSecurityClassification.1.0.0.xlsx)|&rarr; [ResourceSecurityClassification.1.0.0.json](reference-data/LOCAL/ResourceSecurityClassification.1.0.0.json) [187]|<tt>2023&#8209;07&#8209;14T14:03:54</tt>|
 |RigType:1.0.0|OPEN|Published|40|`ad1bf0bf`|Committed|&rarr; [RigType.1.0.0.xlsx](../Published/RigType.1.0.0.xlsx)|&rarr; [RigType.1.0.0.json](reference-data/OPEN/RigType.1.0.0.json) [188]|<tt>2021&#8209;12&#8209;06T10:34:44</tt>|
 |RiskCategory:1.0.1|OPEN|Published|11|`09ebadc9`|Committed|&rarr; [RiskCategory.1.0.1.xlsx](../Published/RiskCategory.1.0.1.xlsx)|&rarr; [RiskCategory.1.0.1.json](reference-data/OPEN/RiskCategory.1.0.1.json) [189]|<tt>2023&#8209;03&#8209;08T16:54:27</tt>|
 |RiskConsequenceCategory:1.0.0|OPEN|Published|5|`ad1bf0bf`|Committed|&rarr; [RiskConsequenceCategory.1.0.0.xlsx](../Published/RiskConsequenceCategory.1.0.0.xlsx)|&rarr; [RiskConsequenceCategory.1.0.0.json](reference-data/OPEN/RiskConsequenceCategory.1.0.0.json) [190]|<tt>2021&#8209;12&#8209;06T10:34:44</tt>|

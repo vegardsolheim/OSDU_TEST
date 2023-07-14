@@ -173,8 +173,8 @@ hold while adequate information is gathered to describe the resource. Property v
 without causing new versions to be created. When it is sufficiently well-defined, it is passed to the Curated state, at
 which time the resource is available for consumption.
 
-Resources with a group type of work-product or work product component have an additional flag called `isExtendedLoad`,
-which is in conflict with the use of `resourceCurationStatus`, as stated above. It signifies that the resource is in a
+Resources with a group type of work-product or work product component have an additional flag called `IsExtendedLoad`,
+which is in conflict with the use of `ResourceCurationStatus`, as stated above. It signifies that the resource is in a
 state where it may be updated before completing the ingestion process. These properties need to be reconciled and
 checked against the behavior of the platform to see if either or both are actually used and what to settle on.
 
@@ -185,7 +185,7 @@ states of Loading, Received, Accepted, and Rescinded. When it is Accepted, it is
 that are passing through the curation process must be at the Curated stage before being Accepted.
 
 At this time, there is no active property covering all resources to indicate when a resource is available for search
-indexing. The `isDiscoverable` property has been modeled only for group types of work product and work product
+indexing. The `IsDiscoverable` property has been modeled only for group types of work product and work product
 components. In the future, new properties can be added to better describe the full resource lifecycle status, cover all
 group types, and handle discoverability of metadata **versus** underlying files.
 
@@ -329,7 +329,7 @@ The technical assurance would be associated with each set of data as shown below
 | Property                   | Example Value                                   |
 |----------------------------|-------------------------------------------------|
 | `TechnicalAssuranceTypeID` | Trusted                                         |
-| `AcceptableUsage`          | `WorkflowUsage`: Any <br>`WorkflowPersona`: Any |
+| `AcceptableUsage`          | `WorkflowUsage`: All <br>`WorkflowPersona`: All |
 | `UnacceptableUsage`        | None                                            | 
 
 * **Business Unit B**: Well and Wellbore PersistedCollections
@@ -339,8 +339,8 @@ The technical assurance would be associated with each set of data as shown below
 | Property                   | Example Value                                                                                                    |
 |----------------------------|------------------------------------------------------------------------------------------------------------------|
 | `TechnicalAssuranceTypeID` | Suitable                                                                                                         |
-| `AcceptableUsage`          | `WorkflowUsage`: Global Well Count reporting <br>`WorkflowPersona`: Any                                          |
-| `UnacceptableUsage`        | `WorkflowUsage`: Well location mapping, Well trajectory planning, collision avoidance <br>`WorkflowPersona`: Any |
+| `AcceptableUsage`          | `WorkflowUsage`: Global Well Count reporting <br>`WorkflowPersona`: All                                          |
+| `UnacceptableUsage`        | `WorkflowUsage`: Well location mapping, Well trajectory planning, collision avoidance <br>`WorkflowPersona`: All |
 
 If a subsequent collection is created that includes data from both business units, the Technical Assurance for the
 entire dataset would be the same as the least trusted – in this case, Business Unit B.
