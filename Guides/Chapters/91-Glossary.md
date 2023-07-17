@@ -720,7 +720,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="File-Collection-SEGY"></a>
 * **File Collection SEGY**<br>
   (OSDU entity type **FileCollection.SEGY** in group-type dataset) Description: _A generic representation for  SEGY dataset represented as set of files, e.g. representing original tape reels._<br>
-    &rarr; _OSDU types/schemas:_ [dataset--FileCollection.SEGY](../../E-R/dataset/FileCollection.SEGY.1.1.0.md)
+    &rarr; _OSDU types/schemas:_ [dataset--FileCollection.SEGY](../../E-R/dataset/FileCollection.SEGY.1.2.0.md)
 <a name="File-Collection-Slb-Open-ZGY"></a>
 * **File Collection Slb Open ZGY**<br>
   (OSDU entity type **FileCollection.Slb.OpenZGY** in group-type dataset) Description: _The dataset representation for optimized seismic access to the OpenZGY framework developed by Schlumberger, storing seismic 3D data for seismic interpretation._<br>

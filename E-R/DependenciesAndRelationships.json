@@ -4565,6 +4565,13 @@
         "targetEntity": "AbstractSeismicPrecision.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "StorageFacilityID",
+        "targetEntity": "StorageFacility",
+        "targetGroup": "master-data",
+        "type": "relation"
       }
     ],
     "superseded_by_latest": "dataset--FileCollection.SEGY.1.2.0"

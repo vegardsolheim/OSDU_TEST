@@ -1,5 +1,5 @@
 {
-  "x-osdu-review-status": "Pending",
+  "x-osdu-review-status": "Accepted",
   "$id": "https://schema.osdu.opengroup.org/json/dataset/FileCollection.SEGY.1.2.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "FileCollection.SEGY",
@@ -43,6 +43,28 @@
           "type": "boolean",
           "title": "Is 3D",
           "description": "If TRUE, this means the dataset is a 3D dataset and the trace header values HeaderKeyName:Inline and HeaderKeyName:Crossline are expected to be populated. If FALSE the dataset is interpreted as 2D and HeaderKeyName:SP and HeaderKeyName:CMP are expected to be populated."
+        },
+        "StorageFacilityID": {
+          "type": "string",
+          "title": "Storage Facility ID",
+          "description": "Name of storage facility of the physical asset.",
+          "pattern": "^[\\w\\-\\.]+:master-data\\-\\-StorageFacility:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "TapeLabels": {
+          "type": "array",
+          "title": "Tape Labels",
+          "description": "Tape numbers, or other tape identifiers.",
+          "items": {
+            "type": "string"
+          }
+        },
+        "BoxLabels": {
+          "type": "array",
+          "title": "Box Labels",
+          "description": "Box numbers containing tapes if the tapes are in containers, else the list is empty or absent.",
+          "items": {
+            "type": "string"
+          }
         }
       }
     }

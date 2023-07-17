@@ -25,6 +25,8 @@ skinparam class {
 package "FileCollection·SEGY Outgoing Relationships View" <<rectangle>>
 {
 class "<size:16>FileCollection·SEGY</size>" as FileCollection·SEGY <<dataset>>
+class "StorageFacility" <<master-data>>
+"FileCollection·SEGY" --> "1" "StorageFacility" : "StorageFacilityID"
 
 class "Reference Data Relationships" <<reference-data>> {
 ==

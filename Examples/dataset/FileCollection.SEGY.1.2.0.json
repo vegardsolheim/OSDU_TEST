@@ -118,6 +118,13 @@
       "WordWidth": 4
     },
     "Is3D": true,
+    "StorageFacilityID": "namespace:master-data--StorageFacility:SomeUniqueStorageFacilityID:",
+    "TapeLabels": [
+      "Example TapeLabels"
+    ],
+    "BoxLabels": [
+      "Example BoxLabels"
+    ],
     "ExtensionProperties": {}
   }
 }

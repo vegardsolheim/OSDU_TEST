@@ -4,10 +4,10 @@
 
 [[_TOC_]]
 
-# AbstractVectorHeaderMapping [Status: Pending]
+# AbstractVectorHeaderMapping [Status: Accepted]
 Array of objects which define the meaning and format of a tabular structure used in a binary file as a header.  The initial use case is the trace headers of a SEG-Y file.  Note that some of this information may be repeated in the SEG-Y EBCDIC header.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractVectorHeaderMapping:1.1.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * **Migration Guide (M20)** [`osdu:wks:AbstractVectorHeaderMapping:1.0.0` &rarr; `osdu:wks:AbstractVectorHeaderMapping:1.1.0`](../../Guides/MigrationGuides/M20/abstract--AbstractVectorHeaderMapping.1.0.0.md)
 * Link to &rarr; Proposal workbook [AbstractVectorHeaderMapping.1.1.0.xlsx](../../Proposals/abstract/AbstractVectorHeaderMapping.1.1.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractVectorHeaderMapping.1.1.0.json](../../Authoring/abstract/AbstractVectorHeaderMapping.1.1.0.json)
@@ -61,7 +61,7 @@ Array of objects which define the meaning and format of a tabular structure used
 |_TraceHeaderOverrides[]_| |_object_|_optional_|_TraceHeaderOverride_|_Trace header override definitions. Fragment Description: An object defining an override condition  for a vector header value, e.g. SEG-Y trace header value._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_object (default)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |TraceHeaderOverrides[].KeyName &rarr; [HeaderKeyName](../reference-data/HeaderKeyName.1.0.0.md)| |string|optional|Key Name|Relationship to a reference value for a name of a property header such as INLINE, CDPX.|<code>^[\w\-\.]+:reference-data\-\-HeaderKeyName:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [HeaderKeyName](../reference-data/HeaderKeyName.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |TraceHeaderOverrides[].OverrideByConstant| |number|optional|Override by Constant|The constant value to be assigned to the position. If populated, the OverrideByExpressions must be empty.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|_TraceHeaderOverrides[].OverrideByExpressions[]_| |_object_|_optional_|_Expression_|_The value to be overridden is computed by evaluation the sequence of expressions. If populated, the OverrideByConstant must be empty. Fragment Description: An expression, potentially in a sequence, allowing the computation of a value or intermediate value._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_object (default)_|_(Not derived)_|_(No natural key)_|_(No example)_|
+|_TraceHeaderOverrides[].OverrideByExpressions[]_| |_object_|_optional_|_Expression_|_The value to be overridden is computed by evaluating the sequence of expressions. If populated, the OverrideByConstant must be empty. Fragment Description: An expression, potentially in a sequence, allowing the computation of a value or intermediate value._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_object (default)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |TraceHeaderOverrides[].OverrideByExpressions[].Input &rarr; [HeaderKeyName](../reference-data/HeaderKeyName.1.0.0.md)| |string|optional|Input|The input variable given by the HeaderKeyName.|<code>^[\w\-\.]+:reference-data\-\-HeaderKeyName:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [HeaderKeyName](../reference-data/HeaderKeyName.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |TraceHeaderOverrides[].OverrideByExpressions[].Operator1| |enum string|optional|Operator 1|The operator 1, an enumeration with permitted values of Plus, Minus, DivideBy, DivideByInteger, MultiplyBy,  Modulo, Equals.|<code>Plus&#124;Minus&#124;DivideBy&#124;DivideByInteger&#124;MultiplyBy&#124;Modulo&#124;Equals</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|Plus|
 |TraceHeaderOverrides[].OverrideByExpressions[].Operand1Constant| |number|optional|Operand 1 Constant|The constant operand 1 value.  If populated, Operand1Variable must be absent.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
