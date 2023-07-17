@@ -333,7 +333,7 @@ The activity instances can refer to an ActivityTemplate, which defines the expec
     "Datasets": [
       {
         "id": "surrogate-key:file-1",
-        "kind": "osdu:wks:dataset--FileCollection.SEGY:1.1.0",
+        "kind": "osdu:wks:dataset--FileCollection.SEGY:1.2.0",
         "acl": {
           "owners": [
             "someone@company.com"
@@ -895,7 +895,7 @@ Outcome (WorkProduct instance is omitted):
 ```json
 {
   "id": "partition-id:dataset--FileCollection.SEGY:eba9adc4-f274-4cea-9df8-abc9916bb4fd",
-  "kind": "osdu:wks:dataset--FileCollection.SEGY:1.1.0",
+  "kind": "osdu:wks:dataset--FileCollection.SEGY:1.2.0",
   "version": 1605860768554777,
   "acl": {
     "owners": [
@@ -1206,7 +1206,7 @@ Example records:
 Here the schemas involved in this exercise:
 * [Manifest](../../../E-R/manifest/Manifest.1.0.0.md)
 * [SeismicTraceData](../../../E-R/work-product-component/SeismicTraceData.1.5.0.md)
-* [FileCollection.SEGY](../../../E-R/dataset/FileCollection.SEGY.1.1.0.md)
+* [FileCollection.SEGY](../../../E-R/dataset/FileCollection.SEGY.1.2.0.md)
 * [FileCollection.Bluware.OVDS](../../../E-R/dataset/FileCollection.Bluware.OpenVDS.1.1.0.md)
 * [FileCollection.Slb.OpenZGY](../../../E-R/dataset/FileCollection.Slb.OpenZGY.1.1.0.md)
 

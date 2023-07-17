@@ -178,7 +178,7 @@ bends”), while precise bin-by-bin coordinate information should be in the work
 It is important to understand the relationships between
 [SeismicTraceData](../../E-R/work-product-component/SeismicTraceData.1.5.0.md) and the content representations. Original
 seismic SEG-Y files are represented by a
-dataset, [dataset--FileCollection.SEGY](../../E-R/dataset/FileCollection.SEGY.1.1.0.md).
+dataset, [dataset--FileCollection.SEGY](../../E-R/dataset/FileCollection.SEGY.1.2.0.md).
 
 Standard SEG-Y comes with a textual header, which often contains important contextual information. This text should be
 made available to Search.
