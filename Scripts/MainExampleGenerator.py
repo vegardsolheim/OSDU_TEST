@@ -7,6 +7,7 @@ from typing import Union, Tuple
 
 from Scripts.Constants import Constants
 from Scripts.Utility import Utility
+from Scripts.SchemaInfo import SchemaInfo
 from Scripts.SelfContainedSchema import SelfContainedSchema
 from Scripts.WorkedExamples import WorkedExamples
 from Scripts.ReferenceValueExamples import ReferenceValueExamples
@@ -118,6 +119,10 @@ class MainExampleGenerator(object):
     def __auto_generate_entities(self, arguments, entities):
         Logger.stage_info_push('Auto-generated example')
         for entity in entities:
+            kind = Constants.kind_from_file_path(entity)
+            if SchemaInfo.is_in_remote(kind):
+                Progress.increment_examples()
+                continue
             print(f"Working with {os.path.basename(entity).replace(Constants.JSON_EXTENSION, '')}")
             Logger.stage_info_push(os.path.basename(entity).replace(Constants.JSON_EXTENSION, ''))
             scs = SelfContainedSchema(Utility.load_json(entity), {})

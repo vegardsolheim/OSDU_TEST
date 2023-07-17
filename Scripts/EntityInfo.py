@@ -113,3 +113,11 @@ class EntityInfo(object):
         if name in Constants.generic_group_type_entity_names():
             return f'{Constants.MANIFEST}{Constants.SEPARATOR_UNESCAPED}{entity_name}'
         return entity_name
+
+    def __gt__(self, other):
+        if isinstance(other, EntityInfo):
+            return (self.major_version > other.major_version) or \
+                (self.major_version == other.major_version and self.minor_version > other.minor_version) or \
+                (self.major_version == other.major_version and self.minor_version == other.minor_version and
+                 self.patch_version > other.patch_version)
+        return False
