@@ -40,8 +40,8 @@
     "ResourceSecurityClassification": "namespace:reference-data--ResourceSecurityClassification:RESTRICTED:",
     "Source": "Example Data Source",
     "ExistenceKind": "namespace:reference-data--ExistenceKind:Prototype:",
-    "Name": "Dataset X221/15",
-    "Description": "As originally delivered by ACME.com.",
+    "Name": "ST0299-05005+MIG_FIN.segy",
+    "Description": "ST0299-05005+MIG_FIN 2D Seismic Volve",
     "TotalSize": "13245217273",
     "SchemaFormatTypeID": "namespace:reference-data--SchemaFormatType:SEG-Y:",
     "Endian": "BIG",
@@ -50,14 +50,14 @@
       "IndexFilePath": "s3://default_bucket/opendes/data/seg-y-dataset/seg-y-dataset.index",
       "FileSourceInfos": [
         {
-          "FileSource": "s3://default_bucket/opendes/data/seg-y-dataset/seg-y-file-1",
-          "PreloadFilePath": "s3://staging-area/r7/raw-data/provided/documents/seg-y-file-1.segy",
-          "Name": "seg-y-file-1",
+          "Name": "ST0299-05005+MIG_FIN.segy",
+          "FileSize": "12364000",
+          "FileSource": "s3://osdu-seismic-test-data/volve/seismic/st0299/ST0299-05005+MIG_FIN.segy",
+          "PreloadFilePath": "s3://osdu-seismic-test-data/volve/seismic/st0299/ST0299-05005+MIG_FIN.segy",
           "PreloadFileCreateUser": "somebody@acme.org",
           "PreloadFileCreateDate": "2019-12-16T11:46:20.163Z",
           "PreloadFileModifyUser": "somebody.else@acme.org",
           "PreloadFileModifyDate": "2019-12-20T17:20:05.356Z",
-          "FileSize": "439452464",
           "Checksum": "d41d8cd98f00b204e9800998ecf8427e",
           "ChecksumAlgorithm": "MD5"
         }
@@ -123,6 +123,13 @@
       }
     ],
     "Is3D": false,
+    "StorageFacilityID": "namespace:master-data--StorageFacility:BigOil-StorageFacitlity:",
+    "TapeLabels": [
+      "ST00299-CMP-05005"
+    ],
+    "BoxLabels": [
+      "2002-Surveys-NorthSea-Statoil"
+    ],
     "SEGYRevision": "rev 0",
     "Precision": {
       "WordFormat": "namespace:reference-data--WordFormatType:INT:",

@@ -13,6 +13,7 @@ Array of objects which define the meaning and format of a tabular structure used
 * Link to &rarr; [Authoring Schema AbstractVectorHeaderMapping.1.1.0.json](../../Authoring/abstract/AbstractVectorHeaderMapping.1.1.0.json)
 * Link to &rarr; [Generated Schema AbstractVectorHeaderMapping.1.1.0.json](../../Generated/abstract/AbstractVectorHeaderMapping.1.1.0.json)
 * Link to &rarr; [Community Schema Registration Resource AbstractVectorHeaderMapping.1.1.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/abstract/AbstractVectorHeaderMapping.1.1.0.json)
+* Link to worked examples in context &rarr; [Topic: Seismic Manifest Loading](../../Examples/WorkedExamples/SeismicLoadingManifests/README.md)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

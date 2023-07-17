@@ -50,7 +50,131 @@ The use case is the following:
 
 [Back to TOC](#TOC)
 
-## SEG-Y Header Template
+## SEG-Y Header Challenges
+
+Since SEG-Y's publishing as standard in 1975 technology moved on and caused creative usage of the trace headers. In
+addition to different dialects, datasets with genuine mistakes occur. OSDU introduced a variety of ways to enable
+parsers to extract traces correctly **without re-writing** the datasets.
+
+### SEG-Y Header Mapping
+
+Sometimes trace header values appear in non-standard locations. OSDU uses 
+[AbstractVectorHeaderMapping](../../../E-R/abstract/AbstractVectorHeaderMapping.1.1.0.md) to associate well-known
+[HeaderKeyName](../../../E-R/reference-data/HeaderKeyName.1.0.0.md) with corrected byte locations. A hypothetical 
+example for `VectorHeaderMapping[]` is shown below:
+
+<details>
+
+<summary markdown="span">SEG-Y Header Mapping to assist file parsing for a 2D SEG-Y.</summary>
+
+<OsduImportJSON>[Full dataset--FileCollection.SEGY record](Examples/Records/seismic/dataset--FileCollection.SEGY-2D.json#only.data.Is3D|VectorHeaderMapping)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "Is3D": false,
+    "VectorHeaderMapping": [
+      {
+        "KeyName": "namespace:reference-data--HeaderKeyName:CMP:",
+        "WordFormat": "namespace:reference-data--WordFormatType:INT:",
+        "WordWidth": 4,
+        "Position": 21
+      },
+      {
+        "KeyName": "namespace:reference-data--HeaderKeyName:SP:",
+        "WordFormat": "namespace:reference-data--WordFormatType:INT:",
+        "WordWidth": 4,
+        "Position": 17
+      },
+      {
+        "KeyName": "namespace:reference-data--HeaderKeyName:TraceNumber:",
+        "WordFormat": "namespace:reference-data--WordFormatType:INT:",
+        "WordWidth": 4,
+        "Position": 1
+      },
+      {
+        "KeyName": "namespace:reference-data--HeaderKeyName:ReelNumber:",
+        "WordFormat": "namespace:reference-data--WordFormatType:INT:",
+        "WordWidth": 4,
+        "Position": 3209
+      }
+    ]
+  }
+}
+```
+</details>
+
+### SEG-Y Header Value Overrides
+
+The values at the header locations may also be incorrect and require overrides. Based on the 
+[HeaderKeyName](../../../E-R/reference-data/HeaderKeyName.1.0.0.md) it is possible to set up `TraceHeaderOverrides[]`
+to compute - during parsing - corrected trace header values. In the hypothetical example below the shot point number 
+SP is corrected to "`SP = TraceNumber + 101`" and the common mid-point number CMP is corrected to 
+"`CMP = SP * 2 + 100`".
+
+<details>
+
+<summary markdown="span">SEG-Y TraceHeaderOverrides to assist file parsing for a 2D SEG-Y.</summary>
+
+<OsduImportJSON>[Full dataset--FileCollection.SEGY record](Examples/Records/seismic/dataset--FileCollection.SEGY-2D.json#only.data.TraceHeaderOverrides)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "TraceHeaderOverrides": [
+      {
+        "KeyName": "namespace:reference-data--HeaderKeyName:SP:",
+        "OverrideByExpressions": [
+          {
+            "Input": "namespace:reference-data--HeaderKeyName:TraceNumber:",
+            "Operator1": "Plus",
+            "Operand1Constant": 101,
+            "Remark": "Recalculate SP as TraceNumber + 101"
+          }
+        ]
+      },
+      {
+        "KeyName": "namespace:reference-data--HeaderKeyName:CMP:",
+        "OverrideByExpressions": [
+          {
+            "Input": "namespace:reference-data--HeaderKeyName:SP:",
+            "Operator1": "MultiplyBy",
+            "Operand1Constant": 2,
+            "Operator2": "Plus",
+            "Operand2Constant": 100,
+            "Remark": "Recalculate CMP as SP * 2 + 100"
+          }
+        ]
+      }
+    ]
+  }
+}
+```
+</details>
+
+Less frequently the binary header requires corrections. Similarly, the binary header values can be corrected:
+
+<details>
+
+<summary markdown="span">SEG-Y BinaryHeaderOverrides to assist file parsing for a 2D SEG-Y.</summary>
+
+<OsduImportJSON>[Full dataset--FileCollection.SEGY record](Examples/Records/seismic/dataset--FileCollection.SEGY-2D.json#only.data.BinaryHeaderOverrides)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "BinaryHeaderOverrides": [
+      {
+        "KeyName": "namespace:reference-data--HeaderKeyName:ReelNumber:",
+        "OverrideByConstant": 2474
+      }
+    ]
+  }
+}
+```
+</details>
+
+### SEG-Y Header Mapping Template
 
 Parsing SEG-Y revision 0 can be ambiguous, in particular for 3D datasets. Over the decades a variety of dialects have
 evolved until SEG-Y revision 1 and higher introduced a firm standard.
