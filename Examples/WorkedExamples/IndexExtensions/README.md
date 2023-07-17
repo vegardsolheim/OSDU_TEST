@@ -18,7 +18,8 @@ is `"Code": "wks:master-data--Well:1."`.
 
 Contrary to other OSDU schemas, `Policy` values do not refer to a reference-data reference value list but two fixed values:
 
-1. `ExtractFirstMatch` - creating a **single** index object of the same cardinality and type as the source property
+1. `ExtractFirstMatch` - creating a **single** index object of the same type as the source property identified
+   by `ValuePath`
 2. `ExtractAllMatches` - creating an **array** of the type specified by the source property
 
 The `Policy` value list is not extensible unless the implementation in the indexer is adjusted. This justifies the
@@ -69,7 +70,7 @@ The configuration adds three new queryable properties to the index for master-da
                 "partition-id:reference-data--FacilityEventType:Spud:"
               ],
               "RelatedConditionProperty": "FacilityEvents[].FacilityEventTypeID",
-              "ValuePath": "FacilityEvents[].FacilityEventTypeID"
+              "ValuePath": "FacilityEvents[].EffectiveDateTime"
             }
           }
         ],
@@ -232,7 +233,7 @@ The configuration adds three new queryable properties to the index for master-da
                 "partition-id:reference-data--FacilityEventType:Spud:"
               ],
               "RelatedConditionProperty": "FacilityEvents[].FacilityEventTypeID",
-              "ValuePath": "FacilityEvents[].FacilityEventTypeID"
+              "ValuePath": "FacilityEvents[].EffectiveDateTime"
             }
           }
         ],
