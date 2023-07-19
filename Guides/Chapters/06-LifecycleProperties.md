@@ -165,29 +165,48 @@ of them. The properties are located in the `data` block and thus any change will
 All properties in this section are optional and OSDU does not mandate usage. Operators may however define their own
 rules.
 
-### 6.2.1 ResourceCurationStatus
+### 6.2.1 ResourceLifecycleStatus
+
+The `data.ResourceLifecycleStatus` property describes where in the ingestion process a resource lies. It currently has
+states of Loading, Ordered, Completed, and Optimized. When it is `Completed`, it is available for consumption. There are
+some differences between group-types as shown in the following diagram:
+
+![ResourceLifecycleStatus](./Illustrations/06/ResourceLifecycleStatus.png)
+
+Records in the [2.1 Master Data](02-GroupType.md#21-master-data) have the simplest lifecycle going from (M1)
+Loading to (M2) Completed after enrichment.
+
+The dependency on content adds more possible states to the lifecycle for
+[2.4 Work Product Component](02-GroupType.md#24-work-product-component) records. Loading includes loading of the
+content. The [2.3 Dataset](02-GroupType.md#23-dataset) capture the content aspect. Large content may require
+significant time before the content becomes available to the consumers. `Loading` (W1) for work-product-component and (D1) for
+dataset indicates the initial phase. Longer content acquisition is indicated by `Ordered` (W2) for
+work-product-component records. The state `Ordered` includes a number of different flavors of content provisioning:
+
+* Initial uploads of large datasets.
+* Retrieve content from cold or offline storage.
+* Replication of content in the local instance with data served via external, connected sources.
+* Commercially delivered content made available after a commercial transaction.
+
+Once the content is available, work-product-component and dataset records change to status `Completed`, (W4), (D2).
+
+When work-product-component content is added as optimized content via Domain Data Management Services, the state can
+change to `Optimized`. This state implies `Completed`. It is not mandatory, though, that work-product-components have
+relationships to content via dataset. There is a transition path from `Loading` (optionally via `Ordered`)
+to `Optimized` if the content is loaded directly into a DDMS.
+
+### 6.2.2 ResourceCurationStatus
 
 The `data.ResourceCurationStatus` property allows a resource to pass through a curation process during ingestion so that
-it can be “worked on”. It currently has states of Created, Curating, and Curated. When in the Curating state, it is on
-hold while adequate information is gathered to describe the resource. Property values may be altered during this phase
-without causing new versions to be created. When it is sufficiently well-defined, it is passed to the Curated state, at
-which time the resource is available for consumption.
+it can be “worked on”. It currently has states of `Created`, `Curating`, and `Curated`. When in the Curating state, it
+is on hold while adequate information is gathered to describe the resource. When it is sufficiently well-defined, it is
+passed to the `Curated` state, at which time the resource is available for consumption.
 
 Resources with a group type of work-product or work product component have an additional flag called `IsExtendedLoad`,
 which is in conflict with the use of `ResourceCurationStatus`, as stated above. It signifies that the resource is in a
-state where it may be updated before completing the ingestion process. These properties need to be reconciled and
-checked against the behavior of the platform to see if either or both are actually used and what to settle on.
-
-### 6.2.2 ResourceLifecycleStatus
-
-The `data.ResourceLifecycleStatus` property describes where in the ingestion process a resource lies. It currently has
-states of Loading, Received, Accepted, and Rescinded. When it is Accepted, it is available for consumption. Resources
-that are passing through the curation process must be at the Curated stage before being Accepted.
-
-At this time, there is no active property covering all resources to indicate when a resource is available for search
-indexing. The `IsDiscoverable` property has been modeled only for group types of work product and work product
-components. In the future, new properties can be added to better describe the full resource lifecycle status, cover all
-group types, and handle discoverability of metadata **versus** underlying files.
+state where it may be updated before completing the ingestion process, as with e.g., real time data feeds. These
+properties need to be reconciled and checked against the behavior of the platform to see if either or both are actually
+used and what to settle on.
 
 ### 6.2.3 ExistenceKind
 
@@ -248,7 +267,7 @@ records.
 
 Starting with M12, Technical Assurance was enhanced to provide greater context for the Technical Assurance values
 assigned to Work Product Components (interpreted data products), while maintaining simplicity for Master data objects,
-which are less volatile in their life cycle.  
+which are less volatile in their life cycle.
 The following changes were made in M12 to achieve this:
 
 1. Deprecated `TechnicalAssuranceID` in [`AbstractCommonResources`](../../E-R/abstract/AbstractCommonResources.1.0.0.md)
@@ -314,7 +333,7 @@ Let’s consider a simple example with two business units:
   quality.
 
 **Use Case 1**: The company is generating a list of all wells that the company operates. In this case, the data from
-both Business Units A and B would be acceptable.  
+both Business Units A and B would be acceptable.
 **Use Case 2**: The company is generating a map of all the wells it operates and the surface locations of each. In this
 case, Business Unit A’s data would be acceptable, but Business Unit B’s data would not.
 
@@ -330,7 +349,7 @@ The technical assurance would be associated with each set of data as shown below
 |----------------------------|-------------------------------------------------|
 | `TechnicalAssuranceTypeID` | Trusted                                         |
 | `AcceptableUsage`          | `WorkflowUsage`: All <br>`WorkflowPersona`: All |
-| `UnacceptableUsage`        | None                                            | 
+| `UnacceptableUsage`        | None                                            |
 
 * **Business Unit B**: Well and Wellbore PersistedCollections
 
