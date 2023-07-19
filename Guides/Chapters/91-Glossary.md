@@ -1059,6 +1059,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **In SAR Processing Type**<br>
   (OSDU entity type **InSARProcessingType** in group-type reference-data) Description: _Describes what main process or workflow manipulated the data before arriving at its current state or that it is as acquired_<br>
     &rarr; _OSDU types/schemas:_ [reference-data--InSARProcessingType](../../E-R/reference-data/InSARProcessingType.1.0.0.md)
+<a name="Index-Extensions"></a>
+* **Index Extensions**<br>
+  (Configuration) Indexing is based on the entity schema definitions. Schema defined properties are automatically indexed, except for arrays of objects (see `x-osdu-indexing`).<br>
+    &rarr; _Schema Usage Guide:_ [Appendix D.6.2 Index Extensibility](93-OSDU-Schemas.md#appendix-d62-index-extensibility)   <br>&rarr; _OSDU types/schemas:_ [reference-data--IndexPropertyPathConfiguration](../../E-R/reference-data/IndexPropertyPathConfiguration.1.0.0.md)
 <a name="Index-Property-Path-Configuration"></a>
 * **Index Property Path Configuration**<br>
   (OSDU entity type **IndexPropertyPathConfiguration** in group-type reference-data) Description: _IndexPropertyPathConfiguration contains the de-normalization configuration settings for the Search index. The record id contains the kind so that there is a unique relationship between the kind and the kind's index extensions._<br>
