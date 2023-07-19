@@ -154,7 +154,7 @@ Values are not constrained by OSDU.
 
 This block defines the unit context of numeric property fields, date and date-time formats for date or time strings. The
 meta[] member structure is defined by the [AbstractMetaItem](../../E-R/abstract/AbstractMetaItem.1.0.0.md). Details
-about how this works is described in chapter [4 Frame of Reference](04-FrameOfReference.md)
+about how this works is described in chapter [4 Frame of Reference](04-FrameOfReference.md).
 
 ## 6.2 Abstract Common Resources
 
@@ -168,17 +168,17 @@ rules.
 ### 6.2.1 ResourceLifecycleStatus
 
 The `data.ResourceLifecycleStatus` property describes where in the ingestion process a resource lies. It currently has
-states of Loading, Ordered, Completed, and Optimized. When it is `Completed`, it is available for consumption. There are
-some differences between group-types as shown in the following diagram:
+states of `Loading`, `Ordered`, `Completed`, and `Optimized`. When it is `Completed`, it is available for consumption.
+There are differences between group-types as shown in the following diagram:
 
 ![ResourceLifecycleStatus](./Illustrations/06/ResourceLifecycleStatus.png)
 
-Records in the [2.1 Master Data](02-GroupType.md#21-master-data) have the simplest lifecycle going from (M1)
-Loading to (M2) Completed after enrichment.
+Records in the [2.1 Master Data](02-GroupType.md#21-master-data) group-type record have the simplest lifecycle going
+from (M1) `Loading` to (M2) `Completed` after enrichment.
 
 The dependency on content adds more possible states to the lifecycle for
-[2.4 Work Product Component](02-GroupType.md#24-work-product-component) records. Loading includes loading of the
-content. The [2.3 Dataset](02-GroupType.md#23-dataset) capture the content aspect. Large content may require
+[2.4 Work Product Component](02-GroupType.md#24-work-product-component) group-type records. `Loading` includes ingestion of the
+content. The [2.3 Dataset](02-GroupType.md#23-dataset) group-type records capture the content aspect. Large content may require
 significant time before the content becomes available to the consumers. `Loading` (W1) for work-product-component and (D1) for
 dataset indicates the initial phase. Longer content acquisition is indicated by `Ordered` (W2) for
 work-product-component records. The state `Ordered` includes a number of different flavors of content provisioning:
