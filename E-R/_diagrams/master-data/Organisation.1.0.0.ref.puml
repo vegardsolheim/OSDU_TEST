@@ -508,6 +508,8 @@ WorkflowPersonaType  →  NameAlias[].DefinitionOrganisationID
 WorkflowUsageType  →  NameAlias[].DefinitionOrganisationID
 }
 abstract "AbstractStorageLocation" <<abstract>> {
+PhysicalMedia  →  CurrentStorageLocation.StorageOrganisationID
+PhysicalMedia  →  StorageLocations[].StorageOrganisationID
 RockSample  →  SampleStorageLocations[].StorageOrganisationID
 }
 abstract "AbstractTechnicalAssurance" <<abstract>> {

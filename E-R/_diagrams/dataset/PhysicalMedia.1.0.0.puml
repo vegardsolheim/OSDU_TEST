@@ -1,0 +1,56 @@
+@startuml
+hide methods
+skinparam groupInheritance 2
+skinparam class {
+    ArrowColor Black
+    BorderColor Black
+    BackgroundColor<<master-data>> LightSalmon
+    BackgroundColor<<work-product-component>> Gold
+    BackgroundColor<<abstract>> LightSteelBlue
+    BackgroundColor<<dataset>> Ivory
+    BackgroundColor<<reference-data>> Turquoise
+    BackgroundColor<<Abstraction>> LightSkyBlue
+    BackgroundColor<<error>> Red
+    BackgroundColor<<Activity>> LightSkyBlue
+    BackgroundColor<<ReferenceType>> LightSkyBlue
+    BackgroundColor<<WorkProductComponent>> LightSkyBlue
+    BackgroundColor<<Project>> LightSkyBlue
+    BackgroundColor<<File>> LightSkyBlue
+    BackgroundColor<<FileCollection>> LightSkyBlue
+    BackgroundColor<<MasterData>> LightSkyBlue
+    BackgroundColor<<nested array>> WhiteSmoke
+    BackgroundColor<<nested>> WhiteSmoke
+    packageStyle rectangle
+}
+package "PhysicalMedia Outgoing Relationships View" <<rectangle>>
+{
+class "<size:24>PhysicalMedia</size>" as PhysicalMedia <<dataset>>
+class "File·Image·JPEG" <<dataset>>
+"PhysicalMedia" --> "*" "File·Image·JPEG" : "Previews[]"
+class "File·Image·PNG" <<dataset>>
+"PhysicalMedia" --> "*" "File·Image·PNG" : "Previews[]"
+class "File·Image·TIFF" <<dataset>>
+"PhysicalMedia" --> "*" "File·Image·TIFF" : "Previews[]"
+class "PhysicalMedia" <<dataset>>
+"PhysicalMedia" --> "1" "PhysicalMedia" : "PrecedingPhysicalMediaID"
+class "Organisation" <<master-data>>
+abstract "CurrentStorageLocation" <<nested>>
+"PhysicalMedia" *-- "1" "CurrentStorageLocation"
+"CurrentStorageLocation" --> "1" "Organisation" : "StorageOrganisationID"
+abstract "StorageLocations[]" <<nested array>>
+"PhysicalMedia" *-- "*" "StorageLocations[]"
+"StorageLocations[]" --> "1" "Organisation" : "StorageOrganisationID"
+class "StorageFacility" <<master-data>>
+"CurrentStorageLocation" --> "1" "StorageFacility" : "StorageFacilityID"
+"StorageLocations[]" --> "1" "StorageFacility" : "StorageFacilityID"
+
+class "Reference Data Relationships" <<reference-data>> {
+==
+"data.EncodingFormatTypeID" → EncodingFormatType
+"data.SchemaFormatTypeID" → SchemaFormatType
+}
+"PhysicalMedia" .up.> "Reference Data Relationships"
+abstract "AbstractDataset" <<Abstraction>>
+"PhysicalMedia" -right-|>  "AbstractDataset"
+}
+@enduml
