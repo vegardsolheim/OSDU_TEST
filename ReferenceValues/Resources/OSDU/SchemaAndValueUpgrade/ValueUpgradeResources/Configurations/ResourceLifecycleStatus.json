@@ -1,6 +1,6 @@
 {
   "{{NAMESPACE}}:reference-data--ResourceLifecycleStatus:ACCEPTED:": {
-    "SupersededBy": "{{NAMESPACE}}:reference-data--ResourceLifecycleStatus:Accepted:"
+    "SupersededBy": "{{NAMESPACE}}:reference-data--ResourceLifecycleStatus:Completed:"
   },
   "{{NAMESPACE}}:reference-data--ResourceLifecycleStatus:LOADING:": {
     "SupersededBy": "{{NAMESPACE}}:reference-data--ResourceLifecycleStatus:Loading:"
@@ -10,5 +10,8 @@
   },
   "{{NAMESPACE}}:reference-data--ResourceLifecycleStatus:RESCINDED:": {
     "SupersededBy": "{{NAMESPACE}}:reference-data--ResourceLifecycleStatus:Rescinded:"
+  },
+  "{{NAMESPACE}}:reference-data--ResourceLifecycleStatus:Received:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--ResourceLifecycleStatus:Completed:"
   }
 }

@@ -6134,7 +6134,7 @@
     "IsComplexUpgrade": false,
     "LookUp": {
       "{{NAMESPACE}}:reference-data--ResourceLifecycleStatus:ACCEPTED:": {
-        "SupersededBy": "{{NAMESPACE}}:reference-data--ResourceLifecycleStatus:Accepted:"
+        "SupersededBy": "{{NAMESPACE}}:reference-data--ResourceLifecycleStatus:Completed:"
       },
       "{{NAMESPACE}}:reference-data--ResourceLifecycleStatus:LOADING:": {
         "SupersededBy": "{{NAMESPACE}}:reference-data--ResourceLifecycleStatus:Loading:"
@@ -6144,6 +6144,9 @@
       },
       "{{NAMESPACE}}:reference-data--ResourceLifecycleStatus:RESCINDED:": {
         "SupersededBy": "{{NAMESPACE}}:reference-data--ResourceLifecycleStatus:Rescinded:"
+      },
+      "{{NAMESPACE}}:reference-data--ResourceLifecycleStatus:Received:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--ResourceLifecycleStatus:Completed:"
       }
     },
     "Name": "ResourceLifecycleStatus",
@@ -6175,6 +6178,52 @@
       "osdu:wks:work-product-component--GenericWorkProductComponent:1.0.0": [
         {
           "Path": "data.ResourceLifecycleStatus",
+          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        }
+      ]
+    }
+  },
+  "ResourceSecurityClassification": {
+    "Code": "ResourceSecurityClassification",
+    "Description": "Reference value upgrade look-up table and usage references for ResourceSecurityClassification.",
+    "IsComplexUpgrade": false,
+    "LookUp": {
+      "{{NAMESPACE}}:reference-data--ResourceSecurityClassification:CONFIDENTIAL:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--ResourceSecurityClassification:Confidential:"
+      },
+      "{{NAMESPACE}}:reference-data--ResourceSecurityClassification:MOST-CONFIDENTIAL:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--ResourceSecurityClassification:Secret:"
+      }
+    },
+    "Name": "ResourceSecurityClassification",
+    "UsingKinds": {
+      "osdu:wks:dataset--GenericDataset:1.0.0": [
+        {
+          "Path": "data.ResourceSecurityClassification",
+          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        }
+      ],
+      "osdu:wks:master-data--GenericMasterData:1.0.0": [
+        {
+          "Path": "data.ResourceSecurityClassification",
+          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        }
+      ],
+      "osdu:wks:reference-data--GenericReferenceData:1.0.0": [
+        {
+          "Path": "data.ResourceSecurityClassification",
+          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        }
+      ],
+      "osdu:wks:work-product--GenericWorkProduct:1.0.0": [
+        {
+          "Path": "data.ResourceSecurityClassification",
+          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        }
+      ],
+      "osdu:wks:work-product-component--GenericWorkProductComponent:1.0.0": [
+        {
+          "Path": "data.ResourceSecurityClassification",
           "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
         }
       ]
