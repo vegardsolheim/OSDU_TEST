@@ -19888,6 +19888,16 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
       }
     ],
+    "osdu:wks:dataset--FileCollection.SEGY:1.2.0": [
+      {
+        "Path": "data.EncodingFormatTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      },
+      {
+        "Path": "data.FileSourceInfos[].EncodingFormatTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+      }
+    ],
     "osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.0.0": [
       {
         "Path": "data.EncodingFormatTypeID",
@@ -23206,6 +23216,32 @@
     "osdu:wks:dataset--FileCollection.SEGY:1.1.0": [
       {
         "Path": "data.VectorHeaderMapping[].KeyName",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+      }
+    ],
+    "osdu:wks:dataset--FileCollection.SEGY:1.2.0": [
+      {
+        "Path": "data.VectorHeaderMapping[].KeyName",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+      },
+      {
+        "Path": "data.TraceHeaderOverrides[].KeyName",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+      },
+      {
+        "Path": "data.TraceHeaderOverrides[].OverrideByExpressions[].Input",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+      },
+      {
+        "Path": "data.TraceHeaderOverrides[].OverrideByExpressions[].Operand1Variable",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+      },
+      {
+        "Path": "data.TraceHeaderOverrides[].OverrideByExpressions[].Operand2Variable",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+      },
+      {
+        "Path": "data.BinaryHeaderOverrides[].KeyName",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
       }
     ],
@@ -41158,6 +41194,12 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
       }
     ],
+    "osdu:wks:dataset--FileCollection.SEGY:1.2.0": [
+      {
+        "Path": "data.SchemaFormatTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      }
+    ],
     "osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.0.0": [
       {
         "Path": "data.SchemaFormatTypeID",
@@ -55529,6 +55571,12 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
       }
     ],
+    "osdu:wks:dataset--FileCollection.SEGY:1.2.0": [
+      {
+        "Path": "data.VectorHeaderMapping[].UoM",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+      }
+    ],
     "osdu:wks:dataset--GenericDataset:1.0.0": [
       {
         "Path": "data.meta[].unitOfMeasureID",
@@ -63576,6 +63624,16 @@
       }
     ],
     "osdu:wks:dataset--FileCollection.SEGY:1.1.0": [
+      {
+        "Path": "data.VectorHeaderMapping[].WordFormat",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+      },
+      {
+        "Path": "data.Precision.WordFormat",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      }
+    ],
+    "osdu:wks:dataset--FileCollection.SEGY:1.2.0": [
       {
         "Path": "data.VectorHeaderMapping[].WordFormat",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"

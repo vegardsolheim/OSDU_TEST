@@ -1,0 +1,45 @@
+@startuml
+hide methods
+skinparam groupInheritance 2
+skinparam class {
+    ArrowColor Black
+    BorderColor Black
+    BackgroundColor<<master-data>> LightSalmon
+    BackgroundColor<<work-product-component>> Gold
+    BackgroundColor<<abstract>> LightSteelBlue
+    BackgroundColor<<dataset>> Ivory
+    BackgroundColor<<reference-data>> Turquoise
+    BackgroundColor<<Abstraction>> LightSkyBlue
+    BackgroundColor<<error>> Red
+    BackgroundColor<<Activity>> LightSkyBlue
+    BackgroundColor<<ReferenceType>> LightSkyBlue
+    BackgroundColor<<WorkProductComponent>> LightSkyBlue
+    BackgroundColor<<Project>> LightSkyBlue
+    BackgroundColor<<File>> LightSkyBlue
+    BackgroundColor<<FileCollection>> LightSkyBlue
+    BackgroundColor<<MasterData>> LightSkyBlue
+    BackgroundColor<<nested array>> WhiteSmoke
+    BackgroundColor<<nested>> WhiteSmoke
+    packageStyle rectangle
+}
+package "AbstractVectorHeaderMapping Outgoing Relationships View" <<rectangle>>
+{
+abstract "<size:16>AbstractVectorHeaderMapping</size>" as AbstractVectorHeaderMapping <<abstract>>
+
+class "Reference Data Relationships" <<reference-data>> {
+==
+"data.BinaryHeaderOverrides[].KeyName" → HeaderKeyName
+==
+"data.TraceHeaderOverrides[].KeyName" → HeaderKeyName
+==
+"data.TraceHeaderOverrides[].OverrideByExpressions[].Input" → HeaderKeyName
+"data.TraceHeaderOverrides[].OverrideByExpressions[].Operand1Variable" → HeaderKeyName
+"data.TraceHeaderOverrides[].OverrideByExpressions[].Operand2Variable" → HeaderKeyName
+==
+"data.VectorHeaderMapping[].KeyName" → HeaderKeyName
+"data.VectorHeaderMapping[].UoM" → UnitOfMeasure
+"data.VectorHeaderMapping[].WordFormat" → WordFormatType
+}
+"AbstractVectorHeaderMapping" .up.> "Reference Data Relationships"
+}
+@enduml
