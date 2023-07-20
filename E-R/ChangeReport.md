@@ -1503,3 +1503,5 @@ Detailed report of changes _after_ [2023-06-30](./_ChangeReports/ChangeReport-20
        is extended with definitions how attribute values are to be replaced during successful matches.
        The [example reference values](../ReferenceValues/Manifests/reference-data/LOCAL/ParentMatchingRuleSets.1.1.0.json)
        are updated.
+    2. ReservoirEstimatedVolumePropertyType and ReservoirEstimatedVolumeType were accidentally in DEVELOPMENT state but
+       meant to be published. They are now officially PUBLISHED without a change. 
