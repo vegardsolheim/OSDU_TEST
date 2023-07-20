@@ -5,7 +5,7 @@
 
 |Reference Information|Community Repository|Branch|
 |----|----|----|
-|Repository|url: [https://community.opengroup.org/osdu/data/data-definitions.git](https://community.opengroup.org/osdu/data/data-definitions.git)|Data Definitions : 569-parent-matching-rule-set</br>url: [https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git)|
+|Repository|url: [https://community.opengroup.org/osdu/data/data-definitions.git](https://community.opengroup.org/osdu/data/data-definitions.git)|Data Definitions : 578-reservoir-management-fix</br>url: [https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git)|
 |Last updated|2023-06-30 15:32:35+00:00|_To be updated manually when publishing to the community repository._|
 |Last changed by|Thomas Gehrmann [slb]|_To be updated manually when publishing to the community repository._|
 |Commit SHA|49d2bee277bc81ee921fef6cf2b0c7779c4e5d1c|_To be updated manually when publishing to the community repository._|
@@ -514,8 +514,8 @@
 |&rarr; [`osdu:wks:reference-data--ReferenceValueUpgradeLookUp:1.0.0`](../reference-data/ReferenceValueUpgradeLookUp.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--RepresentationRole:1.0.0`](../reference-data/RepresentationRole.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--RepresentationType:1.0.0`](../reference-data/RepresentationType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
-|&rarr; [`osdu:wks:reference-data--ReservoirEstimatedVolumePropertyType:1.0.0`](../reference-data/ReservoirEstimatedVolumePropertyType.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
-|&rarr; [`osdu:wks:reference-data--ReservoirEstimatedVolumeType:1.0.0`](../reference-data/ReservoirEstimatedVolumeType.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
+|&rarr; [`osdu:wks:reference-data--ReservoirEstimatedVolumePropertyType:1.0.0`](../reference-data/ReservoirEstimatedVolumePropertyType.1.0.0.md)|Changes: Differences: Different values for x-osdu-review-status|PUBLISHED|DEVELOPMENT|
+|&rarr; [`osdu:wks:reference-data--ReservoirEstimatedVolumeType:1.0.0`](../reference-data/ReservoirEstimatedVolumeType.1.0.0.md)|Changes: Differences: Different values for x-osdu-review-status|PUBLISHED|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--ReservoirSegmentType:1.0.0`](../reference-data/ReservoirSegmentType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--ReservoirStatusType:1.0.0`](../reference-data/ReservoirStatusType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--ReservoirType:1.0.0`](../reference-data/ReservoirType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
@@ -893,6 +893,14 @@
 |Kind|Status|Status Local|Status Community|
 |----|----|----|----|
 |&rarr; [`osdu:wks:work-product--WorkProduct:1.0.0`](../work-product/WorkProduct.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
+ 
+# Summary of Changed Schemas
+**Number of changed Schemas: 2**
+ 
+|Kind|Status|Status Local|Status Community|
+|----|----|----|----|
+|&rarr; [`osdu:wks:reference-data--ReservoirEstimatedVolumePropertyType:1.0.0`](../reference-data/ReservoirEstimatedVolumePropertyType.1.0.0.md)|Changes: Differences: Different values for x-osdu-review-status|PUBLISHED|DEVELOPMENT|
+|&rarr; [`osdu:wks:reference-data--ReservoirEstimatedVolumeType:1.0.0`](../reference-data/ReservoirEstimatedVolumeType.1.0.0.md)|Changes: Differences: Different values for x-osdu-review-status|PUBLISHED|DEVELOPMENT|
  
 # Summary of New Schemas
 **Number of new Schemas: 2**
