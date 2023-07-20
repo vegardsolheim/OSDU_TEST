@@ -201,7 +201,7 @@ OSDU's goal is to keep content in their original state, if possible. For SEG-Y d
 number of challenges arise. Sometimes the trace header values required for correct consumption of the SeismicTraceData
 do not appear at the recommended location. For this OSDU offers header mappings, which are defined with
 the [dataset--FileCollection.SEGY](../../E-R/dataset/FileCollection.SEGY.1.2.0.md). This type
-includes [AbstractVectoryHeaderMapping](../../E-R/abstract/AbstractVectorHeaderMapping.1.1.0.md).
+includes [AbstractVectorHeaderMapping](../../E-R/abstract/AbstractVectorHeaderMapping.1.1.0.md).
 
 The following on-the-fly correction mechanisms are available:
 
