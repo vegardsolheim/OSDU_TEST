@@ -195,6 +195,31 @@ stanzas **shall be concatenated into a single string**. Formatting of the string
 > * Due to the limited size of records in Storage service, SEG-Y parsers should **truncate** the `data.TextualFileHeader[]`
     to a maximum of 100 stanzas à 3200 bytes.
 
+#### 9.7.1.2 SEG-Y Parsing Challenges
+
+OSDU's goal is to keep content in their original state, if possible. For SEG-Y data, especially when using revision 0, a
+number of challenges arise. Sometimes the trace header values required for correct consumption of the SeismicTraceData
+do not appear at the recommended location. For this OSDU offers header mappings, which are defined with
+the [dataset--FileCollection.SEGY](../../E-R/dataset/FileCollection.SEGY.1.2.0.md). This type
+includes [AbstractVectoryHeaderMapping](../../E-R/abstract/AbstractVectorHeaderMapping.1.1.0.md).
+
+The following on-the-fly correction mechanisms are available:
+
+1. **_Read_** a trace header value from a **_specific_** byte location in the SEG-Y trace header; this may not be the
+   location defined by the standard. This is achieved by `data.VectorHeaderMapping[]` elements, which associate a
+   symbolic [reference-data--HeaderKeyName](../../E-R/reference-data/HeaderKeyName.1.0.0.md) with trace header byte
+   locations to read from.
+2. **_Override_** a trace header value if the dataset was written incorrectly. This can be repaired
+   by `data.TraceHeaderOverrides[]` elements using constants or other trace headers values (
+   via [reference-data--HeaderKeyName](../../E-R/reference-data/HeaderKeyName.1.0.0.md)) to compute the corrected value
+   instead.
+3. **_Override_** a binary header value if the dataset was written incorrectly. This can be repaired
+   by `data.BinaryHeaderOverrides[]` elements.
+
+The [worked examples](../../Examples/WorkedExamples/SeismicLoadingManifests/README.md#seg-y-header-challenges) provide 
+more details.
+
+
 ### 9.7.2 Optimized Content
 
 Optimized content representations

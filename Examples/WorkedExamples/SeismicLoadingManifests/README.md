@@ -174,6 +174,11 @@ Less frequently the binary header requires corrections. Similarly, the binary he
 ```
 </details>
 
+The examples above show typical applications. More complicated expressions involving variables are possible
+if `Operand1Variable` and/or `Operand2Variable` are used instead of `Operand1Constant` and/or `Operand2Constant`.
+The `Operand(1|2)Variable` refer to [reference-data--HeaderKeyName](../../../E-R/reference-data/HeaderKeyName.1.0.0.md)
+containing the variable to be used in the expression.
+
 ### SEG-Y Header Mapping Template
 
 Parsing SEG-Y revision 0 can be ambiguous, in particular for 3D datasets. Over the decades a variety of dialects have
