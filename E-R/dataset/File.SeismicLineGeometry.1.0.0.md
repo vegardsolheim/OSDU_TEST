@@ -14,6 +14,7 @@ A dedicated dataset type referring to seismic 2D line geometry. The associated f
 * Link to &rarr; [Generated Schema File.SeismicLineGeometry.1.0.0.json](../../Generated/dataset/File.SeismicLineGeometry.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource File.SeismicLineGeometry.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/dataset/File.SeismicLineGeometry.1.0.0.json)
 * Link to &rarr; [Example Record File.SeismicLineGeometry.1.0.0.json](../../Examples/dataset/File.SeismicLineGeometry.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to worked examples in context &rarr; [Topic: Seismic Line Geometry 'Content'](../../Examples/WorkedExamples/Seismic2DLineNavigation/README.md)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

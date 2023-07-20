@@ -1,6 +1,6 @@
 {
   "id": "partition-id:work-product-component--SeismicLineGeometry:ST0299-CMP-05005",
-  "kind": "osdu:wks:work-product-component--SeismicLineGeometry:1.0.0",
+  "kind": "osdu:wks:work-product-component--SeismicLineGeometry:1.2.0",
   "version": 1689266841929332,
   "acl": {
     "owners": [],
