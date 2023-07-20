@@ -1528,6 +1528,10 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:reference-data--ParentMatchingRuleSets:1.0.0](reference-data/ParentMatchingRuleSets.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--ParentMatchingRuleSets:1.0.0](reference-data/ParentMatchingRuleSets.1.0.0.md)|data.MatchingRuleSets[]|object (default)|-|
 |&rarr; [osdu:wks:reference-data--ParentMatchingRuleSets:1.0.0](reference-data/ParentMatchingRuleSets.1.0.0.md)|data.MatchingRuleSets[].Conditions[]|object (default)|-|
+|&rarr; [osdu:wks:reference-data--ParentMatchingRuleSets:1.1.0](reference-data/ParentMatchingRuleSets.1.1.0.md)|data.NameAlias[]|nested|-|
+|&rarr; [osdu:wks:reference-data--ParentMatchingRuleSets:1.1.0](reference-data/ParentMatchingRuleSets.1.1.0.md)|data.MatchingRuleSets[]|object (default)|-|
+|&rarr; [osdu:wks:reference-data--ParentMatchingRuleSets:1.1.0](reference-data/ParentMatchingRuleSets.1.1.0.md)|data.MatchingRuleSets[].Conditions[]|object (default)|-|
+|&rarr; [osdu:wks:reference-data--ParentMatchingRuleSets:1.1.0](reference-data/ParentMatchingRuleSets.1.1.0.md)|data.MatchingRuleSets[].ReplaceAttributes[]|object (default)|-|
 |&rarr; [osdu:wks:reference-data--PerforationCentralizationMethodType:1.0.0](reference-data/PerforationCentralizationMethodType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--PerforationConveyedMethod:1.0.0](reference-data/PerforationConveyedMethod.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--PerforationGunCarrierCategory:1.0.0](reference-data/PerforationGunCarrierCategory.1.0.0.md)|data.NameAlias[]|nested|-|

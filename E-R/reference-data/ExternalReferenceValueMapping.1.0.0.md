@@ -16,6 +16,7 @@ This entity is used to provide a mapping of external reference values to the cur
 * Link to &rarr; [Generated Schema ExternalReferenceValueMapping.1.0.0.json](../../Generated/reference-data/ExternalReferenceValueMapping.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource ExternalReferenceValueMapping.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/ExternalReferenceValueMapping.1.0.0.json)
 * Link to &rarr; [Example Record ExternalReferenceValueMapping.1.0.0.json](../../Examples/reference-data/ExternalReferenceValueMapping.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to worked examples in context &rarr; [Topic: External Data Services](../../Examples/WorkedExamples/ExternalDataServices/README.md)
 * Link to worked examples in context &rarr; [Topic: Reference Value Mappings (Ingestion)](../../Examples/WorkedExamples/ReferenceValueMappings/README.md)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

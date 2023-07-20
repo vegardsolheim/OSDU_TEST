@@ -773,10 +773,6 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **File Seismic Histogram**<br>
   (OSDU entity type **File.SeismicHistogram** in group-type dataset) Description: _Typically an artefact of a SeismicTraceData or SeismicFieldTraceData record containing a statistical summary and one or more histograms._<br>
     &rarr; _OSDU types/schemas:_ [dataset--File.SeismicHistogram](../../E-R/dataset/File.SeismicHistogram.1.0.0.md)
-<a name="File-Seismic-Line-Geometry"></a>
-* **File Seismic Line Geometry**<br>
-  (OSDU entity type **File.SeismicLineGeometry** in group-type dataset) Description: _A dedicated dataset type referring to seismic 2D line geometry. The associated file format is content--TraceNavigation._<br>
-    &rarr; _OSDU types/schemas:_ [dataset--File.SeismicLineGeometry](../../E-R/dataset/File.SeismicLineGeometry.1.0.0.md)
 <a name="File-WITSML"></a>
 * **File WITSML**<br>
   (OSDU entity type **File.WITSML** in group-type dataset) Description: _Schema describing a WITSML file resource._<br>
@@ -1060,6 +1056,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **In SAR Processing Type**<br>
   (OSDU entity type **InSARProcessingType** in group-type reference-data) Description: _Describes what main process or workflow manipulated the data before arriving at its current state or that it is as acquired_<br>
     &rarr; _OSDU types/schemas:_ [reference-data--InSARProcessingType](../../E-R/reference-data/InSARProcessingType.1.0.0.md)
+<a name="Index-Extensions"></a>
+* **Index Extensions**<br>
+  (Configuration) Indexing is based on the entity schema definitions. Schema defined properties are automatically indexed, except for arrays of objects (see `x-osdu-indexing`).<br>
+    &rarr; _Schema Usage Guide:_ [Appendix D.6.2 Index Extensibility](93-OSDU-Schemas.md#appendix-d62-index-extensibility)   <br>&rarr; _OSDU types/schemas:_ [reference-data--IndexPropertyPathConfiguration](../../E-R/reference-data/IndexPropertyPathConfiguration.1.0.0.md)
 <a name="Index-Property-Path-Configuration"></a>
 * **Index Property Path Configuration**<br>
   (OSDU entity type **IndexPropertyPathConfiguration** in group-type reference-data) Description: _IndexPropertyPathConfiguration contains the de-normalization configuration settings for the Search index. The record id contains the kind so that there is a unique relationship between the kind and the kind's index extensions._<br>
@@ -1423,7 +1423,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Parent-Matching-Rule-Sets"></a>
 * **Parent Matching Rule Sets**<br>
   (OSDU entity type **ParentMatchingRuleSets** in group-type reference-data) Description: _Given a namespace, source and target schema kinds, provide matching rule sets to configure external to target object matching._<br>
-    &rarr; _OSDU types/schemas:_ [reference-data--ParentMatchingRuleSets](../../E-R/reference-data/ParentMatchingRuleSets.1.0.0.md)
+    &rarr; _OSDU types/schemas:_ [reference-data--ParentMatchingRuleSets](../../E-R/reference-data/ParentMatchingRuleSets.1.1.0.md)
 <a name="Parish"></a>
 * **Parish**<br>
   (GeoPoliticalEntityType) Area governed by a Parish-like related system. Parish is represented as GeoPoliticalEntityType in OSDU.<br>

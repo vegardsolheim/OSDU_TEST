@@ -2181,6 +2181,12 @@
     "data.MatchingRuleSets[]": "object",
     "data.MatchingRuleSets[].Conditions[]": "object"
   },
+  "osdu:wks:reference-data--ParentMatchingRuleSets:1.1.0": {
+    "data.NameAlias[]": "nested",
+    "data.MatchingRuleSets[]": "object",
+    "data.MatchingRuleSets[].Conditions[]": "object",
+    "data.MatchingRuleSets[].ReplaceAttributes[]": "object"
+  },
   "osdu:wks:reference-data--PerforationCentralizationMethodType:1.0.0": {
     "data.NameAlias[]": "nested"
   },

@@ -1498,3 +1498,8 @@ Detailed report of changes _after_ [2023-06-30](./_ChangeReports/ChangeReport-20
 1. **Schema Fragment** (abstract)
     1. [`osdu:wks:AbstractRemark:1.0.0`](./abstract/AbstractRemark.1.0.0.md) is a re-usable fragment, which can be
        included as single object or as part of an array of remarks.
+2. **Reference Data**
+    1. [`osdu:wks:reference-data--ParentMatchingRuleSets:1.1.0`](../Guides/MigrationGuides/M20/reference-data--ParentMatchingRuleSets.1.0.0.md)
+       is extended with definitions how attribute values are to be replaced during successful matches.
+       The [example reference values](../ReferenceValues/Manifests/reference-data/LOCAL/ParentMatchingRuleSets.1.1.0.json)
+       are updated.
